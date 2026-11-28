@@ -1,3 +1,9 @@
+**S2-Build, 29 Nov 2026 01:25 AEDT (hourly check; s1371 follow-up): s1374 recorded before merge. A cut two-part scholarship read is closed, not asked again with the same input.**
+- **s1371 read back live:** 113 candidate recovery items; 41 candidates now decided (6 admitted). But 98 recovery calls were cut part-A answers queued again with the same input.
+- **Fix (Pilot branch `s1374-scholarship-sectioned-cut-no-retry`, migration `20261201173700`):** one anchored edit on `public.svc_scholarship_ai_record`; other errors keep their retries. No table, job, setting or data change.
+- **Checked:** pre-flight; specs s1374, s1371, s42, s57, s120, s1360; scratch PostgreSQL 16 apply, rerun and four-case behaviour test. Record: `docs/platform/2026-11-29-s1374-scholarship-sectioned-cut-no-retry.md`.
+- **AU454 cohort (request a35617ab, open):** 118 admitted, 75 published since 22:32 at the six providers (by provider and window, not request lineage); published active scholarships 1,306.
+
 **S1-Build, 29 Nov 2026 00:35 AEDT (`PC-20261128-2353-INSTITUTIONAL-RECONCILIATION`): s1372 in release (Pilot #1775, worker v1.0.67); binding backlog cleared; 51 Layer 4 course descriptions admitted by the Platform Admin.**
 - **s1372 (S2-AER, integrated by S1-Build):** an untitled prospectus or guide that the whole-document read and the s1253 scope both hold is read on the pages the same proven reader proves alone and that name entry words (`entryProvenPageRuns`, fail closed). Worker-only; no migration. After release, Newcastle `ff90a9ca`, UNSW College `6cd4ad1b`, NZSE `20c87a30`, TAFE NSW `7bdad32f` and Canterbury `6a36e432` are re-read once through the s1343 container route (a changed method).
 - **Binding (s1363):** job 47 succeeded on all 12 runs in the hour to 00:18 AEDT; universities waiting to bind 0 (37 at release).
