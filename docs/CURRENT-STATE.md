@@ -1,3 +1,9 @@
+**S1-Build, 29 Nov 2026 03:40 AEDT (`PC-20261129-0301-DELIVERY`): s1375 in release (Pilot #1776, worker v1.0.68); s1374 live; UPEI on-demand closed.**
+- **s1375 (S2-RM-Design for S2-AER, integrated by S1-Build):** when the s1372 page selection does not select, the held entry-matrix run records why in `previous_results` (`pdf_scope`: pages returned by the container, pages read, page cap, pages over the cap, and the s1372 outcome `no_seed`, `held_page_touches_run` or `selected` with the page numbers). Diagnostic only: the error text and every read decision are unchanged. No migration.
+- **s1374 live** (Pilot #1777, 02:32:39): a cut two-part scholarship read is closed, not asked again; head `20261201173700`.
+- **UPEI on-demand `136155d3` closed** 02:24: 100 Firecrawl units (estimate 188), 211 candidates read; credit left Firecrawl 57,743, OpenRouter US$78.39. AU `a35617ab` closes before its 04:32 expiry.
+- **Held:** the S2-AER checked AER subset (no sorted ID list, hash or recorded Platform Admin approval found); CQU/VU fees through a Layer 4 tuition item (route being proved).
+
 **S2-Build, 29 Nov 2026 01:25 AEDT (hourly check; s1371 follow-up): s1374 recorded before merge. A cut two-part scholarship read is closed, not asked again with the same input.**
 - **s1371 read back live:** 113 candidate recovery items; 41 candidates now decided (6 admitted). But 98 recovery calls were cut part-A answers queued again with the same input.
 - **Fix (Pilot branch `s1374-scholarship-sectioned-cut-no-retry`, migration `20261201173700`):** one anchored edit on `public.svc_scholarship_ai_record`; other errors keep their retries. No table, job, setting or data change.
