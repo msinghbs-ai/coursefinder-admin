@@ -358,3 +358,78 @@ where co.iso_alpha2 in ('NZ','CA') and f.updated_at >= '2026-11-28 09:40:00+00';
 ```
 
 At 15:40 AEDT it returns 0 rows.
+
+---
+
+## 9. DW-08 fee year, basis and load: VU, ACAP and TAFE NSW qualification, 29 Nov 2026, 16:30 AEDT
+
+- **Scope:** read-only, US$0. No fee, lock or edition changed. Default-year policy not assumed.
+- **Correction route:** none is usable today. There is no pending Layer 4 tuition item, and the S1-Build proposal function is not live. `set_tuition` is excluded (destructive, and it adds a lock).
+- **Canonical gains this slice: 0.**
+- **Not done:** two $0 ACAP page fetches needed an approval nobody answered, so the ACAP figures below are the DOT owner's (#1293 comment 7250963886).
+
+### 9.1 VU: 10 courses with the wrong year (qualified; correction package ready)
+
+What every one of the 10 shares:
+- **Source:** the stored page evidence, 2 Nov captures (IDs in 7.2), quotes both lines. Format: "Fees for full-time international student (2027): AU$X per semester … (2026): AU$Y per semester".
+- **Currency:** AUD.
+- **Basis:** per semester.
+- **Load:** full-time. Annual = 2 semesters, the reader's existing VU rule.
+- **Total versus annual:** each course has one active row, `provider_current_tuition` with basis `indicative_annual`, labelled 2027. Its amount equals 2 × Y (the 2026 rate).
+- **CRICOS registered totals:** kept as they are. Not used to annualise: for example, 119224G holds 71,240, which is not 6 × 16,200.
+- **Locks, history, Layer 4:** no tuition lock, no historical row, no pending Layer 4 fee item.
+- **Consumers:** Website v3, Zoho v3 and Portal serve 2 × Y as 2027.
+
+| Course | Duration (page) | 2027 per semester | Correct 2027 annual | 2026 per semester (keep as 2026 edition) | Served now | CRICOS total row (preserve) |
+|---|---|---|---|---|---|---|
+| 071997F | 3 years | 19,500 | 39,000 | 18,400 → 36,800 | 36,800 | `00a7cf55-ba3a-4e66-afbf-4dac1e81ab67` 116,175 |
+| 083306F | 2 years | 20,250 | 40,500 | 19,100 → 38,200 | 38,200 | `c46a6b6f-01e9-45b3-9978-2c72a6b1d051` 78,289 |
+| 083310K | 2 years | 17,750 | 35,500 | 16,900 → 33,800 | 33,800 | `4ee84819-7422-4f7e-9aaa-9c7f096bbf14` 69,280 |
+| 096869G | 3 years | 17,750 | 35,500 | 16,900 → 33,800 | 33,800 | `5a5c0385-ce2b-40da-addd-e08f583f2f62` 106,522 |
+| 103256H | 2 years | 20,250 | 40,500 | 19,100 → 38,200 | 38,200 | `624dc373-3f40-4dc2-b28e-1518fad8a7af` 78,289 |
+| 103891C | 3 years | 19,500 | 39,000 | 18,400 → 36,800 | 36,800 | `825e447e-d7a0-418c-9444-2677329d2847` 116,175 |
+| 108667D | 3 years | 19,500 | 39,000 | 18,400 → 36,800 | 36,800 | `bb68bdb0-7619-4cc4-9eec-97311d2c4a25` 116,175 |
+| 111080E | 3 years | 19,500 | 39,000 | 17,500 → 35,000 | 35,000 | `c9007e48-4fc3-49cf-a34f-176956ad9a15` 116,175 |
+| 116632D | 2 years | 20,250 | 40,500 | 19,100 → 38,200 | 38,200 | `afebad9b-312f-4241-ba04-ab1bf842788e` 78,289 |
+| 119224G | 3 years | 16,200 | 32,400 | 15,600 → 31,200 | 31,200 | `9c767ddb-d5ba-451d-a145-85bbd811f57c` 71,240 |
+
+**Correction (for S1-Build's proposal route):** for each course, two changes.
+1. Set the 2027 row (fee row IDs in 7.2) to 2 × X, basis `indicative_annual`, with the page evidence ID.
+2. Keep 2 × Y as a separate 2026 row (`provider_current_tuition`, same evidence). Today it exists only as the mislabelled 2027 value, and it must not be lost.
+
+Do not touch the CRICOS rows. This is independent of the default-year decision: once both years are held, the protected rule chooses which one to serve.
+
+### 9.2 ACAP (01328A): 4 courses, held because the year is not proved
+
+| Course | Held now (2026, page reading 29 Sep) | Owner evidence today (DOT AU35 archive `4d404b18…`) | Ratio | Status |
+|---|---|---|---|---|
+| 103524D Master of Psychology (Clinical) | `f57ce6c0-f894-4045-a803-62acadb41bf1` 56,849 annual | 59,690 indicative annual EFTSL, no year | ×1.050 | **Hold:** probably the next edition, but no year printed |
+| 071878B Bachelor of Psychological Science | `39bbd794-3b67-490c-879f-ebdf5cc40109` 29,176 annual | 30,632 indicative annual EFTSL, no year | ×1.050 | **Hold:** same |
+| 103525C Master of Professional Psychology (52 weeks) | `80c55d3d-0679-4b69-a012-00b6ee7b4666` 56,846 "annual" (equal to the CRICOS total) | 59,687 **indicative total** | ×1.050 | **Hold.** Basis: the page states a total, stored as annual. Same amount for a one-year course, but the label differs |
+| 118229K Master of Business Administration (104 weeks) | `faef5222-1ccb-4fd3-b920-c109b86caced` 22,875 annual (= CRICOS 45,750 ÷ 2) | 30,500 indicative annual EFTSL | ×1.333 | **Basis/load conflict:** the held value matches the register total ÷ 2, not the page. One EFTSL may not equal the MBA's full-time year. Needs the unit load before any change |
+
+- **Consumers:** Website = Zoho = Portal for all four, serving the held 2026 values. No mismatch between consumers.
+- **Next action:** the platform needs a dated source for the new edition. The 2027 schedule link is a form landing page, so the amounts can't be dated from it. The fee owner (S1-Data-Gaps) obtains the dated schedule through the existing evidence route. Then one proposal per course adds the new edition and keeps the 2026 row and the CRICOS rows.
+
+### 9.3 TAFE NSW: 3 courses, held because there is no platform evidence
+
+The owner's proof (DOT, #1293 comment 7250719024) is the 2027 International Guide (printed p28) and the 2027 Finance Schedule (p12), both with the year stated. Neither PDF has been captured as platform evidence.
+
+| Course | Held now | Consumers now | Owner 2027 evidence | Basis and load | Status |
+|---|---|---|---|---|---|
+| 075653J BECEC (`2fa40886-eba5-4742-892d-a58b54b0c333`) | No provider fee; CRICOS total `4e94005f-310d-43ec-b4df-677144c5fe8f` 62,080 (preserve) | Website/Zoho: course total 62,080, derived annual 15,520 (4 years); Portal: no fee | Standard HE20610 four-year route: indicative international total A$67,520 (320 CP) | Total course; ÷4 = 16,880 a year if annualised. The advanced routes (A$50,640, A$42,200 excluding the A$2,110 bridging subject) must not replace the standard route | **Hold:** platform evidence missing; `course_url` null |
+| 118573E Diploma ECEC | CRICOS total 17,000 only | Total 17,000, no annual | A$18,070 | 49 weeks, so the whole course is about one year; basis still to confirm (total) | **Hold:** platform evidence missing |
+| 119576E Cert III ECEC | 2026 "annual" 12,500 (`9e67a482-9b81-4ca2-a120-ff4e6524bdb0`, page reading); CRICOS 12,500 | 2026 12,500 on all three | A$13,750 (2027 guide) | 49 weeks, whole course: a 2027 **total** row | **Hold:** platform evidence missing. Add 2027; keep the 2026 row |
+
+**Next action:**
+1. S1-Data-Gaps (or the DOT receipt route) registers the two PDFs as platform evidence, with their hashes.
+2. The same proposals then go through the S1-Build route; the standard-route fee is chosen by programme code, never by the lowest price per CRICOS code.
+3. S2-Intakes keeps February and July only.
+
+### 9.4 Summary for DW-08
+
+| Item | Courses | Qualified | Blocker |
+|---|---|---|---|
+| VU year mislabel | 10 | **10 of 10 qualified** (source year, currency, basis, load and consumers proved from stored evidence) | Correction route (S1-Build proposal) |
+| ACAP new edition | 4 | 0: year not printed; MBA load conflict | Dated schedule (S1-Data-Gaps) |
+| TAFE NSW 2027 guide | 3 | 0: owner proof only | Platform evidence registration (S1-Data-Gaps or DOT) |
