@@ -55,7 +55,7 @@ flowchart LR
 
 **Lesson:** evidence, interpretation, admission and publication are distinct outcomes. A source capture or model answer is not a canonical fact. Layers remain useful as provenance and decision stages; not every record needs to pass through four independent systems.
 
-Evidence: [21 August governed operations console](https://github.com/msinghbs-ai/Coursefinder-Pilot/commit/848e302b19186cb0a751f74f23f06a244c5b0b2d), [Layer 3 interpreter](https://github.com/msinghbs-ai/Coursefinder-Pilot/commit/d71f0ec236358eeae858007c682424c798c23eb6), [candidate-bound tuition validation #99](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/99), [September governance entry](../../PROJECT_INSTRUCTIONS.md).
+Evidence: [21 August governed operations console](https://github.com/msinghbs-ai/Coursefinder-Pilot/commit/848e302b19186cb0a751f74f23f06a244c5b0b2d), [Layer 3 interpreter](https://github.com/msinghbs-ai/Coursefinder-Pilot/commit/d71f0ec236358eeae858007c682424c798c23eb6), [candidate-bound tuition validation #99](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/99), [September governance entry](../../../PROJECT_INSTRUCTIONS.md).
 
 ## v3.0 — Multi-country identity and quality gates (1–20 October 2026)
 
