@@ -30,6 +30,44 @@ The route needs no admin commit, pull request or CI (SS-Programme-Control 28 Nov
 
 The source and hash are written to the writer's log (`by`). The writer, the submitter and content keys, the proof on stored copies and every decision are the same as the admin-commit route. The admin-commit route still works.
 
+## Governed intake connector (s1386, 29 Nov 2026)
+
+The routine route for every authorised data producer. It needs no GitHub dispatch, no admin commit and no S1-Build step
+(Platform Admin, PC-20261129-GOVERNED-INTAKE-CONNECTOR, globalED PIM v7.0).
+
+1. **Capability.** The Platform Admin issues the producer a capability with
+   `public.admin_data_intake_capability_issue_v2(submitter, country, provider_id, domains, course_ids, package, any_package, hours, reason)`:
+   - the producer must be listed in the setting `data_intake.producers`;
+   - the provider must be in that country;
+   - domains are `aer` and/or `scholarship`;
+   - claimed courses are optional and must be the provider's own;
+   - at most `data_intake.capability_max_hours`.
+
+   The token is shown once; only its SHA-256 is kept. It is revoked at once with `public.admin_data_intake_capability_revoke_v1`.
+2. **Endpoint.** The producer calls the existing `dot-intake` function with `?cap=<token>` or the header `x-intake-capability`. Use either:
+   - HTTP: `action` = `preview`, `upload`, `finalise` or `status`;
+   - MCP (JSON-RPC 2.0): tools `preview_package`, `upload_original`, `submit_package` and `package_status`.
+
+   A many-package capability names each package `<package>.<name>`, for example `s3-aer.au-20261130-b01`.
+3. **Preview** runs every check and the structured intake writer in a rolled-back sub-transaction; nothing is stored. It reports, per candidate:
+   - received, duplicate or refused;
+   - a manual lock;
+   - active rows;
+   - the bound page.
+4. **Submit** (upload every original, then finalise the READY manifest) returns the **receipt**. The same manifest again returns the same receipt; a changed manifest needs a new package.
+5. **Status** gives the package state and each candidate's proof and admission outcome, with its Layer 4 item and rows. Quotes come back raw (`quotes`) with `quote_text` beside them: HTML entities decoded to plain text.
+
+The database enforces the scope on every call. Each of these is held or refused before anything is stored:
+- a call outside the producer, provider, package prefix, domain or claimed courses;
+- an unsupported domain;
+- another provider's candidate;
+- a hash or path mismatch;
+- an expired or revoked capability.
+
+Proof on the platform's stored copies, locks, the admission rules and Layer 4 are those of structured intake (s1321). Admin screens show entry quotes decoded; the stored quote stays exactly as printed.
+
+Other fields (English language, tuition, intakes) are not intake domains yet. Each has its own writer and admission rules. A domain is added only when its existing writer can take a proved candidate with the same guarantees.
+
 ## Candidate contract (s1321)
 
 | Field | Rule |
