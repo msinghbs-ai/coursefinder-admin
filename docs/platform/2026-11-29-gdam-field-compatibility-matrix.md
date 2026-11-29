@@ -100,6 +100,23 @@ The token is never written to GitHub, M3, Drive or a log.
    - Revoking any capability of the chain stops all of it.
    - Window, overlap, life and provider limit are settings on Settings › Pipeline settings (Services & limits).
 
+### Producer transport check (30 Nov 2026, PC-20261130-GDAM-UNBLOCK) — blocked, decision needed
+
+Step 3 above assumed the producer's client can keep the capability as a secret and replace it on each rotation. The intended first producer, S3-AER-ChatGPT, runs in ChatGPT, and ChatGPT cannot do that:
+
+- ChatGPT connectors support only OAuth, no authentication, or a mix of the two. A connector cannot send a custom header, so `x-intake-capability` cannot be used.
+- The only other way is a `?cap=` connector address. That puts the token into the connector address itself, which Supabase and proxy request logs can record. Every rotation (`rotate_access`, at most 48 hours a capability) would also need a person to edit the address by hand. This breaks "never in a log" and "without Platform Admin intervention for every batch".
+- dot-intake v0.6.0 itself works: `initialize`, `tools/list` and `rotate_access` behave as designed. The gap is the producer's transport, not the server.
+- No capability was issued, no token left the SQL editor, and nothing was received. There is no first producer receipt yet.
+
+**Options for the Platform Admin** (no new permission, scheduler or pipeline is built until one is chosen):
+
+| Option | What it takes | Effect |
+|---|---|---|
+| 1 (recommended) | The producer works from a client that can hold a rotating secret and send a header (Claude Code, or a script with a secret store) | Works with the existing v3 capability and `rotate_access` unchanged |
+| 2 | An OAuth 2.1 front for `dot-intake` (authorisation code with PKCE) that maps a signed-in producer to its v3 capability scope | Engineering and security release with Platform Admin approval; ChatGPT then works natively |
+| 3 (not recommended) | A `?cap=` address in the ChatGPT connector, re-issued by hand within each 48-hour window | Token in the address and logs; manual work every rotation |
+
 ## Qualification evidence (rolled back, 29 Nov 2026: probe runs to 46263856579, release rehearsal 46263964070)
 
 | Case | Result |
