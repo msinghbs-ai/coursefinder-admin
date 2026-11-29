@@ -271,3 +271,90 @@ On each VU page, the international audience is stated: "As an international stud
 - Chisholm: 4 amounts.
 - All wait on S1-Build's proposal route (no proposal function live, 0 pending Layer 4 tuition items) and the default-year decision.
 - Portal/API year discrepancy: section 5 (542 courses differ today).
+
+---
+
+## 8. DW-07 currency-neutral fee writers: acceptance check, 29 Nov 2026, 15:40 AEDT
+
+Read-only, US$0 (2 more $0 page fetches). s1357 is live as migration `20261201150000` (`cf247_s1357_fee_writer_currency_country_neutral`).
+
+### 8.1 Writers (live definitions)
+
+**Resolver** `security.fee_currency_resolve_v1` (md5 `2fb2f9a0`), called live:
+
+| Input | Result |
+|---|---|
+| AU provider | AUD |
+| NZ provider | NZD |
+| CA provider | CAD |
+| AU provider with `gbp` | GBP |
+| AU provider with `XYZ` | null |
+| No provider, no code | null |
+
+**Writers that use it.** In each, the only `'AUD'` literal is an explicit-currency hint, applied when the page text itself says AUD or A$.
+
+| Writer | md5 |
+|---|---|
+| `provider_rule_admit_v1` | `08e8b061` |
+| `fee_rule_run_v1` | `c174698d` |
+| `provider_basis_rule_admit_v1` | `574578dc` |
+| `svc_coursefacts_apply_record` | `6dc97d1f` |
+| `adapter_overwrite_v1` | `c7504120` |
+| `layer4_tuition_apply_impl` | `83e3c962` |
+
+**Writers that hold an unknown currency without the resolver:**
+- `layer3_tuition_admit_assumed_annual_v1` (`3320c041`) holds a null or inactive code.
+- `layer3_tuition_admit_validated_v1` (`16667c6a`) holds an unseeded or disallowed code.
+- `coverage_apply_course_v1` (`66dbfd07`) rejects a currency that differs from the country's.
+
+**Residual fixed AUD, outside the s1357 writer set (for S1-Build, not this lane):**
+- `svc_layer1_apply_course_regulatory_facts` (`eb7f2b9c`) writes `'AUD'` for CRICOS registered totals. That is correct for the AU register, but the writer is not country-neutral if it is reused.
+- `admin_course_edit` `set_tuition` (`41c45e09`) still falls back to `'AUD'` after the provider-country currency. This is already in S1-Build's tuition and currency spec.
+- The Layer 3 hold message still says "Australian or New Zealand dollars".
+
+### 8.2 Stored data
+
+- All 193,201 fee rows for AU, NZ and CA (any status) have **0 null currencies and 0 currencies other than the country default**.
+- Active rows: AU 90,660, NZ 1,656, CA 752.
+- No NZD or CAD row was overwritten.
+
+### 8.3 Writes since the s1357 deploy (from 28 Nov 2026, 20:40 AEDT)
+
+There are 3 active rows and 76 unverified rows. All are AUD and correct for AU.
+
+| Course | Fee row | Writer | Stored | Source evidence | Source amount, currency, basis and year | Website v3 = Zoho v3 | Portal | Result |
+|---|---|---|---|---|---|---|---|---|
+| Sydney 016237C BSc/LLB | `616fe873-965f-476a-a1e3-8750a67c930d` | AI fee reader | 2027 AUD 59,100 annual | `954af3d5-a357-491e-81aa-77ae0214e692` (`17ecd1ad…`, 28 Nov) | "2027 tuition fees AUD$59,100 … indicative annual tuition fee (per calendar year)" | 2027 AUD 59,100 | 2027 59,100 (card 59,100) | **PASS** (the page says *indicative* annual; stored as `annual`, a DW-08 basis-label point) |
+| Sydney 006441D BA/LLB | `583fca64-8a69-4eee-8fd8-a3b60a87949c` | AI fee reader | 2027 AUD 59,100 annual | `528173c7-5401-45fd-b10e-e89ed0a1eeef` (`fcdca35b…`, 28 Nov) | same wording, 2027, AUD | 2027 AUD 59,100 | 2027 59,100 (card 59,100) | **PASS on fee.** Separate gap: `catalogue.courses.course_url` is null while the coverage page is bound |
+| WSU 0101782 Master of Laws | `052451c2-48c0-481a-ac32-1d198850ba34` | adapter overwrite | 2027 AUD 41,304 annual | `31476cda-5758-4598-abca-8a78d6a3badc` (`2f233f21…`, 28 Nov) | Stored context: "adapter pattern: 41,304" (no year). The live default view shows only the domestic fee | 2027 AUD 41,304 | **2026 39,337** | **Currency PASS.** Edition not proved (year assigned, not quoted); consumer parity **FAIL** (dual-year rule, DW-08, decision pending) |
+
+The 76 unverified rows (UNE 75, TAFE Queensland 1) are held 2026 adapter readings. Consumers do not serve them, and every one is AUD.
+
+### 8.4 Verdict
+
+| DW-07 criterion | Result |
+|---|---|
+| No AUD default in the writers; currency is explicit or comes from the provider's country | **PASS** |
+| Unknown currency is held | **PASS** at function level (resolver returns null; writers hold it). 0 live occurrences since deploy, so no production event to show |
+| Cross-currency retained | **PASS** (0 rows outside the country currency; NZD and CAD intact) |
+| AU writes after deploy: amount, currency and canonical storage | **PASS** (3 of 3 active writes; 76 held rows correct) |
+| Source edition and basis | Sydney 2 of 2 **PASS**; WSU 0101782 **OPEN** (year not quoted) |
+| Website, Zoho and Portal consistency | Sydney 2 of 2 **PASS**; WSU 0101782 **FAIL**, from the protected default-year rule (DW-08), not from currency |
+| NZ and CA runtime writes | **OPEN.** No NZ or CA fee written since deploy. Passed to S2-RM-Design (query in 8.5) |
+
+**DW-07 overall: PASS for AU currency-neutral writing.** Final DW-07 acceptance waits on one NZ or CA post-deploy write (S2-RM-Design). The WSU parity failure belongs to DW-08 and the Platform Admin's default-year decision.
+
+### 8.5 Query for S2-RM-Design (NZ and CA)
+
+Run it read-only and repeat the 8.3 checks per row:
+
+```sql
+select co.iso_alpha2, f.id, c.course_code, f.fee_year, f.amount, f.currency_code, f.basis, f.status, f.evidence_id, f.updated_at
+from catalogue.course_fees f
+join catalogue.courses c on c.id = f.course_id
+join catalogue.providers p on p.id = c.provider_id
+join ref.countries co on co.id = p.country_id
+where co.iso_alpha2 in ('NZ','CA') and f.updated_at >= '2026-11-28 09:40:00+00';
+```
+
+At 15:40 AEDT it returns 0 rows.
