@@ -68,6 +68,24 @@ Proof on the platform's stored copies, locks, the admission rules and Layer 4 ar
 
 Other fields (English language, tuition, intakes) are not intake domains yet. Each has its own writer and admission rules. A domain is added only when its existing writer can take a proved candidate with the same guarantees.
 
+## Autonomous admission across fields (s1388, 29 Nov 2026)
+
+GDAM admits through each field's existing writer. A candidate proved on the course's bound stored page is handed to that writer under its own extractor (`gdam-<producer>-<item>`). The writer admits it, or raises its own Layer 4 exception, or holds it with its reason. There is no extra approval step.
+
+| Domain | Facts | Writer |
+|---|---|---|
+| `aer` | as s1321; add `complete: false` only when other printed routes are left out | structured intake proposal and AER machine rules |
+| `english` | `test` (ielts, toefl_ibt, pte, oet, celpip, cambridge), `overall` (number) or OET `grade`, optional `components`; or `tests: [ ... ]` with an optional `proof` index each | `security.elr_det_record_v1` |
+| `fee` | `amount`, `currency` (ISO 4217), `basis` (annual, total, per_semester and the like), `audience: international`, optional `fee_year`; amount and year printed in the quote | `security.fid_det_record_v1` |
+| `intake` | `months` (English month names), optional `year`; printed in the quote | `security.fid_det_record_v1` |
+| `deadline` | `date` (YYYY-MM-DD) or `rolling: true`, optional `intake_hint` | `security.fid_det_record_v1` |
+| `scholarship` | as s1321 (proved and held for the scholarship writers) | none yet |
+
+- **Release.** A domain is admitted automatically once it is released on Settings › Pipeline settings (`structured_intake.released_domains`). Until then its candidates are received and kept.
+- **One-time step.** First the Platform Admin runs the one-time schema step `docs/paste/PASTE-S1388-GDAM-DOMAINS.sql`.
+- **Producer access.** `public.admin_data_intake_capability_issue_v3` issues one capability for the producer's providers in one country, with a package prefix. The holder rotates it with the MCP tool `rotate_access`, or the HTTP `action=rotate`, before it expires. Each call names `provider_id`.
+- **Data Delivery.** The GDAM block on Layer 2 › Operations shows each domain's records: received, waiting for qualification, verifying, validated, admitted, published, Layer 4 exception, held and rejected. It also shows producer access and the recent records. The Catalogue's "last admitted" lists GDAM admissions.
+
 ## Candidate contract (s1321)
 
 | Field | Rule |

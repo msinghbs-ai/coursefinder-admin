@@ -1,74 +1,129 @@
 # GDAM field compatibility matrix (PC-20261129-GDAM-FULL-FIELD-EXPANSION)
 
-S1-Build, 29 Nov 2026 23:25 AEDT, under globalED PIM v7.0. Read from the live database (`fxcwkweaxjtknorudmwp`, migration head `20261201213000`).
+S1-Build, 29 Nov 2026, under globalED PIM v7.0. First issue 23:25 AEDT. Revised 23:55 AEDT for the Platform Admin's 23:24 and 23:27 directions and Pilot s1388. Read from the live database (`fxcwkweaxjtknorudmwp`).
 
 ## Purpose
 
-GDAM (governed data admission, s1386) is the one producer route: a scoped capability, the `dot-intake` endpoint and MCP tools, private staging, the structured intake writer (`security.structured_intake_submit_v1`), quote proof on stored copies (`security.structured_intake_record_v1`) and the existing admission rules. This matrix shows, for every active field in `pipeline.field_register` (24 fields), which existing writer owns it and what GDAM may do with it. It is the build order for the minimal typed adapters.
+GDAM (governed data admission) is the autonomous admission route for authorised producers. It is not an extra approval layer:
 
-## How GDAM stands today
+1. A producer submits candidates with quotes.
+2. Each quote is proved on the platform's stored copy of the course page.
+3. The field's existing writer admits the value when its own rules pass: identity, bound page, value in the quote, edition, applicability, manual locks and no overwrite.
+4. Layer 4 receives only genuine exceptions and protected decisions.
 
-| Item | Live state |
-|---|---|
-| Domains the writer accepts | `aer`, `scholarship` (closed list in `structured_intake_submit_v1`) |
-| Structured intake items | AER: 17 proposed, 4 compared, 3 held, 2 rejected. Scholarship: 5 held (proved, waiting for the scholarship writers) |
-| Live producer capabilities | 0 (the acceptance capability was revoked) |
-| Any other domain | Refused by the endpoint with `HELD:UNSUPPORTED_DOMAIN` |
+This matrix covers every tracked field: the 24 fields in `pipeline.field_register` plus the 14 further fields in `pipeline.tracked_fields`, 38 in all. For each it names the existing writer and what GDAM may do with it.
 
 ## Route classes
 
 | Class | Meaning |
 |---|---|
-| **A. Supported admission** | GDAM hands a proven candidate to the field's existing writer, which applies its own gates (identity, lock, Layer 4, no overwrite) and admits or proposes. |
-| **B. Adapter needed** | An existing writer owns the field and can take GDAM input. A small typed adapter maps the candidate to the writer's input. At most a small, md5-guarded writer extension. |
-| **C. Evidence only** | GDAM may supply a source page or a quote as evidence. The value itself stays with its existing owner (a pinned cascade or a binder). GDAM never writes the value. |
-| **D. Protected** | Regulator-owned or protected decision. GDAM is refused. |
+| **A. Admitted through GDAM** | A proven candidate goes to the field's existing writer, which admits it or raises its own exception. |
+| **A-held. Built, waiting for release** | The adapter is live and qualified in rehearsal. Candidates are received and kept until the Platform Admin releases the domain. Then they are admitted automatically. |
+| **B. Adapter still to build** | An existing writer owns the field and can take GDAM input through a small typed adapter. |
+| **C. Evidence only** | GDAM may supply a source page. The value stays with its existing owner (a pinned cascade or a binder). |
+| **D. Protected** | A regulator-owned value or a protected decision (a person's approval). GDAM is refused. |
+| **E. Derived** | Computed by the platform from other admitted values. There is nothing for a producer to submit. |
 
-## Matrix
+## Counts
 
-| Priority | Field (`field_register`) | Existing writer | Class | What GDAM does | Minimal change |
-|---|---|---|---|---|---|
-| live | `academic_entry` (AER) | `structured_intake_record_v1` → proposed `course_entry_requirements` + Layer 4 first read, `aer_machine_admit_v1` | A | Preview, submit, receipt, proof, admission | None (s1386) |
-| 1 | `english` (ELR) | `security.elr_det_record_v1(pages, run)`: bound read page, identity for English, value in quote, agreement, completeness, no overwrite, `english` locks, Layer 4 `course_english`, audit sample | B | Proven readings `{key, value, quote, strength}` on the course's bound page go to the writer | The writer stamps every reading `elr-det-v1.0` and promotes on its own gates. A GDAM reading must carry its own extractor (`gdam-elr-v1`) and go to Layer 4 until the domain qualifies. This needs an extractor argument on the writer (default unchanged, md5-guarded) plus a setting `data_intake.elr_promote` (0 until qualified). |
-| 2 | `provider_tuition` (fees) | `security.fid_det_record_v1(run, body)`: quote on page, bound page identity, country currency, complete value, no lock, Layer 4 for fees needing a person (`fid.layer4_per_run`) | B | Proven readings `kind = fee` with amount, currency, basis, year and audience | No writer change: `extractor` comes from the call and `run_id` is nullable with no foreign key. Adapter only. Admission follows the writer's existing per-extractor qualification. |
-| 3 | `intakes` | `fid_det_record_v1` (`kind = intake`); Rule B and the international calendar rule held by the writer and the calendar readers | B | Proven intake months or dates | Adapter only (same as fees) |
-| 3 | `deadline` | `fid_det_record_v1` (`kind = deadline`, dated window settings), `enrich_course_text_record_v1` | B | Proven explicit dates tied to an intake | Adapter only |
-| 4 | `level`, `field_of_study`, `duration`, `delivery`, `campus`, `campus_city`, `international` (course) | Register first (Australia); `enrich_apply_v1` / `enrich_campus_list_apply_v1` through `field_enrich_items` | B | Proven facts as Enrich fields readings | Adapter to the `field_enrich_items` reply shape; register values are never overwritten |
-| 4 | `p_address`, `p_campuses`, `p_website`, `p_contact`, `p_logo` (provider) | Register (Australia), coverage sweep, Enrich fields | C now, B later | Evidence page for the existing reader | None until course fields qualify |
-| 5 | `description` (course) | Pinned cascade, `enrich_course_text_record_v1`, Layer 4 for a provider's first descriptions | C | Source page only; the text stays with the pinned cascade | None |
-| 5 | `p_description` (provider) | `provider_description_machine_admit_v1` (pinned tiers) | C | Source page only | None |
-| 5 | `official_url` (source binding) | `coverage_bind_v2` and the binding tick (s1363) | C | Candidate page as evidence; the binder decides | None |
-| 5 | `p_scholarships` (scholarship lifecycle) | `scholarship_admit_from_provider_page_v1`, `scholarship_readmit_v1`, `scholarship_admission_withdraw_v1` | B | Proved today, held as `HELD:SCHOLARSHIP` | Adapter from a proved candidate to the scholarship page candidates; activation stays with the Platform Admin |
-| — | `registered_tuition` | CRICOS register | D | Refused | None |
-| — | `p_type`, `p_international` | Register and institution type rules (CRICOS, NZQA, IRCC DLI) | D | Refused | None |
+| Set | A | A-held | B | C | D | E | Total |
+|---|---|---|---|---|---|---|---|
+| `field_register` | 1 | 4 | 8 | 8 | 3 | 0 | 24 |
+| Further `tracked_fields` | 0 | 0 | 6 | 0 | 4 | 4 | 14 |
+| **All tracked fields** | **1** | **4** | **14** | **8** | **7** | **4** | **38** |
+
+The first issue gave wrong counts: 1 supported, 7 adapter, 6 evidence only and 3 protected. Those figures added to 17, not 24, because the course attribute and provider attribute rows each hold several fields.
+
+## Matrix: field register (24)
+
+| Field | Existing writer | Class | GDAM domain and state |
+|---|---|---|---|
+| `academic_entry` | Structured intake proposal, then the AER machine rules (`aer_machine_admit_v1`, partial rule s983) | A | `aer`, live. From s1388 a proven submission is the whole read unless the producer states `complete: false`. |
+| `english` | `security.elr_det_record_v1` | A-held | `english`. Extractor `gdam-<producer>-<item>`. The writer's gates apply: bound read page, identity for English, value in the quote, minimum words, agreement, no overwrite, `english` locks, audit sample to Layer 4. |
+| `provider_tuition` | `security.fid_det_record_v1` | A-held | `fee`: international provider tuition only. The amount and fee year must be printed in the quote. The writer applies country currency, annual basis, fee year, tuition identity, `tuition` lock and no overwrite. Other bases go to Layer 4. |
+| `intakes` | `security.fid_det_record_v1` | A-held | `intake`: the months, and the year if stated, must be printed in the quote. The writer applies `intakes` lock, no overwrite, past-year refusal and identity. |
+| `deadline` | `security.fid_det_record_v1` | A-held | `deadline`: full date or rolling. The writer checks that the date and closing words form one clause, that it is tied to one active intake and inside that intake's window, plus lock and no overwrite. |
+| `level`, `field_of_study`, `duration`, `delivery`, `campus`, `campus_city`, `international` (7) | Register first (Australia); `enrich_apply_v1` and `enrich_campus_list_apply_v1` through `field_enrich_items` | B | Next adapter: to the Enrich fields reply shape. A register value is never overwritten. |
+| `p_scholarships` | `scholarship_admit_from_provider_page_v1`, `scholarship_readmit_v1`, `scholarship_admission_withdraw_v1` | B | `scholarship`: proved today and held as `HELD:SCHOLARSHIP`. Next: adapter to the scholarship page candidates. |
+| `description` | Pinned cascade, `enrich_course_text_record_v1` | C | Source page only. |
+| `p_description` | `provider_description_machine_admit_v1` (pinned tiers) | C | Source page only. |
+| `official_url` | `coverage_bind_v2` and the binding tick (s1363) | C | Candidate page as evidence; the binder decides. |
+| `p_website`, `p_address`, `p_campuses`, `p_contact`, `p_logo` (5) | Register (Australia), coverage sweep, Enrich fields | C | Evidence page for the existing reader. These move to B after the course attributes. |
+| `registered_tuition` | CRICOS register | D | Refused |
+| `p_type`, `p_international` | Register and institution type rules (CRICOS, NZQA, IRCC DLI) | D | Refused |
+
+## Matrix: further tracked fields (14)
+
+| Field | Existing writer | Class | Note |
+|---|---|---|---|
+| `p_entry_matrix` | Entry-matrix readers, `aer_matrix_machine_admit_v1` | B | A provider-level AER candidate (scope `provider_minimum`); its adapter comes after the course attributes. |
+| `v3_study_load` | `course_study_load_stage1_v1` (lane disabled) | B | After its own lane is live. |
+| `v3_accreditations` | `provider_accreditation_apply_v1` (lane disabled) | B | After its own lane is live. |
+| `s_award_value`, `s_close_date`, `s_course_links` | Scholarship lifecycle writers | B | Built with the scholarship adapter. |
+| `s_published` | Scholarship publication decision | D | Activation authority stays with the Platform Admin. |
+| `d_editions_published`, `v3_destination` | `destination_import_v1`, edition approval | D | Editions are published with approved terms by a person. |
+| `p_registrations` | Regulator registers | D | Refused |
+| `v3_grade_normalised`, `g_scale_conversions` | `entry_grade_normalise_v1` | E | Derived from admitted entry rows. |
+| `v3_empty_reason` | `course_empty_reason_apply_v1` | E | Derived |
+| `v3_campus_primary` | `campus_primary_apply_v1` | E | Derived from the registered address |
 
 ## Rules every adapter keeps
 
-- One adapter per domain inside the existing record step, not a new writer, queue, job, table or engine.
-- The candidate is proved first, on the course's bound stored page: course active, exact course, course code printed, quote on the bound page.
-- The domain writer then applies its own gates unchanged: edition, country, audience, campus, currency, fee basis, manual locks, Layer 4, G3 and D11.
-- Each domain carries its own extractor label, so admissions are attributed to the producer and the qualified readers stay separate.
-- Each domain is qualified on its own before any of its readings can be admitted without a person. Qualification covers at least two positive fixtures and the negative ones: duplicate, hash mismatch, wrong scope, expired and revoked capability, manual lock, unsupported value, idempotent replay, and rollback.
-- The capability's `domains` list decides which adapters a producer may use. A domain is added to `structured_intake_submit_v1`'s accepted list only in the same change as its adapter.
+- **One route.** Each domain uses one adapter in the existing record step (`security.structured_intake_field_admit_v1`). There is no new writer, queue, job, scheduler or table.
+- **Proof first.** A candidate is proved on the course's bound stored page: the course is active, the scope is the exact course, the course code is printed, and the value quote is on the bound page.
+- **Writer gates unchanged.** The domain writer then applies its own gates: edition, country, audience, campus, currency, fee basis, manual locks, Layer 4, G3 and D11 stay with it.
+- **Producer attribution.** Each candidate carries its own extractor (`gdam-<producer>-<item>`). Admissions are attributed to the producer, and the qualified deterministic readers' records stay separate.
+- **Release after qualification.** Each domain is qualified on its own (positive and negative fixtures, rolled back) before it is released.
 
-## Operationalising the first producer (P0)
+## Producer access (s1388)
 
 The token is never written to GitHub, M3, Drive or a log.
 
-1. The Platform Admin issues the capability in the Supabase SQL editor, so the token appears only on their screen. Scope: producer `s3-aer-chatgpt`, country `AU`, one allocated provider from the RM1 cohort (Admin #1408), domain `aer`, its claimed courses, and a short expiry.
+1. **Once:** the Platform Admin runs the schema step `docs/paste/PASTE-S1388-GDAM-DOMAINS.sql` in the SQL editor. It widens the domain and status lists and changes no data.
+2. **Once per producer:** the Platform Admin issues one capability for the producer's allocated providers in the SQL editor, so the token appears only on their screen. A package prefix is required. The s1386 issue example in the first issue of this document passed `NULL` for the package and is refused (`INVALID_INPUT: country and package`).
 
    ```sql
-   select public.admin_data_intake_capability_issue_v2(
-     's3-aer-chatgpt', 'AU', '<provider_id>'::uuid, array['aer'],
-     array['<course_id>'::uuid], null, true, 24, 'S3 first governed AER package');
+   select public.admin_data_intake_capability_issue_v3(
+     's3-aer-chatgpt', 'AU',
+     array['<provider_id_1>', '<provider_id_2>']::uuid[],   -- the RM1 allocated cohort, one country
+     array['aer', 'english', 'fee', 'intake', 'deadline'],
+     's3-aer-chatgpt.au', 48, 'S3 allocated cohort, governed data admission');
    ```
 
-2. The Platform Admin pastes the token into S3's connector settings (the `dot-intake` MCP URL or its authorisation header).
-3. S3 previews, then submits one genuinely qualified package from its allocated cohort. LCB 109462J is not replayed. The three UWA ATAR candidates stay held, outside the allocation.
-4. S1-Build verifies the preview, receipt, proof, admission and consumer readback, then revokes or lets the capability expire.
+3. The Platform Admin installs the token once in the producer's connector (the `dot-intake` MCP URL `?cap=` or the `x-intake-capability` header).
+4. **From then on the producer works alone:**
+   - Each package is named `s3-aer-chatgpt.au.<batch>` and each call names its `provider_id`.
+   - The producer's assistant calls `rotate_access` within 12 hours of expiry. It gets a new token once, and the old token overlaps for 2 hours.
+   - The chain lasts up to 90 days from the first issue.
+   - Revoking any capability of the chain stops all of it.
+   - Window, overlap, life and provider limit are settings on Settings › Pipeline settings (Services & limits).
 
-## Exact next action
+## Qualification evidence (rolled back, 29 Nov 2026: probe runs to 46263856579, release rehearsal 46263964070)
 
-1. Build the ELR adapter: the extractor argument on `elr_det_record_v1` (md5-guarded, default unchanged), `data_intake.elr_promote` = 0, `english` added to the accepted domains, and the dispatch in the record step.
-2. Qualify it on two TAFE NSW or allocated-cohort courses whose bound pages print an IELTS value, plus the negative fixtures. Rehearse rolled back, then release.
-3. Then build the fee, intake and deadline adapter on `fid_det_record_v1` (no writer change).
+| Case | Result |
+|---|---|
+| English, 117024J, "IELTS 6.0 or equivalent" (existing row removed inside the rehearsal) | Admitted by `elr_det_record_v1` under the GDAM extractor |
+| English, 114033K, course already holds an English row | Held: no overwrite |
+| English, scope `provider_wide` | Held: `HELD:SCOPE` |
+| Fee, WK2374, "$9,561 per year", 2027 | Admitted by `fid_det_record_v1` |
+| Fee, wrong amount | Held: `HELD:VALUE_NOT_IN_QUOTE` |
+| Fee, domestic audience | Refused at submission |
+| Intake, WK2374, Feb and Jul 2027 | Admitted (2 intakes) |
+| Deadline, 030053E, 13 Nov 2026 | Held by the writer: a deadline is already held |
+| Unknown domain | Refused |
+| New domain before the schema step | Refused with the schema-step reason |
+| Before release | Received and not leased (0) |
+| Duplicate resubmission | 7 duplicates |
+| Multi-provider gate | Opens with 2 providers; a provider outside the scope gets `HELD:PROVIDER_OUT_OF_SCOPE` |
+| Rotation | Too early refused; inside the window rotated (new 68-character token, old token 2 h overlap); a second rotation refused; the new token opens the gate; revoking the root stops the new token; no token in the audit |
+| Catalogue ledger | GDAM admissions listed (3) |
+| Side effects | No new Layer 4 item; locks unchanged |
+
+The verifier step (quote on the stored copy) was qualified in s1386 and was simulated here with each fixture's own bound-page evidence. A positive deadline fixture is still to qualify. The deadline domain should be released only after one passes.
+
+## Exact next actions
+
+1. The Platform Admin runs `PASTE-S1388-GDAM-DOMAINS.sql`, then releases `english`, `fee` and `intake` on Settings (`structured_intake.released_domains`), with this qualification as the reason. `deadline` follows after its positive fixture.
+2. The Platform Admin issues the S3 capability for the RM1 cohort (example above) and installs the token in S3's connector.
+3. S1-Build verifies S3's first package end to end: preview, receipt, proof, admission, Data Delivery and consumer readback.
+4. S1-Build builds the course attribute adapter next (`field_enrich_items`), then scholarships, then provider attributes and `p_entry_matrix`.
