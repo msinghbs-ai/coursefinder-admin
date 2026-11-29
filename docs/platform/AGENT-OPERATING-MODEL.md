@@ -298,6 +298,13 @@ Before escalating:
 4. **No orphaned work after a job fails.** A terminal job failure (deadlock, time-out) must not leave its items queued or leased with no runner. They are settled, released to the next job or raised as an integration issue in the same cycle, never left silent.
 5. **Paid answers are recovered before re-asking.** An AI answer already received and stored is replayed through the recording route before the item is asked again (the existing replay), consistent with the cost discipline above.
 
+## Architecture name, version and design authority (Platform Admin, 29 Nov 2026)
+
+- **globalED PIM** is the internal architecture name. StudySearch stays the product and consumer brand; repository, schema, API and technical names are unchanged.
+- The approved baseline is **v6.0** (Master Plan §6, 25 Nov 2026). The current target refinement is **v7.0** (29 Nov 2026). Its history v1.0 to v7.0, diagrams and original PDF are in [`docs/platform/globaled-pim/README.md`](globaled-pim/README.md). v7.0 is a target, not accepted production, and changes no existing authority, acceptance or lane boundary.
+- **Design authority is this repository.** Every substantive design document, diagram and decision is written here first. M3 and Drive copies are coordination mirrors that link to it; they are never the design source, and no competing copy is made.
+- A material refinement is a v7.x entry in that document; the next major version follows only an approved architectural change.
+
 ## Production architecture baseline for handover (19 Nov 2026)
 
 Measured read only on production at 11:05 AEDT on 19 Nov 2026, and on Pilot main `dae62317` (release v2.16.50 live). The figures are a dated observation. For anything newer, the live system and `docs/CURRENT-STATE.md` win. The canonical rules stay where they are (Pilot `CLAUDE.md`, the runbooks named below); this section only points to them.
