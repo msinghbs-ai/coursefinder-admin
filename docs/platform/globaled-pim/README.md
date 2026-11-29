@@ -183,6 +183,23 @@ flowchart TB
 
 Evidence: [DR-19 record journey](../2026-11-26-dr19-record-journey-and-diagnosis-design.md), [autonomous reader lifecycle](../2026-11-27-autonomous-pim-reader-lifecycle.md), [country-neutral identity/fees](../2026-11-28-s1-rm-design-country-neutral-identity-and-fee-grain-review.md), [runtime-first mandate](https://github.com/msinghbs-ai/coursefinder-admin/pull/1293#issuecomment-7233800516), [parallel delivery](https://github.com/msinghbs-ai/coursefinder-admin/pull/1293#issuecomment-7249238071), [manual-lock qualification decision](https://github.com/msinghbs-ai/coursefinder-admin/pull/1293#issuecomment-7249754404), [slice closure](https://github.com/msinghbs-ai/coursefinder-admin/pull/1293#issuecomment-7250282299), [verified design checkpoint](https://github.com/msinghbs-ai/coursefinder-admin/pull/1293#issuecomment-7250240360).
 
+### v7.0 runtime efficiency: change-driven processing (30 November 2026)
+
+```mermaid
+flowchart LR
+  IN[Inputs change: evidence, pages, queues, canonical rows] --> FP[Cheap input fingerprint]
+  FP --> GATE{Change gate<br/>job_change_gates}
+  GATE -->|unchanged since a run with no work,<br/>inside the recheck time| SKIP[Skip the run]
+  GATE -->|changed, or work found last run,<br/>or recheck due| RUN[Run the existing step]
+  RUN --> DIFF[Write only rows whose content moves]
+  DIFF --> C[Canonical and search records]
+  C --> P[Website, Zoho and Portal delivery]
+  RUN --> REC[Record yield and fingerprint]
+  REC --> GATE
+```
+
+Background steps keep their existing schedules, writers and queues. A step that found no work waits until one of its inputs changes, with a recheck time (a setting) as the safety net. Writers write only rows whose content moves. This is one shared gate and one rule, not a second scheduler or queue. Release 1 is s1395; the measured assessment and the phases are in [the resource optimisation plan](../2026-11-30-supabase-resource-optimisation-plan.md).
+
 ## Lessons that steer future design
 
 | Historical lesson | Retained principle | Evidence of success |
