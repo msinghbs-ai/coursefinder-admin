@@ -188,3 +188,86 @@ Pilot acceptance criteria to approve with the manifest:
 - **Fee years:** "year stated" is a text check on the source URL and notes, not a re-read of the evidence.
 
 HANDOVER: calling SS-Programme-Control · responding S1-RM-Design · actual Claude Code, Opus 5.5, effort not exposed · next destination: Platform Admin via SS-Programme-Control (approve or amend the 5-course manifest and choose Cycle B reads; default fee-year rule A or B with the evidence in section 5) · S1-Build (rollback path is not lock-only; fee selector) · fee domain owners (14 lower-2027 rows, Swinburne 098493G audience) · return to S1-RM-Design · Finished: 29 Nov 2026, 14:55 AEDT
+
+---
+
+## 7. Addendum, 29 Nov 2026, 15:20 AEDT: pilot re-ordered to the VU nominations (`PC-20261129-ML-PILOT-PRECHECK`, #1293 comment 7250084652)
+
+The Platform Admin's assignment (14:42) prioritises VU 111080E, 119224G and 117293K, and holds 095618B and 113245F (shared URL `…/advanced-diploma-of-hospitality-management-sit60322/international`) pending identity proof. Read-only, US$0 (3 more $0 public page fetches). Locks still 7,588.
+
+### 7.1 Revised manifest: 5 qualified AU courses (qualification only; no release)
+
+The three VU courses share these facts:
+- Provider `bac82321-ded7-4e10-a71d-b18f3ae4d1c7`.
+- Lock pair `course_url` and `official_url`, mode `value`, set 2026-10-05 03:51:28.779141 UTC by `63ba56cb-48d4-4169-98c2-7c4d1f72925b`.
+- Original intent C1: "Bind the course to the international view of its own page (/international): international fee, start dates, delivery and IELTS".
+- Basis `manual`; read 2 Nov 2026, HTTP 200, Firecrawl; identity proved by CRICOS code; evidence source URL equals the bound URL.
+- No page rejection or page block; no other course shares the URL.
+- One pending Layer 4 item each, field `course_entry_first_read` (an AER first read, created 20 Nov). No pilot writer acts on this item type.
+
+| # | Course | Course ID | Audit row | Bound URL (= canonical, all 3 consumers) | Page evidence ID · content hash · text SHA | Live quote today ($0 fetch) | Negative case |
+|---|---|---|---|---|---|---|---|
+| 1 | VU 117293K Bachelor of Architectural Design | `4e251295-3345-4698-b78c-c207c2e06506` | 258 | `https://www.vu.edu.au/courses/bachelor-of-architectural-design-nbad/international` | `b875a532-f4d0-41b8-82a9-33577b702629` · `8edc05b3c84d0a23…d327d159` · `6a554ac3…09943` | "CRICOS:117293K"; "Fees for full-time international student (2027): AU$19,500 per semester" | Domestic page `…/bachelor-of-architectural-design-nbad` inactive |
+| 2 | VU 111080E Bachelor of Accounting | `2e590dfa-9639-4c06-a8be-a6f00d778dc8` | 256 | `https://www.vu.edu.au/courses/bachelor-of-accounting-bbaq/international` | `1ad32e2e-9dd4-4612-bfa1-d7a200939c5e` · `5aa5b22f1946f355…a339a895355`… · `1452e6da…6fe04e` | "CRICOS:111080E"; "(2027): AU$19,500 per semester" | Domestic page inactive |
+| 3 | VU 119224G Bachelor of Applied Music | `35f40d4b-c767-4054-b743-376d52a37861` | 257 | `https://www.vu.edu.au/courses/bachelor-of-applied-music-abam/international` | `d53474fd-083f-4b43-96f1-a8ed06e7d86e` · `a7dc32981fd28748…ddfd71f9` · `f5eb624b…82076` | "CRICOS:119224G"; "(2027): AU$16,200 per semester" | Domestic page inactive |
+| 4 | ANU 086219C | as section 4 row 1 | | | | | |
+| 5 | Builders Academy 104878C | as section 4 row 2 | | | | | |
+
+On each VU page, the international audience is stated: "As an international student at Victoria University…".
+
+**Consumer baseline (15:10 AEDT).** Website v3, Zoho v3 and Portal give the same URL for all three. Website v3 tuition equals Zoho v3 tuition.
+
+| Course | Tuition served (Website and Zoho) | Portal | md5 Website · Zoho · Portal |
+|---|---|---|---|
+| 117293K | 2027 AUD 39,000 indicative_annual | 39,000, no year | `232ececc…` · `3f14fcb8…` · `e3c5302e…` |
+| 111080E | 2027 AUD 35,000 indicative_annual (**wrong, see 7.2**) | 35,000, no year | `1801ec94…` · `9361ac16…` · `f5f289a6…` |
+| 119224G | 2027 AUD 31,200 indicative_annual (**wrong, see 7.2**) | 31,200, no year | `a32d60e3…` · `5719ed55…` · `66e6fcfb…` |
+
+**Release, rollback, writers and the two-cycle plan:** as sections 4.2 and 4.3. The next unattended page read is 31 Jan 2027 for all three VU courses.
+
+**Reserves:** Monash 120433K, La Trobe 113571C and La Trobe 054041M. They are qualified on stored evidence, but their live pages blocked the $0 fetch.
+
+**Held:**
+- 095618B and 113245F: shared URL, as Programme Control directed.
+- Swinburne 098493G, WSU 040992A, VU 107823E, Gordon 109312A and AIM 118156M: reasons in section 4.4.
+
+**Condition for 111080E and 119224G:** correct their fee first (7.2), or exclude tuition from the pilot's parity measure. The URL lock does not cover tuition, and a release does not change the fee.
+
+### 7.2 Wrong data: 10 VU courses serve the 2026 semester rate as their 2027 fee
+
+- **What is wrong:** each course's only active international provider fee row is labelled 2027 `indicative_annual`, but its amount is 2 × the **2026** per-semester rate.
+- **Evidence:**
+  - The stored page evidence (2 Nov captures), read by the platform's own reader, holds both lines on every page, for example: "(2027): AU$19,500 per semester … (2026): AU$17,500 per semester".
+  - The rows were written on 26 Oct by the AI fee reader from 5 Oct captures. Their notes say "yearly estimate from <2026 rate> per term x full-time load".
+- **Scope:** across VU, 49 active courses carry a 2027 semester quote. 36 are correct and 10 are wrong. All 10 equal the 2026 rate exactly. None of the 10 has a tuition lock.
+- **Consumers:** Website v3, Zoho v3 and Portal all serve the wrong amount.
+
+| Course | Fee row | Held (2027) | Correct 2027 (2 × semester) | 2026 history (2 × semester) | Page evidence |
+|---|---|---|---|---|---|
+| 071997F Bachelor of Information Technology | `56b1f1fc-a80d-4bc8-b276-b293fa6cfea2` | 36,800 | 39,000 | 36,800 | `41f4cdb2-80f1-4ac3-90ad-7e2c5030819c` |
+| 083306F Master of Project Management | `1e7fb728-25fd-4a41-bed3-eb934caeaa73` | 38,200 | 40,500 | 38,200 | `e3aecbe4-2557-42a8-b1bd-ca367582f72d` |
+| 083310K Master of Education | `98b459a4-bba7-4aa2-9544-598211355de4` | 33,800 | 35,500 | 33,800 | `8bb1196b-6b29-4e9d-a970-5a38a1d32f97` |
+| 096869G Bachelor of Early Childhood Education | `607a55a1-a989-4b8c-a334-13269274fcf2` | 33,800 | 35,500 | 33,800 | `c6af7114-4e11-4644-940c-f6462d32b154` |
+| 103256H Master of Business Analytics | `a041dc81-870c-4cb2-8fca-73b4721e0d30` | 38,200 | 40,500 | 38,200 | `cdcb3999-fff9-429e-9877-96b4947bb322` |
+| 103891C Bachelor of Cyber Security | `2615f906-0a20-4027-8816-06ff0a0f0e3e` | 36,800 | 39,000 | 36,800 | `54f90af6-76b2-434d-9f9f-ec90e8fe04b1` |
+| 108667D Bachelor of Data Science | `14b28dfd-fc36-4c5a-9a34-4b084a202afa` | 36,800 | 39,000 | 36,800 | `6c9d2359-b0b1-47bf-89e8-d64484947052` |
+| 111080E Bachelor of Accounting | `8ecfaa95-1643-48f4-b17b-1dc73169d9e8` | 35,000 | 39,000 | 35,000 | `1ad32e2e-9dd4-4612-bfa1-d7a200939c5e` |
+| 116632D Master of Construction Management | `a7e590c7-cee2-4394-80cc-5f34de10e22d` | 38,200 | 40,500 | 38,200 | `b2a62fea-c6fe-4f45-bcce-c3359c904bd3` |
+| 119224G Bachelor of Applied Music | `51de53b3-c48f-447d-bf50-369e2d542882` | 31,200 | 32,400 | 31,200 | `d53474fd-083f-4b43-96f1-a8ed06e7d86e` |
+
+- **Not corrected:**
+  - No authorised route exists in this lane. The Layer 4 tuition proposal path is S1-Build's and still `HELD:NO_UI_ROUTE` (no proposal function is live).
+  - `set_tuition` is destructive and would add a tuition lock.
+  - The VU semester-to-annual convention (2 semesters full-time) is the reader's existing rule, applied unchanged here.
+- **Next executable action:**
+  - S1-Build: correct the 10 rows through the proposal route once it is live. Alternatively, S2-Build: qualify the reader's year selection, because the AI fee reader picked the 2026 line.
+  - Then RM1 reads back all three consumers.
+  - The Platform Admin's default-year decision does not affect these rows: each course holds only one year.
+
+### 7.3 Unchanged since 13:28 (blocked, no new evidence)
+
+- CQU 084516K: still 2026 AUD 36,720.
+- VU 115486F: no provider fee row; served on the regulator total.
+- Chisholm: 4 amounts.
+- All wait on S1-Build's proposal route (no proposal function live, 0 pending Layer 4 tuition items) and the default-year decision.
+- Portal/API year discrepancy: section 5 (542 courses differ today).
