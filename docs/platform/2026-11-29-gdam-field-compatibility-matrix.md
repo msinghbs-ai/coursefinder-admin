@@ -1,6 +1,6 @@
 # GDAM field compatibility matrix (PC-20261129-GDAM-FULL-FIELD-EXPANSION)
 
-S1-Build, 29 Nov 2026, under globalED PIM v7.0. First issue 23:25 AEDT. Revised 23:55 AEDT for the Platform Admin's 23:24 and 23:27 directions and Pilot s1388. Read from the live database (`fxcwkweaxjtknorudmwp`).
+S1-Build, 29 Nov 2026, under globalED PIM v7.0. First issue 23:25 AEDT. Revised 23:55 AEDT for the Platform Admin's 23:24 and 23:27 directions and Pilot s1388; 30 Nov 08:00 AEDT for the release of english, fee, intake and deadline and Pilot s1391 (course attributes). Read from the live database (`fxcwkweaxjtknorudmwp`).
 
 ## Purpose
 
@@ -43,7 +43,8 @@ The first issue gave wrong counts: 1 supported, 7 adapter, 6 evidence only and 3
 | `provider_tuition` | `security.fid_det_record_v1` | A-held | `fee`: international provider tuition only. The amount and fee year must be printed in the quote. The writer applies country currency, annual basis, fee year, tuition identity, `tuition` lock and no overwrite. Other bases go to Layer 4. |
 | `intakes` | `security.fid_det_record_v1` | A-held | `intake`: the months, and the year if stated, must be printed in the quote. The writer applies `intakes` lock, no overwrite, past-year refusal and identity. |
 | `deadline` | `security.fid_det_record_v1` | A-held | `deadline`: full date or rolling. The writer checks that the date and closing words form one clause, that it is tied to one active intake and inside that intake's window, plus lock and no overwrite. |
-| `level`, `field_of_study`, `duration`, `delivery`, `campus`, `campus_city`, `international` (7) | Register first (Australia); `enrich_apply_v1` and `enrich_campus_list_apply_v1` through `field_enrich_items` | B | Next adapter: to the Enrich fields reply shape. A register value is never overwritten. |
+| `duration`, `delivery`, `international` (3) | `enrich_apply_v1` through `field_enrich_items` (one finished `gdam_intake` task per candidate) | A-held (s1391) | `course_attribute`: the value printed in its quote; only into an empty field, never over a manual lock. Qualified in rehearsal 46308076515; open after `PASTE-S1391-GDAM-ATTRIBUTE-DOMAINS.sql` and its release. |
+| `level`, `field_of_study`, `campus`, `campus_city` (4) | Register first (Australia); `enrich_apply_v1`, `enrich_campus_list_apply_v1` | B | Classifications and campus links, not printed values: next, with a mapping to the reference lists. |
 | `p_scholarships` | `scholarship_admit_from_provider_page_v1`, `scholarship_readmit_v1`, `scholarship_admission_withdraw_v1` | B | `scholarship`: proved today and held as `HELD:SCHOLARSHIP`. Next: adapter to the scholarship page candidates. |
 | `description` | Pinned cascade, `enrich_course_text_record_v1` | C | Source page only. |
 | `p_description` | `provider_description_machine_admit_v1` (pinned tiers) | C | Source page only. |
