@@ -1,3 +1,8 @@
+**S2-Build, 29 Nov 2026 14:55 AEDT (`PC-20261129-1359-DELIVERY`): s1382 recorded before integration. A scholarship quote that excludes international students never proves international; value ceilings are recorded.**
+- **Evidence:** Kangan Mick Young was admitted as `both` on "Not valid for International students"; its "up to the value of $500" is stored as not a maximum.
+- **Change (Pilot branch `s2-build-s1382-scholarship-audience-negation-maximum`, head `f0a5cd8d`):** pure `sch-audience.ts`, wired into `checkScholarshipAnswer` and `judgeScholarshipRecheck`. No migration, setting or writer change.
+- **Reach:** 259 published scholarships print a value ceiling with `award_value_is_maximum` false; the AI admission writer never sets it (S1-Build: writer and governed correction). Record: `docs/platform/2026-11-29-s1382-scholarship-audience-negation-maximum.md`.
+
 **S1-Build, 29 Nov 2026 14:20 AEDT (`PC-20261129-1359-DELIVERY`): s1381 in release (worker v1.0.70).**
 - **s1381 (S2-Build branch ca772f5c, numbered s1381 at integration; s1380 is the scholarship AI lease settle, Pilot #1779):** the entry cell reader splits a ruled table that `pdfTables` prints one line per row (a row label, then every level cell, after an optional section label) into one cell line per level (`entry-cells.ts` `entryCellRowSplit`), so TAFE NSW 79797300 can be read without the model, whose cascade timed out on slice 2 of 7. A split grid whose row labels are mostly unknown (VU, Auckland) or give no row still goes to the pinned model; one-cell lines are read as before. TAFE NSW has three levels, so its qualified three-level reader configuration is S2-Build's runtime registration. Local: 478 contract tests passed.
 
