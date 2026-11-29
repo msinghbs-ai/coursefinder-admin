@@ -405,3 +405,5 @@ The programme may move on from the automation foundation only when:
 6. Apply the same pipeline to NZ qualified pilot and CA qualified pilot.
 7. Run portability fixtures for GB/US/IE/DE.
 8. Converge Scholarship/Ranking/Statistics operations into the same job/telemetry/control-plane conventions.
+
+9. Runtime efficiency (Platform Admin 30 Nov 2026): change-driven processing, in order — s1395 (no-op search writes, change gate for the AI page-match preparation and the fee course page scan); phase 2 (diff writes for the Firecrawl target cache and course coverage, gates for rollup measures and queue-driven dispatchers); phase 3 (website and Zoho priority path with a slower verification sweep, after a latency decision); phase 4 (temporary-disk heavy queries). Plan and measures: `docs/platform/2026-11-30-supabase-resource-optimisation-plan.md`.
