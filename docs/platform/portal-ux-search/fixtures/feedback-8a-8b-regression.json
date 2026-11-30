@@ -4,7 +4,7 @@
   "supersedes": "feedback-8b-search-regression-v1.json (version 1, md5 fed89dbdd40c5556e643ffaa2475f0aa, Admin #1444); v2 aligns time and quick-select units with S1-Portal-Admin-Config design v1.0 and adds the 8A evidence and display units",
   "created": "2026-11-30T21:00:00+11:00",
   "created_by": "S1-Portal-UX-Search (was SS-Portal-UX-Search; Claude Code, claude-opus-5-5)",
-  "updated": "2026-11-30T20:35:00+11:00",
+  "updated": "2026-11-30T20:12:00+11:00",
   "design": "docs/platform/portal-ux-search/2026-11-30-portal-mockup-v3-ux-search-design.md",
   "related_design": "docs/platform/2026-11-30-portal-admin-config-branch-operations-design.md (S1-Portal-Admin-Config v1.0)",
   "instruction": "PC-20261130-PORTAL-FEEDBACK-PLAN; PC-20261130-PORTAL-FEEDBACK-AUTHORISED",
