@@ -1,3 +1,7 @@
+**S1-API-Frontend-Delivery, 30 Nov 2026 20:09 AEDT (PC-20261130-D12-D13-AUTHORISED): Newcastle D13 quarantine verified on every consumer surface; no regression.**
+- **After results** are in `docs/platform/2026-11-30-newcastle-d13-consumer-regression.md`: only the entry score and 0100472's note tail changed; scholarships (4 each), layers, search items, resolver, locks 7,588 and G3 75 functions are unchanged; s57 and the website-api-v2 contract spec pass.
+- **Not reachable here:** the live Website and Zoho screens and a rendered Portal screen (verified at the functions they read).
+
 **S1-API-Frontend-Delivery, 30 Nov 2026 19:20 AEDT (PC-20261130-D12-D13-AUTHORISED): Newcastle D13 before snapshot taken; 412px of the read-back block measured.**
 - **Before snapshot** of the 30 consumer surface results for 0100472 and 095149D (hashes, expected-after list, rendered-consumer status) is in `docs/platform/2026-11-30-newcastle-d13-consumer-regression.md`, with the query beside it. S1-Build quarantines; this lane compares after, nothing is changed here.
 - **Authenticated 412px:** the s1470 read-back block measured live in the signed-in built-in browser at 412px (mobile emulation): no horizontal overflow, tables stack inside the 328px block, 0 overflowing children. The panel text is small (144 of 282 text nodes under 11px, minimum 9px, the same as desktop) and several controls are 24 to 30px high; the s121 phone guard does not cover this screen.
