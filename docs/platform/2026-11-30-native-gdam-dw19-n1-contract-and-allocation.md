@@ -174,3 +174,28 @@ S1 keeps shared architecture and security, the final rebase check, labels, merge
 | S2-Scholarship-Readers | s1460–s1469 | `080000` |
 
 **Stored PDF evidence.** The existing positioned export is in Pilot `tests/fixtures/native-l3/` (s1397). New sources go through the existing Cloudflare reader route (`svc_cloudflare_reader_v1`): S2-Build prepares a read-only positions-export mode, and S1 runs it once per source and commits the fixture.
+
+## 8. Release 1b: caller frame (s1400, migration `20261202032000`)
+
+**The problem.** PL/pgSQL inserts a statement frame before the caller's function frame when the call sits in an assignment (`PL/pgSQL assignment "…"`) or in a PERFORM or EXECUTE (`SQL statement "…"`). The statement text may span several lines. RETURN adds no frame.
+
+**The rule now.** The entrypoint takes the first function frame after its own and skips statement frames, including quoted text that runs over several lines. It refuses a SQL function frame found first, because a SQL wrapper is not a module.
+
+**Rehearsal 46337056902:**
+
+| Call | Result |
+|---|---|
+| Assignment | accepted |
+| Multi-line assignment | accepted |
+| PERFORM | accepted |
+| RETURN | accepted |
+| EXECUTE | accepted |
+| SQL wrapper | refused |
+| Forged frame in statement text (unregistered function) | refused |
+| Direct call | refused |
+
+**Residual risk.** Statement text in the call stack is not escaped by PostgreSQL. Code that can already create or replace an owner-owned SECURITY DEFINER function could forge a frame, but that needs owner privileges, which already allow registering a module. No client role can execute the entrypoint.
+
+**Unchanged.** `structured_intake_submit_v1` keeps its line-2 check. Its only native caller is the entrypoint, by RETURN.
+
+**Modules registered by owners** (for example RM2's `native-l4-decision`) may call the entrypoint by assignment, PERFORM, RETURN or EXECUTE.
