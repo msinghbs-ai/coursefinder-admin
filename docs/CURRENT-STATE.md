@@ -1,3 +1,92 @@
+**S1-Build, 1 Dec 2026 04:15 AEDT (hourly cycle; ACK PC-20261201-0359-OUTCOME): #1826 and #1827 live; #1829 (s1477) and #1828 (S2-Build s1483 search v2, `20261209041000`) in release.**
+- **#1827** merged 03:05 AEDT (`993ed6b9`); targeted Deployed UAT 46460912562 passed 10/10 desktop and 11/11 at 412 px (UX lane). **#1826 (s1430)** merged 03:06 (`c60a05ac`); Deploy on merge 46457978483 and Deployed UAT passed; live head `20261208051000`; RM2 read-back: 7 patterns, 5 blocked, 0 identity pages matched, Academy of Diving reads 0 since 14:00 UTC.
+- **#1828 (s1483, `public.portal_course_search_v2` beside v1; setting `portal.search_function_version` stays `v1` until acceptance; switching is a Platform Admin setting change with a reason):** every check green at `accbbdcc`, dry-run included; rehearsal 46457053745 returned the 12 Phase 2a oracle sets. **#1829 (s1477, `portal/src`: v2 paging by offset, unresolved-word choices):** green at `75daa2e8`. Local on the merged state: s1483, s1477, s1476, s1474, s1482 and the guards (s32, s42, s57, s120, s980) pass (42); test register regenerated.
+- **P0 idle guard, authority and yield (probe 46469619294, 04:07):** the pausing controller is `security.waste_idle_guard_v1()`, run by `flag-recheck` every 10 minutes (last revised by s767, Platform Admin 19 Nov 2026 11:34 AEDT, chat S1-Build, and s1176). It pauses a job after 30 runs that found nothing to do (`idle_paused`, hard, by `flag-recheck`/auto) and switches it on again when its back-off passes or its worker mode has waiting work; it never switches on a retiring job. 16 pause/release cycles in 6 h. At 04:07 the three jobs in question (49, 159, 450) are active, cron 137; open idle pauses: central-find, course-link-reverse, coverage-discover, coverage-discover-2, coverage-reextract, provider-contact-page. 2,142 bound pages have a read due while the read lanes repeatedly find nothing claimable; the gate holding them (render or Firecrawl share) is being traced next. No restart by hand.
+
+**S1-Build, 1 Dec 2026 03:05 AEDT (hourly cycle; ACK PC-20261201-0157-OUTCOME): #1825 live; #1826 (s1430) and #1827 (s1476) in release; the cron 134–137 swings are the idle guard.**
+- **#1825 (s1482)** merged 01:45 AEDT (`9479a0a6`); Deploy on merge 46442584949, Security gates and Deployed UAT 46442965034 passed; live head `20261208041000`. **#1824** accepted on desktop 10 of 10 and phone 11 of 11 at 412 px (UX lane, run 46441812756).
+- **P0 cron reconciliation (probe 46456510593, 02:59 AEDT; read only):** the inactive jobs are paused by the existing **idle guard**, not by a person or another lane. `flag-recheck` raises `idle_paused` ("its last 30 runs found nothing to do") and switches the job off, then releases it and switches it on when work is due again. Live: `coverage-read` (49) and `coverage-read-2` (159) were paused at 15:50 UTC (02:50 AEDT) and are still paused; `boost-fields` (450) was paused at 14:50 and released at 15:10 UTC (active now); `boost-extract`, `central-find`, `coverage-reextract` and `coverage-reidentify` cycled the same way; `coverage-ai-match`, `coverage-discover`, `coverage-discover-2` and `coverage-find-site` are paused since 15:40 UTC. Active cron 135. Scope: only the 30-empty-runs rule (settings in the idle guard); restoration is automatic at the next due work (flag-recheck every 10 minutes). Not a fault; nothing restored by hand.
+- **Platform watchdog** (`platform-watchdog.yml`) fails at every run since 27 Nov 15:22 UTC: "alerts are not being collected: 119 waiting since 27 Nov 02:20". Long-standing, not tonight's change; the alert-collection owner is to be named in the master plan (S1-Build next action).
+- **#1826 (S2-RM-Design s1430, migration `20261208051000`):** location and contact pages are never a course page (three patterns added to `pages.not_course_patterns`, read by the existing `coverage_page_refused_host` trigger; the 5 such pages bound now, Academy of Diving 2, Xceed 2, WCE 1, are blocked as `mismatch` / `not_course_page`). Rehearsal 46445764290 passed; `live-dry-run` added by S1. Replaces the stale two-row Academy of Diving hold.
+- **#1827 (S1-Portal-UX-Search s1476, `portal/src`):** helper-line contrast fix (1.97:1 live → at least 4.5:1), no v1 search before the Portal settings load, alternatives show their miss once. Green at `32eececb`.
+- Local on the merged state: s1430, s1476, s1474, s1472 and the governance guards (s32, s42, s57, s120, s980, b2) pass (43); test register regenerated. Release order: #1827, then #1826.
+
+**S1-Build, 1 Dec 2026 01:50 AEDT (hourly cycle): #1824 (Portal s1475) live; #1825 (S2-Build s1482, Portal S6c search privacy guard, decision P1) in release; Academy of Diving bindings moved.**
+- **#1824** merged 01:39 AEDT; Security gates passed; Deployed UAT (s1409, s1473 desktop and 412 px) running.
+- **#1825 (s1482, migration `20261208041000`, `security.portal_query_scrub_v1`):** every check green on its head, dry-run included; pre-flight passes above `20261207060000`; s1482 and the governance guards (s32, s42, s57, s120, s980) pass locally. Test register regenerated on the merged state (#1824 + #1825). Released by automerge after #1824's Deployed UAT.
+- **Live 01:41 AEDT (probe 46441729220):** head `20261207060000`, G3 75/48 no drift, locks 7,588, cron 137; producer capabilities 0 active of 2; structured intake items in 24 h 0; native receipts 0, native L3 calls 0; AI spend today US$0.83. Course-page search since midnight: 581 sent, 65 found, 0 in flight; 184 providers stopped.
+- **Academy of Diving:** title search re-bound both courses to other location pages at 13:07 and 13:17 UTC (`p-locat.php?id=18`, `location.php?id=22`), so the rehearsed hold call (old URLs) no longer matches. The cause is a binder pattern (location pages taken as course pages); routed to S2-RM-Design for an owner and a page-class rule (Admin #1293 comment 7281816733). No hold was run; none was approved.
+
+**S1-Build, 1 Dec 2026 01:40 AEDT (hourly cycle; ACK PC-20261201-0059-OUTCOME): #1822 live; #1824 (Portal s1475) in release; no Platform Admin decision yet on the UCOL re-read, the Academy of Diving hold or a capability.**
+- **#1822** (Portal s1472–s1474) merged 00:33 AEDT (`8b52a94a`); Deployed UAT desktop passed, phone skipped.
+- **#1824** (S1-Portal-UX-Search s1475: Portal Clear history control for S7c, v2 alternative groups; `portal/src` and specs only): up to date with main; s1475, s1474, s1472, s1148, s1481 and the governance guards pass locally (45); test register regenerated here; released by automerge. Deployed UAT runs s1409 and s1473 on desktop and at 412 px (the Clear history check presses Cancel).
+- **Open decisions (asked in chat; no answer recorded):** the UCOL native L3 re-read (`cdc074a8`, at most US$0.02); the Academy of Diving two-row hold (comment 7277984422); a producer capability issue from Producer access. Nothing is run without them.
+
+**S1-Build, 1 Dec 2026 00:30 AEDT (hourly cycle, PC-20261130-WEEKEND-24X7-DELIVERY): #1822 (Portal s1472–s1474) in release; s1394 pacing measured; native L3 candidate named.**
+- **#1822 (S1-Portal-UX-Search, `portal/src` only, s1472–s1474: intake date order FB-8A.04, the S6c helper line, the D-PUX-6 "Not exact matches" group, and the search v2 screen held behind `portal.search_function_version`, still v1):** merged with main (now carrying #1820 and #1823); its specs, s1148 and the governance guards pass locally; test register regenerated. Deployed UAT will run s1409 and s1473 at 1440 px and 412 px.
+- **s1394 pacing after the midnight reset (probe 46427494170, 00:21 AEDT):** in the first 21 minutes 387 title searches were sent over 142 providers: 43 found a page, 248 found none, and 0 were still in flight. No unproven provider had more than one search in flight. 176 providers are stopped (113 at the 08:20 rehearsal). The found rate (15% of finished) is above the 30 Nov 08:40 hour (6 of 182, 3%). The searches came in a burst after the reset, within `search.daily_picked_cap` 750.
+- **s1402:** `aer-validation-renew-matrix` last ran 30 Nov 18:42 AEDT, succeeded in 6 ms after two deferrals; no error.
+- **Native L3 candidate (S2-Build $0 precheck, Admin #1293 comment 7279235156):** of 10 held entry PDFs exported and checked offline with the live gate, 5 would send 1 to 6 pages. Best: UCOL `cdc074a8-e7d1-4acb-957c-7ec5158542df` (one-page country table, 38 countries; stored copy `fdbb307b…`). One bounded re-read needs a Platform Admin approval; none is run.
+- **GDAM:** capabilities active 0; structured intake items in 24 h 0; native receipts 0.
+
+**S1-Build, 1 Dec 2026 00:15 AEDT (PC-20261130-PRODUCER-CAPABILITY-PROOF, PC-20261130-WEEKEND-24X7-DELIVERY): s1492 Producer access live and accepted on production (desktop); no capability issued.**
+- **Release:** Pilot #1823 merged 00:06:59 AEDT (`054ad862`); Deploy on merge 46425144553 and Security gates passed; Deployed UAT 46425485075 running. Live head `20261207060000`. The first CI run failed only `b2-ui-uniformity`: the screen source carried an issue number written with a hash, which the colour-token check reads as a colour; the comment was reworded and the next run passed.
+- **Live acceptance (signed-in Platform Admin, Claude in Chrome, Data Delivery on Layer 2/3 › Operations):** viewport measured 1894 × 767, DPR 1, no horizontal scroll. Producer access shows "0 active of 2". Rows: `s3-aer dbaba454` Revoked (reason shown; AU, Le Cordon Bleu Australia, aer, package `s3-aer.*`) and `dot 39013336` Expired (AU, TAFE International Western Australia, aer and scholarship, package `tiwa-00020g-poc-1`, 0 uses). The form reads producers `dot, s2-aer, s3-aer, s3-aer-chatgpt, s3-scholarship-chatgpt`, 3 countries, 1,543 active AU providers (none cut) and the domains aer, scholarship, english, fee, intake, deadline, course attribute, all from the database; Issue stays disabled until every field and an 8-character reason are given. No token element is drawn until one is issued. Nothing was issued or revoked.
+- **Not measured at 412 px:** the window resize to phone width was refused while the browser window is maximised (measured width stayed 1894), so phone-width acceptance has not run. Data Delivery is not one of the three phone-operated screens (s121).
+- **How producer access is now granted (no SQL):** the Platform Admin opens Layer 2/3 › Operations › Governed data admission › Producer access, chooses the producer, country, providers (at most 50; DOT one), domains, a package prefix, the hours (at most 48) and a reason, issues it, and passes the token shown once to the holder by a secret channel. The holder rotates it before expiry. Revoke is on the same row with a reason.
+
+**S1-Build, 30 Nov 2026 23:50 AEDT (PC-20261130-PRODUCER-CAPABILITY-PROOF; Platform Admin decision 23:3x, Admin #1293 comment 7278535643): #1820 (s1481) live; D12-R1 done, no native receipt; s1492 Producer access in release (migration `20261207060000`).**
+- **#1820 (S2-Build s1481, Portal S7c recent-activity limit and Clear history, decision P2):** merged 23:43 (`0a90e2dd`) as `20261207042000`.
+- **D12-R1 (run once, not repeated):** Canterbury source `6a36e432` stored copy `8744ddad446d0689`; the worker read it at 12:35:56 UTC. Native L3 plan `no_entry_table_page`: no gated page prints a country-by-grade table (country_grade_lines 0 on every page). No model call, **US$0.00**, native receipts 0, no canonical change. The three D12 sources are not entry-table sources. S2-Build (DW-04.N2) is asked for a $0 positions-export precheck of the other held entry PDFs (Admin #1293 comment 7278826838) before any further paid read.
+- **s1492 Producer access (S1-Build):** `public.admin_data_intake_capabilities_v1(country)`, Platform Admin (rank 6) only, read only. It lists every producer capability (state active, expired or revoked; producer, country, providers by name, domains, package prefix, claimed courses, issue and revoke facts, uses, rotation chain) and never a token or its hash. It also returns the producers in `data_intake.producers`, the domains of `security.structured_intake_domains_v1()`, the issue limits (settings) and every active provider of the country asked (ordered, not cut). New `src/ProducerAccess.jsx`, drawn inside Data Delivery › Governed intake for rank 6: list; issue through the existing `admin_data_intake_capability_issue_v3` (DOT through `issue_v2`, the route that function accepts), with a reason, the token shown once in memory and never stored; revoke through `admin_data_intake_capability_revoke_v1` with a reason. No screen calls a write path other than these; no browser storage. Platform guide line added. Rehearsal 46420668329 passed and rolled back (anon has no execute; the read refuses a session with no signed-in Platform Admin). Local: s1492, s1481, s1470, s1388, s42, s57, s120, s557, s616, s930, s980 pass; test register regenerated. The SQL route stays as break-glass.
+
+**S1-Build, 30 Nov 2026 23:40 AEDT (PC-20261130-WEEKEND-24X7-DELIVERY; new S1-Build session, the earlier one stopped by the Platform Admin at 23:29): #1821 live; D12-R1 approved and started; #1820 (s1481) in release.**
+- **#1821 (s1491 English corrections) merged 23:28** (merge `216e1e66`); Deploy on merge, Security gates and Deployed UAT succeeded. Canonical and Website/Zoho read-back is with S1-ELR.
+- **D12-R1 (Platform Admin approval in chat 23:3x, Admin #1293 comment 7278535643):** exact-source check by rolled-back probe 46419417051: source `6a36e432-156b-4959-b328-b3c50110f703` (University of Canterbury international prospectus PDF) stored copy `8744ddad446d0689` equals its only run `cc0ad20e` (failed `held_unparsed`). `public.admin_entry_matrix_reread` at 12:32:26 UTC: 1 run, 0 rows or items superseded. The worker (v1.0.77, s1415 entry-table gate) reads it once; native L3 spends only if the gated pages fit `reading.native_l3_max_pages` (6), at most US$0.02. Result to follow.
+- **Native supply trace (probes 46418313814, 46418757965, read only):** native receipts 0; native L3 model calls 0 (US$0). In 24 h the scheduled entry reader met only the three D12 PDFs, each declined before spend (`entry_pages_over_bound` 11>6, 12>6, 12>6); 0 entry-matrix runs queued; 17 held PDFs in total. `native-l4-decision` has no released field (`layer4.native_decision_fields` empty), so it has no natural supply either.
+- **Producer access:** capabilities 2, none usable (DOT `39013336` expired 29 Nov 13:56; s3-aer `dbaba454` revoked and expired). The Platform Admin chose (23:3x) a Platform Admin-only Producer access control on Data Delivery › Governed intake (list, issue with the token shown once, revoke) on the existing RPCs; S1-Build builds it next. No capability issued by S1.
+- **#1820 (S2-Build s1481, Portal S7c activity limit and Clear history, decision P2, Phase 2A):** merged with main and renumbered `20261206042000` → `20261207042000` (above #1821's `20261207030000`); pre-flight passes; s1481 and the governance guards (s42, s57, s120, s557, s616, s980) pass locally; test register regenerated.
+
+**S1-Build (earlier session), 30 Nov 2026 23:45 AEDT: handover notes for the new S1-Build session (Platform Admin 23:33: "Handover everything to new S1 build").** The new session's 23:40 entry above already holds #1821 live, D12-R1 and producer access; these are the remaining items from the earlier session.
+- **Scheduled tasks:** the earlier session's tasks are switched off, not deleted: overnight GDAM delivery `trig_017Qx2ULDtdbiH2JRFrziwgu`, s1394 pacing check `trig_01Lbr8uzsYGrMnBwNNwxrSie`, s1395 24 h check `trig_01D3UpyAXTDCuTpszbnYdDMK`. Their checks are now the new session's to run:
+  - **s1394 pacing**, after the Melbourne-midnight Firecrawl share reset: picker pacing; the first 20 minutes of course searches against the 30 Nov 08:40 hour (182 searches, 6 found); the s1402 rollup targets' natural runs.
+  - **s1395 24 h resource measurement**, due 10:05 AEDT 1 Dec, against the baseline in `docs/platform/2026-11-30-supabase-resource-optimisation-plan.md`. Then the next targets: `course_coverage_totals` (about 21.5 M writes a day), then phase 2b `course_attribute_coverage` (needs a per-provider last-built marker). Measure retained yield first.
+- **#1821 read-back:** asked of S1-ELR on #1293 (comment 7278626583). ACAP 103525C PTE 66 is `unverified`, held by the English bands gate for a person.
+- **Waiting on lanes:**
+  - S1-Feedback-Closure: the six outstanding retests and the FB-8A.01/02 rendered acceptance on the s1409 harness, plus the five missing case details for `tests/fixtures/portal/feedback-ready-cases.json`.
+  - UTS fee D-FB-4 (exact case 084256C) with the fee owner, and UTS ELR case by case with the ELR owner (writing-only minima stay held). Both on #1293 comment 7278266720.
+- **Still held for the Platform Admin:** Newcastle 0100479 quarantine; #1709 (developer notice); #1664 (S3-Scholarship evidence).
+- **Release notes:**
+  - The rehearsal `files=` input takes bare file names, not paths.
+  - A transient npm 404 in test-evidence clears with `rerun-failed-jobs`.
+  - Locally, s32 fails only on the missing Playwright browser.
+  - Data corrections follow the s1336/s1491 pattern; the English bands gate (`security.gate_english_bands_tg`) is never bypassed.
+  - S1-Build used s1491; the next free S1 spec is s1492 unless the new session has claimed it.
+
+**S1-Build, 30 Nov 2026 23:45 AEDT (PC-20261130-PRODUCER-CAPABILITY-PROOF; Platform Admin 23:05 ELR instruction): #1819 live; s1491 English corrections in release (Pilot #1821); producer capabilities reconciled.**
+- **#1819 (s1416) live:** head `20261206041000`; `security.gdam_scholarship_admit_v1` md5 `c41f7182`, four value checks read `security.gdam_value_unranged_v1` (a printed range is blanked, a discrete list is kept); the helper is closed to client roles. G3 75/48; locks 7,588; active cron 136 (the idle guard's known 136/137 pause and trial).
+- **s1491 (Pilot #1821, `20261207030000`):** S1-ELR's CDU 116327B correction (comment 7277899134) with the earlier packs (7266465592, 7251107888, 7248233799, including VU 115486F and UTS CAE). 7 guarded updates and 12 inserts on 11 courses; every held item stays held. ACAP 103525C PTE 66 has no section minima, so the English bands gate holds it as `unverified` for a person (not bypassed). Rehearsal 46417109008 passed and rolled back. After the merge, S1-ELR reads back the canonical rows and Website/Zoho.
+- **Producer capabilities (`pipeline.data_intake_capabilities`), read only:**
+  - `39013336` (DOT, package `tiwa-00020g-poc-1`, s1351 POC): expired 29 Nov 02:56 UTC, never used.
+  - `dbaba454` (s3-aer, AER, s1386 live acceptance): revoked 29 Nov 11:48 UTC by design after the checks, and expired. Not reopened.
+  - No `dot_submitter` role assignment exists. So no DOT or S3 producer can drop off now; `dot-intake` answers `HELD:CAPABILITY_EXPIRED` or `HELD:CAPABILITY_REVOKED`.
+  - **Rotation is not a renewal route here:** `security.data_intake_capability_rotate_v1` refuses an expired or revoked capability (`HELD:CAPABILITY_INVALID`) and any `dot` capability (`HELD:ROTATION_NOT_FOR_DOT`), and revoking one link stops a chain. Nothing was rotated or reissued.
+  - **The existing authorised route is a new issue by the Platform Admin** (signed in at rank 6, or the service role on the Platform Admin's recorded decision): `public.admin_data_intake_capability_issue_v3` for an S3 producer (`s3-aer`, `s3-aer-chatgpt`, `s3-scholarship-chatgpt`, `s2-aer`; at most 48 hours, at most 50 providers of one country, domains with a writer, a package prefix, a reason). The holder then rotates within 12 hours of expiry, for up to 90 days. For DOT, either `admin_data_intake_capability_issue_v2` with submitter `dot`, or a `dot_submitter` role assignment bounded to 14 days.
+  - **Approval needed (exact):** a recorded Platform Admin decision naming the producer, country, provider list, domains, package prefix, hours and reason. The token is shown once and goes to the holder through a secret channel, never into GitHub, M3 or a log.
+
+**S1-Build, 30 Nov 2026 23:20 AEDT (PC-20261130-2255-WEEKEND-OUTCOME, PC-20261130-PRODUCER-CAPABILITY-PROOF): #1819 (S2-Build s1416, scholarship value range guard) qualified on its exact head and in release.**
+- **#1819 (`20261206041000`, head `694a09de`):** `security.gdam_value_unranged_v1` blanks printed percentage and money ranges, and the three value checks in S2-Build's s1403 `security.gdam_scholarship_admit_v1` read the quote through it; a value printed only as a range end holds with `HELD:VALUE_RANGE`. Single values, "up to" maxima and discrete lists are unchanged. Referral: S3-Scholarship W24-B02 (Dynamite 50235/50236 were already held by the audience gate; nothing wrong was admitted).
+- **Qualification:** the md5 guard `d6cc04f7` matches the live admitter; pre-flight passes above `20261205042000`; rehearsal 46412467363 passed and rolled back; the six CI test-evidence shards passed and the summary job, which first failed on a transient npm 404 (`@supabase/postgrest-js` 2.120.0, served again on re-run), passed on re-run. Local: the new spec and the governance guards (s42, s57, s120, s557, s616, s980) pass; s32's one failure is the known missing-browser runner failure, the same as main.
+- **Unchanged:** cron 137; locks 7,588; G3 75/48. Native receipts 0; D12-R1 still waits for approval.
+
+**S1-API-Frontend-Delivery, 30 Nov 2026 20:09 AEDT (PC-20261130-D12-D13-AUTHORISED): Newcastle D13 quarantine verified on every consumer surface; no regression.**
+- **After results** are in `docs/platform/2026-11-30-newcastle-d13-consumer-regression.md`: only the entry score and 0100472's note tail changed; scholarships (4 each), layers, search items, resolver, locks 7,588 and G3 75 functions are unchanged; s57 and the website-api-v2 contract spec pass.
+- **Not reachable here:** the live Website and Zoho screens and a rendered Portal screen (verified at the functions they read).
+
+**S1-API-Frontend-Delivery, 30 Nov 2026 19:20 AEDT (PC-20261130-D12-D13-AUTHORISED): Newcastle D13 before snapshot taken; 412px of the read-back block measured.**
+- **Before snapshot** of the 30 consumer surface results for 0100472 and 095149D (hashes, expected-after list, rendered-consumer status) is in `docs/platform/2026-11-30-newcastle-d13-consumer-regression.md`, with the query beside it. S1-Build quarantines; this lane compares after, nothing is changed here.
+- **Authenticated 412px:** the s1470 read-back block measured live in the signed-in built-in browser at 412px (mobile emulation): no horizontal overflow, tables stack inside the 328px block, 0 overflowing children. The panel text is small (144 of 282 text nodes under 11px, minimum 9px, the same as desktop) and several controls are 24 to 30px high; the s121 phone guard does not cover this screen.
+
 **S2-RM-Design, 30 Nov 2026 18:50 AEDT: DW-06.N1 and DW-03.N1, s1425 to s1429 all live and read back.**
 - **Releases:** Pilot #1799 (merge `55c246ec`, s1425 to s1428) and Pilot #1809 (merge `dc5a1ea`, s1429, migration `20261204051000`).
 - **Read-back (md5):** `layer1_regulatory_admit_v1` `79499357`; `gdam_l4_decision_admit_v1` `d74feb50`; `native_l4_decision_admit_v1` `8e705c38`; `native_caller_frame_v1` `02089f4f`; register onboarding writer `61e7d7c4`; `gdam_course_lineage_v1` `bd4898a2`; record trace `7bf052ba` (now carries `governed_admission`).
@@ -14,6 +103,112 @@
 - **Rehearsal** 46362043621 on the live database passed and rolled back; probe 31 receipts, 0 native, 20 listed.
 - **Findings, read only, nothing changed:** the existing "Admitted" figure counts machine-proposed active rows; course and consumer-document status agree on all 44,743 courses (10 published); Collarts has its provider switch on and 139 of 139 courses unpublished; Newcastle0100472 row `e40af1f6` is a scholarship threshold (base ATAR 95+) stored as `min_entry_score` 95 on an active domestic `general_note`, and 7 such rows exist, all on unpublished courses. Owners and the protected correction are named in the record.
 - **Release order:** this change takes `061000`, above the open `041100`, `041200`, `042000` and `051000`; it touches no file those pull requests change.
+
+**S1-Build, 30 Nov 2026 22:20 AEDT (PC-20261130-WEEKEND-24X7-DELIVERY): #1812 live (worker v1.0.77); #1817 merged; #1818 (s1471, Portal S6a/S7a) in release; Portal handover reconciled.**
+- **#1818 (S2-Build s1471, `20261205042000`):**
+  - **Scope:** time zone and country quick-select. Additive columns on `portal_user_prefs`; settings `portal.default_timezone` and `portal.quick_select_max`; `portal_timezones_v1` and `portal_context_v1` (Viewer and above, unchanged rank rule); `portal_prefs_save_v1` md5-guarded and still Viewer and above; Portal screens.
+  - **Integration:** branch merged with main. Pre-flight passes above `20261205041000`. A full local run shows no failure that main doesn't already have; the deployed-only s1409 specs need the live site and are excluded, as in CI.
+  - **CI:** the first test-evidence check failed only on "parity outcome missing" from the stale base, and is re-running on the merged head.
+- **Handover reconciled:**
+  - #1818 is S2-Build's last Portal frontend change, built under its claim before the transfer.
+  - From its merge, `portal/src`, the Portal Worker, the Portal screen tests and specs s1472–s1480 belong to S1-Portal-UX-Search. s1471 stays with S2-Build.
+  - S2-Build keeps the shared database, RPCs, security, s1481–s1490 and migrations `20261205042000`–`049999`.
+  - S1-Portal-UX-Search acknowledgement is still pending, so the Portal lane makes no frontend edit until it is recorded.
+
+**S1-Build, 30 Nov 2026 21:25 AEDT (PC-20261130-GDAM-OPERATIONAL-PRIORITY, PC-20261130-PILOT-PR-CLEANUP): #1816 live; Portal journey passing; #1812 and s1409 in release; #1502 closed.**
+- **#1816 (S2-Build s1415) is live.**
+  - Head `20261205041000`. `coverage-sweep` version 405 runs worker **v1.0.76**, with the native L3 entry-table shape gate (`reading.native_l3_min_table_lines` 3, `reading.native_l3_max_pages` 6).
+  - `svc_native_l3_budget_v1` md5 is now 8dd4e7a5. Native spend so far: US$0.
+  - G3 is unchanged; cron 136; locks 7,588.
+- **Canterbury D12-R1:** prepared, not run. It needs a recorded approval and an exact-source check. On approval, source 6a36e432 is re-read once on stored copy `8744ddad…`.
+- **Portal journey (s1409):** run 46396651636 passed **5 of 5**.
+  - The rank-2 Counsellor identity (`SS_UATR2_*`) signs in to the live Portal.
+  - FB-6.C10-02, FB-6.C01-02 and FB-6.C13-03 show their corrected English values in Course details; FB-6.C05-01 shows its course.
+  - Each case is opened within its provider. A plain "title + provider name" query missed FB-6.C01-02 and FB-6.C13-03, which is the named-programme gap that D-PUX-1 addresses.
+  - The other five ready cases wait for S1-Feedback-Closure to supply their course and expected value.
+  - The spec goes to main in its own Pilot pull request.
+- **#1812 (S2-AER s1440 and s1441):**
+  - Integrated as worker **v1.0.77**, with version pins and `ai-prompts.json` regenerated. A full local run shows no failure that main doesn't already have.
+  - `AER_DET_VERSION` is unchanged, so no re-read starts.
+  - S2-AER reports that the Newcastle scholarship sentence also sits on 0100479, which is outside D13's scope. A further quarantine needs its own approval.
+- **#1502:** closed without merging, on S2-RM-Design's evidence (comment 7275346556). The branch is kept.
+- **#1709:** kept, pending the developer notice.
+- **#1664:** kept until its owner confirms it is superseded.
+
+**S1-Build, 30 Nov 2026 21:00 AEDT (PC-20261130-PORTAL-PHASE2A-AUTHORISED, PC-20261130-2028-PORTAL-RECONCILE, PC-20261130-GDAM-OPERATIONAL-PRIORITY): Portal S0 preflight done; Phase 2A claims allocated; Portal UAT identity verified; #1816 in release (worker v1.0.76).**
+
+**S0 preflight** (read-only, live, design §23):
+
+| Check | Result |
+|---|---|
+| 1. Live-only branch, office or membership objects | **None.** No relation, function or column named `org_unit`, `branch`, `office` or `membership` in `pipeline`, `security`, `portal` or `public`. |
+| 2. Live definitions equal Pilot main | **Yes, all 21.** `security.portal_rank_v1`, the 19 `public.portal_*` functions and `public.counsellor_feedback_submit_v1`. 20 are verbatim in their last defining migration; `portal_saved_list_v1` carries the checked-in s1275 patch. No live-only drift. |
+| 3. Counts | Users by role: platform_admin 4, pim_admin 1, pipeline_operator 2, counsellor 18, curator 0, viewer 0, dot_submitter 0. Rank 2 or above: 25, of whom 2 have Portal activity or own proposals (the transition size). Proposals 3 (2 owners, 0 archived); versions 3; `counsellor_feedback` reports 0. `portal_user_prefs` 0 rows. |
+| 4. Buckets | Six: provider-assets, evidence, archive, adapter-captures, staging-boost, data-intake (all private). No `feedback-attachments` or `portal-branding`. |
+| 5. Time zones | `Asia/Kathmandu`, `Asia/Kolkata` and `Australia/Melbourne` are all in `pg_timezone_names`. |
+| 6. `portal.priority_source_countries` | The Portal already reads it (`portal/src/lib/portal.jsx`, `markets.js`, `ui.jsx`) through `portal_settings_v1`; value `["IN","NP"]`. FB-8A.02 keeps the A to Z place as well (S7a). The Portal still hard-codes `Australia/Melbourne` in `Dashboard.jsx`, `roles.js` and `proposals.js` (S6a scope). |
+
+**Phase 2A claims** (S2-Build is the Portal single writer; S1-Build integrates and releases):
+- **Specs:** `s1471`–`s1490`.
+- **Migrations:** `20261205042000`–`20261205049999`; then the next free day prefix with suffix `04xxxx`.
+- **Objects claimed by S2-Build:**
+  - `pipeline.portal_user_prefs` (`timezone`, quick-select pins);
+  - new `public.portal_context_v1` and `public.portal_timezones_v1`;
+  - settings `portal.default_timezone` and `portal.quick_select_max`;
+  - new `public.portal_course_search_v2` (D-PUX-5), with `portal_course_search_v1` kept unchanged for rollback;
+  - `portal/src`.
+- **Held:** S1, S2a, S2b, S3, S4, S5, S6b, S7b and S8–S10. D-PUX-4 is design policy only.
+
+**Portal UAT identity:**
+- The rank-2 Counsellor account in Actions secrets `SS_UATR2_Email` and `SS_UATR2_PWD` signed in to the live Portal (`studysearch-portal.techm.workers.dev`) and reached Courses. Run 46393766612 passed that step. No secret is printed.
+- **Reusable journey:** s1409 (`tests/uat/cf-247-s1409-portal-r2-feedback-journey-deployed.spec.mjs`, branch `cf247-s1409-portal-r2-journey`), read-only. It runs in the existing Deployed UAT workflow when `portal/`, its fixture or the spec change.
+- **Cases:** 4 of the nine ready cases have courses and values (FB-6.C10-02, FB-6.C01-02, FB-6.C13-03, FB-6.C05-01). The other five wait for S1-Feedback-Closure to supply their course and expected value.
+- **Status:** the first case search is being stabilised. No case is accepted yet.
+
+**#1816 (S2-Build s1415, `20261205041000`):**
+- Integrated on S2-Build's head `93af14f5` (entry-table shape gate) as worker **v1.0.76**, with version pins and `ai-prompts.json` regenerated.
+- Guard `svc_native_l3_budget_v1` is live at md5 5a936dc7. Pre-flight passes. A full local run shows no failure that main doesn't already have.
+- **Covered negatives:** sparse pages (3 countries), many-country marketing pages, and Canterbury programme and fee pages.
+- **Release:** on a green exact-head gate.
+- **Canterbury D12-R1:** prepared only. It runs after a recorded approval and an exact-source check.
+
+**S1-Build, 30 Nov 2026 19:45 AEDT (PC-20261130-D12-D13-AUTHORISED): D13 applied; D12 run, US$0.00 spent, no native receipt; telemetry; Admin #1427 merged.**
+- **D13 (reversible quarantine, Newcastle):**
+  - **Done through** the existing `admin_aer` lifecycle action in the signed-in built-in browser. The recorded actor is `msingh.bs+uat2` (the session the built-in browser holds).
+
+    | Row | Course | Audit (`pipeline.manual_edit_log`) |
+    |---|---|---|
+    | `e40af1f6` | 0100472 | id 13431, 08:26:38 UTC |
+    | `9446f6a9` | 095149D | id 13432, 08:26:40 UTC |
+
+  - **Status:** both rows are now `unverified`, with status reason "quarantined: PC-20261130-D12-D13-AUTHORISED D13 …". `restore` reverses it.
+  - **Untouched:** no locks were involved (0 on the rows or courses); QUT 102820D and the Layer 4 items were left alone.
+  - **Consumer proof:** `website_v3_course` for both courses now returns empty `min_scores`, and no "95+". Both courses are unpublished, so v2 and Zoho never carried the rows. G3 was not touched.
+- **D12 (three named stored-source re-reads, maximum US$0.05):**
+  - **Started:** `public.admin_entry_matrix_reread` at 08:27:28 UTC. 3 runs; 0 rows and 0 items superseded.
+  - **Before the run:** each run's content hash equalled the source's current stored copy (6cd4ad1b `678efdc7…`, ff90a9ca `e208356a…`, 6a36e432 `8744ddad…`).
+  - **Results:** the worker (v1.0.75) read each PDF once, one PDF per call (08:29, 08:35, 08:39 UTC). Native L3 declined all three, because each PDF has more gated entry pages than `reading.native_l3_max_pages` (6) allows:
+
+    | Source | Gated pages |
+    |---|---|
+    | Canterbury | 11 > 6 |
+    | Newcastle | 12 > 6 |
+    | UNSW College | 12 > 6 |
+
+  - **By design** a PDF with more gated pages is held as before and never cut. **No model call; US$0.00 spent** (`ai_invocations` with source `native_l3`: 0). **0 receipts, 0 canonical changes.** The runs are failed `held_unparsed` again.
+  - **Not repeated.** A first native receipt from these sources needs a decision: raise `reading.native_l3_max_pages` (a G2 setting, range 1–40), or choose a source with 6 or fewer gated pages.
+- **Admin #1427 (S2-RM-Design acceptance record):** five md5s checked live, then merged.
+- **Write telemetry, 15-minute sample (08:16:49 to 08:31:53 UTC):**
+  - WAL: about 183 MB, about 17.6 GB a day.
+  - `firecrawl_target_cache`: 2 writes (was 3,258).
+
+  | Table | Writes in 15 min | About a day |
+  |---|---|---|
+  | `course_coverage_totals` | 224,440 | 21.5 M |
+  | `aer_course_outcomes` | 64,446 | 6.2 M |
+  | `course_attribute_coverage` | 57,802 | 5.5 M |
+
+  The next optimisation targets are `course_coverage_totals`, then phase 2b (`course_attribute_coverage`).
 
 **S1-Build, 30 Nov 2026 19:00 AEDT: s1407 live (the matrix renewal ran at 18:42); s1408 in release (resource optimisation phase 2c, migration 20261205031000).**
 - **s1399 measured live:** the target refresh wrote 0 rows (gate yield 0).

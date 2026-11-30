@@ -1,0 +1,565 @@
+{
+ "P2A-01-SearchExact": {
+  "title": "P2A-1. Courses: Prompt F with a typo (CR-S1, CR-S3, CR-S4, CR-S5, CR-C1, CR-C2)",
+  "requested_viewport": {
+   "width": 1440,
+   "height": 900
+  },
+  "requested_dpr": 1,
+  "measured": {
+   "innerWidth": 1440,
+   "innerHeight": 900,
+   "clientWidth": 1440,
+   "scrollWidth": 1440,
+   "devicePixelRatio": 1
+  },
+  "horizontal_overflow": false,
+  "annotations": [
+   {
+    "n": "1",
+    "x": 301,
+    "y": 239,
+    "w": 994,
+    "h": 50
+   },
+   {
+    "n": "2",
+    "x": 301,
+    "y": 335,
+    "w": 1086,
+    "h": 36
+   },
+   {
+    "n": "3",
+    "x": 280,
+    "y": 418,
+    "w": 682,
+    "h": 20
+   },
+   {
+    "n": "4",
+    "x": 1109,
+    "y": 408,
+    "w": 299,
+    "h": 40
+   },
+   {
+    "n": "5",
+    "x": 280,
+    "y": 500,
+    "w": 557,
+    "h": 261
+   },
+   {
+    "n": "6",
+    "x": 555,
+    "y": 570,
+    "w": 260,
+    "h": 23
+   },
+   {
+    "n": "7",
+    "x": 280,
+    "y": 1024,
+    "w": 1128,
+    "h": 648
+   },
+   {
+    "n": "8",
+    "x": 314,
+    "y": 1263,
+    "w": 506,
+    "h": 32
+   }
+  ]
+ },
+ "P2A-02-SearchNoExact": {
+  "title": "P2A-2. Courses: Prompt E, no exact match (CR-S2, CR-S4)",
+  "requested_viewport": {
+   "width": 1440,
+   "height": 900
+  },
+  "requested_dpr": 1,
+  "measured": {
+   "innerWidth": 1440,
+   "innerHeight": 900,
+   "clientWidth": 1440,
+   "scrollWidth": 1440,
+   "devicePixelRatio": 1
+  },
+  "horizontal_overflow": false,
+  "annotations": [
+   {
+    "n": "1",
+    "x": 301,
+    "y": 335,
+    "w": 1086,
+    "h": 36
+   },
+   {
+    "n": "2",
+    "x": 280,
+    "y": 408,
+    "w": 1128,
+    "h": 135
+   },
+   {
+    "n": "3",
+    "x": 300,
+    "y": 484,
+    "w": 1091,
+    "h": 44
+   },
+   {
+    "n": "4",
+    "x": 280,
+    "y": 561,
+    "w": 1128,
+    "h": 654
+   },
+   {
+    "n": "5",
+    "x": 314,
+    "y": 1097,
+    "w": 506,
+    "h": 32
+   }
+  ]
+ },
+ "P2A-03-SearchFeeYearLength": {
+  "title": "P2A-3. Courses: Prompt D, fee year and length are hard filters (CR-S1, CR-S3)",
+  "requested_viewport": {
+   "width": 1440,
+   "height": 900
+  },
+  "requested_dpr": 1,
+  "measured": {
+   "innerWidth": 1440,
+   "innerHeight": 900,
+   "clientWidth": 1440,
+   "scrollWidth": 1440,
+   "devicePixelRatio": 1
+  },
+  "horizontal_overflow": false,
+  "annotations": [
+   {
+    "n": "1",
+    "x": 301,
+    "y": 335,
+    "w": 1086,
+    "h": 80
+   },
+   {
+    "n": "2",
+    "x": 280,
+    "y": 462,
+    "w": 805,
+    "h": 20
+   },
+   {
+    "n": "3",
+    "x": 280,
+    "y": 510,
+    "w": 557,
+    "h": 240
+   },
+   {
+    "n": "4",
+    "x": 280,
+    "y": 768,
+    "w": 1128,
+    "h": 632
+   },
+   {
+    "n": "5",
+    "x": 314,
+    "y": 1007,
+    "w": 506,
+    "h": 32
+   },
+   {
+    "n": "6",
+    "x": 314,
+    "y": 1282,
+    "w": 506,
+    "h": 32
+   }
+  ]
+ },
+ "P2A-04-SearchUnresolved": {
+  "title": "P2A-4. Courses: an unclear place is asked about, never guessed (CR-S5)",
+  "requested_viewport": {
+   "width": 1440,
+   "height": 900
+  },
+  "requested_dpr": 1,
+  "measured": {
+   "innerWidth": 1440,
+   "innerHeight": 900,
+   "clientWidth": 1440,
+   "scrollWidth": 1440,
+   "devicePixelRatio": 1
+  },
+  "horizontal_overflow": false,
+  "annotations": [
+   {
+    "n": "1",
+    "x": 301,
+    "y": 335,
+    "w": 1086,
+    "h": 38
+   },
+   {
+    "n": "2",
+    "x": 280,
+    "y": 410,
+    "w": 1128,
+    "h": 80
+   }
+  ]
+ },
+ "P2A-05-SearchDefaultSort": {
+  "title": "P2A-5. Courses: Prompt I, default sort is study level then fee when no level is typed (CR-S6)",
+  "requested_viewport": {
+   "width": 1440,
+   "height": 900
+  },
+  "requested_dpr": 1,
+  "measured": {
+   "innerWidth": 1440,
+   "innerHeight": 900,
+   "clientWidth": 1440,
+   "scrollWidth": 1440,
+   "devicePixelRatio": 1
+  },
+  "horizontal_overflow": false,
+  "annotations": [
+   {
+    "n": "1",
+    "x": 301,
+    "y": 335,
+    "w": 1086,
+    "h": 36
+   },
+   {
+    "n": "2",
+    "x": 1109,
+    "y": 408,
+    "w": 299,
+    "h": 40
+   },
+   {
+    "n": "3",
+    "x": 280,
+    "y": 516,
+    "w": 1128,
+    "h": 435
+   }
+  ]
+ },
+ "P2A-06-SearchMobile": {
+  "title": "P2A-6. Courses at 412 px: Prompt F, chips scroll, alternatives collapsed",
+  "requested_viewport": {
+   "width": 412,
+   "height": 915
+  },
+  "requested_dpr": 2,
+  "measured": {
+   "innerWidth": 412,
+   "innerHeight": 915,
+   "clientWidth": 412,
+   "scrollWidth": 412,
+   "devicePixelRatio": 2
+  },
+  "horizontal_overflow": false,
+  "annotations": [
+   {
+    "n": "1",
+    "x": 14,
+    "y": 254,
+    "w": 384,
+    "h": 40
+   },
+   {
+    "n": "2",
+    "x": 14,
+    "y": 308,
+    "w": 384,
+    "h": 40
+   },
+   {
+    "n": "3",
+    "x": 14,
+    "y": 1165,
+    "w": 384,
+    "h": 70
+   }
+  ]
+ },
+ "P2A-07-DetailsQuickSelect": {
+  "title": "P2A-7. Course details: quick-select row (S7a), intakes in date order (CR-C1), fee year (CR-C2)",
+  "requested_viewport": {
+   "width": 1440,
+   "height": 900
+  },
+  "requested_dpr": 1,
+  "measured": {
+   "innerWidth": 1440,
+   "innerHeight": 900,
+   "clientWidth": 1440,
+   "scrollWidth": 1440,
+   "devicePixelRatio": 1
+  },
+  "horizontal_overflow": false,
+  "annotations": [
+   {
+    "n": "1",
+    "x": 1052,
+    "y": 161,
+    "w": 368,
+    "h": 34
+   },
+   {
+    "n": "2",
+    "x": 1052,
+    "y": 203,
+    "w": 368,
+    "h": 51
+   },
+   {
+    "n": "3",
+    "x": 1052,
+    "y": 285,
+    "w": 368,
+    "h": 44
+   }
+  ]
+ },
+ "P2A-08-CountryListAtoZ": {
+  "title": "P2A-8. Show all countries: your pins then the Admin list, every country also in its A to Z place (S7a, FB-8A.02)",
+  "requested_viewport": {
+   "width": 1440,
+   "height": 900
+  },
+  "requested_dpr": 1,
+  "measured": {
+   "innerWidth": 1440,
+   "innerHeight": 900,
+   "clientWidth": 1440,
+   "scrollWidth": 1440,
+   "devicePixelRatio": 1
+  },
+  "horizontal_overflow": false,
+  "annotations": [
+   {
+    "n": "1",
+    "x": 900,
+    "y": 203,
+    "w": 520,
+    "h": 364
+   },
+   {
+    "n": "2",
+    "x": 901,
+    "y": 455,
+    "w": 518,
+    "h": 37
+   },
+   {
+    "n": "3",
+    "x": 900,
+    "y": 583,
+    "w": 520,
+    "h": 48
+   }
+  ]
+ },
+ "P2A-09-DashboardTimeZone": {
+  "title": "P2A-9. Dashboard: greeting, date and time in the person's time zone (S6a, FB-8A.01)",
+  "requested_viewport": {
+   "width": 1440,
+   "height": 900
+  },
+  "requested_dpr": 1,
+  "measured": {
+   "innerWidth": 1440,
+   "innerHeight": 900,
+   "clientWidth": 1440,
+   "scrollWidth": 1440,
+   "devicePixelRatio": 1
+  },
+  "horizontal_overflow": false,
+  "annotations": [
+   {
+    "n": "1",
+    "x": 280,
+    "y": 132,
+    "w": 1128,
+    "h": 56
+   },
+   {
+    "n": "2",
+    "x": 280,
+    "y": 206,
+    "w": 1128,
+    "h": 16
+   }
+  ]
+ },
+ "P2A-10-TimeZonePicker": {
+  "title": "P2A-10. Time zone choice (S6a): database list, current offset and time, Portal default",
+  "requested_viewport": {
+   "width": 1440,
+   "height": 900
+  },
+  "requested_dpr": 1,
+  "measured": {
+   "innerWidth": 1440,
+   "innerHeight": 900,
+   "clientWidth": 1440,
+   "scrollWidth": 1440,
+   "devicePixelRatio": 1
+  },
+  "horizontal_overflow": false,
+  "annotations": [
+   {
+    "n": "1",
+    "x": 422,
+    "y": 207,
+    "w": 596,
+    "h": 46
+   },
+   {
+    "n": "2",
+    "x": 422,
+    "y": 269,
+    "w": 596,
+    "h": 52
+   },
+   {
+    "n": "3",
+    "x": 422,
+    "y": 405,
+    "w": 596,
+    "h": 32
+   }
+  ]
+ },
+ "P2A-11-TimeZonePickerMobile": {
+  "title": "P2A-11. Time zone choice at 412 px (S6a)",
+  "requested_viewport": {
+   "width": 412,
+   "height": 915
+  },
+  "requested_dpr": 2,
+  "measured": {
+   "innerWidth": 412,
+   "innerHeight": 915,
+   "clientWidth": 412,
+   "scrollWidth": 412,
+   "devicePixelRatio": 2
+  },
+  "horizontal_overflow": false,
+  "annotations": [
+   {
+    "n": "1",
+    "x": 16,
+    "y": 652,
+    "w": 380,
+    "h": 46
+   },
+   {
+    "n": "2",
+    "x": 16,
+    "y": 710,
+    "w": 380,
+    "h": 52
+   }
+  ]
+ },
+ "P2A-12-EntryReqQuickSelect": {
+  "title": "P2A-12. Entry Requirements: the same quick-select row on every student-country list (S7a)",
+  "requested_viewport": {
+   "width": 1440,
+   "height": 900
+  },
+  "requested_dpr": 1,
+  "measured": {
+   "innerWidth": 1440,
+   "innerHeight": 900,
+   "clientWidth": 1440,
+   "scrollWidth": 1440,
+   "devicePixelRatio": 1
+  },
+  "horizontal_overflow": false,
+  "annotations": [
+   {
+    "n": "1",
+    "x": 301,
+    "y": 225,
+    "w": 303,
+    "h": 44
+   },
+   {
+    "n": "2",
+    "x": 301,
+    "y": 281,
+    "w": 1086,
+    "h": 16
+   }
+  ]
+ },
+ "P2A-13-PrivacyNoticeClearHistory": {
+  "title": "P2A-13. S6c notice when personal details were left out of a search; S7c Clear history with a confirm step (Dashboard resume panel)",
+  "requested_viewport": {
+   "width": 1440,
+   "height": 900
+  },
+  "requested_dpr": 1,
+  "measured": {
+   "innerWidth": 1440,
+   "innerHeight": 900,
+   "clientWidth": 1440,
+   "scrollWidth": 1440,
+   "devicePixelRatio": 1
+  },
+  "horizontal_overflow": false,
+  "annotations": [
+   {
+    "n": "1",
+    "x": 301,
+    "y": 239,
+    "w": 994,
+    "h": 50
+   },
+   {
+    "n": "2",
+    "x": 280,
+    "y": 424,
+    "w": 1128,
+    "h": 50
+   },
+   {
+    "n": "3",
+    "x": 280,
+    "y": 622,
+    "w": 1128,
+    "h": 378
+   },
+   {
+    "n": "4",
+    "x": 297,
+    "y": 813,
+    "w": 1094,
+    "h": 118
+   },
+   {
+    "n": "5",
+    "x": 297,
+    "y": 954,
+    "w": 1094,
+    "h": 16
+   }
+  ]
+ }
+}

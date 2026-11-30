@@ -1,0 +1,610 @@
+{
+ "v": 3,
+ "createdOnFiles": {
+  "v": 1,
+  "at": "2026-11-29T07:30:00Z"
+ },
+ "title": "StudySearch Portal: Phase 1 mockup v3 (honest search, report an issue, branch branding; v2 kept)",
+ "launch": {
+  "view": "canvas",
+  "page": "p2a"
+ },
+ "pages": [
+  {
+   "id": "p2a",
+   "name": "Phase 2a build (approved scope: search, S6a, S7a, S6c, S7c)"
+  },
+  {
+   "id": "v3",
+   "name": "v3: Feedback 8A/8B, search, report an issue, branch"
+  },
+  {
+   "id": "v2",
+   "name": "v2 (30 Nov 16:33, kept unchanged)"
+  }
+ ],
+ "boards": {
+  "Main.dc.html": {
+   "x": 0,
+   "y": 0,
+   "w": 1440,
+   "h": 2300,
+   "title": "1. Courses, general search (no student profile): your search bar and pills kept, results full width",
+   "expand": "fill",
+   "is_interactive": true,
+   "page": "v2"
+  },
+  "MainPersonalised.dc.html": {
+   "x": 1520,
+   "y": 0,
+   "w": 1440,
+   "h": 2300,
+   "title": "1b. Courses, personalised (student profile attached): collapsible profile, assessments, remove profile",
+   "expand": "fill",
+   "is_interactive": true,
+   "page": "v2"
+  },
+  "FindMobile.dc.html": {
+   "x": 3040,
+   "y": 0,
+   "w": 412,
+   "h": 1900,
+   "title": "2. Courses at 412px, general: optional profile row",
+   "page": "v2"
+  },
+  "FindMobileProfile.dc.html": {
+   "x": 3532,
+   "y": 0,
+   "w": 412,
+   "h": 1180,
+   "title": "2b. Optional student profile sheet at 412px",
+   "page": "v2"
+  },
+  "Comparison.dc.html": {
+   "x": 0,
+   "y": 2420,
+   "w": 1440,
+   "h": 1300,
+   "title": "3. Course Comparison, general (published requirements)",
+   "expand": "fill",
+   "is_interactive": true,
+   "page": "v2"
+  },
+  "ComparisonPersonalised.dc.html": {
+   "x": 1520,
+   "y": 2420,
+   "w": 1440,
+   "h": 1300,
+   "title": "3b. Course Comparison, personalised (assessed against the profile)",
+   "expand": "fill",
+   "is_interactive": true,
+   "page": "v2"
+  },
+  "Dashboard.dc.html": {
+   "x": 3040,
+   "y": 2420,
+   "w": 1440,
+   "h": 1500,
+   "title": "9. Dashboard: Find courses and Create proposal need no student (switch Counsellor and Viewer)",
+   "expand": "fill",
+   "is_interactive": true,
+   "page": "v2"
+  },
+  "EditProposal.dc.html": {
+   "x": 0,
+   "y": 4020,
+   "w": 1440,
+   "h": 1500,
+   "title": "4. Edit proposal, general: template thumbnails, Preview PDF, disclaimer",
+   "expand": "fill",
+   "is_interactive": true,
+   "page": "v2"
+  },
+  "EditProposalPersonalised.dc.html": {
+   "x": 1520,
+   "y": 4020,
+   "w": 1440,
+   "h": 1500,
+   "title": "4b. Edit proposal, personalised: student profile attached or removed at any stage",
+   "expand": "fill",
+   "is_interactive": true,
+   "page": "v2"
+  },
+  "PdfA1.dc.html": {
+   "x": 0,
+   "y": 5700,
+   "w": 1123,
+   "h": 794,
+   "title": "5. Template A, page 1, personalised: A4 landscape side-by-side",
+   "page": "v2"
+  },
+  "PdfA2.dc.html": {
+   "x": 1203,
+   "y": 5700,
+   "w": 1123,
+   "h": 794,
+   "title": "6. Template A, page 2, personalised: next steps and contact",
+   "page": "v2"
+  },
+  "PdfB1.dc.html": {
+   "x": 2406,
+   "y": 5700,
+   "w": 794,
+   "h": 1123,
+   "title": "7. Template B, page 1, personalised: A4 portrait detailed list",
+   "page": "v2"
+  },
+  "PdfB2.dc.html": {
+   "x": 3280,
+   "y": 5700,
+   "w": 794,
+   "h": 1123,
+   "title": "8. Template B, page 2, personalised: options 3 and 4, next steps",
+   "page": "v2"
+  },
+  "PdfA1G.dc.html": {
+   "x": 0,
+   "y": 6943,
+   "w": 1123,
+   "h": 794,
+   "title": "5G. Template A, page 1, general: no student profile",
+   "page": "v2"
+  },
+  "PdfA2G.dc.html": {
+   "x": 1203,
+   "y": 6943,
+   "w": 1123,
+   "h": 794,
+   "title": "6G. Template A, page 2, general",
+   "page": "v2"
+  },
+  "PdfB1G.dc.html": {
+   "x": 2406,
+   "y": 6943,
+   "w": 794,
+   "h": 1123,
+   "title": "7G. Template B, page 1, general",
+   "page": "v2"
+  },
+  "PdfB2G.dc.html": {
+   "x": 3280,
+   "y": 6943,
+   "w": 794,
+   "h": 1123,
+   "title": "8G. Template B, page 2, general",
+   "page": "v2"
+  },
+  "V3-01-CoursesExact.dc.html": {
+   "x": 0,
+   "y": 0,
+   "w": 1440,
+   "h": 1936,
+   "title": "V3-1. Courses, desktop: Prompt F with a typo. Exact matches, then labelled alternatives",
+   "page": "v3",
+   "expand": "fill"
+  },
+  "V3-02-CoursesNoExact.dc.html": {
+   "x": 1520,
+   "y": 0,
+   "w": 1440,
+   "h": 1393,
+   "title": "V3-2. Courses, desktop: Prompt E. No exact match, said plainly; alternatives grouped by what they miss",
+   "page": "v3",
+   "expand": "fill"
+  },
+  "V3-04-CoursesMobile.dc.html": {
+   "x": 3040,
+   "y": 0,
+   "w": 412,
+   "h": 1329,
+   "title": "V3-4. Courses at 412 px: Prompt F. Chips scroll, profile is one row, alternatives collapsed",
+   "page": "v3"
+  },
+  "V3-05-ProfileSheetMobile.dc.html": {
+   "x": 3532,
+   "y": 0,
+   "w": 412,
+   "h": 1100,
+   "title": "V3-5. Student profile sheet at 412 px: branch-ordered quick-select, every field optional",
+   "page": "v3"
+  },
+  "V3-03-CoursesPersonalised.dc.html": {
+   "x": 0,
+   "y": 2056,
+   "w": 1440,
+   "h": 1689,
+   "title": "V3-3. Courses, desktop, personalised: Prompt D. Fee year and length are filters; profile is a compact strip",
+   "page": "v3",
+   "expand": "fill"
+  },
+  "V3-03b-CoursesUnresolved.dc.html": {
+   "x": 1520,
+   "y": 2056,
+   "w": 1440,
+   "h": 900,
+   "title": "V3-3b. Courses, desktop: an unclear place is asked about, never guessed",
+   "page": "v3",
+   "expand": "fill"
+  },
+  "V3-03c-ProfileDrawer.dc.html": {
+   "x": 1520,
+   "y": 3076,
+   "w": 1440,
+   "h": 1000,
+   "title": "V3-3c. Student profile drawer, desktop: replaces the permanent side bar; branch-ordered country quick-select",
+   "page": "v3",
+   "expand": "fill"
+  },
+  "V3-06-CourseDetails.dc.html": {
+   "x": 3040,
+   "y": 2056,
+   "w": 1440,
+   "h": 1250,
+   "title": "V3-6. Course details drawer: intakes in date order, fee year, Nepal quick-select, other-country rows set apart, Report beside each value",
+   "page": "v3",
+   "expand": "fill"
+  },
+  "V3-07-ReportIssue.dc.html": {
+   "x": 0,
+   "y": 4196,
+   "w": 1440,
+   "h": 1300,
+   "title": "V3-7. Report an issue, desktop: structured kind, context captured, screenshot, privacy",
+   "page": "v3",
+   "expand": "fill"
+  },
+  "V3-08-ReportIssueMobile.dc.html": {
+   "x": 1520,
+   "y": 4196,
+   "w": 412,
+   "h": 1180,
+   "title": "V3-8. Report a screen problem at 412 px: screenshot attached, device captured",
+   "page": "v3"
+  },
+  "V3-09-MyReports.dc.html": {
+   "x": 2012,
+   "y": 4196,
+   "w": 1440,
+   "h": 954,
+   "title": "V3-9. My reports: stages, unread updates, needs your input, acknowledge",
+   "page": "v3",
+   "expand": "fill"
+  },
+  "V3-10-EditProposalGeneral.dc.html": {
+   "x": 0,
+   "y": 5616,
+   "w": 1440,
+   "h": 1390,
+   "title": "V3-10. Edit proposal, General: branch header/footer preview, branding version, unmet line kept",
+   "page": "v3",
+   "expand": "fill"
+  },
+  "V3-11-EditProposalPersonalised.dc.html": {
+   "x": 1520,
+   "y": 5616,
+   "w": 1440,
+   "h": 1454,
+   "title": "V3-11. Edit proposal, Personalised: compact profile strip; same branch branding",
+   "page": "v3",
+   "expand": "fill"
+  },
+  "V3-12-EditProposalMobile.dc.html": {
+   "x": 3040,
+   "y": 5616,
+   "w": 412,
+   "h": 1194,
+   "title": "V3-12. Edit proposal at 412 px: mode switch, branding preview, unmet line",
+   "page": "v3"
+  },
+  "V3-13-PdfA-General.dc.html": {
+   "x": 0,
+   "y": 7190,
+   "w": 1123,
+   "h": 794,
+   "title": "V3-13. Template A (A4 landscape), page 1, General: branch header and footer, fee year, intakes in order",
+   "page": "v3",
+   "paper": "a4"
+  },
+  "V3-14-PdfA-Personalised.dc.html": {
+   "x": 1203,
+   "y": 7190,
+   "w": 1123,
+   "h": 794,
+   "title": "V3-14. Template A (A4 landscape), page 1, Personalised",
+   "page": "v3",
+   "paper": "a4"
+  },
+  "V3-15-PdfB-General.dc.html": {
+   "x": 2406,
+   "y": 7190,
+   "w": 794,
+   "h": 1123,
+   "title": "V3-15. Template B (A4 portrait), page 1, General",
+   "page": "v3",
+   "paper": "a4"
+  },
+  "V3-16-PdfB-Personalised.dc.html": {
+   "x": 3280,
+   "y": 7190,
+   "w": 794,
+   "h": 1123,
+   "title": "V3-16. Template B (A4 portrait), page 1, Personalised",
+   "page": "v3",
+   "paper": "a4"
+  },
+  "V3-17-DashboardLocalTime.dc.html": {
+   "x": 3040,
+   "y": 3426,
+   "w": 1440,
+   "h": 640,
+   "title": "V3-17. Dashboard: greeting, date and time in the branch time zone (Feedback 8A.01 screen confirmed)",
+   "page": "v3",
+   "expand": "fill"
+  },
+  "P2A-01-SearchExact.dc.html": {
+   "x": 0,
+   "y": 0,
+   "w": 1440,
+   "h": 1678,
+   "title": "P2A-1. Courses: Prompt F with a typo (CR-S1, CR-S3, CR-S4, CR-S5, CR-C1, CR-C2)",
+   "page": "p2a",
+   "expand": "fill"
+  },
+  "P2A-02-SearchNoExact.dc.html": {
+   "x": 1520,
+   "y": 0,
+   "w": 1440,
+   "h": 1221,
+   "title": "P2A-2. Courses: Prompt E, no exact match (CR-S2, CR-S4)",
+   "page": "p2a",
+   "expand": "fill"
+  },
+  "P2A-06-SearchMobile.dc.html": {
+   "x": 3040,
+   "y": 0,
+   "w": 412,
+   "h": 1197,
+   "title": "P2A-6. Courses at 412 px: Prompt F, chips scroll, alternatives collapsed",
+   "page": "p2a"
+  },
+  "P2A-03-SearchFeeYearLength.dc.html": {
+   "x": 0,
+   "y": 1800,
+   "w": 1440,
+   "h": 1406,
+   "title": "P2A-3. Courses: Prompt D, fee year and length are hard filters (CR-S1, CR-S3)",
+   "page": "p2a",
+   "expand": "fill"
+  },
+  "P2A-04-SearchUnresolved.dc.html": {
+   "x": 1520,
+   "y": 1800,
+   "w": 1440,
+   "h": 700,
+   "title": "P2A-4. Courses: an unclear place is asked about, never guessed (CR-S5)",
+   "page": "p2a",
+   "expand": "fill"
+  },
+  "P2A-05-SearchDefaultSort.dc.html": {
+   "x": 1520,
+   "y": 2620,
+   "w": 1440,
+   "h": 957,
+   "title": "P2A-5. Courses: Prompt I, default sort is study level then fee when no level is typed (CR-S6)",
+   "page": "p2a",
+   "expand": "fill"
+  },
+  "P2A-07-DetailsQuickSelect.dc.html": {
+   "x": 0,
+   "y": 3720,
+   "w": 1440,
+   "h": 1100,
+   "title": "P2A-7. Course details: quick-select row (S7a), intakes in date order (CR-C1), fee year (CR-C2)",
+   "page": "p2a",
+   "expand": "fill"
+  },
+  "P2A-08-CountryListAtoZ.dc.html": {
+   "x": 1520,
+   "y": 3720,
+   "w": 1440,
+   "h": 1000,
+   "title": "P2A-8. Show all countries: your pins then the Admin list, every country also in its A to Z place (S7a, FB-8A.02)",
+   "page": "p2a",
+   "expand": "fill"
+  },
+  "P2A-12-EntryReqQuickSelect.dc.html": {
+   "x": 3040,
+   "y": 3720,
+   "w": 1440,
+   "h": 520,
+   "title": "P2A-12. Entry Requirements: the same quick-select row on every student-country list (S7a)",
+   "page": "p2a",
+   "expand": "fill"
+  },
+  "P2A-09-DashboardTimeZone.dc.html": {
+   "x": 0,
+   "y": 4940,
+   "w": 1440,
+   "h": 560,
+   "title": "P2A-9. Dashboard: greeting, date and time in the person's time zone (S6a, FB-8A.01)",
+   "page": "p2a",
+   "expand": "fill"
+  },
+  "P2A-10-TimeZonePicker.dc.html": {
+   "x": 1520,
+   "y": 4940,
+   "w": 1440,
+   "h": 900,
+   "title": "P2A-10. Time zone choice (S6a): database list, current offset and time, Portal default",
+   "page": "p2a",
+   "expand": "fill"
+  },
+  "P2A-11-TimeZonePickerMobile.dc.html": {
+   "x": 3040,
+   "y": 4940,
+   "w": 412,
+   "h": 900,
+   "title": "P2A-11. Time zone choice at 412 px (S6a)",
+   "page": "p2a"
+  },
+  "P2A-13-PrivacyNoticeClearHistory.dc.html": {
+   "x": 0,
+   "y": 5620,
+   "w": 1440,
+   "h": 980,
+   "title": "P2A-13. S6c notice when personal details were left out of a search; S7c Clear history with a confirm step (Dashboard resume panel)",
+   "page": "p2a",
+   "expand": "fill"
+  }
+ },
+ "order": [
+  "Main.dc.html",
+  "MainPersonalised.dc.html",
+  "FindMobile.dc.html",
+  "FindMobileProfile.dc.html",
+  "Comparison.dc.html",
+  "ComparisonPersonalised.dc.html",
+  "Dashboard.dc.html",
+  "EditProposal.dc.html",
+  "EditProposalPersonalised.dc.html",
+  "PdfA1.dc.html",
+  "PdfA2.dc.html",
+  "PdfB1.dc.html",
+  "PdfB2.dc.html",
+  "PdfA1G.dc.html",
+  "PdfA2G.dc.html",
+  "PdfB1G.dc.html",
+  "PdfB2G.dc.html",
+  "V3-01-CoursesExact.dc.html",
+  "V3-02-CoursesNoExact.dc.html",
+  "V3-04-CoursesMobile.dc.html",
+  "V3-05-ProfileSheetMobile.dc.html",
+  "V3-03-CoursesPersonalised.dc.html",
+  "V3-03b-CoursesUnresolved.dc.html",
+  "V3-03c-ProfileDrawer.dc.html",
+  "V3-06-CourseDetails.dc.html",
+  "V3-07-ReportIssue.dc.html",
+  "V3-08-ReportIssueMobile.dc.html",
+  "V3-09-MyReports.dc.html",
+  "V3-10-EditProposalGeneral.dc.html",
+  "V3-11-EditProposalPersonalised.dc.html",
+  "V3-12-EditProposalMobile.dc.html",
+  "V3-13-PdfA-General.dc.html",
+  "V3-14-PdfA-Personalised.dc.html",
+  "V3-15-PdfB-General.dc.html",
+  "V3-16-PdfB-Personalised.dc.html",
+  "V3-17-DashboardLocalTime.dc.html",
+  "P2A-01-SearchExact.dc.html",
+  "P2A-02-SearchNoExact.dc.html",
+  "P2A-06-SearchMobile.dc.html",
+  "P2A-03-SearchFeeYearLength.dc.html",
+  "P2A-04-SearchUnresolved.dc.html",
+  "P2A-05-SearchDefaultSort.dc.html",
+  "P2A-07-DetailsQuickSelect.dc.html",
+  "P2A-08-CountryListAtoZ.dc.html",
+  "P2A-12-EntryReqQuickSelect.dc.html",
+  "P2A-13-PrivacyNoticeClearHistory.dc.html",
+  "P2A-09-DashboardTimeZone.dc.html",
+  "P2A-10-TimeZonePicker.dc.html",
+  "P2A-11-TimeZonePickerMobile.dc.html"
+ ],
+ "notes": {
+  "title": {
+   "x": 0,
+   "y": -320,
+   "text": "StudySearch Portal: Phase 1 mockup v2 for sign-off (sample data, no production change)",
+   "kind": "title1",
+   "maxW": 3800,
+   "page": "v2"
+  },
+  "what": {
+   "x": 0,
+   "y": -170,
+   "w": 900,
+   "fill": "blue",
+   "text": "What changed in v2. (1) Study Square logo back in the Portal menu and phone header, with the Portal colour themes kept (a Study Square theme from the logo colours is the default). (2) Student profile is optional everywhere: general and personalised versions of Courses, Comparison and Edit proposal. (3) Both PDF templates redesigned with Study Square header and footer bars, the standard disclaimer, page numbers and counsellor contact, in general and personalised versions. (4) Template choice and Preview PDF live inside Edit proposal, not on the Courses screen.",
+   "page": "v2"
+  },
+  "brand": {
+   "x": 1000,
+   "y": -170,
+   "w": 760,
+   "fill": "orange",
+   "text": "PDF brand colours are sampled from the Study Square logo file, not invented: red #CC2034 and charcoal #484445, plus neutral greys. They do not follow the Portal colour theme. University logos are still placeholder marks; Phase 2 uses the governed provider logo store with an initials fallback.",
+   "page": "v2"
+  },
+  "opt": {
+   "x": 1860,
+   "y": -170,
+   "w": 900,
+   "fill": "gray",
+   "text": "Optional student profile. General: no profile, no personal match counts, no AER-eligible filter, published requirements and scholarship conditions. Personalised: profile attached, assessments shown as \"Appears to meet the published minimum\", \"Not assessed: manual check\" or \"Near miss\", never as an admission or award. Attach or remove at any stage without losing the shortlist, intakes or notes.",
+   "page": "v2"
+  },
+  "roles": {
+   "x": 3040,
+   "y": 3980,
+   "w": 420,
+   "fill": "blue",
+   "text": "Roles. Internal counsellor sees route labels, internal notes and partner badges. Subagent sees Can submit via Study Square only and exports a co-branded PDF with their own contact block. Neither sees internal labels in the client PDF. The role switch is a mockup preview only: the real role comes from Users and Roles in the Admin app.",
+   "page": "v2"
+  },
+  "v3title": {
+   "x": 0,
+   "y": -560,
+   "text": "StudySearch Portal: Phase 1 mockup v3 for sign-off (sample data, fictional providers, no production change)",
+   "kind": "title1",
+   "maxW": 3900,
+   "page": "v3"
+  },
+  "v3what": {
+   "x": 0,
+   "y": -330,
+   "w": 1000,
+   "fill": "blue",
+   "page": "v3",
+   "text": "What v3 adds (Feedback 8A and 8B). (1) Every recognised filter is a hard constraint: programme, level, place, budget with fee year, length, institution type and intake month. (2) Exact matches only meet every constraint, checked on the values shown. (3) Alternatives are separate, collapsed and say exactly what they miss. (4) Spelling help (Sydne becomes Sydney, with Undo) never loosens a filter; unclear words are asked about. (5) Report an issue on results, details and proposals, with screenshots and My reports. (6) Branch, local time and country quick-select. (7) Profile is a compact strip with a drawer or sheet."
+  },
+  "v3keep": {
+   "x": 1100,
+   "y": -330,
+   "w": 900,
+   "fill": "gray",
+   "page": "v3",
+   "text": "Kept from v2: Study Square logo and colours, optional student profile, General and Personalised proposals, both PDF templates (landscape side by side, portrait detailed list), the standard disclaimer. The v2 boards are unchanged on the v2 page."
+  },
+  "v3design": {
+   "x": 2100,
+   "y": -330,
+   "w": 900,
+   "fill": "orange",
+   "page": "v3",
+   "text": "Design, decisions D-PUX-1 to D-PUX-8, regression fixtures and annotated screenshots: coursefinder-admin docs/platform/portal-ux-search/. Phase 2 build needs the Platform Admin's authorisation (D-PUX-8)."
+  },
+  "v3recon": {
+   "x": 3100,
+   "y": -330,
+   "w": 800,
+   "fill": "green",
+   "page": "v3",
+   "text": "Update 30 Nov 20:30 (S1-Portal-UX-Search): aligned with S1-Portal-Admin-Config design v1.0. Time labels read 'Kathmandu time, UTC+05:45'; the footer contact follows their decision D9 (no mobile). Course details sets other-country entry rows apart. New board V3-17 shows the Dashboard greeting in branch time (Feedback 8A.01 screen confirmed from the reporter's screenshots)."
+  },
+  "p2atitle": {
+   "x": 0,
+   "y": -460,
+   "text": "Phase 2a build target: approved scope only (PC-20261130-PORTAL-PHASE2A-AUTHORISED)",
+   "kind": "title1",
+   "maxW": 3500,
+   "page": "p2a"
+  },
+  "p2anote": {
+   "x": 0,
+   "y": -250,
+   "w": 1400,
+   "fill": "green",
+   "page": "p2a",
+   "text": "These 12 boards are what S2-Build builds now: the Feedback 8A/8B search corrections on public.portal_course_search_v2 (v1 kept for rollback), S6a personal time zone (FB-8A.01) and S7a student-country quick-select (FB-8A.02). They approximate the live Portal's look; only numbered elements are in scope. Branch, branding, profile strip, Report an issue, My reports and proposal changes stay on the v3 page and remain held. Spec: admin docs/platform/portal-ux-search design section 18; fixtures v3."
+  }
+ },
+ "designSystems": []
+}
