@@ -1,10 +1,10 @@
 {
   "fixture": "feedback-8a-8b-regression",
-  "version": 3,
-  "supersedes": "version 2 (md5 04cd1354de194376fdb0f075ec4b3f8e, Admin #1448) and version 1 (feedback-8b-search-regression-v1.json, md5 fed89dbdd40c5556e643ffaa2475f0aa, Admin #1444). v3 records the Platform Admin decisions D-PUX-1 to D-PUX-8 (PC-20261130-PORTAL-PHASE2A-AUTHORISED), targets public.portal_course_search_v2, tags every case and unit with its Phase 2 slice, and adds S6a/S7a units and the design-only Viewer reporting tests",
+  "version": 4,
+  "supersedes": "version 3 (md5 719a5fc8e878d7eb2913d5fb10183a91, Admin #1453); version 2 (md5 04cd1354de194376fdb0f075ec4b3f8e, Admin #1448) and version 1 (feedback-8b-search-regression-v1.json, md5 fed89dbdd40c5556e643ffaa2475f0aa, Admin #1444). v3 records the Platform Admin decisions D-PUX-1 to D-PUX-8 (PC-20261130-PORTAL-PHASE2A-AUTHORISED), targets public.portal_course_search_v2, tags every case and unit with its Phase 2 slice, and adds S6a/S7a units and the design-only Viewer reporting tests",
   "created": "2026-11-30T21:00:00+11:00",
   "created_by": "S1-Portal-UX-Search (was SS-Portal-UX-Search; Claude Code, claude-opus-5-5)",
-  "updated": "2026-11-30T20:41:00+11:00",
+  "updated": "2026-11-30T23:33:00+11:00",
   "decisions": {
     "D-PUX-1": "approved: a named programme is a hard constraint on title and recognised aliases",
     "D-PUX-2": "approved: default sort is study level then annual fee ascending when no level is typed, otherwise best match",
@@ -16,9 +16,29 @@
     "D-PUX-8": "partial Phase 2 approved: S0 preflight, then S6a, S7a and the Feedback 8A/8B search corrections CR-S1 to CR-S6, CR-C1, CR-C2 only"
   },
   "design": "docs/platform/portal-ux-search/2026-11-30-portal-mockup-v3-ux-search-design.md",
-  "related_design": "docs/platform/2026-11-30-portal-admin-config-branch-operations-design.md (S1-Portal-Admin-Config v1.2; its sections 24.3 to 24.6 are authoritative for S0, S6a and S7a)",
+  "related_design": "docs/platform/2026-11-30-portal-admin-config-branch-operations-design.md (S1-Portal-Admin-Config v1.6; its sections 24.3 to 24.10 are authoritative for S0, S6a, S7a, S6c and S7c)",
   "instruction": "PC-20261130-PORTAL-FEEDBACK-PLAN; PC-20261130-PORTAL-FEEDBACK-AUTHORISED; PC-20261130-PORTAL-PHASE2A-AUTHORISED",
-  "status": "Phase 1 acceptance fixture. Not yet wired to a Pilot spec; the owner (S2-Build) copies it byte for byte to Pilot tests/fixtures/portal/ in Phase 2.",
+  "status": "Phase 2A acceptance fixture. Synthetic data only (decision P1). The single Portal lane (S1-Portal-UX-Search, PC-20261130-WEEKEND-24X7-DELIVERY) wires the display units into its Pilot specs (s1472 onwards); the search cases are wired when public.portal_course_search_v2 (S2-Build) exists.",
+  "acceptance_map": {
+    "A1-A10": "S1-Portal-Admin-Config 24.6 (S0, S6a, S7a): U-8A01..U-8A01e, U-8A02, U-8A02b, U-S7A-CAP, U-S7A-EVERY-LIST, U-S6A-DEFAULT, U-S6A-PICKER",
+    "A11": "U-S6C-NOTICE",
+    "A12": "U-S6C-NOTICE",
+    "A13": "U-S6C-COURSE-WORD",
+    "A14": "U-S7C-LIMIT",
+    "A15": "U-S7C-CLEAR",
+    "A16": "U-S7C-LIMIT (rolled-back rehearsal, S2-Build)",
+    "N55-N58": "S1-Portal-Admin-Config 18 (S6a, S7a server checks)",
+    "N59": "U-S6C-NOTICE",
+    "N60": "server grant check (S2-Build)",
+    "N61": "U-S6C-COURSE-WORD",
+    "N62": "Settings writer (S2-Build)",
+    "N63": "U-S7C-CLEAR",
+    "N64": "server (edit_lock_minutes kept)",
+    "N65": "U-S7C-CLEAR",
+    "N66": "server grant check (S2-Build)",
+    "search": "cases 8B-A..8B-J, 8A-07a/b and parser units P-1..P-7 against public.portal_course_search_v2"
+  },
+  "synthetic_data_only": true,
   "feedback_8a_evidence": {
     "source": "Feedback 8A document (Drive Feedback folder, 'Feedback -8A-Study Search Comments.docx'), nine screenshots read 30 Nov 2026",
     "FB-8A.01": "Screen confirmed: Dashboard greeting 'Good afternoon, Saroj' and 'Counsellor - Sunday 29 November 2026' while the reporter's Nepal time was 9:44 am (portal/src/lib/roles.js and Dashboard.jsx use Australia/Melbourne).",
@@ -1290,7 +1310,7 @@
     },
     {
       "id": "U-8A04",
-      "phase": "2a (CR-C1)",
+      "phase": "2a (CR-C1); screen order built in Pilot #1822 (s1472)",
       "register_rows": [
         "FB-8A.04"
       ],
@@ -1321,7 +1341,7 @@
     },
     {
       "id": "U-8A04b",
-      "phase": "2a (CR-C1)",
+      "phase": "2a (CR-C1); screen order built in Pilot #1822 (s1472)",
       "register_rows": [
         "FB-8A.04"
       ],
@@ -1345,6 +1365,129 @@
         "Nov 2026",
         "Mar 2027",
         "Jul 2027"
+      ]
+    },
+    {
+      "id": "U-S6C-HELP",
+      "phase": "2a (S6c screen part); built in Pilot #1822 (s1472)",
+      "register_rows": [],
+      "about": "The fixed line under every course search box (Dashboard and Courses), from S1-Portal-Admin-Config 25.3 item 2 (decision P1)",
+      "expect": {
+        "text": "Describe the course, not the student. Don't type names or contact details.",
+        "screens": [
+          "Dashboard",
+          "Courses"
+        ],
+        "viewports": [
+          1440,
+          412
+        ]
+      }
+    },
+    {
+      "id": "U-S6C-NOTICE",
+      "phase": "2a (S6c screen part; needs removed_kinds on the v2 reply from S2-Build)",
+      "register_rows": [],
+      "about": "When the search reply's removed_kinds is not empty the results page says so in one line; nothing removed is echoed back. Synthetic query only (P1: no real student data in Phase 2A)",
+      "input": {
+        "q": "Bachelor of Nursing in Melbourne for Priya S priya.s@example.test 0412 345 678 SS-104233",
+        "reply": {
+          "removed_kinds": [
+            "email",
+            "phone",
+            "student_reference",
+            "given_name"
+          ]
+        }
+      },
+      "expect": {
+        "notice": "We left out something that looked like personal details.",
+        "notice_echoes_removed_text": false,
+        "understood_contains": [
+          "Bachelor",
+          "Melbourne"
+        ],
+        "embedding_text_contains_none_of": [
+          "priya",
+          "example.test",
+          "0412",
+          "SS-104233"
+        ]
+      },
+      "acceptance": [
+        "A11",
+        "A12",
+        "N59"
+      ]
+    },
+    {
+      "id": "U-S6C-COURSE-WORD",
+      "phase": "2a (S6c, server)",
+      "register_rows": [],
+      "about": "A course word that is also a given name held on a proposal stays in the search (synthetic given name 'Grace' on a synthetic proposal; a synthetic provider name containing 'Grace')",
+      "input": {
+        "q": "Diploma of Nursing Grace College",
+        "proposal_given_names": [
+          "Grace"
+        ],
+        "course_vocabulary_has": [
+          "Grace"
+        ]
+      },
+      "expect": {
+        "removed_kinds": [],
+        "kept": [
+          "Grace"
+        ]
+      },
+      "acceptance": [
+        "A13",
+        "N61"
+      ]
+    },
+    {
+      "id": "U-S7C-CLEAR",
+      "phase": "2a (S7c screen part; needs public.portal_activity_clear_v1 from S2-Build)",
+      "register_rows": [],
+      "about": "Dashboard resume panel: Clear history with a confirm step; proposals, saved courses and reports are untouched; the count comes from the server",
+      "input": {
+        "server_reply": {
+          "removed": 37
+        }
+      },
+      "expect": {
+        "button": "Clear history",
+        "confirm": "Clear your recent searches and opened items? Proposals, saved courses and reports are not affected.",
+        "confirm_buttons": [
+          "Clear history",
+          "Cancel"
+        ],
+        "after": "Cleared 37 recent items.",
+        "cancel_changes_nothing": true
+      },
+      "acceptance": [
+        "A15",
+        "N63",
+        "N65"
+      ]
+    },
+    {
+      "id": "U-S7C-LIMIT",
+      "phase": "2a (S7c, server)",
+      "register_rows": [],
+      "about": "Recent activity keeps portal.activity_max_rows_per_person (200) per person, trimmed on write; synthetic users only",
+      "input": {
+        "synthetic_user_rows": 205,
+        "setting": 200
+      },
+      "expect": {
+        "kept": 200,
+        "removed_oldest": 5,
+        "other_user_rows_changed": 0
+      },
+      "acceptance": [
+        "A14",
+        "A16"
       ]
     },
     {

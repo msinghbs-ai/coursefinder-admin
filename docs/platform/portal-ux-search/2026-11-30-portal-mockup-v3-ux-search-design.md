@@ -394,7 +394,7 @@ All are new settings (G2) and additive reply keys. There is no new job (G1), no 
 
 ### 9.4 Fixture checksum
 
-`fixtures/feedback-8a-8b-regression.json` version 3: md5 `719a5fc8e878d7eb2913d5fb10183a91` (also in `fixtures/MD5SUMS`). Version 1 (md5 `fed89dbdd40c5556e643ffaa2475f0aa`, Admin #1444) is superseded and stays in Git history. Every oracle SQL parses with the Postgres parser (pglast, 30 Nov 2026). They have not been run against live data in Phase 1.
+`fixtures/feedback-8a-8b-regression.json` version 4: md5 `aff34d945ac5b086bfba4a928e851a34` (also in `fixtures/MD5SUMS`). It adds the S6c and S7c units and the A1–A16 / N55–N66 acceptance map (section 19). Version 3 (md5 `719a5fc8e878d7eb2913d5fb10183a91`, Admin #1453) is superseded. Version 1 (md5 `fed89dbdd40c5556e643ffaa2475f0aa`, Admin #1444) is superseded and stays in Git history. Every oracle SQL parses with the Postgres parser (pglast, 30 Nov 2026). They have not been run against live data in Phase 1.
 
 ---
 
@@ -445,7 +445,7 @@ These are **mockup** screenshots. Production acceptance remains authenticated li
 | `V3-16-PdfB-Personalised.png` | Template B page 1, Personalised | A4 portrait | none |
 | `V3-17-DashboardLocalTime.png` | Dashboard greeting, date and time in branch time (8A.01) | 1440 × 1 | none |
 
-**Canvas:** version `1796031710-4991`, published 30 Nov 2026 20:42 AEDT (P2A-7 to P2A-9 aligned with S1-Portal-Admin-Config v1.2; first published as `1796031595-0c41` at 20:40), with a new page "Phase 2a build" holding boards P2A-1 to P2A-12 (screenshots in `screenshots/phase2a/`, legend in `screenshots/phase2a/LEGEND.md`). Earlier versions were `1796029982-83e9` (20:13) and Its predecessor was `1796029108-090f`, published at 19:58. It has 48 boards: 12 Phase 2a boards, 19 v3 boards on page v3 and the 17 v2 boards unchanged on page v2. Each v3 board file was read back by sha256 and matched the committed copy in `mockup-v3/`. The board sources, the canvas index and the scripts that generate the boards, fixtures and screenshots are in `mockup-v3/` and `mockup-v3/tools/`.
+**Canvas:** version `1796042121-64bb`, published 30 Nov 2026 23:35 AEDT (search helper line on P2A-1 to P2A-6, P2A-9 and P2A-10; new board P2A-13; 49 boards). The earlier version `1796031710-4991` was published 30 Nov 2026 20:42 AEDT (P2A-7 to P2A-9 aligned with S1-Portal-Admin-Config v1.2; first published as `1796031595-0c41` at 20:40), with a new page "Phase 2a build" holding boards P2A-1 to P2A-12 (screenshots in `screenshots/phase2a/`, legend in `screenshots/phase2a/LEGEND.md`). Earlier versions were `1796029982-83e9` (20:13) and Its predecessor was `1796029108-090f`, published at 19:58. It has 48 boards: 12 Phase 2a boards, 19 v3 boards on page v3 and the 17 v2 boards unchanged on page v2. Each v3 board file was read back by sha256 and matched the committed copy in `mockup-v3/`. The board sources, the canvas index and the scripts that generate the boards, fixtures and screenshots are in `mockup-v3/` and `mockup-v3/tools/`.
 
 **Interactivity:** v3 boards are static markup with native controls (collapsible alternatives, selects, inputs). The scripted v2 interactions (role preview, theme switch, profile toggles) stay on the v2 page. Phase 2 is the working build.
 
@@ -555,7 +555,7 @@ This section adds the search corrections and the screens for all three. Where wo
 3. **Integration and release:** S1-Build only. Rehearsals, exact-head QA and CI, G3 75/48, locks, budgets.
 4. **Independent authenticated acceptance:** S1-Feedback-Closure, against the fixture file and the boards at measured 1440 px and 412 px.
 
-### 18.2 Screens (canvas page "Phase 2a build", version `1796031710-4991`)
+### 18.2 Screens (canvas page "Phase 2a build", version `1796042121-64bb`)
 
 | Board | Screen | Slice and change | Fixture |
 |---|---|---|---|
@@ -633,6 +633,43 @@ All are new rows in toolset `portal_search` unless noted. Each has a label, help
 - **Search:** set `portal.search_function_version = v1` (a Platform Admin setting, with a reason). v1 is never altered.
 - **S6a and S7a:** these are additive. Clearing a personal time zone or pins returns to the defaults.
 
+## 19. Phase 2A delivery by the single Portal lane (PC-20261130-WEEKEND-24X7-DELIVERY)
+
+From 30 Nov 2026 this lane is the single Portal delivery lane. S1-Build's split (22:20) and S2-Build's transfer (22:55) were acknowledged on Admin #1293 (comment 7277916920, 23:04).
+
+| Owner | Scope |
+|---|---|
+| This lane | `portal/src/**`; the Portal Worker and config (`portal/index.html`, `package.json`, `vite.config.js`, `wrangler.jsonc`, `public/_headers`); the Portal screen specs; `tests/fixtures/portal/**` except `feedback-ready-cases.json`; specs s1472–s1480 |
+| S2-Build | Every migration, shared RPC, `security.*` object and setting, and s1481–s1490 |
+| S1-Build | Sole integration and release; the s1409 harness |
+
+This lane writes no migration.
+
+### 19.1 Reconciliation with S1-Portal-Admin-Config v1.4 to v1.6 (PC-20261130-2058-OUTCOME)
+
+| Admin-Config item | This design's screen and fixture | State |
+|---|---|---|
+| §24.7 S6c helper line (§25.3 item 2) | All search boards; fixture unit U-S6C-HELP | Built in Pilot #1822 (s1472); waiting for S1-Build's release |
+| §24.7 S6c notice ("We left out something that looked like personal details.") | P2A-13 (2); U-S6C-NOTICE | Screen waits for `removed_kinds` on the v2 reply (S2-Build) |
+| §24.7 course words kept (A13, N61) | U-S6C-COURSE-WORD | Server (S2-Build) |
+| §24.8 S7c Clear history with a confirm step | P2A-13 (3 to 5); U-S7C-CLEAR | Screen waits for `public.portal_activity_clear_v1` (S2-Build) |
+| §24.8 trimming at 200 per person (A14, A16) | U-S7C-LIMIT | Server (S2-Build) |
+| §24.10 `default_invalid` label | Dashboard time zone line | Built in Pilot #1822 (s1472) |
+| §25.4 privacy notice and collection notice | none yet | Held: draft pending legal review (P1). Real student data stays gated |
+
+Every new unit uses **synthetic data only** (P1). The fixture `acceptance_map` maps A1–A16 and N55–N66 to units or to their server owner.
+
+### 19.2 Delivery status
+
+| Slice | Pilot | State (30 Nov 2026 23:35 AEDT) |
+|---|---|---|
+| S6a, S7a | #1818 (s1471, S2-Build) | Live 22:35. Production acceptance A3–A8 is with S1-Feedback-Closure |
+| S6c helper line, FB-8A.04 intake order, `default_invalid` label | #1822 (s1472) | Open; local Portal specs 141/141 passed; release by S1-Build |
+| Deployed screen acceptance at 1440 px and 412 px | #1822 (s1473) | Runs in Deployed UAT after release, beside s1409 |
+| Search v2 screen (CR-S1 to CR-S6 display; exact vs alternatives, unmet constraints, statement, sorts) | s1474 (next) | Built against §18.3. It switches on through `portal.search_function_version` once S2-Build ships v2; v1 rollback is kept |
+| S6c notice, S7c Clear history | s1474/s1475 | Waiting for S2-Build's RPC keys |
+| FB-8A.05 and FB-8A.06 display rules | not claimed | Outside the authorised Phase 2A list; needs the Platform Admin's go-ahead (section 16) |
+
 ## 15. Change log
 
 - 30 Nov 2026, 20:02 AEDT, SS-Portal-UX-Search: v3 design, fixtures, screenshots and canvas created (Phase 1).
@@ -647,3 +684,9 @@ All are new rows in toolset `portal_search` unless noted. Each has a label, help
   - section 18 Phase 2a build specification added;
   - fixtures moved to version 3 (Phase 2 slice tags, `portal_course_search_v2`, S6a and S7a units, Viewer reporting tests N-V1 to N-V8);
   - 12 Phase 2a build-target boards P2A-1 to P2A-12 added on a new canvas page.
+- 30 Nov 2026, 23:35 AEDT, S1-Portal-UX-Search (PC-20261130-WEEKEND-24X7-DELIVERY; PC-20261130-2058-OUTCOME; PC-20261130-2158-OUTCOME; PC-20261130-2255-WEEKEND-OUTCOME):
+  - the Portal handover was acknowledged and section 19 added;
+  - reconciled with Admin-Config v1.4 to v1.6 (S6c, S7c, A11–A16, N59–N66);
+  - fixtures moved to version 4 (S6c and S7c units, acceptance map, synthetic data only);
+  - the helper line was added to the search boards, and board P2A-13 added (canvas `1796042121-64bb`);
+  - first Portal build: Pilot #1822 (s1472, s1473).

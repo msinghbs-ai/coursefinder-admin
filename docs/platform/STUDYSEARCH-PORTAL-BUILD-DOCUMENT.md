@@ -16,7 +16,7 @@
 | Platform Admin (Mandeep) | Acceptance; Cloudflare Worker, domain `portal.studysearch.ai` and Supabase redirect URLs (sessions have no Cloudflare access); users and roles (in Admin) | n/a |
 | S1-API-Frontend-Delivery | `portal/` Worker, sign-in and role guards, Dashboard, Courses screen, Universities & Providers, Scholarships, Saved courses; the `portal` data layer | s1141 to s1149 |
 | S2-Build | Course search function (`catalogue.portal_course_search_v1`, public entry), `portal_search` settings, the course meaning vectors (`portal-default` profile), search hotfixes; the Release 2 proposals data layer | s1153, s1180, s1181, s1210 |
-| S1-Portal-UX-Search (proposed as SS-Portal-UX-Search; approved and renamed 30 Nov 2026, PC-20261130-PORTAL-FEEDBACK-AUTHORISED) | Independent counsellor-facing Portal UI/UX and search **design**: Mockup v3, Feedback 8A/8B regression fixtures. It writes no Pilot code and owns no shared function; change requests go to the owners above. | n/a |
+| S1-Portal-UX-Search (proposed as SS-Portal-UX-Search; approved and renamed 30 Nov 2026, PC-20261130-PORTAL-FEEDBACK-AUTHORISED; single Portal delivery lane from PC-20261130-WEEKEND-24X7-DELIVERY, handover acknowledged 30 Nov 2026 23:04 AEDT) | Portal UI/UX and search design (Mockup v3, Feedback 8A/8B fixtures) **and Portal-only code**: `portal/src/**`, the Portal Worker and config, the Portal screen specs, `tests/fixtures/portal/**` except s1409's fixture, specs s1472–s1480. It writes no migration and owns no shared RPC, security object or setting (S2-Build); S1-Build integrates and releases. | s1472–s1480 |
 | S1-RM-Design (PIM) | Not portal work; holds s1162 to s1179 and migration versions `20261128010000` to `20261128190000`, which shapes the numbering of portal fixes | n/a |
 
 ## 2. Decisions (carried forward)
@@ -157,6 +157,16 @@ S2-Build: act on anything the UAT finds, including the course detail and entry r
 
 ## 8. Checkpoint log
 
+- 30 Nov 2026 23:35 AEDT, S1-Portal-UX-Search (PC-20261130-WEEKEND-24X7-DELIVERY):
+  - Handover acknowledged (Admin #1293 comment 7277916920); this lane is now the single Portal delivery lane (row above).
+  - Pilot #1822 (s1472/s1473), Portal code only:
+    - FB-8A.04 intake date order;
+    - the S6c search helper line;
+    - the S6a `default_invalid` label;
+    - read-only deployed acceptance at 1440 px and 412 px.
+  - Status: open for S1-Build's release.
+  - Fixtures v4 (md5 `aff34d945ac5b086bfba4a928e851a34`); canvas `1796042121-64bb` (P2A-13 added).
+  - Waiting on S2-Build: `portal_course_search_v2`, S6c scrub, and S7c clear and trim.
 - 30 Nov 2026 20:40 AEDT, S1-Portal-UX-Search (PC-20261130-PORTAL-PHASE2A-AUTHORISED):
   - Decisions D-PUX-1 to D-PUX-8 recorded.
   - Phase 2a build specification published (design section 18): S0, then S6a, S7a and the Feedback 8A/8B search corrections on `portal_course_search_v2`, with v1 kept for rollback.

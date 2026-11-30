@@ -56,8 +56,10 @@ SCOPE = '<span class="scope">Phase 2a build target. Sample data; fictional provi
 def card(c, alt=False, ann=None):
     return no_report(g.course_card(c, alt=alt, ann=ann))
 
+HELP = '<p class="muted small" style="margin:6px 0 0">Describe the course, not the student. Don&#8217;t type names or contact details.</p>'  # S6c screen part (Admin-Config 25.3 item 2); built in Pilot #1822
+
 def hero(q, chips, ann_chips=None, ann_q=None):
-    return g.search_hero(q, chips, ann_q=ann_q, ann_chips=ann_chips)
+    return g.search_hero(q, chips, ann_q=ann_q, ann_chips=ann_chips).replace('</form>', '</form>' + HELP, 1)
 
 def statement(text, sort_default="Best match", ann_s=None, ann_sort=None, note=""):
     opts = ["Best match", "Study level, then fee (lowest first)", "Fee, lowest first", "Fee, highest first", "Next intake"]
@@ -111,7 +113,7 @@ g.board("P2A-05-SearchDefaultSort", "P2A-5. Courses: Prompt I, default sort is s
 # P2A-06 mobile Prompt F
 mtop = '<div class="m-top"><div class="m-row"><b style="font-size:17px">StudySearch</b><span class="spacer" style="flex:1"></span><button type="button" class="btn sm" aria-label="Menu">Menu</button></div></div>'
 m = f"""<div style="width:412px;min-height:100%;background:#f7f5f5">{mtop}<div class="m-content">{SCOPE}
-<form class="searchrow" onsubmit="return false"><input class="q" style="min-width:0;height:48px;font-size:15px" aria-label="Describe the course" value="Bachelor of Nursing Sydne under 40k July"><button class="btn primary" type="button">Search</button></form>
+<form class="searchrow" onsubmit="return false"><input class="q" style="min-width:0;height:48px;font-size:15px" aria-label="Describe the course" value="Bachelor of Nursing Sydne under 40k July"><button class="btn primary" type="button">Search</button></form>{HELP}
 <div class="hscroll"{a(1)}>{g.chips_f}</div>
 <p style="margin:0;font-size:16px;font-weight:700"{a(2)}>3 Bachelor of Nursing courses in Sydney under A$40,000 a year with a July intake.</p>
 <label class="sort">Sort <select aria-label="Sort" style="flex:1"><option>Best match</option></select></label>
@@ -147,7 +149,7 @@ g.board("P2A-08-CountryListAtoZ", "P2A-8. Show all countries: your pins then the
 dsh = f"""{SCOPE}
 <div{a(1)}><h1>Good morning, Saroj</h1><p class="muted" style="margin:4px 0 0">Counsellor &#183; Monday 30 November 2026 &#183; 9:44 am</p></div>
 <p class="small" style="margin:0"{a(2)}>Times shown in Kathmandu time &#183; <a href="#">Change</a></p>
-<section class="hero"><h2>Describe the course you want</h2><form class="searchrow" onsubmit="return false"><input class="q" aria-label="Describe the course you want" placeholder="For example: Master of Data Science in Sydney under $45,000 a year"><button class="btn primary" type="button">Search</button></form></section>"""
+<section class="hero"><h2>Describe the course you want</h2><form class="searchrow" onsubmit="return false"><input class="q" aria-label="Describe the course you want" placeholder="For example: Master of Data Science in Sydney under $45,000 a year"><button class="btn primary" type="button">Search</button></form>{HELP}</section>"""
 g.board("P2A-09-DashboardTimeZone", "P2A-9. Dashboard: greeting, date and time in the person's time zone (S6a, FB-8A.01)", 1440, 560, shell2("Dashboard", dsh))
 
 # P2A-10 time zone picker desktop
@@ -179,6 +181,18 @@ er = f"""{SCOPE}<h1>Entry Requirements</h1>
 g.board("P2A-12-EntryReqQuickSelect", "P2A-12. Entry Requirements: the same quick-select row on every student-country list (S7a)", 1440, 520, shell2("Entry Requirements", er))
 
 manifest = []
+# P2A-13 S6c notice and S7c Clear history (Admin-Config 24.7, 24.8; fixture units U-S6C-NOTICE, U-S7C-CLEAR). Synthetic data only (P1).
+pc = f"""{SCOPE}<h1>Courses</h1>
+{hero("Bachelor of Nursing in Melbourne for Priya S priya.s@example.test 0412 345 678", '<span class="chip">Bachelor</span><span class="chip">Melbourne</span><span class="chip topic">Nursing</span>', ann_q=1)}
+<p class="notice" role="status"{a(2)}>We left out something that looked like personal details.</p>
+{statement("12 Bachelor of Nursing courses in Melbourne.")}
+<p class="muted small" style="margin:18px 0 4px">On the Dashboard:</p><section class="card" style="margin-top:0"{a(3)}><h2 style="margin-top:0">Pick up where you left off</h2>
+<ul class="mini"><li>Searched &#8220;Master of Data Science in Sydney&#8221; &#183; <span class="muted small">9:12 am</span></li><li>Opened Bachelor of Nursing (Deakin University) &#183; <span class="muted small">Yesterday</span></li></ul>
+<div class="actions"><button type="button" class="btn sm">Clear history</button></div>
+<div role="dialog" aria-label="Clear history" class="card" style="border:2px solid #23205a;margin-top:10px"{a(4)}><p style="margin-top:0"><b>Clear your recent searches and opened items?</b> Proposals, saved courses and reports are not affected.</p><div class="actions"><button type="button" class="btn primary sm">Clear history</button><button type="button" class="btn sm">Cancel</button></div></div>
+<p class="muted small"{a(5)}>After: &#8220;Cleared 37 recent items.&#8221; (the count comes from the server)</p></section>"""
+g.board("P2A-13-PrivacyNoticeClearHistory", "P2A-13. S6c notice when personal details were left out of a search; S7c Clear history with a confirm step (Dashboard resume panel)", 1440, 980, shell2("Courses", pc))
+
 for bd in g.BOARDS:
     name = bd["name"]
     with open(os.path.join(ROOT, "project", name + ".dc.html"), "w", encoding="utf-8") as f:
