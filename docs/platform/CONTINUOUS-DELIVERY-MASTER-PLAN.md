@@ -1630,3 +1630,22 @@ Read-only. Acknowledged in the S2-AER Drive document at 09:55 AEDT. No row chang
 - 1 Dec 2026 07:40 AEDT, S1-Build: Pilot #1832 is live (s1493 stale alerts, s1494 worker deferral v1.0.78, s1495 portal v2 safeupdate). #1831 UAT is green and on automerge. v1 is retained.
 - 1 Dec 2026 08:25 AEDT, S1-Build: s1496 (v2 speed, answers unchanged) and s1497 (entry PDF kept pages, worker v1.0.79) are in release. The L4 lineage pack is published. Adopted from the parked Portal lane: #1833, the FB-3.3 and FB-4A.5 live-acting proofs, and the Nepal and 076109C/081518K academic-entry data backlog (AER lane).
 - 1 Dec 2026 09:05 AEDT, S1-Build: s1496 and s1497 are live. v2 has 0 timeouts in 40 authenticated calls (median 1.37 s for "MBA in Sydney"). On UCOL, the native read ran within budget but both models answered empty (AER lane: reader question). #1833 is in release. For the scholarships lane: provider discovery has stopped (30 waiting, critical alert).
+
+## S1-Build non-blocking backlog register (opened 1 Dec 2026, Platform Admin 09:15 AEDT)
+
+Each row is owned by the lane named and none blocks another. S1-Build keeps this table current. A row leaves the table when its fix is merged and read back live.
+
+| ID | Item | Owner lane | Found | Status |
+|---|---|---|---|---|
+| BL-1 | Portal search v2 ignores a course code ("106623K" returns 24,009 courses; v1 returns the course) and orders "Bachelor of Business" without 106623K on page one. Post-activation UAT 46525496499 failed FB-6.C01-02 and FB-5.1-01, and v1 was restored at 22:40 UTC. Blocks the v2 cutover. | S1-Build (Portal search) | 1 Dec 09:40 | Open, next |
+| BL-2 | Portal search v2 temp-table pass: every broad call builds the 4,053-row in-scope set (stage 17). Under cron load "MBA in Sydney" reaches 3.6 s p90 (median 1.37 s). | S1-Build (Portal search) | 1 Dec 09:05 | Open |
+| BL-3 | UCOL (source cdc074a8, run 7a4bd767) is held on its kept pages (sha f4c66b87, worker v1.0.79). Both pinned models answered empty on the 38-country table on page 1. The table parser or prompt needs work; no further model spend until then. | AER lane | 1 Dec 08:50 | Handed over |
+| BL-4 | Nepal academic entry: 22 of 26 found courses have no Nepal row (FB-8A.06; run 46499386829). | AER lane | 1 Dec 07:02 | Open, data |
+| BL-5 | Academic entry lines missing for La Trobe College 076109C and SAIBT 081518K (FB-7.C07-03/C08-04/C09-04). | AER lane | 1 Dec 07:12 | Open, data |
+| BL-6 | 16 AER Layer 4 reads held as incomplete (E13), including 061294J, 084268K and 070333K; each needs a corrected read or a rejection. | AER lane / Platform Admin | 1 Dec 09:25 | Held |
+| BL-7 | Scholarship provider discovery stalls: 30 candidates refused `not_eligible` (DR-15) are deferred and picked again every run, blocking the queue. Each needs a $0 direct read (Tier 1 fetch) or to be parked. | Scholarships lane | 1 Dec 09:35 | Open, critical alert |
+| BL-8 | The consumer API snapshot reports `search_master_page2` as failing when it was only skipped for its 6 s time budget at :x3 minutes. Count a skip as not measured, or move the snapshot off the busy minute. | Consumer API / platform health | 1 Dec 09:35 | Open, false positive |
+| BL-9 | Alert delivery: 7+ alerts pending with no destination (the "Work queue alerts" scheduled task is not in this account). A delivery sink is needed. | Platform Admin decision | 1 Dec 07:40 | Decision |
+
+- 1 Dec 2026 09:45 AEDT, S1-Build: v2 cutover rolled back to v1 (BL-1). AER approvals refused by E13 (BL-6). Gordon sync s1498 is in release. Backlog register opened (BL-1 to BL-9).
+
