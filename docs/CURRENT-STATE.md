@@ -1,3 +1,18 @@
+**S1-Build, 30 Nov 2026 14:45 AEDT (PC-20261130-1413-RELEASE-GATE): s1400 live; #1800, #1799, #1804 and #1803 released in version order; dry-run queue fix (s1404) in release.**
+- **Live head `20261202080000`.** Each release had its own successful `dry-run` check on its exact head against the live head of the moment, merged by the `automerge` label, and `Deploy on merge` succeeded. Read back after each: G3 75/48 with no drift, cron 137, locks 7,588.
+
+  | Pull request | Lane | Migrations | Read back |
+  |---|---|---|---|
+  | #1802 | S1-Build s1400 | `20261202032000` | `native_intake_submit_v1` md5 3158182…; no client role can run it |
+  | #1800 | S2-Build s1403, s1410 | `040000`, `041000` | four `gdam_*` adapters, none client-executable; `structured_intake_submit_v1` now 7ff12253 |
+  | #1799 | S2-RM-Design s1425 to s1428 | `050000` to `053000` | module `native-l4-decision` (l4) registered; `layer4.native_decision_fields` is empty, so no field is decided natively |
+  | #1804 | S2-Intakes s1450 | `070000` | `calendar_dated_periods_v2` now 3dc563f4; owner reads back the 36 deadline rows |
+  | #1803 | S2-Scholarship-Readers s1460 | `080000` | Toronto 446191a2: CAD 225,000 maximum, programme duration, 4 tiers, still published |
+
+- **Queue contention, cause and fix.** The dry-run workflow used one GitHub concurrency group. A group keeps a single pending run and cancels the others, so a burst of hand-started rehearsals (12 in 15 minutes from one probe branch) cancelled #1802's three gate runs and #1803's rehearsal twice. s1404 (Pilot, workflow only) removes the group: each run waits in `scripts/ci/dry-run-turn.sh` while an earlier run (lower run id) is queued or running. One dry run at a time, first come first served, none cancelled; the wait is capped at 40 minutes. Until it merges, S1 labels one pull request at a time.
+- **S2-Build #1805 (s1411) and #1806 (s1413)** were at `041100` and `041200`, now below the live head. Their owner renumbers them to `20261203041100` and `20261203041200` (above every pending claim) and rehearses on the exact head. They are released after that.
+- **Native GDAM:** 1 native module (`native-l4-decision`, no field released), 0 native receipts. The first genuine native admission waits for S2-Build's L3 module (#1805) and its worker invocation.
+
 **S1-Build, 30 Nov 2026 13:00 AEDT (PC-20261130-1235-ALL-LANES): s1399 live (head 20261202031000); s1400 in release (migration 20261202032000, DW-19.N1 release 1b).** S2-RM-Design found that PL/pgSQL writes a statement frame before the caller's function frame when the call sits in an assignment, PERFORM or EXECUTE, and the statement text may span lines. s1398 read line 2 and so refused a registered module that called through an assignment. s1400 makes the native entrypoint take the first function frame after its own, skips statement frames (multi-line text included), and refuses a SQL function frame first. `structured_intake_submit_v1` is unchanged: its only native caller uses RETURN, which adds no frame, so S2-Build's s1410 guard (md5 463ecf2a) stands. Rehearsal 46337056902 with a probe module:
 - accepted: assignment, multi-line assignment, PERFORM, RETURN, EXECUTE;
 - refused: a SQL wrapper, a forged frame in statement text from an unregistered function, a direct call.
