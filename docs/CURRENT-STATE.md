@@ -1,3 +1,10 @@
+**S1-Build, 30 Nov 2026 15:20 AEDT (PC-20261130-1407-OUTCOME): s1405 in release, central AI record null characters (worker v1.0.72, no migration); s1404 live.**
+- **Defect:** jsonb refuses U+0000. A null character in a calendar or English policy answer, or in the stored page text it quotes, failed `svc_central_ai_record` with "unsupported Unicode escape sequence". The call's cost was lost (recorded as 0).
+- **Affected:** 6 `pipeline.central_ai_queue` items, all `failed` after 3 attempts: 5 `intake_calendar`, 1 `english_policy`, created 14 Oct to 11 Nov.
+- **Fix:** the record payload goes through the shared `noNul` helper (`fees.ts`), as the lean, pre-AI and fee records already do.
+- **Not requeued:** the failed items are left as they are (no blind replay). The next read of those calendars goes through the fixed record.
+- **s1404** (Pilot #1807) is live. Migration dry runs take turns by run id; the concurrency group is gone.
+
 **S1-Build, 30 Nov 2026 14:45 AEDT (PC-20261130-1413-RELEASE-GATE): s1400 live; #1800, #1799, #1804 and #1803 released in version order; dry-run queue fix (s1404) in release.**
 - **Live head `20261202080000`.** Each release had its own successful `dry-run` check on its exact head against the live head of the moment, merged by the `automerge` label, and `Deploy on merge` succeeded. Read back after each: G3 75/48 with no drift, cron 137, locks 7,588.
 
