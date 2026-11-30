@@ -389,6 +389,21 @@ s1402 (S2-Build, integrated by S1) puts the daily AER validation renewal on two 
 
 **S1-Build, 29 Nov 2026 11:50 AEDT (`PC-20261129-0656` to `1100`): s1376, s1378 and s1379 consolidated in release (Pilot #1778, worker v1.0.69).**
 - **What it reads:** S2-AER's s1379 branch on main 011e5a20: s1376 (bounded entry window past `entry.pdf_max_pages`, c9068c6, and a programme or fee table never seeds a run, 83b4875), s1378 (a two-row header band that splits a merged header cell is one table, `pdf.ts` grids, 902b046; TAFE NSW) and s1379 (a programme or fee page never extends an entry run; real-geometry fixtures `canterbury_p29_31` and `tafensw_header`, e2260fa). No setting, cap, migration, fetch or spend change.
+- **S1-Build, 1 Dec 2026 09:05 AEDT: s1496 and s1497 are live (Pilot #1834, merge df4012e9). Migration `20261210010000` applied at 21:37 UTC. Worker v1.0.79 is coverage-sweep version 408.**
+  - **v2 through live authenticated PostgREST (Platform Admin session, 21:39–21:43 UTC).**
+    - 40 calls, 0 timeouts; counts unchanged (910/3,143; 5/37; 4,053; 6/10).
+    - "MBA in Sydney" over 16 spaced calls: v2 median 1.37 s, p90 3.6 s, max 4.7 s. v1: median 0.66 s, p90 1.66 s.
+    - The first call took 2.2 to 2.7 s; earlier today the same call took 8.5 s and timed out (57014).
+    - The slow calls fall in cron-busy minutes (v1 slows there too). Warm calls meet the 1.5 s target; cold calls are near the 2.5 s target, and contention peaks are above it.
+    - `portal.search_function_version` = v1. The cutover is the Platform Admin's decision.
+  - **UCOL single approved read (run 7a4bd767; on-demand record 71062333, opened and closed).**
+    - Re-queued by the Platform Admin function at 21:41 UTC and read by v1.0.79 at 21:46.
+    - The container read was warm: 4.6 s, US$0.0186. Its pages are now kept, 5.6 KB, under SHA-256 f4c66b87.
+    - The native L3 read ran inside the budget with no deferral. Both pinned models (mistral-small-3.2 then qwen3-30b) answered empty (`ai_invocations` outcome failed / empty, no cost recorded), so the run is held_unparsed again. Nothing reached L3 intake, L4 or canonical.
+    - The time-budget defect is closed. The empty model answer on this 38-country page is a reader question for the AER lane; no further paid read was made.
+  - **Alerts (read only, not taken).** 7 pending. Critical: "Scholarship provider discovery has stopped: 30 waiting" (scholarships lane), and the consumer API probe `search_master_page2` flapping (recovered 08:08). Delivery stays undecided: no duplicate scheduled task.
+  - **#1833 (adopted).** main merged in; the `deployed-uat.yml` conflict was resolved by running both s1478 and s1479. Released next.
+
 - **S1-Build, 1 Dec 2026 08:25 AEDT: Portal search v2 speed (s1496) and entry PDF kept pages (s1497, worker v1.0.79) in release (Pilot branch `s1-build-s1496-v2-perf`).** Platform Admin decisions of 07:29 and 08:02 AEDT are recorded in M3.
   - **Cause of the 57014.** It was contention, not an unindexed scan or a vector index load. The same v2 call takes 0.8 to 1.6 s while the database is quiet and 3.4 to 6.6 s while a minute's cron jobs run (29 jobs in the 21:03 UTC minute; 11 during the 20:16 UTC timeout, including `search-course-refresh`).
   - **Fix: less work per call, same answers.**
