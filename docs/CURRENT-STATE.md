@@ -1,3 +1,16 @@
+**S1-Build, 30 Nov 2026 16:10 AEDT: s1405 live (worker v1.0.72, Pilot #1808); s1406 in release (DW-19.N1 release 2, migration 20261203030000).**
+- **s1405 read back:** the deployed `coverage-sweep` (version 401) carries `coverage-sweep-worker-v1.0.72` and the `noNul` record call.
+- **s1406** adds three read-only functions in schema `security`, none runnable by a client role. The sample size is the setting `gdam.readback_sample_rows` (20).
+  - `gdam_l1_lineage_check_v1()` checks Layer 1 register lineage.
+  - `gdam_admission_trace_v1(item)` traces one receipt: submitter and native module, writer, Layer 4, canonical rows, course document and audit events. Its stage is computed from the canonical and consumer rows.
+  - `gdam_admission_readback_v1(since, native_only)` gives the stage counts and the newest traces.
+- **Rolled-back rehearsal 46352007940 on the live database:**
+  - **L1 lineage:** 27,230 current and 32,236 superseded observations, 0 faults, 0 duplicate current.
+  - **Receipts:** 31 in all; 17 admitted (active entry rows) and none published, because their course documents are unpublished.
+  - **Native:** 0 receipts.
+- **First native admission:** waits on S2-Build #1805 (L3 module and worker invocation). It is proved with `security.gdam_admission_readback_v1(null, true)`; no artificial receipt is made.
+- **Release order:** s1406 `030000` → #1805 `20261203041100` → #1806 `20261203041200`. #1806 rebases on worker v1.0.72 and takes v1.0.73.
+
 **S1-Build, 30 Nov 2026 15:20 AEDT (PC-20261130-1407-OUTCOME): s1405 in release, central AI record null characters (worker v1.0.72, no migration); s1404 live.**
 - **Defect:** jsonb refuses U+0000. A null character in a calendar or English policy answer, or in the stored page text it quotes, failed `svc_central_ai_record` with "unsupported Unicode escape sequence". The call's cost was lost (recorded as 0).
 - **Affected:** 6 `pipeline.central_ai_queue` items, all `failed` after 3 attempts: 5 `intake_calendar`, 1 `english_policy`, created 14 Oct to 11 Nov.

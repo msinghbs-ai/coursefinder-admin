@@ -214,3 +214,17 @@ Released in version order, each with its own exact-head `dry-run` check against 
 New claims use the next day prefix `20261203` with the lane's band suffix (S1 `03xxxx`, S2-Build `04xxxx`, S2-RM-Design `05xxxx`, S2-AER `06xxxx`, S2-Intakes `07xxxx`, S2-Scholarship-Readers `08xxxx`). Each version must be strictly above the live head when its pull request is released.
 
 **Dry-run queue (s1404).** The shared concurrency group is removed. Runs take turns by run id, so neither a rehearsal nor a gate is ever cancelled by a newer run. Lanes may dispatch rehearsals without timing them around each other. Each run still holds the queue while it runs, so batch read-only probes into one run.
+
+## 10. Release 2: lineage and admission read-back (s1406, migration `20261203030000`)
+
+Three read-only `security` functions; no client role can run them.
+
+| Function | What it proves |
+|---|---|
+| `gdam_l1_lineage_check_v1()` | Every Layer 1 register observation has a registered source, evidence from that source, a course still holding the code, a hash and a snapshot; at most one current observation per course, scheme and code |
+| `gdam_admission_trace_v1(item)` | One receipt end to end: submitter and native module, writer and result, Layer 4 item, canonical rows (entry rows, matrix run, scholarship), course document, audit events; stage received, held, rejected, compared, proposed, admitted or published |
+| `gdam_admission_readback_v1(since, native_only)` | Stage counts by submitter, domain and stage, and the newest traces |
+
+**A native admission counts as proved when** `gdam_admission_readback_v1(null, true)` shows a receipt from a registered, enabled `native-*` module that has reached `admitted` (active canonical row) or `published`. A lane's report alone does not count.
+
+**At release:** 0 native receipts. The L1 lineage check found 0 faults.
