@@ -20,18 +20,18 @@ An item can carry two classes (for example DATA + VERIFY). It closes only when e
 
 | ID | Item | Class | Portal action and evidence | State (1 Dec 06:10) |
 |---|---|---|---|---|
-| FB-3.1-01 | Nursing search returned Accounting and Teaching | VERIFY; V2 | Search "Nursing": every exact card is a nursing course. v2 makes the programme a hard filter (D-PUX-1). | s1479 (v1 now); s1478 after v2 |
-| FB-3.2-01 | Entry Requirements timed out for La Trobe and JCU Nursing | VERIFY | Entry Requirements loads La Trobe and JCU Nursing within the page timeout | s1479 |
-| FB-3.3-01 | Compare selections not kept; heart and side-by-side table | VERIFY | Saved courses and Compare render (read-only). Saving is `@live-acting`, so it runs only with the switch on. | s1479 (render); save under the live-acting switch |
-| FB-3.5-01 | Show state and campus cities instead of regions | VERIFY | Cards show "NSW · Sydney" or "Multiple campuses" (s1271, s1275) | s1479 |
-| FB-4A.1-01 | "Melbourne under $40,000/year" returned zero | VERIFY; V2 | The search returns results with Melbourne and budget chips | s1479 |
-| FB-4A.3-01 | Australia selection lost between tabs | VERIFY | Study in = Australia persists across Courses, Providers and Scholarships | s1479 |
+| FB-3.1-01 | Nursing search returned Accounting and Teaching | VERIFY; V2 | Search "Nursing": every exact card is a nursing course. v2 makes the programme a hard filter (D-PUX-1). | **Proved live** 1 Dec (s1479, runs 46495449989/46496634383): 10 of the first 10 are nursing courses. Ready for Closure. |
+| FB-3.2-01 | Entry Requirements timed out for La Trobe and JCU Nursing | VERIFY | Entry Requirements loads La Trobe and JCU Nursing within the page timeout | **Proved live**: HTTP 200 in 0.8–0.9 s for both. Ready for Closure. |
+| FB-3.3-01 | Compare selections not kept; heart and side-by-side table | VERIFY | Saved courses and Compare render (read-only). Saving is `@live-acting`, so it runs only with the switch on. | Render **proved live** at 1440 and 412 px. The save and compare round trip still needs the live-acting switch or Closure's manual check. |
+| FB-3.5-01 | Show state and campus cities instead of regions | VERIFY; BUILD | Cards show "NSW · Sydney" or "Multiple campuses" (s1271, s1275) | **Proved live** (no "2/4"). Defect found: city names in capitals. Fix in Pilot #1833 (`cityText`). |
+| FB-4A.1-01 | "Melbourne under $40,000/year" returned zero | VERIFY; V2 | The search returns results with Melbourne and budget chips | **Proved live**: 20 courses, with the Melbourne and "Under A$40,000 a year" chips. (The v1 parser also adds a "Year" topic chip; v2 replaces it.) |
+| FB-4A.3-01 | Australia selection lost between tabs | VERIFY | Study in = Australia persists across Courses, Providers and Scholarships | **Proved live** on Providers, Scholarships, Entry Requirements and Courses. Ready for Closure. |
 | FB-4A.5-01 | Shortlist and printable 2-page proposal | VERIFY | Proposal sheet renders and prints (A4). Creating a proposal is `@live-acting`. | Live-acting switch or S1-Feedback-Closure manual |
-| FB-4A.9-01 | Mobile stacked cards, campus lists, two-course compare; student and partner accounts | VERIFY; APPROVAL | 412 px stacked cards and compare at 412 px. Student and partner accounts are not approved (APPROVAL). | 412 px: s1473/s1478 passing; compare at 412: s1479 |
-| FB-4A.11-01 | Explain the match (location, budget, level, intake) | BUILD; V2 | The v2 exact card shows "Matches: …" from `met[]`. Alternatives already show "Does not meet: …". | Building s1479 |
-| FB-5.1-01 | Prefer the 2026 fee where 2026 and 2027 exist; label the year | VERIFY | The card fee line shows "2026 fee" or "2027 fee" | s1479 |
+| FB-4A.9-01 | Mobile stacked cards, campus lists, two-course compare; student and partner accounts | VERIFY; APPROVAL | 412 px stacked cards and compare at 412 px. Student and partner accounts are not approved (APPROVAL). | **Proved live** at 412 px: one-column cards, and Saved fits. Accounts are APPROVAL. |
+| FB-4A.11-01 | Explain the match (location, budget, level, intake) | BUILD; V2 | The v2 exact card shows "Matches: …" from `met[]`. Alternatives already show "Does not meet: …". | Built in Pilot #1833 (browser-proved in s1476). Live once v2 is on. |
+| FB-5.1-01 | Prefer the 2026 fee where 2026 and 2027 exist; label the year | VERIFY | The card fee line shows "2026 fee" or "2027 fee" | **Proved live**: 13 of 13 fee lines say "per year" and give a year. Which year is chosen is the server rule (`primary_fee_v1`). |
 | FB-5.2-01 | Nepal missing; pin India and Nepal | VERIFY | Live since #1818 (S7a): quick-select row plus A to Z place | S1-Feedback-Closure (A5–A8) |
-| FB-7.C09-05 | La Trobe Master of Data Science study-level filter | VERIFY | Entry Requirements with level Master lists 092396B or 119511M | s1479 |
+| FB-7.C09-05 | La Trobe Master of Data Science study-level filter | VERIFY | Entry Requirements with level Master lists 092396B or 119511M | **Proved live**. Ready for Closure. |
 | FB-7.C10-02 | CDU combined course 107256J level filter | APPROVAL | D-FB-3 decision pending | Held |
 | FB-8A.01 | Australia time zone shown to a Nepal viewer | VERIFY | Live (S6a). s1473 proves the time zone line at 1440 and 412 px. | S1-Feedback-Closure (A3, A4); fixture U-8A01 weekday corrected (v5) |
 | FB-8A.02 | Nepal missing from the quick-select row | VERIFY | Live (S7a) | S1-Feedback-Closure |
@@ -72,3 +72,4 @@ An item can carry two classes (for example DATA + VERIFY). It closes only when e
 ## Hourly log
 
 - 1 Dec 2026 06:10 AEDT: tracker created. Open P0: search v2 fails for signed-in users (`pg_safeupdate`, s1483 lines 489 and 495; S2-Build). v2 is not switched on. Fixtures moved to v5 (U-8A01/U-8A01b weekday format corrected). Next: s1479 (BUILD FB-4A.11, FB-8A.06; VERIFY evidence capture).
+- 1 Dec 2026 06:50 AEDT: live retest on branch s1479 (runs 46495449989 and 46496634383, green at 1440 and 412 px). 9 Pilot UI/UX items proved (FB-3.1, 3.2, 3.3 render, 3.5, 4A.1, 4A.3, 4A.9, 5.1, 7.C09-05). One Portal defect found and fixed in #1833 (city capitals). Course read-back: 26 of 30 courses found; all meet the Portal display rules. Data items routed per owner on #1293 (comment 7289978335): fees not recorded 8 courses; MIT 110650F fee without a year; intakes missing 3; no Nepal academic row on 19 courses, 7 re-capturing; SAIBT 081518K no link; JCU 010438J 2025 handbook link; 4 courses not found (catalogue or specialisation). Still to do: reproduce FB-7.C07-03/C08-04/C09-04 (entry minimum under the filter).
