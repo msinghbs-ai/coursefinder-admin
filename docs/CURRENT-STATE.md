@@ -23,6 +23,17 @@
 - **Findings, read only, nothing changed:** the existing "Admitted" figure counts machine-proposed active rows; course and consumer-document status agree on all 44,743 courses (10 published); Collarts has its provider switch on and 139 of 139 courses unpublished; Newcastle0100472 row `e40af1f6` is a scholarship threshold (base ATAR 95+) stored as `min_entry_score` 95 on an active domestic `general_note`, and 7 such rows exist, all on unpublished courses. Owners and the protected correction are named in the record.
 - **Release order:** this change takes `061000`, above the open `041100`, `041200`, `042000` and `051000`; it touches no file those pull requests change.
 
+**S1-Build, 30 Nov 2026 22:20 AEDT (PC-20261130-WEEKEND-24X7-DELIVERY): #1812 live (worker v1.0.77); #1817 merged; #1818 (s1471, Portal S6a/S7a) in release; Portal handover reconciled.**
+- **#1818 (S2-Build s1471, `20261205042000`):**
+  - **Scope:** time zone and country quick-select. Additive columns on `portal_user_prefs`; settings `portal.default_timezone` and `portal.quick_select_max`; `portal_timezones_v1` and `portal_context_v1` (Viewer and above, unchanged rank rule); `portal_prefs_save_v1` md5-guarded and still Viewer and above; Portal screens.
+  - **Integration:** branch merged with main. Pre-flight passes above `20261205041000`. A full local run shows no failure that main doesn't already have; the deployed-only s1409 specs need the live site and are excluded, as in CI.
+  - **CI:** the first test-evidence check failed only on "parity outcome missing" from the stale base, and is re-running on the merged head.
+- **Handover reconciled:**
+  - #1818 is S2-Build's last Portal frontend change, built under its claim before the transfer.
+  - From its merge, `portal/src`, the Portal Worker, the Portal screen tests and specs s1472–s1480 belong to S1-Portal-UX-Search. s1471 stays with S2-Build.
+  - S2-Build keeps the shared database, RPCs, security, s1481–s1490 and migrations `20261205042000`–`049999`.
+  - S1-Portal-UX-Search acknowledgement is still pending, so the Portal lane makes no frontend edit until it is recorded.
+
 **S1-Build, 30 Nov 2026 21:25 AEDT (PC-20261130-GDAM-OPERATIONAL-PRIORITY, PC-20261130-PILOT-PR-CLEANUP): #1816 live; Portal journey passing; #1812 and s1409 in release; #1502 closed.**
 - **#1816 (S2-Build s1415) is live.**
   - Head `20261205041000`. `coverage-sweep` version 405 runs worker **v1.0.76**, with the native L3 entry-table shape gate (`reading.native_l3_min_table_lines` 3, `reading.native_l3_max_pages` 6).
