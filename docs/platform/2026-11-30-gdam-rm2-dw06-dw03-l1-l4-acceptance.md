@@ -208,10 +208,55 @@ All results below were read from production, read only.
 - **Negative:** `authenticated` and `anon` cannot execute `security.gdam_course_lineage_v1` (`has_function_privilege` false).
 - **Cycle:** the read is read-only and computed on demand. Its L1 values change only when a natural register cycle writes new editions, which will be checked on 2 Dec and 9 Dec together with `gdam_l1_lineage_check_v1`. Its L4 values change only when a decision is made.
 
+### 3e. Location and contact pages are never a course page (s1430, Pilot #1826; 1 Dec 2026 02:05 AEDT)
+
+**What was wrong (DW05, Academy of Diving 3887 / 2235).** Title search bound the provider's location pages as course pages. The read refused each one, and the binder moved to the next search result, which was another location page. Each step is a paid render:
+- 3887 went `location.php?id=1` -> `location.php?id=22`;
+- 2235 went `location.php?id=26` -> `p-locat.php?id=18`;
+- 2 credits in total, with no evidence, identity or link from either page.
+
+Measured live (read only):
+- 10 earlier location or contact bindings at 9 providers ended as `identity_mismatch` after a read;
+- 5 such pages are bound now (Academy of Diving 2, Xceed 2, WCE 1), all `needs_render`, with no identity, no lock and no active official link.
+
+Holding two URLs would not stop the next rebind (S1-Build, admin #1293 comment 7281816733). The rehearsed hold in 7277984422 is withdrawn in favour of this rule.
+
+**Rule.** The rule is the existing setting `pages.not_course_patterns` ("Never a course page", Settings › Pipeline settings › Course pages). `security.not_course_page_v1` reads it, and the trigger `coverage_page_refused_host` applies it in every binding lane, so there is no binder code change. Three patterns are added:
+
+| Pattern | Catches |
+|---|---|
+| `/(p-)?locat(e\|ion\|ions)?\.php(\?\|$)` | location page scripts |
+| `/(our-\|find-\|campus-)?locations?/?(\?.*)?$` | a trailing locations page |
+| `/(find-us\|contact(-us)?(-[a-z0-9-]+)?)/?(\?.*)?$` | a trailing contact page |
+
+Two kinds of address are kept and covered by regression cases in `s1430`:
+- a campus inside a course address (SIT `.../course/<title>/campus/Queenstown`);
+- a contact path with more parts after it (Trinity `.../contact/enrolments/international-students`, read by CRICOS code).
+
+Against every row of `pipeline.coverage_course_pages`: 0 matches on a page read with an identity, set by hand or locked.
+
+**Existing pages.** The 5 bound pages that match are blocked for their course and marked `mismatch` / `not_course_page`, with the next read cleared, as on 21 Oct (20261021235000). None has an active official link, so nothing reaches the consumer and no search refresh is needed.
+
+**Qualification.** Rolled-back rehearsal 46445764290 passed (md5 `23f1a2ec`):
+- patterns went from 4 to 7;
+- both Academy of Diving courses became `mismatch` / `not_course_page` with no next read;
+- 5 blocks were added;
+- pages read with an identity that match: 0;
+- locks stayed at 7,588.
+
+The one remaining bound match is pre-existing and was left alone on purpose: MacEwan, a `journals.` address with an `official_url` lock.
+
+**Checks.**
+- G1: no job.
+- G2: an existing setting, with its reason and an audit event.
+- G3: 75/48 unchanged.
+- No spend: the change stops renders.
+- S1-Build releases it. After the deploy, RM2 reads back the setting and the five pages.
+
 ## 4. Open and not claimed
 
 - **L1 route (agreed with S1, admin #1293 comment 7269492079).** L1 stays on the existing service entrypoint (the AU edge worker, with its own source, evidence and snapshot lineage). `native-l1-cricos` is not registered: a database-side L1 caller would need a staging table or queue, and the lineage is already proved from the observation rows.
 - **Completion test.** DW-06.N1 L1 is recorded complete after the natural CRICOS cycles on 2 Dec and 9 Dec. The test is `security.gdam_l1_lineage_check_v1()` (S1 s1406) returning `ok = true` after each cycle, with observation counts that move. At 16:20 AEDT it showed 27,230 current and 32,236 superseded, 0 faults.
 - Full onboarding completion (provider and course creation across destinations) is not established by these adapters. The AU onboarding writer `svc_layer1_apply_cricos_records` is unchanged and remains AU-only.
 - NZ and CA register facts stay dry run only until the Platform Admin decides otherwise. That decision is not requested now.
-- s1430 to s1434 remain reserved for RM2. Further RM2 versions are on the 3 Dec slot (`2026120305xxxx`).
+- s1430 is used (Pilot #1826, version `20261208051000`). s1431 to s1434 remain reserved for RM2; further RM2 versions go above the live head.
