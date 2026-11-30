@@ -2,7 +2,7 @@
 
 **Instruction:** PC-20261130-PORTAL-FEEDBACK-PLAN (SS-Programme-Control, 30 Nov 2026; Admin #1293 comment 7272912144), approved with final S1 naming as PC-20261130-PORTAL-FEEDBACK-AUTHORISED (Admin #1293 comment 7273226163). Platform Admin assignment to chat `S1-Portal-Admin-Config`, 30 Nov 2026 19:39 AEDT.
 **Chat:** `S1-Portal-Admin-Config` (Claude Code, Opus 5.5). Design only.
-**Status:** v1.1 DESIGN APPROVED — decisions D1–D10 recorded by the Platform Admin on 30 Nov 2026 (section 20). The Phase 2 implementation scope in section 24 is returned for one consolidated approval. Nothing in this document is built, migrated, deployed, scheduled or paid for.
+**Status:** v1.2 DESIGN APPROVED — decisions D1–D10 and the Portal UX decisions recorded (section 20). **Phase 2A authorised** (PC-20261130-PORTAL-PHASE2A-AUTHORISED, Admin #1293 comment 7274365923): S0 read-only preflight, S6a time zone and S7a student-country quick-select only, beside S1-Portal-UX-Search's search corrections. Every branch, branding, branch-localisation and reporting slice stays **held** (section 24). Nothing in this document is built, migrated, deployed, scheduled or paid for yet.
 **Design authority:** this file (repository first, PC-20261129-REPO-DESIGN-AUTHORITY). Drive and M3 hold links only.
 **Coordinates with:** `S1-Portal-UX-Search` (Portal screens, search, PDF templates), `S1-Feedback-Closure` (acceptance coordination for the Feedback register), `S1-Build` (sole integration and release), `S2-Build` (Portal and feature build, Portal single writer).
 **Feedback register items extended, not duplicated:** FB-8A.01 (time zone), FB-8A.02 (country quick-select), FB-4A.6-02 (issue reporting from the course record).
@@ -26,7 +26,7 @@ This design adds, on the existing Supabase backend and shared sign-in:
 9. **Reporter status, duplicate detection across reporters, owner routing, in-app resolution notices and stakeholder reporting**, all on the existing R1 and R3 contracts.
 10. **Admin screens** under the existing Users & roles page (Branches, Branch access) and Settings, with a role matrix, data and API contracts, row-level security and negative security tests.
 
-Everything is additive: no new authentication system, no second issue tracker, no new cron job or schedule, no spend, and no consumer API (G3) object touched. The Platform Admin decided D1–D10 on 30 Nov 2026 (section 20). Delivery is split into eleven slices: the S0 preflight first, then the time zone (S6a) and quick-select (S7a) quick wins, with the branch, branding and reporting slices prepared in parallel where dependencies allow (section 19). Section 24 is the Phase 2 scope for one consolidated approval.
+Everything is additive: no new authentication system, no second issue tracker, no new cron job or schedule, no spend, and no consumer API (G3) object touched. The Platform Admin decided D1–D10 on 30 Nov 2026 (section 20). Delivery is split into eleven slices (section 19). Phase 2A is authorised: the S0 preflight, the time zone (S6a) and the student-country quick-select (S7a); the branch, branding, branch-localisation and reporting slices stay held (section 24).
 
 ## 2. What was read (evidence base)
 
@@ -405,7 +405,7 @@ A Portal warning that an intake or deadline has passed (mock-up v2 board 4 "Befo
 
 ### 11.2 Submit
 
-`public.counsellor_feedback_submit_v1(p_args)` keeps its signature and R1 behaviour and accepts the new optional keys. Authorisation: `origin = 'admin'` keeps the rank 2 check; `origin = 'portal'` uses the Portal principal (`counsellor`, `subagent` or `support`), so subagents can report. Viewers stay unable to report (unchanged R1 rule) unless the Platform Admin decides otherwise.
+`public.counsellor_feedback_submit_v1(p_args)` keeps its signature and R1 behaviour and accepts the new optional keys. Authorisation: `origin = 'admin'` keeps the rank 2 check; `origin = 'portal'` uses the Portal principal (`counsellor`, `subagent` or `support`), so subagents can report. Viewers: see section 11.4 (D-PUX-4).
 
 ### 11.3 Entry points (screens owned by `S1-Portal-UX-Search` and the R2 owner)
 
@@ -413,6 +413,23 @@ A Portal warning that an intake or deadline has passed (mock-up v2 board 4 "Befo
 - Portal header (every screen): "Report a problem" (kind chosen in the form; route and context filled in).
 - Proposal editor and sheet: "Report a problem with this proposal" (kind `proposal`, proposal and version attached).
 - Courses results: "These results look wrong" (kind `search`, query and chips attached).
+
+### 11.4 Viewer reporting (D-PUX-4: all report kinds, least privilege)
+
+**Decision (Platform Admin, 30 Nov 2026, PC-20261130-PORTAL-PHASE2A-AUTHORISED):** Viewers may report every kind (`data`, `screen`, `search`, `proposal`, `access`, `performance`, `other`). This is design policy only: it is built in S8 (held) and **nothing in R1 is switched on for Viewers now**. Until S8 is released, `counsellor_feedback_submit_v1` keeps its rank 2 check and Viewers see no report entry point.
+
+**Least privilege when S8 is released:**
+
+| Rule | How it is enforced |
+|---|---|
+| Portal only | A Viewer can submit only with `origin = 'portal'`; the Admin origin keeps rank 2 |
+| Subject must be visible to the Viewer | A `course_id`, `provider_id` or `scholarship_id` must pass the same scope checks the Viewer's Portal reads use (published providers and scholarships, searched courses, s1143 and s1153 rules); anything else answers `P0002`, the same as a missing id |
+| No confidential records | A Viewer cannot name a `proposal_id` or `proposal_version` (Viewers cannot read proposals): `P0002`. A `proposal` kind report from a Viewer is about a screen they can see, with no proposal reference. Internal notes, Study Square route labels, other people's reports and Layer 4 detail are never read or returned |
+| Context limited to what the Viewer saw | `context` and `displayed_snapshot` accept only the keys of the Viewer screens (route, query, chips, viewport, display time zone, course or provider values shown); unknown keys refused (`22023`); no student details (Viewers have none) |
+| Own reports only | R1's reporter-owned reads (`report_summary_v1`, `report_inbox_v1`, `report_detail_v1`, `report_ack_v1`) return the Viewer's own reports only; a duplicate notice says "a colleague has reported this" with no name, count of reporters only |
+| Own screenshots only | Same S9 rules as every reporter: upload to own open report, view own attachments only, no one else's |
+| No triage, routing or engineering detail | Viewers see the routed owner label only (e.g. "Portal team"), never the lane, integration issue body or operator notes; the engineering reference (IQ number) is shown as a plain reference |
+| Abuse limit | Own daily cap `feedback.viewer_max_per_user_day` (5, 1–20), inside the existing `feedback.max_per_user_day` |
 
 ## 12. Secure screenshot attachments (item 8)
 
@@ -523,8 +540,8 @@ Portal (screens owned by `S1-Portal-UX-Search`, shown in the canvas for context)
 | See internal counsellor note | – | ✓ | own only | ✓ | with membership | with membership | with membership | ✓ |
 | Switch branch | own memberships | own memberships | own memberships | own | own | own | own | any active (support) |
 | Transfer proposal | – | between own branches | – | ✓ | with membership | with membership | with membership | ✓ |
-| Report an issue (Portal) | – (R1 rule) | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
-| See own reports and attachments | – | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
+| Report an issue (Portal) | ✓ all kinds from S8 (D-PUX-4, §11.4); none today | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
+| See own reports and attachments | ✓ own only, from S8 | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | See branch report status | – | – | – | ✓ (no attachments, no notes) | ✓ | ✓ | ✓ | ✓ |
 | Triage, withhold, replace attachments | – | – | – | – | ✓ | ✓ | ✓ | ✓ |
 | Edit routing rules | – | – | – | – | – | ✓ | ✓ | ✓ |
@@ -574,7 +591,7 @@ All functions: one `p_args jsonb` (except where noted), SECURITY DEFINER, `set s
 
 ### 16.3 Settings (G2, all with label, help, range, unit, `used_by`, reason)
 
-`portal.default_timezone` (text, IANA), `portal.subagent_membership_max_days` (365, 1–730), `portal.transition_unassigned_days` (30, 0–90; D2), `portal.quick_select_max` (8, 3–20), `portal.brand_asset_max_bytes` (1,048,576), `feedback.context_max_kb` (8), `feedback.dedupe_window_days` (30), `feedback.attach_on` (1), `feedback.attach_max_files` (3, 0–5), `feedback.attach_max_bytes` (2,097,152), `feedback.attach_max_px` (4096), `feedback.attach_daily_max_per_user` (20), `feedback.attach_url_ttl_seconds` (120, 30–600), `feedback.attach_retention_days` (180), `reports.reopen_window_days` (14), `reports.sla_days` (list by severity), plus the `portal_brand` default rows of 7.1.
+`portal.default_timezone` (text, IANA), `portal.subagent_membership_max_days` (365, 1–730), `portal.transition_unassigned_days` (30, 0–90; D2), `portal.quick_select_max` (8, 3–20), `portal.brand_asset_max_bytes` (1,048,576), `feedback.context_max_kb` (8), `feedback.dedupe_window_days` (30), `feedback.attach_on` (1), `feedback.attach_max_files` (3, 0–5), `feedback.attach_max_bytes` (2,097,152), `feedback.attach_max_px` (4096), `feedback.attach_daily_max_per_user` (20), `feedback.attach_url_ttl_seconds` (120, 30–600), `feedback.attach_retention_days` (180), `reports.reopen_window_days` (14), `feedback.viewer_max_per_user_day` (5, 1–20; D-PUX-4, S8), `reports.sla_days` (list by severity), plus the `portal_brand` default rows of 7.1.
 
 ## 17. Row-level security and access model
 
@@ -638,6 +655,20 @@ Each is a spec with a `// Guards:` line naming this design (section number) and 
 | N42 | (D6) After purge | report, timeline, attachment row, hash and audit entries still present; storage object gone |
 | N43 | (D9) Any attempt to add `mobile` to `pdf.contact_fields` | `22023` (not an allowed field) |
 | N44 | (D8) A version printed again after the branch time zone changes | prepared-at time zone and label from the version snapshot, unchanged |
+| N45 | (D-PUX-4, now) Viewer calls `counsellor_feedback_submit_v1` before S8 is released | `42501`, as today; no Viewer report entry point rendered |
+| N46 | (D-PUX-4) Viewer submits with `origin = 'admin'` | `42501` |
+| N47 | (D-PUX-4) Viewer submits about an unpublished provider, a scholarship outside Portal scope or a course with no search document | `P0002` (same answer as a missing id) |
+| N48 | (D-PUX-4) Viewer submits with any `proposal_id` or `proposal_version`, including a real one | `P0002` |
+| N49 | (D-PUX-4) Viewer `context` with an unknown key, a student field or over 8 KB | `22023` |
+| N50 | (D-PUX-4) Viewer calls `report_detail_v1` or `report_inbox_v1` for another person's report, including the primary of their own duplicate | `P0002` / not listed |
+| N51 | (D-PUX-4) Viewer's duplicate notice | shows "a colleague", never a name, email or branch |
+| N52 | (D-PUX-4) Viewer requests a view link for another reporter's attachment | `P0002` |
+| N53 | (D-PUX-4) Viewer reads Layer 4 detail, operator notes, routing lane or the integration issue body | not returned by any Viewer-callable function |
+| N54 | (D-PUX-4) Viewer submits more than `feedback.viewer_max_per_user_day` in 24 hours | refused with the setting named |
+| N55 | (S6a) `portal_prefs_save_v1` with `timezone` `Mars/Olympus`, `+05:45` or 300 characters | `22023`; stored value unchanged |
+| N56 | (S6a) Another user's preferences read or written through `portal_prefs_save_v1` or `portal_context_v1` | impossible: both act on `auth.uid()` only |
+| N57 | (S7a) `pinned_student_countries` with an unknown code, a duplicate or more than `portal.quick_select_max` | `22023` |
+| N58 | (S6a, S7a) G3 75/48, manual locks, cron count and `portal_*` row counts before and after the migration | unchanged except the new preference columns and setting rows |
 
 ## 19. Delivery slices, owners, dependencies and acceptance
 
@@ -645,9 +676,9 @@ Owners follow PC-20261129-PARALLEL-RESET: `S2-Build` builds complete features (d
 
 | Slice | Scope | Owner | Depends on | Acceptance (production, signed-in, desktop 1440 px and phone 412 px measured) | Est. hours |
 |---|---|---|---|---|---|
-| **S0** Live baseline | Read-only checks of section 23 through the existing live-dry-run workflow | S1-Build | – | Every check answered and recorded; any live-only object found is logged as a governance gap | 2–4 |
-| **S6a** Time zone quick win (FB-8A.01) | `portal_user_prefs.timezone`, `portal.default_timezone`, `portal_timezones_v1`, `portal_context_v1` (time zone part only), one `instantText` helper replacing the four hard-coded zones, labels, DST fixtures | S2-Build (design: this chat; screens: S1-Portal-UX-Search) | – | A Nepal user who sets `Asia/Kathmandu` sees 9:44 am for 03:59Z with the label, and the Dashboard greeting and date in Kathmandu time; date-only values unchanged in all zones; every §9.6 daylight saving, half-hour and quarter-hour fixture passes; guard spec refuses IANA names in `portal/src`; S1-Portal-UX-Search fixture units for 8A.01 pass | 12–18 |
-| **S7a** Quick-select quick win (FB-8A.02) | Quick-select row from `portal.priority_source_countries` on every student-country list, with every country also kept in its A to Z place; personal pins | S2-Build with S1-Portal-UX-Search | – | On Course details, Nepal is in the quick-select row and in its A to Z place; Show all keeps every live country; S1-Portal-UX-Search fixture unit U-8A02 passes | 4–8 |
+| **S0** Live baseline (**authorised**) | Read-only checks of section 23 and 24.3 through the existing live-dry-run workflow | S1-Build | – | Every check answered and recorded in the release evidence; md5 of `public.portal_prefs_save_v1` and `security.portal_rank_v1` captured as the S6a/S7a pre-change guard; any live-only object found is logged as a governance gap | 2–4 |
+| **S6a** Time zone (FB-8A.01) (**authorised**) | Contract 24.4: `portal_user_prefs.timezone`, setting `portal.default_timezone`, `portal_timezones_v1`, `portal_context_v1` (Phase 2A shape), `portal_prefs_save_v1` extended, one time helper replacing the four hard-coded zones, labels, fixtures | S2-Build (design: this chat; screens: S1-Portal-UX-Search; acceptance: S1-Feedback-Closure) | S0 | A Nepal user who sets `Asia/Kathmandu` sees 9:44 am for 03:59Z with the label, and the Dashboard greeting and date in Kathmandu time; date-only values unchanged in all zones; every §9.6 daylight saving, half-hour and quarter-hour fixture passes; guard spec refuses IANA names in `portal/src`; S1-Portal-UX-Search fixture units for 8A.01 pass | 12–18 |
+| **S7a** Student-country quick-select (FB-8A.02) (**authorised**) | Contract 24.5: quick-select row from personal pins then `portal.priority_source_countries` on every student-country list, every country also kept in its A to Z place; personal pins for student countries only (destination lists stay as they are until S7b) | S2-Build with S1-Portal-UX-Search | S0 | On Course details, Nepal is in the quick-select row and in its A to Z place; Show all keeps every live country; S1-Portal-UX-Search fixture unit U-8A02 passes | 4–8 |
 | **S1** Branch register | `portal_org_units`, effective status, Admin Branches tab and drawer (Details, Contact, History), seed root organisation and one Australia office and Melbourne HQ only (other offices entered by the Platform Admin) | S2-Build | S0 | Platform Admin creates a Nepal office and a Kathmandu branch with `Asia/Kathmandu` in the live UI; history shows the change with reason; N13, N28 pass | 24–36 |
 | **S2a** Membership and readiness (no enforcement) | `portal_memberships`, `portal_subagent` role, Users & roles Branch access and wizard step, Portal access readiness list | S2-Build | S1 | Platform Admin preassigns verified branches in the live UI; the readiness list shows every affected user with assigned or unresolved; no Portal behaviour changes | 16–24 |
 | **S2b** Enforcement and transition | `portal_principal_v1`, `portal_require_v1`, every `portal_*` function moved to it, `portal_context_v1` full, branch switch, `unassigned` transitional access (D2) | S2-Build; S1-Build reviews the shared security change | S2a, readiness list reviewed by the Platform Admin | N1–N4, N8, N9, N11, N12, N31–N33, N35 pass in the rolled-back rehearsal and on live; before/after access evidence recorded; a test subagent signs in and sees only the Portal | 24–36 |
@@ -665,7 +696,7 @@ Every slice also: migration pre-flight and rolled-back rehearsal; consumer API g
 
 ## 20. Decisions (Platform Admin, 30 Nov 2026)
 
-Recorded from the Platform Admin's answer in chat `S1-Portal-Admin-Config`. These are design approvals; build waits for the consolidated Phase 2 approval in section 24. Individual design details covered here are not to be asked again.
+Recorded from the Platform Admin's answer in chat `S1-Portal-Admin-Config`. These are design approvals; build is authorised only for Phase 2A (section 24.1); every other slice waits for its own approval (section 24.2). Individual design details covered here are not to be asked again.
 
 | ID | Decision | Effect in this design |
 |---|---|---|
@@ -679,6 +710,17 @@ Recorded from the Platform Admin's answer in chat `S1-Portal-Admin-Config`. Thes
 | D8 | Branch IANA time zone with a personal display override; issued proposals keep their branch time zone and configuration snapshots; timestamps in UTC; date-only academic values preserved | §8.4, §9, N29, N44 |
 | D9 | Work contact details only; no personal mobile number | §7.1 `pdf.contact_fields`, N43 |
 | D10 | S0 preflight first, then S6a (time zone) and S7a (country quick-select); remaining branch, branding and reporting slices prepared in parallel where dependencies allow | §19 order, §24 |
+
+**Phase 2A and the Portal UX decisions (Platform Admin, 30 Nov 2026, PC-20261130-PORTAL-PHASE2A-AUTHORISED):**
+
+| ID | Decision | Effect here |
+|---|---|---|
+| D-PUX-1, 2, 5, 6 | Approved as recommended in S1-Portal-UX-Search's design (named programme as a hard constraint; level-then-fee default sort; `portal_course_search_v2` with v1 kept; alternatives always computed) | Their search corrections; no change to this design |
+| D-PUX-3 | Covered by D9 | §7.1 |
+| D-PUX-4 | Viewers may report all kinds; design policy only, least privilege, no access to confidential records or other reports, no R1 activation now | §11.4, §15, N45–N54 |
+| D-PUX-7 | Delegated to engineering | S2-Build / S1-Build |
+| D-PUX-8 | Initial Phase 2 only: S0, S6a, S7a and the Feedback 8A/8B search corrections CR-S1 to CR-S6, CR-C1, CR-C2 as required; everything else held | §24 |
+
 
 ## 21. Coordination and requests to other chats
 
@@ -711,28 +753,99 @@ Recorded from the Platform Admin's answer in chat `S1-Portal-Admin-Config`. Thes
 5. `pg_timezone_names` contains `Asia/Kathmandu`, `Asia/Kolkata`, `Australia/Melbourne`.
 6. Whether any live Portal screen already reads `portal.priority_source_countries` for the row in FB-8A.02.
 
-## 24. Phase 2 implementation scope for consolidated approval
+## 24. Phase 2 scope: what is authorised now and what is held
 
-**Approval requested (one decision):** authorise `S2-Build` to build, and `S1-Build` to integrate and release, slices S0 to S10 below through the normal governed path (pre-flight, rolled-back rehearsal, green CI, admin-first merge, production UAT), in the order and with the acceptance in section 19. No spend, no new cron job or schedule, no consumer API (G3) change, no deletion by an applied migration, no automatic purge. Design details already decided (section 20) are not re-submitted; a genuinely new policy, spend, destructive or G3 question would come back as its own decision.
+### 24.1 Authorised now (Phase 2A, PC-20261130-PORTAL-PHASE2A-AUTHORISED)
 
-| Order | Slice | What is delivered | Objects (new or extended) | Builder | Feedback item closed |
+S2-Build is the sole Portal writer; S1-Build is the sole integrator and releaser; S1-Portal-UX-Search owns the screens and fixtures; S1-Feedback-Closure gives independent signed-in acceptance. No new permission, spend, schedule, G3 change or unrelated production change. No repeat approval is needed within this scope.
+
+| Order | Slice | Owner | Contract | Acceptance | Feedback item |
 |---|---|---|---|---|---|
-| 1 | S0 | Live preflight (section 23) | read-only | S1-Build | – |
-| 2 | S6a | Personal time zone, labels, date-only guard | `portal_user_prefs.timezone`, `portal_context_v1` (zone), `portal_timezones_v1`, setting `portal.default_timezone`, `portal/src` helper | S2-Build | FB-8A.01 |
-| 2 | S7a | Student-country quick-select on every list, personal pins | `portal_user_prefs` pins, setting `portal.quick_select_max` | S2-Build | FB-8A.02 |
-| 3 (parallel) | S1 | Branch register and Branches tab | `pipeline.portal_org_units` | S2-Build | – |
-| 3 (parallel) | S8 | Structured reporting, cross-reporter duplicates, routing, promotion, summary, Portal report entry | `counsellor_feedback` columns and categories, `report_routing_rules`, extended R1/R3 functions | S2-Build; screens with S1-Portal-UX-Search and the R2 owner | FB-4A.6-02 |
-| 4 | S2a | Memberships, subagent role, readiness list | `portal_memberships`, role `portal_subagent` | S2-Build | – |
-| 4 (parallel) | S4 | Configuration, approved logo library, branding editor and preview | `portal_config_keys`, `portal_config_overrides`, `portal_brand_assets`, bucket `portal-branding`, edge function `portal-files` (brand) | S2-Build | – |
-| 4 (parallel) | S9 | Secure screenshots with redaction, hold and manual purge | `counsellor_feedback_attachments`, bucket `feedback-attachments`, `portal-files` (feedback) | S2-Build; S1-Build reviews the edge function | FB-4A.6-02 (attachments) |
-| 5 | S2b | Enforcement with the D2 transition | `portal_principal_v1`, `portal_require_v1`, every `portal_*` function | S2-Build; S1-Build reviews | – |
-| 6 | S3, S6b, S7b | Branch scope of proposals, branch time zones, office quick-select | `portal_proposals.branch_id`, versions `branch_id`, transfer function | S2-Build | – |
-| 7 | S5 | Snapshots and branded PDFs | versions `presentation`, `presentation_hash`, sheet | S2-Build with S1-Portal-UX-Search templates | – |
-| 7 (parallel) | S10 | Notifications and stakeholder reporting | R1 unread, summary mode | S2-Build with S1-Feedback-Closure | – |
+| 1 | S0 read-only preflight | S1-Build | 24.3 | §19 S0 | – |
+| 2 | S6a time zone | S2-Build | 24.4 | §19 S6a and 24.6 | FB-8A.01 |
+| 2 | S7a student-country quick-select | S2-Build | 24.5 | §19 S7a and 24.6 | FB-8A.02 |
+| 2 | Search corrections CR-S1 to CR-S6, CR-C1, CR-C2 | S2-Build (design and fixtures: S1-Portal-UX-Search) | `docs/platform/portal-ux-search/2026-11-30-portal-mockup-v3-ux-search-design.md` | Their §12 and fixtures v2 | Feedback 8A.07, 8B |
 
-**Estimate:** 242–360 hours across all slices (section 19), excluding the Platform Admin's own time to enter offices, assign branches and approve logo variants and disclaimer additions.
+S6a, S7a and the search corrections may ship in one Portal release to save a CI cycle; their migrations take versions from S1-Build's allocation for S2-Build.
 
-**Before real overseas use (not engineering work):** the privacy notice wording and each country's disclaimer addition are the Platform Admin's text; the design is ready for them.
+### 24.2 Held (each needs its own approval; design stays as recorded, D1–D10 preserved)
+
+| Slice | What | Why held |
+|---|---|---|
+| S1, S2a, S2b, S3 | Branch register, memberships and subagents, enforcement with the D2 transition, branch scope of proposals | PC-20261130-PORTAL-PHASE2A-AUTHORISED |
+| S4, S5 | Configuration, approved logo library, branded PDFs and snapshots | same; privacy notice and disclaimer wording still the Platform Admin's |
+| S6b, S7b | Branch, office and organisation time zones; office quick-select lists and destination pins | depend on S1 |
+| S8, S9, S10 | Structured reporting (including D-PUX-4 Viewer reporting), screenshots, notifications and stakeholder reporting | same; no R1 change now |
+
+Estimate: S0, S6a and S7a are 18–30 hours; the held slices are 224–330 hours of the 242–360 total.
+
+### 24.3 S0 preflight (read-only, through the live-dry-run workflow)
+
+1. Live migration head and count equal Pilot main.
+2. md5 of `pg_get_functiondef` for `public.portal_prefs_save_v1`, `public.portal_settings_v1`, `public.portal_lookups_v1`, `security.portal_rank_v1` equal Pilot main (the S6a/S7a pre-change guard).
+3. Columns of `pipeline.portal_user_prefs` equal the s1210 definition (no live-only column).
+4. `pipeline.platform_toolset_settings` rows for toolset `portal`, including `priority_source_countries` and its current value; no `default_timezone` or `quick_select_max` row yet.
+5. No function named `portal_context_v1` or `portal_timezones_v1` exists.
+6. `pg_timezone_names` contains `Australia/Melbourne`, `Asia/Kathmandu`, `Asia/Kolkata`, `Australia/Adelaide`, `Australia/Eucla`, `Pacific/Chatham`.
+7. Counts: `portal_user_prefs` rows; users by role rank (for the context read).
+8. G3 75/48 with no drift, manual locks, active cron count: recorded as the before values for N58.
+9. The other §23 checks (branch objects, buckets, transition counts) are recorded for the held slices.
+
+### 24.4 S6a contract (additive)
+
+**Database (one migration, Replaces: nothing, Retires: nothing):**
+- `alter table pipeline.portal_user_prefs add column timezone text` (null = follow the default). Validated in the function against `pg_timezone_names` (canonical names only: not `posix/`, `right/`, `SystemV/`; `UTC` allowed).
+- Setting `('portal', 'default_timezone', 'Portal: default display time zone', kind 'text', value "Australia/Melbourne", used_by 'public.portal_context_v1')`, `control_class` `human`. A write of an invalid name is refused by the Settings writer's validation for this key.
+- `public.portal_timezones_v1()` → `[{name, utc_offset, abbreviation, is_dst}]`, Viewer and above, ordered by offset then name.
+- `public.portal_prefs_save_v1` extended: accepts `timezone` (a canonical name, or `''`/`null` to clear); returns `timezone` (stored, or null), `timezone_effective` and `timezone_source` (`user` or `default`) beside today's keys. Existing callers are unaffected.
+- `public.portal_context_v1()` (new, Viewer and above, `auth.uid()` only), Phase 2A shape; later slices add values without changing keys:
+  ```json
+  {"user": {"id": "…", "name": "…"},
+   "global_role": {"code": "counsellor", "rank": 2},
+   "access": "counsellor",
+   "capabilities": [],
+   "memberships": [],
+   "active_branch": null,
+   "display": {"timezone": "Asia/Kathmandu", "timezone_source": "user", "locale": "en-AU", "theme": "…"},
+   "quick_select": {"student_countries": ["NP", "IN"], "destinations": []}}
+  ```
+  `access` here is only `viewer` or `counsellor` from today's rank rule (rank 1, rank 2 and above); it changes nothing about who can do what. `timezone_source` is `user` or `default` until S6b adds `branch`, `country_office` and `organisation`.
+- Guards in the migration: G3 75/48 no drift; manual locks and cron count unchanged; `portal_*` row counts unchanged; new functions not executable by `anon`.
+
+**Portal (`portal/src`):**
+- One helper module (for example `lib/time.js`): `instantText(iso, tz, style)`, `dateOnlyText(iso, precision)` (never converts; the existing UTC rule), `tzLabel(tz, at)` ("Kathmandu time, UTC+05:45").
+- Replaces the four hard-coded uses (`lib/format.js` instants, `lib/roles.js` greeting, `lib/proposals.js` save times, `screens/Dashboard.jsx` date) with the zone from `portal_context_v1`.
+- Dashboard: "Times shown in Kathmandu time · Change"; the Change control lists `portal_timezones_v1` and saves through `portal_prefs_save_v1`.
+- Guard spec: no IANA zone name appears in `portal/src` outside the helper's tests.
+
+### 24.5 S7a contract (additive)
+
+**Database (same migration as S6a, or its own):**
+- `alter table pipeline.portal_user_prefs add column pinned_student_countries text[] not null default '{}'`.
+- Setting `('portal', 'quick_select_max', 'Portal: most countries in a quick-select row', kind 'number', 8, min 3, max 20, unit 'countries')`.
+- `public.portal_prefs_save_v1` accepts `pinned_student_countries` (ISO alpha-2 codes that exist in `ref.countries`, no duplicates, at most `quick_select_max`).
+- `portal_context_v1.quick_select.student_countries` = personal pins, then `portal.priority_source_countries`, de-duplicated, codes not in the live market list dropped, cut at `quick_select_max`. `destinations` stays empty until S7b.
+
+**Portal:**
+- Every student-country list (Entry Requirements, Course details selector, Universities & Providers student market, Proposals student country) shows the quick-select row from `portal_context_v1`, then the full A to Z list in which **every country keeps its place**, the quick-select ones included (fix for FB-8A.02). `lib/markets.js` `orderMarkets` returns `{pinned, all}` instead of removing pinned codes from the rest.
+- "Pin" and "Unpin" on a country in the list saves through `portal_prefs_save_v1`.
+
+### 24.6 Phase 2A acceptance (production, signed-in, measured 1440 px and 412 px; recorded by S1-Feedback-Closure)
+
+| # | Check | Pass |
+|---|---|---|
+| A1 | S0 results recorded before the first migration | all §24.3 answers present |
+| A2 | Rolled-back rehearsal of the S6a/S7a migration on the live head | passes; N55–N58 pass |
+| A3 | Viewer and Counsellor test accounts: Dashboard greeting, date and saved times with no personal zone | Melbourne time, labelled |
+| A4 | Same accounts after choosing `Asia/Kathmandu` | 30 Nov 2026 03:59 UTC shows 9:44 am Kathmandu time; greeting matches the local hour |
+| A5 | §9.6 fixtures in the unit suite | all pass, including Adelaide, Eucla and Chatham |
+| A6 | A month-only and a dated intake, and an application deadline | unchanged in every zone; deadline labelled "(provider's date)" |
+| A7 | Course details student-country select | Nepal in the quick-select row and at its A to Z place; Show all lists every live country |
+| A8 | Pin a third country, reload, sign in on another browser | pin kept (server-side); ninth pin refused with the limit named |
+| A9 | Protected controls | G3 75/48 no drift, manual locks and cron count unchanged, US$0 |
+| A10 | Held slices | no branch, membership, branding, report or bucket object created |
+
+FB-8A.01 and FB-8A.02 close only on A3 to A8 passing in production (S1-Feedback-Closure).
 
 ## 25. Links and handover
 
@@ -745,5 +858,6 @@ Recorded from the Platform Admin's answer in chat `S1-Portal-Admin-Config`. Thes
 | Date | Change |
 |---|---|
 | 30 Nov 2026 | v1.0 proposed by `S1-Portal-Admin-Config` (Opus 5.5) |
+| 30 Nov 2026 | v1.2: Phase 2A authorised (S0, S6a, S7a; search corrections owned by S1-Portal-UX-Search); held slices listed (§24.2); S0 checks, S6a and S7a contracts and Phase 2A acceptance (§24.3–24.6); D-PUX decisions recorded; D-PUX-4 Viewer reporting policy (§11.4) with tests N45–N54; tests N55–N58 |
 | 30 Nov 2026 | Recorded times corrected: v1.0 lodged 19:56, decisions given about 20:15, v1.1 recorded 20:25 AEDT (earlier entries in the master plan, register and M3 were written ahead of the clock).
 | 30 Nov 2026 | v1.1: reconciled with S1-Portal-UX-Search (Admin #1447: FB-8A.01/8A.02 causes, A to Z place kept); Platform Admin decisions D1–D10 recorded; D2 transition (preassign, `unassigned`, no expansion), D6 hold and manual purge, D7 approved logo library and disclaimer additions, D9 contact fields; tests N31–N44; S2 split into S2a and S2b; section 24 Phase 2 scope for consolidated approval; chat names updated to S1 |
