@@ -2,7 +2,7 @@
 
 **Instruction:** PC-20261130-PORTAL-FEEDBACK-PLAN (SS-Programme-Control, 30 Nov 2026; Admin #1293 comment 7272912144), approved with final S1 naming as PC-20261130-PORTAL-FEEDBACK-AUTHORISED (Admin #1293 comment 7273226163). Platform Admin assignment to chat `S1-Portal-Admin-Config`, 30 Nov 2026 19:39 AEDT.
 **Chat:** `S1-Portal-Admin-Config` (Claude Code, Opus 5.5). Design only.
-**Status:** v1.4 DESIGN APPROVED — decisions D1–D10 and the Portal UX decisions recorded (section 20). **Phase 2A authorised** (PC-20261130-PORTAL-PHASE2A-AUTHORISED, Admin #1293 comment 7274365923): S0 read-only preflight, S6a time zone and S7a student-country quick-select only, beside S1-Portal-UX-Search's search corrections. Every branch, branding, branch-localisation and reporting slice stays **held** (section 24). Nothing in this document is built, migrated, deployed, scheduled or paid for yet.
+**Status:** v1.5 DESIGN APPROVED — decisions D1–D10 and the Portal UX decisions recorded (section 20). **Phase 2A authorised** (PC-20261130-PORTAL-PHASE2A-AUTHORISED, Admin #1293 comment 7274365923): S0 read-only preflight, S6a time zone and S7a student-country quick-select only, beside S1-Portal-UX-Search's search corrections. Every branch, branding, branch-localisation and reporting slice stays **held** (section 24). Nothing in this document is built, migrated, deployed, scheduled or paid for yet.
 **Design authority:** this file (repository first, PC-20261129-REPO-DESIGN-AUTHORITY). Drive and M3 hold links only.
 **Coordinates with:** `S1-Portal-UX-Search` (Portal screens, search, PDF templates), `S1-Feedback-Closure` (acceptance coordination for the Feedback register), `S1-Build` (sole integration and release), `S2-Build` (Portal and feature build, Portal single writer).
 **Feedback register items extended, not duplicated:** FB-8A.01 (time zone), FB-8A.02 (country quick-select), FB-4A.6-02 (issue reporting from the course record).
@@ -887,6 +887,31 @@ Purpose: no student-identifying information reaches the embedding provider, what
 - **Screen:** "Clear history" on the Dashboard resume panel, with a confirm step (S1-Portal-UX-Search).
 - **Tests:** N63–N66.
 
+### 24.9 Handoff to the single Portal lane (PC-20261130-WEEKEND-24X7-DELIVERY)
+
+From PC-20261130-WEEKEND-24X7-DELIVERY (Admin #1293 comment 7275605749), `S1-Portal-UX-Search` is the single Portal-specific delivery lane once S1-Build and S2-Build acknowledge the Portal-only ownership handover. It owns `portal/src`, Worker-specific implementation and testing. Shared RPCs, security functions and migrations stay with their existing owners, and S1-Build stays the sole integrator. This lane (`S1-Portal-Admin-Config`) keeps the design and the privacy gate and does not write Portal code.
+
+**S0 as reported by S1-Build (Admin #1455, 30 Nov 2026 21:00 AEDT):** §23 items 1–6 answered. There are no live-only branch objects; 21 live definitions equal Pilot main; 25 users hold rank 2 or above, 2 of them with Portal activity or proposals; there are 3 proposals, 0 reports and 0 preference rows; there are six private buckets and no new ones; `priority_source_countries` is `["IN","NP"]`. Claims: specs `s1471`–`s1490`, migrations `20261205042000`–`20261205049999`.
+
+**Still open in S0:** the privacy facts of §24.3 item 10 (hosting region, the `portal_search_embed` route and its data-collection setting, retention values, whether `portal_activity.state` holds typed text). They were added in v1.4 after S1-Build's run. Answering them is a prerequisite for the notice (P1), **not** for building S6a, S7a, S6c or S7c on synthetic data.
+
+**Who builds which object:**
+
+| Contract | Object | Kind | Owner |
+|---|---|---|---|
+| S6a §24.4 | `pipeline.portal_user_prefs.timezone`; setting `portal.default_timezone`; `public.portal_timezones_v1`; `public.portal_context_v1`; `public.portal_prefs_save_v1` (extended) | Shared database (in S1-Build's claim) | Existing database owner (S2-Build); S1-Build integrates |
+| S6a §24.4 | Time helper, the four Melbourne replacements, Dashboard "Times shown in …", time zone picker, guard spec | `portal/src` | **S1-Portal-UX-Search** |
+| S7a §24.5 | `portal_user_prefs.pinned_student_countries`; setting `portal.quick_select_max`; `portal_prefs_save_v1` pins; `portal_context_v1.quick_select` | Shared database (in the claim) | S2-Build; S1-Build integrates |
+| S7a §24.5 | `orderMarkets` returning `{pinned, all}`, quick-select row on every student-country list, Pin and Unpin | `portal/src` | **S1-Portal-UX-Search** |
+| S6c §24.7 | `security.portal_query_scrub_v1`; its call in `portal_course_search_v2` and `portal_activity_touch_v1`; settings `portal_search.scrub_on`, `portal_search.scrub_min_name_len` | Shared security and database | S2-Build (search v2 owner); S1-Build integrates. **Not yet in S1-Build's claim list: add within `s1471`–`s1490`** |
+| S6c §24.7 | Search box helper line; "We left out something that looked like personal details" notice | `portal/src` | **S1-Portal-UX-Search** |
+| S7c §24.8 | `portal_activity_touch_v1` (and the two proposal writers) trimming; `public.portal_activity_clear_v1`; setting `portal.activity_max_rows_per_person` | Shared database | S2-Build; S1-Build integrates. **Not yet in the claim list: add within `s1471`–`s1490`** |
+| S7c §24.8 | Clear history with confirm on the Dashboard resume panel | `portal/src` | **S1-Portal-UX-Search** |
+
+**Acceptance stays §24.6 A1–A16** and tests N55–N66 (S1-Feedback-Closure is independent). Synthetic data only; no live student data.
+
+**This lane after the handoff:** it answers design questions on §24.4–24.8 and keeps the privacy gate (§25). It is parked for S1, S2a, S2b, S3, S4, S5, S6b, S7b, S8, S9 and S10 until each is approved.
+
 ## 25. Privacy notice and disclaimer boundaries (PC-20261130-2028-PORTAL-RECONCILE)
 
 This section draws the line between what is decided, what this design fixes in the product, and what stays the Platform Admin's own wording. It does not reopen D1–D10 or D-PUX-4. It is not legal advice and has not been reviewed by counsel; it follows the method of `docs/studysearch-legal-transparency-pack-v0.1.md`, whose privacy draft (section 3) predates the Portal and still says StudySearch holds no student records.
@@ -954,6 +979,7 @@ These do not delay Phase 2A: S6c and S7c ride in the same release as the search 
 | Date | Change |
 |---|---|
 | 30 Nov 2026 | v1.0 proposed by `S1-Portal-Admin-Config` (Opus 5.5) |
+| 30 Nov 2026 | v1.5: §24.9 handoff to the single Portal lane (PC-20261130-WEEKEND-24X7-DELIVERY): S0 results from Admin #1455, open privacy-fact checks, object-by-object owners (S6c and S7c objects to add to S1-Build's claim), this lane parked except held design and the privacy gate |
 | 30 Nov 2026 | v1.4: Platform Admin decisions P1–P3 recorded; Phase 2A gains S6c (AI search privacy guard) and S7c (recent-activity limit and Clear history) with contracts 24.7 and 24.8, S0 privacy-fact checks, acceptance A11–A16 and tests N59–N66; synthetic data only for Phase 2A |
 | 30 Nov 2026 | v1.3: §25 privacy notice and disclaimer boundaries (PC-20261130-2028-PORTAL-RECONCILE): status of each item, Portal personal-information inventory, boundaries, draft notice wording, P1–P3 left to the Platform Admin |
 | 30 Nov 2026 | v1.2: Phase 2A authorised (S0, S6a, S7a; search corrections owned by S1-Portal-UX-Search); held slices listed (§24.2); S0 checks, S6a and S7a contracts and Phase 2A acceptance (§24.3–24.6); D-PUX decisions recorded; D-PUX-4 Viewer reporting policy (§11.4) with tests N45–N54; tests N55–N58 |
