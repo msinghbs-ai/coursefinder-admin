@@ -23,6 +23,43 @@
 - **Findings, read only, nothing changed:** the existing "Admitted" figure counts machine-proposed active rows; course and consumer-document status agree on all 44,743 courses (10 published); Collarts has its provider switch on and 139 of 139 courses unpublished; Newcastle0100472 row `e40af1f6` is a scholarship threshold (base ATAR 95+) stored as `min_entry_score` 95 on an active domestic `general_note`, and 7 such rows exist, all on unpublished courses. Owners and the protected correction are named in the record.
 - **Release order:** this change takes `061000`, above the open `041100`, `041200`, `042000` and `051000`; it touches no file those pull requests change.
 
+**S1-Build, 30 Nov 2026 21:00 AEDT (PC-20261130-PORTAL-PHASE2A-AUTHORISED, PC-20261130-2028-PORTAL-RECONCILE, PC-20261130-GDAM-OPERATIONAL-PRIORITY): Portal S0 preflight done; Phase 2A claims allocated; Portal UAT identity verified; #1816 in release (worker v1.0.76).**
+
+**S0 preflight** (read-only, live, design §23):
+
+| Check | Result |
+|---|---|
+| 1. Live-only branch, office or membership objects | **None.** No relation, function or column named `org_unit`, `branch`, `office` or `membership` in `pipeline`, `security`, `portal` or `public`. |
+| 2. Live definitions equal Pilot main | **Yes, all 21.** `security.portal_rank_v1`, the 19 `public.portal_*` functions and `public.counsellor_feedback_submit_v1`. 20 are verbatim in their last defining migration; `portal_saved_list_v1` carries the checked-in s1275 patch. No live-only drift. |
+| 3. Counts | Users by role: platform_admin 4, pim_admin 1, pipeline_operator 2, counsellor 18, curator 0, viewer 0, dot_submitter 0. Rank 2 or above: 25, of whom 2 have Portal activity or own proposals (the transition size). Proposals 3 (2 owners, 0 archived); versions 3; `counsellor_feedback` reports 0. `portal_user_prefs` 0 rows. |
+| 4. Buckets | Six: provider-assets, evidence, archive, adapter-captures, staging-boost, data-intake (all private). No `feedback-attachments` or `portal-branding`. |
+| 5. Time zones | `Asia/Kathmandu`, `Asia/Kolkata` and `Australia/Melbourne` are all in `pg_timezone_names`. |
+| 6. `portal.priority_source_countries` | The Portal already reads it (`portal/src/lib/portal.jsx`, `markets.js`, `ui.jsx`) through `portal_settings_v1`; value `["IN","NP"]`. FB-8A.02 keeps the A to Z place as well (S7a). The Portal still hard-codes `Australia/Melbourne` in `Dashboard.jsx`, `roles.js` and `proposals.js` (S6a scope). |
+
+**Phase 2A claims** (S2-Build is the Portal single writer; S1-Build integrates and releases):
+- **Specs:** `s1471`–`s1490`.
+- **Migrations:** `20261205042000`–`20261205049999`; then the next free day prefix with suffix `04xxxx`.
+- **Objects claimed by S2-Build:**
+  - `pipeline.portal_user_prefs` (`timezone`, quick-select pins);
+  - new `public.portal_context_v1` and `public.portal_timezones_v1`;
+  - settings `portal.default_timezone` and `portal.quick_select_max`;
+  - new `public.portal_course_search_v2` (D-PUX-5), with `portal_course_search_v1` kept unchanged for rollback;
+  - `portal/src`.
+- **Held:** S1, S2a, S2b, S3, S4, S5, S6b, S7b and S8–S10. D-PUX-4 is design policy only.
+
+**Portal UAT identity:**
+- The rank-2 Counsellor account in Actions secrets `SS_UATR2_Email` and `SS_UATR2_PWD` signed in to the live Portal (`studysearch-portal.techm.workers.dev`) and reached Courses. Run 46393766612 passed that step. No secret is printed.
+- **Reusable journey:** s1409 (`tests/uat/cf-247-s1409-portal-r2-feedback-journey-deployed.spec.mjs`, branch `cf247-s1409-portal-r2-journey`), read-only. It runs in the existing Deployed UAT workflow when `portal/`, its fixture or the spec change.
+- **Cases:** 4 of the nine ready cases have courses and values (FB-6.C10-02, FB-6.C01-02, FB-6.C13-03, FB-6.C05-01). The other five wait for S1-Feedback-Closure to supply their course and expected value.
+- **Status:** the first case search is being stabilised. No case is accepted yet.
+
+**#1816 (S2-Build s1415, `20261205041000`):**
+- Integrated on S2-Build's head `93af14f5` (entry-table shape gate) as worker **v1.0.76**, with version pins and `ai-prompts.json` regenerated.
+- Guard `svc_native_l3_budget_v1` is live at md5 5a936dc7. Pre-flight passes. A full local run shows no failure that main doesn't already have.
+- **Covered negatives:** sparse pages (3 countries), many-country marketing pages, and Canterbury programme and fee pages.
+- **Release:** on a green exact-head gate.
+- **Canterbury D12-R1:** prepared only. It runs after a recorded approval and an exact-source check.
+
 **S1-Build, 30 Nov 2026 19:45 AEDT (PC-20261130-D12-D13-AUTHORISED): D13 applied; D12 run, US$0.00 spent, no native receipt; telemetry; Admin #1427 merged.**
 - **D13 (reversible quarantine, Newcastle):**
   - **Done through** the existing `admin_aer` lifecycle action in the signed-in built-in browser. The recorded actor is `msingh.bs+uat2` (the session the built-in browser holds).
