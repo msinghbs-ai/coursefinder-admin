@@ -236,7 +236,7 @@
    "y": 2056,
    "w": 1440,
    "h": 1250,
-   "title": "V3-6. Course details drawer: intakes in date order, fee year, Report beside each value",
+   "title": "V3-6. Course details drawer: intakes in date order, fee year, Nepal quick-select, other-country rows set apart, Report beside each value",
    "page": "v3",
    "expand": "fill"
   },
@@ -327,6 +327,15 @@
    "title": "V3-16. Template B (A4 portrait), page 1, Personalised",
    "page": "v3",
    "paper": "a4"
+  },
+  "V3-17-DashboardLocalTime.dc.html": {
+   "x": 3040,
+   "y": 3426,
+   "w": 1440,
+   "h": 640,
+   "title": "V3-17. Dashboard: greeting, date and time in the branch time zone (Feedback 8A.01 screen confirmed)",
+   "page": "v3",
+   "expand": "fill"
   }
  },
  "order": [
@@ -364,7 +373,8 @@
   "V3-13-PdfA-General.dc.html",
   "V3-14-PdfA-Personalised.dc.html",
   "V3-15-PdfB-General.dc.html",
-  "V3-16-PdfB-Personalised.dc.html"
+  "V3-16-PdfB-Personalised.dc.html",
+  "V3-17-DashboardLocalTime.dc.html"
  ],
  "notes": {
   "title": {
@@ -438,6 +448,14 @@
    "fill": "orange",
    "page": "v3",
    "text": "Design, decisions D-PUX-1 to D-PUX-8, regression fixtures and annotated screenshots: coursefinder-admin docs/platform/portal-ux-search/. Phase 2 build needs the Platform Admin's authorisation (D-PUX-8)."
+  },
+  "v3recon": {
+   "x": 3100,
+   "y": -330,
+   "w": 800,
+   "fill": "green",
+   "page": "v3",
+   "text": "Update 30 Nov 20:30 (S1-Portal-UX-Search): aligned with S1-Portal-Admin-Config design v1.0. Time labels read 'Kathmandu time, UTC+05:45'; the footer contact follows their decision D9 (no mobile). Course details sets other-country entry rows apart. New board V3-17 shows the Dashboard greeting in branch time (Feedback 8A.01 screen confirmed from the reporter's screenshots)."
   }
  },
  "designSystems": []

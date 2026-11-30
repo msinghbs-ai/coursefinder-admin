@@ -2,7 +2,7 @@
 <html lang="en-AU">
 <head>
 <meta charset="utf-8">
-<title>V3-6. Course details drawer: intakes in date order, fee year, Report beside each value</title>
+<title>V3-6. Course details drawer: intakes in date order, fee year, Nepal quick-select, other-country rows set apart, Report beside each value</title>
 <script src="./support.js"></script>
 </head>
 <body>
@@ -173,7 +173,7 @@ textarea.inp{height:auto;min-height:92px;padding:10px 12px;line-height:21px}
 <div class="main">
 <header class="top">
 <span class="branch"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg><span>Branch: Study Square Kathmandu</span><small>Nepal</small><span aria-hidden="true">&#9662;</span></span>
-<span class="clock"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg> <b>Mon 30 Nov 2026, 2:39 pm</b> Kathmandu time (UTC+5:45)</span>
+<span class="clock"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg> <b>Mon 30 Nov 2026, 2:39 pm</b> Kathmandu time, UTC+05:45</span>
 <span class="spacer"></span>
 <span class="who">Anita S. <span class="role">Counsellor</span></span><a class="btn sm" href="#">Sign out</a>
 </header>
@@ -233,10 +233,13 @@ textarea.inp{height:auto;min-height:92px;padding:10px 12px;line-height:21px}
 <dt>Intakes</dt><dd data-ann="2">Mar 2027 &#183; Jul 2027 &#183; Nov 2027<br><span class="muted small">In date order. Application deadlines: 15 Jan 2027, 15 May 2027, 15 Sep 2027 (as published)</span></dd><dd><button type="button" class="flag" aria-label="Report a problem with the intakes"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 22V4"/><path d="M4 4h12l-2 4 2 4H4"/></svg></button></dd>
 <dt>Length</dt><dd>3 years (full time)</dd><dd><button type="button" class="flag" aria-label="Report a problem with the length"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 22V4"/><path d="M4 4h12l-2 4 2 4H4"/></svg></button></dd>
 <dt>Campus</dt><dd>Sydney, NSW</dd><dd><button type="button" class="flag" aria-label="Report a problem with the campus"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 22V4"/><path d="M4 4h12l-2 4 2 4H4"/></svg></button></dd>
-<dt>English</dt><dd>IELTS 7.0, no band under 7.0<br>PTE 65, no part under 65</dd><dd><button type="button" class="flag" aria-label="Report a problem with English"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 22V4"/><path d="M4 4h12l-2 4 2 4H4"/></svg></button></dd>
-<dt>Academic entry</dt><dd>Nepal: <span class="muted">Not recorded</span></dd><dd><button type="button" class="flag" aria-label="Report a problem with academic entry"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 22V4"/><path d="M4 4h12l-2 4 2 4H4"/></svg></button></dd>
+<dt>Academic entry</dt><dd><div class="qs" style="margin-bottom:8px" data-ann="4"><button type="button" class="qbtn on">Nepal</button><button type="button" class="qbtn">India</button><button type="button" class="qbtn">Show all</button></div>
+<span class="muted small">In the full list, Nepal and India also keep their A to Z place.</span>
+<div style="margin-top:8px" data-ann="5"><b>For students educated in Nepal:</b> <span class="muted">No requirement recorded for Nepal.</span><br>
+<details style="margin-top:6px"><summary style="cursor:pointer;font-weight:600;color:#9b1827">Other qualifications (not for Nepal): 2</summary><span class="small">Australian Year 12 (ATAR 65, 2026 intake) &#183; IB Diploma 26</span></details></div></dd><dd><button type="button" class="flag" aria-label="Report a problem with academic entry"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 22V4"/><path d="M4 4h12l-2 4 2 4H4"/></svg></button></dd>
+<dt>English</dt><dd data-ann="6">IELTS Academic 6.5 overall<br><span class="muted small">Component bands not recorded</span></dd><dd><button type="button" class="flag" aria-label="Report a problem with English"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 22V4"/><path d="M4 4h12l-2 4 2 4H4"/></svg></button></dd>
 </dl>
-<p class="muted small" style="margin:0" data-ann="3">Times on this page: Kathmandu time (UTC+5:45). Dates without a time are shown as published.</p>
+<p class="muted small" style="margin:0" data-ann="3">Times on this page: Kathmandu time, UTC+05:45. Dates without a time are shown as published.</p>
 </div></aside></div>
 </x-dc>
 <script type="text/x-dc" data-dc-script data-props='{"$preview": {"width": 1440, "height": 1250}}'>

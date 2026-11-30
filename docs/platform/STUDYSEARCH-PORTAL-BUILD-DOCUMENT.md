@@ -16,7 +16,7 @@
 | Platform Admin (Mandeep) | Acceptance; Cloudflare Worker, domain `portal.studysearch.ai` and Supabase redirect URLs (sessions have no Cloudflare access); users and roles (in Admin) | n/a |
 | S1-API-Frontend-Delivery | `portal/` Worker, sign-in and role guards, Dashboard, Courses screen, Universities & Providers, Scholarships, Saved courses; the `portal` data layer | s1141 to s1149 |
 | S2-Build | Course search function (`catalogue.portal_course_search_v1`, public entry), `portal_search` settings, the course meaning vectors (`portal-default` profile), search hotfixes; the Release 2 proposals data layer | s1153, s1180, s1181, s1210 |
-| SS-Portal-UX-Search (from 30 Nov 2026, PC-20261130-PORTAL-FEEDBACK-PLAN) | Independent counsellor-facing Portal UI/UX and search **design**: Mockup v3, Feedback 8A/8B regression fixtures. It writes no Pilot code and owns no shared function; change requests go to the owners above. | n/a |
+| S1-Portal-UX-Search (proposed as SS-Portal-UX-Search; approved and renamed 30 Nov 2026, PC-20261130-PORTAL-FEEDBACK-AUTHORISED) | Independent counsellor-facing Portal UI/UX and search **design**: Mockup v3, Feedback 8A/8B regression fixtures. It writes no Pilot code and owns no shared function; change requests go to the owners above. | n/a |
 | S1-RM-Design (PIM) | Not portal work; holds s1162 to s1179 and migration versions `20261128010000` to `20261128190000`, which shapes the numbering of portal fixes | n/a |
 
 ## 2. Decisions (carried forward)
@@ -157,6 +157,17 @@ S2-Build: act on anything the UAT finds, including the course detail and entry r
 
 ## 8. Checkpoint log
 
+- 30 Nov 2026 20:40 AEDT, S1-Portal-UX-Search (PC-20261130-PORTAL-FEEDBACK-AUTHORISED):
+  - Lane renamed.
+  - Feedback 8A screens confirmed from the reporter's screenshots:
+    - 8A.01: the Dashboard greeting and date use Melbourne time;
+    - 8A.02: Nepal is pinned to the top of the Course details country select but missing from its A to Z place;
+    - 8A.04: the Charles Sturt 074611E drawer lists July, March, November.
+  - 8A.03 fields identified for the data owner: Whitireia and WelTec, Nepal row, 65% shown against the 80% official.
+  - Reconciled with S1-Portal-Admin-Config v1.0.
+  - Fixtures v2 `feedback-8a-8b-regression.json` (md5 `70a5fab60ac399f637954cda0a3838c7`).
+  - Canvas `1796029982-83e9`.
+  - Design only. US$0.
 - 30 Nov 2026 20:02 AEDT, SS-Portal-UX-Search: Mockup v3 and the UX/search design are recorded (Phase 1, design only), in `docs/platform/portal-ux-search/` with the design, fixtures and annotated screenshots.
   - Root causes for Feedback 8B traced to `catalogue.portal_course_search_v1`:
     - intake month, fee year, length and institution type are not parsed;

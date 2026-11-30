@@ -1,7 +1,9 @@
 # StudySearch Portal: Mockup v3, counsellor UX and search design (Phase 1)
 
-**Instruction:** PC-20261130-PORTAL-FEEDBACK-PLAN (SS-Programme-Control, 30 Nov 2026; [canonical](https://github.com/msinghbs-ai/coursefinder-admin/pull/1293#issuecomment-7272912144)).
-**Lane:** SS-Portal-UX-Search (Claude). Owns the independent counsellor-facing Portal UI/UX and search **design**. It is separate from the S1/S2/S3 data channels.
+**Instructions:**
+- PC-20261130-PORTAL-FEEDBACK-PLAN (SS-Programme-Control, 30 Nov 2026; [canonical](https://github.com/msinghbs-ai/coursefinder-admin/pull/1293#issuecomment-7272912144)).
+- PC-20261130-PORTAL-FEEDBACK-AUTHORISED (Platform Admin approval and lane rename, [canonical](https://github.com/msinghbs-ai/coursefinder-admin/pull/1293#issuecomment-7273226163)).
+**Lane:** S1-Portal-UX-Search (Claude). It was proposed as SS-Portal-UX-Search and renamed on approval. The lane owns the independent counsellor-facing Portal UI/UX and search **design**. It is separate from the S1/S2/S3 data channels.
 **Prepared:** 30 Nov 2026, 19:39 to 20:02 AEDT, for the Platform Admin.
 **Phase:** Phase 1 only: design and acceptance preparation.
 - No Pilot code, migration, setting, data or production change has been made.
@@ -15,7 +17,7 @@
 - **v2 (kept unchanged):** for comparison.
 
 **Annotated screenshots:** `screenshots/` beside this file (index in section 11).
-**Regression fixtures:** `fixtures/feedback-8b-search-regression-v1.json` (section 9).
+**Regression fixtures:** `fixtures/feedback-8a-8b-regression.json`, version 2 (section 9). It replaces v1, `feedback-8b-search-regression-v1.json`.
 
 ---
 
@@ -335,7 +337,7 @@ This aligns with SS-Portal-Admin-Config's "safe structured data-gap reporting us
 |---|---|---|
 | `catalogue.portal_course_search_v1`, `public.portal_course_search_v1`, `portal_search` settings | S2-Build | Change request CR-S1 to CR-S6 below. Recommended as a new `public.portal_course_search_v2` with the v1 entry kept for rollback (**D-PUX-5**). |
 | `catalogue.portal_course_cards_v1` (intakes, fee, place), `portal.primary_fee_v1` | S2-Build (s1279 last amended by S2-Data-Gaps) | CR-C1: an `intakes[]` array in date order with year and campus city, keeping `next_intake`. CR-C2: a fee-year argument and the fee year on the card. |
-| R1 reported-issue RPCs, Storage | S1-Build | CR-R1 to CR-R3 (section 7.4) |
+| R1 reported-issue RPCs, Storage | S1-Build; backend design by S1-Portal-Admin-Config (their S8, S9) | None from this lane (CR-R1 to CR-R3 withdrawn; section 17) |
 | R2 reporter UI in the Portal | S1-API-Frontend-Delivery, with S2-Build as Portal single writer (s1278) | Build to sections 6 and 7 |
 | Branch, membership, timezone, branding versions (Admin) | SS-Portal-Admin-Config (design), S1-Build (integration) | The read in section 5 |
 | Feedback register rows and status | SS-Feedback-Closure / S1-Data-Gaps | Mapping in section 9.3; this lane does not write the register |
@@ -358,7 +360,7 @@ All are new settings (G2) and additive reply keys. There is no new job (G1), no 
 
 ### 9.1 What the fixture file holds
 
-`fixtures/feedback-8b-search-regression-v1.json` holds one case per 8B prompt (A to J) and two 8A spelling cases. Each case has:
+`fixtures/feedback-8a-8b-regression.json` (version 2) holds one case per 8B prompt (A to J) and two 8A spelling cases. Each case has:
 - the **exact prompt text** as the reporter typed it;
 - the expected **understood constraints** (exact keys and normalised values; deterministic, needing no data);
 - the **invariants** every reply must satisfy, whatever the data. Every exact card meets every constraint; no alternative is in `exact`; each alternative has at least one `unmet` line; the statement names the constraints; intakes are in date order; and so on;
@@ -368,7 +370,7 @@ All are new settings (G2) and additive reply keys. There is no new job (G1), no 
 
 ### 9.2 How the owner uses them (Phase 2)
 
-1. Copy the file byte for byte to Pilot `tests/fixtures/portal/feedback-8b-search-regression-v1.json`, with a new spec (number from the central claim register) that:
+1. Copy the file byte for byte to Pilot `tests/fixtures/portal/feedback-8a-8b-regression.json`, with a new spec (number from the central claim register) that:
    - checks every `expect.understood` deterministically against the parser (no data);
    - runs each case and its oracle in the live rehearsal and compares the sets;
    - checks the invariants on each reply.
@@ -392,7 +394,7 @@ All are new settings (G2) and additive reply keys. There is no new job (G1), no 
 
 ### 9.4 Fixture checksum
 
-`fixtures/feedback-8b-search-regression-v1.json` md5 `fed89dbdd40c5556e643ffaa2475f0aa` (also in `fixtures/MD5SUMS`). Every oracle SQL parses with the Postgres parser (pglast, 30 Nov 2026). They have not been run against live data in Phase 1.
+`fixtures/feedback-8a-8b-regression.json` version 2: md5 `70a5fab60ac399f637954cda0a3838c7` (also in `fixtures/MD5SUMS`). Version 1 (md5 `fed89dbdd40c5556e643ffaa2475f0aa`, Admin #1444) is superseded and stays in Git history. Every oracle SQL parses with the Postgres parser (pglast, 30 Nov 2026). They have not been run against live data in Phase 1.
 
 ---
 
@@ -402,8 +404,8 @@ All are new settings (G2) and additive reply keys. There is no new job (G1), no 
 |---|---|---|---|---|
 | D-PUX-1 | Is a named programme a hard constraint? | (a) Yes, title plus aliases; (b) No, meaning only, as today | (a) | Feedback 8B D and E; meaning stays for ranking and alternatives |
 | D-PUX-2 | Default sort | (a) Study level, then fee (lowest first) when no level is typed, Best match otherwise; (b) Always Best match; (c) Always level, then fee | (a) | Feedback 8B I without losing relevance for named programmes |
-| D-PUX-3 | Footer contact fields | (a) Name and email, branch phone; (b) Add counsellor mobile; (c) Name only | (a) | Privacy; one office number |
-| D-PUX-4 | Can Viewers report? | (a) Screen problems only; (b) All kinds; (c) No | (a) | Low risk; data reports stay with Counsellors |
+| D-PUX-3 | Footer contact fields | **Merged into S1-Portal-Admin-Config D9** (name, title, email, work phone, office; no mobile) | Their D9 option A | One decision, one owner. The v3 boards now follow it |
+| D-PUX-4 | Can Viewers report? | (a) Screen problems only; (b) All kinds; (c) No (the R1 rule today, kept by S1-Portal-Admin-Config 11.2 unless decided) | (a) | Low risk; data reports stay with Counsellors and subagents |
 | D-PUX-5 | Search versioning | (a) New `portal_course_search_v2`, v1 kept for rollback; (b) Change v1 in place | (a) | Clean rollback; `exact` semantics change |
 | D-PUX-6 | Alternatives when exact matches exist | (a) Collapsed section always computed; (b) Only when exact = 0 | (a) | Feedback 8B C and E want honesty in both cases |
 | D-PUX-7 | Spelling support | (a) Enable `fuzzystrmatch` (S1-Build); (b) PL/pgSQL edit distance | Owner's call | Engineering choice, not a policy choice |
@@ -441,8 +443,9 @@ These are **mockup** screenshots. Production acceptance remains authenticated li
 | `V3-14-PdfA-Personalised.png` | Template A page 1, Personalised | A4 landscape | none |
 | `V3-15-PdfB-General.png` | Template B page 1, General | A4 portrait | none |
 | `V3-16-PdfB-Personalised.png` | Template B page 1, Personalised | A4 portrait | none |
+| `V3-17-DashboardLocalTime.png` | Dashboard greeting, date and time in branch time (8A.01) | 1440 × 1 | none |
 
-**Canvas:** version `1796029108-090f`, published 30 Nov 2026 19:58 AEDT. It has 35 boards: 18 v3 boards on page v3 and the 17 v2 boards unchanged on page v2. Each v3 board file was read back by sha256 and matched the committed copy in `mockup-v3/`. The board sources, the canvas index and the scripts that generate the boards, fixtures and screenshots are in `mockup-v3/` and `mockup-v3/tools/`.
+**Canvas:** version `1796029982-83e9`, published 30 Nov 2026 20:13 AEDT. Its predecessor was `1796029108-090f`, published at 19:58. It has 36 boards: 19 v3 boards on page v3 and the 17 v2 boards unchanged on page v2. Each v3 board file was read back by sha256 and matched the committed copy in `mockup-v3/`. The board sources, the canvas index and the scripts that generate the boards, fixtures and screenshots are in `mockup-v3/` and `mockup-v3/tools/`.
 
 **Interactivity:** v3 boards are static markup with native controls (collapsible alternatives, selects, inputs). The scripted v2 interactions (role preview, theme switch, profile toggles) stay on the v2 page. Phase 2 is the working build.
 
@@ -472,7 +475,7 @@ These are **mockup** screenshots. Production acceptance remains authenticated li
 | WP | Owner | Content | Depends on |
 |---|---|---|---|
 | WP-S | S2-Build | CR-S1 to CR-S6, CR-C1, CR-C2; the fixture spec | D-PUX-1, 2, 5, 6, 7 |
-| WP-R | S1-Build | CR-R1 to CR-R3 (categories, context, attachments) | D-PUX-4 |
+| WP-R | S1-Portal-Admin-Config design; S2-Build builds their slices S8 and S9 | Report kinds, context, attachments (replaces CR-R1 to CR-R3) | D-PUX-4; their D6 |
 | WP-B | SS-Portal-Admin-Config, then S1-Build | Branch, membership, timezone, branding versions; context read | Their sign-off |
 | WP-UI-1 | S1-API-Frontend-Delivery / S2-Build | Courses: chips, statement, Sort, exact and alternatives, unresolved chooser | WP-S |
 | WP-UI-2 | same | Profile strip, drawer and sheet; country quick-select | WP-B (read) |
@@ -486,9 +489,48 @@ These are **mockup** screenshots. Production acceptance remains authenticated li
 
 - **State:** Phase 1 deliverables complete and committed (this folder). Mockup v3 published on the existing canvas.
 - **Next executable action:** the Platform Admin reviews v3 and answers D-PUX-1 to D-PUX-8. On D-PUX-8 approval, the owners in section 13 claim their work packages through the central spec register.
-- **Return to:** SS-Portal-UX-Search for design changes; SS-Programme-Control for coordination.
+- **Return to:** S1-Portal-UX-Search for design changes; SS-Programme-Control for coordination.
 - **Not done here, on purpose:** no live query, no register write, no Pilot change, no Admin settings design (SS-Portal-Admin-Config), no data fix.
+
+## 16. Feedback 8A: the reported screens, confirmed from the reporter's screenshots
+
+The 8A document holds nine screenshots. They were read on 30 Nov 2026 and replace inference with evidence. The fixture file carries the same findings under `feedback_8a_evidence`.
+
+| Row | What the screenshots show | Portal design response | Owner of any data fix |
+|---|---|---|---|
+| FB-8A.01 | The Dashboard greeting reads "Good afternoon, Saroj · Counsellor · Sunday 29 November 2026" while it was 9:44 am in Nepal. `roles.js` and `Dashboard.jsx` use Melbourne time. | The greeting, date and every instant follow the display time zone, labelled "Kathmandu time, UTC+05:45" (board V3-17, unit U-8A01d) | none |
+| FB-8A.02 | The open "Student's country of education" select in Course details runs Namibia, Nauru, Netherlands, with no Nepal. The s1222 order moves priority countries to the top and removes them from the A to Z list. "Show all 44 country rows" then shows a Nepal row: this is the reporter's "Show all category". | Quick-select chips from the resolved list, then the full A to Z list. **Priority countries also keep their A to Z place** (board V3-6, unit U-8A02) | none |
+| FB-8A.03 | Whitireia and WelTec (New Zealand), Nepal row. The Portal shows "Higher Secondary Education Certificate with 1st division pass; or Proficiency Certificate with a grade average of 65%" (Pre-degree programmes). The reporter's official-page screenshot shows a Proficiency Certificate at 80%, or one year of tertiary study. | No screen change. The report's fields are now identified. | S2-AER / S1-AER-Claude, via S1-Feedback-Closure |
+| FB-8A.04 | Course details for Charles Sturt University Bachelor of Accounting (CRICOS 074611E) lists intakes July, March, November, each "start date not recorded". | Date order with year; month-only intakes are placed at their next occurrence (unit U-8A04b) | none |
+| FB-8A.05 | Entry Requirements with Nepal and Bachelor selected: some Adelaide University cards show IELTS overall only. | Shows "Component bands not recorded" rather than nothing (unit U-8A05) | S1-ELR (bands) |
+| FB-8A.06 | With Nepal chosen, the cards present Australian Year 12 / ATAR and SACE rows as the academic entry. | The chosen country's rows come first. Other countries' qualification rows sit under "Other qualifications (not for Nepal)". "Not accepted" is shown only where the source says so (board V3-6, unit U-8A06). | S2-AER / S1-AER-Claude (Nepal rows) |
+| FB-8A.07 | Reporter text: "Sydney" is understood, "Sydne" is not | Section 4.4; cases 8A-07a and 8A-07b | none |
+
+## 17. Reconciliation with S1-Portal-Admin-Config design v1.0 (Admin #1443)
+
+S1-Portal-Admin-Config owns the Admin settings, branch register, membership, branding versions, snapshots and the structured-report backend. This lane owns the Portal screens and the PDF templates that read those values. Where the two designs overlapped, this design now defers to theirs.
+
+| Topic | Before (this design, v1) | Now | Their reference |
+|---|---|---|---|
+| Context read | proposed `public.portal_context_v2` | `public.portal_context_v1()`: `display.timezone` and `timezone_source`, `quick_select`, `memberships`, `active_branch` | 16.1 |
+| Display time zone | branch zone, then browser | personal choice, then branch, office, organisation, then `portal.default_timezone`. The label is "Kathmandu time, UTC+05:45". Calendar dates are never converted. | 9.2, 9.3; D8 |
+| "Passed" dates | not specified | Passed only when earlier than today in the destination's westernmost zone (unit U-DATE-PASSED) | 9.5 |
+| Quick-select | branch country first, then the setting | The resolved list (branch override, else office, else `portal.priority_source_countries`), then Show all. The A to Z place is kept (this design). | 10 |
+| Report backend | CR-R1 to CR-R3 to S1-Build | **Withdrawn.** Their S8 (report kinds, context, routing, dedupe) and S9 (`portal-files`, redaction, retention) replace them. This lane keeps the screens: the five entry points, the form, the screenshot step (with their redaction editor) and My reports. | 11 to 13; S8, S9 |
+| Report kinds | data, search result, screen, proposal or PDF | their `report_kind`: `data`, `screen`, `search`, `proposal`, `access`, `performance`, `other`. The form shows the first four and folds the others under "Something else". | 11.1 |
+| Footer contact | D-PUX-3 | their D9 (name, title, email, work phone, office; no mobile). The boards were updated. | 7.2; D9 |
+| Branding version and snapshot | "Branding: Kathmandu v2026.11-1" on the editor | Their `presentation` snapshot, with the outdated notice and the keep or use-current choice on save. The editor preview reads it. | 8.4 |
+| Viewer reporting | D-PUX-4 (a) | still a Platform Admin decision; their default keeps Viewers out | 11.2 |
+| Their asks of this lane | confirm the FB-8A.01 screen and the FB-8A.02 row | **Done** (section 16) | 21 |
+
+Slices S6a (time zone) and S7a (quick-select) are their quick wins. The screen parts here are V3-17 and V3-6.
 
 ## 15. Change log
 
 - 30 Nov 2026, 20:02 AEDT, SS-Portal-UX-Search: v3 design, fixtures, screenshots and canvas created (Phase 1).
+- 30 Nov 2026, 20:40 AEDT, S1-Portal-UX-Search (PC-20261130-PORTAL-FEEDBACK-AUTHORISED):
+  - lane renamed;
+  - sections 16 and 17 added (Feedback 8A screens confirmed from the reporter's screenshots; reconciliation with S1-Portal-Admin-Config v1.0);
+  - fixtures moved to version 2 (`feedback-8a-8b-regression.json`);
+  - boards V3-06, V3-10 to V3-16 updated and V3-17 added;
+  - canvas version `1796029982-83e9`.

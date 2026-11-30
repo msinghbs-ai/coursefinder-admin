@@ -26,7 +26,7 @@
     "n": "13",
     "x": 634,
     "y": 27,
-    "w": 387,
+    "w": 389,
     "h": 19
    },
    {
@@ -317,9 +317,9 @@
    },
    {
     "n": "2",
-    "x": 275,
+    "x": 267,
     "y": 65,
-    "w": 123,
+    "w": 131,
     "h": 15
    },
    {
@@ -399,7 +399,7 @@
   ]
  },
  "V3-06-CourseDetails": {
-  "title": "V3-6. Course details drawer: intakes in date order, fee year, Report beside each value",
+  "title": "V3-6. Course details drawer: intakes in date order, fee year, Nepal quick-select, other-country rows set apart, Report beside each value",
   "requested_viewport": {
    "width": 1440,
    "height": 900
@@ -429,9 +429,30 @@
     "h": 51
    },
    {
+    "n": "4",
+    "x": 1052,
+    "y": 337,
+    "w": 320,
+    "h": 44
+   },
+   {
+    "n": "5",
+    "x": 1052,
+    "y": 431,
+    "w": 320,
+    "h": 57
+   },
+   {
+    "n": "6",
+    "x": 1052,
+    "y": 496,
+    "w": 320,
+    "h": 34
+   },
+   {
     "n": "3",
     "x": 900,
-    "y": 447,
+    "y": 562,
     "w": 520,
     "h": 32
    }
@@ -542,7 +563,7 @@
     "n": "2",
     "x": 634,
     "y": 27,
-    "w": 387,
+    "w": 389,
     "h": 19
    },
    {
@@ -610,12 +631,12 @@
     "x": 973,
     "y": 356,
     "w": 435,
-    "h": 426
+    "h": 432
    },
    {
     "n": "7",
     "x": 973,
-    "y": 800,
+    "y": 806,
     "w": 435,
     "h": 208
    }
@@ -677,12 +698,12 @@
     "x": 973,
     "y": 402,
     "w": 435,
-    "h": 426
+    "h": 432
    },
    {
     "n": "7",
     "x": 973,
-    "y": 846,
+    "y": 852,
     "w": 435,
     "h": 208
    }
@@ -1006,6 +1027,45 @@
     "y": 1086,
     "w": 794,
     "h": 37
+   }
+  ]
+ },
+ "V3-17-DashboardLocalTime": {
+  "title": "V3-17. Dashboard: greeting, date and time in the branch time zone (Feedback 8A.01 screen confirmed)",
+  "requested_viewport": {
+   "width": 1440,
+   "height": 900
+  },
+  "requested_dpr": 1,
+  "measured": {
+   "innerWidth": 1440,
+   "innerHeight": 900,
+   "clientWidth": 1440,
+   "scrollWidth": 1440,
+   "devicePixelRatio": 1
+  },
+  "horizontal_overflow": false,
+  "annotations": [
+   {
+    "n": "1",
+    "x": 280,
+    "y": 140,
+    "w": 1128,
+    "h": 56
+   },
+   {
+    "n": "2",
+    "x": 280,
+    "y": 214,
+    "w": 1128,
+    "h": 16
+   },
+   {
+    "n": "3",
+    "x": 280,
+    "y": 392,
+    "w": 1128,
+    "h": 90
    }
   ]
  }

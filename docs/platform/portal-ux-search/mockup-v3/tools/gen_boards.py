@@ -256,7 +256,7 @@ def board(name, title, w, h, body, kind="page", pdf=False):
 NAV = [("Dashboard", ""), ("Courses", ""), ("Entry Requirements", ""), ("Course Comparison", "2"), ("Proposals", ""),
        ("Universities &amp; Providers", ""), ("Scholarships", ""), ("My reports", "1"), ("Guide", "")]
 
-def shell(active, content, branch=("Study Square Kathmandu", "Nepal"), clock=("Mon 30 Nov 2026, 2:39 pm", "Kathmandu time (UTC+5:45)"), ann_branch=None, ann_clock=None, extra_top=""):
+def shell(active, content, branch=("Study Square Kathmandu", "Nepal"), clock=("Mon 30 Nov 2026, 2:39 pm", "Kathmandu time, UTC+05:45"), ann_branch=None, ann_clock=None, extra_top=""):
     nav = "".join(f'<a href="#"{" aria-current=\"page\"" if l.startswith(active) else ""}>{l}{f"<span class=\"badge\">{b}</span>" if b else ""}</a>' for l, b in NAV)
     return f"""<div class="app" style="min-height:100%">
 <aside class="side"><div><div class="brandbox"><img src="{LOGO_BLOB}" alt="Study Square International Education Advisors"></div><div class="brandsub">StudySearch Portal</div></div>
@@ -416,7 +416,7 @@ def m_card(c, alt=False):
 <div class="acts"><a class="btn sm" href="#">Details</a><button type="button" class="btn sm">+ Proposal</button>{report_btn()}</div></article>"""
 
 m_top = lambda ann=True: (lambda x: x if ann else noann(x))(f"""<div class="m-top"><div class="m-row"><img class="m-logo" src="{LOGO_BLOB}" alt="Study Square"><span class="spacer" style="flex:1"></span><button type="button" class="btn sm" aria-label="Menu">Menu</button></div>
-<div class="m-row" style="font-size:12.5px"><span class="branch" style="min-height:36px;padding:0 10px;font-size:12.5px"{a(1)}>{ICON_PIN}Kathmandu &#9662;</span><span class="clock" style="font-size:12.5px"{a(2)}>2:39 pm (UTC+5:45)</span></div></div>""")
+<div class="m-row" style="font-size:12.5px"><span class="branch" style="min-height:36px;padding:0 10px;font-size:12.5px"{a(1)}>{ICON_PIN}Kathmandu &#9662;</span><span class="clock" style="font-size:12.5px"{a(2)}>2:39 pm (UTC+05:45)</span></div></div>""")
 mc = f"""<div style="width:412px;min-height:100%;background:#f7f5f5">{m_top()}
 <div class="m-content"><span class="sample">Sample data. Mockup v3</span>
 <form class="searchrow" onsubmit="return false"><input class="q" style="min-width:0;height:48px;font-size:15px" aria-label="Describe the course" value="Bachelor of Nursing Sydne under 40k July"><button class="btn primary" type="button">Search</button></form>
@@ -453,12 +453,15 @@ dd = f"""<div style="position:relative;height:1250px;overflow:hidden">{noann(she
 <dt>Intakes</dt><dd{a(2)}>Mar 2027 &#183; Jul 2027 &#183; Nov 2027<br><span class="muted small">In date order. Application deadlines: 15 Jan 2027, 15 May 2027, 15 Sep 2027 (as published)</span></dd><dd><button type="button" class="flag" aria-label="Report a problem with the intakes">{ICON_FLAG}</button></dd>
 <dt>Length</dt><dd>3 years (full time)</dd><dd><button type="button" class="flag" aria-label="Report a problem with the length">{ICON_FLAG}</button></dd>
 <dt>Campus</dt><dd>Sydney, NSW</dd><dd><button type="button" class="flag" aria-label="Report a problem with the campus">{ICON_FLAG}</button></dd>
-<dt>English</dt><dd>IELTS 7.0, no band under 7.0<br>PTE 65, no part under 65</dd><dd><button type="button" class="flag" aria-label="Report a problem with English">{ICON_FLAG}</button></dd>
-<dt>Academic entry</dt><dd>Nepal: <span class="muted">Not recorded</span></dd><dd><button type="button" class="flag" aria-label="Report a problem with academic entry">{ICON_FLAG}</button></dd>
+<dt>Academic entry</dt><dd><div class="qs" style="margin-bottom:8px"{a(4)}><button type="button" class="qbtn on">Nepal</button><button type="button" class="qbtn">India</button><button type="button" class="qbtn">Show all</button></div>
+<span class="muted small">In the full list, Nepal and India also keep their A to Z place.</span>
+<div style="margin-top:8px"{a(5)}><b>For students educated in Nepal:</b> <span class="muted">No requirement recorded for Nepal.</span><br>
+<details style="margin-top:6px"><summary style="cursor:pointer;font-weight:600;color:#9b1827">Other qualifications (not for Nepal): 2</summary><span class="small">Australian Year 12 (ATAR 65, 2026 intake) &#183; IB Diploma 26</span></details></div></dd><dd><button type="button" class="flag" aria-label="Report a problem with academic entry">{ICON_FLAG}</button></dd>
+<dt>English</dt><dd{a(6)}>IELTS Academic 6.5 overall<br><span class="muted small">Component bands not recorded</span></dd><dd><button type="button" class="flag" aria-label="Report a problem with English">{ICON_FLAG}</button></dd>
 </dl>
-<p class="muted small" style="margin:0"{a(3)}>Times on this page: Kathmandu time (UTC+5:45). Dates without a time are shown as published.</p>
+<p class="muted small" style="margin:0"{a(3)}>Times on this page: Kathmandu time, UTC+05:45. Dates without a time are shown as published.</p>
 </div></aside></div>"""
-board("V3-06-CourseDetails", "V3-6. Course details drawer: intakes in date order, fee year, Report beside each value", 1440, 1250, dd)
+board("V3-06-CourseDetails", "V3-6. Course details drawer: intakes in date order, fee year, Nepal quick-select, other-country rows set apart, Report beside each value", 1440, 1250, dd)
 
 # ---------- V3-7 Report an issue (desktop) ----------
 rep = f"""<div style="position:relative;height:1300px;overflow:hidden">{noann(shell("Courses", c1.replace('open>', '>')))}<div class="dim"></div>
@@ -497,7 +500,7 @@ def rrow(unread, kind, kcls, title, sub, stages, now, action=""):
         st += f'<span class="stg {cls}">{s}</span>'
     return f'''<div class="rrow"><span class="dot{" off" if not unread else ""}" aria-label="{"Unread update" if unread else "Read"}"></span><div><div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap"><span class="kind {kcls}">{kind}</span><b>{title}</b></div><p class="muted small" style="margin:4px 0 0">{sub}</p><div class="stages">{st}</div></div><div class="acts">{action}<a class="btn sm" href="#">Open</a></div></div>'''
 S5 = ["Received", "Investigating", "Awaiting check", "Fixed"]
-myr = f"""<span class="sample">Sample data. Mockup v3</span><h1>My reports</h1><p class="muted" style="margin:0">Reports you sent from the Portal and the Admin app. Times in Kathmandu time (UTC+5:45).</p>
+myr = f"""<span class="sample">Sample data. Mockup v3</span><h1>My reports</h1><p class="muted" style="margin:0">Reports you sent from the Portal and the Admin app. Times in Kathmandu time, UTC+05:45.</p>
 <nav class="tabs"{a(1)}><a href="#" aria-current="page">Active <span class="n">3</span></a><a href="#">Needs your input <span class="n">1</span></a><a href="#">Resolved <span class="n">2</span></a><a href="#">History</a></nav>
 <div class="rlist">
 {rrow(True, "Search result", "search", "July intake course listed as not exact", "Bachelor of Nursing, Metro Valley University (sample) &#183; sent 30 Nov 2026, 2:41 pm &#183; RPT-000318", S5, 1)}
@@ -523,12 +526,12 @@ def proposal(personal):
     left = f'''<div class="panel"><div style="display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap"><h2>Courses in this proposal</h2><span class="muted small">Drag to reorder</span></div>{rws}</div>
 <div class="panel"><h2>Notes for the student</h2><textarea class="inp" aria-label="Notes">Start with the July 2027 intakes. Check English test dates before 15 May 2027.</textarea></div>'''
     office = "Study Square Kathmandu &#183; Putalisadak, Kathmandu, Nepal"
-    contact = "Anita S. &#183; anita.s@[branch email] &#183; Branch +977 [branch phone]"
+    contact = "Anita S., Counsellor &#183; anita.s@[branch email] &#183; Work [branch phone]"
     right = f'''<div class="panel"{a(6)}><div style="display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap"><h2>Header and footer</h2><span class="tag">Branding: Kathmandu v2026.11-1</span></div>
 <label class="field"><span class="lab">Branch for this proposal</span><select class="inp"><option>Study Square Kathmandu (Nepal)</option><option>Study Square Pokhara (Nepal)</option></select></label>
 <div class="pv" aria-label="Preview of header and footer"><div class="bars"><i style="flex:7;background:#CC2034"></i><i style="flex:3;background:#484445"></i></div><div class="ph"><img src="{LOGO_BLOB}" alt="Study Square"><div class="po">{office}<br>Prepared 30 Nov 2026, 2:39 pm Kathmandu time</div></div><div class="pbody"></div><div class="pf"><span>{contact}</span><span>Page 1 of 2</span></div></div>
 <p class="muted small" style="margin:0">Defaults come from the branch (set in the Admin app). The version used is saved with each proposal version, so an older PDF prints as it was.</p>
-<label class="chk" style="display:flex;gap:8px;align-items:center;font-size:14px"><input type="checkbox" style="width:20px;height:20px"> Show my mobile number instead of the branch phone</label></div>
+<p class="muted small" style="margin:0">Contact block: name, title, email, work phone and office (S1-Portal-Admin-Config decision D9, option A). No mobile number.</p></div>
 <div class="panel"{a(7)}><h2>PDF template</h2><div class="thumbs"><div class="thumb on"><span class="t"></span>Landscape: side by side</div><div class="thumb"><span class="t p"></span>Portrait: detailed list</div></div></div>
 <div class="panel"><h2>Disclaimer on every page</h2><p class="disc" style="margin:0">This proposal is indicative and based on information available at the date of preparation. Course fees, intakes, entry requirements and scholarships are subject to change and provider assessment. Admission and scholarship awards are not guaranteed. Please confirm current details with your counsellor before applying. {"Assessments shown compare the profile with published requirements only; the provider makes the final decision." if personal else "No individual eligibility assessment has been performed for this general proposal."}</p></div>
 <div class="acts"><button type="button" class="btn">Preview PDF</button><button type="button" class="btn primary">Download PDF</button>{report_btn(None, "Report a proposal or PDF problem")}</div>'''
@@ -562,7 +565,7 @@ def pdf_head(personal, sub):
 <div style="padding:20px 40px 12px;display:flex;flex-direction:column;gap:12px;flex:none"><div class="hd"><div{a(1)}><img src="{LOGO_BLOB}" alt="Study Square International Education Advisors"><div class="office">{OFFICE}</div></div>
 <div class="ttl"><h1>Course options</h1><div class="sub">{sub}</div><div class="meta"{a(2)}>{who}Prepared <b>30 Nov 2026, 2:39 pm Kathmandu time</b> &#183; Ref <b>SS-P-000142</b> v3</div></div></div><div class="rule"></div></div>'''
 def pdf_foot(page, of, ann=8):
-    return f'''<div class="ft"{a(ann)}><div class="stripe"></div><div class="row"><span><b>Anita S.</b>, Counsellor &#183; anita.s@[branch email] &#183; Branch [branch phone]</span><span>Study Square Kathmandu &#183; Branding v2026.11-1</span><span>Page {page} of {of}</span></div></div>'''
+    return f'''<div class="ft"{a(ann)}><div class="stripe"></div><div class="row"><span><b>Anita S.</b>, Counsellor &#183; anita.s@[branch email] &#183; Work [branch phone]</span><span>Study Square Kathmandu &#183; Branding v2026.11-1</span><span>Page {page} of {of}</span></div></div>'''
 
 def pdfA(personal):
     note = ('<div class="note"><b>Assessed against this profile</b><span class="cp">Nepal &#183; NEB Grade 12, GPA 3.2</span><span class="cp">IELTS 6.5, no band under 6.0</span><span class="cp">Budget up to A$40,000 a year</span></div>' if personal else
@@ -598,6 +601,15 @@ board("V3-13-PdfA-General", "V3-13. Template A (A4 landscape), page 1, General: 
 board("V3-14-PdfA-Personalised", "V3-14. Template A (A4 landscape), page 1, Personalised", 1123, 794, pdfA(True), kind="pdf", pdf=True)
 board("V3-15-PdfB-General", "V3-15. Template B (A4 portrait), page 1, General", 794, 1123, pdfB(False), kind="pdf", pdf=True)
 board("V3-16-PdfB-Personalised", "V3-16. Template B (A4 portrait), page 1, Personalised", 794, 1123, pdfB(True), kind="pdf", pdf=True)
+
+
+# ---------- V3-17 Dashboard greeting in branch time (FB-8A.01) ----------
+dsh = f"""<span class="sample">Sample data. Mockup v3</span>
+<div{a(1)}><h1>Good morning, Saroj</h1><p class="muted" style="margin:4px 0 0">Counsellor &#183; Monday 30 November 2026 &#183; 9:44 am</p></div>
+<p class="small" style="margin:0"{a(2)}>Times shown in Kathmandu time, UTC+05:45 &#183; <a href="#">Change</a></p>
+<section class="hero"><h2>Describe the course you want</h2><form class="searchrow" onsubmit="return false"><input class="q" aria-label="Describe the course you want" placeholder="For example: Master of Data Science in Sydney under $45,000 a year"><button class="btn primary" type="button">Search</button></form></section>
+<div class="notice"{a(3)}><p><b>Was:</b> &#8220;Good afternoon&#8221; and the Melbourne date for a counsellor in Kathmandu at 9:44 am (Feedback 8A.01). <b>Now:</b> the greeting, the date and every time follow the display time zone (personal choice, else the branch, then the office, then the organisation; S1-Portal-Admin-Config section 9.2).</p></div>"""
+board("V3-17-DashboardLocalTime", "V3-17. Dashboard: greeting, date and time in the branch time zone (Feedback 8A.01 screen confirmed)", 1440, 640, shell("Dashboard", dsh, clock=("Mon 30 Nov 2026, 9:44 am", "Kathmandu time, UTC+05:45")))
 
 # ---------- write ----------
 manifest = []

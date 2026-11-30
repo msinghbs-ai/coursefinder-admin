@@ -2,7 +2,7 @@
 
 Captured 30 Nov 2026 with headless Chrome from the v3 boards. All data is sample data; provider names are fictional.
 Desktop boards: 1440 × 900 window, full-page capture. Phone boards: 412 × 915 window at device pixel ratio 2, full-page capture. PDF pages: A4 at 96 dpi (1123 × 794 landscape, 794 × 1123 portrait).
-Measured widths, device pixel ratio and horizontal overflow (none) are in `MEASUREMENTS.json`. Blue numbered boxes mark the points below.
+Updated 30 Nov 2026 20:40 AEDT (V3-06 and V3-10 to V3-16 revised, V3-17 added). Measured widths, device pixel ratio and horizontal overflow (none) are in `MEASUREMENTS.json`. Blue numbered boxes mark the points below.
 
 ## V3-01 Courses, desktop: Prompt F with a typo (`V3-01-CoursesExact.png`)
 
@@ -69,6 +69,9 @@ Measured widths, device pixel ratio and horizontal overflow (none) are in `MEASU
 1. "Report a problem with this value" beside each value (fee shown).
 2. Intakes in date order with year; application deadlines as published.
 3. Time label: times in the branch timezone; dates without a time are not shifted.
+4. Student-country quick-select chips (resolved list), then Show all; in the full list priority countries also keep their A to Z place (Feedback 8A.02: Nepal was missing between Nauru and Netherlands).
+5. Rows for the chosen country first; other countries' qualification rows (for example Australian Year 12 / ATAR) set apart under "Other qualifications (not for Nepal)" (Feedback 8A.06).
+6. English: "Component bands not recorded" where only an overall score is held (Feedback 8A.05).
 
 ## V3-07 Report an issue, desktop (`V3-07-ReportIssue.png`)
 
@@ -95,7 +98,7 @@ Measured widths, device pixel ratio and horizontal overflow (none) are in `MEASU
 3. Active branch sets the proposal's branding.
 4. An alternative added to the proposal keeps its "Does not meet" line (budget wording differs by mode).
 5. Report on a proposal course.
-6. Header and footer preview for the branch, with the branding version saved on the proposal version; branch selector; mobile-number opt-in (D-PUX-3).
+6. Header and footer preview for the branch, with the branding version saved on the proposal version; branch selector; contact block per S1-Portal-Admin-Config D9 (no mobile number).
 7. Both PDF templates kept (landscape side by side, portrait detailed list).
 
 ## V3-12 Edit proposal at 412 px (`V3-12-EditProposalMobile.png`)
@@ -124,3 +127,9 @@ Measured widths, device pixel ratio and horizontal overflow (none) are in `MEASU
 5. Intakes in date order with year.
 6. Disclaimer with the mode sentence.
 7. Footer: counsellor and branch contact, branding version, page number.
+
+## V3-17 Dashboard in branch time (`V3-17-DashboardLocalTime.png`)
+
+1. Greeting and date in the display time zone: "Good morning, Saroj" at 9:44 am in Kathmandu (Feedback 8A.01; the reporter saw "Good afternoon" and the Melbourne date).
+2. "Times shown in Kathmandu time, UTC+05:45 · Change" (S1-Portal-Admin-Config 9.3).
+3. Note on the reported behaviour and the resolution order of the display time zone.
