@@ -661,14 +661,15 @@ Every new unit uses **synthetic data only** (P1). The fixture `acceptance_map` m
 
 ### 19.2 Delivery status
 
-| Slice | Pilot | State (30 Nov 2026 23:35 AEDT) |
+| Slice | Pilot | State (1 Dec 2026 00:55 AEDT) |
 |---|---|---|
-| S6a, S7a | #1818 (s1471, S2-Build) | Live 22:35. Production acceptance A3–A8 is with S1-Feedback-Closure |
-| S6c helper line, FB-8A.04 intake order, `default_invalid` label | #1822 (s1472) | Open; local Portal specs 141/141 passed; release by S1-Build |
-| Deployed screen acceptance at 1440 px and 412 px | #1822 (s1473) | Runs in Deployed UAT after release, beside s1409 |
-| Search v2 screen (CR-S1 to CR-S6 display; exact vs alternatives, unmet constraints, statement, sorts) | s1474 (next) | Built against §18.3. It switches on through `portal.search_function_version` once S2-Build ships v2; v1 rollback is kept |
-| S6c notice, S7c Clear history | s1474/s1475 | Waiting for S2-Build's RPC keys |
-| FB-8A.05 and FB-8A.06 display rules | not claimed | Outside the authorised Phase 2A list; needs the Platform Admin's go-ahead (section 16) |
+| S6a, S7a | #1818 (s1471, S2-Build) | Live 30 Nov 22:35. Production acceptance A3–A8 is with S1-Feedback-Closure |
+| S6c helper line, FB-8A.04 intake order, `default_invalid` label | #1822 (s1472) | **Live** 1 Dec 00:33 (`8b52a94a`) |
+| Deployed screen acceptance | #1822 (s1473) | Deployed UAT 46429871971: desktop 9/9 passed (s1409 5/5, s1473 4/4). The phone run was skipped (no `@responsive`); #1824 fixes this |
+| Search v2 screen (CR-S1 to CR-S6 display) | #1822 (s1474); groups and "Does not meet" lines in #1824 | **Live**, dormant: v1 is called until `portal.search_function_version` = `v2`. S2-Build targets v2 for release on 3 Dec |
+| S7c Clear history | #1824 (s1475) | Open for S1-Build's release; the RPC `portal_activity_clear_v1` has been live since #1820 (s1481) |
+| S6c notice | #1822 (s1474) | Live, shown when the v2 reply carries `removed_kinds`; S2-Build builds the scrub next |
+| FB-8A.05 and FB-8A.06 display rules | not claimed | Outside the authorised Phase 2A list; needs the Platform Admin's go-ahead |
 
 ## 15. Change log
 
@@ -690,3 +691,4 @@ Every new unit uses **synthetic data only** (P1). The fixture `acceptance_map` m
   - fixtures moved to version 4 (S6c and S7c units, acceptance map, synthetic data only);
   - the helper line was added to the search boards, and board P2A-13 added (canvas `1796042121-64bb`);
   - first Portal build: Pilot #1822 (s1472, s1473).
+- 1 Dec 2026, 00:55 AEDT, S1-Portal-UX-Search: #1822 live and accepted on desktop (Deployed UAT 46429871971); #1824 (S7c Clear history, v2 groups, s1473 at 412 px) opened; section 19.2 updated.
