@@ -11,7 +11,7 @@ Every item is an AER (`domain = aer`) structured intake item with `status = prop
 
 ## Result
 
-1 item is approved (Gordon 112035B; only its intake status still says `proposed`). 16 are pending: 3 are complete reads and 13 are partial.
+1 item is approved (Gordon 112035B; only its intake status still said `proposed`). 16 are pending. 3 of them (061294J, 084268K, 070333K) carry no partial-admission marker on their row. The approval gate still holds them as incomplete (E13), so all 16 stay held. See the decision record below.
 
 | # | Course | intake_id | canonical_row_id | source_hash (SHA-256, first 16) | l4_id | l4_status | partial | created_at (UTC) | writer_actor | batch |
 |---|---|---|---|---|---|---|---|---|---|---|
@@ -36,9 +36,22 @@ Every item is an AER (`domain = aer`) structured intake item with `status = prop
 Notes:
 
 - Row 1 (Gordon) is already approved in Layer 4. Only its intake item still says `proposed`. That status should follow the decision, and the intake status sync is queued for S1-Build.
-- 3 pending items are complete reads, and approving them admits them as they are: 061294J, 084268K and 070333K (rows 3, 4 and 6).
-- The other 13 pending items are partial reads (rows 2, 5 and 7 to 17). Each has dropped at least one printed requirement. Approving one keeps an incomplete record; rejecting one asks the reader for a corrected read.
+- Rows 3, 4 and 6 (061294J, 084268K, 070333K) have no `partial_admission` marker on their canonical row. The Layer 4 completeness check still finds one printed requirement the reader dropped (`det_other_requirement`), so they cannot be approved as they stand. See the decision record below.
+- The other 13 pending items are marked partial (rows 2, 5 and 7 to 17). Each has dropped at least one printed requirement. Rejecting one asks the reader for a corrected read.
 - Full hashes are in `pipeline.evidence_artifacts`. Look one up with the query below and the canonical row's `evidence_id`.
+
+## Decision record
+
+**Platform Admin, 1 Dec 2026 09:15 AEDT:** approve the 3 complete reads (061294J, 084268K, 070333K), bring Gordon's intake status in line with its approval, and leave the 13 partial reads held.
+
+**Applied by S1-Build, 09:25 AEDT.**
+
+- **The 3 approvals.** They were sent through the Layer 4 Inbox (`admin_layer4_inbox` decide, kind `aer_review`, choice `approve`, as the Platform Admin). The approval gate refused all three with E13, incomplete read: "the reader dropped 1 printed requirement(s) that no waiting row covers (det_other_requirement 1), so the read is incomplete: replace it with a corrected read, or reject it. Nothing was changed". The gate was not bypassed and nothing changed.
+  - The earlier classification as "complete" rested on the row marker, which the gate does not use.
+  - The 3 items are held with the other 13.
+  - The way forward is a corrected read (AER lane) or a rejection: the Platform Admin's choice.
+- **Gordon.** Pilot s1498 makes an intake item follow its Layer 4 decision and brings Gordon in line (`proposed` to `admitted`).
+- **The 13 partial reads.** Held, unchanged.
 
 ## Query (read-only)
 

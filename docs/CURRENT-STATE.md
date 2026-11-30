@@ -389,6 +389,17 @@ s1402 (S2-Build, integrated by S1) puts the daily AER validation renewal on two 
 
 **S1-Build, 29 Nov 2026 11:50 AEDT (`PC-20261129-0656` to `1100`): s1376, s1378 and s1379 consolidated in release (Pilot #1778, worker v1.0.69).**
 - **What it reads:** S2-AER's s1379 branch on main 011e5a20: s1376 (bounded entry window past `entry.pdf_max_pages`, c9068c6, and a programme or fee table never seeds a run, 83b4875), s1378 (a two-row header band that splits a merged header cell is one table, `pdf.ts` grids, 902b046; TAFE NSW) and s1379 (a programme or fee page never extends an entry run; real-geometry fixtures `canterbury_p29_31` and `tafensw_header`, e2260fa). No setting, cap, migration, fetch or spend change.
+- **S1-Build, 1 Dec 2026 09:45 AEDT: v2 cutover tried and rolled back, AER approvals refused by the gate, Gordon sync in release (Pilot s1498), alert diagnosis (Platform Admin instruction of 09:15).**
+  - **Portal search v2 cutover.** Set to v2 at 22:16 UTC (`admin_toolsets_write`, logged). Direct checks passed: "MBA in Sydney" 910/3,143 and Nursing 5/37, 200 with no timeouts, 1.3 to 3.2 s.
+    - The post-activation Deployed UAT 46525496499 failed two Portal journeys on v2: FB-6.C01-02 (search by course code) and FB-5.1-01 (fee line).
+    - Cause: v2 ignores a course code. "106623K" returns 24,009 AU courses (v1 returns that one course), and "Bachelor of Business" returns 670 (v1: 1,013) without 106623K on page one.
+    - **Rolled back to v1 at 22:40 UTC** (logged). This is a v2 search behaviour defect; it was already in s1483 and is not caused by s1496, which answers the same as before. Backlog BL-1.
+  - **Layer 4 AER.** The approval of 061294J, 084268K and 070333K was refused by the gate (E13, incomplete read: one printed requirement dropped). Nothing changed. All 16 stay held; see the evidence pack's decision record.
+  - **Gordon 112035B.** Pilot s1498 (migration `20261210020000`) makes an intake item follow its Layer 4 decision. Rehearsal 46526249965: Gordon `admitted`.
+  - **Alerts.** Two causes found; both need their owning lane, and neither is a platform outage.
+    - (a) Scholarship provider discovery: the same 30 candidates head the queue every 10 minutes and are deferred (`waiting_scraper`), because `svc_fc_spend` refuses them as `not_eligible` (DR-15, s1199; 182 refusals today). Nothing behind them is processed: head-of-line blocking.
+    - (b) Consumer API `search_master_page2`: never an error, always "skipped: time budget" (6 s) in the "before" snapshot at :x3 minutes, where earlier cases take 3 to 5 s. When it runs, its md5 is unchanged (`21cde106…`), so the alert is a false positive.
+
 - **S1-Build, 1 Dec 2026 09:05 AEDT: s1496 and s1497 are live (Pilot #1834, merge df4012e9). Migration `20261210010000` applied at 21:37 UTC. Worker v1.0.79 is coverage-sweep version 408.**
   - **v2 through live authenticated PostgREST (Platform Admin session, 21:39–21:43 UTC).**
     - 40 calls, 0 timeouts; counts unchanged (910/3,143; 5/37; 4,053; 6/10).
