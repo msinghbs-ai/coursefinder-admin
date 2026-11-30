@@ -24,9 +24,18 @@ s as (
   union all select 'search', 'website_v2_course_search(keyword Psychological Science)', public.website_v2_course_search('{"keyword":"Bachelor of Psychological Science","provider_ids":["provider:cricos:00109j"]}'::jsonb,1,50,null)
   union all select 'search', 'website_v3_course_search(keyword Psychological Science)', public.website_v3_course_search('{"keyword":"Bachelor of Psychological Science","provider_ids":["provider:cricos:00109j"]}'::jsonb,1,50,null)
 )
-select code, surface, md5(coalesce(j::text,'NULL')) md5_full, length(coalesce(j::text,'')) len,
+-- Volatile fields are removed before hashing: Zoho lookups carry a top-level generated_at and the Portal snapshot a snapshot_at, both set to now().
+-- Search surfaces are hashed per course item (the item for the code in the row), not the whole page.
+, n as (
+  select code, surface,
+    case when surface like '%search(%' then
+           (select i from jsonb_array_elements(j->'items') i where i->>'course_code' = case when surface like '%Mathematics%' then '0100472' else '095149D' end)
+         when jsonb_typeof(j)='object' then j - 'generated_at'
+         when jsonb_typeof(j)='array' then (select jsonb_agg(e - 'snapshot_at') from jsonb_array_elements(j) e)
+         else j end j
+  from s)
+select code, surface, md5(coalesce(j::text,'NULL')) md5_stable, length(coalesce(j::text,'')) len,
   coalesce(j::text,'') like '%base ATAR of 95%' has_atar95_text,
   coalesce(j::text,'') like '%$5,000 scholarship%' has_scholarship_quote,
-  coalesce(j::text,'') ~ '"score": 95' has_score_95,
-  case when jsonb_typeof(j)='object' then (select array_agg(k order by k) from jsonb_object_keys(j) k) end top_keys
-from s order by code, surface;
+  coalesce(j::text,'') ~ '"score": 95' has_score_95
+from n order by code, surface;

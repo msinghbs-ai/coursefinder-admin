@@ -57,3 +57,22 @@ The query is `docs/platform/2026-11-30-newcastle-d13-consumer-regression.sql`. R
 1. S1-Build runs the quarantine through the existing `admin_aer` route as approved, with audit IDs and a rollback path.
 2. S1-Build tells this lane (M3 line or Admin comment) when each row is quarantined.
 3. This lane runs the query again, compares it with the table above, and records the exact results in M3 with the audit IDs S1-Build gives. Any difference outside the "expected" list is reported at once and the rollback path is S1-Build's.
+
+## After results (20:09 AEDT, after S1-Build's quarantine at 19:26 AEDT)
+
+S1-Build quarantined both rows (status `unverified`, reason "quarantined: PC-20261130-D12-D13-AUTHORISED D13 ..."; row `updated_at` 08:26:39 and 08:26:40 UTC). S1-Build's audit IDs and rollback path are S1-Build's to record; the rows still hold their evidence, quote and source, so setting each back to `active` through the same `admin_aer` route restores the entry.
+
+| Check | Result |
+|---|---|
+| 12 Website v2/v3 detail results | all changed; each length fell by exactly the entry payload's fall (0100472 by 376 characters, 095149D by 340), so nothing else in the items moved |
+| Entry payload | 0100472: `min_scores` empty, `min_score` null, requirements note now "HSC Mathematics Extension I and/or II recommended for advanced standing". 095149D: `min_score` null (was 95), `min_scores` empty, note unchanged. Matches the expected list. |
+| Item and entry key sets | identical: 32 keys (v2), 36 (v3) and the 8 `entry` keys on both courses; null or empty values only |
+| Search items (4) | byte-identical to the before hashes |
+| Entry resolver | byte-identical |
+| Scholarships | 4 on each course document, 4 in the v2 and v3 detail items, `scholarship_count` 4; unchanged |
+| Layers | provider switch published, course and document unpublished; detail items still report `published` by the provider switch; unchanged |
+| Locks, cron, G3 | locks 7,588; active cron 137; G3 75 functions (43 `api`, 32 public consumer); unchanged |
+| Frozen regression | s57 consumer-api-frozen and the website-api-v2 contract spec: 8 of 8 pass on main `b485877f` |
+| Remaining 95 text | none in any payload (no "base ATAR of 95", no "$5,000 scholarship" quote, no score 95) |
+
+Correction to the before table: the Zoho lookups carry a top-level `generated_at` and the Portal snapshot a `snapshot_at`, both set to the call time, so their md5 above changes on every call and is not a valid fingerprint (their lengths are identical before and after, and neither payload has an entry or score field). The query now removes those two fields and hashes each search item for its course alone. Stable fingerprints after the quarantine, for the next comparison: Zoho 0100472 `8d7f8856b617c9e794cee9fe2111a184`, 095149D `efc763790d1428c2f8cbb768489c3422`; Portal 0100472 `a83c45d1c00c3e86cc375d369048f13c`, 095149D `b863176ca9560060fb673986f61c35b7`.
