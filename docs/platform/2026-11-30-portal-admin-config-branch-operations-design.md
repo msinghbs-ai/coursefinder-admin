@@ -2,7 +2,7 @@
 
 **Instruction:** PC-20261130-PORTAL-FEEDBACK-PLAN (SS-Programme-Control, 30 Nov 2026; Admin #1293 comment 7272912144), approved with final S1 naming as PC-20261130-PORTAL-FEEDBACK-AUTHORISED (Admin #1293 comment 7273226163). Platform Admin assignment to chat `S1-Portal-Admin-Config`, 30 Nov 2026 19:39 AEDT.
 **Chat:** `S1-Portal-Admin-Config` (Claude Code, Opus 5.5). Design only.
-**Status:** v1.5 DESIGN APPROVED — decisions D1–D10 and the Portal UX decisions recorded (section 20). **Phase 2A authorised** (PC-20261130-PORTAL-PHASE2A-AUTHORISED, Admin #1293 comment 7274365923): S0 read-only preflight, S6a time zone and S7a student-country quick-select only, beside S1-Portal-UX-Search's search corrections. Every branch, branding, branch-localisation and reporting slice stays **held** (section 24). Nothing in this document is built, migrated, deployed, scheduled or paid for yet.
+**Status:** v1.6 DESIGN APPROVED — decisions D1–D10 and the Portal UX decisions recorded (section 20). **Phase 2A authorised** (PC-20261130-PORTAL-PHASE2A-AUTHORISED, Admin #1293 comment 7274365923): S0 read-only preflight, S6a time zone and S7a student-country quick-select only, beside S1-Portal-UX-Search's search corrections. Every branch, branding, branch-localisation and reporting slice stays **held** (section 24). Nothing in this document is built, migrated, deployed, scheduled or paid for yet.
 **Design authority:** this file (repository first, PC-20261129-REPO-DESIGN-AUTHORITY). Drive and M3 hold links only.
 **Coordinates with:** `S1-Portal-UX-Search` (Portal screens, search, PDF templates), `S1-Feedback-Closure` (acceptance coordination for the Feedback register), `S1-Build` (sole integration and release), `S2-Build` (Portal and feature build, Portal single writer).
 **Feedback register items extended, not duplicated:** FB-8A.01 (time zone), FB-8A.02 (country quick-select), FB-4A.6-02 (issue reporting from the course record).
@@ -912,6 +912,23 @@ From PC-20261130-WEEKEND-24X7-DELIVERY (Admin #1293 comment 7275605749), `S1-Por
 
 **This lane after the handoff:** it answers design questions on §24.4–24.8 and keeps the privacy gate (§25). It is parked for S1, S2a, S2b, S3, S4, S5, S6b, S7b, S8, S9 and S10 until each is approved.
 
+### 24.10 Design-conformance review of S6a and S7a as merged (Pilot #1818, s1471, 30 Nov 2026 22:37 AEDT)
+
+Read-only review by this lane of migration `20261205042000_cf247_s1471_portal_timezone_quick_select.sql` and `portal/src/lib/time.js` on Pilot `main` (`1cf8a1ac`). Live deployment and production acceptance (§24.6) are S1-Build's and S1-Feedback-Closure's to confirm; nothing here is a release verdict.
+
+| Contract point | As built | Verdict |
+|---|---|---|
+| `portal_user_prefs.timezone`, null follows the default (§24.4) | Column added; `portal_prefs_save_v1` accepts a canonical name, or `''`/null to clear; only changes it when the key is sent | Conforms |
+| Validation against `pg_timezone_names`, canonical names only | `security.portal_timezone_ok_v1`: `UTC` or region/city names present in `pg_timezone_names`; `posix/`, `right/`, `SystemV/` and `Etc/` refused; abbreviations such as `EST` refused (post-check) | Conforms (also excludes `Etc/`, which the design allowed implicitly) |
+| `portal.default_timezone` setting | Row added; an invalid value falls back to `UTC` with source `default_invalid` | Conforms, with one **additive** source value; the screen should label it "UTC (Portal default not set)" (S1-Portal-UX-Search) |
+| `portal_timezones_v1` | Canonical list with offset, abbreviation and daylight-saving flag; `authenticated` only | Conforms |
+| `portal_context_v1` Phase 2A shape | Same keys as §24.4, plus `quick_select.pinned_student_countries` and `quick_select.max` (additive); `access` from today's rank rule only | Conforms |
+| Pins (§24.5) | `pinned_student_countries`, codes in `ref.countries`, no duplicates, at most `portal.quick_select_max`; quick-select = pins then `priority_source_countries`, de-duplicated, cut at the maximum | Conforms. Codes are checked against `ref.countries`; the Portal's own market list still drops a code it does not hold (existing `orderMarkets` rule) |
+| One time helper, calendar dates never converted (§9) | `lib/time.js`: `instantText` (display zone), `dateOnlyText` (formats in UTC, never shifted), `tzLabel` ("Kathmandu time, UTC+05:45", offset at the given moment), `zoneDay`/`zoneHour`; `UTC` shown until the context answers, never a guess | Conforms |
+| Protected controls | Post-checks: G3 75/48 no drift, locks and cron unchanged, Portal rows unchanged, no `anon` execute, helper not executable by `authenticated` | Conforms |
+
+**Still open after #1818:** S6c and S7c are not in the claim list or built yet (§24.9). The S0 item 10 privacy facts are unanswered. A3–A8 production acceptance is not yet recorded.
+
 ## 25. Privacy notice and disclaimer boundaries (PC-20261130-2028-PORTAL-RECONCILE)
 
 This section draws the line between what is decided, what this design fixes in the product, and what stays the Platform Admin's own wording. It does not reopen D1–D10 or D-PUX-4. It is not legal advice and has not been reviewed by counsel; it follows the method of `docs/studysearch-legal-transparency-pack-v0.1.md`, whose privacy draft (section 3) predates the Portal and still says StudySearch holds no student records.
@@ -979,6 +996,7 @@ These do not delay Phase 2A: S6c and S7c ride in the same release as the search 
 | Date | Change |
 |---|---|
 | 30 Nov 2026 | v1.0 proposed by `S1-Portal-Admin-Config` (Opus 5.5) |
+| 30 Nov 2026 | v1.6: §24.10 design-conformance review of S6a/S7a as merged in Pilot #1818 (conforms; two additive differences noted); S6c/S7c and S0 item 10 still open |
 | 30 Nov 2026 | v1.5: §24.9 handoff to the single Portal lane (PC-20261130-WEEKEND-24X7-DELIVERY): S0 results from Admin #1455, open privacy-fact checks, object-by-object owners (S6c and S7c objects to add to S1-Build's claim), this lane parked except held design and the privacy gate |
 | 30 Nov 2026 | v1.4: Platform Admin decisions P1–P3 recorded; Phase 2A gains S6c (AI search privacy guard) and S7c (recent-activity limit and Clear history) with contracts 24.7 and 24.8, S0 privacy-fact checks, acceptance A11–A16 and tests N59–N66; synthetic data only for Phase 2A |
 | 30 Nov 2026 | v1.3: §25 privacy notice and disclaimer boundaries (PC-20261130-2028-PORTAL-RECONCILE): status of each item, Portal personal-information inventory, boundaries, draft notice wording, P1–P3 left to the Platform Admin |
