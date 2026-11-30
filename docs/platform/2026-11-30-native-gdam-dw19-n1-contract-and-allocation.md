@@ -1,0 +1,84 @@
+# Native GDAM: DW-19.N1 shared admission contract preflight and claim allocation
+
+**Owner:** S1-Build (DW-19.N1; integration and release). **Direction:** PC-20261130-NATIVE-GDAM (Admin #1293 comment 7264762550; Platform Admin 30 Nov 2026 11:02 AEDT).
+**Live at preflight (30 Nov 2026 11:15 AEDT):**
+
+| Item | State |
+|---|---|
+| Migration head | `20261202005000` (s1396) |
+| Active cron jobs | 136 of 140 |
+| External capabilities | 0 |
+| External packages | 0 |
+| Consumer API (G3) | 75 functions / 48 relations |
+
+## 1. What already exists (live writer contracts, read 30 Nov 2026)
+
+| Function | Who may call it | What it does |
+|---|---|---|
+| `security.structured_intake_submit_v1(submitter, batch, items, by)` | Internal only. No client role may execute it. | Takes 1 to `structured_intake.max_items_per_submit` typed candidates: domain, provider, course with code, facts, and 1 to `structured_intake.max_proofs` proofs (https address, 8 to 300 character quote, SHA-256). It checks the domain, the provider and course identity, and the facts (`structured_intake_facts_check_v1`). It keeps only the fields it reads. **No capability or package is involved.** |
+| `security.structured_intake_next_v1` / `record_v1` | Internal, through the coverage-sweep worker mode `intake_verify` | Every quote must be printed on the platform's own stored copy of the page. A page with no stored copy is read once directly ($0), and the database decides. |
+| `security.structured_intake_field_admit_v1(item, proofs)` | Internal | One adapter per domain onto the existing writers:<br>• `elr_det_record_v1` (English)<br>• `fid_det_record_v1` (fee, intake, deadline)<br>• `field_enrich_items` + `enrich_apply_v1` (course attributes)<br>• the AER and scholarship writers.<br>Extractor name `gdam-<submitter>-<8hex>`. Manual locks, Layer 4 holds, edition and applicability are kept by each writer. |
+| `public.svc_data_intake_v1` and the v3 capability | `service_role` (dot-intake edge function) | The **external** route only. Its scope (country, providers, domains, package prefix) is checked before it reaches the submit function above. |
+
+**Conclusion for native jobs.** An onboarding, L1, L2, L3 or L4 job is already a trusted internal identity, because it runs as a security-definer function under the existing scheduler. It can call `structured_intake_submit_v1` directly with its own submitter name.
+
+So no producer token, no capability and no package is needed. The external capability stays an optional adapter in front of the same function.
+
+## 2. DW-19.N1 contract (S1-Build builds it; one owner of the shared objects)
+
+| Part | Contract |
+|---|---|
+| Internal identity | A native submitter is named `native-<layer>-<module>` (for example `native-l2-fee-page`, `native-l1-cricos`). It is registered in the existing intake submitter list with its layer and module. It is never issued as a capability and never reachable through `svc_data_intake_v1` or `dot-intake`. `structured_intake_submit_v1` refuses a `native-` name when it is called through the external route. |
+| Authorisation boundary | Only security-definer functions in the `security` schema call the submit function for a native identity. The caller is recorded as `by` (function and run). No client role, no edge function token and no generic Supabase access is involved. |
+| Proof by source authority | L1: register edition and row lineage (register source, edition date, row key, fingerprint from `layer1_register_row_state`).<br>L2 and L3: source address, stored-copy SHA-256 and exact quote (as today).<br>L4: the approved Layer 4 decision ID and its audit event.<br>Each proof kind is checked by its own verifier. A proof of one kind never stands in for another. |
+| Admission | Through the existing domain writer only (atomic: the admitted row and the intake item settle in one transaction). The writers' rules decide:<br>• conflicts;<br>• manual locks (7,588, untouched);<br>• supersession and older years kept in history;<br>• idempotency (the same candidate key and proof hash is a no-op);<br>• edition and applicability. |
+| Provenance | The extractor is `gdam-native-<layer>-<module>-<8hex>`, kept separate from external producers. It is shown on Catalogue › course admissions and Data Delivery › Governed intake. |
+| Read-back | Every admission reads back the canonical row. Where the course is published, it also reads back the Website v2 and Zoho item from the existing sync tables (G3 surface read, never written). |
+| No new scheduler, queue or pipeline | Native modules run inside their existing jobs, or as rollup targets. The intake table is the only queue. Change gates (s1395) apply to any polling step. |
+
+**DW-19.N1 build order (S1, one release each):**
+
+1. Native identity registration and the external-route refusal.
+2. The L1 lineage proof verifier.
+3. The L4 decision proof verifier.
+4. Read-back recorded on the intake item.
+
+Each release is rehearsed rolled back with positive and negative fixtures (wrong sibling, wrong edition, wrong audience, lock, duplicate) before merge.
+
+## 3. Allocation of development claims (unique against main, live and open claims at 11:15 AEDT)
+
+**Taken before this allocation:**
+
+| Claim | Owner | State | Migration |
+|---|---|---|---|
+| s1395 | S1 | live | `20261202000000` |
+| s1396 | S1 | live | `20261202005000` |
+| s1401 | S2-Build | ELR skill list, branch | no migration |
+| s1402 | S2-Build | renewal; integration by S1 now | `20261202010000` |
+| s1403 | S2-Build | matrix and scholarship adapters, branch | `20261202020000` |
+
+**New allocation:**
+
+| Lane | Child IDs | Spec numbers | Migration versions | Worker versions |
+|---|---|---|---|---|
+| S1-Build | DW-19.N1, DW-24.N1 (scheduler and change-gate part), resource optimisation phase 2, integration | s1397–s1400, s1404–s1409 | `20261202030000`–`20261202039999` (DW-19.N1 first: `20261202030000`) | assigned at integration |
+| S2-Build | DW-04.N1 (native L2), DW-04.N2 (native L3), DW-19.N2 (s1403 completion and native writer integration), DW-24.N1 (rules, fixtures, telemetry) | s1410–s1424 | `20261202040000`–`20261202049999`:<br>• DW-04.N1 `040000`<br>• DW-04.N2 `041000`<br>• DW-19.N2 `042000`<br>• DW-24.N1 `043000` | coverage-sweep worker v1.0.72 onwards, numbered by S1 at integration |
+| S2-RM-Design | DW-06.N1 (onboarding and L1 modules), DW-03.N1 (L4 decision adapter) | s1425–s1434 | `20261202050000`–`20261202059999`:<br>• DW-06.N1 `050000`<br>• DW-03.N1 `051000` | — |
+| S3-AER, S3-Scholarship, Atlas | DW-32.N1 (independent native end-to-end QA) | s1435–s1439 (isolated test code only, on an S1 file claim) | none | — |
+
+**Rules**
+
+- S1 merges in version order. A migration that is ready while a lower band is still open is renumbered by S1 at integration, above the live head; the pre-flight decides.
+- The spec number stays with its lane.
+- A lane that needs more numbers asks S1, never takes the next free one.
+- Shared objects stay with S1 (`structured_intake_*`, `data_intake_*`, the dispatch, record and schema). S2 modules are separate typed helpers with their own tests until S1 integrates them.
+
+## 4. Integration order (S1)
+
+1. s1402: daily AER validation renewal in the database (rollup targets, no new cron). Reviewed and rehearsed, released now.
+2. s1401: ELR skill list, when S2-Build marks it ready.
+3. s1403: matrix and scholarship helpers. S2-Build completes the qualification first (DW-19.N2).
+4. DW-19.N1 release 1 (`20261202030000`).
+5. S2 native L2 and L3 modules, in version order.
+
+The s1395 24-hour check (1 Dec 2026, 10:05 AEDT) and resource optimisation phase 2 continue beside this order.
