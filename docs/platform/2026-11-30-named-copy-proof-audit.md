@@ -60,3 +60,16 @@ select pr.*, e.content_hash used, e.id evidence
   from pr join pipeline.evidence_artifacts e on e.id = nullif(ver->>'evidence_id','')::uuid
  where (ver->>'found')::boolean and e.content_hash is distinct from pr.named;
 ```
+
+## S1-Build independent cross-check (30 Nov 2026 16:40 AEDT, read-only)
+
+I ran a separate query of the same tables. It gives the same counts: 94 proofs; 29 proved on the named copy, 59 on another copy of the same address, 6 not proved.
+
+It adds three facts that bear on the hold:
+- **The entry rows of the 10 pending items are already active.** The live machine rule `aer-partial-admit` (every 15 minutes) admitted them while their Layer 4 items stayed pending.
+- **No consumer exposure:** all 10 courses are unpublished, so the Website and Zoho do not return these rows.
+- **The only existing hold is the Layer 4 queue.** Manual locks stay at 7,588 and are not used for this, and no blanket rollback is made.
+  - The reviewer **rejects** the 9 DOT items through Layer 4 unless the quote is confirmed on a copy the platform holds. The existing writer then returns the row to the person's decision.
+  - `2eb0f2b6` is checked again on its held named copy once #1810 is live.
+
+Per-item read-back: `select security.gdam_admission_trace_v1('<item id>')` (s1406).
