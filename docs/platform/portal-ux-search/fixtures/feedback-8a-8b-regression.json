@@ -1,10 +1,10 @@
 {
   "fixture": "feedback-8a-8b-regression",
-  "version": 4,
-  "supersedes": "version 3 (md5 719a5fc8e878d7eb2913d5fb10183a91, Admin #1453); version 2 (md5 04cd1354de194376fdb0f075ec4b3f8e, Admin #1448) and version 1 (feedback-8b-search-regression-v1.json, md5 fed89dbdd40c5556e643ffaa2475f0aa, Admin #1444). v3 records the Platform Admin decisions D-PUX-1 to D-PUX-8 (PC-20261130-PORTAL-PHASE2A-AUTHORISED), targets public.portal_course_search_v2, tags every case and unit with its Phase 2 slice, and adds S6a/S7a units and the design-only Viewer reporting tests",
+  "version": 5,
+  "supersedes": "version 4 (md5 aff34d945ac5b086bfba4a928e851a34, Admin #1465; U-8A01/U-8A01b expected a date format the Portal does not use, reported by S1-Feedback-Closure 1 Dec 05:53); version 3 (md5 719a5fc8e878d7eb2913d5fb10183a91, Admin #1453); version 2 (md5 04cd1354de194376fdb0f075ec4b3f8e, Admin #1448) and version 1 (feedback-8b-search-regression-v1.json, md5 fed89dbdd40c5556e643ffaa2475f0aa, Admin #1444). v3 records the Platform Admin decisions D-PUX-1 to D-PUX-8 (PC-20261130-PORTAL-PHASE2A-AUTHORISED), targets public.portal_course_search_v2, tags every case and unit with its Phase 2 slice, and adds S6a/S7a units and the design-only Viewer reporting tests",
   "created": "2026-11-30T21:00:00+11:00",
   "created_by": "S1-Portal-UX-Search (was SS-Portal-UX-Search; Claude Code, claude-opus-5-5)",
-  "updated": "2026-11-30T23:33:00+11:00",
+  "updated": "2026-12-01T06:09:00+11:00",
   "decisions": {
     "D-PUX-1": "approved: a named programme is a hard constraint on title and recognised aliases",
     "D-PUX-2": "approved: default sort is study level then annual fee ascending when no level is typed, otherwise best match",
@@ -1116,7 +1116,8 @@
       "expect": {
         "time": "9:44 am",
         "label": "Kathmandu time, UTC+05:45",
-        "date": "Mon 30 Nov 2026"
+        "date": "30 Nov 2026",
+        "weekday_line": "Monday 30 November 2026"
       }
     },
     {
@@ -1133,7 +1134,8 @@
       "expect": {
         "time": "2:59 pm",
         "label": "Melbourne time, UTC+11:00",
-        "date": "Mon 30 Nov 2026"
+        "date": "30 Nov 2026",
+        "weekday_line": "Monday 30 November 2026"
       }
     },
     {

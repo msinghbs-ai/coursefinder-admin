@@ -1,0 +1,74 @@
+# Portal feedback delivery tracker (S1-Portal-UX-Search)
+
+**Status:** live working tracker. Created 1 Dec 2026 06:10 AEDT for SS-Programme-Control's 06:08 assignment ("complete Portal feedback delivery"). The feedback register itself (Google Sheet `1JSyVwTMXLUE5SHZj-a5Iza4mmo5ZhtDtfEuIcnjhLgQ`, reviewed 30 Nov 2026) stays owned by S1-Feedback-Closure. This tracker only records the Portal side of each item: what the Portal must do, how it is proved in production, and who owns the data half.
+
+**Scope:** all 21 "Pilot UI/UX" items and all 101 "Both" items in the register (122 in all). The 144 "Admin data / values" items are outside this lane, except where a Portal read-back is needed after a data fix (row class DATA below).
+
+## How each item is classed
+
+| Class | Meaning | Who proves it |
+|---|---|---|
+| **BUILD** | The Portal screen must change. This lane builds it (`portal/src`, specs s1472–s1480) and S1-Build releases it. | This lane builds and tests at 1440 and 412 px. S1-Feedback-Closure closes the item independently. |
+| **VERIFY** | The Portal behaviour is already built. What remains is authenticated production proof at 1440 and 412 px. | This lane's read-only deployed specs (s1409, s1473, s1478, s1479). S1-Feedback-Closure closes the item. |
+| **V2** | It depends on search v2 being switched on. Blocked by the P0 `pg_safeupdate` defect (S2-Build) and the Platform Admin's switch. | s1478 after the fix and the switch. S1-Feedback-Closure closes the item. |
+| **DATA** | The value is wrong or missing in the catalogue. It is routed to the named data owner, and the Portal shows only what is held (or "Not recorded"). | The data owner fixes the value. This lane re-reads it in the Portal (s1479 evidence capture). S1-Feedback-Closure closes the item. |
+| **APPROVAL** | Held, or needs a Platform Admin decision before any build. | The Platform Admin decides. Nothing is built until then. |
+
+An item can carry two classes (for example DATA + VERIFY). It closes only when every part is proved.
+
+## A. Pilot UI/UX items (21)
+
+| ID | Item | Class | Portal action and evidence | State (1 Dec 06:10) |
+|---|---|---|---|---|
+| FB-3.1-01 | Nursing search returned Accounting and Teaching | VERIFY; V2 | Search "Nursing": every exact card is a nursing course. v2 makes the programme a hard filter (D-PUX-1). | s1479 (v1 now); s1478 after v2 |
+| FB-3.2-01 | Entry Requirements timed out for La Trobe and JCU Nursing | VERIFY | Entry Requirements loads La Trobe and JCU Nursing within the page timeout | s1479 |
+| FB-3.3-01 | Compare selections not kept; heart and side-by-side table | VERIFY | Saved courses and Compare render (read-only). Saving is `@live-acting`, so it runs only with the switch on. | s1479 (render); save under the live-acting switch |
+| FB-3.5-01 | Show state and campus cities instead of regions | VERIFY | Cards show "NSW · Sydney" or "Multiple campuses" (s1271, s1275) | s1479 |
+| FB-4A.1-01 | "Melbourne under $40,000/year" returned zero | VERIFY; V2 | The search returns results with Melbourne and budget chips | s1479 |
+| FB-4A.3-01 | Australia selection lost between tabs | VERIFY | Study in = Australia persists across Courses, Providers and Scholarships | s1479 |
+| FB-4A.5-01 | Shortlist and printable 2-page proposal | VERIFY | Proposal sheet renders and prints (A4). Creating a proposal is `@live-acting`. | Live-acting switch or S1-Feedback-Closure manual |
+| FB-4A.9-01 | Mobile stacked cards, campus lists, two-course compare; student and partner accounts | VERIFY; APPROVAL | 412 px stacked cards and compare at 412 px. Student and partner accounts are not approved (APPROVAL). | 412 px: s1473/s1478 passing; compare at 412: s1479 |
+| FB-4A.11-01 | Explain the match (location, budget, level, intake) | BUILD; V2 | The v2 exact card shows "Matches: …" from `met[]`. Alternatives already show "Does not meet: …". | Building s1479 |
+| FB-5.1-01 | Prefer the 2026 fee where 2026 and 2027 exist; label the year | VERIFY | The card fee line shows "2026 fee" or "2027 fee" | s1479 |
+| FB-5.2-01 | Nepal missing; pin India and Nepal | VERIFY | Live since #1818 (S7a): quick-select row plus A to Z place | S1-Feedback-Closure (A5–A8) |
+| FB-7.C09-05 | La Trobe Master of Data Science study-level filter | VERIFY | Entry Requirements with level Master lists 092396B or 119511M | s1479 |
+| FB-7.C10-02 | CDU combined course 107256J level filter | APPROVAL | D-FB-3 decision pending | Held |
+| FB-8A.01 | Australia time zone shown to a Nepal viewer | VERIFY | Live (S6a). s1473 proves the time zone line at 1440 and 412 px. | S1-Feedback-Closure (A3, A4); fixture U-8A01 weekday corrected (v5) |
+| FB-8A.02 | Nepal missing from the quick-select row | VERIFY | Live (S7a) | S1-Feedback-Closure |
+| FB-8A.04 | Intakes in ascending order | VERIFY | Live (#1822). s1473 proves date order at 1440 and 412 px. | S1-Feedback-Closure |
+| FB-8A.07 | "Sydne" not understood | V2 | Spelling correction in v2 | Blocked by P0 |
+| FB-8B.PC-01 | Courses over budget listed for an under-budget prompt | V2 | Exact matches and alternatives separated (D-PUX-6) | Blocked by P0 |
+| FB-8B.PD-01 | Duration and fee year not applied | V2 | Fee year and duration filters | Blocked by P0 |
+| FB-8B.PI-01 | Bachelor before Master, then lowest fee | V2 | Default sort level then fee (D-PUX-2) | Blocked by P0 |
+| FB-8B.PJ-01 | No message that September is unavailable | V2 | Honest statement and alternatives | Blocked by P0 |
+
+## B. Both items (101): Portal side and data owner
+
+| Group | IDs | Data owner (route) | Portal class and action |
+|---|---|---|---|
+| Academic entry missing or unclear | FB-3.2-02; FB-7.C01-01, C02-01, C03-01, C04-01, C05-01, C06-01, C07-01, C08-01 (held, D-FB-3), C09-01, C11-01; FB-9.C01-04, C02-02, C03-03, C04-03, C05-02, C06-02, C07-02, C08-03, C09-02, C10-03, C11-02, C12-02, C13-02, C14-02, C15-01, C16-04, C17-03, C18-02, C19-03, C20-02 | S2-AER / S1-AER-Claude | DATA + VERIFY. Course details and Entry Requirements say "Not recorded" (never blank, never inferred), and a course with no requirement is never shown as an eligible match. s1479 captures what each course shows. |
+| Nepal academic entry, not-accepted state | FB-8A.06 | S2-AER / S1-AER-Claude (Nepal rows) | **BUILD** (U-8A06): the chosen country's rows first; other countries' qualification rows under "Other qualifications (not for Nepal)"; "not accepted" only where the source says so. Plus DATA. |
+| Entry minimum shown as Not Published despite the filter | FB-7.C07-03, C08-04 (held, D-FB-3), C09-04 | S2-Build (`portal_aer_list_v1` filter) if reproduced | VERIFY reproduction first (Entry Requirements, Requirement = Academic only, with non-personal test data). If the RPC returns courses with no held minimum, it is routed to S2-Build; if the screen mislabels them, this lane builds the fix. |
+| Fees (year, amount, annual vs total) | FB-4A.2-01; FB-9.C01-03, C03-01, C04-02, C05-01, C06-01, C07-01, C08-02, C09-01, C10-02, C11-01, C13-01, C14-01, C16-02, C17-02, C18-01, C19-02, C20-01 | S1-RM-Design / S1-Data-Gaps | DATA + VERIFY. The card and Course details show one annual fee with its year and basis; other lines under "Other recorded fee lines". s1479 captures the fee and year per course. |
+| Scholarships missing or link | FB-4A.4-01; FB-9.C01-06, C02-03, C04-05, C06-04, C07-04, C08-04, C09-03, C11-04, C14-03, C15-03, C17-04, C18-04, C19-05, C20-03 | S1-Scholarship-Claude | DATA + VERIFY (Scholarships list and link per course) |
+| Campus locations | FB-9.C01-02, C02-04, C04-01, C10-01, C12-01, C19-01 | S1-Data-Gaps / S1-RM-Design | DATA + VERIFY (campus list in Course details) |
+| Intakes missing or mismatched | FB-4A.8-01; FB-8B.PJ-02; FB-9.C08-01, C17-01 | S1-Data-Gaps / S1-RM-Design / S2-Intakes | DATA + VERIFY (intake list with year, in date order: s1472 is live) |
+| Intake availability (open, limited, closed) | FB-4A.6-03 | S1-Data-Gaps / S1-RM-Design | DATA first (no availability field held). BUILD the display once the field exists. |
+| Intake month filter | FB-8B.PF-01, PG-01 | S1-Data-Gaps (data half) | V2 (filter) + DATA |
+| Specialisations | FB-9.C01-01, C16-01 | S1-Data-Gaps (specialisation model) / S1-Build | DATA first. BUILD the display once modelled. |
+| Official link or offering | FB-6.C02-04; FB-7.C05-05, C07-02, C08-03 (held), C10-01 (held) | S1-Data-Gaps / S1-Build (binding) | VERIFY: the Course page link opens the exact course. Routed if it is bound wrong. |
+| Programme absent from search | FB-5.3-30 (held, needs reporter clarification); FB-6.C03-01; FB-6.C05-01 | S1-Build / S1-Data-Gaps | VERIFY: FB-6.C05-01 already proved by s1409 (CDU 111117H found, 5/5 desktop and phone). C03-01 needs a re-search once the data is published. |
+| Provider contacts and representation | FB-3.4-01, FB-3.6-01 | S1-Build (D-FB-2) | APPROVAL |
+| Field freshness (last verified, source) | FB-4A.6-01 | S1-RM-Design (field-level timestamps) | BUILD partial: Course details already shows "Details last checked" and the official source. Field-level dates need the data first. |
+| Report an issue | FB-4A.6-02 | S8–S10 held | APPROVAL (reporting is held; D-PUX-4 is design only) |
+| Shortlist handoff to counsellor | FB-4A.10-01 | Programme | APPROVAL |
+| Partner analytics | FB-4A.12-01 | SS-Programme-Control | APPROVAL |
+| External launch journeys | FB-4A.13-01 | SS-Programme-Control / S1-Build | VERIFY (desktop counsellor and 412 px journeys) after the data gates |
+| Nepal market data under Show all | FB-8A.03 | S1-Data-Gaps (the reporter to name the fields; the Whitireia Nepal row 65% vs official 80%) | DATA |
+| Provider type from the prompt; Hobart honest empty state | FB-8B.PB-01, PE-01 | S2-Build | V2 |
+
+**Count check:** section A has 21 rows. Section B lists all 101 Both IDs exactly once (31 academic entry, 1 FB-8A.06, 3 entry minimum, 18 fees, 15 scholarships, 6 campus, 4 intakes, 1 availability, 2 intake filter, 2 specialisations, 5 links, 3 catalogue, 2 providers, 1 freshness, 1 report, 1 handoff, 1 analytics, 1 launch, 1 Nepal market, 2 v2 = 101).
+
+## Hourly log
+
+- 1 Dec 2026 06:10 AEDT: tracker created. Open P0: search v2 fails for signed-in users (`pg_safeupdate`, s1483 lines 489 and 495; S2-Build). v2 is not switched on. Fixtures moved to v5 (U-8A01/U-8A01b weekday format corrected). Next: s1479 (BUILD FB-4A.11, FB-8A.06; VERIFY evidence capture).

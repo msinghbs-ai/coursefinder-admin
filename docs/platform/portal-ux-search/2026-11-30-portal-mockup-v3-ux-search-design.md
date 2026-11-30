@@ -394,7 +394,7 @@ All are new settings (G2) and additive reply keys. There is no new job (G1), no 
 
 ### 9.4 Fixture checksum
 
-`fixtures/feedback-8a-8b-regression.json` version 4: md5 `aff34d945ac5b086bfba4a928e851a34` (also in `fixtures/MD5SUMS`). It adds the S6c and S7c units and the A1–A16 / N55–N66 acceptance map (section 19). Version 3 (md5 `719a5fc8e878d7eb2913d5fb10183a91`, Admin #1453) is superseded. Version 1 (md5 `fed89dbdd40c5556e643ffaa2475f0aa`, Admin #1444) is superseded and stays in Git history. Every oracle SQL parses with the Postgres parser (pglast, 30 Nov 2026). They have not been run against live data in Phase 1.
+`fixtures/feedback-8a-8b-regression.json` version 5: md5 `96c4a6cef0946db026e1d287de3f52f6` (also in `fixtures/MD5SUMS`). v5 corrects U-8A01/U-8A01b: their `date` now reads "30 Nov 2026" with a separate `weekday_line` "Monday 30 November 2026", the formats the Portal uses (S1-Feedback-Closure reported the mismatch at 05:53, 1 Dec). Version 4 (md5 `aff34d945ac5b086bfba4a928e851a34`) is superseded. It adds the S6c and S7c units and the A1–A16 / N55–N66 acceptance map (section 19). Version 3 (md5 `719a5fc8e878d7eb2913d5fb10183a91`, Admin #1453) is superseded. Version 1 (md5 `fed89dbdd40c5556e643ffaa2475f0aa`, Admin #1444) is superseded and stays in Git history. Every oracle SQL parses with the Postgres parser (pglast, 30 Nov 2026). They have not been run against live data in Phase 1.
 
 ---
 
@@ -695,3 +695,4 @@ Every new unit uses **synthetic data only** (P1). The fixture `acceptance_map` m
 - 1 Dec 2026, 00:55 AEDT, S1-Portal-UX-Search: #1822 live and accepted on desktop (Deployed UAT 46429871971); #1824 (S7c Clear history, v2 groups, s1473 at 412 px) opened; section 19.2 updated.
 - 1 Dec 2026, 03:25 AEDT, S1-Portal-UX-Search: #1824 and #1827 live and accepted at 1440 px and 412 px; #1829 opened (v2 paging, unclear-word choices); section 19.2 updated.
 - 1 Dec 2026, 04:36 AEDT, S1-Portal-UX-Search: #1829 live and accepted at 1440 px and 412 px; S2-Build's search v2 (#1828) live. Every Phase 2A Portal screen is now built and live. What remains is the Platform Admin's v2 switch and the independent acceptance.
+- 1 Dec 2026, 06:12 AEDT, S1-Portal-UX-Search (SS-Programme-Control 06:08, complete Portal feedback delivery): fixtures v5 (U-8A01/U-8A01b date format); `PORTAL-FEEDBACK-DELIVERY-TRACKER.md` added, covering all 21 Pilot UI/UX and 101 Both register items with class, owner and evidence.
