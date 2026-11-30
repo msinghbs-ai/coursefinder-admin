@@ -53,6 +53,18 @@ Notes:
 - **Gordon.** Pilot s1498 makes an intake item follow its Layer 4 decision and brings Gordon in line (`proposed` to `admitted`).
 - **The 13 partial reads.** Held, unchanged.
 
+## BL-6 triage: re-read or reject (S1-Build, 1 Dec 2026 11:25 AEDT)
+
+Source: `security.aer_review_packet_v1` for each item, read only. Every item is held for the same check (`drops_uncovered`: one printed requirement that no row covers), and every packet says "Do not approve". They differ in what the corrected-read recovery found. All 16 stay held until the Platform Admin decides.
+
+| Recommendation | Items | Why |
+|---|---|---|
+| **AER lane re-read (E13 recovery from the stored copy)** | 112435H Aust. Engineering College, 121244G Aust. Polytechnic | A corrected read has not been tried yet. |
+| **A person adds the dropped row (`aer_read_rows_missing`), otherwise reject as incomplete** | 059850D, 061294J, 084268K, 070333K, 107049E, 118876A, 115219C, 103524D | The corrected read was refused on the same stored copy: it still drops 1 or 2 printed requirements, and the reader repeats itself on unchanged evidence, so another machine read will not help. |
+| **Reject (audience wrong), then re-read** | 080056K Alphacrucis, 103525C ACAP | A domestic row was stored for everyone; 103525C also drops 2 requirements. |
+| **Reject as unsupported by source evidence** | 107870J UTS, 119256K and 112257K Chisholm | No proven course page: the page found is not proved to be this course. |
+| **Reject as unsupported by source evidence** | 109462J Le Cordon Bleu | The corrected read states no requirement. |
+
 ## Query (read-only)
 
 ```sql
