@@ -101,7 +101,7 @@ These are expected figures, not yet measured. They are measured after deployment
 
 | Phase | Target | Change-driven approach (reuses) | Expected saving | Decision needed |
 |---|---|---|---|---|
-| 2a | `firecrawl_targets_refresh_v1` (83 M no-op updates, 40 GB WAL) | Diff upsert: write a row only when a field moves. Freshness moves to a single checked-at value that the three readers (`svc_fc_targets`, `admin_firecrawl_read`, `firecrawl_panel_refresh_v1`) read instead of the per-row `refreshed_at` | About 1,160 row writes a minute | None (readers checked first) |
+| 2a (s1399 in release) | `firecrawl_targets_refresh_v1` (83 M no-op updates, 40 GB WAL) | Diff upsert: write a row only when a field moves. Freshness moves to a single checked-at value that the three readers (`svc_fc_targets`, `admin_firecrawl_read`, `firecrawl_panel_refresh_v1`) read instead of the per-row `refreshed_at` | About 1,160 row writes a minute | None (readers checked first) |
 | 2b | `course_coverage_build_v1` (`course_attribute_coverage` delete and re-insert) | Diff write: delete rows that went, insert new ones, update only changed values. Provider rotation keyed on a per-provider built-at, not on row timestamps | About 4 M row writes a day, plus WAL and autovacuum | None |
 | 2c | rollup `data-delivery` (each minute) and `course-field-readiness` (every 4 min, 227 deferrals) | The same change gate on each measure's input tables (table counters), with the existing `data_delivery.refresh_minutes` as the recheck | 200 to 350 min a day | None |
 | 2d | `scholarship-ai-extract`, `coverage-lane-dispatch` a/b/c, `admission-rule-runner` a/b/c | The change gate where the input is a queue (no queued work and no new rows means skip); rules unchanged | To be measured per job | None |

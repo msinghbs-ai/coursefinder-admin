@@ -137,3 +137,40 @@ A caller must be PL/pgSQL. A SQL function does not appear by name on the call st
 - a first replay of an old edition refreshes the hash only.
 
 Helpers and fixtures stay isolated in each lane's spec band until S1 integrates them.
+
+## 7. End-to-end ownership and merge order (PC-20261130-S2-END-TO-END and S2-RM-END-TO-END, 30 Nov 2026)
+
+**Ownership.** Every S2 lane owns its features end to end: S2-Build, S2-RM-Design, S2-AER, S2-Intakes and S2-Scholarship-Readers. That covers:
+- implementation, including the minimal integration patch to an S1 shared function, under an explicit md5-guarded claim on Admin #1293;
+- real-writer, regression and negative tests;
+- documentation and evidence text;
+- preflight and a rolled-back rehearsal on the exact final head;
+- the release-ready pull request without `automerge`;
+- independent production read-back.
+
+S1 keeps shared architecture and security, the final rebase check, labels, merge and deploy, production writes and the generated register. S1 is not the implementation dependency for S2 features.
+
+**Shared-function claims accepted (30 Nov 2026):**
+- **S2-Build s1410:** `structured_intake_record_v1` (md5 `0fbc262b`), plus the AER provider_minimum and scholarship branches of `structured_intake_submit_v1`. It is guarded against the post-s1398 md5 `463ecf2aa87104dbf2b8759342e4e8e6` and keeps the s1398 lines.
+- **S2-RM-Design s1425/s1426:** the L1 regulatory admission and the L4 decision adapter, called by RM2's own `native-l4-decision` module.
+
+**Merge order:**
+
+| Order | Change | Version |
+|---|---|---|
+| 1 | s1398 | `20261202030000` (live) |
+| 2 | s1399 | `20261202031000` |
+| 3 | s1403 | `20261202040000` |
+| 4 | s1410 | `20261202041000` |
+| 5 | s1425 | `20261202050000` |
+| 6 | s1426 | `20261202051000` |
+
+**Further bands:**
+
+| Lane | Specs | Migrations |
+|---|---|---|
+| S2-AER | s1440–s1449 | `060000` |
+| S2-Intakes | s1450–s1459 | `070000` |
+| S2-Scholarship-Readers | s1460–s1469 | `080000` |
+
+**Stored PDF evidence.** The existing positioned export is in Pilot `tests/fixtures/native-l3/` (s1397). New sources go through the existing Cloudflare reader route (`svc_cloudflare_reader_v1`): S2-Build prepares a read-only positions-export mode, and S1 runs it once per source and commits the fixture.

@@ -1,3 +1,10 @@
+**S1-Build, 30 Nov 2026 12:35 AEDT: s1398 live; s1399 in release (migration 20261202031000, resource optimisation phase 2a); S2 end-to-end ownership applied.** s1398 read-back: live head 20261202030000. `security.native_intake_submit_v1` is present and executable by no client role; 0 modules; the `structured_intake_submit_v1` md5 is now 463ecf2a (given to S2-Build for s1410); G3 75/48, cron 137, locks 7,588. s1399 changes the Firecrawl target cache refresh, which previously upserted all 1,164 rows each minute (83.2 M updates since July, 39.9 GB WAL):
+- a row is written only when a target's values move;
+- a provider that left the list is marked not included by set difference;
+- the run time is kept in `pipeline.job_change_gates` and read by `svc_fc_targets`.
+
+Rehearsal 46334476275: 1,127 targets, 0 rows written for an unchanged list, cache equal to the target list, run 208 ms then 160 ms. Ownership is in Admin #1293 comments 7265916633, 7265928472 and 7266038042. Every S2 lane owns complete features, including the integration patch under an md5-guarded claim, tests, documentation and the release-ready PR; S1 keeps shared architecture and security, the final merge and deploy, production writes and the register. Merge order: s1403 040000, s1410 041000, s1425 050000, s1426 051000. New bands: S2-AER s1440–s1449 / 060000, S2-Intakes s1450–s1459 / 070000, S2-Scholarship-Readers s1460–s1469 / 080000.
+
 **S1-Build, 30 Nov 2026 12:20 AEDT (DW-19.N1 release 1): s1398 in release (migration 20261202030000).** Native GDAM identity boundary. Native modules submit only through `security.native_intake_submit_v1`, which refuses:
 - API calls;
 - unregistered or disabled modules;
