@@ -1,0 +1,59 @@
+# Newcastle D13 quarantine: independent before and after consumer verification
+
+S1-API-Frontend-Delivery, 30 Nov 2026 19:20 AEDT. Authority: Platform Admin decision D13 (`PC-20261130-D12-D13-AUTHORISED`, 30 Nov 2026 AEDT). S1-Build executes the data-only quarantine; this lane only reads the consumer surfaces before and after. No data, function, column or shape change is made here. G3 (Decision 266) and the publication layers are untouched.
+
+## What is being verified
+
+| Item | Value |
+|---|---|
+| Rows | Newcastle CRICOS 0100472 AER row `e40af1f6-f8b1-4ca1-87d9-fcd78507a9a4` (kind `general_note`, domestic, score 95); CRICOS 095149D AER row `9446f6a9-631b-4d73-9abf-8fca6bca732d` (kind `minimum_grade`, domestic, score 95) |
+| Courses | 0100472 = `4bfb0074-0095-4592-a5d6-b27a26cfdc41`; 095149D = `0a61a615-6877-4c6e-808c-1ea001ed1fe1`; stable keys `course:cricos:00109j:0100472` and `course:cricos:00109j:095149d`; provider `provider:cricos:00109j` |
+| Quote on both rows | "Starting an eligible undergraduate bachelor degree with a base ATAR of 95+? You could be eligible for a $5,000 scholarship." (scholarship threshold, not an entry score) |
+| Publication layers before | provider switch published, course unpublished, consumer document unpublished (both courses). The consumer detail items still show `published` because they read the provider switch only. Do not change any layer. |
+| Other state before | each course has 2 active entry rows (the quarantined row plus one other), `scholarship_options` = 4, 0 manual locks on either course, 7,588 locks in total |
+
+## Before snapshot (taken 19:19 AEDT, before the quarantine)
+
+The query is `docs/platform/2026-11-30-newcastle-d13-consumer-regression.sql`. Run the same text after the quarantine and compare the md5 per surface.
+
+| Surface | 0100472 md5 (length) | 095149D md5 (length) | Carries the 95 now |
+|---|---|---|---|
+| `website_v2_course(code)` | `62bde128bb3a66827a1fa10226b99975` (23,803) | `9571e568c1ec35618cdd251c023d6b35` (24,367) | yes |
+| `website_v2_course(code,'IN')` | `7589f9962df15f806f6e81e667ec132a` (23,995) | `9436d2996c193dd82a5fda9fa80dcef2` (24,559) | yes |
+| `website_v2_course(code,'AU')` | `6d41256387b6bdcf6c557ca4bb6fc235` (23,995) | `25fd86de8de5de540ba0767dd0d4e6e4` (24,559) | yes |
+| `website_v3_course(code)` | `d2c096ba86a6128143e45afbb9f8de76` (25,285) | `8f967cd3db78ac6484b9ad855156d372` (26,361) | yes |
+| `website_v3_course(code,'IN')` | `2fc95d29b58b304548127f82918090ed` (25,825) | `cdf74f9949a19eb3aab3e671815abca0` (27,040) | yes |
+| `website_v3_course(code,'AU')` | `631dcb62d8e2f1ac320cb72390043906` (25,825) | `98febdb2b0ea035adfe21bce5a0231b1` (27,040) | yes |
+| `zoho_edge_course_lookup_v1(code)` and `api.zoho_course_lookup_v1(code)` | `3a893c42f1801bd1eebb8f2c29790442` (4,389) | `20228b49cff9d665226095fd04bf0669` (4,526) | no |
+| `zoho_edge_scholarships_v1(code)` | `9b4cf3980d0a341b73700ae92d64874c` (NOT_FOUND) | same | no |
+| `entry_course_payload_v1(course,null)` | `fc4a7eb72f60be18119607221bce3a80` (622) | `4db6f148e3d703ff5cb083ac8dbdd77d` (626) | yes |
+| `entry_course_payload_v1(course,'IN')` | `f6f09dfa76f2065e60715bc66207f38c` (814) | `db4e210ef0ae15b0088c277ac7911815` (818) | yes |
+| `entry_resolve_v3(course,'IN')` | `19ee5b74f1ff9ecf13cfbb6005b02b21` (457) | `de3a98925649f54f235b2253199dd2fb` (595) | no |
+| `portal_course_snapshot_v1(course,'IN')` | `425c058ad24dde862417bf94d4082b7a` (895) | `cdc63d49b24321c2a3c4fb5ad00936ad` (935) | no |
+| Website v2 and v3 search item (keyword plus provider key) | v2 `61b8ee684c5effe97a6b052c50752a82`, v3 `2f77ebe6403c6f5a9d9e3ed150fd5900` | v2 `eec1ac7bed28c2d84127647d62341b5e`, v3 `44e74c36e4602dab703662dbb03f18e4` | no (search items carry no `entry` key) |
+
+## Expected after (anything else is a regression)
+
+1. **Changes expected, and only these:**
+   - 0100472: `entry.min_scores` goes from 1 entry to empty. `entry.min_score` stays null. `entry.requirements_note` loses the tail " · High Achiever Scholarship for base ATAR of 95+" (it is built from the quarantined row's description) and keeps "HSC Mathematics Extension I and/or II recommended for advanced standing".
+   - 095149D: `entry.min_score` goes from 95 to null and `entry.min_scores` from 1 entry to empty. `entry.requirements_note` is unchanged.
+   - So the website v2 and v3 detail md5s change (12 surfaces) and so do the two `entry_course_payload_v1` md5s per course.
+2. **No change expected (md5 must be identical):** both Zoho lookups, `zoho_edge_scholarships_v1`, `entry_resolve_v3`, `portal_course_snapshot_v1`, and all four search items.
+3. **Scholarships preserved:** `scholarship_options` stays 4 on each course document, and the `scholarships` array and `scholarship_count` in the detail items are unchanged.
+4. **Layers and counts:** provider switch, course and document statuses unchanged; the detail items still report `published` by the provider switch; locks still 7,588; the G3 count stays 75 functions and 48 relations; the only active entry row left on each course is its other row.
+5. **Keys and shape:** the key set of every detail item is identical before and after (values may become null or empty, no key may appear or disappear). A null or empty value means "not held".
+
+## Rendered consumers
+
+| Consumer | Status |
+|---|---|
+| Website v2 and v3 (the live Wix site) | Not accessible from this lane. Verified at the API functions the site reads, which is exactly what the edge functions pass through. Reported as inaccessible, not as verified rendering. |
+| Zoho (Creator and CRM) | Not accessible. Verified at `zoho_edge_*` and `api.zoho_*`; the entry route is absent, so no change is expected. |
+| Portal | The snapshot function is verified; the Portal screen itself is not rendered here. |
+| Admin app, Governed intake read-back block | Measured live at 412px in the signed-in built-in browser (see CURRENT-STATE). |
+
+## Procedure and handover to S1-Build
+
+1. S1-Build runs the quarantine through the existing `admin_aer` route as approved, with audit IDs and a rollback path.
+2. S1-Build tells this lane (M3 line or Admin comment) when each row is quarantined.
+3. This lane runs the query again, compares it with the table above, and records the exact results in M3 with the audit IDs S1-Build gives. Any difference outside the "expected" list is reported at once and the rollback path is S1-Build's.
