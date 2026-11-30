@@ -1,0 +1,1111 @@
+{
+  "fixture": "feedback-8b-search-regression",
+  "version": 1,
+  "created": "2026-11-30T21:00:00+11:00",
+  "created_by": "SS-Portal-UX-Search (Claude Code, claude-opus-5-5)",
+  "design": "docs/platform/portal-ux-search/2026-11-30-portal-mockup-v3-ux-search-design.md",
+  "instruction": "PC-20261130-PORTAL-FEEDBACK-PLAN",
+  "status": "Phase 1 acceptance fixture. Not yet wired to a Pilot spec; the owner (S2-Build) copies it byte for byte to Pilot tests/fixtures/portal/ in Phase 2.",
+  "assumptions": [
+    "Each 8B prompt was run with Study in = Australia (every prompt names an Australian place or was reported against Australian courses); request.countries = ['AU'].",
+    "Settings introduced by the v3 design (portal_search.alias_institution_type and the other alias lists, default_sort, alternatives_default, alternative_max_unmet, typo distances) exist before the fixture runs; their absence is a fixture failure, not a pass.",
+    "Oracles read live data; they encode the rule, not today's course ids, so the fixture stays exact as data is admitted or corrected.",
+    "Oracle parameters use the named :param style; the spec binds them (arrays as text[])."
+  ],
+  "how_to_run": [
+    "1. Parser: for every case, call the search with the request and compare understood[] keys and normalised values with expect.understood (order-insensitive; 'from' and 'corrected' must match when given).",
+    "2. Oracle: inside the same rolled-back transaction, run expect.oracle.sql with its params; the exact course-id set returned by the search across all pages must equal it.",
+    "3. Invariants: assert every expect.invariants line against the reply and, for display invariants, against the Portal at measured 1440 px and 412 px.",
+    "4. Units: parser_units and display_units run without data (injected vocabulary, fixed clock)."
+  ],
+  "cases": [
+    {
+      "id": "8B-A",
+      "register_rows": [],
+      "prompt": "Bachelor of Engineering Sydney Under 40,000",
+      "request": {
+        "q": "Bachelor of Engineering Sydney Under 40,000",
+        "countries": [
+          "AU"
+        ],
+        "removed": [],
+        "relax": []
+      },
+      "expect": {
+        "understood": [
+          {
+            "key": "level",
+            "value": "bachelor"
+          },
+          {
+            "key": "programme",
+            "value": "engineering"
+          },
+          {
+            "key": "city",
+            "value": "sydney"
+          },
+          {
+            "key": "budget",
+            "value": {
+              "amount": 40000,
+              "currency": "AUD",
+              "basis": "annual",
+              "fee_year": null
+            }
+          }
+        ],
+        "invariants": [
+          "INV-1 Every course in exact[] meets every constraint in understood[] whose kind is 'constraint', judged on the values the card displays (fee option and year shown, intakes listed, campus city or place label, duration).",
+          "INV-2 No course appears in both exact[] and alternatives[].",
+          "INV-3 Every alternatives[] entry has at least one unmet[] item; each unmet item names one understood constraint key and a plain-English text.",
+          "INV-4 exact_total equals the oracle count; the statement sentence names every applied constraint.",
+          "INV-5 Alternatives are collapsed by default on the Courses screen (setting portal_search.alternatives_default) and are never styled, counted or labelled as matches.",
+          "INV-6 Any intake list in a card, detail or proposal is in ascending date order with its year.",
+          "INV-7 A course with no recorded value for a constrained field is never in exact[]; if listed as an alternative its unmet text says 'not recorded' (or 'not published' where the provider states none).",
+          "INV-8 A fee shown on a card carries its fee year; the budget test used that same fee option."
+        ],
+        "statement": {
+          "when_exact": "{n} Bachelor of Engineering courses in Sydney under A$40,000 a year.",
+          "when_none": "No Bachelor of Engineering courses in Sydney under A$40,000 a year."
+        },
+        "oracle": {
+          "sql": "with scope as (\n  select d.course_id, d.provider_id, d.study_level_code, d.country_code, d.subdivision_codes,\n         coalesce(nullif(c.display_title, ''), c.canonical_title) as title,\n         c.duration_value, c.duration_unit, d.provider_tuition_options, d.provider_annual_tuition_amount, d.provider_annual_tuition_currency\n    from search.course_documents d\n    join catalogue.courses c on c.id = d.course_id\n   where c.lifecycle_status = 'active'\n     and (security.portal_search_text_v1('visibility_scope', 'active') <> 'published' or c.publication_status = 'published')\n     and c.open_to_international is not false\n     and d.country_code = any(:countries)\n)\nselect s.course_id from scope s\n where s.study_level_code like 'bachelor%'\n   and (' ' || security.portal_fold_v1(s.title) || ' ') like '% ' || :programme || ' %'\n   and (exists (select 1 from catalogue.course_campuses cc join catalogue.campuses ca on ca.id = cc.campus_id\n                where cc.course_id = s.course_id and coalesce(ca.status, 'active') = 'active'\n                  and (security.portal_fold_v1(ca.city) = :city\n                       or ca.postcode in (select a.postcode from destination.abs_postcode_sua_shares a\n                                           where security.portal_fold_v1(split_part(a.sua_name, ' - ', 1)) = :city\n                                             and a.share >= security.portal_search_num_v1('city_postcode_min_share', 0.5))))\n        or (not exists (select 1 from catalogue.course_campuses cc where cc.course_id = s.course_id)\n            and exists (select 1 from catalogue.providers p where p.id = s.provider_id and security.portal_fold_v1(p.primary_city) = :city)))\n   and exists (select 1 from (select portal.primary_fee_v1(s.provider_tuition_options, s.provider_annual_tuition_amount, s.provider_annual_tuition_currency) f) x\n                where (x.f->>'amount')::numeric <= :budget and x.f->>'currency' = :currency and x.f->>'basis' = 'annual')\n order by s.course_id;",
+          "params": {
+            "countries": [
+              "AU"
+            ],
+            "currency": "AUD",
+            "programme": "engineering",
+            "city": "sydney",
+            "budget": 40000
+          },
+          "note": "Read-only. Run inside the same rolled-back live-dry-run transaction as the search call; the set of exact course ids returned by the search must equal this set (all pages, page size raised to the oracle count)."
+        }
+      },
+      "notes": "Positive control: reported as OK; must stay correct under v3."
+    },
+    {
+      "id": "8B-B",
+      "register_rows": [
+        "FB-8B.PB-01"
+      ],
+      "prompt": "Bachelor of Engineering Sydney Under 40,000 in University",
+      "request": {
+        "q": "Bachelor of Engineering Sydney Under 40,000 in University",
+        "countries": [
+          "AU"
+        ],
+        "removed": [],
+        "relax": []
+      },
+      "expect": {
+        "understood": [
+          {
+            "key": "level",
+            "value": "bachelor"
+          },
+          {
+            "key": "programme",
+            "value": "engineering"
+          },
+          {
+            "key": "city",
+            "value": "sydney"
+          },
+          {
+            "key": "budget",
+            "value": {
+              "amount": 40000,
+              "currency": "AUD",
+              "basis": "annual",
+              "fee_year": null
+            }
+          },
+          {
+            "key": "institution_type",
+            "value": "university",
+            "from": "University"
+          }
+        ],
+        "invariants": [
+          "INV-1 Every course in exact[] meets every constraint in understood[] whose kind is 'constraint', judged on the values the card displays (fee option and year shown, intakes listed, campus city or place label, duration).",
+          "INV-2 No course appears in both exact[] and alternatives[].",
+          "INV-3 Every alternatives[] entry has at least one unmet[] item; each unmet item names one understood constraint key and a plain-English text.",
+          "INV-4 exact_total equals the oracle count; the statement sentence names every applied constraint.",
+          "INV-5 Alternatives are collapsed by default on the Courses screen (setting portal_search.alternatives_default) and are never styled, counted or labelled as matches.",
+          "INV-6 Any intake list in a card, detail or proposal is in ascending date order with its year.",
+          "INV-7 A course with no recorded value for a constrained field is never in exact[]; if listed as an alternative its unmet text says 'not recorded' (or 'not published' where the provider states none).",
+          "INV-8 A fee shown on a card carries its fee year; the budget test used that same fee option.",
+          "INV-B1 Every exact course's provider type code is in setting portal_search.alias_institution_type['university']; a provider with no type is an alternative with 'Institution type not recorded'.",
+          "INV-B2 exact_total(8B-B) <= exact_total(8B-A), and every exact id of 8B-B is an exact id of 8B-A."
+        ],
+        "statement": {
+          "when_exact": "{n} Bachelor of Engineering courses at universities in Sydney under A$40,000 a year.",
+          "when_none": "No Bachelor of Engineering courses at universities in Sydney under A$40,000 a year."
+        },
+        "oracle": {
+          "sql": "with scope as (\n  select d.course_id, d.provider_id, d.study_level_code, d.country_code, d.subdivision_codes,\n         coalesce(nullif(c.display_title, ''), c.canonical_title) as title,\n         c.duration_value, c.duration_unit, d.provider_tuition_options, d.provider_annual_tuition_amount, d.provider_annual_tuition_currency\n    from search.course_documents d\n    join catalogue.courses c on c.id = d.course_id\n   where c.lifecycle_status = 'active'\n     and (security.portal_search_text_v1('visibility_scope', 'active') <> 'published' or c.publication_status = 'published')\n     and c.open_to_international is not false\n     and d.country_code = any(:countries)\n)\nselect s.course_id from scope s\n where s.study_level_code like 'bachelor%'\n   and (' ' || security.portal_fold_v1(s.title) || ' ') like '% ' || :programme || ' %'\n   and (exists (select 1 from catalogue.course_campuses cc join catalogue.campuses ca on ca.id = cc.campus_id\n                where cc.course_id = s.course_id and coalesce(ca.status, 'active') = 'active'\n                  and (security.portal_fold_v1(ca.city) = :city\n                       or ca.postcode in (select a.postcode from destination.abs_postcode_sua_shares a\n                                           where security.portal_fold_v1(split_part(a.sua_name, ' - ', 1)) = :city\n                                             and a.share >= security.portal_search_num_v1('city_postcode_min_share', 0.5))))\n        or (not exists (select 1 from catalogue.course_campuses cc where cc.course_id = s.course_id)\n            and exists (select 1 from catalogue.providers p where p.id = s.provider_id and security.portal_fold_v1(p.primary_city) = :city)))\n   and exists (select 1 from (select portal.primary_fee_v1(s.provider_tuition_options, s.provider_annual_tuition_amount, s.provider_annual_tuition_currency) f) x\n                where (x.f->>'amount')::numeric <= :budget and x.f->>'currency' = :currency and x.f->>'basis' = 'annual')\n   and exists (select 1 from catalogue.providers p join ref.provider_types t on t.id = p.provider_type_id\n                where p.id = s.provider_id\n                  and t.code = any(array(select jsonb_array_elements_text(st.value -> 'university')\n                                           from pipeline.platform_toolset_settings st\n                                          where st.toolset_key = 'portal_search' and st.key = 'alias_institution_type')))\n order by s.course_id;",
+          "params": {
+            "countries": [
+              "AU"
+            ],
+            "currency": "AUD",
+            "programme": "engineering",
+            "city": "sydney",
+            "budget": 40000
+          },
+          "note": "Read-only. Run inside the same rolled-back live-dry-run transaction as the search call; the set of exact course ids returned by the search must equal this set (all pages, page size raised to the oracle count)."
+        }
+      },
+      "notes": ""
+    },
+    {
+      "id": "8B-C",
+      "register_rows": [
+        "FB-8B.PC-01"
+      ],
+      "prompt": "Master of Biotechnology Melbourne under 40,000",
+      "request": {
+        "q": "Master of Biotechnology Melbourne under 40,000",
+        "countries": [
+          "AU"
+        ],
+        "removed": [],
+        "relax": []
+      },
+      "expect": {
+        "understood": [
+          {
+            "key": "level",
+            "value": "master"
+          },
+          {
+            "key": "programme",
+            "value": "biotechnology"
+          },
+          {
+            "key": "city",
+            "value": "melbourne"
+          },
+          {
+            "key": "budget",
+            "value": {
+              "amount": 40000,
+              "currency": "AUD",
+              "basis": "annual",
+              "fee_year": null
+            }
+          }
+        ],
+        "invariants": [
+          "INV-1 Every course in exact[] meets every constraint in understood[] whose kind is 'constraint', judged on the values the card displays (fee option and year shown, intakes listed, campus city or place label, duration).",
+          "INV-2 No course appears in both exact[] and alternatives[].",
+          "INV-3 Every alternatives[] entry has at least one unmet[] item; each unmet item names one understood constraint key and a plain-English text.",
+          "INV-4 exact_total equals the oracle count; the statement sentence names every applied constraint.",
+          "INV-5 Alternatives are collapsed by default on the Courses screen (setting portal_search.alternatives_default) and are never styled, counted or labelled as matches.",
+          "INV-6 Any intake list in a card, detail or proposal is in ascending date order with its year.",
+          "INV-7 A course with no recorded value for a constrained field is never in exact[]; if listed as an alternative its unmet text says 'not recorded' (or 'not published' where the provider states none).",
+          "INV-8 A fee shown on a card carries its fee year; the budget test used that same fee option.",
+          "INV-C1 Over-budget courses appear only in alternatives[] with unmet budget text 'A$<fee> a year (<year> fee), A$<over> over budget'.",
+          "INV-C2 When exact_total is 0 the screen shows the when_none statement first, then the removal choices, then the collapsed alternatives section; nothing over budget is shown above the statement."
+        ],
+        "statement": {
+          "when_exact": "{n} Master of Biotechnology courses in Melbourne under A$40,000 a year.",
+          "when_none": "No Master of Biotechnology courses in Melbourne under A$40,000 a year."
+        },
+        "oracle": {
+          "sql": "with scope as (\n  select d.course_id, d.provider_id, d.study_level_code, d.country_code, d.subdivision_codes,\n         coalesce(nullif(c.display_title, ''), c.canonical_title) as title,\n         c.duration_value, c.duration_unit, d.provider_tuition_options, d.provider_annual_tuition_amount, d.provider_annual_tuition_currency\n    from search.course_documents d\n    join catalogue.courses c on c.id = d.course_id\n   where c.lifecycle_status = 'active'\n     and (security.portal_search_text_v1('visibility_scope', 'active') <> 'published' or c.publication_status = 'published')\n     and c.open_to_international is not false\n     and d.country_code = any(:countries)\n)\nselect s.course_id from scope s\n where s.study_level_code like 'masters%'\n   and (' ' || security.portal_fold_v1(s.title) || ' ') like '% ' || :programme || ' %'\n   and (exists (select 1 from catalogue.course_campuses cc join catalogue.campuses ca on ca.id = cc.campus_id\n                where cc.course_id = s.course_id and coalesce(ca.status, 'active') = 'active'\n                  and (security.portal_fold_v1(ca.city) = :city\n                       or ca.postcode in (select a.postcode from destination.abs_postcode_sua_shares a\n                                           where security.portal_fold_v1(split_part(a.sua_name, ' - ', 1)) = :city\n                                             and a.share >= security.portal_search_num_v1('city_postcode_min_share', 0.5))))\n        or (not exists (select 1 from catalogue.course_campuses cc where cc.course_id = s.course_id)\n            and exists (select 1 from catalogue.providers p where p.id = s.provider_id and security.portal_fold_v1(p.primary_city) = :city)))\n   and exists (select 1 from (select portal.primary_fee_v1(s.provider_tuition_options, s.provider_annual_tuition_amount, s.provider_annual_tuition_currency) f) x\n                where (x.f->>'amount')::numeric <= :budget and x.f->>'currency' = :currency and x.f->>'basis' = 'annual')\n order by s.course_id;",
+          "params": {
+            "countries": [
+              "AU"
+            ],
+            "currency": "AUD",
+            "programme": "biotechnology",
+            "city": "melbourne",
+            "budget": 40000
+          },
+          "note": "Read-only. Run inside the same rolled-back live-dry-run transaction as the search call; the set of exact course ids returned by the search must equal this set (all pages, page size raised to the oracle count)."
+        }
+      },
+      "notes": ""
+    },
+    {
+      "id": "8B-D",
+      "register_rows": [
+        "FB-8B.PD-01",
+        "FB-8B.PD-02"
+      ],
+      "prompt": "Master of Data Science under 40,000 2027 Melbourne only 1.5 years",
+      "request": {
+        "q": "Master of Data Science under 40,000 2027 Melbourne only 1.5 years",
+        "countries": [
+          "AU"
+        ],
+        "removed": [],
+        "relax": []
+      },
+      "expect": {
+        "understood": [
+          {
+            "key": "level",
+            "value": "master"
+          },
+          {
+            "key": "programme",
+            "value": "data science"
+          },
+          {
+            "key": "budget",
+            "value": {
+              "amount": 40000,
+              "currency": "AUD",
+              "basis": "annual",
+              "fee_year": 2027
+            }
+          },
+          {
+            "key": "fee_year",
+            "value": 2027
+          },
+          {
+            "key": "city",
+            "value": "melbourne"
+          },
+          {
+            "key": "duration",
+            "value": {
+              "op": "eq",
+              "months": 18
+            },
+            "from": "only 1.5 years"
+          }
+        ],
+        "invariants": [
+          "INV-1 Every course in exact[] meets every constraint in understood[] whose kind is 'constraint', judged on the values the card displays (fee option and year shown, intakes listed, campus city or place label, duration).",
+          "INV-2 No course appears in both exact[] and alternatives[].",
+          "INV-3 Every alternatives[] entry has at least one unmet[] item; each unmet item names one understood constraint key and a plain-English text.",
+          "INV-4 exact_total equals the oracle count; the statement sentence names every applied constraint.",
+          "INV-5 Alternatives are collapsed by default on the Courses screen (setting portal_search.alternatives_default) and are never styled, counted or labelled as matches.",
+          "INV-6 Any intake list in a card, detail or proposal is in ascending date order with its year.",
+          "INV-7 A course with no recorded value for a constrained field is never in exact[]; if listed as an alternative its unmet text says 'not recorded' (or 'not published' where the provider states none).",
+          "INV-8 A fee shown on a card carries its fee year; the budget test used that same fee option.",
+          "INV-D1 A course with no 2027 annual fee is never exact; as an alternative its unmet text is 'No 2027 fee published' (or 'Fee not recorded').",
+          "INV-D2 Every exact card shows its 2027 fee labelled '(2027 fee)'.",
+          "INV-D3 Duration 78 weeks, 18 months and 1.5 years all count as 18 months; 2 years (24 months) is unmet 'Length 2 years (you asked for 1.5 years)'.",
+          "INV-D4 'only' makes the duration an equality; it is not a topic word."
+        ],
+        "statement": {
+          "when_exact": "{n} Master of Data Science courses in Melbourne, 18 months, with a 2027 fee under A$40,000 a year.",
+          "when_none": "No Master of Data Science courses in Melbourne of 18 months with a 2027 fee under A$40,000 a year."
+        },
+        "oracle": {
+          "sql": "with scope as (\n  select d.course_id, d.provider_id, d.study_level_code, d.country_code, d.subdivision_codes,\n         coalesce(nullif(c.display_title, ''), c.canonical_title) as title,\n         c.duration_value, c.duration_unit, d.provider_tuition_options, d.provider_annual_tuition_amount, d.provider_annual_tuition_currency\n    from search.course_documents d\n    join catalogue.courses c on c.id = d.course_id\n   where c.lifecycle_status = 'active'\n     and (security.portal_search_text_v1('visibility_scope', 'active') <> 'published' or c.publication_status = 'published')\n     and c.open_to_international is not false\n     and d.country_code = any(:countries)\n)\nselect s.course_id from scope s\n where s.study_level_code like 'masters%'\n   and (' ' || security.portal_fold_v1(s.title) || ' ') like '% ' || :programme || ' %'\n   and (exists (select 1 from catalogue.course_campuses cc join catalogue.campuses ca on ca.id = cc.campus_id\n                where cc.course_id = s.course_id and coalesce(ca.status, 'active') = 'active'\n                  and (security.portal_fold_v1(ca.city) = :city\n                       or ca.postcode in (select a.postcode from destination.abs_postcode_sua_shares a\n                                           where security.portal_fold_v1(split_part(a.sua_name, ' - ', 1)) = :city\n                                             and a.share >= security.portal_search_num_v1('city_postcode_min_share', 0.5))))\n        or (not exists (select 1 from catalogue.course_campuses cc where cc.course_id = s.course_id)\n            and exists (select 1 from catalogue.providers p where p.id = s.provider_id and security.portal_fold_v1(p.primary_city) = :city)))\n   and exists (select 1 from jsonb_array_elements(case when jsonb_typeof(s.provider_tuition_options) = 'array' then s.provider_tuition_options else '[]'::jsonb end) o\n                where o->>'basis' = 'annual' and (o->>'fee_year')::int = :fee_year and o->>'currency' = :currency\n                  and (o->>'amount') ~ '^[0-9]+(\\.[0-9]+)?$' and (o->>'amount')::numeric > 0 and (o->>'amount')::numeric <= :budget)\n   and (case lower(coalesce(s.duration_unit, '')) when 'year' then s.duration_value * 12 when 'years' then s.duration_value * 12\n                 when 'month' then s.duration_value when 'months' then s.duration_value\n                 when 'week' then round(s.duration_value * 12 / 52.0) when 'weeks' then round(s.duration_value * 12 / 52.0)\n                 when 'semester' then s.duration_value * 6 when 'semesters' then s.duration_value * 6 end) = :months\n order by s.course_id;",
+          "params": {
+            "countries": [
+              "AU"
+            ],
+            "currency": "AUD",
+            "programme": "data science",
+            "city": "melbourne",
+            "budget": 40000,
+            "fee_year": 2027,
+            "months": 18
+          },
+          "note": "Read-only. Run inside the same rolled-back live-dry-run transaction as the search call; the set of exact course ids returned by the search must equal this set (all pages, page size raised to the oracle count)."
+        }
+      },
+      "notes": "FB-8B.PD-02 is data (2027 fees, 78-week duration) for S1-RM-Design / S1-Data-Gaps; this fixture passes either way, because the oracle reads live data."
+    },
+    {
+      "id": "8B-E",
+      "register_rows": [
+        "FB-8B.PE-01"
+      ],
+      "prompt": "Master of Data Science under 60,000 Hobart",
+      "request": {
+        "q": "Master of Data Science under 60,000 Hobart",
+        "countries": [
+          "AU"
+        ],
+        "removed": [],
+        "relax": []
+      },
+      "expect": {
+        "understood": [
+          {
+            "key": "level",
+            "value": "master"
+          },
+          {
+            "key": "programme",
+            "value": "data science"
+          },
+          {
+            "key": "budget",
+            "value": {
+              "amount": 60000,
+              "currency": "AUD",
+              "basis": "annual",
+              "fee_year": null
+            }
+          },
+          {
+            "key": "city",
+            "value": "hobart"
+          }
+        ],
+        "invariants": [
+          "INV-1 Every course in exact[] meets every constraint in understood[] whose kind is 'constraint', judged on the values the card displays (fee option and year shown, intakes listed, campus city or place label, duration).",
+          "INV-2 No course appears in both exact[] and alternatives[].",
+          "INV-3 Every alternatives[] entry has at least one unmet[] item; each unmet item names one understood constraint key and a plain-English text.",
+          "INV-4 exact_total equals the oracle count; the statement sentence names every applied constraint.",
+          "INV-5 Alternatives are collapsed by default on the Courses screen (setting portal_search.alternatives_default) and are never styled, counted or labelled as matches.",
+          "INV-6 Any intake list in a card, detail or proposal is in ascending date order with its year.",
+          "INV-7 A course with no recorded value for a constrained field is never in exact[]; if listed as an alternative its unmet text says 'not recorded' (or 'not published' where the provider states none).",
+          "INV-8 A fee shown on a card carries its fee year; the budget test used that same fee option.",
+          "INV-E1 A course whose title does not contain 'data science' (or a recognised alias) is never exact, whatever its meaning similarity.",
+          "INV-E2 Alternatives are grouped: 'Master of Data Science outside Hobart' (unmet city) and 'Related programmes in Hobart' (unmet programme, text 'Related programme (not Master of Data Science)')."
+        ],
+        "statement": {
+          "when_exact": "{n} Master of Data Science courses in Hobart under A$60,000 a year.",
+          "when_none": "No Master of Data Science courses in Hobart under A$60,000 a year."
+        },
+        "oracle": {
+          "sql": "with scope as (\n  select d.course_id, d.provider_id, d.study_level_code, d.country_code, d.subdivision_codes,\n         coalesce(nullif(c.display_title, ''), c.canonical_title) as title,\n         c.duration_value, c.duration_unit, d.provider_tuition_options, d.provider_annual_tuition_amount, d.provider_annual_tuition_currency\n    from search.course_documents d\n    join catalogue.courses c on c.id = d.course_id\n   where c.lifecycle_status = 'active'\n     and (security.portal_search_text_v1('visibility_scope', 'active') <> 'published' or c.publication_status = 'published')\n     and c.open_to_international is not false\n     and d.country_code = any(:countries)\n)\nselect s.course_id from scope s\n where s.study_level_code like 'masters%'\n   and (' ' || security.portal_fold_v1(s.title) || ' ') like '% ' || :programme || ' %'\n   and (exists (select 1 from catalogue.course_campuses cc join catalogue.campuses ca on ca.id = cc.campus_id\n                where cc.course_id = s.course_id and coalesce(ca.status, 'active') = 'active'\n                  and (security.portal_fold_v1(ca.city) = :city\n                       or ca.postcode in (select a.postcode from destination.abs_postcode_sua_shares a\n                                           where security.portal_fold_v1(split_part(a.sua_name, ' - ', 1)) = :city\n                                             and a.share >= security.portal_search_num_v1('city_postcode_min_share', 0.5))))\n        or (not exists (select 1 from catalogue.course_campuses cc where cc.course_id = s.course_id)\n            and exists (select 1 from catalogue.providers p where p.id = s.provider_id and security.portal_fold_v1(p.primary_city) = :city)))\n   and exists (select 1 from (select portal.primary_fee_v1(s.provider_tuition_options, s.provider_annual_tuition_amount, s.provider_annual_tuition_currency) f) x\n                where (x.f->>'amount')::numeric <= :budget and x.f->>'currency' = :currency and x.f->>'basis' = 'annual')\n order by s.course_id;",
+          "params": {
+            "countries": [
+              "AU"
+            ],
+            "currency": "AUD",
+            "programme": "data science",
+            "city": "hobart",
+            "budget": 60000
+          },
+          "note": "Read-only. Run inside the same rolled-back live-dry-run transaction as the search call; the set of exact course ids returned by the search must equal this set (all pages, page size raised to the oracle count)."
+        }
+      },
+      "notes": ""
+    },
+    {
+      "id": "8B-F",
+      "register_rows": [
+        "FB-8B.PF-01"
+      ],
+      "prompt": "Bachelor of Nursing under 40,000 Sydney July",
+      "request": {
+        "q": "Bachelor of Nursing under 40,000 Sydney July",
+        "countries": [
+          "AU"
+        ],
+        "removed": [],
+        "relax": []
+      },
+      "expect": {
+        "understood": [
+          {
+            "key": "level",
+            "value": "bachelor"
+          },
+          {
+            "key": "programme",
+            "value": "nursing"
+          },
+          {
+            "key": "budget",
+            "value": {
+              "amount": 40000,
+              "currency": "AUD",
+              "basis": "annual",
+              "fee_year": null
+            }
+          },
+          {
+            "key": "city",
+            "value": "sydney"
+          },
+          {
+            "key": "intake_month",
+            "value": {
+              "month": 7,
+              "year": null
+            }
+          }
+        ],
+        "invariants": [
+          "INV-1 Every course in exact[] meets every constraint in understood[] whose kind is 'constraint', judged on the values the card displays (fee option and year shown, intakes listed, campus city or place label, duration).",
+          "INV-2 No course appears in both exact[] and alternatives[].",
+          "INV-3 Every alternatives[] entry has at least one unmet[] item; each unmet item names one understood constraint key and a plain-English text.",
+          "INV-4 exact_total equals the oracle count; the statement sentence names every applied constraint.",
+          "INV-5 Alternatives are collapsed by default on the Courses screen (setting portal_search.alternatives_default) and are never styled, counted or labelled as matches.",
+          "INV-6 Any intake list in a card, detail or proposal is in ascending date order with its year.",
+          "INV-7 A course with no recorded value for a constrained field is never in exact[]; if listed as an alternative its unmet text says 'not recorded' (or 'not published' where the provider states none).",
+          "INV-8 A fee shown on a card carries its fee year; the budget test used that same fee option.",
+          "INV-F1 Every exact card lists a July intake; a March-only course is an alternative with unmet 'No July intake (Mar 2027)'.",
+          "INV-F2 When an intake row names a campus, it counts only if that campus is in Sydney."
+        ],
+        "statement": {
+          "when_exact": "{n} Bachelor of Nursing courses in Sydney under A$40,000 a year with a July intake.",
+          "when_none": "No Bachelor of Nursing courses in Sydney under A$40,000 a year with a July intake."
+        },
+        "oracle": {
+          "sql": "with scope as (\n  select d.course_id, d.provider_id, d.study_level_code, d.country_code, d.subdivision_codes,\n         coalesce(nullif(c.display_title, ''), c.canonical_title) as title,\n         c.duration_value, c.duration_unit, d.provider_tuition_options, d.provider_annual_tuition_amount, d.provider_annual_tuition_currency\n    from search.course_documents d\n    join catalogue.courses c on c.id = d.course_id\n   where c.lifecycle_status = 'active'\n     and (security.portal_search_text_v1('visibility_scope', 'active') <> 'published' or c.publication_status = 'published')\n     and c.open_to_international is not false\n     and d.country_code = any(:countries)\n)\nselect s.course_id from scope s\n where s.study_level_code like 'bachelor%'\n   and (' ' || security.portal_fold_v1(s.title) || ' ') like '% ' || :programme || ' %'\n   and (exists (select 1 from catalogue.course_campuses cc join catalogue.campuses ca on ca.id = cc.campus_id\n                where cc.course_id = s.course_id and coalesce(ca.status, 'active') = 'active'\n                  and (security.portal_fold_v1(ca.city) = :city\n                       or ca.postcode in (select a.postcode from destination.abs_postcode_sua_shares a\n                                           where security.portal_fold_v1(split_part(a.sua_name, ' - ', 1)) = :city\n                                             and a.share >= security.portal_search_num_v1('city_postcode_min_share', 0.5))))\n        or (not exists (select 1 from catalogue.course_campuses cc where cc.course_id = s.course_id)\n            and exists (select 1 from catalogue.providers p where p.id = s.provider_id and security.portal_fold_v1(p.primary_city) = :city)))\n   and exists (select 1 from (select portal.primary_fee_v1(s.provider_tuition_options, s.provider_annual_tuition_amount, s.provider_annual_tuition_currency) f) x\n                where (x.f->>'amount')::numeric <= :budget and x.f->>'currency' = :currency and x.f->>'basis' = 'annual')\n   and exists (select 1 from catalogue.course_intakes i\n                where i.course_id = s.course_id and i.status = 'active'\n                  and (i.start_date is null or i.start_date >= (now() at time zone :tz)::date)\n                  and (extract(month from i.start_date) = :month\n                       or (i.start_date is null and lower(i.intake_label) ~ ('\\m' || lower(to_char(make_date(2000, :month, 1), 'Mon')))))\n                  and (:city_or_null is null or i.campus_id is null\n                       or exists (select 1 from catalogue.campuses ca where ca.id = i.campus_id and security.portal_fold_v1(ca.city) = :city_or_null)))\n order by s.course_id;",
+          "params": {
+            "countries": [
+              "AU"
+            ],
+            "currency": "AUD",
+            "programme": "nursing",
+            "city": "sydney",
+            "city_or_null": "sydney",
+            "budget": 40000,
+            "month": 7,
+            "tz": "Australia/Melbourne"
+          },
+          "note": "Read-only. Run inside the same rolled-back live-dry-run transaction as the search call; the set of exact course ids returned by the search must equal this set (all pages, page size raised to the oracle count)."
+        }
+      },
+      "notes": "'July' must not be a topic word (RC-1)."
+    },
+    {
+      "id": "8B-G",
+      "register_rows": [
+        "FB-8B.PG-01"
+      ],
+      "prompt": "Bachelor of Construction Management Melbourne under 20,000 July",
+      "request": {
+        "q": "Bachelor of Construction Management Melbourne under 20,000 July",
+        "countries": [
+          "AU"
+        ],
+        "removed": [],
+        "relax": []
+      },
+      "expect": {
+        "understood": [
+          {
+            "key": "level",
+            "value": "bachelor"
+          },
+          {
+            "key": "programme",
+            "value": "construction management"
+          },
+          {
+            "key": "city",
+            "value": "melbourne"
+          },
+          {
+            "key": "budget",
+            "value": {
+              "amount": 20000,
+              "currency": "AUD",
+              "basis": "annual",
+              "fee_year": null
+            }
+          },
+          {
+            "key": "intake_month",
+            "value": {
+              "month": 7,
+              "year": null
+            }
+          }
+        ],
+        "invariants": [
+          "INV-1 Every course in exact[] meets every constraint in understood[] whose kind is 'constraint', judged on the values the card displays (fee option and year shown, intakes listed, campus city or place label, duration).",
+          "INV-2 No course appears in both exact[] and alternatives[].",
+          "INV-3 Every alternatives[] entry has at least one unmet[] item; each unmet item names one understood constraint key and a plain-English text.",
+          "INV-4 exact_total equals the oracle count; the statement sentence names every applied constraint.",
+          "INV-5 Alternatives are collapsed by default on the Courses screen (setting portal_search.alternatives_default) and are never styled, counted or labelled as matches.",
+          "INV-6 Any intake list in a card, detail or proposal is in ascending date order with its year.",
+          "INV-7 A course with no recorded value for a constrained field is never in exact[]; if listed as an alternative its unmet text says 'not recorded' (or 'not published' where the provider states none).",
+          "INV-8 A fee shown on a card carries its fee year; the budget test used that same fee option.",
+          "INV-G1 Alternatives list the intakes that do exist, in date order, in the unmet text."
+        ],
+        "statement": {
+          "when_exact": "{n} Bachelor of Construction Management courses in Melbourne under A$20,000 a year with a July intake.",
+          "when_none": "No Bachelor of Construction Management courses in Melbourne under A$20,000 a year with a July intake."
+        },
+        "oracle": {
+          "sql": "with scope as (\n  select d.course_id, d.provider_id, d.study_level_code, d.country_code, d.subdivision_codes,\n         coalesce(nullif(c.display_title, ''), c.canonical_title) as title,\n         c.duration_value, c.duration_unit, d.provider_tuition_options, d.provider_annual_tuition_amount, d.provider_annual_tuition_currency\n    from search.course_documents d\n    join catalogue.courses c on c.id = d.course_id\n   where c.lifecycle_status = 'active'\n     and (security.portal_search_text_v1('visibility_scope', 'active') <> 'published' or c.publication_status = 'published')\n     and c.open_to_international is not false\n     and d.country_code = any(:countries)\n)\nselect s.course_id from scope s\n where s.study_level_code like 'bachelor%'\n   and (' ' || security.portal_fold_v1(s.title) || ' ') like '% ' || :programme || ' %'\n   and (exists (select 1 from catalogue.course_campuses cc join catalogue.campuses ca on ca.id = cc.campus_id\n                where cc.course_id = s.course_id and coalesce(ca.status, 'active') = 'active'\n                  and (security.portal_fold_v1(ca.city) = :city\n                       or ca.postcode in (select a.postcode from destination.abs_postcode_sua_shares a\n                                           where security.portal_fold_v1(split_part(a.sua_name, ' - ', 1)) = :city\n                                             and a.share >= security.portal_search_num_v1('city_postcode_min_share', 0.5))))\n        or (not exists (select 1 from catalogue.course_campuses cc where cc.course_id = s.course_id)\n            and exists (select 1 from catalogue.providers p where p.id = s.provider_id and security.portal_fold_v1(p.primary_city) = :city)))\n   and exists (select 1 from (select portal.primary_fee_v1(s.provider_tuition_options, s.provider_annual_tuition_amount, s.provider_annual_tuition_currency) f) x\n                where (x.f->>'amount')::numeric <= :budget and x.f->>'currency' = :currency and x.f->>'basis' = 'annual')\n   and exists (select 1 from catalogue.course_intakes i\n                where i.course_id = s.course_id and i.status = 'active'\n                  and (i.start_date is null or i.start_date >= (now() at time zone :tz)::date)\n                  and (extract(month from i.start_date) = :month\n                       or (i.start_date is null and lower(i.intake_label) ~ ('\\m' || lower(to_char(make_date(2000, :month, 1), 'Mon')))))\n                  and (:city_or_null is null or i.campus_id is null\n                       or exists (select 1 from catalogue.campuses ca where ca.id = i.campus_id and security.portal_fold_v1(ca.city) = :city_or_null)))\n order by s.course_id;",
+          "params": {
+            "countries": [
+              "AU"
+            ],
+            "currency": "AUD",
+            "programme": "construction management",
+            "city": "melbourne",
+            "city_or_null": "melbourne",
+            "budget": 20000,
+            "month": 7,
+            "tz": "Australia/Melbourne"
+          },
+          "note": "Read-only. Run inside the same rolled-back live-dry-run transaction as the search call; the set of exact course ids returned by the search must equal this set (all pages, page size raised to the oracle count)."
+        }
+      },
+      "notes": ""
+    },
+    {
+      "id": "8B-H",
+      "register_rows": [
+        "FB-8B.PH-01",
+        "FB-8B.PH-02"
+      ],
+      "prompt": "Bachelor of Early Childhood Education Sydney",
+      "request": {
+        "q": "Bachelor of Early Childhood Education Sydney",
+        "countries": [
+          "AU"
+        ],
+        "removed": [],
+        "relax": []
+      },
+      "expect": {
+        "understood": [
+          {
+            "key": "level",
+            "value": "bachelor"
+          },
+          {
+            "key": "programme",
+            "value": "early childhood education"
+          },
+          {
+            "key": "city",
+            "value": "sydney"
+          }
+        ],
+        "invariants": [
+          "INV-1 Every course in exact[] meets every constraint in understood[] whose kind is 'constraint', judged on the values the card displays (fee option and year shown, intakes listed, campus city or place label, duration).",
+          "INV-2 No course appears in both exact[] and alternatives[].",
+          "INV-3 Every alternatives[] entry has at least one unmet[] item; each unmet item names one understood constraint key and a plain-English text.",
+          "INV-4 exact_total equals the oracle count; the statement sentence names every applied constraint.",
+          "INV-5 Alternatives are collapsed by default on the Courses screen (setting portal_search.alternatives_default) and are never styled, counted or labelled as matches.",
+          "INV-6 Any intake list in a card, detail or proposal is in ascending date order with its year.",
+          "INV-7 A course with no recorded value for a constrained field is never in exact[]; if listed as an alternative its unmet text says 'not recorded' (or 'not published' where the provider states none).",
+          "INV-8 A fee shown on a card carries its fee year; the budget test used that same fee option.",
+          "INV-H1 National Academy of Professional Studies course: the card shows its next intake when an active future intake row exists; otherwise Course details shows 'Intake not recorded' and the card shows no intake line (no guess, no blank 'Next intake').",
+          "INV-H2 CIHE Australia course: the card shows the annual fee with its year when held; otherwise Course details shows 'Fee not recorded' ('Not published' only when the provider states none). No fee is borrowed from another course or year."
+        ],
+        "statement": {
+          "when_exact": "{n} Bachelor of Early Childhood Education courses in Sydney.",
+          "when_none": "No Bachelor of Early Childhood Education courses in Sydney."
+        },
+        "oracle": {
+          "sql": "with scope as (\n  select d.course_id, d.provider_id, d.study_level_code, d.country_code, d.subdivision_codes,\n         coalesce(nullif(c.display_title, ''), c.canonical_title) as title,\n         c.duration_value, c.duration_unit, d.provider_tuition_options, d.provider_annual_tuition_amount, d.provider_annual_tuition_currency\n    from search.course_documents d\n    join catalogue.courses c on c.id = d.course_id\n   where c.lifecycle_status = 'active'\n     and (security.portal_search_text_v1('visibility_scope', 'active') <> 'published' or c.publication_status = 'published')\n     and c.open_to_international is not false\n     and d.country_code = any(:countries)\n)\nselect s.course_id from scope s\n where s.study_level_code like 'bachelor%'\n   and (' ' || security.portal_fold_v1(s.title) || ' ') like '% ' || :programme || ' %'\n   and (exists (select 1 from catalogue.course_campuses cc join catalogue.campuses ca on ca.id = cc.campus_id\n                where cc.course_id = s.course_id and coalesce(ca.status, 'active') = 'active'\n                  and (security.portal_fold_v1(ca.city) = :city\n                       or ca.postcode in (select a.postcode from destination.abs_postcode_sua_shares a\n                                           where security.portal_fold_v1(split_part(a.sua_name, ' - ', 1)) = :city\n                                             and a.share >= security.portal_search_num_v1('city_postcode_min_share', 0.5))))\n        or (not exists (select 1 from catalogue.course_campuses cc where cc.course_id = s.course_id)\n            and exists (select 1 from catalogue.providers p where p.id = s.provider_id and security.portal_fold_v1(p.primary_city) = :city)))\n order by s.course_id;",
+          "params": {
+            "countries": [
+              "AU"
+            ],
+            "currency": "AUD",
+            "programme": "early childhood education",
+            "city": "sydney"
+          },
+          "note": "Read-only. Run inside the same rolled-back live-dry-run transaction as the search call; the set of exact course ids returned by the search must equal this set (all pages, page size raised to the oracle count)."
+        }
+      },
+      "notes": "Display-side fixture only; the values themselves are the data owners' (S1-Data-Gaps / S1-RM-Design)."
+    },
+    {
+      "id": "8B-I",
+      "register_rows": [
+        "FB-8B.PI-01"
+      ],
+      "prompt": "Social Work",
+      "request": {
+        "q": "Social Work",
+        "countries": [
+          "AU"
+        ],
+        "removed": [],
+        "relax": []
+      },
+      "expect": {
+        "understood": [
+          {
+            "key": "programme",
+            "value": "social work"
+          }
+        ],
+        "invariants": [
+          "INV-1 Every course in exact[] meets every constraint in understood[] whose kind is 'constraint', judged on the values the card displays (fee option and year shown, intakes listed, campus city or place label, duration).",
+          "INV-2 No course appears in both exact[] and alternatives[].",
+          "INV-3 Every alternatives[] entry has at least one unmet[] item; each unmet item names one understood constraint key and a plain-English text.",
+          "INV-4 exact_total equals the oracle count; the statement sentence names every applied constraint.",
+          "INV-5 Alternatives are collapsed by default on the Courses screen (setting portal_search.alternatives_default) and are never styled, counted or labelled as matches.",
+          "INV-6 Any intake list in a card, detail or proposal is in ascending date order with its year.",
+          "INV-7 A course with no recorded value for a constrained field is never in exact[]; if listed as an alternative its unmet text says 'not recorded' (or 'not published' where the provider states none).",
+          "INV-8 A fee shown on a card carries its fee year; the budget test used that same fee option.",
+          "INV-I1 With D-PUX-2 (a), the default sort is 'level_fee': study level order (ref study-level rank; Bachelor before Master before Doctorate) ascending, then displayed annual fee ascending, courses with no fee last within their level.",
+          "INV-I2 Changing Sort to 'Best match' restores meaning ranking; the choice is kept per person."
+        ],
+        "statement": {
+          "when_exact": "{n} Social Work courses.",
+          "when_none": "No Social Work courses."
+        },
+        "oracle": {
+          "sql": "with scope as (\n  select d.course_id, d.provider_id, d.study_level_code, d.country_code, d.subdivision_codes,\n         coalesce(nullif(c.display_title, ''), c.canonical_title) as title,\n         c.duration_value, c.duration_unit, d.provider_tuition_options, d.provider_annual_tuition_amount, d.provider_annual_tuition_currency\n    from search.course_documents d\n    join catalogue.courses c on c.id = d.course_id\n   where c.lifecycle_status = 'active'\n     and (security.portal_search_text_v1('visibility_scope', 'active') <> 'published' or c.publication_status = 'published')\n     and c.open_to_international is not false\n     and d.country_code = any(:countries)\n)\nselect s.course_id from scope s\n where (' ' || security.portal_fold_v1(s.title) || ' ') like '% ' || :programme || ' %'\n order by s.course_id;",
+          "params": {
+            "countries": [
+              "AU"
+            ],
+            "currency": "AUD",
+            "programme": "social work"
+          },
+          "note": "Read-only. Run inside the same rolled-back live-dry-run transaction as the search call; the set of exact course ids returned by the search must equal this set (all pages, page size raised to the oracle count)."
+        }
+      },
+      "notes": ""
+    },
+    {
+      "id": "8B-J",
+      "register_rows": [
+        "FB-8B.PJ-01",
+        "FB-8B.PJ-02"
+      ],
+      "prompt": "Bachelor of Nursing Sep",
+      "request": {
+        "q": "Bachelor of Nursing Sep",
+        "countries": [
+          "AU"
+        ],
+        "removed": [],
+        "relax": []
+      },
+      "expect": {
+        "understood": [
+          {
+            "key": "level",
+            "value": "bachelor"
+          },
+          {
+            "key": "programme",
+            "value": "nursing"
+          },
+          {
+            "key": "intake_month",
+            "value": {
+              "month": 9,
+              "year": null
+            },
+            "from": "Sep"
+          }
+        ],
+        "invariants": [
+          "INV-1 Every course in exact[] meets every constraint in understood[] whose kind is 'constraint', judged on the values the card displays (fee option and year shown, intakes listed, campus city or place label, duration).",
+          "INV-2 No course appears in both exact[] and alternatives[].",
+          "INV-3 Every alternatives[] entry has at least one unmet[] item; each unmet item names one understood constraint key and a plain-English text.",
+          "INV-4 exact_total equals the oracle count; the statement sentence names every applied constraint.",
+          "INV-5 Alternatives are collapsed by default on the Courses screen (setting portal_search.alternatives_default) and are never styled, counted or labelled as matches.",
+          "INV-6 Any intake list in a card, detail or proposal is in ascending date order with its year.",
+          "INV-7 A course with no recorded value for a constrained field is never in exact[]; if listed as an alternative its unmet text says 'not recorded' (or 'not published' where the provider states none).",
+          "INV-8 A fee shown on a card carries its fee year; the budget test used that same fee option.",
+          "INV-J1 'Sep' is read through the month alias list as September and shown as 'September intake'.",
+          "INV-J2 The University of Notre Dame Australia and James Cook University Bachelor of Nursing courses appear (exact or alternative); as alternatives their unmet text lists their recorded intakes in date order, or 'Intake not recorded' when none is held."
+        ],
+        "statement": {
+          "when_exact": "{n} Bachelor of Nursing courses with a September intake.",
+          "when_none": "No Bachelor of Nursing courses with a September intake."
+        },
+        "oracle": {
+          "sql": "with scope as (\n  select d.course_id, d.provider_id, d.study_level_code, d.country_code, d.subdivision_codes,\n         coalesce(nullif(c.display_title, ''), c.canonical_title) as title,\n         c.duration_value, c.duration_unit, d.provider_tuition_options, d.provider_annual_tuition_amount, d.provider_annual_tuition_currency\n    from search.course_documents d\n    join catalogue.courses c on c.id = d.course_id\n   where c.lifecycle_status = 'active'\n     and (security.portal_search_text_v1('visibility_scope', 'active') <> 'published' or c.publication_status = 'published')\n     and c.open_to_international is not false\n     and d.country_code = any(:countries)\n)\nselect s.course_id from scope s\n where s.study_level_code like 'bachelor%'\n   and (' ' || security.portal_fold_v1(s.title) || ' ') like '% ' || :programme || ' %'\n   and exists (select 1 from catalogue.course_intakes i\n                where i.course_id = s.course_id and i.status = 'active'\n                  and (i.start_date is null or i.start_date >= (now() at time zone :tz)::date)\n                  and (extract(month from i.start_date) = :month\n                       or (i.start_date is null and lower(i.intake_label) ~ ('\\m' || lower(to_char(make_date(2000, :month, 1), 'Mon')))))\n                  and (:city_or_null is null or i.campus_id is null\n                       or exists (select 1 from catalogue.campuses ca where ca.id = i.campus_id and security.portal_fold_v1(ca.city) = :city_or_null)))\n order by s.course_id;",
+          "params": {
+            "countries": [
+              "AU"
+            ],
+            "currency": "AUD",
+            "programme": "nursing",
+            "city_or_null": null,
+            "month": 9,
+            "tz": "Australia/Melbourne"
+          },
+          "note": "Read-only. Run inside the same rolled-back live-dry-run transaction as the search call; the set of exact course ids returned by the search must equal this set (all pages, page size raised to the oracle count)."
+        }
+      },
+      "notes": ""
+    },
+    {
+      "id": "8A-07a",
+      "register_rows": [
+        "FB-8A.07"
+      ],
+      "prompt": "Bachelor of Nursing Sydne",
+      "request": {
+        "q": "Bachelor of Nursing Sydne",
+        "countries": [
+          "AU"
+        ],
+        "removed": [],
+        "relax": []
+      },
+      "expect": {
+        "understood": [
+          {
+            "key": "level",
+            "value": "bachelor"
+          },
+          {
+            "key": "programme",
+            "value": "nursing"
+          },
+          {
+            "key": "city",
+            "value": "sydney",
+            "from": "sydne",
+            "corrected": true
+          }
+        ],
+        "invariants": [
+          "INV-1 Every course in exact[] meets every constraint in understood[] whose kind is 'constraint', judged on the values the card displays (fee option and year shown, intakes listed, campus city or place label, duration).",
+          "INV-2 No course appears in both exact[] and alternatives[].",
+          "INV-3 Every alternatives[] entry has at least one unmet[] item; each unmet item names one understood constraint key and a plain-English text.",
+          "INV-4 exact_total equals the oracle count; the statement sentence names every applied constraint.",
+          "INV-5 Alternatives are collapsed by default on the Courses screen (setting portal_search.alternatives_default) and are never styled, counted or labelled as matches.",
+          "INV-6 Any intake list in a card, detail or proposal is in ascending date order with its year.",
+          "INV-7 A course with no recorded value for a constrained field is never in exact[]; if listed as an alternative its unmet text says 'not recorded' (or 'not published' where the provider states none).",
+          "INV-8 A fee shown on a card carries its fee year; the budget test used that same fee option.",
+          "INV-S1 The city chip reads 'Sydney (you typed Sydne)' with Undo; Undo returns 'sydne' to a ranking-only topic and removes the city constraint.",
+          "INV-S2 The exact set equals the set for the correctly spelt prompt 'Bachelor of Nursing Sydney'."
+        ],
+        "statement": {
+          "when_exact": "{n} Bachelor of Nursing courses in Sydney.",
+          "when_none": "No Bachelor of Nursing courses in Sydney."
+        },
+        "oracle": {
+          "sql": "with scope as (\n  select d.course_id, d.provider_id, d.study_level_code, d.country_code, d.subdivision_codes,\n         coalesce(nullif(c.display_title, ''), c.canonical_title) as title,\n         c.duration_value, c.duration_unit, d.provider_tuition_options, d.provider_annual_tuition_amount, d.provider_annual_tuition_currency\n    from search.course_documents d\n    join catalogue.courses c on c.id = d.course_id\n   where c.lifecycle_status = 'active'\n     and (security.portal_search_text_v1('visibility_scope', 'active') <> 'published' or c.publication_status = 'published')\n     and c.open_to_international is not false\n     and d.country_code = any(:countries)\n)\nselect s.course_id from scope s\n where s.study_level_code like 'bachelor%'\n   and (' ' || security.portal_fold_v1(s.title) || ' ') like '% ' || :programme || ' %'\n   and (exists (select 1 from catalogue.course_campuses cc join catalogue.campuses ca on ca.id = cc.campus_id\n                where cc.course_id = s.course_id and coalesce(ca.status, 'active') = 'active'\n                  and (security.portal_fold_v1(ca.city) = :city\n                       or ca.postcode in (select a.postcode from destination.abs_postcode_sua_shares a\n                                           where security.portal_fold_v1(split_part(a.sua_name, ' - ', 1)) = :city\n                                             and a.share >= security.portal_search_num_v1('city_postcode_min_share', 0.5))))\n        or (not exists (select 1 from catalogue.course_campuses cc where cc.course_id = s.course_id)\n            and exists (select 1 from catalogue.providers p where p.id = s.provider_id and security.portal_fold_v1(p.primary_city) = :city)))\n order by s.course_id;",
+          "params": {
+            "countries": [
+              "AU"
+            ],
+            "currency": "AUD",
+            "programme": "nursing",
+            "city": "sydney"
+          },
+          "note": "Read-only. Run inside the same rolled-back live-dry-run transaction as the search call; the set of exact course ids returned by the search must equal this set (all pages, page size raised to the oracle count)."
+        }
+      },
+      "notes": ""
+    },
+    {
+      "id": "8A-07b",
+      "register_rows": [
+        "FB-8A.07"
+      ],
+      "prompt": "bachelor of nursing in melborne uni",
+      "request": {
+        "q": "bachelor of nursing in melborne uni",
+        "countries": [
+          "AU"
+        ],
+        "removed": [],
+        "relax": []
+      },
+      "expect": {
+        "understood": [
+          {
+            "key": "level",
+            "value": "bachelor"
+          },
+          {
+            "key": "programme",
+            "value": "nursing"
+          },
+          {
+            "key": "city",
+            "value": "melbourne",
+            "from": "melborne",
+            "corrected": true
+          },
+          {
+            "key": "institution_type",
+            "value": "university",
+            "from": "uni"
+          }
+        ],
+        "invariants": [
+          "INV-1 Every course in exact[] meets every constraint in understood[] whose kind is 'constraint', judged on the values the card displays (fee option and year shown, intakes listed, campus city or place label, duration).",
+          "INV-2 No course appears in both exact[] and alternatives[].",
+          "INV-3 Every alternatives[] entry has at least one unmet[] item; each unmet item names one understood constraint key and a plain-English text.",
+          "INV-4 exact_total equals the oracle count; the statement sentence names every applied constraint.",
+          "INV-5 Alternatives are collapsed by default on the Courses screen (setting portal_search.alternatives_default) and are never styled, counted or labelled as matches.",
+          "INV-6 Any intake list in a card, detail or proposal is in ascending date order with its year.",
+          "INV-7 A course with no recorded value for a constrained field is never in exact[]; if listed as an alternative its unmet text says 'not recorded' (or 'not published' where the provider states none).",
+          "INV-8 A fee shown on a card carries its fee year; the budget test used that same fee option.",
+          "INV-S3 'uni' is an alias (exact alias list), not a spelling correction."
+        ],
+        "statement": {
+          "when_exact": "{n} Bachelor of Nursing courses at universities in Melbourne.",
+          "when_none": "No Bachelor of Nursing courses at universities in Melbourne."
+        },
+        "oracle": {
+          "sql": "with scope as (\n  select d.course_id, d.provider_id, d.study_level_code, d.country_code, d.subdivision_codes,\n         coalesce(nullif(c.display_title, ''), c.canonical_title) as title,\n         c.duration_value, c.duration_unit, d.provider_tuition_options, d.provider_annual_tuition_amount, d.provider_annual_tuition_currency\n    from search.course_documents d\n    join catalogue.courses c on c.id = d.course_id\n   where c.lifecycle_status = 'active'\n     and (security.portal_search_text_v1('visibility_scope', 'active') <> 'published' or c.publication_status = 'published')\n     and c.open_to_international is not false\n     and d.country_code = any(:countries)\n)\nselect s.course_id from scope s\n where s.study_level_code like 'bachelor%'\n   and (' ' || security.portal_fold_v1(s.title) || ' ') like '% ' || :programme || ' %'\n   and (exists (select 1 from catalogue.course_campuses cc join catalogue.campuses ca on ca.id = cc.campus_id\n                where cc.course_id = s.course_id and coalesce(ca.status, 'active') = 'active'\n                  and (security.portal_fold_v1(ca.city) = :city\n                       or ca.postcode in (select a.postcode from destination.abs_postcode_sua_shares a\n                                           where security.portal_fold_v1(split_part(a.sua_name, ' - ', 1)) = :city\n                                             and a.share >= security.portal_search_num_v1('city_postcode_min_share', 0.5))))\n        or (not exists (select 1 from catalogue.course_campuses cc where cc.course_id = s.course_id)\n            and exists (select 1 from catalogue.providers p where p.id = s.provider_id and security.portal_fold_v1(p.primary_city) = :city)))\n   and exists (select 1 from catalogue.providers p join ref.provider_types t on t.id = p.provider_type_id\n                where p.id = s.provider_id\n                  and t.code = any(array(select jsonb_array_elements_text(st.value -> 'university')\n                                           from pipeline.platform_toolset_settings st\n                                          where st.toolset_key = 'portal_search' and st.key = 'alias_institution_type')))\n order by s.course_id;",
+          "params": {
+            "countries": [
+              "AU"
+            ],
+            "currency": "AUD",
+            "programme": "nursing",
+            "city": "melbourne"
+          },
+          "note": "Read-only. Run inside the same rolled-back live-dry-run transaction as the search call; the set of exact course ids returned by the search must equal this set (all pages, page size raised to the oracle count)."
+        }
+      },
+      "notes": ""
+    }
+  ],
+  "parser_units": [
+    {
+      "id": "P-1",
+      "about": "Ambiguous correction is never applied",
+      "vocabulary": {
+        "city": [
+          "bowen",
+          "bowan"
+        ]
+      },
+      "word": "bowin",
+      "expect": {
+        "understood_city": null,
+        "unresolved": [
+          {
+            "word": "bowin",
+            "candidates": [
+              "bowan",
+              "bowen"
+            ]
+          }
+        ],
+        "exact_total": 0
+      }
+    },
+    {
+      "id": "P-2",
+      "about": "Short words are not corrected",
+      "vocabulary": {
+        "city": [
+          "moe"
+        ]
+      },
+      "word": "mo",
+      "expect": {
+        "understood_city": null,
+        "unresolved": [],
+        "topic_words": [
+          "mo"
+        ]
+      }
+    },
+    {
+      "id": "P-3",
+      "about": "A word found in course titles is never corrected to a place",
+      "vocabulary": {
+        "city": [
+          "nursling"
+        ],
+        "title_words": [
+          "nursing"
+        ]
+      },
+      "word": "nursing",
+      "expect": {
+        "understood_city": null,
+        "topic_or_programme": "nursing"
+      }
+    },
+    {
+      "id": "P-4",
+      "about": "Long words allow distance 2",
+      "vocabulary": {
+        "city": [
+          "melbourne"
+        ]
+      },
+      "word": "melbrne",
+      "expect": {
+        "understood_city": "melbourne",
+        "corrected": true
+      }
+    },
+    {
+      "id": "P-5",
+      "about": "Duration normalisation",
+      "inputs": [
+        "1.5 years",
+        "18 months",
+        "78 weeks",
+        "3 semesters",
+        "one and a half years"
+      ],
+      "expect": {
+        "months": 18
+      }
+    },
+    {
+      "id": "P-6",
+      "about": "Month aliases",
+      "inputs": [
+        "Sep",
+        "Sept",
+        "September",
+        "sep."
+      ],
+      "expect": {
+        "month": 9
+      }
+    },
+    {
+      "id": "P-7",
+      "about": "A year beside a budget is a fee year; a year beside a month is an intake year",
+      "inputs": {
+        "under 40,000 2027": {
+          "fee_year": 2027
+        },
+        "July 2027": {
+          "intake_month": 7,
+          "intake_year": 2027
+        }
+      }
+    }
+  ],
+  "display_units": [
+    {
+      "id": "U-8A01",
+      "register_rows": [
+        "FB-8A.01"
+      ],
+      "about": "Times shown in the active branch timezone with a label",
+      "input": {
+        "instant": "2026-11-30T03:59:00Z",
+        "branch_timezone": "Asia/Kathmandu"
+      },
+      "expect": "Mon 30 Nov 2026, 9:44 am Kathmandu time (UTC+5:45)"
+    },
+    {
+      "id": "U-8A01b",
+      "register_rows": [
+        "FB-8A.01"
+      ],
+      "about": "Same instant, Melbourne branch",
+      "input": {
+        "instant": "2026-11-30T03:59:00Z",
+        "branch_timezone": "Australia/Melbourne"
+      },
+      "expect": "Mon 30 Nov 2026, 2:59 pm Melbourne time (UTC+11:00)"
+    },
+    {
+      "id": "U-8A01c",
+      "register_rows": [
+        "FB-8A.01"
+      ],
+      "about": "Date-only values are never shifted",
+      "input": {
+        "date": "2027-02-15",
+        "branch_timezone": "Asia/Kathmandu"
+      },
+      "expect": "15 Feb 2027"
+    },
+    {
+      "id": "U-8A02",
+      "register_rows": [
+        "FB-8A.02"
+      ],
+      "about": "Quick-select: branch country first, then the priority setting, de-duplicated, then Show all",
+      "input": {
+        "branch_country": "NP",
+        "branch_quick_select_override": null,
+        "priority_source_countries": [
+          "IN",
+          "NP"
+        ]
+      },
+      "expect": [
+        "NP",
+        "IN",
+        "SHOW_ALL"
+      ]
+    },
+    {
+      "id": "U-8A02b",
+      "register_rows": [
+        "FB-8A.02"
+      ],
+      "about": "A branch override list wins (set in Admin by SS-Portal-Admin-Config's design)",
+      "input": {
+        "branch_country": "AU",
+        "branch_quick_select_override": [
+          "IN",
+          "NP",
+          "LK"
+        ],
+        "priority_source_countries": [
+          "IN",
+          "NP"
+        ]
+      },
+      "expect": [
+        "IN",
+        "NP",
+        "LK",
+        "SHOW_ALL"
+      ]
+    },
+    {
+      "id": "U-8A04",
+      "register_rows": [
+        "FB-8A.04"
+      ],
+      "about": "Intakes in ascending date order with year",
+      "input": {
+        "today": "2026-11-30",
+        "timezone": "Asia/Kathmandu",
+        "intakes": [
+          {
+            "label": "Nov 2027",
+            "start_date": "2027-11-01"
+          },
+          {
+            "label": "Mar 2027",
+            "start_date": "2027-03-01"
+          },
+          {
+            "label": "Jul 2027",
+            "start_date": "2027-07-05"
+          }
+        ]
+      },
+      "expect": [
+        "Mar 2027",
+        "Jul 2027",
+        "Nov 2027"
+      ]
+    },
+    {
+      "id": "U-8A04b",
+      "register_rows": [
+        "FB-8A.04"
+      ],
+      "about": "Month-only intakes sort at their next occurrence (this year if the month is not yet past, else next year)",
+      "input": {
+        "today": "2026-11-30",
+        "timezone": "Asia/Kathmandu",
+        "intakes": [
+          {
+            "label": "July"
+          },
+          {
+            "label": "March"
+          },
+          {
+            "label": "November"
+          }
+        ]
+      },
+      "expect": [
+        "Nov 2026",
+        "Mar 2027",
+        "Jul 2027"
+      ]
+    }
+  ]
+}

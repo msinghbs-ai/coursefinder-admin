@@ -1,0 +1,1012 @@
+{
+ "V3-01-CoursesExact": {
+  "title": "V3-1. Courses, desktop: Prompt F with a typo. Exact matches, then labelled alternatives",
+  "requested_viewport": {
+   "width": 1440,
+   "height": 900
+  },
+  "requested_dpr": 1,
+  "measured": {
+   "innerWidth": 1440,
+   "innerHeight": 900,
+   "clientWidth": 1440,
+   "scrollWidth": 1440,
+   "devicePixelRatio": 1
+  },
+  "horizontal_overflow": false,
+  "annotations": [
+   {
+    "n": "12",
+    "x": 280,
+    "y": 14,
+    "w": 338,
+    "h": 44
+   },
+   {
+    "n": "13",
+    "x": 634,
+    "y": 27,
+    "w": 387,
+    "h": 19
+   },
+   {
+    "n": "1",
+    "x": 301,
+    "y": 247,
+    "w": 994,
+    "h": 50
+   },
+   {
+    "n": "2",
+    "x": 301,
+    "y": 309,
+    "w": 1086,
+    "h": 36
+   },
+   {
+    "n": "3",
+    "x": 280,
+    "y": 382,
+    "w": 1128,
+    "h": 58
+   },
+   {
+    "n": "4",
+    "x": 280,
+    "y": 458,
+    "w": 1128,
+    "h": 72
+   },
+   {
+    "n": "5",
+    "x": 280,
+    "y": 490,
+    "w": 299,
+    "h": 40
+   },
+   {
+    "n": "6",
+    "x": 589,
+    "y": 492,
+    "w": 241,
+    "h": 36
+   },
+   {
+    "n": "7",
+    "x": 280,
+    "y": 548,
+    "w": 557,
+    "h": 305
+   },
+   {
+    "n": "8",
+    "x": 555,
+    "y": 618,
+    "w": 260,
+    "h": 23
+   },
+   {
+    "n": "9",
+    "x": 297,
+    "y": 1089,
+    "w": 86,
+    "h": 36
+   },
+   {
+    "n": "10",
+    "x": 280,
+    "y": 1160,
+    "w": 1128,
+    "h": 736
+   },
+   {
+    "n": "11",
+    "x": 314,
+    "y": 1399,
+    "w": 506,
+    "h": 32
+   }
+  ]
+ },
+ "V3-02-CoursesNoExact": {
+  "title": "V3-2. Courses, desktop: Prompt E. No exact match, said plainly; alternatives grouped by what they miss",
+  "requested_viewport": {
+   "width": 1440,
+   "height": 900
+  },
+  "requested_dpr": 1,
+  "measured": {
+   "innerWidth": 1440,
+   "innerHeight": 900,
+   "clientWidth": 1440,
+   "scrollWidth": 1440,
+   "devicePixelRatio": 1
+  },
+  "horizontal_overflow": false,
+  "annotations": [
+   {
+    "n": "1",
+    "x": 301,
+    "y": 309,
+    "w": 1086,
+    "h": 36
+   },
+   {
+    "n": "2",
+    "x": 280,
+    "y": 458,
+    "w": 1128,
+    "h": 135
+   },
+   {
+    "n": "3",
+    "x": 300,
+    "y": 534,
+    "w": 1091,
+    "h": 44
+   },
+   {
+    "n": "4",
+    "x": 280,
+    "y": 611,
+    "w": 1128,
+    "h": 742
+   },
+   {
+    "n": "5",
+    "x": 868,
+    "y": 850,
+    "w": 506,
+    "h": 32
+   },
+   {
+    "n": "6",
+    "x": 314,
+    "y": 1191,
+    "w": 506,
+    "h": 32
+   }
+  ]
+ },
+ "V3-03-CoursesPersonalised": {
+  "title": "V3-3. Courses, desktop, personalised: Prompt D. Fee year and length are filters; profile is a compact strip",
+  "requested_viewport": {
+   "width": 1440,
+   "height": 900
+  },
+  "requested_dpr": 1,
+  "measured": {
+   "innerWidth": 1440,
+   "innerHeight": 900,
+   "clientWidth": 1440,
+   "scrollWidth": 1440,
+   "devicePixelRatio": 1
+  },
+  "horizontal_overflow": false,
+  "annotations": [
+   {
+    "n": "1",
+    "x": 301,
+    "y": 309,
+    "w": 1086,
+    "h": 80
+   },
+   {
+    "n": "2",
+    "x": 280,
+    "y": 426,
+    "w": 1128,
+    "h": 104
+   },
+   {
+    "n": "3",
+    "x": 280,
+    "y": 606,
+    "w": 557,
+    "h": 305
+   },
+   {
+    "n": "4",
+    "x": 280,
+    "y": 929,
+    "w": 1128,
+    "h": 720
+   },
+   {
+    "n": "5",
+    "x": 314,
+    "y": 1168,
+    "w": 506,
+    "h": 32
+   },
+   {
+    "n": "6",
+    "x": 314,
+    "y": 1487,
+    "w": 506,
+    "h": 32
+   }
+  ]
+ },
+ "V3-03b-CoursesUnresolved": {
+  "title": "V3-3b. Courses, desktop: an unclear place is asked about, never guessed",
+  "requested_viewport": {
+   "width": 1440,
+   "height": 900
+  },
+  "requested_dpr": 1,
+  "measured": {
+   "innerWidth": 1440,
+   "innerHeight": 900,
+   "clientWidth": 1440,
+   "scrollWidth": 1440,
+   "devicePixelRatio": 1
+  },
+  "horizontal_overflow": false,
+  "annotations": [
+   {
+    "n": "1",
+    "x": 301,
+    "y": 309,
+    "w": 1086,
+    "h": 38
+   },
+   {
+    "n": "2",
+    "x": 280,
+    "y": 384,
+    "w": 1128,
+    "h": 80
+   }
+  ]
+ },
+ "V3-03c-ProfileDrawer": {
+  "title": "V3-3c. Student profile drawer, desktop: replaces the permanent side bar; branch-ordered country quick-select",
+  "requested_viewport": {
+   "width": 1440,
+   "height": 900
+  },
+  "requested_dpr": 1,
+  "measured": {
+   "innerWidth": 1440,
+   "innerHeight": 900,
+   "clientWidth": 1440,
+   "scrollWidth": 1440,
+   "devicePixelRatio": 1
+  },
+  "horizontal_overflow": false,
+  "annotations": [
+   {
+    "n": "1",
+    "x": 960,
+    "y": 0,
+    "w": 480,
+    "h": 1000
+   },
+   {
+    "n": "2",
+    "x": 980,
+    "y": 155,
+    "w": 440,
+    "h": 96
+   }
+  ]
+ },
+ "V3-04-CoursesMobile": {
+  "title": "V3-4. Courses at 412 px: Prompt F. Chips scroll, profile is one row, alternatives collapsed",
+  "requested_viewport": {
+   "width": 412,
+   "height": 915
+  },
+  "requested_dpr": 2,
+  "measured": {
+   "innerWidth": 412,
+   "innerHeight": 915,
+   "clientWidth": 412,
+   "scrollWidth": 412,
+   "devicePixelRatio": 2
+  },
+  "horizontal_overflow": false,
+  "annotations": [
+   {
+    "n": "1",
+    "x": 14,
+    "y": 54,
+    "w": 125,
+    "h": 36
+   },
+   {
+    "n": "2",
+    "x": 275,
+    "y": 65,
+    "w": 123,
+    "h": 15
+   },
+   {
+    "n": "3",
+    "x": 14,
+    "y": 216,
+    "w": 384,
+    "h": 40
+   },
+   {
+    "n": "4",
+    "x": 14,
+    "y": 270,
+    "w": 384,
+    "h": 54
+   },
+   {
+    "n": "5",
+    "x": 14,
+    "y": 338,
+    "w": 384,
+    "h": 40
+   },
+   {
+    "n": "6",
+    "x": 14,
+    "y": 1195,
+    "w": 384,
+    "h": 70
+   },
+   {
+    "n": "7",
+    "x": 14,
+    "y": 1279,
+    "w": 384,
+    "h": 36
+   }
+  ]
+ },
+ "V3-05-ProfileSheetMobile": {
+  "title": "V3-5. Student profile sheet at 412 px: branch-ordered quick-select, every field optional",
+  "requested_viewport": {
+   "width": 412,
+   "height": 915
+  },
+  "requested_dpr": 2,
+  "measured": {
+   "innerWidth": 412,
+   "innerHeight": 915,
+   "clientWidth": 412,
+   "scrollWidth": 412,
+   "devicePixelRatio": 2
+  },
+  "horizontal_overflow": false,
+  "annotations": [
+   {
+    "n": "1",
+    "x": 0,
+    "y": 497,
+    "w": 412,
+    "h": 603
+   },
+   {
+    "n": "2",
+    "x": 16,
+    "y": 594,
+    "w": 380,
+    "h": 44
+   },
+   {
+    "n": "3",
+    "x": 16,
+    "y": 1038,
+    "w": 380,
+    "h": 44
+   }
+  ]
+ },
+ "V3-06-CourseDetails": {
+  "title": "V3-6. Course details drawer: intakes in date order, fee year, Report beside each value",
+  "requested_viewport": {
+   "width": 1440,
+   "height": 900
+  },
+  "requested_dpr": 1,
+  "measured": {
+   "innerWidth": 1440,
+   "innerHeight": 900,
+   "clientWidth": 1440,
+   "scrollWidth": 1440,
+   "devicePixelRatio": 1
+  },
+  "horizontal_overflow": false,
+  "annotations": [
+   {
+    "n": "1",
+    "x": 1384,
+    "y": 146,
+    "w": 36,
+    "h": 36
+   },
+   {
+    "n": "2",
+    "x": 1052,
+    "y": 190,
+    "w": 320,
+    "h": 51
+   },
+   {
+    "n": "3",
+    "x": 900,
+    "y": 447,
+    "w": 520,
+    "h": 32
+   }
+  ]
+ },
+ "V3-07-ReportIssue": {
+  "title": "V3-7. Report an issue, desktop: structured kind, context captured, screenshot, privacy",
+  "requested_viewport": {
+   "width": 1440,
+   "height": 900
+  },
+  "requested_dpr": 1,
+  "measured": {
+   "innerWidth": 1440,
+   "innerHeight": 900,
+   "clientWidth": 1440,
+   "scrollWidth": 1440,
+   "devicePixelRatio": 1
+  },
+  "horizontal_overflow": false,
+  "annotations": [
+   {
+    "n": "1",
+    "x": 362,
+    "y": 173,
+    "w": 716,
+    "h": 122
+   },
+   {
+    "n": "2",
+    "x": 362,
+    "y": 311,
+    "w": 716,
+    "h": 132
+   },
+   {
+    "n": "3",
+    "x": 362,
+    "y": 695,
+    "w": 716,
+    "h": 72
+   },
+   {
+    "n": "4",
+    "x": 362,
+    "y": 796,
+    "w": 716,
+    "h": 36
+   }
+  ]
+ },
+ "V3-08-ReportIssueMobile": {
+  "title": "V3-8. Report a screen problem at 412 px: screenshot attached, device captured",
+  "requested_viewport": {
+   "width": 412,
+   "height": 915
+  },
+  "requested_dpr": 2,
+  "measured": {
+   "innerWidth": 412,
+   "innerHeight": 915,
+   "clientWidth": 412,
+   "scrollWidth": 412,
+   "devicePixelRatio": 2
+  },
+  "horizontal_overflow": false,
+  "annotations": [
+   {
+    "n": "1",
+    "x": 16,
+    "y": 376,
+    "w": 380,
+    "h": 254
+   },
+   {
+    "n": "2",
+    "x": 16,
+    "y": 794,
+    "w": 380,
+    "h": 128
+   },
+   {
+    "n": "3",
+    "x": 16,
+    "y": 936,
+    "w": 380,
+    "h": 76
+   }
+  ]
+ },
+ "V3-09-MyReports": {
+  "title": "V3-9. My reports: stages, unread updates, needs your input, acknowledge",
+  "requested_viewport": {
+   "width": 1440,
+   "height": 900
+  },
+  "requested_dpr": 1,
+  "measured": {
+   "innerWidth": 1440,
+   "innerHeight": 900,
+   "clientWidth": 1440,
+   "scrollWidth": 1440,
+   "devicePixelRatio": 1
+  },
+  "horizontal_overflow": false,
+  "annotations": [
+   {
+    "n": "2",
+    "x": 634,
+    "y": 27,
+    "w": 387,
+    "h": 19
+   },
+   {
+    "n": "1",
+    "x": 280,
+    "y": 228,
+    "w": 1128,
+    "h": 45
+   }
+  ]
+ },
+ "V3-10-EditProposalGeneral": {
+  "title": "V3-10. Edit proposal, General: branch header/footer preview, branding version, unmet line kept",
+  "requested_viewport": {
+   "width": 1440,
+   "height": 900
+  },
+  "requested_dpr": 1,
+  "measured": {
+   "innerWidth": 1440,
+   "innerHeight": 900,
+   "clientWidth": 1440,
+   "scrollWidth": 1440,
+   "devicePixelRatio": 1
+  },
+  "horizontal_overflow": false,
+  "annotations": [
+   {
+    "n": "3",
+    "x": 280,
+    "y": 14,
+    "w": 338,
+    "h": 44
+   },
+   {
+    "n": "1",
+    "x": 280,
+    "y": 214,
+    "w": 1128,
+    "h": 48
+   },
+   {
+    "n": "2",
+    "x": 280,
+    "y": 280,
+    "w": 1128,
+    "h": 58
+   },
+   {
+    "n": "5",
+    "x": 852,
+    "y": 423,
+    "w": 86,
+    "h": 36
+   },
+   {
+    "n": "4",
+    "x": 389,
+    "y": 665,
+    "w": 451,
+    "h": 48
+   },
+   {
+    "n": "6",
+    "x": 973,
+    "y": 356,
+    "w": 435,
+    "h": 426
+   },
+   {
+    "n": "7",
+    "x": 973,
+    "y": 800,
+    "w": 435,
+    "h": 208
+   }
+  ]
+ },
+ "V3-11-EditProposalPersonalised": {
+  "title": "V3-11. Edit proposal, Personalised: compact profile strip; same branch branding",
+  "requested_viewport": {
+   "width": 1440,
+   "height": 900
+  },
+  "requested_dpr": 1,
+  "measured": {
+   "innerWidth": 1440,
+   "innerHeight": 900,
+   "clientWidth": 1440,
+   "scrollWidth": 1440,
+   "devicePixelRatio": 1
+  },
+  "horizontal_overflow": false,
+  "annotations": [
+   {
+    "n": "3",
+    "x": 280,
+    "y": 14,
+    "w": 338,
+    "h": 44
+   },
+   {
+    "n": "1",
+    "x": 280,
+    "y": 214,
+    "w": 1128,
+    "h": 48
+   },
+   {
+    "n": "2",
+    "x": 280,
+    "y": 280,
+    "w": 1128,
+    "h": 104
+   },
+   {
+    "n": "5",
+    "x": 852,
+    "y": 469,
+    "w": 86,
+    "h": 36
+   },
+   {
+    "n": "4",
+    "x": 389,
+    "y": 731,
+    "w": 451,
+    "h": 32
+   },
+   {
+    "n": "6",
+    "x": 973,
+    "y": 402,
+    "w": 435,
+    "h": 426
+   },
+   {
+    "n": "7",
+    "x": 973,
+    "y": 846,
+    "w": 435,
+    "h": 208
+   }
+  ]
+ },
+ "V3-12-EditProposalMobile": {
+  "title": "V3-12. Edit proposal at 412 px: mode switch, branding preview, unmet line",
+  "requested_viewport": {
+   "width": 412,
+   "height": 915
+  },
+  "requested_dpr": 2,
+  "measured": {
+   "innerWidth": 412,
+   "innerHeight": 915,
+   "clientWidth": 412,
+   "scrollWidth": 412,
+   "devicePixelRatio": 2
+  },
+  "horizontal_overflow": false,
+  "annotations": [
+   {
+    "n": "1",
+    "x": 14,
+    "y": 230,
+    "w": 384,
+    "h": 48
+   },
+   {
+    "n": "2",
+    "x": 31,
+    "y": 523,
+    "w": 350,
+    "h": 48
+   },
+   {
+    "n": "3",
+    "x": 14,
+    "y": 602,
+    "w": 384,
+    "h": 240
+   }
+  ]
+ },
+ "V3-13-PdfA-General": {
+  "title": "V3-13. Template A (A4 landscape), page 1, General: branch header and footer, fee year, intakes in order",
+  "requested_viewport": {
+   "width": 1123,
+   "height": 794
+  },
+  "requested_dpr": 1,
+  "measured": {
+   "innerWidth": 1123,
+   "innerHeight": 794,
+   "clientWidth": 1123,
+   "scrollWidth": 1123,
+   "devicePixelRatio": 1
+  },
+  "horizontal_overflow": false,
+  "annotations": [
+   {
+    "n": "1",
+    "x": 40,
+    "y": 46,
+    "w": 477,
+    "h": 65
+   },
+   {
+    "n": "2",
+    "x": 666,
+    "y": 79,
+    "w": 417,
+    "h": 32
+   },
+   {
+    "n": "3",
+    "x": 0,
+    "y": 136,
+    "w": 1123,
+    "h": 576
+   },
+   {
+    "n": "5",
+    "x": 40,
+    "y": 264,
+    "w": 120,
+    "h": 29
+   },
+   {
+    "n": "6",
+    "x": 40,
+    "y": 293,
+    "w": 120,
+    "h": 29
+   },
+   {
+    "n": "4",
+    "x": 785,
+    "y": 432,
+    "w": 272,
+    "h": 30
+   },
+   {
+    "n": "7",
+    "x": 0,
+    "y": 712,
+    "w": 1123,
+    "h": 45
+   },
+   {
+    "n": "8",
+    "x": 0,
+    "y": 757,
+    "w": 1123,
+    "h": 37
+   }
+  ]
+ },
+ "V3-14-PdfA-Personalised": {
+  "title": "V3-14. Template A (A4 landscape), page 1, Personalised",
+  "requested_viewport": {
+   "width": 1123,
+   "height": 794
+  },
+  "requested_dpr": 1,
+  "measured": {
+   "innerWidth": 1123,
+   "innerHeight": 794,
+   "clientWidth": 1123,
+   "scrollWidth": 1123,
+   "devicePixelRatio": 1
+  },
+  "horizontal_overflow": false,
+  "annotations": [
+   {
+    "n": "1",
+    "x": 40,
+    "y": 46,
+    "w": 477,
+    "h": 65
+   },
+   {
+    "n": "2",
+    "x": 666,
+    "y": 79,
+    "w": 417,
+    "h": 32
+   },
+   {
+    "n": "3",
+    "x": 0,
+    "y": 136,
+    "w": 1123,
+    "h": 576
+   },
+   {
+    "n": "5",
+    "x": 40,
+    "y": 270,
+    "w": 120,
+    "h": 29
+   },
+   {
+    "n": "6",
+    "x": 40,
+    "y": 299,
+    "w": 120,
+    "h": 29
+   },
+   {
+    "n": "4",
+    "x": 785,
+    "y": 438,
+    "w": 241,
+    "h": 14
+   },
+   {
+    "n": "7",
+    "x": 0,
+    "y": 712,
+    "w": 1123,
+    "h": 45
+   },
+   {
+    "n": "8",
+    "x": 0,
+    "y": 757,
+    "w": 1123,
+    "h": 37
+   }
+  ]
+ },
+ "V3-15-PdfB-General": {
+  "title": "V3-15. Template B (A4 portrait), page 1, General",
+  "requested_viewport": {
+   "width": 794,
+   "height": 1123
+  },
+  "requested_dpr": 1,
+  "measured": {
+   "innerWidth": 794,
+   "innerHeight": 1123,
+   "clientWidth": 794,
+   "scrollWidth": 794,
+   "devicePixelRatio": 1
+  },
+  "horizontal_overflow": false,
+  "annotations": [
+   {
+    "n": "1",
+    "x": 40,
+    "y": 62,
+    "w": 384,
+    "h": 80
+   },
+   {
+    "n": "2",
+    "x": 448,
+    "y": 94,
+    "w": 306,
+    "h": 48
+   },
+   {
+    "n": "3",
+    "x": 0,
+    "y": 167,
+    "w": 794,
+    "h": 861
+   },
+   {
+    "n": "5",
+    "x": 173,
+    "y": 292,
+    "w": 568,
+    "h": 16
+   },
+   {
+    "n": "4",
+    "x": 53,
+    "y": 672,
+    "w": 688,
+    "h": 16
+   },
+   {
+    "n": "6",
+    "x": 0,
+    "y": 1028,
+    "w": 794,
+    "h": 59
+   },
+   {
+    "n": "7",
+    "x": 0,
+    "y": 1086,
+    "w": 794,
+    "h": 37
+   }
+  ]
+ },
+ "V3-16-PdfB-Personalised": {
+  "title": "V3-16. Template B (A4 portrait), page 1, Personalised",
+  "requested_viewport": {
+   "width": 794,
+   "height": 1123
+  },
+  "requested_dpr": 1,
+  "measured": {
+   "innerWidth": 794,
+   "innerHeight": 1123,
+   "clientWidth": 794,
+   "scrollWidth": 794,
+   "devicePixelRatio": 1
+  },
+  "horizontal_overflow": false,
+  "annotations": [
+   {
+    "n": "1",
+    "x": 40,
+    "y": 62,
+    "w": 384,
+    "h": 80
+   },
+   {
+    "n": "2",
+    "x": 448,
+    "y": 94,
+    "w": 306,
+    "h": 48
+   },
+   {
+    "n": "3",
+    "x": 0,
+    "y": 167,
+    "w": 794,
+    "h": 861
+   },
+   {
+    "n": "5",
+    "x": 173,
+    "y": 298,
+    "w": 568,
+    "h": 16
+   },
+   {
+    "n": "4",
+    "x": 53,
+    "y": 680,
+    "w": 688,
+    "h": 16
+   },
+   {
+    "n": "6",
+    "x": 0,
+    "y": 1028,
+    "w": 794,
+    "h": 59
+   },
+   {
+    "n": "7",
+    "x": 0,
+    "y": 1086,
+    "w": 794,
+    "h": 37
+   }
+  ]
+ }
+}

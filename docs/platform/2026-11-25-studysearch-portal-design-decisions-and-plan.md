@@ -405,3 +405,26 @@ These supersede the inline Course details panel (s1215) and the "Not recorded" f
   - With no row for the country it says "<provider> has no entry requirement recorded for <country>", and notes when the provider has no country-by-country table at all.
 - **Revised mock-ups:** images of the built screens are in `M3 > Portal > Mockups` (25 Courses cards 1,440 px; 26 Courses cards 412 px; 27 Course details drawer with India selected; 28 Entry Requirements 412 px). They are rendered from the portal code with fixture data.
 
+
+## Mockup v3: counsellor UX and search design (SS-Portal-UX-Search, 30 Nov 2026; Phase 1, design only)
+
+- **Instruction:** PC-20261130-PORTAL-FEEDBACK-PLAN.
+- **Design:** [`portal-ux-search/2026-11-30-portal-mockup-v3-ux-search-design.md`](portal-ux-search/2026-11-30-portal-mockup-v3-ux-search-design.md). It covers Feedback 8A and 8B, constraint-first search, report an issue, branch, timezone and the profile strip.
+- **Fixtures:** `portal-ux-search/fixtures/feedback-8b-search-regression-v1.json`.
+- **Screenshots:** `portal-ux-search/screenshots/`.
+- **Canvas:** the same Design canvas, version `1796029108-090f`. Page v3 holds the new boards; page v2 is unchanged.
+- **Proposed, not yet decided:** D-PUX-1 to D-PUX-8 (design section 10):
+  - a named programme as a hard constraint;
+  - the default sort;
+  - footer contact fields;
+  - Viewer reporting;
+  - `portal_course_search_v2` with v1 kept for rollback;
+  - alternatives always computed and collapsed;
+  - the spelling-support mechanism;
+  - Phase 2 authorisation.
+- **Owners are unchanged:**
+  - S2-Build: search, cards and fee function;
+  - S1-Build: R1 reported issues and attachments;
+  - SS-Portal-Admin-Config: Admin branch and branding;
+  - S1-API-Frontend-Delivery with S2-Build: Portal screens.
+- No code, migration, setting or data was changed.
