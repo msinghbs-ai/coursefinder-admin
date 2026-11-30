@@ -134,3 +134,15 @@ A release that lowers real output is rolled back with `change_gate.on` = 0, or b
   - `course_documents` rows written per 24 h, against 14,964;
   - scholarship-course-attribute failures, against 5 of 96.
 - **Unchanged outputs:** rows prepared, fee pages queued, course documents changed, and website and Zoho changes all hold at their baselines.
+
+## Phase 2c: Firecrawl panel figures (s1408, 30 Nov 2026)
+
+**Measured after s1399:**
+- The target refresh writes 0 rows when nothing changes.
+- `pipeline.firecrawl_target_cache` still took 1,086 updates every 5 minutes, about 313,000 a day, all from `security.firecrawl_panel_refresh_v1`.
+
+**s1408:** the figures are written only when they change. The time each run checks them stays in `firecrawl_panel_figures.refreshed_at`, and "Figures as at" reads the later of the two times.
+
+**Rehearsal:** 0 rows written per unchanged run.
+
+**After deploy:** the 24-hour `n_tup_upd` on this table should fall to the provider figures that actually change.
