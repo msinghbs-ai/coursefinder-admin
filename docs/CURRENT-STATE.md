@@ -1,3 +1,12 @@
+**S1-Build, 30 Nov 2026 12:20 AEDT (DW-19.N1 release 1): s1398 in release (migration 20261202030000).** Native GDAM identity boundary. Native modules submit only through `security.native_intake_submit_v1`, which refuses:
+- API calls;
+- unregistered or disabled modules;
+- any caller other than the module's registered SECURITY DEFINER security function, checked on the server call stack;
+- a caller function that a client role can execute;
+- domains the module is not registered for.
+
+The external submit route refuses native-* submitters, and no capability is ever issued to one. Rehearsal 46331030846: one positive, an idempotent replay, and eight negatives all refused. No module is registered by this release. Contract names for S2-Build (native-l2/l3) and S2-RM-Design (native-l1-cricos, native-l4-decision) are in `docs/platform/2026-11-30-native-gdam-dw19-n1-contract-and-allocation.md` §5–6. s1397 (positioned-page fixture for S2-Build) is merged.
+
 **S1-Build, 30 Nov 2026 12:05 AEDT (PC-20261130-NATIVE-GDAM DW-04.N2; 1107-OUTCOME and 1130-NATIVE-GDAM-REVIEW): s1397 hands S2-Build an existing positioned-page PDF fixture.** The fixture `tests/fixtures/native-l3/positioned-pages-canterbury-tafensw-20261129.json` (SHA-256 c2b690ab…) is the existing hash-verified entry_inspect geometry export. It was decoded by S2-RM-Design on 29 Nov from runs 46176516237 and 46176502553, with no new read and no spend. It contains:
 - University of Canterbury, source 6a36e432, original 8744ddad…, pages 29 to 31: a held negative (programme and fee tables, which must not seed);
 - TAFE NSW, source 7bdad32f, original 1a8a091d…, pages 1 to 3: a true AER entry matrix.

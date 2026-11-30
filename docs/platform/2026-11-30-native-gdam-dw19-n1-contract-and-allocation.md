@@ -82,3 +82,58 @@ Each release is rehearsed rolled back with positive and negative fixtures (wrong
 5. S2 native L2 and L3 modules, in version order.
 
 The s1395 24-hour check (1 Dec 2026, 10:05 AEDT) and resource optimisation phase 2 continue beside this order.
+
+## 5. Release 1: identity boundary (s1398, migration `20261202030000`)
+
+**Native entrypoint.** `security.native_intake_submit_v1(module, batch, items)` is the only way a native module submits. It accepts a call only when all four checks pass:
+
+1. **No API call.** The request carries no API claims. PostgREST sets them for every anon, authenticated and service_role call.
+2. **Registered caller.** The module is registered and enabled in `pipeline.native_intake_modules`. The function that called the entrypoint is exactly the module's registered function, read from the server's own call stack (`PG_CONTEXT`). A name or a stated "by" is never trusted.
+3. **Locked-down caller.** That function is a SECURITY DEFINER function in schema `security` that no client role may execute.
+4. **Registered domains.** Every item's domain is one the module is registered for.
+
+The entrypoint then calls the existing `structured_intake_submit_v1`, with the module key as the submitter.
+
+**External routes closed.**
+- `structured_intake_submit_v1` refuses a `native-*` submitter unless its caller on the call stack is the native entrypoint.
+- `admin_data_intake_capability_issue_v2` and `v3` never issue a capability to a `native-*` submitter.
+
+**Rehearsal** (runs 46330967470 and 46331030846, rolled back, with a probe module):
+
+| Case | Result |
+|---|---|
+| Positive submission | received 1 |
+| Replay of the same submission | duplicate 1, received 0 (idempotent) |
+| Direct call to the entrypoint | refused |
+| External submit using the native name | refused |
+| Spoofed service_role claims | refused |
+| Unregistered module | refused |
+| Unregistered domain | refused |
+| Caller function executable by `authenticated` | refused |
+| Capability issue to a native name | refused |
+| Disabled module | refused |
+
+**Registering a module.** A module registers in its own release, in its lane's band. It adds one row with:
+- the module key `native-<layer>-<name>`;
+- the layer;
+- the exact caller function (regprocedure text);
+- its domains, owner lane, reason and change reference.
+
+A caller must be PL/pgSQL. A SQL function does not appear by name on the call stack, so it cannot be one.
+
+## 6. Contract names confirmed for S2 (30 Nov 2026)
+
+| Lane / ID | Module key | Caller function (in its own release) | Route |
+|---|---|---|---|
+| S2-Build DW-04.N1 (native L2) | `native-l2-<field-family>` (for example `native-l2-fee-page`) | `security.native_l2_<name>_v1(...)` | `native_intake_submit_v1`; structured intake domains (english, fee, intake, deadline, course_attribute, aer, scholarship) |
+| S2-Build DW-04.N2 (native L3) | `native-l3-<reader>` (for example `native-l3-entry-pdf`) | `security.native_l3_<name>_v1(...)` | `native_intake_submit_v1`; the same domains |
+| S2-RM-Design DW-06.N1 (L1) | `native-l1-cricos` (AU); `native-l1-nzqa` and `native-l1-ircc` as fixtures only | `security.native_l1_<register>_admit_v1(...)` | Its existing writers (`svc_layer1_apply_cricos_records`, `svc_layer1_apply_course_regulatory_facts`). The lineage proof and provenance record come in DW-19.N1 release 2, not structured intake. |
+| S2-RM-Design DW-03.N1 (L4) | `native-l4-decision` | `security.native_l4_decision_admit_v1(...)` | Its existing decision writer (`layer4_review_decide_impl`). The decision and audit proof come in release 3. |
+
+**S2-RM-Design integration points**, carried into releases 2 and 3:
+- request the search refresh after an L1 admission;
+- resolve the currency before any NZ or CA fee;
+- pair the CA provider and course schemes;
+- a first replay of an old edition refreshes the hash only.
+
+Helpers and fixtures stay isolated in each lane's spec band until S1 integrates them.
