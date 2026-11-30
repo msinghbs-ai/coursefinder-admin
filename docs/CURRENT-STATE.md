@@ -19,6 +19,44 @@
 - **Findings, read only, nothing changed:** the existing "Admitted" figure counts machine-proposed active rows; course and consumer-document status agree on all 44,743 courses (10 published); Collarts has its provider switch on and 139 of 139 courses unpublished; Newcastle0100472 row `e40af1f6` is a scholarship threshold (base ATAR 95+) stored as `min_entry_score` 95 on an active domestic `general_note`, and 7 such rows exist, all on unpublished courses. Owners and the protected correction are named in the record.
 - **Release order:** this change takes `061000`, above the open `041100`, `041200`, `042000` and `051000`; it touches no file those pull requests change.
 
+**S1-Build, 30 Nov 2026 19:45 AEDT (PC-20261130-D12-D13-AUTHORISED): D13 applied; D12 run, US$0.00 spent, no native receipt; telemetry; Admin #1427 merged.**
+- **D13 (reversible quarantine, Newcastle):**
+  - **Done through** the existing `admin_aer` lifecycle action in the signed-in built-in browser. The recorded actor is `msingh.bs+uat2` (the session the built-in browser holds).
+
+    | Row | Course | Audit (`pipeline.manual_edit_log`) |
+    |---|---|---|
+    | `e40af1f6` | 0100472 | id 13431, 08:26:38 UTC |
+    | `9446f6a9` | 095149D | id 13432, 08:26:40 UTC |
+
+  - **Status:** both rows are now `unverified`, with status reason "quarantined: PC-20261130-D12-D13-AUTHORISED D13 …". `restore` reverses it.
+  - **Untouched:** no locks were involved (0 on the rows or courses); QUT 102820D and the Layer 4 items were left alone.
+  - **Consumer proof:** `website_v3_course` for both courses now returns empty `min_scores`, and no "95+". Both courses are unpublished, so v2 and Zoho never carried the rows. G3 was not touched.
+- **D12 (three named stored-source re-reads, maximum US$0.05):**
+  - **Started:** `public.admin_entry_matrix_reread` at 08:27:28 UTC. 3 runs; 0 rows and 0 items superseded.
+  - **Before the run:** each run's content hash equalled the source's current stored copy (6cd4ad1b `678efdc7…`, ff90a9ca `e208356a…`, 6a36e432 `8744ddad…`).
+  - **Results:** the worker (v1.0.75) read each PDF once, one PDF per call (08:29, 08:35, 08:39 UTC). Native L3 declined all three, because each PDF has more gated entry pages than `reading.native_l3_max_pages` (6) allows:
+
+    | Source | Gated pages |
+    |---|---|
+    | Canterbury | 11 > 6 |
+    | Newcastle | 12 > 6 |
+    | UNSW College | 12 > 6 |
+
+  - **By design** a PDF with more gated pages is held as before and never cut. **No model call; US$0.00 spent** (`ai_invocations` with source `native_l3`: 0). **0 receipts, 0 canonical changes.** The runs are failed `held_unparsed` again.
+  - **Not repeated.** A first native receipt from these sources needs a decision: raise `reading.native_l3_max_pages` (a G2 setting, range 1–40), or choose a source with 6 or fewer gated pages.
+- **Admin #1427 (S2-RM-Design acceptance record):** five md5s checked live, then merged.
+- **Write telemetry, 15-minute sample (08:16:49 to 08:31:53 UTC):**
+  - WAL: about 183 MB, about 17.6 GB a day.
+  - `firecrawl_target_cache`: 2 writes (was 3,258).
+
+  | Table | Writes in 15 min | About a day |
+  |---|---|---|
+  | `course_coverage_totals` | 224,440 | 21.5 M |
+  | `aer_course_outcomes` | 64,446 | 6.2 M |
+  | `course_attribute_coverage` | 57,802 | 5.5 M |
+
+  The next optimisation targets are `course_coverage_totals`, then phase 2b (`course_attribute_coverage`).
+
 **S1-Build, 30 Nov 2026 19:00 AEDT: s1407 live (the matrix renewal ran at 18:42); s1408 in release (resource optimisation phase 2c, migration 20261205031000).**
 - **s1399 measured live:** the target refresh wrote 0 rows (gate yield 0).
 - **What still churns:** `firecrawl_target_cache` still took 1,086 updates every 5 minutes, about 313,000 a day. All of them came from `security.firecrawl_panel_refresh_v1`, which rewrote every provider's stats on each run.
