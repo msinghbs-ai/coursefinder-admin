@@ -199,3 +199,18 @@ S1 keeps shared architecture and security, the final rebase check, labels, merge
 **Unchanged.** `structured_intake_submit_v1` keeps its line-2 check. Its only native caller is the entrypoint, by RETURN.
 
 **Modules registered by owners** (for example RM2's `native-l4-decision`) may call the entrypoint by assignment, PERFORM, RETURN or EXECUTE.
+
+## 9. Release gate and version order after #1799 (PC-20261130-1413-RELEASE-GATE, 30 Nov 2026 14:45 AEDT)
+
+Released in version order, each with its own exact-head `dry-run` check against the live head of the moment: #1802 (`032000`), #1800 (`040000`, `041000`), #1799 (`050000` to `053000`), #1804 (`070000`), #1803 (`080000`). Live head `20261202080000`.
+
+**Versions allocated from here.** Versions below the live head can no longer be applied.
+
+| Pull request | Lane | Was | Now |
+|---|---|---|---|
+| #1805 (s1411) | S2-Build | `20261202041100` | `20261203041100` |
+| #1806 (s1413) | S2-Build | `20261202041200` | `20261203041200` |
+
+New claims use the next day prefix `20261203` with the lane's band suffix (S1 `03xxxx`, S2-Build `04xxxx`, S2-RM-Design `05xxxx`, S2-AER `06xxxx`, S2-Intakes `07xxxx`, S2-Scholarship-Readers `08xxxx`). Each version must be strictly above the live head when its pull request is released.
+
+**Dry-run queue (s1404).** The shared concurrency group is removed. Runs take turns by run id, so neither a rehearsal nor a gate is ever cancelled by a newer run. Lanes may dispatch rehearsals without timing them around each other. Each run still holds the queue while it runs, so batch read-only probes into one run.
