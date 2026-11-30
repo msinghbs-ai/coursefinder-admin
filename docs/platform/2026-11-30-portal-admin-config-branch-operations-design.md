@@ -2,7 +2,7 @@
 
 **Instruction:** PC-20261130-PORTAL-FEEDBACK-PLAN (SS-Programme-Control, 30 Nov 2026; Admin #1293 comment 7272912144), approved with final S1 naming as PC-20261130-PORTAL-FEEDBACK-AUTHORISED (Admin #1293 comment 7273226163). Platform Admin assignment to chat `S1-Portal-Admin-Config`, 30 Nov 2026 19:39 AEDT.
 **Chat:** `S1-Portal-Admin-Config` (Claude Code, Opus 5.5). Design only.
-**Status:** v1.3 DESIGN APPROVED — decisions D1–D10 and the Portal UX decisions recorded (section 20). **Phase 2A authorised** (PC-20261130-PORTAL-PHASE2A-AUTHORISED, Admin #1293 comment 7274365923): S0 read-only preflight, S6a time zone and S7a student-country quick-select only, beside S1-Portal-UX-Search's search corrections. Every branch, branding, branch-localisation and reporting slice stays **held** (section 24). Nothing in this document is built, migrated, deployed, scheduled or paid for yet.
+**Status:** v1.4 DESIGN APPROVED — decisions D1–D10 and the Portal UX decisions recorded (section 20). **Phase 2A authorised** (PC-20261130-PORTAL-PHASE2A-AUTHORISED, Admin #1293 comment 7274365923): S0 read-only preflight, S6a time zone and S7a student-country quick-select only, beside S1-Portal-UX-Search's search corrections. Every branch, branding, branch-localisation and reporting slice stays **held** (section 24). Nothing in this document is built, migrated, deployed, scheduled or paid for yet.
 **Design authority:** this file (repository first, PC-20261129-REPO-DESIGN-AUTHORITY). Drive and M3 hold links only.
 **Coordinates with:** `S1-Portal-UX-Search` (Portal screens, search, PDF templates), `S1-Feedback-Closure` (acceptance coordination for the Feedback register), `S1-Build` (sole integration and release), `S2-Build` (Portal and feature build, Portal single writer).
 **Feedback register items extended, not duplicated:** FB-8A.01 (time zone), FB-8A.02 (country quick-select), FB-4A.6-02 (issue reporting from the course record).
@@ -669,6 +669,14 @@ Each is a spec with a `// Guards:` line naming this design (section number) and 
 | N56 | (S6a) Another user's preferences read or written through `portal_prefs_save_v1` or `portal_context_v1` | impossible: both act on `auth.uid()` only |
 | N57 | (S7a) `pinned_student_countries` with an unknown code, a duplicate or more than `portal.quick_select_max` | `22023` |
 | N58 | (S6a, S7a) G3 75/48, manual locks, cron count and `portal_*` row counts before and after the migration | unchanged except the new preference columns and setting rows |
+| N59 | (S6c) Each removed kind of §24.7 in a typed search | absent from the embedding request, the query cache and `portal_activity` |
+| N60 | (S6c) `security.portal_query_scrub_v1` called by `authenticated` or `anon` | no execute |
+| N61 | (S6c) A course code held in the catalogue (for example a CRICOS code) | kept and searched |
+| N62 | (S6c) `portal_search.scrub_on` set to 0 without a reason, or by a non-Platform Admin | refused by the Settings writer |
+| N63 | (S7c) User A's write or Clear history | user B's rows unchanged |
+| N64 | (S7c) Clear history while a colleague has the proposal open | the colleague notice still shows within `edit_lock_minutes` |
+| N65 | (S7c) Trimming or clearing | row counts of proposals, versions, reports, settings, `security.*` and `admin_control_events` (except the one new event) unchanged |
+| N66 | (S7c) `portal_activity_clear_v1` by `anon` | no execute |
 
 ## 19. Delivery slices, owners, dependencies and acceptance
 
@@ -765,8 +773,10 @@ S2-Build is the sole Portal writer; S1-Build is the sole integrator and releaser
 | 2 | S6a time zone | S2-Build | 24.4 | §19 S6a and 24.6 | FB-8A.01 |
 | 2 | S7a student-country quick-select | S2-Build | 24.5 | §19 S7a and 24.6 | FB-8A.02 |
 | 2 | Search corrections CR-S1 to CR-S6, CR-C1, CR-C2 | S2-Build (design and fixtures: S1-Portal-UX-Search) | `docs/platform/portal-ux-search/2026-11-30-portal-mockup-v3-ux-search-design.md` | Their §12 and fixtures v2 | Feedback 8A.07, 8B |
+| 2 | S6c AI search privacy guard (P1) | S2-Build, inside the search corrections release | 24.7 | 24.6 A11–A13 | – |
+| 2 | S7c Recent-activity limit and Clear history (P2) | S2-Build, with the S6a/S7a migration | 24.8 | 24.6 A14–A16 | – |
 
-S6a, S7a and the search corrections may ship in one Portal release to save a CI cycle; their migrations take versions from S1-Build's allocation for S2-Build.
+S6a, S7a, S7c and the search corrections with S6c may ship in one Portal release to save a CI cycle; their migrations take versions from S1-Build's allocation for S2-Build. **All Phase 2A development and testing uses synthetic data only**; real student data stays gated by the privacy notice (§25, P1).
 
 ### 24.2 Held (each needs its own approval; design stays as recorded, D1–D10 preserved)
 
@@ -777,7 +787,7 @@ S6a, S7a and the search corrections may ship in one Portal release to save a CI 
 | S6b, S7b | Branch, office and organisation time zones; office quick-select lists and destination pins | depend on S1 |
 | S8, S9, S10 | Structured reporting (including D-PUX-4 Viewer reporting), screenshots, notifications and stakeholder reporting | same; no R1 change now |
 
-Estimate: S0, S6a and S7a are 18–30 hours; the held slices are 224–330 hours of the 242–360 total.
+Estimate: S0, S6a and S7a are 18–30 hours, S6c and S7c a further 8–14 hours; the held slices are 224–330 hours of the original 242–360 total.
 
 ### 24.3 S0 preflight (read-only, through the live-dry-run workflow)
 
@@ -790,6 +800,7 @@ Estimate: S0, S6a and S7a are 18–30 hours; the held slices are 224–330 hours
 7. Counts: `portal_user_prefs` rows; users by role rank (for the context read).
 8. G3 75/48 with no drift, manual locks, active cron count: recorded as the before values for N58.
 9. The other §23 checks (branch objects, buckets, transition counts) are recorded for the held slices.
+10. **Privacy facts for the notice (P1):** the Supabase project's region; the OpenRouter route of the `portal_search_embed` worker mode (model, provider list, `data_collection` setting as actually sent); the live values of `portal.proposal_retention_months`, `portal_search.query_cache_hours` and any other retention setting the notice names; whether `portal_activity.state` holds the typed query text today. Each recorded with its source; anything that differs from §25.2 is corrected there.
 
 ### 24.4 S6a contract (additive)
 
@@ -844,8 +855,37 @@ Estimate: S0, S6a and S7a are 18–30 hours; the held slices are 224–330 hours
 | A8 | Pin a third country, reload, sign in on another browser | pin kept (server-side); ninth pin refused with the limit named |
 | A9 | Protected controls | G3 75/48 no drift, manual locks and cron count unchanged, US$0 |
 | A10 | Held slices | no branch, membership, branding, report or bucket object created |
+| A11 | (S6c) Searches containing an email address, a phone number, a passport-like code, a student reference or a given name held on a proposal | the embedding request carries none of them (worker request log and fixture); results still come back by words |
+| A12 | (S6c) The person's recent searches after A11 | stored with the same items removed |
+| A13 | (S6c) A course word that is also a given name (for example "Grace" in a college name) | not removed when it is in the course vocabulary |
+| A14 | (S7c) 205 activity rows written for one synthetic user | 200 kept, the 5 oldest removed on write; another user's rows untouched; setting changed to 150 trims on the next write |
+| A15 | (S7c) Clear history | the person's activity rows removed except proposal opens inside `edit_lock_minutes`; proposals, versions, reports, settings, security and audit rows unchanged; one audit event with the count only |
+| A16 | (S7c) Rolled-back rehearsal | trimming and clearing proven on live structure with synthetic users; no job or schedule added |
 
-FB-8A.01 and FB-8A.02 close only on A3 to A8 passing in production (S1-Feedback-Closure).
+FB-8A.01 and FB-8A.02 close only on A3 to A8 passing in production (S1-Feedback-Closure). A11 to A16 are required for the Phase 2A release but do not hold the FB-8A items.
+
+### 24.7 S6c AI search privacy guard contract (P1)
+
+Purpose: no student-identifying information reaches the embedding provider, whatever a counsellor types.
+
+- **Where:** in the search function before a topic is queued for embedding (`portal_course_search_v2` per D-PUX-5, owned with S1-Portal-UX-Search's corrections), and in `portal_activity_touch_v1` before a search is stored. One shared helper, for example `security.portal_query_scrub_v1(text) returns jsonb {clean, removed_kinds[]}`, granted to nobody.
+- **Removed, deterministically (no AI):**
+  - email addresses, web addresses with a person's path, phone numbers (7 or more digits with separators), dates in day-month-year form;
+  - passport-like and identity-like codes (letters and digits mixed, 6 to 12 characters) that are not course codes held in the catalogue (CRICOS, NZQA, MTCU codes stay);
+  - Portal student references (`SS-` plus digits) and the mock-up's `STU-` form;
+  - any word equal to a `given_name` held in `pipeline.portal_proposals` that is **not** a word in the course search vocabulary (titles, provider names, fields of education, places).
+- **Behaviour:** the cleaned text is the only text embedded, cached or stored; the search still runs on the remaining words; the screen shows "We left out something that looked like personal details" when `removed_kinds` is not empty. Nothing removed is logged, only the kinds and a count.
+- **Settings (G2):** `portal_search.scrub_on` (1; off only by a Platform Admin with a reason), `portal_search.scrub_min_name_len` (3).
+- **Tests:** N59–N62.
+
+### 24.8 S7c Recent-activity limit and Clear history contract (P2)
+
+- **Setting (G2):** `('portal', 'activity_max_rows_per_person', 'Portal: recent activity kept per person', kind 'number', 200, min 20, max 1000, unit 'rows')`.
+- **Trim on write:** `public.portal_activity_touch_v1` (and the two proposal functions that write `portal_activity`) delete the caller's own oldest rows beyond the limit after each write, never a row seen within `edit_lock_minutes` (those feed the colleague notice on proposals). No job, no schedule.
+- **Clear history:** `public.portal_activity_clear_v1()` (Viewer and above, `auth.uid()` only): removes the caller's rows except proposal opens inside `edit_lock_minutes`; returns `{removed}`; writes one `admin_control_events` row (area `portal_activity`, action `cleared`, detail `{removed}`), no content.
+- **Preserved:** proposals, proposal versions, reports, preferences, settings, security and audit records are never touched by trimming or clearing.
+- **Screen:** "Clear history" on the Dashboard resume panel, with a confirm step (S1-Portal-UX-Search).
+- **Tests:** N63–N66.
 
 ## 25. Privacy notice and disclaimer boundaries (PC-20261130-2028-PORTAL-RECONCILE)
 
@@ -857,13 +897,13 @@ This section draws the line between what is decided, what this design fixes in t
 |---|---|---|
 | Viewer reporting | **Decided** (D-PUX-4): all kinds from S8, least privilege, no R1 change now | §11.4, N45–N54 |
 | Standard proposal disclaimer | **Decided**: the Platform Admin's wording in Portal mock-up v2 §1, with the general and personalised sentences; fixed for every office (D7) | §7.1 |
-| Country or branch disclaimer additions | **Platform Admin text per office**, entered in S4 and printed from S5 (both held). An office with no addition prints the standard wording only | §7.1, §8.4 |
+| Country or branch disclaimer additions | **Decided (P3):** each overseas office needs an approved addition or an explicitly recorded "none" before its S5 release; the standard disclaimer and saved snapshots stay as they are | §7.1, §8.4, 25.3 item 5 |
 | Proposal retention | **Decided** 26 Nov 2026: 12 months after the last save (`expires_at`); removal only by a Platform Admin paste file | Portal build document §5 |
 | Screenshot retention | **Decided** (D6): 180 days after verified closure; manual audited purge; hold | §12.3 |
 | Report records | **Decided** (D6): kept with their audit history | §12.3 |
-| Portal privacy notice wording | **Open: Platform Admin text** (draft in 25.4) | Portal build document §5 |
-| Recent-activity rows (`portal_activity`) | **Open: no limit today** (one row per person, kind and item; grows with distinct searches) | 25.3 |
-| Typed search text sent for meaning search | **Boundary set here** (25.3) | Portal design §"Course search as built" |
+| Portal privacy notice wording | **Decided (P1):** kept as a draft pending legal review; the facts it states are verified at S0 (§24.3 item 10); real student data stays gated; Phase 2A uses synthetic data | 25.4 |
+| Recent-activity rows (`portal_activity`) | **Decided (P2):** configurable 200 per person, trimmed on write, with Clear history; nothing else touched | §24.8 (S7c) |
+| Typed search text sent for meaning search | **Decided (P1):** student-identifying information never reaches the AI request | §24.7 (S6c) |
 
 ### 25.2 Personal information the Portal holds (for the notice and the legal pack)
 
@@ -872,20 +912,20 @@ This section draws the line between what is decided, what this design fixes in t
 | Students (through counsellors) | Reference, given name, family initial; country of education, qualification, result, English result, destination, preferred intake, budget. Never family name, contact, passport or birth date (s1210 checks) | To prepare and print a study proposal | Counsellors in the branches the proposal belongs to (D1); subagents their own (D3); never Viewers | 12 months after last save | Supabase, Mumbai (India) |
 | Counsellors, subagents, staff | Name, work email, role; work title, work phone, office (preferences); branch memberships (held slices); time zone and pinned countries (S6a, S7a) | Sign-in, printing the counsellor block, local time | The person; Platform Admin; colleagues see names on proposals and the printed work details | While the account is active; memberships and audit kept after they end | Supabase, Mumbai |
 | Reporters (S8, S9) | The report, context of the screen, optional screenshot | To fix the problem and tell the reporter | The reporter (own only); Curator and above for triage | Report kept (D6); screenshot 180 days after verified closure | Supabase, Mumbai (private bucket) |
-| Everyone using search | Recent searches and opened items (`portal_activity`) | Dashboard "resume where you left off" | The person only | No limit today (see 25.3) | Supabase, Mumbai |
-| Typed search topics | The words left after filters are recognised, sent to an embedding model | Meaning-based ranking | Model provider through OpenRouter, with data collection denied | Query vector cached `query_cache_hours` (24) | OpenRouter and the model provider (overseas) |
+| Everyone using search | Recent searches and opened items (`portal_activity`) | Dashboard "resume where you left off" | The person only | 200 per person, trimmed on write; Clear history (P2) | Supabase, Mumbai |
+| Typed search topics | The words left after filters are recognised and after the S6c guard removes personal details (P1), sent to an embedding model | Meaning-based ranking | Model provider through OpenRouter, with data collection denied | Query vector cached `query_cache_hours` (24) | OpenRouter and the model provider (overseas) |
 
 ### 25.3 Boundaries set by this design
 
 1. **No student contact details anywhere in the Portal.** Already enforced for proposals (s1210). Reports (S8) refuse student fields in `context` (N49 for Viewers, N27 for all). The Report form and screenshot step tell people to cover student names (§12.3).
-2. **Search text.** The search box helper line says "Describe the course, not the student. Don't type names or contact details." (S1-Portal-UX-Search screen). Anything typed is kept in the person's own recent searches (`portal_activity`), and the topic's vector is cached for `query_cache_hours`; the overseas disclosure in the notice covers the model provider.
-3. **Recent activity.** Recommended (for S6a/S7a's owner to add only if the Platform Admin agrees, otherwise held): keep at most `portal.activity_max_rows_per_person` (200) rows per person, the oldest removed by `portal_activity_touch_v1` when a new one is written. No job and no schedule.
+2. **Search text (P1).** The search box helper line says "Describe the course, not the student. Don't type names or contact details." (S1-Portal-UX-Search screen), and the S6c guard (§24.7) removes student-identifying items before anything is embedded, cached or stored.
+3. **Recent activity (P2).** At most `portal.activity_max_rows_per_person` (200) rows per person, trimmed on write, and Clear history (§24.8). No job and no schedule.
 4. **Notices shown in the product** (screen owner S1-Portal-UX-Search; text from 25.4):
    - Portal sign-in page: one line and a link to the privacy notice;
    - Proposal editor, student section: the collection notice;
    - Report form: the privacy line (already in their design §7.2);
    - PDF: the standard disclaimer (S5).
-5. **Gates.** Real student data is not entered before the privacy notice is published (existing build-document dependency). S8 and S9 are not released before the reporter notice line is in place. S5 is not released for an overseas office before its disclaimer addition is entered or marked "none".
+5. **Gates.** Real student data is not entered before the privacy notice is published (existing build-document dependency). S8 and S9 are not released before the reporter notice line is in place. S5 is not released for an overseas office before its disclaimer addition is approved or explicitly recorded as "none" (P3): `pdf.disclaimer_addition` then holds either text or the explicit value `{"none": true}` at that office's country office or branch, and the S5 release check lists any overseas office with neither. Real student data is not entered before the notice is published after legal review (P1).
 
 ### 25.4 Draft wording for the Platform Admin (DRAFT, not reviewed by counsel)
 
@@ -893,13 +933,15 @@ This section draws the line between what is decided, what this design fixes in t
 
 > **Collection notice (proposal editor, student section).** Enter only the student's given name, family initial and academic details. Do not enter contact details, passport numbers or dates of birth. [Link: How we handle personal information]
 
-### 25.5 Still the Platform Admin's
+### 25.5 Decisions P1–P3 (Platform Admin, 30 Nov 2026, Admin #1452 follow-up)
 
-| # | Item | Recommended |
+| # | Decision | Effect |
 |---|---|---|
-| P1 | Approve or edit the 25.4 wording and name the privacy contact | Approve with the contact named |
-| P2 | Recent-activity limit (25.3 item 3) | 200 rows per person, trimmed on write |
-| P3 | Disclaimer addition per overseas office | Enter per office before its S5 release, or mark "none" |
+| P1 | Keep the privacy notice as a draft pending legal review; verify hosting, overseas AI processing, retention and the privacy contact; keep student-identifying information out of AI search requests; continue Phase 2A with synthetic data; real student data stays gated | §24.3 item 10, §24.7 S6c, A11–A13, N59–N62, 25.3 |
+| P2 | Configurable 200 recent-activity records per user, trimmed on write; Clear history; proposals, feedback, security and audit records preserved; rehearsed and verified; no new scheduler | §24.8 S7c, A14–A16, N63–N66 |
+| P3 | Each overseas office needs an approved disclaimer addition or an explicitly recorded "none" before its S5 release; fixed standard disclaimer and immutable snapshots preserved | 25.3 item 5, §7.1 |
+
+These do not delay Phase 2A: S6c and S7c ride in the same release as the search corrections and S6a/S7a. Still open outside engineering: the privacy contact address and the legal review of 25.4.
 
 ## 26. Links and handover
 
@@ -912,6 +954,7 @@ This section draws the line between what is decided, what this design fixes in t
 | Date | Change |
 |---|---|
 | 30 Nov 2026 | v1.0 proposed by `S1-Portal-Admin-Config` (Opus 5.5) |
+| 30 Nov 2026 | v1.4: Platform Admin decisions P1–P3 recorded; Phase 2A gains S6c (AI search privacy guard) and S7c (recent-activity limit and Clear history) with contracts 24.7 and 24.8, S0 privacy-fact checks, acceptance A11–A16 and tests N59–N66; synthetic data only for Phase 2A |
 | 30 Nov 2026 | v1.3: §25 privacy notice and disclaimer boundaries (PC-20261130-2028-PORTAL-RECONCILE): status of each item, Portal personal-information inventory, boundaries, draft notice wording, P1–P3 left to the Platform Admin |
 | 30 Nov 2026 | v1.2: Phase 2A authorised (S0, S6a, S7a; search corrections owned by S1-Portal-UX-Search); held slices listed (§24.2); S0 checks, S6a and S7a contracts and Phase 2A acceptance (§24.3–24.6); D-PUX decisions recorded; D-PUX-4 Viewer reporting policy (§11.4) with tests N45–N54; tests N55–N58 |
 | 30 Nov 2026 | Recorded times corrected: v1.0 lodged 19:56, decisions given about 20:15, v1.1 recorded 20:25 AEDT (earlier entries in the master plan, register and M3 were written ahead of the clock).
