@@ -12,7 +12,7 @@
  "pages": [
   {
    "id": "p2a",
-   "name": "Phase 2a build (approved scope: search, S6a, S7a)"
+   "name": "Phase 2a build (approved scope: search, S6a, S7a, S6c, S7c)"
   },
   {
    "id": "v3",
@@ -446,6 +446,15 @@
    "h": 900,
    "title": "P2A-11. Time zone choice at 412 px (S6a)",
    "page": "p2a"
+  },
+  "P2A-13-PrivacyNoticeClearHistory.dc.html": {
+   "x": 0,
+   "y": 5620,
+   "w": 1440,
+   "h": 980,
+   "title": "P2A-13. S6c notice when personal details were left out of a search; S7c Clear history with a confirm step (Dashboard resume panel)",
+   "page": "p2a",
+   "expand": "fill"
   }
  },
  "order": [
@@ -494,6 +503,7 @@
   "P2A-07-DetailsQuickSelect.dc.html",
   "P2A-08-CountryListAtoZ.dc.html",
   "P2A-12-EntryReqQuickSelect.dc.html",
+  "P2A-13-PrivacyNoticeClearHistory.dc.html",
   "P2A-09-DashboardTimeZone.dc.html",
   "P2A-10-TimeZonePicker.dc.html",
   "P2A-11-TimeZonePickerMobile.dc.html"

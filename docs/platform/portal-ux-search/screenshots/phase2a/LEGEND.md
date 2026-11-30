@@ -79,3 +79,15 @@ These were captured on 30 Nov 2026 with headless Chrome from boards P2A-1 to P2A
 
 1. The same quick-select row as on every other student-country list.
 2. A note naming the lists it applies to.
+
+## All search boxes (P2A-1 to P2A-6, P2A-9, P2A-10)
+
+Under every course search box: "Describe the course, not the student. Don't type names or contact details." (S6c screen part, S1-Portal-Admin-Config 25.3 item 2). Built in Pilot #1822 (s1472).
+
+## P2A-13 S6c notice and S7c Clear history (synthetic data only)
+
+1. A typed search that includes a name, an email address and a phone number (synthetic).
+2. "We left out something that looked like personal details." appears when the search reply's `removed_kinds` is not empty. The removed text is never echoed back (U-S6C-NOTICE; A11, A12, N59).
+3. The Dashboard resume panel ("Pick up where you left off") with "Clear history".
+4. The confirm step: "Clear your recent searches and opened items? Proposals, saved courses and reports are not affected." with Clear history and Cancel (U-S7C-CLEAR; A15, N63, N65).
+5. Afterwards: "Cleared 37 recent items.", with the count taken from `portal_activity_clear_v1` (S2-Build).
