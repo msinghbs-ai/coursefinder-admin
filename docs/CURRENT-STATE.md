@@ -1,3 +1,37 @@
+**S1-Build handover to a new S1-Build session, 30 Nov 2026 23:35 AEDT (Platform Admin 23:33: "Handover everything to new S1 build").** This session stops here; all of its scheduled tasks are switched off (overnight GDAM delivery `trig_017Qx2ULDtdbiH2JRFrziwgu`, s1394 pacing check `trig_01Lbr8uzsYGrMnBwNNwxrSie`, s1395 24 h check `trig_01D3UpyAXTDCuTpszbnYdDMK`; switched off, not deleted). The new session decides with the Platform Admin whether to schedule its own cycle.
+
+- **Role (unchanged):** S1-Build is the integration controller: shared architecture and security, final integration, merge, deployment, production writes and the generated test register. S2 lanes own feature development; S1 does not take over routine S2 work. Instructions arrive as `PC-…` items in the M3 Chats doc "S1-Build" (Google Doc `1FYBppcnLGZt82oWG-8CCHth2hIJHDC16n3TZe2J1ccg`, newest at the top; checkpoints are appended at the end) and on Admin #1293.
+- **Live state (read 23:33 AEDT):** migration head `20261207030000`; coverage-sweep worker v1.0.77; G3 75/48, no drift; active cron 137 (the idle guard trials and pauses `scholarship-read`, so 136/137 alternates); manual locks 7,588; native receipts 0; spend today US$0 from this lane.
+- **Last instructions done:** PC-20261130-2255-WEEKEND-OUTCOME and PC-20261130-PRODUCER-CAPABILITY-PROOF; Platform Admin 23:05 ELR instruction.
+  - #1819 (S2-Build s1416, scholarship value range guard) live, merge `702e1dcf`.
+  - #1821 (s1491, S1-ELR English corrections: CDU 116327B with packs 7266465592, 7251107888, 7248233799) **live**: 12 inserted rows, 7 corrected rows; CDU 116327B PTE 58 and TOEFL 79; ACAP 103525C PTE 66 held `unverified` by the English bands gate (for a person).
+  - Producer capabilities: none usable (`39013336` DOT POC expired; `dbaba454` s3-aer revoked by design and expired; no `dot_submitter` assignment). Rotation can't renew them. A new issue needs a recorded Platform Admin decision (producer, country, providers, domains, package prefix, hours ≤48, reason; token by secret channel only). Recorded on #1293 comment 7278266720.
+- **Next actions, in order:**
+  1. Tell S1-ELR that s1491 is live, so it reads back the canonical rows and the Website and Zoho values (#1293). Not posted yet.
+  2. Read M3 and #1293 for anything newer than PC-20261130-PRODUCER-CAPABILITY-PROOF.
+  3. Run the overdue checks this session had scheduled:
+     - s1394 pacing after the Melbourne-midnight Firecrawl share reset (picker pacing, first 20 minutes of course searches against the 30 Nov 08:40 hour: 182 searches, 6 found; s1402 rollup targets' natural runs);
+     - s1395 24 h resource measurement due 10:05 AEDT 1 Dec, against the baseline in `docs/platform/2026-11-30-supabase-resource-optimisation-plan.md`.
+  4. Resource optimisation next targets: `course_coverage_totals` (about 21.5 M writes a day), then phase 2b `course_attribute_coverage` (needs a per-provider last-built marker). Measure retained yield first.
+- **Waiting on the Platform Admin (do not act without a recorded decision):**
+  - D12-R1: one Canterbury stored-PDF reread (source `6a36e432`, stored copy `8744ddad…`, at most US$0.02) for the first native receipt.
+  - Newcastle 0100479 quarantine (outside the D13 approval).
+  - A new producer capability (see above).
+  - #1709 is kept until the Wix/Zoho developer notice is confirmed; #1664 is closed only on S3-Scholarship's evidence that it is obsolete.
+- **Waiting on other lanes:**
+  - S1-Portal-UX-Search acknowledgement of the Portal handover. It owns `portal/src`, the Portal Worker and s1472–s1480; S2-Build keeps the shared DB and RPCs and s1481–s1490; no `portal/src` edits until the acknowledgement.
+  - S1-Feedback-Closure: the six outstanding retests and the FB-8A.01/02 rendered acceptance on the s1409 harness, plus the five missing case details for `tests/fixtures/portal/feedback-ready-cases.json`.
+  - UTS fee D-FB-4 (exact case 084256C) with the fee owner; UTS ELR case by case with the ELR owner (writing-only minima stay held).
+- **Spec and migration numbers:** S1-Build took s1491 for this session's correction (`20261207030000`). The next S1 number is s1492, on the next free day prefix above the live head with suffix `03xxxx`.
+- **Release mechanics that worked:**
+  - Admin PR with `automerge` first; wait for `merged`; then label the Pilot PR `live-dry-run` + `automerge`.
+  - Run the rehearsal before the PR: `gh workflow run db-migration-dry-run.yml --ref <branch> -f files=<bare file name, not a path> -f probe=… -f confirm_project=fxcwkweaxjtknorudmwp`.
+  - Pre-flight: `node scripts/ci/migration-preflight.mjs --base origin/main`.
+  - Regenerate the register from a Pilot worktree: `node scripts/test-register.mjs --results <json> --source "…" --generated <date> > <admin>/docs/platform/TEST-REGISTER.md`.
+  - Locally, s32 fails only on the missing Playwright browser; CI shards are the full-suite evidence.
+  - A transient npm 404 in test-evidence clears on `rerun-failed-jobs`.
+  - Data corrections follow the s1336/s1491 pattern: guards on the current value, locks and pending Layer 4 checked, G3, cron and locks post-checks, `search.refresh_course_enrichment_scoped_v1`. Never bypass the English bands gate (`security.gate_english_bands_tg`).
+
 **S1-Build, 30 Nov 2026 23:45 AEDT (PC-20261130-PRODUCER-CAPABILITY-PROOF; Platform Admin 23:05 ELR instruction): #1819 live; s1491 English corrections in release (Pilot #1821); producer capabilities reconciled.**
 - **#1819 (s1416) live:** head `20261206041000`; `security.gdam_scholarship_admit_v1` md5 `c41f7182`, four value checks read `security.gdam_value_unranged_v1` (a printed range is blanked, a discrete list is kept); the helper is closed to client roles. G3 75/48; locks 7,588; active cron 136 (the idle guard's known 136/137 pause and trial).
 - **s1491 (Pilot #1821, `20261207030000`):** S1-ELR's CDU 116327B correction (comment 7277899134) with the earlier packs (7266465592, 7251107888, 7248233799, including VU 115486F and UTS CAE). 7 guarded updates and 12 inserts on 11 courses; every held item stays held. ACAP 103525C PTE 66 has no section minima, so the English bands gate holds it as `unverified` for a person (not bypassed). Rehearsal 46417109008 passed and rolled back. After the merge, S1-ELR reads back the canonical rows and Website/Zoho.
