@@ -661,15 +661,15 @@ Every new unit uses **synthetic data only** (P1). The fixture `acceptance_map` m
 
 ### 19.2 Delivery status
 
-| Slice | Pilot | State (1 Dec 2026 03:25 AEDT) |
+| Slice | Pilot | State (1 Dec 2026 04:36 AEDT) |
 |---|---|---|
 | S6a, S7a | #1818 (s1471, S2-Build) | Live 30 Nov 22:35. Production acceptance A3–A8 is with S1-Feedback-Closure |
 | S6c helper line, FB-8A.04 intake order, `default_invalid` label | #1822 (s1472) | Live 1 Dec 00:33 |
 | S7c Clear history; v2 alternative groups | #1824 (s1475) | Live 1 Dec 01:39. Deployed UAT 46441812756: desktop 10/10, 412 px 11/11 |
 | Helper-line contrast (1.97:1 → at least 4.5:1); one search after the settings load; one miss line | #1827 (s1476, mocked-browser spec) | Live 1 Dec 03:05. Deployed UAT 46460912562 (run by hand at `993ed6b9`): desktop 10/10, 412 px 11/11 |
-| Search v2 screen; v2 Show more and unclear-word choices | #1822 (s1474); #1829 (s1477) open | Screen live and dormant until `portal.search_function_version` = `v2`. #1829 is open for S1-Build |
+| Search v2 screen; v2 Show more and unclear-word choices | #1822 (s1474); #1829 (s1477) | **Live** 1 Dec 04:07 (`c316c732`). Deployed UAT 46470204493: desktop 10/10, including the live helper-line contrast check; 412 px 11/11. Dormant until `portal.search_function_version` = `v2` |
 | S6c scrub; S7c functions | #1825 (s1482), #1820 (s1481), S2-Build | Live. The scrub reaches the embedding only through v2 |
-| Search v2 function | #1828 (s1483, S2-Build) | Open, labelled `live-dry-run`; rehearsal 46457053745 matched all 12 fixture oracles |
+| Search v2 function | #1828 (s1483, S2-Build; migration `20261209041000`) | **Live** 1 Dec 04:12 (`478aa392`); rehearsal 46457053745 matched all 12 fixture oracles. The setting is still `v1`; the switch is a Platform Admin setting change with a reason (D-PUX-5), then S1-Feedback-Closure acceptance (§18.5) |
 | FB-8A.05 and FB-8A.06 display rules | not claimed | Outside the authorised Phase 2A list; needs the Platform Admin's go-ahead |
 
 ## 15. Change log
@@ -694,3 +694,4 @@ Every new unit uses **synthetic data only** (P1). The fixture `acceptance_map` m
   - first Portal build: Pilot #1822 (s1472, s1473).
 - 1 Dec 2026, 00:55 AEDT, S1-Portal-UX-Search: #1822 live and accepted on desktop (Deployed UAT 46429871971); #1824 (S7c Clear history, v2 groups, s1473 at 412 px) opened; section 19.2 updated.
 - 1 Dec 2026, 03:25 AEDT, S1-Portal-UX-Search: #1824 and #1827 live and accepted at 1440 px and 412 px; #1829 opened (v2 paging, unclear-word choices); section 19.2 updated.
+- 1 Dec 2026, 04:36 AEDT, S1-Portal-UX-Search: #1829 live and accepted at 1440 px and 412 px; S2-Build's search v2 (#1828) live. Every Phase 2A Portal screen is now built and live. What remains is the Platform Admin's v2 switch and the independent acceptance.
