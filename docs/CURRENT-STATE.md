@@ -5,6 +5,22 @@
 - **Producer access:** capabilities 2, none usable (DOT `39013336` expired 29 Nov 13:56; s3-aer `dbaba454` revoked and expired). The Platform Admin chose (23:3x) a Platform Admin-only Producer access control on Data Delivery › Governed intake (list, issue with the token shown once, revoke) on the existing RPCs; S1-Build builds it next. No capability issued by S1.
 - **#1820 (S2-Build s1481, Portal S7c activity limit and Clear history, decision P2, Phase 2A):** merged with main and renumbered `20261206042000` → `20261207042000` (above #1821's `20261207030000`); pre-flight passes; s1481 and the governance guards (s42, s57, s120, s557, s616, s980) pass locally; test register regenerated.
 
+**S1-Build (earlier session), 30 Nov 2026 23:45 AEDT: handover notes for the new S1-Build session (Platform Admin 23:33: "Handover everything to new S1 build").** The new session's 23:40 entry above already holds #1821 live, D12-R1 and producer access; these are the remaining items from the earlier session.
+- **Scheduled tasks:** the earlier session's tasks are switched off, not deleted: overnight GDAM delivery `trig_017Qx2ULDtdbiH2JRFrziwgu`, s1394 pacing check `trig_01Lbr8uzsYGrMnBwNNwxrSie`, s1395 24 h check `trig_01D3UpyAXTDCuTpszbnYdDMK`. Their checks are now the new session's to run:
+  - **s1394 pacing**, after the Melbourne-midnight Firecrawl share reset: picker pacing; the first 20 minutes of course searches against the 30 Nov 08:40 hour (182 searches, 6 found); the s1402 rollup targets' natural runs.
+  - **s1395 24 h resource measurement**, due 10:05 AEDT 1 Dec, against the baseline in `docs/platform/2026-11-30-supabase-resource-optimisation-plan.md`. Then the next targets: `course_coverage_totals` (about 21.5 M writes a day), then phase 2b `course_attribute_coverage` (needs a per-provider last-built marker). Measure retained yield first.
+- **#1821 read-back:** asked of S1-ELR on #1293 (comment 7278626583). ACAP 103525C PTE 66 is `unverified`, held by the English bands gate for a person.
+- **Waiting on lanes:**
+  - S1-Feedback-Closure: the six outstanding retests and the FB-8A.01/02 rendered acceptance on the s1409 harness, plus the five missing case details for `tests/fixtures/portal/feedback-ready-cases.json`.
+  - UTS fee D-FB-4 (exact case 084256C) with the fee owner, and UTS ELR case by case with the ELR owner (writing-only minima stay held). Both on #1293 comment 7278266720.
+- **Still held for the Platform Admin:** Newcastle 0100479 quarantine; #1709 (developer notice); #1664 (S3-Scholarship evidence).
+- **Release notes:**
+  - The rehearsal `files=` input takes bare file names, not paths.
+  - A transient npm 404 in test-evidence clears with `rerun-failed-jobs`.
+  - Locally, s32 fails only on the missing Playwright browser.
+  - Data corrections follow the s1336/s1491 pattern; the English bands gate (`security.gate_english_bands_tg`) is never bypassed.
+  - S1-Build used s1491; the next free S1 spec is s1492 unless the new session has claimed it.
+
 **S1-Build, 30 Nov 2026 23:45 AEDT (PC-20261130-PRODUCER-CAPABILITY-PROOF; Platform Admin 23:05 ELR instruction): #1819 live; s1491 English corrections in release (Pilot #1821); producer capabilities reconciled.**
 - **#1819 (s1416) live:** head `20261206041000`; `security.gdam_scholarship_admit_v1` md5 `c41f7182`, four value checks read `security.gdam_value_unranged_v1` (a printed range is blanked, a discrete list is kept); the helper is closed to client roles. G3 75/48; locks 7,588; active cron 136 (the idle guard's known 136/137 pause and trial).
 - **s1491 (Pilot #1821, `20261207030000`):** S1-ELR's CDU 116327B correction (comment 7277899134) with the earlier packs (7266465592, 7251107888, 7248233799, including VU 115486F and UTS CAE). 7 guarded updates and 12 inserts on 11 courses; every held item stays held. ACAP 103525C PTE 66 has no section minima, so the English bands gate holds it as `unverified` for a person (not bypassed). Rehearsal 46417109008 passed and rolled back. After the merge, S1-ELR reads back the canonical rows and Website/Zoho.
