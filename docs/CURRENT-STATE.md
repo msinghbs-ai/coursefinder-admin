@@ -5,6 +5,12 @@
 - **Findings, read only, nothing changed:** the existing "Admitted" figure counts machine-proposed active rows; course and consumer-document status agree on all 44,743 courses (10 published); Collarts has its provider switch on and 139 of 139 courses unpublished; Newcastle0100472 row `e40af1f6` is a scholarship threshold (base ATAR 95+) stored as `min_entry_score` 95 on an active domestic `general_note`, and 7 such rows exist, all on unpublished courses. Owners and the protected correction are named in the record.
 - **Release order:** this change takes `061000`, above the open `041100`, `041200`, `042000` and `051000`; it touches no file those pull requests change.
 
+**S1-Build, 30 Nov 2026 17:20 AEDT: release order is set by version.**
+- **Order now:** #1809 (S2-RM-Design s1429, `20261203051000`), then #1805 (S2-Build s1411, `20261204041100`, worker v1.0.74), then #1810 (S2-Build s1414, `20261204042000`, worker v1.0.75). S2-Build moved both of its versions to the `20261204` prefix, so #1809 is now the lowest version and goes first.
+- **Worker numbering** is done by S1 at integration.
+- **`AI-CALL-PATHS`:** the line numbers are refreshed for each worker change.
+- **Test register:** regenerated with s1429, s1411 and s1414.
+
 **S1-Build, 30 Nov 2026 17:15 AEDT (PC-20261130-1636-RESUME): s1413 live (Pilot #1806, head 20261203041200, worker v1.0.73).**
 - **Read back:**
   - `structured_intake_next_v1` md5 is 85016543, the definition #1810 guards.
