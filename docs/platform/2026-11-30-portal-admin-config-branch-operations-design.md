@@ -1,10 +1,10 @@
 # StudySearch Portal: configuration and counsellor branch operations (detailed design)
 
-**Instruction:** PC-20261130-PORTAL-FEEDBACK-PLAN (SS-Programme-Control, 30 Nov 2026; canonical record Admin #1293 comment 7272912144). Platform Admin assignment to chat `SS-Portal-Admin-Config`, 30 Nov 2026 19:39 AEDT.
-**Chat:** `SS-Portal-Admin-Config` (Claude Code, Opus 5.5). Design only.
-**Status:** PROPOSED — for Platform Admin approval. Nothing in this document is built, migrated, deployed, scheduled or paid for.
+**Instruction:** PC-20261130-PORTAL-FEEDBACK-PLAN (SS-Programme-Control, 30 Nov 2026; Admin #1293 comment 7272912144), approved with final S1 naming as PC-20261130-PORTAL-FEEDBACK-AUTHORISED (Admin #1293 comment 7273226163). Platform Admin assignment to chat `S1-Portal-Admin-Config`, 30 Nov 2026 19:39 AEDT.
+**Chat:** `S1-Portal-Admin-Config` (Claude Code, Opus 5.5). Design only.
+**Status:** v1.1 DESIGN APPROVED — decisions D1–D10 recorded by the Platform Admin on 30 Nov 2026 (section 20). The Phase 2 implementation scope in section 24 is returned for one consolidated approval. Nothing in this document is built, migrated, deployed, scheduled or paid for.
 **Design authority:** this file (repository first, PC-20261129-REPO-DESIGN-AUTHORITY). Drive and M3 hold links only.
-**Coordinates with:** `SS-Portal-UX-Search` (Portal screens, search, PDF templates), `SS-Feedback-Closure` (acceptance coordination for the Feedback register), `S1-Build` (sole integration and release), `S2-Build` (Portal and feature build, Portal single writer).
+**Coordinates with:** `S1-Portal-UX-Search` (Portal screens, search, PDF templates), `S1-Feedback-Closure` (acceptance coordination for the Feedback register), `S1-Build` (sole integration and release), `S2-Build` (Portal and feature build, Portal single writer).
 **Feedback register items extended, not duplicated:** FB-8A.01 (time zone), FB-8A.02 (country quick-select), FB-4A.6-02 (issue reporting from the course record).
 
 ---
@@ -26,7 +26,7 @@ This design adds, on the existing Supabase backend and shared sign-in:
 9. **Reporter status, duplicate detection across reporters, owner routing, in-app resolution notices and stakeholder reporting**, all on the existing R1 and R3 contracts.
 10. **Admin screens** under the existing Users & roles page (Branches, Branch access) and Settings, with a role matrix, data and API contracts, row-level security and negative security tests.
 
-Everything is additive: no new authentication system, no second issue tracker, no new cron job or schedule, no spend, and no consumer API (G3) object touched. Ten decisions are needed from the Platform Admin (section 20). Delivery is split into eleven slices; two quick wins (the time zone label and the quick-select list) do not wait for the branch register (section 19).
+Everything is additive: no new authentication system, no second issue tracker, no new cron job or schedule, no spend, and no consumer API (G3) object touched. The Platform Admin decided D1–D10 on 30 Nov 2026 (section 20). Delivery is split into eleven slices: the S0 preflight first, then the time zone (S6a) and quick-select (S7a) quick wins, with the branch, branding and reporting slices prepared in parallel where dependencies allow (section 19). Section 24 is the Phase 2 scope for one consolidated approval.
 
 ## 2. What was read (evidence base)
 
@@ -169,7 +169,7 @@ New function `security.portal_principal_v1()` (SECURITY DEFINER, `search_path ''
 | Field | Meaning |
 |---|---|
 | `user_id`, `global_rank`, `global_role` | from `security.user_roles` and `security.roles` (active, unexpired) |
-| `access` | `none`, `viewer`, `counsellor`, `subagent`, `support` (see 6.5) |
+| `access` | `none`, `viewer`, `unassigned` (transition only, D2), `counsellor`, `subagent`, `support` (see 6.5) |
 | `memberships` | active, effective memberships with unit details |
 | `active_branch_id` | from `portal_user_prefs.active_branch_id` if still allowed, else the default membership, else null |
 | `allowed_branch_ids` | units covered by active memberships (`subtree` expanded), effectively active ones only |
@@ -186,13 +186,20 @@ New function `security.portal_principal_v1()` (SECURITY DEFINER, `search_path ''
 | `portal_subagent` | none | `none` |
 | Viewer (1) | any or none | `viewer` (browse only; membership only sets time zone and quick-select) |
 | Counsellor (2) | active `staff` membership | `counsellor` |
-| Counsellor (2) | none | `viewer` (and the Dashboard says "Ask your Platform Admin to add you to a branch") |
+| Counsellor (2) | none, during the transition window (D2) | `unassigned`: own proposals only, organisation branding only |
+| Counsellor (2) | none, after the window | `viewer` (and the Dashboard says "Ask your Platform Admin to add you to a branch") |
 | Curator (3) to PIM Operator (5) | active `staff` membership | `counsellor` |
-| Curator (3) to PIM Operator (5) | none | `viewer` (least privilege: Admin rank alone no longer grants Portal counsellor work) |
+| Curator (3) to PIM Operator (5) | none | `viewer` (least privilege: Admin rank alone no longer grants Portal counsellor work); during the D2 window, `unassigned` if they own a proposal |
 | Platform Admin (6) | none | `support`: reads every branch, can switch to any active branch for support, every switch and every write is audited and labelled "Platform Admin (support)" |
 | Platform Admin (6) | active `staff` membership | `counsellor` in that branch, plus `support` when chosen |
 
-**Transition (decision D2):** to avoid anyone losing access on release, every user who holds rank 2 or more on release day and has opened or saved anything in the Portal (`portal_activity`, `portal_proposals.owner_id`) is given a `staff` membership in the default branch (Melbourne HQ) with `granted_by` = the migration and reason "Transition from one-team Portal (s14xx)". The Platform Admin then corrects branches in Users & roles. The count is reported before and after.
+**Transition (decision D2, Platform Admin 30 Nov 2026: no blanket backfill):**
+
+1. **Preassign verified branches first.** Slice S2a ships the membership table, Admin Branch access and a **Portal access readiness** list before any enforcement. The list shows every user who holds rank 2 or more, or has Portal activity, or owns a proposal, with: role, proposals owned, last Portal use, branch assigned (verified by the Platform Admin) or *unresolved*. The Platform Admin assigns each person's real branch; nothing is guessed from email, name or activity.
+2. **Existing ownership is preserved.** `portal_proposals.owner_id` never changes. A proposal's `branch_id` is set only from its owner's **verified** default branch; an owner without one leaves it `null` (*branch unassigned*). No proposal is placed in a branch it cannot be shown to belong to.
+3. **Controlled arrangement for unresolved people, without expanding access.** When enforcement goes live (S2b), a person still unresolved gets the transitional access `unassigned`: they can open, edit and print **their own** proposals only and create new ones, which are also *branch unassigned*. They see no other person's proposal, cannot switch branch and are shown "Ask your Platform Admin to assign your branch" on every Portal page. The arrangement ends after `portal.transition_unassigned_days` (30): the person then has Viewer access until assigned. Every unresolved person is listed on the readiness list until resolved.
+4. **No incorrect branch branding.** A *branch unassigned* proposal is printed with the organisation-level branding and the counsellor's own work contact only, with no branch address, phone, logo variant or disclaimer addition. When the branch is later assigned, the counsellor is offered "Use current details" (a new version); earlier versions keep their snapshots.
+5. **Verify before and after.** S2b's rehearsal and its live read-back compute, for every user, the set of proposals they can read before and after. The release fails if any user can read a proposal after that they could not read before (no expansion); every reduction is listed on the readiness list for the Platform Admin to see. Counts of users by Portal access level before and after are recorded in the release evidence.
 
 ### 6.6 Default branch, switching and transfer
 
@@ -207,7 +214,7 @@ New function `security.portal_principal_v1()` (SECURITY DEFINER, `search_path ''
 |---|---|---|
 | Courses, providers, scholarships, entry requirements | Yes | Yes |
 | Study Square route labels, partner badges, internal provider notes | Yes | **No** (removed by the server from every `portal_*` response when `access = subagent`) |
-| Proposals | Per decision D1 (recommended: all proposals in allowed branches) | **Own proposals only** (`owner_id = auth.uid()`) |
+| Proposals | Every proposal in the branches they belong to (D1), enforced by the server | **Own proposals only** (`owner_id = auth.uid()`) |
 | Counsellor (internal) note on a proposal | Yes | Own proposals only |
 | Edit another person's proposal | Yes, within branch scope | No |
 | Transfer a proposal | Between branches they belong to | No |
@@ -223,16 +230,17 @@ Global defaults are existing-style settings rows (toolset `portal_brand`, new ro
 | Key | Kind | Global default (proposed) | Override at | Printed | Notes |
 |---|---|---|---|---|---|
 | `brand.display_name` | text ≤ 80 | "Study Square" | country, branch, partner agency | Header | |
-| `brand.logo` | asset | Study Square logo (content-addressed path) | country, partner agency | Header | Section 7.3 |
-| `brand.header_colour` | colour | `#CC2034` | none (D7) | Header bar | Fixed brand colours (mock-up v2) |
-| `brand.footer_colour` | colour | `#484445` | none (D7) | Footer bar | |
+| `brand.logo` | asset from the approved logo library | Study Square logo (content-addressed path) | country, branch, partner agency | Header | Variants only from the Platform Admin's approved library (section 7.3, D7) |
+| `brand.header_colour` | colour | `#CC2034` | none (D7: fixed corporate colours) | Header bar | |
+| `brand.footer_colour` | colour | `#484445` | none (D7: fixed corporate colours) | Footer bar | |
 | `pdf.header_tagline` | text ≤ 120 | "Study options prepared for you" | country, branch | Header | |
 | `pdf.footer_text` | text ≤ 300 | legal name and website | country, branch, partner agency | Footer | |
 | `pdf.registration_text` | text ≤ 200 | empty | country, partner agency | Footer | Local agent licence or registration line |
-| `pdf.disclaimer_standard` | text ≤ 1,200 | the Platform Admin's wording (mock-up v2 §1) | country | Every page | Legal wording may differ by office country |
-| `pdf.disclaimer_general_suffix` | text ≤ 300 | "No individual eligibility assessment has been performed for this general proposal." | country | Every page, general proposals | |
-| `pdf.disclaimer_personalised_suffix` | text ≤ 300 | "Assessments shown compare the profile with published requirements only; the provider makes the final decision." | country | Every page, personalised proposals | |
-| `pdf.contact_fields` | list | `["name","title","email","work_phone","office"]` | country, branch | Counsellor block | D9: mobile number not shown by default |
+| `pdf.disclaimer_standard` | text ≤ 1,200 | the Platform Admin's wording (mock-up v2 §1) | none (D7) | Every page | Never replaced at country or branch |
+| `pdf.disclaimer_addition` | text ≤ 600 | empty | country, branch, partner agency | Every page, after the standard wording | D7: approved local additions only; cannot remove or change the standard wording |
+| `pdf.disclaimer_general_suffix` | text ≤ 300 | "No individual eligibility assessment has been performed for this general proposal." | none | Every page, general proposals | |
+| `pdf.disclaimer_personalised_suffix` | text ≤ 300 | "Assessments shown compare the profile with published requirements only; the provider makes the final decision." | none | Every page, personalised proposals | |
+| `pdf.contact_fields` | list, from `name`, `title`, `email`, `work_phone`, `office`, `office_address`, `office_phone`, `office_email` | `["name","title","email","work_phone","office"]` | country, branch | Counsellor block | D9: work contact details only; no personal mobile number field exists |
 | `portal.default_theme` | text (one of `portal.themes`) | `studysquare` | country, branch | No | User may still change |
 | `portal.quick_select_student_countries` | list of ISO codes | the existing `portal.priority_source_countries` value | country, branch | No | Section 10 |
 | `portal.quick_select_destinations` | list of ISO codes | empty (= live order) | country, branch | No | Section 10 |
@@ -247,6 +255,7 @@ The counsellor block on a PDF is built at save time from: the proposal owner's n
 ### 7.3 Logos and brand assets
 
 - Private bucket `portal-branding` (no storage policies), written only by the edge function `portal-files` (section 12.2) with purpose `brand_asset`, Platform Admin only.
+- **Approved logo library (D7):** every uploaded logo is a row in `pipeline.portal_brand_assets` (`id`, `sha256`, `path`, `label`, `approved_by`, `approved_at`, `status` `approved` or `retired`). A `brand.logo` override can only name an approved asset; retiring an asset never changes a version that already printed it.
 - PNG, JPEG or WebP; SVG refused (script risk in a print context); at most `portal.brand_asset_max_bytes` (1 MB) and 2,000 px on the long side.
 - Path is content-addressed (`brand/<sha256>.<ext>`) and never overwritten, so a version snapshot that names a logo hash always prints the same logo.
 - The sheet loads logos through a short-lived signed link issued to a signed-in Portal user for a proposal they can read.
@@ -291,7 +300,7 @@ Insert-only (a trigger refuses update except setting `state` from `active` to `s
   "brand": {"display_name": "Study Square", "logo": {"sha256": "…", "path": "brand/….png"},
             "header_colour": "#CC2034", "footer_colour": "#484445"},
   "pdf": {"header_tagline": "…", "footer_text": "…", "registration_text": "…",
-          "disclaimer": {"standard": "…", "general_suffix": "…", "personalised_suffix": "…"},
+          "disclaimer": {"standard": "…", "addition": "…", "general_suffix": "…", "personalised_suffix": "…"},
           "contact_fields": ["name", "title", "email", "work_phone", "office"]},
   "counsellor": {"name": "…", "title": "…", "email": "…", "work_phone": "…", "office": "Kathmandu",
                  "membership_type": "staff", "agency": null},
@@ -304,7 +313,7 @@ Insert-only (a trigger refuses update except setting `state` from `active` to `s
 - `presentation_hash` is the md5 of the snapshot without `resolved_at`. An ordinary save keeps the previous version's snapshot when the hash of a freshly resolved snapshot is the same; when it differs, the editor shows "Branding or contact details have changed since this version" with **Use current details** (new version) or **Keep as saved** (no change). This mirrors the existing data-refresh choice; nothing changes on its own.
 - **Printing reads only the version's snapshot.** `ProposalSheet.jsx` takes header, footer, logo, contact block, disclaimer and the prepared-at time zone from `presentation`. A version with `{}` (saved before this release) prints exactly as today and is labelled "Prepared before branch branding" in the editor, never on the PDF.
 - **Sent stays sent.** Marking a version `sent` records which version was sent (existing `last_pdf_version`); that version's snapshot is never recomputed.
-- The PDF template choice (`pdf_template`, mock-up v2) is a property of the version and belongs to `SS-Portal-UX-Search`'s template work; it is stored beside `presentation` (not inside it) so the two lanes do not edit the same JSON.
+- The PDF template choice (`pdf_template`, mock-up v2) is a property of the version and belongs to `S1-Portal-UX-Search`'s template work; it is stored beside `presentation` (not inside it) so the two lanes do not edit the same JSON.
 
 ## 9. Time zones (item 5; FB-8A.01)
 
@@ -342,7 +351,7 @@ Effective display zone, first match wins:
 
 ### 9.5 Advisory "closed" checks on dates
 
-A Portal warning that an intake or deadline has passed (mock-up v2 board 4 "Before you export") must not show "closed" while it may still be open where the provider is. Recommended rule for `SS-Portal-UX-Search`: a provider date counts as passed only when it is earlier than today in the westernmost time zone of the destination country (or UTC−12 when the country spans many zones). This is a display rule; admission data is untouched.
+A Portal warning that an intake or deadline has passed (mock-up v2 board 4 "Before you export") must not show "closed" while it may still be open where the provider is. Recommended rule for `S1-Portal-UX-Search`: a provider date counts as passed only when it is earlier than today in the westernmost time zone of the destination country (or UTC−12 when the country spans many zones). This is a display rule; admission data is untouched.
 
 ### 9.6 Daylight saving fixtures (computed from the IANA database)
 
@@ -353,6 +362,9 @@ A Portal warning that an intake or deadline has passed (mock-up v2 board 4 "Befo
 | `Asia/Kolkata` | none, UTC+05:30 | |
 | `Pacific/Auckland` | 5 Apr 2026; 27 Sep 2026; 4 Apr 2027; 26 Sep 2027 | |
 | `America/Toronto` | 8 Mar 2026; 1 Nov 2026; 14 Mar 2027; 7 Nov 2027 | |
+| `Australia/Adelaide` (half-hour with DST) | 5 Apr 2026 03:00 → 02:00 (UTC+10:30 → +09:30); 4 Oct 2026 02:00 → 03:00; 4 Apr 2027; 3 Oct 2027 | 2026-11-30T03:59Z shows 2:29 pm ACDT |
+| `Australia/Eucla` (quarter-hour, no DST) | none, UTC+08:45 | 2026-11-30T03:59Z shows 12:44 pm |
+| `Pacific/Chatham` (quarter-hour with DST) | 5 Apr 2026 03:45 → 02:45 (UTC+13:45 → +12:45); 27 Sep 2026 02:45 → 03:45; 4 Apr 2027; 26 Sep 2027 | 2026-11-30T03:59Z shows 5:44 pm |
 | any | date-only `2027-02-24` | shows 24 Feb 2027 in every zone, including UTC−12 and UTC+14 |
 
 ## 10. Country quick-select and Portal preferences (item 6; FB-8A.02)
@@ -365,7 +377,8 @@ A Portal warning that an intake or deadline has passed (mock-up v2 board 4 "Befo
 - A listed code that the live list does not hold is ignored, never shown (existing `orderMarkets` rule kept).
 - "Show all" always lists every live country A to Z after the quick-select row.
 - Personal preferences (new nullable columns on `portal_user_prefs`): `timezone`, `active_branch_id`, `pinned_student_countries text[]`, `pinned_destinations text[]`. Theme stays as it is. Card or list view stays a browser preference.
-- **FB-8A.02 note for `SS-Portal-UX-Search`:** Nepal is already in the global student-country setting, so the reported row is either a list that does not read the setting or the destination row. The screen is confirmed first; this design supplies the per-office list either way.
+- **FB-8A.02 cause (confirmed by `S1-Portal-UX-Search` from the reporter's screenshots, their design §16):** the Course details "Student's country of education" select moves priority countries to the top and removes them from their A to Z place (s1222 `orderMarkets`), so a counsellor scrolling to N does not find Nepal. Rule from here: the quick-select row shows the resolved list, and **every country also keeps its A to Z place** in the full list.
+- **FB-8A.01 screen (confirmed, their §16):** the Dashboard greeting and date (`lib/roles.js`, `screens/Dashboard.jsx`) use Melbourne time; S6a covers them with every other instant.
 
 ## 11. Structured Portal issue reporting (item 7; FB-4A.6-02)
 
@@ -386,7 +399,7 @@ A Portal warning that an intake or deadline has passed (mock-up v2 board 4 "Befo
 | `routed_owner`, `routing_rule_key`, `routed_at` | text, text, timestamptz | section 13.3 |
 | `dedupe_key`, `duplicate_of` | text, uuid | section 13.2 |
 | `integration_issue_id` | bigint | link to `pipeline.integration_issues` when promoted |
-| `external_ref` | text | Feedback register Tracking ID (e.g. `FB-8A.01`) when a register item is linked (SS-Feedback-Closure) |
+| `external_ref` | text | Feedback register Tracking ID (e.g. `FB-8A.01`) when a register item is linked (S1-Feedback-Closure) |
 
 `pipeline.counsellor_feedback_categories` gains `report_kind` (existing rows become `data`) and new rows: `screen_layout` "Layout or display", `screen_wording` "Wording or label", `search_results` "Search results", `search_filter` "A filter was not applied", `proposal_editing` "Proposal editing", `proposal_pdf` "Proposal PDF", `access` "I can't open or do something", `performance` "Slow or not loading", `date_time` "Date or time looks wrong". Categories stay rows (s930).
 
@@ -394,7 +407,7 @@ A Portal warning that an intake or deadline has passed (mock-up v2 board 4 "Befo
 
 `public.counsellor_feedback_submit_v1(p_args)` keeps its signature and R1 behaviour and accepts the new optional keys. Authorisation: `origin = 'admin'` keeps the rank 2 check; `origin = 'portal'` uses the Portal principal (`counsellor`, `subagent` or `support`), so subagents can report. Viewers stay unable to report (unchanged R1 rule) unless the Platform Admin decides otherwise.
 
-### 11.3 Entry points (screens owned by `SS-Portal-UX-Search` and the R2 owner)
+### 11.3 Entry points (screens owned by `S1-Portal-UX-Search` and the R2 owner)
 
 - Course details drawer: "Report a data issue" (kind `data`, field preselected when opened from a field).
 - Portal header (every screen): "Report a problem" (kind chosen in the form; route and context filled in).
@@ -407,7 +420,7 @@ A Portal warning that an intake or deadline has passed (mock-up v2 board 4 "Befo
 
 - Private bucket `feedback-attachments`: `public = false`, no storage policies (so no signed-in user can read or write it directly), `file_size_limit` 5 MB (bucket ceiling; the setting below is lower), allowed types `image/png`, `image/jpeg`, `image/webp`.
 - Immutable path: `feedback/<yyyy>/<mm>/<feedback_id>/<sha256>.<ext>`.
-- New table `pipeline.counsellor_feedback_attachments`: `id`, `feedback_id`, `storage_path`, `sha256`, `bytes`, `mime`, `width`, `height`, `uploaded_by`, `uploaded_at`, `redaction` (`client_redacted`, `client_none`, `operator_redacted`), `state` (`available`, `withheld`, `replaced`, `purged`), `withheld_by/at/reason`, `replaced_by`, `retention_until`, `purged_at`, `purged_by`, `purge_reason`. Rows are never deleted; purging removes the stored object only.
+- New table `pipeline.counsellor_feedback_attachments`: `id`, `feedback_id`, `storage_path`, `sha256`, `bytes`, `mime`, `width`, `height`, `uploaded_by`, `uploaded_at`, `redaction` (`client_redacted`, `client_none`, `operator_redacted`), `state` (`available`, `withheld`, `replaced`, `purged`), `withheld_by/at/reason`, `replaced_by`, `retention_until`, `retention_hold`, `hold_reason`, `hold_by`, `hold_at`, `purged_at`, `purged_by`, `purge_reason`. Rows are never deleted; purging removes the stored object only.
 
 ### 12.2 One edge function, `portal-files`
 
@@ -419,14 +432,17 @@ Follows the `dot-intake` pattern (s1344): verifies the caller's JWT, calls a SEC
 | `view` | the reporter (own); Curator (3) and above for triage; Platform Admin for withheld items | issues a signed link valid `feedback.attach_url_ttl_seconds` (120); `cache-control: no-store`; every issue logged |
 | `withhold` | Curator and above | hides it from everyone except Platform Admin at once, with a reason |
 | `replace` | Curator and above | uploads an operator-redacted copy (same checks); the original becomes `replaced` and is due for purge |
-| `purge` | Platform Admin | removes the stored object; keeps the row and hash; reason required |
+| `purge` | Platform Admin | only when `retention_until` has passed or a privacy request is recorded, and never under `retention_hold`; removes the stored object; keeps the row, hash and audit; reason required |
+| `hold` | Platform Admin | sets or lifts `retention_hold` with a reason |
 
 ### 12.3 Redaction and privacy
 
 - **Before upload (client):** the screenshot opens in a small editor that draws solid black boxes and then re-draws the whole image onto a new canvas and exports PNG or WebP. This flattens the boxes into the pixels (nothing underneath survives) and drops all file metadata. The form asks the reporter to cover student names, references, emails and phone numbers, and will not send until the box "I have covered any personal details" is ticked.
 - **No automatic text recognition** (no AI spend). The server refuses metadata it can see; it cannot see names in pixels, which is why the reporter confirmation and operator withholding exist.
 - **Who sees what:** a reporter sees only their own attachments; another reporter of a duplicate never sees them; subagents only their own; Viewers none.
-- **Retention:** `retention_until` = report closed + `feedback.attach_retention_days` (180). Until decision D6 is made, due items are listed on the Layer 4 Reported data issues view with a Platform Admin **Purge due attachments** action (bulk, reason, count shown before and after). Automatic purge through the existing `housekeeping-daily` job is a separate, destructive decision; no schedule is added by this design.
+- **Retention (D6):** `retention_until` = the report's **verified** closure (stage `fixed` or `not_changed` reached through verification or a recorded decision) + `feedback.attach_retention_days` (180), subject to privacy requirements. Due items are listed on the Layer 4 Reported data issues view with a Platform Admin **Purge due attachments** action: manual, bulk, reason required, count shown before and after, every purge audited. **No automatic purge** and no schedule.
+- **Retention hold:** `retention_hold` (boolean), `hold_reason`, `hold_by`, `hold_at` on the attachment. A held attachment is never offered for purge and the purge action refuses it (privacy investigation, complaint, legal request). Only a Platform Admin sets or lifts a hold, with a reason.
+- **Records kept:** purging removes the stored image only. The report, its timeline, the attachment row (hash, size, type, who uploaded, who viewed) and every audit entry are kept.
 - **Privacy request:** a Platform Admin can purge a report's attachments at once.
 
 ### 12.4 Audit
@@ -450,7 +466,7 @@ Reuses R1 unchanged: stages `received`, `investigating`, `awaiting_input`, `awai
 
 - New data table `pipeline.report_routing_rules`: `rule_key`, `report_kind`, `category` (or null), `field_family` (or null), `origin` (or null), `owner_label` (plain label shown to reporters, e.g. "Portal team"), `owner_lane` (e.g. `S1-API-Frontend-Delivery`, `S2-Build`, `S1-ELR`, `S2-AER`, `S1-Data-Gaps`, `S1-Scholarship-Claude`), `default_severity`, `sort`, `active`. Most specific match wins.
 - Routing runs at submit and again when triage changes the kind or field. It never assigns a person.
-- Initial rules (data, editable on the Layer 4 view by Pipeline Operator and above): fees → fee lanes; English → `S1-ELR`; academic entry → `S2-AER`; intakes, campus, course link → `S1-Data-Gaps`; scholarship → `S1-Scholarship-Claude`; screen, search, proposal, date_time → Portal team (`SS-Portal-UX-Search` design, `S2-Build` build); access → Platform Admin; performance → `S1-Build`.
+- Initial rules (data, editable on the Layer 4 view by Pipeline Operator and above): fees → fee lanes; English → `S1-ELR`; academic entry → `S2-AER`; intakes, campus, course link → `S1-Data-Gaps`; scholarship → `S1-Scholarship-Claude`; screen, search, proposal, date_time → Portal team (`S1-Portal-UX-Search` design, `S2-Build` build); access → Platform Admin; performance → `S1-Build`.
 
 ### 13.4 Promotion to engineering
 
@@ -458,11 +474,11 @@ Layer 4 action **Log engineering defect** (Curator and above) calls the existing
 
 ### 13.5 Notifications
 
-In-app only in release 1 (decision D5): the R1 unread state, a My reports badge in the Portal menu and a Dashboard card "2 of your reports were updated". No email, push, polling job or new channel. A daily email digest would use the existing Resend sender and is a separate decision because it is external communication.
+In-app only initially (decision D5): the R1 unread state, a My reports badge in the Portal menu and a Dashboard card "2 of your reports were updated". No email, push, polling job or new channel. A daily email digest would use the existing Resend sender and is a separate decision because it is external communication.
 
 ### 13.6 Stakeholder reporting
 
-`public.admin_reported_issues_v1` (R3) gains `mode: 'summary'` with counts by kind, origin, office country, branch, owner lane, severity, stage and age band (0–2, 3–7, 8–30, 30+ days), duplicates folded, median time to fix, reopened count, and the list of items past `reports.sla_days` by severity (P0 2, P1 7, P2 30, P3 none). It is shown on the existing Layer 4 Reported data issues view and exported as CSV from that view. `SS-Feedback-Closure` reads it (and `external_ref`) to update the Feedback register; no runtime Drive access is added (AOM learning mandate rule 8).
+`public.admin_reported_issues_v1` (R3) gains `mode: 'summary'` with counts by kind, origin, office country, branch, owner lane, severity, stage and age band (0–2, 3–7, 8–30, 30+ days), duplicates folded, median time to fix, reopened count, and the list of items past `reports.sla_days` by severity (P0 2, P1 7, P2 30, P3 none). It is shown on the existing Layer 4 Reported data issues view and exported as CSV from that view. `S1-Feedback-Closure` reads it (and `external_ref`) to update the Feedback register; no runtime Drive access is added (AOM learning mandate rule 8).
 
 ## 14. Admin Settings UI (item 10)
 
@@ -472,12 +488,13 @@ Interactive mock-up: published Design canvas "StudySearch — Portal configurati
 |---|---|---|---|
 | Users & roles › **Branches** (new tab) | `#users-roles?tab=branches` | Platform Admin (Pipeline Operator and above read-only) | Tree of organisation, country offices, branches and partner agencies with status, city, time zone, member count; **+ Add country office**, **+ Add branch**; filter by status and country |
 | Branch drawer | same tab | Platform Admin | Tabs: **Details** (fields of 5.2), **Contact**, **Branding & PDF** (every key with its value, where it comes from, Override or Clear, live PDF header and footer preview for General and Personalised), **Portal preferences** (quick-select lists, default theme), **Members**, **History** (every change with who, when, reason) |
+| Users & roles › Branches › **Portal access readiness** (D2) | `#users-roles?tab=branches&view=readiness` | Platform Admin | Every person affected by enforcement: role, proposals owned, last Portal use, verified branch or *unresolved*, days left in the transition window, and after S2b the before/after access difference; **Assign branch** inline |
 | Users & roles › user drawer › **Branch access** (new section) | `#users-roles` | Platform Admin | Memberships with type, branch role, scope, default, valid to; **Add branch access**; **End access** (reason); warning when a subagent has no end date or a staff counsellor has no branch |
 | Create user wizard | existing | Platform Admin | New optional step "Branch access" after the role step |
 | Settings › Portal branding defaults | `#environment` (existing register, section "Portal branding") | Platform Admin | The global default rows (toolset `portal_brand`) with reason and audit, as every setting |
 | Layer 4 › Reported data issues (R3, extended) | existing | Curator and above | Kind and origin chips, owner, duplicates "+4", attachments (view, withhold, replace), Log engineering defect, routing rules editor (Pipeline Operator and above), summary and CSV |
 
-Portal (screens owned by `SS-Portal-UX-Search`, shown in the canvas for context): branch picker in the header, "Times shown in … · Change", Report a problem with the screenshot editor, My reports with status and duplicate notice.
+Portal (screens owned by `S1-Portal-UX-Search`, shown in the canvas for context): branch picker in the header, "Times shown in … · Change", Report a problem with the screenshot editor, My reports with status and duplicate notice.
 
 ### 14.1 Field definitions (Branch drawer › Details)
 
@@ -513,7 +530,9 @@ Portal (screens owned by `SS-Portal-UX-Search`, shown in the canvas for context)
 | Edit routing rules | – | – | – | – | – | ✓ | ✓ | ✓ |
 | Purge attachments | – | – | – | – | – | – | – | ✓ |
 | Read org units | own branches | own branches | own unit | own branches | ✓ | ✓ | ✓ | ✓ |
-| Edit org units, memberships, overrides, brand assets | – | – | – | D4 | – | – | – | ✓ |
+| Edit org units, memberships, overrides, brand assets | – | – | – | – (D4) | – | – | – | ✓ |
+
+A person in the transitional `unassigned` state (D2) has the Counsellor column's rights for **their own proposals only**, cannot switch branch or transfer, and prints with organisation branding only.
 
 ## 16. Data and API contracts
 
@@ -544,16 +563,18 @@ All functions: one `p_args jsonb` (except where noted), SECURITY DEFINER, `set s
 | `public.admin_org_unit_save_v1` | Platform Admin | fields of 5.2 plus `reason` | the saved unit |
 | `public.admin_portal_memberships_v1` | Platform Admin | `{user_id}` or `{unit_id}` | memberships |
 | `public.admin_portal_membership_save_v1` | Platform Admin | `{id?, user_id, unit_id, membership_type, branch_role, scope, is_default, valid_from, valid_to, reason}` | the row; ending = `{id, end: true, reason}` |
+| `public.admin_portal_readiness_v1` | Platform Admin | `{filter: 'unresolved'|'all'}` | rows of the readiness list (D2) with before/after readable-proposal counts once S2b has run |
 | `public.admin_portal_config_v1` | Platform Admin | `{unit_id}` | resolved values with source and override history |
 | `public.admin_portal_config_set_v1` | Platform Admin | `{unit_id, key, value | null, reason}` | new resolved value |
 | `public.admin_portal_config_preview_v1` | Platform Admin | `{unit_id, mode:'general'|'personalised'}` | a presentation snapshot built with sample counsellor data, for the drawer preview |
 | `public.admin_reported_issues_v1` (extended) | Curator and above | adds `mode:'summary'`, filters `kind`, `office_country`, `branch_id`, `owner_lane`, `severity` | section 13.6 |
 | `public.admin_report_routing_rules_v1` / `_save_v1` | read Curator, write Pipeline Operator | rule rows | |
 | `public.admin_report_promote_v1` | Curator and above | `{report_id, severity, note}` | `{integration_issue_ref}` |
+| `public.admin_brand_assets_v1` / `_approve_v1` / `_retire_v1` | Platform Admin | asset id, label, reason | the approved logo library (D7) |
 
 ### 16.3 Settings (G2, all with label, help, range, unit, `used_by`, reason)
 
-`portal.default_timezone` (text, IANA), `portal.subagent_membership_max_days` (365, 1–730), `portal.proposal_visibility` (`allowed_branches` | `all_counsellors`, per D1), `portal.quick_select_max` (8, 3–20), `portal.brand_asset_max_bytes` (1,048,576), `feedback.context_max_kb` (8), `feedback.dedupe_window_days` (30), `feedback.attach_on` (1), `feedback.attach_max_files` (3, 0–5), `feedback.attach_max_bytes` (2,097,152), `feedback.attach_max_px` (4096), `feedback.attach_daily_max_per_user` (20), `feedback.attach_url_ttl_seconds` (120, 30–600), `feedback.attach_retention_days` (180), `reports.reopen_window_days` (14), `reports.sla_days` (list by severity), plus the `portal_brand` default rows of 7.1.
+`portal.default_timezone` (text, IANA), `portal.subagent_membership_max_days` (365, 1–730), `portal.transition_unassigned_days` (30, 0–90; D2), `portal.quick_select_max` (8, 3–20), `portal.brand_asset_max_bytes` (1,048,576), `feedback.context_max_kb` (8), `feedback.dedupe_window_days` (30), `feedback.attach_on` (1), `feedback.attach_max_files` (3, 0–5), `feedback.attach_max_bytes` (2,097,152), `feedback.attach_max_px` (4096), `feedback.attach_daily_max_per_user` (20), `feedback.attach_url_ttl_seconds` (120, 30–600), `feedback.attach_retention_days` (180), `reports.reopen_window_days` (14), `reports.sla_days` (list by severity), plus the `portal_brand` default rows of 7.1.
 
 ## 17. Row-level security and access model
 
@@ -603,49 +624,66 @@ Each is a spec with a `// Guards:` line naming this design (section number) and 
 | N28 | Time zone `Mars/Olympus` or `+05:45` | `22023` |
 | N29 | Date-only `2027-02-24` rendered in `Pacific/Kiritimati` and `Etc/GMT+12` | shows 24 Feb 2027 in both |
 | N30 | G3 check after every migration of every slice | 75/48, no drift |
+| N31 | (D2) For every user, proposals readable after S2b ⊆ proposals readable before | release fails on any addition; reductions listed |
+| N32 | (D2) `unassigned` user opens, saves or prints a colleague's proposal | `P0002` |
+| N33 | (D2) `unassigned` user calls `portal_branch_switch_v1` or `portal_proposal_transfer_v1` | `42501` |
+| N34 | (D2) A *branch unassigned* proposal is printed | organisation branding only: no branch address, phone, logo variant or disclaimer addition in the snapshot |
+| N35 | (D2) Transition window passed (`portal.transition_unassigned_days`) | access drops to `viewer`; own proposals no longer editable until assigned |
+| N36 | (D2) Backfill sets `branch_id` from anything but a verified default membership | none: every non-null `branch_id` matches its owner's verified default at backfill time |
+| N37 | (D7) Override `pdf.disclaimer_standard`, `brand.header_colour` or `brand.footer_colour` at any unit | `22023` |
+| N38 | (D7) `brand.logo` override naming an asset not in the approved library, or a retired one | `22023` |
+| N39 | (D7) `pdf.disclaimer_addition` set | printed after the unchanged standard wording; standard text byte-equal to the global setting |
+| N40 | (D6) Purge an attachment before `retention_until` without a recorded privacy request | refused |
+| N41 | (D6) Purge an attachment under `retention_hold` | refused, also for a Platform Admin, until the hold is lifted with a reason |
+| N42 | (D6) After purge | report, timeline, attachment row, hash and audit entries still present; storage object gone |
+| N43 | (D9) Any attempt to add `mobile` to `pdf.contact_fields` | `22023` (not an allowed field) |
+| N44 | (D8) A version printed again after the branch time zone changes | prepared-at time zone and label from the version snapshot, unchanged |
 
 ## 19. Delivery slices, owners, dependencies and acceptance
 
-Owners follow PC-20261129-PARALLEL-RESET: `S2-Build` builds complete features (database and `portal/`, Portal single writer); Admin screens by `S2-Build` or `S1-API-Frontend-Delivery` as Programme Control assigns; `S1-Build` integrates, rehearses, releases and regenerates registers; this chat owns the design and writes acceptance; `SS-Portal-UX-Search` owns Portal screen design and the PDF templates; `SS-Feedback-Closure` coordinates acceptance against the Feedback register. Spec and migration numbers are claimed by the building lane from S1-Build at build time (requested block in section 21).
+Owners follow PC-20261129-PARALLEL-RESET: `S2-Build` builds complete features (database and `portal/`, Portal single writer); Admin screens by `S2-Build` or `S1-API-Frontend-Delivery` as Programme Control assigns; `S1-Build` integrates, rehearses, releases and regenerates registers; this chat owns the design and writes acceptance; `S1-Portal-UX-Search` owns Portal screen design and the PDF templates; `S1-Feedback-Closure` coordinates acceptance against the Feedback register. Spec and migration numbers are claimed by the building lane from S1-Build at build time (requested block in section 21).
 
 | Slice | Scope | Owner | Depends on | Acceptance (production, signed-in, desktop 1440 px and phone 412 px measured) | Est. hours |
 |---|---|---|---|---|---|
 | **S0** Live baseline | Read-only checks of section 23 through the existing live-dry-run workflow | S1-Build | – | Every check answered and recorded; any live-only object found is logged as a governance gap | 2–4 |
-| **S6a** Time zone quick win (FB-8A.01) | `portal_user_prefs.timezone`, `portal.default_timezone`, `portal_timezones_v1`, `portal_context_v1` (time zone part only), one `instantText` helper replacing the four hard-coded zones, labels, DST fixtures | S2-Build (design: this chat; screens: SS-Portal-UX-Search) | – | A Nepal user who sets `Asia/Kathmandu` sees 9:44 am for 03:59Z with the label; date-only values unchanged in all zones; Melbourne DST fixtures pass; guard spec refuses IANA names in `portal/src` | 12–18 |
-| **S7a** Quick-select quick win (FB-8A.02) | Confirm the screen; apply `portal.priority_source_countries` on every student-country list; personal pins | S2-Build with SS-Portal-UX-Search | – | Nepal appears in the reported row on the reported screen; Show all keeps every live country | 4–8 |
+| **S6a** Time zone quick win (FB-8A.01) | `portal_user_prefs.timezone`, `portal.default_timezone`, `portal_timezones_v1`, `portal_context_v1` (time zone part only), one `instantText` helper replacing the four hard-coded zones, labels, DST fixtures | S2-Build (design: this chat; screens: S1-Portal-UX-Search) | – | A Nepal user who sets `Asia/Kathmandu` sees 9:44 am for 03:59Z with the label, and the Dashboard greeting and date in Kathmandu time; date-only values unchanged in all zones; every §9.6 daylight saving, half-hour and quarter-hour fixture passes; guard spec refuses IANA names in `portal/src`; S1-Portal-UX-Search fixture units for 8A.01 pass | 12–18 |
+| **S7a** Quick-select quick win (FB-8A.02) | Quick-select row from `portal.priority_source_countries` on every student-country list, with every country also kept in its A to Z place; personal pins | S2-Build with S1-Portal-UX-Search | – | On Course details, Nepal is in the quick-select row and in its A to Z place; Show all keeps every live country; S1-Portal-UX-Search fixture unit U-8A02 passes | 4–8 |
 | **S1** Branch register | `portal_org_units`, effective status, Admin Branches tab and drawer (Details, Contact, History), seed root organisation and one Australia office and Melbourne HQ only (other offices entered by the Platform Admin) | S2-Build | S0 | Platform Admin creates a Nepal office and a Kathmandu branch with `Asia/Kathmandu` in the live UI; history shows the change with reason; N13, N28 pass | 24–36 |
-| **S2** Membership and principal | `portal_memberships`, `portal_subagent` role, `portal_principal_v1`, `portal_require_v1`, all `portal_*` functions moved to it, `portal_context_v1` full, branch switch, Users & roles Branch access and wizard step, transition backfill (D2) | S2-Build; S1-Build reviews the shared security change | S1 | Before and after counts of users with Portal counsellor access equal (transition); N1–N4, N8, N9, N11, N12 pass; a test subagent signs in and sees only Portal | 32–48 |
-| **S3** Proposal branch scope | `branch_id` on proposals and versions, backfill, visibility setting (D1), transfer, subagent own-only, internal labels removed for subagents | S2-Build | S2 | N5–N7, N10 pass; existing proposals all have a branch; Proposals list filters by branch | 20–30 |
-| **S4** Configuration and branding | `portal_config_keys`, `portal_config_overrides`, resolver, `portal_brand` defaults, Branding & PDF and Portal preferences tabs with preview, `portal-branding` bucket and `portal-files` brand action | S2-Build | S1 | Country override and branch override shown with the right source; clearing returns to inherited; N14, N15, N16 pass | 28–40 |
-| **S5** Snapshots and branded PDF | presentation snapshot on save, outdated notice, sheet reads snapshot only, header, footer, logo, contact block, disclaimer on every page, prepared-at time zone | S2-Build with SS-Portal-UX-Search (templates) | S3, S4, S6a | N17 passes; a General and a Personalised PDF from a Kathmandu branch print the Nepal disclaimer and branch contacts; a version saved before the change prints as before | 24–36 |
-| **S6b** Branch time zones | branch, office and organisation levels in the resolution order | S2-Build | S1, S6a | A user with no personal zone in the Kathmandu branch sees Kathmandu time | 4–6 |
+| **S2a** Membership and readiness (no enforcement) | `portal_memberships`, `portal_subagent` role, Users & roles Branch access and wizard step, Portal access readiness list | S2-Build | S1 | Platform Admin preassigns verified branches in the live UI; the readiness list shows every affected user with assigned or unresolved; no Portal behaviour changes | 16–24 |
+| **S2b** Enforcement and transition | `portal_principal_v1`, `portal_require_v1`, every `portal_*` function moved to it, `portal_context_v1` full, branch switch, `unassigned` transitional access (D2) | S2-Build; S1-Build reviews the shared security change | S2a, readiness list reviewed by the Platform Admin | N1–N4, N8, N9, N11, N12, N31–N33, N35 pass in the rolled-back rehearsal and on live; before/after access evidence recorded; a test subagent signs in and sees only the Portal | 24–36 |
+| **S3** Proposal branch scope | `branch_id` on proposals and versions from verified default branches only (D2), branch-based visibility (D1), transfer, subagent own-only, internal labels removed for subagents | S2-Build | S2b | N5–N7, N10, N36 pass; every proposal has a verified branch or is *branch unassigned*; Proposals list filters by branch | 20–30 |
+| **S4** Configuration and branding | `portal_config_keys`, `portal_config_overrides`, resolver, `portal_brand` defaults, approved logo library, Branding & PDF and Portal preferences tabs with preview, `portal-branding` bucket and `portal-files` brand action | S2-Build | S1 | Country and branch overrides shown with the right source; clearing returns to inherited; N14–N16, N37–N39, N43 pass | 28–40 |
+| **S5** Snapshots and branded PDF | presentation snapshot on save, outdated notice, sheet reads snapshot only, header, footer, logo, contact block, disclaimer on every page, prepared-at time zone | S2-Build with S1-Portal-UX-Search (templates) | S3, S4, S6a | N17, N34, N44 pass; a General and a Personalised PDF from a Kathmandu branch print the standard disclaimer plus the Nepal addition and the branch contacts; a version saved before the change prints as before | 24–36 |
+| **S6b** Branch time zones | branch, office and organisation levels in the resolution order; issued versions keep their snapshot zone (D8) | S2-Build | S1, S6a | A user with no personal zone in the Kathmandu branch sees Kathmandu time | 4–6 |
 | **S7b** Office quick-select | country office and branch overrides for both lists | S2-Build | S4, S7a | Kathmandu branch shows NP, IN first; a Melbourne branch shows its own list | 4–8 |
-| **S8** Structured reporting | columns, categories, submit extension, dedupe across reporters, routing rules, promotion, stakeholder summary, `external_ref`; Portal Report a problem and My reports (R2 Portal) | S2-Build (backend), R2 owner / SS-Portal-UX-Search (screens) | R1, R3 live (they are) | A Portal screen report without a course is accepted, routed and visible in Layer 4; a second reporter's same problem becomes a duplicate; promotion creates or links one IQ; N27 passes; FB-4A.6-02 accepted by SS-Feedback-Closure | 36–52 |
-| **S9** Attachments | bucket, attachments table, `portal-files` feedback actions, redaction editor, triage viewer, withhold, replace, purge, audit | S2-Build; S1-Build reviews the edge function | S8 | N18–N26 pass; a redacted screenshot uploaded from a phone at 412 px is viewable by the reporter and a Curator only, each view logged | 32–44 |
-| **S10** Notifications and reporting | in-app badges and Dashboard card, SLA list, CSV, register linkage | S2-Build with SS-Feedback-Closure | S8 | A fixed report shows as unread to every reporter of it and its duplicates; summary figures equal a hand count on the live data | 12–18 |
-| | | | | **Total** | **234–348** |
+| **S8** Structured reporting | columns, categories, submit extension, dedupe across reporters, routing rules, promotion, stakeholder summary, `external_ref`; Portal Report a problem and My reports (R2 Portal) | S2-Build (backend), R2 owner / S1-Portal-UX-Search (screens) | R1, R3 live (they are) | A Portal screen report without a course is accepted, routed and visible in Layer 4; a second reporter's same problem becomes a duplicate; promotion creates or links one IQ; N27 passes; FB-4A.6-02 accepted by S1-Feedback-Closure | 36–52 |
+| **S9** Attachments | bucket, attachments table, `portal-files` feedback actions, redaction editor, triage viewer, withhold, replace, purge, audit | S2-Build; S1-Build reviews the edge function | S8 | N18–N26, N40–N42 pass; a redacted screenshot uploaded from a phone at 412 px is viewable by the reporter and a Curator only, each view logged; a held attachment cannot be purged | 32–44 |
+| **S10** Notifications and reporting | in-app badges and Dashboard card, SLA list, CSV, register linkage | S2-Build with S1-Feedback-Closure | S8 | A fixed report shows as unread to every reporter of it and its duplicates; summary figures equal a hand count on the live data | 12–18 |
+| | | | | **Total** | **242–360** |
 
 Every slice also: migration pre-flight and rolled-back rehearsal; consumer API guard; documents updated in the same release (this design's as-built section, UI map, role guides, SOP mirror, test register, component register, CURRENT-STATE); immediate live activation (no shadow) unless a decision says otherwise; autonomous production UAT per AOM.
 
-## 20. Decisions required (Platform Admin)
+## 20. Decisions (Platform Admin, 30 Nov 2026)
 
-| ID | Decision | Options (recommended first) | Why it matters |
-|---|---|---|---|
-| D1 | Proposal visibility once branches exist | **A. Counsellors see every proposal in the branches they belong to** · B. Keep "every counsellor sees every proposal" (setting `all_counsellors`) · C. Own proposals only | Replaces the 25 Nov one-team rule; subagents are own-only in every option |
-| D2 | Transition on release | **A. Give every current Portal counsellor a staff membership in Melbourne HQ, then correct** · B. No backfill; Platform Admin assigns everyone before release | A avoids anyone losing access on release day |
-| D3 | Subagents | **A. Rank-0 `portal_subagent` role plus a dated subagent membership; own proposals only; no internal labels** · B. Subagents as Counsellors (rank 2) with a membership flag | B would also open Admin's counsellor screens |
-| D4 | Who edits branch details and branding | **A. Platform Admin only (release 1)** · B. Branch leads may edit their own branch's contact details | Least privilege first; delegation can follow |
-| D5 | Report notifications | **A. In-app only** · B. Also a daily email digest through Resend | B is external communication |
-| D6 | Screenshot retention | **A. 180 days after closing; Platform Admin purges due items from Layer 4; automatic purge decided later** · B. Automatic purge in `housekeeping-daily` now · C. 90 days | Purge is destructive |
-| D7 | PDF brand colours | **A. Fixed Study Square colours everywhere** · B. Overridable per country office | Brand consistency vs local partners |
-| D8 | Display time zone | **A. Branch zone, with a personal override** · B. Personal choice only · C. Browser zone automatically | A is predictable and printable |
-| D9 | Counsellor contact on PDFs | **A. Name, title, email, work phone, office (no mobile)** · B. Add mobile when the counsellor enters one | Mock-up v2 open point |
-| D10 | Order | **A. Quick wins S6a and S7a now, then S0 → S1 → S2 → S3 → S4 → S5, with S8 → S9 → S10 in parallel** · B. Branches first, everything after | A closes FB-8A.01 and FB-8A.02 quickly |
+Recorded from the Platform Admin's answer in chat `S1-Portal-Admin-Config`. These are design approvals; build waits for the consolidated Phase 2 approval in section 24. Individual design details covered here are not to be asked again.
+
+| ID | Decision | Effect in this design |
+|---|---|---|
+| D1 | Branch-based proposal visibility, enforced through backend authorisation | §6.7, §17, N5–N7; setting `portal.proposal_visibility` dropped (no one-team switch) |
+| D2 | No blanket backfill into Melbourne HQ. Preassign verified branches, preserve existing ownership, a controlled transitional arrangement for unresolved memberships without expanding access; verify before and after access; prevent incorrect branch branding | §6.5 transition steps 1–5, slices S2a and S2b, `unassigned` access, N31–N36 |
+| D3 | Rank-0 Portal-only subagent role, own proposals only, dated membership, no Admin access | §6.3, §6.7, N3–N6 |
+| D4 | Platform Admin only edits branch configuration initially | §15; branch leads have no configuration rights |
+| D5 | In-app notifications initially | §13.5 |
+| D6 | 180-day screenshot retention after verified closure, subject to privacy requirements; controlled, audited manual purge with retention-hold protection; issue records and audit history kept; no automatic purge | §12.1–§12.3, N40–N42 |
+| D7 | Fixed Study Square corporate colours; approved country and branch contact details, addresses, logo variants and disclaimer additions allowed | §7.1 (`pdf.disclaimer_addition`, logo at branch), §7.3 approved logo library, N37–N39 |
+| D8 | Branch IANA time zone with a personal display override; issued proposals keep their branch time zone and configuration snapshots; timestamps in UTC; date-only academic values preserved | §8.4, §9, N29, N44 |
+| D9 | Work contact details only; no personal mobile number | §7.1 `pdf.contact_fields`, N43 |
+| D10 | S0 preflight first, then S6a (time zone) and S7a (country quick-select); remaining branch, branding and reporting slices prepared in parallel where dependencies allow | §19 order, §24 |
 
 ## 21. Coordination and requests to other chats
 
-- **SS-Portal-UX-Search:** owns the Portal screens for the branch picker, time zone label, quick-select rows, Report a problem form and screenshot editor, My reports, and the PDF templates that read `presentation`. Inputs it needs from here: sections 7, 8.4, 9.3, 9.5, 10, 11.3, 12.3, 13.1 and the canvas. It confirms the FB-8A.01 screen and the FB-8A.02 row.
-- **SS-Feedback-Closure:** links register items through `external_ref`, uses section 13.6 for status, and accepts FB-8A.01, FB-8A.02 and FB-4A.6-02 against the slice acceptance in section 19. This chat makes no register or status change (PC-20261130-PORTAL-FEEDBACK-PLAN).
+- **S1-Portal-UX-Search:** owns the Portal screens for the branch picker, time zone label, quick-select rows, Report a problem form and screenshot editor, My reports, and the PDF templates that read `presentation`. Inputs it needs from here: sections 7, 8.4, 9.3, 9.5, 10, 11.3, 12.3, 13.1 and the canvas. **Reconciled (Admin #1447, their design §16–§17):** FB-8A.01 and FB-8A.02 screens confirmed; they use `portal_context_v1`, the display time zone order and label of §9, the passed-date rule of §9.5 and the report kinds of §11; their CR-R1 to CR-R3 are withdrawn in favour of S8 and S9; their D-PUX-3 is covered by D9. Open with them: Viewer reporting (their D-PUX-4; this design keeps Viewers out until the Platform Admin decides).
+- **S1-Feedback-Closure:** links register items through `external_ref`, uses section 13.6 for status, and accepts FB-8A.01, FB-8A.02 and FB-4A.6-02 against the slice acceptance in section 19. This chat makes no register or status change (PC-20261130-PORTAL-FEEDBACK-PLAN).
 - **S1-Build:** runs S0 (section 23); reviews the shared security change in S2 (`portal_principal_v1`, role row) and the `portal-files` edge function; allocates spec numbers and migration versions to the building lane (requested: a spec block of 20 numbers above `s1470` and an `S2-Build` migration band); integrates and releases. No release is requested by this design.
 - **S2-Build:** builds the slices on approval; Portal single writer remains.
 - **S1-API-Frontend-Delivery:** R2 reporter UI owner for Admin; Admin Branches and Branch access screens if Programme Control assigns them there.
@@ -654,7 +692,7 @@ Every slice also: migration pre-flight and rolled-back rehearsal; consumer API g
 
 | Risk | Effect | Mitigation |
 |---|---|---|
-| Least-privilege change removes Portal counsellor work from Admin-only staff | Some staff lose proposal access | D2 transition backfill and a before/after count |
+| Least-privilege change removes Portal counsellor work from Admin-only staff | Some staff lose proposal access | D2: preassigned verified branches, `unassigned` own-proposal access for 30 days, readiness list, before/after access evidence |
 | Moving every `portal_*` function to the new principal | Large shared change | One helper, guarded by N1–N12; S1-Build review; rehearsal against live definitions with md5 |
 | Snapshot size on every version | Table growth | About 2 KB a version; snapshot reused when unchanged |
 | Screenshots contain personal information | Privacy | Client redaction, metadata refusal, confirmation tick, withhold, retention, audit; privacy notice wording still outstanding |
@@ -673,14 +711,38 @@ Every slice also: migration pre-flight and rolled-back rehearsal; consumer API g
 5. `pg_timezone_names` contains `Asia/Kathmandu`, `Asia/Kolkata`, `Australia/Melbourne`.
 6. Whether any live Portal screen already reads `portal.priority_source_countries` for the row in FB-8A.02.
 
-## 24. Links and handover
+## 24. Phase 2 implementation scope for consolidated approval
 
-- Interactive mock-up (Design canvas, five artboards, sample data): https://claude.ai/artifact/Bg8fvCBBJHVmWusxBEm51Y — A1 Branches tree and branch drawer (Branding & PDF with value sources and live header/footer preview), A2 user Branch access, P1 Portal branch picker with time zone label and quick-select, P2 Report a problem with screenshot redaction at 412 px, A3 Layer 4 Reported data issues triage.
-- M3 chat document: `M3 / Chats / SS-Portal-Admin-Config`.
+**Approval requested (one decision):** authorise `S2-Build` to build, and `S1-Build` to integrate and release, slices S0 to S10 below through the normal governed path (pre-flight, rolled-back rehearsal, green CI, admin-first merge, production UAT), in the order and with the acceptance in section 19. No spend, no new cron job or schedule, no consumer API (G3) change, no deletion by an applied migration, no automatic purge. Design details already decided (section 20) are not re-submitted; a genuinely new policy, spend, destructive or G3 question would come back as its own decision.
+
+| Order | Slice | What is delivered | Objects (new or extended) | Builder | Feedback item closed |
+|---|---|---|---|---|---|
+| 1 | S0 | Live preflight (section 23) | read-only | S1-Build | – |
+| 2 | S6a | Personal time zone, labels, date-only guard | `portal_user_prefs.timezone`, `portal_context_v1` (zone), `portal_timezones_v1`, setting `portal.default_timezone`, `portal/src` helper | S2-Build | FB-8A.01 |
+| 2 | S7a | Student-country quick-select on every list, personal pins | `portal_user_prefs` pins, setting `portal.quick_select_max` | S2-Build | FB-8A.02 |
+| 3 (parallel) | S1 | Branch register and Branches tab | `pipeline.portal_org_units` | S2-Build | – |
+| 3 (parallel) | S8 | Structured reporting, cross-reporter duplicates, routing, promotion, summary, Portal report entry | `counsellor_feedback` columns and categories, `report_routing_rules`, extended R1/R3 functions | S2-Build; screens with S1-Portal-UX-Search and the R2 owner | FB-4A.6-02 |
+| 4 | S2a | Memberships, subagent role, readiness list | `portal_memberships`, role `portal_subagent` | S2-Build | – |
+| 4 (parallel) | S4 | Configuration, approved logo library, branding editor and preview | `portal_config_keys`, `portal_config_overrides`, `portal_brand_assets`, bucket `portal-branding`, edge function `portal-files` (brand) | S2-Build | – |
+| 4 (parallel) | S9 | Secure screenshots with redaction, hold and manual purge | `counsellor_feedback_attachments`, bucket `feedback-attachments`, `portal-files` (feedback) | S2-Build; S1-Build reviews the edge function | FB-4A.6-02 (attachments) |
+| 5 | S2b | Enforcement with the D2 transition | `portal_principal_v1`, `portal_require_v1`, every `portal_*` function | S2-Build; S1-Build reviews | – |
+| 6 | S3, S6b, S7b | Branch scope of proposals, branch time zones, office quick-select | `portal_proposals.branch_id`, versions `branch_id`, transfer function | S2-Build | – |
+| 7 | S5 | Snapshots and branded PDFs | versions `presentation`, `presentation_hash`, sheet | S2-Build with S1-Portal-UX-Search templates | – |
+| 7 (parallel) | S10 | Notifications and stakeholder reporting | R1 unread, summary mode | S2-Build with S1-Feedback-Closure | – |
+
+**Estimate:** 242–360 hours across all slices (section 19), excluding the Platform Admin's own time to enter offices, assign branches and approve logo variants and disclaimer additions.
+
+**Before real overseas use (not engineering work):** the privacy notice wording and each country's disclaimer addition are the Platform Admin's text; the design is ready for them.
+
+## 25. Links and handover
+
+- Interactive mock-up (Design canvas, six artboards, sample data; v1.1 updated for D1–D10): https://claude.ai/artifact/Bg8fvCBBJHVmWusxBEm51Y — A1 Branches tree and branch drawer (Branding & PDF with value sources, fixed standard disclaimer plus approved addition, approved logo library, live header/footer preview), A2 user Branch access, A4 Portal access readiness (D2 transition), P1 Portal branch picker with time zone label and quick-select, P2 Report a problem with screenshot redaction at 412 px, A3 Layer 4 Reported data issues triage with retention hold.
+- M3 chat document (permanent, created by Programme Control): `M3 / Chats / S1-Portal-Admin-Config` (https://docs.google.com/document/d/12osSqe1MyMmEBlLo6n2jZMxEPisFHy-tTcd6RidbjJQ/edit).
 - Canonical instruction: Admin #1293 comment 7272912144.
 
 ### Change log
 
 | Date | Change |
 |---|---|
-| 30 Nov 2026 | v1.0 proposed by `SS-Portal-Admin-Config` (Opus 5.5) |
+| 30 Nov 2026 | v1.0 proposed by `S1-Portal-Admin-Config` (Opus 5.5) |
+| 30 Nov 2026 | v1.1: reconciled with S1-Portal-UX-Search (Admin #1447: FB-8A.01/8A.02 causes, A to Z place kept); Platform Admin decisions D1–D10 recorded; D2 transition (preassign, `unassigned`, no expansion), D6 hold and manual purge, D7 approved logo library and disclaimer additions, D9 contact fields; tests N31–N44; S2 split into S2a and S2b; section 24 Phase 2 scope for consolidated approval; chat names updated to S1 |
