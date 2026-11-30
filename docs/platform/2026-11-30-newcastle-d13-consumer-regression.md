@@ -76,3 +76,18 @@ S1-Build quarantined both rows (status `unverified`, reason "quarantined: PC-202
 | Remaining 95 text | none in any payload (no "base ATAR of 95", no "$5,000 scholarship" quote, no score 95) |
 
 Correction to the before table: the Zoho lookups carry a top-level `generated_at` and the Portal snapshot a `snapshot_at`, both set to the call time, so their md5 above changes on every call and is not a valid fingerprint (their lengths are identical before and after, and neither payload has an entry or score field). The query now removes those two fields and hashes each search item for its course alone. Stable fingerprints after the quarantine, for the next comparison: Zoho 0100472 `8d7f8856b617c9e794cee9fe2111a184`, 095149D `efc763790d1428c2f8cbb768489c3422`; Portal 0100472 `a83c45d1c00c3e86cc375d369048f13c`, 095149D `b863176ca9560060fb673986f61c35b7`.
+
+## Reconciliation of the v2/v3 and Zoho exposure claims (21:10 AEDT, PC-20261130-2006-OUTCOME)
+
+Two owner claims differ: "v2 and v3 exposed the 95 before" and "v2 and Zoho never exposed it because the course is unpublished". Read from the functions the consumers call, on exact routes and stable keys:
+
+| Route | Before the quarantine (19:19 snapshot) | Now (21:08) |
+|---|---|---|
+| `website_v2_course` and `website_v3_course` by course code (`0100472`, `095149D`) and by stable key (`course:cricos:00109j:0100472`, `course:cricos:00109j:095149d`), with and without a country | **Exposed.** The item's `entry` block carried the 95 (0100472: one `min_scores` entry; 095149D: `min_score` 95), and each detail result was 376 and 340 characters longer, exactly the entry payload's difference. | `min_score` null, `min_scores` empty on both routes and both courses |
+| `website_v2_course_search` and `website_v3_course_search` items | Not exposed: search items carry no `entry` key; the courses still list (total 4 and 10) | Same, byte-identical |
+| `zoho_edge_course_lookup_v1` and `api.zoho_course_lookup_v1` | Not exposed: the item keys are context, delivery, `english_requirements`, fees, intakes, scholarships and the like, with no entry or score key | Same keys; 4 scholarships kept |
+| `entry_resolve_v3`, `zoho_edge_scholarships_v1`, Portal snapshot | Not exposed (no entry score field) | Same |
+
+Why "unpublished" did not hide it: the detail functions look the course up by code or stable key and apply no course or document publication filter. The item's `publication_status` is the provider switch (published for Newcastle), so a course whose course and document layers are both unpublished is still returned, with its entry block. So the v3 owner report (now empty) and the earlier v2 and v3 exposure claim are both correct in their own time; the "v2 never exposed" claim holds for search and Zoho, not for the v2 detail route.
+
+Limits: I read the database functions the Website edge function calls; I cannot call the live HTTP route (no consumer key is used here) or see a rendered Wix, Zoho or Portal screen. QUT: `9f523191` (course 102820D) is still active, last updated 14 Nov 2026 01:54 UTC, untouched by D13. No G3, publication-layer or lock change.
