@@ -1,0 +1,231 @@
+import json, hashlib, sys
+OUT = sys.argv[1]
+
+# Shared oracle scope: the same passing set the live search uses (s1181/s1275): active courses, visibility scope setting,
+# not domestic-only, in the search documents. Written as a CTE the owner prefixes to each oracle.
+SCOPE = """with scope as (
+  select d.course_id, d.provider_id, d.study_level_code, d.country_code, d.subdivision_codes,
+         coalesce(nullif(c.display_title, ''), c.canonical_title) as title,
+         c.duration_value, c.duration_unit, d.provider_tuition_options, d.provider_annual_tuition_amount, d.provider_annual_tuition_currency
+    from search.course_documents d
+    join catalogue.courses c on c.id = d.course_id
+   where c.lifecycle_status = 'active'
+     and (security.portal_search_text_v1('visibility_scope', 'active') <> 'published' or c.publication_status = 'published')
+     and c.open_to_international is not false
+     and d.country_code = any(:countries)
+)"""
+
+# Building blocks (named so the owner can see exactly what each constraint means)
+B = {
+ "programme": "(' ' || security.portal_fold_v1(s.title) || ' ') like '% ' || :programme || ' %'",
+ "level_bachelor": "s.study_level_code like 'bachelor%'",
+ "level_master": "s.study_level_code like 'masters%'",
+ "city": """(exists (select 1 from catalogue.course_campuses cc join catalogue.campuses ca on ca.id = cc.campus_id
+                where cc.course_id = s.course_id and coalesce(ca.status, 'active') = 'active'
+                  and (security.portal_fold_v1(ca.city) = :city
+                       or ca.postcode in (select a.postcode from destination.abs_postcode_sua_shares a
+                                           where security.portal_fold_v1(split_part(a.sua_name, ' - ', 1)) = :city
+                                             and a.share >= security.portal_search_num_v1('city_postcode_min_share', 0.5))))
+        or (not exists (select 1 from catalogue.course_campuses cc where cc.course_id = s.course_id)
+            and exists (select 1 from catalogue.providers p where p.id = s.provider_id and security.portal_fold_v1(p.primary_city) = :city)))""",
+ "budget_displayed_fee": """exists (select 1 from (select portal.primary_fee_v1(s.provider_tuition_options, s.provider_annual_tuition_amount, s.provider_annual_tuition_currency) f) x
+                where (x.f->>'amount')::numeric <= :budget and x.f->>'currency' = :currency and x.f->>'basis' = 'annual')""",
+ "budget_fee_year": """exists (select 1 from jsonb_array_elements(case when jsonb_typeof(s.provider_tuition_options) = 'array' then s.provider_tuition_options else '[]'::jsonb end) o
+                where o->>'basis' = 'annual' and (o->>'fee_year')::int = :fee_year and o->>'currency' = :currency
+                  and (o->>'amount') ~ '^[0-9]+(\\.[0-9]+)?$' and (o->>'amount')::numeric > 0 and (o->>'amount')::numeric <= :budget)""",
+ "duration_months_eq": """(case lower(coalesce(s.duration_unit, '')) when 'year' then s.duration_value * 12 when 'years' then s.duration_value * 12
+                 when 'month' then s.duration_value when 'months' then s.duration_value
+                 when 'week' then round(s.duration_value * 12 / 52.0) when 'weeks' then round(s.duration_value * 12 / 52.0)
+                 when 'semester' then s.duration_value * 6 when 'semesters' then s.duration_value * 6 end) = :months""",
+ "intake_month": """exists (select 1 from catalogue.course_intakes i
+                where i.course_id = s.course_id and i.status = 'active'
+                  and (i.start_date is null or i.start_date >= (now() at time zone :tz)::date)
+                  and (extract(month from i.start_date) = :month
+                       or (i.start_date is null and lower(i.intake_label) ~ ('\\m' || lower(to_char(make_date(2000, :month, 1), 'Mon')))))
+                  and (:city_or_null is null or i.campus_id is null
+                       or exists (select 1 from catalogue.campuses ca where ca.id = i.campus_id and security.portal_fold_v1(ca.city) = :city_or_null)))""",
+ "institution_university": """exists (select 1 from catalogue.providers p join ref.provider_types t on t.id = p.provider_type_id
+                where p.id = s.provider_id
+                  and t.code = any(array(select jsonb_array_elements_text(st.value -> 'university')
+                                           from pipeline.platform_toolset_settings st
+                                          where st.toolset_key = 'portal_search' and st.key = 'alias_institution_type')))""",
+}
+
+def oracle(parts, params):
+    where = "\n   and ".join(B[p] for p in parts)
+    return {"sql": SCOPE + "\nselect s.course_id from scope s\n where " + where + "\n order by s.course_id;",
+            "params": params,
+            "note": "Read-only. Run inside the same rolled-back live-dry-run transaction as the search call; the set of exact course ids returned by the search must equal this set (all pages, page size raised to the oracle count)."}
+
+COMMON_INV = [
+ "INV-1 Every course in exact[] meets every constraint in understood[] whose kind is 'constraint', judged on the values the card displays (fee option and year shown, intakes listed, campus city or place label, duration).",
+ "INV-2 No course appears in both exact[] and alternatives[].",
+ "INV-3 Every alternatives[] entry has at least one unmet[] item; each unmet item names one understood constraint key and a plain-English text.",
+ "INV-4 exact_total equals the oracle count; the statement sentence names every applied constraint.",
+ "INV-5 Alternatives are collapsed by default on the Courses screen (setting portal_search.alternatives_default) and are never styled, counted or labelled as matches.",
+ "INV-6 Any intake list in a card, detail or proposal is in ascending date order with its year.",
+ "INV-7 A course with no recorded value for a constrained field is never in exact[]; if listed as an alternative its unmet text says 'not recorded' (or 'not published' where the provider states none).",
+ "INV-8 A fee shown on a card carries its fee year; the budget test used that same fee option.",
+]
+
+cases = []
+def case(cid, rows, prompt, understood, parts, params, statement, extra_inv=(), notes=""):
+    cases.append({
+        "id": cid, "register_rows": rows, "prompt": prompt,
+        "request": {"q": prompt, "countries": ["AU"], "removed": [], "relax": []},
+        "expect": {
+            "understood": understood,
+            "invariants": COMMON_INV + list(extra_inv),
+            "statement": statement,
+            "oracle": oracle(parts, params) if parts else None,
+        },
+        "notes": notes,
+    })
+
+AUD = {"countries": ["AU"], "currency": "AUD"}
+case("8B-A", [], "Bachelor of Engineering Sydney Under 40,000",
+ [{"key": "level", "value": "bachelor"}, {"key": "programme", "value": "engineering"}, {"key": "city", "value": "sydney"},
+  {"key": "budget", "value": {"amount": 40000, "currency": "AUD", "basis": "annual", "fee_year": None}}],
+ ["level_bachelor", "programme", "city", "budget_displayed_fee"], dict(AUD, programme="engineering", city="sydney", budget=40000),
+ {"when_exact": "{n} Bachelor of Engineering courses in Sydney under A$40,000 a year.", "when_none": "No Bachelor of Engineering courses in Sydney under A$40,000 a year."},
+ notes="Positive control: reported as OK; must stay correct under v3.")
+case("8B-B", ["FB-8B.PB-01"], "Bachelor of Engineering Sydney Under 40,000 in University",
+ [{"key": "level", "value": "bachelor"}, {"key": "programme", "value": "engineering"}, {"key": "city", "value": "sydney"},
+  {"key": "budget", "value": {"amount": 40000, "currency": "AUD", "basis": "annual", "fee_year": None}},
+  {"key": "institution_type", "value": "university", "from": "University"}],
+ ["level_bachelor", "programme", "city", "budget_displayed_fee", "institution_university"], dict(AUD, programme="engineering", city="sydney", budget=40000),
+ {"when_exact": "{n} Bachelor of Engineering courses at universities in Sydney under A$40,000 a year.", "when_none": "No Bachelor of Engineering courses at universities in Sydney under A$40,000 a year."},
+ ["INV-B1 Every exact course's provider type code is in setting portal_search.alias_institution_type['university']; a provider with no type is an alternative with 'Institution type not recorded'.",
+  "INV-B2 exact_total(8B-B) <= exact_total(8B-A), and every exact id of 8B-B is an exact id of 8B-A."])
+case("8B-C", ["FB-8B.PC-01"], "Master of Biotechnology Melbourne under 40,000",
+ [{"key": "level", "value": "master"}, {"key": "programme", "value": "biotechnology"}, {"key": "city", "value": "melbourne"},
+  {"key": "budget", "value": {"amount": 40000, "currency": "AUD", "basis": "annual", "fee_year": None}}],
+ ["level_master", "programme", "city", "budget_displayed_fee"], dict(AUD, programme="biotechnology", city="melbourne", budget=40000),
+ {"when_exact": "{n} Master of Biotechnology courses in Melbourne under A$40,000 a year.", "when_none": "No Master of Biotechnology courses in Melbourne under A$40,000 a year."},
+ ["INV-C1 Over-budget courses appear only in alternatives[] with unmet budget text 'A$<fee> a year (<year> fee), A$<over> over budget'.",
+  "INV-C2 When exact_total is 0 the screen shows the when_none statement first, then the removal choices, then the collapsed alternatives section; nothing over budget is shown above the statement."])
+case("8B-D", ["FB-8B.PD-01", "FB-8B.PD-02"], "Master of Data Science under 40,000 2027 Melbourne only 1.5 years",
+ [{"key": "level", "value": "master"}, {"key": "programme", "value": "data science"},
+  {"key": "budget", "value": {"amount": 40000, "currency": "AUD", "basis": "annual", "fee_year": 2027}},
+  {"key": "fee_year", "value": 2027}, {"key": "city", "value": "melbourne"},
+  {"key": "duration", "value": {"op": "eq", "months": 18}, "from": "only 1.5 years"}],
+ ["level_master", "programme", "city", "budget_fee_year", "duration_months_eq"], dict(AUD, programme="data science", city="melbourne", budget=40000, fee_year=2027, months=18),
+ {"when_exact": "{n} Master of Data Science courses in Melbourne, 18 months, with a 2027 fee under A$40,000 a year.", "when_none": "No Master of Data Science courses in Melbourne of 18 months with a 2027 fee under A$40,000 a year."},
+ ["INV-D1 A course with no 2027 annual fee is never exact; as an alternative its unmet text is 'No 2027 fee published' (or 'Fee not recorded').",
+  "INV-D2 Every exact card shows its 2027 fee labelled '(2027 fee)'.",
+  "INV-D3 Duration 78 weeks, 18 months and 1.5 years all count as 18 months; 2 years (24 months) is unmet 'Length 2 years (you asked for 1.5 years)'.",
+  "INV-D4 'only' makes the duration an equality; it is not a topic word."],
+ notes="FB-8B.PD-02 is data (2027 fees, 78-week duration) for S1-RM-Design / S1-Data-Gaps; this fixture passes either way, because the oracle reads live data.")
+case("8B-E", ["FB-8B.PE-01"], "Master of Data Science under 60,000 Hobart",
+ [{"key": "level", "value": "master"}, {"key": "programme", "value": "data science"},
+  {"key": "budget", "value": {"amount": 60000, "currency": "AUD", "basis": "annual", "fee_year": None}}, {"key": "city", "value": "hobart"}],
+ ["level_master", "programme", "city", "budget_displayed_fee"], dict(AUD, programme="data science", city="hobart", budget=60000),
+ {"when_exact": "{n} Master of Data Science courses in Hobart under A$60,000 a year.", "when_none": "No Master of Data Science courses in Hobart under A$60,000 a year."},
+ ["INV-E1 A course whose title does not contain 'data science' (or a recognised alias) is never exact, whatever its meaning similarity.",
+  "INV-E2 Alternatives are grouped: 'Master of Data Science outside Hobart' (unmet city) and 'Related programmes in Hobart' (unmet programme, text 'Related programme (not Master of Data Science)')."])
+case("8B-F", ["FB-8B.PF-01"], "Bachelor of Nursing under 40,000 Sydney July",
+ [{"key": "level", "value": "bachelor"}, {"key": "programme", "value": "nursing"},
+  {"key": "budget", "value": {"amount": 40000, "currency": "AUD", "basis": "annual", "fee_year": None}}, {"key": "city", "value": "sydney"},
+  {"key": "intake_month", "value": {"month": 7, "year": None}}],
+ ["level_bachelor", "programme", "city", "budget_displayed_fee", "intake_month"], dict(AUD, programme="nursing", city="sydney", city_or_null="sydney", budget=40000, month=7, tz="Australia/Melbourne"),
+ {"when_exact": "{n} Bachelor of Nursing courses in Sydney under A$40,000 a year with a July intake.", "when_none": "No Bachelor of Nursing courses in Sydney under A$40,000 a year with a July intake."},
+ ["INV-F1 Every exact card lists a July intake; a March-only course is an alternative with unmet 'No July intake (Mar 2027)'.",
+  "INV-F2 When an intake row names a campus, it counts only if that campus is in Sydney."],
+ notes="'July' must not be a topic word (RC-1).")
+case("8B-G", ["FB-8B.PG-01"], "Bachelor of Construction Management Melbourne under 20,000 July",
+ [{"key": "level", "value": "bachelor"}, {"key": "programme", "value": "construction management"}, {"key": "city", "value": "melbourne"},
+  {"key": "budget", "value": {"amount": 20000, "currency": "AUD", "basis": "annual", "fee_year": None}}, {"key": "intake_month", "value": {"month": 7, "year": None}}],
+ ["level_bachelor", "programme", "city", "budget_displayed_fee", "intake_month"], dict(AUD, programme="construction management", city="melbourne", city_or_null="melbourne", budget=20000, month=7, tz="Australia/Melbourne"),
+ {"when_exact": "{n} Bachelor of Construction Management courses in Melbourne under A$20,000 a year with a July intake.", "when_none": "No Bachelor of Construction Management courses in Melbourne under A$20,000 a year with a July intake."},
+ ["INV-G1 Alternatives list the intakes that do exist, in date order, in the unmet text."])
+case("8B-H", ["FB-8B.PH-01", "FB-8B.PH-02"], "Bachelor of Early Childhood Education Sydney",
+ [{"key": "level", "value": "bachelor"}, {"key": "programme", "value": "early childhood education"}, {"key": "city", "value": "sydney"}],
+ ["level_bachelor", "programme", "city"], dict(AUD, programme="early childhood education", city="sydney"),
+ {"when_exact": "{n} Bachelor of Early Childhood Education courses in Sydney.", "when_none": "No Bachelor of Early Childhood Education courses in Sydney."},
+ ["INV-H1 National Academy of Professional Studies course: the card shows its next intake when an active future intake row exists; otherwise Course details shows 'Intake not recorded' and the card shows no intake line (no guess, no blank 'Next intake').",
+  "INV-H2 CIHE Australia course: the card shows the annual fee with its year when held; otherwise Course details shows 'Fee not recorded' ('Not published' only when the provider states none). No fee is borrowed from another course or year."],
+ notes="Display-side fixture only; the values themselves are the data owners' (S1-Data-Gaps / S1-RM-Design).")
+case("8B-I", ["FB-8B.PI-01"], "Social Work",
+ [{"key": "programme", "value": "social work"}],
+ ["programme"], dict(AUD, programme="social work"),
+ {"when_exact": "{n} Social Work courses.", "when_none": "No Social Work courses."},
+ ["INV-I1 With D-PUX-2 (a), the default sort is 'level_fee': study level order (ref study-level rank; Bachelor before Master before Doctorate) ascending, then displayed annual fee ascending, courses with no fee last within their level.",
+  "INV-I2 Changing Sort to 'Best match' restores meaning ranking; the choice is kept per person."])
+case("8B-J", ["FB-8B.PJ-01", "FB-8B.PJ-02"], "Bachelor of Nursing Sep",
+ [{"key": "level", "value": "bachelor"}, {"key": "programme", "value": "nursing"}, {"key": "intake_month", "value": {"month": 9, "year": None}, "from": "Sep"}],
+ ["level_bachelor", "programme", "intake_month"], dict(AUD, programme="nursing", city_or_null=None, month=9, tz="Australia/Melbourne"),
+ {"when_exact": "{n} Bachelor of Nursing courses with a September intake.", "when_none": "No Bachelor of Nursing courses with a September intake."},
+ ["INV-J1 'Sep' is read through the month alias list as September and shown as 'September intake'.",
+  "INV-J2 The University of Notre Dame Australia and James Cook University Bachelor of Nursing courses appear (exact or alternative); as alternatives their unmet text lists their recorded intakes in date order, or 'Intake not recorded' when none is held."])
+# 8A spelling and alias cases
+case("8A-07a", ["FB-8A.07"], "Bachelor of Nursing Sydne",
+ [{"key": "level", "value": "bachelor"}, {"key": "programme", "value": "nursing"}, {"key": "city", "value": "sydney", "from": "sydne", "corrected": True}],
+ ["level_bachelor", "programme", "city"], dict(AUD, programme="nursing", city="sydney"),
+ {"when_exact": "{n} Bachelor of Nursing courses in Sydney.", "when_none": "No Bachelor of Nursing courses in Sydney."},
+ ["INV-S1 The city chip reads 'Sydney (you typed Sydne)' with Undo; Undo returns 'sydne' to a ranking-only topic and removes the city constraint.",
+  "INV-S2 The exact set equals the set for the correctly spelt prompt 'Bachelor of Nursing Sydney'."])
+case("8A-07b", ["FB-8A.07"], "bachelor of nursing in melborne uni",
+ [{"key": "level", "value": "bachelor"}, {"key": "programme", "value": "nursing"}, {"key": "city", "value": "melbourne", "from": "melborne", "corrected": True},
+  {"key": "institution_type", "value": "university", "from": "uni"}],
+ ["level_bachelor", "programme", "city", "institution_university"], dict(AUD, programme="nursing", city="melbourne"),
+ {"when_exact": "{n} Bachelor of Nursing courses at universities in Melbourne.", "when_none": "No Bachelor of Nursing courses at universities in Melbourne."},
+ ["INV-S3 'uni' is an alias (exact alias list), not a spelling correction."])
+
+parser_units = [
+ {"id": "P-1", "about": "Ambiguous correction is never applied", "vocabulary": {"city": ["bowen", "bowan"]}, "word": "bowin",
+  "expect": {"understood_city": None, "unresolved": [{"word": "bowin", "candidates": ["bowan", "bowen"]}], "exact_total": 0}},
+ {"id": "P-2", "about": "Short words are not corrected", "vocabulary": {"city": ["moe"]}, "word": "mo", "expect": {"understood_city": None, "unresolved": [], "topic_words": ["mo"]}},
+ {"id": "P-3", "about": "A word found in course titles is never corrected to a place", "vocabulary": {"city": ["nursling"], "title_words": ["nursing"]}, "word": "nursing",
+  "expect": {"understood_city": None, "topic_or_programme": "nursing"}},
+ {"id": "P-4", "about": "Long words allow distance 2", "vocabulary": {"city": ["melbourne"]}, "word": "melbrne", "expect": {"understood_city": "melbourne", "corrected": True}},
+ {"id": "P-5", "about": "Duration normalisation", "inputs": ["1.5 years", "18 months", "78 weeks", "3 semesters", "one and a half years"], "expect": {"months": 18}},
+ {"id": "P-6", "about": "Month aliases", "inputs": ["Sep", "Sept", "September", "sep."], "expect": {"month": 9}},
+ {"id": "P-7", "about": "A year beside a budget is a fee year; a year beside a month is an intake year",
+  "inputs": {"under 40,000 2027": {"fee_year": 2027}, "July 2027": {"intake_month": 7, "intake_year": 2027}}},
+]
+
+display_units = [
+ {"id": "U-8A01", "register_rows": ["FB-8A.01"], "about": "Times shown in the active branch timezone with a label",
+  "input": {"instant": "2026-11-30T03:59:00Z", "branch_timezone": "Asia/Kathmandu"}, "expect": "Mon 30 Nov 2026, 9:44 am Kathmandu time (UTC+5:45)"},
+ {"id": "U-8A01b", "register_rows": ["FB-8A.01"], "about": "Same instant, Melbourne branch",
+  "input": {"instant": "2026-11-30T03:59:00Z", "branch_timezone": "Australia/Melbourne"}, "expect": "Mon 30 Nov 2026, 2:59 pm Melbourne time (UTC+11:00)"},
+ {"id": "U-8A01c", "register_rows": ["FB-8A.01"], "about": "Date-only values are never shifted",
+  "input": {"date": "2027-02-15", "branch_timezone": "Asia/Kathmandu"}, "expect": "15 Feb 2027"},
+ {"id": "U-8A02", "register_rows": ["FB-8A.02"], "about": "Quick-select: branch country first, then the priority setting, de-duplicated, then Show all",
+  "input": {"branch_country": "NP", "branch_quick_select_override": None, "priority_source_countries": ["IN", "NP"]}, "expect": ["NP", "IN", "SHOW_ALL"]},
+ {"id": "U-8A02b", "register_rows": ["FB-8A.02"], "about": "A branch override list wins (set in Admin by SS-Portal-Admin-Config's design)",
+  "input": {"branch_country": "AU", "branch_quick_select_override": ["IN", "NP", "LK"], "priority_source_countries": ["IN", "NP"]}, "expect": ["IN", "NP", "LK", "SHOW_ALL"]},
+ {"id": "U-8A04", "register_rows": ["FB-8A.04"], "about": "Intakes in ascending date order with year",
+  "input": {"today": "2026-11-30", "timezone": "Asia/Kathmandu", "intakes": [{"label": "Nov 2027", "start_date": "2027-11-01"}, {"label": "Mar 2027", "start_date": "2027-03-01"}, {"label": "Jul 2027", "start_date": "2027-07-05"}]},
+  "expect": ["Mar 2027", "Jul 2027", "Nov 2027"]},
+ {"id": "U-8A04b", "register_rows": ["FB-8A.04"], "about": "Month-only intakes sort at their next occurrence (this year if the month is not yet past, else next year)",
+  "input": {"today": "2026-11-30", "timezone": "Asia/Kathmandu", "intakes": [{"label": "July"}, {"label": "March"}, {"label": "November"}]},
+  "expect": ["Nov 2026", "Mar 2027", "Jul 2027"]},
+]
+
+doc = {
+ "fixture": "feedback-8b-search-regression",
+ "version": 1,
+ "created": "2026-11-30T21:00:00+11:00",
+ "created_by": "SS-Portal-UX-Search (Claude Code, claude-opus-5-5)",
+ "design": "docs/platform/portal-ux-search/2026-11-30-portal-mockup-v3-ux-search-design.md",
+ "instruction": "PC-20261130-PORTAL-FEEDBACK-PLAN",
+ "status": "Phase 1 acceptance fixture. Not yet wired to a Pilot spec; the owner (S2-Build) copies it byte for byte to Pilot tests/fixtures/portal/ in Phase 2.",
+ "assumptions": [
+   "Each 8B prompt was run with Study in = Australia (every prompt names an Australian place or was reported against Australian courses); request.countries = ['AU'].",
+   "Settings introduced by the v3 design (portal_search.alias_institution_type and the other alias lists, default_sort, alternatives_default, alternative_max_unmet, typo distances) exist before the fixture runs; their absence is a fixture failure, not a pass.",
+   "Oracles read live data; they encode the rule, not today's course ids, so the fixture stays exact as data is admitted or corrected.",
+   "Oracle parameters use the named :param style; the spec binds them (arrays as text[])."],
+ "how_to_run": [
+   "1. Parser: for every case, call the search with the request and compare understood[] keys and normalised values with expect.understood (order-insensitive; 'from' and 'corrected' must match when given).",
+   "2. Oracle: inside the same rolled-back transaction, run expect.oracle.sql with its params; the exact course-id set returned by the search across all pages must equal it.",
+   "3. Invariants: assert every expect.invariants line against the reply and, for display invariants, against the Portal at measured 1440 px and 412 px.",
+   "4. Units: parser_units and display_units run without data (injected vocabulary, fixed clock)."],
+ "cases": cases,
+ "parser_units": parser_units,
+ "display_units": display_units,
+}
+with open(OUT, "w", encoding="utf-8", newline="\n") as f:
+    json.dump(doc, f, ensure_ascii=False, indent=2)
+    f.write("\n")
+print("cases", len(cases), "parser", len(parser_units), "display", len(display_units))

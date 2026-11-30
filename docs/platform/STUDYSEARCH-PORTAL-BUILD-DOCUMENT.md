@@ -16,6 +16,7 @@
 | Platform Admin (Mandeep) | Acceptance; Cloudflare Worker, domain `portal.studysearch.ai` and Supabase redirect URLs (sessions have no Cloudflare access); users and roles (in Admin) | n/a |
 | S1-API-Frontend-Delivery | `portal/` Worker, sign-in and role guards, Dashboard, Courses screen, Universities & Providers, Scholarships, Saved courses; the `portal` data layer | s1141 to s1149 |
 | S2-Build | Course search function (`catalogue.portal_course_search_v1`, public entry), `portal_search` settings, the course meaning vectors (`portal-default` profile), search hotfixes; the Release 2 proposals data layer | s1153, s1180, s1181, s1210 |
+| SS-Portal-UX-Search (from 30 Nov 2026, PC-20261130-PORTAL-FEEDBACK-PLAN) | Independent counsellor-facing Portal UI/UX and search **design**: Mockup v3, Feedback 8A/8B regression fixtures. It writes no Pilot code and owns no shared function; change requests go to the owners above. | n/a |
 | S1-RM-Design (PIM) | Not portal work; holds s1162 to s1179 and migration versions `20261128010000` to `20261128190000`, which shapes the numbering of portal fixes | n/a |
 
 ## 2. Decisions (carried forward)
@@ -156,6 +157,15 @@ S2-Build: act on anything the UAT finds, including the course detail and entry r
 
 ## 8. Checkpoint log
 
+- 30 Nov 2026 21:30 AEDT, SS-Portal-UX-Search: Mockup v3 and the UX/search design are recorded (Phase 1, design only), in `docs/platform/portal-ux-search/` with the design, fixtures and annotated screenshots.
+  - Root causes for Feedback 8B traced to `catalogue.portal_course_search_v1`:
+    - intake month, fee year, length and institution type are not parsed;
+    - "university" is a stop word;
+    - meaning similarity counts as a topic match;
+    - near misses appear only below 3 matches;
+    - the budget is checked against a different fee year from the card.
+  - Canvas version `1796029108-090f`. Decisions D-PUX-1 to D-PUX-8 are open.
+  - No Pilot, data or setting change. G3, locks and cron are untouched. US$0.
 - 26 Nov 2026 23:05 AEDT, S2-Data-Gaps: s1279 recorded before merge (Pilot [#1695](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/1695), migration `20261130023000`; rehearsal passed). G3 75/48, locks 7,585, cron unchanged, US$0. Layouts not viewed (sign-in); Platform Admin checks in section 7.
 - 26 Nov 2026 20:15 AEDT, S2-Data-Gaps: s1275 recorded before merge (Pilot [#1686](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/1686), migration `20261129230000`; rehearsal passed; ACU 061896E place read for no state, VIC, NSW, QLD and ACT). G3 75/48, locks 7,585, cron 136, US$0. Portal Workers build to follow the merge.
 - 26 Nov 2026 18:40 AEDT, S2-Build: s1271 live (Pilot #1678, admin #1199). Read back: a one-city card reads Fremantle, WA; no multi-city card has a city; a Fremantle search names each matching campus (15 cards, 365 ms). G3 75/48, locks 7,585, cron 136, US$0. The portal Workers build was not triggered (no `portal/` change); s1222's build stays live. Drive mirrors replaced.
