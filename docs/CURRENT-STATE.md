@@ -23,6 +23,26 @@
 - **Findings, read only, nothing changed:** the existing "Admitted" figure counts machine-proposed active rows; course and consumer-document status agree on all 44,743 courses (10 published); Collarts has its provider switch on and 139 of 139 courses unpublished; Newcastle0100472 row `e40af1f6` is a scholarship threshold (base ATAR 95+) stored as `min_entry_score` 95 on an active domestic `general_note`, and 7 such rows exist, all on unpublished courses. Owners and the protected correction are named in the record.
 - **Release order:** this change takes `061000`, above the open `041100`, `041200`, `042000` and `051000`; it touches no file those pull requests change.
 
+**S1-Build, 30 Nov 2026 21:25 AEDT (PC-20261130-GDAM-OPERATIONAL-PRIORITY, PC-20261130-PILOT-PR-CLEANUP): #1816 live; Portal journey passing; #1812 and s1409 in release; #1502 closed.**
+- **#1816 (S2-Build s1415) is live.**
+  - Head `20261205041000`. `coverage-sweep` version 405 runs worker **v1.0.76**, with the native L3 entry-table shape gate (`reading.native_l3_min_table_lines` 3, `reading.native_l3_max_pages` 6).
+  - `svc_native_l3_budget_v1` md5 is now 8dd4e7a5. Native spend so far: US$0.
+  - G3 is unchanged; cron 136; locks 7,588.
+- **Canterbury D12-R1:** prepared, not run. It needs a recorded approval and an exact-source check. On approval, source 6a36e432 is re-read once on stored copy `8744ddad…`.
+- **Portal journey (s1409):** run 46396651636 passed **5 of 5**.
+  - The rank-2 Counsellor identity (`SS_UATR2_*`) signs in to the live Portal.
+  - FB-6.C10-02, FB-6.C01-02 and FB-6.C13-03 show their corrected English values in Course details; FB-6.C05-01 shows its course.
+  - Each case is opened within its provider. A plain "title + provider name" query missed FB-6.C01-02 and FB-6.C13-03, which is the named-programme gap that D-PUX-1 addresses.
+  - The other five ready cases wait for S1-Feedback-Closure to supply their course and expected value.
+  - The spec goes to main in its own Pilot pull request.
+- **#1812 (S2-AER s1440 and s1441):**
+  - Integrated as worker **v1.0.77**, with version pins and `ai-prompts.json` regenerated. A full local run shows no failure that main doesn't already have.
+  - `AER_DET_VERSION` is unchanged, so no re-read starts.
+  - S2-AER reports that the Newcastle scholarship sentence also sits on 0100479, which is outside D13's scope. A further quarantine needs its own approval.
+- **#1502:** closed without merging, on S2-RM-Design's evidence (comment 7275346556). The branch is kept.
+- **#1709:** kept, pending the developer notice.
+- **#1664:** kept until its owner confirms it is superseded.
+
 **S1-Build, 30 Nov 2026 21:00 AEDT (PC-20261130-PORTAL-PHASE2A-AUTHORISED, PC-20261130-2028-PORTAL-RECONCILE, PC-20261130-GDAM-OPERATIONAL-PRIORITY): Portal S0 preflight done; Phase 2A claims allocated; Portal UAT identity verified; #1816 in release (worker v1.0.76).**
 
 **S0 preflight** (read-only, live, design §23):
