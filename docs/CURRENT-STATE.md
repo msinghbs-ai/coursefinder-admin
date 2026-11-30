@@ -5,6 +5,14 @@
 - **Findings, read only, nothing changed:** the existing "Admitted" figure counts machine-proposed active rows; course and consumer-document status agree on all 44,743 courses (10 published); Collarts has its provider switch on and 139 of 139 courses unpublished; Newcastle0100472 row `e40af1f6` is a scholarship threshold (base ATAR 95+) stored as `min_entry_score` 95 on an active domestic `general_note`, and 7 such rows exist, all on unpublished courses. Owners and the protected correction are named in the record.
 - **Release order:** this change takes `061000`, above the open `041100`, `041200`, `042000` and `051000`; it touches no file those pull requests change.
 
+**S1-Build, 30 Nov 2026 19:00 AEDT: s1407 live (the matrix renewal ran at 18:42); s1408 in release (resource optimisation phase 2c, migration 20261205031000).**
+- **s1399 measured live:** the target refresh wrote 0 rows (gate yield 0).
+- **What still churns:** `firecrawl_target_cache` still took 1,086 updates every 5 minutes, about 313,000 a day. All of them came from `security.firecrawl_panel_refresh_v1`, which rewrote every provider's stats on each run.
+- **s1408 fix:**
+  - A provider's stats are written only when they change.
+  - "Figures as at" (`admin_adapter_evaluation.figures_at`) becomes the later of the newest `stats_at` and `firecrawl_panel_figures.refreshed_at`, so it still shows when the figures were last checked.
+- **Rolled-back rehearsal 46376883082:** two runs wrote 0 rows (1,086 before).
+
 **S1-Build, 30 Nov 2026 18:35 AEDT: #1810, #1805 and #1809 live; s1402 first natural cycle checked; s1407 in release (rollup first due, migration 20261205030000).**
 - **Live head `20261204051000`.**
   - #1805 (s1411) and #1810 (s1414) are deployed in `coverage-sweep` version 404, worker v1.0.75, with `nativeL3Plan` and `named_copy_not_held`.
