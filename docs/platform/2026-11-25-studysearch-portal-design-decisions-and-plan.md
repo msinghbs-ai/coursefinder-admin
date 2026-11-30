@@ -410,7 +410,7 @@ These supersede the inline Course details panel (s1215) and the "Not recorded" f
 
 - **Instruction:** PC-20261130-PORTAL-FEEDBACK-PLAN.
 - **Design:** [`portal-ux-search/2026-11-30-portal-mockup-v3-ux-search-design.md`](portal-ux-search/2026-11-30-portal-mockup-v3-ux-search-design.md). It covers Feedback 8A and 8B, constraint-first search, report an issue, branch, timezone and the profile strip.
-- **Fixtures:** `portal-ux-search/fixtures/feedback-8a-8b-regression.json` (version 2, 30 Nov 2026 20:17; replaces `feedback-8b-search-regression-v1.json`).
+- **Fixtures:** `portal-ux-search/fixtures/feedback-8a-8b-regression.json` (version 3, 30 Nov 2026 20:38; replaces versions 2 and 1).
 - **Screenshots:** `portal-ux-search/screenshots/`.
 - **Canvas:** the same Design canvas, version `1796029982-83e9`. Page v3 holds the new boards; page v2 is unchanged.
 - **Aligned with S1-Portal-Admin-Config v1.0** (design section 17). D-PUX-3 merged into their D9. CR-R1 to CR-R3 withdrawn in favour of their S8 and S9.
@@ -429,3 +429,20 @@ These supersede the inline Course details panel (s1215) and the "Not recorded" f
   - SS-Portal-Admin-Config: Admin branch and branding;
   - S1-API-Frontend-Delivery with S2-Build: Portal screens.
 - No code, migration, setting or data was changed.
+
+### Decisions D-PUX-1 to D-PUX-8 (Platform Admin, 30 Nov 2026, PC-20261130-PORTAL-PHASE2A-AUTHORISED)
+
+| ID | Decision |
+|---|---|
+| D-PUX-1 | A named programme is a hard constraint on the course title and its recognised aliases. |
+| D-PUX-2 | With no level typed, the default sort is study level, then annual tuition from lowest. Otherwise the default is Best match. |
+| D-PUX-3 | Covered by S1-Portal-Admin-Config D9. |
+| D-PUX-4 | Viewers may send every report kind. This is design policy only: no extra access, least-privilege context, own reports only. It is not active until reporting (S8) is released separately. |
+| D-PUX-5 | A versioned `public.portal_course_search_v2`, with v1 kept for rollback. |
+| D-PUX-6 | Alternatives are separately labelled, collapsed and never exact. |
+| D-PUX-7 | Delegated to engineering. No unapproved extension, permission or spend. |
+| D-PUX-8 | Partial Phase 2: the S0 preflight first, then S6a, S7a and the Feedback 8A/8B search corrections only. Everything else is held. |
+
+- **Build specification:** design section 18.
+- **Boards:** canvas page "Phase 2a build", version `1796031710-4991`.
+- **Fixtures:** version 3.
