@@ -410,7 +410,7 @@ These supersede the inline Course details panel (s1215) and the "Not recorded" f
 
 - **Instruction:** PC-20261130-PORTAL-FEEDBACK-PLAN.
 - **Design:** [`portal-ux-search/2026-11-30-portal-mockup-v3-ux-search-design.md`](portal-ux-search/2026-11-30-portal-mockup-v3-ux-search-design.md). It covers Feedback 8A and 8B, constraint-first search, report an issue, branch, timezone and the profile strip.
-- **Fixtures:** `portal-ux-search/fixtures/feedback-8a-8b-regression.json` (version 2, 30 Nov 2026 20:40; replaces `feedback-8b-search-regression-v1.json`).
+- **Fixtures:** `portal-ux-search/fixtures/feedback-8a-8b-regression.json` (version 2, 30 Nov 2026 20:17; replaces `feedback-8b-search-regression-v1.json`).
 - **Screenshots:** `portal-ux-search/screenshots/`.
 - **Canvas:** the same Design canvas, version `1796029982-83e9`. Page v3 holds the new boards; page v2 is unchanged.
 - **Aligned with S1-Portal-Admin-Config v1.0** (design section 17). D-PUX-3 merged into their D9. CR-R1 to CR-R3 withdrawn in favour of their S8 and S9.

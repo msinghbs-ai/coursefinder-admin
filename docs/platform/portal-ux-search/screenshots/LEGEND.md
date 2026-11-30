@@ -2,7 +2,7 @@
 
 Captured 30 Nov 2026 with headless Chrome from the v3 boards. All data is sample data; provider names are fictional.
 Desktop boards: 1440 × 900 window, full-page capture. Phone boards: 412 × 915 window at device pixel ratio 2, full-page capture. PDF pages: A4 at 96 dpi (1123 × 794 landscape, 794 × 1123 portrait).
-Updated 30 Nov 2026 20:40 AEDT (V3-06 and V3-10 to V3-16 revised, V3-17 added). Measured widths, device pixel ratio and horizontal overflow (none) are in `MEASUREMENTS.json`. Blue numbered boxes mark the points below.
+Updated 30 Nov 2026 20:17 AEDT (V3-06 and V3-10 to V3-16 revised, V3-17 added). Measured widths, device pixel ratio and horizontal overflow (none) are in `MEASUREMENTS.json`. Blue numbered boxes mark the points below.
 
 ## V3-01 Courses, desktop: Prompt F with a typo (`V3-01-CoursesExact.png`)
 

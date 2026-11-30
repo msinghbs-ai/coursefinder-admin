@@ -394,7 +394,7 @@ All are new settings (G2) and additive reply keys. There is no new job (G1), no 
 
 ### 9.4 Fixture checksum
 
-`fixtures/feedback-8a-8b-regression.json` version 2: md5 `70a5fab60ac399f637954cda0a3838c7` (also in `fixtures/MD5SUMS`). Version 1 (md5 `fed89dbdd40c5556e643ffaa2475f0aa`, Admin #1444) is superseded and stays in Git history. Every oracle SQL parses with the Postgres parser (pglast, 30 Nov 2026). They have not been run against live data in Phase 1.
+`fixtures/feedback-8a-8b-regression.json` version 2: md5 `04cd1354de194376fdb0f075ec4b3f8e` (also in `fixtures/MD5SUMS`). Version 1 (md5 `fed89dbdd40c5556e643ffaa2475f0aa`, Admin #1444) is superseded and stays in Git history. Every oracle SQL parses with the Postgres parser (pglast, 30 Nov 2026). They have not been run against live data in Phase 1.
 
 ---
 
@@ -528,7 +528,7 @@ Slices S6a (time zone) and S7a (quick-select) are their quick wins. The screen p
 ## 15. Change log
 
 - 30 Nov 2026, 20:02 AEDT, SS-Portal-UX-Search: v3 design, fixtures, screenshots and canvas created (Phase 1).
-- 30 Nov 2026, 20:40 AEDT, S1-Portal-UX-Search (PC-20261130-PORTAL-FEEDBACK-AUTHORISED):
+- 30 Nov 2026, 20:17 AEDT, S1-Portal-UX-Search (PC-20261130-PORTAL-FEEDBACK-AUTHORISED):
   - lane renamed;
   - sections 16 and 17 added (Feedback 8A screens confirmed from the reporter's screenshots; reconciliation with S1-Portal-Admin-Config v1.0);
   - fixtures moved to version 2 (`feedback-8a-8b-regression.json`);

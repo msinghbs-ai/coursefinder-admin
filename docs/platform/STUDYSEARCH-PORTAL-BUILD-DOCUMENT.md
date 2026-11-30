@@ -157,7 +157,7 @@ S2-Build: act on anything the UAT finds, including the course detail and entry r
 
 ## 8. Checkpoint log
 
-- 30 Nov 2026 20:40 AEDT, S1-Portal-UX-Search (PC-20261130-PORTAL-FEEDBACK-AUTHORISED):
+- 30 Nov 2026 20:17 AEDT, S1-Portal-UX-Search (PC-20261130-PORTAL-FEEDBACK-AUTHORISED):
   - Lane renamed.
   - Feedback 8A screens confirmed from the reporter's screenshots:
     - 8A.01: the Dashboard greeting and date use Melbourne time;
@@ -165,7 +165,7 @@ S2-Build: act on anything the UAT finds, including the course detail and entry r
     - 8A.04: the Charles Sturt 074611E drawer lists July, March, November.
   - 8A.03 fields identified for the data owner: Whitireia and WelTec, Nepal row, 65% shown against the 80% official.
   - Reconciled with S1-Portal-Admin-Config v1.0.
-  - Fixtures v2 `feedback-8a-8b-regression.json` (md5 `70a5fab60ac399f637954cda0a3838c7`).
+  - Fixtures v2 `feedback-8a-8b-regression.json` (md5 `04cd1354de194376fdb0f075ec4b3f8e`).
   - Canvas `1796029982-83e9`.
   - Design only. US$0.
 - 30 Nov 2026 20:02 AEDT, SS-Portal-UX-Search: Mockup v3 and the UX/search design are recorded (Phase 1, design only), in `docs/platform/portal-ux-search/` with the design, fixtures and annotated screenshots.
