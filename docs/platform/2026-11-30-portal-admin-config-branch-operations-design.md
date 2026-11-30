@@ -745,4 +745,5 @@ Recorded from the Platform Admin's answer in chat `S1-Portal-Admin-Config`. Thes
 | Date | Change |
 |---|---|
 | 30 Nov 2026 | v1.0 proposed by `S1-Portal-Admin-Config` (Opus 5.5) |
+| 30 Nov 2026 | Recorded times corrected: v1.0 lodged 19:56, decisions given about 20:15, v1.1 recorded 20:25 AEDT (earlier entries in the master plan, register and M3 were written ahead of the clock).
 | 30 Nov 2026 | v1.1: reconciled with S1-Portal-UX-Search (Admin #1447: FB-8A.01/8A.02 causes, A to Z place kept); Platform Admin decisions D1–D10 recorded; D2 transition (preassign, `unassigned`, no expansion), D6 hold and manual purge, D7 approved logo library and disclaimer additions, D9 contact fields; tests N31–N44; S2 split into S2a and S2b; section 24 Phase 2 scope for consolidated approval; chat names updated to S1 |
