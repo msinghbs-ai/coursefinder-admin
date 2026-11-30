@@ -184,18 +184,74 @@ S1 merged #1809 as `dc5a1ea`. Migration `20261204051000` is applied; the head is
 - **Live trace for AU 106405J:** destination AU released; 4 editions.
 - **Unchanged:** `gdam_l1_lineage_check_v1` ok; locks 7,588; departures held at 701; consumer API 75/48.
 
-## 3c. DW-05 binding acceptance (natural NZ cohort, 30 Nov)
+## 3c. DW-05 binding recovery acceptance (complete, 30 Nov 2026 19:20 AEDT)
 
-The cohort was remapped at 06:05 UTC, and the unattended binding job then ran without any forced re-read.
+All results below were read from production, read only.
 
-| Tick (UTC) | Rows touched | Newly bound |
+| Criterion | Evidence | Result |
 |---|---|---|
-| 06:10 | 153 | 28 |
-| 06:15 | 242 | 157 |
-| 06:20 | 218 | 86 |
-| 06:25 | 326 | 92 |
+| Persistent Holmesglen international bindings | **092390G:** bound to `…/bachelor-of-sport-business-int`, basis `manual`, identity `cricos_code`, read, bound 29 Nov 01:59 UTC, evidence `3492b66b`.<br>**120047J:** bound to `…/certificate-iii-in-pathology-pathology-collection-int`, basis `manual`, identity `cricos_code`, read, bound 29 Nov 01:59 UTC, evidence `a30ed353`.<br>Neither has changed since. | PASS |
+| Three active regular-reader AER rows | 092390G: 1 active; 120047J: 2 active | PASS |
+| Original structured receipt dispositions, no replay | DOT receipts `a3fb388a` (120047J) and `bbdfb97b` (092390G) are `compared`, set 29 Nov 06:07 UTC by the existing intake continuation (s1321). Neither was replayed. | PASS |
+| 119494G held for its evidence hash discrepancy | DOT receipt `ab9aa844` is still `held`. 0 active AER rows, so nothing was admitted. The page binding (`title_match`, `exact_title`) is unchanged. | PASS (held) |
+| Two unattended result-bearing cycles | The natural NZ focus cohort was remapped at 06:05 UTC. Job 47 then bound, unattended: 06:10 (28 of 153 rows), 06:15 (157 of 242), 06:20 (86 of 218), 06:25 (92 of 326). The five universities had 185 rows touched and 30 newly bound. | PASS |
+| Identity negatives | Across every NZ tick since 06:00 UTC, 0 W31-protected rows were touched (`read` with `cricos_code`, `nzqa_code`, `adapter_code` or `manual` identity: AUT 182, Auckland 12 and Otago 4 held). 0 manual-basis rows were touched. Mismatch and ambiguous candidates were recorded, not bound. | PASS |
+| Lock-neutral | Manual locks 7,588 before and after. No binding on a lock was written. | PASS |
 
-Across these runs, 0 W31-protected rows and 0 manual-basis rows were touched, and locks stayed at 7,588. **Result: PASS** (admin #1293 comment 7271021355).
+**Not done, by design:** no forced re-read, no receipt replay and no lock bypass. Holmesglen's own remap is still due 28 Dec, and it was not forced.
+
+**Note for the owner:** 092390G's canonical `course_url` is the domestic page, while its binding is the international (`-int`) page. This is outside DW-05, which covers the bindings. It is listed for S1-Data-Gaps, the official URL owner, and is not changed here.
+
+### 3d. s1429 owner proof (trace, negative, cycle)
+
+- **Trace:** in production, `security.pim_record_trace_v1` returns `governed_admission` for AU 106405J: AU released, 4 editions, evidence SHA-256.
+- **Negative:** `authenticated` and `anon` cannot execute `security.gdam_course_lineage_v1` (`has_function_privilege` false).
+- **Cycle:** the read is read-only and computed on demand. Its L1 values change only when a natural register cycle writes new editions, which will be checked on 2 Dec and 9 Dec together with `gdam_l1_lineage_check_v1`. Its L4 values change only when a decision is made.
+
+### 3e. Location and contact pages are never a course page (s1430, Pilot #1826; 1 Dec 2026 02:05 AEDT)
+
+**What was wrong (DW05, Academy of Diving 3887 / 2235).** Title search bound the provider's location pages as course pages. The read refused each one, and the binder moved to the next search result, which was another location page. Each step is a paid render:
+- 3887 went `location.php?id=1` -> `location.php?id=22`;
+- 2235 went `location.php?id=26` -> `p-locat.php?id=18`;
+- 2 credits in total, with no evidence, identity or link from either page.
+
+Measured live (read only):
+- 10 earlier location or contact bindings at 9 providers ended as `identity_mismatch` after a read;
+- 5 such pages are bound now (Academy of Diving 2, Xceed 2, WCE 1), all `needs_render`, with no identity, no lock and no active official link.
+
+Holding two URLs would not stop the next rebind (S1-Build, admin #1293 comment 7281816733). The rehearsed hold in 7277984422 is withdrawn in favour of this rule.
+
+**Rule.** The rule is the existing setting `pages.not_course_patterns` ("Never a course page", Settings › Pipeline settings › Course pages). `security.not_course_page_v1` reads it, and the trigger `coverage_page_refused_host` applies it in every binding lane, so there is no binder code change. Three patterns are added:
+
+| Pattern | Catches |
+|---|---|
+| `/(p-)?locat(e\|ion\|ions)?\.php(\?\|$)` | location page scripts |
+| `/(our-\|find-\|campus-)?locations?/?(\?.*)?$` | a trailing locations page |
+| `/(find-us\|contact(-us)?(-[a-z0-9-]+)?)/?(\?.*)?$` | a trailing contact page |
+
+Two kinds of address are kept and covered by regression cases in `s1430`:
+- a campus inside a course address (SIT `.../course/<title>/campus/Queenstown`);
+- a contact path with more parts after it (Trinity `.../contact/enrolments/international-students`, read by CRICOS code).
+
+Against every row of `pipeline.coverage_course_pages`: 0 matches on a page read with an identity, set by hand or locked.
+
+**Existing pages.** The 5 bound pages that match are blocked for their course and marked `mismatch` / `not_course_page`, with the next read cleared, as on 21 Oct (20261021235000). None has an active official link, so nothing reaches the consumer and no search refresh is needed.
+
+**Qualification.** Rolled-back rehearsal 46445764290 passed (md5 `23f1a2ec`):
+- patterns went from 4 to 7;
+- both Academy of Diving courses became `mismatch` / `not_course_page` with no next read;
+- 5 blocks were added;
+- pages read with an identity that match: 0;
+- locks stayed at 7,588.
+
+The one remaining bound match is pre-existing and was left alone on purpose: MacEwan, a `journals.` address with an `official_url` lock.
+
+**Checks.**
+- G1: no job.
+- G2: an existing setting, with its reason and an audit event.
+- G3: 75/48 unchanged.
+- No spend: the change stops renders.
+- S1-Build releases it. After the deploy, RM2 reads back the setting and the five pages.
 
 ## 4. Open and not claimed
 
@@ -203,4 +259,4 @@ Across these runs, 0 W31-protected rows and 0 manual-basis rows were touched, an
 - **Completion test.** DW-06.N1 L1 is recorded complete after the natural CRICOS cycles on 2 Dec and 9 Dec. The test is `security.gdam_l1_lineage_check_v1()` (S1 s1406) returning `ok = true` after each cycle, with observation counts that move. At 16:20 AEDT it showed 27,230 current and 32,236 superseded, 0 faults.
 - Full onboarding completion (provider and course creation across destinations) is not established by these adapters. The AU onboarding writer `svc_layer1_apply_cricos_records` is unchanged and remains AU-only.
 - NZ and CA register facts stay dry run only until the Platform Admin decides otherwise. That decision is not requested now.
-- s1430 to s1434 remain reserved for RM2. Further RM2 versions are on the 3 Dec slot (`2026120305xxxx`).
+- s1430 is used (Pilot #1826, version `20261208051000`). s1431 to s1434 remain reserved for RM2; further RM2 versions go above the live head.
