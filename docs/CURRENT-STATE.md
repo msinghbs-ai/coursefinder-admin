@@ -1,5 +1,5 @@
 **S1-API-Frontend-Delivery, 30 Nov 2026 19:20 AEDT (PC-20261130-D12-D13-AUTHORISED): Newcastle D13 before snapshot taken; 412px of the read-back block measured.**
-- **Before snapshot** of the 28 consumer surfaces for 0100472 and 095149D (hashes, expected-after list, rendered-consumer status) is in `docs/platform/2026-11-30-newcastle-d13-consumer-regression.md`, with the query beside it. S1-Build quarantines; this lane compares after, nothing is changed here.
+- **Before snapshot** of the 30 consumer surface results for 0100472 and 095149D (hashes, expected-after list, rendered-consumer status) is in `docs/platform/2026-11-30-newcastle-d13-consumer-regression.md`, with the query beside it. S1-Build quarantines; this lane compares after, nothing is changed here.
 - **Authenticated 412px:** the s1470 read-back block measured live in the signed-in built-in browser at 412px (mobile emulation): no horizontal overflow, tables stack inside the 328px block, 0 overflowing children. The panel text is small (144 of 282 text nodes under 11px, minimum 9px, the same as desktop) and several controls are 24 to 30px high; the s121 phone guard does not cover this screen.
 
 **S2-RM-Design, 30 Nov 2026 18:50 AEDT: DW-06.N1 and DW-03.N1, s1425 to s1429 all live and read back.**
