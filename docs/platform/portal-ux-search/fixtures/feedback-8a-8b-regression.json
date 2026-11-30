@@ -1,13 +1,23 @@
 {
   "fixture": "feedback-8a-8b-regression",
-  "version": 2,
-  "supersedes": "feedback-8b-search-regression-v1.json (version 1, md5 fed89dbdd40c5556e643ffaa2475f0aa, Admin #1444); v2 aligns time and quick-select units with S1-Portal-Admin-Config design v1.0 and adds the 8A evidence and display units",
+  "version": 3,
+  "supersedes": "version 2 (md5 04cd1354de194376fdb0f075ec4b3f8e, Admin #1448) and version 1 (feedback-8b-search-regression-v1.json, md5 fed89dbdd40c5556e643ffaa2475f0aa, Admin #1444). v3 records the Platform Admin decisions D-PUX-1 to D-PUX-8 (PC-20261130-PORTAL-PHASE2A-AUTHORISED), targets public.portal_course_search_v2, tags every case and unit with its Phase 2 slice, and adds S6a/S7a units and the design-only Viewer reporting tests",
   "created": "2026-11-30T21:00:00+11:00",
   "created_by": "S1-Portal-UX-Search (was SS-Portal-UX-Search; Claude Code, claude-opus-5-5)",
-  "updated": "2026-11-30T20:12:00+11:00",
+  "updated": "2026-11-30T20:41:00+11:00",
+  "decisions": {
+    "D-PUX-1": "approved: a named programme is a hard constraint on title and recognised aliases",
+    "D-PUX-2": "approved: default sort is study level then annual fee ascending when no level is typed, otherwise best match",
+    "D-PUX-3": "covered by S1-Portal-Admin-Config D9",
+    "D-PUX-4": "approved as design policy only: Viewers may send every report kind; own reports only; least-privilege context; no extra access; not active until reporting (S8) is separately released",
+    "D-PUX-5": "approved: public.portal_course_search_v2 with v1 kept for rollback",
+    "D-PUX-6": "approved: alternatives always separately labelled and collapsed, never exact",
+    "D-PUX-7": "delegated to engineering (S2-Build with S1-Build); no unapproved extension, permission or spend",
+    "D-PUX-8": "partial Phase 2 approved: S0 preflight, then S6a, S7a and the Feedback 8A/8B search corrections CR-S1 to CR-S6, CR-C1, CR-C2 only"
+  },
   "design": "docs/platform/portal-ux-search/2026-11-30-portal-mockup-v3-ux-search-design.md",
-  "related_design": "docs/platform/2026-11-30-portal-admin-config-branch-operations-design.md (S1-Portal-Admin-Config v1.0)",
-  "instruction": "PC-20261130-PORTAL-FEEDBACK-PLAN; PC-20261130-PORTAL-FEEDBACK-AUTHORISED",
+  "related_design": "docs/platform/2026-11-30-portal-admin-config-branch-operations-design.md (S1-Portal-Admin-Config v1.2; its sections 24.3 to 24.6 are authoritative for S0, S6a and S7a)",
+  "instruction": "PC-20261130-PORTAL-FEEDBACK-PLAN; PC-20261130-PORTAL-FEEDBACK-AUTHORISED; PC-20261130-PORTAL-PHASE2A-AUTHORISED",
   "status": "Phase 1 acceptance fixture. Not yet wired to a Pilot spec; the owner (S2-Build) copies it byte for byte to Pilot tests/fixtures/portal/ in Phase 2.",
   "feedback_8a_evidence": {
     "source": "Feedback 8A document (Drive Feedback folder, 'Feedback -8A-Study Search Comments.docx'), nine screenshots read 30 Nov 2026",
@@ -18,6 +28,52 @@
     "FB-8A.05": "Screen confirmed: Entry Requirements with Nepal and Bachelor selected; several Adelaide University cards show IELTS Academic overall only, no component bands (data, S1-ELR), while others show bands.",
     "FB-8A.06": "Screen confirmed: with Nepal chosen, Entry Requirements cards show Australian Year 12 / ATAR and SACE rows as the academic entry. Data gap (no Nepal row) plus a display defect (rows for another country's qualification are not set apart), covered by U-8A06.",
     "FB-8A.07": "Reporter text: 'Sydney' understood, 'Sydne' not; covered by cases 8A-07a and 8A-07b."
+  },
+  "viewer_reporting_policy_tests": {
+    "phase": "held: design policy only (D-PUX-4). Not active until reporting slice S8 is separately released; these tests are written now so S8 ships with them.",
+    "policy": "A Viewer (rank 1) may send every report kind (data, search, screen, proposal, access, performance, other) from screens a Viewer can open. A Viewer reads only their own reports. The context a Viewer's report carries is least-privilege: route, measured viewport, Portal version, display time zone, the query and constraint chips, and the course or provider id shown; never a proposal, student, saved list or another person's data. Sending a report grants no access.",
+    "tests": [
+      {
+        "id": "N-V1",
+        "case": "Viewer submits a data report on a course they can open",
+        "expect": "accepted; origin portal; reporter is the Viewer"
+      },
+      {
+        "id": "N-V2",
+        "case": "Viewer submits a search report from Courses",
+        "expect": "accepted; context holds query and chips only"
+      },
+      {
+        "id": "N-V3",
+        "case": "Viewer submits a screen report with a screenshot",
+        "expect": "accepted under S9 attachment rules; the Viewer can view only their own attachment"
+      },
+      {
+        "id": "N-V4",
+        "case": "Viewer submits a proposal report naming a proposal id",
+        "expect": "refused 42501 (a Viewer cannot read proposals); no proposal id is stored"
+      },
+      {
+        "id": "N-V5",
+        "case": "Viewer reads another person's report by id",
+        "expect": "P0002 (same answer as not found)"
+      },
+      {
+        "id": "N-V6",
+        "case": "Viewer report context includes a student name or saved-list ids",
+        "expect": "the server drops keys not on the Viewer allow-list; nothing is stored beyond it"
+      },
+      {
+        "id": "N-V7",
+        "case": "After sending a report the Viewer opens Saved courses or Proposals",
+        "expect": "still refused (no access gained)"
+      },
+      {
+        "id": "N-V8",
+        "case": "Viewer acknowledges or archives their own closed report",
+        "expect": "accepted; acknowledging someone else's is refused"
+      }
+    ]
   },
   "assumptions": [
     "Each 8B prompt was run with Study in = Australia (every prompt names an Australian place or was reported against Australian courses); request.countries = ['AU'].",
@@ -36,6 +92,8 @@
       "id": "8B-A",
       "register_rows": [],
       "prompt": "Bachelor of Engineering Sydney Under 40,000",
+      "phase": "2a (CR-S1 to CR-S6, CR-C1, CR-C2)",
+      "function": "public.portal_course_search_v2",
       "request": {
         "q": "Bachelor of Engineering Sydney Under 40,000",
         "countries": [
@@ -73,7 +131,8 @@
           "INV-2 No course appears in both exact[] and alternatives[].",
           "INV-3 Every alternatives[] entry has at least one unmet[] item; each unmet item names one understood constraint key and a plain-English text.",
           "INV-4 exact_total equals the oracle count; the statement sentence names every applied constraint.",
-          "INV-5 Alternatives are collapsed by default on the Courses screen (setting portal_search.alternatives_default) and are never styled, counted or labelled as matches.",
+          "INV-5 Alternatives are computed whatever the exact count, collapsed by default on the Courses screen (D-PUX-6; setting portal_search.alternatives_default = collapsed) and never styled, counted or labelled as matches.",
+          "INV-9 public.portal_course_search_v1 still answers with its s1279 behaviour (rollback, D-PUX-5); the Portal reads which version to call from a setting.",
           "INV-6 Any intake list in a card, detail or proposal is in ascending date order with its year.",
           "INV-7 A course with no recorded value for a constrained field is never in exact[]; if listed as an alternative its unmet text says 'not recorded' (or 'not published' where the provider states none).",
           "INV-8 A fee shown on a card carries its fee year; the budget test used that same fee option."
@@ -104,6 +163,8 @@
         "FB-8B.PB-01"
       ],
       "prompt": "Bachelor of Engineering Sydney Under 40,000 in University",
+      "phase": "2a (CR-S1 to CR-S6, CR-C1, CR-C2)",
+      "function": "public.portal_course_search_v2",
       "request": {
         "q": "Bachelor of Engineering Sydney Under 40,000 in University",
         "countries": [
@@ -146,7 +207,8 @@
           "INV-2 No course appears in both exact[] and alternatives[].",
           "INV-3 Every alternatives[] entry has at least one unmet[] item; each unmet item names one understood constraint key and a plain-English text.",
           "INV-4 exact_total equals the oracle count; the statement sentence names every applied constraint.",
-          "INV-5 Alternatives are collapsed by default on the Courses screen (setting portal_search.alternatives_default) and are never styled, counted or labelled as matches.",
+          "INV-5 Alternatives are computed whatever the exact count, collapsed by default on the Courses screen (D-PUX-6; setting portal_search.alternatives_default = collapsed) and never styled, counted or labelled as matches.",
+          "INV-9 public.portal_course_search_v1 still answers with its s1279 behaviour (rollback, D-PUX-5); the Portal reads which version to call from a setting.",
           "INV-6 Any intake list in a card, detail or proposal is in ascending date order with its year.",
           "INV-7 A course with no recorded value for a constrained field is never in exact[]; if listed as an alternative its unmet text says 'not recorded' (or 'not published' where the provider states none).",
           "INV-8 A fee shown on a card carries its fee year; the budget test used that same fee option.",
@@ -179,6 +241,8 @@
         "FB-8B.PC-01"
       ],
       "prompt": "Master of Biotechnology Melbourne under 40,000",
+      "phase": "2a (CR-S1 to CR-S6, CR-C1, CR-C2)",
+      "function": "public.portal_course_search_v2",
       "request": {
         "q": "Master of Biotechnology Melbourne under 40,000",
         "countries": [
@@ -216,7 +280,8 @@
           "INV-2 No course appears in both exact[] and alternatives[].",
           "INV-3 Every alternatives[] entry has at least one unmet[] item; each unmet item names one understood constraint key and a plain-English text.",
           "INV-4 exact_total equals the oracle count; the statement sentence names every applied constraint.",
-          "INV-5 Alternatives are collapsed by default on the Courses screen (setting portal_search.alternatives_default) and are never styled, counted or labelled as matches.",
+          "INV-5 Alternatives are computed whatever the exact count, collapsed by default on the Courses screen (D-PUX-6; setting portal_search.alternatives_default = collapsed) and never styled, counted or labelled as matches.",
+          "INV-9 public.portal_course_search_v1 still answers with its s1279 behaviour (rollback, D-PUX-5); the Portal reads which version to call from a setting.",
           "INV-6 Any intake list in a card, detail or proposal is in ascending date order with its year.",
           "INV-7 A course with no recorded value for a constrained field is never in exact[]; if listed as an alternative its unmet text says 'not recorded' (or 'not published' where the provider states none).",
           "INV-8 A fee shown on a card carries its fee year; the budget test used that same fee option.",
@@ -250,6 +315,8 @@
         "FB-8B.PD-02"
       ],
       "prompt": "Master of Data Science under 40,000 2027 Melbourne only 1.5 years",
+      "phase": "2a (CR-S1 to CR-S6, CR-C1, CR-C2)",
+      "function": "public.portal_course_search_v2",
       "request": {
         "q": "Master of Data Science under 40,000 2027 Melbourne only 1.5 years",
         "countries": [
@@ -299,7 +366,8 @@
           "INV-2 No course appears in both exact[] and alternatives[].",
           "INV-3 Every alternatives[] entry has at least one unmet[] item; each unmet item names one understood constraint key and a plain-English text.",
           "INV-4 exact_total equals the oracle count; the statement sentence names every applied constraint.",
-          "INV-5 Alternatives are collapsed by default on the Courses screen (setting portal_search.alternatives_default) and are never styled, counted or labelled as matches.",
+          "INV-5 Alternatives are computed whatever the exact count, collapsed by default on the Courses screen (D-PUX-6; setting portal_search.alternatives_default = collapsed) and never styled, counted or labelled as matches.",
+          "INV-9 public.portal_course_search_v1 still answers with its s1279 behaviour (rollback, D-PUX-5); the Portal reads which version to call from a setting.",
           "INV-6 Any intake list in a card, detail or proposal is in ascending date order with its year.",
           "INV-7 A course with no recorded value for a constrained field is never in exact[]; if listed as an alternative its unmet text says 'not recorded' (or 'not published' where the provider states none).",
           "INV-8 A fee shown on a card carries its fee year; the budget test used that same fee option.",
@@ -336,6 +404,8 @@
         "FB-8B.PE-01"
       ],
       "prompt": "Master of Data Science under 60,000 Hobart",
+      "phase": "2a (CR-S1 to CR-S6, CR-C1, CR-C2)",
+      "function": "public.portal_course_search_v2",
       "request": {
         "q": "Master of Data Science under 60,000 Hobart",
         "countries": [
@@ -373,7 +443,8 @@
           "INV-2 No course appears in both exact[] and alternatives[].",
           "INV-3 Every alternatives[] entry has at least one unmet[] item; each unmet item names one understood constraint key and a plain-English text.",
           "INV-4 exact_total equals the oracle count; the statement sentence names every applied constraint.",
-          "INV-5 Alternatives are collapsed by default on the Courses screen (setting portal_search.alternatives_default) and are never styled, counted or labelled as matches.",
+          "INV-5 Alternatives are computed whatever the exact count, collapsed by default on the Courses screen (D-PUX-6; setting portal_search.alternatives_default = collapsed) and never styled, counted or labelled as matches.",
+          "INV-9 public.portal_course_search_v1 still answers with its s1279 behaviour (rollback, D-PUX-5); the Portal reads which version to call from a setting.",
           "INV-6 Any intake list in a card, detail or proposal is in ascending date order with its year.",
           "INV-7 A course with no recorded value for a constrained field is never in exact[]; if listed as an alternative its unmet text says 'not recorded' (or 'not published' where the provider states none).",
           "INV-8 A fee shown on a card carries its fee year; the budget test used that same fee option.",
@@ -406,6 +477,8 @@
         "FB-8B.PF-01"
       ],
       "prompt": "Bachelor of Nursing under 40,000 Sydney July",
+      "phase": "2a (CR-S1 to CR-S6, CR-C1, CR-C2)",
+      "function": "public.portal_course_search_v2",
       "request": {
         "q": "Bachelor of Nursing under 40,000 Sydney July",
         "countries": [
@@ -450,7 +523,8 @@
           "INV-2 No course appears in both exact[] and alternatives[].",
           "INV-3 Every alternatives[] entry has at least one unmet[] item; each unmet item names one understood constraint key and a plain-English text.",
           "INV-4 exact_total equals the oracle count; the statement sentence names every applied constraint.",
-          "INV-5 Alternatives are collapsed by default on the Courses screen (setting portal_search.alternatives_default) and are never styled, counted or labelled as matches.",
+          "INV-5 Alternatives are computed whatever the exact count, collapsed by default on the Courses screen (D-PUX-6; setting portal_search.alternatives_default = collapsed) and never styled, counted or labelled as matches.",
+          "INV-9 public.portal_course_search_v1 still answers with its s1279 behaviour (rollback, D-PUX-5); the Portal reads which version to call from a setting.",
           "INV-6 Any intake list in a card, detail or proposal is in ascending date order with its year.",
           "INV-7 A course with no recorded value for a constrained field is never in exact[]; if listed as an alternative its unmet text says 'not recorded' (or 'not published' where the provider states none).",
           "INV-8 A fee shown on a card carries its fee year; the budget test used that same fee option.",
@@ -486,6 +560,8 @@
         "FB-8B.PG-01"
       ],
       "prompt": "Bachelor of Construction Management Melbourne under 20,000 July",
+      "phase": "2a (CR-S1 to CR-S6, CR-C1, CR-C2)",
+      "function": "public.portal_course_search_v2",
       "request": {
         "q": "Bachelor of Construction Management Melbourne under 20,000 July",
         "countries": [
@@ -530,7 +606,8 @@
           "INV-2 No course appears in both exact[] and alternatives[].",
           "INV-3 Every alternatives[] entry has at least one unmet[] item; each unmet item names one understood constraint key and a plain-English text.",
           "INV-4 exact_total equals the oracle count; the statement sentence names every applied constraint.",
-          "INV-5 Alternatives are collapsed by default on the Courses screen (setting portal_search.alternatives_default) and are never styled, counted or labelled as matches.",
+          "INV-5 Alternatives are computed whatever the exact count, collapsed by default on the Courses screen (D-PUX-6; setting portal_search.alternatives_default = collapsed) and never styled, counted or labelled as matches.",
+          "INV-9 public.portal_course_search_v1 still answers with its s1279 behaviour (rollback, D-PUX-5); the Portal reads which version to call from a setting.",
           "INV-6 Any intake list in a card, detail or proposal is in ascending date order with its year.",
           "INV-7 A course with no recorded value for a constrained field is never in exact[]; if listed as an alternative its unmet text says 'not recorded' (or 'not published' where the provider states none).",
           "INV-8 A fee shown on a card carries its fee year; the budget test used that same fee option.",
@@ -566,6 +643,8 @@
         "FB-8B.PH-02"
       ],
       "prompt": "Bachelor of Early Childhood Education Sydney",
+      "phase": "2a (CR-S1 to CR-S6, CR-C1, CR-C2)",
+      "function": "public.portal_course_search_v2",
       "request": {
         "q": "Bachelor of Early Childhood Education Sydney",
         "countries": [
@@ -594,7 +673,8 @@
           "INV-2 No course appears in both exact[] and alternatives[].",
           "INV-3 Every alternatives[] entry has at least one unmet[] item; each unmet item names one understood constraint key and a plain-English text.",
           "INV-4 exact_total equals the oracle count; the statement sentence names every applied constraint.",
-          "INV-5 Alternatives are collapsed by default on the Courses screen (setting portal_search.alternatives_default) and are never styled, counted or labelled as matches.",
+          "INV-5 Alternatives are computed whatever the exact count, collapsed by default on the Courses screen (D-PUX-6; setting portal_search.alternatives_default = collapsed) and never styled, counted or labelled as matches.",
+          "INV-9 public.portal_course_search_v1 still answers with its s1279 behaviour (rollback, D-PUX-5); the Portal reads which version to call from a setting.",
           "INV-6 Any intake list in a card, detail or proposal is in ascending date order with its year.",
           "INV-7 A course with no recorded value for a constrained field is never in exact[]; if listed as an alternative its unmet text says 'not recorded' (or 'not published' where the provider states none).",
           "INV-8 A fee shown on a card carries its fee year; the budget test used that same fee option.",
@@ -626,6 +706,8 @@
         "FB-8B.PI-01"
       ],
       "prompt": "Social Work",
+      "phase": "2a (CR-S1 to CR-S6, CR-C1, CR-C2)",
+      "function": "public.portal_course_search_v2",
       "request": {
         "q": "Social Work",
         "countries": [
@@ -646,11 +728,13 @@
           "INV-2 No course appears in both exact[] and alternatives[].",
           "INV-3 Every alternatives[] entry has at least one unmet[] item; each unmet item names one understood constraint key and a plain-English text.",
           "INV-4 exact_total equals the oracle count; the statement sentence names every applied constraint.",
-          "INV-5 Alternatives are collapsed by default on the Courses screen (setting portal_search.alternatives_default) and are never styled, counted or labelled as matches.",
+          "INV-5 Alternatives are computed whatever the exact count, collapsed by default on the Courses screen (D-PUX-6; setting portal_search.alternatives_default = collapsed) and never styled, counted or labelled as matches.",
+          "INV-9 public.portal_course_search_v1 still answers with its s1279 behaviour (rollback, D-PUX-5); the Portal reads which version to call from a setting.",
           "INV-6 Any intake list in a card, detail or proposal is in ascending date order with its year.",
           "INV-7 A course with no recorded value for a constrained field is never in exact[]; if listed as an alternative its unmet text says 'not recorded' (or 'not published' where the provider states none).",
           "INV-8 A fee shown on a card carries its fee year; the budget test used that same fee option.",
-          "INV-I1 With D-PUX-2 (a), the default sort is 'level_fee': study level order (ref study-level rank; Bachelor before Master before Doctorate) ascending, then displayed annual fee ascending, courses with no fee last within their level.",
+          "INV-I1 D-PUX-2 (approved): with no level typed the default sort is level_fee: study level order (ref study-level rank; Bachelor before Master before Doctorate) ascending, then displayed annual fee ascending, courses with no fee last within their level; reply.sort = level_fee.",
+          "INV-I3 With a level typed (cases 8B-A to 8B-H, 8B-J) the default sort is best; reply.sort = best.",
           "INV-I2 Changing Sort to 'Best match' restores meaning ranking; the choice is kept per person."
         ],
         "statement": {
@@ -678,6 +762,8 @@
         "FB-8B.PJ-02"
       ],
       "prompt": "Bachelor of Nursing Sep",
+      "phase": "2a (CR-S1 to CR-S6, CR-C1, CR-C2)",
+      "function": "public.portal_course_search_v2",
       "request": {
         "q": "Bachelor of Nursing Sep",
         "countries": [
@@ -710,7 +796,8 @@
           "INV-2 No course appears in both exact[] and alternatives[].",
           "INV-3 Every alternatives[] entry has at least one unmet[] item; each unmet item names one understood constraint key and a plain-English text.",
           "INV-4 exact_total equals the oracle count; the statement sentence names every applied constraint.",
-          "INV-5 Alternatives are collapsed by default on the Courses screen (setting portal_search.alternatives_default) and are never styled, counted or labelled as matches.",
+          "INV-5 Alternatives are computed whatever the exact count, collapsed by default on the Courses screen (D-PUX-6; setting portal_search.alternatives_default = collapsed) and never styled, counted or labelled as matches.",
+          "INV-9 public.portal_course_search_v1 still answers with its s1279 behaviour (rollback, D-PUX-5); the Portal reads which version to call from a setting.",
           "INV-6 Any intake list in a card, detail or proposal is in ascending date order with its year.",
           "INV-7 A course with no recorded value for a constrained field is never in exact[]; if listed as an alternative its unmet text says 'not recorded' (or 'not published' where the provider states none).",
           "INV-8 A fee shown on a card carries its fee year; the budget test used that same fee option.",
@@ -744,6 +831,8 @@
         "FB-8A.07"
       ],
       "prompt": "Bachelor of Nursing Sydne",
+      "phase": "2a (CR-S1 to CR-S6, CR-C1, CR-C2)",
+      "function": "public.portal_course_search_v2",
       "request": {
         "q": "Bachelor of Nursing Sydne",
         "countries": [
@@ -774,7 +863,8 @@
           "INV-2 No course appears in both exact[] and alternatives[].",
           "INV-3 Every alternatives[] entry has at least one unmet[] item; each unmet item names one understood constraint key and a plain-English text.",
           "INV-4 exact_total equals the oracle count; the statement sentence names every applied constraint.",
-          "INV-5 Alternatives are collapsed by default on the Courses screen (setting portal_search.alternatives_default) and are never styled, counted or labelled as matches.",
+          "INV-5 Alternatives are computed whatever the exact count, collapsed by default on the Courses screen (D-PUX-6; setting portal_search.alternatives_default = collapsed) and never styled, counted or labelled as matches.",
+          "INV-9 public.portal_course_search_v1 still answers with its s1279 behaviour (rollback, D-PUX-5); the Portal reads which version to call from a setting.",
           "INV-6 Any intake list in a card, detail or proposal is in ascending date order with its year.",
           "INV-7 A course with no recorded value for a constrained field is never in exact[]; if listed as an alternative its unmet text says 'not recorded' (or 'not published' where the provider states none).",
           "INV-8 A fee shown on a card carries its fee year; the budget test used that same fee option.",
@@ -806,6 +896,8 @@
         "FB-8A.07"
       ],
       "prompt": "bachelor of nursing in melborne uni",
+      "phase": "2a (CR-S1 to CR-S6, CR-C1, CR-C2)",
+      "function": "public.portal_course_search_v2",
       "request": {
         "q": "bachelor of nursing in melborne uni",
         "countries": [
@@ -841,7 +933,8 @@
           "INV-2 No course appears in both exact[] and alternatives[].",
           "INV-3 Every alternatives[] entry has at least one unmet[] item; each unmet item names one understood constraint key and a plain-English text.",
           "INV-4 exact_total equals the oracle count; the statement sentence names every applied constraint.",
-          "INV-5 Alternatives are collapsed by default on the Courses screen (setting portal_search.alternatives_default) and are never styled, counted or labelled as matches.",
+          "INV-5 Alternatives are computed whatever the exact count, collapsed by default on the Courses screen (D-PUX-6; setting portal_search.alternatives_default = collapsed) and never styled, counted or labelled as matches.",
+          "INV-9 public.portal_course_search_v1 still answers with its s1279 behaviour (rollback, D-PUX-5); the Portal reads which version to call from a setting.",
           "INV-6 Any intake list in a card, detail or proposal is in ascending date order with its year.",
           "INV-7 A course with no recorded value for a constrained field is never in exact[]; if listed as an alternative its unmet text says 'not recorded' (or 'not published' where the provider states none).",
           "INV-8 A fee shown on a card carries its fee year; the budget test used that same fee option.",
@@ -870,6 +963,7 @@
   "parser_units": [
     {
       "id": "P-1",
+      "phase": "2a",
       "about": "Ambiguous correction is never applied",
       "vocabulary": {
         "city": [
@@ -894,6 +988,7 @@
     },
     {
       "id": "P-2",
+      "phase": "2a",
       "about": "Short words are not corrected",
       "vocabulary": {
         "city": [
@@ -911,6 +1006,7 @@
     },
     {
       "id": "P-3",
+      "phase": "2a",
       "about": "A word found in course titles is never corrected to a place",
       "vocabulary": {
         "city": [
@@ -928,6 +1024,7 @@
     },
     {
       "id": "P-4",
+      "phase": "2a",
       "about": "Long words allow distance 2",
       "vocabulary": {
         "city": [
@@ -942,6 +1039,7 @@
     },
     {
       "id": "P-5",
+      "phase": "2a",
       "about": "Duration normalisation",
       "inputs": [
         "1.5 years",
@@ -956,6 +1054,7 @@
     },
     {
       "id": "P-6",
+      "phase": "2a",
       "about": "Month aliases",
       "inputs": [
         "Sep",
@@ -969,6 +1068,7 @@
     },
     {
       "id": "P-7",
+      "phase": "2a",
       "about": "A year beside a budget is a fee year; a year beside a month is an intake year",
       "inputs": {
         "under 40,000 2027": {
@@ -984,6 +1084,7 @@
   "display_units": [
     {
       "id": "U-8A01",
+      "phase": "2a (S6a)",
       "register_rows": [
         "FB-8A.01"
       ],
@@ -1000,6 +1101,7 @@
     },
     {
       "id": "U-8A01b",
+      "phase": "2a (S6a)",
       "register_rows": [
         "FB-8A.01"
       ],
@@ -1016,6 +1118,7 @@
     },
     {
       "id": "U-8A01c",
+      "phase": "2a (S6a)",
       "register_rows": [
         "FB-8A.01"
       ],
@@ -1028,6 +1131,7 @@
     },
     {
       "id": "U-8A01d",
+      "phase": "2a (S6a)",
       "register_rows": [
         "FB-8A.01"
       ],
@@ -1044,6 +1148,7 @@
     },
     {
       "id": "U-8A01e",
+      "phase": "2a (S6a)",
       "register_rows": [
         "FB-8A.01"
       ],
@@ -1052,6 +1157,7 @@
     },
     {
       "id": "U-8A02",
+      "phase": "2a (S7a)",
       "register_rows": [
         "FB-8A.02"
       ],
@@ -1083,24 +1189,108 @@
     },
     {
       "id": "U-8A02b",
+      "phase": "2a (S7a)",
       "register_rows": [
         "FB-8A.02"
       ],
-      "about": "Quick-select chips read the resolved list (S1-Portal-Admin-Config section 10: branch override, else office, else portal.priority_source_countries), then Show all",
+      "about": "Phase 2a quick-select order (S1-Portal-Admin-Config 24.5, authoritative): the person's own pins, then portal.priority_source_countries, de-duplicated, codes not in the live market list dropped, cut at portal.quick_select_max, then Show all countries. Branch and office overrides are S7b (held)",
       "input": {
-        "resolved_quick_select": [
-          "NP",
-          "IN"
-        ]
+        "priority_source_countries": [
+          "IN",
+          "NP"
+        ],
+        "personal_pins": [
+          "BD",
+          "NP"
+        ],
+        "quick_select_max": 8
       },
       "expect": [
+        "Bangladesh",
         "Nepal",
         "India",
-        "Show all"
+        "Show all countries"
       ]
     },
     {
+      "id": "U-S7A-CAP",
+      "phase": "2a (S7a)",
+      "register_rows": [
+        "FB-8A.02"
+      ],
+      "about": "Pins beyond portal.quick_select_max are refused with a plain message; existing pins are kept",
+      "input": {
+        "priority_source_countries": [
+          "IN",
+          "NP"
+        ],
+        "personal_pins": [
+          "BD",
+          "LK",
+          "PK",
+          "BT",
+          "MM",
+          "VN"
+        ],
+        "quick_select_max": 8,
+        "add_pin": "PH"
+      },
+      "expect": {
+        "refused": true,
+        "error": "22023 (S1-Portal-Admin-Config N57)",
+        "message": "You can show up to 8 countries first. Unpin one to add another."
+      }
+    },
+    {
+      "id": "U-S7A-EVERY-LIST",
+      "phase": "2a (S7a)",
+      "register_rows": [
+        "FB-8A.02"
+      ],
+      "about": "The same row and A to Z rule on every student-country list",
+      "lists": [
+        "Course details",
+        "Entry Requirements",
+        "Universities & Providers",
+        "Proposals student country"
+      ],
+      "expect": "each list shows the quick-select row and keeps every country in its A to Z place"
+    },
+    {
+      "id": "U-S6A-DEFAULT",
+      "phase": "2a (S6a)",
+      "register_rows": [
+        "FB-8A.01"
+      ],
+      "about": "With no personal time zone the Portal default (portal.default_timezone, Australia/Melbourne) is used and labelled",
+      "input": {
+        "instant": "2026-11-30T03:59:00Z",
+        "personal_timezone": null
+      },
+      "expect": {
+        "time": "2:59 pm",
+        "label": "Melbourne time, UTC+11:00",
+        "greeting": "Good afternoon"
+      }
+    },
+    {
+      "id": "U-S6A-PICKER",
+      "phase": "2a (S6a)",
+      "register_rows": [
+        "FB-8A.01"
+      ],
+      "about": "The time zone list comes from public.portal_timezones_v1 (canonical IANA names, current offset); searching 'Kath' returns Asia/Kathmandu; no IANA name is written into portal/src (guard spec)",
+      "input": {
+        "search": "Kath"
+      },
+      "expect": {
+        "first": "Asia/Kathmandu",
+        "offset": "+05:45"
+      }
+    },
+    {
       "id": "U-8A04",
+      "phase": "2a (CR-C1)",
       "register_rows": [
         "FB-8A.04"
       ],
@@ -1131,6 +1321,7 @@
     },
     {
       "id": "U-8A04b",
+      "phase": "2a (CR-C1)",
       "register_rows": [
         "FB-8A.04"
       ],
@@ -1158,6 +1349,7 @@
     },
     {
       "id": "U-DATE-PASSED",
+      "phase": "held (proposal export warnings, S5)",
       "register_rows": [],
       "about": "An intake or deadline counts as passed only when earlier than today in the destination country's westernmost time zone (S1-Portal-Admin-Config 9.5)",
       "input": {
@@ -1171,6 +1363,7 @@
     },
     {
       "id": "U-8A05",
+      "phase": "not in Phase 2a (display backlog; data owner S1-ELR)",
       "register_rows": [
         "FB-8A.05"
       ],
@@ -1191,6 +1384,7 @@
     },
     {
       "id": "U-8A06",
+      "phase": "not in Phase 2a (display backlog; data owner S2-AER)",
       "register_rows": [
         "FB-8A.06"
       ],

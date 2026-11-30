@@ -17,7 +17,7 @@
 - **v2 (kept unchanged):** for comparison.
 
 **Annotated screenshots:** `screenshots/` beside this file (index in section 11).
-**Regression fixtures:** `fixtures/feedback-8a-8b-regression.json`, version 2 (section 9). It replaces v1, `feedback-8b-search-regression-v1.json`.
+**Regression fixtures:** `fixtures/feedback-8a-8b-regression.json`, version 3 (sections 9 and 18). It replaces versions 2 and 1.
 
 ---
 
@@ -394,24 +394,24 @@ All are new settings (G2) and additive reply keys. There is no new job (G1), no 
 
 ### 9.4 Fixture checksum
 
-`fixtures/feedback-8a-8b-regression.json` version 2: md5 `04cd1354de194376fdb0f075ec4b3f8e` (also in `fixtures/MD5SUMS`). Version 1 (md5 `fed89dbdd40c5556e643ffaa2475f0aa`, Admin #1444) is superseded and stays in Git history. Every oracle SQL parses with the Postgres parser (pglast, 30 Nov 2026). They have not been run against live data in Phase 1.
+`fixtures/feedback-8a-8b-regression.json` version 3: md5 `719a5fc8e878d7eb2913d5fb10183a91` (also in `fixtures/MD5SUMS`). Version 1 (md5 `fed89dbdd40c5556e643ffaa2475f0aa`, Admin #1444) is superseded and stays in Git history. Every oracle SQL parses with the Postgres parser (pglast, 30 Nov 2026). They have not been run against live data in Phase 1.
 
 ---
 
-## 10. Decisions required
+## 10. Decisions (recorded 30 Nov 2026, PC-20261130-PORTAL-PHASE2A-AUTHORISED)
 
-| ID | Decision | Options | Recommended | Why |
-|---|---|---|---|---|
-| D-PUX-1 | Is a named programme a hard constraint? | (a) Yes, title plus aliases; (b) No, meaning only, as today | (a) | Feedback 8B D and E; meaning stays for ranking and alternatives |
-| D-PUX-2 | Default sort | (a) Study level, then fee (lowest first) when no level is typed, Best match otherwise; (b) Always Best match; (c) Always level, then fee | (a) | Feedback 8B I without losing relevance for named programmes |
-| D-PUX-3 | Footer contact fields | **Merged into S1-Portal-Admin-Config D9** (name, title, email, work phone, office; no mobile) | Their D9 option A | One decision, one owner. The v3 boards now follow it |
-| D-PUX-4 | Can Viewers report? | (a) Screen problems only; (b) All kinds; (c) No (the R1 rule today, kept by S1-Portal-Admin-Config 11.2 unless decided) | (a) | Low risk; data reports stay with Counsellors and subagents |
-| D-PUX-5 | Search versioning | (a) New `portal_course_search_v2`, v1 kept for rollback; (b) Change v1 in place | (a) | Clean rollback; `exact` semantics change |
-| D-PUX-6 | Alternatives when exact matches exist | (a) Collapsed section always computed; (b) Only when exact = 0 | (a) | Feedback 8B C and E want honesty in both cases |
-| D-PUX-7 | Spelling support | (a) Enable `fuzzystrmatch` (S1-Build); (b) PL/pgSQL edit distance | Owner's call | Engineering choice, not a policy choice |
-| D-PUX-8 | Phase 2 authorisation | Approve, or ask for more mockup changes first | — | Required before any build |
+The Platform Admin decided all eight on 30 Nov 2026 ([canonical](https://github.com/msinghbs-ai/coursefinder-admin/pull/1293#issuecomment-7274365923)). They are not asked again.
 
----
+| ID | Decision | What it means for the build |
+|---|---|---|
+| D-PUX-1 | **Approved.** A named programme is a hard constraint, matched on the course title and its recognised aliases. | Meaning similarity alone never makes an exact match; it ranks and finds labelled alternatives (CR-S2). |
+| D-PUX-2 | **Approved.** With no level typed, the default sort is study level, then annual tuition from lowest. When a level is typed, the default is Best match. | `reply.sort` is `level_fee` or `best`; the Sort control offers every order (CR-S6). |
+| D-PUX-3 | **Covered by S1-Portal-Admin-Config D9.** | The footer contact is name, title, email, work phone and office, with no mobile (held with S5). |
+| D-PUX-4 | **Approved as design policy only.** Viewers may send every report kind. | Not active until reporting (S8) is released on its own. No extra record, branch, proposal, student or Admin access. Context is least-privilege; a Viewer sees only their own reports. Permission and negative tests N-V1 to N-V8 are in the fixture file. R1 is not activated and no permission is widened now. |
+| D-PUX-5 | **Approved.** A versioned `public.portal_course_search_v2`, with v1 kept for rollback. | The v1 body is untouched. A setting chooses which version the Portal calls (section 18.4). |
+| D-PUX-6 | **Approved.** Alternatives are always separately labelled and collapsed, and are never exact. | They are computed whatever the exact count (CR-S4). |
+| D-PUX-7 | **Delegated to engineering** (S2-Build with S1-Build). | No unapproved extension, permission or spend. Bounded edit distance in PL/pgSQL needs no extension; `fuzzystrmatch` only if S1-Build approves it within existing authority. |
+| D-PUX-8 | **Partial Phase 2 approved.** S1-Build runs the S0 read-only preflight first. Then S2-Build, the existing Portal single writer, builds S6a, S7a and the Feedback 8A/8B search corrections only. | Everything else stays held: branch S1, S2a, S2b and S3; branding S4 and S5; branch localisation S6b and S7b; reporting S8, S9 and S10; profile strip; proposal changes. |
 
 ## 11. Annotated screenshots
 
@@ -445,7 +445,7 @@ These are **mockup** screenshots. Production acceptance remains authenticated li
 | `V3-16-PdfB-Personalised.png` | Template B page 1, Personalised | A4 portrait | none |
 | `V3-17-DashboardLocalTime.png` | Dashboard greeting, date and time in branch time (8A.01) | 1440 × 1 | none |
 
-**Canvas:** version `1796029982-83e9`, published 30 Nov 2026 20:13 AEDT. Its predecessor was `1796029108-090f`, published at 19:58. It has 36 boards: 19 v3 boards on page v3 and the 17 v2 boards unchanged on page v2. Each v3 board file was read back by sha256 and matched the committed copy in `mockup-v3/`. The board sources, the canvas index and the scripts that generate the boards, fixtures and screenshots are in `mockup-v3/` and `mockup-v3/tools/`.
+**Canvas:** version `1796031710-4991`, published 30 Nov 2026 20:42 AEDT (P2A-7 to P2A-9 aligned with S1-Portal-Admin-Config v1.2; first published as `1796031595-0c41` at 20:40), with a new page "Phase 2a build" holding boards P2A-1 to P2A-12 (screenshots in `screenshots/phase2a/`, legend in `screenshots/phase2a/LEGEND.md`). Earlier versions were `1796029982-83e9` (20:13) and Its predecessor was `1796029108-090f`, published at 19:58. It has 48 boards: 12 Phase 2a boards, 19 v3 boards on page v3 and the 17 v2 boards unchanged on page v2. Each v3 board file was read back by sha256 and matched the committed copy in `mockup-v3/`. The board sources, the canvas index and the scripts that generate the boards, fixtures and screenshots are in `mockup-v3/` and `mockup-v3/tools/`.
 
 **Interactivity:** v3 boards are static markup with native controls (collapsible alternatives, selects, inputs). The scripted v2 interactions (role preview, theme switch, profile toggles) stay on the v2 page. Phase 2 is the working build.
 
@@ -470,7 +470,9 @@ These are **mockup** screenshots. Production acceptance remains authenticated li
 
 ---
 
-## 13. Phase 2 work packages (not started; for authorisation)
+## 13. Phase 2 work packages
+
+Status at 30 Nov 2026 20:38 AEDT (D-PUX-8): **WP-S approved** (the search part of Phase 2a; section 18). WP-UI-1 is approved for the search screens only, and WP-UI-3 for the S6a personal time zone only. WP-UI-2 is approved for the S7a quick-select only; the profile strip is held. WP-R, WP-B, WP-UI-4 and WP-UI-5 are **held**.
 
 | WP | Owner | Content | Depends on |
 |---|---|---|---|
@@ -525,6 +527,112 @@ S1-Portal-Admin-Config owns the Admin settings, branch register, membership, bra
 
 Slices S6a (time zone) and S7a (quick-select) are their quick wins. The screen parts here are V3-17 and V3-6.
 
+## 18. Phase 2a build specification (S2-Build; scope of D-PUX-8)
+
+This is the exact target for the approved partial Phase 2. Anything not listed here is out of scope.
+
+**Contracts owned elsewhere:** S1-Portal-Admin-Config design v1.2 sections 24.3 to 24.6 are authoritative for:
+- the S0 preflight items;
+- the S6a contract (time zone);
+- the S7a contract (quick-select order: personal pins, then `portal.priority_source_countries`);
+- Phase 2A acceptance A1 to A10.
+
+This section adds the search corrections and the screens for all three. Where wording differs, theirs governs S0, S6a and S7a.
+
+### 18.1 Order and owners
+
+1. **S0 read-only preflight** (S1-Build). Through the existing live-dry-run workflow, no spend:
+   - live md5 of `catalogue.portal_course_search_v1`, `catalogue.portal_course_cards_v1`, `portal.primary_fee_v1` and `public.portal_course_search_v1`, compared with Pilot main;
+   - the Feedback 8B prompts A to J and the 8A spelling cases run once through v1 (words only; see the note below), and the replies recorded as the **before** baseline;
+   - every fixture oracle run, with its counts recorded;
+   - the S1-Portal-Admin-Config section 23 checks.
+
+   **Embedding spend:** a phrase not yet embedded asks for a meaning vector in the background. The baseline must not do this (PC-20261130-2028-PORTAL-RECONCILE). S1-Build either runs it in a rolled-back transaction (the background request rolls back with it; s1181 confirms that a failed or rolled-back search also rolls back its embed request) or calls with `removed: ["topic"]`. Either way, it records which.
+2. **Build** (S2-Build, Portal single writer), in one or more PRs as S1-Build allocates the spec and migration bands:
+   - **S6a** (time zone): FB-8A.01, boards P2A-9 to P2A-11;
+   - **S7a** (quick-select): FB-8A.02, boards P2A-7, P2A-8, P2A-12;
+   - **Search** (CR-S1 to CR-S6, CR-C1, CR-C2): Feedback 8A/8B, boards P2A-1 to P2A-6.
+3. **Integration and release:** S1-Build only. Rehearsals, exact-head QA and CI, G3 75/48, locks, budgets.
+4. **Independent authenticated acceptance:** S1-Feedback-Closure, against the fixture file and the boards at measured 1440 px and 412 px.
+
+### 18.2 Screens (canvas page "Phase 2a build", version `1796031710-4991`)
+
+| Board | Screen | Slice and change | Fixture |
+|---|---|---|---|
+| P2A-1 | Courses: Prompt F with a typo | Must-match chips with correction and Undo, count sentence, Sort, exact cards with "Meets" lines, intakes in date order, collapsed alternatives with "Does not meet" lines | 8B-F, 8A-07a, INV-1 to INV-9 |
+| P2A-2 | Courses: Prompt E, no exact match | Plain statement, removal choices with counts, grouped alternatives, "Related programme" line | 8B-E, 8B-C |
+| P2A-3 | Courses: Prompt D | Fee-year and length chips; "No 2027 fee published"; length unmet | 8B-D |
+| P2A-4 | Courses: unclear place | Chooser; nothing listed as exact until resolved | P-1 |
+| P2A-5 | Courses: Prompt I | Default sort study level, then fee | 8B-I (INV-I1, INV-I3) |
+| P2A-6 | Courses at 412 px | Scrolling chips, collapsed alternatives, no sideways scroll | 8B-F |
+| P2A-7 | Course details | Quick-select row; intakes in date order; fee year | U-8A02, U-8A04, U-8A04b |
+| P2A-8 | Show all countries | "Shown first" group (personal pins, then the Admin list), every country also in its A to Z place, Pin and Unpin, up to `portal.quick_select_max` | U-8A02, U-8A02b, U-S7A-CAP |
+| P2A-9 | Dashboard | Greeting, date and time in the display zone; "Times shown in … · Change" | U-8A01, U-8A01d, U-S6A-DEFAULT |
+| P2A-10, P2A-11 | Time zone choice, desktop and 412 px | List from `portal_timezones_v1` with offset and current time; Portal default | U-S6A-PICKER, U-8A01c |
+| P2A-12 | Entry Requirements | The same quick-select row on every student-country list | U-S7A-EVERY-LIST |
+
+**Not in Phase 2a:** the branch chip, Study Square theme and logo, profile strip, Report buttons, My reports, proposal editor changes and PDF templates. Those are on the v3 page for the held slices. The Phase 2a boards approximate the live Portal's own styles; only the numbered elements are in scope.
+
+### 18.3 Search contract: `public.portal_course_search_v2(p_args jsonb)`
+
+The roles and grants are the same as v1: Viewer and above, `security definer`, `search_path = ''`. The request keys are the v1 keys (`q`, `countries`, `provider_id`, `removed`, `relax`) plus `sort` (optional: `best`, `level_fee`, `fee_asc`, `fee_desc` or `next_intake`; when absent the D-PUX-2 rule applies).
+
+The reply is the section 4.5 shape:
+- `understood[]`: `key`, `label`, `kind` (`constraint` or `ranking`), `removable`, and optional `from` and `corrected`;
+- `unresolved[]`;
+- `exact[]`: cards with `met[]` and an `intakes[]` array;
+- `exact_total`;
+- `alternatives[]`: `course`, `unmet[]` (`key`, `text`) and `group`;
+- `alternatives_total`;
+- `alternative_groups[]`;
+- `statement`;
+- `sort` and `sorts[]`;
+- `ranking`.
+
+The v1 keys `exact`, `near_misses`, `relaxations` and `total` stay in the reply for one release so that a Portal rollback still renders.
+
+**Cards (CR-C1, CR-C2).** These are additive keys on `catalogue.portal_course_cards_v1` (v1 output unchanged) or a `_v2` cards function, at S2-Build's choice with S1-Build:
+- `intakes[]` in date order with year and campus city, keeping `next_intake`;
+- the `fee` object carries `year`;
+- the budget test uses `portal.primary_fee_v1` with an optional fee-year argument (a new overload; the existing signature is untouched).
+
+### 18.4 Settings (G2)
+
+All are new rows in toolset `portal_search` unless noted. Each has a label, help, range, unit, `used_by` and a reason.
+
+| Key | Default | Range | Purpose |
+|---|---|---|---|
+| `portal.search_function_version` (toolset `portal`) | `v2` after acceptance (`v1` until then) | `v1`, `v2` | Which search the Portal calls: rollback without a deploy (D-PUX-5) |
+| `alternative_max_unmet` | 1 | 1–3 | Most constraints an alternative may miss |
+| `alternatives_default` | `collapsed` | `collapsed`, `expanded` | D-PUX-6 |
+| `default_sort_with_level` / `default_sort_without_level` | `best` / `level_fee` | the sort codes | D-PUX-2 |
+| `typo_max_distance_short` / `typo_max_distance_long` | 1 / 2 | 0–2 | Spelling tolerance (section 4.4) |
+| `alias_institution_type`, `alias_month`, `alias_programme` | lists below | — | Alias lists edited by the Platform Admin with a reason |
+
+- **Alias seeds** (data, not code; confirmed against the live `ref.provider_types` codes in S0):
+  - university, universities, uni → the university type code or codes;
+  - Sep, Sept → 9;
+  - IT ↔ information technology;
+  - ECE ↔ early childhood education.
+- **S6a and S7a settings** are S1-Portal-Admin-Config's: `portal.default_timezone` and `portal.quick_select_max`.
+
+### 18.5 Acceptance (S1-Feedback-Closure, independent and authenticated)
+
+1. Every case, parser unit and display unit tagged `2a` passes:
+   - understood constraints exactly as expected;
+   - each oracle set equals the exact set, run in the rolled-back live-dry-run transaction;
+   - every invariant holds.
+2. Prompt A (the positive control) keeps its exact set, compared with the S0 baseline.
+3. Live and signed in at **measured** 1440 px and 412 px, Counsellor and Viewer: boards P2A-1 to P2A-12 match, with no sideways scroll.
+4. Rollback proven: switching `portal.search_function_version` to `v1` restores the S0 baseline replies.
+5. G3 75/48 unchanged; locks and active cron unchanged; no new spend beyond existing query embedding within its existing caps.
+6. The register rows close only on this evidence: FB-8A.01, FB-8A.02, FB-8A.04, FB-8A.07, FB-8B.PB-01, PC-01, PD-01, PE-01, PF-01 (filter), PG-01 (filter), PI-01 and PJ-01. Data rows stay with their owners.
+
+### 18.6 Rollback
+
+- **Search:** set `portal.search_function_version = v1` (a Platform Admin setting, with a reason). v1 is never altered.
+- **S6a and S7a:** these are additive. Clearing a personal time zone or pins returns to the defaults.
+
 ## 15. Change log
 
 - 30 Nov 2026, 20:02 AEDT, SS-Portal-UX-Search: v3 design, fixtures, screenshots and canvas created (Phase 1).
@@ -534,3 +642,8 @@ Slices S6a (time zone) and S7a (quick-select) are their quick wins. The screen p
   - fixtures moved to version 2 (`feedback-8a-8b-regression.json`);
   - boards V3-06, V3-10 to V3-16 updated and V3-17 added;
   - canvas version `1796029982-83e9`.
+- 30 Nov 2026, 20:38 AEDT, S1-Portal-UX-Search (PC-20261130-PORTAL-PHASE2A-AUTHORISED; PC-20261130-2028-PORTAL-RECONCILE):
+  - decisions D-PUX-1 to D-PUX-8 recorded (section 10);
+  - section 18 Phase 2a build specification added;
+  - fixtures moved to version 3 (Phase 2 slice tags, `portal_course_search_v2`, S6a and S7a units, Viewer reporting tests N-V1 to N-V8);
+  - 12 Phase 2a build-target boards P2A-1 to P2A-12 added on a new canvas page.

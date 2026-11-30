@@ -157,6 +157,12 @@ S2-Build: act on anything the UAT finds, including the course detail and entry r
 
 ## 8. Checkpoint log
 
+- 30 Nov 2026 20:40 AEDT, S1-Portal-UX-Search (PC-20261130-PORTAL-PHASE2A-AUTHORISED):
+  - Decisions D-PUX-1 to D-PUX-8 recorded.
+  - Phase 2a build specification published (design section 18): S0, then S6a, S7a and the Feedback 8A/8B search corrections on `portal_course_search_v2`, with v1 kept for rollback.
+  - 12 build-target boards P2A-1 to P2A-12 on canvas `1796031710-4991`.
+  - Fixtures v3 (md5 `719a5fc8e878d7eb2913d5fb10183a91`).
+  - Nothing built by this lane. S2-Build builds; S1-Build integrates and releases; S1-Feedback-Closure accepts.
 - 30 Nov 2026 20:17 AEDT, S1-Portal-UX-Search (PC-20261130-PORTAL-FEEDBACK-AUTHORISED):
   - Lane renamed.
   - Feedback 8A screens confirmed from the reporter's screenshots:
