@@ -1,3 +1,9 @@
+**S1-Build, 30 Nov 2026 16:45 AEDT (PC-20261130-1621-ORDERED-OUTCOME): S2-Build s1413 in release (Pilot #1806, migration 20261203041200, worker v1.0.73).**
+- **Change:** a structured intake proof whose locator names a PDF page beyond `pdf_max_pages` (40) has that page of the same stored copy read as well. At most `structured_intake.pdf_locator_pages_max` (8) extra pages are read, and the quote must still be printed on the stored copy. `structured_intake_next_v1` is guarded on md5 6d905412.
+- **Integration (S1):** merged with main (s1405, s1406), worker numbered v1.0.73, version pins updated and `ai-prompts.json` regenerated. A full local run shows no failure that main doesn't already have.
+- **Release order from here:** #1806 (`041200`) → #1810 (`042000`, needs s1413 live) → #1809 (`051000`).
+- **#1805** (`041100`) has a failing test evidence check (shard 1). S2-Build fixes it and renumbers above the live head when ready.
+
 **S1-Build, 30 Nov 2026 16:10 AEDT: s1405 live (worker v1.0.72, Pilot #1808); s1406 in release (DW-19.N1 release 2, migration 20261203030000).**
 - **s1405 read back:** the deployed `coverage-sweep` (version 401) carries `coverage-sweep-worker-v1.0.72` and the `noNul` record call.
 - **s1406** adds three read-only functions in schema `security`, none runnable by a client role. The sample size is the setting `gdam.readback_sample_rows` (20).
