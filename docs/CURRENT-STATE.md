@@ -5,6 +5,19 @@
 - **Findings, read only, nothing changed:** the existing "Admitted" figure counts machine-proposed active rows; course and consumer-document status agree on all 44,743 courses (10 published); Collarts has its provider switch on and 139 of 139 courses unpublished; Newcastle0100472 row `e40af1f6` is a scholarship threshold (base ATAR 95+) stored as `min_entry_score` 95 on an active domestic `general_note`, and 7 such rows exist, all on unpublished courses. Owners and the protected correction are named in the record.
 - **Release order:** this change takes `061000`, above the open `041100`, `041200`, `042000` and `051000`; it touches no file those pull requests change.
 
+**S1-Build, 30 Nov 2026 18:35 AEDT: #1810, #1805 and #1809 live; s1402 first natural cycle checked; s1407 in release (rollup first due, migration 20261205030000).**
+- **Live head `20261204051000`.**
+  - #1805 (s1411) and #1810 (s1414) are deployed in `coverage-sweep` version 404, worker v1.0.75, with `nativeL3Plan` and `named_copy_not_held`.
+  - #1809 (s1429) is live.
+  - G3 is unchanged; cron 137; locks 7,588.
+  - The native modules are `native-l3-entry-pdf` (l3, aer) and `native-l4-decision`.
+- **s1402, first natural cycle:**
+  - `aer-validation-renew-course` ran at 18:17 AEDT and succeeded in 8 ms. The GitHub renewal ran at 03:17 AEDT, inside the 5-day renewal interval, so nothing was due.
+  - `aer-validation-renew-matrix`, due at 18:19, was **deferred** by the tick budget and then never run.
+  - **Cause:** a target that has never run has no `last_due_at`. Later ticks then looked only at the current minute, so the deferred first due minute was lost.
+  - **Fix (s1407):** a never-run target looks back from its registration, within `rollup.catch_up_minutes`. The rolled-back rehearsal 46373913873 finds the 07:19 UTC due minute. The matrix renewal runs at the next tick with budget after deploy, inside today's 180-minute catch-up window.
+- **Native L3, first run at 18:23:** succeeded in 220 ms. Native receipts are still 0 (`gdam_admission_readback_v1(null, true)`). The module submits only held native L3 reads, so the first receipt comes after the worker reads a held entry PDF.
+
 **S1-Build, 30 Nov 2026 17:20 AEDT: release order is set by version.**
 - **Order now:** #1809 (S2-RM-Design s1429, `20261203051000`), then #1805 (S2-Build s1411, `20261204041100`, worker v1.0.74), then #1810 (S2-Build s1414, `20261204042000`, worker v1.0.75). S2-Build moved both of its versions to the `20261204` prefix, so #1809 is now the lowest version and goes first.
 - **Worker numbering** is done by S1 at integration.
