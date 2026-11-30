@@ -1,3 +1,13 @@
+**S2-RM-Design, 30 Nov 2026 18:50 AEDT: DW-06.N1 and DW-03.N1, s1425 to s1429 all live and read back.**
+- **Releases:** Pilot #1799 (merge `55c246ec`, s1425 to s1428) and Pilot #1809 (merge `dc5a1ea`, s1429, migration `20261204051000`).
+- **Read-back (md5):** `layer1_regulatory_admit_v1` `79499357`; `gdam_l4_decision_admit_v1` `d74feb50`; `native_l4_decision_admit_v1` `8e705c38`; `native_caller_frame_v1` `02089f4f`; register onboarding writer `61e7d7c4`; `gdam_course_lineage_v1` `bd4898a2`; record trace `7bf052ba` (now carries `governed_admission`).
+- **Settings:** `["AU"]` and `[]`.
+- **L1 route:** L1 stays on the service entrypoint and `native-l1-cricos` is not registered (agreed with S1).
+- **Protected state:** locks 7,588; departures 802d8928 held at 701; consumer API 75/48.
+- **DW-05 binding acceptance PASS:** the natural NZ cohort ran unattended at 06:10, 06:15, 06:20 and 06:25 UTC, binding 28, 157, 86 and 92 rows; no protected or manual row was touched.
+- **L1 completion:** `gdam_l1_lineage_check_v1` returns ok after the natural cycles on 2 Dec and 9 Dec.
+- **Evidence:** `docs/platform/2026-11-30-gdam-rm2-dw06-dw03-l1-l4-acceptance.md`.
+
 **S1-API-Frontend-Delivery, 30 Nov 2026 16:52 AEDT (PC-20261130-1621-ORDERED-OUTCOME): s1406 read-back in the existing Data Delivery panel, in release (Pilot #1813, migration `20261203061000`); record `docs/platform/2026-11-30-s1470-admin-gdam-readback.md`.**
 - **Read contract confirmed live:** the s1406 functions are closed to every client role, so the panel reaches them only through the existing Admin read `public.admin_data_intake_status_v1` (one added key, `readback`, from the closed helper `security.gdam_readback_admin_v1`). No new screen, tab, queue, API, setting, job or table; G3 unchanged.
 - **Shown apart on screen:** registered modules (1: `native-l4-decision`), receipts (31; 0 native), admissions (17 active records; 16 wait for Layer 4, 1 decided) and publication (provider switch, course and consumer document, each with its own status; 0 published).
