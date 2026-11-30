@@ -1,3 +1,9 @@
+**S1-Build, 30 Nov 2026 12:05 AEDT (PC-20261130-NATIVE-GDAM DW-04.N2; 1107-OUTCOME and 1130-NATIVE-GDAM-REVIEW): s1397 hands S2-Build an existing positioned-page PDF fixture.** The fixture `tests/fixtures/native-l3/positioned-pages-canterbury-tafensw-20261129.json` (SHA-256 c2b690ab…) is the existing hash-verified entry_inspect geometry export. It was decoded by S2-RM-Design on 29 Nov from runs 46176516237 and 46176502553, with no new read and no spend. It contains:
+- University of Canterbury, source 6a36e432, original 8744ddad…, pages 29 to 31: a held negative (programme and fee tables, which must not seed);
+- TAFE NSW, source 7bdad32f, original 1a8a091d…, pages 1 to 3: a true AER entry matrix.
+
+Both stored originals are still held. No unchanged container replay was made; a new edge inspect of NZSE hit the worker resource limit twice ($0). The fixture is test data only, and admission still reads the stored original bytes. Guard: s1397.
+
 **S1-Build, 30 Nov 2026 11:20 AEDT (PC-20261130-NATIVE-GDAM, Platform Admin 11:02; Admin #1293 comment 7264762550): DW-19.N1 contract preflight done; claims allocated to S2; s1402 in release (migration 20261202010000).** The native path needs no capability. Onboarding and L1 to L4 jobs are trusted internal identities and call `security.structured_intake_submit_v1` directly (internal only, not executable by any client role), then the existing verify, record and domain writers. DW-19.N1 adds:
 - named `native-<layer>-<module>` identities, refused on the external route;
 - proof by source authority (L1 register lineage, L2/L3 hash and quote, L4 decision and audit);
