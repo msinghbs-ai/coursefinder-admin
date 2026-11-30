@@ -190,9 +190,9 @@ parser_units = [
 
 display_units = [
  {"id": "U-8A01", "phase": "2a (S6a)", "register_rows": ["FB-8A.01"], "about": "Instants shown in the display time zone (S1-Portal-Admin-Config 9.2 order: personal, branch, office, organisation, portal.default_timezone); label format from their 9.3",
-  "input": {"instant": "2026-11-30T03:59:00Z", "display_timezone": "Asia/Kathmandu"}, "expect": {"time": "9:44 am", "label": "Kathmandu time, UTC+05:45", "date": "Mon 30 Nov 2026"}},
+  "input": {"instant": "2026-11-30T03:59:00Z", "display_timezone": "Asia/Kathmandu"}, "expect": {"time": "9:44 am", "label": "Kathmandu time, UTC+05:45", "date": "30 Nov 2026", "weekday_line": "Monday 30 November 2026"}},
  {"id": "U-8A01b", "phase": "2a (S6a)", "register_rows": ["FB-8A.01"], "about": "Same instant, Melbourne display zone",
-  "input": {"instant": "2026-11-30T03:59:00Z", "display_timezone": "Australia/Melbourne"}, "expect": {"time": "2:59 pm", "label": "Melbourne time, UTC+11:00", "date": "Mon 30 Nov 2026"}},
+  "input": {"instant": "2026-11-30T03:59:00Z", "display_timezone": "Australia/Melbourne"}, "expect": {"time": "2:59 pm", "label": "Melbourne time, UTC+11:00", "date": "30 Nov 2026", "weekday_line": "Monday 30 November 2026"}},
  {"id": "U-8A01c", "phase": "2a (S6a)", "register_rows": ["FB-8A.01"], "about": "Calendar dates are never converted",
   "input": {"date": "2027-02-15", "display_timezone": "Asia/Kathmandu"}, "expect": "15 Feb 2027"},
  {"id": "U-8A01d", "phase": "2a (S6a)", "register_rows": ["FB-8A.01"], "about": "Dashboard greeting and date follow the display zone (the reported screen: 'Good afternoon' and the Melbourne date for a counsellor in Nepal at 9:44 am)",
@@ -268,11 +268,11 @@ evidence = {
 
 doc = {
  "fixture": "feedback-8a-8b-regression",
- "version": 4,
- "supersedes": "version 3 (md5 719a5fc8e878d7eb2913d5fb10183a91, Admin #1453); version 2 (md5 04cd1354de194376fdb0f075ec4b3f8e, Admin #1448) and version 1 (feedback-8b-search-regression-v1.json, md5 fed89dbdd40c5556e643ffaa2475f0aa, Admin #1444). v3 records the Platform Admin decisions D-PUX-1 to D-PUX-8 (PC-20261130-PORTAL-PHASE2A-AUTHORISED), targets public.portal_course_search_v2, tags every case and unit with its Phase 2 slice, and adds S6a/S7a units and the design-only Viewer reporting tests",
+ "version": 5,
+ "supersedes": "version 4 (md5 aff34d945ac5b086bfba4a928e851a34, Admin #1465; U-8A01/U-8A01b expected a date format the Portal does not use, reported by S1-Feedback-Closure 1 Dec 05:53); version 3 (md5 719a5fc8e878d7eb2913d5fb10183a91, Admin #1453); version 2 (md5 04cd1354de194376fdb0f075ec4b3f8e, Admin #1448) and version 1 (feedback-8b-search-regression-v1.json, md5 fed89dbdd40c5556e643ffaa2475f0aa, Admin #1444). v3 records the Platform Admin decisions D-PUX-1 to D-PUX-8 (PC-20261130-PORTAL-PHASE2A-AUTHORISED), targets public.portal_course_search_v2, tags every case and unit with its Phase 2 slice, and adds S6a/S7a units and the design-only Viewer reporting tests",
  "created": "2026-11-30T21:00:00+11:00",
  "created_by": "S1-Portal-UX-Search (was SS-Portal-UX-Search; Claude Code, claude-opus-5-5)",
- "updated": "2026-11-30T23:33:00+11:00",
+ "updated": "2026-12-01T06:09:00+11:00",
  "decisions": {"D-PUX-1": "approved: a named programme is a hard constraint on title and recognised aliases", "D-PUX-2": "approved: default sort is study level then annual fee ascending when no level is typed, otherwise best match", "D-PUX-3": "covered by S1-Portal-Admin-Config D9", "D-PUX-4": "approved as design policy only: Viewers may send every report kind; own reports only; least-privilege context; no extra access; not active until reporting (S8) is separately released", "D-PUX-5": "approved: public.portal_course_search_v2 with v1 kept for rollback", "D-PUX-6": "approved: alternatives always separately labelled and collapsed, never exact", "D-PUX-7": "delegated to engineering (S2-Build with S1-Build); no unapproved extension, permission or spend", "D-PUX-8": "partial Phase 2 approved: S0 preflight, then S6a, S7a and the Feedback 8A/8B search corrections CR-S1 to CR-S6, CR-C1, CR-C2 only"},
  "design": "docs/platform/portal-ux-search/2026-11-30-portal-mockup-v3-ux-search-design.md",
  "related_design": "docs/platform/2026-11-30-portal-admin-config-branch-operations-design.md (S1-Portal-Admin-Config v1.6; its sections 24.3 to 24.10 are authoritative for S0, S6a, S7a, S6c and S7c)",
