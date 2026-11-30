@@ -5,6 +5,19 @@
 - **Findings, read only, nothing changed:** the existing "Admitted" figure counts machine-proposed active rows; course and consumer-document status agree on all 44,743 courses (10 published); Collarts has its provider switch on and 139 of 139 courses unpublished; Newcastle0100472 row `e40af1f6` is a scholarship threshold (base ATAR 95+) stored as `min_entry_score` 95 on an active domestic `general_note`, and 7 such rows exist, all on unpublished courses. Owners and the protected correction are named in the record.
 - **Release order:** this change takes `061000`, above the open `041100`, `041200`, `042000` and `051000`; it touches no file those pull requests change.
 
+**S1-Build, 30 Nov 2026 17:15 AEDT (PC-20261130-1636-RESUME): s1413 live (Pilot #1806, head 20261203041200, worker v1.0.73).**
+- **Read back:**
+  - `structured_intake_next_v1` md5 is 85016543, the definition #1810 guards.
+  - Setting `structured_intake.pdf_locator_pages_max` is 8.
+  - The deployed `coverage-sweep` (version 402) runs worker v1.0.73 with `pdfExtraPages`.
+  - G3 is unchanged and locks stay at 7,588.
+- **Order:** #1806 went first because it was in its final CI run when #1805 was handed back.
+- **Next:**
+  - **#1805:** S2-Build renumbers it to `20261203041300` and moves it to worker v1.0.74.
+  - **#1810:** its exact-head gate now runs; of #1805 and #1810, whichever gate is green first is released first.
+  - **#1809:** follows them.
+- **Named-copy audit:** S1's independent cross-check is added to S2-Build's audit document. It found the same counts. The 10 pending rows are already active, none of their courses is published, and the Layer 4 queue is the hold.
+
 **S1-Build, 30 Nov 2026 16:45 AEDT (PC-20261130-1621-ORDERED-OUTCOME): S2-Build s1413 in release (Pilot #1806, migration 20261203041200, worker v1.0.73).**
 - **Change:** a structured intake proof whose locator names a PDF page beyond `pdf_max_pages` (40) has that page of the same stored copy read as well. At most `structured_intake.pdf_locator_pages_max` (8) extra pages are read, and the quote must still be printed on the stored copy. `structured_intake_next_v1` is guarded on md5 6d905412.
 - **Integration (S1):** merged with main (s1405, s1406), worker numbered v1.0.73, version pins updated and `ai-prompts.json` regenerated. A full local run shows no failure that main doesn't already have.
