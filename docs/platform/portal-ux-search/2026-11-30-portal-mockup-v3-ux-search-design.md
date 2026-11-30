@@ -2,7 +2,7 @@
 
 **Instruction:** PC-20261130-PORTAL-FEEDBACK-PLAN (SS-Programme-Control, 30 Nov 2026; [canonical](https://github.com/msinghbs-ai/coursefinder-admin/pull/1293#issuecomment-7272912144)).
 **Lane:** SS-Portal-UX-Search (Claude). Owns the independent counsellor-facing Portal UI/UX and search **design**. It is separate from the S1/S2/S3 data channels.
-**Prepared:** 30 Nov 2026, 19:45 to 21:30 AEDT, for the Platform Admin.
+**Prepared:** 30 Nov 2026, 19:39 to 20:02 AEDT, for the Platform Admin.
 **Phase:** Phase 1 only: design and acceptance preparation.
 - No Pilot code, migration, setting, data or production change has been made.
 - No frozen API (G3) is touched.
@@ -491,4 +491,4 @@ These are **mockup** screenshots. Production acceptance remains authenticated li
 
 ## 15. Change log
 
-- 30 Nov 2026, 21:30 AEDT, SS-Portal-UX-Search: v3 design, fixtures, screenshots and canvas created (Phase 1).
+- 30 Nov 2026, 20:02 AEDT, SS-Portal-UX-Search: v3 design, fixtures, screenshots and canvas created (Phase 1).

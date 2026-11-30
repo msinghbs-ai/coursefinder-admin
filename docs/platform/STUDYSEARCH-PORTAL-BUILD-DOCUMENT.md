@@ -157,7 +157,7 @@ S2-Build: act on anything the UAT finds, including the course detail and entry r
 
 ## 8. Checkpoint log
 
-- 30 Nov 2026 21:30 AEDT, SS-Portal-UX-Search: Mockup v3 and the UX/search design are recorded (Phase 1, design only), in `docs/platform/portal-ux-search/` with the design, fixtures and annotated screenshots.
+- 30 Nov 2026 20:02 AEDT, SS-Portal-UX-Search: Mockup v3 and the UX/search design are recorded (Phase 1, design only), in `docs/platform/portal-ux-search/` with the design, fixtures and annotated screenshots.
   - Root causes for Feedback 8B traced to `catalogue.portal_course_search_v1`:
     - intake month, fee year, length and institution type are not parsed;
     - "university" is a stop word;
