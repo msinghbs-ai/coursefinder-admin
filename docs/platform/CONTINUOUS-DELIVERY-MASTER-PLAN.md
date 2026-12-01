@@ -127,7 +127,7 @@ Applies to all implementation lanes, not just Portal. Platform Admin/Atlas brief
 
 | Number or block | Holder | Basis | State |
 |---|---|---|---|
-| `s1531` | S1-Build (S1 consolidated prompt Step 2, 2 Dec 2026) | Portal fast hybrid search: signed-in course index (`public.portal_search_index_v1`, IndexedDB + Web Worker), abortable full search, details read ahead. Migration `20261211004000`. Spec `cf-247-s1531-portal-fast-search-contract.spec.mjs`. | IN RELEASE |
+| `s1531` | S1-Build (S1 consolidated prompt Step 2, 2 Dec 2026) | Portal fast hybrid search: signed-in course index (`public.portal_search_index_v1`, IndexedDB + Web Worker), abortable full search, details read ahead. Migration `20261211004000`. Spec `cf-247-s1531-portal-fast-search-contract.spec.mjs`. | LIVE (#1859, 2 Dec 2026) |
 | `s1530` | S1-Build (SS-Programme-Control design lock, 2 Dec 2026) | globalED PIM v7.1 / GDAM onboarding burst, event-maintained completeness, country-lane qualification, source monitoring and 30-day quarantine. **Migration reservation `20261211003000`**, above live/main `20261210230000` and PR #1857 claims through `20261211002000`. RFC: `globaled-pim/RFC-0001-v7-gdam-onboarding-burst.md`. Proposed spec: `cf-247-s1530-v7-gdam-onboarding-burst-contract.spec.mjs`; not implemented or run. | RESERVED — design only; recheck live/main/open claims immediately before implementation/push |
 
 | `s983`, `s984` | S2-Build | AER course partial admission; scholarship value from note | Live |
@@ -1669,6 +1669,7 @@ Each row is owned by the lane named and none blocks another. S1-Build keeps this
 - 1 Dec 2026 22:30 AEDT, S1-Build: s1518 ledger counts nested scholarship candidate reads (no more idle rows for working runs).
 - 1 Dec 2026 22:45 AEDT, S1-Build: s1519 outcome codes on the final ledger state (DW-33.2); AU17 transport live, rotation by holder; INTAKE-PAGE-01 10 read, 0 readings.
 - 1 Dec 2026 23:20 AEDT, S1-Build: s1520 bounded E16 description re-offer (hourly dispatcher target); s1521 fee-row-to-course Layer 4 path, 2 Newcastle items raised.
+- 2 Dec 2026 09:20 AEDT, S1-Build: s1531 live (#1859; head `20261211004000`; instant matches in about 0.1 s on the live Portal); main green; S1 consolidated prompt Steps 0 to 3 delivered.
 - 2 Dec 2026 07:20 AEDT, S1-Build: s1527 to s1529 live (#1857); main-green fix #1858 (CI npm installs without --prefer-offline, ws security override); S1 prompt Step 2 fast search in release as s1531 (`20261211004000`; renumbered off the s1530 / `20261211003000` v7 GDAM reservation).
 - 2 Dec 2026 06:30 AEDT, S1-Build: S1 consolidated prompt Steps 0, 1 and 3 in release (s1527 Portal logos, match %, floating profile, dock, keys, print frames; s1528 logo Firecrawl fallback; s1529 Admin Portal UI & Branding); Step 2 fast search next.
 - 2 Dec 2026 04:55 AEDT, S1-Build: PASTE-S1523 run (given name optional); s1526 DW-33.5 gaps (Subagent and Partner Manager roles, managed branches, Report switch, names, footer phone, stale-search measure) and Mockup v2 boards 4 to 8G in release.
