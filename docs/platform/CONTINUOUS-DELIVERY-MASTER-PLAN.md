@@ -1658,3 +1658,4 @@ Each row is owned by the lane named and none blocks another. S1-Build keeps this
 - 1 Dec 2026 16:30 AEDT, S1-Build: s1505/s1506 live; BL-10 partly met live (5-9 s via API under load; next: temporary-table replanning and alternatives scope). s1507 (indexed held-copy lookup) and s1508 (complete native reads sent whole) in release.
 - 1 Dec 2026 16:20 AEDT, S1-Build: s1507/s1508 live. Clean native receipt Gamma 103988E (intake a49affc6, Layer 4 18e2c32b) waits for the Platform Admin; Melbourne Polytechnic de0663ab held by the gate.
 - 1 Dec 2026 17:45 AEDT, S1-Build: s1509 (search working tables kept for the session) and s1510 (fee schedule capture-only; TAFE NSW 2027) in release. Layer 4 18e2c32b/de0663ab and the spend-cap changes wait for the Platform Admin.
+- 1 Dec 2026 17:50 AEDT, S1-Build: INCIDENT: s1509 broke search v2 (42P01); Portal on v1 since 17:35; s1511 restores the s1505 body.
