@@ -400,6 +400,25 @@ s1402 (S2-Build, integrated by S1) puts the daily AER validation renewal on two 
     - Publication: the course is `unpublished` in both the catalogue and the search document. What the website returns follows the provider Published switch (G3 rule).
     - Page `22a05253` is the Bachelor page, so its 8 active rows on 0101951 (`9baedf50`) come from the right page. Its metadata `course_id` names the Diploma `de0e3d48`. Re-attribution is held under the Platform Admin's 11:33 instruction.
 
+- **S1-Build, 1 Dec 2026 15:30 AEDT: Layer 4 `1eb9a6f2` rejected (E13); s1505 (BL-10) and s1506 (native submit rules) in release.**
+  - **1eb9a6f2 (CIT 108479H).** The Platform Admin's approval (14:45) was refused by the incomplete-read gate (E13) with nothing changed, for two reasons:
+    - The CIT course page `184bf729` is also the page of Certificate IV and the Diploma of IT, so the gate cannot tell which programme a row belongs to.
+    - The read left out the page's second requirement (adult entry, aged 20 or over).
+  - The Platform Admin then rejected the item (14:53). It was recorded at 14:54 AEDT, audit #70502. No row is admitted, and the waiting row `922bd91b` is withdrawn. E13 was not bypassed.
+  - **s1506 (`20261210091000`).** The native module takes no course whose bound page is another programme's bound page too, and submits only a complete read of one row. Any other read is held, with the reason recorded.
+  - **s1505 (`20261210090000`, BL-10).** Three changes to the search:
+    - Folded course titles are read through two new indexes on `catalogue.courses` (exact title, and words in the title).
+    - Stage 17 keeps only the courses that can be shown.
+    - Each course's fee is worked out once.
+  - **Checks.** Six queries plus the best sort's second page return exactly the same answers as before (checked when the migration runs). Rolled-back old-versus-new timing (rehearsal 46572937387), in seconds:
+
+    | Query | Before | After |
+    |---|---|---|
+    | "perth" | 5.1 | 2.7 |
+    | "sydney under 30K" | 3.7 | 1.4 |
+    | "engin in perth" | 3.9 | 2.65 |
+
+    Repeats in a busy database reached 4.7 to 6.7 s. Locally, 4,634 tests pass; the only failures are tests that need a browser or the deployed site.
 - **S1-Build, 1 Dec 2026 14:15 AEDT: first native GDAM receipt (CIT 108479H) waiting in Layer 4; s1503 live (Pilot #1838, merge `4cff959f`); s1504 in release.**
   - **Receipt.** Intake item `5476c099-cef5-483f-a813-7e3f8d3a6525`.
     - Submitter `native-l3-course-page`, batch `native-l3-course-page:20261201T1405`, submitted 14:05:43 AEDT, verified 14:06:12 AEDT.
