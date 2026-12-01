@@ -64,3 +64,40 @@ One consolidated Portal batch on the same Pilot PR (#1845, branch `s2-portal-ui-
 The guard is a new spec in the same block (s1480 extended; no new spec number is needed). s1476 is updated for G4 and G13.
 
 No migration, RPC, setting, search, container, spend, lock or cron change. Held items G2, G5, G6, G18 and G20, and backend item G22, wait for a decision or an owner.
+
+## Status, 1 Dec 2026 22:40 AEDT
+
+The user's 21:31 direction says Mockup v2 "is what needs to be achieved and implemented as UI". So the v2 app shell items held under G6 and G20 are now built, apart from branch and local time, which are V3 rather than v2.
+
+**Built on Pilot #1845, head `754be64`, not yet released (S1-Build releases):**
+- s1480 base;
+- G1, G4, G7, G9, G10, G11, G13, G15, G16, G17 and G21;
+- **G6 (v2 part)**: the Study Square logo in the menu and phone header, and the Study Square colour theme by default, with the other five kept behind one Theme control;
+- **G20**: the menu in v2 order, with Course Comparison (the saved-courses screen) and its count;
+- **board 9**: the Dashboard task cards.
+
+**Local verification:**
+
+| Check | Result |
+|---|---|
+| Portal contract and browser specs plus governance guards | 161 of 161 |
+| Mocked-browser checks at 1440, 1280 and 412 px | 66 of 66 and 36 of 36 |
+
+**Still not built:**
+
+| Item | Why |
+|---|---|
+| G2: profile fields beyond country | Privacy gate; no profile store |
+| G5 and G18: Report buttons; v2 menu items My reports and Guide | R1 is not active, and no Guide screen exists |
+| G6: branch and local time in the header | V3 item, not v2; held slice |
+| G22: similar programmes | Backend |
+| Boards 3b and 1b: personalised assessments ("Appears to meet …") | Need a profile and assessment read |
+| **Boards 4 to 8G: Edit proposal and PDF templates** | Needs a Platform Admin decision; see below |
+
+**Boards 4 to 8G** cover: proposal type General or Personalised, the template picker with thumbnails, the disclaimer on every page, "Before you export", and the brand-bar PDF templates A and B.
+
+They need:
+- the chosen template saved on the proposal version (`pdf_template`), which is a database change (S1-Build);
+- the counsellor contact fields in the footer (v2 open point; D-PUX-3 recommends name and email always, phone from the branch).
+
+S2-Portal-UI can build the screens and the print templates in Portal code once the template field exists. The recommended order is S1-Build's `pdf_template` column and contract first, then the Portal slice as one PR.
