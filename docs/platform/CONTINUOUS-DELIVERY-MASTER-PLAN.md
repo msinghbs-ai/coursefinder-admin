@@ -1671,3 +1671,17 @@ Each row is owned by the lane named and none blocks another. S1-Build keeps this
 - 1 Dec 2026 23:55 AEDT, S1-Build: #1845 released (S2-Portal-UI s1480 / Mockup v2); s1522 pdf_template on proposal versions; boards 4 to 8G unblocked for S2-Portal-UI.
 - 1 Dec 2026 20:10 AEDT, S1-RM-Design: s1513 (v3 request log casts the request id to uuid; v3 usage was never recorded) in release, migration `20261210140000`.
 - 1 Dec 2026 20:40 AEDT, S1-RM-Design: s1513 live and read back (v3 calls logged, 10 of 10 at the 20:30 sync); parked.
+
+## Programme Control standing design lock — 2 Dec 2026
+
+PC-20261202-DESIGN-LOCK: mandatory versioned Portal/Admin mockups before implementation sign-off, canonical Drive/repository storage, exact board traceability in existing logs/request/test/Plane records; no read replicas (edge cache + browser worker index + Postgres indexing). Full-Go/NO-CI-CHURN and sole S1 controller preserved. [Consolidated scope, six-item batch, acceptance and resume](portal-ux-search/2026-12-02-design-lock-and-hybrid-search.md).
+
+s1526/Pilot1856/Admin1516 implementation complete and live head20261210230000 verified05:20AEDT. Counsellor1440/412 and long-list every-page PDF acceptance remain open. Historical “in release” and “paste pending” entries above are superseded on these specific items, not erased. Provider/page-only report scope required; runtime still course-required.
+
+| Reserved spec (not implemented) | Sole integration owner | Scope / mockup input |
+|---|---|---|
+| s1527 | S1-Build | Portal UI/Branding Settings config/version/audit; A14-01–03 |
+| s1528 | S1-Build | Published snapshot/manifest + hybrid search; P22-03 |
+| s1529 | S1-Build, existing Portal screen scope | Logos/floating profile/round relevance + TemplateB print/polish; P22-01/02/04/05 |
+
+No timestamp reserved; new migrations must exceed live20261210230000 and all in-flight files after a fresh read. Planned specs are absent from test inventory until authored. No new schedule, pipeline or release authority. Actual Plane IDs and live browser/print proof remain open in the same checkpoint.

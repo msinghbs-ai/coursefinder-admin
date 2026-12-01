@@ -164,3 +164,7 @@ Physical relocation of the existing historical corpus is intentionally gated bec
 
 Until a batch passes validation, the old paths remain authoritative historical references.
 
+
+## Portal/Admin standing design-lock delta — 2 Dec 2026
+
+[Consolidated six-item batch and standing mockup-first mandate](platform/portal-ux-search/2026-12-02-design-lock-and-hybrid-search.md): Portal v2.2 boardsP22-01–05 / Admin Settingsv1.4 A14-01–03, exact canonical Drive files, s1527/28/29 reservations and Plane map. This is the current delta to live s1526 and preserved Mockupv2, alongside the existing Mockupv3 search design; it does not replace unrelated approved boards. Implementation/browser acceptance pending. No read replicas.

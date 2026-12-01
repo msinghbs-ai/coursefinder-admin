@@ -661,3 +661,9 @@ material instruction, result and decision to the document's chronological histor
 active checkpoint; record outcomes at material checkpoints, hourly during active work and at session end. It is a coordination mirror: GitHub, this
 repository's records, the central handover, the feedback registers and production controls stay authoritative, and a document starts no session.
 A lane whose Drive connector shows the document as view-only first tries the Google Docs connector, which can edit a document the account may write even when the Drive connector cannot (S1-Build, 28 Nov 2026 10:05: written that way); only a lane that still cannot edit reports that exact blocker and records in the existing handover.
+
+## Standing design-lock mandate — Platform Admin, 2 Dec 2026
+
+Effective immediately for every Portal/Admin UI/UX update, new screen and major architectural change: save a version-incremented visual mockup before implementation sign-off in canonical Drive Portal/Admin UI and the repository design path. Record exact board/file links in the existing Programme Control log, CONSUMER-REQUESTS.csv, TEST-REGISTER.md and Plane SSCF; include1440/412 NEW/KEEP/RETIRE/DUPLICATE annotations and bloat/retirement checks. A mockup is not live acceptance. [Consolidated decision, canonical folders and exact resume](portal-ux-search/2026-12-02-design-lock-and-hybrid-search.md).
+
+No read replicas: Cloudflare Edge cache + browser Web Worker index + Postgres indexing. Recheck live spec/in-flight claims before reserving IDs, and live/in-flight migration head before authoring a strictly higher timestamp. Full-Go/NO-CI-CHURN, manual locks, caps and Layer4 unchanged; S1-Build retains sole engineering/integration/release authority. Preserve frozen consumer contracts; no developer notices are sent by this batch. This dated addition supplements v1.28; earlier history and applicable guards remain.
