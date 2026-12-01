@@ -1666,6 +1666,7 @@ Each row is owned by the lane named and none blocks another. S1-Build keeps this
 - 1 Dec 2026 22:30 AEDT, S1-Build: s1518 ledger counts nested scholarship candidate reads (no more idle rows for working runs).
 - 1 Dec 2026 22:45 AEDT, S1-Build: s1519 outcome codes on the final ledger state (DW-33.2); AU17 transport live, rotation by holder; INTAKE-PAGE-01 10 read, 0 readings.
 - 1 Dec 2026 23:20 AEDT, S1-Build: s1520 bounded E16 description re-offer (hourly dispatcher target); s1521 fee-row-to-course Layer 4 path, 2 Newcastle items raised.
+- 2 Dec 2026 06:30 AEDT, S1-Build: S1 consolidated prompt Steps 0, 1 and 3 in release (s1527 Portal logos, match %, floating profile, dock, keys, print frames; s1528 logo Firecrawl fallback; s1529 Admin Portal UI & Branding); Step 2 fast search next.
 - 2 Dec 2026 04:55 AEDT, S1-Build: PASTE-S1523 run (given name optional); s1526 DW-33.5 gaps (Subagent and Partner Manager roles, managed branches, Report switch, names, footer phone, stale-search measure) and Mockup v2 boards 4 to 8G in release.
 - 2 Dec 2026 00:55 AEDT, S1-Build: main green fix #1854; s1522 live; s1523 DW-33.5, s1524 IQ-00676, s1525 IQ-00605 in release; D9 #1709 HELD:G3; paste PASTE-S1523 for the Platform Admin.
 - 1 Dec 2026 23:55 AEDT, S1-Build: #1845 released (S2-Portal-UI s1480 / Mockup v2); s1522 pdf_template on proposal versions; boards 4 to 8G unblocked for S2-Portal-UI.
