@@ -1662,5 +1662,6 @@ Each row is owned by the lane named and none blocks another. S1-Build keeps this
 - 1 Dec 2026 19:30 AEDT, S1-Build: incident closed (v2 live again); s1512 containers 4 slots, US$10/day, US$100/month, six domain routes with yield breaker; paid cap US$25/day. S3-Data-Gaps may start once Pilot merges and the reader is redeployed.
 - 1 Dec 2026 21:10 AEDT, S1-Build: s1514 scholarship record regression fixed (s1500 alias); s1515 container credits once per canonical row; BL-10 step 2 measured (session-kept working tables are slower; not done).
 - 1 Dec 2026 21:45 AEDT, S1-Build: s1516 worker outcome gate codes; search refresh signals bridged (bounded) to the scoped refresh queue; scholarship recording resumed after s1514.
+- 1 Dec 2026 22:15 AEDT, S1-Build: s1517 scholarship attempts restored (516), WAITING_SCRAPER and CREDITS_REFUSED codes, owners on 98 active integration issues.
 - 1 Dec 2026 20:10 AEDT, S1-RM-Design: s1513 (v3 request log casts the request id to uuid; v3 usage was never recorded) in release, migration `20261210140000`.
 - 1 Dec 2026 20:40 AEDT, S1-RM-Design: s1513 live and read back (v3 calls logged, 10 of 10 at the 20:30 sync); parked.
