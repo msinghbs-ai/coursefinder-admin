@@ -400,6 +400,17 @@ s1402 (S2-Build, integrated by S1) puts the daily AER validation renewal on two 
     - Publication: the course is `unpublished` in both the catalogue and the search document. What the website returns follows the provider Published switch (G3 rule).
     - Page `22a05253` is the Bachelor page, so its 8 active rows on 0101951 (`9baedf50`) come from the right page. Its metadata `course_id` names the Diploma `de0e3d48`. Re-attribution is held under the Platform Admin's 11:33 instruction.
 
+- **S1-Build, 1 Dec 2026 16:30 AEDT: s1505 and s1506 live (Pilot #1840, merge `b8674c19`); BL-10 only partly met live; s1507 and s1508 in release.**
+  - **BL-10 live.** The rolled-back comparison (old against new, same session) showed "perth" 5.1 to 2.7 s, "sydney under 30K" 3.7 to 1.4 s and "engin in perth" 3.9 to 2.65 s. The live picture is worse:
+    - Inside the database: "engin in perth" 1.9 to 3.5 s, "sydney under 30K" 0.9 s, "perth" 1.6 s.
+    - Through the signed-in API from the browser: 5 to 9 s, with one 57014 on "engin in perth" (16:37).
+    - The database role makes no difference. The variance follows database load.
+    - Open: each call creates its temporary tables afresh, so the large queries are planned again each time, and searches with no programme still keep every course in scope for the alternatives. Both are the next BL-10 step.
+  - **Native trials (s1506 rules).** Gamma 103988E read `a4d77183` gave 3 rows (complete) and was held: one row a course could be proposed. Melbourne Polytechnic 111971C timed out in the held-copy lookup (12.9 s, no index; nothing stored, $0).
+  - **s1507 (`20261210100000`).** The held-copy lookup uses the existing `lower(source_url)` index: 6 ms instead of 12.9 s, with the same exact addresses.
+  - **s1508 (`20261210101000`).** The native module sends a complete read whole, with every row's quote as a proof on the same stored copy. For this submitter only, the record step proposes each proved row under one Layer 4 item and lists an unproved row as dropped. Approval applies every row of the item.
+  - **Checks.** Rehearsal 46578287575 passed. Locally, 4,637 tests pass; the only failures are tests that need a browser or the deployed site.
+  - **Not started in this cycle.** The TAFE NSW 2027 HE fee schedule is found ("Higher-Education-Tuition-Fees-2027.pdf", dated 30 Mar 2026, 19 pages). No capture-only path exists in `fee-schedule-etl` (evidence is stored only on apply). VU is waiting for the 2 Nov evidence ID. The `course_url` retirement policy is next.
 - **S1-Build, 1 Dec 2026 15:30 AEDT: Layer 4 `1eb9a6f2` rejected (E13); s1505 (BL-10) and s1506 (native submit rules) in release.**
   - **1eb9a6f2 (CIT 108479H).** The Platform Admin's approval (14:45) was refused by the incomplete-read gate (E13) with nothing changed, for two reasons:
     - The CIT course page `184bf729` is also the page of Certificate IV and the Diploma of IT, so the gate cannot tell which programme a row belongs to.
