@@ -1661,3 +1661,4 @@ Each row is owned by the lane named and none blocks another. S1-Build keeps this
 - 1 Dec 2026 17:50 AEDT, S1-Build: INCIDENT: s1509 broke search v2 (42P01); Portal on v1 since 17:35; s1511 restores the s1505 body.
 - 1 Dec 2026 19:30 AEDT, S1-Build: incident closed (v2 live again); s1512 containers 4 slots, US$10/day, US$100/month, six domain routes with yield breaker; paid cap US$25/day. S3-Data-Gaps may start once Pilot merges and the reader is redeployed.
 - 1 Dec 2026 20:10 AEDT, S1-RM-Design: s1513 (v3 request log casts the request id to uuid; v3 usage was never recorded) in release, migration `20261210140000`.
+- 1 Dec 2026 20:40 AEDT, S1-RM-Design: s1513 live and read back (v3 calls logged, 10 of 10 at the 20:30 sync); parked.
