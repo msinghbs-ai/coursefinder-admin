@@ -1666,6 +1666,7 @@ Each row is owned by the lane named and none blocks another. S1-Build keeps this
 - 1 Dec 2026 22:30 AEDT, S1-Build: s1518 ledger counts nested scholarship candidate reads (no more idle rows for working runs).
 - 1 Dec 2026 22:45 AEDT, S1-Build: s1519 outcome codes on the final ledger state (DW-33.2); AU17 transport live, rotation by holder; INTAKE-PAGE-01 10 read, 0 readings.
 - 1 Dec 2026 23:20 AEDT, S1-Build: s1520 bounded E16 description re-offer (hourly dispatcher target); s1521 fee-row-to-course Layer 4 path, 2 Newcastle items raised.
+- 2 Dec 2026 00:55 AEDT, S1-Build: main green fix #1854; s1522 live; s1523 DW-33.5, s1524 IQ-00676, s1525 IQ-00605 in release; D9 #1709 HELD:G3; paste PASTE-S1523 for the Platform Admin.
 - 1 Dec 2026 23:55 AEDT, S1-Build: #1845 released (S2-Portal-UI s1480 / Mockup v2); s1522 pdf_template on proposal versions; boards 4 to 8G unblocked for S2-Portal-UI.
 - 1 Dec 2026 20:10 AEDT, S1-RM-Design: s1513 (v3 request log casts the request id to uuid; v3 usage was never recorded) in release, migration `20261210140000`.
 - 1 Dec 2026 20:40 AEDT, S1-RM-Design: s1513 live and read back (v3 calls logged, 10 of 10 at the 20:30 sync); parked.
