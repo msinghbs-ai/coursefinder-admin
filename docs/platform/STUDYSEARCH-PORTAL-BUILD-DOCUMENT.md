@@ -158,6 +158,12 @@ S2-Build: act on anything the UAT finds, including the course detail and entry r
 
 ## 8. Checkpoint log
 
+- 1 Dec 2026 22:00 AEDT, S2-Portal-UI (MOCKUP v2 GAP AUDIT & PROFILE STRIP APPROVAL, Platform Admin via Gemini Coordination 21:20):
+  - Pilot #1845 (s1480) held from release (PR comment 7308066051), to ship with the Mockup v2 alignment as one batch.
+  - Student-country profile strip (V3-03/V3-03c) approved by the Platform Admin.
+  - Gap audit against Mockup v2 boards 1 to 3b: `portal-ux-search/2026-12-01-mockup-v2-gap-audit.md` (G1 to G23).
+  - To build on #1845: G1 strip, G4 one result band, G7/G16 tiles, G9, G10, G11 intakes, G13 met lines, G15, G17 drawer quick-select, G21 comparison entry and English rows.
+  - Held for decision: G2 profile fields beyond country, G5/G18 Report, G6 branch/time/logo/theme, G20 menu rename. Backend: G22 similar programmes.
 - 1 Dec 2026 19:45 AEDT, S2-Portal-UI (Portal UI separation, PC-20261201-NO-CI-CHURN):
   - Lane opened; audit of layout width, Cards/List, the Course details drawer, the single fee and CRICOS badges, country-based entry requirements and the comparison, at 1440, 1280 and 412 px on synthetic data (details in `docs/CURRENT-STATE.md`, same date).
   - s1480 (Pilot branch `s2-portal-ui-s1480-compare-cards`, Portal code only): compare ticks kept across screens (FB-3.3-01), compare bar with See the comparison and Clear ticks, Take out per course, Course code row, sticky row labels on a phone, Course details campus city case (FB-3.5-01), card buttons aligned. Recorded before merge; S1-Build releases.
