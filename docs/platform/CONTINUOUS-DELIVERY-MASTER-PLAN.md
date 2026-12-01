@@ -1664,5 +1664,6 @@ Each row is owned by the lane named and none blocks another. S1-Build keeps this
 - 1 Dec 2026 21:45 AEDT, S1-Build: s1516 worker outcome gate codes; search refresh signals bridged (bounded) to the scoped refresh queue; scholarship recording resumed after s1514.
 - 1 Dec 2026 22:15 AEDT, S1-Build: s1517 scholarship attempts restored (516), WAITING_SCRAPER and CREDITS_REFUSED codes, owners on 98 active integration issues.
 - 1 Dec 2026 22:30 AEDT, S1-Build: s1518 ledger counts nested scholarship candidate reads (no more idle rows for working runs).
+- 1 Dec 2026 22:45 AEDT, S1-Build: s1519 outcome codes on the final ledger state (DW-33.2); AU17 transport live, rotation by holder; INTAKE-PAGE-01 10 read, 0 readings.
 - 1 Dec 2026 20:10 AEDT, S1-RM-Design: s1513 (v3 request log casts the request id to uuid; v3 usage was never recorded) in release, migration `20261210140000`.
 - 1 Dec 2026 20:40 AEDT, S1-RM-Design: s1513 live and read back (v3 calls logged, 10 of 10 at the 20:30 sync); parked.
