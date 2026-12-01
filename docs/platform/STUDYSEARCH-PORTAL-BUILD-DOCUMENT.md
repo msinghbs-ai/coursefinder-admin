@@ -17,6 +17,7 @@
 | S1-API-Frontend-Delivery | `portal/` Worker, sign-in and role guards, Dashboard, Courses screen, Universities & Providers, Scholarships, Saved courses; the `portal` data layer | s1141 to s1149 |
 | S2-Build | Course search function (`catalogue.portal_course_search_v1`, public entry), `portal_search` settings, the course meaning vectors (`portal-default` profile), search hotfixes; the Release 2 proposals data layer | s1153, s1180, s1181, s1210 |
 | S1-Portal-UX-Search (proposed as SS-Portal-UX-Search; approved and renamed 30 Nov 2026, PC-20261130-PORTAL-FEEDBACK-AUTHORISED; single Portal delivery lane from PC-20261130-WEEKEND-24X7-DELIVERY, handover acknowledged 30 Nov 2026 23:04 AEDT) | Portal UI/UX and search design (Mockup v3, Feedback 8A/8B fixtures) **and Portal-only code**: `portal/src/**`, the Portal Worker and config, the Portal screen specs, `tests/fixtures/portal/**` except s1409's fixture, specs s1472–s1480. It writes no migration and owns no shared RPC, security object or setting (S2-Build); S1-Build integrates and releases. | s1472–s1480 |
+| S2-Portal-UI (Platform Admin Portal UI separation, 1 Dec 2026; PC-20261201-NO-CI-CHURN) | Portal UI only: `portal/src/**` screens and components, cards and list views, the Course details drawer, entry-requirement display, comparison controls, presentation polish; spec s1480. No migration, search SQL or RPC, setting, container, spend, lock or cron change. S1-Build integrates and releases. | s1480 |
 | S1-RM-Design (PIM) | Not portal work; holds s1162 to s1179 and migration versions `20261128010000` to `20261128190000`, which shapes the numbering of portal fixes | n/a |
 
 ## 2. Decisions (carried forward)
@@ -157,6 +158,10 @@ S2-Build: act on anything the UAT finds, including the course detail and entry r
 
 ## 8. Checkpoint log
 
+- 1 Dec 2026 19:45 AEDT, S2-Portal-UI (Portal UI separation, PC-20261201-NO-CI-CHURN):
+  - Lane opened; audit of layout width, Cards/List, the Course details drawer, the single fee and CRICOS badges, country-based entry requirements and the comparison, at 1440, 1280 and 412 px on synthetic data (details in `docs/CURRENT-STATE.md`, same date).
+  - s1480 (Pilot branch `s2-portal-ui-s1480-compare-cards`, Portal code only): compare ticks kept across screens (FB-3.3-01), compare bar with See the comparison and Clear ticks, Take out per course, Course code row, sticky row labels on a phone, Course details campus city case (FB-3.5-01), card buttons aligned. Recorded before merge; S1-Build releases.
+  - Decision needed: the student-country profile strip on Courses (Mockup v3 V3-03/V3-03c) is not in the approved Phase 2A slices.
 - 30 Nov 2026 23:35 AEDT, S1-Portal-UX-Search (PC-20261130-WEEKEND-24X7-DELIVERY):
   - Handover acknowledged (Admin #1293 comment 7277916920); this lane is now the single Portal delivery lane (row above).
   - Pilot #1822 (s1472/s1473), Portal code only:
