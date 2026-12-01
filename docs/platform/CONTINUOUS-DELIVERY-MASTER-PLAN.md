@@ -1654,3 +1654,4 @@ Each row is owned by the lane named and none blocks another. S1-Build keeps this
 - 1 Dec 2026 13:20 AEDT, S1-Build: #1837 CI root causes fixed in one batch; s1502 (search v2 programme spelling, stage 17 read) added to #1837. New BL-10: broad no-programme searches can pass the 8 s limit (decision needed).
 - 1 Dec 2026 13:45 AEDT, S1-Build: s1501 and s1502 live (#1837). Search fix read back live. Native reads: AIH hub page (0 rows), WAI page prints no code, CIT 403 (not bypassed). s1503 (held copy first) in release; then CIT 108479H.
 - 1 Dec 2026 14:15 AEDT, S1-Build: first native GDAM receipt in Layer 4 (CIT 108479H, item 5476c099, L4 1eb9a6f2); s1503 live; s1504 (SAIBT 081518K, Monash B2030 evidence) in release. HELD:BULK_WITHDRAW for 701 registrations past valid_to.
+- 1 Dec 2026 15:30 AEDT, S1-Build: 1eb9a6f2 rejected (E13, audit #70502). s1505 (BL-10 search speed) and s1506 (native submit rules) in release; next: a clean native candidate before 2 Dec 06:06.
