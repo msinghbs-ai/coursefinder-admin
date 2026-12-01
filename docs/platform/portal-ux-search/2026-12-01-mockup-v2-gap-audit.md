@@ -101,3 +101,22 @@ They need:
 - the counsellor contact fields in the footer (v2 open point; D-PUX-3 recommends name and email always, phone from the branch).
 
 S2-Portal-UI can build the screens and the print templates in Portal code once the template field exists. The recommended order is S1-Build's `pdf_template` column and contract first, then the Portal slice as one PR.
+
+## Decisions, 1 Dec 2026 22:13 AEDT (Platform Admin via Gemini Coordination: MOCKUP v2 BUILD ACCEPTED & BOARDS 4–8G SEQUENCE)
+
+- **Mockup v2 build accepted:** Pilot #1845, head `754be64` (s1480 plus the Mockup v2 alignment).
+- **Boards 4 to 8G (Edit proposal and PDF templates).** The approved sequence:
+  1. S1-Build adds the `pdf_template` field on proposal versions.
+  2. Then S2-Portal-UI builds boards 4 to 8G as one consolidated PR ($0, Portal code only).
+- **PDF footer (D-PUX-3, confirmed):** counsellor name and email always, plus the branch phone.
+- **Held until their backend contracts or screens are ready:**
+  - G2 profile fields beyond country (privacy rule);
+  - Report and My reports (waiting on the DW-33.5 schema and the per-user and bulk switch);
+  - the Guide menu item;
+  - branch and local time in the header;
+  - "Compare similar programmes".
+- **Post-release check (queued):** once S1-Build releases #1845, check as a Counsellor at 1440 and 412 px:
+  1. logo and theme;
+  2. country strip → India → Course details shows India → Remove;
+  3. compare ticks kept across screens;
+  4. Course Comparison entry and English rows.

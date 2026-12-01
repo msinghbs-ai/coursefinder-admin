@@ -158,6 +158,11 @@ S2-Build: act on anything the UAT finds, including the course detail and entry r
 
 ## 8. Checkpoint log
 
+- 1 Dec 2026 22:20 AEDT, S2-Portal-UI (Platform Admin 22:13, MOCKUP v2 BUILD ACCEPTED & BOARDS 4–8G SEQUENCE):
+  - Mockup v2 build on #1845 accepted. At 22:20, #1844 is merged and #1845 is green on every check, clean and mergeable; it waits for S1-Build to release it and regenerate the test register.
+  - Boards 4 to 8G wait for S1-Build's `pdf_template` field (not on main at 22:20), then come as one PR.
+  - D-PUX-3 confirmed: footer shows the counsellor's name and email, plus the branch phone.
+  - Held items confirmed (G2, Report and My reports pending DW-33.5, Guide, branch and local time, similar programmes).
 - 1 Dec 2026 22:40 AEDT, S2-Portal-UI (user 21:31: Mockup v2 is the UI to implement):
   - Pilot #1845 now carries one consolidated Portal batch (`409da47` s1480 base, `754be64` Mockup v2 alignment) for S1-Build to release.
   - Built: student-country strip (drawer at 1440 px, sheet at 412 px, India/Nepal first), one result band, card tiles, city first, intakes, met lines, drawer quick-select, comparison entry and English rows, Study Square logo and default theme with five others, v2 menu with Course Comparison and its count, Dashboard task cards.

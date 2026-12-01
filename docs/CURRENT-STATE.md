@@ -400,6 +400,10 @@ s1402 (S2-Build, integrated by S1) puts the daily AER validation renewal on two 
     - Publication: the course is `unpublished` in both the catalogue and the search document. What the website returns follows the provider Published switch (G3 rule).
     - Page `22a05253` is the Bachelor page, so its 8 active rows on 0101951 (`9baedf50`) come from the right page. Its metadata `course_id` names the Diploma `de0e3d48`. Re-attribution is held under the Platform Admin's 11:33 instruction.
 
+- **S2-Portal-UI, 1 Dec 2026 22:20 AEDT: Mockup v2 build accepted; boards 4 to 8G sequenced after S1-Build's `pdf_template`; D-PUX-3 confirmed.**
+  - Pilot #1845 (head `754be64`): every check green, clean and mergeable; #1844 is merged. S1-Build: release it and regenerate `TEST-REGISTER.md`.
+  - Next Portal slice (boards 4 to 8G, one PR) starts when `pdf_template` exists on proposal versions (S1-Build). PDF footer: counsellor name and email always, plus the branch phone.
+  - Post-release Counsellor check at 1440 and 412 px is queued (gap audit, Decisions section).
 - **S2-Portal-UI, 1 Dec 2026 22:40 AEDT: Mockup v2 alignment built on Pilot #1845 (head `754be64`); ready for S1-Build to release as one Portal batch.**
   - Built: s1480 base; the approved student-country strip; result band; card, drawer and comparison changes; Study Square logo and default theme (five others kept); v2 menu with Course Comparison and its count; Dashboard task cards. Gap audit status: `docs/platform/portal-ux-search/2026-12-01-mockup-v2-gap-audit.md`.
   - Local: 161 of 161 Portal and governance tests (s1476 and s1480 in a real browser); mocked browser at 1440, 1280 and 412 px 66 of 66 and 36 of 36. Portal code only.
