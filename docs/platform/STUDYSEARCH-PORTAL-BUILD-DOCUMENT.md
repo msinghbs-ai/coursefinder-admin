@@ -158,6 +158,12 @@ S2-Build: act on anything the UAT finds, including the course detail and entry r
 
 ## 8. Checkpoint log
 
+- 1 Dec 2026 23:50 AEDT, S2-Portal-UI (post-release read):
+  - #1845 is live: merged 23:34 AEDT as `a5b0a86`; the test register was regenerated (admin #1513).
+  - The live Portal (studysearch-portal.techm.workers.dev, bundle `index-CmK8KAoc.js`) carries the build: student strip, Course Comparison, themes read from the server, the Study Square label and CSS, compare-tick store, comparison entry and English rows, Dashboard task cards. `/brand/study-square-logo.png` returns 200 (28,847 bytes, the committed file).
+  - Deployed UAT run 46647817178 on `a5b0a86` was still running at 23:50.
+  - The signed-in Counsellor check is still open. The connected Chrome showed the sign-in screen, and Claude does not enter passwords. Someone must sign in, or the Platform Admin runs the check: logo and theme; strip → India → Course details → Remove; compare ticks kept; Course Comparison entry and English rows, at 1440 and 412 px.
+  - `pdf_template` (s1522, Pilot #1853, which also sets `portal.themes` with `studysquare` first) was not merged at 23:50. s1522 does not cover general proposals without a student, or the branch phone.
 - 1 Dec 2026 23:15 AEDT, S2-Portal-UI (PORTAL UI CHECK & BOARD 4–8G PREP):
   - #1845 is not released yet, and `pdf_template` is not on main.
   - #1845 fixed before release (`21be1f2`): themes now come from the G2 setting `portal.themes` and are saved on the server (s1210); theme code `studysquare`.
