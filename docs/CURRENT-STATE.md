@@ -400,6 +400,15 @@ s1402 (S2-Build, integrated by S1) puts the daily AER validation renewal on two 
     - Publication: the course is `unpublished` in both the catalogue and the search document. What the website returns follows the provider Published switch (G3 rule).
     - Page `22a05253` is the Bachelor page, so its 8 active rows on 0101951 (`9baedf50`) come from the right page. Its metadata `course_id` names the Diploma `de0e3d48`. Re-attribution is held under the Platform Admin's 11:33 instruction.
 
+- **S1-Build, 1 Dec 2026 13:20 AEDT: Pilot #1837 corrected in one batch; Portal search v2 programme spelling (s1502) added to the same release (PC-20261201-NO-CI-CHURN).**
+  - **#1837 CI.** Four test-evidence specs failed on the first push: `aer-v2-shadow` and `s254 ops_diagnose` (the new worker mode sat inside their mode slices) and `s810`, `s1411` (the untrusted-text import line changed). Fixed together: the mode now sits before `intake_verify`, and `stripHiddenContent` has its own import line. Locally all 1,202 non-browser specs that read the changed files pass. The 89 browser specs cannot start here (no headless browser in this workspace; CI runs them).
+  - **Search v2 defect (Study in Australia).** Live, signed in: "nursin in sydne under 30K" failed with 57014 (statement timeout, 8.3 s) or answered 1,225 courses; "nursing in sydney under 30K" answered 4 in 2.8 to 7.0 s. "sydne" was already read as Sydney; "nursin" is no whole title word, so it only ranked. Stage timing (rolled-back probe 46554662323): stage 17 took 2.1 to 2.7 s for every query, because its programme test (title OR meaning) read all 24,009 AU courses.
+  - **s1502 (`20261210060000`).** Four checked fragments of the s1499 function (md5 `8b596179…` before):
+    - Stage 12b reads a programme word typed short or misspelt when exactly one title word fits. The chip shows "Nursing (you typed nursin)".
+    - Stage 17 reads only the courses a programme may hold.
+    - Seven queries answer exactly as before (post-check against the replaced function).
+  - **Rehearsal 46555750110 (s1501 and s1502, rolled back).** "nursin in sydne under 30K" answers 4 exact, the same as "nursing in sydney under 30K", in 1.2 s. "nursin" answers Nursing 222 in 0.8 s; "nurseing in melbourne" answers Nursing 69 in 0.7 s.
+  - **Open (decision needed, not in this release).** Broad searches with no programme still read every course in scope for the alternatives. "engin in perth" (2 candidates, stays a ranking word) took 14.8 s in the rehearsal session, and "sydney under 30K" took 2.9 to 10 s. Under the signed-in 8 s limit these can time out when the database is busy.
 - **S1-Build, 1 Dec 2026 12:30 AEDT: native module `native-l3-course-page` in release (Pilot s1501, worker v1.0.80); first native GDAM receipt to follow (Platform Admin 12:06, option b).**
   - **Why.** Neither 092215A nor 084626D is submitted. No course-level native module existed, and the record step took a requirement quote only from the course's bound page.
   - **What it does.**
