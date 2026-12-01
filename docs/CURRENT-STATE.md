@@ -400,6 +400,21 @@ s1402 (S2-Build, integrated by S1) puts the daily AER validation renewal on two 
     - Publication: the course is `unpublished` in both the catalogue and the search document. What the website returns follows the provider Published switch (G3 rule).
     - Page `22a05253` is the Bachelor page, so its 8 active rows on 0101951 (`9baedf50`) come from the right page. Its metadata `course_id` names the Diploma `de0e3d48`. Re-attribution is held under the Platform Admin's 11:33 instruction.
 
+- **S1-Build, 1 Dec 2026 14:15 AEDT: first native GDAM receipt (CIT 108479H) waiting in Layer 4; s1503 live (Pilot #1838, merge `4cff959f`); s1504 in release.**
+  - **Receipt.** Intake item `5476c099-cef5-483f-a813-7e3f8d3a6525`.
+    - Submitter `native-l3-course-page`, batch `native-l3-course-page:20261201T1405`, submitted 14:05:43 AEDT, verified 14:06:12 AEDT.
+    - Course CIT 108479H (`d54de95d-c752-4f38-90ba-5c74d3170d8f`), Certificate III in Information Technology.
+    - Both quotes were proved on stored copies (`intake-quote-v1`): the requirement on the CIT entry page `74e30a5a` (held 10 Nov, read through s1503) and "CRICOS: 108479H" on the bound course page `184bf729`.
+    - Proposed row `922bd91b-3b1a-4d9f-814c-a7e3c1326f84` (prior qualification: ACT Year 10 or Year 12, or equivalent). Layer 4 item `1eb9a6f2-df8d-4125-a0a0-1420af2f0316` (`course_entry_first_read`) is pending the Platform Admin's decision.
+    - Native read `532edaa5`, US$0.0012. Total native spend for the four reads is US$0.0027.
+  - **s1504 (`20261210080000`, rehearsal 46566255847).**
+    - SAIBT 081518K: course registration ended; course inactive and not open to international students. No lock; history kept.
+    - Monash B2030: copies `08fc35d3` and `3d945a94` name 097258E (both print only "CRICOS code: 097258E"). The capture is unchanged. 086380E stays held, and the protected courses are untouched.
+  - **Held for the Platform Admin.**
+    - The other 8 SAIBT courses.
+    - 701 course registrations platform-wide are still "active" past their `valid_to`, each with an active course. Reconciling them is a bulk withdrawal (Charter 5(e)), so it is held as `HELD:BULK_WITHDRAW`.
+    - Fixing the Layer 1 writer so it ends course registrations is the same decision.
+  - **Not started.** VU 10 fee rows (the 2 Nov evidence is not found by URL yet; needs its evidence id). TAFE NSW 19-page schedule capture. Monash `course_url` retirement policy.
 - **S1-Build, 1 Dec 2026 13:45 AEDT: s1501 and s1502 live (Pilot #1837, merge `9bb074b4`); native read attempts recorded; s1503 (held copy first) in release.**
   - **Live.** Migration head `20261210060000`; coverage-sweep v409 (worker v1.0.80); cron 134; locks 7,588; Portal on v2.
   - **Search read-back** (signed in, Study in Australia). "nursin in sydne under 30K": 4 courses in 0.85 to 0.94 s, with chips "Nursing (you typed nursin)" and "Sydney (you typed sydne)". "nursing in sydney under 30K": the same 4 courses in 0.61 to 0.77 s. Before the fix it failed with 57014 at 8.3 s.
