@@ -409,3 +409,5 @@ The Platform Admin reported that Settings › API usage shows `website_developer
   - Rehearsed live (rolled back): both rows written, none left. G3 stays at 75 functions and 48 relations; no key changed.
   - Spec s1513 guards it.
 - **Not recoverable:** past v3 calls were never written, so the usage figures start from the deploy. The rate windows hold only about a day.
+
+**S1-RM-Design, 1 Dec 2026 20:40 AEDT: s1513 live and read back.** Pilot #1846 merged after admin #1500; Deploy on merge 46607799252 passed; live head `20261210140000`; `pipeline.api_request_log_v1` md5 `b82886f7` (as rehearsed, run 46606307781). The website's 20:30 AEDT sync was logged: 10 of 10 calls (`sync_delta` 1, `providers` 3, `scholarships` 3, `search` 3; all 200; every row has its request id), matching the rate window. Settings › API usage read (`security.api_usage_versions_v1`): `website_developer_v3` 10 calls in 24 h, 0 errors, p95 3,959 ms, last used 1 Dec 20:30:57 AEDT. G3 75/48.
