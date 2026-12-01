@@ -120,3 +120,44 @@ S2-Portal-UI can build the screens and the print templates in Portal code once t
   2. country strip → India → Course details shows India → Remove;
   3. compare ticks kept across screens;
   4. Course Comparison entry and English rows.
+
+## Check and staging, 1 Dec 2026 23:15 AEDT (Platform Admin via Gemini Coordination: PORTAL UI CHECK & BOARD 4–8G PREP)
+
+**Status at 23:15:**
+- #1845 is not released: open, no `automerge` label.
+- `TEST-REGISTER.md` was last changed by S1-Build at 22:49 (#1510), not for #1845.
+- `pdf_template` is not on Pilot main (head `24ea6df`).
+- S1-Build's 04:00 AEDT task (`trig_016etPHUCJw8NruXfLmU5d8A`) covers `pdf_template`, #1845 and DW-33.5.
+
+**Fixed on #1845 before release (`21be1f2`).** Commit `754be64` put the theme list in code and kept the choice in the browser. The platform already has both:
+- the G2 setting `portal.themes` (s1210, `["indigo","ocean","forest","plum","graphite"]`; the first is the default);
+- each person's saved theme (`portal_prefs_save_v1`; read back by `portal_context_v1`).
+
+The Portal now reads the list from the setting and saves the choice on the server. The Study Square theme's code is `studysquare`, because s1210 allows letters only.
+
+**Setting change needed for the Study Square default.** S1-Build, through the governed configuration route, or the Platform Admin on Settings, with a reason:
+
+`portal.themes` = `["studysquare","indigo","ocean","forest","plum","graphite"]`
+
+- With the setting changed, Study Square is the default for anyone who has not chosen a theme, as in Mockup v2.
+- Without it, #1845 is still safe to release: the Portal stays on Indigo and the other themes work.
+
+**Boards 4 to 8G: what already exists.**
+- Proposal editor (`ProposalEditor.jsx`).
+- One browser-print student sheet (`ProposalSheet.jsx`, from the v1 boards 13 and 14).
+- Versions with save and refresh (s1210).
+- Counsellor details from `portal_counsellor_json_v1`: name, title, email, work phone, office.
+
+**What the one Portal PR will add:**
+- proposal type General or Personalised;
+- template picker A (landscape, side by side) and B (portrait, detailed), with thumbnails;
+- brand header and footer bars in fixed Study Square colours;
+- the standard disclaimer on every page, with the general or personalised sentence;
+- the footer per D-PUX-3: counsellor name and email, and the branch phone;
+- "Before you export": a closed intake must be switched or acknowledged;
+- Preview and Download through the browser print window, as today.
+
+**Backend the Portal needs first (S1-Build):**
+1. **`pdf_template`** on proposal versions, in `portal_proposal_save_v1` and `portal_proposal_get_v1`. Suggested values: `landscape` and `portrait`.
+2. **General proposals with no student.** `portal.proposals.given_name` is `not null` with a length of 1 to 40 (s1210), so a proposal cannot be saved without a student today. Mockup v2 needs a general proposal that names no student, with a profile attached or removed later. That needs an additive change, such as a proposal type, or a nullable given name when the type is general.
+3. **Branch phone.** No branch record exists. The branch slice is held, and `portal_counsellor_json_v1` has only the counsellor's own work phone. D-PUX-3's "branch phone" needs a branch phone source, or an interim decision to print the counsellor's work phone.
