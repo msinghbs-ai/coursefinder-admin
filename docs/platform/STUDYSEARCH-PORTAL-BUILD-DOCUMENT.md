@@ -158,6 +158,11 @@ S2-Build: act on anything the UAT finds, including the course detail and entry r
 
 ## 8. Checkpoint log
 
+- 1 Dec 2026 22:40 AEDT, S2-Portal-UI (user 21:31: Mockup v2 is the UI to implement):
+  - Pilot #1845 now carries one consolidated Portal batch (`409da47` s1480 base, `754be64` Mockup v2 alignment) for S1-Build to release.
+  - Built: student-country strip (drawer at 1440 px, sheet at 412 px, India/Nepal first), one result band, card tiles, city first, intakes, met lines, drawer quick-select, comparison entry and English rows, Study Square logo and default theme with five others, v2 menu with Course Comparison and its count, Dashboard task cards.
+  - Local: 161 of 161 Portal and governance tests; mocked browser 66 of 66 and 36 of 36.
+  - Decision needed: boards 4 to 8G (Edit proposal and PDF templates) need S1-Build's `pdf_template` field first (gap audit, status section).
 - 1 Dec 2026 22:00 AEDT, S2-Portal-UI (MOCKUP v2 GAP AUDIT & PROFILE STRIP APPROVAL, Platform Admin via Gemini Coordination 21:20):
   - Pilot #1845 (s1480) held from release (PR comment 7308066051), to ship with the Mockup v2 alignment as one batch.
   - Student-country profile strip (V3-03/V3-03c) approved by the Platform Admin.

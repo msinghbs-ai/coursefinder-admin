@@ -400,6 +400,11 @@ s1402 (S2-Build, integrated by S1) puts the daily AER validation renewal on two 
     - Publication: the course is `unpublished` in both the catalogue and the search document. What the website returns follows the provider Published switch (G3 rule).
     - Page `22a05253` is the Bachelor page, so its 8 active rows on 0101951 (`9baedf50`) come from the right page. Its metadata `course_id` names the Diploma `de0e3d48`. Re-attribution is held under the Platform Admin's 11:33 instruction.
 
+- **S2-Portal-UI, 1 Dec 2026 22:40 AEDT: Mockup v2 alignment built on Pilot #1845 (head `754be64`); ready for S1-Build to release as one Portal batch.**
+  - Built: s1480 base; the approved student-country strip; result band; card, drawer and comparison changes; Study Square logo and default theme (five others kept); v2 menu with Course Comparison and its count; Dashboard task cards. Gap audit status: `docs/platform/portal-ux-search/2026-12-01-mockup-v2-gap-audit.md`.
+  - Local: 161 of 161 Portal and governance tests (s1476 and s1480 in a real browser); mocked browser at 1440, 1280 and 412 px 66 of 66 and 36 of 36. Portal code only.
+  - S1-Build: release #1845 once CI is green; regenerate the test register (s1480 grew; s1144, s1215, s1472 and s1476 assertions changed).
+  - Decision needed: Mockup v2 boards 4 to 8G (Edit proposal and PDF templates) need a `pdf_template` field on proposal versions (S1-Build) before the Portal slice.
 - **S2-Portal-UI, 1 Dec 2026 22:00 AEDT: #1845 held; Mockup v2 gap audit recorded; student-country strip approved.**
   - Platform Admin (via Gemini Coordination, 21:20): hold Pilot #1845 (s1480) until the Portal matches Mockup v2; the student-country profile strip (V3-03/V3-03c) is approved.
   - Gap table G1 to G23 in `docs/platform/portal-ux-search/2026-12-01-mockup-v2-gap-audit.md`: 11 items to build on #1845, 4 kept by later decisions, 5 held for a decision, 1 backend.
