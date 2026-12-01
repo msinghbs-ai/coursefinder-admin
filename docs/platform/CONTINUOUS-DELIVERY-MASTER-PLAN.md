@@ -127,6 +127,8 @@ Applies to all implementation lanes, not just Portal. Platform Admin/Atlas brief
 
 | Number or block | Holder | Basis | State |
 |---|---|---|---|
+| `s1530` | S1-Build (SS-Programme-Control design lock, 2 Dec 2026) | globalED PIM v7.1 / GDAM onboarding burst, event-maintained completeness, country-lane qualification, source monitoring and 30-day quarantine. **Migration reservation `20261211003000`**, above live/main `20261210230000` and PR #1857 claims through `20261211002000`. RFC: `globaled-pim/RFC-0001-v7-gdam-onboarding-burst.md`. Proposed spec: `cf-247-s1530-v7-gdam-onboarding-burst-contract.spec.mjs`; not implemented or run. | RESERVED — design only; recheck live/main/open claims immediately before implementation/push |
+
 | `s983`, `s984` | S2-Build | AER course partial admission; scholarship value from note | Live |
 | `s985` | S2-Build | Scholarship slice 1: cut answers read in two parts; Torrens in scope (Platform Admin 13:13) | Pilot #1492 |
 | `s986` | S2-INT | Intake planner: named-period month rescue (F-INT, Platform Admin 23 Nov 13:02 brief) | Live (Pilot #1493) |
