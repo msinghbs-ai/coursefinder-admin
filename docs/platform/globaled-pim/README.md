@@ -9,6 +9,10 @@
 
 The architecture version numbers below are retrospective logical milestones, not historic software release, migration or document version numbers. The diagrams are reconstructions from dated design and implementation evidence, not claims that all boxes were deployed together on the indicated dates. v6.0 is the approved baseline; v7.0 is the present target refinement, not an accepted production state. This document consolidates the 28 November M3 architecture rationale and the 29 November illustrated evolution into repository-maintained source. Drive copies are convenience mirrors only.
 
+## Current backend refinement and audit
+
+[RFC-0001](RFC-0001-v7-gdam-onboarding-burst.md) preserves the s1530 onboarding-burst reservation. The [Master Delta & Gap Controller backend contract](MASTER-DELTA-GAP-CONTROLLER-DESIGN.md) is its normative engineering addendum (s1532/20261211005000, design only): event/freshness ledger, intake-only governance, country resources, source FSM, fencing/field locks and incremental v7 refresh. v7.1 remains proposed; the accepted/target baseline above is unchanged.
+
 ## Evolution at a glance
 
 | Architecture | Period | Design shift |
