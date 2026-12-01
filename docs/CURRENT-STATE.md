@@ -400,6 +400,11 @@ s1402 (S2-Build, integrated by S1) puts the daily AER validation renewal on two 
     - Publication: the course is `unpublished` in both the catalogue and the search document. What the website returns follows the provider Published switch (G3 rule).
     - Page `22a05253` is the Bachelor page, so its 8 active rows on 0101951 (`9baedf50`) come from the right page. Its metadata `course_id` names the Diploma `de0e3d48`. Re-attribution is held under the Platform Admin's 11:33 instruction.
 
+- **S2-Portal-UI, 1 Dec 2026 23:15 AEDT: #1845 head is now `21be1f2` (themes from the setting); one setting value and three backend items are listed for S1-Build.**
+  - #1845 is not released yet; `pdf_template` is not on main.
+  - Fixed before release: the theme list was written into the Portal and kept in the browser. It now reads the G2 setting `portal.themes` and saves on the server (s1210). Local: 172 of 172.
+  - S1-Build or the Platform Admin, configuration only: set `portal.themes` to `["studysquare","indigo","ocean","forest","plum","graphite"]` so Study Square is the default. #1845 is safe to release without it (Indigo stays the default).
+  - Boards 4 to 8G need `pdf_template` on proposal versions, general proposals with no student (`portal.proposals.given_name` is not null today), and a branch phone source (no branch record; or decide to print the counsellor's work phone in the interim). Details: gap audit, section "Check and staging".
 - **S2-Portal-UI, 1 Dec 2026 22:20 AEDT: Mockup v2 build accepted; boards 4 to 8G sequenced after S1-Build's `pdf_template`; D-PUX-3 confirmed.**
   - Pilot #1845 (head `754be64`): every check green, clean and mergeable; #1844 is merged. S1-Build: release it and regenerate `TEST-REGISTER.md`.
   - Next Portal slice (boards 4 to 8G, one PR) starts when `pdf_template` exists on proposal versions (S1-Build). PDF footer: counsellor name and email always, plus the branch phone.

@@ -158,6 +158,11 @@ S2-Build: act on anything the UAT finds, including the course detail and entry r
 
 ## 8. Checkpoint log
 
+- 1 Dec 2026 23:15 AEDT, S2-Portal-UI (PORTAL UI CHECK & BOARD 4–8G PREP):
+  - #1845 is not released yet, and `pdf_template` is not on main.
+  - #1845 fixed before release (`21be1f2`): themes now come from the G2 setting `portal.themes` and are saved on the server (s1210); theme code `studysquare`.
+  - Setting change needed for the Study Square default: `portal.themes` = `["studysquare","indigo","ocean","forest","plum","graphite"]`.
+  - Boards 4 to 8G are staged and need three things from S1-Build: `pdf_template`, general proposals with no student (`given_name` is not null today), and a branch phone source (or an interim decision for the counsellor's work phone).
 - 1 Dec 2026 22:20 AEDT, S2-Portal-UI (Platform Admin 22:13, MOCKUP v2 BUILD ACCEPTED & BOARDS 4–8G SEQUENCE):
   - Mockup v2 build on #1845 accepted. At 22:20, #1844 is merged and #1845 is green on every check, clean and mergeable; it waits for S1-Build to release it and regenerate the test register.
   - Boards 4 to 8G wait for S1-Build's `pdf_template` field (not on main at 22:20), then come as one PR.
