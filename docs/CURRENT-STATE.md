@@ -389,6 +389,17 @@ s1402 (S2-Build, integrated by S1) puts the daily AER validation renewal on two 
 
 **S1-Build, 29 Nov 2026 11:50 AEDT (`PC-20261129-0656` to `1100`): s1376, s1378 and s1379 consolidated in release (Pilot #1778, worker v1.0.69).**
 - **What it reads:** S2-AER's s1379 branch on main 011e5a20: s1376 (bounded entry window past `entry.pdf_max_pages`, c9068c6, and a programme or fee table never seeds a run, 83b4875), s1378 (a two-row header band that splits a merged header cell is one table, `pdf.ts` grids, 902b046; TAFE NSW) and s1379 (a programme or fee page never extends an entry run; real-geometry fixtures `canterbury_p29_31` and `tafensw_header`, e2260fa). No setting, cap, migration, fetch or spend change.
+- **S1-Build, 1 Dec 2026 11:45 AEDT: Portal search v2 is live (cutover complete). s1499 and s1500 applied (Pilot #1836, merge db047277).**
+  - **Migrations.** `20261210030000` (s1499, BL-1) and `20261210040000` (s1500, BL-7, BL-8) were applied at 00:10 UTC.
+  - **Live v2 checks.** "106623K" returns 1 exact course with the "Course code" chip. "Bachelor of Business" with its provider has "Bachelor of Business" (106623K) first. "MBA in Sydney" returns 910/3,143 in 0.9 s; Nursing returns 5/37.
+  - **Cutover.** Deployed UAT 46543224020 on v1 passed 46/46 (v2 fixtures, privacy and rollback included). `portal.search_function_version` was set to **v2** at 00:25 UTC (logged). The Portal journeys were then run on v2: Deployed UAT 46545874338 passed **46/46**, including FB-6.C01-02, FB-5.1-01 and the 8B-F search at 1440 and 412 px. v1 remains the rollback.
+  - **s1500 live.** 168 refused scholarship pages are parked and `platform-health` runs at :x9.
+  - **GDAM Collarts reads (read only).**
+    - Stored copy `33d56873` (SHA-256 `a1e643776d69…`) holds the shared CRICOS line "CRICOS Code 0101951 (2 years)/104506J (3 years)/0101952 (2 trimesters)/104447D (3 trimesters)" twice, at characters 89,842 (byte 89,842) and 109,816 (byte 109,837).
+    - The website and Zoho show `["on_campus"]` because `search.course_documents.delivery_modes` is built from the four `course_campuses` rows (all `on_campus`), not from `catalogue.courses.delivery_mode` (`on_campus_and_online`, 02:49 UTC). The document was regenerated at 02:49 with the campus rows.
+    - Publication: the course is `unpublished` in both the catalogue and the search document. What the website returns follows the provider Published switch (G3 rule).
+    - Page `22a05253` is the Bachelor page, so its 8 active rows on 0101951 (`9baedf50`) come from the right page. Its metadata `course_id` names the Diploma `de0e3d48`. Re-attribution is held under the Platform Admin's 11:33 instruction.
+
 - **S1-Build, 1 Dec 2026 11:30 AEDT: BL-1, BL-7 and BL-8 fixes in release (Pilot s1499, s1500); BL-6 triaged; BL-9 waiting for an address; cron count explained.**
   - **s1499** (`20261210030000`): v2 reads a word holding a digit that is a course's own code as a constraint (chip "Course code …", removable). "106623K" now returns its course, and alternatives drop from 24,009 to 0. A title typed exactly comes first ("Bachelor of Business" with its provider leads with 106623K's course). The migration refuses any change to 5 other queries. Rehearsal 46540843203 passed. The search setting stays v1 until the Portal tests pass on v2.
   - **s1500** (`20261210040000`): scholarship pages whose paid read DR-15 refuses are parked instead of re-queued; 168 are parked once. A consumer probe skipped for its time budget is not failing. `platform-health` moves from :x8 to :x9.
