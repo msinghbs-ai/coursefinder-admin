@@ -1656,3 +1656,4 @@ Each row is owned by the lane named and none blocks another. S1-Build keeps this
 - 1 Dec 2026 14:15 AEDT, S1-Build: first native GDAM receipt in Layer 4 (CIT 108479H, item 5476c099, L4 1eb9a6f2); s1503 live; s1504 (SAIBT 081518K, Monash B2030 evidence) in release. HELD:BULK_WITHDRAW for 701 registrations past valid_to.
 - 1 Dec 2026 15:30 AEDT, S1-Build: 1eb9a6f2 rejected (E13, audit #70502). s1505 (BL-10 search speed) and s1506 (native submit rules) in release; next: a clean native candidate before 2 Dec 06:06.
 - 1 Dec 2026 16:30 AEDT, S1-Build: s1505/s1506 live; BL-10 partly met live (5-9 s via API under load; next: temporary-table replanning and alternatives scope). s1507 (indexed held-copy lookup) and s1508 (complete native reads sent whole) in release.
+- 1 Dec 2026 16:20 AEDT, S1-Build: s1507/s1508 live. Clean native receipt Gamma 103988E (intake a49affc6, Layer 4 18e2c32b) waits for the Platform Admin; Melbourne Polytechnic de0663ab held by the gate.

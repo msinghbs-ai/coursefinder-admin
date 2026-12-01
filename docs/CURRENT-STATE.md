@@ -400,6 +400,17 @@ s1402 (S2-Build, integrated by S1) puts the daily AER validation renewal on two 
     - Publication: the course is `unpublished` in both the catalogue and the search document. What the website returns follows the provider Published switch (G3 rule).
     - Page `22a05253` is the Bachelor page, so its 8 active rows on 0101951 (`9baedf50`) come from the right page. Its metadata `course_id` names the Diploma `de0e3d48`. Re-attribution is held under the Platform Admin's 11:33 instruction.
 
+- **S1-Build, 1 Dec 2026 16:20 AEDT: s1507 and s1508 live (Pilot #1841, merge `4a82fdb9`); clean native receipt waiting in Layer 4 (Gamma 103988E).**
+  - **Gamma 103988E** (`cc57abbe`, Certificate IV in Leadership and Management).
+    - Intake item `a49affc6-6216-495f-8baa-5b2e7988394a`, submitted 16:12:50 AEDT and verified 16:13:37 AEDT.
+    - All 4 proofs were found on stored copies: the requirement page `2b26d1c4` (×3) and the course page `9256c20e` (CRICOS 103988E).
+    - Three proposed rows: `54d14fcd` (Year 12 or equivalent), `73ec008e` (18 years or older) and `44c30d8f` (AQF 3 Certificate III within 2 years).
+    - Layer 4 item `18e2c32b-3ea6-4119-ae7b-4cf68feb62da` is pending. The completeness gate shows complete, with no reasons, and recommends "Approve all rows".
+    - Note for the reviewer: the page prints these as parts of numbered options, so "18 years or older" belongs with an academic route rather than being a route on its own.
+  - **Melbourne Polytechnic 111971C.**
+    - Intake item `7551714b`, Layer 4 item `de0663ab`.
+    - The gate holds its one row: the quote names VCE, a domestic route, but the row is stored for international students. The recommendation is "Approve except", which admits nothing, so rejecting it is the cleaner choice.
+  - **Spend and limits.** Native spend to date is US$0.0053. Locks 7,588; active cron 136.
 - **S1-Build, 1 Dec 2026 16:30 AEDT: s1505 and s1506 live (Pilot #1840, merge `b8674c19`); BL-10 only partly met live; s1507 and s1508 in release.**
   - **BL-10 live.** The rolled-back comparison (old against new, same session) showed "perth" 5.1 to 2.7 s, "sydney under 30K" 3.7 to 1.4 s and "engin in perth" 3.9 to 2.65 s. The live picture is worse:
     - Inside the database: "engin in perth" 1.9 to 3.5 s, "sydney under 30K" 0.9 s, "perth" 1.6 s.
