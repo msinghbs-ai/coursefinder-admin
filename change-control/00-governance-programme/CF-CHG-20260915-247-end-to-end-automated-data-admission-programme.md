@@ -394,3 +394,18 @@ Live 11:11: G3 75/48; locks 7,585; active cron 134; Layer 4 pending 1,483.
 - **Live smoke (rolled back, 19:10):** "Master of Data Science with internship in Sydney or Brisbane" gives chips Brisbane / Sydney, Master, Data Science Internship, 58 exact matches, led by QUT, CDU and Sydney. "Bachelor of Nursing in Melbourne under $40,000 per year" gives 6 exact matches: ACU Fitzroy A$39,672 and IHM North Melbourne A$20,000 first. No errors. The public entry refuses a caller who is not signed in. Both rank by words until a phrase is searched for real and its vector is cached.
 - **Backfill:** 21,004 of 34,362 search documents were embedded between 18:51 and 19:33 (1.6 million tokens, US$0.032; about 79 tokens a course), with no vectors on the website or Zoho profiles. Then every write of 150 vectors timed out as the HNSW index grew (29 calls). 900 jobs were marked failed after 3 tries; they are re-queued automatically. Follow-up migration `20261127130000` sets `portal_search.embed_batch` to 25 (rehearsed).
 - **Not yet:** the 1,690 active courses without a search document wait on the existing refresh (`search-refresh-requested`) and are embedded by the trigger when built. "36,052 embedded" is reached only once the refresh builds them. G3 75/48; locks 7,585; active cron 136 (none added).
+
+## 1 Dec 2026 20:10 AEDT — S1-RM-Design: s1513, v3 calls were not logged, so Settings › API usage showed v3 as unused
+
+The Platform Admin reported that Settings › API usage shows `website_developer_v3` as "Active, 0 / 0, Never" while the website developer is using it.
+
+- **Cause, read live.** The v3 calls succeed, but none is logged.
+  - The rate windows hold 170 calls by `website_developer_v3` (and 24 by `website_developer_v2`) between 30 Nov 19:30 and 1 Dec 18:31 AEDT.
+  - `pipeline.api_request_log_v1` (s935) writes its text request id into `pipeline.api_requests.request_id`, which is a uuid column. Every insert fails with 42804, and the v3 functions ignore log failures by design, so the calls answer normally.
+  - `pipeline.api_requests` has never held a v3 row (website or Zoho). Before s951 the log was unreachable (406); since s951 it fails on the type.
+- **Fix: Pilot migration `20261210140000` (s1513), live on deploy.**
+  - The log casts the request id to uuid (a value that is not a uuid is kept as null instead of failing the row) and the byte count to the integer column. Nothing else in the function changes; the change is guarded by the md5 read live (`c9ac255d`).
+  - The post-check makes the edge function's own call in a sub-transaction that is always rolled back; nothing is kept or deleted.
+  - Rehearsed live (rolled back): both rows written, none left. G3 stays at 75 functions and 48 relations; no key changed.
+  - Spec s1513 guards it.
+- **Not recoverable:** past v3 calls were never written, so the usage figures start from the deploy. The rate windows hold only about a day.

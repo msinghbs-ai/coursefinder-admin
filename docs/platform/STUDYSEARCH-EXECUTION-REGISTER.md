@@ -2224,3 +2224,18 @@ Read-only. Acknowledged in the S2-AER Drive document at 09:55 AEDT. No row chang
   - **TIWA, PC-1050:** TAFE International Western Australia has 0 provider-matrix rows and one source (`tafeinternational.wa.edu.au/tafe-courses/tafe-admission-requirements`) whose only run failed with 0 rows. Not repeated. The shared table goes through the existing provider-matrix route and exact course exceptions through the course route, once S1-Build qualifies the stored copy; no new architecture.
   - **Container matrix PDF (PC-1018):** no qualified already extracted container matrix PDF is in the database for this lane (no new source row); the existing admission path and one-slot gateway are S1-Build's. Nothing prepared by guesswork.
   - **Still open:** 12:13 AEDT read cycle not yet run (second result-bearing read cycle); RMIT 077512F and Deakin 114205F packs need a Curator; 7 matrix re-reads timed out (S1-Build). No spend by this lane.
+
+## 1 Dec 2026 20:10 AEDT — S1-RM-Design: s1513, v3 calls were not logged, so Settings › API usage showed v3 as unused
+
+The Platform Admin reported that Settings › API usage shows `website_developer_v3` as "Active, 0 / 0, Never" while the website developer is using it.
+
+- **Cause, read live.** The v3 calls succeed, but none is logged.
+  - The rate windows hold 170 calls by `website_developer_v3` (and 24 by `website_developer_v2`) between 30 Nov 19:30 and 1 Dec 18:31 AEDT.
+  - `pipeline.api_request_log_v1` (s935) writes its text request id into `pipeline.api_requests.request_id`, which is a uuid column. Every insert fails with 42804, and the v3 functions ignore log failures by design, so the calls answer normally.
+  - `pipeline.api_requests` has never held a v3 row (website or Zoho). Before s951 the log was unreachable (406); since s951 it fails on the type.
+- **Fix: Pilot migration `20261210140000` (s1513), live on deploy.**
+  - The log casts the request id to uuid (a value that is not a uuid is kept as null instead of failing the row) and the byte count to the integer column. Nothing else in the function changes; the change is guarded by the md5 read live (`c9ac255d`).
+  - The post-check makes the edge function's own call in a sub-transaction that is always rolled back; nothing is kept or deleted.
+  - Rehearsed live (rolled back): both rows written, none left. G3 stays at 75 functions and 48 relations; no key changed.
+  - Spec s1513 guards it.
+- **Not recoverable:** past v3 calls were never written, so the usage figures start from the deploy. The rate windows hold only about a day.
