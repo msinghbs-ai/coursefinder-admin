@@ -407,6 +407,10 @@ s1402 (S2-Build, integrated by S1) puts the daily AER validation renewal on two 
     - Publication: the course is `unpublished` in both the catalogue and the search document. What the website returns follows the provider Published switch (G3 rule).
     - Page `22a05253` is the Bachelor page, so its 8 active rows on 0101951 (`9baedf50`) come from the right page. Its metadata `course_id` names the Diploma `de0e3d48`. Re-attribution is held under the Platform Admin's 11:33 instruction.
 
+- **S1-Build, 2 Dec 2026 19:45 AEDT: S2-Build's #1863 (s1485), #1866 (s1486) and #1867 (s1487) in release** (Platform Admin 19:25: "S2-build has to progress with the build").
+  - **Order:** migration order (`20261212041000`, `043000`, `045000`), each merged before the next.
+  - **#1867 release fix:** worker v1.0.86, covering the s1485 reader rules and the s1487 classifier mode; 29 spec pins; regenerated `ai-prompts.json`; AI call-path line references. CI shard 1 had failed on the stale prompt file and line references.
+  - **Checks:** pre-flight passes for all three above live head `20261211011000`. On the combined tree, the three new specs and the governance guards (s32, s42, s57, s120, s980, s616, AI models, website API v2, s1536, s1537) pass: 77 tests. Each PR had its own rolled-back rehearsal (46818928379, 46829709563, 46834965796).
 - **S1-Build, 2 Dec 2026 17:55 AEDT: s1536 and s1537 live (Pilot #1864, #1865; head `20261211011000`). AER gridlock v3 priorities 1, 4 and 6: verdict PASS. The parts left belong to people or to other lanes.**
   - **Release:** #1864 Deploy on merge 46821448141 and Security gates 46821450730 passed; #1865 Deploy 46825312852 and Security 46825316075 passed. Admin #1528 and #1529 merged and read back.
   - **Run now (governed lane runs 17:03 and 17:32 AEDT, then scheduled run 752 at 17:13):**
