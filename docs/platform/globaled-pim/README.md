@@ -11,7 +11,7 @@ The architecture version numbers below are retrospective logical milestones, not
 
 ## Current backend refinement and audit
 
-[RFC-0001](RFC-0001-v7-gdam-onboarding-burst.md) preserves the s1530 onboarding-burst reservation. The [Master Delta & Gap Controller backend contract](MASTER-DELTA-GAP-CONTROLLER-DESIGN.md) is its normative engineering addendum (s1532/20261211005000, design only): event/freshness ledger, intake-only governance, country resources, source FSM, fencing/field locks and incremental v7 refresh. v7.1 remains proposed; the accepted/target baseline above is unchanged.
+[RFC-0001](RFC-0001-v7-gdam-onboarding-burst.md) preserves the s1530 onboarding-burst reservation. The [Master Delta & Gap Controller backend contract](MASTER-DELTA-GAP-CONTROLLER-DESIGN.md) is its normative engineering addendum (s1533/20261211007000, design only): event/freshness ledger, intake-only governance, country resources, source FSM, fencing/field locks and incremental v7 refresh. v7.1 remains proposed; the accepted/target baseline above is unchanged.
 
 ## Evolution at a glance
 

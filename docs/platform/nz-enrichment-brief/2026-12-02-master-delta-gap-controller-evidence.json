@@ -1,0 +1,3627 @@
+{
+  "meta": [
+    {
+      "observed_at": "2026-12-02 00:09:47.80659+00",
+      "server_version": "17.6",
+      "current_user": "postgres",
+      "migration_head": "20261211004000",
+      "completeness": null,
+      "capability": null,
+      "queue_rpc": null,
+      "manual_locks": 7588,
+      "settings": [
+        {
+          "name": "cron.database_name",
+          "unit": null,
+          "source": "configuration file",
+          "setting": "postgres"
+        },
+        {
+          "name": "cron.enable_superuser_jobs",
+          "unit": null,
+          "source": "default",
+          "setting": "on"
+        },
+        {
+          "name": "cron.host",
+          "unit": null,
+          "source": "default",
+          "setting": "localhost"
+        },
+        {
+          "name": "cron.launch_active_jobs",
+          "unit": null,
+          "source": "default",
+          "setting": "on"
+        },
+        {
+          "name": "cron.log_min_messages",
+          "unit": null,
+          "source": "default",
+          "setting": "warning"
+        },
+        {
+          "name": "cron.log_run",
+          "unit": null,
+          "source": "default",
+          "setting": "on"
+        },
+        {
+          "name": "cron.log_statement",
+          "unit": null,
+          "source": "default",
+          "setting": "on"
+        },
+        {
+          "name": "cron.max_running_jobs",
+          "unit": null,
+          "source": "default",
+          "setting": "32"
+        },
+        {
+          "name": "cron.timezone",
+          "unit": null,
+          "source": "default",
+          "setting": "GMT"
+        },
+        {
+          "name": "cron.use_background_workers",
+          "unit": null,
+          "source": "default",
+          "setting": "off"
+        },
+        {
+          "name": "idle_in_transaction_session_timeout",
+          "unit": "ms",
+          "source": "default",
+          "setting": "0"
+        },
+        {
+          "name": "lock_timeout",
+          "unit": "ms",
+          "source": "session",
+          "setting": "250"
+        },
+        {
+          "name": "max_connections",
+          "unit": null,
+          "source": "configuration file",
+          "setting": "120"
+        },
+        {
+          "name": "max_worker_processes",
+          "unit": null,
+          "source": "configuration file",
+          "setting": "6"
+        },
+        {
+          "name": "statement_timeout",
+          "unit": "ms",
+          "source": "session",
+          "setting": "5000"
+        }
+      ],
+      "extensions": [
+        {
+          "name": "pg_stat_statements",
+          "version": "1.11"
+        },
+        {
+          "name": "pg_cron",
+          "version": "1.6.4"
+        }
+      ]
+    }
+  ],
+  "storage": [
+    {
+      "schema": "cron",
+      "relname": "job",
+      "estimated_rows": 226,
+      "total_bytes": 212992,
+      "n_live_tup": 226,
+      "n_dead_tup": 46,
+      "last_autovacuum": "2026-12-01 10:40:58.869245+00",
+      "last_autoanalyze": "2026-12-01 19:31:07.868522+00"
+    },
+    {
+      "schema": "cron",
+      "relname": "job_run_details",
+      "estimated_rows": 138299,
+      "total_bytes": 73965568,
+      "n_live_tup": 138299,
+      "n_dead_tup": 0,
+      "last_autovacuum": "2026-12-01 16:48:08.617902+00",
+      "last_autoanalyze": "2026-12-01 16:48:10.121038+00"
+    },
+    {
+      "schema": "pipeline",
+      "relname": "mode_outcome_ledger",
+      "estimated_rows": 500831,
+      "total_bytes": 269443072,
+      "n_live_tup": 502066,
+      "n_dead_tup": 54393,
+      "last_autovacuum": "2026-11-28 22:45:10.553256+00",
+      "last_autoanalyze": "2026-12-01 13:54:16.568834+00"
+    },
+    {
+      "schema": "pipeline",
+      "relname": "work_items",
+      "estimated_rows": 8908,
+      "total_bytes": 15900672,
+      "n_live_tup": 8908,
+      "n_dead_tup": 825,
+      "last_autovacuum": "2026-12-01 14:14:04.518793+00",
+      "last_autoanalyze": "2026-12-01 23:46:12.10249+00"
+    }
+  ],
+  "queuecounts": [
+    {
+      "lane": "ai_extraction",
+      "work_kind": "field_read",
+      "n": 2509,
+      "due": 2005,
+      "active": 0,
+      "expired": 0
+    },
+    {
+      "lane": "sch_coverage",
+      "work_kind": "state:source_not_discovered",
+      "n": 2111,
+      "due": 0,
+      "active": 0,
+      "expired": 0
+    },
+    {
+      "lane": "aer_technical",
+      "work_kind": "l4_item",
+      "n": 1739,
+      "due": 0,
+      "active": 0,
+      "expired": 0
+    },
+    {
+      "lane": "course_relink",
+      "work_kind": "relink",
+      "n": 783,
+      "due": 0,
+      "active": 0,
+      "expired": 0
+    },
+    {
+      "lane": "sch_value",
+      "work_kind": "value",
+      "n": 268,
+      "due": 118,
+      "active": 0,
+      "expired": 0
+    },
+    {
+      "lane": "sch_coverage",
+      "work_kind": "state:international_unresolved",
+      "n": 250,
+      "due": 0,
+      "active": 0,
+      "expired": 0
+    },
+    {
+      "lane": "page_find",
+      "work_kind": "find",
+      "n": 246,
+      "due": 228,
+      "active": 0,
+      "expired": 0
+    },
+    {
+      "lane": "course_link_search",
+      "work_kind": "search",
+      "n": 231,
+      "due": 231,
+      "active": 0,
+      "expired": 0
+    },
+    {
+      "lane": "sch_coverage",
+      "work_kind": "state:source_found_unread",
+      "n": 184,
+      "due": 11,
+      "active": 0,
+      "expired": 0
+    },
+    {
+      "lane": "sch_coverage",
+      "work_kind": "state:traversal_incomplete",
+      "n": 182,
+      "due": 23,
+      "active": 0,
+      "expired": 0
+    },
+    {
+      "lane": "sch_coverage",
+      "work_kind": "state:admitted_not_published",
+      "n": 140,
+      "due": 8,
+      "active": 0,
+      "expired": 0
+    },
+    {
+      "lane": "aer_source",
+      "work_kind": "aer_empty_read",
+      "n": 87,
+      "due": 70,
+      "active": 0,
+      "expired": 0
+    },
+    {
+      "lane": "aer_source",
+      "work_kind": "aer_read_held",
+      "n": 64,
+      "due": 31,
+      "active": 0,
+      "expired": 0
+    },
+    {
+      "lane": "sch_coverage",
+      "work_kind": "state:rejected_incorrectly",
+      "n": 51,
+      "due": 0,
+      "active": 0,
+      "expired": 0
+    },
+    {
+      "lane": "sch_coverage",
+      "work_kind": "state:awaiting_layer4",
+      "n": 51,
+      "due": 0,
+      "active": 0,
+      "expired": 0
+    },
+    {
+      "lane": "sch_coverage",
+      "work_kind": "state:ownership_conflict",
+      "n": 5,
+      "due": 0,
+      "active": 0,
+      "expired": 0
+    },
+    {
+      "lane": "aer_source",
+      "work_kind": "aer_document_unverified",
+      "n": 2,
+      "due": 2,
+      "active": 0,
+      "expired": 0
+    },
+    {
+      "lane": "aer_source",
+      "work_kind": "aer_rendered_only",
+      "n": 1,
+      "due": 1,
+      "active": 0,
+      "expired": 0
+    },
+    {
+      "lane": "ai_extraction",
+      "work_kind": "reflect",
+      "n": 1,
+      "due": 1,
+      "active": 0,
+      "expired": 0
+    },
+    {
+      "lane": "course_relink",
+      "work_kind": "attribution",
+      "n": 1,
+      "due": 1,
+      "active": 0,
+      "expired": 0
+    }
+  ],
+  "roles": [
+    {
+      "rolname": "anon",
+      "database": "ALL",
+      "config": "statement_timeout=3s"
+    },
+    {
+      "rolname": "authenticated",
+      "database": "ALL",
+      "config": "statement_timeout=8s"
+    },
+    {
+      "rolname": "authenticator",
+      "database": "ALL",
+      "config": "lock_timeout=8s"
+    },
+    {
+      "rolname": "authenticator",
+      "database": "ALL",
+      "config": "statement_timeout=8s"
+    },
+    {
+      "rolname": "supabase_auth_admin",
+      "database": "ALL",
+      "config": "idle_in_transaction_session_timeout=60000"
+    }
+  ],
+  "roletimeouts": [
+    {
+      "name": "idle_in_transaction_session_timeout",
+      "setting": "0",
+      "unit": "ms",
+      "source": "default",
+      "reset_val": "0",
+      "boot_val": "0"
+    },
+    {
+      "name": "lock_timeout",
+      "setting": "0",
+      "unit": "ms",
+      "source": "default",
+      "reset_val": "0",
+      "boot_val": "0"
+    },
+    {
+      "name": "max_connections",
+      "setting": "120",
+      "unit": null,
+      "source": "configuration file",
+      "reset_val": "120",
+      "boot_val": "100"
+    },
+    {
+      "name": "reserved_connections",
+      "setting": "0",
+      "unit": null,
+      "source": "default",
+      "reset_val": "0",
+      "boot_val": "0"
+    },
+    {
+      "name": "statement_timeout",
+      "setting": "120000",
+      "unit": "ms",
+      "source": "configuration file",
+      "reset_val": "120000",
+      "boot_val": "0"
+    },
+    {
+      "name": "superuser_reserved_connections",
+      "setting": "3",
+      "unit": null,
+      "source": "default",
+      "reset_val": "3",
+      "boot_val": "3"
+    }
+  ],
+  "runstorage": [
+    {
+      "exact_rows": 152520,
+      "oldest": "2026-11-28 16:47:10.769111+00",
+      "newest": "2026-12-02 00:11:00.443584+00",
+      "older7d": 0,
+      "recent24h": 45885,
+      "recent1h": 1906,
+      "open_runs": 0
+    }
+  ],
+  "cronruns": [
+    {
+      "jobid": 417,
+      "jobname": "rollup-scheduler",
+      "active": true,
+      "schedule": "* * * * *",
+      "runs": 1440,
+      "failed": 1,
+      "timeouts": 1,
+      "last_start": "2026-12-02 00:11:00.379483+00",
+      "last_end": "2026-12-02 00:11:28.014891+00",
+      "max_ms": "164982.07",
+      "avg_ms": "33193.72",
+      "observed_at": "2026-12-02 00:11:38.826714+00"
+    },
+    {
+      "jobid": 373,
+      "jobname": "layer4-interventions",
+      "active": true,
+      "schedule": "14,44 * * * *",
+      "runs": 48,
+      "failed": 1,
+      "timeouts": 1,
+      "last_start": "2026-12-01 23:44:00.509902+00",
+      "last_end": "2026-12-01 23:45:15.595165+00",
+      "max_ms": "120052.86",
+      "avg_ms": "85770.15",
+      "observed_at": "2026-12-02 00:11:38.826732+00"
+    },
+    {
+      "jobid": 105,
+      "jobname": "scholarship-course-attribute",
+      "active": true,
+      "schedule": "*/15 * * * *",
+      "runs": 96,
+      "failed": 0,
+      "timeouts": 0,
+      "last_start": "2026-12-02 00:00:00.359438+00",
+      "last_end": "2026-12-02 00:00:03.446474+00",
+      "max_ms": "167821.48",
+      "avg_ms": "6962.69",
+      "observed_at": "2026-12-02 00:11:38.826735+00"
+    },
+    {
+      "jobid": 171,
+      "jobname": "website-sync-check",
+      "active": true,
+      "schedule": "* * * * *",
+      "runs": 1440,
+      "failed": 0,
+      "timeouts": 0,
+      "last_start": "2026-12-02 00:11:00.410657+00",
+      "last_end": "2026-12-02 00:11:21.294489+00",
+      "max_ms": "117988.85",
+      "avg_ms": "20508.66",
+      "observed_at": "2026-12-02 00:11:38.826737+00"
+    },
+    {
+      "jobid": 511,
+      "jobname": "struct-det-sweep",
+      "active": true,
+      "schedule": "1-56/5 * * * *",
+      "runs": 288,
+      "failed": 0,
+      "timeouts": 0,
+      "last_start": "2026-12-02 00:11:00.350808+00",
+      "last_end": "2026-12-02 00:11:03.092085+00",
+      "max_ms": "117962.68",
+      "avg_ms": "8175.24",
+      "observed_at": "2026-12-02 00:11:38.82674+00"
+    },
+    {
+      "jobid": 124,
+      "jobname": "admin-jobs",
+      "active": true,
+      "schedule": "* * * * *",
+      "runs": 1440,
+      "failed": 0,
+      "timeouts": 0,
+      "last_start": "2026-12-02 00:11:00.398208+00",
+      "last_end": "2026-12-02 00:11:02.94186+00",
+      "max_ms": "117761.17",
+      "avg_ms": "3636.58",
+      "observed_at": "2026-12-02 00:11:38.826742+00"
+    },
+    {
+      "jobid": 199,
+      "jobname": "zoho-sync-check",
+      "active": true,
+      "schedule": "* * * * *",
+      "runs": 1440,
+      "failed": 0,
+      "timeouts": 0,
+      "last_start": "2026-12-02 00:11:00.389513+00",
+      "last_end": "2026-12-02 00:11:09.204668+00",
+      "max_ms": "117746.49",
+      "avg_ms": "10707.45",
+      "observed_at": "2026-12-02 00:11:38.826744+00"
+    },
+    {
+      "jobid": 75,
+      "jobname": "course-link-search",
+      "active": true,
+      "schedule": "* * * * *",
+      "runs": 1440,
+      "failed": 0,
+      "timeouts": 0,
+      "last_start": "2026-12-02 00:11:00.300609+00",
+      "last_end": "2026-12-02 00:11:02.25417+00",
+      "max_ms": "117744.57",
+      "avg_ms": "4335.66",
+      "observed_at": "2026-12-02 00:11:38.826746+00"
+    },
+    {
+      "jobid": 256,
+      "jobname": "fee-reader",
+      "active": true,
+      "schedule": "* * * * *",
+      "runs": 1440,
+      "failed": 0,
+      "timeouts": 0,
+      "last_start": "2026-12-02 00:11:00.380815+00",
+      "last_end": "2026-12-02 00:11:00.487562+00",
+      "max_ms": "117738.25",
+      "avg_ms": "8070.00",
+      "observed_at": "2026-12-02 00:11:38.826748+00"
+    },
+    {
+      "jobid": 429,
+      "jobname": "coverage-lane-dispatch-c",
+      "active": true,
+      "schedule": "* * * * *",
+      "runs": 1440,
+      "failed": 0,
+      "timeouts": 0,
+      "last_start": "2026-12-02 00:11:00.360482+00",
+      "last_end": "2026-12-02 00:11:01.889759+00",
+      "max_ms": "117736.81",
+      "avg_ms": "4888.80",
+      "observed_at": "2026-12-02 00:11:38.82675+00"
+    },
+    {
+      "jobid": 352,
+      "jobname": "provider-description-read",
+      "active": true,
+      "schedule": "1,6,11,16,21,26,31,36,41,46,51,56 * * * *",
+      "runs": 288,
+      "failed": 0,
+      "timeouts": 0,
+      "last_start": "2026-12-02 00:11:00.417031+00",
+      "last_end": "2026-12-02 00:11:24.912119+00",
+      "max_ms": "117729.33",
+      "avg_ms": "34558.51",
+      "observed_at": "2026-12-02 00:11:38.826752+00"
+    },
+    {
+      "jobid": 154,
+      "jobname": "provider-onboarding",
+      "active": true,
+      "schedule": "* * * * *",
+      "runs": 1440,
+      "failed": 0,
+      "timeouts": 0,
+      "last_start": "2026-12-02 00:11:00.283918+00",
+      "last_end": "2026-12-02 00:11:02.109532+00",
+      "max_ms": "117726.95",
+      "avg_ms": "3864.08",
+      "observed_at": "2026-12-02 00:11:38.826757+00"
+    },
+    {
+      "jobid": 147,
+      "jobname": "cricos-peo",
+      "active": true,
+      "schedule": "* * * * *",
+      "runs": 1440,
+      "failed": 0,
+      "timeouts": 0,
+      "last_start": "2026-12-02 00:11:00.290575+00",
+      "last_end": "2026-12-02 00:11:01.547885+00",
+      "max_ms": "117726.15",
+      "avg_ms": "2948.06",
+      "observed_at": "2026-12-02 00:11:38.826759+00"
+    },
+    {
+      "jobid": 2,
+      "jobname": "coursefinder-m2-3-refresh-intelligence-tick",
+      "active": true,
+      "schedule": "36 * * * *",
+      "runs": 24,
+      "failed": 0,
+      "timeouts": 0,
+      "last_start": "2026-12-01 23:36:00.321546+00",
+      "last_end": "2026-12-01 23:37:09.453763+00",
+      "max_ms": "117723.62",
+      "avg_ms": "27417.15",
+      "observed_at": "2026-12-02 00:11:38.826761+00"
+    },
+    {
+      "jobid": 428,
+      "jobname": "coverage-lane-dispatch-b",
+      "active": true,
+      "schedule": "* * * * *",
+      "runs": 1440,
+      "failed": 0,
+      "timeouts": 0,
+      "last_start": "2026-12-02 00:11:00.285546+00",
+      "last_end": "2026-12-02 00:11:01.884262+00",
+      "max_ms": "117723.32",
+      "avg_ms": "4847.75",
+      "observed_at": "2026-12-02 00:11:38.826763+00"
+    },
+    {
+      "jobid": 360,
+      "jobname": "ops-job-lifecycle",
+      "active": true,
+      "schedule": "*/2 * * * *",
+      "runs": 720,
+      "failed": 0,
+      "timeouts": 0,
+      "last_start": "2026-12-02 00:10:00.446484+00",
+      "last_end": "2026-12-02 00:10:02.740812+00",
+      "max_ms": "117723.25",
+      "avg_ms": "5071.26",
+      "observed_at": "2026-12-02 00:11:38.826765+00"
+    },
+    {
+      "jobid": 109,
+      "jobname": "firecrawl-targets",
+      "active": true,
+      "schedule": "* * * * *",
+      "runs": 1440,
+      "failed": 0,
+      "timeouts": 0,
+      "last_start": "2026-12-02 00:11:00.291968+00",
+      "last_end": "2026-12-02 00:11:03.004325+00",
+      "max_ms": "117722.57",
+      "avg_ms": "4439.26",
+      "observed_at": "2026-12-02 00:11:38.826767+00"
+    },
+    {
+      "jobid": 427,
+      "jobname": "coverage-lane-dispatch",
+      "active": true,
+      "schedule": "* * * * *",
+      "runs": 1440,
+      "failed": 0,
+      "timeouts": 0,
+      "last_start": "2026-12-02 00:11:00.200572+00",
+      "last_end": "2026-12-02 00:11:04.336253+00",
+      "max_ms": "117721.48",
+      "avg_ms": "4937.01",
+      "observed_at": "2026-12-02 00:11:38.826769+00"
+    },
+    {
+      "jobid": 431,
+      "jobname": "worker-boost-bulk-ingest",
+      "active": true,
+      "schedule": "*/2 * * * *",
+      "runs": 720,
+      "failed": 0,
+      "timeouts": 0,
+      "last_start": "2026-12-02 00:10:00.30574+00",
+      "last_end": "2026-12-02 00:10:01.808709+00",
+      "max_ms": "117690.26",
+      "avg_ms": "4287.57",
+      "observed_at": "2026-12-02 00:11:38.826771+00"
+    },
+    {
+      "jobid": 39,
+      "jobname": "search-refresh-requested",
+      "active": true,
+      "schedule": "6-59/10 * * * *",
+      "runs": 144,
+      "failed": 0,
+      "timeouts": 0,
+      "last_start": "2026-12-02 00:06:00.408801+00",
+      "last_end": "2026-12-02 00:06:00.803067+00",
+      "max_ms": "117501.42",
+      "avg_ms": "21379.51",
+      "observed_at": "2026-12-02 00:11:38.826773+00"
+    },
+    {
+      "jobid": 450,
+      "jobname": "boost-fields",
+      "active": true,
+      "schedule": "*/2 * * * *",
+      "runs": 590,
+      "failed": 0,
+      "timeouts": 0,
+      "last_start": "2026-12-02 00:10:00.238927+00",
+      "last_end": "2026-12-02 00:10:01.702982+00",
+      "max_ms": "117340.63",
+      "avg_ms": "4016.78",
+      "observed_at": "2026-12-02 00:11:38.826775+00"
+    },
+    {
+      "jobid": 152,
+      "jobname": "scholarship-ai-extract",
+      "active": true,
+      "schedule": "* * * * *",
+      "runs": 1440,
+      "failed": 0,
+      "timeouts": 0,
+      "last_start": "2026-12-02 00:11:00.268563+00",
+      "last_end": "2026-12-02 00:11:13.844122+00",
+      "max_ms": "117340.61",
+      "avg_ms": "9916.69",
+      "observed_at": "2026-12-02 00:11:38.826777+00"
+    },
+    {
+      "jobid": 375,
+      "jobname": "layer4-groups",
+      "active": true,
+      "schedule": "6,16,26,46,56 * * * *",
+      "runs": 120,
+      "failed": 0,
+      "timeouts": 0,
+      "last_start": "2026-12-02 00:06:00.259909+00",
+      "last_end": "2026-12-02 00:06:05.55842+00",
+      "max_ms": "117339.07",
+      "avg_ms": "22439.01",
+      "observed_at": "2026-12-02 00:11:38.826778+00"
+    },
+    {
+      "jobid": 229,
+      "jobname": "scholarship-recheck",
+      "active": true,
+      "schedule": "*/2 * * * *",
+      "runs": 720,
+      "failed": 0,
+      "timeouts": 0,
+      "last_start": "2026-12-02 00:10:00.390506+00",
+      "last_end": "2026-12-02 00:10:00.86693+00",
+      "max_ms": "117292.11",
+      "avg_ms": "1402.76",
+      "observed_at": "2026-12-02 00:11:38.82678+00"
+    },
+    {
+      "jobid": 390,
+      "jobname": "course-description-machine",
+      "active": true,
+      "schedule": "1,2-8/2,11,12-18/2,21,22-28/2,31,32,34,44,51,52-58/2 * * * *",
+      "runs": 576,
+      "failed": 0,
+      "timeouts": 0,
+      "last_start": "2026-12-02 00:11:00.273786+00",
+      "last_end": "2026-12-02 00:11:19.136141+00",
+      "max_ms": "117287.07",
+      "avg_ms": "18993.97",
+      "observed_at": "2026-12-02 00:11:38.826782+00"
+    },
+    {
+      "jobid": 425,
+      "jobname": "admission-rule-runner-b",
+      "active": true,
+      "schedule": "* * * * *",
+      "runs": 1440,
+      "failed": 0,
+      "timeouts": 0,
+      "last_start": "2026-12-02 00:11:00.302584+00",
+      "last_end": "2026-12-02 00:11:00.683511+00",
+      "max_ms": "117272.24",
+      "avg_ms": "4824.35",
+      "observed_at": "2026-12-02 00:11:38.826784+00"
+    },
+    {
+      "jobid": 518,
+      "jobname": "fid-det-sweep",
+      "active": true,
+      "schedule": "* * * * *",
+      "runs": 1440,
+      "failed": 0,
+      "timeouts": 0,
+      "last_start": "2026-12-02 00:11:00.382063+00",
+      "last_end": "2026-12-02 00:11:00.66327+00",
+      "max_ms": "117226.47",
+      "avg_ms": "1111.07",
+      "observed_at": "2026-12-02 00:11:38.826786+00"
+    },
+    {
+      "jobid": 362,
+      "jobname": "provider-identity-check",
+      "active": true,
+      "schedule": "16 * * * *",
+      "runs": 24,
+      "failed": 0,
+      "timeouts": 0,
+      "last_start": "2026-12-01 23:16:00.305672+00",
+      "last_end": "2026-12-01 23:17:26.56625+00",
+      "max_ms": "109407.60",
+      "avg_ms": "61553.20",
+      "observed_at": "2026-12-02 00:11:38.826788+00"
+    },
+    {
+      "jobid": 127,
+      "jobname": "retention-worker",
+      "active": true,
+      "schedule": "*/2 * * * *",
+      "runs": 720,
+      "failed": 0,
+      "timeouts": 0,
+      "last_start": "2026-12-02 00:10:00.386592+00",
+      "last_end": "2026-12-02 00:10:09.971626+00",
+      "max_ms": "109341.28",
+      "avg_ms": "2802.35",
+      "observed_at": "2026-12-02 00:11:38.82679+00"
+    },
+    {
+      "jobid": 17,
+      "jobname": "coursefinder-platform-capacity-observation",
+      "active": true,
+      "schedule": "12 4 * * *",
+      "runs": 1,
+      "failed": 0,
+      "timeouts": 0,
+      "last_start": "2026-12-01 04:12:00.437544+00",
+      "last_end": "2026-12-01 04:13:47.969457+00",
+      "max_ms": "107531.91",
+      "avg_ms": "107531.91",
+      "observed_at": "2026-12-02 00:11:38.826792+00"
+    },
+    {
+      "jobid": 426,
+      "jobname": "admission-rule-runner-c",
+      "active": true,
+      "schedule": "* * * * *",
+      "runs": 1440,
+      "failed": 0,
+      "timeouts": 0,
+      "last_start": "2026-12-02 00:11:00.296183+00",
+      "last_end": "2026-12-02 00:11:00.688753+00",
+      "max_ms": "104935.79",
+      "avg_ms": "5931.63",
+      "observed_at": "2026-12-02 00:11:38.826794+00"
+    },
+    {
+      "jobid": 361,
+      "jobname": "field-absence-recovery",
+      "active": true,
+      "schedule": "26 * * * *",
+      "runs": 24,
+      "failed": 0,
+      "timeouts": 0,
+      "last_start": "2026-12-01 23:26:00.459545+00",
+      "last_end": "2026-12-01 23:27:10.54137+00",
+      "max_ms": "104892.37",
+      "avg_ms": "57639.44",
+      "observed_at": "2026-12-02 00:11:38.826796+00"
+    },
+    {
+      "jobid": 424,
+      "jobname": "admission-rule-runner",
+      "active": true,
+      "schedule": "* * * * *",
+      "runs": 1440,
+      "failed": 0,
+      "timeouts": 0,
+      "last_start": "2026-12-02 00:11:00.394584+00",
+      "last_end": "2026-12-02 00:11:00.803939+00",
+      "max_ms": "104885.22",
+      "avg_ms": "5405.95",
+      "observed_at": "2026-12-02 00:11:38.826798+00"
+    },
+    {
+      "jobid": 364,
+      "jobname": "coverage-reconcile",
+      "active": true,
+      "schedule": "9 * * * *",
+      "runs": 24,
+      "failed": 0,
+      "timeouts": 0,
+      "last_start": "2026-12-02 00:09:00.416029+00",
+      "last_end": "2026-12-02 00:09:42.090569+00",
+      "max_ms": "99232.26",
+      "avg_ms": "53871.20",
+      "observed_at": "2026-12-02 00:11:38.8268+00"
+    },
+    {
+      "jobid": 84,
+      "jobname": "ranking-link",
+      "active": true,
+      "schedule": "37 * * * *",
+      "runs": 24,
+      "failed": 0,
+      "timeouts": 0,
+      "last_start": "2026-12-01 23:37:09.930465+00",
+      "last_end": "2026-12-01 23:38:12.252426+00",
+      "max_ms": "97450.87",
+      "avg_ms": "55204.89",
+      "observed_at": "2026-12-02 00:11:38.826802+00"
+    },
+    {
+      "jobid": 484,
+      "jobname": "cdesc-queue-refresh",
+      "active": true,
+      "schedule": "13,28,43,58 * * * *",
+      "runs": 96,
+      "failed": 0,
+      "timeouts": 0,
+      "last_start": "2026-12-01 23:58:00.310204+00",
+      "last_end": "2026-12-01 23:58:33.458416+00",
+      "max_ms": "95294.28",
+      "avg_ms": "42192.99",
+      "observed_at": "2026-12-02 00:11:38.826804+00"
+    },
+    {
+      "jobid": 96,
+      "jobname": "coverage-ai-match-prepare",
+      "active": true,
+      "schedule": "1-59/2 * * * *",
+      "runs": 720,
+      "failed": 0,
+      "timeouts": 0,
+      "last_start": "2026-12-02 00:11:00.293232+00",
+      "last_end": "2026-12-02 00:11:05.119713+00",
+      "max_ms": "89657.35",
+      "avg_ms": "14169.04",
+      "observed_at": "2026-12-02 00:11:38.826806+00"
+    },
+    {
+      "jobid": 358,
+      "jobname": "aer-scheduled-read",
+      "active": true,
+      "schedule": "13 * * * *",
+      "runs": 24,
+      "failed": 0,
+      "timeouts": 0,
+      "last_start": "2026-12-01 23:13:00.442444+00",
+      "last_end": "2026-12-01 23:13:45.081654+00",
+      "max_ms": "86670.07",
+      "avg_ms": "50311.98",
+      "observed_at": "2026-12-02 00:11:38.826808+00"
+    },
+    {
+      "jobid": 414,
+      "jobname": "search-course-refresh",
+      "active": true,
+      "schedule": "* * * * *",
+      "runs": 1440,
+      "failed": 0,
+      "timeouts": 0,
+      "last_start": "2026-12-02 00:11:00.374148+00",
+      "last_end": "2026-12-02 00:11:00.558869+00",
+      "max_ms": "81314.98",
+      "avg_ms": "2062.33",
+      "observed_at": "2026-12-02 00:11:38.826918+00"
+    },
+    {
+      "jobid": 175,
+      "jobname": "waste-guard",
+      "active": true,
+      "schedule": "17 * * * *",
+      "runs": 24,
+      "failed": 0,
+      "timeouts": 0,
+      "last_start": "2026-12-01 23:17:27.158516+00",
+      "last_end": "2026-12-01 23:17:57.596445+00",
+      "max_ms": "81172.11",
+      "avg_ms": "38580.23",
+      "observed_at": "2026-12-02 00:11:38.826921+00"
+    },
+    {
+      "jobid": 353,
+      "jobname": "aer-reconcile",
+      "active": true,
+      "schedule": "12,27,42,57 * * * *",
+      "runs": 96,
+      "failed": 0,
+      "timeouts": 0,
+      "last_start": "2026-12-01 23:57:00.431071+00",
+      "last_end": "2026-12-01 23:57:32.514487+00",
+      "max_ms": "80933.35",
+      "avg_ms": "42630.83",
+      "observed_at": "2026-12-02 00:11:38.826923+00"
+    },
+    {
+      "jobid": 294,
+      "jobname": "gap-causes",
+      "active": true,
+      "schedule": "55 * * * *",
+      "runs": 24,
+      "failed": 0,
+      "timeouts": 0,
+      "last_start": "2026-12-01 23:55:00.368563+00",
+      "last_end": "2026-12-01 23:55:37.687813+00",
+      "max_ms": "77165.21",
+      "avg_ms": "41503.67",
+      "observed_at": "2026-12-02 00:11:38.826925+00"
+    },
+    {
+      "jobid": 393,
+      "jobname": "aer-source-discover",
+      "active": true,
+      "schedule": "40 * * * *",
+      "runs": 24,
+      "failed": 0,
+      "timeouts": 0,
+      "last_start": "2026-12-01 23:40:00.679401+00",
+      "last_end": "2026-12-01 23:40:49.602438+00",
+      "max_ms": "74642.23",
+      "avg_ms": "44331.69",
+      "observed_at": "2026-12-02 00:11:38.826928+00"
+    },
+    {
+      "jobid": 243,
+      "jobname": "field-gap-queue",
+      "active": true,
+      "schedule": "35 * * * *",
+      "runs": 24,
+      "failed": 0,
+      "timeouts": 0,
+      "last_start": "2026-12-01 23:35:00.314506+00",
+      "last_end": "2026-12-01 23:35:47.405236+00",
+      "max_ms": "73692.87",
+      "avg_ms": "50848.04",
+      "observed_at": "2026-12-02 00:11:38.82693+00"
+    },
+    {
+      "jobid": 106,
+      "jobname": "scholarship-course-attribute-full",
+      "active": true,
+      "schedule": "51 20 * * *",
+      "runs": 1,
+      "failed": 0,
+      "timeouts": 0,
+      "last_start": "2026-12-01 20:51:00.332766+00",
+      "last_end": "2026-12-01 20:52:01.840805+00",
+      "max_ms": "61508.04",
+      "avg_ms": "61508.04",
+      "observed_at": "2026-12-02 00:11:38.826932+00"
+    },
+    {
+      "jobid": 267,
+      "jobname": "queue-watch",
+      "active": true,
+      "schedule": "4-59/15 * * * *",
+      "runs": 96,
+      "failed": 0,
+      "timeouts": 0,
+      "last_start": "2026-12-02 00:04:00.359388+00",
+      "last_end": "2026-12-02 00:04:39.998449+00",
+      "max_ms": "57976.78",
+      "avg_ms": "35805.70",
+      "observed_at": "2026-12-02 00:11:38.826934+00"
+    },
+    {
+      "jobid": 471,
+      "jobname": "layer4-page-needed-search",
+      "active": true,
+      "schedule": "53 * * * *",
+      "runs": 24,
+      "failed": 0,
+      "timeouts": 0,
+      "last_start": "2026-12-01 23:53:00.434136+00",
+      "last_end": "2026-12-01 23:53:33.304132+00",
+      "max_ms": "56949.18",
+      "avg_ms": "36834.24",
+      "observed_at": "2026-12-02 00:11:38.826937+00"
+    },
+    {
+      "jobid": 368,
+      "jobname": "ai-eval",
+      "active": true,
+      "schedule": "7 * * * *",
+      "runs": 24,
+      "failed": 0,
+      "timeouts": 0,
+      "last_start": "2026-12-02 00:07:00.339519+00",
+      "last_end": "2026-12-02 00:07:21.69041+00",
+      "max_ms": "55773.86",
+      "avg_ms": "23711.28",
+      "observed_at": "2026-12-02 00:11:38.82694+00"
+    },
+    {
+      "jobid": 249,
+      "jobname": "enrich-plan-auto",
+      "active": true,
+      "schedule": "41 * * * *",
+      "runs": 24,
+      "failed": 0,
+      "timeouts": 0,
+      "last_start": "2026-12-01 23:41:00.427581+00",
+      "last_end": "2026-12-01 23:41:31.964677+00",
+      "max_ms": "55175.62",
+      "avg_ms": "36136.94",
+      "observed_at": "2026-12-02 00:11:38.826942+00"
+    },
+    {
+      "jobid": 319,
+      "jobname": "zero-yield-detect",
+      "active": true,
+      "schedule": "21 * * * *",
+      "runs": 24,
+      "failed": 0,
+      "timeouts": 0,
+      "last_start": "2026-12-01 23:21:00.335703+00",
+      "last_end": "2026-12-01 23:21:12.235445+00",
+      "max_ms": "53581.81",
+      "avg_ms": "17390.13",
+      "observed_at": "2026-12-02 00:11:38.826945+00"
+    },
+    {
+      "jobid": 337,
+      "jobname": "entry-matrix-read",
+      "active": true,
+      "schedule": "4-59/5 * * * *",
+      "runs": 288,
+      "failed": 0,
+      "timeouts": 0,
+      "last_start": "2026-12-02 00:09:00.25793+00",
+      "last_end": "2026-12-02 00:09:27.991266+00",
+      "max_ms": "48522.71",
+      "avg_ms": "29944.35",
+      "observed_at": "2026-12-02 00:11:38.826947+00"
+    },
+    {
+      "jobid": 224,
+      "jobname": "course-relink",
+      "active": true,
+      "schedule": "4-59/10 * * * *",
+      "runs": 144,
+      "failed": 0,
+      "timeouts": 0,
+      "last_start": "2026-12-02 00:04:00.28475+00",
+      "last_end": "2026-12-02 00:04:25.942259+00",
+      "max_ms": "45388.49",
+      "avg_ms": "27943.10",
+      "observed_at": "2026-12-02 00:11:38.82695+00"
+    },
+    {
+      "jobid": 65,
+      "jobname": "platform-health",
+      "active": true,
+      "schedule": "9-59/10 * * * *",
+      "runs": 144,
+      "failed": 0,
+      "timeouts": 0,
+      "last_start": "2026-12-02 00:09:00.241476+00",
+      "last_end": "2026-12-02 00:09:38.247161+00",
+      "max_ms": "44085.96",
+      "avg_ms": "25717.03",
+      "observed_at": "2026-12-02 00:11:38.826952+00"
+    },
+    {
+      "jobid": 47,
+      "jobname": "coverage-bind",
+      "active": true,
+      "schedule": "*/5 * * * *",
+      "runs": 288,
+      "failed": 0,
+      "timeouts": 0,
+      "last_start": "2026-12-02 00:10:00.368078+00",
+      "last_end": "2026-12-02 00:10:00.572602+00",
+      "max_ms": "40198.77",
+      "avg_ms": "467.09",
+      "observed_at": "2026-12-02 00:11:38.826955+00"
+    },
+    {
+      "jobid": 86,
+      "jobname": "scholarship-savings",
+      "active": true,
+      "schedule": "41 20 * * *",
+      "runs": 1,
+      "failed": 0,
+      "timeouts": 0,
+      "last_start": "2026-12-01 20:41:00.63824+00",
+      "last_end": "2026-12-01 20:41:38.594827+00",
+      "max_ms": "37956.59",
+      "avg_ms": "37956.59",
+      "observed_at": "2026-12-02 00:11:38.826958+00"
+    },
+    {
+      "jobid": 148,
+      "jobname": "scholarship-auto-publish",
+      "active": true,
+      "schedule": "29 * * * *",
+      "runs": 24,
+      "failed": 0,
+      "timeouts": 0,
+      "last_start": "2026-12-01 23:29:00.518546+00",
+      "last_end": "2026-12-01 23:29:28.344212+00",
+      "max_ms": "37930.29",
+      "avg_ms": "28586.59",
+      "observed_at": "2026-12-02 00:11:38.82696+00"
+    },
+    {
+      "jobid": 357,
+      "jobname": "source-proof-feed",
+      "active": true,
+      "schedule": "14,44 * * * *",
+      "runs": 48,
+      "failed": 0,
+      "timeouts": 0,
+      "last_start": "2026-12-01 23:44:00.346943+00",
+      "last_end": "2026-12-01 23:44:24.936776+00",
+      "max_ms": "37516.07",
+      "avg_ms": "27318.04",
+      "observed_at": "2026-12-02 00:11:38.826962+00"
+    },
+    {
+      "jobid": 392,
+      "jobname": "aer-machine-admission",
+      "active": true,
+      "schedule": "3,18,33,48 * * * *",
+      "runs": 96,
+      "failed": 0,
+      "timeouts": 0,
+      "last_start": "2026-12-02 00:03:00.229783+00",
+      "last_end": "2026-12-02 00:03:20.477775+00",
+      "max_ms": "37042.23",
+      "avg_ms": "21524.86",
+      "observed_at": "2026-12-02 00:11:38.826965+00"
+    },
+    {
+      "jobid": 359,
+      "jobname": "ops-controller",
+      "active": true,
+      "schedule": "24,54 * * * *",
+      "runs": 48,
+      "failed": 0,
+      "timeouts": 0,
+      "last_start": "2026-12-01 23:54:00.398982+00",
+      "last_end": "2026-12-01 23:54:27.33425+00",
+      "max_ms": "33690.48",
+      "avg_ms": "16781.20",
+      "observed_at": "2026-12-02 00:11:38.826967+00"
+    },
+    {
+      "jobid": 382,
+      "jobname": "aer-replay",
+      "active": true,
+      "schedule": "33 * * * *",
+      "runs": 24,
+      "failed": 0,
+      "timeouts": 0,
+      "last_start": "2026-12-01 23:33:00.31059+00",
+      "last_end": "2026-12-01 23:33:13.080116+00",
+      "max_ms": "32864.79",
+      "avg_ms": "14790.62",
+      "observed_at": "2026-12-02 00:11:38.826969+00"
+    },
+    {
+      "jobid": 367,
+      "jobname": "layer4-readiness",
+      "active": true,
+      "schedule": "29,59 * * * *",
+      "runs": 48,
+      "failed": 0,
+      "timeouts": 0,
+      "last_start": "2026-12-01 23:59:00.294506+00",
+      "last_end": "2026-12-01 23:59:14.462331+00",
+      "max_ms": "31398.57",
+      "avg_ms": "16657.90",
+      "observed_at": "2026-12-02 00:11:38.826972+00"
+    },
+    {
+      "jobid": 206,
+      "jobname": "housekeeping-daily",
+      "active": true,
+      "schedule": "47 16 * * *",
+      "runs": 1,
+      "failed": 0,
+      "timeouts": 0,
+      "last_start": "2026-12-01 16:47:09.941396+00",
+      "last_end": "2026-12-01 16:47:40.902982+00",
+      "max_ms": "30961.59",
+      "avg_ms": "30961.59",
+      "observed_at": "2026-12-02 00:11:38.826974+00"
+    },
+    {
+      "jobid": 374,
+      "jobname": "first-run-verify",
+      "active": true,
+      "schedule": "2,32 * * * *",
+      "runs": 48,
+      "failed": 0,
+      "timeouts": 0,
+      "last_start": "2026-12-02 00:02:00.430405+00",
+      "last_end": "2026-12-02 00:02:18.930591+00",
+      "max_ms": "28091.27",
+      "avg_ms": "20229.62",
+      "observed_at": "2026-12-02 00:11:38.826977+00"
+    },
+    {
+      "jobid": 398,
+      "jobname": "scholarship-flow-guard",
+      "active": true,
+      "schedule": "43 * * * *",
+      "runs": 24,
+      "failed": 0,
+      "timeouts": 0,
+      "last_start": "2026-12-01 23:43:00.301478+00",
+      "last_end": "2026-12-01 23:43:18.602409+00",
+      "max_ms": "27402.74",
+      "avg_ms": "21019.75",
+      "observed_at": "2026-12-02 00:11:38.826979+00"
+    },
+    {
+      "jobid": 335,
+      "jobname": "no-page-propose",
+      "active": true,
+      "schedule": "37 * * * *",
+      "runs": 24,
+      "failed": 0,
+      "timeouts": 0,
+      "last_start": "2026-12-01 23:37:10.29391+00",
+      "last_end": "2026-12-01 23:37:27.281448+00",
+      "max_ms": "27081.75",
+      "avg_ms": "18299.80",
+      "observed_at": "2026-12-02 00:11:38.826982+00"
+    },
+    {
+      "jobid": 383,
+      "jobname": "aer-source-stored-find",
+      "active": true,
+      "schedule": "37 * * * *",
+      "runs": 24,
+      "failed": 0,
+      "timeouts": 0,
+      "last_start": "2026-12-01 23:37:09.92853+00",
+      "last_end": "2026-12-01 23:37:26.764422+00",
+      "max_ms": "26760.98",
+      "avg_ms": "17187.28",
+      "observed_at": "2026-12-02 00:11:38.826985+00"
+    },
+    {
+      "jobid": 371,
+      "jobname": "scholarship-coverage-classify",
+      "active": true,
+      "schedule": "40 * * * *",
+      "runs": 24,
+      "failed": 0,
+      "timeouts": 0,
+      "last_start": "2026-12-01 23:40:01.174574+00",
+      "last_end": "2026-12-01 23:40:14.116176+00",
+      "max_ms": "26630.83",
+      "avg_ms": "12756.68",
+      "observed_at": "2026-12-02 00:11:38.826987+00"
+    },
+    {
+      "jobid": 386,
+      "jobname": "scholarship-listing-accept",
+      "active": true,
+      "schedule": "33 * * * *",
+      "runs": 24,
+      "failed": 0,
+      "timeouts": 0,
+      "last_start": "2026-12-01 23:33:00.309411+00",
+      "last_end": "2026-12-01 23:33:21.297809+00",
+      "max_ms": "26392.39",
+      "avg_ms": "20588.54",
+      "observed_at": "2026-12-02 00:11:38.82699+00"
+    },
+    {
+      "jobid": 188,
+      "jobname": "flag-recheck",
+      "active": true,
+      "schedule": "*/10 * * * *",
+      "runs": 144,
+      "failed": 0,
+      "timeouts": 0,
+      "last_start": "2026-12-02 00:10:00.257147+00",
+      "last_end": "2026-12-02 00:10:08.330447+00",
+      "max_ms": "25644.36",
+      "avg_ms": "9643.41",
+      "observed_at": "2026-12-02 00:11:38.826992+00"
+    },
+    {
+      "jobid": 172,
+      "jobname": "website-reference-cache",
+      "active": true,
+      "schedule": "2-59/15 * * * *",
+      "runs": 96,
+      "failed": 0,
+      "timeouts": 0,
+      "last_start": "2026-12-02 00:02:00.266517+00",
+      "last_end": "2026-12-02 00:02:19.279438+00",
+      "max_ms": "23320.55",
+      "avg_ms": "15853.04",
+      "observed_at": "2026-12-02 00:11:38.826995+00"
+    },
+    {
+      "jobid": 107,
+      "jobname": "scholarship-reread-cadence",
+      "active": true,
+      "schedule": "37 19 * * *",
+      "runs": 1,
+      "failed": 0,
+      "timeouts": 0,
+      "last_start": "2026-12-01 19:37:00.6155+00",
+      "last_end": "2026-12-01 19:37:23.905614+00",
+      "max_ms": "23290.11",
+      "avg_ms": "23290.11",
+      "observed_at": "2026-12-02 00:11:38.826997+00"
+    },
+    {
+      "jobid": 153,
+      "jobname": "scholarship-ai-backfill",
+      "active": true,
+      "schedule": "13 15 * * *",
+      "runs": 1,
+      "failed": 0,
+      "timeouts": 0,
+      "last_start": "2026-12-01 15:13:00.358799+00",
+      "last_end": "2026-12-01 15:13:23.27492+00",
+      "max_ms": "22916.12",
+      "avg_ms": "22916.12",
+      "observed_at": "2026-12-02 00:11:38.827+00"
+    },
+    {
+      "jobid": 102,
+      "jobname": "scholarship-audience",
+      "active": true,
+      "schedule": "41 * * * *",
+      "runs": 24,
+      "failed": 0,
+      "timeouts": 0,
+      "last_start": "2026-12-01 23:41:00.298982+00",
+      "last_end": "2026-12-01 23:41:16.375327+00",
+      "max_ms": "22880.85",
+      "avg_ms": "17197.96",
+      "observed_at": "2026-12-02 00:11:38.827002+00"
+    },
+    {
+      "jobid": 248,
+      "jobname": "enrich-plan-run",
+      "active": true,
+      "schedule": "*/5 * * * *",
+      "runs": 288,
+      "failed": 0,
+      "timeouts": 0,
+      "last_start": "2026-12-02 00:10:00.371188+00",
+      "last_end": "2026-12-02 00:10:03.413012+00",
+      "max_ms": "22289.29",
+      "avg_ms": "3991.51",
+      "observed_at": "2026-12-02 00:11:38.827004+00"
+    },
+    {
+      "jobid": 354,
+      "jobname": "integration-validate",
+      "active": true,
+      "schedule": "21,51 * * * *",
+      "runs": 48,
+      "failed": 0,
+      "timeouts": 0,
+      "last_start": "2026-12-01 23:51:00.308887+00",
+      "last_end": "2026-12-01 23:51:09.91438+00",
+      "max_ms": "21940.98",
+      "avg_ms": "12530.47",
+      "observed_at": "2026-12-02 00:11:38.827007+00"
+    },
+    {
+      "jobid": 80,
+      "jobname": "link-refresh",
+      "active": true,
+      "schedule": "1-59/10 * * * *",
+      "runs": 144,
+      "failed": 0,
+      "timeouts": 0,
+      "last_start": "2026-12-02 00:11:00.419569+00",
+      "last_end": "2026-12-02 00:11:12.166306+00",
+      "max_ms": "20147.15",
+      "avg_ms": "15092.81",
+      "observed_at": "2026-12-02 00:11:38.82701+00"
+    },
+    {
+      "jobid": 30,
+      "jobname": "consumer-reference-bundle-refresh",
+      "active": true,
+      "schedule": "51 * * * *",
+      "runs": 24,
+      "failed": 0,
+      "timeouts": 0,
+      "last_start": "2026-12-01 23:51:00.303455+00",
+      "last_end": "2026-12-01 23:51:15.572433+00",
+      "max_ms": "19533.51",
+      "avg_ms": "15129.50",
+      "observed_at": "2026-12-02 00:11:38.827012+00"
+    },
+    {
+      "jobid": 397,
+      "jobname": "scholarship-eligibility",
+      "active": true,
+      "schedule": "4-59/10 * * * *",
+      "runs": 144,
+      "failed": 0,
+      "timeouts": 0,
+      "last_start": "2026-12-02 00:04:00.37329+00",
+      "last_end": "2026-12-02 00:04:04.359826+00",
+      "max_ms": "17001.42",
+      "avg_ms": "5879.81",
+      "observed_at": "2026-12-02 00:11:38.827015+00"
+    },
+    {
+      "jobid": 271,
+      "jobname": "country-scope-gate",
+      "active": true,
+      "schedule": "38 * * * *",
+      "runs": 24,
+      "failed": 0,
+      "timeouts": 0,
+      "last_start": "2026-12-01 23:38:00.412496+00",
+      "last_end": "2026-12-01 23:38:09.09474+00",
+      "max_ms": "16704.50",
+      "avg_ms": "8420.54",
+      "observed_at": "2026-12-02 00:11:38.827017+00"
+    },
+    {
+      "jobid": 58,
+      "jobname": "scholarship-publication-review",
+      "active": true,
+      "schedule": "17 20 * * *",
+      "runs": 1,
+      "failed": 0,
+      "timeouts": 0,
+      "last_start": "2026-12-01 20:17:20.452854+00",
+      "last_end": "2026-12-01 20:17:35.756458+00",
+      "max_ms": "15303.60",
+      "avg_ms": "15303.60",
+      "observed_at": "2026-12-02 00:11:38.827057+00"
+    },
+    {
+      "jobid": 481,
+      "jobname": "ops-pulse-refresh",
+      "active": true,
+      "schedule": "*/5 * * * *",
+      "runs": 288,
+      "failed": 0,
+      "timeouts": 0,
+      "last_start": "2026-12-02 00:10:00.537736+00",
+      "last_end": "2026-12-02 00:10:06.861786+00",
+      "max_ms": "15076.06",
+      "avg_ms": "6223.61",
+      "observed_at": "2026-12-02 00:11:38.82706+00"
+    },
+    {
+      "jobid": 497,
+      "jobname": "aer-det-sweep",
+      "active": true,
+      "schedule": "3-58/5 * * * *",
+      "runs": 288,
+      "failed": 0,
+      "timeouts": 0,
+      "last_start": "2026-12-02 00:08:00.379132+00",
+      "last_end": "2026-12-02 00:08:02.828124+00",
+      "max_ms": "14847.26",
+      "avg_ms": "4661.62",
+      "observed_at": "2026-12-02 00:11:38.827062+00"
+    },
+    {
+      "jobid": 391,
+      "jobname": "provider-description-self-heal",
+      "active": true,
+      "schedule": "3,13,23,33,43,53 * * * *",
+      "runs": 144,
+      "failed": 0,
+      "timeouts": 0,
+      "last_start": "2026-12-02 00:03:00.335987+00",
+      "last_end": "2026-12-02 00:03:02.383443+00",
+      "max_ms": "14825.33",
+      "avg_ms": "4071.50",
+      "observed_at": "2026-12-02 00:11:38.827063+00"
+    },
+    {
+      "jobid": 104,
+      "jobname": "scholarship-nationality",
+      "active": true,
+      "schedule": "3-59/10 * * * *",
+      "runs": 144,
+      "failed": 0,
+      "timeouts": 0,
+      "last_start": "2026-12-02 00:03:00.297098+00",
+      "last_end": "2026-12-02 00:03:01.355594+00",
+      "max_ms": "13967.78",
+      "avg_ms": "2550.66",
+      "observed_at": "2026-12-02 00:11:38.827065+00"
+    },
+    {
+      "jobid": 514,
+      "jobname": "elr-det-sweep",
+      "active": true,
+      "schedule": "2-59/5 * * * *",
+      "runs": 288,
+      "failed": 0,
+      "timeouts": 0,
+      "last_start": "2026-12-02 00:07:00.228457+00",
+      "last_end": "2026-12-02 00:07:03.39508+00",
+      "max_ms": "13833.37",
+      "avg_ms": "4517.95",
+      "observed_at": "2026-12-02 00:11:38.827067+00"
+    },
+    {
+      "jobid": 369,
+      "jobname": "work-continuity",
+      "active": true,
+      "schedule": "8,18,28,58 * * * *",
+      "runs": 96,
+      "failed": 0,
+      "timeouts": 0,
+      "last_start": "2026-12-02 00:08:00.250464+00",
+      "last_end": "2026-12-02 00:08:05.472409+00",
+      "max_ms": "13494.29",
+      "avg_ms": "5878.33",
+      "observed_at": "2026-12-02 00:11:38.827069+00"
+    },
+    {
+      "jobid": 62,
+      "jobname": "campus-regional-class-refresh",
+      "active": true,
+      "schedule": "41 3 * * *",
+      "runs": 1,
+      "failed": 0,
+      "timeouts": 0,
+      "last_start": "2026-12-01 03:41:00.437062+00",
+      "last_end": "2026-12-01 03:41:13.349005+00",
+      "max_ms": "12911.94",
+      "avg_ms": "12911.94",
+      "observed_at": "2026-12-02 00:11:38.827071+00"
+    },
+    {
+      "jobid": 213,
+      "jobname": "consumer-api-guard",
+      "active": true,
+      "schedule": "23 18 * * *",
+      "runs": 1,
+      "failed": 0,
+      "timeouts": 0,
+      "last_start": "2026-12-01 18:23:00.508244+00",
+      "last_end": "2026-12-01 18:23:12.353502+00",
+      "max_ms": "11845.26",
+      "avg_ms": "11845.26",
+      "observed_at": "2026-12-02 00:11:38.827074+00"
+    },
+    {
+      "jobid": 113,
+      "jobname": "better-page-revert",
+      "active": true,
+      "schedule": "*/5 * * * *",
+      "runs": 288,
+      "failed": 0,
+      "timeouts": 0,
+      "last_start": "2026-12-02 00:10:00.895031+00",
+      "last_end": "2026-12-02 00:10:01.459829+00",
+      "max_ms": "11562.84",
+      "avg_ms": "971.40",
+      "observed_at": "2026-12-02 00:11:38.827077+00"
+    },
+    {
+      "jobid": 38,
+      "jobname": "platform-resource-observe",
+      "active": true,
+      "schedule": "0 * * * *",
+      "runs": 24,
+      "failed": 0,
+      "timeouts": 0,
+      "last_start": "2026-12-02 00:00:00.364634+00",
+      "last_end": "2026-12-02 00:00:06.07051+00",
+      "max_ms": "11216.99",
+      "avg_ms": "6707.54",
+      "observed_at": "2026-12-02 00:11:38.827079+00"
+    },
+    {
+      "jobid": 344,
+      "jobname": "layer1-register-end-dates",
+      "active": true,
+      "schedule": "41 4 * * *",
+      "runs": 1,
+      "failed": 0,
+      "timeouts": 0,
+      "last_start": "2026-12-01 04:41:00.330537+00",
+      "last_end": "2026-12-01 04:41:11.330443+00",
+      "max_ms": "10999.91",
+      "avg_ms": "10999.91",
+      "observed_at": "2026-12-02 00:11:38.827082+00"
+    },
+    {
+      "jobid": 114,
+      "jobname": "scholarship-fee-alignment",
+      "active": true,
+      "schedule": "47 * * * *",
+      "runs": 24,
+      "failed": 0,
+      "timeouts": 0,
+      "last_start": "2026-12-01 23:47:00.407982+00",
+      "last_end": "2026-12-01 23:47:03.055684+00",
+      "max_ms": "10858.53",
+      "avg_ms": "3468.96",
+      "observed_at": "2026-12-02 00:11:38.827084+00"
+    },
+    {
+      "jobid": 300,
+      "jobname": "central-attach",
+      "active": true,
+      "schedule": "48 * * * *",
+      "runs": 24,
+      "failed": 0,
+      "timeouts": 0,
+      "last_start": "2026-12-01 23:48:00.409997+00",
+      "last_end": "2026-12-01 23:48:03.783275+00",
+      "max_ms": "10751.24",
+      "avg_ms": "4626.30",
+      "observed_at": "2026-12-02 00:11:38.827087+00"
+    },
+    {
+      "jobid": 232,
+      "jobname": "nz-cop",
+      "active": true,
+      "schedule": "*/10 * * * *",
+      "runs": 144,
+      "failed": 1,
+      "timeouts": 0,
+      "last_start": "2026-12-02 00:10:00.935217+00",
+      "last_end": "2026-12-02 00:10:02.672641+00",
+      "max_ms": "10351.87",
+      "avg_ms": "2883.60",
+      "observed_at": "2026-12-02 00:11:38.827089+00"
+    },
+    {
+      "jobid": 63,
+      "jobname": "scholarship-read",
+      "active": true,
+      "schedule": "*/5 * * * *",
+      "runs": 256,
+      "failed": 0,
+      "timeouts": 0,
+      "last_start": "2026-12-02 00:10:00.554425+00",
+      "last_end": "2026-12-02 00:10:00.831674+00",
+      "max_ms": "10339.34",
+      "avg_ms": "297.08",
+      "observed_at": "2026-12-02 00:11:38.827091+00"
+    },
+    {
+      "jobid": 155,
+      "jobname": "central-ai",
+      "active": true,
+      "schedule": "*/5 * * * *",
+      "runs": 288,
+      "failed": 0,
+      "timeouts": 0,
+      "last_start": "2026-12-02 00:10:00.876841+00",
+      "last_end": "2026-12-02 00:10:01.142237+00",
+      "max_ms": "10207.54",
+      "avg_ms": "394.39",
+      "observed_at": "2026-12-02 00:11:38.827094+00"
+    },
+    {
+      "jobid": 161,
+      "jobname": "studysearch-codes",
+      "active": true,
+      "schedule": "41 * * * *",
+      "runs": 24,
+      "failed": 0,
+      "timeouts": 0,
+      "last_start": "2026-12-01 23:41:00.493831+00",
+      "last_end": "2026-12-01 23:41:03.558164+00",
+      "max_ms": "10013.53",
+      "avg_ms": "4198.65",
+      "observed_at": "2026-12-02 00:11:38.827097+00"
+    },
+    {
+      "jobid": 463,
+      "jobname": "layer4-link-accept",
+      "active": true,
+      "schedule": "41 * * * *",
+      "runs": 24,
+      "failed": 0,
+      "timeouts": 0,
+      "last_start": "2026-12-01 23:41:00.474535+00",
+      "last_end": "2026-12-01 23:41:02.194744+00",
+      "max_ms": "10006.20",
+      "avg_ms": "2867.08",
+      "observed_at": "2026-12-02 00:11:38.827099+00"
+    },
+    {
+      "jobid": 372,
+      "jobname": "scholarship-coverage-recover",
+      "active": true,
+      "schedule": "31 * * * *",
+      "runs": 24,
+      "failed": 0,
+      "timeouts": 0,
+      "last_start": "2026-12-01 23:31:00.266625+00",
+      "last_end": "2026-12-01 23:31:04.113865+00",
+      "max_ms": "9936.62",
+      "avg_ms": "4679.42",
+      "observed_at": "2026-12-02 00:11:38.827102+00"
+    },
+    {
+      "jobid": 387,
+      "jobname": "scholarship-transient-recover",
+      "active": true,
+      "schedule": "37 * * * *",
+      "runs": 24,
+      "failed": 0,
+      "timeouts": 0,
+      "last_start": "2026-12-01 23:37:10.28862+00",
+      "last_end": "2026-12-01 23:37:12.770594+00",
+      "max_ms": "9926.37",
+      "avg_ms": "3509.52",
+      "observed_at": "2026-12-02 00:11:38.827104+00"
+    },
+    {
+      "jobid": 370,
+      "jobname": "work-continuity-lanes",
+      "active": true,
+      "schedule": "3,13,23,33,43,53 * * * *",
+      "runs": 144,
+      "failed": 0,
+      "timeouts": 0,
+      "last_start": "2026-12-02 00:03:00.358061+00",
+      "last_end": "2026-12-02 00:03:00.997721+00",
+      "max_ms": "9882.02",
+      "avg_ms": "1025.85",
+      "observed_at": "2026-12-02 00:11:38.827106+00"
+    },
+    {
+      "jobid": 465,
+      "jobname": "layer4-boost-sl-settle",
+      "active": true,
+      "schedule": "7,37 * * * *",
+      "runs": 48,
+      "failed": 0,
+      "timeouts": 0,
+      "last_start": "2026-12-02 00:07:00.312493+00",
+      "last_end": "2026-12-02 00:07:01.679651+00",
+      "max_ms": "9825.55",
+      "avg_ms": "2778.02",
+      "observed_at": "2026-12-02 00:11:38.827109+00"
+    },
+    {
+      "jobid": 328,
+      "jobname": "health-hourly",
+      "active": true,
+      "schedule": "11 * * * *",
+      "runs": 24,
+      "failed": 0,
+      "timeouts": 0,
+      "last_start": "2026-12-02 00:11:00.443584+00",
+      "last_end": "2026-12-02 00:11:09.196655+00",
+      "max_ms": "9689.31",
+      "avg_ms": "7545.85",
+      "observed_at": "2026-12-02 00:11:38.827111+00"
+    },
+    {
+      "jobid": 477,
+      "jobname": "layer4-campus-locality",
+      "active": true,
+      "schedule": "57 * * * *",
+      "runs": 24,
+      "failed": 0,
+      "timeouts": 0,
+      "last_start": "2026-12-01 23:57:00.428543+00",
+      "last_end": "2026-12-01 23:57:04.41646+00",
+      "max_ms": "9254.24",
+      "avg_ms": "4348.35",
+      "observed_at": "2026-12-02 00:11:38.827114+00"
+    },
+    {
+      "jobid": 164,
+      "jobname": "provider-type-classify",
+      "active": true,
+      "schedule": "47 3 * * *",
+      "runs": 1,
+      "failed": 0,
+      "timeouts": 0,
+      "last_start": "2026-12-01 03:47:00.480328+00",
+      "last_end": "2026-12-01 03:47:08.892447+00",
+      "max_ms": "8412.12",
+      "avg_ms": "8412.12",
+      "observed_at": "2026-12-02 00:11:38.827117+00"
+    },
+    {
+      "jobid": 82,
+      "jobname": "firecrawl-credit",
+      "active": true,
+      "schedule": "*/15 * * * *",
+      "runs": 96,
+      "failed": 0,
+      "timeouts": 0,
+      "last_start": "2026-12-02 00:00:00.303591+00",
+      "last_end": "2026-12-02 00:00:00.972603+00",
+      "max_ms": "7221.34",
+      "avg_ms": "741.32",
+      "observed_at": "2026-12-02 00:11:38.827119+00"
+    },
+    {
+      "jobid": 416,
+      "jobname": "layer4-drain",
+      "active": true,
+      "schedule": "7,37 * * * *",
+      "runs": 48,
+      "failed": 0,
+      "timeouts": 0,
+      "last_start": "2026-12-02 00:07:00.300217+00",
+      "last_end": "2026-12-02 00:07:00.694044+00",
+      "max_ms": "6864.00",
+      "avg_ms": "1110.66",
+      "observed_at": "2026-12-02 00:11:38.827121+00"
+    },
+    {
+      "jobid": 384,
+      "jobname": "fee-plausibility-guard",
+      "active": true,
+      "schedule": "41 17 * * *",
+      "runs": 1,
+      "failed": 0,
+      "timeouts": 0,
+      "last_start": "2026-12-01 17:41:00.438861+00",
+      "last_end": "2026-12-01 17:41:06.669447+00",
+      "max_ms": "6230.59",
+      "avg_ms": "6230.59",
+      "observed_at": "2026-12-02 00:11:38.827123+00"
+    },
+    {
+      "jobid": 234,
+      "jobname": "ca-dli-flag",
+      "active": true,
+      "schedule": "17 19 * * *",
+      "runs": 1,
+      "failed": 0,
+      "timeouts": 0,
+      "last_start": "2026-12-01 19:17:00.465608+00",
+      "last_end": "2026-12-01 19:17:03.513698+00",
+      "max_ms": "3048.09",
+      "avg_ms": "3048.09",
+      "observed_at": "2026-12-02 00:11:38.827125+00"
+    },
+    {
+      "jobid": 157,
+      "jobname": "openrouter-balance",
+      "active": true,
+      "schedule": "*/15 * * * *",
+      "runs": 96,
+      "failed": 0,
+      "timeouts": 0,
+      "last_start": "2026-12-02 00:00:00.493602+00",
+      "last_end": "2026-12-02 00:00:00.688115+00",
+      "max_ms": "1195.68",
+      "avg_ms": "242.08",
+      "observed_at": "2026-12-02 00:11:38.827127+00"
+    },
+    {
+      "jobid": 222,
+      "jobname": "provider-website-check",
+      "active": true,
+      "schedule": "*/5 * * * *",
+      "runs": 288,
+      "failed": 0,
+      "timeouts": 0,
+      "last_start": "2026-12-02 00:10:00.442667+00",
+      "last_end": "2026-12-02 00:10:00.575769+00",
+      "max_ms": "1133.63",
+      "avg_ms": "102.17",
+      "observed_at": "2026-12-02 00:11:38.827129+00"
+    },
+    {
+      "jobid": 123,
+      "jobname": "university-reread-requests",
+      "active": true,
+      "schedule": "* * * * *",
+      "runs": 1440,
+      "failed": 0,
+      "timeouts": 0,
+      "last_start": "2026-12-02 00:11:00.270484+00",
+      "last_end": "2026-12-02 00:11:00.35345+00",
+      "max_ms": "667.09",
+      "avg_ms": "83.71",
+      "observed_at": "2026-12-02 00:11:38.827132+00"
+    },
+    {
+      "jobid": 356,
+      "jobname": "ranking-edition-check",
+      "active": true,
+      "schedule": "14 4 * * *",
+      "runs": 1,
+      "failed": 0,
+      "timeouts": 0,
+      "last_start": "2026-12-01 04:14:00.368174+00",
+      "last_end": "2026-12-01 04:14:01.026144+00",
+      "max_ms": "657.97",
+      "avg_ms": "657.97",
+      "observed_at": "2026-12-02 00:11:38.827135+00"
+    },
+    {
+      "jobid": 159,
+      "jobname": "coverage-read-2",
+      "active": false,
+      "schedule": "30 seconds",
+      "runs": 1773,
+      "failed": 0,
+      "timeouts": 0,
+      "last_start": "2026-12-02 00:09:43.799222+00",
+      "last_end": "2026-12-02 00:09:43.816288+00",
+      "max_ms": "581.33",
+      "avg_ms": "49.73",
+      "observed_at": "2026-12-02 00:11:38.827137+00"
+    },
+    {
+      "jobid": 4,
+      "jobname": "coursefinder-layer1-regulatory-scheduler",
+      "active": true,
+      "schedule": "5 * * * *",
+      "runs": 24,
+      "failed": 0,
+      "timeouts": 0,
+      "last_start": "2026-12-02 00:05:00.393588+00",
+      "last_end": "2026-12-02 00:05:00.674742+00",
+      "max_ms": "576.62",
+      "avg_ms": "270.77",
+      "observed_at": "2026-12-02 00:11:38.82714+00"
+    },
+    {
+      "jobid": 348,
+      "jobname": "platform-alerts",
+      "active": true,
+      "schedule": "*/10 * * * *",
+      "runs": 144,
+      "failed": 0,
+      "timeouts": 0,
+      "last_start": "2026-12-02 00:10:00.879466+00",
+      "last_end": "2026-12-02 00:10:01.124332+00",
+      "max_ms": "489.89",
+      "avg_ms": "316.59",
+      "observed_at": "2026-12-02 00:11:38.827142+00"
+    },
+    {
+      "jobid": 476,
+      "jobname": "scholarship-recheck-queue",
+      "active": true,
+      "schedule": "9 * * * *",
+      "runs": 24,
+      "failed": 0,
+      "timeouts": 0,
+      "last_start": "2026-12-02 00:09:00.254218+00",
+      "last_end": "2026-12-02 00:09:00.497988+00",
+      "max_ms": "475.50",
+      "avg_ms": "350.72",
+      "observed_at": "2026-12-02 00:11:38.827145+00"
+    },
+    {
+      "jobid": 415,
+      "jobname": "ai-model-health",
+      "active": true,
+      "schedule": "*/10 * * * *",
+      "runs": 144,
+      "failed": 0,
+      "timeouts": 0,
+      "last_start": "2026-12-02 00:10:00.245719+00",
+      "last_end": "2026-12-02 00:10:00.451511+00",
+      "max_ms": "460.66",
+      "avg_ms": "235.40",
+      "observed_at": "2026-12-02 00:11:38.827148+00"
+    },
+    {
+      "jobid": 40,
+      "jobname": "layer1-run-driver",
+      "active": true,
+      "schedule": "* * * * *",
+      "runs": 1440,
+      "failed": 0,
+      "timeouts": 0,
+      "last_start": "2026-12-02 00:11:00.275199+00",
+      "last_end": "2026-12-02 00:11:00.427527+00",
+      "max_ms": "418.63",
+      "avg_ms": "109.97",
+      "observed_at": "2026-12-02 00:11:38.82715+00"
+    },
+    {
+      "jobid": 41,
+      "jobname": "layer1-auto-ingest",
+      "active": true,
+      "schedule": "34 * * * *",
+      "runs": 24,
+      "failed": 0,
+      "timeouts": 0,
+      "last_start": "2026-12-01 23:34:00.385476+00",
+      "last_end": "2026-12-01 23:34:00.549868+00",
+      "max_ms": "411.24",
+      "avg_ms": "164.67",
+      "observed_at": "2026-12-02 00:11:38.827166+00"
+    },
+    {
+      "jobid": 64,
+      "jobname": "scholarship-discover",
+      "active": true,
+      "schedule": "*/10 * * * *",
+      "runs": 144,
+      "failed": 0,
+      "timeouts": 0,
+      "last_start": "2026-12-02 00:10:00.246956+00",
+      "last_end": "2026-12-02 00:10:00.460225+00",
+      "max_ms": "395.38",
+      "avg_ms": "203.43",
+      "observed_at": "2026-12-02 00:11:38.827168+00"
+    },
+    {
+      "jobid": 49,
+      "jobname": "coverage-read",
+      "active": false,
+      "schedule": "30 seconds",
+      "runs": 1773,
+      "failed": 0,
+      "timeouts": 0,
+      "last_start": "2026-12-02 00:09:43.717757+00",
+      "last_end": "2026-12-02 00:09:43.734032+00",
+      "max_ms": "326.23",
+      "avg_ms": "52.63",
+      "observed_at": "2026-12-02 00:11:38.82717+00"
+    },
+    {
+      "jobid": 35,
+      "jobname": "evidence-link-index",
+      "active": true,
+      "schedule": "9-59/10 * * * *",
+      "runs": 144,
+      "failed": 0,
+      "timeouts": 0,
+      "last_start": "2026-12-02 00:09:00.214395+00",
+      "last_end": "2026-12-02 00:09:00.24846+00",
+      "max_ms": "269.01",
+      "avg_ms": "149.07",
+      "observed_at": "2026-12-02 00:11:38.827172+00"
+    },
+    {
+      "jobid": 42,
+      "jobname": "evidence-storage-dedupe-daily",
+      "active": true,
+      "schedule": "17 19 * * *",
+      "runs": 1,
+      "failed": 0,
+      "timeouts": 0,
+      "last_start": "2026-12-01 19:17:00.381505+00",
+      "last_end": "2026-12-01 19:17:00.644543+00",
+      "max_ms": "263.04",
+      "avg_ms": "263.04",
+      "observed_at": "2026-12-02 00:11:38.827174+00"
+    },
+    {
+      "jobid": 7,
+      "jobname": "coursefinder-layer2-housekeeping",
+      "active": true,
+      "schedule": "27 3 * * *",
+      "runs": 1,
+      "failed": 0,
+      "timeouts": 0,
+      "last_start": "2026-12-01 03:27:45.958908+00",
+      "last_end": "2026-12-01 03:27:46.196287+00",
+      "max_ms": "237.38",
+      "avg_ms": "237.38",
+      "observed_at": "2026-12-02 00:11:38.827176+00"
+    },
+    {
+      "jobid": 462,
+      "jobname": "scholarship-scope-auto",
+      "active": true,
+      "schedule": "19 * * * *",
+      "runs": 24,
+      "failed": 0,
+      "timeouts": 0,
+      "last_start": "2026-12-01 23:19:01.288409+00",
+      "last_end": "2026-12-01 23:19:01.517659+00",
+      "max_ms": "234.10",
+      "avg_ms": "163.36",
+      "observed_at": "2026-12-02 00:11:38.827178+00"
+    },
+    {
+      "jobid": 285,
+      "jobname": "programme-create",
+      "active": true,
+      "schedule": "44 * * * *",
+      "runs": 24,
+      "failed": 0,
+      "timeouts": 0,
+      "last_start": "2026-12-01 23:44:00.462724+00",
+      "last_end": "2026-12-01 23:44:00.567594+00",
+      "max_ms": "206.12",
+      "avg_ms": "105.46",
+      "observed_at": "2026-12-02 00:11:38.82718+00"
+    },
+    {
+      "jobid": 326,
+      "jobname": "ledger-retention",
+      "active": true,
+      "schedule": "37 3 * * *",
+      "runs": 1,
+      "failed": 0,
+      "timeouts": 0,
+      "last_start": "2026-12-01 03:37:58.972066+00",
+      "last_end": "2026-12-01 03:37:59.1735+00",
+      "max_ms": "201.43",
+      "avg_ms": "201.43",
+      "observed_at": "2026-12-02 00:11:38.827182+00"
+    },
+    {
+      "jobid": 438,
+      "jobname": "layer1-parser-reinfer",
+      "active": true,
+      "schedule": "41 * * * *",
+      "runs": 24,
+      "failed": 0,
+      "timeouts": 0,
+      "last_start": "2026-12-01 23:41:00.301955+00",
+      "last_end": "2026-12-01 23:41:00.402778+00",
+      "max_ms": "200.77",
+      "avg_ms": "129.47",
+      "observed_at": "2026-12-02 00:11:38.827184+00"
+    },
+    {
+      "jobid": 5,
+      "jobname": "coursefinder-layer1-housekeeping",
+      "active": true,
+      "schedule": "17 3 * * *",
+      "runs": 1,
+      "failed": 0,
+      "timeouts": 0,
+      "last_start": "2026-12-01 03:17:00.377998+00",
+      "last_end": "2026-12-01 03:17:00.578264+00",
+      "max_ms": "200.27",
+      "avg_ms": "200.27",
+      "observed_at": "2026-12-02 00:11:38.827185+00"
+    },
+    {
+      "jobid": 54,
+      "jobname": "provider-document-check-monthly",
+      "active": true,
+      "schedule": "23 21 1 * *",
+      "runs": 1,
+      "failed": 0,
+      "timeouts": 0,
+      "last_start": "2026-12-01 21:23:00.523582+00",
+      "last_end": "2026-12-01 21:23:00.685597+00",
+      "max_ms": "162.02",
+      "avg_ms": "162.02",
+      "observed_at": "2026-12-02 00:11:38.827187+00"
+    },
+    {
+      "jobid": 307,
+      "jobname": "transition-recheck",
+      "active": true,
+      "schedule": "41 3 * * *",
+      "runs": 1,
+      "failed": 0,
+      "timeouts": 0,
+      "last_start": "2026-12-01 03:41:00.511544+00",
+      "last_end": "2026-12-01 03:41:00.644939+00",
+      "max_ms": "133.40",
+      "avg_ms": "133.40",
+      "observed_at": "2026-12-02 00:11:38.827189+00"
+    },
+    {
+      "jobid": 183,
+      "jobname": "hygiene-check",
+      "active": true,
+      "schedule": "23 16 * * 0",
+      "runs": null,
+      "failed": null,
+      "timeouts": null,
+      "last_start": null,
+      "last_end": null,
+      "max_ms": null,
+      "avg_ms": null,
+      "observed_at": "2026-12-02 00:11:38.827191+00"
+    },
+    {
+      "jobid": 44,
+      "jobname": "statistics-edition-discovery",
+      "active": true,
+      "schedule": "41 2 5 * *",
+      "runs": null,
+      "failed": null,
+      "timeouts": null,
+      "last_start": null,
+      "last_end": null,
+      "max_ms": null,
+      "avg_ms": null,
+      "observed_at": "2026-12-02 00:11:38.827193+00"
+    },
+    {
+      "jobid": 55,
+      "jobname": "provider-document-check-weekly-q4",
+      "active": true,
+      "schedule": "23 21 * 10-12 1",
+      "runs": null,
+      "failed": null,
+      "timeouts": null,
+      "last_start": null,
+      "last_end": null,
+      "max_ms": null,
+      "avg_ms": null,
+      "observed_at": "2026-12-02 00:11:38.827194+00"
+    },
+    {
+      "jobid": 176,
+      "jobname": "enrich-focus-refresh",
+      "active": true,
+      "schedule": "41 17 * * 0",
+      "runs": null,
+      "failed": null,
+      "timeouts": null,
+      "last_start": null,
+      "last_end": null,
+      "max_ms": null,
+      "avg_ms": null,
+      "observed_at": "2026-12-02 00:11:38.827195+00"
+    }
+  ],
+  "issue": [
+    {
+      "issue_ref": "IQ-00676",
+      "status": "triaged",
+      "severity": "P1",
+      "title": "Worker mode portal_search_embed: calls with no work done",
+      "assignee": null,
+      "fix_commit": null,
+      "fix_migration": null,
+      "deployed_version": null,
+      "verification_outcome": "regressed",
+      "verified_at": "2026-12-01 08:54:00.417907+00",
+      "failure": "10 call(s) in 6 hours, 0 items done, 0 taken, 901 failed",
+      "evidence": {
+        "ok": 0,
+        "calls": 7,
+        "items": 0,
+        "failed": 15,
+        "work_waiting": false
+      },
+      "verification_evidence": {
+        "remedy": "confirm_condition_cleared",
+        "measure": {
+          "waiting": false,
+          "cleared_at": "2026-12-01T02:21:00.288449+00:00",
+          "hours_clear": 6.55,
+          "hours_needed": 6,
+          "last_observed_at": "2026-12-01T01:51:00.333614+00:00",
+          "regression_count": 3,
+          "condition_cleared": true
+        },
+        "outcome": "passed",
+        "evidence": "Confirm the condition stays clear, then close on that evidence verified on a later controller run than its action: The check (integration-validate (yield checks)) has not seen the condition since 2026-12-01 02:21:00.288449+00: 6.55 hours, 6 needed; last seen 2026-12-01 01:51:00.333614+00; regressions 3.",
+        "reference": "pipeline.ops_remedy_runs#3429",
+        "checked_at": "2026-12-01T08:54:00.417907+00:00",
+        "root_cause": "condition_cleared_stale"
+      },
+      "remediation_status": "engineering_open",
+      "remediation_evidence": {
+        "next_action": "Release the fix this issue waits for, then let the controller verify it on a later run",
+        "owner_set_by": "s1517"
+      }
+    }
+  ],
+  "embedread": [
+    {
+      "actual_recorded_counter": "0",
+      "explicit_zero_counter": "0",
+      "nested_candidates_counter": "2"
+    }
+  ],
+  "outcomes": [
+    {
+      "id": 502033,
+      "run_at": "2026-12-01 23:30:18.863416+00",
+      "mode": "portal_search_embed",
+      "status": 200,
+      "ms": 7843,
+      "items": 0,
+      "ok": 0,
+      "failed": 0,
+      "outcome": "idle",
+      "lane_outcome": "idle",
+      "hold_reason": "nothing due",
+      "landed": {},
+      "detail": {
+        "ms": 7837,
+        "stop": "queue empty",
+        "failed": 0,
+        "tokens": 357,
+        "batches": 1,
+        "cost_usd": 7e-06,
+        "recorded": 4
+      }
+    },
+    {
+      "id": 502005,
+      "run_at": "2026-12-01 23:10:24.048411+00",
+      "mode": "portal_search_embed",
+      "status": 200,
+      "ms": 8888,
+      "items": 0,
+      "ok": 0,
+      "failed": 0,
+      "outcome": "idle",
+      "lane_outcome": "idle",
+      "hold_reason": "nothing due",
+      "landed": {},
+      "detail": {
+        "ms": 8872,
+        "stop": "queue empty",
+        "failed": 0,
+        "tokens": 71,
+        "batches": 1,
+        "cost_usd": 1e-06,
+        "recorded": 1
+      }
+    },
+    {
+      "id": 501965,
+      "run_at": "2026-12-01 22:47:32.731834+00",
+      "mode": "portal_search_embed",
+      "status": 200,
+      "ms": 5324,
+      "items": 0,
+      "ok": 0,
+      "failed": 0,
+      "outcome": "idle",
+      "lane_outcome": "idle",
+      "hold_reason": "nothing due",
+      "landed": {},
+      "detail": {
+        "ms": 9622,
+        "stop": "queue empty",
+        "failed": 0,
+        "tokens": 31,
+        "batches": 1,
+        "cost_usd": 1e-06,
+        "recorded": 1,
+        "idle_polls": 2,
+        "first_idle_at": "2026-12-01 22:40:22.476501+00"
+      }
+    },
+    {
+      "id": 501908,
+      "run_at": "2026-12-01 22:10:20.119419+00",
+      "mode": "portal_search_embed",
+      "status": 200,
+      "ms": 7517,
+      "items": 0,
+      "ok": 0,
+      "failed": 0,
+      "outcome": "idle",
+      "lane_outcome": "idle",
+      "hold_reason": "nothing due",
+      "landed": {},
+      "detail": {
+        "ms": 12082,
+        "stop": "queue empty",
+        "failed": 0,
+        "tokens": 14,
+        "batches": 1,
+        "cost_usd": 0,
+        "recorded": 1,
+        "idle_polls": 4,
+        "first_idle_at": "2026-12-01 22:05:39.454549+00"
+      }
+    },
+    {
+      "id": 501829,
+      "run_at": "2026-12-01 21:27:42.405461+00",
+      "mode": "portal_search_embed",
+      "status": 200,
+      "ms": 13686,
+      "items": 0,
+      "ok": 0,
+      "failed": 0,
+      "outcome": "idle",
+      "lane_outcome": "idle",
+      "hold_reason": "nothing due",
+      "landed": {},
+      "detail": {
+        "ms": 13669,
+        "stop": "queue empty",
+        "failed": 0,
+        "tokens": 414,
+        "batches": 1,
+        "cost_usd": 8e-06,
+        "recorded": 9
+      }
+    },
+    {
+      "id": 501681,
+      "run_at": "2026-12-01 21:05:32.44462+00",
+      "mode": "portal_search_embed",
+      "status": 200,
+      "ms": 7720,
+      "items": 0,
+      "ok": 0,
+      "failed": 0,
+      "outcome": "idle",
+      "lane_outcome": "idle",
+      "hold_reason": "nothing due",
+      "landed": {},
+      "detail": {
+        "ms": 15169,
+        "stop": "queue empty",
+        "failed": 0,
+        "tokens": 1950,
+        "batches": 2,
+        "cost_usd": 3.9e-05,
+        "recorded": 17,
+        "idle_polls": 14,
+        "first_idle_at": "2026-12-01 20:31:43.61391+00"
+      }
+    },
+    {
+      "id": 501461,
+      "run_at": "2026-12-01 20:20:23.517414+00",
+      "mode": "portal_search_embed",
+      "status": 200,
+      "ms": 10013,
+      "items": 0,
+      "ok": 0,
+      "failed": 0,
+      "outcome": "idle",
+      "lane_outcome": "idle",
+      "hold_reason": "nothing due",
+      "landed": {},
+      "detail": {
+        "ms": 14483,
+        "stop": "queue empty",
+        "failed": 0,
+        "tokens": 247,
+        "batches": 2,
+        "cost_usd": 5e-06,
+        "recorded": 12,
+        "idle_polls": 30,
+        "first_idle_at": "2026-12-01 19:38:26.212524+00"
+      }
+    },
+    {
+      "id": 501329,
+      "run_at": "2026-12-01 18:27:34.965641+00",
+      "mode": "portal_search_embed",
+      "status": 200,
+      "ms": 5050,
+      "items": 0,
+      "ok": 0,
+      "failed": 0,
+      "outcome": "idle",
+      "lane_outcome": "idle",
+      "hold_reason": "nothing due",
+      "landed": {},
+      "detail": {
+        "ms": 5048,
+        "stop": "queue empty",
+        "failed": 0,
+        "tokens": 98,
+        "batches": 1,
+        "cost_usd": 2e-06,
+        "recorded": 1
+      }
+    },
+    {
+      "id": 501236,
+      "run_at": "2026-12-01 17:41:39.397382+00",
+      "mode": "portal_search_embed",
+      "status": 200,
+      "ms": 3453,
+      "items": 0,
+      "ok": 0,
+      "failed": 0,
+      "outcome": "idle",
+      "lane_outcome": "idle",
+      "hold_reason": "nothing due",
+      "landed": {},
+      "detail": {
+        "ms": 5823,
+        "stop": "queue empty",
+        "failed": 0,
+        "tokens": 289,
+        "batches": 1,
+        "cost_usd": 6e-06,
+        "recorded": 2,
+        "idle_polls": 2,
+        "first_idle_at": "2026-12-01 17:27:34.179426+00"
+      }
+    },
+    {
+      "id": 501175,
+      "run_at": "2026-12-01 16:47:36.453276+00",
+      "mode": "portal_search_embed",
+      "status": 200,
+      "ms": 13078,
+      "items": 0,
+      "ok": 0,
+      "failed": 0,
+      "outcome": "idle",
+      "lane_outcome": "idle",
+      "hold_reason": "nothing due",
+      "landed": {},
+      "detail": {
+        "ms": 8578,
+        "stop": "queue empty",
+        "failed": 0,
+        "tokens": 0,
+        "batches": 0,
+        "cost_usd": 0,
+        "recorded": 0,
+        "idle_polls": 4,
+        "first_idle_at": "2026-12-01 16:45:42.580915+00"
+      }
+    },
+    {
+      "id": 500695,
+      "run_at": "2026-12-01 15:27:52.780913+00",
+      "mode": "portal_search_embed",
+      "status": 200,
+      "ms": 12689,
+      "items": 0,
+      "ok": 0,
+      "failed": 0,
+      "outcome": "idle",
+      "lane_outcome": "idle",
+      "hold_reason": "nothing due",
+      "landed": {},
+      "detail": {
+        "ms": 22493,
+        "stop": "queue empty",
+        "failed": 0,
+        "tokens": 3965,
+        "batches": 4,
+        "cost_usd": 8e-05,
+        "recorded": 72,
+        "idle_polls": 110,
+        "first_idle_at": "2026-12-01 12:46:07.278424+00"
+      }
+    },
+    {
+      "id": 500691,
+      "run_at": "2026-12-01 12:44:24.911978+00",
+      "mode": "portal_search_embed",
+      "status": 200,
+      "ms": 16515,
+      "items": 0,
+      "ok": 0,
+      "failed": 25,
+      "outcome": "zero_work_error",
+      "lane_outcome": "failed",
+      "hold_reason": "no work done, with an error in the answer",
+      "landed": {},
+      "detail": {
+        "ms": 16273,
+        "stop": "embedding failed: svc_portal_search_embed_record: canceling statement due to statement timeout",
+        "failed": 25,
+        "tokens": 0,
+        "batches": 0,
+        "cost_usd": 0,
+        "recorded": 0
+      }
+    }
+  ],
+  "finalcounts": [
+    {
+      "kind": "embedding_counts",
+      "data": {
+        "n": 34471,
+        "at": "2026-12-02T00:14:21.639953+00:00",
+        "last6h": 251,
+        "latest": "2026-12-01T23:30:15.930414+00:00"
+      }
+    },
+    {
+      "kind": "embedding_jobs",
+      "data": [
+        {
+          "n": 5596,
+          "latest": "2026-12-01T23:30:15.930414+00:00",
+          "status": "done"
+        }
+      ]
+    },
+    {
+      "kind": "cron_retention_runs",
+      "data": [
+        {
+          "error": null,
+          "status": "stopped",
+          "removed": 42740,
+          "category": "job_log",
+          "created_at": "2026-10-08T04:54:21.976847+00:00",
+          "started_at": "2026-10-08T06:04:00.209183+00:00",
+          "updated_at": "2026-10-08T07:47:36.480837+00:00",
+          "finished_at": "2026-10-08T07:47:36.480837+00:00"
+        }
+      ]
+    },
+    {
+      "kind": "connections",
+      "data": [
+        {
+          "n": 1,
+          "state": null,
+          "backend_type": "autovacuum launcher",
+          "wait_event_type": "Activity"
+        },
+        {
+          "n": 1,
+          "state": "active",
+          "backend_type": "pg_net 0.20.4 worker",
+          "wait_event_type": null
+        },
+        {
+          "n": 1,
+          "state": null,
+          "backend_type": "background writer",
+          "wait_event_type": "Activity"
+        },
+        {
+          "n": 1,
+          "state": null,
+          "backend_type": "checkpointer",
+          "wait_event_type": "Timeout"
+        },
+        {
+          "n": 5,
+          "state": "active",
+          "backend_type": "client backend",
+          "wait_event_type": null
+        },
+        {
+          "n": 1,
+          "state": null,
+          "backend_type": "archiver",
+          "wait_event_type": "Activity"
+        },
+        {
+          "n": 1,
+          "state": null,
+          "backend_type": "walwriter",
+          "wait_event_type": "Activity"
+        },
+        {
+          "n": 1,
+          "state": null,
+          "backend_type": "pg_cron launcher",
+          "wait_event_type": null
+        },
+        {
+          "n": 1,
+          "state": null,
+          "backend_type": "logical replication launcher",
+          "wait_event_type": "Activity"
+        },
+        {
+          "n": 2,
+          "state": "active",
+          "backend_type": "client backend",
+          "wait_event_type": "IO"
+        },
+        {
+          "n": 17,
+          "state": "idle",
+          "backend_type": "client backend",
+          "wait_event_type": "Client"
+        }
+      ]
+    }
+  ],
+  "costsnapshot": [
+    {
+      "budget": {
+        "ai_cap_usd": 10,
+        "observed_at": "2026-12-02T00:15:10.381206+00:00",
+        "actual_utc_today": 0,
+        "provider_description_reserved_usd": 0,
+        "provider_description_reserved_reads": 0
+      }
+    }
+  ],
+  "observability": [
+    {
+      "kind": "expected_job_gaps",
+      "data": [
+        {
+          "key": "ai_page_match",
+          "jobid": 97,
+          "active": false,
+          "jobname": "coverage-ai-match"
+        },
+        {
+          "key": "central_find",
+          "jobid": 83,
+          "active": false,
+          "jobname": "provider-facts"
+        },
+        {
+          "key": "companion_read",
+          "jobid": 210,
+          "active": false,
+          "jobname": "companion-read"
+        },
+        {
+          "key": "course_list_read",
+          "jobid": 262,
+          "active": false,
+          "jobname": "course-list-read"
+        },
+        {
+          "key": "course_page_discover",
+          "jobid": 48,
+          "active": false,
+          "jobname": "coverage-discover"
+        },
+        {
+          "key": "course_page_discover",
+          "jobid": 79,
+          "active": false,
+          "jobname": "coverage-discover-2"
+        },
+        {
+          "key": "course_page_read",
+          "jobid": 49,
+          "active": false,
+          "jobname": "coverage-read"
+        },
+        {
+          "key": "course_page_search",
+          "jobid": 81,
+          "active": false,
+          "jobname": "course-link-search-worker"
+        },
+        {
+          "key": "credential_read",
+          "jobid": 270,
+          "active": false,
+          "jobname": "credential-read"
+        },
+        {
+          "key": "programme_read",
+          "jobid": 283,
+          "active": false,
+          "jobname": "programme-discover"
+        },
+        {
+          "key": "programme_read",
+          "jobid": 284,
+          "active": false,
+          "jobname": "programme-read"
+        },
+        {
+          "key": "scholarship_discover",
+          "jobid": 87,
+          "active": false,
+          "jobname": "scholarship-discover-refill"
+        },
+        {
+          "key": "source_find",
+          "jobid": 288,
+          "active": false,
+          "jobname": "source-find"
+        }
+      ]
+    },
+    {
+      "kind": "housekeeping_job",
+      "data": [
+        {
+          "jobid": 5,
+          "active": true,
+          "jobname": "coursefinder-layer1-housekeeping",
+          "schedule": "17 3 * * *"
+        },
+        {
+          "jobid": 7,
+          "active": true,
+          "jobname": "coursefinder-layer2-housekeeping",
+          "schedule": "27 3 * * *"
+        },
+        {
+          "jobid": 206,
+          "active": true,
+          "jobname": "housekeeping-daily",
+          "schedule": "47 16 * * *"
+        }
+      ]
+    },
+    {
+      "kind": "budget_enforcement",
+      "data": [
+        {
+          "key": "openrouter",
+          "enforcement": "stop"
+        }
+      ]
+    }
+  ],
+  "cronhealth": [
+    {
+      "state": {
+        "at": "2026-12-02T00:14:51.807652+00:00",
+        "head": "20261211004000",
+        "locks": 7588,
+        "active_jobs": 134,
+        "queue_total": 8908,
+        "active_claims": 0
+      }
+    }
+  ],
+  "caps": [
+    {
+      "toolset_key": "pipeline",
+      "key": "batch.retention_rows",
+      "value": 20000,
+      "max_value": "100000",
+      "unit": "rows",
+      "control_class": null
+    },
+    {
+      "toolset_key": "pipeline",
+      "key": "budgets.ai_daily_ceiling_usd",
+      "value": 10,
+      "max_value": "500",
+      "unit": "US$",
+      "control_class": null
+    },
+    {
+      "toolset_key": "pipeline",
+      "key": "budgets.paid_daily_cap_usd",
+      "value": 25,
+      "max_value": "25",
+      "unit": "US$ a day",
+      "control_class": null
+    },
+    {
+      "toolset_key": "pipeline",
+      "key": "cloudflare_reader.daily_usd_cap",
+      "value": 10,
+      "max_value": "10",
+      "unit": "USD",
+      "control_class": null
+    },
+    {
+      "toolset_key": "pipeline",
+      "key": "cloudflare_reader.monthly_usd_cap",
+      "value": 100,
+      "max_value": "100",
+      "unit": "USD",
+      "control_class": null
+    },
+    {
+      "toolset_key": "pipeline",
+      "key": "plans.auto_open_max",
+      "value": 40,
+      "max_value": "500",
+      "unit": "universities",
+      "control_class": null
+    },
+    {
+      "toolset_key": "pipeline",
+      "key": "retention.job_log_keep_days",
+      "value": 3,
+      "max_value": "90",
+      "unit": "days",
+      "control_class": null
+    },
+    {
+      "toolset_key": "pipeline",
+      "key": "wc.backoff_max_minutes",
+      "value": 720,
+      "max_value": "10080",
+      "unit": "minutes",
+      "control_class": null
+    }
+  ],
+  "function_contracts": [
+    {
+      "signature": "security.work_items_due_v1(text,text,integer)",
+      "md5": "4345e41fbe86fdc1a578eb0344027b9e",
+      "proconfig": [
+        "search_path=\"\""
+      ]
+    },
+    {
+      "signature": "security.manual_lock_set(text,uuid,text,text)",
+      "md5": "8ff47a1c3cd09b0f02f3b2d61113ed54",
+      "proconfig": [
+        "search_path=\"\""
+      ]
+    },
+    {
+      "signature": "security.work_item_report_v1(text,text,text,text,jsonb)",
+      "md5": "6a15318c0ecd6644b32f1883463c542e",
+      "proconfig": [
+        "search_path=\"\""
+      ]
+    },
+    {
+      "signature": "security.work_fair_pick_v1(text,text,jsonb,integer)",
+      "md5": "c1e63976b1ff6be67f5a4477baa09588",
+      "proconfig": [
+        "search_path=\"\""
+      ]
+    },
+    {
+      "signature": "security.work_claim_v1(text,text,jsonb,integer,integer)",
+      "md5": "cb26a1ab8991a081a808f229222a18df",
+      "proconfig": [
+        "search_path=\"\""
+      ]
+    },
+    {
+      "signature": "security.work_claims_release_v1(text,integer)",
+      "md5": "430630c0975c2b4812fe7bc1c1992e71",
+      "proconfig": [
+        "search_path=\"\""
+      ]
+    },
+    {
+      "signature": "security.coverage_lane_tick_v1(text)",
+      "md5": "97d2c4e1d6d3dd38719935f03dbab585",
+      "proconfig": null
+    },
+    {
+      "signature": "security.enrich_plan_auto_v1()",
+      "md5": "5f2209dde1fa963a69f398b0f46d88e0",
+      "proconfig": [
+        "search_path=\"\""
+      ]
+    },
+    {
+      "signature": "security.enrich_plan_tick_v1(uuid)",
+      "md5": "2e139ffb0a851ca2cf2106454cc47325",
+      "proconfig": [
+        "search_path=\"\""
+      ]
+    },
+    {
+      "signature": "security.health_hourly_v1()",
+      "md5": "ddc54724f2af5424ec6b18ff589d4823",
+      "proconfig": [
+        "search_path=\"\""
+      ]
+    },
+    {
+      "signature": "security.platform_health_check_v1(boolean)",
+      "md5": "cf60c78436770320fc738490c11921de",
+      "proconfig": [
+        "search_path=pg_catalog, pipeline, security, public, catalogue, scholarship",
+        "statement_timeout=60s"
+      ]
+    },
+    {
+      "signature": "security.queue_watch_run_v1(boolean)",
+      "md5": "807dc8e69c13de9448cf09e5e71ac262",
+      "proconfig": [
+        "search_path=\"\"",
+        "statement_timeout=120s"
+      ]
+    },
+    {
+      "signature": "security.admin_jobs_tick_v1(integer)",
+      "md5": "e889cd1c27d84d9e1604345b504997a7",
+      "proconfig": null
+    },
+    {
+      "signature": "security.ledger_retention_v1()",
+      "md5": "3c2e418e4cb7451d616efde45f2c9861",
+      "proconfig": null
+    },
+    {
+      "signature": "security.ops_job_lifecycle_v1()",
+      "md5": "bdede679675c14f9e4371605c68d25ec",
+      "proconfig": null
+    },
+    {
+      "signature": "security.queue_watch_run_v1(boolean)",
+      "md5": "807dc8e69c13de9448cf09e5e71ac262",
+      "proconfig": null
+    },
+    {
+      "signature": "security.retention_tick_v1()",
+      "md5": "228d45c9b6cc47092eb4b7eb16022c7c",
+      "proconfig": null
+    },
+    {
+      "signature": "security.rollup_tick_v1()",
+      "md5": "c18816cf35d6790cd82373ad0fe3036e",
+      "proconfig": null
+    },
+    {
+      "signature": "security.ai_use_allowed_v1(text)",
+      "md5": "07b6387d6a30be8a0f86b90b602b6d08",
+      "proconfig": null
+    },
+    {
+      "signature": "security.housekeeping_daily_v1()",
+      "md5": "2087120e52adf975019658cae9d7ecce",
+      "proconfig": null
+    },
+    {
+      "signature": "svc_portal_search_embed_next(integer)",
+      "md5": "264ec3eb82f15b7c8f76f4da33a370ed",
+      "proconfig": null
+    },
+    {
+      "signature": "svc_provider_description_reserve_v1(uuid,text,numeric,text)",
+      "md5": "df2ef6b8fc11e845525f2f49f7a145d9",
+      "proconfig": null
+    },
+    {
+      "signature": "security.ai_use_refusal_v1(text)",
+      "md5": "540afc8807edf8377bcfe91b79b9b5e4",
+      "proconfig": null
+    }
+  ],
+  "explain": {
+    "due_rpc": {
+      "query": "SELECT * FROM security.work_items_due_v1('course_link_search','search',15)",
+      "result": [
+        {
+          "QUERY PLAN": [
+            {
+              "Plan": {
+                "Node Type": "Function Scan",
+                "Parallel Aware": false,
+                "Async Capable": false,
+                "Function Name": "work_items_due_v1",
+                "Alias": "work_items_due_v1",
+                "Startup Cost": 0.25,
+                "Total Cost": 10.25,
+                "Plan Rows": 1000,
+                "Plan Width": 84,
+                "Actual Startup Time": 46.684,
+                "Actual Total Time": 46.686,
+                "Actual Rows": 15,
+                "Actual Loops": 1,
+                "Shared Hit Blocks": 1268,
+                "Shared Read Blocks": 98,
+                "Shared Dirtied Blocks": 0,
+                "Shared Written Blocks": 0,
+                "Local Hit Blocks": 0,
+                "Local Read Blocks": 0,
+                "Local Dirtied Blocks": 0,
+                "Local Written Blocks": 0,
+                "Temp Read Blocks": 0,
+                "Temp Written Blocks": 0
+              },
+              "Planning": {
+                "Shared Hit Blocks": 0,
+                "Shared Read Blocks": 0,
+                "Shared Dirtied Blocks": 0,
+                "Shared Written Blocks": 0,
+                "Local Hit Blocks": 0,
+                "Local Read Blocks": 0,
+                "Local Dirtied Blocks": 0,
+                "Local Written Blocks": 0,
+                "Temp Read Blocks": 0,
+                "Temp Written Blocks": 0
+              },
+              "Planning Time": 0.093,
+              "Triggers": [],
+              "Execution Time": 46.867
+            }
+          ]
+        }
+      ]
+    },
+    "due_body": {
+      "query": "SELECT w.entity,w.provider_id,w.field,w.attempts FROM (SELECT w.*,row_number() OVER(PARTITION BY w.provider_id,w.field ORDER BY w.next_eligible_at) turn FROM pipeline.work_items w WHERE w.lane='course_link_search' AND w.work_kind='search' AND w.stage IN('eligible','retry_wait','deferred') AND coalesce(w.next_eligible_at,now())<=now() AND w.entity<>'*lane' AND NOT security.work_lane_paused_v1('course_link_search') AND ('course_link_search'<>'ai_extraction' OR security.pipeline_num_v1('wc.ai_recovery_on',0)>=1)) w ORDER BY w.turn,w.next_eligible_at NULLS FIRST LIMIT 15",
+      "result": [
+        {
+          "QUERY PLAN": [
+            {
+              "Plan": {
+                "Node Type": "Limit",
+                "Parallel Aware": false,
+                "Async Capable": false,
+                "Startup Cost": 16,
+                "Total Cost": 16,
+                "Plan Rows": 1,
+                "Plan Width": 93,
+                "Actual Startup Time": 5.099,
+                "Actual Total Time": 5.105,
+                "Actual Rows": 15,
+                "Actual Loops": 1,
+                "Shared Hit Blocks": 251,
+                "Shared Read Blocks": 0,
+                "Shared Dirtied Blocks": 0,
+                "Shared Written Blocks": 0,
+                "Local Hit Blocks": 0,
+                "Local Read Blocks": 0,
+                "Local Dirtied Blocks": 0,
+                "Local Written Blocks": 0,
+                "Temp Read Blocks": 0,
+                "Temp Written Blocks": 0,
+                "Plans": [
+                  {
+                    "Node Type": "Sort",
+                    "Parent Relationship": "Outer",
+                    "Parallel Aware": false,
+                    "Async Capable": false,
+                    "Startup Cost": 16,
+                    "Total Cost": 16,
+                    "Plan Rows": 1,
+                    "Plan Width": 93,
+                    "Actual Startup Time": 5.098,
+                    "Actual Total Time": 5.101,
+                    "Actual Rows": 15,
+                    "Actual Loops": 1,
+                    "Sort Key": [
+                      "w.turn",
+                      "w.next_eligible_at NULLS FIRST"
+                    ],
+                    "Sort Method": "top-N heapsort",
+                    "Sort Space Used": 28,
+                    "Sort Space Type": "Memory",
+                    "Shared Hit Blocks": 251,
+                    "Shared Read Blocks": 0,
+                    "Shared Dirtied Blocks": 0,
+                    "Shared Written Blocks": 0,
+                    "Local Hit Blocks": 0,
+                    "Local Read Blocks": 0,
+                    "Local Dirtied Blocks": 0,
+                    "Local Written Blocks": 0,
+                    "Temp Read Blocks": 0,
+                    "Temp Written Blocks": 0,
+                    "Plans": [
+                      {
+                        "Node Type": "Subquery Scan",
+                        "Parent Relationship": "Outer",
+                        "Parallel Aware": false,
+                        "Async Capable": false,
+                        "Alias": "w",
+                        "Startup Cost": 15.95,
+                        "Total Cost": 15.99,
+                        "Plan Rows": 1,
+                        "Plan Width": 93,
+                        "Actual Startup Time": 3.431,
+                        "Actual Total Time": 4.426,
+                        "Actual Rows": 231,
+                        "Actual Loops": 1,
+                        "Shared Hit Blocks": 245,
+                        "Shared Read Blocks": 0,
+                        "Shared Dirtied Blocks": 0,
+                        "Shared Written Blocks": 0,
+                        "Local Hit Blocks": 0,
+                        "Local Read Blocks": 0,
+                        "Local Dirtied Blocks": 0,
+                        "Local Written Blocks": 0,
+                        "Temp Read Blocks": 0,
+                        "Temp Written Blocks": 0,
+                        "Plans": [
+                          {
+                            "Node Type": "WindowAgg",
+                            "Parent Relationship": "Subquery",
+                            "Parallel Aware": false,
+                            "Async Capable": false,
+                            "Startup Cost": 15.95,
+                            "Total Cost": 15.98,
+                            "Plan Rows": 1,
+                            "Plan Width": 677,
+                            "Actual Startup Time": 3.429,
+                            "Actual Total Time": 4.352,
+                            "Actual Rows": 231,
+                            "Actual Loops": 1,
+                            "Shared Hit Blocks": 245,
+                            "Shared Read Blocks": 0,
+                            "Shared Dirtied Blocks": 0,
+                            "Shared Written Blocks": 0,
+                            "Local Hit Blocks": 0,
+                            "Local Read Blocks": 0,
+                            "Local Dirtied Blocks": 0,
+                            "Local Written Blocks": 0,
+                            "Temp Read Blocks": 0,
+                            "Temp Written Blocks": 0,
+                            "Plans": [
+                              {
+                                "Node Type": "Sort",
+                                "Parent Relationship": "Outer",
+                                "Parallel Aware": false,
+                                "Async Capable": false,
+                                "Startup Cost": 15.95,
+                                "Total Cost": 15.96,
+                                "Plan Rows": 1,
+                                "Plan Width": 85,
+                                "Actual Startup Time": 3.416,
+                                "Actual Total Time": 3.444,
+                                "Actual Rows": 231,
+                                "Actual Loops": 1,
+                                "Sort Key": [
+                                  "w_1.provider_id",
+                                  "w_1.field",
+                                  "w_1.next_eligible_at"
+                                ],
+                                "Sort Method": "quicksort",
+                                "Sort Space Used": 44,
+                                "Sort Space Type": "Memory",
+                                "Shared Hit Blocks": 245,
+                                "Shared Read Blocks": 0,
+                                "Shared Dirtied Blocks": 0,
+                                "Shared Written Blocks": 0,
+                                "Local Hit Blocks": 0,
+                                "Local Read Blocks": 0,
+                                "Local Dirtied Blocks": 0,
+                                "Local Written Blocks": 0,
+                                "Temp Read Blocks": 0,
+                                "Temp Written Blocks": 0,
+                                "Plans": [
+                                  {
+                                    "Node Type": "Result",
+                                    "Parent Relationship": "Outer",
+                                    "Parallel Aware": false,
+                                    "Async Capable": false,
+                                    "Startup Cost": 0.41,
+                                    "Total Cost": 15.94,
+                                    "Plan Rows": 1,
+                                    "Plan Width": 85,
+                                    "Actual Startup Time": 1.401,
+                                    "Actual Total Time": 2.831,
+                                    "Actual Rows": 231,
+                                    "Actual Loops": 1,
+                                    "One-Time Filter": "(NOT security.work_lane_paused_v1('course_link_search'::text))",
+                                    "Shared Hit Blocks": 239,
+                                    "Shared Read Blocks": 0,
+                                    "Shared Dirtied Blocks": 0,
+                                    "Shared Written Blocks": 0,
+                                    "Local Hit Blocks": 0,
+                                    "Local Read Blocks": 0,
+                                    "Local Dirtied Blocks": 0,
+                                    "Local Written Blocks": 0,
+                                    "Temp Read Blocks": 0,
+                                    "Temp Written Blocks": 0,
+                                    "Plans": [
+                                      {
+                                        "Node Type": "Index Scan",
+                                        "Parent Relationship": "Outer",
+                                        "Parallel Aware": false,
+                                        "Async Capable": false,
+                                        "Scan Direction": "Forward",
+                                        "Index Name": "work_items_lane_entity_work_kind_key",
+                                        "Relation Name": "work_items",
+                                        "Alias": "w_1",
+                                        "Startup Cost": 0.41,
+                                        "Total Cost": 15.94,
+                                        "Plan Rows": 1,
+                                        "Plan Width": 85,
+                                        "Actual Startup Time": 0.033,
+                                        "Actual Total Time": 1.416,
+                                        "Actual Rows": 231,
+                                        "Actual Loops": 1,
+                                        "Index Cond": "((lane = 'course_link_search'::text) AND (work_kind = 'search'::text))",
+                                        "Rows Removed by Index Recheck": 0,
+                                        "Filter": "((entity <> '*lane'::text) AND (stage = ANY ('{eligible,retry_wait,deferred}'::text[])) AND (COALESCE(next_eligible_at, now()) <= now()))",
+                                        "Rows Removed by Filter": 0,
+                                        "Shared Hit Blocks": 233,
+                                        "Shared Read Blocks": 0,
+                                        "Shared Dirtied Blocks": 0,
+                                        "Shared Written Blocks": 0,
+                                        "Local Hit Blocks": 0,
+                                        "Local Read Blocks": 0,
+                                        "Local Dirtied Blocks": 0,
+                                        "Local Written Blocks": 0,
+                                        "Temp Read Blocks": 0,
+                                        "Temp Written Blocks": 0
+                                      }
+                                    ]
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              "Planning": {
+                "Shared Hit Blocks": 294,
+                "Shared Read Blocks": 0,
+                "Shared Dirtied Blocks": 0,
+                "Shared Written Blocks": 0,
+                "Local Hit Blocks": 0,
+                "Local Read Blocks": 0,
+                "Local Dirtied Blocks": 0,
+                "Local Written Blocks": 0,
+                "Temp Read Blocks": 0,
+                "Temp Written Blocks": 0
+              },
+              "Planning Time": 2.386,
+              "Triggers": [],
+              "Execution Time": 5.347
+            }
+          ]
+        }
+      ]
+    },
+    "matching_retry_predicate": {
+      "query": "SELECT id FROM pipeline.work_items WHERE lane='course_link_search' AND stage IN('retry_wait','deferred') AND next_eligible_at<=now() ORDER BY next_eligible_at LIMIT 15",
+      "result": [
+        {
+          "QUERY PLAN": [
+            {
+              "Plan": {
+                "Node Type": "Limit",
+                "Parallel Aware": false,
+                "Async Capable": false,
+                "Startup Cost": 0.28,
+                "Total Cost": 3.59,
+                "Plan Rows": 2,
+                "Plan Width": 16,
+                "Actual Startup Time": 1.261,
+                "Actual Total Time": 1.262,
+                "Actual Rows": 0,
+                "Actual Loops": 1,
+                "Shared Hit Blocks": 0,
+                "Shared Read Blocks": 2,
+                "Shared Dirtied Blocks": 0,
+                "Shared Written Blocks": 0,
+                "Local Hit Blocks": 0,
+                "Local Read Blocks": 0,
+                "Local Dirtied Blocks": 0,
+                "Local Written Blocks": 0,
+                "Temp Read Blocks": 0,
+                "Temp Written Blocks": 0,
+                "Plans": [
+                  {
+                    "Node Type": "Index Scan",
+                    "Parent Relationship": "Outer",
+                    "Parallel Aware": false,
+                    "Async Capable": false,
+                    "Scan Direction": "Forward",
+                    "Index Name": "work_items_due_idx",
+                    "Relation Name": "work_items",
+                    "Alias": "work_items",
+                    "Startup Cost": 0.28,
+                    "Total Cost": 3.59,
+                    "Plan Rows": 2,
+                    "Plan Width": 16,
+                    "Actual Startup Time": 1.26,
+                    "Actual Total Time": 1.26,
+                    "Actual Rows": 0,
+                    "Actual Loops": 1,
+                    "Index Cond": "((lane = 'course_link_search'::text) AND (next_eligible_at <= now()))",
+                    "Rows Removed by Index Recheck": 0,
+                    "Shared Hit Blocks": 0,
+                    "Shared Read Blocks": 2,
+                    "Shared Dirtied Blocks": 0,
+                    "Shared Written Blocks": 0,
+                    "Local Hit Blocks": 0,
+                    "Local Read Blocks": 0,
+                    "Local Dirtied Blocks": 0,
+                    "Local Written Blocks": 0,
+                    "Temp Read Blocks": 0,
+                    "Temp Written Blocks": 0
+                  }
+                ]
+              },
+              "Planning": {
+                "Shared Hit Blocks": 292,
+                "Shared Read Blocks": 1,
+                "Shared Dirtied Blocks": 0,
+                "Shared Written Blocks": 0,
+                "Local Hit Blocks": 0,
+                "Local Read Blocks": 0,
+                "Local Dirtied Blocks": 0,
+                "Local Written Blocks": 0,
+                "Temp Read Blocks": 0,
+                "Temp Written Blocks": 0
+              },
+              "Planning Time": 1.517,
+              "Triggers": [],
+              "Execution Time": 1.331
+            }
+          ]
+        }
+      ]
+    },
+    "reaper_read_only": {
+      "query": "SELECT lane,entity,work_kind FROM pipeline.work_items WHERE stage='active' AND lease_until<now() ORDER BY lease_until LIMIT 16",
+      "result": [
+        {
+          "QUERY PLAN": [
+            {
+              "Plan": {
+                "Node Type": "Limit",
+                "Parallel Aware": false,
+                "Async Capable": false,
+                "Startup Cost": 2.33,
+                "Total Cost": 2.34,
+                "Plan Rows": 1,
+                "Plan Width": 76,
+                "Actual Startup Time": 0.046,
+                "Actual Total Time": 0.046,
+                "Actual Rows": 0,
+                "Actual Loops": 1,
+                "Shared Hit Blocks": 4,
+                "Shared Read Blocks": 0,
+                "Shared Dirtied Blocks": 0,
+                "Shared Written Blocks": 0,
+                "Local Hit Blocks": 0,
+                "Local Read Blocks": 0,
+                "Local Dirtied Blocks": 0,
+                "Local Written Blocks": 0,
+                "Temp Read Blocks": 0,
+                "Temp Written Blocks": 0,
+                "Plans": [
+                  {
+                    "Node Type": "Sort",
+                    "Parent Relationship": "Outer",
+                    "Parallel Aware": false,
+                    "Async Capable": false,
+                    "Startup Cost": 2.33,
+                    "Total Cost": 2.34,
+                    "Plan Rows": 1,
+                    "Plan Width": 76,
+                    "Actual Startup Time": 0.045,
+                    "Actual Total Time": 0.045,
+                    "Actual Rows": 0,
+                    "Actual Loops": 1,
+                    "Sort Key": [
+                      "lease_until"
+                    ],
+                    "Sort Method": "quicksort",
+                    "Sort Space Used": 25,
+                    "Sort Space Type": "Memory",
+                    "Shared Hit Blocks": 4,
+                    "Shared Read Blocks": 0,
+                    "Shared Dirtied Blocks": 0,
+                    "Shared Written Blocks": 0,
+                    "Local Hit Blocks": 0,
+                    "Local Read Blocks": 0,
+                    "Local Dirtied Blocks": 0,
+                    "Local Written Blocks": 0,
+                    "Temp Read Blocks": 0,
+                    "Temp Written Blocks": 0,
+                    "Plans": [
+                      {
+                        "Node Type": "Index Scan",
+                        "Parent Relationship": "Outer",
+                        "Parallel Aware": false,
+                        "Async Capable": false,
+                        "Scan Direction": "Forward",
+                        "Index Name": "work_items_active_idx",
+                        "Relation Name": "work_items",
+                        "Alias": "work_items",
+                        "Startup Cost": 0.13,
+                        "Total Cost": 2.32,
+                        "Plan Rows": 1,
+                        "Plan Width": 76,
+                        "Actual Startup Time": 0.004,
+                        "Actual Total Time": 0.004,
+                        "Actual Rows": 0,
+                        "Actual Loops": 1,
+                        "Index Cond": "(lease_until < now())",
+                        "Rows Removed by Index Recheck": 0,
+                        "Shared Hit Blocks": 1,
+                        "Shared Read Blocks": 0,
+                        "Shared Dirtied Blocks": 0,
+                        "Shared Written Blocks": 0,
+                        "Local Hit Blocks": 0,
+                        "Local Read Blocks": 0,
+                        "Local Dirtied Blocks": 0,
+                        "Local Written Blocks": 0,
+                        "Temp Read Blocks": 0,
+                        "Temp Written Blocks": 0
+                      }
+                    ]
+                  }
+                ]
+              },
+              "Planning": {
+                "Shared Hit Blocks": 257,
+                "Shared Read Blocks": 13,
+                "Shared Dirtied Blocks": 0,
+                "Shared Written Blocks": 0,
+                "Local Hit Blocks": 0,
+                "Local Read Blocks": 0,
+                "Local Dirtied Blocks": 0,
+                "Local Written Blocks": 0,
+                "Temp Read Blocks": 0,
+                "Temp Written Blocks": 0
+              },
+              "Planning Time": 5.502,
+              "Triggers": [],
+              "Execution Time": 0.166
+            }
+          ]
+        }
+      ]
+    }
+  },
+  "context": {
+    "project": "coursefinder_Pilot",
+    "project_id": "fxcwkweaxjtknorudmwp",
+    "admin_main": "937554c277da19af42680718d5868950f307a695",
+    "pilot_main": "67bbd33b8bbd8b074c37decfd6087ba8c5561458",
+    "runtime_cases": "0/25 executed against an integrated Master Delta build; proposed objects absent",
+    "scope": "Read-only; EXPLAIN ANALYZE only on vetted pure SELECT paths; no claim/dispatch/worker call, DDL or DML."
+  },
+  "work_item_indexes": [
+    {
+      "name": "work_items_due_idx",
+      "keys": [
+        "lane",
+        "next_eligible_at"
+      ],
+      "predicate": "stage IN ('retry_wait','deferred')"
+    },
+    {
+      "name": "work_items_active_idx",
+      "keys": [
+        "lane",
+        "lease_until"
+      ],
+      "predicate": "stage = 'active'"
+    }
+  ],
+  "publication_preflight": {
+    "at_utc": "2026-12-02T00:21:41.881714+00:00",
+    "live_head": "20261211004000",
+    "admin_main": "937554c277da19af42680718d5868950f307a695",
+    "backend_reservation": "s1533 / 20261211007000",
+    "preserved_claims": [
+      "s1530 / 20261211003000",
+      "s1531 / 20261211004000",
+      "s1532 IQ-00676 / 20261211005000",
+      "D9 / 20261211006000"
+    ],
+    "integrated_cases_executed": 0
+  }
+}

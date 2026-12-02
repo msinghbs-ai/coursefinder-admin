@@ -4,7 +4,7 @@
 
 **Verdict:** viable with the contracts below; the earlier RFC is not sufficient evidence of implementation readiness. This document is the normative backend addendum to [RFC-0001](RFC-0001-v7-gdam-onboarding-burst.md), not another planner, queue or programme register. It does not assess Portal or Admin presentation. The v6.0 accepted baseline and v7.0 target remain unchanged; v7.1 is a proposed refinement until production acceptance.
 
-**Claims:** parent `s1530 / 20261211003000` is preserved. This backing-engine contract reserves **s1532 / 20261211005000**, subject to the central Master Plan claim and the final live/main/open-PR collision check. Proposed guard: `cf-247-s1532-master-delta-gap-governor-contract.spec.mjs`. Final prepublication reconciliation caught S1-Build’s Portal fast-search claim s1531 / 20261211004000 (Pilot #1859, Admin #1518); it is preserved. s1532 / 20261211005000 is the next free contract reservation above that claim. These are reservations, not an implemented spec or applied migration. No migration SQL is added by this design package.
+**Claims (research reconciliation, 2 Dec 2026):** parent `s1530 / 20261211003000` is preserved. Backend reservation is now **s1533 / 20261211007000**, proposed guard `cf-247-s1533-master-delta-gap-governor-contract.spec.mjs`, pending S1-Build integration of Admin #1519. Main now assigns `s1532 / 20261211005000` to IQ-00676, and the held D9 branch claims `20261211006000`; both take precedence over this previously unmerged reservation. Portal `s1531 / 20261211004000` is preserved. Previous backend s1532 reservation is withdrawn; never run two migrations/specs under that ID. Recheck live/main/open claims before integration. These are design reservations, not an implemented spec or applied migration. No migration SQL is added by this package.
 
 ## 1. Audit evidence and findings
 
@@ -354,7 +354,7 @@ Publish each bounded public shard with immutable manifest/hash/generation. The a
 
 ## 10. Required validation, rollout and recovery
 
-All cases below are **required implementation evidence, not tests claimed to have run in this documentation audit**. Reuse central G1/G2/G3/G4 guards; s1532 covers the new contract, not duplicate assertions of those guards.
+All cases below are **required implementation evidence, not tests claimed to have run in this documentation audit**. Reuse central G1/G2/G3/G4 guards; s1533 covers the new contract, not duplicate assertions of those guards.
 
 | ID | Case | Required proof |
 |---|---|---|
@@ -392,18 +392,18 @@ Acceptance requires correct source→record→admit→publish→consumer lineage
 
 ## 11. Canonical records and Plane mapping
 
-Canonical contract is this file, linked from RFC-0001, the [Master Plan](../CONTINUOUS-DELIVERY-MASTER-PLAN.md), [Operating Model](../AGENT-OPERATING-MODEL.md) and [Execution Register](../STUDYSEARCH-EXECUTION-REGISTER.md). Existing F-OPS.10–12 / F-OPS.13–21 retain programme acceptance; this is not a second plan or issue queue. The central s1532 claim and migration reservation are reconciled above the parent s1530, current main and live head immediately before publication.
+Canonical contract is this file, linked from RFC-0001, the [Master Plan](../CONTINUOUS-DELIVERY-MASTER-PLAN.md), [Operating Model](../AGENT-OPERATING-MODEL.md) and [Execution Register](../STUDYSEARCH-EXECUTION-REGISTER.md). Existing F-OPS.10–12 / F-OPS.13–21 retain programme acceptance; this is not a second plan or issue queue. The central s1533 claim and migration reservation are reconciled above the parent s1530, current main and live head immediately before publication.
 
 The user clarified that “SSCPA” means the existing **SSCF** project. Primary mapping is **SSCF-9** (pipeline autonomy); related existing boundaries are **SSCF-1** (expired producer access), **SSCF-2** (D9/G3 consumer hold), and **SSCF-10** (scholarship evidence/adjudication regression fixtures). Preserve existing ownership and states; do not create another architectural issue if SSCF-9 can hold the references.
 
 | Risk vector | Spec / design sections | Existing Plane mapping |
 |---|---|---|
-| Two-brain contention | s1532 C06/C07/C25; sections2/4/7 | SSCF-9 |
-| Country starvation / burst handover | s1532 C08–C10/C22/C23; section5 | SSCF-9 |
-| Adapter drift | s1532 C11/C12/C21; sections4/6 | SSCF-9; SSCF-1 access remains separate |
-| Zombies / timeout cliffs | s1532 C13–C16/C23; section7 | SSCF-9 |
-| Field manual locks | s1532 C17/C18; section8 | SSCF-9; SSCF-10 fixture evidence |
-| Consumer contract and v7 refresh | s1532 C24; section9 | SSCF-9; SSCF-2 protected hold |
+| Two-brain contention | s1533 C06/C07/C25; sections2/4/7 | SSCF-9 |
+| Country starvation / burst handover | s1533 C08–C10/C22/C23; section5 | SSCF-9 |
+| Adapter drift | s1533 C11/C12/C21; sections4/6 | SSCF-9; SSCF-1 access remains separate |
+| Zombies / timeout cliffs | s1533 C13–C16/C23; section7 | SSCF-9 |
+| Field manual locks | s1533 C17/C18; section8 | SSCF-9; SSCF-10 fixture evidence |
+| Consumer contract and v7 refresh | s1533 C24; section9 | SSCF-9; SSCF-2 protected hold |
 
 At initial audit access check, the available browser showed Plane's sign-in page; this is an authentication dependency, not a completed ticket update. The final Execution Register/M3 receipt must say whether an authenticated update/read-back actually succeeded. No guessed issue/account assignment or production-Done state is permitted.
 
@@ -419,3 +419,43 @@ At initial audit access check, the available browser showed Plane's sign-in page
 ## Independent design review receipt
 
 The independent backend architecture reviewer accepted this package for **design publication** after correction of empty-page cursor loss, capability-revocation races, scope identity, P3 service starvation, cost/operational phase coupling and publication-head CAS. Final token-deduplication and lock-order clarifications were incorporated. All 25 runtime/scale/concurrency cases remain specified but unexecuted; no implementation, performance or production acceptance is implied.
+
+## 13. Research qualification addendum — 2 December 2026
+
+This section adds implementation requirements from the targeted live verification. [Audit results and C01–C25 disposition](../nz-enrichment-brief/2026-12-02-master-delta-gap-controller-audit.md#targeted-research-and-live-verification--2-december-2026) and [machine-readable evidence](../nz-enrichment-brief/2026-12-02-master-delta-gap-controller-evidence.json) preserve the observations. Live head was `20261211004000`; the proposed Controller objects and any overload of `security.work_queue_v1` were absent. No integrated Controller case was run. Independent QA accepted the research addendum for publication with no blocking inaccuracies; S1's exact-head integration and runtime qualification remain required.
+
+### 13.1 Long-running workers: heartbeat availability is not write authority
+
+`FOR UPDATE SKIP LOCKED` protects selection during a short transaction; commit releases those row locks. It does not fence later network results. Claim/reclaim allocates a monotonically increasing generation under the shared resource lock; every heartbeat, report, canonical write and refresh acknowledgement checks the same claim/generation, scope and live capability. Heartbeats extend only the current, still-unexpired lease and are bounded by maximum lifetime. A paused worker never revives an expired or superseded claim.
+
+Run heartbeats through separate short database requests while awaiting network I/O. CPU-bound work must yield or move to a supported worker; an interval on a blocked event loop cannot renew a lease. Supabase background tasks can outlive the response only inside the host's CPU/wall-clock limits; neither a background timer nor `waitUntil` is durable recovery. An illustrative qualification case is a 90-second task with a 120-second lease and 20-second heartbeat, only if the actual host lifetime and configured soft/settlement deadlines allow it. These numbers are test parameters, not settings changes; the tighter existing 55-second chunk target still wins where applicable.
+
+After acquiring the resource row/mutex, read the database wall clock for the expiry/capability check. `now()` is fixed at transaction start, so an admission that waited on another lock must not use an old timestamp to revive an expired right. Recheck at the guarded admission point in the same transaction, then settle atomically. The documented ordering defines when a write is authorised; a later expiry does not retroactively undo an already serialised transaction. Never hold an ordinary transaction open through a 90-second API call. Lost heartbeat or ambiguous cancellation stops new calls; physical-running and uncertain-cost obligations remain as specified in section7.
+
+### 13.2 Index implication, dirty watermarks and the <2 ms target
+
+Use explicit stored ready/dirty state on the indexed ledger row. A partial index can depend only on that table's immutable expressions: no join to manual locks/capabilities and no `now()` in its predicate. Time belongs in an ordered due column and the query bound, with a separate indexed freshness-expiry path. Cached executable masks are selection hints; admission still checks authoritative field locks, fences and capability. Source events atomically OR dirty bits and advance input revision. A consumer clears only the revision it actually processed; a newer event or an earlier unacknowledged key remains pending. Coalesce noisy events by resource and revision, bound fan-out and backfill, use fixed lock ordering and monitor dead tuples/autovacuum because ready-state transitions update partial indexes.
+
+Claim WHERE clauses must imply the index predicate. Keep readiness constants literal where they define the partial index; parameterise lane/cursor/time values as appropriate. Qualification must exercise both custom and generic prepared plans used by the real caller; a parameterised state array can prevent a generic plan proving the required implication. `COALESCE(next_eligible_at, now())` and an extra `eligible` stage are not equivalent to the existing retry/deferred-only due index. An index scan may still visit every row in a lane before `WindowAgg` and Sort; a final LIMIT does not bound that work.
+
+For actual caller SQL capture `EXPLAIN (ANALYZE, BUFFERS, FORMAT JSON)`, exact role/config and inputs, rows examined/removed, sorts/windows, heap/buffer work, planning and execution separately. An outer Function Scan hides inner plans: inspect the vetted SELECT body or use an authorised nested-plan mechanism. Never ANALYZE a claim/report/dispatcher that writes or calls a vendor as a read-only measurement. The <2 ms goal is a qualification target for the defined bounded database selector, not a claim about RPC round-trip time. Prove populated/no-due/mostly-held distributions, backlog scaling and contention; an empty index read is insufficient. The sampled current RPC46.867 ms and body5.347 ms do not pass this target and are not percentile estimates.
+
+### 13.3 Scheduler exclusion, silence and retention
+
+pg_cron prevents overlapping runs of the same job ID, but distinct jobs/manual callers and asynchronously submitted workers need the existing shared exclusion/fencing contract. Use `pg_try_advisory_xact_lock` for a single transaction, returning a durable `skipped_overlap` reason when unavailable. Existing coverage/rollup procedures COMMIT between chunks, so a transaction lock would be released too soon. Preserve session exclusion across those chunks on their supported direct connection, with balanced unlock and termination recovery. Do not move a session-level lock onto a transaction-pooled RPC or acquire it repeatedly on a reused connection. Session locks survive rollback; no observed leaked lock is alleged by this audit.
+
+Expected schedules and pause/dispatcher mappings must come from the existing registry, not only `cron.job WHERE active`. Track last scheduled start, successful DB tick, worker receipt/heartbeat, durable progress and next expected occurrence separately. A deleted/disabled schedule produces no new failure row; a monitor that itself stops needs the existing independent health route and its own stale signal. Respect weekly/monthly schedules and intentional flags. Current health already checks active-job staleness, and queue watch distinguishes some paused/dispatched routes; extend their missing-job and monitor-liveness coverage rather than create another cron.
+
+At verification there were134 active jobs out of226, pg_cron1.6.4 in libpq mode, `cron.max_running_jobs=32`, `max_connections=120`, three superuser-reserved connections and `max_worker_processes=6`. Background-worker capacity is not the current cron execution limiter because that mode is off. Snapshot24 client backends is not a peak headroom guarantee. Bound concurrent DB calls plus application/admin/maintenance reserve; active schedule count is not concurrent execution count. Cron role postgres inherits120s statement timeout and no separate lock timeout; authenticated has8s, anon3s and authenticator8s statement/lock limits. Worker lifetime and individual recording requests need separate soft deadlines; definer roles do not by themselves establish an unlimited API envelope.
+
+`cron.job_run_details` does not prune itself. StudySearch already has active `housekeeping-daily` at16:47 UTC, a3-day retention setting and a bounded delete path; the manual retention catalogue still describes7 days and needs reconciliation. The sampled table had152,520 rows,45,885 runs/24h and about73.97 MB allocated; its oldest row was3.31 days old before the next daily sweep. This is not proof of failed housekeeping. Its only index was runid; repeated per-job scans should be replaced by a bounded shared aggregation/watermark, with `(jobid,start_time DESC)` and a time-pruning access path evaluated against write cost. Preserve per-job last-run evidence independently before pruning histories for weekly/monthly jobs. No purge, new index or schedule was executed.
+
+### 13.4 Crash-safe calls, global spend and retry identity
+
+Extend existing durable attempt/evidence/spend records instead of adding another work queue. Before any paid request, atomically check and reserve the worst-case charge across the applicable global, vendor, purpose, country and cohort buckets. Use fixed integer monetary units and an explicitly registered budget window. Admission of distinct requests and settlement use the same budget lock order. `actual + outstanding reservations + proposed <= cap` must hold across all callers; a scoped provider-description advisory lock does not serialize another lane's global budget check. The verified US$10 AI setting is daily, not an established US$10 lifetime budget. Global AI guards currently use UTC while Portal embedding selection uses Melbourne midnight; pick and test the intended common bucket semantics without silently resetting open reservations or increasing authority.
+
+Durably record the logical request ID, exact input/source/profile hash and reserved amount before the HTTP call. Keep the external idempotency key stable across retries of that same intent; record attempt and fencing generation separately. Same key with changed input is rejected. Vendor idempotency/deduplication must be documented for the actual endpoint and retention horizon. A local unique row cannot guarantee a vendor was not charged twice. If a crash occurs after remote acceptance but before response persistence and the vendor offers no idempotency or status lookup, retain `UNKNOWN` and its reservation; do not blindly issue the paid call again. Archive any late valid answer for replay under the current authorised fence. Persist response/usage/hash before canonical admission; settle spend exactly once under the request key, even if the stale worker cannot admit. Crash recovery after a durable answer reuses it without a new model call.
+
+The existing provider-description route does serialize reservations and refuses an uncertain reservation; the shared AI ceiling guard and embedding selector inspect recorded spend, not a verified atomic platform-wide reservation total. US$10 configured and zero reserved provider-description reads in one snapshot do not pass concurrent accounting case C10. Prove all spend-producing routes and their existing policy exceptions before asserting global hard enforcement.
+
+Use one retry owner with an absolute deadline/attempt budget; do not multiply SDK retries by dispatcher retries. For an eligible transient failure, full-jitter delay is `uniform(0, min(cap, base * 2^attempt))`, respecting Retry-After and the remaining job/lease budget. Persist `next_eligible_at`; do not sleep while holding a DB transaction or permit that should be released. Stable per-resource scheduled jitter can spread minute-boundary traffic. Deterministic source/identity/refusal/lock failures go to their exact existing holds; unknown paid outcomes go to reconciliation. Existing work backoff is exponential with a720-minute cap and no jitter in that shared helper; add jitter only through its governed owner, not ad-hoc timers.
