@@ -2311,3 +2311,18 @@ The Platform Admin reported that Settings › API usage shows `website_developer
     - The E13 pilot total (`aer.e13_recover_total_max`, 1,000) is almost used: about 996, with room 4 at 17:32. The 117 `e13_due` reads wait until it is raised, or are held as `e13_refused`.
     - 86 revalidation decisions.
     - Priority 5 is held.
+
+## 2 Dec 2026 20:05 AEDT — S1-Build: S2-Build s1485, s1486 and s1487 released (Platform Admin 19:25)
+
+- **S1-Build, 2 Dec 2026 20:05 AEDT: S2-Build's s1485, s1486 and s1487 live** (Pilot #1863, #1866, #1867; live head `20261212045000`).
+  - **Deploys:**
+    - #1863: Deploy on merge 46841953575 and Security gates 46841957112 passed.
+    - #1866 merged next.
+    - #1867 (rebased on main, CI green on head `640d8469`): Deploy on merge 46846478815 and Security gates 46846482025 passed.
+  - **Live read-back:**
+    - Setting `entry.open_audience_words` is present.
+    - `public.svc_aer_quote_drop_items_v1` exists.
+    - `website_v2_course('084256C')` serves `https://www.uts.edu.au/courses/master-of-information-technology?student=international&type=international`.
+    - Worker runs since 19:59 report `coverage-sweep-worker-v1.0.86`.
+  - **Safety:** manual locks 7,588; G3 functions 75; active cron 134.
+  - **Next (S2-Build):** the bounded s1485 replay of the refused set and the s1487 classifier run over the refused reads.

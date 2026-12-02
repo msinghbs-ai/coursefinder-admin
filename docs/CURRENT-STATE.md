@@ -407,6 +407,18 @@ s1402 (S2-Build, integrated by S1) puts the daily AER validation renewal on two 
     - Publication: the course is `unpublished` in both the catalogue and the search document. What the website returns follows the provider Published switch (G3 rule).
     - Page `22a05253` is the Bachelor page, so its 8 active rows on 0101951 (`9baedf50`) come from the right page. Its metadata `course_id` names the Diploma `de0e3d48`. Re-attribution is held under the Platform Admin's 11:33 instruction.
 
+- **S1-Build, 2 Dec 2026 20:05 AEDT: S2-Build's s1485, s1486 and s1487 live** (Pilot #1863, #1866, #1867; live head `20261212045000`).
+  - **Deploys:**
+    - #1863: Deploy on merge 46841953575 and Security gates 46841957112 passed.
+    - #1866 merged next.
+    - #1867 (rebased on main, CI green on head `640d8469`): Deploy on merge 46846478815 and Security gates 46846482025 passed.
+  - **Live read-back:**
+    - Setting `entry.open_audience_words` is present.
+    - `public.svc_aer_quote_drop_items_v1` exists.
+    - `website_v2_course('084256C')` serves `https://www.uts.edu.au/courses/master-of-information-technology?student=international&type=international`.
+    - Worker runs since 19:59 report `coverage-sweep-worker-v1.0.86`.
+  - **Safety:** manual locks 7,588; G3 functions 75; active cron 134.
+  - **Next (S2-Build):** the bounded s1485 replay of the refused set and the s1487 classifier run over the refused reads.
 - **S1-Build, 2 Dec 2026 19:45 AEDT: S2-Build's #1863 (s1485), #1866 (s1486) and #1867 (s1487) in release** (Platform Admin 19:25: "S2-build has to progress with the build").
   - **Order:** migration order (`20261212041000`, `043000`, `045000`), each merged before the next.
   - **#1867 release fix:** worker v1.0.86, covering the s1485 reader rules and the s1487 classifier mode; 29 spec pins; regenerated `ai-prompts.json`; AI call-path line references. CI shard 1 had failed on the stale prompt file and line references.
