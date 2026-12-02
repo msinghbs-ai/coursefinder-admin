@@ -1313,3 +1313,13 @@ The Platform Admin reported that Settings › API usage shows `website_developer
     - Guard: `svc_fee_ai_record` md5 `90a9bfb5…` before the replace.
   - **Tests:** `s1544` (narrowed to scope v2), `s1544b` and `s1545` added. Register regenerated: 1,315 specs, 5,706 tests.
   - **Live checks at 02:03:** cron 137 (none added). Locks 7,589. G3 75/48, no drift.
+
+- **S1-Build, 3 Dec 2026 02:25 AEDT: overnight build Track W. s1544b live; s1545 in release; s1546 (F8, year-aware fee enqueue) recorded.**
+  - **s1544b live:** Pilot #1879 merged at 02:18 (head `20261212070500`). Deploy on merge, Security gates and Deployed UAT passed. The next-year provider tuition scope (international) is now seeded as missing for international-open courses without it.
+  - **s1545:** Pilot #1880 opened at 02:24 (labels `live-dry-run`, `automerge`).
+  - **s1546 (F8, migration `20261212074000`, rehearsal md5 `74d4784e`):**
+    - Found (rolled-back probes, 02:11 and 02:20): the fee page scan skipped any course with an active provider_current_tuition row of any year, so a course with only an older-year fee was never read again. 6,553 courses hold only an older year. The reader queue holds no queued work (done 6,441, failed 16).
+    - Fix: only a fee for the next Melbourne year or later (or an undated fee) satisfies the course. The queue's own course and content check still stops the same stored page being read twice.
+    - Expected effect: 518 older-year courses have a bound page showing an international fee; 413 of those pages hold content not yet read, and are queued at up to `fees.course_pages_per_tick` (40) a tick once the change gate next rescans (within `fees.course_pages_recheck_minutes`, 30). The other 105 need a new capture (Track C).
+    - Guard: `fee_course_pages_enqueue_v1` md5 `a55128ad…` before the edit. Holds, Layer 4 pending, hidden providers and identity rules unchanged.
+  - **Tests:** `s1546` added.
