@@ -1412,3 +1412,15 @@ The Platform Admin reported that Settings › API usage shows `website_developer
     - P3 screens (Produced, Examined, top held reason and the chip on Scheduled jobs, Lane funnels and Data Delivery). The annotated mock-up comes first, in M3.
     - Then "Push now".
   - **AOM:** "S1-Build never waits on runs" recorded in `docs/platform/AGENT-OPERATING-MODEL.md`.
+
+- **S1-Build, 3 Dec 2026 09:30 AEDT: live-first change recorded and closed (s1553, in the s1552 PR #1889).**
+  - **Live-first change (emergency; Platform Admin direction 08:44, accepted 09:18):**
+    - At 09:05 `public.svc_provider_facts_search_next` was replaced by direct SQL. The calendar search wording came from a new setting `pipeline.central.calendar_search_query` = `("academic calendar {year}" OR "key dates {year}") site:{domain}`.
+    - md5 `4431a830e327c66a5a4ac50a8f39523b` → `26fd25dddaa6c8f3bfa948564a279a47`, logged in admin_control_events (target `pipeline.central.calendar_search_query`).
+    - The live md5 was read again at 09:16 and 09:22: `26fd25dd…`. This was a live-only drift.
+  - **Closure (s1553, migration `20261212088000`, rehearsal md5 `15f26262`; rehearsed together with s1552):**
+    - The wording is now the Firecrawl setting `calendar_search_query` (Settings › Toolsets & limits › Firecrawl › Find pages, beside `find_query`). It has a label and help text, and defaults to the wording live now.
+    - The function reads that setting. The post-check requires the live md5 to equal the repository definition (`178b4fdb5e3b31fb32379906ee8bdff5`).
+    - The direct-SQL pipeline setting is marked `retiring`, not deleted.
+  - **Rule (Platform Admin 09:18):** direct SQL is for runtime settings only; any future function change goes repository first.
+  - **Monitor ticket:** MT-20261203-0930-calendar-yield (pages read, real calendars, dated proposals; before 5 of 40; checked after two provider-facts runs).
