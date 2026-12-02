@@ -413,6 +413,18 @@ s1402 (S2-Build, integrated by S1) puts the daily AER validation renewal on two 
     - Publication: the course is `unpublished` in both the catalogue and the search document. What the website returns follows the provider Published switch (G3 rule).
     - Page `22a05253` is the Bachelor page, so its 8 active rows on 0101951 (`9baedf50`) come from the right page. Its metadata `course_id` names the Diploma `de0e3d48`. Re-attribution is held under the Platform Admin's 11:33 instruction.
 
+- **S1-Build, 3 Dec 2026 09:30 AEDT: live-first change recorded and closed (s1553, in the s1552 PR #1889).**
+  - **Live-first change (emergency; Platform Admin direction 08:44, accepted 09:18):**
+    - At 09:05 `public.svc_provider_facts_search_next` was replaced by direct SQL. The calendar search wording came from a new setting `pipeline.central.calendar_search_query` = `("academic calendar {year}" OR "key dates {year}") site:{domain}`.
+    - md5 `4431a830e327c66a5a4ac50a8f39523b` → `26fd25dddaa6c8f3bfa948564a279a47`, logged in admin_control_events (target `pipeline.central.calendar_search_query`).
+    - The live md5 was read again at 09:16 and 09:22: `26fd25dd…`. This was a live-only drift.
+  - **Closure (s1553, migration `20261212088000`, rehearsal md5 `15f26262`; rehearsed together with s1552):**
+    - The wording is now the Firecrawl setting `calendar_search_query` (Settings › Toolsets & limits › Firecrawl › Find pages, beside `find_query`). It has a label and help text, and defaults to the wording live now.
+    - The function reads that setting. The post-check requires the live md5 to equal the repository definition (`178b4fdb5e3b31fb32379906ee8bdff5`).
+    - The direct-SQL pipeline setting is marked `retiring`, not deleted.
+  - **Rule (Platform Admin 09:18):** direct SQL is for runtime settings only; any future function change goes repository first.
+  - **Monitor ticket:** MT-20261203-0930-calendar-yield (pages read, real calendars, dated proposals; before 5 of 40; checked after two provider-facts runs).
+
 - **S1-Build, 3 Dec 2026 09:10 AEDT: consolidated checkpoint. s1548, s1549 and s1551 live; D1 and the calendar query applied at runtime; s1552 and s1553 recorded; no-wait rule recorded in the AOM.**
   - **Live:**
     - s1551 (Pilot #1887, 07:44): calendar recovery opened as on-demand work.
