@@ -2275,3 +2275,39 @@ The Platform Admin reported that Settings › API usage shows `website_developer
     - Proposal rows record `parser = 'intake-offering-v1'` (column default); `svc_intake_evidence_record_v1` does not store the worker's `intake-offering-v1.1`. Label only, no effect on admission.
     - The runs table counts 43 Firecrawl credits; the vendor ledger counts 53 in the same window. The gap of 10 is not yet traced.
     - Ledger page-of-50 read p95 4.4 ms, over the 2 ms target (claim pick p95 0.15 ms and point read p95 0.05 ms meet it).
+
+## 2 Dec 2026 17:55 AEDT — S1-Build: AER gridlock v3 priorities 1, 4 and 6 live (s1536, s1537); verdict PASS
+
+- **S1-Build, 2 Dec 2026 17:55 AEDT: s1536 and s1537 live (Pilot #1864, #1865; head `20261211011000`). AER gridlock v3 priorities 1, 4 and 6: verdict PASS. The parts left belong to people or to other lanes.**
+  - **Release:** #1864 Deploy on merge 46821448141 and Security gates 46821450730 passed; #1865 Deploy 46825312852 and Security 46825316075 passed. Admin #1528 and #1529 merged and read back.
+  - **Run now (governed lane runs 17:03 and 17:32 AEDT, then scheduled run 752 at 17:13):**
+
+    | Check (AEDT) | Before | After | Result |
+    |---|---:|---:|---|
+    | Unlinked `active_rows_exist` items with no route (17:32) | 318 | 0 | PASS: 286 routed; 32 now have a request |
+    | E13 recovery requests, scheduled run (17:13) | 0 (run 749) | 36 (run 752) | PASS: 48 candidates, 12 held with reasons recorded, `silent` false |
+    | Stale `requested` replacement requests (17:01) | 113 | 0 | PASS: settled as refused through the D-R2 guard, one record at a time |
+    | Unresolved-identity courses that pass AER title identity (17:50 rebuild) | 35 | 0 | PASS: 33 `excluded` (hidden or not AER-eligible provider), 2 `source_unreadable` (failed read). None can be read until the provider policy changes |
+    | Title-bound courses failing both identity checks, listed for a person (17:03) | 84 at 15:45 | 86 (NZ 80, AU 6) | BLOCKED on a person: no decision recorded yet, no withdrawal |
+    | Open no_source findings still saying "needs D-A1" or asking for a Platform Admin decision (17:42) | 1,271 | 0 | PASS |
+    | Alerts | none | 2 queue-watch rows | PASS: E13 alert opened 17:04 on the old silent run 751 and resolved 17:19 after run 752; none delivered |
+
+  - **Routes of the 286 still unlinked (17:32):** `e13_due` 117, `manual_lock` 98, `waits_for_person` 61, `ready_for_review` 5, `person_decides_rows` 3, `no_stored_copy` 2.
+  - **Outcomes of the 36 E13 requests (17:52, failures by reason):**
+    - 8 superseded (a new read waits in Layer 4).
+    - 15 refused: still drops a printed requirement.
+    - 3 refused: domestic rows stored for everyone.
+    - 3 refused: cut at the row limit.
+    - 1 refused: drops a printed requirement and stores domestic rows for everyone.
+    - 1 refused: page proof does not admit.
+    - 1 refused: states no requirement.
+    - 4 skipped (no proven course page); they settle as refused at the next run.
+    - The refusals are reader quality (priority 2, S2-Build).
+  - **No-source finding routes after s1537 (17:42):** `course_pages_read` 578, `nothing_stored` 354, `course_pages_unconfirmed` 323, `weak_page_only` 16. Only 354 providers truly have nothing stored, which matters for the priority 7 spend decision.
+  - **Report:** `public.admin_aer_gridlock_report_v1` returns the hourly snapshot (lane `aer-gridlock-report`). The live build takes 2 to 11 s, over the 8 s limit of a signed-in read.
+  - **Spend:** OpenRouter $74.0747 to $73.8904 between 17:00 and 17:45 AEDT ($0.18, all lanes; E13 estimate $0.10). Firecrawl 0. No paid discovery.
+  - **Safety (17:52):** manual locks 7,588; G3 functions 75; active cron 135; no new cron job (three lanes on the existing dispatcher); Layer 4 pending 1,997, none decided; 0 entry requirements withdrawn since deploy.
+  - **Open, for the Platform Admin:**
+    - The E13 pilot total (`aer.e13_recover_total_max`, 1,000) is almost used: about 996, with room 4 at 17:32. The 117 `e13_due` reads wait until it is raised, or are held as `e13_refused`.
+    - 86 revalidation decisions.
+    - Priority 5 is held.

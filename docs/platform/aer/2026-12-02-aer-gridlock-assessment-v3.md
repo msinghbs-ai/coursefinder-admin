@@ -245,3 +245,17 @@ Investigation snapshot **2 Dec 2026, 16:27–16:45 AEDT** (read-only); release f
 | 4b — the 84 | 86 at 16:42 AEDT (NZ 80, AU 6) | Listed one by one in `pipeline.aer_identity_revalidations` for a person; no withdrawal |
 | 4c — the 430 | 438 at 16:42 AEDT | Wording replaced in the no-source route and on the open findings; title-identity passes now count as matched |
 | 6 — the 113 | All 113 name a corrected read that failed after its last try (HTTP 403 key limit, output truncated, page too long, no answer); the settle step skipped failed reads | Failed reads settle as refused through the D-R2 guard, one record at a time; alerts on the queue watch for request age and silent E13 |
+
+### Live result (2 Dec 2026, 17:55 AEDT; s1536 and s1537)
+
+| Measure (AEDT) | Before | After |
+|---|---:|---:|
+| Unlinked `active_rows_exist` items with no route (17:32) | 318 | 0 (286 routed, 32 requested) |
+| E13 requests in the scheduled run (17:13, run 752) | 0 | 36 |
+| Replacement requests still `requested` (17:01) | 113 | 0 |
+| Unresolved courses passing AER title identity (17:50) | 35 | 0 (33 excluded by provider policy, 2 failed reads) |
+| Title-bound courses failing both checks, for a person (17:03) | 84 | 86 listed, 0 withdrawn |
+| Open no_source findings asking for a D-A1 decision (17:42) | 1,271 | 0 |
+
+The no-source routes after s1537 (17:42 AEDT) are `course_pages_read` 578, `nothing_stored` 354, `course_pages_unconfirmed` 323 and `weak_page_only` 16. The "nothing stored" group in the discovery table above (501 of the 940) is therefore smaller than it looked: many of those providers have matched course pages that have already been read. Re-derive the priority 7 spend scope from `nothing_stored` (354 at 17:42).
+
