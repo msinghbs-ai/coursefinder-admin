@@ -1170,3 +1170,25 @@ The Platform Admin reported that Settings › API usage shows `website_developer
 - **Not recoverable:** past v3 calls were never written, so the usage figures start from the deploy. The rate windows hold only about a day.
 
 **S1-RM-Design, 1 Dec 2026 20:40 AEDT: s1513 live and read back.** Pilot #1846 merged after admin #1500; Deploy on merge 46607799252 passed; live head `20261210140000`; `pipeline.api_request_log_v1` md5 `b82886f7` (as rehearsed, run 46606307781). The website's 20:30 AEDT sync was logged: 10 of 10 calls (`sync_delta` 1, `providers` 3, `scholarships` 3, `search` 3; all 200; every row has its request id), matching the rate window. Settings › API usage read (`security.api_usage_versions_v1`): `website_developer_v3` 10 calls in 24 h, 0 errors, p95 3,959 ms, last used 1 Dec 20:30:57 AEDT. G3 75/48.
+
+- **S1-Build, 2 Dec 2026 23:10 AEDT: capture-once retrofit. Containment proof done; R1+R2 (s1540) in release (Pilot #1874)** (Platform Admin prompt run 22:35 AEDT; record `docs/platform/2026-12-02-capture-once-retrofit.md`).
+  - **Baseline:** every job resumed at 21:58 (139 active cron jobs, 28 lanes). At 22:40 the Platform Admin chose to let the Firecrawl `find_page` task continue (1,757 of 5,215 pages done; 94 found).
+  - **Spend since 21:19:**
+    - Firecrawl: 1,625 calls, 1,716 credits (1,606 calls `find_page`). Today's total is 4,333 credits against the 4,000 daily budget.
+    - OpenRouter: about US$0.005.
+  - **Containment lever:** `svc_fc_spend` refuses every spend once `firecrawl.daily_budget_total = 0`, on-demand included, and Task manager runs stop at their next batch.
+    - Not held by it: the 27 Firecrawl Monitors (weekly cap 160 credits; next run Monday 03:17), and Adapter Studio capture and probe (person-clicked).
+    - The `course-link-search` database send is dormant (`send_via = worker`).
+  - **Tasks:** cancel the stuck provider fill task (Australian National Education Institute, since 06:45). The other 11 are acquisition, kept by the Platform Admin's decision.
+  - **R1+R2 (s1540, migration `20261212061000`, worker v1.0.87):**
+    - `pipeline.evidence_audience_signals` holds the detected signal per stored capture. `audience_proof` stays `unknown`, guarded so only a qualified recipe can set it.
+    - Lane `audience-stamp` runs on the existing dispatcher (no new cron): stored copies only, no fetch, no model, US$0.
+    - It is a keyed table rather than columns on `pipeline.evidence_artifacts`, because the rollup-scheduler's back-to-back reads stopped three rehearsals on the lock.
+    - Rolled-back rehearsal passed: 29,375 captures (AU 20,885, NZ 5,007, CA 3,483).
+  - **R4 first cut:** 6,788 active courses with no stored page (AU 4,876, NZ 1,537, CA 375). The first slice proposed for approval is the 1,776 bound pages with no stored copy, about 1,776 credits.
+  - **Blockers:**
+    - `HELD:PLATFORM_ADMIN_DECISION` 1 (containment lever)
+    - `HELD:BUDGET_GATE` 1 (R5 first slice)
+    - `HELD:LANE_AGREEMENT` 1 (R6 with S2-Build)
+    - `CANCEL_RECOMMENDED` 1 (stuck provider fill task)
+  - **Consumer API:** 75/48, no drift (22:26). s1540 touches no G3 object.
