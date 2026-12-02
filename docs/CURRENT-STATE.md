@@ -407,6 +407,54 @@ s1402 (S2-Build, integrated by S1) puts the daily AER validation renewal on two 
     - Publication: the course is `unpublished` in both the catalogue and the search document. What the website returns follows the provider Published switch (G3 rule).
     - Page `22a05253` is the Bachelor page, so its 8 active rows on 0101951 (`9baedf50`) come from the right page. Its metadata `course_id` names the Diploma `de0e3d48`. Re-attribution is held under the Platform Admin's 11:33 instruction.
 
+- **S1-Build, 2 Dec 2026 21:55 AEDT: s1539 live (Pilot #1873, head `20261212051000`); s1538 lanes accepted.**
+  - **Release:** the aggregate `test-evidence` check first failed on an npm registry 404 (`rollup-4.69.3.tgz`) while every shard passed. The job was re-run unchanged and passed, then merged by the `automerge` label at 21:42 AEDT. Deploy on merge 46863950923, Security gates 46863955612 and Deployed UAT 46864290566 passed.
+  - **Live read-back (21:50):** `pipeline.resume_from_maintenance` md5 `4e07acb5…` returns `left_off_dispatched`. Manual locks: 7,588.
+  - **Resume:** a Platform Admin account resumed the pipeline at 21:19 AEDT (window `8f406bb1`, 132 jobs restored, 20.7 minutes paused). The `fee-reader` and `fid-det-sweep` cron rows stayed off, as amended at 21:16.
+  - **Acceptance (lanes, run 21:20 AEDT):** verdict PASS.
+    - `fee-reader` succeeded in 34.2 s (queued 0).
+    - `fid-det-sweep` succeeded in 1.2 s (sent 1).
+    - `mdg-reaper` succeeded in 18 ms (reaped 0). It stopped at its 10 ms database budget, as designed.
+    - Fence events: 0. Failures: 0.
+  - **Areas paused after the resume:** from 21:19:58 to 21:20:50 AEDT the Platform Admin's account paused 12 automation areas: Admission, Admission checks, Boost, Course descriptions, Course pages, English requirements, Enrichment, Fees, Layer 1 register, Layer 2 reading, Layer 4 and Scholarships. The three `coverage-lane-dispatch` jobs are off and 45 cron jobs are active. This was left as set. The lanes run again when the areas are resumed.
+  - **Pending:**
+    - Platform Admin acceptance of the Enrich fields mock-up: https://claude.ai/artifact/3Pu6ZA9QbYLLQHnZhcmw7H
+    - The paste file `PASTE-20261216-s1538-intake-legacy-retire.sql` is due on or after 16 Dec 2026.
+- **S1-Build, 2 Dec 2026 21:30 AEDT: s1538 live (Pilot #1872, head `20261212050000`); s1539 in release.**
+  - **Deploys:** Deploy on merge 46859285523 and Security gates 46859289527 passed.
+  - **Live read-back (21:16):**
+    - The `fee-reader` and `fid-det-sweep` cron rows are off; their lanes and `mdg-reaper` are registered live.
+    - Fee ledger: 45,545 rows.
+    - Fence events: 0.
+    - Manual locks: 7,588.
+    - `calendar-reread` register: retiring; `svc_calendar_reread_record`: active.
+  - **Maintenance pause in effect:** at 20:58:27 AEDT a Platform Admin account paused the pipeline ("testing DB load", window `8f406bb1`; 134 jobs off, 0 active cron rows at 21:16). Every lane, including the new ones, waits for the resume.
+  - **Found:** the pause's snapshot listed `fee-reader` and `fid-det-sweep` as on. `pipeline.resume_from_maintenance` would have switched them on again, and each job would have run twice (cron and lane).
+    - Both snapshot rows were marked left off at 21:16 (`admin_control_events`, area `maintenance`, action `snapshot_amend`).
+    - s1539 (migration `20261212051000`) makes resume leave off any job a live lane or rule dispatches. Its rolled-back rehearsal passed.
+  - **Pending:**
+    - The acceptance run of the lanes after the resume.
+    - Platform Admin acceptance of the Enrich fields mock-up: https://claude.ai/artifact/3Pu6ZA9QbYLLQHnZhcmw7H
+- **S1-Build, 2 Dec 2026 21:00 AEDT: intakes and fees review lodged; live retirement audit; s1538 in release** (Platform Admin prompt 20:12 AEDT).
+  - **Review:** `docs/platform/2026-12-02-intakes-fees-ondemand-workflow-review.md`.
+  - **Platform Admin answers (20:30):**
+    - fee-reader and fid-det-sweep: immediate cutover.
+    - Enrich fields: back end now; the screen after the mock-up is accepted.
+  - **Live audit (read-only, 20:15 to 20:35 AEDT):**
+    - `calendar-reread`: cron row off, never run, register active (drift).
+    - `fee-reader` and `fid-det-sweep`: every minute, 1,440 runs in 24 h each (8.3 s and 1.1 s on average).
+    - `provider-calendar-defaults`, `provider-calendar-intakes` and `lean-qualify`: off, no runs.
+    - `enrich-focus-refresh` (last 30 Nov), `gap-causes` (hourly) and both fee-document checks (last 2 Dec and 1 Dec): active and kept.
+    - No caller anywhere for `security.intake_dates_plan_v1`/`v2`, `public.svc_calendar_reread_next`, `security.calendar_default_intakes_apply_v1` or `security.semester_intake_apply_v1`.
+    - **`public.svc_calendar_reread_record` is live:** `svc_calendar_reread_record_v2` calls it, so it is kept and its register row is corrected.
+    - **Intake year model:** one dated offering per row; `intake_dates_apply_v1` never overwrites a year or date; history is in `pipeline.course_intake_date_events`. So a new year is a new row (decision 3, option A, already in place).
+  - **Rehearsal (rolled back, live head `20261212045000`):**
+    - Fee ledger: 45,545 rows (37,389 complete, 8,156 courses with no international fee, 4 locked).
+    - Fence self-test passed.
+    - Spend check: actual $0.77, reserved $0, cap $10.
+    - Reaper: 1.2 ms.
+    - Reason groups: intake dates `no_matching_commencement_period` 5,960 (349 behind a waiting course start rule); fee AI failures 12 `no_answer`, 3 `time_budget`, 1 `http_error`.
+  - **Paste file:** `docs/paste/PASTE-20261216-s1538-intake-legacy-retire.sql`, run on or after 16 Dec 2026.
 - **S1-Build, 2 Dec 2026 20:05 AEDT: S2-Build's s1485, s1486 and s1487 live** (Pilot #1863, #1866, #1867; live head `20261212045000`).
   - **Deploys:**
     - #1863: Deploy on merge 46841953575 and Security gates 46841957112 passed.
