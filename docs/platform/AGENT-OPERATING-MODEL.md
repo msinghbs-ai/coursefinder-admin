@@ -682,3 +682,21 @@ Parent s1530/20261211003000 is retained; s1533/20261211007000 was implemented in
 ### As-built Master Delta and missing-intakes release checkpoint — 2 Dec 2026 16:20 AEDT
 
 `PC-20261202-1620-S1533-S1535-RECONCILE` — [design §14](globaled-pim/MASTER-DELTA-GAP-CONTROLLER-DESIGN.md), [Admin #1527](https://github.com/msinghbs-ai/coursefinder-admin/pull/1527), Pilot #1861 / #1862. This is an implementation baseline, not new spending or activation authority. s1533 implements the intake completeness ledger, bounded selection, initially-OFF country capabilities, tokens, fences, shared manual-lock mutex, bounded reaper and 55s worker soft stop; s1534 supplies the existing-dispatcher missing-intake evidence queue, scoped classifier, dedicated course-start-rule proposals and stored-first probe; s1535 fixes permanent holds on refused paid searches, preserving the tier policy and next-Melbourne-day retry. The reaper, rollup and point claim measurements do not qualify all C01–C25 cases; 50-row page p95 remains over target. Record the 43/53 credit-accounting discrepancy, parser label discrepancy, stale Drive mirror and signed-in Admin UAT as open. The one Melbourne proposal 918c0116 needs Platform Admin judgement through Course start rules before guarded admission and canonical/consumer readback (5% Layer 4 audit sample). Retain S1-Build sole integration/release owner, generated TEST-REGISTER ownership, protected G3, Rule B/D11, manual locks, existing caps/cron and two unattended result-bearing cycle acceptance. No generic-calendar admission, blanket reset or new country activation. Portal 1440/412 px outcome is recorded in #1527 separately from Admin authenticated acceptance.
+
+## S1-Build never waits on runs (Platform Admin, 3 Dec 2026; PC-20261203-S1-NO-WAIT)
+
+Standing, effective 3 Dec 2026. Procedure: StudySearch Data Value Troubleshoot Playbook, section 8 (Monitor mode). Verdicts go to the S1-Monitor M3 document.
+
+- After a deploy or a settings change, S1-Build runs the bounded acceptance (governed Run Now on a small workload) and reads the result once, within 10 minutes.
+- If the outcome is not ready by then, it posts a monitor ticket in its own M3 document (Playbook §8.2 format) and moves straight to the next queued item.
+- S1-Build never sleeps, polls or waits for a scheduled run, a queue to drain, an hourly planner or a later verdict.
+- Runtime settings (limits, shares, flags, wording) are applied immediately and read back. They are not wrapped in a release that is then waited on. Where live code must change for a runtime change, the same code is committed as an idempotent migration in the next bundle, so the repository matches the live system.
+- S1-Build stops only for:
+  - a genuine decision;
+  - a safety or destructive step;
+  - spend beyond its authority;
+  - an external owner;
+  - an empty queue.
+- At every checkpoint S1-Build reads S1-Monitor. A FAIL goes to the top of its queue; a PASS closes the ticket.
+- Monitor chats only read, verify and report. They never deploy, merge, migrate, change settings or data, or open on-demand runs.
+- No hidden production automation: S1-Build does not create scheduled tasks for later production changes (single engineering channel). A future change is a monitor ticket with its due time; the Platform Admin decides it then.

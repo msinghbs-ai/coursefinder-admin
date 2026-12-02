@@ -413,6 +413,29 @@ s1402 (S2-Build, integrated by S1) puts the daily AER validation renewal on two 
     - Publication: the course is `unpublished` in both the catalogue and the search document. What the website returns follows the provider Published switch (G3 rule).
     - Page `22a05253` is the Bachelor page, so its 8 active rows on 0101951 (`9baedf50`) come from the right page. Its metadata `course_id` names the Diploma `de0e3d48`. Re-attribution is held under the Platform Admin's 11:33 instruction.
 
+- **S1-Build, 3 Dec 2026 09:10 AEDT: consolidated checkpoint. s1548, s1549 and s1551 live; D1 and the calendar query applied at runtime; s1552 and s1553 recorded; no-wait rule recorded in the AOM.**
+  - **Live:**
+    - s1551 (Pilot #1887, 07:44): calendar recovery opened as on-demand work.
+    - s1548 (Pilot #1888, migration renumbered `20261212084000`): adapter fee year from the page row, with a re-check instead of a silent replace.
+    - s1549 (Pilot #1884): worker v1.0.89, a row's own year note wins.
+    - #1883 and #1885 were closed, replaced by #1888.
+  - **Runtime changes by direct SQL (Platform Admin allowed), each read back and logged in admin_control_events:**
+    - **08:00, D1:** Firecrawl daily_budget_total 4,000 → 10,000; daily_share_central 1,000 → 3,000; daily_share_reads 1,200 → 3,000; daily_share_scholarships 1,500 → 2,000; ondemand_credits_per_day 2,000 → 4,000. Monitor verdict 08:30: PASS (calls resumed).
+    - **09:05:** the calendar search wording is the new setting `central.calendar_search_query` = `("academic calendar {year}" OR "key dates {year}") site:{domain}`. `svc_provider_facts_search_next` md5 `4431a830…` → `26fd25dd…`. The yield had been 5 of 40.
+  - **8 Dec revert:** the scheduled task that S1-Build created was deleted at the Platform Admin's direction (no hidden production automation). It is replaced by monitor ticket MT-20261203-0915-d1-end, due 8 Dec 12:04; the Platform Admin sets the pace after 8 Dec.
+  - **First intake verdict (08:32):** 6 dated intakes on 5 Conestoga courses (Rule B listed by rule at 07:37). Monitor verdict 08:30: confirmed.
+  - **s1552 (job productivity P1, P2 and P4; migration `20261212086000`, rehearsal md5 `d8699853`):**
+    - Result contract `pipeline.process_run_outcomes`: examined, produced, kind, held by reason, refused, failed, credits and USD. It reads the worker's HTTP answer for runs that only record a request id.
+    - Classes `pipeline.process_classes`: producer, guard or measurement.
+    - DR-19 zero-output flag after `process.zero_output_cycles` (2) runs, shown on Health as `process:zero_output:<code>`.
+    - Reader `admin_process_productivity_v1` and lane `process-outcomes` (every 5 minutes, dispatcher; no cron job).
+    - Rehearsal chips: Producing 7, Running with no output 9, Idle 38, Guard 7, Awaiting outcome 2.
+  - **s1553 (migration `20261212088000`, rehearsal md5 `1ebc2a1a`):** commits the 09:05 calendar query change so the repository matches the live system. It does nothing where the change is already live.
+  - **Next:**
+    - P3 screens (Produced, Examined, top held reason and the chip on Scheduled jobs, Lane funnels and Data Delivery). The annotated mock-up comes first, in M3.
+    - Then "Push now".
+  - **AOM:** "S1-Build never waits on runs" recorded in `docs/platform/AGENT-OPERATING-MODEL.md`.
+
 - **S1-Build, 3 Dec 2026 07:40 AEDT: s1550 live; s1551 (calendar recovery as on-demand work) recorded.**
   - **s1550 live:** Pilot #1886 merged at 07:18 (head `20261212080000`). Deploy on merge, Security gates and Deployed UAT passed. Read-back: 453 calendar searches queued; 3 seeded official pages; Rule B: 15 listed, 3 qualified.
   - **Found (rolled-back probe, 07:37):**
