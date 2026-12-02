@@ -4,6 +4,12 @@
 **02 Dec 2026 11:20 AEDT — targeted backend research/read-only verification (PC-20261202-BACKEND-RESEARCH-VERIFICATION).** Live PG17.6 head20261211004000,134 active cron/226,7,588 locks; Controller objects absent and0/25 integrated C01–C25 cases executed. Actual due RPC46.867ms; body5.347ms ranks231 rows for15, not <2ms qualified. Existing cron locks/health/pruner present; global recorded-spend guard does not certify atomic cross-lane reservations. IQ-00676 live recorded-only counter0 despite persisted embeddings; existing S1 s1532 fix not yet live. Backend reservation corrected to s1533/20261211007000 above IQ s1532/11005000 and held D9/11006000; prior unmerged backend s1532 claim withdrawn. Full evidence/research/QA in the existing dated audit and evidence JSON; S1 sole integration/release, no runtime writes or paid calls.
 
 **SS-Programme-Control backend architecture audit, 02 Dec 2026 08:22 AEDT (documentation only):** Master Delta & Gap Governor contract saved at `docs/platform/globaled-pim/MASTER-DELTA-GAP-CONTROLLER-DESIGN.md`; s1533/20261211007000 reserved after existing s1530/20261211003000. PG17.6 live head20261211002000;36/40 automatic plans at08:12:45. Current selection/fence/manual-lock contracts require implementation qualification; no runtime, migration, cron, spend or data changes. See Master Plan6.10 and Execution Register; S1-Build retains sole release.
+**S1-RM-Design, 2 Dec 2026 14:05 AEDT (Platform Admin 13:32, documents only, $0): intakes Step 1 v3 handed to S1-Build; undated-intakes scope and three reviews recorded.**
+- **Step 1 v3** (`docs/platform/intakes-absence-ladder/2026-12-02-step1-v3-vertical-slice-brief.md`): evidence-location queue, corrected absence classifier (`bool_or`/`bool_and` over every calendar row, sibling test first), view on `field_enrich_items`, governed summary read for the Admin UI, lease reaper with an attempts cap, live tier at claim, evidence-triggered release, and a 15-provider pilot (ANU, Sydney, Macquarie, Melbourne, Flinders, UTS, TAFE NSW, JCU, VU, WSU, Monash, Newcastle, Curtin, UNSW, Federation; 1,937 courses). New provider-policy kind `intake_offering`, decided by the Platform Admin. SQL compiled and exercised on a PostgreSQL 16 stub schema. Gates: 11,544 → 11,258 courses after 286 exclusions; queue 974 providers (785 queued, 189 blocked as 1-4-course AU providers).
+- **Undated intakes** (`.../2026-12-02-undated-intakes-scope.md`): 26,771 of 32,596 active intakes are month-only. Rule B (in-month) is safe; the next-start path stays off. Ready now: 115 dates for 3 qualified providers waiting for approval; 2,936 intakes wait on 36 calendar proposals (oldest 23 Oct). UTS, Adelaide, Flinders and Murdoch (1,167 candidate intakes) need a planner diagnosis first.
+- **Reviews:** Step 1 v1 and v2 (same folder); AER and scholarship gridlock assessment (`docs/platform/2026-12-02-aer-scholarship-gridlock-assessment-review.md`).
+- **Platform Admin decisions requested:** Rule B for Otago Polytechnic, Southern Cross and Conestoga; the 36 calendar proposals; AER machine replacement of existing entry rows (883 items); publishing scholarships with no stated value (about 370).
+- Live at 13:40 AEDT (read-only): manual locks 7,588; nothing written to production.
 
 **S1-Build (single engineering channel, PC-20261201-SINGLE-ENGINEERING-CHANNEL), 1 Dec 2026 06:50 AEDT: GDAM P0 producer access done; P0 bundle (s1493, s1494, s1495) in release.**
 - **Producer access:** the Platform Admin approved (05:5x, Admin #1293 comment 7288717918) and S1-Build issued on Producer access in his Chrome capability `f42d1c9f` for `s3-aer-chatgpt` (AU, the 17 providers of `AU-ALLOC-20261129`, domain `aer`, package prefix `s3-aer-au-rm1`, expires 2 Dec 06:06 AEDT, rotation from 1 Dec 18:06). The token was shown only on his screen. DOT waits for a ready package.
@@ -407,6 +413,275 @@ s1402 (S2-Build, integrated by S1) puts the daily AER validation renewal on two 
     - Publication: the course is `unpublished` in both the catalogue and the search document. What the website returns follows the provider Published switch (G3 rule).
     - Page `22a05253` is the Bachelor page, so its 8 active rows on 0101951 (`9baedf50`) come from the right page. Its metadata `course_id` names the Diploma `de0e3d48`. Re-attribution is held under the Platform Admin's 11:33 instruction.
 
+- **S1-Build, 3 Dec 2026 01:10 AEDT: overnight build Stage 0. s1542 live (acceptance BLOCKED: no eligible cohort); s1543 (one route per folded job; bounded audience-stamp pick) in release.**
+  - **s1542 live:** Pilot #1876 merged at 00:51 (head `20261212066000`). Deploy on merge, Security gates and Deployed UAT passed.
+    - Read-back at 01:00: the tick runs the new code (40 stuck re-reads woken, 0 holds released). Holds are `HELD:TIER_POLICY` 588, source policy narrow 189, resource_blocked 50.
+    - Re-reads waiting: 41, for lane `calendar-reread`'s first run at 01:41.
+    - Coverage model live: dated 3,408 / 36,163 (9.42%); checkpoint cohort 36,163.
+    - Cron 137. Locks 7,589. G3 75/48, no drift.
+  - **s1542 acceptance verdict: BLOCKED.** The date planner has no due work (0 of its next 2,000 candidates at 00:20), so no eligible cohort exists for a governed Run now. Eligible work appears when the re-read lane produces new dated calendars that are approved, or when the Platform Admin approves held calendars (decision list).
+  - **s1543 (migration `20261212068000`, rehearsal md5 `b27c3f26`):**
+    - Automations area and single resume refuse a job a live lane or admission rule carries.
+    - Lane `fold-guard` (every minute, existing dispatcher, no cron) switches off any such cron row from the other nine switch-on paths and records it. At rehearsal it would switch off none of the 137 active rows.
+    - Negative resume-path proof: fee-reader switched on inside a rolled-back block is switched off by the guard.
+    - `svc_audience_stamp_next_v1` takes its batch through an anti-join (three timeouts on the s1540 whole-set sort, M3 00:06).
+    - `tmp-fc-probe-20261202` is on the fixed retired list, for deletion by the Deploy edge functions workflow (Platform Admin exception 2 Dec 23:55).
+  - **Baseline (Stage 0, 00:45):**
+    - Firecrawl: 46,625 of 100,000 left (period ends 8 Dec 12:04 AEDT); burn about 2,900 credits an hour from the find_page run (HELD: pause it).
+    - AI: US$0.65 today against US$10.
+    - Storage: evidence 24.3 GB, adapter captures 7.95 GB.
+  - **Correction (assignment §4 I4):** `central.calendar_qualify_main_teaching` is 1, not 0. 135 calendar proposals (93 providers) are held by the rule with recorded reasons.
+- **S1-Build, 3 Dec 2026 01:35 AEDT: P0 intake recovery. s1541 live; s1542 (WP1 to WP3, WP5) in release** (decisions: `docs/platform/intakes-absence-ladder/2026-12-03-p0-intake-recovery-design-decisions.md`).
+  - **s1541 live:** Pilot #1875 merged at 00:03 (head `20261212064000`); Deploy on merge, Security gates and Deployed UAT passed.
+    - Read-back at 00:08: 137 active cron jobs. `fee-reader` and `fid-det-sweep` cron rows are off and marked retiring; their lanes ran at 00:07 and 00:08.
+    - Locks 7,589. G3 75/48, no drift.
+  - **WP0 correction:** the objects reported as live-only at 23:45 are defined in `supabase/migrations-archive/`. No live-only object was found. Their live definitions were not compared byte for byte with the archived files.
+  - **WP0 root cause:**
+    - The date planner is driven by each intake's inputs fingerprint. Over its next 2,000 candidates it returns 0 rows: no input has changed since 11:26 AEDT on 2 Dec.
+    - The fence is not the cause (0 events).
+    - Calendar qualification is on, with 135 intake calendar proposals (93 providers) held, each with a recorded reason.
+    - The stored re-read had no recurring route, and 40 re-reads were stuck at `sent_to_ai` from 13 Nov.
+  - **s1542 (migration `20261212066000`, rehearsal md5 `877ea83f`):**
+    - Lane `calendar-reread`: the retiring cron command byte for byte, hourly, change-gated by `svc_calendar_reread_next_v2`. No new cron.
+    - Stuck AI re-reads are read again from the stored copy.
+    - Evidence selector: intake calendars only, verified edition first, unchanged input skipped.
+    - `HELD:BUDGET_GATE` is typed: tier 2/3 becomes `HELD:TIER_POLICY`, released only when a stored calendar appears; tier 0/1 becomes a next-day retry. All 588 existing rows are reclassified with no state change.
+    - Coverage read model `security.intake_coverage_v1` and `public.admin_intake_coverage_v1`, with checkpoint cohort `p0-2026-12-02`.
+    - Self-tests INT-P0-03, 04, 06, 07, 08 and 10 passed in the rehearsal (rolled back).
+  - **Baseline (checkpoint `p0-2026-12-02`, 36,163 active AU/NZ/CA courses):**
+    - Any intake: 13,777 (38.10%).
+    - Dated: 3,408 (9.42%).
+    - Future-dated: 3,401 (9.40%).
+    - Intake rows: 32,169 active, 26,344 with no date.
+  - **DECISION REQUIRED:** the 135 held calendars. Recommended: review the 2027 and 2028 held calendars on Course start rules.
+  - **Next:**
+    - s1542 deploy and acceptance. Run now on an eligible cohort; BLOCKED if the planner still has no due work.
+    - Delivered-slice mock-up of Data Delivery › Intakes.
+- **S1-Build, 2 Dec 2026 23:45 AEDT: P0 intake recovery. WP0 live baseline done; s1541 (folded cron rows retiring) in release** (assignment issued 23:20 AEDT, lodged in `docs/platform/intakes-absence-ladder/`). Live reads were made through the rolled-back dry-run workflow (probe branch `s1-build-s1541-wp0-probe`, never merged).
+  - **a. Baseline:**
+    - Head `20261212061000`. G3 75/48, no drift. Manual locks 7,589. Layer 4 pending 1,976.
+    - Cron: 139 active against the 136 checkpoint.
+      - 2 are `fee-reader` and `fid-det-sweep`, folded into lanes by s1538 but switched on again by the Platform Admin's area resumes at about 21:58. `security.admin_automation_control_v1` skips only retiring or retired register rows (UR-07), and s1538 left both rows 'active'. They ran twice a minute (cron and lane).
+      - 3 are the self-pausing idle jobs (`boost-extract`, `coverage-read`, `coverage-read-2`).
+      - **s1541** marks both folded jobs retiring (replaced by their lanes) and switches them off: 139 to 137 (rehearsal md5 `efe68f0f`). Unschedule paste `PASTE-20261216-s1541-folded-cron-unschedule.sql`.
+  - **b. Live-only objects (governance gap, no migration in git):**
+    - `security.semester_intake_plan_v1(uuid)` (md5 `0941f2b7f4dc8a1ac3d6307159c16e1f`)
+    - `public.admin_automation_control` and `security.admin_automation_control_v1` (md5 `116a1ed69647c05c05223c273cb96684`)
+    - tables `pipeline.course_intake_date_events`, `pipeline.calendar_reread_state` and `pipeline.calendar_qualify_runs`
+    - The `calendar_extraction` handoff therefore names a live function, but `pipeline.intake_evidence_events` has never held a `calendar_extraction` event (1 event in total, a `blanket_rule`).
+  - **c. Fence effect (s1538):**
+    - `pipeline.mdg_fence_events` holds 0 events; there is no STALE_CLAIM.
+    - Filled date events stopped at 11:26 AEDT, ten hours before s1538. In the 48 hours to 23:30 AEDT: 187 filled, 3,576 skipped, 1,946 nothing new.
+    - `intake-dates-apply` and `coverage-admit-intakes` run live from the admission-rule-runner (hourly at :26, and every 10 minutes).
+    - Last 12 hours of skips: 113 "the course page names no study period of the calendar (month only)" and 35 "page not proved to be the course's own (E16)".
+    - Filled by rule in 48 hours: `calendar-v3` 137, `calendar-v3-nearest-start` 37, `page-date-v1` 12.
+  - **d. Calendar route:**
+    - No cron (`calendar-reread` off) and no lane: the stored re-read runs on demand only.
+    - Re-read states: read_by_ai 313, no_dates 146, sent_to_ai 40 (unchanged since 13 Nov, reader calendar-v2.4), dated_by_parser 29, waiting 1.
+    - `central.calendar_qualify_main_teaching` = 1 (on). `calendar_qualify_runs`: 91 runs, the last on 29 Nov at 19:35.
+    - `policy-auto-approve` runs live every 10 minutes (last: 12 refused, 0 approved).
+  - **e. Blocked `HELD:BUDGET_GATE`: 588 providers** (the audit read 572):
+    - 579 are tier 2 or 3 with no stored calendar or English source (tier 2: 175, tier 3: 404). This is tier policy, not budget.
+    - 8 have a stored calendar (tier 2: 1, tier 3: 7) and should have been read: a defect for WP2 and WP3.
+    - 1 has an English source only.
+    - Source policy narrow: 189. Queued resource_blocked: 59.
+  - **Coverage baseline (23:20):** 36,163 active courses and 3,408 dated, both matching the audit. Future-dated (3,401) and any intake (13,777) are the audit's figures; they were not re-read here.
+- **S1-Build, 2 Dec 2026 23:15 AEDT: s1540 live (Pilot #1874, head `20261212061000`, worker v1.0.87). Capture-once R1+R2 acceptance: PASS.**
+  - **Release:** admin #1538 merged first; #1874 merged at 23:08. Deploy on merge, Security gates and Deployed UAT passed.
+  - **Acceptance run (23:10 to 23:13):** lane `audience-stamp` succeeded. 292 captures stamped, 0 unreadable. Detector `audience-signals-s1298-v1`.
+  - **First report (23:12, 174 stamped):**
+    - AU: toggle 53, international 31, none 29, mixed 14, domestic 1.
+    - NZ: toggle 12, international 9, mixed 6, domestic 2.
+    - CA: international 6, mixed 5, toggle 4, none 2.
+    - Not yet stamped (counted as unknown): 29,198.
+    - Proof: `unknown` for all 29,372.
+  - **Rate:** about 120 copies a minute, so the 29,372 stored captures are stamped in about 4 hours. A run every 2 minutes overlaps the last one slightly; a repeat stamp writes the same result.
+  - **Consumer API:** 75/48, no drift (23:12).
+  - **Open:**
+    - Containment lever (Platform Admin).
+    - R5 first slice approval: 1,776 bound pages, about 1,776 credits.
+    - R3 recipes (after the stamp counts settle).
+    - R6 interface with S2-Build.
+    - Cancel the stuck provider fill task.
+- **S1-Build, 2 Dec 2026 23:10 AEDT: capture-once retrofit. Containment proof done; R1+R2 (s1540) in release (Pilot #1874)** (Platform Admin prompt run 22:35 AEDT; record `docs/platform/2026-12-02-capture-once-retrofit.md`).
+  - **Baseline:** every job resumed at 21:58 (139 active cron jobs, 28 lanes). At 22:40 the Platform Admin chose to let the Firecrawl `find_page` task continue (1,757 of 5,215 pages done; 94 found).
+  - **Spend since 21:19:**
+    - Firecrawl: 1,625 calls, 1,716 credits (1,606 calls `find_page`). Today's total is 4,333 credits against the 4,000 daily budget.
+    - OpenRouter: about US$0.005.
+  - **Containment lever:** `svc_fc_spend` refuses every spend once `firecrawl.daily_budget_total = 0`, on-demand included, and Task manager runs stop at their next batch.
+    - Not held by it: the 27 Firecrawl Monitors (weekly cap 160 credits; next run Monday 03:17), and Adapter Studio capture and probe (person-clicked).
+    - The `course-link-search` database send is dormant (`send_via = worker`).
+  - **Tasks:** cancel the stuck provider fill task (Australian National Education Institute, since 06:45). The other 11 are acquisition, kept by the Platform Admin's decision.
+  - **R1+R2 (s1540, migration `20261212061000`, worker v1.0.87):**
+    - `pipeline.evidence_audience_signals` holds the detected signal per stored capture. `audience_proof` stays `unknown`, guarded so only a qualified recipe can set it.
+    - Lane `audience-stamp` runs on the existing dispatcher (no new cron): stored copies only, no fetch, no model, US$0.
+    - It is a keyed table rather than columns on `pipeline.evidence_artifacts`, because the rollup-scheduler's back-to-back reads stopped three rehearsals on the lock.
+    - Rolled-back rehearsal passed: 29,375 captures (AU 20,885, NZ 5,007, CA 3,483).
+  - **R4 first cut:** 6,788 active courses with no stored page (AU 4,876, NZ 1,537, CA 375). The first slice proposed for approval is the 1,776 bound pages with no stored copy, about 1,776 credits.
+  - **Blockers:**
+    - `HELD:PLATFORM_ADMIN_DECISION` 1 (containment lever)
+    - `HELD:BUDGET_GATE` 1 (R5 first slice)
+    - `HELD:LANE_AGREEMENT` 1 (R6 with S2-Build)
+    - `CANCEL_RECOMMENDED` 1 (stuck provider fill task)
+  - **Consumer API:** 75/48, no drift (22:26). s1540 touches no G3 object.
+- **S1-Build, 2 Dec 2026 22:30 AEDT: S2-Build's s1488 to s1491 live (Pilot #1868, #1869, #1870, #1871; live head `20261212057000`), released at the Platform Admin's request (21:58) after every job was resumed.**
+  - **Order and runs:** each was merged by the `automerge` label in migration order. Deploy on merge, Security gates and Deployed UAT passed on each merge commit.
+    - #1868 merged 22:02.
+    - #1869 merged 22:12 (`20261212053000`).
+    - #1870 merged 22:17 (`20261212055000`).
+    - #1871 merged 22:22 (`20261212057000` and the worker).
+  - **Admin first:** S2-Build's register PR #1533 was merged before them. Its Execution Register conflict with the s1539 record was resolved by keeping both entries.
+  - **Live read-back (22:26):**
+    - Migrations `20261212053000`, `20261212055000` and `20261212057000` are applied.
+    - `coverage-sweep` version 418 (deployed 22:23) contains the s1491 non-requirement drop (`entryNonRequirementPatterns`, reason `not_requirement`).
+    - Consumer API: 75 functions, 48 relations, no drift.
+    - Active cron: 139.
+  - **Manual locks: 7,589.** The one new lock is a course `description` value lock the Platform Admin's account set at 22:08 AEDT (course `21cf707c`). None of these releases added a lock.
+  - **Notes:**
+    - #1871 changes the worker's course reader but keeps the version string `coverage-sweep-worker-v1.0.86`. Its effect can be traced by the new drop reason `not_requirement`.
+    - Spec number s1491 is used twice: S1-Build's ELR corrections (`20261207030000`, 30 Nov, no spec) and S2-Build's #1871. The file names differ, so nothing clashes.
+  - **Test register:** regenerated from `main` with the s1488 to s1491 specs (1,308 specs).
+  - **Next (S2-Build):** the s1485 replay and the s1487/s1488 classifier run. s1490 is held inactive until the Platform Admin switches it on.
+- **S1-Build, 2 Dec 2026 21:55 AEDT: s1539 live (Pilot #1873, head `20261212051000`); s1538 lanes accepted.**
+  - **Release:** the aggregate `test-evidence` check first failed on an npm registry 404 (`rollup-4.69.3.tgz`) while every shard passed. The job was re-run unchanged and passed, then merged by the `automerge` label at 21:42 AEDT. Deploy on merge 46863950923, Security gates 46863955612 and Deployed UAT 46864290566 passed.
+  - **Live read-back (21:50):** `pipeline.resume_from_maintenance` md5 `4e07acb5…` returns `left_off_dispatched`. Manual locks: 7,588.
+  - **Resume:** a Platform Admin account resumed the pipeline at 21:19 AEDT (window `8f406bb1`, 132 jobs restored, 20.7 minutes paused). The `fee-reader` and `fid-det-sweep` cron rows stayed off, as amended at 21:16.
+  - **Acceptance (lanes, run 21:20 AEDT):** verdict PASS.
+    - `fee-reader` succeeded in 34.2 s (queued 0).
+    - `fid-det-sweep` succeeded in 1.2 s (sent 1).
+    - `mdg-reaper` succeeded in 18 ms (reaped 0). It stopped at its 10 ms database budget, as designed.
+    - Fence events: 0. Failures: 0.
+  - **Areas paused after the resume:** from 21:19:58 to 21:20:50 AEDT the Platform Admin's account paused 12 automation areas: Admission, Admission checks, Boost, Course descriptions, Course pages, English requirements, Enrichment, Fees, Layer 1 register, Layer 2 reading, Layer 4 and Scholarships. The three `coverage-lane-dispatch` jobs are off and 45 cron jobs are active. This was left as set. The lanes run again when the areas are resumed.
+  - **Pending:**
+    - Platform Admin acceptance of the Enrich fields mock-up: https://claude.ai/artifact/3Pu6ZA9QbYLLQHnZhcmw7H
+    - The paste file `PASTE-20261216-s1538-intake-legacy-retire.sql` is due on or after 16 Dec 2026.
+- **S1-Build, 2 Dec 2026 21:30 AEDT: s1538 live (Pilot #1872, head `20261212050000`); s1539 in release.**
+  - **Deploys:** Deploy on merge 46859285523 and Security gates 46859289527 passed.
+  - **Live read-back (21:16):**
+    - The `fee-reader` and `fid-det-sweep` cron rows are off; their lanes and `mdg-reaper` are registered live.
+    - Fee ledger: 45,545 rows.
+    - Fence events: 0.
+    - Manual locks: 7,588.
+    - `calendar-reread` register: retiring; `svc_calendar_reread_record`: active.
+  - **Maintenance pause in effect:** at 20:58:27 AEDT a Platform Admin account paused the pipeline ("testing DB load", window `8f406bb1`; 134 jobs off, 0 active cron rows at 21:16). Every lane, including the new ones, waits for the resume.
+  - **Found:** the pause's snapshot listed `fee-reader` and `fid-det-sweep` as on. `pipeline.resume_from_maintenance` would have switched them on again, and each job would have run twice (cron and lane).
+    - Both snapshot rows were marked left off at 21:16 (`admin_control_events`, area `maintenance`, action `snapshot_amend`).
+    - s1539 (migration `20261212051000`) makes resume leave off any job a live lane or rule dispatches. Its rolled-back rehearsal passed.
+  - **Pending:**
+    - The acceptance run of the lanes after the resume.
+    - Platform Admin acceptance of the Enrich fields mock-up: https://claude.ai/artifact/3Pu6ZA9QbYLLQHnZhcmw7H
+- **S1-Build, 2 Dec 2026 21:00 AEDT: intakes and fees review lodged; live retirement audit; s1538 in release** (Platform Admin prompt 20:12 AEDT).
+  - **Review:** `docs/platform/2026-12-02-intakes-fees-ondemand-workflow-review.md`.
+  - **Platform Admin answers (20:30):**
+    - fee-reader and fid-det-sweep: immediate cutover.
+    - Enrich fields: back end now; the screen after the mock-up is accepted.
+  - **Live audit (read-only, 20:15 to 20:35 AEDT):**
+    - `calendar-reread`: cron row off, never run, register active (drift).
+    - `fee-reader` and `fid-det-sweep`: every minute, 1,440 runs in 24 h each (8.3 s and 1.1 s on average).
+    - `provider-calendar-defaults`, `provider-calendar-intakes` and `lean-qualify`: off, no runs.
+    - `enrich-focus-refresh` (last 30 Nov), `gap-causes` (hourly) and both fee-document checks (last 2 Dec and 1 Dec): active and kept.
+    - No caller anywhere for `security.intake_dates_plan_v1`/`v2`, `public.svc_calendar_reread_next`, `security.calendar_default_intakes_apply_v1` or `security.semester_intake_apply_v1`.
+    - **`public.svc_calendar_reread_record` is live:** `svc_calendar_reread_record_v2` calls it, so it is kept and its register row is corrected.
+    - **Intake year model:** one dated offering per row; `intake_dates_apply_v1` never overwrites a year or date; history is in `pipeline.course_intake_date_events`. So a new year is a new row (decision 3, option A, already in place).
+  - **Rehearsal (rolled back, live head `20261212045000`):**
+    - Fee ledger: 45,545 rows (37,389 complete, 8,156 courses with no international fee, 4 locked).
+    - Fence self-test passed.
+    - Spend check: actual $0.77, reserved $0, cap $10.
+    - Reaper: 1.2 ms.
+    - Reason groups: intake dates `no_matching_commencement_period` 5,960 (349 behind a waiting course start rule); fee AI failures 12 `no_answer`, 3 `time_budget`, 1 `http_error`.
+  - **Paste file:** `docs/paste/PASTE-20261216-s1538-intake-legacy-retire.sql`, run on or after 16 Dec 2026.
+- **S1-Build, 2 Dec 2026 20:05 AEDT: S2-Build's s1485, s1486 and s1487 live** (Pilot #1863, #1866, #1867; live head `20261212045000`).
+  - **Deploys:**
+    - #1863: Deploy on merge 46841953575 and Security gates 46841957112 passed.
+    - #1866 merged next.
+    - #1867 (rebased on main, CI green on head `640d8469`): Deploy on merge 46846478815 and Security gates 46846482025 passed.
+  - **Live read-back:**
+    - Setting `entry.open_audience_words` is present.
+    - `public.svc_aer_quote_drop_items_v1` exists.
+    - `website_v2_course('084256C')` serves `https://www.uts.edu.au/courses/master-of-information-technology?student=international&type=international`.
+    - Worker runs since 19:59 report `coverage-sweep-worker-v1.0.86`.
+  - **Safety:** manual locks 7,588; G3 functions 75; active cron 134.
+  - **Next (S2-Build):** the bounded s1485 replay of the refused set and the s1487 classifier run over the refused reads.
+- **S1-Build, 2 Dec 2026 19:45 AEDT: S2-Build's #1863 (s1485), #1866 (s1486) and #1867 (s1487) in release** (Platform Admin 19:25: "S2-build has to progress with the build").
+  - **Order:** migration order (`20261212041000`, `043000`, `045000`), each merged before the next.
+  - **#1867 release fix:** worker v1.0.86, covering the s1485 reader rules and the s1487 classifier mode; 29 spec pins; regenerated `ai-prompts.json`; AI call-path line references. CI shard 1 had failed on the stale prompt file and line references.
+  - **Checks:** pre-flight passes for all three above live head `20261211011000`. On the combined tree, the three new specs and the governance guards (s32, s42, s57, s120, s980, s616, AI models, website API v2, s1536, s1537) pass: 77 tests. Each PR had its own rolled-back rehearsal (46818928379, 46829709563, 46834965796).
+- **S1-Build, 2 Dec 2026 17:55 AEDT: s1536 and s1537 live (Pilot #1864, #1865; head `20261211011000`). AER gridlock v3 priorities 1, 4 and 6: verdict PASS. The parts left belong to people or to other lanes.**
+  - **Release:** #1864 Deploy on merge 46821448141 and Security gates 46821450730 passed; #1865 Deploy 46825312852 and Security 46825316075 passed. Admin #1528 and #1529 merged and read back.
+  - **Run now (governed lane runs 17:03 and 17:32 AEDT, then scheduled run 752 at 17:13):**
+
+    | Check (AEDT) | Before | After | Result |
+    |---|---:|---:|---|
+    | Unlinked `active_rows_exist` items with no route (17:32) | 318 | 0 | PASS: 286 routed; 32 now have a request |
+    | E13 recovery requests, scheduled run (17:13) | 0 (run 749) | 36 (run 752) | PASS: 48 candidates, 12 held with reasons recorded, `silent` false |
+    | Stale `requested` replacement requests (17:01) | 113 | 0 | PASS: settled as refused through the D-R2 guard, one record at a time |
+    | Unresolved-identity courses that pass AER title identity (17:50 rebuild) | 35 | 0 | PASS: 33 `excluded` (hidden or not AER-eligible provider), 2 `source_unreadable` (failed read). None can be read until the provider policy changes |
+    | Title-bound courses failing both identity checks, listed for a person (17:03) | 84 at 15:45 | 86 (NZ 80, AU 6) | BLOCKED on a person: no decision recorded yet, no withdrawal |
+    | Open no_source findings still saying "needs D-A1" or asking for a Platform Admin decision (17:42) | 1,271 | 0 | PASS |
+    | Alerts | none | 2 queue-watch rows | PASS: E13 alert opened 17:04 on the old silent run 751 and resolved 17:19 after run 752; none delivered |
+
+  - **Routes of the 286 still unlinked (17:32):** `e13_due` 117, `manual_lock` 98, `waits_for_person` 61, `ready_for_review` 5, `person_decides_rows` 3, `no_stored_copy` 2.
+  - **Outcomes of the 36 E13 requests (17:52, failures by reason):**
+    - 8 superseded (a new read waits in Layer 4).
+    - 15 refused: still drops a printed requirement.
+    - 3 refused: domestic rows stored for everyone.
+    - 3 refused: cut at the row limit.
+    - 1 refused: drops a printed requirement and stores domestic rows for everyone.
+    - 1 refused: page proof does not admit.
+    - 1 refused: states no requirement.
+    - 4 skipped (no proven course page); they settle as refused at the next run.
+    - The refusals are reader quality (priority 2, S2-Build).
+  - **No-source finding routes after s1537 (17:42):** `course_pages_read` 578, `nothing_stored` 354, `course_pages_unconfirmed` 323, `weak_page_only` 16. Only 354 providers truly have nothing stored, which matters for the priority 7 spend decision.
+  - **Report:** `public.admin_aer_gridlock_report_v1` returns the hourly snapshot (lane `aer-gridlock-report`). The live build takes 2 to 11 s, over the 8 s limit of a signed-in read.
+  - **Spend:** OpenRouter $74.0747 to $73.8904 between 17:00 and 17:45 AEDT ($0.18, all lanes; E13 estimate $0.10). Firecrawl 0. No paid discovery.
+  - **Safety (17:52):** manual locks 7,588; G3 functions 75; active cron 135; no new cron job (three lanes on the existing dispatcher); Layer 4 pending 1,997, none decided; 0 entry requirements withdrawn since deploy.
+  - **Open, for the Platform Admin:**
+    - The E13 pilot total (`aer.e13_recover_total_max`, 1,000) is almost used: about 996, with room 4 at 17:32. The 117 `e13_due` reads wait until it is raised, or are held as `e13_refused`.
+    - 86 revalidation decisions.
+    - Priority 5 is held.
+- **S1-Build, 2 Dec 2026 17:05 AEDT: AER gridlock v3 lodged; s1536 (priorities 1, 4 and 6) in release.** Assessment: `docs/platform/aer/2026-12-02-aer-gridlock-assessment-v3.md`. Priority 5 is held until S2-Build's reader fix.
+  - **Investigation (read-only, 16:27 to 16:45 AEDT):** the 815 `active_rows_exist` items reproduce (423 refused, 74 completed, 318 unlinked). Of the 318: 149 eligible for a corrected read but outside the E13 list written on 13 Nov; 98 manual lock on the course URL; 61 waiting for a person (course identity); 5 complete, waiting for review; 3 a person decides rows; 2 no stored copy. Run 749's 31 E13 candidates were all refused by the recovery rule (15 lock, 16 waiting for a person), unrecorded. The 113 stale requests all name a corrected read that failed after its last try; the settle step skipped failed reads. The 35 passing title identity were marked unresolved by the outcome register (30 hidden providers, 3 not AER-eligible, 2 read deterministically). Title-bound courses failing both checks: 86 (NZ 80, AU 6) at 16:42.
+  - **Rehearsal (rolled back, live head `20261211009000`):** 113 requests settled as refused (E13 pilot total 962 to 964); 318 routed (e13_due 149, manual_lock 98, waits_for_person 61, ready_for_review 5, person_decides_rows 3, no_stored_copy 2), unlinked without a route 0; revalidation 371 checked, 86 listed; E13 preview with every provider: 48 candidates, 36 asked (room 36), held reasons recorded.
+- **S1-Build, 2 Dec 2026 16:20 AEDT: s1535 live (Pilot #1862); missing intakes pilot run complete; §7.6 verdict BLOCKED on one Platform Admin decision.**
+  - **Release:** Deploy on merge 46812610418, Security gates 46812613338 and Deployed UAT 46812856036 passed. Live head `20261211009000`; worker `coverage-sweep-worker-v1.0.85`.
+  - **Pilot (15 providers, brief §7):** all 15 left `queued`. 1 `proposed` (The University of Melbourne), 14 `location_not_found` (revisit in `intake_evidence.revisit_days`). Evidence location: `apply_tab` 9, `provider_calendar` 5, `provider_direct` 1.
+    - The 8 pilot universities first probed at 15:50 AEDT ran before on-demand request `88632f63` opened, so stage B was refused (`credits_refused`). They were made due again at 16:00 (logged in `pipeline.admin_control_events`) and probed inside the request at 16:05.
+  - **Proposal `918c0116`:** "Direct applications from international students for undergraduate study are accepted for the start year (Semester 1/February) and mid-year (Semester 2/July) intakes". Source: study.unimelb.edu.au undergraduate international applications page; evidence `c2a517d4`; scope undergraduate, international; periods Semester 1 and Semester 2. It waits on the Platform Admin in Provider policies › Course start rules. Nothing is admitted until then.
+  - **Acceptance (brief §7.6):** Probe PASS; Spend PASS (53 Firecrawl units in the request window against a cap of 60; the runs table records 43, see below; AI $0); Proposals PASS (1); Admission and Read-back BLOCKED on the Platform Admin decision; Safety PASS (manual locks 7,588; G3 functions 75; active cron 136, no new cron job; Layer 4 pending 1,989, none decided by S1-Build).
+  - **Spend:** on-demand request `88632f63` closed 16:11 AEDT. Actual 53 Firecrawl units (search 26, scrape 27); credit left on plan 52,103 (52,129 before); OpenRouter $74.08, unchanged by this work. AI $0.
+  - **Failures and stalls by reason code (all runs since deploy):**
+
+    | Reason code | Outcome | Runs | Cause |
+    |---|---|---|---|
+    | `no_source` | `HELD:BUDGET_GATE` | 77 | Worker v1.0.84 before s1535: a refused spend ended tier 0/1 providers as budget-blocked. Fixed in s1535; all tier 0/1 requeued |
+    | `parser_miss` | `location_not_found` | 37 | Stored and fetched pages read; no statement with periods, levels and audience together (calendar tables such as UNSW and Federation name periods with no scope, so they are correctly not proposed) |
+    | `parser_miss` | `resource_blocked` | 24 | Stage A found nothing and paid search was refused: providers outside the on-demand request (scheduled lane held by toolset limits, correct) and the 8 early pilot runs |
+    | `no_source` | `resource_blocked` | 3 | No stored provider document; paid search refused (2 credits, 1 `target_list_refused`) |
+    | `zero_progress_stall` | `location_not_found` | 1 | The University of Newcastle: 0 documents read in its lease |
+    | `proposed` | `proposed` | 1 | Melbourne |
+
+  - **Queue now:** 685 queued, 58 queued `resource_blocked`, 39 done (38 `location_not_found`, 1 `proposed`), 1 leased, 189 blocked `source_policy_narrow`, 2 blocked `HELD:BUDGET_GATE` (University of Otago and Te Wānanga o Aotearoa, Firecrawl tier 2: held by the charter, correct).
+  - **Portal UAT (live, signed in, real data):** at 1440 px, 20 of 20 cards show the "Search relevance" caption under the percentage; with Student: India, 20 of 20 show the separate entry badge ("Entry rule published · India" or "Entry: check with provider · India"). At 412 px: 0 pill or badge overlaps with the title, no page overflow. Keyboard: `/` focuses search, Down then Enter opens Course details, Esc closes it.
+  - **Not done here:** Admin UAT of the Missing intakes card and Course start rules needs the Platform Admin's sign-in (the built-in browser is signed out; S1-Build does not enter passwords). The read `security.intakes_absence_summary_v1()` returns classes, queue, pilot, runs, events and credits live.
+  - **Found, not yet fixed (decision asked):**
+    - Proposal rows record `parser = 'intake-offering-v1'` (column default); `svc_intake_evidence_record_v1` does not store the worker's `intake-offering-v1.1`. Label only, no effect on admission.
+    - The runs table counts 43 Firecrawl credits; the vendor ledger counts 53 in the same window. The gap of 10 is not yet traced.
+    - Ledger page-of-50 read p95 4.4 ms, over the 2 ms target (claim pick p95 0.15 ms and point read p95 0.05 ms meet it).
+- **S1-Build, 2 Dec 2026 15:25 AEDT: s1533 and s1534 live (Pilot #1861); first live probe run; s1535 fixes in release.** Deploy on merge 46806429927 and Security gates 46806433132 passed; live head `20261211008000`; ledger 36,163; queue seeded; G3 75/48; locks 7,588; active cron 135. The probe lane ran at 15:00 and 15:03 (8 pilot providers, worker v1.0.84, 2 calls of 4): every stored document was read (4–6 each, about 2 s a provider, $0) and no scoped start statement was found; stage B was refused by `svc_fc_spend` (`credits_refused`) and the worker wrongly ended those providers as `HELD:BUDGET_GATE` (blocked). Three defects, fixed in **s1535** (`20261211009000`, rehearsal md5 a301ddd3, worker v1.0.85): a refused spend is `resource_blocked` (stays queued, retried next Melbourne day) and the 12 providers blocked by it are queued again; months are periods only beside an intake word ("may" and dates such as "1 January 2027" were read as periods); the probe reply counts `claimed`, so the ledger no longer counts done twice (items 8 for 4).
+- **S1-Build, 2 Dec 2026 14:45 AEDT: consolidated prompt (14:00) in release: s1533 + s1534 + worker v1.0.84 + Portal UI refinements (one Pilot release, Platform Admin "Both in one release").**
+  - **Reconciled before writing (read-only, live 14:05 to 14:20):** G1 11,544 courses / 1,049 providers ("does not state it"); exclusions 271 own active, 167 own filled, 286 either; after 11,258. G2 data elsewhere 6,422/304 → 6,150/297; G3 source unread 4,190/678 → 4,176/677; G4 true absence 932/67. G6 seed 785 queued (9,911 courses) / 189 blocked (415). G8 tiers: 0 = 54/2,641, 1 = 21/287, 2 = 242/3,317, 3 = 657/4,081. Undated active intakes 26,771 of 32,596. Search documents: 1,693 missing (brief 1,690), 13,100 changed after their document (brief 8,378: diff recorded, not forced). The "383/1,271 D9 cohort" has no definition in the repository; D9 itself is live (13:05 entry). Locks 7,588; G3 75/48; active cron 134.
+  - **s1533 (`20261211007000`, rehearsal md5 5f79fdd5):** Controller contract objects per design §§3–8; capability OFF everywhere (no qualified scope; no auto-enable); intakes ledger 36,163 rows (15 locked, 2,408 complete, 13,777 with a 30-day freshness due); reaper slice 1.1 ms; token bucket admitted 5 then refused 20 on tokens; queue envelope empty-safe with a signed cursor; manual-lock entity mutex trigger; `manual_lock_set` takes the mutex; rollup `tick_budget_seconds` 60 → 45 and `tick_finish_by_seconds` 100 → 75 (IQ-00609); `reading.worker_soft_stop_ms` 55,000 (fee_ai, provider_description, enrich_ai).
+  - **s1534 (`20261211008000`, rehearsal md5 dff67a82):** queue seeded 785 queued / 189 blocked; summary classes match the brief's G7 (data elsewhere 5,148/292, source unread 4,021/665, true absence 812/65, extraction refinement 1,979/387, source policy narrow 3,895/664 (brief 3,892/662), unclassified 5,101/811); the claim leases the pilot first (ANU, Sydney, Macquarie, Melbourne: tier 0, 5–6 stored documents each); a stale fence returns STALE_CLAIM. The summary classifies per provider (the briefed per-course view takes about 18 s, beyond the 8 s Admin limit) and gives the same classes; the tick counts eligible courses in one grouped pass (per-provider counts took 29 ms each).
+  - **Deviation recorded:** course start rules live in their own table `pipeline.intake_offering_proposals` with `public.admin_intake_offering_decide_v1`, not as a new kind of `provider_policy_proposals`: widening that kind check needs a constraint drop, which the deploy refuses (pre-flight rule). Provider policies gains a "Course start rules" view.
+  - **Worker v1.0.84:** mode `intake_evidence_probe` (stored documents first; Firecrawl search and at most two scrapes for tier 0/1 within 60 credits a day; no AI); soft stop.
+  - **Portal:** the round pill is labelled "Search relevance" and shows the search relevance only; the student country's entry evidence is its own badge ("Entry rule published · India" / "Entry: check with provider · Nepal"); at 412 px the pill never overlaps the title (spec s1527).
+- **S1-Build, 2 Dec 2026 13:05 AEDT: S1 addendum (P0/P1) outcomes; s1532 and D9 live.** Pilot #1860 (s1532) and #1709 (s1286, D9) merged; Deploy on merge 46787894966, Security gates 46787898401 and Deployed UAT 46788165268 passed. Live head `20261211006000`; G3 75/48; locks 7,588; active cron 137.
+  - **P0 D9:** live, 4ffaae1d resolves `course_general`, outcome `minimum_published` (GPA 2.0) for IN.
+  - **P1 IQ-00676:** live, `worker_call_work_v1` md5 `1ba881ca`; 283 embed ledger rows in 30 days, 18,598 items, none idle with work and none with recorded embeddings at 0 items (latest calls 10:10, 10:30, 11:31 AEDT: succeeded with 1, 4, 1). The controller closes the issue on its next clear verification (state verifying).
+  - **P1 s1523 UAT (signed in, built-in browser, live):** General proposal `96ac9479` (template b) and Personalised `d515bf43` (template a, given name Asha) saved and read back through `portal_proposal_save_v1` / `_get_v1`; the General row stores `given_name` null (`attnotnull` false). Both sheets at 1440 px and 412 px: 2 courses, 2 pages, the disclaimer footer on every page, real logos, "Prepared for Asha" only on the personalised sheet, no sideways scroll; the editor at 412 px shows General selected with no given-name field. The print rules (page breaks, rows kept whole) are in the live stylesheet; the browser's print dialog itself was not opened. The two UAT proposals stay in the Platform Admin's list (titled "UAT s1523"); nothing was deleted.
+  - **P1 IQ-00609:** closed by the controller (verified, passed). rollup-scheduler: 0 failed runs since the 03:17 AEDT time-out (data quality overview refresh); 0 failed targets in 48 h. One time-out a day has recurred on 30 Nov, 1 Dec and 2 Dec (regression count 4), with ticks of 85 to 100 s against the 120 s limit, so a regression remains possible.
+  - **P1 IQ-00355:** the issue is closed (planner healthy: hourly runs at 02:41 to 11:41 AEDT, no time-out). The 18 unresolved items are 18 enrichment plans (03:41 to 05:41 AEDT) whose "Find course pages" step is waiting for 253 queued course-page searches of their 18 providers; the lane finished 47 searches in 6 h (1 for these providers), and Firecrawl search is for target universities only, so most of these providers' searches do not run. Not closed: a decision on routing or budget for non-target providers is the Platform Admin's (Standing Charter item 2).
+- **S1-Build, 2 Dec 2026 11:25 AEDT: D9 (Pilot #1709, s1286) released.** The Platform Admin confirmed in session (about 11:00 AEDT) that the Wix and Zoho developers were told about `course_general`; the confirmation is on the migration's approval line. #1709 now carries `20261211006000` (resolver guard `df3fa577`, after s1387). Rehearsal 46772157557: 4ffaae1d (UHE 114616J) resolves `course_general`, outcome `minimum_published`, GPA 2.0 for IN; 6 of the 7 active UHE courses move from `contact_provider` (the 7th holds no general row). Developer guide v2 (Issue 7) rule row updated; Issue 8 (draft holds `course_general`) is for S1-API-Frontend-Delivery to issue.
 - **S1-Build, 2 Dec 2026 11:10 AEDT: S1 addendum (P0/P1 validation blockers) in progress; s1532 in release.**
   - **IQ-00676 root cause:** mode `portal_search_embed` answers `{batches, recorded, failed}` with no `items`; `security.worker_call_work_v1` never counted `recorded`, so every embedding call was ledgered as 0 items and `idle` (04:27:34 AEDT: recorded 2, failed 0, idle), and later calls were folded into that idle row. 30 days: 175 rows, 18,597 embeddings, all 0 items. **s1532** (`20261211005000`) counts a numeric `recorded` when there is no `items` and recounts those rows (rehearsal 46771615800: 18,597 items counted; the 50 rows left idle recorded nothing). Persisted embeddings read back: 34,471 course embeddings, 251 written in the last 6 h (last 10:30 AEDT), 0 failed jobs in 24 h.
   - **D9 (#1709, s1286):** reproduced live: 4ffaae1d (UHE 114616J, international "Bachelor degree GPA of 2", no country) resolves `contact_provider` for IN; all 7 active UHE courses do. The draft's resolver guard no longer matched (s1387 changed `entry_resolve_v1`, md5 now `df3fa577`); rebased as `20261211006000` on branch `s1-build-s1286-d9`. Approval is recorded (D9, 27 Nov); the merge waits for the Platform Admin's confirmation that the Wix/Zoho notice was sent.

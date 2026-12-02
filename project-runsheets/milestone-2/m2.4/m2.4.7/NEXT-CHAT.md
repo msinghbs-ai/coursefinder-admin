@@ -1170,3 +1170,119 @@ The Platform Admin reported that Settings › API usage shows `website_developer
 - **Not recoverable:** past v3 calls were never written, so the usage figures start from the deploy. The rate windows hold only about a day.
 
 **S1-RM-Design, 1 Dec 2026 20:40 AEDT: s1513 live and read back.** Pilot #1846 merged after admin #1500; Deploy on merge 46607799252 passed; live head `20261210140000`; `pipeline.api_request_log_v1` md5 `b82886f7` (as rehearsed, run 46606307781). The website's 20:30 AEDT sync was logged: 10 of 10 calls (`sync_delta` 1, `providers` 3, `scholarships` 3, `search` 3; all 200; every row has its request id), matching the rate window. Settings › API usage read (`security.api_usage_versions_v1`): `website_developer_v3` 10 calls in 24 h, 0 errors, p95 3,959 ms, last used 1 Dec 20:30:57 AEDT. G3 75/48.
+
+- **S1-Build, 2 Dec 2026 23:10 AEDT: capture-once retrofit. Containment proof done; R1+R2 (s1540) in release (Pilot #1874)** (Platform Admin prompt run 22:35 AEDT; record `docs/platform/2026-12-02-capture-once-retrofit.md`).
+  - **Baseline:** every job resumed at 21:58 (139 active cron jobs, 28 lanes). At 22:40 the Platform Admin chose to let the Firecrawl `find_page` task continue (1,757 of 5,215 pages done; 94 found).
+  - **Spend since 21:19:**
+    - Firecrawl: 1,625 calls, 1,716 credits (1,606 calls `find_page`). Today's total is 4,333 credits against the 4,000 daily budget.
+    - OpenRouter: about US$0.005.
+  - **Containment lever:** `svc_fc_spend` refuses every spend once `firecrawl.daily_budget_total = 0`, on-demand included, and Task manager runs stop at their next batch.
+    - Not held by it: the 27 Firecrawl Monitors (weekly cap 160 credits; next run Monday 03:17), and Adapter Studio capture and probe (person-clicked).
+    - The `course-link-search` database send is dormant (`send_via = worker`).
+  - **Tasks:** cancel the stuck provider fill task (Australian National Education Institute, since 06:45). The other 11 are acquisition, kept by the Platform Admin's decision.
+  - **R1+R2 (s1540, migration `20261212061000`, worker v1.0.87):**
+    - `pipeline.evidence_audience_signals` holds the detected signal per stored capture. `audience_proof` stays `unknown`, guarded so only a qualified recipe can set it.
+    - Lane `audience-stamp` runs on the existing dispatcher (no new cron): stored copies only, no fetch, no model, US$0.
+    - It is a keyed table rather than columns on `pipeline.evidence_artifacts`, because the rollup-scheduler's back-to-back reads stopped three rehearsals on the lock.
+    - Rolled-back rehearsal passed: 29,375 captures (AU 20,885, NZ 5,007, CA 3,483).
+  - **R4 first cut:** 6,788 active courses with no stored page (AU 4,876, NZ 1,537, CA 375). The first slice proposed for approval is the 1,776 bound pages with no stored copy, about 1,776 credits.
+  - **Blockers:**
+    - `HELD:PLATFORM_ADMIN_DECISION` 1 (containment lever)
+    - `HELD:BUDGET_GATE` 1 (R5 first slice)
+    - `HELD:LANE_AGREEMENT` 1 (R6 with S2-Build)
+    - `CANCEL_RECOMMENDED` 1 (stuck provider fill task)
+  - **Consumer API:** 75/48, no drift (22:26). s1540 touches no G3 object.
+
+- **S1-Build, 2 Dec 2026 23:15 AEDT: s1540 live (Pilot #1874, head `20261212061000`, worker v1.0.87). Capture-once R1+R2 acceptance: PASS.**
+  - **Release:** admin #1538 merged first; #1874 merged at 23:08. Deploy on merge, Security gates and Deployed UAT passed.
+  - **Acceptance run (23:10 to 23:13):** lane `audience-stamp` succeeded. 292 captures stamped, 0 unreadable. Detector `audience-signals-s1298-v1`.
+  - **First report (23:12, 174 stamped):**
+    - AU: toggle 53, international 31, none 29, mixed 14, domestic 1.
+    - NZ: toggle 12, international 9, mixed 6, domestic 2.
+    - CA: international 6, mixed 5, toggle 4, none 2.
+    - Not yet stamped (counted as unknown): 29,198.
+    - Proof: `unknown` for all 29,372.
+  - **Rate:** about 120 copies a minute, so the 29,372 stored captures are stamped in about 4 hours. A run every 2 minutes overlaps the last one slightly; a repeat stamp writes the same result.
+  - **Consumer API:** 75/48, no drift (23:12).
+  - **Open:**
+    - Containment lever (Platform Admin).
+    - R5 first slice approval: 1,776 bound pages, about 1,776 credits.
+    - R3 recipes (after the stamp counts settle).
+    - R6 interface with S2-Build.
+    - Cancel the stuck provider fill task.
+
+- **S1-Build, 2 Dec 2026 23:45 AEDT: P0 intake recovery. WP0 live baseline done; s1541 (folded cron rows retiring) in release** (assignment issued 23:20 AEDT, lodged in `docs/platform/intakes-absence-ladder/`). Live reads were made through the rolled-back dry-run workflow (probe branch `s1-build-s1541-wp0-probe`, never merged).
+  - **a. Baseline:**
+    - Head `20261212061000`. G3 75/48, no drift. Manual locks 7,589. Layer 4 pending 1,976.
+    - Cron: 139 active against the 136 checkpoint.
+      - 2 are `fee-reader` and `fid-det-sweep`, folded into lanes by s1538 but switched on again by the Platform Admin's area resumes at about 21:58. `security.admin_automation_control_v1` skips only retiring or retired register rows (UR-07), and s1538 left both rows 'active'. They ran twice a minute (cron and lane).
+      - 3 are the self-pausing idle jobs (`boost-extract`, `coverage-read`, `coverage-read-2`).
+      - **s1541** marks both folded jobs retiring (replaced by their lanes) and switches them off: 139 to 137 (rehearsal md5 `efe68f0f`). Unschedule paste `PASTE-20261216-s1541-folded-cron-unschedule.sql`.
+  - **b. Live-only objects (governance gap, no migration in git):**
+    - `security.semester_intake_plan_v1(uuid)` (md5 `0941f2b7f4dc8a1ac3d6307159c16e1f`)
+    - `public.admin_automation_control` and `security.admin_automation_control_v1` (md5 `116a1ed69647c05c05223c273cb96684`)
+    - tables `pipeline.course_intake_date_events`, `pipeline.calendar_reread_state` and `pipeline.calendar_qualify_runs`
+    - The `calendar_extraction` handoff therefore names a live function, but `pipeline.intake_evidence_events` has never held a `calendar_extraction` event (1 event in total, a `blanket_rule`).
+  - **c. Fence effect (s1538):**
+    - `pipeline.mdg_fence_events` holds 0 events; there is no STALE_CLAIM.
+    - Filled date events stopped at 11:26 AEDT, ten hours before s1538. In the 48 hours to 23:30 AEDT: 187 filled, 3,576 skipped, 1,946 nothing new.
+    - `intake-dates-apply` and `coverage-admit-intakes` run live from the admission-rule-runner (hourly at :26, and every 10 minutes).
+    - Last 12 hours of skips: 113 "the course page names no study period of the calendar (month only)" and 35 "page not proved to be the course's own (E16)".
+    - Filled by rule in 48 hours: `calendar-v3` 137, `calendar-v3-nearest-start` 37, `page-date-v1` 12.
+  - **d. Calendar route:**
+    - No cron (`calendar-reread` off) and no lane: the stored re-read runs on demand only.
+    - Re-read states: read_by_ai 313, no_dates 146, sent_to_ai 40 (unchanged since 13 Nov, reader calendar-v2.4), dated_by_parser 29, waiting 1.
+    - `central.calendar_qualify_main_teaching` = 1 (on). `calendar_qualify_runs`: 91 runs, the last on 29 Nov at 19:35.
+    - `policy-auto-approve` runs live every 10 minutes (last: 12 refused, 0 approved).
+  - **e. Blocked `HELD:BUDGET_GATE`: 588 providers** (the audit read 572):
+    - 579 are tier 2 or 3 with no stored calendar or English source (tier 2: 175, tier 3: 404). This is tier policy, not budget.
+    - 8 have a stored calendar (tier 2: 1, tier 3: 7) and should have been read: a defect for WP2 and WP3.
+    - 1 has an English source only.
+    - Source policy narrow: 189. Queued resource_blocked: 59.
+  - **Coverage baseline (23:20):** 36,163 active courses and 3,408 dated, both matching the audit. Future-dated (3,401) and any intake (13,777) are the audit's figures; they were not re-read here.
+
+- **S1-Build, 3 Dec 2026 01:35 AEDT: P0 intake recovery. s1541 live; s1542 (WP1 to WP3, WP5) in release** (decisions: `docs/platform/intakes-absence-ladder/2026-12-03-p0-intake-recovery-design-decisions.md`).
+  - **s1541 live:** Pilot #1875 merged at 00:03 (head `20261212064000`); Deploy on merge, Security gates and Deployed UAT passed.
+    - Read-back at 00:08: 137 active cron jobs. `fee-reader` and `fid-det-sweep` cron rows are off and marked retiring; their lanes ran at 00:07 and 00:08.
+    - Locks 7,589. G3 75/48, no drift.
+  - **WP0 correction:** the objects reported as live-only at 23:45 are defined in `supabase/migrations-archive/`. No live-only object was found. Their live definitions were not compared byte for byte with the archived files.
+  - **WP0 root cause:**
+    - The date planner is driven by each intake's inputs fingerprint. Over its next 2,000 candidates it returns 0 rows: no input has changed since 11:26 AEDT on 2 Dec.
+    - The fence is not the cause (0 events).
+    - Calendar qualification is on, with 135 intake calendar proposals (93 providers) held, each with a recorded reason.
+    - The stored re-read had no recurring route, and 40 re-reads were stuck at `sent_to_ai` from 13 Nov.
+  - **s1542 (migration `20261212066000`, rehearsal md5 `877ea83f`):**
+    - Lane `calendar-reread`: the retiring cron command byte for byte, hourly, change-gated by `svc_calendar_reread_next_v2`. No new cron.
+    - Stuck AI re-reads are read again from the stored copy.
+    - Evidence selector: intake calendars only, verified edition first, unchanged input skipped.
+    - `HELD:BUDGET_GATE` is typed: tier 2/3 becomes `HELD:TIER_POLICY`, released only when a stored calendar appears; tier 0/1 becomes a next-day retry. All 588 existing rows are reclassified with no state change.
+    - Coverage read model `security.intake_coverage_v1` and `public.admin_intake_coverage_v1`, with checkpoint cohort `p0-2026-12-02`.
+    - Self-tests INT-P0-03, 04, 06, 07, 08 and 10 passed in the rehearsal (rolled back).
+  - **Baseline (checkpoint `p0-2026-12-02`, 36,163 active AU/NZ/CA courses):**
+    - Any intake: 13,777 (38.10%).
+    - Dated: 3,408 (9.42%).
+    - Future-dated: 3,401 (9.40%).
+    - Intake rows: 32,169 active, 26,344 with no date.
+  - **DECISION REQUIRED:** the 135 held calendars. Recommended: review the 2027 and 2028 held calendars on Course start rules.
+  - **Next:**
+    - s1542 deploy and acceptance. Run now on an eligible cohort; BLOCKED if the planner still has no due work.
+    - Delivered-slice mock-up of Data Delivery › Intakes.
+
+- **S1-Build, 3 Dec 2026 01:10 AEDT: overnight build Stage 0. s1542 live (acceptance BLOCKED: no eligible cohort); s1543 (one route per folded job; bounded audience-stamp pick) in release.**
+  - **s1542 live:** Pilot #1876 merged at 00:51 (head `20261212066000`). Deploy on merge, Security gates and Deployed UAT passed.
+    - Read-back at 01:00: the tick runs the new code (40 stuck re-reads woken, 0 holds released). Holds are `HELD:TIER_POLICY` 588, source policy narrow 189, resource_blocked 50.
+    - Re-reads waiting: 41, for lane `calendar-reread`'s first run at 01:41.
+    - Coverage model live: dated 3,408 / 36,163 (9.42%); checkpoint cohort 36,163.
+    - Cron 137. Locks 7,589. G3 75/48, no drift.
+  - **s1542 acceptance verdict: BLOCKED.** The date planner has no due work (0 of its next 2,000 candidates at 00:20), so no eligible cohort exists for a governed Run now. Eligible work appears when the re-read lane produces new dated calendars that are approved, or when the Platform Admin approves held calendars (decision list).
+  - **s1543 (migration `20261212068000`, rehearsal md5 `b27c3f26`):**
+    - Automations area and single resume refuse a job a live lane or admission rule carries.
+    - Lane `fold-guard` (every minute, existing dispatcher, no cron) switches off any such cron row from the other nine switch-on paths and records it. At rehearsal it would switch off none of the 137 active rows.
+    - Negative resume-path proof: fee-reader switched on inside a rolled-back block is switched off by the guard.
+    - `svc_audience_stamp_next_v1` takes its batch through an anti-join (three timeouts on the s1540 whole-set sort, M3 00:06).
+    - `tmp-fc-probe-20261202` is on the fixed retired list, for deletion by the Deploy edge functions workflow (Platform Admin exception 2 Dec 23:55).
+  - **Baseline (Stage 0, 00:45):**
+    - Firecrawl: 46,625 of 100,000 left (period ends 8 Dec 12:04 AEDT); burn about 2,900 credits an hour from the find_page run (HELD: pause it).
+    - AI: US$0.65 today against US$10.
+    - Storage: evidence 24.3 GB, adapter captures 7.95 GB.
+  - **Correction (assignment §4 I4):** `central.calendar_qualify_main_teaching` is 1, not 0. 135 calendar proposals (93 providers) are held by the rule with recorded reasons.
