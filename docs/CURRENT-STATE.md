@@ -413,6 +413,16 @@ s1402 (S2-Build, integrated by S1) puts the daily AER validation renewal on two 
     - Publication: the course is `unpublished` in both the catalogue and the search document. What the website returns follows the provider Published switch (G3 rule).
     - Page `22a05253` is the Bachelor page, so its 8 active rows on 0101951 (`9baedf50`) come from the right page. Its metadata `course_id` names the Diploma `de0e3d48`. Re-attribution is held under the Platform Admin's 11:33 instruction.
 
+- **S1-Build, 3 Dec 2026 02:25 AEDT: overnight build Track W. s1544b live; s1545 in release; s1546 (F8, year-aware fee enqueue) recorded.**
+  - **s1544b live:** Pilot #1879 merged at 02:18 (head `20261212070500`). Deploy on merge, Security gates and Deployed UAT passed. The next-year provider tuition scope (international) is now seeded as missing for international-open courses without it.
+  - **s1545:** Pilot #1880 opened at 02:24 (labels `live-dry-run`, `automerge`).
+  - **s1546 (F8, migration `20261212074000`, rehearsal md5 `74d4784e`):**
+    - Found (rolled-back probes, 02:11 and 02:20): the fee page scan skipped any course with an active provider_current_tuition row of any year, so a course with only an older-year fee was never read again. 6,553 courses hold only an older year. The reader queue holds no queued work (done 6,441, failed 16).
+    - Fix: only a fee for the next Melbourne year or later (or an undated fee) satisfies the course. The queue's own course and content check still stops the same stored page being read twice.
+    - Expected effect: 518 older-year courses have a bound page showing an international fee; 413 of those pages hold content not yet read, and are queued at up to `fees.course_pages_per_tick` (40) a tick once the change gate next rescans (within `fees.course_pages_recheck_minutes`, 30). The other 105 need a new capture (Track C).
+    - Guard: `fee_course_pages_enqueue_v1` md5 `a55128ad…` before the edit. Holds, Layer 4 pending, hidden providers and identity rules unchanged.
+  - **Tests:** `s1546` added.
+
 - **S1-Build, 3 Dec 2026 02:10 AEDT: overnight build Track W. s1544 live (F7); s1544b (F7 step 3, next-year seed) and s1545 (F2 and F3, fee writer) in release.**
   - **s1544 live:** Pilot #1878 merged at 01:58 (head `20261212070000`). Deploy on merge, Security gates and Deployed UAT passed.
     - The gate's dry run first hit the 60 s statement limit (57014). The canonical-fee guard now reads count, sum and last change, and the next-year seed moved to its own migration (s1544b), so each runs inside the limit. Rehearsal md5 `9224b1d3`.
