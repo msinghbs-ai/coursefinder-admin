@@ -407,6 +407,24 @@ s1402 (S2-Build, integrated by S1) puts the daily AER validation renewal on two 
     - Publication: the course is `unpublished` in both the catalogue and the search document. What the website returns follows the provider Published switch (G3 rule).
     - Page `22a05253` is the Bachelor page, so its 8 active rows on 0101951 (`9baedf50`) come from the right page. Its metadata `course_id` names the Diploma `de0e3d48`. Re-attribution is held under the Platform Admin's 11:33 instruction.
 
+- **S1-Build, 2 Dec 2026 22:30 AEDT: S2-Build's s1488 to s1491 live (Pilot #1868, #1869, #1870, #1871; live head `20261212057000`), released at the Platform Admin's request (21:58) after every job was resumed.**
+  - **Order and runs:** each was merged by the `automerge` label in migration order. Deploy on merge, Security gates and Deployed UAT passed on each merge commit.
+    - #1868 merged 22:02.
+    - #1869 merged 22:12 (`20261212053000`).
+    - #1870 merged 22:17 (`20261212055000`).
+    - #1871 merged 22:22 (`20261212057000` and the worker).
+  - **Admin first:** S2-Build's register PR #1533 was merged before them. Its Execution Register conflict with the s1539 record was resolved by keeping both entries.
+  - **Live read-back (22:26):**
+    - Migrations `20261212053000`, `20261212055000` and `20261212057000` are applied.
+    - `coverage-sweep` version 418 (deployed 22:23) contains the s1491 non-requirement drop (`entryNonRequirementPatterns`, reason `not_requirement`).
+    - Consumer API: 75 functions, 48 relations, no drift.
+    - Active cron: 139.
+  - **Manual locks: 7,589.** The one new lock is a course `description` value lock the Platform Admin's account set at 22:08 AEDT (course `21cf707c`). None of these releases added a lock.
+  - **Notes:**
+    - #1871 changes the worker's course reader but keeps the version string `coverage-sweep-worker-v1.0.86`. Its effect can be traced by the new drop reason `not_requirement`.
+    - Spec number s1491 is used twice: S1-Build's ELR corrections (`20261207030000`, 30 Nov, no spec) and S2-Build's #1871. The file names differ, so nothing clashes.
+  - **Test register:** regenerated from `main` with the s1488 to s1491 specs (1,308 specs).
+  - **Next (S2-Build):** the s1485 replay and the s1487/s1488 classifier run. s1490 is held inactive until the Platform Admin switches it on.
 - **S1-Build, 2 Dec 2026 21:55 AEDT: s1539 live (Pilot #1873, head `20261212051000`); s1538 lanes accepted.**
   - **Release:** the aggregate `test-evidence` check first failed on an npm registry 404 (`rollup-4.69.3.tgz`) while every shard passed. The job was re-run unchanged and passed, then merged by the `automerge` label at 21:42 AEDT. Deploy on merge 46863950923, Security gates 46863955612 and Deployed UAT 46864290566 passed.
   - **Live read-back (21:50):** `pipeline.resume_from_maintenance` md5 `4e07acb5…` returns `left_off_dispatched`. Manual locks: 7,588.

@@ -2377,3 +2377,24 @@ The Platform Admin reported that Settings › API usage shows `website_developer
   - **Pending:**
     - Platform Admin acceptance of the Enrich fields mock-up: https://claude.ai/artifact/3Pu6ZA9QbYLLQHnZhcmw7H
     - The paste file `PASTE-20261216-s1538-intake-legacy-retire.sql` is due on or after 16 Dec 2026.
+
+## 2 Dec 2026 22:30 AEDT — S1-Build: S2-Build s1488 to s1491 released
+
+- **S1-Build, 2 Dec 2026 22:30 AEDT: S2-Build's s1488 to s1491 live (Pilot #1868, #1869, #1870, #1871; live head `20261212057000`), released at the Platform Admin's request (21:58) after every job was resumed.**
+  - **Order and runs:** each was merged by the `automerge` label in migration order. Deploy on merge, Security gates and Deployed UAT passed on each merge commit.
+    - #1868 merged 22:02.
+    - #1869 merged 22:12 (`20261212053000`).
+    - #1870 merged 22:17 (`20261212055000`).
+    - #1871 merged 22:22 (`20261212057000` and the worker).
+  - **Admin first:** S2-Build's register PR #1533 was merged before them. Its Execution Register conflict with the s1539 record was resolved by keeping both entries.
+  - **Live read-back (22:26):**
+    - Migrations `20261212053000`, `20261212055000` and `20261212057000` are applied.
+    - `coverage-sweep` version 418 (deployed 22:23) contains the s1491 non-requirement drop (`entryNonRequirementPatterns`, reason `not_requirement`).
+    - Consumer API: 75 functions, 48 relations, no drift.
+    - Active cron: 139.
+  - **Manual locks: 7,589.** The one new lock is a course `description` value lock the Platform Admin's account set at 22:08 AEDT (course `21cf707c`). None of these releases added a lock.
+  - **Notes:**
+    - #1871 changes the worker's course reader but keeps the version string `coverage-sweep-worker-v1.0.86`. Its effect can be traced by the new drop reason `not_requirement`.
+    - Spec number s1491 is used twice: S1-Build's ELR corrections (`20261207030000`, 30 Nov, no spec) and S2-Build's #1871. The file names differ, so nothing clashes.
+  - **Test register:** regenerated from `main` with the s1488 to s1491 specs (1,308 specs).
+  - **Next (S2-Build):** the s1485 replay and the s1487/s1488 classifier run. s1490 is held inactive until the Platform Admin switches it on.
