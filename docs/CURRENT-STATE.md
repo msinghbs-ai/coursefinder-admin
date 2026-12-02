@@ -407,6 +407,26 @@ s1402 (S2-Build, integrated by S1) puts the daily AER validation renewal on two 
     - Publication: the course is `unpublished` in both the catalogue and the search document. What the website returns follows the provider Published switch (G3 rule).
     - Page `22a05253` is the Bachelor page, so its 8 active rows on 0101951 (`9baedf50`) come from the right page. Its metadata `course_id` names the Diploma `de0e3d48`. Re-attribution is held under the Platform Admin's 11:33 instruction.
 
+- **S1-Build, 2 Dec 2026 21:00 AEDT: intakes and fees review lodged; live retirement audit; s1538 in release** (Platform Admin prompt 20:12 AEDT).
+  - **Review:** `docs/platform/2026-12-02-intakes-fees-ondemand-workflow-review.md`.
+  - **Platform Admin answers (20:30):**
+    - fee-reader and fid-det-sweep: immediate cutover.
+    - Enrich fields: back end now; the screen after the mock-up is accepted.
+  - **Live audit (read-only, 20:15 to 20:35 AEDT):**
+    - `calendar-reread`: cron row off, never run, register active (drift).
+    - `fee-reader` and `fid-det-sweep`: every minute, 1,440 runs in 24 h each (8.3 s and 1.1 s on average).
+    - `provider-calendar-defaults`, `provider-calendar-intakes` and `lean-qualify`: off, no runs.
+    - `enrich-focus-refresh` (last 30 Nov), `gap-causes` (hourly) and both fee-document checks (last 2 Dec and 1 Dec): active and kept.
+    - No caller anywhere for `security.intake_dates_plan_v1`/`v2`, `public.svc_calendar_reread_next`, `security.calendar_default_intakes_apply_v1` or `security.semester_intake_apply_v1`.
+    - **`public.svc_calendar_reread_record` is live:** `svc_calendar_reread_record_v2` calls it, so it is kept and its register row is corrected.
+    - **Intake year model:** one dated offering per row; `intake_dates_apply_v1` never overwrites a year or date; history is in `pipeline.course_intake_date_events`. So a new year is a new row (decision 3, option A, already in place).
+  - **Rehearsal (rolled back, live head `20261212045000`):**
+    - Fee ledger: 45,545 rows (37,389 complete, 8,156 courses with no international fee, 4 locked).
+    - Fence self-test passed.
+    - Spend check: actual $0.77, reserved $0, cap $10.
+    - Reaper: 1.2 ms.
+    - Reason groups: intake dates `no_matching_commencement_period` 5,960 (349 behind a waiting course start rule); fee AI failures 12 `no_answer`, 3 `time_budget`, 1 `http_error`.
+  - **Paste file:** `docs/paste/PASTE-20261216-s1538-intake-legacy-retire.sql`, run on or after 16 Dec 2026.
 - **S1-Build, 2 Dec 2026 20:05 AEDT: S2-Build's s1485, s1486 and s1487 live** (Pilot #1863, #1866, #1867; live head `20261212045000`).
   - **Deploys:**
     - #1863: Deploy on merge 46841953575 and Security gates 46841957112 passed.
