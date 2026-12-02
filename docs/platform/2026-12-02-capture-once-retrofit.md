@@ -68,7 +68,7 @@ Not needed: every job was resumed at 21:58 AEDT. If containment is applied later
   - It stamps each new capture after the back-fill.
 - **Report:** `security.audience_stamp_report_v1()` gives counts by country and signal. Captures not yet stamped, or whose stored copy could not be read, are counted as unknown.
 - **Rehearsal (rolled back, 22:50 AEDT):** 29,375 stored captures of active courses (AU 20,885, NZ 5,007, CA 3,483), all `unknown_not_stamped`; the first batch returns 300.
-- **Acceptance:** a bounded governed run within 5 to 10 minutes of the deploy, reporting counts by country and signal, with unknown counted separately.
+- **Acceptance: PASS** (live 23:08 AEDT, Pilot #1874). Within 5 minutes of the deploy the lane had stamped 292 captures, 0 unreadable. The first report (174 stamped) shows toggle 69, international 46, none 31, mixed 25 and domestic 3; not yet stamped 29,198, counted as unknown; proof `unknown` for all. The full back-fill takes about 4 hours.
 
 ## 5. R3: recipes (S1-Build with S1-Data-Gaps)
 

@@ -1192,3 +1192,21 @@ The Platform Admin reported that Settings › API usage shows `website_developer
     - `HELD:LANE_AGREEMENT` 1 (R6 with S2-Build)
     - `CANCEL_RECOMMENDED` 1 (stuck provider fill task)
   - **Consumer API:** 75/48, no drift (22:26). s1540 touches no G3 object.
+
+- **S1-Build, 2 Dec 2026 23:15 AEDT: s1540 live (Pilot #1874, head `20261212061000`, worker v1.0.87). Capture-once R1+R2 acceptance: PASS.**
+  - **Release:** admin #1538 merged first; #1874 merged at 23:08. Deploy on merge, Security gates and Deployed UAT passed.
+  - **Acceptance run (23:10 to 23:13):** lane `audience-stamp` succeeded. 292 captures stamped, 0 unreadable. Detector `audience-signals-s1298-v1`.
+  - **First report (23:12, 174 stamped):**
+    - AU: toggle 53, international 31, none 29, mixed 14, domestic 1.
+    - NZ: toggle 12, international 9, mixed 6, domestic 2.
+    - CA: international 6, mixed 5, toggle 4, none 2.
+    - Not yet stamped (counted as unknown): 29,198.
+    - Proof: `unknown` for all 29,372.
+  - **Rate:** about 120 copies a minute, so the 29,372 stored captures are stamped in about 4 hours. A run every 2 minutes overlaps the last one slightly; a repeat stamp writes the same result.
+  - **Consumer API:** 75/48, no drift (23:12).
+  - **Open:**
+    - Containment lever (Platform Admin).
+    - R5 first slice approval: 1,776 bound pages, about 1,776 credits.
+    - R3 recipes (after the stamp counts settle).
+    - R6 interface with S2-Build.
+    - Cancel the stuck provider fill task.
