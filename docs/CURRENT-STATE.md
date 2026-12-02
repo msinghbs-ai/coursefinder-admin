@@ -413,6 +413,17 @@ s1402 (S2-Build, integrated by S1) puts the daily AER validation renewal on two 
     - Publication: the course is `unpublished` in both the catalogue and the search document. What the website returns follows the provider Published switch (G3 rule).
     - Page `22a05253` is the Bachelor page, so its 8 active rows on 0101951 (`9baedf50`) come from the right page. Its metadata `course_id` names the Diploma `de0e3d48`. Re-attribution is held under the Platform Admin's 11:33 instruction.
 
+- **S1-Build, 3 Dec 2026 07:40 AEDT: s1550 live; s1551 (calendar recovery as on-demand work) recorded.**
+  - **s1550 live:** Pilot #1886 merged at 07:18 (head `20261212080000`). Deploy on merge, Security gates and Deployed UAT passed. Read-back: 453 calendar searches queued; 3 seeded official pages; Rule B: 15 listed, 3 qualified.
+  - **Found (rolled-back probe, 07:37):**
+    - The provider-facts lane ran at 07:20 and 07:30, but every calendar search and read was refused by the scheduled Firecrawl limits (central group: target_list_refused 123, day_total 82 today).
+    - D1 was not applied as a setting, and a Claude-session run has to be opened as on-demand work (CLAUDE.md).
+  - **s1551 (migration `20261212082000`, rehearsal md5 `168b1e7f`):**
+    - `security.on_demand_open_v1('claude_session', …)` for the 458 universities in the recovery run, scoped to the purpose group `central`.
+    - Estimate 3,000 Firecrawl credits, cap 4,000 (`cap_firecrawl_units`). Credit left before: 45,657. It expires after 6 hours and is closed with `on_demand_close_v1` when the run is done.
+    - `batch.provider_facts_search` set to 40 (from 12) while the queue drains.
+  - **Tests:** `s1551` added.
+
 - **S1-Build, 3 Dec 2026 07:10 AEDT: intakes go-ahead. s1550 (calendar recovery and Rule B by rule) recorded.**
   - **Assignment:** `docs/platform/intakes-absence-ladder/2026-12-03-intakes-go-ahead-assignment.md` (Platform Admin 06:31; issued 06:45). Design decisions appended to `2026-12-03-p0-intake-recovery-design-decisions.md`.
   - **Found (rolled-back probes, 06:40 to 07:00):**
