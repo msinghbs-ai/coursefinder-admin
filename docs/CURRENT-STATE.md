@@ -413,6 +413,18 @@ s1402 (S2-Build, integrated by S1) puts the daily AER validation renewal on two 
     - Publication: the course is `unpublished` in both the catalogue and the search document. What the website returns follows the provider Published switch (G3 rule).
     - Page `22a05253` is the Bachelor page, so its 8 active rows on 0101951 (`9baedf50`) come from the right page. Its metadata `course_id` names the Diploma `de0e3d48`. Re-attribution is held under the Platform Admin's 11:33 instruction.
 
+- **S1-Build, 3 Dec 2026 01:30 AEDT: overnight build. Stage 0 done; s1543 live; Track W F7 (s1544, fee scope v2) in release.**
+  - **s1543 live:** Pilot #1877 merged at 01:14 (head `20261212068000`). Deploy on merge, Security gates and Deployed UAT passed.
+    - Read-back at 01:19: lane `fold-guard` runs every minute (switched off none). The audience stamp runs with no timeout (13,721 stamped).
+    - Cron 137. Locks 7,589. G3 75/48, no drift.
+  - **Stage 0.2a:** admin #1519 (V7.1-GDAM integration design and the Master Delta design) merged. V7.1 §6 corrected: s1533 is live (Pilot #1861). The stale s1533 and s1532 master plan rows give way to main's LIVE rows.
+  - **Stage 0.3:** `tmp-fc-probe-20261202` deleted by Deploy edge functions run 46901335612 (fixed retired list, Platform Admin exception 2 Dec 23:55). It is gone from the live function list.
+  - **s1544 (F7, migration `20261212070000`, rehearsal md5 `2c1d2c56`):**
+    - Fee completeness scope v2 = fee type x audience x fee year x currency x basis. The capture trigger writes v2.
+    - Regulatory totals (tuition, non_tuition, estimated_total_course_cost) are their own scopes.
+    - The missing scope "provider_current_tuition, international, next Melbourne year" is seeded for every international-open course without it.
+    - v1 rows leave the evaluation schedule (kept). No canonical fee change (checked).
+    - Rehearsal counts for next-year provider tuition: covered AU 3,470, NZ 738, CA 129 = **4,337** (the assignment's all-active 2027 baseline). Missing (international-open): AU 22,221, CA 3,729, NZ 1,422 = 27,372, so 27,372 + 4,307 = **31,679** (the international-open denominator).
 - **S1-Build, 3 Dec 2026 01:10 AEDT: overnight build Stage 0. s1542 live (acceptance BLOCKED: no eligible cohort); s1543 (one route per folded job; bounded audience-stamp pick) in release.**
   - **s1542 live:** Pilot #1876 merged at 00:51 (head `20261212066000`). Deploy on merge, Security gates and Deployed UAT passed.
     - Read-back at 01:00: the tick runs the new code (40 stuck re-reads woken, 0 holds released). Holds are `HELD:TIER_POLICY` 588, source policy narrow 189, resource_blocked 50.

@@ -2537,3 +2537,18 @@ The Platform Admin reported that Settings › API usage shows `website_developer
     - AI: US$0.65 today against US$10.
     - Storage: evidence 24.3 GB, adapter captures 7.95 GB.
   - **Correction (assignment §4 I4):** `central.calendar_qualify_main_teaching` is 1, not 0. 135 calendar proposals (93 providers) are held by the rule with recorded reasons.
+
+## 3 Dec 2026 01:30 AEDT — S1-Build: Stage 0 done; s1543 live; s1544 in release
+
+- **S1-Build, 3 Dec 2026 01:30 AEDT: overnight build. Stage 0 done; s1543 live; Track W F7 (s1544, fee scope v2) in release.**
+  - **s1543 live:** Pilot #1877 merged at 01:14 (head `20261212068000`). Deploy on merge, Security gates and Deployed UAT passed.
+    - Read-back at 01:19: lane `fold-guard` runs every minute (switched off none). The audience stamp runs with no timeout (13,721 stamped).
+    - Cron 137. Locks 7,589. G3 75/48, no drift.
+  - **Stage 0.2a:** admin #1519 (V7.1-GDAM integration design and the Master Delta design) merged. V7.1 §6 corrected: s1533 is live (Pilot #1861). The stale s1533 and s1532 master plan rows give way to main's LIVE rows.
+  - **Stage 0.3:** `tmp-fc-probe-20261202` deleted by Deploy edge functions run 46901335612 (fixed retired list, Platform Admin exception 2 Dec 23:55). It is gone from the live function list.
+  - **s1544 (F7, migration `20261212070000`, rehearsal md5 `2c1d2c56`):**
+    - Fee completeness scope v2 = fee type x audience x fee year x currency x basis. The capture trigger writes v2.
+    - Regulatory totals (tuition, non_tuition, estimated_total_course_cost) are their own scopes.
+    - The missing scope "provider_current_tuition, international, next Melbourne year" is seeded for every international-open course without it.
+    - v1 rows leave the evaluation schedule (kept). No canonical fee change (checked).
+    - Rehearsal counts for next-year provider tuition: covered AU 3,470, NZ 738, CA 129 = **4,337** (the assignment's all-active 2027 baseline). Missing (international-open): AU 22,221, CA 3,729, NZ 1,422 = 27,372, so 27,372 + 4,307 = **31,679** (the international-open denominator).
