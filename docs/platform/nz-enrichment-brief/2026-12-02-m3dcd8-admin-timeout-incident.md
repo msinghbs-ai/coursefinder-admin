@@ -1,0 +1,28 @@
+# StudySearch — M3DCD8 Admin timeout incident
+**Checkpoint:** PC-20261202-M3DCD8 | 2 Dec 2026 AEDT. **Status:** confirmed overlapping PostgreSQL timeouts; exact browser-request correlation remains unresolved. **Owner:** S1-Build. Read-only investigation, no production changes or paid calls.
+
+## Exact reference
+pipeline.ui_error_log id471, ref M3DCD8, at 22:14:47.616668 AEDT (client detail 22:14:47.163), page layer2, href #layer-2-discovery. Raw detail.message has already been converted to the same user-facing timeout sentence; code/details/hint null. Authenticator's statement_timeout 8s verified in prior audit. The global UI reference does not identify the RPC or request ID. Do not falsely attribute M3DCD8 to a single function. src/lib/errors.js reportError accepts raw error, but callers can pass plainError(e) first (e.g. src/ui-v1/Layer23OperationsView.jsx load catch calls onError(errText(e)); mature-main.jsx wraps reportError(m,route.page)). Preserve raw error object for private reporting and sanitise only rendered text; include exact RPC/action, elapsed time, safe correlation ID, SQLSTATE, page; never expose raw SQL or sensitive data to ordinary users.
+
+## Correlated live server evidence
+Supabase query_logs read-only 11:14:25–11:15:05 UTC; exact postgres timeout rows SQLSTATE 57014:
+| AEDT | Query/function | Cancellation context |
+|---|---|---|
+|22:14:44.177|admin_enrich_plan|enrich_unit_costs_v1 in overview, planner status and costs |
+|22:14:51.134|svc_page_text_next_v1|country-weighted candidate selection, missing study load OR description, evidence and conversion anti-joins |
+|22:14:52.230|admin_intakes_absence_summary_v1|security.absence_class_v1 line8 per-provider active intake existence, via intakes_absence_summary_v1 |
+|22:14:55.721|admin_course_recognition_delivery|course_field_codes_delivery_v1 AU search/course/field/source/evidence aggregation |
+|22:14:55.779|admin_aer_delivery_progress|aer_discovery_campaign_used_v1 -> aer_discovery_metrics_v1 -> data_delivery_aer_progress_v1 |
+|22:14:56.065|admin_data_intake_status_v1|regulatory-observation/source/evidence/registration checks and duplicate aggregate |
+|22:15:00.558|cdesc_queue_refresh_v1|same confirmed job484 run2509125, sentence validation chain, 120.11s |
+|22:15:00.591|coverage_ai_match_prepare_v1|page_rejection_bonus_v1 / page_match_bonus_v1 in candidate loop |
+|22:15:00.786|aer_schedule_tick_v1|aer_recovery_rule_v1 per-record settings revision lookup via technical recovery |
+|22:15:01.026|admin_progress_read|running/job aggregation over two days' cron history and queue counts |
+Edge HTTP500: admin_enrich_plan, admin_intakes_absence_summary_v1, admin_aer_delivery_progress, admin_course_recognition_delivery, admin_data_intake_status_v1, admin_progress_read, svc_page_text_next_v1. admin_ui_error_report HTTP200 at 22:14:47.318. admin_layer23 and admin_lane_funnel_v1 returned HTTP200 in same page load. Gateway and database log timestamps differ; do not treat matching temporal proximity as request identity. No actual CPU/wait breakdown obtained. Some requests work, so not demonstrated entire database outage. Multiple expensive concurrent SQL paths confirmed, not necessarily all caused by job484.
+
+## Root-cause-first response
+1. P0 S1 reproduce authenticated #layer-2-discovery page in controlled rehearsal; inspect browser network RPC/action/request IDs and return statuses, map raw failure to M3DCD8 class. Prior code links: [Operations view](https://github.com/msinghbs-ai/Coursefinder-Pilot/blob/main/src/ui-v1/Layer23OperationsView.jsx), [Data Delivery](https://github.com/msinghbs-ai/Coursefinder-Pilot/blob/main/src/DataDelivery.jsx), [Missing intakes card](https://github.com/msinghbs-ai/Coursefinder-Pilot/blob/main/src/MissingIntakesCard.jsx), [errors.js](https://github.com/msinghbs-ai/Coursefinder-Pilot/blob/main/src/lib/errors.js). Preserve raw diagnostics server-side.
+2. Reuse existing Data Delivery/rollup/read-model snapshots for reporting and cost summaries; do not run catalogue-wide recomputation when opening page. Show last-good as-of age and scoped error per card; bounded fallback/lazy loading; no duplicate cache or cron. Evaluate existing planner shared cost materialisation s1383, intake absence s1534; compute provider existence/classification once per relevant key, not repeatedly for each row. Exact semantics/parity and phase measurements in rehearsal first.
+3. Continue existing P0 fix of job484 duplicate validator evaluation and job243 description gap selector (see prior code audits), and index/bound page-text claimant in existing v7.1 work path after EXPLAIN/eligibility parity. Investigate separate concurrent cron timeouts; preserve admission and consumers. No blanket cron pause, timeout increase, new scheduled jobs or budget change. S1 sole engineering owner; route with existing release/acceptance plan, not separate parallel PR.
+4. Acceptance: exact-head authenticated Operations load at both existing viewports, all required panels answer, stable page freshness with honest stale/error states, bounded RPCs well within existing 8s timeout, two unattended result-bearing cycles; no G3/lock/Rule B/D11 drift. Capture CPU/IO/locks and same-window query timings before/after. Do not assert speedup or closure until measured.
+**User guidance:** no repeated refresh or Run now while overloaded. Use individual screens only as necessary; record reference if recurring. No production mutations or remediation performed.
