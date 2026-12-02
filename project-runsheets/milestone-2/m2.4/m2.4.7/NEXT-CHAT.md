@@ -1362,3 +1362,19 @@ The Platform Admin reported that Settings › API usage shows `website_developer
     - Spend: AI US$0.31. Firecrawl 45,773 left; the `find_page` run is finished and the burn is down to about 150 credits an hour.
   - **Checks at 04:23:** locks 7,589. G3 75/48, no drift. Layer 4 pending 1,989.
   - **Not deleted:** `db-schema-dump/46901958036` (the proxy refuses deleting a workflow-made branch).
+
+- **S1-Build, 3 Dec 2026 07:10 AEDT: intakes go-ahead. s1550 (calendar recovery and Rule B by rule) recorded.**
+  - **Assignment:** `docs/platform/intakes-absence-ladder/2026-12-03-intakes-go-ahead-assignment.md` (Platform Admin 06:31; issued 06:45). Design decisions appended to `2026-12-03-p0-intake-recovery-design-decisions.md`.
+  - **Found (rolled-back probes, 06:40 to 07:00):**
+    - 507 universities have undated intake rows; 426 of them have no usable calendar.
+    - The calendar search only covered universities with a course link recipe, and its query named no year.
+    - Held calendars: excluded_by_calendar_scope 37, blocked_word 18, platform_admin_rejected_address 17, no_dated_starts 15, adds_no_new_value 14, edition_not_current 10, too_few_starts 5, not_a_calendar_page 5, host_not_provider_website 4.
+    - Rule B: 3 universities qualified but were waiting for a person (Southern Cross 99 dates, Conestoga 11, Otago Polytechnic 5). The job tries one university a run.
+  - **s1550 (migration `20261212080000`, rehearsal md5 `2943fc69`):**
+    - Calendar search on the university's own host, naming the next Melbourne year.
+    - Recovery queue: 453 calendar searches queued in rehearsal.
+    - Seeded official pages: VU `student-experience/academic-calendar` (both VU records) and KPU `calendar.kpu.ca/academic-schedule/academic-schedule.pdf`. UQ's page is already held as a source.
+    - Rule B listed by rule (`intake_dates.rule_b_auto_list` 1, new setting); 68 fresh Rule B tests requested.
+    - Guards: `svc_provider_facts_search_next` `d933b4bc…`, `svc_provider_facts_search_record` `3b1965bd…`, `intake_rule_b_qualify_v1` `7576ee51…`.
+    - No canonical change; `month_unique_match` 0.
+  - **Tests:** `s1550` added.
