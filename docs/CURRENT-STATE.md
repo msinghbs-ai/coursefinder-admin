@@ -407,6 +407,23 @@ s1402 (S2-Build, integrated by S1) puts the daily AER validation renewal on two 
     - Publication: the course is `unpublished` in both the catalogue and the search document. What the website returns follows the provider Published switch (G3 rule).
     - Page `22a05253` is the Bachelor page, so its 8 active rows on 0101951 (`9baedf50`) come from the right page. Its metadata `course_id` names the Diploma `de0e3d48`. Re-attribution is held under the Platform Admin's 11:33 instruction.
 
+- **S1-Build, 2 Dec 2026 23:15 AEDT: s1540 live (Pilot #1874, head `20261212061000`, worker v1.0.87). Capture-once R1+R2 acceptance: PASS.**
+  - **Release:** admin #1538 merged first; #1874 merged at 23:08. Deploy on merge, Security gates and Deployed UAT passed.
+  - **Acceptance run (23:10 to 23:13):** lane `audience-stamp` succeeded. 292 captures stamped, 0 unreadable. Detector `audience-signals-s1298-v1`.
+  - **First report (23:12, 174 stamped):**
+    - AU: toggle 53, international 31, none 29, mixed 14, domestic 1.
+    - NZ: toggle 12, international 9, mixed 6, domestic 2.
+    - CA: international 6, mixed 5, toggle 4, none 2.
+    - Not yet stamped (counted as unknown): 29,198.
+    - Proof: `unknown` for all 29,372.
+  - **Rate:** about 120 copies a minute, so the 29,372 stored captures are stamped in about 4 hours. A run every 2 minutes overlaps the last one slightly; a repeat stamp writes the same result.
+  - **Consumer API:** 75/48, no drift (23:12).
+  - **Open:**
+    - Containment lever (Platform Admin).
+    - R5 first slice approval: 1,776 bound pages, about 1,776 credits.
+    - R3 recipes (after the stamp counts settle).
+    - R6 interface with S2-Build.
+    - Cancel the stuck provider fill task.
 - **S1-Build, 2 Dec 2026 23:10 AEDT: capture-once retrofit. Containment proof done; R1+R2 (s1540) in release (Pilot #1874)** (Platform Admin prompt run 22:35 AEDT; record `docs/platform/2026-12-02-capture-once-retrofit.md`).
   - **Baseline:** every job resumed at 21:58 (139 active cron jobs, 28 lanes). At 22:40 the Platform Admin chose to let the Firecrawl `find_page` task continue (1,757 of 5,215 pages done; 94 found).
   - **Spend since 21:19:**
