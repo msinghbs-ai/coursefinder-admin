@@ -407,6 +407,24 @@ s1402 (S2-Build, integrated by S1) puts the daily AER validation renewal on two 
     - Publication: the course is `unpublished` in both the catalogue and the search document. What the website returns follows the provider Published switch (G3 rule).
     - Page `22a05253` is the Bachelor page, so its 8 active rows on 0101951 (`9baedf50`) come from the right page. Its metadata `course_id` names the Diploma `de0e3d48`. Re-attribution is held under the Platform Admin's 11:33 instruction.
 
+- **S1-Build, 3 Dec 2026 01:10 AEDT: overnight build Stage 0. s1542 live (acceptance BLOCKED: no eligible cohort); s1543 (one route per folded job; bounded audience-stamp pick) in release.**
+  - **s1542 live:** Pilot #1876 merged at 00:51 (head `20261212066000`). Deploy on merge, Security gates and Deployed UAT passed.
+    - Read-back at 01:00: the tick runs the new code (40 stuck re-reads woken, 0 holds released). Holds are `HELD:TIER_POLICY` 588, source policy narrow 189, resource_blocked 50.
+    - Re-reads waiting: 41, for lane `calendar-reread`'s first run at 01:41.
+    - Coverage model live: dated 3,408 / 36,163 (9.42%); checkpoint cohort 36,163.
+    - Cron 137. Locks 7,589. G3 75/48, no drift.
+  - **s1542 acceptance verdict: BLOCKED.** The date planner has no due work (0 of its next 2,000 candidates at 00:20), so no eligible cohort exists for a governed Run now. Eligible work appears when the re-read lane produces new dated calendars that are approved, or when the Platform Admin approves held calendars (decision list).
+  - **s1543 (migration `20261212068000`, rehearsal md5 `b27c3f26`):**
+    - Automations area and single resume refuse a job a live lane or admission rule carries.
+    - Lane `fold-guard` (every minute, existing dispatcher, no cron) switches off any such cron row from the other nine switch-on paths and records it. At rehearsal it would switch off none of the 137 active rows.
+    - Negative resume-path proof: fee-reader switched on inside a rolled-back block is switched off by the guard.
+    - `svc_audience_stamp_next_v1` takes its batch through an anti-join (three timeouts on the s1540 whole-set sort, M3 00:06).
+    - `tmp-fc-probe-20261202` is on the fixed retired list, for deletion by the Deploy edge functions workflow (Platform Admin exception 2 Dec 23:55).
+  - **Baseline (Stage 0, 00:45):**
+    - Firecrawl: 46,625 of 100,000 left (period ends 8 Dec 12:04 AEDT); burn about 2,900 credits an hour from the find_page run (HELD: pause it).
+    - AI: US$0.65 today against US$10.
+    - Storage: evidence 24.3 GB, adapter captures 7.95 GB.
+  - **Correction (assignment §4 I4):** `central.calendar_qualify_main_teaching` is 1, not 0. 135 calendar proposals (93 providers) are held by the rule with recorded reasons.
 - **S1-Build, 3 Dec 2026 01:35 AEDT: P0 intake recovery. s1541 live; s1542 (WP1 to WP3, WP5) in release** (decisions: `docs/platform/intakes-absence-ladder/2026-12-03-p0-intake-recovery-design-decisions.md`).
   - **s1541 live:** Pilot #1875 merged at 00:03 (head `20261212064000`); Deploy on merge, Security gates and Deployed UAT passed.
     - Read-back at 00:08: 137 active cron jobs. `fee-reader` and `fid-det-sweep` cron rows are off and marked retiring; their lanes ran at 00:07 and 00:08.
