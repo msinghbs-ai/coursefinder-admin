@@ -2442,3 +2442,35 @@ The Platform Admin reported that Settings › API usage shows `website_developer
     - R3 recipes (after the stamp counts settle).
     - R6 interface with S2-Build.
     - Cancel the stuck provider fill task.
+
+## 2 Dec 2026 23:45 AEDT — S1-Build: P0 intake recovery WP0 baseline; s1541 in release
+
+- **S1-Build, 2 Dec 2026 23:45 AEDT: P0 intake recovery. WP0 live baseline done; s1541 (folded cron rows retiring) in release** (assignment issued 23:20 AEDT, lodged in `docs/platform/intakes-absence-ladder/`). Live reads were made through the rolled-back dry-run workflow (probe branch `s1-build-s1541-wp0-probe`, never merged).
+  - **a. Baseline:**
+    - Head `20261212061000`. G3 75/48, no drift. Manual locks 7,589. Layer 4 pending 1,976.
+    - Cron: 139 active against the 136 checkpoint.
+      - 2 are `fee-reader` and `fid-det-sweep`, folded into lanes by s1538 but switched on again by the Platform Admin's area resumes at about 21:58. `security.admin_automation_control_v1` skips only retiring or retired register rows (UR-07), and s1538 left both rows 'active'. They ran twice a minute (cron and lane).
+      - 3 are the self-pausing idle jobs (`boost-extract`, `coverage-read`, `coverage-read-2`).
+      - **s1541** marks both folded jobs retiring (replaced by their lanes) and switches them off: 139 to 137 (rehearsal md5 `efe68f0f`). Unschedule paste `PASTE-20261216-s1541-folded-cron-unschedule.sql`.
+  - **b. Live-only objects (governance gap, no migration in git):**
+    - `security.semester_intake_plan_v1(uuid)` (md5 `0941f2b7f4dc8a1ac3d6307159c16e1f`)
+    - `public.admin_automation_control` and `security.admin_automation_control_v1` (md5 `116a1ed69647c05c05223c273cb96684`)
+    - tables `pipeline.course_intake_date_events`, `pipeline.calendar_reread_state` and `pipeline.calendar_qualify_runs`
+    - The `calendar_extraction` handoff therefore names a live function, but `pipeline.intake_evidence_events` has never held a `calendar_extraction` event (1 event in total, a `blanket_rule`).
+  - **c. Fence effect (s1538):**
+    - `pipeline.mdg_fence_events` holds 0 events; there is no STALE_CLAIM.
+    - Filled date events stopped at 11:26 AEDT, ten hours before s1538. In the 48 hours to 23:30 AEDT: 187 filled, 3,576 skipped, 1,946 nothing new.
+    - `intake-dates-apply` and `coverage-admit-intakes` run live from the admission-rule-runner (hourly at :26, and every 10 minutes).
+    - Last 12 hours of skips: 113 "the course page names no study period of the calendar (month only)" and 35 "page not proved to be the course's own (E16)".
+    - Filled by rule in 48 hours: `calendar-v3` 137, `calendar-v3-nearest-start` 37, `page-date-v1` 12.
+  - **d. Calendar route:**
+    - No cron (`calendar-reread` off) and no lane: the stored re-read runs on demand only.
+    - Re-read states: read_by_ai 313, no_dates 146, sent_to_ai 40 (unchanged since 13 Nov, reader calendar-v2.4), dated_by_parser 29, waiting 1.
+    - `central.calendar_qualify_main_teaching` = 1 (on). `calendar_qualify_runs`: 91 runs, the last on 29 Nov at 19:35.
+    - `policy-auto-approve` runs live every 10 minutes (last: 12 refused, 0 approved).
+  - **e. Blocked `HELD:BUDGET_GATE`: 588 providers** (the audit read 572):
+    - 579 are tier 2 or 3 with no stored calendar or English source (tier 2: 175, tier 3: 404). This is tier policy, not budget.
+    - 8 have a stored calendar (tier 2: 1, tier 3: 7) and should have been read: a defect for WP2 and WP3.
+    - 1 has an English source only.
+    - Source policy narrow: 189. Queued resource_blocked: 59.
+  - **Coverage baseline (23:20):** 36,163 active courses and 3,408 dated, both matching the audit. Future-dated (3,401) and any intake (13,777) are the audit's figures; they were not re-read here.
