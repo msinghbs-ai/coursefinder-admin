@@ -2247,3 +2247,31 @@ The Platform Admin reported that Settings › API usage shows `website_developer
 - **Release:** one Pilot PR, migrations `20261211007000` (s1533) and `20261211008000` (s1534), worker v1.0.84, Admin "Missing intakes by reason" card and Provider policies › Course start rules, Portal "Search relevance" label and entry-evidence badge. Rehearsals 46803399195 (s1533, md5 5f79fdd5) and 46803261362 (s1534, md5 dff67a82) passed and rolled back.
 - **Baseline reconciliation:** see CURRENT-STATE 14:45 (every gate G1–G8 reproduced; search-document diff recorded; D9 cohort undefined in the repository).
 - **Post-deploy diagnostic dump:** recorded in the next entry after the live run (pilot and full queue, grouped by reason code with provider, run and spend).
+
+## 2 Dec 2026 16:20 AEDT — S1-Build: s1535 live; missing intakes pilot outcome (verdict BLOCKED on one decision)
+
+- **S1-Build, 2 Dec 2026 16:20 AEDT: s1535 live (Pilot #1862); missing intakes pilot run complete; §7.6 verdict BLOCKED on one Platform Admin decision.**
+  - **Release:** Deploy on merge 46812610418, Security gates 46812613338 and Deployed UAT 46812856036 passed. Live head `20261211009000`; worker `coverage-sweep-worker-v1.0.85`.
+  - **Pilot (15 providers, brief §7):** all 15 left `queued`. 1 `proposed` (The University of Melbourne), 14 `location_not_found` (revisit in `intake_evidence.revisit_days`). Evidence location: `apply_tab` 9, `provider_calendar` 5, `provider_direct` 1.
+    - The 8 pilot universities first probed at 15:50 AEDT ran before on-demand request `88632f63` opened, so stage B was refused (`credits_refused`). They were made due again at 16:00 (logged in `pipeline.admin_control_events`) and probed inside the request at 16:05.
+  - **Proposal `918c0116`:** "Direct applications from international students for undergraduate study are accepted for the start year (Semester 1/February) and mid-year (Semester 2/July) intakes". Source: study.unimelb.edu.au undergraduate international applications page; evidence `c2a517d4`; scope undergraduate, international; periods Semester 1 and Semester 2. It waits on the Platform Admin in Provider policies › Course start rules. Nothing is admitted until then.
+  - **Acceptance (brief §7.6):** Probe PASS; Spend PASS (53 Firecrawl units in the request window against a cap of 60; the runs table records 43, see below; AI $0); Proposals PASS (1); Admission and Read-back BLOCKED on the Platform Admin decision; Safety PASS (manual locks 7,588; G3 functions 75; active cron 136, no new cron job; Layer 4 pending 1,989, none decided by S1-Build).
+  - **Spend:** on-demand request `88632f63` closed 16:11 AEDT. Actual 53 Firecrawl units (search 26, scrape 27); credit left on plan 52,103 (52,129 before); OpenRouter $74.08, unchanged by this work. AI $0.
+  - **Failures and stalls by reason code (all runs since deploy):**
+
+    | Reason code | Outcome | Runs | Cause |
+    |---|---|---|---|
+    | `no_source` | `HELD:BUDGET_GATE` | 77 | Worker v1.0.84 before s1535: a refused spend ended tier 0/1 providers as budget-blocked. Fixed in s1535; all tier 0/1 requeued |
+    | `parser_miss` | `location_not_found` | 37 | Stored and fetched pages read; no statement with periods, levels and audience together (calendar tables such as UNSW and Federation name periods with no scope, so they are correctly not proposed) |
+    | `parser_miss` | `resource_blocked` | 24 | Stage A found nothing and paid search was refused: providers outside the on-demand request (scheduled lane held by toolset limits, correct) and the 8 early pilot runs |
+    | `no_source` | `resource_blocked` | 3 | No stored provider document; paid search refused (2 credits, 1 `target_list_refused`) |
+    | `zero_progress_stall` | `location_not_found` | 1 | The University of Newcastle: 0 documents read in its lease |
+    | `proposed` | `proposed` | 1 | Melbourne |
+
+  - **Queue now:** 685 queued, 58 queued `resource_blocked`, 39 done (38 `location_not_found`, 1 `proposed`), 1 leased, 189 blocked `source_policy_narrow`, 2 blocked `HELD:BUDGET_GATE` (University of Otago and Te Wānanga o Aotearoa, Firecrawl tier 2: held by the charter, correct).
+  - **Portal UAT (live, signed in, real data):** at 1440 px, 20 of 20 cards show the "Search relevance" caption under the percentage; with Student: India, 20 of 20 show the separate entry badge ("Entry rule published · India" or "Entry: check with provider · India"). At 412 px: 0 pill or badge overlaps with the title, no page overflow. Keyboard: `/` focuses search, Down then Enter opens Course details, Esc closes it.
+  - **Not done here:** Admin UAT of the Missing intakes card and Course start rules needs the Platform Admin's sign-in (the built-in browser is signed out; S1-Build does not enter passwords). The read `security.intakes_absence_summary_v1()` returns classes, queue, pilot, runs, events and credits live.
+  - **Found, not yet fixed (decision asked):**
+    - Proposal rows record `parser = 'intake-offering-v1'` (column default); `svc_intake_evidence_record_v1` does not store the worker's `intake-offering-v1.1`. Label only, no effect on admission.
+    - The runs table counts 43 Firecrawl credits; the vendor ledger counts 53 in the same window. The gap of 10 is not yet traced.
+    - Ledger page-of-50 read p95 4.4 ms, over the 2 ms target (claim pick p95 0.15 ms and point read p95 0.05 ms meet it).
