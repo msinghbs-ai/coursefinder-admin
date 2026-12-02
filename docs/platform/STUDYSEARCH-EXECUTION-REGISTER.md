@@ -2595,3 +2595,18 @@ The Platform Admin reported that Settings › API usage shows `website_developer
     - Rehearsal outcome: 84 raised (3 fixtures, 2 F4, 79 F3); 116 not raised (the course has a manual value, or already has a re-check item); 15 listed for the Platform Admin.
     - Nothing canonical changes: a re-check item only asks a person.
   - **Tests:** `s1547` added.
+
+## 3 Dec 2026 03:30 AEDT — S1-Build: s1546 and s1547 live; s1548 and s1549 record
+
+- **S1-Build, 3 Dec 2026 03:30 AEDT: overnight build Track W. s1546 and s1547 live; s1548 (F4) and s1549 (F6) recorded.**
+  - **s1546 live:** Pilot #1881 merged at 02:58 (head `20261212074000`). Deploy on merge, Security gates and Deployed UAT passed.
+    - Read-back (rolled-back probes, 03:24 and 03:26): `fee_course_pages_enqueue_v1` md5 `6a22aa57…` (edited). The fee reader queue went from 0 to 410 queued, then 370 as the reader works through it: courses with only an older-year fee are being read for the next year.
+  - **s1547 live:** Pilot #1882 merged at 03:06 (head `20261212076000`). Deploy on merge passed.
+    - Read-back: cohort fixture/raised 3, F4 raised 2 and not raised 5, F3 raised 79, not raised 111 and listed 15. Re-check items (field `fee_ai_recheck`): 89 (84 new). The Swinburne fixtures 092703G, 098002K and 111769E are with a person.
+  - **s1548 (F4, migration `20261212078000`, rehearsal md5 `9de58ca6`, passed against live s1547):**
+    - The university adapter's fee year is the page row's own year only (no adapter configuration, no run date). A row with no year is not written.
+    - A held value for the same year with a different amount is never replaced: a person re-check item is raised through `fee_admitted_recheck_v2`, at most `fees.adapter_recheck_per_run` (20, new setting) a run. The adapter wrote 314 fee changes in the last 7 days.
+    - Guard: `adapter_overwrite_v1` md5 `c7504120…` before the edit. Every other gate is unchanged.
+  - **s1549 (F6, worker v1.0.89; no migration):** the fee page reader takes a row's year from the row's own note (for example "*2026 fees"), which overrides the page or document heading year. Worker pins, `ai-prompts.json` and AI call-path line numbers updated; 1,255 related tests pass locally.
+  - **Live checks at 03:26:** cron active 135. Locks 7,589. G3 75/48, no drift.
+  - **Tests:** `s1548` and `s1549` added.
