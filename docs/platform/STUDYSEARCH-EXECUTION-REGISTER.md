@@ -2241,3 +2241,9 @@ The Platform Admin reported that Settings › API usage shows `website_developer
 - **Not recoverable:** past v3 calls were never written, so the usage figures start from the deploy. The rate windows hold only about a day.
 
 **S1-RM-Design, 1 Dec 2026 20:40 AEDT: s1513 live and read back.** Pilot #1846 merged after admin #1500; Deploy on merge 46607799252 passed; live head `20261210140000`; `pipeline.api_request_log_v1` md5 `b82886f7` (as rehearsed, run 46606307781). The website's 20:30 AEDT sync was logged: 10 of 10 calls (`sync_delta` 1, `providers` 3, `scholarships` 3, `search` 3; all 200; every row has its request id), matching the rate window. Settings › API usage read (`security.api_usage_versions_v1`): `website_developer_v3` 10 calls in 24 h, 0 errors, p95 3,959 ms, last used 1 Dec 20:30:57 AEDT. G3 75/48.
+
+## 2 Dec 2026 14:45 AEDT — S1-Build: consolidated prompt (14:00) — s1533 Master Delta & Gap Controller and s1534 missing intakes Step 1 v3
+
+- **Release:** one Pilot PR, migrations `20261211007000` (s1533) and `20261211008000` (s1534), worker v1.0.84, Admin "Missing intakes by reason" card and Provider policies › Course start rules, Portal "Search relevance" label and entry-evidence badge. Rehearsals 46803399195 (s1533, md5 5f79fdd5) and 46803261362 (s1534, md5 dff67a82) passed and rolled back.
+- **Baseline reconciliation:** see CURRENT-STATE 14:45 (every gate G1–G8 reproduced; search-document diff recorded; D9 cohort undefined in the repository).
+- **Post-deploy diagnostic dump:** recorded in the next entry after the live run (pilot and full queue, grouped by reason code with provider, run and spend).
