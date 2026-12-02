@@ -13,6 +13,8 @@ The architecture version numbers below are retrospective logical milestones, not
 
 [RFC-0001](RFC-0001-v7-gdam-onboarding-burst.md) preserves the s1530 onboarding-burst reservation. The [Master Delta & Gap Controller backend contract](MASTER-DELTA-GAP-CONTROLLER-DESIGN.md) is its normative engineering addendum (s1533/20261211007000, design only): event/freshness ledger, intake-only governance, country resources, source FSM, fencing/field locks and incremental v7 refresh. v7.1 remains proposed; the accepted/target baseline above is unchanged.
 
+[v7.1 + GDAM integration design v1.1](V7.1-GDAM-INTEGRATION-DESIGN.md) reviews the supplied queue/scheduler research, defines the integration boundaries and supplies an editable [SVG](visuals/studysearch-v7.1-gdam-integration-v1.1.svg), [PNG](visuals/studysearch-v7.1-gdam-integration-v1.1.png) and [PDF](visuals/studysearch-v7.1-gdam-integration-v1.1.pdf). Proposed design; existing C01-C25 runtime acceptance remains required.
+
 ## Evolution at a glance
 
 | Architecture | Period | Design shift |

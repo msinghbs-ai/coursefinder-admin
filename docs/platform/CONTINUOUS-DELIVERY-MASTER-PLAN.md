@@ -814,6 +814,8 @@ Account for each course, repair known cases continuously and prove two unattende
 
 ### 6.10 Master Delta & Gap Governor — backend-only contract (2 Dec 2026)
 
+Visual design update 02 Dec 2026 11:39 AEDT: [v7.1 + GDAM integration v1.1](globaled-pim/V7.1-GDAM-INTEGRATION-DESIGN.md) reviews the supplied research and maps exact ownership, strict lease expiry, persistent manual locks, uncertain-cost handling and GDAM/refresh boundaries. [SVG](globaled-pim/visuals/studysearch-v7.1-gdam-integration-v1.1.svg) / [PDF](globaled-pim/visuals/studysearch-v7.1-gdam-integration-v1.1.pdf). Same s1533 backend reservation; no new queue, scheduler, credential, activation, release or accepted architecture version.
+
 Research update 02 Dec 2026 11:20 AEDT: [targeted verification and C01–C25 disposition](nz-enrichment-brief/2026-12-02-master-delta-gap-controller-audit.md#targeted-research-and-live-verification--2-december-2026), [exact plans/evidence](nz-enrichment-brief/2026-12-02-master-delta-gap-controller-evidence.json). Controller objects absent;0/25 integrated cases executed. Actual selector body5.347ms ranks231 for15; RPC46.867ms. AI US$10 confirmed; global actual+reserved hard-cap proof outstanding. Existing cron health/pruning retained. Backend claim renumbered s1533/20261211007000; main IQ s1532 and held D9 timestamp preserved.
 
 Canonical engineering specification and independent audit: [Master Delta & Gap Controller](globaled-pim/MASTER-DELTA-GAP-CONTROLLER-DESIGN.md), backend addendum to RFC-0001. S1-Build remains sole implementation/integration/release owner. Parent s1530/20261211003000 is preserved; s1533/20261211007000 is the separate detailed backend contract reservation, not a test pass or migration applied.

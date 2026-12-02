@@ -1,10 +1,12 @@
 # Master Delta & Gap Controller — backend engineering design and architectural audit
 
-**Version:** 1.0, 2 December 2026 AEDT. **Mandate:** Platform Admin, “Backing Engine Architectural Review (Master Delta & Gap Controller)”. **Author/reviewer role:** SS-Programme-Control; S1-Build remains sole engineering integration/release owner.
+**Version:** 1.1, 2 December 2026 AEDT. **Mandate:** Platform Admin, “Backing Engine Architectural Review (Master Delta & Gap Controller)”. **Author/reviewer role:** SS-Programme-Control; S1-Build remains sole engineering integration/release owner.
 
 **Verdict:** viable with the contracts below; the earlier RFC is not sufficient evidence of implementation readiness. This document is the normative backend addendum to [RFC-0001](RFC-0001-v7-gdam-onboarding-burst.md), not another planner, queue or programme register. It does not assess Portal or Admin presentation. The v6.0 accepted baseline and v7.0 target remain unchanged; v7.1 is a proposed refinement until production acceptance.
 
 **Claims (research reconciliation, 2 Dec 2026):** parent `s1530 / 20261211003000` is preserved. Backend reservation is now **s1533 / 20261211007000**, proposed guard `cf-247-s1533-master-delta-gap-governor-contract.spec.mjs`, pending S1-Build integration of Admin #1519. Main now assigns `s1532 / 20261211005000` to IQ-00676, and the held D9 branch claims `20261211006000`; both take precedence over this previously unmerged reservation. Portal `s1531 / 20261211004000` is preserved. Previous backend s1532 reservation is withdrawn; never run two migrations/specs under that ID. Recheck live/main/open claims before integration. These are design reservations, not an implemented spec or applied migration. No migration SQL is added by this package.
+
+**Visual integration:** [v7.1 + GDAM design/research review](V7.1-GDAM-INTEGRATION-DESIGN.md) with [architecture graphic](visuals/studysearch-v7.1-gdam-integration-v1.1.svg) and [printable PDF](visuals/studysearch-v7.1-gdam-integration-v1.1.pdf). This revision makes the existing ownership and recovery contracts explicit; no additional implementation slice or authority is created.
 
 ## 1. Audit evidence and findings
 
