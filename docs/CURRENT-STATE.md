@@ -413,6 +413,19 @@ s1402 (S2-Build, integrated by S1) puts the daily AER validation renewal on two 
     - Publication: the course is `unpublished` in both the catalogue and the search document. What the website returns follows the provider Published switch (G3 rule).
     - Page `22a05253` is the Bachelor page, so its 8 active rows on 0101951 (`9baedf50`) come from the right page. Its metadata `course_id` names the Diploma `de0e3d48`. Re-attribution is held under the Platform Admin's 11:33 instruction.
 
+- **S1-Build, 3 Dec 2026 02:50 AEDT: overnight build Track W. s1545 live; s1546 in release; s1547 (fee exposure re-checks) recorded.**
+  - **s1545 live:** Pilot #1880 merged at 02:43 (head `20261212072000`). Deploy on merge, Security gates and Deployed UAT passed.
+    - Read-back (rolled-back probe, 02:48): `svc_fee_ai_record` md5 `912a8e8b…` (the rehearsed definition). The live worker is `coverage-sweep-worker-v1.0.88` (edge function version 420) and its schema holds `not_stated`.
+    - Cron active 136. Locks 7,589. G3 75/48, no drift.
+  - **s1546:** Pilot #1881 opened at 02:35 (labels `live-dry-run`, `automerge`).
+  - **s1547 (exposure, D12; migration `20261212076000`, rehearsal md5 `bc667be8`):**
+    - Exposure (admitted provider tuition values): F2 (no stated audience) 0; F3 (the admitting read held more than one fee year) 205; F4 (an adapter value replaced an AI value of the same year with a different amount) 7. Total 212, by provider: Canterbury 102, Otago 58, Victoria University 11, Selkirk College 7, Flinders 7, the rest 27.
+    - The Swinburne fixtures (092703G, 098002K, 111769E) are adapter values, which `fee_admitted_recheck_v1` refuses. `security.fee_admitted_recheck_v2` is an md5-guarded copy of v1 (`79e49f4b…`) that also takes an adapter value; it raises the same person re-check item, so the existing decision applies.
+    - `pipeline.fee_exposure_cohort` orders the work: Swinburne fixtures, then Victoria University, then F4, then F3. Up to `fees.exposure_recheck_max` (200, new setting) are tried.
+    - Rehearsal outcome: 84 raised (3 fixtures, 2 F4, 79 F3); 116 not raised (the course has a manual value, or already has a re-check item); 15 listed for the Platform Admin.
+    - Nothing canonical changes: a re-check item only asks a person.
+  - **Tests:** `s1547` added.
+
 - **S1-Build, 3 Dec 2026 02:25 AEDT: overnight build Track W. s1544b live; s1545 in release; s1546 (F8, year-aware fee enqueue) recorded.**
   - **s1544b live:** Pilot #1879 merged at 02:18 (head `20261212070500`). Deploy on merge, Security gates and Deployed UAT passed. The next-year provider tuition scope (international) is now seeded as missing for international-open courses without it.
   - **s1545:** Pilot #1880 opened at 02:24 (labels `live-dry-run`, `automerge`).
