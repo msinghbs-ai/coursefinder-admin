@@ -407,6 +407,32 @@ s1402 (S2-Build, integrated by S1) puts the daily AER validation renewal on two 
     - Publication: the course is `unpublished` in both the catalogue and the search document. What the website returns follows the provider Published switch (G3 rule).
     - Page `22a05253` is the Bachelor page, so its 8 active rows on 0101951 (`9baedf50`) come from the right page. Its metadata `course_id` names the Diploma `de0e3d48`. Re-attribution is held under the Platform Admin's 11:33 instruction.
 
+- **S1-Build, 3 Dec 2026 01:35 AEDT: P0 intake recovery. s1541 live; s1542 (WP1 to WP3, WP5) in release** (decisions: `docs/platform/intakes-absence-ladder/2026-12-03-p0-intake-recovery-design-decisions.md`).
+  - **s1541 live:** Pilot #1875 merged at 00:03 (head `20261212064000`); Deploy on merge, Security gates and Deployed UAT passed.
+    - Read-back at 00:08: 137 active cron jobs. `fee-reader` and `fid-det-sweep` cron rows are off and marked retiring; their lanes ran at 00:07 and 00:08.
+    - Locks 7,589. G3 75/48, no drift.
+  - **WP0 correction:** the objects reported as live-only at 23:45 are defined in `supabase/migrations-archive/`. No live-only object was found. Their live definitions were not compared byte for byte with the archived files.
+  - **WP0 root cause:**
+    - The date planner is driven by each intake's inputs fingerprint. Over its next 2,000 candidates it returns 0 rows: no input has changed since 11:26 AEDT on 2 Dec.
+    - The fence is not the cause (0 events).
+    - Calendar qualification is on, with 135 intake calendar proposals (93 providers) held, each with a recorded reason.
+    - The stored re-read had no recurring route, and 40 re-reads were stuck at `sent_to_ai` from 13 Nov.
+  - **s1542 (migration `20261212066000`, rehearsal md5 `877ea83f`):**
+    - Lane `calendar-reread`: the retiring cron command byte for byte, hourly, change-gated by `svc_calendar_reread_next_v2`. No new cron.
+    - Stuck AI re-reads are read again from the stored copy.
+    - Evidence selector: intake calendars only, verified edition first, unchanged input skipped.
+    - `HELD:BUDGET_GATE` is typed: tier 2/3 becomes `HELD:TIER_POLICY`, released only when a stored calendar appears; tier 0/1 becomes a next-day retry. All 588 existing rows are reclassified with no state change.
+    - Coverage read model `security.intake_coverage_v1` and `public.admin_intake_coverage_v1`, with checkpoint cohort `p0-2026-12-02`.
+    - Self-tests INT-P0-03, 04, 06, 07, 08 and 10 passed in the rehearsal (rolled back).
+  - **Baseline (checkpoint `p0-2026-12-02`, 36,163 active AU/NZ/CA courses):**
+    - Any intake: 13,777 (38.10%).
+    - Dated: 3,408 (9.42%).
+    - Future-dated: 3,401 (9.40%).
+    - Intake rows: 32,169 active, 26,344 with no date.
+  - **DECISION REQUIRED:** the 135 held calendars. Recommended: review the 2027 and 2028 held calendars on Course start rules.
+  - **Next:**
+    - s1542 deploy and acceptance. Run now on an eligible cohort; BLOCKED if the planner still has no due work.
+    - Delivered-slice mock-up of Data Delivery › Intakes.
 - **S1-Build, 2 Dec 2026 23:45 AEDT: P0 intake recovery. WP0 live baseline done; s1541 (folded cron rows retiring) in release** (assignment issued 23:20 AEDT, lodged in `docs/platform/intakes-absence-ladder/`). Live reads were made through the rolled-back dry-run workflow (probe branch `s1-build-s1541-wp0-probe`, never merged).
   - **a. Baseline:**
     - Head `20261212061000`. G3 75/48, no drift. Manual locks 7,589. Layer 4 pending 1,976.
