@@ -7223,3 +7223,27 @@ Read-only. Acknowledged in the S2-AER Drive document at 09:55 AEDT. No row chang
   - **TIWA, PC-1050:** TAFE International Western Australia has 0 provider-matrix rows and one source (`tafeinternational.wa.edu.au/tafe-courses/tafe-admission-requirements`) whose only run failed with 0 rows. Not repeated. The shared table goes through the existing provider-matrix route and exact course exceptions through the course route, once S1-Build qualifies the stored copy; no new architecture.
   - **Container matrix PDF (PC-1018):** no qualified already extracted container matrix PDF is in the database for this lane (no new source row); the existing admission path and one-slot gateway are S1-Build's. Nothing prepared by guesswork.
   - **Still open:** 12:13 AEDT read cycle not yet run (second result-bearing read cycle); RMIT 077512F and Deakin 114205F packs need a Curator; 7 matrix re-reads timed out (S1-Build). No spend by this lane.
+
+- **S1-Build, 3 Dec 2026 10:00 AEDT: AU first (Platform Admin 09:39) and calendar recovery FAIL fix (s1555, Platform Admin 09:43).**
+  - **Runtime settings 09:39 (direct SQL, read back, logged in admin_control_events):**
+    - Firecrawl shares inside the 10,000 daily total: reads 3,000 → 5,000; course_search 2,000 → 2,500; central 3,000 → 1,500; scholarships 2,000 → 1,000. Other (200) and pdesc (300) are unchanged.
+    - Note: the shares now add up to 10,500, above the 10,000 total; the total still caps the day.
+    - `enrich.focus_countries` stays AU; `enrich.focus_top_n` 50 → 1,000 (all AU).
+  - **Course links:**
+    - 29 stopped AU universities that had queued searches were resumed once (`pipeline.firecrawl_search_resumes`). The stop rule is unchanged.
+    - `course_link_search_eligible_v1()` = 434.
+    - Correction: the 1,187 reported earlier was queued searches, not universities.
+  - **Page re-capture (started today through an existing route, no release, no new cron):**
+    - The existing university re-read route (`pipeline.university_reread_requests`, processed every minute by `security.university_reread_process_v1`, 10 universities at a time) marks bound pages due for re-read now. Request `9b61be0f`: 1,050 AU universities, highest gap first, 14,572 pages.
+    - Scope is bound AU pages of active international courses with no fee for next year (15,561) or past intake dates (7); 15,564 in all.
+    - Reads use the scheduled reads share (5,000 a day).
+    - Held, needs audience recipe: UTS (73 pages), Swinburne (203) and Newcastle (252, domestic-only fee rows).
+  - **Calendar recovery FAIL (MT-20261203-0840-calendar-recovery, 09:40): 16 calendars approved by rule since 07:18, 0 calendar-v3 dates at 09:26.**
+    - Cause 1: a Rule B qualification row was made only after the apply had given a university calendar rows, and the queue takes one university every 10 minutes.
+    - Cause 2: the apply's 200 rows went to rows with a page date, the pilot share and focus-ranked universities first. Seven newly approved universities were never examined.
+    - **s1555 (migration `20261212090000`, rehearsal md5 `5e2a3b6d`):**
+      - an approval trigger asks Rule B at once, by any route, with a catch-up for earlier approvals;
+      - the Rule B queue takes asked universities first, focus countries (`enrich.focus_countries`) first;
+      - the plan takes the first round of every newly approved university before anything else, focus countries first;
+      - the apply returns `by_provider` (examined, produced, held by reason); the intake-dates-apply rule is one statement (`security.intake_dates_apply_run_v1`) so its result is kept in `admission_rule_runs`.
+    - Guard: `tests/uat/cf-247-s1555-new-calendar-first-contract.spec.mjs`.
