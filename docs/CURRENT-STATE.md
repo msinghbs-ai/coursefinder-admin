@@ -407,6 +407,21 @@ s1402 (S2-Build, integrated by S1) puts the daily AER validation renewal on two 
     - Publication: the course is `unpublished` in both the catalogue and the search document. What the website returns follows the provider Published switch (G3 rule).
     - Page `22a05253` is the Bachelor page, so its 8 active rows on 0101951 (`9baedf50`) come from the right page. Its metadata `course_id` names the Diploma `de0e3d48`. Re-attribution is held under the Platform Admin's 11:33 instruction.
 
+- **S1-Build, 2 Dec 2026 21:30 AEDT: s1538 live (Pilot #1872, head `20261212050000`); s1539 in release.**
+  - **Deploys:** Deploy on merge 46859285523 and Security gates 46859289527 passed.
+  - **Live read-back (21:16):**
+    - The `fee-reader` and `fid-det-sweep` cron rows are off; their lanes and `mdg-reaper` are registered live.
+    - Fee ledger: 45,545 rows.
+    - Fence events: 0.
+    - Manual locks: 7,588.
+    - `calendar-reread` register: retiring; `svc_calendar_reread_record`: active.
+  - **Maintenance pause in effect:** at 20:58:27 AEDT a Platform Admin account paused the pipeline ("testing DB load", window `8f406bb1`; 134 jobs off, 0 active cron rows at 21:16). Every lane, including the new ones, waits for the resume.
+  - **Found:** the pause's snapshot listed `fee-reader` and `fid-det-sweep` as on. `pipeline.resume_from_maintenance` would have switched them on again, and each job would have run twice (cron and lane).
+    - Both snapshot rows were marked left off at 21:16 (`admin_control_events`, area `maintenance`, action `snapshot_amend`).
+    - s1539 (migration `20261212051000`) makes resume leave off any job a live lane or rule dispatches. Its rolled-back rehearsal passed.
+  - **Pending:**
+    - The acceptance run of the lanes after the resume.
+    - Platform Admin acceptance of the Enrich fields mock-up: https://claude.ai/artifact/3Pu6ZA9QbYLLQHnZhcmw7H
 - **S1-Build, 2 Dec 2026 21:00 AEDT: intakes and fees review lodged; live retirement audit; s1538 in release** (Platform Admin prompt 20:12 AEDT).
   - **Review:** `docs/platform/2026-12-02-intakes-fees-ondemand-workflow-review.md`.
   - **Platform Admin answers (20:30):**
