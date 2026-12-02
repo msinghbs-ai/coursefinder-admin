@@ -1448,3 +1448,18 @@ The Platform Admin reported that Settings › API usage shows `website_developer
       - the plan takes the first round of every newly approved university before anything else, focus countries first;
       - the apply returns `by_provider` (examined, produced, held by reason); the intake-dates-apply rule is one statement (`security.intake_dates_apply_run_v1`) so its result is kept in `admission_rule_runs`.
     - Guard: `tests/uat/cf-247-s1555-new-calendar-first-contract.spec.mjs`.
+
+- **S1-Build, 3 Dec 2026 10:20 AEDT: s1555 live; s1556 calendar search yield; s1557 chain on completion; admission map committed.**
+  - **s1555 live 10:00** (Pilot #1890; head `20261212090000`; trigger on, apply command one statement). Runtime: `batch.intake_rule_b_qualify` 1 → 2 (82 Rule B qualifications asked by the catch-up; logged).
+  - **s1556 (migration `20261212092000`, rehearsal md5 `12a9e8aa`):** S1-Monitor FAIL MT-20261203-0930-calendar-yield.
+    - A calendar search that finds nothing tries once more with the Firecrawl setting `calendar_search_query_second` (intake, term, course start and important dates).
+    - After that it is held as `no_published_calendar` (trigger `new_season`, `calendar.no_published_revisit_days` 90).
+    - Searches are taken AU first. The 177 "none" searches are re-queued once.
+  - **s1557 (migration `20261212094000`, rehearsal md5 `07d30a0b`):** Platform Admin 09:50, value admitted within 30 minutes of capture. A course page read now runs, for that course:
+    - its page admission (the same plan, guards and extractor as coverage-admit and coverage-admit-intakes, for a one-course window);
+    - its bounded intake dates apply (unless the scheduled apply holds the lock);
+    - a fee reader request, only when the page shows an international fee and there is no next-year fee.
+    - Settings `chain.on_completion`, `chain.focus_countries_only`, `chain.admit_rows_per_course`.
+    - `pipeline.course_chain_runs` and `security.time_to_admit_v1(since, n)`. Sweeps stay. No new cron.
+  - **Admission map** committed: `docs/platform/admission-map/AU-FIELD-ADMISSION-MAP.md` (from the Platform Admin's Drive copy; kept current).
+  - **Guards:** `cf-247-s1556-calendar-search-second-wording-contract`, `cf-247-s1557-course-chain-on-completion-contract`.
