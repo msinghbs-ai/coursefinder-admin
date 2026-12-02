@@ -1670,6 +1670,7 @@ Each row is owned by the lane named and none blocks another. S1-Build keeps this
 - 1 Dec 2026 22:30 AEDT, S1-Build: s1518 ledger counts nested scholarship candidate reads (no more idle rows for working runs).
 - 1 Dec 2026 22:45 AEDT, S1-Build: s1519 outcome codes on the final ledger state (DW-33.2); AU17 transport live, rotation by holder; INTAKE-PAGE-01 10 read, 0 readings.
 - 1 Dec 2026 23:20 AEDT, S1-Build: s1520 bounded E16 description re-offer (hourly dispatcher target); s1521 fee-row-to-course Layer 4 path, 2 Newcastle items raised.
+- 2 Dec 2026 11:25 AEDT, S1-Build: D9 notice confirmed by the Platform Admin; #1709 (s1286, `20261211006000`) released. For S1-API-Frontend-Delivery: issue Developer Guide Issue 8 (drafts/issue-8 already describes `course_general`).
 - 2 Dec 2026 11:10 AEDT, S1-Build: S1 addendum: s1532 (IQ-00676 embed ledger) in release; D9 s1286 rebased to `20261211006000` (post-s1387 resolver guard), waits only for the Wix/Zoho notice confirmation.
 - 2 Dec 2026 09:20 AEDT, S1-Build: s1531 live (#1859; head `20261211004000`; instant matches in about 0.1 s on the live Portal); main green; S1 consolidated prompt Steps 0 to 3 delivered.
 - 2 Dec 2026 07:20 AEDT, S1-Build: s1527 to s1529 live (#1857); main-green fix #1858 (CI npm installs without --prefer-offline, ws security override); S1 prompt Step 2 fast search in release as s1531 (`20261211004000`; renumbered off the s1530 / `20261211003000` v7 GDAM reservation).

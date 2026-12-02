@@ -397,12 +397,13 @@ Held: QS World University Rankings 2021–2027 and Times Higher Education World 
 2. the provider's row for this course and country;
 3. the course's band, looked up in the provider's table for the country;
 4. the provider's minimum for the country and the course level;
-5. otherwise, contact the provider.
+5. the course's own requirement for international or all students that names no country (`course_general`, scope `all_countries`);
+6. otherwise, contact the provider (also step 5).
 
 | Field | Notes |
 |---|---|
 | `country` | The `edu_country` you sent, in capitals |
-| `step`, `rule` | 1–5: `course_override`, `course_country_row`, `band_ladder`, `provider_minimum`, `contact_provider` |
+| `step`, `rule` | 1–5: `course_override`, `course_country_row`, `band_ladder`, `provider_minimum`, then `course_general` or `contact_provider` (both step 5). Show `course_general` rows like `course_override` rows: each `text` as the provider states it, for all international applicants |
 | `outcome` | `minimum_published`, `case_by_case` or `contact_provider` |
 | `rows[]` | `qualification`, `study_level`, `min_grade`, `scale`, `scale_stated`, `band`, `conditions`, `quote`, `as_at`, `edition`, `case_by_case` |
 | `note` | Why no table row applied, when `step` is 5. One of: "The provider publishes a band table for this country, but the course page prints no band to enter it with."; "The course band … has no published row for this country and level."; "The provider publishes rows for this country, none for this course's level."; "No published requirement for this country." You may show it under the "contact the provider" message |
