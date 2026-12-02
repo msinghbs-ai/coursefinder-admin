@@ -62,3 +62,18 @@ Approving these calendars is the only input that would let the planner fill new 
 1. **Review the 2027 and 2028 held calendars on Course start rules** (recommended). It starts with the rule refusals that do not involve a rejected address.
 2. Keep the rule as it is, and let new calendar re-reads produce fresh proposals.
 3. Relax a qualification setting. That is a policy change, and is not proposed here.
+
+## 3 Dec 2026 07:10 AEDT: intakes go-ahead (S1-Build, s1550)
+
+- **Calendar holds are engineering work, not Platform Admin decisions.** A held calendar is recovered by finding, fetching, reading and qualifying another official source. Only a conflict with a person's decision goes to the Platform Admin: a contradiction with an approved or hand-set calendar, a rejected or withdrawn value, or a container (binary PDF) run.
+- **D6 does not gate the existing lanes.** The v7.1 capability switches apply only to the new Governor admission path.
+- **Calendar search runs on the university's own host.** Before, it ran only for universities with a course link recipe. The query names the next Melbourne year, and found addresses are kept only on that host (at most 3 a search).
+- **Recovery queue.** These go into the existing provider-facts lane:
+  - every university with undated intake rows and no usable calendar;
+  - every university whose calendar is held for a recoverable reason.
+- **Not queued:**
+  - terminal holds (adds_no_new_value);
+  - conflicts with a person's decision;
+  - manual locks;
+  - blocked_word, which is reviewed against its quotes.
+- **Rule B by rule.** A university whose Rule B qualification test passes unchanged is listed by the job itself while `intake_dates.rule_b_auto_list` is 1. This is logged as a machine decision. A failed later check still takes it off. `intake_dates.month_unique_match` stays 0.

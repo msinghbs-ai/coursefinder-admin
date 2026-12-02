@@ -16,3 +16,4 @@ Missing and undated course intakes. Domain owner: `S1-RM-Design` (exact intake d
 
 Related: `../2026-12-02-aer-scholarship-gridlock-assessment-review.md` (AER and scholarship gridlock review, same day).
 - `2026-12-03-overnight-morning-pack.md`: S1-Build morning pack for the overnight fees and intakes build (live releases, outcomes, held items, decisions required).
+- `2026-12-03-intakes-go-ahead-assignment.md`: Platform Admin go-ahead (3 Dec 06:31): calendar holds are engineering, not Platform Admin decisions; find, fetch, read, qualify and fill.
