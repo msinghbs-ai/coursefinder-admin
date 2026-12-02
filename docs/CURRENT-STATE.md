@@ -407,6 +407,39 @@ s1402 (S2-Build, integrated by S1) puts the daily AER validation renewal on two 
     - Publication: the course is `unpublished` in both the catalogue and the search document. What the website returns follows the provider Published switch (G3 rule).
     - Page `22a05253` is the Bachelor page, so its 8 active rows on 0101951 (`9baedf50`) come from the right page. Its metadata `course_id` names the Diploma `de0e3d48`. Re-attribution is held under the Platform Admin's 11:33 instruction.
 
+- **S1-Build, 2 Dec 2026 17:55 AEDT: s1536 and s1537 live (Pilot #1864, #1865; head `20261211011000`). AER gridlock v3 priorities 1, 4 and 6: verdict PASS. The parts left belong to people or to other lanes.**
+  - **Release:** #1864 Deploy on merge 46821448141 and Security gates 46821450730 passed; #1865 Deploy 46825312852 and Security 46825316075 passed. Admin #1528 and #1529 merged and read back.
+  - **Run now (governed lane runs 17:03 and 17:32 AEDT, then scheduled run 752 at 17:13):**
+
+    | Check (AEDT) | Before | After | Result |
+    |---|---:|---:|---|
+    | Unlinked `active_rows_exist` items with no route (17:32) | 318 | 0 | PASS: 286 routed; 32 now have a request |
+    | E13 recovery requests, scheduled run (17:13) | 0 (run 749) | 36 (run 752) | PASS: 48 candidates, 12 held with reasons recorded, `silent` false |
+    | Stale `requested` replacement requests (17:01) | 113 | 0 | PASS: settled as refused through the D-R2 guard, one record at a time |
+    | Unresolved-identity courses that pass AER title identity (17:50 rebuild) | 35 | 0 | PASS: 33 `excluded` (hidden or not AER-eligible provider), 2 `source_unreadable` (failed read). None can be read until the provider policy changes |
+    | Title-bound courses failing both identity checks, listed for a person (17:03) | 84 at 15:45 | 86 (NZ 80, AU 6) | BLOCKED on a person: no decision recorded yet, no withdrawal |
+    | Open no_source findings still saying "needs D-A1" or asking for a Platform Admin decision (17:42) | 1,271 | 0 | PASS |
+    | Alerts | none | 2 queue-watch rows | PASS: E13 alert opened 17:04 on the old silent run 751 and resolved 17:19 after run 752; none delivered |
+
+  - **Routes of the 286 still unlinked (17:32):** `e13_due` 117, `manual_lock` 98, `waits_for_person` 61, `ready_for_review` 5, `person_decides_rows` 3, `no_stored_copy` 2.
+  - **Outcomes of the 36 E13 requests (17:52, failures by reason):**
+    - 8 superseded (a new read waits in Layer 4).
+    - 15 refused: still drops a printed requirement.
+    - 3 refused: domestic rows stored for everyone.
+    - 3 refused: cut at the row limit.
+    - 1 refused: drops a printed requirement and stores domestic rows for everyone.
+    - 1 refused: page proof does not admit.
+    - 1 refused: states no requirement.
+    - 4 skipped (no proven course page); they settle as refused at the next run.
+    - The refusals are reader quality (priority 2, S2-Build).
+  - **No-source finding routes after s1537 (17:42):** `course_pages_read` 578, `nothing_stored` 354, `course_pages_unconfirmed` 323, `weak_page_only` 16. Only 354 providers truly have nothing stored, which matters for the priority 7 spend decision.
+  - **Report:** `public.admin_aer_gridlock_report_v1` returns the hourly snapshot (lane `aer-gridlock-report`). The live build takes 2 to 11 s, over the 8 s limit of a signed-in read.
+  - **Spend:** OpenRouter $74.0747 to $73.8904 between 17:00 and 17:45 AEDT ($0.18, all lanes; E13 estimate $0.10). Firecrawl 0. No paid discovery.
+  - **Safety (17:52):** manual locks 7,588; G3 functions 75; active cron 135; no new cron job (three lanes on the existing dispatcher); Layer 4 pending 1,997, none decided; 0 entry requirements withdrawn since deploy.
+  - **Open, for the Platform Admin:**
+    - The E13 pilot total (`aer.e13_recover_total_max`, 1,000) is almost used: about 996, with room 4 at 17:32. The 117 `e13_due` reads wait until it is raised, or are held as `e13_refused`.
+    - 86 revalidation decisions.
+    - Priority 5 is held.
 - **S1-Build, 2 Dec 2026 17:05 AEDT: AER gridlock v3 lodged; s1536 (priorities 1, 4 and 6) in release.** Assessment: `docs/platform/aer/2026-12-02-aer-gridlock-assessment-v3.md`. Priority 5 is held until S2-Build's reader fix.
   - **Investigation (read-only, 16:27 to 16:45 AEDT):** the 815 `active_rows_exist` items reproduce (423 refused, 74 completed, 318 unlinked). Of the 318: 149 eligible for a corrected read but outside the E13 list written on 13 Nov; 98 manual lock on the course URL; 61 waiting for a person (course identity); 5 complete, waiting for review; 3 a person decides rows; 2 no stored copy. Run 749's 31 E13 candidates were all refused by the recovery rule (15 lock, 16 waiting for a person), unrecorded. The 113 stale requests all name a corrected read that failed after its last try; the settle step skipped failed reads. The 35 passing title identity were marked unresolved by the outcome register (30 hidden providers, 3 not AER-eligible, 2 read deterministically). Title-bound courses failing both checks: 86 (NZ 80, AU 6) at 16:42.
   - **Rehearsal (rolled back, live head `20261211009000`):** 113 requests settled as refused (E13 pilot total 962 to 964); 318 routed (e13_due 149, manual_lock 98, waits_for_person 61, ready_for_review 5, person_decides_rows 3, no_stored_copy 2), unlinked without a route 0; revalidation 371 checked, 86 listed; E13 preview with every provider: 48 candidates, 36 asked (room 36), held reasons recorded.
