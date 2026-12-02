@@ -1299,3 +1299,17 @@ The Platform Admin reported that Settings › API usage shows `website_developer
     - The missing scope "provider_current_tuition, international, next Melbourne year" is seeded for every international-open course without it.
     - v1 rows leave the evaluation schedule (kept). No canonical fee change (checked).
     - Rehearsal counts for next-year provider tuition: covered AU 3,470, NZ 738, CA 129 = **4,337** (the assignment's all-active 2027 baseline). Missing (international-open): AU 22,221, CA 3,729, NZ 1,422 = 27,372, so 27,372 + 4,307 = **31,679** (the international-open denominator).
+
+- **S1-Build, 3 Dec 2026 02:10 AEDT: overnight build Track W. s1544 live (F7); s1544b (F7 step 3, next-year seed) and s1545 (F2 and F3, fee writer) in release.**
+  - **s1544 live:** Pilot #1878 merged at 01:58 (head `20261212070000`). Deploy on merge, Security gates and Deployed UAT passed.
+    - The gate's dry run first hit the 60 s statement limit (57014). The canonical-fee guard now reads count, sum and last change, and the next-year seed moved to its own migration (s1544b), so each runs inside the limit. Rehearsal md5 `9224b1d3`.
+    - Read-back (rolled-back probe, 02:03): the capture trigger is the v2 definition (md5 `ab4da8fe…`, was `1e491937…`). Fee completeness rows at scope v2 after the seed: 115,927.
+  - **s1544b (F7 step 3, migration `20261212070500`, rehearsal md5 `913905f1`, passed against live s1544):**
+    - Seeds "provider_current_tuition, international, next Melbourne year" (scope v2) as missing for every active course open to international students without it. Rolling year, never a written year.
+    - A course with a manual tuition lock is seeded locked (not scheduled). No canonical fee change; locks, cron rows and G3 75/48 checked.
+  - **s1545 (F2 and F3, migration `20261212072000`, rehearsal md5 `c9d02ab1`; worker v1.0.88):**
+    - F2: the fee reader returns `international`, `domestic` or `not_stated`, and never assumes international. The writer holds a row with no proven audience as `audience_unproven`; it never defaults to international.
+    - F3: when a page carries more than one fee year, the writer keeps one edition per course: next year first, then the current year, then a dated year, then an undated row. Editions are never mixed.
+    - Guard: `svc_fee_ai_record` md5 `90a9bfb5…` before the replace.
+  - **Tests:** `s1544` (narrowed to scope v2), `s1544b` and `s1545` added. Register regenerated: 1,315 specs, 5,706 tests.
+  - **Live checks at 02:03:** cron 137 (none added). Locks 7,589. G3 75/48, no drift.
