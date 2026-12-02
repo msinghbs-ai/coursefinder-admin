@@ -15,3 +15,4 @@ Missing and undated course intakes. Domain owner: `S1-RM-Design` (exact intake d
 | `2026-12-02-step1-v1-review.md` | Review of Step 1 v1 (calendar-read queue) | Superseded by v2, then v3 |
 
 Related: `../2026-12-02-aer-scholarship-gridlock-assessment-review.md` (AER and scholarship gridlock review, same day).
+- `2026-12-03-overnight-morning-pack.md`: S1-Build morning pack for the overnight fees and intakes build (live releases, outcomes, held items, decisions required).

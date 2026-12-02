@@ -2610,3 +2610,18 @@ The Platform Admin reported that Settings › API usage shows `website_developer
   - **s1549 (F6, worker v1.0.89; no migration):** the fee page reader takes a row's year from the row's own note (for example "*2026 fees"), which overrides the page or document heading year. Worker pins, `ai-prompts.json` and AI call-path line numbers updated; 1,255 related tests pass locally.
   - **Live checks at 03:26:** cron active 135. Locks 7,589. G3 75/48, no drift.
   - **Tests:** `s1548` and `s1549` added.
+
+## 3 Dec 2026 04:45 AEDT — S1-Build: morning pack; §7 stop; s1548 and s1549 held
+
+- **S1-Build, 3 Dec 2026 04:45 AEDT: overnight build morning pack. §7 safety stop (active cron 137); s1548 and s1549 HELD.**
+  - **Morning pack:** `docs/platform/intakes-absence-ladder/2026-12-03-overnight-morning-pack.md`. It covers what is live, the outcomes, held items, decisions required, and the HANDOVER.
+  - **§7 stop:** active cron jobs read 137 at 04:23 and 04:33 (135 at 03:26, 136 at 02:48). This build added no cron job; none is double-routed, retiring or retired. Releases stopped.
+  - **Held:** `automerge` removed, with a comment, from Pilot #1885 (s1548, F4; replaces #1883) and #1884 (s1549, F6, worker v1.0.89).
+  - **GitHub fault from about 03:50:** pull request events were not delivered (no checks started on #1883 or #1885). Run lookups by commit returned 0, so #1884's evidence parity read failed ("parity outcome missing") although every check passed.
+  - **Outcomes (01:20 to 04:05):**
+    - Fee reader: 337 rows. Admitted 23, unchanged 67, review 35, domestic 150, audience_unproven 13. Rows for 2027: 79.
+    - Fee exposure: 84 re-checks raised (Swinburne fixtures included), 15 listed.
+    - Intakes: net dated 0.
+    - Spend: AI US$0.31. Firecrawl 45,773 left; the `find_page` run is finished and the burn is down to about 150 credits an hour.
+  - **Checks at 04:23:** locks 7,589. G3 75/48, no drift. Layer 4 pending 1,989.
+  - **Not deleted:** `db-schema-dump/46901958036` (the proxy refuses deleting a workflow-made branch).

@@ -413,6 +413,19 @@ s1402 (S2-Build, integrated by S1) puts the daily AER validation renewal on two 
     - Publication: the course is `unpublished` in both the catalogue and the search document. What the website returns follows the provider Published switch (G3 rule).
     - Page `22a05253` is the Bachelor page, so its 8 active rows on 0101951 (`9baedf50`) come from the right page. Its metadata `course_id` names the Diploma `de0e3d48`. Re-attribution is held under the Platform Admin's 11:33 instruction.
 
+- **S1-Build, 3 Dec 2026 04:45 AEDT: overnight build morning pack. §7 safety stop (active cron 137); s1548 and s1549 HELD.**
+  - **Morning pack:** `docs/platform/intakes-absence-ladder/2026-12-03-overnight-morning-pack.md`. It covers what is live, the outcomes, held items, decisions required, and the HANDOVER.
+  - **§7 stop:** active cron jobs read 137 at 04:23 and 04:33 (135 at 03:26, 136 at 02:48). This build added no cron job; none is double-routed, retiring or retired. Releases stopped.
+  - **Held:** `automerge` removed, with a comment, from Pilot #1885 (s1548, F4; replaces #1883) and #1884 (s1549, F6, worker v1.0.89).
+  - **GitHub fault from about 03:50:** pull request events were not delivered (no checks started on #1883 or #1885). Run lookups by commit returned 0, so #1884's evidence parity read failed ("parity outcome missing") although every check passed.
+  - **Outcomes (01:20 to 04:05):**
+    - Fee reader: 337 rows. Admitted 23, unchanged 67, review 35, domestic 150, audience_unproven 13. Rows for 2027: 79.
+    - Fee exposure: 84 re-checks raised (Swinburne fixtures included), 15 listed.
+    - Intakes: net dated 0.
+    - Spend: AI US$0.31. Firecrawl 45,773 left; the `find_page` run is finished and the burn is down to about 150 credits an hour.
+  - **Checks at 04:23:** locks 7,589. G3 75/48, no drift. Layer 4 pending 1,989.
+  - **Not deleted:** `db-schema-dump/46901958036` (the proxy refuses deleting a workflow-made branch).
+
 - **S1-Build, 3 Dec 2026 03:30 AEDT: overnight build Track W. s1546 and s1547 live; s1548 (F4) and s1549 (F6) recorded.**
   - **s1546 live:** Pilot #1881 merged at 02:58 (head `20261212074000`). Deploy on merge, Security gates and Deployed UAT passed.
     - Read-back (rolled-back probes, 03:24 and 03:26): `fee_course_pages_enqueue_v1` md5 `6a22aa57…` (edited). The fee reader queue went from 0 to 410 queued, then 370 as the reader works through it: courses with only an older-year fee are being read for the next year.
