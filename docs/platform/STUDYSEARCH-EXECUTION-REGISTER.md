@@ -2344,3 +2344,19 @@ The Platform Admin reported that Settings › API usage shows `website_developer
   - **Pending:**
     - The acceptance run of the lanes after the resume.
     - Platform Admin acceptance of the Enrich fields mock-up: https://claude.ai/artifact/3Pu6ZA9QbYLLQHnZhcmw7H
+
+## 2 Dec 2026 21:55 AEDT — S1-Build: s1539 live; s1538 lanes accepted
+
+- **S1-Build, 2 Dec 2026 21:55 AEDT: s1539 live (Pilot #1873, head `20261212051000`); s1538 lanes accepted.**
+  - **Release:** the aggregate `test-evidence` check first failed on an npm registry 404 (`rollup-4.69.3.tgz`) while every shard passed. The job was re-run unchanged and passed, then merged by the `automerge` label at 21:42 AEDT. Deploy on merge 46863950923, Security gates 46863955612 and Deployed UAT 46864290566 passed.
+  - **Live read-back (21:50):** `pipeline.resume_from_maintenance` md5 `4e07acb5…` returns `left_off_dispatched`. Manual locks: 7,588.
+  - **Resume:** a Platform Admin account resumed the pipeline at 21:19 AEDT (window `8f406bb1`, 132 jobs restored, 20.7 minutes paused). The `fee-reader` and `fid-det-sweep` cron rows stayed off, as amended at 21:16.
+  - **Acceptance (lanes, run 21:20 AEDT):** verdict PASS.
+    - `fee-reader` succeeded in 34.2 s (queued 0).
+    - `fid-det-sweep` succeeded in 1.2 s (sent 1).
+    - `mdg-reaper` succeeded in 18 ms (reaped 0). It stopped at its 10 ms database budget, as designed.
+    - Fence events: 0. Failures: 0.
+  - **Areas paused after the resume:** from 21:19:58 to 21:20:50 AEDT the Platform Admin's account paused 12 automation areas: Admission, Admission checks, Boost, Course descriptions, Course pages, English requirements, Enrichment, Fees, Layer 1 register, Layer 2 reading, Layer 4 and Scholarships. The three `coverage-lane-dispatch` jobs are off and 45 cron jobs are active. This was left as set. The lanes run again when the areas are resumed.
+  - **Pending:**
+    - Platform Admin acceptance of the Enrich fields mock-up: https://claude.ai/artifact/3Pu6ZA9QbYLLQHnZhcmw7H
+    - The paste file `PASTE-20261216-s1538-intake-legacy-retire.sql` is due on or after 16 Dec 2026.
