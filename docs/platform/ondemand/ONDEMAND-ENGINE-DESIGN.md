@@ -183,3 +183,22 @@ To turn the OnDemand routes on (Platform Admin): set `cloudflare_reader.route_on
 - Identity records are not changed (identity option (a)). The pilot's admission path is unchanged: the gate only gains a second way to prove identity.
 
 Rehearsed rolled back on live: a course with a recorded read is proved; a course without one is still held as `course_code_not_on_its_page`.
+
+## 13. Murdoch trial completed and the readers aligned (3 December 2026, s1576)
+
+**Trial completion** (run `621da295`, request `0fc49084`), approved by the Platform Admin after the s1575 fix. Murdoch's park was lifted for this run, and the run set it again.
+
+| Measure | Result |
+|---|---|
+| Calls | 8; stopped after reading every course |
+| Firecrawl credits | 26 (66 across both trial runs; cap 300) |
+| Fee rows admitted | 119. Every one equals the pilot's earlier value for the same course; the pilot row was superseded, so one active row per course. |
+| Identity reads recorded | 120 (`pipeline.page_identity_reads`) |
+| Consumer read-back | 119 not published (Murdoch's courses are unpublished) |
+| Held | 51 outside the mapping (no spend), 30 CRICOS differs, 26 no fee block (fetched), 26 no stored copy, 14 no CRICOS on the page, 2 no page, 1 refused by a lock or fence |
+| Parked until | 1 July 2027 |
+
+**Reader fixes (s1576).**
+
+- `calendar-v1.1.0` now reads calendars laid out as a week grid, where the date comes first ("22-Feb-2027 Semester 1 Week 1"). The date belongs to the period followed directly by "Week 1". Murdoch's 2027 calendar now gives the five period starts that the mapping holds.
+- `fields-v1` reads the CRICOS code the same way as the engine (`readCricosCodes`, using the page markup as well), so the container and the edge engine agree.
