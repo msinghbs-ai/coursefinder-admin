@@ -300,3 +300,19 @@ The extended run's job `bda9e97d` read 1,700 of 2,000 items. It had one forced r
 
 - From s1582, a heartbeat that finds the lease capped by the maximum lifetime hands the slot to a fresh claim in the same transaction: same holder, new generation, counted in `reader_jobs.claim_renewals`.
 - A lease that lapsed because heartbeats stopped still stops the job, and so does the kill switch.
+
+## 19. A mapping pattern that does not compile, and one slot per job (s1583)
+
+The first qualification run (3 Dec, 18:20 AEDT) found two faults.
+
+- **The view check broke three mappings.** `internationalView` found the fee block by cutting the fee pattern at its first `[`. For Macquarie, Swinburne and Sydney that left an unclosed group, so every item failed with "Invalid regular expression". From s1583 the check uses the whole year-filled fee pattern. Every mapping pattern is compiled safely: one that does not compile reports `bad_pattern` (fee or intake status) and the item still returns.
+- **Two jobs took one slot.** Of seven jobs submitted together, two chose `reader-02`; the gateway refused the second (409) and UTS's job failed. From s1583 `security.reader_job_open_v2` takes a transaction lock around the free-slot choice.
+
+Qualification results so far (`security.uni_adapter_mapping_qualify_v1`, thresholds from settings):
+
+| University | Fee agree / pilot read | Fee disagree | Intakes agree / pages | Result |
+|---|---|---|---|---|
+| Murdoch | 164 / 164 | 0 | 181 / 186 | Passed (already qualified) |
+| Monash | 230 / 252 | 0 | none held (month-only) | Passed; v2 saved as qualified |
+| Curtin | 21 / 60 | 39 | none held (month-only) | Failed: the 39 are the pilot's 2026 figure labelled 2027; the mapping read the 2027 figure. Held until the pilot evidence is corrected. |
+| Macquarie, Swinburne, Sydney, UTS | re-run after s1583 | | | |
