@@ -1,0 +1,126 @@
+# StudySearch – OnDemand engine: reuse, reader route, Mapping Builder and metering (design)
+
+**Version:** 0.3, 3 December 2026 13:00 AEDT (0.3: fee period, VET-row skip and July–October re-test in §4; qualification mapping in §8; 0.2: markdown decision in §7; 0.1 was 12:30). **Status:** design only. Nothing here is built; the maintenance pause (window 2d8fc3ee) is active. **Owner:** S1-Build (written at the Platform Admin's request, 12:17).
+**Sources:** "StudySearch – OnDemand Rapid Admission Workflow" v1.1 §12–19 and "StudySearch – University Mapping Register" v1.0 (M3; project docs `claude/ondemand-rapid-admission-workflow-2026-12-03.md`, `claude/university-mapping-register.md`); v7.1/GDAM OnDemand amendment (`globaled-pim/V7.1-GDAM-INTEGRATION-DESIGN.md` §8, `MASTER-DELTA-GAP-CONTROLLER-DESIGN.md` §15).
+**Read-only facts used (3 Dec 12:20):** `fee-schedule-etl` v0.9.6 (edge version 21); `svc_cloudflare_reader_v1(p_action, p_args, p_by)` with actions gate, record, credit, list, status, reset and six domains written into the function; `pipeline.uni_adapters` (1,197 rows) already has `page_view`, `patterns`, `reading`, `term_months`, `read_cycle_days`, `admit`, `admit_fields`; the evidence bucket allows text/html, text/plain, application/pdf and others, but not text/markdown.
+
+## 1. Principles
+
+- **One engine, data per university.** No per-university code. A new university is a settings row tested on samples.
+- **Reuse before build.** Schedule PDFs go through `fee-schedule-etl`; heavy re-reads go through the Cloudflare reader container behind its gate; settings live on `pipeline.uni_adapters`.
+- **Same gates.** Every write goes through the normal catalogue writers and triggers, with an approved `source_id`, and is read back through the consumer API (v7.1 amendment).
+- **Bounded and metered.** Admin-initiated, no new cron, own allowance through the platform meter, subject to the database load gate (s1561).
+
+## 2. Fee schedules: call `fee-schedule-etl`, no second reader
+
+| Need | Use | Gap and change |
+|---|---|---|
+| Read a schedule PDF or HTML table | `fee-schedule-etl` modes `capture`, `dry_run` (preview against the catalogue) and `apply` (writes through `svc_fee_schedule_apply`, the governed course-facts path) | None for schedules already registered |
+| Register a new schedule | Today a schedule is registered **in code** (the `SCHEDULES` table in the function), so each new university needs a function release | **Change (design):** the function reads registered schedules from data, `uni_adapters.reading.fee_schedule` = {url, edition_year, format pdf/html, basis rule, footnote rules, codes scope, captureOnly}. Code keeps only the parsers (row rule, split at CRICOS code, footnote reader). Until that release, OnDemand calls only registered schedules and lists the rest as "schedule not registered". |
+| Match rows | By CRICOS code (strongest identity); title only as a fallback, held for review | As in the register |
+| Footnotes | Swinburne "2026 fees, 2027 TBA"; Newcastle "teach-out"; Flinders "*" | Footnote rules in the registration exclude or relabel marked rows before apply |
+| Disagreement with the course page | Same year, different amount | Held for review, never auto-chosen |
+
+The pilot's own schedule mode (in `tmp-au5-capture`) is a stand-in and is retired when this is built.
+
+## 3. Cloudflare reader container: an `ondemand` domain and a "re-read stored evidence for fields" route
+
+| Item | Design |
+|---|---|
+| Gate | Unchanged: `svc_cloudflare_reader_v1` (4 slots, US$10 a day and US$100 a month caps, the yield circuit breaker). OnDemand calls `gate` before and `record` after each job, like the other domains. |
+| Domain | Add `ondemand` to the approved domains. They are written into the function today (`v_domains`, six domains), so this is a migration (md5-guarded) with a spec; caps and breaker stay shared. |
+| Route | New container route `fields-v1`: input = stored evidence IDs plus the university's field patterns (from `uni_adapters.patterns`, year-anchored) and the field list; output = per field {value, year, basis, quote, char offsets}. No fetch: stored copies only. The existing `ruled-cells-v1` contract is unchanged. |
+| Change type | A container code change plus its contract spec, released like any container change. It is not wiring only. |
+| Until then | The edge function's light text strip does the re-reads at no credit cost (1,480 pages on 3 Dec). |
+| Re-read rule | Once a page is stored, every later field is read from the stored copy; a field already held from the same evidence is never re-read separately. |
+
+## 4. Mapping Builder
+
+### 4.1 Settings on `pipeline.uni_adapters` (no new registry table)
+
+The `provider_view_recipes` registry named in the v7.1 amendment is implemented as `uni_adapters.page_view`. It is versioned through §4.3, not a second table.
+
+| Setting | Column | Shape (design) |
+|---|---|---|
+| International view recipe | `page_view` | {type: url_segment, query, cookie, local_storage, click, actions or none; values; proof: selector plus label text that must be visible; domestic_marker that must be hidden} |
+| Course page pattern and discovery | `reading.discovery` | {course_url_pattern (regex), method: map, map_search, construct_slug or stored_url, title_slug_rules, coverage_min 0.7} |
+| Field patterns | `patterns` | Per field (fee, basis, year, intakes, English, CRICOS, delivery, closing date), each anchored to its label **and its year heading** (Curtin 2026 and 2027 blocks) |
+| Fee schedule | `reading.fee_schedule` | As in §2 |
+| Calendar | `reading.calendar` | {year: {period name: start date, quote, source URL, evidence id}}; month or session words on a page pick the period, the calendar gives the date; a day is never inferred from a month alone |
+| Identity rule | `reading.identity` | Order: CRICOS code on the page, exact slug, slug variant, page title, stored URL; generic headings (ANU) need the code |
+| Course-length rule | `reading.fee_basis` | A first-year or annual fee on a course under one year is a whole-course fee; with no duration held, the basis is held |
+| Fee period | `reading.fee_period` | Per list or page: session, semester, year or course (Wollongong "Commencing Session Fee", VU "Fee per sem"). Annual conversion uses the course length: 1 year or longer = 2 sessions; a half-year course's one session is the whole-course fee; no recorded length = skipped and counted |
+| VET rows | `reading.fee_list_skip` | Certificate and diploma (VET) rows in a university fee list are skipped and counted; they belong to the VET lane |
+| Yearly windows | `reading.windows` | {schedule_check_from: 1 July, page_year_switch: August to October, calendar_on_publish, mid_year_sample: May to June 5%}; `parked_until` per university |
+| Cadence | `read_cycle_days` | As today |
+
+### 4.2 Qualify flow (9 steps, from the register §1)
+
+| # | Step | Pass test | Who |
+|---|---|---|---|
+| 1 | Find the course area | 3 sample URLs match the pattern | Builder (AI may suggest the pattern) |
+| 2 | Probe one page | 200, course title shown; list of international/domestic controls recorded | Builder |
+| 3 | Find the international view | The sample's fee block reads as international (proof selector visible, domestic hidden) | Builder (AI may suggest the recipe) |
+| 4 | Find each field | Pattern right on 3 samples, including one short course; anchored to its year | Builder (AI may suggest) |
+| 5 | List all course pages | At least 70% of active catalogue courses get a candidate URL | Builder |
+| 6 | Match pages to courses | Shared URLs flagged; no two courses on one page without a reason | Builder |
+| 7 | Find side sources | Schedule rows matched by CRICOS; calendar dates quoted from the official page | Builder |
+| 8 | Sample-run and qualify | 20 pages: at least 95% agreement where values exist; no year mix-ups | Builder; result saved as a qualification record |
+| 9 | Run, admit, read back, park | API shows the admitted values | **Platform Admin activates** (sets `admit`); never automatic |
+
+Rules: AI may **suggest** a recipe or a pattern; a suggestion is saved only after it passes its samples; a passing qualification never switches admission on (v7.1). The **yearly re-test runs July to October** (when next-year schedules and pages appear): the saved mapping is re-tested on 3 samples, and a failure flags "mapping needs attention" instead of running.
+
+### 4.3 Versions
+
+A new table beside the adapters, `pipeline.uni_adapter_mapping_versions` (design): provider, version, the settings snapshot, the qualification record (samples, agree %, conflicts, evidence IDs), qualified_at, activated_by and activated_at. The live adapter row always points at the active version, so a rollback means re-activating the previous version.
+
+## 5. Metering: every OnDemand Firecrawl call through the platform budget
+
+| Item | Design |
+|---|---|
+| Client | Only `fcClient` (the one Firecrawl client, logged in `pipeline.firecrawl_calls`); no direct vendor calls |
+| Allowance | The OnDemand purpose group with its own daily allowance (`ondemand_credits_per_day`), opened with `security.on_demand_open_v1` and scoped with `on_demand_scope_v1`; checked by `svc_fc_spend` before each call |
+| Shown | The run report and the daily meter show credits used, credits left and the estimate before Run |
+| **Gap recorded** | On 3 Dec the pilot called Firecrawl directly from `tmp-au5-capture`: about 1,700 credits did not appear in the platform's daily meter. Reconcile them against the vendor usage before the next budget decision; until then the daily meter under-reports 3 Dec by about 1,700. |
+
+## 6. Run safety
+
+- Concurrency 2 scrapes; one admit transaction per batch; checkpoints; skip completed items; stop flag.
+- Every run checks the database load gate (s1561) before each batch and holds on red.
+- Every storage and database write result is checked; refusals are counted and fail the step (§7).
+- Parking: `parked_until` / `next_eligible_at` on a work item picked up by the existing dispatcher tick. No new cron.
+
+## 7. Governance gaps recorded (3 Dec 2026)
+
+| Gap | Finding (read-only, 12:20) | Action |
+|---|---|---|
+| Temporary capture function outside the repository | `tmp-au5-capture-20261203` is live at **version 9**: v6 added fee-schedule reading by CRICOS code and title matching; v9 adds schedule, reparse and title matching. It runs without JWT checks (protected by a capture token) and self-expires 8 Dec 2026 01:00 UTC. `tmp-au5-report-20261203` is version 1, also without JWT checks. | On the retired list (Pilot #1894); **delete run held** until the Platform Admin confirms the AU OnDemand sweep is finished. Replaced by the OnDemand engine. |
+| Silent storage refusal | The evidence bucket does not allow `text/markdown`; all 1,480 markdown uploads were refused and the code did not check the result. HTML copies were stored, so nothing was lost. | Rule: check every write. **Decided (Platform Admin, 3 Dec 2026 12:26):** markdown copies are stored with content type `text/plain`, keeping the `.md` file name. `text/markdown` is **not** added to the evidence bucket's allowed types. |
+| Spend outside the meter | About 1,700 credits on 3 Dec not in the daily meter | §5 |
+| Writes outside the release route | AU5 direct-write override (Platform Admin, 3 Dec) | Recorded in the m2.4.7 runsheet set (admin #1556) |
+
+## 8. Qualification mapping (lessons 35 to 42 against the v7.1 cases C01–C25)
+
+**Executed today:** 0 of the 25 cases have been run against an integrated Master Delta Controller build (audit disposition of 2 Dec 2026, `nz-enrichment-brief/2026-12-02-master-delta-gap-controller-audit.md`; no later run found). Pilot spec s1533 asserts the code shape for 8 of them (C03, C04, C06, C09, C13, C14, C15, C17); those are static contract checks, not executed cases.
+
+| Lesson | Existing case | Proposed new case | Required proof |
+|---|---|---|---|
+| L35 fee period | — | **C26** fee period and course-length conversion | Session, semester, year and course lists convert correctly; a half-year course's session fee is stored as whole-course; a course with no recorded length is skipped and counted |
+| L36 VET rows in university lists | — | **C27** VET rows in a university fee list | VET rows skipped and counted; never written to a higher-education course |
+| L37 identity proof from the source | C12 (authority matrix) | **C28** proof by source authority | A CRICOS-matched fee-list row is accepted for the fee while the bound page stays `exact_title`; the identity record is unchanged after admission; a title-only row stays held |
+| L38 no Layer 4 side-effect closure | C06 (one current claim; stale reports cannot clear the winner) | **C29** Layer 4 closure only by its own value or a reviewer | Releasing a value leaves every other Layer 4 item open; the item closes only when its value is live |
+| L39 metered spend | **C10** (global reservation) | — | Every OnDemand fetch reserved first under `ondemand_credits_per_day`; parallel reservations never exceed the caps; the daily meter equals vendor usage |
+| L40 not published vs not showing | C24 (consumer contract and refresh) | **C30** read-back classification | NOT_FOUND outside the published set is "not published"; an admitted, published course missing from the API is a failure |
+| L41 checked storage writes | C16 (durable answer) and C21 (immutable proof) | **C31** refused storage write | A refused write fails the step and is counted; no evidence row without its stored object; markdown stored as `text/plain` |
+| L42 year-anchored patterns and first-year fees | C11 (adapter change) | **C32** two years on one page | The pattern takes its own year on a page with two years (Curtin); a first-year fee on a course under 1 year is whole-course |
+
+New cases C26 to C32 are proposals for the Platform Admin to accept into the v7.1 qualification set; none is executed.
+
+## 9. Build order (after restart approval)
+
+1. Settings shape on `uni_adapters` and the mapping version table (migration plus spec), with the AU5 universities' recipes moved in as data.
+2. OnDemand engine mode (bounded, self-chaining, metered, gated), on one university first.
+3. `fee-schedule-etl` reads registered schedules from data.
+4. Reader container: the `ondemand` domain (migration) and the `fields-v1` route (container release).
+5. Mapping Builder screen (steps 1–8; Platform Admin activation at step 9), with an annotated mock-up in M3 first.
+6. Then the AU5 five, and retire `tmp-au5-*` once the Platform Admin confirms the sweep is finished.

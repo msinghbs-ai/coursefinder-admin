@@ -140,6 +140,19 @@ Step 3 above assumed the producer's client can keep the capability as a secret a
 
 The verifier step (quote on the stored copy) was qualified in s1386 and was simulated here with each fixture's own bound-page evidence. A positive deadline fixture is still to qualify. The deadline domain should be released only after one passes.
 
+## OnDemand additions (3 Dec 2026, design only; AU OnDemand pilot, lessons 35 to 42)
+
+These rules apply to the `fee` and `intake` domains whatever the producer (OnDemand engine, structured intake or the existing lanes). They add no writer, queue, job or table to this matrix. The settings live on the university's adapter (`pipeline.uni_adapters`; `docs/platform/ondemand/ONDEMAND-ENGINE-DESIGN.md` §4).
+
+| Field or rule | Existing writer | GDAM domain and what admission does | State |
+|---|---|---|---|
+| Fee period (`provider_tuition`) | `security.fid_det_record_v1` (fee schedules: `svc_fee_schedule_apply` through `fee-schedule-etl`) | `fee`: the mapping records the period the list states (per session or semester, per year, per course). Annual conversion uses the course length: 1 year or longer = 2 sessions; a half-year course's one session is the whole-course fee (basis total). A course with no recorded length is skipped and counted, never guessed. A first-year fee on a course under 1 year is a whole-course fee. | Design; needs the period on the adapter and a writer check |
+| Fee-list identity (CRICOS row) | Same | `fee`: a row of an official fee list matched by the course's CRICOS code carries its own identity proof (DW-19.N1 proof by source authority). The gate accepts that proof for the fee, even when the bound page is recorded as `exact_title`. The page's identity record is not changed by admission; changing it stays a Platform Admin step. Title-only matches are held for review. | Design; needs the DW-19.N1 gate change (Platform Admin decision on identity correction) |
+| VET rows in university fee lists | Same | `fee`: certificate and diploma rows (VET) in a university's list are skipped and counted; they belong to the VET lane. | Design |
+| Calendar step (`intakes`) | `security.fid_det_record_v1`; calendar dates from the approved calendar (`intake_dates_plan_v3` / `intake_dates_apply_v1`) | `intake`: a month or session on the page ("February", "Autumn Session 2027", "Semester 1") picks the period; the university's approved calendar for that year gives the start date, with the calendar's quote. A day is never inferred from a month alone. | Existing for universities with an approved calendar; per-university calendar settings are design |
+| Admission side effects | All writers | Releasing a value never closes a Layer 4 item it did not decide; an item closes only when its own value goes live or on a reviewer decision. | Rule |
+| Consumer read-back | Website API / Zoho API | A NOT_FOUND for a course outside the published set is recorded as "not published", separate from "admitted but not showing". | Rule |
+
 ## Exact next actions
 
 1. The Platform Admin runs `PASTE-S1388-GDAM-DOMAINS.sql`, then releases `english`, `fee` and `intake` on Settings (`structured_intake.released_domains`), with this qualification as the reason. `deadline` follows after its positive fixture.

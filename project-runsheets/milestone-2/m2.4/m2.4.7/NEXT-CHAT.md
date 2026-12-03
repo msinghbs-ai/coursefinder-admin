@@ -1463,3 +1463,90 @@ The Platform Admin reported that Settings › API usage shows `website_developer
     - `pipeline.course_chain_runs` and `security.time_to_admit_v1(since, n)`. Sweeps stay. No new cron.
   - **Admission map** committed: `docs/platform/admission-map/AU-FIELD-ADMISSION-MAP.md` (from the Platform Admin's Drive copy; kept current).
   - **Guards:** `cf-247-s1556-calendar-search-second-wording-contract`, `cf-247-s1557-course-chain-on-completion-contract`.
+
+- **S1-Build, 3 Dec 2026 11:45 AEDT: AU5 OnDemand direct-write override and Macquarie tuition source approval recorded (doc-only; maintenance pause 2d8fc3ee active).**
+  - **AU5 direct-write override (Platform Admin, 3 Dec 2026, approved in chat):** the SS-Pilot chat ran a direct-write pilot on Sydney, Adelaide University, Macquarie, UTS and Swinburne outside the release pipeline.
+    - It captured 1,475 international course pages and wrote through the normal catalogue tables and triggers: the identity gate, field locks, the writer fence, one-current-fee and the same-month intake guard.
+    - Admitted: 721 new 2027 international fee rows (1,006 courses with a 2027 international fee, up from about 425), 1,153 official links and 264 intake dates. 127 fees were held to Layer 4 (title-only identity).
+    - All 721 fees were verified in the Website API at 11:45 AEDT.
+    - One miss: the first admission wrote rows with no `source_id`, which the consumer projection dropped, so the API showed the CRICOS register total for 342 courses for about an hour. It was fixed by attaching each university's approved official course-page source.
+    - Temporary functions used: `tmp-au5-capture-20261203`, `tmp-au5-report-20261203` (and `tmp-fc-probe-20261202`). They are on the delete list (Pilot `deploy-edge-functions.yml` retired list, Pilot #1894). **Delete run held (Platform Admin 3 Dec 2026 11:51):** the delete is not run until the Platform Admin confirms the AU OnDemand sweep (AU5 and the next 10) is finished. `tmp-au5-capture-20261203` is in active use (v6: fee-schedule reading by CRICOS code and title matching) and self-expires 8 Dec 2026 01:00 UTC.
+    - Design and lessons: "StudySearch – OnDemand Rapid Admission Workflow v1.0" (M3 folder; project doc `claude/ondemand-rapid-admission-workflow-2026-12-03.md`). Row-by-row report: storage `evidence/pilot-au5/report/` (link valid until 10 Dec).
+  - **Macquarie tuition source-gate approval (Platform Admin, 3 Dec 2026, in chat):** source `6a930024-9ba4-4e6c-bd3b-3a4dda517bd7` ("Macquarie University course pages (coverage sweep)", `https://www.mq.edu.au`, provider `188103a5`) is approved for `provider_current_tuition`, so Macquarie fees written with this source are projected to consumers.
+  - **Governance:** this was a Platform Admin override of the repository-first route for data writes. It was not a release; no migration or function change came from it. Repository records follow when S1 resumes: the OnDemand plugin design PR, after restart approval.
+  - **Same change set:** the v7.1/GDAM §10 amendment (OnDemand as an Admin-initiated producer lane) is added to `docs/platform/globaled-pim/V7.1-GDAM-INTEGRATION-DESIGN.md` and `MASTER-DELTA-GAP-CONTROLLER-DESIGN.md`, and lessons 25 to 34 to `docs/platform/ENRICHMENT-LESSONS.md`.
+
+- **S1-Build, 3 Dec 2026 12:30 AEDT: OnDemand engine design recorded and governance gaps logged (doc-only; maintenance pause 2d8fc3ee active).**
+  - **Design:** `docs/platform/ondemand/ONDEMAND-ENGINE-DESIGN.md` v0.1 (Platform Admin 12:17).
+    - OnDemand calls `fee-schedule-etl` for schedule PDFs; there is no second reader, and schedule registration moves from code to data.
+    - The Cloudflare reader container gets an `ondemand` domain and a `fields-v1` "re-read stored evidence for fields" route, gated through `svc_cloudflare_reader_v1` (slots, caps and breaker unchanged).
+    - Mapping Builder: per-university mappings are stored as `uni_adapters` settings (the `page_view` recipe, year-anchored patterns, discovery, schedule, calendar, identity rule, yearly windows), with a 9-step qualify flow. AI may suggest, never activate.
+    - Every OnDemand Firecrawl call goes through the platform budget.
+  - **Governance gaps:**
+    - `tmp-au5-capture-20261203` is live at version 9 (adds schedule, reparse and title matching), deployed outside the repository and without JWT checks (token-protected; self-expires 8 Dec 01:00 UTC). `tmp-au5-report-20261203` is version 1, also without JWT checks. The delete run stays held until the Platform Admin confirms the sweep is finished.
+    - The evidence bucket refuses `text/markdown`: all 1,480 markdown uploads were refused without being flagged (HTML copies were stored). Decision needed: allow `text/markdown`, or store markdown as `text/plain`.
+    - About 1,700 Firecrawl credits used directly by the pilot on 3 Dec are not in the platform's daily meter. To be reconciled against vendor usage.
+
+- **S1-Build, 3 Dec 2026 12:40 AEDT: markdown storage decision recorded (Platform Admin, 3 Dec 2026 12:26; doc-only, maintenance pause 2d8fc3ee active).**
+  - Markdown copies of captured pages are stored with content type `text/plain`, keeping the `.md` file name.
+  - `text/markdown` is not added to the evidence bucket's allowed types.
+  - Every storage write result is checked; a refusal fails the step.
+  - Recorded in `docs/platform/ondemand/ONDEMAND-ENGINE-DESIGN.md` §7 (v0.2).
+  - SS-Pilot verified #1556 (runsheet appends identical across the four files; design content as reported) and #1894 (hand-started delete only, named functions, hold comment present) from the PR refs, read-only.
+
+- **S1-Build, 3 Dec 2026 13:05 AEDT: v7.1/GDAM design updated with the AU OnDemand pilot lessons 35 to 42 (doc-only; maintenance pause 2d8fc3ee active; no deploys, merges or migrations).**
+  - **Lessons:** L35 to L42 added to `docs/platform/ENRICHMENT-LESSONS.md` (v1.6) and to the v7.1 §8 OnDemand amendment, with a pointer from `MASTER-DELTA-GAP-CONTROLLER-DESIGN.md` §15:
+    - fee period part of the mapping;
+    - VET rows in university fee lists skipped;
+    - identity proof from the source (DW-19.N1 proof by source authority);
+    - no Layer 4 closure as a side effect;
+    - all on-demand spend metered (about 1,800 pilot credits outside `security.fc_billed_today_v1`);
+    - read-back separates "not published" from "not showing";
+    - every storage write checked (markdown stored as `text/plain`, Platform Admin 12:26);
+    - year-anchored patterns and the course-length rule.
+  - **GDAM field compatibility matrix:** new section "OnDemand additions": fee period, fee-list identity (CRICOS row), VET-row skip, calendar step for dated intakes, no Layer 4 side-effect closure, read-back classification.
+  - **Mapping Builder:** `docs/platform/ondemand/ONDEMAND-ENGINE-DESIGN.md` v0.3.
+    - `uni_adapters` settings gain fee period and VET-row skip; the mapping versions table is unchanged.
+    - 9-step qualify flow; AI may suggest, never activates; the yearly re-test runs July to October.
+  - **Qualification mapping (§8):** C10 (L39); existing anchors C12, C06, C24, C16/C21, C11. Proposed new cases C26 to C32: fee period, VET rows, proof by source authority, Layer 4 closure, read-back classification, refused storage write, two years on one page.
+    - Executed today: 0 of 25 cases against an integrated build (2 Dec audit; no later run). Pilot spec s1533 asserts the code shape for 8 (C03, C04, C06, C09, C13, C14, C15, C17).
+  - **Pilot #1894:** hold comment names `tmp-au5-capture-20261203` v9 (corrected 12:40; confirmed on the branch and in the PR body).
+  - **Decisions:**
+    - Markdown copies as `text/plain`: decided by the Platform Admin at 12:26.
+    - How identity records are corrected: open.
+
+- **S1-Build, 3 Dec 2026 13:40 AEDT: v7.1 + native GDAM build, Stage 0 preflight (Platform Admin direction 13:15; maintenance pause 2d8fc3ee stays on; activation not approved).**
+  - **Decisions recorded (Platform Admin 13:15):**
+    - identity option (a): tuition admission accepts the source's own proof (official fee-list row keyed by CRICOS code); identity records are never changed by admission; option (b), a Layer 4 re-bind with a reason, is kept for genuine identity corrections;
+    - cases C26 to C32 accepted into the qualification set (C01 to C32);
+    - markdown stored as `text/plain` (12:26);
+    - release authority: merge on green and deploy serially under S1 authority;
+    - activation not approved: no job, cron, dispatcher route or unattended cycle is switched on.
+  - **Live, read-only (13:20):**
+    - migration head `20261212090000`; active cron 10 (maintenance pause).
+    - s1533 controller objects all live: completeness ledger `pipeline.entity_completeness` 199,134 rows (fees 162,971, of which 45,545 legacy scope v1; intakes 36,163; dirty 3,352; ready 60,063; never evaluated 1,499), with the dirty-due, ready-due and freshness-due indexes.
+    - Capture triggers on `catalogue.course_fees` and `course_intakes`, plus the s1538 write fence on both. 0 active claims; 0 fence events.
+    - Live but unwired:
+      - `mdg_completeness_settle_v1`, `mdg_freshness_due_v1`, `work_queue_v1`, `mdg_resource_heartbeat_v1`, `mdg_token_admit_v1` and `mdg_capability_check_v1` have no callers;
+      - `pipeline.country_lane_capability` has 0 rows;
+      - `mdg_fence_claim_many_v1` is called only by `job_run_now_v1`.
+  - **Legacy selector still in use:**
+    - `work_fair_pick_v1` (callers `aer_fair_courses_v1`, `work_claim_v1`);
+    - `work_item_report_v1` (13 callers);
+    - `work_claims_release_v1` (`work_continuity_tick_v1`, `work_remedy_release_claims_v1`);
+    - `work_items_due_v1` and `work_claim_v1` have no callers.
+  - **Gaps found:**
+    1. `mdg_completeness_settle_v1` never recomputes `ready_mask`, `locked_mask` or `l4_pending_mask`, and nothing calls it.
+    2. The capture triggers mark on every update (no material-column filter), so a no-op write dirties the row (design §3.3.4).
+    3. Fee scope v2 carries currency and basis in the scope although they are field bits. A missing next-year fee therefore has no ledger row, and gaps cannot be found from the ledger.
+    4. The write fence skips a fenced row silently (recorded in `mdg_fence_events`, not in any run report).
+  - **Main versus live:**
+    - s1556 (`20261212092000`) and s1557 (`20261212094000`) are on main but not applied (the 10:15 deploy failed at its first read).
+    - Decision (S1): s1557 is reverted from main, because it admits inside the page read without the v7.1 claim and fence, which Stage 2 forbids. s1556 is applied as the first serial release.
+    - #1556 (design docs) and #1894 (workflow comment only) merge on green.
+    - s1558 and s1559 stay held until Stage 3 is integrated. #1892 and #1893 (restart controls) stay held with the maintenance pause.
+  - **md5 of every live function this build will replace:**
+    - Stage 1: `mdg_completeness_settle_v1` `4eb9b4dd878a6dd0b74269528fbe1d3d`; `mdg_fees_capture_trg_v1` `ab4da8fedadf338114274a8f410f8cbb`; `mdg_intakes_capture_trg_v1` `2526da43d4a751337e1e72d1b4e123b5`; `mdg_freshness_due_v1` `f1c8113711e3a0f41ffa662b079140c9`.
+    - Stage 2: `work_claim_v1` `cb26a1ab8991a081a808f229222a18df`; `work_item_report_v1` `6a15318c0ecd6644b32f1883463c542e`; `work_fair_pick_v1` `c1e63976b1ff6be67f5a4477baa09588`; `work_claims_release_v1` `430630c0975c2b4812fe7bc1c1992e71`; `manual_lock_set` `04e0b078be1bac2d87e21db2bf3ca44e`; `work_queue_v1` `0223786741a8fd3287be9b1a7e638638`; `mdg_resource_claim_v1` `62067ce724bced7bace16c4732718396`; `mdg_resource_heartbeat_v1` `8414a329968d9d75b72628fb1b64236f`; `mdg_resource_settle_v1` `77089130be5c8cf55319f4ad685885c6`; `mdg_token_admit_v1` `294f8780f55fd763b62363cdb695f193`; `mdg_capability_check_v1` `05908fa2c50b13b999e05af4c3f06819`; `enrich_plan_auto_v1` `5f2209dde1fa963a69f398b0f46d88e0`.
+    - Stage 3: `fid_det_record_v1` `5acc65934204882b4ce228343a5a4f73`; `structured_intake_field_admit_v1` `3aeb01e46ce8ceb4556de284bb14e728`; `structured_intake_submit_v1` `7ff12253ca9c24422aa49ebaef22083e`; `native_intake_submit_v1` `315818237e4982219e4689d977fbc98b`; `gdam_proof_v1` `431a8be3db59c6bbe5ca4a163ff8ba82`; `mdg_write_fence_trg_v1` `ec303d3d21b04bf30e0107dee8a0706d`.
+  - **Versions:** S1 band for this build is day prefix `20261213`, suffix `03xxxx` (above every migration on main and branches).
