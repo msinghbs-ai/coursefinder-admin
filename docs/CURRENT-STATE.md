@@ -7489,3 +7489,16 @@ Implementation record: [Autonomous PIM institute reader lifecycle](2026-11-27-au
 The record is kept as `docs/platform/2026-11-28-s1358-main-green-trace-move.md`.
 
 Pilot #1664 (WITT programme-table draft) is kept as `docs/platform/evidence/2026-11-26-pilot-1664-witt-programme-table.md` (description and full diff); the PR is closed unmerged.
+
+#### S1-Build overnight release, 4 Dec 2026 01:00 AEDT (s1591 to s1596; overnight brief 3 Dec 23:40)
+
+- **Live:** Pilot #1917 (s1591 WP0), #1918 (s1592), #1919 (s1593 to s1595); Admin #1582, #1583, #1584, #1585. Live migration head `20261213061000`. Migrations and md5 (each equal to its rehearsal): `20261213055000` D24 parity (14e9776f), `20261213056000` s1590 (2105bb5b), `20261213057000` s1591 (44ca4f9e), `20261213058000` s1592 (da40a176), `20261213059000` s1593 (16bc57c7), `20261213060000` s1594 (05800d71), `20261213061000` s1595 (e360be9e). Reader container redeployed once (version 9aeddf47, build f04bad379a1b).
+- **WP0 PASS:** D24 migration in the repo byte for byte; `on_demand_requests.chat` (fi, aer, desc, s1); 0 adapters with fee, intakes or host_pages in admit_fields (828 cleared, before-state recorded); #1916 taken in and closed; #1894 kept.
+- **WP1.4 PASS:** job 335b0741: three answers discarded on purpose, each item retried and recorded once (10 results, items_repeated 3). Pilot jobs may go above 500 items (WP1.1 bd6707c8, 93.7 min, 3 renewals).
+- **WP2 page_meta_v1 and WP3 description_v1:** built, tested and deployed; jobs are refused at open by `pipeline.reader_jobs_route_check` until the Platform Admin runs `docs/paste/PASTE-20261204-s1596-reader-jobs-routes.sql` (md5 fab4592f; also opens entry_tables_v1; supersedes SS-Pilot C10). Nothing admitted.
+- **WP4:** C1 manifest per job, C2 per item, one allocator view. Proven on fees and intakes (job e637b5a8, Curtin v2, 10 C2 rows) and scholarships (job 39a79446, 2 C2 rows); AER and descriptions wait for the same paste file.
+- **WP5:** Stage 5 qualified on live in rolled-back probes: C01 to C32 all PASS (C01 at 1x, 2x and 10x; C07 control-row lock; C19 due once at 31 days; C21, C22, C24 built). Governed writes (fees, intakes) and the D19 backend PASS; nothing activated.
+- **WP6:** Adelaide v3 qualified (fees 201/201, intakes 219/233; saved as v4). Swinburne v4 FAIL (fees 116/143, intakes 0/160). WSU fee lists re-read (2027 UG 72/73, PG 66/66; one same-year disagreement, 041109C). The other fee-list drafts need their schedules registered.
+- **WP7:** Stage 6 plan `docs/platform/2026-12-04-gdam-stage6-two-cycle-plan.md` (plan only).
+- **Pending paste:** `PASTE-20261204-s1596-reader-jobs-routes.sql` (run now).
+- **Unchanged:** maintenance pause 2d8fc3ee; no Stage 6 run; no mapping activated; Admin UI parked; consumer APIs unchanged; Firecrawl 0 credits; container about US$0.011.
