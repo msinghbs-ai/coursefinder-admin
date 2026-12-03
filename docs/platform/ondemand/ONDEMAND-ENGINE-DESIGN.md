@@ -320,3 +320,7 @@ Qualification results so far (`security.uni_adapter_mapping_qualify_v1`, thresho
 ### 19.1 Text preparation v3 (s1584)
 
 The re-run after s1583 read every item (0 failed). Macquarie's dated `Session 1 (22 February 2027)` pattern still matched nothing on the stored pages, while the pilot's text read it. From s1584 (`text-prep-v3`) a non-breaking or other Unicode space becomes a space, zero-width marks are removed and hex entities are decoded. An intake pattern with named groups gives its campus only by name: before s1584 a dated pattern without a campus group took its third group (the day) as the campus.
+
+### 19.2 A job is never opened with an empty mapping (s1585)
+
+A mapping saved and submitted in one SQL statement reached `svc_ondemand_submit_v1` as `{"by_provider": {"<provider>": null}}`: a row written in a common table expression is not visible to the rest of the statement. The job ran 179 items with no patterns. From s1585 submit refuses any `by_provider` entry that is not a mapping object with `patterns` (`INVALID_INPUT`).
