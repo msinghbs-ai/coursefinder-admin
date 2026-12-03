@@ -577,3 +577,21 @@ Supabase Edge enforces CPU per worker, so one heavy request kills every request 
 | C34 | A 546 joins to its run |
 | C35 | No item stays running past its lease |
 | C36 | A container job resumes after a restart without repeats |
+
+## 18. Stage 5 completion, governed writers and the D19 backend (s1594, s1595; 4 December 2026, overnight brief WP5)
+
+**C21 source routing** (`security.mdg_source_outcome_v1`): one actual source check of one completeness key is routed and proven in `pipeline.source_check_outcomes` (immutable). changed or recovered with new stored bytes → READY (holds lifted, fields marked dirty for the existing evaluation); unchanged → UNCHANGED_EVIDENCE only with a comparable baseline of the same hash, otherwise CHANGES_UNAVAILABLE (no false unchanged); challenge or blocked → SOURCE_BLOCKED; soft-404 and redirect → CHANGES_UNAVAILABLE, never fingerprinted as the provider's content; no URL → NO_URL_CRAWL_REQ, a discovery obligation with no substitute binding. It never writes a canonical row.
+
+**C19 re-probe**: each held route opens one obligation in `pipeline.source_probe_obligations`, due after `mdg.source_reprobe_days` (30). `security.mdg_source_probe_due_v1` claims each due obligation once (clock injectable for proof); only the key's next actual outcome closes it, so a skipped or failed probe leaves it due.
+
+**C22 finite burst** (`pipeline.mdg_bursts`, `pipeline.mdg_burst_cohort`): `mdg_burst_start_v1` closes a cohort at its watermark (`mdg.burst_cohort_max`); `mdg_burst_step_v1` counts that cohort only (new deltas never join), delivered only when settled verified, held when locked, in Layer 4 or source-held; the burst ends drained or at `mdg.burst_max_minutes`, handing the rest to steady state with a checkpoint. One draining burst per domain and country.
+
+**C24 refresh revisions** (`pipeline.refresh_revisions`, `pipeline.refresh_manifests` immutable, `pipeline.refresh_heads`): each input revision keeps its own pending or acknowledged state; an acknowledgement names its revision and stores an immutable manifest; the head moves forward only under a generation compare-and-set, so a late older acknowledgement is kept out and earlier holes stay pending; a withdrawal is a new revision with its own manifest; `security.refresh_public_head_v1` is the server's authority. These are callable contracts; wiring the existing v7 publisher to them is part of the Stage 6 cycle (plan: `docs/platform/2026-12-04-gdam-stage6-two-cycle-plan.md`).
+
+**C07**: `security.enrich_plan_auto_v1` locks its control row before counting open plans, so concurrent creators serialise and the cap holds.
+
+**Governed writers (WP5.5)**: `security.reader_job_admit_fees_governed_v1` and `security.intake_dates_apply_governed_v1` claim the courses with `mdg_governed_begin_v1`, write only claimed courses (the write-fence trigger raises `UNFENCED_GOVERNED_WRITE` otherwise) and release with `mdg_governed_end_v1`. The OnDemand run path already writes through its run fence (`svc_ondemand_admit_v1` → `native_fee_admit_v1`). The Stage 2 fence covers fees and intakes; AER, scholarships and descriptions have no fence key yet.
+
+**D19 backend (WP5.6; screens parked)**: `public.admin_mapping_modules_v1` (`versions`, `compare`, `activate`, `rollback`) over `security.mapping_module_*`; state in `pipeline.mapping_module_state`, audit in `pipeline.mapping_module_activations` (immutable). Activation and roll-back are Platform Admin only; activation is refused while the legacy adapter still admits the module's field unless the same audited step switches it off; a version is `active` while any module uses it and `uni_adapters.mapping_version` follows. Nothing is activated by the migrations.
+
+Migrations `20261213060000_cf247_s1594_stage5_c21_c22_c24` (pre-check `enrich_plan_auto_v1` 5f2209dd) and `20261213061000_cf247_s1595_governed_writers_d19_backend`. Spec `cf-247-s1594-s1595-stage5-governed-d19-contract`. Qualification: rolled-back probe on live (results in the S1-Build morning report).
