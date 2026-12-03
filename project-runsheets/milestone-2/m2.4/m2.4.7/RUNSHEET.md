@@ -1486,3 +1486,10 @@ The Platform Admin reported that Settings › API usage shows `website_developer
     - `tmp-au5-capture-20261203` is live at version 9 (adds schedule, reparse and title matching), deployed outside the repository and without JWT checks (token-protected; self-expires 8 Dec 01:00 UTC). `tmp-au5-report-20261203` is version 1, also without JWT checks. The delete run stays held until the Platform Admin confirms the sweep is finished.
     - The evidence bucket refuses `text/markdown`: all 1,480 markdown uploads were refused without being flagged (HTML copies were stored). Decision needed: allow `text/markdown`, or store markdown as `text/plain`.
     - About 1,700 Firecrawl credits used directly by the pilot on 3 Dec are not in the platform's daily meter. To be reconciled against vendor usage.
+
+- **S1-Build, 3 Dec 2026 12:40 AEDT: markdown storage decision recorded (Platform Admin, 3 Dec 2026 12:26; doc-only, maintenance pause 2d8fc3ee active).**
+  - Markdown copies of captured pages are stored with content type `text/plain`, keeping the `.md` file name.
+  - `text/markdown` is not added to the evidence bucket's allowed types.
+  - Every storage write result is checked; a refusal fails the step.
+  - Recorded in `docs/platform/ondemand/ONDEMAND-ENGINE-DESIGN.md` §7 (v0.2).
+  - SS-Pilot verified #1556 (runsheet appends identical across the four files; design content as reported) and #1894 (hand-started delete only, named functions, hold comment present) from the PR refs, read-only.

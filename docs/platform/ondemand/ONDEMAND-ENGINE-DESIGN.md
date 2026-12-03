@@ -1,6 +1,6 @@
 # StudySearch – OnDemand engine: reuse, reader route, Mapping Builder and metering (design)
 
-**Version:** 0.1, 3 December 2026 12:30 AEDT. **Status:** design only. Nothing here is built; the maintenance pause (window 2d8fc3ee) is active. **Owner:** S1-Build (written at the Platform Admin's request, 12:17).
+**Version:** 0.2, 3 December 2026 12:40 AEDT (0.2: markdown storage decision recorded in §7; 0.1 was 12:30). **Status:** design only. Nothing here is built; the maintenance pause (window 2d8fc3ee) is active. **Owner:** S1-Build (written at the Platform Admin's request, 12:17).
 **Sources:** "StudySearch – OnDemand Rapid Admission Workflow" v1.1 §12–19 and "StudySearch – University Mapping Register" v1.0 (M3; project docs `claude/ondemand-rapid-admission-workflow-2026-12-03.md`, `claude/university-mapping-register.md`); v7.1/GDAM OnDemand amendment (`globaled-pim/V7.1-GDAM-INTEGRATION-DESIGN.md` §8, `MASTER-DELTA-GAP-CONTROLLER-DESIGN.md` §15).
 **Read-only facts used (3 Dec 12:20):** `fee-schedule-etl` v0.9.6 (edge version 21); `svc_cloudflare_reader_v1(p_action, p_args, p_by)` with actions gate, record, credit, list, status, reset and six domains written into the function; `pipeline.uni_adapters` (1,197 rows) already has `page_view`, `patterns`, `reading`, `term_months`, `read_cycle_days`, `admit`, `admit_fields`; the evidence bucket allows text/html, text/plain, application/pdf and others, but not text/markdown.
 
@@ -93,7 +93,7 @@ A new table beside the adapters, `pipeline.uni_adapter_mapping_versions` (design
 | Gap | Finding (read-only, 12:20) | Action |
 |---|---|---|
 | Temporary capture function outside the repository | `tmp-au5-capture-20261203` is live at **version 9**: v6 added fee-schedule reading by CRICOS code and title matching; v9 adds schedule, reparse and title matching. It runs without JWT checks (protected by a capture token) and self-expires 8 Dec 2026 01:00 UTC. `tmp-au5-report-20261203` is version 1, also without JWT checks. | On the retired list (Pilot #1894); **delete run held** until the Platform Admin confirms the AU OnDemand sweep is finished. Replaced by the OnDemand engine. |
-| Silent storage refusal | The evidence bucket does not allow `text/markdown`; all 1,480 markdown uploads were refused and the code did not check the result. HTML copies were stored, so nothing was lost. | Rule: check every write. Decision for the Platform Admin: add `text/markdown` to the bucket's allowed types, or store markdown as `text/plain`. |
+| Silent storage refusal | The evidence bucket does not allow `text/markdown`; all 1,480 markdown uploads were refused and the code did not check the result. HTML copies were stored, so nothing was lost. | Rule: check every write. **Decided (Platform Admin, 3 Dec 2026 12:26):** markdown copies are stored with content type `text/plain`, keeping the `.md` file name. `text/markdown` is **not** added to the evidence bucket's allowed types. |
 | Spend outside the meter | About 1,700 credits on 3 Dec not in the daily meter | §5 |
 | Writes outside the release route | AU5 direct-write override (Platform Admin, 3 Dec) | Recorded in the m2.4.7 runsheet set (admin #1556) |
 
