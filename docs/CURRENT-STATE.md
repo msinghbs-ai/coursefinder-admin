@@ -7402,3 +7402,26 @@ Read-only. Acknowledged in the S2-AER Drive document at 09:55 AEDT. No row chang
   - Finding (f), version 11: each hand-started reader deploy wrote Supabase project secrets, and a secrets write moves every edge function's version with no code change. s1578 stops it.
   - Step 3: DR-1 recorded in V7.1-GDAM-INTEGRATION-DESIGN.md, MASTER-DELTA-GAP-CONTROLLER-DESIGN.md and ONDEMAND-ENGINE-DESIGN.md. Lessons L47 to L50 and cases C33 to C36 added (ENRICHMENT-LESSONS v1.8). The cases first proposed for L43 to L46 are renumbered C37 to C40.
   - Open: a D8 extended re-run (jobs bda9e97d and 6117df8d, 2,166 items) is running with a forced restart to follow. Murdoch is parked until 1 July 2027 (trial: 119 admitted, 66 credits). Two-cycle activation is approved and not yet run.
+
+- **S1-Build, 3 Dec 2026 19:30 AEDT: SS-Pilot finding (17:55) items 1 to 5 done; s1581 to s1585 live; five AU mappings qualified against the pilot's evidence; maintenance pause 2d8fc3ee stays on.**
+  - Live head 20261213048000. Reader container version 246ff100 (text-prep-v3). Each change was read back live.
+  - Item 1: one text preparation, `prepareText` in `ondemand.ts`, for the edge engine and the container. A table row is one line, its cells joined by single spaces, and row breaks are kept. s1584 (text-prep-v3) also turns non-breaking and other Unicode spaces into a space, removes zero-width marks and decodes hex entities. Parity spec s1581 uses `tests/fixtures/ondemand/murdoch-start-dates-table.html`, a fixture modelled on the stored Murdoch page.
+  - Item 2: `readFields` says why nothing was read. Fee status: `read`, `no_fee_pattern`, `bad_pattern`, `fee_range`, `not_international_view` or `no_match`. Intake status: `read`, `no_intake_pattern`, `bad_pattern` or `no_match`.
+  - Item 3: mappings carry `patterns.fee` and `patterns.intakes` with kinds dated, row and named. A month-only kind is refused (C32 / Rule B). `security.uni_adapter_mapping_qualify_v1` compares a finished job with the pilot's parsed evidence: fee coverage at least 0.9, no fee disagreement, intake agreement at least 0.9 (all settings). A passing draft is saved as qualified. Qualified is not active, and nothing was switched on.
+    | University | Fees agree / pilot read | Intakes agree / pages | Result |
+    |---|---|---|---|
+    | Murdoch | 164 / 164 | 181 / 186 | Qualified (v1) |
+    | Monash | 230 / 252 | month-only, waits | Qualified (v2) |
+    | Sydney | 317 / 329 | month-only, waits | Qualified (v3). Open: the period is recorded as annual and should be confirmed before admission |
+    | Macquarie | 123 / 133 | 133 / 133 | Qualified (v5): Session and Term rows, spaces tolerant |
+    | UTS | 311 / 320 | 241 / 246 | Qualified (v5): "fee : $" form, cents kept |
+    | Curtin | 21 / 60, 39 disagree | month-only, waits | Not qualified. The 39 are the pilot's 2026 figure recorded as 2027; the mapping read the 2027 figure |
+    | Swinburne | 0 / 143 | 67 mapping-only, no pilot intakes | Held. The stored page has the domestic block, then the international block, and no text marks which is which, so the view check refuses it |
+  - Item 4: month-only intakes wait for the Platform Admin's decision (C32 / Rule B). The rule is unchanged.
+  - Item 5: d261d1fe's single repeat was an interrupted Durable Object alarm resending one item; the database recorded it once. f444dfc8 stopped at 844 because the key-rotating release left the busy Durable Object on the old key, every callback got 401, and the 120-second claim lapsed (fixed by s1578).
+  - Fixes found by the qualification runs:
+    - s1582: a long job renews its capped claim.
+    - s1583: a mapping pattern that does not compile reports `bad_pattern`; the view check uses the whole fee pattern (it broke three mappings); the slot choice is serialised (two jobs took reader-02).
+    - s1584: text-prep-v3, and a campus is read only by name.
+    - s1585: submit refuses an empty mapping.
+  - Open: Curtin pilot evidence, Swinburne's international-view capture, and Sydney's fee period go to SS-Pilot. Month-only intakes wait for the Platform Admin. Activation is held: DR-1 keeps the pause on for scheduled enrichment.
