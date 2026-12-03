@@ -124,3 +124,16 @@ New cases C26 to C32 are proposals for the Platform Admin to accept into the v7.
 4. Reader container: the `ondemand` domain (migration) and the `fields-v1` route (container release).
 5. Mapping Builder screen (steps 1–8; Platform Admin activation at step 9), with an annotated mock-up in M3 first.
 6. Then the AU5 five, and retire `tmp-au5-*` once the Platform Admin confirms the sweep is finished.
+
+## 10. Build record (3 December 2026, Stage 4 of the Platform Admin direction of 13:15 AEDT)
+
+| Item | Built | Where |
+|---|---|---|
+| 4a Mapping as data | `pipeline.uni_adapter_mapping_versions` (state draft, qualified, active, retired); `security.uni_adapter_mapping_check_v1` (shape, year-anchored patterns C32, known fee period C26, VET skip C27); `security.uni_adapter_mapping_save_v1` (never active); `uni_adapters.mapping_version` stays empty until activation. Loaded: Murdoch (qualified), Wollongong, Victoria University, Sydney, Adelaide University, Macquarie, UTS, Swinburne (draft: patterns to transcribe from the pilot and qualify on samples). | s1568 |
+| 4b Engine | `security.ondemand_run_start_v1` (qualified mapping, not parked, capability certificate, on-demand request with a credit cap, fee fence, dispatch receipt, one worker call); worker mode `ondemand_engine` reads stored captures first, reserves before any fetch and settles once, stores before reading (C31), heartbeats the fence, admits through `security.native_fee_admit_v1`, chains while calls and credits remain, then parks the university until its next window (`security.ondemand_next_window_v1`). Settings `ondemand.batch` (20) and `ondemand.scrape_worst_credits` (5). | s1568; coverage-sweep v1.0.91 (`ondemand.ts`) |
+| 4c Schedules from data | `pipeline.fee_schedule_registrations` and `public.svc_fee_schedule_registrations_v1`; the worker's code list is retired. Wollongong and VU are held until the schedule apply path converts per-session fees. | s1570; fee-schedule-etl v0.9.7 |
+| 4d Reader container | Domain `ondemand` in `svc_cloudflare_reader_v1`; signed route `/fields-v1` (stored capture plus mapping in the signed body); `cloudflare_reader.route_ondemand` = 0. The container image is deployed only through its own hand-started workflow. | s1571; cloudflare/reader-burst |
+| 4e Crawl discovery | `security.ondemand_crawl_start_v1` (off: `ondemand.crawl_on` = 0; limit 1.3 x active courses, reserved in full first); function `ondemand-crawl` (Firecrawl crawl with include paths from the mapping; webhook `X-Firecrawl-Signature` checked first; each page stored through the capture-once path before it is recorded). | s1568; ondemand-crawl v1.0.0 |
+| Trial gate | One capability certificate: AU, lane `ondemand`, adapter `mapping:v1`, Murdoch only, DETERMINISTIC_ONLY, `admit_fee`, six hours. | s1568 part T |
+
+Murdoch was already captured by the AU OnDemand pilot (13:25: 188 pages, 93 new fees, 27 confirmed). The trial therefore reads stored captures first and spends only on courses with no stored copy or no fee block, within its 300-credit cap. Fees for Murdoch courses whose bound page is recorded `exact_title` stay held: the engine reading the code on the page does not change the page's identity record.
