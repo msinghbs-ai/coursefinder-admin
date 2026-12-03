@@ -7403,6 +7403,12 @@ Read-only. Acknowledged in the S2-AER Drive document at 09:55 AEDT. No row chang
   - Step 3: DR-1 recorded in V7.1-GDAM-INTEGRATION-DESIGN.md, MASTER-DELTA-GAP-CONTROLLER-DESIGN.md and ONDEMAND-ENGINE-DESIGN.md. Lessons L47 to L50 and cases C33 to C36 added (ENRICHMENT-LESSONS v1.8). The cases first proposed for L43 to L46 are renumbered C37 to C40.
   - Open: a D8 extended re-run (jobs bda9e97d and 6117df8d, 2,166 items) is running with a forced restart to follow. Murdoch is parked until 1 July 2027 (trial: 119 admitted, 66 credits). Two-cycle activation is approved and not yet run.
 
+- **S1-BrainMap-AER&SCh, 3 Dec 2026 21:00 AEDT: s1590 recorded before merge (Pilot #1911, migration `20261213060000`): AER provider entry tables in the reader container (route `entry_tables_v1`).**
+  - Platform Admin PC-20261203-PILOT-CONTAINER-FIRST (20:32) and PC-20261203-CONTAINER-ALIGNMENT-V1.1 (20:39). Record `docs/platform/aer/2026-12-03-aer-container-entry-tables.md`.
+  - The container deploy (`Cloudflare reader deploy`, keys not rotated) follows the merge; the stuck provider entry sources are then read in the container and admitted only through `public.svc_entry_matrix_record`.
+  - The same day, the pilot admitted 183 courses (533 rows) through the machine rule: container identity reads, 185 title-only bindings detached, the course-read list widened from 43 to 130 providers, and 45 exact-page Victoria University exceptions. Run log: SS-Pilot `claude/aer-reader-batches-run-log-2026-12-03.md`.
+  - Temporary functions `tmp-aer-pilot-20261203` and `tmp-aer-subpage-probe-20261203` are neutralised (410) and on the S1 delete list.
+
 - **S1-Build, 3 Dec 2026 19:30 AEDT: SS-Pilot finding (17:55) items 1 to 5 done; s1581 to s1585 live; five AU mappings qualified against the pilot's evidence; maintenance pause 2d8fc3ee stays on.**
   - Live head 20261213048000. Reader container version 246ff100 (text-prep-v3). Each change was read back live.
   - Item 1: one text preparation, `prepareText` in `ondemand.ts`, for the edge engine and the container. A table row is one line, its cells joined by single spaces, and row breaks are kept. s1584 (text-prep-v3) also turns non-breaking and other Unicode spaces into a space, removes zero-width marks and decodes hex entities. Parity spec s1581 uses `tests/fixtures/ondemand/murdoch-start-dates-table.html`, a fixture modelled on the stored Murdoch page.
