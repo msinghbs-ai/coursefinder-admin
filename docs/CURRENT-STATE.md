@@ -7274,3 +7274,14 @@ Read-only. Acknowledged in the S2-AER Drive document at 09:55 AEDT. No row chang
   - **Macquarie tuition source-gate approval (Platform Admin, 3 Dec 2026, in chat):** source `6a930024-9ba4-4e6c-bd3b-3a4dda517bd7` ("Macquarie University course pages (coverage sweep)", `https://www.mq.edu.au`, provider `188103a5`) is approved for `provider_current_tuition`, so Macquarie fees written with this source are projected to consumers.
   - **Governance:** this was a Platform Admin override of the repository-first route for data writes. It was not a release; no migration or function change came from it. Repository records follow when S1 resumes: the OnDemand plugin design PR, after restart approval.
   - **Same change set:** the v7.1/GDAM §10 amendment (OnDemand as an Admin-initiated producer lane) is added to `docs/platform/globaled-pim/V7.1-GDAM-INTEGRATION-DESIGN.md` and `MASTER-DELTA-GAP-CONTROLLER-DESIGN.md`, and lessons 25 to 34 to `docs/platform/ENRICHMENT-LESSONS.md`.
+
+- **S1-Build, 3 Dec 2026 12:30 AEDT: OnDemand engine design recorded and governance gaps logged (doc-only; maintenance pause 2d8fc3ee active).**
+  - **Design:** `docs/platform/ondemand/ONDEMAND-ENGINE-DESIGN.md` v0.1 (Platform Admin 12:17).
+    - OnDemand calls `fee-schedule-etl` for schedule PDFs; there is no second reader, and schedule registration moves from code to data.
+    - The Cloudflare reader container gets an `ondemand` domain and a `fields-v1` "re-read stored evidence for fields" route, gated through `svc_cloudflare_reader_v1` (slots, caps and breaker unchanged).
+    - Mapping Builder: per-university mappings are stored as `uni_adapters` settings (the `page_view` recipe, year-anchored patterns, discovery, schedule, calendar, identity rule, yearly windows), with a 9-step qualify flow. AI may suggest, never activate.
+    - Every OnDemand Firecrawl call goes through the platform budget.
+  - **Governance gaps:**
+    - `tmp-au5-capture-20261203` is live at version 9 (adds schedule, reparse and title matching), deployed outside the repository and without JWT checks (token-protected; self-expires 8 Dec 01:00 UTC). `tmp-au5-report-20261203` is version 1, also without JWT checks. The delete run stays held until the Platform Admin confirms the sweep is finished.
+    - The evidence bucket refuses `text/markdown`: all 1,480 markdown uploads were refused without being flagged (HTML copies were stored). Decision needed: allow `text/markdown`, or store markdown as `text/plain`.
+    - About 1,700 Firecrawl credits used directly by the pilot on 3 Dec are not in the platform's daily meter. To be reconciled against vendor usage.
