@@ -151,3 +151,35 @@ Murdoch was already captured by the AU OnDemand pilot (13:25: 188 pages, 93 new 
 
 Rehearsal on live data (rolled back): with the switches off a job is refused `HELD:ROUTE_OFF`; with them on it opens on reader-01 with its claim; a result is recorded once and its repeat counted; the kill switch stops the heartbeat; the budget gate (`HELD:BUDGET_GATE`) and the yield breaker (`HELD:YIELD_BREAKER`) each refuse a job.
 To turn the OnDemand routes on (Platform Admin): set `cloudflare_reader.route_ondemand` and the wanted `cloudflare_reader.route_ondemand_<route>` to 1 on Settings, with a reason. They are left off.
+
+## 12. Stage 4b trial, Murdoch (3 December 2026, 15:15 to 15:24 AEDT) and the fix it led to (s1575)
+
+**Trial run** `21dc3253` (request `6e715595`, Platform Admin direction 13:15, Stage 4b). Mapping version 1 (qualified), certificate `ondemand` scoped to Murdoch, `admit_fee` only.
+
+| Measure | Result |
+|---|---|
+| Calls | 8 of 8 (stopped at the call limit) |
+| Courses examined | 134 of 267 |
+| Firecrawl credits | 40 reserved and settled once each (cap 300); request closed with 40 |
+| Fee rows admitted | 0 |
+| Held: no CRICOS code read on the page | 80 (a fee was read from the stored page each time) |
+| Held: no fee block | 39 (fetched pages) |
+| Held: no stored copy, or no page | 13 and 2 |
+| Fence | 267 claims settled at the end |
+| Parked until | 1 July 2027 (the mapping's next window) |
+
+**What the trial showed.**
+
+1. The engine fetched bound pages outside the mapping's `url_pattern` (Murdoch handbook pages and school pages). Those pages carry no fee block, so 39 of the 40 credits bought nothing.
+2. On the university's own course pages the code is printed (the stored copies hold it), but the mapping's pattern allows only 40 characters between the "CRICOS code" label and the code, and the page puts help text between them.
+3. C28 accepted only a page binding with basis `cricos_code_on_page`. No Murdoch binding has that basis, so even a correct read would have been held.
+
+**Fix (s1575, worker v1.0.92).**
+
+- `svc_ondemand_next_v1` says whether each bound page matches the mapping's `url_pattern`. The worker fetches only those pages; any other bound page is held as `url_outside_mapping`, with no spend.
+- The worker reads every CRICOS code a page gives for itself: the mapping's pattern, the page's `cricos` meta tag, and any code within `ondemand.cricos_window_chars` (400) after a CRICOS label. The course's own code must be among them.
+- Each row carries the code, the page address and the stored copy. `svc_ondemand_admit_v1` records the read in `pipeline.page_identity_reads` before the native writer runs.
+- `fee_source_identity_proof_v1` (C28) also accepts a read of the course's own code on its own bound page, made within `ondemand.page_identity_max_age_days` (30). The reason it gives is `fee_row_by_cricos_read_on_page`.
+- Identity records are not changed (identity option (a)). The pilot's admission path is unchanged: the gate only gains a second way to prove identity.
+
+Rehearsed rolled back on live: a course with a recorded read is proved; a course without one is still held as `course_code_not_on_its_page`.
