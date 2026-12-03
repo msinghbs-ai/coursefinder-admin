@@ -316,3 +316,7 @@ Qualification results so far (`security.uni_adapter_mapping_qualify_v1`, thresho
 | Monash | 230 / 252 | 0 | none held (month-only) | Passed; v2 saved as qualified |
 | Curtin | 21 / 60 | 39 | none held (month-only) | Failed: the 39 are the pilot's 2026 figure labelled 2027; the mapping read the 2027 figure. Held until the pilot evidence is corrected. |
 | Macquarie, Swinburne, Sydney, UTS | re-run after s1583 | | | |
+
+### 19.1 Text preparation v3 (s1584)
+
+The re-run after s1583 read every item (0 failed). Macquarie's dated `Session 1 (22 February 2027)` pattern still matched nothing on the stored pages, while the pilot's text read it. From s1584 (`text-prep-v3`) a non-breaking or other Unicode space becomes a space, zero-width marks are removed and hex entities are decoded. An intake pattern with named groups gives its campus only by name: before s1584 a dated pattern without a campus group took its third group (the day) as the campus.
