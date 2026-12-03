@@ -43,3 +43,8 @@ D18: of the 19 mapped university adapters, 18 change (Macquarie already admitted
 ## For the Platform Admin (not retired; they write pipeline tables that feed pilot fields)
 
 Lanes `coverage-ai-match`, `coverage-discover`, `coverage-discover-2`, `coverage-find-site`, `central-find`, `course-list-read`, `companion-read`, `audience-stamp`, `page-text`, `programme-discover`, `programme-read`, `source-find`, `aer-identity-revalidation`, `aer-replacement-routing`. They discover or read pages and write pipeline candidates, not catalogue values. They run only when the pause lifts. Retire any of them on request.
+
+## D35 follow-up (4 Dec 2026)
+
+- **Victoria University:** separate CRICOS registrations. bac82321 is 00124K (Melbourne campuses, 280 courses); 0f5373c8 is 02475D (VU Sydney and VU Brisbane, 35 courses). 0f5373c8's display name is now "Victoria University (Sydney and Brisbane)" (Pilot s1599); register names unchanged; nothing deleted or merged.
+- **90-day output** of the kept rule runner's live rules and the 14 lanes is in the S1-Build outbox (`claude/mailbox/s1-build.md`, SS-Pilot project). Run history starts 18 Nov 2026 (the dispatcher cutover). None retired until Coordination verifies.
