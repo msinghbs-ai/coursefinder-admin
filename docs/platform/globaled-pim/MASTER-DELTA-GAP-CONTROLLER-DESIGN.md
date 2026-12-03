@@ -512,3 +512,20 @@ Design additions (Platform Admin, 3 Dec 2026 11:51):
 - **Course-length rule for fees.** A fee stated as a "first-year fee" (or an annual fee) on a course shorter than one year is a whole-course fee, not an annual one: the basis is recorded as total for the course. This is decided from the course's own duration; with no duration held, the fee basis is held rather than guessed.
 
 Lessons L35 to L42 from the AU OnDemand pilot (fee period, VET rows in university lists, proof by source authority, no Layer 4 side-effect closure, metered spend, not-published read-back, checked storage writes, year-anchored patterns) are listed with their contract additions in `V7.1-GDAM-INTEGRATION-DESIGN.md` §8; their qualification cases are mapped in `../ondemand/ONDEMAND-ENGINE-DESIGN.md` §8 (proposed C26 to C32).
+
+## 16. Stage 1 build: capture before cutover (s1562 and s1563, 3 December 2026)
+
+Platform Admin direction 3 Dec 2026 13:15 AEDT, Stage 1 (v7.1 item 2). Built by S1-Build; nothing is switched on (maintenance pause window 2d8fc3ee stays on; activation is not approved).
+
+| Part | What it does |
+|---|---|
+| Material-only capture | `course_fees` and `course_intakes` capture triggers mark the ledger only when a material column changes (fees: course, type, audience, year, amount, currency, basis, status; intakes: course, label, year, start, deadline, status). A no-op write marks nothing (§3.3.4). |
+| Fee scope v3 | The fee scope is fee type, audience and fee year. Amount, currency and basis are the field bits (1, 2, 4), so a missing next-year fee is a ledger row, not an absence. Scope v1 and v2 rows (162,971) move to domain `fees_v2_retired`: inert, nothing deleted. |
+| Source events | New stored evidence on a bound course page marks that course's next-year international tuition and its intakes dirty (two bounded upserts). |
+| One mask computation | `security.mdg_fee_masks_v3` and `security.mdg_intake_masks_v1` compute applicable, verified, fresh, locked (manual locks) and Layer 4 masks; `security.mdg_completeness_settle_v2` sets them with ready under the same C04 revision CAS (settle v1 unchanged). |
+| Evaluator | `security.mdg_evaluate_v1(domain, limit)`: bounded, `SKIP LOCKED`, settles each key at its own revision. No dispatcher calls it until activation. |
+| Keyset backfill | `security.mdg_backfill_v1(domain, after, limit)` inserts missing keys already evaluated (set-based) and never overwrites an existing key. Capture was live before the backfill (§3.3.5). |
+
+Rehearsal on live data (rolled back): both migrations together in about 36 s. Ledger after: fees 115,588 keys (25,753 ready), intakes 36,163 (27,271 ready). Fixtures: no-op write marks nothing; a material change marks and bumps the revision; the evaluator settles it; source events mark both domains; a stale settle loses to a newer event (C04); set-based backfill equals the per-key mask functions (0 mismatches in 2,000 fee and 2,000 intake keys); next-year tuition verified 5,529 = catalogue 5,499 international + 30 not flagged international (the other 20 catalogue courses are inactive). Plans: the ready page read uses `entity_completeness_ready_due_idx` in both custom and generic plans (about 15 ms); the dirty read uses `dirty_due_idx`, the freshness read `freshness_due_idx`. The legacy selector is unchanged until Stage 2.
+
+Data review item: 30 active courses carry an active international tuition fee but are not flagged open to international students; their ledger key is held not applicable.
