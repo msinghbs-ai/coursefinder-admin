@@ -7313,3 +7313,39 @@ Read-only. Acknowledged in the S2-AER Drive document at 09:55 AEDT. No row chang
   - **Decisions:**
     - Markdown copies as `text/plain`: decided by the Platform Admin at 12:26.
     - How identity records are corrected: open.
+
+- **S1-Build, 3 Dec 2026 13:40 AEDT: v7.1 + native GDAM build, Stage 0 preflight (Platform Admin direction 13:15; maintenance pause 2d8fc3ee stays on; activation not approved).**
+  - **Decisions recorded (Platform Admin 13:15):**
+    - identity option (a): tuition admission accepts the source's own proof (official fee-list row keyed by CRICOS code); identity records are never changed by admission; option (b), a Layer 4 re-bind with a reason, is kept for genuine identity corrections;
+    - cases C26 to C32 accepted into the qualification set (C01 to C32);
+    - markdown stored as `text/plain` (12:26);
+    - release authority: merge on green and deploy serially under S1 authority;
+    - activation not approved: no job, cron, dispatcher route or unattended cycle is switched on.
+  - **Live, read-only (13:20):**
+    - migration head `20261212090000`; active cron 10 (maintenance pause).
+    - s1533 controller objects all live: completeness ledger `pipeline.entity_completeness` 199,134 rows (fees 162,971, of which 45,545 legacy scope v1; intakes 36,163; dirty 3,352; ready 60,063; never evaluated 1,499), with the dirty-due, ready-due and freshness-due indexes.
+    - Capture triggers on `catalogue.course_fees` and `course_intakes`, plus the s1538 write fence on both. 0 active claims; 0 fence events.
+    - Live but unwired:
+      - `mdg_completeness_settle_v1`, `mdg_freshness_due_v1`, `work_queue_v1`, `mdg_resource_heartbeat_v1`, `mdg_token_admit_v1` and `mdg_capability_check_v1` have no callers;
+      - `pipeline.country_lane_capability` has 0 rows;
+      - `mdg_fence_claim_many_v1` is called only by `job_run_now_v1`.
+  - **Legacy selector still in use:**
+    - `work_fair_pick_v1` (callers `aer_fair_courses_v1`, `work_claim_v1`);
+    - `work_item_report_v1` (13 callers);
+    - `work_claims_release_v1` (`work_continuity_tick_v1`, `work_remedy_release_claims_v1`);
+    - `work_items_due_v1` and `work_claim_v1` have no callers.
+  - **Gaps found:**
+    1. `mdg_completeness_settle_v1` never recomputes `ready_mask`, `locked_mask` or `l4_pending_mask`, and nothing calls it.
+    2. The capture triggers mark on every update (no material-column filter), so a no-op write dirties the row (design §3.3.4).
+    3. Fee scope v2 carries currency and basis in the scope although they are field bits. A missing next-year fee therefore has no ledger row, and gaps cannot be found from the ledger.
+    4. The write fence skips a fenced row silently (recorded in `mdg_fence_events`, not in any run report).
+  - **Main versus live:**
+    - s1556 (`20261212092000`) and s1557 (`20261212094000`) are on main but not applied (the 10:15 deploy failed at its first read).
+    - Decision (S1): s1557 is reverted from main, because it admits inside the page read without the v7.1 claim and fence, which Stage 2 forbids. s1556 is applied as the first serial release.
+    - #1556 (design docs) and #1894 (workflow comment only) merge on green.
+    - s1558 and s1559 stay held until Stage 3 is integrated. #1892 and #1893 (restart controls) stay held with the maintenance pause.
+  - **md5 of every live function this build will replace:**
+    - Stage 1: `mdg_completeness_settle_v1` `4eb9b4dd878a6dd0b74269528fbe1d3d`; `mdg_fees_capture_trg_v1` `ab4da8fedadf338114274a8f410f8cbb`; `mdg_intakes_capture_trg_v1` `2526da43d4a751337e1e72d1b4e123b5`; `mdg_freshness_due_v1` `f1c8113711e3a0f41ffa662b079140c9`.
+    - Stage 2: `work_claim_v1` `cb26a1ab8991a081a808f229222a18df`; `work_item_report_v1` `6a15318c0ecd6644b32f1883463c542e`; `work_fair_pick_v1` `c1e63976b1ff6be67f5a4477baa09588`; `work_claims_release_v1` `430630c0975c2b4812fe7bc1c1992e71`; `manual_lock_set` `04e0b078be1bac2d87e21db2bf3ca44e`; `work_queue_v1` `0223786741a8fd3287be9b1a7e638638`; `mdg_resource_claim_v1` `62067ce724bced7bace16c4732718396`; `mdg_resource_heartbeat_v1` `8414a329968d9d75b72628fb1b64236f`; `mdg_resource_settle_v1` `77089130be5c8cf55319f4ad685885c6`; `mdg_token_admit_v1` `294f8780f55fd763b62363cdb695f193`; `mdg_capability_check_v1` `05908fa2c50b13b999e05af4c3f06819`; `enrich_plan_auto_v1` `5f2209dde1fa963a69f398b0f46d88e0`.
+    - Stage 3: `fid_det_record_v1` `5acc65934204882b4ce228343a5a4f73`; `structured_intake_field_admit_v1` `3aeb01e46ce8ceb4556de284bb14e728`; `structured_intake_submit_v1` `7ff12253ca9c24422aa49ebaef22083e`; `native_intake_submit_v1` `315818237e4982219e4689d977fbc98b`; `gdam_proof_v1` `431a8be3db59c6bbe5ca4a163ff8ba82`; `mdg_write_fence_trg_v1` `ec303d3d21b04bf30e0107dee8a0706d`.
+  - **Versions:** S1 band for this build is day prefix `20261213`, suffix `03xxxx` (above every migration on main and branches).
