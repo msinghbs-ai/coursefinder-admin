@@ -217,3 +217,27 @@ Rehearsed rolled back on live: a course with a recorded read is proved; a course
 - A container release used to rotate the gateway and callback keys every time. During the forced-restart test (job `f444dfc8`, 844 of 1,600 items done), a busy Durable Object kept the old callback key, and every callback was refused (401) from 05:43 UTC.
 - Each rotation also rewrote the Supabase secrets, and every secrets write moves every edge function's version with no code change. That accounts for `tmp-au5-capture-20261203` moving from version 10 to 13 with the same bundle hash and update time (DR-1 Step 2 f).
 - From s1578, a plain release keeps both keys. Rotation happens only when the release is started with `rotate_keys: yes`, and the Worker secret is then written before the release.
+
+## 16. DR-1 Step 2: durable edge rows, run ids, response harvest (s1579), and forced restart (s1580)
+
+- **(a) Durable work rows.** Every edge call made through `pipeline.svc_pilot_submit_nonce` now has a row in `pipeline.edge_invocations`. Each row holds the x-run-id, function, mode, the body (when it is small enough to retry), the attempt, a lease (the call's time-out plus `edge.lease_grace_seconds`) and the outcome.
+  - A call with no answer past its lease is recorded as `killed_by_runtime` (C35).
+  - Retries use backoff (`edge.retry_backoff_seconds`, doubling, up to `edge.retry_max`), and only for functions marked `retry_on_kill` (coverage-sweep). A pilot or temporary function is never retried, and neither is a body that carries a one-time token.
+  - `public.svc_edge_heartbeat_v1` lets a long call extend its own lease.
+- **(b) Run ids.** The x-run-id goes on every nonce call. coverage-sweep, fee-schedule-etl and ondemand-crawl log it as their first line. `pipeline.edge_runtime_kills_v1` joins each kill (546, CPU time exceeded, or no answer past the lease) to its lane or rule run by request id (C34).
+- **(c) Harvest.** Job `edge-response-harvest` (every minute, catalogued; active jobs 11) records each answer before `net._http_response` drops it. The same job runs `security.process_outcomes_collect_v1`.
+  - A per-function hard flag `edge_runtime_killed` is raised when a function has `edge.cpu_alert_count` kills in an hour, and released after a clean hour.
+  - The ops pulse shows an `edge_runtime` section.
+  - Edge outcomes stay on the durable rows. Widening `process_run_outcomes`' run_kind check is a drop and re-add, so that is left to a paste file.
+- **(d) Edge is thin.** Spec s1579 bans DOM parsers on Edge and any new self-invocation fan-out. The one existing case, `layer1-operations-control`'s continuation fetch (its scheduled job is paused), is recorded as DR-1 debt.
+- **(e) The 10:07:57 burst** (24 idle time-outs at 150 s: 23 coverage-sweep, 1 worker-boost-bulk-ingest).
+  - Every one of the 24 requests started at about 10:05:27 and was waiting on the database.
+  - Between 10:04:36 and 10:08:58 AEDT, Postgres cancelled 23 statements on statement time-out and detected two deadlocks (10:06:01 and 10:08:55). The deadlocks were on tuple locks in `pipeline.coverage_course_pages`, taken by `public.svc_coverage_read_next`'s claim query when concurrent callers claimed the same due pages.
+  - `public.svc_audience_stamp_next_v1`'s anti-join also hit the statement time-out.
+  - At the same time, scheduled ticks ran for 38 to 90 seconds: `coverage_ai_match_prepare_v1` 90 s, `course_relink_tick_v1` 62 s, `coverage_admission_gated_v1` (intakes) 38 s.
+  - The slow call is the database (lock contention on the page-claim query), not an external fetch and not CPU. It sits 7 minutes before incident 20261203-1014 opened.
+- **(f) Version 11 of `tmp-au5-capture-20261203`.**
+  - No code change moved it. Each run of the hand-started Cloudflare reader deploy wrote Supabase project secrets (`READER_BURST_SIGNING_KEY`, `READER_CALLBACK_KEY`), and a secrets write moves every edge function's version with the same bundle hash and update time.
+  - The function is now at version 13 after three reader releases (15:33, 16:20 and 16:42 AEDT); `ondemand-reader-callback` moved from 2 to 4 the same way.
+  - s1578 stops plain releases from writing secrets.
+- **Forced restart (s1580, C36).** A release does not restart a busy Durable Object, because its alarm keeps the instance alive. A real restart is therefore asked for explicitly: `public.svc_reader_job_restart_v1(job, reason)` calls the signed gateway route `POST /jobs/<id>/restart`, which destroys the slot's container and resets the instance. The checkpoint and the alarm survive in storage, and `reader_jobs.restarts` counts each forced restart.
