@@ -481,3 +481,27 @@ Checkpoint: `PC-20261202-1620-S1533-S1535-RECONCILE`. Source: [Pilot #1861](http
 **Deferred with owner S1-Build:** reader metadata v1 recorded versus v1.1 executed; reconcile run-table 43 versus vendor 53 credits (10-unit delta; no global accounting pass until reconciled); 50-row queue read p95 4.4 ms versus <2 ms target (claim 0.15 ms and point read 0.05 ms pass); refresh stale Drive Markdown copy of Master Plan in place via an authorised media-update route. Complete authenticated Admin UAT with an existing signed-in role. Preserve exact source binding and tier restrictions; no blanket requeue, budget rise, new cron/queue or additional writer.
 
 **Acceptance boundary:** partial production implementation, not v7.1/GDAM full acceptance. Probe/spend/proposal/safety stages reported passing; admission/readback BLOCKED on the explicit Platform Admin decision. Maintain all C01–C25 integrated runtime tests, global atomic actual+reserved budget qualification, cross-lane capability/fence/lock tests, revision-safe canonical→v7 consumer refresh and two unattended result-bearing cycles. Passing local guards and one pilot proposal do not certify full autonomy. S1-Build owns generated TEST-REGISTER and all integration/release actions; existing main Master Plan, Execution Register and CURRENT-STATE already contain #1527 outcome. Merge/rebase #1519 with those current records rather than overwrite them.
+
+## 15. OnDemand Rapid Admission amendment — 3 December 2026
+
+Source: "StudySearch – OnDemand Rapid Admission Workflow v1.0" §10 (Platform Admin, 3 Dec 2026). Evidence: the AU5 direct-write pilot (Sydney, Adelaide University, Macquarie, UTS, Swinburne): 1,475 pages captured, 721 new 2027 international fees, 1,153 official links and 264 intake dates admitted through the normal catalogue triggers, and every fee read back in the Website API. This amends the contract; it is design only, and nothing here is built yet.
+
+OnDemand is a **producer lane** under this contract. It adds no cron and no second scheduler.
+
+| Element | How OnDemand uses it | Amendment |
+|---|---|---|
+| Fenced claim and reservation | One claim per run scope; the credit reservation comes from the OnDemand allowance (`ondemand_credits_per_day`), not the shared daily budget | None |
+| Durable answer | The captured HTML and markdown with SHA-256, plus the parsed metadata | None |
+| No database transaction across an external call | Capture and admit are separate steps | None |
+| GDAM recheck at the writer | Done by the existing catalogue triggers | None |
+| Source routing | The producer names an approved source per university and field | **Added to the admit checklist:** an approved `source_id` is required for consumer projection. A row the catalogue accepts without one is invisible to consumers (AU5: 342 courses for about an hour). |
+| Identity proof | The CRICOS code seen on the captured page | **Added as an identity basis:** `cricos_code_on_page`, with the evidence ID |
+| Acceptance | Read back through the consumer API | **Added as the final state:** "consumer outcome verified" after "canonical committed". A run is complete only when the read-back passes. |
+| View recipes | How each university shows its international view (cookie, localStorage plus reload, click, URL segment, actions) | **Added (design only):** a `provider_view_recipes` registry. A recipe is data, versioned and tested on one sample course; it is never code. |
+| Trigger | An Admin request from the UI: a deliberate, separately gated step | **Added:** OnDemand is an allowed initiator under the Immediate Live Activation rule. It never starts on its own schedule. |
+
+Rules carried with the amendment:
+- OnDemand writes only through the normal catalogue writers and triggers.
+- It never overwrites a manual lock or another owner's claim; it reports both.
+- Silent no-ops (locks, fences, guards) are counted in the run report.
+- Runs are bounded: capped concurrency, checkpoints, skip completed items, and a stop flag. They are also subject to the database load gate (P0 INCIDENT 20261203-1014).

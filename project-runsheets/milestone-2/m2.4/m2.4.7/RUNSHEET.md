@@ -1463,3 +1463,15 @@ The Platform Admin reported that Settings › API usage shows `website_developer
     - `pipeline.course_chain_runs` and `security.time_to_admit_v1(since, n)`. Sweeps stay. No new cron.
   - **Admission map** committed: `docs/platform/admission-map/AU-FIELD-ADMISSION-MAP.md` (from the Platform Admin's Drive copy; kept current).
   - **Guards:** `cf-247-s1556-calendar-search-second-wording-contract`, `cf-247-s1557-course-chain-on-completion-contract`.
+
+- **S1-Build, 3 Dec 2026 11:45 AEDT: AU5 OnDemand direct-write override and Macquarie tuition source approval recorded (doc-only; maintenance pause 2d8fc3ee active).**
+  - **AU5 direct-write override (Platform Admin, 3 Dec 2026, approved in chat):** the SS-Pilot chat ran a direct-write pilot on Sydney, Adelaide University, Macquarie, UTS and Swinburne outside the release pipeline.
+    - It captured 1,475 international course pages and wrote through the normal catalogue tables and triggers: the identity gate, field locks, the writer fence, one-current-fee and the same-month intake guard.
+    - Admitted: 721 new 2027 international fee rows (1,006 courses with a 2027 international fee, up from about 425), 1,153 official links and 264 intake dates. 127 fees were held to Layer 4 (title-only identity).
+    - All 721 fees were verified in the Website API at 11:45 AEDT.
+    - One miss: the first admission wrote rows with no `source_id`, which the consumer projection dropped, so the API showed the CRICOS register total for 342 courses for about an hour. It was fixed by attaching each university's approved official course-page source.
+    - Temporary functions used: `tmp-au5-capture-20261203`, `tmp-au5-report-20261203` (and `tmp-fc-probe-20261202`). They are on the delete list (Pilot `deploy-edge-functions.yml` retired list), to be deleted once the OnDemand job is built. The capture token expires 8 Dec.
+    - Design and lessons: "StudySearch – OnDemand Rapid Admission Workflow v1.0" (M3 folder; project doc `claude/ondemand-rapid-admission-workflow-2026-12-03.md`). Row-by-row report: storage `evidence/pilot-au5/report/` (link valid until 10 Dec).
+  - **Macquarie tuition source-gate approval (Platform Admin, 3 Dec 2026, in chat):** source `6a930024-9ba4-4e6c-bd3b-3a4dda517bd7` ("Macquarie University course pages (coverage sweep)", `https://www.mq.edu.au`, provider `188103a5`) is approved for `provider_current_tuition`, so Macquarie fees written with this source are projected to consumers.
+  - **Governance:** this was a Platform Admin override of the repository-first route for data writes. It was not a release; no migration or function change came from it. Repository records follow when S1 resumes: the OnDemand plugin design PR, after restart approval.
+  - **Same change set:** the v7.1/GDAM §10 amendment (OnDemand as an Admin-initiated producer lane) is added to `docs/platform/globaled-pim/V7.1-GDAM-INTEGRATION-DESIGN.md` and `MASTER-DELTA-GAP-CONTROLLER-DESIGN.md`, and lessons 25 to 34 to `docs/platform/ENRICHMENT-LESSONS.md`.

@@ -1,6 +1,6 @@
 # StudySearch – Field enrichment: lessons learnt
 
-**Version:** 1.4 (14 Oct 2026, platform release v2.15.276) · **Change control:** CF-CHG-20260915-247 · **Related:** `FIELD-GAPS-AND-ENRICHMENT-PLAN.md`
+**Version:** 1.5 (3 Dec 2026: lessons 25 to 34 from the AU5 OnDemand pilot and P0 INCIDENT 20261203-1014; 1.4 was 14 Oct 2026, platform release v2.15.276) · **Change control:** CF-CHG-20260915-247 · **Related:** `FIELD-GAPS-AND-ENRICHMENT-PLAN.md`
 
 Raised by the Platform Admin (14 Oct 2026, 12:04): "record any lesson learnt". These come from building the Enrich fields job (v2.15.273–275), the trial on the University of Waikato and the start of the New Zealand and Canada run. New lessons are added at the end with their date.
 
@@ -30,3 +30,13 @@ Raised by the Platform Admin (14 Oct 2026, 12:04): "record any lesson learnt". T
 | 22 | Written is not published (14 Oct 2026, website O1) | Study area, level and delivery written by the job did not reach the website API: the search projection refreshes only when asked, and the job never asked (NZ study area 6,053 held, 0 returned) | A task requests a refresh when it finishes; check the API, not the tables, before saying a field reached the website |
 | 23 | A unit with no fixed length stays null (14 Oct 2026) | 294 durations are in semesters; `duration_months` cannot convert them without guessing | Left null (not held); listed as open item O7 |
 | 24 | A fee basis is not a course length (14 Oct 2026, O7) | Two durations were admitted from "International fee displayed is for 1 year of study" | Worker v0.23.2 rejects duration quotes about the fee basis; the two values were withdrawn (items kept) |
+| 25 | The bottleneck is plumbing, not policy (3 Dec 2026, AU5 OnDemand pilot) | One chat admitted 721 new 2027 international fees for five universities in about 3 hours, through the same gates the pipeline has struggled to reach for weeks | Remove queues, eligibility filters, stop gates and shared budgets that run before a value reaches a gate; keep the gates |
+| 26 | Capture once, parse on the spot (3 Dec 2026, AU5) | Separate lanes re-fetched the same course page for link, fee, intake and identity | One fetch per course page gives link, fee, intake and identity together |
+| 27 | An international-view recipe per university is the missing asset (3 Dec 2026, AU5) | Generic scrapes captured domestic pages, and the values were then held as suspect | A recipe registry (`provider_view_recipes`): cookie, localStorage plus reload, click, URL segment or actions |
+| 28 | Always store the CRICOS code seen on the page (3 Dec 2026, AU5) | About 283 fees went to Layer 4 because the page was bound by title only | Re-bind to `cricos_code_on_page` where the code is on the captured page; it is the cheapest real proof |
+| 29 | Write with an approved source (3 Dec 2026, AU5) | Rows with no `source_id` were accepted by the catalogue but dropped by the consumer projection: the API showed the register total for 342 courses for about an hour | Every write carries an approved `source_id` |
+| 30 | Read back through the consumer API before saying "done" (3 Dec 2026, AU5) | Catalogue counts looked right while the API still showed old values | Consumer read-back is the final acceptance state |
+| 31 | Run as one bounded job with its own budget (3 Dec 2026, AU5) | Lanes waited on each other and on a shared daily budget used by other work | A self-chaining worker that checkpoints, skips completed items, can be stopped with a flag, and has its own allowance |
+| 32 | Never run heavy re-capture against the shared database at peak (3 Dec 2026, P0 INCIDENT 20261203-1014) | A re-capture that raised page reads from about 6 to 300 a minute, with rehearsals on the same table, stalled the database from 10:14 to 10:29 | Cap pages per run, stagger reads, skip runs while the load gate is red, no rehearsals during bulk work (s1561) |
+| 33 | Make silent no-ops loud (3 Dec 2026, AU5) | Field locks, writer fences and guards returned nothing, and the run looked like it had worked | Count every lock, fence and guard outcome in the run report |
+| 34 | Report per course, not a status summary (3 Dec 2026, AU5) | A summary could not show which values were fresh and valid | A per-course CSV: page URL, how to view the international page, quote, old value, new value, outcome |
