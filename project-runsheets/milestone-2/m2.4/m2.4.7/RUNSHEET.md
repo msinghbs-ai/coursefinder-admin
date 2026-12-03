@@ -1583,3 +1583,23 @@ The Platform Admin reported that Settings › API usage shows `website_developer
   - s1575 live (Pilot #1900, admin #1562; migration 20261213041000; worker v1.0.92): the engine fetches only the mapping's course pages; a course's own CRICOS code read on its own bound page is recorded (pipeline.page_identity_reads) and accepted by C28. Identity records unchanged. Read back: head 20261213041000, proof md5 36779854, next md5 a731fe2f, admit md5 08eeea4d.
   - Stage 5 (rolled-back probe on live, run 47038194337): C01 to C32: 26 PASS, 3 PARTIAL (C01 scale 1x only, C07 planner cap under concurrency not exercised, C19 30-day probe not exercised), 3 NOT BUILT (C21, C22, C24), 0 FAIL.
   - Waiting on the Platform Admin: re-running the Murdoch trial needs its park lifted (refused to S1 as an override); the D8 acceptance runs need the ondemand route switches on for the test jobs.
+- **S1-Build, 3 Dec 2026 17:50 AEDT: DR-1 execution substrate (Platform Admin direction 16:21 AEDT) Steps 1 to 3 live; maintenance pause 2d8fc3ee stays on for scheduled enrichment.**
+  - Time correction: the S1-Build entries above stamped "16:25 AEDT" and "17:20 AEDT" were written at about 15:00 and 16:00 AEDT. Their content stands.
+  - Step 1 (s1577, Pilot #1902, admin #1565; migration 20261213042000):
+    - The ondemand container domain has no route switch, budget gate, yield breaker or activation step. A soft spend alert warns at US$10 a day. Kept: the kill switch, the job size limit, the slot, and all audit.
+    - Submit is `public.svc_ondemand_submit_v1`; status is `public.svc_ondemand_jobs_v1`. Slots: 16.
+    - Container releases: Worker version cc219e86 (16:58 AEDT; signature check answered 16:58:01) and 286f2319 (17:40 AEDT, restart route).
+  - Step 1 parity (job d261d1fe, 453 items, Monash au20 and Murdoch au10, $0 Firecrawl):
+    - 0 failures; wall time 26.7 minutes; US$0.23 (about US$0.50 per 1,000 items).
+    - Murdoch: 164 of 164 agree with the pilot's read and 125 of 125 with its admitted fees.
+    - Monash: 230 of 230 agree where both read a fee, 0 disagree, and 23 were left unread on purpose (no year beside the figure, lists of several specialisations, short-course equivalents, one pilot scholarship misread).
+  - Step 1 restart (s1580, Pilot #1905; migration 20261213044000; job 0c72d3a2, 265 items): forced restart at item 91 (container destroyed, instance reset). The job resumed within 5 seconds and finished 265 of 265 with 0 failures and 265 distinct results; one item was sent again and recorded once (items_repeated 1).
+  - Release fix (s1578, Pilot #1903, admin #1566): reader releases keep their keys unless rotation is asked for. A rotating release had stranded job f444dfc8 at 844 of 1,600.
+  - Step 2 (s1579, Pilot #1904, admin #1567; migration 20261213043000):
+    - Durable leased rows `pipeline.edge_invocations`; x-run-id on every nonce call, logged first (read back in the function logs).
+    - Job `edge-response-harvest` every minute (catalogued; active jobs 11); runtime-kill alert per function; ops pulse `edge_runtime`; `pipeline.edge_runtime_kills_v1`.
+    - Retries only for functions marked `retry_on_kill` (coverage-sweep). Guard spec bans DOM parsers on Edge and new self-invocation; `layer1-operations-control` is recorded as debt.
+  - Finding (e), 10:07:57: the 24 idle time-outs were waiting on the database. In the same minutes there were 23 statement time-outs and two deadlocks on `svc_coverage_read_next`'s page-claim query, plus 38 to 90 second scheduled ticks. This is lock contention, not CPU, and it came 7 minutes before incident 20261203-1014.
+  - Finding (f), version 11: each hand-started reader deploy wrote Supabase project secrets, and a secrets write moves every edge function's version with no code change. s1578 stops it.
+  - Step 3: DR-1 recorded in V7.1-GDAM-INTEGRATION-DESIGN.md, MASTER-DELTA-GAP-CONTROLLER-DESIGN.md and ONDEMAND-ENGINE-DESIGN.md. Lessons L47 to L50 and cases C33 to C36 added (ENRICHMENT-LESSONS v1.8). The cases first proposed for L43 to L46 are renumbered C37 to C40.
+  - Open: a D8 extended re-run (jobs bda9e97d and 6117df8d, 2,166 items) is running with a forced restart to follow. Murdoch is parked until 1 July 2027 (trial: 119 admitted, 66 credits). Two-cycle activation is approved and not yet run.
