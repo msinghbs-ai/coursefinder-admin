@@ -211,3 +211,9 @@ Rehearsed rolled back on live: a course with a recorded read is proved; a course
 - **Submit:** `public.svc_ondemand_submit_v1(p_provider, p_route, p_evidence, p_pilot_tag, p_mapping, p_fee_year, p_reason, p_reader_version, p_providers)`. It takes evidence ids or pilot tags (comma-separated) and returns the job ids at once. If no mapping is given, each university's latest mapping is used. A mapping given as `{"by_provider": {...}}` applies per university.
 - **Status:** `pipeline.ondemand_job_status` and `public.svc_ondemand_jobs_v1(p_job, p_limit)`.
 - Firecrawl fetching stays with the caller and is metered against D6. All parsing goes to the container.
+
+## 15. Reader releases keep their keys (s1578)
+
+- A container release used to rotate the gateway and callback keys every time. During the forced-restart test (job `f444dfc8`, 844 of 1,600 items done), a busy Durable Object kept the old callback key, and every callback was refused (401) from 05:43 UTC.
+- Each rotation also rewrote the Supabase secrets, and every secrets write moves every edge function's version with no code change. That accounts for `tmp-au5-capture-20261203` moving from version 10 to 13 with the same bundle hash and update time (DR-1 Step 2 f).
+- From s1578, a plain release keeps both keys. Rotation happens only when the release is started with `rotate_keys: yes`, and the Worker secret is then written before the release.
