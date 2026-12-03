@@ -11,9 +11,9 @@ For every retired item:
 - its lane (`field_execution_registry`), rule (`admission_rules`) or rollup target is disabled with a D22 note;
 - its `pipeline.component_register` row is `retiring` (replaced by the OnDemand container and mapping modules, retire after 14 days).
 
-D18: the 19 mapped university adapters (Adelaide, ACU, ANU, CDU, Curtin, Federation, Flinders, Macquarie, Monash, Murdoch, QUT, Swinburne, Newcastle, Sydney, UTS, Wollongong, VU bac82321, VU 0f5373c8, Western Sydney) no longer admit `fee`, `intakes` or `host_pages`; their other admit fields are unchanged; `admit_reason` = "D18 one writer per field, 3 Dec 2026".
+D18: of the 19 mapped university adapters, 18 change (Macquarie already admitted English only). The adapters (Adelaide, ACU, ANU, CDU, Curtin, Federation, Flinders, Macquarie, Monash, Murdoch, QUT, Swinburne, Newcastle, Sydney, UTS, Wollongong, VU bac82321, VU 0f5373c8, Western Sydney) no longer admit `fee`, `intakes` or `host_pages`; their other admit fields are unchanged; `admit_reason` = "D18 one writer per field, 3 Dec 2026".
 
-## Retired (72)
+## Retired (73)
 
 | Group | Items |
 |---|---|
