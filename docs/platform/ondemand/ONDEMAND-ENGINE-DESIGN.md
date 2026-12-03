@@ -350,3 +350,7 @@ Consolidated handover 3 Dec 21:10 (A1, B2 to B4, B8 F5); Platform Admin D11 (19:
 | s1590 entry tables (Pilot #1911) | `pipeline.aer_table_mappings` | Route `entry_tables_v1` in the container; admission only through `public.svc_entry_matrix_record`. |
 
 `security.uni_adapter_mapping_check_v1` accepts session and month kinds, `fee.year_from_page` and `calendar.months` only with a `year_context` entry naming `{year}`.
+
+### 21.1 Qualifying against month-only pilot intakes (s1590)
+
+Some pilot parses record intakes as months with no year (Swinburne, Adelaide). From s1590 a page whose pilot intakes all lack a year is compared by start month: the pilot's months against the reader's rows for the target year. A D11 month row is compared by the month the page names (a calendar period can start in a different month: Adelaide's July intake is Semester 2, 2 August); any other row by its date. Pages whose pilot intakes carry a year are compared by period and year as before. Rehearsed: Adelaide v3 passes (fees 201 of 201; intakes 219 of 233, the other 14 are research pages the pilot dated but the page says intake is open all year).
