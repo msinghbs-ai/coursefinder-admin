@@ -324,3 +324,14 @@ The re-run after s1583 read every item (0 failed). Macquarie's dated `Session 1 
 ### 19.2 A job is never opened with an empty mapping (s1585)
 
 A mapping saved and submitted in one SQL statement reached `svc_ondemand_submit_v1` as `{"by_provider": {"<provider>": null}}`: a row written in a common table expression is not visible to the rest of the statement. The job ran 179 items with no patterns. From s1585 submit refuses any `by_provider` entry that is not a mapping object with `patterns` (`INVALID_INPUT`).
+
+## 20. v7.2 P0 fixes for the reader container (s1586, consolidated handover 3 Dec 21:10, Part A3)
+
+| Fix | What changed | Pass test |
+|---|---|---|
+| Atomic claim renewal | s1582 settled the old claim as `UNKNOWN_RUNNING` and then claimed again, which C15 refuses, so job 3f931dd0 stopped at 28.3 minutes with no renewal. `security.mdg_resource_renew_v1` now renews in one update under the row lock: new claim id and generation, worker stays `ACTIVE`. | One job runs past 30 minutes with renewals ≥ 1 and no repeats |
+| One allocator | `security.reader_slot_choose_v1` (one advisory lock) serves `reader_job_open_v2` and the legacy burst-read gate. A slot is busy while a legacy read runs, a job is open or running, or a job's worker is `ACTIVE` or `UNKNOWN_RUNNING` (`security.reader_slot_busy_v1`). | A legacy read and a job can't hold the same slot |
+| Stale claims | `public.svc_reader_job_stop_proof_v1` clears a stopped job's worker claim only on the gateway's signed status answer (stopped, done, or not held). The callback's `probe` action makes the signed `GET /jobs/<id>`. | f444dfc8, 844c177d, bda9e97d and 3f931dd0 cleared by gateway answers |
+| Result identity | Identity is the evidence (its content sha256), the route, the reader build the container reports (`READER_BUILD`, the deployed commit) and the first 16 characters of the settings (mapping) sha256. Each job keeps its own items (`pipeline.reader_job_items`: new or reused), and qualification, fee admission and finish read through `pipeline.reader_job_item_results`. | Re-running da7dd840's 188 items gives 188 results for the new job |
+| Durable acknowledgements | The results answer lists the items it holds (`acked`). The container checkpoints only those; a refused or lost callback leaves the item due and retries the chunk 5 s later, up to 20 times. | A lost callback is retried and recorded once |
+| Qualification | Also compares the fee period (pilot basis annual / total / first_year). `security.uni_adapter_mapping_retire_v1` retires a version with a logged reason. | Sydney v3 (yearly) fails against the corrected evidence |
