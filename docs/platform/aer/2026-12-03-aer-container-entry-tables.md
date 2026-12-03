@@ -1,5 +1,7 @@
 # AER Provider Entry Tables in the Reader Container (s1590)
 
+> **Status (S1-Build, 3 Dec 2026 22:10 AEDT):** not deployed as s1590. Pilot #1911 was closed unmerged and its content is integrated as s1588 (Pilot #1914, migration `20261213051000`). The record below describes the design; the live state follows s1588.
+
 **Date:** 3 December 2026
 **Lane:** S1-BrainMap-AER&SCh (independent pilot). S1-Build owns permanent integration.
 
