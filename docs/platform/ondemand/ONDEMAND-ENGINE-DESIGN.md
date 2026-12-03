@@ -293,3 +293,10 @@ Supabase Edge enforces CPU per worker, so one heavy request kills every request 
   - Fee for the year: no disagreement allowed (`mapping.qualify_fee_disagree_max` 0) and coverage of at least `mapping.qualify_fee_coverage_min` (0.9).
   - Intake periods for the year, with skipped campuses left out: agreement of at least `mapping.qualify_intake_agree_min` (0.9).
   - A passing draft is saved again as a new qualified version, with the comparison attached. Only a qualified mapping is used for admission.
+
+## 18. A long container job keeps its slot (s1582)
+
+The extended run's job `bda9e97d` read 1,700 of 2,000 items. It had one forced restart at item 526, no failures and no repeats. It stopped at 18:18:57 AEDT because its resource claim reached `mdg.lease_max_lifetime_seconds` (30 minutes) while it was still heartbeating every chunk.
+
+- From s1582, a heartbeat that finds the lease capped by the maximum lifetime hands the slot to a fresh claim in the same transaction: same holder, new generation, counted in `reader_jobs.claim_renewals`.
+- A lease that lapsed because heartbeats stopped still stops the job, and so does the kill switch.
