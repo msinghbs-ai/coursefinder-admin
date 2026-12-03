@@ -241,3 +241,36 @@ Rehearsed rolled back on live: a course with a recorded read is proved; a course
   - The function is now at version 13 after three reader releases (15:33, 16:20 and 16:42 AEDT); `ondemand-reader-callback` moved from 2 to 4 the same way.
   - s1578 stops plain releases from writing secrets.
 - **Forced restart (s1580, C36).** A release does not restart a busy Durable Object, because its alarm keeps the instance alive. A real restart is therefore asked for explicitly: `public.svc_reader_job_restart_v1(job, reason)` calls the signed gateway route `POST /jobs/<id>/restart`, which destroys the slot's container and resets the instance. The checkpoint and the alarm survive in storage, and `reader_jobs.restarts` counts each forced restart.
+
+## DR-1 Execution substrate: container for long-running and CPU-heavy work, no gate, idle shutdown 5 min; Edge thin dispatch; durable leased work rows; run-id correlation; response harvest
+
+**Major design revision DR-1** to v7.1 and GDAM. Platform Admin direction, 3 December 2026 16:21 AEDT. Built the same day by S1-Build: Pilot s1577 to s1580; admin #1565 to #1567.
+
+**Why.** In the 24 hours to 16:25 AEDT:
+- 313 edge requests were killed by the per-worker CPU limit (HTTP 546, "CPU Time exceeded"). 236 of them were coverage-sweep, and 203 died together with others in one shared worker.
+- process_run_outcomes recorded 25 of the 236 coverage-sweep kills.
+- 24 requests hit the 150-second idle time-out at 10:07:57, just before incident 20261203-1014.
+
+Supabase Edge enforces CPU per worker, so one heavy request kills every request and every waitUntil task in that worker. Self-chained jobs then vanish without a trace.
+
+**What changes.**
+1. **The container does the parsing.** The reader container (Cloudflare `studysearch-reader-burst`, a Durable Object per slot, 16 slots) runs all on-demand parsing: fields-v1, pdf-tables, calendar-v1, crawl-page and reparse.
+   - The ondemand domain has no route switch, budget gate, yield breaker or activation step. Cloudflare stops an idle container after 5 minutes. A soft spend alert (`reader_spend_alert`) warns and never blocks.
+   - Kept, because they are audit and not gating: every job and item (`pipeline.reader_jobs`, `reader_job_results`), checkpointed Durable Object execution, per-item idempotency (repeats counted), signed callbacks and spend recording.
+   - Kept for safety: the platform kill switch `cloudflare_reader.on`.
+   - Callers submit with `public.svc_ondemand_submit_v1` and follow progress with `public.svc_ondemand_jobs_v1`.
+   - Firecrawl fetching stays with the caller and is metered against D6 (6,000 a day OnDemand, 2,000 platform).
+2. **Edge is thin dispatch.** Edge claims, signs, dispatches and records. There is no new self-invocation fan-out and no full-DOM parsing on Edge (spec s1579). `layer1-operations-control`'s continuation fetch is recorded debt.
+3. **Durable leased work rows.** Every edge call made through `svc_pilot_submit_nonce` gets a `pipeline.edge_invocations` row with its x-run-id, lease, attempt and outcome. A call with no answer past its lease is `killed_by_runtime`. A function marked `retry_on_kill` is retried with backoff.
+4. **Run-id correlation.** The x-run-id goes on every nonce call and is logged as the first line. `pipeline.edge_runtime_kills_v1` joins kills to their lane or rule run.
+5. **Response harvest.** Job `edge-response-harvest` runs every minute. It reads every answer before `net._http_response` drops it, runs the lane and rule outcome collector, raises a per-function `edge_runtime_killed` alert, and feeds the ops pulse's `edge_runtime` section.
+6. **Releases keep keys.** A reader container release no longer rotates its keys unless asked (s1578). A forced restart is an explicit, signed action (s1580).
+
+**Lessons** L47 to L50 and **cases** C33 to C36: see `docs/platform/ENRICHMENT-LESSONS.md` v1.8.
+
+| Case | Test |
+|---|---|
+| C33 | A forced worker kill mid-chunk leaves a recorded failure and a retry |
+| C34 | A 546 joins to its run |
+| C35 | No item stays running past its lease |
+| C36 | A container job resumes after a restart without repeats |
