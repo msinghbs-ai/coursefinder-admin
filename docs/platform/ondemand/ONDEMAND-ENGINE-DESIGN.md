@@ -335,3 +335,18 @@ A mapping saved and submitted in one SQL statement reached `svc_ondemand_submit_
 | Result identity | Identity is the evidence (its content sha256), the route, the reader build the container reports (`READER_BUILD`, the deployed commit) and the first 16 characters of the settings (mapping) sha256. Each job keeps its own items (`pipeline.reader_job_items`: new or reused), and qualification, fee admission and finish read through `pipeline.reader_job_item_results`. | Re-running da7dd840's 188 items gives 188 results for the new job |
 | Durable acknowledgements | The results answer lists the items it holds (`acked`). The container checkpoints only those; a refused or lost callback leaves the item due and retries the chunk 5 s later, up to 20 times. | A lost callback is retried and recorded once |
 | Qualification | Also compares the fee period (pilot basis annual / total / first_year). `security.uni_adapter_mapping_retire_v1` retires a version with a logged reason. | Sydney v3 (yearly) fails against the corrected evidence |
+
+## 21. One reader version: D11, D13, html_scope, period_by_label and the AER entry tables (s1588)
+
+Consolidated handover 3 Dec 21:10 (A1, B2 to B4, B8 F5); Platform Admin D11 (19:16) and D13 (20:22). One release of `ondemand.ts` (coverage-sweep worker v1.0.94) and the reader container.
+
+| Addition | Mapping keys | Behaviour |
+|---|---|---|
+| D11 page-stated intake year | `year_context[]` (`source` text or url, `re` names `{year}`); intake kinds `session` and `month`; `calendar.months`, `calendar.scope` | A session or month takes the page's own year, never the fee year. A date comes only from `calendar.periods` (via `calendar.months` for a month; a month that maps to several periods stays undated). Rows carry `year_basis = page`, `year_quote` and `calendar_scope`; the writer dates a row only for a course inside the scope. Without a proven page year: `no_intake_pattern`. |
+| D13 fee year from the page | `fee.year_from_page`, `patterns.fee_page_year` | Read only when the page proves exactly the target year and no other year sits within 160 characters before or 40 after the figure; otherwise `year_conflict` or `no_page_year`. |
+| B2 international block by markup | `page_view.html_scope` (".class.class" or "tag.class") | The fee is read only from that element of the stored markup (text scanning, not a DOM parser); no such element: `not_international_view`. |
+| B3 period from the label | `fee.period_by_label[]` (`re`, `period`) | The label nearest the figure decides the period; none: the fee is held (`no_period`). The edge engine honours it too. |
+| F5 English | (reader) | `readIelts` reads overall-first, table-row and band-list layouts, and keeps named bands. |
+| s1590 entry tables (Pilot #1911) | `pipeline.aer_table_mappings` | Route `entry_tables_v1` in the container; admission only through `public.svc_entry_matrix_record`. |
+
+`security.uni_adapter_mapping_check_v1` accepts session and month kinds, `fee.year_from_page` and `calendar.months` only with a `year_context` entry naming `{year}`.
