@@ -228,3 +228,18 @@ Three read-only `security` functions; no client role can run them.
 **A native admission counts as proved when** `gdam_admission_readback_v1(null, true)` shows a receipt from a registered, enabled `native-*` module that has reached `admitted` (active canonical row) or `published`. A lane's report alone does not count.
 
 **At release:** 0 native receipts. The L1 lineage check found 0 faults.
+
+## Stage 3 build: fee admission with proof by source authority (s1567, 3 December 2026)
+
+Platform Admin direction 3 Dec 2026 13:15 AEDT, Stage 3; decision: identity option (a). Migration `20261213037000`.
+
+- **C28 proof by source authority** (`security.fee_source_identity_proof_v1`): a tuition row is proved when it comes from a source approved for `provider_current_tuition` in `search.enrichment_source_gates` and owned by the course's provider, it is keyed by a CRICOS code equal to the course's own code, and the course's bound official page prints that code (page basis `cricos_code_on_page`). The identity gate (`course_fee_identity_gate_tg`) admits such a row while the page stays recorded as `exact_title`. Identity records are never changed by admission; option (b), a Layer 4 re-bind with a reason, stays for genuine identity corrections. A page bound by title, search or a CRICOS search stays held.
+- **C26** `security.fee_annualise_v1`: a per-period fee becomes an indicative annual fee only when the periods a year are known; a first-year or annual fee on a course shorter than one year is a whole-course fee.
+- **C27** `security.fee_row_is_vet_v1`: a VET row in a university fee list is skipped.
+- **C29** `security.l4_close_own_value_v1`: only the pending item whose own proposed value is now live closes.
+- **C30** `security.fee_readback_v1`: showing; not published (the course is unpublished); admitted but not showing, with the reason (source not approved, no document, projection pending, dropped by the projection); or not admitted.
+- **C31**: each row is written in its own savepoint; a refused write fails that row's step.
+- **C32** `security.pattern_year_anchored_v1`: a reading pattern names its year.
+- **Projection source**: the writer holds a row whose source has no approved projection gate before any write.
+- **Writer**: `security.native_fee_admit_v1(rows, fence, owner)` for new or changed rows; `security.native_fee_readmit_v1(fee_ids)` for rows already held. Each commits the refresh intent (scoped projection refresh) with the values.
+- **Wollongong check (rehearsal on live data)**: 89 rows re-admitted, 89 Layer 4 items closed by their own live value, the 29 bound by title or search still held, identity records unchanged. Read-back: 144 not published (the provider's courses are unpublished), 7 admitted but not showing (no course document), 29 not admitted.
