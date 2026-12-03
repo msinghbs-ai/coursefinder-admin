@@ -7502,3 +7502,12 @@ Pilot #1664 (WITT programme-table draft) is kept as `docs/platform/evidence/2026
 - **WP7:** Stage 6 plan `docs/platform/2026-12-04-gdam-stage6-two-cycle-plan.md` (plan only).
 - **Pending paste:** `PASTE-20261204-s1596-reader-jobs-routes.sql` (run now).
 - **Unchanged:** maintenance pause 2d8fc3ee; no Stage 6 run; no mapping activated; Admin UI parked; consumer APIs unchanged; Firecrawl 0 credits; container about US$0.011.
+
+#### S1-Build, 4 Dec 2026 08:00 AEDT (Platform Admin instruction 07:15; s1597 to s1599; D33 cycle 1)
+
+- **Live:** Pilot #1920 (s1597-s1599), Admin #1587. Live head `20261213064000`; md5 equal to rehearsal: 062000 56ed7730, 063000 f72354c4, 064000 b8dab4c6. Reader container build 5dd3c90bb595 (version 2100422e).
+- **PASS:** WP2 page_meta_v1 (job 8a02c03a, 60 pages, titles 60, no CRICOS code on any Canadian page; SVG false codes fixed); WP3 description_v1 reading (20 of 20 same as DESC 166ab7e3 under the same mapping); WP0.2b crawl spend settled at pages stored (rows 271925-271929: 148, 200, 200, 1, 1); WP0.6 rebind from stored evidence; D34 write fences for AER, scholarships and descriptions; D35 Victoria University 02475D display name.
+- **BLOCKED:** description admission: no qualification record for qwen3-30b with cdesc-source-grounded-v4 (1,739 descriptions were admitted under v4).
+- **FAIL:** Swinburne v4 (html_scope already present): fees 116/143, intakes 0/160 equal sets (pilot lists more months).
+- **D33 Stage 6 cycle 1 (PARTIAL):** fees and intakes activated for Curtin v2, Sydney v5, ANU v3, Adelaide v4, Murdoch v1; pause released only for provider-fee-ranges-refresh and fee-plausibility-guard (13 active cron). Fees admitted through the governed fence: 735 rows; ANU 106 to 262 courses with a 2027 fee; Sydney and Adelaide re-admitted identical values (349 rows). Intakes: 15 dates filled; reader-read intakes have no writer yet. Website v3 shows 32 of 32 sampled. Container about US$1.20; Firecrawl 0. Cycle 2 due 5 Dec 08:45 AEDT.
+- **Results and 90-day lane output:** SS-Pilot project `claude/mailbox/s1-build.md` (S1-20261204-001 to 006).
