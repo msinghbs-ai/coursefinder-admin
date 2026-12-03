@@ -202,3 +202,12 @@ Rehearsed rolled back on live: a course with a recorded read is proved; a course
 
 - `calendar-v1.1.0` now reads calendars laid out as a week grid, where the date comes first ("22-Feb-2027 Semester 1 Week 1"). The date belongs to the period followed directly by "Week 1". Murdoch's 2027 calendar now gives the five period starts that the mapping holds.
 - `fields-v1` reads the CRICOS code the same way as the engine (`readCricosCodes`, using the page markup as well), so the container and the edge engine agree.
+
+## 14. DR-1 Step 1: the container takes all on-demand parsing, no gate (s1577, Platform Admin 3 Dec 2026 16:21 AEDT)
+
+- The ondemand domain has no route switch, budget gate, yield breaker or activation step. A soft alert (`pipeline.enrichment_flags` `reader_spend_alert`, threshold `cloudflare_reader.spend_alert_usd_day`) warns and never blocks. Cloudflare's idle shutdown after 5 minutes keeps the cost down.
+- Kept, because they are audit and not gating: every job and item (`pipeline.reader_jobs`, `reader_job_results`); checkpointed Durable Object execution that resumes after a restart; per-item idempotency, with repeats now counted as `items_repeated`; signed callbacks; and spend recording.
+- Kept for safety: the platform kill switch `cloudflare_reader.on`, the job size limit (`job_items_max`; a submission is split into chunks) and a free slot (16 slots).
+- **Submit:** `public.svc_ondemand_submit_v1(p_provider, p_route, p_evidence, p_pilot_tag, p_mapping, p_fee_year, p_reason, p_reader_version, p_providers)`. It takes evidence ids or pilot tags (comma-separated) and returns the job ids at once. If no mapping is given, each university's latest mapping is used. A mapping given as `{"by_provider": {...}}` applies per university.
+- **Status:** `pipeline.ondemand_job_status` and `public.svc_ondemand_jobs_v1(p_job, p_limit)`.
+- Firecrawl fetching stays with the caller and is metered against D6. All parsing goes to the container.
