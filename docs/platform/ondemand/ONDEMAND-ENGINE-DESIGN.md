@@ -1,6 +1,6 @@
 # StudySearch – OnDemand engine: reuse, reader route, Mapping Builder and metering (design)
 
-**Version:** 0.2, 3 December 2026 12:40 AEDT (0.2: markdown storage decision recorded in §7; 0.1 was 12:30). **Status:** design only. Nothing here is built; the maintenance pause (window 2d8fc3ee) is active. **Owner:** S1-Build (written at the Platform Admin's request, 12:17).
+**Version:** 0.3, 3 December 2026 13:00 AEDT (0.3: fee period, VET-row skip and July–October re-test in §4; qualification mapping in §8; 0.2: markdown decision in §7; 0.1 was 12:30). **Status:** design only. Nothing here is built; the maintenance pause (window 2d8fc3ee) is active. **Owner:** S1-Build (written at the Platform Admin's request, 12:17).
 **Sources:** "StudySearch – OnDemand Rapid Admission Workflow" v1.1 §12–19 and "StudySearch – University Mapping Register" v1.0 (M3; project docs `claude/ondemand-rapid-admission-workflow-2026-12-03.md`, `claude/university-mapping-register.md`); v7.1/GDAM OnDemand amendment (`globaled-pim/V7.1-GDAM-INTEGRATION-DESIGN.md` §8, `MASTER-DELTA-GAP-CONTROLLER-DESIGN.md` §15).
 **Read-only facts used (3 Dec 12:20):** `fee-schedule-etl` v0.9.6 (edge version 21); `svc_cloudflare_reader_v1(p_action, p_args, p_by)` with actions gate, record, credit, list, status, reset and six domains written into the function; `pipeline.uni_adapters` (1,197 rows) already has `page_view`, `patterns`, `reading`, `term_months`, `read_cycle_days`, `admit`, `admit_fields`; the evidence bucket allows text/html, text/plain, application/pdf and others, but not text/markdown.
 
@@ -49,6 +49,8 @@ The `provider_view_recipes` registry named in the v7.1 amendment is implemented 
 | Calendar | `reading.calendar` | {year: {period name: start date, quote, source URL, evidence id}}; month or session words on a page pick the period, the calendar gives the date; a day is never inferred from a month alone |
 | Identity rule | `reading.identity` | Order: CRICOS code on the page, exact slug, slug variant, page title, stored URL; generic headings (ANU) need the code |
 | Course-length rule | `reading.fee_basis` | A first-year or annual fee on a course under one year is a whole-course fee; with no duration held, the basis is held |
+| Fee period | `reading.fee_period` | Per list or page: session, semester, year or course (Wollongong "Commencing Session Fee", VU "Fee per sem"). Annual conversion uses the course length: 1 year or longer = 2 sessions; a half-year course's one session is the whole-course fee; no recorded length = skipped and counted |
+| VET rows | `reading.fee_list_skip` | Certificate and diploma (VET) rows in a university fee list are skipped and counted; they belong to the VET lane |
 | Yearly windows | `reading.windows` | {schedule_check_from: 1 July, page_year_switch: August to October, calendar_on_publish, mid_year_sample: May to June 5%}; `parked_until` per university |
 | Cadence | `read_cycle_days` | As today |
 
@@ -66,7 +68,7 @@ The `provider_view_recipes` registry named in the v7.1 amendment is implemented 
 | 8 | Sample-run and qualify | 20 pages: at least 95% agreement where values exist; no year mix-ups | Builder; result saved as a qualification record |
 | 9 | Run, admit, read back, park | API shows the admitted values | **Platform Admin activates** (sets `admit`); never automatic |
 
-Rules: AI may **suggest** a recipe or a pattern; a suggestion is saved only after it passes its samples; a passing qualification never switches admission on (v7.1). Each yearly window re-tests the saved mapping on 3 samples, and a failure flags "mapping needs attention" instead of running.
+Rules: AI may **suggest** a recipe or a pattern; a suggestion is saved only after it passes its samples; a passing qualification never switches admission on (v7.1). The **yearly re-test runs July to October** (when next-year schedules and pages appear): the saved mapping is re-tested on 3 samples, and a failure flags "mapping needs attention" instead of running.
 
 ### 4.3 Versions
 
@@ -97,7 +99,24 @@ A new table beside the adapters, `pipeline.uni_adapter_mapping_versions` (design
 | Spend outside the meter | About 1,700 credits on 3 Dec not in the daily meter | §5 |
 | Writes outside the release route | AU5 direct-write override (Platform Admin, 3 Dec) | Recorded in the m2.4.7 runsheet set (admin #1556) |
 
-## 8. Build order (after restart approval)
+## 8. Qualification mapping (lessons 35 to 42 against the v7.1 cases C01–C25)
+
+**Executed today:** 0 of the 25 cases have been run against an integrated Master Delta Controller build (audit disposition of 2 Dec 2026, `nz-enrichment-brief/2026-12-02-master-delta-gap-controller-audit.md`; no later run found). Pilot spec s1533 asserts the code shape for 8 of them (C03, C04, C06, C09, C13, C14, C15, C17); those are static contract checks, not executed cases.
+
+| Lesson | Existing case | Proposed new case | Required proof |
+|---|---|---|---|
+| L35 fee period | — | **C26** fee period and course-length conversion | Session, semester, year and course lists convert correctly; a half-year course's session fee is stored as whole-course; a course with no recorded length is skipped and counted |
+| L36 VET rows in university lists | — | **C27** VET rows in a university fee list | VET rows skipped and counted; never written to a higher-education course |
+| L37 identity proof from the source | C12 (authority matrix) | **C28** proof by source authority | A CRICOS-matched fee-list row is accepted for the fee while the bound page stays `exact_title`; the identity record is unchanged after admission; a title-only row stays held |
+| L38 no Layer 4 side-effect closure | C06 (one current claim; stale reports cannot clear the winner) | **C29** Layer 4 closure only by its own value or a reviewer | Releasing a value leaves every other Layer 4 item open; the item closes only when its value is live |
+| L39 metered spend | **C10** (global reservation) | — | Every OnDemand fetch reserved first under `ondemand_credits_per_day`; parallel reservations never exceed the caps; the daily meter equals vendor usage |
+| L40 not published vs not showing | C24 (consumer contract and refresh) | **C30** read-back classification | NOT_FOUND outside the published set is "not published"; an admitted, published course missing from the API is a failure |
+| L41 checked storage writes | C16 (durable answer) and C21 (immutable proof) | **C31** refused storage write | A refused write fails the step and is counted; no evidence row without its stored object; markdown stored as `text/plain` |
+| L42 year-anchored patterns and first-year fees | C11 (adapter change) | **C32** two years on one page | The pattern takes its own year on a page with two years (Curtin); a first-year fee on a course under 1 year is whole-course |
+
+New cases C26 to C32 are proposals for the Platform Admin to accept into the v7.1 qualification set; none is executed.
+
+## 9. Build order (after restart approval)
 
 1. Settings shape on `uni_adapters` and the mapping version table (migration plus spec), with the AU5 universities' recipes moved in as data.
 2. OnDemand engine mode (bounded, self-chaining, metered, gated), on one university first.

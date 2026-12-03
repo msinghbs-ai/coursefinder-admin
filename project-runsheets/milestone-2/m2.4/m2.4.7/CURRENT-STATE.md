@@ -1493,3 +1493,24 @@ The Platform Admin reported that Settings › API usage shows `website_developer
   - Every storage write result is checked; a refusal fails the step.
   - Recorded in `docs/platform/ondemand/ONDEMAND-ENGINE-DESIGN.md` §7 (v0.2).
   - SS-Pilot verified #1556 (runsheet appends identical across the four files; design content as reported) and #1894 (hand-started delete only, named functions, hold comment present) from the PR refs, read-only.
+
+- **S1-Build, 3 Dec 2026 13:05 AEDT: v7.1/GDAM design updated with the AU OnDemand pilot lessons 35 to 42 (doc-only; maintenance pause 2d8fc3ee active; no deploys, merges or migrations).**
+  - **Lessons:** L35 to L42 added to `docs/platform/ENRICHMENT-LESSONS.md` (v1.6) and to the v7.1 §8 OnDemand amendment, with a pointer from `MASTER-DELTA-GAP-CONTROLLER-DESIGN.md` §15:
+    - fee period part of the mapping;
+    - VET rows in university fee lists skipped;
+    - identity proof from the source (DW-19.N1 proof by source authority);
+    - no Layer 4 closure as a side effect;
+    - all on-demand spend metered (about 1,800 pilot credits outside `security.fc_billed_today_v1`);
+    - read-back separates "not published" from "not showing";
+    - every storage write checked (markdown stored as `text/plain`, Platform Admin 12:26);
+    - year-anchored patterns and the course-length rule.
+  - **GDAM field compatibility matrix:** new section "OnDemand additions": fee period, fee-list identity (CRICOS row), VET-row skip, calendar step for dated intakes, no Layer 4 side-effect closure, read-back classification.
+  - **Mapping Builder:** `docs/platform/ondemand/ONDEMAND-ENGINE-DESIGN.md` v0.3.
+    - `uni_adapters` settings gain fee period and VET-row skip; the mapping versions table is unchanged.
+    - 9-step qualify flow; AI may suggest, never activates; the yearly re-test runs July to October.
+  - **Qualification mapping (§8):** C10 (L39); existing anchors C12, C06, C24, C16/C21, C11. Proposed new cases C26 to C32: fee period, VET rows, proof by source authority, Layer 4 closure, read-back classification, refused storage write, two years on one page.
+    - Executed today: 0 of 25 cases against an integrated build (2 Dec audit; no later run). Pilot spec s1533 asserts the code shape for 8 (C03, C04, C06, C09, C13, C14, C15, C17).
+  - **Pilot #1894:** hold comment names `tmp-au5-capture-20261203` v9 (corrected 12:40; confirmed on the branch and in the PR body).
+  - **Decisions:**
+    - Markdown copies as `text/plain`: decided by the Platform Admin at 12:26.
+    - How identity records are corrected: open.
