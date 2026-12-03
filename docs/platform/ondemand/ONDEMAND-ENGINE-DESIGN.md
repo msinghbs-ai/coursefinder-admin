@@ -274,3 +274,22 @@ Supabase Edge enforces CPU per worker, so one heavy request kills every request 
 | C34 | A 546 joins to its run |
 | C35 | No item stays running past its lease |
 | C36 | A container job resumes after a restart without repeats |
+
+## 17. One text preparation, explicit "nothing read", intake kinds and mapping qualification (s1581, SS-Pilot finding 3 Dec 17:55)
+
+- **Text preparation.** `prepareText` (text-prep-v2, in `coverage-sweep/ondemand.ts`) is the one text preparation for the edge engine and the reader container; the container copies the file byte for byte.
+  - A table row becomes one line, with its cells joined by single spaces, whatever block tags sit inside a cell. Row breaks are kept.
+  - A markdown table row becomes its cells joined by spaces, and the rule line is dropped.
+  - `**` is removed and entities are decoded.
+  - The pilot can use the same function: copy `prepareText`, or send its stored pages to the container.
+- **Nothing read is never silent.** fields-v1 returns `fee_status` (read, no_fee_pattern, not_international_view, fee_range or no_match) and `intake_status` (read, no_intake_pattern or no_match). It also returns `intake_month_only_seen`.
+- **Intake patterns by kind** (`patterns.intakes`), each anchored to its year (C32). These are the pilot's kinds:
+  - **dated:** the page prints the day, month and year, so the date comes from the page.
+  - **row:** a period, its year and a campus on one line.
+  - **named:** a named session with its year.
+  - Row and named intakes take a date only from the official calendar (Rule B).
+  - A month-only kind is refused by the mapping check until the Platform Admin decides whether a month may be dated from the official calendar period. The rule is unchanged.
+- **Qualification against the pilot.** `security.uni_adapter_mapping_qualify_v1(provider, version, job, reason)` compares a fields-v1 job run with a mapping over the pilot's stored pages with the pilot's parsed values.
+  - Fee for the year: no disagreement allowed (`mapping.qualify_fee_disagree_max` 0) and coverage of at least `mapping.qualify_fee_coverage_min` (0.9).
+  - Intake periods for the year, with skipped campuses left out: agreement of at least `mapping.qualify_intake_agree_min` (0.9).
+  - A passing draft is saved again as a new qualified version, with the comparison attached. Only a qualified mapping is used for admission.
