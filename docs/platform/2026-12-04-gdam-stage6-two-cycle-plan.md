@@ -38,6 +38,16 @@ Out of scope: AER, scholarships and descriptions (no fence key yet), new countri
 9. `mdg_burst_step_v1` until the burst ends (drained or `mdg.burst_max_minutes`), checkpoint recorded.
 10. Cycle report (§5), then a 24-hour gap, then cycle 2 from step 3.
 
+### 3.1 How a cycle is run (s1601)
+
+Steps 3 to 9 are three calls, so a cycle cannot skip the controller path:
+
+1. `select security.mdg_cycle_start_v1(array[<university ids>], '<reason>', 'fields-v1@<build>')`: steps 3 to 5 (bursts, source outcomes, container jobs pinned to the build).
+2. `select security.mdg_cycle_admit_v1('<cycle>')` once the jobs are done: steps 6 to 8 (governed admission, refresh revisions acknowledged by the publisher, Website v3 and Zoho v3 read-back) and a first burst step.
+3. `select security.mdg_cycle_step_v1('<cycle>')` until both bursts are steady: step 9.
+
+The cycle report is `pipeline.mdg_cycles.report`.
+
 ## 4. Stop rules
 
 The cycle stops, keeps every receipt and reports `HELD:<reason>` when any of these happens:
