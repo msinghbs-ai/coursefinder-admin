@@ -1794,3 +1794,32 @@ Pilot #1664 (WITT programme-table draft) is kept as `docs/platform/evidence/2026
 
 - **Release:** fee-schedule-etl v0.9.10. "AUD $x" cells are read as the amount (the Deakin guide, capture c8e701c8, read 0 of 236 rows before). The trailing IELTS column is not read. No migration.
 - **Next:** Fees & Intakes dry-runs `deakin_2027_course_guide` from the capture (`storage_path` input).
+
+### S2-Build record, 4 Dec 2026 21:05 AEDT, database clock (s1614; Platform Admin 19:40 queue (3); COORD-20261204-080 (5a), 087, 088; ruling C35)
+
+- **Release (held before merge, ruling C35):** Pilot #1938 (head `aa330d7d`), migration `20261213075000` (md5 e923b1b1, rehearsed and rolled back: runs 47308428147, 47312206774 and 47322129042), edge function `ondemand-crawl` v1.1.0 (new `page.ts`).
+- **What changes:** `security.ondemand_page_capture_v1(provider, url, reason, via, read)` captures exactly one address on the provider's own site or a subdomain, query string kept as given (only a #fragment is dropped). It reserves `ondemand.scrape_worst_credits` first (page limit 1), reads directly first ($0, robots.txt), then one Firecrawl scrape (read `firecrawl` goes straight to it), follows no links, stores the page with its sha-256, registers the evidence row and settles at the credits used. A redirect to another address, or a page whose `<html lang>` is not English, is not stored. `public.svc_ondemand_crawl_page_v1` records a capture only at its requested address.
+- **D41 (COORD-087, 088):** an address with a language query parameter (language=, lang=, hl=, locale=) or a language path segment (the first segment, or one with a region such as zh-cn, whose language is in `ref.languages` and is not English) is recorded refused `HELD:NOT_ENGLISH` before anything is reserved or fetched. `ref.languages` (created if it does not exist; live it was empty and read by nothing) gains 191 codes (ISO 639-1 plus legacy widget codes).
+- **Rehearsal:** UWA `…/BrowseCourses?year=2027&type=I#top` became `…/BrowseCourses?year=2027&type=I`, starting, 5 reserved. Bond `?language=zh-CN` and `/zh-cn/…` were refused with nothing reserved. Bond's English requirements page was accepted. Capture function md5 c36eb457, page writer md5 221f9e75. ref.languages: 191 rows, row level security on, 0 policies, grants postgres and service_role only (as live).
+- **Not built:** a cancel route for a running crawl (not needed for one-page mode, COORD-088 (5)). Firecrawl's `DELETE /v2/crawl/{id}` makes it cheap; recorded as a follow-up with the D41 crawl change. Bond: two crawls on 4 Dec each spent 240 credits on `?language=` copies of one page.
+- **Governance gap closed in this release:** `ref.languages` existed live with no creating migration (D43, PA-029); s1614 now creates it if it does not exist, before the seed, with row level security on and grants to service_role only as live, so a production build makes it (COORD-092 (4), 097).
+- **Spec:** `cf-247-s1614-ondemand-page-capture-contract` (9 tests).
+- **Next:** after merge, live read-back (migration md5, function md5s, edge version), then Fees & Intakes and English captures through it.
+
+### S2-Build record, 4 Dec 2026 22:44 AEDT, database clock (s1616; COORD-20261204-109 (1), lesson T2)
+
+- **Release (held before merge, ruling C35; merges after s1614):** Pilot #1939 (head `13d20695`), migration `20261213076000` (md5 86dc7e89, rehearsed and rolled back after s1614: run 47326705680).
+- **What changes:** `pipeline.evidence_provider_v1(entity_id, metadata, evidence_id)` gives a stored page's university from the `entity_id` course, then `metadata.provider_id` (both as before, first), then `metadata.course_id`, then its bound courses when they are one university. `public.svc_reader_job_items_v1` and `public.svc_ondemand_submit_v1` use it, so the reader attaches each university's mapping without the caller passing it.
+- **Backfill:** `entity_id` is set only where `metadata.course_id` is the page's only bound course: 22,727 pages, each recorded in `pipeline.evidence_entity_backfills` (before null, after the course). 1,039 bound pages keep `entity_id` null (several bound courses, or the binding names another course) and still find their university.
+- **Why:** 23,766 of 24,124 bound course pages had `entity_id` null and only `metadata.course_id`, so fields_v1 read them with no mapping (4 Dec: 1 fee in 1,099 pages without the mapping, 128 with it).
+- **Rehearsal:** 500 backfilled pages and 500 still-null pages: 0 without a university. md5s after: items 3625e58f, submit 24176f20, resolver 28f401aa.
+- **Spec:** `cf-247-s1616-evidence-provider-resolve-contract` (4 tests).
+- **Next:** after merge, live read-back (md5s, 22,727 backfill rows), then a fields_v1 yield check on a stored batch with no mapping passed.
+
+### S2-Build record, 4 Dec 2026 22:44 AEDT, database clock (s1617; COORD-20261204-103, C37 (c))
+
+- **Release (held before merge, ruling C35):** Pilot #1940 (head `bdfa36bc`). No migration. page-meta-v1 in the reader container; the container is redeployed after merge.
+- **What changes:** with `body.on` in the mapping (off by default, so current answers are unchanged), page-meta-v1 returns `body`: the main-content heading (the first h1, else h2, that is not the site's own name, the page title's last part, nor a heading in `body.skip_headings`) and the first degree line. That is the heading itself when it holds a degree, else the first body line after it that does, with the most preferred match: Bachelor/Master/Doctor of …, an abbreviation in brackets or before Program, degree or Honours, PhD, then Honours. Offsets point into the stored page. Deterministic, no model.
+- **Why:** description_v1 gave the degree on 6 of 20 Carleton programme pages and 0 of 20 Western calendar module pages; page_meta_v1 returned no heading on 187 Western module pages (their programme heading is an h2; Carleton's first h1 is the site banner).
+- **Spec:** `cf-247-s1617-page-meta-body-contract` (5 tests).
+- **Next:** after merge and the container redeploy, page_meta_v1 jobs with `{"body":{"on":true}}` on the stored Carleton (131) and Western (187) pages, measured against 6/20 and 0/20.

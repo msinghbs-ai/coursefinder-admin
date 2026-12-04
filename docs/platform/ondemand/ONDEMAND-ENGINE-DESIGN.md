@@ -491,3 +491,19 @@ Spec `cf-247-s1603-readers-item6-contract`. Ships with the next container build 
 
 - The Deakin international course guide (capture c8e701c8) prints its fees as "AUD $46,800", and the amount pattern did not take "AUD" with a space, so 0 of 236 rows were read. The pattern now takes A$, AU$, AUD$ and AUD $. The amount is still the first amount after the course code, so the trailing IELTS column ("6/6") is not read. fee-schedule-etl v0.9.10. No migration.
 - Spec `cf-247-s1613-fee-schedule-aud-amounts-contract`. It reads the ETL's own parser and pattern from the source.
+
+## 35. One-page capture keeps the query string (s1614, 4 Dec 2026; Platform Admin 19:40 queue (3); COORD-20261204-080, 087, 088)
+
+- The discovery crawl keeps only the path of its root, so UWA's fee list (`https://www.fees.uwa.edu.au/Browse/BrowseCourses`, whose pages differ only by query string) was stored without the query that selects it. `security.ondemand_page_capture_v1` captures exactly one address on the provider's own site or a subdomain, with the query string kept as given. It reserves `ondemand.scrape_worst_credits` first (page limit 1) and records the capture as a `pipeline.ondemand_crawls` row (`page_url`, `page_read`). `ondemand-crawl` v1.1.0 action `page` reads directly first ($0, robots.txt), then one Firecrawl scrape through the shared client, and follows no links. A redirect to another address or a non-English page is not stored. The page is stored before it is recorded (C31), registered as an evidence row (`read_via` direct_read or firecrawl_scrape), and the reservation settles at the credits used.
+- D41: an address with a language query parameter or a language path segment is refused (`HELD:NOT_ENGLISH`) before anything is reserved or fetched; languages are read from `ref.languages`, which the migration creates if it does not exist, with row level security on and grants to service_role only as live (it had no creating migration). Postgres only, like the two crawl starts. No cron, job or new setting.
+- Spec `cf-247-s1614-ondemand-page-capture-contract`.
+
+## 36. A stored page finds its university (s1616, 4 Dec 2026; COORD-20261204-109 (1), lesson T2)
+
+- Most stored course pages carry their course only in `metadata.course_id` (`entity_id` null), so submit and the item list found no university and the reader attached no mapping. `pipeline.evidence_provider_v1` is the one rule for a page's university: the `entity_id` course, `metadata.provider_id`, `metadata.course_id`, then the bound courses when they are one university. Submit (pilot-tag selection, the default mapping lookup, the manifest) and `svc_reader_job_items_v1` use it.
+- `entity_id` is backfilled only where `metadata.course_id` is the page's only bound course; each row is kept in `pipeline.evidence_entity_backfills`. Spec `cf-247-s1616-evidence-provider-resolve-contract`.
+
+## 37. page-meta-v1 body: main heading and first degree line (s1617, 4 Dec 2026; COORD-20261204-103, C37 (c))
+
+- A mapping option `body.on` (off by default). The main-content heading is the first h1, else h2, that is not the site's own name (the page title's last part) nor a heading listed in `body.skip_headings`. The degree line is read from that heading, else from the first body line after it that holds a degree, with patterns in order of preference (`body.degree_patterns` replaces them). Offsets point into the stored page. Deterministic, no model.
+- For Carleton admissions programme pages (banner h1 first) and Western calendar module pages (programme heading in an h2). Spec `cf-247-s1617-page-meta-body-contract`.
