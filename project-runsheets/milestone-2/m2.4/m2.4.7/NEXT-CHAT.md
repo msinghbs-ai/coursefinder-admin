@@ -1714,3 +1714,13 @@ Pilot #1664 (WITT programme-table draft) is kept as `docs/platform/evidence/2026
 - **Item 2:** UTS v5 PASS (fees 97.2%, intakes 96.4%). Macquarie v5 FAIL (fees 92.5%). Monash v2 FAIL (fees 91.3%, intakes 0 of 241). All on build 7a9bd4f0d40a.
 - **Not taken:** item 5 (PA-009), item 17 (PA-029), item 11 (held). Item 3 started.
 - **Results:** SS-Pilot project `claude/mailbox/s1-build.md` (S1-20261204-007 to 010).
+
+### S1-Build record, 4 Dec 2026 13:40 AEDT (s1602; Platform Admin 10:51 items 3 and 4)
+
+- **Released:** Pilot #1923 and Admin #1592. Live head `20261213066000`, md5 a60e80a6, the same live as in rehearsal. fee-schedule-etl v0.9.8.
+- **Item 3:** held fee schedules can now be dry-run but never applied. Per-session fees are annualised. Ranges, and codes with differing fees, are skipped.
+  - PASS and made active: ACU, CDU, Flinders, Newcastle UG and Newcastle PGCW (each at least 99% the same as the live 2027 fees). Nothing was applied.
+  - FAIL and still held: UoW v2 (94.9%) and VU v2 (93.1%). Their v1 rows are not retired.
+  - BLOCKED: QUT and Federation (HTTP 403 on the direct read).
+- **Item 4:** Swinburne v5 (draft), with "tuition" optional in the fee pattern. Fees 141 of 143. Intakes like with like 73 of 74. Saving it as qualified waits for the Platform Admin to accept the like-with-like basis.
+- **Results:** SS-Pilot project `claude/mailbox/s1-build.md` (S1-20261204-008 ack, 011, 012).
