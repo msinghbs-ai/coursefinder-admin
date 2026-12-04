@@ -440,3 +440,21 @@ Spec `cf-247-s1603-readers-item6-contract`. Ships with the next container build 
   | Monash v2 | whole set | 230/252 | 0/241 | fail |
 
 - Migration `20261213070000_cf247_s1607_qualify_intakes_like_with_like` (md5 32c4ccb6, rehearsed; pre-check db27234c). Spec `cf-247-s1607-qualify-like-with-like-contract`.
+
+## 29. Fee schedules read from a stored capture (s1608, 4 Dec 2026; Platform Admin 16:46 (3), FI-20261204-019 (4))
+
+- **Rule.** fee-schedule-etl v0.9.9 reads a schedule from a stored capture when two things hold: the site refuses the direct read (401, 403, 406 or 429), and the request names the capture (`storage_path`; the Fee schedule run workflow input of the same name).
+  - The stored copy is read before any paid route.
+  - `public.svc_fee_schedule_stored_capture_v1(storage_path, url)` names the capture. It must be an evidence row at that path, taken from the registration's own address (query and fragment ignored), with a recorded sha-256.
+  - The worker then checks the stored bytes (or, for `.gz`, the unzipped bytes) against that hash.
+- **Formats.** A PDF capture is read as a PDF, and an HTML capture as HTML (for an HTML registration only). A Markdown capture (`.md`, or `.md.gz` unzipped) is read as its table rows (`md-rows.ts`). Each row's cells are joined with " | ", so the existing parser and schedule rules apply unchanged.
+- **Apply.** Apply records the capture itself as the evidence (its own path and hash; no copy is made). `svc_fee_schedule_apply` labels a Markdown capture `text/markdown`. Apply is otherwise unchanged:
+  - a qualified fee schedule source per provider;
+  - a held registration is dry-run only;
+  - with `codes`, rows are applied one by one.
+- **Captures found:**
+  - Deakin: evidence `c8e701c8` (Markdown, gzip).
+  - QUT: evidence `0c90b41a`.
+  - Federation: evidence `3c3092e7`.
+  - All are pilot captures of the registered PDFs.
+- Migration `20261213071000_cf247_s1608_fee_schedule_stored_capture` (md5 96b616b6, rehearsed; pre-check 2cd66eea). Spec `cf-247-s1608-fee-schedule-stored-capture-contract`.
