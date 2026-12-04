@@ -70,6 +70,7 @@
 | 26 Nov 18:25 | s1271 place from campuses (migration `20261129170000`): `portal.course_place_v1` for the search cards, Entry Requirements rows and saved courses; sole-city courses named, multi-city courses no longer given a guessed city | S2-Build | [#1678](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/1678) | [#1199](https://github.com/msinghbs-ai/coursefinder-admin/pull/1199) | Live 26 Nov 18:40; read back live; no portal rebuild needed (no `portal/` change) |
 | 26 Nov 20:15 | s1275 data display (migration `20261129230000`): domestic-only courses leave search and Entry Requirements; `open_to_international` returned and "Check international availability" shown when null; multi-campus courses name the one campus city in the searched state or say "Multiple campuses (VIC)" / "Multiple campuses" (`portal.place_label_v1`) | S2-Data-Gaps | [#1686](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/1686) | this checkpoint | Rehearsed; recorded before merge |
 | 26 Nov 23:05 | s1279 card polish (migration `20261130023000`): the search card shows a two-line course description (`description_snippet`, length from the setting `card_description_chars`) only when held; a long provider name clamps to two lines with the full name as the tooltip | S2-Data-Gaps | [#1695](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/1695) | this checkpoint | Rehearsed; recorded before merge |
+| 5 Dec 07:10 | s1624 latest fee year (migration `20261213076500`): `portal.primary_fee_v1` shows the latest fee year among annual and indicative-annual options, as the website and Zoho choose it (UOW 120535D showed its 2026 fee with 2027 held); an earlier year only when no later one is held, named with its year | S2-Build | [#1947](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/1947) | this record | Ready to merge (C35) |
 
 ## 4. Protected controls (unchanged by any portal change)
 
@@ -157,6 +158,8 @@ Platform Admin: open Proposals on the portal (desktop and phone):
 S2-Build: act on anything the UAT finds, including the course detail and entry requirements reads (s1214) once S1-API-Frontend-Delivery wires them; draft the paste file that removes expired or privacy-requested proposals when the Platform Admin asks; record acceptance here.
 
 ## 8. Checkpoint log
+
+- 5 Dec 2026 07:10 AEDT, S2-Build: s1624 built and rehearsed (Pilot #1947): portal cards show the latest fee year; 0 of 11,290 courses with fee options show an older year; the year matches the website and Zoho except 212 courses whose latest option is a whole-course total. Merges ahead of #1941 once this record is committed.
 
 - 1 Dec 2026 23:50 AEDT, S2-Portal-UI (post-release read):
   - #1845 is live: merged 23:34 AEDT as `a5b0a86`; the test register was regenerated (admin #1513).
