@@ -7511,3 +7511,12 @@ Pilot #1664 (WITT programme-table draft) is kept as `docs/platform/evidence/2026
 - **FAIL:** Swinburne v4 (html_scope already present): fees 116/143, intakes 0/160 equal sets (pilot lists more months).
 - **D33 Stage 6 cycle 1 (PARTIAL):** fees and intakes activated for Curtin v2, Sydney v5, ANU v3, Adelaide v4, Murdoch v1; pause released only for provider-fee-ranges-refresh and fee-plausibility-guard (13 active cron). Fees admitted through the governed fence: 735 rows; ANU 106 to 262 courses with a 2027 fee; Sydney and Adelaide re-admitted identical values (349 rows). Intakes: 15 dates filled; reader-read intakes have no writer yet. Website v3 shows 32 of 32 sampled. Container about US$1.20; Firecrawl 0. Cycle 2 due 5 Dec 08:45 AEDT.
 - **Results and 90-day lane output:** SS-Pilot project `claude/mailbox/s1-build.md` (S1-20261204-001 to 006).
+
+### S1-Build record, 4 Dec 2026 12:05 AEDT (s1600, s1601; Platform Admin 10:51 items 0 to 2)
+
+- **Released:** Pilot #1921 (s1600, no migration) and #1922 (s1601); Admin #1589, #1590. Live head `20261213065000`, md5 0a43b9b8, the same live as in rehearsal. Reader container build 7a9bd4f0d40a; callback v1.4.0.
+- **Item 0, PASS:** the 2-minute pauses on build 5dd3c90bb595 were 20 refused result callbacks per La Trobe item, because the page text carries a NUL character. 59 items were lost, 1,180 callbacks refused. Results are now cleaned, and an unstorable or lost item is recorded as failed. Jobs can pin a build (`<route>@<build>`). Job d0848dd1: 59 of 59 read, longest gap 1.2 s. A job pinned to f04bad379a1b was refused.
+- **Item 1, (a)-(e) built and live:** an unchanged fee is not re-admitted (Sydney rehearsal: 203 unchanged); read-back is judged by Website v3 and Zoho v3; refresh revisions are wired to the publisher; there is a governed writer for container intakes (Murdoch rehearsal: 28 admitted, 218 unchanged, 28 of 28 shown); the controller cycle runs through `mdg_cycle_start_v1`, `mdg_cycle_admit_v1` and `mdg_cycle_step_v1`. No cycle has run live. Cycle 2 waits for PA-008.
+- **Item 2:** UTS v5 PASS (fees 97.2%, intakes 96.4%). Macquarie v5 FAIL (fees 92.5%). Monash v2 FAIL (fees 91.3%, intakes 0 of 241). All on build 7a9bd4f0d40a.
+- **Not taken:** item 5 (PA-009), item 17 (PA-029), item 11 (held). Item 3 started.
+- **Results:** SS-Pilot project `claude/mailbox/s1-build.md` (S1-20261204-007 to 010).
