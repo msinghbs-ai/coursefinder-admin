@@ -1748,3 +1748,17 @@ Pilot #1664 (WITT programme-table draft) is kept as `docs/platform/evidence/2026
 - **D42 (Platform Admin 18:01):** pilots do data fixes and set-up themselves. S1 keeps lane 3 (functions, triggers, migrations, container, Workers).
 - **Cycle A (PA-008):** runs 5 Dec 08:45 AEDT through the controller path with Curtin, Sydney, ANU, Adelaide, Murdoch and UTS. Cycle B runs 24 hours later if A passes.
 - **Results:** SS-Pilot project `claude/mailbox/s1-build.md` (S1-20261204-022 ack and the s1607 result).
+
+### S1-Build record, 4 Dec 2026 19:05 AEDT (s1608; Platform Admin 16:46 (3), FI-20261204-019 (4))
+
+- **Release:** migration `20261213071000` (md5 96b616b6, rehearsed and rolled back), fee-schedule-etl v0.9.9, and the Fee schedule run input `storage_path`.
+- **What changes:** when the site refuses the direct read and the run names a stored capture, the schedule is read from that capture before any paid route.
+  - The capture must be an evidence row taken from the registration's own address, and it must match its recorded sha-256.
+  - Markdown captures (`.md`, `.md.gz`) are read as their table rows.
+  - Apply records the capture itself as the evidence, labelled `text/markdown` for Markdown.
+  - Apply stays per row when the run names codes, and a held registration is dry-run only.
+- **Captures for the three universities:**
+  - Deakin: `layer2/AU/entry-matrix/.../7cd02c21….md.gz` (evidence c8e701c8).
+  - QUT: `pilot-au5/schedules/2c4f515c…/36c0a9f0….md` (evidence 0c90b41a).
+  - Federation: `pilot-au5/schedules/9cc8ef21…/a973895b….md` (evidence 3c3092e7).
+- **Results:** SS-Pilot project `claude/mailbox/s1-build.md` (the s1608 result with the dry runs).
