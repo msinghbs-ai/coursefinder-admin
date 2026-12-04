@@ -403,3 +403,20 @@ Some pilot parses record intakes as months with no year (Swinburne, Adelaide). F
 | (h) Why heading | description-v1 | The open `^why .{3,120}\?$` default is dropped (it caught a policy paragraph on 45 UniSC pages). `^why (study|choose) …` stays. A university whose overview heading is "Why <degree>?" (Adelaide) names it in its mapping's `start`. |
 
 Spec `cf-247-s1603-readers-item6-contract`. Ships with the next container build (`cloudflare-reader-deploy`).
+
+## 27. Course description summaries: route description_summary_v1 and the model gateway (s1605, 4 Dec 2026; Platform Admin 16:02, P0)
+
+- **Route.** `description_summary_v1` summarises a course's latest description_v1 passage (status read or read_meta). The submit (`svc_ondemand_submit_v1`) carries each item's course (id, title, code, provider) and passage in `settings.summary_by_evidence`. The reader gateway Worker handles the route itself: no page read and no container.
+- **Model.** Only `qwen/qwen3-30b-a3b-instruct-2507`, with the released prompt `cdesc-source-grounded-v4` (sha-256 ae87713c…) and temperature 0. There is no fallback model.
+- **Output.** `{about_course, text, sentences: [{text, quote, on_page}], model, served_model, prompt_version, tokens, cost}`. `on_page` is true only when every span a sentence cites appears word for word in the passage. An item outside 1 to 4 sentences or 80 to 700 characters, with a sentence not on the page, or with an answer the model marked insufficient, is recorded as failed with its reason, and its output is kept.
+- **Model gateway (DR-1, the narrow first version of PA-012).** The Worker `studysearch-model-gateway` (cloudflare/model-gateway) holds the secret `OPENROUTER_API_KEY`.
+  - It has no public route: only the reader gateway's service binding `MODEL_GATEWAY` reaches it.
+  - It allows the one model and the one prompt (by sha-256) and refuses a fallback list.
+  - It sends `provider: {data_collection: "deny", zdr: true, require_parameters: true, allow_fallbacks: false}`.
+  - It keeps the day's spend in a Durable Object and refuses a call once the day reaches US$5.
+  - Deployed by hand with `cloudflare-model-gateway-deploy.yml` (confirm "deploy studysearch-model-gateway"), before the reader gateway.
+  - The key comes from the repository secret `OPENROUTER_MODEL_GATEWAY_KEY` when present. Otherwise it is set once on the Worker in the Cloudflare dashboard (Workers & Pages › studysearch-model-gateway › Settings › Variables and Secrets › add Secret `OPENROUTER_API_KEY`).
+- **Qualification record.** `pipeline.ai_route_qualifications` (course_description, qwen3-30b) now names `cdesc-source-grounded-v4`: provisional, evidence "Platform Admin D40, 4 Dec 2026". It previously named v1. No other route changed.
+- **Route list.** `reader_jobs_route_check` is widened by the paste file `PASTE-20261204-s1605-description-summary-route.sql`.
+- **Hand-over.** S1-Pilot-descriptions writes the readings, Layer 4 items and admissions under D40 through `course_description_machine_check_v1` and `_admit_v1` (unchanged), with Website v3 and Zoho v3 read-back.
+- Migration `20261213068000_cf247_s1605_description_summary_route` (md5 cfff9414, rehearsed). Spec `cf-247-s1605-description-summary-route-contract`.
