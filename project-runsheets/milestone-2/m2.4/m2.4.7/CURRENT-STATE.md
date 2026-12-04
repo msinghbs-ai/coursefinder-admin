@@ -1735,3 +1735,16 @@ Pilot #1664 (WITT programme-table draft) is kept as `docs/platform/evidence/2026
 - **s1606 fix:** the job-open gate `security.reader_job_open_v2` kept its own route list, so the first proof job (`b4b31d37`) was refused `HELD:UNKNOWN_ROUTE` before anything ran. s1606 adds the route there and maps its manifest domain to `descriptions`.
 - **Spec change:** s1320 now names the one allowed https call in the reader gateway (the service binding to the model gateway).
 - **Results:** SS-Pilot project `claude/mailbox/s1-build.md` (S1-20261204-016, 019, 020 and the proof result).
+
+### S1-Build record, 4 Dec 2026 18:40 AEDT (s1607; Platform Admin 18:10 (3), PA-020 (b))
+
+- **Release:** migration `20261213070000` (md5 32c4ccb6, rehearsed and rolled back). It changes `security.uni_adapter_mapping_qualify_v1` (pre-check db27234c).
+- **What changes:** intakes are compared like with like when a mapping declares its teaching periods. The comparison uses the mapping's own campus and its teaching-period months or names, measured over the pages where the pilot holds a value in those periods. Mappings without declared periods are compared as before. The thresholds are unchanged. Qualifying never activates a mapping.
+- **Rehearsal:**
+  - Swinburne v5: fees 141/143, intakes 73/75. Passes and saves a qualified version (not active).
+  - UTS v5: intakes 237/245. Passes.
+  - Macquarie v5 and Monash v2: unchanged (whole set).
+- **After merge:** Swinburne v5 is qualified on the live system and saved as a qualified version, not active. The result is in the outbox.
+- **D42 (Platform Admin 18:01):** pilots do data fixes and set-up themselves. S1 keeps lane 3 (functions, triggers, migrations, container, Workers).
+- **Cycle A (PA-008):** runs 5 Dec 08:45 AEDT through the controller path with Curtin, Sydney, ANU, Adelaide, Murdoch and UTS. Cycle B runs 24 hours later if A passes.
+- **Results:** SS-Pilot project `claude/mailbox/s1-build.md` (S1-20261204-022 ack and the s1607 result).
