@@ -1762,3 +1762,10 @@ Pilot #1664 (WITT programme-table draft) is kept as `docs/platform/evidence/2026
   - QUT: `pilot-au5/schedules/2c4f515c…/36c0a9f0….md` (evidence 0c90b41a).
   - Federation: `pilot-au5/schedules/9cc8ef21…/a973895b….md` (evidence 3c3092e7).
 - **Results:** SS-Pilot project `claude/mailbox/s1-build.md` (the s1608 result with the dry runs).
+
+### S1-Build record, 4 Dec 2026 19:40 AEDT (s1609; Platform Admin 18:16 (1))
+
+- **Release:** migration `20261213072000` (md5 06cd595f, rehearsed and rolled back) and the reader gateway (cloudflare/reader-burst).
+- **What changes:** description_summary_v1 cuts its spans from the course's whole bound stored page, as the legacy writer did (`courseTextPage` with `enrich.page_chars`, then `cdescSpans` with `enrich.course_description_min_quote_chars`), instead of the short description_v1 passage. The prompt, model, gateway and checks are unchanged, and there is no v5.
+- **After merge:** the container is deployed, the 20 Sydney courses (job 8cdfcec1's list) are re-run, and the copied_sentence count is posted in the outbox.
+- **Order:** s1607 (#1928) and s1608 (#1929) merge first; the test register here carries all three specs.

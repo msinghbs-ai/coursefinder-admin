@@ -458,3 +458,10 @@ Spec `cf-247-s1603-readers-item6-contract`. Ships with the next container build 
   - Federation: evidence `3c3092e7`.
   - All are pilot captures of the registered PDFs.
 - Migration `20261213071000_cf247_s1608_fee_schedule_stored_capture` (md5 96b616b6, rehearsed; pre-check 2cd66eea). Spec `cf-247-s1608-fee-schedule-stored-capture-contract`.
+
+## 30. Summary spans from the whole bound stored page (s1609, 4 Dec 2026; Platform Admin 18:16 (1))
+
+- **Finding.** The legacy writer (1,739 descriptions admitted under cdesc-source-grounded-v4) cut the course's whole bound stored page into spans: `courseTextPage(page, enrich.page_chars)`, then `cdescSpans(text, enrich.course_description_min_quote_chars)`. The route cut only the short description_v1 passage, so the model copied it (13 of 20 Sydney courses held as `copied_sentence`).
+- **Change.** `svc_ondemand_submit_v1` hands a description_summary_v1 job those two settings (`settings.summary_page`). The reader gateway reads each item's bound stored page through its signed address (gzip unzipped), builds the text with `courseTextPage`, and cuts the spans with `cdescSpans`, exactly as the legacy writer did. Quotes are checked against the same page text. The output says `span_source: bound_page`.
+- **Unchanged.** The prompt (cdesc-source-grounded-v4), the model, the model gateway, the route's checks and the database checks. There is no new prompt. A job submitted before s1609 carries no page settings and keeps the passage.
+- Migration `20261213072000_cf247_s1609_summary_spans_from_bound_page` (md5 06cd595f, rehearsed; pre-check 315014a1). Spec `cf-247-s1609-summary-spans-from-bound-page-contract`. The settings' `used_by` lines name the route.
