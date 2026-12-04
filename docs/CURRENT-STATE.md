@@ -7582,3 +7582,9 @@ Pilot #1664 (WITT programme-table draft) is kept as `docs/platform/evidence/2026
 - **What changes:** description summary items whose evidence has no `entity_id` take their course from the one course bound to that evidence in `coverage_course_pages`. Otherwise the item is refused with its reason. This affects 1,128 of the 1,215 ready courses.
 - **After merge:** the container is deployed, the 20 UNSW courses (job b6cc0537's list) are re-run, and the result is posted in the outbox.
 - **D43 (Platform Admin 18:33):** queued after this. Service identities (permission list to the outbox first), production preparation phases 1 to 3, and a self-improvement design note.
+
+### S1-Build record, 4 Dec 2026 20:55 AEDT (s1611; Platform Admin 18:40 (3))
+
+- **Release:** page-meta-v1 returns the page's named meta tags with offsets; a mapping may keep only the names it lists (`meta.names`). The reader container is redeployed. No migration.
+- **For:** English reads UNSW's `meta-degree-faculty` from the 394 stored degree pages in one job (ENG-011 (4)).
+- **Next:** D44 (the automatic validator), the first of the D43 items.
