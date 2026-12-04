@@ -7595,3 +7595,8 @@ Pilot #1664 (WITT programme-table draft) is kept as `docs/platform/evidence/2026
 - **What changes:** fee identity accepts a digit check character, and a row of a qualified, gated official list keyed by CRICOS counts as identity on its own (D5, C17).
 - **Rehearsal:** Flinders 483, ACU 149 and Newcastle 457 (list 081cff35) all prove; Newcastle list f38c83ad needs a qualification first (Fees & Intakes, D42). 7 stored unverified fees now prove.
 - **Next:** Fees & Intakes re-applies its lists through its own path. D44 write contract `pilot_write_v1` posted (S1-030).
+
+### S1-Build record, 4 Dec 2026 20:05 AEDT, database clock (s1613; Platform Admin 19:40 (4))
+
+- **Release:** fee-schedule-etl v0.9.10. "AUD $x" cells are read as the amount (the Deakin guide, capture c8e701c8, read 0 of 236 rows before). The trailing IELTS column is not read. No migration.
+- **Next:** Fees & Intakes dry-runs `deakin_2027_course_guide` from the capture (`storage_path` input).

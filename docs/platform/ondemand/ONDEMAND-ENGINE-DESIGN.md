@@ -486,3 +486,8 @@ Spec `cf-247-s1603-readers-item6-contract`. Ships with the next container build 
   - Every earlier check still runs first: the code equals the course's, and the source is the provider's, active and gated.
 - **Rehearsal (rolled back):** every course of Flinders (483), ACU (149) and Newcastle (457, list 081cff35) proves identity by its list row. Newcastle's second list (f38c83ad) has no qualification yet: 32 of 457, those already proved on their page. 7 stored unverified fees now prove, and 1,067 courses carry a digit check character.
 - Migration `20261213074000_cf247_s1612_fee_identity_digit_codes_and_list_rows` (md5 f79dadb4; pre-check 36779854). Spec `cf-247-s1612-fee-identity-list-rows-contract`.
+
+## 34. fee-schedule-etl reads "AUD $x" (s1613, 4 Dec 2026; Platform Admin 19:40 (4))
+
+- The Deakin international course guide (capture c8e701c8) prints its fees as "AUD $46,800", and the amount pattern did not take "AUD" with a space, so 0 of 236 rows were read. The pattern now takes A$, AU$, AUD$ and AUD $. The amount is still the first amount after the course code, so the trailing IELTS column ("6/6") is not read. fee-schedule-etl v0.9.10. No migration.
+- Spec `cf-247-s1613-fee-schedule-aud-amounts-contract`. It reads the ETL's own parser and pattern from the source.
