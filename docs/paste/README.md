@@ -54,6 +54,7 @@ These left the Pilot repository in the paste split (Pilot #1248, Platform Admin 
 | `PASTE-20261104-newgen-03871f-b-website-correction-rollback.sql` | Rollback of a run correction (4 Nov 2026) | `3a31bcffd3c72404c4162dc630664b54` |
 | `READONLY-20261106-p0-deadline-scope.sql` | Read-only scope query (6 Nov 2026) | `23a46463b5eeb7a7024c4de4c1141de4` |
 | `PASTE-20261204-s1605-description-summary-route.sql` | Pending: widens reader_jobs_route_check by description_summary_v1 (CF-247 s1605, 4 Dec 2026) | `e13c3043b05a8200e1f4ff8c29f7f70f` |
+| `PASTE-20261205-s1628-page-text-route.sql` | Pending: widens reader_jobs_route_check by page_text_v1 (CF-247 s1628, 5 Dec 2026; run after migration 20261213078600) | `35b408e1b82e65dd739e4963dba7c09a` |
 
 ## Copies kept as Pilot test fixtures
 
