@@ -1724,3 +1724,14 @@ Pilot #1664 (WITT programme-table draft) is kept as `docs/platform/evidence/2026
   - BLOCKED: QUT and Federation (HTTP 403 on the direct read).
 - **Item 4:** Swinburne v5 (draft), with "tuition" optional in the fee pattern. Fees 141 of 143. Intakes like with like 73 of 74. Saving it as qualified waits for the Platform Admin to accept the like-with-like basis.
 - **Results:** SS-Pilot project `claude/mailbox/s1-build.md` (S1-20261204-008 ack, 011, 012).
+
+### S1-Build record, 4 Dec 2026 17:35 AEDT (s1603 to s1606; Platform Admin 13:38 item 6, 14:17 (3), 16:02 P0 and 16:46)
+
+- **Released:** Pilot #1924 (s1603), #1925 (s1604) and #1926 (s1605); Admin #1594, #1595 and #1596. The s1606 fix follows in this release.
+- **Live head:** `20261213067000` md5 cfc5bcf3 and `20261213068000` md5 cfff9414, both the same live as in rehearsal. `20261213069000` (s1606) md5 72db7cec, rehearsed and rolled back.
+- **Item 6 readers (s1603):** description-v1 and page-meta-v1 changes (defaults off, one heading list, the NUL heading-marker fix, symmetric title similarity, the open "Why" default dropped). Deployed in reader container build 972ead8e8182 (version 9921dbe5).
+- **Cycle guard (s1604):** a cycle never overwrites a fee a pilot wrote after the cycle's read; it counts `unchanged:newer_value_kept`. Cycle 2 stays held for PA-008.
+- **P0 (s1605):** route `description_summary_v1`, the model gateway Worker `studysearch-model-gateway` (version 3f0be570; key written from `OPENROUTER_MODEL_GATEWAY_KEY`; no public route), and the provisional qualification record (cdesc-source-grounded-v4, "Platform Admin D40, 4 Dec 2026"). The paste file (md5 e13c3043) was run by the Platform Admin.
+- **s1606 fix:** the job-open gate `security.reader_job_open_v2` kept its own route list, so the first proof job (`b4b31d37`) was refused `HELD:UNKNOWN_ROUTE` before anything ran. s1606 adds the route there and maps its manifest domain to `descriptions`.
+- **Spec change:** s1320 now names the one allowed https call in the reader gateway (the service binding to the model gateway).
+- **Results:** SS-Pilot project `claude/mailbox/s1-build.md` (S1-20261204-016, 019, 020 and the proof result).
