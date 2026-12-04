@@ -387,3 +387,19 @@ Some pilot parses record intakes as months with no year (Swinburne, Adelaide). F
   - When the gateway gives an item up after 20 tries, it reports it as failed (`DELIVERY_LOST`), so the job's failed count shows it.
 - **Build pinning.** A job may pin the reader build it was qualified on: give `p_reader_version` as `<route>@<12-hex build>` (for example `fields-v1@f04bad379a1b`). A gateway running another build refuses the job with `BUILD_MISMATCH` before any item is read, and the dispatch closes the job as not run. Without a pin a job runs on the deployed build, as before. The pin is kept in the C1 manifest's reader version.
 - Spec `cf-247-s1600-reader-nul-gap-build-pin-contract`. The callback ships by Deploy on merge; the gateway by `cloudflare-reader-deploy`.
+
+## 26. Reader changes, item 6 (s1603, 4 Dec 2026; Platform Admin 10:51 item 6 and 13:38 additions)
+
+| Change | Reader | What it does |
+|---|---|---|
+| `"defaults": false` | description-v1 | A mapping can turn off the default overview headings and read only its own `start` patterns. |
+| Find a course | description-v1 | A "Find a course" search page is `not_course_page` (UTS and Sydney dead or search bindings). |
+| Boilerplate | description-v1 | The same passage on more than two courses counts as boilerplate only across different canonical titles; the same degree listed twice counts once. |
+| Lists | description-v1 | List items are marked in the prepared text. When an item of a list is dropped, the list's lead-in line goes too (`list_lead_in`), and so does a single surviving item (`single_list_item`). |
+| Credit points | description-v1 | A passage starting "Credit points" is `refused`. |
+| Headings | both | One heading list, h1 to h3 in page order (`headings: [{ text, level }]`), in description-v1 and page-meta-v1 output (Queen's programme names sit in h2 and h3). |
+| (f) NUL marker | description-v1 | SS-Pilot-Descriptions' fix: a heading inside a table row loses its NUL marker, and a NUL in the page is dropped. The gateway and callback cleaning (§25) stays as the safety net. |
+| (g) Title similarity | description-v1 | Symmetric (2 × shared ÷ (words in both)), so a short title inside a longer one is not a full match. |
+| (h) Why heading | description-v1 | The open `^why .{3,120}\?$` default is dropped (it caught a policy paragraph on 45 UniSC pages). `^why (study|choose) …` stays. A university whose overview heading is "Why <degree>?" (Adelaide) names it in its mapping's `start`. |
+
+Spec `cf-247-s1603-readers-item6-contract`. Ships with the next container build (`cloudflare-reader-deploy`).
