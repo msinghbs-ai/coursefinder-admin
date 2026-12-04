@@ -627,3 +627,11 @@ Migration `20261213065000_cf247_s1601_stage6_fixes_unchanged_readback_publish_in
   - a code listed with different fees is skipped entirely, for a person to decide (research areas under Wollongong 092064M; the WSU 041109C pattern).
 - A registration becomes active only after its dry run is checked against the live fees and the course pages. The v1 rows it supersedes (uow_intl_2027, vu_intl_2027) are then set to `retired`; nothing is deleted.
 - Migration `20261213066000_cf247_s1602_fee_schedule_registrations_held_dry_run`. Spec `cf-247-s1602-held-schedule-dry-run-contract`.
+
+## 22. A cycle keeps a value written after its reading (s1604, 4 Dec 2026; Platform Admin 14:17, D40)
+
+- Under D40, the pilots write their fields directly again (reversible and logged), and Coordination validates afterwards. A cycle must never overwrite such a value.
+- `reader_job_admit_fees_v1` passes each reading's time (`read_at`, when its result was recorded). In `native_fee_admit_v1`, when a live fee of the same course, year, audience and type was written or changed after `read_at`, the reading writes nothing and counts as `unchanged` with reason `newer_value_kept` and that fee's id. The cycle report (`mdg_cycle_admit_v1`, the fee counts) shows them.
+- Intakes need no change: the container intake writer only adds a date that is not live, and never changes or replaces an existing row.
+- Rehearsal: a reading dated before an ANU 2027 fee, with a different amount, gives `unchanged:newer_value_kept` 1 and writes nothing.
+- Migration `20261213067000_cf247_s1604_cycle_keeps_newer_values`. Spec `cf-247-s1604-cycle-keeps-newer-values-contract`.
