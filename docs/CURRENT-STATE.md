@@ -7575,3 +7575,10 @@ Pilot #1664 (WITT programme-table draft) is kept as `docs/platform/evidence/2026
 - **What changes:** description_summary_v1 cuts its spans from the course's whole bound stored page, as the legacy writer did (`courseTextPage` with `enrich.page_chars`, then `cdescSpans` with `enrich.course_description_min_quote_chars`), instead of the short description_v1 passage. The prompt, model, gateway and checks are unchanged, and there is no v5.
 - **After merge:** the container is deployed, the 20 Sydney courses (job 8cdfcec1's list) are re-run, and the copied_sentence count is posted in the outbox.
 - **Order:** s1607 (#1928) and s1608 (#1929) merge first; the test register here carries all three specs.
+
+### S1-Build record, 4 Dec 2026 20:05 AEDT (s1610; Platform Admin 18:40 (1))
+
+- **Release:** migration `20261213073000` (md5 dd77cdd8, rehearsed and rolled back) and the reader gateway.
+- **What changes:** description summary items whose evidence has no `entity_id` take their course from the one course bound to that evidence in `coverage_course_pages`. Otherwise the item is refused with its reason. This affects 1,128 of the 1,215 ready courses.
+- **After merge:** the container is deployed, the 20 UNSW courses (job b6cc0537's list) are re-run, and the result is posted in the outbox.
+- **D43 (Platform Admin 18:33):** queued after this. Service identities (permission list to the outbox first), production preparation phases 1 to 3, and a self-improvement design note.
