@@ -477,3 +477,12 @@ Spec `cf-247-s1603-readers-item6-contract`. Ships with the next container build 
 - page-meta-v1 now returns `meta`: every `<meta>` tag with a `name`, `property` or `itemprop` and a `content`, in page order, each with its offset in the stored page. Names are in lower case, and the content is as printed with entities decoded. A tag without a name or content is not returned. At most 200 are returned per page (fixed).
 - A mapping may keep only the names it lists (`meta.names`), for example `["meta-degree-faculty"]` for UNSW's faculty on its stored degree pages. Everything else page-meta-v1 returns is unchanged. No migration.
 - Spec `cf-247-s1611-page-meta-named-tags-contract`.
+
+## 33. Fee identity: digit check characters and official list rows (s1612, 4 Dec 2026; Platform Admin 19:40 (1); D5, ruling C17)
+
+- `security.fee_source_identity_proof_v1` is the course_fees identity gate's proof by source authority.
+  - A CRICOS course code is now 6 digits and a check character that is a letter or a digit.
+  - A row of a qualified, gated official fee list keyed by the course's own code proves identity on its own (`official_list_row_by_cricos`). The list must be the provider's own active `provider_fee_schedule` source, with an approved `provider_current_tuition` gate and a qualified `international_fee` qualification.
+  - Every earlier check still runs first: the code equals the course's, and the source is the provider's, active and gated.
+- **Rehearsal (rolled back):** every course of Flinders (483), ACU (149) and Newcastle (457, list 081cff35) proves identity by its list row. Newcastle's second list (f38c83ad) has no qualification yet: 32 of 457, those already proved on their page. 7 stored unverified fees now prove, and 1,067 courses carry a digit check character.
+- Migration `20261213074000_cf247_s1612_fee_identity_digit_codes_and_list_rows` (md5 f79dadb4; pre-check 36779854). Spec `cf-247-s1612-fee-identity-list-rows-contract`.
