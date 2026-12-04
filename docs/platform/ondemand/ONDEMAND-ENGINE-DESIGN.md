@@ -422,3 +422,21 @@ Spec `cf-247-s1603-readers-item6-contract`. Ships with the next container build 
 - Migration `20261213068000_cf247_s1605_description_summary_route` (md5 cfff9414, rehearsed). Spec `cf-247-s1605-description-summary-route-contract`.
 - **Job-open gate (s1606).** `security.reader_job_open_v2` keeps its own route list, separate from the route check and the submit. s1605 did not widen it, so the first proof job (`b4b31d37`) was refused `HELD:UNKNOWN_ROUTE` before anything ran. Migration `20261213069000_cf247_s1606_summary_route_opens_jobs` (md5 72db7cec, rehearsed) adds the route to that list. It also records the route's domain in the job manifest as `descriptions` (`pipeline.reader_route_domains_v1`), the same as description_v1. Each live definition is checked by md5 first (c022d1f0 and 31a34410).
   - A new reader route is named in four places: `reader_jobs_route_check` (by paste file), `svc_ondemand_submit_v1`, `security.reader_job_open_v2` and `pipeline.reader_route_domains_v1`.
+
+## 28. Qualification compares intakes like with like (s1607, 4 Dec 2026; Platform Admin 18:10 (3), PA-020 (b))
+
+- **Rule.** When a mapping declares its teaching periods (`mapping.calendar.periods`), `security.uni_adapter_mapping_qualify_v1` compares intakes on the mapping's own campus, view and teaching periods:
+  - Month-only pilot lists are compared only within the start months of those periods. Labelled pilot lists are compared only for those period names.
+  - A pilot intake that names a location is compared only when the mapping read that campus on the page (when the mapping read a campus at all).
+  - Agreement is measured over the pages where the pilot holds a value in those periods (`intake_compared`). A page where only the mapping read a date is reported (`intake_mapping_only`) and not counted against it.
+- **Unchanged.** A mapping without `calendar.periods` is compared on the whole set as before (`intake_basis` `whole_set`). The thresholds stay the existing settings (`mapping.qualify_*`). Qualifying saves a qualified version and never activates one.
+- **Rehearsal (rolled back, the same jobs as S1-010 and S1-012):**
+
+  | Mapping | Basis | Fees | Intakes compared | Result |
+  |---|---|---|---|---|
+  | Swinburne v5 | teaching periods | 141/143 | 73/75 (71 mapping only) | pass |
+  | UTS v5 | teaching periods | 311/320 | 237/245 | pass |
+  | Macquarie v5 | whole set | 123/133 | 133/133 | pass at the 90% setting |
+  | Monash v2 | whole set | 230/252 | 0/241 | fail |
+
+- Migration `20261213070000_cf247_s1607_qualify_intakes_like_with_like` (md5 32c4ccb6, rehearsed; pre-check db27234c). Spec `cf-247-s1607-qualify-like-with-like-contract`.
