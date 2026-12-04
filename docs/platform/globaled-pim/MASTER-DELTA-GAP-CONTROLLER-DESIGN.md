@@ -617,3 +617,13 @@ Cycle 1 did not count: it ran no burst, no source outcome and no refresh revisio
 | (e) Controller path | `mdg_cycle_start_v1(universities, reason, [reader version], [country])`: one burst per domain over those universities' keys (`mdg_burst_start_v2`), and one actual source outcome per key from its bound stored page (`mdg_source_outcome_v1`; `no_url` when there is none). One container job is submitted for the READY keys' pages, with each university's active module mapping, optionally pinned to a build (`fields-v1@<build>`). `mdg_cycle_admit_v1(cycle)`, once the jobs are done: governed fee and intake admission, publication, consumer read-back, then a burst step. Any admitted value the consumers do not show holds the cycle (`HELD:WRONG_WRITE`). `mdg_cycle_step_v1(cycle)` steps the bursts until they end. Each cycle is a row in `pipeline.mdg_cycles`. |
 
 Migration `20261213065000_cf247_s1601_stage6_fixes_unchanged_readback_publish_intakes_cycle` (pre-check `native_fee_admit_v1` md5 347d735d). Spec `cf-247-s1601-stage6-fixes-contract`. Cycle 2 still waits for the Platform Admin (PA-008).
+
+## 21. Held fee schedules can be dry-run before they are made active (s1602, 4 Dec 2026; Platform Admin 10:51 item 3)
+
+- Fees & Intakes registers a new schedule as `held` for S1 to qualify. Until now the fee-schedule ETL received only active registrations, so a held one could not even be dry-run. `public.svc_fee_schedule_registrations_v2(p_include_held)` returns held registrations flagged `held`. fee-schedule-etl v0.9.8 asks for them in `dry_run` only. `apply` still reads the active-only register and refuses a held registration.
+- Rules applied to every parsed schedule before preview or apply:
+  - a fee per session, semester or trimester is annualised with the registration's `periods_per_year` (UoW and VU: ×2);
+  - a row printing a range of fees is skipped (VU 064447F);
+  - a code listed with different fees is skipped entirely, for a person to decide (research areas under Wollongong 092064M; the WSU 041109C pattern).
+- A registration becomes active only after its dry run is checked against the live fees and the course pages. The v1 rows it supersedes (uow_intl_2027, vu_intl_2027) are then set to `retired`; nothing is deleted.
+- Migration `20261213066000_cf247_s1602_fee_schedule_registrations_held_dry_run`. Spec `cf-247-s1602-held-schedule-dry-run-contract`.
