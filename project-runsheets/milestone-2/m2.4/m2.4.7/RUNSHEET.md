@@ -1782,3 +1782,10 @@ Pilot #1664 (WITT programme-table draft) is kept as `docs/platform/evidence/2026
 - **Release:** page-meta-v1 returns the page's named meta tags with offsets; a mapping may keep only the names it lists (`meta.names`). The reader container is redeployed. No migration.
 - **For:** English reads UNSW's `meta-degree-faculty` from the 394 stored degree pages in one job (ENG-011 (4)).
 - **Next:** D44 (the automatic validator), the first of the D43 items.
+
+### S1-Build record, 4 Dec 2026 19:50 AEDT, database clock (s1612; Platform Admin 19:40 (1))
+
+- **Release:** migration `20261213074000` (md5 f79dadb4, rehearsed and rolled back).
+- **What changes:** fee identity accepts a digit check character, and a row of a qualified, gated official list keyed by CRICOS counts as identity on its own (D5, C17).
+- **Rehearsal:** Flinders 483, ACU 149 and Newcastle 457 (list 081cff35) all prove; Newcastle list f38c83ad needs a qualification first (Fees & Intakes, D42). 7 stored unverified fees now prove.
+- **Next:** Fees & Intakes re-applies its lists through its own path. D44 write contract `pilot_write_v1` posted (S1-030).
