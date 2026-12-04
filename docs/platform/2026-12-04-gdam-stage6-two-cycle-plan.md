@@ -78,3 +78,10 @@ A cycle passes when all of these hold, per university and domain:
 | Cost | Container estimate and actual recorded per job; Firecrawl US$0 |
 
 Two consecutive passing cycles complete Stage 6. Results go to the 08:00 `DAILY-EXECUTIVE-STATUS.md` and the S1-Monitor ticket for each cycle.
+
+## 6. Readiness and evidence (s1623, 5 Dec 2026; COORD-20261204-121, PR-F)
+
+- **Build pin.** A cycle reads with the build the Platform Admin confirmed: `select security.reader_build_confirm_v1('<12-hex build>', '<reason>')` (refused for a build no finished reader job ran). `security.reader_build_intended_v1()` returns it, or null with the reason (none confirmed; the setting changed without a confirmation). The latest job's build is never taken as the intended one.
+- **Binding.** A qualification written after s1623 carries `reader_build`, `settings_sha256`, `bound_at` and `version_tested` from its tested job; `pipeline.mapping_qualification_binding_v1` shows each version's binding. Earlier qualifications are "not bound to a build" and are requalified on the confirmed build.
+- **Readiness and the pack.** `security.mdg_mapping_readiness_v1('cycle-a')` lists, per proposed mapping, the active module versions, the binding and any blockers. `security.mdg_cycle_a_evidence_pack_v1(<cycle or null>, 'cycle-a', <save>)` adds the cycle guard and the C23 evidence for a cycle, with a sha256, and keeps a copy in `pipeline.mdg_evidence_packs` when saved. Bounded regression is listed as a recommendation, not a C23 criterion.
+- **C23 evidence (read only).** Receipts `pipeline.mdg_cycle_c23_receipts_v1` (from s1618's `reader_job_receipts_v1`); source outcomes `mdg_cycle_c23_sources_v1`; refresh revisions `mdg_cycle_c23_refresh_v1`; read-back `security.mdg_cycle_c23_readback_v1` (Website v3 IN and Zoho v3, every admitted value up to `cycle.evidence_readback_max`). `security.mdg_cycle_c23_evidence_v1(cycle)` gives the four with counts, pass and failing rows. The cycle guard (`security.mdg_cycle_guard_evidence_v1`) is reported apart. Spec `cf-247-s1623-cycle-a-readiness-evidence-contract`.
