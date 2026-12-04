@@ -471,3 +471,9 @@ Spec `cf-247-s1603-readers-item6-contract`. Ships with the next container build 
 - **Finding.** The submit built `summary_by_evidence` from `catalogue.courses` joined on the evidence's own `entity_id`. 1,128 of the 1,215 ready courses use platform evidence whose `entity_id` is null; the course is bound only through `pipeline.coverage_course_pages`. Their items carried no course and failed `NO_PASSAGE` (UNSW job b6cc0537, 20 of 20).
 - **Change.** When `entity_id` is null, the course is the one course bound to that evidence in `coverage_course_pages` (status `bound`), and only when exactly one course is bound. Otherwise the item is refused with its reason (`COURSE_NOT_BOUND`, `BOUND_TO_SEVERAL_COURSES` or `COURSE_NOT_FOUND`). The reader gateway records that reason as the item's failure, before any model call. Each item says how its course was found (`bound_via`).
 - Migration `20261213073000_cf247_s1610_summary_course_from_bound_page` (md5 dd77cdd8, rehearsed; pre-check c22819c1). Spec `cf-247-s1610-summary-course-binding-contract`.
+
+## 32. page-meta-v1 named meta tags (s1611, 4 Dec 2026; Platform Admin 18:40 (3), ENG-011 (4))
+
+- page-meta-v1 now returns `meta`: every `<meta>` tag with a `name`, `property` or `itemprop` and a `content`, in page order, each with its offset in the stored page. Names are in lower case, and the content is as printed with entities decoded. A tag without a name or content is not returned. At most 200 are returned per page (fixed).
+- A mapping may keep only the names it lists (`meta.names`), for example `["meta-degree-faculty"]` for UNSW's faculty on its stored degree pages. Everything else page-meta-v1 returns is unchanged. No migration.
+- Spec `cf-247-s1611-page-meta-named-tags-contract`.
