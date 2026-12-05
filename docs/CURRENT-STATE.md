@@ -8299,3 +8299,5 @@ Pilot #1664 (WITT programme-table draft) is kept as `docs/platform/evidence/2026
 - s1667 (Pilot #1997, 20261213107500): write validator v11 adds the receipt classes not_a_row_write, summary_without_rows and row_retired_later.
 - Merge order: #1996, then #1994 (s1675, rebased, 20261213107000; recorded in #1644), then #1997.
 - Register totals are recomputed as the base plus each release: 1425 / 6173 / 6038.
+
+- **s1675 renumbered (COORD-215):** Pilot #1994 now head `563e1f1`, rebased on main after s1667 (#1997): migration renamed `20261213107000` → `20261213108000`, content unchanged (md5 31cc32a9); its pre-checks still match live (gate 2c0cc8c5, capture a19c81aa, crawl page 221f9e75, qualify_v2 9b0b2c62). Fixture and spec follow the new name. Pre-flight and the s1677 pre-merge check pass against main `ebdc52b`. Edge `ondemand-crawl` v1.5.0 index.ts md5 66d15a6f.
