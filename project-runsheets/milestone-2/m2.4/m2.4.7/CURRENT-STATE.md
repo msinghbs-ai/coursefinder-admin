@@ -2176,3 +2176,10 @@ Pilot #1664 (WITT programme-table draft) is kept as `docs/platform/evidence/2026
   - Earlier admitted-baseline qualifications with a built job are bound once, with `bound_via: 's1650'`. On the live system that is Sydney v8 only (job 5995265d on 8a2ea87ea80b), which the s1648 service activation refused as unbound.
   - Nothing is activated.
 - **Test:** `cf-247-s1650-bind-admitted-qualification-contract` (4 tests).
+
+### COORD addendum, 2026-12-05 23:24 AEDT (database clock): first activations, first automated cycle, D59, C74
+- s1648 live 22:57. Through mapping_module_activate_service_v1 (D56), one module at a time: Murdoch v3 fees and intakes, Swinburne v8 fees and intakes, UTS v7 fees and intakes, Curtin v4 fees, Adelaide v6 fees, Macquarie v7 intakes. Refused: Curtin intakes (no figures); Sydney v8 (not bound; s1650 fixes the binding).
+- Cycle 55b5cb89 (Swinburne, UTS, Murdoch; fields-v1@8a2ea87ea80b), started 22:59 by Coordination as the service, admitted 23:22, C23 passed: 477 of 477 pages read; 24 fee changes published and read back 24 of 24; 199 fees and 414 intakes unchanged; 1 intake held (no_date); 394 courses with no page (map plan, D58).
+- mdg.daily_cycle_on is still 0 (events 95902/95903). The candidates included Sydney v5 and ANU v3, which are active from before the build confirmation. It is switched on when S2-Build's per-module cycle and filter is live.
+- D59 (COORD-20261205-177): the university run is the platform; a pilot's deliverable is a mapping version. C74 (COORD-20261205-179): university-wide country credentials go to provider_entry_matrix; faculty prerequisites are written once per course.
+- Records committed here: s1649 (validator v6, Pilot #1972) and s1650 (admitted-baseline binding, Pilot #1974), both S2-Dev-C. S2-Build's per-module cycle release is renumbered to s1651 (numbering clash, COORD-20261205-182).
