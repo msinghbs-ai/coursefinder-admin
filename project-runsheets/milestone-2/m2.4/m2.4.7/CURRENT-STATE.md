@@ -2333,3 +2333,13 @@ Pilot #1664 (WITT programme-table draft) is kept as `docs/platform/evidence/2026
 - s1657 is live. The Monash run ec0eb37f mapped /study/ (630 addresses, 305 planned), but the plan gate failed at 290 of 503 linked courses (0.58 against the 0.9 bar). It is sent to S2-Build: the plan should also take each linked course's bound official address.
 - Record committed here: s1658, sample-only intake qualification (C81) and fixes (S2-Build, Pilot #1984). The qualify page set is stored HTML only, fee_agree counts the target year, coverage is capped at 1, and a new run supersedes an open run.
 - C82: a follow-up receipt is judged against the time of the write it cites (S2-Dev-C, s1663).
+
+### S2-Dev-C record, 6 Dec 2026 04:15 AEDT, database clock (s1663; ruling C82, COORD-20261206-197)
+
+- **Release (ready to merge, ruling C35):** Pilot #1985 (head `398520a9`), migration `20261213102500` (md5 69339139). Rehearsal 47546206109 passed and was rolled back. Rolled-back integration test 47546200031 passed (`supabase/tests/s1663_validator_followup_rebuilt.sql`, md5 148cac70). Branch `s2/devc-s1663-followup-rebuilt`.
+- **What changes (write validator v9, C82):**
+  - For the C70 (a) no-revision delivery proof, the stored Website v2 and Zoho items must be rebuilt at or after the latest earlier write the receipt cites (`original_write_event`, `follow_up_of` or `corrects_event`). A receipt that cites none is judged against its own time, as before. Recorded in `checks.rebuilt_against`.
+  - Both consumers must still show the row; every other check is unchanged.
+  - This closes the 160 English `eng_receipt_fix` follow-ups that were `consumer_not_showing` only because they are receipt-only (stored 11:48 to 11:49Z; cited writes 11:47:16Z; receipts 12:24Z). All 160 pass against the latest write they cite.
+- **Validator state:** v8 (s1661) is live, and s1662 recheck has been live since 02:20. s1663 changes the md5, so the standing jobs pause (R5) until the post-deploy qualification run passes. Write switches stay 0.
+- **Test:** `cf-247-s1663-validator-v9-followup-rebuilt-contract` (4 tests).
