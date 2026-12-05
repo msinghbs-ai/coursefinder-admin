@@ -2104,3 +2104,14 @@ Pilot #1664 (WITT programme-table draft) is kept as `docs/platform/evidence/2026
 - **Merge order:** #1967 (s1644, migration 094000) merges before Dev-B's #1965 (s1642, 095000), keeping versions in order. #1966 (s1643) is edge only.
 - **Daily cycle switch:** `mdg.daily_cycle_on` is switched on under D55 once the five Cycle A mappings are requalified and bound to 8a2ea87ea80b. Until then a cycle would run mappings never qualified on this build (independent review, finding 1).
 - **Setting:** `pipeline.mdg.lease_max_lifetime_seconds` raised from 1800 to 14400 (event 93204), so long reader jobs can keep renewing their claim (S2-20261205-024).
+
+### S2-Build record, 5 Dec 2026 21:22 AEDT, database clock (s1643, s1644 live; s1645 qualification against admitted values)
+
+- **s1643 live:** #1966 merged 24250fae; the callback answers v1.5.2 with `unsigned: 0`. **s1644 live:** #1967 merged 4c692209; head `20261213094000`; due 40e2830e and tick 9afed917 (as rehearsed); `mdg.daily_cycle_on` = 0; job `mdg-daily-cycle` active; 17 active cron jobs.
+- **s1645 (ready to merge on green, ruling C35; FIB-015, COORD-20261205-160 (4)):** Pilot #1968 (head `53e4bb2`), migration `20261213094500` (md5 1e5cf997; pre-check v1 39c453a5).
+  - `security.uni_adapter_mapping_qualify_v2(…, p_baseline)`: `'pilot'` is v1 exactly; `'admitted'` compares each page with the course's admitted values written from it, independent of the mapping under test (one course through an active fee row written from the page; fee: active international provider tuition, never the CRICOS registered total, created before the tested version and outside any cycle of the university; intakes: active dated intakes for the year by start month, off for a university that has ever had a cycle admitted). Same thresholds and save; a passing draft is saved under `against_admitted`.
+  - Built from the live v1 by five exact replacements; `uni_adapter_mapping_qualify_v1` becomes the pilot wrapper (callers unchanged).
+  - `security.mapping_qualify_pages_v1(provider)` lists the usable pages (at most `mapping.qualify_pages_max`, 300).
+- **Rehearsal (rolled back) 47508795341:** 5 of 5 on live job b75c0b3a (v1 = v2 pilot; admitted: 265 pages, 259 with a baseline fee, 18 with intakes, nothing saved for an active version; unknown baseline refused; page helper 300 for that university, 96 for UTas; grants).
+- **Pilot use:** pages from `mapping_qualify_pages_v1`, a fields_v1 job on them with the draft, then `uni_adapter_mapping_qualify_v2(…, 'admitted')`.
+- **Spec:** `cf-247-s1645-qualify-against-admitted-contract` (4 tests; fixture `tests/fixtures/s1645/`).
