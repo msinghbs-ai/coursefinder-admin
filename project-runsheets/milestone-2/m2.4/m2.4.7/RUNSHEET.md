@@ -2319,3 +2319,17 @@ Pilot #1664 (WITT programme-table draft) is kept as `docs/platform/evidence/2026
 - First daily cycle 44517841 started at 03:15 (the starts at 02:00, 02:45 and 03:00 were refused while cycle 55b5cb89's bursts were draining). It covers 10 universities on 8a2ea87ea80b, with 3 reader jobs of 736 pages, all read.
 - Record committed here: s1657, run map depth (S2-Build, Pilot #1983). The run maps every listed host and each course-area path, matches courses by the university's own code, and fails with PLAN_COVERAGE_BELOW unless the plan holds 90% of linked courses.
 - WSU and Flinders fees stay on their official 2027 schedules, because their course pages print no year or no international view.
+
+### S2-Build record, 6 Dec 2026 03:46 AEDT, database clock (s1657 live; s1658 sample-only intakes and fixes)
+
+- **s1657 live:** #1983 merged; `svc_ondemand_site_map_store_v1` 8c2fd867, `ondemand_site_map_v2` 86304e07, `university_run_start_v1` d9555921, `university_run_plan_gate_v1` d7f2e6d3 (as rehearsed); `ondemand_site_map_v1` fe88e326. Daily cycle 44517841 started 03:15 over 10 universities (3 reader jobs), admitted with no stop.
+- **Monash run ec0eb37f (course-area map 17b2d9e9, 630 addresses, 305 course pages):** gate failed, 290 of 503 linked courses planned (0.58). Of the 213 missing, 87 are bound to /study/course/<code>?international=true addresses the map does not list, 29 to find-a-course pages the map did not list, and most of the rest to stale pages on other hosts (monash.edu.au coursefinder, www3 handbooks 2014–2016, handbook.monash.edu 2021–2026).
+- **s1658 (ready to merge on green, ruling C35; COORD-196; C81):** Pilot #1984 (head `44226be`), migration `20261213102000` (md5 c2013030). `uni_adapter_mapping_qualify_v2` baseline `sample_only` (first-write intakes on a checked sample of `mapping.qualify_sample_pages` pages; every row ok or ok_calendar; pages with rows ≥ `mapping.activate_min_coverage`), read by `mapping_module_activate_service_v1`; `mapping_qualify_pages_v1` lists stored HTML only; fee_agree for the target year and every coverage capped at 1; a new run supersedes an open run that fetched nothing.
+- **Rehearsal (rolled back) 47543833147:** 5 of 5 (Monash sample_only: 8 rows all ok_calendar, 4 of 6 pages with rows, not passed; Flinders pages all HTML; service reads sample_only and caps coverage; supersede; md5s).
+- **Spec:** `cf-247-s1658-sample-only-and-fixes-contract` (4 tests; fixture `tests/fixtures/s1658/`).
+
+### COORD addendum, 2026-12-06 03:49 AEDT (database clock): first daily cycle admitted, s1658 record
+- The first daily cycle, 44517841, was admitted at 03:30 with C23 passed: 736 of 736 pages read and 53 course revisions acknowledged, with read-back not_showing 0. Since 02:40 the catalogue gained 13 courses with a 2027 fee and 50 with a dated 2027 intake.
+- s1657 is live. The Monash run ec0eb37f mapped /study/ (630 addresses, 305 planned), but the plan gate failed at 290 of 503 linked courses (0.58 against the 0.9 bar). It is sent to S2-Build: the plan should also take each linked course's bound official address.
+- Record committed here: s1658, sample-only intake qualification (C81) and fixes (S2-Build, Pilot #1984). The qualify page set is stored HTML only, fee_agree counts the target year, coverage is capped at 1, and a new run supersedes an open run.
+- C82: a follow-up receipt is judged against the time of the write it cites (S2-Dev-C, s1663).
