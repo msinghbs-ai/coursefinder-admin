@@ -526,3 +526,7 @@ Spec `cf-247-s1603-readers-item6-contract`. Ships with the next container build 
 
 - `security.ondemand_discovery_crawl_v2(p_provider, p_root_url, p_include_paths, p_reason, p_via, p_page_limit)`: a discovery crawl with an optional page limit, from 1 to the pipeline setting `ondemand.crawl_page_limit_max` (1000). The given limit is the crawl's page limit, credit cap, spend reservation and dispatch limit; the result says `limit_source` (`argument` or `default`). Without one, the limit is the D24 limit (the first-crawl limit for a university with no active course, otherwise active courses × `ondemand.crawl_limit_factor`). Used for the C57 page-limited tests.
 - `security.ondemand_discovery_crawl_v1` (five arguments) is unchanged for its callers and runs v2 with no limit. Spec `cf-247-s1629-discovery-crawl-page-limit-contract`.
+
+## 42. Reader finish reads evidence by primary key (s1630, 5 Dec 2026; COORD-20261205-096)
+
+- The finish (`public.svc_reader_job_finish_v1`) and the refused receipt (`security.reader_job_refused_receipt_v1`) join the job manifest to `pipeline.evidence_artifacts` by uuid (`ev.id = (…)::uuid`, guarded by the canonical uuid pattern), never `ev.id::text = …`, so a finish stays inside the API gateway's 8 s statement time-out however large the evidence table grows. Spec `cf-247-s1630-reader-finish-uuid-join-contract`.
