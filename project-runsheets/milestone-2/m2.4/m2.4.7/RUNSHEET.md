@@ -2116,7 +2116,7 @@ Pilot #1664 (WITT programme-table draft) is kept as `docs/platform/evidence/2026
 - **Pilot use:** pages from `mapping_qualify_pages_v1`, a fields_v1 job on them with the draft, then `uni_adapter_mapping_qualify_v2(…, 'admitted')`.
 - **Spec:** `cf-247-s1645-qualify-against-admitted-contract` (4 tests; fixture `tests/fixtures/s1645/`).
 
-### 2026-12-05 21:46 AEDT — Coordination record (C35) for S2-Dev-B s1642: the write validator runs on its own
+### 2026-12-05 21:44 AEDT — Coordination record (C35) for S2-Dev-B s1642: the write validator runs on its own
 
 - **Release:** Pilot #1965 (head `e407e6aa`, S2-Dev-B), migration `20261213095000`. CI is green, including the dry run and the rehearsal (run 47503379886, rolled back). Dev-B has posted no record since 18:08, so Coordination writes this one from the PR and the migration (C72: no stalls).
 - **What changes:**
