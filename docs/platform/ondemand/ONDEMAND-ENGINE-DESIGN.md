@@ -661,3 +661,7 @@ After s1631, no PR is ever raised to change a switch, a limit or a route.
 ## 69. Shared addresses; redirects on own hosts; sample size (s1675, 6 Dec 2026)
 
 - The run gate counts a shared bound address for every course bound to it; page capture follows a redirect to an https address on the provider's hosts and otherwise names the target; a sample_only pass needs enough pages. Spec `cf-247-s1675-shared-redirect-sample-contract`.
+
+## 70. Lifecycle list speed (s1676, 6 Dec 2026; main-green-fix)
+
+- `security.layer1_course_lifecycle_list_v1` reads the layer1 events by `admin_control_events_area_created_idx` and joins courses by primary key (82 ms, was 3.2 s). The Layer 1 read that carries it stays inside the screen's wait. Spec `cf-247-s1676-lifecycle-list-fast-contract`.
