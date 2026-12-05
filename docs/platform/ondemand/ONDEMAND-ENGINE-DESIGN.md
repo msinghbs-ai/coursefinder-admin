@@ -530,3 +530,33 @@ Spec `cf-247-s1603-readers-item6-contract`. Ships with the next container build 
 ## 42. Reader finish reads evidence by primary key (s1630, 5 Dec 2026; COORD-20261205-096)
 
 - The finish (`public.svc_reader_job_finish_v1`) and the refused receipt (`security.reader_job_refused_receipt_v1`) join the job manifest to `pipeline.evidence_artifacts` by uuid (`ev.id = (…)::uuid`, guarded by the canonical uuid pattern), never `ev.id::text = …`, so a finish stays inside the API gateway's 8 s statement time-out however large the evidence table grows. Spec `cf-247-s1630-reader-finish-uuid-join-contract`.
+
+## 43. Operating controls are settings, never releases (D51, D52; Platform Admin 5 Dec 2026 12:32, 12:43, 12:53)
+
+**Rule.** Every operating control of on-demand work, toolsets and the reader container is a setting in `pipeline.platform_toolset_settings`, shown and changed on Settings › Toolsets & limits (and Pipeline settings) with a reason. That covers each switch (on/off), daily credit and US$ limits, crawl size, job and batch sizes, and route switches. Changing one never needs a pull request, a release, a paste file or a wait. The Platform Admin's words: "make sure there are configurable settings in the UI to change toolset switch on off, change on demand settings and daily limits; I don't want to see more PRs regarding this, or for that matter any tools or container."
+
+**No gate on pilot data admission (D51).** Pilot lanes never ask permission to use a tool or to spend. A setting that refuses work is raised at once by the Platform Admin or Coordination, with the before-value logged as a `setting_change` event, and the lane carries on meanwhile. Data-correctness rules are not gates and stay: evidence first, identity (code or exact title), reversible writes with receipts, and no pilot PRs.
+
+**Range ceilings.** A setting's `max_value` is a typo guard, not a spend gate. On 5 Dec 2026 Coordination raised the ceilings of the spend and size limits so the screen can set higher values (events 90812 to 90817, `setting_range_change`, values unchanged):
+- Firecrawl `ondemand_credits_per_day`: 20,000 → 100,000;
+- `ondemand.crawl_limit_factor`: 3 → 10;
+- `budgets.paid_daily_cap_usd`: 25 → 250;
+- `cloudflare_reader.daily_usd_cap`: 10 → 100;
+- `cloudflare_reader.monthly_usd_cap`: 100 → 1,000;
+- OpenRouter `guard_enrich_fields`: 50 → 500.
+
+Values set the same day:
+- Firecrawl `ondemand_credits_per_day` 4,000 → 20,000 and `daily_budget_total` 10,000 → 20,000 (events 90778, 90779);
+- `ondemand.crawl_limit_factor` 1.3 → 3 (event 90783).
+
+**One last release closes the remaining gaps (S2-Build, s1631).** These controls still live outside the settings and must move in:
+1. **Container routes.** The routes a reader job may carry are a database check constraint (`reader_jobs_route_check`), so each new route needed a paste file (s1605, s1628). s1631 replaces it with a settings-driven route list: a new route is switched on in Settings. The old constraint is retired by one final paste file.
+2. **Ceilings on screen.** The Settings screen lets the Platform Admin change a setting's range (`max_value`) with a reason, so no ceiling ever needs a database change.
+3. **Container capacity.** Reader slots (`cloudflare_reader.slots`, now 16) and any instance count in the container deployment become a setting that the deploy reads.
+4. **Audit.** Any operational number still written into edge or container code (fetch sizes, page caps, timeouts that are not technical safety values) moves to a setting (G2, spec s32). Every toolset, on-demand and container control is listed in one Settings group, "On-demand, toolsets and container".
+5. **Guard.** A spec fails any change that adds an on-demand, toolset or container limit outside the settings, or a check constraint on a route list.
+6. **Charter text.** The Gate Upgrades charter in both repositories' CLAUDE.md drops the US$5.00-a-day gate and `HELD:BUDGET_GATE` (amended in admin here; Pilot's copy in s1631).
+
+After s1631, no PR is ever raised to change a switch, a limit or a route.
+
+**Data admission does not depend on development (Platform Admin 5 Dec 2026 12:54).** "Platform need not be dependent on GitHub or development on data admittance from here on; only feature or troubleshoot or tweaks." Admitting data (reads, crawls, captures, writes, validation, publishing) runs on the live platform through settings and the pilot and service lanes. It never waits for a pull request, a merge, a deploy or a paste file. GitHub and development are for new features, troubleshooting and tweaks only. When a release is in flight, data admission carries on around it.

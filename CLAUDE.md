@@ -90,11 +90,10 @@ Platform Admin, 23 Nov 2026 18:52 AEDT. It applies to every lane in both reposit
    - So are deterministic degree-abbreviation expansions: `B` → Bachelor, `M` → Master, `Hons` → Honours, `GradDip` → Graduate Diploma.
    - A course matched through an expanded title goes to Layer 4 for a person. It is never admitted by the machine.
    - Lanes do not ask per batch.
-2. **Two-tier fetch and a micro-budget of US$5.00 a day.**
+2. **Two-tier fetch; limits are settings (amended by D51 and D52, 5 Dec 2026).**
    - **Tier 1 fetch, $0, always authorised.** Use the stored artifact first. Then make a $0 plain-HTTP direct read of a page with no stored copy. This retires the 3 Nov 2026 stored-first block for $0 HTTP reads. robots.txt and site policies still apply, and a challenge page is never bypassed.
-   - **Tier 2 micro-spend, at most US$5.00 a day across the whole platform.** Lanes may run paid Firecrawl fetches or pinned AI description cascades, without asking, for Tier 1 universities and courses already linked to an official page. Every dollar is logged in `docs/monitoring/DAILY-EXECUTIVE-STATUS.md`.
-   - A batch that would take the day over US$5.00, or that targets paid crawling of Tier 2 or Tier 3 providers, is marked `HELD:BUDGET_GATE` and waits.
-   - The cap is a setting (G2), changed only on Settings with a reason. Until the platform enforces it, each lane checks the day's logged spend before a paid call.
+   - **Tier 2 paid fetch and AI, no spend gate on pilot and on-demand work (D51, D52, Platform Admin 5 Dec 2026 12:32 and 12:53).** Pilot lanes and on-demand jobs run paid Firecrawl fetches, crawls, container jobs and AI reads without asking, at any size. The only limits are the settings on Settings › Toolsets & limits (switches, daily limits, crawl size), which the Platform Admin or Coordination change at any time with a reason; spend is reported, not pre-approved.
+   - A limit that stops work is a setting, raised on Settings at once. It is never a pull request, a release, a paste file or a wait (D52).
 3. **Downstream work is enqueued automatically.**
    - When `S2-CF` admits an official course URL, the Descriptions, AER, Intakes and Scholarships items for that course are enqueued in the same change.
    - The same applies when `S2-CF` saves a snapshot to `aer-artifacts/<provider>/`.
@@ -108,7 +107,7 @@ Platform Admin, 23 Nov 2026 18:52 AEDT. It applies to every lane in both reposit
      - (a) touch the frozen G3 v2 surface (75 functions / 48 relations);
      - (b) touch the 7,585 manual locks;
      - (c) take active cron jobs above 140;
-     - (d) take spend above US$5.00 a day;
+     - (d) (retired by D51/D52: spend is not an escalation; limits are settings);
      - (e) delete or withdraw live admitted records in bulk without replacements.
    - Every other rule in this file still applies: G1 to G4, the single-writer domains, Layer 4 human decisions, no drop or delete by an applied migration, and live dry runs.
 
