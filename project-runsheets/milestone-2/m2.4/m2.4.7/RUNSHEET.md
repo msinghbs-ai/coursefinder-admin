@@ -2067,7 +2067,7 @@ Pilot #1664 (WITT programme-table draft) is kept as `docs/platform/evidence/2026
 - **Rehearsal (rolled back) 47493853527:** 4 of 4 (nine of nine closed, credits = pages stored, 2,900 in all; a second run closes nothing; the setting is read; job catalogued and scheduled; function md5 86c0090b).
 - **Spec:** `cf-247-s1641-crawl-stale-close-contract` (3 tests; fixture `tests/fixtures/s1641/`).
 
-### 2026-12-05 18:40 AEDT — Coordination addendum (C35): s1641 renumbered; first validator batch
+### 2026-12-05 18:31 AEDT — Coordination addendum (C35): s1641 renumbered; first validator batch
 
 - **s1641 renumbered:** S2-Build's #1964 and S2-Dev-C's #1962 (s1639) both used migration `20261213093000`. #1962 keeps 093000 and merges first; Coordination renumbered s1641 to `20261213093500` by a fast-forward commit `3899914` on `s1641-crawl-stale-close` (file name, fixture comment and spec path only; pre-flight passes above 092500). The s1641 record above names 093000; read 093500.
 - **s1638 live** (Pilot #1961, merged 90667527): `security.scholarship_readback_v1` read back by S2-Build (md5 5a83e4e0) and used by Coordination on today's two 18:00 publishes.
