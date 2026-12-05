@@ -2097,3 +2097,10 @@ Pilot #1664 (WITT programme-table draft) is kept as `docs/platform/evidence/2026
   - Active cron jobs 16 → 17.
 - **Rehearsal (rolled back) 47505865832:** 6 of 6, with no cycle started, admitted or stepped (off by default with the five active-mapping universities as candidates; off tick does nothing; due from the hour; once a day; one C23 relay per state; job catalogued). md5 due 40e2830e, tick 9afed917.
 - **Spec:** `cf-247-s1644-daily-scheduled-cycle-contract` (4 tests; fixture `tests/fixtures/s1644/`).
+
+### 2026-12-05 20:57 AEDT — Coordination addendum (C35): s1643, s1644; lease setting
+
+- **Records:** s1643 and s1644 (S2-Build) are committed here: patches 48e9a5dd and 28f026c2, applied with git am -3 on d7af61e. Both added one spec and 4 tests, so the register totals are now 1390 / 6030 / 5895.
+- **Merge order:** #1967 (s1644, migration 094000) merges before Dev-B's #1965 (s1642, 095000), keeping versions in order. #1966 (s1643) is edge only.
+- **Daily cycle switch:** `mdg.daily_cycle_on` is switched on under D55 once the five Cycle A mappings are requalified and bound to 8a2ea87ea80b. Until then a cycle would run mappings never qualified on this build (independent review, finding 1).
+- **Setting:** `pipeline.mdg.lease_max_lifetime_seconds` raised from 1800 to 14400 (event 93204), so long reader jobs can keep renewing their claim (S2-20261205-024).
