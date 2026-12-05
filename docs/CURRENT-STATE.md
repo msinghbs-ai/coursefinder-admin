@@ -7888,3 +7888,12 @@ Pilot #1664 (WITT programme-table draft) is kept as `docs/platform/evidence/2026
 - **s1641 renumbered:** S2-Build's #1964 and S2-Dev-C's #1962 (s1639) both used migration `20261213093000`. #1962 keeps 093000 and merges first; Coordination renumbered s1641 to `20261213093500` by a fast-forward commit `3899914` on `s1641-crawl-stale-close` (file name, fixture comment and spec path only; pre-flight passes above 092500). The s1641 record above names 093000; read 093500.
 - **s1638 live** (Pilot #1961, merged 90667527): `security.scholarship_readback_v1` read back by S2-Build (md5 5a83e4e0) and used by Coordination on today's two 18:00 publishes.
 - **First validator batch (S2-Dev-B, DEVB-20261205-031):** validator md5 e64f35f1 (qualification id 2), batch size from the setting; 13,441 outcome rows, every receipt in the 14-day lookback has one: valid 8,079, invalid 474, cannot_validate 4,878, superseded 9, needs_review 1. No data changed; both write switches 0; no capabilities; recovery off. The 442 invalid UOW link receipts are values a later, receipt-less write changed (`&year=2027`), not wrong writes.
+
+### 2026-12-05 20:17 AEDT — Coordination: automation plan and decisions D53 to D55
+
+- **D53 (20:08):** Coordination runs the Platform Admin's Cycle A steps, each gated. Reader build `8a2ea87ea80b` was confirmed at 20:12 (confirmation 3), after the independent review returned CONFIRM WITH CONDITIONS. Next: requalify the five, activate each at 95%+, start Cycle A.
+- **D54 (20:08):** about 2,250 courses no longer advertised go to Layer 1 review; no more crawl spend on them; nothing withdrawn.
+- **D55 (20:17):** standing approval for the automation loop. Any mapping that qualifies at 95%+ on the confirmed build is activated by Coordination, and a daily cycle runs every active mapping.
+- **Plan:** `docs/platform/2026-12-05-automation-plan.md`, every university on a mapping by 11 Dec. Today 5 of 53 universities are automated, 32 have no mapping, and 2,246 of 9,072 linked courses are complete.
+- **Validator backlog** cleared at 20:12 (0 of 12,969 receipts today without an outcome). Rule gaps go to validator v6 (C70) with the standing job (s1642).
+- **Setting:** `pipeline.cloudflare_reader.job_items_max` 2000 → 600 (event 92666).
