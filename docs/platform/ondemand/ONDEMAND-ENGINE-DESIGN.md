@@ -569,3 +569,7 @@ After s1631, no PR is ever raised to change a switch, a limit or a route.
 ## 45. Reader callback error codes (s1637, 5 Dec 2026; COORD-20261205-106 (1))
 
 - `ondemand-reader-callback` v1.5.1: a database error on results, heartbeat or finish is logged (code, job, message, hint) and answered 500 with the fixed database code only. Spec `cf-247-s1637-callback-error-codes-contract`.
+
+## 46. Scholarship consumer read-back (s1638, 5 Dec 2026; ruling C61)
+
+- `security.scholarship_readback_v1(uuid[])`: Website v2 stored item against the live builder, Website v3 live read, Zoho v3 top five over the courses that list each scholarship. Read-only. Spec `cf-247-s1638-scholarship-readback-contract`.
