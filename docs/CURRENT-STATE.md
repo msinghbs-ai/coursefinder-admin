@@ -8033,3 +8033,9 @@ Pilot #1664 (WITT programme-table draft) is kept as `docs/platform/evidence/2026
   - Measured before release: all 977 AER receipt rows' quotes are found on their own evidence pages (6 pages).
 - **Validator state:** v6 (s1649) has been live since 23:40, with qualification 9 (39/39, md5 5e226422, after validator.revalidate_hours 24 → 1, event 97083). s1660 changes the md5, so the standing jobs pause (R5) until the post-deploy qualification run passes. Write switches stay 0.
 - **Test:** `cf-247-s1660-validator-v7-quote-on-page-contract` (4 tests).
+
+### COORD addendum, 2026-12-06 00:31 AEDT (database clock): s1651/s1652 live, daily cycle on, UTas fees
+- s1651 (per-module cycle, build filter) and s1652 (completeness evaluator job mdg-evaluate) are live (head 20261213098500). The bursts of cycle 55b5cb89 now deliver: 172 keys delivered by 00:30.
+- mdg.daily_cycle_on 0 → 1 (event 97084). The first daily cycle starts at 02:00 Melbourne over the modules on 8a2ea87ea80b: Sydney v8, Adelaide fees v6, Macquarie intakes v7, Curtin fees v4 (UTas fees v5 from now). ANU is excluded (not bound).
+- UTas v5 fees activated (91/0, coverage 94.8%; FIB-022). UTas intakes were refused at 94.7%. They are expected to pass under C75 once s1653 ships.
+- Record committed here: s1660 validator v7 (AER quote on the stored page), S2-Dev-C, Pilot #1975, renumbered from its clashing s1652.
