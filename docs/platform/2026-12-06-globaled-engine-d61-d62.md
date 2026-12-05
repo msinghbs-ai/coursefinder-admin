@@ -1,4 +1,4 @@
-# GlobalED v7.2: engine once, configuration everywhere else (D61), and a self-sufficient, resilient, self-improving platform (D62)
+# GlobalED v7.2: engine once, configuration everywhere else (D61); a self-sufficient, resilient, self-improving platform (D62); the self-piloting engine (D63)
 
 **Owner:** S1-Pilot-coordination (COORD).
 **Issued:** 6 Dec 2026, 10:32 AEDT (database clock).
@@ -73,3 +73,23 @@ COORD keeps these current:
 - the decision register (`claude/v72-decision-register-2026-12-04.md` in the project; D61 and D62);
 - the admin release records and `docs/CURRENT-STATE.md` for every release;
 - this document.
+
+## 7. D63: the self-piloting engine (Platform Admin, 6 Dec 2026 10:39; recorded 10:40)
+
+The pilot chats were the way to teach the engine. From now on, the engine runs a pilot of its own whenever the existing configuration or readers can't solve something.
+
+| Step | What happens | Built from |
+|---|---|---|
+| 1. Gap | A gap row is opened. Triggers:<ul><li>a coverage gap;</li><li>a hold reason above 5% with no rule;</li><li>a data-gap report from the user or admin inbox;</li><li>a new country or source class;</li><li>a drift-canary failure;</li><li>a stage the reconciler can't recover.</li></ul> | `pipeline.counsellor_feedback` and the Layer 4 kinds; the D62 dead-man rows and reconciler |
+| 2. Plan by AI | A bounded AI inference over the stored evidence and a small sample, on a pinned model through the gateway, with page text fenced as untrusted. It writes what is needed, the steps, the estimated AI and Firecrawl cost, the time, the expected gain, an evaluation set and the acceptance criteria. | `pipeline.ai_improvement_proposals` and `ai_proposal_events` (19 rows on 6 Dec); the prompt registry |
+| 3. Approval as a job | One item for the Platform Admin: approve, adjust or reject, with the cost and time shown. Nothing runs or spends before approval, except the planning inference, which is capped by a toolset setting. | `pipeline.admin_job_kinds`; the approvals inbox |
+| 4. Engine pilot | The approved plan runs as a workflow in a sandbox, with no catalogue writes, and qualifies against its acceptance criteria. | D61 workflow templates |
+| 5. Adoption | The output becomes spec or rule rows. Switch-on goes through the D56 gate, and the engine adopts it. Only a need for a new engine kind becomes a release request. | D61 module list and mapping specs |
+| 6. Intelligence and cadence | Refresh and check times come from freshness rules (field windows, publishing windows, the rollover runbook PA-017). Intelligence jobs look for new sources, changed pages, new courses and regulator changes, and feed the gap table. | `rollup-scheduler` pattern; country packs |
+
+**Chat lanes** become reviewers of engine-pilot output, then step back as each field's engine pilot qualifies.
+
+**Measures** (added to D62):
+- gaps opened and closed by engine pilots;
+- days from gap to approved plan to adoption;
+- estimated against actual plan cost.
