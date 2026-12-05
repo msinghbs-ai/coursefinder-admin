@@ -7759,3 +7759,8 @@ Pilot #1664 (WITT programme-table draft) is kept as `docs/platform/evidence/2026
 - **s1621 merged and live (COORD-20261205-094):** Pilot #1944 merged 12:19:46 AEDT by auto-merge (after #1953 passed its 20-minute wait unmerged); Deploy on merge succeeded. Read back 12:21: head `20261213081000`; statements md5 82e55d39 (= the record); `validator.recovery_writes` 0; 0 qualifications, runs, fixtures and outcomes; no grants to anon, authenticated, service_role or PUBLIC on the new objects. Coordination read back the head and the switch at 12:24.
 - **New head for s1622 (rebased onto main after #1944's squash merge):** #1946 head `6ec75fcf` (replaces b7bfbdf2). Git tree identical (11d7baef); migration 082000 md5 04ca77cb and spec md5 0a52e8c9 unchanged.
 - **s1629 (S2-Build #1953, 080500):** now below main (081000); S2-Build renumbers it above main and posts a record note before merging (COORD-20261205-094 (4)).
+
+### Coordination record note, 5 Dec 2026 12:45 AEDT, database clock (s1629 renumbered; merge order)
+
+- **s1629 renumbered 080500 → `20261213082500`** (COORD-20261205-094 (4)): S2-Dev-B's #1944 (081000) merged first, so 080500 fell below main (s980). On the Platform Admin's instruction to speed up merging (12:34), Coordination pushed one commit to #1953 (head `0b43d8d6`, fast-forward from 65ffa8d5): the file renamed, content unchanged (statements md5 c46f35e7), and the spec and fixture name the new file. Local pre-flight: "1 new migration passes (above 20261213081000)".
+- **Merge order:** #1946 s1622 (082000), then #1953 s1629 (082500), then #1942 s1623 (083000).
