@@ -2167,3 +2167,12 @@ Pilot #1664 (WITT programme-table draft) is kept as `docs/platform/evidence/2026
 - **Unchanged:** no job, setting or table is added. `validator.recovery_writes` and `validator.unattended_writes` stay 0, and recovery is unchanged. The validator md5 changes, so qualification 2 (e64f35f1) stops counting and the standing jobs pause (R5) until the post-deploy qualification run passes. A full re-validation run follows that.
 - **Scope note:** (b) also covers intakes withdrawn, English withdrawn and links deprecated, beside "inactive or superseded". These are the same "taken out of the consumers" meaning for those tables, and each is a row of `pipeline.pilot_write_validator_targets` that can be narrowed on request.
 - **Test:** `cf-247-s1649-validator-v6-c70-contract` (6 tests).
+
+### S2-Dev-C record, 5 Dec 2026 23:30 AEDT, database clock (s1650; COORD-20261205-180)
+
+- **Release (ready to merge, ruling C35; merges after #1972):** Pilot #1974 (head `4cfc3dcf`), migration `20261213097500` (md5 60672d74). Rehearsal 47519166239 passed and was rolled back. Branch `s2/devc-s1650-bind-admitted`.
+- **What changes:**
+  - The s1623 binding trigger `security.mapping_qualification_bind_trg_v1` and view `pipeline.mapping_qualification_binding_v1` now read a qualification saved against admitted values (s1645 `against_admitted`) as well as one against the pilot. They add the same keys (`reader_build`, `settings_sha256`, `bound_at`, `version_tested`) from the tested job's recorded build.
+  - Earlier admitted-baseline qualifications with a built job are bound once, with `bound_via: 's1650'`. On the live system that is Sydney v8 only (job 5995265d on 8a2ea87ea80b), which the s1648 service activation refused as unbound.
+  - Nothing is activated.
+- **Test:** `cf-247-s1650-bind-admitted-qualification-contract` (4 tests).
