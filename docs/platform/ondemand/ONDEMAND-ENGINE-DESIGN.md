@@ -560,3 +560,8 @@ Values set the same day:
 After s1631, no PR is ever raised to change a switch, a limit or a route.
 
 **Data admission does not depend on development (Platform Admin 5 Dec 2026 12:54).** "Platform need not be dependent on GitHub or development on data admittance from here on; only feature or troubleshoot or tweaks." Admitting data (reads, crawls, captures, writes, validation, publishing) runs on the live platform through settings and the pilot and service lanes. It never waits for a pull request, a merge, a deploy or a paste file. GitHub and development are for new features, troubleshooting and tweaks only. When a release is in flight, data admission carries on around it.
+
+## 44. Reader dispatch queue (s1636, 5 Dec 2026; COORD-20261205-113, lesson T6)
+
+- A reader submission is never lost to a busy moment. Submit keeps its dispatch in `pipeline.reader_dispatch_queue`; `security.reader_dispatch_tick_v1` (job `reader-dispatch`, every minute, and straight after each submit) sends queued dispatches oldest first while reader slots are free, at most `batch.reader_dispatch` a run; re-sends after `reader.dispatch_wait_seconds`; leaves one for a person after `reader.dispatch_max_attempts`. The kill switch makes work wait, not refused.
+- `security.reader_job_open_v2` answers `queued` (`HELD:NO_SLOT`) and writes nothing when no slot is free. `public.svc_reader_job_heartbeat_v1` writes `stopped_reason` when it stops a job. Spec `cf-247-s1636-reader-dispatch-queue-contract`.
