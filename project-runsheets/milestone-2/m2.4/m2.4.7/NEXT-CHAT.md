@@ -2264,3 +2264,18 @@ Pilot #1664 (WITT programme-table draft) is kept as `docs/platform/evidence/2026
 - Record committed here: s1661, write validator v8 (S2-Dev-C, Pilot #1978, migration 20261213099700). A receipt that a later receipt corrects is judged with the correction applied, and a receipt's source may come from its own after.source_id when that source is registered. This clears the false invalids on the English and AER rows.
 - C78 done: 95 Canberra courses now have the 2027 page as their primary link (FIB-026, receipts from event 97399).
 - C79 (ECU fee year): an official site page on the university's own domain that states which year the course pages' displayed fee is for (ECU international hub: "Semester 1, 2027", "estimated first year indicative fee") is year context for those pages. It is stored with its sha256 and quoted in each receipt. The 2026 rows that came from the same unlabelled figure are superseded in the same step.
+
+### S2-Dev-C record, 6 Dec 2026 02:00 AEDT, database clock (s1662; validator lane, COORD-20261205-169)
+
+- **Release (ready to merge, ruling C35):** Pilot #1981 (head `ad8484d1`), migration `20261213100200` (md5 41eda7ab). Rehearsal 47533326527 passed and was rolled back. Rolled-back integration test 47533321093 passed (`supabase/tests/s1662_validator_recheck_readback.sql`, md5 f39fd999). Branch `s2/devc-s1662-recheck-readback`.
+- **Why:**
+  - The recheck kind of `security.pilot_write_validator_run_v1` (s1621) called the validator with the consumer read-back turned off. So every course receipt came back deferred and wrote no outcome, but was counted as validated.
+  - The first recheck runs (6 Dec 01:54, runs 160 to 162) each validated 200, wrote 0 outcomes and were marked unreconciled.
+  - The same 200 invalid receipts were picked every hour, so the corrected receipts (s1661) were never re-judged.
+- **What changes:**
+  - A recheck reads back while `validator.consumer_readbacks_per_run` (the batch's budget) lasts.
+  - A deferred answer counts as deferred, not validated, and the recheck result reports it.
+  - Reconciliation (R4) is unchanged.
+  - `run_v1` is outside the validator md5, so qualification 15 still counts. Recover is unchanged; write switches stay 0.
+- **Validator state:** s1661 (v8) has been live since 01:45, with qualification 15 (41/41, md5 40e47702).
+- **Test:** `cf-247-s1662-validator-recheck-readback-contract` (4 tests).
