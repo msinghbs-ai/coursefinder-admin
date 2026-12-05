@@ -7787,3 +7787,4 @@ Pilot #1664 (WITT programme-table draft) is kept as `docs/platform/evidence/2026
   - Design: `docs/platform/ondemand/ONDEMAND-ENGINE-DESIGN.md` §43.
   - Charter in this repository's CLAUDE.md amended: the US$5.00-a-day gate and HELD:BUDGET_GATE retired.
   - S2-Build's s1631 is the last release for this: a settings-driven container route list, range editing on screen, container capacity as a setting, an audit of code limits, a guard spec and the Pilot charter text.
+- **12:54:** data admission does not depend on GitHub or development; development is only for features, troubleshooting and tweaks (design §43).

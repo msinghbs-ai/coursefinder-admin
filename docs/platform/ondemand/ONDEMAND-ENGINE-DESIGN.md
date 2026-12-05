@@ -558,3 +558,5 @@ Values set the same day:
 6. **Charter text.** The Gate Upgrades charter in both repositories' CLAUDE.md drops the US$5.00-a-day gate and `HELD:BUDGET_GATE` (amended in admin here; Pilot's copy in s1631).
 
 After s1631, no PR is ever raised to change a switch, a limit or a route.
+
+**Data admission does not depend on development (Platform Admin 5 Dec 2026 12:54).** "Platform need not be dependent on GitHub or development on data admittance from here on; only feature or troubleshoot or tweaks." Admitting data (reads, crawls, captures, writes, validation, publishing) runs on the live platform through settings and the pilot and service lanes. It never waits for a pull request, a merge, a deploy or a paste file. GitHub and development are for new features, troubleshooting and tweaks only. When a release is in flight, data admission carries on around it.
