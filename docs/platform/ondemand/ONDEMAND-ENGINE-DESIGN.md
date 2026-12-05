@@ -625,3 +625,7 @@ After s1631, no PR is ever raised to change a switch, a limit or a route.
 ## 60. The site map's answer reaches the plan (s1655, 6 Dec 2026)
 
 - The plan is built by equality joins (path tokens against course codes, path segments against exact title slugs), inside the statement time-out at university size; a map with no answer after `site_map.stale_minutes` is closed (credit settled, run failed) before a new one. Spec `cf-247-s1655-site-map-answer-fix-contract`.
+
+## 61. Each module qualifies on its own (s1656, 6 Dec 2026; C44, C77)
+
+- `uni_adapter_mapping_qualify_v2` lists `modules_passed` and saves a draft when either module passes; fees compare by basis (total = annual × full-time years; below one year annual and total are the whole-course fee). The service activation refuses MODULE_NOT_PASSED. `security.provider_extra_domain_service_v1` is Coordination's extra-domain path. Spec `cf-247-s1656-per-module-qualify-contract`.
