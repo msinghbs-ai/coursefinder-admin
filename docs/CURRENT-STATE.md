@@ -8222,3 +8222,5 @@ Pilot #1664 (WITT programme-table draft) is kept as `docs/platform/evidence/2026
   - The 105 overwritten receipts are re-judged after s1665.
   - Batch runs 234 to 239 done; 6 scholarship machine_check_failed remain ISSUES for S4-SCH.
 - **Test:** `cf-247-s1665-validator-receipt-indexes-contract` (3 tests).
+
+**COORD addendum (2026-12-06 06:13 AEDT), s1665:** recorded before Pilot #1990 (migration 20261213105000) merges (C35). Six partial indexes on `pipeline.admin_control_events` for the validator receipt lookups; the validator md5 is unchanged. The recheck tick had hit the statement time-out, and no outcome was written for 25 minutes. s1670 and s1671 are live (head 20261213104500); the daily-cycle bursts were handed over and cycle 44517841 ended, with C23 passed. CQU v6 intakes were activated through the D56 service path (sample_only C81, 42 of 42 rows). Register totals 1418 / 6146 / 6011.
