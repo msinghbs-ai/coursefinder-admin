@@ -8246,3 +8246,5 @@ Pilot #1664 (WITT programme-table draft) is kept as `docs/platform/evidence/2026
   - s1665 (receipt indexes) has been live since 06:10.
   - A hand recheck (run 250, reconciled) took 30 of the 105 overwritten receipts to `superseded_by_newer_write`; the rest follow.
 - **Test:** `cf-247-s1666-validator-tick-time-budget-contract` (4 tests).
+
+**COORD addendum (2026-12-06 06:37 AEDT), s1672 and s1666:** recorded together before Pilot #1991 (s1672, migration 20261213105500) and #1992 (s1666, 20261213106000) merge, in that order (C35). Both records were kept on conflict. s1665 is live (head 20261213105000). `validator_jobs.runs_per_tick` is back from 6 to 3 (event 98899): at 6, every batch tick passed the 2-minute cron limit and rolled back. s1666 adds a tick time budget. UQ v7 fees and intakes were activated through the D56 service path. Register totals are recomputed as the base plus each release: 1420 / 6154 / 6019.
