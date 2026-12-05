@@ -665,3 +665,7 @@ After s1631, no PR is ever raised to change a switch, a limit or a route.
 ## 70. Lifecycle list speed (s1676, 6 Dec 2026; main-green-fix)
 
 - `security.layer1_course_lifecycle_list_v1` reads the layer1 events by `admin_control_events_area_created_idx` and joins courses by primary key (82 ms, was 3.2 s). The Layer 1 read that carries it stays inside the screen's wait. Spec `cf-247-s1676-lifecycle-list-fast-contract`.
+
+## 71. Stale md5 pre-checks caught before merge (s1677, 6 Dec 2026)
+
+- A migration pre-checks the md5 of each function it changes. When two open releases touch one function, the second's pre-check goes stale the moment the first merges. Pre-flight check 7 compares a migration's md5 pre-checks with the functions main replaced after the branch split, and auto-merge runs it just before merging (`PRE_MERGE_CHECK`). s1677 applied s1673's page_scripts objects after s1673's pre-check refused at deploy. Spec `cf-247-s1677-apply-s1673-pre-merge-check-contract`.

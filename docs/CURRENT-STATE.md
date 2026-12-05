@@ -8271,3 +8271,31 @@ Pilot #1664 (WITT programme-table draft) is kept as `docs/platform/evidence/2026
 - **Spec:** `cf-247-s1676-lifecycle-list-fast-contract` (2 tests; fixture `tests/fixtures/s1676/`).
 
 **COORD addendum (2026-12-06 08:14 AEDT), s1676 (main-green-fix):** recorded before Pilot #1995 merges (migration 20261213106200) (C35). Main has been red since deployed UAT 47561582867 (19:47Z): the Layer 1 Register source rows timed out at 6 s. The cause is that s1672's lifecycle list joined admin_control_events by a text cast (3,177 ms). s1676 reads the list by index (82 ms). Once the deployed UAT of main passes, #1993 (s1673) and #1994 (s1675) merge in that order. Flinders v8 and Newcastle v4 intakes are active: 16 of 53 universities, 28 modules. Register totals 1423 / 6163 / 6028.
+
+- **s1677 (COORD-213; live on deploy):** Pilot #1996 (head `b6ea2a2`), migration `20261213106700` (md5 2b17a9e5), edge `ondemand-crawl` v1.4.0 (index.ts md5 6645d531). s1673 (#1993) merged after s1676 had replaced the lifecycle list, so its md5 pre-check refused at Deploy on merge 47570611434: nothing of s1673 went live and no edge deployed (`ondemand-crawl` still v1.3.0). Its file `20261213106500` stays on main as merged, with no history row. s1677 applies s1673's `pipeline.page_script_reads`, `security.page_scripts_read_v1` and `public.svc_page_scripts_store_v1` byte for byte (the withdrawal is already in s1676) and redeploys the edge.
+- **Guard against a repeat:** migration pre-flight check 7 refuses a migration whose md5 pre-check targets a function that main replaced after the branch split (create or replace, or a `pg_get_functiondef` patch run by execute). `scripts/ci/auto-merge.sh` runs `PRE_MERGE_CHECK` just before merging a pull request that adds a migration; Pilot sets it to `scripts/ci/pre-merge-migration-check.sh` (pre-flight against main as it is then); admin leaves it empty (its auto-merge.sh is updated byte for byte in this record). Incident replay: s1673's head against main with s1676 is refused; against main before s1676 it passes.
+- **Rehearsal (rolled back) 47572905486:** 4 of 4. Objects live, list unchanged (7d059e6b), service-role grants; page_scripts_read_v1 e490c719, store fe7e6537.
+- **Spec:** `cf-247-s1677-apply-s1673-pre-merge-check-contract` (3 tests; fixture `tests/fixtures/s1677/`; check 7 executed in a scratch git repository).
+
+### S2-Dev-C record, 6 Dec 2026 08:50 AEDT, database clock (s1667; validator lane)
+
+- **Release (ready to merge, ruling C35; merges once `main` is green again, after S2-Build's fix):** Pilot #1997 (head `f76778fc`), migration `20261213107500` (md5 76393b38). Rehearsal 47571546706 passed and was rolled back. Rolled-back integration test 47573144285 passed (`supabase/tests/s1667_validator_receipt_classes.sql`, md5 84557a01). Branch `s2/devc-s1667-receipt-classes`. Approved by COORD-20261206-211 and -212.
+- **Why:**
+  - Of the 202 `no_row_named` receipts on 6 Dec, 196 were not row writes: lifecycle proposals, decisions and withdrawals, English holds and mapping drafts.
+  - FI summaries 75600 and 75616 report counts but list no rows. FI 75617 holds only.
+  - Of 37 AER `receipt_incomplete` receipts, 26 point at entry rows that are now inactive.
+- **What changes (write validator v11):**
+  - `not_a_row_write`: the receipt names no row and its action is in the new list setting `validator_lists.non_write_actions`, or its counts are holds only.
+  - `summary_without_rows`: the receipt names no row, has counts and lists no rows. Nothing is reconstructed from timestamps.
+  - `row_retired_later`: an incomplete receipt whose row's status is in the new list setting `validator_lists.retired_row_statuses` (inactive, superseded), where a later pilot write receipt names the row; that receipt is named. With no later receipt the outcome stays `receipt_incomplete`.
+  - All three are `cannot_validate`. No outcome state is added and no constraint is touched. Both lists are outside the validator md5. The targets' `status_off_values` are unchanged.
+  - Qualification pack: 44 cases.
+  - The validator md5 changes, so the standing jobs pause (R5) until the post-deploy qualification run passes.
+- **Since the analysis:** AER follow-ups (for example 99182 for 74691) have completed the 9 retired-row receipts that had a later receipt. The 17 rows made inactive with no receipt stay `receipt_incomplete`, and were reported to Coordination.
+- **Test:** `cf-247-s1667-validator-v11-receipt-classes-contract` (7 tests).
+
+**COORD addendum (2026-12-06 08:56 AEDT), s1677 and s1667:** recorded together (C35), both entries kept on conflict.
+- s1677 (Pilot #1996, migration 20261213106700): applies the parts of s1673 that never went live. The s1673 deploy failed because its pre-check expected the lifecycle list s1676 had already replaced. s1677 also adds a pre-merge check for stale md5 pre-checks.
+- s1667 (Pilot #1997, 20261213107500): write validator v11 adds the receipt classes not_a_row_write, summary_without_rows and row_retired_later.
+- Merge order: #1996, then #1994 (s1675, rebased, 20261213107000; recorded in #1644), then #1997.
+- Register totals are recomputed as the base plus each release: 1425 / 6173 / 6038.
