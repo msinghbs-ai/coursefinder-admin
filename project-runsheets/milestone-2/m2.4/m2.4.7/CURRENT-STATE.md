@@ -2460,3 +2460,20 @@ Pilot #1664 (WITT programme-table draft) is kept as `docs/platform/evidence/2026
 - **Guard against a repeat:** migration pre-flight check 7 refuses a migration whose md5 pre-check targets a function that main replaced after the branch split (create or replace, or a `pg_get_functiondef` patch run by execute). `scripts/ci/auto-merge.sh` runs `PRE_MERGE_CHECK` just before merging a pull request that adds a migration; Pilot sets it to `scripts/ci/pre-merge-migration-check.sh` (pre-flight against main as it is then); admin leaves it empty (its auto-merge.sh is updated byte for byte in this record). Incident replay: s1673's head against main with s1676 is refused; against main before s1676 it passes.
 - **Rehearsal (rolled back) 47572905486:** 4 of 4. Objects live, list unchanged (7d059e6b), service-role grants; page_scripts_read_v1 e490c719, store fe7e6537.
 - **Spec:** `cf-247-s1677-apply-s1673-pre-merge-check-contract` (3 tests; fixture `tests/fixtures/s1677/`; check 7 executed in a scratch git repository).
+
+### S2-Dev-C record, 6 Dec 2026 08:50 AEDT, database clock (s1667; validator lane)
+
+- **Release (ready to merge, ruling C35; merges once `main` is green again, after S2-Build's fix):** Pilot #1997 (head `f76778fc`), migration `20261213107500` (md5 76393b38). Rehearsal 47571546706 passed and was rolled back. Rolled-back integration test 47573144285 passed (`supabase/tests/s1667_validator_receipt_classes.sql`, md5 84557a01). Branch `s2/devc-s1667-receipt-classes`. Approved by COORD-20261206-211 and -212.
+- **Why:**
+  - Of the 202 `no_row_named` receipts on 6 Dec, 196 were not row writes: lifecycle proposals, decisions and withdrawals, English holds and mapping drafts.
+  - FI summaries 75600 and 75616 report counts but list no rows. FI 75617 holds only.
+  - Of 37 AER `receipt_incomplete` receipts, 26 point at entry rows that are now inactive.
+- **What changes (write validator v11):**
+  - `not_a_row_write`: the receipt names no row and its action is in the new list setting `validator_lists.non_write_actions`, or its counts are holds only.
+  - `summary_without_rows`: the receipt names no row, has counts and lists no rows. Nothing is reconstructed from timestamps.
+  - `row_retired_later`: an incomplete receipt whose row's status is in the new list setting `validator_lists.retired_row_statuses` (inactive, superseded), where a later pilot write receipt names the row; that receipt is named. With no later receipt the outcome stays `receipt_incomplete`.
+  - All three are `cannot_validate`. No outcome state is added and no constraint is touched. Both lists are outside the validator md5. The targets' `status_off_values` are unchanged.
+  - Qualification pack: 44 cases.
+  - The validator md5 changes, so the standing jobs pause (R5) until the post-deploy qualification run passes.
+- **Since the analysis:** AER follow-ups (for example 99182 for 74691) have completed the 9 retired-row receipts that had a later receipt. The 17 rows made inactive with no receipt stay `receipt_incomplete`, and were reported to Coordination.
+- **Test:** `cf-247-s1667-validator-v11-receipt-classes-contract` (7 tests).
