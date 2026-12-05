@@ -617,3 +617,7 @@ After s1631, no PR is ever raised to change a switch, a limit or a route.
 ## 58. Intakes qualify as admitted ⊆ mapping (s1653, 6 Dec 2026; C75)
 
 - `uni_adapter_mapping_qualify_v2` baseline `admitted_subset`: the share of admitted intake rows the mapping reads with the same start date, plus a checked sample of mapping-only rows against the stored page text (`mapping.qualify_subset_sample`); `mapping_module_activate_service_v1` reads it and refuses on a failed or pending sample. Spec `cf-247-s1653-qualify-admitted-subset-contract`.
+
+## 59. The university run, part 1 (s1654, 6 Dec 2026; D59, C73, D58)
+
+- Run record (`university_runs`, `university_run_steps`), one Firecrawl map of the university's own site (`security.ondemand_site_map_v1`, edge `ondemand-crawl` action map, one credit, at most every `fetch.remap_days`) filling the download plan (`university_fetch_plans`: course by code or exact title slug, fee list, calendar, English policy; stored addresses never fetched again), `security.university_run_start_v1`, and the hourly `lessons-hold` job. Fetch once (s1655) and read and admit (s1656) follow. Spec `cf-247-s1654-university-run-part1-contract`.
