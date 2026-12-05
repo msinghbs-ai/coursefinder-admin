@@ -649,3 +649,7 @@ After s1631, no PR is ever raised to change a switch, a limit or a route.
 ## 66. An admitted cycle's bursts settle their clean members (s1671, 6 Dec 2026)
 
 - Once a cycle is admitted, its step hands over burst members whose completeness rows are clean and evaluated since their start (unchanged or ready), so the bursts end drained instead of waiting for max_until. Spec `cf-247-s1671-burst-settle-clean-contract`.
+
+## 67. Requalification kept; Layer 1 lifecycle list; intake block; refusal reason (s1672, 6 Dec 2026; C86)
+
+- `pipeline.mapping_module_qualifications` keeps a requalified version's module passes for the activation service; `security.layer1_course_lifecycle_list_v1` leaves listed courses out of the run gate and shows them in the Layer 1 read; sample_only coverage over pages matching `intake_block_re`; a refused capture always names its reason. Spec `cf-247-s1672-requal-lifecycle-block-refusal-contract`.
