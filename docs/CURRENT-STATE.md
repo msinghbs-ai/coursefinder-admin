@@ -8224,3 +8224,27 @@ Pilot #1664 (WITT programme-table draft) is kept as `docs/platform/evidence/2026
 - **Test:** `cf-247-s1665-validator-receipt-indexes-contract` (3 tests).
 
 **COORD addendum (2026-12-06 06:13 AEDT), s1665:** recorded before Pilot #1990 (migration 20261213105000) merges (C35). Six partial indexes on `pipeline.admin_control_events` for the validator receipt lookups; the validator md5 is unchanged. The recheck tick had hit the statement time-out, and no outcome was written for 25 minutes. s1670 and s1671 are live (head 20261213104500); the daily-cycle bursts were handed over and cycle 44517841 ended, with C23 passed. CQU v6 intakes were activated through the D56 service path (sample_only C81, 42 of 42 rows). Register totals 1418 / 6146 / 6011.
+
+### S2-Build record, 6 Dec 2026 06:18 AEDT, database clock (s1670, s1671 live; s1672 requalification kept, lifecycle list, intake block, refusal reason)
+
+- **s1670 live:** #1987 merged; `uni_adapter_mapping_qualify_v2` 9ea3349a, `uni_adapter_mapping_check_v1` 3321a896, `mapping_qualify_pages_v2` e0aecdf9 (as rehearsed). **s1671 live:** #1989 merged; `mdg_cycle_step_v1` 7868419c; daily cycle 44517841's bursts 0d5672d5 and 154ae8fe ended drained.
+- **s1672 (ready to merge on green, ruling C35; COORD-204, -205; C86):** Pilot #1991 (head `2e4a8a8`), migration `20261213105500` (md5 b65ec183; renumbered above DEVC s1665). New table `pipeline.mapping_module_qualifications`: a requalified (qualified or active) version keeps its passing modules and `mapping_module_activate_service_v1` reads the newest; new `security.layer1_course_lifecycle_list_v1` (admin_control_events area layer1, course_lifecycle_proposal without a later course_lifecycle_decided), left out of `university_run_plan_gate_v1` (on_lifecycle_list) and carried in `admin_layer1_operations_read` (course_lifecycle_proposals); sample_only coverage over pages matching `intake_block_re` (checker validates it); a refused capture always names its reason (placeholder replaced by the edge's code). CSU's refusals were REDIRECTED (recorded since s1647).
+- **Rehearsal (rolled back) 47558676313:** 5 of 5 (UQ v5 requalified, fees and intakes kept, service read them, agreement 1.0; Monash gate 380 of 478 with 82 on the lifecycle list; intake_block_re checked; reason replaced; md5s).
+- **Spec:** `cf-247-s1672-requal-lifecycle-block-refusal-contract` (4 tests; fixture `tests/fixtures/s1672/`).
+
+### S2-Dev-C record, 6 Dec 2026 06:25 AEDT, database clock (s1666; validator lane)
+
+- **Release (ready to merge, ruling C35; merges after S2-Build's #1991 at 105500):** Pilot #1992 (head `89ee81f4`), migration `20261213106000` (md5 88aa6a3a). Rehearsal 47559013752 passed and was rolled back. Rolled-back integration test 47559007785 passed (`supabase/tests/s1666_validator_tick_time_budget.sql`, md5 7e4bf85e). Branch `s2/devc-s1666-tick-time-budget`.
+- **Why:**
+  - A validator tick makes up to `validator_jobs.runs_per_tick` runs inside one cron statement, which times out at two minutes.
+  - When `runs_per_tick` went from 3 to 6 (event 98516, on DEVC-043 (b)), the validator-batch ticks of 05:52 and 06:07 were cancelled and rolled back. No receipt was judged for 25 minutes (cron.job_run_details).
+- **What changes:**
+  - The tick starts another run only while the firing has spent less than `validator_jobs.tick_seconds_max` (new setting, default 75, range 10 to 110 seconds), and reports `elapsed_ms` and `stopped_for`.
+  - The tick is outside the validator md5 (no re-qualify).
+- **Meanwhile:**
+  - DEVC-046 asked COORD to set `runs_per_tick` back to 3 until this is live.
+  - s1665 (receipt indexes) has been live since 06:10.
+  - A hand recheck (run 250, reconciled) took 30 of the 105 overwritten receipts to `superseded_by_newer_write`; the rest follow.
+- **Test:** `cf-247-s1666-validator-tick-time-budget-contract` (4 tests).
+
+**COORD addendum (2026-12-06 06:37 AEDT), s1672 and s1666:** recorded together before Pilot #1991 (s1672, migration 20261213105500) and #1992 (s1666, 20261213106000) merge, in that order (C35). Both records were kept on conflict. s1665 is live (head 20261213105000). `validator_jobs.runs_per_tick` is back from 6 to 3 (event 98899): at 6, every batch tick passed the 2-minute cron limit and rolled back. s1666 adds a tick time budget. UQ v7 fees and intakes were activated through the D56 service path. Register totals are recomputed as the base plus each release: 1420 / 6154 / 6019.
