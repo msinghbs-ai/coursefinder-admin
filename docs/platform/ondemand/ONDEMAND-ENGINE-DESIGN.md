@@ -621,3 +621,7 @@ After s1631, no PR is ever raised to change a switch, a limit or a route.
 ## 59. The university run, part 1 (s1654, 6 Dec 2026; D59, C73, D58)
 
 - Run record (`university_runs`, `university_run_steps`), one Firecrawl map of the university's own site (`security.ondemand_site_map_v1`, edge `ondemand-crawl` action map, one credit, at most every `fetch.remap_days`) filling the download plan (`university_fetch_plans`: course by code or exact title slug, fee list, calendar, English policy; stored addresses never fetched again), `security.university_run_start_v1`, and the hourly `lessons-hold` job. Fetch once (s1655) and read and admit (s1656) follow. Spec `cf-247-s1654-university-run-part1-contract`.
+
+## 60. The site map's answer reaches the plan (s1655, 6 Dec 2026)
+
+- The plan is built by equality joins (path tokens against course codes, path segments against exact title slugs), inside the statement time-out at university size; a map with no answer after `site_map.stale_minutes` is closed (credit settled, run failed) before a new one. Spec `cf-247-s1655-site-map-answer-fix-contract`.

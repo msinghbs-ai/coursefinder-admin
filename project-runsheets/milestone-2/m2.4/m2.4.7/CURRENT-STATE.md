@@ -2279,3 +2279,11 @@ Pilot #1664 (WITT programme-table draft) is kept as `docs/platform/evidence/2026
   - `run_v1` is outside the validator md5, so qualification 15 still counts. Recover is unchanged; write switches stay 0.
 - **Validator state:** s1661 (v8) has been live since 01:45, with qualification 15 (41/41, md5 40e47702).
 - **Test:** `cf-247-s1662-validator-recheck-readback-contract` (4 tests).
+
+### S2-Build record, 6 Dec 2026 01:54 AEDT, database clock (s1654 live; s1655 site map answer fix)
+
+- **s1654 live:** #1979 merged; four tables; `ondemand_site_map_v1` a0a8ae03, `svc_ondemand_site_map_store_v1` 9e1d09b3, `university_run_start_v1` cfb795d1, `lessons_hold_tick_v1` 8b0afd3b; cron `lessons-hold` active.
+- **Evaluator (s1652):** dirty completeness keys 0 at 01:51; burst 699656d1 143 delivered, 404 pending (ready: work for the next read), 394 held; 4bbd83c0 53 delivered, 245 pending (ready). Both hand over at max_until.
+- **Fault in s1654 (COORD-20261206-191):** run ec0eb37f (Monash) stayed 'mapping': Firecrawl's map succeeded at 01:38:08, but the store was cancelled by the statement time-out at 01:38:16 (the plan matched every address against every course by regular expression), so the edge answered 422 and map baaa624a stayed 'starting' with its credit reserved.
+- **s1655 (ready to merge on green, ruling C35):** Pilot #1980 (head `b855cc4`), migration `20261213100500` (md5 903eced5). The store plans by equality joins (path tokens against course codes, path segments against exact title slugs); `ondemand_site_map_v1` closes a map with no answer after `site_map.stale_minutes` (10) as failed STALE (credit settled, run failed) before a new one. Rehearsal 47533010980: 3 of 3 (stale map closed; 4,589 addresses stored in 412 ms with 586 course pages by code, one by slug, a fee list and a calendar). Re-drive: a new Monash run after merge closes baaa624a and maps again (one credit).
+- **Spec:** `cf-247-s1655-site-map-answer-fix-contract` (4 tests; fixture `tests/fixtures/s1655/`).
