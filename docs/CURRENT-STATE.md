@@ -7778,3 +7778,12 @@ Pilot #1664 (WITT programme-table draft) is kept as `docs/platform/evidence/2026
 ### Coordination record note, 5 Dec 2026 12:52 AEDT, database clock (s1630 renumbered)
 
 - **s1630 renumbered 082200 → `20261213083500`**: s1629 (#1953, 082500) merged first, so 082200 fell below main (s980). Coordination pushed one commit to #1954 (head `bb382ab`, fast-forward from 2ed9c93): the file renamed, content unchanged (md5 c0c84e10); the spec and fixture name the new file. Local pre-flight passes above 082500. 083500 also sits above PR-F's 083000, so #1954 and #1942 can merge in either order.
+
+### Coordination record, 5 Dec 2026 12:58 AEDT (D51, D52: operating controls are settings)
+
+- **D51 (12:32):** no toolset or spend gate on pilot data admission; pilots never ask permission for tool use.
+- **D52 (12:53):** every toolset switch, on-demand setting, daily limit, crawl size and container route is changed in Settings at any time, never by a PR.
+  - Settings changed live: Firecrawl daily limits to 20,000 (events 90778, 90779); crawl size factor 1.3 → 3 (90783); range ceilings raised (90812 to 90817).
+  - Design: `docs/platform/ondemand/ONDEMAND-ENGINE-DESIGN.md` §43.
+  - Charter in this repository's CLAUDE.md amended: the US$5.00-a-day gate and HELD:BUDGET_GATE retired.
+  - S2-Build's s1631 is the last release for this: a settings-driven container route list, range editing on screen, container capacity as a setting, an audit of code limits, a guard spec and the Pilot charter text.
