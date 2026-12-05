@@ -641,3 +641,7 @@ After s1631, no PR is ever raised to change a switch, a limit or a route.
 ## 64. Host list everywhere; bound links in the plan (s1659, 6 Dec 2026; D58)
 
 - Capture, discovery crawl and site map test hosts against `security.provider_hosts_v1`; a run plans each linked course's bound address (on-host, inside the pattern); the gate reports unplanned courses by reason. Spec `cf-247-s1659-hosts-and-bound-links-contract`.
+
+## 65. Duration fees find the course; pattern pages; page_label (s1670, 6 Dec 2026)
+
+- `uni_adapter_mapping_qualify_v2` carries each page's course for the duration-aware fee compare; sample_only reads on-demand captures; `security.mapping_qualify_pages_v2` gives a new view's qualification pages; the mapping checker accepts year_context page_label (C84). Spec `cf-247-s1670-duration-fees-pattern-pages-contract`.
