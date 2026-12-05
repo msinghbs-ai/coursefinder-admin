@@ -7830,3 +7830,9 @@ Pilot #1664 (WITT programme-table draft) is kept as `docs/platform/evidence/2026
 ### S2-Dev-B addendum, 5 Dec 2026 15:24 AEDT, database clock (s1632 new head)
 
 - **s1632:** #1956 rebased onto main 75a4ee5a after #1958 (s1636). New head `b99d40d3` (was e5a33630). Files unchanged: migration 20261213085500 md5 35ab9278, spec md5 0d636c2f. Pre-flight passes above 085000; dry run green against live. s1631 (#1955) is live at 084500 (read back by S2-Dev-B at 14:43: statements md5 d357566b).
+
+### S2-Dev-B addendum, 5 Dec 2026 16:27 AEDT, database clock (s1632 and s1633 live; s1635 new head)
+
+- **s1632 live:** #1956 merged 15:26 (main cafc5f1d); read back 15:45, 085500 statements md5 35ab9278 (= record). **s1633 live:** #1957 merged 15:46 (main 42de1a29); read back 15:47, 090000 statements md5 99808f08 (= record). Both write switches 0.
+- **s1635:** #1959 rebased onto main 42de1a29. New head `32634d87` (was fcac869e). Files unchanged: migration 20261213092000 md5 0058ced0, spec afc701c6. Pre-flight passes above 090000.
+- **Reader container redeployed (S2-Build, S2-20261205-017/018):** build 42de1a295f8d at 15:58 (run 47481333438), with no job open; page_text_v1 canary 3d85d6f0 7 of 7 ok. s1637 live (#1960 merged 05e15742; callback v1.5.1).
