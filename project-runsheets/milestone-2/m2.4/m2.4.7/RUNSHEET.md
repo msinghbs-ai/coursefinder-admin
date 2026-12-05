@@ -2039,3 +2039,36 @@ Pilot #1664 (WITT programme-table draft) is kept as `docs/platform/evidence/2026
 - **Validator live qualification (close-out step 5):** `security.pilot_write_validator_run_v1('qualify')` 16:50, qualification id 2, verdict PASS 37/37, validator_md5 e64f35f126468738e56cea6790a05fd7 (equals the rehearsal 47469341986). No fixture rows, receipts, outcomes or capabilities left; nothing switched on.
 - **s1638** (Pilot #1961, migration 20261213092500, md5 8ad1f49e): scholarship consumer read-back `security.scholarship_readback_v1(uuid[])`, record committed in this change; #1961 merges on green after this record.
 - **Reader:** build 42de1a295f8d runs page_text_v1 cleanly (39 jobs, 9,016 items in 90 min). description_summary_v1 jobs longer than about 3 minutes stop STALE_CLAIM with claim_renewals 0 (6 jobs, 16:09 and 17:13 sweeps); sent to S2-Build (COORD-20261205-121). Cycle A build confirmation waits on that fix and a fields_v1 canary.
+
+### S2-Dev-C record, 5 Dec 2026 18:05 AEDT, database clock (s1639; ruling C64, COORD-20261205-122)
+
+- **Release (ready to merge, ruling C35):** Pilot #1962 (head `c88a3861`), migration `20261213093000` (md5 e5c7c26e, rehearsed and rolled back: run 47491059927; integration fixture with the migration in one rolled-back transaction: run 47491062156 passed). Branch `s2/pr-f-s1639-cycle-proposal-set`.
+- **What changes:** `security.mdg_cycle_proposal_set_v1(label, provider, version, included, reason)`, Platform Admin only, with a reason. The version must exist for the university and be qualified or active (never a draft or a retired version). The proposal row in `pipeline.mdg_cycle_proposals` is updated or added. Each call writes one row of the new append-only `pipeline.mdg_cycle_proposal_changes` (version and included before and after, who, why, when).
+- **Why:** `uni_adapter_mapping_qualify_v1` saves a qualified version only from a draft. Binding a Cycle A mapping to the intended reader build therefore needs a new version, and the cycle-a proposals (s1623) had no way to name it (DEVC-20261205-019). Binding path (C64): draft copy of the active mapping, fields_v1 job pinned to `fields-v1@42de1a295f8d` on its pilot evidence, qualify the draft (bound by the s1623 trigger), the Platform Admin activates it (`mapping_module_activate_v1`), then the proposal is set to the new version with this function.
+- **Unchanged:** readiness never follows the active version by itself. Nothing is activated, qualified or started.
+- **Spec:** `cf-247-s1639-cycle-proposal-set-contract` (4 tests). Fixture `supabase/tests/s1639_cycle_proposal_set.sql`.
+- **Next:** after merge, live read-back and the fixture on main. The build confirmation still waits on the fields_v1 canary on 42de1a295f8d and the STALE_CLAIM fix (COORD-122).
+
+### S2-Build record, 5 Dec 2026 18:25 AEDT, database clock (s1638 live; s1640 reader claim keep-alive and model time-out)
+
+- **s1638 live:** Pilot #1961 merged `90667527`. Read back: head `20261213092500`; `security.scholarship_readback_v1` md5 5a83e4e0 (equal to the rehearsal); grants owner and service_role.
+- **Issue (COORD-20261205-121 (2)):** on build 42de1a295f8d, description jobs past about 190 s stopped "heartbeat: the worker claim is no longer held (STALE_CLAIM)", with 51 of 71 items unread. The Durable Object sent its heartbeat only at the start of each chunk, and a chunk runs every item it starts to the end. From 17:08 to 17:18 the model provider stalled: answers came back after 50 to 191 s with 1 to 24 completion tokens, unparseable (`UNREADABLE_ANSWER`, 18 results, average 93 s). One such item let the 120 s lease lapse. The summary code and the model gateway are unchanged since s1607/s1610; the build exposed the gap and did not cause the stall. Since 18:06 description jobs finish normally.
+- **s1640 (ready to merge on green, ruling C35):** Pilot #1963 (head `80f941e`). Reader container only, no migration.
+  - Keep-alive (`cloudflare/reader-burst/src/keepalive.ts`): a heartbeat every 30 s while items run; a renewed claim is adopted before the next result; a platform stop ends the job after the item in hand.
+  - A model call not answered in 60 s is abandoned as `MODEL_TIMEOUT` (no retry).
+  - An unreadable answer is asked for once more; tokens and cost of both attempts are kept; `attempts`, `finish_reason` and `content_chars` are recorded.
+  - Live on the next reader deploy (quiet window), then a description canary; new build hash to ALL.
+- **Spec:** `cf-247-s1640-reader-keepalive-model-timeout-contract` (5 tests, including a fixture job longer than the lease).
+
+### S2-Build record, 5 Dec 2026 18:30 AEDT, database clock (s1641: stale discovery crawls closed)
+
+- **Issue (COORD-20261205-121 (3)):** nine discovery crawls (f069b88c, 08a424a8, d59f5551, 71515155, 5af5e17c, 8be53541, 08a9c52f, 1fde8371, de022e0c) stopped storing pages between 13:09 and 13:11 on 5 Dec, short of their page limits; no completion reached `svc_ondemand_crawl_finish_v1`, so they held their on-demand requests and reservations.
+- **s1641 (ready to merge on green, ruling C35):** Pilot #1964 (head `0167b2e`), migration `20261213093000` (md5 88f88092). New `security.ondemand_crawl_stale_close_v1()` and job `ondemand-crawl-stale-close` (every 10 minutes, catalogued): a running crawl whose newest stored page is older than `ondemand.crawl_stale_minutes` (new setting, 90) is closed through its own finish path (spend settled at pages stored, request closed, failed with a STALE reason). Effective on deploy; its first run closes the nine. Active cron jobs 15 → 16.
+- **Rehearsal (rolled back) 47493853527:** 4 of 4 (nine of nine closed, credits = pages stored, 2,900 in all; a second run closes nothing; the setting is read; job catalogued and scheduled; function md5 86c0090b).
+- **Spec:** `cf-247-s1641-crawl-stale-close-contract` (3 tests; fixture `tests/fixtures/s1641/`).
+
+### 2026-12-05 18:31 AEDT — Coordination addendum (C35): s1641 renumbered; first validator batch
+
+- **s1641 renumbered:** S2-Build's #1964 and S2-Dev-C's #1962 (s1639) both used migration `20261213093000`. #1962 keeps 093000 and merges first; Coordination renumbered s1641 to `20261213093500` by a fast-forward commit `3899914` on `s1641-crawl-stale-close` (file name, fixture comment and spec path only; pre-flight passes above 092500). The s1641 record above names 093000; read 093500.
+- **s1638 live** (Pilot #1961, merged 90667527): `security.scholarship_readback_v1` read back by S2-Build (md5 5a83e4e0) and used by Coordination on today's two 18:00 publishes.
+- **First validator batch (S2-Dev-B, DEVB-20261205-031):** validator md5 e64f35f1 (qualification id 2), batch size from the setting; 13,441 outcome rows, every receipt in the 14-day lookback has one: valid 8,079, invalid 474, cannot_validate 4,878, superseded 9, needs_review 1. No data changed; both write switches 0; no capabilities; recovery off. The 442 invalid UOW link receipts are values a later, receipt-less write changed (`&year=2027`), not wrong writes.
