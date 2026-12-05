@@ -637,3 +637,7 @@ After s1631, no PR is ever raised to change a switch, a limit or a route.
 ## 63. First-write intakes on a sample, and qualification fixes (s1658, 6 Dec 2026; C81)
 
 - `uni_adapter_mapping_qualify_v2` baseline `sample_only` judges first-write intakes on a checked sample, read by the service activation; the qualification page list is stored HTML only; coverage never exceeds 1; a new university run supersedes an open run that fetched nothing. Spec `cf-247-s1658-sample-only-and-fixes-contract`.
+
+## 64. Host list everywhere; bound links in the plan (s1659, 6 Dec 2026; D58)
+
+- Capture, discovery crawl and site map test hosts against `security.provider_hosts_v1`; a run plans each linked course's bound address (on-host, inside the pattern); the gate reports unplanned courses by reason. Spec `cf-247-s1659-hosts-and-bound-links-contract`.
