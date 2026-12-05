@@ -2327,3 +2327,9 @@ Pilot #1664 (WITT programme-table draft) is kept as `docs/platform/evidence/2026
 - **s1658 (ready to merge on green, ruling C35; COORD-196; C81):** Pilot #1984 (head `44226be`), migration `20261213102000` (md5 c2013030). `uni_adapter_mapping_qualify_v2` baseline `sample_only` (first-write intakes on a checked sample of `mapping.qualify_sample_pages` pages; every row ok or ok_calendar; pages with rows ≥ `mapping.activate_min_coverage`), read by `mapping_module_activate_service_v1`; `mapping_qualify_pages_v1` lists stored HTML only; fee_agree for the target year and every coverage capped at 1; a new run supersedes an open run that fetched nothing.
 - **Rehearsal (rolled back) 47543833147:** 5 of 5 (Monash sample_only: 8 rows all ok_calendar, 4 of 6 pages with rows, not passed; Flinders pages all HTML; service reads sample_only and caps coverage; supersede; md5s).
 - **Spec:** `cf-247-s1658-sample-only-and-fixes-contract` (4 tests; fixture `tests/fixtures/s1658/`).
+
+### COORD addendum, 2026-12-06 03:49 AEDT (database clock): first daily cycle admitted, s1658 record
+- The first daily cycle, 44517841, was admitted at 03:30 with C23 passed: 736 of 736 pages read and 53 course revisions acknowledged, with read-back not_showing 0. Since 02:40 the catalogue gained 13 courses with a 2027 fee and 50 with a dated 2027 intake.
+- s1657 is live. The Monash run ec0eb37f mapped /study/ (630 addresses, 305 planned), but the plan gate failed at 290 of 503 linked courses (0.58 against the 0.9 bar). It is sent to S2-Build: the plan should also take each linked course's bound official address.
+- Record committed here: s1658, sample-only intake qualification (C81) and fixes (S2-Build, Pilot #1984). The qualify page set is stored HTML only, fee_agree counts the target year, coverage is capped at 1, and a new run supersedes an open run.
+- C82: a follow-up receipt is judged against the time of the write it cites (S2-Dev-C, s1663).
