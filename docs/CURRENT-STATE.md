@@ -8018,3 +8018,18 @@ Pilot #1664 (WITT programme-table draft) is kept as `docs/platform/evidence/2026
 - C75 (COORD-20261205-184): intakes qualify as admitted ⊆ mapping at 0.95, with 10 mapping-only rows checked against the stored page before activation. Fees stay exact match.
 - Found by S2-Build: the completeness evaluator security.mdg_evaluate_v1 has never run (it shipped on 3 Dec without a job), so 4,246 dirty keys never settled and cycle bursts never deliver. s1652 adds job mdg-evaluate (every 5 minutes), live on deploy.
 - Records committed here: s1651 (cycle per module, renumbered from s1649) and s1652 (completeness evaluator job), both S2-Build. Release numbers from here on: S2-Build s1653–s1659, S2-Dev-C s1660–s1669 (COORD-20261206-185).
+
+### S2-Dev-C record, 6 Dec 2026 00:30 AEDT, database clock (s1660; COORD-20261205-181)
+
+- **Release (ready to merge, ruling C35; merges after S2-Build's s1652 (098500, merged)):** Pilot #1975 (head `e6b683ea`), migration `20261213099000` (md5 ff5c1732; renumbered from s1652 at 098500, COORD-20261206-185). Rehearsal 47524655351 passed and was rolled back. Rolled-back integration test 47524647956 passed (`supabase/tests/s1660_validator_quote_on_page.sql`, md5 96ff66a2). Branch `s2/devc-s1652-aer-quote-check`.
+- **What changes (write validator v7):**
+  - New targets column `quote_proof_actions`. `catalogue.course_entry_requirements` names `aer_policy_row_write` and `d40_entry_row_value_from_quote`.
+  - For those receipts the machine check reads the latest `page_text_v1` reading of the row's own evidence and looks for the row's quote in it, with whitespace and case normalised:
+    - found: passes (`quote_on_stored_page`);
+    - the row has no quote, or there is no page text: cannot_validate;
+    - not found in a truncated text: cannot_validate (`page_text_truncated`);
+    - not found in the whole text: invalid `machine_check_failed` (`quote_not_on_page`).
+  - Every other C58 check is unchanged.
+  - Measured before release: all 977 AER receipt rows' quotes are found on their own evidence pages (6 pages).
+- **Validator state:** v6 (s1649) has been live since 23:40, with qualification 9 (39/39, md5 5e226422, after validator.revalidate_hours 24 → 1, event 97083). s1660 changes the md5, so the standing jobs pause (R5) until the post-deploy qualification run passes. Write switches stay 0.
+- **Test:** `cf-247-s1660-validator-v7-quote-on-page-contract` (4 tests).
