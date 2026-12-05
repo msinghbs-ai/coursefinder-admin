@@ -565,3 +565,7 @@ After s1631, no PR is ever raised to change a switch, a limit or a route.
 
 - A reader submission is never lost to a busy moment. Submit keeps its dispatch in `pipeline.reader_dispatch_queue`; `security.reader_dispatch_tick_v1` (job `reader-dispatch`, every minute, and straight after each submit) sends queued dispatches oldest first while reader slots are free, at most `batch.reader_dispatch` a run; re-sends after `reader.dispatch_wait_seconds`; leaves one for a person after `reader.dispatch_max_attempts`. The kill switch makes work wait, not refused.
 - `security.reader_job_open_v2` answers `queued` (`HELD:NO_SLOT`) and writes nothing when no slot is free. `public.svc_reader_job_heartbeat_v1` writes `stopped_reason` when it stops a job. Spec `cf-247-s1636-reader-dispatch-queue-contract`.
+
+## 45. Reader callback error codes (s1637, 5 Dec 2026; COORD-20261205-106 (1))
+
+- `ondemand-reader-callback` v1.5.1: a database error on results, heartbeat or finish is logged (code, job, message, hint) and answered 500 with the fixed database code only. Spec `cf-247-s1637-callback-error-codes-contract`.
