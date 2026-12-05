@@ -8080,3 +8080,31 @@ Pilot #1664 (WITT programme-table draft) is kept as `docs/platform/evidence/2026
 - Record committed here: s1661, write validator v8 (S2-Dev-C, Pilot #1978, migration 20261213099700). A receipt that a later receipt corrects is judged with the correction applied, and a receipt's source may come from its own after.source_id when that source is registered. This clears the false invalids on the English and AER rows.
 - C78 done: 95 Canberra courses now have the 2027 page as their primary link (FIB-026, receipts from event 97399).
 - C79 (ECU fee year): an official site page on the university's own domain that states which year the course pages' displayed fee is for (ECU international hub: "Semester 1, 2027", "estimated first year indicative fee") is year context for those pages. It is stored with its sha256 and quoted in each receipt. The 2026 rows that came from the same unlabelled figure are superseded in the same step.
+
+### S2-Dev-C record, 6 Dec 2026 02:00 AEDT, database clock (s1662; validator lane, COORD-20261205-169)
+
+- **Release (ready to merge, ruling C35):** Pilot #1981 (head `ad8484d1`), migration `20261213100200` (md5 41eda7ab). Rehearsal 47533326527 passed and was rolled back. Rolled-back integration test 47533321093 passed (`supabase/tests/s1662_validator_recheck_readback.sql`, md5 f39fd999). Branch `s2/devc-s1662-recheck-readback`.
+- **Why:**
+  - The recheck kind of `security.pilot_write_validator_run_v1` (s1621) called the validator with the consumer read-back turned off. So every course receipt came back deferred and wrote no outcome, but was counted as validated.
+  - The first recheck runs (6 Dec 01:54, runs 160 to 162) each validated 200, wrote 0 outcomes and were marked unreconciled.
+  - The same 200 invalid receipts were picked every hour, so the corrected receipts (s1661) were never re-judged.
+- **What changes:**
+  - A recheck reads back while `validator.consumer_readbacks_per_run` (the batch's budget) lasts.
+  - A deferred answer counts as deferred, not validated, and the recheck result reports it.
+  - Reconciliation (R4) is unchanged.
+  - `run_v1` is outside the validator md5, so qualification 15 still counts. Recover is unchanged; write switches stay 0.
+- **Validator state:** s1661 (v8) has been live since 01:45, with qualification 15 (41/41, md5 40e47702).
+- **Test:** `cf-247-s1662-validator-recheck-readback-contract` (4 tests).
+
+### S2-Build record, 6 Dec 2026 01:54 AEDT, database clock (s1654 live; s1655 site map answer fix)
+
+- **s1654 live:** #1979 merged; four tables; `ondemand_site_map_v1` a0a8ae03, `svc_ondemand_site_map_store_v1` 9e1d09b3, `university_run_start_v1` cfb795d1, `lessons_hold_tick_v1` 8b0afd3b; cron `lessons-hold` active.
+- **Evaluator (s1652):** dirty completeness keys 0 at 01:51; burst 699656d1 143 delivered, 404 pending (ready: work for the next read), 394 held; 4bbd83c0 53 delivered, 245 pending (ready). Both hand over at max_until.
+- **Fault in s1654 (COORD-20261206-191):** run ec0eb37f (Monash) stayed 'mapping': Firecrawl's map succeeded at 01:38:08, but the store was cancelled by the statement time-out at 01:38:16 (the plan matched every address against every course by regular expression), so the edge answered 422 and map baaa624a stayed 'starting' with its credit reserved.
+- **s1655 (ready to merge on green, ruling C35):** Pilot #1980 (head `b855cc4`), migration `20261213100500` (md5 903eced5). The store plans by equality joins (path tokens against course codes, path segments against exact title slugs); `ondemand_site_map_v1` closes a map with no answer after `site_map.stale_minutes` (10) as failed STALE (credit settled, run failed) before a new one. Rehearsal 47533010980: 3 of 3 (stale map closed; 4,589 addresses stored in 412 ms with 586 course pages by code, one by slug, a fee list and a calendar). Re-drive: a new Monash run after merge closes baaa624a and maps again (one credit).
+- **Spec:** `cf-247-s1655-site-map-answer-fix-contract` (4 tests; fixture `tests/fixtures/s1655/`).
+
+### COORD addendum, 2026-12-06 02:10 AEDT (database clock): s1661 live, Monash and QUT on, first daily cycle held
+- s1661 (validator v8) is live. Records committed here: s1662, the validator recheck reads back (S2-Dev-C, Pilot #1981, migration 20261213100200), and s1655, the site map answer fix (S2-Build, Pilot #1980, migration 20261213100500). The register totals are recomputed for both (1409 / 6110 / 5975).
+- D56 activations: Monash v7 fees (288/0) and intakes (95.3% admitted subset, sample 10/10). QUT v4 fees (159/0). QUT intakes are held until QUT's official 2027 calendar is registered: v4 dates its months from live intake rows, not from a calendar (Rule B).
+- The first daily cycle, 60b9f9e6 at 02:00, was refused at start: "a burst of this domain and country is draining" (cycle 55b5cb89's bursts, which end at 02:59). It is marked started for the day, so it will not retry. Coordination starts a cycle for the same universities as the service once the bursts end. S2-Build will make a refused start retry rather than count as the day's run.
