@@ -653,3 +653,7 @@ After s1631, no PR is ever raised to change a switch, a limit or a route.
 ## 67. Requalification kept; Layer 1 lifecycle list; intake block; refusal reason (s1672, 6 Dec 2026; C86)
 
 - `pipeline.mapping_module_qualifications` keeps a requalified version's module passes for the activation service; `security.layer1_course_lifecycle_list_v1` leaves listed courses out of the run gate and shows them in the Layer 1 read; sample_only coverage over pages matching `intake_block_re`; a refused capture always names its reason. Spec `cf-247-s1672-requal-lifecycle-block-refusal-contract`.
+
+## 68. page_scripts; lifecycle withdrawal (s1673, 6 Dec 2026; D58, C86)
+
+- `security.page_scripts_read_v1` lists a stored page's script src values and inline-script URL strings through edge `ondemand-crawl` action scripts (storage only, no fetch), kept in `pipeline.page_script_reads`; `course_lifecycle_proposal_withdrawn` closes a lifecycle proposal. Spec `cf-247-s1673-page-scripts-withdrawn-contract`.
