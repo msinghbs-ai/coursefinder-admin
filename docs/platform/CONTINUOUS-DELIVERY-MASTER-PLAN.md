@@ -534,6 +534,8 @@ Not an S3 route: **descriptions**. Provider and course descriptions are written 
 
 - 5 Dec 2026 18:30 AEDT (database clock), S2-Build: s1641 stale discovery crawl closer (closes FI's nine stuck crawls), Pilot #1964.
 - 5 Dec 2026 20:42 AEDT (database clock), S2-Build: reader 8a2ea87ea80b deployed (s1640), s1641 live; s1643 dispatch signs in batches before opening (7 missing items, open-and-die jobs), Pilot #1966.
+
+- 5 Dec 2026 20:50 AEDT (database clock), S2-Build: s1644 daily scheduled cycle job (D55, off until switched on), Pilot #1967.
 - 5 Dec 2026 06:55 AEDT (database clock), S2-Dev-B: s1622 (service identities behind C25, rulings C45 and D43; hashed-token capabilities, C25 gate in the service entry, shipped off with no token and no grant) built and rehearsed with s1620 and s1621 (migration md5 7d68a181, self-test 24/24), Pilot #1946 held for this record (C35), after #1943 and #1944.
 - 5 Dec 2026 06:55 AEDT (database clock), S2-Dev-B: s1621 (validator recovery and qualification harness; R1 to R5, 23 rolled-back fixture cases, rolled-back concurrency tests; qualification bound to the validator build and settings, C45) built and rehearsed with s1620 (migration md5 6359be51), Pilot #1944 held for this record (C35), after #1943.
 - 5 Dec 2026 06:05 AEDT (database clock), S2-Dev-B: s1620 (validator outcomes for pilot write receipts; five states, append-only, read-only validation; routes on the stable action code) built and rehearsed on 2,571 receipts (migration md5 ff5b2ef6), Pilot #1943 held for this record (C35), for 077000 and 078000, and for the plan §2/§3 check.

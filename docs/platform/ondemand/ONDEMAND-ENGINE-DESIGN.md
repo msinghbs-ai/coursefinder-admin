@@ -585,3 +585,7 @@ After s1631, no PR is ever raised to change a switch, a limit or a route.
 ## 49. Dispatch signs before it opens (s1643, 5 Dec 2026; COORD-20261205-147 (2))
 
 - `ondemand-reader-callback` v1.5.2 signs every item's object in batches of 200 (one retry each) before the job opens; nothing signed opens nothing (`SIGN_FAILED`); an unsigned item is logged and counted, never dropped silently. Spec `cf-247-s1643-dispatch-signing-contract`.
+
+## 50. Daily scheduled cycle (s1644, 5 Dec 2026; D55)
+
+- Job `mdg-daily-cycle` (every 15 minutes) with `mdg.daily_cycle_on`: one controller cycle a day at `mdg.daily_cycle_hour` (Melbourne) over every university with an active mapping in no open cycle, pinned to `cycle.intended_reader_build`; admitted and stepped through the controller's functions; each state change reported to COORD (C23). Off by default. Spec `cf-247-s1644-daily-scheduled-cycle-contract`.

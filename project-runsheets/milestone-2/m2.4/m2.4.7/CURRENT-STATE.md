@@ -2088,3 +2088,12 @@ Pilot #1664 (WITT programme-table draft) is kept as `docs/platform/evidence/2026
 - **Cause (COORD-20261205-147 (2)):** seven fields_v1 items missing on 8a2ea87ea80b (c0838bf9 4 of 311, e51d25c3 2 of 242, 64743389 1 of 427). The gateway signed one object at a time and skipped any it could not sign; the dispatch answers show 307, 240 and 426 sent. The same per-item loop ran the 1,168- and 1,351-item dispatches of 16:51 out of compute (`WORKER_RESOURCE_LIMIT`) after the jobs opened (75979f3d, 0ff7f6fe: open with no worker; FI stops them).
 - **s1643 (ready to merge on green, ruling C35):** Pilot #1966 (head `035a093`). Edge function `ondemand-reader-callback` v1.5.2: `sign.ts` signs in batches of 200 with one retry per path, **before** the job opens; nothing signed opens nothing (`SIGN_FAILED`, the dispatch queue resends); an unsigned item is logged and counted, recorded missing by finish. No migration; the container is unchanged.
 - **Spec:** `cf-247-s1643-dispatch-signing-contract` (4 tests). `s1637` accepts v1.5.x; `s1574` checks the batch signing.
+
+### S2-Build record, 5 Dec 2026 20:50 AEDT, database clock (s1644 daily scheduled cycle)
+
+- **s1644 (ready to merge on green, ruling C35; D55, COORD-20261205-150 (1)):** Pilot #1967 (head `42b22ad`), migration `20261213094000` (md5 a466a794). Off until Coordination switches it on (`mdg.daily_cycle_on` = 0).
+  - `security.mdg_daily_cycle_due_v1()` (read-only): switch on, Melbourne hour at or past `mdg.daily_cycle_hour` (2), no daily cycle yet today, a 12-hex `cycle.intended_reader_build`; candidates are every university with fees and intakes active at one version in no open cycle, largest first, at most `mdg.daily_cycle_max_universities` (60).
+  - `security.mdg_daily_cycle_tick_v1()`, job `mdg-daily-cycle` every 15 minutes (catalogued): admits and steps the daily cycles through the controller's own functions (C23 stop rules), starts the day's cycle when due (pinned `fields-v1@<intended build>`), and posts each state change to COORD (C23, from CYCLE). A refused start is recorded as an ended cycle with stop START_REFUSED, not retried that day.
+  - Active cron jobs 16 → 17.
+- **Rehearsal (rolled back) 47505865832:** 6 of 6, with no cycle started, admitted or stepped (off by default with the five active-mapping universities as candidates; off tick does nothing; due from the hour; once a day; one C23 relay per state; job catalogued). md5 due 40e2830e, tick 9afed917.
+- **Spec:** `cf-247-s1644-daily-scheduled-cycle-contract` (4 tests; fixture `tests/fixtures/s1644/`).
