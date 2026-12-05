@@ -593,3 +593,7 @@ After s1631, no PR is ever raised to change a switch, a limit or a route.
 ## 51. Mapping qualification against admitted values (s1645, 5 Dec 2026; FIB-015)
 
 - `security.uni_adapter_mapping_qualify_v2(…, 'admitted')` qualifies a draft against the course's admitted values written from each page (created before the version, outside any cycle of the university; intakes only while no cycle has been admitted); `'pilot'` is the original comparison. `security.mapping_qualify_pages_v1` lists the usable pages. Spec `cf-247-s1645-qualify-against-admitted-contract`.
+
+## 52. Teaching periods on both sides of the intake comparison (s1646, 5 Dec 2026)
+
+- With declared teaching periods, qualification filters the mapping's intakes and the pilot's or baseline's intakes by the same periods. Spec `cf-247-s1646-qualify-periods-both-sides-contract`.
