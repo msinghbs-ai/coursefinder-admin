@@ -521,3 +521,8 @@ Spec `cf-247-s1603-readers-item6-contract`. Ships with the next container build 
 ## 40. Page text reader (s1628, 5 Dec 2026; COORD-20261205-067)
 
 - Route `page_text_v1` (container `/page-text-v1`, module `page-text.ts`), no AI: for any stored page, the prepared text (capped by `page_text.max_chars`, full length reported), title, h1 to h3 headings, same-host links with anchor text (at most 500, total reported) and printed CRICOS codes; HTML through page-meta-v1's readers, markdown captures read for `#` headings and `[text](address)` links. Submit accepts any stored evidence. Spec `cf-247-s1628-page-text-route-contract`.
+
+## 41. Discovery crawl page limit (s1629, 5 Dec 2026; COORD-20261205-067 (2b))
+
+- `security.ondemand_discovery_crawl_v2(p_provider, p_root_url, p_include_paths, p_reason, p_via, p_page_limit)`: a discovery crawl with an optional page limit, from 1 to the pipeline setting `ondemand.crawl_page_limit_max` (1000). The given limit is the crawl's page limit, credit cap, spend reservation and dispatch limit; the result says `limit_source` (`argument` or `default`). Without one, the limit is the D24 limit (the first-crawl limit for a university with no active course, otherwise active courses × `ondemand.crawl_limit_factor`). Used for the C57 page-limited tests.
+- `security.ondemand_discovery_crawl_v1` (five arguments) is unchanged for its callers and runs v2 with no limit. Spec `cf-247-s1629-discovery-crawl-page-limit-contract`.
