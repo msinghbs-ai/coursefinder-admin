@@ -7945,3 +7945,16 @@ Pilot #1664 (WITT programme-table draft) is kept as `docs/platform/evidence/2026
 - **Spec:** `cf-247-s1642-validator-standing-batch-contract` (4 tests).
 - **Test register:** this change also adds the four Dev-B specs earlier records left out: s1631, s1632, s1633 and s1635 (rows from `node scripts/test-register.mjs` on main plus #1965). Totals are now 1396 / 6057 / 5922.
 - **Next:** the validator v6 rules (C70) follow as a separate release with a new qualification.
+
+### S2-Build record, 5 Dec 2026 21:58 AEDT, database clock (s1645 live; s1646 teaching periods on both sides)
+
+- **s1645 live:** Pilot #1968 merged `a975e11e`. Read back: `uni_adapter_mapping_qualify_v1` 12c22217, `_v2` 32d73687, `mapping_qualify_pages_v1` b56b4f1f (as rehearsed); UTas 96 usable pages.
+- **s1646 (ready to merge on green, ruling C35; COORD-20261205-165 (2), DEVC-20261205-030):** Pilot #1969 (head `ef9f04d`), migration `20261213095500` (md5 8b96de24; pre-check v2 32d73687). When a mapping declares its teaching periods, the mapping side of the intake comparison is now filtered by the same periods as the pilot or baseline side (months for month comparisons, period names for label comparisons); two exact replacements. Without declared periods both sides compare whole sets.
+- **Rehearsal (rolled back) 47511792570:** 3 of 3. Adelaide v5 on job 90bbabab: intakes 41/220 before, 208/220 after (94.5%), fees 201/210, passes; a mapping without periods unchanged; v2 md5 after 858b6ab3. Dev-C re-runs Adelaide once live.
+- **Spec:** `cf-247-s1646-qualify-periods-both-sides-contract` (3 tests; fixture `tests/fixtures/s1646/`).
+
+### S2-Build record, 5 Dec 2026 22:03 AEDT, database clock (s1647 page capture challenge markers and refusal reasons)
+
+- **Issue (COORD-20261205-165 (3)):** four JCU page captures (70cd8230, 3c632aeb, 9d1c18b0, dfed758d) failed with pages_refused 1 and no reason. Firecrawl read every page (HTTP 200, outcome read); edge `ondemand-crawl` refused each as `FIRECRAWL_NOT_READABLE_200`, most likely because its challenge pattern matched the word captcha on ordinary pages with a reCAPTCHA form; its failure path recorded no reason.
+- **s1647 (ready to merge on green, ruling C35):** Pilot #1970 (head `5b02c2b`), migration `20261213096000` (md5 163bc7f2). Edge `ondemand-crawl` v1.2.0: `page.ts` `challengeMarker` (a challenge title always; a platform or captcha marker only on a page with under 1,500 characters of visible text); reasons name what failed (direct first). New `public.svc_ondemand_crawl_reason_v1` keeps the first refusal reason on the crawl. A challenge is still refused, never bypassed. `fee-schedule-etl` carries the same broad pattern (follow-up).
+- **Rehearsal (rolled back) 47512201605:** 2 of 2. **Spec:** `cf-247-s1647-capture-challenge-reason-contract` (3 tests); `s1614` accepts v1.x.
