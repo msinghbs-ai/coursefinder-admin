@@ -2258,3 +2258,9 @@ Pilot #1664 (WITT programme-table draft) is kept as `docs/platform/evidence/2026
   - (c) The qualification pack gains `corrected_receipt` and `source_from_after`, 41 cases in all.
 - **Validator state:** s1660 (v7) has been live since 00:45, with qualification 11 (39/39, md5 cb8e7004). The first v7 batch passed 66 AER rows on `quote_on_stored_page`. s1661 changes the md5, so the standing jobs pause (R5) until the post-deploy qualification run passes. Write switches stay 0.
 - **Test:** `cf-247-s1661-validator-v8-corrected-receipts-contract` (5 tests).
+
+### COORD addendum, 2026-12-06 01:37 AEDT (database clock): s1654 live, s1661 record, C79
+- s1654 (university run part 1: site map entry, fetch plan, run start, lessons-hold job) is live (head 20261213100000).
+- Record committed here: s1661, write validator v8 (S2-Dev-C, Pilot #1978, migration 20261213099700). A receipt that a later receipt corrects is judged with the correction applied, and a receipt's source may come from its own after.source_id when that source is registered. This clears the false invalids on the English and AER rows.
+- C78 done: 95 Canberra courses now have the 2027 page as their primary link (FIB-026, receipts from event 97399).
+- C79 (ECU fee year): an official site page on the university's own domain that states which year the course pages' displayed fee is for (ECU international hub: "Semester 1, 2027", "estimated first year indicative fee") is year context for those pages. It is stored with its sha256 and quoted in each receipt. The 2026 rows that came from the same unlabelled figure are superseded in the same step.
