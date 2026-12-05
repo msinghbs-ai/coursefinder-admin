@@ -629,3 +629,7 @@ After s1631, no PR is ever raised to change a switch, a limit or a route.
 ## 61. Each module qualifies on its own (s1656, 6 Dec 2026; C44, C77)
 
 - `uni_adapter_mapping_qualify_v2` lists `modules_passed` and saves a draft when either module passes; fees compare by basis (total = annual × full-time years; below one year annual and total are the whole-course fee). The service activation refuses MODULE_NOT_PASSED. `security.provider_extra_domain_service_v1` is Coordination's extra-domain path. Spec `cf-247-s1656-per-module-qualify-contract`.
+
+## 62. The run maps deep enough (s1657, 6 Dec 2026)
+
+- A run maps every host of the university and the website's course area from the active mapping (`security.ondemand_site_map_v2`); the plan matches the university's own code learned from the bound page address and keeps course pages inside the mapping's pattern; `security.university_run_plan_gate_v1` plans the run only at `university_run.min_plan_coverage` of the linked courses. Spec `cf-247-s1657-run-map-depth-contract`.
