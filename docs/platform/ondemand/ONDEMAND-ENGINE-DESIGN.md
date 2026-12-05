@@ -645,3 +645,7 @@ After s1631, no PR is ever raised to change a switch, a limit or a route.
 ## 65. Duration fees find the course; pattern pages; page_label (s1670, 6 Dec 2026)
 
 - `uni_adapter_mapping_qualify_v2` carries each page's course for the duration-aware fee compare; sample_only reads on-demand captures; `security.mapping_qualify_pages_v2` gives a new view's qualification pages; the mapping checker accepts year_context page_label (C84). Spec `cf-247-s1670-duration-fees-pattern-pages-contract`.
+
+## 66. An admitted cycle's bursts settle their clean members (s1671, 6 Dec 2026)
+
+- Once a cycle is admitted, its step hands over burst members whose completeness rows are clean and evaluated since their start (unchanged or ready), so the bursts end drained instead of waiting for max_until. Spec `cf-247-s1671-burst-settle-clean-contract`.
