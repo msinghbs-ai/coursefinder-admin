@@ -573,3 +573,7 @@ After s1631, no PR is ever raised to change a switch, a limit or a route.
 ## 46. Scholarship consumer read-back (s1638, 5 Dec 2026; ruling C61)
 
 - `security.scholarship_readback_v1(uuid[])`: Website v2 stored item against the live builder, Website v3 live read, Zoho v3 top five over the courses that list each scholarship. Read-only. Spec `cf-247-s1638-scholarship-readback-contract`.
+
+## 47. Reader claim keep-alive and model time-out (s1640, 5 Dec 2026; COORD-20261205-121 (2))
+
+- The reader's Durable Object sends a heartbeat every 30 s while items run (`keepalive.ts`), adopts a renewed claim before the next result, and ends the job after the item in hand when the platform asks for a stop. Model calls are abandoned after 60 s (`MODEL_TIMEOUT`); an unreadable answer is asked for once more. Spec `cf-247-s1640-reader-keepalive-model-timeout-contract`.

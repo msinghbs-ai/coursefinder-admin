@@ -2048,3 +2048,14 @@ Pilot #1664 (WITT programme-table draft) is kept as `docs/platform/evidence/2026
 - **Unchanged:** readiness never follows the active version by itself. Nothing is activated, qualified or started.
 - **Spec:** `cf-247-s1639-cycle-proposal-set-contract` (4 tests). Fixture `supabase/tests/s1639_cycle_proposal_set.sql`.
 - **Next:** after merge, live read-back and the fixture on main. The build confirmation still waits on the fields_v1 canary on 42de1a295f8d and the STALE_CLAIM fix (COORD-122).
+
+### S2-Build record, 5 Dec 2026 18:25 AEDT, database clock (s1638 live; s1640 reader claim keep-alive and model time-out)
+
+- **s1638 live:** Pilot #1961 merged `90667527`. Read back: head `20261213092500`; `security.scholarship_readback_v1` md5 5a83e4e0 (equal to the rehearsal); grants owner and service_role.
+- **Issue (COORD-20261205-121 (2)):** on build 42de1a295f8d, description jobs past about 190 s stopped "heartbeat: the worker claim is no longer held (STALE_CLAIM)", with 51 of 71 items unread. The Durable Object sent its heartbeat only at the start of each chunk, and a chunk runs every item it starts to the end. From 17:08 to 17:18 the model provider stalled: answers came back after 50 to 191 s with 1 to 24 completion tokens, unparseable (`UNREADABLE_ANSWER`, 18 results, average 93 s). One such item let the 120 s lease lapse. The summary code and the model gateway are unchanged since s1607/s1610; the build exposed the gap and did not cause the stall. Since 18:06 description jobs finish normally.
+- **s1640 (ready to merge on green, ruling C35):** Pilot #1963 (head `80f941e`). Reader container only, no migration.
+  - Keep-alive (`cloudflare/reader-burst/src/keepalive.ts`): a heartbeat every 30 s while items run; a renewed claim is adopted before the next result; a platform stop ends the job after the item in hand.
+  - A model call not answered in 60 s is abandoned as `MODEL_TIMEOUT` (no retry).
+  - An unreadable answer is asked for once more; tokens and cost of both attempts are kept; `attempts`, `finish_reason` and `content_chars` are recorded.
+  - Live on the next reader deploy (quiet window), then a description canary; new build hash to ALL.
+- **Spec:** `cf-247-s1640-reader-keepalive-model-timeout-contract` (5 tests, including a fixture job longer than the lease).
