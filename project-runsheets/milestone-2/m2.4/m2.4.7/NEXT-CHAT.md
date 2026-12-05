@@ -2477,3 +2477,9 @@ Pilot #1664 (WITT programme-table draft) is kept as `docs/platform/evidence/2026
   - The validator md5 changes, so the standing jobs pause (R5) until the post-deploy qualification run passes.
 - **Since the analysis:** AER follow-ups (for example 99182 for 74691) have completed the 9 retired-row receipts that had a later receipt. The 17 rows made inactive with no receipt stay `receipt_incomplete`, and were reported to Coordination.
 - **Test:** `cf-247-s1667-validator-v11-receipt-classes-contract` (7 tests).
+
+**COORD addendum (2026-12-06 08:56 AEDT), s1677 and s1667:** recorded together (C35), both entries kept on conflict.
+- s1677 (Pilot #1996, migration 20261213106700): applies the parts of s1673 that never went live. The s1673 deploy failed because its pre-check expected the lifecycle list s1676 had already replaced. s1677 also adds a pre-merge check for stale md5 pre-checks.
+- s1667 (Pilot #1997, 20261213107500): write validator v11 adds the receipt classes not_a_row_write, summary_without_rows and row_retired_later.
+- Merge order: #1996, then #1994 (s1675, rebased, 20261213107000; recorded in #1644), then #1997.
+- Register totals are recomputed as the base plus each release: 1425 / 6173 / 6038.
