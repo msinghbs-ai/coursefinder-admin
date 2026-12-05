@@ -613,3 +613,7 @@ After s1631, no PR is ever raised to change a switch, a limit or a route.
 ## 57. The completeness evaluator runs on a schedule (s1652, 5 Dec 2026)
 
 - Job `mdg-evaluate` (every 5 minutes, `batch.mdg_evaluate`) runs `security.mdg_evaluate_tick_v1`: settles dirty completeness keys of fees and intakes and steps every admitted controller cycle, so burst keys deliver or hand over at their limit. Spec `cf-247-s1652-mdg-evaluate-job-contract`.
+
+## 58. Intakes qualify as admitted ⊆ mapping (s1653, 6 Dec 2026; C75)
+
+- `uni_adapter_mapping_qualify_v2` baseline `admitted_subset`: the share of admitted intake rows the mapping reads with the same start date, plus a checked sample of mapping-only rows against the stored page text (`mapping.qualify_subset_sample`); `mapping_module_activate_service_v1` reads it and refuses on a failed or pending sample. Spec `cf-247-s1653-qualify-admitted-subset-contract`.

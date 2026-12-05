@@ -8039,3 +8039,15 @@ Pilot #1664 (WITT programme-table draft) is kept as `docs/platform/evidence/2026
 - mdg.daily_cycle_on 0 → 1 (event 97084). The first daily cycle starts at 02:00 Melbourne over the modules on 8a2ea87ea80b: Sydney v8, Adelaide fees v6, Macquarie intakes v7, Curtin fees v4 (UTas fees v5 from now). ANU is excluded (not bound).
 - UTas v5 fees activated (91/0, coverage 94.8%; FIB-022). UTas intakes were refused at 94.7%. They are expected to pass under C75 once s1653 ships.
 - Record committed here: s1660 validator v7 (AER quote on the stored page), S2-Dev-C, Pilot #1975, renumbered from its clashing s1652.
+
+### S2-Build record, 6 Dec 2026 00:38 AEDT, database clock (s1651, s1652 live; s1653 admitted-subset intake qualification, C75)
+
+- **s1651 live:** #1973 merged; `mdg_cycle_start_v1` 7724765b, `mdg_cycle_admit_v1` d253da6f, `mdg_daily_cycle_due_v1` 789bed67, `mdg_cycle_module_plan_v1` ae6b77be; column `mdg_cycles.job_domains`.
+- **s1652 live:** #1976 merged; `mdg_evaluate_tick_v1` 1419f7ee; job `mdg-evaluate` running every 5 minutes: dirty completeness keys 4,246 → 2,646 by 00:38; cycle 55b5cb89's bursts now delivering (fees 119 delivered, 428 pending; intakes 53 delivered, 245 pending).
+- **s1653 (ready to merge on green, ruling C35; C75, COORD-20261205-184):** Pilot #1977 (head `0477b5e`), migration `20261213099500` (md5 4cec68d4). `uni_adapter_mapping_qualify_v2` baseline `admitted_subset`: intakes by start date (admitted rows read by the mapping with the same date ÷ admitted rows), mapping-only rows sampled (`mapping.qualify_subset_sample`, 10) and checked against the stored page text (verdicts ok, ok_calendar, quote_not_on_page, date_not_in_quote, no_page_text); fees exact; saved under against_admitted with baseline admitted_subset. `mapping_module_activate_service_v1` reads the subset figures for intakes and refuses SAMPLE_PENDING or SAMPLE_CHECK_FAILED.
+- **Rehearsal (rolled back) 47525968834:** 5 of 5. Monash v5 job 6a7ba7b0: 364 of 385 admitted rows matched (0.9455), 88 mapping-only; sample 1 ok_calendar, 9 no_page_text (a page_text_v1 job over those pages settles them).
+- **Spec:** `cf-247-s1653-qualify-admitted-subset-contract` (4 tests; fixture `tests/fixtures/s1653/`).
+
+### COORD addendum, 2026-12-06 00:59 AEDT (database clock): s1653 record, C77, C78
+- s1660 (validator v7) is live (head 20261213099000). Record committed here: s1653, admitted-subset intake qualification (C75), S2-Build, Pilot #1977. It merges before S2-Dev-C's s1661 (#1978), which takes the next migration version (third clash, COORD-20261206-187).
+- C77: for a course shorter than one full-time year whose page "annual" amount equals the CRICOS whole-course total, the amount is the whole-course fee (basis total). C78: Canberra 2027 links become the primary where the 2027 page prints the course's own code. The old-year or redirecting links are set inactive with receipts; the 3 Nov batch had no receipt and does not bind.
