@@ -8316,3 +8316,10 @@ Pilot #1664 (WITT programme-table draft) is kept as `docs/platform/evidence/2026
 - Design document: `docs/platform/2026-12-06-globaled-engine-d61-d62.md`. S2-Build's engine design is due about 11:30. s1674 (the D60 reader build) and the English and entry code are held until they fit D61.
 - The flow page "StudySearch v7.2 flow" is at version 3.0 and is updated each hour.
 - 17 of 53 universities are on automated admission, with 29 modules.
+
+**COORD addendum (2026-12-06 10:41 AEDT), D63 "Self-piloting engine" (Platform Admin 10:39):**
+- When configuration or readers can't solve something, the engine opens a gap row.
+- An AI plan follows: what is needed, the steps, the cost, the time and the acceptance criteria.
+- The Platform Admin approves it as a job. It then runs as an engine pilot in a sandbox, and its output is adopted as spec or rule rows through the D56 gate.
+- Data-gap inbox reports, freshness-driven refresh and intelligence jobs feed it.
+- Design: section 7 of `docs/platform/2026-12-06-globaled-engine-d61-d62.md`. The flow page is at version 3.2.
