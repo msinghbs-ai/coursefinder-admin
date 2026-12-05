@@ -605,3 +605,11 @@ After s1631, no PR is ever raised to change a switch, a limit or a route.
 ## 54. Service activation of a mapping module (s1648, 5 Dec 2026; D56)
 
 - `security.mapping_module_activate_service_v1` lets Coordination activate one module (fees or intakes) that qualified on the confirmed build at `mapping.activate_min_agree` and `mapping.activate_min_coverage`; logged as coordination with the figures; legacy adapter off for the field. Spec `cf-247-s1648-mapping-activate-service-contract`.
+
+## 56. The cycle runs each active module on its own (s1651, 5 Dec 2026; renumbered from s1649)
+
+- `security.mdg_cycle_module_plan_v1` gives the modules a university runs; with a build named, only versions bound to it after its confirmation (D53). The cycle start runs a burst per module and groups reader jobs both / fees / intakes (`mdg_cycles.job_domains`); the admit takes from each job only its module; the daily candidates use the plan on `cycle.intended_reader_build`. Spec `cf-247-s1651-cycle-per-module-contract`.
+
+## 57. The completeness evaluator runs on a schedule (s1652, 5 Dec 2026)
+
+- Job `mdg-evaluate` (every 5 minutes, `batch.mdg_evaluate`) runs `security.mdg_evaluate_tick_v1`: settles dirty completeness keys of fees and intakes and steps every admitted controller cycle, so burst keys deliver or hand over at their limit. Spec `cf-247-s1652-mdg-evaluate-job-contract`.
