@@ -2493,3 +2493,7 @@ Pilot #1664 (WITT programme-table draft) is kept as `docs/platform/evidence/2026
 - **Spec:** `cf-247-s1678-api-source-cookie-capture-contract` (4 tests; fixture `tests/fixtures/s1678/`); s1614 and s1675 specs' redirect-host line follows the shared `ownHost` test (guards unchanged).
 
 **COORD addendum (2026-12-06 10:20 AEDT), s1678:** recorded before Pilot #1998 merges (migration 20261213108500, edge ondemand-crawl v1.6.0) (C35). It adds university API sources read by GET with a Cookie header, on provider hosts only and direct reads only, and registers Carleton. s1675 is live (head 20261213108000) and the Monash run passed its plan gate (0.911). The university run has no fetch, read or admit stage yet; that is BUILD's top item (COORD-220). S4-SCH and S4-DESC have restarted in new chats. Register totals 1426 / 6177 / 6042.
+
+**COORD addendum (2026-12-06 10:32 AEDT), D61 and D62 (Platform Admin 10:26 and 10:31):**
+- D61: the engine is built once, and everything else is configuration. Workflows, readers (a module list plus mapping specs), schedules and country onboarding are held as rows. Scale and speed are set through the toolset. Releases are for engine capabilities and faults only.
+- D62: the platform is to be self-sufficient, resilient and self-improving. The mechanisms are dead-man rows, one reconciler, a deploy verifier, rule promotion, a drift canary and a recipe library. The measures start from today: engine share of writes is about 19
