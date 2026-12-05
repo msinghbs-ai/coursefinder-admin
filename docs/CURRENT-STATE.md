@@ -8323,3 +8323,23 @@ Pilot #1664 (WITT programme-table draft) is kept as `docs/platform/evidence/2026
 - The Platform Admin approves it as a job. It then runs as an engine pilot in a sandbox, and its output is adopted as spec or rule rows through the D56 gate.
 - Data-gap inbox reports, freshness-driven refresh and intelligence jobs feed it.
 - Design: section 7 of `docs/platform/2026-12-06-globaled-engine-d61-d62.md`. The flow page is at version 3.2.
+
+### S2-Dev-C record, 6 Dec 2026 10:45 AEDT, database clock (s1668; validator lane)
+
+- **Release (ready to merge, ruling C35; COORD-20261206-219 option (b), live on deploy):** Pilot #1999 (head `72f6bca1`), migration `20261213109500` (md5 e8585068). Rehearsal 47582749381 passed against live head 20261213108500 and was rolled back. Rolled-back integration test 47582751736 passed (`supabase/tests/s1668_validator_followup_review_item.sql`, md5 57ffcc0f). Branch `s2/devc-s1668-followup-review-item`.
+- **Why:** 36 AER follow-ups (AER-053 and AER-054, events 98922 to 99207) carried evidence but no review item. The Layer 4 machine check could not run on them (`machine_check_unavailable` / `no_review_item`), although each original receipt names its review item.
+- **What changes (write validator v12):**
+  - A follow-up or correction receipt that names no review item takes it from the earlier receipt it cites on the same row (`follow_up_of`, `corrects_event` or `original_write_event`), recorded in `checks.review_item_from`.
+  - A receipt's own review item always wins. The decision is still read from the Layer 4 review item's status.
+  - No state, setting, target or constraint changes. The validator md5 changes, so the standing jobs pause (R5) until the post-deploy qualification passes.
+- **s1667 since deploy:** qualification 25 passed 44 of 44. Under v11 so far: `not_a_row_write` 199 and `receipt_incomplete` 3. The FI summaries 75600, 75616 and 75617 have not come round yet.
+- **Test:** `cf-247-s1668-validator-v12-followup-review-item-contract` (4 tests).
+
+### COORD addendum, 6 Dec 2026 10:50 AEDT (s1668 record; engine design v0.1)
+- s1668 (S2-Dev-C, Pilot #1999, migration 20261213109500): write validator v12. A follow-up or correction with no review item takes the item from the receipt it cites. Register totals are now 1427 specs, 6181 tests and 6046 local.
+- S2-Build engine design v0.1 (`docs/platform/2026-12-06-D61-D62-ENGINE-DESIGN.md`) recorded for D61 "Engine once, configuration everywhere else" and D62 "Self-sufficient, resilient, self-improving". COORD's rulings are in relay COORD-20261206-226:
+  - generalise `university_runs`;
+  - 7-day default cadence and 3 open runs per country, both as settings;
+  - retire `mdg-daily-cycle` automatically once two universities have run end to end.
+- The design does not yet cover D63 "Self-piloting engine" (6 Dec, 10:40): the gap register, AI plan stage, approval job, sandbox pilot and adoption. BUILD adds it as stage E3b. E1 starts now.
+- s1678 is live: head 20261213108500, ondemand-crawl v1.6.0.
