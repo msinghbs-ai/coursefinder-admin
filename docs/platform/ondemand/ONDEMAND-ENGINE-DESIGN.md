@@ -669,3 +669,7 @@ After s1631, no PR is ever raised to change a switch, a limit or a route.
 ## 71. Stale md5 pre-checks caught before merge (s1677, 6 Dec 2026)
 
 - A migration pre-checks the md5 of each function it changes. When two open releases touch one function, the second's pre-check goes stale the moment the first merges. Pre-flight check 7 compares a migration's md5 pre-checks with the functions main replaced after the branch split, and auto-merge runs it just before merging (`PRE_MERGE_CHECK`). s1677 applied s1673's page_scripts objects after s1673's pre-check refused at deploy. Spec `cf-247-s1677-apply-s1673-pre-merge-check-contract`.
+
+## 72. University API sources: GET with a Cookie header (s1678, 6 Dec 2026; route 4)
+
+- Some sites render a program's requirements from cookies a form sets. A university API source lists the provider's programs × backgrounds, each one GET address and Cookie on the provider's own hosts, captured once (D58) through `security.ondemand_page_capture_v2`. The cookie goes on the direct read only, never to Firecrawl or another host. Carleton is the first (1,572 requests). Spec `cf-247-s1678-api-source-cookie-capture-contract`.
