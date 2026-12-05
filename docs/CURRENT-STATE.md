@@ -8205,3 +8205,20 @@ Pilot #1664 (WITT programme-table draft) is kept as `docs/platform/evidence/2026
 - **Spec:** `cf-247-s1671-burst-settle-clean-contract` (3 tests; fixture `tests/fixtures/s1671/`).
 
 **COORD addendum (2026-12-06 05:47 AEDT), s1670 and s1671:** recorded together before Pilot #1987 (s1670, migration 20261213104000) and #1989 (s1671, 20261213104500) merge, in that order (C35). s1664 is live (head 20261213103500). s1671 settles clean daily-cycle burst members and ends the burst drained (COORD-202). Rulings since the last record: C85 (Notre Dame fees: coursework typed hold; research award-type rate) and C86 (retired or moved courses go to the Layer 1 lifecycle list as `admin_control_events` area `layer1`, action `course_lifecycle_proposal`; nothing withdrawn by a lane). Register totals 1417 / 6143 / 6008.
+
+### S2-Dev-C record, 6 Dec 2026 06:00 AEDT, database clock (s1665; validator lane)
+
+- **Release (ready to merge, ruling C35):** Pilot #1990 (head `b1f803f3`), migration `20261213105000` (md5 4d17a82f; renumbered from 104500 after S2-Build's s1671). Rehearsal 47556242950 passed and was rolled back. Rolled-back integration test 47556532465 passed (`supabase/tests/s1665_validator_receipt_indexes.sql`, md5 3c7d7a9c). Branch `s2/devc-s1665-receipt-indexes`.
+- **Why:**
+  - The validator looks up later pilot write receipts by row (superseded loop, s1664) and by cited receipt (s1661), with no index on `pipeline.admin_control_events` (83,000 rows, 161 MB).
+  - One validate call on a 4 Dec receipt took 546 ms, and a recheck tick ran past the statement time-out at 05:44. So the 105 overwritten receipts (C70, s1664) were not re-judged, and since s1664 the batch's oldest share is slow too.
+- **What changes:**
+  - Six partial indexes, all only on pilot write receipts or on rows where the key is present: `row_id` and `entity_id` (btree, with the validator's exact receipt predicate), `superseded_row_ids` (GIN), and `corrects_event`, `follow_up_of`, `original_write_event` (btree).
+  - Nothing else changes; the validator md5 is unchanged (qualification 19 still counts).
+  - The test shows the planner uses the row index, and an old receipt validates in under 200 ms.
+- **Validator state:**
+  - s1664 (v10) has been live since 05:42, with qualification 19 (41/41, md5 6da95c48).
+  - The 160 C82 follow-ups are all valid.
+  - The 105 overwritten receipts are re-judged after s1665.
+  - Batch runs 234 to 239 done; 6 scholarship machine_check_failed remain ISSUES for S4-SCH.
+- **Test:** `cf-247-s1665-validator-receipt-indexes-contract` (3 tests).
