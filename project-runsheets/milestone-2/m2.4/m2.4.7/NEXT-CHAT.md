@@ -2150,3 +2150,8 @@ Pilot #1664 (WITT programme-table draft) is kept as `docs/platform/evidence/2026
 - **Rehearsal (rolled back) 47515344545:** 5 of 5 (Adelaide v6 intakes 0.9455 refused; unbound version refused; Adelaide v6 fees activated v4 → v6; repeat refused; inputs and grants).
 - **Known follow-up:** a one-module activation leaves fees and intakes at different versions, which the cycle start and the daily cycle (s1644) do not take yet; s1649 makes the cycle run each active module on its own.
 - **Spec:** `cf-247-s1648-mapping-activate-service-contract` (4 tests; fixture `tests/fixtures/s1648/`).
+
+### COORD addendum, 2026-12-05 22:53 AEDT (database clock): s1648 record and new rules
+- s1648 (Pilot #1971, head 93837f4, migration 20261213096500): record committed before merge (C35). Every check green on the head, including the live dry-run. COORD activates modules through security.mapping_module_activate_service_v1 once live (D56), one module at a time, never under a person's identity.
+- C73 (COORD-20261205-173): discovery is map first: one Firecrawl map per university, filtered by course code or exact title, only new addresses captured, read with the mapping, linked by C53; a crawl only when the map is empty.
+- D58 (COORD-20261205-175): fetch once, extract many, admit once. Measured over 7 days: 6,888 of 32,122 captures were repeats of an address already stored, 3,961 identical. Build spec COORD-20261205-176 (university fetch plan, batch fetch, one reader pass per mapping version cached by content hash, admit on the page proof) follows s1648.
