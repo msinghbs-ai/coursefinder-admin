@@ -2349,3 +2349,14 @@ Pilot #1664 (WITT programme-table draft) is kept as `docs/platform/evidence/2026
 - Record committed here: s1663, write validator v9 (C82: a follow-up receipt is judged against the write it cites), S2-Dev-C, Pilot #1985.
 - C83 (SCU year anchor): a year-view address (/2027/) together with a page title naming the same year anchors the year for the values on that page. Both are required.
 - C84 (Flinders start dates): an "International Course Guide <year>" label on the same stored course page is the year context for that page's start months (Rule B dates from the registered calendar). A page without it is held.
+
+### S2-Build record, 6 Dec 2026 04:24 AEDT, database clock (s1658 live; s1659 host list and bound links)
+
+- **s1658 live:** #1984 merged; `uni_adapter_mapping_qualify_v2` f7537ae5, `mapping_module_activate_service_v1` 9ce24764, `mapping_qualify_pages_v1` a6d6bf54, `university_run_start_v1` 29e70df4 (as rehearsed); setting `mapping.qualify_sample_pages` 20.
+- **s1659 (ready to merge on green, ruling C35; COORD-20261206-197 fault, -198; D58):** Pilot #1986 (head `2a1f8b5`), migration `20261213103000` (md5 806f6f8c; renumbered above DEVC s1663). Capture, discovery crawl and site map test the host against `security.provider_hosts_v1` (website, host aliases, approved extra domains) with the subdomain rule (read-back: CQU's content hub capture accepted); a run's plan includes each linked course's own bound address on the provider's hosts and inside the mapping pattern; the plan gate reports the remainder by reason.
+- **Rehearsal (rolled back) 47547565221:** 5 of 5. Monash with bound links: 387 of 485 linked courses planned (0.80); unplanned 29 bound off-host, 51 outside the pattern, 18 on-host in pattern; 81 active courses with no bound link.
+- **Spec:** `cf-247-s1659-hosts-and-bound-links-contract` (4 tests; fixture `tests/fixtures/s1659/`).
+
+### COORD addendum, 2026-12-06 04:36 AEDT (database clock): s1663 live, UQ intakes on, s1659 record
+- s1663 (validator v9, C82) is live (head 20261213102500). UQ v5 intakes activated (D56): 492 of 498 admitted rows (98.8%), sample 10/10. UQ fees wait on the duration-aware compare.
+- Record committed here: s1659, the host list and bound links (S2-Build, Pilot #1986). Capture, discovery crawl and site map read security.provider_hosts_v1, so CQU's content hub is accepted. A run's plan takes each linked course's bound address, and the gate reports unplanned courses by reason. Rehearsal: Monash 387 of 485 (0.80); 80 stale links (off-host or outside the pattern) go to relinking under C53, and 81 courses have no link at all.
