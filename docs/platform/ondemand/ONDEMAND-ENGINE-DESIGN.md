@@ -589,3 +589,7 @@ After s1631, no PR is ever raised to change a switch, a limit or a route.
 ## 50. Daily scheduled cycle (s1644, 5 Dec 2026; D55)
 
 - Job `mdg-daily-cycle` (every 15 minutes) with `mdg.daily_cycle_on`: one controller cycle a day at `mdg.daily_cycle_hour` (Melbourne) over every university with an active mapping in no open cycle, pinned to `cycle.intended_reader_build`; admitted and stepped through the controller's functions; each state change reported to COORD (C23). Off by default. Spec `cf-247-s1644-daily-scheduled-cycle-contract`.
+
+## 51. Mapping qualification against admitted values (s1645, 5 Dec 2026; FIB-015)
+
+- `security.uni_adapter_mapping_qualify_v2(…, 'admitted')` qualifies a draft against the course's admitted values written from each page (created before the version, outside any cycle of the university; intakes only while no cycle has been admitted); `'pilot'` is the original comparison. `security.mapping_qualify_pages_v1` lists the usable pages. Spec `cf-247-s1645-qualify-against-admitted-contract`.
