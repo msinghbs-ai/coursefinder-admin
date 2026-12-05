@@ -7811,3 +7811,7 @@ Pilot #1664 (WITT programme-table draft) is kept as `docs/platform/evidence/2026
 - **The 12 stopped jobs (COORD-20261205-109 (4)):** neither Coordination nor the silent sweep stopped them; the sweep never stops a job. `public.svc_reader_job_heartbeat_v1` stops a job when its claim renewal is refused (the claim's lifetime), and wrote no reason. That is what happened from 12:54:58 to 12:57:59, about 75 minutes after they opened. s1636 records the reason from now on.
 - **Not re-sent:** submissions orphaned before s1636 (their dispatch was never kept). The pilots resubmit them (COORD-20261205-112).
 - **Spec:** `cf-247-s1636-reader-dispatch-queue-contract` (6 tests; fixture `tests/fixtures/s1636/`).
+
+### S2-Dev-B record, 5 Dec 2026 14:00 AEDT, database clock (s1635: rulings C62 and C63; committed by Coordination from DEVB-20261205-026)
+
+- **s1635 (ready to merge on green after #1955, #1956, #1957):** Pilot #1959 (head `fcac869e`, stacked on #1955, #1956, #1957; rebased once those are live, new head posted for a one-line addendum), migration `20261213092000` (md5 0058ced0), spec `cf-247-s1635-validator-c62-c63-contract` (6 tests, md5 afc701c6). C62: `catalogue.courses.own_proof_actions` = {course_description_machine_withdraw_v1}, so such a withdrawal passes the machine check on its own proof. C63: proof-from-row targets take evidence and source from the row; receipts require decision and reverse; `locked_field_updates` becomes one; `page_rejections` registered (removals by course_id and url). Removal cases added to the s1621 qualification pack.
