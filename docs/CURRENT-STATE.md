@@ -8334,3 +8334,12 @@ Pilot #1664 (WITT programme-table draft) is kept as `docs/platform/evidence/2026
   - No state, setting, target or constraint changes. The validator md5 changes, so the standing jobs pause (R5) until the post-deploy qualification passes.
 - **s1667 since deploy:** qualification 25 passed 44 of 44. Under v11 so far: `not_a_row_write` 199 and `receipt_incomplete` 3. The FI summaries 75600, 75616 and 75617 have not come round yet.
 - **Test:** `cf-247-s1668-validator-v12-followup-review-item-contract` (4 tests).
+
+### COORD addendum, 6 Dec 2026 10:50 AEDT (s1668 record; engine design v0.1)
+- s1668 (S2-Dev-C, Pilot #1999, migration 20261213109500): write validator v12. A follow-up or correction with no review item takes the item from the receipt it cites. Register totals are now 1427 specs, 6181 tests and 6046 local.
+- S2-Build engine design v0.1 (`docs/platform/2026-12-06-D61-D62-ENGINE-DESIGN.md`) recorded for D61 "Engine once, configuration everywhere else" and D62 "Self-sufficient, resilient, self-improving". COORD's rulings are in relay COORD-20261206-226:
+  - generalise `university_runs`;
+  - 7-day default cadence and 3 open runs per country, both as settings;
+  - retire `mdg-daily-cycle` automatically once two universities have run end to end.
+- The design does not yet cover D63 "Self-piloting engine" (6 Dec, 10:40): the gap register, AI plan stage, approval job, sandbox pilot and adoption. BUILD adds it as stage E3b. E1 starts now.
+- s1678 is live: head 20261213108500, ondemand-crawl v1.6.0.
