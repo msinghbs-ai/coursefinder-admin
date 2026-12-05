@@ -1999,3 +1999,8 @@ Pilot #1664 (WITT programme-table draft) is kept as `docs/platform/evidence/2026
 ### S2-Dev-B record, 5 Dec 2026 14:00 AEDT, database clock (s1635: rulings C62 and C63; committed by Coordination from DEVB-20261205-026)
 
 - **s1635 (ready to merge on green after #1955, #1956, #1957):** Pilot #1959 (head `fcac869e`, stacked on #1955, #1956, #1957; rebased once those are live, new head posted for a one-line addendum), migration `20261213092000` (md5 0058ced0), spec `cf-247-s1635-validator-c62-c63-contract` (6 tests, md5 afc701c6). C62: `catalogue.courses.own_proof_actions` = {course_description_machine_withdraw_v1}, so such a withdrawal passes the machine check on its own proof. C63: proof-from-row targets take evidence and source from the row; receipts require decision and reverse; `locked_field_updates` becomes one; `page_rejections` registered (removals by course_id and url). Removal cases added to the s1621 qualification pack.
+
+### Coordination record note, 5 Dec 2026 14:33 AEDT, database clock (s1636 renumbered)
+
+- **s1636 renumbered 084000 → `20261213085000`**: S2-Dev-B's #1955 (s1631, 084500) merged at 14:17, so 084000 fell below main (s980). Coordination pushed one commit to #1958 (head `901185d`, fast-forward from 111e4e3): the file renamed, content unchanged (md5 4886d36b); spec and fixture name the new file. Pre-flight passes above 084500. The order is now #1958 (085000), #1956 (085500), #1957 (090000), #1959 (092000).
+- **Main green again:** the deployed UAT of main after #1954 failed at 12:58 on `layer1-operations-deployed` (two Layer 1 screen checks). Coordination re-ran it at 14:2x and it passed (run 47464679012, attempt 2): a flaky run, not a regression.
