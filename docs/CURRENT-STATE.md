@@ -8159,3 +8159,9 @@ Pilot #1664 (WITT programme-table draft) is kept as `docs/platform/evidence/2026
   - This closes the 160 English `eng_receipt_fix` follow-ups that were `consumer_not_showing` only because they are receipt-only (stored 11:48 to 11:49Z; cited writes 11:47:16Z; receipts 12:24Z). All 160 pass against the latest write they cite.
 - **Validator state:** v8 (s1661) is live, and s1662 recheck has been live since 02:20. s1663 changes the md5, so the standing jobs pause (R5) until the post-deploy qualification run passes. Write switches stay 0.
 - **Test:** `cf-247-s1663-validator-v9-followup-rebuilt-contract` (4 tests).
+
+### COORD addendum, 2026-12-06 04:12 AEDT (database clock): s1658 live, s1663 record, C83, C84
+- s1658 (sample-only intakes and fixes) is live (head 20261213102000). Flinders' 2027 calendar periods were registered from stored page aaa54453 (proposal de43c809, receipt 98218).
+- Record committed here: s1663, write validator v9 (C82: a follow-up receipt is judged against the write it cites), S2-Dev-C, Pilot #1985.
+- C83 (SCU year anchor): a year-view address (/2027/) together with a page title naming the same year anchors the year for the values on that page. Both are required.
+- C84 (Flinders start dates): an "International Course Guide <year>" label on the same stored course page is the year context for that page's start months (Rule B dates from the registered calendar). A page without it is held.
