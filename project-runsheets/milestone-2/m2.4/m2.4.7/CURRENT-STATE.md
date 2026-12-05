@@ -2496,4 +2496,7 @@ Pilot #1664 (WITT programme-table draft) is kept as `docs/platform/evidence/2026
 
 **COORD addendum (2026-12-06 10:32 AEDT), D61 and D62 (Platform Admin 10:26 and 10:31):**
 - D61: the engine is built once, and everything else is configuration. Workflows, readers (a module list plus mapping specs), schedules and country onboarding are held as rows. Scale and speed are set through the toolset. Releases are for engine capabilities and faults only.
-- D62: the platform is to be self-sufficient, resilient and self-improving. The mechanisms are dead-man rows, one reconciler, a deploy verifier, rule promotion, a drift canary and a recipe library. The measures start from today: engine share of writes is about 19
+- D62: the platform is to be self-sufficient, resilient and self-improving. The mechanisms are dead-man rows, one reconciler, a deploy verifier, rule promotion, a drift canary and a recipe library. The measures start from today: engine share of writes is about 19%, and 6 stalls were found by a chat on 6 Dec.
+- Design document: `docs/platform/2026-12-06-globaled-engine-d61-d62.md`. S2-Build's engine design is due about 11:30. s1674 (the D60 reader build) and the English and entry code are held until they fit D61.
+- The flow page "StudySearch v7.2 flow" is at version 3.0 and is updated each hour.
+- 17 of 53 universities are on automated admission, with 29 modules.
