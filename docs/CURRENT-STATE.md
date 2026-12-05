@@ -8064,3 +8064,19 @@ Pilot #1664 (WITT programme-table draft) is kept as `docs/platform/evidence/2026
 - s1653 (C75 admitted-subset intake qualification) is live (head 20261213099500).
 - Record committed here: s1654, university run part 1 (S2-Build, Pilot #1979). It adds the run record and steps, the site map entry security.ondemand_site_map_v1 (open to every lane; one credit, reused for fetch.remap_days), the fetch plan built from the map, security.university_run_start_v1, and the hourly lessons-hold job. It implements D58 and D59 steps map and plan, and C73.
 - Waiting on per-module qualification: Adelaide v7 intakes (339/351, 96.6%, C75) is held as a draft because its combined result fails on fee periods. S2-Build ships per-module save next.
+
+### S2-Dev-C record, 6 Dec 2026 01:30 AEDT, database clock (s1661; COORD-20261206-186)
+
+- **Release (ready to merge, ruling C35):** Pilot #1978 (head `e684ab1a`), migration `20261213099700` (md5 9af4d54b; renumbered from 099500 after s1653, COORD-20261206-188). Rehearsal 47530463668 passed and was rolled back. Rolled-back integration test 47530468395 passed (`supabase/tests/s1661_validator_corrected_receipts.sql`, md5 82ae4f4c). Branch `s2/devc-s1661-corrected-receipts`.
+- **What changes (write validator v8):**
+  - (a) A receipt cited by the newest later pilot write receipt on the same row (`corrects_event`, `follow_up_of` or `original_write_event`) is judged with that correction applied. The correction's after keys are used, plus its `source_id`, `evidence` and `evidence_id` where it carries them. Recorded in `checks.correction`; the receipts themselves are never changed. Live: 319 invalid receipts are cited this way (COORD-186 counted 126: English 93810 to 93869, AER 95904 to 95969).
+  - (b) (approved in COORD-187) A receipt's source is `detail.source_id`, or else the `source_id` its own after writes, and it must still exist in `pipeline.sources`. Live: 531 `receipt_incomplete (source)` receipts carry a registered source in their after (the English fixes).
+  - (c) The qualification pack gains `corrected_receipt` and `source_from_after`, 41 cases in all.
+- **Validator state:** s1660 (v7) has been live since 00:45, with qualification 11 (39/39, md5 cb8e7004). The first v7 batch passed 66 AER rows on `quote_on_stored_page`. s1661 changes the md5, so the standing jobs pause (R5) until the post-deploy qualification run passes. Write switches stay 0.
+- **Test:** `cf-247-s1661-validator-v8-corrected-receipts-contract` (5 tests).
+
+### COORD addendum, 2026-12-06 01:37 AEDT (database clock): s1654 live, s1661 record, C79
+- s1654 (university run part 1: site map entry, fetch plan, run start, lessons-hold job) is live (head 20261213100000).
+- Record committed here: s1661, write validator v8 (S2-Dev-C, Pilot #1978, migration 20261213099700). A receipt that a later receipt corrects is judged with the correction applied, and a receipt's source may come from its own after.source_id when that source is registered. This clears the false invalids on the English and AER rows.
+- C78 done: 95 Canberra courses now have the 2027 page as their primary link (FIB-026, receipts from event 97399).
+- C79 (ECU fee year): an official site page on the university's own domain that states which year the course pages' displayed fee is for (ECU international hub: "Semester 1, 2027", "estimated first year indicative fee") is year context for those pages. It is stored with its sha256 and quoted in each receipt. The 2026 rows that came from the same unlabelled figure are superseded in the same step.
