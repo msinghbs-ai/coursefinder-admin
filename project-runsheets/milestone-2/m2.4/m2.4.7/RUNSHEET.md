@@ -2020,3 +2020,15 @@ Pilot #1664 (WITT programme-table draft) is kept as `docs/platform/evidence/2026
 - **s1632 live:** #1956 merged 15:26 (main cafc5f1d); read back 15:45, 085500 statements md5 35ab9278 (= record). **s1633 live:** #1957 merged 15:46 (main 42de1a29); read back 15:47, 090000 statements md5 99808f08 (= record). Both write switches 0.
 - **s1635:** #1959 rebased onto main 42de1a29. New head `32634d87` (was fcac869e). Files unchanged: migration 20261213092000 md5 0058ced0, spec afc701c6. Pre-flight passes above 090000.
 - **Reader container redeployed (S2-Build, S2-20261205-017/018):** build 42de1a295f8d at 15:58 (run 47481333438), with no job open; page_text_v1 canary 3d85d6f0 7 of 7 ok. s1637 live (#1960 merged 05e15742; callback v1.5.1).
+
+### S2-Build record, 5 Dec 2026 17:15 AEDT, database clock (reader redeployed; s1638 scholarship read-back)
+
+- **Reader redeployed (COORD-20261205-117):** build `42de1a295f8d` (Worker version bb2baea7, run 47481333438, 15:58) with no reader job open or running, no key rotation. Seven-page `page_text_v1` canary 3d85d6f0: 7 of 7 ok, receipt complete. Callback v1.5.1 (s1637) confirmed live. Build hash posted to ALL (S2-20261205-017).
+- **s1638 (ready to merge on green, ruling C35; C61):** Pilot #1961 (head `bea94fe`), migration `20261213092500` (md5 8ad1f49e). New read-only `security.scholarship_readback_v1(uuid[])`:
+  - `website`: the Website v2 stored item against the live builder, hashed as the sync check hashes it (showing, stale, missing, not_published);
+  - `website_v3`: the live read (showing, not_published);
+  - `zoho`: Zoho v3's live top five over the courses that list the scholarship (showing, linked_not_top, not_linked, not_published), with linked and showing course counts.
+  - One containment read of the course documents and one top-five call for all the ids asked about. Grants as `security.sync_item_readback_v1` (owner, service_role).
+- **Rehearsal (rolled back) 47487669996:** 5 of 5. Published, stored and linked: all showing (Zoho 6 of 6); not published and unknown: not_published; 20 in one call 5.9 s (v2 20, v3 20; Zoho showing 12, linked_not_top 3, not_linked 5); grants equal.
+- **For the validator (S2-Dev-B):** a scholarship receipt can read back with `security.scholarship_readback_v1(array[<scholarship id>])` in place of `cannot_validate` (missing consumer read-back).
+- **Spec:** `cf-247-s1638-scholarship-readback-contract` (4 tests; fixture `tests/fixtures/s1638/`).
