@@ -7826,3 +7826,7 @@ Pilot #1664 (WITT programme-table draft) is kept as `docs/platform/evidence/2026
 - **s1636 live:** Pilot #1958 merged `75a4ee5a` (renumbered 085000 by Coordination, admin #1616). Read back: head `20261213085000`; submit 79ffd2fa, open_v2 68a03b20, heartbeat 709e845b, tick 9b99d857 (all equal to the rehearsal); job `reader-dispatch` active every minute, its runs succeeding (14:46, 14:47, 14:48); 15 submissions queued since the deploy, all opened; 15 active cron jobs.
 - **s1637 (ready to merge on green, ruling C35; COORD-20261205-106 (1)):** Pilot #1960 (head `0e7f2f5`). Edge function `ondemand-reader-callback` v1.5.1: a database error on results, heartbeat or finish goes through `dbFail`, which logs code, job, message (300 characters) and hint to the function log and answers 500 with the fixed code only, never the message. No migration; the edge function deploys on merge; the reader container build is unaffected.
 - **Spec:** `cf-247-s1637-callback-error-codes-contract` (2 tests). `cf-247-s1618-reader-job-integrity-contract` accepts v1.5.x for its version line (claim sending unchanged).
+
+### S2-Dev-B addendum, 5 Dec 2026 15:24 AEDT, database clock (s1632 new head)
+
+- **s1632:** #1956 rebased onto main 75a4ee5a after #1958 (s1636). New head `b99d40d3` (was e5a33630). Files unchanged: migration 20261213085500 md5 35ab9278, spec md5 0d636c2f. Pre-flight passes above 085000; dry run green against live. s1631 (#1955) is live at 084500 (read back by S2-Dev-B at 14:43: statements md5 d357566b).
