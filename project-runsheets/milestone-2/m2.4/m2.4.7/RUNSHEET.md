@@ -2004,3 +2004,9 @@ Pilot #1664 (WITT programme-table draft) is kept as `docs/platform/evidence/2026
 
 - **s1636 renumbered 084000 → `20261213085000`**: S2-Dev-B's #1955 (s1631, 084500) merged at 14:17, so 084000 fell below main (s980). Coordination pushed one commit to #1958 (head `901185d`, fast-forward from 111e4e3): the file renamed, content unchanged (md5 4886d36b); spec and fixture name the new file. Pre-flight passes above 084500. The order is now #1958 (085000), #1956 (085500), #1957 (090000), #1959 (092000).
 - **Main green again:** the deployed UAT of main after #1954 failed at 12:58 on `layer1-operations-deployed` (two Layer 1 screen checks). Coordination re-ran it at 14:2x and it passed (run 47464679012, attempt 2): a flaky run, not a regression.
+
+### S2-Build record, 5 Dec 2026 14:55 AEDT, database clock (s1636 live; s1637 callback error codes)
+
+- **s1636 live:** Pilot #1958 merged `75a4ee5a` (renumbered 085000 by Coordination, admin #1616). Read back: head `20261213085000`; submit 79ffd2fa, open_v2 68a03b20, heartbeat 709e845b, tick 9b99d857 (all equal to the rehearsal); job `reader-dispatch` active every minute, its runs succeeding (14:46, 14:47, 14:48); 15 submissions queued since the deploy, all opened; 15 active cron jobs.
+- **s1637 (ready to merge on green, ruling C35; COORD-20261205-106 (1)):** Pilot #1960 (head `0e7f2f5`). Edge function `ondemand-reader-callback` v1.5.1: a database error on results, heartbeat or finish goes through `dbFail`, which logs code, job, message (300 characters) and hint to the function log and answers 500 with the fixed code only, never the message. No migration; the edge function deploys on merge; the reader container build is unaffected.
+- **Spec:** `cf-247-s1637-callback-error-codes-contract` (2 tests). `cf-247-s1618-reader-job-integrity-contract` accepts v1.5.x for its version line (claim sending unchanged).
