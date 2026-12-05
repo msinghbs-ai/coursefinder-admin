@@ -2485,3 +2485,5 @@ Pilot #1664 (WITT programme-table draft) is kept as `docs/platform/evidence/2026
 - Register totals are recomputed as the base plus each release: 1425 / 6173 / 6038.
 
 - **s1675 renumbered (COORD-215):** Pilot #1994 now head `563e1f1`, rebased on main after s1667 (#1997): migration renamed `20261213107000` → `20261213108000`, content unchanged (md5 31cc32a9); its pre-checks still match live (gate 2c0cc8c5, capture a19c81aa, crawl page 221f9e75, qualify_v2 9b0b2c62). Fixture and spec follow the new name. Pre-flight and the s1677 pre-merge check pass against main `ebdc52b`. Edge `ondemand-crawl` v1.5.0 index.ts md5 66d15a6f.
+
+**COORD addendum (2026-12-06 09:42 AEDT), s1675 renumbered:** Pilot #1994 now carries migration 20261213108000, above s1667. The file content is unchanged (md5 31cc32a9). It is recorded before merging (C35). s1677 and s1667 are live (head 20261213107500), and Deploy on merge and the deployed UAT both succeeded. UOW v6 intakes were activated through the D56 service path: 17 of 53 universities, 29 modules.
