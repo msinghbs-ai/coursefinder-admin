@@ -2360,3 +2360,14 @@ Pilot #1664 (WITT programme-table draft) is kept as `docs/platform/evidence/2026
 ### COORD addendum, 2026-12-06 04:36 AEDT (database clock): s1663 live, UQ intakes on, s1659 record
 - s1663 (validator v9, C82) is live (head 20261213102500). UQ v5 intakes activated (D56): 492 of 498 admitted rows (98.8%), sample 10/10. UQ fees wait on the duration-aware compare.
 - Record committed here: s1659, the host list and bound links (S2-Build, Pilot #1986). Capture, discovery crawl and site map read security.provider_hosts_v1, so CQU's content hub is accepted. A run's plan takes each linked course's bound address, and the gate reports unplanned courses by reason. Rehearsal: Monash 387 of 485 (0.80); 80 stale links (off-host or outside the pattern) go to relinking under C53, and 81 courses have no link at all.
+
+### S2-Dev-C record, 6 Dec 2026 05:20 AEDT, database clock (s1664; COORD-20261206-201)
+
+- **Release (ready to merge, ruling C35):** Pilot #1988 (head `613951b6`), migration `20261213103500` (md5 95f29ab1). Rehearsal 47552483257 passed and was rolled back. Rolled-back integration test 47552477960 passed (`supabase/tests/s1664_validator_oldest_superseded.sql`, md5 b8f2fc0e). Branch `s2/devc-s1664-batch-oldest-superseded`.
+- **What changes (write validator v10):**
+  - (a) Each batch takes `validator.batch_oldest_share` (new setting, default 0.5, G2) of its receipts from the oldest unjudged within the lookback and the rest from the newest, worked through in turn. Older receipts are no longer starved by new ones (5 Dec: 12,969 receipts against about 480 read-backs an hour).
+  - (b) A value write is `cannot_validate` with reason `superseded_by_newer_write` (the newer receipt named; missing `newer_receipt_valid`) when the newest later pilot write receipt on the same row carries every differing field with the row's current value and is not invalid. It becomes `superseded_by_newer_valid` once that receipt is valid; otherwise it stays invalid.
+  - No outcome state is added: an applied migration may not drop the check constraint.
+  - Live: 105 value_differs invalids (FI course_url_set 54, course_link_update 36; S2 scholarship value sets 15) each have such a newer receipt. The 6 scholarship machine_check_failed stay invalid (ISSUES for S4-SCH).
+- **Validator state:** v9 (s1663) has been live since 04:35, with qualification 17 (41/41). `validator_jobs.runs_per_tick` was raised to 6 (event 98516). s1664 changes the md5, so the standing jobs pause (R5) until the post-deploy qualification run passes. Write switches stay 0.
+- **Test:** `cf-247-s1664-validator-v10-oldest-superseded-contract` (6 tests).
