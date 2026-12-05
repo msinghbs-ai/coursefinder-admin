@@ -7875,3 +7875,10 @@ Pilot #1664 (WITT programme-table draft) is kept as `docs/platform/evidence/2026
   - An unreadable answer is asked for once more; tokens and cost of both attempts are kept; `attempts`, `finish_reason` and `content_chars` are recorded.
   - Live on the next reader deploy (quiet window), then a description canary; new build hash to ALL.
 - **Spec:** `cf-247-s1640-reader-keepalive-model-timeout-contract` (5 tests, including a fixture job longer than the lease).
+
+### S2-Build record, 5 Dec 2026 18:30 AEDT, database clock (s1641: stale discovery crawls closed)
+
+- **Issue (COORD-20261205-121 (3)):** nine discovery crawls (f069b88c, 08a424a8, d59f5551, 71515155, 5af5e17c, 8be53541, 08a9c52f, 1fde8371, de022e0c) stopped storing pages between 13:09 and 13:11 on 5 Dec, short of their page limits; no completion reached `svc_ondemand_crawl_finish_v1`, so they held their on-demand requests and reservations.
+- **s1641 (ready to merge on green, ruling C35):** Pilot #1964 (head `0167b2e`), migration `20261213093000` (md5 88f88092). New `security.ondemand_crawl_stale_close_v1()` and job `ondemand-crawl-stale-close` (every 10 minutes, catalogued): a running crawl whose newest stored page is older than `ondemand.crawl_stale_minutes` (new setting, 90) is closed through its own finish path (spend settled at pages stored, request closed, failed with a STALE reason). Effective on deploy; its first run closes the nine. Active cron jobs 15 → 16.
+- **Rehearsal (rolled back) 47493853527:** 4 of 4 (nine of nine closed, credits = pages stored, 2,900 in all; a second run closes nothing; the setting is read; job catalogued and scheduled; function md5 86c0090b).
+- **Spec:** `cf-247-s1641-crawl-stale-close-contract` (3 tests; fixture `tests/fixtures/s1641/`).
