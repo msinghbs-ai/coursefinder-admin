@@ -2081,3 +2081,10 @@ Pilot #1664 (WITT programme-table draft) is kept as `docs/platform/evidence/2026
 - **Plan:** `docs/platform/2026-12-05-automation-plan.md`, every university on a mapping by 11 Dec. Today 5 of 53 universities are automated, 32 have no mapping, and 2,246 of 9,072 linked courses are complete.
 - **Validator backlog** cleared at 20:12 (0 of 12,969 receipts today without an outcome). Rule gaps go to validator v6 (C70) with the standing job (s1642).
 - **Setting:** `pipeline.cloudflare_reader.job_items_max` 2000 → 600 (event 92666).
+
+### S2-Build record, 5 Dec 2026 20:42 AEDT, database clock (s1640 deployed; s1641 live; s1643 dispatch signing)
+
+- **Reader build 8a2ea87ea80b deployed** (run 47499542728, Worker version dfae4fce, 19:32) with s1640; canaries e1dc30b7 (description, done) and 504f26e4 (fields_v1 pinned, Curtin, 5 of 5 ok). Confirmed by Coordination under D53 (COORD-20261205-144). **s1641 live** (#1964, 093500): the nine stale crawls closed.
+- **Cause (COORD-20261205-147 (2)):** seven fields_v1 items missing on 8a2ea87ea80b (c0838bf9 4 of 311, e51d25c3 2 of 242, 64743389 1 of 427). The gateway signed one object at a time and skipped any it could not sign; the dispatch answers show 307, 240 and 426 sent. The same per-item loop ran the 1,168- and 1,351-item dispatches of 16:51 out of compute (`WORKER_RESOURCE_LIMIT`) after the jobs opened (75979f3d, 0ff7f6fe: open with no worker; FI stops them).
+- **s1643 (ready to merge on green, ruling C35):** Pilot #1966 (head `035a093`). Edge function `ondemand-reader-callback` v1.5.2: `sign.ts` signs in batches of 200 with one retry per path, **before** the job opens; nothing signed opens nothing (`SIGN_FAILED`, the dispatch queue resends); an unsigned item is logged and counted, recorded missing by finish. No migration; the container is unchanged.
+- **Spec:** `cf-247-s1643-dispatch-signing-contract` (4 tests). `s1637` accepts v1.5.x; `s1574` checks the batch signing.

@@ -581,3 +581,7 @@ After s1631, no PR is ever raised to change a switch, a limit or a route.
 ## 48. Stale discovery crawls are closed (s1641, 5 Dec 2026; COORD-20261205-121 (3))
 
 - Job `ondemand-crawl-stale-close` (every 10 minutes) closes a running crawl with no new stored page for `ondemand.crawl_stale_minutes` through `svc_ondemand_crawl_finish_v1` (settled at pages stored, request closed, failed with a STALE reason). Spec `cf-247-s1641-crawl-stale-close-contract`.
+
+## 49. Dispatch signs before it opens (s1643, 5 Dec 2026; COORD-20261205-147 (2))
+
+- `ondemand-reader-callback` v1.5.2 signs every item's object in batches of 200 (one retry each) before the job opens; nothing signed opens nothing (`SIGN_FAILED`); an unsigned item is logged and counted, never dropped silently. Spec `cf-247-s1643-dispatch-signing-contract`.
