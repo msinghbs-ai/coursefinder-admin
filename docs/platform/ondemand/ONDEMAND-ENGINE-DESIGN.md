@@ -633,3 +633,7 @@ After s1631, no PR is ever raised to change a switch, a limit or a route.
 ## 62. The run maps deep enough (s1657, 6 Dec 2026)
 
 - A run maps every host of the university and the website's course area from the active mapping (`security.ondemand_site_map_v2`); the plan matches the university's own code learned from the bound page address and keeps course pages inside the mapping's pattern; `security.university_run_plan_gate_v1` plans the run only at `university_run.min_plan_coverage` of the linked courses. Spec `cf-247-s1657-run-map-depth-contract`.
+
+## 63. First-write intakes on a sample, and qualification fixes (s1658, 6 Dec 2026; C81)
+
+- `uni_adapter_mapping_qualify_v2` baseline `sample_only` judges first-write intakes on a checked sample, read by the service activation; the qualification page list is stored HTML only; coverage never exceeds 1; a new university run supersedes an open run that fetched nothing. Spec `cf-247-s1658-sample-only-and-fixes-contract`.
