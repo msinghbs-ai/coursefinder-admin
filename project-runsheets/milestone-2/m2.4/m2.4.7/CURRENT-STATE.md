@@ -1968,3 +1968,7 @@ Pilot #1664 (WITT programme-table draft) is kept as `docs/platform/evidence/2026
 - **The 15 jobs:** no data change. Their Durable Objects keep sending finish; once s1630 is live each closes with its complete receipt and frees its slot. Read back after merge.
 - **Merge order:** #1954 (082200) before #1953 (082500), then #1942 (083000).
 - **Spec:** `cf-247-s1630-reader-finish-uuid-join-contract` (3 tests; fixture `tests/fixtures/s1630/`).
+
+### Coordination record note, 5 Dec 2026 12:52 AEDT, database clock (s1630 renumbered)
+
+- **s1630 renumbered 082200 → `20261213083500`**: s1629 (#1953, 082500) merged first, so 082200 fell below main (s980). Coordination pushed one commit to #1954 (head `bb382ab`, fast-forward from 2ed9c93): the file renamed, content unchanged (md5 c0c84e10); the spec and fixture name the new file. Local pre-flight passes above 082500. 083500 also sits above PR-F's 083000, so #1954 and #1942 can merge in either order.
