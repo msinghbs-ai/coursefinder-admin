@@ -2115,3 +2115,17 @@ Pilot #1664 (WITT programme-table draft) is kept as `docs/platform/evidence/2026
 - **Rehearsal (rolled back) 47508795341:** 5 of 5 on live job b75c0b3a (v1 = v2 pilot; admitted: 265 pages, 259 with a baseline fee, 18 with intakes, nothing saved for an active version; unknown baseline refused; page helper 300 for that university, 96 for UTas; grants).
 - **Pilot use:** pages from `mapping_qualify_pages_v1`, a fields_v1 job on them with the draft, then `uni_adapter_mapping_qualify_v2(…, 'admitted')`.
 - **Spec:** `cf-247-s1645-qualify-against-admitted-contract` (4 tests; fixture `tests/fixtures/s1645/`).
+
+### 2026-12-05 21:46 AEDT — Coordination record (C35) for S2-Dev-B s1642: the write validator runs on its own
+
+- **Release:** Pilot #1965 (head `e407e6aa`, S2-Dev-B), migration `20261213095000`. CI is green, including the dry run and the rehearsal (run 47503379886, rolled back). Dev-B has posted no record since 18:08, so Coordination writes this one from the PR and the migration (C72: no stalls).
+- **What changes:**
+  - `security.pilot_write_validator_tick_v1(kind)` runs `pilot_write_validator_run_v1` up to `validator_jobs.runs_per_tick` times (setting, default 3). It stops at a refused run (R1 run in progress; R5 not qualified) or when nothing is left.
+  - Job `validator-batch` runs every 15 minutes (`7,22,37,52`) and calls tick('batch').
+  - Job `validator-recheck` runs hourly (`41`) and calls tick('recheck').
+  - Both jobs are catalogued (G1), and their commands carry no number (G2).
+  - The setting sits outside `validator.*`, so the validator md5 still equals the passing qualification (id 2, `e64f35f1`).
+- **Unchanged:** outcome rows only; `validator.recovery_writes` and `validator.unattended_writes` stay 0; no table; nothing dropped. Active cron jobs go up by 2.
+- **Spec:** `cf-247-s1642-validator-standing-batch-contract` (4 tests).
+- **Test register:** this change also adds the four Dev-B specs earlier records left out: s1631, s1632, s1633 and s1635 (rows from `node scripts/test-register.mjs` on main plus #1965). Totals are now 1396 / 6057 / 5922.
+- **Next:** the validator v6 rules (C70) follow as a separate release with a new qualification.
