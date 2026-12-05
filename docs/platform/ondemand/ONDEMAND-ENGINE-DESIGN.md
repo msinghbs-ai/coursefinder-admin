@@ -657,3 +657,7 @@ After s1631, no PR is ever raised to change a switch, a limit or a route.
 ## 68. page_scripts; lifecycle withdrawal (s1673, 6 Dec 2026; D58, C86)
 
 - `security.page_scripts_read_v1` lists a stored page's script src values and inline-script URL strings through edge `ondemand-crawl` action scripts (storage only, no fetch), kept in `pipeline.page_script_reads`; `course_lifecycle_proposal_withdrawn` closes a lifecycle proposal. Spec `cf-247-s1673-page-scripts-withdrawn-contract`.
+
+## 69. Shared addresses; redirects on own hosts; sample size (s1675, 6 Dec 2026)
+
+- The run gate counts a shared bound address for every course bound to it; page capture follows a redirect to an https address on the provider's hosts and otherwise names the target; a sample_only pass needs enough pages. Spec `cf-247-s1675-shared-redirect-sample-contract`.
