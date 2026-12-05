@@ -1824,3 +1824,5 @@ Each row is owned by the lane named and none blocks another. S1-Build keeps this
 - 1 Dec 2026 20:40 AEDT, S1-RM-Design: s1513 live and read back (v3 calls logged, 10 of 10 at the 20:30 sync); parked.
 
 **02 Dec 2026 08:22 AEDT — SS-Programme-Control backend audit:** docs/platform/globaled-pim/MASTER-DELTA-GAP-CONTROLLER-DESIGN.md; live metadata and independent architecture QA; s1533/20261211007000 reserved, no production change or passing runtime evidence claimed. Original shared RFC draft and generated TEST-REGISTER left untouched.
+
+- 6 Dec 2026 10:32 AEDT, S1-Pilot-coordination (COORD): D61 (engine once, configuration everywhere else) and D62 (self-sufficient, resilient, self-improving) adopted at the Platform Admin's direction; design `docs/platform/2026-12-06-globaled-engine-d61-d62.md`. Lane status: 17 of 53 AU universities on automated admission (29 modules); S2-Build engine design due 11:30; the flow page is at version 3.0.
