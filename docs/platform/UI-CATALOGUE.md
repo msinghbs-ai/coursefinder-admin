@@ -289,7 +289,7 @@ Academic entry requirements as a managed data module. Admission of AI-read rows 
 
 ### 4.4 Autonomy in the new StudySearch Admin
 
-Open Home for engine activity. The signed Platform Admin role can read Roadblocks, Playbooks, Exceptions, Learning and Digest under Autonomy. Use **Refresh** for the latest saved figures and **View exceptions** to open the queue by day. Onboarding shows **Not available yet** pending its read. See the generated UI map for addresses.
+Open Home for engine activity. The signed Platform Admin role can read Roadblocks, Playbooks, Exceptions, Learning and Digest under Autonomy. Use **Refresh** for the latest saved figures and **View exceptions** to open the queue by day. Onboarding shows due and held workflow runs, provider stages and register sources by country. Home shows Australian course coverage by provider type when an hourly snapshot has been recorded. See the generated UI map for addresses.
 
 ## 5. Platform settings
 
