@@ -199,6 +199,8 @@ The Admin RPCs require a signed Platform Admin, rank 6. `admin_brain_overview_v1
 
 **s1695 draft playbooks.** Each remaining class has a numbered playbook version, ordered route references, an evidence test and an attempt limit. A C77 source needs the basis-aware proof before registration and application. An existing challenge response is a refusal. The playbook uses verified stored evidence, a separate official source or an authorised structured feed. D56 continues to govern activation. The new versions and steps stay inactive until their detectors, dispatchers and evidence gates are ready.
 
+**s1696 crawl intake.** The existing brain rollup recognises typed challenge, moved-page and on-demand spend evidence. Each completed crawl receipt opens one scoped E3b gap and an audited soft flag. The classifier requires recorded challenge markers and respects robots refusals. Receipt IDs and classifications are retained. Extra toolset dispatch waits for its approval and evidence checks.
+
 The remaining D68 work covers additional executable actions and the executive digest feed. Each continues from the same gap identity and governed action path.
 
 **D69:** S3 runs to Sat 12 Dec 23:00 AEDT, with new lanes AER2 and SCH2.
