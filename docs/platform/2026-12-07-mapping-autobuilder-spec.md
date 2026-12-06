@@ -95,3 +95,11 @@ If a step can't prove its block, the gap becomes an exception with the evidence 
 5. AUT, Avondale and USQ Sydney: fetch planned pages, then everything.
 
 Relay per university: blocks filled, pages stored, rows qualified, and exceptions with their reason.
+
+## Implementation record for s1718
+
+Pilot #2036 registers the eight executors, the daily mapping-build-daily target and provider onboarding triggers. The signed Admin read is public.admin_mapping_completeness_v1(uuid). Operators can read the gap's provider, pinned page hashes, draft version and per-module native results through the internal records. A partial draft can carry a typed exception. An existing pilot key and existing activation remain under their original controls.
+
+The first implementation reuses stored plans and narrows detected course directories. Its new captures use the first-party direct HTTP path. Newly billed path-scoped maps and paid fallback are awaiting a separate BUILD spend decision. Calendar and fee schedule discovery currently reuse approved calendar evidence and active schedule registrations. A missing source remains visible as an unresolved block.
+
+On 7 December the pre-merge rehearsal matched three signed page-text fixtures each from ECU, La Trobe and Melbourne. ECU yielded a reusable mapping draft and one pinned qualification job across two attempts. These figures come from rollback run 47656425650. The live post-deploy per-university read-back is pending.
