@@ -58,6 +58,8 @@ The screens follow the Admin rules:
 
 A screen goes live only when its RPC is live. Until then it shows nothing; mock data is used only in tests.
 
+**D70 amendment (COORD-275 and COORD-278).** The Autonomy screens belong to the separate `studysearch-admin` Worker. Home is the Overview. The catalogue stays in service in the current Admin during the carry-over. s1720 is the rebased scaffold and first Autonomy reads in Pilot #2023. Onboarding and governed actions follow their server contracts.
+
 ## 4. One line to paste into every ChatGPT lane chat (FI/FIB/ENG/AER dot, MAP1 to MAP3, LINK, S4-SCH, S4-DESC)
 
 ```
