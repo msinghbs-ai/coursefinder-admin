@@ -62,3 +62,5 @@ COORD, 07 Dec 2026 00:05 AEDT. Based on the live database at 23:54 to 00:02, 06 
 D-1 (intake rows live), then B-3 (modules for the 11), then D-2 (fees for 14), then B-2 (links), then D-3 (bounded retries). The rest follows.
 
 7 December 2026, BUILD s1741, Pilot #2046. The page_moved playbook enables map, course_code_filter and course_relink on deploy. La Trobe and Western Sydney share the first wave. A retained, mapped, owned international course URL must prove the target edition and a unique course CRICOS. Existing maps and signed reader requests are reused. The native official-link writer publishes and validates a D57 receipt. DEVC s1737 owns the subsequent D74 row reconsideration. Unproved and domestic pages stay held.
+
+7 December 2026, BUILD s1751, Pilot #2046. COORD-322 supersedes COORD-320 and the provisional BUILD s1741 record. The page_moved playbook enables all three registered steps at deploy. The exact stored URL, signed course CRICOS, target edition and international status precede the native writer and D57. The D74 consumer owns row rechecks. Earlier behavioural rollback passed (6c979ee9). Numbered rehearsal 47668532026 passed (2b451c4a).
