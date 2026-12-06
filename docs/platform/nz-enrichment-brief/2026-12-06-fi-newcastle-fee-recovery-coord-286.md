@@ -327,3 +327,23 @@ Four remaining known UniSQ course links lacking stored pages were submitted once
 The FI request `ade7a511-849b-4ec9-8e3e-a8fa5d18eb01` is still open for this work and should close after the final jobs settle. James Cook’s one source capture used one Firecrawl credit; the UniSQ whole retained-course captures used zero; final four actuals still to settle. No AI calls were made.
 
 An attempted hourly FI continuation task through 12 December 23:00 AEDT **failed: the account has 15 active scheduled tasks, its plan limit**. No task was created and no other lane’s task was changed. No unattended continuation is claimed.
+
+## Latest checkpoint — 6 December 2026, 23:04 AEDT
+
+**130 new canonical rows remain active across 72 courses: 36 fees and 94 dated intakes.** All have dual Website v3 / Zoho v3 SQL readback. Latest retained validator outcomes are **66 VALID / matches** and **64 cannot_validate / consumer_not_showing**. Stored-consumer holds are reported separately from current SQL visibility; no canonical row was replayed.
+
+UniSQ’s completed field batch admitted **17 starts across six courses**, with dated-course coverage **53→59 of 65**. The exact date rows, reader fixtures and receipts above are retained. Reader job `2d76fcb5-75dd-4672-b1cc-704d46e8ee1b` reproduced all fifteen additional single-column/named-start fixture rows, with their own CRICOS codes.
+
+**57 UniSQ annual-fee packages remain held for trusted link identity**, covering 54 letter-final codes plus three numeric-final codes. Apply the four load corrections in `FI-20261206-USQ-READY-CORRECTION-1357`; do not infer eight units where absent. The numeric-final codes are proved literally on the stored official pages even though the existing reader helper drops them. No UniSQ fee was inserted, and no binding, source gate, schema or setting was changed.
+
+The final four known course URL captures all failed with **DIRECT_HTTP_404; FIRECRAWL_NOT_ACCEPTED_404**, costing one credit each: **066075B, 070616K, 093874B and 103177G**. Their eight field reasons were superseded by precise URL-failure events `FI-20261206-USQ-FINAL404-1370`. A 404 does not prove course closure or that no 2027 fee is published. Construction 089495C remains NOT_RECORDED with zero credits and no retained international-view artifact; an exact-URL reuse lookup also returned none. No unchanged retry was made.
+
+UniSQ’s current residuals are **65 fee gaps** (57 evidence-ready but trusted-identity-held; eight unresolved sources) and **six dated-intake source gaps**, all with retained typed reasons. Two of those source bindings point to research publications rather than course pages. LINK owns the source repairs. The Graduate Certificate in Science page does not prove 069701A; successor/other-code values remain held. Three earlier generic “unproven code” reasons for 0100380, 0101389 and 0101854 are superseded by literal-code proof packages, and the Clinical Psychology intake was admitted.
+
+The eleven owned jobs for this phase are **done, 154/154 items, zero failures**, with **US$0.077 estimated reader cost**. The request `ade7a511-849b-4ec9-8e3e-a8fa5d18eb01` is closed. Acquisition actuals for this phase are **five Firecrawl credits** (JCU one, final four failed UniSQ URLs four); Nursing and the 58-URL UniSQ capture cohort used zero. No AI calls were made. Cumulative attributable costs for this execution are **41 Firecrawl credits and US$0.347 estimated reader cost**, not an invoice.
+
+Requalification status: JCU v2 fees and intakes were refused at 22:52 with **zero admitted baseline pages**, consistent with the already reported source/basis/date holds. Its English refusal belongs to ENG. UniSQ v3 fee/intake requalification jobs were submitted automatically at 22:58 and are pending; no pass or activation is claimed. COORD/DEVC have the exact baseline and reader limitations, and FI will not repeat unchanged failures or invoke activation.
+
+**Next executable actions:** consume LINK’s trusted-identity repair for the 57 fee packages, then run one governed missing-only whole-university fee batch and its publication/readback; consume DEVC’s UniSQ v3 result with exact failing cases; consume ENG’s numeric-final CRICOS fix if released; revisit failed URLs only after a changed official link or qualified recovery. Canberra remains with its existing FI execution. Other university holds and their field owners remain as recorded above.
+
+COORD received `FI-20261206-CHECKPOINT-1373`. No hourly continuation task exists: creation was rejected by the **15-active-task plan limit**, and no other task was modified. Current eligible write items have been processed; outstanding actions are explicitly held or owned by the named lanes.
