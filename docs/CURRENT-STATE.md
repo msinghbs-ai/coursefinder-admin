@@ -8483,3 +8483,19 @@ The release migration passed rolled-back rehearsal 47599155014 (MD5 prefix `4023
   - Failed on bad start configuration (sent to FI, COORD-256): Adelaide (a regex url with an unfilled {year}) and UQ (url "https://").
   - Firecrawl used since 14:28: 2,115 credits.
 - Headline 31 of 53 (46 modules). Gains this hour: 2027 fees +10, dated intakes +34, from the engine.
+
+6 December 2026, S3-BUILD. D66, s1689, Pilot #2012. The adapter source watchlist reconciles remote subscriptions against the weekly Firecrawl credit allowance. Each signed, archived change starts the applicable scoped university workflow. Fee apply checks the preview hash. Intake requalification uses the registered calendar. A directory change starts a fresh map and plan. A changed course page uses D57 on its own bound evidence. English, entry and scholarship module pages hold at admission until their governed writers exist. Platform Admin SOP 2.85 covers silent watches. Exact rehearsal 47622851019 passed at b3306a6e (56b47aa0). Behavioural rollback 47622856905 passed (b3dc1d18), and 37 local guards passed. The two preceding releases are live and verified. COORD records this release before authorising Pilot automerge. After deployment read back the webhook, fee reader, source counts, active watches and budget.
+
+### COORD addendum, 6 Dec 2026 19:10 AEDT (s1689; D67 to D70)
+- **s1689 (Pilot #2012): D66 monitor-driven refresh.** Adapter sources, monitor watch planning, change-alert routes to the engine, with a webhook check and dead-man. Recorded from S3-Build. Register totals 1439/6218/6083.
+- **Decisions (Platform Admin, 18:45 and 18:54):**
+  - D67: the engine finds and validates missing websites with no person. Hard signals: the register id on the site, a second register, the course map. Only exhausted searches become exceptions.
+  - D68: GlobalED brain (roadblock classes and playbooks, learning, an hourly digest; exceptions only).
+  - D69: S3 lanes and D64 direct writes run to Sat 12 Dec 23:00 AEDT.
+  - D70: Autonomy screens built by a new S3-UI lane.
+  - Engine design v1.3 (§8.5, §8.6); plan and prompts in `docs/platform/2026-12-06-s3-week-plan-to-12-dec.md`.
+- **Release numbers:**
+  - BUILD: s1710 to s1719 (s1700 is the Admin UI scaffold spec). D67 is s1710; E4 remainder (matrix_compare, scholarship compare) is s1711, next.
+  - DEVC: s1691 to s1699 (D68).
+  - UI: s1720 to s1729.
+- **Live 19:00:** 31 of 53 universities on automated admission (46 modules; RMIT intakes v9 switched on). Live head 20261213120000.

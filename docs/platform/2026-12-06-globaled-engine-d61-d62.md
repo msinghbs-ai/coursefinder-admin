@@ -94,7 +94,7 @@ The pilot chats were the way to teach the engine. From now on, the engine runs a
 - days from gap to approved plan to adoption;
 - estimated against actual plan cost.
 
-## 8. Progress and later decisions (version 1.1, 6 Dec 2026, 17:05 AEDT)
+## 8. Progress and later decisions (version 1.1, 6 Dec 2026, 17:05 AEDT; version 1.2 adds §8.5 at 18:55; version 1.3 adds §8.6 at 19:35)
 
 ### 8.1 What is built and live
 
@@ -131,3 +131,70 @@ Universities on automated admission: 31 of 53 (46 modules) at 16:00 on 6 Dec, up
 
 - A source or reader gap is configuration, never a release. Fee schedules are read by the existing fee-schedule reader through registration rows. Downloading sources uses the existing capture routes. Ask "is there a reader or a configuration row for this?" before asking BUILD.
 - Check a lane's exact blocker against its own relay and the university's own site before ruling. Federation publishes its 2027 schedule; its registration row only pointed at an address the university had abandoned.
+
+### 8.5 D67 Website discovery and the crawl root (6 Dec 2026 18:45, version 1.2; amended 18:54 in 8.6)
+
+**Why.** 785 active providers have no website: Canada 653 of 1,130 (its register carries no website), AU private VET 91, NZ VET 15, other 26. Every new country whose register lacks websites hits the same gap. Separately, a crawl took its start address from the page pattern, so Adelaide and UQ failed even though both have websites.
+
+**Stage 0: Identity and website** (in `university.standard` and the country onboarding template). Cheapest source first:
+
+| Step | Source | Cost | Accepted when |
+|---|---|---|---|
+| a | The country register's own website field | $0 | Present |
+| b | ROR affiliation match (api.ror.org) | $0, plain HTTP | ROR marks it chosen, same country |
+| c | Firecrawl search: name, city, province or country | 2 credits per 10 results | A candidate host not on the directory-sites list |
+| d | Website-check worker on each candidate (existing) | 1 credit per page | Verified: set automatically. Likely: Layer 4 with candidates. None: Layer 4 "no website found" |
+
+The found website is written to the adapter `sources` (class `website`, D66). The run then maps the host and proposes `course_directory` and `url_pattern` from the path prefix holding the most matched course titles or codes.
+
+**Crawl root.** The crawl start reads its root from the adapter sources (`course_directory`, then `website`). `url_pattern` only filters.
+
+**Settings (G2):** `website.search_results`, `website.max_candidates`, `website.auto_accept_verdict` (verified), `website.monthly_recheck`.
+
+**Order.** AU private VET 91 first, then Canada by international enrolment. Estimate about 2,300 Firecrawl credits, inside D65.
+
+**Build.** One engine piece (s1700, after D66 s1689). Interim: FI sets sources for Adelaide and UQ as configuration, and COORD re-runs both crawls.
+
+**New-country onboarding, end to end:**
+1. Country template: register sources, levels, currency, calendar defaults, domain hints and directory hosts.
+2. Layer 1 register load.
+3. Stage 0, identity and website.
+4. Provider type and international enrolment.
+5. Site map, course directory and url_pattern proposal.
+6. Course list.
+7. Module mappings by reader, then qualification and D56 switch-on.
+8. Monitor watches the sources (D66).
+
+### 8.6 No person in the loop; the GlobalED brain (6 Dec 2026 18:54, version 1.3)
+
+**D67 amended.** No person validates a website. Layer 4 "likely" is removed.
+- **Hard signals.** Any one accepts:
+  - the register identifier printed on the site (CRICOS provider code, RTO code, Canada DLI number, NZQA number, UKPRN);
+  - a second register agreeing on the host (training.gov.au, TEQSA, provincial registers; ROR or Wikidata counts as one);
+  - the host's map holding the provider's known courses.
+- **Soft signals.** Name in the title, og:site_name or schema.org data; register city, postcode, phone or email on the contact page; country or academic domain; same registrable domain after redirects; not a directory host.
+- **Acceptance.** Without a hard signal, a soft score above `website.accept_score` with two independent sources agreeing.
+- **Exceptions.** Only an exhausted search becomes an exception, batched into the daily digest.
+- **Learning.** The deciding signal is recorded, and weights are re-tuned weekly from downstream proof.
+
+**D68 GlobalED brain** (DEVC):
+
+| Part | What it is |
+|---|---|
+| Roadblock classes | Data rows, each with a detector, scope and escalation rule. Seeded from the pilots: bad crawl root, page moved, challenge page (never bypassed), fee year missing, PDF schedule, missing website, reader gap, spend cap, stall, identity ambiguity, hold reason above 5% |
+| Playbooks | Versioned steps of toolset actions, cheapest first: stored read, plain HTTP, scrape, map, search, crawl, registration row, mapping draft, requalify, D63 plan |
+| Instances | Opened by detectors and worked by the dispatcher within toolset limits. Every attempt is logged with cost, time and outcome |
+| Learning | Weekly re-rank by success and value over cost. A lane fix applied 3 or more times becomes a candidate step. Adoption goes through the logged service gate |
+| Platform Admin in the loop | An hourly digest. Exceptions only: the charter list and exhausted playbooks |
+
+**D69:** S3 runs to Sat 12 Dec 23:00 AEDT, with new lanes AER2 and SCH2.
+
+**D70:** Autonomy screens in the Admin, built by S3-UI (s1720 to s1729).
+
+**Build order:**
+1. s1689 D66.
+2. E4 remainder: matrix_compare and scholarship compare, so entry and scholarship modules can be switched on.
+3. s1710 D67.
+4. D68 (DEVC) and the Autonomy screens (S3-UI) in parallel.
+
+Plan and prompts: `claude/s3-week-plan-2026-12-06.md`.
