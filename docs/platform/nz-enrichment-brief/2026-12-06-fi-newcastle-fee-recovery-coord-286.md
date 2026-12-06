@@ -226,3 +226,34 @@ Cumulative:27newfees+68datedintakes=95newcanonicalrows/56distinctcourses. All95b
 Allscopedown-codegapcoursesreturned0eligiblefromintake_dates_plan_v3. MonashSemester1Februaryversusmain-teaching1March,andBanking/FinanceSemester1-onlyrestrictionremainheld; nocalendar/dayguess. 100000charactertextcaprequiresmeaningful-sectionreaderfixbyexistingowner; unchangedreadnotrepeated. Sourceabsence/truncationarenotterminal‘nopublished2027value’claims.
 
 Monashv11draftrequiresexplicitInternationalfeeblock+annual48creditstatement+fee-yearbeforeamount,andaccepts7digitCRICOScodes;otherfieldblocksandotherpatternsequalv10(AERentrypreserved). Negativefixturesretained.Notqualifiedoractivated. FI-MONASH-GAINS-1225posted. Cumulative95newcanonicalrows/56courses,allbothv3SQLshowing;50fullyVALID,45storedsyncoutcomespending. Firecrawl36credits,AI0,readerestimateUSD0.1605,notinvoice. WorkcontinuestoQUT294active,112fee118intakegaps,127unioncourses;52boundsnapshots,46unread+6hashreuse;oneofficial2027schedulehashreadoncefrom174duplicateartifactIDs. No new acquisition.
+
+
+## QUT whole cohorts — 6 December 2026, 22:15 AEDT
+
+QUT had 294 active courses, with 182 covered for 2027 fees and 176 for dated 2027 intakes. Audited all 112 fee and 118 intake gaps (127 distinct courses). Container job `bc502e51-c3fc-4eb2-af4a-343282640f6a` completed 47/47 reads with no failures: 46 unread course snapshots plus one retained schedule hash. Six identical hashes were reused; 174 schedule artifact records represented one hash and were read once. No Firecrawl or AI calls by this execution. Reader estimate US$0.0235, not an invoice. Request `96423fc1-c2fc-4442-97e4-22b894da2ec7` is closed. Its all-lane AI window reported US$0.0298; that is not attributed to this execution.
+
+Nine new fees were admitted after rolled-back rehearsals. These preserve the source's course-total or study-period basis. No annual fee was calculated.
+
+| CRICOS | AUD | Basis | Load or duration |
+|---|---:|---|---|
+| 0100526 | 5800 | Course total | 40 credit points;10 weeks |
+| 0100527 | 8700 | Course total | 60 credit points;15 weeks |
+| 0100529 | 8700 | Course total | 60 credit points;15 weeks |
+| 073922J | 5800 | Course total | 40 credit points;10 weeks |
+| 012704B | 13200 | Study period | 48 credit points per study period |
+| 062077K | 2360 | Study period | 5-week study period |
+| 096698M | 21840 | Study period | 48 credit points per study period |
+| 050556E | 13200 | Study period | 48 credit points per study period |
+| 096699K | 21840 | Study period | 48 credit points per study period |
+
+Receipts 108501–108507 and 108529–108530. Final whole-cohort publication revision 1796555581087 acknowledged and advanced 9/9 course heads. All nine fees show in both v3 SQL lookups; both consumer tuition objects are identical and preserve `course_total` or `per_session`, with `annual_amount:null` and `annual_is_derived:false`. Validator outcomes 53820–53826 and 53843–53844 match course, source, evidence and refresh, but remain `cannot_validate/consumer_not_showing` for old stored feeds. Fee coverage is now 191/294. No new intake dates were admitted.
+
+The four English course totals also agree with their exact CRICOS rows in the retained international 2027 guide. Study Abroad explicitly states that it is only available to international students. General English preserves the course page's five-week study-period price; the guide's weekly figure was not used to invent an annual value. International Transfer fees remain per 48-credit-point study period. Source proof and hashes are in each atomic receipt and the QUT v8 fixtures.
+
+Held GCert IT 0101555: the own 2027 page prints AUD23,400 per year for 48 credit points and a six-month course; the 2027 guide prints AUD46,800 and one year. No price or duration conversion was chosen. C39/C77 Layer 4 review `b1a2d668-10da-401e-ab4a-fd338fa1dcee` holds this disagreement. Research ranges and Legal Practice alternatives also remain held. Paramedic Science prints domestic CSP only, not an international fee.
+
+Five bound sources are hubs with incidental CRICOS codes in listing cards: 0100528 (English/pathways hub), 083019B (Communication), 020315D/043548G (Science), 116309D (Courses). These were not admitted as own-course proof. LINK was notified in FI-QUT-HUBS-1248. This is a source-binding problem, not proof that the courses have no 2027 values.
+
+All 103 residual fee and 118 intake gaps have non-terminal per-course reasons under `FI-20261206-QUT-DISPOSITIONS-1244`. The approved main-teaching calendar exists, but it does not establish QUT College English dates or January/special-course applicability. No course dates were guessed. Draft QUT v8 adds delivery fixtures, numeric CRICOS support and corrects the stale calendar note; all other blocks and other patterns match v7. The annual-only fee parser remains unchanged until mixed-basis support is qualified. Nothing was activated.
+
+Cumulative this execution: **104 new rows across 65 courses — 36 fees and 68 dated intakes**. All show in both v3 SQL lookups. Fifty Wollongong intake receipts are fully VALID; 54 stored-feed outcomes remain pending. Firecrawl: 36 credits; own AI: zero; total reader estimate US$0.184. Moving to Victoria University: 279 active, 200 fee and 180 intake gaps, 201 distinct gap courses; 61 unread snapshots submitted, 23 identical hashes reused. ANU and the other concurrent FI execution's assignments remain with that execution.
