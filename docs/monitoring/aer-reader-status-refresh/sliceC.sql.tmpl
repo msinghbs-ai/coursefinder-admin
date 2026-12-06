@@ -2,12 +2,18 @@
 -- Replaces: nothing
 -- Retires: nothing
 do $d$
-declare o jsonb; v_sch bigint;
+declare o jsonb; v_sch bigint; v_brain jsonb;
 begin
   begin
     select count(*) into v_sch from scholarship.scholarships x where x.publication_status = 'published' and x.lifecycle_status = 'active';
   exception when others then v_sch := null;
   end;
+  if to_regclass('pipeline.brain_hourly_digest') is not null then
+    select jsonb_build_object('sydney_hour',to_char(d.hour at time zone 'Australia/Sydney','YYYY-MM-DD HH24:MI'),
+      'opened',d.opened,'solved',d.solved,'exceptions',d.exceptions,'actual_usd',d.actual_usd)
+    into v_brain
+    from pipeline.brain_hourly_digest d order by d.hour desc limit 1;
+  end if;
   select jsonb_build_object(
     'active_courses', (select count(*) from catalogue.courses c where c.lifecycle_status = 'active'),
     'coverage', (select jsonb_object_agg(a.attribute, a.n) from (select a.attribute, count(*) filter (where a.state = 'admitted') n
@@ -15,6 +21,7 @@ begin
     'exact_intake_courses', (select count(distinct i.course_id) from catalogue.course_intakes i join catalogue.courses c on c.id = i.course_id and c.lifecycle_status = 'active'
                               where i.status = 'active' and i.start_date is not null),
     'scholarships_published', v_sch,
+    'brain_hourly', v_brain,
     'api', security.consumer_api_check_v1(),
     'locks', (select count(*) from pipeline.manual_locks),
     'cron_active', (select count(*) from cron.job where active),
