@@ -131,3 +131,5 @@ Universities on automated admission: 31 of 53 (46 modules) at 16:00 on 6 Dec, up
 
 - A source or reader gap is configuration, never a release. Fee schedules are read by the existing fee-schedule reader through registration rows. Downloading sources uses the existing capture routes. Ask "is there a reader or a configuration row for this?" before asking BUILD.
 - Check a lane's exact blocker against its own relay and the university's own site before ruling. Federation publishes its 2027 schedule; its registration row only pointed at an address the university had abandoned.
+
+6 December 2026, BUILD. D66 release s1689 is in Pilot #2012. An authenticated, archived change attaches the matching source uses to the workflow dispatcher. The release tracks each remote acknowledgement, checks weekly Firecrawl credits and flags overdue deliveries. Courses use their own bound evidence and D57. Module-specific admission stays held for a missing governed writer. The exact and behavioural rehearsals passed in runs 47622851019 and 47622856905.
