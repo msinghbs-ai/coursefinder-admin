@@ -50,3 +50,34 @@ Own jobs: UTS65f686e4 fields17 +805eccb9 text17; Newcastle add5395d text2 (binar
 Lessons: reuse identical hashes before rereading; page_text_v1 does not extract native PDF text; distinguish job status ok from usable content; preserve exact programme crosswalks rather than padding CRICOS; compare each apparent gain against existing canonical data; projection readback and stored consumer feed freshness are separate.
 
 Continuation: Deakin252 active /205 with2027 fees,47 gaps; reader a67c9c8b-3e5f-4b64-8720-fd7980976b1d over retained guide plus23 unread bound snapshots, scoped window8ed4ff55-c70f-432d-b9b4-13ec4fdd3a8c. No new capture or AI. Continue exact source-backed university batches; do not duplicate UTS/RMIT/Canberra/ENG work.
+
+
+## 21:19 AEDT addendum — Deakin and Adelaide
+
+Deakin: 252 active courses; 2027 tuition coverage205→206. All47 initial fee gaps compared with retained guide5157994e (no exact matching code among47), plus24 stored-text results. Graduate Certificate of Fine Arts121187M, own 2027 international page bd51d1e8-45e3-4e96-9897-387a5f4568be (SHA6797edfaa99761a8b7b0bec9f269947ffa688c1d0b247e164b88ca5d354cb394), supports AUD20,400 total for4creditpoints within one academic year. Not an annual fee. Rehearsed and committed rowfd733bf4-2192-42b5-8093-af85d71b5352,receipt104273. Publication revision1796551850390 acknowledged1/1; both v3 lookup functions show the exact fee. Validator51456 still cannot_validate consumer_not_showing owing to stale22November storedfeeds.
+
+Same source batch also delivered9 exact2027 DUELI starts for course028769J, all at verified Burwood campus97d9d2a1-75df-4410-83e6-497550654e2c. Stored own international page3a198f8d-4523-4612-bdc4-f3871aa7efd0, SHA1553f0f64bc423a89362b2223d994f06398438639160a222fc0bc01322d20d46, explicitly labels the table2027 and its columns INTAKE / ORIENTATION / START DATE / END DATE. Read START DATE only:
+
+| Intake | 2027 start | Receipt |
+|---|---|---:|
+|1|11January|104545|
+|2|15February|104546|
+|3|22March|104547|
+|4|27April|104548|
+|5|31May|104549|
+|6|12July|104550|
+|7|16August|104551|
+|8|27September|104552|
+|9|8November|104553|
+
+Exact batch rehearsed and rolled back before commit. Nine pre-existing year-null month rows preserved. Nine new dated rows cover one additional course, not nine courses. Publication revision1796552137174 acknowledged1/1; all9 intake readbacks show. All9 receipt validations still cannot_validate consumer_not_showing due storedfeed freshness, with v3 showing.
+
+Deakin residual46 fees have individual non-terminal audit dispositions under msg FI-20261206-DEAKIN-DISPOSITIONS-1019:21 no bound stored exact-course source;23 exact code not proven on retained page;1 domesticCSP/relatedHonours scope;1 own source prints no fee amount. These are recovery holds, not terminal assertions that2027 prices do not exist. Deakin v9 is draft with delivery fixtures; all existing mapping blocks unchanged. Schema check passes, not semantic qualification or activation. Annual-only fee regex and year-scoped DUELI table support require qualification before routine execution. Reader a67c9c8b completed24/24,0failures,estimatedUSD0.012. No Deakin Firecrawl/AI. Window8ed4ff55 closed.
+
+Adelaide COORD-289: map18275a0d stored4999 on-site URLs after /study/ include filtering, but only5 plans. Live map-store tests the active mapping regexp literally; fees/intakes v8 still has unresolved {year}. Low plan count therefore does not prove an incorrect /study/ root. Current official /study/ links Doctor of Philosophy to https://adelaide.edu.au/study/degrees/doctor-of-philosophy/ (no year or /int/), while retained artifacts use legacy /study/degrees/2027/<slug>/int/. Correct discovery include is /study/degrees/, covering both forms. Initial narrower /2027/ suggestion was explicitly corrected in relay FI-20261206-ADELAIDE-PATH-CORRECTION-1015.
+
+Adelaide v13 cloned latestv12 under provider mapping lock, changing only url_pattern to accept numeric-year legacy international and current canonical degree URLs. All other blocks including AER2 entry preserved. Draft schema check passes; current qualification sample count1, so no semantic qualification or activation claimed. No paid remap. Raw rejected URLs are not retained by map-store; two domestic scholarship URLs were wrongly classified as english_policy by broad word matching and are not accepted policy evidence. Relays FI-20261206-ADELAIDE-MAP-1014, PATH-CORRECTION-1015, DRAFT13-1016 preserve findings.
+
+Own cumulative retained delivery at this checkpoint:9 new2027 fee rows across9 courses plus9 new dated intake rows on1 other course. All18 show through v3 lookup/readback; external stored-feed acceptance remains open.
+
+Next: UWA98 residual fee gaps (334 active/236fee-covered). Exact stored list sources INTUG c07fea77, INTPG77dbb557 and INTHDR157745bf already read. Reuse6 same-hash snapshots; existing container joba1726409-2be3-4a7c-9736-4b8b6ee4cfa5 reads34 unseen retained snapshots from40distinct bound artifacts. Scoped window8c8572fd open while job settles. No UWA Firecrawl/AI. Preserve C87: no hand-written UWA intakes.
