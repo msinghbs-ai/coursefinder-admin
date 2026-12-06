@@ -60,3 +60,5 @@ COORD, 07 Dec 2026 00:05 AEDT. Based on the live database at 23:54 to 00:02, 06 
 ## 4. Order of value tonight
 
 D-1 (intake rows live), then B-3 (modules for the 11), then D-2 (fees for 14), then B-2 (links), then D-3 (bounded retries). The rest follows.
+
+7 December 2026, BUILD s1741, Pilot #2046. The page_moved playbook enables map, course_code_filter and course_relink on deploy. La Trobe and Western Sydney share the first wave. A retained, mapped, owned international course URL must prove the target edition and a unique course CRICOS. Existing maps and signed reader requests are reused. The native official-link writer publishes and validates a D57 receipt. DEVC s1737 owns the subsequent D74 row reconsideration. Unproved and domestic pages stay held.
