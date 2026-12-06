@@ -130,3 +130,45 @@ All82 residuals have per-course non-terminal dispositions under `FI-20261206-UWA
 Sydneyv13draftaddsFI deliveryfixturesonly,allotherblocksequalv12(AER2/ENG/SCH2preserved). Notgenericqualificationoractivation. ROADBLOCKrelayFI-SYDNEY-ROADBLOCK-1048,GAINSrelayFI-SYDNEY-GAINS-1105.
 
 Cumulativethisexecution:26newfees+18datedintakes=44canonicalrows/28distinctcourses.35rowsverifiedinbothv3SQLlookups;9Sydneyintakesawaitsharedpublisher. Storedsyncvalidationremainsopen. FC4credits,AI0,readerestimateUS$0.0765;notinvoice. WorkcontinuestoMacquarie295uniongapcourses,165retainedsnapshots,35unreadscheduled+130hashreuse;nooverlapotherFIexecutionUTS/Curtin/UWAintakediagnosis.
+
+
+## Sydney publication recovered and Macquarie batch —21:49AEDT
+
+At21:43AEDT, observed sharedsearchwriterlock released. Normalpublish retry1796553750297ack/head2/2. All9SydneyCETintakes nowshowinbothv3SQLlookups. Validators52853–52861matchcourse/source/evidence/refreshbutremaincannot_validateconsumer_not_showing oldstoredfeeds. PriorSydneypublicationpendingstatementissuperseded. All44newrows/28courses nowshowinbothv3SQLlookupfunctions. No HTTP/UI successclaim; no rowreplay or lockreset.
+
+Macquarie381active,90fee-covered,122datedintake-covered; whole291fee+259intakegaps(295distinctcourses). Read35unreadretainedsources,130samehashesreused; job81fd4506-079d-47e1-b6e7-2a13ecf2936a35/35zeroerrors,estimateUSD0.0175.550typedfielddispositionspersistedFI-MQ-DISPOSITIONS-1114. Historicalhandbooks(2018/2019/2026)anddomesticviewsdonotprove2027internationalvalues. No newcanonicalrowsfromthatbatch. DraftMQ11requiresInternationalFee-payingdirectlybeforeEstimatedannualfeeandselectedcourseyear(`lookingtostartmycoursein2027`);16domesticnegativeand2existingpositivefixtures. Otherfieldblocksunchanged;notactivatedorqualified.
+
+Newofficialsourcecapturedonce: [2027OnshoreInternationalStudentGuide](https://www.mq.edu.au/__data/assets/pdf_file/0003/1366203/2027-Onshore-International-Student-Guide.pdf). Crawl b3842abb-58a6-43c5-a667-2a0cb3f20907 used**32actualFirecrawlcredits**,not5reserved. Evidence1eedb952-beb1-41a9-a0aa-23bf49155722,shaad3e85051cb7da3a579f503c2dae436b8f4c6980356d54cda9e5266bf67718bd. SealedHTML.gz derivedfromPDF,reader aaeb0f20-ecad-497a-96fa-d7d6237dfe93done1/1,71911charactersandfulltailpresent,nottexttruncated. Existingwindowceb29ece-659b-405d-b579-b0fce952064cclosed. Capturechildrequestf3f32f7b-0d14-4bb7-b5e9-e7e54cde93f6usesseparateledger;verifyitsautoclosewhenreconciling,notouterrequest0credits.
+
+Guideexplicitly2027onshoreinternational,butpublishedFebruary2026.58missing-feecodespresent:26owncode+singlepriceonownrow;32onlyidentity/double-degreelist,noexactprice. **26candidatesareheld,notqualified/READY/admitted**: source131feb21-420e-4138-a3dd-a51b3b8a0cd4registeredundermandate286,governedqualification/enrichmentgatepending; currentavailability/edition,C39conflictsandcorrectbasisneedqualification. No rateborrowedfromnextcourseorcombined-degreecomponents. MQ12addsfee_schedulefixturesonly; allotherblocksequalv11.26cases:
+
+- 001396M: printedAUD51000, sourcequalification/edition/basisheld.
+- 027373D: printedAUD63500, sourcequalification/edition/basisheld.
+- 030053E: printedAUD51000, sourcequalification/edition/basisheld.
+- 037303B: printedAUD63500, sourcequalification/edition/basisheld.
+- 060724M: printedAUD45700, sourcequalification/edition/basisheld.
+- 067848J: printedAUD45600, sourcequalification/edition/basisheld.
+- 067858G: printedAUD45600, sourcequalification/edition/basisheld.
+- 075265K: printedAUD63100, sourcequalification/edition/basisheld.
+- 080284J: printedAUD46300, sourcequalification/edition/basisheld.
+- 083781A: printedAUD46500, sourcequalification/edition/basisheld.
+- 083800C: printedAUD46900, sourcequalification/edition/basisheld.
+- 084700K: printedAUD46900, sourcequalification/edition/basisheld.
+- 085296J: printedAUD30900, sourcequalification/edition/basisheld.
+- 086079K: printedAUD46900, sourcequalification/edition/basisheld.
+- 090596K: printedAUD42000, sourcequalification/edition/basisheld.
+- 097386G: printedAUD40800, sourcequalification/edition/basisheld.
+- 097429B: printedAUD46900, sourcequalification/edition/basisheld.
+- 099143M: printedAUD46300, sourcequalification/edition/basisheld.
+- 099150A: printedAUD43900, sourcequalification/edition/basisheld.
+- 099151M: printedAUD49900, sourcequalification/edition/basisheld.
+- 099172F: printedAUD46300, sourcequalification/edition/basisheld.
+- 099295F: printedAUD37900, sourcequalification/edition/basisheld.
+- 113700K: printedAUD43900, sourcequalification/edition/basisheld.
+- 117247E: printedAUD39400, sourcequalification/edition/basisheld.
+- 118458H: printedAUD39300, sourcequalification/edition/basisheld.
+- 118464K: printedAUD45000, sourcequalification/edition/basisheld.
+
+NewguidefielddispositionsFI-MQ-GUIDE-DISPOSITIONS-1125supersedeearliertechnicalsourceholdsfor58feeand38intakecases. Month-onlyintakesremainwithoutguessedday; exactapplicable2027calendar/RuleBproofneeded. ELP097293BownCRICOSpageexplicitlylinksDatesfees; linkedpageprints2027tuitionAU600/WEEKandAU270enrolmentseparately,butownmainpageprintsnoamountandlinkedcalendarisonly2026. Exactlinkedprogrammefeejoinqualificationheld; noannualisationor2027dateyearroll.
+
+Cumulativeatthischeckpoint:44newcanonicalrows/28courses,allbothv3SQLshowing;storedsyncvalidationstillopen. OwnFirecrawl36credits(4Newcastle+32MQ),AI0,readerestimateUSD0.0945,notinvoice. MovingtoUOW256active,86fee+177intakegaps,199unioncourses,163retainedsources;17newreadssubmittedand146hashreused. No newsource/permission/moduleactivationorlockchanges.
