@@ -2607,3 +2607,13 @@ The failed university run was `962b8292` for provider `f02d9d9b`. The plan inclu
 Pilot #2005 (`5a6fb21d`, migration `20261213114000`) extends the hourly lessons-hold detector. A qualifying cohort records one candidate per original hold with its source receipt, action, reason, evidence, before and after. Reviewers can trace each proposed method to its evidenced follow-ups. The configurable threshold `rules.promote_after` defaults to three distinct resolved holds per method. Repeated observations and unchanged follow-ups do not count towards promotion. Recorded for deployment after s1681 and the C35 admin merge.
 
 The release migration passed rolled-back rehearsal 47599155014 (MD5 prefix `402397b3`). Run 47599160526 passed the rolled-back behavioural cases. The job uses its existing schedule. Batch approval, drift canaries and recipe reuse are still open.
+
+### COORD addendum, 6 Dec 2026 13:50 AEDT (s1681, s1682; S3 channel; date correction)
+- s1681 (S3-Build, Pilot #2004, migration 20261213113000): adds the E2 (s1680) release record, so the deploy verifier checks it.
+- s1682 (S3-Build, Pilot #2005, migration 20261213114000): E3 rule candidates. A proposal needs distinct resolved holds, not repeated receipts; live detector md5 8b0afd3b. Both releases were rehearsed and rolled back. No new spec, so the register totals stay at 1431/6197/6062.
+- The S3 channel started at 13:30, after the S2 chats closed cleanly at 12:28:
+  - S3-BUILD and S3-DEVC run in Codex cloud (environment SS-Codex, read-only Supabase access);
+  - S3-PILOTS runs as a ChatGPT dot (lanes FI, FIB, ENG, AER).
+  Prompts are in SS-Pilot project doc `claude/s3-ready-prompts-2026-12-06.md`.
+- C88 (6 Dec 13:36): Codex lanes keep read-only database access. They send relays as files on Pilot branch s2-overnight-2026-12-05 under `docs/dev/2026-12-05-overnight/relays/`, and COORD posts them to the mailbox.
+- Date correction to the addenda of #1654 and #1655: in 2026, Monday is 7 December. D64 "Dot writes directly" ends Monday 7 Dec 2026 at 05:00 AEDT, as the Platform Admin confirmed to the dot at 13:31; this replaces "Mon 8 Dec 09:00". The S2 reset is Monday 7 Dec 05:00 AEDT.
