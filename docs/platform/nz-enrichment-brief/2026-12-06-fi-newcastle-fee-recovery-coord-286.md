@@ -290,3 +290,40 @@ The seven stored captures of the official 2027 fee table—base URL and `?page=1
 Draft v7 corrects the prior rule that relabelled a first-year fee as a total when duration was under one year. It adds regression fixtures and preserves every other owner’s block. It remains a draft, without qualification or activation. The 44 new course reads and eight side-source reads completed without failure; 57 unchanged course hashes were reused. Estimated reader cost was US$0.026, with zero Firecrawl or AI calls. The request is closed.
 
 Cumulative delivery remains 113 new rows across 66 courses. COORD received `FI-20261206-MUR-GAINS-1292`. New order COORD-20261206-295 assigns Canberra, James Cook and UniSQ draft repairs to FI; that work starts next.
+
+## COORD-295: Canberra, James Cook and UniSQ — 6 December 2026, 23:01 AEDT
+
+Canberra remains with the other active FI execution, which already owns its two unchanged failed tests and exact-binding/baseline roadblock (FI-126; ownership reconciled in FI-1296). The actual prior James Cook refusal was **English**, and UniSQ’s was **scholarships**; these were not failed FI fee/intake modules. Those owners’ blocks were preserved.
+
+James Cook **draft v2** (FI-JCU-DRAFT-1311) adds the official `?international` view and safe fee/intake base configuration. A live UI check confirmed that the domestic page has different tuition and lacks the course CRICOS label. The captured international Master of Environment page proves **121754G**, but prints **A$45,712 both as a 2027 total and as an estimated annual fee**. The fee remains held under C39/C77. “Commencing: September” has no entry year or day; the fee year cannot anchor an intake under D11. Evidence `f861b08e-bb41-4c4d-bda4-ecdbe39ca715`, SHA-256 `b09492820eb3022b2db10e95a3af1b8084ecea3ef0163182bfd428b2d6fb372c`. Its fields verification returned the own CRICOS, null fee and no dated intakes as intended. All **258 residual fields across 129 active courses** have nonterminal source-specific holds under `FI-20261206-JCU-DISPOSITIONS-1331`; historical handbook URLs are not evidence of no 2027 publication.
+
+UniSQ **draft v2** established the official `?studentType=international` view. The domestic root captures are unsuitable as international field proof. The first Nursing capture proved **093153B**, A$36,320 annual tuition for 2027, the printed eight-unit load, and three exact starts. The unchanged reader reproduced them while excluding orientation dates. The whole retained-course cohort was then captured once: **58 additional URLs attempted, 57 stored and one NOT_RECORDED** (Associate Degree of Construction); those captures used **zero Firecrawl credits**. With Nursing, **58 international views** were read and checked.
+
+UniSQ **draft v3** (FI-USQ-DRAFT-1348) adds the single-start-column Year-long and Research tables and Psychology’s explicit “Block 1 study period begins” row. The research dates are printed on each own programme page, rather than inferred from a generic calendar. The scholarship block remains identical. This is a draft, not an activation or semantic qualification.
+
+### New UniSQ canonical intakes
+
+| Course | New 2027 starts | Receipts |
+|---|---|---|
+| Theatre 103180A | 15 February | 110608 |
+| Creative Arts (Honours) 077427C | 15 February; 31 May; 13 September | 110645–110647 |
+| PhD 088073M | 11 January; 22 February; 5 April; 17 May; 28 June; 9 August; 20 September; 1 November | 110648–110655 |
+| Professional Psychology 089812F | 18 January | 110656 |
+| Research 108591H | 11 January; 17 May; 9 August | 110657–110659 |
+| Clinical Psychology 0101389 | 18 January | 110705 |
+
+These **17 new rows cover six previously uncovered courses**, moving dated-intake coverage **53→59 of 65**. Governed rehearsals passed, all three publication requests advanced and acknowledged their course heads (revisions 1796558005757, 1796558206521 and 1796558378980), and **all 17 appear in both Website v3 and Zoho v3 SQL lookups**. Validators confirmed course, source, evidence and refresh. Stored consumers remain separately held; the older Zoho feed is dated 22 November. No correct row was replayed. Existing undated rows and unspecified campuses were preserved.
+
+There are **57 exact-course 2027 annual-fee evidence packages**, with no fee writes. Trusted fee identity still fails against the old domestic primary bindings. LINK has the full course IDs, exact international URLs, hashes and quotes in `FI-20261206-USQ-READY-1336` (54 packages) and `FI-20261206-USQ-NUMERIC-READY-1364` (three). Four load corrections under `FI-20261206-USQ-READY-CORRECTION-1357` supersede the assumed eight-unit load for **067687K, 088073M, 108591H and 110845F**; their own pages print annual fees but no eight-unit load. Preserve unspecified load.
+
+The reader’s `readCricosCodes` helper hardcodes a letter as the final character, dropping the literal numeric-final codes **0100380, 0101389 and 0101854** even though the mapping regex permits them. ENG received exact evidence in `FI-20261206-NUMERIC-CRICOS-1362`. The Clinical Psychology date was admitted through D57 using its literal own code and explicit start row; no reader, identity gate or binding was altered.
+
+Cumulative delivery by this execution is **130 new rows across 72 courses: 36 fees and 94 dated intakes**. All have dual v3 SQL readback. The earlier 113 receipts now have **57 VALID and 56 stored-consumer holds**; the 17 new UniSQ rows add 17 stored-consumer holds. Seven older receipts caught up naturally.
+
+### Current executable cursor
+
+Four remaining known UniSQ course links lacking stored pages were submitted once at 23:00: **066075B, 070616K, 093874B, 103177G**. Capture IDs: `360ba441-5519-4f6b-a878-3f61dd324df2`, `97b75292-bfeb-4f20-b7eb-5d2e584db321`, `12d0cf4e-b3e4-4118-82d0-3c8590e7b217`, `cc6d9d7a-62e6-458e-8724-f166820625cd`. Settle and read those, then complete any supported missing-only date batch. The bound research-publication links for Study Abroad 062729A and Student Exchange 095995K are not course pages and remain with LINK. Revisit fees only after the trusted-identity response, without changing gates or copying successor registrations.
+
+The FI request `ade7a511-849b-4ec9-8e3e-a8fa5d18eb01` is still open for this work and should close after the final jobs settle. James Cook’s one source capture used one Firecrawl credit; the UniSQ whole retained-course captures used zero; final four actuals still to settle. No AI calls were made.
+
+An attempted hourly FI continuation task through 12 December 23:00 AEDT **failed: the account has 15 active scheduled tasks, its plan limit**. No task was created and no other lane’s task was changed. No unattended continuation is claimed.
