@@ -2548,3 +2548,11 @@ Pilot #1664 (WITT programme-table draft) is kept as `docs/platform/evidence/2026
   - No state or constraint changes. The validator md5 changes, so the standing jobs pause until the post-deploy qualification passes.
 - **s1668 since deploy:** qualification 27 passed 44 of 44 (md5 328cd1c9). The 36 AER follow-ups are re-judged as their recheck comes round. Refresh lists went to FI, AER and S4-DESC (DEVC-060 to 062). The E2 reconciler rule spec went to BUILD (DEVC-063).
 - **Test:** `cf-247-s1669-validator-v13-scholarship-classes-contract` (7 tests).
+
+### COORD addendum, 6 Dec 2026 11:35 AEDT (E1 engine; validator v13; design v0.2)
+- s1679 (S2-Build, Pilot #2001, migration 20261213110000): engine E1 for D61 "Engine once, configuration everywhere else". It adds workflow templates and stages (`university.standard`: plan, fetch, read, admit, validate, publish, report), the module registry (fees, intakes), the recovery_rules table, generalised `university_runs`, and the `workflow-dispatch` and `workflow-start` rollup targets (no new cron job). Rolled-back rehearsal on Monash ded2c7b7 passed 9 of 9.
+- s1669 (S2-Dev-C, Pilot #2000, migration 20261213110500): write validator v13. Adds held value-only writes, row-named reconciliation classed as not_a_row_write, stable-key scholarship read-back, and the publication holds table as a target.
+- Engine design v0.2 adds D63 "Self-piloting engine" as E3b.
+- Register totals: 1429 specs, 6192 tests, 6057 local.
+- Merge order: #2001, then #2000. After deploy, COORD attaches Monash with `security.workflow_attach_v1`.
+- Next release ranges: Build s1680 to s1689; Dev-C s1690 to s1699.
