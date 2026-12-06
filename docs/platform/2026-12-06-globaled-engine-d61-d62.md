@@ -191,7 +191,9 @@ The found website is written to the adapter `sources` (class `website`, D66). Th
 
 The Admin RPCs require a signed Platform Admin, rank 6. `admin_brain_overview_v1()` returns class, active playbook, queued, solved and exception counts. `admin_brain_roadblocks_v1()` and `admin_brain_exceptions_v1()` list bounded gap summaries with scope, detector, state and timestamps. `admin_brain_playbooks_v1()` lists class definitions, versions, actions and settled attempt totals. `admin_brain_digest_v1()` lists hourly UTC buckets with opened, solved, exceptions and settled USD totals. The UI can render those UTC timestamps in Sydney time.
 
-The remaining D68 work covers additional executable actions, candidate promotion, weekly ranking and the executive digest feed. Each continues from the same gap identity and governed action path.
+**s1692 learning.** The weekly rollup publishes recommendations by multiplying observed success rate by step value and dividing by mean settled cost, with a positive cost floor for free actions. Only sampled steps change recommended position. The signed `admin_brain_learning_v1()` read exposes `rankings` and `candidates`. Candidate evidence comes from the existing E3 cohort and retains the original hold and fix receipts.
+
+The remaining D68 work covers additional executable actions, governed adoption of proposed versions and the executive digest feed. Each continues from the same gap identity and governed action path.
 
 **D69:** S3 runs to Sat 12 Dec 23:00 AEDT, with new lanes AER2 and SCH2.
 
