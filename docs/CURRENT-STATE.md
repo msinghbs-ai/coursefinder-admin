@@ -8411,3 +8411,25 @@ Pilot #1664 (WITT programme-table draft) is kept as `docs/platform/evidence/2026
   - now admitting.
 - `fetch.daily_firecrawl_credits_max` changed from 1000 to 2000 credits. That is US$5.00 a day at the worst marginal top-up price (US$5 for 2,000 credits; firecrawl.dev pricing, read 6 Dec), within the Gate Upgrades charter's US$5.00 daily cap. The Platform Admin can raise it once the plan price is confirmed (Standard plan: 5,050 credits).
 - The S2 lanes are parked (Platform Admin, 12:19). See the master plan status log.
+
+### S3-BUILD, 6 December 2026, s1681 release record
+
+Pilot #2004, commit `0d69d150`, adds migration `20261213113000`. The live head at rehearsal was `20261213112000`. The rolled-back rehearsal passed (run 47598679963, file MD5 prefix `436b73d8`). COORD records this before Pilot merges. After deployment the reconciler verifies s1680 against its recorded migration and three function definitions. It also verifies the migration-only s1681 record.
+
+The failed university run was `962b8292` for provider `f02d9d9b`. The plan included 70 of 92 linked courses (76.09%, threshold 90%). All 22 unplanned links fell outside the configured URL pattern. Another 12 active courses lacked a bound link and were outside the denominator. The mapping owner has the evidence via COORD (BUILD-20261206-1331).
+
+### S3-BUILD, 6 December 2026, s1682 rule candidates
+
+Pilot #2005 (`5a6fb21d`, migration `20261213114000`) extends the hourly lessons-hold detector. A qualifying cohort records one candidate per original hold with its source receipt, action, reason, evidence, before and after. Reviewers can trace each proposed method to its evidenced follow-ups. The configurable threshold `rules.promote_after` defaults to three distinct resolved holds per method. Repeated observations and unchanged follow-ups do not count towards promotion. Recorded for deployment after s1681 and the C35 admin merge.
+
+The release migration passed rolled-back rehearsal 47599155014 (MD5 prefix `402397b3`). Run 47599160526 passed the rolled-back behavioural cases. The job uses its existing schedule. Batch approval, drift canaries and recipe reuse are still open.
+
+### COORD addendum, 6 Dec 2026 13:50 AEDT (s1681, s1682; S3 channel; date correction)
+- s1681 (S3-Build, Pilot #2004, migration 20261213113000): adds the E2 (s1680) release record, so the deploy verifier checks it.
+- s1682 (S3-Build, Pilot #2005, migration 20261213114000): E3 rule candidates. A proposal needs distinct resolved holds, not repeated receipts; live detector md5 8b0afd3b. Both releases were rehearsed and rolled back. No new spec, so the register totals stay at 1431/6197/6062.
+- The S3 channel started at 13:30, after the S2 chats closed cleanly at 12:28:
+  - S3-BUILD and S3-DEVC run in Codex cloud (environment SS-Codex, read-only Supabase access);
+  - S3-PILOTS runs as a ChatGPT dot (lanes FI, FIB, ENG, AER).
+  Prompts are in SS-Pilot project doc `claude/s3-ready-prompts-2026-12-06.md`.
+- C88 (6 Dec 13:36): Codex lanes keep read-only database access. They send relays as files on Pilot branch s2-overnight-2026-12-05 under `docs/dev/2026-12-05-overnight/relays/`, and COORD posts them to the mailbox.
+- Date correction to the addenda of #1654 and #1655: in 2026, Monday is 7 December. D64 "Dot writes directly" ends Monday 7 Dec 2026 at 05:00 AEDT, as the Platform Admin confirmed to the dot at 13:31; this replaces "Mon 8 Dec 09:00". The S2 reset is Monday 7 Dec 05:00 AEDT.
