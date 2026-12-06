@@ -195,6 +195,8 @@ The Admin RPCs require a signed Platform Admin, rank 6. `admin_brain_overview_v1
 
 **s1693 adoption.** In the existing E3 batch review, an approved matching candidate can carry a `brain_playbook` configuration with `class_key`, the expected active `version` and the recommendation's `week_start`. The gate rechecks the existing E3 evidence, exact class reason, active version and latest ranking before publishing a new version. It logs the approval and result in the existing batch decision and Admin job event. Older versions remain available to pinned gaps.
 
+**s1694 action routes.** Steps reference a typed action and its toolset. Service entries retain scoped input, authorisation, reservation, and settlement gates. The stored-read action verifies active bound course evidence and a successful reader receipt for the exact hash. It returns receipt metadata. C77 registration uses the s1711 service. The plain HTTP and D67 search entries remain pending their service gates.
+
 The remaining D68 work covers additional executable actions and the executive digest feed. Each continues from the same gap identity and governed action path.
 
 **D69:** S3 runs to Sat 12 Dec 23:00 AEDT, with new lanes AER2 and SCH2.
