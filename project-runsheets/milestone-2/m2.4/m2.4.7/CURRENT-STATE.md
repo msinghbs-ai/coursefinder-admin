@@ -2617,3 +2617,28 @@ The release migration passed rolled-back rehearsal 47599155014 (MD5 prefix `4023
   Prompts are in SS-Pilot project doc `claude/s3-ready-prompts-2026-12-06.md`.
 - C88 (6 Dec 13:36): Codex lanes keep read-only database access. They send relays as files on Pilot branch s2-overnight-2026-12-05 under `docs/dev/2026-12-05-overnight/relays/`, and COORD posts them to the mailbox.
 - Date correction to the addenda of #1654 and #1655: in 2026, Monday is 7 December. D64 "Dot writes directly" ends Monday 7 Dec 2026 at 05:00 AEDT, as the Platform Admin confirmed to the dot at 13:31; this replaces "Mon 8 Dec 09:00". The S2 reset is Monday 7 Dec 05:00 AEDT.
+
+6 December 2026, S3-BUILD. Pilot #2006, s1683. The release verifier checks each recorded migration and the latest applied owner of each function. Superseded hashes remain in the audit history. Rollback rehearsal 47601401026 passed on 762a9171. The behavioural cases passed in 47599637660. The s1682 and s1683 guards passed with s1682 on main. COORD owns the admin-first merge.
+
+6 December 2026, S3-BUILD. Pilot #2007, s1684. The Platform Admin can review evidenced lessons in batches under rules.review_batch_max. Each approved decision uses a mapping activation through D56, an existing E2 recovery rule or a governed setting change with a reason. Rehearsal 47601369313 passed on df3b38d1. Rolled-back cases in 47600495143 and three local guards cover the decision boundary. COORD owns the admin-first merge.
+
+6 December 2026, S3-BUILD. Pilot #2008, s1685. The weekly sandbox template checks reviewed golden pages against fresh, fenced reader output. Drift holds the affected university and module at the catalogue write fence and opens a flag. A passing reread releases its hold. The plan stage tries accepted first-party site recipes on stored, checksummed text and saves compatible patterns in a draft. No institution-specific fixtures or mappings accompany this release. Rollback rehearsal 47602448898 passed (1e3a18da), behavioural cases 47602471238 passed and 31 local guards passed. COORD owns the admin-first merge after s1684.
+
+6 December 2026, S3-BUILD. Pilot #2009, s1686. The hourly rollup registers evidenced gaps for E3b. The deterministic URL-pattern candidate accepts a plan-gate failure only when every missing linked course falls outside the pattern. It reads the current mapping and owned bound links, then tests the entire observed delta. The approval, draft qualification and D56 adoption workflow is still in BUILD. Migration rehearsal 47602919388 passed (7f9f40a1) and behavioural cases in 47603001250 passed. Thirty-three local guards passed. COORD owns the admin-first merge after s1685.
+
+### COORD addendum, 6 Dec 2026 15:10 AEDT (s1683 to s1686; 30 of 53; D65)
+- Recorded from S3-Build:
+  - s1683 (#2006): the verifier checks the current release owner of each function.
+  - s1684 (#2007): evidenced lesson rules go to the Platform Admin for approval in batches.
+  - s1685 (#2008): weekly golden reads, and accepted site recipes are tried first.
+  - s1686 (#2009): a gap register for engine pilot gaps, with bound url_pattern candidates derived from links (D63).
+  Register totals are now 1436/6207/6072. Merge order: #2006, #2007, #2008, #2009.
+- s1682 is live (head 20261213114000).
+- At 15:01, COORD switched on 13 modules from the S3 lanes' qualifications, through the D56 service path:
+  - VU Sydney and Brisbane intakes, UNSW intakes, Griffith fees and intakes, Sunshine Coast fees, UQ College fees, Charles Darwin intakes, RMIT fees, UWA intakes, Federation intakes, Divinity fees, New England intakes and Torrens intakes.
+  - The function refused every module that had not passed.
+  - Universities on automated admission: 30 of 53 (43 modules).
+- D65 "Use the Firecrawl allotment before it refreshes" (Platform Admin, 6 Dec 14:28): 16,335 Standard-plan credits refresh on 8 Dec 2026.
+  - fetch.daily_firecrawl_credits_max 2000 → 8000; workflow.max_open_runs_per_country 3 → 8; ops_cost.fc_usd_per_credit 0 → 0.00099.
+  - The S3 lanes capture sources for their own universities through the existing routes (14:32: no release needed).
+- New S3 lanes MAP1, MAP2, MAP3 and LINK started 14:15, under the D64 extension.
