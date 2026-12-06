@@ -8417,3 +8417,9 @@ Pilot #1664 (WITT programme-table draft) is kept as `docs/platform/evidence/2026
 Pilot #2004, commit `0d69d150`, adds migration `20261213113000`. The live head at rehearsal was `20261213112000`. The rolled-back rehearsal passed (run 47598679963, file MD5 prefix `436b73d8`). COORD records this before Pilot merges. After deployment the reconciler verifies s1680 against its recorded migration and three function definitions. It also verifies the migration-only s1681 record.
 
 The failed university run was `962b8292` for provider `f02d9d9b`. The plan included 70 of 92 linked courses (76.09%, threshold 90%). All 22 unplanned links fell outside the configured URL pattern. Another 12 active courses lacked a bound link and were outside the denominator. The mapping owner has the evidence via COORD (BUILD-20261206-1331).
+
+### S3-BUILD, 6 December 2026, s1682 rule candidates
+
+Pilot #2005 (`5a6fb21d`, migration `20261213114000`) extends the hourly lessons-hold detector. A qualifying cohort records one candidate per original hold with its source receipt, action, reason, evidence, before and after. Reviewers can trace each proposed method to its evidenced follow-ups. The configurable threshold `rules.promote_after` defaults to three distinct resolved holds per method. Repeated observations and unchanged follow-ups do not count towards promotion. Recorded for deployment after s1681 and the C35 admin merge.
+
+The release migration passed rolled-back rehearsal 47599155014 (MD5 prefix `402397b3`). Run 47599160526 passed the rolled-back behavioural cases. The job uses its existing schedule. Batch approval, drift canaries and recipe reuse are still open.

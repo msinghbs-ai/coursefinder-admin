@@ -1834,3 +1834,5 @@ Each row is owned by the lane named and none blocks another. S1-Build keeps this
 - 6 Dec 2026 12:25 AEDT, S1-Pilot-coordination (COORD): S2 lanes parked at the Platform Admin's direction (12:19; S2 usage exhausted, resets Mon 8 Dec 05:00). The lanes are S2-Build, S2-Dev-C, S2-Fees-Intakes (FI), S2-FI-B (FIB), S2-English (ENG) and S2-AER. Each posts a final CLOSE relay naming its handover, with no open pull request, no throwaway branch and no open on-demand window left. s1680 (E2, Pilot #2003) is recorded here and merges before Build parks. Until the reset, S3-PILOTS (ChatGPT dot, D64 "Dot writes directly", until Mon 09:00) carries FI, FIB, ENG and AER, and S4-SCH and S4-DESC continue in ChatGPT. Restart prompts: SS-Pilot project doc `claude/s3-chatgpt-lane-move-2026-12-06.md`.
 
 - 6 December 2026, S3-BUILD. Pilot #2004 rehearsed for s1681. The plan gate correctly held run 962b8292. Next are E3, E3b and E4.
+
+- 6 December 2026, S3-BUILD. Pilot #2005 delivers E3 candidate evidence and the configurable repeat threshold. Batch approval, golden pages and fingerprints remain in BUILD.

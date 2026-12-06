@@ -168,3 +168,5 @@ Cron stays at 21 active jobs: every new job is a rollup target.
 3. `mdg-daily-cycle` retires automatically once two universities have run end to end and the reconciler is live: that change marks it `retiring` and switches it off (Decision 260).
 
 s1681 (Pilot #2004) supplies the missing E2 release manifest and its own migration record. The reconciler checks both on its existing cadence after deployment.
+
+s1682 (Pilot #2005) records qualifying holds in `pipeline.rule_candidates`. The `pipeline.lesson_rule_proposals` view counts distinct resolved holds with a linked, evidenced before-and-after change. The threshold comes from `rules.promote_after`.
