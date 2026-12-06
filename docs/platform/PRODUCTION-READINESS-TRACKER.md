@@ -38,7 +38,7 @@ Sources: production launch plan v2.0 (gates §4, phases 0 to 10), gap plan v1.0,
 | Gate | Status | Blocker | Plan-ahead |
 |---|---|---|---|
 | 1 Consumer API contracts pass in production | Not started | No production project yet (Phase 0 waits for P1 to P9) | Contract tests already exist in Pilot (s57, v3 guide); carry them to the new repo in Phase 2 |
-| 2 No live-only objects | Not started | Pilot has live-only objects (known) | Phase 1 inventory: a script listing live objects with no migration; start on Pilot now, read-only |
+| 2 No live-only objects | Phase 1 done (7 Dec, S2-Dev-C, s1749) | Inventory `docs/platform/2026-12-07-live-only-inventory.md`: 0 applied migrations without text; 2 live functions with no create statement (`security.fee_admitted_recheck_v2`, `security.ondemand_page_capture_v2`); 2 files not applied (s1556, s1673) | Back-fill migrations for the 2 functions (no-op on production, md5 pre-check); decide s1556 and s1673; phase 2 adds edge functions, storage, grants and body drift |
 | 3 Write checker, D56 and D57 clean for 2 days | Partly | D57 admissions are blocked by the gate | Clean days start counting once D74 is live |
 | 4 Brain live: roadblocks open and close themselves | Partly | Executors missing | The biggest engineering gap; tracked in section A |
 | 5 p95 under 800 ms on Website v3 and Zoho | Not started | Not measured | Add a p95 read to api_request_log reporting (U-6 area) |
