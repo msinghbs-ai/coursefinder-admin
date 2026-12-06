@@ -8372,3 +8372,14 @@ Pilot #1664 (WITT programme-table draft) is kept as `docs/platform/evidence/2026
 - Register totals: 1429 specs, 6192 tests, 6057 local.
 - Merge order: #2001, then #2000. After deploy, COORD attaches Monash with `security.workflow_attach_v1`.
 - Next release ranges: Build s1680 to s1689; Dev-C s1690 to s1699.
+
+### S2-Dev-C record, 6 Dec 2026 12:00 AEDT, database clock (s1690; validator lane)
+
+- **Release (ready to merge, ruling C35; fixes s1669):** Pilot #2002 (head `b37db54e`), migration `20261213111500` (md5 9c4c9939). Rehearsal 47589540134 passed against live head 20261213110500 and was rolled back. Rolled-back integration test 47589538223 passed (`supabase/tests/s1690_holds_target_unkeyed.sql`, md5 ee851e89). Branch `s2/devc-s1690-holds-target-unkeyed`.
+- **Why:** s1669 registered `pipeline.scholarship_publication_holds` as a keyed target, and keyed targets are read only for removals (s1632). S4-SCH's hold corrections 99645 and 99646 came out `key_target_not_removal`.
+- **What changes:** the target is read by its primary key `scholarship_id` (key_columns null). Only that row changes; no function changes. The validator md5 changes, so re-qualify after deploy.
+- **s1669 since deploy:** qualification 29 passed 44 of 44 (md5 66738ead). Read-back:
+  - 99624 to 99639: not_a_row_write.
+  - 99642 and 99643: valid, shown on Website and Zoho.
+  - 99644 and 99647: recovered, held_value_only, withheld on both.
+- **Test:** `cf-247-s1690-holds-target-unkeyed-contract` (2 tests).
