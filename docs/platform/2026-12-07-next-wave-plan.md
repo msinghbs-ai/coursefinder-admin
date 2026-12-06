@@ -46,3 +46,5 @@ The gap plan gets rows flowing. Each wave below is what will break next as volum
 2. Wave 2 items are appended to each lane's list now, in the order above, so they start without waiting.
 3. COORD watches for each signal every 30 minutes. When a signal fires early, that item moves to the front of its lane.
 4. Wave 3 starts as Wave 2 items close. Wave 4 is planned now and starts after 12 Dec with the Platform Admin's decisions.
+
+7 December 2026, BUILD. B-3a s1719, Pilot #2039. Four calendar_missing steps look up the owned calendar, read its retained bytes, extract edition-specific teaching starts and verify the native Rule B decision. The receipt must match provider, year, approved proposal, source URL and hash. Gaps wait for native approval. Daily discovery and a five-minute mapping and calendar work target share the existing rollup dispatchers. Rehearsal 47658544250 rolled back the migration, and behavioural rehearsal 47658826709 recorded the source lookup and refused conflicting dates and scope. Two local guards passed. Production decisions and costs require a live read-back after deployment.
