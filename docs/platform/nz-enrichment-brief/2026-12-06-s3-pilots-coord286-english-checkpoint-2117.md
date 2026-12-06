@@ -66,3 +66,50 @@ Melbourne:442active international,313with existing English,129missing. Prior37ty
 Current next provider: Swinburne English only,11missing of411active international. Submitted exactly four retained artifacts (central policy plus three identity pages) to page_text_v1 job913732ea-f218-435e-8bb5-c258e707abe4. Existing missing cohort has no withdrawn test rows or prior eng_hold events. No duplicate live Swinburne job found. Window87dd8fc6-13db-4b96-8d45-5e46b9c0c683 is open for this job; reader estimateUS$0.002, noAI/noFirecrawl. Complete result assessment and close window before declaring clean state.
 
 Next3: assess Swinburne exact policy exceptions/degree scope; admit supported missing rows with atomic receipts and scoped refresh; retain typed reasons and report qualification/consumer dependencies to COORD. Reconcile new mailbox orders and other executions before the next provider. No claim of uninterrupted unattended execution is made from a single interactive turn.
+
+## Verified checkpoint — 6 December, 21:52 AEDT
+
+This section supersedes earlier validation and open-window statuses. **99 new active English test rows across21courses are now99/99 validator-valid** (latest reason matches). Exact database detail projections and stored Website/Zoho readbacks are proved; authenticated external HTTP delivery remains untested. Swinburne's stale-Zoho hold cleared when stored sync reached6December10:44UTC. No source or canonical mismatch was reported by any of these99validators.
+
+| Provider | New test rows | New covered courses | Canonical receipts | Latest validator result |
+|---|---:|---:|---|---|
+| UNSW |3|1|103852–103854|3valid|
+| UWA |15|5|104233–104247|15valid|
+| Macquarie |6|2|105087–105092|6valid|
+| Swinburne |45|7|105857–105901|45valid|
+| Monash |30|6|106666–106695|30valid|
+| ANU, Melbourne, Torrens, UTS |0|0|Specific audit reasons only|No numeric gains claimed|
+
+Swinburne English-only draftv12, receipt105855, preserves everyv11non-English block including SCH2's scholarships. Five bachelor awards085629D,085630M,087850E,108359E,109241M have seven tests each under the explicit law/non-honours psychological-sciences category; research awards064191C and069920A have five tests each. IELTS6.5/6each; PTE58/50each; TOEFL0–12079/R13W21L12S18; CAE/CPE176/169each. Undergraduates additionally MET59/R55W57L56S48 and LanguageCert67/R60W64L57S70. Research MET/LanguageCert expressly not applicable. Published test-centre, paper-based and dated TOEFL exclusions retained. Central policy9e096a0a SHA6c9e1360c87070aeb08d013843d550e8603dbdb0cbce85c13af7b5f8cea659ec. Known mismatched own pages were not used as identity proof; C91 category scope was used and LINK notified. Initial revision1796553362334 was busy_queued. After Monash proved publisher available, one authorised scoped retry1796553758813 ACK7/7; no canonical insert replay. Both DB routes now show exact projections7/7. Four remaining audit reasons105904–105907:ELICOS, ambiguous MQP/PQP identity and two Sarawak intercampus programmes.
+
+Monash English-only draftv10 receipt106665 preserves allv9non-English/SCH blocks. Exact six non-award registrations034865C,034891A,103844K,103845J,113532K,113533J have five tests each. Published central policyf97db091 SHAad2fb405ec2bd91c67ab5337b07f1957b836207685539e449e7f01d8efd97fa2 explicitly applies University minimum English requirements to non-award study including exchange/study abroad. IELTS6.5/6each; PTE58/50each; CAE/CPE176/169each; LanguageCert67/R60W64L57S70. Conditional three-year test limit retained. TOEFL not collapsed across the source's inconsistent0–20/79 label and1–6scale; AEMG2026-only scores not used for2027. Revision1796553705155 ACK6/6, both DB routes exact6/6; all30receipts valid including both stored consumers. Fourteen remaining reasons106704–106717:6MonashCollege cross-provider codes, clinical/professional scope, Malaysia wrong campus, old2020Pharmacy handbook, DiplomaHE international applicability,4ambiguous standard-nonaward/enabling programmes. LINK notified of six exact wrong CRICOS pairs.
+
+Torrens:70missing now have70specific audit reasons107385–107454, no new numeric rows. Four retained own-page candidates read by3591dc07: three Counselling pages are domestic online admissions, and UX bachelor prints094008C/103346F instead of103344H. Other reasons36bound-no-capture,11unbound,8student portal hubs,7ELICOS scope and4shared discipline/other award pages. Existing English draftv6 with own-course CRICOS/International Admission regex and C20/C33 conflict was preserved. Three recent engineering evidence pages in that draft already have English and were not duplicated. The old2024flyer is merely proposed and has conflicting UG5.5/6/6.5/7; no current C91 default was inferred.
+
+UTS:46missing have46specific reasons107458–107503:19combined awards require the higher of both components,16Most-course policies without exact course scope,6non-award/Foundation programmes,2clinical/date/applicability,2research school tiers,1SILCoffshore. Source4dabb1cc SHA70ebbda4bb1b355a939baba3e790fe877c32ff9c9151303ec590b4327152a1e8, retained reader0677f388. Current source says Overall/Writing for the standard table, not four identical band minima, and explicitly distinguishes named exceptions and research schools. **QA finding:**168existing active IELTS rows linked to this evidence contain all four bands6; source-proposal default also has four6 while quoted table states Writing6only. These168 are candidates for scoped QA, not168proven complete-row errors, and no mass correction was made. Preserve locks and confirm each course scope before any correction.
+
+### Current nine-provider audit
+
+| Provider | Active international | With active English | Missing | Missing without audit reason |
+|---|---:|---:|---:|---:|
+|Australian National University|377|360|17|0|
+|Macquarie University|381|297|84|0|
+|Monash University|582|568|14|0|
+|Swinburne University of Technology|411|407|4|0|
+|Melbourne|442|313|129|0|
+|UWA|334|266|68|0|
+|Torrens|191|121|70|0|
+|UTS|530|484|46|0|
+|UNSW Sydney|667|422|245|0|
+
+Total3915active international courses:3238with existing/new English and677with audit reasons (640new in this execution,37priorMelbourne reasons). This is nine-provider coverage, **not completion of all53 universities**. Reasons are audit eng_hold events; no claim that consumers expose these reasons or that every test alternative is complete.
+
+### Runtime and continuity
+
+Completed own readers: UWA13, Macquarie14, Swinburne4, Monash10, Torrens4, UTS1 =46items, zero failures. Combined reader estimateUS$0.0230, not a billed amount. All used build8a2ea87ea80b. Monash also reused two older reads without re-submission. AI0, Firecrawl0, OpenRouter70.22 unchanged.
+
+All six own on-demand windows are closed: UWAf34a1d9c, Macquarie011e1f11, Swinburne87dd8fc6, Monashf7fa17cf, Torrensceb58cac, UTSf8ebefcf. No owned reader left running. No deletes, schema/settings/switch/permission changes, JWT impersonation, code/deploy/PR or changes to another lane's mapping blocks.
+
+Creating an hourly S3-PILOTS continuation task failed with too_many_active_automations (15/15). No task was created, no existing task was paused or modified, and the separate self-owned MAP1 task remains unchanged. User decision requested asynchronously to pause Australian MSP Brief and free one slot; no approval presumed. Do not claim unattended continuous work is scheduled.
+
+COORD updated through ENG-MONASH-CHECKPOINT and ENG-TORRENS-CHECKPOINT; send latest UTS/99valid reconciliation before next batch. Next3: reconcile live ENG claims; continue unclaimed VictoriaUniversity/Sydney/Newcastle English cohorts from retained evidence; route UTS168candidate band-scope QA and source/link holds without blocking other providers. Existing Divinity/UNE/UniSC writer retains its cohorts. D69 cutoff12December2026at23:00AEDT; this is a checkpoint, not CLOSE.
