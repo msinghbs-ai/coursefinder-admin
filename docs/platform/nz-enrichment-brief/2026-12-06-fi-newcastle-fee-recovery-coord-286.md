@@ -280,3 +280,13 @@ Reader job `f95042fc-b224-4de6-a9d8-32effc897f4f` completed 59/59 items without 
 Cumulative delivery remains **113 new rows across 66 courses: 36 fees and 77 dated intakes**. All appear in both v3 SQL lookups. Fifty Wollongong intake receipts are fully VALID; 63 other receipts retain stored-consumer visibility holds. No correct canonical row was replayed to force those feeds.
 
 Relay `FI-20261206-SWIN-GAINS-1276` posted to COORD. Murdoch is the next batch.
+
+## Murdoch whole residual batch — 6 December 2026, 22:36 AEDT
+
+No canonical rows were admitted. All 134 fee and 120 intake gaps across 137 active courses have retained dispositions under `FI-20261206-MUR-DISPOSITIONS-1286`. Ninety-six course bindings did not establish the catalogue registration’s own CRICOS code; twenty courses had no stored bound source. Fourteen research fee gaps remained unscoped or showed $0 placeholders; five exact-course pages showed 2026 international fees only. Two lacked a bounded international price, and four lacked an applicable exact 2027 start.
+
+The seven stored captures of the official 2027 fee table—base URL and `?page=1..6`—all contain the same first twenty programme rows despite the table stating 119 items. The teaching-calendar capture similarly contains only twenty of 819 periods. No missing rows or generic semester dates were inferred. ENG received `FI-20261206-MUR-PAGINATION-1289`; LINK received `FI-20261206-MUR-IDENTITY-1290` with exact code mismatches and the retained per-course evidence.
+
+Draft v7 corrects the prior rule that relabelled a first-year fee as a total when duration was under one year. It adds regression fixtures and preserves every other owner’s block. It remains a draft, without qualification or activation. The 44 new course reads and eight side-source reads completed without failure; 57 unchanged course hashes were reused. Estimated reader cost was US$0.026, with zero Firecrawl or AI calls. The request is closed.
+
+Cumulative delivery remains 113 new rows across 66 courses. COORD received `FI-20261206-MUR-GAINS-1292`. New order COORD-20261206-295 assigns Canberra, James Cook and UniSQ draft repairs to FI; that work starts next.
