@@ -203,7 +203,9 @@ The Admin RPCs require a signed Platform Admin, rank 6. `admin_brain_overview_v1
 
 **s1698 P0 requalify.** A bounded starter registers the newest eligible AU university draft for each module. The existing workflow dispatcher pins one owned reader job and sends a passing result through the existing D56 gate. A draft version and its hash are pinned independently, so identical mapping JSON keeps the requesting Divinity draft's identity. The workflow records deadline misses and typed refusals for missing evidence, changed versions and service holds.
 
-The remaining D68 work covers additional executable actions and the executive digest feed. Each continues from the same gap identity and governed action path.
+**s1699 Streams and reporting.** An hourly AU snapshot supplies course and provider denominators plus field counts by registered provider type. Signed Platform Admin reads expose the latest Streams snapshot and onboarding counts from the existing sources. Stream B validates the exact submitted D57 receipts against the canonical provider before publishing. The executive status renderer takes the latest recorded D68 hour and settled spend.
+
+The remaining D68 work covers additional executable actions. Each continues from the same gap identity and governed action path.
 
 **D69:** S3 runs to Sat 12 Dec 23:00 AEDT, with new lanes AER2 and SCH2.
 
