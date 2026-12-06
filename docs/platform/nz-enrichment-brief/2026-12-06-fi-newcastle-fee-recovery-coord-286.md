@@ -268,3 +268,15 @@ Added nine exact EAP starts for 082777E: 5 January, 8 February, 15 March, 26 Apr
 Zero new fees. Both English fee statements name 2026 at AU$530 per week plus AU$200 enrolment; the 2027 intake table does not date those fees. Eight international 2027 fee blocks are bound to newer/unproved CRICOS and remain held. Domestic indicative fees and catalogue GC versus bound GD level conflict at 116633C remain held. All 200 residual fee and 179 intake gaps have non-terminal per-course reasons in FI-VU-DISPOSITIONS-1263. VU v9 adds fixtures only; other blocks equal v8, not qualified or activated. GAINS FI-VU-GAINS-1266 posted.
 
 Cumulative this execution:113 new rows/66 courses (36 fees,77 dated intakes), all both-v3-SQL showing;50 full VALID and63 stored-feed outcomes pending. Own Firecrawl36 credits, AI0, reader estimate US$0.2145. Swinburne job f95042fc-b224-4de6-a9d8-32effc897f4f now reads59 unread sources with33 hashes reused, request f5143bf7-ee22-45a7-b424-06b6db0649ca open. No duplicated ANU ownership.
+
+## Swinburne whole residual batch — 6 December 2026, 22:30 AEDT
+
+No canonical fee or intake rows were admitted. The batch covered all 234 fee gaps and 238 dated-intake gaps across 269 active courses. All 472 fields have retained, course-specific dispositions under `FI-20261206-SWIN-DISPOSITIONS-1272`.
+
+The only new exact 2027 start-date candidate, Diploma of Accounting (112487G), explicitly says the course is available only to domestic students. Its CRICOS code and generic international text do not establish international availability. The same explicit restriction was retained for three other own-code courses. Other holds include conflicting 2027 headings and 2026 fee disclaimers, $0 placeholders, blank date tables, and rolling research admissions.
+
+Reader job `f95042fc-b224-4de6-a9d8-32effc897f4f` completed 59/59 items without failure; 33 unchanged hashes were reused. Estimated reader cost was US$0.0295, with zero Firecrawl or AI usage. The request is closed. Mapping draft v13 adds fixtures only and preserves the other owners’ blocks; it is not activated or semantically qualified.
+
+Cumulative delivery remains **113 new rows across 66 courses: 36 fees and 77 dated intakes**. All appear in both v3 SQL lookups. Fifty Wollongong intake receipts are fully VALID; 63 other receipts retain stored-consumer visibility holds. No correct canonical row was replayed to force those feeds.
+
+Relay `FI-20261206-SWIN-GAINS-1276` posted to COORD. Murdoch is the next batch.
