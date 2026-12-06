@@ -8458,3 +8458,13 @@ The release migration passed rolled-back rehearsal 47599155014 (MD5 prefix `4023
   - fetch.daily_firecrawl_credits_max 2000 → 8000; workflow.max_open_runs_per_country 3 → 8; ops_cost.fc_usd_per_credit 0 → 0.00099.
   - The S3 lanes capture sources for their own universities through the existing routes (14:32: no release needed).
 - New S3 lanes MAP1, MAP2, MAP3 and LINK started 14:15, under the D64 extension.
+
+### COORD addendum, 6 Dec 2026 17:05 AEDT (D65, D66; design version 1.1)
+- `docs/platform/2026-12-06-globaled-engine-d61-d62.md` is now at version 1.1, with a new section 8:
+  - what is built and live (E1 to E3b), with 31 of 53 universities on automated admission;
+  - decisions D64, D65 and D66;
+  - the D66 "Monitor-driven refresh" design;
+  - the lessons of 6 Dec.
+- D66 "Monitor-driven refresh" (Platform Admin, 6 Dec 16:52): adapters list their sources; Firecrawl Monitor watches them; a change alert drives the engine. firecrawl.monitor_weekly_credits 160 → 2000. One engine piece for S3-BUILD, after band_compare.
+- Federation registration federation_2027_commencing now points at the current 2027 PDF and is active (fee-schedule reader configuration, 16:45).
+- Fee schedule source audit given to LINK (COORD-254).

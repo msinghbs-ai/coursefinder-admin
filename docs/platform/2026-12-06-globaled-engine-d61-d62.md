@@ -93,3 +93,41 @@ The pilot chats were the way to teach the engine. From now on, the engine runs a
 - gaps opened and closed by engine pilots;
 - days from gap to approved plan to adoption;
 - estimated against actual plan cost.
+
+## 8. Progress and later decisions (version 1.1, 6 Dec 2026, 17:05 AEDT)
+
+### 8.1 What is built and live
+
+| Part | Release | State |
+|---|---|---|
+| E1: workflow templates and stages, module registry, dispatcher and starter | s1679 | Live. QUT, Monash and UTas ran end to end with no chat involved. |
+| E2: reconciler with recovery rules, release records and deploy verifier; mdg-daily-cycle retired by condition | s1680, s1681 | Live |
+| E3: rule candidates, Platform Admin batch approval, golden pages and recipes | s1682, s1684, s1685 | Live |
+| Verifier checks the current release owner of each function | s1683 | Live |
+| E3b (D63): gap register with url_pattern candidates from bound links | s1686 | Live |
+| E4: band_compare (English), matrix_compare (entry), scholarship compare, requalify stage | — | In progress (S3-BUILD) |
+
+Universities on automated admission: 31 of 53 (46 modules) at 16:00 on 6 Dec, up from 17 at 13:00.
+
+### 8.2 Decisions since D63
+
+| # | Plain name | Date | What it means |
+|---|---|---|---|
+| D64 | Dot writes directly | 6 Dec 11:52 | The S3 pilot lanes write under D40 and D57 until Mon 7 Dec 05:00 AEDT. Every write has a receipt and passes the validator. |
+| D65 | Use the Firecrawl allotment before it refreshes | 6 Dec 14:28 | The lanes download every available university source through the existing capture routes before the plan refreshes on 8 Dec. No release. |
+| D66 | Monitor-driven refresh | 6 Dec 16:52 | Each adapter lists its sources; Firecrawl Monitor watches them; a change alert drives the engine. |
+
+### 8.3 D66 "Monitor-driven refresh"
+
+| Step | What happens | Configuration or engine |
+|---|---|---|
+| 1. Sources | Each university's adapter (mapping block `sources`) lists its official sources: fee schedule, academic calendar, course directory and sitemap, entry, English and scholarships pages. Fee schedules link to `pipeline.fee_schedule_registrations` rows. | Configuration (the lanes) |
+| 2. Watch | Firecrawl Monitor watches the adapter's sources. The watchlist is planned from the adapter within `firecrawl.monitor_weekly_credits` (2,000). | Configuration, planned by the engine |
+| 3. Route | A change alert routes by source class through `monitor_routes` rows: fee_schedule goes to the fee-schedule reader; academic_calendar to an intake requalify; course_directory or sitemap to a re-map; a page goes to a university.standard run scoped to the changed pages. | Rows; one engine piece (alert to workflow, webhook check, dead-man) |
+| 4. Update and release | Admit (D57), validator, publish and read back on the consumer APIs. | Existing engine |
+| 5. New countries | Country pack, then register, universities, site map, a draft adapter (D63 plan approved by the Platform Admin), then monitoring. | Configuration plus D63 |
+
+### 8.4 Lessons of 6 Dec
+
+- A source or reader gap is configuration, never a release. Fee schedules are read by the existing fee-schedule reader through registration rows. Downloading sources uses the existing capture routes. Ask "is there a reader or a configuration row for this?" before asking BUILD.
+- Check a lane's exact blocker against its own relay and the university's own site before ruling. Federation publishes its 2027 schedule; its registration row only pointed at an address the university had abandoned.
