@@ -677,3 +677,7 @@ After s1631, no PR is ever raised to change a switch, a limit or a route.
 ## 73. Engine E1: workflows as data (s1679, 6 Dec 2026; D61)
 
 - A university run follows a template (`university.standard`: plan, fetch, read, admit, validate, publish, report). One dispatcher advances every open run by its template's stage kinds, and a starter opens runs on the cadence within the per-country limit; both are rollup targets. Design: `docs/platform/2026-12-06-D61-D62-ENGINE-DESIGN.md`. Spec `cf-247-s1679-engine-e1-workflows-contract`.
+
+## 74. Engine E2: the reconciler (s1680, 6 Dec 2026; D62)
+
+- One reconciler applies recovery rules as rows: stale consumer refresh, dead-man flags for jobs, runs and stages, and the release-record verifier; every action is kept. It retires mdg-daily-cycle once universities run end to end through workflows. Spec `cf-247-s1680-engine-e2-reconciler-contract`.
