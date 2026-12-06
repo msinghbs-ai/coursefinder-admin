@@ -2796,3 +2796,20 @@ Read-back before release: 224 native official-link receipts in seven days, with 
 7 December 2026, S2-Dev-C, s1749 (production readiness gate 2, phase 1). A read-only inventory script, `scripts/live-only-inventory.mjs` in Pilot, compares a live snapshot with every migration folder and the baseline. Report: `docs/platform/2026-12-07-live-only-inventory.md`. 5,017 live objects and 2,726 applied migrations checked. 0 applied migrations without text in the repository. 2 live functions with no create statement in any file (`security.fee_admitted_recheck_v2`, `security.ondemand_page_capture_v2`). 2 migration files never applied (s1556; s1673, superseded by s1677). Tracker gate 2 updated. Spec `cf-247-s1749-live-only-inventory-contract` (2 tests). No database change.
 
 7 December 2026, S2-Dev-C, s1744 release (refusal routing, COORD-20261207-327). Continued staged branch `s3-devc-s1744`, brought up to date with main; it supersedes the provisional s3-devc-s1740 branch with the same content. Pilot #2055 (head `ddeb59ee`), migration `20261213151000` (md5 29967552). Exact requalification refusals become one owner item per provider and module through the D68 dispatcher. An unchanged refusal fingerprint stops a repeat reader call. Fresh rehearsal 47692693240 passed against live head 20261213150500. Rolled-back integration test 47692695111 passed.
+
+7 December 2026, S2-Dev-B (for S3-UI). s1729, Pilot #2056 at 3085f211 (gap closure plan v1.0 U-2, COORD-20261207-310; s930). New signed read `public.admin_university_funnel_v1()` (migration `20261213160500`) lists every priority university in `pipeline.d74_intake_priority` in rank order, then every other university with a D74 result or a refused run; nothing is cut by a limit. For each university it gives:
+- the D74 rows by field from `security.d74_funnel_v1` for the reporting year (Melbourne year plus `d74.intake_reporting_year_ahead`; no typed year): pages stored and read, rows verified, admitted, already filled, D57 checks passed, and holds by reason;
+- `has_results`, so "No D74 results yet" is never shown as zero;
+- live runs by state;
+- refused runs, live and sandbox, by run template, stage and recorded reason, with the last time. Sandbox runs are counted because requalification (`university.requalify`) runs as sandbox, and its refusals are the admission gate's main blocker (G1).
+
+Only a signed Platform Admin (rank 6) can call it. Signed-in users may execute it, anon may not, and it is read only. University funnel reads it, with a search box.
+
+Rehearsal 47694791118 (rolled back, signed as a Platform Admin):
+- reporting year 2027;
+- 53 universities, including all 19 priority ones in rank order (Melbourne, Western Sydney, La Trobe first), 9 of them with D74 results;
+- D74 rows 97 and admitted 6, both equal to `d74_funnel_v1`;
+- refused runs 246, equal to `university_runs` (11 live, 235 sandbox; MODULE_DID_NOT_QUALIFY 163, READER_SUBMISSION_REFUSED 37, PINNED_READER_EVIDENCE_INCOMPLETE 16, NO_COURSE_PAGE_PATTERN 14);
+- an unsigned call is refused (42501).
+
+Test register: the new s1729 spec (5 tests) and the s1720 Autonomy spec (16 to 17 browser tests); totals +1 spec and +6 tests. UI map, SOP 2.95 and UI catalogue updated. C90: this record merges before Pilot #2056. U-3: old-Admin #2015 is closed as superseded by #2023 (s1720 on main).
