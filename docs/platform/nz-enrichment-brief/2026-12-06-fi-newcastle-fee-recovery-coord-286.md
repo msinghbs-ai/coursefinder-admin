@@ -81,3 +81,35 @@ Adelaide v13 cloned latestv12 under provider mapping lock, changing only url_pat
 Own cumulative retained delivery at this checkpoint:9 new2027 fee rows across9 courses plus9 new dated intake rows on1 other course. All18 show through v3 lookup/readback; external stored-feed acceptance remains open.
 
 Next: UWA98 residual fee gaps (334 active/236fee-covered). Exact stored list sources INTUG c07fea77, INTPG77dbb557 and INTHDR157745bf already read. Reuse6 same-hash snapshots; existing container joba1726409-2be3-4a7c-9736-4b8b6ee4cfa5 reads34 unseen retained snapshots from40distinct bound artifacts. Scoped window8c8572fd open while job settles. No UWA Firecrawl/AI. Preserve C87: no hand-written UWA intakes.
+
+
+## UWA residual fee batch — 6 December 2026, 21:30 AEDT
+
+Audited all98 fee gaps at334 active courses. Container page_text job `a1726409-2be3-4a7c-9736-4b8b6ee4cfa5` settled34/34, zero failures; six identical stored hashes reused. No fresh Firecrawl or AI. Reader estimate US$0.017, not an invoice. Request `8c8572fd-b7b4-432e-9c1d-21b1f5f68e36` closed.
+
+Sixteen new2027 international fees retained, coverage236→252/334. Own bound official pages explicitly pair full CRICOS and UWA programme and say Status Available. Rates are printed by the registered2027 fee lists, source `b1a00c4c-eea7-4639-92fa-4755d8c20bc7`. Annual basis is48creditpoints. For the two24-point courses, retain the explicitly printed annual rate; do not misstate it as the course total. Six suffixed-programme cases retain all exact list variants; all variants under each programme have the same annual amount. No differing-price HDR area inferred.
+
+| CRICOS | UWA programme | Annual AUD /48points | Course points in list |
+|---|---|---:|---:|
+| 095412E | 21360 | 52,900 | 24 |
+| 0101328 | 42630 | 54,100 | 96 |
+| 0101919 | 91590 | 51,600 | 192 |
+| 033773D | 00840 | 50,300 | 252 |
+| 088238F | 21350 | 52,900 | 24 |
+| 0100157 | 12590 | 51,200 | 144 |
+| 047155D | 20560 | 52,900 | 48 |
+| 083868E | 21520 | 52,900 | 48 |
+| 088236G | 21550 | 52,900 | 48 |
+| 0100266 | 62560 | 55,300 | 96 |
+| 083850D | 71550 | 49,300 | 72 |
+| 083274J | 40610 | 55,100 | 96 |
+| 103502K | 42660 | 56,400 | 114 |
+| 086296A | 21540 | 49,700 | 120 |
+| 069311D | 11580 | 43,400 | 96 |
+| 083878C | 12540 | 45,200 | 96 |
+
+Committed after rolled-back rehearsals. Receipts105213–105222 and105477–105482; publication revisions1796552754751(10/10 ack/head) and1796552899731(6/6). All16 fee_readback_v2 showing in both Website and Zoho v3 SQL lookup functions. Validators match course/source/evidence/refresh, but outcomes52792–52801 and52804–52809 remain cannot_validate consumer_not_showing because stored Zoho is22November. First ten stored Website snapshots refreshed6December10:26UTC and nowshow; second six stillstale at their check. No HTTP/UI or full stored-consumer success claimed. Do not replay valid admissions to repair sync.
+
+All82 residuals have per-course non-terminal dispositions under `FI-20261206-UWA-DISPOSITIONS-1034`:46 generic research pages lack complete fee-area/CRICOS crosswalk,16 no bound retained exact source,15 own programme/CRICOS pair notproven,4 official unavailable pages(including explicit notavailablein2027),1 pageonlyAvailablein2023. These do not assert unpublished2027fees or close the lifecycle records. Source IDs/hashes/quotes and next actions retained. Draft UWA v8 adds only16delivery fixtures; other blocks equalv7, including ENG and SCH2. Not semantic qualification or activation. C87: zero hand-written UWA intakes.
+
+**Cumulative this execution:**25 newfees plus9datedintakes =34canonical rows across26distinctcourses. All lookup readbacks show; stored-consumer validation remainsopen. Own Firecrawl4credits(Newcastle), AI0, accumulated reader estimateUS$0.0495, actual invoiceunknown. University work continues; this is a checkpoint, not CLOSE.
