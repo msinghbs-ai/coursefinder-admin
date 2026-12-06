@@ -2580,3 +2580,18 @@ Pilot #1664 (WITT programme-table draft) is kept as `docs/platform/evidence/2026
 - **s1680 engine E2 (D62; COORD-226, -229; DEVC-063; live on deploy):** Pilot #2003 (branch `s2-build-e2-wip`, head `3dca902`), migration `20261213112000` (md5 92bd3cbd). One reconciler (rollup target `reconciler`, every 5 minutes, `reconciler.tick_seconds_max`) applies `pipeline.recovery_rules`: `validator_consumer_stale_refresh` (DEVC-063; settings `reconciler.consumer_refresh_max_per_tick` 50, `reconciler.consumer_refresh_min_age_minutes` 30), `rollup_target_overdue` (new `rollup_targets.max_age`), `workflow_run_overdue`, `workflow_stage_too_old`, `release_record_mismatch` (`pipeline.release_records`, `security.release_verify_v1`, seeded for s1679); every action in `pipeline.recovery_actions`. `mdg-daily-cycle` is switched off and marked retiring once `workflow.retire_daily_cycle_after_universities` (2) universities have run end to end.
 - **Rehearsal (rolled back) 47590615367, 47590683915:** 8 of 8. First firing requested 43 course refreshes in 175 ms, the second none again; s1679's record matches live; a wrong record raises the flag; retirement by condition. md5: reconciler d410b6e7, verify 8ba0b074, retire 90a0dfd8.
 - **Spec:** `cf-247-s1680-engine-e2-reconciler-contract` (3 tests; fixture `tests/fixtures/s1680/`).
+
+### COORD addendum, 6 Dec 2026 12:25 AEDT (s1680 E2; S2 parked; Firecrawl cap)
+- s1680 (S2-Build, Pilot #2003, migration 20261213112000): engine E2 for D62 "Self-sufficient, resilient, self-improving". It adds:
+  - one reconciler as a rollup target, running every 5 minutes, with recovery_rules and the recovery_actions log;
+  - five rules: consumer stale refresh (DEVC-063), rollup target overdue, workflow run overdue, workflow stage too old, and release record mismatch;
+  - `pipeline.release_records` and `security.release_verify_v1`;
+  - mdg-daily-cycle retiring by condition once 2 universities finish a workflow run.
+  Rolled-back rehearsals passed 8 of 8. Totals are now 1431/6197/6062.
+- Monash ded2c7b7 ran on the engine workflow:
+  - plan: 391 of 429;
+  - fetch: 20 of 21 rows by direct read, 1 refused with HTTP 403;
+  - read: cycle 8dffbc3d;
+  - now admitting.
+- `fetch.daily_firecrawl_credits_max` changed from 1000 to 2000 credits. That is US$5.00 a day at the worst marginal top-up price (US$5 for 2,000 credits; firecrawl.dev pricing, read 6 Dec), within the Gate Upgrades charter's US$5.00 daily cap. The Platform Admin can raise it once the plan price is confirmed (Standard plan: 5,050 credits).
+- The S2 lanes are parked (Platform Admin, 12:19). See the master plan status log.
