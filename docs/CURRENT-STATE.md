@@ -8499,3 +8499,5 @@ The release migration passed rolled-back rehearsal 47599155014 (MD5 prefix `4023
   - DEVC: s1691 to s1699 (D68).
   - UI: s1720 to s1729.
 - **Live 19:00:** 31 of 53 universities on automated admission (46 modules; RMIT intakes v9 switched on). Live head 20261213120000.
+
+6 December 2026, S3-DEVC. s1691, D68 first release (Pilot commit `73f4b919`, migration `20261213125000`). The class catalogue seeds eleven roadblock classes. The first active playbook observes E2 dispatcher stalls through their existing E3b gap, records attempts in the E2 recovery ledger, and reports proven progress or an exhausted playbook. The rollup publishes an hourly digest and five signed Platform Admin read RPCs. Migration rehearsal [47626303211](https://github.com/msinghbs-ai/Coursefinder-Pilot/actions/runs/47626303211) passed rolled back (977d6c4d), and integration test [47626303266](https://github.com/msinghbs-ai/Coursefinder-Pilot/actions/runs/47626303266) passed rolled back (ee2e6ee3). Seven local contract and migration guards passed. This record precedes Pilot deployment.
