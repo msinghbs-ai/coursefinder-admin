@@ -8435,3 +8435,5 @@ The release migration passed rolled-back rehearsal 47599155014 (MD5 prefix `4023
 - Date correction to the addenda of #1654 and #1655: in 2026, Monday is 7 December. D64 "Dot writes directly" ends Monday 7 Dec 2026 at 05:00 AEDT, as the Platform Admin confirmed to the dot at 13:31; this replaces "Mon 8 Dec 09:00". The S2 reset is Monday 7 Dec 05:00 AEDT.
 
 6 December 2026, S3-BUILD. Pilot #2006, s1683. The release verifier checks each recorded migration and the latest applied owner of each function. Superseded hashes remain in the audit history. Rollback rehearsal 47601401026 passed on 762a9171. The behavioural cases passed in 47599637660. The s1682 and s1683 guards passed with s1682 on main. COORD owns the admin-first merge.
+
+6 December 2026, S3-BUILD. Pilot #2007, s1684. The Platform Admin can review evidenced lessons in batches under rules.review_batch_max. Each approved decision uses a mapping activation through D56, an existing E2 recovery rule or a governed setting change with a reason. Rehearsal 47601369313 passed on df3b38d1. Rolled-back cases in 47600495143 and three local guards cover the decision boundary. COORD owns the admin-first merge.
