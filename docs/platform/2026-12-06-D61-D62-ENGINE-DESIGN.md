@@ -170,3 +170,5 @@ Cron stays at 21 active jobs: every new job is a rollup target.
 s1681 (Pilot #2004) supplies the missing E2 release manifest and its own migration record. The reconciler checks both on its existing cadence after deployment.
 
 s1682 (Pilot #2005) records qualifying holds in `pipeline.rule_candidates`. The `pipeline.lesson_rule_proposals` view counts distinct resolved holds with a linked, evidenced before-and-after change. The threshold comes from `rules.promote_after`.
+
+6 December 2026, S3-BUILD. Pilot #2006, s1683. The release verifier checks each recorded migration and the latest applied owner of each function. Superseded hashes remain in the audit history. Rollback rehearsal 47601401026 passed on 762a9171. The behavioural cases passed in 47599637660. The s1682 and s1683 guards passed with s1682 on main. COORD owns the admin-first merge.

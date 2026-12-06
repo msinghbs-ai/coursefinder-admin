@@ -1836,3 +1836,5 @@ Each row is owned by the lane named and none blocks another. S1-Build keeps this
 - 6 December 2026, S3-BUILD. Pilot #2004 rehearsed for s1681. The plan gate correctly held run 962b8292. Next are E3, E3b and E4.
 
 - 6 December 2026, S3-BUILD. Pilot #2005 delivers E3 candidate evidence and the configurable repeat threshold. Batch approval, golden pages and fingerprints remain in BUILD.
+
+6 December 2026, S3-BUILD. Pilot #2006, s1683. The release verifier checks each recorded migration and the latest applied owner of each function. Superseded hashes remain in the audit history. Rollback rehearsal 47601401026 passed on 762a9171. The behavioural cases passed in 47599637660. The s1682 and s1683 guards passed with s1682 on main. COORD owns the admin-first merge.

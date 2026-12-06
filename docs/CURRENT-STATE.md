@@ -8433,3 +8433,5 @@ The release migration passed rolled-back rehearsal 47599155014 (MD5 prefix `4023
   Prompts are in SS-Pilot project doc `claude/s3-ready-prompts-2026-12-06.md`.
 - C88 (6 Dec 13:36): Codex lanes keep read-only database access. They send relays as files on Pilot branch s2-overnight-2026-12-05 under `docs/dev/2026-12-05-overnight/relays/`, and COORD posts them to the mailbox.
 - Date correction to the addenda of #1654 and #1655: in 2026, Monday is 7 December. D64 "Dot writes directly" ends Monday 7 Dec 2026 at 05:00 AEDT, as the Platform Admin confirmed to the dot at 13:31; this replaces "Mon 8 Dec 09:00". The S2 reset is Monday 7 Dec 05:00 AEDT.
+
+6 December 2026, S3-BUILD. Pilot #2006, s1683. The release verifier checks each recorded migration and the latest applied owner of each function. Superseded hashes remain in the audit history. Rollback rehearsal 47601401026 passed on 762a9171. The behavioural cases passed in 47599637660. The s1682 and s1683 guards passed with s1682 on main. COORD owns the admin-first merge.
