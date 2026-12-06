@@ -172,3 +172,48 @@ Guideexplicitly2027onshoreinternational,butpublishedFebruary2026.58missing-feeco
 NewguidefielddispositionsFI-MQ-GUIDE-DISPOSITIONS-1125supersedeearliertechnicalsourceholdsfor58feeand38intakecases. Month-onlyintakesremainwithoutguessedday; exactapplicable2027calendar/RuleBproofneeded. ELP097293BownCRICOSpageexplicitlylinksDatesfees; linkedpageprints2027tuitionAU600/WEEKandAU270enrolmentseparately,butownmainpageprintsnoamountandlinkedcalendarisonly2026. Exactlinkedprogrammefeejoinqualificationheld; noannualisationor2027dateyearroll.
 
 Cumulativeatthischeckpoint:44newcanonicalrows/28courses,allbothv3SQLshowing;storedsyncvalidationstillopen. OwnFirecrawl36credits(4Newcastle+32MQ),AI0,readerestimateUSD0.0945,notinvoice. MovingtoUOW256active,86fee+177intakegaps,199unioncourses,163retainedsources;17newreadssubmittedand146hashreused. No newsource/permission/moduleactivationorlockchanges.
+
+
+## Wollongong whole cohorts —22:02AEDT
+
+256activecourses; initial170with2027fees,79withdated2027intakes. Whole86fee+177intakegaps(199unioncourses),163retainedsnapshots:17newreads+146samehashreuse. Job59b1f241-59ca-42dd-87cc-c6da43e29238done17/17,zeroerrors. Two retainedschedulehashes readonceeach in3209bff3-798b-45bb-8530-d7111ab1444b(2/2);184artifactIDsallpointtooneidenticalMarkdownhash,not184readerdispatches. NoFirecrawl/AI; readerestimateUS$0.0095. Windowa7f791df-37c6-4802-b71b-e051ba043ed7closed. MQcapturechildf3f32f7b-0d14-4bb7-b5e9-e7e54cde93f6confirmedautoclosed10:44:58UTCwithactual32credits,separatefromouterrequest0.
+
+**50datedintakerows across27newlycoveredcourses:** ownfullCRICOSinboundpageandbounded2027sessionsectionwithInternationalapplicationrow. Exact‘Sessionstart’1March2027(Autumn)/26July2027(Spring),not2026default/dropdown,census,recess,orientation,endordeadline. No campusinferred; existingundatedrowsretained. Rolled-backrehearsalthencommittedreceipts107556–107605,publish1796554365578ack/head27/27. All50readbacksshowinbothv3SQLlookupfunctions. **All50receiptsVALID/matches**,outcomes53175–53224,includingstored-consumercheck. Datedcoursecoverage79→106/256,150stillmissing. SourcePDFrowandsemesterboundariesnevercrossed; aninitialSQLregexdiagnosticspannedAutumnandSpringandwasdiscardedbeforeanywrite. Finalper-rowguardrequiresoneandonlyoneownyear/sessionheaderinsidequotedsection.
+
+| CRICOS | Retained2027startdates |
+|---|---|
+| 104749A | 2027-03-01, 2027-07-26 |
+| 094538K | 2027-03-01, 2027-07-26 |
+| 099680G | 2027-03-01, 2027-07-26 |
+| 091515G | 2027-03-01 |
+| 083839K | 2027-03-01, 2027-07-26 |
+| 105701J | 2027-03-01, 2027-07-26 |
+| 083833E | 2027-03-01, 2027-07-26 |
+| 083343A | 2027-03-01, 2027-07-26 |
+| 083339G | 2027-03-01, 2027-07-26 |
+| 102892K | 2027-03-01, 2027-07-26 |
+| 016108A | 2027-03-01, 2027-07-26 |
+| 081894G | 2027-03-01 |
+| 109393F | 2027-03-01, 2027-07-26 |
+| 102893J | 2027-03-01, 2027-07-26 |
+| 031274F | 2027-03-01, 2027-07-26 |
+| 083346J | 2027-03-01, 2027-07-26 |
+| 0100651 | 2027-03-01, 2027-07-26 |
+| 103038G | 2027-03-01, 2027-07-26 |
+| 094220K | 2027-03-01, 2027-07-26 |
+| 083340D | 2027-03-01, 2027-07-26 |
+| 102891M | 2027-03-01, 2027-07-26 |
+| 118189B | 2027-03-01 |
+| 000612E | 2027-03-01, 2027-07-26 |
+| 068533J | 2027-03-01, 2027-07-26 |
+| 097266E | 2027-03-01, 2027-07-26 |
+| 089656B | 2027-03-01 |
+| 081898D | 2027-03-01, 2027-07-26 |
+
+**OneprintedSESSIONfee:**097853G GraduateCertificateBusinessAdministration, UOW2133, AUD12972commencingsessionfee. Receipt107654,row01173212-8131-4cb5-86e8-57edfb091756. Official2027scheduleevidence0015e00e-6cfc-4aa8-a7af-e54af6bf2cec,shaf9461d787e66b42b766f48fb6ab77e7e695eb1352503241340e7b61d58a63672; ownpagea0efc2f7-677a-4f11-8e2d-120c0068e5fb,shae74f1019d1d59771d0152a0a3982c31fdffc57a6004bfc8fbaa20611d9b78e8d pairsfullCRICOS/UOWprogramme. Existingprovider source5d7205e5-e97a-459e-a7fb-c03d08e815e0approved/bounded. Nosession→annualfactororassumedtotal. Firstpublishbusy_queued1796554706976; observedwriterlockreleasedthenpublish1796554910855ack/head1/1. Bothv3SQLpayloadsexactly`basis:per_session,amount:12972,annual_amount:null,annual_is_derived:false`. Validator53225matchescourse/source/evidence/refreshbutcannot_validateconsumer_not_showing(storedfeeds4December). Notfullstored-consumervalidclaim.
+
+85fee+150intakeresidualtypedoutcomespersistedFI-UOW-DISPOSITIONS-1207. Feeholds:69noownCRICOS;10noexactfeerowinretainedschedule;3ownidentity/sourcequalificationpending;2sharedresearchcodeswithdifferingprices(092064M18264vs23208;091522J23616vs23808);1noboundsource. Intakeholds:137noownCRICOS,9noboundsource,4noownexact2027intakesection. Wrongbound094205Jnotcopiedto094206G. Sourceholdsarenotno2027publication/researchnofeeclaims.
+
+UOWv12draftadds50intake/onefeefixturesandnumeric-endingCRICOSsupport(0100651); allothertopblocksandotherpatternsequalv11(AER2entrypreserved). Notactivated/genericsemanticqualification. RelaysFI-UOW-GAINS-1158andFI-UOW-FEE-PENDING-1212. Pendingfeepublicationstateinlatterissupersededbyverifiedretryabove.
+
+Cumulative:27newfees+68datedintakes=95newcanonicalrows/56distinctcourses. All95bothv3SQLshowing;50UOWintakesfullyVALID,older44plusnewsessionfee45stored-syncoutcomespending. Firecrawl36credits,AI0,readerestimateUS$0.104,notinvoice. Monashwhole272fee+290intakegaps(304unioncourses),194retainedsnapshots:113newreads+81samehashreuse in12f1592f-4283-4ff5-95ba-0a0da21ffe16. Request2bdd5021-a9e4-4099-88bc-dff079d877b1OPENforMonashbatch. No unchangedtruncatedsource rereads. Workcontinues;notCLOSE.
