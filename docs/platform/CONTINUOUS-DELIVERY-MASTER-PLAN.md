@@ -36,6 +36,7 @@ These repeat the rules in `CLAUDE.md`, which win if the two ever differ.
 |---|---|---|---|
 | **Lane 1: API and front end delivery** | `S1-API-Frontend-Delivery` | `zoho-api-v3` export views and functions; Admin and front-end UI components; `docs/integrations/`; `docs/platform/`; test fixtures; register CSVs and documents | Layer 1 adapters and sources; `destination.*` tables; the background deterministic sweep workers (`aer`, `elr`, `fid`, `struct`) |
 | **Lane 2: data and destination (continuous)** | `S2-Data-Destination-Continuous` | Layer 1 adapters and sources; `destination.*` tables; the deterministic sweep workers (`aer`, `elr`, `fid`, `struct`) | Lane 1's areas (*to be confirmed by the Platform Admin*) |
+| **S3-UI: new Admin** | `S3-UI` | The `studysearch-admin` scaffold, Autonomy screens, catalogue carry-over and UI release records under amended D70, s1720 to s1729. | DEVC owns Brain RPCs. Catalogue admissions and the consumer API are outside this lane. |
 
 | **S3-AER-ChatGPT: NZ and Canada AER readers** | `S3-AER-ChatGPT` | NZ/CA providers only: `$0` deterministic entry country-heading HTML reader, governed `security.entry_course_link_v1` NZ provider-name matching, entry-matrix sources/runs and associated NZ/CA tests and evidence; s1041, Wave 3 s1044, Wave 4 s1045, recovery s1064 (54 sourced/no-active: NZ19 and CA35; Pilot #1558 pending full CI; guarded NZ replay and 5 CA allowlist; UNBC official 2021/2022 PDFs edition-held; 0 verified new canonical admissions) and Wave5 s1065 (three batches of 15, eight official sourced, 37 pending discovery) (45 NZ/CA: 32 source claims, 12 no-source holds, one robots block; admissions evidence-gated) (15 providers: 10 source registered, five source holds; release after Pilot #1544) | AU providers, UI/UX, Consumer API G3, manual locks, policy decisions, shared runner capacity; consult S1-RM-Design single-integrator for releases |
 | **S1-RM-Design: AU AER source acquisition** | `S1-RM-Design` | AU Steps 1–2: official source registration, acquisition, stored evidence and source-ready handoff in existing queue | Reader/mapper/admission code, NZ/CA source rows, shared runner, G3, manual locks, spend controls |
@@ -442,6 +443,15 @@ Platform Admin brief of 23 Nov 2026 11:11 AEDT. One admin pull request; no Pilot
 **Handed to S2-Build (Platform Admin order, 23 Nov 12:10):** `s1001` scholarship publishability and promotion; `s1000` AER multi-column and pathway parsing and false-P0 reconciliation; `s1002` safe Layer 4 closures; `s1007` NZ and CA codes and truthful campus reasons; then `s1004` to `s1006` (developer notice; H-08 and H-12 for their parts) and `s1008` (Layer 1 route, approved budget). Contracts: design v1.12 sections A to G. Each completes only with the section I record.
 
 Before 12:10, not done by this lane: any live read (figures are the latest recorded ones), any Pilot change, any approval or publication. Work found for Build is listed in the section's "What Build does with this section" table, in order.
+
+## 4c. S3-UI status (amended D70)
+
+| Deliverable | Status |
+|---|---|
+| Rebase s1700 and add Home, Roadblocks, Playbooks, Exceptions, Learning and Digest | s1720, Pilot #2023. Build, scoped tests and phone checks passed. Admin record prepared for coordination. |
+| Expanded figures, Onboarding and governed controls | Awaiting the remaining live reads and actions. |
+| Catalogue carry-over | Existing catalogue is in service. The new app's C6 read remains pending. |
+| Worker deployment | Cloudflare setup and signed read-back pending. |
 
 ## 5. Lane 2 status
 
@@ -1874,3 +1884,5 @@ Each row is owned by the lane named and none blocks another. S1-Build keeps this
 6 December 2026, S3-DEVC. s1697, D68 and COORD-291 (Pilot candidate `56c96278`, migration `20261213138000`). Bounded detection covers exact D63 plan gaps, overdue module drafts and E3 hold cohorts. The existing brain tick now records observations against matching D63 adoption and D60/D56 qualification receipts, with each step, outcome, elapsed time and cost in the existing recovery ledger. Pending paid routes remain held by their existing proof and spend gates. The signed Platform Admin overview adds AU Streams, run states, spend and engine activity. Three signed controls record exception decisions, publish versioned step switches through E3, and save the caller’s push or email preference. [Exact SQL dry run 47641342408](https://github.com/msinghbs-ai/Coursefinder-Pilot/actions/runs/47641342408) passed rolled back (`db907802`). [Signed integration 47641599669](https://github.com/msinghbs-ai/Coursefinder-Pilot/actions/runs/47641599669) passed rolled back (`898c47a6`). Four local guards passed. This record precedes Pilot deployment.
 
 6 December 2026, S3-BUILD. Pilot #2025, s1714, from the COORD-285 stage-error detector. UQ College's standard run stopped on five HTTP addresses at fetch. The engine records each invalid-address refusal on the plan, retains the original address and continues to the next item. Unrelated errors keep their normal handling. Rollback on run 7698d644 recorded five typed refusals, preserved its four stored pages and advanced the workflow. Exact rehearsal 47638658183 (d295c4c9) and behavioural rehearsal 47638681167 (e8a54dc9) passed. The combined local run passed 26 tests. C35 record before the Pilot merge under C90. No new cron or vendor spend.
+
+6 December 2026, S3-UI. s1720, amended D70, Pilot #2023 at d63fffb5. The rebased `studysearch-admin` scaffold now has Home and signed Platform Admin reads for Roadblocks, Playbooks, Exceptions, Learning and Digest. Exceptions are grouped by opening day. Onboarding shows “Not available yet” pending its read. The Worker build and 51 UI checks passed, including Home and Exceptions at phone width. Cloudflare setup, authenticated Worker read-back, expanded Overview figures, governed controls and the catalogue carry-over remain open. Pilot #2015 is the superseded current-Admin proposal.
