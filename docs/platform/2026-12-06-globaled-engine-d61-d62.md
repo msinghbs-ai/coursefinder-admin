@@ -193,7 +193,9 @@ The Admin RPCs require a signed Platform Admin, rank 6. `admin_brain_overview_v1
 
 **s1692 learning.** The weekly rollup publishes recommendations by multiplying observed success rate by step value and dividing by mean settled cost, with a positive cost floor for free actions. Only sampled steps change recommended position. The signed `admin_brain_learning_v1()` read exposes `rankings` and `candidates`. Candidate evidence comes from the existing E3 cohort and retains the original hold and fix receipts.
 
-The remaining D68 work covers additional executable actions, governed adoption of proposed versions and the executive digest feed. Each continues from the same gap identity and governed action path.
+**s1693 adoption.** In the existing E3 batch review, an approved matching candidate can carry a `brain_playbook` configuration with `class_key`, the expected active `version` and the recommendation's `week_start`. The gate rechecks the existing E3 evidence, exact class reason, active version and latest ranking before publishing a new version. It logs the approval and result in the existing batch decision and Admin job event. Older versions remain available to pinned gaps.
+
+The remaining D68 work covers additional executable actions and the executive digest feed. Each continues from the same gap identity and governed action path.
 
 **D69:** S3 runs to Sat 12 Dec 23:00 AEDT, with new lanes AER2 and SCH2.
 
