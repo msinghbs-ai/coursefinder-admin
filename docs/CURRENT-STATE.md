@@ -8628,4 +8628,4 @@ Rehearsal 47694791118 (rolled back, signed as a Platform Admin):
 - refused runs 246, equal to `university_runs` (11 live, 235 sandbox; MODULE_DID_NOT_QUALIFY 163, READER_SUBMISSION_REFUSED 37, PINNED_READER_EVIDENCE_INCOMPLETE 16, NO_COURSE_PAGE_PATTERN 14);
 - an unsigned call is refused (42501).
 
-Test register: the new s1729 spec (5 tests) and the s1720 Autonomy spec (16 to 17 browser tests); totals +1 spec and +6 tests. UI map, SOP 2.95 and UI catalogue updated. C90: this record merges before Pilot #2056. U-3: old-Admin #2015 is closed as superseded by #2023 (s1720 on main).
+Test register: the new s1729 spec (5 tests) and the s1720 Autonomy spec (16 to 17 browser tests); totals +1 spec and +6 tests. UI map, SOP 2.95 and UI catalogue updated. C90: this record merges before Pilot #2056. U-3: old-Admin #2015 (Autonomy in `src/`) is superseded by #2023 (s1720 in the new Admin) and stays open, pending a decision to close it.
