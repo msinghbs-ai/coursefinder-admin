@@ -8472,3 +8472,14 @@ The release migration passed rolled-back rehearsal 47599155014 (MD5 prefix `4023
 6 Dec 2026, S3-BUILD, s1687, Pilot #2010. D63 adds a capped, pinned plan through the private gateway, a deterministic zero-cost URL-pattern plan, signed Platform Admin review and a stored-evidence sandbox. Adoption checks D56. Exact rollback 47611935136 passed at bb2b5ece with migration MD5 prefix 76d31126. Behavioural rollback 47611940372 passed (de8b7144). After the s553 guard identified a registry read in the first candidate, the gateway took exclusive ownership of the runtime prompt and the registry retained one versioned audit copy. The revised s553, s1687, UI and SOP checks passed (19 tests). Platform Admin SOP 2.84 and the UI map record the review step. Verify the callback, private model gateway and dedicated planning bridge on deployment.
 
 6 December 2026, S3-BUILD. Pilot #2011, s1688. English qualification now compares each admitted course/test receipt with a fresh read on the reviewed mapping and build. The service calls svc_module_compare_submit_v1 with module english, then uni_adapter_mapping_qualify_v2 with baseline english on the completed job. D56 verifies the current cohort and thresholds before activation. Unproved or mixed-test passages remain held. The exact rollback 47615969134 (4fe6f007) and behavioural rollback 47615975817 (0f3b77ed) passed at e65086dc. Twenty-five local guards passed. COORD records and merges s1687 before s1688. Entry and scholarships follow the D66 sequencing in COORD-252.
+
+### COORD addendum, 6 Dec 2026 18:05 AEDT (s1687, s1688; D65 crawls)
+- Recorded from S3-Build:
+  - s1687 (#2010): capped engine pilot plans, sandbox reads and the D56 gate for engine pilots (D63 governance);
+  - s1688 (#2011): English band qualification against admitted course and test rows (E4 band_compare).
+  Register totals are now 1437/6209/6074. Merge order: #2010, then #2011.
+- D65: COORD's on-demand window 2457fa51 is closed.
+  - Done: Sydney crawl, 711 pages and credits; UTS, 450; Curtin, 212.
+  - Failed on bad start configuration (sent to FI, COORD-256): Adelaide (a regex url with an unfilled {year}) and UQ (url "https://").
+  - Firecrawl used since 14:28: 2,115 credits.
+- Headline 31 of 53 (46 modules). Gains this hour: 2027 fees +10, dated intakes +34, from the engine.
