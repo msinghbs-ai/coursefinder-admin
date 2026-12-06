@@ -8411,3 +8411,9 @@ Pilot #1664 (WITT programme-table draft) is kept as `docs/platform/evidence/2026
   - now admitting.
 - `fetch.daily_firecrawl_credits_max` changed from 1000 to 2000 credits. That is US$5.00 a day at the worst marginal top-up price (US$5 for 2,000 credits; firecrawl.dev pricing, read 6 Dec), within the Gate Upgrades charter's US$5.00 daily cap. The Platform Admin can raise it once the plan price is confirmed (Standard plan: 5,050 credits).
 - The S2 lanes are parked (Platform Admin, 12:19). See the master plan status log.
+
+### S3-BUILD, 6 December 2026, s1681 release record
+
+Pilot #2004, commit `0d69d150`, adds migration `20261213113000`. The live head at rehearsal was `20261213112000`. The rolled-back rehearsal passed (run 47598679963, file MD5 prefix `436b73d8`). COORD records this before Pilot merges. After deployment the reconciler verifies s1680 against its recorded migration and three function definitions. It also verifies the migration-only s1681 record.
+
+The failed university run was `962b8292` for provider `f02d9d9b`. The plan included 70 of 92 linked courses (76.09%, threshold 90%). All 22 unplanned links fell outside the configured URL pattern. Another 12 active courses lacked a bound link and were outside the denominator. The mapping owner has the evidence via COORD (BUILD-20261206-1331).

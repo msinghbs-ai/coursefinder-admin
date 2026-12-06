@@ -166,3 +166,5 @@ Cron stays at 21 active jobs: every new job is a rollup target.
 1. `university_runs` is generalised: one run table for every scope, no second table.
 2. Cadence 7 days and 3 open runs per country, both settings (G2) with a label, range, unit and `used_by`.
 3. `mdg-daily-cycle` retires automatically once two universities have run end to end and the reconciler is live: that change marks it `retiring` and switches it off (Decision 260).
+
+s1681 (Pilot #2004) supplies the missing E2 release manifest and its own migration record. The reconciler checks both on its existing cadence after deployment.
