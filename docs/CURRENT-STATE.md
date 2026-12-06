@@ -8343,3 +8343,32 @@ Pilot #1664 (WITT programme-table draft) is kept as `docs/platform/evidence/2026
   - retire `mdg-daily-cycle` automatically once two universities have run end to end.
 - The design does not yet cover D63 "Self-piloting engine" (6 Dec, 10:40): the gap register, AI plan stage, approval job, sandbox pilot and adoption. BUILD adds it as stage E3b. E1 starts now.
 - s1678 is live: head 20261213108500, ondemand-crawl v1.6.0.
+
+- **s1679 engine E1 (D61; COORD-220, -222, -226; live on deploy):** Pilot #2001 (branch `s2-build-e1-wip`, head `71c70a1`), migration `20261213110000` (md5 9b53b987). Workflows are data: `pipeline.workflow_templates`, `pipeline.workflow_stages`, `pipeline.module_registry` (fees, intakes) and `pipeline.recovery_rules` (rows in E2); `university_runs` generalised (template, scope, stage_seq, next_at, lease, attempts, sandbox, stage_state); `university_fetch_plans.crawl_id`. Stage kinds in `security.workflow_stage_v1`: plan, fetch (direct read first; day's Firecrawl credit cap `fetch.daily_firecrawl_credits_max`), read (one controller cycle on the run's build), admit, validate, publish, report. Rollup targets `workflow-dispatch` (every 2 minutes, `workflow.dispatch_tick_seconds_max`) and `workflow-start` (hourly; cadence 7 days, 3 open runs per country), catalogued; no cron job. `security.workflow_attach_v1` attaches an open run. `mdg-daily-cycle` retires in the E2 change.
+- **Rehearsal (rolled back) 47587146271 on Monash run ded2c7b7:** 9 of 9. Plan gate passed 391 of 429 (dispatcher firing 3.1 s); fetch started 10 captures of 21 planned rows and waits; read started a cycle on `fields-v1@8a2ea87ea80b` (fees, intakes); admit admitting; the starter opened 2 runs (3 open in AU, the limit). md5: stage 4eb79d2c, advance 741e5753, dispatch 66de614c, start 8eb46be5, attach dcc9eda2.
+- **Spec:** `cf-247-s1679-engine-e1-workflows-contract` (4 tests; fixture `tests/fixtures/s1679/`).
+
+### S2-Dev-C record, 6 Dec 2026 11:30 AEDT, database clock (s1669; validator lane)
+
+- **Release (ready to merge, ruling C35; COORD-20261206-227, live on deploy):** Pilot #2000 (head `951e6e15`), migration `20261213110500` (md5 c781739a). Rehearsal 47586414519 passed against live head 20261213109500 and was rolled back. Rolled-back integration test 47586203931 passed (`supabase/tests/s1669_validator_scholarship_classes.sql`, md5 399c51b8). Branch `s2/devc-s1669-validator-v13-scholarships`.
+- **Why (S4-SCH, SCH-20261206-006 and -007):**
+  - Held value writes were graded on publishability.
+  - Row-named hold reconciliations that write nothing could not reach not_a_row_write.
+  - Scholarship consumers were never read back (readback_unavailable).
+  - The holds table was not a registered target.
+- **What changes (write validator v13):**
+  - (a) `held_value_only`: an open publication hold and an unpublished award mean value and evidence are proven, not publishability.
+  - (b) `not_a_row_write` for writes_row false with before equal to after.
+  - (c) Stable-key read-back through `public.website_v3_scholarship` and `api.zoho_scholarship_lookup_v1` (read only). Published shows on both; unpublished shows on neither.
+  - (d) `pipeline.scholarship_publication_holds` registered (key scholarship_id, no consumer).
+  - No state or constraint changes. The validator md5 changes, so the standing jobs pause until the post-deploy qualification passes.
+- **s1668 since deploy:** qualification 27 passed 44 of 44 (md5 328cd1c9). The 36 AER follow-ups are re-judged as their recheck comes round. Refresh lists went to FI, AER and S4-DESC (DEVC-060 to 062). The E2 reconciler rule spec went to BUILD (DEVC-063).
+- **Test:** `cf-247-s1669-validator-v13-scholarship-classes-contract` (7 tests).
+
+### COORD addendum, 6 Dec 2026 11:35 AEDT (E1 engine; validator v13; design v0.2)
+- s1679 (S2-Build, Pilot #2001, migration 20261213110000): engine E1 for D61 "Engine once, configuration everywhere else". It adds workflow templates and stages (`university.standard`: plan, fetch, read, admit, validate, publish, report), the module registry (fees, intakes), the recovery_rules table, generalised `university_runs`, and the `workflow-dispatch` and `workflow-start` rollup targets (no new cron job). Rolled-back rehearsal on Monash ded2c7b7 passed 9 of 9.
+- s1669 (S2-Dev-C, Pilot #2000, migration 20261213110500): write validator v13. Adds held value-only writes, row-named reconciliation classed as not_a_row_write, stable-key scholarship read-back, and the publication holds table as a target.
+- Engine design v0.2 adds D63 "Self-piloting engine" as E3b.
+- Register totals: 1429 specs, 6192 tests, 6057 local.
+- Merge order: #2001, then #2000. After deploy, COORD attaches Monash with `security.workflow_attach_v1`.
+- Next release ranges: Build s1680 to s1689; Dev-C s1690 to s1699.

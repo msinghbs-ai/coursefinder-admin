@@ -673,3 +673,7 @@ After s1631, no PR is ever raised to change a switch, a limit or a route.
 ## 72. University API sources: GET with a Cookie header (s1678, 6 Dec 2026; route 4)
 
 - Some sites render a program's requirements from cookies a form sets. A university API source lists the provider's programs × backgrounds, each one GET address and Cookie on the provider's own hosts, captured once (D58) through `security.ondemand_page_capture_v2`. The cookie goes on the direct read only, never to Firecrawl or another host. Carleton is the first (1,572 requests). Spec `cf-247-s1678-api-source-cookie-capture-contract`.
+
+## 73. Engine E1: workflows as data (s1679, 6 Dec 2026; D61)
+
+- A university run follows a template (`university.standard`: plan, fetch, read, admit, validate, publish, report). One dispatcher advances every open run by its template's stage kinds, and a starter opens runs on the cadence within the per-country limit; both are rollup targets. Design: `docs/platform/2026-12-06-D61-D62-ENGINE-DESIGN.md`. Spec `cf-247-s1679-engine-e1-workflows-contract`.
