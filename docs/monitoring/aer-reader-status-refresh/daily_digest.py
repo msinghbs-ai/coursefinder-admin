@@ -186,6 +186,13 @@ def main():
         L.append(f"| {name} | {f'{v:,}' if v is not None else 'not read'} | {pct(v, act) if v is not None else '-'} | {ch} |")
     sch = live.get('scholarships_published')
     L.append(f"| Scholarships (published awards, not courses) | {f'{sch:,}' if isinstance(sch, int) else 'not read'} | - | - |")
+    brain = live.get('brain_hourly')
+    if brain is not None:
+        L.append('\n### GlobalED brain hourly digest\n')
+        L.append('| Sydney hour | Opened | Solved | Exceptions | Actual spend (US$) |')
+        L.append('|---|---|---|---|---|')
+        L.append(f"| {brain['sydney_hour']} | {brain['opened']:,} | {brain['solved']:,} | "
+                 f"{brain['exceptions']:,} | {brain['actual_usd']:.4f} |")
     L.append('\n## 3. Guardrails\n')
     L.append('| Guardrail | Target | Today | OK? |')
     L.append('|---|---|---|---|')
