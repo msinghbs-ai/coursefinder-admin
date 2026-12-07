@@ -1,4 +1,4 @@
-# StudySearch simple flow v1.0: one engine, everything else is configuration
+# StudySearch simple flow v1.1: one engine, everything else is configuration
 
 COORD, 07 Dec 2026 08:40 AEDT. Platform Admin, 08:22: "Read what university, find website, crawl website map, find courses and other documents, scrape and admit data. Blockers can be thousands: develop plugins, readers and adapters, not reprogramming or PRs." This document replaces every earlier per-university build plan. Live figures were read from the database at 08:25 to 08:35.
 
@@ -24,6 +24,32 @@ COORD, 07 Dec 2026 08:40 AEDT. Platform Admin, 08:22: "Read what university, fin
 | 6 Read | Turn stored pages into field values with exact quotes | Adapter `patterns`, `fee`, `calendar`, `english`, `entry` blocks; registered readers (HTML table, accordion, PDF cells, page text, AI quote reader) | Candidate rows with quote and page hash | `mine_patterns`, `reader_gap`, `save_draft` |
 | 7 Prove and admit | Check each row on its own evidence and admit it | D74 row proof; settings for thresholds | Admitted row with receipt, or a held row with a reason | `qualify_by_row`, `course_relink`, `calendar_missing` |
 | 8 Publish and monitor | Serve to Website and Zoho; watch the page; re-read on change | Provider Published switch; monitor cadence setting | Live data; change events | `page_moved`, source-change review |
+
+## 2a. Where each step runs (added in v1.1, 07 Dec 14:45; decision D82)
+
+v1.0 listed the stages but not where each job runs, had no page-text step, and did not record that the old Supabase lanes had been paused since 3 Dec. This section fixes that. Rule (Platform Admin 14:41, D82): **reading work never runs as a Supabase scheduled lane. The workflow controller and validator start each step on demand, and the heavy work runs in the containers.** Confirmed 14:44: the controller and validator, and the consumer APIs (Website v2, Zoho v2), run on Supabase.
+
+| Step | Runs where | Started by | Tool |
+|---|---|---|---|
+| Controller and validator | Database (one controller tick) | Schedule (the only scheduled part) | `university_runs`, `workflow_advance_v1` |
+| 1 University | Database | Controller, on demand | Register import |
+| 2–3 Website and site map | Fetcher (plain HTTP first; Firecrawl when needed) | Controller, on demand | `ondemand_discovery_crawl_v2`, first-party sitemap |
+| 4 Find | Database | Controller, on demand | Plan stage (s1771: every official link) |
+| 5 Scrape | Fetcher (plain HTTP first; Firecrawl render for script-built pages) | Controller, on demand | `ondemand_page_capture_v2` |
+| **5b Page text (new)** | **Reader container** | Controller, on demand, before every qualification and D74 batch | `page_text_v1` |
+| 6 Read | Reader container | Controller, on demand | `fields_v1` with the university's mapping |
+| 6b Qualify and switch on | Database | Controller, on demand | `uni_adapter_mapping_qualify_v2`, `mapping_module_activate_service_v1` (D56) |
+| 7 Prove and admit | Database | Controller, on demand | D74 row proof |
+| 8 Publish and monitor | Website v2 and Zoho v2 APIs (read only) | Consumer request; change watch on demand | G3 frozen surface |
+
+## 2b. Old Supabase lanes being retired (D82)
+
+| What | State | Replaced by |
+|---|---|---|
+| 136 enrichment cron jobs paused on 3 Dec 10:41 (window `2d8fc3ee`) | Off; never lifted (D82) | On-demand container steps above |
+| `coverage-lane-dispatch` crons 427–429 and their lanes: page-text, coverage-discover, coverage-ai-match, provider-facts, central-find, logo-find, programme-read, credential-read and others | Off | Steps 2–6 above |
+
+Retirement follows the housekeeping rule: switched off; marked `retiring` in `pipeline.component_register` with `replaced_by` and `retire_after` (14 days); shown on the Automations screen with state, reason and replacement; then the `cron.unschedule` and drop paste file for the Platform Admin once nothing has used them for 14 days.
 
 ## 3. Pending universities on the flow (live, 08:30)
 
