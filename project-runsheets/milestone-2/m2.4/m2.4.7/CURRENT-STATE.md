@@ -3036,3 +3036,17 @@ The reader build deploys only after COORD confirms. Nothing is added to the cons
   1. The CQU and CSU fee mappings name `identity.course_code_pattern` (configuration, GOLD1).
   2. Their schedules are registered.
   3. Each university is qualified on the schedule route.
+
+8 December 2026, S2-Dev-B: s1811 live; s1812, s1813 and s1814 (COORD-20261208-427 items 15, 11 and 13).
+- s1811 (Pilot #2103) merged at about 11:10 AEDT and was read back: migration head 20261213246200; the gate is in both candidate lists and all three batches; the sample fee rules are in `mapping_sample_row_rule_v1`; the `d74_receipt_withdraw_v1` body md5 da0cd394 matches the file; `d74.withdraw_max_receipts` is 50; the function is service-role only.
+- s1812, item 15, Pilot #2105, migration `20261213246300`: mapping saves record the real writer in `created_by` through `security.session_actor_v1()`. That is `cf.actor` set in the same transaction, else the signed-in email, else `service_role`, else the database role and client (for example `postgres (mgmt-api)`); never the column default 'S1-Build'. A lane names itself with `select set_config('cf.actor','S2-Build',true), security.uni_adapter_mapping_save_v1(...)`.
+- s1813, item 11, Pilot #2106, migration `20261213246400`: `security.calendar_edition_correct_v1(proposal, edition, reason, actor)`, service-role only.
+  - It sets a decision's edition year to the year most of its dated starts are in, or back to an earlier correction's before value. It is logged with the reverse.
+  - The migration corrects USC's approved 2027 calendar (f5681c7c, filed as 2028; 8 of 9 starts in 2027) and checks that Rule B then reads USC Session 1 2027.
+  - Cause reported to COORD, not changed: `calendar_qualify_check_v1` files a calendar under the latest year in its window. 16 approved and 26 held decisions are filed under a year that holds fewer than half of their dated starts (most 2027 calendars filed as 2028, Monash among them).
+- s1814, item 13, Pilot #2107, migration `20261213246500`: new reader rule `all.path_year_segment` (exact, ignored; global exact).
+  - With ignored, a last path segment that is a year is set aside on both the official link and the page before binding. The rest of the path and the query still match exactly.
+  - SCU is set to ignored through `reader_rule_apply_v1`. In the rehearsal, 67 of SCU's 77 stored 2027 handbook pages bind, against 0 before.
+- All three were rehearsed rolled back. Nothing is dropped or deleted, and the consumer API is untouched (G3).
+- Test register: three new specs (8 tests); totals now 1,531 specs and 6,541 tests.
+- C90: this record merges before Pilot #2105, #2106 and #2107. Those merge one at a time in that order.
