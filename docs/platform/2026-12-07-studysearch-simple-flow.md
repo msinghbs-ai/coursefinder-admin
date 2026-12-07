@@ -1,4 +1,4 @@
-# StudySearch simple flow v1.1: one engine, everything else is configuration
+# StudySearch simple flow v1.2: one engine, everything else is configuration
 
 COORD, 07 Dec 2026 08:40 AEDT. Platform Admin, 08:22: "Read what university, find website, crawl website map, find courses and other documents, scrape and admit data. Blockers can be thousands: develop plugins, readers and adapters, not reprogramming or PRs." This document replaces every earlier per-university build plan. Live figures were read from the database at 08:25 to 08:35.
 
@@ -50,6 +50,26 @@ v1.0 listed the stages but not where each job runs, had no page-text step, and d
 | `coverage-lane-dispatch` crons 427–429 and their lanes: page-text, coverage-discover, coverage-ai-match, provider-facts, central-find, logo-find, programme-read, credential-read and others | Off | Steps 2–6 above |
 
 Retirement follows the housekeeping rule: switched off; marked `retiring` in `pipeline.component_register` with `replaced_by` and `retire_after` (14 days); shown on the Automations screen with state, reason and replacement; then the `cron.unschedule` and drop paste file for the Platform Admin once nothing has used them for 14 days.
+
+## 2c. Two ways a run starts: scheduled and on demand (added in v1.2, 07 Dec 18:55)
+
+Platform Admin, 18:46–18:48: one university can be updated without firing the whole system, and any regular controller or validator step can be run on demand, because the containers and toolset are there to do it. The Platform Admin asks; the platform warns, records and, once accepted, runs it. Full design: admin `docs/platform/2026-12-07-ondemand-flow.md` (OnDemand flow v1.0).
+
+| | Scheduled | On demand |
+|---|---|---|
+| Who starts it | The controller tick (`workflow-start`) | The Platform Admin (Run now); read-only steps also Pipeline Operator |
+| When | Each university once every `workflow.university.cadence_days` (1 day, D55 daily cycle; set 18:44) | Any time, outside the cadence |
+| Scope | Whole workflow for each university with an active module | A country, a university, a list of courses or one module or field; the whole workflow or chosen steps |
+| Before it runs | Nothing to confirm | **Warn:** pages, container items and minutes, Firecrawl credits, AI calls and US$, the schedules, caps or limits it goes past, an open run it joins. **Confirm** once (no reason box) |
+| Record | The run row | The run row plus an on-demand request (who, when, scope, steps, preview, overrides) and an on-demand window for spend |
+| Where it runs | Steps as in section 2a (database, fetcher, reader container) | The same steps, the same places |
+| Result | Admitted and held rows; validator notes | The same, written back to the request with the actual cost against the preview |
+
+**Steps that can be run on demand:** discover and map the site; plan the fetch list; capture pages (international view); page text; read fields; read a fee schedule or calendar; qualify a mapping draft; switch a mapping on (Platform Admin, D56); prove and admit (D74), including held rows; relink courses; currency validator; a brain playbook action for a stuck roadblock.
+
+**On demand may override** the cadence, per-tick batch sizes and open-run caps, daily toolset limits and spend alerts (D51, D52), and the queue order. **It never overrides** robots.txt or a challenge page, the frozen Website v2 and Zoho v2 (G3), the manual locks, the D74 row proof, Layer 4 for expanded titles and ambiguous matches, or the account limits (Firecrawl plan, OpenRouter credit floor).
+
+**State today:** the Run now feature (request table, `admin_ondemand_run_v1` preview and run, controller override flag with step subsets, the button in the new Admin) is with S1-Build, with defect 14 (the scheduled start counts every kind of run in its window, so test and refused runs block the daily cycle) and defect 15 (runs stuck in one state with no hold). Until it ships, COORD uses the same path by hand: `university_run_start_v1`, then `workflow_attach_v1` with trigger `on_demand`. First use: 10 feedback universities at 18:46–18:50 (Sydney, UNSW, La Trobe, two VU providers, UNE, Monash, RMIT, Adelaide, ANU).
 
 ## 3. Pending universities on the flow (live, 08:30)
 
