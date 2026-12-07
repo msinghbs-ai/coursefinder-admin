@@ -1880,6 +1880,7 @@ Each row is owned by the lane named and none blocks another. S1-Build keeps this
 - 7 Dec 2026 21:25 AEDT, S2-Build: s1778 AER decision adapter, A3 into configuration (COORD-20261207-407), Pilot #2091, migration 20261213231400; s1777 (#2090) adds the pdf_rows GLOBAL and note-line reading found on the VU and Federation requalification.
 - 7 Dec 2026 22:10 AEDT, S2-Build: s1778 live (adapter run: 403 rows admitted over 9 items); s1779 cell split and qualification rows (#2093), s1784 AER source reader (#2092) ready; part three (COORD-412/414) next.
 - 8 Dec 2026 01:30 AEDT, S2-Build: s1784 AER source reader live (239000; 2 sources attached, 8 held with reasons); s1785 (239500) waits for the Platform Admin; reader build freeze held; part three after 08:00 with a COORD relay.
+- 8 Dec 2026 06:55 AEDT, S2-Build: s1785 (engine defect 13, Pilot #2096, migration 20261213239500) approved by the Platform Admin (COORD-20261208-421) and labelled; s1784 and s1785 specs added to the test register; s1801 engine rules to reader settings (COORD-20261208-420) taken.
 
 - 6 December 2026, S3-BUILD. Pilot #2004 rehearsed for s1681. The plan gate correctly held run 962b8292. Next are E3, E3b and E4.
 
