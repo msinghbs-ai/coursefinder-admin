@@ -3088,3 +3088,14 @@ The reader build deploys only after COORD confirms. Nothing is added to the cons
   - spec `cf-247-s1805-supersede-if-differs-contract` (2 tests);
   - fixture `tests/fixtures/s1805/s1805-tests.sql`.
 - **Not touched:** the consumer API (G3). Nothing is dropped.
+
+### 8 Dec 2026, S2-Build: s1802 fix, original_file falls through to Firecrawl when robots.txt cannot be fetched (COORD-20261208-437)
+
+- **Fault:** read `original_file` (s1802, ondemand-crawl v1.10.0) stopped before Firecrawl with ROBOTS_UNAVAILABLE when the platform could not fetch the host's robots.txt (403).
+  - Hosts affected: CSU cdn.csu.edu.au, Monash and Deakin.
+  - Crawls: f0237549, ca1ff60e and d6ed57ee.
+- **Fix:** ondemand-crawl v1.10.1. ROBOTS_UNAVAILABLE now falls through to the Firecrawl rawBase64 scrape, which applies robots.txt itself (RFC 9309 treats an unavailable robots.txt as unavailable, not as a refusal).
+  - These stay final: a robots.txt that disallows the path (ROBOTS_DISALLOWED), a robots.txt that answers with a challenge (ROBOTS_CHALLENGE), an address off the provider's hosts, another language, and a document over the size cap.
+  - A challenge page is never bypassed.
+- **Guard:** spec `cf-247-s1802-firecrawl-original-file-contract`, same guard and the same 3 tests. Its assertions now check the final-refusal pattern by behaviour.
+- **Release:** edge function only; no migration. Deployed on merge.
