@@ -8788,3 +8788,8 @@ Live today: 63 rows `global`, 1,198 `unresolved`, `applicable_countries` empty e
 Test register: new s1799 spec (read contract, display rules, screen wiring, mocked browser at desktop and phone); s957, s694 and s163 updated to count the new read-only calls. Platform Admin SOP 2.101 and the platform guide (Entry requirements) updated; UI map unchanged.
 
 7 December 2026 22:50 AEDT (database clock), S1-Build, s1796 correction: the migration is renumbered from 20261213220500 to 20261213234000, to take its place in the COORD-409 merge order (after #2082 at 233000, before #2089 at 235000). The release record now carries 20261213234000. COORD agreed the change under GOLD1 (COORD-408). It is database-only and builds no reader, so the COORD-417 freeze does not apply. Pilot #2083 is labelled after this record merges.
+
+8 December 2026, S2-Dev-B. Correction and read-back for the s1783 entry above.
+- **Correction:** the migration is `20261213238000`, not `20261213232000`. It was renumbered twice to stay above the migrations queued ahead of it (COORD-409); the SQL is unchanged.
+- **Merged:** Pilot #2088 merged as abef87b6 at 01:00 AEDT; Deploy on merge and Security gates succeeded. Live head `20261213238000`; `admin_served_and_cost_v1` md5 0675273d (the s1783 body, with `pg_input_is_valid`); anon cannot execute it.
+- **Live read, signed:** 2.8 s on the first call and 1.4 s on the next, against 5.5 s before. Admitted rows meant to be served: 33,239, equal to the database; 32,269 showing; 970 not served (629 not published, 341 not found) at 50 universities. Cost per admitted row US$0.0095.
