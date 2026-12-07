@@ -1874,6 +1874,7 @@ Each row is owned by the lane named and none blocks another. S1-Build keeps this
 - 7 Dec 2026 20:20 AEDT, S2-Build: s1774 AER v2 heading_panels shape (CSU country panels, COORD-20261207-399 item 1), migration 20261213230000; then the PDF_TABLE entry route and the reader build.
 - 7 Dec 2026 20:45 AEDT, S2-Build: s1775 AER v2 pdf_rows shape (VU and Federation ruled PDF tables, COORD-20261207-399 item 1), migration 20261213230100; s1774 live (f734a0e). Next the reader build and requalification.
 - 7 Dec 2026 20:50 AEDT, S2-Build: s1776 a re-read keeps every earlier proposal its new reading does not replace (COORD-20261207-399 (a)), migration 20261213231200; s1775 renumbered to 20261213231100.
+- 7 Dec 2026 21:15 AEDT, S2-Build: s1777 restore of proposals earlier re-reads missed (COORD-20261207-399 (b)), migration 20261213231300; s1776 also marks an earlier reading recorded over with no request (CDU). Merge order COORD-409: s1776, s1777, then s1778 when its dry run passes.
 
 - 6 December 2026, S3-BUILD. Pilot #2004 rehearsed for s1681. The plan gate correctly held run 962b8292. Next are E3, E3b and E4.
 
