@@ -3050,3 +3050,14 @@ The reader build deploys only after COORD confirms. Nothing is added to the cons
 - All three were rehearsed rolled back. Nothing is dropped or deleted, and the consumer API is untouched (G3).
 - Test register: three new specs (8 tests); totals now 1,531 specs and 6,541 tests.
 - C90: this record merges before Pilot #2105, #2106 and #2107. Those merge one at a time in that order.
+
+8 December 2026, S2-Dev-B: s1812 live; s1813 and s1814 renumbered; s1815 (COORD-20261208-427 item 8).
+- s1812 (Pilot #2105) merged at about 11:30 AEDT and was read back: migration 20261213246300 is applied; `uni_adapter_mapping_save_v1` writes `security.session_actor_v1()`; that function's body md5 f0befa6b matches the file; a COORD session with no actor named reads as `postgres (mgmt-api)`.
+- Correction to the entry above: S2-Build's s1804 (Pilot #2104) took migration 20261213247000 first. s1813 is renumbered `20261213247200` (Pilot #2106) and s1814 `20261213247300` (Pilot #2107). Their content is unchanged.
+- s1815, item 8, Pilot #2108, migration `20261213247400`: a Cloudflare reader domain is exempt from the yield breaker when its setting `cloudflare_reader.breaker_exempt.<domain>` is 1. A domain with no setting is not exempt.
+  - Seeded: `cloudflare_reader.breaker_exempt.ondemand = 1` (Settings › Services & limits). The day and month budget gates, the slots and the route switches still apply.
+  - The edit to `svc_cloudflare_reader_v1` is guarded (live body md5 checked first).
+  - Live: 373 on-demand runs and US$6.08 since the last credited admission, against breaker limits of 500 runs and US$10. On-demand readings are admitted by D74 and the course runs, which do not credit Cloudflare runs.
+  - Rehearsed rolled back.
+- Test register: new s1815 spec (2 tests); with S2-Build's s1804 spec the totals are now 1,533 specs and 6,545 tests.
+- C90: this record merges before Pilot #2106, #2107 and #2108. Those merge one at a time in that order.
