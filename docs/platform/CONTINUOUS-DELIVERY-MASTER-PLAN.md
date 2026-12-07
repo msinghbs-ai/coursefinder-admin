@@ -1876,6 +1876,7 @@ Each row is owned by the lane named and none blocks another. S1-Build keeps this
 - 7 Dec 2026 20:50 AEDT, S2-Build: s1776 a re-read keeps every earlier proposal its new reading does not replace (COORD-20261207-399 (a)), migration 20261213231200; s1775 renumbered to 20261213231100.
 - 7 Dec 2026 21:15 AEDT, S2-Build: s1777 restore of proposals earlier re-reads missed (COORD-20261207-399 (b)), migration 20261213231300; s1776 also marks an earlier reading recorded over with no request (CDU). Merge order COORD-409: s1776, s1777, then s1778 when its dry run passes.
 - 7 Dec 2026 21:25 AEDT, S2-Build: s1778 AER decision adapter, A3 into configuration (COORD-20261207-407), Pilot #2091, migration 20261213231400; s1777 (#2090) adds the pdf_rows GLOBAL and note-line reading found on the VU and Federation requalification.
+- 7 Dec 2026 22:10 AEDT, S2-Build: s1778 live (adapter run: 403 rows admitted over 9 items); s1779 cell split and qualification rows (#2093), s1784 AER source reader (#2092) ready; part three (COORD-412/414) next.
 
 - 6 December 2026, S3-BUILD. Pilot #2004 rehearsed for s1681. The plan gate correctly held run 962b8292. Next are E3, E3b and E4.
 
