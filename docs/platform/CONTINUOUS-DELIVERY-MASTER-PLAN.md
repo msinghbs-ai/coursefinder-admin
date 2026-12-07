@@ -1873,6 +1873,7 @@ Each row is owned by the lane named and none blocks another. S1-Build keeps this
 - 7 Dec 2026 11:25 AEDT (database clock), S2-Build: s1770 engine defect 7, the declared international view is planned beside each course address, index-friendly address lookups, Pilot #2068; s1771 live (#2066, dd0b6dd).
 - 7 Dec 2026 20:20 AEDT, S2-Build: s1774 AER v2 heading_panels shape (CSU country panels, COORD-20261207-399 item 1), migration 20261213230000; then the PDF_TABLE entry route and the reader build.
 - 7 Dec 2026 20:45 AEDT, S2-Build: s1775 AER v2 pdf_rows shape (VU and Federation ruled PDF tables, COORD-20261207-399 item 1), migration 20261213230100; s1774 live (f734a0e). Next the reader build and requalification.
+- 7 Dec 2026 20:50 AEDT, S2-Build: s1776 a re-read keeps every earlier proposal its new reading does not replace (COORD-20261207-399 (a)), migration 20261213231200; s1775 renumbered to 20261213231100.
 
 - 6 December 2026, S3-BUILD. Pilot #2004 rehearsed for s1681. The plan gate correctly held run 962b8292. Next are E3, E3b and E4.
 
