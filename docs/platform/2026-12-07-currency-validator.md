@@ -39,7 +39,7 @@ A full run took 13 to 21 s in the rolled-back rehearsals, including the first 61
 
 When the run a note was sent to ends and the note is still open, the step is queued again. The switch `currency.dispatch_on` stops all sending; notes are then only recorded.
 
-## 4. Reads
+## 4. Reads (contract C16 completed by s1792)
 
 **`public.admin_currency_summary_v1(p_country, p_provider, p_code, p_page)`** is contract C16 for the new Admin's Maintenance & freshness screen. It needs a signed-in Curator or higher and is read only.
 
