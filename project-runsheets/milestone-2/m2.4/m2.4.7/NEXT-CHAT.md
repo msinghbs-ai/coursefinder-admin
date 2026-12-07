@@ -2967,3 +2967,21 @@ Test register: new s1783 spec (2 tests); totals +1 spec and +2 tests. C90: this 
 - Adapter: the AER decision adapter decides qualification rows with the row rules plus a scale rule per qualification, held as data in `pipeline.aer_qualification_scales`.
 - Statements: a university's own "no minimum published" statement goes in `catalogue.provider_entry_statements`, recorded by `security.aer_entry_statement_v1`. It is active only when on the university's own page with the quote in the stored text, and an active statement counts as covered.
 The reader build deploys only after COORD confirms. Nothing is added to the consumer API (G3).
+
+8 December 2026, S2-Dev-B: s1810 records a Platform Admin calendar approval where Rule B reads it (COORD-20261208-431). Pilot #2102, migration `20261213246100`.
+- Gap: `security.d74_rule_b_v1` reads only approved `pipeline.calendar_qualify_decisions` rows, and there was no route to record the Platform Admin's 2027 CQU and CSU approvals as such a row.
+- New: `security.calendar_decision_record_v1(p_provider, p_edition, p_url, p_quotes [{period, date, quote}], p_reason, p_approved_by)`. It is callable only by the service role or the database owner (a COORD direct session).
+- Checks:
+  - The address is one of the provider's own intake-calendar sources.
+  - The evidence is the latest capture of that address that has a `page_text_v1` reading.
+  - Every quote is printed on that page text, and its period is printed in the quote.
+  - The date is a full date in the edition year, with its day and month printed in the quote and the year printed in the quote or in a heading of the page. No day is inferred from a month.
+  - A period that another live calendar of the edition dates differently is refused.
+- Writes: an approved reading (parser `platform-admin-recorded-v1`) and its approved decision row (rule `platform_admin_recorded`, with the edition year and dated quotes). Both are logged in `pipeline.admin_control_events` with the reverse `security.calendar_qualify_withdraw_v1`.
+- Rehearsal (rolled back):
+  - CQU 2027 (8 Mar, 12 Jul, 8 Nov) and CSU 2027 (1 Mar, 12 Jul, 15 Nov) recorded; Rule B then matches them.
+  - Seven refusals behaved as expected: duplicate record, wrong day, month-only date, quote not printed, period not in quote, year not printed, wrong address.
+  - Withdrawing a decision returns Rule B to `RULE_B_APPROVED_CALENDAR_REQUIRED`.
+- Nothing is dropped or deleted. No table, job, setting or screen is added. The consumer API is untouched (G3).
+- Test register: regenerated from main plus s1810 (new spec, 4 tests). It also picks up rows earlier records missed (s1783, s1797, s1798, s1800, s1802 portal). Totals are now 1,527 specs and 6,529 tests.
+- C90: this record merges before Pilot #2102.
