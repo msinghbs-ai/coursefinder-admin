@@ -891,7 +891,7 @@ The separate `studysearch-admin` Worker registers these routes in `admin/src/lib
 
 | Section | Screen | Address | Opens from | Component | Server reads |
 |---|---|---|---|---|---|
-| Overview | Home | `#/` | Curator | `admin/src/screens/Autonomy.jsx` | `admin_brain_overview_v1`, `admin_brain_streams_v1` |
+| Overview | Home | `#/` | Curator | `admin/src/screens/Autonomy.jsx` | `admin_brain_overview_v1`, `admin_brain_streams_v1`, `admin_served_and_cost_v1` |
 | Catalogue | Courses | `#/courses` | Curator | Placeholder | `admin_catalogue_v1` |
 | Catalogue | Providers | `#/providers` | Curator | Placeholder | `admin_catalogue_v1` |
 | Catalogue | Provider contacts | `#/provider-contacts` | Curator | Placeholder | `admin_catalogue_v1` |
@@ -915,7 +915,6 @@ The separate `studysearch-admin` Worker registers these routes in `admin/src/lib
 | Control plane | Routes & builds | `#/routes` | PIM Admin | Placeholder | — |
 | Control plane | Rules | `#/rules` | PIM Admin | Placeholder | — |
 | Control plane | Maintenance & freshness | `#/freshness` | Curator | `admin/src/screens/Freshness.jsx` | `admin_currency_summary_v1` |
-| Control plane | Workflow & automations | `#/workflow` | Curator | `admin/src/screens/Workflow.jsx` | `admin_workflow_automations_v1` |
 | Control plane | Countries | `#/countries` | PIM Admin | Placeholder | — |
 | Quality | Evidence | `#/evidence` | Curator | Placeholder | `admin_evidence_v1` |
 | Quality | Human edits | `#/human-edits` | Pipeline Operator | Placeholder | `admin_layer4_inbox` |

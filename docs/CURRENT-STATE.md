@@ -8737,3 +8737,20 @@ Rehearsal 47781927441 (rolled back, signed, on SAE):
 Test register: new s1781 contract spec (5 tests); totals +1 spec and +5 tests. UI map, SOP 2.98 and UI catalogue updated. C90: this record merges before Pilot #2080. The `fee_bands` reader key (D81) is still S2-Dev-C's; until it ships, saved fee bands are configuration only.
 
 7 December 2026 20:03 AEDT (database clock), S1-Build, s1796 release (LINK-20261207-146 item 2). Pilot #2083 (branch `s1-build-s1796-view-rule`), migration `20261213220500`, live on deploy. The currency validator now applies a university's declared page view (click, cookie, local storage, or a query or suffix missing from the address) only to links that match the mapping's url_pattern ({year} read as the reporting year), or to every link when the mapping names no pattern. Handbook links (Macquarie, UNSW, ANU) therefore no longer carry LINK_NOT_INTERNATIONAL. The evidence rules (a stored page read as the local view, or a missing marker) are unchanged. Rehearsal 47785813736 (Macquarie): 107 wrong notes close; 126 stay open on find-a-course pages that need the International choice. After deploy, S1-Build runs the validator for the universities with view-rule notes. Spec `cf-247-s1796-currency-view-rule-contract` (2 tests). Also live since 19:24: s1795 (Pilot #2078). Defect 15 closed the UTS, Swinburne, TAFE Queensland and Le Cordon Bleu runs. The Platform Admin ran PASTE-20261207-s1795-mdg-bursts-parallel.sql at 19:44 (index mdg_bursts_one_draining gone), so universities read in parallel. The s1795 acceptance waits for the studysearch-admin Workers Build (root admin/) and a Platform Admin click. The S1-Build mailbox check-in runs every 20 minutes from this chat (Platform Admin, 19:58). C90: this record merges before Pilot #2083.
+
+7 December 2026, S2-Dev-B. s1782, Pilot #2084 (COORD-20261207-313 U-5 and U-6; next-wave plan W2-5, W3-2, W3-4; s930; G2; G3). The new Admin Home reads `public.admin_served_and_cost_v1(page)` (migration `20261213220200`; signed Platform Admin; read only). It has three cards:
+- **Admitted but not served:** current valid write-validator outcomes on catalogue tables and scholarships, with the website state the validator saw (showing, not published, not found, not checked), by university and field. It reads the validator's own record, never the consumer API.
+- **Cost per admitted row:**
+  - window: the last `cost.window_days` (new setting, 7);
+  - Firecrawl credits by university at `ops_cost.fc_usd_per_credit`; AI US$ platform-wide; distinct rows admitted;
+  - credits spent where nothing was admitted, and Tier 1 rows;
+  - paged by credits, `cost.page_size` (new setting, 50) a page.
+- **Accuracy audit:** "Not measured yet" until W3-2's independent sample exists (S2-Build B-8).
+
+Rehearsal 47786058256 (rolled back; every total equals the database):
+- 30,109 admitted rows at 47 universities, 29,171 showing; 938 not served (629 Western University, not published; 309 not found);
+- 7 days: 50,622 credits (US$50.12) plus US$3.94 AI for 5,017 rows, US$0.0108 a row;
+- 16,509 credits went to 1,094 universities and providers that admitted nothing;
+- anon refused; 2.1 s per read and 27 KB.
+
+U-5's accuracy half stays held (no source). Test register: two new s1782 specs (5 contract tests and 1 browser test); totals +2 specs and +6 tests. UI map, SOP 2.99 and UI catalogue updated. C90: this record merges before Pilot #2084.
