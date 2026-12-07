@@ -8735,3 +8735,5 @@ Rehearsal 47781927441 (rolled back, signed, on SAE):
 - a stale save was refused, and anon was refused (42501).
 
 Test register: new s1781 contract spec (5 tests); totals +1 spec and +5 tests. UI map, SOP 2.98 and UI catalogue updated. C90: this record merges before Pilot #2080. The `fee_bands` reader key (D81) is still S2-Dev-C's; until it ships, saved fee bands are configuration only.
+
+7 December 2026, S1-Admin-UI, s1794 re-raised (COORD-20261207-385). Pilot #2077 closed unmerged when its stacked base (#2076, s1793, merged as 20006f4d) was deleted, so s1794 is now **Pilot #2082** against main (branch `ui/s1794-workflow-v2`). The migration moved from `20261213211000` to **`20261213230000`**, because S2-Dev-C's `20261213220000` and S2-Dev-B's `20261213220100` (s1781) merged above it; the content is unchanged (rehearsal 47785283218, rolled back, md5 73904286, probe: function present, setting 7). The s1794 line above therefore reads the old number. Platform Admin SOP for this screen is now 2.99 (2.98 was taken on main). Test register, UI map and SOP mirror regenerated from the branch. Item 3 (course notes on Courses) still waits for C6.
