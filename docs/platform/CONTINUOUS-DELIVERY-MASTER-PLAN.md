@@ -1883,6 +1883,7 @@ Each row is owned by the lane named and none blocks another. S1-Build keeps this
 - 8 Dec 2026 06:55 AEDT, S2-Build: s1785 (engine defect 13, Pilot #2096, migration 20261213239500) approved by the Platform Admin (COORD-20261208-421) and labelled; s1784 and s1785 specs added to the test register; s1801 engine rules to reader settings (COORD-20261208-420) taken.
 - 8 Dec 2026, S2-Build: s1801 engine rules to reader settings (COORD-20261208-420, -422, -423), migration 20261213241000 and fee-schedule-etl v0.9.13; s1785 (#2096) merged 06:58 AEDT and read back.
 - 8 Dec 2026 08:05 AEDT, S2-Build: s1801 (#2098) live and read back; s1802 Firecrawl original file to storage (COORD-20261208-425), Pilot #2100, migration 20261213242000, ondemand-crawl v1.10.0.
+- 8 Dec 2026 09:55 AEDT, S2-Build: s1802 (#2100) live; s1803 global qualifications (part three, COORD-20261207-412/414), Pilot #2101, migration 20261213243000; reader build after COORD confirms.
 
 - 6 December 2026, S3-BUILD. Pilot #2004 rehearsed for s1681. The plan gate correctly held run 962b8292. Next are E3, E3b and E4.
 
