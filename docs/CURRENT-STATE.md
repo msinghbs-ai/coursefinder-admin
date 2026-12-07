@@ -8717,3 +8717,21 @@ Seven settings (G2). Rehearsals 47776934206 and 47777768850. Spec `cf-247-s1795-
 (2) Defect 16. security.mapping_qualify_pages_v2 replaces {year} in a url_pattern with the reporting year before matching; ANU v8 now selects its stored 2027 program pages.
 (3) Defect 12. A page_text_v1 result (trigger on pipeline.reader_job_results) queues the page's latest QUOTE_NOT_ON_PAGE rows on the D74 recheck path, and the migration queues the held rows whose page already has text.
 Fresh rehearsal 47780674420 passed against live head 20261213210200. Rolled-back integration test 47780678589 passed: ANU v8 calendar facts, typed holds, {year} pages, D74 calendar rows no longer judged on the course page, and the recheck queue. Not in this release (next): D81 fee_bands and the fee-cents defect.
+
+7 December 2026, S2-Dev-B. s1781, Pilot #2080 (COORD-20261207-360 item 3, COORD-20261207-361 (c); C92; D56). Each university's mapping is visible and editable in the new Admin: Universities & mappings › a university › Configuration.
+- **What it shows:** the mapping by version, with `uni_adapter_mapping_check_v1`'s result.
+- **What can be edited,** on the latest version only, one section at a time:
+  - Calendar: year; periods with start dates and quotes; months named on course pages; evidence id and source; the default intakes switch (D80);
+  - Fee bands (D81);
+  - Intake and fee patterns;
+  - Page view, and any other section, as JSON.
+- **Saving:** each save makes a new draft version with a reason, through the existing `security.uni_adapter_mapping_save_v1`. It never qualifies or activates; the person is recorded as `created_by`. A save on an outdated version is refused with "reload".
+
+New signed reads (migration `20261213220100`), PIM Admin or higher, not anon: `public.admin_mapping_config_v1` and `public.admin_mapping_config_save_v1`. Control `mapping.config.save`.
+
+Rehearsal 47781927441 (rolled back, signed, on SAE):
+- the read took 13 ms and returned 7 KB (v6 active, checker passes);
+- saving `fee_bands` made v7 a draft with the calendar and patterns unchanged, `created_by` the person's email and `source_ref` `admin-ui:fee_bands`;
+- a stale save was refused, and anon was refused (42501).
+
+Test register: new s1781 contract spec (5 tests); totals +1 spec and +5 tests. UI map, SOP 2.98 and UI catalogue updated. C90: this record merges before Pilot #2080. The `fee_bands` reader key (D81) is still S2-Dev-C's; until it ships, saved fee bands are configuration only.

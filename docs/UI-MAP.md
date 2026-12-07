@@ -907,7 +907,7 @@ The separate `studysearch-admin` Worker registers these routes in `admin/src/lib
 | Autonomy | Onboarding | `#/onboarding` | Platform Admin | `admin/src/screens/Autonomy.jsx` | `admin_brain_onboarding_v1` |
 | Autonomy | Learning | `#/learning` | Platform Admin | `admin/src/screens/Autonomy.jsx` | `admin_brain_learning_v1` |
 | Autonomy | Digest | `#/digest` | Platform Admin | `admin/src/screens/Autonomy.jsx` | `admin_brain_digest_v1`, `admin_brain_overview_v1` |
-| Control plane | Universities & mappings | `#/mappings` | PIM Admin | `admin/src/screens/Mappings.jsx` | `admin_mapping_overview_v1`, `admin_mapping_modules_v1` |
+| Control plane | Universities & mappings | `#/mappings` | PIM Admin | `admin/src/screens/Mappings.jsx` | `admin_mapping_overview_v1`, `admin_mapping_modules_v1`, `admin_mapping_config_v1` |
 | Control plane | Jobs, burst & spend | `#/jobs` | PIM Admin | `admin/src/screens/Jobs.jsx` | `admin_jobs_overview_v1` |
 | Control plane | Layer 4 inbox | `#/layer4` | Curator | `admin/src/screens/Layer4.jsx` | `admin_layer4_causes_v1` |
 | Control plane | Requests inbox | `#/requests` | Platform Admin | `admin/src/screens/Requests.jsx` | `admin_inbox_v1` |
@@ -915,7 +915,6 @@ The separate `studysearch-admin` Worker registers these routes in `admin/src/lib
 | Control plane | Routes & builds | `#/routes` | PIM Admin | Placeholder | — |
 | Control plane | Rules | `#/rules` | PIM Admin | Placeholder | — |
 | Control plane | Maintenance & freshness | `#/freshness` | Curator | `admin/src/screens/Freshness.jsx` | `admin_currency_summary_v1` |
-| Control plane | Workflow & automations | `#/workflow` | Curator | `admin/src/screens/Workflow.jsx` | `admin_workflow_automations_v1` |
 | Control plane | Countries | `#/countries` | PIM Admin | Placeholder | — |
 | Quality | Evidence | `#/evidence` | Curator | Placeholder | `admin_evidence_v1` |
 | Quality | Human edits | `#/human-edits` | Pipeline Operator | Placeholder | `admin_layer4_inbox` |
