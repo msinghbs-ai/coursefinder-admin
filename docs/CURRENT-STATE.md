@@ -8848,3 +8848,32 @@ The reader build deploys only after COORD confirms. Nothing is added to the cons
   - Nothing is dropped or deleted. The consumer API is untouched (G3).
 - Test register: new s1811 spec (4 tests); totals now 1,528 specs and 6,533 tests.
 - C90: this record merges before Pilot #2103.
+
+### 8 Dec 2026, S2-Build: s1804 fee schedules by CRICOS or the university's own course code (COORD-20261208-426 item 5, -429)
+
+- **What changed:**
+  - A fee schedule row binds to a course in two ways: first by its CRICOS code, otherwise by the university's own course code. That code is read from the course's bound official page address, using the mapping's `identity.course_code_pattern` (new function `security.fee_schedule_bind_v1`).
+  - `svc_fee_schedule_preview`, `svc_fee_schedule_apply` and `fee_schedule_source_register_v1` all bind through it.
+  - A row whose identity conflicts is never bound. It goes to Layer 4 in the new table `pipeline.course_identity_conflicts`. A conflict is any of:
+    - a CRICOS code the course page does not carry;
+    - a code printed on two course pages;
+    - a code whose title names a different course.
+  - A university whose fees are only on a schedule now gets its schedule registered when enough of its rows bind. The bound rows are read from the retained, hash-checked schedule.
+  - Three new settings control this: `mapping.schedule_only_on`, `mapping.schedule_only_min_rows` (5) and `mapping.schedule_only_min_share` (0.3).
+  - A schedule that contradicts same-year fees is still refused.
+  - `uni_adapter_mapping_qualify_v2` gains a fee schedule route (`security.mapping_schedule_route_v1`).
+  - The mapping check now accepts `identity.rule = course_code`, which needs a pattern with one capture group.
+- **Release:** migration `20261213244000`.
+- **Rehearsal (rolled back): 6 of 6 cases pass.**
+  - CQU: CL87 and CF36 bind by course code.
+  - CQU: CL91 is printed on two course pages, so it is a conflict.
+  - CSU: 120702B against Master of Nursing (Pre-Registration), whose page carries 120702E, is a conflict.
+  - CSU: 120702E binds by CRICOS.
+- **Guards:**
+  - spec `cf-247-s1804-schedule-course-code-contract` (2 tests);
+  - fixture `tests/fixtures/s1804/s1804-tests.sql`.
+- **Not touched:** the consumer API (G3). Nothing is dropped.
+- **Next:**
+  1. The CQU and CSU fee mappings name `identity.course_code_pattern` (configuration, GOLD1).
+  2. Their schedules are registered.
+  3. Each university is qualified on the schedule route.
