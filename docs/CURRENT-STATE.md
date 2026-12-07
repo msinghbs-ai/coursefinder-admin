@@ -8902,3 +8902,30 @@ The reader build deploys only after COORD confirms. Nothing is added to the cons
   - Rehearsed rolled back.
 - Test register: new s1815 spec (2 tests); with S2-Build's s1804 spec the totals are now 1,533 specs and 6,545 tests.
 - C90: this record merges before Pilot #2106, #2107 and #2108. Those merge one at a time in that order.
+
+### 8 Dec 2026, S2-Build: s1805 supersede_if_differs for fees, intakes and English (COORD-20261208-426 item 6)
+
+- **Correction to the s1804 record:** s1804 shipped as migration `20261213247000` (Pilot #2104, merged and live), not `20261213244000`. It was renumbered above s1810 and s1811.
+- **What changed:** `fees.on_filled`, `intakes.on_filled` and `english.on_filled` accept `supersede_if_differs` beside `hold`. The default stays `hold`; a provider is set as configuration with `security.reader_rule_set_v1`.
+  - A proven value equal to the live value is still held FIELD_ALREADY_FILLED.
+  - A different value proven on the course page supersedes the live one. For each field:
+
+    | Field | When a proven value supersedes | What happens to the live row |
+    |---|---|---|
+    | Fees | A different annual international tuition for the year | The new row is admitted under its own key, then the old row becomes `superseded`. |
+    | Intakes | The same intake (same year and campus, and the same label or the same start month) with a different start date printed on the course page. Calendar-default and Rule B rows never supersede. | The new row is inserted and the old row becomes `inactive`. |
+    | English | A different IELTS overall or band | The IELTS row is updated in place: one row per course and test; the consumer table's key is not changed (G3). |
+
+- **Safety:**
+  - Each supersede runs in its own subtransaction. If the new value is not stored, or the old row is not retired, both are rolled back and the row is held SUPERSEDE_ROLLED_BACK. The causes include a manual lock, the write fence or a gate.
+  - A live value is never removed without its replacement.
+  - The old rows, or the old values for English, are kept with their evidence in `pipeline.field_supersessions` (new) and in the receipt (`write` = `supersede`, `before`).
+- **Release:** migration `20261213248000`.
+- **Rehearsal (rolled back): 6 of 6 cases pass.** The first case is Newcastle 60b9f937:
+  - The page row "Semester 1 — 15 Feb 2027" is ROW_SUPERSEDES against the live February row (22 Feb 2027).
+  - The batch inserted 15 Feb as active, made 22 Feb inactive, and wrote the supersession record and the supersede receipt.
+  - The reader job that read that page ran on draft mapping version 10. s1811 admits only from a qualified or active version, so the live supersede needs a read on the active version 12.
+- **Guards:**
+  - spec `cf-247-s1805-supersede-if-differs-contract` (2 tests);
+  - fixture `tests/fixtures/s1805/s1805-tests.sql`.
+- **Not touched:** the consumer API (G3). Nothing is dropped.

@@ -1885,6 +1885,7 @@ Each row is owned by the lane named and none blocks another. S1-Build keeps this
 - 8 Dec 2026 08:05 AEDT, S2-Build: s1801 (#2098) live and read back; s1802 Firecrawl original file to storage (COORD-20261208-425), Pilot #2100, migration 20261213242000, ondemand-crawl v1.10.0.
 - 8 Dec 2026 09:55 AEDT, S2-Build: s1802 (#2100) live; s1803 global qualifications (part three, COORD-20261207-412/414), Pilot #2101, migration 20261213243000; reader build after COORD confirms.
 - 8 Dec 2026 10:20 AEDT, S2-Build: s1803 (#2101) live; s1804 fee schedules by CRICOS or the university's own course code, with the schedule-only route (COORD-20261208-426 item 5, -429), migration 20261213244000.
+- 8 Dec 2026 10:35 AEDT, S2-Build: s1804 (#2104, migration 20261213247000) live; s1805 supersede_if_differs for fees, intakes and English (COORD-20261208-426 item 6), migration 20261213248000.
 
 - 6 December 2026, S3-BUILD. Pilot #2004 rehearsed for s1681. The plan gate correctly held run 962b8292. Next are E3, E3b and E4.
 
