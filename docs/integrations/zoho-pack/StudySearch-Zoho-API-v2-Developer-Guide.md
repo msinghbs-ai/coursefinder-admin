@@ -1,6 +1,6 @@
 ---
 title: "StudySearch Zoho API v2 — Developer Guide"
-subtitle: "zoho-api-v2 · Issue 4 · 19 October 2026 · Pilot"
+subtitle: "zoho-api-v2 · Issue 5 · 7 December 2026 · Pilot"
 ---
 
 | | |
@@ -382,6 +382,7 @@ Send the action, the JSON body (without the key), the HTTP status, the full resp
 
 | Issue | Date | API change |
 |---|---|---|
+| Issue 5 | 7 Dec 2026 | `tuition` in `search` items and `course` gains `year_status` (`current` or `previous_year`), `year_label` (for example "2026 fee, 2027 not yet published") and `reporting_year`; each intake with a `year` gains `year_status`. Show the label for an earlier-year fee instead of presenting it as current. Added beside the existing fields; nothing else changes |
 | First issue | 16 Oct 2026 | Zoho API v2 at its own address with its own keys: fifteen actions; search results with intakes, English (overall and bands) and tuition; provider name and CRICOS filters; CRICOS codes on every Australian course and provider; campuses, contacts and statistics; CSV export in pages (with the cursor to continue from) and sync for the CRM (Australia) |
 | Issue 3 | 19 Oct 2026 | Counsellor reports: `report` takes institutes (`provider_id` or `cricos_provider_code`), campuses (`campus_id`) and contacts (`contact_id`) as well as courses, a course by its CRICOS code alone, and `issue`, `suggested_value` and `source_url`; new action `report_status` for the outcome |
 | Issue 2 | 19 Oct 2026 | New English test code `DET` (Duolingo English Test, overall score 10–160) in `english_requirements`, the `english_test_codes` filter and `reference` |

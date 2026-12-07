@@ -1,6 +1,6 @@
 ---
 title: "StudySearch Website API v2 — Developer Guide"
-subtitle: "website-api-v2 · Version 2 · Issue 7 · 31 October 2026 · Pilot"
+subtitle: "website-api-v2 · Version 2 · Issue 8 · 7 December 2026 · Pilot"
 ---
 
 | | |
@@ -260,8 +260,8 @@ This returned 35 courses on 29 October 2026. All filters are optional and combin
 | `campuses[] { city, postcode, subdivision_code, metro_area, regional_category, regional_category_name, is_primary }`, `campus_city`, `campus_metro_area` | The searched city first. Postcode, metro area and regional category are held for Australia; New Zealand and Canadian campuses mostly have a city and region only |
 | `study_level { code, name }`, `study_area { code, name }` | |
 | `duration_months`, `delivery_modes[]` | From the register or the course page. A duration given in semesters is not converted: `duration_months` is null |
-| `tuition { amount, currency, basis, basis_label, annual_amount, annual_is_derived, year, source }` | See 7.8 |
-| `intakes[] { label, month, year, start_date, application_deadline }` | Months for most courses; dates mostly null |
+| `tuition { amount, currency, basis, basis_label, annual_amount, annual_is_derived, year, source, year_status, year_label, reporting_year }` | See 7.8 |
+| `intakes[] { label, month, year, start_date, application_deadline, year_status }` | Months for most courses; dates mostly null; `year_status` only when `year` is held |
 | `entry_requirements { summary, basis }`, `english_requirements[] { test_code, test_name, min_overall_score, min_band_score, source }` | English only. Academic entry is not held and never implied |
 | `official_url` | The provider's own course page |
 | `scholarship_count` | Linked published scholarships |
@@ -353,6 +353,7 @@ Held: QS World University Rankings 2021–2027 and Times Higher Education World 
 - `annual_amount` is the stated annual figure, or is derived from a course total only for courses of 12 months or more (then `annual_is_derived` is true). Per-session and unspecified figures have no annual amount.
 - A whole-course total is never presented as per year. An amount under 1,000 is treated as not held (provider pages use $0 or $1 as placeholders).
 - Currency is the course's own (AUD, NZD or CAD). There is no conversion: filter by country before filtering by tuition.
+- `reporting_year` is the intake and fee year StudySearch is reporting (now 2027). `year_status` is `current` when `year` is that year and `previous_year` when it is earlier; then `year_label` reads, for example, "2026 fee, 2027 not yet published". Show that label instead of presenting the fee as the current fee. When no year is held, all three are `null`. An intake with a `year` carries the same `year_status`.
 
 
 ## 7.9 Academic entry requirements
@@ -596,3 +597,4 @@ Changes within Website API v2 are additive. A change to the API (a new field, fi
 | 29 October 2026 (issue 5) | `course` and `provider` take an optional `edu_country` (the student's country of prior education). The course detail gains `entry` (the course's academic entry requirements and, with `edu_country`, the requirement that applies, worked out in a fixed order with "case by case" and "contact the provider" outcomes); the provider detail gains `entry_matrix[]` (the provider's published requirements by country). Section 7.9 added; acceptance tests 20 to 22 added |
 | 31 October 2026 (issue 7) | The course detail's `entry` gains `min_scores[]`: every entry score the course publishes, as printed (`score`, `basis`, `audience`, `scale`, `quote`, `source_url`, `as_at`). `min_score` and `min_score_basis` are unchanged. Section 7.9 and acceptance test 24 added |
 | 31 October 2026 (issue 6) | `entry_matrix[]` items and `entry.resolution.rows[]` items gain `scale_stated`: `false` when the provider prints a grade but does not state its grading scale (`scale` is `null`; show the "does not state a grading scale" wording), `true` when the scale is stated, `null` for case by case. Section 7.9 and acceptance test 23 updated |
+| 7 December 2026 (issue 8) | `tuition` gains `year_status` (`current` or `previous_year`), `year_label` (for example "2026 fee, 2027 not yet published") and `reporting_year`; each `intakes[]` item with a `year` gains `year_status`. Added beside the existing fields; nothing else changes. Section 7.8 updated |
