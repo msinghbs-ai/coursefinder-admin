@@ -2985,3 +2985,25 @@ The reader build deploys only after COORD confirms. Nothing is added to the cons
 - Nothing is dropped or deleted. No table, job, setting or screen is added. The consumer API is untouched (G3).
 - Test register: regenerated from main plus s1810 (new spec, 4 tests). It also picks up rows earlier records missed (s1783, s1797, s1798, s1800, s1802 portal). Totals are now 1,527 specs and 6,529 tests.
 - C90: this record merges before Pilot #2102.
+
+8 December 2026, S2-Dev-B: s1810 live, and s1811 (COORD-20261208-427 item 9 and COORD-20261208-430).
+- s1810 (Pilot #2102) merged at about 10:38 AEDT and was read back: migration head 20261213246100; the live body md5 cca9371e matches the file byte for byte; only the service role can execute it; the register row is present. COORD records the CQU and CSU 2027 calendars with `security.calendar_decision_record_v1`.
+- s1811 is Pilot #2103, migration `20261213246200`.
+  - Gate: `security.d74_job_mapping_qualified_v1(provider, job)` is true when the reader job's manifest version for that university is now qualified or active, or is a module's active version.
+    - The D74 candidate lists (intakes, fields) leave other jobs out.
+    - The intake, fee and English batches hold with `MAPPING_VERSION_NOT_QUALIFIED` when called directly for such a job.
+    - These are guarded in-place edits; the live body md5 is checked first.
+    - Live finding: 544 D74 receipts in the last 7 days came from jobs on draft versions (12 universities). They are not withdrawn by this change; COORD decides.
+  - Withdraw: `security.d74_receipt_withdraw_v1(receipt_ids, reason, actor)`, service role only.
+    - It takes D74 insert receipts on intakes, fees or English whose row is still active as admitted.
+    - Intake and English rows are set withdrawn, fee rows inactive. Nothing is deleted.
+    - Intake and fee rows are changed under the governed fence. Each receipt gets a `d74_receipt_withdraw` event, and search is refreshed.
+    - At most `d74.withdraw_max_receipts` (new setting, 50) receipts a call. No manual lock is set.
+  - COORD-430: the sample_only fee check (`security.mapping_sample_row_rule_v1`) now applies the fee reader rules that admission applies: allowed periods, basis wording (new verdict `fee_basis_unproved`), AUD markers and foreign currency codes.
+  - Rehearsal (rolled back):
+    - CSU draft job held in all three batches.
+    - Receipts 124722 to 124724 withdrawn with events; a repeat call and a 51-receipt call were refused.
+    - VU sample fees went from ok 15 (12 contradicting) to `fee_basis_unproved` 15.
+  - Nothing is dropped or deleted. The consumer API is untouched (G3).
+- Test register: new s1811 spec (4 tests); totals now 1,528 specs and 6,533 tests.
+- C90: this record merges before Pilot #2103.
