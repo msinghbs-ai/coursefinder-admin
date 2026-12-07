@@ -3099,3 +3099,21 @@ The reader build deploys only after COORD confirms. Nothing is added to the cons
   - A challenge page is never bypassed.
 - **Guard:** spec `cf-247-s1802-firecrawl-original-file-contract`, same guard and the same 3 tests. Its assertions now check the final-refusal pattern by behaviour.
 - **Release:** edge function only; no migration. Deployed on merge.
+
+8 December 2026, S2-Dev-B: s1813 and s1814 live; s1816 (COORD-20261208-435 items 1 and 2) and s1817 (COORD-20261208-433).
+- s1813 (Pilot #2106) and s1814 (Pilot #2107) merged and were read back.
+  - s1813: migration 20261213247200; USC f5681c7c is edition 2027 and Rule B reads USC Session 1 2027; the body md5 e2d4a14c matches the file; one `calendar_edition_correct` event.
+  - s1814: migration 20261213247300; the SCU rule reads ignored and the global rule exact; SCU's 2024 link binds its 2027 handbook page.
+- s1816, Pilot #2109, migration `20261213247500`:
+  - New reader rule `all.cricos_code_patterns` (six digits and a letter, or seven digits) with `security.cricos_code_ok_v1`. It replaces the literal in `course_page_rebind_v1`, `d74_official_link_recheck_identity_v1`, `svc_ondemand_admit_v1`, `admin_course_page_fast` and `mapping_build_derive_v1`. 1,067 courses and 917 registrations use seven-digit codes. The fields_v1 reader still reads six digits and a letter; that is a reader build, referred to COORD.
+  - New reader rule `all.language_path_segments` (global `when_site_uses_them`) with `security.language_segment_counts_v1`. A bare first path segment such as /he/ counts as a language only when the provider's bound pages on that host show /en/ segments. Region segments and language query parameters still refuse. Rehearsed: the CQU handbook /he/ capture now starts.
+- s1817, Pilot #2111, migration `20261213247600`:
+  - A scholarship page's named courses now add to its stated levels and fields; a named exclusion still removes. Each link keeps its own basis.
+  - Level codes are reader rule `all.scholarship_level_codes`.
+  - The higher-education/VET split is reader rule `all.scholarship_vet_levels` (global vet): a VET-sector course, one with a current CRICOS observation that has a VET national code, links by level only through a VET level.
+  - VET or TAFE exclusion wording is reader rule `all.scholarship_vet_exclusion_patterns`.
+  - `security.scholarship_level_codes` is retiring.
+  - The sweep is run again for VU, VU Sydney/Brisbane and Federation. Rehearsed: VU Block Model 891d08f5 goes from 13 to 219 links, with 0 VET; links at the three universities go from 4,587 to 5,685.
+- 435.3 finding, not built: no job owns official-link admission. The smallest fix, `security.official_link_admit_v1`, is proposed to COORD in DEVB-20261208-035.
+- Test register: the s1815, s1816 and s1817 specs (2, 3 and 4 tests).
+- C90: this record merges before Pilot #2109 and #2111. Each is labelled after the previous Pilot merge.
