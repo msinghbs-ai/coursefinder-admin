@@ -3698,3 +3698,26 @@ The reader build deploys only after COORD confirms. Nothing is added to the cons
     - the 144 rows re-proven for 2027 on job a4eec3cc (SPRINT-D);
     - 5 rows the identity gate would quarantine (bound on `exact_title`, with no own-page proof).
 - **s1828 (Pilot #2134), `20261213291000`:** labelled.
+
+### 8 Dec 2026, S1-Build: s1843 English minimums kept per band (S1ENG-20261208-057 E1)
+
+- **Defect:**
+  - The named IELTS block already reads each band from the words naming it. For VU 080229E it gives overall 7.0; reading, listening and speaking 7.0; writing 6.5.
+  - But the D74 English proof answered only the overall and the lowest band, and the D74 batch wrote that lowest band into all four bands. VU would have been written as 7.0 with every band 6.5.
+  - The "already filled" comparison also used the lowest band. So a live row with per-band values looked different, and was marked to be replaced (in place) by the collapsed values.
+  - No such replacement has been written yet. Adelaide's 223 rows marked that way were held, because their evidence is not bound.
+- **What changed (live on deploy):**
+  - The reader rule `english.band_detail` accepts `per_band` beside `lowest_only`.
+  - New `security.d74_english_proofs_v2`, built from v1's live definition. It carries the four bands as printed.
+    - `lowest_only` now holds a block whose bands differ (`IELTS_BANDS_DIFFER`) and writes nothing.
+    - `per_band` writes the bands as printed.
+  - New `security.d74_english_on_filled_v2` compares the four bands; v1 is retiring.
+  - `d74_english_proofs_v1` answers from v2 with the same columns. `d74_english_batch_v1` reads v2 and writes the proved bands.
+- **Release:** Pilot #2141, migration `20261213291400`, renumbered just above the head when labelled.
+- **Rolled-back rehearsal on live:** the migration ran to the end.
+  - Adelaide's current job: 221 rows still differ from the live row in the overall or the bands; 2 are now held `IELTS_BANDS_DIFFER`; 3 are already filled; 9 are not bound to their course.
+  - No live row is changed by the migration itself.
+- **Next (E1 part two):** PTE, TOEFL and OET per band.
+- **Renumbered:** my intake period aliases and fee schedule route changes are now s1841 (`20261213291200`, Pilot #2126) and s1842 (`20261213291300`, Pilot #2130). S2-Build's live s1832 and s1833 took the earlier numbers.
+- **Guard:** spec `cf-247-s1843-english-per-band-contract` (3 tests). Test register regenerated with every open PR's specs present, including S1-Portal's s1845.
+- **Not touched:** the consumer API (G3); `catalogue.course_english_requirements` keeps its shape. Nothing is dropped.
