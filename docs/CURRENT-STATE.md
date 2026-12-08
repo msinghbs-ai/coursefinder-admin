@@ -9737,3 +9737,19 @@ The reader build deploys only after COORD confirms. Nothing is added to the cons
 - **Release:** Pilot #2150, migration `20261213292900`. Rehearsal run 48007215378 passed.
 - **Guard:** spec `cf-247-s1856-english-provider-document-contract` (3 tests). Test register regenerated.
 - **Not touched:** the consumer API (G3). Nothing is dropped.
+
+### 8 Dec 2026, S2-Dev-B: s1851 live; decisions sent back to COORD
+
+- **s1851 (Pilot #2149, migration `20261213292800`):** merged and live. Read back: `fee_identity_reverify_v1`, `course_fee_year_relabel_v1`, `course_fee_year_relabel_reverse_v1`, `fee_short_course_basis_correct_v1` and `official_link_admit_v1` each now republish the changed courses through `security.gdam_publish_v1`.
+- **Federation 106613A and 114518M (COORD-482):** not held.
+  - All three Bachelor of Business codes are active on the CRICOS register (1 Dec 2026).
+  - 106613A and 114518M are listed for Melbourne, Brisbane and IIBIT Adelaide; 121141C is not. They look like partner-delivery registrations (FB-7.C04-02), not stale twins.
+  - Sent back to COORD in DEVB-20261208-066.
+- **UQ 082609K (COORD-482):** not changed.
+  - The stored page says the program is 32 units and gives the fee as the yearly cost of 24 units. "Per year" is correct.
+  - The `fee_basis` kind is not built until COORD answers.
+- **FBC-054 undated intakes:** counted, not retired.
+  - 1,725 rows on 1,327 courses.
+  - Some are real starts the readers did not date (082609K "January" is the page's Summer Semester, 3 Jan 2028).
+  - Proposed replace-with-dated, not retire (escalation e).
+- **Not touched:** the consumer API (G3). Nothing is dropped.
