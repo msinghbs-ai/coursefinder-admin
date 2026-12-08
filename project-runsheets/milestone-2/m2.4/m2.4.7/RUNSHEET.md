@@ -3166,3 +3166,17 @@ The reader build deploys only after COORD confirms. Nothing is added to the cons
 - **C90:** this record merges first.
   - Then the Pilot merge order is #2109, #2111, #2113, #2110 (s1805), then s1807, one at a time. Each migration version must be above the one before it.
   - s1807 is labelled only after COORD answers S1BUILD-20261208-020.
+
+8 December 2026, S2-Dev-B: renumbering, and s1819 (COORD-20261208-427 item 7).
+- Correction to the entries above: S1-Build's s1805 took migration 20261213248000. The pending releases are renumbered, with no change to their content:
+  - s1816 is now `20261213248100` (Pilot #2109);
+  - s1817 is now `20261213248200` (#2111);
+  - s1818 is now `20261213248300` (#2113).
+- s1819, Pilot #2115, migration `20261213248400`: `security.mapping_qualification_carry_forward_v1` carries a mapping qualification to the confirmed intended reader build. It does so only when every item the qualifying job read has an identical result on that build, for the same stored evidence, university and mapping version.
+  - The carried `mapping_module_qualifications` row is bound to that build, saved after its confirmation, holds the proof, and is logged. Anything else is reported, not carried.
+  - It runs from the rollup target `mapping-carry-forward` (catalogued, twice an hour) with the setting `batch.mapping_carry_forward` (20).
+  - Live: 33 of the latest qualified or active versions are bound to earlier builds.
+  - Rehearsed rolled back: 7 versions carried, 53 have items not yet read on the build; activation then passes the build checks.
+  - Reading the missing items on the new build needs reader runs, so it is left to COORD.
+- Test register: new s1819 spec (3 tests).
+- C90: this record merges before Pilot #2115. Merge order: #2109, #2111, #2113, #2115.
