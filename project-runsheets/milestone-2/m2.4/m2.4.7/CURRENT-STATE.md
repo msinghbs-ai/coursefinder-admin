@@ -3564,3 +3564,22 @@ The reader build deploys only after COORD confirms. Nothing is added to the cons
 - **Rehearsal (rolled back): 3 of 3 cases pass.** Both jobs record (recorded:layer4), and the new global and unresolved rows carry `{}`.
 - **Guard:** spec `cf-247-s1833-qualification-countries-not-null-contract` (1 test).
 - **Not touched:** the consumer API (G3). Nothing is dropped.
+
+### 8 Dec 2026, S2-Dev-B: s1824 live; s1825 sample check proves the fee year as admission does (COORD-20261208-430); s1826 fee identity from the row's own official page (COORD-20261208-452 item 1)
+
+- **s1824 (Pilot #2127): LIVE.** Read-back:
+  - head `20261213280400`;
+  - the recorder edit is in place;
+  - `security.calendar_fact_source_register_v1` is live;
+  - both calendar reader rules are active.
+- **s1825 (Pilot #2129), migration `20261213280500`:**
+  - `security.mapping_sample_row_rule_v1` now proves a fee's year through `security.d74_year_source_v1` over `fees.year_sources`, as admission does. Before, it accepted only a year printed in the fee quote. Guarded edit.
+  - Rehearsal: Adelaide job 96f77512 fees went from 0/20 to 20/20, passed.
+  - UTS (`first_year` not in `fees.allowed_periods`) and Macquarie (its year is in the page-selector text) are rule values for COORD.
+- **s1826 (Pilot #2131), migration `20261213280600`:**
+  - Four JCU D74 rows (081132F, 074894M, 076291M, 085458G) were quarantined at the write by the table identity gate. Their pages are bound on `exact_title`, and the gate's proof never looked at the row's own evidence, the course's official page, where fields_v1 read the course's own CRICOS code.
+  - New `security.fee_own_page_identity_v1`; the gate accepts that proof (guarded edit).
+  - New `security.fee_identity_reverify_v1` puts unverified tuition rows back through the gates, logged with the reverse, at most `fees.identity_reverify_max` (100) a call. Nothing is deleted.
+  - Rehearsal: the 4 JCU rows go active. Platform-wide, 155 of 438 unverified tuition rows carry the same proof; they wait for COORD's word.
+- **Guards:** specs `cf-247-s1825-sample-rule-year-sources-contract` and `cf-247-s1826-fee-own-page-identity-contract` (2 tests each). The test register is regenerated.
+- **Not touched:** the consumer API (G3). Nothing is dropped or deleted.
