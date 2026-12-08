@@ -3583,3 +3583,13 @@ The reader build deploys only after COORD confirms. Nothing is added to the cons
   - Rehearsal: the 4 JCU rows go active. Platform-wide, 155 of 438 unverified tuition rows carry the same proof; they wait for COORD's word.
 - **Guards:** specs `cf-247-s1825-sample-rule-year-sources-contract` and `cf-247-s1826-fee-own-page-identity-contract` (2 tests each). The test register is regenerated.
 - **Not touched:** the consumer API (G3). Nothing is dropped or deleted.
+
+### 8 Dec 2026, S2-Dev-B: s1825 live; s1826 renumbered; s1827 withdrawn in favour of S2-Build's s1832
+
+- **s1825 (Pilot #2129): LIVE.** Head `20261213280500` at merge. The sample check calls `security.d74_year_source_v1`.
+- **s1826 (Pilot #2131):** renumbered from `20261213280600` to `20261213290300`, above the new head `20261213290100`. The content is unchanged.
+  - It re-verifies no row by itself.
+  - The 4 JCU rows stay unverified. Their quotes include the student services and amenities fee (S1BUILD-20261208-029/030), so they wait for S1-Build's `fees.bundled_charge_patterns` rule.
+- **s1827 (Pilot #2133): closed, never merged.** S2-Build's s1832 (Pilot #2128) fixes the same stuck read-back and came first, so the readback fix is recorded under s1832.
+  - The branch `s2-devb-s1827-readback-retry` could not be deleted from this session: the proxy refuses branch deletion (HTTP 403). It needs deleting by someone with repository access.
+- **Lesson for every lane:** a new pipeline setting named `validator.*` changes `security.pilot_write_validator_md5_v1`. That makes the validator qualification stale and stops every D74 read-back and the autoswitch.
