@@ -3338,3 +3338,20 @@ The reader build deploys only after COORD confirms. Nothing is added to the cons
 - **Rehearsal (rolled back): 2 of 2 cases pass.** The lookup uses the index, and takes 1 ms instead of 1,050 ms.
 - **Guard:** spec `cf-247-s1830-calendar-evidence-index-contract` (1 test).
 - **Not touched:** the consumer API (G3). Nothing is dropped.
+
+### 8 Dec 2026, S2-Build: s1830 renumbered; reader build e4963441dda6; s1831 page text of a stored PDF (COORD-20261208-446)
+
+- **Reader build `e4963441dda6`:** deployed 8 Dec 2026 12:15 AEDT on COORD-20261208-446 ("GO: build and deploy the reader with s1803 + s1808 now").
+  - Run 47960785750, Worker version 5a245236; keys not rotated.
+  - Checks after deploy: an unsigned call 401, a wrong signature 401, another route 404.
+  - It carries s1803 and s1808. S2-Dev-B's 7-digit CRICOS reader change (#2121) rides the next build.
+- **s1830 correction:** s1830 was renumbered to migration `20261213280000` (Pilot #2122), above the 270100 head. Its record names 260000.
+- **s1831, the fault:** page-text-v1 returned a stored PDF's raw bytes as text, for example an `original_file` capture. COORD found it through SPRINT-CAL on VU, Newcastle, Notre Dame, SCU and Federation.
+- **s1831, the fix:** the reader container's `/page-text-v1` now reads a PDF as its text.
+  - It reads page by page in reading order, after the hash check, at most 400 pages.
+  - The text then goes through the same text preparation, codes and limits as any page, with format `pdf`.
+  - Tables are proven only by pdf_tables, not here.
+- **Verified in a real container build:** the reader preflight's smoke test now posts a generated PDF ("Session 1 commences 1 March 2027") and requires its text back. It passed on the branch.
+- **Release:** reader code only, with no migration. It rides the next reader build, after COORD confirms.
+- **Guard:** spec `cf-247-s1831-page-text-pdf-contract` (2 tests).
+- **Not touched:** the consumer API (G3).
