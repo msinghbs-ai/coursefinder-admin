@@ -3896,3 +3896,19 @@ The reader build deploys only after COORD confirms. Nothing is added to the cons
 - **Release:** Pilot #2150, migration `20261213292900`. Rehearsal run 48007215378 passed.
 - **Guard:** spec `cf-247-s1856-english-provider-document-contract` (3 tests). Test register regenerated.
 - **Not touched:** the consumer API (G3). Nothing is dropped.
+
+### 8 Dec 2026, S1-Build: s1857 a re-read keeps unmatched proposals; a plain Approve keeps countries the reading leaves out (S1ENG-057 E8, COORD-20261208-481)
+
+- **Found:** CDU's four clean proposals from 24 Nov were superseded on 7 Dec by a re-read, because it "gives this country again":
+  - Punjab & Haryana 75;
+  - Other State Boards 65;
+  - NEB Year 12 GPA 2.6;
+  - Nepal HSC pre-2018 65%.
+  The re-read gave each pair as one joined row, which the AER decision adapter then held. The four were proposals, never active.
+- **What changed (COORD: "both"; live on deploy):**
+  - **(a)** A re-read supersedes an earlier proposal only when the new reading carries the same qualification for that country (the same identity, or the same qualification name). Otherwise the proposal is kept on the new item as an earlier reading's row.
+  - **(b)** A plain Approve supersedes active rows only in countries the approved reading carries. A country it leaves out keeps its active rows, as Approve except already did.
+- **Release:** Pilot #2151, migration `20261213293000`. Rehearsal run 48009873759 passed. No row is changed by the migration.
+- **CDU's four rows:** S2-Build's s1847b names the split rows by their labels. The next CDU re-read on its v2 mapping should therefore carry the four as clean rows. If any is held for a person, it goes on the Platform Admin's Layer 4 list with its quote (COORD-481).
+- **Guard:** spec `cf-247-s1857-reread-keeps-unmatched-contract` (3 tests). Test register regenerated.
+- **Not touched:** the consumer API (G3). Nothing is dropped.
