@@ -3942,3 +3942,67 @@ The reader build deploys only after COORD confirms. Nothing is added to the cons
 - **Rehearsal (rolled back): 3 of 3 cases pass.** 061755G now proves (ROW_SUPERSEDES); no whole amount in the job is newly refused; pattern cases.
 - **Guard:** spec `cf-247-s1861-fee-proof-cents-contract` (1 test).
 - **Naming:** the entry-table key corrections merged as #2147 are recorded as s1847b (S1-Build's #2146 also took s1847).
+
+### 8 Dec 2026, S2-Dev-B: s1851 live; decisions sent back to COORD
+
+- **s1851 (Pilot #2149, migration `20261213292800`):** merged and live. Read back: `fee_identity_reverify_v1`, `course_fee_year_relabel_v1`, `course_fee_year_relabel_reverse_v1`, `fee_short_course_basis_correct_v1` and `official_link_admit_v1` each now republish the changed courses through `security.gdam_publish_v1`.
+- **Federation 106613A and 114518M (COORD-482):** not held.
+  - All three Bachelor of Business codes are active on the CRICOS register (1 Dec 2026).
+  - 106613A and 114518M are listed for Melbourne, Brisbane and IIBIT Adelaide; 121141C is not. They look like partner-delivery registrations (FB-7.C04-02), not stale twins.
+  - Sent back to COORD in DEVB-20261208-066.
+- **UQ 082609K (COORD-482):** not changed.
+  - The stored page says the program is 32 units and gives the fee as the yearly cost of 24 units. "Per year" is correct.
+  - The `fee_basis` kind is not built until COORD answers.
+- **FBC-054 undated intakes:** counted, not retired.
+  - 1,725 rows on 1,327 courses.
+  - Some are real starts the readers did not date (082609K "January" is the page's Summer Semester, 3 Jan 2028).
+  - Proposed replace-with-dated, not retire (escalation e).
+- **Not touched:** the consumer API (G3). Nothing is dropped.
+
+### 8 Dec 2026, S2-Dev-B: s1858b calendar recorder reads a start printed before its description
+
+- **Gap (COORD-482 item 3):** `security.calendar_decision_record_v1` read a start as the first date after a start word that follows the period label.
+  - Adelaide University's official calendar prints the date before its description: "Mon 8 Feb / Orientation / Mon 22 Feb / Start of Teaching".
+  - So the recorder read the orientation day, and Adelaide's 1,620 intake rows on 199 courses waited on `RULE_B_APPROVED_CALENDAR_REQUIRED`.
+- **Change (live on deploy):** when the quote has a start word but no date after it, the start is the last date between the label and the start word. Only line or table marks may separate them. Every other check is unchanged.
+- **Proof (rolled back):**
+  - Adelaide 2027, before: "given as 2027-02-22 but its quote prints 8 feb". After: Semester 1 22 Feb, Semester 2 2 Aug.
+  - UTS (2027 principal dates: Autumn Session 15 Feb, Spring Session 26 Jul) passes before and after.
+- **Records nothing.** Recording the two calendars is a separate step under the Platform Admin's standing calendar approval of 8 Dec 11:43.
+- **Release:** Pilot #2152, migration `20261213293100`. Rehearsal run 48012046541 passed.
+- **Guard:** spec `cf-247-s1858-calendar-date-before-start-contract` (2 tests). Test register regenerated.
+- **Not touched:** the consumer API (G3). Nothing is dropped.
+
+### 8 Dec 2026, S2-Dev-B: s1859b university cycle health check (COORD-485 item 1)
+
+- **What it does (live on deploy):** a daily job, `university-cycle-health` (rollup target, 20:23 UTC, catalogued), runs `security.university_cycle_health_v1()`.
+  - For every university with an active mapping version, it records in `pipeline.university_cycle_health` when each stage last completed: stored capture of its course pages, page text, fields, D74 batch, and the read-back of every batch that wrote rows.
+  - A stage older than `health.university_cycle_days` (7), or a written batch unread after `health.university_cycle_readback_hours` (24), flags the university.
+- **Shown with no screen change:** Platform health gets the check row `university_cycle` and one issue for each stalled university. An issue resolves by itself once the university moves again.
+- **Rehearsal (rolled back):** 46 universities, 7 flagged.
+  - Page text: Charles Darwin, NIDA, Southern Cross, Newcastle.
+  - Capture, page text and fields: Moore College, University of Divinity.
+  - Capture: UQ College.
+- **Found while sizing it:**
+  - Pages captured on request get no page-text reading until one is asked for.
+  - 157 entry-matrix runs have been queued since 24 Nov behind the retiring `entry-matrix-read` job, including CQU's (S1ENG-077).
+- **Release:** Pilot #2155, migration `20261213293300`. Rehearsal run 48016980763 passed.
+- **Guard:** spec `cf-247-s1859-university-cycle-health-contract` (3 tests). Test register regenerated.
+- **Not touched:** the consumer API (G3). Nothing is dropped.
+
+### 8 Dec 2026, S2-Dev-B: s1860 course gap register (COORD-486 items 1 and 3)
+
+- **What it does (live on deploy):** a daily job, `course-gap-register` (rollup target, 20:13 UTC, catalogued), runs `security.course_gap_register_v1()`.
+  - It writes `pipeline.course_field_gaps`: one row for each course and field with no value (fee, intake, English, entry, duration), for active international courses at universities with an active mapping version. Each such university with no published scholarship also gets one row.
+  - Each row gets one reason, taken in this order: layer4_waiting, no_official_link, not_captured, no_calendar, no_country_source, not_published, reader_refused (with the D74 code). It also gets the action that reason calls for.
+  - A gap with no reason is unexplained; the target is 0.
+  - Filled gaps are closed, never deleted.
+- **Scope after COORD-488:** reporting only. Actions use existing routes; no new discovery code.
+- **Shown with no screen change:** the Platform health row `course_gaps`.
+- **Rehearsal (rolled back):** 16,555 open gaps.
+  - no_official_link 9,071; not_captured 713; reader_refused 552; no_country_source 490; layer4_waiting 227; no_calendar 20.
+  - Unexplained 5,476 (linked and captured, but no D74 result for the field).
+- **Release:** Pilot #2157, migration `20261213293400`. Rehearsal run 48020143010 passed.
+- **Guard:** spec `cf-247-s1860-course-gap-register-contract` (3 tests). Test register regenerated.
+- **Names:** s1858b and s1859b are this lane's #2152 and #2155. S1-Build's #2153 and #2156 also use s1858 and s1859; the spec names differ.
+- **Not touched:** the consumer API (G3). Nothing is dropped.
