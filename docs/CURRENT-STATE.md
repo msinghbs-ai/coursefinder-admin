@@ -9492,3 +9492,14 @@ The reader build deploys only after COORD confirms. Nothing is added to the cons
 
 - **Guard:** spec `cf-247-s1840-sample-rule-version-under-test-contract` (3 tests). Test register regenerated with every open PR's specs present.
 - **Not touched:** the consumer API (G3). Nothing is dropped.
+
+### 8 Dec 2026, S2-Build: s1836, two opt-in entry-table mapping keys (CDU joined qualifications, CSU link label); s1834 number correction
+
+- **Why:** the CDU re-read of 7 Dec gave India's State Boards (Punjab & Haryana 75, Other State Boards 65) and Nepal's NEB Year 12 (GPA 2.6) and pre-2018 HSC (65%) as two joined rows. The AER decision adapter rightly held them (joined_qualifications). Meanwhile the four clean 24 Nov rows had been superseded, so CDU has had no active Nepal row since 7 Dec 21:29. CSU's panel has a link label ("View comprehensive entry requirements table") that is not a qualification.
+- **What:** two keys for `aer-table-map-v1` mappings. They are off unless a mapping sets them; a mapping without them reads exactly as before.
+  - `split_labelled_sentences`: a cell is also split where a sentence ends and the next opens "Label:", only when each part prints its own minimum. A sentence with no minimum stays with the part before it. Each part is the page's own words.
+  - `skip_text_contains`: a row label, cell, piece or panel line holding a listed phrase is dropped as `label_not_qualification`, never a row.
+- **Release:** reader code only (`supabase/functions/coverage-sweep/aer-table-map.ts`, used by the reader container). It deploys only with COORD's reader-build confirmation. No migration, nothing in the consumer API.
+- **Next:** CDU and CSU mapping versions as drafts for S1-English-Entry's review; re-reads on the new build after COORD's go.
+- **Guard:** spec `cf-247-s1836-aer-split-skip-contract` (5 tests): the CDU table gives five rows that pass the page check, and reads as before without the key; CSU's link label is dropped.
+- **Correction to the s1834 record:** s1834 (VU derived fee label) went live as migration `20261213290600`, not 290500 (s1829 took 290500).

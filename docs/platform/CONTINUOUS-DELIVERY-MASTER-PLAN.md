@@ -1901,6 +1901,7 @@ Each row is owned by the lane named and none blocks another. S1-Build keeps this
 - 8 Dec 2026 13:15 AEDT, S2-Build: reader build 938882a64e28 confirmed (COORD-450); s1832 D74 read-back retries a value the website did not show yet (COORD-452 item 2), migration 20261213290000; the VU derived-fee label (COORD-454) waits for COORD on scope.
 - 8 Dec 2026 13:25 AEDT, S2-Build: s1833 fix to s1803 (a global or unresolved qualification row recorded NULL countries and failed), migration 20261213290100, ahead of s1832.
 - 8 Dec 2026 14:10 AEDT, S2-Build: s1834 VU derived fee label in website v2 and v3 (G3 approved, COORD-454/458), migration 20261213290500; s1832 renumbered to 20261213290400 and in the gate first.
+- 8 Dec 2026 15:30 AEDT, S2-Build: s1834 live (20261213290600; VU derived label read back in v2 and v3); s1832 live (stuck read-backs cleared); s1836 entry-table mapping keys (reader code, waits for a reader build).
 
 - 6 December 2026, S3-BUILD. Pilot #2004 rehearsed for s1681. The plan gate correctly held run 962b8292. Next are E3, E3b and E4.
 
