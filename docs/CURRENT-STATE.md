@@ -9754,7 +9754,7 @@ The reader build deploys only after COORD confirms. Nothing is added to the cons
   - Proposed replace-with-dated, not retire (escalation e).
 - **Not touched:** the consumer API (G3). Nothing is dropped.
 
-### 8 Dec 2026, S2-Dev-B: s1857 calendar recorder reads a start printed before its description
+### 8 Dec 2026, S2-Dev-B: s1858 calendar recorder reads a start printed before its description
 
 - **Gap (COORD-482 item 3):** `security.calendar_decision_record_v1` read a start as the first date after a start word that follows the period label.
   - Adelaide University's official calendar prints the date before its description: "Mon 8 Feb / Orientation / Mon 22 Feb / Start of Teaching".
@@ -9765,5 +9765,5 @@ The reader build deploys only after COORD confirms. Nothing is added to the cons
   - UTS (2027 principal dates: Autumn Session 15 Feb, Spring Session 26 Jul) passes before and after.
 - **Records nothing.** Recording the two calendars is a separate step under the Platform Admin's standing calendar approval of 8 Dec 11:43.
 - **Release:** Pilot #2152, migration `20261213293100`. Rehearsal run 48012046541 passed.
-- **Guard:** spec `cf-247-s1857-calendar-date-before-start-contract` (2 tests). Test register regenerated.
+- **Guard:** spec `cf-247-s1858-calendar-date-before-start-contract` (2 tests). Test register regenerated.
 - **Not touched:** the consumer API (G3). Nothing is dropped.
