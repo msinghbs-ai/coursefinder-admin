@@ -3553,3 +3553,14 @@ The reader build deploys only after COORD confirms. Nothing is added to the cons
   - CQU and CSU have no qualified schedule source yet: registering them writes the preview.
 - **Guard:** spec `cf-247-s1833-schedule-route-bound-rows-contract` (2 tests). Test register regenerated with every open PR's specs present.
 - **Not touched:** the consumer API (G3). Nothing is dropped.
+
+### 8 Dec 2026, S2-Build: s1833 fix to s1803, a global or unresolved qualification row records with an empty country list
+
+- **Fault in s1803:** `public.svc_entry_matrix_record` wrote an explicit NULL into `catalogue.provider_qualification_requirements.applicable_countries` for every global or unresolved qualification row. That column is NOT NULL, with default `{}`.
+  - So since s1803 went live (8 Dec 2026, 09:06 AEDT), recording an entry page that has such a row failed and rolled back whole.
+  - Found on the CSU and Federation re-reads on build 938882a64e28 (COORD-20261208-450 item 6): CSU job 88c2408d had an unresolved IB row, and Federation job 39d64629 a "COUNTRY: Global" GCE row.
+- **Fix:** those rows get an empty country list. Rows with printed countries are unchanged.
+- **Release:** migration `20261213290100`.
+- **Rehearsal (rolled back): 3 of 3 cases pass.** Both jobs record (recorded:layer4), and the new global and unresolved rows carry `{}`.
+- **Guard:** spec `cf-247-s1833-qualification-countries-not-null-contract` (1 test).
+- **Not touched:** the consumer API (G3). Nothing is dropped.
