@@ -9021,3 +9021,18 @@ The reader build deploys only after COORD confirms. Nothing is added to the cons
   - Reading the missing items on the new build needs reader runs, so it is left to COORD.
 - Test register: new s1819 spec (3 tests).
 - C90: this record merges before Pilot #2115. Merge order: #2109, #2111, #2113, #2115.
+
+### 8 Dec 2026, S1-Build: s1807 amended. A fee figure that bundles other charges is held (S2-Adapters-20261208-053)
+
+- **Finding (S2-Adapters):** the 4 JCU figures are labelled "2027 estimated annual tuition and student services and amenities fee". They include SSAF, so they are not the tuition fee. JCU already has 1 such figure live (admitted earlier), and 80 more are held only by page binding.
+- **Added to s1807 (Pilot #2114, same migration `20261213248100`):**
+  - New reader rule `fees.bundled_charge_patterns` on Settings › Toolsets & limits › Reader rules.
+    - Global value: tuition followed by "and", "plus" or "including", then the student services and amenities fee or SSAF.
+    - An empty list switches it off.
+  - `security.d74_fee_proofs_v1` holds a matching quote as FEE_BUNDLES_OTHER_CHARGES (guarded edit; post-s1805 md5 checked).
+  - The one-off re-admit skips such fees.
+- **Rehearsal 47951693920 (rolled back), replacing the earlier figures:**
+  - 50 fees rebound and re-admitted: UniSQ 43 and Sydney 7.
+  - 7 stay unverified: JCU 4 (bundled) and Sydney 3.
+- **For COORD:** the one live JCU bundled figure stays as it is until COORD decides. The withdrawal route is `security.d74_receipt_withdraw_v1`. JCU's tuition comes from its 2027 fee PDF once it is stored.
+- **Guard:** spec `cf-247-s1807-rebind-own-cricos-page-fees-contract`, now 3 tests. Test register regenerated with every open PR's specs present: 1,540 specs and 6,570 tests.
