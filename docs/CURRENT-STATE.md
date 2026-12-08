@@ -9468,3 +9468,27 @@ The reader build deploys only after COORD confirms. Nothing is added to the cons
 - **Developer guides:** Website API v2 reissued as issue 9 (section 7.8 and section 13); Website API v3 section 13 line.
 - **Guard:** spec `cf-247-s1834-vu-derived-fee-label-contract` (4 tests). s57, the website v2 contract and the institution-type contract pass.
 - **Correction to the s1832 record:** s1832 (D74 read-back consumer retry) was renumbered to migration `20261213290400` (above the head 20261213290300) before it entered the gate; the earlier record said `20261213290000`.
+
+### 8 Dec 2026, S1-Build: s1840 qualification sample check reads the rules of the version under test (COORD-20261208-459)
+
+- **Defect:** the qualification sample check (`security.mapping_sample_row_rule_v1`) read the fees reader rules of the **active** fees mapping, not of the version being qualified.
+  - `security.reader_rule_v1` takes its middle step from the active mapping's rules block.
+  - So a version that brings its own rules was checked against the global rules. SCU v9 to v14 and Adelaide University v17 to v19 carry `rules.fees.year_sources = ["quote", "url_path"]`, and were held `target_year_unproved`.
+  - Admission reads the same rules once the version is active, so the two disagreed.
+- **What changed (live on deploy):**
+  - New `security.reader_rule_in_mapping_v1(provider, mapping, field, key, default)`: the same order as `reader_rule_v1` (provider row, then that mapping's rules block, then the global row, then the default). With no mapping it is exactly `reader_rule_v1`.
+  - New `security.mapping_sample_row_rule_v2(..., mapping)`: built from v1's live definition. It reads all five fees rules for the version under test, and applies `fees.year_disclaimer_patterns` as admission does.
+  - `uni_adapter_mapping_qualify_v2` calls it with the version's own mapping; the requalification fingerprint compares v2.
+  - v1 is marked retiring in the component register; no caller is left.
+- **Release:** Pilot #2136, migration `20261213290500`, renumbered just above the head when labelled. Rehearsal run 47976542736 passed.
+- **Rolled-back read on live (fees sample rows):**
+
+  | Version | Before | After |
+  |---|---|---|
+  | Adelaide University v19 | held | Passes, 20 of 20 |
+  | SCU v14 | 0 of 18, year unproved | Year proved. Still held 18 `aud_value_not_in_quote`: the mapping's fee quote is the "International snapshot" block with no dollar figure (a mapping fix) |
+  | UTS v7 | 5 `fee_basis_unproved` | Unchanged; a rule value. With `rules.fees.allowed_periods` = year, annual, first_year on the version: passes, 5 of 5 |
+  | Macquarie v17 | 7 year unproved | Unchanged. The year is printed only in the international view picker ("looking to start my course in 2027", about character 2,230), so no current year source proves it. COORD to decide |
+
+- **Guard:** spec `cf-247-s1840-sample-rule-version-under-test-contract` (3 tests). Test register regenerated with every open PR's specs present.
+- **Not touched:** the consumer API (G3). Nothing is dropped.
