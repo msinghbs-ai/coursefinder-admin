@@ -3593,3 +3593,20 @@ The reader build deploys only after COORD confirms. Nothing is added to the cons
 - **s1827 (Pilot #2133): closed, never merged.** S2-Build's s1832 (Pilot #2128) fixes the same stuck read-back and came first, so the readback fix is recorded under s1832.
   - The branch `s2-devb-s1827-readback-retry` could not be deleted from this session: the proxy refuses branch deletion (HTTP 403). It needs deleting by someone with repository access.
 - **Lesson for every lane:** a new pipeline setting named `validator.*` changes `security.pilot_write_validator_md5_v1`. That makes the validator qualification stale and stops every D74 read-back and the autoswitch.
+
+### 8 Dec 2026, S2-Dev-B: s1826 live; s1829 (P0) short-course fees keep the annual basis (COORD-20261208-460); s1828 course-code identity (COORD-20261208-452 item 3)
+
+- **s1826 (Pilot #2131): LIVE.** `security.fee_own_page_identity_v1` and `security.fee_identity_reverify_v1` are live, and the gate edit is in place. No row has been re-verified: the JCU rows wait for the bundled-charge rule, and the 155 wait for COORD.
+- **s1829 (Pilot #2137), migration `20261213290500`, P0** (found by SPRINT-D):
+  - `security.fee_annualise_v1` no longer stores an annual or first-year fee on a course shorter than a year as basis `total`. The printed annual amount keeps its annual basis, never multiplied.
+  - `security.d74_fee_proofs_v1`: a supersede across bases (a live course total against an annual reading) is `FEE_BASIS_CONFLICT`, held for a person.
+  - New `security.fee_short_course_basis_correct_v1` (preview and apply, logged with the reverse, at most `fees.basis_correct_max` (50) a call):
+    - it puts back the row a wrong supersede replaced and retires the wrong row;
+    - it holds a new wrong row as unverified.
+  - Rehearsal 47976494450 (rolled back), on the 18 live rows: 9 UQ put back (037400A back to $14,200 total) and 9 held (ANU 1, Curtin 6, QUT 1, USC 1); 0 remain active.
+- **s1828 (Pilot #2134):** renumbered to `20261213290600` (S2-Build's s1832 took `20261213290400`).
+  - `security.d74_course_pages_v1` also identifies a page with no printed CRICOS by the university's own course code. This applies only where the job's mapping declares `identity.rule = course_code`, and only on an exact code shared with one active course's official link.
+  - Rehearsal, CQU job 87b79679: 57/57 unchanged with CRICOS printed; 52/57 with the CRICOS readings removed.
+- **s1832 (S2-Build, Pilot #2128)** is live at `20261213290400`, and the stuck read-back fix is recorded there.
+- **Guards:** specs `cf-247-s1829-short-course-fee-basis-contract` and `cf-247-s1828-d74-course-code-identity-contract` (2 tests each). The test register is regenerated.
+- **Not touched:** the consumer API (G3). Nothing is dropped or deleted.
