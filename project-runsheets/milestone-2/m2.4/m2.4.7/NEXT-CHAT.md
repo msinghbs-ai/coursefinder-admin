@@ -3811,3 +3811,24 @@ The reader build deploys only after COORD confirms. Nothing is added to the cons
   - It prints a before and after count.
 - **Who runs it:** the Platform Admin. It is a delete, so the governed route `security.course_fact_correct_v1` refuses it (`HELD:NEEDS_DELETE`).
 - **Correction:** the previous S2-Dev-B entry names s1850 as Pilot #2143; it is Pilot #2145.
+
+### 8 Dec 2026, S1-Build: s1846 live; s1847 entry statement "pathway not offered" (COORD-20261208-472 item 3, S1ENG-057 E7)
+
+- **s1846 is live** (Pilot #2144, merged 16:46, head `20261213292200`). Read back:
+  - `english.year_sources` accepts `not_required`; fees is unchanged;
+  - both English proofs skip only the year check when it is named;
+  - the shared year-source function is unchanged.
+- **s1847 need:** Federation's own country guide prints, for India and Nepal, "Higher Education Diploma Entry: Diploma pathway is not available." For its 6 Diplomas and 1 Advanced Diploma that is a true answer, but it could only be recorded as a missing minimum.
+- **What changed (live on deploy):**
+  - New table `catalogue.provider_entry_scope_statements`: a university's statement scoped to a student country and study levels (kind `pathway_not_offered`). It sits beside s1803's statements, which are unchanged.
+  - `security.aer_entry_scope_statement_v1` records one from a stored copy. It is active only when:
+    - the copy is on the university's own page;
+    - the quote is in the stored text;
+    - the quote holds a statement word (new setting `aer.pathway_statement_words`);
+    - the quote names the country.
+    Otherwise it is proposed. An earlier one is superseded, never deleted.
+  - `security.course_entry_statement_v1(course, country)` reads it per course: "Not offered to students from India", with the quote and source.
+  - Federation India and Nepal are recorded for Diploma and Advanced Diploma. No other level reads them.
+- **Release:** Pilot #2146, migration `20261213292300`. Rehearsal run 47998417741 passed.
+- **Guard:** spec `cf-247-s1847-entry-pathway-not-offered-contract` (3 tests). Test register regenerated.
+- **Not touched:** the consumer API (G3). Nothing is dropped.
