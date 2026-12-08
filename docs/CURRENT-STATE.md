@@ -9717,3 +9717,23 @@ The reader build deploys only after COORD confirms. Nothing is added to the cons
 
 - s1851 (Pilot #2149): `20261213292600` is now `20261213292800`, above S1-Build's `20261213292700`.
 - The first run failed test-evidence because a production-parity run was missing; the suite itself passed 6495 of 6495. The content is unchanged.
+
+### 8 Dec 2026, S1-Build: s1847 live; s1856 English source "provider_document" (S1ENG-20261208-057 E3)
+
+- **s1847 is live** (Pilot #2146, merged 17:58, head `20261213292700`). Read back:
+  - 2 active Federation statements, for India and Nepal;
+  - `course_entry_statement_v1` answers for exactly 6 Diploma courses and 1 Advanced Diploma course, and no other level.
+  - S2-Build's entry-table key corrections (Pilot #2147) also used the number s1847; they are recorded as s1847b.
+- **s1846 confirmed on live data:** VU 080229E and 105376F now hold IELTS 7.0 (R/L/S 7.0, W 6.5), PTE 63 (58/59/60/76), TOEFL iBT 91 (22/22/23/24) and OET (L/W 350, R/S 360). Read back by S1-English-Entry.
+- **s1856 gap:** some universities print English requirements in their own document, not on each course page. USyd's English language proficiency tables print the course title(s), then "IELTS: ...".
+- **What changed (live on deploy; a university opts in through `english.sources`):**
+  - `english.sources` accepts `provider_document`.
+  - New reader rule `english.document_title_starts` splits titles the document prints run together.
+  - Each title is matched to a course by exact unique title only. A title that matches no course, or more than one, is held.
+  - The same checks apply as for a course page (bands as printed, year rule, "already filled").
+  - On request, `security.english_document_admit_v1` writes one IELTS row per course, each with a receipt, in a D74 batch.
+  - USyd's live document: 32 title rows, 30 complete IELTS blocks, 18 titles matched to exactly one course.
+  - UNE's annex groups courses under headings, so a person must confirm its scope; this change does not read it.
+- **Release:** Pilot #2150, migration `20261213292900`. Rehearsal run 48007215378 passed.
+- **Guard:** spec `cf-247-s1856-english-provider-document-contract` (3 tests). Test register regenerated.
+- **Not touched:** the consumer API (G3). Nothing is dropped.
