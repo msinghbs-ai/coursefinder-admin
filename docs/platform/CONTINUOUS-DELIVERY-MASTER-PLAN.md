@@ -1891,6 +1891,7 @@ Each row is owned by the lane named and none blocks another. S1-Build keeps this
 - 8 Dec 2026 12:30 AEDT, S1-Build: s1806 international-view capture (item 10), Pilot #2120, migration 20261213250200, ondemand-crawl v1.12.0; waits for COORD confirmation. s1807 (#2114) waits for COORD REBIND.
 - 8 Dec 2026 13:20 AEDT, S1-Build: s1832 intake period aliases for Rule B (COORD-451, -453), Pilot #2126; labelled after #2125.
 - 8 Dec 2026 13:45 AEDT, S1-Build: s1833 fee schedule route reads every qualified schedule source (COORD-455), Pilot #2130.
+- 8 Dec 2026 14:20 AEDT, S1-Build: s1840 qualification sample check reads the fees reader rules of the version under test (COORD-459, top priority), Pilot #2136; labelled first, then #2126 and #2130, which become s1841 and s1842 at labelling (S2-Build's s1832 and s1833 took those numbers live).
 - 8 Dec 2026 11:20 AEDT, S2-Build: s1802 fix (#2112) and s1805 (#2110) live; s1818 provider course codes as course identifiers (COORD-20261208-434), migration 20261213249000.
 - 8 Dec 2026 11:50 AEDT, S2-Build: s1819 one read order for every capture, Firecrawl first, configurable (COORD-20261208-440), migration 20261213250000; queued after s1818 #2116.
 - 8 Dec 2026 12:30 AEDT, S2-Build: s1818 (#2116) live; s1808 calendar reader and schema.org course data (part three, COORD-20261208-426 item 4a, -428), reader code only; the reader build waits for COORD with s1803 and S2-Dev-B's 7-digit CRICOS change.
