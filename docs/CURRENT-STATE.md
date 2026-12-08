@@ -9780,3 +9780,13 @@ Rehearsal (rolled back) 48003431616: default_timezone Australia/Melbourne; VU 08
 - **Release:** Pilot #2153, migration `20261213293300`. Rehearsal run 48016006087 passed.
 - **Guard:** spec `cf-247-s1858-band-lists-contract` (2 tests). Test register regenerated.
 - **Not touched:** the consumer API (G3). Nothing is dropped.
+
+### 8 Dec 2026, S2-Build: s1861, the D74 fee proof accepts cents printed with a trailing zero (and s1847b naming)
+
+- **Cause:** `security.d74_fee_proofs_v1` held the amount as 34432.5 (trim_scale), so its pattern was "34432[.]5([.]00)?(?![0-9.])". The printed "$34,432.50" failed on its trailing 0, and the row was refused as AUD_VALUE_NOT_IN_QUOTE (Swinburne 061755G, evidence e9d439e5; FB-FIX-A-1505 B1, COORD 8 Dec 16:46 item 4).
+- **Fix:** an amount with cents also accepts a trailing zero; a whole amount keeps "34432" or "34432.00". A guarded one-place edit (md5 0cf302f0 pre-check). The function is not part of the read-back validator fingerprint.
+- **Not edited (other lanes, flagged to COORD):** the same pattern is in `security.mapping_sample_row_rule_v2` (sample check), the retiring v1, and `public.svc_fee_schedule_apply_verified_v1`.
+- **Release:** migration `20261213293500` (renumbered above the head at labelling if needed).
+- **Rehearsal (rolled back): 3 of 3 cases pass.** 061755G now proves (ROW_SUPERSEDES); no whole amount in the job is newly refused; pattern cases.
+- **Guard:** spec `cf-247-s1861-fee-proof-cents-contract` (1 test).
+- **Naming:** the entry-table key corrections merged as #2147 are recorded as s1847b (S1-Build's #2146 also took s1847).
