@@ -3896,3 +3896,9 @@ The reader build deploys only after COORD confirms. Nothing is added to the cons
 - **Release:** Pilot #2150, migration `20261213292900`. Rehearsal run 48007215378 passed.
 - **Guard:** spec `cf-247-s1856-english-provider-document-contract` (3 tests). Test register regenerated.
 - **Not touched:** the consumer API (G3). Nothing is dropped.
+
+### S1-Build s1859, 8 Dec 2026 19:45 AEDT: cents amounts read the same in the qualification sample and the fee schedule apply (Pilot PR #2156, open)
+
+- With S2-Build s1861 (#2154): an amount printed with cents ("$34,432.50" for 34432.5) is accepted by `security.mapping_sample_row_rule_v2` (md5 guard 9e82b47e) and `public.svc_fee_schedule_apply_verified_v1` (md5 guard 3320ad55), as admission accepts it. A whole amount keeps "34432" or "34432.00"; "34432.55" stays refused.
+- Migration `20261213293400_cf247_s1859_cents_in_sample_and_schedule.sql`; spec `tests/uat/cf-247-s1859-cents-in-sample-and-schedule-contract.spec.mjs`. Rehearsal 48019431958 passed (rolled back).
+- Queue: labelled after #2153 (s1858), #2151 (s1857) and #2150 (s1856), renumbered above main at labelling. Blocked with them on the admin Worker check (studysearch-admin).

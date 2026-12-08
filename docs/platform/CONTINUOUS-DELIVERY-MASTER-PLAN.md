@@ -1898,6 +1898,7 @@ Each row is owned by the lane named and none blocks another. S1-Build keeps this
 - 8 Dec 2026 16:55 AEDT, S1-Build: s1844 live. s1846 English year source not_required (S1ENG-057 E2), Pilot #2144, 20261213292200; E3 (provider_document English source) next.
 - 8 Dec 2026 17:20 AEDT, S1-Build: s1846 live. s1847 entry statement pathway_not_offered (COORD-472 item 3), Pilot #2146, 20261213292300; E8 (a held re-read never supersedes the active row) next, then E3.
 - 8 Dec 2026 18:20 AEDT, S1-Build: s1847 live. E8 waits for COORD's choice (S1BUILD-042). s1856 English source provider_document (E3), Pilot #2150, 20261213292900.
+- 8 Dec 2026 19:45 AEDT, S1-Build: s1859 cents amounts read the same in the qualification sample and the fee schedule apply (with S2-Build s1861), Pilot #2156, 20261213293400; queued after #2153, #2151 and #2150 (all blocked on the admin Worker check).
 - 8 Dec 2026 11:20 AEDT, S2-Build: s1802 fix (#2112) and s1805 (#2110) live; s1818 provider course codes as course identifiers (COORD-20261208-434), migration 20261213249000.
 - 8 Dec 2026 11:50 AEDT, S2-Build: s1819 one read order for every capture, Firecrawl first, configurable (COORD-20261208-440), migration 20261213250000; queued after s1818 #2116.
 - 8 Dec 2026 12:30 AEDT, S2-Build: s1818 (#2116) live; s1808 calendar reader and schema.org course data (part three, COORD-20261208-426 item 4a, -428), reader code only; the reader build waits for COORD with s1803 and S2-Dev-B's 7-digit CRICOS change.
