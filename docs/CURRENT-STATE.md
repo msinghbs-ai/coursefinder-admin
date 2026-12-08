@@ -9218,3 +9218,18 @@ The reader build deploys only after COORD confirms. Nothing is added to the cons
 - **Migration numbers:** the earlier entry's reserved range (270000 to 279999) is withdrawn. COORD agreed (COORD-20261208-445) that each lane takes the number just above the live head when it labels, with one migration PR labelled at a time. s1820 (#2119) is renumbered when it is labelled.
 - **Guards:** spec `cf-247-s1822-autoswitch-superseded-unrunnable-contract` (2 tests). The test register is regenerated.
 - **Not touched:** the consumer API (G3). Nothing is dropped or deleted.
+
+### 8 Dec 2026, S2-Dev-B: s1822 live (12 versions switched on); s1820 renumbered for labelling
+
+- **s1822 (Pilot #2124): LIVE.** Merged 01:34Z.
+  - Read-back: head `20261213280100`; `security.mapping_autoswitch_unrunnable_v1` is live, and the tick edit is in place.
+  - The first live tick settled 14 attempts as superseded_unrunnable and switched on 12 versions:
+    - Swinburne fees and intakes v24;
+    - Federation fees and intakes v17;
+    - JCU fees and intakes v16;
+    - USC fees v15 and UTas fees v12;
+    - Bond intakes v10 and CQU intakes v13;
+    - VU intakes v19 and VU Sydney intakes v12.
+  - 2 were refused `BOUND_TO_OTHER_BUILD: e4963441dda6`: Adelaide fees v19 and UOW intakes v22. Those versions were qualified on S2-Build's new reader build, which waits for COORD's confirmation, and they switch on once it is confirmed.
+- **s1821 (Pilot #2121): merged** 01:37Z, rebased over s1808. It rides the next reader build with S2-Build's #2123.
+- **s1820 (Pilot #2119):** renumbered `20261213270200` to `20261213280200`, just above the head, for labelling. The content is unchanged.
