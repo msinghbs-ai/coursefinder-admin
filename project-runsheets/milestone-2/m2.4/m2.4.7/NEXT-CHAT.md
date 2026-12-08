@@ -3610,3 +3610,20 @@ The reader build deploys only after COORD confirms. Nothing is added to the cons
 - **s1832 (S2-Build, Pilot #2128)** is live at `20261213290400`, and the stuck read-back fix is recorded there.
 - **Guards:** specs `cf-247-s1829-short-course-fee-basis-contract` and `cf-247-s1828-d74-course-code-identity-contract` (2 tests each). The test register is regenerated.
 - **Not touched:** the consumer API (G3). Nothing is dropped or deleted.
+
+### 8 Dec 2026, S2-Build: s1834, the 40 VU 2027 fees worked out from a per-session fee are labelled derived in website v2 and v3 (G3 approved change)
+
+- **Approval:** Platform Admin, 08 Dec 2026 12:58 and 13:45 AEDT (COORD chat; COORD-20261208-454/458). The migration carries the approval line and re-takes the consumer API baseline (`security.consumer_api_rebaseline_v1`).
+- **What changes:** the 40 VU 2027 fees loaded on 3 Dec 2026 from the university's 2027 international schedule were worked out from a printed per-session fee. Their amounts are unchanged; they now return `annual_is_derived = true`.
+  - 36 are "per-session fee x 2 sessions = indicative annual fee" (for example Master 042907J: A$18,500 x 2 = A$37,000).
+  - 4 are one-session courses, "per-session fee = whole-course fee" (fee ids 6d2b96d7, 6973cf28, 6057f34c, baf12763). Their basis stays `course_total` and `annual_amount` stays null; the flag is true because the amount was worked out from a per-session fee.
+- **How:**
+  - New table `catalogue.course_fee_derivations`: the approved list of derived fees, each with its rule, the printed per-session amount, the number of sessions, its evidence and the approval. The migration stops unless exactly the 40 VU rows load, each amount = per-session amount x sessions.
+  - New function `security.fee_is_derived_v1(course, amount, year)`.
+  - `api.website_v2_tuition` and `public.website_edge_course_search_v1`: `annual_is_derived` = the existing course_total rule OR a derivation row. Value logic only: no field is added, renamed, retyped or removed. Website v3 reads both through v2, so it carries the same value. Edge functions unchanged.
+- **No other provider is labelled.** Semester-only fees elsewhere (VU Sydney/Brisbane, Avondale) are not touched.
+- **Release:** migration `20261213290500`.
+- **Rehearsal (rolled back): 5 of 5 cases pass.** 40 rows (36 x 2, 4 x 1); v2 and v3 course and the search item labelled; a UOW fee not labelled; the tuition keys unchanged.
+- **Developer guides:** Website API v2 reissued as issue 9 (section 7.8 and section 13); Website API v3 section 13 line.
+- **Guard:** spec `cf-247-s1834-vu-derived-fee-label-contract` (4 tests). s57, the website v2 contract and the institution-type contract pass.
+- **Correction to the s1832 record:** s1832 (D74 read-back consumer retry) was renumbered to migration `20261213290400` (above the head 20261213290300) before it entered the gate; the earlier record said `20261213290000`.
