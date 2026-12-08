@@ -8958,3 +8958,17 @@ The reader build deploys only after COORD confirms. Nothing is added to the cons
 - 435.3 finding, not built: no job owns official-link admission. The smallest fix, `security.official_link_admit_v1`, is proposed to COORD in DEVB-20261208-035.
 - Test register: the s1815, s1816 and s1817 specs (2, 3 and 4 tests).
 - C90: this record merges before Pilot #2109 and #2111. Each is labelled after the previous Pilot merge.
+
+8 December 2026, S2-Dev-B: s1815 live; s1818 (COORD-20261208-436).
+- s1815 (Pilot #2108) merged and was read back: migration 20261213247400; the `svc_cloudflare_reader_v1` edit is in place; `cloudflare_reader.breaker_exempt.ondemand` reads 1.
+- COORD-438 (drop item 11): s1813 was already live, and it is why USC f5681c7c reads as edition 2027. COORD was told, with the reverse call.
+- s1818, Pilot #2113, migration `20261213247700`: courses can be held as "not currently offered" (Platform Admin approved; charter 5(e) answered).
+  - `security.course_offering_hold_v1(course_ids, {"course_lists": [...]}, reason, approved_by)`, service role only.
+  - A course is held only when it is active, has no active official link and no bound page, and its university's stored current course list (with page text) prints neither its code nor its title.
+  - A held course is set lifecycle `suspended`; search and the website already leave out a course that is not active, so the consumer API is unchanged. The hold is kept in the new table `pipeline.course_offering_holds` with the course's previous lifecycle, and each hold is logged with the reverse.
+  - At most `courses.offering_hold_max` (100) courses a call.
+  - `security.course_offering_release_v1` reverses a hold.
+  - A trigger on `pipeline.coverage_course_pages` releases a held course automatically when its page is bound again on a basis in reader rule `all.offering_release_bases` (cricos_code, adapter_code, exact_title).
+  - Rehearsed rolled back on three VU courses against the VU A to Z list: held, refused where they should be, released automatically and by hand.
+- Test register: new s1818 spec (3 tests).
+- C90: this record merges before Pilot #2113. Merge order: #2109, then #2111, then #2113, one at a time.
