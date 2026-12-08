@@ -3926,3 +3926,20 @@ The reader build deploys only after COORD confirms. Nothing is added to the cons
 - **Release:** Pilot #2152, migration `20261213293100`. Rehearsal run 48012046541 passed.
 - **Guard:** spec `cf-247-s1858-calendar-date-before-start-contract` (2 tests). Test register regenerated.
 - **Not touched:** the consumer API (G3). Nothing is dropped.
+
+### 8 Dec 2026, S2-Dev-B: s1859 university cycle health check (COORD-485 item 1)
+
+- **What it does (live on deploy):** a daily job, `university-cycle-health` (rollup target, 20:23 UTC, catalogued), runs `security.university_cycle_health_v1()`.
+  - For every university with an active mapping version, it records in `pipeline.university_cycle_health` when each stage last completed: stored capture of its course pages, page text, fields, D74 batch, and the read-back of every batch that wrote rows.
+  - A stage older than `health.university_cycle_days` (7), or a written batch unread after `health.university_cycle_readback_hours` (24), flags the university.
+- **Shown with no screen change:** Platform health gets the check row `university_cycle` and one issue for each stalled university. An issue resolves by itself once the university moves again.
+- **Rehearsal (rolled back):** 46 universities, 7 flagged.
+  - Page text: Charles Darwin, NIDA, Southern Cross, Newcastle.
+  - Capture, page text and fields: Moore College, University of Divinity.
+  - Capture: UQ College.
+- **Found while sizing it:**
+  - Pages captured on request get no page-text reading until one is asked for.
+  - 157 entry-matrix runs have been queued since 24 Nov behind the retiring `entry-matrix-read` job, including CQU's (S1ENG-077).
+- **Release:** Pilot #2155, migration `20261213293300`. Rehearsal run 48016980763 passed.
+- **Guard:** spec `cf-247-s1859-university-cycle-health-contract` (3 tests). Test register regenerated.
+- **Not touched:** the consumer API (G3). Nothing is dropped.
