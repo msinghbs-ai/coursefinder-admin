@@ -9685,3 +9685,8 @@ The reader build deploys only after COORD confirms. Nothing is added to the cons
   - A skipped line is no_minimum_published (it prints no minimum; both gates already treat that as nothing lost), marked skip: skip_text_contains, and still counts as a line of its panel.
 - **Release:** reader code only; deploys with the next reader build (COORD confirmation).
 - **Guard:** spec `cf-247-s1847-aer-skip-name-contract` (3 tests); `cf-247-s1836-aer-split-skip-contract` updated to the new names and reason (still 5 tests).
+
+### 8 Dec 2026, S2-Dev-B: s1850 renumbered
+
+- s1850 (Pilot #2145): `20261213292200` is now `20261213292500`. S1-Build's s1846 took `20261213292200`, and s1847 holds `20261213292300`.
+- The content is unchanged. It passes the pre-flight and stays labelled.
