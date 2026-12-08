@@ -9086,3 +9086,5 @@ The reader build deploys only after COORD confirms. Nothing is added to the cons
   - The first test of `cf-247-s1334-fee-schedule-firecrawl-fallback-contract` ("the direct read comes first…") is retired with the rule it guarded, and recorded in the retirement log. What stays valid of it is guarded by s1819.
   - Assertions are updated, with guards unchanged, in d162, s1647, s1801 and s1802.
 - **Not touched:** the consumer API (G3). Nothing is dropped.
+
+- 8 Dec 2026 11:40 AEDT, S1-Build: s1807 (Pilot #2114) renumbered from `20261213248100` to `20261213248500`. s1816 took 248100, and S2-Dev-B reserved 248200 to 248400 for s1817 to s1819. Rehearsal 47954576301 ran on the post-s1816 body (course_page_rebind_v1 md5 4be33fd5) and passed with the same result: 50 re-admitted, 7 stay unverified. Merge order: after #2111, #2113 and #2115.
