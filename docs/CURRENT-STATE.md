@@ -9522,3 +9522,9 @@ The reader build deploys only after COORD confirms. Nothing is added to the cons
 - **s1828 (Pilot #2134):** renumbered to `20261213290800` (S2-Build's s1834 took `20261213290600`).
 - **Guards:** spec `cf-247-s1830-carry-forward-auto-requalify-contract` (2 tests). The test register is regenerated.
 - **Not touched:** the consumer API (G3). Nothing is dropped or deleted.
+
+### 8 Dec 2026, S2-Dev-B: s1830 and s1828 renumbered
+
+- s1830 (Pilot #2138): `20261213290700` is now `20261213290900`. S1-Build's s1840 (#2136) took `20261213290700`.
+- s1828 (Pilot #2134): `20261213290800` is now `20261213291000`.
+- The content is unchanged. Both pass the pre-flight above `20261213290700`, and the md5 guards still match the live functions.
