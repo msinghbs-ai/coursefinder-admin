@@ -9587,3 +9587,23 @@ The reader build deploys only after COORD confirms. Nothing is added to the cons
   - rollup target `official-link-admit` is live and catalogued (`37 * * * *`);
   - the global bases are `cricos_code`, `adapter_code`, `exact_title`.
 - **Carry-forward (s1819 and s1830):** 33 universities now hold a module qualification for their active version on build 938882a64e28 (2 at 14:07). 6 versions have been re-qualified automatically.
+
+### 8 Dec 2026, S1-Build: s1844 PTE, TOEFL iBT and OET minimums per band (S1ENG-20261208-057 E1 part two)
+
+- **Gap:** no reader read PTE, TOEFL iBT or OET minimums, so D74 proved and wrote IELTS only.
+- **What changed (live on deploy; a university opts in through its `english.tests` reader rule, which is IELTS only today):**
+  - New reader `security.english_test_named_block_v1`. It reads each band from the words naming it, or from a rule stated for every band. OET has no overall score, so its four bands make it complete. Wording such as "PTE preparation course" is ignored.
+  - Each test's score range is a reader rule:
+    - `english.pte_range` 10 to 90;
+    - `english.toefl_ibt_range` 0 to 120;
+    - `english.toefl_ibt_band_range` 0 to 30;
+    - `english.oet_range` 0 to 500.
+  - D74 proves each named test with the same checks as IELTS, plus the score range. Under `lowest_only`, bands that differ are held.
+  - D74 writes one row per course and test (an insert, or an in-place update with the old values kept), each with a receipt. It runs in the same tick when no IELTS row is pending.
+  - The register now marks `d74_english_on_filled_v1` as retiring.
+- **Release:** Pilot #2143, migration `20261213292100`. Rehearsal run 47993125168 passed.
+  - On VU's 166-page job the reader found complete blocks for PTE 7, TOEFL iBT 5 and OET 2.
+  - Partial blocks (held, nothing guessed): PTE 1, TOEFL iBT 3.
+- **Correction:** s1843 went live as `20261213291600`, not `20261213291400`.
+- **Guard:** spec `cf-247-s1844-english-other-tests-per-band-contract` (4 tests). Test register regenerated with every open PR's specs present.
+- **Not touched:** the consumer API (G3). Nothing is dropped.
