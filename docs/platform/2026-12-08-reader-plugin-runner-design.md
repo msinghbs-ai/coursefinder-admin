@@ -1,4 +1,6 @@
-# Reader plugin runner: design v0.1 (for COORD review)
+# Reader plugin runner: design v0.1 (CANCELLED, record only)
+
+> **CANCELLED, 8 Dec 2026 19:53 AEDT (Platform Admin; COORD-20261208-496 and -497).** There is no more engine work for readers, plugins or adapters. University work is configuration only (GOLD1): mappings, reader rules, captures, page text, qualification and calendars. Nothing in this document is to be built. It is kept as a record only. Section 2 (the inventory) and section 6 (golden pages are empty) remain accurate as of 8 Dec 2026.
 
 - **Owner:** S1-Build (database side and interpreter). S2-Build owns the container side.
 - **Decision:** COORD-20261208-493 (Platform Admin, 8 Dec 2026, 19:43 and 20:05 AEDT): readers and adapters are untied from the engine.
