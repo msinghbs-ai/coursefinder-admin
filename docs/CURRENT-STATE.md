@@ -9241,3 +9241,23 @@ The reader build deploys only after COORD confirms. Nothing is added to the cons
   - s1831: page-text-v1 reads a stored PDF as its text (Pilot #2123);
   - s1821: fields-v1 and page-text-v1 read seven-digit CRICOS codes (S2-Dev-B, Pilot #2121).
 - **Confirmation:** COORD to confirm 938882a64e28 in place of e4963441dda6, after S2-Dev-B's autoswitch (s1822, #2124) has run its first tick. `cycle.intended_reader_build` was still ac3969b4bb6c at deploy.
+
+### 8 Dec 2026, S2-Dev-B: s1820 live; s1823 governed fee year relabel and fees year-disclaimer rule (COORD-20261208-448 item 1)
+
+- **s1820 (Pilot #2119): LIVE.** Merged 01:54Z. Read-back:
+  - head `20261213280200`;
+  - `pipeline.mapping_requalify_reads` and `security.mapping_requalify_reads_v1` are live;
+  - rollup target `mapping-requalify-reads` is live and catalogued.
+- **s1823 (Pilot #2125), migration `20261213280300`.** Platform Admin decision, 8 Dec 2026 about 12:35 AEDT: "Relabel as 2026". UQ's 2027-labelled international fees are 2026 figures.
+  - `security.course_fee_year_relabel_v1(fee_ids, to_year, evidence, reason, approved_by, apply)` previews or applies.
+    - Each row must be active, carry another year, and have the evidence quote on its own stored page, with an AUD amount within `fees.year_relabel_quote_window` (700) characters after it.
+    - Apply keeps the amount and evidence. It sets the year (and the year in `source_fee_key`), logs each row with its reverse, and records it in `pipeline.course_fee_year_relabels`.
+    - At most `fees.year_relabel_max` (100) rows a call.
+  - `security.course_fee_year_relabel_reverse_v1` puts the year back.
+  - New fees reader rule `year_disclaimer_patterns`: a page whose printed text says its fee is not for the target year never proves that year, and the D74 fee read holds the row TARGET_YEAR_UNPROVED. Global value: none. UQ: "Fee information for {year} is not yet available".
+- **Rehearsal 47966168046 (rolled back):**
+  - 242 UQ rows in scope; all 242 eligible and relabelled to 2026; the reverse worked.
+  - 5 rows became unverified through the existing identity gate: their page is bound on `exact_title`, which is not an allowed identity for UQ tuition. The live apply leaves them out, and COORD is told.
+  - Separate finding: 35 of the 242 hold an amount that is half the printed annual figure. For example, 113389A holds 13,132 where the page prints AUD $26,264. The relabel changes only the year. The amounts are reported to COORD, and nothing is doubled.
+- **Guards:** spec `cf-247-s1823-fee-year-relabel-contract` (2 tests). The test register is regenerated.
+- **Not touched:** the consumer API (G3). Nothing is dropped or deleted.
