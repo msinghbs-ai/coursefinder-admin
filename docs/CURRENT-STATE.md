@@ -9362,3 +9362,35 @@ The reader build deploys only after COORD confirms. Nothing is added to the cons
   - The batches awaiting read-back went from 6 to 1.
 - **Guard:** spec `cf-247-s1832-readback-consumer-retry-contract` (1 test).
 - **Not touched:** the consumer API (G3). Nothing is dropped.
+
+### 8 Dec 2026, S1-Build: s1833 fee schedule route reads every qualified schedule source (COORD-20261208-455)
+
+- **Defect (found by SPRINT-A):** `security.mapping_schedule_route_v1` returned passed false for every provider.
+  - It read only `metadata.preview`, and none of the 13 qualified schedule sources has one: they were qualified before s1804.
+  - Re-registering an existing source wrote nothing.
+- **What changed:**
+  - The route reads every qualified schedule source of the provider and takes the one with the most bound rows:
+    - the source's preview, where it has one;
+    - otherwise the reporting-year courses holding an active international tuition fee from that source (rows the schedule bound and admitted).
+    - It passes at `mapping.schedule_only_min_rows`, and `bound_from` says which count was used.
+  - `fee_schedule_source_register_v1` keeps the preview it computed on an existing qualification, logged as `fee_schedule_preview_refresh` with what it replaced.
+- **Release:** Pilot #2130, migration `20261213280500`, renumbered just above the head when labelled.
+- **Rolled-back read on live:**
+  - 9 providers now pass:
+
+    | Provider | Bound rows |
+    |---|---|
+    | CDU | 13 |
+    | Deakin | 163 |
+    | Federation | 34 |
+    | Flinders | 18 |
+    | QUT | 6 |
+    | Swinburne | 31 |
+    | Newcastle (2 sources) | 20 |
+    | UNE | 90 |
+    | WSU | 28 |
+
+  - Melbourne (0), ACU (0) and TAFE Qld (2) pass once their schedule is re-registered and the preview is written.
+  - CQU and CSU have no qualified schedule source yet: registering them writes the preview.
+- **Guard:** spec `cf-247-s1833-schedule-route-bound-rows-contract` (2 tests). Test register regenerated with every open PR's specs present.
+- **Not touched:** the consumer API (G3). Nothing is dropped.
