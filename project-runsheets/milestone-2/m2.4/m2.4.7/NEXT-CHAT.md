@@ -3737,3 +3737,12 @@ The reader build deploys only after COORD confirms. Nothing is added to the cons
   - The remaining link gaps (Newcastle, Monash, Melbourne, RMIT, Curtin) need newly captured pages, which this job then admits automatically.
 - **Guards:** spec `cf-247-s1831-official-link-admit-contract` (2 tests). The test register is regenerated.
 - **Not touched:** the consumer API (G3). Nothing is dropped or deleted.
+
+### 8 Dec 2026, S2-Dev-B: s1831 live; carry-forward status
+
+- **s1831 (Pilot #2142): LIVE.** Read-back:
+  - head `20261213291500`;
+  - `security.official_link_admit_v1` is live;
+  - rollup target `official-link-admit` is live and catalogued (`37 * * * *`);
+  - the global bases are `cricos_code`, `adapter_code`, `exact_title`.
+- **Carry-forward (s1819 and s1830):** 33 universities now hold a module qualification for their active version on build 938882a64e28 (2 at 14:07). 6 versions have been re-qualified automatically.
