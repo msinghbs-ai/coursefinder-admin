@@ -1889,6 +1889,7 @@ Each row is owned by the lane named and none blocks another. S1-Build keeps this
 - 8 Dec 2026 11:00 AEDT, S2-Build: s1802 fix (COORD-20261208-437): original_file falls through to Firecrawl when robots.txt cannot be fetched (ondemand-crawl v1.10.1); s1805 Pilot #2110 follows it.
 - 8 Dec 2026 11:20 AEDT, S1-Build: took items 6, 10 and 12 (COORD-20261208-439). s1805 (#2110) adopted unchanged. s1807 rebinds quarantined fees to their own official course page that prints the course's own CRICOS, migration 20261213248100. Item 10 (international-view capture options) follows.
 - 8 Dec 2026 11:20 AEDT, S2-Build: s1802 fix (#2112) and s1805 (#2110) live; s1818 provider course codes as course identifiers (COORD-20261208-434), migration 20261213249000.
+- 8 Dec 2026 11:50 AEDT, S2-Build: s1819 one read order for every capture, Firecrawl first, configurable (COORD-20261208-440), migration 20261213250000; queued after s1818 #2116.
 
 - 6 December 2026, S3-BUILD. Pilot #2004 rehearsed for s1681. The plan gate correctly held run 962b8292. Next are E3, E3b and E4.
 
