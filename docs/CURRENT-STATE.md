@@ -9854,3 +9854,9 @@ Rehearsal (rolled back) 48003431616: default_timezone Australia/Melbourne; VU 08
 - **Guard:** spec `cf-247-s1860-course-gap-register-contract` (3 tests). Test register regenerated.
 - **Names:** s1858b and s1859b are this lane's #2152 and #2155. S1-Build's #2153 and #2156 also use s1858 and s1859; the spec names differ.
 - **Not touched:** the consumer API (G3). Nothing is dropped.
+
+### 8 Dec 2026, S2-Build: COORD-494 legacy retirement paste file prepared (not run)
+
+- **Pending paste file:** `docs/paste/PASTE-20261208-COORD-494-legacy-retirement.sql` (md5 `ec86958e63ebdf2119970d7f1a5ee693`), for the Platform Admin to run. It retires 149 of the 194 parts past retire_after (84 cron rows, 32 functions, 27 settings, 3 tables, 3 edge functions) and keeps 45, each with its reason. It also sets the 142 entry-matrix runs that were never run to failed (superseded).
+- **Proof:** read only, 8 Dec 2026, 20:30 to 21:00 AEDT. No live caller (database, front end, edge functions, scripts, workflows, reader container); no active cron row; no dispatcher target; not in the consumer API baseline. The file runs the proof again when it runs, and stops if it fails. The proof block was run read-only against live at 21:10 AEDT and passed.
+- **Supersedes the overlapping parts** of six older pending paste files (listed in docs/paste/README.md).
