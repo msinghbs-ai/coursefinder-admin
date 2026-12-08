@@ -9744,3 +9744,9 @@ The reader build deploys only after COORD confirms. Nothing is added to the cons
 - **New Admin first build:** `admin/README.md` records the `studysearch-admin` Workers Build settings (root `admin`, build `npm run build`, deploy `npx wrangler deploy`, build variables `VITE_SUPABASE_URL` and `VITE_SUPABASE_PUBLISHABLE_KEY`). The Platform Admin connected the Worker on 8 Dec 18:16; this merge is its first build, after which the new Admin's screens (Maintenance & freshness s1793, Workflow & automations s1794 and the rest) are read back signed in.
 Rehearsal (rolled back) 48003431616: default_timezone Australia/Melbourne; VU 080229E English source "University course page"; fee sources plain; no notes key in either read. Spec `cf-247-s1855-portal-branch-default-timezone-contract` (2 tests, already in the test register); s1215 updated. G3: no consumer object. Nothing dropped or deleted.
 
+
+### S1-Build s1859, 8 Dec 2026 19:45 AEDT: cents amounts read the same in the qualification sample and the fee schedule apply (Pilot PR #2156, open)
+
+- With S2-Build s1861 (#2154): an amount printed with cents ("$34,432.50" for 34432.5) is accepted by `security.mapping_sample_row_rule_v2` (md5 guard 9e82b47e) and `public.svc_fee_schedule_apply_verified_v1` (md5 guard 3320ad55), as admission accepts it. A whole amount keeps "34432" or "34432.00"; "34432.55" stays refused.
+- Migration `20261213293400_cf247_s1859_cents_in_sample_and_schedule.sql`; spec `tests/uat/cf-247-s1859-cents-in-sample-and-schedule-contract.spec.mjs`. Rehearsal 48019431958 passed (rolled back).
+- Queue: labelled after #2153 (s1858), #2151 (s1857) and #2150 (s1856), renumbered above main at labelling. Blocked with them on the admin Worker check (studysearch-admin).
