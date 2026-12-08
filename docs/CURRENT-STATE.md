@@ -9623,3 +9623,19 @@ The reader build deploys only after COORD confirms. Nothing is added to the cons
 - **Release:** Pilot #2144, migration `20261213292200`. Rehearsal run 47995514822 passed.
 - **Guard:** spec `cf-247-s1846-english-year-not-required-contract` (2 tests). Test register regenerated.
 - **Not touched:** the consumer API (G3). Nothing is dropped.
+
+### 8 Dec 2026, S2-Dev-B: 91 unverified tuition rows re-verified; s1850 service correction route and undated intake retirement (COORD-20261208-467)
+
+- **Re-verify (COORD-20261208-467 a: yes):** `security.fee_identity_reverify_v1` was run on the unverified tuition rows with own-page CRICOS proof.
+  - 116 were eligible. Skipped:
+    - 46 rows whose page shows a bundled-charge wording (amenities or SSAF) within 300 characters of the amount;
+    - the 4 JCU rows;
+    - the 10 s1829-held or basis-total rows.
+  - 91 went active through the gates; 25 stayed unverified (refused by the year or identity gates). Each was logged with its reverse.
+- **s1850 (Pilot #2143), migration `20261213292200`:**
+  - `security.course_fact_correct_v1` (with a reverse) corrects `open_to_international`, `stale_twin_hold` and `not_accepting` from a stored own-site page that prints the quote, recording the pilot actor and the approval.
+  - `campus_off` is refused because it would delete rows in `catalogue.course_campuses` (it needs a paste file).
+  - `security.intake_undated_retire_v1` retires an undated intake only beside a dated same-month intake in the reporting year. Preview first, logged, at most 500 a call.
+  - Rehearsal: 2,611 undated intakes are eligible for 2027, with 0 courses left without an intake; the stale twin and not-accepting holds worked, and their reverses worked.
+- **Guards:** spec `cf-247-s1850-service-corrections-contract` (3 tests). The test register is regenerated.
+- **Not touched:** the consumer API (G3). Nothing is dropped or deleted.
