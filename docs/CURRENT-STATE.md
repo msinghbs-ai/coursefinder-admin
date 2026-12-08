@@ -9170,3 +9170,12 @@ The reader build deploys only after COORD confirms. Nothing is added to the cons
   - Six digits and a letter are read anywhere, as before. A CRICOS provider code is never read.
 - **Guards:** spec `cf-247-s1821-cricos-seven-digit-reader-contract` (3 tests). The 16 specs that import these modules pass (88 tests). The test register is regenerated.
 - **Not touched:** the consumer API (G3). Nothing is dropped.
+
+### 8 Dec 2026, S2-Build: s1830 index for the academic-calendar lookup of job submission (DEVB-20261208-042)
+
+- **Problem:** `public.svc_ondemand_submit_v1` looks up a job's academic calendars by `metadata->>'source_kind' = 'academic_calendar'` and the provider. No index served that lookup, so every submission scanned all of `pipeline.evidence_artifacts`: 296,646 rows to find 7, about 1.05 s a call.
+- **Fix:** a partial index `pipeline.evidence_artifacts_calendar_provider_idx` on `metadata->>'provider_id'`, where the evidence is an academic calendar with a stored copy. Nothing else changes.
+- **Release:** migration `20261213260000`, in S2-Build's reserved range 260000 to 269999.
+- **Rehearsal (rolled back): 2 of 2 cases pass.** The lookup uses the index, and takes 1 ms instead of 1,050 ms.
+- **Guard:** spec `cf-247-s1830-calendar-evidence-index-contract` (1 test).
+- **Not touched:** the consumer API (G3). Nothing is dropped.
