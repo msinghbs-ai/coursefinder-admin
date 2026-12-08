@@ -1891,6 +1891,7 @@ Each row is owned by the lane named and none blocks another. S1-Build keeps this
 - 8 Dec 2026 11:20 AEDT, S2-Build: s1802 fix (#2112) and s1805 (#2110) live; s1818 provider course codes as course identifiers (COORD-20261208-434), migration 20261213249000.
 - 8 Dec 2026 11:50 AEDT, S2-Build: s1819 one read order for every capture, Firecrawl first, configurable (COORD-20261208-440), migration 20261213250000; queued after s1818 #2116.
 - 8 Dec 2026 12:30 AEDT, S2-Build: s1818 (#2116) live; s1808 calendar reader and schema.org course data (part three, COORD-20261208-426 item 4a, -428), reader code only; the reader build waits for COORD with s1803 and S2-Dev-B's 7-digit CRICOS change.
+- 8 Dec 2026 12:15 AEDT, S2-Build: s1819 (#2117) live; s1830 index for the calendar lookup of job submission (DEVB-20261208-042), migration 20261213260000; queued after s1808 #2118.
 
 - 6 December 2026, S3-BUILD. Pilot #2004 rehearsed for s1681. The plan gate correctly held run 962b8292. Next are E3, E3b and E4.
 
