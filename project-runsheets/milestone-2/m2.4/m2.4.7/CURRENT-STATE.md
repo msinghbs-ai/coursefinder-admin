@@ -3195,3 +3195,25 @@ The reader build deploys only after COORD confirms. Nothing is added to the cons
   - 7 stay unverified: JCU 4 (bundled) and Sydney 3.
 - **For COORD:** the one live JCU bundled figure stays as it is until COORD decides. The withdrawal route is `security.d74_receipt_withdraw_v1`. JCU's tuition comes from its 2027 fee PDF once it is stored.
 - **Guard:** spec `cf-247-s1807-rebind-own-cricos-page-fees-contract`, now 3 tests. Test register regenerated with every open PR's specs present: 1,540 specs and 6,570 tests.
+
+### 8 Dec 2026, S2-Build: s1818 the university's own course codes stored as course identifiers (COORD-20261208-434, follow-on to item 5)
+
+- **What changed:** the university's own course codes are stored in `catalogue.course_identifiers` (scheme `provider_course_code`), read from each course's bound official page address. One store now serves fees, scholarships and intakes.
+- **The pattern:**
+  - Taken from the provider's fees or intakes mapping, `identity.course_code_pattern` (s1804).
+  - Otherwise from the provider's reader rule `all.course_code_patterns` (new key, set per provider; the first pattern is used).
+  - It must have one capture group: the code.
+- **Refresh:** `security.provider_course_codes_refresh_v1(provider)`, called through `public.svc_provider_course_codes_refresh_v1`, for the service only.
+  - It stores, or re-verifies, a code only when the course's pages give exactly one code and no other course of the provider gives it.
+  - A code on two courses, two codes for one course, or a code already held by another course is never stored or moved. It is kept for a person in `pipeline.course_identity_conflicts`.
+  - Nothing is deleted.
+- **Release:** migration `20261213249000`.
+- **Rehearsal (rolled back): 6 of 6 cases pass.**
+  - VU, pattern `/courses/[a-z0-9-]+-([a-z]{4})(?:/|$)`: 103 codes stored, 14 conflicts kept. AGID, NGPM and LGML map to 085260K, 084871B and 096290B. A second run stored nothing new and re-verified 103.
+  - The fee schedule binder binds VU NGPM by course code.
+  - CQU: 76 codes stored, 6 conflicts. CL91, which is on two course pages, is kept as a conflict and never stored.
+- **Guards:**
+  - spec `cf-247-s1818-provider-course-codes-contract` (2 tests);
+  - fixture `tests/fixtures/s1818/s1818-tests.sql`.
+- **Not touched:** the consumer API (G3); the website reads only scheme `studysearch`. Nothing is dropped.
+- **Configuration (COORD, GOLD1):** set a provider's pattern, then call the refresh.
