@@ -3420,3 +3420,36 @@ The reader build deploys only after COORD confirms. Nothing is added to the cons
   - Separate finding: 35 of the 242 hold an amount that is half the printed annual figure. For example, 113389A holds 13,132 where the page prints AUD $26,264. The relabel changes only the year. The amounts are reported to COORD, and nothing is doubled.
 - **Guards:** spec `cf-247-s1823-fee-year-relabel-contract` (2 tests). The test register is regenerated.
 - **Not touched:** the consumer API (G3). Nothing is dropped or deleted.
+
+### 8 Dec 2026, S1-Build: s1832 intake period aliases for Rule B (COORD-20261208-451, -453)
+
+- **Gap:**
+  - 40 UWA intake rows are refused RULE_B_PERIOD_NOT_IN_QUOTE (job 553ea1d5). The course page prints "Beginning of year" and "mid-year"; the approved 2027 calendar records "semester 1" and "semester 2".
+  - Federation's approved calendar records "semester one" where course pages print "Semester 1".
+  - Murdoch's teaching-periods page prints codes ("S1").
+- **What changed:**
+  - New provider reader rule `intakes.period_aliases` on Settings › Toolsets & limits › Reader rules.
+    - Pairs are written "page phrase=calendar label" and matched both ways, exactly (case and repeated spaces ignored).
+    - Empty by default, so nothing changes until a university's pairs are set as configuration.
+    - `reader_rule_check_v1` refuses a pair without exactly one "=".
+  - `d74_rule_b_v1` accepts a period when it, or one of its aliases, is printed in the quote. It then finds the start in the approved calendar under the period or its aliases.
+    - The year still comes from the approved calendar and the date from Rule B: one start, the same date.
+    - Guarded edits, md5 checked.
+- **Release:** Pilot #2126, migration `20261213280300`, renumbered just above the head when labelled.
+- **Rehearsal (rolled back, aliases set in the transaction):**
+
+  | Case | Result |
+  |---|---|
+  | UWA Semester 1, "Beginning of year" | refused before; now OK, 22 Feb 2027 |
+  | UWA Semester 2, "...mid-year" | OK, 19 Jul 2027 |
+  | Semester 2 with only "Beginning of year" printed | still refused |
+  | Federation Semester 1 against calendar "semester one" | OK, 1 Mar 2027 |
+  | A wrong date | RULE_B_DATE_CONFLICT |
+
+  Workflow rehearsal 47967047673 passed with the default (no aliases), which changes nothing.
+- **Configuration once live (COORD):**
+  - UWA `["beginning of year=semester 1","mid-year=semester 2"]`;
+  - Federation `["semester 1=semester one"]`;
+  - Murdoch, the pairs its calendar codes need (for example `"semester 1=s1"`).
+- **Guard:** spec `cf-247-s1832-intake-period-aliases-contract` (2 tests). Test register regenerated with every open PR's specs present: 1,551 specs and 6,595 tests.
+- **Not touched:** the consumer API (G3). Nothing is dropped.
