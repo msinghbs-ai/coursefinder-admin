@@ -1895,6 +1895,7 @@ Each row is owned by the lane named and none blocks another. S1-Build keeps this
 - 8 Dec 2026 15:25 AEDT, S1-Build: s1840 (#2136) live. s1841 (#2126, 20261213291200) in the gate; s1842 (#2130, 20261213291300) next. s1843 English minimums per band (S1ENG-057 E1), Pilot #2141, 20261213291400, after s1842; E2 to E8 follow in S1-English-Entry's order.
 - 8 Dec 2026 16:45 AEDT, S1-Build: s1841, s1842 and s1843 live. s1844 PTE, TOEFL iBT and OET per band (S1ENG-057 E1 part two), Pilot #2143, 20261213292100; E2 (English year source) next.
 - 8 Dec 2026 16:55 AEDT, S1-Build: s1844 live. s1846 English year source not_required (S1ENG-057 E2), Pilot #2144, 20261213292200; E3 (provider_document English source) next.
+- 8 Dec 2026 17:20 AEDT, S1-Build: s1846 live. s1847 entry statement pathway_not_offered (COORD-472 item 3), Pilot #2146, 20261213292300; E8 (a held re-read never supersedes the active row) next, then E3.
 - 8 Dec 2026 11:20 AEDT, S2-Build: s1802 fix (#2112) and s1805 (#2110) live; s1818 provider course codes as course identifiers (COORD-20261208-434), migration 20261213249000.
 - 8 Dec 2026 11:50 AEDT, S2-Build: s1819 one read order for every capture, Firecrawl first, configurable (COORD-20261208-440), migration 20261213250000; queued after s1818 #2116.
 - 8 Dec 2026 12:30 AEDT, S2-Build: s1818 (#2116) live; s1808 calendar reader and schema.org course data (part three, COORD-20261208-426 item 4a, -428), reader code only; the reader build waits for COORD with s1803 and S2-Dev-B's 7-digit CRICOS change.
