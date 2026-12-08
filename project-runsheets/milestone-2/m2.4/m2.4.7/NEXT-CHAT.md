@@ -3662,3 +3662,22 @@ The reader build deploys only after COORD confirms. Nothing is added to the cons
 - **Next:** CDU and CSU mapping versions as drafts for S1-English-Entry's review; re-reads on the new build after COORD's go.
 - **Guard:** spec `cf-247-s1836-aer-split-skip-contract` (5 tests): the CDU table gives five rows that pass the page check, and reads as before without the key; CSU's link label is dropped.
 - **Correction to the s1834 record:** s1834 (VU derived fee label) went live as migration `20261213290600`, not 290500 (s1829 took 290500).
+
+### 8 Dec 2026, S2-Dev-B: s1829 live and the 18 short-course rows corrected; s1830 carry-forward re-qualifies changed versions (COORD-20261208-463)
+
+- **s1829 (Pilot #2137): LIVE.** Read-back:
+  - head `20261213290500`;
+  - `security.fee_annualise_v1(28400, 'year', null, 0.5)` gives `{annual, 28400}`;
+  - `d74_fee_proofs_v1` returns `FEE_BASIS_CONFLICT`.
+  - **Correction applied (COORD-20261208-460, after the preview in DEVB-20261208-055):** 18 rows, 18 events logged with the reverse.
+    - 9 UQ rows put back: the earlier course totals are active again (037400A $14,200 total), and the wrong rows are inactive.
+    - 9 new wrong rows held as unverified: ANU 118565E; Curtin 014167F, 018030B, 051616A, 074652G, 107665C, 114119D; QUT 0101555; USC 081795M.
+    - 0 such rows remain active.
+- **s1830 (Pilot #2138), migration `20261213290700`:** at 14:07 only 2 of 27 universities' active versions were on build 938882a64e28.
+  - Cause (a): 145 versions had items not yet read on the new build. Requalify reads takes 20 an hour; a run by hand at 14:30 submitted the rest (135 jobs, 12,606 items).
+  - Cause (b): 15 versions read differently on the new build and were only reported.
+  - The carry-forward now re-qualifies such a version on the one job that read every sampled item, with the same row rule (`sample_only`). It runs once per version and job, at most `batch.mapping_auto_requalify` (3) a run, logged. Guarded edit.
+  - Rehearsal: 14 carried, and 3 re-qualified with intakes saved.
+- **s1828 (Pilot #2134):** renumbered to `20261213290800` (S2-Build's s1834 took `20261213290600`).
+- **Guards:** spec `cf-247-s1830-carry-forward-auto-requalify-contract` (2 tests). The test register is regenerated.
+- **Not touched:** the consumer API (G3). Nothing is dropped or deleted.
