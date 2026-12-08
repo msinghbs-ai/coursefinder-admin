@@ -9673,3 +9673,15 @@ The reader build deploys only after COORD confirms. Nothing is added to the cons
 - **Release:** Pilot #2146, migration `20261213292300`. Rehearsal run 47998417741 passed.
 - **Guard:** spec `cf-247-s1847-entry-pathway-not-offered-contract` (3 tests). Test register regenerated.
 - **Not touched:** the consumer API (G3). Nothing is dropped.
+
+### 8 Dec 2026, S2-Build: s1847, the s1836 entry-table keys corrected after the first live re-reads (CDU, CSU)
+
+- **Build ab1854077cc9 deployed** (COORD go 16:46), carrying s1836. CDU v2 (split_labelled_sentences) and CSU v2 (skip_text_contains) mappings saved as trial drafts. CDU re-read after the governed re-queue (admin_entry_matrix_reread; the approved run is never re-recorded).
+- **What the re-reads showed:**
+  - CDU: the split worked (India Punjab & Haryana 75 and Other State Boards 65; Nepal NEB 2.6 and pre-2018 HSC 65 each a row), but each row's qualification name was the whole printed piece (over 90 characters), so the AER decision adapter's one-qualification rule held them.
+  - CSU: the skipped link line was named label_not_qualification, which both the reader's completeness check and D-R3 count as a lost row; and Hong Kong, IB, Malaysia and Singapore, whose panels print only that link, became panel_without_lines. D-R3 refused the read.
+- **Fix (still opt-in, only under the s1836 keys):**
+  - A split piece printed "Label: Minimum ..." is named by its label, as the 24 Nov reading named these rows.
+  - A skipped line is no_minimum_published (it prints no minimum; both gates already treat that as nothing lost), marked skip: skip_text_contains, and still counts as a line of its panel.
+- **Release:** reader code only; deploys with the next reader build (COORD confirmation).
+- **Guard:** spec `cf-247-s1847-aer-skip-name-contract` (3 tests); `cf-247-s1836-aer-split-skip-contract` updated to the new names and reason (still 5 tests).
