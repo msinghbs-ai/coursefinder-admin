@@ -3504,3 +3504,20 @@ The reader build deploys only after COORD confirms. Nothing is added to the cons
   - Registration refuses a foreign host.
 - **Guards:** spec `cf-247-s1824-calendar-recorder-contract` (2 tests). The test register is regenerated.
 - **Not touched:** the consumer API (G3). Nothing is dropped or deleted.
+
+### 8 Dec 2026, S2-Build: s1832 a D74 read-back retries a value the website did not show yet (COORD-20261208-452 item 2)
+
+- **Fault:** a D74 batch could wait in awaiting_readback for good.
+  - A receipt validated before the website showed the new value is recorded as cannot_validate (consumer_not_showing).
+  - `security.d74_validate_pending_v1` retried it only after a newer refresh acknowledgement.
+  - When the acknowledgement came before the check, no newer one ever came. The batch, and the next batch of that field, stayed blocked.
+  - Example: UOW intake batch 3ab98f80 was acknowledged at 01:17:14 and validated at 01:18:42. By 13:00 the website showed Spring 2027-07-26.
+  - All 6 batches awaiting read-back were stuck this way.
+- **Fix:** such a receipt is also validated again once `readback.consumer_retry_minutes` (10) have passed, up to `readback.consumer_retry_max` (6) validations.
+  - The settings are new. They are named readback.*, so the validator and its qualified checksum are unchanged.
+- **Release:** migration `20261213290000`.
+- **Rehearsal (rolled back): 3 of 3 cases pass.**
+  - UOW batch 3ab98f80 went to done, with 14 of 14 receipts valid.
+  - The batches awaiting read-back went from 6 to 1.
+- **Guard:** spec `cf-247-s1832-readback-consumer-retry-contract` (1 test).
+- **Not touched:** the consumer API (G3). Nothing is dropped.
