@@ -3687,3 +3687,14 @@ The reader build deploys only after COORD confirms. Nothing is added to the cons
 - s1830 (Pilot #2138): `20261213290700` is now `20261213290900`. S1-Build's s1840 (#2136) took `20261213290700`.
 - s1828 (Pilot #2134): `20261213290800` is now `20261213291000`.
 - The content is unchanged. Both pass the pre-flight above `20261213290700`, and the md5 guards still match the live functions.
+
+### 8 Dec 2026, S2-Dev-B: s1830 live; UQ fee relabel applied (93 rows)
+
+- **s1830 (Pilot #2138): LIVE.** Head `20261213290900`; the carry-forward re-qualification is in place. With the reads submitted at 14:30, 28 universities now hold a module qualification for their active version on build 938882a64e28 (2 at 14:07).
+- **UQ relabel applied** (COORD-20261208-457/460; Platform Admin 8 Dec 2026 about 12:35, "relabel as 2026"):
+  - 93 rows moved from 2027 to 2026 with amounts unchanged. Each was proved by the stored page's sentence ("Fee information for 2027 is not yet available. Fee information displayed is for 2026.") with the AUD amount within 700 characters after it.
+  - 93 rows were recorded in `pipeline.course_fee_year_relabels` and 93 events logged, each with its reverse. All 93 are active as 2026.
+  - Excluded:
+    - the 144 rows re-proven for 2027 on job a4eec3cc (SPRINT-D);
+    - 5 rows the identity gate would quarantine (bound on `exact_title`, with no own-page proof).
+- **s1828 (Pilot #2134), `20261213291000`:** labelled.
