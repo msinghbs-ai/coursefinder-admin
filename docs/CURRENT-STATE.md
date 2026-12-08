@@ -9233,3 +9233,11 @@ The reader build deploys only after COORD confirms. Nothing is added to the cons
   - 2 were refused `BOUND_TO_OTHER_BUILD: e4963441dda6`: Adelaide fees v19 and UOW intakes v22. Those versions were qualified on S2-Build's new reader build, which waits for COORD's confirmation, and they switch on once it is confirmed.
 - **s1821 (Pilot #2121): merged** 01:37Z, rebased over s1808. It rides the next reader build with S2-Build's #2123.
 - **s1820 (Pilot #2119):** renumbered `20261213270200` to `20261213280200`, just above the head, for labelling. The content is unchanged.
+
+### 8 Dec 2026, S2-Build: reader build 938882a64e28 deployed (COORD-20261208-449)
+
+- **Deployed:** 8 Dec 2026 about 12:52 AEDT, run 47965016038, Worker version b0e63712, keys not rotated. Checks after deploy: an unsigned call 401, a wrong signature 401, another route 404.
+- **Contents:** main at 938882a. That is build e4963441dda6 (s1803 global qualifications; s1808 calendar-v1.2.0 and schema.org course data) plus:
+  - s1831: page-text-v1 reads a stored PDF as its text (Pilot #2123);
+  - s1821: fields-v1 and page-text-v1 read seven-digit CRICOS codes (S2-Dev-B, Pilot #2121).
+- **Confirmation:** COORD to confirm 938882a64e28 in place of e4963441dda6, after S2-Dev-B's autoswitch (s1822, #2124) has run its first tick. `cycle.intended_reader_build` was still ac3969b4bb6c at deploy.
