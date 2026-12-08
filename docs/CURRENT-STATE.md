@@ -9261,3 +9261,31 @@ The reader build deploys only after COORD confirms. Nothing is added to the cons
   - Separate finding: 35 of the 242 hold an amount that is half the printed annual figure. For example, 113389A holds 13,132 where the page prints AUD $26,264. The relabel changes only the year. The amounts are reported to COORD, and nothing is doubled.
 - **Guards:** spec `cf-247-s1823-fee-year-relabel-contract` (2 tests). The test register is regenerated.
 - **Not touched:** the consumer API (G3). Nothing is dropped or deleted.
+
+### 8 Dec 2026, S1-Build: s1806 captures course pages in their international view (COORD-20261208-426 item 10; COORD-20261208-439)
+
+- **Gap:** four universities declare how their international view is reached (mapping `page_view`). The capture could not use any of the four:
+
+  | University | Declared view | Why it failed before |
+  |---|---|---|
+  | La Trobe | fragment `#/overview?studentType=int` (a client-side route) | `ondemand_page_capture_v2` dropped the fragment, and a plain read gets the domestic view |
+  | UTS | cookie `student-type=international` | cookie names with "-" were refused |
+  | Sydney | local storage `page-course-search.personalisation` | there was no way to set it |
+  | Melbourne | query `residency=international` | the page shows the domestic view until it is rendered |
+
+  The university-run fetch stage also captured every course page with no view at all.
+- **What changed:**
+  - `security.page_view_capture_v1(provider)` turns the declared view into a checked capture view. It uses the active mapping first, then qualified, then the newest draft. An unknown or malformed view gives none.
+  - `security.ondemand_page_capture_view_v1` is `ondemand_page_capture_v2` plus the view. The view is kept on `pipeline.ondemand_crawls.request_view` (new column).
+  - `workflow_stage_v1` (fetch) applies the view to course pages only. Guarded edit, md5 checked.
+  - New setting `ondemand.view_wait_ms` (3,000 ms, range 0 to 30,000) on Settings › Pipeline settings.
+- **ondemand-crawl v1.12.0:**
+  - A cookie view is a direct read only, as before.
+  - A fragment, local storage or query view is one rendered Firecrawl read. Local storage is set by one fixed script built from the checked key and value; no other script is ever sent.
+  - A page that does not show the declared marker is refused INTERNATIONAL_VIEW_NOT_SHOWN and never stored.
+  - robots.txt is read first, and a challenge is never accepted.
+- **Release:** Pilot #2120, migration `20261213250200`.
+- **Rehearsal 47958899480 (rolled back):** passed. The four views come out as declared; Newcastle, which declares none, gets none.
+- **Guard:** spec `cf-247-s1806-international-view-capture-contract` (3 tests). Test register regenerated with every open PR's specs present: 1,545 specs and 6,583 tests.
+- **Not touched:** the consumer API (G3). Nothing is dropped.
+- **Deploy:** the edge function deploys on merge, so #2120 is labelled only after COORD confirms. It merges after s1807 (#2114, migration 250100).
