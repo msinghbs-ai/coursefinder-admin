@@ -9120,3 +9120,31 @@ The reader build deploys only after COORD confirms. Nothing is added to the cons
   - spec `cf-247-s1808-calendar-and-json-ld-contract` (2 tests);
   - the s1576 version assertion is updated.
 - **Not touched:** the consumer API (G3). Nothing is dropped.
+
+### 8 Dec 2026, S2-Dev-B: s1819 live, and s1820 reads a qualified mapping's missing sampled items on the confirmed reader build (COORD-20261208-441 items 1 and 2)
+
+- **s1819 (Pilot #2115): LIVE.** Merged 00:46Z. Read-back:
+  - live head `20261213249100`;
+  - `security.mapping_qualification_carry_forward_v1` is live;
+  - rollup target `mapping-carry-forward` is live and enabled (`17,47 * * * *`), and catalogued;
+  - `batch.mapping_carry_forward` = 20.
+  - One run by hand at about 00:58Z carried 3 versions. 31 qualified or active versions are now on build ac3969b4bb6c; 113 are not (46 active).
+- **s1820 (Pilot #2119), migration `20261213249300`:** the "re-qualify automatically" half of item 7.
+  - `security.mapping_requalify_reads_v1(p_limit)` takes each qualified or active field mapping version not yet bound to the confirmed intended build.
+  - It finds the qualifying job's items with no result on that build (from a job on the same university and version, as s1819 compares).
+  - It submits them through `public.svc_ondemand_submit_v1`, one job per route, with the version's own mapping and the qualifying job's fee year.
+  - The reader reads the same stored pages, so no fetch is made and the read order does not apply. s1819 then carries the version when every item reads the same, or reports it for a new qualification. The row rule is unchanged.
+  - `pipeline.mapping_requalify_reads` (new table) keeps each submission and each refusal, so a version waits `mapping.requalify_resubmit_hours` (24) before it is sent again. One `admin_control_events` row a run.
+  - Rollup target `mapping-requalify-reads` (hourly at :07, catalogued).
+  - Settings: `batch.mapping_requalify_reads` (20 versions a run) and `mapping.requalify_run_seconds` (40; a run stops sending and leaves the rest for the next run).
+  - Page-text-only versions (no `patterns`, 4 of them) are skipped. The field reader has nothing to compare for them, so they need a new qualification.
+  - Spend: reader container time on stored pages, reported in the reader job record (D51/D52).
+- **Rehearsal 47956666477 (rolled back):**
+  - 20 versions, 16 submissions, 16 jobs;
+  - 1,161 fields_v1 items on ac3969b4bb6c;
+  - 0 refused;
+  - 15.7 s in all, at most 1.4 s a submission.
+  - An earlier rehearsal with no time budget timed out at 60 versions (about 0.7 s a submission, mostly the calendar-references scan in the submit function), hence the run-seconds setting.
+- **Merge order:** #2113 (s1818 offering hold, rebased on `20261213249100`, labelled), then S1-Build's #2114, then #2119.
+- **Guards:** spec `cf-247-s1820-mapping-requalify-reads-contract` (4 tests). The test register is regenerated.
+- **Not touched:** the consumer API (G3). Nothing is dropped or deleted.
