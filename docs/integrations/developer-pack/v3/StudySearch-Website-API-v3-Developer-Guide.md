@@ -299,7 +299,7 @@ Filters as in v2. Every v2 field, plus (list and detail):
 
 ## 7.6 rankings, 7.7 logos, 7.8 tuition rules
 
-Unchanged from v2. Rankings: QS World University Rankings 2021–2027 and Times Higher Education World University Rankings 2016–2026, as published, never re-ranked; show `attribution`. Logos: one per provider, a signed link valid 365 days; copy to Wix Media. Tuition: `basis` always stated; `source` is `provider_current` or `regulatory_registered`; a whole-course total is never shown as per year; no currency conversion.
+Unchanged from v2. Rankings: QS World University Rankings 2021–2027 and Times Higher Education World University Rankings 2016–2026, as published, never re-ranked; show `attribution`. Logos: one per provider, a signed link valid 365 days; copy to Wix Media. Tuition: `basis` always stated; `source` is `provider_current` or `regulatory_registered`; a whole-course total is never shown as per year; no currency conversion. `annual_is_derived` is also true for a fee worked out from a published per-session (per-semester) fee, as in v2 section 7.8.
 
 ## 7.9 Academic entry requirements
 
@@ -463,3 +463,4 @@ Changes within Website API v3 are additive. A change to the API (a new field, fi
 |---|---|
 | 20 November 2026 (issue 1) | First issue of Website API v3: Website API v2 plus the `destination` action; course `study_load`, `study_load_basis`, `empty_reason_code`, `description_excerpt` (search), `intakes[].start_date_status`, `recognition[]`, `field_of_study_codes[]`, `campuses[].primary_basis` and `campuses[].locality`; provider named `campuses[]` with `campus_id`, `campus_name`, `course_count`, `is_primary`, `accreditations[]`, `accreditation_crown`, `scholarships_page_url`, `scholarships_last_reviewed_at`; `entry_matrix[]` `quote` and `source_url`; search filter `has_academic_entry`; scholarship `description`, `award_type`, `sponsor`, `programme`, `award_code`, `benefits[]`, `application`, `award_duration`, `academic_year`, `nationality_eligibility_status`, `excluded_nationality_codes[]`, `nationality_regions[]` and linked-course paging; English tests `OET` and `CELPIP`. With the field dictionary (CSV), OpenAPI file and Postman collection |
 | 24 November 2026 | Provider items: `restriction_mode` and `restriction_markets` (Study Square market restriction; null when not held) |
+| 8 December 2026 | `tuition.annual_is_derived` is now also true for a fee worked out from a published per-session (per-semester) fee (as v2 issue 9). No field is added or renamed |

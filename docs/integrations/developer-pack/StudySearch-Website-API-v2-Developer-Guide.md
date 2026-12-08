@@ -1,6 +1,6 @@
 ---
 title: "StudySearch Website API v2 — Developer Guide"
-subtitle: "website-api-v2 · Version 2 · Issue 8 · 7 December 2026 · Pilot"
+subtitle: "website-api-v2 · Version 2 · Issue 9 · 8 December 2026 · Pilot"
 ---
 
 | | |
@@ -351,6 +351,7 @@ Held: QS World University Rankings 2021–2027 and Times Higher Education World 
 - `basis` is always stated: `annual`, `indicative_annual`, `course_total`, `per_session` or `unspecified`. `basis_label` keeps the provider's own words.
 - `source` is `provider_current` (the provider's current fee page, preferred) or `regulatory_registered` (the Australian CRICOS registered course total).
 - `annual_amount` is the stated annual figure, or is derived from a course total only for courses of 12 months or more (then `annual_is_derived` is true). Per-session and unspecified figures have no annual amount.
+- `annual_is_derived` is also true when the provider prints only a per-session (per-semester) fee and the amount was worked out from it: the per-session fee times the sessions in a year, or, for a one-session course, the per-session fee as the whole-course fee (then `basis` stays `course_total` and `annual_amount` stays `null`). Show such an amount as derived from the provider's per-session fee.
 - A whole-course total is never presented as per year. An amount under 1,000 is treated as not held (provider pages use $0 or $1 as placeholders).
 - Currency is the course's own (AUD, NZD or CAD). There is no conversion: filter by country before filtering by tuition.
 - `reporting_year` is the intake and fee year StudySearch is reporting (now 2027). `year_status` is `current` when `year` is that year and `previous_year` when it is earlier; then `year_label` reads, for example, "2026 fee, 2027 not yet published". Show that label instead of presenting the fee as the current fee. When no year is held, all three are `null`. An intake with a `year` carries the same `year_status`.
@@ -598,3 +599,4 @@ Changes within Website API v2 are additive. A change to the API (a new field, fi
 | 31 October 2026 (issue 7) | The course detail's `entry` gains `min_scores[]`: every entry score the course publishes, as printed (`score`, `basis`, `audience`, `scale`, `quote`, `source_url`, `as_at`). `min_score` and `min_score_basis` are unchanged. Section 7.9 and acceptance test 24 added |
 | 31 October 2026 (issue 6) | `entry_matrix[]` items and `entry.resolution.rows[]` items gain `scale_stated`: `false` when the provider prints a grade but does not state its grading scale (`scale` is `null`; show the "does not state a grading scale" wording), `true` when the scale is stated, `null` for case by case. Section 7.9 and acceptance test 23 updated |
 | 7 December 2026 (issue 8) | `tuition` gains `year_status` (`current` or `previous_year`), `year_label` (for example "2026 fee, 2027 not yet published") and `reporting_year`; each `intakes[]` item with a `year` gains `year_status`. Added beside the existing fields; nothing else changes. Section 7.8 updated |
+| 8 December 2026 (issue 9) | `annual_is_derived` is now also true for a fee worked out from a published per-session (per-semester) fee. No field is added or renamed. Section 7.8 updated |
