@@ -3355,3 +3355,25 @@ The reader build deploys only after COORD confirms. Nothing is added to the cons
 - **Release:** reader code only, with no migration. It rides the next reader build, after COORD confirms.
 - **Guard:** spec `cf-247-s1831-page-text-pdf-contract` (2 tests).
 - **Not touched:** the consumer API (G3).
+
+### 8 Dec 2026, S2-Dev-B: s1822 autoswitch settles attempts that cannot run on the confirmed build (COORD-20261208-445); s1818 offering hold live
+
+- **The fault (found by S2-Adapters-2):**
+  - Autoswitch skips every newer version of a module while the active version's attempt is open.
+  - Active versions bound to the old reader build never finish a first cycle, because their runs refuse NOT_BOUND_TO_BUILD. So their attempts never settle, and versions qualified on the confirmed build never switch on.
+- **s1822 (Pilot #2124), migration `20261213280100`:**
+  - `security.mapping_autoswitch_unrunnable_v1(attempt)` gives the reason an open attempt settles as `superseded_unrunnable`. All four must hold:
+    - its version is not bound to the confirmed intended reader build;
+    - it wrote nothing since it was switched on (no `pilot_write_v1` receipt for its table and mapping version);
+    - its first cycle is not measured;
+    - a newer qualified or active version exists.
+  - `security.mapping_autoswitch_tick_v1` settles such an attempt (guarded in-place edit), so the newer version is a candidate in the same tick.
+  - The rollback guard is unchanged for a version that wrote anything.
+- **Rehearsal 47962154697 (rolled back, the tick run by hand):**
+  - 40 open attempts; 14 settled as superseded_unrunnable.
+  - The tick then switched on 13 versions, refused 1 (Adelaide fees v19) and rolled back 0.
+  - Switched on: Swinburne fees and intakes v24, Federation fees and intakes v17, JCU fees and intakes v16, USC fees v15, UTas fees v12, Bond intakes v10, CQU intakes v13, UOW intakes v20, VU intakes v19, VU Sydney intakes v12.
+- **s1818 offering hold (Pilot #2113): LIVE.** Merged 01:10Z. Read-back: head `20261213270100`; `pipeline.course_offering_holds`, its three functions and the auto-release trigger are live; `courses.offering_hold_max` = 100; reader rule `all.offering_release_bases` is active.
+- **Migration numbers:** the earlier entry's reserved range (270000 to 279999) is withdrawn. COORD agreed (COORD-20261208-445) that each lane takes the number just above the live head when it labels, with one migration PR labelled at a time. s1820 (#2119) is renumbered when it is labelled.
+- **Guards:** spec `cf-247-s1822-autoswitch-superseded-unrunnable-contract` (2 tests). The test register is regenerated.
+- **Not touched:** the consumer API (G3). Nothing is dropped or deleted.
