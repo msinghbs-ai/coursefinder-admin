@@ -9150,3 +9150,10 @@ The reader build deploys only after COORD confirms. Nothing is added to the cons
 - **Not touched:** the consumer API (G3). Nothing is dropped or deleted.
 
 - 8 Dec 2026 12:05 AEDT, S1-Build: s1807 (Pilot #2114) renumbered again, to `20261213250100`. Live head is now 249100, and 249200, 249300 and 250000 are open. Rehearsal 47957825243 passed: 50 re-admitted, 7 stay unverified. Merge order: after #2113, #2119 and #2117, and after COORD answers REBIND.
+
+### 8 Dec 2026, S2-Dev-B: renumbered above the 250000 head; reserved range
+
+- S2-Dev-B reserves migrations `20261213270000` to `20261213279999` (S2-Build holds 260000 to 269999).
+- s1818 offering hold, Pilot #2113: `20261213249200` is now `20261213270100`.
+- s1820 requalification reads, Pilot #2119: `20261213249300` is now `20261213270200`.
+- The content is unchanged. The pre-flight passes above `20261213250000`, and both specs pass. The test register only names the spec files, so it does not change.
