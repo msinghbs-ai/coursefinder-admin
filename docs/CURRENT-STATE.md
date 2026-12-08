@@ -9753,3 +9753,17 @@ The reader build deploys only after COORD confirms. Nothing is added to the cons
   - Some are real starts the readers did not date (082609K "January" is the page's Summer Semester, 3 Jan 2028).
   - Proposed replace-with-dated, not retire (escalation e).
 - **Not touched:** the consumer API (G3). Nothing is dropped.
+
+### 8 Dec 2026, S2-Dev-B: s1857 calendar recorder reads a start printed before its description
+
+- **Gap (COORD-482 item 3):** `security.calendar_decision_record_v1` read a start as the first date after a start word that follows the period label.
+  - Adelaide University's official calendar prints the date before its description: "Mon 8 Feb / Orientation / Mon 22 Feb / Start of Teaching".
+  - So the recorder read the orientation day, and Adelaide's 1,620 intake rows on 199 courses waited on `RULE_B_APPROVED_CALENDAR_REQUIRED`.
+- **Change (live on deploy):** when the quote has a start word but no date after it, the start is the last date between the label and the start word. Only line or table marks may separate them. Every other check is unchanged.
+- **Proof (rolled back):**
+  - Adelaide 2027, before: "given as 2027-02-22 but its quote prints 8 feb". After: Semester 1 22 Feb, Semester 2 2 Aug.
+  - UTS (2027 principal dates: Autumn Session 15 Feb, Spring Session 26 Jul) passes before and after.
+- **Records nothing.** Recording the two calendars is a separate step under the Platform Admin's standing calendar approval of 8 Dec 11:43.
+- **Release:** Pilot #2152, migration `20261213293100`. Rehearsal run 48012046541 passed.
+- **Guard:** spec `cf-247-s1857-calendar-date-before-start-contract` (2 tests). Test register regenerated.
+- **Not touched:** the consumer API (G3). Nothing is dropped.
