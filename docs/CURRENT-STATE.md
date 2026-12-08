@@ -8972,3 +8972,38 @@ The reader build deploys only after COORD confirms. Nothing is added to the cons
   - Rehearsed rolled back on three VU courses against the VU A to Z list: held, refused where they should be, released automatically and by hand.
 - Test register: new s1818 spec (3 tests).
 - C90: this record merges before Pilot #2113. Merge order: #2109, then #2111, then #2113, one at a time.
+
+### 8 Dec 2026, S1-Build: s1807 rebinds fees quarantined by the identity gate to their own official course page (COORD-20261208-426 item 12; COORD-20261208-439)
+
+- **Handover:** COORD-439 (Platform Admin, 8 Dec 2026 10:50) passed items 6, 10 and 12 from S2-Build to S1-Build. Item 6 is S2-Build's Pilot #2110 (s1805), already rehearsed. S1-Build adopts it unchanged and owns its merge and live read-back.
+- **What was held:** the AU tuition identity gate quarantined 2027 D74 fees as `unverified`:
+
+  | University | Fees held |
+  |---|---|
+  | UniSQ | 43 |
+  | JCU | 4 |
+  | Sydney | 10 |
+
+  Each fee came from its course's active official course page, and that page prints the course's own CRICOS code. The gate reads the course's older `coverage_course_pages` record instead: a different address, bound by title.
+- **Decision: rebind, not accept.** Putting a title basis into the AU tuition identities would widen the gate for every university. Rebinding is identity by CRICOS (GOLD2 tier 1; D29).
+- **The engine fault:** `security.course_page_rebind_v1` proves identity from a stored copy of the address. It never found on-demand captures, because their evidence names the provider as its entity. It now also takes those copies when the metadata names the same provider. This is one guarded in-place edit; the live body is accepted before or after s1816.
+- **Applied once, through the governed routes:**
+  - `course_page_rebind_v1` (basis `cricos_code_on_page`, one control event each, with the old address).
+  - Then `native_fee_readmit_v1`: the gate decides again, and the Layer 4 item closes.
+  - Only for fees whose own page meets all of these:
+    - it is on the provider's own host;
+    - it is the course's active official link;
+    - its container reading prints the course's own CRICOS code;
+    - no other course is bound to it;
+    - the course has no other active fee for that year and type.
+- **Release:** migration `20261213248100`.
+- **Rehearsal (rolled back):**
+  - 54 fees rebound with identity `cricos_code` and re-admitted; 0 skipped.
+  - 3 Sydney D74 fees stay unverified: they do not meet the conditions.
+  - 0 Layer 4 items left pending for the re-admitted fees.
+  - All 54 courses are unpublished at course level (`not_published`), so the website shows them only once the courses are published.
+- **Guard:** spec `cf-247-s1807-rebind-own-cricos-page-fees-contract` (2 tests). Test register regenerated with the open PRs' specs present: 1,538 specs and 6,559 tests.
+- **Not touched:** the consumer API (G3). Nothing is dropped or deleted.
+- **C90:** this record merges first.
+  - Then the Pilot merge order is #2109, #2111, #2113, #2110 (s1805), then s1807, one at a time. Each migration version must be above the one before it.
+  - s1807 is labelled only after COORD answers S1BUILD-20261208-020.
