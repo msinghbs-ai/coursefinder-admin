@@ -3307,3 +3307,5 @@ The reader build deploys only after COORD confirms. Nothing is added to the cons
 - **Merge order:** #2113 (s1818 offering hold, rebased on `20261213249100`, labelled), then S1-Build's #2114, then #2119.
 - **Guards:** spec `cf-247-s1820-mapping-requalify-reads-contract` (4 tests). The test register is regenerated.
 - **Not touched:** the consumer API (G3). Nothing is dropped or deleted.
+
+- 8 Dec 2026 12:05 AEDT, S1-Build: s1807 (Pilot #2114) renumbered again, to `20261213250100`. Live head is now 249100, and 249200, 249300 and 250000 are open. Rehearsal 47957825243 passed: 50 re-admitted, 7 stay unverified. Merge order: after #2113, #2119 and #2117, and after COORD answers REBIND.
