@@ -3316,3 +3316,16 @@ The reader build deploys only after COORD confirms. Nothing is added to the cons
 - s1818 offering hold, Pilot #2113: `20261213249200` is now `20261213270100`.
 - s1820 requalification reads, Pilot #2119: `20261213249300` is now `20261213270200`.
 - The content is unchanged. The pre-flight passes above `20261213250000`, and both specs pass. The test register only names the spec files, so it does not change.
+
+### 8 Dec 2026, S2-Dev-B: s1821 seven-digit CRICOS codes in the readers (COORD-20261208-435 item 1, reader side; COORD-20261208-441 item 4)
+
+- **Pilot #2121, reader code only, no migration.** It is not labelled on its own. It goes into one reader build with S2-Build's part three (s1803, s1808). The container deploys only after COORD confirms.
+- **fields-v1 (`ondemand.ts`, the edge engine and the container):**
+  - A CRICOS course code is six digits and a letter, or seven digits, as reader rule `all.cricos_code_patterns` says. The database side (`security.cricos_code_ok_v1`) has used this since s1816.
+  - The mapping's pattern, the cricos meta tag and the label window all use those forms.
+  - A mapping may carry the rule's forms in `identity.cricos_code_forms`. Without them, the rule's seed is used.
+- **page-text-v1 and page-meta-v1 default codes (`page-meta.ts`):**
+  - A seven-digit code is read only next to a CRICOS label, because a bare seven-digit number is often a phone number or an ID.
+  - Six digits and a letter are read anywhere, as before. A CRICOS provider code is never read.
+- **Guards:** spec `cf-247-s1821-cricos-seven-digit-reader-contract` (3 tests). The 16 specs that import these modules pass (88 tests). The test register is regenerated.
+- **Not touched:** the consumer API (G3). Nothing is dropped.
