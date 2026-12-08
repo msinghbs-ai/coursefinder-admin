@@ -9699,3 +9699,16 @@ The reader build deploys only after COORD confirms. Nothing is added to the cons
 - **s1850 (Pilot #2145):** also republishes after every correction and every undated-intake batch.
 - **Guards:** spec `cf-247-s1851-governed-tools-republish-contract` (1 test). The test register is regenerated.
 - **Not touched:** the consumer API (G3). Nothing is dropped or deleted.
+
+### 8 Dec 2026, S2-Dev-B: s1850 live and applied (COORD-20261208-467/475)
+
+- **s1850 (Pilot #2145): LIVE.** Head `20261213292500`. The correction route, the undated intake retirement and the republish are in place.
+- **Undated intakes retired:**
+  - 2,667 rows at 1,612 courses, in six batches. Each row has a dated 2027 intake in the same month.
+  - 0 courses were left without an active intake; 0 remain eligible. Each row is logged with its reverse, and the courses were republished.
+- **Corrections** (actor `claude_session`, approved_ref "Platform Admin 08 Dec 2026 (COORD-467)"), each logged with its reverse and republished:
+  - **9 stale twins:** the official link was retired and the course suspended. RMIT 079795G (FB-10B.C13-01); UQ 001960K (FB-11A.C08-03); USyd 074088G, 087981E, 057888F, 000674B, 064107D, 031911D (FB-11C); Swinburne 088405G.
+  - **3 not accepting applications:** the offering is held. VU 105070B (FB-10D.C12-01), 103278B (FB-10D.C14-01), 105071A (FB-10D.C11-02).
+  - **1 open to international students set to false:** Swinburne 063365E (FB-10E.C04-01).
+- **Campus unlinks:** pending the Platform Admin's paste file `PASTE-20261208-feedback-campus-unlink.sql`.
+- **s1851 (Pilot #2149):** labelled.
