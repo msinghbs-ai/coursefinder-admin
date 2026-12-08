@@ -9712,3 +9712,8 @@ The reader build deploys only after COORD confirms. Nothing is added to the cons
   - **1 open to international students set to false:** Swinburne 063365E (FB-10E.C04-01).
 - **Campus unlinks:** pending the Platform Admin's paste file `PASTE-20261208-feedback-campus-unlink.sql`.
 - **s1851 (Pilot #2149):** labelled.
+
+### 8 Dec 2026, S2-Dev-B: s1851 renumbered
+
+- s1851 (Pilot #2149): `20261213292600` is now `20261213292800`, above S1-Build's `20261213292700`.
+- The first run failed test-evidence because a production-parity run was missing; the suite itself passed 6495 of 6495. The content is unchanged.
