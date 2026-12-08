@@ -3896,3 +3896,17 @@ The reader build deploys only after COORD confirms. Nothing is added to the cons
 - **Release:** Pilot #2150, migration `20261213292900`. Rehearsal run 48007215378 passed.
 - **Guard:** spec `cf-247-s1856-english-provider-document-contract` (3 tests). Test register regenerated.
 - **Not touched:** the consumer API (G3). Nothing is dropped.
+
+### 8 Dec 2026, S1-Build: s1858 English band lists read band by band (S1ENG-20261208-078)
+
+- **Defect (found in S1-English-Entry's preview; nothing wrong was written):**
+  - VU 042907J prints "Overall score of 7.0 (with no band less than 6.5 in Reading & Writing and 7.5 in Speaking & Listening)".
+  - The IELTS reader did not read a value given for a list of bands joined by "&". The rule "no band less than 6.5" then filled all four bands with 6.5.
+  - The page says R 6.5, W 6.5, S 7.5, L 7.5.
+- **Fix (live on deploy):**
+  - "N in <band> & <band>" and "N in <band>, <band> and <band>" give N to each band listed, before the every-band rule fills what is missing.
+  - The PTE, TOEFL and OET reader accepts "&" in its band lists too.
+  - The read-back checks 042907J's wording, and checks that VU 080229E is unchanged.
+- **Release:** Pilot #2153, migration `20261213293300`. Rehearsal run 48016006087 passed.
+- **Guard:** spec `cf-247-s1858-band-lists-contract` (2 tests). Test register regenerated.
+- **Not touched:** the consumer API (G3). Nothing is dropped.
