@@ -3766,3 +3766,19 @@ The reader build deploys only after COORD confirms. Nothing is added to the cons
 - **Correction:** s1843 went live as `20261213291600`, not `20261213291400`.
 - **Guard:** spec `cf-247-s1844-english-other-tests-per-band-contract` (4 tests). Test register regenerated with every open PR's specs present.
 - **Not touched:** the consumer API (G3). Nothing is dropped.
+
+### 8 Dec 2026, S1-Build: s1844 live; s1846 English year source "not_required" (S1ENG-20261208-057 E2)
+
+- **s1844 is live** (Pilot #2143, merged 16:29, head `20261213292100`). Read back:
+  - the reader, the proof and the writer for PTE, TOEFL iBT and OET exist;
+  - the four score-range rules are seeded;
+  - the IELTS batch runs the other tests when no IELTS row is pending;
+  - `d74_english_on_filled_v1` is retiring.
+- **s1846 gap:** English requirements carry no edition year. The year is proven on 0 of 166 VU, 0 of 100 UNE and 0 of 20 USyd pages, so every English proof stopped at "year unproved".
+- **What changed (live on deploy; a university opts in through `english.year_sources`, which is `url_path` today):**
+  - `english.year_sources` accepts `not_required`, for English only. Fees, intakes and the shared year-source function are unchanged.
+  - The IELTS proof and the PTE, TOEFL iBT and OET proof then skip only the year check.
+  - `english.tests` accepts "TOEFL" as well as "TOEFL_IBT".
+- **Release:** Pilot #2144, migration `20261213292200`. Rehearsal run 47995514822 passed.
+- **Guard:** spec `cf-247-s1846-english-year-not-required-contract` (2 tests). Test register regenerated.
+- **Not touched:** the consumer API (G3). Nothing is dropped.
