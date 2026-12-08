@@ -3252,3 +3252,30 @@ The reader build deploys only after COORD confirms. Nothing is added to the cons
 - s1816 (Pilot #2109) merged and was read back: migration 20261213248100; `cricos_code_ok_v1` accepts 0101340 and 085260K and refuses 12345; the CQU handbook /he/ no longer counts as a language. New live body md5s, relayed to S1-Build and S2-Build: `course_page_rebind_v1` 4be33fd5, `ondemand_page_capture_v2` b2276be8.
 - s1817 (Pilot #2111) merged and was read back: migration 20261213248200; the sweep edits are live; VU Block Model 891d08f5 has 219 links; the three universities have 5,685, as rehearsed.
 - Correction to the entries above: S2-Build's provider course codes (also numbered s1818) took migration 20261213249000. s1819 is renumbered `20261213249100` (Pilot #2115) and s1818, the course offering hold, `20261213249200` (#2113). Their content is unchanged. At COORD-441, #2115 merges before #2113.
+
+### 8 Dec 2026, S2-Build: s1808 calendar reader for 2027 calendars, and schema.org course data (COORD-20261208-426 item 4a, COORD-20261208-428)
+
+- **Calendar reader, calendar-v1.2.0.** It now reads two calendar shapes it missed. Both yield the dates the Platform Admin approved:
+
+  | Shape | Example | Dates read |
+  |---|---|---|
+  | Date first, then the period and the word that starts it | CSU principal dates: "1 March 2027 2027 SESSION 1 Begins …" | Session 1, 2 and 3: 1 Mar, 12 Jul and 15 Nov 2027 |
+  | The year once at the start of the line, then several periods | CQU international key dates: "2027 Start Dates Term 1 - 8 March Term 2 - 12 July Term 3 - 8 November" | Term 1, 2 and 3: 8 Mar, 12 Jul and 8 Nov 2027 |
+
+  - For CQU, the quote is the whole printed line, which carries the year and every date.
+  - Never read as a start: a date range, an orientation, census, exam, break or withdrawal line, a proposed or tentative line, or another year.
+  - The existing shapes read as before.
+- **schema.org course data (page-text-v1 and fields-v1).**
+  - The page's `<script type="application/ld+json">` CourseInstance entries (course, name, startDate, audience) follow the page text as a marked section, "[schema.org course data from the page source]", one line each.
+  - An instance whose audience is domestic only is never returned.
+  - The text is untrusted: angle brackets, back ticks and the column bar are removed, each value is cut to 200 characters, and at most 60 instances are kept.
+  - fields-v1 reads these lines only when a mapping sets `json_ld.course_instances`.
+  - A dated intake pattern accepts a month written as a number (2027-03-08).
+  - Proving such a date needs `YYYY-MM-DD` in `intakes.date_formats`, which COORD adds by configuration.
+- **Release:** reader code only, with no migration.
+  - The modules are copied into the reader container.
+  - The container build deploys only after COORD confirms, in one build with s1803 and S2-Dev-B's 7-digit CRICOS reader change.
+- **Guards:**
+  - spec `cf-247-s1808-calendar-and-json-ld-contract` (2 tests);
+  - the s1576 version assertion is updated.
+- **Not touched:** the consumer API (G3). Nothing is dropped.
