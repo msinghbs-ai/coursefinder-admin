@@ -9639,3 +9639,16 @@ The reader build deploys only after COORD confirms. Nothing is added to the cons
   - Rehearsal: 2,611 undated intakes are eligible for 2027, with 0 courses left without an intake; the stale twin and not-accepting holds worked, and their reverses worked.
 - **Guards:** spec `cf-247-s1850-service-corrections-contract` (3 tests). The test register is regenerated.
 - **Not touched:** the consumer API (G3). Nothing is dropped or deleted.
+
+### 8 Dec 2026, S2-Dev-B: paste file for the campus unlinks (COORD-20261208-475)
+
+- **Pending paste file:** `docs/paste/PASTE-20261208-feedback-campus-unlink.sql`, md5 `bd29656137c895da39f2cbc1e606ca78`. It is listed in `docs/paste/README.md`.
+- **What it does:** removes 9 `catalogue.course_campuses` rows that the universities' own pages say are not offered:
+  - UNE 008620G, 113710H and 047297A lose the Parramatta campuses and keep Armidale;
+  - VU 042907J loses Footscray Nicholson and keeps City Tower.
+- **Safety:**
+  - It stops unless exactly those 9 rows exist and every course keeps a campus.
+  - Each row is backed up into `pipeline.paste_20261208_campus_unlink_backup` first, and the file has an undo block.
+  - It prints a before and after count.
+- **Who runs it:** the Platform Admin. It is a delete, so the governed route `security.course_fact_correct_v1` refuses it (`HELD:NEEDS_DELETE`).
+- **Correction:** the previous S2-Dev-B entry names s1850 as Pilot #2143; it is Pilot #2145.
