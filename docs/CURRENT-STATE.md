@@ -9690,3 +9690,12 @@ The reader build deploys only after COORD confirms. Nothing is added to the cons
 
 - s1850 (Pilot #2145): `20261213292200` is now `20261213292500`. S1-Build's s1846 took `20261213292200`, and s1847 holds `20261213292300`.
 - The content is unchanged. It passes the pre-flight and stays labelled.
+
+### 8 Dec 2026, S2-Dev-B: changes not shown on the website (FBC-20261208-051); s1851 republish
+
+- **Cause:** Federation 121141C's re-verified fee was active but not shown. The governed tools (fee re-verify, UQ relabel, short-course correction) changed catalogue rows without asking for a republish.
+- **Fixed now:** the 226 courses those tools touched today were republished at 17:25 AEDT (requested, acknowledged and head advanced for all 226).
+- **s1851 (Pilot #2149), migration `20261213292600`:** guarded edits, so that fee re-verify, relabel (and its reverse), short-course correction and official link admission each republish the courses they change.
+- **s1850 (Pilot #2145):** also republishes after every correction and every undated-intake batch.
+- **Guards:** spec `cf-247-s1851-governed-tools-republish-contract` (1 test). The test register is regenerated.
+- **Not touched:** the consumer API (G3). Nothing is dropped or deleted.
