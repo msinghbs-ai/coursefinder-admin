@@ -3217,3 +3217,31 @@ The reader build deploys only after COORD confirms. Nothing is added to the cons
   - fixture `tests/fixtures/s1818/s1818-tests.sql`.
 - **Not touched:** the consumer API (G3); the website reads only scheme `studysearch`. Nothing is dropped.
 - **Configuration (COORD, GOLD1):** set a provider's pattern, then call the refresh.
+
+### 8 Dec 2026, S2-Build: s1819 one read order for every capture, Firecrawl first and configurable (COORD-20261208-440; Platform Admin 10:52)
+
+- **The request:** the Platform Admin, 10:52: "I have asked multiple times to use firecrawl as first choice; leave this a configurable order in the UI."
+- **What changed:**
+  - A new reader rule, `all.read_order`, sets the order. The global default is `["firecrawl", "stored_capture", "direct"]`. It is editable per provider and shown on Settings › Toolsets & limits › Reader rules.
+  - **ondemand-crawl v1.11.0.** Every page capture and every `original_file` capture reads in that order. Page captures include `ondemand_page_capture_v2` "direct_first", the university-run fetch stages and entry reads.
+    - Firecrawl is asked for rawHtml and markdown, or for rawBase64 with parsers [] when the original file is wanted.
+    - "direct_first" now means "use the order" and is kept for every caller.
+    - An explicit "firecrawl" read reads only Firecrawl.
+    - A cookie capture stays direct; a cookie is never sent to Firecrawl.
+  - **robots.txt** is read first. A path it disallows, or a challenge in its place, stops every route. A robots.txt the platform cannot read stops none.
+  - **fee-schedule-etl v0.9.14.** The fee schedule's own order, `fees.schedule_routes`, was set to Firecrawl first by COORD at 10:55. It now runs Firecrawl wherever the order puts it, and reads a PDF schedule as rawBase64.
+    - Before this change, Firecrawl ran only after a refused direct read, so that setting had no effect.
+    - Firecrawl still goes through the one client and the spend gate, with `proxy: "basic"`.
+    - A challenge is never accepted; the next route is tried.
+- **Spend:** each capture now spends Firecrawl credits first where it used to read directly at $0. On-demand work is held only by the account's own limits.
+- **Release:** migration `20261213250000`; edge functions ondemand-crawl and fee-schedule-etl.
+- **Rehearsal (rolled back): 4 of 4 cases pass.**
+  - The global order is read by `svc_reader_rule_v1`.
+  - The rule is on Settings.
+  - An unknown route is refused.
+  - A provider's own order wins over the global one.
+- **Tests:**
+  - New spec `cf-247-s1819-read-order-contract` (3 tests).
+  - The first test of `cf-247-s1334-fee-schedule-firecrawl-fallback-contract` ("the direct read comes first…") is retired with the rule it guarded, and recorded in the retirement log. What stays valid of it is guarded by s1819.
+  - Assertions are updated, with guards unchanged, in d162, s1647, s1801 and s1802.
+- **Not touched:** the consumer API (G3). Nothing is dropped.
