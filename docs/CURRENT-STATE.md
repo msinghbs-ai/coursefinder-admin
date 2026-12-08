@@ -9562,3 +9562,19 @@ The reader build deploys only after COORD confirms. Nothing is added to the cons
 - **Renumbered:** my intake period aliases and fee schedule route changes are now s1841 (`20261213291200`, Pilot #2126) and s1842 (`20261213291300`, Pilot #2130). S2-Build's live s1832 and s1833 took the earlier numbers.
 - **Guard:** spec `cf-247-s1843-english-per-band-contract` (3 tests). Test register regenerated with every open PR's specs present, including S1-Portal's s1845.
 - **Not touched:** the consumer API (G3); `catalogue.course_english_requirements` keeps its shape. Nothing is dropped.
+
+### 8 Dec 2026, S2-Dev-B: s1828 live; s1831 official course link admission (COORD-20261208-441 item 3, GOLD2)
+
+- **s1828 (Pilot #2134): LIVE.** Head `20261213291000`. `security.d74_course_pages_v1` identifies by the university's own course code where the mapping declares it.
+- **s1831 (Pilot #2142), migration `20261213291500`:** `security.official_link_admit_v1` admits a course's official link from a stored page of the university's own site captured for that course.
+  - **Proofs** come from new reader rule `all.official_link_bases`: printed CRICOS naming only this course; the university's own course code held only by this course; or an exact unique title.
+  - **Never admitted:** a domestic view, another host, or a previously used address.
+  - **Partial titles** go to Layer 4 (`official_course_link`).
+  - **Receipts:** each link carries a `pilot_write_v1` receipt, so downstream work is queued.
+  - **Scheduling:** rollup target `official-link-admit` (hourly, catalogued); `batch.official_link_admit` (100).
+- **Rehearsal (rolled back):** 0 admitted, 3 to Layer 4.
+  - 519 linkless courses have a stored page of their own.
+  - The 39 that print their own CRICOS are at addresses already retired by S2-Links.
+  - The remaining link gaps (Newcastle, Monash, Melbourne, RMIT, Curtin) need newly captured pages, which this job then admits automatically.
+- **Guards:** spec `cf-247-s1831-official-link-admit-contract` (2 tests). The test register is regenerated.
+- **Not touched:** the consumer API (G3). Nothing is dropped or deleted.
