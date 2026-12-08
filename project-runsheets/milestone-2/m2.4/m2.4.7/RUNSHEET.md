@@ -3481,3 +3481,26 @@ The reader build deploys only after COORD confirms. Nothing is added to the cons
   - Murdoch, the pairs its calendar codes need (for example `"semester 1=s1"`).
 - **Guard:** spec `cf-247-s1832-intake-period-aliases-contract` (2 tests). Test register regenerated with every open PR's specs present: 1,551 specs and 6,595 tests.
 - **Not touched:** the consumer API (G3). Nothing is dropped.
+
+### 8 Dec 2026, S2-Dev-B: s1823 live (UQ apply held); s1824 calendar recorder shapes and own-host calendar sources (COORD-20261208-448 item 2)
+
+- **s1823 (Pilot #2125): LIVE.** Read-back:
+  - head `20261213280300`;
+  - the relabel and reverse functions and `pipeline.course_fee_year_relabels` are live;
+  - the D74 fee read checks `fees.year_disclaimer_patterns`, with the UQ rule active.
+  - **The UQ apply is HELD (0 rows applied).** SPRINT-D (SPRINT-D-1300) found that 113 of the 242 rows are proven for 2027 on pages recaptured today, and 31 are stale. S2-Dev-B waits for COORD and the Platform Admin to choose: relabel all, or relabel only the rows not re-proven after UQ v14 qualifies.
+- **s1824 (Pilot #2127), migration `20261213280400`:** `security.calendar_decision_record_v1` gets a guarded edit (md5 `cca9371e…`, seven anchors).
+  - **a. The start date:**
+    - the first date after a start word that follows the label (reader rule `intakes.calendar_start_words`);
+    - else the first date after the label that is not an orientation, enrolment, census or deadline date (reader rule `intakes.calendar_skip_words`);
+    - else, for dates printed before the label as a range, the range's first date;
+    - else the last date before the label.
+  - **b. The year** may come from the stored page's title or the document's title (`page_title`).
+  - **d. dd/mm/yyyy** dates are read as day, month, year.
+  - **c.** New `security.calendar_fact_source_register_v1` registers a university's own calendar address as an `intake_calendar` fact source, on its own host only, logged (standing approval).
+- **Rehearsals (rolled back):**
+  - UWA "5 January – 26 March 2027 Trimester 1" is read as 5 January, and the range end is refused.
+  - RMIT and UNSW quotes parse and then stop at the existing guards (a conflicting live calendar; no printed year).
+  - Registration refuses a foreign host.
+- **Guards:** spec `cf-247-s1824-calendar-recorder-contract` (2 tests). The test register is regenerated.
+- **Not touched:** the consumer API (G3). Nothing is dropped or deleted.
