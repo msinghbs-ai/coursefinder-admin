@@ -3247,3 +3247,8 @@ The reader build deploys only after COORD confirms. Nothing is added to the cons
 - **Not touched:** the consumer API (G3). Nothing is dropped.
 
 - 8 Dec 2026 11:40 AEDT, S1-Build: s1807 (Pilot #2114) renumbered from `20261213248100` to `20261213248500`. s1816 took 248100, and S2-Dev-B reserved 248200 to 248400 for s1817 to s1819. Rehearsal 47954576301 ran on the post-s1816 body (course_page_rebind_v1 md5 4be33fd5) and passed with the same result: 50 re-admitted, 7 stay unverified. Merge order: after #2111, #2113 and #2115.
+
+8 December 2026, S2-Dev-B: s1816 and s1817 live; a second renumbering.
+- s1816 (Pilot #2109) merged and was read back: migration 20261213248100; `cricos_code_ok_v1` accepts 0101340 and 085260K and refuses 12345; the CQU handbook /he/ no longer counts as a language. New live body md5s, relayed to S1-Build and S2-Build: `course_page_rebind_v1` 4be33fd5, `ondemand_page_capture_v2` b2276be8.
+- s1817 (Pilot #2111) merged and was read back: migration 20261213248200; the sweep edits are live; VU Block Model 891d08f5 has 219 links; the three universities have 5,685, as rehearsed.
+- Correction to the entries above: S2-Build's provider course codes (also numbered s1818) took migration 20261213249000. s1819 is renumbered `20261213249100` (Pilot #2115) and s1818, the course offering hold, `20261213249200` (#2113). Their content is unchanged. At COORD-441, #2115 merges before #2113.
