@@ -1,6 +1,6 @@
 # PR-B: untethering catalogue values from engine code
 
-**Last updated:** 9 Dec 2026 18:35 AEDT · S2-Build
+**Last updated:** 9 Dec 2026 20:50 AEDT · S2-Build (rebased on PR-A; labelled)
 **Orders:** COORD-20261209-020 and -023 · **Approval:** PR-B approved by name by the Platform Admin, 9 Dec 2026 17:45 AEDT
 **Pilot branch:** `s2-build-pr-b-untethering` · **Migrations:** `20261214020000` to `029900` · **Merge order on main:** PR-A, then PR-B, then PR-C
 
@@ -13,7 +13,7 @@ The PR registers each rule key without a value. COORD sets today's values as glo
 | Item | What moves | Migration | Guard spec |
 |---|---|---|---|
 | Keys | 8 keys (B1 to B4); `reader_rule_set_v1` creates a key's Settings row on its first global value | `20261214020000` | `cf-247-prb-rule-keys-contract` |
-| B2 Fee amount block | How an amount may be printed: `fees.amount_forms` (templates `{trim}`, `{whole}`, `{cents2}`). Read by one helper in the D74 fee proof, the mapping sample check and the verified schedule apply. Cents are accepted once COORD adds `{whole}.{cents2}`. Supersedes the closed #2154 and #2156 | `20261214020100` | `cf-247-prb-b2-fee-amount-forms-contract` |
+| B2 Fee amount block | (After the PR-A rebase it edits `d74_fee_proofs_v2`, where PR-A A5 moved the D74 fee proof.) How an amount may be printed: `fees.amount_forms` (templates `{trim}`, `{whole}`, `{cents2}`). Read by one helper in the D74 fee proof, the mapping sample check and the verified schedule apply. Cents are accepted once COORD adds `{whole}.{cents2}`. Supersedes the closed #2154 and #2156 | `20261214020100` | `cf-247-prb-b2-fee-amount-forms-contract` |
 | B3 English band groups | The wording that ties one score to a list of bands (`english.ielts_band_group_patterns`, `english.test_band_group_patterns`) and the list connectors (`english.band_list_connectors`). Supersedes the closed #2153. Both readers become STABLE | `20261214020200` | `cf-247-prb-b3-english-band-groups-contract` |
 | B4 Layer 4 field map | Which Layer 4 field code is re-read by which reader: `all.layer4_field_map` ("field code=reader") | `20261214020300` | `cf-247-prb-b4-layer4-field-map-contract` |
 | B1 Fee schedule sources | Removed from `fee-schedule-etl` (v0.9.15): the list of 14 hosts and the map of one university's English table documents. See the B1 section below | `20261214020400` | `cf-247-prb-b1-fee-schedule-sources-contract` |
