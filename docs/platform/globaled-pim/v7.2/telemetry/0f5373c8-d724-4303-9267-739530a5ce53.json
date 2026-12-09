@@ -1,0 +1,57 @@
+{
+ "university": "Victoria University (Sydney/Brisbane)",
+ "provider_id": "0f5373c8-d724-4303-9267-739530a5ce53",
+ "helper": "A (binding/COORD helper)",
+ "started_at": "2026-12-09T10:20:00Z",
+ "finished_at": "2026-12-09T11:02:00Z",
+ "baseline": {
+  "courses": 32,
+  "fee_2027": 5,
+  "intake_2027": 19,
+  "entry": 18,
+  "english": 27,
+  "scholarship": null
+ },
+ "after": null,
+ "top_refusals_72h": [
+  {
+   "reason": "OFFICIAL_COURSE_BINDING_MISSING",
+   "n": 1248
+  }
+ ],
+ "steps": [
+  {
+   "step": "identity",
+   "action": "read-only: VU Sydney/Brisbane pages print 'Course code : VDIT CRICOS code ...' but the addresses carry no code; no pattern set",
+   "config_route": "none",
+   "event_ids": [],
+   "minutes": 5,
+   "rows_admitted": 0,
+   "result": "done"
+  }
+ ],
+ "site_facts": {
+  "course_code_pattern": null,
+  "international_view": "intl_url (own VU Sydney/Brisbane pages)",
+  "calendar_source_url": null,
+  "fee_source": null,
+  "entry_table_url": null,
+  "scholarship_page_url": null,
+  "page_software": null
+ },
+ "blockers": [
+  {
+   "what": "1,116 of 1,248 refusals in 72 h are main-VU vu.edu.au/courses/ pages read in the VU Sydney/Brisbane batch: the two providers share the vu.edu.au host, so the own-host test passes",
+   "kind": "engine",
+   "where": "security.d74_course_pages_v1 (needs provider scope by url_pattern, not host)",
+   "rows_affected": 1116
+  },
+  {
+   "what": "109 rows tie to a course but are unbound (8 pages)",
+   "kind": "config",
+   "where": "official links",
+   "rows_affected": 109
+  }
+ ],
+ "next_year_recipe": "Scope D74 to the mapping url_pattern (vu-sydney / vu-brisbane paths) so main-VU pages are not read in this provider's batch."
+}

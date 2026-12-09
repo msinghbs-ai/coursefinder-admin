@@ -1,0 +1,119 @@
+{
+ "university": "Western Sydney University",
+ "provider_id": "1719c3ba-1ddf-483e-935e-c750124ba99c",
+ "helper": "C",
+ "started_at": "2026-12-09T11:00:00Z",
+ "finished_at": "2026-12-09T11:20:00Z",
+ "baseline": {
+  "courses": 306,
+  "fee_2027": 179,
+  "intake_2027": 179,
+  "entry": 129,
+  "english": 295,
+  "scholarship": 304
+ },
+ "after": {
+  "courses": 306,
+  "fee_2027": 179,
+  "intake_2027": 179,
+  "entry": 129,
+  "english": 295,
+  "scholarship": 304,
+  "note": "unchanged; no new reads needed"
+ },
+ "top_refusals_72h": [
+  {
+   "reason": "FIELD_ALREADY_FILLED (intakes)",
+   "n": 1642
+  },
+  {
+   "reason": "OFFICIAL_COURSE_BINDING_MISSING (intakes, 14 courses)",
+   "n": 761
+  },
+  {
+   "reason": "TARGET_YEAR_UNPROVED (intakes, 168 courses)",
+   "n": 193
+  },
+  {
+   "reason": "QUOTE_NOT_ON_PAGE",
+   "n": 82
+  }
+ ],
+ "steps": [
+  {
+   "step": "identity",
+   "action": "none: course page addresses are slugs (/future/study/courses/<level>/<slug>); course data carries cricosCode",
+   "config_route": "read-only test",
+   "event_ids": [],
+   "minutes": 2,
+   "rows_admitted": 0,
+   "result": "done"
+  },
+  {
+   "step": "calendar",
+   "action": "not recorded: the registered 2027 dateline page (stored 87e56669) prints no dates; its dates are only on app.smartsheet.eu / calendar.smartsheet.eu (not the university's host), so no capture under GOLD2",
+   "config_route": "none",
+   "event_ids": [],
+   "minutes": 6,
+   "rows_admitted": 0,
+   "result": "blocked"
+  },
+  {
+   "step": "reads",
+   "action": "none needed: 286 of 300 latest stored course pages already read on a qualified mapping within 7 days",
+   "config_route": "none",
+   "event_ids": [],
+   "minutes": 1,
+   "rows_admitted": 0,
+   "result": "done"
+  },
+  {
+   "step": "entry",
+   "action": "AER pdf_rows mapping v1 (fb1aae4b) for the International Qualifications Table PDF (INTL0910 v07; rows Nepal, Indian HSC State Boards, CBSE, ISC; Undergraduate Degree column), read by entry_tables_v1 job 14559821; output 39 UG rows over 37 countries (IN 3, NP 1). Redundant: the same PDF already holds 698 active matrix rows from an earlier reader; mapping stays trial, nothing applied",
+   "config_route": "security.aer_table_mapping_save_v1 + security.aer_container_submit_v1",
+   "event_ids": [
+    141778,
+    141779
+   ],
+   "minutes": 8,
+   "rows_admitted": 0,
+   "result": "done"
+  }
+ ],
+ "site_facts": {
+  "course_code_pattern": null,
+  "international_view": "none (single course page; fees from the international fee PDFs)",
+  "calendar_source_url": "https://www.westernsydney.edu.au/students/academic-calendar/2027-academic-year-dateline (dates on a third-party Smartsheet view)",
+  "fee_source": "fee_list (ug-intl-fees-2027.pdf, pg-intl-fees-2027.pdf)",
+  "entry_table_url": "https://www.westernsydney.edu.au/content/dam/digital/pdf/international/INTL0910_Entry_Qualifications_v07.pdf",
+  "scholarship_page_url": null,
+  "page_software": "Adobe Experience Manager (content/dam)"
+ },
+ "blockers": [
+  {
+   "what": "2027 teaching-period dates published only on a third-party Smartsheet view; no own-host page prints them, so Rule B months stay TARGET_YEAR_UNPROVED",
+   "kind": "config",
+   "where": "security.calendar_decision_record_v1 (needs a Platform Admin decision on the source)",
+   "rows_affected": 168
+  },
+  {
+   "what": "fees and intakes v18 qualified 10:10 UTC, before build confirmation 10:45; switch-on refused BOUND_TO_OTHER_BUILD; waits for carry-forward requalification",
+   "kind": "engine",
+   "where": "D56 gate / carry-forward",
+   "rows_affected": 0
+  },
+  {
+   "what": "English: engine-only",
+   "kind": "engine",
+   "where": "engine_english_policy_observation_v1",
+   "rows_affected": 11
+  },
+  {
+   "what": "Live entry matrix defect: CBSE and ISC rows read 'an overall GPA of 60%' as 'GPA of 6' (gpa scale, min 6; diplomas 'GPA of 5'); both the earlier reader and aer-table-map-v1 do this",
+   "kind": "engine",
+   "where": "AER grade extraction (catalogue.provider_entry_matrix, evidence 1ac7da7b)",
+   "rows_affected": 12
+  }
+ ],
+ "next_year_recipe": "1) Ask for a decision on the 2027 dateline: dates are only on a Smartsheet view; record Autumn/Spring starts once an own-host page prints them. 2) Register the UG and PG international fee PDFs for the year. 3) Read the INTL0910 qualifications PDF with pdf_tables and the entry reader (country from the Qualification column). 4) Requalify fees/intakes on the confirmed build and switch on through COORD."
+}

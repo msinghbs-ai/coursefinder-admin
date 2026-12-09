@@ -1,0 +1,39 @@
+{
+ "university": "University of Technology Sydney",
+ "provider_id": "9d22a19e-c3f7-4012-b738-17bc0b481e7f",
+ "helper": "A2",
+ "started_at": "2026-12-09T10:47:05Z",
+ "finished_at": null,
+ "baseline": {"courses": 530, "fee_2027": 301, "intake_2027": 249, "entry": 271, "english": 484, "scholarship": 530},
+ "after": null,
+ "top_refusals_72h": [
+  {"reason": "english REPORTING_YEAR_PAGE_UNPROVED", "n": 1500},
+  {"reason": "intakes OFFICIAL_COURSE_BINDING_MISSING", "n": 1241},
+  {"reason": "intakes QUOTE_NOT_ON_PAGE", "n": 1034},
+  {"reason": "intakes RULE_B_APPROVED_CALENDAR_REQUIRED", "n": 912},
+  {"reason": "intakes INTERNATIONAL_VIEW_UNPROVED", "n": 757},
+  {"reason": "fees QUOTE_NOT_ON_PAGE", "n": 700},
+  {"reason": "english OFFICIAL_COURSE_BINDING_MISSING", "n": 664},
+  {"reason": "fees FIELD_ALREADY_FILLED", "n": 631}
+ ],
+ "steps": [
+  {"step": "identity", "action": "checked only: UTS course addresses carry a slug, not the UTS course code, so no course_code_patterns rule applies (the refresh reads codes from link addresses only)", "config_route": "none", "event_ids": [], "minutes": 5, "rows_admitted": 0, "result": "done"},
+  {"step": "pages", "action": "checked only: active v13 page_view is cookie student-type=international; 554 of 647 stored course pages read as international view; 4-7 stored copies carry ?studentType=international", "config_route": "none", "event_ids": [], "minutes": 5, "rows_admitted": 0, "result": "done"},
+  {"step": "links", "action": "read-only replica of course_page_refind_v1 proof for the 172 active international courses with no active official link: no stored own page prints their CRICOS, so every one would be no_proven_page. course_page_refind_v1 dry run itself times out on the SQL API (whole-provider page scan per course)", "config_route": "security.course_page_refind_v1 (dry run timed out)", "event_ids": [], "minutes": 15, "rows_admitted": 0, "result": "blocked"},
+  {"step": "calendar", "action": "checked only: platform_admin_recorded 2027 calendar approved 9 Dec 07:33 UTC (Autumn 2027-02-15, Spring 2027-07-26); no UTS course pages read since, so intakes still show RULE_B_APPROVED_CALENDAR_REQUIRED", "config_route": "none", "event_ids": [], "minutes": 3, "rows_admitted": 0, "result": "done"},
+  {"step": "entry", "action": "checked only: international academic entry page is prose by country (India, Nepal 'competitive standard', no scores); the 2027 UG course summary PDF is unparsed by the PDF reader ('Course Code crosses a column edge'). No AER table mapping saved", "config_route": "none", "event_ids": [], "minutes": 5, "rows_admitted": 0, "result": "blocked"},
+  {"step": "english", "action": "English: engine-only (COORD 21:50)", "config_route": "none", "event_ids": [], "minutes": 0, "rows_admitted": 0, "result": "blocked"},
+  {"step": "scholarships", "action": "checked only: 530 of 530 already mapped", "config_route": "none", "event_ids": [], "minutes": 1, "rows_admitted": 0, "result": "done"},
+  {"step": "reads", "action": "NOT SUBMITTED: preparing the evidence list for one fields_v1 container read of the ~321 stored official course pages (active v13, fee year 2027) when the Supabase SQL tool stopped with a server question no one answered", "config_route": "public.svc_ondemand_submit_v1", "event_ids": [], "minutes": 10, "rows_admitted": 0, "result": "blocked"}
+ ],
+ "site_facts": {"course_code_pattern": "none in address (slug addresses /courses/<slug>)", "international_view": "cookie (student-type=international)", "calendar_source_url": "https://www.uts.edu.au/for-students/current-students/managing-your-course/important-dates/academic-year-dates/2027-academic-year-dates", "fee_source": "course_page", "entry_table_url": "https://www.uts.edu.au/for-students/admissions-entry/how-to-apply/international-applicants/academic-entry-requirements (prose, no scores)", "scholarship_page_url": null, "page_software": null},
+ "blockers": [
+  {"what": "172 active international courses have no active official link and no stored own page printing their CRICOS (combined International Studies degrees, exit-only awards, PhD variants, Exchange)", "kind": "engine", "where": "discovery / course_page_refind_v1 (no_proven_page)", "rows_affected": 172},
+  {"what": "44 bound pages print a CRICOS shared by several majors (engineering, science), so they bind to another course or none", "kind": "engine", "where": "d74_course_pages_v1 identity (shared CRICOS)", "rows_affected": 44},
+  {"what": "UTS jobs carry cross-site pages (Swinburne, Murdoch) refused as OFFICIAL_COURSE_BINDING_MISSING", "kind": "engine", "where": "d74_course_pages_v1 cross-site rows", "rows_affected": 300},
+  {"what": "2027 UG course summary PDF unparsed", "kind": "engine", "where": "pdf_tables ruled-cells-v1", "rows_affected": null},
+  {"what": "English qualification needs the quote to name the test", "kind": "engine", "where": "engine_english_policy_observation_v1", "rows_affected": null},
+  {"what": "Intakes waiting for a re-read after the 07:33 UTC calendar approval", "kind": "config", "where": "svc_ondemand_submit_v1 fields_v1 read not yet submitted", "rows_affected": 79}
+ ],
+ "next_year_recipe": "1) Confirm the 2027+1 academic-year-dates page on uts.edu.au is stored and record its Autumn/Spring 'Session commences' dates through calendar_decision_record_v1. 2) Keep page_view cookie student-type=international. 3) Read every stored official course page (latest international-view copy per official link) in one fields_v1 container job with the active mapping and next year's fee year. 4) Count D74 admissions per field."
+}

@@ -1,0 +1,140 @@
+{
+ "university": "Australian Catholic University",
+ "provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+ "helper": "brain-exceptions helper (COORD gold1-fix)",
+ "started_at": "2026-12-09T10:40:00Z",
+ "finished_at": "2026-12-09T11:10:00Z",
+ "baseline": {
+  "courses": 149,
+  "fee_2027": 112,
+  "intake_2027": 82,
+  "entry": 114,
+  "english": 141,
+  "scholarship": 5
+ },
+ "after": null,
+ "top_refusals_72h": [
+  {
+   "reason": "intakes:OFFICIAL_COURSE_BINDING_MISSING",
+   "n": 867
+  },
+  {
+   "reason": "english:OFFICIAL_COURSE_BINDING_MISSING",
+   "n": 299
+  },
+  {
+   "reason": "intakes:TARGET_YEAR_UNPROVED",
+   "n": 72
+  },
+  {
+   "reason": "fees:OFFICIAL_COURSE_BINDING_MISSING",
+   "n": 49
+  },
+  {
+   "reason": "english:REPORTING_YEAR_PAGE_UNPROVED",
+   "n": 25
+  }
+ ],
+ "steps": [
+  {
+   "step": "entry",
+   "action": "English rules ACU-BAND-E and ACU-BAND-G added (exact_titles named in Table 2) as mapping draft v14; requalify compared 0 (engine)",
+   "config_route": "security.uni_adapter_mapping_save_v1",
+   "event_ids": [
+    141709
+   ],
+   "minutes": 15,
+   "rows_admitted": 0,
+   "result": "blocked"
+  },
+  {
+   "step": "calendar",
+   "action": "no approved 2027 calendar. Stored staff page study-periods-2027 (f2022fb6) prints Earliest, Usual and Latest commencing dates per period (e.g. Semester 1 usual 1 Mar 2027); choosing the column is a person's decision; important-dates address was rejected by the Platform Admin (12 Nov). Not recorded",
+   "config_route": "none",
+   "event_ids": [],
+   "minutes": 5,
+   "rows_admitted": 0,
+   "result": "blocked"
+  },
+  {
+   "step": "identity",
+   "action": "no code in ACU course addresses (slugs); no rule set",
+   "config_route": "none",
+   "event_ids": [],
+   "minutes": 2,
+   "rows_admitted": 0,
+   "result": "done"
+  },
+  {
+   "step": "pages",
+   "action": "mapping draft v18 declares page_view query ?type=International (98 stored copies, all read international_view true); until a qualified version declares it, D74 refuses those copies as OFFICIAL_COURSE_BINDING_MISSING (d74_same_course_page_v1 only drops a declared query)",
+   "config_route": "security.uni_adapter_mapping_save_v1",
+   "event_ids": [
+    141777
+   ],
+   "minutes": 10,
+   "rows_admitted": 0,
+   "result": "done"
+  },
+  {
+   "step": "entry",
+   "action": "provider entry matrix already holds 808 rows (34 India/Nepal); no change",
+   "config_route": "none",
+   "event_ids": [],
+   "minutes": 1,
+   "rows_admitted": 0,
+   "result": "done"
+  },
+  {
+   "step": "calendar",
+   "action": "listed for the Platform Admin, nothing recorded: which commencing column (Earliest/Usual/Latest) is the teaching start, and the 12 Nov rejection of the important-dates address",
+   "config_route": "none",
+   "event_ids": [],
+   "minutes": 0,
+   "rows_admitted": 0,
+   "result": "blocked"
+  }
+ ],
+ "site_facts": {
+  "course_code_pattern": "none (slug addresses)",
+  "international_view": "query ?type=International",
+  "calendar_source_url": "https://staff.acu.edu.au/our_university/calendars/academic_year_calendar/study-periods-2027",
+  "fee_source": "not checked",
+  "entry_table_url": "https://policy.acu.edu.au/document/view.php?id=463",
+  "scholarship_page_url": null,
+  "page_software": "not checked"
+ },
+ "blockers": [
+  {
+   "what": "English policy observer compares a case only when the receipt quote names the test; reviewed receipts do not",
+   "kind": "engine",
+   "where": "security.engine_english_policy_observation_v1",
+   "rows_affected": 30
+  },
+  {
+   "what": "Table 2 rows are categories (Diplomas, Bachelor degrees, All Law, Postgraduate Business), not course titles",
+   "kind": "config",
+   "where": "mapping english rules (GOLD2: a person must list the courses)",
+   "rows_affected": 24
+  },
+  {
+   "what": "2027 calendar prints three commencing columns; which is the teaching start needs a person",
+   "kind": "config",
+   "where": "security.calendar_decision_record_v1",
+   "rows_affected": 72
+  },
+  {
+   "what": "Most OFFICIAL_COURSE_BINDING_MISSING rows in this provider's D74 batches are other universities' pages from multi-university reader jobs (no course of this provider); they inflate the refusal count but block nothing",
+   "kind": "engine",
+   "where": "security.d74_course_pages_v1 (rows of a job are not limited to p_provider's pages)",
+   "rows_affected": null
+  },
+  {
+   "what": "D74 intakes judged nothing platform-wide after 10:42:46 UTC while d74-verified-intakes reported success every 2 min (about 38 s a run against a 15 s cut-off); the candidate queue did not move, so re-reads wait",
+   "kind": "engine",
+   "where": "security.d74_intakes_tick_v1 / d74_intake_batch_v1 (rollup target d74-verified-intakes)",
+   "rows_affected": null
+  }
+ ],
+ "next_year_recipe": "1. Record the official 2027 calendar from the university's own stored calendar page (calendar_decision_record_v1, every printed teaching start). 2. Re-read course pages held by Rule B (svc_ondemand_submit_v1 fields_v1, one job). 3. Check link bindings (course_page_refind_v1 dry run). 4. Express English policy rules with study_levels/exact_titles taken from the policy page. 5. Fee list registration after a passing dry run. (Partial: identity, international view, entry tables and scholarships not yet run.)"
+}

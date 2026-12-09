@@ -1,0 +1,67 @@
+{
+ "university": "University of Canberra",
+ "provider_id": "0e1532b8-de30-4761-87fe-460684608633",
+ "helper": "A (binding/COORD helper)",
+ "started_at": "2026-12-09T10:20:00Z",
+ "finished_at": null,
+ "baseline": {
+  "courses": 182,
+  "fee_2027": 1,
+  "intake_2027": 127,
+  "entry": 83,
+  "english": 176,
+  "scholarship": null
+ },
+ "after": null,
+ "top_refusals_72h": [
+  {
+   "reason": "OFFICIAL_COURSE_BINDING_MISSING",
+   "n": 1733
+  }
+ ],
+ "steps": [
+  {
+   "step": "identity",
+   "action": "all.course_code_patterns canberra\\.edu\\.au/course/([A-Za-z0-9]{4,8})(?:[/?#]|$); refresh stored 116, 7 conflicts; draft v7 identity.rule course_code",
+   "config_route": "security.reader_rule_set_v1, provider_course_codes_refresh_v1, uni_adapter_mapping_save_v1",
+   "event_ids": [
+    141697,
+    141704,
+    141707
+   ],
+   "minutes": 10,
+   "rows_admitted": null,
+   "result": "intakes MODULE_DID_NOT_QUALIFY (4 rows, minimum 5); fees unchanged-evidence refusal"
+  }
+ ],
+ "site_facts": {
+  "course_code_pattern": "canberra\\.edu\\.au/course/([A-Za-z0-9]{4,8})",
+  "international_view": "none (intake rows state international admission)",
+  "calendar_source_url": null,
+  "fee_source": "none",
+  "entry_table_url": null,
+  "scholarship_page_url": null,
+  "page_software": null
+ },
+ "blockers": [
+  {
+   "what": "775 of 1,733 refusals in 72 h are other universities' pages",
+   "kind": "engine",
+   "where": "security.d74_course_pages_v1",
+   "rows_affected": 775
+  },
+  {
+   "what": "intakes qualification below the 5-row minimum on the sample",
+   "kind": "config",
+   "where": "uni_adapter_mapping_qualify_v2",
+   "rows_affected": null
+  },
+  {
+   "what": "stored pages tied to courses only by metadata.course_id (entity_id null) are invisible to course_page_refind_v1, and most have no page_text_v1",
+   "kind": "engine",
+   "where": "security.course_page_refind_v1 (ents scope)",
+   "rows_affected": null
+  }
+ ],
+ "next_year_recipe": "1) Pattern from /course/<UC code>/; refresh codes. 2) identity.rule course_code. 3) Qualification needs a sample with at least 5 intake rows."
+}

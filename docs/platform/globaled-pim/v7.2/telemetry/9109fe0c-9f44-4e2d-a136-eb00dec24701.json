@@ -1,0 +1,112 @@
+{
+ "university": "The University of Western Australia",
+ "provider_id": "9109fe0c-9f44-4e2d-a136-eb00dec24701",
+ "helper": "C",
+ "started_at": "2026-12-09T10:58:00Z",
+ "finished_at": "2026-12-09T11:20:00Z",
+ "baseline": {
+  "courses": 334,
+  "fee_2027": 252,
+  "intake_2027": 75,
+  "entry": 172,
+  "english": 266,
+  "scholarship": 327
+ },
+ "after": {
+  "courses": 334,
+  "fee_2027": 252,
+  "intake_2027": 75,
+  "entry": 172,
+  "english": 266,
+  "scholarship": 327,
+  "note": "unchanged at 11:18 UTC; fields job c242a7f2 holds 74 pages with printed intakes waiting for D74"
+ },
+ "top_refusals_72h": [
+  {
+   "reason": "OFFICIAL_COURSE_BINDING_MISSING (intakes)",
+   "n": 917
+  },
+  {
+   "reason": "RULE_B_PERIOD_NOT_IN_QUOTE",
+   "n": 226
+  },
+  {
+   "reason": "RULE_B_APPROVED_CALENDAR_REQUIRED",
+   "n": 208
+  },
+  {
+   "reason": "TARGET_YEAR_UNPROVED",
+   "n": 195
+  }
+ ],
+ "steps": [
+  {
+   "step": "identity",
+   "action": "reader rule all.course_code_patterns = handbooks.uwa.edu.au/coursedetails?code=(code); test: 76 linked courses, 76 codes, 0 shared; then provider_course_codes_refresh_v1 stored 76, 0 conflicts",
+   "config_route": "security.reader_rule_set_v1 + security.provider_course_codes_refresh_v1",
+   "event_ids": [
+    141748,
+    141749
+   ],
+   "minutes": 6,
+   "rows_admitted": 0,
+   "result": "done"
+  },
+  {
+   "step": "calendar",
+   "action": "already approved (2027 important dates, Semester 1 22 Feb, Semester 2 19 Jul; 8 Dec); nothing to do",
+   "config_route": "none",
+   "event_ids": [],
+   "minutes": 1,
+   "rows_admitted": 0,
+   "result": "done"
+  },
+  {
+   "step": "reads",
+   "action": "fields_v1 jobs c242a7f2 (310 read) + e7e73e7f (2 reused) on active mapping v11 over the 312 latest stored official pages (only 34 read on a qualified mapping within 7 days)",
+   "config_route": "security.on_demand_open_v1 1c6fba25 + public.svc_ondemand_submit_v1",
+   "event_ids": [
+    141751
+   ],
+   "minutes": 5,
+   "rows_admitted": null,
+   "result": "done"
+  }
+ ],
+ "site_facts": {
+  "course_code_pattern": "handbooks\\.uwa\\.edu\\.au/coursedetails\\?code=([A-Za-z0-9]{3,8})(?:[&#]|$)",
+  "international_view": "none on study pages; handbook pages print the course CRICOS",
+  "calendar_source_url": "https://www.uwa.edu.au/students/your-studies/important-dates",
+  "fee_source": "fee_list (fees.uwa.edu.au BrowseCourses INTUG/INTPG/INTHDR, stored as JSON)",
+  "entry_table_url": "https://www.uwa.edu.au/study/how-to-apply/pathways-and-eligibility/international-and-overseas-qualifications",
+  "scholarship_page_url": "https://www.uwa.edu.au/study/scholarships-and-fees/scholarships/international-scholarships",
+  "page_software": "Sitecore (study pages); handbook app"
+ },
+ "blockers": [
+  {
+   "what": "D74 stall (candidates 38 s vs 15 s cutoff)",
+   "kind": "engine",
+   "where": "security.d74_intakes_tick_v1",
+   "rows_affected": 74
+  },
+  {
+   "what": "For about 29 courses the dated/printed intake comes from the handbook page, but only the study page is the active official link, so D74 refuses OFFICIAL_COURSE_BINDING_MISSING; the re-find stops at already_proven",
+   "kind": "engine",
+   "where": "security.d74_course_pages_v1 bound check / security.course_page_refind_v1",
+   "rows_affected": 29
+  },
+  {
+   "what": "Fees: fee calculator (BrowseCourses JSON) has no fee_schedule_registration; fees module not active (intakes only, v11)",
+   "kind": "config",
+   "where": "pipeline.fee_schedule_registrations",
+   "rows_affected": 82
+  },
+  {
+   "what": "English: engine-only",
+   "kind": "engine",
+   "where": "engine_english_policy_observation_v1",
+   "rows_affected": 68
+  }
+ ],
+ "next_year_recipe": "1) Set all.course_code_patterns to the handbook coursedetails?code= pattern and refresh course codes. 2) Record the important-dates page's Semester 1 and 2 first days. 3) Keep intakes period_aliases (beginning of year = semester 1, mid-year = semester 2). 4) Run fields_v1 on the latest copy of every official study and handbook page with the active mapping. 5) Register the fees.uwa.edu.au BrowseCourses INTUG/INTPG/INTHDR lists as fee schedules keyed by UWA course code and crosswalked to CRICOS via the handbook."
+}

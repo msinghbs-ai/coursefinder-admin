@@ -1,0 +1,29 @@
+{
+ "university": "Torrens University Australia",
+ "provider_id": "fec52f92-a8a3-4de8-a862-06f355e4e2f7",
+ "helper": "A",
+ "started_at": "2026-12-09T10:41:00Z",
+ "finished_at": "2026-12-09T11:05:00Z",
+ "baseline": {"courses": 191, "fee_2027": 0, "intake_2027": 110, "entry": 95, "english": 121, "scholarship": 134},
+ "after": {"courses": 191, "fee_2027": 0, "intake_2027": 110, "entry": 95, "english": 121, "scholarship": 134},
+ "top_refusals_72h": [{"reason": "FIELD_ALREADY_FILLED (intakes)", "n": 1338}, {"reason": "REPORTING_YEAR_PAGE_UNPROVED (english)", "n": 600}, {"reason": "OFFICIAL_COURSE_BINDING_MISSING", "n": 482}, {"reason": "DATE_NOT_IN_QUOTE (intakes, 6 Dec batches)", "n": 140}, {"reason": "QUOTE_NOT_ON_PAGE (intakes)", "n": 36}],
+ "steps": [
+  {"step": "identity", "action": "checked: course addresses are /courses/<area>/<slug> with no own course code; identity stays cricos_on_page; no pattern set", "config_route": "none", "event_ids": [], "minutes": 2, "rows_admitted": 0, "result": "done"},
+  {"step": "pages", "action": "checked: active mapping v9 page_view none (start dates printed with their year; Domestic/International toggle does not change them)", "config_route": "none", "event_ids": [], "minutes": 1, "rows_admitted": 0, "result": "done"},
+  {"step": "links", "action": "dry run course_page_refind_v1 on the 8 courses refused OFFICIAL_COURSE_BINDING_MISSING in 72 h: 4 run, all already_proven (CRICOS). Dry runs on the 54 title-matched courses time out (statement timeout / gateway 502) before returning", "config_route": "security.course_page_refind_v1 (p_apply false)", "event_ids": [], "minutes": 6, "rows_admitted": 0, "result": "blocked"},
+  {"step": "calendar", "action": "no approved 2027 calendar. The key-dates page was held 29 Nov as platform_admin_rejected_address; studenthub Key-Dates held edition_not_current. Stopped and reported to COORD (a person's rejection is not overridden)", "config_route": "none", "event_ids": [], "minutes": 2, "rows_admitted": 0, "result": "blocked"},
+  {"step": "entry", "action": "English: engine-only (UPDATE 21:50). Entry: stored admissions-criteria page names no country (no India or Nepal rows); no entry-by-country table, so no AER table mapping", "config_route": "none", "event_ids": [], "minutes": 3, "rows_admitted": 0, "result": "done"},
+  {"step": "fees", "action": "course pages print no fee; the 2027 International Fee Schedule PDF is hosted on cdn.intelligencebank.com (not a Torrens host), never captured, no fee_schedule_registrations row", "config_route": "none", "event_ids": [], "minutes": 3, "rows_admitted": 0, "result": "blocked"},
+  {"step": "scholarships", "action": "mapping v9 scholarships block is the older SCH2 shape (no rules[] with the six keys). Torrens international awards print a percentage off tuition (e.g. 'Value 30% off tuition fees'), not a money amount; the observer only compares money amounts with a currency, so writing the six keys would misread 30% as AUD 30. Not written", "config_route": "none", "event_ids": [], "minutes": 4, "rows_admitted": 0, "result": "blocked"},
+  {"step": "reads", "action": "no configuration change, so no reads queued", "config_route": "none", "event_ids": [], "minutes": 0, "rows_admitted": 0, "result": "done"}
+ ],
+ "site_facts": {"course_code_pattern": "none (slug addresses)", "international_view": "none (toggle does not change dates)", "calendar_source_url": "https://www.torrens.edu.au/how-to-apply/key-dates (rejected by Platform Admin 29 Nov)", "fee_source": "fee_list (third-party CDN PDF)", "entry_table_url": "https://www.torrens.edu.au/apply-online/admissions-criteria (no country table)", "scholarship_page_url": "https://www.torrens.edu.au/how-to-apply/fees-scholarships/scholarships/international-scholarships", "page_software": "Sitecore (-/media/*.ashx addresses)"},
+ "blockers": [
+  {"what": "2027 fee schedule PDF is on cdn.intelligencebank.com, not a Torrens host; needs a decision to treat that CDN as a Torrens host (provider_extra_domains) before capture and a fee_schedule_registrations row", "kind": "config", "where": "pipeline.provider_extra_domains / fee_schedule_registrations (no governed route in this brief)", "rows_affected": 191},
+  {"what": "2027 calendar: key-dates address rejected by the Platform Admin on 29 Nov; needs his decision before any record", "kind": "config", "where": "security.calendar_decision_record_v1", "rows_affected": 81},
+  {"what": "English REPORTING_YEAR_PAGE_UNPROVED (600 rows, 104 courses)", "kind": "engine", "where": "engine_english_policy_observation_v1", "rows_affected": 104},
+  {"what": "course_page_refind_v1 times out on this provider (scans all provider evidence per course)", "kind": "engine", "where": "security.course_page_refind_v1 / course_page_refind_report_v1", "rows_affected": 68},
+  {"what": "scholarship observer compares money amounts only; percentage-off-tuition awards cannot be expressed", "kind": "engine", "where": "security.engine_module_observation_v1 (scholarships)", "rows_affected": 57}
+ ],
+ "next_year_recipe": "1) Confirm the Torrens international fee schedule PDF host is accepted as Torrens-owned (or a copy on torrens.edu.au), capture it, register it in fee_schedule_registrations keyed by CRICOS (annual column, skip VET), preview, then apply insert rows. 2) Ask the Platform Admin to approve a 2027 key-dates source, then record its printed teaching starts with calendar_decision_record_v1. 3) Course pages: CRICOS printed on the page binds; read with fields_v1 on the active mapping (dated starts under 'Start date'). 4) English: engine-only until the observer reads untagged IELTS quotes. 5) Scholarships: needs a percentage-award observer."
+}

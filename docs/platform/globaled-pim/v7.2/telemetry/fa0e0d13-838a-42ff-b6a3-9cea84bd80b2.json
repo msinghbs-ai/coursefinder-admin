@@ -1,0 +1,135 @@
+{
+ "university": "University of New England",
+ "provider_id": "fa0e0d13-838a-42ff-b6a3-9cea84bd80b2",
+ "helper": "brain-exceptions helper (COORD gold1-fix)",
+ "started_at": "2026-12-09T10:40:00Z",
+ "finished_at": "2026-12-09T11:10:00Z",
+ "baseline": {
+  "courses": 130,
+  "fee_2027": 93,
+  "intake_2027": 83,
+  "entry": 94,
+  "english": 114,
+  "scholarship": 10
+ },
+ "after": null,
+ "top_refusals_72h": [
+  {
+   "reason": "intakes:CAMPUS_UNPROVED",
+   "n": 915
+  },
+  {
+   "reason": "intakes:RULE_B_APPROVED_CALENDAR_REQUIRED",
+   "n": 811
+  },
+  {
+   "reason": "intakes:OFFICIAL_COURSE_BINDING_MISSING",
+   "n": 453
+  },
+  {
+   "reason": "english:OFFICIAL_COURSE_BINDING_MISSING",
+   "n": 255
+  },
+  {
+   "reason": "fees:OFFICIAL_COURSE_BINDING_MISSING",
+   "n": 49
+  }
+ ],
+ "steps": [
+  {
+   "step": "calendar",
+   "action": "2027 calendar approved (Platform Admin 9 Dec 21:45, chat): Trimester 1 2027-02-22, Trimester 2 2027-06-21, Trimester 3 2027-10-18, proposal bdc9097b from stored page ed1d848d",
+   "config_route": "security.calendar_decision_record_v1",
+   "event_ids": [
+    "logged by the route (policies/approve_platform_admin_recorded)"
+   ],
+   "minutes": 20,
+   "rows_admitted": null,
+   "result": "done"
+  },
+  {
+   "step": "reads",
+   "action": "fields_v1 re-read of the 44 course pages held RULE_B_APPROVED_CALENDAR_REQUIRED: on-demand 95f7be34, jobs 2e685b33 and 9933a853 (done); waiting for D74 to batch them",
+   "config_route": "security.on_demand_open_v1 + public.svc_ondemand_submit_v1",
+   "event_ids": [],
+   "minutes": 5,
+   "rows_admitted": null,
+   "result": "done"
+  },
+  {
+   "step": "identity",
+   "action": "only 1 bound page is a handbook address with a code (handbook.une.edu.au/courses/<year>/<CODE>); most bound pages are www.une.edu.au/study/courses/<slug>; no rule set",
+   "config_route": "none",
+   "event_ids": [],
+   "minutes": 3,
+   "rows_admitted": 0,
+   "result": "done"
+  },
+  {
+   "step": "fees",
+   "action": "CAMPUS_UNPROVED (915 rows) is historical: last seen 8 Dec 02:04 UTC; the provider rule intakes.campus_aliases {'armidale campus' -> UNE main campus} was added 8 Dec 03:03 and the rows since are not CAMPUS_UNPROVED. No change needed",
+   "config_route": "none",
+   "event_ids": [],
+   "minutes": 5,
+   "rows_admitted": 0,
+   "result": "done"
+  },
+  {
+   "step": "entry",
+   "action": "no entry-by-country source registered or stored on UNE's site; none found",
+   "config_route": "none",
+   "event_ids": [],
+   "minutes": 2,
+   "rows_admitted": 0,
+   "result": "blocked"
+  }
+ ],
+ "site_facts": {
+  "course_code_pattern": "handbook only (1 bound page); not set",
+  "international_view": "query ?international=true (declared)",
+  "calendar_source_url": "https://www.une.edu.au/about-une/principal-dates/principal-dates-2027",
+  "fee_source": "not checked",
+  "entry_table_url": null,
+  "scholarship_page_url": null,
+  "page_software": "not checked"
+ },
+ "blockers": [
+  {
+   "what": "English policy observer compares a case only when the receipt quote names the test; reviewed receipts do not",
+   "kind": "engine",
+   "where": "security.engine_english_policy_observation_v1",
+   "rows_affected": 46
+  },
+  {
+   "what": "UNE-LAW 'Courses in Law (not enumerated)' and UNE-ANNEX-OTHER (no selector) leave every course ambiguous",
+   "kind": "config",
+   "where": "mapping english rules (a person must list the courses)",
+   "rows_affected": 46
+  },
+  {
+   "what": "CAMPUS_UNPROVED intake rows",
+   "kind": "config",
+   "where": "intakes.campus_aliases (not yet examined)",
+   "rows_affected": 915
+  },
+  {
+   "what": "Most OFFICIAL_COURSE_BINDING_MISSING rows in this provider's D74 batches are other universities' pages from multi-university reader jobs (no course of this provider); they inflate the refusal count but block nothing",
+   "kind": "engine",
+   "where": "security.d74_course_pages_v1 (rows of a job are not limited to p_provider's pages)",
+   "rows_affected": null
+  },
+  {
+   "what": "some bound pages are not course pages (faculty placement guide, school of law partnerships page)",
+   "kind": "config",
+   "where": "pipeline.coverage_course_pages bindings (person or refind)",
+   "rows_affected": null
+  },
+  {
+   "what": "D74 intakes judged nothing platform-wide after 10:42:46 UTC while d74-verified-intakes reported success every 2 min (about 38 s a run against a 15 s cut-off); the candidate queue did not move, so re-reads wait",
+   "kind": "engine",
+   "where": "security.d74_intakes_tick_v1 / d74_intake_batch_v1 (rollup target d74-verified-intakes)",
+   "rows_affected": null
+  }
+ ],
+ "next_year_recipe": "1. Record the official 2027 calendar from the university's own stored calendar page (calendar_decision_record_v1, every printed teaching start). 2. Re-read course pages held by Rule B (svc_ondemand_submit_v1 fields_v1, one job). 3. Check link bindings (course_page_refind_v1 dry run). 4. Express English policy rules with study_levels/exact_titles taken from the policy page. 5. Fee list registration after a passing dry run. (Partial: identity, international view, entry tables and scholarships not yet run.)"
+}

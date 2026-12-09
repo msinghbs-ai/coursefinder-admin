@@ -1,0 +1,41 @@
+{
+ "university": "Avondale University",
+ "provider_id": "fd815678-46ec-49f1-bcc4-ac9b5880d76c",
+ "helper": "B2",
+ "started_at": "2026-12-09T10:52:00Z",
+ "finished_at": "2026-12-09T11:20:00Z",
+ "baseline": {"courses": 21, "fee_2027": 0, "intake_2027": 20, "entry": 17, "english": 19, "scholarship": 15},
+ "after": {"courses": 21, "fee_2027": 0, "intake_2027": 20, "entry": 17, "english": 19, "scholarship": 15},
+ "top_refusals_72h": [
+  {"reason": "FIELD_ALREADY_FILLED (intakes)", "n": 123},
+  {"reason": "ADMITTED (intakes)", "n": 20},
+  {"reason": "REPORTING_YEAR_PAGE_UNPROVED (english)", "n": 9}
+ ],
+ "steps": [
+  {"step": "identity", "action": "no change: course CRICOS printed on course pages (active mapping v8 cricos_on_page); addresses are slugs with no own course code", "config_route": "none", "event_ids": [], "minutes": 2, "rows_admitted": 0, "result": "done"},
+  {"step": "pages", "action": "no change: course pages print no fee (stored Bachelor of Nursing page 1267c187 checked); no international view query", "config_route": "none", "event_ids": [], "minutes": 3, "rows_admitted": 0, "result": "done"},
+  {"step": "links", "action": "no change: 20 of 21 courses have an active official link; General English has no course page", "config_route": "none", "event_ids": [], "minutes": 1, "rows_admitted": 0, "result": "done"},
+  {"step": "calendar", "action": "not recorded: the stored 2027 HE Academic Calendar v3 (cde22fb1) is a week grid; it prints '2027' only on its first line (not a heading the route reads), and the Semester 2 row needs more than 15 words to pair '3 August' with 'Units & classes commence'. The /calendars/ page (840d6a09) prints 'All other classes start: February 23, 2027' but no period name. Intakes are already filled for 20 of 21 courses from the mapping v8 calendar (Semester 1, 23 Feb 2027).", "config_route": "security.calendar_decision_record_v1 (not called)", "event_ids": [], "minutes": 8, "rows_admitted": 0, "result": "blocked"},
+  {"step": "entry", "action": "no change: no entry-by-country table on Avondale's own site among stored pages", "config_route": "none", "event_ids": [], "minutes": 2, "rows_admitted": 0, "result": "done"},
+  {"step": "fees", "action": "no change: 2027 international fees are per discipline band and per semester (fees page 015d571f), not per course; mapping v8 holds FEE_BAND_NOT_COURSE_KEYED pending a Platform Admin band-to-course ruling", "config_route": "none", "event_ids": [], "minutes": 3, "rows_admitted": 0, "result": "blocked"},
+  {"step": "reads", "action": "container page_text_v1 job bc05fea5 for 2 stored international scholarship pages (35db9654, fa743d67)", "config_route": "public.svc_ondemand_submit_v1", "event_ids": [141766], "minutes": 2, "rows_admitted": 0, "result": "done"},
+  {"step": "scholarships", "action": "draft v9 = v8 + scholarships rule AVONDALE-INTERNATIONAL-STUDENT-SCHOLARSHIP with all six keys from the own award page (heading 'Value', 'The scholarship is worth up to $8500 ...'). Requalify run 1f2d0a48 held READER_SUBMISSION_REFUSED: 'No reviewed baseline receipts'. Intakes requalify run cbf946fa (job 3fc74ec7) also started on v9.", "config_route": "security.uni_adapter_mapping_save_v1", "event_ids": [141801], "minutes": 8, "rows_admitted": 0, "result": "refused"}
+ ],
+ "site_facts": {
+  "course_code_pattern": "none (slug addresses /course/<slug>/)",
+  "international_view": "none",
+  "calendar_source_url": "https://www.avondale.edu.au/wp-content/uploads/2026/10/2027-HE-Academic-Calendar-v3-Sept-2026.pdf",
+  "fee_source": "none (discipline-band fee page https://www.avondale.edu.au/study/fees/)",
+  "entry_table_url": null,
+  "scholarship_page_url": "https://www.avondale.edu.au/scholarship/international-student-scholarship/",
+  "page_software": "WordPress (wp-content uploads)"
+ },
+ "blockers": [
+  {"what": "2027 fees are per discipline band per semester; a band-to-course rule needs a Platform Admin ruling (fees are never converted)", "kind": "config", "where": "mapping v8 fee_bands / FEE_BAND_NOT_COURSE_KEYED", "rows_affected": 21},
+  {"what": "Calendar approval: week-grid PDF prints the year only on its first line (not a heading), and the Semester 2 start cannot be quoted under 15 words", "kind": "engine", "where": "security.calendar_decision_record_v1 year and quote reading (calendar reader layouts)", "rows_affected": 0},
+  {"what": "Scholarships draft cannot qualify: no reviewed baseline receipts for Avondale scholarships", "kind": "engine", "where": "workflow requalify (scholarships), READER_SUBMISSION_REFUSED", "rows_affected": 1},
+  {"what": "Admitted International Student Scholarship value $2,500 (not a maximum) is the first-semester instalment; the page headline is 'worth up to $8500'. The International Student Scholarship has 0 course mappings", "kind": "config", "where": "Layer 4 person decision / scholarship scope", "rows_affected": 1},
+  {"what": "English: the observer compares only receipts whose quote names the test", "kind": "engine", "where": "engine_english_policy_observation_v1", "rows_affected": 9}
+ ],
+ "next_year_recipe": "1) Keep identity cricos_on_page. 2) Intakes: mapping calendar from the /calendars/ page line 'All other classes start: <date>, <year>' (Semester 1) and, once the engine reads week grids, Semester 2 from the HE Academic Calendar PDF ('SEMESTER 2 commences' row). 3) Fees: read the '<year> International Fees' band page; apply only after a Platform Admin band-to-course ruling, kept per semester as printed. 4) Scholarships: read the own International Student Scholarship page under 'Value' ('worth up to $<n>'); needs reviewed baseline receipts before it can qualify. 5) No entry-by-country table to map."
+}

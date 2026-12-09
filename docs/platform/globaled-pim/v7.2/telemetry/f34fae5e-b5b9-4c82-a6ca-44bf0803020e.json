@@ -1,0 +1,127 @@
+{
+ "university": "Charles Sturt University",
+ "provider_id": "f34fae5e-b5b9-4c82-a6ca-44bf0803020e",
+ "helper": "C",
+ "started_at": "2026-12-09T10:40:00Z",
+ "finished_at": "2026-12-09T11:20:00Z",
+ "baseline": {
+  "courses": 67,
+  "fee_2027": 43,
+  "intake_2027": 5,
+  "entry": 4,
+  "english": 57,
+  "scholarship": 67
+ },
+ "after": {
+  "courses": 67,
+  "fee_2027": 43,
+  "intake_2027": 5,
+  "entry": 4,
+  "english": 57,
+  "scholarship": 67,
+  "note": "unchanged at 11:18 UTC: D74 stalled globally since 10:42 UTC; fields job 881f38c7 holds 15 pages with dated 2027 sessions and a printed CRICOS waiting for D74"
+ },
+ "top_refusals_72h": [
+  {
+   "reason": "FIELD_ALREADY_FILLED (intakes)",
+   "n": 37
+  },
+  {
+   "reason": "OFFICIAL_COURSE_BINDING_MISSING (english, rows with no course)",
+   "n": 34
+  },
+  {
+   "reason": "ADMITTED (intakes)",
+   "n": 12
+  }
+ ],
+ "steps": [
+  {
+   "step": "identity",
+   "action": "none: course page addresses are slugs (study.csu.edu.au/international/courses/<slug>); no own code in the address",
+   "config_route": "read-only test",
+   "event_ids": [],
+   "minutes": 3,
+   "rows_admitted": 0,
+   "result": "done"
+  },
+  {
+   "step": "links",
+   "action": "refind dry run on a sample (Bachelor of Accounting): outcome conflict (only the fee lists print the course CRICOS; course page text has no code); no would_rebind",
+   "config_route": "security.course_page_refind_v1 (p_apply false)",
+   "event_ids": [],
+   "minutes": 5,
+   "rows_admitted": 0,
+   "result": "done"
+  },
+  {
+   "step": "calendar",
+   "action": "already approved (2027 principal dates, platform_admin_recorded 7 Dec, not withdrawn); nothing to do",
+   "config_route": "none",
+   "event_ids": [],
+   "minutes": 1,
+   "rows_admitted": 0,
+   "result": "done"
+  },
+  {
+   "step": "reads",
+   "action": "page_text_v1 job 809662de then fields_v1 job 881f38c7 on active mapping v7 over the 35 latest stored official course pages (rendered 7 Dec captures print dated 2027 sessions; never read on a qualified mapping)",
+   "config_route": "security.on_demand_open_v1 42f4c2e9 + public.svc_ondemand_submit_v1",
+   "event_ids": [
+    141740,
+    141744
+   ],
+   "minutes": 6,
+   "rows_admitted": null,
+   "result": "done"
+  }
+ ],
+ "site_facts": {
+  "course_code_pattern": null,
+  "international_view": "path /international/courses/ (page_view none, marker 'I'm an international student')",
+  "calendar_source_url": "https://about.csu.edu.au/our-university/important-dates/principal-dates/future",
+  "fee_source": "fee_list",
+  "entry_table_url": "https://sydneymelbourne.csu.edu.au/how-apply/international-students/journey/academic-entry-requirements",
+  "scholarship_page_url": null,
+  "page_software": "session dates rendered client-side; plain capture shows 'Session availability' with no dates, rendered (Firecrawl) capture prints 'Session 1 : March 1, 2027'"
+ },
+ "blockers": [
+  {
+   "what": "D74 stall: d74_intake_candidates_v1 takes 38 s against the tick's fixed 15 s cutoff, so no batch is made",
+   "kind": "engine",
+   "where": "security.d74_intakes_tick_v1 / security.d74_intake_candidates_v1",
+   "rows_affected": 15
+  },
+  {
+   "what": "Session dates render client-side; only rendered (Firecrawl) captures print them; 19 official pages print no dated session or no CRICOS",
+   "kind": "engine",
+   "where": "capture method / fields_v1",
+   "rows_affected": 19
+  },
+  {
+   "what": "About a third of course bindings point at fee lists, blog pages or handbook subject pages (status mismatch or cricos via list); the re-find gives conflict, never would_rebind",
+   "kind": "config",
+   "where": "course links (Layer 4)",
+   "rows_affected": 20
+  },
+  {
+   "what": "Fee list rows with 7-digit CRICOS (0101014 Bachelor of Agriculture, 0101018 Grad Cert Fish Conservation) and 117609F, 011994F, 119743F print 2027 annual fees but hold no 2027 fee; the fee-schedule brain run (gap 4981, request 1183216, year_context_read) is in flight on the corrected registration",
+   "kind": "config",
+   "where": "fee_schedule_registrations csu_intl_2027_oncampus / brain_fee_schedule_work",
+   "rows_affected": 5
+  },
+  {
+   "what": "English: engine-only",
+   "kind": "engine",
+   "where": "engine_english_policy_observation_v1",
+   "rows_affected": 10
+  },
+  {
+   "what": "Entry 4 of 67: AER heading_panels mapping v2 exists (trial) and was read 8 Dec; course-level entry linking is outside configuration",
+   "kind": "engine",
+   "where": "entry matrix to course link",
+   "rows_affected": 63
+  }
+ ],
+ "next_year_recipe": "1) Confirm the approved calendar edition (principal-dates/future) and record every printed Session start. 2) Capture each /international/courses/<slug> page rendered (Firecrawl), since session dates are client-side. 3) Run page_text_v1 then fields_v1 on those latest copies with the active mapping (pattern 'Session N : Month D, YYYY'). 4) Register the international fee list (www.csu.edu.au/.../international-students) with header 'CRICOS.*Annual Fee', accepting 6-digit+letter and 7-digit codes. 5) Let D74 admit; review bindings that point at fee lists or blog pages in Layer 4."
+}
