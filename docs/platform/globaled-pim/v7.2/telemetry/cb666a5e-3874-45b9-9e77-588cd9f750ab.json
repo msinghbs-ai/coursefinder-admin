@@ -1,0 +1,128 @@
+{
+ "university": "Alphacrucis University College",
+ "provider_id": "cb666a5e-3874-45b9-9e77-588cd9f750ab",
+ "helper": "C",
+ "started_at": "2026-12-09T10:55:00Z",
+ "finished_at": "2026-12-09T11:20:00Z",
+ "baseline": {
+  "courses": 87,
+  "fee_2027": 0,
+  "intake_2027": 63,
+  "entry": 57,
+  "english": 73,
+  "scholarship": 0
+ },
+ "after": {
+  "courses": 87,
+  "fee_2027": 0,
+  "intake_2027": 63,
+  "entry": 57,
+  "english": 73,
+  "scholarship": 0,
+  "note": "unchanged at 11:18 UTC; fields job 604f98a1 (calendar-default intakes) waits for D74"
+ },
+ "top_refusals_72h": [
+  {
+   "reason": "OFFICIAL_COURSE_BINDING_MISSING (intakes, 5 courses)",
+   "n": 854
+  },
+  {
+   "reason": "OFFICIAL_COURSE_BINDING_MISSING (english, no course)",
+   "n": 257
+  },
+  {
+   "reason": "ADMITTED (intakes)",
+   "n": 126
+  }
+ ],
+ "steps": [
+  {
+   "step": "identity",
+   "action": "none: award page addresses are slugs (/awards/<slug>/); identity is the printed course CRICOS (mapping rule cricos_on_page)",
+   "config_route": "read-only test",
+   "event_ids": [],
+   "minutes": 2,
+   "rows_admitted": 0,
+   "result": "done"
+  },
+  {
+   "step": "calendar",
+   "action": "not recorded: the 2027 HE calendar PDF (stored ca66088c prints 'Semester 1: 1 March - 11 June 2027', 'Semester 2: 2 August - 12 November 2027') is not a registered intake_calendar source; registered pages (/academic-calendars/, /key-dates/, /timetables-calendars/) print no dated starts",
+   "config_route": "security.calendar_decision_record_v1 (not called: source not registered)",
+   "event_ids": [],
+   "minutes": 6,
+   "rows_admitted": 0,
+   "result": "blocked"
+  },
+  {
+   "step": "reads",
+   "action": "fields_v1 job 604f98a1 on active mapping v6 over the 75 latest stored official award pages (54 not read on a qualified mapping within 7 days)",
+   "config_route": "security.on_demand_open_v1 44fd092c + public.svc_ondemand_submit_v1",
+   "event_ids": [
+    141745
+   ],
+   "minutes": 4,
+   "rows_admitted": null,
+   "result": "done"
+  },
+  {
+   "step": "scholarships",
+   "action": "page_text read of the stored scholarship pages (job b08d6f5d): Year 12 leaver awards printed as 20% (NextGen) or 25% (Build a Bridge) of tuition, school-based; no international audience printed; no scholarship records exist for AC, so no draft",
+   "config_route": "public.svc_ondemand_submit_v1 page_text_v1",
+   "event_ids": [
+    141773
+   ],
+   "minutes": 4,
+   "rows_admitted": 0,
+   "result": "blocked"
+  }
+ ],
+ "site_facts": {
+  "course_code_pattern": null,
+  "international_view": "none (award pages carry no international view)",
+  "calendar_source_url": "https://www.ac.edu.au/wp-content/uploads/2026/09/2027-calendar-HE-2.pdf (linked from https://www.ac.edu.au/academic-calendars/)",
+  "fee_source": "none (award pages print 'Fees $1,800 per subject' with no year or audience)",
+  "entry_table_url": "https://www.ac.edu.au/admission-requirements",
+  "scholarship_page_url": "https://www.ac.edu.au/scholarships/",
+  "page_software": "WordPress"
+ },
+ "blockers": [
+  {
+   "what": "D74 stall (candidates 38 s vs 15 s cutoff)",
+   "kind": "engine",
+   "where": "security.d74_intakes_tick_v1",
+   "rows_affected": 24
+  },
+  {
+   "what": "No official 2027 international tuition source; award pages print a per-subject fee with no year and no international label",
+   "kind": "config",
+   "where": "fees (no source)",
+   "rows_affected": 87
+  },
+  {
+   "what": "2027 HE calendar PDF not registered as an intake_calendar source, so it cannot be recorded",
+   "kind": "config",
+   "where": "pipeline.provider_fact_sources / security.calendar_decision_record_v1",
+   "rows_affected": 0
+  },
+  {
+   "what": "No scholarship records discovered for AC (scholarship discovery), and the only awards are Year 12 school-based percentages",
+   "kind": "engine",
+   "where": "scholarship discovery (Layer 2)",
+   "rows_affected": 87
+  },
+  {
+   "what": "English: engine-only (checker compares only receipts whose quote names the test)",
+   "kind": "engine",
+   "where": "engine_english_policy_observation_v1",
+   "rows_affected": 14
+  },
+  {
+   "what": "8 active international courses have no official link; 9 have a mismatched page binding",
+   "kind": "config",
+   "where": "course links (Layer 4 / discovery)",
+   "rows_affected": 17
+  }
+ ],
+ "next_year_recipe": "1) Register the year's HE calendar PDF (linked from /academic-calendars/) as an intake_calendar source and record Semester 1 and 2 starts as printed. 2) Keep mapping calendar default_intakes for award pages that print undated 'Start Dates'. 3) Run fields_v1 on the latest copy of every /awards/<slug>/ page with the active mapping. 4) Fees stay empty until AC publishes a dated international tuition schedule. 5) Scholarships need discovery first; the current awards are Year 12 school-based percentages."
+}

@@ -1,0 +1,180 @@
+{
+ "university": "National Institute of Dramatic Art",
+ "provider_id": "ec5e44d4-33c9-4d0f-89b1-02fce066d591",
+ "helper": "B2",
+ "started_at": "2026-12-09T10:46:00Z",
+ "finished_at": "2026-12-09T11:20:00Z",
+ "baseline": {
+  "courses": 10,
+  "fee_2027": 0,
+  "intake_2027": 9,
+  "entry": 7,
+  "english": 9,
+  "scholarship": 0
+ },
+ "after": {
+  "courses": 10,
+  "fee_2027": 0,
+  "intake_2027": 9,
+  "entry": 7,
+  "english": 9,
+  "scholarship": 0
+ },
+ "top_refusals_72h": [
+  {
+   "reason": "OFFICIAL_COURSE_BINDING_MISSING (intakes, other universities' pages in NIDA batches)",
+   "n": 864
+  },
+  {
+   "reason": "OFFICIAL_COURSE_BINDING_MISSING (english, other universities' pages)",
+   "n": 193
+  },
+  {
+   "reason": "FIELD_ALREADY_FILLED (intakes)",
+   "n": 130
+  },
+  {
+   "reason": "DATE_NOT_IN_QUOTE (intakes, own pages print no year beside the day)",
+   "n": 96
+  },
+  {
+   "reason": "OFFICIAL_COURSE_BINDING_MISSING (intakes, own page mfa-cultural-leadership: course not in catalogue)",
+   "n": 26
+  },
+  {
+   "reason": "ADMITTED (intakes)",
+   "n": 18
+  }
+ ],
+ "steps": [
+  {
+   "step": "identity",
+   "action": "no change: identity is the course CRICOS printed on each course page (mapping v8 cricos_on_page); page addresses are slugs with no own course code",
+   "config_route": "none",
+   "event_ids": [],
+   "minutes": 2,
+   "rows_admitted": 0,
+   "result": "done"
+  },
+  {
+   "step": "pages",
+   "action": "no change: course pages print the domestic fee only; the international fees are in two own-host 2027 fee schedule PDFs (BFA, MFA)",
+   "config_route": "none",
+   "event_ids": [],
+   "minutes": 2,
+   "rows_admitted": 0,
+   "result": "done"
+  },
+  {
+   "step": "links",
+   "action": "no change: every active international course has an active official link; the only own-host unbound page (MFA Cultural Leadership) has no catalogue course",
+   "config_route": "none",
+   "event_ids": [],
+   "minutes": 2,
+   "rows_admitted": 0,
+   "result": "done"
+  },
+  {
+   "step": "calendar",
+   "action": "no change: 9 of 10 courses already hold a 2027 intake (mapping v8 calendar default, stored BFA calendar 1bc80dc3); no RULE_B refusal. NIDA has no intake_calendar fact source, and the calendar PDFs print the year only in the title",
+   "config_route": "none",
+   "event_ids": [],
+   "minutes": 3,
+   "rows_admitted": 0,
+   "result": "done"
+  },
+  {
+   "step": "entry",
+   "action": "no change: NIDA publishes no entry-by-country table (audition entry)",
+   "config_route": "none",
+   "event_ids": [],
+   "minutes": 1,
+   "rows_admitted": 0,
+   "result": "done"
+  },
+  {
+   "step": "fees",
+   "action": "registered two 2027 international fee schedules HELD: nida_bfa_intl_2027 (evidence 46245899) and nida_mfa_intl_2027 (evidence 0e7b43d8). Read-only preview (svc_fee_schedule_preview): 8 rows, 8 bound by CRICOS, 8 insert (BFA $41,880, MFA $55,920 per year, as printed)",
+   "config_route": "pipeline.fee_schedule_registrations (logged change path) + public.svc_fee_schedule_preview",
+   "event_ids": [
+    141737,
+    141738
+   ],
+   "minutes": 8,
+   "rows_admitted": 0,
+   "result": "blocked"
+  },
+  {
+   "step": "fees",
+   "action": "COORD switched nida_bfa_intl_2027 on (22:05 AEDT). Gap 5061 stopped at year_context_read: fee-schedule-etl request 1183393 returned 422 'stored capture is HTML but the schedule is registered as a PDF' (newest stored copy 46245899 was an HTML render). Captured the original PDFs from NIDA's own host: BFA 242b5be5 (sha 13f9f991), MFA 0b63a8e4 (sha c5aac58a), each one named file. The cohort opened new gap 5065 for BFA. The capture route reported 1 Firecrawl unit per capture. New gap 5065 read the PDF; fee-schedule-etl request 1183449 (dry run) answered 422 FEE_SCHEDULE_YEAR_OR_AUDIENCE_UNPROVED (sha 13f9f991). No fee admitted.",
+   "config_route": "security.ondemand_page_capture_v2 (original_file)",
+   "event_ids": [
+    141835,
+    141842
+   ],
+   "minutes": 10,
+   "rows_admitted": 0,
+   "result": "blocked"
+  },
+  {
+   "step": "scholarships",
+   "action": "no change: NIDA scholarships are for domestic applicants only (stored page 12720d0f), so 0 for international courses is correct",
+   "config_route": "none",
+   "event_ids": [],
+   "minutes": 2,
+   "rows_admitted": 0,
+   "result": "done"
+  },
+  {
+   "step": "reads",
+   "action": "none queued: the only change is a held fee registration; nothing to read until COORD activates it",
+   "config_route": "none",
+   "event_ids": [],
+   "minutes": 0,
+   "rows_admitted": 0,
+   "result": "done"
+  }
+ ],
+ "site_facts": {
+  "course_code_pattern": "none (slug addresses); course CRICOS printed on page 'CRICOS: 083696J'; NIDA course code e.g. ACT7000025 printed only in fee schedules",
+  "international_view": "none (course pages are domestic view only)",
+  "calendar_source_url": "https://www.nida.edu.au/wp-content/uploads/2027-NIDA-Student-Calendar_BFA_final.pdf",
+  "fee_source": "fee_list",
+  "entry_table_url": null,
+  "scholarship_page_url": "https://www.nida.edu.au/study/students/scholarships/",
+  "page_software": "WordPress (wp-content uploads)"
+ },
+ "blockers": [
+  {
+   "what": "Newest stored copy wins, whatever its type: the fee step and the cohort take the newest capture of the registered address, so an HTML render stored after the PDF made fee-schedule-etl refuse a PDF registration (422). Not in the approved engine PR; for a later decision. Tonight's workaround: capture the original PDF so it is the newest copy",
+   "kind": "engine",
+   "where": "security.brain_fee_schedule_step_v1 / brain_fee_schedule_cohort_v1 (artifact order by captured_at desc)",
+   "rows_affected": 8
+  },
+  {
+   "what": "Fee-list wording, both schedules held by COORD (BFA put back to held after gap 5065; MFA never switched on). fee-schedule-etl answers FEE_SCHEDULE_YEAR_OR_AUDIENCE_UNPROVED. Exact printed lines - BFA heading: 'BACHELOR OF FINE ARTS' / 'INTERNATIONAL STUDENTS' / '2027 Undergraduate Tuition Fee Schedule'; BFA course lines: 'CRICOS code 083696J Mode of delivery In person' then '2027 annual tuition fee $41,880 Estimated total course fee $125,640'. MFA heading: 'MASTER OF FINE ARTS' / 'INTERNATIONAL STUDENTS' / '2027 Postgraduate Tuition Fee Schedule'; MFA course lines: 'CRICOS code 113112H Mode of delivery In person' then '2027 annual tuition fee $55,920 Estimated total course fee $83,880'",
+   "kind": "engine",
+   "where": "fee-schedule-etl v0.9.16 year/audience proof and row pairing (fee-list reader wording)",
+   "rows_affected": 8
+  },
+  {
+   "what": "PDF layout: CRICOS line and '2027 annual tuition fee' line are separate lines in each course section, not a table row; the fee-schedule reader may not pair them",
+   "kind": "engine",
+   "where": "fee-schedule-etl PDF reader",
+   "rows_affected": 8
+  },
+  {
+   "what": "English: the observer compares only receipts whose quote names the test",
+   "kind": "engine",
+   "where": "engine_english_policy_observation_v1",
+   "rows_affected": 1
+  },
+  {
+   "what": "Cross-site rows from other universities' pages appear in NIDA D74 batches as OFFICIAL_COURSE_BINDING_MISSING",
+   "kind": "engine",
+   "where": "security.d74_course_pages_v1",
+   "rows_affected": 1057
+  }
+ ],
+ "next_year_recipe": "1) Read the active mapping (identity cricos_on_page). 2) Confirm course pages print only the domestic fee. 3) Find the own-host '<year> International Students Fee Schedule' PDFs for BFA and MFA under /wp-content/uploads/ (stored copies). 4) From the stored text, pair each 'CRICOS code <code>' with the next '<year> annual tuition fee $<amount>' and run svc_fee_schedule_preview('00756M', <year>, rows): expect all rows bound by CRICOS, insert or replace_older_year. 5) Register each PDF in fee_schedule_registrations (basis annual, fee_period year, format null, held) and log it; COORD activates one at a time. 6) Intakes: keep the mapping calendar default from the '<year>-NIDA-Student-Calendar_BFA' PDF (Semester 1 and Semester 2 starts). 7) Scholarships: domestic only, nothing to do."
+}

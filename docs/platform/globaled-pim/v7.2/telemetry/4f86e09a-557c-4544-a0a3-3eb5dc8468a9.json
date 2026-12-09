@@ -1,0 +1,47 @@
+{
+ "university": "La Trobe University",
+ "provider_id": "4f86e09a-557c-4544-a0a3-3eb5dc8468a9",
+ "helper": "A (binding/COORD helper)",
+ "started_at": "2026-12-09T10:20:00Z",
+ "finished_at": null,
+ "baseline": {
+  "courses": 249,
+  "fee_2027": 169,
+  "intake_2027": 192,
+  "entry": 49,
+  "english": 234,
+  "scholarship": null
+ },
+ "after": null,
+ "top_refusals_72h": [
+  {
+   "reason": "OFFICIAL_COURSE_BINDING_MISSING",
+   "n": 2480
+  }
+ ],
+ "steps": [],
+ "site_facts": {
+  "course_code_pattern": null,
+  "international_view": "hash (#/overview?studentType=int)",
+  "calendar_source_url": null,
+  "fee_source": "course_page",
+  "entry_table_url": null,
+  "scholarship_page_url": null,
+  "page_software": "client-side hash route"
+ },
+ "blockers": [
+  {
+   "what": "stored copies are the domestic view (231 of 266 own pages in 24 h print only the provider code); the international view is a fragment route that ondemand_page_capture_v2 strips",
+   "kind": "engine",
+   "where": "security.ondemand_page_capture_v2 / rendered capture",
+   "rows_affected": 2456
+  },
+  {
+   "what": "stored pages tied to courses only by metadata.course_id (entity_id null) are invisible to course_page_refind_v1, and most have no page_text_v1",
+   "kind": "engine",
+   "where": "security.course_page_refind_v1 (ents scope)",
+   "rows_affected": null
+  }
+ ],
+ "next_year_recipe": "Needs a rendered capture of #/overview?studentType=int, then CRICOS identity works. There is no own code in the address."
+}

@@ -1,0 +1,126 @@
+{
+ "university": "Federation University Australia",
+ "provider_id": "9cc8ef21-52ec-4c18-849a-598ba1072459",
+ "helper": "brain-exceptions helper (COORD gold1-fix)",
+ "started_at": "2026-12-09T10:40:00Z",
+ "finished_at": "2026-12-09T11:10:00Z",
+ "baseline": {
+  "courses": 195,
+  "fee_2027": 105,
+  "intake_2027": 72,
+  "entry": 39,
+  "english": 174,
+  "scholarship": 22
+ },
+ "after": null,
+ "top_refusals_72h": [
+  {
+   "reason": "intakes:FIELD_ALREADY_FILLED",
+   "n": 1055
+  },
+  {
+   "reason": "english:OFFICIAL_COURSE_BINDING_MISSING",
+   "n": 473
+  },
+  {
+   "reason": "intakes:OFFICIAL_COURSE_BINDING_MISSING",
+   "n": 351
+  },
+  {
+   "reason": "fees:FEE_BASIS_UNPROVED",
+   "n": 267
+  },
+  {
+   "reason": "fees:FIELD_ALREADY_FILLED",
+   "n": 154
+  }
+ ],
+ "steps": [
+  {
+   "step": "calendar",
+   "action": "approval fd71e9d5 (Semester One only) withdrawn without withdrawing values and re-recorded from stored PDF 813afacc with every printed 2027 start: Semester One 03-01, Semester Two 07-26, Winter 04-27, Spring 09-01, Summer 11-22, Late Summer 01-04",
+   "config_route": "security.calendar_qualify_withdraw_v1 (p_withdraw_values false) + security.calendar_decision_record_v1",
+   "event_ids": [
+    "logged by both routes"
+   ],
+   "minutes": 15,
+   "rows_admitted": 0,
+   "result": "done"
+  },
+  {
+   "step": "links",
+   "action": "course_page_refind_v1 dry run for the 4 courses with OFFICIAL_COURSE_BINDING_MISSING timed out (statement timeout inside the function)",
+   "config_route": "security.course_page_refind_v1 (p_apply false)",
+   "event_ids": [],
+   "minutes": 5,
+   "rows_admitted": 0,
+   "result": "refused"
+  },
+  {
+   "step": "identity",
+   "action": "tested pattern federation\\.edu\\.au/courses/([a-z0-9]{3,6}(?:\\.[a-z0-9]{2,4})?)-... on bound pages: 133 of 150 carry a code, 83 distinct, 26 codes shared by more than one course (generic pages such as the PhD page bound to many courses). Rule not set: the checklist requires every code to name exactly one course",
+   "config_route": "none (read-only test)",
+   "event_ids": [],
+   "minutes": 6,
+   "rows_admitted": 0,
+   "result": "blocked"
+  },
+  {
+   "step": "fees",
+   "action": "FEE_BASIS_UNPROVED (267 rows, 52 courses, last 8 Dec 22:57 UTC): the quote is '<year> indicative full-time fee: $N'; the basis is printed in a separate sentence ('based on the course annual fee for 1 EFTSL ... For 0.5 EFTSL courses, the certificate fee is displayed'). The annual proof reads the quote only, and the page makes the basis depend on the course load, so no basis rule can be added safely",
+   "config_route": "none",
+   "event_ids": [],
+   "minutes": 8,
+   "rows_admitted": 0,
+   "result": "blocked"
+  }
+ ],
+ "site_facts": {
+  "course_code_pattern": "/courses/<code>-<slug>/ (26 shared codes; not set)",
+  "international_view": "none (international block marked 'International full fee-paying place')",
+  "calendar_source_url": "https://www.federation.edu.au/siteassets/files/students/important-dates/standard_important_dates_2027.pdf",
+  "fee_source": "course_page",
+  "entry_table_url": null,
+  "scholarship_page_url": null,
+  "page_software": "not checked"
+ },
+ "blockers": [
+  {
+   "what": "course_page_refind_v1 exceeds the statement timeout for this provider",
+   "kind": "engine",
+   "where": "security.course_page_refind_v1",
+   "rows_affected": 351
+  },
+  {
+   "what": "FEE_BASIS_UNPROVED fee rows",
+   "kind": "config",
+   "where": "mapping fees block (not yet examined)",
+   "rows_affected": 267
+  },
+  {
+   "what": "Most OFFICIAL_COURSE_BINDING_MISSING rows in this provider's D74 batches are other universities' pages from multi-university reader jobs (no course of this provider); they inflate the refusal count but block nothing",
+   "kind": "engine",
+   "where": "security.d74_course_pages_v1 (rows of a job are not limited to p_provider's pages)",
+   "rows_affected": null
+  },
+  {
+   "what": "bound pages include non-course pages (news, unit pages, media) and one generic PhD page bound to many courses",
+   "kind": "config",
+   "where": "pipeline.coverage_course_pages bindings (person)",
+   "rows_affected": null
+  },
+  {
+   "what": "fee basis printed outside the quoted fee line, and per course load",
+   "kind": "engine",
+   "where": "security.d74_fee_proofs_v2 (basis read from the quote only)",
+   "rows_affected": 267
+  },
+  {
+   "what": "D74 intakes judged nothing platform-wide after 10:42:46 UTC while d74-verified-intakes reported success every 2 min (about 38 s a run against a 15 s cut-off); the candidate queue did not move, so re-reads wait",
+   "kind": "engine",
+   "where": "security.d74_intakes_tick_v1 / d74_intake_batch_v1 (rollup target d74-verified-intakes)",
+   "rows_affected": null
+  }
+ ],
+ "next_year_recipe": "1. Record the official 2027 calendar from the university's own stored calendar page (calendar_decision_record_v1, every printed teaching start). 2. Re-read course pages held by Rule B (svc_ondemand_submit_v1 fields_v1, one job). 3. Check link bindings (course_page_refind_v1 dry run). 4. Express English policy rules with study_levels/exact_titles taken from the policy page. 5. Fee list registration after a passing dry run. (Partial: identity, international view, entry tables and scholarships not yet run.)"
+}

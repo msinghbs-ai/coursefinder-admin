@@ -1,0 +1,84 @@
+{
+ "university": "Southern Cross University",
+ "provider_id": "f30cd2cd-01fc-458e-a061-b7aa5faa8a00",
+ "helper": "A (binding/COORD helper)",
+ "started_at": "2026-12-09T10:20:00Z",
+ "finished_at": null,
+ "baseline": {
+  "courses": 153,
+  "fee_2027": 96,
+  "intake_2027": 120,
+  "entry": 53,
+  "english": 138,
+  "scholarship": null
+ },
+ "after": null,
+ "top_refusals_72h": [
+  {
+   "reason": "OFFICIAL_COURSE_BINDING_MISSING",
+   "n": 1518
+  }
+ ],
+ "steps": [
+  {
+   "step": "identity",
+   "action": "all.course_code_patterns scu\\.edu\\.au/study/courses/[a-z0-9-]+-([0-9]{7})(?:[/?#]|$); refresh stored 75, 34 conflicts; draft v17 identity.rule course_code",
+   "config_route": "security.reader_rule_set_v1, provider_course_codes_refresh_v1, uni_adapter_mapping_save_v1",
+   "event_ids": [
+    141699,
+    141705,
+    141707
+   ],
+   "minutes": 10,
+   "rows_admitted": null,
+   "result": "intakes qualified v18 (10:40 UTC, before build confirmation); fees MODULE_DID_NOT_QUALIFY"
+  },
+  {
+   "step": "reads",
+   "action": "container job e35cc2ea-9608-4751-b63d-ac82776a28cb fields_v1, 104 pages",
+   "config_route": "public.svc_ondemand_submit_v1",
+   "event_ids": [
+    141726
+   ],
+   "minutes": 10,
+   "rows_admitted": null,
+   "result": "done; D74 pending"
+  }
+ ],
+ "site_facts": {
+  "course_code_pattern": "scu\\.edu\\.au/study/courses/[a-z0-9-]+-([0-9]{7})",
+  "international_view": "none (year view prints both tables)",
+  "calendar_source_url": null,
+  "fee_source": "course_page",
+  "entry_table_url": null,
+  "scholarship_page_url": null,
+  "page_software": null
+ },
+ "blockers": [
+  {
+   "what": "13 codes shared by several catalogue courses (duplicates or variants on one page) never bind",
+   "kind": "config",
+   "where": "catalogue / Layer 4",
+   "rows_affected": null
+  },
+  {
+   "what": "fees module does not qualify",
+   "kind": "config",
+   "where": "workflow_requalify",
+   "rows_affected": null
+  },
+  {
+   "what": "pages of other universities' sites included in this university's D74 batch (d74_course_pages_v1 has no own-host filter)",
+   "kind": "engine",
+   "where": "security.d74_course_pages_v1",
+   "rows_affected": null
+  },
+  {
+   "what": "stored pages tied to courses only by metadata.course_id (entity_id null) are invisible to course_page_refind_v1, and most have no page_text_v1",
+   "kind": "engine",
+   "where": "security.course_page_refind_v1 (ents scope)",
+   "rows_affected": null
+  }
+ ],
+ "next_year_recipe": "1) Pattern from the 7-digit code at the end of the course address; refresh codes. 2) identity.rule course_code beside printed CRICOS. 3) Requalify, switch on. 4) One fields_v1 read of the year-view pages."
+}

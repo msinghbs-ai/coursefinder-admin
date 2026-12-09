@@ -1,0 +1,29 @@
+{
+ "university": "Australian College of Applied Professions (ACAP University College)",
+ "provider_id": "ac672bf2-086b-4d9f-8aa6-6f3057f58a51",
+ "helper": "D",
+ "started_at": "2026-12-09T10:45:00Z",
+ "finished_at": "2026-12-09T10:56:00Z",
+ "baseline": {"courses": 27, "fee_2027": 0, "intake_2027": 21, "entry": 15, "english": 21, "scholarship": 3},
+ "after": {"courses": 27, "fee_2027": 0, "intake_2027": 21, "entry": 15, "english": 21, "scholarship": 3},
+ "top_refusals_72h": [{"reason": "english:REPORTING_YEAR_PAGE_UNPROVED", "n": 75}, {"reason": "intakes:OFFICIAL_COURSE_BINDING_MISSING", "n": 51}, {"reason": "intakes:QUOTE_NOT_ON_PAGE", "n": 22}, {"reason": "english:OFFICIAL_COURSE_BINDING_MISSING", "n": 20}],
+ "steps": [
+  {"step": "reads", "action": "page_text_v1 container job 46b6899f (8 stored pages: fees, fee schedule, international scholarships x3, admissions, key dates, one course page), on-demand 6bffb9ba opened and closed", "config_route": "svc_ondemand_submit_v1", "event_ids": [], "minutes": 2, "rows_admitted": 0, "result": "done"},
+  {"step": "identity", "action": "checked: course pages carry no own course code in the address (slugs only); 7-digit CRICOS courses already bind; no pattern set", "config_route": "none", "event_ids": [], "minutes": 2, "rows_admitted": 0, "result": "done"},
+  {"step": "pages", "action": "capture of diploma-of-community-services-studies (bound page, no stored copy) refused 404 on direct and Firecrawl", "config_route": "ondemand_page_capture_v2 (crawl f616e844)", "event_ids": [], "minutes": 1, "rows_admitted": 0, "result": "refused"},
+  {"step": "links", "action": "course_page_refind_v1 dry runs: 5 courses no_proven_page (Assoc Deg and Diploma of Community Services Studies, GC/GDip/Master of Professional Accounting); B Psych Sci conflict (related-course CRICOS printed on several pages); Social Work and GC Counselling already_proven. Nothing applied.", "config_route": "security.course_page_refind_v1 (p_apply=false)", "event_ids": [], "minutes": 2, "rows_admitted": 0, "result": "blocked"},
+  {"step": "calendar", "action": "approved 2027 calendar already held (calendar-qualify-v1, key-dates page); no change", "config_route": "none", "event_ids": [], "minutes": 1, "rows_admitted": 0, "result": "done"},
+  {"step": "fees", "action": "course page prints 'International Fees ... Annual Course Fee (Indicative)* $30,632 per 1.0 EFTSL' with no year; fee schedule page is client-rendered (template placeholders only). No draft: a fee block would still be refused TARGET_YEAR_UNPROVED", "config_route": "none", "event_ids": [], "minutes": 2, "rows_admitted": 0, "result": "blocked"},
+  {"step": "entry", "action": "no entry-by-country table on the admissions page or course pages", "config_route": "none", "event_ids": [], "minutes": 1, "rows_admitted": 0, "result": "done"},
+  {"step": "scholarships", "action": "International Merit is a percentage (20% of tuition); the observer compares amounts only; fixed-amount Early Bird and Support awards are withdrawn. No draft.", "config_route": "none", "event_ids": [], "minutes": 2, "rows_admitted": 0, "result": "blocked"}
+ ],
+ "site_facts": {"course_code_pattern": "none (slug URLs /courses/<slug>/)", "international_view": "none (domestic and international fee and entry sections on the same page)", "calendar_source_url": "https://www.acap.edu.au/student-resources/key-dates/", "fee_source": "course_page (no year printed)", "entry_table_url": "none", "scholarship_page_url": "https://www.acap.edu.au/pages/fees-payments/international-scholarships", "page_software": "WordPress-style templated site; fee schedule rendered client-side"},
+ "blockers": [
+  {"what": "International fee printed without a year (TARGET_YEAR_UNPROVED); fee schedule client-rendered", "kind": "engine", "where": "fee year words / fee-list reader", "rows_affected": 27},
+  {"what": "5 catalogue courses have no live official page (404 / no proven page); need a person (Layer 4) to retire or relink", "kind": "config", "where": "course_page_refind_v1 no_proven_page", "rows_affected": 5},
+  {"what": "B Psych Sci: related-course CRICOS codes printed on several pages", "kind": "config", "where": "course_page_refind_v1 conflict -> Layer 4", "rows_affected": 1},
+  {"what": "English qualification", "kind": "engine", "where": "engine_english_policy_observation_v1", "rows_affected": 6},
+  {"what": "Percentage scholarships not comparable by the observer", "kind": "engine", "where": "engine_module_observation_v1 scholarships", "rows_affected": 1}
+ ],
+ "next_year_recipe": "1) Read stored course pages with page_text_v1. 2) Intakes: dated pattern 'Trimester N - Mon D Mon YYYY' on course pages, calendar from /student-resources/key-dates/. 3) Fees: only once the engine accepts a fee without a printed year from the course page or the fee schedule is server-rendered. 4) Re-find links for courses whose pages 404 and send the rest to Layer 4."
+}

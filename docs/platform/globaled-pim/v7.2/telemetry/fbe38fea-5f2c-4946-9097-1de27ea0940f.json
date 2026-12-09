@@ -1,0 +1,108 @@
+{
+ "university": "Murdoch University",
+ "provider_id": "fbe38fea-5f2c-4946-9097-1de27ea0940f",
+ "helper": "A (binding/COORD helper)",
+ "started_at": "2026-12-09T10:20:00Z",
+ "finished_at": null,
+ "baseline": {
+  "courses": 267,
+  "fee_2027": 163,
+  "intake_2027": 196,
+  "entry": 106,
+  "english": 261,
+  "scholarship": null
+ },
+ "after": null,
+ "top_refusals_72h": [
+  {
+   "reason": "OFFICIAL_COURSE_BINDING_MISSING",
+   "n": 2106
+  },
+  {
+   "reason": "RULE_B_APPROVED_CALENDAR_REQUIRED",
+   "n": 1701
+  }
+ ],
+ "steps": [
+  {
+   "step": "pages",
+   "action": "mapping draft v12 then v13: page_view {type: query, query: studentType=international}",
+   "config_route": "security.uni_adapter_mapping_save_v1",
+   "event_ids": [
+    141690,
+    141706
+   ],
+   "minutes": 15,
+   "rows_admitted": null,
+   "result": "qualified (fees v16, intakes v17 at 10:42 UTC, before build confirmation; awaiting carry-forward re-qualification and the D56 switch-on by COORD)"
+  },
+  {
+   "step": "identity",
+   "action": "all.course_code_patterns murdoch\\.edu\\.au/course/(?:undergraduate|postgraduate|research|honours)/([A-Za-z][0-9]{4})(?:[/?#]|$); identity.rule course_code in v13; provider_course_codes_refresh_v1 stored 135, 34 conflicts",
+   "config_route": "security.reader_rule_set_v1, security.provider_course_codes_refresh_v1",
+   "event_ids": [
+    141698,
+    141707
+   ],
+   "minutes": 10,
+   "rows_admitted": null,
+   "result": "done"
+  },
+  {
+   "step": "reads",
+   "action": "container job 10033a90-5b18-4d76-a348-2fe16ed86a6a fields_v1, 137 international pages (mapping v17)",
+   "config_route": "public.svc_ondemand_submit_v1",
+   "event_ids": [
+    141726
+   ],
+   "minutes": 12,
+   "rows_admitted": null,
+   "result": "done; D74 not yet run on it at 10:51 UTC"
+  },
+  {
+   "step": "calendar",
+   "action": "tried to record Semester 1 22/02/2027 and Semester 2 26/07/2027; two re-captures (new address and the earlier redirecting address) both fell back from direct read to Firecrawl (1 credit each, 2 in all) and both copies (2f2d2e89, d0859c48) are 8,685-character shells without the dated table; only the 7 Dec direct read 79fb5d9b prints it",
+   "config_route": "security.calendar_decision_record_v1, security.ondemand_page_capture_v2",
+   "event_ids": [],
+   "minutes": 10,
+   "rows_admitted": 0,
+   "result": "blocked"
+  }
+ ],
+ "site_facts": {
+  "course_code_pattern": "murdoch\\.edu\\.au/course/(?:undergraduate|postgraduate|research|honours)/([A-Za-z][0-9]{4})",
+  "international_view": "query ?studentType=international",
+  "calendar_source_url": "https://www.murdoch.edu.au/mymurdoch/support-advice/student-admin/key-dates/teaching-periods",
+  "fee_source": "course_page",
+  "entry_table_url": null,
+  "scholarship_page_url": null,
+  "page_software": null
+ },
+ "blockers": [
+  {
+   "what": "calendar_decision_record_v1 reads only the latest capture with page text; a direct read of the teaching-periods page now falls back to Firecrawl, whose copies lack the dated table; the 7 Dec direct read 79fb5d9b (which prints SEMESTER 1 22/02/2027 and SEMESTER 2 26/07/2027) cannot be named",
+   "kind": "engine",
+   "where": "security.calendar_decision_record_v1",
+   "rows_affected": 1701
+  },
+  {
+   "what": "English cannot qualify through configuration",
+   "kind": "engine",
+   "where": "engine_english_policy_observation_v1",
+   "rows_affected": null
+  },
+  {
+   "what": "pages of other universities' sites included in this university's D74 batch (d74_course_pages_v1 has no own-host filter)",
+   "kind": "engine",
+   "where": "security.d74_course_pages_v1",
+   "rows_affected": null
+  },
+  {
+   "what": "stored pages tied to courses only by metadata.course_id (entity_id null) are invisible to course_page_refind_v1, and most have no page_text_v1",
+   "kind": "engine",
+   "where": "security.course_page_refind_v1 (ents scope)",
+   "rows_affected": null
+  }
+ ],
+ "next_year_recipe": "1) Set all.course_code_patterns from the /course/<level>/<code> address and refresh provider_course_codes. 2) Mapping: page_view query studentType=international and identity.rule course_code. 3) Requalify after the build is confirmed, then D56 switch-on. 4) Read the stored ?studentType=international pages in one fields_v1 container job. 5) Record Semester 1/2 dated starts from a direct-read capture of the teaching-periods page."
+}

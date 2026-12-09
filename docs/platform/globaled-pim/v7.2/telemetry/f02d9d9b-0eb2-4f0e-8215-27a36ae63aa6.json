@@ -1,0 +1,89 @@
+{
+ "university": "Central Queensland University",
+ "provider_id": "f02d9d9b-0eb2-4f0e-8215-27a36ae63aa6",
+ "helper": "A (binding/COORD helper)",
+ "started_at": "2026-12-09T10:20:00Z",
+ "finished_at": null,
+ "baseline": {
+  "courses": 106,
+  "fee_2027": 66,
+  "intake_2027": 85,
+  "entry": 67,
+  "english": 80,
+  "scholarship": null
+ },
+ "after": null,
+ "top_refusals_72h": [
+  {
+   "reason": "RULE_B_APPROVED_CALENDAR_REQUIRED",
+   "n": 329
+  },
+  {
+   "reason": "OFFICIAL_COURSE_BINDING_MISSING",
+   "n": 1243
+  }
+ ],
+ "steps": [
+  {
+   "step": "identity",
+   "action": "existing pattern and active v13 course_code identity; refresh stored 62, 6 conflicts",
+   "config_route": "provider_course_codes_refresh_v1",
+   "event_ids": [
+    141707
+   ],
+   "minutes": 5,
+   "rows_admitted": null,
+   "result": "done"
+  },
+  {
+   "step": "links",
+   "action": "dry runs: www pages current_page_proven; 9 handbook captures would move links from the www page (where D74 reads) to the handbook, so not applied",
+   "config_route": "security.course_page_refind_v1 (dry run)",
+   "event_ids": [],
+   "minutes": 10,
+   "rows_admitted": 0,
+   "result": "blocked"
+  },
+  {
+   "step": "reads",
+   "action": "container job 72eb09b6-6d9a-4ceb-a437-472ec463a3ae fields_v1, 57 ?audience=INTERNATIONAL pages",
+   "config_route": "public.svc_ondemand_submit_v1",
+   "event_ids": [
+    141726
+   ],
+   "minutes": 5,
+   "rows_admitted": null,
+   "result": "done; D74 pending"
+  }
+ ],
+ "site_facts": {
+  "course_code_pattern": "cqu\\.edu\\.au/courses/([a-z]{2}[0-9]{2})/",
+  "international_view": "query ?audience=INTERNATIONAL",
+  "calendar_source_url": null,
+  "fee_source": "course_page",
+  "entry_table_url": null,
+  "scholarship_page_url": null,
+  "page_software": null
+ },
+ "blockers": [
+  {
+   "what": "refind ranks CRICOS proof above the current proven-by-code link, so would_rebind moves working links to handbook pages",
+   "kind": "engine",
+   "where": "security.course_page_refind_v1",
+   "rows_affected": null
+  },
+  {
+   "what": "most binding refusals came from an old job read on mapping v10",
+   "kind": "engine",
+   "where": "D74 re-runs jobs within d74.intake_lookback_days",
+   "rows_affected": null
+  },
+  {
+   "what": "stored pages tied to courses only by metadata.course_id (entity_id null) are invisible to course_page_refind_v1, and most have no page_text_v1",
+   "kind": "engine",
+   "where": "security.course_page_refind_v1 (ents scope)",
+   "rows_affected": null
+  }
+ ],
+ "next_year_recipe": "1) Pattern from /courses/<cc00>/; identity.rule course_code; page_view query audience=INTERNATIONAL. 2) Refresh codes. 3) One read of the international pages. (Calendar and English are owned by the brain helper.)"
+}

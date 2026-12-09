@@ -1,0 +1,81 @@
+{
+ "university": "Victoria University",
+ "provider_id": "bac82321-ded7-4e10-a71d-b18f3ae4d1c7",
+ "helper": "A (binding/COORD helper)",
+ "started_at": "2026-12-09T10:20:00Z",
+ "finished_at": "2026-12-09T11:02:00Z",
+ "baseline": {
+  "courses": 279,
+  "fee_2027": 95,
+  "intake_2027": 121,
+  "entry": 191,
+  "english": 243,
+  "scholarship": null
+ },
+ "after": null,
+ "top_refusals_72h": [
+  {
+   "reason": "OFFICIAL_COURSE_BINDING_MISSING",
+   "n": 2519
+  }
+ ],
+ "steps": [
+  {
+   "step": "identity",
+   "action": "read-only test of the own-code pattern vu\\.edu\\.au/courses/[a-z0-9-]+-([a-z]{4}|[a-z]{3}[0-9]{5}): 129 of 133 linked courses carry a code, 109 unique, 10 shared; not set, because the mapping holds pages that print a newer CRICOS than the course's registration, and a code route would bypass that hold",
+   "config_route": "none",
+   "event_ids": [],
+   "minutes": 10,
+   "rows_admitted": 0,
+   "result": "blocked"
+  },
+  {
+   "step": "pages",
+   "action": "all 107 linked /international pages are stored in the last 30 days; the no-course refusals are domestic-address copies (no /international) that print no course CRICOS",
+   "config_route": "none",
+   "event_ids": [],
+   "minutes": 5,
+   "rows_admitted": 0,
+   "result": "done"
+  },
+  {
+   "step": "links",
+   "action": "146 active courses have no official link; none has its CRICOS printed on any stored VU page, so refind has nothing to prove",
+   "config_route": "read-only",
+   "event_ids": [],
+   "minutes": 5,
+   "rows_admitted": 0,
+   "result": "blocked"
+  }
+ ],
+ "site_facts": {
+  "course_code_pattern": "vu\\.edu\\.au/courses/[a-z0-9-]+-([a-z]{4}|[a-z]{3}[0-9]{5}) (tested, not set)",
+  "international_view": "/international path suffix",
+  "calendar_source_url": null,
+  "fee_source": "course_page",
+  "entry_table_url": null,
+  "scholarship_page_url": null,
+  "page_software": null
+ },
+ "blockers": [
+  {
+   "what": "146 courses unlinked; their registered CRICOS is printed on no stored page (pages print newer codes)",
+   "kind": "config",
+   "where": "catalogue registrations / Layer 4",
+   "rows_affected": 146
+  },
+  {
+   "what": "750 rows in 72 h are domestic-address copies of /courses/ pages read and refused; they should not be in the read set",
+   "kind": "engine",
+   "where": "read selection / security.d74_course_pages_v1",
+   "rows_affected": 750
+  },
+  {
+   "what": "235 rows are other universities' pages",
+   "kind": "engine",
+   "where": "security.d74_course_pages_v1",
+   "rows_affected": 235
+  }
+ ],
+ "next_year_recipe": "Read only the /international course pages; reconcile older CRICOS registrations with the codes the pages print (person); then the own-code pattern can be set safely."
+}

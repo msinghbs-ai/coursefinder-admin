@@ -1,0 +1,53 @@
+{
+ "university": "Macquarie University",
+ "provider_id": "188103a5-1aba-4f99-bd3e-0416659086d3",
+ "helper": "A (binding/COORD helper)",
+ "started_at": "2026-12-09T10:20:00Z",
+ "finished_at": null,
+ "baseline": {
+  "courses": 381,
+  "fee_2027": 117,
+  "intake_2027": 173,
+  "entry": 29,
+  "english": 297,
+  "scholarship": null
+ },
+ "after": null,
+ "top_refusals_72h": [
+  {
+   "reason": "OFFICIAL_COURSE_BINDING_MISSING",
+   "n": 2593
+  }
+ ],
+ "steps": [],
+ "site_facts": {
+  "course_code_pattern": null,
+  "international_view": null,
+  "calendar_source_url": null,
+  "fee_source": "course_page",
+  "entry_table_url": null,
+  "scholarship_page_url": null,
+  "page_software": null
+ },
+ "blockers": [
+  {
+   "what": "2,280 of 2,593 refusals are pages with no course CRICOS in the reader output; 807 are other universities' pages",
+   "kind": "engine",
+   "where": "security.d74_course_pages_v1",
+   "rows_affected": 2280
+  },
+  {
+   "what": "one CRICOS printed on several courses' pages: refind ambiguous, so a person decides (Layer 4)",
+   "kind": "config",
+   "where": "Layer 4",
+   "rows_affected": 8
+  },
+  {
+   "what": "stored pages tied to courses only by metadata.course_id (entity_id null) are invisible to course_page_refind_v1, and most have no page_text_v1",
+   "kind": "engine",
+   "where": "security.course_page_refind_v1 (ents scope)",
+   "rows_affected": null
+  }
+ ],
+ "next_year_recipe": "Set all.course_page_preference to the mapping course-page address (done, rule 207); then Layer 4 for shared-CRICOS courses."
+}
