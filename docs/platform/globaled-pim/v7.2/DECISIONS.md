@@ -81,7 +81,7 @@
 | D72 | 6 Dec 22:44 | Controller and Stage 6 | Scheduled switch-on: a dispatcher step switches on every module whose latest version passed, logged and reversible; more than 5% invalid writes rolls it back. | Live (autoswitch every minute) | Controller |
 | D73 | 6 Dec 23:20 | Reading | Quote-verified AI reader: a pinned model reads stored pages; a value is admitted only where code proves its quote is verbatim on the page and every proof rule holds. | Approved; model qualification not yet recorded | Reader |
 | D74 | 6 Dec 23:55 | Mapping and admission | Row-level admission: every row proven under D57 is admitted on its own, blanks only, with receipts; failing rows get a typed hold. | Live (every 2 minutes) | Admission |
-| D75 | 7 Dec | Not recorded | No wording for D75 was found in the admin repository or the project records (CURRENT-STATE lists it as not recorded). | Gap in the record: to be recovered from the Platform Admin | — |
+| D75 | 6–7 Dec (about midnight) | Void | No wording exists in either repository, the project documents, the relays, the logged events or past chats; the only trace is a 7 Dec 00:02 plan noting "D71 to D75 not recorded". The Platform Admin does not recall it (9 Dec 19:47). Recorded as a void number; it is never reused. | Void (COORD, 9 Dec 20:15) | — |
 | D76 | 7 Dec | Evidence and identity | La Trobe courses bind by exact unique title and level, as La Trobe prints only its provider code. | Folded into D77 | Identity rules |
 | D77 | 7 Dec 11:04 | Evidence and identity | Identity strategies per adapter, tried in order: code on page, schedule row code, official link, URL slug, exact title and level, register crosswalk; never a partial title. | In force; matching order restated by GOLD2 | Identity rules |
 | D78 | 7 Dec 11:04 | Fees | Derived fees: every published basis (per semester, credit, programme) converted to an annual fee, with each input quoted. | Superseded 8 Dec: a fee period is never converted (GOLD band and standing rules); fees are kept as printed (PR plan EA-05) | Fees |
@@ -104,6 +104,7 @@
 | 9 Dec f | 9 Dec 15:30 | Fetching | Capture discipline: stored copy first; no whole-site crawl of a host crawled in the last 30 days; single named pages; link a page to its course by CRICOS before re-capturing it. Remove the unlinked golden specimens and resume the check. | In force (COORD-20261209-018); check resumed | Fetch path |
 | 9 Dec g | 9 Dec 17:45 | Delivery and evidence | PR plan consolidated to one PR per wave; PR-A (admission and closure), PR-B (untethering), PR-C (self-sustaining) and PR-D (UI) approved by name. A university's own fee list printing a course with a year's fee is good evidence of that year's international offering; record it and cite the list as the source, no Layer 4. | In force; CSU 117253G, 117250K, 107739A restored | Delivery; Admission |
 | 9 Dec h | 9 Dec 18:09 to 18:37 | Delivery | All waves built tonight in parallel by agents with 20-minute check-ins; data gaps worked in parallel; no gate may stop expansion to all Australian universities and fields; controller and validator must not repeat the same rows. From 23:00 COORD takes executive decisions within v7.2 (charter exceptions still held for the Platform Admin). | In force for the night of 9 to 10 Dec | Delivery |
+| 9 Dec i | 9 Dec 19:28 to 19:47 | Settings and data | Approved in chat: the four expansion gates (entry.providers +27, entry.course_read_providers +20 universities, Firecrawl Australian minimum 1, divinity and theology no longer excluded, scholarship minimum 1); university colleges included as Firecrawl targets; English admitted without a reporting-year proof (english.year_sources not_required); per-period fee ranges set from admitted data; the 20 not-offered Layer 4 items decided by COORD on the Platform Admin's behalf through the governed hold (never under his identity); **consumer API change approved: website_v2_course identifier lookup made fast with identical results** (Pilot #2165). | Applied (settings logged as setting_change; rule rows 164; G3 change merges after PR-D) | Settings; Admission; G3 |
 
 ## Coordination rulings
 
@@ -207,7 +208,6 @@
 |---|---|---|---|
 | L4-NO | Layer 4 | 20 courses raised as not offered, each with the university's own evidence (Federation 2, VU 14, VU Sydney/Brisbane 3, CSU 1) | Approve where the evidence shows the course is gone; the courses leave the test set |
 | CQU-9 | Sources | Add the 9 CQU handbook pages (CC52, CC46, CC35, CV81, CL83, CC67, CM36, CM34, CM83) as the courses' own pages | Add them; the entry reader then reads them into Layer 4 |
-| D75 | Record | D75 has no recorded wording | Restate it so the register is complete |
 | CARD-10 | Self-improvement | Lesson rules (137 candidates) and AI improvement proposals (40) | Decision card 10 Dec 08:00 |
 | PURGE | Retention | Evidence purge paste file | Week of 14 Dec, as decided |
 
