@@ -2,6 +2,10 @@
 
 Newest first. Times AEDT.
 
+## 10 Dec 2026
+
+- 06:40 — Reader fix built (approved by name 06:00): space-separated fee amounts and `amount_unparsed`; a university's own course data address as `page_view` `data_path` (migrations 20261214090000 and 090100, numbered above the parallel gold1-fix PR). See READER-FIX-SPACE-AMOUNTS-DATA-PATH.md.
+
 ## 9 Dec 2026
 
 - 20:15 — G3 approved speed change built (Pilot #2165): website_v2_course identifier lookup as a union of indexed lookups, 0 differences on 200 live identifiers, about 1.15 s → 8 ms; baseline re-taken in the migration. PR-A: A7 executor cast fixed; all 11 migrations pass alone against live. Expansion agent finished: fees 23, intakes 44, English 1, entry 0, scholarships 1 universities on; blockers B1, B2, B4 added to PR-C (C7 to C9); entry tables read on demand (scheduled readers stay off, D82). D75 recorded void.

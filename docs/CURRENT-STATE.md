@@ -9901,3 +9901,9 @@ Rehearsal (rolled back) 48003431616: default_timezone Australia/Melbourne; VU 08
 - **Deploy:** merged and deployed by Deploy on merge 48276780937. Files 20261214030000 to 030500 applied, history md5s matching.
 - **Read back live:** 7 keys, the nine edited functions, 2 country templates, 6 `country.*` settings and the `provider_site_fingerprint_tg` trigger are in place. C7 wrote 166 park release receipts; 11 requalify parks remain open under build ab1854077cc9.
 - **Still with COORD:** the global rule rows for PR-B (21 keys) and PR-C (7 keys) were unset at read-back. With no rows, those readers hold rather than write.
+
+10 December 2026 06:45 AEDT, COORD build agent: reader fix in release (approved by name by the Platform Admin, 10 Dec 2026 06:00 AEDT: "Reader: space-separated fee amounts and a university's own course data address").
+- **Pilot branch `coord/reader-space-amounts-data-path`:** migrations `20261214090000` (fee amount forms accept a space, no-break space or narrow no-break space between thousands) and `20261214090100` (`page_view` `data_path`: `security.page_view_data_path_rx_v1`, `security.d74_same_course_page_v2`; v1 keeps its name and returns v2's answer, so its callers are not edited; `uni_adapter_mapping_check_v1` accepts the type). Numbered above the parallel gold1-fix pull request (#2167, `20261214080000` to `080500`). Reader `ondemand.ts`: `feeAmount`, `fee_status` `amount_unparsed`, data address as the international view. Rolled-back rehearsals passed.
+- **Live head at build:** `20261214040500`. Nothing written to configuration or data; each university's `data_path` mapping version is COORD's.
+- **Reader container:** the fields reader reaches the container on its next Cloudflare reader deploy (hand-started); the edge engine gets it from Deploy on merge.
+- Design: `docs/platform/globaled-pim/v7.2/READER-FIX-SPACE-AMOUNTS-DATA-PATH.md`.

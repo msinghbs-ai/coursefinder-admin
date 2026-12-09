@@ -22,6 +22,7 @@
 | 16 | 9 Dec 21:01 | PR-C merged; its 7 rule values set 21:20 (site fingerprints, English observation wording and table headers, scholarship amounts) | All universities | 0 yet | — |
 | 17 | 9 Dec 21:12 | 300 "not in the university's own 2027 list" closures reopened (of Flinders' 186: 23 held a 2026 international fee, 5 a 2027 intake) | 300 courses | Re-read after the reader fix | Fee-list reader fix (row 18) |
 | 18 | building | One general fee-list reader fix: year and period words from rules, amount in range, stored PDF chosen by type, own course codes, database apply timeout fixed at source, failing rows skipped not fatal, automatic re-try after a rule change | 13 fee lists, 1,344 courses; VU and UOW about 285 | — | PR due about 22:15 |
+| 19 | building | Reader fix (approved by name 10 Dec 06:00): fee amounts printed with a space or no-break space are read and proven (`amount_unparsed` when no form reads one); a university's own course data address binds to its course when its mapping declares `page_view` `data_path` | All universities (configuration per university; first: the one whose course pages are drawn in the browser) | 0 yet | Merge and deploy; then the university's mapping version (COORD) |
 
 Measure: `pipeline.d74_row_dispositions` (reason ADMITTED) by field and provider since each change; `catalogue.course_fees` created since; `pipeline.course_offering_holds`; `pipeline.enrichment_flags`.
 
