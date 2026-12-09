@@ -4016,3 +4016,9 @@ The reader build deploys only after COORD confirms. Nothing is added to the cons
 - **Built and rehearsed (rolled back):** B1 (fee-schedule-etl v0.9.15: own-site check, English tables as registration rows, amount cells, range and excluded titles from fees rules), B2 (fee amount forms), B3 (English band groups), B4 (Layer 4 field map) and B7 (English test vocabulary in the D74 English readers). 21 rule keys are registered without values; COORD sets today's values as global rows.
 - **Guard specs:** cf-247-prb-rule-keys, -prb-b1 to -prb-b4 and -prb-b7 (14 tests). Specs d162, s1396, s1608 and s1613 now assert the rule values.
 - **B5 to B7 inventory:** nothing on the D74 path beyond PR-A A5 and B7. coverage-sweep (146 / 36 / 136 words) and the fee-schedule-etl table parsers are recorded for COORD to schedule.
+
+9 December 2026 18:40 AEDT, S2-Build, PR-C self-sustaining (COORD-20261209-020 and -023; PR-C approved by name by the Platform Admin 9 Dec 17:45). Pilot branch `s2-build-pr-c-self-sustaining`. Detail: `docs/platform/globaled-pim/v7.2/PR-C-SELF-SUSTAINING.md`.
+- **C2 built and rehearsed (rolled back):** migration `20261214030000`. Both whole-site crawl routes refuse HELD:CRAWL_COOLDOWN inside `firecrawl.central_refresh_days` (30). Whole-site crawls only; 0 turns the check off. Guard `cf-247-prc-c2-crawl-cooldown-contract`.
+- **C1 built and rehearsed (rolled back):** migration `20261214030100`. Per-provider site fingerprints (`pipeline.provider_site_fingerprints`), recorded by trigger from verified script reads of own pages; markers as reader rules; the recipe trial matches by provider fingerprint; `page_site_fingerprint_v1` retiring. Guard `cf-247-prc-c1-site-fingerprints-contract`.
+- **C3 and C4:** design sent to COORD (country runs, `country.chain` and `country.rollover` templates); building starts on COORD's answer.
+- **PR-B:** Pilot #2161 open, unlabelled until PR-A merges and COORD's rule rows are set.
