@@ -1,88 +1,89 @@
-# v7.2 pull request plan
+# v7.2 pull request plan (consolidated)
 
-**Last updated:** 9 Dec 2026 17:10 AEDT · Kept by COORD. Every item below is UI or generic engine work (Rule 0 item 1). **No branch is opened until the Platform Admin approves that item by name.** Everything about a university, course or field is configuration and is not in this plan (see "Not a pull request" below).
+**Last updated:** 9 Dec 2026 17:55 AEDT · Kept by COORD. Every PR here is UI or generic engine work (Rule 0 item 1). **PR-A, PR-B, PR-C and PR-D were approved by name by the Platform Admin on 9 Dec 2026 at 17:45 AEDT** (consolidated from the 24-item plan of 17:10 at his direction: one PR per wave). PR-E waits for Website v3 go-live.
 
 ## Summary
 
-| Wave | Purpose | PRs | Approved by name |
-|---|---|---|---|
-| A. Admission | Close the missing flow steps that stop values reaching the catalogue (and the test set) | 8 | 1 (EA-01) |
-| B. Untethering | Move catalogue values out of engine code (Rule 0 items 5 and 7; mandate 8 Dec 21:39) | 7 | 0 |
-| C. Self-sustaining | The v7.2 controls still missing or partial that need engine work | 4 firm, 2 conditional, 2 deferred | 0 |
-| UI | Screens | 5 | 3 (UI-01 to UI-03) |
-| **Total** | | **24 firm** (up to 28) | **4** |
-
-To bring v7.2 to "every mechanism and control live", **24 pull requests** are needed, plus up to 2 more if two checks show engine faults, and 2 more after Website v3 goes live (service levels and the change feed, deferred by the Platform Admin on 9 Dec). The test set depends on only three of them: EA-01, EA-02 and EA-03. The rest of the test set is configuration and Layer 4 decisions.
-
-## How every PR runs (unchanged rules)
-
-1. Approved by name → admin record first (design note, test register, CURRENT-STATE) → Pilot branch.
-2. Guard spec named in the PR (`// Guards:`); G1 to G4, s42 housekeeping (`Replaces:` / `Retires:`), migration pre-flight, rolled-back rehearsal, `live-dry-run` label, then `automerge`. Admin PR merged before the Pilot PR.
-3. **No catalogue value in code or a migration.** An untethering PR registers its rule key, and the lane sets today's values as rule rows through `security.reader_rule_set_v1` *before* the code that reads them deploys. Where a rule row is missing, the reader writes nothing (a gap), never a built-in default.
-4. One PR at a time per migration range; the change goes live on deploy (Immediate Live Activation), and COORD reads it back on the live system before the next one.
-5. UI PRs regenerate `docs/UI-MAP.md` and the screen help in the same change.
-
-## Wave A — admission (engine)
-
-| ID | What it does | Closes | Why it is engine, not configuration | Unblocks | Status |
+| PR | Wave | Items | Approved | Builder | Order |
 |---|---|---|---|---|---|
-| EA-01 | Entry reader reads plain sentence blocks under the page's own entry heading, as an AER v2 heading-section layout. The heading words are per-university rule rows | Flow step G2; platform item P1 | No reader route reads a plain block today; AER v1 is frozen, so it is a new v2 layout | Test set academic (VU, Federation, CSU and others); every university with sentence-style entry | **Approved 9 Dec 15:05**; next to build |
-| EA-02 | Course-scoped page re-find: bind a course's own page, proven by its CRICOS or own code, in place of a wrongly bound page; ambiguous cases go to Layer 4 | Flow step G1; P2 | Only a provider-wide re-find or a person's Add page exists | CQU (9 test courses, then the whole handbook); any university with wrong bound pages | Needs approval |
-| EA-03 | Table layout block for header-less PDF tables (AER v2 table layout as rule rows) | Mandate item 5; CQU Nepal "no rule key" | No rule key can describe a table with no header row | CQU Nepal (25 courses); other country tables printed without headers | Needs approval |
-| EA-04 | D74 year proof reads the year source the mapping names (`year_context`) | P3 | The D74 proof rule is engine code | ANU, Deakin and others refused with TARGET_YEAR_UNPROVED | Needs approval |
-| EA-05 | Fees kept as printed: per semester, per session, per course stored with their own basis and period, no conversion. New columns beside v2 (G3 unchanged); Website v3 reads the basis | P4; retires D78 conversion | D74 stores every fee as annual | VU, UOW, short courses; UI-01 depends on it | Needs approval |
-| EA-06 | D74 intake candidates judged per job (not only the newest per provider); an approved calendar proposal must carry its decision row; week-grid calendars recorded | P5, P6 | D74 queue order and calendar recording are engine code | Flinders, CDU and others with refused intakes | Needs approval |
-| EA-07 | New writer domains: closing date and duration (reader output plus a D74 domain); delivery and campus writers confirmed, added here if missing | Flow step G4; P10 | No governed writer exists for these fields | 24 feedback items on duration; closing dates already read | Needs approval |
-| EA-08 | C23 acceptance receipt recorded for D74 admissions | Alignment A6, F3 | Receipts are written by the admission machinery | v7.2 acceptance (C23) | Needs approval |
+| **PR-A** | Admission and closure | 10 | **Yes, 9 Dec 17:45** | COORD (entry reader started under the 15:05 approval) with S2-Build | 1 |
+| **PR-B** | Untethering catalogue values from engine code | 7 | **Yes, 9 Dec 17:45** | S2-Build | 2 |
+| **PR-C** | Self-sustaining controls | 4 (+2 if checks find faults) | **Yes, 9 Dec 17:45** | S2-Build / S2-Dev-C | 3 |
+| **PR-D** | UI (Portal and Admin) | 6 | **Yes, 9 Dec 17:45** | S1-Admin-UI and S1-Portal | Alongside; the fee-period item after PR-A |
+| PR-E | Service levels and change feed | 2 | After Website v3 go-live (Platform Admin, 9 Dec) | — | Later |
 
-## Wave B — untethering catalogue values from engine code
+Four pull requests finish v7.2 now; a fifth follows Website v3 go-live.
 
-Evidence (Pilot main, 9 Dec 16:55): `fee-schedule-etl` holds two UQ schedule addresses and a list of six university hosts; term and period words appear in 14 reader files; fee period phrases in 10; English test vocabulary in 20; entry heading words in 2. Each move is seeded with today's values as rule rows, so nothing changes on the day it merges.
+**Trade-off of consolidating:** each PR is larger, so it is reviewed and rolled back as one piece, and one failing check holds the whole PR. To keep that safe, each item inside carries its own guard spec, the rehearsal runs the whole migration set, and COORD reads every item back on the live system after deploy.
 
-| ID | What moves | Files (main, 9 Dec) | Status |
+## How every PR runs
+
+1. Admin record first (design note, test register, CURRENT-STATE, this file), then the Pilot branch.
+2. One guard spec per item (`// Guards:`); G1 to G4, s42 housekeeping (`Replaces:` / `Retires:`), migration pre-flight, rolled-back rehearsal, `live-dry-run`, `automerge`. Admin PR merged before the Pilot PR.
+3. **No catalogue value in code or a migration.** New rule keys are registered by the PR; today's values are set as rule rows through `security.reader_rule_set_v1` before the code that reads them deploys. A missing rule row means no value (a gap), never a built-in default.
+4. Live on deploy (Immediate Live Activation); COORD reads each item back on the live system.
+5. PR-D regenerates `docs/UI-MAP.md` and the screen help in the same change.
+
+## PR-A — admission and closure
+
+| # | Item | Closes | Effect on the test set |
 |---|---|---|---|
-| EB-01 | Fee schedule sources: hardcoded schedule addresses and host list into fee schedule registrations and adapter sources | `fee-schedule-etl/index.ts` | Needs approval |
-| EB-02 | Fee amount block (cents printed with a trailing zero, read the same everywhere) | fee readers and D74 fee proof (held #2154, #2156) | Needs approval |
-| EB-03 | English band-group block ("6.5 in Reading & Writing and 7.5 in Speaking & Listening") | English readers (held #2153) | Needs approval |
-| EB-04 | Layer 4 field map as a block table | Layer 4 machinery | Needs approval |
-| EB-05 | Term and period vocabulary (Trimester, Semester, Study Period, Teaching Period…) into reader rules | 14 reader files | Needs approval; scope fixed by the inventory |
-| EB-06 | Fee period phrases (per annum, per semester, per session…) into reader rules | 10 files | Needs approval; scope fixed by the inventory |
-| EB-07 | English test vocabulary where it is catalogue-specific (generic test names may stay as domain words; the inventory decides) | 20 files | Needs approval; may shrink or merge after the inventory |
+| A1 | Entry reader reads plain sentence blocks under the page's own entry heading (AER v2 heading-section layout; heading words are per-university rule rows) | G2, P1 | Academic entry at VU, Federation, CSU |
+| A2 | Course-scoped page re-find: bind the course's own page proven by CRICOS or own code; ambiguous to Layer 4 | G1, P2 | CQU (9 bound to the wrong page), and 67 test courses with no linked page |
+| A3 | Table layout block for header-less PDF tables | CQU Nepal | Nepal at CQU (25) |
+| A4 | D74 year proof reads the mapping's year source | P3 | ANU, Deakin (platform) |
+| A5 | Fees kept as printed (per semester, session or course, with basis and period; no conversion), new columns beside v2 | G5, P4; retires D78, C44 | VU's 2027 list (held only for this) |
+| A6 | D74 intake candidates per job; calendar decision rows; week-grid calendars | P5, P6 | Intakes at Flinders, CDU (platform) |
+| A7 | Writer domains for closing date and duration | G4, P10 | Closing dates already read at VU |
+| A8 | C23 receipts for D74 admissions | A6, F3 | Acceptance |
+| A9 | **Fee lists applied for every university with an active registration.** The governed fee-list step only opens work for four providers written into engine code (`security.brain_fee_schedule_cohort_v1`: Edith Cowan, SAE, Excelsia, ACAP). It becomes configuration: every provider with an active registration whose courses lack the reporting year's fee | Rule 0 items 5 and 7; the main fee gap | CQU and CSU 2027 lists (activated 9 Dec 17:40), Federation, then VU after A5 |
+| A10 | **Closure: one outcome for every course and field.** Fees join the absence record; new outcome "not in the university's own list for the year" (shown as "2027 fee not yet published", with last year's fee labelled with its year); a course missing from both the university's year list and its course finder raises a Layer 4 not-offered item; an online-only course is recorded not for international students from its own page. A daily closure step on the dispatcher, so no in-scope course stays blank without a recorded reason | User request 9 Dec 16:50 | Every test course ends with an outcome per field |
 
-The inventory itself is an admin document (no PR): COORD writes it to this folder before EB-05 to EB-07 are put for approval. EB-05 to EB-07 could be merged into one PR if the Platform Admin prefers fewer, larger reviews.
+## PR-B — untethering
 
-## Wave C — self-sustaining controls
-
-| ID | What it does | Closes | Status |
-|---|---|---|---|
-| EC-01 | Site fingerprints captured, so recipes can be reused across universities on the same site software | C4; P7 | Needs approval |
-| EC-02 | Crawl cooldown check driven by a setting (no whole-site crawl of a host crawled within the window) | P9 (working rule in place since 15:30) | Offered; needs approval |
-| EC-03 | Country chain as template rows: country pack → Layer 1 → providers → university workflows; New Zealand pilot then runs as configuration | D1; PA-016 | Needs approval |
-| EC-04 | Yearly rollover runbook as stage kinds the controller runs | D6; PA-017 | Needs approval |
-| EC-05 | *Conditional:* drift check compares intakes as well as fees, only if the canary cannot already do so (COORD checks first; if it can, intakes golden pages are configuration) | B2 | Check first |
-| EC-06 | *Conditional:* hold reasons to rule candidates, only if the stall since 6 Dec is an engine fault (COORD checks the input first) | C2 | Check first |
-| EC-07 | *Deferred:* consumer and data service levels with error-budget gates | E5; PA-019 | After Website v3 go-live |
-| EC-08 | *Deferred:* change feed for consumers from refresh revisions | E6; PA-018 | After Website v3 go-live |
-
-## UI
-
-| ID | What it does | Status |
+| # | Item | Files (main, 9 Dec) |
 |---|---|---|
-| UI-01 | Fee shown with its printed period ("AUD per semester") in Portal and Admin | **Approved 9 Dec**; after EA-05 |
-| UI-02 | 2026 scholarships shown with their year | **Approved 9 Dec** |
-| UI-03 | Fee year on Portal search cards | **Approved 9 Dec** |
-| UI-04 | Admin clean-up: remove the 16 retiring screen parts, the buttons that start engine work, and the 39 old redirects (flow 4.0 §5 steps 1 to 3) | Needs approval (S1-Admin-UI) |
-| UI-05 | One home for configuration in the new Admin: Universities & mappings, Rules, Sources & editions, Routes & builds (read only), Jobs, Workflow, Layer 4 (flow 4.0 §5 step 4) | Needs approval; may be split per screen |
+| B1 | Fee schedule sources out of `fee-schedule-etl` (two UQ addresses, six university hosts) into registrations | 1 |
+| B2 | Fee amount block (cents) | fee readers, D74 fee proof (was #2154, #2156) |
+| B3 | English band-group block | English readers (was #2153) |
+| B4 | Layer 4 field map as a block table | Layer 4 machinery |
+| B5 | Term and period vocabulary into reader rules | 14 |
+| B6 | Fee period phrases into reader rules | 10 |
+| B7 | Catalogue-specific English test vocabulary into reader rules | up to 20 |
 
-## Recommended order
+COORD writes the inventory (admin document) before B5 to B7 are built; it fixes their exact scope.
 
-1. **EA-01** (approved), then **EA-02** and **EA-03**: these three plus configuration close most of the test set.
-2. EA-04 to EA-08: every university's fees, intakes and acceptance.
-3. UI-02, UI-03 now (independent); UI-01 after EA-05.
-4. EB-01 to EB-04, then the inventory, then EB-05 to EB-07.
-5. EC-01 to EC-04, with the two checks for EC-05 and EC-06; UI-04 and UI-05.
-6. EC-07 and EC-08 after Website v3 go-live.
+## PR-C — self-sustaining
 
-## Not a pull request (configuration, decisions or paste files)
+| # | Item | Closes |
+|---|---|---|
+| C1 | Site fingerprints for recipe reuse | C4, P7 |
+| C2 | Crawl cooldown check from a setting | P9 |
+| C3 | Country chain as template rows (then the New Zealand pilot as configuration) | D1, PA-016 |
+| C4 | Yearly rollover runbook as stage kinds | D6, PA-017 |
+| C5 | *Only if the check finds the canary cannot compare intakes:* drift check for intakes | B2 |
+| C6 | *Only if the check finds an engine fault:* hold reasons to rule candidates (stalled since 6 Dec) | C2 |
 
-Adapters for the 7 universities without one; intakes golden pages (if EC-05 is not needed); monitor subscriptions (D3); the first run of the link and year-rollover check (D4); reader rule rows for every university; India and Nepal country tables from each university's own pages; English level tables; Layer 4 decisions (19 not offered); the 9 CQU Add page actions; the lesson-rule and AI-proposal decision card (10 Dec 08:00); the evidence purge and legacy retirement paste files.
+## PR-D — UI
+
+| # | Item |
+|---|---|
+| D1 | Fee shown with its printed period ("AUD per semester"), after PR-A item A5 |
+| D2 | 2026 scholarships shown with their year |
+| D3 | Fee year on Portal search cards |
+| D4 | Admin clean-up: 16 retiring screen parts, engine-start buttons, 39 old redirects |
+| D5 | One home for configuration in the new Admin |
+| D6 | Closure outcomes shown on Portal and Admin: "2027 fee not yet published", "not offered", "not for international students", each with its source document |
+
+## PR-E — after Website v3 go-live
+
+Service and data service levels with error-budget gates (E5, PA-019); change feed for consumers (E6, PA-018).
+
+## Not a pull request
+
+Configuration, Layer 4 decisions and paste files: adapters for the 7 universities without one; reader rule rows; fee list registrations and activations; India and Nepal tables from each university's own pages; English level tables; the 9 CQU Add page actions; Layer 4 decisions (20 not offered); the lesson-rule and AI-proposal decision card (10 Dec 08:00); the evidence purge and legacy retirement paste files.
+
+## History
+
+- 9 Dec 17:10 — first plan: 24 PRs (8 admission, 7 untethering, 4 self-sustaining, 5 UI), 4 approved individually (entry reader; three UI items).
+- 9 Dec 17:45 — consolidated to one PR per wave at the Platform Admin's direction; PR-A to PR-D approved by name. Two items added to PR-A from the fee diagnosis (A9, A10) and one to PR-D (D6).
