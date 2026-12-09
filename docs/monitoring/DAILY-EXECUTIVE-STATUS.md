@@ -5,6 +5,51 @@
 
 **Report date:** 25 Nov 2026 08:22 AEDT. **Live read:** 2026-11-25 08:10 (Melbourne).
 
+
+## Report 10 Dec 2026, 08:00 AEDT (COORD, live read 08:00)
+
+**Australian universities and colleges (53 providers, 12,076 active courses):**
+
+| Field | Courses with a value | Share |
+|---|---|---|
+| 2027 international fee | 5,738 | 48% |
+| Dated 2027 intake | 5,787 | 48% |
+| Entry requirements | 5,539 | 46% |
+
+**Admission since restart at 06:00:** 257 batches, 4,829 rows judged, 46 values written. Most refusals are "already filled" (the data is already held). The rest are page binding, an incomplete IELTS block, an unproven fee basis, and a missing approved calendar.
+
+**Engine:**
+- Reader fix #2168 is live (06:38). It reads space-separated amounts and the `data_path` page view.
+- Stall fix #2167 is live (07:00). The job pick takes 0.26 s and 0.55 s, down from 12 to 38 s, and ticks that time out with work waiting now raise an alert.
+- The reader container is redeployed: build e1c82dd4819e (confirmation 10) at 06:58, and build 45a0b7eabcb9 (confirmation 11) at 07:18.
+- The look-back is back to 7 days.
+- Hourly alert delivery is live from 06:43. The first receipt was confirmed at 07:44.
+
+**La Trobe** (from 23:00 to 08:00): fee 146 → 149; dated intake 16 → 16; entry 50. Reader v16 reads La Trobe's own course data address. Intakes wait on the recorder date form "1-Mar" (engine PR "v7.2 close").
+
+**Approved today (Platform Admin 07:52): PR "v7.2 close: reader gaps and self-recovery".** It is being built and covers:
+- calendar date forms;
+- re-capture by the declared route;
+- bare amounts in fee lists;
+- the $0 JSON read;
+- a country scope for rules;
+- the annual basis from the period quote;
+- the right stored copy;
+- declared clicks in captures.
+
+**Readers for every AU university:** nine configuration agents follow UniFinder (v7.2 flow page), one university at a time each, settings only.
+
+**S2:** design-first for the remaining v7.2 items: C23 receipts, entry blocks and tables, the closing-date writer, English, golden pages, maintenance and learning, and the consumers.
+
+**Decisions taken 05:51 to 07:52:**
+- restart admission;
+- CDU and RMIT calendars (D85, year from the page title);
+- the USyd fee source;
+- the Torrens host grant, to be made by the Platform Admin;
+- both engine PRs;
+- ATAR stays in the global rule until the country scope is live;
+- the old Work queue alerts task (not found).
+
 ## 1. Queue burndown by lane
 
 Counts are rows in the queue file (1,886 providers). Velocity is the change in `DONE` since the previous digest.
