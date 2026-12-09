@@ -102,6 +102,7 @@
 | Rule 0.8 | 9 Dec 14:05 | Rules | One admittance flow for every case: stored own page, the reader its settings name, GOLD2 match, validator, one recorded outcome (admitted, held, absent, not offered via Layer 4, not for international). Registers only mirror. | In force; both repositories | Rules |
 | 9 Dec e | 9 Dec 15:05 | Engine | Approved by name: the entry reader PR for plain sentence blocks. Also: release the 4 false golden-page holds and pause the check; raise Layer 4 items for earlier 'no longer offered' closures. | PR approved, not yet built; holds released | Admission |
 | 9 Dec f | 9 Dec 15:30 | Fetching | Capture discipline: stored copy first; no whole-site crawl of a host crawled in the last 30 days; single named pages; link a page to its course by CRICOS before re-capturing it. Remove the unlinked golden specimens and resume the check. | In force (COORD-20261209-018); check resumed | Fetch path |
+| 9 Dec g | 9 Dec 17:45 | Delivery and evidence | PR plan consolidated to one PR per wave; PR-A (admission and closure), PR-B (untethering), PR-C (self-sustaining) and PR-D (UI) approved by name. A university's own fee list printing a course with a year's fee is good evidence of that year's international offering; record it and cite the list as the source, no Layer 4. | In force; CSU 117253G, 117250K, 107739A restored | Delivery; Admission |
 
 ## Coordination rulings
 
@@ -203,9 +204,8 @@
 
 | # | Area | Item | Recommended |
 |---|---|---|---|
-| L4-NO | Layer 4 | 19 courses raised as not offered, each with the university's own evidence (Federation 2, VU 14, VU Sydney/Brisbane 3) | Approve where the evidence shows the course is gone; the courses leave the test set |
+| L4-NO | Layer 4 | 20 courses raised as not offered, each with the university's own evidence (Federation 2, VU 14, VU Sydney/Brisbane 3, CSU 1) | Approve where the evidence shows the course is gone; the courses leave the test set |
 | CQU-9 | Sources | Add the 9 CQU handbook pages (CC52, CC46, CC35, CV81, CL83, CC67, CM36, CM34, CM83) as the courses' own pages | Add them; the entry reader then reads them into Layer 4 |
-| PR-NAMES | Engine and UI | Approve the PR plan items by name (20 not yet approved; see the PR plan band) | Approve wave 1 (admission) first |
 | D75 | Record | D75 has no recorded wording | Restate it so the register is complete |
 | CARD-10 | Self-improvement | Lesson rules (137 candidates) and AI improvement proposals (40) | Decision card 10 Dec 08:00 |
 | PURGE | Retention | Evidence purge paste file | Week of 14 Dec, as decided |
