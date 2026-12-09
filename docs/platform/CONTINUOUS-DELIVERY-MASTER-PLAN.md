@@ -2031,3 +2031,4 @@ Read-back before release: 224 native official-link receipts in seven days, with 
 - 9 Dec 2026 19:40 AEDT, S2-Build: PR-A items (COORD-20261209-022) on `s2-build-pr-a-fees`: A9 fee-list cohort from registrations (20261214004000) and A11 D74 skips unchanged rows (20261214005000) built and rehearsed; A5 and A3 wait on COORD. PR-B (B1 to B4) follows PR-A.
 - 9 Dec 2026 18:35 AEDT, S2-Build: PR-B (untethering) B1 to B4 and B7 built and rehearsed on `s2-build-pr-b-untethering`; 21 rule keys without values (COORD sets today's values); PR-C starts next. PR-A A9 and A11 handed to COORD.
 - 9 Dec 2026 18:40 AEDT, S2-Build: PR-C C1 and C2 built and rehearsed on `s2-build-pr-c-self-sustaining`; C3 and C4 await COORD's answers; PR-B is Pilot #2161 (unlabelled until PR-A merges).
+- 9 Dec 2026 19:20 AEDT, S2-Build: PR-C complete (C1 to C4) on Pilot #2162, unlabelled until PR-A and PR-B merge; PR-B #2161 waits on PR-A #2163 and COORD's rule rows.
