@@ -4,6 +4,7 @@ Newest first. Times AEDT.
 
 ## 10 Dec 2026
 
+- 07:05 — gold1-fix engine live (Pilot #2167, migrations `20261214100000` to `100500`): bodies read back by md5; live pick 0.26 s (intakes) and 0.55 s (fees and English) at 10 jobs; `aer.minimum_patterns` and `aer.grade_scale_patterns` set (general wording). COORD: look-back to 7 days and reader container redeploy.
 - 06:40 — Reader fix built (approved by name 06:00): space-separated fee amounts and `amount_unparsed`; a university's own course data address as `page_view` `data_path` (migrations 20261214090000 and 090100, numbered above the parallel gold1-fix PR). See READER-FIX-SPACE-AMOUNTS-DATA-PATH.md.
 - 06:40 — gold1-fix engine pull request (Pilot #2167, approved by name 9 Dec about 22:00, re-confirmed 06:15) finished and rehearsed: all six migrations pass rolled back (run 48385461622); picking D74 work takes 0.13 s (intakes) and 0.37 s (fees and English) against about 5 s before. D74 country scope moved from code to the setting `d74.countries` (Rule 0 item 7). Alert delivery checked: settings are on; the "Work queue alerts" scheduled task that collects alerts is not running (104 pending, none sent since 26 Nov). Record: [GOLD1-FIX-ENGINE.md](GOLD1-FIX-ENGINE.md).
 

@@ -1,6 +1,6 @@
 # gold1-fix engine: stop loops and silent stalls
 
-**Last updated:** 10 Dec 2026 06:50 AEDT · COORD helper (build), for COORD
+**Last updated:** 10 Dec 2026 07:10 AEDT · LIVE · COORD helper (build), for COORD
 **Approval:** Platform Admin, by name, 9 Dec 2026 about 22:00 AEDT ("gold1-fix engine: stop loops and silent stalls"); item 10 added on his instruction of 22:35 ("this is readers job fix with configuration and if in engine remove or retire it"); re-confirmed 10 Dec 2026 06:15 AEDT ("implement it straight away"). This is the one engine pull request D83 now allows; everything else in GOLD1-FIX stays configuration.
 **Pilot:** #2167, branch `coord/gold1-fix-engine-loops` · **Migrations:** `20261214100000` to `20261214100500` (renumbered from `100000`–`100500` because the reader fix, `090000` and `090100`, merged first; bodies unchanged) · **Guards:** `cf-247-gold1-fix-engine-loops-contract` (items 1 to 9), `cf-247-gold1-fix-aer-minimum-rules-contract` (item 10)
 
@@ -47,13 +47,22 @@ The values (general wording only) are in the Pilot pull request description and 
 - Earlier rehearsals of the same files: 48294005136 and 48295928075 (9 Dec).
 - Local: both guard specs, s32, s42, s57, s120, s980, s616 and 827 tests in the specs that read the changed code pass; `npm run build` passes; migration pre-flight passes above `20261214040500`.
 
+## Live (read back 10 Dec 2026 07:05 AEDT)
+
+- Pilot #2167 merged 07:00:45 AEDT (merge `45a0b7ea`); Deploy on merge and Deployed UAT (targeted) on the merge head passed. Live head `20261214100500`; the six history md5s equal the files (`ad89763b`, `f8b6c850`, `da420a7a`, `7c92b73e`, `d6e4e1aa`, `83188a9e`).
+- Every function the files write whole has a live `prosrc` md5 equal to its body in the file (21 of 21); `course_page_refind_v1` `eb7a1ac8` and `gap_decide_v1` `d30d035a` equal the migration's own read-back; the seven edited bodies carry their gold1-fix edits. Settings: `d74.countries` ["AU"], `brain.exception_alert_after_minutes` 60, `brain.exception_alert_batch` 200. G3 75/48 with no drift; active cron 21.
+- Live pick time at 10 jobs (the setting), look-back 1 day: `d74_intake_candidates_v1` **0.26 s**, `d74_field_candidates_v1` **0.55 s** (was 12 to 38 s).
+- First ticks after deploy: 14 judgements recorded (10 batched, 4 finished), no timed-out tick.
+- The two `aer.*` global rules were set at 07:05 with the general wording of the fixture (`reader_rule_set_v1`, rows 227 and 228; values byte-equal to `tests/fixtures/aer-minimum-rules.mjs`), so the coverage-sweep entry modes read minimums with the corrected patterns.
+- Still to do (COORD): `d74.intake_lookback_days` back to 7; redeploy the reader container (Cloudflare reader deploy) so it carries the new `entry-cells.ts` (the last deploy, 06:58, was before this merge); re-read the sources named in the Pilot pull request. The first brain notice runs with the brain tick at 07:39 AEDT.
+
 ## Alert delivery (checked, not changed)
 
 Platform alerts are written but not sent. 104 alerts wait in `pending` with no delivery attempt (oldest 1 Dec 06:10 AEDT); the last one sent was 26 Nov 22:59 AEDT. The settings are right (`alerts.delivery_enabled` on, `alerts.webhook_enabled` off) and job `platform-alerts` runs every 10 minutes. Nothing collects them: delivery is the Claude scheduled task "Work queue alerts" (`trig_01Eo7QrJXR24e774gNzLUvTi`, hourly at :59 UTC, RECOVERY-RUNBOOK section G), which was switched off at the end of November and was due to be switched on again after s1493 (1 Dec). It is not running: no pending alert has had a delivery attempt since then, and the task does not appear among the scheduled tasks this session can see. The Platform watchdog workflow fails at every run for the same reason. This is not a code fault: switching the scheduled task back on is the fix (the Platform Admin's account). The new brain notice also posts a relay to COORD, so stuck brain items reach COORD even while alert delivery is off.
 
 ## After merge
 
-1. Read back the live bodies (md5 of each changed function) and time the two pick functions live.
+1. Done: live bodies read back and pick times measured (above).
 2. COORD sets `d74.intake_lookback_days` back to 7.
-3. Set the two `aer.*` global rules, then redeploy the reader container.
+3. Done: the two `aer.*` global rules set. COORD redeploys the reader container.
 4. Re-read the sources named in the Pilot pull request so the corrected entry rows replace the wrong ones.
