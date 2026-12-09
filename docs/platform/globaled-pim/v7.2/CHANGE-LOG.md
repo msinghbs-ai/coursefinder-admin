@@ -4,6 +4,7 @@ Newest first. Times AEDT.
 
 ## 9 Dec 2026
 
+- 17:20 — PR plan written: 24 pull requests to finish v7.2 (8 admission, 7 untethering, 4 self-sustaining, 5 UI), plus 2 conditional and 2 after Website v3 go-live; 4 approved by name. Decision register added (D0 to D82, standing rules, C1 to C91). Flow page reviewed and published as version 4.3: Rule 0 and 9 Dec decisions added, register extended from D45, 13 closed decisions replaced by 6 open items, version history extended; D78 and C44 marked superseded (no fee-period conversion); D75 found unrecorded; D80 flagged for a GOLD2 check.
 - 16:45 — v7.2 implementation record created in this folder (alignment matrix, admittance flow, field register, test cases, platform-wide items). Alignment 22 live, 12 partial, 5 missing of 39. Test set 28 of 131.
 - 15:30 — Capture discipline (COORD-20261209-018): stored copy first; no whole-site crawl of a host crawled in the last 30 days; single named pages; link before re-capture.
 - 15:25 — Golden pages: 18 specimens repointed to course-linked stored pages (Monash, UQ, RMIT, UTas, CDU, Divinity); 7 removed (QUT 5, Divinity 2); drift check resumed (3 at a time).
