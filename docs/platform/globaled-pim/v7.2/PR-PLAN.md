@@ -87,3 +87,4 @@ Configuration, Layer 4 decisions and paste files: adapters for the 7 universitie
 
 - 9 Dec 17:10 — first plan: 24 PRs (8 admission, 7 untethering, 4 self-sustaining, 5 UI), 4 approved individually (entry reader; three UI items).
 - 9 Dec 17:45 — consolidated to one PR per wave at the Platform Admin's direction; PR-A to PR-D approved by name. Two items added to PR-A from the fee diagnosis (A9, A10) and one to PR-D (D6).
+- 9 Dec 19:40 — S2-Build (COORD-20261209-022): A9 and A11 built and rehearsed (rolled back) on `s2-build-pr-a-fees`; A5 waits on COORD decision 1 (v2 amount for per-period rows), A3 on the stored CQU Nepal table. Detail: `PR-A-S2-BUILD-ITEMS.md`.
