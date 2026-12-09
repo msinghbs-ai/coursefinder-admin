@@ -4042,3 +4042,8 @@ The reader build deploys only after COORD confirms. Nothing is added to the cons
 9 December 2026 20:58 AEDT, S2-Build: PR-B is live and PR-C is labelled (COORD-20261209-027).
 - **PR-B #2161:** merged at 20:43 and deployed. Read back live: migrations 20261214020000 to 020500 applied, 21 keys registered, and every edit in place (`d74_fee_proofs_v2`, `mapping_sample_row_rule_v2`, `svc_fee_schedule_apply_verified_v1`, the two named-block readers, `elr_det_quote_ok_v1`, `layer4_adapter_field_v1`, `reader_rule_set_v1`, plus the three new routes). fee-schedule-etl v0.9.16 is deployed with no host list and no English table map. The global rule rows are COORD's to set; none were set at read-back.
 - **PR-C #2162:** rebased on main (head 6882bdc), pre-flight passes above 20261214020500, and the 49 PR-B, PR-C and governance specs pass. Labelled `live-dry-run` and `automerge`. Its 9 keys were relayed to COORD.
+
+9 December 2026 21:05 AEDT, S2-Build: PR-C #2162 is live (COORD-20261209-027).
+- **Deploy:** merged and deployed by Deploy on merge 48276780937. Files 20261214030000 to 030500 applied, history md5s matching.
+- **Read back live:** 7 keys, the nine edited functions, 2 country templates, 6 `country.*` settings and the `provider_site_fingerprint_tg` trigger are in place. C7 wrote 166 park release receipts; 11 requalify parks remain open under build ab1854077cc9.
+- **Still with COORD:** the global rule rows for PR-B (21 keys) and PR-C (7 keys) were unset at read-back. With no rows, those readers hold rather than write.
