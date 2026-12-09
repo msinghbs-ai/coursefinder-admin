@@ -1,6 +1,6 @@
 # v7.2 pull request plan (consolidated)
 
-**Last updated:** 9 Dec 2026 17:55 AEDT · Kept by COORD. Every PR here is UI or generic engine work (Rule 0 item 1). **PR-A, PR-B, PR-C and PR-D were approved by name by the Platform Admin on 9 Dec 2026 at 17:45 AEDT** (consolidated from the 24-item plan of 17:10 at his direction: one PR per wave). PR-E waits for Website v3 go-live.
+**Last updated:** 9 Dec 2026 19:05 AEDT · Kept by COORD. Every PR here is UI or generic engine work (Rule 0 item 1). **PR-A, PR-B, PR-C and PR-D were approved by name by the Platform Admin on 9 Dec 2026 at 17:45 AEDT** (consolidated from the 24-item plan of 17:10 at his direction: one PR per wave). PR-E waits for Website v3 go-live.
 
 ## Summary
 
@@ -15,6 +15,17 @@
 Four pull requests finish v7.2 now; a fifth follows Website v3 go-live.
 
 **Trade-off of consolidating:** each PR is larger, so it is reviewed and rolled back as one piece, and one failing check holds the whole PR. To keep that safe, each item inside carries its own guard spec, the rehearsal runs the whole migration set, and COORD reads every item back on the live system after deploy.
+
+## Build status (night of 9 Dec)
+
+| PR | Branch | State |
+|---|---|---|
+| PR-A | Pilot `coord/pr-a-admission` (merged from `coord/pr-a-entry`, `coord/pr-a-fees`, `coord/pr-a-closure`) | All 12 items built (A1 to A12). 13 migrations 20261214010000 to 012300, pre-flight passes; 76 PR-A and governance specs pass on the combined branch; rolled-back rehearsals passed for the six fee-side migrations (run 48255307917). Pull request opened after this record. |
+| PR-B | `s2-build-pr-b-untethering` (S2-Build) | B1 to B4 and B7 built; rehearsing |
+| PR-C | `s2-build-pr-c-self-sustaining` (S2-Build) | Not started |
+| PR-D | `coord/pr-d-ui` (COORD agent) | D5, D6 pushed; in progress |
+
+PR-A items added tonight: A11 (D74 skips unchanged rows), A12 (reader reuses identical reads; validator tick paced). A10 is the gap controller on the completeness ledger (one next action per missing course field, never repeated until an input changes). Rule key for A1 is `aer.heading_sections` (text list of role=phrase pairs). Live effect of A3 needs a reader container deploy.
 
 ## How every PR runs
 
