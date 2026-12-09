@@ -103,6 +103,7 @@
 | 9 Dec e | 9 Dec 15:05 | Engine | Approved by name: the entry reader PR for plain sentence blocks. Also: release the 4 false golden-page holds and pause the check; raise Layer 4 items for earlier 'no longer offered' closures. | PR approved, not yet built; holds released | Admission |
 | 9 Dec f | 9 Dec 15:30 | Fetching | Capture discipline: stored copy first; no whole-site crawl of a host crawled in the last 30 days; single named pages; link a page to its course by CRICOS before re-capturing it. Remove the unlinked golden specimens and resume the check. | In force (COORD-20261209-018); check resumed | Fetch path |
 | 9 Dec g | 9 Dec 17:45 | Delivery and evidence | PR plan consolidated to one PR per wave; PR-A (admission and closure), PR-B (untethering), PR-C (self-sustaining) and PR-D (UI) approved by name. A university's own fee list printing a course with a year's fee is good evidence of that year's international offering; record it and cite the list as the source, no Layer 4. | In force; CSU 117253G, 117250K, 107739A restored | Delivery; Admission |
+| 9 Dec h | 9 Dec 18:09 to 18:37 | Delivery | All waves built tonight in parallel by agents with 20-minute check-ins; data gaps worked in parallel; no gate may stop expansion to all Australian universities and fields; controller and validator must not repeat the same rows. From 23:00 COORD takes executive decisions within v7.2 (charter exceptions still held for the Platform Admin). | In force for the night of 9 to 10 Dec | Delivery |
 
 ## Coordination rulings
 
