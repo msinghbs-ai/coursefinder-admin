@@ -22,6 +22,7 @@ The engine is built once (D61). Everything about a country, a university, a cour
 | [IMPACT-LEDGER.md](IMPACT-LEDGER.md) | Every change tonight with the records it has admitted since (live counts) and what still blocks it |
 | [DECISIONS.md](DECISIONS.md) | Every v7.2 decision and standing rule (D0 to D82, GOLD1, GOLD2, Rule 0 and its items 7 and 8, 9 Dec decisions), rulings C1 to C91, and what is open today |
 | [PLATFORM-WIDE-ITEMS.md](PLATFORM-WIDE-ITEMS.md) | Findings that affect every university, with their decision status (engine work needs the Platform Admin's approval by name) |
+| [READER-FIX-SPACE-AMOUNTS-DATA-PATH.md](READER-FIX-SPACE-AMOUNTS-DATA-PATH.md) | Reader fix approved by name 10 Dec 06:00: space-separated fee amounts (and `amount_unparsed`), and a university's own course data address (`page_view` `data_path`) |
 | [CHANGE-LOG.md](CHANGE-LOG.md) | Dated record of changes to controls, rules and test-case results |
 | [sql/test-set-measure.sql](sql/test-set-measure.sql) | The read-only query that measures the test set (run it to re-check any figure in TEST-CASES.md) |
 
