@@ -9892,3 +9892,7 @@ Rehearsal (rolled back) 48003431616: default_timezone Australia/Melbourne; VU 08
 - **Rebase:** fee-schedule-etl goes to v0.9.16 on top of PR-A's v0.9.15. B2 is re-pointed to `security.d74_fee_proofs_v2` (md5 d5f5330d; PR-A A5 moved the D74 fee proof there) and to the post-A5 `svc_fee_schedule_apply_verified_v1` (md5 cb96201c).
 - **Rehearsal:** all 6 files rehearsed rolled back, each alone (run 48270949948), and every notice read.
 - **Rule values:** COORD sets the global values of the 21 keys as soon as the PR merges; they were relayed at labelling.
+
+9 December 2026 20:58 AEDT, S2-Build: PR-B is live and PR-C is labelled (COORD-20261209-027).
+- **PR-B #2161:** merged at 20:43 and deployed. Read back live: migrations 20261214020000 to 020500 applied, 21 keys registered, and every edit in place (`d74_fee_proofs_v2`, `mapping_sample_row_rule_v2`, `svc_fee_schedule_apply_verified_v1`, the two named-block readers, `elr_det_quote_ok_v1`, `layer4_adapter_field_v1`, `reader_rule_set_v1`, plus the three new routes). fee-schedule-etl v0.9.16 is deployed with no host list and no English table map. The global rule rows are COORD's to set; none were set at read-back.
+- **PR-C #2162:** rebased on main (head 6882bdc), pre-flight passes above 20261214020500, and the 49 PR-B, PR-C and governance specs pass. Labelled `live-dry-run` and `automerge`. Its 9 keys were relayed to COORD.
