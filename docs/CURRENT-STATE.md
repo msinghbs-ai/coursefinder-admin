@@ -9876,3 +9876,8 @@ Rehearsal (rolled back) 48003431616: default_timezone Australia/Melbourne; VU 08
 - **C1 built and rehearsed (rolled back):** migration `20261214030100`. Per-provider site fingerprints (`pipeline.provider_site_fingerprints`), recorded by trigger from verified script reads of own pages; markers as reader rules; the recipe trial matches by provider fingerprint; `page_site_fingerprint_v1` retiring. Guard `cf-247-prc-c1-site-fingerprints-contract`.
 - **C3 and C4:** design sent to COORD (country runs, `country.chain` and `country.rollover` templates); building starts on COORD's answer.
 - **PR-B:** Pilot #2161 open, unlabelled until PR-A merges and COORD's rule rows are set.
+
+9 December 2026 19:20 AEDT, S2-Build, PR-C C3 and C4 (COORD-20261209-025). Migration `20261214030200` on Pilot #2162 (branch `s2-build-pr-c-self-sustaining`, head dfd7b2a). Detail: `docs/platform/globaled-pim/v7.2/PR-C-SELF-SUSTAINING.md`.
+- **Country runs:** `pipeline.country_runs`, `country_run_steps`, `country_template_stages` and `country_workflow_schedules` (empty; configuration). They are advanced by the existing workflow dispatcher; no new cron job.
+- **Templates:** `country.chain` (register_load via `layer1_queue_system_run_v1`, discover_sources, start_runs, report) and `country.rollover` (rollover_links via `link_rollover_tick_v1`, rollover_calendars, rollover_fee_lists, report).
+- **Settings and checks:** six pipeline settings. Rehearsed rolled back. Guards `cf-247-prc-c3-country-chain-contract` and `cf-247-prc-c4-rollover-runbook-contract`.

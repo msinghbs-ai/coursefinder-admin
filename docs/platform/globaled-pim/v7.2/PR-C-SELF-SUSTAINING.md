@@ -1,6 +1,6 @@
 # PR-C: self-sustaining controls
 
-**Last updated:** 9 Dec 2026 18:40 AEDT · S2-Build
+**Last updated:** 9 Dec 2026 19:20 AEDT · S2-Build (C3 and C4 approved by COORD-20261209-025)
 **Orders:** COORD-20261209-020 and -023 · **Approval:** PR-C approved by name by the Platform Admin, 9 Dec 2026 17:45 AEDT
 **Pilot branch:** `s2-build-pr-c-self-sustaining` · **Migrations:** `20261214030000` to `039900` · **Merge order on main:** PR-A, then PR-B, then PR-C
 
@@ -8,8 +8,8 @@
 |---|---|---|---|
 | C2 Crawl cooldown check from a setting (closes P9) | Built, rehearsed (rolled back) | `20261214030000` | `cf-247-prc-c2-crawl-cooldown-contract` |
 | C1 Site fingerprints for recipe reuse (closes C4, P7) | Built, rehearsed (rolled back) | `20261214030100` | `cf-247-prc-c1-site-fingerprints-contract` |
-| C3 Country chain as template rows (D1, PA-016) | Design sent to COORD (relay S2BUILD-20261209-1845); waiting on 2 answers | — | — |
-| C4 Yearly rollover runbook as stage kinds (D6, PA-017) | Design sent with C3 | — | — |
+| C3 Country chain as template rows (D1, PA-016) | Built, rehearsed (rolled back) | `20261214030200` (with C4) | `cf-247-prc-c3-country-chain-contract` |
+| C4 Yearly rollover runbook as stage kinds (D6, PA-017) | Built, rehearsed (rolled back) | `20261214030200` (with C3) | `cf-247-prc-c4-rollover-runbook-contract` |
 | C5, C6 | Only if COORD's checks find engine faults | — | — |
 
 ## C2: whole-site crawl cooldown
@@ -43,11 +43,45 @@ On 9 Dec, 55 providers would be inside the cooldown.
 
 After setting both, run `security.site_fingerprint_refresh_v1(null)`.
 
-## C3 and C4 (proposed)
+## C3 and C4: country runs
 
-Today every run is a `university_runs` row, and the stage kinds `register_load` and `discover_sources` are not built. The proposed design adds:
-- a `pipeline.country_runs` table, advanced by the existing dispatcher;
-- a `country.chain` template: register_load, discover_sources, start_runs, report, with a gate that holds a country that has no fee profile;
-- a `country.rollover` template: rollover_links, rollover_calendars, rollover_fee_lists, report, started once a year from settings.
+C3 and C4 are one migration, `20261214030200`, because the rolled-back dry run runs each file alone and C4's stages live in C3's runner.
 
-The New Zealand pilot is then configuration rows. Details are in relay S2BUILD-20261209-1845. Building starts when COORD answers.
+**Runner:**
+- `pipeline.country_runs` and `pipeline.country_run_steps` hold the runs and each answer their stages give.
+- The existing dispatcher, `security.workflow_dispatch_tick_v1`, calls `security.country_run_tick_v1` with what is left of its time budget. No new cron job is added.
+- **Templates:** they are `workflow_templates` rows with scope `country`. Their stages are in the new `pipeline.country_template_stages`, which has its own stage-kind set. `workflow_stages` is not widened, because changing its check would need a drop that the deploy refuses.
+- **Schedules:** `pipeline.country_workflow_schedules` is configuration, set with `security.country_workflow_schedule_set_v1`, and is created empty. A schedule with a start month and day runs once a year from that date (Melbourne time); one without them follows the template's cadence setting. `security.country_run_start_v1` starts a run on demand.
+
+| Template | Stages |
+|---|---|
+| `country.chain` | register_load, discover_sources, start_runs, report |
+| `country.rollover` | rollover_links, rollover_calendars, rollover_fee_lists, report |
+
+**Stage kinds (`security.country_stage_v1`):**
+- **register_load:** each of the country's active Layer 1 sources needs a completed run within its own ingestion cadence; a source with no cadence of its own uses `country.register_fresh_days`. A stale source is queued with `security.layer1_queue_system_run_v1`, the route the Layer 1 automatic ingestion calls (verified on live, 9 Dec), under the same conditions as automatic ingestion. The stage is done when every source is fresh and waits while runs are queued. Otherwise it holds `HELD:NO_REGISTER_SOURCE` or `HELD:REGISTER_NOT_LOADED`, with reasons.
+- **discover_sources:** holds `HELD:SOURCE_FINDER_OFF` when the country is not enabled for the source finder. Otherwise it is done, with providers that have no active source counted.
+- **start_runs:** holds `HELD:NO_FEE_PROFILE` when the country has no fee profile. Otherwise it starts `university.standard` runs, within the university cadence and the open-run cap per country.
+- **rollover_links:** runs `security.link_rollover_tick_v1` ($0). It is done when nothing is sent and nothing is in flight.
+- **rollover_calendars:** lists the providers with no approved calendar for the reporting year. The calendar re-read stays with its own budgeted job, `svc_calendar_refresh_v1`, which is Australia-only. This is a deliberate departure from the 18:45 design.
+- **rollover_fee_lists:** lists the providers with no active fee list registration for the reporting year.
+- **report:** returns the run's steps.
+
+A stage older than `country.stage_max_age_hours` is held `STAGE_MAX_AGE`. A held stage ends the run.
+
+**Settings (pipeline):**
+
+| Setting | Value |
+|---|---|
+| `country.chain.cadence_days` | 7 |
+| `country.stage_recheck_minutes` | 30 |
+| `country.stage_max_age_hours` | 72 |
+| `country.runs_per_tick` | 5 |
+| `country.register_fresh_days` | 30 |
+| `country.held_list_max` | 200 |
+
+**Rehearsal (rolled back, 9 Dec):** an NZ `country.chain` run held `HELD:REGISTER_NOT_LOADED` at register_load. One NZQA source's verification is stale, and another's last completed run is older than its 7-day cadence. An AU `country.rollover` run waited at rollover_links, with link rollover calls sent. The dispatcher edit was confirmed.
+
+**To switch on (configuration):**
+- NZ pilot: `security.country_workflow_schedule_set_v1('NZ','country.chain',true,null,null,'<reason>')`.
+- Yearly rollover for a country: `security.country_workflow_schedule_set_v1('<iso>','country.rollover',true,<month>,<day>,'<reason>')`.
