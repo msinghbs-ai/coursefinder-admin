@@ -1,8 +1,8 @@
 # v7.2 change impact ledger
 
-**Last updated:** 9 Dec 2026 20:50 AEDT · Kept by COORD at every check-in. One row per change. "Records since" is counted from the live database (project fxcwkweaxjtknorudmwp) from the moment the change went live, inside its scope only. A change with 0 records names what still blocks it.
+**Last updated:** 9 Dec 2026 21:10 AEDT · Kept by COORD at every check-in. One row per change. "Records since" is counted from the live database (project fxcwkweaxjtknorudmwp) from the moment the change went live, inside its scope only. A change with 0 records names what still blocks it.
 
-| # | When (AEDT) | Change | Scope | Records since (20:50) | What still blocks it |
+| # | When (AEDT) | Change | Scope | Records since (21:10) | What still blocks it |
 |---|---|---|---|---|---|
 | 1 | 9 Dec 17:40 | CQU 2027 international guide and CSU 2027 fee list switched on (registrations activated, CQU course-code rule 161) | CQU, CSU fees | 0 fees | The governed fee-list step opens work only for four providers written in engine code until PR-A A9 is live |
 | 2 | 9 Dec 17:45 | CSU Graduate Diplomas restored to international from CSU's own 2027 fee list | 3 courses | 3 courses restored | — |
@@ -18,9 +18,17 @@
 | 12 | 9 Dec 20:40 | VU and UOW 2027 international lists switched on (kept as printed, A5) | VU, UOW fees (about 340 courses) | 0 yet | Next fee-list cohort pass |
 | 13 | 9 Dec 20:45 | CQU fee table read with named columns (PDF prints no header row, A3); reader container redeployed | CQU fees (106 courses lacking) | 0 yet | Same as row 8 |
 | 14 | 9 Dec 20:46 | PR-B labelled for live dry run and auto-merge (all six migrations rehearsed one by one) | Fee amount forms, English bands, Layer 4 field map, fee-list sources, English test names | — | Merging |
+| 15 | 9 Dec 20:43 | PR-B merged; its 21 rule values set 21:05 (late: fee-list reads failed 20:43 to 21:05 without them) | Fees, English | 1 English row since PR-A | — |
+| 16 | 9 Dec 21:01 | PR-C merged; its 7 rule values set 21:20 (site fingerprints, English observation wording and table headers, scholarship amounts) | All universities | 0 yet | — |
+| 17 | 9 Dec 21:12 | 300 "not in the university's own 2027 list" closures reopened (of Flinders' 186: 23 held a 2026 international fee, 5 a 2027 intake) | 300 courses | Re-read after the reader fix | Fee-list reader fix (row 18) |
+| 18 | building | One general fee-list reader fix: year and period words from rules, amount in range, stored PDF chosen by type, own course codes, database apply timeout fixed at source, failing rows skipped not fatal, automatic re-try after a rule change | 13 fee lists, 1,344 courses; VU and UOW about 285 | — | PR due about 22:15 |
 
 Measure: `pipeline.d74_row_dispositions` (reason ADMITTED) by field and provider since each change; `catalogue.course_fees` created since; `pipeline.course_offering_holds`; `pipeline.enrichment_flags`.
 
 **Where it stands at 20:50.** Live counts, active international courses at Australian universities with an adapter mapping: 5,743 courses hold a 2027 fee and 5,759 a 2027 intake with a start date. No value has been admitted since PR-A went live at 20:16. The biggest single lever is the fee lists (row 8): 1,342 courses at 13 universities, plus about 340 at VU and UOW.
 
 **Controller scope note.** The gap controller also works Canadian and New Zealand courses (about 470 open rows). Australian rows come first by ordering only; no gate stops AU expansion.
+
+**21:10 coverage (the headline from now on).** 11,199 active international courses at Australian universities with an active adapter: 2027 fee 5,413 (48%), 2027 intake with a start date 5,612 (50%), academic entry 5,263 (47%), English 10,205 (91%). Admitted since PR-A went live (20:16): intakes 3, English 1, fees 0.
+
+**Silent exceptions found 21:05.** 1,219 brain work items in state exception since 6 Dec, never delivered to anyone: the brain writes counts into a table that nothing reads or sends. Page moved 371, stalled 334, qualification blocked 328, adapter incomplete 64, plan gate 47, calendar missing 44, fee list 22, hold rate 9. A helper is triaging them and drafting the delivery fix. Biggest single refusal since 20:40: page not bound to its course (419); a binding helper runs one pass per university.
