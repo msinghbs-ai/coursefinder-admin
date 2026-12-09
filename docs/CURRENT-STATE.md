@@ -1,3 +1,8 @@
+**S2-Dev-B, 10 Dec 2026 11:25 AEDT: engine changes C, D and E approved by name (Platform Admin 10:42, COORD-20261210-1045-DEVB); PR C recorded before merge.**
+- Design: `docs/platform/2026-12-10-devb-engine-prs-c-d-e.md`. The three changes merge one at a time, in the order C, D, E.
+- PR C, CF-247 s1880, migration `20261214121000` (setting only). `fee-schedule-etl` v0.9.18 applies a registered fee list in chunks of the new pipeline setting `reading.fee_schedule_apply_rows` (50 rows a call, range 10 to 300). Chunks are cut only between course codes, and the proofs per row are the same. A list of any size is written in one request, and sending the request again resumes. Guard: `cf-247-s1880-fee-schedule-apply-chunks-contract`.
+- Batch E (COORD-20261209-028) stays parked on the two year-proof decisions in DEVB-20261209-008.
+
 **02 Dec 2026 11:39 AEDT — PC-20261202-V71-GDAM-VISUAL-DESIGN:** supplied queue/scheduler research reviewed; proposed v1.1 integration design and exact SVG/PNG/PDF graphic prepared under existing RFC-0001/s1533 and Admin #1519. v7.1 admits scoped work; current dispatchers/Planner execute; GDAM/domain writers retain evidence/admission authority; canonical commits drive per-revision v7 refresh. Corrections include dedicated monotonic fences, strict expiry with late-answer reuse, persistent human field locks, actual+reserved budget accounting, ambiguous-cost retention and existing-monitor reuse. Original C01-C25 mapping retained; no production acceptance or runtime change. See docs/platform/globaled-pim/V7.1-GDAM-INTEGRATION-DESIGN.md.
 
 
