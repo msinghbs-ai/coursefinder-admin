@@ -2032,3 +2032,4 @@ Read-back before release: 224 native official-link receipts in seven days, with 
 - 9 Dec 2026 18:35 AEDT, S2-Build: PR-B (untethering) B1 to B4 and B7 built and rehearsed on `s2-build-pr-b-untethering`; 21 rule keys without values (COORD sets today's values); PR-C starts next. PR-A A9 and A11 handed to COORD.
 - 9 Dec 2026 18:40 AEDT, S2-Build: PR-C C1 and C2 built and rehearsed on `s2-build-pr-c-self-sustaining`; C3 and C4 await COORD's answers; PR-B is Pilot #2161 (unlabelled until PR-A merges).
 - 9 Dec 2026 19:20 AEDT, S2-Build: PR-C complete (C1 to C4) on Pilot #2162, unlabelled until PR-A and PR-B merge; PR-B #2161 waits on PR-A #2163 and COORD's rule rows.
+- 9 Dec 2026 20:15 AEDT, S2-Build: PR-C C7 to C9 added to Pilot #2162 (requalify park build key and logged release; English observation rules; scholarship observer); still unlabelled behind PR-A and PR-B.

@@ -4027,3 +4027,9 @@ The reader build deploys only after COORD confirms. Nothing is added to the cons
 - **Country runs:** `pipeline.country_runs`, `country_run_steps`, `country_template_stages` and `country_workflow_schedules` (empty; configuration). They are advanced by the existing workflow dispatcher; no new cron job.
 - **Templates:** `country.chain` (register_load via `layer1_queue_system_run_v1`, discover_sources, start_runs, report) and `country.rollover` (rollover_links via `link_rollover_tick_v1`, rollover_calendars, rollover_fee_lists, report).
 - **Settings and checks:** six pipeline settings. Rehearsed rolled back. Guards `cf-247-prc-c3-country-chain-contract` and `cf-247-prc-c4-rollover-runbook-contract`.
+
+9 December 2026 20:15 AEDT, S2-Build, PR-C C7 to C9 (COORD-20261209-026). Migrations `20261214030300` to `030500` on Pilot #2162 (branch `s2-build-pr-c-self-sustaining`). Detail: `docs/platform/globaled-pim/v7.2/PR-C-SELF-SUSTAINING.md`.
+- **C7:** the requalify input key includes the confirmed reader build. A logged park release has two routes, Platform Admin and service. In the migration, 11 current-build parks are kept and 166 earlier parks are released, each with a receipt.
+- **C8:** the English module observation reads quoted table rows by their header line and takes its overall and minimum wording from english reader rules.
+- **C9:** the scholarships observer compares like with like (award named by title or heading, no-year rows, maximum with maximum). Its maximum and range wording are rules.
+- **Checks:** each file was rehearsed rolled back on its own and its notice read. Guards `cf-247-prc-c7`, `-c8` and `-c9` were added.
