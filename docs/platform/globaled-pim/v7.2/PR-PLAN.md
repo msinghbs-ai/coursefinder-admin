@@ -6,7 +6,7 @@
 
 | PR | Wave | Items | Approved | Builder | Order |
 |---|---|---|---|---|---|
-| **PR-A** | Admission and closure | 10 | **Yes, 9 Dec 17:45** | COORD (entry reader started under the 15:05 approval) with S2-Build | 1 |
+| **PR-A** | Admission and closure | 11 | **Yes, 9 Dec 17:45** | COORD (A1, A2, A4, A6 to A8, A10) and S2-Build (A3, A5, A9, A11; COORD-20261209-022) | 1 |
 | **PR-B** | Untethering catalogue values from engine code | 7 | **Yes, 9 Dec 17:45** | S2-Build | 2 |
 | **PR-C** | Self-sustaining controls | 4 (+2 if checks find faults) | **Yes, 9 Dec 17:45** | S2-Build / S2-Dev-C | 3 |
 | **PR-D** | UI (Portal and Admin) | 6 | **Yes, 9 Dec 17:45** | S1-Admin-UI and S1-Portal | Alongside; the fee-period item after PR-A |
@@ -37,6 +37,7 @@ Four pull requests finish v7.2 now; a fifth follows Website v3 go-live.
 | A7 | Writer domains for closing date and duration | G4, P10 | Closing dates already read at VU |
 | A8 | C23 receipts for D74 admissions | A6, F3 | Acceptance |
 | A9 | **Fee lists applied for every university with an active registration.** The governed fee-list step only opens work for four providers written into engine code (`security.brain_fee_schedule_cohort_v1`: Edith Cowan, SAE, Excelsia, ACAP). It becomes configuration: every provider with an active registration whose courses lack the reporting year's fee | Rule 0 items 5 and 7; the main fee gap | CQU and CSU 2027 lists (activated 9 Dec 17:40), Federation, then VU after A5 |
+| A11 | D74 stops re-judging unchanged rows for courses whose field is already filled (thousands of repeat verdicts every 2 minutes; see PLATFORM-WIDE-ITEMS roadblock) | Throughput | Frees D74 for the unfilled courses |
 | A10 | **Closure: one outcome for every course and field.** Fees join the absence record; new outcome "not in the university's own list for the year" (shown as "2027 fee not yet published", with last year's fee labelled with its year); a course missing from both the university's year list and its course finder raises a Layer 4 not-offered item; an online-only course is recorded not for international students from its own page. A daily closure step on the dispatcher, so no in-scope course stays blank without a recorded reason | User request 9 Dec 16:50 | Every test course ends with an outcome per field |
 
 ## PR-B — untethering
