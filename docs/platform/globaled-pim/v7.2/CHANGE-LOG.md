@@ -1,0 +1,19 @@
+# v7.2 change log
+
+Newest first. Times AEDT.
+
+## 9 Dec 2026
+
+- 16:45 — v7.2 implementation record created in this folder (alignment matrix, admittance flow, field register, test cases, platform-wide items). Alignment 22 live, 12 partial, 5 missing of 39. Test set 28 of 131.
+- 15:30 — Capture discipline (COORD-20261209-018): stored copy first; no whole-site crawl of a host crawled in the last 30 days; single named pages; link before re-capture.
+- 15:25 — Golden pages: 18 specimens repointed to course-linked stored pages (Monash, UQ, RMIT, UTas, CDU, Divinity); 7 removed (QUT 5, Divinity 2); drift check resumed (3 at a time).
+- 15:05 — False golden-page holds at Monash, UQ, RMIT and Divinity released with reason; drift check paused (Platform Admin approval).
+- 15:05 — Entry reader PR approved (P1). CQU page re-find approved, then found to be provider-wide only (G1/P2). 27 earlier "no longer offered" closures to go through Layer 4.
+- 14:20 — 19 courses raised as Layer 4 `not_offered` items with the university's own evidence; sheets mirror "Held / decision".
+- 14:05 — Rule 0 item 8: one admittance flow for every case (Platform Admin). Recorded in admin CLAUDE.md (#1841) and Pilot CLAUDE.md and AGENTS.md (#2160, merged).
+- 14:05 — CSU 117253G, 117250K, 107739A marked not for international students from CSU's own international page (events 140643 to 140645).
+- 13:15 — Fix & Acceptance Register Summary recounted from its rows (827 items).
+- 12:56 — OpenRouter account privacy, data policies and data trading confirmed off (Platform Admin).
+- 11:10 — Golden pages seeded for fees (approve on match). Daily link and year-rollover check scheduled as a dispatcher row (08:13 AEDT). 19 failed search-vector jobs re-queued.
+- 08:41 — Graduate Diploma counting rule (university's own all-country quote counts for India and Nepal).
+- 05:31 — Platform-alerts job on; search vector builder scheduled; Rule 0 for Pilot approved.
