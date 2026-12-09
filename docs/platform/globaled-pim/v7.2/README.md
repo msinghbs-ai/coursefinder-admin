@@ -24,6 +24,7 @@ The engine is built once (D61). Everything about a country, a university, a cour
 | [GOLD1-FIX-ENGINE.md](GOLD1-FIX-ENGINE.md) | The one approved gold1-fix engine pull request (Pilot #2167): D74 pick speed and judge-once, own-site pages, stuck brain items surfaced, page re-find, stale refusals, calendar recorder, held stage class, entry minimum patterns as reader rules; and the alert-delivery finding |
 | [PLATFORM-WIDE-ITEMS.md](PLATFORM-WIDE-ITEMS.md) | Findings that affect every university, with their decision status (engine work needs the Platform Admin's approval by name) |
 | [READER-FIX-SPACE-AMOUNTS-DATA-PATH.md](READER-FIX-SPACE-AMOUNTS-DATA-PATH.md) | Reader fix approved by name 10 Dec 06:00: space-separated fee amounts (and `amount_unparsed`), and a university's own course data address (`page_view` `data_path`) |
+| [V72-CLOSE-READER-GAPS.md](V72-CLOSE-READER-GAPS.md) | v7.2 close (approved by name 10 Dec 07:52): eight generic reader and self-recovery items (calendar date forms, declared-view re-capture, bare fee amounts, JSON direct reads, country reader rules, fee basis from the period quote, the right stored copy, declared clicks) and the configuration each needs |
 | [CHANGE-LOG.md](CHANGE-LOG.md) | Dated record of changes to controls, rules and test-case results |
 | [sql/test-set-measure.sql](sql/test-set-measure.sql) | The read-only query that measures the test set (run it to re-check any figure in TEST-CASES.md) |
 
