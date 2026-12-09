@@ -9907,3 +9907,12 @@ Rehearsal (rolled back) 48003431616: default_timezone Australia/Melbourne; VU 08
 - **Live head at build:** `20261214040500`. Nothing written to configuration or data; each university's `data_path` mapping version is COORD's.
 - **Reader container:** the fields reader reaches the container on its next Cloudflare reader deploy (hand-started); the edge engine gets it from Deploy on merge.
 - Design: `docs/platform/globaled-pim/v7.2/READER-FIX-SPACE-AMOUNTS-DATA-PATH.md`.
+
+10 December 2026 06:40 AEDT, COORD helper: gold1-fix engine pull request (Pilot #2167) ready for release.
+- **Approval:** Platform Admin by name, 9 Dec about 22:00 ("gold1-fix engine: stop loops and silent stalls"), item 10 added 22:35, re-confirmed 10 Dec 06:15. Record: `docs/platform/globaled-pim/v7.2/GOLD1-FIX-ENGINE.md`.
+- **Migrations:** `20261214080000` to `20261214080500` (live head before: `20261214040500`). New tables `pipeline.d74_job_judgements`, `pipeline.d74_tick_stalls`, `pipeline.brain_exception_notices`; new settings `d74.countries`, `brain.exception_alert_after_minutes`, `brain.exception_alert_batch`; new reader rule keys `aer.minimum_patterns`, `aer.grade_scale_patterns` (no value). No job, no consumer object, nothing dropped.
+- **Rehearsal** 48385461622: all six pass rolled back; D74 pick 0.13 s (intakes) and 0.37 s (fees and English) at look-back 1, against about 5 s for the old functions in the same run.
+- **Pending cutover:** after deploy COORD sets `d74.intake_lookback_days` to 7, sets the two `aer.*` global rules and redeploys the reader container.
+- **Main was red:** the Deployed UAT of main (run 48283278064, PR-D head) failed on Portal search v2 statement time-outs ("Social Work", "Nursing"); a targeted re-run on the same head (48386290756) passed at 06:40, so main is green again.
+- **Migration order:** this PR's files (`080000` to `080500`) sit below the reader fix (`090000`, `090100`); it merges first, or is renumbered above the reader fix if that merges first.
+- **Alert delivery:** 104 platform alerts pending, none sent since 26 Nov. Settings are on; the collector, the "Work queue alerts" scheduled task, is not running. Switching it on again is the fix (no code change).
