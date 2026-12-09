@@ -9887,3 +9887,8 @@ Rehearsal (rolled back) 48003431616: default_timezone Australia/Melbourne; VU 08
 - **C8:** the English module observation reads quoted table rows by their header line and takes its overall and minimum wording from english reader rules.
 - **C9:** the scholarships observer compares like with like (award named by title or heading, no-year rows, maximum with maximum). Its maximum and range wording are rules.
 - **Checks:** each file was rehearsed rolled back on its own and its notice read. Guards `cf-247-prc-c7`, `-c8` and `-c9` were added.
+
+9 December 2026 20:50 AEDT, S2-Build, PR-B labelled (COORD-20261209-027). Pilot #2161, rebased on PR-A (head 695088c). Labels: `live-dry-run` and `automerge`.
+- **Rebase:** fee-schedule-etl goes to v0.9.16 on top of PR-A's v0.9.15. B2 is re-pointed to `security.d74_fee_proofs_v2` (md5 d5f5330d; PR-A A5 moved the D74 fee proof there) and to the post-A5 `svc_fee_schedule_apply_verified_v1` (md5 cb96201c).
+- **Rehearsal:** all 6 files rehearsed rolled back, each alone (run 48270949948), and every notice read.
+- **Rule values:** COORD sets the global values of the 21 keys as soon as the PR merges; they were relayed at labelling.
