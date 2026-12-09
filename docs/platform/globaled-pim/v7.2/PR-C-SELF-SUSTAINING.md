@@ -1,6 +1,6 @@
 # PR-C: self-sustaining controls
 
-**Last updated:** 9 Dec 2026 19:20 AEDT · S2-Build (C3 and C4 approved by COORD-20261209-025)
+**Last updated:** 9 Dec 2026 20:15 AEDT · S2-Build (C3 and C4 approved by COORD-20261209-025; C7 to C9 added by COORD-20261209-026)
 **Orders:** COORD-20261209-020 and -023 · **Approval:** PR-C approved by name by the Platform Admin, 9 Dec 2026 17:45 AEDT
 **Pilot branch:** `s2-build-pr-c-self-sustaining` · **Migrations:** `20261214030000` to `039900` · **Merge order on main:** PR-A, then PR-B, then PR-C
 
@@ -10,6 +10,9 @@
 | C1 Site fingerprints for recipe reuse (closes C4, P7) | Built, rehearsed (rolled back) | `20261214030100` | `cf-247-prc-c1-site-fingerprints-contract` |
 | C3 Country chain as template rows (D1, PA-016) | Built, rehearsed (rolled back) | `20261214030200` (with C4) | `cf-247-prc-c3-country-chain-contract` |
 | C4 Yearly rollover runbook as stage kinds (D6, PA-017) | Built, rehearsed (rolled back) | `20261214030200` (with C3) | `cf-247-prc-c4-rollover-runbook-contract` |
+| C7 Requalify parks keyed by the confirmed reader build (expansion B1) | Built, rehearsed (rolled back) | `20261214030300` | `cf-247-prc-c7-requalify-park-build-contract` |
+| C8 English module observation: table rows and wording from rules (expansion B2) | Built, rehearsed (rolled back) | `20261214030400` | `cf-247-prc-c8-english-observation-rules-contract` |
+| C9 Scholarships observer compares like with like (expansion B4) | Built, rehearsed (rolled back) | `20261214030500` | `cf-247-prc-c9-scholarship-observer-contract` |
 | C5, C6 | Only if COORD's checks find engine faults | — | — |
 
 ## C2: whole-site crawl cooldown
@@ -85,3 +88,37 @@ A stage older than `country.stage_max_age_hours` is held `STAGE_MAX_AGE`. A held
 **To switch on (configuration):**
 - NZ pilot: `security.country_workflow_schedule_set_v1('NZ','country.chain',true,null,null,'<reason>')`.
 - Yearly rollover for a country: `security.country_workflow_schedule_set_v1('<iso>','country.rollover',true,<month>,<day>,'<reason>')`.
+
+## C7 to C9 (COORD-20261209-026)
+
+### C7: requalify parks and the reader build
+
+The requalify input key (`workflow_requalify_input_sha_v1`) now includes the confirmed reader build, so a change of build re-opens a parked cell.
+- **Release routes:** `security.workflow_park_release_v1` (Platform Admin or a direct session) and `public.svc_workflow_park_release_v1` (the service). Each marks the park's brain gap solved and writes a `park_release_v1` receipt.
+- **What the migration does:** the 11 requalify parks recorded after build ab1854077cc9 was confirmed are re-keyed and stay parked. The 166 recorded before it are released, each with a receipt. The `university.standard` parks are untouched.
+- **Effect:** `workflow_requalify_start_v1` re-opens the released cells, at most 48 per tick (`workflow.requalify_starts_per_tick`).
+- **Rehearsal:** 166 released, 11 open.
+
+### C8: English module observation
+
+`engine_english_policy_observation_v1` now takes its wording from reader rules: `english.observation_overall_patterns` and `english.observation_minimum_patterns`.
+- **Table rows:** a quoted table row takes its cell roles from the header line above it, using `english.observation_table_headers`. The quote must still name the expected test, and every value must be a number.
+- **Callers:** the signature is unchanged. The English requalify fingerprint changes, so the module requalifies once.
+
+| Key | Today's value |
+|---|---|
+| `english.observation_overall_patterns` | `["(?:overall(?: score)?\|total score)[ :]*(?:of )?{n}"]` |
+| `english.observation_minimum_patterns` | `["(?:no (?:individual )?(?:score\|band\|component) (?:below\|less than\|lower than)\|minimum(?: score)? in each (?:band\|component)(?: of)?)[ :]+{n}"]` |
+| `english.observation_table_headers` | New behaviour; suggested values are in relay S2BUILD-20261209-2010 |
+
+### C9: scholarships observer
+
+- **Award name:** the award is named by the page title or by a heading equal to the award name.
+- **Year:** a reviewed row with no year is compared without one.
+- **Maximums:** an "up to" maximum agrees only with a reviewed maximum.
+- **Ranges:** a range is never read as one amount.
+
+| Key | Today's value |
+|---|---|
+| `all.scholarship_maximum_patterns` | `["up to","maximum"]` |
+| `all.scholarship_range_patterns` | `["between .+ and","[0-9]\\s*[-–]\\s*[$0-9]"]` (with no row, no amount is read) |
