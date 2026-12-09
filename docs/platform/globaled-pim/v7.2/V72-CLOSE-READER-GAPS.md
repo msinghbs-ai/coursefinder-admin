@@ -23,6 +23,18 @@
 
 Not in this pull request: fee lists whose rows print the CRICOS code and the amount on separate lines (NIDA, AFTRS). The reader pairs a code and an amount within one table row; pairing across lines needs a new row-layout rule key and reader code in fee-schedule-etl (`parseRows`), with its own proof that a pair is never mis-joined. That is a separate engine change for approval by name.
 
+## COORD additions (ii) to (v), 10 Dec (same paths, inside the approved scope)
+
+| # | Gap | What changes | Where |
+|---|---|---|---|
+| ii | The page re-find returned `already_proven` before reading the university's reader rule `all.course_page_preference`, so a preferred page that also proves the course never replaced a proven binding (JCU about 91, VU, Adelaide, VU Sydney). | A proven binding (not a person's) of a university with a preference value is checked against it: when the rule chooses one page that proves the course, the binding moves to it, with the re-find's own log and receipt; when it chooses none, or no page is proven, the binding stands (`already_proven`, as before). No Layer 4 item is raised for a proven binding. | `110400`; `course_page_refind_v1` |
+| iii | The fees qualifier row rule required `fees.basis_patterns` even for a per-period fee; the fee list's source agreement compared only fees of the same period family. | The row rule proves a period outside the annual family by `fees.period_patterns` (`security.d74_fee_period_proved_v1`, as D74). The agreement also accepts an annual admitted fee equal (within 1) to the list's per-period fee times the registration's `periods_per_year`; for the check only, fees stay as printed. | `110200`; `mapping_sample_row_rule_v2` (6d5b4803), `fee_schedule_source_register_v1` (481db74d) |
+| v | `intakes.year_sources` could not name `mapping_year_context`, which `fees.year_sources` can. | The key accepts it, and `d74_intake_proofs_v1` passes its reader job to `d74_year_source_v2` (the job carries the mapping's year_context). The global value (`quote`) is unchanged: configuration per university. | `110000`; `d74_intake_proofs_v1` (203e6f7c) |
+
+Left out (would put the release at risk today; each needs its own approval by name):
+- **(iv) Week-grid calendars** ("MON 22 Semester 1 begins" under a month heading): the recorder would need to find the quote's position in the stored text and read the month from the nearest heading line above it (a new date form and a month heading rule key). Position-aware reading of the stored text is new recorder logic with its own risk of a wrong month; not built.
+- **Fee lists printing the CRICOS code and the amount on separate lines** (NIDA, AFTRS): a new row layout in the fee-list reader (`parseRows`) with a proof that a pair is never mis-joined; not built.
+
 ## Migrations (Pilot)
 
 | File | Item | Replaces (md5 checked first) |

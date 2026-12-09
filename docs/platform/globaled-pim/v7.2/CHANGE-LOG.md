@@ -4,6 +4,7 @@ Newest first. Times AEDT.
 
 ## 10 Dec 2026
 
+- 09:10 — v7.2 close (Pilot #2169) takes COORD additions (i) to (iii) and (v); (iv) week-grid month headings and fee lists with code and amount on separate lines are left out (approval by name needed). See [V72-CLOSE-READER-GAPS.md](V72-CLOSE-READER-GAPS.md).
 - 08:45 — v7.2 close (approved by name 07:52, "build today") built and rehearsed: Pilot #2169, migrations `20261214110000` to `110500` (all six passed rolled back, runs 48407422368 and 48409108954). Record: [V72-CLOSE-READER-GAPS.md](V72-CLOSE-READER-GAPS.md).
 - 07:05 — gold1-fix engine live (Pilot #2167, migrations `20261214100000` to `100500`): bodies read back by md5; live pick 0.26 s (intakes) and 0.55 s (fees and English) at 10 jobs; `aer.minimum_patterns` and `aer.grade_scale_patterns` set (general wording). COORD: look-back to 7 days and reader container redeploy.
 - 06:40 — Reader fix built (approved by name 06:00): space-separated fee amounts and `amount_unparsed`; a university's own course data address as `page_view` `data_path` (migrations 20261214090000 and 090100, numbered above the parallel gold1-fix PR). See READER-FIX-SPACE-AMOUNTS-DATA-PATH.md.
