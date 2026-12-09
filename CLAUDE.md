@@ -24,6 +24,8 @@
    - "Merging is automatic" applies only to Pilot pull requests the Platform Admin has approved, and to admin-repository records.
    - "AER v2 readers are pre-authorised" means AER v2 *mappings and rule rows* only. Reader code is not pre-authorised.
    - "Migration pre-flight" and "live dry run" apply only to an approved engine or UI pull request.
+7. **Built for many countries (Platform Admin, 8 Dec 2026 22:11 AEDT).** No rule in engine code is specific to a country, university or course. Everything country-, university- or course-related is configuration. The engine holds only how to read (readers, adapters and plugins as general routes) and how it works with the other layers of the platform.
+8. **One admittance flow for every case (Platform Admin, 9 Dec 2026 14:05 AEDT).** Exceptions go through the same flow as everything else: the university's own page stored as evidence, the reader its settings name, the GOLD2 match, the validator, then one recorded outcome (admitted, held in Layer 4, absent on the page, not offered through a Layer 4 item, or not for international students read from the university's own international page). Registers and sheets only mirror those outcomes; no status is set by hand.
 
 This repository is the live single source of truth for StudySearch (formerly CourseFinder). The code is in `msinghbs-ai/Coursefinder-Pilot`; its `CLAUDE.md` holds the engineering rules (G1 to G4, housekeeping, cron dispatchers).
 
