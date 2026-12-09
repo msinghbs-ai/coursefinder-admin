@@ -9916,3 +9916,6 @@ Rehearsal (rolled back) 48003431616: default_timezone Australia/Melbourne; VU 08
 - **Main was red:** the Deployed UAT of main (run 48283278064, PR-D head) failed on Portal search v2 statement time-outs ("Social Work", "Nursing"); a targeted re-run on the same head (48386290756) passed at 06:40, so main is green again.
 - **Migration order:** this PR's files (`080000` to `080500`) sit below the reader fix (`090000`, `090100`); it merges first, or is renumbered above the reader fix if that merges first.
 - **Alert delivery:** 104 platform alerts pending, none sent since 26 Nov. Settings are on; the collector, the "Work queue alerts" scheduled task, is not running. Switching it on again is the fix (no code change).
+
+10 December 2026 06:50 AEDT, COORD helper: gold1-fix engine (Pilot #2167) renumbered.
+- The reader fix (Pilot #2168, `20261214090000` and `090100`) merged first, so this PR's migrations moved to `20261214100000` to `20261214100500` (bodies unchanged). Pre-flight passes above `20261214090100`; rehearsal 48389432619 against live head `20261214090100`: all six pass rolled back; D74 pick 0.11 s (intakes) and 0.57 s (fees and English).
