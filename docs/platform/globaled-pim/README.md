@@ -15,6 +15,10 @@ The architecture version numbers below are retrospective logical milestones, not
 
 [v7.1 + GDAM integration design v1.1](V7.1-GDAM-INTEGRATION-DESIGN.md) reviews the supplied queue/scheduler research, defines the integration boundaries and supplies an editable [SVG](visuals/studysearch-v7.1-gdam-integration-v1.1.svg), [PNG](visuals/studysearch-v7.1-gdam-integration-v1.1.png) and [PDF](visuals/studysearch-v7.1-gdam-integration-v1.1.pdf). Proposed design; existing C01-C25 runtime acceptance remains required.
 
+## v7.2 implementation record
+
+[v7.2/README.md](v7.2/README.md) is the current, live-checked record of the v7.2 engine: the one admittance flow, the alignment matrix, the field mechanism register, the acceptance test cases and the platform-wide items. COORD keeps it up to date at each checkpoint.
+
 ## Evolution at a glance
 
 | Architecture | Period | Design shift |
