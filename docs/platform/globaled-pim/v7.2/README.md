@@ -19,6 +19,7 @@ The engine is built once (D61). Everything about a country, a university, a cour
 | [FIELD-MECHANISM-REGISTER.md](FIELD-MECHANISM-REGISTER.md) | For each data field: what must be captured and which mechanism (adapter, reader, plugin or AI) reads it |
 | [TEST-CASES.md](TEST-CASES.md) | The acceptance test set (nursing and diploma courses at CQU, CSU, Federation, VU and VU Sydney/Brisbane), results per check, and what closes each gap |
 | [PR-PLAN.md](PR-PLAN.md) | The four pull requests that finish v7.2, one per wave (PR-A to PR-D, approved by name 9 Dec 17:45), and PR-E after Website v3 go-live |
+| [IMPACT-LEDGER.md](IMPACT-LEDGER.md) | Every change tonight with the records it has admitted since (live counts) and what still blocks it |
 | [DECISIONS.md](DECISIONS.md) | Every v7.2 decision and standing rule (D0 to D82, GOLD1, GOLD2, Rule 0 and its items 7 and 8, 9 Dec decisions), rulings C1 to C91, and what is open today |
 | [PLATFORM-WIDE-ITEMS.md](PLATFORM-WIDE-ITEMS.md) | Findings that affect every university, with their decision status (engine work needs the Platform Admin's approval by name) |
 | [CHANGE-LOG.md](CHANGE-LOG.md) | Dated record of changes to controls, rules and test-case results |
