@@ -1,3 +1,18 @@
+**S2-Dev-B, 10 Dec 2026 15:15 AEDT: PR D live; PR E recorded before merge, after an old-against-new comparison with identical results.**
+- PR D (s1881, Pilot #2172): live and read back. Migration `20261214130100` applied; `svc_ondemand_submit_v1` md5 is 8452c26a.
+- PR E, CF-247 s1882, migration `20261214140200`. `security.course_page_refind_v1` now judges a university's own stored pages and their reads once per university and transaction (`security.course_page_refind_pages_v1`, a pg_temp cache). Each course then runs only its own tests.
+- The comparison ran as rolled-back rehearsals (S2 COORD D-S2-05), on 25 proven courses each:
+
+  | University | Identical | Time, old | Time, new |
+  |---|---|---|---|
+  | JCU | 25 of 25 | 63.3 s | 3.4 s |
+  | Flinders | 25 of 25 | 72.5 s | 3.7 s |
+
+- Guard: `cf-247-s1882-refind-pages-once-per-university-contract`.
+- PR C measure (S2 COORD): Melbourne's full list (294 rows) ran as one request in 6 chunks, with no timeout: 262 applied, 32 skipped.
+  - 56 rows are held unverified by the table identity gate, each with a Layer 4 item. Their courses' pages are bound by exact title, which the AU tuition policy does not accept.
+  - This is not caused by the chunking. See DEVB-20261210-014.
+
 **S2-Dev-B, 10 Dec 2026 11:35 AEDT: PR C live; PR D recorded before merge.**
 - PR C (s1880, Pilot #2170): live and read back. Migration `20261214121000` applied (history md5 4f96146e). The setting `reading.fee_schedule_apply_rows` is 50, range 10 to 300, and `svc_worker_settings_v1` returns it. `fee-schedule-etl` v0.9.18 is deployed (version 39). The measure, a re-run of Melbourne's full list, has been asked of COORD.
 - PR D, CF-247 s1881, migration `20261214130100`. `svc_ondemand_submit_v1` no longer queues a fresh item that is already waiting in a job still in flight on the same route and reader version. A job is in flight while its reader_jobs row is open or running, or while its dispatch is queued or dispatched. Such an item is reported as `already_queued`, and reuse is unchanged.

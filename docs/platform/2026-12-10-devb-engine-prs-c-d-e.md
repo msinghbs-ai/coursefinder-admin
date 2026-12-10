@@ -54,8 +54,15 @@ None of them writes a value for any particular university and none changes an ad
   - the page key and the copy rank.
 - The checks that depend on the course still run for each course: its CRICOS, its own codes, `page_refused_v1`, and the pages tied to it by `metadata.course_id`.
 - A run that loops over a university's courses in one transaction pays for the university once. The report function and set-based calls are examples.
-- The cache is keyed by university and by the reading year. A call that writes (apply) clears the cache for that university, so a rebind is never judged on a stale page set.
-- Results are unchanged. Before the swap, the migration checks old against new on every proven course of two universities that have a rule: same outcome, same URL, same preference.
+- The cache is keyed by university and by a fingerprint of its stored copies, hosts, domestic-view rule, code patterns and CRICOS registrations. A page stored within the same transaction changes the fingerprint and refills the cache. The re-find writes only bindings and links, and the cache holds neither. A page read that another transaction commits during a long run is picked up by the next run.
+- Results are unchanged. Before the pull request, old and new were compared inside the rolled-back rehearsal (S2 COORD D-S2-05). Each ran with no writes on 25 proven courses at each of two universities that have a preference rule; both results are below.
+
+**Comparison (10 Dec 2026, rolled-back rehearsals 48468375944 and 48468384339).**
+
+| University | Courses | Identical | Time, old | Time, new | Outcomes |
+|---|---|---|---|---|---|
+| JCU | 25 | 25 | 63.3 s | 3.4 s | would_rebind 11, already_proven 11, current_page_proven 3 |
+| Flinders | 25 | 25 | 72.5 s | 3.7 s | already_proven 24, current_page_proven 1 |
 
 **Measure.** `course_page_refind_report_v1` wall time, and the average time a proven course takes, for JCU and UWA, before and after.
 
