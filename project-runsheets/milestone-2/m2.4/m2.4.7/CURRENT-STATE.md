@@ -4288,3 +4288,18 @@ The reader build deploys only after COORD confirms. Nothing is added to the cons
   - Rollup target `engine-kick` runs idle every minute (10 to 13 ms) through the edited tick. The tick shows no failed or refused target.
 - **Test register:** regenerated from Pilot main.
 - **For the Platform Admin:** the screen is at Settings › Engine control.
+
+### 11 Dec 2026 07:50 AEDT, S1-Build-D74: D74 fixes (11 Dec) (approved by name, Platform Admin 11 Dec 2026 07:10-07:20 AEDT); recorded before merge
+
+- **Change:** four engine fixes, each approved by name:
+  1. **Fee-year dedupe.** The one-current-tuition rule (Decision 132) now compares fees within the same fee year. The D74 fee disposition keeps the writer's own reason (new column `writer_reason`).
+  2. **Full-stop band score.** A band score that ends a sentence ("no band less than 6.0.") is read, in SQL and in the container mirror. The mirror also gains the s1887 whole-word fix.
+  3. **On-demand English reads are judged.** The English writers accept the proved capture of the course's bound page.
+  4. **Automatic rebind.** A passing module requalification on the confirmed build binds the active version's module to that build. No hand copies are needed.
+- **Where:** Pilot migration `20261215010000` (md5-guarded edits to 7 functions), `d74-proof.ts`, and spec `cf-247-s1895-d74-fixes-11dec-contract`. The rolled-back rehearsal passed (run 48643654386).
+- **Measured against the overnight refusals (from 10 Dec 12:00 UTC):**
+  - The full stop clears 121 of 1,015 `IELTS_BLOCK_INCOMPLETE`, 5 of 193 `IELTS_OVERALL_UNPROVED` and 3 of 314 `IELTS_COMPONENT_MINIMUM_UNPROVED`.
+  - `NATIVE_FEE_ROW_REFUSED` (89 courses): the writer reason was always `GOLDEN_PAGE_HOLD`, so the fee-year fix clears 0 of them. The holds have since cleared at JCU, ANU and Sunshine Coast (63 courses). Sydney (26) is still held by its canary.
+  - The on-demand fix binds 374 of 588 `ELR_NATIVE_EVIDENCE_UNBOUND` courses, including the 22 IELTS rows with copied bands.
+  - Rebind: 0 of 50 unbound modules yet, because no requalification has been saved on `11945757b9bd` since its confirmation.
+- **Design:** `docs/platform/globaled-pim/v7.2/D74-FIXES-11DEC.md`. It also lists the configuration causes, which are left as they are.
