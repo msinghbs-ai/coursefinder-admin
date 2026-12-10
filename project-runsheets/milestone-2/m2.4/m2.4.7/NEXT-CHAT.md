@@ -4047,3 +4047,20 @@ The reader build deploys only after COORD confirms. Nothing is added to the cons
 - **Deploy:** merged and deployed by Deploy on merge 48276780937. Files 20261214030000 to 030500 applied, history md5s matching.
 - **Read back live:** 7 keys, the nine edited functions, 2 country templates, 6 `country.*` settings and the `provider_site_fingerprint_tg` trigger are in place. C7 wrote 166 park release receipts; 11 requalify parks remain open under build ab1854077cc9.
 - **Still with COORD:** the global rule rows for PR-B (21 keys) and PR-C (7 keys) were unset at read-back. With no rows, those readers hold rather than write.
+
+10 December 2026 11:05 AEDT, S2-Build: D74 one judgement per job (Pilot PR A) built and rehearsed.
+- **Approval:** Platform Admin by name, 10 Dec 2026 10:42 AEDT (RULE 0), relayed in COORD-20261210-1045-BUILD. Record: `docs/platform/globaled-pim/v7.2/D74-ONE-JUDGEMENT-PER-JOB.md`.
+- **Cause, measured live on a 589-page job:**
+  - The fee proofs took 63.1 s, of which `d74_course_pages_v1` took 49.8 s.
+  - Inside that, `d74_shared_hosts_v1` ran once per page (37.0 s), and the printed-CRICOS lookup scanned every course of the university for each page (6.8 s).
+  - Each 40-row batch then proved the whole job again.
+- **Pilot migration `20261214120000`:**
+  - The shared hosts are read once per call (scalar subquery); the result is identical.
+  - A partial index on `course_registrations (upper(btrim(registration_code)))` for the CRICOS scheme.
+  - `d74.field_rows_per_batch`: range 1 to 2000, value 400. `d74.field_readbacks_per_batch`: range 1 to 500. The intake twins get the same ranges with their values unchanged.
+  - Admission rules are unchanged.
+- **Checks:**
+  - Pre-flight passed above live head `20261214110500`.
+  - Rolled-back rehearsal 48436010436 passed: the same 589 rows, all bound, with the same fingerprint `cb855fcd…`.
+  - Spec `cf-247-d74-one-judgement-contract` (4 tests) and the guards s42, s57 and s980 pass.
+- **Before:** fees and English batches per hour (last 6 h) were 28/35, 20/25, 8/7, 11/13 and 1/1. Of the 1,984 `fields_v1` jobs in the look-back, 647 had no batch. "After" figures follow at read-back.
