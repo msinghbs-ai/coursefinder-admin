@@ -12,7 +12,7 @@ Every English reader started reading at the test's name. A score printed before 
 - the deterministic English reader (`elr-det-reader.ts`);
 - D74's named blocks (`security.ielts_named_block_v2`, `security.english_test_named_block_v1`) and their container mirror (`d74-proof.ts`).
 
-## The change (Pilot migration `20261214234000`, generic engine only)
+## The change (Pilot migration `20261214235000` (renumbered from `20261214234000` above S1-Build's open s1888 claim), generic engine only)
 
 - When the words after a test's name state no overall score, the reader takes the score printed just before the name, on the same line.
 - It refuses that score when what is printed just before it owns it: another test, a qualification (such as an ATAR or GPA), a band, a year or another count.
