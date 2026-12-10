@@ -2,7 +2,7 @@
 
 **Approval (RULE 0.1):** approved by name, in writing, by the Platform Admin on 10 Dec 2026 at 22:47 AEDT ("Engine control screen"). At 23:08 AEDT the Platform Admin asked S1 to spin an agent to build it.
 
-**Owner:** S1-Build. **Pilot migration:** `20261214234000_cf247_s1888_engine_control.sql`. **Spec:** `tests/uat/cf-247-s1888-engine-control-contract.spec.mjs`.
+**Owner:** S1-Build. **Pilot migration:** `20261215000000_cf247_s1888_engine_control.sql`. **Spec:** `tests/uat/cf-247-s1888-engine-control-contract.spec.mjs`.
 
 ## What it is for
 

@@ -4271,3 +4271,20 @@ The reader build deploys only after COORD confirms. Nothing is added to the cons
   - a band followed by a full stop is refused by the block readers;
   - `english.minimum_patterns` has no "less than" form;
   - `d74-proof.ts` does not mirror the every-band whole-word fix.
+
+### 11 Dec 2026 00:50 AEDT, S1-Build: Engine control screen (s1888) live and read back (approved by name, Platform Admin 10 Dec 2026 22:47 AEDT)
+
+- **Merged:** Pilot #2188 at 00:42 AEDT (merge `6fbd78745`). Deploy on merge (run 48559252764) passed.
+- **Corrections to the 00:20 entry above:**
+  - It was written at about 23:50 AEDT, not 00:20.
+  - The migration is `20261215000000`, not `20261214234000`. It was renumbered again because the universal English reader (#2189) took `20261214235000`. The six edited bodies were checked live again (md5 unchanged), and rehearsal 48557251204 passed against that head.
+- **Read back live (00:45 AEDT):**
+  - Live migration head is **`20261215000000`**. Its recorded statement md5 `8bba0883` equals the merged file byte for byte.
+  - Active cron jobs: 21, unchanged.
+  - The seven `engine.*` settings are present; `engine.mode` = 0 (Normal).
+  - `pipeline.rollup_target_controls` and `pipeline.engine_provider_controls` are empty: nothing is paused or queued.
+  - The six new functions exist as SECURITY DEFINER. `anon` cannot call the read; `authenticated` cannot call `security.engine_control_v1` directly.
+  - `public.admin_engine_control_v1()`, as a Platform Admin, returns 83 targets and 53 universities. Rows written in 24 h show for the D74 writers (for example `d74-verified-intakes` 155) and "not recorded" elsewhere.
+  - Rollup target `engine-kick` runs idle every minute (10 to 13 ms) through the edited tick. The tick shows no failed or refused target.
+- **Test register:** regenerated from Pilot main.
+- **For the Platform Admin:** the screen is at Settings › Engine control.
