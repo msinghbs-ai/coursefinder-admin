@@ -10090,3 +10090,12 @@ Rehearsal (rolled back) 48003431616: default_timezone Australia/Melbourne; VU 08
   The gateway and reader-burst deploys are COORD's.
 - **Design:** `docs/platform/globaled-pim/v7.2/UNIFINDER-RUNNER.md`.
 - **Spec:** `cf-247-unifinder-runner-contract` (3 tests).
+
+### 10 Dec 2026 17:40 AEDT, COORD (S2): afternoon record
+
+- **Live:** migration head 20261214170000 (PR E #2174, PR F #2175, PR G #2176, PR J part 1 #2177 all merged). Reader build 3756a2fc17b0 deployed (gateway run 48482879951, reader-burst run 48483000191) and confirmed. `d74.proof_source` = db until the J equivalence report is clean (at least 20 jobs a field; 2 each so far, 0 differences). Cron active 21.
+- **AU university coverage (17:19):** courses with a 2027 fee 5,813; with a dated 2027 intake 5,933; with entry requirements 5,538.
+- **Done by configuration:** Melbourne fee-list source gate (D42) and 56 fees re-admitted; UQ fees and intakes on mapping v20; scholarship answer limit 5000 and the 71 cut-off award reads resubmitted; La Trobe 30 s capture test (97 of 101 stored).
+- **Open:** course_url fill: the one run at 17:25 emptied 1,818 earlier links through guard 3 (1,612 the same address, newer copy); fill off (event 145911); restore route with COORD-S1. Entry: PR F needs a table mapping per university or stored entry pages. UQ and USyd golden holds wait for a canary re-read or PR H. PR I needs its prompt text, an engine_pilot model and the route paste file. Melbourne courses are unpublished (Platform Admin's switch).
+- **Decision row:** `docs/platform/globaled-pim/v7.2/DECISIONS.md` row "10 Dec e".
+
