@@ -1,3 +1,22 @@
+**S2-Dev-B, 10 Dec 2026 18:30 AEDT: PR J part 2 live (container 904a50366d00); PR H recorded before merge (APPROVED BY NAME, Platform Admin 10 Dec 2026 15:28 AEDT).**
+- PR J part 2 (s1884, Pilot #2179) is live. S2 COORD deployed and confirmed the container (build 904a50366d00) and set `d74.equivalence_scope` to `build`.
+- Equivalence on 904a50366d00, so far **0 differences**:
+  - English: 3 jobs, 326 rows;
+  - fees: 2 jobs, 150 rows;
+  - intakes: 2 jobs, 564 rows.
+- English will not switch until the IELTS every-band fix is approved and in both D74 and the container (S2 COORD).
+- PR H, CF-247 s1885, migration `20261214200000` (design `docs/platform/2026-12-10-devb-pr-h-golden-specimen-recheck.md`, #1894). Three routes, each logged with its reason:
+  - `security.golden_specimen_recheck_v1`: one canary re-read now, ignoring the cadence.
+  - `security.golden_specimen_refresh_v1`: a newer stored copy of the same course page (same university, own host, later capture), then re-read now.
+  - `security.golden_specimen_retire_v1`: only after a `not_international_view` check. The row is kept and holds no writes.
+- No route sets `held` false: a hold clears only on a passing re-read.
+- Guarded edits: the fence trigger and canary start skip retired specimens; the canary stage ends a retired specimen's run as `SPECIMEN_RETIRED`; a re-enrolment clears the retirement.
+- Rehearsal 48495370399 (rolled back):
+  - re-check of USyd ad16e481 opened a run; a second call was refused as `run_in_flight`;
+  - refresh with another course's copy was refused (`not_the_same_course_page`);
+  - retire of UQ 6fb6e78f was refused (its latest check is `no_match`); retire of USyd 5a27d467 succeeded.
+- Guard: `cf-247-s1885-golden-specimen-recheck-contract`.
+
 **S2-Dev-B, 10 Dec 2026 17:55 AEDT: PR J part 1 live; part 2 (intakes, closing dates, durations) recorded before merge (APPROVED BY NAME, Platform Admin 10 Dec 2026 15:33 AEDT).**
 - Part 1 (s1883, Pilot #2177) is live.
   - The reader container was deployed and confirmed by S2 COORD: build 3756a2fc17b0.
