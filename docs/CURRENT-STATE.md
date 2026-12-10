@@ -1,3 +1,11 @@
+**S2-Dev-B, 10 Dec 2026 23:30 AEDT: "IELTS every-band whole-word fix" recorded before merge (APPROVED BY NAME, Platform Admin 10 Dec 2026 23:05 AEDT, in the Dev-B chat; DEVB-20261210-063).**
+- Defect: D74's every-band rule matched "all band" inside "overall band". In a block such as "minimum overall band of 5.5 (with no individual band below 5.0)", the earlier "overall band ... 5.5" match won, so all four bands were written as 5.5 instead of 5.0.
+- Fix, CF-247 s1887, migration `20261214233000`: the every-band words ("each", "all", "every") match only as whole words (ARE word start `\m`) in `security.ielts_named_block_v2` and `security.english_test_named_block_v1`. One md5-guarded edit each; nothing else changes. The validator md5 does not cover either function, so no requalification.
+- Rehearsals (rolled back): 48543402108 (an overall-only block is now IELTS_BLOCK_INCOMPLETE; "no band less than 6.0" and "all bands at least 6.0" still read complete) and 48543896934 (impact). Of the 72 live D74 IELTS rows, the current reader reproduces 70; the fixed reader gives the same value for 20, a lower band minimum for 49 (the page's own "no band below" rule), and incomplete for 3.
+- After merge (Platform Admin decision 23:05): the courses behind the 49 are re-judged, so D74's supersede-if-differs replaces each row in place; no bulk withdrawal. The 3 incomplete rows are reported to COORD-S1, not withdrawn.
+- Also decided at 23:05: PR J container proof parked (`d74.proof_source` stays db; rollup target `d74-promote` switched off, logged, reverse `enabled = true`). The 4 UQ copies cut at 100,000 characters were re-read in full (on-demand b58373fe, $0); their courses already hold 2027 fee, intake and English, so no fields read was needed.
+- Guard: `cf-247-s1887-ielts-every-band-whole-word-contract`.
+
 **S2-Dev-B, 10 Dec 2026 19:55 AEDT: PR H live; PR M "Read only what is missing" recorded before merge (APPROVED BY NAME, Platform Admin 10 Dec 2026 19:24 AEDT).**
 - PR H (s1885, Pilot #2180) is live. S2 COORD used the re-check route: the UQ golden holds cleared on PASS.
 - PR M, CF-247 s1886, migration `20261214215000` (design `docs/platform/2026-12-10-devb-pr-m-read-only-missing.md`, #1897).
