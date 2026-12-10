@@ -1,3 +1,18 @@
+**S2-Dev-B, 10 Dec 2026 19:55 AEDT: PR H live; PR M "Read only what is missing" recorded before merge (APPROVED BY NAME, Platform Admin 10 Dec 2026 19:24 AEDT).**
+- PR H (s1885, Pilot #2180) is live. S2 COORD used the re-check route: the UQ golden holds cleared on PASS.
+- PR M, CF-247 s1886, migration `20261214215000` (design `docs/platform/2026-12-10-devb-pr-m-read-only-missing.md`, #1897).
+  - `security.read_needed_v1(evidence, route)` returns needed, already_filled_skip or reread_due.
+  - `public.svc_ondemand_submit_v1` drops course pages whose route fields are all filled (fee 2027 active, intake 2027 dated, English, entry, description). It keeps a page whose copy was never read on the route, or whose last good read is older than `read.skip_filled_recheck_days` (30).
+  - The answer gives `already_filled_skip` and `already_filled_by_field`, with one row a run in `pipeline.read_skip_runs`.
+- Prove callers are never filtered: the labels in `read.skip_filled_exempt_tags`, and the requalification read, which sets `ondemand.skip_filled = off`.
+- Settings: `read.skip_filled` (on), `read.skip_filled_fields`, `read.skip_filled_recheck_days`, `read.skip_filled_exempt_tags`.
+- Rehearsal 48508766670 (rolled back): 40 Adelaide pages gave 14 already_filled_skip (fee, intake and English all filled), 2 needed with a field missing, and 24 needed as pages with no course. The submit read 26 and skipped 14. A qualification-labelled submit skipped 0.
+- Not in this change: item 3, the container proof skipping filled rows. It would break D74 reason equivalence, because D74 reaches FIELD_ALREADY_FILLED only after the page checks. The question is with S2 COORD.
+- Guard: `cf-247-s1886-read-only-missing-contract`. Merges after S2-Build's PR L (#2181).
+- Data work during the freeze:
+  - Every course D74 ever held as IELTS_BLOCK_INCOMPLETE already has an active English row (0 empty), so those are old refusals, not gaps.
+  - `d74.proof_source = container` is not in effect: the equivalence gate keeps fees and English on the DB proof (DEVB-046).
+
 **S2-Dev-B, 10 Dec 2026 18:30 AEDT: PR J part 2 live (container 904a50366d00); PR H recorded before merge (APPROVED BY NAME, Platform Admin 10 Dec 2026 15:28 AEDT).**
 - PR J part 2 (s1884, Pilot #2179) is live. S2 COORD deployed and confirmed the container (build 904a50366d00) and set `d74.equivalence_scope` to `build`.
 - Equivalence on 904a50366d00, so far **0 differences**:
