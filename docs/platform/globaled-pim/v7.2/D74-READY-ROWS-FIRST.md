@@ -40,3 +40,5 @@ Admission rules do not change.
 
 - 10 Dec 2026 21:28 AEDT: built; pre-flight passed. La Trobe job `163505bc` is left as it is: COORD started it at 21:14.
 - 10 Dec 2026 21:30 AEDT: rehearsal 48524293170 passed and was rolled back (md5 89551713). The validator qualified under its new md5 inside the rehearsal. Note: this release changes the D74 build key, so stored page proofs are proved again once under the new key.
+- 10 Dec 2026 21:35 AEDT: merged and live (admin #1901, Pilot #2184, migration `20261214230000`). The validator qualified under its new md5 in the release (qualification 37, 21:35:33 AEDT), and `d74.intakes_tick_seconds` is 30.
+- 10 Dec 2026 21:47 AEDT: fault found. `d74_ready_rows_v1` counted only proofs of the current inputs key, so after the re-key La Trobe `163505bc` counted 0 and another La Trobe job was picked first. Correction (migration `20261214231000`, under the same approval): the count reads the newest stored proof of each page, whatever its key.
