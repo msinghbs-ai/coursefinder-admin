@@ -9957,3 +9957,20 @@ Rehearsal (rolled back) 48003431616: default_timezone Australia/Melbourne; VU 08
 - **Requalification:** ACU v20 fees and intakes `NO_OWNED_COURSE_EVIDENCE` (the `?type=International` view has no stored course pages yet; declared-view re-capture fills it), scholarships qualified as v21 (D56 pending). UOW v24 fees and intakes `NO_OWNED_COURSE_EVIDENCE`: a `{year}` query is not matched to stored `year=2027` pages, so UOW stays on v17/v22 (engine gap).
 - **D74 fees and English (item 7):** hour to 10:38, fees 8 jobs, English 12, intakes 72; open part-way jobs fees 40, English 44, intakes 148. Not changed: `d74.field_rows_per_batch` has range 1 to 40 (already 40), so "about 400" is outside the setting; the tick shares rollup group A and last started 10:21 although due every 2 minutes, so a longer `d74.fields_tick_seconds` would take time from the other group A ticks. For the Platform Admin.
 - **Held for the Platform Admin:** La Trobe 2027 calendar record; golden fee holds; D74 range; CQU gaps 4958/4980/4984 (brain exceptions, no restart route); declared-click selectors (stored markup not readable from this session); scholarship step (the 7,945 page_text reads do not feed `scholarship_pages.facts`); UWA JSON list (address not recorded). The flow page artifact is not visible to this session; decisions recorded in `docs/platform/globaled-pim/v7.2/DECISIONS.md` (10 Dec d and the open list).
+
+10 December 2026 11:05 AEDT, S2-Build: D74 one judgement per job (Pilot PR A) built and rehearsed.
+- **Approval:** Platform Admin by name, 10 Dec 2026 10:42 AEDT (RULE 0), relayed in COORD-20261210-1045-BUILD. Record: `docs/platform/globaled-pim/v7.2/D74-ONE-JUDGEMENT-PER-JOB.md`.
+- **Cause, measured live on a 589-page job:**
+  - The fee proofs took 63.1 s, of which `d74_course_pages_v1` took 49.8 s.
+  - Inside that, `d74_shared_hosts_v1` ran once per page (37.0 s), and the printed-CRICOS lookup scanned every course of the university for each page (6.8 s).
+  - Each 40-row batch then proved the whole job again.
+- **Pilot migration `20261214120000`:**
+  - The shared hosts are read once per call (scalar subquery); the result is identical.
+  - A partial index on `course_registrations (upper(btrim(registration_code)))` for the CRICOS scheme.
+  - `d74.field_rows_per_batch`: range 1 to 2000, value 400. `d74.field_readbacks_per_batch`: range 1 to 500. The intake twins get the same ranges with their values unchanged.
+  - Admission rules are unchanged.
+- **Checks:**
+  - Pre-flight passed above live head `20261214110500`.
+  - Rolled-back rehearsal 48436010436 passed: the same 589 rows, all bound, with the same fingerprint `cb855fcd…`.
+  - Spec `cf-247-d74-one-judgement-contract` (4 tests) and the guards s42, s57 and s980 pass.
+- **Before:** fees and English batches per hour (last 6 h) were 28/35, 20/25, 8/7, 11/13 and 1/1. Of the 1,984 `fields_v1` jobs in the look-back, 647 had no batch. "After" figures follow at read-back.
