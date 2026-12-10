@@ -10048,3 +10048,11 @@ Rehearsal (rolled back) 48003431616: default_timezone Australia/Melbourne; VU 08
 - **Still configuration:** most entry versions need an `entry.table_mapping` row before they can be sampled.
 - **Design:** `docs/platform/globaled-pim/v7.2/ENTRY-SAMPLE-ONLY-QUALIFICATION.md`.
 - **Spec:** `cf-247-entry-sample-only-contract` (4 tests).
+
+### 10 Dec 2026 16:05 AEDT, S2-Build: Pilot PR G "Gap re-evaluation and feed-proven links" (E-3; approved by name, Platform Admin 10 Dec 2026 15:28 AEDT, COORD-20261210-1530-APPROVED-E1E3)
+
+- Migration `20261214160000_cf247_gap_reevaluation_feed_links.sql` is built and rehearsed (rolled-back run 48476004856).
+- **(a) Gap re-evaluation:** inside the hourly brain tick, open gaps whose playbook solved them are closed. Given-up brain items whose cause changed after they gave up (mapping, calendar, reader rules or confirmed build) are requeued, up to `brain.reevaluate_batch` (50) a run, each with a `gap_reevaluate` receipt. Playbook attempts, waits and advances count from the latest requeue.
+- **(b) Feed-proven links (M2):** official links are also admitted from own-site stored copies captured for the university that print exactly one CRICOS code held by one active course. A data copy needs the university's `all.feed_page_template` rule. Each run checks `batch.feed_link_scan` (500) new readings.
+- **Design:** `docs/platform/globaled-pim/v7.2/GAP-REEVALUATION-AND-FEED-LINKS.md`.
+- **Spec:** `cf-247-gap-reevaluation-feed-links-contract` (3 tests).
