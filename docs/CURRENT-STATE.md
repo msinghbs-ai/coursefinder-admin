@@ -3365,6 +3365,7 @@ Pending paste files (run by the Platform Admin; details and md5 in `docs/paste/R
 
 | File | Run on or after |
 |---|---|
+| `docs/paste/PASTE-20261210-scholarship-award-route.sql` (widens `reader_jobs_route_check` by `scholarship_award_v1`, Pilot PR B; guarded) | Now, after Pilot migration `20261214131000` is live |
 | `docs/paste/PASTE-20261115-cron-legacy-jobs-drop.sql` | Part A any time; Part B from 29 Nov 2026 |
 | `docs/paste/PASTE-20261116-retired-settings-drop.sql` | 29 Nov 2026 |
 | `docs/paste/PASTE-20261116-admission-rule-legacy-unschedule.sql` (the 20 legacy admission rule jobs, PR 2; guarded) | 1 Dec 2026 |
@@ -9986,3 +9987,17 @@ Rehearsal (rolled back) 48003431616: default_timezone Australia/Melbourne; VU 08
   - Rolled-back rehearsal 48436010436 passed: the same 589 rows, all bound, with the same fingerprint `cb855fcd…`.
   - Spec `cf-247-d74-one-judgement-contract` (4 tests) and the guards s42, s57 and s980 pass.
 - **Before:** fees and English batches per hour (last 6 h) were 28/35, 20/25, 8/7, 11/13 and 1/1. Of the 1,984 `fields_v1` jobs in the look-back, 647 had no batch. "After" figures follow at read-back.
+
+### 10 Dec 2026 11:55 AEDT, S2-Build: Pilot PR B "Scholarship award read on the reader container" (approved by name, Platform Admin 10 Dec 2026 10:42 AEDT, COORD-20261210-1045-BUILD)
+
+- Migration `20261214131000_cf247_scholarship_award_read.sql` is built and rehearsed (rolled-back run 48442106423). It also adds a gateway lane `POST /v1/scholarship-award` and the reader-burst route `scholarship_award_v1`.
+- **Model and prompt:** the model is the first of `ai_route_v1('scholarship_extraction')` (qwen3-30b, the gateway's pinned model). The prompt is the active governed `scholarship_ai_prompts` version (v3, sha `1e507e1a…`), checked by its SHA-256 in the gateway. The shadow prompt registry is not read (s553).
+- **Model request:** provider data collection is denied, with zdr and no fallbacks. Page text is fenced. Each call is reserved against `scholarship.award_cap_usd` and the gateway's daily cap.
+- **Input:** each item's stored `page_text_v1` text travels in its chunk's signed settings. Nothing is fetched.
+- **Checks:** the `all.scholarship_*` reader rules, plus the university's own `scholarships.rules` from its active mapping. A rule not set proves nothing.
+- **Recording:** each result is recorded through `scholarship_ai_queue` (run kind `reread`) and `svc_scholarship_ai_record`, with admission rules unchanged. A partial answer is a failed read and is never applied.
+- **Settings (G2):** `scholarship.award_page_chars`, `award_max_tokens`, `award_cap_usd` and `award_items_per_job`.
+- **Pending paste file:** `docs/paste/PASTE-20261210-scholarship-award-route.sql` widens `reader_jobs_route_check`. The Platform Admin runs it after the migration is live.
+- **Then:** COORD deploys the gateway and reader-burst, and sets the four new rule keys.
+- **Design:** `docs/platform/globaled-pim/v7.2/SCHOLARSHIP-AWARD-READ-CONTAINER.md`.
+- **Spec:** `cf-247-scholarship-award-read-contract` (4 tests). `s1320` allows the one new binding call.
