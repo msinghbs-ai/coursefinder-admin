@@ -1,3 +1,10 @@
+**S2-Dev-B, 10 Dec 2026 11:35 AEDT: PR C live; PR D recorded before merge.**
+- PR C (s1880, Pilot #2170): live and read back. Migration `20261214121000` applied (history md5 4f96146e). The setting `reading.fee_schedule_apply_rows` is 50, range 10 to 300, and `svc_worker_settings_v1` returns it. `fee-schedule-etl` v0.9.18 is deployed (version 39). The measure, a re-run of Melbourne's full list, has been asked of COORD.
+- PR D, CF-247 s1881, migration `20261214130100`. `svc_ondemand_submit_v1` no longer queues a fresh item that is already waiting in a job still in flight on the same route and reader version. A job is in flight while its reader_jobs row is open or running, or while its dispatch is queued or dispatched. Such an item is reported as `already_queued`, and reuse is unchanged.
+  - Before the change, 7,945 items for 7,179 pages were queued under `sch-text-20261210`: 766 were queued twice.
+  - Rehearsal probe (rolled back): the first submit read 1 item. The second read 0, reported `already_queued` 1 and made no job.
+  - Guard: `cf-247-s1881-ondemand-submit-skips-queued-contract`.
+
 **S2-Dev-B, 10 Dec 2026 11:25 AEDT: engine changes C, D and E approved by name (Platform Admin 10:42, COORD-20261210-1045-DEVB); PR C recorded before merge.**
 - Design: `docs/platform/2026-12-10-devb-engine-prs-c-d-e.md`. The three changes merge one at a time, in the order C, D, E.
 - PR C, CF-247 s1880, migration `20261214121000` (setting only). `fee-schedule-etl` v0.9.18 applies a registered fee list in chunks of the new pipeline setting `reading.fee_schedule_apply_rows` (50 rows a call, range 10 to 300). Chunks are cut only between course codes, and the proofs per row are the same. A list of any size is written in one request, and sending the request again resumes. Guard: `cf-247-s1880-fee-schedule-apply-chunks-contract`.
