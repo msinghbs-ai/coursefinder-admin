@@ -2,8 +2,13 @@
 
 - **Approved by name:** Platform Admin, 10 Dec 2026 15:27 AEDT (RULE 0), relayed in COORD-20261210-1530-APPROVED-UFR. Sample rules: Platform Admin 15:29 (COORD-20261210-1535-SAMPLES).
 - **Owner:** S2-Build.
-- **Status:** DESIGN, posted to S2 COORD before any build.
-- **Start condition:** the approval says to start only after PR F, G and H have merged. F and G are merged. S2-Dev-B now runs PR J ahead of H, so I have asked COORD-S1 whether PR I may start before H. No branch is opened until then.
+- **Status:** built and rehearsed (migration `20261214180000`, rolled-back rehearsal run 48485854901).
+- **Start:** confirmed by COORD-S1 (COORD-20261210-1655-PR-I): the dependencies were F and G. H was release order only.
+- **Design answers:** S2 COORD (S2-20261210-1705-BUILD):
+  - Q1: a governed `unifinder_prompts` table; `s553` is unchanged.
+  - Q2: rules go inside the draft's own `rules` block.
+  - Q3: the sample rules apply to qualify_v2 as well.
+  - Q4: the same pinned qwen3-30b.
 
 ## Goal
 
@@ -140,3 +145,72 @@ The AU universities that still have gaps after F, G and H. The report per univer
 3. **The qualify_v2 sample.** Should PR I apply the 15:29 sample rules to `uni_adapter_mapping_qualify_v2`'s `sample_only` sample as well (recommended, yes)?
 4. **The model.** Use the same pinned model as the gateway (qwen3-30b, as PR B), or qualify a second authoring model? Authoring a mapping is harder than reading an award. A second model needs its own gateway variable and qualification.
 5. **The start (COORD-S1).** May PR I be built before PR H merges? (S2BUILD-20261210-1646.)
+
+## As built (10 Dec 2026)
+
+### The prompt
+
+- `pipeline.unifinder_prompts` holds the prompt as versions, with one active.
+- `security.unifinder_prompt_set_v1(text, reason)` sets it (Platform Admin or the service) and logs the change.
+- The lane sends the prompt with its SHA-256, and the gateway checks it.
+- No prompt is set by the migration. **COORD sets the UniFinder v1.1 playbook text.** Until then the runner refuses with `UNIFINDER_PROMPT_NOT_SET` and spends nothing.
+
+### The model
+
+- The model is the governed route `ai_route_v1('engine_pilot')`'s first model, the D63 configuration-authoring route.
+- On 10 Dec that route is held (`no_qualified_model`): qwen3-30b is not yet qualified for that service. So the runner refuses with `UNIFINDER_MODEL_NOT_ROUTED` and spends nothing until the model is qualified for the route (or COORD names another governed route).
+
+### The runner
+
+- **Target:** `security.unifinder_run_v1`, run by the rollup target `unifinder-runner` (catalogued, hourly at :23, no cron job).
+- **Choosing work:**
+  - picks universities and fields with `security.unifinder_candidates_v1`;
+  - takes each university's own stored copies with a `page_text_v1` reading;
+  - samples them with `security.field_sample_pick_v1`, under the 15:29 rules, recording the make-up.
+- **Submitting:**
+  - inserts a `pipeline.unifinder_runs` row for each call;
+  - submits one job of route `unifinder_v1`, with a reader version of its own per run, so an earlier read is never reused.
+- **Refusals (no spend):**
+  - `ROUTE_NOT_ENABLED` until the paste file is run;
+  - `UNIFINDER_DAILY_CAP` once the day's recorded spend reaches `unifinder.daily_cap_usd`.
+
+### The gateway and reader route
+
+- Gateway lane `/v1/unifinder-author` (`cloudflare/model-gateway/src/unifinder.ts`).
+- Reader route `unifinder_v1` (`cloudflare/reader-burst/src/unifinder.ts`).
+- **COORD deploys both,** gateway first.
+
+### Checking an answer
+
+`security.unifinder_record_v1`, run by trigger:
+
+- **The block:** only a block for the run's field is used.
+- **Rule proposals** must all hold:
+  - the key is registered for the field, or for `all`;
+  - the value is a list of words of the key's kind;
+  - patterns compile;
+  - the quote is printed on one of the run's stored pages.
+- **Calendar proposals** are logged only.
+- **What is saved:** at most a draft, through `uni_adapter_mapping_save_v1`, with the accepted rules inside the draft's own `rules` block.
+- **What happens next:** the existing requalify workflow (`workflow_requalify_start_v1`, AU universities) qualifies the draft. Autoswitch decides switch-on.
+
+### The qualify_v2 sample (Q3)
+
+`uni_adapter_mapping_qualify_v2`'s `sample_only` sample now follows the same rules, through a guarded edit:
+
+- `security.qualify_failed_pages_v1` lists pages that failed before on the same version with unchanged bytes, and they are left out;
+- recorded exceptions are left out;
+- the sample is stratified;
+- `sample_make_up` is recorded.
+
+A course is left out only when it is an exception for both fees and intakes, because the sample serves both.
+
+### Rehearsal
+
+- Five candidates were found, led by entry (37 open gaps) and fees.
+- The sample picker returned a stratified make-up.
+- The runner refused, as expected, with `UNIFINDER_MODEL_NOT_ROUTED`.
+
+### Paste file
+
+`docs/paste/PASTE-20261210-unifinder-route.sql` widens the route check. Run it after the migration is live.

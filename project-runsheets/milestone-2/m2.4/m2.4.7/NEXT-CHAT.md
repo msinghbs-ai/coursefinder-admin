@@ -4118,3 +4118,15 @@ The reader build deploys only after COORD confirms. Nothing is added to the cons
 - **(b) Feed-proven links (M2):** official links are also admitted from own-site stored copies captured for the university that print exactly one CRICOS code held by one active course. A data copy needs the university's `all.feed_page_template` rule. Each run checks `batch.feed_link_scan` (500) new readings.
 - **Design:** `docs/platform/globaled-pim/v7.2/GAP-REEVALUATION-AND-FEED-LINKS.md`.
 - **Spec:** `cf-247-gap-reevaluation-feed-links-contract` (3 tests).
+
+### 10 Dec 2026 17:25 AEDT, S2-Build: Pilot PR I "UniFinder runner in the reader container" (approved by name, Platform Admin 10 Dec 2026 15:27 AEDT, COORD-20261210-1530-APPROVED-UFR; start confirmed COORD-20261210-1655-PR-I)
+
+- Migration `20261214180000_cf247_unifinder_runner.sql` is built and rehearsed (rolled-back run 48485854901). It also adds the gateway lane `/v1/unifinder-author` and the reader route `unifinder_v1`.
+- **What it does:** the governed prompt table `pipeline.unifinder_prompts` (no prompt set yet); the runner rollup target `unifinder-runner`; sample rules for every field; drafts only, with rules inside them; and the 15:29 sample rules on qualify_v2 `sample_only`.
+- **Why it spends nothing yet:** the runner refuses until three things are done:
+  - COORD sets the prompt;
+  - qwen3-30b is qualified for the `engine_pilot` route (held today);
+  - the Platform Admin runs `docs/paste/PASTE-20261210-unifinder-route.sql`.
+  The gateway and reader-burst deploys are COORD's.
+- **Design:** `docs/platform/globaled-pim/v7.2/UNIFINDER-RUNNER.md`.
+- **Spec:** `cf-247-unifinder-runner-contract` (3 tests).
