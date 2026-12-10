@@ -1,3 +1,24 @@
+**S2-Dev-B, 10 Dec 2026 16:30 AEDT: PR J part 1 (fees and English) recorded before merge (APPROVED BY NAME, Platform Admin 10 Dec 2026 15:33 AEDT).**
+- Design: `docs/platform/2026-12-10-devb-pr-j-prove-in-container.md` (#1887). Part 1 covers fees and English. Intakes, deadline and duration follow as part 2, one release later. These were the defaults stated in DEVB-023 and DEVB-024; S2 COORD did not overrule them.
+- CF-247 s1883, migration `20261214170000`.
+  - The reader container (fields_v1) now runs D74's page-local fee and English checks against the stored copy it reads (`supabase/functions/coverage-sweep/d74-proof.ts`).
+  - Its rules come from a snapshot built in the database: `security.d74_proof_snapshot_v1` (reader rules, d74 page settings, calendar editions, year context, rules_sha) and the provider's printed-CRICOS register. The snapshot travels with each fields_v1 job and stays outside the item input hash.
+  - A PostgreSQL rule the container cannot translate exactly holds that row for D74.
+- The container's check results are captured into `pipeline.d74_proved_candidates`.
+  - `security.d74_fee_proofs_from_candidates_v1` and `security.d74_english_proofs_from_candidates_v1` give D74's own reasons in D74's own order. The live checks run there: binding, identity, on_filled and the fee level band.
+  - The batch writers read their proofs through `security.d74_*_proofs_pick_v1`. Their writes, receipts, read-back and validation are unchanged.
+- Switch: `d74.proof_source` is `db`. Candidates are used only when the switch is `container`, the job is covered on the current rules_sha, and the equivalence report is clean for its build and rules (`d74.equivalence_min_jobs`, 20).
+- Two new rollup targets, with no cron row:
+  - `d74-proof-compare`: D74 against the container, read-only, written to `pipeline.d74_proof_equivalence`; report from `security.d74_proof_equivalence_report_v1`.
+  - `d74-promote`: off while the switch is `db`.
+  - Measures come from `security.d74_promote_measures_v1`.
+- Rehearsal probe (rolled back, run 48479033156):
+  - snapshots of 15.6, 18.2 and 33.1 KB;
+  - proof source `setting_db`, and the pick fell back to D74 (31 rows);
+  - backlog: 4,088 unjudged (job, field) pairs, an 80-hour drain at the current rate (fees 17, English 34 judged in the hour).
+- After merge, S2 COORD deploys the reader container (new build) and confirms it. New fields_v1 jobs then carry proofs and the comparison fills. The switch is flipped only when the report is clean.
+- Guard: `cf-247-s1883-prove-in-container-contract`.
+
 **S2-Dev-B, 10 Dec 2026 15:15 AEDT: PR D live; PR E recorded before merge, after an old-against-new comparison with identical results.**
 - PR D (s1881, Pilot #2172): live and read back. Migration `20261214130100` applied; `svc_ondemand_submit_v1` md5 is 8452c26a.
 - PR E, CF-247 s1882, migration `20261214140200`. `security.course_page_refind_v1` now judges a university's own stored pages and their reads once per university and transaction (`security.course_page_refind_pages_v1`, a pg_temp cache). Each course then runs only its own tests.
