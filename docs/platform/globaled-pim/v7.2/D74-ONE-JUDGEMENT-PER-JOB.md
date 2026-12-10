@@ -82,7 +82,25 @@ No tick stall has been recorded since the change.
 
 - The target was made protected, like intakes: priority 6 → 5, with reason "COORD 12:40: PR A made each run fast; the 14-day estimate starves it". This is logged as `admin_control_events` 145116 (reverse: set priority 6).
 - COORD also raised `rollup.tick_finish_by_seconds` from 75 to 100 (event 145101).
-- A second measure follows one hour after these changes.
+**Second measure, one hour after the priority change (01:46 to 02:46 UTC), against the hour before:**
+
+| Measure | Hour before | Hour after |
+|---|---|---|
+| `d74-verified-fees-english` runs / deferred | 1 / 30 | 15 / 2 (average run 61.4 s) |
+| `d74-verified-intakes` runs / deferred | about 30 / 1 | 9 / 15 |
+| Batches: fees / English / intakes | 5 / 1 / 55 | 31 / 36 / 27 |
+| Jobs judged for the first time: fees / English / intakes | 5 / 5 / 76 | 31 / 37 / 11 |
+| All rollup deferrals | 436 | 595 |
+
+- D74 tick stalls: none.
+- Unjudged look-back jobs: 1,629 of 2,043.
+
+**Side effect:** with both targets at priority 5, fees/English sorts ahead of intakes on the same due minute, because the tie is broken by name. Its run of about 61 s pushes intakes past the tick finish limit. The options were put to COORD on 10 Dec 13:48 AEDT (S2BUILD-20261210-1348):
+
+- (a) intakes priority 5 → 4 (S2-Build's suggestion);
+- (b) `d74.field_rows_per_batch` 400 → 200;
+- (c) keep the current setting for an hour or two, then return fees/English to priority 6;
+- (d) revert.
 
 ## Guard
 
