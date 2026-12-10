@@ -4175,3 +4175,9 @@ The reader build deploys only after COORD confirms. Nothing is added to the cons
 **Correction (migration `20261214231000`, under the same approval):**
 - The count reads the newest stored proof of each page, whatever its key.
 - It is an ordering hint only: the batch still proves under the current key before it writes.
+
+### 10 Dec 2026 22:45 AEDT, S2-Build: PR O rotation by last attempt (approved by name, Platform Admin 10 Dec 2026 22:22 AEDT, relay 2525)
+
+- **Fault (found 22:08):** the D74 pickers rotated universities by their last *batch*. A university whose jobs end `NO_STRUCTURED_INTAKE_ROWS` writes no batch, so it kept its place at the front every tick. ACAP, NIDA and Griffith held the front with empty jobs, so La Trobe never reached the top 10.
+- **Fix (Pilot migration `20261214232000`, shipped as part of PR O):** universities now rotate by their last *attempt*, which is the later of the last batch and the last judgement for that field. It applies to both pickers. Admission rules do not change.
+- **La Trobe so far:** 124 intake rows admitted today, 79 of them at 21:51 from job `e8c22244`. Stored proofs for job `163505bc` still show 98 proved rows not yet written. Those rows are proved again under the current key before they are written, so some may now be already filled.
