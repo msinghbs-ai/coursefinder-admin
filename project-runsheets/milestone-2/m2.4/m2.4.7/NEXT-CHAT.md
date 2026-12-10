@@ -4303,3 +4303,23 @@ The reader build deploys only after COORD confirms. Nothing is added to the cons
   - The on-demand fix binds 374 of 588 `ELR_NATIVE_EVIDENCE_UNBOUND` courses, including the 22 IELTS rows with copied bands.
   - Rebind: 0 of 50 unbound modules yet, because no requalification has been saved on `11945757b9bd` since its confirmation.
 - **Design:** `docs/platform/globaled-pim/v7.2/D74-FIXES-11DEC.md`. It also lists the configuration causes, which are left as they are.
+
+### 11 Dec 2026 09:55 AEDT, S1-Build-D74-Retry: D74 retry after a hold clears (approved by name, Platform Admin 11 Dec 2026 09:16); recorded before merge
+
+- **Change:** D74 now judges a proved row again after the hold, lock, fence or binding that refused it at the write changes. This applies to fees, intakes and English:
+  - write-side fingerprint `security.d74_write_block_fp_v1`;
+  - the fingerprint is in the row judgement key;
+  - `security.d74_row_retry_due_v1` re-judges the row in the same job too;
+  - job settlement watches `d74_job_judgements.write_block_fp`.
+- **Consolidated (COORD-S1 09:30):**
+  - No re-proof of a value held from the same copy (approved by name 08:04).
+  - The inputs key now holds the values of the settings a judgement reads. Before, any `d74.*` setting change superseded every in-flight proof.
+- **Where:** Pilot migration `20261215030000` (md5-guarded edits to 9 functions) and spec `cf-247-s1896-d74-retry-after-hold-clears-contract`. The rolled-back rehearsal passed (run 48666046059).
+- **Measured in a rolled-back run:**
+  - 146 fee, 650 English and 11 intake rows refused at the write are due for one retry. These include the 132 `NATIVE_FEE_ROW_REFUSED` rows held by `GOLDEN_PAGE_HOLD`.
+  - 73 jobs now watch the write-side state.
+  - 312 busy-job pages already skip re-proof.
+  - A change to a tick setting no longer changes the key.
+  - Candidate picking rises from 2.85 s to 3.21 s (fields) and from 1.03 s to 1.09 s (intakes).
+  - Like every D74 engine change, the build key unsettles all jobs once. The existing tick budgets take that work.
+- **Design:** `docs/platform/globaled-pim/v7.2/D74-RETRY-AFTER-HOLD-CLEARS.md`. It lists what is left, one line each.
