@@ -4148,3 +4148,12 @@ The reader build deploys only after COORD confirms. Nothing is added to the cons
   - Telemetry goes to `pipeline.d74_write_runs`.
 - **Design:** `docs/platform/globaled-pim/v7.2/D74-WRITE-ONCE-PROVED.md`.
 - **Spec:** `cf-247-d74-write-once-proved-contract` (4 tests).
+
+### 10 Dec 2026 21:05 AEDT, S2-Build: PR N live (Pilot #2183, migration 20261214220000); La Trobe measured against the 20-minute target
+
+- **PR N is live:** none of the five D74 batches holds the prior-batch gate any more. Since 20:28 AEDT: 21 write ticks, 79 batches, 75 rows admitted, 0 stops, 0% invalid share, validator lag at most 314 s (reported only). PR L: 728 chunks proved, 0 cut-offs, 0 parks.
+- **La Trobe:** the target was **not met**. Job `163505bc` holds 104 `ROW_VERIFIED` intake rows that are still unwritten; the batch `e9758f13` at 19:10 wrote 40 of the job's rows.
+- **Why:** no gate remains. The intake picker takes one job per university per round: recheck-ready jobs first, then jobs that have never batched (34 of La Trobe's 63 jobs in the look-back), then the newest. On top of that, the intakes tick has a fixed 15 s cutoff.
+- **Proposed engine fix (relay 2506, copied to COORD-S1; needs approval by name; not built):**
+  - order a university's jobs by the proved rows not yet written, counted from PR L's checkpoints;
+  - make the intakes tick cutoff a setting, `d74.intakes_tick_seconds`.
