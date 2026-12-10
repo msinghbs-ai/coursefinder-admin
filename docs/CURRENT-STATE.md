@@ -1,3 +1,23 @@
+**S2-Dev-B, 10 Dec 2026 17:55 AEDT: PR J part 1 live; part 2 (intakes, closing dates, durations) recorded before merge (APPROVED BY NAME, Platform Admin 10 Dec 2026 15:33 AEDT).**
+- Part 1 (s1883, Pilot #2177) is live.
+  - The reader container was deployed and confirmed by S2 COORD: build 3756a2fc17b0.
+  - Readings carry `d74_proof` from 06:02Z.
+  - Equivalence so far: English 12 jobs (399 rows), fees 6 jobs (166 rows), 18 universities, **0 differences**.
+  - `d74.proof_source` stays `db`.
+- Part 2, CF-247 s1884, migration `20261214190000`:
+  - The snapshot adds the intake date formats and year sources, the active intakes mapping's calendar block, and the duration patterns and unit words.
+  - The container (d74-proof v2) answers intake rows (one a fact), closing-date and duration rows. PostgreSQL `to_char` formats are translated exactly or not at all.
+  - New tables `pipeline.d74_proved_rows` and `pipeline.d74_proof_equivalence_rows`. The part 1 tables' field checks are never dropped by a migration.
+  - `security.d74_intake/deadline/duration_proofs_from_candidates_v1` give D74's reasons in D74's order, with the live checks in the database: campus, the approved calendar for Rule B and calendar defaults, manual locks, live intakes, on_filled, the unit register.
+  - The intake, closing-date and duration batches read through the new picks; their existing ticks promote.
+  - New setting `d74.equivalence_scope`: `rules_sha` (default, each university's own rules) or `build` (across universities, plus one equal job on the university's own rules).
+- Rehearsal 48490087335 (rolled back): the snapshot is 16.1 KB with the new keys; the intake pick fell back to D74 (77 rows); one compare tick gave 0 differences.
+- After merge, S2 COORD redeploys the reader container.
+- Guard: `cf-247-s1884-prove-in-container-part2-contract`.
+- Open:
+  - D74 IELTS every-band defect (DEVB-030/031): 48 live rows, 34 courses. Awaiting S2 COORD's data decision and COORD-S1's approval of the fix.
+  - PR K "Courses publish by default" was cancelled (COORD 17:45); nothing was built.
+
 **S2-Dev-B, 10 Dec 2026 16:30 AEDT: PR J part 1 (fees and English) recorded before merge (APPROVED BY NAME, Platform Admin 10 Dec 2026 15:33 AEDT).**
 - Design: `docs/platform/2026-12-10-devb-pr-j-prove-in-container.md` (#1887). Part 1 covers fees and English. Intakes, deadline and duration follow as part 2, one release later. These were the defaults stated in DEVB-023 and DEVB-024; S2 COORD did not overrule them.
 - CF-247 s1883, migration `20261214170000`.
