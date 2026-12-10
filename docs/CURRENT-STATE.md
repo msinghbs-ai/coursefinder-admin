@@ -10204,3 +10204,12 @@ Rehearsal (rolled back) 48003431616: default_timezone Australia/Melbourne; VU 08
 - **Fault (found 22:08):** the D74 pickers rotated universities by their last *batch*. A university whose jobs end `NO_STRUCTURED_INTAKE_ROWS` writes no batch, so it kept its place at the front every tick. ACAP, NIDA and Griffith held the front with empty jobs, so La Trobe never reached the top 10.
 - **Fix (Pilot migration `20261214232000`, shipped as part of PR O):** universities now rotate by their last *attempt*, which is the later of the last batch and the last judgement for that field. It applies to both pickers. Admission rules do not change.
 - **La Trobe so far:** 124 intake rows admitted today, 79 of them at 21:51 from job `e8c22244`. Stored proofs for job `163505bc` still show 98 proved rows not yet written. Those rows are proved again under the current key before they are written, so some may now be already filled.
+
+### 10 Dec 2026 23:12 AEDT, COORD (S2): handback to COORD-S1 and park
+
+- **Handback:** Platform Admin 23:02 ended the S2 COORD delegation (Option B, 14:20). Full in-flight list posted to COORD-S1 as relay S2-20261210-2312-HANDBACK (settings changed today with before and after, configuration saved, open items).
+- **Since 17:40:** checking stays on the database (`d74.proof_source` db; target `d74-proof-compare` off). Validator requalified (qualification 33) after the 19:20 maximum-limits change voided its fingerprint (no D74 writes 19:21 to 20:17). La Trobe intakes on mapping v18 (rendered start dates); La Trobe hands-off admitted 79+ intake rows automatically (57 to 105+). UQ golden holds cleared.
+- **Entry wave 1 (parked mid-wave):** ANU qualified v12, switch-on refused BELOW_D56_MINIMUM; UWA qualified v13, not on (qualification name question); Murdoch v19, 0 rows. Gaps: RMIT (levels as rows) and Melbourne (course-minimum tables) need a new table shape.
+- **Open:** course_url restore (1,612 same-address links) and fill restart (guard window); S2-Build re-find apply (85 courses) refused by its permission check; `page_moved_step_v1` timeouts in the rollup tick; La Trobe capture stage has no automatic route.
+- **AU university coverage (22:45):** courses with a 2027 fee 5,865; with a dated 2027 intake 6,033; with entry requirements 5,538.
+
