@@ -4130,3 +4130,21 @@ The reader build deploys only after COORD confirms. Nothing is added to the cons
   The gateway and reader-burst deploys are COORD's.
 - **Design:** `docs/platform/globaled-pim/v7.2/UNIFINDER-RUNNER.md`.
 - **Spec:** `cf-247-unifinder-runner-contract` (3 tests).
+
+### 10 Dec 2026 20:20 AEDT, S2-Build: Pilot PR L "D74 checkpointed proofs" live (approved by name, Platform Admin 10 Dec 2026 19:24 AEDT, relay 2466); PR N "Write once proved" built (approved by name 19:35, relay 2476)
+
+**PR L is live:** admin #1896, Pilot #2181, migration `20261214210000` (md5 f37d1f4f).
+- **What changed:** D74 page proofs are now made in claimed chunks, stored per page in `pipeline.d74_proof_checkpoints` and resumed. They are proved by the rollup target `d74-proof-chunks` (priority 7). A chunk cut off 3 times parks its job (`PROOF_TIMEOUT_PARKED`, one alert). Telemetry is in `pipeline.d74_proof_runs`. The English block rules are read once per call.
+- **Equivalence:** the whole-job proof was compared with the same proof made 25 pages at a time, on 5 jobs of 450 to 617 pages. Every comparison was equal: fees 568, 377, 174 and 20 rows; English 412, 519, 554 and 341; intakes 391, 966 and 489. The English hash also matched the hash taken before the migration.
+
+**D74 admission is held, for a reason outside PR L:** since 19:20:57 AEDT, both D74 ticks answer `VALIDATOR_QUALIFICATION_REQUIRED` (relay 2488). Raising `validator.batch_size`, `validator.consumer_readbacks_per_run` and `validator.recheck_batch` to 2000 changed the validator md5. The fix is `security.pilot_write_validator_qualify_v1()`, which is COORD's call.
+
+**PR N is built:** migration `20261214220000`, rehearsal 48512602789 passed (rolled back).
+- **What changes:**
+  - One proof per page: container rows where PR J's conditions hold for that page, the database proof for the rest.
+  - The `PRIOR_D57_BATCH_PENDING_OR_STOPPED` gate is removed from the five D74 batches, the pickers and the promoter.
+  - Writes stop only by a university's invalid share (`security.d74_write_stop_v1`, `d74.write_stop_window_hours`) or the existing row holds.
+  - A job's batches are written back to back (`d74.batches_per_job_per_tick`).
+  - Telemetry goes to `pipeline.d74_write_runs`.
+- **Design:** `docs/platform/globaled-pim/v7.2/D74-WRITE-ONCE-PROVED.md`.
+- **Spec:** `cf-247-d74-write-once-proved-contract` (4 tests).
