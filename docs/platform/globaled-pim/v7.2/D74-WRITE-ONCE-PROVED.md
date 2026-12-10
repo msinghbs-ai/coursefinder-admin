@@ -69,3 +69,5 @@ Batch size stays `d74.field_rows_per_batch` / `d74.intake_rows_per_batch`, and t
   - English test kind pages: 600.
   - Readiness: false, as no checkpoints exist yet.
   - Pickers: 4 fee/English and 2 intake candidates, where providers with a pending read-back used to be excluded.
+- 10 Dec 2026 20:28 AEDT: merged and live (admin #1899, Pilot #2183, migration `20261214220000` is the live head). No D74 batch holds the prior-batch gate any more.
+- 10 Dec 2026 21:05 AEDT: La Trobe measured, hands-off. The 20-minute target is not met. Job `163505bc` still holds 104 `ROW_VERIFIED` intake rows, unwritten. They wait behind 34 never-batched jobs in the intake picker's order (one job per university per round), and the intakes tick has a fixed 15 s cutoff. All AU since 20:28: 79 batches, 75 rows admitted, 0 stops, 0% invalid share, validator lag at most 314 s. Proposed engine fix (relay 2506), awaiting approval: order jobs by the proved rows not yet written, and make the intakes cutoff the setting `d74.intakes_tick_seconds`.
