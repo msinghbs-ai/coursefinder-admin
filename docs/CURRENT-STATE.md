@@ -10268,3 +10268,22 @@ Rehearsal (rolled back) 48003431616: default_timezone Australia/Melbourne; VU 08
 - **Not in this change:**
   - The Scheduled jobs and Run Now screens still read only `enabled`, so a paused target shows there as scheduled.
   - There is no sweep that submits every filled page for the yearly refresh.
+
+### 10 Dec 2026 23:58 AEDT, S1-Build-EN: universal English reader (approved by name, Platform Admin 10 Dec 2026 23:08 AEDT); recorded before merge
+
+- **Change ("Update universal reader"):** the English readers now read a score printed *before* the test name, for every country and university ("6.5 IELTS", "79 TOEFL iBT", "58 PTE Academic").
+  - The score is read only from the same line, and only when the words after the name give no overall score.
+  - A score that belongs to what is printed just before it (another test, an ATAR or GPA, a band or a year) is refused.
+- **Where:**
+  - Pilot migration `20261214234000`: `security.ielts_named_block_v2`, `security.english_test_named_block_v1`, `security.ielts_block_rules_v1` and `security.d74_proof_snapshot_v1`. Each is md5-checked against the body after S2-DEV-B's whole-word fix (`20261214233000`), which stays in place.
+  - Reader code: `ondemand.ts` (`readIelts`), `elr-det-reader.ts` and the container mirror `d74-proof.ts`.
+- **New reader rule keys, registered with no values:** `english.score_lead_patterns` and `english.score_lead_owner_patterns`. With no rows, D74 answers exactly as before. Their global values, and one more `english.overall_patterns` form, are set as configuration once the change merges.
+- **Tests:** spec `cf-247-universal-english-reader-contract` (6 tests) plus the English and governance guards pass. The rolled-back rehearsal (run 48550768827) passed.
+- **Measured on stored page text (rolled-back copy):**
+  - 782 pages print an IELTS score before the name. A complete D74 IELTS block goes from 54 to 74 pages (+20), and no existing reading changes value.
+  - Of the five universities named (Melbourne, UNSW, Macquarie, Torrens, UWA), only one UWA page prints this form, so their English gaps have other causes.
+- **Design:** `docs/platform/globaled-pim/v7.2/UNIVERSAL-ENGLISH-READER.md`.
+- **Not in this change:**
+  - A band followed by a full stop ("... less than 6.0.") is still refused by the block readers. This is the commonest form among the 179 pages that now give an incomplete block.
+  - `english.minimum_patterns` has no "less than" form.
+  - `d74-proof.ts` does not yet mirror the whole-word fix.
