@@ -10213,3 +10213,16 @@ Rehearsal (rolled back) 48003431616: default_timezone Australia/Melbourne; VU 08
 - **Open:** course_url restore (1,612 same-address links) and fill restart (guard window); S2-Build re-find apply (85 courses) refused by its permission check; `page_moved_step_v1` timeouts in the rollup tick; La Trobe capture stage has no automatic route.
 - **AU university coverage (22:45):** courses with a 2027 fee 5,865; with a dated 2027 intake 6,033; with entry requirements 5,538.
 
+
+### 10 Dec 2026 23:13 AEDT, S2-Build: handback to COORD-S1 (Platform Admin 23:02); parked
+
+- **Live head:** `20261214232000`. The PR O rotation by last attempt merged at 22:52, via Pilot #2186.
+- **Nothing is mid-gate:** no S2-Build PRs are open and no S2-Build branches remain.
+- **La Trobe job `163505bc`:** nothing is left to write. Proved again under the current key, its rows read `FIELD_ALREADY_FILLED` 260, `RULE_B_NO_MATCHING_START` 39, `OFFICIAL_COURSE_BINDING_MISSING` 7 and `ROW_VERIFIED` 0. The rows that were waiting were written by job `e8c22244` at 21:51 (79 admitted) and by earlier batches.
+- **Counts:** La Trobe admitted 146 intake rows today. Across Australia since 21:35, the D74 ticks wrote 41 batches and admitted 90 rows, with 0 stops and 0 parks.
+- **Still open, for COORD-S1:**
+  - the paste file `PASTE-20261210-unifinder-route.sql`, which PR I waits on;
+  - the binding-missing re-find for 85 courses proven by their CRICOS code, which my session's permission check denied;
+  - a decision on Canberra's `all.course_page_preference`;
+  - the Victoria University courses that hold none of the CRICOS codes its pages print.
+- **Handback relay:** S2BUILD-20261210-2313.

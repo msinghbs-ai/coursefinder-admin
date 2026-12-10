@@ -4181,3 +4181,16 @@ The reader build deploys only after COORD confirms. Nothing is added to the cons
 - **Fault (found 22:08):** the D74 pickers rotated universities by their last *batch*. A university whose jobs end `NO_STRUCTURED_INTAKE_ROWS` writes no batch, so it kept its place at the front every tick. ACAP, NIDA and Griffith held the front with empty jobs, so La Trobe never reached the top 10.
 - **Fix (Pilot migration `20261214232000`, shipped as part of PR O):** universities now rotate by their last *attempt*, which is the later of the last batch and the last judgement for that field. It applies to both pickers. Admission rules do not change.
 - **La Trobe so far:** 124 intake rows admitted today, 79 of them at 21:51 from job `e8c22244`. Stored proofs for job `163505bc` still show 98 proved rows not yet written. Those rows are proved again under the current key before they are written, so some may now be already filled.
+
+### 10 Dec 2026 23:13 AEDT, S2-Build: handback to COORD-S1 (Platform Admin 23:02); parked
+
+- **Live head:** `20261214232000`. The PR O rotation by last attempt merged at 22:52, via Pilot #2186.
+- **Nothing is mid-gate:** no S2-Build PRs are open and no S2-Build branches remain.
+- **La Trobe job `163505bc`:** nothing is left to write. Proved again under the current key, its rows read `FIELD_ALREADY_FILLED` 260, `RULE_B_NO_MATCHING_START` 39, `OFFICIAL_COURSE_BINDING_MISSING` 7 and `ROW_VERIFIED` 0. The rows that were waiting were written by job `e8c22244` at 21:51 (79 admitted) and by earlier batches.
+- **Counts:** La Trobe admitted 146 intake rows today. Across Australia since 21:35, the D74 ticks wrote 41 batches and admitted 90 rows, with 0 stops and 0 parks.
+- **Still open, for COORD-S1:**
+  - the paste file `PASTE-20261210-unifinder-route.sql`, which PR I waits on;
+  - the binding-missing re-find for 85 courses proven by their CRICOS code, which my session's permission check denied;
+  - a decision on Canberra's `all.course_page_preference`;
+  - the Victoria University courses that hold none of the CRICOS codes its pages print.
+- **Handback relay:** S2BUILD-20261210-2313.
