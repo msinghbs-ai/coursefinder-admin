@@ -4157,3 +4157,21 @@ The reader build deploys only after COORD confirms. Nothing is added to the cons
 - **Proposed engine fix (relay 2506, copied to COORD-S1; needs approval by name; not built):**
   - order a university's jobs by the proved rows not yet written, counted from PR L's checkpoints;
   - make the intakes tick cutoff a setting, `d74.intakes_tick_seconds`.
+
+### 10 Dec 2026 21:50 AEDT, S2-Build: Pilot PR O "Ready rows first" live (approved by name, Platform Admin 10 Dec 2026 21:13 AEDT, relay 2509); correction under the same approval
+
+**PR O is live:** admin #1901, Pilot #2184, migration `20261214230000`.
+- **What changed:**
+  - The D74 pickers order each university's jobs by the proved rows not yet written, ahead of jobs that have never batched.
+  - The intakes cutoff is now the setting `d74.intakes_tick_seconds` (30 s).
+  - Validator size settings are left out of the validator md5, so changing them no longer voids its qualification.
+- The migration ran the 44-case validator qualification under the new md5, which passed (qualification 37, 21:35:33 AEDT). Admission was not held across the release.
+
+**Fault found live at 21:47 AEDT:**
+- `security.d74_ready_rows_v1` counted only stored proofs of the *current* inputs key.
+- Each D74 release re-keys the stored proofs, so La Trobe job `163505bc` (104 proved intake rows) counted 0 and was not picked first.
+- The picker chose another La Trobe job instead (`e8c22244`).
+
+**Correction (migration `20261214231000`, under the same approval):**
+- The count reads the newest stored proof of each page, whatever its key.
+- It is an ordering hint only: the batch still proves under the current key before it writes.
