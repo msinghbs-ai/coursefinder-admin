@@ -4078,3 +4078,21 @@ The reader build deploys only after COORD confirms. Nothing is added to the cons
 - **Then:** COORD deploys the gateway and reader-burst, and sets the four new rule keys.
 - **Design:** `docs/platform/globaled-pim/v7.2/SCHOLARSHIP-AWARD-READ-CONTAINER.md`.
 - **Spec:** `cf-247-scholarship-award-read-contract` (4 tests). `s1320` allows the one new binding call.
+
+### 10 Dec 2026 12:55 AEDT, S2-Build: PR A after-hour measure, scheduler priority (COORD 12:40) and the 10 Dec exceptions recorded
+
+- **PR A (Pilot #2171), first hour (00:27 to 01:27 UTC):**
+  - Batches: fees 0 to 5, English 2 to 1, intakes 45 to 55.
+  - Unjudged look-back jobs: 1,718 to 1,663.
+  - The page view takes 5.1 s (was 49.8 s), and fee proofs 18.9 s (was 63.1 s).
+  - The limit was the rollup scheduler: `d74-verified-fees-english` ran once in the hour and was deferred 30 times, on a 14-day run-time estimate (about 56.6 s) that still comes from runs before the change.
+- **Scheduler changes:**
+  - COORD approved option (a). S2-Build set the target's priority from 6 to 5 (`admin_control_events` 145116; reverse: set priority 6).
+  - COORD raised `rollup.tick_finish_by_seconds` from 75 to 100 (event 145101).
+  - A second measure follows one hour after the change.
+- **PR B (Pilot #2173):**
+  - COORD deployed the gateway (run 48449610596) and reader-burst (run 48449748911, build 8d9d64f8614b).
+  - The route paste file was run at 12:45.
+  - S2 COORD does the canary, the build confirmation, the four rule values and the first award job.
+- **The six batch E exceptions** (Melbourne, ECU, Notre Dame, Excelsia, AUCD, AUT) are recorded under "Exceptions (10 Dec)" in `docs/platform/globaled-pim/v7.2/V72-CLOSE-READER-GAPS.md`, the repository copy of section 1c of the "StudySearch v7.2 flow" artifact.
+- Design: `docs/platform/globaled-pim/v7.2/D74-ONE-JUDGEMENT-PER-JOB.md` (After section).

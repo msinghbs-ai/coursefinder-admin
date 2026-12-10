@@ -50,7 +50,39 @@ Before (10 Dec, about 10:50 AEDT; `pipeline.d74_field_batches`, last 6 hours):
 - `d74-verified-fees-english` takes 26 to 35 s per run on average, 117 s at worst.
 - `fields_v1` jobs in the 7-day look-back: 1,984. Of these, 647 have no batch for any field, and 1,718 have never had a judgement recorded.
 
-After: the same measures, read back after deploy and over the following hours, plus the proof time on the same job. These are recorded in the PR read-back and `IMPACT-LEDGER.md`.
+After: merged as Pilot #2171 (migration `20261214125000`), live from 10 Dec 2026 00:27 UTC.
+
+**Read-back on the same 589-page job:**
+
+| Step | Before | After |
+|---|---|---|
+| `d74_course_pages_v1` | 49.8 s | 5.1 s |
+| `d74_fee_proofs_v2` | 63.1 s | 18.9 s |
+
+No tick stall has been recorded since the change.
+
+**First hour (00:27 to 01:27 UTC):**
+
+| Field | Batches, hour before | Batches, hour after | Jobs judged for the first time |
+|---|---|---|---|
+| fees | 0 | 5 | 5 |
+| English | 2 | 1 | 5 |
+| intakes | 45 | 55 | 76 |
+
+- In the look-back (2,035 jobs), 647 still have no batch, and 1,663 have never been judged (was 1,718).
+- Most of these unjudged jobs have no structured fee or IELTS rows, so they are not candidates. Ten fee and ten English candidates were waiting.
+
+**What still limited fees and English was the rollup scheduler:**
+
+- `d74-verified-fees-english` (priority 6) ran once in the hour and was deferred 30 times.
+- `security.rollup_tick_v1` estimates a target's run time from 14 days of runs (the 95th percentile plus 25%, capped by the maximum). For this target that was about 56.6 s, drawn almost entirely from runs before the change. With priority 6 the target ran after the protected targets, so the tick finish limit was reached first and the run was deferred until the target counted as starved (30 minutes).
+- The two runs after the change averaged 31.9 s.
+
+**Changes to the scheduler (COORD, 10 Dec 12:40 AEDT, COORD-20261210-1240-BUILD):**
+
+- The target was made protected, like intakes: priority 6 → 5, with reason "COORD 12:40: PR A made each run fast; the 14-day estimate starves it". This is logged as `admin_control_events` 145116 (reverse: set priority 6).
+- COORD also raised `rollup.tick_finish_by_seconds` from 75 to 100 (event 145101).
+- A second measure follows one hour after these changes.
 
 ## Guard
 

@@ -100,3 +100,20 @@ D74 note: items 5 and 6 change `security.d74_*` bodies, so the D74 build key cha
 - Each live body md5-checked first, each edit point found exactly once, read-back inside each migration.
 - Rolled-back rehearsals: run 48407422368 (all six), 48409108954 (110000 and 110100 after wording edits).
 - Local: the eight item specs (`cf-247-v72close-item1` to `item8`, each with its `// Guards:` line), 278 affected specs and the guards s32, s42, s57, s120, s553, s557, s811, s930, s980 and s1700 (1,594 tests) pass; builds pass; UI map unchanged; test register regenerated (mirrored here).
+
+## Exceptions (10 Dec)
+
+Decided by COORD on 10 Dec 2026 11:50 AEDT (COORD-20261210-1150-BUILD-ANS, batch E of COORD-028). Under GOLD1 and GOLD2 these are gaps, not engine work. D11 and D13 (no page year means no value) and "never convert a fee period" stay as they are. This is the repository copy of section 1c, "Decisions, exceptions and design: 10 Dec 2026", of the "StudySearch v7.2 flow" artifact, which COORD maintains.
+
+- **University of Melbourne:**
+  - Fees: the fee list is registered and applied (14 written on 10 Dec).
+  - Intakes: a gap until a page year is proven. That can now come through `intakes.year_sources` and `mapping_year_context`, where the URL, data feed or handbook path carries the year. `calendar.default_intakes` is not used.
+- **Edith Cowan University:**
+  - Fees: a gap until an official 2027 international fee schedule is found on ecu.edu.au.
+  - Intakes: already held (149).
+- **The University of Notre Dame Australia:**
+  - Fees: a gap. The discipline-rate list has no course CRICOS code, and binding a course to a discipline would be inference.
+  - Calendar: its own-host 2027 academic calendar PDF is stored (evidence `4d909235`, 8 Dec) and already registered as an intake calendar fact source (`0f5f10f5`, status read).
+- **Excelsia:** intakes mapping v3 is active from 10 Dec.
+- **AUCD:** fees and intakes are set by the colleges, not the university's own site, so both are a gap.
+- **Auckland University of Technology:** fees are a gap, because per-credit-point rates are never converted.
