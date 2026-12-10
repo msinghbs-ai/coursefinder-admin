@@ -10293,3 +10293,27 @@ Rehearsal (rolled back) 48003431616: default_timezone Australia/Melbourne; VU 08
   - A band followed by a full stop ("... less than 6.0.") is still refused by the block readers. This is the commonest form among the 179 pages that now give an incomplete block.
   - `english.minimum_patterns` has no "less than" form.
   - `d74-proof.ts` does not yet mirror the whole-word fix.
+
+### 11 Dec 2026 00:32 AEDT, S1-Build-EN: universal English reader live (approved by name, Platform Admin 10 Dec 2026 23:08 AEDT)
+
+- **Merged:** Pilot #2189 at 00:15 (squash `11945757`), after admin #1908.
+- **Live head:** `20261214235000`. The migration was renumbered from `20261214234000` because S1-Build's open s1888 pull request (#2188) claims that version. #2188 now needs a version above `20261214235000`.
+- **Read back:** all four functions carry the change. The keys `english.score_lead_patterns` and `english.score_lead_owner_patterns` are registered. The proof snapshot carries `lead` and `owner_rx`.
+- **Configuration set** (global reader rules, `security.reader_rule_set_v1`):
+  - rule 290: `english.score_lead_patterns`;
+  - rule 291: `english.score_lead_owner_patterns`;
+  - rule 292: `english.overall_patterns`, the two earlier forms plus a score directly before "IELTS".
+- **Live check:**
+  - "a minimum of 6.5 IELTS (Academic) with no band below 6.0" is now a complete block (6.5 / 6.0).
+  - "58 PTE Academic with no communicative skill below 50" is complete (58 / 50).
+  - "ATAR 7.0 IELTS ..." is refused.
+  - "IELTS 6.5 overall (no band below 6.0)" is unchanged.
+- **Reader container:**
+  - Redeployed at 00:18 (run 48554659188, Worker version `e331a0d3`, build `11945757b9bd`, no key rotation).
+  - Canary: fields_v1 jobs `9a41b0f0`, `96e72363` and `4f667959` read 242 items, all ok, each with its `d74_proof`; page_text_v1 is also ok.
+  - Build confirmed by `security.reader_build_confirm_v1` (confirmation 17).
+  - Two "Stream B retained documents" page_text/calendar jobs (13:20 and 13:25 UTC) failed with no build. The same route succeeds on the new build, so these look specific to those documents; they are left for that lane.
+- **Still open:**
+  - a band followed by a full stop is refused by the block readers;
+  - `english.minimum_patterns` has no "less than" form;
+  - `d74-proof.ts` does not mirror the every-band whole-word fix.
