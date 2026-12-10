@@ -113,3 +113,13 @@ No tick stall has been recorded since the change.
 - that nothing is dropped or deleted.
 
 G1: no new job. G3: no consumer object. No spend.
+
+**Incident, reverted (10 Dec 2026, 02:46 to 03:13 UTC):**
+
+- **What failed:** 12 of the 13 runs of `security.rollup_tick_v1` failed on the 120 s statement timeout. Each time it was inside `d74_english_proofs_v2` → `security.ielts_named_block_v1` → `reader_rule_v1`, while the fees/English target judged a large English job.
+- **Why it spread:** at priority 5 that target runs early in the tick, so each timeout cancelled every later group A target. For about 27 minutes, D74 intakes, deadline-duration, gap-controller, stats-15m, data-delivery and others did not run. Each cancelled run was rolled back, so no data was written or lost.
+- **Fix:** S2-Build reverted its own change at 03:12 UTC: priority 5 → 6 (`admin_control_events` 145316). Every tick since 03:13:41 has succeeded.
+- **The options above are withdrawn.**
+- **Root cause, for COORD and the Platform Admin:** `ielts_named_block_v1` looks up four reader rules on every call, which is once per page row. On a large English job the proofs therefore exceed the tick's statement timeout. `d74.fields_tick_seconds` cannot bound this, because it is checked only between jobs.
+- **Proposed fix:** a small engine PR that reads the four rules once per proof call. It needs the Platform Admin's approval by name.
+- **Until then:** fees/English stays at priority 6. At that priority it runs mainly when starved, so at most about one tick in 30 minutes is lost.
