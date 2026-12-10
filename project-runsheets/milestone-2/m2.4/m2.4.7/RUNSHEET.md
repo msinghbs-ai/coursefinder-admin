@@ -4096,3 +4096,17 @@ The reader build deploys only after COORD confirms. Nothing is added to the cons
   - S2 COORD does the canary, the build confirmation, the four rule values and the first award job.
 - **The six batch E exceptions** (Melbourne, ECU, Notre Dame, Excelsia, AUCD, AUT) are recorded under "Exceptions (10 Dec)" in `docs/platform/globaled-pim/v7.2/V72-CLOSE-READER-GAPS.md`, the repository copy of section 1c of the "StudySearch v7.2 flow" artifact.
 - Design: `docs/platform/globaled-pim/v7.2/D74-ONE-JUDGEMENT-PER-JOB.md` (After section).
+
+### 10 Dec 2026 15:40 AEDT, S2-Build: Pilot PR F "Entry module sample_only qualification" (E-1; approved by name, Platform Admin 10 Dec 2026 15:28 AEDT, COORD-20261210-1530-APPROVED-E1E3)
+
+- Migration `20261214150000_cf247_entry_sample_only_qualification.sql` is built and rehearsed (rolled-back run 48472844379).
+- **Submit:** entry with no reviewed cases now submits a sample of the university's own stored entry pages (`security.entry_sample_pages_v1`) as an `e4s-entry` job.
+- **Judgement:** `security.engine_entry_sample_qualify_v1` checks the job's own rows. Values must be printed on the stored page, course rows match by exact unique title, and course policies need a literal section line. It needs `mapping.qualify_min_ok_rows` proven rows, none contradicting an admitted value, and enough pages. It qualifies a version only and admits nothing.
+- **Sample rules (Platform Admin 15:29):**
+  - recorded exceptions (not offered, a Layer 4 entry item, absent on page) are never sampled;
+  - pages that failed before on unchanged bytes are not sampled again;
+  - the sample is stratified by study level, with the new setting `mapping.sample_provider_level_share` (0.5);
+  - the make-up is recorded in the result.
+- **Still configuration:** most entry versions need an `entry.table_mapping` row before they can be sampled.
+- **Design:** `docs/platform/globaled-pim/v7.2/ENTRY-SAMPLE-ONLY-QUALIFICATION.md`.
+- **Spec:** `cf-247-entry-sample-only-contract` (4 tests).
