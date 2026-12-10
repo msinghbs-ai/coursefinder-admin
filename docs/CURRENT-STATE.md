@@ -10234,3 +10234,37 @@ Rehearsal (rolled back) 48003431616: default_timezone Australia/Melbourne; VU 08
   - a decision on Canberra's `all.course_page_preference`;
   - the Victoria University courses that hold none of the CRICOS codes its pages print.
 - **Handback relay:** S2BUILD-20261210-2313.
+
+### 11 Dec 2026 00:20 AEDT, S1-Build: Engine control screen (s1888; renumbered from s1887 and `20261214233000`, which S2-Dev-B's IELTS fix took first; approved by name, Platform Admin 10 Dec 2026 22:47 AEDT, build asked 23:08)
+
+- **What:** a new screen, **Settings › Engine control** (`#environment?tab=engine`), Platform Admin only. Design: `docs/platform/2026-12-10-s1-engine-control-screen.md`.
+- **Shows (read live):** one row per scheduler target (`pipeline.rollup_targets`) with:
+  - group, priority, schedule and state;
+  - last run and its status;
+  - runs, deferrals and failures in the last 24 hours;
+  - rows written in the last 24 hours where recorded (`pipeline.d74_write_runs`).
+
+  It also shows the engine mode, the D74 universities with their pause and kick state, and the recent engine changes.
+- **Controls:** each needs a reason and is logged in `pipeline.admin_control_events` (area `engine`).
+  - Run now: the next scheduler minute runs the target once, through the same run path.
+  - Pause / Resume.
+  - Priority up / down: the protected band is kept.
+  - Restart: stops only a run that has held its target for more than 150 s.
+  - University Kick: a gap re-check plus the D74 ticks for that university, run by the new rollup target `engine-kick`.
+  - Pause university: held out of the D74 pickers.
+- **Engine mode:** setting `engine.mode`. Values: 0 Normal, 1 Catch-up (the gap controller and the D74 targets start first), 2 Yearly refresh (its targets start first; filled pages last read before the switch are read again). It starts at **Normal**, so nothing changes until the Platform Admin switches it.
+- **Pilot migration `20261214234000`:**
+  - md5-guarded edits of `rollup_tick_v1`, the three D74 pickers, `read_needed_v1` and `gap_reevaluate_v1` (it now calls the new provider-scoped `gap_reevaluate_v2`);
+  - new table `pipeline.rollup_target_controls` (target pause and Run now);
+  - new table `pipeline.engine_provider_controls`;
+  - seven `engine.*` settings.
+- **Unchanged:** no cron row (active cron jobs stay at 21), no consumer API object, no manual lock, nothing dropped.
+- **Live migration head after the Pilot merge:** `20261214234000`.
+- **Rehearsals (all rolled back):**
+  - 48546179140 passed.
+  - 48547144799 timed out, and 48547750892 gave up, waiting for the `pipeline.rollup_targets` lock: a scheduler run held it. Pause and Run now therefore moved from new columns to a side table, `pipeline.rollup_target_controls`.
+  - Final rehearsal 48548797736 ran against live head `20261214233000`. The read gave 83 targets, 53 universities, mode 0 and the scheduler on. Every control passed as a signed-in Platform Admin, with 12 engine events logged.
+- **Guard:** `cf-247-s1888-engine-control-contract` (7 tests). The test register and UI map are regenerated. The component register rows are in `pipeline.component_register`; the generated document refreshes daily.
+- **Not in this change:**
+  - The Scheduled jobs and Run Now screens still read only `enabled`, so a paused target shows there as scheduled.
+  - There is no sweep that submits every filled page for the yearly refresh.
