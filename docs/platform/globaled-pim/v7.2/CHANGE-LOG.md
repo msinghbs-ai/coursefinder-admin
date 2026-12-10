@@ -2,6 +2,10 @@
 
 Newest first. Times AEDT.
 
+## 11 Dec 2026
+
+- 08:30 — v7.2 UniFinder writers (approved by name 07:15): review recorded; part 1, the D74 official link writer (Pilot migration `20261215020000`), built and rehearsed. Record: [V72-UNIFINDER-WRITERS-AMENDMENT.md](V72-UNIFINDER-WRITERS-AMENDMENT.md).
+
 ## 10 Dec 2026
 
 - 09:10 — v7.2 close (Pilot #2169) takes COORD additions (i) to (iii) and (v); (iv) week-grid month headings and fee lists with code and amount on separate lines are left out (approval by name needed). See [V72-CLOSE-READER-GAPS.md](V72-CLOSE-READER-GAPS.md).
