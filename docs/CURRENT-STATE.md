@@ -10415,3 +10415,23 @@ Rehearsal (rolled back) 48003431616: default_timezone Australia/Melbourne; VU 08
   - 241 failed plans carried no reason before this change.
 - **Guard:** `cf-247-v72-unifinder-run-engine-contract`. The test register is regenerated.
 - **Design:** `docs/platform/globaled-pim/v7.2/UNIFINDER-RUN-ENGINE.md`.
+
+### 11 Dec 2026 12:20 AEDT, S1-Build-Writers: v7.2 UniFinder writers part 3 (descriptions), with the fee-list route and "not published for the year"; recorded before merge
+
+- **Approval:**
+  - Platform Admin, 07:15: "One PR: links, entry, descriptions".
+  - Restart, 10:46: "Make sure its aligned with v7.2 flow no old jobs, need converted if required".
+  - Addition, 11:20, relayed by COORD-S1: "Keep 2026 labelled; add the route to the writers PR".
+- **Change:** Pilot migration `20261215060000`.
+  - **Description writer** (`security.d74_description_batch_v1`, rollup target `d74-descriptions`): the stored `description_summary_v1` readings on the course's proven link copy become D74 proofs. The checks are converted from course-description-machine: cited spans on the same copy's page text, wording, shape, duplicates, locks and pending items.
+    - A proved reading is admitted under the 10 Nov 2026 machine-admission policy. The receipt names the decided Layer 4 item.
+    - The rest goes to Layer 4, capped at 400 waiting.
+  - **Fee-list route:** `security.fee_schedule_register_v1`, with the public entry `public.svc_fee_schedule_register_v1`.
+  - **Not published for the year:** D74 fees reason `FEE_YEAR_NOT_PUBLISHED`, mapped to the absence class `not_published_for_year`. The earlier value stays.
+- **Rehearsed (rolled back), run 48684207121:** 36 descriptions admitted (USyd 21, UNSW 12, UoN 3) and 152 readings sent to Layer 4. Most went for shape: they are longer than the `enrich.course_description_*` limits.
+- **Part 2 (entry) is not built.** It needs:
+  - a pinned-model entry lane and a qualified model;
+  - AI work is held until the OpenRouter balance reading is fresh;
+  - no deterministic entry reads are stored;
+  - the Platform Admin's decision on machine admission of heading-section rows (PR-A A1 says a person decides).
+- **Guard:** `cf-247-v72-unifinder-writers-descriptions-contract`. The test register is regenerated.
