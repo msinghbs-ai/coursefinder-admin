@@ -1,3 +1,5 @@
+**S1-Build-Admission, 12 Dec 2026 03:35 AEDT: s1919 live; s1920 recorded before merge.** s1920 (Pilot #2218, migration `20261216060000`): cycle UniScout runs closed by their own start are not attached (and not retried every tick). Open for COORD-S1: the 1,150 gated universities have no declared view (UniScout ends NO_DECLARED_VIEW).
+
 **S1-Build-Admission, 12 Dec 2026 03:10 AEDT: s1918 live; s1919 recorded before merge.** s1919 (Pilot #2217, migration `20261216050000`): the cycle's due count and stall alarm count only capturable courses (view open, proven binding).
 
 **S1-Build-Admission, 12 Dec 2026 02:55 AEDT: s1917 live; s1918 recorded before merge.** s1918 (Pilot #2216, migration `20261216040000`): cycle UniScout runs follow the university template (46 stuck runs attached) and several start a tick (`course_cycle.uniscout_starts_per_tick`, `course_cycle.uniscout_max_open_runs`).

@@ -2096,3 +2096,4 @@ Read-back before release: 224 native official-link receipts in seven days, with 
 - 12 Dec 2026 02:15 AEDT, S1-Build-Admission: s1916 live; s1917 NULL-safe cycle filter and capture alarm (migration 20261216030000, Pilot #2215).
 - 12 Dec 2026 02:55 AEDT, S1-Build-Admission: s1917 live; s1918 cycle UniScout runs follow the template (migration 20261216040000, Pilot #2216).
 - 12 Dec 2026 03:10 AEDT, S1-Build-Admission: s1918 live; s1919 due count of capturable courses (migration 20261216050000, Pilot #2217).
+- 12 Dec 2026 03:35 AEDT, S1-Build-Admission: s1919 live; s1920 attach open runs only (migration 20261216060000, Pilot #2218); UniScout NO_DECLARED_VIEW decision with COORD-S1.
