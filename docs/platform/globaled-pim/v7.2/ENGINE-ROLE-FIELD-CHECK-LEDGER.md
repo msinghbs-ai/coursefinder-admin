@@ -66,3 +66,5 @@ Before this change nothing recorded when a course field was last looked at. A va
 | Report | Layer 2/3 › Universities › Field checks adds Open requests and Contract breaches per university. |
 
 - Seed: 5,514 open requests at 54 universities (401 no page). Rehearsal 48773025862 passed rolled back with its self-test. Guard: `cf-247-s1904-field-contracts-gap-requests-contract`.
+- Live read-back (11 Dec 2026 22:40 AEDT): Pilot #2202 merged 22:37, deploy on merge passed; live head `20261215140000`; md5 `field_contract_check_v1` b1390ac6, `field_gap_followup_tg_v1` 21439488, `field_gap_requests_v1` 6ecd98b7, `field_check_report_v1` 7d7b91d1; 13 contract rows; English default test IELTS (setting). 5,515 open gap requests (official link or page 2,117; full English block 1,633; international view 462; fee line 366; CRICOS identity 349; fresh capture 234); 0 contract breaches; 0 writer errors.
+- `ref.fee_periods` took 8 periods from the catalogue, including two long codes ("current indicative annual international tuition", "registered_total_course") that look like source wording; a person should review the list (reference data, no code).
