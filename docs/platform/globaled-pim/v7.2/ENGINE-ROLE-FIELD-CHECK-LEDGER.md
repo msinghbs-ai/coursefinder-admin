@@ -85,3 +85,9 @@ Before this change nothing recorded when a course field was last looked at. A va
 - Change (Pilot #2204, migration `20261215160000`): `security.bulk_admit_v1` checks rows set-based (proof checks as rows in `pipeline.bulk_admit_proof_rules`, field contract, binding to the course's bound official page, active and international, no lock, one value a course) and saves new values only through the existing writers (`native_fee_admit_v1`, `elr_det_record_v1`); same is recorded; a different value is held for the D74 path. Receipts in `pipeline.bulk_admission_receipts`; outcomes in the field check ledger. Rollup target `bulk-admit` (group B, every minute) feeds it from container candidates of jobs whose container proof D74 uses.
 - Rehearsal probe on the latest 300 candidates: 20 admitted, 94 same, 4 different (held for D74), 6 duplicates, the rest held with reasons (79 not on the course's bound page, 51 international view, 45 English band checks).
 - Phase b, the edge route with its own key, follows.
+
+## Second scheduler lane (CF-247 s1907, item 2 of COORD-S1's 23:07 brief)
+
+- Approval by name: Platform Admin 11 Dec 2026 23:06 and 23:07 (items 1 to 3; item 2 is parallel proof and judgement).
+- Why: at 23:08 the one rollup lane was busy 521 of 600 seconds; the course page cycle had not run 4 minutes after release.
+- Change (Pilot #2205, migration `20261215170000`): `security.rollup_tick_group_v1(group)`, the live tick copied (md5-checked) with its own lock and a group filter; `security.rollup_tick_v1` keeps group A; cron `rollup-scheduler-b` every minute (active cron jobs 21 to 22), switch `rollup.lane_b_on`. Lane B runs `course-page-cycle`, `bulk-admit`, `d74-verified-intakes` and `gap-controller`; lane A keeps the proof chunks and the fee, English and link writers. A target moves lanes by its `rollup_group` row.
