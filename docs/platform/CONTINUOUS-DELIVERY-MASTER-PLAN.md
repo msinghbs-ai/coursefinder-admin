@@ -2106,3 +2106,4 @@ Read-back before release: 224 native official-link receipts in seven days, with 
 - 12 Dec 2026 07:32 AEDT, S1-Build-Admission: s1926 pending proofs judged again (migration 20261216120000).
 - 12 Dec 2026 07:47 AEDT, S1-Build-Admission: s1925 live; s1927 design change parts D, F, G (migration 20261216130000), Platform Admin approval 12 Dec 07:38.
 - 12 Dec 2026 07:58 AEDT, S1-Build-Admission: s1927 live (Pilot #2225); autobuilder drafted Flinders v21 fee pattern; parts A, B, C next.
+- 12 Dec 2026 08:04 AEDT, S1-Build-Admission: s1928 design change part I (migration 20261216140000), Platform Admin approval 12 Dec 07:59 (parts A to H and I).
