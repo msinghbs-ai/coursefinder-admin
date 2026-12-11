@@ -55,11 +55,11 @@ Pilot migration `20261215070000`, spec `cf-247-s1897-d74-proof-key-scoped-contra
 
 **Expected effect:** repeat proofs from 54% to under 10% of page proofs.
 
-**Live** (merged 19:08, deployed): head `20261215070000`; `security.d74_proof_key_v1` md5 1bf1f336; checkpoint f0680d31, ready dc8a33d3, claim 2a15ef85, prover 863d0b1b; none still reads the judgement key; no self-test object left. Repeat share measured at the next check-ins.
+**Live** (merged 19:08, deployed): head `20261215070000`; `security.d74_proof_key_v1` md5 1bf1f336; checkpoint f0680d31, ready dc8a33d3, claim 2a15ef85, prover 863d0b1b; none still reads the judgement key; no self-test object left. First read-back (19:15): every proof made since the deploy re-proves a page whose earlier proof was 3 to 17 hours old (past the 120-minute lifetime); none repeats a proof under the same key. The lifetime setting `d74.proof_checkpoint_max_age_minutes` is the remaining repeat source for jobs waiting over 2 hours; it is left with COORD-S1 (it guards live-state checks inside the proof).
 
 ## PR 2: other English tests only where the page names one (CF-247 s1898)
 
-Pilot migration `20261215080000`, spec `cf-247-s1898-english-tests-proof-only-named-contract`, Pilot PR #2196. Rehearsal (rolled back) run 48740952056, md5 2262349d: five recent English jobs went from 104 to 15, 47 to 12, 123 to 121, 260 to 2 and 16 to 2 English-test pages; the self-test (an IELTS-only sentence does not match the live patterns, a sentence naming PTE does) passed.
+Pilot migration `20261215080000`, spec `cf-247-s1898-english-tests-proof-only-named-contract`, Pilot PR #2196. Live 19:20: `security.d74_proof_kind_pages_v1` md5 d31a419a, `security.d74_other_test_mention_rx_v1` cd9ac1b1. Rehearsal (rolled back) run 48740952056, md5 2262349d: five recent English jobs went from 104 to 15, 47 to 12, 123 to 121, 260 to 2 and 16 to 2 English-test pages; the self-test (an IELTS-only sentence does not match the live patterns, a sentence naming PTE does) passed.
 
 - `security.d74_other_test_mention_rx_v1(provider)`: one alternation of the provider's (else country, else global) English mention patterns of every test other than IELTS: every reader rule key `mention_patterns_<test>` of field english except IELTS's own (today PTE, TOEFL iBT, OET, Cambridge and CELPIP). A test added later as a key is included with no code change.
 - `security.d74_proof_kind_pages_v1`: kind `english_tests` proves only the pages whose stored page text matches. An IELTS-only page gets one English proof; a page naming PTE gets both. With no patterns at all, every page is proved as before.
@@ -67,7 +67,31 @@ Pilot migration `20261215080000`, spec `cf-247-s1898-english-tests-proof-only-na
 
 ## PR 3: the container proof as the single proof (CF-247 s1899)
 
-Planned. Find why one English row differs (database `IELTS_COMPONENT_MINIMUM_UNPROVED`, container null) and make the container proof match the database rule; fix any other non-reason-only difference the same way; re-enable `d74-proof-compare` until `d74.equivalence_min_jobs` (20) jobs per field match with no difference on the current reader build and rules; then set `d74.proof_source = container` with the Platform Admin's reason. If equivalence is not clean, the switch stays `db` and the differences are reported.
+Pilot migration `20261215090000`, spec `cf-247-s1899-container-proof-safe-switch-contract`, Pilot PR #2197.
+
+**Finding.** The one English row the 10 Dec comparison flagged (database `IELTS_COMPONENT_MINIMUM_UNPROVED`, container none, build 904a50366d00) is not a difference in proof logic:
+
+- In that job the page's reading was reused from a reading made before readings carried a proof, so the container never proved the page.
+- The job still counted as covered: `security.d74_job_rules_v1` counts only readings whose evidence is linked to the provider (`pipeline.evidence_provider_v1`); that page had no provider link, while D74 proves every page on the provider's own host (110 of 111 counted).
+- With `d74.proof_source = container` such a page would have had no judgement at all.
+
+The other 10 Dec differences predate the live reader build (d844fd813447, with the IELTS every-band fix). On the live build, run read-only:
+
+| Field | Jobs | Rows | Differences |
+|---|---|---|---|
+| English | 34 | 385 | 0 |
+| Fees (current rules) | 51 (21 universities) | 666 | 0 |
+
+171 more fee jobs on the live build were read before their university's rules changed (for example Sydney's total-fee rules at 18:16). Their container proofs used the earlier rules, so they are not a fair comparison, and under scope `build` they would mark the build unclean for good.
+
+**Change.**
+1. `security.d74_job_rules_v1` counts every reading D74 proves for the provider (linked to it, or on its own host). A page the container did not prove makes the job not covered, so the job falls back to the database proof.
+2. `security.d74_proof_compare_tick_v1` compares only jobs whose container proofs were made on the provider's current rules.
+3. Rollup target `d74-proof-compare` is on again.
+
+**The switch.** `d74.proof_source` stays `db` and `d74-promote` stays off until `security.d74_proof_equivalence_clean_v1` is true for fees and English on the live build (20 jobs each, no difference). Then both change by setting with the reason "Platform Admin 11 Dec 2026 18:40: Stop proving pages twice; equivalence clean on <n> jobs per field". Jobs the container did not cover still fall back to the database proof. If the report is not clean, the differences are reported and the switch stays `db`.
+
+**Rehearsal** (rolled back, run 48742441991, md5 bf373b33): the flagged job now reads 110 covered of 111 (falls back to the database proof); one compare tick compared 4 job-fields on the live build and current rules, 0 differences.
 
 ## PR 4: runs read their fresh pages (lapse E25, CF-247 s1900)
 
@@ -82,7 +106,7 @@ Planned. Stage kind `uniscout`, first in the `university.standard` template; a v
 | PR | Spec | State |
 |---|---|---|
 | PR 1 proof key | s1897 | Live 19:08 (Pilot #2195) |
-| PR 2 English tests gate | s1898 | Rehearsed; Pilot #2196 open |
-| PR 3 container proof | s1899 | Not started |
-| PR 4 fresh pages read | s1900 | Not started |
-| PR 5 UniScout | s1901 | Not started |
+| PR 2 English tests gate | s1898 | Live 19:20 (Pilot #2196) |
+| PR 3 container proof | s1899 | Rehearsed; Pilot #2197 open; switch after a clean live comparison |
+| PR 4 fresh pages read | s1900 | Built and rehearsed |
+| PR 5 UniScout | s1901 | Built (spec 5/5); rehearsal after PR 4 is live |
