@@ -53,11 +53,13 @@ Pilot migration `20261215070000`, spec `cf-247-s1897-d74-proof-key-scoped-contra
 
 **Rehearsal** (rolled back, run 48740271656, migration md5 58ef5e8e): the dry run and self-test passed. Probe read-back: prover closures 29, 28, 28 and 27 functions; open claims 175, of which 174 moved to the new key; 21,577 fresh stored proofs under the new key; 9 of 20 recent (job, field) pairs ready. The carry-over takes under a second (each key is made once per provider, field and year).
 
-**Expected effect:** repeat proofs from 54% to under 10% of page proofs. Read back live after merge.
+**Expected effect:** repeat proofs from 54% to under 10% of page proofs.
+
+**Live** (merged 19:08, deployed): head `20261215070000`; `security.d74_proof_key_v1` md5 1bf1f336; checkpoint f0680d31, ready dc8a33d3, claim 2a15ef85, prover 863d0b1b; none still reads the judgement key; no self-test object left. Repeat share measured at the next check-ins.
 
 ## PR 2: other English tests only where the page names one (CF-247 s1898)
 
-Planned: Pilot migration `20261215080000`, spec `cf-247-s1898-english-tests-proof-only-named-contract`.
+Pilot migration `20261215080000`, spec `cf-247-s1898-english-tests-proof-only-named-contract`, Pilot PR #2196. Rehearsal (rolled back) run 48740952056, md5 2262349d: five recent English jobs went from 104 to 15, 47 to 12, 123 to 121, 260 to 2 and 16 to 2 English-test pages; the self-test (an IELTS-only sentence does not match the live patterns, a sentence naming PTE does) passed.
 
 - `security.d74_other_test_mention_rx_v1(provider)`: one alternation of the provider's (else country, else global) English mention patterns of every test other than IELTS: every reader rule key `mention_patterns_<test>` of field english except IELTS's own (today PTE, TOEFL iBT, OET, Cambridge and CELPIP). A test added later as a key is included with no code change.
 - `security.d74_proof_kind_pages_v1`: kind `english_tests` proves only the pages whose stored page text matches. An IELTS-only page gets one English proof; a page naming PTE gets both. With no patterns at all, every page is proved as before.
@@ -79,8 +81,8 @@ Planned. Stage kind `uniscout`, first in the `university.standard` template; a v
 
 | PR | Spec | State |
 |---|---|---|
-| PR 1 proof key | s1897 | Rehearsed; Pilot #2195 open; admin record merging first |
-| PR 2 English tests gate | s1898 | Built, spec 3/3; rehearsal next |
+| PR 1 proof key | s1897 | Live 19:08 (Pilot #2195) |
+| PR 2 English tests gate | s1898 | Rehearsed; Pilot #2196 open |
 | PR 3 container proof | s1899 | Not started |
 | PR 4 fresh pages read | s1900 | Not started |
 | PR 5 UniScout | s1901 | Not started |
