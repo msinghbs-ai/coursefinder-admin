@@ -1,3 +1,5 @@
+**S1-Build-Admission, 11 Dec 2026 22:40 AEDT: engine role step 3 (s1904) live.** Pilot #2202 merged 22:37; live head `20261215140000`; 5,515 open gap requests, 0 contract breaches, 0 writer errors. Review `ref.fee_periods` (8 periods taken from the catalogue, two look like source wording).
+
 **S1-Build-Admission, 11 Dec 2026 22:30 AEDT: engine role step 3 (field contracts, relationships, gap requests to UniFinder) recorded before merge (APPROVED BY NAME, Platform Admin 11 Dec 2026 19:28 AEDT).**
 - CF-247 s1904, Pilot #2202, migration `20261215140000`: `pipeline.field_contracts` + `security.field_contract_check_v1` (generic rules as rows; global), `ref.fee_periods` (filled from the catalogue), `pipeline.field_gap_requests` + `pipeline.field_gap_asks` (what to bring), `security.field_gap_requests_v1(provider)` for UniFinder lanes; checked on every new, changed or same ledger value; flags and asks, does not refuse writes yet. Report adds Open requests and Contract breaches per university. Seed: 5,514 open requests at 54 universities.
 - Reference data for a person: 6 of 10 English tests have no score scale (12,486 English rows unchecked).
