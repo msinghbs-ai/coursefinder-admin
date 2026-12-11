@@ -2100,4 +2100,5 @@ Read-back before release: 224 native official-link receipts in seven days, with 
 - 12 Dec 2026 04:05 AEDT, S1-Build-Admission: s1920 live; s1921 UniScout candidate view probe (migration 20261216070000, Pilot #2219).
 - 12 Dec 2026 04:15 AEDT, S1-Build-Admission: s1921 live; s1922 UniScout draft argument order (migration 20261216080000, Pilot #2220).
 - 12 Dec 2026 05:15 AEDT, S1-Build-Admission: s1922 live; s1923 UniScout draft identity and discovery (migration 20261216090000, Pilot #2221).
-- 12 Dec 2026 07:05 AEDT, S1-Build-Admission: s1923 live; s1924 field check ledger records reader status for every reading (migration 20261216100000).
+- 12 Dec 2026 06:40 AEDT, S1-Build-Admission: s1923 live; s1924 field check ledger records reader status for every reading (migration 20261216100000).
+- 12 Dec 2026 06:55 AEDT, S1-Build-Admission: s1924 live (Pilot #2222); 6,777 courses with fees, intakes and English all checked in 24 h (was 2,569).
