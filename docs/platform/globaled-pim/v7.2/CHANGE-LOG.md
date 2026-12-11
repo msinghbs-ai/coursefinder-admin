@@ -4,6 +4,7 @@ Newest first. Times AEDT.
 
 ## 11 Dec 2026
 
+- 19:58 — PR 4 (s1900) live: runs read their fresh pages. PR 5 (s1901, Pilot #2199): the UniScout stage first in university.standard v3, University Profiles, the probe gate. Record: [D74-PROVE-ONCE-AND-UNISCOUT.md](D74-PROVE-ONCE-AND-UNISCOUT.md).
 - 19:45 — PR 3 (s1899) live; live comparison clean (English 26 jobs, fees 20, 0 differences); the proof-source switch waits for the Platform Admin. PR 4 (s1900, Pilot #2198): runs read their fresh pages (E25). New approval by name 19:28: the engine role (check the value, ask for proof, track what is missing), after PR 5. Record: [D74-PROVE-ONCE-AND-UNISCOUT.md](D74-PROVE-ONCE-AND-UNISCOUT.md).
 - 19:30 — PR 2 (English tests gate, s1898) live. "Stop proving pages twice" part 2 (s1899, Pilot #2197): container proof made safe to switch on (coverage counts every own-host page; compare only jobs on current rules; compare on); the switch waits for a clean report. Record: [D74-PROVE-ONCE-AND-UNISCOUT.md](D74-PROVE-ONCE-AND-UNISCOUT.md).
 - 19:20 — PR 1 (proof key, s1897) live. "Skip needless English proofs" (s1898, Pilot #2196): other English tests proved only on pages that name one, from the mention_patterns reader rules; about 60% fewer English-test proofs. Record: [D74-PROVE-ONCE-AND-UNISCOUT.md](D74-PROVE-ONCE-AND-UNISCOUT.md).
