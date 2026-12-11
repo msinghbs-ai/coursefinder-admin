@@ -2104,4 +2104,5 @@ Read-back before release: 224 native official-link receipts in seven days, with 
 - 12 Dec 2026 06:55 AEDT, S1-Build-Admission: s1924 live (Pilot #2222); 6,777 courses with fees, intakes and English all checked in 24 h (was 2,569).
 - 12 Dec 2026 07:25 AEDT, S1-Build-Admission: s1925 mapping autobuilder steps 4 and 8 (migration 20261216110000), Platform Admin approval 12 Dec 06:55.
 - 12 Dec 2026 07:32 AEDT, S1-Build-Admission: s1926 pending proofs judged again (migration 20261216120000).
-- 12 Dec 2026 07:50 AEDT, S1-Build-Admission: s1925 live; s1927 design change parts D, F, G (migration 20261216130000), Platform Admin approval 12 Dec 07:38.
+- 12 Dec 2026 07:47 AEDT, S1-Build-Admission: s1925 live; s1927 design change parts D, F, G (migration 20261216130000), Platform Admin approval 12 Dec 07:38.
+- 12 Dec 2026 07:58 AEDT, S1-Build-Admission: s1927 live (Pilot #2225); autobuilder drafted Flinders v21 fee pattern; parts A, B, C next.
