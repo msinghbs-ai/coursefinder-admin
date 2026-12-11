@@ -1,3 +1,5 @@
+**S1-Build-Admission, 12 Dec 2026 01:50 AEDT: s1914 live; s1915 recorded before merge.** s1915 (Pilot #2213, migration `20261216010000`): a proof run takes one cut-off claim first and then fills the run with other claims, instead of proving one claim a run.
+
 **S1-Build-Admission, 12 Dec 2026 01:45 AEDT: s1913 live; s1914 recorded before merge.** s1914 (Pilot #2212, migration `20261216000000`): the course page cycle captures plain-page and cookie views, never parks a no-view page for the cadence, the mapping check refuses unbuildable views, and a stall raises a critical alert (`course_cycle.stall_ticks`).
 
 **S1-Build-Admission, 12 Dec 2026 01:10 AEDT: s1912 live; s1913 recorded before merge.** s1913 (Pilot #2211, migration `20261215230000`): a D74 proof made before the page's latest page text reading is proved again, so the quote re-check judges on the page text. Proof keys unchanged.
