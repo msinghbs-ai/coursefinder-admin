@@ -4,6 +4,7 @@ Newest first. Times AEDT.
 
 ## 11 Dec 2026
 
+- 21:25 — Field check ledger (s1902) live 21:14. Engine role step 2 (s1903, Pilot #2201, migration `20261215130000`): the international-view window is the mapping setting `page_view.window_chars` (1,000 to 16,000, default 4,000; never the whole page). Record: [ENGINE-ROLE-FIELD-CHECK-LEDGER.md](ENGINE-ROLE-FIELD-CHECK-LEDGER.md).
 - 20:50 — Engine role step 1 (approved by name 19:28 and 20:18): the field check ledger (Pilot s1902, #2200, migration `20261215120000`): one row per course, field and year written on every check by D74, the validator, Layer 4 and the reader (new, changed, same, absent on page, held, no page; re-confirmations move last checked); the reader records the years a page prints; report per university on Layer 2/3 › Universities › Field checks. Record: [ENGINE-ROLE-FIELD-CHECK-LEDGER.md](ENGINE-ROLE-FIELD-CHECK-LEDGER.md).
 - 19:58 — PR 4 (s1900) live: runs read their fresh pages. PR 5 (s1901, Pilot #2199): the UniScout stage first in university.standard v3, University Profiles, the probe gate. Record: [D74-PROVE-ONCE-AND-UNISCOUT.md](D74-PROVE-ONCE-AND-UNISCOUT.md).
 - 19:45 — PR 3 (s1899) live; live comparison clean (English 26 jobs, fees 20, 0 differences); the proof-source switch waits for the Platform Admin. PR 4 (s1900, Pilot #2198): runs read their fresh pages (E25). New approval by name 19:28: the engine role (check the value, ask for proof, track what is missing), after PR 5. Record: [D74-PROVE-ONCE-AND-UNISCOUT.md](D74-PROVE-ONCE-AND-UNISCOUT.md).
