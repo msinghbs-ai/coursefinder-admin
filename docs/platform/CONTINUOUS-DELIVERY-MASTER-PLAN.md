@@ -2084,3 +2084,4 @@ Read-back before release: 224 native official-link receipts in seven days, with 
 - 11 Dec 2026 23:15 AEDT, S1-Build-Admission: approvals 22:56 and 23:06 (COORD-S1 brief items 1 to 3). s1905 course page cycle (no-chat flow, migration 20261215150000, Pilot #2203) rehearsed. Next: s1906 second scheduler lane (parallel proof and judgement), then the bulk admission route.
 - 11 Dec 2026 23:25 AEDT, S1-Build-Admission: s1905 live; s1906 bulk admission route (migration 20261215160000, Pilot #2204) rehearsed. Next: s1907, a second scheduler lane for group B.
 - 11 Dec 2026 23:30 AEDT, S1-Build-Admission: s1907 second scheduler lane (migration 20261215170000, Pilot #2205) rehearsed; merges after s1906.
+- 11 Dec 2026 23:45 AEDT, S1-Build-Admission: s1906 and s1907 live (lane A busy 345 of 600 s, was 521); s1908 fixes (migration 20261215180000, Pilot #2206). Next: bulk route phase b (edge route with its own key), intakes in the container proof.

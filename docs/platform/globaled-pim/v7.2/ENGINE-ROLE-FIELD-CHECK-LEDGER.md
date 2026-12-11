@@ -91,3 +91,10 @@ Before this change nothing recorded when a course field was last looked at. A va
 - Approval by name: Platform Admin 11 Dec 2026 23:06 and 23:07 (items 1 to 3; item 2 is parallel proof and judgement).
 - Why: at 23:08 the one rollup lane was busy 521 of 600 seconds; the course page cycle had not run 4 minutes after release.
 - Change (Pilot #2205, migration `20261215170000`): `security.rollup_tick_group_v1(group)`, the live tick copied (md5-checked) with its own lock and a group filter; `security.rollup_tick_v1` keeps group A; cron `rollup-scheduler-b` every minute (active cron jobs 21 to 22), switch `rollup.lane_b_on`. Lane B runs `course-page-cycle`, `bulk-admit`, `d74-verified-intakes` and `gap-controller`; lane A keeps the proof chunks and the fee, English and link writers. A target moves lanes by its `rollup_group` row.
+- Live read-back of s1906 and s1907 (11 Dec 2026 23:38 AEDT): Pilot #2204 and #2205 merged; live head `20261215170000`; md5 `bulk_admit_v1` e5d93566, `bulk_admit_tick_v1` 97d59bcb, `rollup_tick_v1` fa1fbdb6, `rollup_tick_group_v1` 3bc794a3; cron `rollup-scheduler-b` runs every minute; lane B runs course-page-cycle, bulk-admit, d74-verified-intakes and gap-controller. Lane A busy 345 of 600 seconds (was 521). No new container candidate since the bulk watermark yet.
+
+## Fixes found on the first live ticks (CF-247 s1908)
+
+- The course page cycle's first tick spent all 45 seconds on 100 re-points (`fetch.batch_per_tick` is 100) and requested 1 capture. Re-pointing now stops at `course_cycle.repoint_share_percent` (50) of the tick.
+- `security.field_contract_check_v1` raised "malformed array literal" when a course was not bound (4 errors in `pipeline.field_check_ledger_errors`), so that write's gap requests were lost; the breach is now appended as text and self-tested.
+- Pilot #2206, migration `20261215180000`; rehearsal 48784690083 and the gate dry run passed.
