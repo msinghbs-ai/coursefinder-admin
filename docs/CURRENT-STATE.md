@@ -1,3 +1,5 @@
+**S1-Build-Admission, 12 Dec 2026 02:55 AEDT: s1917 live; s1918 recorded before merge.** s1918 (Pilot #2216, migration `20261216040000`): cycle UniScout runs follow the university template (46 stuck runs attached) and several start a tick (`course_cycle.uniscout_starts_per_tick`, `course_cycle.uniscout_max_open_runs`).
+
 **S1-Build-Admission, 12 Dec 2026 02:15 AEDT: s1916 live; s1917 recorded before merge.** s1917 (Pilot #2215, migration `20261216030000`): NULL-safe no-view wait (s1914 defect: captures 0 from 01:51); the stall alarm watches captures on their own.
 
 **S1-Build-Admission, 12 Dec 2026 02:05 AEDT: s1915 live; s1916 recorded before merge.** s1916 (Pilot #2214, migration `20261216020000`, edge function `ondemand-crawl`): hyphenated cookie names accepted by the capture worker; failed cycle captures retried after `course_cycle.retry_failed_hours`.
