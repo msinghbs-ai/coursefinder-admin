@@ -4,6 +4,7 @@ Newest first. Times AEDT.
 
 ## 11 Dec 2026
 
+- 19:20 — PR 1 (proof key, s1897) live. "Skip needless English proofs" (s1898, Pilot #2196): other English tests proved only on pages that name one, from the mention_patterns reader rules; about 60% fewer English-test proofs. Record: [D74-PROVE-ONCE-AND-UNISCOUT.md](D74-PROVE-ONCE-AND-UNISCOUT.md).
 - 19:15 — "Stop proving pages twice" part 1 (approved by name 18:40): D74 page proofs keyed to what they depend on (Pilot migration `20261215070000`, s1897, #2195), rehearsed. Lane S1-Build-Admission also holds "Skip needless English proofs" and "Build UniScout into the platform". Record: [D74-PROVE-ONCE-AND-UNISCOUT.md](D74-PROVE-ONCE-AND-UNISCOUT.md).
 - 12:20 — v7.2 UniFinder writers part 3 (description writer), with the fee-list route and "not published for the year" (addition approved 11:20). Part 2 (entry) needs decisions, one line each in the record. Record: [V72-UNIFINDER-WRITERS-AMENDMENT.md](V72-UNIFINDER-WRITERS-AMENDMENT.md).
 - 11:45 — v7.2 UniFinder run engine (approved by name 11:19): declared-view capture (E19), pacing, transient retry, refusal reasons, run captures in the admitted qualification. Record: [UNIFINDER-RUN-ENGINE.md](UNIFINDER-RUN-ENGINE.md).
