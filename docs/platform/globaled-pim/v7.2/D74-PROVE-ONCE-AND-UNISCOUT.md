@@ -111,10 +111,37 @@ Pilot migration `20261215100000`, spec `cf-247-s1900-runs-read-fresh-pages-contr
 - **Change.** Once the run's fresh captures have their page text and the marker check has run (both unchanged; a capture without the declared view's marker records `INTL_MARKER_MISSING` and is not presented), the run's fresh course captures with a course on the plan go to `fields_v1` through `public.svc_ondemand_submit_v1` (its skips for already queued or already filled pages apply), with the mapping the run captured with, the D74 reporting year and the run's build. Once per run; the bound-page cycle follows unchanged.
 - **Binding.** Each page is its plan's course page. D74 binds it to that course through the course's own official link and its identity checks (GOLD2); no new identity path is added.
 - **Rehearsal** (rolled back, run 48743227336, md5 60126596): one run in fetch had 334 fresh course captures to present; a finished run had 162 that were never read.
+- **Live** (merged 19:47): head `20261215100000`; `security.workflow_stage_v1` md5 6e936fe3.
 
 ## PR 5: the UniScout stage (CF-247 s1901)
 
-Planned. Stage kind `uniscout`, first in the `university.standard` template; a versioned University Profile (`pipeline.university_profiles`); mapping blocks drafted through `security.uni_adapter_mapping_save_v1`; site maps for `uniscout.map_paths`, a sample of `uniscout.sample_pages` course pages, a three-capture probe; the gate `uniscout.required` (default 1 for new universities, 0 for universities with an active qualified mapping). No AI unless a pinned, qualified model is named in settings; Firecrawl JSON extraction, if used, is a finder only and never feeds admission.
+Pilot migration `20261215110000`, spec `cf-247-s1901-uniscout-stage-contract`, Pilot PR #2199.
+
+**The University Profile** (`pipeline.university_profiles`): one versioned row per university and attempt, with the run, the mapping version it proved, and the profile:
+
+| Part | What it holds |
+|---|---|
+| `course_pages` | Site-map addresses found; linked courses; linked courses found in the maps; the map paths that returned course pages |
+| `international_view` | The declared view the probe used (the mapping's `page_view`) |
+| `value_wording` | The mapping's year context and pattern names, and the provider's active reader rule keys |
+| `shared_pages` | Map addresses by kind (English, entry, credit, scholarships, calendar, fees) from `uniscout.shared_page_patterns` |
+| `exceptions` | Each failure with its reason (no website, no linked courses, no declared view, no buildable view, capture refused, no page text, marker missing, sections missing) |
+| `probe` | Each probe page: stored, page text, marker, missing sections, passed |
+
+**The stage** (engine kind `uniscout`, step plan, `security.uniscout_stage_v1`), one step per tick, deterministic (no AI, no JSON extraction):
+
+1. Mapping: one site map per path in `uniscout.map_paths` on the registered website.
+2. Sampling: `uniscout.sample_pages` linked course pages, one of each study level first.
+3. Probing: the first `uniscout.probe_pages` captured fresh through the declared view, read with `page_text_v1`, checked for the marker and each expected section (the mapping's `page_view.sections`, else `uniscout.expected_sections`).
+4. Passed or failed. A passed profile drafts `sources`, `discovery.include_paths` and a `uniscout` block through `security.uni_adapter_mapping_save_v1` as a draft; qualification and activation stay separate steps. A passed profile of the same mapping within `uniscout.profile_max_age_days` is reused.
+
+**The gate** (`security.uniscout_gate_v1`): with `uniscout.required` = 1 a whole-university fetch does not start until the latest profile passed; a university with an active qualified mapping is held only when `uniscout.required_with_active_mapping` = 1 (default 0). The UniScout stage holds a failed probe where the gate applies; the fetch stage holds a run whose template has a UniScout stage and whose fetch has not started.
+
+**Template** `university.standard` version 3: UniScout first, then the version 2 stages. New runs attach to v3.
+
+**Settings** (Settings › Pipeline settings, section UniScout): `uniscout.map_paths`, `uniscout.sample_pages` (8), `uniscout.probe_pages` (3), `uniscout.required` (1), `uniscout.required_with_active_mapping` (0), `uniscout.profile_max_age_days` (30), `uniscout.shared_page_patterns`, `uniscout.expected_sections`, `uniscout.max_shared_urls` (10).
+
+**Rehearsal** (rolled back, run 48748390807, md5 ec056645): template v3 stages as above; attach version 3; 9 settings; gate over active Australian universities: 42 open, 3 held. The handler also compiles on PostgreSQL 16.
 
 ## Status
 
@@ -123,8 +150,8 @@ Planned. Stage kind `uniscout`, first in the `university.standard` template; a v
 | PR 1 proof key | s1897 | Live 19:08 (Pilot #2195) |
 | PR 2 English tests gate | s1898 | Live 19:20 (Pilot #2196) |
 | PR 3 container proof | s1899 | Live 19:33 (Pilot #2197); comparison clean; switch waits for the Platform Admin |
-| PR 4 fresh pages read | s1900 | Rehearsed; Pilot #2198 open |
-| PR 5 UniScout | s1901 | Built (spec 5/5); rehearsal after PR 4 is live |
+| PR 4 fresh pages read | s1900 | Live 19:47 (Pilot #2198) |
+| PR 5 UniScout | s1901 | Rehearsed; Pilot #2199 open |
 
 ## Next in this lane (approved by name 11 Dec 2026 19:28 AEDT)
 
