@@ -2109,3 +2109,4 @@ Read-back before release: 224 native official-link receipts in seven days, with 
 - 12 Dec 2026 08:04 AEDT, S1-Build-Admission: s1928 design change part I (migration 20261216140000), Platform Admin approval 12 Dec 07:59 (parts A to H and I).
 - 12 Dec 2026 08:10 AEDT, S1-Build-Admission: s1929 capture vet before read (design change part H step 5, migration 20261216150000).
 - 12 Dec 2026 09:01 AEDT, S1-Build-Admission: s1930 capture lane format profiles and screenshots as evidence (design change part A, migration 20261216160000, ondemand-crawl v1.13.0).
+- 12 Dec 2026 09:15 AEDT, S1-Build-Admission: s1931 Layer 3 reading rules from reader holds, judged by the reader, drafts only (design change part C, migration 20261216170000); part B found already built (D66).
