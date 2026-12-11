@@ -4,6 +4,7 @@ Newest first. Times AEDT.
 
 ## 11 Dec 2026
 
+- 19:15 — "Stop proving pages twice" part 1 (approved by name 18:40): D74 page proofs keyed to what they depend on (Pilot migration `20261215070000`, s1897, #2195), rehearsed. Lane S1-Build-Admission also holds "Skip needless English proofs" and "Build UniScout into the platform". Record: [D74-PROVE-ONCE-AND-UNISCOUT.md](D74-PROVE-ONCE-AND-UNISCOUT.md).
 - 12:20 — v7.2 UniFinder writers part 3 (description writer), with the fee-list route and "not published for the year" (addition approved 11:20). Part 2 (entry) needs decisions, one line each in the record. Record: [V72-UNIFINDER-WRITERS-AMENDMENT.md](V72-UNIFINDER-WRITERS-AMENDMENT.md).
 - 11:45 — v7.2 UniFinder run engine (approved by name 11:19): declared-view capture (E19), pacing, transient retry, refusal reasons, run captures in the admitted qualification. Record: [UNIFINDER-RUN-ENGINE.md](UNIFINDER-RUN-ENGINE.md).
 - 11:10 — v7.2 UniFinder writers part 1 aligned with the v7.2 flow after the 10:46 restart: renumbered `20261215040000`; legacy link logic converted; E5, E8 and E9 fixed. Record: [V72-UNIFINDER-WRITERS-AMENDMENT.md](V72-UNIFINDER-WRITERS-AMENDMENT.md).
