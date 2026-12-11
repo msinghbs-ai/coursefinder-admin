@@ -1,3 +1,5 @@
+**S1-Build-Admission, 12 Dec 2026 01:45 AEDT: s1913 live; s1914 recorded before merge.** s1914 (Pilot #2212, migration `20261216000000`): the course page cycle captures plain-page and cookie views, never parks a no-view page for the cadence, the mapping check refuses unbuildable views, and a stall raises a critical alert (`course_cycle.stall_ticks`).
+
 **S1-Build-Admission, 12 Dec 2026 01:10 AEDT: s1912 live; s1913 recorded before merge.** s1913 (Pilot #2211, migration `20261215230000`): a D74 proof made before the page's latest page text reading is proved again, so the quote re-check judges on the page text. Proof keys unchanged.
 
 **S1-Build-Admission, 12 Dec 2026 00:55 AEDT: s1911 live; s1912 recorded before merge.** s1912 (Pilot #2210, migration `20261215220000`): the course page cycle holds a host where the declared view keeps failing (settings `course_cycle.view_fail_streak`, `course_cycle.view_fail_window_hours`) and records VIEW_FAILS_ON_HOST or NO_BUILDABLE_VIEW in the field check ledger, with gap requests.
