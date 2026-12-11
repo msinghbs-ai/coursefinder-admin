@@ -1,3 +1,5 @@
+**S1-Build-Admission, 12 Dec 2026 04:05 AEDT: s1920 live; s1921 recorded before merge.** s1921 (Pilot #2219, migration `20261216070000`): UniScout probes a candidate international view (settings `uniscout.view_candidates`, `uniscout.default_marker`) for universities with no declared view and drafts a proven one (draft only).
+
 **S1-Build-Admission, 12 Dec 2026 03:35 AEDT: s1919 live; s1920 recorded before merge.** s1920 (Pilot #2218, migration `20261216060000`): cycle UniScout runs closed by their own start are not attached (and not retried every tick). Open for COORD-S1: the 1,150 gated universities have no declared view (UniScout ends NO_DECLARED_VIEW).
 
 **S1-Build-Admission, 12 Dec 2026 03:10 AEDT: s1918 live; s1919 recorded before merge.** s1919 (Pilot #2217, migration `20261216050000`): the cycle's due count and stall alarm count only capturable courses (view open, proven binding).
