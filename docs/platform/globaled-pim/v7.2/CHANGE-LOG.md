@@ -4,6 +4,7 @@ Newest first. Times AEDT.
 
 ## 11 Dec 2026
 
+- 11:45 — v7.2 UniFinder run engine (approved by name 11:19): declared-view capture (E19), pacing, transient retry, refusal reasons, run captures in the admitted qualification. Record: [UNIFINDER-RUN-ENGINE.md](UNIFINDER-RUN-ENGINE.md).
 - 11:10 — v7.2 UniFinder writers part 1 aligned with the v7.2 flow after the 10:46 restart: renumbered `20261215040000`; legacy link logic converted; E5, E8 and E9 fixed. Record: [V72-UNIFINDER-WRITERS-AMENDMENT.md](V72-UNIFINDER-WRITERS-AMENDMENT.md).
 - 08:30 — v7.2 UniFinder writers (approved by name 07:15): review recorded; part 1, the D74 official link writer (Pilot migration `20261215020000`), built and rehearsed. Record: [V72-UNIFINDER-WRITERS-AMENDMENT.md](V72-UNIFINDER-WRITERS-AMENDMENT.md).
 

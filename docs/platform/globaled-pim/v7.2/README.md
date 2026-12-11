@@ -26,6 +26,7 @@ The engine is built once (D61). Everything about a country, a university, a cour
 | [READER-FIX-SPACE-AMOUNTS-DATA-PATH.md](READER-FIX-SPACE-AMOUNTS-DATA-PATH.md) | Reader fix approved by name 10 Dec 06:00: space-separated fee amounts (and `amount_unparsed`), and a university's own course data address (`page_view` `data_path`) |
 | [V72-CLOSE-READER-GAPS.md](V72-CLOSE-READER-GAPS.md) | v7.2 close (approved by name 10 Dec 07:52): eight generic reader and self-recovery items (calendar date forms, declared-view re-capture, bare fee amounts, JSON direct reads, country reader rules, fee basis from the period quote, the right stored copy, declared clicks) and the configuration each needs |
 | [V72-UNIFINDER-WRITERS-AMENDMENT.md](V72-UNIFINDER-WRITERS-AMENDMENT.md) | v7.2 UniFinder writers (approved by name 11 Dec 07:15): review of links, entry, descriptions and the rest (exists or missing, flow stage); part 1, the D74 official link writer |
+- [UNIFINDER-RUN-ENGINE.md](UNIFINDER-RUN-ENGINE.md): the university run engine (declared-view capture, pacing, refusal reasons, run captures in qualification).
 | [CHANGE-LOG.md](CHANGE-LOG.md) | Dated record of changes to controls, rules and test-case results |
 | [sql/test-set-measure.sql](sql/test-set-measure.sql) | The read-only query that measures the test set (run it to re-check any figure in TEST-CASES.md) |
 

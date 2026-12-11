@@ -4344,3 +4344,21 @@ The reader build deploys only after COORD confirms. Nothing is added to the cons
   - Proofs for 1,500 UoN candidates took about 8 s.
 - **Guard:** `cf-247-v72-unifinder-link-writer-contract` (10 tests). The test register is regenerated. The UI map is unchanged (no screen change).
 - **Design:** `docs/platform/globaled-pim/v7.2/V72-UNIFINDER-WRITERS-AMENDMENT.md`. Parts 2 (entry) and 3 (descriptions) follow as their own pull requests.
+
+### 11 Dec 2026 11:45 AEDT, S1-Build-Writers: v7.2 UniFinder run engine (approved by name 11:19); recorded before merge
+
+- **Approval:** Platform Admin, 11 Dec 2026 about 11:19 AEDT, relayed by COORD-S1 at 11:20: "Approve: UniFinder run engine PR".
+- **Change:** Pilot migration `20261215050000`, the university run's fetch stage, with:
+  - E19: course pages captured through the declared view;
+  - pacing: `fetch.max_in_flight_per_university`, 15;
+  - one later retry of a transient fault: `fetch.transient_retry_minutes`, 20;
+  - every refusal reason kept on the fetch plan, including `INTL_MARKER_MISSING`;
+  - the capture worker keeps the database's answer instead of a bare `NOT_RECORDED`.
+- **Qualification:** the `admitted` baseline now sees a run's captures through its fetch plans.
+- **E8 and E9** shipped in part 1.
+- **Edits:** md5-guarded edits to `security.workflow_stage_v1` and `security.uni_adapter_mapping_qualify_v2`.
+- **Rehearsed (rolled back), run 48681100007:**
+  - 29 of 2,007 planned course pages have a declared view today;
+  - 241 failed plans carried no reason before this change.
+- **Guard:** `cf-247-v72-unifinder-run-engine-contract`. The test register is regenerated.
+- **Design:** `docs/platform/globaled-pim/v7.2/UNIFINDER-RUN-ENGINE.md`.
