@@ -1,3 +1,5 @@
+**S1-Build-Admission, 12 Dec 2026 02:15 AEDT: s1916 live; s1917 recorded before merge.** s1917 (Pilot #2215, migration `20261216030000`): NULL-safe no-view wait (s1914 defect: captures 0 from 01:51); the stall alarm watches captures on their own.
+
 **S1-Build-Admission, 12 Dec 2026 02:05 AEDT: s1915 live; s1916 recorded before merge.** s1916 (Pilot #2214, migration `20261216020000`, edge function `ondemand-crawl`): hyphenated cookie names accepted by the capture worker; failed cycle captures retried after `course_cycle.retry_failed_hours`.
 
 **S1-Build-Admission, 12 Dec 2026 01:50 AEDT: s1914 live; s1915 recorded before merge.** s1915 (Pilot #2213, migration `20261216010000`): a proof run takes one cut-off claim first and then fills the run with other claims, instead of proving one claim a run.
