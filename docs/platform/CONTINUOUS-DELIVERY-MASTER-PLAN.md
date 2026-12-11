@@ -2087,3 +2087,4 @@ Read-back before release: 224 native official-link receipts in seven days, with 
 - 11 Dec 2026 23:45 AEDT, S1-Build-Admission: s1906 and s1907 live (lane A busy 345 of 600 s, was 521); s1908 fixes (migration 20261215180000, Pilot #2206). Next: bulk route phase b (edge route with its own key), intakes in the container proof.
 - 11 Dec 2026 23:55 AEDT, S1-Build-Admission: s1908 live; s1909 capture lookup fix (migration 20261215190000, Pilot #2207).
 - 12 Dec 2026 00:10 AEDT, S1-Build-Admission: s1909 live (cycle captures); s1910 read-time reserve (migration 20261215200000, Pilot #2208).
+- 12 Dec 2026 00:40 AEDT, S1-Build-Admission: s1910 live (read-time reserve); s1911 page text first (migration 20261215210000, Pilot #2209).

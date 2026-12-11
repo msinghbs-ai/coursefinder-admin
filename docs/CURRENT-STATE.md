@@ -1,3 +1,5 @@
+**S1-Build-Admission, 12 Dec 2026 00:40 AEDT: s1910 live; s1911 recorded before merge.** s1911 (Pilot #2209, migration `20261215210000`): page text first for the course page cycle, and a page text reading cut short by an older limit is read once more, so D74's quote check can see the whole page.
+
 **S1-Build-Admission, 12 Dec 2026 00:10 AEDT: s1909 live (the cycle captures); s1910 recorded before merge.** s1910 (Pilot #2208, migration `20261215200000`): captures stop at `course_cycle.capture_share_percent` (35) of a cycle tick so stored captures are read with `fields_v1` every tick.
 
 **S1-Build-Admission, 11 Dec 2026 23:55 AEDT: s1908 live; s1909 recorded before merge.** s1909 (Pilot #2207, migration `20261215190000`): the course page cycle's capture lookup uses the address index (was about 6 s a link, so no capture was requested).
