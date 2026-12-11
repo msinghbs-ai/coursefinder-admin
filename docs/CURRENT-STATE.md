@@ -1,3 +1,5 @@
+**S1-Build-Admission, 11 Dec 2026 23:55 AEDT: s1908 live; s1909 recorded before merge.** s1909 (Pilot #2207, migration `20261215190000`): the course page cycle's capture lookup uses the address index (was about 6 s a link, so no capture was requested).
+
 **S1-Build-Admission, 11 Dec 2026 23:45 AEDT: s1906 and s1907 live; s1908 fixes recorded before merge.** Live head `20261215170000`: bulk admission route and target `bulk-admit`; second scheduler lane (cron `rollup-scheduler-b`), lane A busy 345 of 600 s (was 521). s1908 (Pilot #2206, migration `20261215180000`): the course page cycle gives re-pointing 50% of a tick (`course_cycle.repoint_share_percent`), and the contract check's course_bound breach no longer raises.
 
 **S1-Build-Admission, 11 Dec 2026 23:30 AEDT: second scheduler lane (s1907) recorded before merge (APPROVED BY NAME, Platform Admin 11 Dec 2026 23:06/23:07).** Pilot #2205, migration `20261215170000`: `security.rollup_tick_group_v1(group)` and cron `rollup-scheduler-b`; lane B runs course-page-cycle, bulk-admit, d74-verified-intakes and gap-controller beside lane A. Merges after s1906 (#2204).
