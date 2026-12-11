@@ -183,3 +183,67 @@ These are registered with no value, so each university's wording is configuratio
 - **Monash:** `all.link_query_allowed_patterns`, its international query view.
 - **RMIT, UNSW and every university whose refused pages show `LINK_NEEDS_PAGE_OF_RECORD`:** `all.course_page_preference` (the course page form).
 - **Every university:** global `all.link_refuse_url_patterns` and `all.link_not_found_patterns` values, from the refusals the writer records.
+
+## Part 3: the description writer, with the fee-list route and "not published for the year" (Pilot migration `20261215060000`)
+
+- **Approved by name:**
+  - 07:15: "One PR: links, entry, descriptions".
+  - Restart, 10:46: "Make sure its aligned with v7.2 flow no old jobs, need converted if required".
+  - Addition, Platform Admin 11:20, relayed by COORD-S1 at 11:22: "Keep 2026 labelled; add the route to the writers PR".
+- **Order:** part 3 shipped before part 2 (entry). See "Part 2: what entry still needs" below.
+
+### Description writer
+
+- **Input:** for each active course with no description, the writer takes the latest own-site copy of the course's proven official link address. That copy must have a `description_summary_v1` reading on its bytes. These are the stored readings that never reached admission.
+- **Proof (D74, field `description`):** these checks are converted from the retiring course-description-machine. Its helper functions are reused; the job is not called.
+  - Every span the reading cites is printed on the same copy's `page_text_v1` text.
+  - Every sentence carries the reader's on-page result.
+  - Claims cite only those spans. A sentence's own quote is a window joined from several spans, so it is not checked word for word.
+  - The wording policy (`security.cdesc_machine_text_check_v1`).
+  - The length and sentence limits (`security.description_text_check_v1`; the limits are `enrich.course_description_*` settings).
+  - No manual lock, no pending Layer 4 item, and no other course of the university with the same text.
+- **Write:** one writer, `security.d74_description_batch_v1`.
+  - A proved reading is admitted under the standing policy for first course descriptions (Platform Admin decision 10 Nov 2026; `enrich.course_description_machine_on` = 1).
+  - The machine account decides a Layer 4 item.
+  - The description is written only when it is empty.
+  - The `pilot_write_v1` receipt names the decided item, so the write validator reads it back with no change to the validator.
+- **Layer 4:** a reading the proof cannot settle (quote, wording, shape or duplicate) goes to a person as `course_description_first_read`, with the proof attached. The queue is capped by `d74.description_layer4_max_pending` (400).
+- **Page text:** a copy with no page text is sent to the page text reader (E8).
+- **Run:** rollup target `d74-descriptions`, every 10 minutes, catalogued. No cron job.
+- **Retired:** course-description-machine and course-description-stale-retire now name this writer as `replaced_by`.
+
+### Fee-list route (addition a)
+
+`security.fee_schedule_register_v1`, with the public entry `public.svc_fee_schedule_register_v1`, registers a university's own fee list in `pipeline.fee_schedule_registrations`. Before this, only the small-provider route created rows. The route requires:
+
+- the Platform Admin or the service, with a reason;
+- the university's own host;
+- one CRICOS provider code;
+- a year in the rolling window;
+- a known basis and period;
+- one row for each provider, address and year.
+
+Every registration is logged. Values are still admitted only through the existing fee schedule route and its checks.
+
+### Not published for the year (addition b)
+
+- D74 fees (`security.d74_fee_proofs_v2`, one md5-guarded edit) records `FEE_YEAR_NOT_PUBLISHED` when the university's own international page, bound to the course, prints only an earlier year's fee. The quote must print that year and be on the page.
+- The gap controller maps the reason to `not_published_for_year` for the reporting year (`pipeline.gap_reason_actions`).
+- The earlier year's value stays live with its year label. Nothing is withdrawn.
+
+### Rehearsal (rolled back, run 48684207121)
+
+| University | Admitted | To Layer 4 | Waiting for page text |
+|---|---|---|---|
+| USyd | 21 | 69 (53 shape, 9 quote, 6 wording, 1 duplicate) | 7 |
+| UNSW | 12 | 52 (42 shape, 8 quote, 2 wording) | 6 |
+| UoN | 3 | 31 (28 shape, 3 quote) | 0 |
+
+- **Shape is the main cause:** most readings are longer than the course description limits (`enrich.course_description_max_chars`, `enrich.course_description_max_sentences`). Those limits are settings for COORD or the Platform Admin to review. They are not code.
+
+## Part 2: what entry still needs (one line each)
+
+- **Model read:** no pinned-model entry read exists. A gateway lane, a reader-container route, the route widening (a paste file) and a model qualified for an entry service are needed. Today no model is qualified for the engine route.
+- **AI is held:** all AI work is held platform-wide while the OpenRouter balance reading is stale (about 9,550 minutes old on 11 Dec 11:40).
+- **Deterministic entry reads:** none are stored yet. `pipeline.aer_section_reads` is empty, and `entry_tables_v1` holds 362 readings.
+- **A decision is needed:** the AER v2 heading-section route was designed so that a person decides and the machine never admits (PR-A A1). Admitting entry rows by machine reverses that, and it needs a new quote-proof action, which means a validator requalification. This is the Platform Admin's decision.
