@@ -2112,3 +2112,4 @@ Read-back before release: 224 native official-link receipts in seven days, with 
 - 12 Dec 2026 09:15 AEDT, S1-Build-Admission: s1931 Layer 3 reading rules from reader holds, judged by the reader, drafts only (design change part C, migration 20261216170000); part B found already built (D66).
 - 12 Dec 2026 09:29 AEDT, S1-Build-Admission: s1930 live (ondemand-crawl v1.13.0). s1932 reader parts K and L (fee inside the international section; labelled IELTS scores; a reason for every empty field), no migration, Newcastle audit fixture.
 - 12 Dec 2026 09:35 AEDT, S1-Build-Admission: s1933 part H steps 1 to 4 (sample over levels and campuses, probe vet, same pages qualified, one verdict), migration 20261216180000.
+- 12 Dec 2026 10:00 AEDT, S1-Build-Admission: s1931 live; s1932 and s1933 merged; s1934 quarterly re-qualification (migration 20261216190000). Reader container release waits for a person (dispatch refused in this session).
