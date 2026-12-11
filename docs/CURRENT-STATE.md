@@ -1,3 +1,5 @@
+**S1-Build-Admission, 12 Dec 2026 00:10 AEDT: s1909 live (the cycle captures); s1910 recorded before merge.** s1910 (Pilot #2208, migration `20261215200000`): captures stop at `course_cycle.capture_share_percent` (35) of a cycle tick so stored captures are read with `fields_v1` every tick.
+
 **S1-Build-Admission, 11 Dec 2026 23:55 AEDT: s1908 live; s1909 recorded before merge.** s1909 (Pilot #2207, migration `20261215190000`): the course page cycle's capture lookup uses the address index (was about 6 s a link, so no capture was requested).
 
 **S1-Build-Admission, 11 Dec 2026 23:45 AEDT: s1906 and s1907 live; s1908 fixes recorded before merge.** Live head `20261215170000`: bulk admission route and target `bulk-admit`; second scheduler lane (cron `rollup-scheduler-b`), lane A busy 345 of 600 s (was 521). s1908 (Pilot #2206, migration `20261215180000`): the course page cycle gives re-pointing 50% of a tick (`course_cycle.repoint_share_percent`), and the contract check's course_bound breach no longer raises.
