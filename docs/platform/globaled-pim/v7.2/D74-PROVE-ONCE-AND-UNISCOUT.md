@@ -93,9 +93,24 @@ The other 10 Dec differences predate the live reader build (d844fd813447, with t
 
 **Rehearsal** (rolled back, run 48742441991, md5 bf373b33): the flagged job now reads 110 covered of 111 (falls back to the database proof); one compare tick compared 4 job-fields on the live build and current rules, 0 differences.
 
+**Live** (merged 19:33): head `20261215090000`; `security.d74_job_rules_v1` md5 3cfb9aa9, `security.d74_proof_compare_tick_v1` cb0089ea; `d74-proof-compare` on. Comparison on the live build and current rules (ticks run on demand, read-only):
+
+| Field | Jobs | Rows | Universities | Differences |
+|---|---|---|---|---|
+| English | 26 | 161 | 7 | 0 |
+| Fees | 20 | 307 | 5 | 0 |
+| Intakes (rows) | 16 | 617 | 5 | 0 |
+
+**Switch: waiting for the Platform Admin.** Setting `d74.proof_source = container` directly was refused by the lane session's safety check; it was not retried another way. The Platform Admin approves it in the chat, or sets it on Settings with the reason "Platform Admin 11 Dec 2026 18:40: Stop proving pages twice; equivalence clean on 20+ jobs per field (English 26, fees 20, 0 differences, build d844fd813447)". Each university also needs one equal job on its own current rules before its jobs use container proofs; intakes stay on the database proof until 20 jobs. `d74-promote` is not proposed (the batches read container proofs through the pick; promote would add a 60-second tick to a full scheduler).
+
 ## PR 4: runs read their fresh pages (lapse E25, CF-247 s1900)
 
-Planned. The `university.standard` read stage reads the run's own fetched captures with `page_text_v1` and `fields_v1` as soon as the fetch stage ends, binding each to its course by the plan's `course_id`; a capture with no international marker (when the mapping declares one) is recorded `INTL_MARKER_MISSING` on the plan and not presented.
+Pilot migration `20261215100000`, spec `cf-247-s1900-runs-read-fresh-pages-contract`, Pilot PR #2198.
+
+- **Lapse.** The read stage starts a controller cycle that reads each course's bound stored page (`pipeline.coverage_course_pages`); a run's own fresh captures are not bound there, so a whole-university run admitted nothing from them and lanes submitted `fields_v1` by hand.
+- **Change.** Once the run's fresh captures have their page text and the marker check has run (both unchanged; a capture without the declared view's marker records `INTL_MARKER_MISSING` and is not presented), the run's fresh course captures with a course on the plan go to `fields_v1` through `public.svc_ondemand_submit_v1` (its skips for already queued or already filled pages apply), with the mapping the run captured with, the D74 reporting year and the run's build. Once per run; the bound-page cycle follows unchanged.
+- **Binding.** Each page is its plan's course page. D74 binds it to that course through the course's own official link and its identity checks (GOLD2); no new identity path is added.
+- **Rehearsal** (rolled back, run 48743227336, md5 60126596): one run in fetch had 334 fresh course captures to present; a finished run had 162 that were never read.
 
 ## PR 5: the UniScout stage (CF-247 s1901)
 
@@ -107,6 +122,10 @@ Planned. Stage kind `uniscout`, first in the `university.standard` template; a v
 |---|---|---|
 | PR 1 proof key | s1897 | Live 19:08 (Pilot #2195) |
 | PR 2 English tests gate | s1898 | Live 19:20 (Pilot #2196) |
-| PR 3 container proof | s1899 | Rehearsed; Pilot #2197 open; switch after a clean live comparison |
-| PR 4 fresh pages read | s1900 | Built and rehearsed |
+| PR 3 container proof | s1899 | Live 19:33 (Pilot #2197); comparison clean; switch waits for the Platform Admin |
+| PR 4 fresh pages read | s1900 | Rehearsed; Pilot #2198 open |
 | PR 5 UniScout | s1901 | Built (spec 5/5); rehearsal after PR 4 is live |
+
+## Next in this lane (approved by name 11 Dec 2026 19:28 AEDT)
+
+The engine role in the v7.2 flow section "Engine role: check the value, ask for proof, track what is missing" (field contracts, proof, relationships, gap requests to UniFinder), built as global capabilities driven by configuration, after PR 1 to PR 5.
