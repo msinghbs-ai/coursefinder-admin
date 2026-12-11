@@ -2114,3 +2114,4 @@ Read-back before release: 224 native official-link receipts in seven days, with 
 - 12 Dec 2026 09:35 AEDT, S1-Build-Admission: s1933 part H steps 1 to 4 (sample over levels and campuses, probe vet, same pages qualified, one verdict), migration 20261216180000.
 - 12 Dec 2026 10:00 AEDT, S1-Build-Admission: s1931 live; s1932 and s1933 merged; s1934 quarterly re-qualification (migration 20261216190000). Reader container release waits for a person (dispatch refused in this session).
 - 12 Dec 2026 10:25 AEDT, Engine lane: s1934 live. s1935 UniScout-Vet per field (plan item E1), migration 20261216200000.
+- 12 Dec 2026 10:30 AEDT, Engine lane: s1936 Engine-OnePreparedPage (plan item E3), migration 20261216210000 plus reader gateway and container; effective at the next reader release.
