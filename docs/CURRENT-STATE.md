@@ -1,3 +1,5 @@
+**S1-Build-Admission, 12 Dec 2026 07:05 AEDT: s1923 live; s1924 recorded before merge.** s1924 (Pilot PR to follow, migration `20261216100000`): the field check ledger records what every fields_v1 reading found for fees, intakes and English (held READER_<status>, READER_NO_ENGLISH, absent on page) for readings D74 would judge, finding a reading's courses also through the course page cycle state and the bound page's exact address; a value outcome is never replaced (last checked only); gap asks for READER_* reasons; the last 24 h re-recorded at release. Admits nothing.
+
 **S1-Build-Admission, 12 Dec 2026 05:15 AEDT: s1922 live; s1923 recorded before merge.** s1923 (Pilot #2221, migration `20261216090000`): UniScout drafts carry identity.rule cricos_on_page and discovery.method map from the probe, so they pass the mapping check (draft only).
 
 **S1-Build-Admission, 12 Dec 2026 04:15 AEDT: s1921 live; s1922 recorded before merge.** s1922 (Pilot #2220, migration `20261216080000`): UniScout's draft mapping call uses the save function's argument order (s1901 defect).
