@@ -1,3 +1,5 @@
+**S1-Build-Admission, 12 Dec 2026 05:15 AEDT: s1922 live; s1923 recorded before merge.** s1923 (Pilot #2221, migration `20261216090000`): UniScout drafts carry identity.rule cricos_on_page and discovery.method map from the probe, so they pass the mapping check (draft only).
+
 **S1-Build-Admission, 12 Dec 2026 04:15 AEDT: s1921 live; s1922 recorded before merge.** s1922 (Pilot #2220, migration `20261216080000`): UniScout's draft mapping call uses the save function's argument order (s1901 defect).
 
 **S1-Build-Admission, 12 Dec 2026 04:05 AEDT: s1920 live; s1921 recorded before merge.** s1921 (Pilot #2219, migration `20261216070000`): UniScout probes a candidate international view (settings `uniscout.view_candidates`, `uniscout.default_marker`) for universities with no declared view and drafts a proven one (draft only).
