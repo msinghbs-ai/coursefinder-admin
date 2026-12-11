@@ -2094,3 +2094,4 @@ Read-back before release: 224 native official-link receipts in seven days, with 
 - 12 Dec 2026 01:50 AEDT, S1-Build-Admission: s1914 live (cycle view fallback, stall alarm); s1915 proof runner fills its run (migration 20261216010000, Pilot #2213).
 - 12 Dec 2026 02:05 AEDT, S1-Build-Admission: s1915 live (proof runner); s1916 cookie names and failed-capture retry (migration 20261216020000, Pilot #2214).
 - 12 Dec 2026 02:15 AEDT, S1-Build-Admission: s1916 live; s1917 NULL-safe cycle filter and capture alarm (migration 20261216030000, Pilot #2215).
+- 12 Dec 2026 02:55 AEDT, S1-Build-Admission: s1917 live; s1918 cycle UniScout runs follow the template (migration 20261216040000, Pilot #2216).
