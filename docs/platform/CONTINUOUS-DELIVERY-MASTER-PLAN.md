@@ -2099,3 +2099,4 @@ Read-back before release: 224 native official-link receipts in seven days, with 
 - 12 Dec 2026 03:35 AEDT, S1-Build-Admission: s1919 live; s1920 attach open runs only (migration 20261216060000, Pilot #2218); UniScout NO_DECLARED_VIEW decision with COORD-S1.
 - 12 Dec 2026 04:05 AEDT, S1-Build-Admission: s1920 live; s1921 UniScout candidate view probe (migration 20261216070000, Pilot #2219).
 - 12 Dec 2026 04:15 AEDT, S1-Build-Admission: s1921 live; s1922 UniScout draft argument order (migration 20261216080000, Pilot #2220).
+- 12 Dec 2026 05:15 AEDT, S1-Build-Admission: s1922 live; s1923 UniScout draft identity and discovery (migration 20261216090000, Pilot #2221).
