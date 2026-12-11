@@ -50,3 +50,19 @@ Before this change nothing recorded when a course field was last looked at. A va
 - Guard: `cf-247-s1903-view-window-mapping-setting-contract`. Rehearsal 48762884028 passed rolled back with its self-test.
 - Live read-back (11 Dec 2026 21:38 AEDT): Pilot #2201 merged 21:33; live head `20261215130000`; `security.uni_adapter_mapping_check_v1` md5 8e4cdf76 (6,000 accepted, 500 refused); edge reader deployed. The Cloudflare reader release for build 8932310b5ecc stopped twice with wrangler's "Container application settings were not fully applied" (runs 48764953605, 48765199260); readings flow on that build and nothing reads differently until a mapping sets the window, but a clean container release is needed before any university sets `page_view.window_chars`.
 - Ledger at 21:38: 128 course fields checked since release (same 89, held 22, no page 8, absent on page 4, the first from the reader's own record: "prints 2022, 2026 only"); 0 writer errors.
+
+## Step 3: field contracts, relationships and gap requests (CF-247 s1904)
+
+- Section text: project doc `claude/engine-role-2026-12-11.md` (Platform Admin 19:25 to 19:28; COORD-S1 22:14). Design posted in the lane mailbox at 22:22.
+- Measured first (live, 2027): no fee without amount or currency, no intake date outside its year, no English score outside a known scale. 6 of the 10 tests in `ref.english_tests` have no score scale, so 12,486 English rows cannot be checked against a scale; that is reference data for a person to fill, not code.
+- Change (Pilot #2202, migration `20261215140000`):
+
+| Part | What it does |
+|---|---|
+| `pipeline.field_contracts` | Rows of generic rules (number_range, ref_member, year_equals, date_in_year, scale_range, required, course_bound) per field and part; global only. `security.field_contract_check_v1` returns every breach as `CONTRACT_<RULE>_<PART>`. |
+| `ref.fee_periods` | The allowed fee periods, filled from the periods the catalogue already holds. |
+| Where it runs | Every value the ledger records as new, changed or same. Step 1 flags and asks; it does not refuse a write. Refusing inside D74 changes the D74 functions (build key) and is a separate proposal. |
+| `pipeline.field_gap_requests` | One request per course, field and year while held, no page or a broken contract; closed by a later new, changed, same or absent on page. `pipeline.field_gap_asks` says what to bring. `security.field_gap_requests_v1(provider)` lists them for the university's UniFinder lane. |
+| Report | Layer 2/3 › Universities › Field checks adds Open requests and Contract breaches per university. |
+
+- Seed: 5,514 open requests at 54 universities (401 no page). Rehearsal 48773025862 passed rolled back with its self-test. Guard: `cf-247-s1904-field-contracts-gap-requests-contract`.

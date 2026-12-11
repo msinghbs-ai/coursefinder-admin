@@ -1,3 +1,7 @@
+**S1-Build-Admission, 11 Dec 2026 22:30 AEDT: engine role step 3 (field contracts, relationships, gap requests to UniFinder) recorded before merge (APPROVED BY NAME, Platform Admin 11 Dec 2026 19:28 AEDT).**
+- CF-247 s1904, Pilot #2202, migration `20261215140000`: `pipeline.field_contracts` + `security.field_contract_check_v1` (generic rules as rows; global), `ref.fee_periods` (filled from the catalogue), `pipeline.field_gap_requests` + `pipeline.field_gap_asks` (what to bring), `security.field_gap_requests_v1(provider)` for UniFinder lanes; checked on every new, changed or same ledger value; flags and asks, does not refuse writes yet. Report adds Open requests and Contract breaches per university. Seed: 5,514 open requests at 54 universities.
+- Reference data for a person: 6 of 10 English tests have no score scale (12,486 English rows unchecked).
+
 **S1-Build-Admission, 11 Dec 2026 21:38 AEDT: international-view window (s1903) live in the database and edge reader; container release held.**
 - Pilot #2201 merged 21:33; live head `20261215130000`; mapping check md5 8e4cdf76 accepts `page_view.window_chars` 1,000 to 16,000. The Cloudflare reader release (build 8932310b5ecc) stopped twice on wrangler's "Container application settings were not fully applied"; readings continue on that build. No university sets the window until a clean container release.
 - Gap (b), intake year from the calendar: designed in the lane mailbox; not built, waiting for COORD-S1 because it conflicts with "never add a year the page does not print" (Platform Admin 20:15).
