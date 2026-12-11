@@ -143,15 +143,25 @@ Pilot migration `20261215110000`, spec `cf-247-s1901-uniscout-stage-contract`, P
 
 **Rehearsal** (rolled back, run 48748390807, md5 ec056645): template v3 stages as above; attach version 3; 9 settings; gate over active Australian universities: 42 open, 3 held. The handler also compiles on PostgreSQL 16.
 
+**Live** (merged 20:01): head `20261215110000`; `security.uniscout_stage_v1` md5 e09586d9, `security.uniscout_gate_v1` 1918a471, `security.workflow_stage_v1` 0897d712.
+
 ## Status
 
 | PR | Spec | State |
 |---|---|---|
 | PR 1 proof key | s1897 | Live 19:08 (Pilot #2195) |
 | PR 2 English tests gate | s1898 | Live 19:20 (Pilot #2196) |
-| PR 3 container proof | s1899 | Live 19:33 (Pilot #2197); comparison clean; switch waits for the Platform Admin |
+| PR 3 container proof | s1899 | Live 19:33 (Pilot #2197); switched to container 19:45 (Platform Admin approval 19:47, set by COORD-S1) |
 | PR 4 fresh pages read | s1900 | Live 19:47 (Pilot #2198) |
-| PR 5 UniScout | s1901 | Rehearsed; Pilot #2199 open |
+| PR 5 UniScout | s1901 | Live 20:01 (Pilot #2199) |
+
+## Measured effect (20:05)
+
+| Change | Measured |
+|---|---|
+| PR 1 proof key | Since 19:08: 5,271 proofs; 0 repeat a page within its lifetime; 4,372 (83%) re-prove pages past the 120-minute lifetime on long-waiting jobs. The target (repeats under 10%) now depends on `d74.proof_checkpoint_max_age_minutes`, left with COORD-S1 because proof rows carry live-state reasons. |
+| PR 2 English tests gate | Since 19:21: English-test proofs 367 against English 1,110 (about one to one before) |
+| PR 3 container proof | Switched 19:45; first 8 minutes: 2 of 20 jobs on container proofs, 18 fall back as designed; 0 differences in 468 live-build comparison rows |
 
 ## Next in this lane (approved by name 11 Dec 2026 19:28 AEDT)
 
