@@ -38,4 +38,13 @@ Before this change nothing recorded when a course field was last looked at. A va
 
 ## Live read-back
 
-*(added after merge)*
+- Pilot #2200 merged 11 Dec 2026 21:14 AEDT (admin #1924 first); deploy on merge passed; Cloudflare reader released on build 978a9f23bba1 (run 48762015358).
+- Live head `20261215120000`. Triggers `field_check_d74`, `field_check_validator`, `field_check_layer4`, `field_check_reader`. md5: `field_check_apply_v1` 97090f37, `field_check_d74_tg_v1` 24dff58f, `field_check_reader_tg_v1` 28e294c0, `field_check_report_v1` ce9c40d1, `admin_field_check_report_v1` 8acf2d35. Setting `field_check.report_window_hours` 24.
+- Seeded 15,260 course-field rows at 57 universities (same 8,705, held 4,962, new 1,187, no page 406). First live writes within minutes (D74 same and held); first reader results on the new build carry `year_presence`; 0 writer errors.
+
+## Step 2: the international-view window (CF-247 s1903)
+
+- Gap (a), put first by COORD-S1 (20:16): with no fee match the reader looked for the view marker in the first 4,000 characters only (a number in the code). Newcastle's markers sit at 3,954 to 5,599 on 75 pages; across all readings of the last 3 days, 167 pages called "not international" print the word first at 4,001 to 8,000 characters and 31 at 8,001 to 16,000.
+- Change (Pilot #2201, migration `20261215130000`): the window is the mapping setting `page_view.window_chars` (configuration per university, 1,000 to 16,000, checked by `security.uni_adapter_mapping_check_v1`); a mapping without it keeps 4,000, so nothing changes at release. Not a whole-page read, and the fee pattern does not switch the check off (both outside the 18:40 approval).
+- Then: the Newcastle lane sets the window through the existing mapping route and re-presents its captures.
+- Guard: `cf-247-s1903-view-window-mapping-setting-contract`. Rehearsal 48762884028 passed rolled back with its self-test.
