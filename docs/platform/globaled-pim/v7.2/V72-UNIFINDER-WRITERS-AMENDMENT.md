@@ -9,7 +9,8 @@
   - Fee lists: "Follow v7.2 design first, told you many times uni specific settings doesn't go to engine".
   - The 85 CRICOS-proven unbound courses: "Missing feature should be amended in v7.2 after review if not exists".
 - **COORD-S1, 07:45:** keep links first and ship the link writer as soon as it is safe. Measure it against the D74 refusals `OFFICIAL_COURSE_BINDING_MISSING`.
-- **Owner:** S1-Build-UniFinder.
+- **Restart approved:** Platform Admin, 11 Dec 2026 10:46 AEDT, in the main chat: "Make sure its aligned with v7.2 flow no old jobs, need converted if required". All work had been stopped at 08:16 and auto-merge taken off Pilot #2191.
+- **Owner:** S1-Build-UniFinder; from the 10:46 restart, S1-Build-Writers.
 - **Status:** part 1 (links) built and rehearsed. Parts 2 and 3 (entry, descriptions) follow as their own pull requests, in that order. Each one is complete and live when it merges.
 
 ## Review: what v7.2 already has, and what is missing
@@ -24,7 +25,67 @@
 | 6 | Sample size scaled to the university | qualify | **Partly exists.** `mapping.qualify_sample_pages` is a G2 setting (20), but it is not scaled to the university's size. Left for the "rest" pull request. |
 | 7 | Generic fee-list hooks | read | Not built. Left for the "rest" pull request. |
 
-## Part 1: the official link writer (Pilot migration `20261215020000`)
+## Alignment review after the restart (11 Dec 2026, S1-Build-Writers)
+
+Part 1 was checked against the one admittance flow ([ADMITTANCE-FLOW.md](ADMITTANCE-FLOW.md)):
+
+| Flow step | Part 1 |
+|---|---|
+| Capture | Reads stored own-site copies and their `page_text_v1` readings only. A page with no stored copy is a UniFinder capture first. |
+| Bind and match (GOLD2) | CRICOS, then the university's own course code from the address path, then the exact unique title. A partial title goes to Layer 4. |
+| Prove | D74 batches and row dispositions (field `official_link`). |
+| Write | One writer, `security.d74_link_batch_v1`, with `pilot_write_v1` receipts. |
+| Validate | The write validator reads every receipt back (`security.d74_validate_pending_v1`). |
+
+**No legacy job is called or revived.** The writer calls none of:
+
+- course-link-search;
+- link-refresh;
+- coverage-bind;
+- `course_url_fill` or its guard 3;
+- entry-matrix-read;
+- aer-machine-admission;
+- course-description-machine;
+- enrich-plan-run.
+
+**Legacy logic converted, and the old parts marked retiring with replaced_by:**
+
+| Legacy part | What v7.2 still needs | Where it now lives |
+|---|---|---|
+| course-link-search, course-link-search-worker, course-relink | Finding candidate pages | The writer's candidates: the bound page, copies captured for the course, university copies printing the CRICOS, and data copies. A page with no stored copy is a UniFinder capture, then this writer. |
+| coverage-bind | Binding the course's page copy | The course's bound page record follows its proven link to the latest own-site copy with page text (E5). |
+| course-url-fill and its guard 3 | Filling `course_url` | The same writer fills it only when it is empty, and never takes it back. |
+| official-link-admit | Admitting links | The same writer, through D74. |
+
+## Engine lapses fixed in part 1
+
+These come from the v7.2 flow section "11 Dec 2026: every action, lesson and engine lapse". Each fix is generic.
+
+- **E5: the link's bound copy was an old copy with no page text.**
+  - Every candidate is now proven on the latest own-site copy of its address that has a `page_text_v1` reading.
+  - An active link whose copy has no reading is bound again to that copy when it proves (new kind `rebind`, receipt `official_course_link_rebind`).
+  - The course's bound page record (`pipeline.coverage_course_pages`) moves to the same copy (event `bound_copy_follows_link`). Field readers take that copy.
+  - Rebinds come second, after pages D74 refused.
+- **E8: fresh captures need page text before reading.**
+  - New `security.page_text_ensure_v1` sends stored copies with no reading to the page text reader ($0).
+  - The writer calls it for copies it could not read.
+  - The workflow read stage waits for the run's fresh captures to be read first.
+  - A copy whose reading failed on the same bytes is reported, not sent again.
+- **E9: the read stage refused the whole university when no field module could run.**
+  - It now reads the page text and ends with `NO_FIELD_MODULE_RAN`.
+  - Admit, validate and publish pass with nothing to do.
+  - This was seen live on 10 Dec in 10 runs: "has no module to run", with fees not active and intakes not bound to the build.
+- `security.workflow_stage_v1` is changed by two exact, md5-guarded edits (md5 `3bd4cc6cc504c75b6211ce7808cbeade`).
+
+**New settings (G2):**
+
+| Setting | Value |
+|---|---|
+| `d74.link_page_text_per_run` | 100 |
+| `reader.page_text_ensure_max` | 500 |
+| `reader.page_text_ensure_wait_minutes` | 30 |
+
+## Part 1: the official link writer (Pilot migration `20261215040000`; first numbered `20261215020000`, renumbered above the live head `20261215030000`)
 
 ### One writer
 

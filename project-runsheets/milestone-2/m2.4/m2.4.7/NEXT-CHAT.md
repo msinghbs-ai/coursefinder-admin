@@ -4323,3 +4323,24 @@ The reader build deploys only after COORD confirms. Nothing is added to the cons
   - Candidate picking rises from 2.85 s to 3.21 s (fields) and from 1.03 s to 1.09 s (intakes).
   - Like every D74 engine change, the build key unsettles all jobs once. The existing tick budgets take that work.
 - **Design:** `docs/platform/globaled-pim/v7.2/D74-RETRY-AFTER-HOLD-CLEARS.md`. It lists what is left, one line each.
+
+### 11 Dec 2026 11:10 AEDT, S1-Build-Writers: v7.2 UniFinder writers part 1, the official link writer, aligned with the v7.2 flow (approved by name 07:15; restart approved 10:46); recorded before merge
+
+- **Approval:** Platform Admin, 11 Dec 2026 about 07:15 AEDT: "One PR: links, entry, descriptions". Restart, 10:46: "Make sure its aligned with v7.2 flow no old jobs, need converted if required".
+- **Change:** Pilot #2191 was rebased onto main and renumbered `20261215040000`, above the live head `20261215030000`. It is the D74 official link writer `security.d74_link_batch_v1`, run by rollup target `d74-official-links`.
+- **Alignment:** the writer follows the v7.2 flow: stored own-site copy, GOLD2 match, D74 proof, one writer with receipts, then the validator.
+  - It calls no legacy job.
+  - The logic v7.2 still needs is converted into it: candidate finding, binding and the `course_url` fill.
+  - course-link-search, course-link-search-worker, course-relink and coverage-bind now name it as `replaced_by`.
+  - `official-link-admit` is switched off; the `course_url` fill stays off.
+- **Engine lapses fixed (generic):**
+  - E5: every candidate is proven on the latest own-site copy that has page text. Links whose copy has no page text are bound again, and the course's bound page record moves with them.
+  - E8: `security.page_text_ensure_v1` gets page text first, in the writer and before the workflow read stage.
+  - E9: the read stage reads what it can and ends `NO_FIELD_MODULE_RAN`, instead of refusing the university.
+  - `security.workflow_stage_v1` has two md5-guarded edits.
+- **Rehearsed (rolled back), runs 48677627868, 48678386240 and 48678708276:**
+  - UoN: 173 links proven for a rebind and 123 empty `course_url` values proven. One batch of 150 admitted 107 rebinds and moved 100 bound page records.
+  - USyd: 19 links admitted in one batch of 100. One copy was sent for page text.
+  - Proofs for 1,500 UoN candidates took about 8 s.
+- **Guard:** `cf-247-v72-unifinder-link-writer-contract` (10 tests). The test register is regenerated. The UI map is unchanged (no screen change).
+- **Design:** `docs/platform/globaled-pim/v7.2/V72-UNIFINDER-WRITERS-AMENDMENT.md`. Parts 2 (entry) and 3 (descriptions) follow as their own pull requests.
