@@ -117,6 +117,10 @@ Live, read-only:
   - Engine: course discovery for unlinked courses, from site maps by the university's own code, then capture and prove by CRICOS. That is WP5 and is held by the stop.
   - With no engine change: a $0 direct read of candidate pages found in stored site maps, by own code, per university. It needs the Platform Admin's go-ahead, because it is new work under the hold.
 
+## Correction, 18:07 AEDT
+
+Batch `9e6b0728` completed its read-back at **17:54:36** and is now `done`. Publication refreshed: 19 courses requested, 19 acknowledged, 19 head advanced. The D74 read-back is therefore **not** blocked. Sections 1 and 4 above said it was waiting behind the validator, which was wrong: I read the state before it finished. The separate `validator-batch` job still fails (last run 17:52, timeout), so #2165 still applies to the validator, not to this admission.
+
 ## Return
 
 - Melbourne: 25 dates on 19 courses admitted through the existing route from stored bytes, 0 credits, all 25 shown by Website v2, Website v3 and Zoho. Read-back blocked by the validator timeout (#2165).
