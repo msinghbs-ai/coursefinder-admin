@@ -15,7 +15,7 @@ Adelaide University,Annual fee in 2027,Partial,194,305,499,Courses,,de2201a1/fee
 Adelaide University,Total fee in 2027,Partial,8,491,499,Courses,,de2201a1/fees,v19,total_y,fees
 Adelaide University,Registered tuition,Present,499,0,499,Courses,,Registration,N/A,registered_tuition,Registration
 Adelaide University,IELTS overall,Partial,475,24,499,Courses,,de2201a1/english,Unassigned,ielts,english
-Adelaide University,IELTS component data,Partial,263,236,499,Courses,,de2201a1/english,Unassigned,bands,english
+Adelaide University,IELTS component data,Partial,264,235,499,Courses,,de2201a1/english,Unassigned,bands,english
 Adelaide University,PTE,Partial,175,324,499,Courses,,de2201a1/english,Unassigned,pte,english
 Adelaide University,TOEFL iBT,Partial,175,324,499,Courses,,de2201a1/english,Unassigned,toefl,english
 Adelaide University,Academic entry coverage metric,Partial,225,274,499,Courses,,de2201a1/entry,Unassigned,academic_entry,entry
@@ -66,7 +66,7 @@ Adelaide University,Intake label,Present,663,0,663,Intake rows,,de2201a1/intakes
 Adelaide University,Intake start date,Partial,389,274,663,Intake rows,,de2201a1/intakes,v19,i_date,intakes
 Adelaide University,English test identifier,Present,1000,0,1000,English rows,,de2201a1/english,Unassigned,test_id,english
 Adelaide University,Overall score,Present,1000,0,1000,English rows,,de2201a1/english,Unassigned,test_score,english
-Adelaide University,Component scores,Partial,788,212,1000,English rows,,de2201a1/english,Unassigned,test_bands,english
+Adelaide University,Component scores,Partial,789,211,1000,English rows,,de2201a1/english,Unassigned,test_bands,english
 Adelaide University,Overall grade,Missing,0,1000,1000,English rows,,de2201a1/english,Unassigned,test_grade,english
 Adelaide University,Subtest grades,Missing,0,1000,1000,English rows,,de2201a1/english,Unassigned,test_subgrades,english
 Adelaide University,Entry country,Present,39,0,39,Entry rows,,de2201a1/entry,Unassigned,a_country,entry
@@ -907,7 +907,7 @@ Central Queensland University,Award source URL,Present,22,0,22,Active awards,,f0
 Central Queensland University,Award duration basis,Partial,11,11,22,Active awards,,f02d9d9b/scholarships,Unassigned,s_duration,scholarships
 Central Queensland University,Award page evidence,Present,22,0,22,Active awards,,f02d9d9b/scholarships,Unassigned,s_detail,scholarships
 Central Queensland University,Award components,Partial,21,1,22,Active awards,,f02d9d9b/scholarships,Unassigned,s_components,scholarships
-Central Queensland University,Course URL column,Partial,67,39,106,Courses,,f02d9d9b/official_link,Unassigned,raw_url,official_link
+Central Queensland University,Course URL column,Partial,73,33,106,Courses,,f02d9d9b/official_link,Unassigned,raw_url,official_link
 Central Queensland University,Provider fee year,Present,66,0,66,Fee rows,,f02d9d9b/fees,Unassigned,f_year,fees
 Central Queensland University,Fee basis,Present,66,0,66,Fee rows,,f02d9d9b/fees,Unassigned,f_basis,fees
 Central Queensland University,Fee currency,Present,66,0,66,Fee rows,,f02d9d9b/fees,Unassigned,f_currency,fees
@@ -1672,7 +1672,7 @@ Griffith University,Award source URL,Present,26,0,26,Active awards,,36086f5e/sch
 Griffith University,Award duration basis,Partial,7,19,26,Active awards,,36086f5e/scholarships,Unassigned,s_duration,scholarships
 Griffith University,Award page evidence,Present,26,0,26,Active awards,,36086f5e/scholarships,Unassigned,s_detail,scholarships
 Griffith University,Award components,Partial,24,2,26,Active awards,,36086f5e/scholarships,Unassigned,s_components,scholarships
-Griffith University,Course URL column,Partial,70,228,298,Courses,,36086f5e/official_link,Unassigned,raw_url,official_link
+Griffith University,Course URL column,Partial,86,212,298,Courses,,36086f5e/official_link,Unassigned,raw_url,official_link
 Griffith University,Provider fee year,Present,259,0,259,Fee rows,,36086f5e/fees,v15,f_year,fees
 Griffith University,Fee basis,Present,259,0,259,Fee rows,,36086f5e/fees,v15,f_basis,fees
 Griffith University,Fee currency,Present,259,0,259,Fee rows,,36086f5e/fees,v15,f_currency,fees
@@ -2607,7 +2607,7 @@ Southern Cross University,Award source URL,Present,6,0,6,Active awards,,f30cd2cd
 Southern Cross University,Award duration basis,Missing,0,6,6,Active awards,,f30cd2cd/scholarships,Unassigned,s_duration,scholarships
 Southern Cross University,Award page evidence,Present,6,0,6,Active awards,,f30cd2cd/scholarships,Unassigned,s_detail,scholarships
 Southern Cross University,Award components,Partial,4,2,6,Active awards,,f30cd2cd/scholarships,Unassigned,s_components,scholarships
-Southern Cross University,Course URL column,Partial,67,86,153,Courses,,f30cd2cd/official_link,Unassigned,raw_url,official_link
+Southern Cross University,Course URL column,Partial,86,67,153,Courses,,f30cd2cd/official_link,Unassigned,raw_url,official_link
 Southern Cross University,Provider fee year,Present,96,0,96,Fee rows,,f30cd2cd/fees,v23,f_year,fees
 Southern Cross University,Fee basis,Present,96,0,96,Fee rows,,f30cd2cd/fees,v23,f_basis,fees
 Southern Cross University,Fee currency,Present,96,0,96,Fee rows,,f30cd2cd/fees,v23,f_currency,fees
@@ -3059,7 +3059,7 @@ The University of Queensland,Maximum flag,Present,113,0,113,Active awards,,e5539
 The University of Queensland,Award fee basis,Partial,1,112,113,Active awards,,e55396d2/scholarships,Unassigned,a_basis,scholarships
 The University of Queensland,Award value wording,Partial,89,24,113,Active awards,,e55396d2/scholarships,Unassigned,a_text,scholarships
 The University of Queensland,Standalone intake month,Unmeasured,,,592,Intake rows,,e55396d2/intakes,v20,i_month,intakes
-The University of Sydney,Provider fee in 2027,Partial,311,338,649,Courses,85,68022bdf/fees,v37,fee_y,fees
+The University of Sydney,Provider fee in 2027,Partial,316,333,649,Courses,80,68022bdf/fees,v37,fee_y,fees
 The University of Sydney,Dated intake in 2027,Partial,343,306,649,Courses,54,68022bdf/intakes,v36,dated_y,intakes
 The University of Sydney,English requirement,Partial,615,34,649,Courses,6,68022bdf/english,Unassigned,english,english
 The University of Sydney,Academic entry resolver,Partial,285,364,649,Courses,89,68022bdf/entry,Unassigned,aer,entry
@@ -3070,9 +3070,9 @@ The University of Sydney,Stored course page,Partial,366,283,649,Courses,,68022bd
 The University of Sydney,Intake record for 2027,Partial,343,306,649,Courses,,68022bdf/intakes,v36,intake_y,intakes
 The University of Sydney,Intake record in any year,Partial,376,273,649,Courses,,68022bdf/intakes,v36,intakes,intakes
 The University of Sydney,Deadline in any year,Missing,0,649,649,Courses,,68022bdf/deadline,Unassigned,deadline,deadline
-The University of Sydney,Provider tuition in any year,Partial,311,338,649,Courses,,68022bdf/fees,v37,provider_tuition,fees
-The University of Sydney,Annual fee in 2027,Partial,182,467,649,Courses,,68022bdf/fees,v37,annual_y,fees
-The University of Sydney,Total fee in 2027,Partial,129,520,649,Courses,,68022bdf/fees,v37,total_y,fees
+The University of Sydney,Provider tuition in any year,Partial,316,333,649,Courses,,68022bdf/fees,v37,provider_tuition,fees
+The University of Sydney,Annual fee in 2027,Partial,183,466,649,Courses,,68022bdf/fees,v37,annual_y,fees
+The University of Sydney,Total fee in 2027,Partial,133,516,649,Courses,,68022bdf/fees,v37,total_y,fees
 The University of Sydney,Registered tuition,Partial,621,28,649,Courses,,Registration,N/A,registered_tuition,Registration
 The University of Sydney,IELTS overall,Partial,615,34,649,Courses,,68022bdf/english,Unassigned,ielts,english
 The University of Sydney,IELTS component data,Partial,614,35,649,Courses,,68022bdf/english,Unassigned,bands,english
@@ -3117,10 +3117,10 @@ The University of Sydney,Award source URL,Present,261,0,261,Active awards,,68022
 The University of Sydney,Award duration basis,Partial,229,32,261,Active awards,,68022bdf/scholarships,Unassigned,s_duration,scholarships
 The University of Sydney,Award page evidence,Present,261,0,261,Active awards,,68022bdf/scholarships,Unassigned,s_detail,scholarships
 The University of Sydney,Award components,Partial,252,9,261,Active awards,,68022bdf/scholarships,Unassigned,s_components,scholarships
-The University of Sydney,Course URL column,Partial,285,364,649,Courses,,68022bdf/official_link,Unassigned,raw_url,official_link
-The University of Sydney,Provider fee year,Present,311,0,311,Fee rows,,68022bdf/fees,v37,f_year,fees
-The University of Sydney,Fee basis,Present,311,0,311,Fee rows,,68022bdf/fees,v37,f_basis,fees
-The University of Sydney,Fee currency,Present,311,0,311,Fee rows,,68022bdf/fees,v37,f_currency,fees
+The University of Sydney,Course URL column,Partial,295,354,649,Courses,,68022bdf/official_link,Unassigned,raw_url,official_link
+The University of Sydney,Provider fee year,Present,316,0,316,Fee rows,,68022bdf/fees,v37,f_year,fees
+The University of Sydney,Fee basis,Present,316,0,316,Fee rows,,68022bdf/fees,v37,f_basis,fees
+The University of Sydney,Fee currency,Present,316,0,316,Fee rows,,68022bdf/fees,v37,f_currency,fees
 The University of Sydney,Intake year,Partial,655,131,786,Intake rows,,68022bdf/intakes,v36,i_year,intakes
 The University of Sydney,Intake label,Present,786,0,786,Intake rows,,68022bdf/intakes,v36,i_label,intakes
 The University of Sydney,Intake start date,Partial,655,131,786,Intake rows,,68022bdf/intakes,v36,i_date,intakes
@@ -3627,7 +3627,7 @@ University of Southern Queensland,Award source URL,Present,13,0,13,Active awards
 University of Southern Queensland,Award duration basis,Partial,6,7,13,Active awards,,551383f9/scholarships,Unassigned,s_duration,scholarships
 University of Southern Queensland,Award page evidence,Present,13,0,13,Active awards,,551383f9/scholarships,Unassigned,s_detail,scholarships
 University of Southern Queensland,Award components,Present,13,0,13,Active awards,,551383f9/scholarships,Unassigned,s_components,scholarships
-University of Southern Queensland,Course URL column,Partial,50,15,65,Courses,,551383f9/official_link,Unassigned,raw_url,official_link
+University of Southern Queensland,Course URL column,Partial,59,6,65,Courses,,551383f9/official_link,Unassigned,raw_url,official_link
 University of Southern Queensland,Provider fee year,Present,56,0,56,Fee rows,,551383f9/fees,v9,f_year,fees
 University of Southern Queensland,Fee basis,Present,56,0,56,Fee rows,,551383f9/fees,v9,f_basis,fees
 University of Southern Queensland,Fee currency,Present,56,0,56,Fee rows,,551383f9/fees,v9,f_currency,fees
@@ -3910,14 +3910,14 @@ University of the Sunshine Coast,Award fee basis,Missing,0,12,12,Active awards,,
 University of the Sunshine Coast,Award value wording,Present,12,0,12,Active awards,,42ea5eb7/scholarships,Unassigned,a_text,scholarships
 University of the Sunshine Coast,Standalone intake month,Unmeasured,,,212,Intake rows,,42ea5eb7/intakes,v26,i_month,intakes
 University of Wollongong,Provider fee in 2027,Partial,211,45,256,Courses,44,62e61a02/fees,v26,fee_y,fees
-University of Wollongong,Dated intake in 2027,Partial,196,60,256,Courses,59,62e61a02/intakes,v27,dated_y,intakes
+University of Wollongong,Dated intake in 2027,Partial,199,57,256,Courses,56,62e61a02/intakes,v27,dated_y,intakes
 University of Wollongong,English requirement,Partial,255,1,256,Courses,1,62e61a02/english,Unassigned,english,english
 University of Wollongong,Academic entry resolver,Partial,178,78,256,Courses,78,62e61a02/entry,Unassigned,aer,entry
 University of Wollongong,Course description,Partial,130,126,256,Courses,125,62e61a02/description,Unassigned,description,description
 University of Wollongong,Application deadline for 2027,Missing,0,256,256,Courses,255,62e61a02/deadline,Unassigned,deadline_y,deadline
 University of Wollongong,Official course link,Present,256,0,256,Courses,,62e61a02/official_link,Unassigned,official_url,official_link
 University of Wollongong,Stored course page,Partial,255,1,256,Courses,,62e61a02/official_link,Unassigned,stored,official_link
-University of Wollongong,Intake record for 2027,Partial,196,60,256,Courses,,62e61a02/intakes,v27,intake_y,intakes
+University of Wollongong,Intake record for 2027,Partial,199,57,256,Courses,,62e61a02/intakes,v27,intake_y,intakes
 University of Wollongong,Intake record in any year,Partial,248,8,256,Courses,,62e61a02/intakes,v27,intakes,intakes
 University of Wollongong,Deadline in any year,Missing,0,256,256,Courses,,62e61a02/deadline,Unassigned,deadline,deadline
 University of Wollongong,Provider tuition in any year,Partial,230,26,256,Courses,,62e61a02/fees,v26,provider_tuition,fees
@@ -3971,9 +3971,9 @@ University of Wollongong,Course URL column,Present,256,0,256,Courses,,62e61a02/o
 University of Wollongong,Provider fee year,Present,230,0,230,Fee rows,,62e61a02/fees,v26,f_year,fees
 University of Wollongong,Fee basis,Present,230,0,230,Fee rows,,62e61a02/fees,v26,f_basis,fees
 University of Wollongong,Fee currency,Present,230,0,230,Fee rows,,62e61a02/fees,v26,f_currency,fees
-University of Wollongong,Intake year,Partial,331,280,611,Intake rows,,62e61a02/intakes,v27,i_year,intakes
-University of Wollongong,Intake label,Present,611,0,611,Intake rows,,62e61a02/intakes,v27,i_label,intakes
-University of Wollongong,Intake start date,Partial,331,280,611,Intake rows,,62e61a02/intakes,v27,i_date,intakes
+University of Wollongong,Intake year,Partial,337,280,617,Intake rows,,62e61a02/intakes,v27,i_year,intakes
+University of Wollongong,Intake label,Present,617,0,617,Intake rows,,62e61a02/intakes,v27,i_label,intakes
+University of Wollongong,Intake start date,Partial,337,280,617,Intake rows,,62e61a02/intakes,v27,i_date,intakes
 University of Wollongong,English test identifier,Present,255,0,255,English rows,,62e61a02/english,Unassigned,test_id,english
 University of Wollongong,Overall score,Present,255,0,255,English rows,,62e61a02/english,Unassigned,test_score,english
 University of Wollongong,Component scores,Present,255,0,255,English rows,,62e61a02/english,Unassigned,test_bands,english
@@ -3993,7 +3993,7 @@ University of Wollongong,Award currency,Present,18,0,18,Amount awards,,62e61a02/
 University of Wollongong,Maximum flag,Present,38,0,38,Active awards,,62e61a02/scholarships,Unassigned,a_maxflag,scholarships
 University of Wollongong,Award fee basis,Missing,0,38,38,Active awards,,62e61a02/scholarships,Unassigned,a_basis,scholarships
 University of Wollongong,Award value wording,Partial,36,2,38,Active awards,,62e61a02/scholarships,Unassigned,a_text,scholarships
-University of Wollongong,Standalone intake month,Unmeasured,,,611,Intake rows,,62e61a02/intakes,v27,i_month,intakes
+University of Wollongong,Standalone intake month,Unmeasured,,,617,Intake rows,,62e61a02/intakes,v27,i_month,intakes
 UNSW Sydney,Provider fee in 2027,Missing,0,667,667,Courses,500,22657140/fees,Unassigned,fee_y,fees
 UNSW Sydney,Dated intake in 2027,Partial,444,223,667,Courses,57,22657140/intakes,v14,dated_y,intakes
 UNSW Sydney,English requirement,Partial,422,245,667,Courses,81,22657140/english,Unassigned,english,english
