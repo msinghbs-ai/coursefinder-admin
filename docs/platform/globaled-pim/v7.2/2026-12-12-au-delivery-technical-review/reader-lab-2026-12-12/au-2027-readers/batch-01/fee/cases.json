@@ -1,0 +1,93 @@
+[
+  {
+    "code": "0100808",
+    "title": "Foundation Studies Program (Standard)",
+    "url": "https://www.utas.edu.au/courses/acad/courses/x0f-foundation-studies-program-standard",
+    "evidence_id": "32d81aaf-0210-4b23-a6d9-ba1346ea7a0e",
+    "sha256": "e601f32b830befd1aecf4051854991d1ef8fce1840eef694100748ccf10907c8",
+    "build": "8932310b5ecc",
+    "cricos_line": "CRICOS : 0100808",
+    "fee_excerpt": "International students\n2027 Total Tuition Fee (international students): $25,450 AUD*\nTuition fee based on a rate of $0 AUD per standard, full-time year of study (100 credit points).\n* Please note that this is an indicative fee only.\nInternational students are charged the Student Services and Amenities Fee but this fee is incorporated in the annual rate. International students do not have to make any additional SSAF payments.",
+    "expected_amount": 25450,
+    "expected_period": "total",
+    "identity_match": true
+  },
+  {
+    "code": "000443F",
+    "title": "Master of Psychology (Clinical)(Coursework)",
+    "url": "https://www.utas.edu.au/courses/health/courses/m7l-master-of-psychology-clinical",
+    "evidence_id": "c22dc4ee-766e-49da-88fb-ea79238303e5",
+    "sha256": "931a52a6e51f8589c1eebb250685af7235ed836796c7ecdf01bfd95053ea1a71",
+    "build": "9399c52ed204",
+    "cricos_line": "CRICOS : 000443F",
+    "fee_excerpt": "International students\n2027 annual international student tuition fee: $48,250 AUD\nThe standard year of study for this course is 100 credit points.\nIndicative total tuition fee for international students: $ 98,913 AUD.\nThis total tuition fee is indicative only. Pl",
+    "expected_amount": 48250,
+    "expected_period": "year",
+    "identity_match": true
+  },
+  {
+    "code": "002059J",
+    "title": "Bachelor of Science",
+    "url": "https://www.utas.edu.au/courses/sci-eng/courses/p3o-bachelor-of-science",
+    "evidence_id": "919a90a0-9905-4bc7-96b4-4f4b2c1f29be",
+    "sha256": "654e872f150c07711fe4c4f6deb76dd80505558ba032fae0be12e17594fd3df7",
+    "build": "8932310b5ecc",
+    "cricos_line": "CRICOS : 002059J",
+    "fee_excerpt": "International students\n2027 annual international student tuition fee: $44,950 AUD\nThe standard year of study for this course is 100 credit points.\nIndicative total tuition fee for international students: $ 141,705 AUD.\nThis total tuition fee is indicative only. P",
+    "expected_amount": 44950,
+    "expected_period": "year",
+    "identity_match": true
+  },
+  {
+    "code": "002342F",
+    "title": "Bachelor of Economics",
+    "url": "https://www.utas.edu.au/courses/tsbe/courses/b3b-bachelor-of-economics",
+    "evidence_id": "edb1bbea-2d46-42fc-b60f-0df5ec400552",
+    "sha256": "0247bb135b953788f9cf2ac41ce620fb8a078a25cd6a4dc9114dd37294a94807",
+    "build": "ac3969b4bb6c",
+    "cricos_line": "CRICOS : 002342F",
+    "fee_excerpt": "International students\n2027 annual international student tuition fee: $38,450 AUD\nThe standard year of study for this course is 100 credit points.\nIndicative total tuition fee for international students: $ 121,214 AUD.\nThis total tuition fee is indicative only. P",
+    "expected_amount": 38450,
+    "expected_period": "year",
+    "identity_match": true
+  },
+  {
+    "code": "002346B",
+    "title": "Bachelor of Business",
+    "url": "https://www.utas.edu.au/courses/tsbe/courses/b3a-bachelor-of-business",
+    "evidence_id": "d3fb09a1-6b6f-458b-9844-d0004ff69e5a",
+    "sha256": "e305e096dbeaf111c67ee868f2f99fc4ec3a3ca3c3a88ae592eca1fdf8bb7eff",
+    "build": "ac3969b4bb6c",
+    "cricos_line": "CRICOS : 002346B",
+    "fee_excerpt": "International students\n2027 annual international student tuition fee: $38,950 AUD\nThe standard year of study for this course is 100 credit points.\nIndicative total tuition fee for international students: $ 122,790 AUD.\nThis total tuition fee is indicative only. P",
+    "expected_amount": 38950,
+    "expected_period": "year",
+    "identity_match": true
+  },
+  {
+    "code": "099192B",
+    "title": "Bachelor of Medical Science",
+    "url": "https://www.utas.edu.au/courses/health/courses/h3x-bachelor-of-medical-science-and-doctor-of-medicine",
+    "evidence_id": "255b1a91-0185-47a5-9ded-d618955f0fce",
+    "sha256": "0b3fbd4429ab62f8ff45996e24b52fb3b1eb2b14f8045b97d333c95adee69602",
+    "build": "8932310b5ecc",
+    "cricos_line": "CRICOS : 107736D",
+    "fee_excerpt": "International students\n2027 annual international student tuition fee: $92,950 AUD\nThe standard year of study for this course is 100 credit points.\nIndica",
+    "expected_amount": 92950,
+    "expected_period": "year",
+    "identity_match": false
+  },
+  {
+    "code": "095524G",
+    "title": "Bachelor of Engineering (Specialisation) with Honours",
+    "url": "https://www.utas.edu.au/courses/sci-eng/courses/p4w-bachelor-of-science-and-bachelor-of-engineering-specialisation-with-honours-in-engineering",
+    "evidence_id": "62707125-dd60-4b56-91f1-821d066cdca5",
+    "sha256": "994c63e0f54815438db7555d8a027d8be1e5e90ec184bb0d7c91eb093271e932",
+    "build": "9399c52ed204",
+    "cricos_line": "CRICOS : 089220G",
+    "fee_excerpt": "International students\n2027 annual international student tuition fee: $43,950 AUD\nThe standard year of study for this course is 100 credit points.\nIndica",
+    "expected_amount": 43950,
+    "expected_period": "year",
+    "identity_match": false
+  }
+]

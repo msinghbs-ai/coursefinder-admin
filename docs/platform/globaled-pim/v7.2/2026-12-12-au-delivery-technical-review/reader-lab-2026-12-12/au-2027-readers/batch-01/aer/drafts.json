@@ -1,0 +1,661 @@
+[
+  {
+    "name": "University of Southern Queensland",
+    "service": "security.reader_rule_set_v1",
+    "state": "DRAFT_REPLAY_ONLY",
+    "baseline": null,
+    "rule_md5": "e2e1044b5447d560c538073c44994011",
+    "arguments": {
+      "p_scope": "provider",
+      "p_provider": "551383f9-7732-4588-a843-dd2b97c13f6f",
+      "p_field": "aer",
+      "p_key": "heading_sections",
+      "p_value": [
+        "audience=all",
+        "start=Academic entry requirements",
+        "stop=English language requirements",
+        "stop=Assumed knowledge",
+        "stop=How to apply",
+        "stop=Fees",
+        "stop=Credit for prior learning",
+        "stop=Recognition of prior learning",
+        "stop=Additional requirements",
+        "kind:prior_qualification=Australian-university bachelor degree",
+        "kind:prior_qualification=bachelor’s degree",
+        "kind:prior_qualification=bachelor degree",
+        "kind:prior_qualification=bachelor of",
+        "kind:prior_qualification=an approved degree",
+        "kind:prior_qualification=undergraduate degree",
+        "kind:prior_qualification=a recognised degree",
+        "kind:prior_qualification=graduate certificate",
+        "kind:prior_qualification=graduate diploma",
+        "kind:prior_qualification=AQF level 7",
+        "kind:prior_qualification=bachelor honours degree",
+        "kind:prior_qualification=completion of a degree",
+        "kind:minimum_grade=minimum GPA",
+        "kind:minimum_grade=minimum grade point average",
+        "or=or",
+        "and=and",
+        "skip=IELTS",
+        "skip=TOEFL",
+        "skip=ATAR profile",
+        "skip=lowest selection rank",
+        "skip=recommended only",
+        "max_lines=27",
+        "skip=assume you have",
+        "skip=it is also recommended",
+        "skip=international qualification converter",
+        "skip=internationally recognised qualifications",
+        "skip=English Language",
+        "skip=not required to hold",
+        "skip=recognition of prior learning",
+        "skip=do not meet"
+      ],
+      "p_reason": "Review-only stored evidence replay for University of Southern Queensland. Academic entry section proposals require full course and pathway checks. Restricted to provider scope."
+    },
+    "mapping": {
+      "shape": "heading_section",
+      "section": {
+        "stop": [
+          "English language requirements",
+          "Assumed knowledge",
+          "How to apply",
+          "Fees",
+          "Credit for prior learning",
+          "Recognition of prior learning",
+          "Additional requirements"
+        ],
+        "kinds": [
+          {
+            "kind": "prior_qualification",
+            "contains": [
+              "Australian-university bachelor degree",
+              "bachelor’s degree",
+              "bachelor degree",
+              "bachelor of",
+              "an approved degree",
+              "undergraduate degree",
+              "a recognised degree",
+              "graduate certificate",
+              "graduate diploma",
+              "AQF level 7",
+              "bachelor honours degree",
+              "completion of a degree"
+            ]
+          },
+          {
+            "kind": "minimum_grade",
+            "contains": [
+              "minimum GPA",
+              "minimum grade point average"
+            ]
+          }
+        ],
+        "start": [
+          "Academic entry requirements"
+        ],
+        "max_lines": 27,
+        "connectors": {
+          "or": [
+            "or"
+          ],
+          "and": [
+            "and"
+          ]
+        }
+      },
+      "audience": "all",
+      "skip_text_contains": [
+        "IELTS",
+        "TOEFL",
+        "ATAR profile",
+        "lowest selection rank",
+        "recommended only",
+        "assume you have",
+        "it is also recommended",
+        "international qualification converter",
+        "internationally recognised qualifications",
+        "English Language",
+        "not required to hold",
+        "recognition of prior learning",
+        "do not meet"
+      ]
+    }
+  },
+  {
+    "name": "University of Wollongong",
+    "service": "security.reader_rule_set_v1",
+    "state": "DRAFT_REPLAY_ONLY",
+    "baseline": null,
+    "rule_md5": "e28d291da874818ac98c56054b9d53f3",
+    "arguments": {
+      "p_scope": "provider",
+      "p_provider": "62e61a02-9fcb-4c5e-bb11-1c43bed6eee6",
+      "p_field": "aer",
+      "p_key": "heading_sections",
+      "p_value": [
+        "audience=all",
+        "start=Entry Requirements",
+        "stop=English Language Requirements",
+        "stop=Workload",
+        "stop=Special admissions requirements",
+        "stop=Additional admission requirements",
+        "stop=Admissions information",
+        "stop=Credit for prior learning",
+        "stop=Fees",
+        "stop=How to apply",
+        "kind:prior_qualification=bachelor's degree",
+        "kind:prior_qualification=bachelor degree",
+        "kind:prior_qualification=bachelor of",
+        "kind:prior_qualification=honours degree",
+        "kind:prior_qualification=a research masters",
+        "kind:prior_qualification=a UOW Masters of Research",
+        "kind:prior_qualification=a coursework masters",
+        "kind:prior_qualification=an undergraduate degree",
+        "kind:prior_qualification=a recognised degree",
+        "kind:prior_qualification=bachelor’s degree",
+        "kind:prior_qualification=a graduate certificate",
+        "kind:prior_qualification=AQF Level 7",
+        "kind:prior_qualification=a masters degree",
+        "kind:prior_qualification=a recognised undergraduate",
+        "kind:prior_qualification=a doctoral degree",
+        "kind:minimum_grade=equivalent average mark of",
+        "kind:minimum_grade=a minimum average mark",
+        "kind:minimum_grade=weighted average mark of",
+        "or=or",
+        "and=and",
+        "skip=IELTS",
+        "skip=TOEFL",
+        "skip=ATAR profile",
+        "skip=lowest selection rank",
+        "skip=recommended only",
+        "max_lines=27",
+        "skip=English for Tertiary Studies",
+        "skip=English language proficiency",
+        "skip=UOW College:",
+        "skip=English Language",
+        "skip=not required to hold",
+        "skip=recognition of prior learning",
+        "skip=do not meet"
+      ],
+      "p_reason": "Review-only stored evidence replay for University of Wollongong. Academic entry section proposals require full course and pathway checks. Restricted to provider scope."
+    },
+    "mapping": {
+      "shape": "heading_section",
+      "section": {
+        "stop": [
+          "English Language Requirements",
+          "Workload",
+          "Special admissions requirements",
+          "Additional admission requirements",
+          "Admissions information",
+          "Credit for prior learning",
+          "Fees",
+          "How to apply"
+        ],
+        "kinds": [
+          {
+            "kind": "prior_qualification",
+            "contains": [
+              "bachelor's degree",
+              "bachelor degree",
+              "bachelor of",
+              "honours degree",
+              "a research masters",
+              "a UOW Masters of Research",
+              "a coursework masters",
+              "an undergraduate degree",
+              "a recognised degree",
+              "bachelor’s degree",
+              "a graduate certificate",
+              "AQF Level 7",
+              "a masters degree",
+              "a recognised undergraduate",
+              "a doctoral degree"
+            ]
+          },
+          {
+            "kind": "minimum_grade",
+            "contains": [
+              "equivalent average mark of",
+              "a minimum average mark",
+              "weighted average mark of"
+            ]
+          }
+        ],
+        "start": [
+          "Entry Requirements"
+        ],
+        "max_lines": 27,
+        "connectors": {
+          "or": [
+            "or"
+          ],
+          "and": [
+            "and"
+          ]
+        }
+      },
+      "audience": "all",
+      "skip_text_contains": [
+        "IELTS",
+        "TOEFL",
+        "ATAR profile",
+        "lowest selection rank",
+        "recommended only",
+        "English for Tertiary Studies",
+        "English language proficiency",
+        "UOW College:",
+        "English Language",
+        "not required to hold",
+        "recognition of prior learning",
+        "do not meet"
+      ]
+    }
+  },
+  {
+    "name": "The University of Sydney",
+    "service": "security.reader_rule_set_v1",
+    "state": "DRAFT_REPLAY_ONLY",
+    "baseline": null,
+    "rule_md5": "d2077a524ec04a1b2c6399ff56483528",
+    "arguments": {
+      "p_scope": "provider",
+      "p_provider": "68022bdf-43e8-44b3-ac14-e9eed9f71e83",
+      "p_field": "aer",
+      "p_key": "heading_sections",
+      "p_value": [
+        "audience=all",
+        "start=Qualifications",
+        "stop=International qualifications",
+        "stop=Recognition of prior learning",
+        "stop=English language requirements",
+        "stop=Application and admission",
+        "stop=How to apply",
+        "stop=Additional requirements",
+        "stop=More information",
+        "stop=Other requirements",
+        "stop=Fees & scholarships",
+        "stop=What you’ll study",
+        "kind:prior_qualification=secondary education qualification",
+        "kind:prior_qualification=bachelor degree",
+        "kind:prior_qualification=bachelor honours degree",
+        "kind:prior_qualification=bachelor of",
+        "kind:prior_qualification=bachelor or postgraduate",
+        "kind:prior_qualification=undergraduate degree",
+        "kind:prior_qualification=graduate certificate in",
+        "kind:prior_qualification=bachelor’s degree",
+        "kind:prior_qualification=bachelor's degree",
+        "kind:prior_qualification=master’s degree",
+        "kind:prior_qualification=Australian year 12",
+        "kind:prior_qualification=honours degree",
+        "kind:minimum_grade=minimum credit average",
+        "kind:minimum_grade=a weighted average mark",
+        "kind:minimum_grade=minimum average mark",
+        "kind:minimum_grade=a credit average of",
+        "or=or",
+        "and=and",
+        "skip=IELTS",
+        "skip=TOEFL",
+        "skip=ATAR profile",
+        "skip=lowest selection rank",
+        "skip=recommended only",
+        "max_lines=27",
+        "skip=Admission to this course requires:",
+        "skip=To qualify for admission to the Bachelor",
+        "skip=admission to the Graduate Certificate",
+        "skip=A successful applicant for admission",
+        "skip=English Language",
+        "skip=not required to hold",
+        "skip=recognition of prior learning",
+        "skip=do not meet",
+        "stop=English language proficiency",
+        "stop=Additional application information"
+      ],
+      "p_reason": "Review-only stored evidence replay for The University of Sydney. Academic entry section proposals require full course and pathway checks. Restricted to provider scope."
+    },
+    "mapping": {
+      "shape": "heading_section",
+      "section": {
+        "stop": [
+          "International qualifications",
+          "Recognition of prior learning",
+          "English language requirements",
+          "Application and admission",
+          "How to apply",
+          "Additional requirements",
+          "More information",
+          "Other requirements",
+          "Fees & scholarships",
+          "What you’ll study",
+          "English language proficiency",
+          "Additional application information"
+        ],
+        "kinds": [
+          {
+            "kind": "prior_qualification",
+            "contains": [
+              "secondary education qualification",
+              "bachelor degree",
+              "bachelor honours degree",
+              "bachelor of",
+              "bachelor or postgraduate",
+              "undergraduate degree",
+              "graduate certificate in",
+              "bachelor’s degree",
+              "bachelor's degree",
+              "master’s degree",
+              "Australian year 12",
+              "honours degree"
+            ]
+          },
+          {
+            "kind": "minimum_grade",
+            "contains": [
+              "minimum credit average",
+              "a weighted average mark",
+              "minimum average mark",
+              "a credit average of"
+            ]
+          }
+        ],
+        "start": [
+          "Qualifications"
+        ],
+        "max_lines": 27,
+        "connectors": {
+          "or": [
+            "or"
+          ],
+          "and": [
+            "and"
+          ]
+        }
+      },
+      "audience": "all",
+      "skip_text_contains": [
+        "IELTS",
+        "TOEFL",
+        "ATAR profile",
+        "lowest selection rank",
+        "recommended only",
+        "Admission to this course requires:",
+        "To qualify for admission to the Bachelor",
+        "admission to the Graduate Certificate",
+        "A successful applicant for admission",
+        "English Language",
+        "not required to hold",
+        "recognition of prior learning",
+        "do not meet"
+      ]
+    }
+  },
+  {
+    "name": "University of Tasmania (UTas)",
+    "service": "security.reader_rule_set_v1",
+    "state": "DRAFT_REPLAY_ONLY",
+    "baseline": null,
+    "rule_md5": "eef215f1d186bd6382d46eb009f91c53",
+    "arguments": {
+      "p_scope": "provider",
+      "p_provider": "719403bc-6957-4d21-af69-2b3b102df578",
+      "p_field": "aer",
+      "p_key": "heading_sections",
+      "p_value": [
+        "audience=international",
+        "start=For International students",
+        "stop=English Language Requirements",
+        "stop=For Domestic students",
+        "stop=English language proficiency",
+        "stop=Fees",
+        "stop=How to apply",
+        "stop=Additional requirements",
+        "stop=Course structure",
+        "kind:prior_qualification=bachelor's degree",
+        "kind:prior_qualification=bachelor degree",
+        "kind:prior_qualification=a bachelor of",
+        "kind:prior_qualification=a four-year APAC",
+        "kind:prior_qualification=undergraduate degree",
+        "kind:prior_qualification=bachelor’s degree",
+        "kind:prior_qualification=equivalent undergraduate",
+        "kind:prior_qualification=a recognised degree",
+        "kind:prior_qualification=completed an honours",
+        "kind:prior_qualification=a graduate certificate",
+        "kind:minimum_grade=minimum grade point average",
+        "kind:minimum_grade=minimum GPA",
+        "kind:minimum_grade=minimum average mark of",
+        "or=or",
+        "and=and",
+        "skip=IELTS",
+        "skip=TOEFL",
+        "skip=ATAR profile",
+        "skip=lowest selection rank",
+        "skip=recommended only",
+        "max_lines=27",
+        "skip=most postgraduate coursework",
+        "skip=most undergraduate courses",
+        "skip=Domestic applicants",
+        "skip=English Language",
+        "skip=not required to hold",
+        "skip=recognition of prior learning",
+        "skip=do not meet",
+        "skip=Domestic Entry",
+        "skip=In addition to holding",
+        "skip=duration of the program",
+        "skip=Students with a Bachelor degree in",
+        "skip=A cognate undergraduate",
+        "skip=Cognate disciplines"
+      ],
+      "p_reason": "Review-only stored evidence replay for University of Tasmania (UTas). Academic entry section proposals require full course and pathway checks. Restricted to provider scope."
+    },
+    "mapping": {
+      "shape": "heading_section",
+      "section": {
+        "stop": [
+          "English Language Requirements",
+          "For Domestic students",
+          "English language proficiency",
+          "Fees",
+          "How to apply",
+          "Additional requirements",
+          "Course structure"
+        ],
+        "kinds": [
+          {
+            "kind": "prior_qualification",
+            "contains": [
+              "bachelor's degree",
+              "bachelor degree",
+              "a bachelor of",
+              "a four-year APAC",
+              "undergraduate degree",
+              "bachelor’s degree",
+              "equivalent undergraduate",
+              "a recognised degree",
+              "completed an honours",
+              "a graduate certificate"
+            ]
+          },
+          {
+            "kind": "minimum_grade",
+            "contains": [
+              "minimum grade point average",
+              "minimum GPA",
+              "minimum average mark of"
+            ]
+          }
+        ],
+        "start": [
+          "For International students"
+        ],
+        "max_lines": 27,
+        "connectors": {
+          "or": [
+            "or"
+          ],
+          "and": [
+            "and"
+          ]
+        }
+      },
+      "audience": "international",
+      "skip_text_contains": [
+        "IELTS",
+        "TOEFL",
+        "ATAR profile",
+        "lowest selection rank",
+        "recommended only",
+        "most postgraduate coursework",
+        "most undergraduate courses",
+        "Domestic applicants",
+        "English Language",
+        "not required to hold",
+        "recognition of prior learning",
+        "do not meet",
+        "Domestic Entry",
+        "In addition to holding",
+        "duration of the program",
+        "Students with a Bachelor degree in",
+        "A cognate undergraduate",
+        "Cognate disciplines"
+      ]
+    }
+  },
+  {
+    "name": "The University of Western Australia",
+    "service": "security.reader_rule_set_v1",
+    "state": "DRAFT_REPLAY_ONLY",
+    "baseline": null,
+    "rule_md5": "08950131c722977db8ed5963e4b5aa0b",
+    "arguments": {
+      "p_scope": "provider",
+      "p_provider": "9109fe0c-9f44-4e2d-a136-eb00dec24701",
+      "p_field": "aer",
+      "p_key": "heading_sections",
+      "p_value": [
+        "audience=all",
+        "start=Admission requirements",
+        "stop=ATAR Subject Prerequistes",
+        "stop=ATAR Subject Prerequisites",
+        "stop=Admission ranking and selection",
+        "stop=Transfer requirements",
+        "stop=English Language competency requirements",
+        "stop=How to apply",
+        "stop=Course rules",
+        "stop=Course structure",
+        "stop=Contact us",
+        "stop=Application dates",
+        "kind:prior_qualification=bachelor's degree",
+        "kind:prior_qualification=bachelors degree",
+        "kind:prior_qualification=bachelor degree",
+        "kind:prior_qualification=honours degree",
+        "kind:prior_qualification=undergraduate degree",
+        "kind:prior_qualification=tertiary qualification",
+        "kind:prior_qualification=graduate diploma",
+        "kind:prior_qualification=graduate certificate",
+        "kind:prior_qualification=relevant undergraduate major",
+        "kind:prior_qualification=master’s degree",
+        "kind:prior_qualification=bachelor of",
+        "kind:minimum_grade=UWA weighted average mark of at least",
+        "kind:minimum_grade=UWA grade point average (GPA) of at least",
+        "kind:minimum_grade=achieved a weighted average mark",
+        "kind:minimum_grade=minimum weighted average mark",
+        "kind:minimum_grade=an average mark of at least",
+        "or=or",
+        "and=and",
+        "skip=IELTS",
+        "skip=TOEFL",
+        "skip=ATAR profile",
+        "skip=lowest selection rank",
+        "skip=recommended only",
+        "max_lines=27",
+        "and=and;",
+        "or=or;",
+        "skip=English language competency",
+        "skip=applicants may apply for",
+        "skip=English Language",
+        "skip=not required to hold",
+        "skip=recognition of prior learning",
+        "skip=do not meet",
+        "kind:prior_qualification=bachelor’s degree",
+        "kind:prior_qualification=an equivalent qualification"
+      ],
+      "p_reason": "Review-only stored evidence replay for The University of Western Australia. Academic entry section proposals require full course and pathway checks. Restricted to provider scope."
+    },
+    "mapping": {
+      "shape": "heading_section",
+      "section": {
+        "stop": [
+          "ATAR Subject Prerequistes",
+          "ATAR Subject Prerequisites",
+          "Admission ranking and selection",
+          "Transfer requirements",
+          "English Language competency requirements",
+          "How to apply",
+          "Course rules",
+          "Course structure",
+          "Contact us",
+          "Application dates"
+        ],
+        "kinds": [
+          {
+            "kind": "prior_qualification",
+            "contains": [
+              "bachelor's degree",
+              "bachelors degree",
+              "bachelor degree",
+              "honours degree",
+              "undergraduate degree",
+              "tertiary qualification",
+              "graduate diploma",
+              "graduate certificate",
+              "relevant undergraduate major",
+              "master’s degree",
+              "bachelor of",
+              "bachelor’s degree",
+              "an equivalent qualification"
+            ]
+          },
+          {
+            "kind": "minimum_grade",
+            "contains": [
+              "UWA weighted average mark of at least",
+              "UWA grade point average (GPA) of at least",
+              "achieved a weighted average mark",
+              "minimum weighted average mark",
+              "an average mark of at least"
+            ]
+          }
+        ],
+        "start": [
+          "Admission requirements"
+        ],
+        "max_lines": 27,
+        "connectors": {
+          "or": [
+            "or",
+            "or;"
+          ],
+          "and": [
+            "and",
+            "and;"
+          ]
+        }
+      },
+      "audience": "all",
+      "skip_text_contains": [
+        "IELTS",
+        "TOEFL",
+        "ATAR profile",
+        "lowest selection rank",
+        "recommended only",
+        "English language competency",
+        "applicants may apply for",
+        "English Language",
+        "not required to hold",
+        "recognition of prior learning",
+        "do not meet"
+      ]
+    }
+  }
+]

@@ -1,0 +1,22 @@
+{
+  "patterns": {
+    "intakes": [
+      {
+        "re": "(?<year>{year}) (?<campus>[A-Z][A-Za-z]+(?: [A-Z][A-Za-z]+)*(?:, [A-Z][A-Za-z]+)?) (?<period>Semester|Trimester|Term) (?<num>[1-3]) (?<day>\\d{1,2}) (?<month>January|February|March|April|May|June|July|August|September|October|November|December) {year}[^\\n]{0,80}?Open for international admissions",
+        "kind": "dated"
+      },
+      {
+        "re": "(?<year>{year}) (?<campus>UC College, Bruce, ACT) (?:UC College )?(?<period>Semester|Trimester|Term) (?<num>[1-3]) (?<day>[0-9]{1,2}) (?<month>January|February|March|April|May|June|July|August|September|October|November|December) {year} (?:Open|Closed) for domestic admissions Open for international admissions(?: |$)",
+        "kind": "dated"
+      },
+      {
+        "kind": "dated",
+        "re": "(?:^|\\n)(?<year>{year}) (?<campus>Bruce, Canberra) (?<period>Period) (?<num>1) (?<day>0?[1-9]|[12][0-9]|3[01]) (?<month>January|February|March|April|May|June|July|August|September|October|November|December) {year} (?:(?:Open|Closed) for domestic admissions )?Open for international admissions(?=\\r?\\n|$)"
+      },
+      {
+        "kind": "dated",
+        "re": "(?:^|\\n)(?<year>{year}) (?<campus>UC College, (?:Bruce, ACT|Acton)) (?<period>ELICOS Module) (?<num>[1-9]) (?<day>0?[1-9]|[12][0-9]|3[01]) (?<month>January|February|March|April|May|June|July|August|September|October|November|December) {year} (?:(?:Open|Closed) for domestic admissions )?Open for international admissions(?=\\r?\\n|$)"
+      }
+    ]
+  }
+}

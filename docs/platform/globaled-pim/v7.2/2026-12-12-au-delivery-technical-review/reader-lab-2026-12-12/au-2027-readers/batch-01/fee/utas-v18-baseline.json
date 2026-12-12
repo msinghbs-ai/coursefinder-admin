@@ -1,0 +1,35 @@
+{
+  "identity": {
+    "note": "course pages print \"CRICOS : 070429B\"; the footer \"CRICOS Provider Code 00586B\" is the provider code, not a course code",
+    "rule": "cricos_on_page"
+  },
+  "page_view": {
+    "note": "S1 uni-closer lane 4: the course page's 2027 view is the same official page with ?year=2027 (year_context already reads [?&]year={year}); declaring it lets D74 treat link and ?year=2027 copy as one page. The pair names the reporting year exactly: renew it each year.",
+    "type": "query",
+    "query": "year=2027",
+    "marker": "international"
+  },
+  "fee": {
+    "note": "the page prints the annual international fee for the named year and separately an indicative total; the annual figure is used (C44)",
+    "period": "year"
+  },
+  "patterns": {
+    "fee": "{year} annual international student tuition fee:\\s*\\$\\s?([0-9][0-9,]{3,})",
+    "cricos": "CRICOS\\s*:\\s*([0-9]{6}[0-9A-Za-z])(?![0-9A-Za-z])"
+  },
+  "url_pattern": "utas\\.edu\\.au/courses/[a-z-]+/courses/[a-z0-9]+-[a-z0-9-]+",
+  "year_context": [
+    {
+      "re": "{year} annual international student tuition fee",
+      "source": "text"
+    },
+    {
+      "re": "Overview \\({year}\\)",
+      "source": "text"
+    },
+    {
+      "re": "[?&]year={year}\\b",
+      "source": "url"
+    }
+  ]
+}

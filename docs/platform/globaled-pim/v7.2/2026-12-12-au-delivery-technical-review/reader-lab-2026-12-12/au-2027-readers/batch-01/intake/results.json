@@ -1,0 +1,256 @@
+{
+  "replay": [
+    {
+      "code": "114088F",
+      "url": "https://www.canberra.edu.au/course/ITC102/1",
+      "evidence_id": "7cd519c6-855e-4304-88e1-1926fcfc6f45",
+      "sha256": "db6ae77c6735e65ae33388a475c4f5c10985748455d26cfb13f294d0cd50b3b4",
+      "build": "8932310b5ecc",
+      "before": 0,
+      "after": 0,
+      "printed": "114088F",
+      "international_view": false,
+      "checks": null,
+      "rows": [],
+      "stored_fields_international_view": true,
+      "stored_fields_status": "no_match",
+      "stored_fields_job": "dd4698e6-2f9d-446c-91ae-077827052049"
+    },
+    {
+      "code": "103874D",
+      "url": "https://www.canberra.edu.au/course/ARM201/4/2027",
+      "evidence_id": "84fd1cd6-1e24-4670-955a-ef911c0f2413",
+      "sha256": "96b835ad462231ce9afc7a6949b4bc403f00698c5afa6fb6304eb55edfb8f229",
+      "build": "8932310b5ecc",
+      "before": 0,
+      "after": 0,
+      "printed": "103874D",
+      "international_view": false,
+      "checks": null,
+      "rows": [],
+      "stored_fields_international_view": false,
+      "stored_fields_status": "no_match",
+      "stored_fields_job": "01364d04-751b-4868-be24-b50c0647333e"
+    },
+    {
+      "code": "049512E",
+      "url": "https://www.canberra.edu.au/course/742AA/3",
+      "evidence_id": "8cfe6631-c443-4913-b0e0-e5d5a2ceb355",
+      "sha256": "5f69781496c09fffe98712e3b4fa5bf0cf8ed75aabe32c0a55c6cc3acfa67031",
+      "build": "8932310b5ecc",
+      "before": 0,
+      "after": 1,
+      "printed": "049512E",
+      "international_view": false,
+      "checks": {
+        "domestic_view": false,
+        "international_view": false
+      },
+      "rows": [
+        {
+          "date": "2027-01-25",
+          "period": "Period 1",
+          "campus": "Bruce, Canberra",
+          "checks": {
+            "read_date": true,
+            "target_year": true,
+            "quote_on_page": true,
+            "date_in_quote": true
+          }
+        }
+      ],
+      "stored_fields_international_view": true,
+      "stored_fields_status": "no_match",
+      "stored_fields_job": "dd4698e6-2f9d-446c-91ae-077827052049"
+    },
+    {
+      "code": "110293M",
+      "url": "https://www.canberra.edu.au/course/ARG501/3",
+      "evidence_id": "be0d6e22-a6bf-452e-bcab-2228ace5117e",
+      "sha256": "31097f01378b61863c4dcda27a4b0bfe7d74f990ab89e9a912248054a769aa64",
+      "build": "8932310b5ecc",
+      "before": 0,
+      "after": 0,
+      "printed": "110293M",
+      "international_view": false,
+      "checks": null,
+      "rows": [],
+      "stored_fields_international_view": true,
+      "stored_fields_status": "no_match",
+      "stored_fields_job": "b6b96694-14cd-4efd-9266-1ad0aa213b47"
+    },
+    {
+      "code": "098024D",
+      "url": "https://www.canberra.edu.au/course/EDG301/1",
+      "evidence_id": "2741ad1d-8bd2-4d7e-9a67-0448408c0f84",
+      "sha256": "3f2fd41d43b555eee8b380a5032967929a82c99ade29149c35b6fa9cd60300c5",
+      "build": "8932310b5ecc",
+      "before": 0,
+      "after": 0,
+      "printed": "098024D",
+      "international_view": false,
+      "checks": null,
+      "rows": [],
+      "stored_fields_international_view": true,
+      "stored_fields_status": "no_match",
+      "stored_fields_job": "dd4698e6-2f9d-446c-91ae-077827052049"
+    },
+    {
+      "code": "059330F",
+      "url": "https://www.canberra.edu.au/course/928AA/2",
+      "evidence_id": "fbb4e932-ff7b-4e17-b2bc-f7b00927515e",
+      "sha256": "30a4f0e4190f6ce5083b128a5cbd67ab01ec6358f162bfabc2207f7f265e55fc",
+      "build": "8932310b5ecc",
+      "before": 0,
+      "after": 11,
+      "printed": "059330F",
+      "international_view": false,
+      "checks": {
+        "domestic_view": false,
+        "international_view": false
+      },
+      "rows": [
+        {
+          "date": "2027-01-04",
+          "period": "ELICOS Module 1",
+          "campus": "UC College, Bruce, ACT",
+          "checks": {
+            "read_date": true,
+            "target_year": true,
+            "quote_on_page": true,
+            "date_in_quote": true
+          }
+        },
+        {
+          "date": "2027-02-15",
+          "period": "ELICOS Module 2",
+          "campus": "UC College, Bruce, ACT",
+          "checks": {
+            "read_date": true,
+            "target_year": true,
+            "quote_on_page": true,
+            "date_in_quote": true
+          }
+        },
+        {
+          "date": "2027-03-22",
+          "period": "ELICOS Module 3",
+          "campus": "UC College, Bruce, ACT",
+          "checks": {
+            "read_date": true,
+            "target_year": true,
+            "quote_on_page": true,
+            "date_in_quote": true
+          }
+        },
+        {
+          "date": "2027-05-03",
+          "period": "ELICOS Module 4",
+          "campus": "UC College, Acton",
+          "checks": {
+            "read_date": true,
+            "target_year": true,
+            "quote_on_page": true,
+            "date_in_quote": true
+          }
+        },
+        {
+          "date": "2027-05-03",
+          "period": "ELICOS Module 4",
+          "campus": "UC College, Bruce, ACT",
+          "checks": {
+            "read_date": true,
+            "target_year": true,
+            "quote_on_page": true,
+            "date_in_quote": true
+          }
+        },
+        {
+          "date": "2027-06-07",
+          "period": "ELICOS Module 5",
+          "campus": "UC College, Bruce, ACT",
+          "checks": {
+            "read_date": true,
+            "target_year": true,
+            "quote_on_page": true,
+            "date_in_quote": true
+          }
+        },
+        {
+          "date": "2027-07-19",
+          "period": "ELICOS Module 6",
+          "campus": "UC College, Bruce, ACT",
+          "checks": {
+            "read_date": true,
+            "target_year": true,
+            "quote_on_page": true,
+            "date_in_quote": true
+          }
+        },
+        {
+          "date": "2027-08-23",
+          "period": "ELICOS Module 7",
+          "campus": "UC College, Bruce, ACT",
+          "checks": {
+            "read_date": true,
+            "target_year": true,
+            "quote_on_page": true,
+            "date_in_quote": true
+          }
+        },
+        {
+          "date": "2027-10-05",
+          "period": "ELICOS Module 8",
+          "campus": "UC College, Bruce, ACT",
+          "checks": {
+            "read_date": true,
+            "target_year": true,
+            "quote_on_page": true,
+            "date_in_quote": true
+          }
+        },
+        {
+          "date": "2027-11-15",
+          "period": "ELICOS Module 9",
+          "campus": "UC College, Acton",
+          "checks": {
+            "read_date": true,
+            "target_year": true,
+            "quote_on_page": true,
+            "date_in_quote": true
+          }
+        },
+        {
+          "date": "2027-11-15",
+          "period": "ELICOS Module 9",
+          "campus": "UC College, Bruce, ACT",
+          "checks": {
+            "read_date": true,
+            "target_year": true,
+            "quote_on_page": true,
+            "date_in_quote": true
+          }
+        }
+      ],
+      "stored_fields_international_view": true,
+      "stored_fields_status": "no_match",
+      "stored_fields_job": "dd4698e6-2f9d-446c-91ae-077827052049"
+    }
+  ],
+  "changed": [
+    {
+      "code": "049512E",
+      "before": 0,
+      "after": 1
+    },
+    {
+      "code": "059330F",
+      "before": 0,
+      "after": 11
+    }
+  ],
+  "tested": 140,
+  "baselineRows": 182,
+  "afterRows": 194,
+  "negativeAndDuplicate": 7
+}

@@ -1,0 +1,78 @@
+[
+  {
+    "t": "base",
+    "mapping_ok": true,
+    "obs": null,
+    "verdict": {
+      "verdict": "missing"
+    }
+  },
+  {
+    "t": "candidate",
+    "mapping_ok": true,
+    "obs": {
+      "basis": "total",
+      "amount": 5000,
+      "currency": "AUD",
+      "component": "fixed_amount",
+      "is_maximum": false,
+      "stable_key": "scholarship:AU:first-party:fac03540a4124c76a5abcd338d7760db:be7ec5c02a5a469726a63e4052aa04bd",
+      "academic_year": 2027
+    },
+    "verdict": {
+      "verdict": "agree",
+      "differences": []
+    }
+  },
+  {
+    "t": "dual_year",
+    "mapping_ok": true,
+    "obs": null,
+    "verdict": {
+      "verdict": "missing"
+    }
+  },
+  {
+    "t": "no_denomination",
+    "mapping_ok": true,
+    "obs": null,
+    "verdict": {
+      "verdict": "missing"
+    }
+  },
+  {
+    "t": "other_year",
+    "mapping_ok": true,
+    "obs": {
+      "basis": "total",
+      "amount": 5000,
+      "currency": "AUD",
+      "component": "fixed_amount",
+      "is_maximum": false,
+      "stable_key": "scholarship:AU:first-party:fac03540a4124c76a5abcd338d7760db:be7ec5c02a5a469726a63e4052aa04bd",
+      "academic_year": 2026
+    },
+    "verdict": {
+      "verdict": "disagree",
+      "differences": [
+        "academic_year"
+      ]
+    }
+  },
+  {
+    "t": "range",
+    "mapping_ok": true,
+    "obs": null,
+    "verdict": {
+      "verdict": "missing"
+    }
+  },
+  {
+    "t": "untitled",
+    "mapping_ok": true,
+    "obs": null,
+    "verdict": {
+      "verdict": "missing"
+    }
+  }
+]

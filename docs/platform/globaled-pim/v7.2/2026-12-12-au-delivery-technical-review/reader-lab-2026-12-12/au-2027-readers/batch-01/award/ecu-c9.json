@@ -1,0 +1,16 @@
+{
+  "scholarships": {
+    "rules": [
+      {
+        "rule_id": "ECU-KICKSTART-C9-FIXED",
+        "applies_to": "fixed_amount",
+        "section_heading_regex": "^At a glance$",
+        "component_label_regex": "^Bursary value[ ]*:[ ]*AUD[ ]+[$][0-9,]+$",
+        "amount_regex": "^Bursary value[ ]*:[ ]*AUD[ ]+[$]([0-9]{1,3}(?:,[0-9]{3})*)$",
+        "currency": "AUD",
+        "duration_basis": "total",
+        "edition_regex": "(?:^|\\n)([0-9]{4}) ECU Kickstart Bursary[ \\r]*(?:\\n|$)"
+      }
+    ]
+  }
+}
