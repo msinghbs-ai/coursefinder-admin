@@ -5,6 +5,8 @@ Assignment: Find recoverable AU fields, account for Firecrawl input and output, 
 
 # AU reader qualification and bulk admission · 12 December 2026
 
+**[UNSW Bachelor of Arts · request, saved HTML and reader trace](UNSW-001916C.md)** — four historical scrapes, the 25-second comparison and the missing 2027 fee evidence.
+
 ## Do the saved pages contain the missing values?
 
 **No.** At 17:41 AEDT on 12 December, 7,443 of 12,065 courses had at least one gap across the three measures below. Of those, 4,790 had a bound storage pointer and hash, 4,521 had full prepared text and 4,505 also had a successful field read on the same evidence and hash. The earlier 4,507 was a point-in-time count of inputs.
@@ -98,6 +100,8 @@ The three field columns overlap. “All” means all missing fields from the thr
 
 ### Copy to Claude
 
+[COORD-S1 recorded its result](COORD-S1-STORED-EVIDENCE-RESULT-2026-12-12.md). The Melbourne dates below have already been admitted. Do not repeat that write.
+
 ```text
 CALLING CHAT: Platform Admin
 CALLING AGENT / MODEL / EFFORT: Platform Admin / Not exposed / Not exposed
@@ -114,9 +118,9 @@ Keep the Engine hold. No new PRs, deployments, promotions, budget changes or dis
 Check whether my Claude AUTO-WAVE task is paused. If you cannot verify it, say so. Do not replace it with another job or disable the course-page cycle.
 Use Master Plan §3b, existing owners and current authority only. Do not double-count the RM0 engagement.
 
-1. AU intake owner first. Check Melbourne 055856G, the explicit 22 February 2027 start. Then qualify all 25 dates on 19 courses in melbourne-candidates.csv. Use reader-deltas.json and the 144 stored cases. Verify the bound bytes, course code, international view, edition, quote, mapping, reader build, proof, locks and conflicts. Preserve all 39 positive pages and 30 wrong-view rejections. For the 24 month cases require the course's own month and year before calendar resolution. Never install the trial regex alone.
+1. Melbourne 25 dates on 19 courses already admitted per COORD-S1. Do not resubmit. Track the outstanding validator read-back on the same batch.
 2. Use only the existing authorised route. This instruction grants no new write permission. Report the before and after counts for courses and dates separately, holds by reason, and actual Website and Zoho matches. Identify database-only checks. If blocked, show one exact course, failing stage, evidence and smallest fix. Do not recrawl to repair a parser, proof, write or validation problem.
-3. Use the evidence review at the top of this file. Check the 492 courses with at least one matching quote in small provider groups. Preserve source, year, audience, basis, locks and proof. Check the Flinders period against the authorised calendar. For UNSW use the saved 2027 schedule and first establish the subject and study load mapping. No bulk admission from quote counts. Check other stored official sources before requesting a costed exception for missing, unusable or changed evidence.
+3. Use the evidence review at the top of this file. Check the 492 courses with at least one matching quote in small provider groups. Preserve source, year, audience, basis, locks and proof. Check the Flinders period against the authorised calendar. For UNSW read UNSW-001916C.md first. Reconcile the already completed field read and check the international probe from saved bytes only. For the separate 2027 schedule use the stored copy and first establish the subject and study load mapping. No bulk admission from quote counts. Check other stored official sources before requesting a costed exception for missing, unusable or changed evidence.
 4. S1-Build should check existing Pilot #2165 against the live validator errors, migration order and hold without merging. Do not start a duplicate fix. Propose only the smallest named change demonstrated by the first failed case.
 ```
 
