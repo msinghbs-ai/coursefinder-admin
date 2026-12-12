@@ -5,11 +5,13 @@ Assignment: Check the UNSW English handover against the live writer and assess c
 
 # UNSW review · 12 December 2026
 
+**[Submission complete. Read the post-submission review](UNSW-decisions.md) before proceeding.** All three English items are pending. Do not repeat the submission below. The following instructions are retained as history.
+
 **Withdraw the old English patch. Raise six observations for human review only if Platform Admin sends the instruction below.** Nothing has been submitted, approved or activated by this review. No Firecrawl credits used. The Drive checkpoint failed with HTTP 400 FAILED_PRECONDITION. The GitHub review is current.
 
 [Six held observations](UNSW-Layer4.csv) · [Evidence-only SQL](UNSW-english-update.sql) · [667 courses](UNSW-courses.csv) · [42 scholarships](UNSW-scholarships.csv) · [Claude’s independent check](COORD-S1-UNSW-ENGLISH-RESULT-2026-12-12.md)
 
-## Copy to Claude
+## Historical submission prompt · already executed
 
 ```text
 CALLING CHAT: Platform Admin
