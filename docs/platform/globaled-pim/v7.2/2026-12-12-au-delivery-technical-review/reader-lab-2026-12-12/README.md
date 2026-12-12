@@ -261,6 +261,8 @@ COORD-S1 should retain the separate 859-row read-only review, start with the 677
 
 **Acceptance for the release record.** Show surviving eligible keys, unchanged controls, actual new verified outcomes, exact denial reasons and age, retries avoided, per-field cost, image and configuration signatures, and canonical to Website and Zoho matches. Repeat the identical input with zero paid repurchases, duplicate writes or empty mapping revisions. Follow with two genuinely due unattended cycles. Register the prevention pattern and ineffective attempts in the existing DR-19 mechanism. Keep one release record against RM0. Do not count this human engagement twice.
 
+**Coordination update · 16:55 AEDT.** The current GitHub handover and RM0 engagement are verified. Google Docs rejected both attempts to add the checkpoint to the existing SS-Programme-Control document with HTTP 400 `FAILED_PRECONDITION`. Read-back confirmed that the 16:04 entry remains at the top. Preserve its history. No replacement document was created.
+
 HANDOVER  
 Calling chat: Platform Admin  
 Responding chat: SS-Programme-Control  
@@ -270,4 +272,4 @@ Receiving agent: Claude Code
 Recommended model / effort: Highest available / High  
 Required action: Use the 16:54 qualification instructions above. Apply [Master Plan §3b](../../../../CONTINUOUS-DELIVERY-MASTER-PLAN.md#3b-parallel-lane-preflight-and-handover-standard--lessons-from-portal-international-availability-s1275-26-nov-2026). Check the first Melbourne result and identify its first failure if blocked. The Engine hold remains in force. Use the existing RM0 record and log only new human engagements.  
 Return response to: COORD-S1 and SS-Programme-Control through one release record  
-Finished: 12 Dec 2026, 16:54 AEDT
+Finished: 12 Dec 2026, 16:56 AEDT
