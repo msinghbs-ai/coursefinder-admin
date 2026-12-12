@@ -1,0 +1,6 @@
+provider,older_only_2027_gap,bound,text_read,output_2027,decision,reason
+"UNSW Sydney",298,298,293,0,HELD,"Stored course pages do not contain a course-applicable 2027 tuition value"
+"Edith Cowan University",144,143,143,0,HELD,"No stored course page proves a 2027 fee"
+"Central Queensland University",66,66,66,0,BLOCKED_CONFIG_CANNOT_EXPRESS,"Official guide degree rows use provider course codes; pinned schedule parser accepts CRICOS-shaped rows only"
+"Australian National University",65,61,61,16,RECONCILE_EXISTING_OUTPUT,"16 exact 2027 outcomes; 10 confirmed build and 6 requiring confirmed-build replay"
+"The University of Newcastle",53,17,17,5,HELD,"All five apparent 2027 outputs fail target_year and basis_proved"

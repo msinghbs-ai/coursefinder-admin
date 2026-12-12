@@ -1,0 +1,44 @@
+{
+  "batch": "02",
+  "base_branch_head": "ef2b234861c4f144c5373abae98009a9f5acf565",
+  "live_deltas": [],
+  "review_deltas": [],
+  "explanation": "No supported provider configuration delta survived the pinned-reader and evidence tests. Existing qualified outputs are handed to the governed writer; unsupported or unproved cases are held.",
+  "withheld": [
+    {
+      "provider": "Central Queensland University",
+      "field": "tuition",
+      "reason": "Pinned parser accepts CRICOS-shaped row identifiers; retained guide degree rows use provider course codes."
+    },
+    {
+      "provider": "UNSW Sydney",
+      "field": "tuition",
+      "reason": "No course-applicable 2027 tuition value in stored pages."
+    },
+    {
+      "provider": "Edith Cowan University",
+      "field": "tuition",
+      "reason": "No course-applicable 2027 tuition value in stored pages."
+    },
+    {
+      "provider": "The University of Newcastle",
+      "field": "tuition",
+      "reason": "Five outputs fail target-year and basis proof."
+    },
+    {
+      "provider": "Charles Sturt University",
+      "field": "intakes",
+      "reason": "Official pages report no international offering."
+    },
+    {
+      "provider": "Deakin University",
+      "field": "intakes",
+      "reason": "No course-applicable 2027 start date."
+    },
+    {
+      "provider": "Moore College",
+      "field": "tuition",
+      "reason": "2027 unit prices do not prove a 2027 annual total."
+    }
+  ]
+}

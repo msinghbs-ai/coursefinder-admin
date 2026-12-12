@@ -1,0 +1,12 @@
+sequence,provider,field,state,material_result,next_action
+1,"UNSW Sydney","tuition","HELD","No stored course-applicable 2027 tuition value","Wait for changed official evidence"
+2,"Edith Cowan University","tuition","HELD","No stored course-applicable 2027 tuition value","Use official 2027 fee list if stored"
+3,"Central Queensland University","tuition","BLOCKED_CONFIG_CANNOT_EXPRESS","Provider-code rows cannot pass CRICOS-only parser","Platform Admin engine-boundary decision"
+4,"Australian National University","tuition","QUALIFIED_AND_REPLAY","10 confirmed-build outcomes; 6 replay-required","Replay six then governed writer"
+5,"The University of Newcastle","tuition","HELD","Five outputs fail year and basis proof","Use retained 2027 schedule or fee-specific year proof"
+6,"Charles Sturt University","intakes","CLOSED_NO_2027","Two pages say no international offering","Keep 2026 history"
+7,"Deakin University","intakes","CLOSED_NO_2027","No course-applicable 2027 start","Keep 2026 history"
+8,"Swinburne University of Technology","tuition","QUALIFIED_ONE","063370G passes on confirmed build","Recheck then governed writer"
+9,"University of the Sunshine Coast","tuition","HELD_BINDING","2027 output exists outside governed coverage binding","Repair and verify binding"
+10,"Moore College","tuition","HELD_NO_INFERENCE","2027 unit fees only","Seek explicit annual or retain supported unit basis"
+11,"AU cohort","next","READY","No repeat of unchanged holds","Next distinct provider-field pair after integration feedback"
