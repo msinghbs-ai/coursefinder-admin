@@ -1,0 +1,91 @@
+{
+  "id": "UNSW-INT-UG-2027-review",
+  "provider": "22657140-1cb0-4fa7-91df-90518ea8b35b",
+  "source": "https://www.unsw.edu.au/content/dam/pdfs/future-students/2027-int-ug-entry-table.pdf",
+  "year": 2027,
+  "artifact": "4ad0ffa9-6e71-4132-99fb-6a75677b2c58",
+  "sha256": "ad088b50d7e59342bd43e32b07b2b5aa4bb9af98718c9242b35098ef97113e7c",
+  "bodySHA": "1172d13377a0f39401dce10e7b3b072ed71ee3b0983ad2e931bfdf8fc371ee2b",
+  "reader": "page-text-v1#8a2ea87ea80b#e3c0b0a265b87c78",
+  "heading": "INT ATAR UFS GPA \u2460 GCE AL or NCUK Singaporean A Levels (2025a) Gao Kao HKDSE IB Malaysian STPM Malaysian Matriculation Certificate Malaysian UEC Canadian OSSD British Columbia India AISSCE India ISC India State Board Sri Lanka GCE SAT (after 2016) German Abitur French Bacc Norway Sweden (2014 and onwards) South African NSC Korean CSAT (2018 onwards) ACT Belgian (USSC) Denmark (STX, HF, HTX, HHX) Europe (EB) Finland (FMEC) Ireland (ILC) Italy (IHSSE) Netherlands (Dutch Diploma of Pre-University Education) Portugal (CSE) Spain Switzerland (CMC) Switzerland (FMC)",
+  "rows": 65,
+  "notice": "This table is a guide only and actual entry requirements may be higher",
+  "end": "Direct entry table key and notes",
+  "programPrefixes": [
+    "Arts, Design & Architecture ",
+    "Business School ",
+    "Engineering ",
+    "Law & Justice ",
+    "Medicine & Health ",
+    "Science "
+  ],
+  "columns": [
+    "INT ATAR",
+    "UFS GPA",
+    "GCE AL or NCUK",
+    "Singaporean A Levels (2025^)",
+    "Gao Kao",
+    "HKDSE",
+    "IB",
+    "Malaysian STPM",
+    "Malaysian Matriculation Certificate",
+    "Malaysian UEC",
+    "Canadian OSSD",
+    "British Columbia",
+    "India AISSCE",
+    "India ISC",
+    "India State Board",
+    "Sri Lankan GCE",
+    "SAT (after 2016)",
+    "German Abitur",
+    "French Bacc",
+    "Norway",
+    "Sweden (2014 and onwards)",
+    "South African NSC",
+    "Korean CSAT (2018 onwards)",
+    "ACT",
+    "Belgian (USSC)",
+    "Denmark (STX, HF, HTX, HHX)",
+    "Europe (EB)",
+    "Finland (FMEC)",
+    "Ireland (ILC)",
+    "Italy (IHSSE)",
+    "Netherlands (Dutch Diploma of Pre- University Education)",
+    "Portugal (CSE)",
+    "Spain",
+    "Switzerland (CMC)",
+    "Switzerland (FMC)"
+  ],
+  "priorHeaders": {
+    "GCE AL": "GCE AL or NCUK",
+    "NCUK": "GCE AL or NCUK"
+  },
+  "legacyLabels": {
+    "School B Commerce": "B Commerce"
+  },
+  "bindings": [
+    {
+      "label": "B Arts",
+      "program": "3409",
+      "code": "001916C",
+      "title": "Bachelor of Arts",
+      "purpose": "control"
+    },
+    {
+      "label": "B Commerce",
+      "program": "3502",
+      "code": "001919M",
+      "title": "Bachelor of Commerce (all specialisations)",
+      "purpose": "review"
+    },
+    {
+      "label": "B Economics",
+      "program": "3543",
+      "code": "001920G",
+      "title": "Bachelor of Economics (All Majors)",
+      "purpose": "review"
+    }
+  ],
+  "expectedMatrix": 1932,
+  "expectedQualifications": 260
+}

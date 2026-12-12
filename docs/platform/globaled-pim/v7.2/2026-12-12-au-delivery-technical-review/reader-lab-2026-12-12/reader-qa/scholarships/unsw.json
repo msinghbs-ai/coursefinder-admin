@@ -1,0 +1,107 @@
+[
+  {
+    "id": "28e59737-a341-50b2-a972-4afa543c171c",
+    "provider_id": "22657140-1cb0-4fa7-91df-90518ea8b35b",
+    "url": "https://www.scholarships.unsw.edu.au/international-student-award",
+    "name": "International Student Award",
+    "title": "International Student Award | Scholarships",
+    "sha256": "6ebc9eadc16557aa2c5b2786a30d419159b04ded0899b603743094fcb9812bde",
+    "read_status": "read",
+    "gate": "CHECK_COUNTRY_TERMS_AND_EXCLUSIONS",
+    "fields": {
+      "identity": "^International Student Award - receive (\\d+)% toward tuition fees.*(20\\d\\d) and (20\\d\\d)\\.",
+      "citizenship": "^Be a citizen of an eligible country",
+      "scope": "^Be commencing full-time study as a new student on campus.*excluding programs offered by AGSM, UNSW Online, UNSW Canberra, UNSW Foundation Programs, Transition Program Online, any program taught in the Hexamester calendar or Study Abroad students",
+      "statement": "^To apply for the UNSW International Student Award applicants must submit a personal statement of no more than (\\d+) words",
+      "conflicting_round": "^Receive \\d+% toward tuition fees.*starting their studies in (20\\d\\d)\\."
+    },
+    "labels": {
+      "identity": [
+        "tuition_pct",
+        "starting_year_1",
+        "starting_year_2"
+      ],
+      "statement": [
+        "statement_max_words"
+      ],
+      "conflicting_round": [
+        "single_year_wording"
+      ]
+    }
+  },
+  {
+    "id": "598a2e48-69a9-5e7d-a6e9-0fdb101e6e05",
+    "provider_id": "22657140-1cb0-4fa7-91df-90518ea8b35b",
+    "url": "https://www.unsw.edu.au/canberra/study-with-us/scholarships/unsw-phd-scholarship-kosasa-member-universities",
+    "name": "UNSW PhD Scholarship program for KoSASA (Korean Studies Association of South East Asia)",
+    "title": "Korean Studies Association of South East Asia Scholarships | UNSW Canberra",
+    "sha256": "dd4eb741037802ddb389beb4e78e83973f59f82abced992c08946bea5738f96b",
+    "read_status": "name_mismatch",
+    "gate": "CHECK_CANBERRA_PHD_MEMBER_AND_PROJECT",
+    "fields": {
+      "identity": "^The UNSW PhD Scholarship program for KoSASA \\(Korean Studies Association of South East Asia\\) supports",
+      "membership": "^be either Master graduates of the KoSASA member universities.*faculty and staff members.*Master",
+      "offer": "^meet all UNSW Canberra admissions entry requirements.*unconditional offer of a place in a UNSW Canberra PhD program",
+      "visa": "^be eligible to receive an Australian international student visa",
+      "amount": "^Successful students are eligible for a stipend of A\\$([\\d,]+) per annum\\."
+    },
+    "labels": {
+      "amount": [
+        "annual_stipend_aud"
+      ]
+    }
+  },
+  {
+    "id": "7ce3be4d-d517-5f72-a21d-8beafce6ce09",
+    "provider_id": "22657140-1cb0-4fa7-91df-90518ea8b35b",
+    "url": "https://scholarships.online.unsw.edu.au/scholarship/sc_al_search_detail.display_scholarship_details?p_scholarship_specific_id=1536",
+    "name": "SQA Undergraduate Research Scholarship",
+    "title": "UNSW Scholarships",
+    "sha256": "7b9b3eac57d13906f4c9f936fab32d4cdea12e7f58633b6a42ae9a46c9450f3d",
+    "read_status": "read",
+    "gate": "CHECK_ROUND_AND_PROJECT",
+    "fields": {
+      "identity": "^SQA Undergraduate Research Scholarship (UGEX\\d+)$",
+      "deadline": "^Applications will close (?:Monday|Tuesday|Wednesday|Thursday|Friday|Saturday|Sunday) (\\d{1,2} [A-Za-z]+ 20\\d{2})$",
+      "amount": "^The SQA Undergraduate Research Scholarship value is AU\\$([\\d,]+)\\.",
+      "partner": "^If you are an international student, you must be enrolled at an SQA partner university",
+      "progress": "^You must have completed a minimum of the equivalent of ([\\d.]+) years of full-time study towards your undergraduate degree"
+    },
+    "labels": {
+      "identity": [
+        "award_code"
+      ],
+      "deadline": [
+        "close_date"
+      ],
+      "amount": [
+        "award_aud"
+      ],
+      "progress": [
+        "required_full_time_years"
+      ]
+    }
+  },
+  {
+    "id": "9bf257cb-c81b-5067-a9f1-056ae85dca42",
+    "provider_id": "22657140-1cb0-4fa7-91df-90518ea8b35b",
+    "url": "https://www.unsw.edu.au/research/ndarc/research-impact/postgraduate-research/scholarships-at-ndarc",
+    "name": "NDARC postgraduate scholarships",
+    "title": "Scholarships at NDARC | National Drug & Alcohol Research Centre - UNSW Sydney - UNSW Sydney",
+    "sha256": "9668595d71a08bc3e9bf39459febaf536d82d20c35011c85555ca8eaab2ac1ac",
+    "read_status": "name_mismatch",
+    "gate": "CHECK_SCHOOL_AND_HDR_PROJECT",
+    "fields": {
+      "identity": "^NDARC at UNSW offers postgraduate scholarships",
+      "amount": "^We offer a competitive scholarship stipend and support package\\. The scholarship awarded to full-time HDR candidates is \\$([\\d,]+) per annum",
+      "programmes": "^NDARC PhD, MRes, and MPhil applications are open year-round",
+      "project": "^NDARC offers scholarships to postgraduate students.*drug.and alcohol-related projects.*core work plan",
+      "school": "^School enrolment: Successful candidates must enrol in the HDR program through the School of Public Health and Community Medicine"
+    },
+    "labels": {
+      "amount": [
+        "full_time_annual_stipend_currency_unconfirmed"
+      ]
+    }
+  }
+]

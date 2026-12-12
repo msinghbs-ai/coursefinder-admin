@@ -1,0 +1,65 @@
+{
+  "rows": 65,
+  "columns": 35,
+  "priorMatrix": {
+    "compared": 1932,
+    "equal": 1931,
+    "issues": [
+      {
+        "label": "B Cyber Security (Sydney)",
+        "q": "British Columbia",
+        "v": "3..6",
+        "observed": 3.6
+      }
+    ]
+  },
+  "priorQualifications": {
+    "compared": 260,
+    "equal": 260,
+    "issues": []
+  },
+  "review": [
+    {
+      "code": "001916C",
+      "program": "3409",
+      "authority": "NONE",
+      "state": "COVERED_CONTROL",
+      "line": 9,
+      "label": "B Arts",
+      "has_marker": false,
+      "qualification": "INT ATAR",
+      "indicative": 78,
+      "year": 2027,
+      "central": "4ad0ffa9-6e71-4132-99fb-6a75677b2c58",
+      "course_evidence": "3d011b7c-56e8-40d7-be89-b2b22aedb4b0"
+    },
+    {
+      "code": "001919M",
+      "program": "3502",
+      "authority": "NONE",
+      "state": "INDICATIVE_REVIEW",
+      "line": 27,
+      "label": "B Commerce",
+      "has_marker": true,
+      "qualification": "INT ATAR",
+      "indicative": 92,
+      "year": 2027,
+      "central": "4ad0ffa9-6e71-4132-99fb-6a75677b2c58",
+      "course_evidence": "2bf66ec3-4086-4406-b74c-b0677ea26923"
+    },
+    {
+      "code": "001920G",
+      "program": "3543",
+      "authority": "NONE",
+      "state": "INDICATIVE_REVIEW",
+      "line": 30,
+      "label": "B Economics",
+      "has_marker": true,
+      "qualification": "INT ATAR",
+      "indicative": 87,
+      "year": 2027,
+      "central": "4ad0ffa9-6e71-4132-99fb-6a75677b2c58",
+      "course_evidence": "443e6671-4a2f-4f54-af5a-4a2c8a3daa51"
+    }
+  ]
+}
