@@ -1,0 +1,27 @@
+{
+  "provider_rules": [
+    {
+      "provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+      "field": "aer",
+      "key": "heading_sections",
+      "expected_current_rule_id": 277,
+      "expected_current_value_md5": "682db0ba601f46522e2473723b05b42a",
+      "proposed_value_md5": "58a97a80ec90ba44704b7b26a5ef8997",
+      "proposed_additions": ["kind:prior_qualification=Graduate Certificate"]
+    },
+    {
+      "provider_id": "bac82321-ded7-4e10-a71d-b18f3ae4d1c7",
+      "field": "aer",
+      "key": "heading_sections",
+      "expected_current_rule_id": 174,
+      "expected_current_value_md5": "dbb0486627854424b5e09fbbba82a274",
+      "proposed_value_md5": "4fa15c776f513489a1c720ddd8c4940f",
+      "proposed_additions": [
+        "skip=When assessing your application",
+        "skip=You may also be eligible for course",
+        "skip=To be considered for postgraduate study"
+      ]
+    }
+  ],
+  "saved": false
+}

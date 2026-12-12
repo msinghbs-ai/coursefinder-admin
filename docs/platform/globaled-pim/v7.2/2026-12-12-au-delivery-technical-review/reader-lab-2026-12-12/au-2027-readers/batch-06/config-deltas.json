@@ -1,0 +1,153 @@
+{
+  "batch": "06",
+  "target_edition": 2027,
+  "review_branch_baseline": "bb078b7b5173159c8e03e62428b6225a7ee3604c",
+  "pilot_reader": {
+    "commit": "1b4c5c8510ded675b32105a357dc9633ee3821d8",
+    "path": "supabase/functions/coverage-sweep/aer-table-map.ts",
+    "blob_sha": "50d86552eef882ef97ecd2f9109b947f025a3216"
+  },
+  "live_deltas": [],
+  "review_deltas": [
+    {
+      "kind": "provider_reader_rule",
+      "provider": {
+        "id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+        "name": "Australian Catholic University"
+      },
+      "field": "aer",
+      "mapping": {
+        "version": 23,
+        "sha256": "4d8b65a104db87e18d976a77a15a07b9fb62eee3c199e2b99887138d930922cc",
+        "change": null
+      },
+      "current": {
+        "rule_id": 277,
+        "key": "heading_sections",
+        "value_md5": "682db0ba601f46522e2473723b05b42a"
+      },
+      "trial": {
+        "value": [
+          "start=Entry requirements",
+          "stop=View transparency admission information",
+          "stop=Applicants with higher education study",
+          "stop=Applicants with recent secondary education",
+          "or=OR",
+          "kind:prior_qualification=Bachelor degree",
+          "skip=English Language Proficiency",
+          "skip=Admission to Coursework Programs Policy",
+          "skip=Police and/or Working with Children",
+          "audience=all",
+          "kind:prior_qualification=Graduate Certificate"
+        ],
+        "value_md5": "58a97a80ec90ba44704b7b26a5ef8997"
+      },
+      "service_contract": {
+        "function": "security.reader_rule_set_v1",
+        "definition_md5": "66c2fd7bbcc48be983441d09d3093bd2",
+        "arguments": {
+          "p_scope": "provider",
+          "p_provider": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+          "p_field": "aer",
+          "p_key": "heading_sections",
+          "p_value": [
+            "start=Entry requirements",
+            "stop=View transparency admission information",
+            "stop=Applicants with higher education study",
+            "stop=Applicants with recent secondary education",
+            "or=OR",
+            "kind:prior_qualification=Bachelor degree",
+            "skip=English Language Proficiency",
+            "skip=Admission to Coursework Programs Policy",
+            "skip=Police and/or Working with Children",
+            "audience=all",
+            "kind:prior_qualification=Graduate Certificate"
+          ],
+          "p_reason": "ACU AER: retain the current bounded Entry requirements block and add the university's printed Graduate Certificate admission alternative. Tested on exact stored copies 089310F and 111751D; Layer 4 remains human-decided."
+        },
+        "validated": true,
+        "invoked": false,
+        "activation_lane": "authorised integration lane only"
+      }
+    },
+    {
+      "kind": "provider_reader_rule",
+      "provider": {
+        "id": "bac82321-ded7-4e10-a71d-b18f3ae4d1c7",
+        "name": "Victoria University"
+      },
+      "field": "aer",
+      "mapping": {
+        "version": 26,
+        "sha256": "0ba90abccf115090700ef663794ea7b7af2eaea7e05ea3915cbb3ebc02dd528f",
+        "change": null
+      },
+      "current": {
+        "rule_id": 174,
+        "key": "heading_sections",
+        "value_md5": "dbb0486627854424b5e09fbbba82a274"
+      },
+      "trial": {
+        "value": [
+          "start=Entry requirements",
+          "start=Admission criteria",
+          "stop=Credit for skills",
+          "stop=English language requirements",
+          "stop=How to apply",
+          "stop=Special entry programs",
+          "or=OR",
+          "and=PLUS",
+          "kind:work_experience=work experience",
+          "kind:prior_qualification=bachelor degree",
+          "kind:prior_qualification=graduate certificate",
+          "skip=does not guarantee",
+          "skip=IELTS",
+          "skip=TOEFL",
+          "skip=PTE:",
+          "skip=ISPLR",
+          "audience=all",
+          "skip=When assessing your application",
+          "skip=You may also be eligible for course",
+          "skip=To be considered for postgraduate study"
+        ],
+        "value_md5": "4fa15c776f513489a1c720ddd8c4940f"
+      },
+      "service_contract": {
+        "function": "security.reader_rule_set_v1",
+        "definition_md5": "66c2fd7bbcc48be983441d09d3093bd2",
+        "arguments": {
+          "p_scope": "provider",
+          "p_provider": "bac82321-ded7-4e10-a71d-b18f3ae4d1c7",
+          "p_field": "aer",
+          "p_key": "heading_sections",
+          "p_value": [
+            "start=Entry requirements",
+            "start=Admission criteria",
+            "stop=Credit for skills",
+            "stop=English language requirements",
+            "stop=How to apply",
+            "stop=Special entry programs",
+            "or=OR",
+            "and=PLUS",
+            "kind:work_experience=work experience",
+            "kind:prior_qualification=bachelor degree",
+            "kind:prior_qualification=graduate certificate",
+            "skip=does not guarantee",
+            "skip=IELTS",
+            "skip=TOEFL",
+            "skip=PTE:",
+            "skip=ISPLR",
+            "audience=all",
+            "skip=When assessing your application",
+            "skip=You may also be eligible for course",
+            "skip=To be considered for postgraduate study"
+          ],
+          "p_reason": "VU AER: retain both valid headings and exact course conditions while excluding three generic explanatory statements that mention work experience but are not admission conditions. Tested on ten course bindings/nine evidence hashes."
+        },
+        "validated": true,
+        "invoked": false,
+        "activation_lane": "authorised integration lane only"
+      }
+    }
+  ]
+}
