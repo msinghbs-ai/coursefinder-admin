@@ -77,3 +77,53 @@ select d.reason,count(*) n, count(c.evidence_id) as from_container,count(d.evide
 
 -- 10. Current gate only. This cannot determine a prior fallback cause.
 select security.d74_proof_source_v1('de6d32b0-f91b-4dd0-a3da-a542f1aba5f2','0cb3fd80-fe73-43aa-ac73-64ddc157c75b','intakes',2027) as current_gate, cardinality(security.d74_container_pages_v1('de6d32b0-f91b-4dd0-a3da-a542f1aba5f2','0cb3fd80-fe73-43aa-ac73-64ddc157c75b','intakes',2027)) as current_accepted_pages;
+
+-- Run this one-off diagnostic separately. Do not schedule this aggregate on the live database.
+-- 11. AU course gaps with stored evidence. One row per provider plus a total.
+-- These are leads only. Prior reader status does not establish applicability or proof.
+-- Count each course once, even when several bindings exist. Both requires one matching artefact.
+with params as (select 2027::int as yr),
+p as materialized (
+  select p.id,coalesce(nullif(btrim(p.display_name),''),p.canonical_name) as name
+  from catalogue.providers p join ref.countries n on n.id=p.country_id
+  join ref.provider_types pt on pt.id=p.provider_type_id
+  where n.iso_alpha2='AU' and pt.code in ('university','university_college') and p.lifecycle_status='active'
+), c as materialized (
+  select c.id,c.provider_id from catalogue.courses c join p on p.id=c.provider_id
+  where c.lifecycle_status='active' and c.open_to_international
+), fees as (
+  select distinct f.course_id from catalogue.course_fees f join c on c.id=f.course_id cross join params
+  where f.status='active' and f.fee_type='provider_current_tuition' and f.fee_year=yr and f.audience='international' and f.amount>0
+), dates as (
+  select distinct i.course_id from catalogue.course_intakes i join c on c.id=i.course_id cross join params
+  where coalesce(i.status,'active')='active' and i.intake_year=yr and i.start_date>=make_date(yr,1,1) and i.start_date<make_date(yr+1,1,1)
+), english as (
+  select distinct e.course_id from catalogue.course_english_requirements e join c on c.id=e.course_id where e.status='active'
+), gaps as materialized (
+  select c.id,c.provider_id,f.course_id is null as fee,d.course_id is null as intake,e.course_id is null as english
+  from c left join fees f on f.course_id=c.id left join dates d on d.course_id=c.id left join english e on e.course_id=c.id
+), docs as materialized (
+  select distinct g.id,a.id as eid,a.content_hash as sha
+  from gaps g join pipeline.coverage_course_pages b on b.course_id=g.id and b.provider_id=g.provider_id and b.status='bound'
+  join pipeline.evidence_artifacts a on a.id=b.evidence_id and a.storage_path is not null and nullif(a.content_hash,'') is not null
+  where g.fee or g.intake or g.english
+), reuse as materialized (
+  select d.id, exists(select from pipeline.reader_job_results r where r.evidence_id=d.eid and r.route='page_text_v1'
+    and r.evidence_sha256=d.sha and r.status='ok' and r.output->>'text_truncated'='false'
+    and nullif(btrim(r.output->>'text'),'') is not null) as full_text,
+    exists(select from pipeline.reader_job_results r where r.evidence_id=d.eid and r.route='fields_v1'
+    and r.evidence_sha256=d.sha and r.status='ok') as field_result
+  from docs d
+), per_course as (
+  select id,bool_or(full_text) as full_text,bool_or(field_result) as field_result,
+    bool_or(full_text and field_result) as both from reuse group by id
+)
+select now() at time zone 'Australia/Melbourne' stamp,p.name,count(*) courses,
+ count(*) filter(where g.fee or g.intake or g.english) any_gap,count(r.id) stored_courses,
+ count(*) filter(where r.full_text) full_text_courses,count(*) filter(where r.field_result) prior_fields,
+ count(*) filter(where r.both) both,
+ count(*) filter(where g.fee) fee_gap,count(*) filter(where g.intake) intake_gap,count(*) filter(where g.english) english_gap,
+ count(*) filter(where g.fee and r.full_text) fee_text,count(*) filter(where g.intake and r.full_text) intake_text,
+ count(*) filter(where g.english and r.full_text) english_text
+from gaps g join p on g.provider_id=p.id left join per_course r on r.id=g.id
+group by grouping sets ((p.id,p.name),()) order by grouping(p.id) desc,"both" desc,p.name;

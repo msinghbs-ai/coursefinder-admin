@@ -5,11 +5,117 @@ Assignment: Find recoverable AU fields, account for Firecrawl input and output, 
 
 # AU reader qualification and bulk admission · 12 December 2026
 
+## Decision for Platform Admin · 16:54 AEDT
+
+**Hold the seven-PR approval. Start with the 19 Melbourne courses.** The [build plan](../BUILD-PLAN.md), [consolidated proposal](../ENGINE-DECISION-CONSOLIDATED-2026-12-12.md) and [COORD-S1 concurrence](../COORD-S1-CONCURRENCE-2026-12-12.md) describe useful fixes. The [16:04 reconciliation](AU-READER-COVERAGE-2026-12-12.md) found only two new admissions in 156 bulk fee receipts. Three were held and 151 were unchanged. Get one real result through to the consumer, or isolate its first failure, before authorising more development. This review supersedes my 13:14 scope recommendation. The hold remains in force.
+
+**Pause only the Claude hourly AUTO-WAVE task.** Platform Admin controls that task. At 16:54 AEDT the page ledger showed 3,396 of 4,091 AUTO-WAVE credits outside the 53 AU providers. These were outside this delivery scope. Some may serve other objectives. The daily page total was 12,857 including other work. There were no new AUTO-WAVE page receipts since 16:37. The schedule state is unverified.
+
+### Copy to Claude
+
+```text
+CALLING CHAT: Platform Admin
+CALLING AGENT / MODEL / EFFORT: Platform Admin / Not exposed / Not exposed
+PASSING TO CHAT: COORD-S1
+REQUIRED AGENT: Claude Code
+RECOMMENDED MODEL: Highest available
+RECOMMENDED EFFORT: High
+ASSIGNMENT: Prove AU results from stored evidence with zero additional Firecrawl credits.
+RETURN RESPONSE TO: Platform Admin and SS-Programme-Control in the existing RM0 record
+
+Use msinghbs-ai/coursefinder-admin on pc-aer-scholarship-pilot-review-20261203.
+Open docs/platform/globaled-pim/v7.2/2026-12-12-au-delivery-technical-review/reader-lab-2026-12-12/README.md
+Keep the Engine hold. No new PRs, deployments, promotions, budget changes or discretionary paid calls.
+Check whether my Claude AUTO-WAVE task is paused. If you cannot verify it, say so. Do not replace it with another job or disable the course-page cycle.
+Use Master Plan §3b, existing owners and current authority only. Do not double-count the RM0 engagement.
+
+1. AU intake owner first. Check Melbourne 055856G, the explicit 22 February 2027 start. Then qualify all 25 dates on 19 courses in melbourne-candidates.csv. Use reader-deltas.json and the 144 stored cases. Verify the bound bytes, course code, international view, edition, quote, mapping, reader build, proof, locks and conflicts. Preserve all 39 positive pages and 30 wrong-view rejections. For the 24 month cases require the course's own month and year before calendar resolution. Never install the trial regex alone.
+2. Use only the existing authorised route. This instruction grants no new write permission. Report the before and after counts for courses and dates separately, holds by reason, and actual Website and Zoho matches. Identify database-only checks. If blocked, show one exact course, failing stage, evidence and smallest fix. Do not recrawl to repair a parser, proof, write or validation problem.
+3. Check prior results first for UNSW 2027 fees and Flinders 2027 intakes. Reuse only compatible results. Reread stored bytes only for an identified gap. Return a costed exception for missing, unusable or changed evidence before any purchase.
+4. S1-Build should check existing Pilot #2165 against the live validator errors, migration order and hold without merging. Do not start a duplicate fix. Propose only the smallest named change demonstrated by the first failed case.
+```
+
+### What would justify a build
+
+At 16:54, 42 proofs were waiting and 30 were over 24 hours old. All 12 scheduled validator runs since 14:00 timed out. The existing [Pilot #2165](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2165) touches one repeated lookup. Confirm the actual failing path and consumer parity before relying on it.
+
+If controls still fail, the first engineering scope I would consider is `Engine-WP1A-CycleHealth` followed by `Engine-WP1B-CohortAndMeasures`. Rehearse these on stored inputs. Require a visible failure and zero out-of-cohort dispatches. If the Melbourne case stops at proof, isolate the relevant [WP4 fault](WP4-IMPLEMENTATION.md) and dependencies for a separate named decision. Keep WP2–WP6 unapproved. Only Platform Admin can change the order or lift the stop in the S1-Build Engine lane. Require repeat input to produce zero duplicate writes and zero paid re-fetches. Check two genuinely due unattended cycles before expanding.
+
+### Stored evidence by university
+
+At 16:51 AEDT, 7,444 of 12,065 active international courses lacked at least one of a 2027 international provider fee, a dated 2027 start or an active English requirement. Of these, 4,791 had a bound storage pointer and hash. **4,507 had both full prepared text and a previous successful field job on the same evidence and hash.** These are review leads. A field job may have found no applicable value or used an older rule. Confirm the source and current proof before reuse. The other 2,653 courses without a matching pointer may still have other official evidence.
+
+<details>
+<summary>All 53 providers ranked by courses with both text and a previous result</summary>
+
+Each row counts unique courses. The last three columns count missing fields with full prepared text, with or without a previous field result. They overlap. The [read-only check](reader-checks.sql) is statement 11. The [Excel snapshot](AU-Overview.xlsx) is the earlier 16:05 baseline.
+
+| Provider | Any gap | Text and result | Fee gap with text | Intake gap with text | English gap with text |
+|---|---:|---:|---:|---:|---:|
+| UNSW Sydney | 667 | 455 | 455 | 56 | 74 |
+| The University of Melbourne (UniMelb) | 404 | 332 | 72 | 334 | 60 |
+| Flinders University | 342 | 290 | 134 | 279 | 20 |
+| The University of Western Australia | 212 | 196 | 66 | 196 | 59 |
+| Monash University | 286 | 189 | 158 | 184 | 13 |
+| Curtin University | 237 | 178 | 65 | 166 | 2 |
+| Bond University Limited | 184 | 166 | 166 | 35 | 10 |
+| Edith Cowan University | 172 | 153 | 153 | 4 | 2 |
+| RMIT University (RMIT) | 248 | 140 | 27 | 134 | 3 |
+| University of Canberra | 182 | 140 | 140 | 40 | 1 |
+| La Trobe University | 145 | 138 | 84 | 132 | 10 |
+| Macquarie University | 264 | 136 | 136 | 127 | 22 |
+| Torrens University Australia | 191 | 131 | 131 | 21 | 14 |
+| James Cook University | 128 | 125 | 60 | 125 | 10 |
+| The University of Notre Dame Australia | 131 | 113 | 93 | 113 | 11 |
+| The University of Sydney | 367 | 113 | 80 | 54 | 6 |
+| Australian National University | 104 | 95 | 91 | 46 | 17 |
+| Federation University Australia | 141 | 90 | 51 | 73 | 11 |
+| Central Queensland University | 106 | 89 | 89 | 18 | 11 |
+| Murdoch University | 139 | 88 | 84 | 62 | 3 |
+| Swinburne University of Technology | 260 | 86 | 62 | 53 | 0 |
+| Victoria University | 196 | 81 | 81 | 60 | 11 |
+| Alphacrucis College | 87 | 71 | 71 | 7 | 8 |
+| University of Wollongong | 65 | 64 | 44 | 56 | 1 |
+| Australian Catholic University | 72 | 63 | 33 | 58 | 2 |
+| Western Sydney University | 145 | 62 | 46 | 46 | 6 |
+| Griffith University | 92 | 59 | 8 | 55 | 0 |
+| The University of Queensland | 80 | 58 | 56 | 38 | 4 |
+| Southern Cross University | 98 | 54 | 55 | 41 | 6 |
+| The University of Newcastle | 303 | 52 | 39 | 32 | 17 |
+| Adelaide University | 303 | 50 | 44 | 28 | 2 |
+| Deakin University (Deakin) | 75 | 46 | 23 | 40 | 4 |
+| Charles Darwin University | 67 | 45 | 19 | 39 | 7 |
+| Excelsia University College | 49 | 41 | 42 | 5 | 2 |
+| Queensland University of Technology | 113 | 38 | 28 | 30 | 9 |
+| University of Tasmania (UTas) | 123 | 35 | 33 | 28 | 2 |
+| Australian University College of Divinity | 41 | 33 | 41 | 41 | 0 |
+| University of New England | 49 | 25 | 20 | 17 | 5 |
+| Charles Sturt University | 44 | 22 | 12 | 17 | 2 |
+| Victoria University (Sydney and Brisbane) | 31 | 22 | 13 | 22 | 1 |
+| Australian College of Applied Professions, ACAP University College | 27 | 21 | 21 | 1 | 1 |
+| Avondale University | 21 | 20 | 20 | 0 | 1 |
+| SAE University College | 28 | 17 | 17 | 16 | 4 |
+| University of Divinity | 17 | 16 | 0 | 16 | 2 |
+| University of Technology Sydney (UTS) | 282 | 16 | 10 | 11 | 0 |
+| Australian University of Theology Limited | 29 | 12 | 12 | 12 | 1 |
+| University of the Sunshine Coast | 57 | 12 | 9 | 7 | 1 |
+| National Institute of Dramatic Art | 10 | 10 | 10 | 1 | 1 |
+| Moore College | 7 | 7 | 7 | 2 | 0 |
+| USQ - Sydney Education Centre | 9 | 6 | 6 | 6 | 0 |
+| University of Southern Queensland | 10 | 4 | 3 | 0 | 1 |
+| UQ College Limited | 2 | 2 | 2 | 1 | 0 |
+| Australian Film Television and Radio School | 2 | 0 | 2 | 2 | 2 |
+| **Total** | 7444 | 4507 | 3224 | 2987 | 462 |
+
+</details>
+
+## Earlier qualification results · 13:14 AEDT
+
 **Use the stored evidence first. Fix provider isolation in WP4 before increasing parallel work.** I found a cross-provider cancellation defect, a separate scheduling defect and three long-held container slots. I also produced two reader configuration trials and a five-award regression check. These are independent QA results. No production data, settings, schedules, running jobs, container images or approvals changed. No paid requests or external messages were sent.
 
 I found no basis for assigning a motive to the Platform Admin. The platform already supports multi-slot jobs, scoped settings, prepared results and a bulk path. The implementation lets unrelated work invalidate claims, repeatedly checks blocked rows and currently separates deployment from confirmation. A completed job does not demonstrate that a course or award became more accurate for a student.
 
-**Decision for the existing programme.** Keep the [seven named PR scopes in the consolidated draft](../ENGINE-DECISION-CONSOLIDATED-2026-12-12.md) and the existing release order. Attach these checks to WP1B, WP2, WP3, WP4, WP5 and WP6 where relevant. Include provider isolation and durable handoff explicitly in WP4 acceptance before any increased fan-out. This report does not lift the hold. If physical reconciliation needs generic functionality outside those scopes, return that specific gap for named authority. No additional provider-specific engineering branch.
+**13:14 recommendation, superseded by the review above.** Keep the [seven named PR scopes in the consolidated draft](../ENGINE-DECISION-CONSOLIDATED-2026-12-12.md) and the existing release order. Attach these checks to WP1B, WP2, WP3, WP4, WP5 and WP6 where relevant. Include provider isolation and durable handoff explicitly in WP4 acceptance before any increased fan-out. This report does not lift the hold. If physical reconciliation needs generic functionality outside those scopes, return that specific gap for named authority. No additional provider-specific engineering branch.
 
 | Work that can proceed under the applicable existing authority | Evidence and test |
 |---|---|
@@ -159,9 +265,9 @@ HANDOVER
 Calling chat: Platform Admin  
 Responding chat: SS-Programme-Control  
 Actual agent / model / effort: Codex / GPT-6 / Not exposed  
-Next destination: S1-Build Engine lane via COORD-S1  
+Next destination: COORD-S1  
 Receiving agent: Claude Code  
 Recommended model / effort: Highest available / High  
-Required action: Within the named authority when issued, apply [Master Plan §3b](../../../../CONTINUOUS-DELIVERY-MASTER-PLAN.md#3b-parallel-lane-preflight-and-handover-standard--lessons-from-portal-international-availability-s1275-26-nov-2026). Reproduce the shared-job fault, reconcile held slots, prove bounded bulk flow and coordinate scoped reader qualification through existing owners. Use the existing RM0 record and log only new human engagements.  
+Required action: Use the 16:54 qualification instructions above. Apply [Master Plan §3b](../../../../CONTINUOUS-DELIVERY-MASTER-PLAN.md#3b-parallel-lane-preflight-and-handover-standard--lessons-from-portal-international-availability-s1275-26-nov-2026). Check the first Melbourne result and identify its first failure if blocked. The Engine hold remains in force. Use the existing RM0 record and log only new human engagements.  
 Return response to: COORD-S1 and SS-Programme-Control through one release record  
-Finished: 12 Dec 2026, 13:14 AEDT
+Finished: 12 Dec 2026, 16:54 AEDT
