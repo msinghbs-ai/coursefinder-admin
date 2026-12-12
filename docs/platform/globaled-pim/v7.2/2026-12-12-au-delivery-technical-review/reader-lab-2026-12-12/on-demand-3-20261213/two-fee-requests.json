@@ -1,0 +1,52 @@
+{
+  "status": "PREVIEW_ONLY",
+  "route": "public.svc_fee_schedule_apply_verified_v1",
+  "requests": [
+    {
+      "course_id": "fc2a5197-d9fd-4fcd-b64f-bda0ac4f5564",
+      "prior_decision": "absent_on_page",
+      "stored_url": "https://www.unisc.edu.au/international/programs-and-fees/2027-international-student-tuition-fees",
+      "official_link": "https://www.unisc.edu.au/study/courses-and-programs/bachelor-degrees-undergraduate-programs/diploma-in-general-studies",
+      "review_status": "PREPARED_PENDING_AUTHORITY",
+      "request": {
+        "p_provider_cricos": "01595D",
+        "p_fee_year": 2027,
+        "p_schedule": "usc_intl_2027",
+        "p_evidence_id": "07ca9f21-5df9-484c-a832-27b5e43d73be",
+        "p_sha256": "c870d5b4e7142a1e4b0b4435ea382b37dbd5a49e44b298d97978421ca096f8fc",
+        "p_year_context": "2027 international student tuition fees",
+        "p_rows": [
+          {
+            "course_cricos": "084896D",
+            "title": "Diploma in General Studies",
+            "amount": 21000,
+            "quote": "084896D AB101 Diploma in General Studies 1 year $21,000"
+          }
+        ]
+      }
+    },
+    {
+      "course_id": "fc6b0bf0-1c60-441b-836b-5e8e8246b7aa",
+      "prior_decision": "READER_NO_FEE_PATTERN",
+      "stored_url": "https://www.csu.edu.au/current-students/financial-and-scholarship/fees/course-fees/international-students",
+      "official_link": "https://study.csu.edu.au/international/courses/bachelor-engineering-honours",
+      "review_status": "HOLD_FOR_DIFFERENT_SOURCE_CHECK",
+      "request": {
+        "p_provider_cricos": "00005F",
+        "p_fee_year": 2027,
+        "p_schedule": "csu_intl_2027_oncampus",
+        "p_evidence_id": "ca93e18a-4e6f-4674-8fa7-3e1e94eea6ab",
+        "p_sha256": "98523dc3279c781fc02799a7be77734d72d16df06876c59fbf8b8627f4d35a4d",
+        "p_year_context": "International student fees - Current Students\nStudying on campus in Australia Tuition Fees for 2027\nCRICOS Course Name Location Fee (8pts*) Annual Fee (8 Subjects*)",
+        "p_rows": [
+          {
+            "course_cricos": "117609F",
+            "title": "Bachelor of Engineering (Honours)",
+            "amount": 39440,
+            "quote": "117609F Bachelor of Engineering (Honours) Bathurst $4,930 $39,440"
+          }
+        ]
+      }
+    }
+  ]
+}
