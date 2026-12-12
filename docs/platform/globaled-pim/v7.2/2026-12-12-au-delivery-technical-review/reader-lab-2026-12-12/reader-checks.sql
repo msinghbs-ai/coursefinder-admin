@@ -127,3 +127,127 @@ select now() at time zone 'Australia/Melbourne' stamp,p.name,count(*) courses,
  count(*) filter(where g.english and r.full_text) english_text
 from gaps g join p on g.provider_id=p.id left join per_course r on r.id=g.id
 group by grouping sets ((p.id,p.name),()) order by grouping(p.id) desc,"both" desc,p.name;
+
+-- 12. AU field values and matching quotes. Independent diagnostic, 12 Dec 2026.
+-- Use read-only access. For a small drill-down add a provider ID filter to p.
+-- Check security.gdam_printed_v1(text,text) is immutable and uses the reviewed
+-- case / whitespace / comma comparison. Do not schedule this cohort-wide query.
+-- Same page and hash throughout. Select the latest bound artefact and latest full
+-- text. Check all successful field versions for leads, including superseded ones.
+-- f, i, e are fee, intake and IELTS. g = gap, t = full text, y = 2027 token,
+-- l = latest value with quote, a = any version, q = literal quote match.
+-- nf/ni/ne = normalised quote matches. Separate historical proof flag screens
+-- do not require prepared text. They may differ from any current proof outcome.
+-- norm_any / norm_all count unique courses. Never use these flags for admission.
+-- To inspect a single provider, keep the CTEs and replace the last SELECT with
+-- select course_code, eid, fee, intake, english, nf, ni, ne, feescreen, directdate,
+--   engscreen from checks where nf or ni or ne order by course_code;
+with params as (select 2027::int as yr),
+p as materialized (
+  select p.id,coalesce(nullif(btrim(p.display_name),''),p.canonical_name) as name
+  from catalogue.providers p join ref.countries n on n.id=p.country_id
+  join ref.provider_types pt on pt.id=p.provider_type_id
+  where n.iso_alpha2='AU' and pt.code in ('university','university_college') and p.lifecycle_status='active'
+), c as materialized (
+  select c.id,c.provider_id,c.course_code from catalogue.courses c join p on p.id=c.provider_id
+  where c.lifecycle_status='active' and c.open_to_international
+), fees as (
+  select distinct f.course_id from catalogue.course_fees f join c on c.id=f.course_id cross join params
+  where f.status='active' and f.fee_type='provider_current_tuition' and f.fee_year=yr and f.audience='international' and f.amount>0
+), dates as (
+  select distinct i.course_id from catalogue.course_intakes i join c on c.id=i.course_id cross join params
+  where coalesce(i.status,'active')='active' and i.intake_year=yr and i.start_date>=make_date(yr,1,1) and i.start_date<make_date(yr+1,1,1)
+), english as (
+  select distinct e.course_id from catalogue.course_english_requirements e join c on c.id=e.course_id where e.status='active'
+), gaps as materialized (
+  select c.id,c.provider_id,c.course_code,f.course_id is null as fee,d.course_id is null as intake,e.course_id is null as english
+  from c left join fees f on f.course_id=c.id left join dates d on d.course_id=c.id left join english e on e.course_id=c.id
+),
+checks as materialized (
+ select g.*,k.eid, h.*,t.body is not null fulltext, strpos(t.body,'2027')>0 y,
+   strpos(lower(t.body),'ielts')>0 mentions_ielts, (lower(k.source_url) like '%/2026/%') url26
+ from gaps g
+ left join lateral (
+   select a.id eid,a.content_hash sha,a.source_url
+   from pipeline.coverage_course_pages b join pipeline.evidence_artifacts a on a.id=b.evidence_id
+   where b.course_id=g.id and b.provider_id=g.provider_id and b.status='bound'
+     and a.storage_path is not null and nullif(a.content_hash,'') is not null
+   order by b.bound_at desc nulls last,a.id limit 1
+ ) k on true
+ left join lateral (
+  select r.output->>'text' as body from pipeline.reader_job_results r
+  where r.evidence_id=k.eid and r.evidence_sha256=k.sha and r.route='page_text_v1' and r.status='ok'
+    and r.output->>'text_truncated'='false' and nullif(btrim(r.output->>'text'),'') is not null
+  order by recorded_at desc, reader_version desc limit 1
+ ) t on true
+ left join lateral (
+  with reads as materialized (
+    select r.output o,row_number() over(order by r.recorded_at desc,r.reader_version desc) rn
+    from pipeline.reader_job_results r where r.evidence_id=k.eid and r.evidence_sha256=k.sha
+    and r.route='fields_v1' and r.status='ok'
+  ),
+  facts as materialized (
+   select rn,case when o#>>'{fee,year}'='2027' and o#>>'{fee,amount}' ~ '^[1-9][0-9]*([.][0-9]+)?$'
+      then nullif(btrim(o#>>'{fee,quote}'),'') end fq,
+ case when o#>>'{ielts,overall}' ~ '^[1-9]([.][0-9]+)?$'
+      then nullif(btrim(o#>>'{ielts,quote}'),'') end eq,
+ array(select nullif(btrim(j->>'quote'),'') from jsonb_array_elements(case when jsonb_typeof(o->'intakes')='array' then o->'intakes' end) j
+       where j->>'date' ~ '^2027-[0-9]{2}-[0-9]{2}$' and nullif(btrim(j->>'quote'),'') is not null) iq
+  ,o#>'{d74_proof,rows}' proofs, o#>>'{d74_proof,year}' proofyear, o#>>'{fee,amount}' amount, o#>>'{ielts,overall}' overall
+ from reads
+)
+  select count(f.rn) versions,
+  bool_or(f.fq is not null) f, bool_or(cardinality(f.iq)>0) i, bool_or(f.eq is not null) e,
+  bool_or(f.rn=1 and f.fq is not null) lf, bool_or(f.rn=1 and cardinality(f.iq)>0) li, bool_or(f.rn=1 and f.eq is not null) le,
+  bool_or(strpos(t.body,f.fq)>0) qf,
+  bool_or(exists(select from unnest(f.iq) q where strpos(t.body,q)>0)) qi,
+  bool_or(strpos(t.body,f.eq)>0) qe,
+  bool_or(case when g.fee and f.fq is not null and t.body is not null then
+     strpos(t.body,f.fq)>0 or security.gdam_printed_v1(t.body,f.fq) else false end) nf,
+  bool_or(case when g.intake and cardinality(f.iq)>0 and t.body is not null then
+     exists(select from unnest(f.iq) q where strpos(t.body,q)>0 or security.gdam_printed_v1(t.body,q)) else false end) ni,
+  bool_or(case when g.english and f.eq is not null and t.body is not null then
+     strpos(t.body,f.eq)>0 or security.gdam_printed_v1(t.body,f.eq) else false end) ne,
+  bool_or(case when g.fee and f.fq is not null and f.proofyear='2027' then exists(select from jsonb_array_elements(f.proofs) b
+    where b->>'field'='fees' and b->>'amount'=f.amount
+      and b->'checks' @> '{"aud_value":true,"target_year":true,"international_view":true,"domestic_view":false,"basis_proved":true,"quote_on_page":true,"period_allowed":true,"year_disclaimer":false}'::jsonb) else false end) feescreen,
+  bool_or(case when g.intake and cardinality(f.iq)>0 and f.proofyear='2027' then exists(select from jsonb_array_elements(f.proofs) b
+    cross join lateral jsonb_array_elements(b->'rows') j
+    where b->>'field'='intakes' and j#>>'{fact,date}' like '2027-%' and btrim(j#>>'{fact,quote}')=any(f.iq)
+      and j->'checks' @> '{"read_date":true,"target_year":true,"date_in_quote":true,"quote_on_page":true}'::jsonb) else false end) directdate,
+  bool_or(case when g.english and f.eq is not null then exists(select from jsonb_array_elements(f.proofs) b
+    where b->>'field'='english' and b->>'overall'=f.overall and b->'checks' @> '{"overall_proved":true,"quote_on_page":true,"block_incomplete":false,"excluded":false,"international_view":true,"domestic_view":false}'::jsonb) else false end) engscreen
+ from facts f
+ ) h on true
+ where g.fee or g.intake or g.english
+)
+select now() at time zone 'Australia/Melbourne' stamp,p.name,count(*) ngap,
+ count(*)filter(where nf) nf,count(*)filter(where ni) ni,count(*)filter(where ne) ne,
+ count(*)filter(where nf or ni or ne) norm_any,
+ count(*)filter(where (not fee or nf) and (not intake or ni) and (not english or ne)) norm_all,
+ count(*)filter(where feescreen) feescreen,count(*)filter(where directdate) directdate,count(*)filter(where engscreen) engscreen,count(*)filter(where fee and fulltext and url26) u26,count(r.eid) bound,count(*)filter(where fulltext) fulltext,
+ count(*)filter(where versions>0 and fulltext) pool,
+ count(*)filter(where fee) fg,count(*)filter(where fee and fulltext) ft,count(*)filter(where fee and fulltext and y) fy,
+ count(*)filter(where fee and lf) fl,count(*)filter(where fee and f) fa,count(*)filter(where fee and qf) fq,
+ count(*)filter(where intake) ig,count(*)filter(where intake and fulltext) it,count(*)filter(where intake and fulltext and y) iy,
+ count(*)filter(where intake and li) il,count(*)filter(where intake and i) ia,count(*)filter(where intake and qi) iq,
+ count(*)filter(where english) eg,count(*)filter(where english and fulltext) et,count(*)filter(where english and fulltext and mentions_ielts) em,
+ count(*)filter(where english and le) el,count(*)filter(where english and e) ea,count(*)filter(where english and qe) eq,
+ count(*)filter(where (not fee or lf) and (not intake or li) and (not english or le)) latest_all,
+ count(*)filter(where (not fee or f) and (not intake or i) and (not english or e)) anyver_all,
+ count(*)filter(where (not fee or qf) and (not intake or qi) and (not english or qe)) matched_all,
+ count(*)filter(where (fee and qf) or (intake and qi) or (english and qe)) matched_any,
+ count(*)filter(where (fee and f) or (intake and i) or (english and e)) anyver_some,
+ count(*)filter(where (fee and lf) or (intake and li) or (english and le)) latest_some,
+ count(*)filter(where fulltext and versions>0 and ((fee and f) or (intake and i) or (english and e))) pool_some,
+ count(*)filter(where fulltext and versions>0 and (not fee or f) and (not intake or i) and (not english or e)) pool_all
+from checks r join p on p.id=r.provider_id
+group by grouping sets ((p.id,p.name),()) order by grouping(p.id) desc,matched_any desc,p.name;
+
+-- 13. Frozen UNSW 7 Dec schedule, 2027 section only. A dollar token is not
+-- a mapped tuition fee. Check the section boundaries and programme identity.
+with doc as materialized (select output->>'text' t from pipeline.reader_job_results r join pipeline.evidence_artifacts a on r.evidence_id=a.id and r.evidence_sha256=a.content_hash where a.id='df13414d-e2da-4c8f-95ad-fa29464af9de' and r.route='page_text_v1' and r.status='ok' and r.output->>'text_truncated'='false' order by recorded_at desc limit 1), section as (select split_part(split_part(t,'2027 International Tuition Fees',2),'Looking for 2026 fees?',1) b from doc),
+codes as (select c.course_code from catalogue.courses c where c.provider_id='22657140-1cb0-4fa7-91df-90518ea8b35b' and c.lifecycle_status='active' and c.open_to_international)
+select length(b) as len, (select count(*) from regexp_matches(b,'\$[0-9,]+','g')) as dollars,
+ (select count(*) from codes where nullif(btrim(course_code),'') is not null and strpos(b,course_code)>0) as codes_found,
+ (select count(*) from codes) as ncodes, strpos(b,'per unit of credit')>0 uoc, strpos(b,'48 UOC')>0 standard_load, strpos(b,'000964C')>0 test_code from section

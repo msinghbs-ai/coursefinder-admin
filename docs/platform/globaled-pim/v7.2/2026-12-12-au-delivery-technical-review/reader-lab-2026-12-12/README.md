@@ -5,6 +5,91 @@ Assignment: Find recoverable AU fields, account for Firecrawl input and output, 
 
 # AU reader qualification and bulk admission · 12 December 2026
 
+## Do the saved pages contain the missing values?
+
+**No.** At 17:41 AEDT on 12 December, 7,443 of 12,065 courses had at least one gap across the three measures below. Of those, 4,790 had a bound storage pointer and hash, 4,521 had full prepared text and 4,505 also had a successful field read on the same evidence and hash. The earlier 4,507 was a point-in-time count of inputs.
+
+| Missing field | Courses with gap | Full text | Quoted result across saved reader versions | Quote found in full text |
+|---|---:|---:|---:|---:|
+| 2027 international provider tuition | 5,951 | 3,224 | 195 | 186 |
+| Dated 2027 intake | 5,813 | 2,986 | 398 | 385 |
+| Any active English requirement missing, IELTS overall checked | 1,163 | 462 | 16 | 15 |
+
+**Of those 4,505 courses, 334 had a matching quote for every tested gap, 158 for some gaps and 4,013 for none.** No publication count is implied. A match means the saved reader returned a value with a quote that occurs in the full text, allowing for whitespace, commas and case. The quote may support a semester without specifying the day, or an amount without specifying the year, charging basis or international audience. Different reader versions may disagree. A course missing only fees can count in the 334 with one matching fee quote. Other tests, deadlines, academic entry, descriptions and awards are outside that number.
+
+As a separate check, only 48 intake gaps had a saved 2027 proof row with the reader's positive checks for date read, target year, date in the quote and quote on the page. Other dates can require a separately authorised course-to-calendar link. A missing match can also reflect a different page, unprocessed table, source format, reader coverage or rule version. **Do not turn the unmatched set into a capture queue.**
+
+### Where the evidence changes the next action
+
+- **Melbourne.** The stored standard reader results produced zero qualifying quoted dates in the intake gaps. The separate replay still has 25 candidates on 19 courses after a live recheck. One direct start and 24 month/year cases need different proofs. This is a demonstrated reader miss.
+- **UNSW.** None of the 455 fee gaps with full course text had a quoted 2027 fee result. The [saved 2026 handbook page for 000964C](https://www.handbook.unsw.edu.au/research/programs/2026/2885) contains the code but no 2027 marker. The [international fee schedule](https://www.unsw.edu.au/student/managing-your-studies/fees/international) saved on 7 December does include a 2027 table. It lists AUD per unit of credit and a standard annual load of 48 units. Zero of 667 course codes appeared literally in that section. Verify the taught subjects, level, applicable rates, load and exceptions before calculating a course fee. No blanket multiplication or repeat purchase.
+- **Flinders.** Of 278 missing starts with full text, 53 had matched intake quotes. None of those 53 had the complete direct-date flags described above. Confirm course-specific period and year separately from the calendar.
+- **Other fields, checked separately around 17:36.** Of 5,851 academic-entry gaps, 3,512 had bound evidence and 70 had a stated-minimum quote matched literally to the latest full text. This stricter comparison may miss formatting differences. Of 5,782 description gaps, 3,097 had bound evidence and 147 had a nonblank proposal on the latest item for that evidence. All 1,923 active scholarships had detail evidence, yet 184 lacked a numeric amount or percentage. Of 891 without a closing date, 267 were marked automatic. Check applicability before labelling a blank an error.
+
+<details>
+<summary>All 53 providers by matching course quotes</summary>
+
+The three field columns overlap. “All” means all missing fields from the three tested here. [Reader checks](reader-checks.sql) 12 and 13 reproduce the main counts and UNSW schedule check. Restrict the diagnostic to the relevant provider for follow-up. Use the current rules and retained bytes for qualification.
+
+| Provider | Text + result | Fee | Intake | IELTS | At least one | All |
+|---|---:|---:|---:|---:|---:|---:|
+| Flinders University | 289 | 0 | 53 | 2 | 53 | 36 |
+| University of Wollongong | 64 | 0 | 46 | 0 | 46 | 16 |
+| James Cook University | 125 | 4 | 41 | 0 | 41 | 36 |
+| RMIT University (RMIT) | 140 | 7 | 35 | 0 | 38 | 38 |
+| Swinburne University of Technology | 86 | 36 | 6 | 0 | 36 | 30 |
+| La Trobe University | 138 | 0 | 32 | 0 | 32 | 25 |
+| Monash University | 189 | 26 | 30 | 0 | 31 | 30 |
+| Charles Darwin University | 45 | 2 | 21 | 2 | 21 | 21 |
+| Curtin University | 178 | 9 | 14 | 0 | 20 | 10 |
+| Australian National University | 95 | 18 | 0 | 0 | 18 | 0 |
+| Victoria University | 81 | 8 | 13 | 1 | 14 | 8 |
+| Deakin University (Deakin) | 46 | 11 | 3 | 2 | 14 | 6 |
+| Murdoch University | 88 | 11 | 11 | 0 | 13 | 13 |
+| SAE University College | 17 | 12 | 12 | 0 | 12 | 12 |
+| The University of Queensland | 58 | 9 | 4 | 0 | 11 | 11 |
+| Southern Cross University | 54 | 10 | 7 | 1 | 11 | 9 |
+| Bond University Limited | 166 | 0 | 11 | 0 | 11 | 0 |
+| The University of Sydney | 113 | 10 | 0 | 0 | 10 | 9 |
+| Western Sydney University | 61 | 0 | 7 | 0 | 7 | 6 |
+| Torrens University Australia | 131 | 0 | 4 | 3 | 7 | 0 |
+| USQ - Sydney Education Centre | 6 | 0 | 6 | 0 | 6 | 0 |
+| Federation University Australia | 90 | 3 | 4 | 0 | 5 | 3 |
+| University of Canberra | 140 | 1 | 4 | 0 | 5 | 0 |
+| The University of Newcastle | 52 | 2 | 2 | 0 | 4 | 4 |
+| UNSW Sydney | 455 | 0 | 4 | 0 | 4 | 0 |
+| University of Tasmania (UTas) | 35 | 3 | 0 | 0 | 3 | 2 |
+| Macquarie University | 136 | 0 | 3 | 3 | 3 | 0 |
+| Charles Sturt University | 22 | 0 | 2 | 0 | 2 | 2 |
+| University of Technology Sydney (UTS) | 16 | 0 | 2 | 0 | 2 | 2 |
+| University of the Sunshine Coast | 12 | 2 | 0 | 0 | 2 | 2 |
+| Central Queensland University | 89 | 0 | 2 | 0 | 2 | 0 |
+| Moore College | 7 | 0 | 2 | 0 | 2 | 0 |
+| University of New England | 25 | 0 | 2 | 0 | 2 | 0 |
+| Queensland University of Technology | 38 | 1 | 0 | 0 | 1 | 1 |
+| The University of Western Australia | 196 | 0 | 1 | 0 | 1 | 1 |
+| University of Southern Queensland | 4 | 1 | 0 | 0 | 1 | 1 |
+| Victoria University (Sydney and Brisbane) | 22 | 0 | 1 | 1 | 1 | 0 |
+| Adelaide University | 50 | 0 | 0 | 0 | 0 | 0 |
+| Alphacrucis College | 71 | 0 | 0 | 0 | 0 | 0 |
+| Australian Catholic University | 63 | 0 | 0 | 0 | 0 | 0 |
+| Australian College of Applied Professions, ACAP University College | 21 | 0 | 0 | 0 | 0 | 0 |
+| Australian Film Television and Radio School | 0 | 0 | 0 | 0 | 0 | 0 |
+| Australian University College of Divinity | 33 | 0 | 0 | 0 | 0 | 0 |
+| Australian University of Theology Limited | 12 | 0 | 0 | 0 | 0 | 0 |
+| Avondale University | 20 | 0 | 0 | 0 | 0 | 0 |
+| Edith Cowan University | 153 | 0 | 0 | 0 | 0 | 0 |
+| Excelsia University College | 41 | 0 | 0 | 0 | 0 | 0 |
+| Griffith University | 59 | 0 | 0 | 0 | 0 | 0 |
+| National Institute of Dramatic Art | 10 | 0 | 0 | 0 | 0 | 0 |
+| The University of Melbourne (UniMelb) | 332 | 0 | 0 | 0 | 0 | 0 |
+| The University of Notre Dame Australia | 113 | 0 | 0 | 0 | 0 | 0 |
+| University of Divinity | 16 | 0 | 0 | 0 | 0 | 0 |
+| UQ College Limited | 2 | 0 | 0 | 0 | 0 | 0 |
+| **Total** | 4505 | 186 | 385 | 15 | 492 | 334 |
+
+</details>
+
 ## Decision for Platform Admin · 16:54 AEDT
 
 **Hold the seven-PR approval. Start with the 19 Melbourne courses.** The [build plan](../BUILD-PLAN.md), [consolidated proposal](../ENGINE-DECISION-CONSOLIDATED-2026-12-12.md) and [COORD-S1 concurrence](../COORD-S1-CONCURRENCE-2026-12-12.md) describe useful fixes. The [16:04 reconciliation](AU-READER-COVERAGE-2026-12-12.md) found only two new admissions in 156 bulk fee receipts. Three were held and 151 were unchanged. Get one real result through to the consumer, or isolate its first failure, before authorising more development. This review supersedes my 13:14 scope recommendation. The hold remains in force.
@@ -31,7 +116,7 @@ Use Master Plan §3b, existing owners and current authority only. Do not double-
 
 1. AU intake owner first. Check Melbourne 055856G, the explicit 22 February 2027 start. Then qualify all 25 dates on 19 courses in melbourne-candidates.csv. Use reader-deltas.json and the 144 stored cases. Verify the bound bytes, course code, international view, edition, quote, mapping, reader build, proof, locks and conflicts. Preserve all 39 positive pages and 30 wrong-view rejections. For the 24 month cases require the course's own month and year before calendar resolution. Never install the trial regex alone.
 2. Use only the existing authorised route. This instruction grants no new write permission. Report the before and after counts for courses and dates separately, holds by reason, and actual Website and Zoho matches. Identify database-only checks. If blocked, show one exact course, failing stage, evidence and smallest fix. Do not recrawl to repair a parser, proof, write or validation problem.
-3. Check prior results first for UNSW 2027 fees and Flinders 2027 intakes. Reuse only compatible results. Reread stored bytes only for an identified gap. Return a costed exception for missing, unusable or changed evidence before any purchase.
+3. Use the evidence review at the top of this file. Check the 492 courses with at least one matching quote in small provider groups. Preserve source, year, audience, basis, locks and proof. Check the Flinders period against the authorised calendar. For UNSW use the saved 2027 schedule and first establish the subject and study load mapping. No bulk admission from quote counts. Check other stored official sources before requesting a costed exception for missing, unusable or changed evidence.
 4. S1-Build should check existing Pilot #2165 against the live validator errors, migration order and hold without merging. Do not start a duplicate fix. Propose only the smallest named change demonstrated by the first failed case.
 ```
 
@@ -261,7 +346,7 @@ COORD-S1 should retain the separate 859-row read-only review, start with the 677
 
 **Acceptance for the release record.** Show surviving eligible keys, unchanged controls, actual new verified outcomes, exact denial reasons and age, retries avoided, per-field cost, image and configuration signatures, and canonical to Website and Zoho matches. Repeat the identical input with zero paid repurchases, duplicate writes or empty mapping revisions. Follow with two genuinely due unattended cycles. Register the prevention pattern and ineffective attempts in the existing DR-19 mechanism. Keep one release record against RM0. Do not count this human engagement twice.
 
-**Coordination update · 16:55 AEDT.** The current GitHub handover and RM0 engagement are verified. Google Docs rejected both attempts to add the checkpoint to the existing SS-Programme-Control document with HTTP 400 `FAILED_PRECONDITION`. Read-back confirmed that the 16:04 entry remains at the top. Preserve its history. No replacement document was created.
+**Coordination update · 16:55 AEDT.** The current GitHub handover and RM0 engagement are verified. Google Docs rejected both attempts to add the checkpoint to the existing SS-Programme-Control document with HTTP 400 `FAILED_PRECONDITION`. Read-back confirmed that the 16:04 entry remains at the top. Preserve its history. No replacement document was created. The 17:43 follow-up also returned HTTP 400 FAILED_PRECONDITION. The 16:04 entry remains at the top.
 
 HANDOVER  
 Calling chat: Platform Admin  
@@ -270,6 +355,6 @@ Actual agent / model / effort: Codex / GPT-6 / Not exposed
 Next destination: COORD-S1  
 Receiving agent: Claude Code  
 Recommended model / effort: Highest available / High  
-Required action: Use the 16:54 qualification instructions above. Apply [Master Plan §3b](../../../../CONTINUOUS-DELIVERY-MASTER-PLAN.md#3b-parallel-lane-preflight-and-handover-standard--lessons-from-portal-international-availability-s1275-26-nov-2026). Check the first Melbourne result and identify its first failure if blocked. The Engine hold remains in force. Use the existing RM0 record and log only new human engagements.  
+Required action: Use the updated qualification instructions and the 17:41 evidence check above. Apply [Master Plan §3b](../../../../CONTINUOUS-DELIVERY-MASTER-PLAN.md#3b-parallel-lane-preflight-and-handover-standard--lessons-from-portal-international-availability-s1275-26-nov-2026). Check the first Melbourne result and identify its first failure if blocked. The Engine hold remains in force. Use the existing RM0 record and log only new human engagements.  
 Return response to: COORD-S1 and SS-Programme-Control through one release record  
-Finished: 12 Dec 2026, 16:56 AEDT
+Finished: 12 Dec 2026, 17:44 AEDT
