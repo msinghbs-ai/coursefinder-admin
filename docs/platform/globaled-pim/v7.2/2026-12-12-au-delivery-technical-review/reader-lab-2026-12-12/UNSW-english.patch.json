@@ -1,0 +1,83 @@
+[
+  {
+    "op": "test",
+    "path": "/english/provider_id",
+    "value": "22657140-1cb0-4fa7-91df-90518ea8b35b"
+  },
+  {
+    "op": "test",
+    "path": "/english/contract",
+    "value": "english_policy_v1"
+  },
+  {
+    "op": "test",
+    "path": "/english/evidence",
+    "value": [
+      {
+        "id": "c13ca6bf-dc19-4cec-a9bd-ad011f1a50c0",
+        "url": "https://www.unsw.edu.au/study/how-to-apply/english-language-requirements",
+        "sha256": "e414bf525adab41f45dc35e6dbb1cabd08f7c7bf769d14202d6e425aaa263fea"
+      }
+    ]
+  },
+  {
+    "op": "add",
+    "path": "/english/levels/UNSW_ADA_BA_001916C",
+    "value": {
+      "PTE": {
+        "overall": 64,
+        "min_each": 54
+      },
+      "IELTS": {
+        "overall": 6.5,
+        "min_each": 6
+      },
+      "quote": "Arts, Design & Architecture Undergraduate",
+      "scope": "Bachelor of Arts 001916C only",
+      "TOEFL_IBT": {
+        "bands": {
+          "reading": 22,
+          "writing": 23,
+          "speaking": 22,
+          "listening": 22
+        },
+        "overall": 90
+      }
+    }
+  },
+  {
+    "op": "add",
+    "path": "/english/rules/0",
+    "value": {
+      "level": "UNSW_ADA_BA_001916C",
+      "match": {
+        "course_codes": [
+          "001916C"
+        ]
+      },
+      "rule_id": "UNSW-ADA-001916C-UG",
+      "precedence": 1
+    }
+  },
+  {
+    "op": "add",
+    "path": "/english/course_scope_evidence/-",
+    "value": {
+      "sha256": "fb71aa52deccfa1e03cff921e83d0f9d22bfeaf1681777a7f081aeefce954982",
+      "course_id": "a3077057-0faf-4008-a8c8-1029054bcda9",
+      "page_title": "Bachelor of Arts",
+      "source_url": "https://www.unsw.edu.au/study/undergraduate/bachelor-of-arts",
+      "course_code": "001916C",
+      "evidence_id": "3d011b7c-56e8-40d7-be89-b2b22aedb4b0"
+    }
+  },
+  {
+    "op": "add",
+    "path": "/english/evidence/-",
+    "value": {
+      "id": "e372da37-2cee-401a-bddb-7b36642dd6aa",
+      "url": "https://www.unsw.edu.au/study/how-to-apply/english-language-requirements",
+      "sha256": "b4c98896936b0709476fcdcaa7ab5938f7a24542573a19f62f097eb844e0b095"
+    }
+  }
+]
