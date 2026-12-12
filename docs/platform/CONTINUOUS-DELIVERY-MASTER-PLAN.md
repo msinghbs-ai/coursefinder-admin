@@ -2116,3 +2116,4 @@ Read-back before release: 224 native official-link receipts in seven days, with 
 - 12 Dec 2026 10:25 AEDT, Engine lane: s1934 live. s1935 UniScout-Vet per field (plan item E1), migration 20261216200000.
 - 12 Dec 2026 10:30 AEDT, Engine lane: s1936 Engine-OnePreparedPage (plan item E3), migration 20261216210000 plus reader gateway and container; effective at the next reader release.
 - 12 Dec 2026 10:45 AEDT, Engine lane: s1937 urgent fix of the course page cycle (s1930 alias), migration 20261216205000; s1935 live.
+- 12 Dec 2026 11:12 AEDT, Engine lane: s1937 and s1936 live. s1938 Engine-SourceOrder (per-field source order for the gap controller), migration 20261216220000.
