@@ -1,0 +1,86 @@
+Field key,Field,Unit,Module or source,Base,Present,Missing,All present,Partial,All missing,No base,Unmeasured,Measurement
+fee_y,Provider fee in 2027,Courses,fees,12065,6109,5956,0,37,16,0,0,Positive active international provider tuition for 2027
+dated_y,Dated intake in 2027,Courses,intakes,12065,6241,5824,0,46,7,0,0,Intake year 2027 and an actual start date in that year
+english,English requirement,Courses,english,12065,10902,1163,3,49,1,0,0,Any active test requirement. A missing named test is not automatically a gap
+aer,Academic entry resolver,Courses,entry,12065,6214,5851,0,49,4,0,0,Covered by the AER resolver including applicable central matrix coverage
+description,Course description,Courses,description,12065,6283,5782,0,51,2,0,0,Nonblank course description
+deadline_y,Application deadline for 2027,Courses,deadline,12065,23,12042,0,11,42,0,0,Non-null deadline on a 2027 intake even if the deadline falls in 2026
+official_url,Official course link,Courses,official_link,12065,9094,2971,6,47,0,0,0,Active official course link
+stored,Stored course page,Courses,official_link,12065,9361,2704,5,48,0,0,0,Bound page with a storage pointer and content hash. Check usability before replay
+intake_y,Intake record for 2027,Courses,intakes,12065,6245,5820,0,46,7,0,0,Active 2027 intake row including undated labels
+intakes,Intake record in any year,Courses,intakes,12065,7833,4232,3,47,3,0,0,Any active intake row including undated labels
+deadline,Deadline in any year,Courses,deadline,12065,40,12025,0,15,38,0,0,Any active intake with a deadline
+provider_tuition,Provider tuition in any year,Courses,fees,12065,7176,4889,0,45,8,0,0,Any active provider current tuition row
+annual_y,Annual fee in 2027,Courses,fees,12065,5600,6465,0,35,18,0,0,2027 fee with annual or indicative annual basis. Other fee bases can be valid
+total_y,Total fee in 2027,Courses,fees,12065,457,11608,0,27,26,0,0,2027 fee with total or indicative total basis. A course may have more than one basis
+registered_tuition,Registered tuition,Courses,Registration,12065,11982,83,44,9,0,0,0,Active tuition row from the registration category
+ielts,IELTS overall,Courses,english,12065,10744,1321,3,49,1,0,0,Active IELTS requirement with numeric overall score
+bands,IELTS component data,Courses,english,12065,7964,4101,0,52,1,0,0,Active IELTS with a populated component payload. Completeness of each band is untested
+pte,PTE,Courses,english,12065,4407,7658,0,36,17,0,0,Active PTE requirement
+toefl,TOEFL iBT,Courses,english,12065,3467,8598,0,31,22,0,0,Active TOEFL iBT requirement
+academic_entry,Academic entry coverage metric,Courses,entry,12065,6214,5851,0,49,4,0,0,AER resolver or academic options. The overview uses the narrower AER result
+direct_aer,Quoted academic requirement,Courses,entry,12065,5037,7028,0,49,4,0,0,Active all or international core academic requirement or override with evidence and quote. Distinct from matrix coverage
+duration,Course duration,Courses,duration,12065,12065,0,53,0,0,0,0,Duration value recorded
+duration_unit,Duration with unit,Courses,duration,12065,12065,0,53,0,0,0,0,Both duration value and unit
+campus,Linked campus,Courses,Campus links,12065,12042,23,47,6,0,0,0,At least one campus relationship
+campus_city,Campus city,Courses,Campus links,12065,12041,24,47,6,0,0,0,At least one linked campus has a city
+level,Study level,Courses,Catalogue,12065,12065,0,53,0,0,0,0,Study level ID
+field_of_study,Field of study,Courses,Catalogue,12065,12065,0,53,0,0,0,0,Primary field ID
+delivery,Delivery mode,Courses,Catalogue,12065,8698,3367,5,47,1,0,0,Nonblank delivery mode
+international,International flag,Courses,Catalogue,12065,12065,0,53,0,0,0,0,Recorded international flag. Courses are selected on this flag
+v3_study_load,Study load,Courses,Catalogue,12065,12051,14,48,5,0,0,0,Study load recorded
+v3_empty_reason,Reason for no campus,Courses without campus,Campus links,23,23,0,6,0,0,47,0,Reason recorded among courses without campus links
+course_code,Course code,Courses,Registration,12065,12065,0,53,0,0,0,0,Nonblank course code
+p_website,Website,Institution,Provider profile,53,53,0,53,0,0,0,0,Official website present
+p_address,Street address,Institution,Provider profile,53,53,0,53,0,0,0,0,Street address line present
+p_contact,Contact details,Institution,Provider profile,53,39,14,39,0,14,0,0,Phone or email present
+p_description,Institution description,Institution,Provider profile,53,47,6,47,0,6,0,0,Nonblank institution description
+p_type,Provider type,Institution,Provider profile,53,53,0,53,0,0,0,0,Provider type present by cohort definition
+p_international,International enrolment flag,Institution,Provider profile,53,53,0,53,0,0,0,0,Enrolment flag recorded including false
+p_logo,Logo,Institution,Provider profile,53,53,0,53,0,0,0,0,Logo URL or asset
+p_campuses,Campus inventory,Institution,Campus links,53,53,0,53,0,0,0,0,At least one campus record
+v3_campus_primary,Primary campus,Provider with active campus,Campus links,53,51,2,51,0,2,0,0,Primary active campus where an active campus exists
+v3_accreditations,Accreditation,Institution,Provider profile,53,25,28,25,0,28,0,0,At least one active accreditation
+p_registrations,Registration history,Institution,Registration,53,53,0,53,0,0,0,0,At least one registration on record
+p_entry_matrix,Academic entry matrix,Institution,entry,53,30,23,30,0,23,0,0,At least one active matrix row
+p_scholarships,Scholarship inventory,Institution,scholarships,53,43,10,43,0,10,0,0,At least one active award. Zero is a discovery review rather than evidence of no awards
+s_published,Published awards,Active awards,scholarships,1923,1081,842,2,41,0,10,0,Published among active award records. Publication alone does not establish accuracy
+s_award_value,Numerical award value,Active awards,scholarships,1923,1739,184,11,32,0,10,0,Amount or percentage. The range and maximum still need validation
+s_close_date,Closing date,Active awards,scholarships,1923,1032,891,1,39,3,10,0,Closing date recorded. Automatic or rolling awards may have none
+s_course_links,Award course link,Active awards,scholarships,1923,1444,479,5,38,0,10,0,At least one course mapping on record
+s_open,Opening date,Active awards,scholarships,1923,856,1067,1,36,6,10,0,Application open date recorded
+s_apply,Application requirement,Active awards,scholarships,1923,1402,521,0,43,0,10,0,Explicit true or false
+s_year,Academic year,Active awards,scholarships,1923,19,1904,0,11,32,10,0,Academic year recorded. Recurring awards may be undated
+s_audience,Audience,Active awards,scholarships,1923,1923,0,43,0,0,10,0,Audience set and not unknown
+s_evidence,Award evidence,Active awards,scholarships,1923,1923,0,43,0,0,10,0,Award record has evidence ID
+s_url,Award source URL,Active awards,scholarships,1923,1923,0,43,0,0,10,0,Nonblank source URL
+s_duration,Award duration basis,Active awards,scholarships,1923,1141,782,1,38,4,10,0,Duration basis populated
+s_detail,Award page evidence,Active awards,scholarships,1923,1923,0,43,0,0,10,0,Detail page has evidence ID. Confirm it matches the current award
+s_components,Award components,Active awards,scholarships,1923,1781,142,8,35,0,10,0,At least one coverage component
+raw_url,Course URL column,Courses,official_link,12065,4432,7633,4,49,0,0,0,Course URL column populated separately from verified official links
+f_year,Provider fee year,Fee rows,fees,7190,7190,0,45,0,0,8,0,Year recorded on active international provider fee rows across all editions
+f_basis,Fee basis,Fee rows,fees,7190,7190,0,45,0,0,8,0,Nonblank basis on those fee rows
+f_currency,Fee currency,Fee rows,fees,7190,7190,0,45,0,0,8,0,Currency on those fee rows
+i_year,Intake year,Intake rows,intakes,17599,11500,6099,1,45,4,3,0,Year on active intake rows across all editions
+i_label,Intake label,Intake rows,intakes,17599,17599,0,50,0,0,3,0,Intake label present. A label alone does not prove a calendar month
+i_date,Intake start date,Intake rows,intakes,17599,11399,6200,1,45,4,3,0,Start date on an active intake row across all editions
+test_id,English test identifier,English rows,english,20801,20801,0,52,0,0,1,0,Test ID on active English rows
+test_score,Overall score,English rows,english,20801,20736,65,50,2,0,1,0,Numeric overall. Grade-only tests can be valid
+test_bands,Component scores,English rows,english,20801,14141,6660,9,43,0,1,0,Nonempty component score payload
+test_grade,Overall grade,English rows,english,20801,254,20547,0,1,51,1,0,Grade recorded for grade-based tests
+test_subgrades,Subtest grades,English rows,english,20801,254,20547,0,1,51,1,0,Nonempty subtest grade payload
+a_country,Entry country,Entry rows,entry,6534,6534,0,30,0,0,23,0,Country code on active matrix records
+a_qualification,Entry qualification,Entry rows,entry,6534,6534,0,30,0,0,23,0,Qualification name on active matrix records
+a_grade,Minimum grade,Entry rows,entry,6534,6233,301,22,5,3,23,0,Minimum grade text on active matrix records
+a_scale,Grade scale,Entry rows,entry,6534,6046,488,13,14,3,23,0,Scale populated and different from none
+a_routes,Entry pathways,Entry rows,entry,6534,0,6534,0,0,30,23,0,Nonempty routes on active matrix rows
+v3_grade_normalised,Normalised grade,Entry rows,entry,6534,,,0,0,0,23,30,Unknown. The platform metric returns a constant zero. Verify independently
+a_heading,Curriculum heading,Entry rows,entry,6534,,,0,0,0,23,30,Unknown. No dedicated canonical curriculum heading column was found
+a_key,Stable award key,Active awards,scholarships,1923,1923,0,43,0,0,10,0,Stable identifier populated
+a_amount,Award amount,Active awards,scholarships,1923,1376,547,3,38,2,10,0,Numerical amount recorded. Percentage-only awards can be valid
+a_pct,Award percentage,Active awards,scholarships,1923,363,1560,0,40,3,10,0,Numerical percentage recorded. Fixed awards can be valid
+a_currency,Award currency,Amount awards,scholarships,1376,1373,3,40,1,0,12,0,Award currency among records with a numerical amount
+a_maxflag,Maximum flag,Active awards,scholarships,1923,1923,0,43,0,0,10,0,Recorded boolean. Does not verify caps or ranges
+a_basis,Award fee basis,Active awards,scholarships,1923,28,1895,0,10,33,10,0,Award fee basis column populated. Other benefits may be unrelated to fees
+a_text,Award value wording,Active awards,scholarships,1923,1626,297,7,36,0,10,0,Nonblank award value narrative. Structured values can be sufficient
+i_month,Standalone intake month,Intake rows,intakes,17599,,,0,0,0,3,50,Unknown. Labels and dates are measured separately without inferring a month
