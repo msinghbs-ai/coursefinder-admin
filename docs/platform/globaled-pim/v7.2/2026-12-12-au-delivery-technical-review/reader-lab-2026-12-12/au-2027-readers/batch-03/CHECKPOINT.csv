@@ -1,0 +1,8 @@
+provider,field,status,material_result,next_action
+Southern Cross University,tuition,READY_AND_REPLAY,9 confirmed-build rows; 4 superseded-build rows,Recheck 9 and replay 4 in authorised integration lane
+Murdoch University,tuition,READY_AND_REPLAY,8 confirmed-build rows; 1 superseded-build row,Recheck 8 and replay 1 in authorised integration lane
+Flinders University,tuition,HELD_BASIS_UNPROVED,307 schedule rows prove 2027 international CRICOS and amount but label only Commencing Fee,Obtain provider-owned period proof or supported commencing-fee basis
+University of New England,tuition,EXISTING_ROUTE,Active 2027 schedule already has stored preview and admission,Reconcile existing admission; do not duplicate mapping
+The University of Melbourne,tuition,EXISTING_ROUTE,Active 2027 schedule registration reports 13 new rows,Reconcile existing schedule work; do not duplicate mapping
+Excelsia University College,tuition,HELD_YEAR_UNPROVED,36 stored pages and 35 no_pattern outcomes; no course-applicable 2027 year,Move to a different pair until evidence changes
+ACAP University College,tuition,HELD_NO_PATTERN,21 stored pages and 21 no_pattern outcomes; no supported 2027 value,Move to a different pair until evidence changes

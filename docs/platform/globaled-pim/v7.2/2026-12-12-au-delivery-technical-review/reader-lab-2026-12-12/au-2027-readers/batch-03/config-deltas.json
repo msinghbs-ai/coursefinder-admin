@@ -1,0 +1,9 @@
+{
+  "batch": "03",
+  "target_edition": 2027,
+  "confirmed_reader_build": "8932310b5ecc",
+  "live_deltas": [],
+  "review_deltas": [],
+  "reason": "No new provider configuration was both necessary and fully supported by the retained official evidence. Southern Cross and Murdoch already produced qualified outcomes; UNE and Melbourne already have registered schedule routes; Flinders does not prove the fee period; Excelsia and ACAP do not prove a course-applicable 2027 value.",
+  "activation": "authorised_integration_lane_only"
+}
