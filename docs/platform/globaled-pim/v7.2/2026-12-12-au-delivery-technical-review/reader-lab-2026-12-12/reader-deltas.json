@@ -1,0 +1,86 @@
+{
+  "purpose": "Read-only trial. Never send this wrapper to the mapping service. Keep all other configuration intact. Evaluate the combined append once on the frozen eligible items only.",
+  "melbourne": {
+    "base": {
+      "provider_id": "de6d32b0-f91b-4dd0-a3da-a542f1aba5f2",
+      "module": "intakes",
+      "version": 52,
+      "year": 2027,
+      "job_id": "0cb3fd80-fe73-43aa-ac73-64ddc157c75b",
+      "reader_build": "8932310b5ecc",
+      "mapping_jsonb_text_sha256": "fe4c6543cf2cbc37dddfd972f6eeb99cc265300fc1844e136c69b6270707bad0"
+    },
+    "append": {
+      "patterns.intakes": [
+        {
+          "kind": "dated",
+          "re": "(?:^|\\n)[ \\t]*(?<period>Start[- ]year)[ \\t]+intake[ \\t]+study[ \\t]+period[ \\t]+begins[ \\t]+(?<day>[0-9]{1,2})[ \\t]+(?<month>January|February|March|April|May|June|July|August|September|October|November|December)[ \\t]+(?<year>{year})(?=[ \\t]*(?:\\r?\\n|$))"
+        },
+        {
+          "kind": "month",
+          "re": "(?:^|\\n)[ \\t]*(?=(?:{year}[ \\t]+)?(?:Start[ -]year(?:[ \\t]+{year})?[ \\t]*\\(March|Mid[ -]year(?:[ \\t]+{year})?[ \\t]*\\(July))(?:{year}[ \\t]+(?:Start|Mid)[ -]year|(?:Start|Mid)[ -]year[ \\t]+{year})[ \\t]*\\((?<month>March|July)[ \\t]+intake\\)(?=[ \\t]*[:\\-]?[ \\t]*(?:Late[ \\t]+)?applications[ \\t]+(?:due|close|being accepted)\\b)(?![^\\r\\n]*\\r?\\n[ \\t]*(?:Please[ \\t]+note|Except|Exclud|No[ \\t]+|Not[ \\t]+|Only[ \\t]+))"
+        }
+      ],
+      "year_context": [
+        {
+          "source": "text",
+          "re": "(?:^|\\n)[ \\t]*(?=(?:{year}[ \\t]+)?(?:Start[ -]year(?:[ \\t]+{year})?[ \\t]*\\(March|Mid[ -]year(?:[ \\t]+{year})?[ \\t]*\\(July))(?:{year}[ \\t]+(?:Start|Mid)[ -]year|(?:Start|Mid)[ -]year[ \\t]+{year})[ \\t]*\\((?:March|July)[ \\t]+intake\\)(?=[ \\t]*[:\\-]?[ \\t]*(?:Late[ \\t]+)?applications[ \\t]+(?:due|close|being accepted)\\b)(?![^\\r\\n]*\\r?\\n[ \\t]*(?:Please[ \\t]+note|Except|Exclud|No[ \\t]+|Not[ \\t]+|Only[ \\t]+))"
+        }
+      ]
+    },
+    "diagnostic_only": [
+      {
+        "kind": "dated",
+        "re": "(?:^|\\n)[ \\t]*(?<period>Term[ \\t]+[1-4])[ \\t]+intake[ \\t]+study[ \\t]+period[ \\t]+begins[ \\t]+(?<day>[0-9]{1,2})[ \\t]+(?<month>January|February|March|April|May|June|July|August|September|October|November|December)[ \\t]+(?<year>{year})(?=[ \\t]*(?:\\r?\\n|$))"
+      }
+    ]
+  },
+  "sydney": {
+    "provider_id": "68022bdf-43e8-44b3-ac14-e9eed9f71e83",
+    "rule": "aer.heading_sections",
+    "disposition": "Fixture only. Recheck identity and audience independently. No provider-wide activation.",
+    "settings": [
+      "start=Qualifications",
+      "stop=International qualifications",
+      "stop=Recognition of prior learning",
+      "stop=English Language Requirements",
+      "kind:prior_qualification=For admission to this course, you should have a bachelor's degree or higher",
+      "audience=international",
+      "max_lines=4"
+    ],
+    "parsed": {
+      "shape": "heading_section",
+      "section": {
+        "stop": [
+          "International qualifications",
+          "Recognition of prior learning",
+          "English Language Requirements"
+        ],
+        "kinds": [
+          {
+            "kind": "prior_qualification",
+            "contains": [
+              "For admission to this course, you should have a bachelor's degree or higher"
+            ]
+          }
+        ],
+        "start": [
+          "Qualifications"
+        ],
+        "max_lines": 4,
+        "connectors": {}
+      },
+      "audience": "international"
+    },
+    "positive": {
+      "evidence": "319e662b-1585-4553-b9d4-3462c5291df5",
+      "cricos": "121051E",
+      "hash": "ed7e2528ca78f6b3f96540631f06ea07a1b8ced46506378e751efcc20c2569d3"
+    },
+    "negative": {
+      "evidence": "0f84dfc0-ce28-4350-93bb-31018c79fe3a",
+      "cricos": "016228D",
+      "hash": "0993a0447f99c4ce0c4c8c0c4de34a6bca3481d115d13add737b0c576a046297"
+    }
+  }
+}
