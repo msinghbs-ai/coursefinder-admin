@@ -1,0 +1,167 @@
+Calling chat: Platform Admin  
+Responding chat: SS-Programme-Control  
+Actual agent / model / effort: Codex / GPT-6 / Not exposed  
+Assignment: Find recoverable AU fields, account for Firecrawl input and output, and remove repeated work between readers and admission.
+
+# AU reader qualification and bulk admission · 12 December 2026
+
+**Use the stored evidence first. Fix provider isolation in WP4 before increasing parallel work.** I found a cross-provider cancellation defect, a separate scheduling defect and three long-held container slots. I also produced two reader configuration trials and a five-award regression check. These are independent QA results. No production data, settings, schedules, running jobs, container images or approvals changed. No paid requests or external messages were sent.
+
+I found no basis for assigning a motive to the Platform Admin. The platform already supports multi-slot jobs, scoped settings, prepared results and a bulk path. The implementation lets unrelated work invalidate claims, repeatedly checks blocked rows and currently separates deployment from confirmation. A completed job does not demonstrate that a course or award became more accurate for a student.
+
+**Decision for the existing programme.** Keep the [seven named PR scopes in the consolidated draft](../ENGINE-DECISION-CONSOLIDATED-2026-12-12.md) and the existing release order. Attach these checks to WP1B, WP2, WP3, WP4, WP5 and WP6 where relevant. Include provider isolation and durable handoff explicitly in WP4 acceptance before any increased fan-out. This report does not lift the hold. If physical reconciliation needs generic functionality outside those scopes, return that specific gap for named authority. No additional provider-specific engineering branch.
+
+| Work that can proceed under the applicable existing authority | Evidence and test |
+|---|---|
+| COORD-S1 and the AU intake owner can qualify the frozen Melbourne cases through the existing service | [25 proposed dates](melbourne-candidates.csv) · [configuration deltas](reader-deltas.json) · [identity](course-identity.sql) |
+| The AU entry owner can test Sydney on a larger positive and negative set | [replay](field-rehearsal.mjs) · [prechecks](reader-checks.sql) |
+| The scholarship owner should prioritise the Dixson discrepancy and assess four controls | [five reproducible Website v3 comparisons](award-checks.sql) |
+| S1-Build can reproduce the proof and scheduling failures before changing anything | [SQL and implementation directions](WP4-IMPLEMENTATION.md) · [read-only proof diagnostics](proof-stall.sql) |
+| The authorised runtime owner can reconcile terminal workers against Cloudflare | [slot and time-window queries](container-checks.sql) |
+| The capture owner can test one acquisition for compatible field requests | [offline request contract](capture-contract.mjs) |
+
+## 1. What can be recovered from pages we already own
+
+### University of Melbourne, 2027 intakes
+
+Version 52 is the provider mapping revision. The confirmed executable examined was `8932310b5ecc`. Those identifiers govern different things. I replayed the intake function against all 144 full, untruncated prepared texts matching the evidence hashes from job `0cb3fd80-fe73-43aa-ac73-64ddc157c75b`. The baseline reproduced the recorded statuses and normalised intake rows on all 144. No new capture was needed.
+
+| Frozen page outcome | Pages | Action |
+|---|---:|---|
+| Already positive | 39 | All original intake rows retained in the trial. Preserve the 49 previously admitted dates on 38 courses. |
+| Wrong audience or view | 30 | Remain rejected. Examine view selection before considering an authorised new capture. |
+| New candidates | 19 | 25 dates pass the read-only checks below. Requalify using the real container preparation path. |
+| Deadline or no independently applicable year and period | 38 | Follow the configured course, application or handbook source. A deadline does not establish a start. |
+| Other edition | 6 | Keep separate. Do not substitute 2028 for 2027. |
+| No scheduled start shown now | 9 | Record the scoped finding and the next evidence or edition trigger. No permanent institution-wide absence. |
+| Online or identity exception | 2 | Eight possible term starts were excluded. The required course identity was missing on these pages. |
+| Specialisation exclusions | 1 | Graduate Diploma in Arts (Advanced) remains held. A July label cannot apply to every specialisation. |
+| **Total** | **144** | **No writes, no page purchases, no mapping version created.** |
+
+An initial broader match produced 36 additional labels. I narrowed it to explicit start wording or an applicable month and year, rejected unsupported scope, and preserved existing results. The final candidates are **six 1 March, eighteen 26 July and one 22 February 2027**. The last is an explicit study-period start on Graduate Diploma in Clinical Research, CRICOS 055856G. It is no authority to infer other February dates. The 24 month cases use the existing calendar only for an exact date after the course supplies its own month and year.
+
+All 19 course codes matched the saved text and catalogue. All 25 passed checks for binding, retained hash, audience, printed quote, calendar Rule B or direct date, eligibility, filled-state policy, holds and manual locks. None had an active dated 2027 intake at the check. The Master of Biosecurity accounts for **two** candidates on **one** course in the fee-list closure group. These 19 cannot be subtracted wholesale from the 117 Melbourne cases or 815 AU cases.
+
+**Qualification boundary.** The baseline and proposed mapping passed `security.uni_adapter_mapping_check_v1`. The test harness also enforces section, URL, CRICOS and exclusion checks outside the mapping. The regex alone cannot enforce all those conditions. The private replay used stored `page_text_v1` text and the intake logic from the pinned reader. I did not deploy an image to process the original bytes. The current [container](https://github.com/msinghbs-ai/coursefinder-pilot/blob/main/cloudflare/reader-burst/container/server.ts) can prepare `plainText` and `readPageText` separately. Confirm against the original stored bytes on the real route. Diff every dependent field because `year_context` is shared. Require unchanged positives and negatives, including the flagged specialisation and no-date cases. Reject unsupported deployment scope.
+
+The owner should compare the live mapping with the exact version and SHA in [the trial](reader-deltas.json), rebase on drift and preserve unrelated settings. Only an authorised owner can save the combined mapping through the existing governed service after qualification. Do not load the wrapper or the diagnostic term patterns into production. Do not create v53 solely for another experiment.
+
+### Sydney academic entry
+
+The checked Sydney `aer.heading_sections` setting was empty. The existing section sweep has no configured rule to run for this case. I tested the current [heading reader](https://github.com/msinghbs-ai/coursefinder-pilot/blob/main/supabase/functions/coverage-sweep/aer-table-map.ts) with the proposed settings. The SQL mapping parser accepted them. The stored Master of Sustainability page, CRICOS 121051E, yielded a single prior-qualification clause. Preserve the university's advisory wording. Do not turn “should” into a mandatory threshold.
+
+The negative sample was a separate saved Master of Public Policy artefact with 082909J against the expected 016228D. The trial held it before applying the rule. The selected binding has a different evidence ID. No claim is made that its current binding is wrong. Both courses lacked active entry rows at the precheck. Two examples are insufficient for university-wide activation. Add a negative with an identical heading but an alternative pathway, a mixed domestic/international view, multiple qualification routes, a partial table and a linked country matrix. Where the matrix is needed, reuse it by provider and edition rather than purchasing it per course.
+
+### Scholarships need an accuracy check as well as a blank-field check
+
+I tested five deliberately selected published awards with blank value text and populated numerical values. [The SQL](award-checks.sql) matched all five expected stored evidence patterns and queried the live Website v3 database function with a one-course page. This checks the returned data contract. The rendered website and Zoho were not tested. The saved pages were read in November, so the checks establish stored inconsistencies and review leads, not current award entitlement.
+
+| Award | Stored evidence and Website v3 result | Required handling |
+|---|---|---|
+| [Dixson](https://scholarships.unimelb.edu.au/awards/dixson-scholarship) | The canonical and page evidence IDs match. The source gives $500–$2,200, with an upper limit of $2,200. The v3 description mentions $2,200. Its structured headline is $500, maximum false, while its benefit marks $500 as maximum. No tiers. | **Priority accuracy issue.** Reconcile the range, benefit, headline and any calculated saving on the same evidence. Verify the exact consumer result. Do not replace every value with the maximum. |
+| Ann and Peter Law Scholarship for Cello | Headline starts at $2,000 but the narrative starts at $2,500. Both end at $7,600. | Hold conflicting floor and retain supporting text. |
+| Elizabeth Burgoyne Hudson Postgraduate Research Scholarship | Primary stipend follows the RTP rate. The $10,000 annual amount is supplementary under conditions. | Separate eligibility and benefit types. A single universal amount overstates applicability. |
+| John and Eric Smyth Travelling Scholarship (Alumni) | The short and longer study periods have different ceilings. The stored round is closed. | Keep duration-specific benefits and round state. Do not infer an open round. |
+| Barker Scholarship No. I for Intermediate Mathematics | The named award describes $750 and automatic consideration. | Keep as a positive control. A date on the shared listing alone is insufficient to create an application requirement. |
+
+The Cello, Hudson and Smyth cases have different canonical and detail evidence IDs. Reconcile their lineage first. A missing `award_value_text` alone does not justify a fetch. The QA patterns are frozen examples, never catalogue vocabulary for a migration. This is a diagnostic for the existing award route, not a new production award reader.
+
+## 2. What to send to Firecrawl and how to finish a field
+
+The 144 Melbourne artefacts matched 144 original scrape receipts, actions on all 144, `rawHtml` plus `markdown` on all 144, zero explicit `maxAge` and 144 credits in those historic records. All 144 lack a recorded cache result. **No cache hit rate can be inferred.** Identical content hashes also occur on fresh, unchanged pages.
+
+The [Pilot wrapper](https://github.com/msinghbs-ai/coursefinder-pilot/blob/main/supabase/functions/coverage-sweep/firecrawl.ts) sets `maxAge = 0` on `fresh && prof`. A lane-owned request without a profile can miss that override. Its current format filter does not pass arbitrary structured JSON extraction requests. WP2 must verify the final serialised request for every path, including the caller that selects freshness, the lane-owned path and the profile override. Do not make every retry a paid refresh.
+
+**Keep a field plan internally.** Pass a compact reference to the eligible subject, unresolved fields, evidence roles, edition, audience, current recipe, reason for acquisition and accepted source checks. Load the approved configuration once per identical manifest scope. Avoid copying all mappings and long text into each item. UniScout should freeze a qualified profile by host, template, view and role. UniFinder should receive the applicable profile and remaining field decisions only. Preserve the full official source for proof instead of truncating evidence to an arbitrary character limit.
+
+| Missing field | First eligible stored evidence | Next decision when that view is exhausted |
+|---|---|---|
+| Intake | Course, application or handbook offering in configured order | Seek an authorised alternate offering source. A calendar may resolve an independently supported period only. Fee-list absence cannot close an intake. |
+| Fee | Applicable course fee and official year-specific schedule | Retain international, unit, currency and study-load basis. Resolve conflicting years before admission. |
+| English and academic entry | Course-specific requirements and exceptions | Reuse the relevant central policy, band or country matrix only with a proven course-to-policy link. Preserve alternatives and prerequisites. |
+| Scholarship | Official award identity and anchored section, named details, terms and round | Preserve audience, automatic consideration, range, maximum, duration and closing precision. A listing can discover detail. It cannot establish every missing value. |
+
+**Use one compatible capture per view.** Group the unresolved consumers by approved source identity, original URL and query, audience, country, rendering actions, template version, source role and freshness need. Retain fragment-to-award identity internally for shared pages. Only collapse a fragment after confirming it does not select a different rendered state. Union only formats that a consumer actually uses. Compare full HTML with a narrower capture on the same template before removing a representation or click. An earlier Melbourne recipe uses multiple actions. Remove one only if identity, audience, content and relevant sections survive. Avoid a selector that drops qualification headings, exception notes or table headers.
+
+[The offline contract](capture-contract.mjs) groups two compatible field keys into one simulated request. The request excludes field IDs, all reader mappings, evidence data and internal tracing. It refuses unqualified sources, unsupported formats and missing spend reservations. The fixture timeout and country are examples. The approved route must still enforce its own security, actual vendor limits, budgets and recovery. Firecrawl documents the options for [individual scraping](https://docs.firecrawl.dev/api-reference/endpoint/scrape) and [batch scraping](https://docs.firecrawl.dev/api-reference/endpoint/batch-scrape). Batching compatible requests is a separate experiment from database bulk writing. Keep it disabled pending account limits, per-item accounting, response completeness and bounded recovery tests.
+
+For each attempt keep a redacted request digest, field keys, recipe and options actually sent, vendor ID, timing and timeout stage, requested and returned formats, hashes, content size, selected view markers, cache state or unknown, costs, stored evidence and a reason for every field. Link a returned representation to the prepared section and quote offsets. A vendor response alone does not establish field presence. Distinguish these outcomes in the existing decision history.
+
+- **Valid source, required section present, reader missed it** — repair on stored bytes. Never reacquire for a parser error.
+- **Correctly rendered page, section absent** — advance the field to the next applicable source. A course page can be exhausted while a central source remains available.
+- **Wrong view, missing requested format, truncation or failed action** — record a capture defect. Qualify a changed recipe or source before retrying.
+- **All applicable roles exhausted** — record a scoped negative with evidence coverage, edition, recipe and next eligible review. An explicit exclusion, no current round and insufficient evidence are different outcomes. Reopen on applicable changes or a governed due date.
+- **Timeout or uncertain credit** — reconcile the attempt before buying it again. If storage failed after a response, retry storage. Do not issue a second scrape just because the writer timed out.
+
+## 3. The admission bottleneck is measurable
+
+The [proof diagnostics](proof-stall.sql) use 2027 intake job `c902abe7-e61d-4694-a121-ba8dc4a4b558`, with 515 distinct referenced documents across 32 resolved providers. Six providers made claims in the first window.
+
+| Melbourne time, 12 Dec | Claims created | Superseded by cutoff | Done by cutoff | Other by cutoff |
+|---|---:|---:|---:|---:|
+| 11:52–12:52 | 243 | 235 | 0 | 8 |
+| 12:52–13:07 | 85 | 60 | 17 | 8 |
+
+Every supersession in each window coincided with a claim from another provider with a different input key. In the first hour **5,908 of 5,945 page references** had a different resolved provider from the claim. Only 37 aligned, zero owners were unknown and 265 documents appeared under multiple claimants. These are attempted assignments. They do not prove execution, wrong canonical writes or data disclosure. The cancellation predicate and job-wide page selection explain why parallel runs can keep disturbing each other. [Exact predicates, corrections and tests](WP4-IMPLEMENTATION.md) cover both issues.
+
+At 13:07:19 AEDT, **73 pending judgements** comprised 37 intake, 21 English and 15 fee scopes. Of these, 67 had an open claim and six lacked a newer completion. The earlier 94 was an earlier observation. Neither count measures write-ready rows. A broad all-job check timed out, so there is no platform-wide ready count in this assessment.
+
+A separate scan around 13:07 found **941 skipped scalar candidates** for 2027. The first 400 were 394 blocked English items and six fee items with changed rules. All 109 fee candidates with a current gate of `candidates` were beyond that window. The earlier bounded comparison reached six fee rows with zero eligible, versus 87 eligible with a least-checked ordering. Use a fair, due, indexed selection with wake-ups on dependencies. Each lead still needs its writer checks.
+
+### Where the database repeats work
+
+For the frozen Melbourne job, the container produced 50 portable intake rows on 39 pages. The database had 144 intake checkpoints and the same 50 row matches by evidence, hash and date, with matching trimmed quotes and periods. The database verified 49 and found one missing official course binding. At recheck the current gate was `rules_changed` with zero currently accepted pages under those inputs. This establishes overlap and a useful live check. The present gate cannot establish the historical trigger for every repeated read.
+
+**Keep the final DB controls and eliminate repeated parsing wherever proof is equivalent.** The container should deliver durable, independently acknowledged chunks as it finishes them. The existing staging ledgers hold proposed values. The DB validates scope, freshness, evidence, version, authority, current locks, duplicates and conflicts in bounded sets. It should re-prove only unsupported, invalidated or mismatched work. A stalled item should leave unrelated eligible subjects free to commit. The [implementation notes](WP4-IMPLEMENTATION.md) cover transaction boundaries, recovery after a lost acknowledgement, idempotency and deadlock evidence.
+
+## 4. Slots, restarts and promotion
+
+[The recorded overlap](container-checks.sql) from 12:07 to 13:07 was 71 completed jobs covering 597 items, zero failed items and zero recorded restarts. Eleven field jobs processed 446 items. Peak overlap was ten distinct reader slots, **four at once for field jobs**. There were only 81 seconds with two or more field jobs active. Across the whole hour, 3,277 seconds had no recorded job or burst overlap. All 71 burst records overlapped a job on the same slot. Do not double-count these as additional work. The ledgers measure job lifetimes. CPU use was not measured. A lack of eligible inputs can also leave capacity idle.
+
+At 13:09 AEDT the allocator's own busy view still held the following terminal jobs.
+
+| Slot | Terminal job | Physical state | Required reconciliation |
+|---|---|---|---|
+| reader-01 | Stopped 6 Dec, d945adfa | UNKNOWN_RUNNING, claim settled | Obtain signed status and proof of actual stop for that job and generation. |
+| reader-02 | Stopped 6 Dec, f0ad9b90 | UNKNOWN_RUNNING, claim settled | Same check, including any late callback and billing. |
+| reader-06 | Failed 4 Dec, 616f326b | ACTIVE, logical lease expired 4 Dec | Reconcile the exact holder and any successor. Do not treat the expired lease as proof of a physical stop. |
+
+These three were unavailable to the allocator. Their actual Cloudflare process state was not observed. The current `mdg_resource_settle_v1` requires an active, matching, unexpired claim. Replaying ordinary settlement on these records cannot fix them. The runtime owner should use the existing signed status and recovery path, confirm terminal process identity and reconcile through a fenced, audited service. If that transition is missing, report it as a specific generic engine gap. Require a second reconciliation to do nothing and prove a later valid allocation succeeds. Never clear flags or refund uncertain charges through SQL. A stopped reservation is not itself an instruction to restart an old job.
+
+| Change | Correct treatment |
+|---|---|
+| New provider mapping or field vocabulary | Validate, qualify, then pin it in the next affected job manifest. No process restart. Drain or supersede affected old work safely. Preserve unrelated work. |
+| Crashed or stalled job | The [gateway](https://github.com/msinghbs-ai/coursefinder-pilot/blob/main/cloudflare/reader-burst/src/index.ts) has a signed job restart path and durable checkpoint. Verify holder, generation and last durable acknowledgement before bounded recovery on the same build. |
+| New executable | The [reader deploy workflow](https://github.com/msinghbs-ai/coursefinder-pilot/blob/main/.github/workflows/cloudflare-reader-deploy.yml) is manually dispatched and stamps a 12-character source revision. The gateway refuses a mismatched pinned build. DB confirmation currently requires an authorised decision, reason and at least one completed job on that build. A restart does not install or authorise new code. |
+
+For WP6 use the approved named scope only. Build an immutable candidate, record the image digest, attest the running process as well as the gateway, run genuinely non-empty positive and negative fixtures, compare every affected proof and rehearse rollback. Use isolated candidate jobs without canonical permissions. Stop promotion on drift, hold, parity failure, missing evidence or an empty test. Retain the last confirmed image, drain old jobs, fence late results and canary the new path before expanding within the approved limits. Until the policy passes, retain existing confirmation.
+
+## 5. Reproduce and close
+
+Run the SQL statements independently with the appropriate read-only privileges. Check helper definitions before executing them. Times and live gates change. Some job-scoped helpers have a recency window. A missing historical result later is not proof that an earlier candidate was wrong.
+
+Use a controlled Pilot checkout with the pinned intake source and the reviewed AER implementation. [private-fixture.sql](private-fixture.sql) returns one JSON value. Stream just the unescaped value of the fixture column into the test. Never commit results, shared logs, page bodies, keys or signed URLs. The shell example assumes a private temporary file and Node with TypeScript stripping support. Node 26.14 was used for the command checks.
+
+```sh
+# Run from the Pilot root. QA_DIR points at this Admin review folder.
+node "$QA_DIR/field-rehearsal.mjs"
+node "$QA_DIR/field-rehearsal.mjs" --stdin < "$PRIVATE_FIXTURE"
+node "$QA_DIR/capture-contract.mjs"
+```
+
+The 13 synthetic date cases and 18 offline capture assertions passed. I ran the Melbourne replay logic in memory on all 144 stored prepared pages and tested the two Sydney texts. The complete production container, paid vendor route, write path and unattended cycles were not run. The SQL award sample passed 5/5 classifications. Results from the proposal are leads only. This work proves no new admissions or publication.
+
+COORD-S1 should retain the separate 859-row read-only review, start with the 677 flagged cases and preserve the ten MEL13 re-point audit. No mass withdrawal or new country work. The reported hourly auto-wave has not been paused or independently verified here. The proposed budget reversion and Firecrawl support contact remain separate owner decisions. No action on either is implied.
+
+**Acceptance for the release record.** Show surviving eligible keys, unchanged controls, actual new verified outcomes, exact denial reasons and age, retries avoided, per-field cost, image and configuration signatures, and canonical to Website and Zoho matches. Repeat the identical input with zero paid repurchases, duplicate writes or empty mapping revisions. Follow with two genuinely due unattended cycles. Register the prevention pattern and ineffective attempts in the existing DR-19 mechanism. Keep one release record against RM0. Do not count this human engagement twice.
+
+HANDOVER  
+Calling chat: Platform Admin  
+Responding chat: SS-Programme-Control  
+Actual agent / model / effort: Codex / GPT-6 / Not exposed  
+Next destination: S1-Build Engine lane via COORD-S1  
+Receiving agent: Claude Code  
+Recommended model / effort: Highest available / High  
+Required action: Within the named authority when issued, apply [Master Plan §3b](../../../../CONTINUOUS-DELIVERY-MASTER-PLAN.md#3b-parallel-lane-preflight-and-handover-standard--lessons-from-portal-international-availability-s1275-26-nov-2026). Reproduce the shared-job fault, reconcile held slots, prove bounded bulk flow and coordinate scoped reader qualification through existing owners. Use the existing RM0 record and log only new human engagements.  
+Return response to: COORD-S1 and SS-Programme-Control through one release record  
+Finished: 12 Dec 2026, 13:14 AEDT
