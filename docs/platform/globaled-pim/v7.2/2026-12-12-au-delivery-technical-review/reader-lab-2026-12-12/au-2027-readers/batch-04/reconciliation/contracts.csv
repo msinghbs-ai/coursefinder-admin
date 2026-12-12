@@ -1,0 +1,9 @@
+signature,volatility,body_md5
+security.bulk_admit_tick_v1(),v,c114d20f58e43fd470c6569965ada3cd
+"security.bulk_admit_v1(jsonb,text)",v,e5d93566f75b3166a1f22565ac9c812f
+"security.d74_rules_sha_v1(uuid,integer)",s,776e7693fc0f9a3b4676b09cabd6bf6c
+"security.native_fee_admit_v1(jsonb,jsonb,text)",v,aa1d78e7a306ef39353a9981592c91cf
+"security.reader_job_admit_fees_governed_v1(uuid,text)",v,7a89c3163bbd25cd5d8f8388c078af57
+"security.reader_job_admit_fees_v1(uuid,jsonb)",v,b9144ea21b2d688765254f4dcad4bb97
+security.uni_adapter_mapping_check_v1(jsonb),s,5ab7f0d5e58a879098c1cfda1ee1903c
+"security.uni_adapter_mapping_save_v1(uuid,jsonb,text,jsonb,text,text)",v,3cd5136b1b0aa277ed1d31bf305fdc7b

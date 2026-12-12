@@ -1,0 +1,97 @@
+{
+  "proof_only": [
+    {
+      "key": "explicit",
+      "year": 2027,
+      "basis": "2027",
+      "want": true,
+      "got": true,
+      "source": "quote"
+    },
+    {
+      "key": "other",
+      "year": 2027,
+      "basis": "2026",
+      "want": false,
+      "got": false,
+      "source": null
+    },
+    {
+      "key": "later",
+      "year": 2027,
+      "basis": "2028",
+      "want": false,
+      "got": false,
+      "source": null
+    },
+    {
+      "key": "undated",
+      "year": 2027,
+      "basis": "",
+      "want": false,
+      "got": false,
+      "source": null
+    },
+    {
+      "key": "prior_kept",
+      "year": 2026,
+      "basis": "2026",
+      "want": true,
+      "got": true,
+      "source": "quote"
+    },
+    {
+      "key": "later_kept",
+      "year": 2028,
+      "basis": "2028",
+      "want": true,
+      "got": true,
+      "source": "quote"
+    },
+    {
+      "key": "numeric",
+      "year": 2027,
+      "basis": "120270",
+      "want": false,
+      "got": false,
+      "source": null
+    }
+  ],
+  "reader_and_proof": [
+    {
+      "key": "unmodified",
+      "base_status": "read",
+      "base_target": true,
+      "trial_status": "read",
+      "trial_target": false
+    },
+    {
+      "key": "injected_intake",
+      "base_status": "read",
+      "base_target": true,
+      "trial_status": "no_match",
+      "trial_target": null
+    },
+    {
+      "key": "domestic",
+      "base_status": "no_match",
+      "base_target": null,
+      "trial_status": "no_match",
+      "trial_target": null
+    },
+    {
+      "key": "wrong_audience",
+      "base_status": "read",
+      "base_target": true,
+      "trial_status": "no_match",
+      "trial_target": null
+    },
+    {
+      "key": "price_range",
+      "base_status": "fee_range",
+      "base_target": null,
+      "trial_status": "fee_range",
+      "trial_target": null
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "patterns": {
+    "fee_page_year": "International\\s+Fees\\s+Units\\s+x\\s+Costs\\s+\\(\\$AUD\\)(?:\\s+[1-9][0-9]?\\s+x\\s+\\$[1-9],[0-9]{3}){1,2}\\s+Annual\\s+Course\\s+Fee\\s+\\(Indicative\\)\\*?\\s+\\(based\\s+on\\s+1\\.0\\s+EFTSL\\)\\s+\\$\\s?([1-9][0-9],[0-9]{3})\\s+AUD"
+  },
+  "fee": {
+    "year_rule": "The start date supplies intake context only. This panel yields a candidate amount only. Require an explicit fee year in the fee quote before any promotion. Preserve all historical amounts."
+  }
+}

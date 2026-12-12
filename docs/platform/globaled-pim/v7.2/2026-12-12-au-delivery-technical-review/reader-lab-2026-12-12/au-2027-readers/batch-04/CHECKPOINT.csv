@@ -1,0 +1,22 @@
+provider,pid,field,stage,older_only,NO_RETURNED_OWN_CODE,SKIP_PRIOR_OUTCOME,NO_BOUND_COPY,SKIP_PROTECTED_OR_PENDING,NO_NEARBY_2027_PRICE,NO_MATCHING_PREPARED_TEXT,next
+University of the Sunshine Coast,42ea5eb7-d243-4e4d-a780-22858a090377,tuition,OLDER_ONLY_SCREEN,38,0,10,27,1,0,0,Separate schedule coverage and receipt comparison on changed inputs only
+University of Wollongong,62e61a02-9fcb-4c5e-bb11-1c43bed6eee6,tuition,OLDER_ONLY_SCREEN,19,0,18,1,0,0,0,Separate schedule coverage and receipt comparison on changed inputs only
+Western Sydney University,1719c3ba-1ddf-483e-935e-c750124ba99c,tuition,OLDER_ONLY_SCREEN,19,0,8,11,0,0,0,Separate schedule coverage and receipt comparison on changed inputs only
+Victoria University,bac82321-ded7-4e10-a71d-b18f3ae4d1c7,tuition,OLDER_ONLY_SCREEN,16,0,7,9,0,0,0,Separate schedule coverage and receipt comparison on changed inputs only
+Adelaide University,de2201a1-69ee-40ff-b6aa-0e54e535e6c0,tuition,OLDER_ONLY_SCREEN,15,0,7,4,0,4,0,"Require changed evidence, identity or rules"
+Federation University Australia,9cc8ef21-52ec-4c18-849a-598ba1072459,tuition,OLDER_ONLY_SCREEN,14,2,2,0,5,4,1,Separate schedule coverage and receipt comparison on changed inputs only
+SAE University College,141c895b-9fd5-4c10-9427-bf457593de37,tuition,RULE_DRAFT_AND_SCREEN,13,12,1,0,0,0,0,Hold for fee-specific edition and existing admissions review
+Charles Darwin University,6f5cb7f7-7c70-4c06-970f-f368c3a786e2,tuition,OLDER_ONLY_SCREEN,11,0,10,0,0,1,0,Separate schedule coverage and receipt comparison on changed inputs only
+Charles Sturt University,f34fae5e-b5b9-4c82-a6ca-44bf0803020e,tuition,OLDER_ONLY_SCREEN,10,0,7,3,0,0,0,Separate schedule coverage and receipt comparison on changed inputs only
+La Trobe University,4f86e09a-557c-4544-a0a3-3eb5dc8468a9,tuition,OLDER_ONLY_SCREEN,10,0,6,0,4,0,0,"Require changed evidence, identity or rules"
+Australian National University,e47a940d-186f-4a17-bb22-2b794b73248c,tuition,REENTRY,,,,,,,,Prior F1 decision conflict. Reject tested filter. Reopen on corrected fee basis or admission controls.
+Batches 02 and 03,,tuition,SUPERSEDED,,,,,,,,"No whole-job calls. Reopen on exact registration proof, cleared dependencies and safe writer scope."
+Deakin University (Deakin),c5c5d225-3d4c-4e41-8275-78eddd261073,tuition,NEXT,,,,,,,,Use current older-only and official schedule evidence. Skip prior cases.
+The University of Queensland,e55396d2-869a-46ef-9d17-841c7eab1313,tuition,NEXT,,,,,,,,Use current older-only and official schedule evidence. Skip prior cases.
+Curtin University,982fb12f-41ed-4358-9d1b-d7422b3089dd,tuition,NEXT,,,,,,,,Use current older-only and official schedule evidence. Skip prior cases.
+Torrens University Australia; Torrens University Language Centre; Chifley Business School at Torrens University Australia CBS at Torrens University Australia Blue Mountains International Hotel Management School at Torrens University Australia BMIHMS at To,fec52f92-a8a3-4de8-a862-06f355e4e2f7,tuition,NEXT,,,,,,,,Use current older-only and official schedule evidence. Skip prior cases.
+Australian Catholic University,030992c3-72c6-452d-8a3b-10ceb0fd77f2,tuition,NEXT,,,,,,,,Use current older-only and official schedule evidence. Skip prior cases.
+Griffith University,36086f5e-9fe0-4878-aa40-1897a7d8cb24,tuition,NEXT,,,,,,,,Use current older-only and official schedule evidence. Skip prior cases.
+University of Canberra,0e1532b8-de30-4761-87fe-460684608633,tuition,NEXT,,,,,,,,Use current older-only and official schedule evidence. Skip prior cases.
+Victoria University (Sydney and Brisbane),0f5373c8-d724-4303-9267-739530a5ce53,tuition,NEXT,,,,,,,,Use current older-only and official schedule evidence. Skip prior cases.
+AU university cohort,,missing tuition / AER / English / dated starts / explicit deadlines / awards / links,NEXT,,,,,,,,Continue distinct pairs using updated losses and priority counts. Keep Batch 01 holds and stop duplicate scans.

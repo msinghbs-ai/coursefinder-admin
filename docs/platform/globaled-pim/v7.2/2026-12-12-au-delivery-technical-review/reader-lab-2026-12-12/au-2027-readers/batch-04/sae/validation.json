@@ -1,0 +1,16 @@
+{
+  "version": 12,
+  "rule_id": 248,
+  "mapping_hash": "fa56cd281f12f23a14b6a0cf9c5f1029c005f4c1f370f8366a721229bffc21db",
+  "active_snapshot": "50768b09a1d3eda94ed98b4f8658a5c92881bcb6a73d51a62db0bb7a9deda183",
+  "v12_snapshot": "0e4409cdcc1ca8e1bcd23aaa9e5151519254fe89eae4df5745bbf6f7d694f489",
+  "trial_rules": "acd834afe03db9feca059ff775378068a883ac97a9131ea8c7a418a5d7a2adab",
+  "trial_map": "7156223569e803fab73fe5b1e780561160f5f1d87a79ef96db53abcca8ba3560",
+  "rule_check_void": "",
+  "mapping_check": {
+    "ok": true,
+    "errors": []
+  },
+  "siblings_equal": true,
+  "changed": true
+}
