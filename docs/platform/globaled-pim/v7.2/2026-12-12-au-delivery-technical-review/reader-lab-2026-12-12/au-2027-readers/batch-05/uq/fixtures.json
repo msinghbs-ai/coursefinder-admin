@@ -1,0 +1,13 @@
+{
+  "positive": [
+    {"code":"0100690","amount":"30476","quote":"Approximate yearly cost of tuition (8 units). Your fees will vary according to your study load. Fees are reviewed each year and may increase. AUD $30,476 2027"},
+    {"code":"0100691","amount":"60952","quote":"Approximate yearly cost of full-time tuition (16 units). Your fees will vary according to your study load. Fees are reviewed each year and may increase. AUD $60,952 2027"},
+    {"code":"025968D","amount":"26264","quote":"Approximate yearly cost of tuition (8 units). Your fees will vary according to your study load. Fees are reviewed each year and may increase. AUD $26,264 2027"},
+    {"code":"025980G","amount":"52528","quote":"Approximate yearly cost of full-time tuition (16 units). Your fees will vary according to your study load. Fees are reviewed each year and may increase. AUD $52,528 2027"},
+    {"code":"103152E","amount":"60952","quote":"Approximate yearly cost of tuition (16 units). Your fees will vary according to your study load. Fees are reviewed each year and may increase. AUD $60,952 2027"}
+  ],
+  "negative": [
+    {"code":"121790C","evidence_id":"c33e5b4d-f42d-47d6-acb2-c8fb0a2c0210","sha256":"5092cbc694a72849d404e4176c4c701cb7864627c32cfa33de80d40e7c5cb8ed","page":"Fee information for 2027 is not yet available"},
+    {"code":"121791B","evidence_id":"1c6b92d8-ce60-4d19-aa02-b4b4abfa89bc","sha256":"850fa47c4f150c9d3f0c5043c4751f3c490d26b3db41bc2da58818f806cb7dfe","page":"Fee information for 2027 is not yet available"}
+  ]
+}

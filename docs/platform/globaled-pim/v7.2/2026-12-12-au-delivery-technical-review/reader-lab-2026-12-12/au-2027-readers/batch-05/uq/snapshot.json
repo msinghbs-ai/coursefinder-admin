@@ -1,0 +1,22 @@
+{
+  "v": 1,
+  "year": 2027,
+  "rules_sha": "d4f114a74a171dac9d73b8d2eb977e0382370207b6c33ddeea4d3b7f1b70f39d",
+  "domestic_view_patterns": [
+    "[?&]studentType=(dom|domestic)(&|$)"
+  ],
+  "fees": {
+    "allowed_periods": ["year", "annual", "semester", "session", "trimester"],
+    "basis_rx": "\\m(annual|per[[:space:]]+year|per[[:space:]]+eftsl|first[-[:space:]]*year|[Ff]irst[-[:space:]]*[Yy]ear|year[[:space:]]+1\\M|yearly|full-time[[:space:]]+(course[[:space:]]+)?load[[:space:]]+for[[:space:]]+a[[:space:]]+year)\\M",
+    "aud_rx": "(\\mAUD\\M[[:space:]]*[$]?[[:space:]]*|\\mA[$][[:space:]]*|(?<![[:alpha:]])[$][[:space:]]*|\\mAU[$][[:space:]]*)",
+    "foreign_rx": "\\m(USD|NZD|CAD|SGD|EUR|GBP)\\M",
+    "year_sources": ["quote"],
+    "year_disclaimer_patterns": ["Fee information for {year} is not yet available"],
+    "amount_forms": ["{trim}", "{trim}.00"],
+    "period_patterns": [
+      "semester=per[[:space:]]+semester",
+      "session=per[[:space:]]+session",
+      "trimester=per[[:space:]]+trimester"
+    ]
+  }
+}

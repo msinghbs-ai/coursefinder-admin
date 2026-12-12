@@ -1,0 +1,12 @@
+provider,provider_id,field,registrations_reviewed,status,material_result,held_reason,next_action
+The University of Queensland,e55396d2-869a-46ef-9d17-841c7eab1313,fees,5,CONFIG_DRAFT,"Narrow disclaimer rule; five proof results corrected; zero admissions","Independent on_filled hold remains active","Claude to verify pins and integrate only through authorised configuration lane"
+The University of Queensland,e55396d2-869a-46ef-9d17-841c7eab1313,fees,2,HELD,"079383E and 092445J unchanged","Validator value differs/unbound receipt; 2026-only page","Reopen only after evidence or receipt dependency changes"
+Deakin University,c5c5d225-3d4c-4e41-8275-78eddd261073,fees,7,HELD,"No supported mapping or rule delta","Stored schedule preview absent; page identity mismatch/no identity/year conflict","Qualify schedule and identity independently"
+Australian Catholic University,030992c3-72c6-452d-8a3b-10ceb0fd77f2,fees,2,HELD,"No supported delta","Schedule work requires validator qualification; one course unbound and one bound page has no fee","Recheck only after schedule qualification changes"
+Curtin University,982fb12f-41ed-4358-9d1b-d7422b3089dd,fees,5,HELD,"Two nearby target-year figures are not registration proof","Active reader does not bind the amount to the target course","Independent exact-code fee-list qualification"
+Torrens University Australia,fec52f92-a8a3-4de8-a862-06f355e4e2f7,fees,3,HELD,"No target-year fee pattern","Non-award/study-abroad page has no qualifying 2027 amount","Move to another field/provider"
+Griffith University,36086f5e-9fe0-4878-aa40-1897a7d8cb24,fees,1,HELD,"No international target-year value","Stored result is a domestic view","Move to another field/provider"
+University of Canberra,0e1532b8-de30-4761-87fe-460684608633,fees,1,HELD,"No target-year value","No fee pattern in pinned result","Move to another field/provider"
+Victoria University Sydney and Brisbane,0f5373c8-d724-4303-9267-739530a5ce53,fees,1,HELD,"No target-year value","No 2027 fee match in pinned result","Move to another field/provider"
+UNSW|ECU|CQU|ANU|Newcastle|CSU|Deakin,,fees|intakes,0,SKIPPED_DELIVERED,"Earlier priority results retained","No material evidence/rule/receipt dependency change since Batches 02 and 04","Do not repeat until a recorded dependency changes"
+AU university and university-college cohort,,AER|English|intakes|deadlines|scholarships|course_links,0,NEXT,"Distinct unreviewed pairs remain","Not reviewed in this bounded batch","Select next priority pairs; skip unchanged holds"
