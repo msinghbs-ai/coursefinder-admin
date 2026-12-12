@@ -1,0 +1,8 @@
+name,pid,item,field_code,code,passed,rule,reason
+"Adelaide University","de2201a1-69ee-40ff-b6aa-0e54e535e6c0","92b4493b-e0e7-4adf-ae42-b10296814081","entry_matrix_first_run",,"false","no_run","No read is linked to this item."
+"Alphacrucis College","cb666a5e-3874-45b9-9e77-588cd9f750ab","e81236e9-41bd-4762-a9ab-d69b0bf7f055","entry_matrix_first_run",,"false","gate_incomplete","The read cannot be shown complete (D-R3)."
+"Charles Darwin University","6f5cb7f7-7c70-4c06-970f-f368c3a786e2","4b1c8d84-af88-464c-b107-a2a40986581d","entry_matrix_first_run",,"false","no_run","No read is linked to this item."
+"Macquarie University","188103a5-1aba-4f99-bd3e-0416659086d3","079de2d0-2f1d-47ab-959a-55cbc519dea6","entry_matrix_first_run",,"false","gate_incomplete","The read cannot be shown complete (D-R3)."
+"Macquarie University","188103a5-1aba-4f99-bd3e-0416659086d3","080ba0b5-f1d8-415d-bdd0-a9ab81f3860b","entry_matrix_first_run",,"false","gate_incomplete","The read cannot be shown complete (D-R3)."
+"Macquarie University","188103a5-1aba-4f99-bd3e-0416659086d3","2e4bb36f-19f4-445c-8e3b-7e030b37b85e","entry_matrix_first_run",,"false","gate_incomplete","The read cannot be shown complete (D-R3)."
+"University of Canberra","0e1532b8-de30-4761-87fe-460684608633","a9baa78d-3ecc-40a9-a31a-64c5d4845660","entry_matrix_first_run",,"false","gate_incomplete","The read cannot be shown complete (D-R3)."
