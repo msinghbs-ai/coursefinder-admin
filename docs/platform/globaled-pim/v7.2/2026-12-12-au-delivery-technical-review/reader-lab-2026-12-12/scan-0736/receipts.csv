@@ -1,0 +1,8 @@
+route,field,write_kind,n,distinct_receipts,courses,pairs,matched_event,active_match,no_earlier_fee,last_15m,last_15m_references
+all,,,109,109,101,105,109,109,45,3,"0100027/217231, 118499K/217232, 107625M/217233"
+bulk,fees,bulk admitted,12,12,12,12,12,12,8,0,
+d74,english,supersede,3,3,3,3,3,3,0,0,
+d74,fees,insert,37,37,37,37,37,37,37,0,
+d74,fees,supersede,2,2,2,2,2,2,0,0,
+d74,intakes,insert,37,37,33,33,37,37,0,2,"0100027/217231, 118499K/217232"
+d74,intakes,supersede,18,18,18,18,18,18,0,1,107625M/217233

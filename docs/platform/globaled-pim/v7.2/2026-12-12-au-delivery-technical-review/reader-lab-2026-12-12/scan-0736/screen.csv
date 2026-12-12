@@ -1,0 +1,12 @@
+field,route,n,with_read,exact,intl_view,history
+fees,no active module in this route,184,134,122,134,0
+fees,no exact reader primary code,9,9,0,9,0
+fees,reader version differs or unavailable,5,5,0,5,0
+fees,check source URL against active links,2,2,1,2,0
+intakes,no active module in this route,76,33,33,32,0
+intakes,no exact reader primary code,52,52,0,48,0
+intakes,reader version differs or unavailable,37,37,1,37,0
+intakes,check source URL against active links,25,23,0,12,0
+intakes,prior decision,12,12,0,6,12
+intakes,rules differ or unknown,12,12,0,9,0
+official_link,individual identity review,2,2,0,2,0

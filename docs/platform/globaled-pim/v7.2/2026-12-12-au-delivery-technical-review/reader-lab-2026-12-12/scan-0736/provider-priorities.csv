@@ -1,0 +1,99 @@
+pid,provider,field,active_version,n,stored,protected_or_pending,held,held_same_eid,unassessed_store,scope_check
+22657140-1cb0-4fa7-91df-90518ea8b35b,UNSW Sydney,fees,,442,441,0,382,121,0,0
+de6d32b0-f91b-4dd0-a3da-a542f1aba5f2,The University of Melbourne (UniMelb),intakes,56,241,240,0,240,219,1,0
+0a42da16-8df1-4439-a929-4dfdd04b6d83,Flinders University,intakes,23,155,153,6,97,5,31,0
+fac03540-a412-4c76-a5ab-cd338d7760db,Edith Cowan University,fees,,149,149,0,0,0,133,0
+739948f6-6338-4ee9-8d0c-a8c8e953c29d,Bond University Limited,fees,,131,131,0,110,1,0,0
+9109fe0c-9f44-4e2d-a136-eb00dec24701,The University of Western Australia,intakes,16,130,130,0,118,57,0,0
+8e1adb6c-e069-43db-9584-bd054255e702,RMIT University (RMIT),intakes,20,122,122,0,81,1,39,0
+fec52f92-a8a3-4de8-a862-06f355e4e2f7,Torrens University Australia; Torrens University Language Centre; Chifley Business School at Torrens University Australia CBS at Torrens University Australia Blue Mountains International Hotel Management School at Torrens University Australia BMIHMS at To,fees,,111,110,0,110,53,0,0
+f02d9d9b-0eb2-4f0e-8215-27a36ae63aa6,Central Queensland University,fees,,71,71,0,68,34,1,0
+cb666a5e-3874-45b9-9e77-588cd9f750ab,Alphacrucis College,fees,,70,70,0,2,0,0,0
+fe6af182-f5ca-4a3c-bfb4-b0773ff1b113,James Cook University,intakes,19,66,66,0,66,1,0,1
+0e1532b8-de30-4761-87fe-460684608633,University of Canberra,fees,13,60,60,0,59,2,1,0
+4f86e09a-557c-4544-a0a3-3eb5dc8468a9,La Trobe University,intakes,19,53,53,0,50,32,3,0
+36086f5e-9fe0-4878-aa40-1897a7d8cb24,Griffith University,intakes,15,52,51,0,50,23,0,0
+68022bdf-43e8-44b3-ac14-e9eed9f71e83,The University of Sydney,fees,37,52,51,37,23,9,0,0
+9d22a19e-c3f7-4012-b738-17bc0b481e7f,University of Technology Sydney (UTS),intakes,29,52,50,0,49,0,2,0
+e47a940d-186f-4a17-bb22-2b794b73248c,Australian National University,fees,14,43,43,0,15,2,0,0
+c537423d-028a-4b06-b135-003f2c6c393d,Excelsia University College,fees,,37,37,0,0,0,0,0
+188103a5-1aba-4f99-bd3e-0416659086d3,Macquarie University,fees,29,35,35,5,31,1,0,0
+349da14b-66b1-4c57-9dfd-6f9c36412432,Swinburne University of Technology,fees,24,34,33,21,8,3,3,0
+030992c3-72c6-452d-8a3b-10ceb0fd77f2,Australian Catholic University,intakes,,32,28,0,28,15,0,0
+543b87b8-f0dd-4bc7-80d6-76252cfaabec,Monash University,intakes,26,32,31,0,24,23,5,0
+982fb12f-41ed-4358-9d1b-d7422b3089dd,Curtin University,intakes,28,30,25,0,20,5,4,0
+68022bdf-43e8-44b3-ac14-e9eed9f71e83,The University of Sydney,intakes,36,29,29,0,29,8,0,0
+6f5cb7f7-7c70-4c06-970f-f368c3a786e2,Charles Darwin University,intakes,11,29,28,0,3,1,23,0
+bf68c5a3-77c4-4ab8-8c84-6d99e435b1f5,TAFE Queensland,fees,,27,27,0,0,0,27,0
+9cc8ef21-52ec-4c18-849a-598ba1072459,Federation University Australia,intakes,25,26,24,0,24,4,0,0
+9d22a19e-c3f7-4012-b738-17bc0b481e7f,University of Technology Sydney (UTS),fees,28,25,25,22,25,3,0,0
+349da14b-66b1-4c57-9dfd-6f9c36412432,Swinburne University of Technology,intakes,24,24,24,0,24,8,0,0
+de2201a1-69ee-40ff-b6aa-0e54e535e6c0,Adelaide University,fees,19,24,22,1,18,12,4,0
+fbe38fea-5f2c-4946-9097-1de27ea0940f,Murdoch University,fees,24,24,24,2,24,10,0,0
+c5c5d225-3d4c-4e41-8275-78eddd261073,Deakin University (Deakin),intakes,19,23,23,0,22,5,1,0
+ac672bf2-086b-4d9f-8aa6-6f3057f58a51,"Australian College of Applied Professions, ACAP University College",fees,,21,21,0,21,2,0,0
+bac82321-ded7-4e10-a71d-b18f3ae4d1c7,Victoria University,fees,,21,21,0,18,11,0,0
+e55396d2-869a-46ef-9d17-841c7eab1313,The University of Queensland,fees,20,21,21,0,17,5,1,0
+1822b40a-8b13-44dc-8c37-106ae31bb447,"The University of Newcastle (UoN), The University of Newcastle Language Centre, Sydney",fees,49,20,20,1,20,14,0,0
+fd815678-46ec-49f1-bcc4-ac9b5880d76c,Avondale University,fees,,20,20,0,2,0,0,0
+62e61a02-9fcb-4c5e-bb11-1c43bed6eee6,University of Wollongong,intakes,27,19,19,0,4,0,15,0
+982fb12f-41ed-4358-9d1b-d7422b3089dd,Curtin University,fees,28,19,19,0,19,0,0,0
+dce54a01-39c1-4bdf-877d-b67da3afc81e,The University of Notre Dame Australia,intakes,,19,19,0,0,0,17,0
+9cc8ef21-52ec-4c18-849a-598ba1072459,Federation University Australia,fees,25,16,16,1,16,12,0,0
+f4ed3151-b81e-46d9-8a6c-d7e302ab63ae,University of Divinity,intakes,,16,16,0,0,0,16,0
+1719c3ba-1ddf-483e-935e-c750124ba99c,Western Sydney University,fees,,15,14,0,13,0,1,0
+1719c3ba-1ddf-483e-935e-c750124ba99c,Western Sydney University,intakes,31,15,13,0,8,5,5,0
+04cb74c1-7e5a-41ce-9e43-fe89c9e662ab,The Australian College of Physical Education,fees,,14,14,0,0,0,14,0
+1822b40a-8b13-44dc-8c37-106ae31bb447,"The University of Newcastle (UoN), The University of Newcastle Language Centre, Sydney",intakes,31,14,13,0,13,11,0,0
+f30cd2cd-01fc-458e-a061-b7aa5faa8a00,Southern Cross University,fees,23,14,14,0,5,1,0,0
+0a42da16-8df1-4439-a929-4dfdd04b6d83,Flinders University,fees,,12,11,0,12,1,0,0
+5343e13b-1793-46f2-9e75-764e23204972,"Nan Tien Institute, NTI English Language Centre, NTI Business",intakes,,10,10,0,0,0,10,0
+f34fae5e-b5b9-4c82-a6ca-44bf0803020e,Charles Sturt University,intakes,11,10,10,0,4,2,2,0
+0f5373c8-d724-4303-9267-739530a5ce53,Victoria University (Sydney and Brisbane),intakes,15,9,9,0,9,7,0,0
+42ea5eb7-d243-4e4d-a780-22858a090377,University of the Sunshine Coast,fees,26,9,9,0,2,0,1,0
+719403bc-6957-4d21-af69-2b3b102df578,University of Tasmania (UTas),fees,18,9,9,0,6,4,2,0
+ec5e44d4-33c9-4d0f-89b1-02fce066d591,National Institute of Dramatic Art,fees,,9,9,0,9,0,0,0
+fa0e0d13-838a-42ff-b6a3-9cea84bd80b2,University of New England,fees,,8,8,0,8,2,0,0
+2c4f515c-c146-4e90-ba8a-294130aa1f40,Queensland University of Technology,intakes,13,7,7,0,4,3,0,0
+62e61a02-9fcb-4c5e-bb11-1c43bed6eee6,University of Wollongong,fees,26,7,7,0,7,7,0,0
+4f86e09a-557c-4544-a0a3-3eb5dc8468a9,La Trobe University,fees,16,6,6,4,6,6,0,0
+543b87b8-f0dd-4bc7-80d6-76252cfaabec,Monash University,fees,26,6,6,1,5,4,0,0
+8e1adb6c-e069-43db-9584-bd054255e702,RMIT University (RMIT),fees,20,6,6,1,3,0,2,0
+c5c5d225-3d4c-4e41-8275-78eddd261073,Deakin University (Deakin),fees,17,6,6,0,3,3,2,0
+de2201a1-69ee-40ff-b6aa-0e54e535e6c0,Adelaide University,intakes,19,6,6,0,6,6,0,0
+fa0e0d13-838a-42ff-b6a3-9cea84bd80b2,University of New England,intakes,20,6,5,0,4,3,1,0
+2c4f515c-c146-4e90-ba8a-294130aa1f40,Queensland University of Technology,fees,13,5,5,0,5,1,0,0
+a2a42020-d3ed-495d-8bb6-7418253260af,Moore College,fees,,5,5,0,5,0,0,0
+bf68c5a3-77c4-4ab8-8c84-6d99e435b1f5,TAFE Queensland,intakes,,5,5,0,0,0,5,0
+f34fae5e-b5b9-4c82-a6ca-44bf0803020e,Charles Sturt University,fees,,5,5,0,5,4,0,0
+f9f630ea-f6ca-43d9-85a2-571dec0255e2,TAFE South Australia,intakes,,5,5,0,0,0,5,0
+030992c3-72c6-452d-8a3b-10ceb0fd77f2,Australian Catholic University,fees,,4,4,0,2,2,0,0
+14638c17-8783-4f6d-9f6d-7b65e576db85,The Australian Institute of Music,fees,,4,4,0,0,0,4,0
+36086f5e-9fe0-4878-aa40-1897a7d8cb24,Griffith University,fees,15,4,4,0,4,4,0,0
+4061c7cc-c3aa-4492-a2f8-638e46a6071f,Eynesbury College/Eynesbury Institute of Business and Technology/Eynesbury College Academy of English/Eynesbury/Eynesbury International,intakes,,4,4,0,0,0,4,0
+6f5cb7f7-7c70-4c06-970f-f368c3a786e2,Charles Darwin University,fees,11,4,4,0,4,0,0,0
+1b8db821-3b4c-4c17-a7d7-6819923352d6,"Murdoch College, The University of Adelaide College, Kaplan International College Adelaide",intakes,,3,3,0,0,0,3,0
+2c4d14af-22a8-42a2-a3d2-526816dbfc0e,Stanley College,fees,,3,3,0,2,0,1,0
+391ed8c7-bd08-4184-a8ec-7ee7d2f1ac2a,Canberra College of Management and Technology,intakes,,3,3,0,0,0,3,0
+42ea5eb7-d243-4e4d-a780-22858a090377,University of the Sunshine Coast,intakes,26,3,3,0,2,1,0,0
+551383f9-7732-4588-a843-dd2b97c13f6f,University of Southern Queensland,fees,9,3,3,1,3,1,0,0
+96434a17-d061-4b78-ac4a-dd1335067476,National Art School,intakes,,3,3,0,0,0,3,0
+f9f630ea-f6ca-43d9-85a2-571dec0255e2,TAFE South Australia,fees,,3,3,0,0,0,3,0
+0c01d0ca-c242-4bd5-80eb-e4631ad57668,Matthew Flinders Anglican College,intakes,,2,2,0,0,0,2,0
+188103a5-1aba-4f99-bd3e-0416659086d3,Macquarie University,official_link,,2,1,0,1,0,1,0
+435ca964-67a5-483c-bc8f-9d5ab059c0c2,"International College of Management, Sydney; Aspire English; Aspire Institute; International Sport College of Australia",intakes,,2,2,0,0,0,2,0
+719403bc-6957-4d21-af69-2b3b102df578,University of Tasmania (UTas),intakes,18,2,2,0,2,1,0,0
+b508bd1f-bdef-48ad-b93c-760550b9ee74,The Australian Ballet School,intakes,,2,2,0,0,0,2,0
+d090e283-9894-49ce-baf3-e9d47f80e468,Deakin College,intakes,,2,2,0,0,0,2,0
+e55396d2-869a-46ef-9d17-841c7eab1313,The University of Queensland,intakes,20,2,2,0,0,0,2,0
+f86e16aa-60b6-44af-ae20-7ff72bdb80bd,Education Queensland International,intakes,,2,2,0,0,0,2,0
+fbe38fea-5f2c-4946-9097-1de27ea0940f,Murdoch University,intakes,24,2,2,0,0,0,2,0
+01700064-3eba-49c1-9b85-dc38dfa6526c,Gilson College,intakes,,1,1,0,0,0,1,0
+0e1532b8-de30-4761-87fe-460684608633,University of Canberra,intakes,13,1,1,0,1,0,0,0
+141c895b-9fd5-4c10-9427-bf457593de37,SAE University College,fees,,1,1,0,1,0,0,0
+14638c17-8783-4f6d-9f6d-7b65e576db85,The Australian Institute of Music,intakes,,1,1,0,0,0,1,0
+2c4f515c-c146-4e90-ba8a-294130aa1f40,Queensland University of Technology,official_link,,1,0,0,0,0,0,0
+4d6daad6-d58d-43b3-ad22-9a5571aa4048,UQ College Limited,fees,6,1,1,0,1,0,0,0
+68022bdf-43e8-44b3-ac14-e9eed9f71e83,The University of Sydney,official_link,,1,0,0,0,0,0,0
+9cc8ef21-52ec-4c18-849a-598ba1072459,Federation University Australia,official_link,,1,1,0,0,0,1,0
+de6d32b0-f91b-4dd0-a3da-a542f1aba5f2,The University of Melbourne (UniMelb),fees,30,1,1,0,1,1,0,0

@@ -1,0 +1,6 @@
+code,provider,protected,pending,stored,bound_url,eid,sha,outcome,held_reasons,reader_build,primary_code,intl_view,rules_sha,settings_sha256,job_id
+0100160,The University of Sydney,false,false,false,,,,,,,,,,,
+021498F,Macquarie University,false,false,true,https://www.mq.edu.au/study/find-a-course/courses/bachelor-of-psychology/?a=1165757,0242ca86-36bc-46dc-acff-fb1282725f70,274db4003412e6c39a32432bef59b311c6a38fb44de3ba0795adf2ec4ff4aff4,,,904a50366d00,,true,4af9f20e0720461798c6ccae0d76dc1fbee026d25359c4a4d201ef51e1ee6779,527fae8d81611befc0557f559f3dbe51295e99e94a1ae92df16adb6dbdfd8a7e,d510bf40-91cb-4a1b-873d-b24544bdd337
+056390G,Queensland University of Technology,false,false,false,,,,,,,,,,,
+092682G,Macquarie University,false,false,false,,,,held,"[""IDENTITY_UNPROVED""]",,,,,,
+104808F,Federation University Australia,false,false,true,https://www.federation.edu.au/courses/dcx9-master-of-data-science/,a6cf901a-1842-497c-b9ba-25d3004bf470,ba0617e1257af180299304809ea42c7535343f123fef42db1c69ecd52688a2d7,,,d1e088d9900c,118376K,true,,0948ad894eacd3e1774510df04e1b9e4a89b93f73c9a8850f5eb16bb39a406dd,a59ba892-8818-4914-b02f-d19e34da749a
