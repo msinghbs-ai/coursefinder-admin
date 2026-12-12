@@ -5,6 +5,8 @@ Assignment: Find recoverable AU fields, account for Firecrawl input and output, 
 
 # AU reader qualification and bulk admission · 12 December 2026
 
+**[UNSW correction and review for Claude](UNSW-review.md)** · The previous English patch is withdrawn. Use this handover for UNSW. It covers 667 courses, six held English observations and 42 awards.
+
 **[UNSW Bachelor of Arts · request, saved HTML and reader trace](UNSW-001916C.md)** — four historical scrapes, the 25-second comparison and the missing 2027 fee evidence.
 
 ## Do the saved pages contain the missing values?
