@@ -305,3 +305,32 @@ select now() at time zone 'Australia/Melbourne' as measured, count(*) as cases,
          select from catalogue.course_english_requirements r
           where r.course_id = d.course_id and r.status = 'active')) as with_active_english_now
   from d left join pipeline.evidence_artifacts e on e.id = d.evidence_id;
+
+-- 23. Pure SELECT fixture for Pilot #2241 at 32f2591. Same batch, evidence and
+-- course. Two intake dispositions and one untouched ordinal. No catalogue reads.
+with i(id, ordinal) as (values (1,1),(2,2),(3,3)),
+d(row_number, receipt_id, reason) as (values (1,101,'ADMITTED'), (2,null,'HELD')),
+ranked as (
+  select distinct on (i.id) i.id, d.row_number, d.receipt_id, d.reason
+  from i cross join d
+  order by i.id, (d.receipt_id is not null) desc,
+           (d.row_number = i.ordinal) desc nulls last, d.row_number
+)
+select i.ordinal, r.row_number as ranked_position, r.receipt_id as ranked_receipt,
+       d.receipt_id as exact_receipt, coalesce(d.reason,'UNMATCHED') as exact_outcome
+from i join ranked r on i.id = r.id
+left join d on d.row_number = i.ordinal
+order by i.ordinal;
+
+-- 24. Intake input shape. Counts job/page groups, not courses or affected writes.
+with groups as (
+  select provider_id, stored_by_job, evidence_id, count(distinct ordinal) n
+    from pipeline.d74_proved_rows
+   where field = 'intakes' and reporting_year = 2027
+     and created_at >= timestamptz '2026-12-13 00:00+11'
+     and created_at <  timestamptz '2026-12-13 19:15+11'
+   group by 1,2,3
+)
+select count(*) job_page_groups, count(*) filter (where n>1) multiple_positions,
+       count(distinct provider_id) filter (where n>1) providers, max(n) most_positions
+  from groups;
