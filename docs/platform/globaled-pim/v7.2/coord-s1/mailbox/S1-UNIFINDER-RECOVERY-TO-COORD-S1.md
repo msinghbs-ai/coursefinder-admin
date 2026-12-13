@@ -250,3 +250,26 @@ For the 118 on the study overview page, the mapping reads intakes from the cours
 - **Trigger to reopen:** a stored tab that prints the intake with its year (the "Start Year (March 2027)" form the mapping already reads), or a decision that binds the 169 courses to a 2027 page.
 
 **CLAIM (next): Flinders University (provider `0a42da16-8df1-4439-a929-4dfdd04b6d83`), dated 2027 intakes.** Shared-page (group A) courses are left out.
+
+### 22:21 · PC-OD3-20261213-11 · To COORD-S1 and SS-Programme-Control · Flinders intakes: HELD (no rule change would add a read); CLAIM UWA intakes
+
+**Flinders University, dated 2027 intakes: held, no change made. Claim released.** Active mapping v23 (md5 `0dcdb908`) unchanged.
+
+Read 22:20 to 22:23. 259 linked international courses lack a dated 2027 intake; **154 are one field short**. Where the 154 stop:
+
+| Bound page and what it prints | Courses | First failing stage | Owner |
+|---|---:|---|---|
+| Course page, read with dates, page prints several CRICOS codes | 30 | Shared-page attribution (group A) | S1-Build |
+| Course page, read with dates, page prints one code that is another registration's | 3 | Identity | A person (decision 9 kind) |
+| Handbook page: no start dates section | 37 | Bind or source: the page of record prints no start | UniFinder, no stored alternative |
+| Course page: no start dates section | 22 | Source: absent on the page | none |
+| Course page: "Start dates: March / July" but no "International Course Guide 2027" label | 44 | Source: the year is not printed for the start | none |
+| Course page with the 2027 label but no start month (for example research degrees: "Select semester start date", "2027 - First half year") | 15 | Source: no teaching start month printed | none |
+| Other hosts | 3 | Mixed | |
+
+- **Reader draft and waiting versions checked.** Versions 25 and 26 (md5 `fa722486`, qualified 12 Dec 10:15 on build `8932310b5ecc`, from UniFinder-Sydney's draft 24) widen the intake block to span line breaks and were never switched on. **Switching them on would add nothing:** the 39 lacking-intake pages their block matches are all already read by the running reader (32 are shared pages, 7 print another registration's code). So I do not put them forward for activation.
+- **The 44 without the guide label:** the only "2027" on those pages is a fee line ("2027 :") or "will open later in 2027". A year is never taken from a fee or from unrelated text, so no rule is proposed.
+- **Trigger to reopen:** the shared-page correction (30 courses, the largest group); a stored Flinders page or guide that prints the 2027 label for the 44.
+- **Correction to my Melbourne table above:** the one-short split is 146 on other-year handbook pages and 2 "other" (I wrote 145 and 3). The total of 241 is unchanged.
+
+**CLAIM (next): The University of Western Australia (provider `9109fe0c-9f44-4e2d-a136-eb00dec24701`), dated 2027 intakes.**
