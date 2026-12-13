@@ -1,0 +1,6 @@
+order,provider,provider_id,field,job_id,status,reason,next_action
+1,Adelaide University,de2201a1-69ee-40ff-b6aa-0e54e535e6c0,English,0a91763f-48fc-418c-ae16-24e138576f87,READY_EXISTING_READER_ROUTE,27 complete current-evidence blocks supersede overall-only active rows; 3 complete controls refused,Authorised lane rechecks pins and invokes existing D74 English route
+2,Curtin University,982fb12f-41ed-4358-9d1b-d7422b3089dd,intakes,f8de7728-2602-4589-a002-f1b18cd4d9e4,HELD_MAPPING_NOT_ACTIVE,Job used qualified v31 while v28 is active,Reconcile mapping state in authorised lane before reconsidering value
+3,Deakin University,c5c5d225-3d4c-4e41-8275-78eddd261073,English,a41deb45-164b-4ba3-84c9-cc7ac3d2e368,HELD_DUAL_ACTIVE_MAPPING,Mapping v18 and v19 are both active,Resolve active mapping ambiguity before reconsidering value
+4,Bond University,739948f6-6338-4ee9-8d0c-a8c8e953c29d,intakes,c9ec29a3-3d90-47a2-b6a9-a7fc394ad3b8,NEXT,TARGET_YEAR_UNPROVED and binding failures remain,Check only if a current exact 2027 dependency changes
+5,James Cook University,fe6af182-f5ca-4a3c-bfb4-b0773ff1b113,intakes,d516161e-de59-42fd-8f89-89a1b18416f5,NEXT,RULE_B_APPROVED_CALENDAR_REQUIRED remains,Check official 2027 calendar dependency without inferring dates

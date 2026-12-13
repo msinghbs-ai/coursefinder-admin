@@ -1,0 +1,92 @@
+{
+  "batch": "16",
+  "target_edition": 2027,
+  "review_branch_baseline": "40c9ee00aac7eb9f3c9eeffb11ee0f5aefc18d8c",
+  "pilot_contract": {
+    "commit": "d9a35920ff1466c3ad179665cfe750a2d089dce0",
+    "rule0_blob": "651165885680c13c0042b337d9e115d9319139df",
+    "fields_reader_build": "8932310b5ecc",
+    "english_proofs_v2_definition_md5": "ecc24b969e5624a35db68ccb46c98c9c",
+    "english_batch_v1_definition_md5": "0c0ea778d018b9e3215236dea845739f",
+    "rules_sha_v1_definition_md5": "6f7d91fc951d932c300eb3707b1f946c",
+    "reader_rule_set_v1_definition_md5": "66c2fd7bbcc48be983441d09d3093bd2"
+  },
+  "live_deltas": [],
+  "review_deltas": [],
+  "ready_existing_reader_routes": [
+    {
+      "provider": {
+        "id": "de2201a1-69ee-40ff-b6aa-0e54e535e6c0",
+        "name": "Adelaide University",
+        "type": "university"
+      },
+      "field": "english",
+      "job_id": "0a91763f-48fc-418c-ae16-24e138576f87",
+      "reader_build": "8932310b5ecc",
+      "manifest_settings_sha256": "47306a3b0a9c1def12efe08db8f951f9330c2e135fd36ed4914ed42eb26ea258",
+      "result_settings_sha256": "bc6802b988b169df0fe3be01c26beeaf8d79aee447e97235c12f46f94adcf31f",
+      "active_mapping": {
+        "version": 19,
+        "sha256": "1db588e5b562524f8d7a23c8a2d4ce9546a578aedb7f37fe8fa12dbc69e7a0a2"
+      },
+      "active_rules_sha256": "313af6ae46c3ffde2198be0a2c96d30df8f808f1240050ee20077bd388e7f866",
+      "proof": {
+        "row_supersedes": 27,
+        "field_already_filled_controls": 3,
+        "candidate_overall_distribution": {"6.5": 21, "7.0": 5, "8.0": 1},
+        "candidate_component_blocks_complete": 27,
+        "current_component_blocks_empty": 27
+      },
+      "guardrails": {
+        "active_cricos_registrations": 27,
+        "manual_locks": 0,
+        "open_locked_updates": 0,
+        "open_layer4_items": 0,
+        "same_job_english_receipts": 0
+      },
+      "service_contract": {
+        "function": "security.d74_english_batch_v1",
+        "arguments": {
+          "p_provider": "de2201a1-69ee-40ff-b6aa-0e54e535e6c0",
+          "p_job": "0a91763f-48fc-418c-ae16-24e138576f87",
+          "p_year": 2027,
+          "p_limit": 27
+        },
+        "invoked": false,
+        "activation_lane": "authorised integration lane only"
+      },
+      "decision": "READY_EXISTING_READER_ROUTE",
+      "instruction": "Recheck exact pins, hashes, registrations, protections and receipts, then use the existing governed D74 English writer. Do not add a provider default or broaden any score."
+    }
+  ],
+  "holds": [
+    {
+      "provider": "Curtin University",
+      "provider_id": "982fb12f-41ed-4358-9d1b-d7422b3089dd",
+      "field": "intakes",
+      "job_id": "f8de7728-2602-4589-a002-f1b18cd4d9e4",
+      "evidence_id": "7ab30871-2113-4c85-a7ec-9494913c4eca",
+      "evidence_sha256": "298fb9a4bf766e6a46e17658ce1adeb979af421d52a649a10cd763524a786940",
+      "job_mapping": {"version": 31, "state": "qualified", "sha256": "643b2260474afe97a4ed4570969afba97fdbbeccb3f81470f7097cca8a5566ea"},
+      "current_mapping": {"version": 28, "state": "active", "sha256": "3bc0af0b56918b7a76f46c18d94b07447f69b0d9f96e62b1d3d413ae38db1aac"},
+      "active_rules_sha256": "5a6beb06adfca2bec1ff75a455d8e105c12128bf3d270f96131692a7bdba0cac",
+      "decision": "HELD_MAPPING_NOT_ACTIVE"
+    },
+    {
+      "provider": "Deakin University",
+      "provider_id": "c5c5d225-3d4c-4e41-8275-78eddd261073",
+      "field": "english",
+      "job_id": "a41deb45-164b-4ba3-84c9-cc7ac3d2e368",
+      "evidence_id": "3440e7b1-367f-43ae-846c-dfa97ec0da8e",
+      "evidence_sha256": "71b46af1c113bbc5e4d143c9fc04b27e6479873e0f5dbfd0e3585701520b4721",
+      "active_mappings": [
+        {"version": 18, "sha256": "0cc5cc1a6f6e8f22275fecac16984246621306fe9ca49e01b33bf80e1e026950"},
+        {"version": 19, "sha256": "ed6217cbb152c3cd78b97a27941ba5a223e5db9b9d5324fcbce4c2e2bc22da28"}
+      ],
+      "active_rules_sha256": "fe464061a2ecca702e324a6aedcb42477995f2cc8789f2850f30f43fb2c27020",
+      "decision": "HELD_DUAL_ACTIVE_MAPPING"
+    }
+  ],
+  "new_admissions": 0
+}
+
