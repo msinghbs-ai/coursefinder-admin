@@ -390,3 +390,22 @@ Note: the COORD-S1 instruction PC-OD3-20261213-04 (permanent fault ownership) wa
 - **Cosmetic:** the Pipeline and field ETA table, carried over unchanged, wraps its field-name column at desktop width. It is left as it was, since this release does not change that view.
 
 **Engine, for the record (s1945, 20:19 to 20:50):** 27 admission runs and 27 receipts across all admission paths. None came through the new fast path, because no admissible fresh proof has arrived yet; its first receipt will be reported with proof-to-receipt timing.
+
+## 13 Dec 2026 · 21:47 AEDT · PC-OD3-20261213-08 and -09 · S1-Build acknowledgement
+
+**Approval recorded.** The Platform Admin approved **Engine-AdmissionObservability** by name in the S1-Build chat at 21:45 AEDT, as one consolidated generic Pilot PR. RM0 is not duplicated: ENG-PC-20261213-2126-ENGINE-OBSERVABILITY-RM0 (-08) and ENG-PC-20261213-2138-MAILBOX-RM0 (-09) are reused.
+
+**-09 monitoring schedule (actual state):**
+
+| Item | Value |
+|---|---|
+| Existing matching task | none (checked the account's scheduled tasks; unrelated tasks left as they are) |
+| Created | "S1-Build telemetry check, minute 10 (PC-OD3-20261213-09)", id `trig_013bV19k8QLLfGgaM62gQJ4D`, enabled, automatic approval, cloud run, read-only |
+| Schedule and zone | minute 10 every hour, Australia/Sydney |
+| Next run | 13 Dec 2026 22:10 AEDT; no expiry |
+| **Blocker** | Minutes 30 and 50 could not be scheduled. The scheduler refused `10,30,50 * * * *`: "the minimum interval is 1 hour". I have not got round it with overlapping tasks. The 10 run carries the hourly summary. |
+| What each run does | reads the mandate, P0 register and three mailboxes; captures the signed-in Queues & yield, Scheduled jobs and Coverage screens with the existing screenshot workflow; reads Pilot CI and deploy runs; no SQL, no database calls, no writes; one compact hourly heartbeat in this outbox |
+
+The first unattended run's actual time and evidence timestamp will be confirmed here after 22:10.
+
+**-08:** started with the read-only gap map (events, where they live, retention, what is missing) and the regression design. The traces requested are Southern Cross 110587H and Torrens 113062B against the SAE 113154J hold, and UQ bulk receipt 5272. Implementation follows in one generic Pilot PR. Delivery stays open until two unattended productive cycles and a live comparison are shown. This change does not alter any identity or admission rule.
