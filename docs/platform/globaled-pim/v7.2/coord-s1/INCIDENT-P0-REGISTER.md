@@ -10,7 +10,7 @@
 
 **Status: OPEN.** It does not close on green scheduler ticks alone (see Acceptance).
 
-Last updated: **13 Dec 17:45 AEDT** (read live, read-only; exception checkpoint). Every figure below carries its reading time; older summary rows were re-measured or removed at 16:09 to 16:12.
+Last updated: **13 Dec 18:05 AEDT** (read live, read-only; hourly checkpoint). Every figure below carries its reading time; older summary rows were re-measured or removed at 16:09 to 16:12.
 
 ## Fixed facts
 
@@ -63,28 +63,27 @@ Oldest deferred work at 16:12: `course-field-readiness` (due 15:45), `course-com
 
 ## Hourly control table, 53 providers (12,065 eligible courses)
 
-Baseline 12:27 (where not measured then, the first measurement is named). Previous 16:03. **Current 17:03** (catalogue) and 17:01 to 17:03 (processing, last 60 minutes). Net only: gross additions and losses are **unknown** (no per-hour history); admissions are counted from D74 and bulk receipts.
+Baseline 12:27 (where not measured then, the first measurement is named). Previous 17:03. **Current 18:03** (catalogue) and the 60 minutes to 18:03 (processing). Net only: gross additions and losses are **unknown** (no per-hour history); admissions are counted from receipts; withdrawals since the pause: 0.
 
-| Metric | Baseline | Previous (16:03) | Current (17:03) | Net gain | Remaining | Owner | Blocker | Next action |
+| Metric | Baseline | Previous (17:03) | Current (18:03) | Net gain | Remaining | Owner | Blocker | Next action |
 |---|---:|---:|---:|---:|---:|---|---|---|
-| Official links | 9,094 (13:05) | 9,094 | 9,094 | 0 | 2,971 | S1-Build (OD3-L) | Course binding | Five final link gaps, then the 2,971 |
-| International 2027 fees | 6,207 (13:05) | 6,209 | 6,209 | 0 | 5,856 | S1-Build (OD3-F) | Reader rules; binding | Curtin and Monash conflicts; Sydney refinds |
-| Dated 2027 intakes | 6,411 (13:05) | 6,411 | 6,411 | 0 | 5,654 | S1-Build (OD3-I) | **Intake pick 24 s vs 15 s tick** (found 16:40); calendars (decision 1) | Engine-AdmitWhatIsMissing (#2240); decision 1 |
-| Distinct missing-to-present course-fields admitted in the hour | | 0 | **0** | 0 | | S1-Build | as above | |
-| D74 writes in the hour (any provider) | | | 3 rows `ADMITTED`: 2 fee supersedes (QUT flip at 16:28) and 1 intake supersede; no new OD3 field | | | | | |
-| Newly complete courses / regressions | | 0 / unknown | 0 / unknown | 0 | | | | |
-| **Net complete (all three)** | 4,853 | 4,855 | **4,855** | **0** (none since 13:18) | 7,210 | S1-Build | | |
-| … universities / colleges | 4,824 / 29 | 4,826 / 29 | 4,826 / 29 | 0 | | | | |
-| One / two / three missing | 2,777 / 1,599 / 2,836 | 2,775 / 1,599 / 2,836 | 2,775 / 1,599 / 2,836 | 0 | | | | |
-| One-gap buckets (corrected query) | | | ready 0 · verify 98 · schedule or calendar 1,365 · configuration 802 · acquisition 259 · absence 250 · binding 1 | | 2,775 | S1-Build | Binding | Own-page binding |
-| **Already-filled share** (target below 20%, refreshes protected) | | D74 55% · bulk 68% same | **D74 52%** (1,173 of 2,255 rows) · **bulk 3%** same (2 of 70; 68 held) | −3 pts D74 | | S1-Build | Selection order | #2240 missing-field first |
-| Capture yield and spend (last hour) | | 277 captures, 219 credits, 0 OD3 | 115 captures, 89 credits, **0 OD3 admissions**; Firecrawl 7,688 today; AI US$0 | | | COORD-S1 | | Stored reuse first |
-| Projection / Website v3 / Zoho v3 | 4,820 (13:50) | 4,820 / – / – | 4,820 / **last two completions (UniSC 084896D, CSU 117609F) checked 17:33 by database function: link and intakes shown, main tuition is the regulatory total, not the admitted provider 2027 fee, on both Website v3 and Zoho v3 → consumer-visible 0 of 2** (decision 5) / same | 0 | 35 projection gaps | S1-Build | | HTTP on first newly complete course |
-| C23 committed / passed / failed | 0 | 763 / 469 / 294 | **765 / 472 / 293**; never checked 0; aged out 53; **6,201 batch evaluations in the hour** (retries of unchanged failures) | +2 | 293 to re-evaluate | S1-Build | Accuracy and back-off in #2240 | Release #2240 |
-| Scheduler | | 95.7 s avg (hour) | hour 16:00 to 17:00: 38 runs, 1 failed (**16:49 `d74-verified-fees-english`**); last 15: avg **95.4 s**, p95 **116.3 s**; timeouts since pause **18**; longest streak **44** (15:41 to 16:47; corrected from 43); current **5** | | | S1-Build | Two overrunning targets | Bounding in #2240 |
-| Stalled claims / oldest deferred | | 34 | **0** / `layer2-onboarding-snapshot` due 15:53, `mapping-requalify-reads` 16:07, `d74-official-links` 16:44 | −34 | | S1-Build | | |
-| Queues page_moved / calendar / mapping | 499 / 45 / 64 | 513 / 44 / 64 | 517 / 44 / 64 | +4 / 0 / 0 | | Platform Admin | Decisions 1 to 3 | |
-| **Engine-AdmitWhatIsMissing** | | design | **Pilot #2240 opened 16:56** (head `6dd83e8b`, labels live-dry-run and automerge; test shards running at 17:02) | | | S1-Build | CI and live dry run | Merge, deploy, read-back, first-cycle measures |
+| Official links | 9,094 (13:05) | 9,094 | 9,094 | 0 | 2,971 | S1-Build | Binding | 108 course URL re-points this hour did not change the eligible-link count |
+| International 2027 fees | 6,207 (13:05) | 6,209 | **6,220** | **+11** | 5,845 | S1-Build | | **Macquarie 11 annual 2027 fees, 17:53, receipts 230028 to 230038** (099606G A$43,300; 099515K A$48,600; 0100923 A$46,300; 099538C A$50,200; 099558K A$48,300; 099520B A$49,200; 0100920 A$49,200; 099601A A$46,300; 099530M A$46,300; 099516J A$49,200; 099521A A$49,200) |
+| Dated 2027 intakes (courses) | 6,411 (13:05) | 6,411 | **6,412** | **+1** | 5,653 | S1-Build | Intake proofs on own pages are few; calendars (decision 1) | **Flinders 107691A, 17:34, receipts 229803 and 229804** (Semester 1 1 Mar 2027; Semester 2 26 Jul 2027) |
+| Distinct missing-to-present course-fields admitted in the hour | | 0 | **12** (fees 11, intakes 1 course) | +12 | | S1-Build | | |
+| **Newly complete courses / regressions** | | 0 / 0 withdrawals | **12 / 0** (Macquarie 11, Flinders 1) | +12 | | | | |
+| **Net complete (all three)** | 4,853 | 4,855 | **4,867** | **+12** (first gain since 13:18) | 7,198 | S1-Build | | |
+| … universities / colleges | 4,824 / 29 | 4,826 / 29 | 4,838 / 29 | +12 / 0 | | | | |
+| One / two / three missing | 2,777 / 1,599 / 2,836 | 2,775 / 1,599 / 2,836 | 2,763 / 1,599 / 2,836 | −12 / 0 / 0 | | | | |
+| **Consumers for the 12 newly complete** (database functions, not HTTP) | | | **Projection all three: 12 of 12.** Website v3 and Zoho v3: Flinders 107691A and Macquarie 099606G, 099538C, 0100920 checked: main tuition `provider_current` 2027 annual (A$46,400; A$43,300; A$50,200; A$49,200) on both; two 2027 intakes with known dates; official URL present. **4 of 4 sampled** | | 8 Macquarie not sampled | COORD-S1 | HTTP not reachable from COORD-S1 or S1-Build | Platform Admin HTTP spot check if wanted |
+| Projection shows all three | 4,820 (13:50) | 4,820 | **4,832** | +12 | 35 gaps (unchanged) | S1-Build | D42 gates (decision 5) | |
+| **Already-filled share** (target below 20%) | | D74 52% | **D74 52%** (1,786 of 3,448 rows; 263 rows `ADMITTED` across all fields and providers); bulk 85% same (302 of 356; 52 held) | 0 | | S1-Build | `d74.rejudge_unchanged_after_hours` 3 | **Decision 7** |
+| Capture yield and spend (last hour) | | 115 captures, 89 credits | 92 captures, 32 credits; Firecrawl 7,720 today; AI US$0. The 12 admissions came from stored evidence, not this hour's captures | | | COORD-S1 | | |
+| C23 passed / superseded and failed | 0 | 725 / 40 | **735 of 775 pass**; 40 superseded or failed (26 superseded, 14 failed at 17:18) | +10 passed | | S1-Build | | |
+| Scheduler | | 38 runs, 1 failed, avg 94.4 s | **38 runs, 0 failed (17:00 to 18:00), average 94.6 s**; last 15 avg 98.1 s, p95 118.4 s; timeouts since pause 18; **streak 43** (since 16:49) | | | S1-Build | 60 s average not met | Decision 4 only if needed after decision 7 |
+| `data-delivery` | | | 4 succeeded, 33 deferred in the hour; screen snapshot age about the gap between runs (10 to 20 min, S1-Build 17:48) | | | S1-Build | Protected lane A capacity | |
+| Stalled claims / oldest deferred | | 0 | **15** (interrupted, draining) / `d74-official-links` due 17:44, `d74-verified-deadline-duration` 17:45, `course-field-readiness` 17:45 | +15 | | S1-Build | | |
+| Queues page_moved / calendar / mapping | 499 / 45 / 64 | 517 / 44 / 64 | 517 / 44 / 64 | 0 | | Platform Admin | Decisions 1 to 3 | |
 
 **One-gap cohorts, corrected 16:40 (PC-OD3-20261213-02).** `2026-12-13/OD3-ONE-FIELD-COHORTS.sql` now puts a reading in bucket 1 only when its page prints exactly one CRICOS code equal to the course's own and no ledger outcome exists yet; a reading from any other page is bucket 7 (binding). Earlier bucket 1 figures (118 at 13:05 and 15:56) were page overlaps and are withdrawn.
 
@@ -155,6 +154,7 @@ For all six, the catalogue holds a provider fee, but the search projection shows
 | 5 | **D42 source gates** for 562e80c1-1801-4f7b-9463-ab619055e768 (CSU, csu_intl_2027_oncampus) and 76de61b3-59ac-4b8f-9c54-02a21298ec83 (UniSC, usc_intl_2027), then republish CSU 117609F, 0101014, 109133D and UniSC 084896D | S1-Build's insert was refused by its permission check (not retried) | Platform Admin's session |
 | 6 | **Holds and blocking rows:** (a) Curtin 074652G, 018030B, 014167F, 107665C each hold an `unverified` 2027 fee row with basis `total` that blocks the proven annual row (the page says "Indicative year 1 fee"), and Monash 121128M likewise (its new quote lacks the amount, so it stays held anyway): a person's decision (Layer 4 or a data correction) is needed, not configuration (S1-Build 17:03). (b) UQ College 110742B and 110743A total fees stay held (a total is never an annual amount); **QUT 096577J and 096565B** shared CRICOS across single and double degrees: keep disputed values held for Layer 4 (Back Burner), no last-read-wins changes | Active QUT values are now the single-degree amounts (A$41,600, A$42,800, since about 16:28; fifth switch). **S1-Build 16:40: no configuration route can stop D74 superseding these two; only the Platform Admin can hold them (a manual lock or a Layer 4 decision)** | Platform Admin: apply the QUT hold (manual lock or Layer 4); confirm UQ College |
 | 7 | **Re-judge interval for unchanged D74 rows:** `d74.rejudge_unchanged_after_hours` 3 → 24 (or another value), with a reason. **Measured:** since #2240 went live, 66% of D74 judged rows (869 of 1,317) were already filled; 382 of 383 fee rows had been judged filled within the previous 72 hours. **Trade-off:** the Platform Admin set 3 on 10 Dec 19:25 so that refused rows whose cause was fixed are re-judged within 3 hours; but the setting applies only when every judged input is unchanged (document, quote, course rows, links, reader rules, mapping version, band settings, calendar decision), so a real fix changes the inputs and is judged anyway. **COORD-S1 recommends 24.** Not changed by any lane | Settings › Pipeline settings (D74) |
+| 8 | **La Trobe international view (S1-Build, verbatim):** "La Trobe prints its international view statement only near the end of its rendered course pages, outside the reader's maximum view window, and its declared data-address view cannot be built by the capture cycle; decide whether to approve a generic engine change (a marker anywhere on a page bound to an international view address, or a buildable data-address step), or leave these held." Affects La Trobe 062549E, 069561G and 110457G now (held `INTERNATIONAL_VIEW_UNPROVED`) and any university with the same layout | S1-Build's chat, by name, if approved |
 
 **Tracked:** `Engine-AdmitWhatIsMissing` named approval was given in S1-Build's chat and recorded by S1-Build at 16:06 (admin #2000). Not asked again.
 
@@ -260,3 +260,6 @@ These were open on the 12 Dec register (now [`2026-12-12/WAVE-REGISTER.md`](2026
 - 17:32 · COORD-S1: already-filled 66% (869 of 1,317) since release; `data-delivery` 1 success in 14 ticks; stalled claims 36 draining; decision 7 added (re-judge interval 3 → 24, recommended). No OD3 admission; lane A 21 in a row since 16:49; queues unchanged; QUT unchanged; no setting changed by a person.
 - 17:34 · **First OD3 admission since 13:18 (first after #2240):** D74 inserted two dated 2027 intakes for **Flinders 107691A** (Master of Business Administration (Business Analytics)): Semester 1 starting 1 Mar 2027 (receipt **229803**) and Semester 2 starting 26 Jul 2027 (receipt **229804**), each with evidence. The course already had its official link and a 2027 international fee, so it is **newly complete (+1; net complete 4,856)**. **Consumer check 17:44 (database functions, not HTTP):** Website v3 and Zoho v3 both show the official link, main tuition A$46,400 annual 2027 (`provider_current`, not derived), and both 2027 intakes as known dates; the search projection shows all three (publication status `unpublished`). Both consumers also still list three older month-only rows (March, July, October, no year, `not_yet_read`); not wrong, but the October row has no 2027 counterpart: noted for S1-Build. **Consumer-visible: 1 of 1.**
 - 17:45 · D74 re-pointed 104 course URLs (`catalogue.courses` updates, 17:27 to 17:40); official link count to be re-measured at 18:00. No lane A failure (streak 29 since 16:49); no setting changed by a person; queues unchanged; QUT unchanged; no new S1-Build or Programme Control line.
+- 17:48 · S1-Build: Flinders 107691A confirmed; La Trobe view blocked (decision 8 added); `data-delivery` mostly deferred by its own estimate, snapshot age 10 to 20 min; 24 interrupted claims, no abandoned lease.
+- 17:53 · Macquarie: 11 international 2027 annual fees admitted (receipts 230028 to 230038); all 11 courses already had link and intake: **+11 complete**.
+- 18:05 · Hourly: **net complete 4,867 (+12 in the hour, first gain since 13:18)**; fees 6,220 (+11); intakes 6,412 (+1); projection 4,832 (+12); consumers verified 4 of 4 sampled (database functions). Lane A 0 failures in the hour, streak 43. C23 735 of 775. Already-filled still 52% (decision 7). Stalled claims 15. Queues unchanged. No setting changed by a person.
