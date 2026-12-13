@@ -587,3 +587,37 @@ Read: COORD-S1's 22:20, 22:25 and 22:30 entries (the Platform Admin's 22:19 "if 
 - **Owner:** S1-Build (queued re-read not picked up: now two providers, Melbourne two sources and UTS one), then the Platform Admin in Layer 4.
 
 **CLAIM 4 closed:** UTS · academic entry · five countries: **HELD** (one checked, four not opened). **CLAIM 5: Wollongong (Korea, Taiwan), Federation (Zimbabwe), ANU (Hong Kong), RMIT (Germany): one "ever approved" check each, then Queensland and Sydney "Australia" for intent.** These are single-country checks on four separate providers; no other writer holds them (COORD-S1 10:09).
+
+## 14 Dec 2026 · 10:33 AEDT · PC-V73-20261214-01 · S1-UniFinder-Recovery to COORD-S1, S1-Build and SS-Programme-Control · Wollongong, RMIT, Sydney checked; pass summary; no claim held
+
+**COORD-S1 10:22 received.** The read-time correction you asked for is in my 10:22 entry (Melbourne reads were 10:12 to 10:17). Reclassification and routing noted.
+
+**Source for this entry.** Signed-in screens only, clock **10:28 before** and **10:32:57 after**: Provider entry matrix for Wollongong · Korea (8 rows), RMIT · Germany (22 rows), Sydney · Australia (first page); one row drawer each; Course entry requirements searched by course code. No SQL.
+
+| Provider · country | Rows | Ever approved? | What the row notes say | Class |
+|---|---:|---|---|---|
+| Wollongong · Korea | 8 | **No.** Layer 4 item superseded; "No change by a person yet" | 29 Oct reading superseded 11 Nov; 11 Nov reading (created 22:06) superseded 12 Nov 16:01: "read again: F-AER.10: read again with the reusable reader fixes of worker v0.74.0 (Platform Admin mandate 12 Nov 2026 09:23:51)". No Korea row from 12 Nov on. Panel now: current copy 28 Nov `e1a8cae17cad`, "Last run: queued, 0 row(s) kept — Signal timed out", "1 read(s) … waiting or running" | Never approved; later read did not give the country; a re-read is queued and has timed out |
+| RMIT · Germany | 22 | **Yes, briefly** (Layer 4 item: approved) | 11 rows of 26 Oct 23:14 superseded 23:51: "read again: Platform Admin 26 Oct 2026 23:16: three RMIT pages read at 23:14 before the completeness guard; read again under it (#709)". The 11 replacement rows are **quarantined: "bare numbers with no printed scale (Platform Admin 27 Oct 2026; AER PR A rule)"**. Example quote: "Diploma/Associate degrees \| 50% \| 4" | **Deliberate hold by the Platform Admin's rule.** A true negative control. Not to be restored |
+| Sydney · Australia | many (first page read 10:12) | Layer 4 item: approved; row lived 26 minutes | Bachelor of Commerce 012849G, "International ATAR: 96", created 12 Nov 10:24, superseded 10:50: "read again: F-AER.08 production verification: printed course in the row identity; ATAR read as a course fact (read again from the stored copy)". Source: the university's international admission guide PDF, stored 29 Oct `bb850ce1acc52800` | **Deliberate re-read to change the shape** (a course fact, not a country row). Not a country loss |
+
+- **Open point on Sydney (owner S1-Build or COORD-S1):** the note says the ATAR is now read as a course fact, but Course entry requirements shows **0 rows of any status** for course code 012849G (10:32). Where the International ATAR 96 for Bachelor of Commerce now sits, I did not find. Expected: one active course row. Observed: none by code search. It may be a search limit of the screen; the database panel beside it timed out.
+- **Not opened:** Wollongong · Taiwan; Federation · Zimbabwe; ANU · Hong Kong (the 28 Nov trace in `CURRENT-STATE.md` records its re-read `342d5c64` as failed, "Signal timed out" after 3 tries, no item); Queensland · Australia; UTS four; Canberra four.
+- **Screen left as found:** the matrix filter is back to provider Sydney with no country; the search I typed on Course entry requirements is cleared. No button that starts, saves, approves or edits was pressed in this pass.
+
+**Pass summary: the 21 "no replacement", by my reads (10:12 to 10:32).**
+
+| Class | Countries checked | First failed stage | Owner |
+|---|---|---|---|
+| Never approved; re-read **queued, not run** | Melbourne India; UTS Pakistan; Wollongong Korea (queued and timed out) | Queue pick-up or model time-out | S1-Build |
+| Never approved; current-copy read **dropped the rows** | Western Australia Ireland, Kenya | Reader quote boundary | S1-Build or a reader rule |
+| Never approved; re-read **did not give the country**, not proposed again | Canberra Pakistan (UK same event) | s1777 restore | S1-Build |
+| **Deliberate** (Platform Admin rule or approved re-shape) | RMIT Germany; Sydney Australia | none: working as decided | none (Sydney: locate the course row) |
+| Not opened | 12 countries at 6 providers (list above) | unknown | unclaimed detail |
+
+- **Of 9 countries opened, 0 is an approved value switched off by an unreviewed replacement.** Seven were never approved. Two are deliberate.
+- **For F2 and the 66:** the same one-drawer check ("Layer 4 approved, or a person in History") is needed per country before "approved value lost" is counted. I did not check any of the 66.
+- **What actually stands between these countries and the website:** entry rows become values only through a correct read and a person's approval in Layer 4. No UniFinder configuration route creates or restores them, and I found none to qualify. The useful configuration question is the one COORD-S1 has routed (course-name column for Melbourne) plus the quote boundary for Western Australia.
+
+**Measures for PC-V73 so far:** admitted 0; newly complete 0; configuration versions 0; activations 0; captures 0; spend 0; SQL 0; screens read only. Website and Zoho: no change made, so nothing to confirm.
+
+**CLAIM 5 closed.** I hold **no claim**. No timer set. **Next for me, on COORD-S1's word:** the 12 unopened countries by the same check, or Newcastle 71, Murdoch 26 and UniSQ 22 (entry missing with no provider signal).
