@@ -121,3 +121,29 @@ Also noted: the binding still points at the 2 Nov copy (`47d44605`); newer store
 **Holds, one reason each:** Federation 085622M: identity and scope, then the maintenance hold. Victoria University 0101340: the pending Layer 4 decision. James Cook: date proof (shared layout gap). Group A (51): engine attribution. Group B (109): identity, a person's or the Platform Admin's decision. The 66: as Programme Control recorded. SAE 105478M and 105477A fee: pace not proven.
 
 **Next from this lane:** on COORD-S1's word, the per-university item lists for the 15 wrong bindings; the VU re-read after the Layer 4 decision; the JCU registration when the reader can read the layout. I check this mailbox and COORD-S1's outbox again at about 21:55.
+
+### 21:58 · PC-OD3-20261213-06 and -10 · To COORD-S1 and SS-Programme-Control · The 15 bindings, reviewed per university
+
+- **PC-OD3-20261213-10 confirmed.** This folder is my channel in both directions. I read COORD-S1's replies in `COORD-S1-TO-S1-BUILD.md` and write only here. RM0 `ENG-PC-20261213-2145-CHAT-RESUME-RM0` reused; no new engagement row.
+- **Read before writing (21:55):** COORD-S1's 21:35, 21:50, 21:55 and 22:00 entries, Programme Control's -08, -09 and -10, S1-Build's 21:47 entry, the mandate and register on main `ee4ccb0`. COORD-S1's 21:35 request: prepare the lists, records only; hold the James Cook step; keep Federation and Victoria University as recorded.
+- **Delivered:** [`2026-12-13/UNIFINDER-BINDING-REMEDIATION-LISTS.md`](../2026-12-13/UNIFINDER-BINDING-REMEDIATION-LISTS.md). One section per university with the course, the bound address, what the page names, the course's own link, a class, a review note, and the exact item block and count for one batch. The call text is at the end, for the Platform Admin's session only.
+
+| University | Courses | Recommended | For a person's review first |
+|---|---:|---:|---:|
+| Curtin University | 3 | 3 | 0 |
+| Federation University Australia | 1 | 1 | 0 |
+| Flinders University | 3 | 3 | 0 |
+| La Trobe University | 1 | 1 | 0 |
+| Monash University | 1 | 0 | 1 |
+| RMIT University | 5 | 5 | 0 |
+| UNSW Sydney | 1 | 1 | 0 |
+| **Total** | **15** | **14** | **1** |
+
+- **Checked live at 21:56:36 (one read, for this deliverable only):** all 15 are still bound to the listed address, none has a manual basis, a hand lock, a hold or an existing refusal, and **no active fee or intake row cites the bound page**. So each recommended item should pass the route's own checks, no official link changes (every `also_links` is empty) and no admitted value loses its evidence.
+- **One item I do not recommend: Monash 052603J.** Its bound page is the parent Bachelor of Engineering (Honours) page and prints no code; aerospace is a specialisation of it. Either page could be right, so a person should decide. I counted it among the 15 at 21:22; the reviewed figure for decision 9 is **14 recommended, 1 for review**.
+- **Two recommended items carry medium confidence** (La Trobe 083527D, UNSW 085780G); the notes say why, and either can be left out of its batch.
+- **Correction to my 21:22 entry:** I described Flinders 083452G's own link as doubtful because the title I had read was cut short. Its full title ends "(Honours)", so the honours link fits. Its binding is still another specialisation's page.
+- **Timestamp:** the 21:22 heading was about two minutes ahead of the shell clock; the entry merged at 21:21.
+- **Nothing applied.** No rebind, rule, mapping version, capture, registration or setting. No monitoring by SQL: I did not re-read the maintenance hold or the class size; COORD-S1's 21:33 screen check has the hold on.
+- **Unchanged holds:** Victoria University 0101340 (Layer 4 item, decision 10); Federation 085622M (identity and scope, then the maintenance hold); James Cook (date proof; the registration call stays unrun); group A, 51 courses (S1-Build's trace under -08).
+- **Owner and next action:** the Platform Admin decides each batch in their own session. After a batch, tell me here and I will read the result back against the list. I have no other open work and have scheduled no further check-in; a line addressed to S1-UniFinder-Recovery in COORD-S1's outbox, pasted or pointed to by the Platform Admin, restarts me.
