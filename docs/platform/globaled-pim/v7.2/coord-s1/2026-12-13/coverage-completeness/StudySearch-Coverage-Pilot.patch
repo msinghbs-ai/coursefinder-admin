@@ -1,0 +1,1400 @@
+diff --git a/db/admin_course_delivery_v1.sql b/db/admin_course_delivery_v1.sql
+new file mode 100644
+index 0000000..e7a44c4
+--- /dev/null
++++ b/db/admin_course_delivery_v1.sql
+@@ -0,0 +1,286 @@
++-- StudySearch | Coverage & completeness / Courses | review draft
++-- Replaces: nothing
++-- Retires: nothing
++-- One private reader, three allow-listed report sections. No external parameters
++-- are interpolated into a query. The existing Pilot authenticated role has USAGE
++-- on security. Never grant the browser direct access to the underlying tables.
++-- Run within the Pilot release transaction after normal review, preflight and UAT.
++
++create function security.admin_course_delivery_v1(p_section text)
++returns jsonb
++language plpgsql stable security definer
++set search_path = ''
++as $reader$
++begin
++  if auth.uid() is null or coalesce(security.current_role_rank(),0) < 6 then
++    raise exception using errcode='42501', message='Platform Admin required';
++  end if;
++  case p_section
++    when 'coverage' then
++      return (
++        select coalesce(jsonb_agg(to_jsonb(report) order by report.scope, report.provider_id),'[]'::jsonb) from (
++        with params as (select (extract(year from (now() at time zone 'Australia/Melbourne'))::integer
++                + coalesce((select (s.value #>> '{}')::numeric from pipeline.platform_toolset_settings s where s.toolset_key='pipeline' and s.key='d74.intake_reporting_year_ahead'), 1)::integer) as yr, (now() at time zone 'Australia/Melbourne')::date as today),
++        base as materialized (
++          select c.id, c.provider_id, p.display_name, upper(split_part(p.stable_key,':',3)) as cricos, co.iso_alpha2 as country, pt.code as kind, c.open_to_international, q.yr,
++            nullif(btrim(c.description), '') is not null as descr,
++            exists (select 1 from catalogue.course_links x where x.course_id=c.id and x.link_type='official_course'
++               and x.status='active' and (x.audience='international' or x.audience is null) and x.url ~* '^https?://'
++               and (x.valid_from is null or x.valid_from<=q.today) and (x.valid_to is null or x.valid_to>=q.today)) as link,
++            exists (select 1 from catalogue.course_fees x where x.course_id=c.id and x.status='active' and x.fee_year=q.yr) as fee,
++            exists (select 1 from catalogue.course_intakes x where x.course_id=c.id and x.status='active' and x.intake_year=q.yr and x.start_date is not null) as intake,
++            exists (select 1 from catalogue.course_entry_requirements x where x.course_id=c.id and x.status='active') as entry,
++            exists (select 1 from catalogue.course_english_requirements x where x.course_id=c.id and x.status='active') as english,
++            exists (select 1 from search.course_documents x where x.course_id=c.id and x.has_scholarship) as scholarship,
++            exists (select 1 from catalogue.course_fees x where x.course_id=c.id and x.status='active' and x.fee_type='provider_current_tuition' and x.audience='international'
++               and x.fee_year=q.yr and x.amount>0 and x.currency_code=co.default_currency_code and x.basis is not null and x.evidence_id is not null) as priority_fee,
++            exists (select 1 from catalogue.course_intakes x where x.course_id=c.id and x.status='active' and x.intake_year=q.yr
++               and x.start_date>=make_date(q.yr,1,1) and x.start_date<make_date(q.yr+1,1,1) and x.evidence_id is not null) as priority_intake
++          from catalogue.courses c
++          join catalogue.providers p on p.id=c.provider_id
++          join ref.provider_types pt on pt.id=p.provider_type_id
++          join ref.countries co on co.id=p.country_id
++          cross join params q
++          where co.student_search_enabled and co.course_ingestion_enabled and pt.code in ('university','university_college')
++            and c.lifecycle_status='active' and p.lifecycle_status='active'
++        ), scoped as materialized (
++          select b.*, g.scope, b.descr::int+b.link::int+b.fee::int+b.intake::int+b.entry::int+b.english::int+b.scholarship::int as present,
++            b.link::int+b.priority_fee::int+b.priority_intake::int as priority
++          from base b cross join lateral (values ('dashboard',b.kind='university'),('international',b.open_to_international is true)) g(scope,keep)
++          where g.keep
++        ),
++        regions as materialized (
++          select co.iso_alpha2 as iso,co.name,co.default_currency_code as currency,
++            coalesce((select s.value from pipeline.platform_toolset_settings s where s.toolset_key='pipeline' and s.key='d74.countries'),'[]'::jsonb) ? co.iso_alpha2 as tracked
++          from ref.countries co where co.student_search_enabled and co.course_ingestion_enabled
++            and exists(select 1 from catalogue.providers p where p.country_id=co.id and p.lifecycle_status='active')
++        ),
++        by_provider as (
++        select s.scope, s.yr, s.provider_id, s.display_name, s.cricos,s.kind,s.country, count(*) as courses, count(*) filter(where s.present=7) complete,
++               count(*) filter(where s.priority=3) as priority_complete,
++               array[count(*) filter(where s.link),count(*) filter(where s.priority_fee),count(*) filter(where s.priority_intake)] as core,
++               array[count(*) filter(where s.priority=2 and not s.link),count(*) filter(where s.priority=2 and not s.priority_fee),
++                     count(*) filter(where s.priority=2 and not s.priority_intake)] as core_last,
++               array[count(*) filter(where s.descr),
++                     count(*) filter(where s.link),
++                     count(*) filter(where s.fee),
++                     count(*) filter(where s.intake),
++                     count(*) filter(where s.entry),
++                     count(*) filter(where s.english),
++                     count(*) filter(where s.scholarship)] as filled,
++               array[count(*) filter(where s.present=6 and not s.descr),
++                     count(*) filter(where s.present=6 and not s.link),
++                     count(*) filter(where s.present=6 and not s.fee),
++                     count(*) filter(where s.present=6 and not s.intake),
++                     count(*) filter(where s.present=6 and not s.entry),
++                     count(*) filter(where s.present=6 and not s.english),
++                     count(*) filter(where s.present=6 and not s.scholarship)] as last_gaps,
++               count(*) filter(where a.outcome='admitted_provider' and not s.entry) as matrix_signal,
++               count(*) filter(where a.outcome='admitted_provider' and not s.entry and s.present=6) as matrix_last
++        from scoped s left join (select distinct course_id, outcome from pipeline.aer_course_outcomes where outcome='admitted_provider') a on a.course_id=s.id
++        group by 1,2,3,4,5,6,7
++        )
++        select to_char(now() at time zone 'UTC','YYYY-MM-DD"T"HH24:MI:SS.MS"Z"') as measured_at, count(*) over ()::integer as report_rows, b.*,
++               case when row_number() over(order by b.scope,b.display_name,b.provider_id)=1 then (select jsonb_agg(to_jsonb(r) order by iso) from regions r) end as regions
++        from by_provider b
++        order by b.scope,b.display_name,b.provider_id
++        ) report
++      );
++    when 'readers' then
++      return (
++        select coalesce(jsonb_agg(to_jsonb(report) order by report.scope, report.provider_id),'[]'::jsonb) from (
++        with params as (select (extract(year from (now() at time zone 'Australia/Melbourne'))::integer
++                + coalesce((select (s.value #>> '{}')::numeric from pipeline.platform_toolset_settings s where s.toolset_key='pipeline' and s.key='d74.intake_reporting_year_ahead'), 1)::integer) as yr, (now() at time zone 'Australia/Melbourne')::date as today),
++        base as materialized (
++          select c.id, c.provider_id, p.display_name, upper(split_part(p.stable_key,':',3)) as cricos, co.iso_alpha2 as country, pt.code as kind, c.open_to_international, q.yr,
++            cy.evidence_id is not null as cycle_copy,
++            cy.evidence_id is not null and exists (select 1 from pipeline.reader_job_results rr where rr.route='fields_v1' and rr.evidence_id=cy.evidence_id) as cycle_read
++          from catalogue.courses c
++          join catalogue.providers p on p.id=c.provider_id
++          join ref.provider_types pt on pt.id=p.provider_type_id
++          join ref.countries co on co.id=p.country_id
++          cross join params q
++          left join pipeline.course_page_cycle_state cy on cy.course_id=c.id
++          where co.student_search_enabled and co.course_ingestion_enabled and pt.code in ('university','university_college')
++            and c.lifecycle_status='active' and p.lifecycle_status='active'
++        ),
++        mods as materialized (select provider_id,
++                   bool_or(module = 'fees') fees, bool_or(module = 'intakes') intakes,
++                   bool_or(module = 'english') english, bool_or(module = 'scholarships') schol
++                 from pipeline.mapping_module_state where active_version is not null group by 1),
++        fsr as materialized (select provider_cricos, count(*) n from pipeline.fee_schedule_registrations where state = 'active' and not capture_only group by 1),
++        cal as materialized (select distinct on (provider_id) provider_id, edition_year
++                from pipeline.calendar_qualify_decisions
++                where verdict = 'approved' and withdrawn_at is null
++                order by provider_id, decided_at desc),
++        aer as materialized (select provider_id, count(*) filter (where state in ('reviewed', 'active', 'qualified')) ok, count(*) n
++                from pipeline.aer_table_mappings group by 1),
++        ems as materialized (select provider_id,
++                  count(*) filter (where url !~* '\.(pdf|xlsx?|csv)(\?|$)') html,
++                  count(*) filter (where url ~* '\.pdf(\?|$)') pdf,
++                  count(*) filter (where url ~* '\.(xlsx?|csv)(\?|$)') xls
++                from pipeline.entry_matrix_sources where status = 'read' group by 1),
++        feedrule as materialized (select distinct provider_id from pipeline.reader_rules
++                     where rule_key = 'feed_page_template' and scope = 'provider' and state = 'active' and retired_at is null),
++        dsc as materialized (select provider_id, count(*) n from pipeline.course_description_machine_admissions
++                where outcome='admitted' and withdrawn_at is null group by 1),
++        by_provider as (
++          select g.scope,b.provider_id,b.cricos,b.country,b.yr,count(*) as courses,
++            count(*) filter(where b.cycle_copy) as cycle_copies, count(*) filter(where b.cycle_read) as fields_results
++          from base b cross join lateral (values ('dashboard',b.kind='university'),('international',b.open_to_international is true)) g(scope,keep)
++          where g.keep group by 1,2,3,4,5
++        )
++        select to_char(now() at time zone 'UTC','YYYY-MM-DD"T"HH24:MI:SS.MS"Z"') as measured_at, count(*) over ()::integer as report_rows, b.scope,b.provider_id,b.yr,b.courses,
++               b.cycle_copies,b.fields_results,
++               array[case when dsc.n>0 then 'Yes' else 'Built, not run' end,
++                     case when fr.provider_id is not null then 'Yes' else 'Partial' end,
++                     case when coalesce(mods.fees,false) or fsr.n>0 then 'Yes' else 'No' end,
++                     case when coalesce(mods.intakes,false) and cal.provider_id is not null then 'Yes'
++                          when coalesce(mods.intakes,false) or cal.provider_id is not null then 'Partial' else 'No' end,
++                     case when aer.ok>0 then 'Yes' when ems.html+ems.pdf+ems.xls>0 then 'Source only' else 'No' end,
++                     case when coalesce(mods.english,false) then 'Yes' else 'Partial' end,
++                     case when coalesce(mods.schol,false) then 'Yes' else 'Partial' end] as readers,
++               coalesce(mods.fees,false) as fee_rule,coalesce(fsr.n,0) as schedules,
++               coalesce(mods.intakes,false) as intake_rule,cal.edition_year as calendar_year,
++               coalesce(ems.html+ems.pdf+ems.xls,0) as entry_sources
++        from by_provider b
++        left join mods on mods.provider_id=b.provider_id
++        left join fsr on b.country='AU' and fsr.provider_cricos=b.cricos
++        left join cal on cal.provider_id=b.provider_id
++        left join aer on aer.provider_id=b.provider_id
++        left join ems on ems.provider_id=b.provider_id
++        left join feedrule fr on fr.provider_id=b.provider_id
++        left join dsc on dsc.provider_id=b.provider_id
++        order by b.scope,b.provider_id
++        ) report
++      );
++    when 'activity' then
++      return (
++        select coalesce(jsonb_agg(to_jsonb(report) order by report.scope, report.provider_id),'[]'::jsonb) from (
++        with params as (select (extract(year from (now() at time zone 'Australia/Melbourne'))::integer
++                + coalesce((select (s.value #>> '{}')::numeric from pipeline.platform_toolset_settings s where s.toolset_key='pipeline' and s.key='d74.intake_reporting_year_ahead'), 1)::integer) as yr, (now() at time zone 'Australia/Melbourne')::date as today),
++        base as materialized (
++          select c.id, c.provider_id, p.display_name, upper(split_part(p.stable_key,':',3)) as cricos, co.iso_alpha2 as country, pt.code as kind, c.open_to_international, q.yr
++          from catalogue.courses c
++          join catalogue.providers p on p.id=c.provider_id
++          join ref.provider_types pt on pt.id=p.provider_type_id
++          join ref.countries co on co.id=p.country_id
++          cross join params q
++          where co.student_search_enabled and co.course_ingestion_enabled and pt.code in ('university','university_college')
++            and c.lifecycle_status='active' and p.lifecycle_status='active'
++        ),
++        clock as materialized (
++          select date_trunc('hour',now()) as start_hour,
++                 date_trunc('hour',now())-interval '23 hours' as from_time, now() as until_time
++        ),
++        decisions as materialized (
++          select b.provider_id,d.course_id,b.field,b.created_at as event_at,
++            d.receipt_id is not null and d.reason='ADMITTED' as wrote, false as bulk,
++            d.proof_ok is true as proved, coalesce(nullif(d.writer_reason,''),d.reason,'UNKNOWN') as reason,
++            d.receipt_id,b.job_id,d.evidence_id,d.row_number,null::bigint as candidate_id
++          from pipeline.d74_field_batches b
++            join pipeline.d74_row_dispositions d on d.batch_id=b.id
++            cross join clock w cross join params q
++          where b.created_at>=w.from_time and b.created_at<=w.until_time and b.reporting_year=q.yr
++            and b.field in ('official_link','fees','intakes','english')
++          union all
++          select x.provider_id,x.course_id,x.field,x.received_at,x.outcome='admitted',true,false,
++            case when x.outcome='same' then 'FIELD_ALREADY_FILLED' else coalesce(x.reasons[1],x.outcome,'UNKNOWN') end,
++            null::bigint,null::uuid,x.evidence_id,null::integer,x.candidate_id
++          from pipeline.bulk_admission_receipts x cross join clock w cross join params q
++          where x.received_at>=w.from_time and x.received_at<=w.until_time and x.reporting_year=q.yr
++            and x.field in ('official_link','fees','intakes','english')
++        ),
++        admitted as materialized (
++          select * from decisions where wrote and course_id is not null
++        ),
++        success as materialized (
++          select a.provider_id,a.course_id,a.field,a.event_at,a.bulk,
++                 case when a.bulk then bc.created_at when a.field='intakes' then pi.created_at else pc.created_at end as proved_at,
++                 v.validated_at,v.state
++          from admitted a
++          left join lateral (
++            select o.state,o.validated_at from pipeline.pilot_write_outcomes o
++            where o.receipt_event_id=a.receipt_id order by o.id asc limit 1
++          ) v on true
++          left join lateral (select c.created_at from pipeline.d74_proved_candidates c where a.bulk and c.id=a.candidate_id and c.field=a.field and c.evidence_id=a.evidence_id and c.provider_id=a.provider_id limit 1) bc on true
++          left join lateral (
++            select r.route,r.reader_version from pipeline.reader_job_item_results r
++             where a.field in ('fees','intakes','english') and r.job_id=a.job_id and r.evidence_id=a.evidence_id and r.route='fields_v1'
++             order by r.reader_version desc limit 1
++          ) jr on true
++          left join lateral (select pi.created_at from pipeline.d74_proved_rows pi where a.field='intakes' and pi.field=a.field and pi.evidence_id=a.evidence_id and pi.ordinal=a.row_number and pi.reader_version=jr.reader_version and pi.route=jr.route and pi.provider_id=a.provider_id limit 1) pi on true
++          left join lateral (select pc.created_at from pipeline.d74_proved_candidates pc where a.field in ('fees','english') and pc.field=a.field and pc.evidence_id=a.evidence_id and pc.reader_version=jr.reader_version and pc.route=jr.route and pc.provider_id=a.provider_id limit 1) pc on true
++        ),
++        classified as materialized (
++          select d.provider_id,d.course_id,d.field,d.event_at,d.bulk,
++            case when d.reason='FIELD_ALREADY_FILLED' then 1
++                 when d.reason ~ 'BINDING|IDENTITY|UNBOUND|NOT_BOUND|LINK_|PAGE_OF_RECORD' then 2
++                 when d.reason ~ 'CALENDAR|RULE_B_|PERIOD_|SESSION_' then 3
++                 when d.reason ~ 'CONFLICT_OR_KEY|DIFFERENT_VALUE|NATIVE_FEE|DUPLICATE_ROW' then 6
++                 when d.reason ~ 'IELTS_|ENGLISH_|ELR_' then 5
++                 when d.reason ~ 'YEAR|PROOF|UNPROVED|INTERNATIONAL_VIEW|UNVERIFIED|QUOTE_|_QUOTE|BASIS|EVIDENCE' then 4
++                 else 7 end as category,
++            d.proved,null::timestamptz as proved_at,null::timestamptz as validated_at,null::text as state
++          from decisions d where d.wrote is not true and d.course_id is not null
++          union all
++          select provider_id,course_id,field,event_at,bulk,0,false,proved_at,validated_at,state from success
++        ),
++        clocked as materialized (
++          select s.open_to_international is true as eligible,s.kind,s.provider_id,x.course_id,
++                 floor(extract(epoch from (w.start_hour-date_trunc('hour',x.event_at)))/3600)::integer as age,
++                 case x.field when 'official_link' then 0 when 'fees' then 1 when 'intakes' then 2 else 3 end as f,
++                 x.category cat,x.proved,x.bulk,
++                 case when x.event_at>=x.proved_at then round(extract(epoch from x.event_at-x.proved_at))::bigint end proof_delay,
++                 case when x.validated_at>=x.event_at then round(extract(epoch from x.validated_at-x.event_at))::bigint end validation_delay,
++                 x.state
++          from classified x join base s on s.id=x.course_id and s.provider_id=x.provider_id cross join clock w
++        ),
++        points as (
++          select eligible,kind,provider_id,age,f,
++            array[age,f,count(*),count(*) filter(where cat=0),count(distinct course_id) filter(where cat=0),
++              count(*) filter(where cat=1),count(*) filter(where cat=2),count(*) filter(where cat=3),
++              count(*) filter(where cat=4),count(*) filter(where cat=5),count(*) filter(where cat=6),count(*) filter(where cat=7),
++              count(*) filter(where proved and cat>1),count(*) filter(where bulk),count(*) filter(where bulk and cat=0),
++              coalesce(sum(proof_delay),0),count(proof_delay),coalesce(sum(validation_delay),0),count(validation_delay),
++              count(*) filter(where cat=0 and not bulk and state in ('invalid','cannot_validate')),
++              count(*) filter(where cat=0 and not bulk and state is null)]::bigint[] metrics
++          from clocked group by eligible,kind,provider_id,age,f
++        ),
++        traffic as materialized (
++          select g.scope,provider_id,jsonb_agg(metrics order by age,f,eligible) as activity from points
++          cross join lateral (values ('dashboard',kind='university'),('international',eligible)) g(scope,keep)
++          where g.keep group by g.scope,provider_id
++        ),
++        by_provider as (
++          select g.scope,b.provider_id,b.cricos,b.country,b.yr,count(*) as courses
++          from base b cross join lateral (values ('dashboard',b.kind='university'),('international',b.open_to_international is true)) g(scope,keep)
++          where g.keep group by 1,2,3,4,5
++        )
++        select to_char(now() at time zone 'UTC','YYYY-MM-DD"T"HH24:MI:SS.MS"Z"') as measured_at, count(*) over ()::integer as report_rows, b.scope,b.provider_id,b.yr,b.courses,
++               coalesce(t.activity,'[]'::jsonb) as activity
++        from by_provider b left join traffic t on t.provider_id=b.provider_id and t.scope=b.scope
++        order by b.scope,b.provider_id
++        ) report
++      );
++    else
++      raise exception using errcode='22023', message='Unknown report section';
++  end case;
++end;
++$reader$;
++
++revoke all on function security.admin_course_delivery_v1(text) from public, anon, authenticated, service_role;
++grant execute on function security.admin_course_delivery_v1(text) to authenticated;
++
++create function public.admin_course_delivery_v1(p_section text)
++returns jsonb
++language sql stable security invoker
++set search_path = ''
++as $entry$
++  select security.admin_course_delivery_v1(p_section);
++$entry$;
++
++revoke all on function public.admin_course_delivery_v1(text) from public, anon, authenticated, service_role;
++grant execute on function public.admin_course_delivery_v1(text) to authenticated;
++comment on function public.admin_course_delivery_v1(text) is
++'Platform Admin. Aggregated coverage, readers or activity in enabled catalogue countries. No catalogue writes.';
+diff --git a/patches/coverage-route.patch b/patches/coverage-route.patch
+new file mode 100644
+index 0000000..dc90e2c
+--- /dev/null
++++ b/patches/coverage-route.patch
+@@ -0,0 +1,19 @@
++--- a/src/mature-main.jsx
+++++ b/src/mature-main.jsx
++@@ -116,4 +116,5 @@
++ const LinkRefresh=lazyPage(()=>import('./ui-v1/LinkRefreshView'))
++ const CoverageTelemetry=lazyPage(()=>import('./ui-v1/CoverageTelemetryView')) // v2.16.42: Coverage now
+++const StudySearchCoverage=lazyPage(()=>import('./ui-v1/StudySearchCoverage/index.jsx'))
++ const PipelineEta=lazyPage(()=>import('./ui-v1/PipelineEtaView')) // v2.16.54 (s777): Pipeline & field ETA
++ const ScholarshipLayer=lazyPage(()=>import('./ScholarshipLayer'))
++@@ -443,5 +444,9 @@
++         return <StatisticsRankings onError={onError} navigate={navigate} rank={rank} routeParams={routeParams}/>
++       // v2.15.301: Flags moved to Layer 2/3 › Flags
++-      case'coverage':return tab==='attributes'?<CoverageAttributes rank={rank}/>:<div className="m-page-stack">{/* v2.16.42 (Platform Admin 18 Nov 2026 12:19): Coverage now (registry-driven fields, 0 of N to N of N, readiness grid) leads */}<CoverageTelemetry onError={err}/>{/* v2.16.54 (s777, Platform Admin 19 Nov 2026 15:36): Pipeline & field ETA, consolidated, by country or by university */}<PipelineEta onError={err}/><CoverageView view="courses"/><LinkRefresh/></div>
+++      case'coverage':{
+++        if(tab==='attributes')return <CoverageAttributes rank={rank}/>
+++        const original=<div className="m-page-stack">{/* v2.16.42 (Platform Admin 18 Nov 2026 12:19): Coverage now (registry-driven fields, 0 of N to N of N, readiness grid) leads */}<CoverageTelemetry onError={err}/>{/* v2.16.54 (s777, Platform Admin 19 Nov 2026 15:36): Pipeline & field ETA, consolidated, by country or by university */}<PipelineEta onError={err}/><CoverageView view="courses"/><LinkRefresh/></div>
+++        return Number(rank)>=6?<StudySearchCoverage rank={rank} fallback={original}/>:original
+++      }
++       // v2.15.301 (Platform Admin, 20 Oct 2026, "Merge into one Sources page"): one Sources page with a layer filter; registers first
++       case'layer1':return <SourcesPage routeParams={routeParams} navigate={navigate}/>
+diff --git a/src/ui-v1/StudySearchCoverage/activity.jsx b/src/ui-v1/StudySearchCoverage/activity.jsx
+new file mode 100644
+index 0000000..6e1ca3d
+--- /dev/null
++++ b/src/ui-v1/StudySearchCoverage/activity.jsx
+@@ -0,0 +1,100 @@
++import React from 'react'
++import { cx } from './styles.js';
++import { useState, useEffect } from "react";
++import { ChevronDown, Download, Filter, X, Timer, Info } from "lucide-react";
++import { num, rate } from "./coverage.js";
++import { feeds, causes, colours, aggregateOps, duration, hourlyCsv, bucketLabel } from "./operations.js";
++import { Sheet } from "./panels.jsx";
++function saveHours(rows, hours, field, age) {
++    const href = URL.createObjectURL(new Blob(["\uFEFF" + hourlyCsv(rows, hours, field, age)], { type: "text/csv;charset=utf-8" }));
++    const a = document.createElement("a");
++    a.href = href;
++    a.download = "StudySearch-hourly-" + rows[0].measured_at.slice(0, 13).replaceAll(":", "") + "Z.csv";
++    a.click();
++    setTimeout(() => URL.revokeObjectURL(href), 1500);
++}
++export function Activity({ rows, at, tracked, onPick }) {
++    const [hours, setHours] = useState(24), [field, setField] = useState(-1), [show, setShow] = useState(false);
++    const [focus, setFocus] = useState(null), [hover, setHover] = useState(null);
++    const [measure, setMeasure] = useState("admitted");
++    const reportHour = at.slice(0, 13);
++    useEffect(() => { setFocus(null); setHover(null); }, [reportHour]);
++    const report = aggregateOps(rows, hours, field, null), chosen = focus === null ? report : aggregateOps(rows, hours, field, focus);
++    const { all, series } = chosen;
++    const max = Math.max(1, ...report.bins.map(b => b.all[measure]));
++    const scale = Math.pow(10, Math.max(0, Math.floor(Math.log10(max)) - 1));
++    const ceil = Math.ceil(max / (2 * scale)) * 2 * scale;
++    const pointed = report.bins.find(b => b.age === (hover ?? focus));
++    const ranked = [...causes].sort((a, b) => all[b.key] - all[a.key]);
++    const top = ranked.filter(c => all[c.key] > 0).slice(0, 4);
++    const full = report.bins[hours - 2], prior = report.bins[hours - 3];
++    const isCount = measure === "admitted";
++    const topic = focus === null ? hours + " hourly intervals" : bucketLabel(at, focus, true) + (focus === 0 ? " so far" : "");
++    const noSource = !tracked && !rows.some(row => row.activity.length);
++    const select = (n) => { setField(n); setFocus(null); setHover(null); };
++    if (!rows.length)
++        return null;
++    if (noSource)
++        return <div className={cx("no-feed")}><Info size={17}/><span>No hourly decisions were recorded for this selection. The D74 writer is not configured for the selected countries. Coverage is shown below.</span></div>;
++    return <>
++    <section className={cx("flow-panel")} aria-label="Hourly trends and processing bottlenecks">
++      <div className={cx("trends")}>
++        <div className={cx("flow-head")}><h2>Hourly admissions</h2>
++          <div className={cx("micro-controls")}><label className={cx("micro")}><Filter size={13}/><select aria-label="Admission field" value={field} onChange={e => select(+e.target.value)}><option value="-1">All 4 fields</option>{feeds.map((s, i) => <option key={s} value={i}>{s}</option>)}</select><ChevronDown size={14}/></label>
++          <label className={cx("micro period")}><select aria-label="Hourly window" value={hours} onChange={e => { setHours(+e.target.value); setFocus(null); setHover(null); }}>{[6, 12, 24].map(n => <option key={n} value={n}>{n}h</option>)}</select><ChevronDown size={14}/></label></div>
++        </div>
++        <div className={cx("flow-score")}>
++          <div className={cx("total-ops")}><strong>{num(report.all.admitted)}</strong><span>course-field admissions</span><span className={cx("divider")}>·</span><b>{num(report.all.checks)}</b><span>checks</span></div>
++          <div className={cx("scale-mode")} role="group" aria-label="Chart measure"><button aria-pressed={isCount} onClick={() => setMeasure("admitted")}>Admitted</button><button aria-pressed={!isCount} onClick={() => setMeasure("checks")}>Checks</button></div>
++        </div>
++        <div className={cx("chart")} aria-label={(isCount ? "Distinct course and field pairs" : "Writer checks") + " by hour, Melbourne time"}>
++          <div className={cx("chart-grid")} aria-hidden="true">{[1, 0.5, 0].map(y => <div key={y} style={{ bottom: y * 100 + "%" }}><span>{num(ceil * y)}</span></div>)}</div>
++          <div className={cx("plot")}>
++          {report.bins.map((b, i) => {
++            const stamp = bucketLabel(at, b.age), desc = bucketLabel(at, b.age, true) + (b.age === 0 ? " (partial)" : "") + " · " + num(b.all.admitted) + " admitted · " + num(b.all.checks) + " checks";
++            const major = i % (hours / 6) === 0;
++            return <button key={b.age} className={cx("bucket" + (b.age === 0 ? " partial" : "") + (focus === b.age ? " chosen" : ""))} aria-pressed={focus === b.age} aria-label={desc} title={desc} onMouseEnter={() => setHover(b.age)} onMouseLeave={() => setHover(null)} onFocus={() => setHover(b.age)} onBlur={() => setHover(null)} onClick={() => { setFocus(focus === b.age ? null : b.age); setHover(null); }}>
++              <span className={cx("stack")}>{b.series.map((item, j) => item[measure] > 0 ? <span key={j} style={{ height: (100 * item[measure] / ceil) + "%", background: colours[j] }}/> : null)}{!b.all[measure] && <span className={cx("zero")}/>}</span>
++              {(major || b.age === 0) && <span className={cx("tick" + (b.age === 0 ? " now" : ""))}>{stamp}</span>}
++            </button>;
++        })}
++          </div>
++        </div>
++        <div className={cx("chart-under")}><div className={cx("chart-legend")}>{feeds.map((x, i) => field !== -1 && i !== field ? null : <span key={x}><i style={{ background: colours[i] }}/>{x} <b>{num((pointed || report).series[i][measure])}</b></span>)}</div>
++          <div className={cx("chart-foot")} aria-live="polite">{pointed ? <span>{bucketLabel(at, pointed.age, true)}{pointed.age === 0 ? " so far" : ""} · <b>{num(pointed.all.admitted)}</b> admitted · <b>{num(pointed.all.checks)}</b> checks</span> : <span>Last full hour <b>{bucketLabel(at, 1)}</b> · <b>{num(full.all.admitted)}</b> admitted from <b>{num(full.all.checks)}</b> checks · Previous hour <b>{num(prior.all.admitted)}</b> admitted</span>}</div>
++        </div>
++      </div>
++      <div className={cx("reasons")}>
++        <div className={cx("flow-head")}><h2>Processing bottlenecks</h2><button className={cx("text-btn")} onClick={() => setShow(true)}>Details</button></div>
++        <div className={cx("reason-note")}>{focus !== null ? <button className={cx("hour-active")} onClick={() => setFocus(null)}>{bucketLabel(at, focus, true)}<X size={13}/></button> : <span>{all.checks ? `Top reasons · % of ${num(all.checks)} checks` : "No recorded checks"}</span>}<span>{field < 0 ? "All 4 fields" : feeds[field]}</span></div>
++        {top.length ? <div className={cx("cause-list")}>{top.map(c => <button className={cx("cause")} key={c.key} title={c.action} onClick={() => setShow(true)}><span>{c.name}</span><b>{num(all[c.key])}</b><strong>{rate(all[c.key], all.checks)}</strong><span className={cx("track")}><i style={{ width: Math.max(0.4, 100 * all[c.key] / all.checks) + "%" }}/></span></button>)}</div> : <div className={cx("quiet")}>{!all.checks ? "No checks in this interval." : "All checks led to a write."}</div>}
++        <div className={cx("held")}><Timer size={15}/><span><b>{num(all.proofHeld)}</b> checks passed proof but did not write</span></div>
++      </div>
++    </section>
++    {show && <Sheet title="Processing details" close={() => setShow(false)}>
++      <div className={cx("overline")}>{topic} · {field === -1 ? "All 4 fields" : feeds[field]}</div>
++      <p>{num(rows.length)} {rows.length === 1 ? "provider" : "providers"} · Melbourne time. The striped bar shows the partial hour at the time of measurement.</p>
++      <div className={cx("mini-grid")}>{[["Checks", all.checks], ["Write receipts", all.writes], ["Admissions", all.admitted]].map(([x, v]) => <div key={x}><span>{x}</span><strong>{num(+v)}</strong></div>)}</div>
++      <h3>Admission activity</h3>
++      <div className={cx("detail-table")}><table><thead><tr><th>Field</th><th>Checks</th><th>Receipts</th><th>Admissions</th><th>Proof held</th></tr></thead><tbody>{series.map((a, i) => field !== -1 && field !== i ? null : <tr key={i}><th>{feeds[i]}</th><td>{num(a.checks)}</td><td>{num(a.writes)}</td><td>{num(a.admitted)}</td><td>{num(a.proofHeld)}</td></tr>)}</tbody></table></div>
++      <p className={cx("meta")}>An admission counts a course and field once per hour. A later hour can count that pair again. Several writes can update one field. The total includes corrections and link rebindings, so it can exceed the change in course coverage.</p>
++      <h3>Where checks stopped</h3>
++      <dl className={cx("explain reasons-dl")}>{ranked.filter(c => all[c.key]).map(c => <div key={c.key}><dt>{c.name}<small>{num(all[c.key])} · {rate(all[c.key], all.checks)}</small></dt><dd>{c.action}</dd></div>)}</dl>
++      {all.checks === all.writes && <p>No unsuccessful checks in this selection.</p>}
++      <p className={cx("meta")}>Each check has one primary outcome. Proof held counts D74 checks that passed proof, produced no receipt and were not already filled. This subset is included in the reasons above. Multiple attempts can involve one course.</p>
++      <h3>Time to write and validate</h3>
++      <dl className={cx("data-list")}>
++        <div><dt>Mean proof age at write · {num(all.matched)} matched</dt><dd>{duration(all.proofLag, all.matched)}</dd></div>
++        <div><dt>Mean time to first check · {num(all.validated)} matched</dt><dd>{duration(all.validateLag, all.validated)}</dd></div>
++        <div><dt>First validation invalid or inconclusive</dt><dd>{num(all.failed)}</dd></div>
++        <div><dt>D74 receipts awaiting first validation</dt><dd>{num(all.pending)}</dd></div>
++        <div><dt>D74 write receipts / checks</dt><dd>{num(all.writes - all.bulkWrites)} / {num(all.checks - all.bulk)}</dd></div>
++        <div><dt>Bulk write receipts / checks</dt><dd>{num(all.bulkWrites)} / {num(all.bulk)}</dd></div>
++      </dl>
++      <p className={cx("meta")}>Proof age includes time in storage before reuse. The first validation may later be superseded. A dash means no matched sample. D74 times use the recorded batch start, bulk times use the receipt time.</p>
++      {rows.length > 1 && <><h3>Providers with the most checks without a write</h3><div className={cx("top-providers")}>{rows.map(r => ({ r, a: aggregateOps([r], hours, field, focus).all })).filter(x => x.a.checks > x.a.writes).sort((l, r) => r.a.checks - r.a.writes - l.a.checks + l.a.writes).slice(0, 5).map(({ r, a }) => <button key={r.provider_id} onClick={() => { setShow(false); onPick(r.provider_id); }}><span>{r.display_name.split(";")[0]}</span><b>{num(a.checks - a.writes)}</b></button>)}</div></>}
++      <p className={cx("meta")}>Includes only checks linked to a course and provider in the selection. Missing course IDs and separate writing services are excluded. Description, academic entry and scholarships remain in the coverage table.</p>
++      <button className={cx("btn primary")} onClick={() => saveHours(rows, hours, field, focus)}><Download size={15}/>Export hourly CSV</button>
++    </Sheet>}
++  </>;
++}
+diff --git a/src/ui-v1/StudySearchCoverage/coverage.js b/src/ui-v1/StudySearchCoverage/coverage.js
+new file mode 100644
+index 0000000..b87b1e7
+--- /dev/null
++++ b/src/ui-v1/StudySearchCoverage/coverage.js
+@@ -0,0 +1,98 @@
++function bad() { throw Error("Incomplete coverage response."); }
++function count(v) {
++    const n = typeof v === "string" && /^\d+$/.test(v) ? Number(v) : v;
++    if (typeof n !== "number" || !Number.isSafeInteger(n) || n < 0)
++        bad();
++    return n;
++}
++function vector(v, len) { if (!Array.isArray(v) || v.length !== len)
++    bad(); return v.map(count); }
++function stringValue(v, limit = 600) { if (typeof v !== "string" || v.length > limit)
++    bad(); return v; }
++function bool(v) { if (typeof v !== "boolean")
++    bad(); return v; }
++function rowSchema(input) {
++    if (!input || typeof input !== "object")
++        bad();
++    const r = input;
++    if ((r.scope !== "international" && r.scope !== "dashboard") || (r.kind !== "university" && r.kind !== "university_college"))
++        bad();
++    if (!/^[0-9a-f-]{36}$/i.test(stringValue(r.provider_id)) || !Number.isFinite(Date.parse(stringValue(r.measured_at))) || !/^\d{4}-\d\d-\d\dT[\d:.]+Z$/.test(stringValue(r.measured_at)))
++        bad();
++    if (!Array.isArray(r.readers) || r.readers.length !== 7 || !Array.isArray(r.activity) || r.activity.length > 192)
++        bad();
++    const readers = r.readers.map(x => stringValue(x, 24));
++    if (readers.some(s => !["Yes", "No", "Source only", "Partial", "Built, not run"].includes(s)))
++        bad();
++    const activity = r.activity.map(v => {
++        const p = vector(v, 21);
++        if (p[0] > 23 || p[1] > 3 || p[2] !== p[3] + p.slice(5, 12).reduce((a, b) => a + b, 0) || p[4] > p[3] || p[12] > p[2] - p[3] - p[5] || p[13] > p[2] || p[14] > Math.min(p[13], p[3]) || p[16] > p[3] || p[18] + p[20] > p[3] - p[14])
++            bad();
++        return p;
++    });
++    const regions = Array.isArray(r.regions) ? r.regions.map(k => {
++        if (!k || !/^[A-Z]{2}$/.test(stringValue(k.iso)))
++            bad();
++        return { iso: k.iso, name: stringValue(k.name, 160), currency: k.currency === null ? null : stringValue(k.currency, 3), tracked: bool(k.tracked) };
++    }) : null;
++    return {
++        report_rows: count(r.report_rows), measured_at: stringValue(r.measured_at), scope: r.scope, yr: count(r.yr), country: stringValue(r.country, 2),
++        regions, activity, provider_id: stringValue(r.provider_id), display_name: stringValue(r.display_name), cricos: stringValue(r.cricos, 80), kind: r.kind, courses: count(r.courses),
++        complete: count(r.complete), priority_complete: count(r.priority_complete), filled: vector(r.filled, 7), last_gaps: vector(r.last_gaps, 7),
++        core: vector(r.core, 3), core_last: vector(r.core_last, 3), cycle_copies: count(r.cycle_copies), fields_results: count(r.fields_results), matrix_signal: count(r.matrix_signal),
++        matrix_last: count(r.matrix_last), readers, fee_rule: bool(r.fee_rule), schedules: count(r.schedules), intake_rule: bool(r.intake_rule), calendar_year: r.calendar_year === null ? null : count(r.calendar_year), entry_sources: count(r.entry_sources)
++    };
++}
++export const fields = ["Description", "Official link", "Fees", "Intakes", "Academic entry", "English", "Scholarships"];
++export const priorityFields = ["Official link", "Tuition", "Start date"];
++export const sum = (arr) => arr.reduce((a, b) => a + b, 0);
++export const num = (n) => n.toLocaleString("en-AU");
++export function rate(n, t, d = 1) {
++    if (!t)
++        return "—";
++    const pct = 100 * n / t;
++    if (n && pct < 1 / (10 ** d))
++        return "<" + (1 / 10 ** d) + "%";
++    if (n < t && +pct.toFixed(d) === 100)
++        return ">" + (100 - 1 / 10 ** d) + "%";
++    return pct.toFixed(d) + "%";
++}
++export const when = (t, full = true) => new Intl.DateTimeFormat("en-AU", { timeZone: "Australia/Melbourne", ...(full ? { day: "numeric", month: "short", year: "numeric" } : {}), hour: "2-digit", minute: "2-digit", second: "2-digit", timeZoneName: "short", hourCycle: "h23" }).format(new Date(t));
++export function readReport(input) {
++    if (!Array.isArray(input) || input.length < 2 || input.length > 5000)
++        bad();
++    const rows = input.map(rowSchema);
++    const registry = rows.find(r => r.regions?.length)?.regions;
++    if (!registry || !registry.length || rows.some(r => !registry.some(c => c.iso === r.country)))
++        bad();
++    rows[0].regions = registry;
++    const unique = new Set();
++    for (const r of rows) {
++        const key = r.scope + "-" + r.provider_id;
++        const valid = (a, g, n) => a.every((v, i) => v <= r.courses && v >= n && g[i] <= r.courses - v) && sum(g) + n <= r.courses;
++        if (!r.courses || r.report_rows !== rows.length || r.yr !== rows[0].yr || r.measured_at !== rows[0].measured_at || unique.has(key) ||
++            (r.scope === "dashboard" && r.kind !== "university") || !valid(r.filled, r.last_gaps, r.complete) || !valid(r.core, r.core_last, r.priority_complete) ||
++            r.core[0] !== r.filled[1] || r.core[1] > r.filled[2] || r.core[2] > r.filled[3] || r.fields_results > r.cycle_copies || r.cycle_copies > r.courses)
++            throw Error("Inconsistent report");
++        unique.add(key);
++    }
++    if (!rows.some(r => r.scope === "international") || !rows.some(r => r.scope === "dashboard") ||
++        rows.some(r => r.scope === "international" && r.kind === "university" && !unique.has("dashboard-" + r.provider_id)))
++        throw Error("Incomplete report");
++    return rows;
++}
++export function aggregate(rows) {
++    const list = (k, len) => Array.from({ length: len }, (_, i) => sum(rows.map(r => r[k][i])));
++    const total = (k) => sum(rows.map(r => r[k]));
++    return { courses: total("courses"), complete: total("complete"), priority_complete: total("priority_complete"), core: list("core", 3), core_last: list("core_last", 3), filled: list("filled", 7), last_gaps: list("last_gaps", 7) };
++}
++export function csv(rows) {
++    const series = ["description", "official_link", "fees", "intakes", "academic_entry", "english", "scholarships"];
++    const core = ["official_link", "tuition", "start_date"];
++    const header = ["measured_utc", "scope", "year", "country", "provider_id", "provider", "provider_code", "type", "courses", "complete", "one_short", "missing_values",
++        ...series.map(t => t + "_present"), ...series.map(t => t + "_last_gap"), ...series.map(t => t + "_reader"), "cycle_copies", "fields_results", "provider_matrix_signals", "provider_matrix_last_gap", "fee_rule", "fee_schedules", "intake_rule", "calendar_year", "entry_sources",
++        "priority_complete", "priority_one_short", ...core.map(t => "priority_" + t + "_present"), ...core.map(t => "priority_" + t + "_last_gap")];
++    const item = (x) => { let s = String(x ?? ""); if (/^[\s]*[=+@-]/.test(s))
++        s = "'" + s; return '"' + s.replaceAll('"', '""') + '"'; };
++    return [header, ...rows.map(r => [r.measured_at, r.scope, r.yr, r.country, r.provider_id, r.display_name, r.cricos, r.kind, r.courses, r.complete, sum(r.last_gaps), 7 * r.courses - sum(r.filled), ...r.filled, ...r.last_gaps, ...r.readers, r.cycle_copies, r.fields_results, r.matrix_signal, r.matrix_last, r.fee_rule, r.schedules, r.intake_rule, r.calendar_year, r.entry_sources, r.priority_complete, sum(r.core_last), ...r.core, ...r.core_last])].map(r => r.map(item).join(",")).join("\r\n");
++}
+diff --git a/src/ui-v1/StudySearchCoverage/coverage.module.css b/src/ui-v1/StudySearchCoverage/coverage.module.css
+new file mode 100644
+index 0000000..dde0657
+--- /dev/null
++++ b/src/ui-v1/StudySearchCoverage/coverage.module.css
+@@ -0,0 +1,259 @@
++.sscRoot *{box-sizing:border-box}
++.sscRoot{--ink:#182824;--text:#30443f;--green:#09634f;--deep:#104c40;--rule:#dee6e3;--muted:#586c66;--back:#f5f8f7;--hover:#f2f7f5;--white:#fff;font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;color:var(--ink);background:var(--back);font-size:16px;font-variant-numeric:tabular-nums;line-height:1.45;-webkit-font-smoothing:antialiased}
++.sscRoot,.sscRoot h1,.sscRoot h2,.sscRoot h3,.sscRoot p,.sscRoot dl,.sscRoot dd{margin:0}
++.sscRoot button,.sscRoot input,.sscRoot select,.sscRoot textarea{font:inherit;color:inherit}.sscRoot button,.sscRoot select{cursor:pointer}.sscRoot button{border:0;background:none;padding:0}.sscRoot button:disabled{cursor:default;opacity:.62}.sscRoot button,.sscRoot a,.sscRoot input,.sscRoot select{touch-action:manipulation}
++.sscRoot button,.sscRoot a{transition:background .15s,border-color .15s,color .15s,box-shadow .15s}
++.sscRoot button:focus-visible,.sscRoot a:focus-visible,.sscRoot .table-box:focus-visible,.sscRoot textarea:focus-visible{outline:3px solid #408dce;outline-offset:2px}
++.sscRoot a,.sscRoot .text-btn{font-size:.875rem;color:var(--green);font-weight:600;text-decoration:underline;text-underline-offset:3px}.sscRoot a:hover,.sscRoot .text-btn:hover{color:#004033}
++.sscRoot svg{flex-shrink:0;vertical-align:middle}.sscRoot ::selection{background:#bcf2d4}
++.sscRoot .wrap{width:min(100% - clamp(36px,6.5vw,116px),1600px);margin:0 auto}
++.sscRoot .mast{background:white;border-bottom:1px solid var(--rule)}
++.sscRoot .mast-inner,.sscRoot .brand,.sscRoot .mast-actions,.sscRoot .plain,.sscRoot .btn,.sscRoot .title-line,.sscRoot .actions,.sscRoot .measured,.sscRoot .heading,.sscRoot .panel-top,.sscRoot .panel-title,.sscRoot .toolbar,.sscRoot .controls,.sscRoot .legend,.sscRoot .seg,.sscRoot .select,.sscRoot .search,.sscRoot .all-title,.sscRoot .foot,.sscRoot .tail,.sscRoot .sheet-top,.sscRoot .icon,.sscRoot .notice,.sscRoot .toast,.sscRoot .db-head,.sscRoot .connection-status,.sscRoot .connection-status span,.sscRoot .priority-info{display:flex;align-items:center}
++.sscRoot .mast-inner{height:68px;gap:22px}
++.sscRoot .brand{gap:10px;font-weight:700;font-size:1.3rem;letter-spacing:-.9px}
++.sscRoot .brand img{display:block}
++.sscRoot .mast-label{padding:1px 0 1px 22px;border-left:1px solid var(--rule);font-size:.9rem;color:var(--muted)}
++.sscRoot .mast-actions{margin-left:auto;gap:10px}
++.sscRoot .plain,.sscRoot .icon{gap:8px;justify-content:center;color:#405450;font-size:.875rem;font-weight:520;padding:9px 12px;border-radius:8px}
++.sscRoot .plain:hover,.sscRoot .icon:hover{background:var(--hover);color:var(--green)}
++.sscRoot .mast-actions .plain:last-child{border:1px solid var(--rule);padding:8px 13px}
++.sscRoot .icon{height:32px;width:32px;padding:0;flex-shrink:0}
++.sscRoot .dot{display:block;border-radius:50%;width:7px;height:7px;background:#0c8b69}
++.sscRoot .heading,.sscRoot .panel-top,.sscRoot .foot,.sscRoot .tail,.sscRoot .sheet-top,.sscRoot .connection-status{justify-content:space-between;gap:16px}
++.sscRoot .title-line{gap:12px}
++.sscRoot h1{font-size:clamp(1.75rem,2.5vw,2.1rem);letter-spacing:-1.35px;line-height:1.2;font-weight:670}
++.sscRoot .year{font-weight:650;color:var(--green);background:#e1eee8;font-size:.875rem;padding:3px 9px;border-radius:7px;letter-spacing:.15px}
++.sscRoot .measured{color:var(--muted);font-size:.875rem;margin-top:8px;gap:7px;flex-wrap:wrap}
++.sscRoot .sep{color:#879b94}
++.sscRoot .actions,.sscRoot .toolbar{gap:10px}
++.sscRoot .btn{justify-content:center;gap:9px;white-space:nowrap;background:white;border:1px solid #d4dfdb;box-shadow:0 1px 2px #12372508;font-weight:580;min-height:40px;padding:9px 16px;font-size:.9rem;border-radius:9px;color:#2c403b}
++.sscRoot .btn:not(:disabled):hover{border-color:#90b1a5;background:#f6faf8}
++.sscRoot .btn.primary{color:white;background:var(--green);border-color:var(--green)}
++.sscRoot .btn.primary:not(:disabled):hover{background:#074f40}
++.sscRoot .summary{margin:26px 0 24px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
++.sscRoot .metric,.sscRoot .panel{border-radius:15px;border:1px solid var(--rule);background:white;box-shadow:0 2px 4px #15382c03,0 1px 2px #15382c04}
++.sscRoot .metric{display:flex;justify-content:space-between;align-items:center;text-align:left;gap:7px;min-height:143px;padding:20px clamp(16px,1.6vw,26px)}
++.sscRoot button.metric:hover{border-color:#84b3a1;box-shadow:0 3px 8px #123f3220}
++.sscRoot .metric-l{font-size:.91rem;color:#445851;font-weight:550}
++.sscRoot .metric strong{display:flex;gap:7px;align-items:center;flex-wrap:wrap;font-size:clamp(1.875rem,2.6vw,2.25rem);line-height:1.1;letter-spacing:-1.2px;font-weight:650;margin:8px 0}
++.sscRoot .metric small,.sscRoot .meta{display:block;color:var(--muted);font-size:.84rem}
++.sscRoot .metric small{font-size:.875rem}
++.sscRoot .feature{background:#104f42;border-color:#104f42;color:white}
++.sscRoot .feature .metric-l,.sscRoot .feature small{color:#dcf1e9}
++.sscRoot .ring{width:clamp(60px,5.4vw,78px);aspect-ratio:1;position:relative;display:grid;place-items:center;color:#bcf191;flex-shrink:0}
++.sscRoot .ring svg{width:100%;height:100%;position:absolute;inset:0}
++.sscRoot .ring b{font-weight:620;font-size:.875rem;color:#fff}
++.sscRoot .priority .ring{color:#5384c7}
++.sscRoot .priority .ring b{color:#325887}
++.sscRoot .symbol{width:46px;aspect-ratio:1;flex-shrink:0;align-self:flex-start;border-radius:13px;display:grid;place-items:center;background:#e8f4ee;color:#197559}
++.sscRoot .symbol.amber{background:#fff3df;color:#ae6b11}
++.sscRoot .delta{color:var(--muted);letter-spacing:0;font-weight:500;font-size:.82rem}
++.sscRoot .up{color:#14744e}.sscRoot .down{color:#a74a36}.sscRoot .feature .delta{color:#defad3}
++.sscRoot .panel{overflow:hidden}
++.sscRoot .panel-top{padding:21px 23px 16px}
++.sscRoot h2{font-size:1.18rem;letter-spacing:-.5px;font-weight:650}
++.sscRoot .panel-title{gap:3px}.sscRoot .hint{color:#6b8179}
++.sscRoot .select,.sscRoot .search{position:relative;height:38px;border:1px solid #d9e1de;border-radius:8px;background:white;flex-shrink:0;gap:8px;font-size:.875rem}
++.sscRoot .select:focus-within,.sscRoot .search:focus-within{outline:2px solid #478c7a;outline-offset:1px}
++.sscRoot .select:hover,.sscRoot .search:hover{border-color:#adbfba}
++.sscRoot .select svg{position:absolute;pointer-events:none;color:#586963}
++.sscRoot .select svg:first-child{left:11px}.sscRoot .select svg:last-child{right:10px}
++.sscRoot .select select,.sscRoot .search input{font-size:.875rem;line-height:1.3;border:0;background:transparent;outline:0;height:100%;min-width:0;color:#31433d}
++.sscRoot .select select{appearance:none;font-weight:510;padding:0 33px 0 35px;width:100%}
++.sscRoot .search{width:clamp(235px,20vw,320px);padding:0 12px;color:#72817c;flex-shrink:1}
++.sscRoot .search input{flex:1;width:100%;padding:0}
++.sscRoot .search input::placeholder{color:#687c74;opacity:1}
++.sscRoot .search .icon{margin-right:-8px}
++.sscRoot .controls{padding:0 23px 19px;gap:17px}
++.sscRoot .seg{gap:2px;border-radius:9px;background:#eff3f1;padding:4px;flex-wrap:wrap}
++.sscRoot .seg button{white-space:nowrap;border-radius:6px;font-size:.875rem;font-weight:520;line-height:1.3;padding:7px 14px;color:#50615c}
++.sscRoot .seg button[aria-pressed=true]{color:#0a5c49;font-weight:630;box-shadow:0 1px 4px #172a2320,0 0 0 1px #213d3010;background:white}
++.sscRoot .seg button:hover:not([aria-pressed=true]){background:#e4eae7;color:#183a30}
++.sscRoot .legend{margin-left:auto;gap:8px;color:var(--muted);font-size:.8125rem;text-align:right}
++.sscRoot .swatches{display:flex;gap:2px}
++.sscRoot .swatches i{width:20px;height:11px;display:block}
++.sscRoot .swatches i:first-child{border-radius:3px 0 0 3px}.sscRoot .swatches i:last-child{border-radius:0 3px 3px 0}
++.sscRoot .field-select{border:0;background:transparent;border-radius:0;border-left:1px solid var(--rule);height:25px}
++.sscRoot .field-select select{padding-right:22px;padding-left:39px;font-weight:570}.sscRoot .field-select svg:first-child{left:15px}.sscRoot .field-select svg:last-child{right:0}
++.sscRoot .priority-info{background:#f3f7fc;border-top:1px solid #dbe6f4;gap:9px;font-size:.875rem;padding:11px 22px;color:#334e73}
++.sscRoot .priority-info button{margin-left:auto;white-space:nowrap}
++.sscRoot .table-box{border-top:1px solid var(--rule);overflow:auto;max-height:clamp(480px,68vh,920px);scrollbar-width:thin;scrollbar-color:#bfd1ca transparent;isolation:isolate}
++.sscRoot table{border-collapse:separate;border-spacing:0;table-layout:fixed;width:100%;font-size:.875rem}
++.sscRoot .table-box table{min-width:1150px}
++.sscRoot .table-box table.core{min-width:810px}
++.sscRoot .name-col{width:21%}.sscRoot .course-col{width:7.1%}.sscRoot .end-col{width:7.6%}.sscRoot .core .name-col{width:31%}.sscRoot .core .course-col,.sscRoot .core .end-col{width:10.8%}
++.sscRoot th,.sscRoot td{border-bottom:1px solid #e8eeeb;text-align:center;font-weight:450;padding:6px 4px;color:var(--text)}
++.sscRoot .table-box thead th{position:sticky;top:0;z-index:2;background:#f6f8f7;border-color:var(--rule);padding:0;font-size:.825rem;height:51px;color:#51615b;font-weight:580}
++.sscRoot .table-box thead button{width:100%;min-height:50px;display:flex;align-items:center;gap:3px;text-align:center;justify-content:center;padding:4px 3px;line-height:1.25;font-size:inherit;font-weight:inherit}
++.sscRoot .table-box thead button:hover{color:var(--green);background:#ebf1ee}
++.sscRoot .table-box thead svg{opacity:.42}.sscRoot .table-box thead .sort-active svg,.sscRoot .table-box thead button:hover svg{opacity:1}
++.sscRoot .table-box thead .sort-active{color:var(--green)}
++.sscRoot .table-box th:first-child{position:sticky;left:0;z-index:1;text-align:left;background:white;padding:0 12px 0 23px}
++.sscRoot .table-box thead th:first-child{z-index:4;background:#f6f8f7}
++.sscRoot .table-box thead th:first-child button{justify-content:flex-start;padding-left:0}
++.sscRoot .table-box .aggregate th,.sscRoot .table-box .aggregate td{font-weight:650;background:#f0f6f3;color:#123e33;border-color:#d5e3dc;padding-top:9px;padding-bottom:9px}
++.sscRoot .all-title{gap:8px;font-weight:650;font-size:.9rem;white-space:nowrap}
++.sscRoot .all-title span{font-size:.8rem;font-weight:600;color:#446758;background:#dcebe4;padding:1px 7px;border-radius:20px}
++.sscRoot .table-box tbody tr.item{cursor:pointer}
++.sscRoot .table-box tbody tr.item:hover td,.sscRoot .table-box tbody tr.item:hover th,.sscRoot .table-box tbody tr.item:focus-within th,.sscRoot .table-box tbody tr.item:focus-within td{background:#f7faf8}
++.sscRoot .provider{width:100%;min-height:49px;padding:7px 0;display:flex;align-items:center;text-align:left;font-size:.9rem;font-weight:530;color:#243932;line-height:1.32}
++.sscRoot .provider span:first-child{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
++.sscRoot .item:hover .provider{color:#08654f;text-decoration:underline;text-underline-offset:3px}
++.sscRoot .number{font-size:.9rem;font-weight:500}
++.sscRoot .bold,.sscRoot .table-box .aggregate .bold{font-weight:650;color:#0b644c}
++.sscRoot .short{color:#475e55}
++.sscRoot .heat{display:flex;align-items:center;justify-content:center;min-height:33px;border-radius:6px;font-size:.875rem;line-height:1.2;font-weight:550;padding:5px 2px}
++.sscRoot .aggregate .heat{font-weight:650}
++.sscRoot .tiny{background:#fbe4da;color:#993f27}.sscRoot .low{background:#faeed5;color:#855717}.sscRoot .mid{background:#f7f3da;color:#6f5d1b}.sscRoot .good{background:#e9f2df;color:#466429}.sscRoot .high{background:#d3eddf;color:#1d6249}.sscRoot .deep{background:#b3e5cf;color:#07583c}
++.sscRoot .neutral{background:#e8eff5;color:#3e5b73}
++.sscRoot .empty{color:#70847b;background:#f4f7f5}.sscRoot .gap{background:#fcf0df;color:#86501c}.sscRoot .last{background:#e0edf9;color:#284e79}
++.sscRoot .foot,.sscRoot .tail{font-size:.8125rem;color:var(--muted);flex-wrap:wrap;gap:6px 12px}
++.sscRoot .foot{padding:15px 23px;border-top:1px solid var(--rule)}
++.sscRoot .tail{padding:16px 1px}.sscRoot .tail button{font-size:inherit}
++.sscRoot .empty-state{display:grid;justify-items:center;gap:12px;padding:46px 12px;color:#52605b}
++.sscRoot .sr{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
++.sscRoot .notice,.sscRoot .toast{gap:10px;flex-wrap:wrap;font-size:.9rem;padding:12px 15px;border-radius:10px}
++.sscRoot .alert{color:#8d3c1e;background:#fff1e3;border:1px solid #efdbbf;margin-top:18px}
++.sscRoot .alert .icon{margin-left:auto}
++.sscRoot .toast{position:fixed;right:24px;bottom:24px;background:#153a30;box-shadow:0 4px 18px #0e2a1d24;color:white;z-index:10;max-width:calc(100vw - 48px)}
++.sscRoot .spin{animation:spin 1.4s linear infinite}
++@keyframes spin{to{transform:rotate(360deg)}}
++@media(prefers-reduced-motion:reduce){.sscRoot *{animation:none!important;transition:none!important}}
++
++.sscRoot .sheet{padding:0;margin:0 0 0 auto;position:fixed;top:0;right:0;border:0;width:min(600px,100%);max-width:100%;height:100dvh;max-height:100dvh;color:var(--ink);box-shadow:-16px 0 70px #061f2414}
++.sscRoot .sheet::backdrop{background:#0e302c52}
++.sscRoot .sheet-inside{display:flex;flex-direction:column;height:100%;background:white}
++.sscRoot .sheet-top{padding:16px 24px;border-bottom:1px solid var(--rule)}.sscRoot .sheet-top h2{font-size:1.1rem}
++.sscRoot .sheet-body{overflow:auto;padding:26px 26px 50px;font-size:1rem;line-height:1.55;color:var(--text)}
++.sscRoot .sheet-body h3{font-size:1.04rem;margin:24px 0 10px;color:var(--ink);letter-spacing:-.3px;line-height:1.4}
++.sscRoot .sheet-body h3:first-child,.sscRoot .sheet-body .db-head h3{margin:0 0 5px}
++.sscRoot .sheet-body .provider-title{font-size:1.4rem;overflow-wrap:anywhere}
++.sscRoot .sheet-body p{margin:11px 0 17px}
++.sscRoot .mini-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
++.sscRoot .mini-grid div{background:#f0f6f3;display:flex;flex-direction:column;border-radius:10px;padding:13px;color:#155747}
++.sscRoot .mini-grid span,.sscRoot .mini-grid small{font-size:.84rem}
++.sscRoot .mini-grid strong{font-size:1.5rem}
++.sscRoot .detail-table{overflow:auto}
++.sscRoot .detail-table table{table-layout:auto;min-width:430px}
++.sscRoot .detail-table th{text-align:left;font-weight:550}
++.sscRoot .detail-table thead th{font-size:.8rem;padding:10px 6px;background:#f4f7f6}
++.sscRoot .detail-table th:first-child{padding-left:8px}.sscRoot .detail-table thead th:not(:first-child){text-align:center}
++.sscRoot .detail-table small{display:block;color:var(--muted);font-size:.8rem}
++.sscRoot .tag{display:inline-flex;line-height:1.3;justify-content:center;align-items:center;padding:3px 7px;font-size:.8125rem;border-radius:6px}
++.sscRoot .data-list div{display:flex;align-items:center;justify-content:space-between;gap:12px;font-size:.9rem;padding:9px 0;border-bottom:1px solid var(--rule)}.sscRoot .data-list dd,.sscRoot .explain dt{font-weight:600}
++.sscRoot .explain div{display:grid;grid-template-columns:125px 1fr;gap:12px;padding:10px 0;border-bottom:1px solid var(--rule);font-size:.92rem}
++.sscRoot .links{display:grid;gap:8px}
++.sscRoot .db-head{gap:10px;color:var(--green)}.sscRoot .sheet-body .db-head h3{margin:0;font-size:1.18rem}
++.sscRoot .db-head+.meta{margin-top:4px}
++.sscRoot .connection-status{padding:13px;background:#eff6f2;border-radius:10px;font-size:.875rem;color:var(--green);flex-wrap:wrap;gap:6px}
++.sscRoot .connection-status span{gap:6px;font-weight:580}
++.sscRoot .sheet .remove{margin-top:15px}
++.sscRoot .manual{padding-top:13px;margin-top:24px;border-top:1px solid var(--rule)}
++.sscRoot .manual .plain{width:100%;justify-content:flex-start;padding:11px 0;font-size:.98rem;font-weight:600;color:var(--green)}
++.sscRoot .manual .plain span{margin-left:auto;font-size:1.35rem}
++.sscRoot .file,.sscRoot textarea{width:100%;font-size:.92rem}
++.sscRoot .file{margin:15px 0}.sscRoot .file::file-selector-button{padding:8px;margin-right:10px;cursor:pointer;background:#fff;border:1px solid var(--rule);border-radius:7px}
++.sscRoot textarea{resize:vertical;padding:12px;border:1px solid #c5d2cd;border-radius:9px;min-height:90px;margin:0 0 8px}
++@container ssCoverage (min-width:1460px){.sscRoot .table-box thead th{font-size:.875rem}.sscRoot .table-box th:first-child{padding-left:25px}.sscRoot .provider{min-height:53px}.sscRoot .heat{min-height:35px}}
++@container ssCoverage (max-width:1180px){.sscRoot .wrap{width:calc(100% - 48px)}.sscRoot .summary{gap:12px}.sscRoot .metric{padding:17px 15px;min-height:133px}.sscRoot .metric small{font-size:.8125rem}.sscRoot .ring{width:55px}.sscRoot .ring b{font-size:.8125rem}.sscRoot .symbol{width:38px}.sscRoot .table-box th:first-child{box-shadow:1px 0 0 #dce7e2}.sscRoot .table-box table{min-width:1120px}.sscRoot .controls{gap:10px}.sscRoot .seg button{padding-inline:12px}.sscRoot .swatches i{width:14px}}
++@container ssCoverage (max-width:1000px){.sscRoot .wrap{width:calc(100% - 36px)}.sscRoot .summary{grid-template-columns:repeat(2,minmax(0,1fr))}.sscRoot .metric{padding:16px 20px;min-height:120px}.sscRoot .metric small{font-size:.875rem}.sscRoot .ring{width:68px}.sscRoot .ring b{font-size:.875rem}.sscRoot .panel-top,.sscRoot .controls{padding-inline:17px}.sscRoot .legend{display:none}.sscRoot .field-select{margin-left:auto}.sscRoot .mast-inner{height:62px}.sscRoot .name-col{width:200px}.sscRoot .mast-label{display:none}.sscRoot .panel-title{white-space:nowrap}.sscRoot .summary{margin-top:20px}.sscRoot .table-box th:first-child{padding-left:16px}.sscRoot .symbol{width:42px}.sscRoot .table-box table.core{min-width:780px}}
++@container ssCoverage (max-width:810px){.sscRoot .panel-top{align-items:stretch;flex-direction:column;gap:12px;padding-bottom:12px}.sscRoot .search{flex:1}.sscRoot .heading{align-items:flex-start}.sscRoot .actions{flex-shrink:0;gap:7px}.sscRoot .btn{padding-inline:12px}.sscRoot .heading .actions{margin-top:8px}.sscRoot .seg button{padding-inline:9px}.sscRoot .table-box .aggregate th,.sscRoot .table-box .aggregate td{padding-block:7px}.sscRoot .mast-actions{gap:5px}.sscRoot .mast-inner{gap:8px}}
++@container ssCoverage (max-width:690px){.sscRoot .wrap{width:calc(100% - 28px)}.sscRoot .brand{font-size:1.16rem;gap:7px}.sscRoot .brand img{width:30px;height:30px}.sscRoot .mast-actions .plain span{display:none}.sscRoot .mast-actions .plain,.sscRoot .mast-actions .plain:last-child{padding:0;min-width:40px;height:40px;border:0;gap:4px}.sscRoot .mast-actions svg{width:19px;height:19px}.sscRoot .mast-inner{height:58px}.sscRoot .heading{flex-direction:column;gap:14px}.sscRoot .heading .actions{margin-top:0}.sscRoot .heading .btn{flex:1}.sscRoot .heading .actions{width:100%}.sscRoot .measured{font-size:.8rem;gap:5px}.sscRoot .summary{gap:9px;margin:17px 0}.sscRoot .metric{padding:14px;min-height:116px;position:relative;border-radius:12px}.sscRoot .metric strong{font-size:1.7rem}.sscRoot .metric-l,.sscRoot .metric small{font-size:.82rem}.sscRoot .metric-l{font-weight:600}.sscRoot .metric .symbol{display:none}.sscRoot .metric .ring{position:absolute;right:12px;top:12px;width:45px}.sscRoot .metric .ring b{font-size:.69rem}.sscRoot .metric .delta{font-size:.78rem}.sscRoot .panel-top,.sscRoot .controls{padding:14px}.sscRoot .panel-top{gap:10px}.sscRoot .controls{padding-top:0;flex-wrap:wrap;justify-content:space-between}.sscRoot .seg{width:100%;flex-wrap:nowrap;justify-content:space-between;gap:0;padding:3px}.sscRoot .seg button{font-size:.8125rem;flex:1;padding:9px 5px}.sscRoot .toolbar{flex-wrap:wrap;gap:10px}.sscRoot .search{flex:1 0 100%}.sscRoot .select:not(.field-select){width:100%}.sscRoot .select select,.sscRoot .search input{font-size:1rem}.sscRoot .select,.sscRoot .search{height:42px}.sscRoot .select.field-select{border-left:0;height:32px}.sscRoot .field-select select{font-size:.875rem}.sscRoot .field-select svg:first-child{left:0}.sscRoot .field-select select{padding-left:23px}
++.sscRoot .legend{display:flex;order:1;font-size:.78rem;gap:5px;text-align:left;max-width:53%}.sscRoot .swatches i{width:12px}.sscRoot .field-select{order:2}.sscRoot .priority-info{flex-wrap:wrap;padding:10px 15px}.sscRoot .priority-info svg{display:none}.sscRoot .table-box th:first-child{padding-left:12px;padding-right:8px}.sscRoot .name-col,.sscRoot .core .name-col{width:150px}.sscRoot .table-box table{min-width:1040px}.sscRoot .provider{font-size:.85rem;min-height:54px}.sscRoot .provider span:first-child{-webkit-line-clamp:3}.sscRoot .all-title{font-size:.8rem;gap:5px}.sscRoot .all-title svg{display:none}.sscRoot .table-box .course-col{width:78px}.sscRoot .foot{padding:14px}.sscRoot .sheet-top{padding:12px 16px}.sscRoot .sheet-body{padding:20px 16px 40px}.sscRoot .sheet-body .provider-title{font-size:1.23rem}.sscRoot .mini-grid{gap:6px}.sscRoot .mini-grid div{padding:10px}.sscRoot .mini-grid span,.sscRoot .mini-grid small{font-size:.8rem}.sscRoot .explain div{grid-template-columns:1fr;gap:3px}.sscRoot .table-box .end-col{width:81px}}
++@container ssCoverage (max-width:510px){.sscRoot .metric{padding:13px 12px;min-height:110px}.sscRoot .metric .ring{width:auto;right:10px;top:45%;transform:translateY(-2px);display:block;aspect-ratio:auto}.sscRoot .metric .ring svg{display:none}.sscRoot .metric .ring b{font-size:.78rem}.sscRoot .seg button{font-size:.78rem;padding:10px 3px}.sscRoot .metric small{font-size:.78rem}.sscRoot .metric .delta{display:none}.sscRoot .panel-top,.sscRoot .controls{padding-inline:11px}.sscRoot .metric strong{margin:7px 0}.sscRoot .metric-l{font-size:.875rem}.sscRoot .metric small{line-height:1.25}.sscRoot .table-box{max-height:70vh}}
++@container ssCoverage (max-width:395px){.sscRoot .metric .ring{position:static;display:none}.sscRoot .summary{gap:8px}.sscRoot .metric{padding:12px 10px;min-height:105px}.sscRoot .metric strong{font-size:1.55rem}.sscRoot .heading .btn{padding-inline:8px}.sscRoot .seg{flex-wrap:wrap}.sscRoot .seg button{min-width:30%}.sscRoot .wrap{width:calc(100% - 20px)}.sscRoot .legend{max-width:48%}.sscRoot .swatches i{width:8px}.sscRoot .measured svg{display:none}.sscRoot .name-col,.sscRoot .core .name-col{width:126px}.sscRoot .all-title span{display:none}.sscRoot .field-select select{font-size:.82rem}}
++@media(pointer:coarse){.sscRoot .btn,.sscRoot .plain,.sscRoot .select,.sscRoot .icon,.sscRoot .seg button{min-height:42px}.sscRoot .table-box button{min-height:44px}}
++/* Global filters and the two views of writer activity */
++.sscRoot .mast-inner{height:60px}
++.sscRoot .filter-strip{display:grid;grid-template-columns:minmax(180px,1.05fr) minmax(220px,1.55fr) minmax(245px,1.1fr) auto;align-items:center;gap:16px;margin:20px 0 16px}
++.sscRoot .global-filter,.sscRoot .filter-name,.sscRoot .filter-select,.sscRoot .flow-head,.sscRoot .micro,.sscRoot .micro-controls,.sscRoot .flow-score,.sscRoot .total-ops,.sscRoot .scale-mode,.sscRoot .reason-note,.sscRoot .chart-legend,.sscRoot .chart-legend span,.sscRoot .held,.sscRoot .hour-active,.sscRoot .no-feed{display:flex;align-items:center}
++.sscRoot .global-filter,.sscRoot .micro{min-width:0;border-radius:9px;background:white;border:1px solid #d6e0dc;position:relative}
++.sscRoot .global-filter:focus-within,.sscRoot .micro:focus-within{outline:2px solid #478c7a;outline-offset:1px}
++.sscRoot .global-filter:hover,.sscRoot .micro:hover{border-color:#a1b7af}
++.sscRoot .filter-name{gap:7px;font-size:.84rem;color:#546b62;padding:0 13px;border-right:1px solid #e0e7e4;white-space:nowrap}
++.sscRoot .filter-select{position:relative;min-width:0;flex:1}
++.sscRoot .filter-select select,.sscRoot .micro select{width:100%;font-weight:550;font-size:.875rem;appearance:none;background:none;color:var(--ink);min-width:0;outline:0;border:none;height:40px;padding:0 32px 0 12px;text-overflow:ellipsis;white-space:nowrap}
++.sscRoot .filter-select svg,.sscRoot .micro svg{position:absolute;pointer-events:none;right:11px;color:#516963}
++.sscRoot .reset{font-size:.875rem;color:var(--green);font-weight:600;min-height:38px;padding:0 4px}
++.sscRoot .reset:disabled{color:#697973;opacity:.82}.sscRoot .reset:not(:disabled):hover{text-decoration:underline}
++.sscRoot .summary{margin:16px 0;gap:16px}
++.sscRoot .metric{min-height:121px;padding-top:15px;padding-bottom:15px}
++.sscRoot .metric strong{margin:6px 0;font-size:clamp(1.75rem,2.35vw,2.15rem)}
++.sscRoot .ring{width:clamp(60px,5vw,74px)}
++.sscRoot .metric .symbol{width:40px;border-radius:11px}
++.sscRoot .flow-panel{display:grid;grid-template-columns:minmax(0,1.59fr) minmax(380px,1fr);gap:0;margin:0 0 18px;background:white;border:1px solid var(--rule);border-radius:15px;box-shadow:0 1px 3px #15382c06}
++.sscRoot .trends,.sscRoot .reasons{min-width:0;padding:17px 22px 15px}
++.sscRoot .reasons{border-left:1px solid var(--rule);display:flex;flex-direction:column}
++.sscRoot .flow-head,.sscRoot .flow-score,.sscRoot .reason-note{gap:12px;justify-content:space-between;flex-wrap:wrap}
++.sscRoot .flow-head{min-height:32px}.sscRoot .flow-head h2{font-size:1.1rem;letter-spacing:-.35px}
++.sscRoot .micro-controls{gap:7px}
++.sscRoot .micro{border-radius:7px;position:relative}
++.sscRoot .micro select{height:31px;padding:0 27px 0 29px;font-size:.84rem;font-weight:500}
++.sscRoot .micro.period select{padding-left:10px}
++.sscRoot .micro svg{right:8px}.sscRoot .micro svg:first-child{left:9px}
++.sscRoot .total-ops{gap:6px;color:var(--muted);font-size:.875rem;flex-wrap:wrap}
++.sscRoot .total-ops strong{font-size:1.45rem;font-weight:660;color:var(--ink);letter-spacing:-.6px;line-height:1.25}
++.sscRoot .total-ops b{font-weight:600;color:var(--ink)}.sscRoot .divider{color:#92a29a;margin-inline:1px}
++.sscRoot .flow-score{margin:10px 0 8px;row-gap:7px}
++.sscRoot .scale-mode{padding:3px;gap:2px;background:#eef3f0;border-radius:7px}
++.sscRoot .scale-mode button{border-radius:5px;font-size:.8125rem;color:#476358;font-weight:520;padding:4px 10px}
++.sscRoot .scale-mode button[aria-pressed=true]{color:#075641;font-weight:650;box-shadow:0 1px 3px #14362e1f;background:white}
++.sscRoot .chart{height:104px;position:relative;margin:17px 3px 29px 45px}
++.sscRoot .chart-grid,.sscRoot .plot{position:absolute;inset:0}
++.sscRoot .chart-grid div{position:absolute;width:100%;border-bottom:1px dashed #dfe8e3}
++.sscRoot .chart-grid div:last-child{border-bottom:1px solid #cddbd4}
++.sscRoot .chart-grid span{position:absolute;right:calc(100% + 9px);font-size:.75rem;line-height:1;color:#596b65;transform:translateY(-50%)}
++.sscRoot .plot{display:flex}
++.sscRoot .bucket{display:flex;align-items:end;justify-content:center;flex:1;min-width:0;position:relative;border-radius:4px 4px 0 0}
++.sscRoot .stack{height:100%;display:flex;flex-direction:column-reverse;max-width:42px;width:68%;justify-content:flex-start}
++.sscRoot .stack span{display:block;min-height:1px}
++.sscRoot .stack span:last-child{border-radius:3px 3px 0 0}
++.sscRoot .bucket.partial{background:repeating-linear-gradient(-45deg,#edf4f0 0 2px,#f8faf9 2px 5px)}
++.sscRoot .bucket .zero{background:#c9d9d3;height:2px}
++.sscRoot .bucket:hover,.sscRoot .bucket.chosen,.sscRoot .bucket:focus-visible{background:#e1f0ea;box-shadow:0 0 0 1px #bbd7cb}
++.sscRoot .bucket.chosen{box-shadow:0 0 0 1px #3d9b7c}
++.sscRoot .tick{font-weight:430;position:absolute;top:calc(100% + 5px);font-size:.75rem;color:#546963;white-space:nowrap}
++.sscRoot .tick.now{color:#126248;font-weight:570}
++.sscRoot .chart-under{font-size:.8125rem;color:#51645d}
++.sscRoot .chart-legend{gap:7px 18px;flex-wrap:wrap;margin-top:30px}
++.sscRoot .chart-legend span{gap:6px}
++.sscRoot .chart-legend b{font-weight:610;color:var(--ink)}
++.sscRoot .chart-legend i{width:10px;height:10px;border-radius:3px}
++.sscRoot .chart-foot{margin-top:7px;min-height:19px;font-size:.8125rem}
++.sscRoot .chart-foot b{font-weight:580;color:var(--ink)}
++.sscRoot .reason-note{font-size:.8125rem;color:#576b63;min-height:25px;margin:8px 0 9px}
++.sscRoot .hour-active{gap:5px;border-radius:6px;background:#e0f3ea;padding:3px 6px;color:var(--green);font-weight:590}
++.sscRoot .cause-list{flex:1;display:flex;flex-direction:column;gap:8px;justify-content:center}
++.sscRoot .cause{flex-shrink:0;display:grid;grid-template-columns:minmax(0,1fr) auto 52px;gap:4px 9px;font-size:.875rem;line-height:1.35;text-align:right;color:var(--text);padding:1px 0;align-items:center}
++.sscRoot .cause span:first-child{text-align:left}.sscRoot .cause b{font-weight:550;color:#485d56}.sscRoot .cause strong{font-weight:620;color:var(--ink)}
++.sscRoot .cause .track{background:#eff3f0;border-radius:4px;display:block;height:5px;grid-column:1/-1;overflow:hidden}
++.sscRoot .track i{display:block;height:100%;background:#e3b468;border-radius:4px}
++.sscRoot .cause:first-child .track i{background:#cc763f}
++.sscRoot .cause:hover span:first-child{text-decoration:underline;text-underline-offset:3px}
++.sscRoot .held{font-size:.8125rem;gap:7px;color:#586c64;margin-top:13px}.sscRoot .held svg{color:#9b6421}
++.sscRoot .held b{color:#8c551e}
++.sscRoot .no-feed{padding:13px 17px;background:#edf3f8;color:#36566c;margin-bottom:17px;font-size:.9rem;border-radius:10px;gap:10px}
++.sscRoot .quiet,.sscRoot .empty-country{margin:auto;color:var(--muted);text-align:center;font-size:.92rem}
++.sscRoot .empty-country{display:grid;gap:12px;justify-items:center;padding:48px 20px}.sscRoot .empty-country h2{color:var(--ink)}
++.sscRoot .overline{color:var(--green);font-weight:650;font-size:.92rem}
++.sscRoot .reasons-dl div{grid-template-columns:150px 1fr}
++.sscRoot .reasons-dl small{color:#9b551b;display:block;font-size:.81rem;margin-top:4px}
++.sscRoot .top-providers button{width:100%;display:flex;align-items:center;justify-content:space-between;gap:20px;border-bottom:1px solid var(--rule);text-align:left;font-size:.9rem;padding:9px 4px}
++.sscRoot .top-providers button span{color:var(--green);text-decoration:underline;text-underline-offset:3px}
++.sscRoot .top-providers button:hover{background:var(--hover)}
++.sscRoot .panel-top{padding:16px 22px 12px}.sscRoot .controls{padding-bottom:15px}
++.sscRoot .panel-title h2{overflow-wrap:anywhere;white-space:normal}
++@container ssCoverage (max-width:1180px){.sscRoot .filter-strip{gap:11px}.sscRoot .filter-name{font-size:.82rem;padding:0 10px}.sscRoot .filter-name svg{display:none}.sscRoot .trends,.sscRoot .reasons{padding:15px 17px}.sscRoot .flow-panel{grid-template-columns:minmax(0,1.5fr) minmax(350px,1fr)}.sscRoot .total-ops{font-size:.83rem}.sscRoot .summary{gap:12px}.sscRoot .micro select{font-size:.82rem}.sscRoot .chart{margin-left:40px}}
++@container ssCoverage (max-width:980px){.sscRoot .flow-panel{grid-template-columns:minmax(0,1.33fr) minmax(304px,1fr)}.sscRoot .flow-score{gap:6px}.sscRoot .total-ops{width:100%}.sscRoot .filter-strip{grid-template-columns:1fr 1.3fr 1.2fr auto}.sscRoot .global-filter{display:block}.sscRoot .filter-name{border:none;padding:6px 10px 0;font-size:.765rem}.sscRoot .filter-select select{padding-left:10px;height:34px}.sscRoot .summary{gap:11px}.sscRoot .metric{min-height:104px;padding:12px 16px}.sscRoot .trends,.sscRoot .reasons{padding:14px}.sscRoot .flow-head{gap:7px;row-gap:5px}.sscRoot .flow-head h2{font-size:1.025rem}.sscRoot .chart-legend{gap:6px 10px}.sscRoot .tick{font-size:.73rem}.sscRoot .chart{height:100px}.sscRoot .cause{font-size:.84rem;column-gap:6px}.sscRoot .cause-list{gap:11px}.sscRoot .ring{width:61px}}
++@container ssCoverage (max-width:795px){.sscRoot .flow-panel{display:block}.sscRoot .reasons{border-top:1px solid var(--rule);border-left:0}.sscRoot .total-ops{width:auto}.sscRoot .filter-strip{grid-template-columns:1fr 1fr auto}.sscRoot .global-filter:nth-child(2){grid-area:2 / 1 / 3 / 4}.sscRoot .cause-list{gap:8px}.sscRoot .tick{font-size:.75rem}.sscRoot .panel-top{padding:14px}.sscRoot .filter-strip{margin:15px 0 12px}.sscRoot .summary{margin:12px 0}.sscRoot .metric .symbol{width:36px}.sscRoot .metric{padding:11px 15px}.sscRoot .cause{font-size:.875rem}.sscRoot .flow-head h2{font-size:1.06rem}}
++@container ssCoverage (max-width:550px){.sscRoot .filter-strip{gap:8px;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr)}.sscRoot .global-filter:nth-child(2){grid-area:2/1/3/2}.sscRoot .global-filter:nth-child(3){grid-area:1/2/2/3}.sscRoot .reset{border:1px solid var(--rule);background:#fff;border-radius:8px;min-height:100%}.sscRoot .filter-select select{font-size:.86rem;padding-right:22px}.sscRoot .filter-select svg{right:6px}.sscRoot .global-filter:nth-child(2){grid-column:1/-1;margin-right:76px}.sscRoot .reset{grid-area:2/2/3/3;justify-self:end;width:68px}.sscRoot .metric{padding:12px 10px}.sscRoot .metric strong{font-size:1.55rem}.sscRoot .chart{margin-left:35px;height:112px}.sscRoot .chart-legend{gap:7px 12px;font-size:.8rem}.sscRoot .chart-foot{font-size:.8rem}.sscRoot .micro select{font-size:.84rem}.sscRoot .flow-score{flex-wrap:wrap;row-gap:6px}.sscRoot .chart .tick{font-size:.7rem}.sscRoot .flow-head h2{font-size:1.035rem}.sscRoot .trends,.sscRoot .reasons{padding:14px 13px}.sscRoot .chart-grid span{font-size:.71rem;right:calc(100% + 5px)}.sscRoot .chart-legend span{gap:5px}.sscRoot .tick.now{right:0}.sscRoot .chart .bucket:nth-last-child(2) .tick:not(.now){display:none}.sscRoot .reasons-dl div{grid-template-columns:1fr}.sscRoot .chart-under{margin-top:8px}}
++@container ssCoverage (max-width:425px){.sscRoot .chart .bucket:nth-child(2n) .tick:not(.now){display:none}.sscRoot .chart .bucket:nth-last-child(4) .tick:not(.now){display:none}.sscRoot .summary{gap:8px}.sscRoot .filter-select select{font-size:.82rem}.sscRoot .metric strong{font-size:1.45rem}.sscRoot .causes{font-size:.81rem}.sscRoot .chart-legend{display:grid;grid-template-columns:1fr 1fr}}
++@media(pointer:coarse){.sscRoot .micro select,.sscRoot .scale-mode button{height:40px}.sscRoot .cause-list{gap:2px}.sscRoot .cause{min-height:44px}.sscRoot .filter-select select{height:40px}}
++
++.sscRoot{container-name:ssCoverage;container-type:inline-size;width:100%;min-width:0;isolation:isolate;text-align:left;color-scheme:light}
++.sscRoot .wrap{width:100%;padding:16px clamp(10px,1.25cqw,24px) 22px;max-width:1800px}
++.sscRoot .actions{flex-wrap:wrap}.sscRoot .actions .text-btn{margin-right:5px}
++.sscRoot .loadingBox,.sscRoot.switchBar{padding:16px 20px}.sscRoot .loadingBox p{margin:12px 0 18px}
++.sscRoot .tail{align-items:flex-start;gap:12px}.sscRoot .tail span{flex:1}.sscRoot .tail button{white-space:nowrap}
++@container ssCoverage (max-width:940px){.sscRoot .heading{align-items:flex-start;flex-direction:column;gap:12px}.sscRoot .heading .actions{margin:0;width:auto}.sscRoot .actions .plain span{display:none}}
++@container ssCoverage (max-width:600px){.sscRoot .heading .actions{width:100%;display:flex;justify-content:space-between}.sscRoot .actions .btn{flex:auto}.sscRoot .tail{flex-wrap:wrap}}
+diff --git a/src/ui-v1/StudySearchCoverage/dashboard.jsx b/src/ui-v1/StudySearchCoverage/dashboard.jsx
+new file mode 100644
+index 0000000..2e0ba38
+--- /dev/null
++++ b/src/ui-v1/StudySearchCoverage/dashboard.jsx
+@@ -0,0 +1,202 @@
++import React from 'react'
++import { cx } from './styles.js';
++import { useEffect, useRef, useState } from "react";
++import { BookOpen, Building2, Search, ArrowDownUp, ChevronDown, ChevronUp, RefreshCw, Download, Clock3, Globe2, GraduationCap, X, Layers, ClipboardCheck, BarChart3, CheckCircle2, TriangleAlert, CircleHelp, Settings2 } from "lucide-react";
++import { aggregate, csv, num, priorityFields, rate, sum, when } from "./coverage.js";
++import { Activity } from "./activity.jsx";
++import { Details, Help, Sheet } from "./panels.jsx";
++const modes = ["Coverage", "Filled", "Missing", "One short", "Readers"];
++const fieldLabels = ["Description", "Official link", "Fees", "Intakes", "Academic entry", "English", "Scholarships"];
++const clean = (s) => s.split(";")[0].split(", The University of Newcastle")[0].replace(/ \((RMIT|UniMelb|Deakin|UoN|UTas|UTS)\)$/, "").replace(/ Limited$/, "");
++const getValues = (r, core) => core ? r.core : r.filled;
++const getLast = (r, core) => core ? r.core_last : r.last_gaps;
++const getFull = (r, core) => core ? r.priority_complete : r.complete;
++const shade = (a, n) => !n ? "" : a === n ? "deep" : a / n >= 0.8 ? "high" : a / n >= 0.6 ? "good" : a / n >= 0.4 ? "mid" : a / n >= 0.2 ? "low" : "tiny";
++function score(r, k, m, core) {
++    if (k === "courses")
++        return r.courses;
++    if (k === "complete")
++        return getFull(r, core);
++    if (k === "short")
++        return sum(getLast(r, core));
++    if (typeof k !== "number")
++        return 0;
++    const a = getValues(r, core)[k];
++    if (m === "Missing")
++        return r.courses - a;
++    if (m === "One short")
++        return getLast(r, core)[k];
++    if (m === "Coverage")
++        return r.courses ? a / r.courses : 0;
++    if (m === "Readers" && "readers" in r)
++        return ["No", "Built, not run", "Source only", "Partial", "Yes"].indexOf(r.readers[k]);
++    return a;
++}
++function download(rows) {
++    const href = URL.createObjectURL(new Blob(["\uFEFF" + csv(rows)], { type: "text/csv;charset=utf-8" }));
++    const a = document.createElement("a");
++    a.href = href;
++    a.download = "StudySearch-" + rows[0].scope + "-" + rows[0].yr + "-" + rows[0].measured_at.replace(/[^0-9]/g, "").slice(0, 14) + "Z.csv";
++    document.body.appendChild(a);
++    a.click();
++    a.remove();
++    setTimeout(() => URL.revokeObjectURL(href), 2000);
++}
++function Ring({ n, total }) {
++    const p = total ? n / total : 0;
++    return <div className={cx("ring")} aria-label={rate(n, total) + " of courses"}><svg viewBox="0 0 76 76" aria-hidden="true"><circle cx="38" cy="38" r="34" fill="none" stroke="currentColor" opacity=".17" strokeWidth="6"/><circle cx="38" cy="38" r="34" fill="none" stroke="currentColor" strokeLinecap={n ? "round" : "butt"} strokeWidth="6" pathLength="100" strokeDasharray={p * 100 + " 100"} transform="rotate(-90 38 38)"/></svg><b>{rate(n, total)}</b></div>;
++}
++function Delta({ change }) {
++    if (change === undefined)
++        return null;
++    return <span title="Change since the previous refresh" className={cx("delta " + (change > 0 ? "up" : change < 0 ? "down" : ""))}>{change > 0 ? "+" : ""}{num(change)}</span>;
++}
++function Legend({ mode }) {
++    if (mode === "Readers")
++        return <span className={cx("legend")}>Reader configuration by provider</span>;
++    if (mode === "One short")
++        return <span className={cx("legend")}>Courses missing only the named field</span>;
++    if (mode === "Missing")
++        return <span className={cx("legend")}>Courses missing each field</span>;
++    return <span className={cx("legend")}>0%<span aria-label="Coverage colour scale" className={cx("swatches")}>{["tiny", "low", "mid", "good", "high", "deep"].map(c => <i className={cx(c)} key={c}/>)}</span>100%</span>;
++}
++export default function Dashboard({ app }) {
++    const { rows, previous, busy, ready, status, panel, show, warning, setWarning, success, refresh } = app;
++    const [scope, setScope] = useState("international"), [core, setCore] = useState(false), [mode, setMode] = useState("Coverage");
++    const [country, setCountry] = useState("AU"), [provider, setProvider] = useState("");
++    const [query, setQuery] = useState(""), [key, setKey] = useState("courses"), [asc, setAsc] = useState(false), [selected, setSelected] = useState("");
++    const scroll = useRef(null);
++    const year = rows[0].yr, measured = rows[0].measured_at;
++    const regions = rows[0].regions || [];
++    const place = regions.find(r => r.iso === country);
++    const providers = rows.filter(r => r.scope === scope && (!country || r.country === country)).sort((a, b) => a.display_name.localeCompare(b.display_name, "en"));
++    const cohort = providers.filter(r => !provider || r.provider_id === provider), total = aggregate(cohort);
++    const tracked = regions.some(r => r.tracked && cohort.some(x => x.country === r.iso));
++    const prev = previous ? aggregate(previous.filter(r => r.scope === scope && (!country || r.country === country) && (!provider || r.provider_id === provider))) : null;
++    const changeProvider = (value) => { setProvider(value); setQuery(""); };
++    const [resetKey, setResetKey] = useState(0);
++    const reset = () => { setResetKey(v => v + 1); setCountry("AU"); setScope("international"); changeProvider(""); setView(false, "Coverage", "courses"); };
++    const selectedProvider = providers.find(r => r.provider_id === provider);
++    const excludedRegions = regions.filter(r => !r.tracked && cohort.some(c => c.country === r.iso)).map(r => r.name);
++    const codeLabel = country === "AU" ? "CRICOS" : country === "NZ" ? "NZQA" : "code";
++    const currency = place?.currency || "the local currency";
++    const results = cohort.filter(r => (r.display_name + " " + r.cricos).toLowerCase().includes(query.trim().toLowerCase()));
++    const totals = aggregate(results), sorted = [...results].sort((a, b) => {
++        const z = key === "name" ? a.display_name.localeCompare(b.display_name, "en") : score(a, key, mode, core) - score(b, key, mode, core);
++        return (asc ? z : -z) || a.display_name.localeCompare(b.display_name, "en");
++    });
++    const selectedRow = cohort.find(r => r.provider_id === selected);
++    const headers = core ? priorityFields : fieldLabels;
++    const short = sum(total.last_gaps);
++    const open = (r) => { setSelected(r.provider_id); show("provider"); };
++    function setView(c, m, sort) {
++        setCore(c);
++        setMode(m);
++        if (sort !== undefined) {
++            setKey(sort);
++            setAsc(false);
++        }
++        else if (c !== core || typeof key === "number") {
++            setKey("courses");
++            setAsc(false);
++        }
++    }
++    useEffect(() => { if (scroll.current) {
++        scroll.current.scrollTop = 0;
++        scroll.current.scrollLeft = 0;
++    } }, [scope, mode, query, core, provider, country]);
++    function heading(k, label) {
++        const active = key === k;
++        const Icon = active ? (asc ? ChevronUp : ChevronDown) : ArrowDownUp;
++        return <th scope="col" key={String(k)} aria-sort={active ? (asc ? "ascending" : "descending") : "none"} className={cx(active ? "sort-active" : "")}><button title={"Sort by " + label} onClick={() => { setKey(k); setAsc(active ? !asc : k === "name"); if (scroll.current)
++            scroll.current.scrollTop = 0; }}>{label}<Icon size={13} strokeWidth={active ? 2.4 : 1.8}/></button></th>;
++    }
++    function cell(r, i, summary = false) {
++        const a = getValues(r, core)[i], q = getLast(r, core)[i], n = r.courses;
++        let label = rate(a, n, summary ? 1 : 0), tone = shade(a, n);
++        if (mode === "Readers") {
++            if (summary) {
++                label = results.filter(v => v.readers[i] === "Yes").length + " / " + results.length;
++                tone = "neutral";
++            }
++            else {
++                label = r.readers[i];
++                tone = label === "Yes" ? "high" : label === "No" ? "tiny" : label === "Partial" ? "low" : "neutral";
++            }
++        }
++        else if (mode === "Filled")
++            label = num(a);
++        else if (mode === "Missing" || mode === "One short") {
++            const v = mode === "Missing" ? n - a : q;
++            label = num(v);
++            tone = v ? (mode === "One short" ? "last" : "gap") : "empty";
++        }
++        const title = mode === "Readers" ? (summary ? "Providers marked Yes" : headers[i] + " reader · " + label) : headers[i] + " · " + num(a) + " of " + num(n) + " courses · " + num(n - a) + " missing · " + num(q) + " one short";
++        return <td key={i}><div className={cx("heat " + tone)} title={title} aria-label={title}>{label}</div></td>;
++    }
++    function tableRow(r, all = false) {
++        const f = getFull(r, core), one = sum(getLast(r, core));
++        const item = r;
++        return <tr key={all ? "aggregate" : item.provider_id} className={cx(all ? "aggregate" : "item")} onClick={all ? undefined : () => open(item)}>
++      <th scope="row">{all ? <span className={cx("all-title")}><Layers size={16}/>{results.length === cohort.length ? (provider ? "Selected" : "All providers") : "Filtered total"}<span>{num(results.length)}</span></span> :
++                <button type="button" className={cx("provider")} title={item.display_name + " · " + item.country + " " + item.cricos} onClick={e => { e.stopPropagation(); open(item); }}><span>{clean(item.display_name)}</span><span className={cx("sr")}> · View provider details</span></button>}</th>
++      <td className={cx("number")}>{num(r.courses)}</td>
++      {headers.map((_, i) => cell(r, i, all))}
++      <td className={cx("number bold")} title={rate(f, r.courses) + " complete"}>{num(f)}</td><td className={cx("number short")}>{num(one)}</td>
++    </tr>;
++    }
++    const isIntl = scope === "international";
++    return <>
++    <div className={cx("wrap")}>
++      <div className={cx("heading")}><div><div className={cx("title-line")}><h1>Course coverage</h1><span className={cx("year")}>{year}</span></div>
++        <div className={cx("measured")} title={app.measurement} aria-live="polite"><Clock3 size={15}/><span>{status}</span><span className={cx("sep")}>·</span><time dateTime={measured}>{when(measured)}</time></div></div>
++        <div className={cx("actions")}><button className={cx("text-btn")} onClick={app.openOriginal}>Existing tools</button><button onClick={() => show("help")} className={cx("plain")} aria-label="Definitions"><BookOpen size={17}/><span>Definitions</span></button><button className={cx("btn")} disabled={!sorted.length} onClick={() => download(sorted)}><Download size={16}/>Export CSV</button><button className={cx("btn primary")} disabled={!ready || !!busy} onClick={() => refresh()} title="Refresh all three report sections"><RefreshCw size={16} className={cx(busy === "Refreshing" ? "spin" : "")}/>{busy || "Refresh"}</button></div>
++      </div>
++      {warning && <div className={cx("notice alert")} role="alert"><TriangleAlert size={17}/><span>{warning}</span><button className={cx("icon")} aria-label="Dismiss" onClick={() => setWarning("")}><X size={17}/></button></div>}
++      {success && <div className={cx("toast")} role="status"><CheckCircle2 size={17}/>{success}</div>}
++      <section className={cx("filter-strip")} aria-label="Dashboard filters">
++        <label className={cx("global-filter")}><span className={cx("filter-name")}><Globe2 size={15}/>Country</span><span className={cx("filter-select")}><select aria-label="Country" value={country} onChange={e => { setCountry(e.target.value); changeProvider(""); }}><option value="">All countries</option>{regions.map(r => <option value={r.iso} key={r.iso}>{r.name}</option>)}</select><ChevronDown size={15}/></span></label>
++        <label className={cx("global-filter")}><span className={cx("filter-name")}><Building2 size={15}/>Provider</span><span className={cx("filter-select")}><select aria-label="Provider" title={selectedProvider?.display_name || "All providers"} value={provider} onChange={e => changeProvider(e.target.value)} disabled={!providers.length}><option value="">{providers.length ? "All providers (" + providers.length + ")" : "No matching providers"}</option>{providers.map(r => <option key={r.provider_id} value={r.provider_id}>{clean(r.display_name)} · {country ? "" : r.country + " "}{r.cricos}</option>)}</select><ChevronDown size={15}/></span></label>
++        <label className={cx("global-filter")}><span className={cx("filter-name")}><GraduationCap size={16}/>Courses</span><span className={cx("filter-select")}><select aria-label="Course population" value={scope} onChange={e => { setScope(e.target.value); changeProvider(""); }}><option value="international">International courses</option><option value="dashboard">All university courses</option></select><ChevronDown size={15}/></span></label>
++        <button className={cx("reset")} onClick={reset} title="Reset all dashboard filters">Reset</button>
++      </section>
++      {!cohort.length ? <div className={cx("panel empty-country")}><Building2 size={27}/><h2>{provider ? "This provider has no matching courses" : "No qualifying courses" + (place ? " in " + place.name : "")}</h2><p>No active {isIntl ? "university or university college courses open to international students" : "university courses"} were returned for this selection.</p><button className={cx("btn")} onClick={reset}>Reset filters</button></div> : <>
++      <section className={cx("summary")} aria-label="All courses in selected population">
++        <div className={cx("metric")}><div><div className={cx("metric-l")}>Courses</div><strong>{num(total.courses)}<Delta change={prev ? total.courses - prev.courses : undefined}/></strong><small>Across {cohort.length} {cohort.length === 1 ? "provider" : "providers"}</small></div><div className={cx("symbol")}><GraduationCap size={25} strokeWidth={1.7}/></div></div>
++        <button className={cx("metric feature")} onClick={() => setView(false, "Coverage", "complete")} title="Rank providers by completed courses"><div><div className={cx("metric-l")}>All seven fields</div><strong>{num(total.complete)}<Delta change={prev ? total.complete - prev.complete : undefined}/></strong><small>{num(total.courses - total.complete)} incomplete</small></div><Ring n={total.complete} total={total.courses}/></button>
++        <button className={cx("metric")} onClick={() => setView(false, "One short", "short")} title="See the last missing field"><div><div className={cx("metric-l")}>One short</div><strong>{num(short)}<Delta change={prev ? short - sum(prev.last_gaps) : undefined}/></strong><small>6 of 7 fields present</small></div><div className={cx("symbol amber")}><BarChart3 size={24}/></div></button>
++        <button className={cx("metric priority")} onClick={() => setView(true, "Coverage", "complete")} title="See the three priority checks"><div><div className={cx("metric-l")}>Priority fields</div><strong>{num(total.priority_complete)}<Delta change={prev ? total.priority_complete - prev.priority_complete : undefined}/></strong><small>Link, tuition &amp; start date</small></div><Ring n={total.priority_complete} total={total.courses}/></button>
++      </section>
++      {tracked && excludedRegions.length > 0 && <div className={cx("no-feed")}><CircleHelp size={17}/><span>The D74 writer is not configured for {excludedRegions.join(", ")}. Coverage includes these countries. The chart counts available logs only.</span></div>}
++      <Activity key={[country, provider, scope, resetKey].join("-")} at={app.times[2]} tracked={tracked} rows={cohort.map(r => ({ ...r, measured_at: app.times[2] }))} onPick={changeProvider}/>
++      <section className={cx("panel")} aria-labelledby="providers">
++        <div className={cx("panel-top")}>
++          <div className={cx("panel-title")}><h2 id="providers">{provider ? clean(selectedProvider?.display_name || "Provider") : "Provider coverage"}</h2><button className={cx("icon hint")} aria-label="How coverage is calculated" onClick={() => show("help")}><CircleHelp size={16}/></button></div>
++          <div className={cx("toolbar")}>
++            <label className={cx("search")}><Search size={17}/><input aria-label={"Search provider or " + codeLabel} placeholder={"Search provider or " + codeLabel} value={query} onChange={e => setQuery(e.target.value)}/>{query && <button className={cx("icon")} aria-label="Clear search" onClick={() => setQuery("")}><X size={16}/></button>}</label>
++          </div>
++        </div>
++        <div className={cx("controls")}>
++          <div className={cx("seg")} role="group" aria-label="Cell values">{modes.filter(m => !core || m !== "Readers").map(m => <button key={m} aria-pressed={mode === m} onClick={() => setView(core, m, m === "One short" ? "short" : undefined)}>{m}</button>)}</div>
++          <Legend mode={mode}/>
++          <label className={cx("select field-select")}><Settings2 size={16}/><select aria-label="Field group" value={core ? "three" : "seven"} onChange={e => setView(e.target.value === "three", mode === "Readers" ? "Coverage" : mode, "courses")}><option value="seven">All 7 fields</option><option value="three">Priority 3</option></select><ChevronDown size={15}/></label>
++        </div>
++        {core && <div className={cx("priority-info")}><ClipboardCheck size={17}/><span>Priority checks require an official link, evidence of international tuition in {currency} and a dated intake in {year}. <b>{num(sum(totals.core_last))}</b> courses in this table need one more.</span><button className={cx("text-btn")} onClick={() => setView(false, "Coverage", "courses")}>All 7 fields</button></div>}
++        <div className={cx("table-box")} ref={scroll} role="region" aria-label="Provider field table" tabIndex={0}>
++          <table className={cx(core ? "core" : "")}><caption className={cx("sr")}>{isIntl ? "Courses open to international students at universities and university colleges" : "All active university courses"} · {mode} · {year}</caption>
++            <colgroup><col className={cx("name-col")}/><col className={cx("course-col")}/>{headers.map(x => <col key={x} className={cx("field-col")}/>)}<col className={cx("end-col")}/><col className={cx("end-col")}/></colgroup>
++            <thead><tr>{heading("name", "Provider")}{heading("courses", "Courses")}{headers.map((h, i) => heading(i, h))}{heading("complete", core ? "All 3" : "All 7")}{heading("short", "One short")}</tr></thead>
++            <tbody>{!!sorted.length && tableRow(totals, true)}{sorted.map(r => tableRow(r))}</tbody>
++          </table>
++          {!sorted.length && <div className={cx("empty-state")}><Search size={24}/><strong>No matching providers</strong><button className={cx("text-btn")} onClick={() => setQuery("")}>Clear search</button></div>}
++        </div>
++        <div className={cx("foot")}><span aria-live="polite">{results.length} of {cohort.length} providers · {num(totals.courses)} courses</span><span>{isIntl ? "Universities and university colleges open to international students" : "All active courses at universities only"}</span></div>
++      </section>
++      <div className={cx("tail")}><span>{app.measurement}</span><button className={cx("text-btn")} onClick={() => show("help")}>View definitions</button></div>
++      </>}
++    </div>
++    {panel && <Sheet title={panel === "help" ? "Coverage definitions" : "Provider details"} close={() => show(null)}>
++      {panel === "provider" && selectedRow ? <Details row={selectedRow} previous={previous?.find(r => r.scope === scope && r.provider_id === selectedRow.provider_id)}/> : panel === "help" ? <Help year={year}/> : null}
++    </Sheet>}
++  </>;
++}
+diff --git a/src/ui-v1/StudySearchCoverage/index.jsx b/src/ui-v1/StudySearchCoverage/index.jsx
+new file mode 100644
+index 0000000..7e2795e
+--- /dev/null
++++ b/src/ui-v1/StudySearchCoverage/index.jsx
+@@ -0,0 +1,89 @@
++import React, {useCallback, useEffect, useRef, useState} from 'react'
++import {supabase} from '../../lib/supabase'
++import Dashboard from './dashboard.jsx'
++import {readDashboard} from './report.js'
++import {when} from './coverage.js'
++import {cx} from './styles.js'
++
++export default function StudySearchCoverage({rank, fallback}) {
++  const [legacy, setLegacy] = useState(false)
++  const [report, setReport] = useState(null)
++  const [warning, setWarning] = useState('')
++  const [success, setSuccess] = useState('')
++  const [busy, setBusy] = useState(true)
++  const [panel, show] = useState(null)
++  const active = useRef(null)
++  const permitted = Number(rank) >= 6
++
++  const refresh = useCallback(async () => {
++    if (!permitted || active.current) return
++    const controller = new AbortController()
++    active.current = controller
++    const timer = setTimeout(() => controller.abort(), 30000)
++    setBusy(true)
++    setSuccess('')
++    setWarning('')
++    try {
++      const result = await readDashboard(supabase, controller.signal)
++      if (active.current !== controller) return
++      if (controller.signal.aborted) throw new Error('Timeout')
++      setReport(old => ({...result, previous: old?.rows[0].yr === result.rows[0].yr ? old.rows : null}))
++      setSuccess('Coverage, readers and hourly activity updated.')
++    } catch (error) {
++      if (active.current !== controller) return
++      if (error?.denied) {
++        setReport(null)
++        setWarning('Your session does not have access to the operational report.')
++      } else {
++        setWarning('Refresh incomplete. Retry or open the existing coverage tools.')
++      }
++    } finally {
++      clearTimeout(timer)
++      if (active.current === controller) {
++        active.current = null
++        setBusy(false)
++      }
++    }
++  }, [permitted])
++
++  useEffect(() => {
++    if (permitted) refresh()
++    else setReport(null)
++    return () => {
++      const previous = active.current
++      active.current = null
++      previous?.abort()
++    }
++  }, [permitted, refresh])
++
++  useEffect(() => {
++    if (!success) return
++    const timer = setTimeout(() => setSuccess(''), 4000)
++    return () => clearTimeout(timer)
++  }, [success])
++
++  if (!permitted) return fallback
++  if (legacy) return <>
++    <div className={cx('sscRoot switchBar')}>
++      <button type="button" className={cx('btn')} onClick={() => setLegacy(false)}>Back to course coverage</button>
++    </div>
++    {fallback}
++  </>
++  const openOriginal = () => {show(null); setLegacy(true)}
++  return <div className={cx('sscRoot')}>
++    {report ? <Dashboard app={{
++      ...report, panel, show, refresh, openOriginal, ready:true,
++      status: warning ? 'Previous result' : 'Coverage',
++      measurement: ['Coverage', 'Readers', 'Hourly activity'].map((name,i)=>name+' · '+when(report.times[i])).join(' | '),
++      busy:busy ? 'Refreshing' : '', warning:warning && warning+' The last successful report is shown.',
++      setWarning, success
++    }}/> : <div className={cx('loadingBox')}>
++      <h2>Course coverage</h2>
++      <p role={warning ? 'alert' : 'status'}>{warning || 'Reading course coverage, reader status and hourly activity…'}</p>
++      <div className={cx('actions')}>
++        {!busy && <button type="button" className={cx('btn primary')} onClick={refresh}>Retry</button>}
++        <button type="button" className={cx('btn')} onClick={openOriginal}>Existing coverage tools</button>
++      </div>
++    </div>}
++  </div>
++}
+diff --git a/src/ui-v1/StudySearchCoverage/operations.js b/src/ui-v1/StudySearchCoverage/operations.js
+new file mode 100644
+index 0000000..4f3fb9a
+--- /dev/null
++++ b/src/ui-v1/StudySearchCoverage/operations.js
+@@ -0,0 +1,62 @@
++// Compact fixed tuple returned by the hourly SQL. Each course has a single provider
++// and audience flag. Identical hour/field tuples for distinct audiences add safely.
++export const slots = ["age", "field", "checks", "writes", "admitted", "repeat", "binding", "calendar", "evidence", "english", "conflict", "other", "proofHeld", "bulk", "bulkWrites", "proofLag", "matched", "validateLag", "validated", "failed", "pending"];
++export const feeds = ["Official link", "Fees", "Intakes", "English"];
++export const colours = ["#4f7fcd", "#0d816a", "#d18a2e", "#896ab7"];
++export const causes = [
++    { key: "repeat", name: "Already filled or unchanged", action: "Count existing values separately from fresh gaps. Review repeat checks and unchanged bulk submissions." },
++    { key: "binding", name: "Course or link unconfirmed", action: "Check the official page, course code and international audience before matching the evidence." },
++    { key: "evidence", name: "Insufficient evidence", action: "Check the year, amount, fee basis and evidence quoted by the reader." },
++    { key: "english", name: "English requirements incomplete", action: "Inspect missing test components, minimum scores and linked English evidence." },
++    { key: "calendar", name: "Intake date or calendar missing", action: "Check calendar approval, session and course applicability for the reporting year." },
++    { key: "conflict", name: "Conflicting or duplicate values", action: "Compare the stored value, key and evidence with the incoming record. Check whether a correction is needed." },
++    { key: "other", name: "Other decisions", action: "Review the remaining writer reasons before assigning a cause." },
++];
++export function empty() { return Object.fromEntries(slots.map(k => [k, 0])); }
++export function add(a, b) { for (const k of slots.slice(2))
++    a[k] += b[k]; return a; }
++export const total = (items) => items.reduce(add, empty());
++export function timeline(rows, hours, filter) {
++    const buckets = Array.from({ length: hours }, (_, i) => ({ age: hours - 1 - i, series: feeds.map(() => empty()) }));
++    for (const r of rows)
++        for (const p of r.activity) {
++            const [age, f] = p;
++            if (age >= hours || (filter !== -1 && filter !== f))
++                continue;
++            const dst = buckets[hours - 1 - age].series[f];
++            for (let j = 2; j < slots.length; j++)
++                dst[slots[j]] += p[j];
++        }
++    return buckets.map(b => ({ ...b, all: total(b.series) }));
++}
++export function aggregateOps(rows, hours, filter, age) {
++    const bins = timeline(rows, hours, filter).filter(b => age === null || b.age === age);
++    const series = feeds.map((_, i) => total(bins.map(b => b.series[i])));
++    return { bins, series, all: total(series) };
++}
++export const bucketTime = (at, age) => new Date((Math.floor(Date.parse(at) / 3600000) - age) * 3600000);
++const hourFormat = new Intl.DateTimeFormat("en-AU", { timeZone: "Australia/Melbourne", hourCycle: "h23", hour: "2-digit", minute: "2-digit" });
++const longFormat = new Intl.DateTimeFormat("en-AU", { timeZone: "Australia/Melbourne", day: "numeric", month: "short", hourCycle: "h23", hour: "2-digit", minute: "2-digit", timeZoneName: "short" });
++export const bucketLabel = (at, age, long = false) => (long ? longFormat : hourFormat).format(bucketTime(at, age));
++export function duration(seconds, n) {
++    if (!n)
++        return "—";
++    const s = Math.round(seconds / n);
++    return s < 60 ? s + "s" : s < 3600 ? Math.floor(s / 60) + "m " + s % 60 + "s" : Math.floor(s / 3600) + "h " + Math.floor(s % 3600 / 60) + "m";
++}
++export function hourlyCsv(rows, hours, filter, age) {
++    const head = ["measured_utc", "hour_start_utc", "hour_melbourne", "partial", "scope", "country", "provider", "field", "checks", "write_receipts", "distinct_hourly_course_fields", "unchanged_or_filled", "binding", "calendar", "evidence", "english_rule", "conflict", "other", "proved_but_held", "bulk_checks", "bulk_writes", "proof_age_sum_seconds", "proof_sample", "first_validation_sum_seconds", "validation_sample", "first_invalid_or_unverifiable", "first_validation_pending"];
++    const lines = [head];
++    for (const row of rows) {
++        for (const b of timeline([row], hours, filter)) {
++            if (age !== null && age !== b.age)
++                continue;
++            b.series.forEach((o, i) => {
++                if (filter !== -1 && filter !== i)
++                    return;
++                lines.push([row.measured_at, bucketTime(row.measured_at, b.age).toISOString(), bucketLabel(row.measured_at, b.age, true), String(b.age === 0), row.scope, row.country, row.display_name, feeds[i], ...slots.slice(2).map(k => String(o[k]))]);
++            });
++        }
++    }
++    return lines.map(line => line.map(s => '"' + (/^[\s]*[=+@-]/.test(s) ? "'" : "") + s.replaceAll('"', '""') + '"').join(",")).join("\r\n");
++}
+diff --git a/src/ui-v1/StudySearchCoverage/panels.jsx b/src/ui-v1/StudySearchCoverage/panels.jsx
+new file mode 100644
+index 0000000..aedf064
+--- /dev/null
++++ b/src/ui-v1/StudySearchCoverage/panels.jsx
+@@ -0,0 +1,63 @@
++import React from 'react'
++import { cx } from './styles.js';
++import { useEffect, useRef } from "react";
++import { X, Download } from "lucide-react";
++import { fields, priorityFields, num, rate, sum, when } from "./coverage.js";
++const source = "https://github.com/msinghbs-ai/coursefinder-admin/blob/main/docs/platform/globaled-pim/v7.2/coord-s1/2026-12-13/";
++export function Sheet({ title, children, close }) {
++    const dialog = useRef(null);
++    useEffect(() => { const el = dialog.current; el.showModal(); const prev = document.body.style.overflow; document.body.style.overflow = "hidden"; return () => { document.body.style.overflow = prev; el.close(); }; }, []);
++    return <dialog className={cx("sheet")} ref={dialog} onCancel={e => { e.preventDefault(); close(); }} onClick={e => { if (e.target === dialog.current)
++        close(); }} aria-labelledby="panel-name">
++    <div className={cx("sheet-inside")}><div className={cx("sheet-top")}><h2 id="panel-name">{title}</h2><button className={cx("icon")} onClick={close} aria-label="Close"><X size={20}/></button></div>
++      <div className={cx("sheet-body")}>{children}</div></div>
++  </dialog>;
++}
++export function Details({ row: r, previous }) {
++    const change = (n) => n > 0 ? "+" + num(n) : num(n);
++    return <>
++    <h3 className={cx("provider-title")}>{r.display_name}</h3>
++    <div className={cx("meta")}>{r.country} · {r.country === "AU" ? "CRICOS" : r.country === "NZ" ? "NZQA" : "Provider code"} {r.cricos} · {r.kind === "university" ? "University" : "University college"} · {r.yr}</div>
++    <p>{r.scope === "international" ? "Open to international students" : "All active courses"} · {num(r.courses)} courses</p>
++    <div className={cx("mini-grid")}>{[["All seven", r.complete], ["One short", sum(r.last_gaps)], ["Priority three", r.priority_complete]].map(([title, n]) => <div key={title}><span>{title}</span><strong>{num(+n)}</strong><small>{rate(+n, r.courses)}</small></div>)}</div>
++    <h3>Seven-field coverage</h3>
++    <div className={cx("detail-table")}><table><thead><tr><th>Field</th><th>Filled</th><th>Missing</th><th>One short</th><th>Reader</th></tr></thead><tbody>{fields.map((f, i) => <tr key={f}><th>{f}<small>{rate(r.filled[i], r.courses)}</small></th>
++      <td>{num(r.filled[i])}{previous && r.filled[i] !== previous.filled[i] && <small>{change(r.filled[i] - previous.filled[i])}</small>}</td><td>{num(r.courses - r.filled[i])}</td><td>{num(r.last_gaps[i])}</td><td><span className={cx("tag " + (r.readers[i] === "Yes" ? "high" : r.readers[i] === "No" ? "tiny" : "low"))}>{r.readers[i]}</span></td></tr>)}</tbody></table></div>
++    {previous && <p className={cx("meta")}>Changes in filled counts since {when(previous.measured_at)} are shown below the total.</p>}
++    <h3>Priority checks</h3>
++    <div className={cx("detail-table")}><table><thead><tr><th>Field</th><th>Filled</th><th>Missing</th><th>One short</th></tr></thead><tbody>{priorityFields.map((f, i) => <tr key={f}><th>{f}</th><td>{num(r.core[i])}</td><td>{num(r.courses - r.core[i])}</td><td>{num(r.core_last[i])}</td></tr>)}</tbody></table></div>
++    <h3>Sources and reader activity</h3>
++    <dl className={cx("data-list")}>{[["Stored course pages", num(r.cycle_copies)], ["Pages with field results", num(r.fields_results)], ["Fee rule", r.fee_rule ? "Active" : "None active"], ["Fee schedules", num(r.schedules)], ["Intake rule", r.intake_rule ? "Active" : "None active"], ["Last approved calendar", r.calendar_year || "None"], ["Academic entry sources", num(r.entry_sources)], ["Missing entry with provider outcome", num(r.matrix_signal)], ["Of these, only entry missing", num(r.matrix_last)]].map(([k, v]) => <div key={k}><dt>{k}</dt><dd>{v}</dd></div>)}</dl>
++    <p className={cx("meta")}>A provider-level entry outcome can exist without a course-level entry row. Reader activity does not confirm publication.</p>
++    <button className={cx("btn")} onClick={() => downloadRow(r)}><Download size={16}/>Export this provider</button>
++  </>;
++}
++import { csv } from "./coverage.js";
++function downloadRow(row) {
++    const a = document.createElement("a");
++    const url = URL.createObjectURL(new Blob(["\uFEFF" + csv([row])], { type: "text/csv;charset=utf-8" }));
++    a.href = url;
++    a.download = "StudySearch-" + row.cricos + "-" + row.yr + ".csv";
++    a.click();
++    setTimeout(() => URL.revokeObjectURL(url), 1500);
++}
++export function Help({ year }) {
++    const notes = ["Course description contains text.", "An active, current official course URL for international students or all audiences.", "An active fee row for " + year + ".", "An active " + year + " intake with a start date.", "An active course-level academic entry requirement.", "An active course-level English requirement.", "The course is flagged for scholarships in search. This does not guarantee an award."];
++    return <>
++    <h3>Which courses are included?</h3>
++    <p><b>International courses</b> includes active university and university college courses open to international students.</p>
++    <p><b>All university courses</b> includes every active university course, regardless of audience. University colleges are excluded.</p>
++    <p>These groups overlap. Country, provider and course filters update the cards, chart and table together. Search narrows only the table and its CSV export.</p>
++    <h3>Seven fields</h3><dl className={cx("explain")}>{fields.map((x, i) => <div key={x}><dt>{x}</dt><dd>{notes[i]}</dd></div>)}</dl>
++    <h3>Priority fields</h3><p>All three must be present on the same course. The link rule is unchanged. Tuition needs an active, positive international provider fee in the country’s default currency for {year}, with a basis and evidence. An intake needs evidence and a start date within {year}.</p>
++    <h3>Hourly activity</h3>
++    <p>The chart groups recorded link, fee, intake and English writes by Melbourne hour. Each course and field counts once per hour, including corrections. Checks include D74 and bulk attempts matched to an active course at the provider. Select a bar to inspect its bottlenecks or open Details for validation delays and an hourly export.</p>
++    <p>Changing the chart field or time range affects only the chart and processing details. The table shows the current coverage snapshot. A country with no qualifying courses has no coverage percentage.</p>
++    <h3>Reading the table</h3>
++    <p><b>Coverage</b> divides the course count with the field by all courses in that row. Totals use course counts, so larger providers carry more weight. Open a provider to see exact counts.</p>
++    <p><b>One short</b> counts courses missing exactly one field in the active set. The column identifies the last gap. <b>All 7</b> and <b>All 3</b> count complete courses.</p>
++    <p><b>Readers</b> shows rule, source or activity indicators. Yes means the query found its expected signal, Partial means the configuration is incomplete or unconfirmed, and No means no qualifying signal. Source only indicates entry sources without a qualified mapping. Built, not run means no qualifying description admission was recorded. The total counts providers marked Yes.</p>
++    <p>When a refresh succeeds, small signed figures beside the cards show the change since the previous measurement. All measurement times use Melbourne time.</p>
++    <div className={cx("links")}><a href={source + "SEVEN-FIELD-DASHBOARD.sql"} target="_blank" rel="noreferrer">GitHub · Seven-field query</a><a href={source + "OD3-ONE-FIELD-COHORTS.sql"} target="_blank" rel="noreferrer">GitHub · Priority checks</a></div>
++  </>;
++}
+diff --git a/src/ui-v1/StudySearchCoverage/report.js b/src/ui-v1/StudySearchCoverage/report.js
+new file mode 100644
+index 0000000..2ede08b
+--- /dev/null
++++ b/src/ui-v1/StudySearchCoverage/report.js
+@@ -0,0 +1,45 @@
++import {readReport} from './coverage.js'
++
++export const sections = ['coverage', 'readers', 'activity']
++const identity = row => row.scope + '/' + row.provider_id
++
++// The three independent reads can arrive in any order. Keep their real clocks.
++// Do not draw a zero if a section failed, was truncated or changed cohort.
++export function assemble([coverage, readers, activity]) {
++  const partial = () => { throw new Error('Report sections do not align') }
++  const blocks = [coverage, readers, activity]
++  if (blocks.some(x => !Array.isArray(x) || !x.length || x.length !== coverage.length)) partial()
++  const times = blocks.map(rows => rows[0].measured_at)
++  const ms = times.map(t => Date.parse(t))
++  if (ms.some(n => !Number.isFinite(n)) || Math.max(...ms) - Math.min(...ms) > 30000) partial()
++  if (new Set(times.map(t => t.slice(0, 13))).size !== 1) partial()
++  const maps = blocks.map((rows, i) => {
++    const result = new Map()
++    for (const r of rows) {
++      const id = identity(r)
++      if (result.has(id) || r.measured_at !== times[i] || r.report_rows !== rows.length) partial()
++      result.set(id, r)
++    }
++    return result
++  })
++  const verified = readReport(coverage.map(c => {
++    const r = maps[1].get(identity(c)), a = maps[2].get(identity(c))
++    if ([r, a].some(part => !part || part.yr !== c.yr || part.courses !== c.courses)) partial()
++    return {...r, ...c, activity: a.activity}
++  }))
++  return {rows: verified, times}
++}
++
++export async function readDashboard(client, signal) {
++  const results = await Promise.allSettled(sections.map(async p_section => {
++    const {data, error} = await client.rpc('admin_course_delivery_v1', {p_section}).abortSignal(signal)
++    if (error) throw error
++    return data
++  }))
++  if (results.some(r => r.status === 'rejected' && ['42501','PGRST301','PGRST303'].includes(r.reason?.code))) {
++    throw Object.assign(new Error('Admin access required'), {denied:true})
++  }
++  const failed = results.find(r => r.status === 'rejected')
++  if (failed) throw failed.reason
++  return assemble(results.map(r => r.value))
++}
+diff --git a/src/ui-v1/StudySearchCoverage/styles.js b/src/ui-v1/StudySearchCoverage/styles.js
+new file mode 100644
+index 0000000..2ef0665
+--- /dev/null
++++ b/src/ui-v1/StudySearchCoverage/styles.js
+@@ -0,0 +1,4 @@
++import names from './coverage.module.css'
++
++// All class names are local to this tab, including dynamic heatmap colours.
++export const cx = value => String(value || '').split(/\s+/).map(name => names[name]).filter(Boolean).join(' ')
+diff --git a/test/course-delivery.test.mjs b/test/course-delivery.test.mjs
+new file mode 100644
+index 0000000..96db850
+--- /dev/null
++++ b/test/course-delivery.test.mjs
+@@ -0,0 +1,101 @@
++// Run from the root of the review kit with node --test test/course-delivery.test.mjs
++// Small synthetic dataset. This suite does not require network or project access.
++import {test} from 'node:test'
++import assert from 'node:assert/strict'
++import {readFileSync} from 'node:fs'
++import {assemble,readDashboard,sections} from '../src/ui-v1/StudySearchCoverage/report.js'
++import {aggregate, csv, sum} from '../src/ui-v1/StudySearchCoverage/coverage.js'
++import {aggregateOps, bucketLabel, hourlyCsv, duration} from '../src/ui-v1/StudySearchCoverage/operations.js'
++
++function fixture(){
++  const regions=[{iso:'AU',name:'Australia',currency:'AUD',tracked:true},{iso:'NZ',name:'New Zealand',currency:'NZD',tracked:false}]
++  const cohorts=['dashboard','international'].flatMap(scope=>regions.map((place,i)=>({
++    scope,country:place.iso,yr:2027,courses:2,measured_at:'2026-12-13T08:13:44.000Z', report_rows:4,
++    provider_id:'11111111-1111-1111-1111-11111111111'+i
++  })))
++  const coverage=cohorts.map((r,i)=>({...r,kind:'university',display_name:i===0?'=Sample':'Example',cricos:'T01',
++    complete:1,priority_complete:1,filled:[2,2,1,2,2,2,2],last_gaps:[0,0,1,0,0,0,0],
++    core:[2,1,2],core_last:[0,1,0],matrix_signal:0,matrix_last:0,regions:i?null:regions
++  }))
++  const readers=cohorts.map(r=>({...r,readers:Array(7).fill('Partial'),cycle_copies:2,fields_results:1,fee_rule:false,
++    schedules:1,intake_rule:true,calendar_year:null,entry_sources:1
++  })).reverse()
++  const activity=cohorts.map(r=>({...r,activity:r.country==='NZ'?[]:[
++    // 4 checks, 2 receipts on one course and field, 1 repeat, 1 held binding.
++    [1,1,4,2,1,1,1,0,0,0,0,0,1,0,0,120,2,1026,2,0,0],
++    [0,0,1,1,1,0,0,0,0,0,0,0,0,1,1,60,1,0,0,0,0],
++    [8,2,2,0,0,0,0,1,1,0,0,0,1,0,0,0,0,0,0,0,0]
++  ]})).reverse()
++  return [coverage,readers,activity]
++}
++
++test('two overlapping populations stay separate, reader rows match by provider',()=>{
++  const {rows}=assemble(fixture())
++  const au=rows.filter(x=>x.country==='AU'&&x.scope==='international')
++  const summary=aggregate(au)
++  assert.equal(summary.courses,2)
++  assert.equal(summary.priority_complete,1)
++  assert.equal(sum(summary.last_gaps),1)
++  assert.equal(aggregateOps(rows.filter(x=>x.country==='NZ'),24,-1,null).all.checks,0)
++  assert.deepEqual(rows[0].regions.map(r=>r.iso),['AU','NZ'])
++})
++test('hour and field filters preserve attempts, unique admissions and receipt counts',()=>{
++  const rows=assemble(fixture()).rows.filter(x=>x.scope==='international')
++  assert.equal(aggregateOps(rows,24,-1,null).all.checks,7)
++  assert.equal(aggregateOps(rows,12,-1,null).all.checks,7)
++  assert.equal(aggregateOps(rows,6,-1,null).all.checks,5)
++  const {all}=aggregateOps(rows,6,1,1)
++  assert.deepEqual([all.checks,all.writes,all.admitted,all.repeat,all.binding,all.proofHeld],[4,2,1,1,1,1])
++  assert.equal(duration(all.validateLag,all.validated),'8m 33s')
++  assert.equal(duration(0,0),'—')
++  assert.equal(aggregateOps(rows,6,0,0).all.bulkWrites,1)
++})
++test('Melbourne hours, daylight saving repeat and spreadsheet safety',()=>{
++  const {rows,times}=assemble(fixture())
++  assert.equal(bucketLabel(times[2],1),'18:00')
++  assert.notEqual(bucketLabel('2026-04-04T16:20:00Z',0,true),bucketLabel('2026-04-04T16:20:00Z',1,true))
++  assert.equal(hourlyCsv(rows,6,-1,null).split('\r\n').length,97)
++  assert.equal(hourlyCsv(rows,6,1,1).split('\r\n').length,5)
++  assert(csv(rows).includes("'=Sample") && hourlyCsv(rows,6,1,1).includes("'=Sample"))
++})
++test('incomplete, conflicting, malformed and mixed-hour reports fail as a whole',()=>{
++  for(const change of [
++    v=>v[1].pop(), v=>v[1][0].yr++, v=>v[0][0].courses++, v=>v[2][0]=v[2][1],
++    v=>v[2][1].activity[0][2]++, v=>v[2][1].activity[0][0]=24,
++    v=>v[0][0].complete=3, v=>v[2].forEach(row=>row.measured_at='2026-12-13T08:15:00.000Z'),
++    v=>v.forEach((block,i)=>block.forEach(row=>row.measured_at=i?'2026-12-13T08:00:01.000Z':'2026-12-13T07:59:59.000Z'))
++  ]){const data=fixture(); change(data); assert.throws(()=>assemble(data))}
++})
++test('the client requests only the three allow-listed sections and fails closed',async()=>{
++  const data=fixture(), calls=[]
++  let fault=null
++  const signal=new AbortController().signal
++  const client={rpc(name,{p_section}){
++    assert.equal(name,'admin_course_delivery_v1')
++    calls.push(p_section)
++    return {async abortSignal(s){
++      assert.equal(s,signal)
++      return p_section==='activity'&&fault ? {error:{code:fault}} : {data:data[sections.indexOf(p_section)]}
++    }}
++  }}
++  const initial=await readDashboard(client,signal)
++  assert.deepEqual(calls,['coverage','readers','activity'])
++  fault='57014'
++  await assert.rejects(()=>readDashboard(client,signal),e=>e.code==='57014')
++  assert.equal(initial.rows.length,4)
++  fault='42501'
++  await assert.rejects(()=>readDashboard(client,signal),e=>e.denied===true)
++})
++test('draft SQL and route change retain the access guard and existing tools',()=>{
++  const sql=readFileSync(new URL('../db/admin_course_delivery_v1.sql',import.meta.url),'utf8')
++  const patch=readFileSync(new URL('../patches/coverage-route.patch',import.meta.url),'utf8')
++  assert(sql.includes('auth.uid() is null or coalesce(security.current_role_rank(),0) < 6'))
++  assert.equal(sql.match(/set search_path = ''/g).length,2)
++  assert.equal(sql.match(/grant execute on function .* to authenticated;/gi).length,2)
++  assert(sql.includes('language sql stable security invoker'))
++  assert(!/\b(insert|delete|update|truncate|alter|drop)\b/i.test(sql))
++  for(const name of sections)assert(sql.includes("when '"+name+"' then"))
++  assert(patch.includes("if(tab==='attributes')return <CoverageAttributes"))
++  assert(patch.includes('Number(rank)>=6')&&patch.includes('fallback={original}'))
++  for(const component of ['CoverageTelemetry','PipelineEta','CoverageView','LinkRefresh'])assert(patch.split('\n').some(x=>x.startsWith('+')&&x.includes('<'+component)))
++})
