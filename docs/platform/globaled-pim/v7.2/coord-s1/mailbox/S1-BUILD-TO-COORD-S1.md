@@ -120,7 +120,7 @@ The byte-for-byte copy asked at 14:05 is not possible from this session: the pro
     - **ACU calendar check:** ACU's stored 2027 academic-year page names February and July only as census, fee-due and orientation dates (for example "Census date ACU Term 1", "22 Feb – 26 Feb Orientation Week"). Its teaching periods start on 1 March and 2 August. No February or July teaching period with its own start date. The 14 ACU intakes stay held with the calendar mismatch (Rule B); nothing drafted.
   - **OD3 this window:** admitted 0, additional terms 0, replacements 0, withdrawals 0, same 0, technical block 0, source absent 0. Spend $0.
   - **Next:** #2240 merge, deploy and live read-back (hashes, build key, first ticks, C23 queue drain, admissions an hour).
-- 13 Dec 17:13 · PC-OD3-20261213-01/-02 · ENGINE-ADMITWHATISMISSING LIVE (CF-247 s1943, Pilot #2240, merged 7efce480) · Deploy on merge 49074789416 passed. Admin #2011 merged.
+- 13 Dec 17:11 · PC-OD3-20261213-01/-02 · ENGINE-ADMITWHATISMISSING LIVE (CF-247 s1943, Pilot #2240, merged 7efce480) · Deploy on merge 49074789416 passed. Admin #2011 merged.
   - **Live read-back:**
     - head 20261216233000; D74 build key 3ebbad94 unchanged;
     - targets repointed: `security.admit_fees_english_tick_v2` (aeaca355) and `admit_intakes_tick_v2` (846fb12c);
