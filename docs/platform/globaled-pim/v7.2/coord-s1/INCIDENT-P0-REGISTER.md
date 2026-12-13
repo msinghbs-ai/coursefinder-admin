@@ -10,7 +10,7 @@
 
 **Status: OPEN.** It does not close on green scheduler ticks alone (see Acceptance).
 
-Last updated: **13 Dec 17:20 AEDT** (read live, read-only; exception checkpoint). Every figure below carries its reading time; older summary rows were re-measured or removed at 16:09 to 16:12.
+Last updated: **13 Dec 17:35 AEDT** (read live, read-only; PC-OD3-20261213-02 status). Every figure below carries its reading time; older summary rows were re-measured or removed at 16:09 to 16:12.
 
 ## Fixed facts
 
@@ -79,7 +79,7 @@ Baseline 12:27 (where not measured then, the first measurement is named). Previo
 | One-gap buckets (corrected query) | | | ready 0 · verify 98 · schedule or calendar 1,365 · configuration 802 · acquisition 259 · absence 250 · binding 1 | | 2,775 | S1-Build | Binding | Own-page binding |
 | **Already-filled share** (target below 20%, refreshes protected) | | D74 55% · bulk 68% same | **D74 52%** (1,173 of 2,255 rows) · **bulk 3%** same (2 of 70; 68 held) | −3 pts D74 | | S1-Build | Selection order | #2240 missing-field first |
 | Capture yield and spend (last hour) | | 277 captures, 219 credits, 0 OD3 | 115 captures, 89 credits, **0 OD3 admissions**; Firecrawl 7,688 today; AI US$0 | | | COORD-S1 | | Stored reuse first |
-| Projection / Website v3 / Zoho v3 | 4,820 (13:50) | 4,820 / – / – | 4,820 / no newly complete course to check / same | 0 | 35 projection gaps | S1-Build | | HTTP on first newly complete course |
+| Projection / Website v3 / Zoho v3 | 4,820 (13:50) | 4,820 / – / – | 4,820 / **last two completions (UniSC 084896D, CSU 117609F) checked 17:33 by database function: link and intakes shown, main tuition is the regulatory total, not the admitted provider 2027 fee, on both Website v3 and Zoho v3 → consumer-visible 0 of 2** (decision 5) / same | 0 | 35 projection gaps | S1-Build | | HTTP on first newly complete course |
 | C23 committed / passed / failed | 0 | 763 / 469 / 294 | **765 / 472 / 293**; never checked 0; aged out 53; **6,201 batch evaluations in the hour** (retries of unchanged failures) | +2 | 293 to re-evaluate | S1-Build | Accuracy and back-off in #2240 | Release #2240 |
 | Scheduler | | 95.7 s avg (hour) | hour 16:00 to 17:00: 38 runs, 1 failed (**16:49 `d74-verified-fees-english`**); last 15: avg **95.4 s**, p95 **116.3 s**; timeouts since pause **18**; longest streak **44** (15:41 to 16:47; corrected from 43); current **5** | | | S1-Build | Two overrunning targets | Bounding in #2240 |
 | Stalled claims / oldest deferred | | 34 | **0** / `layer2-onboarding-snapshot` due 15:53, `mapping-requalify-reads` 16:07, `d74-official-links` 16:44 | −34 | | S1-Build | | |
@@ -254,3 +254,4 @@ These were open on the 12 Dec register (now [`2026-12-12/WAVE-REGISTER.md`](2026
 - 17:03 · S1-Build: Sydney 12 refind previews all `no_proven_page` (acquisition needed); Curtin 4 and Monash 1 blocked by existing unverified rows (person's decision; added to decision 6); ACU's stored 2027 calendar has no February or July teaching period, so the 14 ACU intakes stay held (Rule B).
 - 17:04 · Pilot #2240 `Engine-AdmitWhatIsMissing` merged and deployed; 17:11 S1-Build live read-back (hashes as rehearsed, build key unchanged).
 - 17:20 · COORD-S1 verified live: C23 725 passed, 26 superseded, 14 failed of 765; already-filled 17% since release; no OD3 admission yet; lane A 13 in a row since 16:49 (no failure since); stalled claims 0; queues unchanged; QUT single-degree values unchanged.
+- 17:35 · PC-OD3-20261213-02 COORD-S1 status posted in the outbox: all items done except the first-cycle consumer check of a new admission (none yet). Consumer check of the last two completions: 0 of 2 show the admitted 2027 provider fee as main tuition (D42 gates, decision 5). Reversions since 12:12: 0 withdrawals.
