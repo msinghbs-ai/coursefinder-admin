@@ -1,11 +1,11 @@
--- PC-OD3-20261213-01 | 13 Dec 2026 | Read-only. Run each statement separately.
--- 1. Latest fields_v1 candidates for missing fees and intakes across every OD3 cohort.
--- Uses the eligibility and reader tests from OD3-ONE-FIELD-COHORTS.sql.
--- A candidate is not proof. Compare the course, source, view, version, year, basis,
--- evidence hash, lock and actual ledger event before acting through approved routes.
--- A null recorded_outcome only means the 2027 field ledger did not supply an outcome.
--- last_gap and both_candidates describe possible completions. Count distinct course IDs.
--- Never sum this list with bucket 1 of OD3-ONE-FIELD-COHORTS.sql.
+-- PC-OD3-20261213-02 | 13 Dec | Read only. One statement at a time.
+-- Replaces the raw evidence-only shortlist in PC-OD3-20261213-01.
+-- 1. Review possible fee/intake bindings BEFORE any admission. Latest fields_v1 result.
+-- Match the same job, provider, evidence, target course, field and year or flag an
+-- exact, non-truncated single-code index match for review. Exclude contrary signals.
+-- A matched disposition may itself be a hold. Neither match is permission to write.
+-- Revalidate the current official binding, hash, course identity, module, audience,
+-- year, locks, proof and validator. A page alone does not establish scope.
 with prov as (
   select p.id, p.display_name, pt.code ptype, upper(split_part(p.stable_key, ':', 3)) cricos
   from catalogue.providers p join ref.provider_types pt on pt.id = p.provider_type_id
@@ -31,54 +31,68 @@ current_gaps as materialized (
    where f.open_to_international is true and (not f.has_fee or not f.has_intake)
 ),
 reads as materialized (
-  select g.*,
-    (select r.output from pipeline.reader_job_results r
-     where r.evidence_id = g.evidence_id and r.route = 'fields_v1'
-     order by r.recorded_at desc limit 1) out
+  select g.*, reader.output as out, reader.job_id,reader.reader_build,reader.evidence_sha256,reader.status as read_status
   from current_gaps g
+  join lateral (select r.output,r.job_id,r.reader_build,r.evidence_sha256,r.status
+     from pipeline.reader_job_results r
+     where r.evidence_id = g.evidence_id and r.route = 'fields_v1'
+     order by r.recorded_at desc,r.job_id desc limit 1) reader on true
 ),
 candidates as materialized (
-  select id,provider_id,one_short, has_link,'fees' as field from reads
+  select id,provider_id,one_short,has_link,evidence_id,job_id,reader_build,evidence_sha256,read_status,'fees' as field from reads
    where not has_fee and out->'fee'->>'year' = '2027' and out->'fee'->>'amount' is not null
   union all
-  select id,provider_id,one_short, has_link,'intakes' as field from reads
+  select id,provider_id,one_short,has_link,evidence_id,job_id,reader_build,evidence_sha256,read_status,'intakes' as field from reads
    where not has_intake and exists (
     select 1 from jsonb_array_elements(case when jsonb_typeof(out->'intakes')='array' then out->'intakes' else '[]'::jsonb end) i
     where i->>'year'='2027' and i->>'date' is not null)
 ),
-by_course as (
-  select id, provider_id, bool_or(one_short) as one_short, bool_and(has_link) has_link,
-         bool_or(field='fees') as fee_candidate,
-         bool_or(field='intakes') as intake_candidate
-    from candidates group by id, provider_id
+signals as materialized (
+  select t.*,c.course_code,p.display_name,l.outcome,l.held_reasons[1] as first_hold,idx.single_code,idx.codes,
+    coalesce(idx.not_truncated and idx.status='ok' and idx.evidence_sha256=t.evidence_sha256,false) as usable_index,
+    coalesce(bind.same_id,false) as same_id,coalesce(bind.other_id,false) as other_id,
+    coalesce(bind.binding_missing,false) as binding_missing
+  from candidates t join catalogue.courses c on c.id=t.id
+  join prov p on p.id=t.provider_id
+  left join pipeline.field_check_ledger l on l.course_id=t.id and l.field=t.field and l.reporting_year=2027
+  left join lateral (
+   select i.* from pipeline.page_cricos_index i
+   where i.evidence_id=t.evidence_id and i.evidence_sha256=t.evidence_sha256
+   order by i.recorded_at desc,i.indexed_at desc,i.reader_version desc limit 1
+  ) idx on true
+  left join lateral (
+   select bool_or(d.course_id=t.id and d.reason is distinct from 'OFFICIAL_COURSE_BINDING_MISSING') as same_id,
+          bool_or(d.course_id<>t.id) as other_id,
+          bool_or(d.reason='OFFICIAL_COURSE_BINDING_MISSING') as binding_missing
+   from pipeline.d74_field_batches b join pipeline.d74_row_dispositions d on d.batch_id=b.id
+   where b.job_id=t.job_id and b.field=t.field and b.reporting_year=2027 and b.provider_id=t.provider_id
+     and d.evidence_id=t.evidence_id
+  ) bind on true
+),
+classified as materialized (
+ select s.*,
+   case
+    when s.read_status is distinct from 'ok' or s.reader_build is distinct from (select security.reader_build_intended_v1()->>'build') or s.evidence_sha256 is null then 'RECHECK_READER'
+    when not s.has_link then 'NO_OFFICIAL_LINK'
+    when s.other_id then 'OTHER_OR_MULTIPLE_COURSES'
+    when s.binding_missing then 'UNBOUND_AT_JUDGEMENT'
+    when s.usable_index and cardinality(s.codes)>1 then 'SHARED_PAGE'
+    when s.usable_index and s.single_code is not null and upper(s.course_code) is distinct from upper(s.single_code) then 'OTHER_PRINTED_CODE'
+    when s.same_id then 'MATCHED_DISPOSITION'
+    when s.usable_index and cardinality(s.codes)=1 and upper(s.single_code)=upper(s.course_code) then 'SINGLE_INDEX_MATCH_REVIEW'
+    else 'IDENTITY_UNRESOLVED' end as identity_check
+ from signals s
 )
-select p.display_name as provider, b.provider_id, b.id as course_id, d.course_code,
-       g.evidence_id, t.field, b.one_short as last_gap,
-       b.fee_candidate and b.intake_candidate as both_candidates,
-       l.outcome as recorded_outcome, l.held_reasons[1] as first_hold
-  from by_course b
-  join candidates t on t.id = b.id
-  join current_gaps g on g.id = b.id
-  join prov p on p.id = b.provider_id
-  join catalogue.courses d on d.id = b.id
-  left join pipeline.field_check_ledger l on l.course_id=b.id and l.field=t.field and l.reporting_year=2027
- order by b.one_short desc, (b.fee_candidate and b.intake_candidate) desc, p.display_name, b.id, t.field;
+select display_name as provider, provider_id, id as course_id, course_code, evidence_id, field, one_short as last_gap,
+       job_id,reader_build, identity_check, outcome as recorded_outcome, first_hold
+  from classified
+ where identity_check in ('MATCHED_DISPOSITION','SINGLE_INDEX_MATCH_REVIEW')
+ order by one_short desc, identity_check,display_name,id,field;
 
--- Optional provider summary. In statement 1 replace the final SELECT beginning
--- "select p.display_name as provider" with the following SELECT, leaving every CTE.
+-- Diagnostic alternative in statement 1. Replace its final SELECT (from "select display_name as provider")
+-- with this one to see the excluded raw overlaps as well. Never add to the one-gap bucket.
 /*
-select now() at time zone 'Australia/Melbourne' measured_at,
-       coalesce(p.display_name,'ALL') provider, count(*) courses,
-       count(*) filter (where fee_candidate) fees,
-       count(*) filter (where intake_candidate) intakes,
-       count(*) filter (where one_short and fee_candidate) fee_only_gap,
-       count(*) filter (where one_short and intake_candidate) intake_only_gap,
-       count(*) filter (where has_link and fee_candidate and intake_candidate) both_missing_both_candidates,
-       count(*) filter (where not one_short and not (has_link and fee_candidate and intake_candidate)) still_incomplete,
-       count(*) filter (where one_short or (has_link and fee_candidate and intake_candidate)) ceiling_if_all_proven
-  from by_course b join prov p on p.id=b.provider_id
- group by grouping sets ((p.id,p.display_name),())
- order by courses desc, provider;
+select identity_check,field,count(*) as fields,count(distinct id) as courses,count(*) filter(where one_short) as last_gap,count(*) filter(where one_short and outcome is null) as last_gap_no_outcome from classified group by 1,2 order by 1,2;
 */
 
 -- 2. C23 batch-level failure reasons and the age boundary. This is the whole
@@ -117,3 +131,29 @@ group by cc.field;
 -- 4. Separate first checks, evaluation attempts and actual passes.
 -- batches_remaining includes retryable failures. batches_last_hour includes rechecks.
 select now() at time zone 'Australia/Melbourne' as measured_at, security.c23_progress_v1() as progress;
+
+
+-- 5. Intake proofs are stored in d74_proved_rows (one ordinal per fact).
+-- The other proof table is not an inventory of intake output. Global, rolling 24 hours.
+-- Dated means year label plus non-empty date only. Recheck date, scope and gates.
+select now() at time zone 'Australia/Melbourne' as checked_at, p.reader_build, p.proof_version,p.field,
+       count(*) as facts,
+       count(*) filter(where p.ordinal>0 and p.portable and p.value<>'{}'::jsonb) as portable_populated,
+       count(*) filter(where p.ordinal>0 and p.portable and p.value->>'year'='2027' and nullif(p.value->>'date','') is not null) as dated_2027,
+       count(distinct p.evidence_id) as unique_pages,
+       count(distinct p.stored_by_job) as distinct_jobs
+ from pipeline.d74_proved_rows p
+ where p.created_at>now()-interval '24 hours' and p.field='intakes'
+ group by 1,2,3,4;
+
+-- 6. Verify the raw container response independently of proof persistence.
+with res as materialized (
+  select reader_build, output->'d74_proof' as proof
+  from pipeline.reader_job_results
+  where route='fields_v1' and status='ok' and recorded_at >= now()-interval '24 hours'
+)
+select now() at time zone 'Australia/Melbourne' as measured_at,reader_build, proof->>'version' as proof_version, p.row->>'field' as proof_field, count(*) as n,
+       count(*) filter(where p.row->>'portable'='true') as portable,
+       count(*) filter(where jsonb_typeof(p.row->'rows')='array' and jsonb_array_length(p.row->'rows')>0) as with_rows
+from res left join lateral jsonb_array_elements(case when jsonb_typeof(proof->'rows')='array' then proof->'rows' else '[]'::jsonb end) p(row) on true
+group by 1,2,3,4 order by n desc;
