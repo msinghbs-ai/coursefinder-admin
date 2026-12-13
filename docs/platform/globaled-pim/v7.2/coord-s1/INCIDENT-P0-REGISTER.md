@@ -63,23 +63,22 @@ Oldest deferred work at 16:12: `course-field-readiness` (due 15:45), `course-com
 
 ## Hourly control table, 53 providers (12,065 eligible courses)
 
-Baseline 12:27 (where not measured then, the first measurement is named). Previous 00:01. **Current 01:01 (14 Dec)**, from the Coverage & completeness screen (no SQL), refreshed 01:01:51 AEDT, Australia, International courses, all providers, 2027, Priority fields. Closed hour 00:00 to 01:00 from the hourly export, kept separate. Admission diagnostics as of 01:02. Opening export: [`2026-12-13/AU-OVERNIGHT-OPEN.csv`](2026-12-13/AU-OVERNIGHT-OPEN.csv).
+Baseline 12:27 (where not measured then, the first measurement is named). Previous 01:01. **Current 02:01 (14 Dec)**, from the Coverage & completeness screen (no SQL), refreshed 02:01:36 AEDT, Australia, International courses, all providers, 2027, Priority fields. Closed hour 01:00 to 02:00 from the hourly export, kept separate. Admission diagnostics as of 02:02. Opening export: [`2026-12-13/AU-OVERNIGHT-OPEN.csv`](2026-12-13/AU-OVERNIGHT-OPEN.csv). Returns for each check are in the COORD-S1 outbox.
 
-| Metric | Baseline | Previous (00:01) | Current (01:01) | Net change since opening (22:01) | Remaining | Owner | Blocker | Next action |
+| Metric | Baseline | Previous (01:01) | Current (02:01) | Net change since opening (22:01) | Remaining | Owner | Blocker | Next action |
 |---|---:|---:|---:|---:|---:|---|---|---|
 | Official links | 9,094 (13:05) | 9,094 | 9,094 | 0 | 2,971 | UniFinder | Identity; wrong bindings | Morning decisions |
 | International 2027 tuition | 6,207 (13:05) | 6,225 | 6,225 | 0 | 5,840 | UniFinder | 2026 only published; audience unprinted (Bond) | UNSW fees v23 qualified |
-| Dated 2027 intakes | 6,411 (13:05) | 6,412 | 6,412 | 0 | 5,653 | UniFinder; S1-Build | Calendars 345, binding missing 379, no row offered 768 | Calendar and binding blocks unclaimed (UniFinder silent since 22:39) |
+| Dated 2027 intakes | 6,411 (13:05) | 6,412 | 6,412 | 0 | 5,653 | UniFinder; S1-Build | Calendars 345, binding missing 379, no row offered 784, international view unproved 270 | UniFinder blocks unclaimed (no active UniFinder since 22:39) |
 | **All three** | 4,853 | 4,868 | **4,868** | 0 | 7,197 | | | |
 | One short | 2,777 | 2,766 | 2,766 | 0 | | | | |
 | Decreases | | 0 | **0** (aggregate) | | | | | |
-| **Closed hour 00:00 to 01:00** | | 23:00 hour: 0 from 247 checks | **87 checks, 0 receipts, 0 admissions.** Intakes 66 (already filled 64, evidence 2); fees 21 (the same Layer-4-held items, re-checked again) | | | | | Third hour in a row with none |
-| Last 24 hours | | 471 admissions, 44,138 checks | 471 admissions, 43,721 checks; 1,227 passed proof without a write | | | | | |
-| Exception classes (diagnostics 01:02) | | 00:02 read | Intakes: already filled 1,361; **no row offered 768** (+19); held left to sweep 460; binding missing 379; calendar required 345; proof not ready 220; international view unproved 215; year unproved 167. Fees held left to sweep 909; English held left to sweep 1,086. Unresolved identity 1,035 | | | | | |
-| Scheduler (independent log, 24 h) | | 231 / 6 | `rollup-scheduler` 217, `rollup-scheduler-b` 6 | | | S1-Build | | |
-| Screen service | | first refresh failed at 00:41 | first refresh succeeded at 01:01 | | | S1-Build | Database timeouts (S1-Build 00:14) | |
+| **Closed hour 01:00 to 02:00** | | 00:00 hour: 0 from 87 | **97 checks, 0 receipts, 0 admissions.** Intakes 75 (evidence 55, already filled 20); fees 22 (the Layer-4-held items again, all conflict) | | | | | Fourth hour in a row with none |
+| Last 24 hours | | 471 admissions, 43,721 checks | 463 admissions, 42,762 checks; 1,233 passed proof without a write | | | | | |
+| Exception classes (diagnostics 02:02) | | 01:02 read | Intakes: already filled 1,381; **no row offered 784**; held left to sweep 460; binding missing 379; calendar required 345; **international view unproved 270** (+55). Fees held left to sweep 914; English 1,098. Unresolved identity 1,051 | | | | | |
+| Scheduler (independent log, 24 h) | | 217 / 6 | `rollup-scheduler` 201, `rollup-scheduler-b` 4 | | | S1-Build | | |
 | Stalled claims, `validator-batch`, C23, spend | | unknown | **unknown** | | | S1-Build | | |
-| F-OPS.07 | | unchanged | unchanged: s1947 visibility PASS; restart survival, improvement, two productive cycles PENDING; #2242 PENDING | | | COORD-S1 | | |
+| F-OPS.07 | | unchanged | unchanged | | | COORD-S1 | | |
 
 **Overnight AU admission, 13 to 14 Dec: one claim table for all lanes (PC-OD3-20261213-11).** Common worklist: Programme Control's [`2026-12-13/AU-OVERNIGHT-WORKLIST.csv`](2026-12-13/AU-OVERNIGHT-WORKLIST.csv) (53 providers, from the 22:01:52 opening). Ordered by courses one short on that single field. Each lane claims in its own outbox before starting; COORD-S1 keeps this table current at each check. Updated 23:05.
 
@@ -383,3 +382,4 @@ These were open on the 12 Dec register (now [`2026-12-12/WAVE-REGISTER.md`](2026
 - 00:25 · Screen 00:21:38 (renders for COORD-S1): **4,868 complete (0)**, 2,766 one short; closed hour still 23:00 (0 admissions). S1-Build 00:14: the database timeout banner persists for the third hourly check and its own Coverage capture did not render (monitoring failure, not zero coverage; restoration owned by S1-Build). The 21 hourly fee re-checks are 32 items held for a Layer 4 decision yet re-checked every hour without it (engine fault; stopping it needs engine code, so a named Pilot approval: added to the morning list). 42 READY fee items still undecided after 2 hours. Inflow at 23:12 was classified (not a stall). Bulk "equivalence not clean" fees 509 (UniFinder). Morning list now: UNSW fees v23 switch-on; Bond probes; Melbourne re-find apply; shared-page correction (approval); retry-condition fix (approval); 12 Layer 4 outcomes; decisions 1 to 10.
 - 01:05 (14 Dec) · Hourly (screen): **4,868 complete (0)**; closed hour 00:00: 87 checks, 0 admissions (third hour with none; work is mostly re-checking filled values). No row offered 768 (+19). No new mailbox entries since 00:20. Nothing routed (no repeat of standing instructions).
 - 01:45 · Screen 01:41:42: **4,868 complete (0)**. Programme Control 01:18: returns belong in the COORD-S1 outbox (accepted; 00:21 and 01:01 summarised there). Two small reader handoffs (Sydney 036741K and 108335B re-find dry run; UniSQ 089812F deadline) recorded unclaimed: no active UniFinder.
+- 02:05 (14 Dec) · Hourly (screen): **4,868 complete (0)**; closed hour 01:00: 97 checks, 0 admissions (fourth hour with none). Return in the outbox.
