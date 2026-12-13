@@ -21,6 +21,16 @@ Production read-only checks at 19:17–19:22 AEDT. Run [trace statements 21 and 
 
 All 13 English cases had matching retained hashes. The current D74 official link check passed 13, the native exact coverage-page check passed zero, and all already have active English data. Compare the exact test, score and components as possible corrections. Separately, statement 6 reproduced 11 earlier fee receipts where current bulk page matches were zero and D74 link matches were 11. Median proof storage to batch start was 399 seconds. Commit latency remains unmeasured.
 
+### Release check for [Pilot #2241](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2241) · intake receipts
+
+**Reproduced in a SELECT fixture, not observed in production.** [The `disp` join at 32f2591](https://github.com/msinghbs-ai/Coursefinder-Pilot/blob/32f2591a831e82f7405c54207497d8195d0b5a6f/supabase/migrations/20261217000000_cf247_s1944_engine_proof_to_admission.sql#L474-L502) matches a batch, page and optional course, then ranks any non-null receipt ahead of an ordinal match. [Trace 23](PROOF-ADMISSION-TRACE.sql) fixes the batch, page and course. Intake 1 has receipt 101, intake 2 is held and intake 3 is untouched. The ranking assigns 101 to all three. Summing the matched rows reports three written items for one receipt. This is a tracking error and can conceal outstanding work. It does not establish extra catalogue writes. At 19:27:59 AEDT the new queue was absent from production.
+
+Trace 24 found multiple intake ordinals in **3,838 of 4,852** provider/job/page groups across 39 providers on 13 Dec before 19:15, with up to 16 ordinals per group. These are inputs exposed to the shape, not a count of errors.
+
+**S1-Build.** Keep competing values together for conflict detection. Settle each proof only against its own unambiguous disposition within the claimed revision, provider, job, field, year, evidence and course. For `proved_row`, the candidate reader carries `ordinal` into D74 `row_number`. Require that match in the join and remove receipt-first ranking across positions. Use an explicit source key if another route renumbers. Never borrow an outcome when identity is unresolved. Preserve the fee and English paths without ordinals. Count exact receipt identities separately from net gains.
+
+`d74_job_batches_v1` can stop at a batch limit or deadline. Test a partial job as well as a fully deferred job. Keep untouched work eligible for bounded continuation in the existing queue instead of finalising it as `NO_ROW_TAKEN`. Park legitimate unchanged holds. Run the writer in a rollback rehearsal with mixed outcomes in either order, no receipts, a cut-off and replay. Require one receipt for the written item only, the correct hold and eventual processing of the untouched item. If released, first audit existing item/receipt pairs and reconcile only confirmed attribution errors, without replaying catalogue writes.
+
 ### Simplify the existing shared path
 
 1. **One binding decision.** Compare `d74_candidate_pages_v1`, `bulk_admit_v1` and native batch checks for identical inputs. Pass verified binding, scope and reason to the existing writer. Preserve stricter field-specific checks explicitly. A ranking miss must not discard eligible work. Never treat an alias alone as proof.
