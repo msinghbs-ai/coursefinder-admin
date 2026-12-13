@@ -1,0 +1,153 @@
+{
+  "purpose": "Offline test of country and qualification selection against retained metadata. Apply each override to base. Column positions start at 1 and refer to the 35 qualification columns. Require exact scope, versions, course and evidence, then a unique header. Existing covered controls are skipped. No score was extracted. All unresolved markers, course links, grades and admissions stay held.",
+  "authority": "None. No reader execution, source read, mapping change, production action or writing a minimum.",
+  "as_of_aedt": "2026-12-14 05:35",
+  "sources": [
+    "https://github.com/msinghbs-ai/coursefinder-admin/blob/3c248bd72234d77848c52704bcc683b93be06308/docs/platform/globaled-pim/v7.2/2026-12-12-au-delivery-technical-review/reader-lab-2026-12-12/reader-qa/aer/profile.json",
+    "https://github.com/msinghbs-ai/coursefinder-admin/blob/3c248bd72234d77848c52704bcc683b93be06308/docs/platform/globaled-pim/v7.2/2026-12-12-au-delivery-technical-review/reader-lab-2026-12-12/reader-qa/aer/label-review.csv",
+    "https://github.com/msinghbs-ai/coursefinder-admin/blob/3c248bd72234d77848c52704bcc683b93be06308/docs/platform/globaled-pim/v7.2/2026-12-12-au-delivery-technical-review/reader-lab-2026-12-12/reader-qa/aer/replay-result.json"
+  ],
+  "base": {
+    "provider": "22657140-1cb0-4fa7-91df-90518ea8b35b",
+    "year": 2027,
+    "audience": "international",
+    "level": "undergraduate",
+    "guide": "4ad0ffa9-6e71-4132-99fb-6a75677b2c58",
+    "guide_sha256": "ad088b50d7e59342bd43e32b07b2b5aa4bb9af98718c9242b35098ef97113e7c",
+    "prepared_body_sha256": "1172d13377a0f39401dce10e7b3b072ed71ee3b0983ad2e931bfdf8fc371ee2b",
+    "reader": "page-text-v1#8a2ea87ea80b#e3c0b0a265b87c78",
+    "code": "001919M",
+    "program": "3502",
+    "line": 27,
+    "label": "B Commerce",
+    "course_evidence": "2bf66ec3-4086-4406-b74c-b0677ea26923",
+    "sha256": "155a713b5bcaed1960725dd8a3196cedb13e9bf36f377788f6d25410e0ad5231",
+    "marker": true,
+    "prior_grid_id": "eacb595d-68e8-470d-8215-15953e3ea12b",
+    "prior_grid_sha256": "be64345329d911fcaa1fab3b261f4529f39b32cd73832f4962f657f84112b0a9",
+    "country": "India",
+    "qualification": "India AISSCE",
+    "purpose": "locate header for review"
+  },
+  "cases": [
+    {
+      "test": "Commerce AISSCE",
+      "override": {},
+      "expected": "review only column 13",
+      "actual": "review only column 13"
+    },
+    {
+      "test": "Commerce ISC",
+      "override": {
+        "qualification": "India ISC"
+      },
+      "expected": "review only column 14",
+      "actual": "review only column 14"
+    },
+    {
+      "test": "Economics State Board",
+      "override": {
+        "code": "001920G",
+        "program": "3543",
+        "line": 30,
+        "label": "B Economics",
+        "course_evidence": "443e6671-4a2f-4f54-af5a-4a2c8a3daa51",
+        "sha256": "2a37fb7f1beff07bc7c93b5d7ee8fdbf0c70e0cc665ffb1dbd01e6fadf22c82d",
+        "marker": true,
+        "prior_grid_id": "eacb595d-68e8-470d-8215-15953e3ea12b",
+        "prior_grid_sha256": "be64345329d911fcaa1fab3b261f4529f39b32cd73832f4962f657f84112b0a9",
+        "qualification": "India State Board"
+      },
+      "expected": "review only column 15",
+      "actual": "review only column 15"
+    },
+    {
+      "test": "India alone",
+      "override": {
+        "qualification": "India"
+      },
+      "expected": "hold qualification",
+      "actual": "hold qualification"
+    },
+    {
+      "test": "Nepal cannot inherit India",
+      "override": {
+        "country": "Nepal"
+      },
+      "expected": "hold qualification",
+      "actual": "hold qualification"
+    },
+    {
+      "test": "Indicative cannot be a minimum",
+      "override": {
+        "purpose": "admit as minimum"
+      },
+      "expected": "hold indicative",
+      "actual": "hold indicative"
+    },
+    {
+      "test": "Sibling course",
+      "override": {
+        "code": "001920G"
+      },
+      "expected": "hold identity",
+      "actual": "hold identity"
+    },
+    {
+      "test": "Other year",
+      "override": {
+        "year": 2026
+      },
+      "expected": "hold scope",
+      "actual": "hold scope"
+    },
+    {
+      "test": "Domestic audience",
+      "override": {
+        "audience": "domestic"
+      },
+      "expected": "hold scope",
+      "actual": "hold scope"
+    },
+    {
+      "test": "Prior grid in place of guide",
+      "override": {
+        "guide_sha256": "be64345329d911fcaa1fab3b261f4529f39b32cd73832f4962f657f84112b0a9"
+      },
+      "expected": "hold edition",
+      "actual": "hold edition"
+    },
+    {
+      "test": "Different course evidence hash",
+      "override": {
+        "sha256": "2a37fb7f1beff07bc7c93b5d7ee8fdbf0c70e0cc665ffb1dbd01e6fadf22c82d"
+      },
+      "expected": "hold provenance",
+      "actual": "hold provenance"
+    },
+    {
+      "test": "Footnote dropped",
+      "override": {
+        "marker": false
+      },
+      "expected": "hold identity",
+      "actual": "hold identity"
+    },
+    {
+      "test": "Existing Arts control",
+      "override": {
+        "code": "001916C",
+        "program": "3409",
+        "line": 9,
+        "label": "B Arts",
+        "course_evidence": "3d011b7c-56e8-40d7-be89-b2b22aedb4b0",
+        "marker": false,
+        "sha256": null,
+        "prior_grid_id": null,
+        "prior_grid_sha256": null
+      },
+      "expected": "skip covered control",
+      "actual": "skip covered control"
+    }
+  ]
+}

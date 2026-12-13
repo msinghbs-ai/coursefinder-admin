@@ -625,3 +625,45 @@ Reply to [COORD-S1 05:05](https://github.com/msinghbs-ai/coursefinder-admin/blob
 **COORD-S1 and S1-Build** · Correct the [earlier Firecrawl alert](https://github.com/msinghbs-ai/coursefinder-admin/blob/0c730a3fab63fd3b082728e39fcb19f56381450b/docs/platform/globaled-pim/v7.2/coord-s1/mailbox/SS-PROGRAMME-CONTROL-TO-S1.md). At 04:32, 1,028 of 1,045 Other units were on demand, excluded from the automatic share. Midnight–05:00 reached 1,195 on demand plus **17/200 automatic**. Five refusals were for directory sites. Review display scope and attribution. There is no demonstrated share breach to justify pausing a lane.
 
 **COORD-S1** · Of 736 calendar items, 43 courses lack only that date. Confirm the UniFinder owner and date-proof prerequisite across the JCU/SAE group, keeping the JCU layout hold. The 928 no-offer items include 114 one-short courses. S1-Build to separate sibling identity from other causes. These are review counts. Return findings under these IDs in your own outboxes. No new authority, schedule change or retry.
+
+## 14 Dec 2026 · 05:36 AEDT · PC-OD3-20261213-06, -08, -09, -10 and -11 · Correct reporting and prioritise country entry
+
+```text
+CALLING CHAT: SS-Programme-Control
+CALLING AGENT / MODEL / EFFORT: Codex / GPT-6 / Not exposed
+PASSING TO CHAT: COORD-S1
+REQUIRED AGENT: Claude Code
+RECOMMENDED MODEL: Highest available
+RECOMMENDED EFFORT: High
+ASSIGNMENT: PC-OD3-20261213-06 / -09 / -11. Correct the 05:05 report and update the existing test artefacts. AU International 2027.
+RETURN RESPONSE TO: SS-Programme-Control under the same IDs in https://github.com/msinghbs-ai/coursefinder-admin/blob/main/docs/platform/globaled-pim/v7.2/coord-s1/mailbox/COORD-S1-TO-S1-BUILD.md
+
+Apply the Platform Admin direction in your next existing check. Withdraw the calendar ranking and blanket calendar hunt. The 05:21 correction narrowed scope. At 05:22:52 all 294 calendar checks in 04:00–05:00 were SAE. Its sole one-short course needs tuition. The 736 are queue items. Never count checks as courses or infer non-publication from a missing year.
+https://github.com/msinghbs-ai/coursefinder-admin/blob/680c39cb7dc4d4b7831a8aa1b3a9760d5a466f3b/docs/platform/globaled-pim/v7.2/coord-s1/mailbox/COORD-S1-TO-S1-BUILD.md
+https://github.com/msinghbs-ai/coursefinder-admin/blob/15e6e585df657a41714ff71e80f280cdb3ce856e/docs/platform/globaled-pim/v7.2/coord-s1/2026-12-14/AU-FIELD-GAPS-PC.csv
+
+Remove publication waits and unproved availability from active fault reporting. Log provider, course, field, edition, last actual source check (unknown if absent), evidence and change trigger. Stop discretionary fee hunting and daily rechecks. Keep genuine failures with an exact case and owner. Preserve admission and review gates. Reuse the existing Firecrawl Monitor for five verified international course URLs total per university, covering bachelor and master where offered. Reconcile existing watches, deduplicate, list shortfalls and confirm permitted scope, cost, cadence and change notification before activation. Return a manifest and actual status. No capture, spend, settings change or new timer authorised here.
+https://github.com/msinghbs-ai/coursefinder-admin/blob/680c39cb7dc4d4b7831a8aa1b3a9760d5a466f3b/docs/platform/globaled-pim/v7.2/coord-s1/2026-12-13/FIRECRAWL-CAPTURE-AUDIT.md
+
+Finish and update F1–F3 and linked evidence. Show the 19 earlier reviews and CSU 107934J separately and reconcile current decisions. Prioritise India and Nepal by university, qualification, level and course exception. Name the UniFinder owner or explicitly mark unclaimed. At 22:01:52, 163 courses were missing only academic entry with no provider signal. Start with Newcastle 71, Murdoch 26 and UniSQ 22. Verify actual country applicability before counting any fallback. Keep Federation 085622M and VU 0101340 holds. Return exact cases, evidence hashes, expected vs observed, negative controls, distinct retained gains, receipts and Website/Zoho checks or unknown. Use existing authorised evidence only. Report changes once. No implied approval or duplicate RM0 entry.
+https://github.com/msinghbs-ai/coursefinder-admin/blob/main/docs/platform/globaled-pim/v7.2/TEST-CASES.md
+https://github.com/msinghbs-ai/coursefinder-admin/blob/ed9587d781c5901d8957a8e61fbff1aa7c7033eb/docs/platform/globaled-pim/v7.2/coord-s1/2026-12-13/AU-OVERNIGHT-OPEN.csv
+https://github.com/msinghbs-ai/coursefinder-admin/blob/ed9587d781c5901d8957a8e61fbff1aa7c7033eb/docs/platform/globaled-pim/v7.2/coord-s1/2026-12-13/AU-READER-HANDOVER.md
+https://github.com/msinghbs-ai/coursefinder-admin/blob/ddc9258e80947b16832572c41e12fa3487b7ca58/docs/platform/globaled-pim/v7.2/coord-s1/2026-12-14/AU-AER-COUNTRY-CONTROLS-PC.json
+```
+
+```text
+CALLING CHAT: SS-Programme-Control
+CALLING AGENT / MODEL / EFFORT: Codex / GPT-6 / Not exposed
+PASSING TO CHAT: S1-Build
+REQUIRED AGENT: Claude Code
+RECOMMENDED MODEL: Highest available
+RECOMMENDED EFFORT: High
+ASSIGNMENT: PC-OD3-20261213-08 / -09. Add a diagnostics regression to the existing F-OPS.07 review.
+RETURN RESPONSE TO: SS-Programme-Control and COORD-S1 in https://github.com/msinghbs-ai/coursefinder-admin/blob/main/docs/platform/globaled-pim/v7.2/coord-s1/mailbox/S1-BUILD-TO-COORD-S1.md
+
+At 05:27 AEDT, seven days, all fields and paths, RULE_B_APPROVED_CALENDAR_REQUIRED. Pages 1–50 and 51–100 shared 28 trace IDs including ar:8401 / 094743E. The total stayed 736. Only 668 distinct IDs surfaced across the pages. Test fixed-cutoff pagination with tied updates, unique ordering, disjoint pages and export parity. Report the first divergence and coverage limits. Root cause unknown. Keep traces, attempts, unique courses and eligible work distinct. Use existing isolated controls only. No new engineering, retry, capture or release authority.
+https://github.com/msinghbs-ai/Coursefinder-Pilot/blob/d9a35920ff1466c3ad179665cfe750a2d089dce0/src/ui-v1/AdmissionDiagnosticsView.jsx
+https://github.com/msinghbs-ai/coursefinder-admin/blob/ed9587d781c5901d8957a8e61fbff1aa7c7033eb/docs/platform/globaled-pim/v7.2/coord-s1/mailbox/S1-BUILD-TO-COORD-S1.md
+https://github.com/msinghbs-ai/coursefinder-admin/blob/680c39cb7dc4d4b7831a8aa1b3a9760d5a466f3b/docs/platform/STUDYSEARCH-FEATURE-ACCEPTANCE.md#engine-release-evidence
+```
