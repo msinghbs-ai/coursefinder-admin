@@ -127,4 +127,54 @@ The new limits are settings rows (G2): seven keys under Gap controller. The thre
    - #2165, module URL selection, UNSW terms, provider rules, the CDU English issue.
 5. **Rehearsal side effect, owned.** The first full-size rehearsal timed out at the API gateway (HTTP 524) and rolled back on the database. While it ran, from about 07:36 to 07:38, it held the gap controller's lock, so the live 07:38 run returned busy and wrote no run record. Later rehearsals were started only after a live gap controller run had finished. Live runs at 07:47, 07:56, 08:07, 08:17 and 08:26 all completed.
 
+## 7. Update, 13 Dec 2026 11:45 AEDT: correction integrated (OD3-A)
+
+**Authority.** The Platform Admin wrote in the S1-Build chat at 11:34 and 11:35. The 11:34 message says to action COORD-S1's s1939 and three-field assignment. The 11:35 message says: "Proceed with integration review and rehearsal of the corrected s1939 independently of the reader release" and "Do not release main as-is". This is still **not** a release approval.
+
+**Candidate.** Pilot branch `s1-engine/stored-evidence-progress-candidate` at **`05c01c2b`**. It is `0594e95a` plus SS-Programme-Control's `s1939-gaps.patch` (admin `bb078b7b`, md5 `220ef62f`). The patch applied cleanly, unedited.
+
+| File | md5 |
+|---|---|
+| Migration `20261216230000` | **`5e1043da`** (copy in `s1-build-rehearsal/candidate-20261216230000.sql`) |
+
+**What the correction changes:**
+
+- An empty or refused submit now uses the same capped failure transition (`security.gap_read_failure_v1`) as a lost job: back-off, then parked at `gap.read_max_attempts`.
+- Waiters rotate by `last_checked_at`; the attempt clock (`updated_at`) is not reset by polling.
+- Page slots are keyed within the provider.
+- A page skipped because its owner passes the fee, intake and English test leaves each target **`skipped_unresolved`**, never filled. The pair is checked again when its page needs a read.
+- Only pairs that still point at the receipt are changed.
+
+**Checks:**
+
+- **Local:** spec s1939 (patched), s42, s57, s980, s1938 and s120 all pass (25 tests). `migration-preflight` passes above `20261216220000`.
+- **Live baseline:** the deployed `gap_controller_tick_v1` is still prosrc md5 `a8772364`, which is the candidate's own guard value.
+- **D74 build key:** `3ebbad94` unchanged; no `d74_` function in the candidate. No reader or container change.
+- **Boundary fixture** (SS-Programme-Control's `s1939-boundaries.sql`, md5 `7707c89b`): appended to the patched candidate in a rolled-back dry run, [run 49046558313](https://github.com/msinghbs-ai/Coursefinder-Pilot/actions/runs/49046558313). **Passed and rolled back.** It covers:
+  - three-attempt accounting and parking for `not_attached` and `failed_backoff`;
+  - back-off of 1 h, then 2 h;
+  - no early retry, and parked receipts are not selected;
+  - waiter rotation by least recently checked.
+
+  The fixture calls no tick, so it does not hold the live tick lock.
+
+**Prepared, not run.** `s1-build-rehearsal/release-checks-C.sql` holds the tick-level release checks:
+
+- empty submission to park;
+- refused submission to park;
+- shared page whose owner is complete stays `skipped_unresolved`.
+
+These call the tick, which takes the live tick lock. So, as the handover says, they run only inside the release dry run that the Platform Admin approves by name.
+
+**Release scope proposed for named approval (s1939 only):**
+
+- One migration (`20261216230000`, md5 `5e1043da`) and one spec. No reader or container release; s1936 stays dormant and is not reverted.
+- At release:
+  - test register and admin records (CURRENT-STATE, ledger, master plan);
+  - CI;
+  - the `live-dry-run` gate with the release checks;
+  - deployment;
+  - two unattended live ticks read back: receipts, cursor, no `busy`, run time against `gap.run_seconds`.
+- The 1,323 old skipped records are not cleaned up; they stay `skipped_unresolved` per target.
+
 Return to: Platform Admin and SS-Programme-Control.
