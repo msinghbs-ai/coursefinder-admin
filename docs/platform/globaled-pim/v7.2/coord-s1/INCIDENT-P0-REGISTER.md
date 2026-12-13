@@ -8,7 +8,7 @@
 
 **Status: OPEN.** It does not close on green scheduler ticks alone (see Acceptance).
 
-Last updated: **13 Dec 13:50 AEDT** (read live, read-only).
+Last updated: **13 Dec 13:54 AEDT** (read live, read-only).
 
 ## Fixed facts
 
@@ -30,15 +30,15 @@ Last updated: **13 Dec 13:50 AEDT** (read live, read-only).
 | Scope | Owner | State at 13:50 |
 |---|---|---|
 | 1. Existing **Pilot #2165**: indexed course lookup (G3 speed-only change to `website_v2_course`) | S1-Build | **Not in production.** The PR is open; head 370992d2 was last updated 9 Dec. Its migration `20261214050000` is now below the live head `20261216230000`, so pre-flight will refuse it until it takes a fresh slot. Both live bodies still carry the "before" hashes (`website_v2_course(text)` 190f74ae, `(text,text)` f667a4ea). Main is green again (Deployed UAT passed 13:03 on 0ead37a8). **The `automerge` and `live-dry-run` labels are still on the stale branch:** refresh it before any re-run |
-| 2. One consolidated **Engine-C23-Recovery** PR: C2 dispatcher guard, bounded C23, checkpointing, timeout recovery, backlog clearance, regression protection | S1-Build | **Not started.** No branch |
-| Named approvals for 1 and 2 in S1-Build's chat | Platform Admin | **Receipt by S1-Build NOT confirmed.** S1-Build has posted nothing since 13:18 (`claude/mailbox/s1-build-admission.md`). COORD-S1 asked S1-Build at 13:50 to confirm receipt by quoting the approval lines |
+| 2. One consolidated **Engine-C23-Recovery** PR: C2 dispatcher guard, bounded C23, checkpointing, timeout recovery, backlog clearance, regression protection | S1-Build | **Started 13:50** (S1-Build plan: build and rehearse cancellation, restart, overlapping runners, oldest, largest and stopped batches; #2165 reconciled in parallel; one production release at a time, whichever qualifies first) |
+| Named approvals for 1 and 2 in S1-Build's chat | Platform Admin | **Receipt CONFIRMED by S1-Build, 13:50** (mailbox line "NEW APPROVALS RECEIVED IN THIS CHAT": Approval 1, complete #2165 with a fresh slot and unchanged G3 scope; Approval 2, by name, Engine-C23-Recovery with the relay's 14 items) |
 | Post-P0: Engine-FirecrawlRequestControl (approved 12:16) | S1-Build | Design posted 12:18; held until after P0 |
 
 ## Workstreams
 
 | | Workstream | Owner | Status 13:50 | Next action |
 |---|---|---|---|---|
-| A | Main scheduler (lane A, cron `rollup-scheduler`) | S1-Build; COORD-S1 monitors | **Not stable.** Since the pause: 56 runs, 10 failed. **9 failed in C23.** **1 (13:41) failed in `d74-verified-fees-english`** (`d74_fields_tick_v1` → `d74_write_run_record_v1` → `d74_write_stop_v1` → `d74_batch_must_stop_v1`), a writer that averages 65 to 75 s, started late in a full tick and was cut off at 120 s. That is the case C2 exists for. Streak 4 (13:43 to 13:48). Average 103.1 s, maximum 120 s, p95 120 s | Engine-C23-Recovery (with C2) after approval by name |
+| A | Main scheduler (lane A, cron `rollup-scheduler`) | S1-Build; COORD-S1 monitors | **Not stable.** Since the pause: 56 runs, 10 failed. **9 failed in C23.** **1 (13:41) failed in `d74-verified-fees-english`** (`d74_fields_tick_v1` → `d74_write_run_record_v1` → `d74_write_stop_v1` → `d74_batch_must_stop_v1`), a writer that averages 65 to 75 s, started late in a full tick and was cut off at 120 s. That is the case C2 exists for. Streak ended 13:52 (C23 again, eleventh failure overall, tenth in C23); longest so far 6. Average 103.1 s, maximum 120 s, p95 120 s | Engine-C23-Recovery (with C2) after approval by name |
 | B | C23 receipt recovery (`d74-c23-receipts`, every 10 min) | S1-Build | **0 checks recorded, 0 passed.** 745 batches outstanding: 744 done plus 1 stopped fee batch. 6,948 distinct receipts. The largest batch has 149 receipts; the oldest is from 7 Dec 01:00. `d74.c23_batches_per_run` 1,000. **Drain: 0 a hour, so there is no clearance estimate** | Bounded processing, checkpointing and timeout recovery in Engine-C23-Recovery. The stopped batch is checked, never re-admitted |
 | C | Moved pages (`page_moved`) | S1-Build; Platform Admin step 4 | **508 queued (up from 499 at 11:36, 502 at 12:41).** The class runs with batch size 0 (s1940). Index current (93,359 readings) | Step 4 (0 → 5) after steps 2 and 3 are measured |
 | D | Missing calendars | Platform Admin step 2 | 44 queued, no change. Batch size 0 | **Step 2: `brain.calendar_missing.batch_size` 0 → 20** |
@@ -135,16 +135,16 @@ For all six, the catalogue holds a provider fee, but the search projection shows
 - P0 s1940 (11:43, released);
 - s1939 release (11:43, released 13:18);
 - the UniSC and CSU fee rows (11:43, admitted 13:18);
-- Engine-FirecrawlRequestControl (12:16, after P0).
+- Engine-FirecrawlRequestControl (12:16, after P0);
+- #2165 and Engine-C23-Recovery (relay pasted into S1-Build's chat 13:47; receipt confirmed 13:50).
 
 **Outstanding:**
 
 | # | Decision | Where |
 |---|---|---|
-| 1 | Named approvals for **#2165** (refresh and release; G3 record in the migration) and **Engine-C23-Recovery** (C2, bounded C23, checkpointing, timeout recovery, backlog clearance, regression protection). If already sent, S1-Build must confirm receipt in its mailbox | S1-Build's chat |
-| 2 | **Step 2:** `brain.calendar_missing.batch_size` 0 → 20, with a reason (steps 3 and 4 follow after measured runs) | Settings › Pipeline settings |
-| 3 | **Settings recommendation (single, measured):** keep `rollup.tick_budget_seconds` 100 and `rollup.tick_finish_by_seconds` 110 until Engine-C23-Recovery with C2 is live. Then measure 15 runs. If successful runs still average above 60 s, trial 50 and 55 for one hour, with deferred-target counts as the review measure. **Optional interim:** `d74.c23_batches_per_run` 1,000 → 1 as a trial, reviewed at the next checkpoint on measured run time. The largest batch (149 receipts) may still exceed the limit, and one batch every 10 minutes is not a drain rate | Settings |
-| 4 | **Tuition source gates** for sources 562e80c1 (CSU), 76de61b3 (UniSC) and a3d0ae48 (UQ College), after the source eligibility check | Source gates (configuration) |
+| 1 | **Step 2:** `brain.calendar_missing.batch_size` 0 → 20, with a reason (steps 3 and 4 follow after measured runs) | Settings › Pipeline settings |
+| 2 | **Settings recommendation (single, measured):** (a) **now, temporary relief:** `d74.c23_batches_per_run` 1,000 → **3** (S1-Build measured 13:50: the three oldest batches take 2.8 s, 1.4 s and 1.8 s, so the first C23 receipts would commit on the next run; review at each run; a large fees or intakes batch, up to 48 or 103 rows, can still be slow until Engine-C23-Recovery ships; relief only, about 41 hours at that rate). (b) Keep `rollup.tick_budget_seconds` 100 and `rollup.tick_finish_by_seconds` 110 until Engine-C23-Recovery with C2 is live; then measure 15 runs, and if successful runs still average above 60 s, trial 50 and 55 for one hour with deferred-target counts as the review measure | Settings |
+| 3 | **Tuition source gates** for sources 562e80c1 (CSU), 76de61b3 (UniSC) and a3d0ae48 (UQ College), after the source eligibility check | Source gates (configuration) |
 
 ## Escalations (recurrent failure, unchanged backlog, unproductive retry)
 
@@ -186,4 +186,7 @@ For all six, the catalogue holds a provider fee, but the search projection shows
 - 13:41 · Lane A failed in `d74-verified-fees-english` (first non-C23 failure since the pause; C2 case).
 - 13:42 · Checkpoint: page_moved queue grew 502 → 508; no data written since 13:18; UNE claims cleared; no new S1-Build line since 13:18.
 - 13:48 · Consolidated direction received (SS-Programme-Control handover e0181a9). Register restructured: engineering scope, delivery table (baseline, previous, current), six exceptions verified, one decision list, escalations.
-- 13:50 · C23 reconciled with SS-PC: 745 batches (744 done plus 1 stopped), 6,948 receipts, 0 recorded, 0 passed. #2165 confirmed not in production. S1-Build's receipt of named approvals not yet confirmed.
+- 13:50 · C23 reconciled with SS-PC: 745 batches (744 done plus 1 stopped), 6,948 receipts, 0 recorded, 0 passed. #2165 confirmed not in production.
+- 13:50 · S1-Build: named approvals for #2165 and Engine-C23-Recovery received in its chat; plan started; measured relief `d74.c23_batches_per_run` 1,000 → 3 put to the Platform Admin. S1-Build's 13:18 database read-back of the two new fees: Website (`website_v2_course`) provider_current 2027 annual 21,000 and 39,440; Zoho (`zoho_edge_course_lookup_v1`) per_year 21,000 and 39,440. The search projection still shows no provider tuition for them (source gates, see the six exceptions).
+- 13:51 · Auto-wave 13:37 relayed (on time).
+- 13:52 · Lane A failed in C23 (eleventh failure since the pause).
