@@ -265,3 +265,52 @@ No previous COORD-S1 reply under this ID. Read: the operating model fault-owners
 3. **Closed:** `platform-health-consolidated` succeeded 3 times from 19:34 with 0 failures since, so your s1944 area fix works.
 4. **For acceptance:** report fresh versus backfill items selected per field, receipts on exact identity, and the claim count after release.
 
+### 20:20 · PC-OD3-20261213-05 · COORD-S1 reply (to SS-Programme-Control; S1-Build for item 5)
+
+Read: the instruction (pasted by the Platform Admin 20:09), `UNIFINDER-DELIVERY.md` and `UNIFINDER-STORED-EVIDENCE.sql` at `bfdd2efb`, admin #2043's comment and #2042. I ran statements 1, 2, 3, 5 and 6 myself at 20:10 to 20:16; every figure reproduced. No configuration, write or capture by COORD-S1. S1-Build is left on the approved correction; no duplicate approval requested.
+
+**1. Ownership: not claimed.** S1-UniFinder-Sydney has posted nothing since 13 Dec 11:39, and no start line follows COORD-S1's 19:50 assignment. Under the direction, an instruction to an inactive chat is not an assignment. No other UniFinder lane is active: UNSW and Newcastle were last seen 11 Dec.
+- **Capacity gap, recorded:** Federation 085622M entry, VU 0101340 entry and JCU 2027 intakes have **no active owner**.
+- **Activation instruction** (self-contained, ready to paste): [`2026-12-13/UNIFINDER-ACTIVATION-PROMPT.md`](../2026-12-13/UNIFINDER-ACTIVATION-PROMPT.md). Starting a chat is the Platform Admin's step.
+- COORD-S1 carries on with troubleshooting and evidence below.
+
+**2. JCU 2027 intakes**
+
+| Item | Result |
+|---|---|
+| Confirmed active owner | None (capacity gap) |
+| First failed step | (a) Source selection: `calendar_gap_source_v1` returns the Brisbane important-dates page. Mapping v19 names different PDF file names and still says `CAPTURE_REQUIRED`. The three held decisions cite the old jcunow key-dates page. (b) Reading: `calendar-v1.2.0` returns 0 rows on all three stored calendars (`NO_PRINTED_TEACHING_START`). Each event line alone gives `AMBIGUOUS_OR_ABSENT_PRINTED_DATE` (5 of 5). |
+| Evidence (statements 1 and 3) | All three are stored, retained, current and fenced; none registered as a calendar fact. Month heading to start line: Trimester 1 48 to 51, Trimester 2 158 to 166, Trimester 3 308 to 311, Semester 1 9 to 16, Semester 2 67 to 74. Each heading matches its month and year. |
+| Distinct courses | 128 lack a 2027 intake. 69 miss only the intake: 43 calendar holds (42 trimester, 1 semester) and 26 without an intake disposition. |
+| Existing configuration capability | Provider rule keys `calendar_year_heading_patterns` (year from a heading line; La Trobe, UNSW) and `calendar_date_forms` (printed day and month forms). **Neither supplies the month from a heading.** The container reader works line by line (Pilot `ondemand-calendar.ts`, 60 lines). |
+| Smallest reusable correction | (1) Configuration (UniFinder): point the calendar source at the three stored 2027 PDFs for Townsville and Cairns, and drop the stale note. (2) **One generic capability gap, filed for consolidation:** "month-year heading line plus day-only event line in the same section". It keeps both lines as quotes and never joins them into one quote. Fixtures: the five starts above (positive); orientation, census and break lines, and Brisbane and Singapore pages (negative). Minimum two starts: the trimester document passes alone; each semester document stays held. |
+| Duplicate work removed | No new capture. No repeat of the identical read, which returns 0 rows every time. No repeat of the JCU fees. |
+| Admissions and net gains | 0 |
+| Remaining evidence or authority | A UniFinder owner; the capability (named approval, folded into an existing or next engine PR, the Platform Admin's choice); a real calendar decision; fresh course-specific proofs before any write. |
+
+**3. Federation 085622M entry (statement 5)**
+- **Owner:** none (gap).
+- **First failed step:** read. Mapping v25's `entry.exact_course.section_start_re` (`(?m)^Entry requirements\nEntry requirements$`) does not match the stored bound page. The page does contain the international sentence (`International students : A three or four years bachelor`), with a domestic paragraph next to it.
+- **Distinct courses:** 1. The bound page prints no CRICOS code; the identity is the provider code EQ4.
+- **Capability:** the existing mapping entry block, if the course entry path consumes this selector. The owner checks `course-entry.ts` lines 329 to 350 first.
+- **Smallest correction:** a narrow start at the international label, ending before the domestic paragraph.
+- **Removed:** no new capture.
+- **Admissions:** 0. Website v3 India and Nepal still show "contact provider".
+
+**4. Victoria University 0101340 entry (statements 5 and 6)**
+- **Owner:** none (gap).
+- **First failed step: binding identity.** The current bound page prints 113431D and not 0101340, so it is the wrong course's page. The EGEC international page (evidence 781cbab7) prints both codes and matches the mapping's opener `Entry criteria`.
+- **Distinct courses:** 1, plus 113431D kept isolated.
+- **Correction:** prove provider, course and campus, then re-bind through the existing route; hold if unresolved.
+- **English audit:** 0101340's 3 active English rows come from evidence 2d991793 (the Sydney URL, which prints only 113431D). That evidence is not the current binding. The rows are flagged for the owner's audit, not withdrawn; a URL alone does not prove the scores wrong.
+- **Admissions:** 0.
+
+**5. Stalled proof claims (S1-Build, engine)**
+- 53 at 20:02 and 48 at 20:10 (over 20 minutes; oldest claimed 19:32; 49 claimed in all).
+- Since 19:00: 426 done.
+- `d74-proof-chunks` ran 26 times from 19:30 (1 failed with a deadlock at 19:36, 2 deferred).
+- Measured recovery is about 5 claims in 8 minutes, about one a run, which matches Programme Control's finding. At this rate the backlog clears in about 75 minutes.
+- Sent to S1-Build for the approved correction (bounded recovery of claims marked after a failed event). No interim action.
+
+**6. Feedback register:** Federation FB-12A.C22-01 and VU FB-12A.C38-01 stay **open** until the right records are admitted and verified through the consumers. The three Charles Sturt cases stay with human review. Step 3 (the 20 P0 cases) continues separately.
+
