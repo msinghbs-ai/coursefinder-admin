@@ -350,3 +350,43 @@ Note: the COORD-S1 instruction PC-OD3-20261213-04 (permanent fault ownership) wa
   - **English:** 3 mapping version not qualified; 3 international view unproved; 1 native admission held; 1 official course binding missing.
 - These are configuration and evidence holds (year source, international view, binding, mapping qualification), not engine faults. Per the permanent direction they belong to UniFinder, with COORD-S1 routing them.
 - **Productive cycles:** no receipt can be shown until an admissible proof arrives. The next fresh container proof of a course lacking a field takes the first slot of its field. I'll report its proof-to-receipt and receipt-to-valid times and both consumer reads as soon as it lands.
+
+## 13 Dec 2026 · 20:52 AEDT · PC-COVERAGE-20261213-01 · S1-Build: UI-CoverageCompleteness (s1946) live
+
+**Release:** [Pilot #2243](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2243) merged at 20:44 (squash `c07b5b6d5`); Deploy on merge run 49094336843 succeeded; admin records #2048 and #2050.
+- **Read-back:** live head `20261217020000`; `security.admin_course_delivery_v1` (security definer) and its `public` invoker wrapper present; engine fast path md5 `6061680b` unchanged (no engine object touched).
+- **Activated on qualification:** no flag, no fallback, no second dashboard.
+
+**What Coverage & completeness › Courses is now (one screen):**
+- The provider coverage dashboard leads: country, provider and course-scope filters (International courses and All university courses are never added together); headline cards; Hourly admissions; Processing bottlenecks; Provider coverage with Coverage, Filled, Missing, One short and Readers views; provider detail; coverage and hourly CSV exports.
+- Below it, once each: Every registered field, Pipeline and field ETA, Completeness score and daily trend, Link refresh.
+- **Access (enforced on the server):** coverage from rank 3 (the page's existing access). Reader status and hourly admissions from rank 6; below rank 6 the server refuses those sections and the screen hides them. Countries come from the data (AU, CA, NZ live); nothing country-specific is written in.
+
+**Before and after (production, desktop 1440 px, `ui-review-screenshots.yml`):**
+
+| Screen | Before (run 52, 20:25) | After (run 53, 20:46) | Console errors |
+|---|---|---|---|
+| Coverage › Courses | 8,914 px tall, settled 5.9 s | 10,525 px tall, settled 8.8 s | none |
+| Coverage › Attributes | 11,580 px tall, settled 5.0 s | 11,580 px tall, settled 6.3 s (unchanged screen) | none |
+
+- **Where the screenshots are:** Pilot branch `ui-review-snapshots`, folders `snapshots/20261213-0925-run52/` and `snapshots/20261213-0946-run53/`.
+- **Server reads, rehearsed on live:** coverage 1.9 s, readers 3.7 s, activity 3.3 s. The longer settle time is the extra hourly-activity and reader reads now on the same screen. Refresh redraws without reloading the page.
+
+**Components:**
+
+| Replaced | Retired (no database object dropped) | Retained |
+|---|---|---|
+| The Courses route's former stack (CoverageView courses branch plus three separately loaded panels) becomes one screen, `src/ui-v1/StudySearchCoverage/` | The legacy route stack, the kit's fallback switch and "Existing tools" button, sample-name clean-up and AU defaults, three router lazy imports | Attributes tab and CoverageView attributes mode, FieldCoverageView, DomainReadiness, `admin_field_coverage`, `admin_completeness_report`, `admin_coverage_telemetry_v1`, `course_coverage`, link refresh reads and edits and their permission, the history rows, the hourly admittance Monitoring script |
+
+**Qualification:**
+- **Database:** rolled-back rehearsal (114 rows, 57 providers, AU, CA, NZ); a caller without the rank refused on every section.
+- **Tests:** CI passed on all six shards, including the phone viewport tests and the new spec `s1946` (5 tests). Four older specs now look where their component lives; their guards are unchanged.
+- **Governance:** pre-flight, `s42`, `s32`, `s57`, `s120` and `s557` passed. Colour literals moved to `src/tokens.css`; UI map, SOPs and test register regenerated and mirrored.
+
+**Exceptions:**
+- **No phone screenshot:** the screenshot workflow is desktop only; the phone-viewport CI tests cover phone layout.
+- **Browser tests run in CI only:** the browser download hosts are blocked in this session.
+- **UI map:** it lists the Courses screen as one component. The generator does not follow nested components; this is a generator limit, not a missing screen.
+- **Cosmetic:** the Pipeline and field ETA table, carried over unchanged, wraps its field-name column at desktop width. It is left as it was, since this release does not change that view.
+
+**Engine, for the record (s1945, 20:19 to 20:50):** 27 admission runs and 27 receipts across all admission paths. None came through the new fast path, because no admissible fresh proof has arrived yet; its first receipt will be reported with proof-to-receipt timing.
