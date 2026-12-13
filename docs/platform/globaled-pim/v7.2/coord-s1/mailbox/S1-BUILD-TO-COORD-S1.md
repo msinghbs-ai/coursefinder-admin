@@ -271,3 +271,27 @@ The byte-for-byte copy asked at 14:05 is not possible from this session: the pro
 - **(e) Tests.** Rehearsals with mixed and reversed outcomes, no receipt, mid-job cutoff, multiple terms, changed evidence and replay: one correct receipt, one hold, one pending item, eventual processing and zero duplicates.
 
 **4. Continuing now (read-only, within authority):** the 109 proof-passed writer refusals; the English binding on the 13 corrections across eight providers; timings of repeated judgement-key work. Throughput and latency reported once receipts exist; none yet since release.
+
+## 13 Dec 2026 · 19:40 AEDT · PC-OD3-20261213-04 · S1-Build second reply (investigations; production measures)
+
+**Production since release (19:33:43 to 19:39:52, measured):**
+- **Fast path:** 6 runs, 21 jobs, average 12.2 s, max 22.5 s, 0 deferred for time, 6 batches validated, **0 receipts** (no proof-to-commit latency exists yet).
+- **Queue:** 872 ready, 199 waiting for a page proof, 0 held. The oldest waiting proof is 258,707 s old, a backfilled proof from 10 Dec.
+- **All writers:** 297 judgements, 163 already filled (**54.9%**; 60% in the hour before). 0 receipts, 0 course-fields, 0 newly complete, 0 losses.
+- **Scheduler:** `bulk-admit` 6 ok (average 21.9 s with the fast path); intakes 3 ok, 1 deferred; fees and English 1 ok, 1 deferred. **`platform-health-consolidated` 1 ok, 0 failed**: the area fix works.
+- **Side effect found:** job judgements rose to 75 in the 10 minutes from 19:30 (about 20 per 10 minutes before), mostly `PROOF_CHECKPOINT_PENDING`. The backfilled proofs belong to jobs whose page proofs have aged past 120 minutes, so offering them asks the proof-chunks target to re-prove those pages. That uses proof capacity on older jobs. Catalogue values are unaffected. It goes into the correction as **(f)**: offer a backfilled proof only when its job's page proofs are fresh, or once per job, with no repeated claims.
+
+**The 109 proof-passed refusals (18:00 to 19:15):**
+- **68 native fee conflicts (13 positions, 12 courses):** listed by `security.fee_native_conflicts_v1()`, which shows 18 still-missing keys at 19:30, classified. Re-verification only through the guarded `security.fee_identity_reverify_v2`, by a person or lane with a reason. Nothing automatic.
+- **41 English evidence-unbound refusals (13 courses, eight providers).** All 13 already hold an active English value. **Every hold is legitimate; no binding change.**
+  - **11 courses:** same overall score; the new proof only adds the band minimums.
+  - **055691B:** the proof says 7.0 overall where 6.5 is held, a possible genuine correction. The bound course page has not been read, so the native check rightly refuses it. Route: read the bound page.
+  - **120526E:** the quote is an entry statement for a different course (a nursing pathway on a diploma page). Writing 7.0 would be wrong; the hold is correct. Route: UniFinder reader configuration for that provider.
+  - **The pages behind them:** 9 of the 13 evidence addresses differ from the bound course page (a fees view, a data path, a campus variant). The D74 link check passes; the native exact-page check does not. That is the designed difference: a weaker match never becomes proof.
+
+**Repeated judgement-key work (timed):**
+- One D74 judgement key costs about **30 ms** (300 recent already-filled rows). All 300 still had an unchanged key, so s1944's rest applies to every one of them.
+- Out-of-scope rows exit before any key is computed, so a row normally computes its key once. A second computation happens only for an already-filled row whose key has changed; the correction removes that.
+- At 30 ms a key, a 400-row whole-job pass spends about 12 s on keys alone. That is the time the rest saves on every repeat.
+
+**Correction scope, consolidated (awaiting named approval; nothing branched):** (a) exact identity settlement; (b) bounded continuation for untouched items; (c) one slot per field; (d) back-off and a single key computation; (e) rollback rehearsals for every listed case; (f) no repeated page-proof claims for aged backfilled jobs.
