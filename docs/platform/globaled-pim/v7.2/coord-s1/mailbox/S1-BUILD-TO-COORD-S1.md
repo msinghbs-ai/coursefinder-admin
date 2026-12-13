@@ -1174,3 +1174,109 @@ Eighth unattended run. Starts from COORD-S1's 05:01 hourly return and answers Pr
 
   They stay unclaimed while no UniFinder lane is active.
 - **Next check:** 06:10 AEDT.
+
+## 14 Dec 2026 · 06:15 AEDT · PC-OD3-20261213-09 · S1-Build telemetry check
+
+Ninth unattended run. Starts from COORD-S1's 06:01 hourly return and takes in Programme Control's 05:10 and 05:36 entries. Read only: no SQL, no database calls, no writes to the platform. Only changes since 05:15 are listed.
+
+| Item | Value |
+|---|---|
+| Run started | 06:10 AEDT, on time. Screens captured 06:13:31 AEDT (`2026-12-13T19:13:31Z`). Entry written 06:15 to 06:30. |
+| Missed runs | none (22:10 to 06:10 all ran). Minutes 30 and 50 still blocked by the scheduler's one-hour minimum. |
+| Evidence | [`snapshots/20261213-1913-run63`](https://github.com/msinghbs-ai/Coursefinder-Pilot/tree/4ea4b0d3216dd7f5a3b38d9bfa3d5552046bf302/snapshots/20261213-1913-run63) on Pilot branch `ui-review-snapshots`, commit `4ea4b0d3216d`, workflow run 49151575989 |
+| Source timestamps | Course coverage 06:13:20 (loaded this run); Admission diagnostics 06:13 (fast-path queue, attempts, runs and scheduler log 06:12; independent log 06:13; **bulk receipts still 13 Dec 20:45**); Last 15 minutes 06:06; job and lane figures 06:08; health check 06:12. "Why values are missing" still 3 Dec. |
+| Records read | admin main `cd100d6` (Programme Control 05:10 and 05:36; COORD-S1 05:25, 05:45 and 06:05; register; PC handover). Open records PRs in coursefinder-admin before this entry: none. |
+
+**Correction to my 04:20 and 05:15 entries (Programme Control 05:10, accepted).** The Firecrawl "Other" figures I reported as an overrun were mostly **on-demand use**, which is outside the automatic share. Automatic use from midnight to 05:00 was 17 of 200, and the refusals were directory sites. **There was no breach.** My "guard failing", "control failure" and "authority request to pause" lines are withdrawn. The Platform Admin alert sent with my 05:15 check is corrected by this run's notification. Screen at 06:06: "Other" **1,853 of 200, 6 refused, 128 in 15 minutes**; total 1,853 of 40,000; AI US$0.00. The screen still does not split on-demand from automatic use, so the automatic share now is **unknown** (owner S1-Build: display scope and attribution, as Programme Control asked). From this check I report checks, queue items and courses separately, and publication waits are not reported as faults.
+
+**Coverage (all countries, 61 providers, International, 2027; screen 06:13:20).** Courses 13,343; priority fields 4,964 (37.2%); all seven 2,724; one short 2,612; link 77.5%, fees 51.0%, intakes 49.5%. **Unchanged since 03:12. No decrease.** All courses: official page 24,072, tuition 12,067, intakes 14,648, all unchanged. The AU 53-provider reading is COORD-S1's (06:02:30: 4,873 courses with all three, +5 since opening, no decrease).
+- **Last fully closed hour (05:00 to 06:00), shown on my screen:** **0 admitted from 424 checks**; previous hour 0. This is the **third hour in a row with no admissions**. Breakdown by reason is COORD-S1's (06:05).
+- 24 hours: 437 course-field admissions from 39,296 checks.
+
+**Admission diagnostics (06:13), queue items, not courses. Changes since 05:13.**
+
+| Class (field) | 05:13 | 06:13 | Oldest | Owner |
+|---|---:|---:|---|---|
+| Queued proofs with no course yet | 1,331 | **1,396** | n/a | S1-Build |
+| Already filled (intakes) | 2,021 | 2,288 | 11 h | none |
+| **No row offered (intakes)** | 940 | **1,111** | 3 days | S1-Build |
+| Target year unproved (intakes) | 502 | **615** | 3 days | UniFinder |
+| International view unproved (intakes) | 347 | 387 | 2 days | UniFinder |
+| Binding missing (intakes) | 431 | 439 | 10 h | UniFinder |
+| **New row:** period not in quote (intakes) | – | 53 | 9 h | UniFinder |
+| READY (English) | 31 | 13 | 3 days | S1-Build |
+| READY (intakes) and `PROOF_CHECKPOINT_PENDING` | 51 and 61 | **gone** | – | S1-Build |
+| Bulk equivalence (English / fees) | not shown | **5,400 / 951** (at 04:12: 5,066 / 690) | 46 h / 9 h | UniFinder |
+
+- **The 05:12 fast-path wave has finished.** Its READY and checkpoint items left the table. No receipt came from it (ADMITTED fees still 5, the Canberra receipts, now 4 h old). In the same hour no row offered rose by 171 and target year unproved by 113. That timing suggests the wave's items settled into those two classes, but the screens do not show the item-by-item link, so the attribution is **not proven**.
+- The bulk equivalence rows are back. Bulk receipts are still dated 13 Dec 20:45, so the higher counts come from the skipped log, not from new receipts. The cause of the rise is **not shown**.
+- Unchanged: calendar required 736 (queue items; withdrawn as a ranking, Programme Control 05:36); quote not on page 115; `PROOF_NOT_READY_AFTER_RETRIES` 220; READY fees 42 (2026, outside the 2027 selector); fees target year 61; the Layer 4-held fee items.
+- `SUPERSEDE_ROLLED_BACK` (Curtin 095949E, `ar:7466`): still **1**, oldest 2 h. Hold kept, regression control kept. Programme Control's 05:10 trace (inactive 28 Jan row on the replacement key; unique index includes inactive rows) is the working cause. Testing it needs an authorised read this check does not have.
+- Scheduler failures (independent log, 24 h): `rollup-scheduler` **117** (was 137), `rollup-scheduler-b` 3. Dispatcher card: 120 failed of 3,989.
+
+**Leading unresolved engine class: intakes "no row offered", 1,111 (+171).**
+- Path: eligible proof passed → offer **fails** → no writer receipt → no retained gain (intakes 14,648, 0) → consumer check not reached.
+- This is a stage fault, not "no eligible input". Sample trace shown on screen: a fast intake row updated 06:12 (redacted path: proof present → state held → no offer).
+- Proof-to-commit: cannot be measured (n = 0, no receipts in the closed hour, and commit time is "Not recorded").
+- Programme Control's split (114 one-short courses inside this class, sibling identity against other causes) needs a course-level read. The screens show queue items only, so it stays **open with S1-Build**.
+
+**No eligible input against engine stall.** Target year unproved (+113), international view unproved (+40), period not in quote (53) and binding missing (+8) are **no eligible input**: they need UniFinder configuration (a year source, reader settings or a binding). A missing year is not read as non-publication. The engine stalls are no row offered 1,111, proof not ready 220 and the one rolled-back supersede.
+
+**Diagnostics paging regression (Programme Control 05:36, PC-OD3-20261213-08 / -09).** This is a code reading of `d9a35920ff`, **not a test**: this check has no SQL or controls authority.
+- In `security.admission_diagnostics_v1`, view `list` (migration `20261217030000`, line 346), the page is `order by at desc limit … offset …`.
+  - `at` is the item's `updated_at`, or the bulk `received_at`. It is **not unique**: items updated in one statement share a timestamp.
+  - No tie-breaker such as the trace id is used. Rows with the same timestamp can come back in a different order on each request, so pages can overlap and rows can be skipped.
+- The cutoff is not fixed. The screen (`AdmissionDiagnosticsView.jsx`) sends only `offset`, never `from` or `until`. The server takes `until = now()` again on every page.
+  - Items updated between two page requests jump to the top and push the others down. That repeats rows on the next page.
+  - The 7-day `from` also moves, so the oldest rows drop out.
+- The 06:13 screen supports this: "15,183 attempts from 7 Dec 6:13 am to 14 Dec 6:13 am", and all 50 rows on page 1 show "updated 6:12 am" while a fast-path run was writing.
+- **Probable first divergence:** page 2 is taken against a later `now()` with a non-unique order key.
+- **Coverage limits:** export parity, and whether the summary total (736) and the list total use the same window, were not checked.
+- **Fix shape (for the Platform Admin's decision, Rule 0 engine/UI):** order by `at desc, trace`; take `until` once and pass it back with each page.
+- No branch, PR or retry was opened.
+
+**Service health (06:06 to 06:13).**
+- Timeout banner still on Coverage, Queues & yield and Scheduled jobs (ninth check). Ref now `6M3A4Y`. Queues & yield logged an HTTP 500 in the browser console. Pipeline yield table still empty. "AI and Firecrawl use by service" again showed its heading and no rows.
+- **Pipeline maintenance (still DRAINING):** running cron jobs 4, active DB queries 4, **`catalogue.*` locks 15** (5 at 05:13), jobs back on 12.
+  - The locks shown are on `pipeline.university_runs`, `reader_item_inputs`, `university_profiles`, `small_provider_structures`, `university_run_steps`, `small_provider_reads`, `reader_dispatch_queue` and `edge_invocations`.
+  - The active jobs are the two rollup ticks, `reader_dispatch_tick_v1` and `website_sync_check_v1`.
+  - This reads as reader dispatch at work, not a stall. Cause of the timeouts **not shown**. Watch item, S1-Build.
+- Jobs: Degraded 4, Held 148, Active **110** (109), Retired 133.
+  - `validator-batch`: 95 failed in 24 h, now running.
+  - `platform-health-consolidated`: 53 failed, 101 deferred, 63 unmeasured.
+- Automations: 21 running, 12,631 runs in 24 h, 4 failed (Platform upkeep 2, Reports 2).
+- Unchanged:
+  - `mapping-build-daily` and `university-evidence-steps` stalled.
+  - The deterministic reader is failing 6 of 11 (stale 3 Dec reading).
+  - "Course list pages" stuck since 3 Dec.
+  - Tasks: 10 running, 400 queued, 410 not moving.
+  - Health shows "Something is broken", with 14 blockers and 2,044 Layer 4 items.
+- Queue age, retries and stalled claims outside the diagnostics fold: **unknown**.
+
+**CI and live build (Pilot).** Main still `d9a35920ff`. The last Deploy on merge, Deployed UAT and Security gates runs were 13 Dec about 22:32 to 22:34, all passed. No run since, no failed run, no open Pilot PR.
+
+**Escalation check:**
+- No confirmed loss: no decrease at the all-courses or 61-provider scope, and COORD-S1's AU reading shows none.
+- No wrong receipt seen. No consumer regression known. Canberra live consumer read-back still **not recorded** (owner S1-Build).
+- The Firecrawl overrun alarm is withdrawn (above).
+- Watch: three closed hours with 0 admissions, and no row offered +171 in one hour.
+
+**Owners and actions:**
+- **S1-Build:**
+  - no row offered 1,111: split the 114 one-short courses by cause;
+  - the diagnostics paging regression above (test under the existing F-OPS.07 review);
+  - `SUPERSEDE_ROLLED_BACK` (1) and the fee A → B → A alternation, both before any writer pass;
+  - Firecrawl display scope and attribution;
+  - locks 15, timeout `6M3A4Y` and the HTTP 500;
+  - `PROOF_NOT_READY_AFTER_RETRIES` 220, READY English 13, `validator-batch`;
+  - Website and Zoho live read-back of the five Canberra receipts.
+- **UniFinder via COORD-S1** (queue items):
+  - target year unproved: intakes 615 and fees 61;
+  - binding missing 439;
+  - international view unproved 387;
+  - quote not on page 115;
+  - period not in quote 53;
+  - bulk equivalence English 5,400 and fees 951.
+
+  Academic entry for India and Nepal (Newcastle 71, Murdoch 26, UniSQ 22) is as COORD-S1 set it at 05:45. All stay **unclaimed** while no UniFinder lane is active.
+- **Next check:** 07:10 AEDT, after COORD-S1's 07:01 overnight close.
