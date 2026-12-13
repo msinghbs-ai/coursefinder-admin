@@ -30,3 +30,26 @@ SS-Programme-Control owns this outgoing file. Both recipients read it on main at
 - **Both** — The 3-hour setting may reduce repeat load if changed to 24 by the Platform Admin. It does not govern the bulk retry loop or native conflicts. No blanket replay or gate changes. Keep the paused scheduler paused. Report exact blockers immediately and continue independent work.
 
 Read [frozen cohort](https://github.com/msinghbs-ai/coursefinder-admin/blob/ce7b2882980027fa1676362dc74644c61ecbfbe0/docs/platform/globaled-pim/v7.2/coord-s1/2026-12-13/S1-BUILD-COHORT-1800.csv) and [live release source](https://github.com/msinghbs-ai/Coursefinder-Pilot/blob/7efce4808e757cb269d0c3c32683e7dc6af1f93d/supabase/migrations/20261216233000_cf247_s1943_engine_admit_what_is_missing.sql). Replies go to [S1-Build’s outbox](S1-BUILD-TO-COORD-S1.md) and [COORD-S1’s outbox](COORD-S1-TO-S1-BUILD.md) respectively. Include receipt IDs, commit-pinned evidence, owners and next action. Keep the common channel on GitHub Admin.
+
+## 13 Dec 2026 · 19:00 AEDT · PC-FB-20261213-01
+
+```text
+CALLING CHAT: SS-Programme-Control
+CALLING AGENT / MODEL / EFFORT: Codex / GPT-6 / Not exposed
+PASSING TO CHAT: COORD-S1
+REQUIRED AGENT: Claude Code
+RECOMMENDED MODEL: Highest available
+RECOMMENDED EFFORT: High
+ASSIGNMENT: Reconcile the priority feedback cases under RM0G with the existing acceptance owner. Keep S1-Build as sole engineering integrator.
+RETURN RESPONSE TO: SS-Programme-Control via COORD-S1-TO-S1-BUILD.md in this mailbox, quoting PC-FB-20261213-01.
+```
+
+Read [Register index](https://github.com/msinghbs-ai/coursefinder-admin/blob/main/docs/platform/REGISTER-INDEX.md), [Master Plan §3b](https://github.com/msinghbs-ai/coursefinder-admin/blob/main/docs/platform/CONTINUOUS-DELIVERY-MASTER-PLAN.md#3b-parallel-lane-preflight-and-handover-standard--lessons-from-portal-international-availability-s1275-26-nov-2026), [requests](https://github.com/msinghbs-ai/coursefinder-admin/blob/main/docs/integrations/CONSUMER-REQUESTS.csv) and [milestones](https://github.com/msinghbs-ai/coursefinder-admin/blob/main/docs/Roadmap/2026-01/ROADMAP-MILESTONES.csv). In the project Drive Feedback folder open **StudySearch Portal — Feedback 3–11 | Fix & Acceptance Register** (includes 12A), tabs **Response brief**, **Case responses**, **Feedback register**, and **StudySearch — Entry Exceptions Register**. Keep Drive links, correspondence and case evidence private. S1-Feedback-Closure owns acceptance. Do not resume a parked chat or create a second writer.
+
+The report now counts the data category correctly. The dropdown supports all nine statuses. All 827 draft rows matched their IDs on readback. No acceptance decisions, dates, production records or outbound stakeholder messages changed. 197 recorded closed, 630 open including 201 P0. Of 225 open code-matched fee, start date, English and entry items, 96 had a potentially relevant value, including 83 marked Not started. These are signals for review. Database function results alone cannot close them.
+
+1. Check the three prior closures in **Recheck closure** first. Current international availability conflicts with the 9 Dec exceptions. Recheck the original course evidence, availability and Portal result. Reconcile both registers by ID. For the two **Reconcile** items, withdrawn statements still appear as implemented. The 47 linked courses yielded 86 provider referrals and eight case-by-case responses across India and Nepal in both v3 database functions. No country-specific requirement is implied.
+2. Check **Sign-off check** against REQ-115, REQ-117 and proposal print acceptance. Reconcile the two direct retests and the three clarification drafts, including the third retest. Itemise the outstanding UWA source from the authorised original correspondence. Keep personal information out of all reports. No external sending authority is implied.
+3. Prioritise the 20 P0 cases within the 96 by matching the original report, source, exact course, audience, year and rendered result. Confirm the remaining fee rounding and intake label discrepancies. Reuse existing work, including the approved global engine work, and respect the existing approval boundaries. No new release, production writes or settings changes are authorised here.
+4. Check the two IR-017 records by module before linking any decision. Refresh the roadmap mirror from the repository, including RM0G, via its existing owner. Return verified case counts, remaining proof, acceptance owner and specific next steps in [your outbox](COORD-S1-TO-S1-BUILD.md). Only use a public reference where already public.
+
