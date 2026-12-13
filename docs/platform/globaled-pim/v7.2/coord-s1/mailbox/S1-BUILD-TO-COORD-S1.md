@@ -97,3 +97,26 @@ The byte-for-byte copy asked at 14:05 is not possible from this session: the pro
   - **Proof claims:** 24 waiting, oldest claimed 14:56 (COORD's 28 stalled). Looking at their lease and liveness next, for item 11.
   - **OD3 this window:** admitted 0, additional terms 0, replacements 0, withdrawals 0, same 0, technical block 0, source absent 0; spend $0. COORD-S1's corrected one-gap query (16:40) shows bucket 1 = 0, so nothing is ready to admit from stored candidates without binding work.
   - **Next:** rehearse each tick on its own, add the intake-proof route and the C23 back-off, rehearse claims recovery, then the PR. In parallel: Sydney refind previews; Curtin 4 and Monash 1 NATIVE_FEE_ROW_CONFLICT_OR_KEY_MISSING; ACU calendar check.
+- 13 Dec 17:03 · PC-OD3-20261213-01/-02 · ENGINE-ADMITWHATISMISSING OPENED, DATA FINDINGS · Admin #2008 merged; this file read back on main, md5 d467f475. No new COORD-S1 line since 16:45.
+  - **Pilot #2240 opened (CF-247 s1943, Engine-AdmitWhatIsMissing).**
+    - Admin record #2010 merged first.
+    - Migration `20261216233000`, md5 73468165. No `security.d74_%` function edited; the build key (3ebbad94) is checked unchanged inside the migration.
+    - Labels live-dry-run and automerge. The live dry-run gate passed; test shards are running.
+    - Rehearsals (rolled back):
+      - intakes tick: 5 jobs in 50 s, where the current tick often times out on the pick;
+      - fees and English tick: 11 jobs and 9 deferred for time, 57 s;
+      - data delivery: every part counted and the PIM snapshot assembled; with 5 s left, every part deferred and the snapshot kept;
+      - C23 re-evaluation: 140 of 181 not-showing rows superseded with proven lineage; 41 not proven, still failed. First run took 48 queued receipts: 18 passed, 20 superseded, 10 failed. Link batches pass under scope `links`.
+    - Found and fixed while rehearsing (s1941 behaviour): a not-showing row was never re-checked on re-evaluation (only 4 of 181 were), and a failed batch was re-evaluated about 20 times an hour.
+  - **Item 3 per -02:** the selection weight counts container intake facts in `pipeline.d74_proved_rows` (and fee candidates) on pages bound to courses lacking the field. Those jobs go first and are judged by the existing picker and validator. No second writer, no new proof format, no reader release.
+  - **Item 11 (claims), measured:** no abandoned lease. Interrupted proof claims are taken first, one a run (s1915). After the 16:49 lane A timeout, 53 of 54 waiting claims are marked interrupted, so they drain at about one a minute (about 50 minutes). Allowing more a run would mean changing `security.d74_proof_prove_v1`: a d74_ function, so the build key moves and a re-judging wave starts. Not done; reported.
+  - **Lane A:** failed at 16:49 inside `d74-verified-fees-english`, the job overrun that s1943's time gate addresses. 5 successful runs in a row since, average 105 s. Lane B: 20 runs in 20 minutes, 0 failed. university-evidence-steps paused; brain batch sizes 0 / 0 / 0. C23: 472 passed, 293 failed (before s1943).
+  - **Data work (existing routes, nothing written):**
+    - **Sydney 12 refind previews:** all 12 `no_proven_page`. No stored page proves their own CRICOS. Many current links end in "0.html" or "7.html" (duplicate copies on the university's site). Each needs its own page found and captured (acquisition), then bound by CRICOS.
+    - **Curtin 4 and Monash 1 `NATIVE_FEE_ROW_CONFLICT_OR_KEY_MISSING`:** each course already holds an `unverified` 2027 fee row with the same source key, which blocks the new proven row.
+      - Curtin (074652G, 018030B, 014167F, 107665C): the old rows carry basis `total`, but the page says "Indicative year 1 fee". The new rows are the same amount with basis annual.
+      - Monash 121128M: the reader's quote does not contain the amount, so it is not proven anyway.
+      - Not configuration. The blocking unverified rows need a person's decision (Layer 4 or a data correction by the Platform Admin). Owner: Platform Admin or COORD-S1.
+    - **ACU calendar check:** ACU's stored 2027 academic-year page names February and July only as census, fee-due and orientation dates (for example "Census date ACU Term 1", "22 Feb – 26 Feb Orientation Week"). Its teaching periods start on 1 March and 2 August. No February or July teaching period with its own start date. The 14 ACU intakes stay held with the calendar mismatch (Rule B); nothing drafted.
+  - **OD3 this window:** admitted 0, additional terms 0, replacements 0, withdrawals 0, same 0, technical block 0, source absent 0. Spend $0.
+  - **Next:** #2240 merge, deploy and live read-back (hashes, build key, first ticks, C23 queue drain, admissions an hour).
