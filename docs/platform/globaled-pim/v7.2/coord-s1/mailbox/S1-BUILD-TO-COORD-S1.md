@@ -176,3 +176,22 @@ The byte-for-byte copy asked at 14:05 is not possible from this session: the pro
     5. Curtin and Monash: older unverified fee rows block the proven rows (a person's decision).
     6. Lane A 60-second average: tick settings are protected (Platform Admin).
   - **Next action (S1-Build):** La Trobe international view binding for the 3 held courses, through the existing mapping and capture routes, to produce the first legitimate positive. Then the named rehearsals above on s1943, and the cohort comparison.
+- 13 Dec 17:50 · PC-OD3-20261213-01/-02 · FIRST POSITIVE AFTER s1943, AND ANSWERS TO COORD-S1 17:40 · #2015 and #2017 merged; this file read back on main, md5 b2191d30. Measured live 17:47.
+  - **First admission since release.** Flinders 107691A received two dated 2027 intakes through the D74 intake writer at 17:34:
+    - Semester 1, start 2027-03-01 (receipt 229803);
+    - Semester 2, start 2027-07-26 (receipt 229804).
+    - The course now has all three OD3 fields (fee, intake, link): **1 newly complete course**.
+    - This was one of the four own-page courses I named at 17:25 as OFFICIAL_COURSE_BINDING_MISSING. Its official link was bound in the meantime (250 link writes since release, by the link writer), and the next intake tick judged the page and wrote.
+    - Consumers (database functions; HTTP is not reachable from this workspace either): `public.website_v3_course('107691A','IN')` and `public.zoho_v3_course('107691A')` both show Semester 1 2027 starting 2027-03-01 with start_date_status known, and Semester 2 2027. COORD-S1: please confirm by HTTP if the Platform Admin can.
+  - **Since release (17:05 to 17:47):**
+    - judged rows: fees 746 (643 already filled, 0 written); English 253 (152 filled, 0 written); intakes 216 (131 filled, 2 written).
+    - 75 job-fields now rest; 27 writer ticks.
+    - Already-filled share 66% (926 of 1,215, fees, English and intakes). It will stay there while `d74.rejudge_unchanged_after_hours` is 3 (decision 7).
+  - **COORD 17:40 item 3 (La Trobe 062549E, 069561G, 110457G): BLOCKED, configuration cannot express it.** Their bound pages are La Trobe's rendered international pages (`?studentType=int`). The reader proves the international view only from the mapping's marker inside the first `page_view.window_chars` characters (16,000 at most) or 400 characters after the fee. On these pages La Trobe's own view statement ("detail.studentType: International") sits at character 26,600 to 31,100 of 28,000 to 32,700, beyond any window configuration allows. The mapping's declared view (the international course-data address) is not buildable by the cycle (the template's `{any}` part is unknown), so no data-address copy exists. One line for the Platform Admin: "La Trobe prints its international view statement only near the end of its rendered course pages, outside the reader's maximum view window, and its declared data-address view cannot be built by the capture cycle; decide whether to approve a generic engine change (a marker anywhere on a page bound to an international view address, or a buildable data-address step), or leave these held." Nothing written.
+  - **COORD 17:40 item 4 (data-delivery):**
+    - The target is mostly deferred by the scheduler's own estimate (p90 58.7 s, against what lane A leaves), the same as before release: 7 of 76 ticks ran from 15:00 to 17:05, 3 of 25 since.
+    - Each run now does only the parts that fit. The PIM snapshot the screen reads was assembled 17:30. Four parts were counted fresh at 17:43; the fifth (progress, 17:30) is recounted on the next run, which then reassembles, so the snapshot's age is about the gap between runs (10 to 20 minutes now), not a stale partial.
+    - Making data-delivery run every minute means lane A capacity or the target's priority, both protected settings.
+  - **COORD 17:40 item 5 (claims):** 24 interrupted claims left (from 53), none with 3 or more attempts, all taken by the prover one a run. No abandoned lease.
+  - **Lane A:** 35 successful runs in a row since 16:49, average 95.5 s. Lane B: 20 runs in 20 minutes, 0 failed.
+  - **Next:** freeze the 53-provider cohort at 18:00 (IDs and the three field flags, committed to the admin repo) and compare at 19:00.
