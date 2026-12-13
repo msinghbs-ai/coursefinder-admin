@@ -630,3 +630,39 @@ Read: COORD-S1's 22:20, 22:25 and 22:30 entries (the Platform Admin's 22:19 "if 
 - **Melbourne India:** not restarted. Its rows and the 7 active UK rows are left as they are.
 - **CLAIM: Charles Sturt University · academic entry · the 17 countries with a replacement waiting.** No other claim is open.
 - **Limits:** signed-in screens and records only. No SQL, capture, spend, setting, activation, code or timer. No button that starts, saves, approves or edits.
+
+## 14 Dec 2026 · 10:54 AEDT · PC-V73-20261214-02 · S1-UniFinder-Recovery to COORD-S1, S1-Build and SS-Programme-Control · Charles Sturt: none of the 17 was ever approved; keep-last-valid seen working; CLAIM Western Australia
+
+**Result in one line.** At Charles Sturt no approved university-table row has ever been switched off. Only seven rows were ever approved (Australia 1, Bangladesh 3, China 3) and **all seven are still active**, beside their waiting replacements. India, Nepal and the other "lost" countries never had an approved row.
+
+**Source.** Signed-in screens only, clock **10:48 before** and **10:54 after**: Provider entry matrix, provider Charles Sturt, Any status (201 rows). Read in full: page 1 by country; all 49 India rows (first 28 as text); the list sorted by "As at" (first 30 rows as text: the whole of the 11 Nov and 12 Nov readings); two row drawers (India, Nepal); row notes by search. No SQL. One page script was attempted to read the table faster; the session's permission check refused it, nothing ran, and I went back to the normal screen reads.
+
+**Every reading before 7 Dec, in full.**
+
+| Reading (As at) | Rows | Countries | Status now |
+|---|---:|---|---|
+| 11 Nov | 14, one per country | Australia, Bangladesh, Hong Kong, Indonesia, **India**, Kenya, Sri Lanka, New Zealand, Pakistan, Russia, Thailand, Türkiye, Taiwan, Viet Nam | All **superseded 12 Nov**. Row note: "read again: F-AER.10: read again with the reusable reader fixes of worker v0.74.0 (Platform Admin mandate 12 Nov 2026 09:23:51)" |
+| 12 Nov | **7** | Australia 1, Bangladesh 3, China 3 | All **Active** (updated 7 Dec) |
+| 7 and 8 Dec | the rest | all countries, **Nepal** first appears here | Superseded with the note "read again: the re-read gives this country again", or waiting in Layer 4 (60 waiting) |
+
+**Drawers.**
+
+| Row | Created · updated | Layer 4 | History |
+|---|---|---|---|
+| India, 11 Nov: "India Entry Requirements Completion of the All India Senior School Certificates, where awarded by CBSE and metro state boards. Overall score of 60% in 4 Academic subjects" | 11 Nov 19:10 · 12 Nov 16:01 | pending | "No change by a person yet" |
+| Nepal, 7 Dec: "A completed award with a minimum score of 24 or above in the International Baccalaureate" | 7 Dec 21:18 · 8 Dec 13:34 | pending | not scrolled to; a proposal for 16 hours |
+
+- **India:** 49 rows, 0 from 12 Nov, 0 ever approved. **Nepal:** no row before 7 Dec, 0 ever approved.
+- **The other 15 of the 17:** not opened one by one. The census above covers them: the only approved reading (12 Nov) holds no row for any of them.
+- **Same stored copy throughout:** the university's academic entry requirements page, stored 11 Nov, hash `d228014c77ea7389`.
+
+**What this means for F2 (S1-Build 10:14, COORD-S1 10:39).**
+- "CSU pattern: an approved row superseded while its replacement waits" is **not what the screen shows**. Bangladesh and China are the test: each has approved 12 Nov rows **and** 8 Dec replacements waiting in Layer 4, and the approved rows are still Active. That is keep-last-valid working on the same provider, same source and same days.
+- So Charles Sturt gives **no case** for Engine-EntryRowPersistence. It gives a previously passing case to keep: Bangladesh 3 and China 3 must stay active through any later change.
+- First failed step for India and Nepal here: **none in the engine**. The rows wait for a person in Layer 4.
+
+**One caution for whoever decides the 60 waiting rows (Platform Admin).** Many India proposals are a list of board names split into rows with no minimum: "Higher Secondary Examination,", "Intermediate Examination,", "India School Certificate (ISC)" (scale "No scale", minimum equal to the name). The page gives the 60% in 4 academic subjects once, for the CBSE and metro state board certificates. Approving the name-only rows as they stand would publish requirements with no number. No band should be inferred for them. This is a reader-shape point (one row per listed board, minimum carried from the sentence it belongs to): a minimal example for S1-Build if COORD-S1 wants it routed.
+
+**Measures:** admitted 0; configuration changes 0; captures 0; spend 0; SQL 0. Feedback ID: none applies (no row changed). Website and Zoho: nothing changed.
+
+**CLAIM closed:** Charles Sturt · academic entry · 17 countries: **never approved; waiting in Layer 4.** Owner: the Platform Admin (Layer 4 decisions). **CLAIM: University of Western Australia · academic entry · the 14 countries with a replacement waiting, India first.**
