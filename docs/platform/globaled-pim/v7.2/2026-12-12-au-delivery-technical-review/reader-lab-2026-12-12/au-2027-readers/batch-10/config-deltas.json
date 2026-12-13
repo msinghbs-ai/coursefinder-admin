@@ -1,0 +1,81 @@
+{
+  "batch": "10",
+  "target_edition": 2027,
+  "review_branch_baseline": "7f4d0e1630a2a4d6de36f37df0b7a99717a7a700",
+  "pilot_contract": {
+    "commit": "7efce4808e757cb269d0c3c32683e7dc6af1f93d",
+    "path": "supabase/migrations/20261213249000_cf247_s1818_provider_course_codes.sql",
+    "blob_sha": "46041fcf2e9f7e4d53ed229ec6afc3a308817987",
+    "mapping_course_code_pattern_v1_definition_md5": "ad7951af9de6a96583c285664cba4a10",
+    "provider_course_codes_refresh_v1_definition_md5": "6f3459123299b850e1d216fad34e005e"
+  },
+  "live_deltas": [],
+  "review_deltas": [
+    {
+      "kind": "provider_reader_rule",
+      "provider": {
+        "id": "188103a5-1aba-4f99-bd3e-0416659086d3",
+        "name": "Macquarie University",
+        "registration": "00002J"
+      },
+      "field": "all",
+      "mapping": {
+        "version": 29,
+        "sha256": "020e4e2fd14cce38d4cda977d41b3d0c638c9bd8a46ec33f69b498c0eddf5a1c",
+        "qualified_reader_build": "d844fd813447",
+        "settings_sha256": "7ba837d262152f647e7a898450d13196515d478749ad9974b4993e76608e5e3b",
+        "identity_course_code_pattern": null,
+        "change": null
+      },
+      "current": {
+        "key": "course_code_patterns",
+        "provider_rule": null,
+        "provider_course_code_identifiers": 0,
+        "course_page_preference": "existing active rule retained; field reading remains on www.mq.edu.au/study/find-a-course/courses pages"
+      },
+      "trial": {
+        "value": [
+          "(?i)^https://coursehandbook[.]mq[.]edu[.]au/[0-9]{4}/courses/([a-z][0-9]{6})/?(?:[?][^#]*)?(?:#.*)?$"
+        ],
+        "value_md5": "f5564d508b3a01db140a405f8bff525f",
+        "value_sha256": "7410b03a395e9c5e7e7e6dadb361551d0b9c216145e628030257a68cc28a3b1d",
+        "matched_official_links": 113,
+        "matched_courses": 113,
+        "unique_course_code_pairs": 107,
+        "reused_codes_held": 3,
+        "courses_held_by_conflict": 6,
+        "unique_pairs_missing_course_url": 16,
+        "matched_links_without_evidence": 0,
+        "manual_locks_on_unique_pairs": 0,
+        "open_layer4_items_on_unique_courses": {
+          "official_course_link": 3,
+          "provider_current_tuition": 4
+        },
+        "edition_distribution": {
+          "2026": 55,
+          "2027": 58
+        }
+      },
+      "service_contract": {
+        "function": "security.reader_rule_set_v1",
+        "definition_md5": "66c2fd7bbcc48be983441d09d3093bd2",
+        "arguments": {
+          "p_scope": "provider",
+          "p_provider": "188103a5-1aba-4f99-bd3e-0416659086d3",
+          "p_field": "all",
+          "p_key": "course_code_patterns",
+          "p_value": [
+            "(?i)^https://coursehandbook[.]mq[.]edu[.]au/[0-9]{4}/courses/([a-z][0-9]{6})/?(?:[?][^#]*)?(?:#.*)?$"
+          ],
+          "p_reason": "Macquarie official 2026 and 2027 course-handbook URLs carry the provider course code. Identity only: retain the existing find-a-course page preference for field reading; preserve both editions; let the existing refresh guard hold codes reused across edition transitions. Review batch 10; activation and refresh remain in the authorised integration lane."
+        },
+        "validator": "security.reader_rule_check_v1",
+        "validator_definition_md5": "6307184be3e46da4a215ecf6ad2f9747",
+        "validated": true,
+        "invoked": false,
+        "activation_lane": "authorised integration lane only"
+      }
+    }
+  ]
+}
+
