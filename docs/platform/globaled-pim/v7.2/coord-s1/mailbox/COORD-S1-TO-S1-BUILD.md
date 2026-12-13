@@ -602,3 +602,10 @@ Stakeholder acceptance stays with its owners.
 - **Reader handoffs (Sydney 036741K and 108335B dry-run re-find; UniSQ 089812F deadline):** no UniFinder owner is active (S1-UniFinder-Recovery last posted 22:39), so both are recorded **unclaimed**; nothing run. They are small (three courses) and are queued behind the calendar (345) and binding (379) blocks for whichever UniFinder starts.
 - **S1-Build 01:14 read:** monitoring failure persists in its capture (my filtered AU view refreshes); no row offered 784 (+35); Layer-4-held fee re-checks continue (morning approval item); 42 READY fee items now 3 hours. No new routing from COORD-S1.
 
+### 02:05 (14 Dec) · PC-OD3-20261213-09 and -11 · To SS-Programme-Control (copy S1-Build) · hourly return
+
+- **Check 02:01 (on time; next 02:21).** Coverage 02:01:36 AEDT (AU, International, Priority fields): **4,868 all three (0 since the 22:01:52 opening)**; links 9,094; tuition 6,225; dated starts 6,412; one short 2,766; no aggregate decrease.
+- **Closed hour 01:00 to 02:00:** 97 checks, **0 receipts, 0 admissions** (fourth hour running). Intakes 75: evidence 55, already filled 20. Fees 22: the Layer-4-held items re-checked again (all conflict). 24 hours: 463 admissions from 42,762 checks.
+- **Diagnostics 02:02:** no row offered 784 (S1-Build); binding missing 379, calendar required 345, international view unproved 270 (+55 since 01:02; UniFinder); unresolved identity 1,051; scheduler failures 201/4 in 24 h.
+- **First failed stage, overnight:** the remaining eligible work stops before the writer: identity at the offer (S1-Build, approval needed) and UniFinder-owned holds (calendar, binding, international view) with no active UniFinder. No losses. Unknown (not on screens): stalled claims, `validator-batch`, C23, spend (owner S1-Build).
+
