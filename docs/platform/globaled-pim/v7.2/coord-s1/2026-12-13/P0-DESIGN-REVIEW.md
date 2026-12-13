@@ -31,7 +31,7 @@ One gap is outside the design: **lane A will not get under 60 s from this fix al
 | Tick | Failed in | Note |
 |---|---|---|
 | 11:55, 12:01, 12:08, 12:10 | `page_moved_proof_v1` | All before the pause |
-| **12:14** | **`entry_label_levels_v1`, called by `course_coverage_build_v1` (target `course-coverage-build`)** | **After the pause.** This target usually takes 5 to 8 s; it started late in the tick and was cancelled |
+| **12:14** | **Target `d74-c23-receipts`: `d74_c23_record_v1` → `d74_batch_c23_v1` → `intake_readback_v1` → `website_v3_course` → `entry_resolve_v1` → `entry_label_levels_v1`** | **After the pause.** C23 tries up to `d74.c23_batches_per_run` = 1,000 batches in one run (744 outstanding, 0 receipts ever recorded). **Corrected 12:25:** first written as `course-coverage-build`, which in fact succeeded in 5.3 s; the Platform Admin's 12:21 report was right |
 
 The 12:16 tick succeeded in 101 s.
 
@@ -57,7 +57,8 @@ The 12:16 tick succeeded in 101 s.
 - A budget that only stops taking new records does not protect against one record that runs past 120 s by itself.
 
 **C2. Dispatcher guard (point 4, at the tick level).**
-- Today a target cancelled by the statement timeout cancels the whole lane A tick (12:14: `course-coverage-build`).
+- Today a target cancelled by the statement timeout cancels the whole lane A tick (12:14: `d74-c23-receipts`).
+- C23 also needs bounded processing of its own: a few batches per run, committed per batch, inside a time budget.
 - Generic fix:
   - the dispatcher sets each target's local statement timeout to the finish-by time minus the time already used;
   - it catches the cancel, records that target as timed out, and carries on with the tick.
