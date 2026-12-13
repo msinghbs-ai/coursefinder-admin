@@ -1,0 +1,89 @@
+{
+  "batch": "13",
+  "target_edition": 2027,
+  "review_branch_baseline": "eebe4f519c91ed6c5ba3be1f5cc370a147f6f730",
+  "pilot_contract": {
+    "commit": "d9a35920ff1466c3ad179665cfe750a2d089dce0",
+    "advance_from_batch_12": "CF-247 s1947 Engine-AdmissionObservability (#2244)",
+    "rule0_blob": "651165885680c13c0042b337d9e115d9319139df",
+    "s1882_path": "supabase/migrations/20261214140200_cf247_s1882_refind_pages_once_per_university.sql",
+    "s1882_blob_sha": "7f8f686d8f2e3a40541ad8fe0aeba6498d30a6c7",
+    "course_page_refind_v1_definition_md5": "691e380128e3062763f7469d80bb13e7",
+    "course_page_refind_pages_v1_definition_md5": "7ab4a30da75b8cc34f18f2ae05ff89c9",
+    "reader_rule_check_v1_definition_md5": "6307184be3e46da4a215ecf6ad2f9747",
+    "reader_rule_set_v1_definition_md5": "66c2fd7bbcc48be983441d09d3093bd2"
+  },
+  "live_deltas": [],
+  "review_deltas": [],
+  "no_delta_findings": [
+    {
+      "kind": "existing_reader_route",
+      "provider": {
+        "id": "68022bdf-43e8-44b3-ac14-e9eed9f71e83",
+        "name": "The University of Sydney",
+        "registration": "00026A",
+        "registration_evidence_id": "4ca584d8-3774-425d-a424-a38772328c27",
+        "registration_evidence_sha256": "5eaf3ef24630cc9f0e3c340c632824ca690444d4a93bb849089e80c9e7e4731c"
+      },
+      "field": "all",
+      "key_considered": "course_page_preference",
+      "active_mapping": {
+        "version": 37,
+        "sha256": "4cd7cc3ace2f0aed7a66a4a30ebf7febf845fa5313efcd038875f172b745abe6",
+        "qualified_reader_build": "d844fd813447"
+      },
+      "active_provider_rule": null,
+      "courses": [
+        {
+          "course_id": "ac2378af-eba1-4b50-ba8c-fe961e45989b",
+          "title": "Bachelor of Commerce (Honours)",
+          "registration": "036741K",
+          "registration_evidence_id": "ffef59f2-6a6d-4d62-94f8-b1d6ea696ed7",
+          "current_url": "https://www.sydney.edu.au/courses/courses/uc/bachelor-of-commerce-honours0.html",
+          "current_status": "bound_fetch_failed_404",
+          "target_url": "https://www.sydney.edu.au/courses/courses/uc/bachelor-of-commerce-honours.html",
+          "active_target_link_id": "bfa24881-585a-4f10-87ec-83b90fced00c",
+          "active_target_link_evidence_id": "5f499ccc-e2a0-4f7a-9b51-8d08ba4a264b",
+          "latest_target_evidence_id": "98c0ae76-6eef-4503-9329-a7b156de62c5",
+          "latest_target_evidence_sha256": "6ec3bcbb9826fdd96b8b918f53d12fb1a3248f91e987537db079bd53095df71c",
+          "latest_target_reader_build": "d844fd813447",
+          "latest_2027_intake_proof_rows": 1,
+          "proving_page_keys": 1,
+          "manual_locks": 0,
+          "open_official_link_layer4_items": 0,
+          "prior_active_refind_receipts": 0
+        },
+        {
+          "course_id": "84f74d30-fb70-4b7d-8c56-338631cd3d39",
+          "title": "Bachelor of Design (Honours)",
+          "registration": "108335B",
+          "registration_evidence_id": "4add89f1-fd62-4787-90d3-49250f9b45d0",
+          "current_url": "https://www.sydney.edu.au/courses/courses/uc/bachelor-of-design-honours0.html",
+          "current_status": "bound_fetch_failed_404",
+          "target_url": "https://www.sydney.edu.au/courses/courses/uc/bachelor-of-design-honours.html",
+          "active_target_link_id": "6d267345-0166-436a-9dc1-f99adce4adab",
+          "active_target_link_evidence_id": "78e55397-f504-4a45-a426-290a31930d48",
+          "latest_target_evidence_id": "d6583037-4467-4388-9976-698000a06fdd",
+          "latest_target_evidence_sha256": "2d795b6338c20d52b023a67226b49c4d9e8d27ebc9466b0689ba95a7e1dfd1ba",
+          "latest_target_reader_build": "d844fd813447",
+          "latest_2027_intake_proof_rows": 2,
+          "proving_page_keys": 1,
+          "manual_locks": 0,
+          "open_official_link_layer4_items": 0,
+          "prior_active_refind_receipts": 0
+        }
+      ],
+      "decision": "NO_RULE_REQUIRED",
+      "reason": "Each course has exactly one top proving page key. The pinned consumer chooses it before course_page_preference is consulted. A rule would be a no-op; retain the existing authorised re-find route."
+    }
+  ],
+  "held_counts": {
+    "sydney_pending_layer4_and_prior_receipt": 5,
+    "griffith_pending_layer4_and_prior_receipt": 8,
+    "western_sydney_pending_layer4_and_prior_receipt": 1,
+    "university_of_new_england_pending_layer4_and_prior_receipt": 2,
+    "torrens_pending_layer4_and_prior_receipt": 1
+  },
+  "new_admissions": 0
+}
+
