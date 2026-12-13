@@ -1,0 +1,108 @@
+{
+  "batch": "17",
+  "target_edition": 2027,
+  "review_branch_baseline": "3c248bd72234d77848c52704bcc683b93be06308",
+  "pilot_contract": {
+    "commit": "d9a35920ff1466c3ad179665cfe750a2d089dce0",
+    "rule0_blob": "651165885680c13c0042b337d9e115d9319139df",
+    "fields_reader_build": "8932310b5ecc",
+    "fee_proofs_v2_definition_md5": "9821774fc27288d3752f1f5072a3b3a5",
+    "fee_batch_v1_definition_md5": "f2700104284721dca9222236dd1b3f63",
+    "mapping_module_activate_service_v1_five_arg_definition_md5": "92a86f19aa0edea68abfb5eaeb74ce43",
+    "rules_sha_v1_definition_md5": "6f7d91fc951d932c300eb3707b1f946c",
+    "reader_rule_set_v1_definition_md5": "66c2fd7bbcc48be983441d09d3093bd2"
+  },
+  "live_deltas": [],
+  "review_deltas": [],
+  "ready_existing_reader_routes": [],
+  "holds": [
+    {
+      "provider": {
+        "id": "141c895b-9fd5-4c10-9427-bf457593de37",
+        "name": "SAE University College",
+        "type": "university_college"
+      },
+      "field": "fees",
+      "target_edition": 2027,
+      "course": {
+        "id": "73c392bc-57d2-4810-ab3f-baa9585cd1f6",
+        "registration": "105478M",
+        "title": "Bachelor of Animation (Fast Track)",
+        "open_to_international": true
+      },
+      "job": {
+        "id": "8d075ee9-1979-427c-92c1-801b9f73d471",
+        "state": "done",
+        "route": "fields_v1",
+        "reader_build": "8932310b5ecc",
+        "reader_settings_sha256": "1dbb32b9063cf42412943229c934225e16cefa6298f39459b2d2b2850951f1de",
+        "manifest_settings_json_sha256": "feb54b64afbec09fb98183fabf6911d4a4260f2f77b5f3270a7e03205de3f04c",
+        "finished_at": "2026-12-14T04:39:50+11:00"
+      },
+      "candidate": {
+        "amount_aud": 29640,
+        "basis": "year",
+        "evidence_id": "b8255b7c-41cd-482f-8e4e-bde041131438",
+        "evidence_sha256": "24b9a39cfbf4cec3e69856fed486d2e281070e4711e502eda86f098bd418e868",
+        "source_url": "https://sae.edu.au/courses/animation/bachelor-of-animation/",
+        "captured_at": "2026-12-14T04:33:27+11:00",
+        "proof_reason": "ROW_SUPERSEDES"
+      },
+      "current": {
+        "row_id": "d3ea956f-bf6b-4b5b-8493-f5c636b18304",
+        "amount_aud": 27960,
+        "basis": "annual",
+        "audience": "international",
+        "fee_type": "provider_current_tuition",
+        "evidence_id": "1af18188-b688-4fdf-8914-682453f3a143",
+        "evidence_sha256": "ee5e0a9a713fd62d8cf218e88f7bd60b2ac81f5bb2c10a923b38463cfd5794e0",
+        "source_url": "https://sae.edu.au/courses/animation/bachelor-of-animation/"
+      },
+      "proof": {
+        "row_supersedes": 1,
+        "field_already_filled_controls": 14,
+        "candidate_delta_aud": 1680
+      },
+      "mapping": {
+        "job_version": 12,
+        "job_state": "qualified",
+        "job_sha256": "fa56cd281f12f23a14b6a0cf9c5f1029c005f4c1f370f8366a721229bffc21db",
+        "active_fee_mapping": null,
+        "fee_writer": "none",
+        "fee_module_qualification_records": 0,
+        "provider_qualification_reader_build": "45a0b7eabcb9",
+        "provider_qualification_build_superseded_at": "2026-12-10T09:38:46+11:00",
+        "current_intended_reader_build": "8932310b5ecc"
+      },
+      "rules": {
+        "job_embedded_rules_sha256": "0e4409cdcc1ca8e1bcd23aaa9e5151519254fe89eae4df5745bbf6f7d694f489",
+        "current_active_rules_sha256": "50768b09a1d3eda94ed98b4f8658a5c92881bcb6a73d51a62db0bb7a9deda183",
+        "equal": false
+      },
+      "guardrails": {
+        "active_cricos_registrations": 1,
+        "manual_locks": 0,
+        "open_locked_updates": 0,
+        "open_layer4_items": 0,
+        "same_job_fee_receipts": 0
+      },
+      "service_contracts": {
+        "proof": {
+          "function": "security.d74_fee_proofs_v2",
+          "read_only_invoked": true
+        },
+        "writer": {
+          "function": "security.d74_fee_batch_v1",
+          "invoked": false
+        },
+        "mapping_activation": {
+          "function": "security.mapping_module_activate_service_v1",
+          "invoked": false
+        }
+      },
+      "decision": "HELD_NO_ACTIVE_FEE_MAPPING_AND_STALE_QUALIFICATION",
+      "instruction": "Do not invoke the fee writer or activation service. In the authorised lane, qualify fees v12 against the current intended build and active rules, activate only after the service preconditions pass, then rerun the exact proof, registration, protection and receipt gates."
+    }
+  ],
+  "new_admissions": 0
+}
