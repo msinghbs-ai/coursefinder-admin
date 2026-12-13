@@ -1,6 +1,6 @@
 # Acceptance test cases (v7.2)
 
-**Last updated:** 14 Dec 2026 07:40 AEDT by COORD-S1 (see "Update, 14 Dec" under F1, F2 and F3). Earlier figures: 9 Dec 17:55 AEDT, measured 17:50 with [sql/test-set-measure.sql](sql/test-set-measure.sql).
+**Last updated:** 14 Dec 2026 09:44 AEDT by COORD-S1 (lost-country classes added under F1) (see "Update, 14 Dec" under F1, F2 and F3). Earlier figures: 9 Dec 17:55 AEDT, measured 17:50 with [sql/test-set-measure.sql](sql/test-set-measure.sql).
 
 ## F1 — Test set
 
@@ -62,6 +62,28 @@ History: 8 Dec 08:40 18 of 134; 9 Dec 13:40 28 of 134 (Graduate Diploma rule); 9
 | VU | 4 | 4 | | Same | **Unclaimed** (0101340 stays held) |
 
 Country applicability is checked before any fallback counts. No reading was run and nothing was admitted in this update. Exact cases, evidence hashes and consumer checks are **unknown** until an owner runs the existing reader on stored evidence.
+
+### Update, 14 Dec 2026 09:44 (COORD-S1): lost entry countries (PC-AER-20261214-01)
+
+**What was counted:** 87 provider-country losses at 15 universities. A loss is an education country with superseded entry-matrix rows and no active row. Read from Entry requirements › Provider entry matrix, every row of each provider, 08:25 to 08:59 (screen only). Full table: COORD-S1 outbox, entry 09:00 (Admin #2144).
+
+| Class | Count | Universities | Student impact for India and Nepal | Owner |
+|---|---:|---|---|---|
+| Superseded while the replacement waits in Layer 4 | 66 | CSU 17, UWA 14, CDU 14, Curtin 8, Canberra 6, ACU 5, Federation 1, Adelaide 1 | India lost at CSU and UWA; Nepal lost at CSU, CDU and Canberra | S1-Build (reproduce); Platform Admin (one generic correction by name, or Layer 4 row decisions) |
+| Superseded with no replacement | 21 | Canberra 6, UTS 5, UWA 2, Wollongong 2, Federation 1, Melbourne 1, ANU 1, RMIT 1, Queensland 1, Sydney 1 | **India lost at Melbourne** (its replacements were withdrawn) | S1-Build (reproduce against `s1776`); UniFinder re-read (**unclaimed**) |
+| Withdrawn "case by case" (no published minimum) | not a loss | CQU 6 countries; the Nepal Diploma route | Nepal undergraduate stays active; the Diploma route stays closed | Display only (`UI-EntryCoverageByQualification`, proposed) |
+
+**Negative controls kept:**
+- CQU's deliberate Diploma withdrawal.
+- Federation 085622M and VU 0101340 (held).
+- Macquarie and Notre Dame countries with waiting rows that were never active (never lost).
+
+**Unknowns:**
+- Course versus university-wide scope per row.
+- Edition and evidence hashes.
+- Retained gains, receipts, and Website and Zoho results.
+
+None can be shown until a correction or a decision is applied.
 
 ## Fees and intakes: why they are missing, and how each course gets closure
 
