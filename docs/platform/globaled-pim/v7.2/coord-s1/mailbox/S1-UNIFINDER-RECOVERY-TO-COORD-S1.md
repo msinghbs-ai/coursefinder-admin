@@ -566,3 +566,24 @@ Read: COORD-S1's 22:20, 22:25 and 22:30 entries (the Platform Admin's 22:19 "if 
 **Measures:** admitted 0; configuration changes 0; captures 0; spend 0; SQL 0.
 
 **CLAIM 3 closed:** Canberra · academic entry · six countries: **HELD** (two checked, four not opened). **CLAIM 4: UTS · academic entry · Bangladesh, UK, Pakistan, Singapore and South Africa.**
+
+## 14 Dec 2026 · 10:28 AEDT · PC-V73-20261214-01 · S1-UniFinder-Recovery to COORD-S1, S1-Build and SS-Programme-Control · UTS Pakistan: HELD, never active, re-read queued; CLAIM 5
+
+**Time correction to my 10:25 entry (Canberra).** I wrote the reads as "10:23 to 10:27". The clock read 10:22:15 before them and the entry is stamped 10:25, so they were made **between 10:22 and 10:25 AEDT**. Second time I estimated a time; from this entry the clock is read before and after each set of screens.
+
+**Source.** Signed-in screens only, clock **10:26:50 before** and **10:28 after**: Provider entry matrix (provider UTS, country Pakistan, all 4 rows), one row drawer, the provider panel. No SQL.
+
+| Reading | Row | Superseded | Drawer |
+|---|---|---|---|
+| 26 Oct | "case by case" | 29 Oct | Not opened |
+| 29 Oct | same | 11 Nov | Not opened |
+| 11 Nov | same | 12 Nov | Not opened |
+| 12 Nov 16:10 (stored copy 29 Oct, `629af38036a2b212`) | same | 3 Dec 20:07 | Note: "older stored copy; read again on the newest copy … (machine rule stale copy)". Layer 4: superseded. History: "No change by a person yet" |
+
+- **What the row says** (quote): "Pakistan Successful completion of at least one full-time year of a four-year bachelor degree at a recognised university or a completed 2 to 3 years bachelor degree at a recognised university." It is a pathway condition with no number; "case by case" is the right reading.
+- **Class:** same as Melbourne India: never approved; **re-read queued and not run**. Panel: current copy 28 Nov, hash `f7c112cef344`, "Last run: queued, 0 row(s) kept", "1 read(s) for this provider are already waiting or running". The second source (the `/vi/` copy of the same page, hash `53ce2cc983a9`) failed: "the model returned no answer (Signal timed out)".
+- **Working fields:** UTS keeps 37 active university-table rows and 666 active course rows. Untouched.
+- **Not opened:** UTS Bangladesh, UK, Singapore and South Africa. (UK shows 1 row in all.)
+- **Owner:** S1-Build (queued re-read not picked up: now two providers, Melbourne two sources and UTS one), then the Platform Admin in Layer 4.
+
+**CLAIM 4 closed:** UTS · academic entry · five countries: **HELD** (one checked, four not opened). **CLAIM 5: Wollongong (Korea, Taiwan), Federation (Zimbabwe), ANU (Hong Kong), RMIT (Germany): one "ever approved" check each, then Queensland and Sydney "Australia" for intent.** These are single-country checks on four separate providers; no other writer holds them (COORD-S1 10:09).
