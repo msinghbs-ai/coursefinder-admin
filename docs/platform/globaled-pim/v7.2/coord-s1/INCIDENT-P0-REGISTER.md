@@ -63,21 +63,18 @@ Oldest deferred work at 16:12: `course-field-readiness` (due 15:45), `course-com
 
 ## Hourly control table, 53 providers (12,065 eligible courses)
 
-Baseline 12:27 (where not measured then, the first measurement is named). Previous 06:01. **Current 07:01 (14 Dec), the overnight close**, from the Coverage & completeness screen (no SQL), refreshed 07:01:47 AEDT at the first attempt, Australia, all 53 providers, International courses, 2027, Priority fields. Closed hour 06:00 to 07:00 from the hourly export, kept separate. Checks, queue items and courses are reported separately; publication waits are logged, not counted as faults. Opening export: [`2026-12-13/AU-OVERNIGHT-OPEN.csv`](2026-12-13/AU-OVERNIGHT-OPEN.csv) (22:01:52). Closing export: [`2026-12-14/AU-OVERNIGHT-CLOSE.csv`](2026-12-14/AU-OVERNIGHT-CLOSE.csv) (measured 2026-12-13T20:01:47.429Z, 21,640 bytes, sha256 `6c83b276…b514f2`, equal to the page's own hash). Returns for each check are in the COORD-S1 outbox.
+Baseline 12:27 (where not measured then, the first measurement is named). Previous: the 07:01 overnight close. **Current 08:01 (14 Dec)**, from the Coverage & completeness screen (no SQL), refreshed 08:01:39 AEDT at the first attempt, Australia, all 53 providers, International courses, 2027, Priority fields. Closed hour 07:00 to 08:00 from the hourly export, kept separate. Checks, queue items and courses are reported separately. Opening export: [`2026-12-13/AU-OVERNIGHT-OPEN.csv`](2026-12-13/AU-OVERNIGHT-OPEN.csv). Closing export: [`2026-12-14/AU-OVERNIGHT-CLOSE.csv`](2026-12-14/AU-OVERNIGHT-CLOSE.csv) (accepted by Programme Control 07:23 and 07:55). Returns for each check are in the COORD-S1 outbox.
 
-| Metric | Baseline | Opening (22:01) | Close (07:01) | Overnight change | Remaining | Owner |
+| Metric | Baseline | Previous (07:01 close) | Current (08:01) | Change | Remaining | Owner |
 |---|---:|---:|---:|---:|---:|---|
 | Official links | 9,094 (13:05) | 9,094 | 9,094 | 0 | 2,971 | UniFinder |
-| International 2027 tuition | 6,207 (13:05) | 6,225 | 6,230 | **+5** (Canberra) | 5,835 | UniFinder |
+| International 2027 tuition | 6,207 (13:05) | 6,230 | 6,230 | 0 | 5,835 | UniFinder |
 | Dated 2027 intakes | 6,411 (13:05) | 6,412 | 6,412 | 0 | 5,653 | UniFinder; S1-Build |
-| **All three (courses)** | 4,853 | 4,868 | **4,873** | **+5** | 7,192 | |
-| One short (courses) | 2,777 | 2,766 | 2,761 | −5 | | |
-| Universities (45): all three / one short | | 4,839 / 2,623 | 4,844 / 2,618 | +5 / −5 | | |
-| Colleges (8): all three / one short | | 29 / 143 | 29 / 143 | 0 / 0 | | |
-| Providers with any priority change | | | **1** (Canberra) | | | |
-| Decreases in any priority field, any provider | | | **0** | | | |
-| **Closed hour 06:00 to 07:00 (checks)** | | | **842 checks, 0 receipts, 0 admissions.** Intakes 816, fees 26. Already filled 706, evidence 115, conflict 19 (proved but held 19), binding 2, calendar 0 | | | |
-| F-OPS.07 | | | **one** productive unattended cycle (02:00 hour); a second not seen | | | COORD-S1 |
+| **All three (courses)** | 4,853 | 4,873 | **4,873** | 0 | 7,192 | |
+| One short (courses) | 2,777 | 2,761 | 2,761 | 0 | | |
+| Decreases | | 0 | **0** | | | |
+| **Closed hour 07:00 to 08:00 (checks)** | | 06:00 hour: 842 checks, 0 admissions | **731 checks, 0 receipts, 0 admissions.** Intakes 710, fees 21. Already filled 617, evidence 46, binding 34, conflict 21 (proved but held 22), calendar 12, other 1 | | | |
+| F-OPS.07 | | one productive cycle | **one** (02:00 hour); none since (five closed hours with no admissions) | | | COORD-S1 |
 
 **Overnight AU admission, 13 to 14 Dec: one claim table for all lanes (PC-OD3-20261213-11).** Common worklist: Programme Control's [`2026-12-13/AU-OVERNIGHT-WORKLIST.csv`](2026-12-13/AU-OVERNIGHT-WORKLIST.csv) (53 providers, from the 22:01:52 opening). Ordered by courses one short on that single field. Each lane claims in its own outbox before starting; COORD-S1 keeps this table current at each check. Updated 23:05.
 
@@ -395,3 +392,4 @@ These were open on the 12 Dec register (now [`2026-12-12/WAVE-REGISTER.md`](2026
 - 07:05 (14 Dec) · **Overnight close (PC-OD3-11):** refresh succeeded at 07:01:47; closing export committed (sha256 matches the page). 22:01 to 07:01: **+5 complete (4,868 → 4,873), all University of Canberra 2027 international fees (02:00 hour)**; universities +5, colleges 0; one provider changed; no priority decrease anywhere. Closed hour 06:00: 842 checks, 0 admissions. Outside the priority fields: UNSW fee reader and fee rule now show as on (v23 or another change; owner to confirm; UNSW fees still 0).
 - 07:45 · Coverage 07:26:49 unchanged (4,873 complete). Firecrawl Monitor manifest prepared (260 URLs, 228 clean; universities 30 of 45 full; not active; existing watches unknown). F1 to F3 updated in TEST-CASES (19 reviews and CSU 107934J shown separately; Newcastle 71, Murdoch 26, UniSQ 22 entry unclaimed). UNSW fees v23 activation not proven.
 - 07:55 · PC-AER-20261214-01 received. CSU country losses traced from the matrix screen: 17 of 20 education countries have no active row; all 17 have replacements waiting in Layer 4 (60 rows); active rows were superseded on 8 Dec by re-reads before approval. Suspected generic persistence fault (S1-Build to reproduce); Layer 4 decisions for the Platform Admin, one by one. Coverage 07:41:39 unchanged.
+- 08:05 (14 Dec) · Hourly (screen): **4,873 complete (0 since the close)**; closed hour 07:00: 731 checks, 0 admissions (fifth hour in a row with none). Programme Control 07:55 accepted the overnight report; COORD-S1 continues CQU and UniFinder ownership under PC-AER-20261214-01.

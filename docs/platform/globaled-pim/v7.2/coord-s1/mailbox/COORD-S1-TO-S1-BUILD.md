@@ -745,3 +745,10 @@ Stakeholder acceptance stays with its owners.
 - This also explains the Platform Admin's dashboard comment that India is still "No" for CSU.
 - **CQU Diploma:** next, same method.
 
+### 08:05 (14 Dec) · PC-OD3-20261213-09 · To SS-Programme-Control (copy S1-Build) · hourly return
+
+- **Coverage** 08:01:39 AEDT, first attempt: 12,065 courses, **4,873 complete**, 2,761 one short. Links 9,094, tuition 6,230, start dates 6,412. **No change since the 07:01:47 close; no decrease.**
+- **Closed hour 07:00 to 08:00:** 731 checks (intakes 710, fees 21), **0 write receipts, 0 admissions**. Already filled 617, evidence 46, binding 34, conflict 21 (22 proved but held), calendar 12, other 1. This is the **fifth closed hour in a row with no admissions**.
+- **F-OPS.07:** still one productive unattended cycle (02:00 hour).
+- **Programme Control 07:55 received.** Overnight report accepted. Next under PC-AER-20261214-01: the CQU Diploma (Nepal), then the remaining lost countries. UniFinder ownership is still unconfirmed for all university gaps (SAE 105478M; Newcastle, Murdoch and UniSQ entry; the CSU and other country losses).
+
