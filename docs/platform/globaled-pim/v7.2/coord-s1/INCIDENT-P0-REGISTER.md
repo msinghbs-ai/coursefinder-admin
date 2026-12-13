@@ -107,6 +107,46 @@ Baseline 12:27 (where not measured then, the first measurement is named). Previo
 
 **Seven-field dashboard (Programme Control 16:16, separate scope):** 45 universities, all active courses: 11,794 courses, 2,708 with all seven fields. Not comparable with the 53-provider three-field OD3 counts above; never summed.
 
+## PC-OD3-20261213-03: independent verification (COORD-S1, 18:29 to 18:36)
+
+Read-only. Statements from [PROOF-ADMISSION-TRACE.sql](2026-12-13/PROOF-ADMISSION-TRACE.sql) re-run by COORD-S1; no write, setting or gate change.
+
+| Check | Programme Control figure | COORD-S1 result | Agrees |
+|---|---|---|---|
+| Frozen cohort (statement 1 against `S1-BUILD-COHORT-1800.csv`, md5 cfd6ab28) | 53 of 53 provider digests match at 18:13 | **53 of 53 match at 18:35**; 12,065 courses, 4,867 complete. No course gained or lost a flag since 18:00:35 | Yes |
+| Macquarie bulk vs D74 (statement 6) | 11 courses; proof 17:47:13, bulk held 17:47:18, D74 batch 17:53:55; median 399 s; ranked 0, bulk-bound 0, D74 link 11 | Same, every figure | Yes |
+| Native-key conflicts since release (statement 12) | 57 attempts, 11 courses | 57 attempts, 11 courses | Yes |
+| Same, seven days, still-missing fees (statement 18) | 1,250 attempts, 22 keys | 1,250 attempts, 22 keys (1,489 attempts on 84 courses before excluding filled ones) | Yes |
+| Skipped-candidate retry loop (statement 14) | First 400: 1,830 to 1,893 checks each; rest 4,294 at one check | First 400: **1,836 to 1,899** checks; rest 4,294 at one check. **None of the 4,694 targets a missing OD3 field** | Yes (counts have moved on) |
+| Repeats of already-filled rows (statement 13) | 871 aged 3 to 24 h at 18:15 | **899** aged 3 to 24 h at 18:29 (896 same course, hash and quote); 635 within 3 h; 1,022 with none in 24 h; 2,556 in all | Yes (window longer) |
+
+**What the retry loop is spending effort on (new detail).** Of the 4,694 skipped candidates, 4,496 are English and 198 are fees. All 198 fee candidates' courses already hold an active 2027 international fee; 4,484 of the 4,496 English candidates' courses already hold an active English row. The 400 heavily retried rows are 394 English and 6 fees. So the loop is repeat load on filled fields. **The 141 fee candidates that now pass their source test are not a recovery: their courses already have a fee.** Counted as 0.
+
+**The 11 conflicts, by action (statement 12 at 18:33):**
+
+| Action | Courses | Would complete the course if filled |
+|---|---|---|
+| Same evidence and terms: check identity first | La Trobe 017544F, 024379M, 029305M, 110240B | No (each also lacks link or intake) |
+| Evidence changed, same terms | James Cook 081132F; Murdoch 089239G | James Cook no; Murdoch yes |
+| Held total vs proposed annual: keep held | Curtin 014167F, 018030B, 074652G, 107665C; UniSQ 067687K; ANU 118565E | Yes, all six, but only by a period decision; equal numbers do not prove equal periods |
+
+Correction to the dispatch's list: the period-conflict group has **four** Curtin courses (107665C is the fourth), matching decision 6.
+
+**James Cook original fees (statement 19 at 18:34).** All four original rows are `unverified`, stored, own-page identity true, no competing proven amount or basis, no manual lock, fee missing. Agreeing evidence IDs: 074894M 5, 076291M 5, 081132F 4, 085458G 5. **None of the four would complete its course** (each still lacks link or intake). If S1-Build re-verifies them through `security.fee_identity_reverify_v1`, they count as **+4 fees, +0 complete**. Owner: S1-Build (governed route, one row first, then read back both consumers).
+
+**Kept separate, now (18:36):**
+
+| Measure | Since 18:00:35 |
+|---|---|
+| Accepted rows (D74 receipts) | 0 |
+| Bulk admissions | 0 |
+| Unique OD3 fields newly filled | 0 |
+| OD3 courses newly complete | 0 |
+| Newly published (consumer-visible) | 0 |
+| Regressions (flags lost) | 0 |
+
+**New finding, not from the dispatch.** Scheduler target `platform-health-consolidated` has **failed on every run that was not deferred for 24 hours** (67 failed, 227 deferred, no success since 12 Dec 18:34). Error: a new `platform_issues` row breaks `platform_issues_area_check` (allowed areas: scheduled jobs, edge functions, coverage sweep, admission, Layer 3, scholarships, budgets, search/API, storage/DB). The health monitor therefore cannot raise issues. My lane A "0 failures" figures count scheduler ticks, not targets inside a tick; this target failure sat inside successful ticks. Owner: S1-Build (generic engine; a schema change needs the Platform Admin's named approval). Added to escalations.
+
 ## Six tuition projection exceptions (verified 13:50)
 
 For all six, the catalogue holds a provider fee, but the search projection shows **no provider tuition** (`has_provider_current_tuition` false). Consumers therefore read the main tuition from the regulatory record. The cause is the same in each case: **the fee row's source has no `provider_current_tuition` gate** in `search.enrichment_source_gates`. There are 480 such gates for other sources.
@@ -178,6 +218,7 @@ These were open on the 12 Dec register (now [`2026-12-12/WAVE-REGISTER.md`](2026
 | **Intakes: no admission since 07:56** (14:08). The intake writer (`d74-verified-intakes`) succeeds every 2 minutes (25 to 37 s). In the last 6 hours it made no write: 3,712 rows `FIELD_ALREADY_FILLED`, 538 `TARGET_YEAR_UNPROVED`, 453 `OFFICIAL_COURSE_BINDING_MISSING`, 94 `RULE_B_APPROVED_CALENDAR_REQUIRED`. Today: 47 inserts and 18 supersedes, all before 08:00 (31 courses newly dated in the 07:00 hour). | The writer's picks are mostly courses whose intake is already filled, so its time goes on re-confirming rather than filling. The intake-only cohort (1,225) is not reached: 1,033 of it waits on an approved-calendar route, and the calendar class is held at batch size 0 | S1-Build (OD3-I; candidate selection is generic engine, so a finding only, not a new PR without approval); Platform Admin (step 2) | (1) S1-Build processes the 65 stored-evidence intake candidates (JCU 37, Flinders 20 and others) through existing routes now; (2) step 2 `brain.calendar_missing.batch_size` 0 → 20; (3) S1-Build measures why filled courses dominate the intake picks and reports | Dated 2027 intakes above 6,411; ledger `new` intake outcomes each hour |
 | **Bulk route re-offers unbound rows** (hour to 14:07: Murdoch 12 held `BULK_NOT_BOUND_OFFICIAL_PAGE`, 12 refused as duplicates, 12 same; **14:20 to 14:36: no Murdoch rows, but UTas 43 held `BULK_NOT_BOUND_OFFICIAL_PAGE`**, plus Sydney 1 same) | The candidates are not bound to Murdoch's official course pages, and they are offered again each pass | S1-Build (bulk route); UniFinder configuration for Murdoch's course binding | Stop re-offering unbound rows until the binding changes; bind Murdoch's courses through the existing re-find route | No Murdoch refusals in the next hour |
 | **Proof claims stalled after lane A failures** (15 at 14:36; peak 23 at 14:21) | Claims taken just before a run that is cut off at 120 s | S1-Build (Engine-C23-Recovery: safe recovery of interrupted work) | Interrupted claims released or retried automatically | Stalled claims over 30 minutes at 0 |
+| **`platform-health-consolidated` fails every run since 12 Dec 18:34** (found 18:33) | Its new `platform_issues` row has an `area` outside the table check list; the health monitor cannot raise issues | S1-Build | Identify the area value; one generic fix within the next approved engine release (named approval) | A succeeded run and a new `platform_issues` row |
 | #2165 idle since 9 Dec with automerge on (closed 14:05: released) | Stopped on the then-red main; now stale | S1-Build | Refresh slot, guards and baseline; one release | Live hashes change; comparison repeated |
 
 ## Links
@@ -263,3 +304,4 @@ These were open on the 12 Dec register (now [`2026-12-12/WAVE-REGISTER.md`](2026
 - 17:48 · S1-Build: Flinders 107691A confirmed; La Trobe view blocked (decision 8 added); `data-delivery` mostly deferred by its own estimate, snapshot age 10 to 20 min; 24 interrupted claims, no abandoned lease.
 - 17:53 · Macquarie: 11 international 2027 annual fees admitted (receipts 230028 to 230038); all 11 courses already had link and intake: **+11 complete**.
 - 18:05 · Hourly: **net complete 4,867 (+12 in the hour, first gain since 13:18)**; fees 6,220 (+11); intakes 6,412 (+1); projection 4,832 (+12); consumers verified 4 of 4 sampled (database functions). Lane A 0 failures in the hour, streak 43. C23 735 of 775. Already-filled still 52% (decision 7). Stalled claims 15. Queues unchanged. No setting changed by a person.
+- 18:36 · **PC-OD3-20261213-03 verified independently** (section above): cohort 53 of 53 unchanged since 18:00; Macquarie, 57/11 and 1,250/22 reproduced exactly; retry loop 1,836 to 1,899 checks on the first 400, all 4,694 skipped candidates on already-filled fields; 141 fee candidates counted as 0 recovery; 11 conflicts classified (Curtin is four, not three); James Cook four would be +4 fees, +0 complete. Since 18:00: 0 receipts, 0 admissions, 0 new fields, 0 completions, 0 regressions. New escalation: `platform-health-consolidated` failing every run for 24 h (check constraint). Lane A ticks all succeeded 18:15 to 18:26; stalled claims 0; no setting changed by a person (last change 17:04, the release).
