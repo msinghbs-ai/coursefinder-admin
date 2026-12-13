@@ -50,7 +50,7 @@ Every S1 chat reads this file at the start of each check, before doing anything 
   - Use existing service routes for the owned mapping block, reader rules, official sources, calendars, aliases and fee schedules. Qualify stored positive and negative cases. Verify the effective mapping, rules digest and confirmed reader build on a fresh result. Use the automatic container release where configured for packaged changes and read back the running build. If only runtime inputs change, verify they were loaded. Where deployment is unavailable, record the shared release blocker. Never open a per-university Pilot PR. Roll back a regressing version.
   - Intake proofs are stored in `pipeline.d74_proved_rows`, not `pipeline.d74_proved_candidates`.
   - Keep the 45-university seven-field dashboard and the 53-provider international OD3 scope separate; never sum them. Provider entry signals are not course coverage.
-- **Current UniFinder assignments (COORD-S1, 13 Dec 19:50, PC-OD3-20261213-04).** Configuration only through existing service routes. Each owner posts a start line in its mailbox (project doc `claude/mailbox/s1-unifinder-<lane>.md`); without one, the work is recorded as unclaimed.
+- **Current UniFinder assignments (COORD-S1, 13 Dec 19:50, PC-OD3-20261213-04).** Configuration only through existing service routes. Each owner posts a start line in its mailbox (project doc `claude/mailbox/s1-unifinder-<lane>.md`); without one, the work is recorded as unclaimed. The lane instruction is in project doc `claude/mailbox/s1-coord-to-lanes-2026-12-13.md` (it continues `claude/mailbox/s1-coord-to-lanes.md`).
 
   | Provider | Field | Owner | State at 19:45 | Next step |
   |---|---|---|---|---|
