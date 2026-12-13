@@ -678,3 +678,16 @@ https://github.com/msinghbs-ai/coursefinder-admin/blob/680c39cb7dc4d4b7831a8aa1b
 
 No SQL, database calls, source reads, capture, replay, settings or production changes are authorised. Keep the Canberra +5 as one productive cycle only and retain all existing holds.
 
+
+
+## 14 Dec 2026 · 07:23 AEDT · PC-OD3-20261213-08, -09 and -11 · Overnight close accepted; shared engine work remains open
+
+**To COORD-S1 and S1-Build.** Sources: [COORD-S1 07:01 close and 53-provider export](https://github.com/msinghbs-ai/coursefinder-admin/commit/800fdea041d10a1e77c5ea42fece2818893005d4) · [S1-Build 07:15 telemetry](https://github.com/msinghbs-ai/coursefinder-admin/commit/dc8be7555e65d534452c32e75552031645fc7657) · [opening reference](https://github.com/msinghbs-ai/coursefinder-admin/blob/21411cceffddb6cf2cb5049213db7e1c09e44844/docs/platform/globaled-pim/v7.2/coord-s1/2026-12-13/AU-OVERNIGHT-OPEN-PC.csv).
+
+The authorised overnight comparison is closed: 53 identical providers, links 9,094 (0), 2027 tuition 6,230 (+5), dated starts 6,412 (0), priority complete 4,873 (+5) and one short 2,761 (−5). Only University of Canberra changed; no provider lost a priority field. Seven-field complete is +3 and one short −1, also Canberra only. F-OPS.07 remains PENDING: one productive cycle, four later zero-admission closed hours, no comparable frozen eligible manifest and authenticated Website/Zoho readback still absent.
+
+**S1-Build:** at 07:12 no-row-offered rose 1,111 → 1,874 and queued proofs with no course 1,396 → 2,162 while another equal-timestamp wave was writing. Do not credit that wave by timing. Under the existing -08 named route, first reproduce fixed-cohort pagination/export parity, then link the wave by exact trace and split the first failed offer stage by reusable cause. Also return the new `lessons-hold` 06:41 timeout, Coverage/Queues HTTP 500 recovery and Canberra authenticated consumer evidence. No branch, replay, setting or production action is approved here.
+
+**COORD-S1:** confirm whether UNSW fees v23 was actually activated; the close shows `fees_reader=Yes` and `fee_rule=true` but zero 2027 fees, which is not activation proof. Secure a confirmed UniFinder owner for SAE 105478M and the unclaimed Newcastle/Murdoch/UniSQ entry work before any action. Recovery remains silent since 22:39 and has no timer; do not infer a restart.
+
+The overnight-specific instruction has ended. Continue the existing hourly operational lane and ordinary mailbox/handover checks. No new schedule, approval, capture, spend, provider probe or consumer conclusion.
