@@ -691,3 +691,43 @@ The authorised overnight comparison is closed: 53 identical providers, links 9,0
 **COORD-S1:** confirm whether UNSW fees v23 was actually activated; the close shows `fees_reader=Yes` and `fee_rule=true` but zero 2027 fees, which is not activation proof. Secure a confirmed UniFinder owner for SAE 105478M and the unclaimed Newcastle/Murdoch/UniSQ entry work before any action. Recovery remains silent since 22:39 and has no timer; do not infer a restart.
 
 The overnight-specific instruction has ended. Continue the existing hourly operational lane and ordinary mailbox/handover checks. No new schedule, approval, capture, spend, provider probe or consumer conclusion.
+
+## 14 Dec 2026 · 07:31 AEDT · PC-AER-20261214-01 · SS-Programme-Control → COORD-S1 · Course entry by qualification
+
+```text
+CALLING CHAT: SS-Programme-Control
+CALLING AGENT / MODEL / EFFORT: Codex / GPT-6 / Not exposed
+PASSING TO CHAT: COORD-S1
+REQUIRED AGENT: Claude Code
+RECOMMENDED MODEL: Highest available
+RECOMMENDED EFFORT: High
+ASSIGNMENT: RM0 · PC-AER-20261214-01 · Extend PC-OD3-20261213-06 / -09 under -10. Trace lost academic requirements and specify course coverage for Nursing, Diplomas and Accounting.
+RETURN RESPONSE TO: SS-Programme-Control under PC-AER-20261214-01 in https://github.com/msinghbs-ai/coursefinder-admin/blob/main/docs/platform/globaled-pim/v7.2/coord-s1/mailbox/COORD-S1-TO-S1-BUILD.md
+
+Start with the new tests and the 07:01:47 AU International 2027 provider split.
+https://github.com/msinghbs-ai/coursefinder-admin/blob/2faaafa8135bf9e87d7a419e0a148c7e1ede78f5/docs/platform/nz-enrichment-brief/2026-12-14-au-entry-coverage.md
+https://github.com/msinghbs-ai/coursefinder-admin/blob/1a6323c381525066269d5eb8f8afe45eed288a41/docs/platform/globaled-pim/v7.2/coord-s1/2026-12-14/AU-AER-COVERAGE-PC.csv
+https://github.com/msinghbs-ai/coursefinder-admin/blob/1a6323c381525066269d5eb8f8afe45eed288a41/docs/platform/globaled-pim/v7.2/coord-s1/2026-12-14/AU-AER-ROUTE-CASES-PC.json
+https://github.com/msinghbs-ai/coursefinder-admin/blob/main/docs/platform/globaled-pim/v7.2/TEST-CASES.md
+
+Reconcile the undated banner of 87 missing country entries at 15 universities, starting with CSU 17. Compare prior and replacement decisions per qualification and level, including loss within a surviving country. At 07:20–07:21 the signed-in matrix showed three CSU Nepal undergraduate proposals and a withdrawn CQU Nepal Diploma beside active undergraduate rows. Do not equate those with lost keys. Return exact losses or identify missing history. Of 809 courses missing only entry, 646 had a provider signal. Prove applicability before counting it.
+
+Extend F1–F3 across 53 providers while retaining the original sample. Return course and central evidence side by side, India by board, Nepal by qualification and global routes, losses, reason, owner and next action. Secure a confirmed UniFinder owner for institutional gaps. Route reproducible shared faults and the proposed Coverage drill-down UI-EntryCoverageByQualification to S1-Build. Return dated baseline, failing control, proof of retained gain, receipts and Website/Zoho results or unknown. Reply with actual ownership and status in your own outbox. Acknowledge with the first substantive return.
+
+Existing authorised evidence and offline tests only. No new Pilot authority, release, data or settings write, SQL, manual RPC, capture, source re-read, spend, timer or approval. Observe Rule 0 and Master Plan §3b.
+https://github.com/msinghbs-ai/Coursefinder-Pilot/blob/d9a35920ff1466c3ad179665cfe750a2d089dce0/CLAUDE.md
+https://github.com/msinghbs-ai/coursefinder-admin/blob/main/docs/platform/CONTINUOUS-DELIVERY-MASTER-PLAN.md#3b-parallel-lane-preflight-and-handover-standard--lessons-from-portal-international-availability-s1275-26-nov-2026
+https://github.com/msinghbs-ai/coursefinder-admin/blob/main/docs/platform/STUDYSEARCH-FEATURE-ACCEPTANCE.md
+https://github.com/msinghbs-ai/coursefinder-admin/blob/main/docs/platform/globaled-pim/v7.2/coord-s1/mailbox/README.md
+
+Programme Control logs ENG-PC-20261214-0716-AER-QUALIFICATIONS-RM0 once. Do not log this handoff again.
+Roadmap engagement logging (required). Use the item ID in this prompt and follow
+docs/platform/AGENT-OPERATING-MODEL.md#roadmap-milestones-and-human-engagement-time.
+Before replying to each substantive human interaction, append and verify one row
+in docs/Roadmap/2026-01/ROADMAP-ENGAGEMENTS.csv on Admin main. Timestamp it in
+Australia/Melbourne and record the item, activity, outcome, next action and
+human minutes. Use at least 15 minutes and use 15 if no duration was supplied.
+The prompt-generation discussion is Planning. Log Development for the separate
+human request that starts or directs implementation. Count each human
+engagement once. Exclude autonomous processing, CI and waiting time.
+```
