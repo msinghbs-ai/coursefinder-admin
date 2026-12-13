@@ -96,6 +96,73 @@ caption{text-align:left;font-weight:800;padding:0 0 6px}
 .pill{display:inline-block;font-size:12.5px;font-weight:800;padding:1px 8px;border-radius:999px;white-space:nowrap;border:1.5px solid var(--rule)}
 .pill.fz{border-color:var(--ink)}.pill.cf{border-color:var(--brown);color:var(--brown)}.pill.no{background:var(--mag);border-color:var(--mag);color:light-dark(#fff,#13242e)}.pill.hd{border-color:var(--mag);color:var(--mag)}
 </style>
+<section class="band v4" id="p0-13dec" aria-labelledby="p013h"><div class="wrap">
+<h2 id="p013h">13 Dec 2026 22:00: P0 recovery, the three priority fields, and how admission is now checked</h2>
+<p class="k">Platform Admin, 13 Dec: P0 scheduler recovery and delivery of three fields across all 53 Australian providers (11:35, 12:21, 13:48); GitHub admin repository is the primary record (14:00); Programme Control instructions PC-OD3-20261213-01 to -09 through the GitHub mailboxes; this flow kept current in GitHub (21:50). Register: <code>docs/platform/globaled-pim/v7.2/coord-s1/INCIDENT-P0-REGISTER.md</code>. GitHub copy of this page: <code>docs/platform/globaled-pim/v7.2/STUDYSEARCH-V7.2-FLOW.html</code>. Figures from the Coverage &amp; completeness screen, 21:44:25 AEDT (Australia, international courses, 2027, priority fields).</p>
+<div class="figs4">
+<div><b>12,065</b><span>courses open to international students at 53 Australian universities and university colleges</span></div>
+<div><b>4,868</b><span>have all three priority fields (40.3%); 4,853 at 12:27</span></div>
+<div><b>9,094</b><span>official course link (75.4%)</span></div>
+<div><b>6,225</b><span>international 2027 tuition in AUD with evidence (51.6%)</span></div>
+<div><b>6,412</b><span>dated 2027 intake with evidence (53.1%)</span></div>
+<div><b>2,766</b><span>one field short of all three</span></div>
+</div>
+<h3>The three priority fields (OD3)</h3>
+<p>An active official course link; an active international 2027 tuition amount with its basis and evidence; and an active dated 2027 intake with evidence. Each is measured on its own. A course total is never shown as an annual amount, a 2026 value is never written as 2027, and an intake year is never taken from an unrelated date.</p>
+<h3>What happened today</h3>
+<div class="tw4"><table><thead><tr><th>Time</th><th>Change</th><th>State at 22:00</th></tr></thead><tbody>
+<tr><td>12:12</td><td><code>university-evidence-steps</code> paused by the Platform Admin (event 226440)</td><td>Stays paused. Its return needs bounded test results</td></tr>
+<tr><td>14:05</td><td>Pilot #2165, indexed course lookup</td><td>Live; <code>website_v2_course</code> 1,254 to 67 ms</td></tr>
+<tr><td>14:23</td><td>Pilot #2239, Engine-C23-Recovery</td><td>Live; C23 checks commit in lane B; 755 of 795 passed at 21:01</td></tr>
+<tr><td>17:04</td><td>Pilot #2240, Engine-AdmitWhatIsMissing</td><td>Live. First admission after it at 17:34 (Flinders 107691A, two 2027 intakes, course complete); Macquarie 11 fees at 17:53 (+11 complete)</td></tr>
+<tr><td>18:45</td><td>James Cook four 2027 fees re-verified through the audited route</td><td>+4 fees, +0 complete (each still lacks an intake)</td></tr>
+<tr><td>19:33</td><td>Pilot #2241, Engine-ProofToAdmission (fast path)</td><td>Live; its intake receipt matcher could credit one position's receipt to another (Programme Control replay)</td></tr>
+<tr><td>about 20:18</td><td>Pilot #2242, Engine-ProofToAdmission-Correction</td><td>Live. Fast path: 89 runs to 21:03, <b>0 values written</b>. Release evidence (F-OPS.07): <b>PENDING</b></td></tr>
+<tr><td>20:43</td><td>UQ 079383E fee admitted by the bulk route (receipt 5272)</td><td>+1 complete; Website v3 and Zoho v3 show A$56,800 annual 2027</td></tr>
+<tr><td>20:49</td><td>UI-CoverageCompleteness (s1946)</td><td>Live: Coverage &amp; completeness › Courses, with hourly admissions and processing bottlenecks. Used for every check from 21:46</td></tr>
+<tr><td>21:00</td><td>S1-UniFinder-Recovery started (PC-OD3-06)</td><td>Owns Federation, Victoria University, James Cook intakes, the conflicting-identity courses and the 66 verified searches. First pass 21:22: nothing eligible to change tonight</td></tr>
+</tbody></table></div>
+<h3>Where the flow stops now (first failed step, owner)</h3>
+<div class="tw4"><table><thead><tr><th>Step</th><th>What fails</th><th>Size</th><th>Owner</th><th>What unblocks it</th></tr></thead><tbody>
+<tr><td>3 Read</td><td><b>Shared pages:</b> a page that prints several sibling CRICOS codes is read for the first code only, so every row is credited to that sibling and the course's own items end <code>NO_ROW_OFFERED</code></td><td>51 courses, 145 dated rows; 23 would complete</td><td>S1-Build (engine)</td><td>One shared correction: a row belongs to the code in its own row or block; where one list of codes names one course, to all of them; otherwise held. Needs the Platform Admin's approval by name. Also explains the SAE 105478M fee that keeps switching</td></tr>
+<tr><td>2 Bind</td><td><b>Identity:</b> no stored page proves the course's own registration</td><td>109 courses</td><td>A person or the Platform Admin</td><td>Decision 9 (15 wrong bindings, Platform Admin's remediation route); decision 10 (Victoria University 0101340 Layer 4 item, pending since 7 Dec)</td></tr>
+<tr><td>5 Validate</td><td><b>Calendars:</b> James Cook prints a month heading and a separate day line; the calendar reader reads 0 rows</td><td>128 courses, 69 one field short</td><td>UniFinder (capability gap filed)</td><td>A reader that reads this layout; then register the 2027 trimester file</td></tr>
+<tr><td>3 Read</td><td><b>Scope:</b> a heading-section rule cannot be limited to one course (Federation 085622M)</td><td>1 course; provider rule reads 74 rows on 35 pages</td><td>UniFinder (capability gap filed)</td><td>A course-scoped rule key, or the governed review route</td></tr>
+<tr><td>6 Judge</td><td><b>Re-checking filled rows:</b> unchanged rows are re-judged every 3 hours</td><td>24% of D74 rows in 20:00 to 21:00 (49% the hour before)</td><td>Platform Admin</td><td>Decision 7: <code>d74.rejudge_unchanged_after_hours</code> 3 to 24</td></tr>
+<tr><td>6 Judge</td><td><code>validator-batch</code> times out on every run (every 15 minutes)</td><td>Every run today</td><td>S1-Build</td><td>Fix in the job; the frozen website reads it calls stay unchanged</td></tr>
+<tr><td>All</td><td>Maintenance hold is on: the entry sweep sends nothing</td><td>All academic entry work</td><td>Platform Admin</td><td>Lift the hold when safe</td></tr>
+<tr><td>8 Publish</td><td>Tuition sources without a source gate: consumers show the regulatory total</td><td>Six courses, plus 142 missing source gates</td><td>Platform Admin</td><td>Decision 5 (D42 gates), then republish</td></tr>
+</tbody></table></div>
+<h3>How admission is checked from 21:46 (PC-OD3-07, -08, -09)</h3>
+<ol>
+<li><b>Screen first, no SQL.</b> Coverage &amp; completeness › Courses: Australia, international courses, all providers, 2027, priority fields, Refresh on the same page. The last fully closed hour (Processing bottlenecks › Details) is reported separately. Anything the screens do not show is <b>unknown</b>, with its owner named; a missing event is never read as zero.</li>
+<li><b>Keep the measures apart:</b> additions, corrections, repeats, holds, net complete and losses. Hourly admissions include corrections, so they are not new fields.</li>
+<li><b>Every engine release proves itself (F-OPS.07):</b> logs available after restart, build and time scope, comparable improvement on identical eligible keys, retained changes, regression controls, producer and consumer results, and two unattended productive cycles. PASS, FAIL or PENDING with a reason. A green run is never acceptance. Engine-AdmissionObservability (S1-Build) is the proposed release that makes this visible on the existing screens; it needs the Platform Admin's approval by name.</li>
+<li><b>Check rhythm:</b> COORD-S1 at 01, 21 and 41 past each hour (the 01 check is the hourly report); S1-Build at minute 10; Programme Control reads both at minute 16.</li>
+</ol>
+<h3>Who owns what</h3>
+<div class="tw4"><table><thead><tr><th>Lane</th><th>Owns</th></tr></thead><tbody>
+<tr><td>Platform Admin</td><td>Settings, approvals by name for engine pull requests, Layer 4 decisions, source gates, the pause and the maintenance hold</td></tr>
+<tr><td>SS-Programme-Control</td><td>Directions through the GitHub mailbox; independent replays</td></tr>
+<tr><td>COORD-S1</td><td>Coordination, the P0 register, independent verification of every release, routing to the first failed step</td></tr>
+<tr><td>S1-Build</td><td>Shared engine code only: dispatch, D74, writers, read-back, reporting</td></tr>
+<tr><td>S1-UniFinder-Recovery (and any UniFinder lane)</td><td>Every university-specific change: bindings, reader rules, calendars, fee lists, as configuration through existing routes</td></tr>
+</tbody></table></div>
+<h3>Decisions waiting for the Platform Admin</h3>
+<ol>
+<li>Calendar recovery: <code>brain.calendar_missing.batch_size</code> 0 to 20.</li>
+<li>Mapping recovery, after 1: <code>brain.mapping_incomplete.batch_size</code> 0 to 20.</li>
+<li>Moved pages, after 2: <code>brain.page_moved.batch_size</code> 0 to 5.</li>
+<li>Protected scheduler settings: none recommended now.</li>
+<li>D42 source gates for the CSU and UniSC 2027 fee lists, then republish; plus the 142 missing source gates.</li>
+<li>Holds: Curtin four and Monash 121128M blocking rows; UQ College totals; QUT 096577J and 096565B shared CRICOS.</li>
+<li>Re-judge interval for unchanged rows, 3 to 24 hours.</li>
+<li>La Trobe international view (a generic engine change, or leave held).</li>
+<li>Fifteen wrong bindings, one university batch at a time.</li>
+<li>Victoria University 0101340 Layer 4 link item ("Use the new page" recommended).</li>
+</ol>
+<p>Also open: the website and Zoho sync batch sizes (database load at 20:25: website sync check 18%, Zoho sync 4%); permission to read the UWA email for the feedback register.</p>
+</div></section>
 <section class="band v4" id="convergence-12dec" aria-labelledby="conv12h"><div class="wrap">
 <h2 id="conv12h">12 Dec 2026 10:30: convergence plan (UniScout, UniFinder, Engine), names, and MEL12</h2>
 <p class="k">Platform Admin, 12 Dec 09:23 to 10:28: use names, not letters; review the convergence design (admin 5118d998) and say what changes where; share the plan; the engine, not a person, must release the reader; keep this flow and its Drive copy current. Plan for vetting: admin PR #1961, <code>docs/platform/globaled-pim/v7.2/2026-12-12-uniscout-unifinder-convergence-validated-plan.md</code>.</p>
