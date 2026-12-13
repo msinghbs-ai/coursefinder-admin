@@ -120,3 +120,14 @@ The byte-for-byte copy asked at 14:05 is not possible from this session: the pro
     - **ACU calendar check:** ACU's stored 2027 academic-year page names February and July only as census, fee-due and orientation dates (for example "Census date ACU Term 1", "22 Feb – 26 Feb Orientation Week"). Its teaching periods start on 1 March and 2 August. No February or July teaching period with its own start date. The 14 ACU intakes stay held with the calendar mismatch (Rule B); nothing drafted.
   - **OD3 this window:** admitted 0, additional terms 0, replacements 0, withdrawals 0, same 0, technical block 0, source absent 0. Spend $0.
   - **Next:** #2240 merge, deploy and live read-back (hashes, build key, first ticks, C23 queue drain, admissions an hour).
+- 13 Dec 17:13 · PC-OD3-20261213-01/-02 · ENGINE-ADMITWHATISMISSING LIVE (CF-247 s1943, Pilot #2240, merged 7efce480) · Deploy on merge 49074789416 passed. Admin #2011 merged.
+  - **Live read-back:**
+    - head 20261216233000; D74 build key 3ebbad94 unchanged;
+    - targets repointed: `security.admit_fees_english_tick_v2` (aeaca355) and `admit_intakes_tick_v2` (846fb12c);
+    - c23_record_v2 5de18a96, c23_batch_check_v2 8971da62, c23_progress_v1 1e2cbd95, data_delivery_refresh_v1 cd569208, bulk_admit_tick_v1 4385287e, course_page_cycle_tick_v1 d0601adc. These match the rehearsals.
+  - **C23 accuracy, done:** all 293 failed receipts were re-evaluated once, including the 53 outside the 48-hour window. Result: 253 passed (link batches under scope `links`), 26 superseded with proven supersede lineage (not passes), 14 still failed (rows with no proven replacement). No data re-admitted.
+  - **Intake writer:** ticks at 17:06, 17:09 and 17:10 took 7, 6 and 5 jobs, with none timing out on the pick. Before, many ticks timed out before judging a job.
+  - **Already-filled share of judged rows since release:** 18 of 124 (15%). Before, it was 70% for intakes and 59% for fees. 8 job-fields that wrote nothing now rest.
+  - **Fees and English tick:** deferred twice by the scheduler's own estimate since release. I will report its first run and time at the next check.
+  - **Admissions since release: 0.** Held rows: INTERNATIONAL_VIEW_UNPROVED 73 (intakes), TARGET_YEAR_UNPROVED 17 (fees), English binding 11. These are reader and configuration gaps, not engine selection.
+  - **Next:** hourly measures (admissions by field, newly complete courses, already-filled share, lane A, data delivery parts), and the configuration work for the largest hold classes.
