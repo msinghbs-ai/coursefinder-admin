@@ -1,0 +1,92 @@
+{
+  "batch": "11",
+  "target_edition": 2027,
+  "review_branch_baseline": "181df1f2a1d4bc2efbec7ac3177fae1342df051d",
+  "pilot_contract": {
+    "commit": "9060c137e501181e0e453be52c3e4a86b4102fbf",
+    "rule0_blob": "651165885680c13c0042b337d9e115d9319139df",
+    "path": "supabase/migrations/20261213249000_cf247_s1818_provider_course_codes.sql",
+    "blob_sha": "46041fcf2e9f7e4d53ed229ec6afc3a308817987",
+    "mapping_course_code_pattern_v1_definition_md5": "ad7951af9de6a96583c285664cba4a10",
+    "provider_course_codes_refresh_v1_definition_md5": "6f3459123299b850e1d216fad34e005e"
+  },
+  "live_deltas": [],
+  "review_deltas": [
+    {
+      "kind": "provider_reader_rule",
+      "provider": {
+        "id": "9cc8ef21-52ec-4c18-849a-598ba1072459",
+        "name": "Federation University Australia",
+        "registration": "00103D",
+        "registration_evidence_id": "abd3b6da-c538-48e8-aeda-f5cec7b44a23",
+        "registration_evidence_sha256": "abf00680d64ff3f634e53e5c0f043342be5a6027c825642feb45c3865c0948ef"
+      },
+      "field": "all",
+      "mapping": {
+        "version": 25,
+        "sha256": "eeafa9255e7e307d7cac088c96bdbeda5ec218389ca36cc5083d4271da6c8c0f",
+        "qualified_reader_build": "11945757b9bd",
+        "identity_course_code_pattern": null,
+        "change": null
+      },
+      "current": {
+        "key": "course_code_patterns",
+        "provider_rule": null,
+        "provider_course_code_identifiers": 0,
+        "active_rules": [
+          {"id": 172, "field": "aer", "key": "heading_sections", "value_sha256": "a4d646bd294039b192acce06182eec03af4ccbac639b3dfb0e788fdbe08db5c7"},
+          {"id": 147, "field": "intakes", "key": "period_aliases", "value_sha256": "b9dd764bccdb4405f33413c97570af60cca4cc01b3b01c3bfc6df09cf434f040"}
+        ]
+      },
+      "trial": {
+        "value": [
+          "(?i)^https://(?:www[.])?federation[.]edu[.]au/courses/((?:dbk5[.]acc|dbk5[.]man|dbt9|dbu5[.]acc|dbu5[.]mm|dbx9|dcm4|dcq9|dcx9|den8[.]eie|deq4|dez9[.]civ|dez9[.]mec|dez9[.]min|dfq9|dgb1|dgc1|dgc4|dhc5|dhh8|dhk5|dhm5|dho5|dhs8[.]ca|dhs8[.]hu|dhs8[.]ss|dhw9|dhy5|dhy8|dit5[.]ads|dit5[.]cs|dit5[.]sad|dix5|dnp9|dot8|dpi5|dpm1|dpy5|dqm5|dre4|dsb5|dsi5[.]es|dsi5[.]vb|dsi8|dso5|dst8|dtc5|dtk5|dtn5|dtn5[.]hpe|dtx9|dty5|dty9|dtz5|dtz9|dyl9|dym9))-[a-z0-9-]+/?(?:[?][^#]*)?(?:#.*)?$"
+        ],
+        "value_md5": "d5995a21314586807dfe3852e16b703d",
+        "value_sha256": "52ce4e686da596bb14153ccf4c8d0113204c221f8666496abf4bae1343856ef2",
+        "matched_official_links": 57,
+        "matched_courses": 57,
+        "unique_course_code_pairs": 57,
+        "would_store": 57,
+        "would_verify": 0,
+        "would_conflict": 0,
+        "unique_pairs_missing_course_url": 8,
+        "matched_links_without_evidence": 0,
+        "manual_locks_on_unique_pairs": 0,
+        "open_identity_conflicts": 0,
+        "unrelated_open_layer4_items_retained": {
+          "course_description_first_read": 1,
+          "course_entry_first_read": 1,
+          "provider_current_tuition": 7,
+          "provider_current_tuition_validation": 4
+        },
+        "broad_shape_held": {
+          "courses_with_reused_codes": 52,
+          "reused_codes": 16,
+          "current_link_evidence_binding_mismatch": 1,
+          "edition_2027_handbook_binding_mismatch": 1
+        }
+      },
+      "service_contract": {
+        "function": "security.reader_rule_set_v1",
+        "definition_md5": "66c2fd7bbcc48be983441d09d3093bd2",
+        "arguments": {
+          "p_scope": "provider",
+          "p_provider": "9cc8ef21-52ec-4c18-849a-598ba1072459",
+          "p_field": "all",
+          "p_key": "course_code_patterns",
+          "p_value": [
+            "(?i)^https://(?:www[.])?federation[.]edu[.]au/courses/((?:dbk5[.]acc|dbk5[.]man|dbt9|dbu5[.]acc|dbu5[.]mm|dbx9|dcm4|dcq9|dcx9|den8[.]eie|deq4|dez9[.]civ|dez9[.]mec|dez9[.]min|dfq9|dgb1|dgc1|dgc4|dhc5|dhh8|dhk5|dhm5|dho5|dhs8[.]ca|dhs8[.]hu|dhs8[.]ss|dhw9|dhy5|dhy8|dit5[.]ads|dit5[.]cs|dit5[.]sad|dix5|dnp9|dot8|dpi5|dpm1|dpy5|dqm5|dre4|dsb5|dsi5[.]es|dsi5[.]vb|dsi8|dso5|dst8|dtc5|dtk5|dtn5|dtn5[.]hpe|dtx9|dty5|dty9|dtz5|dtz9|dyl9|dym9))-[a-z0-9-]+/?(?:[?][^#]*)?(?:#.*)?$"
+          ],
+          "p_reason": "Federation official current course URLs carry provider course codes. This review-only allowlist contains only 57 evidence-qualified unique course/code pairs and excludes all reused codes plus the DSO0 and explicit 2027 EY9.MEC evidence-binding mismatches. Identity only; URL shape, capture year and edition do not prove any other field. Batch 11; activation and refresh remain in the authorised integration lane."
+        },
+        "validator": "security.reader_rule_check_v1",
+        "validator_definition_md5": "6307184be3e46da4a215ecf6ad2f9747",
+        "validated": true,
+        "invoked": false,
+        "activation_lane": "authorised integration lane only"
+      }
+    }
+  ]
+}
+
