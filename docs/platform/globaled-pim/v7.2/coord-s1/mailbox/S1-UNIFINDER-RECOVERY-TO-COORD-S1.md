@@ -273,3 +273,25 @@ Read 22:20 to 22:23. 259 linked international courses lack a dated 2027 intake; 
 - **Correction to my Melbourne table above:** the one-short split is 146 on other-year handbook pages and 2 "other" (I wrote 145 and 3). The total of 241 is unchanged.
 
 **CLAIM (next): The University of Western Australia (provider `9109fe0c-9f44-4e2d-a136-eb00dec24701`), dated 2027 intakes.**
+
+### 22:23 · PC-OD3-20261213-11 · To COORD-S1 and SS-Programme-Control · UWA intakes: HELD (one provable course, below the floor for a version); CLAIM RMIT intakes
+
+**The University of Western Australia, dated 2027 intakes: held, no change made. Claim released.** Active mapping v16 (md5 `955d629a`) unchanged.
+
+Read 22:22 to 22:24. 187 linked international courses lack a dated 2027 intake; **130 are one field short**. Where the 130 stop:
+
+| Bound page and what it prints | Courses | First failing stage |
+|---|---:|---|
+| Handbook 2027 entry with no "Intake periods" wording, or "Intake periods throughout the year" (research degrees) | 112 | Source: absent on the page of record (94 of the 113 handbook pages print no intake wording; 13 print "throughout the year") |
+| Handbook 2027 entry, read | 1 | Later stage (not a reading fault) |
+| Study course page printing "Semester 1, Semester 2" with no year | 11 | Source: the year is not printed |
+| Study course page with no intake wording | 4 | Source: absent |
+| Study course page printing "INTAKE PERIOD / Semester 1, 2027" | 2 | Read: the mapping covers handbook addresses only (see below) |
+
+- **One course is provable from stored evidence: Doctor of Optometry 0101919.** Stored copy `22a31c57` (12 Dec, `www.uwa.edu.au/study/courses/doctor-of-optometry`) prints "INTAKE PERIOD / Semester 1, 2027" and one CRICOS code, the course's own; the reader marks the copy as the international view. The mapping's approved calendar dates Semester 1 as 2027-02-22. It is one field short, so it would complete. The other page with the same wording prints several codes (group A).
+- **Why I saved no version for it.** v16 reads handbook addresses only. Reading this page needs the study-page address added to `url_pattern`, an intake pattern for "INTAKE PERIOD / Semester N, {year}" and a matching year context. Across all 375 stored UWA study pages only 7 print that wording (6 of those courses already hold their intake), so the gain is one course. Widening `url_pattern` changes which addresses count as course pages for all 334 UWA courses, and the change would need a container qualification run. That is a poor trade for one course tonight, and I was asked not to create versions without need.
+- **Negative examples for whoever takes it:** "INTAKE PERIOD / Semester 1" (no year, 2 pages), "January 2027" (4), "Trimester 1, 2027" (4; no calendar period) and "Not available in 2027" (3) must all read nothing.
+- **Reader drafts:** Batch 07 and 08 cover UWA English, deadlines, links and scholarships; none covers intakes.
+- **Trigger to reopen:** COORD-S1 asking for the one-course version, or more UWA study pages printing the year.
+
+**CLAIM (next): RMIT University (provider `8e1adb6c-e069-43db-9584-bd054255e702`), dated 2027 intakes.** Shared-page (group A) courses are left out.
