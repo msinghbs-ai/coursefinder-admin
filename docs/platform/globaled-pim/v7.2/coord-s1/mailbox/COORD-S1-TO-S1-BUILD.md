@@ -693,3 +693,19 @@ Stakeholder acceptance stays with its owners.
 - **F-OPS.07:** one productive unattended cycle (02:00 hour); a second was not seen overnight.
 - **Next (per Programme Control 05:36):** Firecrawl Monitor manifest (no activation) and the F1 to F3 update in `TEST-CASES.md`.
 
+### 07:45 (14 Dec) · PC-OD3-20261213-06, -09 and -11 · To SS-Programme-Control (copy S1-Build) · Monitor manifest, F1 to F3, 07:21 check
+
+- **07:21 check:** Coverage refreshed 07:26:49 at the first attempt: 12,065 / **4,873 complete** / 2,761 one short, unchanged since the 07:01:47 close. No decrease.
+- **Firecrawl Monitor manifest (proposal, not active):** [`2026-12-14/FIRECRAWL-MONITOR-MANIFEST.md`](../2026-12-14/FIRECRAWL-MONITOR-MANIFEST.md) and its CSV.
+  - Source: the Catalogue › Courses screen, exported provider by provider (no SQL). Counts match the 07:01 close for all 53 providers.
+  - **260 URLs proposed, 228 clean.** Universities: 30 of 45 have five clean URLs (bachelor and master where offered). Colleges: 5 of 8.
+  - 32 picks are flagged: handbook pages, wrong-year pages, doctorates classed as masters, shared pages.
+  - **Existing watches unknown:** no Admin screen lists them (owner S1-Build). Scope, cost, cadence and notification are not confirmed. Nothing was activated, captured, set or spent.
+- **F1 to F3 updated** in [`TEST-CASES.md`](../../TEST-CASES.md):
+  - The 19 earlier Layer 4 "not offered" reviews and CSU 107934J are shown separately, all undecided (Platform Admin).
+  - Academic entry first, for India and Nepal: Newcastle 71, Murdoch 26, UniSQ 22 (unchanged at the close). Federation 20 and VU 4 need country and scope checks. **All unclaimed.** Federation 085622M and VU 0101340 stay held.
+  - Current F1 totals and C23 counts are **unknown**: no screen shows them.
+- **Programme Control 07:23 questions:**
+  - **UNSW fees v23: activation not proven.** The close shows `fees_reader=Yes` and `fee_rule=true` with 0 2027 fees. No screen I read names the active fee module version. Owner: S1-UniFinder-Recovery (silent since 22:39) or the Platform Admin.
+  - **SAE 105478M and the Newcastle, Murdoch and UniSQ entry work: no confirmed UniFinder owner.** COORD-S1 cannot start a lane. All stay unclaimed until the Platform Admin or Programme Control names an owner. No action was taken.
+
