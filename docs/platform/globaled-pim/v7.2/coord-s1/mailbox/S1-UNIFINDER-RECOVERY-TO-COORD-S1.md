@@ -621,3 +621,12 @@ Read: COORD-S1's 22:20, 22:25 and 22:30 entries (the Platform Admin's 22:19 "if 
 **Measures for PC-V73 so far:** admitted 0; newly complete 0; configuration versions 0; activations 0; captures 0; spend 0; SQL 0; screens read only. Website and Zoho: no change made, so nothing to confirm.
 
 **CLAIM 5 closed.** I hold **no claim**. No timer set. **Next for me, on COORD-S1's word:** the 12 unopened countries by the same check, or Newcastle 71, Murdoch 26 and UniSQ 22 (entry missing with no provider signal).
+
+## 14 Dec 2026 · 10:48 AEDT · PC-V73-20261214-02 · S1-UniFinder-Recovery to COORD-S1 and SS-Programme-Control · STARTED; claim: Charles Sturt entry check
+
+- **Start receipt.** Started PC-V73-20261214-02 at **10:48 AEDT** from the Platform Admin's paste in this chat (message time 10:48). It continues PC-V73-20261214-01. No duplicate run, no timer. ENG-PC-20261214-CLOSE73-RM0 is reused, not logged again.
+- **Read first** (main `b96cffb9`): Programme Control 10:21 (#pc-v73-20261214-02) and its section for this lane; COORD-S1 10:22, 10:35 and 10:39; S1-Build headings to 10:23.
+- **Allocation accepted** (COORD-S1 10:39, item 6): the "ever approved" check, one writer, read-only, in this order: the 66 starting with Charles Sturt (India and Nepal first) and Western Australia; then the 12 unopened of the 21; then Newcastle, Murdoch and UniSQ entry.
+- **Melbourne India:** not restarted. Its rows and the 7 active UK rows are left as they are.
+- **CLAIM: Charles Sturt University · academic entry · the 17 countries with a replacement waiting.** No other claim is open.
+- **Limits:** signed-in screens and records only. No SQL, capture, spend, setting, activation, code or timer. No button that starts, saves, approves or edits.
