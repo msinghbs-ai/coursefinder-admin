@@ -1,0 +1,68 @@
+{
+  "batch": "08",
+  "target_edition": 2027,
+  "review_branch_baseline": "66d687690ae1e6348a86149af2979c6eed9aef20",
+  "pilot_contract": {
+    "commit": "0ead37a8253c6c5a8c3b734b64ff5144fc561d46",
+    "path": "supabase/migrations/20261213249000_cf247_s1818_provider_course_codes.sql",
+    "blob_sha": "46041fcf2e9f7e4d53ed229ec6afc3a308817987",
+    "mapping_course_code_pattern_v1_definition_md5": "ad7951af9de6a96583c285664cba4a10",
+    "provider_course_codes_refresh_v1_definition_md5": "6f3459123299b850e1d216fad34e005e"
+  },
+  "live_deltas": [],
+  "review_deltas": [
+    {
+      "kind": "provider_reader_rule",
+      "provider": {
+        "id": "8e1adb6c-e069-43db-9584-bd054255e702",
+        "name": "RMIT University (RMIT)",
+        "registration": "00122A"
+      },
+      "field": "all",
+      "mapping": {
+        "version": 20,
+        "sha256": "c2f1410055b10b0a24cabef84024953acd0a3c0e16616c5e04108a4e5e2946b2",
+        "identity_course_code_pattern": null,
+        "change": null
+      },
+      "current": {
+        "key": "course_code_patterns",
+        "provider_rule": null,
+        "provider_course_code_identifiers": 0
+      },
+      "trial": {
+        "value": [
+          "(?i)^https://www[.]rmit[.]edu[.]au/study-with-us/levels-of-study/[^?#]*-((?:bp|bh|mc|mr|dr|gc|gd|ad)[0-9]{3}[a-z]?)/?(?:[?][^#]*)?(?:#.*)?$"
+        ],
+        "value_md5": "6f06509f33b237e2bfece85dddb1b00d",
+        "value_sha256": "943a215bdc90cba7cbb12fb6105b8b6f1943f7f584940310253b6b02e7d878b9",
+        "matched_official_links": 355,
+        "matched_courses": 349,
+        "unique_course_code_pairs": 221,
+        "reused_codes_held": 58,
+        "courses_held_by_conflict": 128,
+        "unique_pairs_missing_course_url": 176
+      },
+      "service_contract": {
+        "function": "security.reader_rule_set_v1",
+        "definition_md5": "66c2fd7bbcc48be983441d09d3093bd2",
+        "arguments": {
+          "p_scope": "provider",
+          "p_provider": "8e1adb6c-e069-43db-9584-bd054255e702",
+          "p_field": "all",
+          "p_key": "course_code_patterns",
+          "p_value": [
+            "(?i)^https://www[.]rmit[.]edu[.]au/study-with-us/levels-of-study/[^?#]*-((?:bp|bh|mc|mr|dr|gc|gd|ad)[0-9]{3}[a-z]?)/?(?:[?][^#]*)?(?:#.*)?$"
+          ],
+          "p_reason": "RMIT official base course URLs end in the university provider course code. Accept only the base course page; exclude child plans and majors. Existing refresh uniqueness checks hold reused codes and multiple-code courses. Review batch 08; activation and refresh remain in the authorised integration lane."
+        },
+        "validator": "security.reader_rule_check_v1",
+        "validator_definition_md5": "6307184be3e46da4a215ecf6ad2f9747",
+        "validated": true,
+        "invoked": false,
+        "activation_lane": "authorised integration lane only"
+      }
+    }
+  ]
+}
+
