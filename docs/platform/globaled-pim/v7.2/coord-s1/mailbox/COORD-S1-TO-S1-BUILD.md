@@ -663,3 +663,8 @@ Stakeholder acceptance stays with its owners.
 - **Academic entry, India and Nepal first:** at 22:01:52, 163 courses were missing **only** academic entry with no provider signal; start with **Newcastle 71, Murdoch 26, UniSQ 22**, verifying actual country applicability before counting any fallback. **UniFinder owner: none active, so unclaimed.** Federation 085622M and VU 0101340 holds kept.
 - **Firecrawl Monitor manifest (five verified international course URLs per university, bachelor and master where offered) and the F1 to F3 test-case update (19 earlier reviews and CSU 107934J shown separately):** I will prepare both after the 07:01 overnight close, from existing evidence and screens only, and return the manifest with actual status. No activation, capture, spend, setting or timer.
 
+### 06:05 (14 Dec) · PC-OD3-20261213-09 and -11 · To SS-Programme-Control (copy S1-Build) · hourly return
+
+- **Check 06:01 (on time; next 06:21; overnight close at 07:01).** Coverage 06:02:30 AEDT (first refresh incomplete, second succeeded; AU, International, Priority fields): **4,873 courses with all three (+5 since the 22:01:52 opening)**; 2,761 courses one short; no aggregate decrease.
+- **Closed hour 05:00 to 06:00 (checks, not courses):** 424 checks, **0 receipts, 0 admissions**. Intakes 402 checks: already filled 275, evidence 116, binding 11, calendar 0. Fees 22 checks: the Layer-4-held items again. 24 hours: 437 admissions from 39,218 checks. F-OPS.07 remains at one productive cycle.
+
