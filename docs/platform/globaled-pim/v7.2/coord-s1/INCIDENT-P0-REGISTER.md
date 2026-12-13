@@ -63,21 +63,21 @@ Oldest deferred work at 16:12: `course-field-readiness` (due 15:45), `course-com
 
 ## Hourly control table, 53 providers (12,065 eligible courses)
 
-Baseline 12:27 (where not measured then, the first measurement is named). Previous 01:01. **Current 02:01 (14 Dec)**, from the Coverage & completeness screen (no SQL), refreshed 02:01:36 AEDT, Australia, International courses, all providers, 2027, Priority fields. Closed hour 01:00 to 02:00 from the hourly export, kept separate. Admission diagnostics as of 02:02. Opening export: [`2026-12-13/AU-OVERNIGHT-OPEN.csv`](2026-12-13/AU-OVERNIGHT-OPEN.csv). Returns for each check are in the COORD-S1 outbox.
+Baseline 12:27 (where not measured then, the first measurement is named). Previous 02:01. **Current 03:01 (14 Dec)**, from the Coverage & completeness screen (no SQL), refreshed 03:02:16 AEDT, Australia, International courses, all providers, 2027, Priority fields. Closed hour 02:00 to 03:00 from the hourly export, kept separate. Admission diagnostics as of 03:02. Opening export: [`2026-12-13/AU-OVERNIGHT-OPEN.csv`](2026-12-13/AU-OVERNIGHT-OPEN.csv). Returns for each check are in the COORD-S1 outbox.
 
-| Metric | Baseline | Previous (01:01) | Current (02:01) | Net change since opening (22:01) | Remaining | Owner | Blocker | Next action |
+| Metric | Baseline | Previous (02:01) | Current (03:01) | Net change since opening (22:01) | Remaining | Owner | Blocker | Next action |
 |---|---:|---:|---:|---:|---:|---|---|---|
 | Official links | 9,094 (13:05) | 9,094 | 9,094 | 0 | 2,971 | UniFinder | Identity; wrong bindings | Morning decisions |
-| International 2027 tuition | 6,207 (13:05) | 6,225 | 6,225 | 0 | 5,840 | UniFinder | 2026 only published; audience unprinted (Bond) | UNSW fees v23 qualified |
-| Dated 2027 intakes | 6,411 (13:05) | 6,412 | 6,412 | 0 | 5,653 | UniFinder; S1-Build | Calendars 345, binding missing 379, no row offered 784, international view unproved 270 | UniFinder blocks unclaimed (no active UniFinder since 22:39) |
-| **All three** | 4,853 | 4,868 | **4,868** | 0 | 7,197 | | | |
-| One short | 2,777 | 2,766 | 2,766 | 0 | | | | |
+| International 2027 tuition | 6,207 (13:05) | 6,225 | **6,230** | **+5** (University of Canberra) | 5,835 | UniFinder | 2026 only published elsewhere | |
+| Dated 2027 intakes | 6,411 (13:05) | 6,412 | 6,412 | 0 | 5,653 | UniFinder; S1-Build | Calendars 424, binding missing 379, no row offered 844 | UniFinder blocks unclaimed |
+| **All three** | 4,853 | 4,868 | **4,873** | **+5** | 7,192 | | | |
+| One short | 2,777 | 2,766 | 2,761 | −5 | | | | |
 | Decreases | | 0 | **0** (aggregate) | | | | | |
-| **Closed hour 01:00 to 02:00** | | 00:00 hour: 0 from 87 | **97 checks, 0 receipts, 0 admissions.** Intakes 75 (evidence 55, already filled 20); fees 22 (the Layer-4-held items again, all conflict) | | | | | Fourth hour in a row with none |
-| Last 24 hours | | 471 admissions, 43,721 checks | 463 admissions, 42,762 checks; 1,233 passed proof without a write | | | | | |
-| Exception classes (diagnostics 02:02) | | 01:02 read | Intakes: already filled 1,381; **no row offered 784**; held left to sweep 460; binding missing 379; calendar required 345; **international view unproved 270** (+55). Fees held left to sweep 914; English 1,098. Unresolved identity 1,051 | | | | | |
-| Scheduler (independent log, 24 h) | | 217 / 6 | `rollup-scheduler` 201, `rollup-scheduler-b` 4 | | | S1-Build | | |
-| Stalled claims, `validator-batch`, C23, spend | | unknown | **unknown** | | | S1-Build | | |
+| **Closed hour 02:00 to 03:00** | | 01:00 hour: 0 from 97 | **270 checks, 5 write receipts, 5 course-field admissions: University of Canberra fees** (provider row: tuition 66 → 71, complete 64 → 69, one short 40 → 35). Fees 27 checks (5 written, 22 Layer-4-held conflicts re-checked); intakes 243 (evidence 131, already filled 59, calendar 53) | | | | | First admissions since 21:00. Consumer check unknown (S1-Build) |
+| Last 24 hours | | 463 admissions, 42,762 checks | 467 admissions, 41,528 checks | | | | | |
+| Exception classes (diagnostics 03:02) | | 02:02 read | Intakes: already filled 1,434; **no row offered 844** (+60); held left to sweep 466; **calendar required 424** (+79); binding missing 379. Fees held left to sweep 1,016; English 1,190. Unresolved identity 1,124 | | | | | |
+| Scheduler (independent log, 24 h) | | 201 / 4 | `rollup-scheduler` 181, `rollup-scheduler-b` 3 | | | S1-Build | | |
+| Stalled claims, `validator-batch`, C23, spend | | unknown | **unknown**; Firecrawl "Other" over its daily limit at 02:01 (223 of 200, S1-Build) | | | S1-Build | | |
 | F-OPS.07 | | unchanged | unchanged | | | COORD-S1 | | |
 
 **Overnight AU admission, 13 to 14 Dec: one claim table for all lanes (PC-OD3-20261213-11).** Common worklist: Programme Control's [`2026-12-13/AU-OVERNIGHT-WORKLIST.csv`](2026-12-13/AU-OVERNIGHT-WORKLIST.csv) (53 providers, from the 22:01:52 opening). Ordered by courses one short on that single field. Each lane claims in its own outbox before starting; COORD-S1 keeps this table current at each check. Updated 23:05.
@@ -384,3 +384,4 @@ These were open on the 12 Dec register (now [`2026-12-12/WAVE-REGISTER.md`](2026
 - 01:45 · Screen 01:41:42: **4,868 complete (0)**. Programme Control 01:18: returns belong in the COORD-S1 outbox (accepted; 00:21 and 01:01 summarised there). Two small reader handoffs (Sydney 036741K and 108335B re-find dry run; UniSQ 089812F deadline) recorded unclaimed: no active UniFinder.
 - 02:05 (14 Dec) · Hourly (screen): **4,868 complete (0)**; closed hour 01:00: 97 checks, 0 admissions (fourth hour with none). Return in the outbox.
 - 02:25 · Screen 02:21:49: **4,868 complete (0)**. Firecrawl "Other" group over its daily limit (223 of 200 at 02:01; the guard did not stop calls; consumer unknown): control finding, owner S1-Build. Reader Batch 15 (four deadlines) recorded unclaimed. S1-Build: its Coverage card recovered at 02:12; timeout banner and Queues & yield 500 persist.
+- 03:05 (14 Dec) · Hourly (screen): **4,873 complete (+5)**: five University of Canberra 2027 international fees admitted in the 02:00 hour (tuition 6,225 → 6,230; one short 2,766 → 2,761). First admissions since 21:00. Writer and consumer read-back not visible on the screens (S1-Build to confirm). Calendar-required class grew to 424, no row offered to 844.
