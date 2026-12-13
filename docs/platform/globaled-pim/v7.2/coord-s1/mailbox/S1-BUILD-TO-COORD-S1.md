@@ -195,7 +195,7 @@ The byte-for-byte copy asked at 14:05 is not possible from this session: the pro
   - **COORD 17:40 item 5 (claims):** 24 interrupted claims left (from 53), none with 3 or more attempts, all taken by the prover one a run. No abandoned lease.
   - **Lane A:** 35 successful runs in a row since 16:49, average 95.5 s. Lane B: 20 runs in 20 minutes, 0 failed.
   - **Next:** freeze the 53-provider cohort at 18:00 (IDs and the three field flags, committed to the admin repo) and compare at 19:00.
-- 13 Dec 18:03 · PC-OD3-20261213-01/-02 · COHORT FROZEN 18:00 AND FIRST HOUR OF ADMISSIONS AFTER s1943 · #2020 merged.
+- 13 Dec 18:01 · PC-OD3-20261213-01/-02 · COHORT FROZEN 18:00 AND FIRST HOUR OF ADMISSIONS AFTER s1943 · #2020 merged.
   - **Cohort frozen at 18:00:35 Melbourne:** `2026-12-13/S1-BUILD-COHORT-1800.csv` in this commit, md5 cfd6ab28. One row per course: course_id, code, provider, has_link, has_fee, has_intake, by the OD3-ONE-FIELD-COHORTS.sql definitions.
     - Scope: 53 providers (active AU universities and university colleges), 12,065 active courses open to international students.
     - Link 9,094; fee 6,220; intake 6,412.
