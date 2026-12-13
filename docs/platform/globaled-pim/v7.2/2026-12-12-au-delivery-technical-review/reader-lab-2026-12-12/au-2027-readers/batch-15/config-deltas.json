@@ -1,0 +1,171 @@
+{
+  "batch": "15",
+  "target_edition": 2027,
+  "review_branch_baseline": "348a0cb6a6e51e2093205ef81721c0eb5f225a57",
+  "pilot_contract": {
+    "commit": "d9a35920ff1466c3ad179665cfe750a2d089dce0",
+    "rule0_blob": "651165885680c13c0042b337d9e115d9319139df",
+    "fields_reader_build": "8932310b5ecc",
+    "deadline_proofs_v1_definition_md5": "ea57537db8fe483d3a68ca81e06dc4b8",
+    "deadline_batch_v1_definition_md5": "8473907cdcc65c032157f2702bdea986",
+    "rules_sha_v1_definition_md5": "6f7d91fc951d932c300eb3707b1f946c",
+    "reader_rule_check_v1_definition_md5": "6307184be3e46da4a215ecf6ad2f9747"
+  },
+  "live_deltas": [],
+  "review_deltas": [],
+  "ready_existing_reader_routes": [
+    {
+      "provider": {
+        "id": "ec5e44d4-33c9-4d0f-89b1-02fce066d591",
+        "name": "National Institute of Dramatic Art",
+        "type": "university_college",
+        "registration": "00756M",
+        "registration_evidence_id": "abd3b6da-c538-48e8-aeda-f5cec7b44a23",
+        "registration_evidence_sha256": "abf00680d64ff3f634e53e5c0f043342be5a6027c825642feb45c3865c0948ef"
+      },
+      "field": "deadline",
+      "job_id": "d6312e2f-ebd7-4906-be68-74834b4d190f",
+      "reader_build": "8932310b5ecc",
+      "manifest_settings_sha256": "ed849fb8a7fc86c812d220151e065c33e895139e3ec816901e70a30f4f8a37c6",
+      "result_settings_sha256": "8002979efe66fc09ad9ff23f9ef90a5d40e00c907602f1e4be2a208914a386c9",
+      "active_mapping": {
+        "version": 8,
+        "sha256": "5aa40279fc0660f76fe28e27cb97b5d98afd24b369f83eb1edf5a248b1d79650",
+        "qualified_reader_build": "ac3969b4bb6c",
+        "qualified_settings_sha256": "7743ce7ba52947df7869d02c6176b252c5f3e958e020a1ed7487b9af9869402d"
+      },
+      "active_rules_sha256": "09bdd6ebac8180145e841a37342a323a6553eb29abe8adec1b4c9d6e28c87b66",
+      "cases": [
+        {
+          "course_id": "551e81ca-c783-4d20-af5c-b0bc15cddd91",
+          "title": "Master of Fine Arts (Directing)",
+          "registration": "113112H",
+          "registration_evidence_id": "480c0356-3ed7-4933-a0a8-abdff0569eed",
+          "registration_evidence_sha256": "022074989379dd274c86ec396844c0220e603f15552e1f329f981ba2367bfe17",
+          "official_url": "https://www.nida.edu.au/study/postgraduate/mfa-directing/",
+          "intake_id": "b11f8873-6f6c-4c22-ab90-84b1e7b3d383",
+          "intake_label": "Semester 1",
+          "start_date": "2027-02-01",
+          "deadline": "2026-09-28",
+          "quote": "Applications close Monday 28 September 2026",
+          "evidence_id": "89d347c3-a0b5-456a-a4a8-f224cb280f89",
+          "evidence_sha256": "d5555bc007f7729701126cfe17bea1689f9479c2bc23b6d251ee0b773e5b86e7",
+          "reason": "ROW_VERIFIED"
+        },
+        {
+          "course_id": "2babfc06-3e73-4262-81b0-6dbf364b987a",
+          "title": "Bachelor of Fine Arts (Design for Performance)",
+          "registration": "083699F",
+          "registration_evidence_id": "abd3b6da-c538-48e8-aeda-f5cec7b44a23",
+          "registration_evidence_sha256": "abf00680d64ff3f634e53e5c0f043342be5a6027c825642feb45c3865c0948ef",
+          "official_url": "https://www.nida.edu.au/study/undergraduate/design-for-performance/",
+          "intake_id": "ca8678a2-86d3-4b14-81b2-85a6fa0da4f6",
+          "intake_label": "Semester 1",
+          "start_date": "2027-02-01",
+          "deadline": "2026-09-28",
+          "quote": "Applications close Monday 28 September 2026",
+          "evidence_id": "c1ce2874-3f14-4fd2-871a-70ec09641fbe",
+          "evidence_sha256": "4d0b9f1dfce8069d466ae277eae8f1b6d484329de90eb44e1de2f5b291b83021",
+          "reason": "ROW_VERIFIED"
+        },
+        {
+          "course_id": "afff5e2f-304c-4de9-bda1-7804d9a4ef18",
+          "title": "Master of Fine Arts (Dramatic Writing)",
+          "registration": "113111J",
+          "registration_evidence_id": "480c0356-3ed7-4933-a0a8-abdff0569eed",
+          "registration_evidence_sha256": "022074989379dd274c86ec396844c0220e603f15552e1f329f981ba2367bfe17",
+          "official_url": "https://www.nida.edu.au/study/postgraduate/mfa-dramatic-writing/",
+          "intake_id": "d5ba7ebb-b18a-49be-8eaa-fc3bf84b97ef",
+          "intake_label": "Semester 1",
+          "start_date": "2027-02-01",
+          "deadline": "2026-09-28",
+          "quote": "Applications close Monday 28 September 2026",
+          "evidence_id": "fda0d4db-d8b3-49b1-a819-a7746263005e",
+          "evidence_sha256": "252c7ee3bcc2e91539893e2d032e843c512be23c6c6700796612e902e49d8d1f",
+          "reason": "ROW_VERIFIED"
+        }
+      ],
+      "guardrails_per_case": {
+        "manual_locks": 0,
+        "open_locked_updates": 0,
+        "open_layer4_items": 0,
+        "same_job_deadline_receipts": 0,
+        "active_deadlines": 0
+      },
+      "decision": "READY_EXISTING_READER_ROUTE"
+    },
+    {
+      "provider": {
+        "id": "42ea5eb7-d243-4e4d-a780-22858a090377",
+        "name": "University of the Sunshine Coast",
+        "type": "university",
+        "registration": "01595D",
+        "registration_evidence_id": "abd3b6da-c538-48e8-aeda-f5cec7b44a23",
+        "registration_evidence_sha256": "abf00680d64ff3f634e53e5c0f043342be5a6027c825642feb45c3865c0948ef"
+      },
+      "field": "deadline",
+      "job_id": "52c51dbe-552c-4e53-96a9-132ca9f537ba",
+      "reader_build": "8932310b5ecc",
+      "manifest_settings_sha256": "97c7ff0859f120577554cc9b609ada5eb0710b6d61c413e3062f39e4b003df18",
+      "result_settings_sha256": "ce2cf11d2cdad17655f4564b720428c9ac791a513e4cec9b1c9ab8b4e3e59cfc",
+      "active_mapping": {
+        "version": 26,
+        "sha256": "86b2b5e2843aaf302a44bfb9dc4ec76c2a6f6441f99bc49e234f5eda74aab3bd",
+        "qualified_reader_build": "11945757b9bd",
+        "qualified_settings_sha256": "b42873b79028fe836a1990fb1b4a1a31a635cd9d3d9c30c99d4b88aa2db79dbe"
+      },
+      "active_rules_sha256": "aa0cd819fe20bce3144b6e1c6a8b7d9b46034fec96a4a3613dc5561fa67d097b",
+      "cases": [
+        {
+          "course_id": "d4a4a7f6-8d51-4f27-9e2e-ab6c471e58c6",
+          "title": "Bachelor of Behavioural Science (Psychology) (Honours)",
+          "registration": "110838E",
+          "registration_evidence_id": "abd3b6da-c538-48e8-aeda-f5cec7b44a23",
+          "registration_evidence_sha256": "abf00680d64ff3f634e53e5c0f043342be5a6027c825642feb45c3865c0948ef",
+          "official_url": "https://www.unisc.edu.au/study/courses-and-programs/bachelor-degrees-undergraduate-programs/bachelor-of-behavioural-science-psychology-honours",
+          "intake_id": "7240634f-19f2-4f62-8b7f-7a266e6d7300",
+          "intake_label": "March",
+          "start_date": "2027-03-08",
+          "deadline": "2026-09-14",
+          "quote": "Applications close 14 September 2026",
+          "evidence_id": "34c84953-ab11-4749-8044-232588bcd2cc",
+          "evidence_sha256": "945450500f7536f34ca32181f1cd1799653e737d1741a71ba9893502f50451b8",
+          "intake_evidence_id": "5e763036-f027-4ccf-9ba5-cc50a198db57",
+          "intake_evidence_sha256": "f2c09d3ed7f07651a65c79d0b008df7acd2f99a156474ee15a41635f9e184fec",
+          "reason": "ROW_VERIFIED"
+        }
+      ],
+      "guardrails_per_case": {
+        "manual_locks": 0,
+        "open_locked_updates": 0,
+        "open_layer4_items": 0,
+        "same_job_deadline_receipts": 0,
+        "active_deadlines": 0
+      },
+      "decision": "READY_EXISTING_READER_ROUTE"
+    }
+  ],
+  "no_delta_findings": [
+    {
+      "provider": "UNSW Sydney",
+      "provider_id": "22657140-1cb0-4fa7-91df-90518ea8b35b",
+      "field": "fees|intakes|English|deadlines",
+      "job_id": "48586dfb-47a5-4596-a135-7abfe255f887",
+      "reader_build": "8932310b5ecc",
+      "evidence_ids": ["11bf87ab-b3ac-49e0-bf14-e763634f970e", "b237cd73-4793-4287-88f2-260b2fce5a4d"],
+      "evidence_sha256": ["a195c28b52d5cb140c32ee25f572bd0adc4496f9c72df2e733e79ff86fbd0a6a", "83fd1121b6b841cbd290930597067f24bba2276105e274700845edd5208ab0e5"],
+      "decision": "NO_FIELD_PROOF",
+      "reason": "Fresh pages are international and CRICOS-bound, but the pinned reader returned no field value. Multiple unrelated years on the page are not field applicability proof."
+    },
+    {
+      "provider": "The University of Newcastle",
+      "provider_id": "1822b40a-8b13-44dc-8c37-106ae31bb447",
+      "field": "intakes",
+      "job_id": "b7b6331e-429d-4bbf-bd96-ee16baf0ee93",
+      "decision": "SKIP_ALREADY_RECEIPTED",
+      "reason": "The same-job 2027 intake batch has a passing receipt and readback; do not duplicate delivered input."
+    }
+  ],
+  "new_admissions": 0
+}
+
