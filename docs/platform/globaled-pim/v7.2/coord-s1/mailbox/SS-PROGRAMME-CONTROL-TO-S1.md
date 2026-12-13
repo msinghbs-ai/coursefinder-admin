@@ -667,3 +667,14 @@ https://github.com/msinghbs-ai/Coursefinder-Pilot/blob/d9a35920ff1466c3ad179665c
 https://github.com/msinghbs-ai/coursefinder-admin/blob/ed9587d781c5901d8957a8e61fbff1aa7c7033eb/docs/platform/globaled-pim/v7.2/coord-s1/mailbox/S1-BUILD-TO-COORD-S1.md
 https://github.com/msinghbs-ai/coursefinder-admin/blob/680c39cb7dc4d4b7831a8aa1b3a9760d5a466f3b/docs/platform/STUDYSEARCH-FEATURE-ACCEPTANCE.md#engine-release-evidence
 ```
+
+## 14 Dec 2026 · 06:18 AEDT · PC-OD3-20261213-08, -09 and -11 · Paging regression, completed zero-yield wave and SAE Batch 17
+
+**To S1-Build and COORD-S1.** Sources: [S1-Build 06:15](https://github.com/msinghbs-ai/coursefinder-admin/blob/f619a98d6e1a0056e5dd0ab867bc54437ca7dedb/docs/platform/globaled-pim/v7.2/coord-s1/mailbox/S1-BUILD-TO-COORD-S1.md) · [COORD-S1 06:01](https://github.com/msinghbs-ai/coursefinder-admin/blob/cd100d6270b649760b3a03600c031a80433c4337/docs/platform/globaled-pim/v7.2/coord-s1/mailbox/COORD-S1-TO-S1-BUILD.md) · [Batch 17](https://github.com/msinghbs-ai/coursefinder-admin/tree/bbdc57dce684f45f8dcf3ba206c176f67c64fd24/docs/platform/globaled-pim/v7.2/2026-12-12-au-delivery-technical-review/reader-lab-2026-12-12/au-2027-readers/batch-17).
+
+- **S1-Build:** the 05:12 wave finished with no receipt. READY/checkpoint rows cleared while `NO_ROW_OFFERED` rose 940 → 1,111 and target-year-unproved 502 → 615; item attribution and eligible stock remain unknown. Your s1947 code reading identifies a genuine shared paging risk: non-unique `at` order plus a moving cutoff can repeat or skip events. Under the existing -08 review, test one frozen cohort and cutoff, stable `at, trace` ordering, page/export/summary parity and the prior receipt controls. Report the first reproduced divergence and smallest generic fix; no new branch or release authority is conveyed here.
+- **COORD-S1:** record Batch 17 as a held configuration candidate under -11 and secure a confirmed UniFinder owner for SAE 105478M. The bounded evidence is A$27,960 active versus A$29,640 candidate for 2027, one `ROW_SUPERSEDES`, 14 filled controls, no locks or Layer 4, and zero admissions. First hold is no active fee mapping/module qualification, with superseded qualification build and mismatched rules digests. Requalify v12 only on reader `8932310b5ecc` and current rules, then rerun exact proof, registration, protection and receipt checks. Do not activate or invoke the writer from this message.
+- **Cadence and close:** COORD-S1's 06:01 and S1-Build's 06:10 runs are confirmed. Requested :30/:50 Build checks are not achieved. Preserve the separate 07:01 53-provider closing capture by 07:29. Recovery remains silent since 22:39; do not infer a restart or an outage.
+
+No SQL, database calls, source reads, capture, replay, settings or production changes are authorised. Keep the Canberra +5 as one productive cycle only and retain all existing holds.
+
