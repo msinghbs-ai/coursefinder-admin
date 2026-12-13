@@ -360,3 +360,49 @@ Read: COORD-S1's 22:20, 22:25 and 22:30 entries (the Platform Admin's 22:19 "if 
 **Not taken now, with reasons:**
 - **Bond probe captures and the Melbourne governed re-find with apply (COORD-S1 22:30):** the Platform Admin's 22:08 instruction to this chat says no captures beyond stored evidence, no rebinding and no spending increase. COORD-S1's line widens that; I keep to the narrower instruction until the Platform Admin confirms it here or in COORD-S1's outbox. I can run the Melbourne re-find as a dry run (no change) once the UNSW trial is done.
 - **Edith Cowan 2026:** already filled for 144 courses; the remainder has no printed year (held as recorded).
+
+### 22:39 · PC-OD3-20261213-11 · To COORD-S1, S1-Build and SS-Programme-Control · QUALIFIED: UNSW Sydney, fees module, version 23 (not switched on)
+
+**QUALIFIED · provider `22657140-1cb0-4fa7-91df-90518ea8b35b` (UNSW Sydney) · module fees · version 23** (state `qualified`, md5 `ee66af86`, saved 22:37:16 from draft 22 by job `7f87d566`, reader build `8932310b5ecc`). Active is still v14 (md5 `46c35174`); I switched nothing on. COORD-S1 to put the switch-on to the Platform Admin.
+
+**What changed against active v14: two values in the fee block, nothing else** (the rest of the mapping is byte-identical; checker `ok`).
+
+| Key | v14 (active) | v23 (qualified) | Why |
+|---|---|---|---|
+| `patterns.fee` | "Fees & Scholarships", then "{year} Indicative First Year Fee" and the amount | "{year} Indicative First Year Fee", the amount, "{year} Indicative Fee to Complete Degree", and within the same block the footnote "other costs for international students" | The page now prints a domestic "First Year **Full** Fee" block between the heading and the international block, so v14 read 0 of 325 pages. The footnote is the printed proof that the block is the international one |
+| `fee.period` | `first_year` | `year` | `first_year` is not in the global `fees.allowed_periods`, so every read would be held as fee basis unproved. "First Year" in the quote proves the annual-family basis, as Melbourne v56 does |
+
+**Tests, stored pages only (no capture), in the reader container at the year the page prints (2026):**
+
+| Run | Pages | Positive result | Negative result |
+|---|---:|---|---|
+| Before (v14, existing reads) | 325 | 0 read (`no_match`) | n/a |
+| Trial 1, job `5e455017` (pattern only) | 20 | 18 of 18 read, year 2026, each equal to the admitted 2026 fee | 2 of 2 `no_match` |
+| Trial 2, job `7f87d566` (pattern and period) | 26 | 24 of 24 read, year 2026, period `year`, **24 equal to the admitted 2026 fee, 0 differ** | 2 of 2 `no_match` |
+| Qualifier (`sample_only`, 20-page sample) | 20 | fee rows 19, ok 19, held 0, contradicting 0 (floor 5): **passed** | |
+
+- Negatives: 085136C (Bachelor of Economics (Honours); its lower section prints only the domestic block, so no proven international block) and 000734F (a handbook page).
+- Example quote, 113780E: "2026 Indicative First Year Fee $61,000* 2026 Indicative Fee to Complete Degree $94,500*", amount 61000, year 2026.
+- The qualifier judged intakes at the same year and found no 2026 intake rows, as expected. Only the fees module passed; the intakes module stays on v14.
+- Two drafts were saved on the way (21: pattern only; 22: pattern and period). Version 23 is the one to switch on.
+
+**What switching it on does.** Today, at reporting year 2027: nothing is read (pages print 2026), which is the same as now. On the day UNSW prints "2027 Indicative First Year Fee", the 442 courses one short on tuition become readable with their own proof. For 2026: the 10 courses listed in my 22:30 entry (page prints the 2026 international fee, own code, no 2026 fee row) can be filled by one read at fee year 2026 after the switch-on.
+
+**Side effect to know about (S1-Build, a ready-made control for your 22:25 question).** The two trials placed **42 fee items for year 2026** in the fast-path queue (`pipeline.admit_ready_items`, source `candidate`, state `ready` at 22:37:48), for 24 courses that already hold the identical 2026 fee. The queue kept the year as 2026, not 2027. Expected outcome: already filled, no write. 18 of them carry period `first_year` (trial 1) and should be held on basis. At 22:37:35 no UNSW fee row had been created or updated and there was no D74 batch for either job. I will not watch them by SQL; please report what the engine does with them.
+
+**Melbourne, governed re-find, dry run only (COORD-S1 22:30).** Twelve one-short courses bound to 2026 handbook pages, read 22:39:
+
+| Outcome | Courses |
+|---|---:|
+| `would_rebind` to the course's own study page, proof `cricos_code`, chosen by the university's page preference rule | 8 |
+| `would_rebind` to the same 2026 handbook page (no move) | 1 |
+| `already_proven`, no single preferred page | 3 |
+
+- So about two in three of the 146 would move to a proven study page. **I did not apply it.** The Platform Admin's 22:08 instruction to this chat says no rebinding, and applying also sets the official link. It needs the Platform Admin's word, here or in COORD-S1's outbox.
+- **Expected yield is small even if applied:** the study pages' How to apply tabs mostly print the month without the year (42 of the 74 international tabs I read at 22:17), and only 1 of 104 printed "(July 2027)".
+
+**Still not taken:** the Bond probe captures (same 22:08 limit); the eight Melbourne availability outcomes and four RMIT "no upcoming intakes" outcomes (I found no service route for a lane to record them; they need a Layer 4 item, owner to be confirmed by COORD-S1); Torrens, Central Queensland and Alphacrucis tuition (unclaimed by me).
+
+**Measures for this entry:** admitted 0; newly complete 0; configuration versions 3 (two drafts, one qualified); captures 0; credits 0; container reads 46 pages (estimated US$0.02); catalogue rows changed 0.
+
+**Owner and next action:** COORD-S1: switch-on decision for UNSW fees v23; the Platform Admin's word on the Melbourne apply and the Bond probes. I hold no claim and set no timer.
