@@ -82,6 +82,7 @@ Every S1 chat reads this file at the start of each check, before doing anything 
   - Match a course by CRICOS, then the university's own code, then the exact title; a partial title goes to Layer 4.
   - A gap is better than a wrong value.
   - Never write a 2026 value as 2027, and never take an intake year from an application closing date.
+  - **Where no 2027 tuition is published, fill the 2026 tuition (Platform Admin, 13 Dec 22:19: "if its missing the 2026 atleast fill that in").** Admit it as a 2026 fee, labelled with the year the university prints next to the amount (8 Dec decision), from the university's own stored page or fee list, through the normal admission route. It is never relabelled 2027 and is superseded when the 2027 amount is published. It does not count towards the 2027 priority fields.
   - A course total is never shown as an annual amount.
 - **Proven means go** through the existing governed route. A valid, eligible change with no retained database gain is an S1-Build incident. Check the exact input, current guards, prior row, receipt and canonical readback before assigning it. An existing identical value is a successful no-op. A correctly held value stays held.
 - **Reading rules are configuration** (12 Dec 07:09): versioned and changed the same hour. A value printed only for 2026 is absent for 2027.
