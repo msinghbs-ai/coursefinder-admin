@@ -1,0 +1,474 @@
+{
+  "assignment": "PC-OD3-20261213-11",
+  "classification": "Offline QA only. No deployable mapping, live state or release authority.",
+  "Bond": {
+    "record": "PC-OD3-20261213-11",
+    "owner": "S1-UniFinder-Recovery via COORD-S1",
+    "purpose": "Bond fee reader trial for independent qualification. Review evidence only.",
+    "asOf": "13 Dec 2026 AEDT",
+    "status": "HELD",
+    "deployable": false,
+    "versionCreated": false,
+    "liveWrites": 0,
+    "scope": "2027 international semester fee, AU Bond University. No annual conversion. No use of the total program cost as tuition. Separate 2026 evidence needs its own year and test.",
+    "basis": {
+      "uniFinder": "https://github.com/msinghbs-ai/coursefinder-admin/blob/564277dabfabc36f1ab38710fc3536e4e96a9a5a/docs/platform/globaled-pim/v7.2/coord-s1/mailbox/S1-UNIFINDER-RECOVERY-TO-COORD-S1.md",
+      "controlOrder": "https://github.com/msinghbs-ai/coursefinder-admin/blob/e85415c10c440a326f716f74090ac6d807c456ca/docs/platform/globaled-pim/v7.2/coord-s1/mailbox/COORD-S1-TO-S1-BUILD.md",
+      "reader": "https://github.com/msinghbs-ai/Coursefinder-Pilot/blob/c07b5b6d51dc0d3121a266543d77ee0a5b443c7a/supabase/functions/coverage-sweep/ondemand.ts",
+      "pageActions": "https://github.com/msinghbs-ai/Coursefinder-Pilot/blob/c07b5b6d51dc0d3121a266543d77ee0a5b443c7a/supabase/functions/ondemand-crawl/page.ts",
+      "caution": "S1-Build reports drift on page.ts. Recheck the active action validator. The test uses local ECMAScript matching, not the live reader."
+    },
+    "evidence": "UniFinder reported two stored 2027 examples below the five-positive minimum, plus six other-year controls. These UI observations are independent controls, not stored admission evidence. Never regard short hash labels alone as proof.",
+    "publicUiControls": [
+      {
+        "url": "https://bond.edu.au/program/bachelor-of-communication/fees",
+        "program": "HS-20013",
+        "storedRefPrefix": "636700ca",
+        "year": 2027,
+        "internationalSemester": 26200,
+        "internationalProgram": 157200,
+        "domesticSemester": 19240,
+        "domesticProgram": 115440,
+        "observed": "International to Domestic to International. Original selection restored. AUD indicative."
+      },
+      {
+        "url": "https://bond.edu.au/program/diploma-of-arts/fees",
+        "program": "CO-00021",
+        "storedRefPrefix": "4995f6f8",
+        "year": 2027,
+        "internationalSemester": 20200,
+        "internationalProgram": 40400,
+        "observed": "AUD indicative. International view only."
+      }
+    ],
+    "trial": {
+      "conditions": [
+        "Reuse COORD-S1's existing assignment. No extra jobs. Verify current provider, course, registration, exact fees tab URL, source ID, full evidence digest and view in one capture. Retain original evidence and quote.",
+        "Inspect whole captured fee panel and audience state together. Check a unique visible toggle target, selected International control, selected year and a single semester block explicitly associated with that audience. Hold if either block's audience can only be identified by order, another page or comparison against an amount.",
+        "If the selected year differs from 2027, hold this test. No year-option selector has been validated here. Do not trim to a winning substring, synthesise labels or remove a competing block. A menu choice alone proves neither year of amount nor audience.",
+        "The click sequence only illustrates the audience interaction when required. If already International verify directly. Recheck state after rendering. An element being present does not prove that it is active or visible. Require the existing view checks and compare the domestic negative before any promotion."
+      ],
+      "audienceActionsToValidate": [
+        {
+          "type": "click",
+          "selector": ".student-type-toggle button.uk-button"
+        },
+        {
+          "type": "wait",
+          "selector": ".student-type-toggle a[data-student-type-toggle='international']"
+        },
+        {
+          "type": "click",
+          "selector": ".student-type-toggle a[data-student-type-toggle='international']"
+        },
+        {
+          "type": "wait",
+          "selector": ".student-type-toggle a[data-student-type-toggle='international'][data-active]"
+        },
+        {
+          "type": "wait",
+          "selector": ".block-block-program-fees .program-fees"
+        }
+      ],
+      "yearDisplay": ".block-block-program-fees button.dropdown--task__button",
+      "amountPanel": ".block-block-program-fees .program-fees",
+      "matchScope": "Conservative fixture for an entire single labelled widget. Do not install this expression against a page or hand-assemble the text. Qualify against actual unaltered captures first. If the existing configuration cannot enforce a precondition, hold.",
+      "candidate": {
+        "fee": {
+          "period": "semester"
+        },
+        "patterns": {
+          "fee": "^I['’]m an International Student\\s+What year would you like to study\\?\\s+{year}\\s+Toggle Year menu\\s+{year}\\s+Semester Program Fee\\s+AUD\\s*\\$\\s*([1-9]\\d{0,2},\\d{3})\\s+Total Program Fee\\s+AUD\\s*\\$\\s*[1-9]\\d{0,2},\\d{3}\\s*$"
+        }
+      },
+      "qualification": "Require at least five genuine distinct positives, the six stored wrong-year negatives, mixed-order controls, negative domestic switches, correct identity, zero cross-credit, no regression and ordinary qualification. Stop if the view still prints mixed blocks. A successful match alone cannot be admitted."
+    },
+    "offlineTest": {
+      "input": "Synthetic single-line widget fixtures modelled on observed controls. Gate flags are simulated. No stored pages replayed.",
+      "defaultPreconditions": {
+        "identityVerified": true,
+        "sameCapture": true,
+        "selectedInternational": true,
+        "oneBlock": true,
+        "selectedYear": 2027,
+        "wholeWidget": true,
+        "samePanelProved": true
+      },
+      "method": "Substitute 2027 for {year}. Match case-insensitively. Capture group 1 with commas removed must be 1000 to 500000. Require every precondition to equal its default. Null means no candidate. Regex alone accepts some wrong examples.",
+      "passed": 22,
+      "positive": 2,
+      "negative": 20,
+      "unsafeWithoutGuards": 7,
+      "cases": [
+        {
+          "name": "Communication shaped control",
+          "text": "I'm an International Student What year would you like to study? 2027 Toggle Year menu 2027 Semester Program Fee AUD $ 26,200 Total Program Fee AUD $ 157,200",
+          "overrides": {},
+          "expected": 26200,
+          "regexOnly": 26200,
+          "actual": 26200,
+          "pass": true
+        },
+        {
+          "name": "Arts shaped control",
+          "text": "I'm an International Student What year would you like to study? 2027 Toggle Year menu 2027 Semester Program Fee AUD $ 20,200 Total Program Fee AUD $ 40,400",
+          "overrides": {},
+          "expected": 20200,
+          "regexOnly": 20200,
+          "actual": 20200,
+          "pass": true
+        },
+        {
+          "name": "Domestic control",
+          "text": "I'm a Domestic Student What year would you like to study? 2027 Toggle Year menu 2027 Semester Program Fee AUD $ 19,240 Total Program Fee AUD $ 115,440",
+          "overrides": {},
+          "expected": null,
+          "regexOnly": null,
+          "actual": null,
+          "pass": true
+        },
+        {
+          "name": "Mixed storage order",
+          "text": "I'm an International Student What year would you like to study? 2027 Toggle Year menu 2027 Semester Program Fee AUD $ 19,240 Total Program Fee AUD $ 115,440 Semester Program Fee AUD $ 26,200 Total Program Fee AUD $ 157,200",
+          "overrides": {},
+          "expected": null,
+          "regexOnly": null,
+          "actual": null,
+          "pass": true
+        },
+        {
+          "name": "Mixed reverse order",
+          "text": "I'm an International Student What year would you like to study? 2027 Toggle Year menu 2027 Semester Program Fee AUD $ 26,200 Total Program Fee AUD $ 157,200 Semester Program Fee AUD $ 19,240 Total Program Fee AUD $ 115,440",
+          "overrides": {},
+          "expected": null,
+          "regexOnly": null,
+          "actual": null,
+          "pass": true
+        },
+        {
+          "name": "2026",
+          "text": "I'm an International Student What year would you like to study? 2026 Toggle Year menu 2026 Semester Program Fee AUD $ 26,200 Total Program Fee AUD $ 157,200",
+          "overrides": {},
+          "expected": null,
+          "regexOnly": null,
+          "actual": null,
+          "pass": true
+        },
+        {
+          "name": "Two editions",
+          "text": "I'm an International Student What year would you like to study? 2026 Toggle Year menu 2027 Semester Program Fee AUD $ 26,200 Total Program Fee AUD $ 157,200",
+          "overrides": {},
+          "expected": null,
+          "regexOnly": null,
+          "actual": null,
+          "pass": true
+        },
+        {
+          "name": "No year",
+          "text": "I'm an International Student Semester Program Fee AUD $ 26,200 Total Program Fee AUD $ 157,200",
+          "overrides": {},
+          "expected": null,
+          "regexOnly": null,
+          "actual": null,
+          "pass": true
+        },
+        {
+          "name": "No audience",
+          "text": "What year would you like to study? 2027 Toggle Year menu 2027 Semester Program Fee AUD $ 26,200 Total Program Fee AUD $ 157,200",
+          "overrides": {},
+          "expected": null,
+          "regexOnly": null,
+          "actual": null,
+          "pass": true
+        },
+        {
+          "name": "Both audience controls",
+          "text": "I'm a Domestic Student I'm an International Student What year would you like to study? 2027 Toggle Year menu 2027 Semester Program Fee AUD $ 26,200 Total Program Fee AUD $ 157,200",
+          "overrides": {},
+          "expected": null,
+          "regexOnly": null,
+          "actual": null,
+          "pass": true
+        },
+        {
+          "name": "Unrendered",
+          "text": "Load the program fee widget",
+          "overrides": {},
+          "expected": null,
+          "regexOnly": null,
+          "actual": null,
+          "pass": true
+        },
+        {
+          "name": "Total only",
+          "text": "I'm an International Student What year would you like to study? 2027 Toggle Year menu 2027 Total Program Fee AUD $ 157,200",
+          "overrides": {},
+          "expected": null,
+          "regexOnly": null,
+          "actual": null,
+          "pass": true
+        },
+        {
+          "name": "Range",
+          "text": "I'm an International Student What year would you like to study? 2027 Toggle Year menu 2027 Semester Program Fee AUD $ 26,200 – $ 28,000 Total Program Fee AUD $ 157,200",
+          "overrides": {},
+          "expected": null,
+          "regexOnly": null,
+          "actual": null,
+          "pass": true
+        },
+        {
+          "name": "No AUD",
+          "text": "I'm an International Student What year would you like to study? 2027 Toggle Year menu 2027 Semester Program Fee USD $ 26,200 Total Program Fee AUD $ 157,200",
+          "overrides": {},
+          "expected": null,
+          "regexOnly": null,
+          "actual": null,
+          "pass": true
+        },
+        {
+          "name": "Mixed order 2026 and 2027",
+          "text": "I'm an International Student What year would you like to study? 2027 Toggle Year menu 2027 Semester Program Fee AUD $ 26,200 Total Program Fee AUD $ 157,200 What year would you like to study? 2026 Toggle Year menu 2026 Semester Program Fee AUD $ 19,240 Total Program Fee AUD $ 115,440",
+          "overrides": {},
+          "expected": null,
+          "regexOnly": null,
+          "actual": null,
+          "pass": true
+        },
+        {
+          "name": "No registration check",
+          "text": "I'm an International Student What year would you like to study? 2027 Toggle Year menu 2027 Semester Program Fee AUD $ 26,200 Total Program Fee AUD $ 157,200",
+          "overrides": {
+            "identityVerified": false
+          },
+          "expected": null,
+          "regexOnly": 26200,
+          "actual": null,
+          "pass": true
+        },
+        {
+          "name": "No matching capture",
+          "text": "I'm an International Student What year would you like to study? 2027 Toggle Year menu 2027 Semester Program Fee AUD $ 26,200 Total Program Fee AUD $ 157,200",
+          "overrides": {
+            "sameCapture": false
+          },
+          "expected": null,
+          "regexOnly": 26200,
+          "actual": null,
+          "pass": true
+        },
+        {
+          "name": "Active state unverified",
+          "text": "I'm an International Student What year would you like to study? 2027 Toggle Year menu 2027 Semester Program Fee AUD $ 26,200 Total Program Fee AUD $ 157,200",
+          "overrides": {
+            "selectedInternational": false
+          },
+          "expected": null,
+          "regexOnly": 26200,
+          "actual": null,
+          "pass": true
+        },
+        {
+          "name": "Second hidden semester block",
+          "text": "I'm an International Student What year would you like to study? 2027 Toggle Year menu 2027 Semester Program Fee AUD $ 26,200 Total Program Fee AUD $ 157,200",
+          "overrides": {
+            "oneBlock": false
+          },
+          "expected": null,
+          "regexOnly": 26200,
+          "actual": null,
+          "pass": true
+        },
+        {
+          "name": "2026 menu active",
+          "text": "I'm an International Student What year would you like to study? 2027 Toggle Year menu 2027 Semester Program Fee AUD $ 26,200 Total Program Fee AUD $ 157,200",
+          "overrides": {
+            "selectedYear": 2026
+          },
+          "expected": null,
+          "regexOnly": 26200,
+          "actual": null,
+          "pass": true
+        },
+        {
+          "name": "Isolated substring",
+          "text": "I'm an International Student What year would you like to study? 2027 Toggle Year menu 2027 Semester Program Fee AUD $ 26,200 Total Program Fee AUD $ 157,200",
+          "overrides": {
+            "wholeWidget": false
+          },
+          "expected": null,
+          "regexOnly": 26200,
+          "actual": null,
+          "pass": true
+        },
+        {
+          "name": "International label but sole block belongs to domestic view",
+          "text": "I'm an International Student What year would you like to study? 2027 Toggle Year menu 2027 Semester Program Fee AUD $ 19,240 Total Program Fee AUD $ 115,440",
+          "overrides": {
+            "samePanelProved": false
+          },
+          "expected": null,
+          "regexOnly": 19240,
+          "actual": null,
+          "pass": true
+        }
+      ]
+    }
+  },
+  "UWA": {
+    "owner": "S1-UniFinder-Recovery via COORD-S1",
+    "source": "https://github.com/msinghbs-ai/coursefinder-admin/blob/5472b5c5630929b1c4e05b681543a36a1def2898/docs/platform/globaled-pim/v7.2/coord-s1/mailbox/S1-UNIFINDER-RECOVERY-TO-COORD-S1.md",
+    "status": "HELD. As a control for the next suitable qualification only. No v17 or broad change to UWA course page matching.",
+    "firstFailure": "The live rule is handbook only. A separate study-page example exists for Doctor of Optometry 0101919. Six of the seven pages with this wording already have a start date according to UniFinder.",
+    "evidenceRefPrefix": "22a31c57",
+    "reference": "https://www.uwa.edu.au/study/courses/doctor-of-optometry",
+    "candidate": {
+      "kind": "named",
+      "re": "^INTAKE\\s+PERIOD\\s+(?<period>Semester)\\s+(?<num>1),\\s+(?<year>{year})\\s*$"
+    },
+    "controls": "Local ECMAScript test of a whole labelled field, using the 2027 Semester 1 calendar date reported by UniFinder. Recheck current calendar approval, date, course scope, exact registration, view, binding and original evidence hash. Do not paste a field-anchored expression into a whole-page rule. Test against stored pages first. No February inferred from a month or year alone. Keep other dates and semesters outside this narrow trial.",
+    "offlineTest": {
+      "cases": [
+        {
+          "source": "INTAKE PERIOD Semester 1, 2027",
+          "hold": null,
+          "expected": "2027-02-22",
+          "actual": "2027-02-22",
+          "pass": true
+        },
+        {
+          "source": "INTAKE PERIOD\nSemester 1, 2027",
+          "hold": null,
+          "expected": "2027-02-22",
+          "actual": "2027-02-22",
+          "pass": true
+        },
+        {
+          "source": "INTAKE PERIOD Semester 1",
+          "hold": null,
+          "expected": null,
+          "actual": null,
+          "pass": true
+        },
+        {
+          "source": "INTAKE PERIOD January 2027",
+          "hold": null,
+          "expected": null,
+          "actual": null,
+          "pass": true
+        },
+        {
+          "source": "INTAKE PERIOD Trimester 1, 2027",
+          "hold": null,
+          "expected": null,
+          "actual": null,
+          "pass": true
+        },
+        {
+          "source": "Not available in 2027",
+          "hold": null,
+          "expected": null,
+          "actual": null,
+          "pass": true
+        },
+        {
+          "source": "INTAKE PERIOD Semester 1, 2026",
+          "hold": null,
+          "expected": null,
+          "actual": null,
+          "pass": true
+        },
+        {
+          "source": "INTAKE PERIOD Semester 1, 2027 or Semester 2, 2027",
+          "hold": null,
+          "expected": null,
+          "actual": null,
+          "pass": true
+        },
+        {
+          "source": "INTAKE PERIOD Semester 1, 2027",
+          "hold": "ambiguous registration",
+          "expected": null,
+          "actual": null,
+          "pass": true
+        },
+        {
+          "source": "INTAKE PERIOD Semester 1, 2027",
+          "hold": "calendar scope unproved",
+          "expected": null,
+          "actual": null,
+          "pass": true
+        },
+        {
+          "source": "INTAKE PERIOD Semester 1, 2027",
+          "hold": "international view unproved",
+          "expected": null,
+          "actual": null,
+          "pass": true
+        }
+      ],
+      "passed": 11,
+      "positive": 2,
+      "negative": 9
+    }
+  },
+  "bulkTrace": {
+    "pilotPR": "https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2244",
+    "file": "https://github.com/msinghbs-ai/Coursefinder-Pilot/blob/f5497b88ed56466e722df8aceb75077bfce5406e/supabase/migrations/20261217030000_cf247_s1947_engine_admission_observability.sql",
+    "method": "Static comparison of the bulk trace val selection and gap predicates in s1947. Numbers are synthetic ordering values for two writes of the same table and row. Assume the picked outcome has a recorded projection. Exact lineage means a confirmed mapping from the requested write to its event. No live database reads, no assertion of production corruption.",
+    "reproduction": "Choose a bulk receipt for row R at t20. Add an outcome for a different write on R at t30 with a greater outcome id. The latest row-level observation is visible in the first trace. No earlier-receipt warning is raised. The validation text qualifies the row-level choice but the consumers event does not carry that qualification. A different event at the same timestamp also bypasses the earlier-time predicate.",
+    "expected": "Use exact, proven receipt-event lineage. Otherwise show validation and projections as unknown for the requested receipt. A row-level observation can be shown independently with its own identity. Do not equate IDs across receipt systems or treat a timestamp tie as proof. Test trace view, JSON and CSV. Never infer external HTTP success from a database projection.",
+    "cases": [
+      {
+        "name": "earlier",
+        "requestedTime": 20,
+        "chosenRowTime": 10,
+        "exactLineage": false,
+        "currentEarlierGap": true,
+        "currentAbsentGap": false,
+        "currentRowProjectionIfPopulated": true,
+        "shouldCreditThisReceipt": false
+      },
+      {
+        "name": "equal-time different receipt",
+        "requestedTime": 20,
+        "chosenRowTime": 20,
+        "exactLineage": false,
+        "currentEarlierGap": false,
+        "currentAbsentGap": false,
+        "currentRowProjectionIfPopulated": true,
+        "shouldCreditThisReceipt": false
+      },
+      {
+        "name": "later",
+        "requestedTime": 20,
+        "chosenRowTime": 30,
+        "exactLineage": false,
+        "currentEarlierGap": false,
+        "currentAbsentGap": false,
+        "currentRowProjectionIfPopulated": true,
+        "shouldCreditThisReceipt": false
+      },
+      {
+        "name": "absent",
+        "requestedTime": 20,
+        "chosenRowTime": null,
+        "exactLineage": false,
+        "currentEarlierGap": false,
+        "currentAbsentGap": true,
+        "currentRowProjectionIfPopulated": false,
+        "shouldCreditThisReceipt": false
+      },
+      {
+        "name": "exact",
+        "requestedTime": 20,
+        "chosenRowTime": 20,
+        "exactLineage": true,
+        "currentEarlierGap": false,
+        "currentAbsentGap": false,
+        "currentRowProjectionIfPopulated": true,
+        "shouldCreditThisReceipt": true
+      }
+    ]
+  }
+}
