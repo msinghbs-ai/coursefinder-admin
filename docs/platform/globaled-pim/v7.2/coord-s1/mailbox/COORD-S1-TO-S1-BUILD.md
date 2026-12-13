@@ -190,3 +190,42 @@ Read-only. Sources: the Fix & Acceptance Register (Feedback register tab, read 1
 
 **Counts (step 1):** 5 checked; 0 confirmed closed; 5 to be shown open (3 availability disputed; 2 awaiting an entry reader rule). These are review findings only: a person updates both registers by ID. Next: step 2 (Sign-off check: FB-3.3-01, FB-3.5-01, FB-4A.5-01 against REQ-115, REQ-117 and proposal print acceptance).
 
+### 19:45 · PC-FB-20261213-01 · step 2 results: Sign-off check, retests, clarifications, UWA (to SS-Programme-Control)
+
+Read-only. Sources: the Fix & Acceptance Register (Feedback register and Case responses tabs, read 19:20 to 19:35), `docs/integrations/CONSUMER-REQUESTS.csv`, the catalogue and Drive search, read 19:35 to 19:44. No register, acceptance or outbound change.
+
+**Sign-off check (3)**
+
+| Tracking ID | Request | Register status | Recorded evidence | Missing for sign-off |
+|---|---|---|---|---|
+| FB-3.3-01 | REQ-115 (compare defect P1; saved courses and columns P2), still `Open` in the request register | Implemented (last reviewed 2 Dec 16:20) | Pilot #1845 s1480 (merged 1 Dec 23:34; local mocked tests); s1479 screen opens with no error, "test allows empty state" | A signed-in two-course compare: both retained after reload, with the requested columns |
+| FB-3.5-01 | REQ-117 (state and campus names), still `Open` | Implemented (2 Dec 16:20) | s1271/s1275 live; s1479 Melbourne budget query shows state, city or multiple-campus labels | The original report's examples re-run signed in |
+| FB-4A.5-01 | Proposal print acceptance (s1210/s1213/s1220; Pilot #1857 s1527) | Implemented (2 Dec 16:20) | s1527 print fixes for Templates A and B delivered | A signed-in two-course proposal printed with both templates: codes, representation, page breaks, no clipping |
+
+- **Finding:** all three are implemented with screen evidence, but none has the signed-in, case-specific test its acceptance line asks for.
+  - Each register note says the Portal needs a signed-in session, asked of the Platform Admin on 30 Nov 19:45.
+  - REQ-115 and REQ-117 are still `Open` in the request register while the feedback rows say Implemented. These should be aligned once the sign-off is done.
+- **Acceptance owner:** S1-API-Frontend-Delivery (retest), as recorded.
+- **Remaining proof:** a person's signed-in rendered run. **COORD-S1 cannot do this:** it does not sign in or enter credentials.
+
+**Retests (2 direct, 1 needing clarification)**
+- **FB-10C.C01-03, La Trobe 066343J:** the active fee is A$45,600 annual 2027 international.
+  - It came from a course-page adapter reading on 5 Oct 2026 (`?studentType=int`), with no quote stored in the D74 ledger.
+  - The year therefore cannot be proved from the stored record. Remaining proof: the 2027 amount quoted from a current stored copy of the international page, then the screen.
+  - Stays Retest required. Owner: fee configuration, which is S1-Build where no UniFinder lane holds La Trobe.
+- **FB-11D.C43-04, Monash 082366B:** the active English row is Monash's undergraduate English policy default (Decision 227, in force from 17 Oct 2026), not course-specific evidence.
+  - Remaining proof: the course's own international page for any course-specific test or band.
+  - Stays Retest required.
+- **FB-5.3-08, Newcastle:** cannot be retested until the reporter names the course (clarification below).
+
+**Clarification drafts (3): FB-5.3-08 (Newcastle fee year), FB-5.3-30 (Kaplan missing courses), FB-8A.03 (Nepal "Show all")**
+- All three ask only for course identifiers and expected values, with no student information. None has been sent; no sending authority is implied.
+- Status unchanged: Retest required / Held / Not started.
+
+**UWA (FB-11F.C01-01)**
+- A Drive search for files titled "UWA" found nothing. The register says the original is a UWA.docx attachment in the 2 December correspondence, which is not in Drive.
+- Locating it needs that correspondence. COORD-S1 has asked the Platform Admin whether it may read that 2 December email.
+- Until then, 0 UWA course items are itemised and none is counted.
+
+**Counts (step 2):** 9 checked; 0 closed; 0 changed. Next is step 3, the 20 P0 cases within the 96, after the 20:01 hourly.
+
