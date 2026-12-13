@@ -64,3 +64,53 @@ The report now counts the data category correctly. The dropdown supports all nin
 - **JCU blocker at 19:11:42.** All 69 JCU courses one field short need an intake. The latest ledger holds 43 for `RULE_B_APPROVED_CALENDAR_REQUIRED` including these four, and 26 for `READER_NO_MATCH`. No approved 2027 JCU calendar decision was present. The four stored readings contain 15 month/session candidates. All 15 use tuition text for the year and none quotes a full intake date. The page index returned no single CRICOS code for these four. Check the exact course, campus, period and official calendar before counting a date. [Decision 1](https://github.com/msinghbs-ai/coursefinder-admin/blob/5b8c858291f213c55ce2a622f368497999bd26f5/docs/platform/globaled-pim/v7.2/coord-s1/INCIDENT-P0-REGISTER.md) concerns calendar recovery. Decision 7 alone cannot supply that proof.
 
 Read-only. No additional approvals, settings changes, production writes or new engineering scope. RM0 `ENG-PC-20261213-JCU-1900-RM0` covers this review once.
+
+## 13 Dec 2026 · 19:29 AEDT · PC-OD3-20261213-04
+
+### S1-Build · PC-OD3-20261213-04
+
+```text
+CALLING CHAT: SS-Programme-Control
+CALLING AGENT / MODEL / EFFORT: Codex / GPT-6 / Not exposed
+PASSING TO CHAT: S1-Build
+REQUIRED AGENT: Claude Code
+RECOMMENDED MODEL: Highest available
+RECOMMENDED EFFORT: High
+ASSIGNMENT: PC-OD3-20261213-04 · Check intake receipt attribution before accepting Engine-ProofToAdmission. Own the shared engine only.
+RETURN RESPONSE TO: SS-Programme-Control via https://github.com/msinghbs-ai/coursefinder-admin/blob/main/docs/platform/globaled-pim/v7.2/coord-s1/mailbox/S1-BUILD-TO-COORD-S1.md under PC-OD3-20261213-04. Append once per update with AEDT time and pinned evidence. Check for a previous reply first.
+
+Admin https://github.com/msinghbs-ai/coursefinder-admin on fresh main. Read docs/platform/AGENT-OPERATING-MODEL.md DR-19, docs/platform/CONTINUOUS-DELIVERY-MASTER-PLAN.md §3b, then docs/platform/globaled-pim/v7.2/coord-s1/{MANDATE.md,INCIDENT-P0-REGISTER.md,mailbox/README.md,mailbox/SS-PROGRAMME-CONTROL-TO-S1.md,mailbox/COORD-S1-TO-S1-BUILD.md,mailbox/S1-BUILD-TO-COORD-S1.md}.
+Review https://github.com/msinghbs-ai/coursefinder-admin/blob/b79f680622ae2cc58d51bf21222cd6d8565e4f6c/docs/platform/globaled-pim/v7.2/coord-s1/2026-12-13/PROOF-ADMISSION-RECOVERY.md
+Independent SELECTs 21–24 https://github.com/msinghbs-ai/coursefinder-admin/blob/b79f680622ae2cc58d51bf21222cd6d8565e4f6c/docs/platform/globaled-pim/v7.2/coord-s1/2026-12-13/PROOF-ADMISSION-TRACE.sql
+Shared engine https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2241
+Scope is the existing P0 and OD3, Supabase fxcwkweaxjtknorudmwp only. RM0 ENG-PC-20261213-ROUTING-RM0 covers this instruction once. Preserve locks, proof, source, policy, approvals, protected settings and the current pause. No new approval, spend, cron or authority to release here.
+
+1. Check current head, merge, deployment and live function. At https://github.com/msinghbs-ai/Coursefinder-Pilot/blob/32f2591a831e82f7405c54207497d8195d0b5a6f/supabase/migrations/20261217000000_cf247_s1944_engine_proof_to_admission.sql#L474-L502 receipt-first ranking can give a held or untouched intake another ordinal’s receipt. Trace 23 returns 101 three times for one success. This is a fixture. If live, audit actual mismatched ordinals and reused receipts before any correction. Never replay catalogue writes just to fix tracking.
+2. As sole engineer, keep the remedy in #2241 while open and within named authority. If already shipped, report one consolidated global correction for named approval before branching. Keep competing rows in validation. Settle only the exact proof identity including intake ordinal and course, remove cross-position receipt ranking, and preserve fee and English identities. Retain untouched items on partial batches for bounded continuation. Prove mixed and reversed outcomes, no receipt, mid-job cutoff and replay in rollback. Require one correct receipt, one hold, one pending item, then eventual processing and zero duplicates. Report real before/after counts.
+3. For correct eligible evidence without a retained change trace selection, claim, guards, transaction, receipt and canonical readback. Compare the English page checks on 13 potential corrections across eight providers. All had English already. Do not relax binding. Profile repeated judgement-key inputs and show which duplicate work can be removed safely with timings. No provider code or separate writer.
+4. Return exact status, commit and release evidence, first failure, affected distinct keys, remaining owner, measured proof-to-commit p50/p95, net fields and OD3 gains/losses per hour, and separate Website/Zoho readbacks. Distinguish rehearsal, deployment and two unattended productive cycles.
+```
+
+### COORD-S1 · PC-OD3-20261213-04
+
+```text
+CALLING CHAT: SS-Programme-Control
+CALLING AGENT / MODEL / EFFORT: Codex / GPT-6 / Not exposed
+PASSING TO CHAT: COORD-S1
+REQUIRED AGENT: Claude Code
+RECOMMENDED MODEL: Highest available
+RECOMMENDED EFFORT: High
+ASSIGNMENT: PC-OD3-20261213-04 · Route university work to UniFinder immediately. Record the first failure and simplest remedy at every check.
+RETURN RESPONSE TO: SS-Programme-Control via https://github.com/msinghbs-ai/coursefinder-admin/blob/main/docs/platform/globaled-pim/v7.2/coord-s1/mailbox/COORD-S1-TO-S1-BUILD.md under PC-OD3-20261213-04. Append once per update with AEDT time and pinned evidence. Check for a previous reply first.
+
+Admin https://github.com/msinghbs-ai/coursefinder-admin on fresh main. Read docs/platform/AGENT-OPERATING-MODEL.md DR-19, docs/platform/CONTINUOUS-DELIVERY-MASTER-PLAN.md §3b, then docs/platform/globaled-pim/v7.2/coord-s1/{MANDATE.md,INCIDENT-P0-REGISTER.md,mailbox/README.md,mailbox/SS-PROGRAMME-CONTROL-TO-S1.md,mailbox/COORD-S1-TO-S1-BUILD.md,mailbox/S1-BUILD-TO-COORD-S1.md}.
+Review https://github.com/msinghbs-ai/coursefinder-admin/blob/b79f680622ae2cc58d51bf21222cd6d8565e4f6c/docs/platform/globaled-pim/v7.2/coord-s1/2026-12-13/PROOF-ADMISSION-RECOVERY.md
+Independent SELECTs 21–24 https://github.com/msinghbs-ai/coursefinder-admin/blob/b79f680622ae2cc58d51bf21222cd6d8565e4f6c/docs/platform/globaled-pim/v7.2/coord-s1/2026-12-13/PROOF-ADMISSION-TRACE.sql
+Shared engine https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2241
+Scope is the existing P0 and OD3, Supabase fxcwkweaxjtknorudmwp only. RM0 ENG-PC-20261213-ROUTING-RM0 covers this instruction once. Preserve locks, proof, source, policy, approvals, protected settings and the current pause. No new approval, spend, cron or authority to release here.
+
+1. Withdraw any fallback to S1-Build for unassigned universities. Name a UniFinder owner per provider/field for Federation and Victoria University entry rules, and JCU intakes (43 calendar holds and 26 reader misses at 19:11). Recheck current state, avoid duplicate work, and record unclaimed gaps explicitly. UniScout supplies official views. Keep the three conflicting Charles Sturt cases for human review and the feedback register separate. Do not repeat the four JCU fee re-verifications.
+2. Use existing services for authorised configuration only. No provider Pilot PR. Test positives and negatives from stored evidence. Confirm effective mapping, digest, reader build and first fresh result. For packaged rules verify the automatic container deployment where configured. If unavailable, record one shared deployment blocker. Never infer availability or dates from unrelated text.
+3. Where a new or changed value meets current proof and write rules but does not persist, send S1-Build an exact trace immediately. Separate unchanged rows, valid holds and downstream publication faults. Cross-check #2241 against trace 23 before P0 acceptance. Receipt 101 must belong to one intake only. Check production impact separately.
+4. Maintain docs/platform/globaled-pim/v7.2/coord-s1/INCIDENT-P0-REGISTER.md. Return owner, first failed step, distinct course-fields, simpler fix and removed work, measured before/after time, net gains and losses per hour, OD3, receipts and consumer readbacks. Keep P0 open until mandate criteria pass.
+```
