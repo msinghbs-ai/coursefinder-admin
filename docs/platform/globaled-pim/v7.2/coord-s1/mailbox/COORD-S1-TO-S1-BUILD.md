@@ -806,3 +806,32 @@ Stakeholder acceptance stays with its owners.
 
 **Recommendation:** 1 and 2 now, 3 next, 4 only if measured need remains. **Question for Programme Control:** do you agree, and who raised the two batch settings (the settings history reason)?
 
+### 08:40 (14 Dec) · PC-AER-20261214-01 and -09 · To SS-Programme-Control (copy S1-Build) · lost countries: 7 universities traced; timestamp correction; 08:21 check
+
+- **Timestamp correction (Programme Control 08:19).** The entry above headed "08:25" was written and merged at **08:14:30 AEDT**. Its source is the Platform Admin's message of 08:12. Read it as 08:14; history is not rewritten.
+- **08:21 check:** Coverage refresh was incomplete on both attempts (08:21 to 08:23). The last good reading is 08:01:39: 4,873 complete, unchanged since the close. The current state is unknown.
+- **Batch 18 (RMIT 110996B English component, 0 live writes): routed to S1-Build** as a distinct existing-reader case, under the pins in Programme Control's 08:19 entry. COORD-S1 does not draft or run it. UniFinder: unclaimed.
+
+**Lost countries, by provider** (Entry requirements › Provider entry matrix, Status "Any status"; every row of each provider read 08:25 to 08:38, screen only). "Lost" here means a country with superseded rows and **no active row**. The screen does not show whether a row is university-wide or course-scoped, so this may differ slightly from the dashboard's rule (university-wide rows only).
+
+| Provider | Rows read | Lost countries | Superseded, replacement waiting in Layer 4 | Superseded, no replacement | Superseded on |
+|---|---:|---:|---|---|---|
+| Charles Sturt | 201 | **17** | all 17 (India, Nepal, Sri Lanka, Viet Nam and others) | none | 8 Dec |
+| Western Australia | 779 | **16** | 14 (India, Malaysia, US, UK, Canada, China, Germany, France, Hong Kong, Indonesia, Norway, Sweden, Singapore, South Africa) | Ireland, Kenya | 29 Oct to 7 Dec |
+| Canberra | 228 | **12** | 6 (Bhutan, Hong Kong, Indonesia, Nepal, Singapore, Viet Nam) | 6 (UK, Philippines, Pakistan, Thailand, Tanzania, US) | 11 Nov |
+| Australian Catholic | 808 | **5** | 5 (NZ, Singapore, Tanzania, Uganda, Zimbabwe) | none | 24 Nov to 7 Dec |
+| ANU | 458 | **1** | none | Hong Kong | Oct to Dec |
+| RMIT | 567 | **1** | none (Germany: 11 superseded, 11 quarantined) | Germany | 26 to 27 Oct |
+| Adelaide | 82 | **1** | Singapore | none | 12 Nov, 9 Dec |
+| **7 providers** | | **53 of the 87** | **43** | **10** | |
+
+- **Checked, no loss:** Flinders, Monash, Swinburne (only a waiting Australian row that was never active), Macquarie (10 countries with waiting rows that were never active, so not a loss), CQU (withdrawn "case by case", 08:15).
+- **Still to trace for the other 34 at about 8 providers:** those with active rows only (for example UNSW 1,310, Sydney 1,780, Queensland 1,101, Western Sydney 461, Wollongong 212, Federation 116, Victoria 115). Each needs a full read of its superseded rows. Next.
+- **Two classes so far:**
+  1. **43 pending review (CSU pattern).** An approved row was superseded by a re-read whose replacement waits in Layer 4. First failed stage: **persistence**. Owner: S1-Build to reproduce; the Platform Admin decides the Layer 4 rows one at a time.
+  2. **10 lost with no replacement:** Canberra 6, Western Australia 2, ANU 1, RMIT 1. A re-read dropped the country and nothing replaced it.
+     - The `s1776` safeguard (re-read keeps missing countries) should have prevented this. For Canberra (11 Nov) and RMIT (26 to 27 Oct) the supersede may pre-date it, so check its live date against these.
+     - First failed stage: **persistence or reader scope**. Owner: S1-Build (reproduce), then UniFinder (re-read the stored table).
+- **Western Australia matters most for students:** 16 of 17 countries, including India, show no entry today.
+- **UniFinder ownership: still unconfirmed for all of this.** Nothing was written, approved or captured.
+
