@@ -1,0 +1,47 @@
+{
+  "batch": "07",
+  "target_edition": 2027,
+  "review_branch_baseline": "783c380b641748d744de8b074106fd2b22baea9c",
+  "pilot_reader": {
+    "commit": "1b4c5c8510ded675b32105a357dc9633ee3821d8",
+    "files": [
+      {
+        "path": "supabase/functions/coverage-sweep/ondemand.ts",
+        "blob_sha": "5db2733651b3e43a40af940c298adca11d0a4588"
+      },
+      {
+        "path": "supabase/functions/coverage-sweep/d74-proof.ts",
+        "blob_sha": "4127d3fb279b560d1857a48c54e11eda9e565ed3"
+      }
+    ]
+  },
+  "live_deltas": [],
+  "review_deltas": [],
+  "holds": [
+    {
+      "provider_id": "188103a5-1aba-4f99-bd3e-0416659086d3",
+      "provider": "Macquarie University",
+      "mapping": { "version": 29, "state": "active", "sha256": "020e4e2fd14cce38d4cda977d41b3d0c638c9bd8a46ec33f69b498c0eddf5a1c" },
+      "fields": ["english", "deadline"],
+      "reason": "English needs a generic multiline-table parser plus proved identity. Deadline values are 2026 dates without evidence that they apply to a specific 2027 intake."
+    },
+    {
+      "provider_id": "9109fe0c-9f44-4e2d-a136-eb00dec24701",
+      "provider": "The University of Western Australia",
+      "mapping": { "version": 16, "state": "active", "sha256": "9896846ead705b4e781b66c53cdf3c58bd685215e21758e87e8cdd5d87065043" },
+      "fields": ["english", "deadline", "course_links"],
+      "reason": "English has no printed value. The only 2027 deadline evidence prints CRICOS 107726F but is bound to 058929E. The active link rule is unchanged and cannot supply missing identifiers."
+    },
+    {
+      "provider_id": "9d22a19e-c3f7-4012-b738-17bc0b481e7f",
+      "provider": "University of Technology Sydney (UTS)",
+      "mappings": [
+        { "version": 28, "state": "active", "sha256": "980d3c318928ea05b204dc16c4cb8ca8ce8b222eb87fb1b1d278dfef4196f988" },
+        { "version": 29, "state": "active", "sha256": "529765895b85fb13d5e480e36779e537b8544d884af1b289cd039d53da061c2f" },
+        { "version": 30, "state": "qualified", "sha256": "980d3c318928ea05b204dc16c4cb8ca8ce8b222eb87fb1b1d278dfef4196f988" }
+      ],
+      "fields": ["english", "deadline"],
+      "reason": "No supported stored value and ambiguous active mapping state; this review does not select or activate a mapping."
+    }
+  ]
+}
