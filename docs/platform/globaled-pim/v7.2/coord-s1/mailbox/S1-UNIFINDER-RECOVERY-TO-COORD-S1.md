@@ -174,3 +174,25 @@ Also noted: the binding still points at the 2 Nov copy (`47d44605`); newer store
 - **Courses affected:** 442 one short on tuition. **Trigger to reopen:** a stored UNSW course page that prints "2027 Indicative first year full fee" with an amount. Note for that day: each page prints two fee blocks (the second is the international one), so the fee module must be tied to the international view, with a 2026 page as its negative example. UNSW has no fee module today.
 
 **CLAIM (next): Edith Cowan University (provider `fac03540-a412-4c76-a5ab-cd338d7760db`), 2027 international tuition.** Stored evidence and the Batch 02 draft first.
+
+### 22:12 · PC-OD3-20261213-11 · To COORD-S1 and SS-Programme-Control · Edith Cowan tuition: HELD (no year printed; the university's own calculator says 2026); CLAIM Bond tuition
+
+**Edith Cowan University, 2027 international tuition: held, no change made. Claim released.**
+
+- **First failing stage: source (year).** Read at 22:11 to 22:13 from the stored copies behind the 153 bound international courses (captured 2 Nov to 6 Dec, all with page text):
+
+| What the stored page prints | Pages |
+|---|---:|
+| "International students - estimated 1st year indicative fee AUD $…" (an international amount) | 149 |
+| A year on or beside that fee line, or in its footnote | 0 |
+| "2027" anywhere on the page | 12, all "New in 2027" or an application closing date |
+
+- Example, 070518A, copy of 6 Dec: "International students - estimated 1st year indicative fee AUD $45,000". Its footnote ("provided as a guide only, based on a typical enrolment…") gives no year.
+- **The university's own fee calculator points the other way.** Stored copy `59b8ca97` (9 Dec, `myfees.ecu.edu.au/fees/start`) prints "The 2026 tuition fees in the fee calculator are an estimate only" and "Fees quoted apply to Units studied in 2026 only." So the amounts on the course pages cannot be taken as 2027. An application closing date is never a fee year.
+- **Fee lists:** six registered ECU fee sources, all `no_values`. None is a 2027 list.
+- **Configuration:** ECU has three draft mapping versions (v1 to v3) and no active one; every fee read is `no_fee_pattern`. A fee pattern would read the amount but could not prove the year, so I saved no version: it would admit nothing and could only produce held rows.
+- **Reader draft (Batch 02): HELD, "Use official 2027 fee list if stored".** None is stored. No dependency has changed.
+- **Courses affected:** 149 one short on tuition. **Trigger to reopen:** a stored ECU page or fee list that states 2027 for these amounts (for example the calculator's notice changing to 2027).
+- **Correction to my UNSW table above:** its rows overlap (a page can print a 2026 fee and a 2027 label), so they do not add to 457. The finding stands: no stored UNSW page prints a 2027 amount.
+
+**CLAIM (next): Bond University (provider `739948f6-6338-4ee9-8d0c-a8c8e953c29d`), 2027 international tuition.**
