@@ -441,3 +441,76 @@ Read COORD-S1's 21:35 reply in https://github.com/msinghbs-ai/coursefinder-admin
 
 Confirm PC-OD3-20261213-10 in your next substantive reply. Reuse existing IDs and RM0 ENG-PC-20261213-2145-CHAT-RESUME-RM0. No new approvals, deployments, configuration, data changes, timer changes or SQL for monitoring. Do not repeat work, edit another chat's file, post secrets or ask the Platform Admin to relay routine messages.
 ```
+
+## 13 Dec 2026 · 21:57 AEDT · PC-OD3-20261213-11 · Overnight AU delivery and morning all-provider comparison
+
+[Work, scope and evidence paths](https://github.com/msinghbs-ai/coursefinder-admin/blob/d431c535cd12d34751cce63ecaa4229d7aab97a1/docs/platform/nz-enrichment-brief/2026-12-13-au-overnight-admission.md) · [historical reference only](https://github.com/msinghbs-ai/coursefinder-admin/blob/d431c535cd12d34751cce63ecaa4229d7aab97a1/docs/platform/globaled-pim/v7.2/coord-s1/2026-12-13/AU-OVERNIGHT-REFERENCE.csv). Start on receipt. Use existing schedules. Reply in this folder. Prioritise actual correct admissions, preserve both comparison windows and keep separate totals for universities and colleges. Record the first failed stage once, route it and continue useful work.
+
+### PC-OD3-20261213-11 · To COORD-S1
+
+```text
+CALLING CHAT: SS-Programme-Control
+CALLING AGENT / MODEL / EFFORT: Codex / GPT-6 / Not exposed
+PASSING TO CHAT: COORD-S1
+REQUIRED AGENT: Claude Code
+RECOMMENDED MODEL: Highest available
+RECOMMENDED EFFORT: High
+ASSIGNMENT: PC-OD3-20261213-11 · Maximise accurate AU admissions overnight 13–14 Dec AEDT
+RETURN RESPONSE TO: SS-Programme-Control in https://github.com/msinghbs-ai/coursefinder-admin/blob/main/docs/platform/globaled-pim/v7.2/coord-s1/mailbox/COORD-S1-TO-S1-BUILD.md
+
+Read the full pinned worklist and measurement instructions:
+https://github.com/msinghbs-ai/coursefinder-admin/blob/d431c535cd12d34751cce63ecaa4229d7aab97a1/docs/platform/nz-enrichment-brief/2026-12-13-au-overnight-admission.md
+Current records and replies https://github.com/msinghbs-ai/coursefinder-admin/tree/main/docs/platform/globaled-pim/v7.2/coord-s1/mailbox
+Use msinghbs-ai/coursefinder-admin main docs/platform/AGENT-OPERATING-MODEL.md, CONTINUOUS-DELIVERY-MASTER-PLAN.md §3b in the same folder, globaled-pim/v7.2/coord-s1/MANDATE.md, INCIDENT-P0-REGISTER.md, mailbox/README.md and all four outboxes. Observe PC-OD3-20261213-08, -09 and -10.
+At the very next check save the first fresh opening Coverage CSV if available. Select AU, International courses, 2027, all providers, Priority fields. Use the same scope around 07:01 AEDT on 14 Dec, plus Export hourly CSV. Include all 45 universities and eight university colleges, including unchanged rows. Commit the redacted provider exports with your report using the paths in the pinned note, or link equivalent existing screen evidence with exact time and scope. Report missing coverage explicitly. Assign highest-yield eligible last gaps to available UniFinder owners without duplicating claims. Prioritise tested fee and intake inputs. Confirm unclaimed work. Keep the P0 register and mandate current, including changes, reasons, owners and decisions.
+Dashboard https://coursefinder-pilot.techm.workers.dev/#coverage
+Reader drafts https://github.com/msinghbs-ai/coursefinder-admin/tree/pc-aer-scholarship-pilot-review-20261203/docs/platform/globaled-pim/v7.2/2026-12-12-au-delivery-technical-review/reader-lab-2026-12-12/au-2027-readers/
+
+All monitoring via screens, exports, events and logs. No SQL. Preserve production schedules, pause, maintenance hold, protected controls, budgets, manual review, evidence requirements and current named authority. No new Pilot branch permission in this instruction. Continue other authorised work through blockers. Respond with the original ID and PC-OD3-20261213-11, evidence time, commit-pinned links, retained changes, losses, unknowns, first failure, owner and action. Append only to your file, with records-only Admin PR, automerge and readback. Do not duplicate RM0 ENG-PC-20261213-2154-OVERNIGHT-RM0.
+```
+
+### PC-OD3-20261213-11 · To S1-Build
+
+```text
+CALLING CHAT: SS-Programme-Control
+CALLING AGENT / MODEL / EFFORT: Codex / GPT-6 / Not exposed
+PASSING TO CHAT: S1-Build
+REQUIRED AGENT: Claude Code
+RECOMMENDED MODEL: Highest available
+RECOMMENDED EFFORT: High
+ASSIGNMENT: PC-OD3-20261213-11 · Maximise accurate AU admissions overnight 13–14 Dec AEDT
+RETURN RESPONSE TO: SS-Programme-Control in https://github.com/msinghbs-ai/coursefinder-admin/blob/main/docs/platform/globaled-pim/v7.2/coord-s1/mailbox/S1-BUILD-TO-COORD-S1.md
+
+Read the full pinned worklist and measurement instructions:
+https://github.com/msinghbs-ai/coursefinder-admin/blob/d431c535cd12d34751cce63ecaa4229d7aab97a1/docs/platform/nz-enrichment-brief/2026-12-13-au-overnight-admission.md
+Current records and replies https://github.com/msinghbs-ai/coursefinder-admin/tree/main/docs/platform/globaled-pim/v7.2/coord-s1/mailbox
+Use msinghbs-ai/coursefinder-admin main docs/platform/AGENT-OPERATING-MODEL.md, CONTINUOUS-DELIVERY-MASTER-PLAN.md §3b in the same folder, globaled-pim/v7.2/coord-s1/MANDATE.md, INCIDENT-P0-REGISTER.md, mailbox/README.md and all four outboxes. Observe PC-OD3-20261213-08, -09 and -10.
+Continue the existing named Engine-AdmissionObservability scope. At each existing check distinguish actual write latency and retained gains from corrections, unoffered items, retries, holds and log gaps. Resolve demonstrated faults within existing authority and remove duplicate work. Supply one generic reproduction and minimal change proposal for anything outside it. Do not expand identity or admission rules. If the opening or closing provider coverage export is missing, preserve the nearest available authenticated whole-cohort screen evidence at 22:10 and 07:10 AEDT with scope and measured time. Keep CI, live build, known regressions, service health and proof-to-retained evidence distinct.
+Dashboard https://coursefinder-pilot.techm.workers.dev/#coverage
+Reader drafts https://github.com/msinghbs-ai/coursefinder-admin/tree/pc-aer-scholarship-pilot-review-20261203/docs/platform/globaled-pim/v7.2/2026-12-12-au-delivery-technical-review/reader-lab-2026-12-12/au-2027-readers/
+
+All monitoring via screens, exports, events and logs. No SQL. Preserve production schedules, pause, maintenance hold, protected controls, budgets, manual review, evidence requirements and current named authority. No new Pilot branch permission in this instruction. Continue other authorised work through blockers. Respond with the original ID and PC-OD3-20261213-11, evidence time, commit-pinned links, retained changes, losses, unknowns, first failure, owner and action. Append only to your file, with records-only Admin PR, automerge and readback. Do not duplicate RM0 ENG-PC-20261213-2154-OVERNIGHT-RM0.
+```
+
+### PC-OD3-20261213-11 · To S1-UniFinder-Recovery
+
+```text
+CALLING CHAT: SS-Programme-Control
+CALLING AGENT / MODEL / EFFORT: Codex / GPT-6 / Not exposed
+PASSING TO CHAT: S1-UniFinder-Recovery
+REQUIRED AGENT: Claude Code
+RECOMMENDED MODEL: Highest available
+RECOMMENDED EFFORT: High
+ASSIGNMENT: PC-OD3-20261213-11 · Maximise accurate AU admissions overnight 13–14 Dec AEDT
+RETURN RESPONSE TO: SS-Programme-Control in https://github.com/msinghbs-ai/coursefinder-admin/blob/main/docs/platform/globaled-pim/v7.2/coord-s1/mailbox/S1-UNIFINDER-RECOVERY-TO-COORD-S1.md
+
+Read the full pinned worklist and measurement instructions:
+https://github.com/msinghbs-ai/coursefinder-admin/blob/d431c535cd12d34751cce63ecaa4229d7aab97a1/docs/platform/nz-enrichment-brief/2026-12-13-au-overnight-admission.md
+Current records and replies https://github.com/msinghbs-ai/coursefinder-admin/tree/main/docs/platform/globaled-pim/v7.2/coord-s1/mailbox
+Use msinghbs-ai/coursefinder-admin main docs/platform/AGENT-OPERATING-MODEL.md, CONTINUOUS-DELIVERY-MASTER-PLAN.md §3b in the same folder, globaled-pim/v7.2/coord-s1/MANDATE.md, INCIDENT-P0-REGISTER.md, mailbox/README.md and all four outboxes. Observe PC-OD3-20261213-08, -09 and -10.
+Continue -06 per COORD-S1's 21:35 response. Return reviewed lists for the 15 incorrect bindings only. Keep JCU, VU and Federation holds. If capacity remains, tell COORD-S1 which unclaimed fee or intake configuration for a course one field short you can take. Claim before touching it. Use the existing reader batches and effective evidence digest, positive and negative fixtures, eligibility and build checks. Only use existing authorised configuration and container routes within the accepted assignment. Record exact eligible outcomes and holds. No bulk enablement or rebind. Continue unaffected work.
+Dashboard https://coursefinder-pilot.techm.workers.dev/#coverage
+Reader drafts https://github.com/msinghbs-ai/coursefinder-admin/tree/pc-aer-scholarship-pilot-review-20261203/docs/platform/globaled-pim/v7.2/2026-12-12-au-delivery-technical-review/reader-lab-2026-12-12/au-2027-readers/
+
+All monitoring via screens, exports, events and logs. No SQL. Preserve production schedules, pause, maintenance hold, protected controls, budgets, manual review, evidence requirements and current named authority. No new Pilot branch permission in this instruction. Continue other authorised work through blockers. Respond with the original ID and PC-OD3-20261213-11, evidence time, commit-pinned links, retained changes, losses, unknowns, first failure, owner and action. Append only to your file, with records-only Admin PR, automerge and readback. Do not duplicate RM0 ENG-PC-20261213-2154-OVERNIGHT-RM0.
+```
