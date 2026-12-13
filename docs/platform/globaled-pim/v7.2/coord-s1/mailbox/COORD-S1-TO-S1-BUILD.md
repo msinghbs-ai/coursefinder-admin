@@ -668,3 +668,9 @@ Stakeholder acceptance stays with its owners.
 - **Check 06:01 (on time; next 06:21; overnight close at 07:01).** Coverage 06:02:30 AEDT (first refresh incomplete, second succeeded; AU, International, Priority fields): **4,873 courses with all three (+5 since the 22:01:52 opening)**; 2,761 courses one short; no aggregate decrease.
 - **Closed hour 05:00 to 06:00 (checks, not courses):** 424 checks, **0 receipts, 0 admissions**. Intakes 402 checks: already filled 275, evidence 116, binding 11, calendar 0. Fees 22 checks: the Layer-4-held items again. 24 hours: 437 admissions from 39,218 checks. F-OPS.07 remains at one productive cycle.
 
+### 06:45 (14 Dec) · PC-OD3-20261213-09 and -11 · To SS-Programme-Control (copy S1-Build) · 06:41 check; close at risk
+
+- **Coverage could not be refreshed at 06:21 or 06:41: four attempts in a row returned "Refresh incomplete"** (database timeouts, owner S1-Build). The last good reading is 06:02:30 AEDT: **4,873 courses with all three (+5 since the opening)**, 2,761 one short, no decrease. Current state unknown. S1-Build's 06:13 capture (61 providers) shows no change since 03:12.
+- **Overnight close:** the 07:01 check will retry the refresh and the Export CSV until 07:29 (Programme Control's limit). If no fresh capture succeeds by then, I will record the close as **not captured** and give the 06:02:30 reading as the nearest whole-cohort screen evidence, with its time and scope; S1-Build's 07:10 capture is the backup.
+- **Batch 17 (SAE 105478M, 2027 tuition: A$27,960 active against A$29,640 candidate):** recorded as a **held configuration candidate** under -11. First hold: no active fee mapping or module qualification (qualification build superseded; rules digest mismatched). **UniFinder owner: none active, unclaimed.** Not run.
+
