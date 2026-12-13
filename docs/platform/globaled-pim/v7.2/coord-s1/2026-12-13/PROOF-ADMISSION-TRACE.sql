@@ -334,3 +334,70 @@ with groups as (
 select count(*) job_page_groups, count(*) filter (where n>1) multiple_positions,
        count(distinct provider_id) filter (where n>1) providers, max(n) most_positions
   from groups;
+
+-- 25. s1944 fast path, since launch. These are scheduler attempts, not database admissions.
+-- Live queue totals include historical backfill. The proof timestamp predates queue entry for backfill.
+select now() at time zone 'Australia/Melbourne' measured,
+       (select count(*) from pipeline.admit_ready_runs) runs,
+       (select sum(jobs) from pipeline.admit_ready_runs) job_attempts,
+       (select sum(claimed) from pipeline.admit_ready_runs) item_attempts,
+       count(distinct (provider_id, job_id, field)) filter (where attempts > 0) distinct_job_fields,
+       count(*) filter (where attempts > 0) distinct_tried,
+       sum(greatest(attempts - 1, 0)) repeat_attempts,
+       count(*) filter (where attempts > 0 and field <> 'intakes') non_intake_tried,
+       count(*) filter (where attempts > 0 and not backfilled) attempted_new,
+       count(*) filter (where state = 'ready' and not backfilled) fresh_ready,
+       count(receipt_id) item_receipts, count(distinct receipt_id) unique_receipts,
+       count(*) filter (where source = 'proved_row' and receipt_id is not null
+                        and row_number is distinct from ordinal) wrong_ordinal
+  from pipeline.admit_ready_items;
+
+-- 26. Reproduce the s1944 pre-limit ranking and provider filters, before the runtime check.
+-- Eligible here means eligible for selection only. No write, proof claim or scheduler call.
+-- Compare this with the deployed picker after correction. Ties can move between samples.
+with args as (
+  select security.d74_reporting_year_v1() yr,
+         array(select jsonb_array_elements_text(coalesce(security.toolset_setting('pipeline','d74.countries'),'[]'::jsonb))) countries,
+         security.pipeline_num_v1('admit.ready_jobs_per_run',4)::integer slots
+), grouped as (
+  select i.provider_id, i.job_id, i.field, count(*) filter(where i.course_id is not null) lacking,
+         min(i.proof_at) oldest, count(*) n, count(*) filter(where i.attempts=0) untried
+    from pipeline.admit_ready_items i cross join args a
+   where i.state='ready' and i.reporting_year=a.yr and (i.next_at is null or i.next_at<=now())
+   group by 1,2,3
+), eligible as (
+  select x.*, a.slots, row_number() over (order by (x.lacking>0) desc,x.lacking desc,x.oldest,x.job_id) pick
+    from grouped x
+    join catalogue.providers p on p.id=x.provider_id and p.lifecycle_status='active'
+    join ref.countries country on country.id=p.country_id
+    join ref.provider_types typ on typ.id=p.provider_type_id and typ.code in ('university','university_college')
+    cross join args a
+   where country.iso_alpha2=any(a.countries)
+     and security.d74_write_stop_v1(x.provider_id,x.field,a.yr) is null
+     and security.engine_pick_ok_v1(x.provider_id)
+)
+select now() at time zone 'Australia/Melbourne' measured, field, count(*) as eligible_groups,
+       sum(n) as items, sum(untried) as untried, min(pick) as first_pick, max(slots) as slots,
+       count(*) filter (where pick<=slots) as in_first_window
+  from eligible group by field order by first_pick;
+
+-- 27. Classify previously attempted intake items against the latest same-position outcome
+-- before enqueue. Recheck current rules and inputs before treating any old outcome as applicable.
+with a as (
+  select i.id, i.job_id, i.state, i.reason, i.attempts, j.reason prior_reason
+    from pipeline.admit_ready_items i
+    left join lateral (
+      select d.reason from pipeline.d74_field_batches b
+        join pipeline.d74_row_dispositions d on d.batch_id=b.id
+       where (b.provider_id,b.job_id,b.field,b.reporting_year,d.course_id,d.evidence_id,d.row_number)
+             =(i.provider_id,i.job_id,i.field,i.reporting_year,i.course_id,i.evidence_id,i.ordinal)
+         and b.created_at<i.queued_at
+       order by b.created_at desc limit 1
+    ) j on true
+   where i.field='intakes' and i.attempts>0
+)
+select now() at time zone 'Australia/Melbourne' measured,state,reason,count(*) n,
+       sum(attempts) attempts,count(distinct job_id) jobs,
+       count(*) filter(where prior_reason='RULE_B_APPROVED_CALENDAR_REQUIRED') calendar_same_key,
+       count(*) filter(where prior_reason is not null) same_key_prior
+  from a group by 1,2,3;
