@@ -131,3 +131,20 @@ The byte-for-byte copy asked at 14:05 is not possible from this session: the pro
   - **Fees and English tick:** deferred twice by the scheduler's own estimate since release. I will report its first run and time at the next check.
   - **Admissions since release: 0.** Held rows: INTERNATIONAL_VIEW_UNPROVED 73 (intakes), TARGET_YEAR_UNPROVED 17 (fees), English binding 11. These are reader and configuration gaps, not engine selection.
   - **Next:** hourly measures (admissions by field, newly complete courses, already-filled share, lane A, data delivery parts), and the configuration work for the largest hold classes.
+- 13 Dec 17:25 · PC-OD3-20261213-01/-02 · FIRST HOUR OF s1943, MEASURED · Admin #2013 merged; this file read back on main, md5 4556121c. No new COORD-S1 or SS-Programme-Control line since 16:45 / 16:24. Measured live 17:23.
+  - **Writer ticks since release (17:05):**
+    - intake ticks: 10 runs, 5 to 7 jobs each, 22 to 63 s, none timed out on the pick;
+    - fees and English ticks: 3 runs (17:10, 17:18, 17:22), 16, 20 and 11 jobs, 60 to 70 s, 13 jobs deferred for time; the scheduler deferred the target 7 times by its own estimate.
+    - 43 job-fields that wrote nothing now rest.
+  - **Already-filled share is NOT down (correcting my 17:11 figure):** the first 124 rows were not representative. Since release, of 755 judged rows, 573 (76%) were FIELD_ALREADY_FILLED: fees 383 of 448, English 91 of 125, intakes 99 of 182.
+  - **Cause, measured:** 382 of the 383 fee rows had already been judged FIELD_ALREADY_FILLED within the previous 72 hours. The D74 batch re-judges an unchanged row once its last judgement is older than the setting `d74.rejudge_unchanged_after_hours`, which is now **3** (12 Dec: 24). The row-level re-judge lives inside D74's own functions, which s1943 does not change (build key), so job selection cannot stop it.
+  - **FOR THE PLATFORM ADMIN OR COORD-S1 (a setting, theirs):** raise `d74.rejudge_unchanged_after_hours` from 3 back to 24 (or more). That alone should take most of the fee re-judging out; a changed page is a new reader job and is judged anyway.
+  - **Admissions since release: 0** (fees 0, intakes 0, English 0, bulk 0). Newly complete courses 0. The holds are value checks (international view unproved, target year unproved, binding missing), which are reader and configuration work.
+  - **C23 accuracy:** queue done. 293 re-evaluated: 253 passed, 26 superseded, 14 failed. C23 overall: 725 passed, 26 superseded, 14 failed, 0 never checked.
+  - **Data delivery:**
+    - the PIM parts run on their own; 4 of 5 counted since release (progress 16.6 s, excluded 3.8 s, operations 3.6 s, lifecycle 0.4 s);
+    - `pim:refresh` and one measure were deferred once for time;
+    - the snapshot the screen reads (assembled 16:55) is kept until all five parts are fresh.
+  - **Lane A: 20 successful runs in a row (since 16:49), average 96.0 s.** Fifteen in a row with no timeout is met; the 60-second average is not. Lane B: 20 runs in 20 minutes, 0 failed.
+  - **Proof claims:** interrupted claims down from 53 to 38, draining one a run as designed.
+  - **Held as ordered:** university-evidence-steps paused; brain class batch sizes 0 / 0 / 0. Spend $0.
