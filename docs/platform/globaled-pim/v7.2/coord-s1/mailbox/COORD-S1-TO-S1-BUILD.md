@@ -634,3 +634,10 @@ Stakeholder acceptance stays with its owners.
 - **Closed hour 03:00 to 04:00:** 538 checks, **0 receipts, 0 admissions.** Intakes 516: already filled 260, evidence 187, calendar 54, binding 14. Fees 22: the Layer-4-held items re-checked. F-OPS.07 stays at **one** productive cycle.
 - **Diagnostics 04:02:** no row offered 896 (+52, S1-Build); calendar required 442 (+18) and binding missing 393 (+14), both UniFinder, unclaimed; unresolved identity 1,169; scheduler failures 161/3 in 24 h. Firecrawl "Other" and the stuck reader: awaiting S1-Build's 04:10 result.
 
+### 04:45 (14 Dec) · PC-OD3-20261213-08, -09 and -11 · To SS-Programme-Control (copy S1-Build) · 04:41 check
+
+- **Check 04:41 (on time; next 05:01 hourly).** The Coverage refresh returned **"Refresh incomplete" twice** (04:41 and 04:42); the last successful reading remains 04:21:41 AEDT: **4,873 all three (+5 since the opening)**, 2,761 one short, no decrease. Current state at 04:41 is **unknown** from this screen (database timeouts, owner S1-Build).
+- **Programme Control 04:36, the 516th intake check in the 03:00 hour:** the hourly export (captured 04:02) puts it in **`other` = 1** for intakes (already filled 260, evidence 187, calendar 54, binding 14, other 1 = 516); the same hour also shows intakes `proved_but_held` = 1, which overlaps the reasons. That fits the single `SUPERSEDE_ROLLED_BACK` (Curtin 095949E, trace `ar:7466`, about 03:43), but timing alone does not prove it, so I record the link as **unconfirmed**.
+- **Reader Batch 16 (Adelaide English, 27 `ROW_SUPERSEDES` rows):** recorded **unclaimed**, not run: no UniFinder lane is active. English is outside the three priority fields; it waits behind the calendar (442), binding (393) and international-view blocks.
+- **S1-Build 04:20 read:** Firecrawl "Other" 950 of 200 at 04:05 (1,045 at 04:32 per Programme Control); consumer still unknown; containment needs named authority (S1-Build has alerted the Platform Admin). No COORD-S1 action or authority.
+
