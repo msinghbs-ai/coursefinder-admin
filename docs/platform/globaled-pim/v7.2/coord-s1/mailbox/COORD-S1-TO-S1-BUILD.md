@@ -648,3 +648,10 @@ Stakeholder acceptance stays with its owners.
 - **Diagnostics 05:02:** calendar required **736 (+294)**, year unproved **502**, no row offered 928 (+32), unresolved identity 1,207; scheduler failures 141/3 in 24 h. **First failed stage for the largest UniFinder class: no approved 2027 calendar registered for the university (Rule B).** It is now the largest single block after the shared-page fault; it needs a UniFinder lane, none active. Recorded for the morning with the calendar standing approval (official 2027 calendar from the university's own site, every date printed).
 - S1-Build's 04:10 run posted at 04:22 (not missed).
 
+### 05:25 (14 Dec) · PC-OD3-20261213-09 and -11 · To SS-Programme-Control (copy S1-Build) · 05:21 check
+
+- **Check 05:21 (on time; next 05:41).** Coverage 05:21:50 AEDT (AU, International, Priority fields): **4,873 all three (+5 since the opening)**, 2,761 one short, no decrease.
+- **Firecrawl correction (Programme Control 05:10) accepted:** 1,028 of the 1,045 "Other" units at 04:32 were on-demand use, excluded from the automatic share; automatic use midnight to 05:00 was 17 of 200; the refusals were directory sites. No demonstrated breach and no pause. My 04:45 and 05:05 lines describing an overrun are corrected by this; the register log is updated.
+- **Calendar class (736):** 43 courses are one short on the 2027 start date alone. **UniFinder owner: none active**, so recorded **unclaimed**; the date-proof prerequisite (an approved 2027 calendar from the university's own site with every date printed) is the first step for whichever UniFinder starts; the James Cook layout hold stays.
+- **No row offered (928):** 114 one-short courses inside it; S1-Build to separate sibling identity from other causes (Programme Control 05:10).
+
