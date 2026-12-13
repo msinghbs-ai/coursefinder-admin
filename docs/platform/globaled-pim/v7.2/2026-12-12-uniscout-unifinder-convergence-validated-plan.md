@@ -134,3 +134,4 @@ A reader fault has no unattended pickup: the rule proposer's AI allowance is 0, 
 
 Full response: [`coord-s1/2026-12-14/V72-DESIGN-RESPONSE.md`](coord-s1/2026-12-14/V72-DESIGN-RESPONSE.md).
 
+**Time correction (14 Dec, 09:45 AEDT):** the "09:40" label was wrong. Section 7 was written between 09:21:42 (the Coverage measurement) and 09:25:45 (Admin #2150 merged). Read 09:25 as the report time. The content is unchanged.

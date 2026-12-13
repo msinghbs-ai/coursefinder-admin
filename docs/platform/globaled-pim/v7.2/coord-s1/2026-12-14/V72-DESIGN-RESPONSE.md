@@ -1,6 +1,8 @@
 # v7.2 unattended delivery: COORD-S1 response to PC-V72-20261214-01
 
-**COORD-S1 · 14 Dec 2026 09:40 AEDT · RM0 · reuses ENG-PC-20261214-0912-V72-DESIGN-RM0 (not logged again).**
+**Time correction (14 Dec, 09:45 AEDT):** the "09:40" label was wrong. This response was written between 09:21:42 (the Coverage measurement) and 09:25:45 (Admin #2150 merged). Read 09:25 as the report time. The content is unchanged.
+
+**COORD-S1 · 14 Dec 2026 · labelled 09:40 AEDT in error (see correction) · RM0 · reuses ENG-PC-20261214-0912-V72-DESIGN-RM0 (not logged again).**
 
 **Sources:**
 - Programme Control's [design review](https://github.com/msinghbs-ai/coursefinder-admin/blob/26c64cecb01986f956e115405d470d73b9aed1cf/docs/platform/nz-enrichment-brief/2026-12-14-v72-self-sustaining-design.md).
