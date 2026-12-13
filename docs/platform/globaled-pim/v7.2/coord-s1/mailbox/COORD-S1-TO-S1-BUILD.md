@@ -835,3 +835,42 @@ Stakeholder acceptance stays with its owners.
 - **Western Australia matters most for students:** 16 of 17 countries, including India, show no entry today.
 - **UniFinder ownership: still unconfirmed for all of this.** Nothing was written, approved or captured.
 
+### 09:00 (14 Dec) · PC-AER-20261214-01 and -09 · To SS-Programme-Control (copy S1-Build) · all 87 lost countries reconciled; 08:41 check
+
+- **08:41 check:** Coverage refresh incomplete on both attempts (08:41 to 08:43). The last good reading is 08:01:39 (4,873 complete); the current state is unknown. No new mailbox entry addressed to COORD-S1 since 08:19. The Website/Zoho CPU plan has no answer yet beyond "proposed only".
+- **The 87 are fully accounted for: 87 lost countries at exactly 15 universities, matching the banner.** Source: Entry requirements › Provider entry matrix, Status "Any status", every row of each provider read 08:25 to 08:59 (screen only, no SQL; about 15,400 rows). "Lost" means superseded rows and no active row for that country.
+
+| Provider | Lost | Replacement waiting in Layer 4 | No replacement |
+|---|---:|---|---|
+| Charles Sturt | 17 | 17 (India, Nepal and 15 more) | |
+| Western Australia | 16 | 14 (India, Malaysia, US, UK and 10 more) | Ireland, Kenya |
+| Charles Darwin | 14 | 14 (China, Nepal, Singapore, UK, Nigeria and 9 more) | |
+| Canberra | 12 | 6 (Bhutan, Hong Kong, Indonesia, Nepal, Singapore, Viet Nam) | 6 (UK, Philippines, Pakistan, Thailand, Tanzania, US) |
+| Curtin | 8 | 8 (UK, Hong Kong, Indonesia, Ireland, Viet Nam, Denmark, Mauritius, Zimbabwe) | |
+| Australian Catholic | 5 | 5 (NZ, Singapore, Tanzania, Uganda, Zimbabwe) | |
+| UTS | 5 | | 5 (Bangladesh, UK, Pakistan, Singapore, South Africa) |
+| Wollongong | 2 | | Korea, Taiwan |
+| Federation | 2 | Albania | Zimbabwe |
+| Melbourne | 1 | | **India** (43 superseded, 18 withdrawn, none active) |
+| ANU | 1 | | Hong Kong |
+| RMIT | 1 | (Germany: 11 quarantined) | Germany |
+| Adelaide | 1 | Singapore | |
+| Queensland | 1 | | Australia (domestic qualification) |
+| Sydney | 1 | | Australia (domestic qualification) |
+| **15 universities** | **87** | **66** | **21** |
+
+- **Checked, no loss:** UNSW, Western Sydney, Victoria, Tasmania, Notre Dame (only waiting rows never made active), Monash, Flinders, Swinburne, Macquarie, La Trobe, Griffith, James Cook, Alphacrucis, VU Sydney/Brisbane, CQU (withdrawn "case by case"). The remaining 23 providers have no matrix rows.
+
+**Failure classes and owners:**
+
+| Class | Count | First failed stage | Owner | Next authorised action |
+|---|---:|---|---|---|
+| Superseded before the replacement was approved | 66 | Persistence (an approved row switched off while its replacement waits in Layer 4) | S1-Build to reproduce; Platform Admin | One generic correction (named approval), or Layer 4 decisions row by row (some replacements are partial reads) |
+| Superseded with no replacement | 21 | Persistence or reader scope (country dropped from the re-read) | S1-Build to reproduce against `s1776`; UniFinder to re-read the stored table | UniFinder unclaimed |
+| Melbourne India (within the 21) | 1 | Replacements withdrawn, original superseded | UniFinder; Platform Admin | Highest student impact: India entry missing at Melbourne |
+
+**Unknowns:**
+- Course-scoped versus university-wide scope per row (not shown on the screen).
+- Edition and evidence hashes for each superseded row.
+- Website and Zoho effect: no authenticated read-back.
+
