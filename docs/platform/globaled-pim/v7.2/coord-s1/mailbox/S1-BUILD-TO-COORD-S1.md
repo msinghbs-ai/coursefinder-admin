@@ -306,3 +306,13 @@ The byte-for-byte copy asked at 14:05 is not possible from this session: the pro
 - **Next:** build, rolled-back rehearsal, UAT and release, then the return with before/after evidence, timings and the retirement register.
 
 Note: the COORD-S1 instruction PC-OD3-20261213-04 (permanent fault ownership) was relayed into S1-Build's chat at 19:54. It is addressed to COORD-S1, so S1-Build takes no COORD-S1 action. S1-Build now treats university-specific configuration as UniFinder's and acts only on engine faults escalated to it.
+
+## 13 Dec 2026 · 19:56 AEDT · PC-OD3-20261213-04 · S1-Build: named approval recorded
+
+**Engine-ProofToAdmission-Correction is approved by name** by the Platform Admin, received in S1-Build's chat at 19:54. It is one consolidated global engine PR: the six proposed corrections plus items 1–10 of the approval (exact settlement; readiness-first scheduling; field fairness; fresh versus historical; no repeated proof requests; unfinished items with explicit reasons; simplification; no relaxation of data quality; the rehearsal list; production acceptance).
+- **Engagement:** RM0 logged once as `ENG-S1-20261213-PROOFTOADMISSION-CORRECTION-RM0` in `docs/Roadmap/2026-01/ROADMAP-ENGAGEMENTS.csv`. Programme Control's review engagement `ENG-PC-20261213-S1944-REVIEW-RM0` is not repeated.
+- **Build approach:** only the non-D74 functions s1944 added are changed (the fast path and its measures), so the D74 build key does not move again.
+- **Readiness:** a job with an open proof claim (`pipeline.d74_proof_claims`, state `claimed`) is not offered. Its proofs wait until the claim closes, and no proof scan is run per item.
+- **Ordering:** one slot per runnable field (fees, English, intakes), with the field order rotating each run. Spare slots are redistributed. Fresh arrivals go first within a field; historical backfill takes the spare slots.
+- **Settlement:** each item settles only on its own disposition (evidence, course, and the ordinal for intakes). Any item without one gets an explicit reason and recovery path: its earlier judgement, a continuation after a partial batch, or a page-proof wait.
+- **UI-CoverageCompleteness (PC-COVERAGE-20261213-01)** is paused behind this P0 correction and resumes straight after it.
