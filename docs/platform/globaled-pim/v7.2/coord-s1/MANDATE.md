@@ -5,7 +5,7 @@ Every S1 chat reads this file at the start of each check, before doing anything 
 - Platform Admin, 12 Dec 2026 06:59: "put some mandate and instructions for yourself that you have to read every 20 min to stick to the line, and them as well."
 - Platform Admin, 12 Dec 08:00: "Make sure you keep the mandate up to date."
 
-**Version:** 13 Dec 2026 16:15 AEDT (PC-OD3-20261213-01). GitHub is the primary copy (Platform Admin 14:00). The project doc `claude/s1-mandate.md` is a mirror.
+**Version:** 13 Dec 2026 16:45 AEDT (PC-OD3-20261213-01 and -02). GitHub is the primary copy (Platform Admin 14:00). The project doc `claude/s1-mandate.md` is a mirror.
 
 ## 1. What we are doing now
 
@@ -44,6 +44,12 @@ Every S1 chat reads this file at the start of each check, before doing anything 
 
   Queries: [`2026-12-13/OD3-ONE-FIELD-COHORTS.sql`](2026-12-13/OD3-ONE-FIELD-COHORTS.sql) and [`2026-12-13/OD3-CANDIDATES-AND-C23.sql`](2026-12-13/OD3-CANDIDATES-AND-C23.sql) (run each statement separately; a candidate is a worklist item, not proof; deduplicate by course, field and reporting year, because cohorts overlap).
 - **Brief:** [`2026-12-13/OD3-DELIVERY-BRIEF.md`](2026-12-13/OD3-DELIVERY-BRIEF.md) (PC-OD3-20261213-01). Engineering never delays authorised data delivery through existing routes.
+- **Configuration direction for every lane (PC-OD3-20261213-02, COORD-S1 16:45):**
+  - A reading counts for a course only when its page is bound to that course or prints exactly one CRICOS code equal to the course's own. A sibling's or another course's page is never evidence (the former first 37 were all of this kind). The one-gap query's bucket 1 now uses this rule; bucket 7 is "binding".
+  - Owners: S1-Build for every provider with no active UniFinder lane; a UniFinder lane keeps the universities it has posted as its own in the last 24 hours. One owner per provider and field.
+  - Link and qualify only applicable missing fields, starting with evidence already held: versioned mapping (latest version first, one owned block), scoped official sources, approved calendars, campus aliases, fee schedule registrations, field rules. Qualify positive and negative fixtures on the confirmed build; verify activation and first-cycle receipts; roll back a version that worsens validation. No Pilot PR for provider configuration.
+  - Intake proofs are stored in `pipeline.d74_proved_rows`, not `pipeline.d74_proved_candidates`.
+  - Keep the 45-university seven-field dashboard and the 53-provider international OD3 scope separate; never sum them. Provider entry signals are not course coverage.
 - **Catalogue admission is not consumer publication.** Catalogue, search projection, Website v3 and Zoho v3 are reported separately.
 
 ## 2. Rules that never change

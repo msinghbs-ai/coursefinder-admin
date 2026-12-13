@@ -5,11 +5,12 @@
 **Assignments:**
 - Platform Admin via SS-Programme-Control, 12:21: P0 operational recovery, scheduler monitoring and OD3 delivery across all 53 providers.
 - Consolidated direction, 13:48: [handover](https://github.com/msinghbs-ai/coursefinder-admin/blob/e0181a9bac17fb0383ab5e1604e6b99b1f559313/docs/platform/nz-enrichment-brief/2026-12-13-au-od3-coordination-handover.md).
+- **PC-OD3-20261213-02** (Programme Control 16:24, corrects -01): [seven-field plan](2026-12-13/SEVEN-FIELD-ENGINE-PLAN.md) · [dashboard SQL](2026-12-13/SEVEN-FIELD-DASHBOARD.sql) · [snapshot](2026-12-13/SEVEN-FIELD-SNAPSHOT.csv).
 - **PC-OD3-20261213-01** (Platform Admin direction 16:07 through SS-Programme-Control): [brief](https://github.com/msinghbs-ai/coursefinder-admin/blob/456d732694335034bd5f89eab76348244e6c4f9f/docs/platform/globaled-pim/v7.2/coord-s1/2026-12-13/OD3-DELIVERY-BRIEF.md) · [dispatch](mailbox/SS-PROGRAMME-CONTROL-TO-S1.md) · [queries](2026-12-13/OD3-CANDIDATES-AND-C23.sql).
 
 **Status: OPEN.** It does not close on green scheduler ticks alone (see Acceptance).
 
-Last updated: **13 Dec 16:28 AEDT** (read live, read-only; exception checkpoint). Every figure below carries its reading time; older summary rows were re-measured or removed at 16:09 to 16:12.
+Last updated: **13 Dec 16:45 AEDT** (read live, read-only; PC-OD3-20261213-02 reconciliation). Every figure below carries its reading time; older summary rows were re-measured or removed at 16:09 to 16:12.
 
 ## Fixed facts
 
@@ -58,7 +59,7 @@ Last updated: **13 Dec 16:28 AEDT** (read live, read-only; exception checkpoint)
 | 16:00 to 16:12 | 6 | 0 | |
 
 Oldest deferred work at 16:12: `course-field-readiness` (due 15:45), `course-completeness-build` (15:52), `d74-descriptions` (15:52), `layer2-onboarding-snapshot` (15:53).
-**Stalled proof claims over 20 minutes: 25 at 16:14, 28 at 16:12** (60 at 15:32, 53 at 15:45, 34 at 16:03); oldest claimed 14:56, all just before the 15:00 `data-delivery` failure. Interrupted-claim recovery is inside `Engine-AdmitWhatIsMissing`.
+**Stalled proof claims over 20 minutes: 15 at 16:30 (25 at 16:14, 28 at 16:12)** (60 at 15:32, 53 at 15:45, 34 at 16:03); oldest claimed 14:56, all just before the 15:00 `data-delivery` failure. Interrupted-claim recovery is inside `Engine-AdmitWhatIsMissing`.
 
 ## Hourly control table, 53 providers (12,065 eligible courses)
 
@@ -82,25 +83,27 @@ Baseline 12:27 (where not measured then, the first measurement is named). Previo
 | Scheduler: average / p95 / timeouts / streak | | 97.7 s (hour) / – / 15 / 10 | **93.4 s / 101.9 s (last 15) / 17 since pause / 17** | | | S1-Build | Two overrunning targets | Bound in engine PR |
 | Stalled claims / oldest deferred | | 0 (not measured; carried) | **28** (oldest 14:56) / `course-field-readiness` due 15:45 | | | S1-Build | | Claim recovery in engine PR |
 
-**One-gap ranking at 15:56 (Programme Control, supersedes the 13:05 bucket figures below where they differ):** 118 stored, 63 verification (23 fees, 40 intakes), 1,284 schedule or calendar, 802 configuration, 259 acquisition, 249 recorded absence: 2,775 in all. These overlap other cohorts; deduplicate by course, field and reporting year.
+**One-gap cohorts, corrected 16:40 (PC-OD3-20261213-02).** `2026-12-13/OD3-ONE-FIELD-COHORTS.sql` now puts a reading in bucket 1 only when its page prints exactly one CRICOS code equal to the course's own and no ledger outcome exists yet; a reading from any other page is bucket 7 (binding). Earlier bucket 1 figures (118 at 13:05 and 15:56) were page overlaps and are withdrawn.
 
-**One-field cohort, ranked by readiness** (`2026-12-13/OD3-ONE-FIELD-COHORTS.sql`, last run 13:05; the two 13:18 fees came out of bucket 3):
-
-| Bucket | Fee | Intake | Link | Total |
+| Bucket (16:40) | Fee | Intake | Link | Total |
 |---|---:|---:|---:|---:|
-| 1 Ready from stored page | 53 | 65 | 0 | 118 |
-| 2 Read, needs verification | 22 | 40 | 0 | 62 |
-| 3 Fee list or approved 2027 calendar | 252 | 1,033 | 0 | 1,285 |
-| 4 Configuration | 740 | 58 | 5 | 803 |
-| 5 Acquisition or capture vet | 231 | 27 | 0 | 258 |
-| 6 Evidenced absence | 247 | 2 | 0 | 249 |
+| 1 Ready: own page, value read, no outcome yet | 0 | 0 | 0 | **0** |
+| 2 Read, needs verification (held for a value check) | 57 | 41 | 0 | 98 |
+| 3 Fee list or approved 2027 calendar available, or calendar required | 268 | 1,097 | 0 | 1,365 |
+| 4 Configuration | 739 | 58 | 5 | 802 |
+| 5 Acquisition or capture vet | 232 | 27 | 0 | 259 |
+| 6 Evidenced absence | 248 | 2 | 0 | 250 |
+| 7 Binding: value read from a page not proven to be the course's own, no outcome | 1 | 0 | 0 | 1 |
+| **Total** | **1,545** | **1,225** | **5** | **2,775** |
 
-**Bucket leaders:**
-- bucket 1 and 2 fees: Newcastle 17, Sydney 14, UQ 8 + 1, Curtin 6, Adelaide 10 (verify);
-- bucket 1 and 2 intakes: JCU 37, Flinders 20, ACU 14 (verify), Sydney 9 (verify);
-- bucket 3: CQU fees 71, Melbourne intakes 241;
-- bucket 4: UNSW fees 394 (2026 only), Bond 110, Torrens 110;
-- bucket 5: ECU 133.
+**Overlap signals reconciled (Programme Control 16:24 and COORD-S1 16:25, two methods, kept separate):**
+- Programme Control, by D74 disposition: of 161 raw overlaps, 83 have matching dispositions (a disposition can be a rejection), 2 are code-only leads for review, 66 point to another course, 10 have unresolved identity. The former 37: 32 wrong course, 5 unbound, **0 ready**.
+- COORD-S1, by the CRICOS index of the same page: 10 own single-code (all already held), 23 sibling-shared, 11 other course, 117 not determinable.
+- Neither is an admission queue. Never submit an overlap.
+
+**Intake proofs (verified 16:31, rolling 24 h, build `8932310b5ecc`, `d74-proof-v2`):** `pipeline.d74_proved_rows` holds 13,356 intake facts, all portable and populated, 12,049 with a 2027 label and a date, on 5,258 pages from 288 jobs. `pipeline.d74_proved_candidates` holds fees (3,865) and English (3,110) only, by design. So S1-Build's design item 3 ("the container emits no intakes") was read from the wrong store; Programme Control's correction stands. **Yield calibration:** of the 5,654 courses missing a dated 2027 intake, **12** (8 of them one field short) have a dated 2027 intake proof on a page that prints only their own CRICOS code (a lower bound: the index covers only pages with a stored page-text reading). Proof volume is not admissions.
+
+**Seven-field dashboard (Programme Control 16:16, separate scope):** 45 universities, all active courses: 11,794 courses, 2,708 with all seven fields. Not comparable with the 53-provider three-field OD3 counts above; never summed.
 
 ## Six tuition projection exceptions (verified 13:50)
 
@@ -157,7 +160,7 @@ These were open on the 12 Dec register (now [`2026-12-12/WAVE-REGISTER.md`](2026
 
 | Item | Since | Next |
 |---|---|---|
-| **Fee flip-flop, still alternating:** QUT 096577J A$41,600 ↔ A$41,400 and 096565B A$42,800 ↔ A$43,700 (2027 international annual). Rows created 12 Dec 03:31, 12 Dec 16:25/16:49, 13 Dec 07:47, **13 Dec 14:33** (D74 supersede; now 41,400 and 43,700 active). **Cause (S1-Build 15:21, correcting 14:57):** QUT prints the Bachelor's CRICOS on its double-degree (Bachelor plus Master) pages too, with different fees; both pages prove the course by CRICOS and the latest reading wins. 096577J single A$41,600 / double A$41,400 (active); 096565B single A$42,800 / double A$43,700 (active). No mapping key picks the exact-title page. SAE, 9 courses (not re-measured) | 12 Dec | **Blocked: decision 5.** Side finding (S1-Build): the s1940 CRICOS index pattern misses a code printed on the line after "CRICOS code" (QUT's layout); affects only page_moved proofs (batch size 0); for the next approved engine change |
+| **Fee flip-flop, still alternating (fifth switch about 16:28: D74 superseded both back to the single-degree values, 096577J A$41,600 and 096565B A$42,800):** QUT 096577J A$41,600 ↔ A$41,400 and 096565B A$42,800 ↔ A$43,700 (2027 international annual). Rows created 12 Dec 03:31, 12 Dec 16:25/16:49, 13 Dec 07:47, **13 Dec 14:33** (D74 supersede; now 41,400 and 43,700 active). **Cause (S1-Build 15:21, correcting 14:57):** QUT prints the Bachelor's CRICOS on its double-degree (Bachelor plus Master) pages too, with different fees; both pages prove the course by CRICOS and the latest reading wins. 096577J single A$41,600 / double A$41,400 (active); 096565B single A$42,800 / double A$43,700 (active). No mapping key picks the exact-title page. SAE, 9 courses (not re-measured) | 12 Dec | **Blocked: decision 5.** Side finding (S1-Build): the s1940 CRICOS index pattern misses a code printed on the line after "CRICOS code" (QUT's layout); affects only page_moved proofs (batch size 0); for the next approved engine change |
 | ANU non-award fees and mis-dated 2026 rows; RMIT "total" wording; UTas 0100808; CDU IELTS gaps; UNSW add_missing_term | 12 to 13 Dec | OD3 queue (S1-Build), configuration only |
 | Capture routing for Melbourne, La Trobe and Monash; provider-specific paid pause | 12 to 13 Dec | Engine-FirecrawlRequestControl, after P0 |
 
@@ -236,3 +239,7 @@ These were open on the 12 Dec register (now [`2026-12-12/WAVE-REGISTER.md`](2026
 - 16:06 · S1-Build recorded the Platform Admin's named approval of `Engine-AdmitWhatIsMissing` (with Engine-C23-Accuracy in the same PR) received in its chat; RM0 `ENG-S1-20261213-ADMITWHATISMISSING-RM0`. ACU: its qualified mapping v25 already quotes "February 2027"; ACU's approved 2027 calendar starts in March and August, so a quote fix alone moves the hold to a calendar mismatch, not an admission.
 - 16:10 · S1-Build: the first 37 are sibling or wrong-page readings; none admissible; nothing written.
 - 16:28 · COORD-S1 confirmed independently (CRICOS index): 10 of 161 candidate fields are own-page readings, all already held with a reason. End-to-end review corrected (step A yields close to nothing; course binding is the lever). Lane A streak 23 (15:41 to 16:17; correction: 20 at 16:12, not 22). No data admitted; no setting changed; queues unchanged.
+- 16:12 · S1-Build posted the `Engine-AdmitWhatIsMissing` design (admin #2003): no `security.d74_%` function edited (build key unchanged); 12 items.
+- 16:24 · Programme Control PC-OD3-20261213-02: intake proofs live in `pipeline.d74_proved_rows`; design item 3 corrected; the former 37 withdrawn as a queue; seven-field dashboard published (separate scope).
+- 16:28 · QUT flip-flop, fifth switch: two D74 supersedes put the single-degree values back (096577J A$41,600; 096565B A$42,800). Held for decision 6; values keep changing until a hold is applied.
+- 16:45 · COORD-S1: intake proof store verified (13,356 facts, 12,049 dated 2027; candidates table holds fees and English only); own-page intake yield 12 courses (8 one short). One-gap query corrected (bucket 1 now 0; bucket 7 binding added); register cohort table replaced. Mandate carries the configuration direction to all lanes. Stalled claims 15. No OD3 admission; no setting changed; queues unchanged.
