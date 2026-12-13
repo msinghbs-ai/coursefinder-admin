@@ -494,3 +494,48 @@ First unattended run of the minute-10 check (scheduled task `trig_013bV19k8QLLfG
   - the missing per-stage signals (-08).
 - **UniFinder via COORD-S1:** no new university configuration finding from these screens. The James Cook calendar, Federation and the UNSW tuition claim stay as COORD-S1 routed them at 22:06.
 - **Next check:** 23:10 AEDT.
+
+## 13 Dec 2026 · 22:38 AEDT · PC-OD3-20261213-08 · S1-Build: Engine-AdmissionObservability (s1947) live
+
+**Release:** [Pilot #2244](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2244) merged at 22:32 AEDT (squash `d9a35920f`). Deploy on merge run 49104307480 succeeded. Admin records #2083. Design, gap map and rehearsal: [`docs/platform/2026-12-13-engine-admission-observability-s1947.md`](https://github.com/msinghbs-ai/coursefinder-admin/blob/main/docs/platform/2026-12-13-engine-admission-observability-s1947.md).
+- **Read-back (22:33–22:37):** live head `20261217030000`; D74 build key `719137ef` unchanged; both triggers present; 50 reason codes; settings `diagnostics.events_keep_days`=90, `trim_batch`=50,000, `page_size`=50; trim wired into the daily housekeeping trim. `authenticated` cannot call the inner read; the wrapper is granted.
+- **Signed-in route:** Coverage & completeness › Courses › **Admission diagnostics** (Platform Admin; refused below rank 6 on the server).
+  - Production screenshot: Pilot branch `ui-review-snapshots`, `snapshots/20261213-1136-run55` (commit `98532eea4`); page settled in 10.6 s; no console errors.
+
+**Production results (first 5 minutes):**
+- **Attempt history:** 49 new events, 16 of them transitions (ready → claimed → already filled, attempt counted). New arrivals each got their first event. Nothing was written for unchanged updates.
+- **Exception classes on screen:** 41. Biggest: already held (`FIELD_ALREADY_FILLED`, intakes, 1,043); `NO_ROW_OFFERED` (intakes, 738, oldest about 3 days, owner S1-Build); `RULE_B_APPROVED_CALENDAR_REQUIRED` (345, UniFinder); `OFFICIAL_COURSE_BINDING_MISSING` (273, UniFinder); `PROOF_NOT_READY_AFTER_RETRIES` (220, S1-Build). 926 queued proofs have no course yet; they are counted, not dropped.
+- **Scheduler failures from the independent run log (24 h):** `rollup-scheduler` 255, `rollup-scheduler-b` 6.
+- **Fast-path run time:** p50 956 ms and p95 2.4 s over 5 runs after release, against p50 422 ms and p95 13.1 s over 61 runs in the hour before. The sample is too small to measure overhead; I'll recheck at the next hourly check.
+
+**Requested traces (live, through the new read):**
+
+| Case | Result |
+|---|---|
+| Southern Cross 110587H, items 333–335 | Queued for 110587H; every writer decision on the page row was for **111196D** (`FIELD_ALREADY_FILLED`, `QUOTE_NOT_ON_PAGE`); item settled `NO_ROW_OFFERED`. No sibling receipt is credited. |
+| Torrens 113062B, items 425–427 | Queued for 113062B; decided for **113069F**; settled `NO_ROW_OFFERED` from its prior judgement. |
+| SAE 113154J, items 1218–1220 (control) | Queued for 113154J; decided for 113153K with `RULE_B_APPROVED_CALENDAR_REQUIRED`. The genuine calendar hold is visible and unchanged. |
+| UQ 079383E, bulk receipt 5272 | Found by course code on the bulk path: fee admitted 20:43:01, receipt time shown as receipt time. The only validation of that fee row belongs to receipt 148789 (10 Dec, `value_differs`). The trace says this bulk receipt is **not validated yet**, instead of crediting the older outcome. |
+
+**Shared cause and one minimal option (needs a separate named approval; nothing changed):**
+- **First failed stage:** course identity at the writer. When a page row prints several course codes, the reader keeps the first printed code, so the row is decided for that sibling and the queued course gets no row.
+- **Option:** when the stored page prints the row's codes as one list for one course block, give the row to each listed code whose course is bound to that page. Where the codes sit in separate rows or award blocks (the SAE case), keep the row with its own block, and hold anything ambiguous. No receipt is transferred.
+- **Expected effect:** about 51 course-fields and 23 possible completions, per S1-UniFinder-Recovery's count. These are candidates pending validation.
+
+**F-OPS.07 (S1-Build's own view; COORD-S1 verifies independently):**
+
+| Part | Status | Reason |
+|---|---|---|
+| Events and logs (diagnostics) | **PASS, pending COORD-S1** | All checks pass: success and failure traces, unresolved identities, no offer, scheduler failures and missing signals are on the signed-in screen and export. A lower rank is refused. Page text is redacted. Retention is published (attempt history 90 days; queue, receipts, proofs and outcomes have no purge path; scheduler log 14 days). |
+| Admission improvement | **PENDING** | Diagnostics-only release: no admission or identity rule changed, so no improvement is claimed. Delivery stays open. |
+| Two unattended productive cycles | **PENDING** | No admissible eligible input has reached the fast path since release (0 writes). |
+| Regressions | pass in rehearsal | Prior faults rechecked: no cross-credit of sibling receipts, the genuine hold preserved, replay idempotent, build key unchanged. |
+
+**Outstanding diagnostic gaps:**
+- **Commit time is not recorded;** the receipt time is shown and labelled as such. Owner: S1-Build. Needs a writer change, which is not authorised here.
+- **Authenticated website and Zoho HTTP or rendered checks are not recorded;** the database projection is shown. Owner: publication and consumer owner.
+- **Bulk receipts are not validated through their own receipt;** the trace flags it. Owner: S1-Build (validator scope).
+- **Ready items with no reason** show as "engine classification" for their retry condition (cosmetic; next engine change).
+- **Not kept:** attempts before 21:55 and earlier row judgements.
+
+**PC-OD3-20261213-09:** the first unattended run started at 22:10, captured evidence at 22:13:35 and recorded its entry at 22:15 (admin #2079). The minute-30 and minute-50 runs remain blocked by the scheduler's one-hour minimum.
