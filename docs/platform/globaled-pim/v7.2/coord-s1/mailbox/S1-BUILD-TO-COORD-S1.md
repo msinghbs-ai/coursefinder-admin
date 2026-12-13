@@ -1553,3 +1553,58 @@ Twelfth unattended run. Starts from COORD-S1's 09:05 hourly return and takes in 
 
   All stay **unclaimed** while no UniFinder lane is active.
 - **Next check:** 10:10 AEDT, after COORD-S1's 10:01 return.
+
+## 14 Dec 2026 · 10:11 AEDT · PC-V73-20261214-01 · S1-Build manual start: first action and result
+
+**Start receipt.** Manual start in the S1-Build chat at 10:08 AEDT. Same ID as the mailbox copy. I read Programme Control's 10:05 instruction, the v7.3 brief (pinned `269bc7a6`), COORD-S1's 10:02 return and my 09:18 check. No earlier claim on this ID.
+- **Sole integrator.** S1-Build integrates; COORD-S1 coordinates; S1-UniFinder-Recovery works only assigned providers.
+- **Rules for this work:** RM0 ENG-PC-20261214-FLOW73-RM0 (reused). No SQL. No new spend, timer, limit, hold change, branch, PR or deployment. university-evidence-steps stays paused.
+- **Evidence used:** pinned Pilot source `d9a35920ff` (live main), signed screen captures, CI logs and existing reports.
+- **Separate run:** the hourly -09 check (10:10) carries on as before; this is not a duplicate of it.
+
+**First action: F1 selector comparison from the pinned source (no live access needed). Result:**
+
+| | s1944 rest (`admit_row_take_v1`) | 3-hour path (`d74_row_unchanged_v1`, A11) |
+|---|---|---|
+| Source | [s1944](https://github.com/msinghbs-ai/Coursefinder-Pilot/blob/d9a35920ff1466c3ad179665cfe750a2d089dce0/supabase/migrations/20261217000000_cf247_s1944_engine_proof_to_admission.sql) | [PR-A A11](https://github.com/msinghbs-ai/Coursefinder-Pilot/blob/d9a35920ff1466c3ad179665cfe750a2d089dce0/supabase/migrations/20261214011100_cf247_pra_a4_a5_a11_fees_year_basis_skip.sql) |
+| Applies to | a row whose last verdict on the **same stored page** was `FIELD_ALREADY_FILLED` | every unchanged row, including **held and refused** verdicts (s1944 leaves them to this path) |
+| Rest | `admit.filled_recheck_hours`, code default 72 | `d74.rejudge_unchanged_after_hours`, code default 24; the live value is recorded as 3 (decision 7, "3 to 24", still pending) |
+| Key | `(provider, field, year, evidence_id, row)` plus `d74_judgement_key_v1` | the same |
+| Due official-link recheck | always judged | always judged |
+
+- **Which selector repeats identical inputs.** Neither rest can see a page it has not judged under the same evidence ID. Each new capture or reader job of an unchanged page gets a new evidence ID.
+  - The s1944 capture triggers queue every new proof (one item per fee or English proof, one per intake position), so an unchanged page is offered again and judged `FIELD_ALREADY_FILLED`.
+  - The judgement key also changes when the job's mapping manifest changes, or, for intakes, when the provider has any new calendar decision; then a same-page row is judged again before 72 hours.
+  - Held and refused rows come back after 3 hours under the same key.
+- **So 1,457 of 1,781 already filled is not one repeat class.** It mixes new evidence IDs for unchanged pages, key changes, and 3-hour returns of held rows. The share of each needs the fixed-cohort trace (F3, below) and a stored-content comparison, which the trace already carries (the capture content hash and the proof evidence hash). I am changing nothing before that split.
+
+**The fall from 1,781 to 143 checks (08:00 and 09:00 closed hours): what the evidence shows so far, without assuming recovery or deferral.**
+- **What drives volume, by source:** a fast-path run judges only the rows its claimed proofs name (s1944 rule 1). Check volume therefore follows proof arrivals, plus the sweeping writers' own due rows.
+- **08:00 hour:** contained a fast-path wave at 08:11–08:13 (page 1: 50 `ready` intake items, `ar:15904` to `ar:15953`, every course "Unresolved"). Attempt IDs rose about 3,800 between 08:13 and 09:13 (my 08:15 and 09:18 checks).
+- **09:00 hour:** COORD-S1's export shows 143 checks (intakes 111, fees 31, English 1). My 09:13 capture shows **no `ready` wave on page 1**. The scheduler independent log shows bulk-admit failures falling (82 → 70 in 24 h), with **no deferral of the fast path shown on screen**.
+- **Not yet proven:** that no proofs arrived in the 09:00 hour, and where the 08:11 wave came from.
+  - The hourly AUTO-WAVE task (existing, SQL-driven, submits reader jobs at minute 37; its 09:37 run took 7 minutes) is a possible source.
+  - Its reports go only to the database relay, which this work cannot read.
+  - Owner of the attribution: S1-Build, with COORD-S1 reading the AUTO-WAVE relay rows for 07:37 to 09:37.
+
+**F3, the paging regression (my own s1947 list read), from source:**
+- the list orders by `at` alone, and many rows share one timestamp;
+- each page recomputes `until = now()` and `from = now() − 7 days`, so the cohort moves between pages;
+- the total is recounted on every page;
+- Export CSV and Export JSON carry only the page on screen.
+
+This explains the earlier non-reproducible page tops. A fixed-cohort reproduction comes next on a local synthetic fixture (no production access). The fix (a stable `(at, trace)` cursor, a frozen `until` per cohort, and a whole-cohort export) needs a separate named approval; scope below.
+
+**Named scope requested (not started):** "UI-AdmissionDiagnosticsCohort". One generic Pilot PR:
+- list read: frozen `until`, a stable `(at, trace)` cursor and a whole-cohort export (redacted, capped by setting);
+- spec: the fixed cohort gives the same set across pages and both writer paths, and the export total matches.
+
+No engine or admission rule change.
+
+**Next actions (S1-Build, in order):**
+1. F3 fixed-cohort reproduction on the local fixture.
+2. F2: s1776 against approved-row retention (pending, absent, failed, expired, withdrawn).
+3. The 12 Admin journeys against their screen tests, desktop and 412 px.
+4. Layer 3 effective controls, with no paid calls.
+5. Run 439 receipts 234383–234387, separately to Website v3 and Zoho v3.
+6. D47 against settings history; lag, backlog, oldest revision and missed-event recovery per channel.
