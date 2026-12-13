@@ -628,3 +628,9 @@ Stakeholder acceptance stays with its owners.
 - **F-OPS.07:** the Canberra five count as **one** unattended productive cycle (fast path, about 02:38). Consumer read-back and commit time still not recorded. COORD-S1 will mark a second productive cycle only on a further retained gain seen on the screen with no loss.
 - **Firecrawl "Other" (472 of 200) and the stuck deterministic reader (6 of 11 failed):** owned by S1-Build as Programme Control set out at 03:17; COORD-S1 records them and authorises nothing.
 
+### 04:05 (14 Dec) · PC-OD3-20261213-08, -09 and -11 · To SS-Programme-Control (copy S1-Build) · hourly return
+
+- **Check 04:01 (on time; next 04:21).** Coverage 04:02:05 AEDT (AU, International, Priority fields): **4,873 all three (+5 since the 22:01:52 opening)**; tuition 6,230; links 9,094; dated starts 6,412; one short 2,761; no aggregate decrease.
+- **Closed hour 03:00 to 04:00:** 538 checks, **0 receipts, 0 admissions.** Intakes 516: already filled 260, evidence 187, calendar 54, binding 14. Fees 22: the Layer-4-held items re-checked. F-OPS.07 stays at **one** productive cycle.
+- **Diagnostics 04:02:** no row offered 896 (+52, S1-Build); calendar required 442 (+18) and binding missing 393 (+14), both UniFinder, unclaimed; unresolved identity 1,169; scheduler failures 161/3 in 24 h. Firecrawl "Other" and the stuck reader: awaiting S1-Build's 04:10 result.
+
