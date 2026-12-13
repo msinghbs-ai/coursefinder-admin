@@ -1,0 +1,120 @@
+{
+  "batch": "18",
+  "target_edition": 2027,
+  "review_branch_baseline": "bbdc57dce684f45f8dcf3ba206c176f67c64fd24",
+  "pilot_contract": {
+    "commit": "d9a35920ff1466c3ad179665cfe750a2d089dce0",
+    "rule0_blob": "651165885680c13c0042b337d9e115d9319139df",
+    "fields_reader_build": "8932310b5ecc",
+    "english_proofs_v2_definition_md5": "ecc24b969e5624a35db68ccb46c98c9c",
+    "english_batch_v1_definition_md5": "0c0ea778d018b9e3215236dea845739f",
+    "rules_sha_v1_definition_md5": "6f7d91fc951d932c300eb3707b1f946c"
+  },
+  "live_deltas": [],
+  "review_deltas": [],
+  "ready_existing_reader_routes": [
+    {
+      "provider": {
+        "id": "8e1adb6c-e069-43db-9584-bd054255e702",
+        "name": "RMIT University (RMIT)",
+        "type": "university"
+      },
+      "field": "english",
+      "target": {
+        "course_id": "fae30ba0-271b-4339-aad3-4ca6a80772e7",
+        "cricos": "110996B",
+        "registration_id": "e984f792-ca94-440a-9651-66cd3f704334",
+        "registration_status": "active",
+        "title": "Bachelor of Engineering (Aerospace Engineering) (Honours)",
+        "open_to_international": true
+      },
+      "job_id": "594674fc-c900-49ec-a672-64ddbb1658aa",
+      "reader_build": "8932310b5ecc",
+      "manifest_settings_sha256": "0e6194ed698c2ad042a4b4fa508bbe8008b8539f64d8e800a49a55c7c1b72212",
+      "result_settings_sha256": "19a3b3b6f8aaca86d022adb9a520541f99fe48a46ebb8fe0c2fcb5ae104e8789",
+      "active_mapping": {
+        "version": 20,
+        "sha256": "c2f1410055b10b0a24cabef84024953acd0a3c0e16616c5e04108a4e5e2946b2"
+      },
+      "active_rules_sha256": "b542134cf33a9e4e750d40636000a14c204040281d70e6779d5f4f6412d0b30f",
+      "evidence": {
+        "id": "75ee0074-bced-469c-838d-7226a689e83d",
+        "sha256": "099b1b9da13d93fb7ce21595441b931ee0ddf40c2bc08592fc94596e09d24df0",
+        "url": "https://www.rmit.edu.au/study-with-us/levels-of-study/undergraduate-study/honours-degrees/bh078",
+        "audience": "international",
+        "captured_at": "2026-12-13T19:10:15.648289+00:00"
+      },
+      "current": {
+        "row_id": "588e2b08-6f51-476b-bef7-551db8b24b76",
+        "test": "IELTS Academic",
+        "overall": 6.5,
+        "components": {},
+        "evidence_id": "c6f9c9b2-e500-4ae6-a796-649f05b2f684",
+        "evidence_sha256": "1c6e6a57b02f1cadd48481eaeb88c334919c2f6e683b124fc649b97a9ab950df"
+      },
+      "candidate": {
+        "overall": 6.5,
+        "minimum_band": 6.0,
+        "components": {
+          "reading": 6.0,
+          "writing": 6.0,
+          "speaking": 6.0,
+          "listening": 6.0
+        },
+        "proof_reason": "ROW_SUPERSEDES"
+      },
+      "proof": {
+        "row_supersedes": 1,
+        "field_already_filled_controls": 50,
+        "current_component_blocks_empty": 1,
+        "candidate_component_blocks_complete": 1
+      },
+      "guardrails": {
+        "manual_locks": 0,
+        "open_locked_updates": 0,
+        "open_layer4_items": 0,
+        "same_job_english_receipts": 0,
+        "prior_batch_rmit_english_routes": 0
+      },
+      "service_contract": {
+        "function": "security.d74_english_batch_v1",
+        "arguments": {
+          "p_provider": "8e1adb6c-e069-43db-9584-bd054255e702",
+          "p_job": "594674fc-c900-49ec-a672-64ddbb1658aa",
+          "p_year": 2027,
+          "p_limit": 1
+        },
+        "invoked": false,
+        "activation_lane": "authorised integration lane only"
+      },
+      "decision": "READY_EXISTING_READER_ROUTE",
+      "instruction": "Recheck exact pins, evidence, active registration, protections and receipts, then use the existing governed D74 English writer. Preserve the current overall score and do not add a provider default or broaden any test or audience."
+    }
+  ],
+  "screen": {
+    "anu_fees": {
+      "job_mapping_version": 17,
+      "job_mapping_state": "qualified",
+      "jobs": 8,
+      "field_already_filled": 276,
+      "row_verified": 1,
+      "row_supersedes": 0,
+      "decision": "NO_DELTA"
+    },
+    "wollongong_fees": {
+      "active_mapping_version": 27,
+      "jobs": 3,
+      "field_already_filled": 15,
+      "fee_basis_conflict": 46,
+      "row_supersedes": 0,
+      "decision": "HELD_FEE_BASIS_CONFLICT"
+    },
+    "adelaide_english": {
+      "job_id": "3d678f6b-5f84-43ce-b07e-f484017edaef",
+      "row_supersedes": 28,
+      "decision": "SKIP_PREVIOUSLY_DELIVERED_PROVIDER_FIELD_PENDING_RECEIPT_RECONCILIATION",
+      "prior_batch": "16"
+    }
+  },
+  "new_admissions": 0
+}
