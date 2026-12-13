@@ -8,7 +8,7 @@
 
 **Status: OPEN.** It does not close on green scheduler ticks alone (see Acceptance).
 
-Last updated: **13 Dec 13:54 AEDT** (read live, read-only).
+Last updated: **13 Dec 14:07 AEDT** (read live, read-only; hourly checkpoint).
 
 ## Fixed facts
 
@@ -27,25 +27,25 @@ Last updated: **13 Dec 13:54 AEDT** (read live, read-only).
 
 ## Engineering scope (consolidated direction, 13:48)
 
-| Scope | Owner | State at 13:50 |
+| Scope | Owner | State at 14:07 |
 |---|---|---|
-| 1. Existing **Pilot #2165**: indexed course lookup (G3 speed-only change to `website_v2_course`) | S1-Build | **Not in production.** The PR is open; head 370992d2 was last updated 9 Dec. Its migration `20261214050000` is now below the live head `20261216230000`, so pre-flight will refuse it until it takes a fresh slot. Both live bodies still carry the "before" hashes (`website_v2_course(text)` 190f74ae, `(text,text)` f667a4ea). Main is green again (Deployed UAT passed 13:03 on 0ead37a8). **The `automerge` and `live-dry-run` labels are still on the stale branch:** refresh it before any re-run |
+| 1. Existing **Pilot #2165**: indexed course lookup (G3 speed-only change to `website_v2_course`) | S1-Build | **Released 14:05:35** (merged `2e0c56e6`; Deploy on merge passed; Deployed UAT running at 14:07). Live head `20261216231000`. Live hashes now `179346ca` and `c2756290` (were `190f74ae` and `f667a4ea`). Consumer readback and the mixed-identifier comparison: S1-Build to post; COORD-S1 checks after UAT |
 | 2. One consolidated **Engine-C23-Recovery** PR: C2 dispatcher guard, bounded C23, checkpointing, timeout recovery, backlog clearance, regression protection | S1-Build | **Started 13:50** (S1-Build plan: build and rehearse cancellation, restart, overlapping runners, oldest, largest and stopped batches; #2165 reconciled in parallel; one production release at a time, whichever qualifies first) |
 | Named approvals for 1 and 2 in S1-Build's chat | Platform Admin | **Receipt CONFIRMED by S1-Build, 13:50** (mailbox line "NEW APPROVALS RECEIVED IN THIS CHAT": Approval 1, complete #2165 with a fresh slot and unchanged G3 scope; Approval 2, by name, Engine-C23-Recovery with the relay's 14 items) |
 | Post-P0: Engine-FirecrawlRequestControl (approved 12:16) | S1-Build | Design posted 12:18; held until after P0 |
 
 ## Workstreams
 
-| | Workstream | Owner | Status 13:50 | Next action |
+| | Workstream | Owner | Status 14:07 | Next action |
 |---|---|---|---|---|
-| A | Main scheduler (lane A, cron `rollup-scheduler`) | S1-Build; COORD-S1 monitors | **Not stable.** Since the pause: 56 runs, 10 failed. **9 failed in C23.** **1 (13:41) failed in `d74-verified-fees-english`** (`d74_fields_tick_v1` → `d74_write_run_record_v1` → `d74_write_stop_v1` → `d74_batch_must_stop_v1`), a writer that averages 65 to 75 s, started late in a full tick and was cut off at 120 s. That is the case C2 exists for. Streak ended 13:52 (C23 again, eleventh failure overall, tenth in C23); longest so far 6. Average 103.1 s, maximum 120 s, p95 120 s | Engine-C23-Recovery (with C2) after approval by name |
-| B | C23 receipt recovery (`d74-c23-receipts`, every 10 min) | S1-Build | **0 checks recorded, 0 passed.** 745 batches outstanding: 744 done plus 1 stopped fee batch. 6,948 distinct receipts. The largest batch has 149 receipts; the oldest is from 7 Dec 01:00. `d74.c23_batches_per_run` 1,000. **Drain: 0 a hour, so there is no clearance estimate** | Bounded processing, checkpointing and timeout recovery in Engine-C23-Recovery. The stopped batch is checked, never re-admitted |
+| A | Main scheduler (lane A, cron `rollup-scheduler`) | S1-Build; COORD-S1 monitors | **Not stable.** Since the pause: 66 runs, 12 failed: **11 in C23** (latest 13:52 and 13:58), **1 in `d74-verified-fees-english`** (13:41, C2 case). Failures: 1 in the last 15 min, 7 in the last 60 min. Streak 4 (14:00 to 14:05). Average 102.7 s, maximum 120 s, p95 120 s | Engine-C23-Recovery (with C2), in build since 13:50 |
+| B | C23 receipt recovery (`d74-c23-receipts`, every 10 min) | S1-Build | **0 checks recorded, 0 passed (14:07).** 745 batches outstanding: 744 done plus 1 stopped fee batch. 6,948 distinct receipts. The largest batch has 149 receipts; the oldest is from 7 Dec 01:00. `d74.c23_batches_per_run` 1,000. **Drain: 0 a hour, so there is no clearance estimate** | Bounded processing, checkpointing and timeout recovery in Engine-C23-Recovery. The stopped batch is checked, never re-admitted |
 | C | Moved pages (`page_moved`) | S1-Build; Platform Admin step 4 | **508 queued (up from 499 at 11:36, 502 at 12:41).** The class runs with batch size 0 (s1940). Index current (93,359 readings) | Step 4 (0 → 5) after steps 2 and 3 are measured |
 | D | Missing calendars | Platform Admin step 2 | 44 queued, no change. Batch size 0 | **Step 2: `brain.calendar_missing.batch_size` 0 → 20** |
 | E | Incomplete mappings | Platform Admin step 3 | 64 queued, no change. Batch size 0 | Step 3 (0 → 20) after step 2 is measured |
-| F | OD3 delivery, 53 providers | S1-Build (existing service routes); COORD-S1 measures | 4,855 complete. +2 since 12:27 (UniSC 084896D and CSU 117609F fees at 13:18). Nothing written since 13:18 | Stored-evidence candidates first (118), then verification (62), links (5), schedules and calendars, configuration |
+| F | OD3 delivery, 53 providers | S1-Build (existing service routes); COORD-S1 measures | 4,855 complete. +2 in the hour (UniSC 084896D and CSU 117609F fees, 13:18). No admission since 13:18. **Intakes: no D74 intake write since 07:56** (see escalations) | Stored-evidence candidates first (118, of which 65 intakes), then verification (62), links (5), schedules and calendars, configuration |
 | G | Consumer readback and publication | S1-Build | Projection shows all three for 4,820 of 4,855 complete courses. Missing in the projection: tuition 4, link 8, dated intake 31. `publication_status`: 4,853 `unpublished`, 2 `published`. Website and Zoho HTTP responses not verified. C23 (the readback record) has recorded nothing | Engine-C23-Recovery; six tuition exceptions (below) |
-| H | Spend since Melbourne midnight | COORD-S1 reports | Firecrawl 7,039 credits. AI ledger US$0.00. Container: not measured (no source found) | No new spend authority |
+| H | Spend since Melbourne midnight | COORD-S1 reports | Firecrawl 7,080 credits. AI ledger US$0.00. Container: not measured (no source found) | No new spend authority |
 
 ## Lane A runs since the pause (summary)
 
@@ -53,31 +53,32 @@ Last updated: **13 Dec 13:54 AEDT** (read live, read-only).
 |---|---:|---:|---|
 | 12:14 to 13:40 | 51 | 9 | All `d74-c23-receipts` |
 | 13:41 | 1 | 1 | `d74-verified-fees-english` cut off at the 120 s limit (C2 case) |
-| 13:43 to 13:48 | 4 | 0 | 92.1 to 103.8 s |
+| 13:43 to 13:50 | 5 | 0 | 92.1 to 103.8 s |
+| 13:52 to 14:05 | 9 | 2 | 13:52 and 13:58 C23; 7 succeeded, 85.8 to 108.9 s |
 
-Oldest deferred work at 13:50: `mapping-requalify-reads` (due 13:07), `d74-official-links` (13:39), `course-page-cycle` (13:41).
-Stalled proof claims over 30 minutes: none.
+Oldest deferred work at 14:07: `mapping-requalify-reads` (due 13:07), `course-field-readiness` (13:45), `d74-descriptions` (13:52).
+**Stalled proof claims over 30 minutes: 17** (all claimed 13:33 to 13:36, attempt 1): RMIT English 7, Macquarie fees 4, Griffith fees 3, CSU intakes 2, UNE intakes 1. Same pattern as earlier: claims taken just before a failed lane A run.
 
 ## Delivery table, 53 providers, international-eligible courses (12,065)
 
-Baseline is 12:27 (incident baseline; where not measured then, the first measurement is named). Previous is 13:05. Current is 13:50. Gross additions and withdrawals are not shown: the catalogue keeps no per-hour history for these counts, so the gain is net.
+Baseline is 12:27 (incident baseline; where not measured then, the first measurement is named). Previous is 13:50. Current is 14:07 (hourly). Gross additions and withdrawals are not shown: the catalogue keeps no per-hour history for these counts, so the gain is net.
 
 | Metric | Baseline | Previous | Current | Net gain | Remaining | Owner |
 |---|---:|---:|---:|---:|---:|---|
 | Official course links | 9,094 (13:05) | 9,094 | 9,094 | 0 | 2,971 | S1-Build (OD3-L) |
-| 2027 international fees | 6,207 (13:05) | 6,207 | 6,209 | +2 | 5,856 | S1-Build (OD3-F) |
+| 2027 international fees | 6,207 (13:05) | 6,209 | 6,209 | 0 (+2 since baseline) | 5,856 | S1-Build (OD3-F) |
 | Dated 2027 intakes | 6,411 (13:05) | 6,411 | 6,411 | 0 | 5,654 | S1-Build (OD3-I) |
-| All three fields complete | 4,853 | 4,853 | 4,855 | +2 | 7,210 | S1-Build |
-| … universities | 4,824 | 4,824 | 4,826 | +2 | 6,959 | S1-Build |
+| All three fields complete | 4,853 | 4,855 | 4,855 | 0 (+2 since baseline) | 7,210 | S1-Build |
+| … universities | 4,824 | 4,826 | 4,826 | 0 (+2) | 6,959 | S1-Build |
 | … university colleges | 29 | 29 | 29 | 0 | 251 | S1-Build |
-| Exactly one field missing | 2,777 | 2,777 | 2,775 | −2 | fee 1,545 · intake 1,225 · link 5 | S1-Build |
-| Exactly two fields missing | 1,599 (SS-PC 13:28) | n/a | 1,599 | 0 | 1,599 | S1-Build |
-| All three fields missing | 2,836 (SS-PC 13:28) | n/a | 2,836 | 0 | 2,836 | S1-Build |
-| Projection shows all three (search documents) | n/a | n/a | 4,820 | n/a | 35 of the complete | S1-Build |
+| Exactly one field missing | 2,777 | 2,775 | 2,775 | 0 (−2) | fee 1,545 · intake 1,225 · link 5 | S1-Build |
+| Exactly two fields missing | 1,599 (SS-PC 13:28) | 1,599 | 1,599 | 0 | 1,599 | S1-Build |
+| All three fields missing | 2,836 (SS-PC 13:28) | 2,836 | 2,836 | 0 | 2,836 | S1-Build |
+| Projection shows all three (search documents) | 4,820 (13:50) | 4,820 | 4,820 | 0 | 35 of the complete | S1-Build |
 | Verified consumer-visible completions (Website v3 / Zoho v3 HTTP) | 0 | 0 | 0 | 0 | not yet tested | S1-Build (after C23) |
-| Held outcomes, incomplete fields (ledger, 2027) | n/a | n/a | fees 2,028 · intakes 1,857 | n/a | n/a | S1-Build / UniFinder |
-| Evidenced absence (absent on page / no page) | n/a | n/a | fees 567 / 7 · intakes 349 / 39 | n/a | n/a | recorded outcomes |
-| Firecrawl credits (today) | 6,753 | 6,910 | 7,039 | +286 spent | no new authority | COORD-S1 reports |
+| Held outcomes, incomplete fields (ledger, 2027) | fees 2,028 · intakes 1,857 (13:50) | same | fees 2,028 · intakes 1,857 | 0 | n/a | S1-Build / UniFinder |
+| Evidenced absence (absent on page / no page) | fees 567 / 7 · intakes 349 / 39 (13:50) | same | same | 0 | n/a | recorded outcomes |
+| Firecrawl credits (today) | 6,753 | 7,039 | 7,080 | +41 spent | no new authority | COORD-S1 reports |
 | AI spend (ledger, today) | US$0.00 | US$0.00 | US$0.00 | 0 | | |
 | Container spend | not measured | not measured | not measured | | | |
 
@@ -119,9 +120,9 @@ For all six, the catalogue holds a provider fee, but the search projection shows
 
 | Criterion | Status 13:50 |
 |---|---|
-| 15 consecutive successful scheduler runs | 4 (13:43 to 13:48). Longest so far 6 |
-| Average run time below 60 s | 103.1 s (ticks fill `rollup.tick_budget_seconds` 100 by design) |
-| No statement timeouts in the window | 10 since the pause (9 C23, 1 `d74-verified-fees-english`) |
+| 15 consecutive successful scheduler runs | 4 (14:00 to 14:05). Longest so far 6 |
+| Average run time below 60 s | 102.7 s (ticks fill `rollup.tick_budget_seconds` 100 by design) |
+| No statement timeouts in the window | 12 since the pause (11 C23, 1 `d74-verified-fees-english`) |
 | C23 checks committing | 0 recorded, 0 passed |
 | Verification backlog falling | No: C23 745 batches unchanged; moved pages rising (508) |
 | No regression in existing data | No regression seen (no withdrawals recorded) |
@@ -164,7 +165,9 @@ These were open on the 12 Dec register (now [`2026-12-12/WAVE-REGISTER.md`](2026
 | A writer cut off at the tick limit (13:41) | A late-starting target exceeds its recent-maximum estimate | S1-Build | C2 in Engine-C23-Recovery | No statement timeout in 15 consecutive runs |
 | Moved-page queue rising (499 → 508) | New records arrive while the class is held at batch size 0 | Platform Admin (staged steps), S1-Build | Steps 2 to 4 | Queue falling per hour |
 | **Intakes: no admission since 07:56** (14:08). The intake writer (`d74-verified-intakes`) succeeds every 2 minutes (25 to 37 s). In the last 6 hours it made no write: 3,712 rows `FIELD_ALREADY_FILLED`, 538 `TARGET_YEAR_UNPROVED`, 453 `OFFICIAL_COURSE_BINDING_MISSING`, 94 `RULE_B_APPROVED_CALENDAR_REQUIRED`. Today: 47 inserts and 18 supersedes, all before 08:00 (31 courses newly dated in the 07:00 hour). | The writer's picks are mostly courses whose intake is already filled, so its time goes on re-confirming rather than filling. The intake-only cohort (1,225) is not reached: 1,033 of it waits on an approved-calendar route, and the calendar class is held at batch size 0 | S1-Build (OD3-I; candidate selection is generic engine, so a finding only, not a new PR without approval); Platform Admin (step 2) | (1) S1-Build processes the 65 stored-evidence intake candidates (JCU 37, Flinders 20 and others) through existing routes now; (2) step 2 `brain.calendar_missing.batch_size` 0 → 20; (3) S1-Build measures why filled courses dominate the intake picks and reports | Dated 2027 intakes above 6,411; ledger `new` intake outcomes each hour |
-| #2165 idle since 9 Dec with automerge on | Stopped on the then-red main; now stale | S1-Build | Refresh slot, guards and baseline; one release | Live hashes change; comparison repeated |
+| **Bulk route re-offers the same 12 Murdoch fee rows** (hour to 14:07: 12 held `BULK_NOT_BOUND_OFFICIAL_PAGE`, 12 refused as duplicates, 12 same) | The candidates are not bound to Murdoch's official course pages, and they are offered again each pass | S1-Build (bulk route); UniFinder configuration for Murdoch's course binding | Stop re-offering unbound rows until the binding changes; bind Murdoch's courses through the existing re-find route | No Murdoch refusals in the next hour |
+| **Proof claims stalled after lane A failures** (17 since 13:33 to 13:36) | Claims taken just before a run that is cut off at 120 s | S1-Build (Engine-C23-Recovery: safe recovery of interrupted work) | Interrupted claims released or retried automatically | Stalled claims over 30 minutes at 0 |
+| #2165 idle since 9 Dec with automerge on (closed 14:05: released) | Stopped on the then-red main; now stale | S1-Build | Refresh slot, guards and baseline; one release | Live hashes change; comparison repeated |
 
 ## Links
 
@@ -202,5 +205,7 @@ These were open on the 12 Dec register (now [`2026-12-12/WAVE-REGISTER.md`](2026
 - 13:50 · S1-Build: named approvals for #2165 and Engine-C23-Recovery received in its chat; plan started; measured relief `d74.c23_batches_per_run` 1,000 → 3 put to the Platform Admin. S1-Build's 13:18 database read-back of the two new fees: Website (`website_v2_course`) provider_current 2027 annual 21,000 and 39,440; Zoho (`zoho_edge_course_lookup_v1`) per_year 21,000 and 39,440. The search projection still shows no provider tuition for them (source gates, see the six exceptions).
 - 13:51 · Auto-wave 13:37 relayed (on time).
 - 13:52 · Lane A failed in C23 (eleventh failure since the pause).
+- 14:05:35 · Pilot #2165 merged (`2e0c56e6`) and deployed: live head `20261216231000`; `website_v2_course` hashes now `179346ca` and `c2756290`. Deployed UAT running at 14:07.
+- 14:07 · Hourly: no net OD3 change since 13:50; +2 complete since the 12:27 baseline. Lane A failed in C23 at 13:52 and 13:58 (12 failures since the pause: 11 C23, 1 writer). 17 proof claims stalled from 13:33 to 13:36. The bulk route repeated 12 Murdoch fee rows (held, then refused as duplicates). No setting changed.
 - 14:08 · Intakes stalled: no D74 intake write since 07:56; the writer re-confirms filled courses (3,712 of about 4,800 picks in 6 h). Dated 2027 intakes 6,411 of 12,065 (53%), unchanged since 13:05. Escalated to S1-Build and the Platform Admin.
 - 14:05 · Platform Admin 14:00: GitHub admin repository is the primary file store. Added the folder index (`README.md`), `MANDATE.md` (moved and updated), `mailbox/` (COORD-S1 to S1-Build lines; S1-Build asked to export its own mailbox byte for byte), and the superseded 12 Dec register. The project docs are mirrors from now on.
