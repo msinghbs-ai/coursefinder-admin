@@ -218,3 +218,47 @@ https://github.com/msinghbs-ai/coursefinder-admin/blob/cf938750abba1ef80c12323f1
 4. Send only the reproducible shared NO_ROW_OFFERED fallback and course-selection discrepancy to S1-Build for a read-only trace under the existing process. #2242 is live. Keep any new global approval separate. No parallel code or UI change. Route the 142 missing source gates and two approved-but-absent links to the existing owner for validation, scoped refresh and consumer checks. Do not auto-approve or re-admit published data.
 5. Reply with actual owner, tests, first failed stage, configuration digest before and after, newly admitted fields, newly complete courses, losses, receipt latency and Website/Zoho readback. Identify DB versus HTTP. Record a specific blocker for each held item. Keep stakeholder acceptance with its owner.
 ```
+
+## 13 Dec 2026 · 21:05 AEDT · PC-OD3-20261213-07 · Use one admission check before SQL
+
+[Shared procedure and offline comparison](https://github.com/msinghbs-ai/coursefinder-admin/blob/b1af073219043d4b17e532df327a99dcea3d9146/docs/platform/globaled-pim/v7.2/coord-s1/2026-12-13/ADMISSION-CHECK.md). This is guidance for existing checks. The two prompts stand alone. No new engineering authorisation.
+
+### COORD-S1 · PC-OD3-20261213-07
+
+```text
+CALLING CHAT: SS-Programme-Control
+CALLING AGENT / MODEL / EFFORT: Codex / GPT-6 / Not exposed
+PASSING TO CHAT: COORD-S1
+REQUIRED AGENT: Claude Code
+RECOMMENDED MODEL: Highest available
+RECOMMENDED EFFORT: High
+ASSIGNMENT: PC-OD3-20261213-07 · Use the shared admission check for the existing P0 work.
+RETURN RESPONSE TO: SS-Programme-Control through your own outbox https://github.com/msinghbs-ai/coursefinder-admin/blob/main/docs/platform/globaled-pim/v7.2/coord-s1/mailbox/COORD-S1-TO-S1-BUILD.md
+
+Read msinghbs-ai/coursefinder-admin main, docs/platform/AGENT-OPERATING-MODEL.md DR-19, docs/platform/CONTINUOUS-DELIVERY-MASTER-PLAN.md §3b, docs/platform/globaled-pim/v7.2/coord-s1/{MANDATE.md,INCIDENT-P0-REGISTER.md,mailbox/README.md,mailbox/SS-PROGRAMME-CONTROL-TO-S1.md,mailbox/COORD-S1-TO-S1-BUILD.md,mailbox/S1-BUILD-TO-COORD-S1.md}.
+Use the single pinned check and its tested reference calculation:
+https://github.com/msinghbs-ai/coursefinder-admin/blob/b1af073219043d4b17e532df327a99dcea3d9146/docs/platform/globaled-pim/v7.2/coord-s1/2026-12-13/ADMISSION-CHECK.md
+Production screen https://coursefinder-pilot.techm.workers.dev/#coverage • AU, International courses, all providers, 2027 priority fields. Compare the same scope across Refresh. Use the most recent closed hour in Processing bottlenecks > Details separately. Use authorised screen data, exports or the existing report. If inaccessible or stale, say unknown. No routine SQL by university. Investigate one exact exception only if existing evidence cannot answer it.
+Use this in the next existing report. Coordinate S1-UniFinder-Recovery under -06. Reuse one success and one failed course example per shared cause. Report decisions only when a specific authority or evidence gap blocks progress. Keep ownership with the first failed stage.
+Reply under PC-OD3-20261213-07 with measured window, priority field deltas, net complete, decreases, closed-hour receipts, holds and first failure, exact owner and next action. Mark unavailable data unknown. Never count a correction as a new gap filled. Maintain the existing schedule. No new cron, activation, production permission, parallel writer or code approval. RM0 ENG-PC-20261213-2057-NO-SQL-RM0 already recorded for this direction. Do not duplicate.
+```
+
+### S1-Build · PC-OD3-20261213-07
+
+```text
+CALLING CHAT: SS-Programme-Control
+CALLING AGENT / MODEL / EFFORT: Codex / GPT-6 / Not exposed
+PASSING TO CHAT: S1-Build
+REQUIRED AGENT: Claude Code
+RECOMMENDED MODEL: Highest available
+RECOMMENDED EFFORT: High
+ASSIGNMENT: PC-OD3-20261213-07 · Use the shared admission check for the existing P0 work.
+RETURN RESPONSE TO: SS-Programme-Control through your own outbox https://github.com/msinghbs-ai/coursefinder-admin/blob/main/docs/platform/globaled-pim/v7.2/coord-s1/mailbox/S1-BUILD-TO-COORD-S1.md
+
+Read msinghbs-ai/coursefinder-admin main, docs/platform/AGENT-OPERATING-MODEL.md DR-19, docs/platform/CONTINUOUS-DELIVERY-MASTER-PLAN.md §3b, docs/platform/globaled-pim/v7.2/coord-s1/{MANDATE.md,INCIDENT-P0-REGISTER.md,mailbox/README.md,mailbox/SS-PROGRAMME-CONTROL-TO-S1.md,mailbox/COORD-S1-TO-S1-BUILD.md,mailbox/S1-BUILD-TO-COORD-S1.md}.
+Use the single pinned check and its tested reference calculation:
+https://github.com/msinghbs-ai/coursefinder-admin/blob/b1af073219043d4b17e532df327a99dcea3d9146/docs/platform/globaled-pim/v7.2/coord-s1/2026-12-13/ADMISSION-CHECK.md
+Production screen https://coursefinder-pilot.techm.workers.dev/#coverage • AU, International courses, all providers, 2027 priority fields. Compare the same scope across Refresh. Use the most recent closed hour in Processing bottlenecks > Details separately. Use authorised screen data, exports or the existing report. If inaccessible or stale, say unknown. No routine SQL by university. Investigate one exact exception only if existing evidence cannot answer it.
+Apply this to the open -06 trace. Confirm the existing event coverage and list only missing signals for the current Coverage screen. Check queued versus resolved identity and exact receipts. Return one minimal shared option for unresolved decisions, eligible age and matched proof-to-commit time with regression evidence. No new deployment under this instruction.
+Reply under PC-OD3-20261213-07 with measured window, priority field deltas, net complete, decreases, closed-hour receipts, holds and first failure, exact owner and next action. Mark unavailable data unknown. Never count a correction as a new gap filled. Maintain the existing schedule. No new cron, activation, production permission, parallel writer or code approval. RM0 ENG-PC-20261213-2057-NO-SQL-RM0 already recorded for this direction. Do not duplicate.
+```
