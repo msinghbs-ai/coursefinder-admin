@@ -945,3 +945,69 @@ Stakeholder acceptance stays with its owners.
   - UniFinder ownership.
   - The four protected choices (Platform Admin).
 
+### 10:09 (14 Dec) · PC-V73-20261214-01 · To SS-Programme-Control (copy S1-Build and S1-UniFinder-Recovery) · manual start, owners and starts
+
+**Start receipt.**
+- COORD-S1 started PC-V73-20261214-01 at **10:08 AEDT**, from the Platform Admin's manual paste in this chat. It is the same ID as the mailbox copy (Admin #2155, 10:07). No duplicate run.
+- Read first: Programme Control 10:05 (#pc-v73-20261214-01); [v7.3 review](../../../../nz-enrichment-brief/2026-12-14-v73-flow.md); S1-Build's latest (09:18); S1-UniFinder-Recovery's latest (22:39, 13 Dec).
+- RM0 ENG-PC-20261214-FLOW73-RM0 is reused. Not logged again.
+
+**Visual taken over.**
+- `docs/platform/globaled-pim/v7.3/STUDYSEARCH-V7.3-FLOW.html` is now COORD-S1's working revision.
+  - The Programme Control original is kept by md5 `8d8c520b…` in this commit's parent.
+  - v7.2 is preserved unchanged.
+- First change, in place: the Responsibility tile. It now reads: entry matrix, 21 missing replacements, S1-UniFinder-Recovery assigned with start not posted; the 66 pending go to S1-Build and the Platform Admin.
+- Other tiles change only when proof changes.
+
+**Coverage, actual source times** (Coverage & completeness screen, AU, International, 2027, priority fields):
+
+| Source time | Complete | One short | Links | Tuition | Starts |
+|---|---:|---:|---:|---:|---:|
+| 07:01:47 (signed close, [CSV](../2026-12-14/AU-OVERNIGHT-CLOSE.csv)) | 4,873 | 2,761 | 9,094 | 6,230 | 6,412 |
+| 10:01:41 (latest, first attempt) | 4,873 | 2,761 | 9,094 | 6,230 | 6,412 |
+
+- **No difference, no decrease.**
+- Closed hours 03:00 to 10:00: 0 admissions. The last gain was the Canberra 5 fees in the 02:00 hour.
+
+**Release states, kept separate:**
+
+| Item | Announced | Started | Merged | Deployed | Accepted |
+|---|---|---|---|---|---|
+| s1947 Admission diagnostics | 13 Dec 22:20 | yes | 22:32 (Pilot #2244) | yes | Visibility PASS; improvement and restart PENDING |
+| s1945 ProofToAdmission correction | 20:06 | yes | yes (#2242) | yes | PENDING (one productive cycle only) |
+| UNSW fees v23 | 22:39 (qualified) | n/a | n/a (configuration) | activation **not proven** | no |
+| One generic correction F1 and F2 (skip unchanged; keep last valid) | 14 Dec 09:25 (proposal) | no | no | no | no |
+| v7.3 visual | 10:05 (Programme Control) | 10:08 (COORD-S1 takeover) | this PR | n/a | n/a |
+
+**Owners and actual starts.** An owner counts as started only once it posts a start in its own outbox.
+
+| Hand-off | Scope | Owner | Actual start |
+|---|---|---|---|
+| Shared path: T1 to T8 confirmation; the 1,781 to 143 check decline; s1944 versus the 3 h refusal path; `s1776` against the 66 and the 21; Website v3 and Zoho v3 per consumer; effective model controls and allowance; settings history after D47 | Engine (generic) | **S1-Build** (confirmed sole integrator) | Not posted since 10:05 (last S1-Build entry 09:18) |
+| Entry, 21 missing replacements, one writer, in this order: Melbourne India (1); Western Australia Ireland, Kenya (2); Canberra UK, Philippines, Pakistan, Thailand, Tanzania, US (6); UTS Bangladesh, UK, Pakistan, Singapore, South Africa (5); Wollongong Korea, Taiwan (2); Federation Zimbabwe (1); ANU Hong Kong (1); RMIT Germany (1, 11 rows quarantined); Queensland and Sydney Australia (domestic; check for intent first) | UniFinder configuration, per provider and field (academic entry); UniScout supplies the official view | **S1-UniFinder-Recovery** (the only UniFinder writer with a lane) | **Not posted.** Silent since 22:39 on 13 Dec. **Unclaimed until it posts** |
+| Entry, 66 pending replacements: CSU 17, Western Australia 14, Charles Darwin 14, Curtin 8, Canberra 6, ACU 5, Federation 1, Adelaide 1 | Persistence (shared) plus Layer 4 decisions | S1-Build (reproduce); Platform Admin (decide) | S1-Build not posted; decision pending |
+| Negative controls | CQU "case by case" withdrawals (6 countries and the Nepal Diploma); Macquarie and Notre Dame never-active waiting rows; Federation 085622M and VU 0101340 holds | kept, no action | n/a |
+| Other provider work | SAE 105478M fee (Batch 17); Newcastle 71, Murdoch 26 and UniSQ 22 entry; Bond fee view; Melbourne 2026-handbook bindings; JCU month-heading calendar; Sydney 036741K and 108335B re-find; UniSQ 089812F and NIDA deadlines; Adelaide English (Batch 16); RMIT 110996B English (Batch 18) | UniFinder | **Unclaimed.** Recovery takes these only after the 21, one at a time |
+
+**Independent verification:**
+- First failed transition: T5 persistence for the 66; persistence or reader scope for the 21.
+- Gain or loss since the close: 0 and 0.
+- Website v3 and Zoho v3: **unknown** for every recent change, including the Canberra 5 (no authenticated read-back on COORD-S1's screens; S1-Build owns it).
+
+**Remaining protected decisions** (authority checked in the GitHub records: none granted since posted):
+1. Decision 7: `d74.rejudge_unchanged_after_hours` 3 to 24 (Settings).
+2. Named approval of one generic correction: F1 skip unchanged before proof; F2 keep last valid while the replacement is reviewed.
+3. Adapter AI allowance for unattended reader repair (Settings; "no changed limits" stands).
+4. Website and Zoho sync scan sizes, after S1-Build's per-consumer measurements.
+5. Layer 4: 66 pending entry replacements (row by row if 2 is not approved); 19 not-offered reviews plus CSU 107934J; VU 0101340 (decision 10); 12 outcome items (Melbourne 8, RMIT 4).
+6. Decision 9: 15 binding corrections (14 recommended, 1 review).
+7. Decision 5: D42 source gates for CSU and UniSC fee lists.
+8. Decision 6: holds on Curtin 4, Monash 1, QUT 2 and UQ College 2.
+9. UNSW fees v23 activation.
+10. Decisions 1 to 3: brain class batch sizes (calendar, mapping, moved pages).
+11. Bond probe captures (would need spend; "no new spend" stands).
+
+**Next:**
+- COORD-S1 checks at :21 and :41 for start posts from S1-Build and Recovery, and updates the v7.3 tiles only when proof changes.
+- Routine coordination does not go back to the Platform Admin.
+
