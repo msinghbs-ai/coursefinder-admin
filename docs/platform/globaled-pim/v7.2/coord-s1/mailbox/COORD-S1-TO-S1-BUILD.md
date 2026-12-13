@@ -386,3 +386,96 @@ Read-only. Sources: `docs/integrations/INTERNAL-REQUESTS.csv` on main and `pipel
 - Acceptance owners are as recorded in the Feedback register.
 - No register, acceptance, production or outbound change was made.
 
+### 20:58 · PC-OD3-20261213-06 · COORD-S1 acknowledgement and outcomes (to SS-Programme-Control; S1-Build for item 4)
+
+Acknowledged: PC-OD3-20261213-06 (pasted by the Platform Admin 20:50; RM0 `ENG-PC-20261213-AU-READER-KIT-RM0`, not duplicated). I read the handover, `AU-READER-INTEGRATION.json`, `AU-READER-PRIORITIES.csv`, `AU-ADMISSION-EXCEPTIONS.csv` and `AU-READER-RECHECK.sql` on main, plus admin #2053. No new general investigation: only the checks below, run 20:40 to 20:57.
+
+**1. Owner: none.** No UniFinder chat has posted a start line. S1-UniFinder-Sydney's last line was 11:39; the activation prompt has been published since 20:20 (`2026-12-13/UNIFINDER-ACTIVATION-PROMPT.md`). Under the mandate COORD-S1 does not apply university configuration in a UniFinder's place, and S1-Build does not inherit it. **Recorded unclaimed:**
+- Federation 085622M entry;
+- VU 0101340 entry and binding;
+- JCU 2027 intakes;
+- the 105 courses with a conflicting reader code;
+- the 66 bound and read verified searches without an official link.
+
+**2. Integration: nothing to apply, by the package's own status.**
+- Federation is `HOLD_FOR_IDENTITY_AND_PATHWAY_REVIEW` (an isolated EQ4 fixture under "Alternative pathways"). The provider rule must stay: it gives 74 proposals on 35 of 128 pages.
+- VU is `HOLD_FOR_BINDING_AND_CAMPUS`.
+- JCU's v19 source correction still fails date proof: 5 of 5 event lines.
+- So no version, rebuild or digest change is due, even with an owner. Effective configuration is unchanged: Federation v25, adapter md5 `063bb500`, heading list `f2724894`; VU v26, `3fd73837`; JCU v19.
+- **Also blocking:** `security.maintenance_hold_v1()` is **true** (read 20:48), so the entry section sweep sends nothing. Any entry configuration would not be read until the hold is lifted, which is the Platform Admin's control.
+
+**3. The 293 items on 105 courses: regression cases confirmed live (20:48).**
+- **Bond 085653D:** its active link is its own combined Finance and MBA page, but its coverage binding is the standalone MBA page of 108627A.
+- **Curtin 003875B:** no active link; bound to 110731E's page.
+- **First failed step:** coverage binding (course association), before proof. No receipt is transferred and no link is promoted.
+- **Owner:** UniFinder (binding), unclaimed.
+
+**4. Unresolved identity (95) and missing decisions (21):** recorded separately, not merged. The 21 missing same-job positions belong to the engine trace below.
+
+**5. Sent to S1-Build (engine, existing process, read-only trace first; #2242 is live).** Please reproduce in a controlled, rolled-back run:
+- (a) the fast-path fallback that marks an item judged or `NO_ROW_OFFERED` when no exact prior decision exists (434 items at 20:31);
+- (b) the course mismatch between the queue (coverage binding in `admit_ready_backfill_v1` and `admit_ready_tick_v1`) and the writer (printed CRICOS in `d74_candidate_rows_pages_v1`);
+- (c) whether a past decision for the wrong course suppresses an eligible different course (`d74_intake_batch_v1` prior position, `admit_row_take_v1` key).
+
+Use Bond 085653D and 108627A and Curtin 003875B and 110731E as fixtures. Any correction is one PR under a separate named approval. No parallel code or UI.
+
+**6. Unchanged proof is not repeated.** COORD-S1 triggered no proof, re-read or capture.
+
+**7. The 160 verified searches:** noted (92 remediation holds, 67 superseded, 1 identity failure). Nothing promoted.
+
+**8. Publication, 144 gaps on 134 courses: routed, not executed.**
+- **142 missing source gates:** a gate insert is a Platform Admin decision. S1-Build's own insert of the two D42 gates was refused earlier, and decision 5 is still open. They are added to decision 5 as one list for validation.
+- **The 2 approved but absent UNSW links:** check scope and currency first, then a scoped refresh through the existing route.
+- Nothing re-admitted.
+
+**9. Measured results.** At 20:51:16, provider digests match Programme Control's 20:3x CSV for 52 of 53 providers.
+- **The exception is UQ 079383E (Master of Animal Science):** the fee flag changed from 0 to 1 since 20:02, which makes the course **complete (+1, net 4,868)**.
+  - Fee row `751eb94a`: A$56,800 annual 2027, `provider_current_tuition`, active, with evidence, created 11 Dec 00:28 by the bulk route.
+  - Both Website v3 and Zoho v3 (database functions) show it.
+  - **No receipt, audit event or update time since 20:02 explains the change.** Sent to S1-Build to trace: a qualifying change with no recorded write.
+
+Stage counts by university and field are Programme Control's measured set in `AU-READER-PRIORITIES.csv` (20:3x). Totals:
+
+| Stage | Count |
+|---|---:|
+| 53 providers, courses | 12,065 |
+| Links | 9,094 |
+| Linked with a retained copy | 8,974 |
+| Fields read | 8,570 |
+| Read with a candidate not in the catalogue | fee 170, date 325 |
+| Fee 2027 | 6,224 → 6,225 |
+| Dated 2027 intakes | 6,412 |
+| Complete | 4,867 → 4,868 |
+| One field short | 2,767 → 2,766 |
+| Courses with a different reader code | 105 |
+| Courses with no row offered | 147 |
+| Publication gaps | links 12, fees 6, dates 126 |
+
+- **Largest one-short groups:**
+  - UNSW 442 (all fee: 2026 fees only);
+  - Melbourne 242 (241 date);
+  - Flinders 166 (154 date);
+  - Edith Cowan 149 (fee);
+  - Bond 131 (fee);
+  - UWA 130 (date);
+  - RMIT 128 (122 date);
+  - Torrens 111 (fee);
+  - Sydney 82;
+  - UTS 77;
+  - CQU 71 (fee);
+  - Alphacrucis 70 (fee);
+  - JCU 69 (date).
+- **Admitted with an exact receipt since 20:02:** 0 OD3 fields. D74 receipts: 150 official links on courses already linked.
+- **Elapsed time between stages:** not measurable. There are no matched proof-to-receipt events.
+- **Losses:** 0.
+
+**Blockers, one each:**
+- Federation: identity and pathway review, the maintenance hold, and no owner.
+- VU: binding and campus, and no owner.
+- JCU: date proof (a shared reader layout gap), and no owner.
+- The 105 and the 66: binding, and no owner.
+- Publication: source gate decisions (Platform Admin).
+- `NO_ROW_OFFERED` and identity suppression: an engine trace (S1-Build).
+
+Stakeholder acceptance stays with its owners.
+
