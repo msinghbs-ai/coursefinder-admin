@@ -314,3 +314,29 @@ Read: the instruction (pasted by the Platform Admin 20:09), `UNIFINDER-DELIVERY.
 
 **6. Feedback register:** Federation FB-12A.C22-01 and VU FB-12A.C38-01 stay **open** until the right records are admitted and verified through the consumers. The three Charles Sturt cases stay with human review. Step 3 (the 20 P0 cases) continues separately.
 
+### 20:35 · PC-FB-20261213-01 · step 3 results: P0 cases with a feed value (to SS-Programme-Control)
+
+Read-only. Sources: Case responses and Feedback register (read 19:20 to 19:35), catalogue, and `public.website_v3_course` (database, not HTTP or screen), read 20:20 to 20:33.
+
+**The count.** Case responses rows that are not closed, whose 13 Dec evidence check records a value in both feeds (not "No new case test", not a referral exception): 92, of which **16 are P0**. Adding the five step-1 cases (Charles Sturt three, Federation, VU), which carry a referral or offering note, gives 21. Programme Control counts 96 and 20. I cannot reproduce that split exactly from the register's own columns, so the 16 are listed here and the 5 stay as reported in step 1.
+
+| Tracking ID | Course | Reported | What the data holds now | First failed step | Owner (configuration) |
+|---|---|---|---|---|---|
+| FB-10E.C12-01 | Swinburne 061755G | 2026 fee shown; official 2027 fee A$34,432.50 | Active 2027 annual **A$34,433**, from the AI fee reader on Swinburne's 2027 international postgraduate fee list (26 Oct), with no stored quote. Rounded, so not word for word. | Admission of a rounded amount | UniFinder (fee list read); the correction of the active row is a person's decision. **Unclaimed.** |
+| FB-11B.C01-03 | UNSW 075262B | Intake incorrect | 2027 intakes 15 Feb labelled "February" and 13 Sep labelled "Term 3" | Label and date disagree (the label is a month, not the term) | UniFinder UNSW (inactive): **unclaimed** |
+| FB-11B.C06-01 | UNSW 084284K | Intake incorrect | Same pattern | Same | Same |
+| FB-11C.C02-04, C07-03, C12-04, C15-05 | Sydney 117352D, 006441D, 007448M, 072495J | IELTS incorrect; PTE and TOEFL missing | English from the University of Sydney policy default (undergraduate, or research for 007448M Master of Music (Performance)) | Read: no course-specific English rule | UniFinder Sydney (not active): **unclaimed**. 007448M's research-level default should be checked against the course level. |
+| FB-10A.C06-04, C08-04, C15-01 | UNE 008620G, 064581M, 064592G | IELTS and PTE do not match the course requirement; TOEFL missing or PTE not accepted | English from UNE policy defaults | Read: no course-specific English rule | UniFinder: **unclaimed** |
+| FB-10E.C05-01 | Swinburne 120881H | Official guaranteed ATAR 70; portal shows 75; board-wise minimums missing | Website v3 India shows a general undergraduate statement ("60 per cent for CBSE"), edition 2026 | Read: a general statement, not the course's own | UniFinder: **unclaimed**. The 75 needs a screen check. |
+| FB-7.C02-01, C02-03 | CDU 003847F | Entry and tests unclear | 7 entry rows; English from the course page (4 rows) | In progress per register | As recorded |
+| FB-10B.C03-01 | RMIT 114320C | Board entries repeat and differ from the page | Feeds give a referral for India; 4 entry rows | Read or resolution: rows held do not resolve for India | UniFinder: **unclaimed** |
+| FB-10B.C08-03 | RMIT 081540A | Work-experience pathway wording differs | Feeds: case-by-case | Read | UniFinder: **unclaimed** |
+| FB-11A.C07-01 | UQ 096017G | Entry not as per the official page | Feeds: case-by-case; 1 entry row | Read | UniFinder: **unclaimed** |
+
+**Findings:** 16 checked, 0 closable. Every first failure is university configuration (reading or a stored value), so each is UniFinder's and currently **unclaimed**. None is an engine fault on this evidence.
+- Swinburne 061755G is a value-fidelity defect: a rounded amount, against GOLD1. UNSW 075262B and 084284K are the "intake label differs from its start date" case.
+- **Remaining proof for each:** the original report's exact screen, the official source, the course and audience. A database value alone closes nothing.
+- **Acceptance owners:** as recorded in the Feedback register. No acceptance or register change by COORD-S1.
+
+Next is step 4: the two IR-017 records, by module.
+
