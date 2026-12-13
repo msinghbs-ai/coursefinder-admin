@@ -1,0 +1,92 @@
+{
+  "batch": "12",
+  "target_edition": 2027,
+  "review_branch_baseline": "d8b067aa4c951e0781687ca34544f86414045d93",
+  "pilot_contract": {
+    "commit": "c07b5b6d51dc0d3121a266543d77ee0a5b443c7a",
+    "rule0_blob": "651165885680c13c0042b337d9e115d9319139df",
+    "path": "supabase/migrations/20261214140200_cf247_s1882_refind_pages_once_per_university.sql",
+    "blob_sha": "7f8f686d8f2e3a40541ad8fe0aeba6498d30a6c7",
+    "course_page_refind_v1_definition_md5": "691e380128e3062763f7469d80bb13e7",
+    "course_page_refind_pages_v1_definition_md5": "7ab4a30da75b8cc34f18f2ae05ff89c9"
+  },
+  "live_deltas": [],
+  "review_deltas": [
+    {
+      "kind": "provider_reader_rule",
+      "provider": {
+        "id": "e47a940d-186f-4a17-bb22-2b794b73248c",
+        "name": "Australian National University",
+        "registration": "00120C",
+        "registration_evidence_id": "2fb1aa42-171a-432b-b6aa-715083a2a5f2",
+        "registration_evidence_sha256": "110ecc9cfee5ae995156c617eb0956ab3dadba3a683181d08bf6cb4299e8dc8f"
+      },
+      "field": "all",
+      "mapping": {
+        "active_version": 14,
+        "sha256": "eb0075f94b3cccc31598556b9a95cb064598522fff534a44b3270bebffb3d97f",
+        "qualified_reader_build": "904a50366d00",
+        "later_qualified_version_not_substituted": 17,
+        "change": null
+      },
+      "current": {
+        "key": "course_page_preference",
+        "provider_rule": null,
+        "selected_current_page_editions": {"edition_neutral": 13, "2026": 4, "2027": 0},
+        "active_rules": [
+          {"id": 224, "field": "all", "key": "course_code_patterns", "value_sha256": "895788fd750f586b9801919b66f4dcd30182d5dbcc3cb1e0390a7a644ac3f1b6"},
+          {"id": 148, "field": "all", "key": "path_year_segment", "value_sha256": "f73837867df42fc95205ce2f78010095362bea7f58f1b1872cac7d7a9071151f"},
+          {"id": 170, "field": "fees", "key": "year_sources", "value_sha256": "5a1c97c675f1e0ab9815f173bbf17e52246cacd834866c67d6ae9de124cd0803"}
+        ]
+      },
+      "trial": {
+        "value": [
+          "(?i)^https://programsandcourses[.]anu[.]edu[.]au/{year}/program/(?:7410xmacts|7414xmacct|7420xmactp|basia|bcomm|bcomp|bgene|bmeds|bpnp|cnste|cpast|hcomp|mapac|mapf|vaaad|vantp|vapf)/?(?:[?][^#]*)?(?:#.*)?$"
+        ],
+        "value_md5": "5d1d3430819b34d09f7766622ef8302b",
+        "value_sha256": "0c100ed90e17228e511db5ac8b5f6a0a371d394fbb700b46325a6c47a2f63120",
+        "selected_courses": 17,
+        "selected_program_codes": 17,
+        "old_and_target_pages_uniquely_prove_same_cricos": 17,
+        "single_preferred_page_matches": 17,
+        "projected_rebinds_after_separately_authorised_dry_run": 17,
+        "selected_target_pages_with_active_official_links": 17,
+        "target_2027_proof_evidence": 17,
+        "target_2027_intake_proof_rows": 34,
+        "manual_locks": 0,
+        "open_official_link_layer4_items": 0,
+        "prior_refind_receipts": 0,
+        "broad_pattern_held": {
+          "projected_nonmanual_rebinds": 276,
+          "target_pages_with_d74_2027_proof": 135,
+          "target_pages_without_d74_2027_proof": 142,
+          "manual_bindings_protected": 1,
+          "multi_page_courses_without_single_2027_match": 4
+        },
+        "stored_only_taught_targets_held": ["6459XGCACC", "6192XGCPPP", "6600XGDSCI"]
+      },
+      "service_contract": {
+        "function": "security.reader_rule_set_v1",
+        "definition_md5": "66c2fd7bbcc48be983441d09d3093bd2",
+        "arguments": {
+          "p_scope": "provider",
+          "p_provider": "e47a940d-186f-4a17-bb22-2b794b73248c",
+          "p_field": "all",
+          "p_key": "course_page_preference",
+          "p_value": [
+            "(?i)^https://programsandcourses[.]anu[.]edu[.]au/{year}/program/(?:7410xmacts|7414xmacct|7420xmactp|basia|bcomm|bcomp|bgene|bmeds|bpnp|cnste|cpast|hcomp|mapac|mapf|vaaad|vantp|vapf)/?(?:[?][^#]*)?(?:#.*)?$"
+          ],
+          "p_reason": "ANU stores generic or 2026 and explicit 2027 program pages for these 17 active taught courses. Both pages uniquely print the same CRICOS code; the selected 2027 page is already an active official link and has exact D74 2027 intake proof. Bounded allowlist only. It chooses the page of record and does not admit any field value. Batch 12; activation and any re-find remain in the authorised integration lane."
+        },
+        "validator": "security.reader_rule_check_v1",
+        "validator_definition_md5": "6307184be3e46da4a215ecf6ad2f9747",
+        "validated": true,
+        "invoked": false,
+        "activation_lane": "authorised integration lane only",
+        "required_post_apply_test": "security.course_page_refind_v1(course_id, reason, false, actor) for the 17 selected courses",
+        "repoint_invoked": false
+      }
+    }
+  ]
+}
+
