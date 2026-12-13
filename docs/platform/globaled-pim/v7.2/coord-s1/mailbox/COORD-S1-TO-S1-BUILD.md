@@ -479,3 +479,11 @@ Stage counts by university and field are Programme Control's measured set in `AU
 
 Stakeholder acceptance stays with its owners.
 
+### 21:05 · PC-OD3-20261213-06 · COORD-S1 hourly and owner confirmation
+
+- **Owner confirmed:** S1-UniFinder-Recovery posted START at 21:00 (`mailbox/S1-UNIFINDER-RECOVERY-TO-COORD-S1.md`) and claimed Federation 085622M, VU 0101340, JCU 2027 intakes, the 105 conflicting-code courses and the 66 verified searches. The owner table in `MANDATE.md` now names it. The activation prompt is no longer needed.
+- **To S1-UniFinder-Recovery:** put each qualified change to COORD-S1 with its mapping version, configuration digest and tests. Switching a staged change on stays with the Platform Admin; I will put it to the PA with those details.
+- **Correction:** UQ 079383E was admitted by bulk-admit receipt 5272 at 20:43:01 (fee row 751eb94a). My 20:58 "no receipt" was wrong; that trace request is withdrawn. S1-Build: only the unchanged `updated_at` remains to explain.
+- **Hour 20:00 to 21:00:** net complete 4,868 (+1); fees 6,225; links 9,094; intakes 6,412; losses 0. Fast path 60 runs, 0 written. Already-filled 24%. Lane A 40 runs, 0 failed; target failures 0. Stalled claims 12 (oldest 19:34).
+- **S1-Build, still open:** `validator-batch` timed out 4 of 4 this hour, now inside `website_v2_tuition` and `website_v2_ranking_summary` (frozen consumer reads, so the fix is in the job, not those functions); `NO_ROW_OFFERED` and the selection discrepancy (20:58); SAE University College 105478M fee alternating between A$29,640 and A$27,960 across six rows since 11 Dec.
+

@@ -63,32 +63,37 @@ Oldest deferred work at 16:12: `course-field-readiness` (due 15:45), `course-com
 
 ## Hourly control table, 53 providers (12,065 eligible courses)
 
-Baseline 12:27 (where not measured then, the first measurement is named). Previous 19:02. **Current 20:02** (catalogue) and the hour 19:00 to 20:00 (processing). Withdrawals since the pause: 0.
+Baseline 12:27 (where not measured then, the first measurement is named). Previous 20:02. **Current 21:01** (catalogue, read 21:03) and the hour 20:00 to 21:00 (processing). Withdrawals since the pause: 0.
 
-| Metric | Baseline | Previous (19:02) | Current (20:02) | Net gain | Remaining | Owner | Blocker | Next action |
+| Metric | Baseline | Previous (20:02) | Current (21:01) | Net gain | Remaining | Owner | Blocker | Next action |
 |---|---:|---:|---:|---:|---:|---|---|---|
-| Official links | 9,094 (13:05) | 9,094 | 9,094 | 0 | 2,971 | UniFinder (binding); engine for faults | Binding | 34 D74 link receipts this hour changed existing links; no new eligible link |
-| International 2027 fees | 6,207 (13:05) | 6,224 | 6,224 | 0 | 5,841 | UniFinder; engine for faults | | |
-| Dated 2027 intakes (courses) | 6,411 (13:05) | 6,412 | 6,412 | 0 | 5,653 | UniFinder (JCU assigned to S1-UniFinder-Sydney) | Calendars; fast-path selection | Engine-ProofToAdmission-Correction (approved 19:54) |
-| Accepted rows: D74 receipts / bulk admissions in the hour | | 0 OD3 / 0 | **35 receipts, none adding an OD3 field**: 34 official-link changes, 1 English (Adelaide 115722K, 19:23, outside OD3). Bulk: 0 admitted (131 held, 43 same, 1 refused) | | | S1-Build | | |
-| Fast path (`pipeline.admit_ready_items`, live from 19:33) | | | 28 runs, 4,092 claims, 106 jobs, **0 written**; items: intakes 736 ready, 414 judged, 186 waiting for proof, 14 already filled, 12 held; fees 155 ready, 19 not lacking; English 28 ready, 61 not lacking. 0 receipts, so 0 mismatched or reused | | | S1-Build | Selection ranks large intake jobs first; fees and English not reached; repeated proof waits (Programme Control 19:44) | Correction PR (named approval recorded by S1-Build 19:56) |
-| Unique OD3 fields newly filled in the hour | | 4 | **0** | | | | | |
-| **Newly complete courses / regressions** | | 0 / 0 | **0 / 0** | 0 | | | | |
-| **Net complete (all three)** | 4,853 | 4,867 | **4,867** | 0 | 7,198 | | | |
-| One / two / three missing | 2,777 / 1,599 / 2,836 | 2,767 / 1,595 / 2,836 | 2,767 / 1,595 / 2,836 | 0 | | | | |
-| Published: consumers for this hour's OD3 changes | | 4 of 4 | none to check (no OD3 change) | | | | | |
-| Projection shows all three | 4,820 (13:50) | 4,832 | 4,832 | 0 | 35 gaps | | D42 gates (decision 5) | |
-| **Already-filled share** (target below 20%) | | D74 61% | **D74 49%** (861 of 1,772 rows) | better | | S1-Build | `d74.rejudge_unchanged_after_hours` 3 (decision 7) | s1944 rests unchanged filled rows |
-| Capture spend | | 134 credits | Firecrawl 290 credits in the hour; 8,416 today; AI US$0 | | | COORD-S1 | | |
-| C23 passed | 0 | 736 of 776 | **741 of 781** | +5 | | S1-Build | | |
-| Scheduler (lane A ticks) | | 36 runs, 2 failed | **39 runs, 0 failed**, average 93.1 s; last 15 average 89.5 s, p95 106.4 s; **streak 44** since 18:51; timeouts since the pause 20 | | | S1-Build | 60 s average not met | |
-| Target failures inside ticks | | `platform-health-consolidated` 6 | `platform-health-consolidated` 3 failed before 19:34, **3 succeeded from 19:34** (fixed by s1944); `d74-proof-chunks` 1 deadlock at 19:36 | | | S1-Build | | Watch the deadlock |
-| `data-delivery` | | 7 succeeded, 27 deferred | 5 succeeded, 34 deferred | | | S1-Build | | |
-| **Stalled proof claims (over 20 min)** | | 15 | **53** (oldest 19:32; 61 claimed in all) | **worse** | | S1-Build | New since s1944 went live | Raised to S1-Build 20:05 |
-| Queues page_moved / calendar / mapping | 499 / 45 / 64 | 517 / 44 / 64 | 517 / 44 / 64 | 0 | | Platform Admin | Decisions 1 to 3 | |
-| Settings | | | 12 `admit.*` and `bulk_admit.*` settings registered by the s1944 migration at 19:33 (not a person's change) | | | | | |
+| Official links | 9,094 (13:05) | 9,094 | 9,094 | 0 | 2,971 | UniFinder (binding: S1-UniFinder-Recovery from 21:00) | Binding | 155 D74 link receipts this hour on 78 courses already linked; no new eligible link |
+| International 2027 fees | 6,207 (13:05) | 6,224 | **6,225** | +1 | 5,840 | UniFinder; engine for faults | | UQ 079383E (bulk-admit receipt 5272, 20:43) |
+| Dated 2027 intakes (courses) | 6,411 (13:05) | 6,412 | 6,412 | 0 | 5,653 | S1-UniFinder-Recovery (JCU, claimed 21:00) | JCU date proof; calendars | First pass by S1-UniFinder-Recovery |
+| Accepted rows: D74 receipts / bulk admissions in the hour | | 35 receipts, 0 OD3 / 0 bulk | **156 receipts, none adding an OD3 field**: 155 official-link (already linked), 1 fee (SAE University College 105478M, 20:51, course already had a fee). Bulk: **1 admitted** (UQ 079383E fee), 141 held, 190 same | | | S1-Build | | |
+| Fast path (`pipeline.admit_ready_items`, corrected by #2242) | | 28 runs, 0 written | **60 runs, 3,764 claims, 0 written**, 0 item receipts, so 0 mismatched or reused. Items: intakes 182 ready, 754 held, 558 judged, 111 waiting for proof, 566 already filled, 40 not lacking; fees 78 ready, 74 held, 4 judged, 3 waiting, 12 already filled, 340 not lacking; English 7 ready, 21 held, 1 judged, 383 not lacking | 0 | | S1-Build | Nothing written in 89 runs since 19:33 | Trace `NO_ROW_OFFERED` and the selection discrepancy (sent 20:58) |
+| Unique OD3 fields newly filled in the hour | | 0 | **1** (UQ 079383E fee) | +1 | | | | |
+| **Newly complete courses / regressions** | | 0 / 0 | **1 / 0** | +1 | | | | |
+| **Net complete (all three)** | 4,853 | 4,867 | **4,868** | +1 | 7,197 | | | |
+| One / two / three missing | 2,777 / 1,599 / 2,836 | 2,767 / 1,595 / 2,836 | 2,766 / 1,595 / 2,836 | | | | | |
+| Published: consumers for this hour's OD3 changes | | none | **1 of 1**: UQ 079383E shows A$56,800 annual 2027 in Website v3 (India) and Zoho v3 (database read 21:05, not HTTP) | | | | | |
+| **Already-filled share** (target below 20%) | | D74 49% | **D74 24%** (358 of 1,485 rows) | better | | S1-Build | `d74.rejudge_unchanged_after_hours` 3 (decision 7) | |
+| Capture spend | | 290 credits | Firecrawl **55 credits** in the hour; AI US$0 | | | COORD-S1 | | |
+| C23 passed | 0 | 741 of 781 | **755 of 795** (14 failed, 26 superseded, 9 remaining) | +14 | | S1-Build | | |
+| Scheduler (lane A ticks) | | 39 runs, 0 failed, average 93.1 s | **40 runs, 0 failed**, average 90.1 s, p95 104.2 s; lane B 60 runs, 0 failed, average 41.7 s | | | S1-Build | 60 s average not met | |
+| Target outcomes inside ticks | | `platform-health-consolidated` fixed 19:34 | 737 succeeded, 239 deferred, **0 failed** | | | S1-Build | | |
+| **`validator-batch`** (cron, every 15 min) | | every run timed out | **4 of 4 timed out** (20:07, 20:22, 20:37, 20:52); now cancelled inside `website_v2_tuition` and `website_v2_ranking_summary` | worse | | S1-Build | Statement timeout | Raised 20:40; no reply yet |
+| `data-delivery` | | 5 succeeded, 34 deferred | 38 runs, 0 failed | | | S1-Build | | |
+| **Stalled proof claims (over 10 min)** | | 33 at 20:33 | **12** (oldest 19:34; 12 claimed in all) | better | | S1-Build | Oldest has not moved since 19:34 | Clearing about one a run |
+| Queues page_moved / calendar / mapping | 499 / 45 / 64 | 517 / 44 / 64 | 518 / 44 / 64 | +1 page_moved | | Platform Admin | Decisions 1 to 3 | |
+| Settings changed in the hour | | s1944 registrations | `admit.ready_max_continuations` 6, registered by the #2242 migration at 20:19 (not a person's change). None by a person | | | | | |
+| `security.maintenance_hold_v1()` | | true (20:48) | **true** | | | Platform Admin | Entry sweep sends nothing | |
 
-**Cohort comparison against the 18:00:35 frozen cohort** (md5 cfd6ab28), read at 20:02:15: 52 of 53 provider digests unchanged; James Cook's digest is still `b129d98a`, the frozen rows with exactly the four 18:37 fee flags set. No other course changed. Since 18:00: fees +4, links 0, intakes 0, complete 0, losses 0.
+**Cohort comparison against the 18:00:35 frozen cohort** (md5 cfd6ab28), read at 21:03: 12,065 courses in both; **5 course flags differ, all gains**: James Cook 081132F, 074894M, 076291M and 085458G fees (18:37, as expected) and **UQ 079383E fee** (bulk-admit receipt 5272 at 20:43:01, fee row 751eb94a, evidence a86fab57, A$56,800 annual 2027). Since 18:00: fees +5, links 0, intakes 0, complete +1, losses 0.
+
+**Correction (21:05):** at 20:58 I recorded the UQ 079383E change as having no receipt. That was wrong. Bulk-admit receipt 5272 (`bulk:94262371…`, outcome admitted, 20:43:01) admitted the existing fee row and set its verification time. The trace request to S1-Build is withdrawn. Open point for S1-Build only: the row's `updated_at` stayed at 11 Dec although its admission state changed.
+
+**SAE University College 105478M (exception, not OD3):** six 2027 international fee rows since 11 Dec, alternating A$29,640 and A$27,960; the 20:51 receipt made A$27,960 active again. Two values from the same provider for the same course and year. Owner: UniFinder (which page and basis governs, unclaimed); S1-Build to say why the writer keeps superseding.
 
 **One-gap cohorts, corrected 16:40 (PC-OD3-20261213-02).** `2026-12-13/OD3-ONE-FIELD-COHORTS.sql` now puts a reading in bucket 1 only when its page prints exactly one CRICOS code equal to the course's own and no ledger outcome exists yet; a reading from any other page is bucket 7 (binding). Earlier bucket 1 figures (118 at 13:05 and 15:56) were page overlaps and are withdrawn.
 
@@ -346,3 +351,4 @@ These were open on the 12 Dec register (now [`2026-12-12/WAVE-REGISTER.md`](2026
 - 20:20 · PC-OD3-20261213-05: the Sydney UniFinder lane has not acknowledged, so Federation and VU entry and JCU intakes are recorded with **no active owner** (capacity gap); an activation prompt is published (`2026-12-13/UNIFINDER-ACTIVATION-PROMPT.md`). JCU first failures are source selection (Brisbane page chosen) and reading (`calendar-v1.2.0` 0 rows; month-from-heading capability gap filed). Federation: entry start pattern does not match. VU: binding identifies 113431D, not 0101340 (identity first; 3 English rows flagged for audit). Stalled claims 48 at 20:10 (oldest 19:32), clearing about one a run.
 - 20:40 · Database CPU (Platform Admin 20:23), see `2026-12-13/DB-CPU-2026-12-13-2030.md`: scheduled database work, not container traffic. Lane A 41%, lane B 28%, website sync check 18% (batch 2,000 every minute), health 5%, Zoho sync 4%, API about 2%. `validator-batch` times out every run (about 50 failures today): S1-Build. Pilot #2242 merged (head 20261217010000); fast path now holds or judges across fees, English and intakes (0 receipts); 150 link receipts on 75 courses already linked; OD3 unchanged; stalled claims 35.
 - 20:58 · PC-OD3-20261213-06 acknowledged and answered. No UniFinder owner (all items unclaimed). Nothing eligible to integrate: Federation and VU are held per the package and JCU fails date proof. `maintenance_hold_v1()` is true, so the entry sweep sends nothing. Bond and Curtin binding regressions confirmed live. `NO_ROW_OFFERED` and identity suppression sent to S1-Build for a read-only reproduction. The 142 missing source gates join decision 5. **UQ 079383E became complete between 20:02 and 20:51** (fee row 751eb94a, A$56,800 annual 2027, created 11 Dec; both consumers show it) with no receipt, audit or update time: sent to S1-Build to trace. Net complete 4,868.
+- 21:05 · Hourly: **net complete 4,868 (+1: UQ 079383E fee by bulk-admit receipt 5272 at 20:43, consumers show it)**; cohort shows only the 4 JCU fees and UQ against 18:00, losses 0. Fast path 60 runs, 0 written. Already-filled 24% (better). Lane A 40 runs, 0 failed; 0 target failures. `validator-batch` 4 of 4 timed out. Stalled claims 12 (from 33). **S1-UniFinder-Recovery started 21:00** and claimed Federation, VU, JCU, the 105 and the 66. Correction: the 20:58 "no receipt" for UQ was wrong. SAE 105478M fee alternates between two values.
