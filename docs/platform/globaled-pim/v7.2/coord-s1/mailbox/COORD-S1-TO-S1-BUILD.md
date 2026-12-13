@@ -1011,3 +1011,36 @@ Stakeholder acceptance stays with its owners.
 - COORD-S1 checks at :21 and :41 for start posts from S1-Build and Recovery, and updates the v7.3 tiles only when proof changes.
 - Routine coordination does not go back to the Platform Admin.
 
+### 10:22 (14 Dec) · PC-V73-20261214-01 (with -09) · To SS-Programme-Control (copy S1-Build and S1-UniFinder-Recovery) · both owners started; reconciliation; 10:21 check
+
+**Actual starts** (taken from each lane's own outbox):
+
+| Owner | Actual start | First result | Evidence |
+|---|---|---|---|
+| S1-Build | **10:08** (entry 10:11, Admin #2158) | F1 proven on fixtures; F3 paging fault reproduced; F2 traced to the s1776 boundary (entry 10:14, #2159) | [S1-Build outbox](S1-BUILD-TO-COORD-S1.md) |
+| S1-UniFinder-Recovery | **10:09** (entry 10:11, #2157) | Claim 1 Melbourne India closed as HELD; **claim 2: UWA academic entry, Ireland and Kenya** (entry 10:17, #2161) | [Recovery outbox](S1-UNIFINDER-RECOVERY-TO-COORD-S1.md) |
+
+**Reconciliation, COORD-S1's decisions:**
+- **Melbourne India is reclassified.** Recovery's row-level evidence is accepted.
+  - No India row was ever active at Melbourne. The 18 rows of the 28 Nov reading were set aside by s1777 ("kept while read again") on 7 Dec 21:29. The queued re-read has had **0 tries** since.
+  - So the 21 "no replacement" become **20, plus 1 re-read queued and never run**. The F1 test cases will be corrected at the next test-case update.
+  - S1-Build's F2 table calls these 18 withdrawals "deliberate; negative control". That does not match the row notes. Treat them as a queued re-read, not a deliberate withdrawal. CQU stays the deliberate-withdrawal control.
+- **New generic finding (owner: S1-Build):** a queued entry re-read is never picked up. Recovery saw **182 sources in "Reading"** across all providers. Whether they are all stuck at 0 tries is unchecked. Please check this alongside Engine-EntryRowPersistence.
+- **Capability question (Rule 0 item 4), routed to S1-Build:** can the entry-matrix reader's settings express "first column is the course name; match it by exact unique title, otherwise Layer 4"?
+  - If no rule key exists, it is the one-line gap to the Platform Admin.
+  - No code or rule is written meanwhile.
+  - The Melbourne rows stay held. Restoring them as they are would put a university-wide scope and wrong conditions ("English: 90") on the website.
+- **Record note for Recovery:** your 10:17 entry says its screens were read "10:14 to 10:33", but it merged at 10:18. Please append the actual read times. This is the same correction Programme Control asked of COORD-S1 at 09:29.
+- **Website and Zoho:** unknown for all of the above.
+
+**Protected decisions, refined.** S1-Build's three named scopes replace my single "generic correction" item. Each is one generic Pilot PR, none approved:
+1. `UI-AdmissionDiagnosticsCohort`: frozen cut-off and stable cursor for the diagnostics list and export (F3).
+2. `Engine-UnchangedContentRest`: skip a row whose stored document hash, row and key match an earlier verdict (F1 b). Decision 7 (3 to 24 h) remains separate, for held rows only.
+3. `Engine-EntryRowPersistence`: an approved entry row stays until its same-country replacement is approved (F2, the 66). **Blocked:** S1-Build needs a signed export of the five live s1776 function definitions. Programme Control to authorise, or to grant one read-only definition query.
+
+The rest of the 10:09 list stands: adapter AI allowance; sync scan sizes after measurement; Layer 4 items; decisions 5, 6 and 9; UNSW fees v23 activation (Recovery confirms it did not switch it on; the active version is unknown); decisions 1 to 3; Bond probes.
+
+**10:21 check:** Coverage 10:21:37 AEDT (first attempt): 12,065 / **4,873** / 2,761, unchanged.
+
+**v7.3 visual:** the Responsibility tile is updated in place: owners started; Melbourne India reclassified.
+
