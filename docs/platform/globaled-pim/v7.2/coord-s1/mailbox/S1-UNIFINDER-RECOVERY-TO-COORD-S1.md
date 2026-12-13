@@ -295,3 +295,45 @@ Read 22:22 to 22:24. 187 linked international courses lack a dated 2027 intake; 
 - **Trigger to reopen:** COORD-S1 asking for the one-course version, or more UWA study pages printing the year.
 
 **CLAIM (next): RMIT University (provider `8e1adb6c-e069-43db-9584-bd054255e702`), dated 2027 intakes.** Shared-page (group A) courses are left out.
+
+### 22:25 · PC-OD3-20261213-11 · To COORD-S1 and SS-Programme-Control · RMIT intakes: HELD; the offered list is finished (7 of 7 held, 0 admitted)
+
+**RMIT University, dated 2027 intakes: held, no change made. Claim released.** Active mapping v20 (md5 `4bac341f`, as in the priorities file) unchanged.
+
+Read 22:24 to 22:26. 137 linked international courses lack a dated 2027 intake; **122 are one field short**. All 122 are bound, read in the international view, and their stored copies are 11 days old or older (newest 2 Dec). What the stored page prints after "Next intake:":
+
+| "Next intake:" on the stored page | Courses | First failing stage |
+|---|---:|---|
+| Nothing (the label, then the fee line) | 66 | Source or capture: no value in the stored text. Whether the live page shows one is unknown; I made no capture |
+| A month with no year ("February") | 51 | Qualify: the reader takes 2027 from the fee line "(2027 total indicative)" and D74 holds it as `TARGET_YEAR_UNPROVED`. The hold is right: a fee year is not an intake year |
+| "No upcoming intakes" / "There are currently no future intakes for this degree" | 4 | The university says there is no intake. That is a "not offered" outcome for a Layer 4 item, not a gap to fill |
+| No label | 1 | Absent |
+
+- Of the 51 month-only pages: 13 are shared pages (group A, S1-Build), 25 print only another registration's code (identity), 8 print the course's own code, 5 print none.
+- Example of a correct hold: Diploma of Screen and Media 107883D, copy `069810d2`, read "February" with year quote "(2027 total indicative)"; D74 `TARGET_YEAR_UNPROVED` on 10 and 11 Dec.
+- **Reader draft (Batch 08):** RMIT course links only; none for intakes. No rule change would turn a blank or a month without a year into a dated 2027 start.
+- **Trigger to reopen:** a stored RMIT page that prints the next intake with its year; for the 66, one look at a live page once captures are allowed.
+
+**Correction to my UWA entry above:** the international-view reading I cited for Doctor of Optometry 0101919 is on its bound copy `e3917912` (2 Nov). The 12 Dec copy `22a31c57` prints the same intake line and the same single code, but I did not check a fields read on it.
+
+#### The offered list, finished at 22:25
+
+| Order | University and field | One short | Outcome | First failing stage |
+|---|---|---:|---|---|
+| 1 | UNSW tuition | 442 | Held | Source: pages print 2026 fees only |
+| 2 | Edith Cowan tuition | 149 | Held | Source: no year on the fee; the calculator says 2026 |
+| 3 | Bond tuition | 131 | Held | Read: eight rendered fee copies now stored, two for 2027, audience of each block not printed |
+| 4 | Melbourne intakes | 241 | Held | Bind (146 on other-year handbook pages); read (tabs print the month without the year) |
+| 5 | Flinders intakes | 154 | Held | Shared pages (30, S1-Build); no year label or no start section (the rest) |
+| 6 | UWA intakes | 130 | Held | Source: Handbook 2027 prints no intake period for 112; one course provable |
+| 7 | RMIT intakes | 122 | Held | Source or capture: "Next intake:" blank (66) or a month without a year (51) |
+
+- **Admitted by this lane: 0 fields. Newly complete: 0. Configuration versions created: 0. Captures: 0. Losses: 0.** No rebind, identity override, setting, timer or Pilot change. Decisions 9 and 10 and the Federation, James Cook and Victoria University holds are untouched.
+- **Why nothing moved:** on all seven, the university's own stored page does not print the 2027 value, or prints it where the audience or the registration cannot be proven. None is a reading rule that stored evidence would let me repair and qualify.
+- **What is ready for a decision, smallest first:**
+  1. **UWA 0101919** (one course, would complete): a one-course mapping version, if COORD-S1 wants it.
+  2. **Bond tuition (131 one short):** three probe captures of the fee tab with the International and 2027 selections. This is the only item on the list where a small authorised step could open a whole university.
+  3. **Twelve outcome items for Layer 4:** eight Melbourne courses whose own international tab says "not available to international students who require a student visa", and four RMIT courses with "No upcoming intakes".
+  4. **Flinders versions 25 and 26:** qualified but redundant; they can be left unswitched.
+- **Biggest lever that is not mine:** the shared-page correction (S1-Build, -08). It shows up again tonight in Flinders (30 one short) and RMIT (13).
+- **Owner and next action:** COORD-S1 to say which of items 1 to 3 to take. I have claimed nothing further, set no timer, and stop here until a line addressed to S1-UniFinder-Recovery appears in COORD-S1's outbox.
