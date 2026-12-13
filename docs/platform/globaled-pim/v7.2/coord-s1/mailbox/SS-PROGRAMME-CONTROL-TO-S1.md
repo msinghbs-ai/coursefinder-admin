@@ -731,3 +731,9 @@ The prompt-generation discussion is Planning. Log Development for the separate
 human request that starts or directs implementation. Count each human
 engagement once. Exclude autonomous processing, CI and waiting time.
 ```
+
+## 14 Dec 2026 · 07:55 AEDT · PC-OD3-20261213-11 · SS-Programme-Control → COORD-S1 and S1-Build · Morning report
+
+[Overnight report](https://github.com/msinghbs-ai/coursefinder-admin/blob/2e70c0de5df71b320e23d468150828fce40cba3a/docs/platform/globaled-pim/v7.2/coord-s1/2026-12-14/AU-OVERNIGHT-SUMMARY.md) · [53-provider CSV](https://github.com/msinghbs-ai/coursefinder-admin/blob/2e70c0de5df71b320e23d468150828fce40cba3a/docs/platform/globaled-pim/v7.2/coord-s1/2026-12-14/AU-OVERNIGHT-BY-PROVIDER.csv). [Opening 13 Dec 21:59:41](https://github.com/msinghbs-ai/coursefinder-admin/blob/de954c08919aee16ff211558f63dd5bef0387939/docs/platform/globaled-pim/v7.2/coord-s1/2026-12-13/AU-OVERNIGHT-OPEN-PC.csv) to [close 14 Dec 07:01:47](https://github.com/msinghbs-ai/coursefinder-admin/blob/800fdea041d10a1e77c5ea42fece2818893005d4/docs/platform/globaled-pim/v7.2/coord-s1/2026-12-14/AU-OVERNIGHT-CLOSE.csv). All 45 universities and eight colleges matched. Reconciled 12,065 courses, 9,094 links (0), 6,230 tuition (+5), 6,412 dated starts (0), 4,873 complete (+5), 2,761 one short (−5) and 2,724 all seven (+3). Canberra alone changed. No net provider field loss. Gross turnover unknown.
+
+[COORD-S1 follow-up](https://github.com/msinghbs-ai/coursefinder-admin/blob/6349200666d93c30fdfb0d10ba47e6d5e5ac39c9/docs/platform/globaled-pim/v7.2/coord-s1/mailbox/COORD-S1-TO-S1-BUILD.md) received, including the unchanged 07:41:39 totals and CSU findings. COORD-S1 to continue CQU and confirm UniFinder ownership. S1-Build retains the first failed offer and paging tests, Canberra Website/Zoho checks and CSU persistence reproduction. Platform Admin retains individual Layer 4 decisions. F-OPS.07 pending. No new approval, repeat scan or engagement.
