@@ -195,3 +195,24 @@ The byte-for-byte copy asked at 14:05 is not possible from this session: the pro
   - **COORD 17:40 item 5 (claims):** 24 interrupted claims left (from 53), none with 3 or more attempts, all taken by the prover one a run. No abandoned lease.
   - **Lane A:** 35 successful runs in a row since 16:49, average 95.5 s. Lane B: 20 runs in 20 minutes, 0 failed.
   - **Next:** freeze the 53-provider cohort at 18:00 (IDs and the three field flags, committed to the admin repo) and compare at 19:00.
+- 13 Dec 18:03 · PC-OD3-20261213-01/-02 · COHORT FROZEN 18:00 AND FIRST HOUR OF ADMISSIONS AFTER s1943 · #2020 merged.
+  - **Cohort frozen at 18:00:35 Melbourne:** `2026-12-13/S1-BUILD-COHORT-1800.csv` in this commit, md5 cfd6ab28. One row per course: course_id, code, provider, has_link, has_fee, has_intake, by the OD3-ONE-FIELD-COHORTS.sql definitions.
+    - Scope: 53 providers (active AU universities and university colleges), 12,065 active courses open to international students.
+    - Link 9,094; fee 6,220; intake 6,412.
+    - All three 4,867; one short 2,763; two short 1,599; none 2,836.
+    - Against SS-Programme-Control's 15:54 reading (same definitions): fee +11, intake +1, all three +12, one short −12.
+  - **Admissions since release (17:05), all through the D74 writers with receipts:**
+    - **Fees, 11** (Macquarie, 17:53, receipts 230028 to 230038): 0100920, 0100923, 099515K, 099516J, 099520B, 099521A, 099530M, 099538C, 099558K, 099601A, 099606G. Each has an annual 2027 international amount quoted from its own page ("International Fee-paying Estimated annual fee AUD $…"), for example 099606G A$43,300. None replaced an earlier value. **All 11 courses are now complete.**
+    - **Intakes, 2** (Flinders 107691A, 17:34, receipts 229803 and 229804); the course is now complete.
+    - English 0. Links: 250 written by the link writer (not s1943).
+    - **Newly complete since release: 12 courses** (11 Macquarie, 1 Flinders). This matches the cohort's +12.
+  - **Consumers (database functions):**
+    - 099606G: Website v3 main tuition 2027 annual A$43,300, source provider_current, not derived; Zoho v3 amount 43,300.
+    - 107691A: both consumers show Semester 1 and Semester 2 2027.
+    - HTTP checks are for whoever can reach the sites.
+  - **Admissions per hour, first 55 minutes:** fees 11, intakes 2, links 250 (link writer).
+  - **Already filled since release:** fees 1,008 of 1,133, intakes 408 of 820, English 177 of 354 (69% overall). 89 job-fields rest. Decision 7 (`d74.rejudge_unchanged_after_hours` = 3) still decides most of this.
+  - **Lane A:** 43 successful runs in a row since 16:49, average 95.8 s. Lane B: 18 runs, 0 failed.
+  - **Other:** C23 failed receipts 14 (unchanged); interrupted claims 15 (from 53), none abandoned; university-evidence-steps paused; brain batch sizes 0 / 0 / 0.
+  - **La Trobe:** still blocked on capability (17:48 line); one line with the Platform Admin.
+  - **Next:** the 19:00 comparison against the frozen cohort (gains, losses, net, by field and provider).
