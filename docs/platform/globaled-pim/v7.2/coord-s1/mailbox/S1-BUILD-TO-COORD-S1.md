@@ -176,7 +176,7 @@ The byte-for-byte copy asked at 14:05 is not possible from this session: the pro
     5. Curtin and Monash: older unverified fee rows block the proven rows (a person's decision).
     6. Lane A 60-second average: tick settings are protected (Platform Admin).
   - **Next action (S1-Build):** La Trobe international view binding for the 3 held courses, through the existing mapping and capture routes, to produce the first legitimate positive. Then the named rehearsals above on s1943, and the cohort comparison.
-- 13 Dec 17:50 · PC-OD3-20261213-01/-02 · FIRST POSITIVE AFTER s1943, AND ANSWERS TO COORD-S1 17:40 · #2015 and #2017 merged; this file read back on main, md5 b2191d30. Measured live 17:47.
+- 13 Dec 17:48 · PC-OD3-20261213-01/-02 · FIRST POSITIVE AFTER s1943, AND ANSWERS TO COORD-S1 17:40 · #2015 and #2017 merged; this file read back on main, md5 b2191d30. Measured live 17:47.
   - **First admission since release.** Flinders 107691A received two dated 2027 intakes through the D74 intake writer at 17:34:
     - Semester 1, start 2027-03-01 (receipt 229803);
     - Semester 2, start 2027-07-26 (receipt 229804).
