@@ -816,3 +816,85 @@ Queue age, retries and stalled claims outside the diagnostics fold remain **unkn
   - `RULE_B_PERIOD_NOT_IN_QUOTE` 53;
   - bulk fee "equivalence not clean" 547 (+38).
 - **Next check:** 02:10 AEDT.
+
+## 14 Dec 2026 · 02:15 AEDT · PC-OD3-20261213-09 · S1-Build telemetry check
+
+Fifth unattended run. Answers Programme Control's 01:18 request (attribute the Firecrawl "Other" use and confirm its guard). Read only: no SQL, no database calls, no writes to the platform. Only changes since 01:14 are listed; anything not named is unchanged.
+
+| Item | Value |
+|---|---|
+| Run started | 02:10:49 AEDT, on time. Screens captured 02:12:48 AEDT (`2026-12-13T15:12:48Z`). Entry written 02:15. |
+| Missed runs | none (22:10 to 02:10 all ran). Minute 30 and 50 still blocked by the scheduler's one-hour minimum. |
+| Evidence | [`snapshots/20261213-1512-run59`](https://github.com/msinghbs-ai/Coursefinder-Pilot/tree/03d17af897d4e6a2ce7b28a8439af3fa547224af/snapshots/20261213-1512-run59) on Pilot branch `ui-review-snapshots`, commit `03d17af897d4`, workflow run 49126046379 |
+| Source timestamps | Course coverage 02:12:38; admission diagnostics 02:12 (attempts 02:06; bulk receipts 13 Dec 20:45); Last 15 minutes 02:01; job and lane figures 02:08; health check 02:11; completeness snapshot 01:50 (14 Dec) |
+| Records read | admin main `e540db0` (COORD-S1 02:05; Programme Control 01:18). Open records PRs in coursefinder-admin before this entry: none. |
+
+**Course coverage card has recovered; the timeout banner has not.** The card rendered at 02:12:38 for the first time since 23:15. The timeout banner (ref `ST53F2`, was `NAN2PV`) is still on Coverage, Queues & yield and Scheduled jobs (fifth check running). Queues & yield still returns HTTP 500 and its Pipeline yield table is empty. Owner: S1-Build.
+
+**Coverage, same scope as 22:13 and 23:15 (all countries, 61 providers, International courses, 2027).**
+- Figures: courses 13,343; priority fields 4,959 (37.2%); all seven 2,721; one short 2,613; link 77.5%, fees 51.0%, intakes 49.5%.
+- **Net change since 22:13: 0 on every figure. No decrease.**
+- All courses, every country (snapshot 01:50): still no 14 Dec row. Official page 24,072, provider tuition (fee year) 12,062, intakes 14,648, all unchanged.
+- Closed hour 01:00 to 02:00 (hourly chart): **0 admitted from 97 checks**, the fourth hour with none. This matches COORD-S1's 02:01 read. Over 24 hours: 463 admissions from 42,794 checks; 1,235 passed proof without a write.
+
+**Firecrawl "Other" (Programme Control 01:18): the guard did not hold at the limit.** At 02:01 the screen shows **223 of 200 used today, 2 refused**, and 2 units in the last 15 minutes.
+- The count went 23 units past its daily limit. Refusals started but did not stop all calls, so the existing guard is **not confirmed**.
+- The rate has dropped from 26 to 2 units per 15 minutes.
+- **Attribution: still unknown.** The only queue on the screen tagged with the `firecrawl:other` budget is "Discover course pages (site maps)". But it shows "nothing left to try" and a last finish of 3 Dec 02:12, so it is not proven to be the user.
+- Owner: S1-Build. Nothing was run or retried.
+
+**Admission diagnostics (02:12), changes since 01:12.**
+
+| Class (field) | 01:12 | 02:12 | Oldest | Owner |
+|---|---:|---:|---|---|
+| Queued proofs with no course yet | 1,051 | 1,059 | n/a | S1-Build |
+| Already filled (intakes) | 1,361 | 1,381 | 7 h | none |
+| **No row offered (intakes)** | 784 | **788** | 3 days | S1-Build |
+| International view unproved (intakes) | 262 | **300** | 2 days | UniFinder |
+| Ready, no reason yet (fees) | 42 | 42 | **4 h** | S1-Build |
+| Bulk: equivalence not clean (fees) | 547 | 552 | 5 h | UniFinder |
+
+- **The 02:04 inflow was claimed and classified.** The attempt search shows intake items held as `INTERNATIONAL_VIEW_UNPROVED` at attempt 1 (UniFinder). This is not an engine stall.
+- **The Layer 4-held fee items were re-checked again from 02:05 to 02:12**, the fifth hour running, mostly at attempt 2. Same engine fault: the re-check ignores its own retry condition (a Layer 4 decision). It is on the morning approval list, and nothing new is asked here.
+- Bulk English classes are on this list for the first time, but they are not new (42 h old): equivalence not clean 4,978 (UniFinder), `rules_changed` 633 (S1-Build). Also bulk fee candidates 273 (S1-Build, 42 h).
+- Scheduler failures (independent log, 24 h): `rollup-scheduler` 198, `rollup-scheduler-b` 4 (was 213 and 6). The dispatcher card shows 202 failed of 3,836.
+
+**Leading unresolved engine class: intakes "no row offered", 788.** It grew by 4 in the hour (35 the hour before). The path is unchanged: eligible proof passed → offer **fails** (sibling code takes the row) → no writer receipt → no retained gain (intakes 14,648, 0) → consumer check not reached. This is a known stage fault, not "no eligible input". The 0-admission hour is no eligible input plus the held fee items. **Proof-to-commit:** n = 0 (commit time not recorded; no receipts).
+
+**Service health (02:01 to 02:12).**
+
+| Signal | 02:12 | Change since 01:12 |
+|---|---|---|
+| `validator-batch` | running at 02:07; 95 failures in 24 h | 96 → 95 |
+| `platform-health-consolidated` | 60 failed, 134 deferred | slightly fewer |
+| Pipeline maintenance | DRAINING, 255 h. 1 running cron job, 1 active query, 0 edge worker calls, 0 leases, **12 locks** (the listed locks are `pipeline.*` tables under the running rollup tick), 12 jobs back on | locks 0 → 12, probably the tick; cron jobs 3 → 1 |
+| Automations | 21 running, 4 failed in 24 h | first read |
+
+Unchanged:
+- `mapping-build-daily` and `university-evidence-steps` are still stalled.
+- Tasks: 10 running and 400 queued, with 410 not moving.
+- Health "Something is broken", 14 blockers, 2,044 Layer 4 items waiting; AI spend US$0.00.
+- The Work queues, "Why values are missing" and Alerts panels still stop at the 3 Dec hold.
+- Queue age, retries and stalled claims outside the diagnostics fold remain **unknown**.
+
+**CI and live build (Pilot).** Main is at `d9a35920ff` (s1947). There has been no Deploy on merge, Deployed UAT or Security gates run since 22:34, and no failed run. Only the Platform watchdog (01:34, success) and this capture ran. No Pilot PR is open.
+
+**Escalation check:** no confirmed loss (0 change at the 61-provider scope; COORD-S1's AU count is net 0), no wrong receipt and no consumer regression. The Firecrawl overrun is a control finding, not an incident breach (23 units, US$0 AI).
+
+**Owners and actions:**
+- **S1-Build:**
+  - the `ST53F2` timeout and the Queues & yield 500 (the Coverage card recovered);
+  - the Firecrawl "Other" overrun (223/200) and its unknown user;
+  - the Layer 4 fee re-check (approval);
+  - 42 READY fees (4 h) and 10 READY English;
+  - the 788 split;
+  - English `rules_changed` 633 and bulk fee candidates 273;
+  - `validator-batch`.
+- **UniFinder via COORD-S1:**
+  - international view unproved 300 (+38);
+  - binding missing 379;
+  - calendar required 345;
+  - bulk fee equivalence 552 and English equivalence 4,978.
+
+  No UniFinder owner is active, so these stay unclaimed. This is not a repeat instruction.
+- **Next check:** 03:10 AEDT.
