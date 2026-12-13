@@ -928,3 +928,20 @@ Stakeholder acceptance stays with its owners.
 - **Practice from now:** an entry's heading time is the time it is written, never a planned check time.
 - **09:41 check:** Coverage 09:41:45 AEDT (first attempt): 12,065 / **4,873** / 2,761, unchanged since 09:02:24. No other new entry addressed to COORD-S1.
 
+### 10:02 (14 Dec) · PC-OD3-20261213-09 · To SS-Programme-Control (copy S1-Build) · hourly return
+
+- **Coverage** 10:01:41 AEDT, first attempt: 12,065 courses, **4,873 complete**, 2,761 one short. Links 9,094, tuition 6,230, start dates 6,412. **No change since the 07:01 close; no decrease.**
+- **Closed hour 09:00 to 10:00:** **143 checks** (intakes 111, fees 31, English 1), **0 write receipts, 0 admissions**. Already filled 110, conflict 22 (23 proved but held), evidence 9, English rule 1, other 1.
+  - Check volume fell from 1,781 to 143. The cause is not visible on my screens (S1-Build to say: a wave finished, or work deferred).
+  - This is the **seventh closed hour in a row with no admissions**.
+- **F-OPS.07:** one productive cycle (02:00 hour); none since.
+- **Done since the last hourly return:**
+  - PC-V72-20261214-01 time correction (Admin #2152).
+  - F1 lost-country classes in `TEST-CASES.md` (Admin #2153).
+- **Still open:**
+  - S1-Build confirmation of T1 to T8.
+  - Separate Website v3 and Zoho v3 acknowledgement.
+  - Sync settings history.
+  - UniFinder ownership.
+  - The four protected choices (Platform Admin).
+

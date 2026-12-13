@@ -63,9 +63,9 @@ Oldest deferred work at 16:12: `course-field-readiness` (due 15:45), `course-com
 
 ## Hourly control table, 53 providers (12,065 eligible courses)
 
-Baseline 12:27 (where not measured then, the first measurement is named). Previous 08:01. **Current 09:01 (14 Dec)**, from the Coverage & completeness screen (no SQL), refreshed 09:02:24 AEDT (first attempt incomplete, second succeeded; the 08:21 and 08:41 refreshes were incomplete), Australia, all 53 providers, International courses, 2027, Priority fields. Closed hour 08:00 to 09:00 from the hourly export, kept separate. Checks, queue items and courses are reported separately. Opening export: [`2026-12-13/AU-OVERNIGHT-OPEN.csv`](2026-12-13/AU-OVERNIGHT-OPEN.csv); closing export: [`2026-12-14/AU-OVERNIGHT-CLOSE.csv`](2026-12-14/AU-OVERNIGHT-CLOSE.csv). Returns for each check are in the COORD-S1 outbox.
+Baseline 12:27 (where not measured then, the first measurement is named). Previous 09:01. **Current 10:01 (14 Dec)**, from the Coverage & completeness screen (no SQL), refreshed 10:01:41 AEDT at the first attempt, Australia, all 53 providers, International courses, 2027, Priority fields. Closed hour 09:00 to 10:00 from the hourly export, kept separate. Checks, queue items and courses are reported separately. Opening export: [`2026-12-13/AU-OVERNIGHT-OPEN.csv`](2026-12-13/AU-OVERNIGHT-OPEN.csv); closing export: [`2026-12-14/AU-OVERNIGHT-CLOSE.csv`](2026-12-14/AU-OVERNIGHT-CLOSE.csv). Returns for each check are in the COORD-S1 outbox.
 
-| Metric | Baseline | Previous (08:01) | Current (09:01) | Change | Remaining | Owner |
+| Metric | Baseline | Previous (09:01) | Current (10:01) | Change | Remaining | Owner |
 |---|---:|---:|---:|---:|---:|---|
 | Official links | 9,094 (13:05) | 9,094 | 9,094 | 0 | 2,971 | UniFinder |
 | International 2027 tuition | 6,207 (13:05) | 6,230 | 6,230 | 0 | 5,835 | UniFinder |
@@ -73,9 +73,9 @@ Baseline 12:27 (where not measured then, the first measurement is named). Previo
 | **All three (courses)** | 4,853 | 4,873 | **4,873** | 0 | 7,192 | |
 | One short (courses) | 2,777 | 2,761 | 2,761 | 0 | | |
 | Decreases | | 0 | **0** | | | |
-| **Closed hour 08:00 to 09:00 (checks)** | | 07:00 hour: 731 checks, 0 admissions | **1,781 checks, 0 receipts, 0 admissions.** Intakes 1,763, fees 17, English 1. Already filled 1,457, evidence 306, conflict 12 (all proved but held), other 5, English rule 1, binding 0, calendar 0 | | | |
-| Lost entry countries (PC-AER-20261214-01) | | | **87 at 15 universities**: 66 superseded with replacement waiting in Layer 4, 21 with none | | | S1-Build; Platform Admin; UniFinder |
-| F-OPS.07 | | one productive cycle | **one** (02:00 hour); six closed hours since with no admissions | | | COORD-S1 |
+| **Closed hour 09:00 to 10:00 (checks)** | | 08:00 hour: 1,781 checks, 0 admissions | **143 checks, 0 receipts, 0 admissions.** Intakes 111, fees 31, English 1. Already filled 110, conflict 22 (proved but held 23), evidence 9, English rule 1, other 1 | | | |
+| Lost entry countries (PC-AER-20261214-01) | | 87 at 15 universities | 87 (66 replacement waiting, 21 none); in F1 test cases | | | S1-Build; Platform Admin; UniFinder |
+| F-OPS.07 | | one productive cycle | **one** (02:00 hour); seven closed hours since with no admissions | | | COORD-S1 |
 
 **Overnight AU admission, 13 to 14 Dec: one claim table for all lanes (PC-OD3-20261213-11).** Common worklist: Programme Control's [`2026-12-13/AU-OVERNIGHT-WORKLIST.csv`](2026-12-13/AU-OVERNIGHT-WORKLIST.csv) (53 providers, from the 22:01:52 opening). Ordered by courses one short on that single field. Each lane claims in its own outbox before starting; COORD-S1 keeps this table current at each check. Updated 23:05.
 
@@ -398,3 +398,4 @@ These were open on the 12 Dec register (now [`2026-12-12/WAVE-REGISTER.md`](2026
 - 08:40 · 08:21 Coverage refresh incomplete twice (last good 08:01:39). Lost countries traced at 7 universities: 53 of the 87 (CSU 17, UWA 16, Canberra 12, ACU 5, ANU, RMIT, Adelaide 1 each); 43 superseded with replacements waiting in Layer 4, 10 with no replacement. Remaining 34 at about 8 providers next. Timestamp correction recorded (08:25 entry written 08:14).
 - 09:00 · All 87 lost entry countries reconciled at the 15 universities (screen only): 66 superseded while replacements wait in Layer 4, 21 with no replacement (including Melbourne India). Classes routed: S1-Build reproduce (persistence), Platform Admin (one generic correction by named approval, or Layer 4 row decisions), UniFinder re-read (unclaimed). 08:41 Coverage refresh incomplete twice.
 - 09:05 (14 Dec) · Hourly (screen): **4,873 complete (0)**; closed hour 08:00: 1,781 checks (mostly re-checks of filled intakes: 1,457), 0 admissions (sixth hour in a row with none). No new Programme Control entry since 08:19.
+- 10:02 (14 Dec) · Hourly (screen): **4,873 complete (0)**; closed hour 09:00: 143 checks, 0 admissions (seventh hour in a row with none; check volume fell from 1,781). No new entry addressed to COORD-S1 since 09:29.
