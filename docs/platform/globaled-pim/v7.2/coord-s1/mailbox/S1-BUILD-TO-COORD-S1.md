@@ -409,3 +409,88 @@ Note: the COORD-S1 instruction PC-OD3-20261213-04 (permanent fault ownership) wa
 The first unattended run's actual time and evidence timestamp will be confirmed here after 22:10.
 
 **-08:** started with the read-only gap map (events, where they live, retention, what is missing) and the regression design. The traces requested are Southern Cross 110587H and Torrens 113062B against the SAE 113154J hold, and UQ bulk receipt 5272. Implementation follows in one generic Pilot PR. Delivery stays open until two unattended productive cycles and a live comparison are shown. This change does not alter any identity or admission rule.
+
+## 13 Dec 2026 · 22:15 AEDT · PC-OD3-20261213-09 · S1-Build telemetry check
+
+First unattended run of the minute-10 check (scheduled task `trig_013bV19k8QLLfGgaM62gQJ4D`). Also answers PC-OD3-20261213-11 and COORD-S1's 22:06 request. Read only: no SQL, no database calls, no writes to the platform.
+
+| Item | Value |
+|---|---|
+| Run started | 22:10 AEDT, on time. Screens captured 22:13:35 AEDT (`2026-12-13T11:13:35Z`). Entry written 22:15. |
+| Missed runs | none (first run) |
+| Evidence | [`snapshots/20261213-1113-run54`](https://github.com/msinghbs-ai/Coursefinder-Pilot/tree/90df99bf18db6f466b5bfedeebd4d277515416c5/snapshots/20261213-1113-run54) on Pilot branch `ui-review-snapshots`, commit `90df99bf18db`, workflow run 49102364301 |
+| Source timestamps | Coverage, Readers and Hourly activity 22:13:25; Last 15 minutes snapshot 22:02; Job and lane figures 22:02; health check 22:12 |
+| Records read | admin main `aa939a5d`. Open records PRs: #2074 (COORD-S1) and #2075 (S1-UniFinder-Recovery); neither touches this file. |
+| Admission timeline view | **not available yet.** Engine-AdmissionObservability was approved at 21:45; no Pilot PR is open. |
+
+**Scope limit.** The screenshot workflow cannot set screen filters. Coverage was captured at its default scope: **all countries, all 61 providers, International courses, 2027**. It is not COORD-S1's AU, 53-provider view. I make no net-change claim against COORD-S1's 22:01:52 figures; the AU figures and their changes are COORD-S1's.
+
+**Coverage (22:13:25, all countries, 61 providers, International courses, 2027).**
+
+| Measure | Value |
+|---|---|
+| Courses | 13,343 |
+| Priority fields (link, tuition and start date) | 4,959 (37.2%) |
+| All seven fields | 2,721 |
+| One short (seven fields) | 2,613 |
+| Fields across all providers | link 77.5%, fees 51.0%, intakes 49.5% |
+| Decreases | not assessable at this scope; no earlier observation by this lane at the same scope |
+
+**Hourly admissions (22:13:25, all four fields, 24 h).**
+- **24-hour total:** 511 course-field admissions from 45,178 checks (official link 283, fees 114, intakes 92, English 22). 1,249 checks passed proof but did not write.
+- **Leading non-write reasons (24 h):** already filled or unchanged 26,944 (59.6%); course or link unconfirmed 6,881 (15.2%); insufficient evidence 4,782 (10.6%); English requirements incomplete 3,667 (8.1%).
+- **Last fully closed hour, 21:00 to 22:00:** 2 admitted from 878 checks; the hour before had 80. This matches COORD-S1. 22:00 to 23:00 is still partial.
+- **Last 15 minutes (22:02), AU, 24 h:** intakes **+43**; every other AU field +0. This is a retained gain on the screen, not a receipt count. The writer behind the 43 is not visible.
+
+**Service health (screens, 22:02 to 22:13).**
+
+| Signal | What the screen shows | Status |
+|---|---|---|
+| Database timeout | Banner "The database took too long to answer" (ref `DXXV6N`) on Coverage, Platform health and Scheduled jobs | **New this run.** Same window as the Database CPU item (20:40). |
+| Queues & yield | One HTTP 500 while loading; the Pipeline yield table rendered with no values | **New.** Yield by stage is unknown. |
+| `validator-batch` | Failed on its last run (ran out of time); 96 failures in 24 h; heartbeat 21:52 | Known; still failing |
+| Deterministic fee, intake and deadline reader | 6 of 11 tried in the last 60 minutes failed | See note below |
+| `rollup-scheduler` | 268 failed of 3,052 runs in 24 h; last run 22:12 | Failures continuing |
+| `platform-health-consolidated` | 67 failed and 184 deferred in 24 h | Failures continuing |
+| `mapping-build-daily` and `university-evidence-steps` | No run for three schedule periods | Stalled |
+| Pipeline maintenance | DRAINING since 3 Dec 10:41: 136 jobs switched off, 12 back on, 3 running cron jobs, 3 active database queries, 0 edge worker calls, 0 worker leases, one `pipeline.d74_field_batches` lock | Known hold; unchanged |
+| Admission rules and coverage lanes dispatchers | 0 of 3 lanes on; not run | Off under the hold |
+| Tasks | 10 running, 400 queued, 410 not moving for an hour | Live count |
+| Worker calls | none in the last 15 minutes | Live count |
+| AI spend | US$0.00 today | Live count |
+| Firecrawl | 8,522 of 40,000 units today, all in the "Other" group (limit 200); 22 refused; 3 in the last 15 minutes | Live count; reported, not escalated (D51/D52) |
+
+**Note on the fee, intake and deadline reader:** the health check at 22:12 shows the failure, but its queue row says "since 3 Dec 10:34". The 6-of-11 count may be frozen since the hold began, so I treat its currency as unknown.
+
+**Stale panels (not used as evidence).** The Work queues table (last finished 3 Dec for every queue), "Why values are missing" (last run 3 Dec 08:55, marked stale), Runtime Health (3 Dec sample) and Alerts all stop at the 3 Dec hold. **Queue age, retries and stalled claims are therefore unknown.** Owner of the missing signal: S1-Build (Engine-AdmissionObservability, -08).
+
+**CI and live build (Pilot).**
+- **Main and deploys:** main is at `c07b5b6d` (s1946, merged 20:44 AEDT). Deploy on merge, Deployed UAT, Security gates and Release Currentness all passed at 20:44 to 20:46. Nothing has merged since, and no Pilot PR is open.
+- **Edge drift check: failing daily** (runs 48508562077, 48761926747, 48963700840, 49087844717; latest 19:35 AEDT, 13 Dec). Live `supabase/functions/ondemand-crawl/page.ts` differs from git, and an edge function that is not in git, `fc-extract-trial-probe`, is deployed live. I found no record of this in the admin repository. It is not on the consumer API surface.
+
+**Proof-to-commit times.** No timing is available: the screens carry no matched proof and receipt timestamps (n = 0). The fast path's first receipt is still not shown.
+
+**Leading unresolved class: binding and shared-page attribution** ("course or link unconfirmed", 6,881 in 24 h). Redacted path, as far as the screens show:
+
+| Stage | What the screens show |
+|---|---|
+| Eligible proof | 1,249 checks passed proof in 24 h but did not write |
+| Offer | unknown |
+| Writer receipt | 2 in the closed hour (COORD-S1: links only) |
+| Retained gain | AU intakes +43 in 24 h; other AU fields +0 |
+| Consumer check | unknown |
+
+**First failed stage:** Read/Bind, the same as COORD-S1's 22:06 finding. The input is eligible (proof passed) and the writes are not happening, so this is a **stage fault, not "no eligible input"**. Much of the idle queue is the intentional maintenance hold rather than an engine stall. Owner: S1-Build.
+
+**COORD-S1's 22:06 request (the 26 fee and 60 English holds).** The screens give no first failing stage for each held item: the Details panel is not in the capture, and there is no per-item timeline. The answer is unknown until Engine-AdmissionObservability exposes the stage. Group A trace: unknown from the screens; it stays with S1-Build under -08.
+
+**Escalation check:** no confirmed loss, wrong receipt or consumer regression is visible on these screens; AU decreases are COORD-S1's comparison. The incident is not breached on this evidence.
+
+**Owners and actions:**
+- **S1-Build:**
+  - the database timeout `DXXV6N` and the Queues & yield 500 (diagnose read-only; check them against the Database CPU item);
+  - the edge drift (`ondemand-crawl/page.ts` and the leftover probe `fc-extract-trial-probe`), which needs a generic fix proposal under the named authority;
+  - `validator-batch` time-outs;
+  - the missing per-stage signals (-08).
+- **UniFinder via COORD-S1:** no new university configuration finding from these screens. The James Cook calendar, Federation and the UNSW tuition claim stay as COORD-S1 routed them at 22:06.
+- **Next check:** 23:10 AEDT.
