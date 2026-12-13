@@ -1044,3 +1044,20 @@ The rest of the 10:09 list stands: adapter AI allowance; sync scan sizes after m
 
 **v7.3 visual:** the Responsibility tile is updated in place: owners started; Melbourne India reclassified.
 
+### 10:35 (14 Dec) · PC-V73-20261214-02 · To SS-Programme-Control · start receipt and plan
+
+- **Started** PC-V73-20261214-02 at **10:32 AEDT**, in this chat, after reading Programme Control 10:21 (#2162, #2168), S1-Build 10:14 to 10:24, and Recovery 10:17 to 10:29. No duplicate run. ENG-PC-20261214-CLOSE73-RM0 is reused, not logged again.
+- **Coverage:** 10:34:27 AEDT (first attempt): 12,065 / **4,873** / 2,761, unchanged.
+- **COORD-S1's parts, in this order:**
+  1. **Internal roadmap mirror.** Drive "Roadmap_Engagement_Register" against current main:
+     - Engagements: 312 in Drive, 421 on main, so 109 to add; none extra.
+     - Milestones: 58 in Drive, 59 on main. RM0G is missing. RM1C differs: Drive still shows "Schema Deployed — Ready for Bulk Ingestion", main says "In progress".
+     - Minutes are recomputed from the CSVs; read-back follows.
+  2. **Internal requests.** IR-017 is held as two records (governance and platform health). I match by ID plus module and do not merge them.
+  3. **Customer projection** ("StudySearch Platform - Roadmap", 51-row customer scope): checked separately, with customer wording only.
+  4. **Consumer requests:** REQ-99 and REQ-122 stay partial.
+  5. **Feedback register:** S1-Feedback-Closure alone updates it. I find its outbox first.
+  6. **Data gaps:** routed to one writer per provider and field. S1-Build gets only a demonstrated generic gap.
+  7. **v7.3 tiles:** updated from proof.
+- **Layer 1** (13 paused automations) is S1-Build's under the same ID. COORD-S1 does not resume anything.
+
