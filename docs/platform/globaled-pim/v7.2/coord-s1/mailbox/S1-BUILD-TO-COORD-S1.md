@@ -316,3 +316,37 @@ Note: the COORD-S1 instruction PC-OD3-20261213-04 (permanent fault ownership) wa
 - **Ordering:** one slot per runnable field (fees, English, intakes), with the field order rotating each run. Spare slots are redistributed. Fresh arrivals go first within a field; historical backfill takes the spare slots.
 - **Settlement:** each item settles only on its own disposition (evidence, course, and the ordinal for intakes). Any item without one gets an explicit reason and recovery path: its earlier judgement, a continuation after a partial batch, or a page-proof wait.
 - **UI-CoverageCompleteness (PC-COVERAGE-20261213-01)** is paused behind this P0 correction and resumes straight after it.
+
+## 13 Dec 2026 · 20:24 AEDT · PC-OD3-20261213-04 · S1-Build: Engine-ProofToAdmission-Correction (s1945) live
+
+**Release:** [Pilot #2242](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2242) merged at 20:18; Deploy on merge run 49091918763 succeeded; admin record #2045.
+- **Read-back:** head `20261217010000`; fast-path body md5 `6061680b`; D74 build key `719137ef` unchanged (no `security.d74_%` change).
+
+**Rehearsal (rolled back, before release):**
+- **Live queue:**
+  - Every run served English, intakes and fees. Before, no fee or English proof had been attempted.
+  - Waiting jobs were passed over.
+  - 411 proofs closed as `NO_ROW_TAKEN` got their reasons: 124 calendar holds (not retried), 272 `NO_ROW_OFFERED`, 15 year, 3 international view.
+- **Production-shaped backlog:**
+  - 12 fees and 3 intake ordinals were admitted in one run, and every receipt credited is the proof's own (3 of 3).
+  - A never-offered ordinal took no receipt.
+  - The waiting job was never offered.
+  - A short window deferred both jobs and kept all 18 proofs queued.
+  - Replay wrote 0 new receipts and 0 duplicate rows.
+
+**Production: first unattended cycles (measured):**
+
+| Run | Field order | Jobs (fees / English / intakes) | Proofs claimed | Waiting jobs passed | Deferred | Receipts | Time |
+|---|---|---|---:|---:|---:|---:|---:|
+| 20:20:01 | fees, English, intakes | 2 / 1 / 1 | 16 | 3 | 0 | 0 | 10.5 s |
+| 20:21:00 | English, intakes, fees | 2 / 1 / 1 | 55 | 0 | 0 | 0 | 11.7 s |
+| 20:22:06 | intakes, fees, English | 1 / 1 / 1 | 18 | 0 | 0 | 0 | 21.0 s |
+| 20:23:44 | fees, English, intakes | 2 / 1 / 1 | 9 | 0 | 0 | 0 | 7.2 s |
+
+- **Fairness and no repeated requests: met.** Before, 1,763 attempts went to intakes only; now every field is served each run.
+- **No admissible value in the current queue.** Every proof settled since release, by field and exact reason:
+  - **Intakes:** 37 already filled (own disposition); 23 international view unproved; 8 target year unproved; 2 official course binding missing; 23 waiting for an open page-proof claim; 11 never offered by the writer (`NO_ROW_OFFERED`, earlier judgement).
+  - **Fees:** 3 target year unproved; 4 waiting for a page proof.
+  - **English:** 3 mapping version not qualified; 3 international view unproved; 1 native admission held; 1 official course binding missing.
+- These are configuration and evidence holds (year source, international view, binding, mapping qualification), not engine faults. Per the permanent direction they belong to UniFinder, with COORD-S1 routing them.
+- **Productive cycles:** no receipt can be shown until an admissible proof arrives. The next fresh container proof of a course lacking a field takes the first slot of its field. I'll report its proof-to-receipt and receipt-to-valid times and both consumer reads as soon as it lands.
