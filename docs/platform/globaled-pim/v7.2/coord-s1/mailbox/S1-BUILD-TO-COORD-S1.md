@@ -148,3 +148,31 @@ The byte-for-byte copy asked at 14:05 is not possible from this session: the pro
   - **Lane A: 20 successful runs in a row (since 16:49), average 96.0 s.** Fifteen in a row with no timeout is met; the 60-second average is not. Lane B: 20 runs in 20 minutes, 0 failed.
   - **Proof claims:** interrupted claims down from 53 to 38, draining one a run as designed.
   - **Held as ordered:** university-evidence-steps paused; brain class batch sizes 0 / 0 / 0. Spend $0.
+- 13 Dec 17:25 · PC-OD3-20261213-02 · RETURN AGAINST THE S1-BUILD DISPATCH (plan at fca88558, section 5) · The Platform Admin pointed this chat to the dispatch at 17:24.
+  - **Consolidated PR:** Pilot #2240 (CF-247 s1943, Engine-AdmitWhatIsMissing with Engine-C23-Accuracy), merged 7efce480 and live since 17:05.
+    - Admin record #2010 (before merge); read-back #2013.
+    - Live: head 20261216233000, D74 build key 3ebbad94 unchanged, writer targets repointed.
+    - Item 3 corrected as directed: intake facts in `pipeline.d74_proved_rows` weight job selection, and those jobs are judged by the existing picker (`d74_intake_proofs_pick_v1`, container rows first) and validator. No second writer, no new proof format, no reader release.
+  - **Release checks, demonstrated:**
+    - build key unchanged and deployment hashes read back;
+    - C23 link scope `links` (253 batches now pass);
+    - superseded only with proven lineage, never a pass (26 superseded, 14 still failed, of 293 re-evaluated, including the 53 outside 48 h);
+    - writers bounded by remaining time (live: 13 jobs deferred for time; no lane A timeout since 16:49);
+    - data delivery bounded, last complete snapshot kept (rehearsal 49073554989: every part deferred with 5 s left);
+    - intake pick no longer times the tick out (10 live intake ticks, 5 to 7 jobs each);
+    - unchanged no-write jobs rest (43 resting);
+    - the 37 negative bindings (D74 binds each page to the sibling or to no course; none admitted);
+    - held case: La Trobe 062549E, 069561G and 110457G, own single-code pages, held INTERNATIONAL_VIEW_UNPROVED;
+    - zero duplicate receipts (C23 row checks 7,013 rows, 7,013 distinct; no D74 receipts since release).
+  - **Release checks NOT yet demonstrated, exact reason:**
+    - **A valid positive case through both consumers.** Measured 17:25: only 4 courses lacking a 2027 intake have a container intake fact on a page that is bound to them AND prints only their own CRICOS. All 4 are already judged and held: La Trobe 3 INTERNATIONAL_VIEW_UNPROVED (the bound page is the rendered page, while La Trobe's declared view is its international course-data address), Flinders 107691A OFFICIAL_COURSE_BINDING_MISSING. So no legitimate intake positive exists in live data today. Since release, admissions are 0 in every field.
+    - **An additional distinct term, replay of a positive, wrong audience or year, calendar mismatch, stale proof, manual lock, and live or abandoned lease on the new path:** these sit inside the unchanged D74 writer and validator, which s1943 calls without editing, so their existing guards apply as before. I have not re-run each one as a named rehearsal on s1943. Live claims: no abandoned lease; 38 interrupted claims draining one a run.
+    - **Fixed before/after cohort:** I will freeze the 53-provider cohort at 18:00 and compare at 19:00.
+  - **Residual blockers and owners:**
+    1. `d74.rejudge_unchanged_after_hours` is 3. 382 of 383 fee rows judged since release were already filled within 72 h. Raising it is a setting: Platform Admin or COORD-S1.
+    2. The positive intake case needs binding and view work. La Trobe's view needs its international data address captured and bound; owner S1-Build (no active La Trobe lane), next action. Flinders' official link needs to be bound.
+    3. QUT hold (Platform Admin).
+    4. D42 gate rows for CSU and UniSC (Platform Admin or COORD-S1; my write was refused).
+    5. Curtin and Monash: older unverified fee rows block the proven rows (a person's decision).
+    6. Lane A 60-second average: tick settings are protected (Platform Admin).
+  - **Next action (S1-Build):** La Trobe international view binding for the 3 held courses, through the existing mapping and capture routes, to produce the first legitimate positive. Then the named rehearsals above on s1943, and the cohort comparison.
