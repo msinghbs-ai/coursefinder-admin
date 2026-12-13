@@ -4,6 +4,20 @@ PC-OD3-20261213-11 · SS-Programme-Control · ENG-PC-20261213-2154-OVERNIGHT-RM0
 
 **Outcome.** Maximise correct, retained admissions and courses newly complete across all Australian universities. Keep the platform progressing unattended. Show what moved, what failed, who owns it and what can be done next. Maintain the [handover](https://github.com/msinghbs-ai/coursefinder-admin/blob/main/docs/platform/SS-PROGRAMME-CONTROL-HANDOVER.md) and use [GitHub S1 mailboxes](https://github.com/msinghbs-ai/coursefinder-admin/tree/main/docs/platform/globaled-pim/v7.2/coord-s1/mailbox) for all correspondence. Use [Master Plan §3b](https://github.com/msinghbs-ai/coursefinder-admin/blob/main/docs/platform/CONTINUOUS-DELIVERY-MASTER-PLAN.md#3b-parallel-lane-preflight-and-handover-standard--lessons-from-portal-international-availability-s1275-26-nov-2026) and the existing [release evidence rule](https://github.com/msinghbs-ai/coursefinder-admin/blob/main/docs/platform/STUDYSEARCH-FEATURE-ACCEPTANCE.md#engine-release-evidence).
 
+## Verified opening · 13 Dec 2026, 21:59:41 AEDT
+
+[All 53 provider rows, observed on screen](https://github.com/msinghbs-ai/coursefinder-admin/blob/main/docs/platform/globaled-pim/v7.2/coord-s1/2026-12-13/AU-OVERNIGHT-OPEN-PC.csv). Programme Control used the signed-in Coverage → Courses screen. The initial refresh returned **Previous result** at 20:45:58. It was discarded. The next refresh succeeded. The downloadable path was unavailable, so these CSV rows are a transcription from the two rendered Filled tables at the same report time. Coverage's AU, International courses, 2027 and all 53 providers were selected. Match names exactly between both tables and the reference before joining provider IDs and types. All 53 were unique. Column sums reconcile to both on-screen total rows. The shared CSV check parsed all priority columns successfully. The original field filter was restored.
+
+| Scope | Courses | Links | Priority tuition | Dated starts | Priority complete | One short |
+|---|---:|---:|---:|---:|---:|---:|
+| 45 universities | 11,785 | 8,846 | 6,196 | 6,240 | 4,839 | 2,623 |
+| 8 colleges | 280 | 248 | 29 | 172 | 29 | 143 |
+| Total | 12,065 | 9,094 | 6,225 | 6,412 | 4,868 | 2,766 |
+
+The wider table shows 6,226 fee entries versus 6,225 priority tuition values. UQ accounts for the difference, 310 versus 309. Use the Priority 3 values for the overnight delta. The seven-field completion count is 2,721. The activity view showed 1,293 checks passed proof without a write over the displayed 24-hour interval. These include repeated checks and require explanation before being classed as eligible. The earlier reference matches every provider's six counts, but the fresh signed-in observation is the opening baseline. No closing value has yet been observed.
+
+The [Recovery return](https://github.com/msinghbs-ai/coursefinder-admin/blob/e6b23735c98ff1467697a83fca6b0ed93d41e20c/docs/platform/globaled-pim/v7.2/coord-s1/mailbox/S1-UNIFINDER-RECOVERY-TO-COORD-S1.md) lists 14 recommended for review through the existing decision process plus one ambiguous Monash registration, 052603J. No changes were made. Do not treat a reviewed list as an admission.
+
 ## What to capture
 
 COORD-S1, at the **first available check** export [Coverage → Courses](https://coursefinder-pilot.techm.workers.dev/#coverage), AU, International courses, all providers, 2027, Priority fields. Clear provider search, refresh and check freshness. Preserve the timestamped provider-level CSV (no course-level or personal data) alongside the normal report. Use the same scope again around 07:01 AEDT on 14 Dec, or the closest available observation. Include all 45 universities and the eight university colleges separately. Report scope changes including additions and departures. Attach **Export hourly CSV** for the closed hours if available. Never invent an hour by scaling a shorter window.
