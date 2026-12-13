@@ -19,6 +19,12 @@ The architecture version numbers below are retrospective logical milestones, not
 
 [v7.2/README.md](v7.2/README.md) is the current, live-checked record of the v7.2 engine: the one admittance flow, the alignment matrix, the field mechanism register, the acceptance test cases and the platform-wide items. COORD keeps it up to date at each checkpoint.
 
+## v7.3 visual review · 14 December 2026
+
+[Visual review and Claude handover](../nz-enrichment-brief/2026-12-14-v73-flow.md) · [Interactive Flow](v7.3/STUDYSEARCH-V7.3-FLOW.html) · [Admin screens](v7.3/admin.svg)
+
+The visual compares the four v7.2 routes and twelve planned screens with evidence at 14 December. Reuse the existing engine, source rules and governed writers. The missing outcomes are early repeat suppression, safe entry retention, unattended recovery and per-consumer proof. No component is retired by this review. The version labels the design only. [Production acceptance](../STUDYSEARCH-FEATURE-ACCEPTANCE.md#engine-release-evidence) remains open.
+
 ## Evolution at a glance
 
 | Architecture | Period | Design shift |

@@ -1,0 +1,2098 @@
+<!DOCTYPE html>
+<html lang="en-AU"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="referrer" content="no-referrer"><title>StudySearch v7.3 · Delivery and Admin review</title><style>
+*{box-sizing:border-box}html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}body{margin:0;font:16px/1.47 "Segoe UI",Arial,sans-serif;color:#132d3c;background:#f9f8f2;--accent:#bc1767;--quiet:#486371;--rule:#ccd9db;--ink:#132d3c}button,a,input,select,textarea{font:inherit}button,a{touch-action:manipulation}button{cursor:pointer;color:inherit;background:white;border:1px solid #afc1c7;border-radius:9px;padding:9px 14px;font-weight:650;font-size:14px}button:hover{background:#edf6f8;border-color:#345769}button:active{transform:translateY(1px)}button:focus-visible,a:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid #cc1d78;outline-offset:4px}a{color:#15576d;text-underline-offset:3px;font-weight:600;overflow-wrap:anywhere}button.primary,button[aria-pressed=true]:not(.snap,.line){background:#143649;color:white;border-color:#143649}button.primary{background:var(--accent);border-color:var(--accent)}button.primary:hover{background:#90104b}.frame{max-width:1450px;padding:0 clamp(17px,4vw,66px);margin:auto}header{background:#102e3e;color:white}header .frame,.row,.flex,.spread{display:flex;align-items:center;gap:12px;flex-wrap:wrap}.spread,header .frame{justify-content:space-between}.flex{gap:7px}.brand{display:flex;align-items:center;gap:11px;font-size:21px;font-weight:700;letter-spacing:-.6px}.brand svg{width:35px;height:35px}.brand b{font:600 13px "Segoe UI",sans-serif;color:#a3e2ed;border-left:1px solid #597582;padding-left:12px;letter-spacing:.2px}header .frame{padding-block:14px}header .meta{color:#c2dce5}header a{color:#dbeff4;font-size:13px}nav{background:white;border-bottom:1px solid var(--rule)}nav .frame{display:flex;gap:clamp(10px,2.7vw,42px);flex-wrap:wrap}nav button{border:none;border-bottom:4px solid transparent;border-radius:0;padding:16px 0 12px;color:var(--quiet);font-size:15px;background:none}nav button.current{border-color:var(--accent);color:#102e3e}nav button:hover{background:transparent;color:#ac165e}nav button span{color:#718991;margin-right:6px;font-size:12px}.meta,.tag,.eyebrow,.tiny{font-weight:700;font-size:12px;letter-spacing:1.25px;text-transform:uppercase}.meta,.tiny,.muted{color:var(--quiet)}.eyebrow{color:#a4145c}.tiny{font-size:11px}.pill{font-size:12px;line-height:1.5;letter-spacing:.1px;border-radius:6px;padding:3px 9px;font-weight:700;display:inline-block;background:var(--pb,#e4edf2);color:var(--pc,#364d61);white-space:nowrap}.pill b{margin-right:5px}.live{color:#0a6a55}main{padding-block:26px 38px;min-height:71vh}h1,h2,h3,p{margin:0}h1{font-size:clamp(28px,3.4vw,49px);line-height:1.11;letter-spacing:-1.55px;font-weight:740;text-wrap:balance}h2{font-size:clamp(22px,2vw,31px);line-height:1.2;letter-spacing:-.75px}h3{font-size:19px;line-height:1.23;letter-spacing:-.24px}p{max-width:80ch}.hero,.stack{display:grid;gap:10px}.hero{gap:9px;margin:2px 0 21px}.hero p{font-size:17px;max-width:96ch;color:#45616d}.strip{display:grid;grid-template-columns:1.1fr 1.1fr 1fr 1.18fr;background:white;border:1px solid var(--rule);border-radius:16px;overflow:hidden;margin:0 0 20px}.strip>div{padding:15px 21px;border-right:1px solid #dce5e6}.strip>div:last-child{border-right:none}.strip strong{font-size:32px;line-height:1.35;letter-spacing:-1px;font-weight:700}.strip small{font-weight:500;font-size:15px;letter-spacing:0;color:#506b77}.strip p{font-size:13px;color:#4c626f}.strip .critical{background:#ffe7ee}.strip .critical strong{color:#a81d4b}.card,.box,.aside,.snap,details{background:white;border:1px solid var(--rule);border-radius:16px;min-width:0}.card,.box,.aside,details{padding:20px}.card{padding:18px 21px}.card p,.aside p,.box p{font-size:15px}.maphead{margin:4px 0 15px}.maphead .row{gap:8px}.maphead h2{font-size:23px}.workspace{display:grid;grid-template-columns:minmax(0,2.45fr) minmax(280px,1fr);align-items:start;gap:18px}.mapart{background:#e4f3f7;border-radius:15px;min-width:0;overflow:hidden}.mapart.repair{background:#f6e7da}.mapart.care{background:#f6f3e5}.mapart svg{width:100%;max-width:100%;overflow:visible}.mapart svg g[role=button]{cursor:pointer;outline:none}.mapart svg g:hover .shell,.mapart svg g:focus-visible .shell{stroke:#c3146c;stroke-width:3}.legend{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:6px;border-top:1px solid #27384c25;font-size:13px;color:#3c5561;padding:12px 16px}.legend .row{gap:8px}.legend i{display:inline-block;width:23px;border-top:3px dashed var(--accent)}.aside{display:grid;gap:12px;box-shadow:0 3px 0 #12314409}.aside h2{font-size:23px}.aside h3{font-size:18px}.aside .test,.test{background:#f0f6f7;border-radius:10px;padding:13px;display:grid;gap:6px}.aside .ref{margin-top:2px}.ref{display:flex;flex-wrap:wrap;gap:7px 12px;align-items:center;font-size:13px}.aside .owner{border-top:1px solid var(--rule);padding-top:10px;font-size:14px}.tools{display:flex;align-items:center;gap:7px;flex-wrap:wrap}.tools button{font-size:13px;padding:8px 13px;min-height:39px}.cols2,.cols3,.tiles,.scope,.half{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}.scope{grid-template-columns:1.25fr 1fr}.cols3,.tiles{grid-template-columns:repeat(3,minmax(0,1fr))}.sub{margin-top:27px;margin-bottom:14px}.bar{height:10px;border-radius:10px;background:#e3ecee;overflow:hidden;display:flex}.bar span{display:block;background:#117e78;border-radius:8px}.chart{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:8px;align-items:end;text-align:center;min-height:154px;padding-top:6px}.chart b,.chart small{display:block;font-size:13px}.chart i{display:block;background:#7babc2;border-radius:5px 5px 1px 1px;margin:3px 5px 6px}.chart>div:last-child i{background:#b91b68}.chart small{color:#536876}.banner{padding:15px 18px;border-left:4px solid var(--accent);background:#f8e8da;border-radius:0 11px 11px 0;font-size:14px;margin-top:16px}.stages{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:18px}.stages button{font-size:14px}.stages span{font-size:12px;opacity:.8;margin-left:6px}.tiles{background:#c7e7ef;padding:16px;gap:13px;border-radius:18px}.snap{text-align:left;display:flex;flex-direction:column;gap:10px;padding:15px;box-shadow:0 2px 0 #23324209;font-size:15px}.snap:hover{border-color:#be1969;background:#fffafd}.snap h3{font-size:18px}.snap .spread{width:100%}.snap p{font-size:14px;font-weight:400}.snap .end{margin-top:auto;font-size:13px;color:#a3145a}.mock{display:flex;flex-direction:column;gap:16px;background:#e7f3f8;padding:21px;border-radius:14px;min-width:0}.fake{border:1px solid #c8d5dc;border-radius:12px;background:white;overflow:hidden;color:#19384a;min-width:0;width:100%}.fake .top{background:#193b4b;color:white;display:flex;align-items:center;gap:10px;padding:13px 17px;font-size:14px;font-weight:600}.fake .top i{display:inline-block;border-radius:3px;background:#eb5c99;width:13px;height:13px;flex-shrink:0}.fake .inside{display:grid;grid-template-columns:135px minmax(0,1fr);min-height:258px}.rail{background:#f1f5f7;display:flex;flex-direction:column;gap:12px;padding:17px 11px;font-size:13px}.rail b{color:#9d1253;background:#f9dbe8;padding:8px;border-radius:6px}.sheet{padding:20px;display:grid;align-content:start;gap:16px}.sheet .datum{display:flex;gap:7px;justify-content:space-between;padding:8px 0;border-bottom:1px solid #e3e8ec;font-size:15px;flex-wrap:wrap}.datum strong{text-align:right}.sheet .fakebtn{background:#b81864;color:white;padding:9px 14px;border-radius:7px;text-align:center;font-weight:600;justify-self:start;font-size:14px}.sheet .fakebtn.wait{background:#dde6eb;color:#395361}.thumb .top{font-size:11px;line-height:1.4;padding:7px 10px}.thumb .top i{width:8px;height:8px}.thumb .inside{grid-template-columns:56px minmax(0,1fr);min-height:0}.thumb .rail{gap:7px;padding:12px 7px}.thumb .rail i{background:#d0dde1;height:7px;border-radius:2px}.thumb .rail i:nth-child(2){background:#d974a1}.thumb .sheet{padding:9px;gap:5px}.thumb .datum{font-size:11.4px;padding:3px;line-height:1.23;font-weight:400}.thumb .fakebtn{font-size:11px;padding:5px 8px}.thumb .sheet .datum strong{font-weight:650}.spec{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(302px,1fr);gap:18px;align-items:start}.caption{font-size:13px;color:#415a68;max-width:none}.screenmode{display:flex;gap:9px;flex-wrap:wrap}.testrow,.line{display:grid;grid-template-columns:1fr 1.25fr 1fr;gap:12px;align-items:center}.line{width:100%;text-align:left;border:0;border-radius:0;border-bottom:1px solid #d7e0e3;background:white;padding:16px 18px;font-weight:400;font-size:15px;grid-template-columns:1fr 1.7fr 1.7fr 1.12fr}.line:last-child{border:0}.line.head{background:#17384a;color:white;font-size:13px;font-weight:700;letter-spacing:.3px}.line span{overflow-wrap:anywhere}.line .pill{margin-top:7px}.line .end{color:#9d1253;font-size:14px}.line .muted{font-size:14px}.table{overflow:hidden;border-radius:13px;border:1px solid var(--rule)}.outline{border:1px solid var(--rule);padding:14px 18px;border-radius:12px}.section{margin-top:21px}.plain{background:none;border:0;padding:0;color:#a01256;font-size:14px;font-weight:700}.actions{margin-top:17px}.owner{font-weight:600;color:#395462}small{font-size:13px}summary{cursor:pointer;font-weight:650}details[open] summary{margin-bottom:13px}.changes{display:grid;gap:0}.change{display:grid;grid-template-columns:50px 210px 1fr 120px;align-items:center;gap:13px;padding:14px 0;border-bottom:1px solid #dfe8ea}.change:last-child{border:none}.change>strong{font-size:21px;color:#bb175e}.change p{font-size:15px}.change a{text-align:right;font-size:14px}footer{border-top:1px solid var(--rule);padding-block:20px;color:#435d6b;font-size:13px}textarea{font:14px/1.5 Consolas,monospace;background:#f2f6f7;padding:16px;border:1px solid #b2c7cc;border-radius:12px;resize:vertical;width:100%;color:#173442;height:330px}button:disabled{opacity:.55;cursor:default}.printout{display:none}.compact{display:none}.readlink{font-size:14px}.dim{color:#5b717c}.statusline{padding:13px 0}.tally{display:flex;gap:8px;align-items:center;flex-wrap:wrap}.tally b{font-size:20px}
+@media(max-width:1130px){.workspace,.spec{grid-template-columns:1fr}.workspace .aside{grid-template-columns:1fr 1fr;gap:10px 20px}.aside .full{grid-column:1/-1}.tiles{grid-template-columns:1fr 1fr}.workspace .mapart{max-width:100%}.snap h3{font-size:17px}.strip>div{padding:14px}.strip strong{font-size:29px}.cols3{grid-template-columns:1fr 1fr}.frame{padding-inline:3vw}}
+@media(max-width:760px){.frame{padding-inline:16px}header .frame{gap:7px}.brand{font-size:19px}.brand b{font-size:12px}.brand svg{width:27px;height:27px}header .meta{font-size:10.5px}.strip{grid-template-columns:1fr 1fr}.strip>div:nth-child(-n+2){border-bottom:1px solid var(--rule)}.strip strong{font-size:25px}.strip small{font-size:13px}.strip .tiny{letter-spacing:.3px}.strip p{font-size:12px}.hero p{font-size:15px}.tiles,.scope,.cols2,.cols3,.half,.workspace .aside{grid-template-columns:minmax(0,1fr)}.tiles{padding:10px}nav .frame{display:grid;gap:0 10px;grid-template-columns:repeat(3,1fr)}nav button{text-align:left;padding-block:10px 6px;font-size:13px}nav button span{display:none}nav button.current{border-width:3px}main{padding-top:18px}.compact{display:grid;grid-template-columns:1fr 1fr;gap:7px;padding:10px}.compact button{font-size:13px;padding:8px;text-align:left;display:grid;gap:5px;justify-items:start;align-content:start}.compact button .pill{font-size:11px}.compact button[aria-pressed=true]{background:#fff7fb;color:var(--ink);border:2px solid var(--accent)}.mapart svg,.legend,.line.head{display:none}.line{grid-template-columns:1fr;gap:7px;padding:14px}.line .pill{margin:0 0 0 8px}.line .muted:before{content:'Now · ';font-weight:700}.sheet{padding:13px}.sheet .datum{font-size:13px}.fake:not(.thumb) .inside{grid-template-columns:1fr}.fake:not(.thumb) .rail{display:none}.mock{padding:14px}.change{grid-template-columns:25px 1fr 86px;gap:6px}.change>p{grid-column:2/-1;grid-row:2}.change a{font-size:12px}.card,.box,.aside,details{padding:15px}.maphead .row{width:100%}.tools button,.stages button,.screenmode button{font-size:13px;padding:9px 10px;min-height:44px}h1{letter-spacing:-.8px}h2{letter-spacing:-.55px}.ref{font-size:13px}.chart small{font-size:11px}.chart b{font-size:12px}.chart i{margin-inline:2px}.hero{margin-bottom:15px}textarea{font-size:13px}.chart{gap:6px}.tools{gap:6px}.stages{gap:6px}.stages span{margin-left:3px}.tag{font-size:11px}.sub{margin-top:22px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important}}
+@media print{@page{size:A4 landscape;margin:10mm}body{font-size:11pt;background:white;print-color-adjust:exact;-webkit-print-color-adjust:exact}header,footer,main,nav{display:none}.printout{display:block}.pg{break-before:page}.pg:first-child{break-before:avoid}.pg svg{width:100%;max-height:148mm;margin:8px auto}.pg h2{font-size:22px}.pg p{font-size:12px}.pg .line{padding:7px;font-size:12px;break-inside:avoid}.pg .line .muted{font-size:12px}.pg .line .pill{font-size:10px}.pg .tiles{grid-template-columns:repeat(3,1fr);gap:7px;padding:8px}.pg .snap{padding:8px;gap:4px}.pg .snap h3{font-size:14px}.pg .snap .end,.pg .snap p{font-size:11px}.pg .thumb .datum{font-size:10px}}
+
+main,main *{overflow-wrap:break-word}.hero,.workspace,.aside,.stack,.spec,.compact,.sheet,.line>*,.frame,.snap,.mapart{min-width:0}.sheet .datum{overflow-wrap:anywhere}.mapart text{pointer-events:none}.workspace>div{min-width:0}@media(max-width:760px){.compact button{overflow-wrap:anywhere}.compact button .pill{white-space:normal}.stages button{flex:1 1 auto}.maphead{gap:10px}.meta{line-height:1.5}.snap .end{margin-top:0}}</style></head><body><header><div class="frame"><div class="brand"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M8 12H32V28H8" fill="none" stroke="#7fd1e4" stroke-width="3.6"/><circle cx="8" cy="12" r="6" fill="#f15b9f"/><circle cx="32" cy="28" r="5" fill="white"/><circle cx="8" cy="28" r="4.4" fill="#7fd1e4"/></svg>StudySearch <b>globalED PIM &nbsp; v7.3</b></div><div class="meta">Design review &nbsp; / &nbsp; 14 Dec 2026 &nbsp; / &nbsp; AEDT</div></div></header><nav aria-label="Sections"><div class="frame"></div></nav><div class="frame"><main><noscript>Open the downloaded file in a browser with JavaScript enabled.</noscript></main><footer class="spread"><span>StudySearch · v7.3 design only &nbsp; / &nbsp; Pilot d9a35920ff &nbsp; / &nbsp; Coverage 10:01:41 AEDT</span><div class="row"><a href="https://github.com/msinghbs-ai/coursefinder-admin/blob/7230c7e2de255d234d19367e3451e3ad065a01ff/docs/platform/globaled-pim/v7.2/STUDYSEARCH-V7.2-FLOW.html" target="_blank" rel="noopener">Original v7.2 ↗</a><button data-act="print">Print visual review</button></div></footer><div class="printout"></div></div>
+<script>
+const reviewData={
+ "mapmeta": [
+  [
+   "Readiness",
+   "Can the platform finish a change on its own?",
+   "Two steps have direct evidence for the part tested. The unattended path is still open.",
+   "trans",
+   0
+  ],
+  [
+   "Delivery",
+   "From a gap to a student",
+   "Follow a field through the existing services. A held field leaves other courses free to proceed.",
+   "delivery",
+   0
+  ],
+  [
+   "Maintenance",
+   "What happens when a field goes stale?",
+   "Resolve technical faults through the existing workers. Send genuine judgement calls to Layer 4.",
+   "care",
+   17
+  ],
+  [
+   "Consumers",
+   "What reaches the Website and Zoho?",
+   "The upper path shows the planned distribution model. Pull-based sync is already present.",
+   "scale",
+   28
+  ],
+  [
+   "Improvement",
+   "How a missing rule becomes a tested change",
+   "Separate a paid assessment from a qualified configuration change. The adapter allowance shows zero.",
+   "self",
+   43
+  ]
+ ],
+ "layout": [
+  [
+   1040,
+   442,
+   186,
+   84,
+   [
+    [
+     111,
+     110
+    ],
+    [
+     314,
+     110
+    ],
+    [
+     517,
+     110
+    ],
+    [
+     517,
+     303
+    ],
+    [
+     727,
+     110
+    ],
+    [
+     727,
+     303
+    ],
+    [
+     931,
+     110
+    ],
+    [
+     230,
+     303
+    ]
+   ],
+   [
+    "0 1",
+    "1 2",
+    "2 4",
+    "4 6",
+    "2 3",
+    "3 7",
+    "4 5",
+    "5 7 727,399 218,399",
+    "7 0 111,303",
+    "3 2 403,303 403,181 552,181"
+   ],
+   [
+    [
+     20,
+     34,
+     "01   /   COURSE FIELD"
+    ],
+    [
+     160,
+     225,
+     "RECOVERY"
+    ],
+    [
+     834,
+     223,
+     "TWO CHANNELS"
+    ],
+    [
+     842,
+     281,
+     "Website v3     ?"
+    ],
+    [
+     842,
+     315,
+     "Zoho v3           ?"
+    ]
+   ]
+  ],
+  [
+   1210,
+   581,
+   173,
+   76,
+   [
+    [
+     108,
+     94
+    ],
+    [
+     306,
+     94
+    ],
+    [
+     504,
+     94
+    ],
+    [
+     702,
+     94
+    ],
+    [
+     900,
+     94
+    ],
+    [
+     1098,
+     94
+    ],
+    [
+     1098,
+     260
+    ],
+    [
+     900,
+     260
+    ],
+    [
+     702,
+     260
+    ],
+    [
+     504,
+     260
+    ],
+    [
+     306,
+     260
+    ],
+    [
+     108,
+     260
+    ],
+    [
+     306,
+     455
+    ],
+    [
+     504,
+     455
+    ],
+    [
+     702,
+     455
+    ],
+    [
+     900,
+     455
+    ],
+    [
+     1098,
+     455
+    ]
+   ],
+   [
+    "0 1",
+    "1 2",
+    "2 3",
+    "3 4",
+    "4 5",
+    "5 6",
+    "6 7",
+    "7 8",
+    "8 9",
+    "9 10",
+    "10 11",
+    "10 12",
+    "11 1 108,176 306,176",
+    "12 13",
+    "13 14",
+    "14 15",
+    "15 16",
+    "3 6 702,163 1065,163",
+    "16 2 1098,545 10,545 10,25 504,25"
+   ],
+   [
+    [
+     130,
+     200,
+     "RETRY WHEN DUE"
+    ],
+    [
+     776,
+     192,
+     "REUSE STORED EVIDENCE"
+    ],
+    [
+     350,
+     390,
+     "RETAINED RESULT AND BOTH CONSUMERS"
+    ],
+    [
+     22,
+     452,
+     "Hold one field"
+    ],
+    [
+     22,
+     478,
+     "Continue others"
+    ]
+   ]
+  ],
+  [
+   1040,
+   587,
+   180,
+   76,
+   [
+    [
+     111,
+     100
+    ],
+    [
+     111,
+     296
+    ],
+    [
+     333,
+     197
+    ],
+    [
+     554,
+     100
+    ],
+    [
+     780,
+     100
+    ],
+    [
+     920,
+     272
+    ],
+    [
+     554,
+     296
+    ],
+    [
+     780,
+     445
+    ],
+    [
+     554,
+     445
+    ],
+    [
+     333,
+     445
+    ],
+    [
+     111,
+     445
+    ]
+   ],
+   [
+    "0 2 220,100 220,197",
+    "1 2 220,296 220,197",
+    "2 3 442,197 442,100",
+    "3 4",
+    "4 5 920,100",
+    "4 7",
+    "5 6 920,365 554,365",
+    "2 6 442,197 442,296",
+    "6 7 666,296 666,445",
+    "7 8",
+    "8 9",
+    "9 10",
+    "9 2",
+    "10 1"
+   ],
+   [
+    [
+     24,
+     36,
+     "TRIGGERS"
+    ],
+    [
+     470,
+     36,
+     "TECHNICAL RECOVERY"
+    ],
+    [
+     472,
+     233,
+     "REVIEW IF REQUIRED"
+    ],
+    [
+     752,
+     522,
+     "ONLY VERIFIED CHANGES"
+    ]
+   ]
+  ],
+  [
+   1220,
+   573,
+   176,
+   76,
+   [
+    [
+     110,
+     99
+    ],
+    [
+     310,
+     99
+    ],
+    [
+     510,
+     99
+    ],
+    [
+     710,
+     99
+    ],
+    [
+     910,
+     99
+    ],
+    [
+     1110,
+     99
+    ],
+    [
+     310,
+     269
+    ],
+    [
+     510,
+     269
+    ],
+    [
+     1110,
+     269
+    ],
+    [
+     910,
+     269
+    ],
+    [
+     110,
+     444
+    ],
+    [
+     310,
+     444
+    ],
+    [
+     510,
+     444
+    ],
+    [
+     710,
+     444
+    ],
+    [
+     910,
+     444
+    ]
+   ],
+   [
+    "0 1",
+    "1 2",
+    "2 3",
+    "3 4",
+    "4 5",
+    "1 6",
+    "6 7",
+    "7 5 510,194 1110,194",
+    "9 8",
+    "10 11",
+    "11 12",
+    "12 13",
+    "13 14",
+    "14 10 910,536 110,536",
+    "12 0 510,359 110,359",
+    "13 9 710,269"
+   ],
+   [
+    [
+     23,
+     36,
+     "PLANNED READ PATH"
+    ],
+    [
+     210,
+     210,
+     "CHANGES"
+    ],
+    [
+     823,
+     218,
+     "SEPARATE ADMIN VIEWS"
+    ],
+    [
+     138,
+     390,
+     "CONTROL LOOP"
+    ],
+    [
+     1018,
+     449,
+     "Gate new scope"
+    ],
+    [
+     1018,
+     474,
+     "Keep reads live"
+    ]
+   ]
+  ],
+  [
+   1080,
+   614,
+   181,
+   76,
+   [
+    [
+     109,
+     212
+    ],
+    [
+     109,
+     74
+    ],
+    [
+     337,
+     212
+    ],
+    [
+     490,
+     75
+    ],
+    [
+     726,
+     75
+    ],
+    [
+     938,
+     75
+    ],
+    [
+     815,
+     265
+    ],
+    [
+     970,
+     399
+    ],
+    [
+     740,
+     446
+    ],
+    [
+     952,
+     555
+    ],
+    [
+     480,
+     502
+    ],
+    [
+     244,
+     399
+    ]
+   ],
+   [
+    "0 2",
+    "1 2 337,74",
+    "2 3 490,212",
+    "3 4",
+    "4 5",
+    "5 6 938,163 815,163",
+    "6 7 970,265",
+    "6 8 815,352 740,352",
+    "8 9 740,555",
+    "8 10 480,446",
+    "10 11 244,502",
+    "11 2 244,287 337,287",
+    "7 8 970,461 863,461 863,446"
+   ],
+   [
+    [
+     391,
+     296,
+     "D63     /     COSTED ASSESSMENT"
+    ],
+    [
+     391,
+     331,
+     "No assessment without approval"
+    ],
+    [
+     391,
+     361,
+     "No catalogue writes in the trial"
+    ],
+    [
+     151,
+     576,
+     "Reuse only after a verified result"
+    ]
+   ]
+  ]
+ ],
+ "colours": {
+  "Verified": [
+   "#076756",
+   "#d6f2e7",
+   "✓"
+  ],
+  "Built": [
+   "#225981",
+   "#dfeefb",
+   "◆"
+  ],
+  "Partial": [
+   "#8b5005",
+   "#fff0d0",
+   "◐"
+  ],
+  "Missing": [
+   "#ae2149",
+   "#ffe4eb",
+   "×"
+  ],
+  "Unknown": [
+   "#56586a",
+   "#e9eaf1",
+   "?"
+  ],
+  "Deferred": [
+   "#674893",
+   "#eee6fb",
+   "Ⅱ"
+  ],
+  "Off": [
+   "#a52543",
+   "#ffe1e7",
+   "Ⅱ"
+  ],
+  "Placeholder": [
+   "#a52543",
+   "#ffe1e7",
+   "–"
+  ],
+  "Read-only": [
+   "#28577b",
+   "#dfeefa",
+   "◉"
+  ],
+  "Unverified": [
+   "#545468",
+   "#e9eaf1",
+   "?"
+  ],
+  "Proposed": [
+   "#685285",
+   "#eee6fb",
+   "+"
+  ],
+  "Live then": [
+   "#1c5b66",
+   "#d9edf2",
+   "✓"
+  ],
+  "Below target": [
+   "#a52543",
+   "#ffe1e7",
+   "!"
+  ]
+ },
+ "before": [
+  [
+   "Live then",
+   "OnDemand request",
+   "live"
+  ],
+  [
+   "Built",
+   "Controller",
+   "built, cycle A planned"
+  ],
+  [
+   "Live then",
+   "Completeness ledger",
+   "live, filling"
+  ],
+  [
+   "Built",
+   "Source routing",
+   "built, not run"
+  ],
+  [
+   "Live then",
+   "Spend and capability",
+   "live"
+  ],
+  [
+   "Live then",
+   "Edge fetch",
+   "live, thin"
+  ],
+  [
+   "Live then",
+   "Evidence store",
+   "live"
+  ],
+  [
+   "Live then",
+   "Reader container",
+   "live, 16 slots"
+  ],
+  [
+   "Live then",
+   "C2 results",
+   "live"
+  ],
+  [
+   "Live then",
+   "Mapping module",
+   "5 active"
+  ],
+  [
+   "Unverified",
+   "Governed write",
+   "fixes deployed"
+  ],
+  [
+   "Live then",
+   "Held",
+   "typed reason"
+  ],
+  [
+   "Live then",
+   "Catalogue",
+   "live"
+  ],
+  [
+   "Unverified",
+   "Refresh revision",
+   "publisher built"
+  ],
+  [
+   "Live then",
+   "Website and Zoho v3",
+   "live"
+  ],
+  [
+   "Unverified",
+   "Read-back",
+   "v2 deployed"
+  ],
+  [
+   "Proposed",
+   "Validator",
+   "being built (D44)"
+  ],
+  [
+   "Built",
+   "Freshness clock",
+   "built, not running"
+  ],
+  [
+   "Live then",
+   "Layer 4 backlog",
+   "1,441 pending"
+  ],
+  [
+   "Partial",
+   "Triage rules",
+   "exists in part"
+  ],
+  [
+   "Proposed",
+   "Link and lifecycle probe",
+   "container, new"
+  ],
+  [
+   "Proposed",
+   "Resolver route",
+   "container, new"
+  ],
+  [
+   "Live then",
+   "Model gateway",
+   "deployed, 1 route"
+  ],
+  [
+   "Live then",
+   "Human review",
+   "Admin Layer 4"
+  ],
+  [
+   "Live then",
+   "Governed write",
+   "fees, intakes only"
+  ],
+  [
+   "Unverified",
+   "Read-back",
+   "v2 deployed"
+  ],
+  [
+   "Partial",
+   "Ops report",
+   "exists in part"
+  ],
+  [
+   "Proposed",
+   "Rule promotion",
+   "new"
+  ],
+  [
+   "Live then",
+   "Catalogue",
+   "canonical records"
+  ],
+  [
+   "Live then",
+   "Projection",
+   "read model"
+  ],
+  [
+   "Proposed",
+   "Versioned bundle",
+   "proposed"
+  ],
+  [
+   "Proposed",
+   "CDN cache",
+   "proposed"
+  ],
+  [
+   "Partial",
+   "API gateway",
+   "keys, no quotas"
+  ],
+  [
+   "Below target",
+   "Consumers",
+   "slow today"
+  ],
+  [
+   "Unverified",
+   "Refresh revision",
+   "publisher built"
+  ],
+  [
+   "Proposed",
+   "Change feed",
+   "proposed"
+  ],
+  [
+   "Live then",
+   "Portal users",
+   "25 users"
+  ],
+  [
+   "Partial",
+   "Admin summaries",
+   "live RPCs today"
+  ],
+  [
+   "Proposed",
+   "Desired state",
+   "control-plane UI"
+  ],
+  [
+   "Partial",
+   "Reconcilers",
+   "GDAM built"
+  ],
+  [
+   "Live then",
+   "Data plane",
+   "controller, container"
+  ],
+  [
+   "Partial",
+   "Telemetry",
+   "health only"
+  ],
+  [
+   "Proposed",
+   "Error-budget gate",
+   "proposed"
+  ],
+  [
+   "Live then",
+   "Signals",
+   "failed reads, drift, backlog"
+  ],
+  [
+   "Partial",
+   "New scope",
+   "country, university, field"
+  ],
+  [
+   "Proposed",
+   "Gap register",
+   "proposed"
+  ],
+  [
+   "Proposed",
+   "Value and cost",
+   "proposed"
+  ],
+  [
+   "Proposed",
+   "Budget check",
+   "your approval, within caps"
+  ],
+  [
+   "Live then",
+   "Platform Admin approves",
+   "every proposal"
+  ],
+  [
+   "Proposed",
+   "Sandbox assessment",
+   "nothing written"
+  ],
+  [
+   "Partial",
+   "Model gateway",
+   "gateway-enforced controls"
+  ],
+  [
+   "Partial",
+   "Qualification",
+   "function exists"
+  ],
+  [
+   "Proposed",
+   "Reader request",
+   "to S2-Build"
+  ],
+  [
+   "Live then",
+   "Batch activation",
+   "Platform Admin, D19"
+  ],
+  [
+   "Proposed",
+   "Recipe library",
+   "proposed"
+  ]
+ ],
+ "trans": [
+  [
+   "Queue work",
+   "Verified",
+   "A changed input or a new gap enters the existing dispatcher. Queueing worked. One owner per exact field across all routes is still proposed (E11).",
+   "Competing triggers for the same key yield one live claim. Other keys keep moving.",
+   "S1-Build",
+   "T gap 2241"
+  ],
+  [
+   "Skip unchanged",
+   "Missing",
+   "1,457 of 1,781 checks found filled fields. s1944 already compares a previous filled judgement, with a 72-hour default. That is not proof of an early, cross-route skip. Filled does not prove identical.",
+   "Compare content, view, prepared text, binding, mapping, rules, build and field state before costly proof. Skip exact repeats only. A changed key or due safety check must run.",
+   "S1-Build · F1",
+   "judge 2240 diag"
+  ],
+  [
+   "Resume a gap",
+   "Verified",
+   "Five Canberra fees reached retained values in run 439. Use valid proof, stored reading, prepared page, next qualified source, then authorised capture. Finished item receipts across every path remain open (E2).",
+   "Start with one valid saved proof. Show no new fetch, a retained field and a unique receipt. A submitted item counts only when it finishes.",
+   "S1-Build",
+   "T handoff 2241"
+  ],
+  [
+   "Repair a miss",
+   "Off",
+   "The screen reports 0 of 0 adapter AI proposals. A rule proposer exists. The unattended route and pickup of unclaimed configuration remain unproved. E6 is proposed.",
+   "Trace one refusal to its actual gate. Qualify a versioned draft on stored positives and negatives. Refuse a stale version and keep unrelated fields running.",
+   "UniFinder + S1-Build · F4",
+   "2229 renew edge T"
+  ],
+  [
+   "Keep valid data",
+   "Missing",
+   "Writers run. The entry review found 66 university–country gaps with a pending replacement and 21 without one. These are separate cases. The older re-read protection covers specific paths.",
+   "Reproduce each path. Keep valid approved scope until atomic replacement. Respect expiry, withdrawal, rejection, conflicts and locks. Trace one success and one exception to a retained receipt.",
+   "S1-Build · F2 / F3",
+   "entry cases 2242 T"
+  ],
+  [
+   "Recover a claim",
+   "Partial",
+   "Lease recovery and C23 post-write checks exist. A live restart with a late result, preserved history and exactly one retained result remains unproved.",
+   "Interrupt one claim in isolation. Recover once, reject the old writer and show the new receipt after restart without duplicate cost or loss.",
+   "S1-Build",
+   "2239 2240 F"
+  ],
+  [
+   "Verify delivery",
+   "Unknown",
+   "Priority sync updates stored items. For Canberra receipts 234383–234387 neither Website v3 nor Zoho v3 has authenticated same-value proof in this evidence.",
+   "Trace the same course, year, basis, value and revision to both APIs and rendered views independently. Check one withdrawal and missed event too.",
+   "S1-Build · F5",
+   "1948 web zoho handoff"
+  ],
+  [
+   "Stop repeats",
+   "Missing",
+   "An hourly held-fee loop was reported. Local retry controls exist. No common stop across the routes was demonstrated.",
+   "Hold an unchanged failed strategy once with reason, owner and wake condition. A changed input or legitimate due event wakes it once. Another provider advances.",
+   "S1-Build",
+   "T gap judge"
+  ]
+ ],
+ "delivery": [
+  [
+   "On-demand",
+   "Built",
+   "The existing Run now flow previews scope and estimates before a governed request.",
+   "A repeat request joins current work and records its actual result once.",
+   "2078 Freshness",
+   "7"
+  ],
+  [
+   "Controller",
+   "Partial",
+   "Current dispatchers and the gap controller choose work. One claim per key across paths remains open.",
+   "Two triggers produce one owner without delaying another provider.",
+   "T gap",
+   "9"
+  ],
+  [
+   "Field ledger",
+   "Built",
+   "The course-field ledger supports missing-field decisions. Priority coverage is measured separately from seven-field coverage.",
+   "Reconcile the opening cohort, gains, exits and losses to the same closing keys.",
+   "2200 handoff",
+   "0"
+  ],
+  [
+   "Source order",
+   "Verified",
+   "Resume at the furthest valid result. Try a saved proof before a reading, prepared evidence, another source or a fetch.",
+   "Show one retained gain from stored proof and zero duplicate acquisition.",
+   "T",
+   "3"
+  ],
+  [
+   "Spend & scope",
+   "Partial",
+   "Approved scope, route limits and reservations are distinct. Automatic and on-demand attribution remains incomplete.",
+   "Separate refused, reserved and actually consumed units by purpose and field.",
+   "diag 2078",
+   "9"
+  ],
+  [
+   "UniScout",
+   "Partial",
+   "Official views are vetted per field. A passing view for one field cannot establish another.",
+   "Verify identity, audience, year and usable content. Hold only the failing field.",
+   "E 2231",
+   "3"
+  ],
+  [
+   "Stored proof",
+   "Built",
+   "The evidence store and prepared page route exist. Reuse depends on the page, view, preparation and current mapping.",
+   "Check immutable evidence identity, hash and quote before reusing it.",
+   "E T",
+   "3"
+  ],
+  [
+   "Reader",
+   "Partial",
+   "The container reads prepared evidence. Deployment is hand-started and E14 is proposed.",
+   "Match the running build to an actual completed item before any wider use.",
+   "release E",
+   "4"
+  ],
+  [
+   "Item result",
+   "Partial",
+   "Individual results carry build information. Counting only finished item receipts everywhere is still proposed as E2.",
+   "A submitted or interrupted page stays pending until the matching item completes.",
+   "T E",
+   "9"
+  ],
+  [
+   "UniFinder",
+   "Partial",
+   "Field mappings are configuration. Unclaimed provider work has no unattended pickup in the reviewed scope.",
+   "Qualify one changed field on stored evidence. Confirm the effective version without altering other fields.",
+   "Mappings T",
+   "2"
+  ],
+  [
+   "D74 writer",
+   "Partial",
+   "Exact settlement exists. Diagnostics still reported unoffered intake items and proofs with no course. Neither count proves eligibility.",
+   "Join the same evidence, binding, course, year and ordinal through offer, commit and retained difference.",
+   "2242 diag",
+   "7"
+  ],
+  [
+   "Hold & retry",
+   "Partial",
+   "Typed holds exist. A repeated hold needs one actionable reason and a safe wake condition.",
+   "A lock blocks exactly the affected field. A change wakes that key once and a negative stays held.",
+   "T 2067",
+   "6"
+  ],
+  [
+   "Catalogue",
+   "Verified",
+   "Canberra run 439 retained five fees. Pending entry replacements are a distinct unresolved risk.",
+   "Preserve the last valid row until a qualified replacement commits, except for legitimate removal.",
+   "entry handoff",
+   "2"
+  ],
+  [
+   "Revision",
+   "Partial",
+   "The priority queue drives stored-item updates. A rolling scan still covers missed events.",
+   "Track one course revision through each store, including a missing event.",
+   "1948",
+   "8"
+  ],
+  [
+   "Website & Zoho",
+   "Built",
+   "Each v3 API has a cursor-based sync endpoint. A shared v2 stored item cannot prove both v3 responses.",
+   "Record the version and last acknowledged revision separately for each endpoint.",
+   "web zoho",
+   "8"
+  ],
+  [
+   "Read-back",
+   "Unknown",
+   "Receipts 234383–234387 lack separate authenticated consumer confirmation here.",
+   "Compare both APIs and rendered views to the retained values and prove withdrawal behaviour.",
+   "handoff",
+   "8"
+  ],
+  [
+   "Validator",
+   "Partial",
+   "C23 checks run after writes. The separate validator-batch was reported timing out.",
+   "Trace a good receipt and a rejected one. No old validation may be credited to a new result.",
+   "2239 diag F",
+   "0"
+  ]
+ ],
+ "care": [
+  [
+   "Freshness clock",
+   "Partial",
+   "Freshness notes and a scoped Run now flow exist. A complete field and country clock is unproved.",
+   "Due evidence wakes once. Unchanged, not-yet-due work rests.",
+   "2076 Freshness",
+   "7"
+  ],
+  [
+   "Layer 4 backlog",
+   "Verified",
+   "The 09:11 health report showed 2,050 waiting. That count covers the whole inbox, not just the priority cohort.",
+   "Reconcile causes and age. Keep policy exceptions separate from technical retries.",
+   "diag 2067",
+   "6"
+  ],
+  [
+   "Triage",
+   "Partial",
+   "The cause view groups items and identifies batch restrictions. Entry matrices need their own review.",
+   "A technical failure is routed to its owner while a genuine judgement remains held.",
+   "Layer4 matrixL4",
+   "6"
+  ],
+  [
+   "Link probe",
+   "Partial",
+   "Link re-find and page checks exist. A missing binding is not proof that the course has ended.",
+   "Verify the official identity. Send ambiguous cases to review and retain the valid link until a safe decision.",
+   "2163 T",
+   "3"
+  ],
+  [
+   "Resolver",
+   "Partial",
+   "Read from stored evidence first. Rule repair still needs an effective owner and eligible funding.",
+   "An applicable stored result is reused once. An unchanged failure is held with a trigger.",
+   "T 2229",
+   "7"
+  ],
+  [
+   "Model gateway",
+   "Partial",
+   "The gateway has strict provider controls. Separate callers need route-specific evidence.",
+   "Prove the exact model and privacy controls on the effective path before any paid test.",
+   "gw edge",
+   "10"
+  ],
+  [
+   "Human review",
+   "Built",
+   "An eligible cause supports a reason and exact confirmation. Entry and description exceptions retain separate handling.",
+   "Verify restricted roles cannot act. A changed group must be checked again and each item receipted.",
+   "2067 matrixL4",
+   "6"
+  ],
+  [
+   "Governed write",
+   "Partial",
+   "D74 and bulk writers exist. Entry supersession and missing offers still need reproduction.",
+   "Prove one eligible commit, one protected refusal and zero duplicate results on replay.",
+   "2242 entry",
+   "2"
+  ],
+  [
+   "Read-back",
+   "Unknown",
+   "No independent v3 receipt pair was recorded for the example gains.",
+   "Read the same value from Website and Zoho after a correction. Record each outcome independently.",
+   "handoff",
+   "8"
+  ],
+  [
+   "Operations",
+   "Partial",
+   "Admission diagnostics expose failures, but the same run had incomplete coverage.",
+   "Show freshness and failures at source. Reconcile a fixed set across every result page and export.",
+   "2244 trace",
+   "0"
+  ],
+  [
+   "Rule promotion",
+   "Partial",
+   "Lesson batches exist in the existing Task manager. The new Rules view edits individual rule scopes.",
+   "Keep the evidence, tests, signed decision and post-change false positives together. Stop unproductive repeats.",
+   "2007 ui Rules",
+   "5"
+  ]
+ ],
+ "scale": [
+  [
+   "Catalogue",
+   "Verified",
+   "Canberra run 439 retained five 2027 fees. These are the same five receipts throughout this view.",
+   "Keep the exact course, evidence, amount, basis and year through every later check.",
+   "handoff check",
+   "2"
+  ],
+  [
+   "Projection",
+   "Partial",
+   "Course documents and stored-item builders exist. A catalogue commit alone cannot prove a current search document.",
+   "Match the same course and revision and confirm a withdrawal leaves the projection.",
+   "queue 1948",
+   "8"
+  ],
+  [
+   "Versioned bundle",
+   "Partial",
+   "A reference bundle was recorded. An immutable course bundle for each country and revision was not demonstrated.",
+   "Name the exact revision and show consistent pages during a concurrent update.",
+   "matrix web zoho",
+   "8"
+  ],
+  [
+   "CDN cache",
+   "Missing",
+   "Both inspected v3 handlers set Cache-Control to no-store. The planned revision-aware course cache is not shown on these paths.",
+   "Show a safe cache hit and purge a correction or withdrawal immediately. Preserve authorisation and never cache a private response indiscriminately.",
+   "web zoho",
+   "8"
+  ],
+  [
+   "API gateway",
+   "Partial",
+   "Both v3 handlers validate keys and check rate limits. The new Consumers page has no quota editor.",
+   "Show each key’s allowed scope and a limited request. Verify service targets per consumer without exposing any key.",
+   "web zoho shell",
+   "8"
+  ],
+  [
+   "Consumers",
+   "Unknown",
+   "Website and Zoho v3 support reads. Neither has a matching authenticated result for the five retained fees in the evidence reviewed.",
+   "Confirm both APIs and the rendered values independently. The original targets are p95 below 800 ms and 99.9% success. Current performance is unknown.",
+   "web zoho handoff original",
+   "8"
+  ],
+  [
+   "Refresh revision",
+   "Partial",
+   "Stored-item sync prioritises changes and uses a rolling scan for missed events. A stored revision is only an intermediate result.",
+   "Show backlog, oldest unacknowledged revision, change-to-store delay and recovery of a missed event for each consumer.",
+   "1948 queue",
+   "8"
+  ],
+  [
+   "Change feed",
+   "Deferred",
+   "Both v3 handlers accept cursor-based delta sync. A subscribed feed with acknowledgement and replay is deferred to PR-E after Website v3 go-live.",
+   "Demonstrate replay, deduplication and gap recovery. Keep the safety scan until measured parity.",
+   "web zoho plan",
+   "8"
+  ],
+  [
+   "Portal users",
+   "Built",
+   "PR-D added printed fee periods, years and sourced outcomes. A Portal page is a separate surface from Website and Zoho.",
+   "Match the released fee and its period on a signed-in course card and detail. Verify phone layout and expiry.",
+   "2164",
+   "8"
+  ],
+  [
+   "Admin summaries",
+   "Partial",
+   "The existing Coverage screen gained course and admission diagnostics. A failed refresh can leave earlier figures visible.",
+   "Show age per source and preserve the last good snapshot with a stale label. Never substitute zero for missing information.",
+   "2243 2244 trace",
+   "0"
+  ],
+  [
+   "Desired state",
+   "Partial",
+   "Mappings and rules have real editors. Six of the twelve original Admin destinations still render placeholders.",
+   "Edit within role and exact scope, then compare requested, active and observed versions with a reason.",
+   "sb shell Mappings Rules",
+   "2"
+  ],
+  [
+   "Reconcilers",
+   "Partial",
+   "A gap controller and reconciler exist. Repeated work and overlapping routes still need effective ownership.",
+   "A duplicate signal joins the same work. One bounded owner progresses while unrelated keys continue.",
+   "gap T E",
+   "7"
+  ],
+  [
+   "Data plane",
+   "Verified",
+   "D74 writers and readers produced five retained fees in one run. Six later closed hours reported no admissions.",
+   "Trace one eligible item across selection, proof, offer, receipt, retention and publication. Repeat without a chat.",
+   "check diag T",
+   "9"
+  ],
+  [
+   "Telemetry",
+   "Partial",
+   "The signed report has attempt history and exports. A commit timestamp and authenticated consumer evidence can be absent.",
+   "Display matched sample size, proof-to-commit p50 and p95 and missed receipts. Never use queue time as commit time.",
+   "2244 F",
+   "0"
+  ],
+  [
+   "Error-budget gate",
+   "Deferred",
+   "PA-019 was accepted as a direction. PR-E defers service levels and the activation gate until Website v3 goes live.",
+   "Under a controlled breach, stop only new activations in the affected scope. Show the recovery threshold and unaffected work.",
+   "D plan",
+   "0"
+  ]
+ ],
+ "self": [
+  [
+   "Signals",
+   "Verified",
+   "Admission diagnostics groups failures by class, owner and next retry. The Coverage refresh also reported two HTTP 500s.",
+   "Show a current exception with its stage timestamp and a stale-source warning.",
+   "2244 trace diag",
+   "7"
+  ],
+  [
+   "New scope",
+   "Partial",
+   "Country run and rollover templates merged. A new country still needs proven source classes and an authorised first run.",
+   "Open one field without enabling any other country, source or spend.",
+   "2162 E",
+   "1"
+  ],
+  [
+   "Gap register",
+   "Built",
+   "A gap register and the course-field controller exist. The 9 Dec count is historical. Coordination between all triggers remains open.",
+   "One provider, course, field and edition produces a single next action and a reason for waiting.",
+   "2009 gap T",
+   "7"
+  ],
+  [
+   "Value & cost",
+   "Built",
+   "D63 supports estimated gain, cost and a zero-model URL pattern path. Proposed improvements still need outcome evidence.",
+   "Show affected keys, expected gain and maximum cost before any assessment. Compare the actual retained gain.",
+   "2010 D",
+   "9"
+  ],
+  [
+   "Budget check",
+   "Off",
+   "The screen reports zero adapter AI allowance. D43 ceilings of US$2 per proposal and US$25 per month concern discovery. They grant no spend and do not show which gate blocked Layer 3.",
+   "Trace the effective route, allowance and reservation. At zero, show a refusal with no charge. Reuse deterministic evidence first.",
+   "D T 2010 2229",
+   "10"
+  ],
+  [
+   "Admin approval",
+   "Built",
+   "The existing Task manager includes signed cost and evaluation review. The new Owners screen is still a placeholder.",
+   "Demonstrate signed approval for the exact evaluation set, and refusal when absent or stale. No automatic spend authority.",
+   "ui 2010 shell",
+   "11"
+  ],
+  [
+   "Sandbox",
+   "Built",
+   "The D63 isolated assessment was rehearsed with stored, owned evidence. A completed unattended repair cycle is unproved.",
+   "An approved trial cannot change production values. Record failed controls as well as passing examples.",
+   "2010 T",
+   "10"
+  ],
+  [
+   "Model gateway",
+   "Partial",
+   "The gateway pins routing and requests zero data retention, no fallback and no collection. The Layer 3 request uses a separate caller. Equivalent effective controls are unverified.",
+   "Check the actual route and redacted settings before enabling spend. Never send unbounded source text.",
+   "gw edge call",
+   "10"
+  ],
+  [
+   "Qualification",
+   "Partial",
+   "UniScout can judge individual fields. Reader checks protect kept pages, and drafts are versioned. A common repair path is still proposed.",
+   "Compare the same positive and negative pages on the confirmed build. Reject regressions and stale base versions.",
+   "2231 2229 renew E",
+   "2"
+  ],
+  [
+   "Reader request",
+   "Partial",
+   "UniFinder handles provider rules. A missing general capability goes to S1-Build under Rule 0. Release of the reader container is manual.",
+   "Prove the running build from an item receipt. A merged reader change alone cannot qualify the route.",
+   "release rule0 T",
+   "4"
+  ],
+  [
+   "Activation",
+   "Partial",
+   "D19 provides manual review. D56 and D72 permit qualified, logged service switch-on in authorised scope. A proposal alone cannot activate itself.",
+   "Show the effective version, policy gate and receipt for each module. Roll back only that module and prove its prior version.",
+   "D Mappings renew",
+   "2"
+  ],
+  [
+   "Recipe library",
+   "Partial",
+   "Golden pages, fingerprints and a joint recipe and mapping verdict exist. Automatic reuse with a verified improvement remains open.",
+   "Recognise a matching site and route, reprice it, qualify it, record the retained gain and block a failed repeat.",
+   "2008 2162 2231",
+   "5"
+  ]
+ ],
+ "screens": [
+  [
+   "Home · service levels",
+   "/",
+   "Autonomy",
+   "Curator · metrics at rank 6",
+   "Partial",
+   "Autonomy shows exceptions, solved roadblocks, write share and serving cost.",
+   "Service targets, error budgets and direct lane pause are absent here. PR-E defers the gates.",
+   "Pause a lane or open a decision",
+   "Service health",
+   "Complete~4,873 / 12,065^Website p95~Unknown^Zoho p95~Unknown",
+   "Review lane",
+   "No decision until the readings are current. A controlled breach must block only new activations in the chosen scope. Show recovery and audit reason.",
+   "Autonomy ServedCost 2023 plan"
+  ],
+  [
+   "Countries",
+   "/countries",
+   "Planned",
+   "PIM Admin",
+   "Placeholder",
+   "PR-C added country.chain and country.rollover templates. Onboarding is a separate progress view.",
+   "The country pack, source approval and stages 1–6 cannot be managed here.",
+   "Approve a source class or open a stage",
+   "Country pack",
+   "Country~NZ · sample^Source class~Pending review^Stages 1–6~Not opened",
+   "Review stage",
+   "Declining an unverified source must leave all stages closed. Show evidence, authority and limits for a scoped transition without enabling another country.",
+   "2162 sb ph"
+  ],
+  [
+   "Universities & mappings",
+   "/mappings",
+   "Mappings",
+   "PIM Admin · actions at rank 6",
+   "Partial",
+   "The user can edit drafts, view versions, and review activation or roll-back for a module.",
+   "A grouped activation with golden-page and canary evidence per field is not shown. D56 and D72 still apply.",
+   "Activate or roll back a batch",
+   "Module versions",
+   "Version~v23 · example^Qualification~Check build^Activation~Unconfirmed",
+   "Review versions",
+   "Require matching version, build and passing positive and negative cases. Show each eligible result, audit reason, effective version and isolated roll-back. Never widen automatic authority.",
+   "Mappings 2080 D"
+  ],
+  [
+   "Sources & editions",
+   "/sources",
+   "Read contract",
+   "Curator",
+   "Placeholder",
+   "The C7 read is listed. The existing Layer 1 Register and country templates cover parts of the work.",
+   "No new-Admin edition editor, publishing window or rollover action is wired.",
+   "Register an edition or start rollover",
+   "Edition register",
+   "Current~2026 · sample^Successor~2027 · draft^Publication~Unverified",
+   "Compare editions",
+   "Keep the old published edition intact until its successor qualifies. A missed window should trigger a check, never a blind replacement.",
+   "sb ph 2162 ui"
+  ],
+  [
+   "Routes & builds",
+   "/routes",
+   "Planned",
+   "PIM Admin",
+   "Placeholder",
+   "Version and build evidence exists in jobs. The reader release workflow still starts by hand.",
+   "There is no promotion or roll-back control here. Automated reader release E14 is proposed.",
+   "Promote or roll back a build",
+   "Build comparison",
+   "Candidate~Awaiting check^Golden pages~Not matched^Running digest~Unknown",
+   "Check canary",
+   "Compare candidate and running digests on the same fixtures, reject drift, prove a real completed item and test return to the prior build. Keep release authority separate.",
+   "release E Jobs"
+  ],
+  [
+   "Rules",
+   "/rules",
+   "Rules",
+   "Curator · edits at rank 6",
+   "Partial",
+   "Rule values can be edited globally, by country and by university. Lesson batches are in the existing Task manager.",
+   "The new editor does not combine candidates, hit counts, false positives and a batch decision.",
+   "Approve an evidenced rule batch",
+   "Rule comparison",
+   "Scope~University^Hits~Unmeasured^False positives~Unmeasured",
+   "Review candidates",
+   "Link a fix to its source and tests. Reject a candidate that breaks a prior pass. Verify signed outcomes for each authorised rule using the existing review service.",
+   "Rules 2007 2164 ui"
+  ],
+  [
+   "Layer 4 inbox",
+   "/layer4",
+   "Layer4",
+   "Curator · eligible batches at rank 4",
+   "Partial",
+   "Shows causes, age, evidence and governed batch actions with a typed confirmation. Individual item decisions remain auditable.",
+   "A cause is not a blanket rule. Entry items and certain descriptions require their own review. Item-level parity needs a signed-in check.",
+   "Accept or reject eligible evidence",
+   "Review by cause",
+   "Waiting~2,050 · 09:11^Evidence~Required^Entry decisions~Individual",
+   "Inspect evidence",
+   "Check the exact set, restrictions, reason and confirmation. Reject a changed selection. Leave protected rows out and verify individual receipts and retained values.",
+   "Layer4 matrixL4 2067 diag"
+  ],
+  [
+   "Maintenance & freshness",
+   "/freshness",
+   "Freshness",
+   "Curator · preview 4 · run 6",
+   "Partial",
+   "Currency notes by provider and code, trend and scoped Run now preview exist.",
+   "One field and country clock with probe history, drift canaries and module holds is incomplete.",
+   "Re-run a probe or hold a module",
+   "Freshness clock",
+   "Field~Intakes^Last success~Unknown^Next trigger~Evidence change",
+   "Preview scope",
+   "A preview must consume no credits. Show an existing request before starting work, check its role, then display the result and exact wake condition for a hold.",
+   "Freshness 2076 2078"
+  ],
+  [
+   "Consumers",
+   "/consumers",
+   "Read available",
+   "Pipeline Operator",
+   "Placeholder",
+   "A usage read is listed. Both v3 handlers have keys, rate checks and cursor sync. The existing Admin has API usage.",
+   "No quota or replay UI here. Acknowledged subscriptions and error-budget gates are deferred. Five fee outcomes still need both consumer checks.",
+   "Change a quota or replay a feed",
+   "Delivery receipts",
+   "Catalogue~5 retained^Website v3~Unverified^Zoho v3~Unverified",
+   "Compare receipts",
+   "Correlate one revision through each API and rendered view. Prove a missed event recovers once and a withdrawal disappears. Show lag and backlog per consumer before tuning.",
+   "web zoho 1948 plan handoff"
+  ],
+  [
+   "Jobs, burst & spend",
+   "/jobs",
+   "Jobs",
+   "PIM Admin",
+   "Read-only",
+   "Container jobs, requests, progress, pauses, costs and Firecrawl usage can be inspected.",
+   "Job stopping and submission stayed outside this screen by design. Burst controls and budget changes are absent. No new spending right follows.",
+   "Start or stop a burst or change a budget",
+   "Capacity & spend",
+   "Workload~On demand^Reserved~Unknown^Attributed cost~Incomplete",
+   "Inspect reservation",
+   "Split scheduled from on-demand use. Show actual, reserved and refused units and a stop receipt. Preserve existing authorised controls unless their move is explicitly approved.",
+   "Jobs 2078 diag"
+  ],
+  [
+   "AI routes",
+   "/ai",
+   "Planned",
+   "Curator",
+   "Placeholder",
+   "Service routes and the model gateway exist. Layer 3 can propose a draft through a separate caller.",
+   "No service, model and prompt requalification or retirement control here. Zero displayed allowance is not route-level execution proof.",
+   "Requalify or retire a route",
+   "Model qualification",
+   "Service~Adapter rules^Allowance~0 of 0 shown^Route controls~Verify",
+   "Inspect route",
+   "Check model, prompt, privacy, no fallback, scope, expiry and budget on the actual call path. Verify denial at zero and prevent a proposal writing catalogue facts.",
+   "gw edge call 2229 T"
+  ],
+  [
+   "Owners & approvals",
+   "/owners",
+   "Planned",
+   "Curator",
+   "Placeholder",
+   "Separate requests and exceptions screens exist. The mailbox records claims and handovers.",
+   "The provider-field writer map and approval queue with reassignment have no component here.",
+   "Approve or reassign an owner",
+   "Responsibility",
+   "Scope~Entry matrix^UniFinder~Unclaimed at cut^Release owner~S1-Build",
+   "Review assignment",
+   "A second writer must fail to claim the same key. Reassignment must fence the prior owner and preserve holds. Record the exact authority and receipt.",
+   "Requests Autonomy orders T"
+  ]
+ ],
+ "collect": [
+  [
+   "Manual fixes",
+   "Partial",
+   "Capture the action, reason, actor, before and after, evidence and receipt once.",
+   "Lesson review has typed holds and fixes. Universal capture and verified reuse remain open.",
+   "Trace a failed fix as well as a success to the exact rule candidate.",
+   "5",
+   "2005 2007"
+  ],
+  [
+   "Golden pages",
+   "Partial",
+   "Keep 5–20 labelled pages per university, field and route, including negative controls.",
+   "Canary and refresh mechanisms exist. Coverage per field has not been proved.",
+   "A previously accepted example that regresses must block qualification.",
+   "4",
+   "2008 2180 matrix"
+  ],
+  [
+   "Recipes",
+   "Partial",
+   "Record view, exact identity, fee period, term wording and a versioned fingerprint.",
+   "Recipe and mapping can qualify together. Reuse at scale still needs receipts.",
+   "Compare a matching fingerprint with a changed view and show why only one can be reused.",
+   "2",
+   "2231 2162"
+  ],
+  [
+   "Publishing windows",
+   "Partial",
+   "Track when each university releases the next fee, calendar and handbook edition.",
+   "Rollover templates merged. Populated windows and a completed renewal are unproved.",
+   "An overdue window triggers one check while the approved edition stays available.",
+   "3",
+   "2162"
+  ],
+  [
+   "Hold reasons & fixes",
+   "Partial",
+   "Join the typed hold, stage, resolution, owner, wake condition and result.",
+   "Diagnostics and cause groups exist. Repeated hold checks and lesson timeouts remain.",
+   "An unchanged hold rests. One authorised change wakes only the matching key.",
+   "6",
+   "2244 diag"
+  ],
+  [
+   "Page failures",
+   "Partial",
+   "Distinguish dead, empty, search, renamed, archived and replacement-code pages.",
+   "Course-scoped re-find exists. Unresolved bindings remain in diagnostics.",
+   "A replacement needs proven identity. An ambiguous title goes to review once.",
+   "7",
+   "2163 diag"
+  ],
+  [
+   "Cost & time",
+   "Partial",
+   "Record elapsed time, actual and reserved units per item, route and provider.",
+   "Jobs show costs and progress. Automatic share and matched commit timing are unknown.",
+   "Attribute spend to a retained result. Report unmatched cost separately and never substitute queue time.",
+   "9",
+   "Jobs diag"
+  ],
+  [
+   "Ownership",
+   "Partial",
+   "Assign one owner and one permitted writer per provider and field.",
+   "The mandate assigns roles. The reviewed provider work lacked an active claim.",
+   "Record a claim, transfer and rejection of a late write against the same version.",
+   "11",
+   "orders E T"
+  ],
+  [
+   "Consumer needs",
+   "Unverified",
+   "Keep required fields, country, contract, revision and actual rendered outcome by channel.",
+   "Both v3 APIs exist. No matching receipt pair for the five fees was supplied.",
+   "Compare each channel independently and prevent an old revision acknowledging a newer one.",
+   "8",
+   "web zoho handoff"
+  ]
+ ],
+ "prompts": [
+  [
+   "COORD-S1",
+   "CALLING CHAT: SS-Programme-Control\nCALLING AGENT / MODEL / EFFORT: Codex / GPT-6 / Not exposed\nPASSING TO CHAT: COORD-S1\nREQUIRED AGENT: Claude Code\nRECOMMENDED MODEL: Highest available\nRECOMMENDED EFFORT: High\nASSIGNMENT: PC-V73-20261214-01 · Coordinate the outstanding work now. Record an owner and actual start for each hand-off.\nRETURN RESPONSE TO: SS-Programme-Control via https://github.com/msinghbs-ai/coursefinder-admin/blob/main/docs/platform/globaled-pim/v7.2/coord-s1/mailbox/COORD-S1-TO-S1-BUILD.md\n\nStart in this chat now. Do not wait for a schedule or start a duplicate run. Read the latest instruction and all applicable replies first. Use the same ID for this manual start and the mailbox copy.\nhttps://github.com/msinghbs-ai/coursefinder-admin/blob/main/docs/platform/globaled-pim/v7.2/coord-s1/mailbox/SS-PROGRAMME-CONTROL-TO-S1.md#pc-v73-20261214-01\nVisual handover and acceptance tests\nhttps://github.com/msinghbs-ai/coursefinder-admin/blob/main/docs/platform/globaled-pim/v7.3/STUDYSEARCH-V7.3-FLOW.html\nhttps://github.com/msinghbs-ai/coursefinder-admin/blob/main/docs/platform/nz-enrichment-brief/2026-12-14-v73-flow.md\n\nTake over the v7.3 visual from Programme Control as the working revision. Preserve v7.2. Update the diagrams and affected screen tiles in place as proof changes. Compare the 10:01:41 measurement with the latest signed coverage. Use the actual source time. The 09:25 report-time correction is acknowledged. Separate announced, started, merged, deployed and accepted.\nConfirm S1-Build owns the shared path. Assign one available UniFinder writer per provider and field, with UniScout supplying the official view. Split the 66 pending entry replacements from the 21 missing replacements. Preserve intentional withdrawals. Record unclaimed work until its owner posts a start. Verify the first failed transition, gain or loss and both consumers independently. Return one list of remaining protected decisions with the existing authority checked. Do not send routine coordination back through the Platform Admin.\n\nFollow the Agent Operating Model, Master Plan §3b and Rule 0. Use existing signed reports and redacted logs for checks. No SQL, new spend, new timer, changed limits, lifted hold or new implementation authority. Keep university-evidence-steps paused. One writer per scope. Continue independent work while a protected item is held. Return the source time, scope, evidence link, owner and next action in your own outbox. Reuse RM0 ENG-PC-20261214-FLOW73-RM0 for this direction. Log any distinct later human engagement once under the existing register rule."
+  ],
+  [
+   "S1-Build",
+   "CALLING CHAT: SS-Programme-Control\nCALLING AGENT / MODEL / EFFORT: Codex / GPT-6 / Not exposed\nPASSING TO CHAT: S1-Build\nREQUIRED AGENT: Claude Code\nRECOMMENDED MODEL: Highest available\nRECOMMENDED EFFORT: High\nASSIGNMENT: PC-V73-20261214-01 · Start the authorised verification and implementation work now as sole integrator. Post the first action and its result.\nRETURN RESPONSE TO: SS-Programme-Control via https://github.com/msinghbs-ai/coursefinder-admin/blob/main/docs/platform/globaled-pim/v7.2/coord-s1/mailbox/S1-BUILD-TO-COORD-S1.md\n\nStart in this chat now. Do not wait for a schedule or start a duplicate run. Read the latest instruction and all applicable replies first. Use the same ID for this manual start and the mailbox copy.\nhttps://github.com/msinghbs-ai/coursefinder-admin/blob/main/docs/platform/globaled-pim/v7.2/coord-s1/mailbox/SS-PROGRAMME-CONTROL-TO-S1.md#pc-v73-20261214-01\nVisual handover and acceptance tests\nhttps://github.com/msinghbs-ai/coursefinder-admin/blob/main/docs/platform/globaled-pim/v7.3/STUDYSEARCH-V7.3-FLOW.html\nhttps://github.com/msinghbs-ai/coursefinder-admin/blob/main/docs/platform/nz-enrichment-brief/2026-12-14-v73-flow.md\n\nExplain the drop from 1,781 to 143 checks in the hour ending 10:00 without assuming recovery or deferral. Reproduce F3 on the same fixed cohort across both writer paths and all result pages. Trace no-course and no-row-offered separately from evidence holds. For F1 compare the existing s1944 filled-row key and 72-hour default with the 3-hour held/refused path. Explain which selector repeats identical inputs before changing anything. For F2 compare s1776 with actual approved-row retention in pending, absent, failed, expired and withdrawn cases. Prove changed, due, late, held and replay behaviour.\nCheck the 12 new Admin journeys against the linked screen tests, including roles at desktop and 412 px. Use prior signed evidence where valid. Confirm effective Layer 3 controls without paid calls. For run 439 trace receipts 234383–234387 separately to Website v3 and Zoho v3. Reconcile D47 with current settings history and measure lag, backlog, oldest revision and missed-event recovery per channel. Return exact evidence, unresolved blockers and named scope for each outstanding generic engine or UI approval. Work on existing authorised scope immediately. No new Pilot branch, PR or deployment on the strength of this message.\n\nFollow the Agent Operating Model, Master Plan §3b and Rule 0. Use existing signed reports and redacted logs for checks. No SQL, new spend, new timer, changed limits, lifted hold or new implementation authority. Keep university-evidence-steps paused. One writer per scope. Continue independent work while a protected item is held. Return the source time, scope, evidence link, owner and next action in your own outbox. Reuse RM0 ENG-PC-20261214-FLOW73-RM0 for this direction. Log any distinct later human engagement once under the existing register rule."
+  ],
+  [
+   "S1-UniFinder-Recovery",
+   "CALLING CHAT: SS-Programme-Control\nCALLING AGENT / MODEL / EFFORT: Codex / GPT-6 / Not exposed\nPASSING TO CHAT: S1-UniFinder-Recovery\nREQUIRED AGENT: Claude Code\nRECOMMENDED MODEL: Highest available\nRECOMMENDED EFFORT: High\nASSIGNMENT: PC-V73-20261214-01 · Resume provider configuration recovery now with COORD-S1. Confirm your exact provider and field claims before acting.\nRETURN RESPONSE TO: SS-Programme-Control via https://github.com/msinghbs-ai/coursefinder-admin/blob/main/docs/platform/globaled-pim/v7.2/coord-s1/mailbox/S1-UNIFINDER-RECOVERY-TO-COORD-S1.md\n\nStart in this chat now. Do not wait for a schedule or start a duplicate run. Read the latest instruction and all applicable replies first. Use the same ID for this manual start and the mailbox copy.\nhttps://github.com/msinghbs-ai/coursefinder-admin/blob/main/docs/platform/globaled-pim/v7.2/coord-s1/mailbox/SS-PROGRAMME-CONTROL-TO-S1.md#pc-v73-20261214-01\nVisual handover and acceptance tests\nhttps://github.com/msinghbs-ai/coursefinder-admin/blob/main/docs/platform/globaled-pim/v7.3/STUDYSEARCH-V7.3-FLOW.html\nhttps://github.com/msinghbs-ai/coursefinder-admin/blob/main/docs/platform/nz-enrichment-brief/2026-12-14-v73-flow.md\n\nRead the latest assignment and release of claims. Report capacity immediately. Use only an uncontested current allocation and existing authority. Start with the assigned entry losses, including Melbourne India and Western Australia where assigned. Check the reason for any prior withdrawal before considering a replacement. Separate a missing replacement from pending approval, expiry or deliberate withdrawal. Ask UniScout for a verified official view where needed. Reuse stored evidence. Check exact identity, country, qualification, audience and year on a positive and a negative example. Preserve working fields. Report the effective mapping and build, first failed stage, receipt and retained outcome or precise hold. Route a missing generic capability to COORD-S1. No blanket restoration, new capture, code change, setting or activation.\n\nFollow the Agent Operating Model, Master Plan §3b and Rule 0. Use existing signed reports and redacted logs for checks. No SQL, new spend, new timer, changed limits, lifted hold or new implementation authority. Keep university-evidence-steps paused. One writer per scope. Continue independent work while a protected item is held. Return the source time, scope, evidence link, owner and next action in your own outbox. Reuse RM0 ENG-PC-20261214-FLOW73-RM0 for this direction. Log any distinct later human engagement once under the existing register rule."
+  ]
+ ],
+ "repos": [
+  [
+   2163,
+   "A",
+   "Admission & closure",
+   "Writers, row checks, re-find and the gap controller merged. Early repeat suppression is incomplete."
+  ],
+  [
+   2161,
+   "B",
+   "Rules as data",
+   "Reader settings moved into versioned configuration. Provider work still needs an owner."
+  ],
+  [
+   2162,
+   "C",
+   "Unattended controls",
+   "Fingerprints, cooldowns and country templates merged. A full unattended recovery is unproved."
+  ],
+  [
+   2164,
+   "D",
+   "Portal & Admin",
+   "Fee periods, years, clean-up, Configuration, Rules and closure outcomes. The 12-screen promise was wider."
+  ],
+  [
+   "plan",
+   "E",
+   "Scale after go-live",
+   "Subscribed change feed and service-level gates follow Website v3 go-live. Cursor sync already exists."
+  ]
+ ],
+ "refs": {
+  "1948": [
+   "Pilot #1948",
+   "https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/1948"
+  ],
+  "2005": [
+   "Pilot #2005",
+   "https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2005"
+  ],
+  "2007": [
+   "Pilot #2007",
+   "https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2007"
+  ],
+  "2008": [
+   "Pilot #2008",
+   "https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2008"
+  ],
+  "2009": [
+   "Pilot #2009",
+   "https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2009"
+  ],
+  "2010": [
+   "Pilot #2010",
+   "https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2010"
+  ],
+  "2023": [
+   "Pilot #2023",
+   "https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2023"
+  ],
+  "2028": [
+   "Pilot #2028",
+   "https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2028"
+  ],
+  "2067": [
+   "Pilot #2067",
+   "https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2067"
+  ],
+  "2076": [
+   "Pilot #2076",
+   "https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2076"
+  ],
+  "2078": [
+   "Pilot #2078",
+   "https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2078"
+  ],
+  "2080": [
+   "Pilot #2080",
+   "https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2080"
+  ],
+  "2161": [
+   "Pilot #2161",
+   "https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2161"
+  ],
+  "2162": [
+   "Pilot #2162",
+   "https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2162"
+  ],
+  "2163": [
+   "Pilot #2163",
+   "https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2163"
+  ],
+  "2164": [
+   "Pilot #2164",
+   "https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2164"
+  ],
+  "2180": [
+   "Pilot #2180",
+   "https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2180"
+  ],
+  "2200": [
+   "Pilot #2200",
+   "https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2200"
+  ],
+  "2229": [
+   "Pilot #2229",
+   "https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2229"
+  ],
+  "2231": [
+   "Pilot #2231",
+   "https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2231"
+  ],
+  "2239": [
+   "Pilot #2239",
+   "https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2239"
+  ],
+  "2240": [
+   "Pilot #2240",
+   "https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2240"
+  ],
+  "2241": [
+   "Pilot #2241",
+   "https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2241"
+  ],
+  "2242": [
+   "Pilot #2242",
+   "https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2242"
+  ],
+  "2243": [
+   "Pilot #2243",
+   "https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2243"
+  ],
+  "2244": [
+   "Pilot #2244",
+   "https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2244"
+  ],
+  "original": [
+   "4 Dec plan & later bands",
+   "https://github.com/msinghbs-ai/coursefinder-admin/blob/7230c7e2de255d234d19367e3451e3ad065a01ff/docs/platform/globaled-pim/v7.2/STUDYSEARCH-V7.2-FLOW.html"
+  ],
+  "D": [
+   "D19–D82 decisions",
+   "https://github.com/msinghbs-ai/coursefinder-admin/blob/b8cf75f235e9908ae4dcd9cadd5abc88954037c7/docs/platform/globaled-pim/v7.2/DECISIONS.md"
+  ],
+  "matrix": [
+   "9 Dec alignment",
+   "https://github.com/msinghbs-ai/coursefinder-admin/blob/b8cf75f235e9908ae4dcd9cadd5abc88954037c7/docs/platform/globaled-pim/v7.2/ALIGNMENT-MATRIX.md"
+  ],
+  "plan": [
+   "A–E release plan",
+   "https://github.com/msinghbs-ai/coursefinder-admin/blob/b8cf75f235e9908ae4dcd9cadd5abc88954037c7/docs/platform/globaled-pim/v7.2/PR-PLAN.md"
+  ],
+  "T": [
+   "T1–T8 response",
+   "https://github.com/msinghbs-ai/coursefinder-admin/blob/7230c7e2de255d234d19367e3451e3ad065a01ff/docs/platform/globaled-pim/v7.2/coord-s1/2026-12-14/V72-DESIGN-RESPONSE.md"
+  ],
+  "orders": [
+   "Acceptance & pause",
+   "https://github.com/msinghbs-ai/coursefinder-admin/blob/b8cf75f235e9908ae4dcd9cadd5abc88954037c7/docs/platform/globaled-pim/v7.2/coord-s1/MANDATE.md"
+  ],
+  "check": [
+   "09:21 coverage",
+   "https://github.com/msinghbs-ai/coursefinder-admin/blob/b8cf75f235e9908ae4dcd9cadd5abc88954037c7/docs/platform/globaled-pim/v7.2/coord-s1/mailbox/COORD-S1-TO-S1-BUILD.md#L886-L922"
+  ],
+  "diag": [
+   "09:13 diagnostics",
+   "https://github.com/msinghbs-ai/coursefinder-admin/blob/b8cf75f235e9908ae4dcd9cadd5abc88954037c7/docs/platform/globaled-pim/v7.2/coord-s1/mailbox/S1-BUILD-TO-COORD-S1.md#L1463-L1555"
+  ],
+  "shot": [
+   "Coverage capture",
+   "https://github.com/msinghbs-ai/Coursefinder-Pilot/blob/20bbba37466481cfd061066242e3f1ac225794c4/snapshots/20261213-2213-run66/04-coverage.png"
+  ],
+  "trace": [
+   "Capture log",
+   "https://github.com/msinghbs-ai/Coursefinder-Pilot/blob/20bbba37466481cfd061066242e3f1ac225794c4/snapshots/20261213-2213-run66/manifest.json"
+  ],
+  "handoff": [
+   "Programme checkpoint",
+   "https://github.com/msinghbs-ai/coursefinder-admin/blob/b8cf75f235e9908ae4dcd9cadd5abc88954037c7/docs/platform/SS-PROGRAMME-CONTROL-HANDOVER.md#current-checkpoint"
+  ],
+  "F": [
+   "F-OPS.07",
+   "https://github.com/msinghbs-ai/coursefinder-admin/blob/b8cf75f235e9908ae4dcd9cadd5abc88954037c7/docs/platform/STUDYSEARCH-FEATURE-ACCEPTANCE.md#engine-release-evidence"
+  ],
+  "E": [
+   "Convergence plan",
+   "https://github.com/msinghbs-ai/coursefinder-admin/blob/7230c7e2de255d234d19367e3451e3ad065a01ff/docs/platform/globaled-pim/v7.2/2026-12-12-uniscout-unifinder-convergence-validated-plan.md"
+  ],
+  "proposal": [
+   "Unattended delivery",
+   "https://github.com/msinghbs-ai/coursefinder-admin/blob/b8cf75f235e9908ae4dcd9cadd5abc88954037c7/docs/platform/nz-enrichment-brief/2026-12-14-v72-self-sustaining-design.md"
+  ],
+  "sb": [
+   "Screen register",
+   "https://github.com/msinghbs-ai/Coursefinder-Pilot/blob/d9a35920ff1466c3ad179665cfe750a2d089dce0/admin/src/lib/screens.js"
+  ],
+  "shell": [
+   "Component switch",
+   "https://github.com/msinghbs-ai/Coursefinder-Pilot/blob/d9a35920ff1466c3ad179665cfe750a2d089dce0/admin/src/screens/Shell.jsx"
+  ],
+  "ph": [
+   "Placeholder behaviour",
+   "https://github.com/msinghbs-ai/Coursefinder-Pilot/blob/d9a35920ff1466c3ad179665cfe750a2d089dce0/admin/src/screens/Placeholder.jsx"
+  ],
+  "roles": [
+   "Role levels",
+   "https://github.com/msinghbs-ai/Coursefinder-Pilot/blob/d9a35920ff1466c3ad179665cfe750a2d089dce0/admin/src/lib/access.js"
+  ],
+  "ui": [
+   "Admin UI map",
+   "https://github.com/msinghbs-ai/Coursefinder-Pilot/blob/d9a35920ff1466c3ad179665cfe750a2d089dce0/docs/UI-MAP.md"
+  ],
+  "legacy": [
+   "Existing Coverage",
+   "https://coursefinder-pilot.techm.workers.dev/#coverage"
+  ],
+  "main": [
+   "Release record",
+   "https://github.com/msinghbs-ai/coursefinder-admin/blob/b8cf75f235e9908ae4dcd9cadd5abc88954037c7/docs/CURRENT-STATE.md"
+  ],
+  "deploy": [
+   "Deploy passed",
+   "https://github.com/msinghbs-ai/Coursefinder-Pilot/actions/runs/49104307480"
+  ],
+  "uat": [
+   "Targeted UAT",
+   "https://github.com/msinghbs-ai/Coursefinder-Pilot/actions/runs/49104492677"
+  ],
+  "queue": [
+   "Stored sync",
+   "https://github.com/msinghbs-ai/Coursefinder-Pilot/blob/d9a35920ff1466c3ad179665cfe750a2d089dce0/supabase/migrations/20261213077500_cf247_s1625_changed_courses_sync_first.sql"
+  ],
+  "entry": [
+   "Entry re-read",
+   "https://github.com/msinghbs-ai/Coursefinder-Pilot/blob/d9a35920ff1466c3ad179665cfe750a2d089dce0/supabase/migrations/20261213231200_cf247_s1776_reread_keeps_missing_countries.sql"
+  ],
+  "judge": [
+   "Filled-row guard",
+   "https://github.com/msinghbs-ai/Coursefinder-Pilot/blob/d9a35920ff1466c3ad179665cfe750a2d089dce0/supabase/migrations/20261217000000_cf247_s1944_engine_proof_to_admission.sql"
+  ],
+  "gap": [
+   "Gap decisions",
+   "https://github.com/msinghbs-ai/Coursefinder-Pilot/blob/d9a35920ff1466c3ad179665cfe750a2d089dce0/supabase/migrations/20261214012000_cf247_pra_a10_gap_controller.sql"
+  ],
+  "renew": [
+   "Proposal writer",
+   "https://github.com/msinghbs-ai/Coursefinder-Pilot/blob/d9a35920ff1466c3ad179665cfe750a2d089dce0/supabase/migrations/20261216170000_cf247_s1931_layer3_rule_proposals.sql"
+  ],
+  "release": [
+   "Manual deployment",
+   "https://github.com/msinghbs-ai/Coursefinder-Pilot/blob/d9a35920ff1466c3ad179665cfe750a2d089dce0/.github/workflows/cloudflare-reader-deploy.yml"
+  ],
+  "web": [
+   "Website v3",
+   "https://github.com/msinghbs-ai/Coursefinder-Pilot/blob/d9a35920ff1466c3ad179665cfe750a2d089dce0/supabase/functions/website-api-v3/index.ts"
+  ],
+  "zoho": [
+   "Zoho v3",
+   "https://github.com/msinghbs-ai/Coursefinder-Pilot/blob/d9a35920ff1466c3ad179665cfe750a2d089dce0/supabase/functions/zoho-api-v3/index.ts"
+  ],
+  "gw": [
+   "Gateway controls",
+   "https://github.com/msinghbs-ai/Coursefinder-Pilot/blob/d9a35920ff1466c3ad179665cfe750a2d089dce0/cloudflare/model-gateway/src/index.ts"
+  ],
+  "edge": [
+   "Layer 3 request",
+   "https://github.com/msinghbs-ai/Coursefinder-Pilot/blob/d9a35920ff1466c3ad179665cfe750a2d089dce0/supabase/functions/coverage-sweep/layer3-rules.ts"
+  ],
+  "call": [
+   "Caller",
+   "https://github.com/msinghbs-ai/Coursefinder-Pilot/blob/d9a35920ff1466c3ad179665cfe750a2d089dce0/supabase/functions/coverage-sweep/index.ts"
+  ],
+  "rule0": [
+   "Rule 0",
+   "https://github.com/msinghbs-ai/Coursefinder-Pilot/blob/d9a35920ff1466c3ad179665cfe750a2d089dce0/CLAUDE.md"
+  ],
+  "matrixL4": [
+   "Batch exclusions",
+   "https://github.com/msinghbs-ai/Coursefinder-Pilot/blob/d9a35920ff1466c3ad179665cfe750a2d089dce0/admin/src/lib/layer4View.js"
+  ],
+  "mp": [
+   "Master Plan §3b",
+   "https://github.com/msinghbs-ai/coursefinder-admin/blob/b8cf75f235e9908ae4dcd9cadd5abc88954037c7/docs/platform/CONTINUOUS-DELIVERY-MASTER-PLAN.md#3b-parallel-lane-preflight-and-handover-standard--lessons-from-portal-international-availability-s1275-26-nov-2026"
+  ],
+  "post": [
+   "S1 mailbox",
+   "https://github.com/msinghbs-ai/coursefinder-admin/blob/main/docs/platform/globaled-pim/v7.2/coord-s1/mailbox/SS-PROGRAMME-CONTROL-TO-S1.md#pc-v73-20261214-01"
+  ],
+  "Autonomy": [
+   "Autonomy source",
+   "https://github.com/msinghbs-ai/Coursefinder-Pilot/blob/d9a35920ff1466c3ad179665cfe750a2d089dce0/admin/src/screens/Autonomy.jsx"
+  ],
+  "Mappings": [
+   "Mappings source",
+   "https://github.com/msinghbs-ai/Coursefinder-Pilot/blob/d9a35920ff1466c3ad179665cfe750a2d089dce0/admin/src/screens/Mappings.jsx"
+  ],
+  "Rules": [
+   "Rules source",
+   "https://github.com/msinghbs-ai/Coursefinder-Pilot/blob/d9a35920ff1466c3ad179665cfe750a2d089dce0/admin/src/screens/Rules.jsx"
+  ],
+  "Jobs": [
+   "Jobs source",
+   "https://github.com/msinghbs-ai/Coursefinder-Pilot/blob/d9a35920ff1466c3ad179665cfe750a2d089dce0/admin/src/screens/Jobs.jsx"
+  ],
+  "Freshness": [
+   "Freshness source",
+   "https://github.com/msinghbs-ai/Coursefinder-Pilot/blob/d9a35920ff1466c3ad179665cfe750a2d089dce0/admin/src/screens/Freshness.jsx"
+  ],
+  "Layer4": [
+   "Layer4 source",
+   "https://github.com/msinghbs-ai/Coursefinder-Pilot/blob/d9a35920ff1466c3ad179665cfe750a2d089dce0/admin/src/screens/Layer4.jsx"
+  ],
+  "Requests": [
+   "Requests source",
+   "https://github.com/msinghbs-ai/Coursefinder-Pilot/blob/d9a35920ff1466c3ad179665cfe750a2d089dce0/admin/src/screens/Requests.jsx"
+  ],
+  "Configuration": [
+   "Configuration source",
+   "https://github.com/msinghbs-ai/Coursefinder-Pilot/blob/d9a35920ff1466c3ad179665cfe750a2d089dce0/admin/src/screens/Configuration.jsx"
+  ],
+  "ServedCost": [
+   "ServedCost source",
+   "https://github.com/msinghbs-ai/Coursefinder-Pilot/blob/d9a35920ff1466c3ad179665cfe750a2d089dce0/admin/src/screens/ServedCost.jsx"
+  ],
+  "latest": [
+   "10:01 coverage",
+   "https://github.com/msinghbs-ai/coursefinder-admin/blob/4954f7fd82868bec21a52330d474bd1da25eab0d/docs/platform/globaled-pim/v7.2/coord-s1/mailbox/COORD-S1-TO-S1-BUILD.md#L931-L950"
+  ],
+  "cases": [
+   "Entry controls",
+   "https://github.com/msinghbs-ai/coursefinder-admin/blob/7230c7e2de255d234d19367e3451e3ad065a01ff/docs/platform/globaled-pim/v7.2/TEST-CASES.md"
+  ],
+  "corrected": [
+   "09:41 confirmation",
+   "https://github.com/msinghbs-ai/coursefinder-admin/blob/7230c7e2de255d234d19367e3451e3ad065a01ff/docs/platform/globaled-pim/v7.2/coord-s1/mailbox/COORD-S1-TO-S1-BUILD.md#L922-L929"
+  ]
+ }
+};
+function diagram(D,i,sel=-1,prior=false,fixed=false){
+const [,title,,,off]=D.mapmeta[i],data=D[D.mapmeta[i][3]],[W,H,bw,bh,P,edges,labels]=D.layout[i],esc=s=>String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;'),fmt=(v)=>Math.round(v*10)/10,ns='k'+i,colour=i==4?'#f6e7da':i==2?'#f6f3e5':'#e4f3f7',node=(j)=>prior&&i?D.before[off+j][0]:data[j][1],prefix=i?'':'T'
+let svg=`<svg xmlns="http://www.w3.org/2000/svg" role="${fixed?'img':'group'}" aria-label="${esc(title)}" viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" style="max-width:100%;height:auto;display:block;font-family:Segoe UI,Arial,sans-serif"><defs><marker id="${ns}" markerWidth="7" markerHeight="7" refX="5.8" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6Z" fill="#586979"/></marker></defs><rect width="${W}" height="${H}" rx="18" fill="${colour}"/>`
+function end([x,y],[x1,y1],pad=0){let dx=x1-x,dy=y1-y,t=Math.min((bw/2+pad)/Math.abs(dx),(bh/2+pad)/Math.abs(dy));return [fmt(x+t*dx),fmt(y+t*dy)]}
+for(let def of edges){let [a,b,...extra]=def.split(' ');let q=[P[a],...extra.map(s=>s.split(',').map(Number)),P[b]];q[0]=end(q[0],q[1]);q[q.length-1]=end(q.at(-1),q.at(-2),2)
+let missing= ['Off','Missing','Deferred','Proposed','Unknown','Unverified'].includes(node(+b))||(+a===6&&+b===7&&i==4)
+svg+=`<path d="M${q.map(p=>p.join(' ')).join(' L')}" stroke="#bc1b6b" stroke-width="2.7" ${missing?'stroke-dasharray="4 6"':''} fill="none" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#${ns})"/>`}
+for(let [x,y,t] of labels)svg+=`<text x="${x}" y="${y}" fill="#425c69" font-size="${t===t.toUpperCase()?14:16}" font-weight="${t===t.toUpperCase()?700:500}" letter-spacing="${t===t.toUpperCase()?1:0}">${esc(t)}</text>`
+P.forEach(([x,y],j)=>{let title=data[j][0],st=node(j),[fg,bg,ic]=D.colours[st],on=j===sel;let seq=prefix+(i?String(j+1).padStart(2,'0'):j+1),n=title.length,h=bh/2,w=bw/2;
+svg+=`<g transform="translate(${x} ${y})" ${fixed?'':`role="button" tabindex="0" data-pick="${j}" aria-pressed="${on}" aria-label="${esc(seq+' '+title+', '+st)}"`}><rect x="${-w}" y="${-h+3}" width="${bw}" height="${bh}" rx="12" fill="#152f43" opacity=".09"/><rect class="shell" x="${-w}" y="${-h}" width="${bw}" height="${bh}" rx="12" stroke="${on?'#c61669':'#bfd1d4'}" stroke-width="${on?3.4:1.2}" fill="${on?'#fff9fc':'#ffffff'}"/><text x="${-w+13}" y="-6" font-size="${n>15?15.4:n>13?16.35:18}" font-weight="700" fill="#132e3e">${esc(title)}</text><rect x="${-w+11}" y="6" width="${Math.max(65,st.length*8.7+26)}" height="24" rx="7" fill="${bg}"/><text x="${-w+20}" y="23.5" font-size="14.6" font-weight="700" fill="${fg}">${esc(st)}</text><text x="${w-12}" y="23" text-anchor="end" font-weight="700" fill="#687b85" font-size="14">${seq}</text></g>`})
+return svg+'</svg>'
+}
+function boot(D,diagram){
+const $=s=>document.querySelector(s),app=$('main'),names=['Delivery check','Flow maps','Admin UI','Pilot evidence','Claude prompts','Sources'],keys=['status','maps','screens','evidence','start','sources'],sn=D.screens,met=D.mapmeta;
+const esc=t=>String(t).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;'),numb=n=>String(n).padStart(2,'0'),a=(url,label)=>'<a target="_blank" rel="noopener noreferrer" href="'+url+'">'+esc(label)+' ↗</a>',button=(act,label,cl='',attr='')=>'<button class="'+cl+'" data-act="'+act+'" '+attr+'>'+label+'</button>',opt=(act,label,b,cl='')=>button(act,label,cl,'aria-pressed="'+b+'"'),refs=s=>'<div class="ref">'+s.split(' ').filter(k=>k&&D.refs[k]).map(k=>a(D.refs[k][1],D.refs[k][0])).join('')+'</div>',pill=(s,txt=s)=>{let [fg,bg,ic]=D.colours[s];return '<span class="pill" style="--pc:'+fg+';--pb:'+bg+'"><b>'+ic+'</b>'+esc(txt)+'</span>'},hero=(sm,t,p)=>'<div class="hero"><div class="eyebrow">'+sm+'</div><h1>'+t+'</h1><p>'+p+'</p></div>',tag=t=>'<div class="tiny">'+t+'</div>',test=t=>'<div class="test">'+tag('Proof to close')+'<p>'+esc(t)+'</p></div>',head=(t,more='')=>'<div class="spread sub"><h2>'+t+'</h2>'+more+'</div>';
+let page=0,map=0,pos=1,past=false,screen=-1,filter=0,compare=false,chat=0,playing=null;
+const data=()=>D[met[map][3]],nav=()=>{$('nav .frame').innerHTML=names.map((s,i)=>button('page:'+i,'<span>'+numb(i+1)+'</span>'+s,i===page?'current':'',i===page?'aria-current="page"':'')).join('')};
+const strip=()=>'<div class="strip"><div>'+tag('Complete · AU 2027')+'<strong>4,873 <small>/ 12,065</small></strong><p>40.4% · 53 providers</p></div><div>'+tag('One field short')+'<strong>2,761</strong><p>7,192 incomplete overall</p></div><div>'+tag('New Admin screens')+'<strong>6 <small>/ 12 wired</small></strong><p>Six placeholders remain</p></div><div class="critical">'+tag('03:00–10:00 AEDT')+'<strong>0 <small>admissions</small></strong><p>5,312 checks in seven closed hours</p></div></div>';
+function board(){let item=data()[pos],t=map===0,base=t?null:D.before[met[map][4]+pos],prior=past&&!t,len=data().length,owner=t?item[4]:sn[item[5]][0],rp=t?item[5]:item[4],cap=t?'Transition T'+(pos+1):'Station '+(pos+1)+' of '+len,mini=data().map((u,j)=>opt('pick:'+j,'<span>'+(t?'T'+(j+1):numb(j+1))+'  '+esc(u[0])+'</span>'+pill(prior?D.before[met[map][4]+j][0]:u[1]),j===pos)).join('');
+return '<div class="maphead spread"><div class="row">'+(t?'<h2>Unattended delivery</h2>':opt('then:0','14 Dec check',!prior)+opt('then:1','4 Dec plan',prior))+'</div><div class="tools">'+button('prev','← Back')+button('play',playing?'Ⅱ Pause':'▷ Play')+button('next',t?'Next step →':'Next station →')+'</div></div>'+
+'<div class="workspace"><div><div class="mapart '+(map===4?'repair':map===2?'care':'')+'">'+diagram(D,map,pos,prior)+'<div class="compact">'+mini+'</div><div class="legend"><div class="row"><i></i> Gap or unproved step</div><span>Choose a station to inspect it</span></div></div><p class="caption" style="margin-top:10px">'+(t?'Verified covers queueing and the observed recovery path only. Switches, restarts and full delivery need separate proof.':prior?'Original station labels from 4 December. The evidence panel always shows the 14 December assessment.':'Solid lines show the intended route. The label on each station records the level of evidence.')+'</p></div>'+
+'<div class="aside" id="inspection" aria-live="polite"><div class="spread full"><div class="eyebrow">'+cap+'</div>'+pill(item[1])+'</div><div class="stack"><h2>'+esc(item[0])+'</h2>'+(base?'<small class="muted"><b>4 Dec</b> · '+esc(base[1])+' · '+esc(base[2])+'</small>':'')+'<p>'+esc(item[2])+'</p></div>'+test(item[3])+
+'<div class="owner full">'+(t?'Owner · '+owner:button('screen:'+item[5],'Inspect '+esc(owner)+' →','plain'))+'</div><div class="full">'+refs(rp)+'</div></div></div>'}
+function changes(){return '<div class="card changes">'+D.repos.map(([k,l,t,s])=>'<div class="change"><strong>'+l+'</strong><b>'+t+'</b><p>'+s+'</p>'+a(D.refs[k][1],l==='E'?'Deferred':'#'+k+' merged')+'</div>').join('')+'</div>'}
+function measures(){return '<div class="cols2"><div class="card stack"><h3>Where coverage stands</h3><small class="muted">10:01:41 AEDT · AU international courses · same 12,065</small>'+[['Official links','9,094',75.4],['2027 tuition','6,230',51.6],['Dated starts','6,412',53.1],['All three','4,873',40.4]].map(([l,n,w])=>'<div><div class="spread"><small>'+l+'</small><small><b>'+n+'</b> · '+w+'%</small></div><div class="bar"><span style="width:'+w+'%"></span></div></div>').join('')+'<p>Five more courses were complete overnight. The count stayed flat from 07:01 to 10:01. These figures come from COORD-S1’s signed report.</p>'+refs('check latest handoff')+'</div><div class="card stack"><h3>Seven hours of checks without an admission</h3><div class="chart">'+[538,853,424,842,731,1781,143].map((n,j)=>'<div><b>'+n.toLocaleString('en-AU')+'</b><i style="height:'+Math.round(n/17)+'px"></i><small>0'+(3+j)+':00</small></div>').join('')+'</div><p>Bars show checks by hour starting. In the 08:00 hour, 1,457 of 1,781 checks (81.8%) found a filled field. At 09:00 the count fell to 143 checks, 110 filled. The reason for the drop and the number of identical repeats are unknown.</p>'+refs('diag judge latest')+'</div></div>'}
+function home(){return hero('Production acceptance open &nbsp; / &nbsp; AU international 2027','Where v7.2 stops short','The platform can queue work and reuse stored evidence. It still needs help to repair a missed rule, protect valid entries and prove what both consumers received.')+strip()+'<div id="board">'+board()+'</div>'+head('What changed since 4 December',button('page:2','See all 12 screens →'))+changes()+head('What reached the catalogue')+measures()+'<div class="banner"><b>Two different failure groups</b> · The 09:13 diagnostics showed 4,009 intake items with no row offered and 4,341 proofs with no course. They may overlap. Neither is a count of eligible courses. Separately, 87 entry gaps across 15 universities include 66 with a pending replacement and 21 without. Reproduce the cause before restoring anything. '+refs('cases diag')+'</div>'+head('What would count as production ready')+'<div class="cols3">'+[['01 · Safety','Reproduce pending and absent replacements, deliberate withdrawal, expiry, changed evidence, holds, locks and duplicate triggers. No unexplained loss or duplicate write.'],['02 · Recovery','Show 15 successful lane A runs in a row averaging under 60 seconds, no statement timeouts in that window, C23 commits, a falling backlog and recovery after interruption.'],['03 · Delivery','Compare the same eligible cohort and controls. Prove faster or additional valid retention, two productive unattended cycles and both authenticated consumer results.']].map(([t,p])=>'<div class="box stack"><h3>'+t+'</h3><p>'+p+'</p></div>').join('')+'</div><div class="spread statusline">'+refs('orders F T')+button('page:4','Open manual starts →','primary')+'</div>'}
+function maps(){let r=met[map];return '<div class="stages">'+met.slice(1).map(([s,t,b,k],j)=>opt('map:'+(j+1),s+'<span>'+D[k].length+'</span>',map===j+1)).join('')+'</div>'+hero('Original routes · updated at each station',r[1],r[2])+'<div id="board">'+board()+'</div><div class="banner">'+(map===4?'<b>Two paths remain distinct.</b> D63 requires approval for the costed sandbox. D56 and D72 govern switch-on of eligible qualified modules. The model proposes a draft. It cannot approve spend or write a catalogue value.':map===3?'<b>D47 records why the scan limits went up.</b> On 5 December the 2,000 and 3,000 settings were a stopgap until priority sync. That is a reason, not evidence of current settings. At 38,000 items, 600 and 1,500 per minute imply at least 64 and 26 full-rate minutes. Measure lag and missed changes before tuning.':map===1?'<b>One important distinction.</b> A successful proof is not an offer. A writer receipt still needs the retained field, and each consumer needs its own matched result.':'<b>Preserve the last valid result.</b> A candidate awaiting review cannot silently displace it. Expired, withdrawn or rejected values must not be reinstated by default.')+'</div>'+head('Station index',refs('original T'))+'<div class="table">'+data().map((r,j)=>button('pick:'+j,'<b>'+numb(j+1)+' · '+esc(r[0])+'</b><span>4 Dec · '+esc(D.before[met[map][4]+j][2])+'</span><span>'+pill(r[1])+'</span><b class="end">Inspect →</b>','line')).join('')+'</div>'}
+function fake(r,mini=false,today=false){let thumb=mini?' thumb':'',rows=r[9].split('^').map(x=>x.split('~'));if(today)rows=[['Component',r[4]==='Placeholder'?'Placeholder':r[2]],['Access',r[3].split(' · ')[0]],['Planned control',r[4]==='Read-only'?'View only':r[4]==='Placeholder'?'Not wired':'Partial scope']];
+return '<div class="fake'+thumb+'"><div class="top"><i></i>'+esc(today?'Admin · #'+r[1]:r[8])+'</div><div class="inside"><div class="rail">'+(mini?'<i></i><i></i><i></i><i></i>':'<span>Overview</span><b>'+esc(r[0].split(' · ')[0])+'</b><span>Evidence</span><span>History</span>')+'</div><div class="sheet">'+(mini?'':'<h3>'+esc(today?'Released route':r[0])+'</h3>')+'<div>'+rows.map(([k,v])=>'<div class="datum"><span>'+esc(k)+'</span><strong>'+esc(v)+'</strong></div>').join('')+'</div>'+(mini||today?'<div class="fakebtn '+(today?'wait':'')+'">'+(today?'Source inspection':r[10])+'</div>':button('review',r[10]+' →','primary'))+'</div></div></div>'}
+function tile(r,j){return button('screen:'+j,'<div class="spread">'+tag(numb(j+1)+' / #'+r[1])+pill(r[4])+'</div><h3>'+esc(r[0])+'</h3>'+fake(r,true)+'<p>'+esc(r[5])+'</p><span class="end">Compare with plan →</span>','snap')}
+function catalogue(){if(screen>=0){let r=sn[screen],p=r[4]==='Placeholder';return '<div class="spread" style="margin-bottom:16px">'+button('all','← All screens')+'<div class="tools">'+button('scprev','← Previous')+button('scnext','Next screen →')+'</div></div>'+hero('Admin UI · '+numb(screen+1)+' / 12 &nbsp; · &nbsp; #'+r[1],esc(r[0]),'Planned action · '+esc(r[7]))+'<div class="spec"><div class="mock"><div class="screenmode">'+opt('mode:0','v7.3 mockup',!compare)+opt('mode:1','Current wiring',compare)+'</div>'+fake(r,false,compare)+'<p class="caption">'+(compare?'Summary of the route in Pilot source. The current route was behind sign-in.':'Illustrative design only. The button opens a local acceptance preview and cannot write, approve or spend.')+'</p><div id="review" hidden></div></div><div class="aside"><div class="spread">'+pill(r[4])+tag('Pilot · d9a35920ff')+'</div><div class="stack"><h3>'+(p?'What exists elsewhere':'What is wired')+'</h3><p>'+esc(r[5])+'</p><h3>Open work</h3><p>'+esc(r[6])+'</p></div>'+test(r[11])+'<div class="owner">Access · '+esc(r[3])+'</div>'+refs(r[12]+' shell')+'<div class="readlink">'+a('https://studysearch-admin.techm.workers.dev/#'+r[1],'Open actual route')+'</div></div></div>'+head('Verification required')+'<p>Use authorised signed-in roles at desktop and 412 px. Record the viewport, build, route, evidence time, permitted outcome and denied role. Confirm a retained result where the control changes data. A source check or a mockup cannot close this test.</p>'}
+return hero('4 December scope · new Admin worker','Which controls were delivered?','The original twelve screens are below. Each tile shows the proposed control in magenta and what the current code actually provides. Open a tile to compare them.')+'<div class="spread" style="margin-bottom:14px"><div class="stages" style="margin:0">'+['All 12','Partial 5','Read-only 1','Placeholders 6'].map((s,j)=>opt('filter:'+j,s,j===filter)).join('')+'</div>'+refs('sb shell ph')+'</div><div class="tiles">'+sn.map((r,j)=>!filter||r[4]===['','Partial','Read-only','Placeholder'][filter]?tile(r,j):'').join('')+'</div><div class="banner">This is a source audit of the twelve original destinations only. Additional screens such as Requests, Workflow and Configuration exist. No complete signed-in acceptance claim is made for these twelve. The existing Admin can provide a control while the new route remains a placeholder.</div>'}
+const headRow='<div class="line head"><b>Pilot input</b><b>What must be stored</b><b>Evidence now</b><b>Admin destination</b></div>';
+function evidence(){return hero('Pilot evidence · nine inputs','What the platform can reuse','Each row links the original pilot requirement to a screen and an observable test. Open a row to inspect its evidence.')+'<div class="table">'+headRow+D.collect.map(([n,s,what,now,close,i,r],j)=>button('field:'+j,'<span><b>'+esc(n)+'</b><br>'+pill(s)+'</span><span>'+esc(what)+'</span><span class="muted">'+esc(now)+'</span><span class="end">'+esc(sn[i][0])+' →</span>','line','aria-expanded="false" aria-controls="item'+j+'"')+'<div id="item'+j+'" style="padding:15px 20px;background:#eef7fa" hidden><div class="stack">'+test(close)+refs(r)+button('screen:'+i,'Inspect '+esc(sn[i][0])+' →','plain')+'</div></div>').join('')+'</div>'+head('One example, counted once')+'<div class="cols3">'+[['01 · Canberra','Five fee receipts','Run 439 · 234383–234387. A retained result is reported at 02:38. No second gain for a replay.'],['02 · Website v3','Unverified','Confirm a matching course, year, amount, period and revision in the authenticated response and view.'],['03 · Zoho v3','Unverified','Check the same fields independently. A Website result or a v2 stored item cannot stand in for Zoho.']].map(([k,t,p])=>'<div class="box stack">'+tag(k)+'<h3>'+t+'</h3><p>'+p+'</p></div>').join('')+'</div><div class="statusline">'+refs('handoff web zoho')+'</div>'}
+function start(){return hero('Manual start · PC-V73-20261214-01','Start the three existing chats','Paste one prompt into each named Claude chat now. All three refer to the same assignment. The mailbox copy and these prompts must not create duplicate runs.')+'<div class="stages">'+D.prompts.map(([n],j)=>opt('chat:'+j,(j+1)+' · '+n,chat===j)).join('')+'</div><div class="box stack"><div class="spread"><h2>'+esc(D.prompts[chat][0])+'</h2>'+button('copy','Copy prompt','primary')+'</div><textarea aria-label="Manual start prompt" readonly>'+esc(D.prompts[chat][1])+'</textarea><div class="spread"><p class="caption" role="status" id="msg">A prompt starts work within existing authority. It grants no new approval.</p>'+refs('post rule0 mp')+'</div></div>'+head('Keep protected decisions separate')+'<div class="cols2">'+[['01 · Re-check interval','Keep the current interval while the owner separates already-filled judgements from genuinely identical repeats. A 3-to-24-hour change is a proposal only.'],['02 · Named engine change','Ask S1-Build for one exact scope covering the demonstrated early selection and last-valid retention gaps. Verify s1944 and s1776 first. New Pilot work needs explicit named approval in that chat.'],['03 · Adapter AI allowance','Verify which gate produced the zero allowance, what the real call enforces and how cost is reserved. Keep paid repair off pending a scoped decision.'],['04 · Consumer scans','D47 explains the original increase. Current effective sizes and subsequent settings events still need proof. Compare both channels before any change.']].map(([t,s])=>'<div class="box stack"><h3>'+t+'</h3><p>'+s+'</p></div>').join('')+'</div>'}
+function sources(){return hero('Evidence cut · 14 Dec 2026 AEDT','What was checked','GitHub versions are pinned to the review. The Admin sign-in pages were reached at 1920 × 911 CSS pixels, client width 1920, device scale 1. No signed-in session was available for an independent live test.')+'<div class="stack">'+[['Baseline','The four interactive maps retain 55 stations. The 4 Dec view reads the embedded historical station labels. Later changes are assessed separately.','original plan D matrix'],['Production reports','The latest comparable coverage used here is 10:01:41. Diagnostics at 09:13 are a separate sample. COORD-S1 corrected the earlier 09:40 report time to 09:25. Coverage at 09:21:42 was unchanged on recheck.','check latest corrected cases diag shot trace handoff'],['Implementation','Pilot d9a35920ff. The deployment and targeted UAT belong to the existing Pilot worker. The route count comes from the separate Admin shell and component register on this commit.','main deploy uat sb shell ph roles'],['Open acceptance','S1-Build owns shared engine and release work. COORD-S1 verifies the result. UniFinder owns provider rules. Preserve existing controls and the paused university evidence step.','T E F orders rule0 mp'],['Consumers','A priority stored-item update, an authenticated API response and a rendered result are three separate observations.','queue web zoho'],['Boundaries','This offline visual is a design handover, not a release. It reads no live service, stores no credentials and sends nothing. Use the existing outboxes for actual outcomes.','post proposal']].map(([t,p,r])=>'<div class="card stack"><h3>'+t+'</h3><p>'+p+'</p>'+refs(r)+'</div>').join('')+'</div>'+head('How to read the labels')+'<div class="cols2">'+Object.entries({Verified:'An observed result for the specific substep.',Built:'Code or service exists. Full outcome is unproved.',Partial:'Only some intended behaviour has evidence.',Missing:'The stated capability is missing in the reviewed path.',Off:'Reported unavailable under the displayed allowance.',Deferred:'Explicitly scheduled after a dependency.',Unknown:'The required observation is absent.',Placeholder:'The new route renders the placeholder component.'}).map(([k,s])=>'<div class="row">'+pill(k)+'<small>'+s+'</small></div>').join('')+'</div>'}
+function printPages(){$('.printout').innerHTML='<section class="pg"><h2>StudySearch v7.3 · Delivery check</h2><p>14 Dec 2026 · Coverage at 10:01:41 AEDT · Unattended acceptance open</p>'+strip()+changes()+'</section>'+met.map(([n,t,s,k],i)=>'<section class="pg"><h2>'+esc(t)+'</h2><p>'+s+'</p>'+diagram(D,i,-1,false,true)+'</section>').join('')+[0,6].map(j=>'<section class="pg"><h2>New Admin · proposed controls and current status</h2><p>Code inspection only · Pilot d9a35920ff · sign-in tests outstanding</p><div class="tiles">'+sn.slice(j,j+6).map((r,i)=>tile(r,j+i)).join('')+'</div></section>').join('')+'<section class="pg">'+evidence().split('<div class="spread sub">')[0]+'</section>'}
+function stop(){clearInterval(playing);playing=null}
+function address(){let link=keys[page]+(page<2?'/'+map+'/'+pos:page===2&&screen>=0?'/'+screen:page===4?'/'+chat:'');try{history.replaceState(null,'','#'+link)}catch{}}
+function draw(scroll=true){nav();app.innerHTML=[home,maps,catalogue,evidence,start,sources][page]();address();if(scroll)window.scrollTo({top:0,behavior:'instant'})}
+function fresh(focus=false){$('#board').innerHTML=board();address();if(focus){const x=$('svg [data-pick="'+pos+'"]');if(x)x.focus({preventScroll:true})}}
+function pick(j){pos=(j+data().length)%data().length;fresh()}
+function openScreen(j){page=2;screen=(j+sn.length)%sn.length;compare=false;draw()}
+function startAtHash(){stop();let [key,a,b]=location.hash.slice(1).split('/');page=Math.max(0,keys.indexOf(key));map=page===1&&[1,2,3,4].includes(+a)?+a:page===1?1:0;pos=Number.isInteger(+b)&&+b>=0&&+b<data().length?+b:page===0?1:0;screen=page===2&&sn[+a]?+a:-1;chat=page===4&&D.prompts[+a]?+a:0;draw()}
+document.addEventListener('click',async ev=>{let target=ev.target.closest('[data-act],[data-pick]');if(!target)return;const [act,v]=(target.dataset.act||('pick:'+target.dataset.pick)).split(':'),j=Number(v);if(act!=='play')stop();
+switch(act){
+case 'page':page=j;map=page===1?1:0;screen=-1;filter=0;past=false;pos=page===0?1:0;draw();break;
+case 'map':map=j;pos=0;past=false;draw();break;
+case 'pick':{const idx=target.classList.contains('line'),small=target.closest('.compact');pick(j);if(idx)$('#board').scrollIntoView({block:'start'});if(small||(!idx&&window.innerWidth<=1130))$('#inspection').scrollIntoView({block:'nearest'});break}
+case 'prev':case 'next':pick(pos+(act==='next'?1:-1));break;
+case 'play':if(playing)stop();else playing=setInterval(()=>pick(pos+1),5500);fresh();break;
+case 'then':past=j===1;fresh();break;
+case 'screen':openScreen(j);break;
+case 'scprev':case 'scnext':openScreen(screen+(act==='scnext'?1:-1));break;
+case 'mode':compare=!!j;draw(false);break;
+case 'review':{let el=$('#review');el.hidden=!el.hidden;el.innerHTML='<div class="card stack">'+tag('Local preview · no action submitted')+'<h3>'+esc(sn[screen][7])+'</h3><p>'+esc(sn[screen][11])+'</p>'+button('review','Close preview')+'</div>';break}
+case 'all':screen=-1;draw();break;
+case 'filter':filter=j;draw(false);break;
+case 'field':{let field=$('#item'+j);field.hidden=!field.hidden;target.setAttribute('aria-expanded',String(!field.hidden));break}
+case 'chat':chat=j;draw(false);break;
+case 'copy':{let el=$('textarea');el.focus();el.select();try{await navigator.clipboard.writeText(el.value);$('#msg').textContent='Copied for '+D.prompts[chat][0]+'. Paste in that chat.'}catch{let ok=false;try{ok=document.execCommand('copy')}catch{}$('#msg').textContent=ok?'Copied. Paste in the named chat.':'Prompt selected. Press Ctrl+C or ⌘C.'}break}
+case 'print':printPages();window.print();break
+}});
+document.addEventListener('keydown',ev=>{if(ev.target.matches('textarea'))return;if(ev.target.hasAttribute('data-pick')&&['Enter',' '].includes(ev.key)){ev.preventDefault();stop();pos=+ev.target.dataset.pick;fresh(true)}else if(page<2&&['ArrowRight','ArrowLeft'].includes(ev.key)){ev.preventDefault();stop();pick(pos+(ev.key==='ArrowRight'?1:-1));fresh(true)}else if(ev.key==='Escape'){stop();if(screen>=0){screen=-1;draw()}else if(page<2)fresh()}});
+window.addEventListener('hashchange',startAtHash);window.addEventListener('beforeprint',printPages);document.addEventListener('visibilitychange',()=>{if(document.hidden&&playing){stop();fresh()}});startAtHash()
+}
+boot(reviewData,diagram);
+</script></body></html>
