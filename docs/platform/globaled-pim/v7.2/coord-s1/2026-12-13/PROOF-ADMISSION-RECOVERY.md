@@ -2,6 +2,44 @@
 
 PC-OD3-20261213-03 · SS-Programme-Control · 13 Dec 2026, Melbourne · RM0 ENG-PC-20261213-PROOF-ADMISSION-RM0
 
+## Current review · 13 Dec 2026 · PC-OD3-20261213-04
+
+**One shared engine change. UniFinder owns provider configuration.** Follow the [S1 mandate](../MANDATE.md) and [DR-19](../../../../AGENT-OPERATING-MODEL.md#fault-ownership-and-simplification-at-every-review). This review refines [S1-Build’s existing Engine-ProofToAdmission work](https://github.com/msinghbs-ai/coursefinder-admin/blob/7950aca5cecf025883667b2ca6e63424ed8758ee/docs/platform/globaled-pim/v7.2/coord-s1/mailbox/S1-BUILD-TO-COORD-S1.md). Its rehearsal is separate from production. The four original JCU fee recoveries are [complete](https://github.com/msinghbs-ai/coursefinder-admin/blob/7172ec003ec6c8ff63a2cda1c057a3254fbdb8c0/docs/platform/globaled-pim/v7.2/coord-s1/mailbox/SS-PROGRAMME-CONTROL-TO-S1.md). Do not repeat them.
+
+### Where work stopped
+
+Production read-only checks at 19:17–19:22 AEDT. Run [trace statements 21 and 22](PROOF-ADMISSION-TRACE.sql) separately. Window 18:00 inclusive to 19:15 exclusive AEDT on 13 Dec, reporting year 2027, all D74 fee, English and intake batches. Checks include repeated work and older proofs. Bulk, audited re-verification, new arrivals and net gains are separate measures.
+
+| Outcome | Checks | Next action |
+|---|---:|---|
+| Already filled | 1,745 | Skip unchanged work early. Preserve real corrections and separate terms and campuses. |
+| Proof failed | 944 | Trace the source, binding, reader and validator. The reason determines ownership. |
+| Native fee conflict or missing key | 68 | 13 input positions on 12 courses. Compare the original row, contract, source and locks. |
+| English evidence unbound at write | 41 | 13 positions on 13 courses across eight providers. Compare the binding checks below. |
+| Earlier source quote missing | 8 | Keep the source-change hold pending new evidence. |
+| **Total** | **2,806** | **Zero D74 receipts.** Investigate 109 write refusals. They do not establish 109 eligible gaps. |
+
+All 13 English cases had matching retained hashes. The current D74 official link check passed 13, the native exact coverage-page check passed zero, and all already have active English data. Compare the exact test, score and components as possible corrections. Separately, statement 6 reproduced 11 earlier fee receipts where current bulk page matches were zero and D74 link matches were 11. Median proof storage to batch start was 399 seconds. Commit latency remains unmeasured.
+
+### Simplify the existing shared path
+
+1. **One binding decision.** Compare `d74_candidate_pages_v1`, `bulk_admit_v1` and native batch checks for identical inputs. Pass verified binding, scope and reason to the existing writer. Preserve stricter field-specific checks explicitly. A ranking miss must not discard eligible work. Never treat an alias alone as proof.
+2. **One bounded item per input revision.** Deduplicate new, reused and backfilled work by source, course, field, year and typed proof position including intake ordinal. Prioritise eligible gaps before job expansion. Park an unchanged blocker until an input changes or the existing review is due. Reuse existing proof stores, fallback, validator, writer and receipt. No second writer, scheduler or retry loop.
+3. **Factor repeated work.** The 18:00–19:00 subset had 2,379 dispositions across 34 provider/field pairs and 66 provider/field/job combinations. Profile `d74_row_unchanged_v1` and the disposition trigger. Both can call `d74_judgement_key_v1`, which calls `d74_write_block_fp_v1`. Compute invariant rule and settings inputs once per consistent statement. Keep job, course, evidence and revision inputs distinct. Recheck mutable locks, source, native row and fence at commit. Never reuse a pre-write fingerprint as post-write state. Show which lookup, scan or branch was removed and measure the savings.
+4. **Prove the change.** Use the same bounded workload before and after in rollback. Include valid and conflicting identities, siblings, a wrong year, changed locks or source, replay, extra terms, late arrivals and interruption. Expect one retained change and matching receipt per valid new value, zero duplicate writes on replay and no weakened holds. Report eligible keys, work per key, proof-to-commit p50/p95, oldest eligible delay, net gains and losses per hour, OD3 and separate consumer checks. Retain P0 acceptance and two unattended result-bearing cycles.
+
+### Configuration and release
+
+In [feedback step 1](https://github.com/msinghbs-ai/coursefinder-admin/blob/97414d87215f68b3c260fb10fdcb410f438af553/docs/platform/globaled-pim/v7.2/coord-s1/mailbox/COORD-S1-TO-S1-BUILD.md), the two entry reader misses go to UniFinder. The three conflicting availability cases require human review. JCU needs calendar evidence and reader work. No provider-specific code.
+
+At 19:18 the confirmed build was `8932310b5ecc`. The 35 fields jobs created since 17:05 through 19:17 had 28 settings digests on this build. Confirm loaded runtime rules by mapping version, rule digest and first result. For packaged changes, use authorised container deployment and verify the build and fixtures. The [Pilot workflow inspected](https://github.com/msinghbs-ai/Coursefinder-Pilot/blob/7efce4808e757cb269d0c3c32683e7dc6af1f93d/.github/workflows/cloudflare-reader-deploy.yml) declares `workflow_dispatch` only. Automatic image release was not verified. Track any missing automation once under [E14](../../2026-12-12-uniscout-unifinder-convergence-validated-plan.md). No new approval or settings change follows from this record.
+
+---
+
+## Earlier diagnosis and dispatch · PC-OD3-20261213-03
+
+The following is historical. The current review supersedes prior assignments and completed actions.
+
 **Act on the four James Cook original fees first.** The 11 Macquarie fees give a positive example of an avoidable delay. The bulk route declined them within seconds and the standard D74 writer accepted the same evidence several minutes later. A second issue prevents a verified candidate reaching the native writer when an old unverified row owns its key. Raising throughput alone would repeat both outcomes.
 
 [Read-only diagnostic statements](PROOF-ADMISSION-TRACE.sql) · [18:00 cohort](https://github.com/msinghbs-ai/coursefinder-admin/blob/ce7b2882980027fa1676362dc74644c61ecbfbe0/docs/platform/globaled-pim/v7.2/coord-s1/2026-12-13/S1-BUILD-COHORT-1800.csv) · [s1943 implementation](https://github.com/msinghbs-ai/Coursefinder-Pilot/blob/7efce4808e757cb269d0c3c32683e7dc6af1f93d/supabase/migrations/20261216233000_cf247_s1943_engine_admit_what_is_missing.sql) · [Live register](../INCIDENT-P0-REGISTER.md) · [Mandate](../MANDATE.md)
