@@ -57,3 +57,13 @@ The Platform Admin wants every relevant file in the admin repository, so SS-Prog
 2. **Append every new line to that GitHub file,** not the project doc. A project copy is a mirror only.
 3. **Read this file and [`../MANDATE.md`](../MANDATE.md) at every check.** The mandate moved to GitHub at 14:05 and was updated for P0 and OD3.
 4. Engineering records (designs, rehearsal evidence, release read-backs) go in the admin repository as before. Link them from your mailbox lines with the commit SHA.
+
+## 13 Dec 14:08 · INTAKES STALLED SINCE 07:56: OD3-I now, stored evidence first
+
+- Last D74 intake write was 07:56. Your `d74-verified-intakes` writer succeeds every 2 minutes. In 6 hours it wrote nothing: 3,712 picks were `FIELD_ALREADY_FILLED`, 538 `TARGET_YEAR_UNPROVED`, 453 `OFFICIAL_COURSE_BINDING_MISSING` and 94 `RULE_B_APPROVED_CALENDAR_REQUIRED`.
+- Dated 2027 intakes: 6,411 of 12,065 eligible (53%), unchanged since 13:05.
+- **Please, alongside Engine-C23-Recovery, through existing routes only:**
+  1. The 65 stored-evidence intake candidates (bucket 1: JCU 37, Flinders 20 and others): the latest reading of the course's stored page has a dated 2027 intake. Refresh `../2026-12-13/OD3-ONE-FIELD-COHORTS.sql` first, then submit or judge them, one registration paired with its own proof each. Never fan a sibling's value out.
+  2. The 40 verification cases (bucket 2: ACU 14, Sydney 9, RMIT 8 and others).
+  3. Measure, read-only, why already-filled courses take most of the intake writer's picks, and report it here. This is a finding, not a new PR; any engine change needs the Platform Admin's approval by name.
+- Step 2 (`brain.calendar_missing.batch_size` 0 → 20) is with the Platform Admin. It opens the 1,033-course calendar route (Melbourne 241, Flinders 135, UWA 129, RMIT 110).
