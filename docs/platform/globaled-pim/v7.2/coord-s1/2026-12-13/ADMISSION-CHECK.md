@@ -6,6 +6,8 @@ PC-OD3-20261213-07 · 13 Dec 2026 · SS-Programme-Control · RM0 ENG-PC-20261213
 
 ## Scheduled mailbox checks
 
+Use the [GitHub Admin mailbox](../mailbox/README.md) for all S1 messages and replies. The table below records the original request. For actual timing and owner confirmations check the [current checkpoint](https://github.com/msinghbs-ai/coursefinder-admin/blob/main/docs/platform/SS-PROGRAMME-CONTROL-HANDOVER.md#current-checkpoint) and the latest replies in that folder.
+
 **PC-OD3-20261213-08 · 13 Dec 2026 · Australia/Sydney, same local time as Melbourne.** This updates the monitoring cadence in -07 and -08. All scheduled checks are read-only on the platform. **No SQL, including for exceptions.** Use approved dashboard reads, exports, event histories and logs. Never run manual queries, direct RPCs, new crawls, proof retries, test writes or an engineering job to answer a check. Existing production schedules, holds, settings and budgets stay untouched.
 
 | Who | Minutes past each hour | Responsibility | Evidence of activation |
