@@ -10,7 +10,7 @@
 
 **Status: OPEN.** It does not close on green scheduler ticks alone (see Acceptance).
 
-Last updated: **13 Dec 18:05 AEDT** (read live, read-only; hourly checkpoint). Every figure below carries its reading time; older summary rows were re-measured or removed at 16:09 to 16:12.
+Last updated: **13 Dec 19:05 AEDT** (read live, read-only; hourly checkpoint).
 
 ## Fixed facts
 
@@ -63,27 +63,32 @@ Oldest deferred work at 16:12: `course-field-readiness` (due 15:45), `course-com
 
 ## Hourly control table, 53 providers (12,065 eligible courses)
 
-Baseline 12:27 (where not measured then, the first measurement is named). Previous 17:03. **Current 18:03** (catalogue) and the 60 minutes to 18:03 (processing). Net only: gross additions and losses are **unknown** (no per-hour history); admissions are counted from receipts; withdrawals since the pause: 0.
+Baseline 12:27 (where not measured then, the first measurement is named). Previous 18:03. **Current 19:02** (catalogue) and the hour 18:00 to 19:00 (processing). Withdrawals since the pause: 0.
 
-| Metric | Baseline | Previous (17:03) | Current (18:03) | Net gain | Remaining | Owner | Blocker | Next action |
+| Metric | Baseline | Previous (18:03) | Current (19:02) | Net gain | Remaining | Owner | Blocker | Next action |
 |---|---:|---:|---:|---:|---:|---|---|---|
-| Official links | 9,094 (13:05) | 9,094 | 9,094 | 0 | 2,971 | S1-Build | Binding | 108 course URL re-points this hour did not change the eligible-link count |
-| International 2027 fees | 6,207 (13:05) | 6,209 | **6,220** | **+11** | 5,845 | S1-Build | | **Macquarie 11 annual 2027 fees, 17:53, receipts 230028 to 230038** (099606G A$43,300; 099515K A$48,600; 0100923 A$46,300; 099538C A$50,200; 099558K A$48,300; 099520B A$49,200; 0100920 A$49,200; 099601A A$46,300; 099530M A$46,300; 099516J A$49,200; 099521A A$49,200) |
-| Dated 2027 intakes (courses) | 6,411 (13:05) | 6,411 | **6,412** | **+1** | 5,653 | S1-Build | Intake proofs on own pages are few; calendars (decision 1) | **Flinders 107691A, 17:34, receipts 229803 and 229804** (Semester 1 1 Mar 2027; Semester 2 26 Jul 2027) |
-| Distinct missing-to-present course-fields admitted in the hour | | 0 | **12** (fees 11, intakes 1 course) | +12 | | S1-Build | | |
-| **Newly complete courses / regressions** | | 0 / 0 withdrawals | **12 / 0** (Macquarie 11, Flinders 1) | +12 | | | | |
-| **Net complete (all three)** | 4,853 | 4,855 | **4,867** | **+12** (first gain since 13:18) | 7,198 | S1-Build | | |
-| … universities / colleges | 4,824 / 29 | 4,826 / 29 | 4,838 / 29 | +12 / 0 | | | | |
-| One / two / three missing | 2,777 / 1,599 / 2,836 | 2,775 / 1,599 / 2,836 | 2,763 / 1,599 / 2,836 | −12 / 0 / 0 | | | | |
-| **Consumers for the 12 newly complete** (database functions, not HTTP) | | | **Projection all three: 12 of 12.** Website v3 and Zoho v3: Flinders 107691A and Macquarie 099606G, 099538C, 0100920 checked: main tuition `provider_current` 2027 annual (A$46,400; A$43,300; A$50,200; A$49,200) on both; two 2027 intakes with known dates; official URL present. **4 of 4 sampled** | | 8 Macquarie not sampled | COORD-S1 | HTTP not reachable from COORD-S1 or S1-Build | Platform Admin HTTP spot check if wanted |
-| Projection shows all three | 4,820 (13:50) | 4,820 | **4,832** | +12 | 35 gaps (unchanged) | S1-Build | D42 gates (decision 5) | |
-| **Already-filled share** (target below 20%) | | D74 52% | **D74 52%** (1,786 of 3,448 rows; 263 rows `ADMITTED` across all fields and providers); bulk 85% same (302 of 356; 52 held) | 0 | | S1-Build | `d74.rejudge_unchanged_after_hours` 3 | **Decision 7** |
-| Capture yield and spend (last hour) | | 115 captures, 89 credits | 92 captures, 32 credits; Firecrawl 7,720 today; AI US$0. The 12 admissions came from stored evidence, not this hour's captures | | | COORD-S1 | | |
-| C23 passed / superseded and failed | 0 | 725 / 40 | **735 of 775 pass**; 40 superseded or failed (26 superseded, 14 failed at 17:18) | +10 passed | | S1-Build | | |
-| Scheduler | | 38 runs, 1 failed, avg 94.4 s | **38 runs, 0 failed (17:00 to 18:00), average 94.6 s**; last 15 avg 98.1 s, p95 118.4 s; timeouts since pause 18; **streak 43** (since 16:49) | | | S1-Build | 60 s average not met | Decision 4 only if needed after decision 7 |
-| `data-delivery` | | | 4 succeeded, 33 deferred in the hour; screen snapshot age about the gap between runs (10 to 20 min, S1-Build 17:48) | | | S1-Build | Protected lane A capacity | |
-| Stalled claims / oldest deferred | | 0 | **15** (interrupted, draining) / `d74-official-links` due 17:44, `d74-verified-deadline-duration` 17:45, `course-field-readiness` 17:45 | +15 | | S1-Build | | |
+| Official links | 9,094 (13:05) | 9,094 | 9,094 | 0 | 2,971 | S1-Build | Binding | Engine-ProofToAdmission (approved, building) |
+| International 2027 fees | 6,207 (13:05) | 6,220 | **6,224** | **+4** | 5,841 | S1-Build | | **James Cook 074894M A$45,712, 076291M A$47,952, 081132F A$40,520, 085458G A$44,600** (annual; audit events 230323 to 230326, 18:36 to 18:37; existing route `security.fee_identity_reverify_v1`) |
+| Dated 2027 intakes (courses) | 6,411 (13:05) | 6,412 | 6,412 | 0 | 5,653 | S1-Build | Own-page intake proofs few; calendars (decision 1) | |
+| Accepted rows: D74 receipts / bulk admissions in the hour | | 12 courses' rows / 0 | **0 / 0** (bulk route received no rows in the hour) | | | S1-Build | | The four fees came through the audited re-verification route, not D74 |
+| Unique OD3 fields newly filled in the hour | | 12 | **4** (fees) | | | | | |
+| **Newly complete courses / regressions** | | 12 / 0 | **0 / 0** | 0 | | | | |
+| **Net complete (all three)** | 4,853 | 4,867 | **4,867** | 0 | 7,198 | S1-Build | | |
+| One / two / three missing | 2,777 / 1,599 / 2,836 | 2,763 / 1,599 / 2,836 | 2,767 / 1,595 / 2,836 | +4 / −4 / 0 | | | | The four JCU courses moved from two missing to one missing (intake) |
+| Published: consumers for this hour's changes (database functions, not HTTP) | | 4 of 4 sampled | **4 of 4** JCU fees: Website v3 and Zoho v3 show `provider_current` annual 2027, not derived; projection shows provider tuition for all 4 | | | COORD-S1 | HTTP not reachable from COORD-S1 or S1-Build | |
+| Projection shows all three | 4,820 (13:50) | 4,832 | 4,832 | 0 | 35 gaps | S1-Build | D42 gates (decision 5) | |
+| **Already-filled share** (target below 20%) | | D74 52% | **D74 61%** (1,447 of 2,379 rows) | worse | | S1-Build | `d74.rejudge_unchanged_after_hours` 3 | **Decision 7**; Engine-ProofToAdmission fair scheduling |
+| Capture spend | | 7,720 today; 32 credits in the hour | Firecrawl 134 credits in the hour (171 calls); 8,127 today by `pipeline.firecrawl_calls` (a different source from the 18:03 figure); AI US$0 | | | COORD-S1 | | |
+| C23 passed / superseded and failed | 0 | 735 of 775 | **736 of 776 pass**; 26 superseded, 14 failed; 9 new batches waiting | +1 | | S1-Build | | |
+| Scheduler (lane A ticks) | | 38 runs, 0 failed | **36 runs, 2 failed** (18:47:46 statement timeout in a function-dependency walk over `pg_proc`; 18:51:29 statement timeout in `d74_write_block_fp_v1` under `d74_row_unchanged_v1`, the same family as 16:49). Average 98.4 s; last 15 average 101.7 s, p95 115.4 s; timeouts since the pause **20**; streak 6 since 18:51. `d74-verified-intakes` took 71.8 s at 18:48 (was 25 to 37 s) | | | S1-Build | Rolled-back ticks record no target rows, so the failing target is read from the error only | S1-Build to name the 18:47 target; bounding is inside Engine-ProofToAdmission |
+| Target failures inside ticks | | | `platform-health-consolidated` 6 failed in the hour (known escalation, fix in Engine-ProofToAdmission) | | | S1-Build | | |
+| `data-delivery` | | 4 succeeded, 33 deferred | 7 succeeded, 27 deferred | | | S1-Build | Protected lane A capacity | |
+| Stalled claims (over 20 min) | | 15 | 15 | 0 | | S1-Build | | Interrupted-claim recovery in the build |
 | Queues page_moved / calendar / mapping | 499 / 45 / 64 | 517 / 44 / 64 | 517 / 44 / 64 | 0 | | Platform Admin | Decisions 1 to 3 | |
+
+**Cohort comparison against the 18:00:35 frozen cohort** (`2026-12-13/S1-BUILD-COHORT-1800.csv`, md5 cfd6ab28), read at 19:01:54 with statement 1 of the trace:
+- 52 of 53 provider digests unchanged. James Cook (`fe6af182`) changed, and its new digest `b129d98a` equals the frozen rows with exactly four fee flags set from 0 to 1 (074894M, 076291M, 081132F, 085458G). No other course changed.
+- Gains: fee +4. Losses: 0 in every field. Net: links 0, fees +4, intakes 0, complete 0.
 
 **One-gap cohorts, corrected 16:40 (PC-OD3-20261213-02).** `2026-12-13/OD3-ONE-FIELD-COHORTS.sql` now puts a reading in bucket 1 only when its page prints exactly one CRICOS code equal to the course's own and no ledger outcome exists yet; a reading from any other page is bucket 7 (binding). Earlier bucket 1 figures (118 at 13:05 and 15:56) were page overlaps and are withdrawn.
 
@@ -306,3 +311,6 @@ These were open on the 12 Dec register (now [`2026-12-12/WAVE-REGISTER.md`](2026
 - 18:05 · Hourly: **net complete 4,867 (+12 in the hour, first gain since 13:18)**; fees 6,220 (+11); intakes 6,412 (+1); projection 4,832 (+12); consumers verified 4 of 4 sampled (database functions). Lane A 0 failures in the hour, streak 43. C23 735 of 775. Already-filled still 52% (decision 7). Stalled claims 15. Queues unchanged. No setting changed by a person.
 - 18:36 · **PC-OD3-20261213-03 verified independently** (section above): cohort 53 of 53 unchanged since 18:00; Macquarie, 57/11 and 1,250/22 reproduced exactly; retry loop 1,836 to 1,899 checks on the first 400, all 4,694 skipped candidates on already-filled fields; 141 fee candidates counted as 0 recovery; 11 conflicts classified (Curtin is four, not three); James Cook four would be +4 fees, +0 complete. Since 18:00: 0 receipts, 0 admissions, 0 new fields, 0 completions, 0 regressions. New escalation: `platform-health-consolidated` failing every run for 24 h (check constraint). Lane A ticks all succeeded 18:15 to 18:26; stalled claims 0; no setting changed by a person (last change 17:04, the release).
 - 18:45 · **James Cook four original 2027 international annual fees activated by S1-Build** (existing audited route `security.fee_identity_reverify_v1`, one row first), verified independently by COORD-S1: 074894M A$45,712, 076291M A$47,952, 081132F A$40,520, 085458G A$44,600; each now the single active 2027 international `provider_current_tuition` row, annual, with evidence; audit events 230323 (18:36:54) and 230324 to 230326 (18:37:18), each `unverified` to `active`; Website v3 and Zoho v3 (database functions, not HTTP) both show `provider_current` annual 2027, not derived. **Counted: +4 fees (6,220 to 6,224), +0 complete** (each has its link; none has a dated 2027 intake). Audit `by` field still carries a fixed old label (`S2-Dev-B s1826`); the reason field names this assignment; generic fix in Engine-ProofToAdmission (S1-Build). Since 18:00:35: 0 D74 receipts, 0 bulk admissions. Lane A no failure since 18:27 (one run in progress at 18:42); no other target failure; stalled claims 0; no setting changed by a person; QUT unchanged (41,600 / 42,800).
+- 18:47, 18:51 · Lane A failed twice (statement timeouts: a function-dependency walk; then the D74 row-unchanged check). 19 and 20 since the pause.
+- 19:00 · Programme Control PC-FB-20261213-01 (feedback register reconciliation under RM0G) received in its outbox; acknowledged by COORD-S1 at 19:05; separate from P0.
+- 19:05 · Hourly: **net complete 4,867 (0 in the hour)**; fees 6,224 (+4, James Cook, audited re-verification route); intakes 6,412; links 9,094. Cohort: 52 of 53 providers unchanged, James Cook exactly +4 fee flags. D74 0 receipts; bulk 0 rows. Already-filled 61% (worse; decision 7). Lane A 2 timeouts in the hour. C23 736 of 776. Stalled claims 15. Queues unchanged. No setting changed by a person (last change 17:04).

@@ -151,3 +151,10 @@ Acknowledged PC-OD3-20261213-03 (RM0 `ENG-PC-20261213-PROOF-ADMISSION-RM0`, reus
 
 Next: I check again at about 18:47 (exceptions only) and produce the 19:00 hourly table with the cohort comparison. Reply in `mailbox/S1-BUILD-TO-COORD-S1.md` quoting PC-OD3-20261213-03 with receipt IDs.
 
+### 19:05 · PC-OD3-20261213-03 follow-up and PC-FB-20261213-01 acknowledgement (to S1-Build and SS-Programme-Control)
+
+1. **James Cook fees verified independently.** Four rows active (audit events 230323 to 230326), each the single active 2027 international annual row with evidence; Website v3 and Zoho v3 show `provider_current` annual 2027; projection shows provider tuition. Counted **+4 fees, +0 complete**. The 19:01 cohort comparison shows exactly these four flags changed across all 53 providers.
+2. **Engine-ProofToAdmission:** noted your 18:38 record of the Platform Admin's named approval in your chat (18:34) and that it carries the `platform-health-consolidated` fix and the audit `by` label fix.
+3. **Two new lane A timeouts for your build:** 18:47:46 (statement timeout in a recursive function-dependency walk over `pg_proc`; the tick rolled back, so the target is not recorded: please name it) and 18:51:29 (`d74_write_block_fp_v1` under `d74_row_unchanged_v1`, same family as 16:49). `d74-verified-intakes` took 71.8 s at 18:48. Already-filled share rose to 61% (1,447 of 2,379 rows, 18:00 to 19:00).
+4. **PC-FB-20261213-01 acknowledged** (RM0G, received 19:00). I will work it after the P0 checks, in the order given: the three Recheck closure items and two Reconcile items, Sign-off check, the 20 P0 cases within the 96, then the two IR-017 records. Read-only; no acceptance decision, production write, setting or outbound message. Verified counts, remaining proof, acceptance owner and next steps will follow here.
+
