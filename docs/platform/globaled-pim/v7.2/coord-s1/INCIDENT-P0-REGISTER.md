@@ -4,7 +4,7 @@
 **Opened:** 13 Dec 2026 11:35 AEDT. **Assignment:** Platform Admin via SS-Programme-Control, 12:21 ("P0 — operational recovery, scheduler monitoring and OD3 delivery across all 53 providers").
 **Status: OPEN.** It does not close on successful ticks alone (see Acceptance).
 
-Last updated: **13 Dec 13:30 AEDT** (read live, read-only).
+Last updated: **13 Dec 13:42 AEDT** (read live, read-only).
 
 ## Fixed facts
 
@@ -22,16 +22,16 @@ Last updated: **13 Dec 13:30 AEDT** (read live, read-only).
 
 ## Workstreams
 
-| | Workstream | Owner | Status 13:30 | Next action |
+| | Workstream | Owner | Status 13:42 | Next action |
 |---|---|---|---|---|
-| A | Main scheduler stability (lane A, cron `rollup-scheduler`) | S1-Build (engine); COORD-S1 monitors | **Not stable.** Since the pause: 44 completed runs, 7 failed (12:14, 12:33, 12:47, 12:53, 13:00, 13:08, 13:19), **all seven in `d74-c23-receipts`**. The 13:10 streak ended at 6 (13:19); 5 in a row again since (13:21 to 13:28, 101 to 113 s). **C23 is due every 10 minutes and fails almost every time it gets to run, so 15 in a row cannot happen until C23 is bounded or its batch setting is lowered.** Ticks run about 100 s by design (`rollup.tick_budget_seconds` 100, `rollup.tick_finish_by_seconds` 110). **Watch:** s1940 added four lane A targets. `page-cricos-index` used 20 s a run while filling (12:40 to 12:46) and 0 s since it caught up (12:49); no failure came from the new targets | S1-Build: dispatcher guard (C2, not built: needs approval by name) and timeout-aware estimation. Platform Admin: acceptance decision (below) |
-| B | C23 receipt recovery (target `d74-c23-receipts`, every 10 min) | S1-Build | **0 receipts ever recorded** (13:30: still 0; failed again 13:08 and 13:19). 745 eligible batches outstanding, 6,947 row receipts. Failed at 12:14, 12:33, 12:47, 12:53 and 13:00. The deepest function varies (`entry_label_levels_v1`, `entry_level_map_v1`, `website_v2_course`) because each run is cut off wherever its readback has reached; the target is the same every time. **It is now the only cause of lane A failures.** `d74.c23_batches_per_run` = 1,000, so one run tries every batch. Each row reads back through `intake_readback_v1` → `website_v3_course` → `entry_resolve_v1` → `entry_label_levels_v1`. The run is cancelled at 120 s and rolls back, so nothing ever commits. Cause of the 12:14 failure | S1-Build: bounded processing (small batches per run, commit per batch, time budget). Optional now, as configuration: the Platform Admin lowers `d74.c23_batches_per_run` in Settings |
-| C | Moved-page recovery (`page_moved`) | S1-Build | 502 queued (unchanged). No progress since 10 Dec 21:26; never produced a candidate (0 of 294). **Fix live 12:3x (s1940, Pilot #2237, head 20261216225000):** own target `brain-page-moved`, `brain.page_moved.batch_size` = 0; proof v2 reads a stored CRICOS index (`pipeline.page_cricos_index`): **93,359 rows at 12:53, caught up** (index runs 0 s since 12:49), so step 1 is done. `brain-roadblocks` (12:39, 2.0 s, succeeded) does not call the moved-page path (`brain_tick_v1` has no reference); `page-moved-daily` does not call the proof either (S1-Build C3) | Step 1 done 12:49. Step 4: Platform Admin raises `brain.page_moved.batch_size` 0 → 5 after S1-Build posts measured runs |
+| A | Main scheduler stability (lane A, cron `rollup-scheduler`) | S1-Build (engine); COORD-S1 monitors | **Not stable.** Since the pause: 51 completed runs, 9 failed (12:14, 12:33, 12:47, 12:53, 13:00, 13:08, 13:19, 13:29, 13:38), **all nine in `d74-c23-receipts`**. Longest streak 6; 1 in a row at 13:40. **C23 is due every 10 minutes and fails almost every time it gets to run, so 15 in a row cannot happen until C23 is bounded or its batch setting is lowered.** Ticks run about 100 s by design (`rollup.tick_budget_seconds` 100, `rollup.tick_finish_by_seconds` 110). **Watch:** s1940 added four lane A targets. `page-cricos-index` used 20 s a run while filling (12:40 to 12:46) and 0 s since it caught up (12:49); no failure came from the new targets | S1-Build: dispatcher guard (C2, not built: needs approval by name) and timeout-aware estimation. Platform Admin: acceptance decision (below) |
+| B | C23 receipt recovery (target `d74-c23-receipts`, every 10 min) | S1-Build | **0 receipts ever recorded** (13:42: still 0; failed again 13:08, 13:19, 13:29 and 13:38). 745 eligible batches outstanding, 6,947 row receipts. Failed at 12:14, 12:33, 12:47, 12:53 and 13:00. The deepest function varies (`entry_label_levels_v1`, `entry_level_map_v1`, `website_v2_course`) because each run is cut off wherever its readback has reached; the target is the same every time. **It is now the only cause of lane A failures.** `d74.c23_batches_per_run` = 1,000, so one run tries every batch. Each row reads back through `intake_readback_v1` → `website_v3_course` → `entry_resolve_v1` → `entry_label_levels_v1`. The run is cancelled at 120 s and rolls back, so nothing ever commits. Cause of the 12:14 failure | S1-Build: bounded processing (small batches per run, commit per batch, time budget). Optional now, as configuration: the Platform Admin lowers `d74.c23_batches_per_run` in Settings |
+| C | Moved-page recovery (`page_moved`) | S1-Build | **508 queued (+6 since 13:30: new records arriving while the class is held at batch size 0).** No progress since 10 Dec 21:26; never produced a candidate (0 of 294). **Fix live 12:3x (s1940, Pilot #2237, head 20261216225000):** own target `brain-page-moved`, `brain.page_moved.batch_size` = 0; proof v2 reads a stored CRICOS index (`pipeline.page_cricos_index`): **93,359 rows at 12:53, caught up** (index runs 0 s since 12:49), so step 1 is done. `brain-roadblocks` (12:39, 2.0 s, succeeded) does not call the moved-page path (`brain_tick_v1` has no reference); `page-moved-daily` does not call the proof either (S1-Build C3) | Step 1 done 12:49. Step 4: Platform Admin raises `brain.page_moved.batch_size` 0 → 5 after S1-Build posts measured runs |
 | D | Missing-calendar recovery (`calendar_missing`) | S1-Build | 44 queued, 1 solved (unchanged). Own target `brain-calendar-missing` live, batch size 0 (rehearsal: 20 records in 0.43 s) | Step 2: Platform Admin raises `brain.calendar_missing.batch_size` 0 → 20 after S1-Build's step 1 line (index caught up 12:49; S1-Build to post its measured line) |
 | E | Incomplete-mapping recovery (`mapping_incomplete`) | S1-Build | 64 queued (unchanged). Own target `brain-mapping-incomplete` live, batch size 0 (rehearsal: 20 in 0.22 s) | Step 3: Platform Admin raises `brain.mapping_incomplete.batch_size` 0 → 20 after step 2 is measured |
 | F | OD3 canonical delivery, 53 providers | S1-Build (admission through existing routes); COORD-S1 measures | Eligible all three: **4,855** (+2 at 13:18: UniSC 084896D and CSU 117609F fees admitted, both courses now complete). One field missing: **2,775** (fee 1,545, intake 1,225, link 5) | S1-Build starts OD3 after s1939 (complete 13:18); work the cohorts in rank order (below) |
 | G | Consumer readback and publication | S1-Build | Not verified. C23 is the readback record and has recorded nothing | Follows B |
-| H | Acquisition and processing spend (since Melbourne midnight) | COORD-S1 reports | Firecrawl 6,979 credits (264 in the hour 12:00 to 13:00). AI ledger $0.00 recorded today. Container spend: no source found yet, not measured | No new spend authority. Avoid blind captures and unchanged retries |
+| H | Acquisition and processing spend (since Melbourne midnight) | COORD-S1 reports | Firecrawl 6,997 credits (264 in the hour 12:00 to 13:00). AI ledger $0.00 recorded today. Container spend: no source found yet, not measured | No new spend authority. Avoid blind captures and unchanged retries |
 
 ## Lane A runs since the pause
 
@@ -55,6 +55,10 @@ Exception figures: 15-minute and 60-minute failures, average and p95 time, the f
 | 13:10 to 13:17 | 6 succeeded | 64.8 to 100.3 s | |
 | 13:19 | failed | 120.0 s | `d74-c23-receipts` (C23, seventh) |
 | 13:21 to 13:28 | 5 succeeded | 101.2 to 113.1 s | |
+| 13:29 | failed | 120.0 s | C23 (eighth) |
+| 13:31 to 13:36 | 4 succeeded | 87.3 to 102.2 s | |
+| 13:38 | failed | 120.0 s | C23 (ninth) |
+| 13:40 | succeeded | 98.7 s | |
 
 Deferred in the last 15 minutes (oldest due first): `layer2-onboarding-snapshot` (due 11:53), `mapping-requalify-reads` (12:07), `stats-15m` (12:16), `mapping-carry-forward` (12:17), `d74-descriptions` and `d74-course-monitor-recheck` (12:22), `layer1-next-due-roll` and `native-l3-entry-pdf` (12:23).
 
@@ -90,9 +94,9 @@ Query: `2026-12-13/OD3-ONE-FIELD-COHORTS.sql`. Each course is counted once, in i
 
 | Criterion | Status 12:27 |
 |---|---|
-| 15 consecutive successful scheduler runs | 5 (13:21 to 13:28); blocked by C23 (see A) |
+| 15 consecutive successful scheduler runs | 1 (13:40); blocked by C23 (see A) |
 | Average run time below 60 s | 105.2 s, by settings. **Decision needed** (below) |
-| No statement timeouts in the acceptance window | 7 since the pause (all C23) |
+| No statement timeouts in the acceptance window | 9 since the pause (all C23) |
 | C23 receipts committing | 0 |
 | Outstanding verification backlog falling | Not yet measured against a baseline. Baseline is this register's bucket 2 (62) and stuck proof claims (17) |
 | No regression in existing data | Not yet checked; checked hourly |
@@ -135,7 +139,7 @@ One-field cohort buckets (13:05, unchanged from 12:27): ready from stored page 1
 
 ## Other exceptions at 12:27
 
-- **Stuck proof claims (over 30 min), 13:30:** University of New England intakes 2 (claimed 12:54, attempt 1).
+- **Stuck proof claims (over 30 min):** none at 13:42 (UNE cleared).
 - **s1939 released** (Pilot #2238, merged 13:01:50 under the Platform Admin's 11:43 approval; head 20261216230000; `gap_controller_tick_v2` and `pipeline.gap_read_receipts` live). Both unattended gap controller runs passed (13:06, 12 s; 13:16, 5 s; 0 errors): **release complete 13:18**.
 - **Data, hour 12:00 to 13:00:** D74 writes 1 (English supersede); bulk admission receipts 0; reader-container fees 0. No new course reached all three.
 - **Auto-wave:** 12:37 run relayed at 12:46 (on time).
@@ -167,3 +171,5 @@ One-field cohort buckets (13:05, unchanged from 12:27): ready from stored page 1
 - 13:18 · s1939 release complete (two unattended checks passed). OD3-F: UniSC 084896D A$21,000 and CSU 117609F A$39,440 admitted for 2027 through `svc_fee_schedule_apply_verified_v1` (receipts 227417 and 227418, published), under the Platform Admin's 11:43 admission authority; both courses now have all three (+2). Lane A at 5 successes in a row. Bulk route 12 fee receipts, all same.
 - 13:19 · Lane A failed in C23 (seventh); streak ended at 6. Finding: with C23 unchanged, the 15-run acceptance cannot be met.
 - 13:30 · Checkpoint: 5 in a row again; no data written since 13:18; UNE intakes 2 proof claims stuck since 12:54; gap controller 13:26 succeeded (20 s, v2).
+- 13:29, 13:38 · Lane A failed in C23 (eighth and ninth).
+- 13:42 · Checkpoint: page_moved queue grew 502 → 508; no data written since 13:18; UNE claims cleared; no new S1-Build line since 13:18.
