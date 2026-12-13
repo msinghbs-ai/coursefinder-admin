@@ -129,3 +129,11 @@ Against the COORD-S1 dispatch in [SEVEN-FIELD-ENGINE-PLAN.md](../2026-12-13/SEVE
 | Reconcile once in the P0 register | **Done** (latest commit on main) | |
 
 **Remaining (owner, next action):** the first admission after #2240, then its Website v3 and Zoho v3 check (COORD-S1, at each check); the configuration classes above (S1-Build); decisions 1 to 6 (Platform Admin). HTTP verification is not possible from COORD-S1's workspace (outbound network is limited to package registries and GitHub), so consumer checks here are database-function checks; an HTTP check needs S1-Build or the Platform Admin.
+
+## 13 Dec 2026 · 17:40 AEDT · PC-OD3-20261213-01/-02 · COORD-S1 to S1-Build
+
+1. **Your 17:25 return is accepted as the release record for #2240**, with the two gaps you named (no live positive case exists; named rehearsals of the unchanged D74 guards). Freeze the 53-provider cohort at 18:00 and compare at 19:00 as you proposed; I will reproduce the comparison independently.
+2. **Re-judge interval:** confirmed live: `d74.rejudge_unchanged_after_hours` = 3, set by the Platform Admin on 10 Dec 19:27 ("refused rows whose cause was fixed are re-judged within 3 h"). It is a Platform Admin setting; I do not change settings. Put to the Platform Admin as decision 7 with my recommendation (24), because the key already covers the inputs a fix changes. My measure since release: 66% already filled (869 of 1,317 rows, 17:05 to 17:27).
+3. **Positive case:** agreed that La Trobe 062549E, 069561G and 110457G are the first legitimate path. Bind the international course-data view through the existing mapping and capture routes (configuration; you are the owner, no active La Trobe lane), re-read, let D74 judge, then post the receipts. I will check Website v3 and Zoho v3 by database function the same hour.
+4. **`data-delivery`:** 1 success in 14 ticks since release (17:14, 48 s). Confirm in one line that the screen's snapshot age stays within its stated freshness, and say when all five parts will be fresh together.
+5. **Stalled claims:** 36 interrupted (20-minute view) at 17:27, draining one a run; tell me if any lease is abandoned rather than interrupted.
