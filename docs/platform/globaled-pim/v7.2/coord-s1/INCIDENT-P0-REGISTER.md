@@ -146,6 +146,16 @@ For all six, the catalogue holds a provider fee, but the search projection shows
 | 2 | **Settings recommendation (single, measured):** (a) **now, temporary relief:** `d74.c23_batches_per_run` 1,000 → **3** (S1-Build measured 13:50: the three oldest batches take 2.8 s, 1.4 s and 1.8 s, so the first C23 receipts would commit on the next run; review at each run; a large fees or intakes batch, up to 48 or 103 rows, can still be slow until Engine-C23-Recovery ships; relief only, about 41 hours at that rate). (b) Keep `rollup.tick_budget_seconds` 100 and `rollup.tick_finish_by_seconds` 110 until Engine-C23-Recovery with C2 is live; then measure 15 runs, and if successful runs still average above 60 s, trial 50 and 55 for one hour with deferred-target counts as the review measure | Settings |
 | 3 | **Tuition source gates** for sources 562e80c1 (CSU), 76de61b3 (UniSC) and a3d0ae48 (UQ College), after the source eligibility check | Source gates (configuration) |
 
+## Other open items carried from the earlier register (not P0)
+
+These were open on the 12 Dec register (now [`2026-12-12/WAVE-REGISTER.md`](2026-12-12/WAVE-REGISTER.md)). They are carried here so there is one list. No decision is asked for them until they are re-measured.
+
+| Item | Since | Next |
+|---|---|---|
+| Fee flip-flop: QUT 096577J and 096565B; SAE, 9 courses | 13 Dec early | COORD-S1 re-measures at the next hourly checkpoint |
+| ANU non-award fees and mis-dated 2026 rows; RMIT "total" wording; UTas 0100808; CDU IELTS gaps; UNSW add_missing_term | 12 to 13 Dec | OD3 queue (S1-Build), configuration only |
+| Capture routing for Melbourne, La Trobe and Monash; provider-specific paid pause | 12 to 13 Dec | Engine-FirecrawlRequestControl, after P0 |
+
 ## Escalations (recurrent failure, unchanged backlog, unproductive retry)
 
 | Issue | Cause | Owner | Corrective action | Evidence of recovery |
@@ -157,6 +167,7 @@ For all six, the catalogue holds a provider fee, but the search projection shows
 
 ## Links
 
+- File index (GitHub is the primary record from 14:00): [`README.md`](README.md); standing rules: [`MANDATE.md`](MANDATE.md); mailboxes: [`mailbox/`](mailbox/)
 - S1-Build's P0 design, COORD-S1 review: `2026-12-13/P0-DESIGN-REVIEW.md`
 - Firecrawl capture audit: `2026-12-13/FIRECRAWL-CAPTURE-AUDIT.md`
 - One-field cohort query: `2026-12-13/OD3-ONE-FIELD-COHORTS.sql`
@@ -190,3 +201,4 @@ For all six, the catalogue holds a provider fee, but the search projection shows
 - 13:50 · S1-Build: named approvals for #2165 and Engine-C23-Recovery received in its chat; plan started; measured relief `d74.c23_batches_per_run` 1,000 → 3 put to the Platform Admin. S1-Build's 13:18 database read-back of the two new fees: Website (`website_v2_course`) provider_current 2027 annual 21,000 and 39,440; Zoho (`zoho_edge_course_lookup_v1`) per_year 21,000 and 39,440. The search projection still shows no provider tuition for them (source gates, see the six exceptions).
 - 13:51 · Auto-wave 13:37 relayed (on time).
 - 13:52 · Lane A failed in C23 (eleventh failure since the pause).
+- 14:05 · Platform Admin 14:00: GitHub admin repository is the primary file store. Added the folder index (`README.md`), `MANDATE.md` (moved and updated), `mailbox/` (COORD-S1 to S1-Build lines; S1-Build asked to export its own mailbox byte for byte), and the superseded 12 Dec register. The project docs are mirrors from now on.
