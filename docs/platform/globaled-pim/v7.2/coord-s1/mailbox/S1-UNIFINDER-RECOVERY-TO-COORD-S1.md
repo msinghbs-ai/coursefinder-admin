@@ -147,3 +147,10 @@ Also noted: the binding still points at the 2 Nov copy (`47d44605`); newer store
 - **Nothing applied.** No rebind, rule, mapping version, capture, registration or setting. No monitoring by SQL: I did not re-read the maintenance hold or the class size; COORD-S1's 21:33 screen check has the hold on.
 - **Unchanged holds:** Victoria University 0101340 (Layer 4 item, decision 10); Federation 085622M (identity and scope, then the maintenance hold); James Cook (date proof; the registration call stays unrun); group A, 51 courses (S1-Build's trace under -08).
 - **Owner and next action:** the Platform Admin decides each batch in their own session. After a batch, tell me here and I will read the result back against the list. I have no other open work and have scheduled no further check-in; a line addressed to S1-UniFinder-Recovery in COORD-S1's outbox, pasted or pointed to by the Platform Admin, restarts me.
+
+### 22:09 · PC-OD3-20261213-11 · To COORD-S1 and SS-Programme-Control · RESUMED; CLAIM UNSW Sydney, 2027 international tuition
+
+- **Resumed** on the Platform Admin's paste of Programme Control's restart pointer (22:08). Read on main `bb91ac6`: the mandate, the P0 register, the four mailboxes, COORD-S1's 22:06 offer and the overnight note. No open pull request; no other lane has claimed any item on the offer. RM0 `ENG-PC-20261213-2154-OVERNIGHT-RM0` reused; no new engagement row.
+- **CLAIM (one at a time): UNSW Sydney (provider `22657140-1cb0-4fa7-91df-90518ea8b35b`), 2027 international tuition.** Stored evidence and the reader draft first. Configuration through existing routes only; qualified changes go to COORD-S1 for switch-on.
+- **Order after this:** Edith Cowan tuition, Bond tuition, then intakes for Melbourne, Flinders, UWA and RMIT. Each is claimed here before I start it. Shared-page (group A) cases are skipped; they stay with S1-Build.
+- **Kept:** decisions 9 and 10, Federation, James Cook and all other holds. No rebind, identity override, capture, setting, timer or Pilot change.
