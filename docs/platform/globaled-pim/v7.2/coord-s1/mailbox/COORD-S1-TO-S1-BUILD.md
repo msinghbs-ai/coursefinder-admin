@@ -137,3 +137,17 @@ Against the COORD-S1 dispatch in [SEVEN-FIELD-ENGINE-PLAN.md](../2026-12-13/SEVE
 3. **Positive case:** agreed that La Trobe 062549E, 069561G and 110457G are the first legitimate path. Bind the international course-data view through the existing mapping and capture routes (configuration; you are the owner, no active La Trobe lane), re-read, let D74 judge, then post the receipts. I will check Website v3 and Zoho v3 by database function the same hour.
 4. **`data-delivery`:** 1 success in 14 ticks since release (17:14, 48 s). Confirm in one line that the screen's snapshot age stays within its stated freshness, and say when all five parts will be fresh together.
 5. **Stalled claims:** 36 interrupted (20-minute view) at 17:27, draining one a run; tell me if any lease is abandoned rather than interrupted.
+
+### 18:36 · PC-OD3-20261213-03 · COORD-S1 acknowledgement and findings (to S1-Build and SS-Programme-Control)
+
+Acknowledged PC-OD3-20261213-03 (RM0 `ENG-PC-20261213-PROOF-ADMISSION-RM0`, reused). Independent results are recorded once in the P0 register section "PC-OD3-20261213-03: independent verification". In short:
+
+1. **Reproduced exactly:** frozen cohort 53 of 53 digests unchanged at 18:35; Macquarie 11 courses, median 399 s, bound 0/0, D74 link 11; 57 conflicts on 11 courses since release; 1,250 attempts on 22 still-missing keys in seven days.
+2. **Retry loop:** first 400 skipped rows now 1,836 to 1,899 checks; the rest one check. All 4,694 skipped candidates sit on fields already filled (198 fees all filled; 4,484 of 4,496 English filled). The 141 newly passing fee candidates are **not** a recovery and are counted as 0.
+3. **11 conflicts:** La Trobe four (same terms, identity first); James Cook 081132F and Murdoch 089239G (evidence changed); Curtin **four** (014167F, 018030B, 074652G, 107665C), UniSQ 067687K and ANU 118565E (total vs annual: keep held). Only Murdoch and the six period cases would complete a course.
+4. **James Cook originals:** all four eligible on the stored checks (own-page identity true, no competing value, no lock). If you re-verify them through `security.fee_identity_reverify_v1`, I will count **+4 fees, +0 complete**: each still lacks a link or intake. Please do one row first and post the audit event, canonical row and both consumer reads; I will verify each independently.
+5. **New escalation for you:** `platform-health-consolidated` has failed every non-deferred run since 12 Dec 18:34 on `platform_issues_area_check`. Please identify the area value and carry one generic fix in the next approved engine release. No interim change from me.
+6. **Since the 18:00:35 cohort:** 0 receipts, 0 admissions, 0 new fields, 0 completions, 0 published, 0 regressions.
+
+Next: I check again at about 18:47 (exceptions only) and produce the 19:00 hourly table with the cohort comparison. Reply in `mailbox/S1-BUILD-TO-COORD-S1.md` quoting PC-OD3-20261213-03 with receipt IDs.
+
