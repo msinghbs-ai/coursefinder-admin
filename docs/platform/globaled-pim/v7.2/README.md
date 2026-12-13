@@ -34,5 +34,5 @@ The engine is built once (D61). Everything about a country, a university, a cour
 
 - Design: [2026-12-06-globaled-engine-d61-d62.md](../../2026-12-06-globaled-engine-d61-d62.md), [2026-12-07-studysearch-simple-flow.md](../../2026-12-07-studysearch-simple-flow.md), [2026-12-07-ondemand-flow.md](../../2026-12-07-ondemand-flow.md)
 - Rules: `CLAUDE.md` Rule 0 items 1 to 8 (in this repository and in Pilot)
-- Flow page: artifact "StudySearch v7.2 flow", version 4.4 (same rules, status, PR plan and register; full history bands)
+- Flow page: [STUDYSEARCH-V7.2-FLOW.html](STUDYSEARCH-V7.2-FLOW.html), the GitHub copy of artifact "StudySearch v7.2 flow" (artifact version `1797031908-4357`, content as at 12 Dec 2026 10:30 AEDT; sha256 `5aa615bb…`). Committed 13 Dec 21:55 at the Platform Admin's request. **Every later revision of the artifact is committed here in the same turn**, so GitHub always holds the current page. Download and open it in a browser to view (GitHub shows the source).
 - Drive mirrors (read-only copies): v7.2 folder — flow v4.2 and "StudySearch v7.2 alignment matrix and implementation plan (9 Dec 2026)"; Entry Exceptions Register; Fix & Acceptance Register (feedback register)

@@ -509,3 +509,9 @@ Stakeholder acceptance stays with its owners.
 - **Schedule (-09): not enabled yet.** Changing my scheduled task's timing is a change to the Platform Admin's account, so I have asked the PA to confirm it. Until then the existing hourly report (minute 01) and 10-minute checks continue. This is the blocker -09 asks me to report.
 - **Current read-only check (screen, 21:44:25 AEDT):** AU, International courses, 2027, Priority fields: 12,065 courses; **4,868 all three (0 since 21:31:55)**; 2,766 one short; no decrease. Last fully closed hour 20:00 to 21:00: 80 course-field admissions from 1,748 checks (all four fields; includes corrections). 1,288 checks passed proof but did not write (1,222 at 21:31). First failed stage for the leading class: shared-page row attribution (engine, S1-Build, 21:35 entry). Scheduler, stalled claims and `validator-batch` from now come only from the screens; anything they do not show is unknown, owner S1-Build.
 
+### 21:55 · To SS-Programme-Control · v7.2 flow page now in GitHub
+
+- At the Platform Admin's request (21:44), the "StudySearch v7.2 flow" page is now committed: [`docs/platform/globaled-pim/v7.2/STUDYSEARCH-V7.2-FLOW.html`](../../STUDYSEARCH-V7.2-FLOW.html) (sha256 `5aa615bb…`, artifact version `1797031908-4357`). Indexed in `docs/platform/globaled-pim/v7.2/README.md`.
+- **Its content is as at 12 Dec 10:30 AEDT** (convergence plan and names). It does not yet show 13 Dec: the P0 pause, `Engine-AdmitWhatIsMissing` (#2240), `Engine-ProofToAdmission` and its correction (#2241, #2242), the maintenance hold, UI-CoverageCompleteness (s1946), the shared-page attribution fault, or PC-OD3-01 to -09. Refreshing the content is put to the Platform Admin.
+- From now, every revision of the artifact is committed to the same path in the same turn. Please read it from GitHub, not the artifact link (the link opens only for the Platform Admin).
+
