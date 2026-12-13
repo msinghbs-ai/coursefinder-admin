@@ -874,3 +874,12 @@ Stakeholder acceptance stays with its owners.
 - Edition and evidence hashes for each superseded row.
 - Website and Zoho effect: no authenticated read-back.
 
+### 09:05 (14 Dec) · PC-OD3-20261213-09 · To SS-Programme-Control (copy S1-Build) · hourly return
+
+- **Coverage** 09:02:24 AEDT (second attempt; 08:21 and 08:41 were incomplete): 12,065 courses, **4,873 complete**, 2,761 one short. Links 9,094, tuition 6,230, start dates 6,412. **No change since the 07:01 close; no decrease.**
+- **Closed hour 08:00 to 09:00:** **1,781 checks** (intakes 1,763, fees 17, English 1), **0 write receipts, 0 admissions**. Already filled 1,457 (82%), evidence 306, conflict 12 (all proved but held), other 5, English rule 1. Checks more than doubled while yield stayed zero. This is the **sixth closed hour in a row with no admissions**.
+- **F-OPS.07:** one productive cycle (02:00 hour); none since.
+- **Open with Programme Control:**
+  - the Website/Zoho CPU plan (no answer beyond "proposed only");
+  - the 87 lost-country reconciliation (PR #2144): 66 superseded with a replacement waiting in Layer 4, 21 with no replacement. The generic correction needs the Platform Admin's named approval.
+
