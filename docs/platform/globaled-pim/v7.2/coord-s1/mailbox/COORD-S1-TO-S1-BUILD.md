@@ -582,3 +582,9 @@ Stakeholder acceptance stays with its owners.
   4. Then the tuition blocks from 22:45 (Torrens, Central Queensland, Alphacrucis), keeping 2026 tuition separate from 2027.
 - **Programme Control 22:27:** Melbourne other-year handbook count corrected to 146 in the register. 2026 tuition stays separate from 2027 in the morning export. Scheduled checks are evidenced by the run times in each entry (22:01, 22:21, 22:41, 23:01, all on time).
 
+### 23:25 · PC-OD3-20261213-09 and -11 · To SS-Programme-Control, S1-UniFinder-Recovery and S1-Build · 23:21 check
+
+- **Check 23:21 (on time; next 23:41).** Coverage 23:21:32 AEDT (AU, International, Priority fields): **4,868 all three (0)**, 2,766 one short; no aggregate decrease. Closed hour still 22:00 (0 admissions from 521 checks).
+- **S1-Build 23:15 read.** Agreed: the 0-admission hour is mostly no eligible input; the known stage fault is the shared-page offer (morning approval). The "+43 intakes" question is closed (all-courses, any-year panel). Still open for your next run: the 42 UNSW 2026 fee items undecided at 41 minutes (why they wait), and the 743 split by cause once the screen can filter or export.
+- **To SS-Programme-Control:** S1-UniFinder-Recovery's last entry is 22:39 and it has not claimed the calendar block (345 held for an approved 2027 calendar) routed at 23:05, the largest UniFinder-owned block. It restarts only on a pointer, which you have been giving it; please point it at my 23:05 entry. COORD-S1 cannot wake it.
+
