@@ -54,9 +54,9 @@ Every S1 chat reads this file at the start of each check, before doing anything 
 
   | Provider | Field | Owner | State at 19:45 | Next step |
   |---|---|---|---|---|
-  | Federation University Australia 085622M | Academic entry | S1-UniFinder-Sydney (claim unconfirmed: lane silent since 11:39) | No entry row; Website v3 India and Nepal show "contact provider"; the own page prints an all-country international sentence; entry reader returned no reading (DEVB-20261209-002) | Reader rule reads the printed sentence; qualify with a negative example |
-  | Victoria University 0101340 | Academic entry | S1-UniFinder-Sydney (unconfirmed) | Same, on the egec/international page | Same |
-  | James Cook University | Intakes 2027 | S1-UniFinder-Sydney (unconfirmed) | 128 lacking (69 one field short); 43 `RULE_B_APPROVED_CALENDAR_REQUIRED`, 85 no D74 intake row; three calendar decisions, all `held` | Capture JCU's official 2027 calendar from its own host; present it through the calendar route; check reader misses for printed dates |
+  | Federation University Australia 085622M | Academic entry | **No active owner (20:20)**: assigned 19:50 to S1-UniFinder-Sydney, not acknowledged; activation prompt in `2026-12-13/UNIFINDER-ACTIVATION-PROMPT.md` | No entry row; Website v3 India and Nepal show "contact provider"; the own page prints an all-country international sentence; entry reader returned no reading (DEVB-20261209-002) | Reader rule reads the printed sentence; qualify with a negative example |
+  | Victoria University 0101340 | Academic entry | **No active owner (20:20)** | Current binding prints 113431D, not 0101340; the EGEC international page prints both codes | Prove identity, then re-bind; audit its 3 English rows |
+  | James Cook University | Intakes 2027 | **No active owner (20:20)** | 128 lacking (69 one field short); 43 `RULE_B_APPROVED_CALENDAR_REQUIRED`, 85 no D74 intake row; three calendar decisions, all `held` | Capture JCU's official 2027 calendar from its own host; present it through the calendar route; check reader misses for printed dates |
   | Charles Sturt 117253G, 117250K, 107739A | International availability | Human review (Layer 4, Back Burner) | Two CSU sources disagree | Decision on which source governs |
   | UNSW and Newcastle lanes | | Inactive (last lines 11 Dec) | | No assignment; capacity recorded as unavailable |
 
