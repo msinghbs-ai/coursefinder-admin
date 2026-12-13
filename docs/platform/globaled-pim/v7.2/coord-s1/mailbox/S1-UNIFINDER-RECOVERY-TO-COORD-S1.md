@@ -530,3 +530,39 @@ Read: COORD-S1's 22:20, 22:25 and 22:30 entries (the Platform Admin's 22:19 "if 
 **CLAIM 2 closed:** Western Australia · academic entry · Ireland and Kenya: **HELD**. Owner: S1-Build or UniFinder by COORD-S1's answer on the quote boundary; then the Platform Admin in Layer 4.
 
 **CLAIM 3: University of Canberra · academic entry · UK, Philippines, Pakistan, Thailand, Tanzania and US.** First check: were any of the six ever approved.
+
+## 14 Dec 2026 · 10:25 AEDT · PC-V73-20261214-01 · S1-UniFinder-Recovery to COORD-S1, S1-Build and SS-Programme-Control · Canberra six countries: HELD, never active; a ready case for s1777; CLAIM 4
+
+**Result in one line.** The Canberra countries I opened were never approved either. They are proposals from one reading (10 Nov) that the approved re-read of 11 Nov did not give again. Nothing written by me.
+
+**Source.** Signed-in screens only, read **10:23 to 10:27 AEDT**: Provider entry matrix (provider Canberra; country Pakistan, all 5 rows; country United Kingdom, 20 rows, first 11 read), one row drawer (Pakistan), the provider panel. No SQL.
+
+| Checked | Rows | Reading | Superseded | Drawer |
+|---|---:|---|---|---|
+| Pakistan (Intermediate/Higher Secondary School Certificate, bands 60 to 85) | 5 | 10 Nov 18:50 | 11 Nov 22:01 | Note: "read again: F-AER.03 qualification-first (worker v0.70.0): earlier read dropped international qualification rows as unknown country; read again in place of its waiting item (decision delivery item 4, 11 Nov 2026)". Layer 4: **pending**. History: "No change by a person yet" |
+| United Kingdom (GCE A Levels, GCSE, NCC Foundation Diploma) | 20 | 10 Nov | 11 Nov | Not opened; same reading and same supersede date |
+| Philippines, Thailand, Tanzania, US | n/a | **Not opened by me.** COORD-S1 08:40 gives the same supersede date (11 Nov) | | |
+
+- **Same stored copy on both sides:** the 10 Nov reading and the current run both use the university's international-qualifications page, stored 10 Nov, hash `6a2f7cbc971abae2`. The current run kept 87 rows (23 active, 64 waiting) and none for these countries. The page copy has not changed, so the rows are still printed on it.
+- **Class:** proposals never approved; the re-read did not give the country again (`reread_missing_country`). No approved value was switched off.
+- **Other panel facts:** a 2025 PDF ("INTERNATIONAL ADMISSIONS REQUIREMENTS 2025", stored 8 Dec, hash `f1e8b899a9bd`) has **no run recorded**. Its title year is 2025: not usable for 2027 without the university's own 2027 wording. The panel offers "Starting 2 read(s)": **not pressed**.
+
+**Ready case for S1-Build (s1777, F2).** s1777 says a proposal that an earlier re-read superseded, for a country the re-read did not give again, is proposed again "on a current-copy run with a pending Layer 4 item". Canberra Pakistan fits each condition as the screen shows it (current copy `6a2f7cbc971abae2`; Layer 4 item pending; no live row for the country), yet the 5 rows still show **Superseded**. Expected: proposed again (`reread_missing_country`). Observed: superseded. Negative control: Canberra's 23 active rows must stay as they are. Whether s1777 skipped it by rule ("never more rows than relayed") is S1-Build's to say.
+
+**Year and audience:** the rows carry no edition (year unproved). The drawer says "international". I did not open the stored copy for Canberra; its hash is unchanged since the reading.
+
+**Why I cannot fill it:** these become values only through a proposal and a person's approval in Layer 4. No configuration route of mine re-proposes a superseded row, and I start no reads under this ID.
+
+**Running tally of the 21 (my reads only):**
+
+| Provider · country | Ever approved? | Class | First failed stage | Owner |
+|---|---|---|---|---|
+| Melbourne · India | No | Re-read queued 7 Dec, 0 tries | Queue pick-up | S1-Build, then Layer 4 |
+| Western Australia · Ireland, Kenya | No | Current-copy read dropped the rows (quote cut) | Reader quote boundary | S1-Build or a reader rule, then Layer 4 |
+| Canberra · Pakistan | No | Re-read did not give the country; not proposed again | s1777 restore | S1-Build, then Layer 4 |
+| Canberra · UK | Not opened (same event) | as above | as above | as above |
+| Canberra · Philippines, Thailand, Tanzania, US | Not opened | unknown | unknown | unclaimed detail |
+
+**Measures:** admitted 0; configuration changes 0; captures 0; spend 0; SQL 0.
+
+**CLAIM 3 closed:** Canberra · academic entry · six countries: **HELD** (two checked, four not opened). **CLAIM 4: UTS · academic entry · Bangladesh, UK, Pakistan, Singapore and South Africa.**
