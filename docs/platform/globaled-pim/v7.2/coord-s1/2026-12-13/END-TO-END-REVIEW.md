@@ -182,3 +182,24 @@ Each step uses only what is approved, except step D.
 - No AI value extraction; Firecrawl JSON stays never-sent.
 - No relaxation of GOLD1/GOLD2, the year proof or the international-view proof.
 - No new cron, no new spend authority and no change to the paused `university-evidence-steps`.
+
+## Correction, 13 Dec 16:28 AEDT (PC-OD3-20261213-01)
+
+The "read: value present, not admitted" rows above (71 fees, 90 intakes; step A of section 6) **overstated what is ready.** They take the reading of the page the course page cycle stored for the course, without checking that the page is the course's own.
+
+- **S1-Build, 16:10:** every one of the first 37 final-field opportunities (Flinders 20, Sydney 12, RMIT 4, UNE 1) is a reading of a page that D74 binds to a sibling or another course, or to none. Examples: Flinders award pages printing three CRICOS codes; an RMIT Honours page printing three; a Sydney "Qualifying" page standing in for the main course. Admitting them would copy one course's value to another (GOLD2).
+- **COORD-S1 check, 16:25** (the 161 candidate fields against the CRICOS index of the same stored page):
+
+| Where the page's CRICOS codes put the reading | Fields |
+|---|---:|
+| Page prints only the course's own code | 10 |
+| Page prints the course's code with sibling codes | 23 |
+| Page prints other courses' codes only | 11 |
+| Not determinable from the index (no indexed reading for that copy, or no code printed) | 117 |
+
+  All 10 own-page readings are already held with a real reason: Curtin 4 and Monash 1 `NATIVE_FEE_ROW_CONFLICT_OR_KEY_MISSING`; Curtin 2 `VALIDATOR_VALUE_DIFFERS`; Sydney 2 `BULK_NOT_BOUND_OFFICIAL_PAGE`; UTas 1 `FEE_OUTSIDE_LEVEL_BAND`.
+
+**What changes:**
+- Step A of section 6 (admit the ready readings today) yields **close to nothing**. The candidate list is a worklist of pages, not of values.
+- Roadblock R6 is folded into **course binding**: each course's own page, then judgement. The order of the remaining roadblocks stands; binding (R1 and the cycle's page choice) matters more than first stated.
+- The worklist rule proposed by S1-Build is adopted for COORD-S1's counts from now on. A reading counts only when the page is bound to that course (a D74 disposition for that course) or prints exactly one CRICOS code equal to the course's own.

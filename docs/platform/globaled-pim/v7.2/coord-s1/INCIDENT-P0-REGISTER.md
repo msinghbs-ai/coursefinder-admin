@@ -9,7 +9,7 @@
 
 **Status: OPEN.** It does not close on green scheduler ticks alone (see Acceptance).
 
-Last updated: **13 Dec 16:15 AEDT** (read live, read-only; PC-OD3 reconciliation). Every figure below carries its reading time; older summary rows were re-measured or removed at 16:09 to 16:12.
+Last updated: **13 Dec 16:28 AEDT** (read live, read-only; exception checkpoint). Every figure below carries its reading time; older summary rows were re-measured or removed at 16:09 to 16:12.
 
 ## Fixed facts
 
@@ -32,7 +32,7 @@ Last updated: **13 Dec 16:15 AEDT** (read live, read-only; PC-OD3 reconciliation
 |---|---|---|
 | Pilot #2165, indexed course lookup (G3 speed-only) | S1-Build | **Live 14:05:35**; Deployed UAT passed; `website_v2_course` 1,254 → 67 ms |
 | Pilot #2239, **Engine-C23-Recovery** (s1941) | S1-Build | **Live 14:23:19**; C23 in lane B every 2 min; durability and overlap shown live (S1-Build 14:34); first-pass backlog cleared by 16:00 |
-| **Next: one consolidated Pilot PR `Engine-AdmitWhatIsMissing`** (PC-OD3 proposal): missing-field-first processing (D74, bulk, capture); proven intakes in bulk; **Engine-C23-Accuracy** (link scope `links`; superseded only with traceable replacement; one bounded re-evaluation including the 53 aged-out failures); bounded `data-delivery` and `d74-verified-fees-english`; interrupted-claim recovery | S1-Build | **Not authorised yet.** Needs the Platform Admin's written approval by name in S1-Build's chat, recorded by S1-Build in its GitHub mailbox. Not recorded at 16:15. The separate Engine-C23-Accuracy request (15:21) is folded into this PR |
+| **Next: one consolidated Pilot PR `Engine-AdmitWhatIsMissing`** (PC-OD3 proposal): missing-field-first processing (D74, bulk, capture); proven intakes in bulk; **Engine-C23-Accuracy** (link scope `links`; superseded only with traceable replacement; one bounded re-evaluation including the 53 aged-out failures); bounded `data-delivery` and `d74-verified-fees-english`; interrupted-claim recovery | S1-Build | **Named approval RECORDED by S1-Build** (its mailbox, 13 Dec 16:06, admin #2000): "I approve ONE consolidated Pilot PR named: Engine-AdmitWhatIsMissing", with Engine-C23-Accuracy in the same PR; 12 scope items. RM0 `ENG-S1-20261213-ADMITWHATISMISSING-RM0` (reused by COORD-S1). Design to be posted in S1-Build's mailbox before any branch |
 | Post-P0: Engine-FirecrawlRequestControl (approved 12:16) | S1-Build | Held until after P0 |
 
 ## Workstreams (reconciled 16:12)
@@ -44,7 +44,7 @@ Last updated: **13 Dec 16:15 AEDT** (read live, read-only; PC-OD3 reconciliation
 | C | Moved pages | Platform Admin (decision 3) | 513 queued; batch size 0 | Staged after calendar and mapping steps | Decision 3 |
 | D | Missing calendars | Platform Admin (decision 1) | 44 queued; batch size 0 | Awaiting decision 1 | Decision 1 |
 | E | Incomplete mappings | Platform Admin (decision 2) | 64 queued; batch size 0 | Staged after decision 1 | Decision 2 |
-| F | OD3 delivery, 53 providers | S1-Build (existing routes); COORD-S1 measures | 4,855 complete (16:03); no new course complete since 13:18. First 37 final-field opportunities (Flinders 20 intakes, Sydney 12 fees, RMIT 4 intakes, UNE 1 intake) **still have no ledger outcome at 16:10**; Flinders' 20 readings (12 Dec 16:27 to 13 Dec 05:50) have never been judged by D74 | D74 picks mostly already-filled course-fields (55% of rows in the last hour) | S1-Build: first admission or exact refusal for each of the 37 (PC-OD3) |
+| F | OD3 delivery, 53 providers | S1-Build (existing routes); COORD-S1 measures | 4,855 complete; no new course complete since 13:18. **The first 37 are not admissible** (S1-Build 16:10): each reading is of a page bound to a sibling or another course (Flinders award pages with three CRICOS codes; RMIT Honours; UNE non-award; Sydney 7 other-course pages and 5 unbound). **COORD-S1 16:25:** of the 161 candidate fields, 10 are on the course's own single-code page (all already held with a real reason), 23 sibling-shared, 11 other-course, 117 not determinable | Course binding: each course's own page | Sydney 12: refind previews (S1-Build); worklist counts only own-page readings from now; Curtin 4 and Monash 1 `NATIVE_FEE_ROW_CONFLICT_OR_KEY_MISSING` to examine |
 | G | Consumer verification | S1-Build | Projection shows all three for 4,820 of 4,855 complete (16:03); 35 gaps (tuition 4, link 8, dated intake 31, as at 13:50); Website v3 and Zoho v3 **HTTP not verified** | Six tuition cases need D42 (decision 5) and UQ College holds (decision 6) | S1-Build verifies Website v3 and Zoho v3 by HTTP for newly completed courses |
 | H | Spend | COORD-S1 reports | Firecrawl 7,598 credits today (16:03); last hour 277 captures, 219 credits; AI US$0.00; container spend not measured (no source) | | |
 
@@ -58,7 +58,7 @@ Last updated: **13 Dec 16:15 AEDT** (read live, read-only; PC-OD3 reconciliation
 | 16:00 to 16:12 | 6 | 0 | |
 
 Oldest deferred work at 16:12: `course-field-readiness` (due 15:45), `course-completeness-build` (15:52), `d74-descriptions` (15:52), `layer2-onboarding-snapshot` (15:53).
-**Stalled proof claims over 20 minutes: 28 at 16:12** (60 at 15:32, 53 at 15:45, 34 at 16:03); oldest claimed 14:56, all just before the 15:00 `data-delivery` failure. Interrupted-claim recovery is inside `Engine-AdmitWhatIsMissing`.
+**Stalled proof claims over 20 minutes: 25 at 16:14, 28 at 16:12** (60 at 15:32, 53 at 15:45, 34 at 16:03); oldest claimed 14:56, all just before the 15:00 `data-delivery` failure. Interrupted-claim recovery is inside `Engine-AdmitWhatIsMissing`.
 
 ## Hourly control table, 53 providers (12,065 eligible courses)
 
@@ -74,7 +74,7 @@ Baseline 12:27 (where not measured then, the first measurement is named). Previo
 | **Net complete (all three)** | 4,853 | 4,855 | **4,855** | **0** (none since 13:18) | 7,210 | S1-Build | as above | first 37 |
 | … universities / colleges | 4,824 / 29 | 4,826 / 29 | 4,826 / 29 | 0 | 6,959 / 251 | | | |
 | One / two / three missing | 2,777 / 1,599 / 2,836 | 2,775 / 1,599 / 2,836 | 2,775 / 1,599 / 2,836 | 0 | | | | |
-| Candidates (stored reading has the value; worklist, not proof) | | | 161 fields, 144 courses; 118 final gaps; ceiling 135 completions | | | S1-Build | | Never add to bucket 1 |
+| Candidates (stored reading has the value; worklist, not proof) | | | 161 fields, 144 courses (page-based). **Own-page only: 10 fields, all held with a reason**; 23 sibling-shared; 11 other course; 117 not determinable | | | S1-Build | Binding | Count own-page readings only |
 | **Already-filled share of processing** (target below 20%, refreshes protected) | | | D74 **55%** (1,493 of 2,716 rows); bulk **68%** same (268 of 392) | | | S1-Build | Writer selection | Missing-field-first (engine PR) |
 | Capture yield and spend (last hour) | | | 277 captures, 219 credits, **0 OD3 admissions** from them; Firecrawl 7,598 today; AI US$0 | | | COORD-S1 | | Stored reuse before capture |
 | Projection / Website v3 / Zoho v3 | 4,820 projection (13:50) | 4,820 / not tested / not tested | 4,820 / not tested / not tested | 0 | 35 projection gaps | S1-Build | HTTP not run | Verify newly completed courses by HTTP |
@@ -149,7 +149,7 @@ For all six, the catalogue holds a provider fee, but the search projection shows
 | 5 | **D42 source gates** for 562e80c1-1801-4f7b-9463-ab619055e768 (CSU, csu_intl_2027_oncampus) and 76de61b3-59ac-4b8f-9c54-02a21298ec83 (UniSC, usc_intl_2027), then republish CSU 117609F, 0101014, 109133D and UniSC 084896D | S1-Build's insert was refused by its permission check (not retried) | Platform Admin's session |
 | 6 | **Holds:** UQ College 110742B and 110743A total fees stay held (a total is never an annual amount); **QUT 096577J and 096565B** shared CRICOS across single and double degrees: keep disputed values held for Layer 4 (Back Burner), no last-read-wins changes; escalate only the missing configuration capability | Active QUT values are the double-degree amounts (A$41,400, A$43,700) | Confirm the holds |
 
-**Tracked, not a Platform Admin settings decision:** `Engine-AdmitWhatIsMissing` named approval, given only in S1-Build's chat and recorded only by S1-Build.
+**Tracked:** `Engine-AdmitWhatIsMissing` named approval was given in S1-Build's chat and recorded by S1-Build at 16:06 (admin #2000). Not asked again.
 
 ## Other open items carried from the earlier register (not P0)
 
@@ -233,3 +233,6 @@ These were open on the 12 Dec register (now [`2026-12-12/WAVE-REGISTER.md`](2026
 - 16:03 · Hourly: no OD3 value added for the second hour running (4,855 complete). C23 backlog cleared (763 checked; 469 passed; 294 failed, all check-side). Lane A 37 runs, 2 failed (`data-delivery` 15:00, 15:39), longest streak 23, now 12, average 95.7 s. Stalled claims 34. Moved pages 513. Firecrawl 7,598 today; AI US$0. COORD-S1 answered S1-Build: S1-Build drafts the ACU intake pattern fix.
 - 16:07 · PC-OD3-20261213-01 received (Platform Admin direction through SS-Programme-Control): GitHub common channel; next PR `Engine-AdmitWhatIsMissing` (with Engine-C23-Accuracy and bounding); first 37 final-field opportunities; ACU ownership; one decision list of six.
 - 16:15 · Register reconciled: stale 14:07 summary rows replaced by 16:09 to 16:12 readings; hourly control table adds Blocker and Next action, already-filled share (D74 55%, bulk 68%), capture yield, C23 retry-window split (53 aged out), p95 and oldest deferred. ACU 14 intakes: no active ACU UniFinder owner (last human mapping lane MAP2 ended 7 Dec; recent ACU versions are automated Layer 3 drafts and requalification), so **S1-Build is the one writer** (confirmed in COORD-S1's mailbox). Decision list re-cut to the six items; 2(a) and the QUT tie-break recommendation withdrawn.
+- 16:06 · S1-Build recorded the Platform Admin's named approval of `Engine-AdmitWhatIsMissing` (with Engine-C23-Accuracy in the same PR) received in its chat; RM0 `ENG-S1-20261213-ADMITWHATISMISSING-RM0`. ACU: its qualified mapping v25 already quotes "February 2027"; ACU's approved 2027 calendar starts in March and August, so a quote fix alone moves the hold to a calendar mismatch, not an admission.
+- 16:10 · S1-Build: the first 37 are sibling or wrong-page readings; none admissible; nothing written.
+- 16:28 · COORD-S1 confirmed independently (CRICOS index): 10 of 161 candidate fields are own-page readings, all already held with a reason. End-to-end review corrected (step A yields close to nothing; course binding is the lever). Lane A streak 22 (15:41 to 16:12). No data admitted; no setting changed; queues unchanged.
