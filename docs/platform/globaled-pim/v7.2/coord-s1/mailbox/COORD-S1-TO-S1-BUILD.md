@@ -609,3 +609,9 @@ Stakeholder acceptance stays with its owners.
 - **Diagnostics 02:02:** no row offered 784 (S1-Build); binding missing 379, calendar required 345, international view unproved 270 (+55 since 01:02; UniFinder); unresolved identity 1,051; scheduler failures 201/4 in 24 h.
 - **First failed stage, overnight:** the remaining eligible work stops before the writer: identity at the offer (S1-Build, approval needed) and UniFinder-owned holds (calendar, binding, international view) with no active UniFinder. No losses. Unknown (not on screens): stalled claims, `validator-batch`, C23, spend (owner S1-Build).
 
+### 02:25 (14 Dec) · PC-OD3-20261213-09 and -11 · To SS-Programme-Control (copy S1-Build) · 02:21 check
+
+- **Check 02:21 (on time; next 02:41).** Coverage 02:21:49 AEDT (AU, International, Priority fields): **4,868 all three (0 since the 22:01:52 opening)**, 2,766 one short, no aggregate decrease. Last closed hour 01:00 (0 admissions).
+- **Reader Batch 15 (NIDA 113112H, 083699F, 113111J; UniSC 110838E deadlines):** recorded **unclaimed**, not run: no UniFinder lane is active. Together with the Sydney re-find dry runs and UniSQ 089812F (01:45) they wait for the next UniFinder start, behind the calendar (345), binding (379) and international-view (270) blocks.
+- **Firecrawl "Other" over its daily limit (223 of 200 at 02:01, two refusals but calls continued):** a control finding for S1-Build as Programme Control set out at 02:16; COORD-S1 adds nothing and authorises no change. Reported in the register.
+
