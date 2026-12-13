@@ -1,5 +1,7 @@
 # Agent Operating Model — StudySearch platform (formerly CourseFinder)
-**Current version: v1.31, 13 Dec 2026 — fault ownership, evidence and simplification in every DR-19 review.**
+**Current version: v1.32, 13 Dec 2026 — diagnostic events, admission improvement and regression evidence for every engine release.**
+
+v1.31, 13 Dec 2026 — fault ownership, evidence and simplification in every DR-19 review.
 
 v1.30, 2 Dec 2026 — Master Delta & Gap Governor backend ownership, resource, fencing and lock contract. Earlier version history is retained below.
 
@@ -411,8 +413,8 @@ Read-only checkpoint 24 Nov 20:37 AEDT: scholarship-listing is live on coverage-
 
 Every agent, and in time the platform itself (Master Plan §6.6 and §6.7), works an exception this way. It is how the planner hand-off (admin #1201, s1274) and the Le Cordon Bleu entry PDF (s1253) were found.
 
-1. **Follow one record forward** from the gap to the last stage it reached (plan step, queue item, run, evidence, admission, publication). The first stage with no output is the failed stage.
-2. **Read the live system, not the repository.** Read the function definitions with their md5, the callers (`pg_proc`), the cron and run logs, and the record's earlier attempts grouped by state and reason.
+1. **Start with the signed-in report.** Follow one field from the gap through reader, proof, eligibility, offer, writer, retained value and publication. Use its events and linked logs to find the first confirmed failure. A missing event means a gap in visibility until reconciled.
+2. **Verify what ran.** Use deployed build and rule identities, run logs and previous attempts grouped by state and reason. For an unresolved exception use one bounded investigation of its keys and time window. Where necessary verify live definitions, checksums and callers. Record the missing diagnostic for the shared report. Routine monitoring and release evidence must work without hand-written SQL or university-by-university queries.
 3. **Read the stored evidence** by source id (`entry_inspect`, `scope_check`). Live-page checks and storage metadata do not stand in for the stored bytes.
 4. **Name the cause by state and reason together.** A recorded state can hide the real outcome: a refusal recorded `skipped` was never a read.
 5. **Reuse what exists:** the same eligibility rule, reader, route, admission gate and Layer 4. A new queue, planner, scheduler or reader built on a guess is never the recovery.
@@ -435,6 +437,12 @@ For configuration, qualify the affected block on stored positive and negative ex
 A container output, a proof flag or a green job alone cannot establish a missing write. Match the same course, field, year, source identity and hash, proof ordinal, audience, campus or term where applicable, and current configuration. Check eligibility, prior value and idempotency, then the durable receipt **and** retained canonical difference. Count additions, corrections, already-current values, legitimate holds, losses and new completions separately. A no-op replay should produce no duplicate.
 
 **Required review result:** first failed transition and evidence → owner → smallest reusable remedy → unnecessary work or code removed → measured before/after and regression proof. Name the duplicate test, lookup, retry, full scan or branch to remove. If no code change is warranted, say why. Prefer the existing validator and writer, evaluate stable inputs once per bounded unit and recheck mutable safeguards at commit. Compare the same workload and report distinct eligible keys, admissions per hour, proof-to-commit p50/p95, remaining oldest eligible age and consumer results. Mark unavailable timings unknown. Never equate a batch start with a commit.
+
+### Engine release evidence
+
+Every future engine release must satisfy [F-OPS.07 engine release evidence](STUDYSEARCH-FEATURE-ACCEPTANCE.md#engine-release-evidence) within the existing release and production acceptance process. S1-Build supplies the before/after result on comparable eligible work, a searchable success and exception trace, the cause and owner of unresolved work, and passing reproductions for previously corrected faults. COORD-S1 independently checks the signed-in report and records any mismatch. Keep a deployed release open for acceptance until improvement, diagnostic availability and regression safety are demonstrated. An idle interval cannot demonstrate improvement.
+
+Use [the common operating check](globaled-pim/v7.2/coord-s1/2026-12-13/ADMISSION-CHECK.md) and [implementation and test cases](nz-enrichment-brief/2026-12-13-engine-admission-observability.md). Keep normal operations running. This rule grants no Pilot branch, deployment, settings or data authority.
 
 ## Standing mandate — autonomous operational learning and continuous improvement (Platform Admin, 27 Nov 2026)
 
