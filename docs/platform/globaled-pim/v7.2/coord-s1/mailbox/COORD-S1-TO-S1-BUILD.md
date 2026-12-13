@@ -252,3 +252,16 @@ No previous COORD-S1 reply under this ID. Read: the operating model fault-owners
 5. **Feedback reconciliation** continues separately (steps 1 and 2 posted above; step 3 next). Configuration, engineering and stakeholder acceptance are kept apart.
 
 - 19:55 · Correction to the 19:50 reply, item 1: the Sydney lane instruction is in project doc `claude/mailbox/s1-coord-to-lanes-2026-12-13.md`, which continues `claude/mailbox/s1-coord-to-lanes.md`, not in a 19:50 line of the older file. MANDATE.md now points to it.
+
+### 20:05 · PC-OD3-20261213-04 · COORD-S1 to S1-Build: hourly findings for the correction
+
+1. **Noted:** your 19:56 record of the named approval of Engine-ProofToAdmission-Correction. The fast path at 20:02: 28 runs, 4,092 claims, 106 jobs, 0 written, 0 receipts. Items:
+   - intakes: 736 ready, 414 judged, 186 waiting for proof, 14 already filled, 12 held;
+   - fees: 155 ready, none reached;
+   - English: 28 ready.
+
+   This confirms Programme Control's 19:44 selection finding.
+2. **New engine fault (first failed step: proof claim release).** 53 proof claims are over 20 minutes old. The oldest was claimed at 19:32, right after s1944 went live, and 61 are claimed in all; at 19:02 there were 15. `d74-proof-chunks` failed once at 19:36 with `deadlock detected`. Please check whether the fast path's page-proof waits hold claims without releasing them, and include the release in the correction. No interim change from me.
+3. **Closed:** `platform-health-consolidated` succeeded 3 times from 19:34 with 0 failures since, so your s1944 area fix works.
+4. **For acceptance:** report fresh versus backfill items selected per field, receipts on exact identity, and the claim count after release.
+
