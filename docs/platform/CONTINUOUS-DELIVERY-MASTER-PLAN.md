@@ -2125,3 +2125,4 @@ Read-back before release: 224 native official-link receipts in seven days, with 
 - 13 Dec 2026 12:51 AEDT, Engine lane: s1940 live (P0). s1939 Engine-StoredEvidenceProgress release (candidate 05c01c2b, migration 20261216230000 and spec only), recorded before merge; release checks C passed rolled back.
 - 13 Dec 2026 13:56 AEDT, Engine lane: s1939 live (13:02; two unattended checks passed). Pilot #2165 (G3 identifier lookup speed) reconciled for release, migration 20261216231000 (APPROVAL 1). Engine-C23-Recovery (APPROVAL 2) in build.
 - 13 Dec 2026 14:13 AEDT, Engine lane: #2165 live (20261216231000). s1941 Engine-C23-Recovery (APPROVAL 2), migration 20261216232000, recorded before merge.
+- 13 Dec 2026 14:32 AEDT, Engine lane: s1941 live and read back; first C23 receipts committed 14:24 (50 by 14:30, 49 passed); durability and overlap shown live.
