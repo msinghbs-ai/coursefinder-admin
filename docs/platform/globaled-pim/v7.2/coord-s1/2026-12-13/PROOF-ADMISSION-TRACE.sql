@@ -251,3 +251,57 @@ select now() at time zone 'Australia/Melbourne' as tested,a.pick,count(*) candid
  from chosen c join gate using(provider_id,job_id,field)
  cross join lateral (values ('current',pos),('least attempted',trial_pos),('English plus least attempted',trial_english_pos)) a(pick,rnk)
  where rnk<=400 group by 1,2 order by 2;
+
+-- 21. Separate delivery, repeat checks, proof failures and write refusals before routing a fault.
+-- Set one bounded Melbourne interval and reporting year. These are D74 dispositions across the three fields,
+-- not the new container arrivals in statement 10 or the separate bulk and audited routes.
+-- A proof flag alone is not authority to write. A refusal needs investigation, not an unconditional retry.
+-- Course and input counts can overlap across reasons. They measure work, not net coverage.
+with window_args as (
+  select timestamptz '2026-12-13 18:00+11' as t0, timestamptz '2026-12-13 19:15+11' as t1, 2027 as yr
+), dispositions as (
+  select b.provider_id, b.job_id, b.field, b.reporting_year, d.course_id, d.evidence_id, d.row_number,
+         d.reason, d.writer_reason, d.receipt_id, d.proof_ok,
+         case when d.receipt_id is not null then 'receipt: verify retained value and consumers'
+              when d.reason = 'FIELD_ALREADY_FILLED' then 'already filled: compare change key'
+              when d.proof_ok is not true then 'trace source, reader and proof'
+              when d.reason = any (security.d74_write_refusal_reasons_v1()) then 'write refused: check current block and writer'
+              else 'proof passed: inspect disposition before retry' end as step
+    from window_args w
+    join pipeline.d74_field_batches b on b.created_at >= w.t0 and b.created_at < w.t1
+                                      and b.reporting_year = w.yr and b.field in ('fees','english','intakes')
+    join pipeline.d74_row_dispositions d on d.batch_id = b.id
+)
+select step, field, reason, writer_reason, proof_ok, count(*) as checks,
+       count(distinct provider_id) as providers, count(distinct course_id) as courses,
+       count(distinct (provider_id,field,reporting_year,course_id,evidence_id,row_number))
+          filter (where course_id is not null and evidence_id is not null and row_number is not null) as positions,
+       count(distinct receipt_id) as receipts
+  from dispositions
+ group by step, field, reason, writer_reason, proof_ok order by checks desc, field, reason;
+
+-- 22. Test English evidence binding on the same refused course/evidence pairs using today's state.
+-- Roll these probes forward with statement 21. Equivalent links are a diagnostic signal only.
+-- Retain the actual source, identity, test, score, supersession, lock and transaction checks in the writer.
+with d as materialized (
+  select distinct b.provider_id, d.course_id, d.evidence_id, d.sha256
+    from pipeline.d74_field_batches b join pipeline.d74_row_dispositions d on d.batch_id = b.id
+   where b.field = 'english' and b.reporting_year = 2027
+     and b.created_at >= timestamptz '2026-12-13 18:00+11' and b.created_at < timestamptz '2026-12-13 19:15+11'
+     and d.proof_ok and d.reason = 'ELR_NATIVE_EVIDENCE_UNBOUND' and d.receipt_id is null
+)
+select now() at time zone 'Australia/Melbourne' as measured, count(*) as cases,
+       count(distinct d.course_id) as courses, count(distinct d.provider_id) as providers,
+       count(*) filter (where e.storage_path is not null and e.content_hash = d.sha256) as retained_hash,
+       count(*) filter (where security.provider_page_host_v1(d.provider_id,e.source_url) = 'own' and exists (
+         select from catalogue.course_links l where l.course_id = d.course_id and l.status = 'active'
+          and l.link_type in ('official_course','official')
+          and security.d74_same_course_page_v1(d.provider_id,l.url,e.source_url))) as d74_link_now,
+       count(*) filter (where exists (
+         select from pipeline.coverage_course_pages p where p.course_id = d.course_id and p.provider_id = d.provider_id
+          and p.status = 'bound' and p.read_status = 'read' and p.url = e.source_url
+          and e.content_hash = d.sha256)) as native_page_now,
+       count(*) filter (where exists (
+         select from catalogue.course_english_requirements r
+          where r.course_id = d.course_id and r.status = 'active')) as with_active_english_now
+  from d left join pipeline.evidence_artifacts e on e.id = d.evidence_id;
