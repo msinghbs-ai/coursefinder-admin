@@ -10,7 +10,7 @@
 
 **Status: OPEN.** It does not close on green scheduler ticks alone (see Acceptance).
 
-Last updated: **13 Dec 17:32 to 17:40 AEDT** (read live, read-only; exception checkpoint). Every figure below carries its reading time; older summary rows were re-measured or removed at 16:09 to 16:12.
+Last updated: **13 Dec 17:45 AEDT** (read live, read-only; exception checkpoint). Every figure below carries its reading time; older summary rows were re-measured or removed at 16:09 to 16:12.
 
 ## Fixed facts
 
@@ -258,3 +258,5 @@ These were open on the 12 Dec register (now [`2026-12-12/WAVE-REGISTER.md`](2026
 - 17:35 · PC-OD3-20261213-02 COORD-S1 status posted in the outbox: all items done except the first-cycle consumer check of a new admission (none yet). Consumer check of the last two completions: 0 of 2 show the admitted 2027 provider fee as main tuition (D42 gates, decision 5). Reversions since 12:12: 0 withdrawals.
 - 17:25 · S1-Build: first hour of s1943 measured; already-filled 76% of 755 rows (17% at 17:11 was not representative); cause `d74.rejudge_unchanged_after_hours` 3; release checks returned against the dispatch (positive case not possible in live data today: 4 candidate courses, all held); next La Trobe international view binding.
 - 17:32 · COORD-S1: already-filled 66% (869 of 1,317) since release; `data-delivery` 1 success in 14 ticks; stalled claims 36 draining; decision 7 added (re-judge interval 3 → 24, recommended). No OD3 admission; lane A 21 in a row since 16:49; queues unchanged; QUT unchanged; no setting changed by a person.
+- 17:34 · **First OD3 admission since 13:18 (first after #2240):** D74 inserted two dated 2027 intakes for **Flinders 107691A** (Master of Business Administration (Business Analytics)): Semester 1 starting 1 Mar 2027 (receipt **229803**) and Semester 2 starting 26 Jul 2027 (receipt **229804**), each with evidence. The course already had its official link and a 2027 international fee, so it is **newly complete (+1; net complete 4,856)**. **Consumer check 17:44 (database functions, not HTTP):** Website v3 and Zoho v3 both show the official link, main tuition A$46,400 annual 2027 (`provider_current`, not derived), and both 2027 intakes as known dates; the search projection shows all three (publication status `unpublished`). Both consumers also still list three older month-only rows (March, July, October, no year, `not_yet_read`); not wrong, but the October row has no 2027 counterpart: noted for S1-Build. **Consumer-visible: 1 of 1.**
+- 17:45 · D74 re-pointed 104 course URLs (`catalogue.courses` updates, 17:27 to 17:40); official link count to be re-measured at 18:00. No lane A failure (streak 29 since 16:49); no setting changed by a person; queues unchanged; QUT unchanged; no new S1-Build or Programme Control line.
