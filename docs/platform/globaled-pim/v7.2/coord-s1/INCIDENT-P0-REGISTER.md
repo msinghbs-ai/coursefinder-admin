@@ -63,22 +63,19 @@ Oldest deferred work at 16:12: `course-field-readiness` (due 15:45), `course-com
 
 ## Hourly control table, 53 providers (12,065 eligible courses)
 
-Baseline 12:27 (where not measured then, the first measurement is named). Previous 04:01. **Current 05:01 (14 Dec)**, from the Coverage & completeness screen (no SQL), refreshed 05:01:36 AEDT, Australia, International courses, all providers, 2027, Priority fields. Closed hour 04:00 to 05:00 from the hourly export, kept separate. Admission diagnostics as of 05:02. Opening export: [`2026-12-13/AU-OVERNIGHT-OPEN.csv`](2026-12-13/AU-OVERNIGHT-OPEN.csv). Returns for each check are in the COORD-S1 outbox.
+Baseline 12:27 (where not measured then, the first measurement is named). Previous 05:01. **Current 06:01 (14 Dec)**, from the Coverage & completeness screen (no SQL), refreshed 06:02:30 AEDT (first refresh incomplete, second succeeded), Australia, International courses, all providers, 2027, Priority fields. Closed hour 05:00 to 06:00 from the hourly export, kept separate. Checks, queue items and courses are reported separately; publication waits are logged, not counted as faults. Opening export: [`2026-12-13/AU-OVERNIGHT-OPEN.csv`](2026-12-13/AU-OVERNIGHT-OPEN.csv). Returns for each check are in the COORD-S1 outbox.
 
-| Metric | Baseline | Previous (04:01) | Current (05:01) | Net change since opening (22:01) | Remaining | Owner | Blocker | Next action |
-|---|---:|---:|---:|---:|---:|---|---|---|
-| Official links | 9,094 (13:05) | 9,094 | 9,094 | 0 | 2,971 | UniFinder | Identity; wrong bindings | Morning decisions |
-| International 2027 tuition | 6,207 (13:05) | 6,230 | 6,230 | +5 (Canberra) | 5,835 | UniFinder | 2026 only published elsewhere | |
-| Dated 2027 intakes | 6,411 (13:05) | 6,412 | 6,412 | 0 | 5,653 | UniFinder; S1-Build | **Calendars 736**, year unproved 502, no row offered 928, binding missing | UniFinder blocks unclaimed |
-| **All three** | 4,853 | 4,873 | **4,873** | **+5** | 7,192 | | | |
-| One short | 2,777 | 2,761 | 2,761 | −5 | | | | |
-| Decreases | | 0 | **0** (aggregate) | | | | | |
-| **Closed hour 04:00 to 05:00** | | 03:00 hour: 0 from 538 | **853 checks, 0 receipts, 0 admissions.** Intakes 830 (already filled 299, **calendar 294**, evidence 203, binding 34); fees 23 (22 Layer-4-held conflicts, 1 already filled) | | | | | |
-| Last 24 hours | | 467 admissions, 41,434 checks | 439 admissions, 41,343 checks | | | | | |
-| Exception classes (diagnostics 05:02) | | 04:02 read | Intakes: already filled 1,993; **no row offered 928** (+32); **calendar required 736** (+294); held left to sweep 522; **year unproved 502** (from 167 at 01:02). Fees held left to sweep 1,096; English 1,303. Unresolved identity 1,207 | | | | | Calendar is now the largest UniFinder block |
-| Scheduler (independent log, 24 h) | | 161 / 3 | `rollup-scheduler` 141, `rollup-scheduler-b` 3 | | | S1-Build | | |
-| Firecrawl "Other" | | 950 of 200 (04:05) | 1,045 of 200 at 04:32 (Programme Control); later unknown | | | S1-Build | Guard failing, consumer unknown | Containment needs named authority |
-| F-OPS.07 | | one productive cycle | **one** (02:00 hour); 03:00 and 04:00 hours had none | | | COORD-S1 | | |
+| Metric | Baseline | Previous (05:01) | Current (06:01) | Net change since opening (22:01) | Remaining | Owner | Next action |
+|---|---:|---:|---:|---:|---:|---|---|
+| Official links | 9,094 (13:05) | 9,094 | 9,094 | 0 | 2,971 | UniFinder | Morning decisions |
+| International 2027 tuition | 6,207 (13:05) | 6,230 | 6,230 | +5 (Canberra, 02:38) | 5,835 | UniFinder | |
+| Dated 2027 intakes | 6,411 (13:05) | 6,412 | 6,412 | 0 | 5,653 | UniFinder; S1-Build | |
+| **All three (courses)** | 4,853 | 4,873 | **4,873** | **+5** | 7,192 | | |
+| One short (courses) | 2,777 | 2,761 | 2,761 | −5 | | | |
+| Decreases | | 0 | **0** (aggregate) | | | | |
+| **Closed hour 05:00 to 06:00 (checks)** | | 04:00 hour: 853 checks, 0 admissions | **424 checks, 0 receipts, 0 admissions.** Intakes 402 checks (already filled 275, evidence 116, binding 11, calendar 0); fees 22 (Layer-4-held conflicts re-checked) | | | | |
+| Last 24 hours | | 439 admissions, 41,343 checks | 437 admissions, 39,218 checks | | | | |
+| F-OPS.07 | | one productive cycle | **one** (02:00 hour); none since | | | COORD-S1 | |
 
 **Overnight AU admission, 13 to 14 Dec: one claim table for all lanes (PC-OD3-20261213-11).** Common worklist: Programme Control's [`2026-12-13/AU-OVERNIGHT-WORKLIST.csv`](2026-12-13/AU-OVERNIGHT-WORKLIST.csv) (53 providers, from the 22:01:52 opening). Ordered by courses one short on that single field. Each lane claims in its own outbox before starting; COORD-S1 keeps this table current at each check. Updated 23:05.
 
@@ -391,3 +388,4 @@ These were open on the 12 Dec register (now [`2026-12-12/WAVE-REGISTER.md`](2026
 - 05:05 (14 Dec) · Hourly (screen): **4,873 complete (+5 since opening)**; closed hour 04:00: 853 checks, 0 admissions. Calendar-required intake holds jumped to 736 (+294 in the hour) and year-unproved to 502: the overnight intake sweep is reaching courses whose universities have no approved 2027 calendar. S1-Build's 04:10 check did post (04:22).
 - 05:25 · Screen 05:21:50: **4,873 complete (+5)**. **Correction (Programme Control 05:10):** the Firecrawl "Other" figures were mostly on-demand use (1,028 of 1,045 at 04:32), excluded from the automatic share; automatic use midnight to 05:00 was 17 of 200; refusals were directory sites. No breach; earlier "overrun" lines in this log are superseded. Calendar class: 43 one-short courses lack only the date (unclaimed, no UniFinder). No row offered: 114 one-short courses (S1-Build to split by cause).
 - 05:45 · Screen 05:41:46: **4,873 complete (+5)**. **Correction (Programme Control 05:36):** the calendar ranking at 05:05 is withdrawn: the 294 calendar checks in the 04:00 hour were all SAE University College, whose one-short course needs tuition; 736 is a queue-item count, not courses. Publication waits and unproved availability are logged, not reported as faults. Academic-entry priority (India and Nepal): Newcastle 71, Murdoch 26, UniSQ 22, unclaimed. Firecrawl Monitor manifest and F1 to F3 update after the 07:01 close.
+- 06:05 (14 Dec) · Hourly (screen): **4,873 complete (+5 since opening)**; closed hour 05:00: 424 checks, 0 admissions, 0 calendar checks. Overnight close at 07:01.
