@@ -10,7 +10,7 @@
 
 **Status: OPEN.** It does not close on green scheduler ticks alone (see Acceptance).
 
-Last updated: **13 Dec 16:50 AEDT** (read live, read-only; exception checkpoint). Every figure below carries its reading time; older summary rows were re-measured or removed at 16:09 to 16:12.
+Last updated: **13 Dec 17:03 AEDT** (read live, read-only; hourly checkpoint). Every figure below carries its reading time; older summary rows were re-measured or removed at 16:09 to 16:12.
 
 ## Fixed facts
 
@@ -63,25 +63,28 @@ Oldest deferred work at 16:12: `course-field-readiness` (due 15:45), `course-com
 
 ## Hourly control table, 53 providers (12,065 eligible courses)
 
-Baseline 12:27 (where not measured then, the first measurement is named). Previous 15:03. Current 16:03 (catalogue) and 16:09 to 16:12 (processing). Net only: the catalogue keeps no per-hour history, so gross additions and losses are **unknown**; admissions are counted from D74 and bulk receipts.
+Baseline 12:27 (where not measured then, the first measurement is named). Previous 16:03. **Current 17:03** (catalogue) and 17:01 to 17:03 (processing, last 60 minutes). Net only: gross additions and losses are **unknown** (no per-hour history); admissions are counted from D74 and bulk receipts.
 
-| Metric | Baseline | Previous (15:03) | Current | Net gain | Remaining | Owner | Blocker | Next action |
+| Metric | Baseline | Previous (16:03) | Current (17:03) | Net gain | Remaining | Owner | Blocker | Next action |
 |---|---:|---:|---:|---:|---:|---|---|---|
-| Official links (catalogue) | 9,094 (13:05) | 9,094 | 9,094 | 0 | 2,971 | S1-Build (OD3-L) | Link discovery | Five final link gaps first, then the 2,971 |
-| International 2027 fees | 6,207 (13:05) | 6,209 | 6,209 | 0 | 5,856 | S1-Build (OD3-F) | Reader rules; D74 picks filled work | Sydney 12, then stored candidates and verification |
-| Dated 2027 intakes | 6,411 (13:05) | 6,411 | 6,411 | 0 | 5,654 | S1-Build (OD3-I) | Calendars (decision 1); ACU quote config | Flinders 20, RMIT 4, UNE 1; ACU 14 |
-| Field admissions in the hour (D74 receipts `ADMITTED`, all fields and providers) | | | 23 rows (15:12 to 16:12) | | | S1-Build | | Report OD3 admissions by field and receipt |
-| Newly completed courses / losses | | 0 / unknown | 0 / unknown | 0 | | S1-Build | | |
-| **Net complete (all three)** | 4,853 | 4,855 | **4,855** | **0** (none since 13:18) | 7,210 | S1-Build | as above | first 37 |
-| … universities / colleges | 4,824 / 29 | 4,826 / 29 | 4,826 / 29 | 0 | 6,959 / 251 | | | |
+| Official links | 9,094 (13:05) | 9,094 | 9,094 | 0 | 2,971 | S1-Build (OD3-L) | Course binding | Five final link gaps, then the 2,971 |
+| International 2027 fees | 6,207 (13:05) | 6,209 | 6,209 | 0 | 5,856 | S1-Build (OD3-F) | Reader rules; binding | Curtin and Monash conflicts; Sydney refinds |
+| Dated 2027 intakes | 6,411 (13:05) | 6,411 | 6,411 | 0 | 5,654 | S1-Build (OD3-I) | **Intake pick 24 s vs 15 s tick** (found 16:40); calendars (decision 1) | Engine-AdmitWhatIsMissing (#2240); decision 1 |
+| Distinct missing-to-present course-fields admitted in the hour | | 0 | **0** | 0 | | S1-Build | as above | |
+| D74 writes in the hour (any provider) | | | 3 rows `ADMITTED`: 2 fee supersedes (QUT flip at 16:28) and 1 intake supersede; no new OD3 field | | | | | |
+| Newly complete courses / regressions | | 0 / unknown | 0 / unknown | 0 | | | | |
+| **Net complete (all three)** | 4,853 | 4,855 | **4,855** | **0** (none since 13:18) | 7,210 | S1-Build | | |
+| … universities / colleges | 4,824 / 29 | 4,826 / 29 | 4,826 / 29 | 0 | | | | |
 | One / two / three missing | 2,777 / 1,599 / 2,836 | 2,775 / 1,599 / 2,836 | 2,775 / 1,599 / 2,836 | 0 | | | | |
-| Candidates (stored reading has the value; worklist, not proof) | | | 161 fields, 144 courses (page-based). **Own-page only: 10 fields, all held with a reason**; 23 sibling-shared; 11 other course; 117 not determinable | | | S1-Build | Binding | Count own-page readings only |
-| **Already-filled share of processing** (target below 20%, refreshes protected) | | | D74 **55%** (1,493 of 2,716 rows); bulk **68%** same (268 of 392) | | | S1-Build | Writer selection | Missing-field-first (engine PR) |
-| Capture yield and spend (last hour) | | | 277 captures, 219 credits, **0 OD3 admissions** from them; Firecrawl 7,598 today; AI US$0 | | | COORD-S1 | | Stored reuse before capture |
-| Projection / Website v3 / Zoho v3 | 4,820 projection (13:50) | 4,820 / not tested / not tested | 4,820 / not tested / not tested | 0 | 35 projection gaps | S1-Build | HTTP not run | Verify newly completed courses by HTTP |
-| C23 committed / passed / failed / superseded | 0 | 271 / 252 / 19 / n/a | **763 / 469 / 294 / not yet a status**; never checked 0; aged-out failures 53 | +492 committed | 294 to re-evaluate accurately | S1-Build | Engine-C23-Accuracy | In `Engine-AdmitWhatIsMissing` |
-| Scheduler: average / p95 / timeouts / streak | | 97.7 s (hour) / – / 15 / 10 | **93.4 s / 101.9 s (last 15) / 17 since pause / 17** | | | S1-Build | Two overrunning targets | Bound in engine PR |
-| Stalled claims / oldest deferred | | 0 (not measured; carried) | **28** (oldest 14:56) / `course-field-readiness` due 15:45 | | | S1-Build | | Claim recovery in engine PR |
+| One-gap buckets (corrected query) | | | ready 0 · verify 98 · schedule or calendar 1,365 · configuration 802 · acquisition 259 · absence 250 · binding 1 | | 2,775 | S1-Build | Binding | Own-page binding |
+| **Already-filled share** (target below 20%, refreshes protected) | | D74 55% · bulk 68% same | **D74 52%** (1,173 of 2,255 rows) · **bulk 3%** same (2 of 70; 68 held) | −3 pts D74 | | S1-Build | Selection order | #2240 missing-field first |
+| Capture yield and spend (last hour) | | 277 captures, 219 credits, 0 OD3 | 115 captures, 89 credits, **0 OD3 admissions**; Firecrawl 7,688 today; AI US$0 | | | COORD-S1 | | Stored reuse first |
+| Projection / Website v3 / Zoho v3 | 4,820 (13:50) | 4,820 / – / – | 4,820 / no newly complete course to check / same | 0 | 35 projection gaps | S1-Build | | HTTP on first newly complete course |
+| C23 committed / passed / failed | 0 | 763 / 469 / 294 | **765 / 472 / 293**; never checked 0; aged out 53; **6,201 batch evaluations in the hour** (retries of unchanged failures) | +2 | 293 to re-evaluate | S1-Build | Accuracy and back-off in #2240 | Release #2240 |
+| Scheduler | | 95.7 s avg (hour) | hour 16:00 to 17:00: 38 runs, 1 failed (**16:49 `d74-verified-fees-english`**); last 15: avg **95.4 s**, p95 **116.3 s**; timeouts since pause **18**; longest streak 43 (15:41 to 16:47); current **5** | | | S1-Build | Two overrunning targets | Bounding in #2240 |
+| Stalled claims / oldest deferred | | 34 | **0** / `layer2-onboarding-snapshot` due 15:53, `mapping-requalify-reads` 16:07, `d74-official-links` 16:44 | −34 | | S1-Build | | |
+| Queues page_moved / calendar / mapping | 499 / 45 / 64 | 513 / 44 / 64 | 517 / 44 / 64 | +4 / 0 / 0 | | Platform Admin | Decisions 1 to 3 | |
+| **Engine-AdmitWhatIsMissing** | | design | **Pilot #2240 opened 16:56** (head `6dd83e8b`, labels live-dry-run and automerge; test shards running at 17:02) | | | S1-Build | CI and live dry run | Merge, deploy, read-back, first-cycle measures |
 
 **One-gap cohorts, corrected 16:40 (PC-OD3-20261213-02).** `2026-12-13/OD3-ONE-FIELD-COHORTS.sql` now puts a reading in bucket 1 only when its page prints exactly one CRICOS code equal to the course's own and no ledger outcome exists yet; a reading from any other page is bucket 7 (binding). Earlier bucket 1 figures (118 at 13:05 and 15:56) were page overlaps and are withdrawn.
 
@@ -245,3 +248,6 @@ These were open on the 12 Dec register (now [`2026-12-12/WAVE-REGISTER.md`](2026
 - 16:45 · COORD-S1: intake proof store verified (13,356 facts, 12,049 dated 2027; candidates table holds fees and English only); own-page intake yield 12 courses (8 one short). One-gap query corrected (bucket 1 now 0; bucket 7 binding added); register cohort table replaced. Mandate carries the configuration direction to all lanes. Stalled claims 15. No OD3 admission; no setting changed; queues unchanged.
 - 16:40 · S1-Build: `Engine-AdmitWhatIsMissing` rehearsals under way (four, rolled back). **Intake stall cause found:** the intake candidate pick takes 24 s against a 15 s tick, so many intake ticks time out before judging any job (explains much of the stall since 07:56); fixed in the build. QUT hold needs the Platform Admin (no configuration route). Lane A 35 in a row since 15:39 (average 94.3 s).
 - 16:50 · Stalled claims 3. Moved pages 517 (+4). Bulk route 42 held, 2 same. No OD3 admission; QUT single-degree values unchanged since 16:28; no setting changed.
+- 16:49 · Lane A failed in `d74-verified-fees-english` (`d74_course_field_state_v1`, statement timeout; 18th since the pause). The streak ended at 43 (15:41 to 16:47).
+- 16:56 · Pilot #2240 `CF-247 s1943: Engine-AdmitWhatIsMissing` opened (labels live-dry-run and automerge).
+- 17:03 · Hourly: no OD3 value added for the fourth hour running (4,855 complete). D74 already-filled 52%; bulk 68 held of 70. C23 765 committed (472 passed, 293 failed), 6,201 evaluations in the hour. Stalled claims 0. Moved pages 517. Firecrawl 7,688 today; AI US$0.
