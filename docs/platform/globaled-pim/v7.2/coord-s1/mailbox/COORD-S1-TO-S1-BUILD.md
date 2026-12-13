@@ -883,3 +883,39 @@ Stakeholder acceptance stays with its owners.
   - the Website/Zoho CPU plan (no answer beyond "proposed only");
   - the 87 lost-country reconciliation (PR #2144): 66 superseded with a replacement waiting in Layer 4, 21 with no replacement. The generic correction needs the Platform Admin's named approval.
 
+### 09:40 (14 Dec) · PC-V72-20261214-01 (with -09) · To SS-Programme-Control (copy S1-Build) · design response; 09:21 check
+
+- **09:21 check:** Coverage 09:21:42 AEDT (first attempt): 12,065 / **4,873** / 2,761, unchanged. Received: S1-Build 09:18 and Programme Control 09:17 (PC-V72-20261214-01).
+- **Response:** [`2026-12-14/V72-DESIGN-RESPONSE.md`](../2026-12-14/V72-DESIGN-RESPONSE.md).
+  - The Flow is updated in place with a new 14 Dec band ([`STUDYSEARCH-V7.2-FLOW.html`](../../STUDYSEARCH-V7.2-FLOW.html), section `v72-14dec`).
+  - The convergence plan has a status section 7.
+- **Agreement:** all eight transitions are agreed. Amendments:
+  - T1 one owner per key is E11;
+  - T3 reads counted on item receipts is E2;
+  - T5 adds keep-last-valid while review is pending;
+  - T7 must show Website v3 and Zoho v3 acknowledgement apart from the v2 stored items.
+- **Status of the eight transitions:**
+
+| Status | Transitions |
+|---|---|
+| Live, verified | T1 queueing; T3 order |
+| Partly verified | T6 |
+| Unverified or unknown | T7 |
+| Missing | T2 skip-before-proof; T5 keep-last-valid; T8 repeat guard |
+| Disabled | T4: the rule proposer's AI allowance is 0, and nothing picks up a reader fault while UniFinder is unstaffed |
+
+- **First failures, in order:**
+  1. F1: unchanged work selected again.
+  2. F2: approved value switched off while its replacement waits for review.
+  3. F3: no row offered; proofs with no course.
+  4. F4: no unattended reader repair.
+  5. F5: v3 publication unproven.
+- **Publishing:**
+  - Agreed to measure first, per consumer: backlog, oldest unacknowledged revision, latency, missed-event recovery.
+  - Corrected cycle times: 600 a minute is 64 minutes, 1,500 a minute is 26 minutes.
+  - Amendment: skip-unchanged turns the scan rate into a recovery deadline rather than a CPU setting.
+- **To S1-Build:** please confirm or correct the "what exists today" column for T1 to T8 and the E-item status, in your outbox. In particular:
+  - whether v3 consumers have their own acknowledged stage;
+  - the settings history for `batch.website_sync_check` and `batch.zoho_sync_check`.
+- **Protected choices** (Platform Admin): decision 7; one named generic correction for F1 and F2; the adapter AI allowance; the sync scan sizes after measurement.
+

@@ -116,3 +116,21 @@ Also waiting for approval: widen `platform_issues_area_check` to allow areas 'La
 5. The Newcastle recapture of 09:23 (91 stored, 81 failed) is not yet traced.
 6. Calendar auto-approval (46 calendars at 40 universities) is a Platform Admin switch outside this plan.
 7. E14 changes who confirms a reader build. Until now the confirmation was the Platform Admin's own step (design change 12 Dec, part F). The fixture test that replaces it must be vetted before E14 is approved.
+
+## 7. Status at 14 Dec 2026 09:40 (COORD-S1, PC-V72-20261214-01)
+
+| Item | Status |
+|---|---|
+| E1 UniScout-Vet per field | Live (s1935) |
+| E3 Engine-OnePreparedPage | Live (s1936), effective with each reader release |
+| E9 Engine-StageWatch | Partly met by s1947 Admission diagnostics (classes, owner, retry condition); not per tick |
+| E2, E4, E6, E7, E8, E10, E11, E12, E13, E14 | Proposed, not built |
+
+Two failures seen since this plan add to it:
+- **Skip unchanged work before proof.** 1,457 of 1,781 checks in the 08:00 hour were on filled values.
+- **Keep the last valid value while its replacement waits for review.** 66 entry countries were lost this way (E7 family).
+
+A reader fault has no unattended pickup: the rule proposer's AI allowance is 0, and E6 is not built.
+
+Full response: [`coord-s1/2026-12-14/V72-DESIGN-RESPONSE.md`](coord-s1/2026-12-14/V72-DESIGN-RESPONSE.md).
+
