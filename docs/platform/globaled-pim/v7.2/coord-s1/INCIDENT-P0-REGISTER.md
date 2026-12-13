@@ -80,15 +80,15 @@ Baseline 12:27 (where not measured then, the first measurement is named). Previo
 | Settings changed by a person | | none | unknown (no screen read) | | | | | |
 | F-OPS.07 | | #2242 PENDING | **#2242 PENDING** (0 fast-path writes in the closed hour; no comparable improvement shown) | | | COORD-S1 | | |
 
-**Overnight AU admission, 13 to 14 Dec: one claim table for all lanes (PC-OD3-20261213-11).** Common worklist: Programme Control's [`2026-12-13/AU-OVERNIGHT-WORKLIST.csv`](2026-12-13/AU-OVERNIGHT-WORKLIST.csv) (53 providers, from the 22:01:52 opening). Ordered by courses one short on that single field. Each lane claims in its own outbox before starting; COORD-S1 keeps this table current at each check. Updated 22:20.
+**Overnight AU admission, 13 to 14 Dec: one claim table for all lanes (PC-OD3-20261213-11).** Common worklist: Programme Control's [`2026-12-13/AU-OVERNIGHT-WORKLIST.csv`](2026-12-13/AU-OVERNIGHT-WORKLIST.csv) (53 providers, from the 22:01:52 opening). Ordered by courses one short on that single field. Each lane claims in its own outbox before starting; COORD-S1 keeps this table current at each check. Updated 22:30.
 
 | # | Provider, field | One short | Owner | State | First failing stage | Reopen trigger |
 |---|---|---:|---|---|---|---|
 | 1 | UNSW Sydney, tuition | 442 | S1-UniFinder-Recovery | **Held 22:11** | Source: pages print only "2026 Indicative first year full fee"; no 2027 fee list | A stored UNSW page with a 2027 amount (tie the module to the international block, 2026 page as negative) |
 | 2 | Edith Cowan, tuition | 149 | S1-UniFinder-Recovery | **Held 22:12** | Source (year): amounts carry no year; ECU's own calculator says 2026 | A stored ECU page or list stating 2027 |
-| 3 | Bond, tuition | 131 | S1-UniFinder-Recovery | **Claimed 22:13** | | |
-| 4 | Melbourne, start date | 241 | S1-UniFinder-Recovery (offered) | Queued | | |
-| 5 | Flinders, start date | 154 | S1-UniFinder-Recovery (offered) | Queued | | |
+| 3 | Bond, tuition | 131 | S1-UniFinder-Recovery | **Held 22:15** | Read (audience): rendered fee tabs print two blocks with no domestic or international label; only 2 stored copies show 2027 | Three probe captures of `/program/{slug}/fees` selecting International and 2027 (paid capture allowed under D51/D52, COORD-S1 22:30), then one captured set and a `semester` fee module |
+| 4 | Melbourne, start date | 241 | S1-UniFinder-Recovery | **Held 22:19** | Bind: 145 one-short courses are bound to a 2026 handbook page; read: 50 stored How to apply tabs print the month with only an application due date (never an intake year) | Governed re-find of the 2026-handbook bindings to 2027 pages (COORD-S1 22:30); tabs printing the intake with its year |
+| 5 | Flinders, start date | 154 | S1-UniFinder-Recovery | **Claimed 22:19** | | |
 | 6 | UWA, start date | 130 | S1-UniFinder-Recovery (offered) | Queued | | |
 | 7 | RMIT, start date | 122 | S1-UniFinder-Recovery (offered) | Queued | | |
 | 8 | Torrens, tuition | 111 | Unclaimed | Next | | |
@@ -374,3 +374,4 @@ These were open on the 12 Dec register (now [`2026-12-12/WAVE-REGISTER.md`](2026
 - 22:15 · Platform Admin 22:09: focus on the big gaps, no prompts overnight, unknowns to the build lane with a UI that gives full visibility. Visibility needs sent to S1-Build under Engine-AdmissionObservability (`2026-12-13/COORD-S1-VISIBILITY-NEEDS.md`). Overnight UniFinder work unclaimed: S1-UniFinder-Recovery is idle and its check-in could not be re-armed (permission check refused; not retried).
 - 22:20 · Correction: S1-UniFinder-Recovery is **not idle**. Programme Control restarted it at 22:08 under -11; it claimed UNSW tuition (held 22:11, pages print 2026 only), Edith Cowan tuition (held 22:12, no year; calculator says 2026) and Bond tuition (claimed 22:13). My 22:15 "unclaimed" line is withdrawn. One claim table for all lanes added above.
 - 22:25 · Platform Admin 22:19: where a 2027 fee is missing, fill the 2026 fee (labelled 2026; never as 2027). Rule added to the mandate; UNSW and Edith Cowan tuition reopened for 2026 fees; routed to S1-UniFinder-Recovery (configuration) and S1-Build (2026 fee admission through the normal route and consumer labelling).
+- 22:30 · Screen 22:22:08: **4,868 complete (0)**, 2,766 one short; last closed hour still 21:00 (2 admissions). Claim table: Bond tuition held (audience not printed; probe captures allowed under D51/D52), Melbourne intakes held (145 bound to 2026 handbook pages; governed re-find next), Flinders intakes claimed. S1-Build 22:15: database timeout banner on Coverage, Platform health and Scheduled jobs; Queues & yield HTTP 500; `rollup-scheduler` 268 failures in 24 h; edge drift check failing daily (live `ondemand-crawl/page.ts` differs from git; `fc-extract-trial-probe` deployed but not in git). Eight Melbourne courses open to international in the catalogue but "not available to student visa holders" on their own international tab.
