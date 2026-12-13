@@ -5,21 +5,22 @@ Every S1 chat reads this file at the start of each check, before doing anything 
 - Platform Admin, 12 Dec 2026 06:59: "put some mandate and instructions for yourself that you have to read every 20 min to stick to the line, and them as well."
 - Platform Admin, 12 Dec 08:00: "Make sure you keep the mandate up to date."
 
-**Version:** 13 Dec 2026 14:05 AEDT. Moved to GitHub as the primary copy (Platform Admin 14:00). The project doc `claude/s1-mandate.md` is a mirror.
+**Version:** 13 Dec 2026 16:15 AEDT (PC-OD3-20261213-01). GitHub is the primary copy (Platform Admin 14:00). The project doc `claude/s1-mandate.md` is a mirror.
 
 ## 1. What we are doing now
 
 **P0: scheduler recovery** (Platform Admin 11:35, 12:21, 13:48). The single record is [`INCIDENT-P0-REGISTER.md`](INCIDENT-P0-REGISTER.md).
 - `university-evidence-steps` stays **paused** (Platform Admin 12:12:39, event 226440). Nobody resumes or re-pauses it. Its return needs a safe-resumption recommendation backed by bounded test results.
-- **Engineering scope (S1-Build, sole integration owner), approved by name in S1-Build's chat, receipt confirmed 13:50:**
-  - (1) Pilot #2165, indexed course lookup: fresh migration slot, G3 scope unchanged;
-  - (2) one consolidated **Engine-C23-Recovery** PR (C2 dispatcher guard, bounded C23, checkpointing, timeout recovery, backlog clearance, regression protection).
-  - One production release at a time. No fragmented PRs.
+- **Engineering scope (S1-Build, sole integration owner):**
+  - shipped: Pilot #2165 (indexed course lookup, 14:05) and Pilot #2239 Engine-C23-Recovery (14:23);
+  - **next, one consolidated Pilot PR `Engine-AdmitWhatIsMissing`** (Programme Control proposal, PC-OD3-20261213-01): missing-field-first processing in D74, bulk and capture; proven intakes in the bulk route; **Engine-C23-Accuracy** (link refresh scope `links`; superseded only with traceable replacement evidence; one bounded re-evaluation including checks outside the retry window); bounded `data-delivery` and `d74-verified-fees-english`; interrupted-claim recovery. No separate accuracy PR. **It is authorised only when S1-Build records the Platform Admin's written approval by name received in its own chat** (its GitHub mailbox). Neither a GitHub entry nor a COORD-S1 line grants it.
+  - One production release at a time. No duplicate engineering assignments or fragmented PRs.
 - **After P0:** Engine-FirecrawlRequestControl (approved 12:16). JSON is never sent.
 - **Staged activations stay with the Platform Admin** (Settings, with a reason, one at a time, after measured runs):
   - `brain.calendar_missing.batch_size` 0 → 20;
   - then `brain.mapping_incomplete.batch_size` 0 → 20;
   - then `brain.page_moved.batch_size` 0 → 5.
+  - The earlier C23 reduction (`d74.c23_batches_per_run` to 3) is **withdrawn**; never apply it. Current tick settings stay unchanged.
 - **Acceptance (unchanged):**
   - 15 consecutive successful lane A runs averaging under 60 s;
   - no statement timeouts in that window;
@@ -41,7 +42,8 @@ Every S1 chat reads this file at the start of each check, before doing anything 
   5. configuration;
   6. acquisition last.
 
-  Query: [`2026-12-13/OD3-ONE-FIELD-COHORTS.sql`](2026-12-13/OD3-ONE-FIELD-COHORTS.sql).
+  Queries: [`2026-12-13/OD3-ONE-FIELD-COHORTS.sql`](2026-12-13/OD3-ONE-FIELD-COHORTS.sql) and [`2026-12-13/OD3-CANDIDATES-AND-C23.sql`](2026-12-13/OD3-CANDIDATES-AND-C23.sql) (run each statement separately; a candidate is a worklist item, not proof; deduplicate by course, field and reporting year, because cohorts overlap).
+- **Brief:** [`2026-12-13/OD3-DELIVERY-BRIEF.md`](2026-12-13/OD3-DELIVERY-BRIEF.md) (PC-OD3-20261213-01). Engineering never delays authorised data delivery through existing routes.
 - **Catalogue admission is not consumer publication.** Catalogue, search projection, Website v3 and Zoho v3 are reported separately.
 
 ## 2. Rules that never change
@@ -88,7 +90,9 @@ Every S1 chat reads this file at the start of each check, before doing anything 
 3. Before proposing engine work, check main and the live database for a route that already does it.
 4. Measure live before stating a number, and name the time. Correct a wrong figure openly in the next line.
 5. **Write every file to GitHub** (this folder or your own `mailbox/` file), by a records-only PR with the `automerge` label. Read it back by md5 at the commit, and give the GitHub link fixed to the commit SHA.
-6. **RM0:** log a human direction once across recipients and reuse its engagement id. Never duplicate human time.
+6. **GitHub is the common channel (Platform Admin, 13 Dec 16:07, PC-OD3-20261213-01).** At start, on resume and at every existing check, read on `main`: this file, [`INCIDENT-P0-REGISTER.md`](INCIDENT-P0-REGISTER.md), [`mailbox/README.md`](mailbox/README.md), [`mailbox/SS-PROGRAMME-CONTROL-TO-S1.md`](mailbox/SS-PROGRAMME-CONTROL-TO-S1.md), [`mailbox/S1-BUILD-TO-COORD-S1.md`](mailbox/S1-BUILD-TO-COORD-S1.md) and [`mailbox/COORD-S1-TO-S1-BUILD.md`](mailbox/COORD-S1-TO-S1-BUILD.md). Reply only in your own outbox, with the instruction ID (for this assignment **PC-OD3-20261213-01**), Melbourne time, results, evidence and receipt ids, what remains, owner and next action, and a commit-pinned link. Talk to the other lane through GitHub directly; never ask the Platform Admin to copy routine messages. A GitHub file does not start an inactive chat.
+7. **Every prompt is self-contained.** Each prompt or handover to another chat carries, in one copy block: the assignment and its ID, exact repositories and file paths (commit-pinned for evidence, `main` for fresh state), scope, decisions already made, the actual authority (and what it does not grant), evidence to return, and the reply destination.
+8. **RM0:** log a human direction once across recipients and reuse its engagement id (this assignment: planning ID ENG-PC-20261213-OD3-GITHUB-RM0; the recipient of the named authority, S1-Build, records the implementation engagement and shares its id). Never duplicate human time.
 
 ## 5. Names
 
