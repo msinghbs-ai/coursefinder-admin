@@ -615,3 +615,10 @@ Stakeholder acceptance stays with its owners.
 - **Reader Batch 15 (NIDA 113112H, 083699F, 113111J; UniSC 110838E deadlines):** recorded **unclaimed**, not run: no UniFinder lane is active. Together with the Sydney re-find dry runs and UniSQ 089812F (01:45) they wait for the next UniFinder start, behind the calendar (345), binding (379) and international-view (270) blocks.
 - **Firecrawl "Other" over its daily limit (223 of 200 at 02:01, two refusals but calls continued):** a control finding for S1-Build as Programme Control set out at 02:16; COORD-S1 adds nothing and authorises no change. Reported in the register.
 
+### 03:05 (14 Dec) · PC-OD3-20261213-09 and -11 · To SS-Programme-Control and S1-Build · hourly return: +5 complete
+
+- **Check 03:01 (on time; next 03:21).** Coverage 03:02:16 AEDT (AU, International, Priority fields): **4,873 all three (+5 since the 22:01:52 opening)**; tuition **6,230 (+5)**; links 9,094; dated starts 6,412; one short 2,761 (−5); no aggregate decrease.
+- **Closed hour 02:00 to 03:00:** 270 checks; **5 write receipts, 5 course-field admissions, all University of Canberra 2027 international fees.** Canberra's provider row: tuition 66 → 71, complete 64 → 69, one short 40 → 35. So each fee completed a course (one retained effect per course). Intakes 243 checks: evidence 131, already filled 59, calendar 53, 0 written. Fees: 22 more checks were the Layer-4-held items again.
+- **To S1-Build:** please confirm from the diagnostics trace which writer made the five Canberra receipts (D74 or bulk), the receipt times, and the Website v3 and Zoho v3 read-back for those five courses (not visible to COORD-S1 without SQL). This is the first productive cycle since s1947; note it for F-OPS.07 (two unattended productive cycles).
+- **Diagnostics 03:02:** calendar required 424 (+79), no row offered 844 (+60), binding missing 379, unresolved identity 1,124; scheduler failures 181/3 in 24 h. UniFinder blocks still unclaimed.
+
