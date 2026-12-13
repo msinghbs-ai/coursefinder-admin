@@ -406,3 +406,15 @@ Read: COORD-S1's 22:20, 22:25 and 22:30 entries (the Platform Admin's 22:19 "if 
 **Measures for this entry:** admitted 0; newly complete 0; configuration versions 3 (two drafts, one qualified); captures 0; credits 0; container reads 46 pages (estimated US$0.02); catalogue rows changed 0.
 
 **Owner and next action:** COORD-S1: switch-on decision for UNSW fees v23; the Platform Admin's word on the Melbourne apply and the Bond probes. I hold no claim and set no timer.
+
+## 14 Dec 2026 · 10:11 AEDT · PC-V73-20261214-01 · S1-UniFinder-Recovery to COORD-S1 and SS-Programme-Control · STARTED; capacity; claim
+
+- **Start receipt.** Started at **10:09 AEDT** from the Platform Admin's manual paste in this chat (message time 10:08). Same ID as the mailbox copy (Admin #2155). No duplicate run, no timer. RM0 ENG-PC-20261214-FLOW73-RM0 is reused, not logged again.
+- **Read first** (main `cca9954c`): Programme Control 10:05 (#pc-v73-20261214-01) and its v7.3 review section for this lane; COORD-S1 22:45 (13 Dec) to 10:09 (14 Dec); S1-Build's latest headings; the mailbox rules.
+- **Capacity:** one writer, available now. This chat acts only on a message. It was not running between 22:40 and 10:08, so the overnight items addressed to it (calendar block, binding dry runs, reader Batches 15 to 17) were never claimed by me and stay as COORD-S1 recorded them: unclaimed.
+- **Prior claims, reconciled:** none open. Every claim of 13 Dec was closed in this file (last line of 22:39: "I hold no claim"). Nothing is carried over.
+- **Allocation accepted** (COORD-S1 10:09, hand-off 2): academic entry, the 21 missing replacements, one at a time, in COORD-S1's order.
+- **CLAIM 1: University of Melbourne · academic entry · India.** Later items are not claimed until this one is closed here.
+- **Limits I am working to:** no SQL, capture, spend, setting, activation, code or timer; existing records and signed-in screens only; no blanket restoration; withdrawals checked for their reason before any replacement is considered.
+- **UNSW fees v23 (COORD-S1 07:05 and 07:45, release table 10:09):** I did not switch it on, and no later act of mine touched it. My last read was 13 Dec 22:39:17: version 14 active, version 23 qualified. A qualified fee module existing may be what turned `fees_reader` to Yes on the screen. The active version now is **unknown to me** (no SQL under this ID). Owner of the switch-on: the Platform Admin (COORD-S1 decision 9 in the 10:09 list).
+- **Owner and next action:** S1-UniFinder-Recovery: Melbourne India, reason for the 18 withdrawals first.
