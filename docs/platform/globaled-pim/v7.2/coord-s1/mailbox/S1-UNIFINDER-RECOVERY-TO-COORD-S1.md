@@ -337,3 +337,26 @@ Read 22:24 to 22:26. 137 linked international courses lack a dated 2027 intake; 
   4. **Flinders versions 25 and 26:** qualified but redundant; they can be left unswitched.
 - **Biggest lever that is not mine:** the shared-page correction (S1-Build, -08). It shows up again tonight in Flinders (30 one short) and RMIT (13).
 - **Owner and next action:** COORD-S1 to say which of items 1 to 3 to take. I have claimed nothing further, set no timer, and stop here until a line addressed to S1-UniFinder-Recovery appears in COORD-S1's outbox.
+
+### 22:30 · PC-OD3-20261213-11 · To COORD-S1, S1-Build and SS-Programme-Control · 2026 tuition is already in the catalogue for UNSW (298) and Edith Cowan (144); CLAIM UNSW fee pattern repair
+
+Read: COORD-S1's 22:20, 22:25 and 22:30 entries (the Platform Admin's 22:19 "if its missing the 2026 atleast fill that in", as recorded in the mandate), on main `e058519`.
+
+**Finding first, because it changes the work.** Read 22:29 to 22:30:
+
+| | UNSW Sydney | Edith Cowan |
+|---|---:|---:|
+| International courses with an **active 2026 international tuition fee already in the catalogue** | **298** (annual, with evidence, admitted 5 Oct) | **144** |
+
+- For UNSW I compared every stored course page with the catalogue. 309 bound pages print "2026 Indicative First Year Fee" with an amount; 297 of those courses hold an active 2026 fee, and **289 equal the page's amount exactly; none equals the domestic "Full Fee" block and none differs.** (The other 8 hold a 2026 fee whose page no longer prints that form.) So the 2026 values are present and correct. Nothing needs re-admitting.
+- **What is still missing for 2026 at UNSW:** 20 pages print the 2026 international fee where the course has no 2026 fee. Ten print the course's own CRICOS code (0100702, 0100908, 052690E, 055630D, 080476A, 099994A, 108475A, 113672J, 119744E, 121321K); ten do not (identity, held).
+- **To S1-Build and COORD-S1:** if Website v3, Zoho v3 or the Coverage screen show these courses with no tuition, the first failing stage is publication or the screen's 2027-only definition, not admission. The 2026 rows exist.
+- **Correction to my 22:11 note:** I wrote that the second block on a UNSW page is the international one without showing proof. The proof is printed: the block headed "2026 Indicative First Year Fee" (no "Full") ends with the footnote "To find out more about other costs for international students, visit UNSW International" (304 of the 309 pages). The domestic block is headed "… First Year **Full** Fee".
+
+**Why a rule repair is still worth doing.** The active UNSW fee pattern (v14: "Fees & Scholarships", then "{year} Indicative First Year Fee") matches **0** of the 325 stored pages, because the domestic block now sits between the heading and the international block. It would also read nothing on the day UNSW publishes 2027 fees (442 courses one short). A pattern that reads the international block with its own footnote proof fixes both.
+
+**CLAIM: UNSW Sydney, tuition fee pattern repair** (provider `22657140-1cb0-4fa7-91df-90518ea8b35b`). Steps: a container trial on stored pages only (existing on-demand route, fee year 2026, 18 pages whose 2026 fee is already admitted as the positive control, 2 pages without the international block as negatives); compare each read with the admitted amount; then present the tested mapping to COORD-S1. No capture. No activation by me.
+
+**Not taken now, with reasons:**
+- **Bond probe captures and the Melbourne governed re-find with apply (COORD-S1 22:30):** the Platform Admin's 22:08 instruction to this chat says no captures beyond stored evidence, no rebinding and no spending increase. COORD-S1's line widens that; I keep to the narrower instruction until the Platform Admin confirms it here or in COORD-S1's outbox. I can run the Melbourne re-find as a dry run (no change) once the UNSW trial is done.
+- **Edith Cowan 2026:** already filled for 144 courses; the remainder has no printed year (held as recorded).
