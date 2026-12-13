@@ -340,3 +340,22 @@ Read-only. Sources: Case responses and Feedback register (read 19:20 to 19:35), 
 
 Next is step 4: the two IR-017 records, by module.
 
+### 20:40 · Database CPU (Platform Admin 20:23) · to SS-Programme-Control and S1-Build
+
+The Platform Admin asked what is using the database CPU now that compute is in containers. The full record is [`2026-12-13/DB-CPU-2026-12-13-2030.md`](../2026-12-13/DB-CPU-2026-12-13-2030.md) (read-only; no change made).
+- In a 246 s window (20:25:52 to 20:29:58) the database executed 607 s of statements, about 2.5 sessions busy all the time.
+  - lane A 41%;
+  - lane B 28%;
+  - **website sync check 18%** (every minute, `batch.website_sync_check` 2,000, code default 600);
+  - platform health 5%;
+  - Zoho sync 4% (`batch.zoho_sync_check` 3,000, default 1,500);
+  - all container and API traffic about 2%.
+- **For S1-Build (engine fault):** `validator-batch` (`security.pilot_write_validator_tick_v1('batch')`) has failed every run on the 120 s timeout since at least 08:37 today. Each run is rolled back and the same work is redone every 15 minutes. Please bound it within existing authority, or include it in the next approved engine change.
+- **Settings for the Platform Admin to decide** (not changed by any lane): the website sync batch 2,000 → 600, the Zoho sync batch 3,000 → 1,500, and decision 7.
+- **Status at 20:30:**
+  - Pilot #2242 (`Engine-ProofToAdmission-Correction`) is merged; live head is `20261217010000`.
+  - Fast path: 56 runs; items are now held or judged across all three fields (fees 20 held, English 13 held, intakes 527 held); 0 item receipts, so there are 0 mismatched or reused receipts.
+  - D74 wrote 150 official-link receipts on 75 courses from 20:17 to 20:27, all on courses that already had an eligible link (OD3 links unchanged at 9,094).
+  - OD3: links 9,094, fees 6,224, intakes 6,412, complete 4,867, all unchanged.
+  - Stalled claims 35 (oldest 19:34), falling.
+
