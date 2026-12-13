@@ -1,0 +1,115 @@
+{
+  "batch": "19",
+  "target_edition": 2027,
+  "review_branch_baseline": "242bca43f0619df2666fbdf85a5036e48a09f582",
+  "pilot_contract": {
+    "commit": "d9a35920ff1466c3ad179665cfe750a2d089dce0",
+    "rule0_blob": "651165885680c13c0042b337d9e115d9319139df",
+    "fields_reader_build": "8932310b5ecc",
+    "english_proofs_v2_definition_md5": "ecc24b969e5624a35db68ccb46c98c9c",
+    "english_batch_v1_definition_md5": "0c0ea778d018b9e3215236dea845739f",
+    "rules_sha_v1_definition_md5": "6f7d91fc951d932c300eb3707b1f946c"
+  },
+  "live_deltas": [],
+  "review_deltas": [],
+  "ready_existing_reader_routes": [
+    {
+      "provider": {
+        "id": "f30cd2cd-01fc-458e-a061-b7aa5faa8a00",
+        "name": "Southern Cross University",
+        "type": "university"
+      },
+      "field": "english",
+      "target_edition": 2027,
+      "edition_basis": "Current exact official course policy; no fee, intake or capture date is used as English applicability evidence.",
+      "reader_build": "8932310b5ecc",
+      "result_settings_sha256": "37c29f34383234c62951f5204edd04c29e4d1bf37219d2161ad29b4b160af98d",
+      "manifest_settings_sha256": "682df5a99a3f64bfcc08661b07ed0918b77a4f71b37b40af6d351d9f07020864",
+      "active_mapping": {
+        "version": 23,
+        "sha256": "2c93369af9cfd4272b4c0b80b91e8db8ab2d044a25651dfc8f8fec950553cfb8"
+      },
+      "active_rules_sha256": "3fbae2623bef0e90f02c72644eb53cb0c761f98a70c3331fda85cb733b4e5ffb",
+      "proof": {
+        "row_supersedes": 5,
+        "field_already_filled_controls": 2,
+        "ielts_block_incomplete_refusals": 60,
+        "current_component_blocks_empty": 5,
+        "candidate_component_blocks_complete": 5,
+        "overall_unchanged": 4,
+        "overall_course_specific_corrections": 1
+      },
+      "candidates": [
+        {
+          "course_id": "c140314c-49cd-4a27-b0af-2a92e4073151",
+          "cricos": "082686G",
+          "registration_id": "3cd3bd66-a240-4f37-a457-d9e40e668dc1",
+          "registration_status": "active",
+          "title": "Master of Social Work (Professional Qualifying)",
+          "job_id": "3f7310c6-39e9-4fef-a2f7-0b501a652da8",
+          "current": {"row_id": "22e536cb-c833-4e23-8ca5-0f554a0d78d9", "overall": 7.0, "components": {}, "evidence_id": "60edd2bc-6939-43c2-b429-ea0097b4feb0", "evidence_sha256": "15b9b04a69b70a824cc029ee4c19d8f9a14136b7054d43179cf2b047c02a3f9c", "audience_signal": null},
+          "candidate": {"overall": 7.0, "components": {"reading": 7.0, "writing": 7.0, "speaking": 7.0, "listening": 7.0}, "evidence_id": "192032a2-ab44-457d-8223-b3170fafc75c", "evidence_sha256": "27a61c9cb41c4af00a8724ba5061b47828daec95703481604ddb34ea2523da78", "url": "https://www.scu.edu.au/study/courses/master-of-social-work-professional-qualifying-1207269/", "international_view": true, "proof_reason": "ROW_SUPERSEDES"}
+        },
+        {
+          "course_id": "cb3cba1b-77bb-481b-94bf-df4a02f9f5aa",
+          "cricos": "108576G",
+          "registration_id": "1b3907f8-6024-49d3-b3a6-f8ca8114bf60",
+          "registration_status": "active",
+          "title": "Master of Naturopathic Medicine",
+          "job_id": "3f7310c6-39e9-4fef-a2f7-0b501a652da8",
+          "current": {"row_id": "b65e05c0-f4a9-4f69-b22f-5d0ce549dbd8", "overall": 7.0, "components": {}, "evidence_id": "5c1a97a2-160b-4d21-83f9-733781f6465c", "evidence_sha256": "313976ac1dc0aea2292cb3ab8c3fe9a200e1a6319115bca718ebfd42d1e61e32", "audience_signal": null},
+          "candidate": {"overall": 7.0, "components": {"reading": 7.0, "writing": 7.0, "speaking": 7.0, "listening": 7.0}, "evidence_id": "63f4bf0c-7328-4b33-a604-7e69e3501aab", "evidence_sha256": "7da2cb3efdbe42a3b4c307de4a714b0ce3dcf280055023e37cab60a5f3949e37", "url": "https://www.scu.edu.au/study/courses/master-of-naturopathic-medicine-1209350/", "international_view": true, "proof_reason": "ROW_SUPERSEDES"}
+        },
+        {
+          "course_id": "24b8a04f-1715-46f0-acf7-9fb9ca36b64f",
+          "cricos": "118520G",
+          "registration_id": "9130e86b-e2bb-44b6-98bb-22dafd046bb6",
+          "registration_status": "active",
+          "title": "Graduate Certificate in Information Technology",
+          "job_id": "17dae05b-6a58-421e-9b1c-8d6bc09fdb39",
+          "current": {"row_id": "ccf119b9-7e0d-4f31-a455-589446158118", "overall": 6.0, "components": {}, "evidence_id": "911164e6-ac60-433b-b188-5b8f1abdaf74", "evidence_sha256": "de082e944d69124b9d74aa6745ba5559737d98dfe03605fbb21c21aecaf1d3bd", "audience_signal": null},
+          "candidate": {"overall": 6.0, "components": {"reading": 5.5, "writing": 5.5, "speaking": 5.5, "listening": 5.5}, "evidence_id": "e7298880-08d9-4b9b-be0b-476d48f37365", "evidence_sha256": "7c800523b009cb64e9b0c6b92f733403df328e5c2b5ffef84962906a4b4945ff", "url": "https://www.scu.edu.au/study/courses/graduate-certificate-in-information-technology-1008550/", "international_view": true, "proof_reason": "ROW_SUPERSEDES"}
+        },
+        {
+          "course_id": "5503c513-b25f-4ccf-b5f3-3b9571a340db",
+          "cricos": "119127H",
+          "registration_id": "6e01ca73-5d5f-4528-a0dd-23b0499d51ee",
+          "registration_status": "active",
+          "title": "Graduate Diploma of Information Technology",
+          "job_id": "3f7310c6-39e9-4fef-a2f7-0b501a652da8",
+          "current": {"row_id": "498d1234-c510-40a4-ba16-2a4ebac2d71f", "overall": 6.0, "components": {}, "evidence_id": "2ef70fb3-ae28-46aa-9f0f-d5c8b2fdde96", "evidence_sha256": "a709b291fe6a958732c10d2832238fc76ca70ce53190eb3cf1383a9731f4e5aa", "audience_signal": null},
+          "candidate": {"overall": 6.0, "components": {"reading": 5.5, "writing": 5.5, "speaking": 5.5, "listening": 5.5}, "evidence_id": "d5df548c-27a7-4717-b5f9-0af01d7ed88e", "evidence_sha256": "d15c9b8e51df6d747a0dba4eb3189dbdccdc570e4c30ab511321e7f1d834c387", "url": "https://www.scu.edu.au/study/courses/graduate-diploma-of-information-technology-1108520/", "international_view": true, "proof_reason": "ROW_SUPERSEDES"}
+        },
+        {
+          "course_id": "abdfb97e-1d39-498a-a0fa-3b7a23761556",
+          "cricos": "120526E",
+          "registration_id": "e16cb965-ddb8-478e-9ae6-9db93cfdc4ce",
+          "registration_status": "active",
+          "title": "Diploma of Health and Human Sciences",
+          "job_id": "3f7310c6-39e9-4fef-a2f7-0b501a652da8",
+          "current": {"row_id": "14c77700-c6b8-4005-9add-6a85387df6fb", "overall": 5.5, "components": {}, "evidence_id": "724256c1-5b55-42de-9aa1-4cfba199f58b", "evidence_sha256": "565d90fecfea0d1a7f71ab2eeb114c34a7f6d7b2cb87de9da7259442a769a53a", "audience_signal": null},
+          "candidate": {"overall": 7.0, "components": {"reading": 7.0, "writing": 7.0, "speaking": 7.0, "listening": 7.0}, "evidence_id": "7d874daf-02b8-4580-8007-2cfdd877fd88", "evidence_sha256": "6befb2f6b98b37398ebd561c66c675bb27ea207da6848587674f28177efa00c1", "url": "https://www.scu.edu.au/study/courses/diploma-of-health-and-human-sciences-2125160/", "international_view": true, "proof_reason": "ROW_SUPERSEDES", "scope": "exact course only"}
+        }
+      ],
+      "guardrails": {
+        "manual_locks": 0,
+        "open_locked_updates": 0,
+        "open_layer4_items": 0,
+        "same_job_english_receipts": 0,
+        "prior_batch_scu_english_routes": 0
+      },
+      "service_contracts": [
+        {"function": "security.d74_english_batch_v1", "arguments": {"p_provider": "f30cd2cd-01fc-458e-a061-b7aa5faa8a00", "p_job": "17dae05b-6a58-421e-9b1c-8d6bc09fdb39", "p_year": 2027, "p_limit": 1}, "invoked": false},
+        {"function": "security.d74_english_batch_v1", "arguments": {"p_provider": "f30cd2cd-01fc-458e-a061-b7aa5faa8a00", "p_job": "3f7310c6-39e9-4fef-a2f7-0b501a652da8", "p_year": 2027, "p_limit": 4}, "invoked": false}
+      ],
+      "activation_lane": "authorised integration lane only",
+      "decision": "READY_EXISTING_READER_ROUTE"
+    }
+  ],
+  "screen": {
+    "newcastle_fees": {"job_id": "eaee988b-8a8f-4f57-b7cd-a5312abf5264", "mapping_version": 51, "mapping_state": "qualified", "target_year_unproved": 89, "row_supersedes": 0, "decision": "NO_DELTA"},
+    "deakin_intakes": {"job_id": "4837c0e0-68e5-4da2-9df0-b1795310b020", "mapping_version": 19, "mapping_state": "active", "field_already_filled": 5, "row_supersedes": 0, "decision": "NO_DELTA"},
+    "csu_intakes": {"job_id": "aa3c693c-9ec9-49fc-bc1c-d958f2d83ee5", "mapping_version": 15, "mapping_state": "qualified", "field_already_filled": 12, "target_year_unproved": 4, "row_supersedes": 0, "decision": "NO_DELTA"}
+  },
+  "new_admissions": 0
+}
