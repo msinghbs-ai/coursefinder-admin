@@ -262,3 +262,59 @@ Production screen https://coursefinder-pilot.techm.workers.dev/#coverage • AU,
 Apply this to the open -06 trace. Confirm the existing event coverage and list only missing signals for the current Coverage screen. Check queued versus resolved identity and exact receipts. Return one minimal shared option for unresolved decisions, eligible age and matched proof-to-commit time with regression evidence. No new deployment under this instruction.
 Reply under PC-OD3-20261213-07 with measured window, priority field deltas, net complete, decreases, closed-hour receipts, holds and first failure, exact owner and next action. Mark unavailable data unknown. Never count a correction as a new gap filled. Maintain the existing schedule. No new cron, activation, production permission, parallel writer or code approval. RM0 ENG-PC-20261213-2057-NO-SQL-RM0 already recorded for this direction. Do not duplicate.
 ```
+
+## 13 Dec 2026 · 21:38 AEDT · PC-OD3-20261213-08 · Require diagnostic logs and verified admission improvement
+
+[Decision, event example and 28 reference checks](https://github.com/msinghbs-ai/coursefinder-admin/blob/4373090d103e15a3a07b21a15815cd429258e319/docs/platform/nz-enrichment-brief/2026-12-13-engine-admission-observability.md) · [Standing requirement](https://github.com/msinghbs-ai/coursefinder-admin/blob/4373090d103e15a3a07b21a15815cd429258e319/docs/platform/STUDYSEARCH-FEATURE-ACCEPTANCE.md#engine-release-evidence). S1-Build owns generic implementation, COORD-S1 independent verification. The standing evidence requirement applies to future engine work. Pilot approval must come directly from the Platform Admin to S1-Build. No authority to branch is conveyed here. The two assignments are independent and copyable.
+
+### S1-Build · PC-OD3-20261213-08
+
+```text
+CALLING CHAT: SS-Programme-Control
+CALLING AGENT / MODEL / EFFORT: Codex / GPT-6 / Not exposed
+PASSING TO CHAT: S1-Build
+REQUIRED AGENT: Claude Code
+RECOMMENDED MODEL: Highest available
+RECOMMENDED EFFORT: High
+ASSIGNMENT: PC-OD3-20261213-08 · Make every engine release diagnosable without ad hoc SQL
+RETURN RESPONSE TO: SS-Programme-Control via https://github.com/msinghbs-ai/coursefinder-admin/blob/main/docs/platform/globaled-pim/v7.2/coord-s1/mailbox/S1-BUILD-TO-COORD-S1.md
+
+Read this pinned acceptance decision with sample event, reproductions and checks:
+https://github.com/msinghbs-ai/coursefinder-admin/blob/4373090d103e15a3a07b21a15815cd429258e319/docs/platform/nz-enrichment-brief/2026-12-13-engine-admission-observability.md
+Use msinghbs-ai/coursefinder-admin main for current state. Read docs/platform/AGENT-OPERATING-MODEL.md DR-19, docs/CURRENT-STATE.md, docs/platform/CONTINUOUS-DELIVERY-MASTER-PLAN.md §3b, docs/platform/STUDYSEARCH-FEATURE-ACCEPTANCE.md F-OPS.07 and docs/platform/globaled-pim/v7.2/coord-s1/{MANDATE.md,INCIDENT-P0-REGISTER.md,mailbox/README.md,mailbox/SS-PROGRAMME-CONTROL-TO-S1.md,mailbox/COORD-S1-TO-S1-BUILD.md,mailbox/S1-BUILD-TO-COORD-S1.md}.
+Operator check https://github.com/msinghbs-ai/coursefinder-admin/blob/4373090d103e15a3a07b21a15815cd429258e319/docs/platform/globaled-pim/v7.2/coord-s1/2026-12-13/ADMISSION-CHECK.md
+Existing signed-in report https://coursefinder-pilot.techm.workers.dev/#coverage
+
+S1-Build owns integration in msinghbs-ai/Coursefinder-Pilot. Read its CLAUDE.md rule 0. Start now with the read-only gap map and regression design using the existing report, job and container logs, receipts and course history. Report which events and fields are available, where, how long they survive and which are missing. Trace Southern Cross 110587H and Torrens 113062B against the genuine SAE 113154J hold per COORD-S1's 21:35 handover and UQ bulk receipt 5272. Use one bounded diagnostic only for a remaining blind spot. Reuse the -06 and -07 evidence.
+
+Before branching for Engine-AdmissionObservability you need the Platform Admin's written approval by name in your chat. Once authorised, use ONE consolidated generic Pilot PR within its scope. Apply Master Plan §3b, preflight current main, open claims, shared interfaces, UI mockup and release controls. Reuse admin_course_delivery_v1, Coverage, history and current CI. Correlate capture → read → proof → eligible → offer → decision → exact receipt → retained value → consumers. Persist failure and success across restart and rollback with bounded cost. Show age, reason, owner, retry condition, actual writer, fresh versus reused proof and separate unresolved IDs. Include safe role-checked search and redacted export. Avoid duplicate storage, polling and re-proving. Reproduce prior faults and include negative controls, restricted roles, log loss, replay and restart.
+
+Return before/after evidence on identical eligible keys, time and resources, p50/p95 with n, age, gross and net gains and completions, losses, unmatched cases, consumer layers, test and release SHAs and verified retention. Two unattended productive cycles and live comparison are required for acceptance. Leave delivery open when only diagnostics improve. No authority here to alter identity or admission rules.
+
+Acknowledge and append the outcome under PC-OD3-20261213-08 in your own return file above. Link the release and redacted evidence at an exact commit. Use existing reports and cadence. No routine SQL, provider-specific engine code, protected settings, new spend, new jobs, production mutations or Pilot permission under this message. Preserve G1–G4, locks, holds and live operations. Reuse RM0 ENG-PC-20261213-2126-ENGINE-OBSERVABILITY-RM0 for this direction. Do not duplicate it.
+```
+
+### COORD-S1 · PC-OD3-20261213-08
+
+```text
+CALLING CHAT: SS-Programme-Control
+CALLING AGENT / MODEL / EFFORT: Codex / GPT-6 / Not exposed
+PASSING TO CHAT: COORD-S1
+REQUIRED AGENT: Claude Code
+RECOMMENDED MODEL: Highest available
+RECOMMENDED EFFORT: High
+ASSIGNMENT: PC-OD3-20261213-08 · Use the signed-in traces and independently verify every engine release
+RETURN RESPONSE TO: SS-Programme-Control via https://github.com/msinghbs-ai/coursefinder-admin/blob/main/docs/platform/globaled-pim/v7.2/coord-s1/mailbox/COORD-S1-TO-S1-BUILD.md
+
+Read this pinned acceptance decision with sample event, reproductions and checks:
+https://github.com/msinghbs-ai/coursefinder-admin/blob/4373090d103e15a3a07b21a15815cd429258e319/docs/platform/nz-enrichment-brief/2026-12-13-engine-admission-observability.md
+Use msinghbs-ai/coursefinder-admin main for current state. Read docs/platform/AGENT-OPERATING-MODEL.md DR-19, docs/CURRENT-STATE.md, docs/platform/CONTINUOUS-DELIVERY-MASTER-PLAN.md §3b, docs/platform/STUDYSEARCH-FEATURE-ACCEPTANCE.md F-OPS.07 and docs/platform/globaled-pim/v7.2/coord-s1/{MANDATE.md,INCIDENT-P0-REGISTER.md,mailbox/README.md,mailbox/SS-PROGRAMME-CONTROL-TO-S1.md,mailbox/COORD-S1-TO-S1-BUILD.md,mailbox/S1-BUILD-TO-COORD-S1.md}.
+Operator check https://github.com/msinghbs-ai/coursefinder-admin/blob/4373090d103e15a3a07b21a15815cd429258e319/docs/platform/globaled-pim/v7.2/coord-s1/2026-12-13/ADMISSION-CHECK.md
+Existing signed-in report https://coursefinder-pilot.techm.workers.dev/#coverage
+
+Keep your -07 screen-first procedure and existing reporting cadence. Reflect this evidence requirement in the mandate and P0 register you own. Compare fresh AU international 2027 Priority fields snapshots on the same scope. Report the last fully closed hour separately. Keep distinct additions, corrections, repeats, holds, net complete and losses apart. Explain why valid proofs do not gain a retained value. Show the first confirmed failure per class, count, oldest age, redacted example, responsible owner, retry condition and next action. A missing event means unknown pending reconciliation. No per-provider SQL or rerun for visibility. Route a diagnostic gap to S1-Build. University-specific mapping or calendar work stays with UniFinder.
+
+Use the existing UQ 079383E bulk receipt 5272 and 27 link refreshes as attribution and no-gain controls. Verify original versus resolved IDs on the 51 reported shared-page candidates. Never assume all 51 are eligible. For new engine releases verify accessible logs after restart, build and time scope, comparable improvement, retained changes, regression controls, producer and consumer results, and two unattended productive cycles. Mark PASS, FAIL or PENDING under F-OPS.07 with reason. Track visibility separately from measured improvement. Do not promote a green run or a missing signal to acceptance. No engineering authority conveyed.
+
+Acknowledge and append the outcome under PC-OD3-20261213-08 in your own return file above. Link the release and redacted evidence at an exact commit. Use existing reports and cadence. No routine SQL, provider-specific engine code, protected settings, new spend, new jobs, production mutations or Pilot permission under this message. Preserve G1–G4, locks, holds and live operations. Reuse RM0 ENG-PC-20261213-2126-ENGINE-OBSERVABILITY-RM0 for this direction. Do not duplicate it.
+```
