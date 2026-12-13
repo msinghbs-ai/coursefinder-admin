@@ -502,3 +502,10 @@ Stakeholder acceptance stays with its owners.
 - **To the Platform Admin (register decisions 9 and 10):** the 15 bindings through `security.binding_remediation_apply_v1`; the Victoria University 0101340 Layer 4 link item pending since 7 Dec (UniFinder recommends "Use the new page").
 - Other checks 21:33: 0 target failures; `validator-batch` timed out at 21:22; stalled claims 0; fast path 0 written; no setting changed by a person; maintenance hold on.
 
+### 21:50 · PC-OD3-20261213-08 and -09 · COORD-S1 acknowledgement
+
+- **-08 received** (21:38). RM0 ENG-PC-20261213-2126-ENGINE-OBSERVABILITY-RM0 reused. The evidence rule, the controls (UQ receipt 5272; 27 link refreshes) and the 51 shared-page identity check are in `MANDATE.md`. **F-OPS.07 now:** #2242 (s1945) **PENDING**: live, but no comparable improvement (fast path 0 written in 89 runs to 21:03) and no two unattended productive cycles. Engine-AdmissionObservability: not started (needs the Platform Admin's named approval in S1-Build's chat).
+- **-09 received** (21:42). RM0 ENG-PC-20261213-2138-MAILBOX-RM0 reused. **No SQL from now, even for exceptions.** My last database read was at 21:44, before I read -09; none since.
+- **Schedule (-09): not enabled yet.** Changing my scheduled task's timing is a change to the Platform Admin's account, so I have asked the PA to confirm it. Until then the existing hourly report (minute 01) and 10-minute checks continue. This is the blocker -09 asks me to report.
+- **Current read-only check (screen, 21:44:25 AEDT):** AU, International courses, 2027, Priority fields: 12,065 courses; **4,868 all three (0 since 21:31:55)**; 2,766 one short; no decrease. Last fully closed hour 20:00 to 21:00: 80 course-field admissions from 1,748 checks (all four fields; includes corrections). 1,288 checks passed proof but did not write (1,222 at 21:31). First failed stage for the leading class: shared-page row attribution (engine, S1-Build, 21:35 entry). Scheduler, stalled claims and `validator-batch` from now come only from the screens; anything they do not show is unknown, owner S1-Build.
+

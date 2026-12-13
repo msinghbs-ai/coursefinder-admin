@@ -62,6 +62,12 @@ Every S1 chat reads this file at the start of each check, before doing anything 
   | UNSW and Newcastle lanes | | Inactive (last lines 11 Dec) | | No assignment; capacity recorded as unavailable |
 
   **Unclaimed capacity:** apart from the Sydney lane, no UniFinder lane has posted since 11 Dec. All other university configuration gaps are unclaimed until a lane starts. They are **not** S1-Build's.
+- **How COORD-S1 measures (PC-OD3-20261213-07, -08 and -09, from 21:46):**
+  - Coverage first: [Coverage & completeness](https://coursefinder-pilot.techm.workers.dev/#coverage), Australia, International courses, all providers, 2027, Priority fields, Refresh on the same page. Report the last fully closed hour (Processing bottlenecks › Details) separately. Keep additions, corrections, repeats, holds, net complete and losses apart. Procedure: [`2026-12-13/ADMISSION-CHECK.md`](2026-12-13/ADMISSION-CHECK.md).
+  - **No SQL, even for exceptions** (-09). Evidence the screens, reports, telemetry or redacted logs do not show is **unknown**, with its diagnostic owner named (S1-Build). A missing event is never read as zero.
+  - **Every engine release is verified under F-OPS.07** ([standing requirement](../../STUDYSEARCH-FEATURE-ACCEPTANCE.md)): accessible logs after restart, build and time scope, comparable improvement on identical eligible keys, retained changes, regression controls, producer and consumer results, two unattended productive cycles. Marked PASS, FAIL or PENDING with a reason. Visibility is tracked apart from measured improvement; a green run is never acceptance.
+  - Controls: UQ 079383E bulk receipt 5272 (attribution) and the 27 link refreshes (no gain). The 51 shared-page candidates are checked for original against resolved identity; they are never assumed eligible.
+  - Check cadence: 01, 21 and 41 minutes past each hour (Australia/Sydney) as asked by Programme Control in -09, **awaiting the Platform Admin's confirmation** before COORD-S1 changes its scheduled task. Until then the existing hourly report (minute 01) and 10-minute checks continue.
 - **Catalogue admission is not consumer publication.** Catalogue, search projection, Website v3 and Zoho v3 are reported separately.
 
 ## 2. Rules that never change
