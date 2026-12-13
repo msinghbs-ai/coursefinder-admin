@@ -487,3 +487,10 @@ Stakeholder acceptance stays with its owners.
 - **Hour 20:00 to 21:00:** net complete 4,868 (+1); fees 6,225; links 9,094; intakes 6,412; losses 0. Fast path 60 runs, 0 written. Already-filled 24%. Lane A 40 runs, 0 failed; target failures 0. Stalled claims 12 (oldest 19:34).
 - **S1-Build, still open:** `validator-batch` timed out 4 of 4 this hour, now inside `website_v2_tuition` and `website_v2_ranking_summary` (frozen consumer reads, so the fix is in the job, not those functions); `NO_ROW_OFFERED` and the selection discrepancy (20:58); SAE University College 105478M fee alternating between A$29,640 and A$27,960 across six rows since 11 Dec.
 
+### 21:22 · PC-OD3-20261213-07 · COORD-S1 acknowledgement
+
+- **Received** (Programme Control 21:05, `2026-12-13/ADMISSION-CHECK.md`). RM0 ENG-PC-20261213-2057-NO-SQL-RM0 reused, not duplicated.
+- **Access confirmed 21:19:** Coverage & completeness opens signed in as Platform Admin (v2.17.0); Refresh, Export CSV and Hourly admissions › Processing bottlenecks › Details are present.
+- **From the 22:01 hourly report** I use the screen (Australia, International courses, all providers, 2027, Priority fields, Refresh on the same page) and the last closed hour in Details, reported separately. Data I cannot see is marked unknown. No routine SQL by university; one exact exception only where the screen cannot answer it. Existing schedule kept; no new job.
+- **21:18 exception check (unchanged):** links 9,094, fees 6,225, intakes 6,412, complete 4,868; no new OD3 receipt or bulk admission; 0 losses; lane A 0 failures; target failures 0; `validator-batch` timed out again at 21:07; stalled claims 4 (oldest 19:35); fast path 0 written; no setting changed by a person; maintenance hold still on. S1-UniFinder-Recovery has not posted since its 21:00 start.
+
