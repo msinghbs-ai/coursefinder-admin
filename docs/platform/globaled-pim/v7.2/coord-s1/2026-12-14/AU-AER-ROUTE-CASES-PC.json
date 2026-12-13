@@ -1,0 +1,722 @@
+{
+  "purpose": "Synthetic display and counting tests only. No provider data or eligibility decisions. Apply each change over base. Country is the scope after explicit applicability is established. The common rule is the documented Graduate Diploma case only. Course audience and edition are resolved eligibility inputs. Unknown never supplies coverage.",
+  "base": {
+    "available": true,
+    "offering": "open",
+    "identity": "exact",
+    "version": "current",
+    "state": "active",
+    "conflict": false,
+    "audience": "international",
+    "edition": 2027,
+    "level": "undergraduate",
+    "target": "undergraduate",
+    "campus": true,
+    "requirement": "grade",
+    "completeProof": true,
+    "kind": "national",
+    "source": "central",
+    "country": "IN",
+    "selected": "IN",
+    "qualification": "CBSE AISSCE",
+    "requested": "CBSE AISSCE",
+    "applies": "yes"
+  },
+  "tests": [
+    {
+      "name": "India, exact board with minimum",
+      "change": {},
+      "expected": "national_route"
+    },
+    {
+      "name": "India, CISCE ISC not CBSE",
+      "change": {
+        "requested": "CISCE ISC"
+      },
+      "expected": "other_route"
+    },
+    {
+      "name": "India, State Board not CBSE",
+      "change": {
+        "requested": "State Board"
+      },
+      "expected": "other_route"
+    },
+    {
+      "name": "Nepal, NEB with dated scale",
+      "change": {
+        "country": "NP",
+        "selected": "NP",
+        "qualification": "NEB",
+        "requested": "NEB"
+      },
+      "expected": "national_route"
+    },
+    {
+      "name": "Nepal, legacy HSEC not NEB",
+      "change": {
+        "country": "NP",
+        "selected": "NP",
+        "qualification": "pre-2018 HSEC",
+        "requested": "NEB"
+      },
+      "expected": "other_route"
+    },
+    {
+      "name": "Nepal, active undergraduate cannot fill Diploma",
+      "change": {
+        "country": "NP",
+        "selected": "NP",
+        "qualification": "NEB",
+        "requested": "NEB",
+        "target": "diploma"
+      },
+      "expected": "scope_hold"
+    },
+    {
+      "name": "Nepal, withdrawn Diploma",
+      "change": {
+        "country": "NP",
+        "selected": "NP",
+        "qualification": "NEB",
+        "requested": "NEB",
+        "state": "withdrawn",
+        "level": "diploma",
+        "target": "diploma"
+      },
+      "expected": "no_active_proof"
+    },
+    {
+      "name": "Nepal, awaiting Layer 4",
+      "change": {
+        "country": "NP",
+        "selected": "NP",
+        "qualification": "NEB",
+        "requested": "NEB",
+        "state": "proposed"
+      },
+      "expected": "review"
+    },
+    {
+      "name": "IB in NP",
+      "change": {
+        "kind": "global",
+        "country": "NP",
+        "selected": "NP",
+        "requested": "IB",
+        "qualification": "IB"
+      },
+      "expected": "global_route"
+    },
+    {
+      "name": "Cambridge A Level in IN",
+      "change": {
+        "kind": "global",
+        "country": "IN",
+        "selected": "IN",
+        "requested": "Cambridge A Level",
+        "qualification": "Cambridge A Level"
+      },
+      "expected": "global_route"
+    },
+    {
+      "name": "Pearson International A Level in NP",
+      "change": {
+        "kind": "global",
+        "country": "NP",
+        "selected": "NP",
+        "requested": "Pearson International A Level",
+        "qualification": "Pearson International A Level"
+      },
+      "expected": "global_route"
+    },
+    {
+      "name": "AP in IN",
+      "change": {
+        "kind": "global",
+        "country": "IN",
+        "selected": "IN",
+        "requested": "AP",
+        "qualification": "AP"
+      },
+      "expected": "global_route"
+    },
+    {
+      "name": "IB in Nepal, no",
+      "change": {
+        "kind": "global",
+        "country": "NP",
+        "selected": "NP",
+        "requested": "IB",
+        "qualification": "IB",
+        "applies": "no"
+      },
+      "expected": "applicability_unproved"
+    },
+    {
+      "name": "IB in Nepal, listed",
+      "change": {
+        "kind": "global",
+        "country": "NP",
+        "selected": "NP",
+        "requested": "IB",
+        "qualification": "IB",
+        "applies": "listed"
+      },
+      "expected": "applicability_unproved"
+    },
+    {
+      "name": "IB in Nepal, unconfirmed",
+      "change": {
+        "kind": "global",
+        "country": "NP",
+        "selected": "NP",
+        "requested": "IB",
+        "qualification": "IB",
+        "applies": "unconfirmed"
+      },
+      "expected": "applicability_unproved"
+    },
+    {
+      "name": "IB cannot fill NEB",
+      "change": {
+        "kind": "global",
+        "country": "NP",
+        "selected": "NP",
+        "requested": "NEB",
+        "qualification": "IB"
+      },
+      "expected": "other_route"
+    },
+    {
+      "name": "IB restricted to India",
+      "change": {
+        "kind": "global",
+        "country": "IN",
+        "selected": "NP",
+        "requested": "IB",
+        "qualification": "IB"
+      },
+      "expected": "other_route"
+    },
+    {
+      "name": "Graduate Diploma, common rule in India",
+      "change": {
+        "level": "graduate_diploma",
+        "target": "graduate_diploma",
+        "source": "course",
+        "kind": "common",
+        "allCountries": true,
+        "requirement": "qualification"
+      },
+      "expected": "common_rule"
+    },
+    {
+      "name": "Graduate Diploma, common rule in Nepal",
+      "change": {
+        "country": "NP",
+        "selected": "NP",
+        "qualification": "NEB",
+        "requested": "NEB",
+        "level": "graduate_diploma",
+        "target": "graduate_diploma",
+        "source": "course",
+        "kind": "common",
+        "allCountries": true,
+        "requirement": "qualification"
+      },
+      "expected": "common_rule"
+    },
+    {
+      "name": "Graduate Diploma, general lead-in",
+      "change": {
+        "level": "graduate_diploma",
+        "target": "graduate_diploma",
+        "source": "course",
+        "kind": "common",
+        "allCountries": true,
+        "requirement": "intro"
+      },
+      "expected": "insufficient_evidence"
+    },
+    {
+      "name": "Graduate Diploma, no common scope",
+      "change": {
+        "level": "graduate_diploma",
+        "target": "graduate_diploma",
+        "source": "course",
+        "kind": "common",
+        "allCountries": false,
+        "requirement": "qualification"
+      },
+      "expected": "common_unproved"
+    },
+    {
+      "name": "Explicit course prerequisite overrides unresolved central result",
+      "change": {
+        "conflict": true
+      },
+      "expected": "resolve_conflict"
+    },
+    {
+      "name": "work_only",
+      "change": {
+        "requirement": "work_only"
+      },
+      "expected": "insufficient_evidence"
+    },
+    {
+      "name": "english_only",
+      "change": {
+        "requirement": "english_only"
+      },
+      "expected": "insufficient_evidence"
+    },
+    {
+      "name": "indicative_rank",
+      "change": {
+        "requirement": "indicative_rank"
+      },
+      "expected": "insufficient_evidence"
+    },
+    {
+      "name": "fee_list",
+      "change": {
+        "requirement": "fee_list"
+      },
+      "expected": "insufficient_evidence"
+    },
+    {
+      "name": "Minimum without required subject, scale or evidence",
+      "change": {
+        "completeProof": false
+      },
+      "expected": "insufficient_evidence"
+    },
+    {
+      "name": "Explicitly unavailable pathway, keep course",
+      "change": {
+        "requirement": "pathway_unavailable"
+      },
+      "expected": "route_unavailable"
+    },
+    {
+      "name": "No printed minimum, never invent a number",
+      "change": {
+        "requirement": "no_published_minimum"
+      },
+      "expected": "documented_only"
+    },
+    {
+      "name": "Domestic only",
+      "change": {
+        "audience": "domestic"
+      },
+      "expected": "scope_hold"
+    },
+    {
+      "name": "Wrong year",
+      "change": {
+        "edition": 2026
+      },
+      "expected": "scope_hold"
+    },
+    {
+      "name": "No level established",
+      "change": {
+        "level": null
+      },
+      "expected": "scope_hold"
+    },
+    {
+      "name": "Campus differs",
+      "change": {
+        "campus": false
+      },
+      "expected": "scope_hold"
+    },
+    {
+      "name": "Sibling registration",
+      "change": {
+        "identity": "sibling"
+      },
+      "expected": "identity_hold"
+    },
+    {
+      "name": "Ambiguous course",
+      "change": {
+        "identity": "unresolved"
+      },
+      "expected": "identity_hold"
+    },
+    {
+      "name": "Replaced binding",
+      "change": {
+        "version": "stale"
+      },
+      "expected": "identity_hold"
+    },
+    {
+      "name": "Restricted or incomplete refresh",
+      "change": {
+        "available": false
+      },
+      "expected": "unknown"
+    },
+    {
+      "name": "Provider signal alone",
+      "change": {
+        "state": "signal"
+      },
+      "expected": "no_active_proof"
+    },
+    {
+      "name": "Superseded requirement",
+      "change": {
+        "state": "superseded"
+      },
+      "expected": "no_active_proof"
+    },
+    {
+      "name": "Approved course exclusion",
+      "change": {
+        "offering": "excluded"
+      },
+      "expected": "out_of_scope"
+    },
+    {
+      "name": "Flag without decision",
+      "change": {
+        "offering": "pending"
+      },
+      "expected": "retain_for_review"
+    }
+  ],
+  "cohorts": [
+    [
+      "Bachelor of Nursing",
+      "Bachelor",
+      [
+        "Nursing"
+      ]
+    ],
+    [
+      "Diploma of Nursing",
+      "Diploma",
+      [
+        "Nursing",
+        "Diploma"
+      ]
+    ],
+    [
+      "Graduate Diploma of Professional Accounting",
+      "Graduate Diploma",
+      [
+        "Diploma",
+        "Accounting"
+      ]
+    ],
+    [
+      "Master of Professional Accounting",
+      "Master",
+      [
+        "Accounting"
+      ]
+    ],
+    [
+      "Bachelor of Accountancy",
+      "Bachelor",
+      [
+        "Accounting"
+      ]
+    ],
+    [
+      "Advanced Diploma of Business",
+      "Advanced Diploma",
+      [
+        "Diploma"
+      ]
+    ],
+    [
+      "Business",
+      "Diploma",
+      [
+        "Diploma"
+      ]
+    ],
+    [
+      "Graduate Certificate of Business",
+      "Graduate Certificate",
+      []
+    ],
+    [
+      "Account Management",
+      "Certificate",
+      []
+    ]
+  ],
+  "transition_key": [
+    "provider",
+    "registration",
+    "campus",
+    "year",
+    "audience",
+    "education_country",
+    "qualification",
+    "level",
+    "state"
+  ],
+  "transitions": [
+    [
+      "One route gone, country still present",
+      [
+        [
+          "P",
+          "C",
+          "Sydney",
+          2027,
+          "international",
+          "NP",
+          "NEB",
+          "diploma",
+          "active"
+        ],
+        [
+          "P",
+          "C",
+          "Sydney",
+          2027,
+          "international",
+          "NP",
+          "NEB",
+          "undergraduate",
+          "active"
+        ]
+      ],
+      [
+        [
+          "P",
+          "C",
+          "Sydney",
+          2027,
+          "international",
+          "NP",
+          "NEB",
+          "undergraduate",
+          "active"
+        ]
+      ],
+      [
+        1,
+        0,
+        -1
+      ]
+    ],
+    [
+      "Different replacement, flat total",
+      [
+        [
+          "P",
+          "C",
+          "Sydney",
+          2027,
+          "international",
+          "NP",
+          "NEB",
+          "diploma",
+          "active"
+        ]
+      ],
+      [
+        [
+          "P",
+          "C",
+          "Sydney",
+          2027,
+          "international",
+          "NP",
+          "IB",
+          "diploma",
+          "active"
+        ]
+      ],
+      [
+        1,
+        1,
+        0
+      ]
+    ],
+    [
+      "Pending replacement only",
+      [
+        [
+          "P",
+          "C",
+          "Sydney",
+          2027,
+          "international",
+          "NP",
+          "NEB",
+          "diploma",
+          "active"
+        ]
+      ],
+      [
+        [
+          "P",
+          "C",
+          "Sydney",
+          2027,
+          "international",
+          "NP",
+          "NEB",
+          "diploma",
+          "proposed"
+        ]
+      ],
+      [
+        1,
+        0,
+        -1
+      ]
+    ],
+    [
+      "Unchanged duplicate",
+      [
+        [
+          "P",
+          "C",
+          "Sydney",
+          2027,
+          "international",
+          "NP",
+          "NEB",
+          "diploma",
+          "active"
+        ]
+      ],
+      [
+        [
+          "P",
+          "C",
+          "Sydney",
+          2027,
+          "international",
+          "NP",
+          "NEB",
+          "diploma",
+          "active"
+        ],
+        [
+          "P",
+          "C",
+          "Sydney",
+          2027,
+          "international",
+          "NP",
+          "NEB",
+          "diploma",
+          "active"
+        ]
+      ],
+      [
+        0,
+        0,
+        0
+      ]
+    ],
+    [
+      "Recovery of same route",
+      [
+        [
+          "P",
+          "C",
+          "Sydney",
+          2027,
+          "international",
+          "NP",
+          "NEB",
+          "undergraduate",
+          "active"
+        ]
+      ],
+      [
+        [
+          "P",
+          "C",
+          "Sydney",
+          2027,
+          "international",
+          "NP",
+          "NEB",
+          "undergraduate",
+          "active"
+        ],
+        [
+          "P",
+          "C",
+          "Sydney",
+          2027,
+          "international",
+          "NP",
+          "NEB",
+          "diploma",
+          "active"
+        ]
+      ],
+      [
+        0,
+        1,
+        1
+      ]
+    ],
+    [
+      "Incomplete comparison",
+      [
+        [
+          "P",
+          "C",
+          "Sydney",
+          2027,
+          "international",
+          "NP",
+          "NEB",
+          "undergraduate",
+          "active"
+        ]
+      ],
+      null,
+      null
+    ]
+  ],
+  "held_controls": {
+    "authority": "Retained Admin metadata only. These are review controls, never synthetic eligibility results or permissions. Preserve recorded hashes. No source access or new values.",
+    "source": "https://github.com/msinghbs-ai/coursefinder-admin/blob/800fdea041d10a1e77c5ea42fece2818893005d4/docs/platform/globaled-pim/v7.2/coord-s1/2026-12-13/AU-READER-INTEGRATION.json",
+    "reader_notes": "https://github.com/msinghbs-ai/coursefinder-admin/blob/800fdea041d10a1e77c5ea42fece2818893005d4/docs/platform/globaled-pim/v7.2/coord-s1/2026-12-13/AU-READER-HANDOVER.md",
+    "heading_test": {
+      "registration": "085622M",
+      "provider": "Federation University Australia",
+      "audience": "international",
+      "target_edition": 2027,
+      "proof_of_edition": "unknown",
+      "mapping": 25,
+      "evidence_id": "47d44605-21f6-47c7-8709-b8a6051dbee4",
+      "sha256": "13250700b0a4a4318488238d642cf5f4d3c62e721ff145b8bbf2774b0480951f",
+      "expected": "Hold. Resolve EQ4 versus DEQ4, prove audience and Alternative pathways scope. Three general alternatives are not an international course exemption."
+    },
+    "sibling_test": {
+      "registration": "0101340",
+      "provider": "Victoria University",
+      "audience": "international",
+      "target_edition": 2027,
+      "proof_of_edition": "unknown",
+      "mapping": 26,
+      "evidence_id": "ed8de0c1-2c61-456e-a6c3-bad010e015f9",
+      "sha256": "a7a4a139e5565c7378273d5b256763d11fb68fc93e73792fa9b7c7b0b722e417",
+      "expected": "Hold. Bound Sydney copy names 113431D, never transfer to 0101340."
+    },
+    "india_header_controls": "https://github.com/msinghbs-ai/coursefinder-admin/blob/800fdea041d10a1e77c5ea42fece2818893005d4/docs/platform/globaled-pim/v7.2/coord-s1/2026-12-14/AU-AER-COUNTRY-CONTROLS-PC.json",
+    "historical_accounting": "https://github.com/msinghbs-ai/coursefinder-admin/blob/4c44374f753e898f06dfa96710a5c4fa4f20143f/docs/platform/globaled-pim/v7.2/telemetry/ac672bf2-086b-4d9f-8aa6-6f3057f58a51.json",
+    "historical_nursing": "https://github.com/msinghbs-ai/coursefinder-admin/blob/4c44374f753e898f06dfa96710a5c4fa4f20143f/docs/platform/globaled-pim/v7.2/telemetry/fd815678-46ec-49f1-bcc4-ac9b5880d76c.json"
+  }
+}
