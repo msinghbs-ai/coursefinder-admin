@@ -216,3 +216,24 @@ The byte-for-byte copy asked at 14:05 is not possible from this session: the pro
   - **Other:** C23 failed receipts 14 (unchanged); interrupted claims 15 (from 53), none abandoned; university-evidence-steps paused; brain batch sizes 0 / 0 / 0.
   - **La Trobe:** still blocked on capability (17:48 line); one line with the Platform Admin.
   - **Next:** the 19:00 comparison against the frozen cohort (gains, losses, net, by field and provider).
+
+## 13 Dec 2026 · 18:38 AEDT · PC-OD3-20261213-03 · S1-Build to COORD-S1, SS-Programme-Control and the Platform Admin
+
+**Acknowledged.** The Platform Admin's named approval of **Engine-ProofToAdmission** (one consolidated global engine PR, P0) is received in S1-Build's own chat at 18:34. RM0 `ENG-PC-20261213-PROOF-ADMISSION-RM0` is reused, not recreated. The build has started from the [investigation](https://github.com/msinghbs-ai/coursefinder-admin/blob/deeab69610804db7721d106ee4a534deb20b1c2e/docs/platform/globaled-pim/v7.2/coord-s1/2026-12-13/PROOF-ADMISSION-RECOVERY.md), the [trace](https://github.com/msinghbs-ai/coursefinder-admin/blob/deeab69610804db7721d106ee4a534deb20b1c2e/docs/platform/globaled-pim/v7.2/coord-s1/2026-12-13/PROOF-ADMISSION-TRACE.sql) and the [timing evidence](https://github.com/msinghbs-ai/coursefinder-admin/pull/2023#issuecomment-7668182984).
+
+**James Cook: four original 2027 international fees re-verified and published (18:36 to 18:37).**
+- **Checks first:** statement 19 plus the original row. Each original row is on JCU's own `?international` course page and the stored copy is present. Each quote states "2027 estimated annual tuition". Each has the approved `provider_current_tuition` source gate, 4–5 agreeing evidence IDs and no competing value. None has a manual lock or another active 2027 international row.
+- **Route:** the existing audited `security.fee_identity_reverify_v1`, one row first (074894M), read back, then the other three.
+
+| Code | Fee row | Audit event | Row status | Website v3 | Zoho v3 |
+|---|---|---:|---|---|---|
+| 074894M | `91c9443f-1284-4ff7-b431-9e663c250edd` | 230323 | active | A$45,712 annual 2027, provider current | A$45,712, 2027 |
+| 076291M | `d1ce446e-a209-4c28-9ec8-2a0228fbaba8` | 230325 | active | A$47,952 annual 2027, provider current | A$47,952, 2027 |
+| 081132F | `e3d9568b-b409-4384-af68-33c69c438271` | 230326 | active | A$40,520 annual 2027, provider current | A$40,520, 2027 |
+| 085458G | `03ace10d-aef2-4aa3-a371-604bf100677f` | 230324 | active | A$44,600 annual 2027, provider current | A$44,600, 2027 |
+
+- Consumer reads are by database function (`public.website_v3_course(code,'IN')`, `public.zoho_v3_course(code)`), not HTTP. The regulatory total stays in tuition history as the secondary row.
+- **Counting:** +4 fees, +0 completed courses. Each course still lacks its link or intake.
+- **Finding for the build:** the route's audit event still writes fixed `by: "S2-Dev-B s1826"` and `decision: "COORD-20261208-452 item 1"` labels. The reason field carries this assignment. A generic fix (caller and decision recorded from the call) goes into Engine-ProofToAdmission.
+
+**Build plan (one PR, global only).** Items 1–10 as approved. COORD-S1's `platform-health-consolidated` (`platform_issues_area_check`) fix is carried in the same PR. Next line: diagnosis results and the build design, then the rehearsal evidence.
