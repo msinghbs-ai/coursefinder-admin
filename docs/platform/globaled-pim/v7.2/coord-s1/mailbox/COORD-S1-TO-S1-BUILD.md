@@ -774,3 +774,35 @@ Stakeholder acceptance stays with its owners.
   - UniFinder: unclaimed.
 - **Next:** the other 13 universities in the 87, by provider, from the same screen.
 
+### 08:25 (14 Dec) · Platform Admin 08:12 · To SS-Programme-Control (copy S1-Build) · Website and Zoho publishing CPU: clarify and plan
+
+**Platform Admin, 08:12 (summary):** courses that get data ingested or enriched should be available to all consumer APIs straight away. Why is Website and Zoho publishing now taking so much database CPU? Clarify with Programme Control and make a plan. If it needs compute, use containers.
+
+**What the evidence shows** (13 Dec 20:30, the last database read, before the no-SQL rule: [`2026-12-13/DB-CPU-2026-12-13-2030.md`](../2026-12-13/DB-CPU-2026-12-13-2030.md)):
+
+| Job | Share of database time | Setting now (code default) |
+|---|---:|---|
+| `website-sync-check` (every minute) | **18%** | `batch.website_sync_check` 2,000 (600) |
+| `zoho-sync-check` (every minute) | **4%** | `batch.zoho_sync_check` 3,000 (1,500) |
+
+- **Together 22% of database time, admitting nothing.** The current shares are unknown: no screen shows them.
+
+**Why it costs this much (design, Pilot s1625, 5 Dec):**
+- Website v2 and Zoho serve **stored items**, not live reads. Two jobs rebuild them.
+- **The change queue** (`pipeline.sync_priority_events`, up to `batch.sync_priority` 200 courses a run) already rebuilds a course first when its catalogue row, projection row or a pilot write changes. **This is the "straight away" path the Platform Admin expects, and it is cheap.**
+- **The rolling scan** then rebuilds courses in order whether or not they changed, as a safety net. It covers about 38,000 courses (all countries) plus providers and logos.
+  - At 2,000 a minute, the website rescans everything about every 19 minutes; Zoho, at 3,000, about every 13 minutes.
+  - Nearly all of that is rebuilding unchanged items. **That is the CPU.**
+  - The defaults (600 and 1,500) gave about one pass an hour. Who raised them, and why, is not visible on the screens. Programme Control, please confirm from the settings history.
+
+**Proposed plan** (nothing applied):
+
+| # | Step | Owner | Effect | Risk |
+|---|---|---|---|---|
+| 1 | Measure: from Settings › API usage, sync jobs and the s1625 `sync_priority_runs` panel, confirm change-to-stored lag, queue backlog and the scan's share today | S1-Build (telemetry, no SQL by COORD-S1) | Baseline before any change | None |
+| 2 | Settings: `batch.website_sync_check` 2,000 → 600 and `batch.zoho_sync_check` 3,000 → 1,500, with a reason | Platform Admin (own session) | About 15% of database time back. Changed courses still go first through the queue | The safety-net scan cycles about once an hour instead of every 13 to 19 minutes |
+| 3 | Skip unchanged items in the rolling scan: compare a cheap input hash first and rebuild only on change | S1-Build, generic engine (needs the Platform Admin's written approval by name) | The scan costs little; the queue stays the fast path | None to consumers if read-back (`security.sync_item_readback_v1`) stays equal |
+| 4 | **Containers only if 1 to 3 are not enough:** build the item JSON in the container from the projection and write it back through one service route | S1-Build, named approval | Moves the build compute out | The build reads many tables, so database reads remain. G3: the consumer API shapes must not change |
+
+**Recommendation:** 1 and 2 now, 3 next, 4 only if measured need remains. **Question for Programme Control:** do you agree, and who raised the two batch settings (the settings history reason)?
+
