@@ -1,0 +1,77 @@
+{
+  "batch": "09",
+  "target_edition": 2027,
+  "review_branch_baseline": "4d11634de50aaba6e66a1c8af6a3813faf2889f3",
+  "pilot_contract": {
+    "commit": "693866f3c75385a9bf460190443efef0c2e357dd",
+    "path": "supabase/migrations/20261213249000_cf247_s1818_provider_course_codes.sql",
+    "blob_sha": "46041fcf2e9f7e4d53ed229ec6afc3a308817987",
+    "mapping_course_code_pattern_v1_definition_md5": "ad7951af9de6a96583c285664cba4a10",
+    "provider_course_codes_refresh_v1_definition_md5": "6f3459123299b850e1d216fad34e005e"
+  },
+  "live_deltas": [],
+  "review_deltas": [
+    {
+      "kind": "provider_reader_rule",
+      "provider": {
+        "id": "0a42da16-8df1-4439-a929-4dfdd04b6d83",
+        "name": "Flinders University",
+        "registration": "00114A"
+      },
+      "field": "all",
+      "mapping": {
+        "version": 23,
+        "sha256": "8e4da529572e4ed8e014fe1a3ca8bc217032fdd5b19cccb061232781c985b22c",
+        "identity_course_code_pattern": null,
+        "change": null
+      },
+      "current": {
+        "key": "course_code_patterns",
+        "provider_rule": null,
+        "provider_course_code_identifiers": 0,
+        "course_page_preference": "existing active rule retained; field reading remains on www.flinders.edu.au/study/courses pages"
+      },
+      "trial": {
+        "value": [
+          "(?i)^https://handbook[.]flinders[.]edu[.]au/courses/[0-9]{4}/([a-z0-9]+)/?(?:[?][^#]*)?(?:#.*)?$"
+        ],
+        "value_md5": "a65309e496a3648401f6172736acc70e",
+        "value_sha256": "65e86edd6a6223796c6af0197e27996436fec49629f4c0454802be526966020d",
+        "matched_official_links": 108,
+        "matched_courses": 108,
+        "unique_course_code_pairs": 100,
+        "reused_codes_held": 2,
+        "courses_held_by_conflict": 8,
+        "unique_pairs_missing_course_url": 73,
+        "matched_links_without_evidence": 3,
+        "edition_distribution": {
+          "2022": 1,
+          "2024": 4,
+          "2025": 2,
+          "2026": 94,
+          "2027": 7
+        }
+      },
+      "service_contract": {
+        "function": "security.reader_rule_set_v1",
+        "definition_md5": "66c2fd7bbcc48be983441d09d3093bd2",
+        "arguments": {
+          "p_scope": "provider",
+          "p_provider": "0a42da16-8df1-4439-a929-4dfdd04b6d83",
+          "p_field": "all",
+          "p_key": "course_code_patterns",
+          "p_value": [
+            "(?i)^https://handbook[.]flinders[.]edu[.]au/courses/[0-9]{4}/([a-z0-9]+)/?(?:[?][^#]*)?(?:#.*)?$"
+          ],
+          "p_reason": "Flinders official handbook URLs carry the provider course code after an explicit edition segment. Identity only: retain the existing course-page preference for field reading; preserve all editions; let the existing refresh guard hold shared or changing codes. Review batch 09; activation and refresh remain in the authorised integration lane."
+        },
+        "validator": "security.reader_rule_check_v1",
+        "validator_definition_md5": "6307184be3e46da4a215ecf6ad2f9747",
+        "validated": true,
+        "invoked": false,
+        "activation_lane": "authorised integration lane only"
+      }
+    }
+  ]
+}
+
