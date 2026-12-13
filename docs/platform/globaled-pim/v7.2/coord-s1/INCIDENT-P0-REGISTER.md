@@ -10,7 +10,7 @@
 
 **Status: OPEN.** It does not close on green scheduler ticks alone (see Acceptance).
 
-Last updated: **13 Dec 19:05 AEDT** (read live, read-only; hourly checkpoint).
+Last updated: **13 Dec 20:05 AEDT** (read live, read-only; hourly checkpoint).
 
 ## Fixed facts
 
@@ -63,32 +63,32 @@ Oldest deferred work at 16:12: `course-field-readiness` (due 15:45), `course-com
 
 ## Hourly control table, 53 providers (12,065 eligible courses)
 
-Baseline 12:27 (where not measured then, the first measurement is named). Previous 18:03. **Current 19:02** (catalogue) and the hour 18:00 to 19:00 (processing). Withdrawals since the pause: 0.
+Baseline 12:27 (where not measured then, the first measurement is named). Previous 19:02. **Current 20:02** (catalogue) and the hour 19:00 to 20:00 (processing). Withdrawals since the pause: 0.
 
-| Metric | Baseline | Previous (18:03) | Current (19:02) | Net gain | Remaining | Owner | Blocker | Next action |
+| Metric | Baseline | Previous (19:02) | Current (20:02) | Net gain | Remaining | Owner | Blocker | Next action |
 |---|---:|---:|---:|---:|---:|---|---|---|
-| Official links | 9,094 (13:05) | 9,094 | 9,094 | 0 | 2,971 | S1-Build | Binding | Engine-ProofToAdmission (approved, building) |
-| International 2027 fees | 6,207 (13:05) | 6,220 | **6,224** | **+4** | 5,841 | S1-Build | | **James Cook 074894M A$45,712, 076291M A$47,952, 081132F A$40,520, 085458G A$44,600** (annual; audit events 230323 to 230326, 18:36 to 18:37; existing route `security.fee_identity_reverify_v1`) |
-| Dated 2027 intakes (courses) | 6,411 (13:05) | 6,412 | 6,412 | 0 | 5,653 | S1-Build | Own-page intake proofs few; calendars (decision 1) | |
-| Accepted rows: D74 receipts / bulk admissions in the hour | | 12 courses' rows / 0 | **0 / 0** (bulk route received no rows in the hour) | | | S1-Build | | The four fees came through the audited re-verification route, not D74 |
-| Unique OD3 fields newly filled in the hour | | 12 | **4** (fees) | | | | | |
-| **Newly complete courses / regressions** | | 12 / 0 | **0 / 0** | 0 | | | | |
-| **Net complete (all three)** | 4,853 | 4,867 | **4,867** | 0 | 7,198 | S1-Build | | |
-| One / two / three missing | 2,777 / 1,599 / 2,836 | 2,763 / 1,599 / 2,836 | 2,767 / 1,595 / 2,836 | +4 / −4 / 0 | | | | The four JCU courses moved from two missing to one missing (intake) |
-| Published: consumers for this hour's changes (database functions, not HTTP) | | 4 of 4 sampled | **4 of 4** JCU fees: Website v3 and Zoho v3 show `provider_current` annual 2027, not derived; projection shows provider tuition for all 4 | | | COORD-S1 | HTTP not reachable from COORD-S1 or S1-Build | |
-| Projection shows all three | 4,820 (13:50) | 4,832 | 4,832 | 0 | 35 gaps | S1-Build | D42 gates (decision 5) | |
-| **Already-filled share** (target below 20%) | | D74 52% | **D74 61%** (1,447 of 2,379 rows) | worse | | S1-Build | `d74.rejudge_unchanged_after_hours` 3 | **Decision 7**; Engine-ProofToAdmission fair scheduling |
-| Capture spend | | 7,720 today; 32 credits in the hour | Firecrawl 134 credits in the hour (171 calls); 8,127 today by `pipeline.firecrawl_calls` (a different source from the 18:03 figure); AI US$0 | | | COORD-S1 | | |
-| C23 passed / superseded and failed | 0 | 735 of 775 | **736 of 776 pass**; 26 superseded, 14 failed; 9 new batches waiting | +1 | | S1-Build | | |
-| Scheduler (lane A ticks) | | 38 runs, 0 failed | **36 runs, 2 failed** (18:47:46 statement timeout in a function-dependency walk over `pg_proc`; 18:51:29 statement timeout in `d74_write_block_fp_v1` under `d74_row_unchanged_v1`, the same family as 16:49). Average 98.4 s; last 15 average 101.7 s, p95 115.4 s; timeouts since the pause **20**; streak 6 since 18:51. `d74-verified-intakes` took 71.8 s at 18:48 (was 25 to 37 s) | | | S1-Build | Rolled-back ticks record no target rows, so the failing target is read from the error only | S1-Build to name the 18:47 target; bounding is inside Engine-ProofToAdmission |
-| Target failures inside ticks | | | `platform-health-consolidated` 6 failed in the hour (known escalation, fix in Engine-ProofToAdmission) | | | S1-Build | | |
-| `data-delivery` | | 4 succeeded, 33 deferred | 7 succeeded, 27 deferred | | | S1-Build | Protected lane A capacity | |
-| Stalled claims (over 20 min) | | 15 | 15 | 0 | | S1-Build | | Interrupted-claim recovery in the build |
+| Official links | 9,094 (13:05) | 9,094 | 9,094 | 0 | 2,971 | UniFinder (binding); engine for faults | Binding | 34 D74 link receipts this hour changed existing links; no new eligible link |
+| International 2027 fees | 6,207 (13:05) | 6,224 | 6,224 | 0 | 5,841 | UniFinder; engine for faults | | |
+| Dated 2027 intakes (courses) | 6,411 (13:05) | 6,412 | 6,412 | 0 | 5,653 | UniFinder (JCU assigned to S1-UniFinder-Sydney) | Calendars; fast-path selection | Engine-ProofToAdmission-Correction (approved 19:54) |
+| Accepted rows: D74 receipts / bulk admissions in the hour | | 0 OD3 / 0 | **35 receipts, none adding an OD3 field**: 34 official-link changes, 1 English (Adelaide 115722K, 19:23, outside OD3). Bulk: 0 admitted (131 held, 43 same, 1 refused) | | | S1-Build | | |
+| Fast path (`pipeline.admit_ready_items`, live from 19:33) | | | 28 runs, 4,092 claims, 106 jobs, **0 written**; items: intakes 736 ready, 414 judged, 186 waiting for proof, 14 already filled, 12 held; fees 155 ready, 19 not lacking; English 28 ready, 61 not lacking. 0 receipts, so 0 mismatched or reused | | | S1-Build | Selection ranks large intake jobs first; fees and English not reached; repeated proof waits (Programme Control 19:44) | Correction PR (named approval recorded by S1-Build 19:56) |
+| Unique OD3 fields newly filled in the hour | | 4 | **0** | | | | | |
+| **Newly complete courses / regressions** | | 0 / 0 | **0 / 0** | 0 | | | | |
+| **Net complete (all three)** | 4,853 | 4,867 | **4,867** | 0 | 7,198 | | | |
+| One / two / three missing | 2,777 / 1,599 / 2,836 | 2,767 / 1,595 / 2,836 | 2,767 / 1,595 / 2,836 | 0 | | | | |
+| Published: consumers for this hour's OD3 changes | | 4 of 4 | none to check (no OD3 change) | | | | | |
+| Projection shows all three | 4,820 (13:50) | 4,832 | 4,832 | 0 | 35 gaps | | D42 gates (decision 5) | |
+| **Already-filled share** (target below 20%) | | D74 61% | **D74 49%** (861 of 1,772 rows) | better | | S1-Build | `d74.rejudge_unchanged_after_hours` 3 (decision 7) | s1944 rests unchanged filled rows |
+| Capture spend | | 134 credits | Firecrawl 290 credits in the hour; 8,416 today; AI US$0 | | | COORD-S1 | | |
+| C23 passed | 0 | 736 of 776 | **741 of 781** | +5 | | S1-Build | | |
+| Scheduler (lane A ticks) | | 36 runs, 2 failed | **39 runs, 0 failed**, average 93.1 s; last 15 average 89.5 s, p95 106.4 s; **streak 44** since 18:51; timeouts since the pause 20 | | | S1-Build | 60 s average not met | |
+| Target failures inside ticks | | `platform-health-consolidated` 6 | `platform-health-consolidated` 3 failed before 19:34, **3 succeeded from 19:34** (fixed by s1944); `d74-proof-chunks` 1 deadlock at 19:36 | | | S1-Build | | Watch the deadlock |
+| `data-delivery` | | 7 succeeded, 27 deferred | 5 succeeded, 34 deferred | | | S1-Build | | |
+| **Stalled proof claims (over 20 min)** | | 15 | **53** (oldest 19:32; 61 claimed in all) | **worse** | | S1-Build | New since s1944 went live | Raised to S1-Build 20:05 |
 | Queues page_moved / calendar / mapping | 499 / 45 / 64 | 517 / 44 / 64 | 517 / 44 / 64 | 0 | | Platform Admin | Decisions 1 to 3 | |
+| Settings | | | 12 `admit.*` and `bulk_admit.*` settings registered by the s1944 migration at 19:33 (not a person's change) | | | | | |
 
-**Cohort comparison against the 18:00:35 frozen cohort** (`2026-12-13/S1-BUILD-COHORT-1800.csv`, md5 cfd6ab28), read at 19:01:54 with statement 1 of the trace:
-- 52 of 53 provider digests unchanged. James Cook (`fe6af182`) changed, and its new digest `b129d98a` equals the frozen rows with exactly four fee flags set from 0 to 1 (074894M, 076291M, 081132F, 085458G). No other course changed.
-- Gains: fee +4. Losses: 0 in every field. Net: links 0, fees +4, intakes 0, complete 0.
+**Cohort comparison against the 18:00:35 frozen cohort** (md5 cfd6ab28), read at 20:02:15: 52 of 53 provider digests unchanged; James Cook's digest is still `b129d98a`, the frozen rows with exactly the four 18:37 fee flags set. No other course changed. Since 18:00: fees +4, links 0, intakes 0, complete 0, losses 0.
 
 **One-gap cohorts, corrected 16:40 (PC-OD3-20261213-02).** `2026-12-13/OD3-ONE-FIELD-COHORTS.sql` now puts a reading in bucket 1 only when its page prints exactly one CRICOS code equal to the course's own and no ledger outcome exists yet; a reading from any other page is bucket 7 (binding). Earlier bucket 1 figures (118 at 13:05 and 15:56) were page overlaps and are withdrawn.
 
@@ -247,7 +247,7 @@ These were open on the 12 Dec register (now [`2026-12-12/WAVE-REGISTER.md`](2026
 | **Intakes: no admission since 07:56** (14:08). The intake writer (`d74-verified-intakes`) succeeds every 2 minutes (25 to 37 s). In the last 6 hours it made no write: 3,712 rows `FIELD_ALREADY_FILLED`, 538 `TARGET_YEAR_UNPROVED`, 453 `OFFICIAL_COURSE_BINDING_MISSING`, 94 `RULE_B_APPROVED_CALENDAR_REQUIRED`. Today: 47 inserts and 18 supersedes, all before 08:00 (31 courses newly dated in the 07:00 hour). | The writer's picks are mostly courses whose intake is already filled, so its time goes on re-confirming rather than filling. The intake-only cohort (1,225) is not reached: 1,033 of it waits on an approved-calendar route, and the calendar class is held at batch size 0 | S1-Build (OD3-I; candidate selection is generic engine, so a finding only, not a new PR without approval); Platform Admin (step 2) | (1) S1-Build processes the 65 stored-evidence intake candidates (JCU 37, Flinders 20 and others) through existing routes now; (2) step 2 `brain.calendar_missing.batch_size` 0 → 20; (3) S1-Build measures why filled courses dominate the intake picks and reports | Dated 2027 intakes above 6,411; ledger `new` intake outcomes each hour |
 | **Bulk route re-offers unbound rows** (hour to 14:07: Murdoch 12 held `BULK_NOT_BOUND_OFFICIAL_PAGE`, 12 refused as duplicates, 12 same; **14:20 to 14:36: no Murdoch rows, but UTas 43 held `BULK_NOT_BOUND_OFFICIAL_PAGE`**, plus Sydney 1 same) | The candidates are not bound to Murdoch's official course pages, and they are offered again each pass | S1-Build (bulk route); UniFinder configuration for Murdoch's course binding | Stop re-offering unbound rows until the binding changes; bind Murdoch's courses through the existing re-find route | No Murdoch refusals in the next hour |
 | **Proof claims stalled after lane A failures** (15 at 14:36; peak 23 at 14:21) | Claims taken just before a run that is cut off at 120 s | S1-Build (Engine-C23-Recovery: safe recovery of interrupted work) | Interrupted claims released or retried automatically | Stalled claims over 30 minutes at 0 |
-| **`platform-health-consolidated` fails every run since 12 Dec 18:34** (found 18:33) | Its new `platform_issues` row has an `area` outside the table check list; the health monitor cannot raise issues | S1-Build | Identify the area value; one generic fix within the next approved engine release (named approval) | A succeeded run and a new `platform_issues` row |
+| **CLOSED 19:34:** **`platform-health-consolidated` fails every run since 12 Dec 18:34** (found 18:33; fixed by s1944, 3 succeeded from 19:34, 0 failed since) | Its new `platform_issues` row has an `area` outside the table check list; the health monitor cannot raise issues | S1-Build | Identify the area value; one generic fix within the next approved engine release (named approval) | A succeeded run and a new `platform_issues` row |
 | #2165 idle since 9 Dec with automerge on (closed 14:05: released) | Stopped on the then-red main; now stale | S1-Build | Refresh slot, guards and baseline; one release | Live hashes change; comparison repeated |
 
 ## Links
@@ -341,3 +341,5 @@ These were open on the 12 Dec register (now [`2026-12-12/WAVE-REGISTER.md`](2026
 - 19:23 · D74 admitted one English row (Adelaide 115722K, IELTS 6.5 overall, receipt 231198). English is outside OD3; OD3 counts unchanged.
 - 19:33 · Pilot #2241 s1944 `Engine-ProofToAdmission` merged and live (head 20261217000000); its fast-path queue holds 1,284 proof items. The intake receipt matcher still ranks receipts before the exact ordinal (Programme Control regression); 0 receipts attributed so far.
 - 19:50 · PC-OD3-20261213-04 executed: the S1-Build configuration fallback is withdrawn; Federation and VU entry and JCU intakes assigned to S1-UniFinder-Sydney (unconfirmed; lane silent since 11:39); the CSU three held for human review; #2241 receipt fault sent to S1-Build for a named-approval correction.
+- 19:54 to 19:56 · S1-Build recorded the Platform Admin's named approval of Engine-ProofToAdmission-Correction (one global PR; RM0 ENG-S1-20261213-PROOFTOADMISSION-CORRECTION-RM0) and of UI-CoverageCompleteness (PC-COVERAGE-20261213-01, paused behind the P0 correction).
+- 20:05 · Hourly: **net complete 4,867 (0 in the hour)**; no OD3 field added; cohort unchanged since 19:02 (only the four JCU fees against 18:00). Fast path: 28 runs, 0 written. Already-filled 49% (better). Lane A 39 runs, 0 failed, streak 44. `platform-health-consolidated` fixed (19:34). **Stalled proof claims 53, new since s1944** (oldest 19:32); `d74-proof-chunks` deadlock 19:36: raised to S1-Build. C23 741 of 781. Queues unchanged.
