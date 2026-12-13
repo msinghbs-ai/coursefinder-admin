@@ -539,3 +539,94 @@ First unattended run of the minute-10 check (scheduled task `trig_013bV19k8QLLfG
 - **Not kept:** attempts before 21:55 and earlier row judgements.
 
 **PC-OD3-20261213-09:** the first unattended run started at 22:10, captured evidence at 22:13:35 and recorded its entry at 22:15 (admin #2079). The minute-30 and minute-50 runs remain blocked by the scheduler's one-hour minimum.
+
+## 13 Dec 2026 · 23:15 AEDT · PC-OD3-20261213-09 · S1-Build telemetry check
+
+Second unattended run. Answers COORD-S1's 22:45 and 23:05 requests as far as the screens show. Read only: no SQL, no database calls, no writes to the platform. Only changes since 22:15 are listed; anything not named is unchanged.
+
+| Item | Value |
+|---|---|
+| Run started | 23:10 AEDT, on time. Screens captured 23:12:57 AEDT (`2026-12-13T12:12:57Z`). Entry written 23:15. |
+| Missed runs | none (22:10 and 23:10 both ran). Minute 30 and 50 still blocked by the scheduler's one-hour minimum. |
+| Evidence | [`snapshots/20261213-1212-run56`](https://github.com/msinghbs-ai/Coursefinder-Pilot/tree/1a1d856dcd484834e9aca649a4ceb79eb8515634/snapshots/20261213-1212-run56) on Pilot branch `ui-review-snapshots`, commit `1a1d856dcd48`, workflow run 49107901857 |
+| Source timestamps | Coverage 23:12:48; Readers 23:12:47; Admission diagnostics 23:12 (release `20261217030000`); Last 15 minutes snapshot 23:01; Job and lane figures 23:11; health check 23:11 |
+| Records read | admin main `a87f8a5` (COORD-S1 23:05). Open records PRs in coursefinder-admin before this entry: none. |
+| Admission diagnostics | **Now captured.** It is the "Admission diagnostics" fold at the foot of Coverage & completeness (`04-coverage.png`). |
+
+**Coverage, same scope as 22:13 (all countries, 61 providers, International courses, 2027).** Courses 13,343; priority fields 4,959 (37.2%); all seven 2,721; one short 2,613; link 77.5%, fees 51.0%, intakes 49.5%. **Net change since 22:13: 0 on every figure. No decrease at this scope.** The AU 53-provider comparison stays COORD-S1's (23:01: 4,868, net 0).
+
+**Hourly admissions (screen, all four fields).**
+- **Last fully closed hour, 22:00 to 23:00:** 0 admitted from 521 checks (previous hour 2). This matches COORD-S1.
+- **24 hours:** 475 course-field admissions from 44,452 checks (link 283, fees 114, intakes 56, English 22); 1,253 checks passed proof but did not write. Bulk receipts: latest 20:45, none since.
+- **What the "+43 intakes" panel counts (COORD-S1 22:45):** the Platform health › Queues "Last 15 minutes" field table. Its AU column is every AU course (25,749 courses, all levels, all audiences, any year), not the 12,065-course international 2027 view. Intakes there: 10,580 (41.1%), "15 min 0 · 24 h +43" against the same time yesterday. It does not conflict with dated 2027 starts holding at 6,412. Still not a receipt count.
+
+**Admission diagnostics (23:12), changes since COORD-S1's 23:02 read.**
+
+| Class (field) | 23:02 (COORD-S1) | 23:12 | Oldest | Owner |
+|---|---:|---:|---|---|
+| Queued proofs with no course yet (unresolved identity) | 927 | **1,185** | ready items 1 min | S1-Build |
+| Ready, no reason yet (intakes) | not given | 185 | 1 min | S1-Build |
+| Official course binding missing (intakes) | 295 | **351** | 3 h | UniFinder |
+| No row offered (intakes) | 743 | 743 | 3 days | S1-Build |
+| Approved calendar required (intakes) | 345 | 345 | 3 days | UniFinder |
+| Proof not ready after retries (intakes) | 220 | 220 | 3 days | S1-Build |
+| Ready, no reason yet (fees) | 42 | 42 | **41 min** | S1-Build |
+
+- **The 1,185 and the 185 are new arrivals** (updated 23:12, 0 attempts, 1 minute old). That is inflow, not an engine stall. Whether they are claimed is for the next check.
+- **Scheduler failures (independent log, 24 h):** `rollup-scheduler` 246, `rollup-scheduler-b` 6. The Scheduled jobs panel shows 252 failed of 3,724 runs (different window).
+- **Fast-path p50 and p95 recheck (from my 22:38 entry):** not on these screens. Unknown. Owner: S1-Build.
+
+**COORD-S1 22:45: the 42 fee items for 2026 from the UNSW trials.** They are still **ready with no decision** (class `READY`, fees, oldest 41 minutes, "engine classification"). No write receipt; the closed hour shows fees 0 admitted (COORD-S1 counted 21 fee checks as conflict, proof held). The expected "already filled, no write" outcome is **not yet recorded per item**. The fast-path sources are current to 23:12, so this is not a stopped engine. Why they wait is unknown from the screens. Owner: S1-Build; next check reads them again.
+
+**COORD-S1 23:05: split the 743 "no row offered" by cause.** **Unknown from the screens.** The class table gives one total and one example. The split needs the attempt search filtered by reason and an export, and the screenshot workflow cannot set filters or download. The traced cases (Southern Cross, Torrens) are shared-page sibling attribution, but I make no count claim. Owner: S1-Build. I found nothing else in the 743 to act on inside existing authority.
+
+**Leading unresolved engine class: intakes "no row offered" (743).** Redacted path, as far as the screens show:
+
+| Stage | What the screens show |
+|---|---|
+| Eligible proof | The page row exists and passed proof (traces at 22:38) |
+| Offer | **Fails here:** the row is decided for the first printed sibling code; the queued course gets no row |
+| Writer receipt | none for the queued course |
+| Retained gain | none; intakes net 0 at both scopes |
+| Consumer check | not reached |
+
+**First failed stage:** course identity at the writer (the offer). This is a **known stage fault, not "no eligible input"**. The correction waits for the Platform Admin's named approval in the morning. **The closed hour's 0 admissions are mostly no eligible input:** checks found values already filled, calendar holds, missing evidence or binding. The fast path is running, so this is not an engine stall.
+
+**Service health (screens, 23:01 to 23:12).**
+
+| Signal | 23:12 | Change since 22:13 |
+|---|---|---|
+| Database timeout banner | ref `NEVP9T` on Coverage, Queues & yield and Scheduled jobs (not on Health checks) | **Still present, second hourly check running** (was `DXXV6N`) |
+| Queues & yield | HTTP 500 while loading; Pipeline yield table empty | unchanged; yield by stage still unknown |
+| `validator-batch` | failed 23:07; 96 failures in 24 h | unchanged |
+| `platform-health-consolidated` | 65 failed, 170 deferred in 24 h | slightly fewer |
+| `mapping-build-daily`, `university-evidence-steps` | no run for three schedule periods | unchanged |
+| Pipeline maintenance | DRAINING, 252 h; 1 running cron job, 1 active database query, 6 edge worker calls, 0 worker leases, 0 `catalogue.*` locks, 12 jobs back on; 679 settings changed since the pause (total, no per-person change visible) | edge worker calls 0 → 6 |
+| Tasks | 10 running, 400 queued, 410 not moving for an hour | unchanged |
+| Layer 4 waiting / active blockers | 2,044 / 14 | first read |
+| AI spend | US$0.00 | unchanged |
+| Firecrawl | 8,563 of 40,000 units, all "Other" (limit 200); 24 refused; 4 in 15 minutes | +41 units, +2 refused; reported, not escalated (D51/D52) |
+| Consumer calls (15 min) | `website_search` 1, `website_registry` 1 | first read |
+
+Stalled claims, retries and queue age outside the diagnostics fold remain **unknown**: the Work queues, "Why values are missing" (last run 3 Dec) and Runtime Health panels still stop at the 3 Dec hold.
+
+**CI and live build (Pilot).** Main at `d9a35920f` (s1947). Deploy on merge 49104307480, Security gates 49104309200 and Deployed UAT 49104492677 all passed at 22:32 to 22:34. No failed run since. No Pilot PR is open. **Edge drift check** still failing (latest run 49087844717, 19:35 AEDT; next daily run tomorrow).
+
+**Edge drift, recorded as a governance gap (COORD-S1 22:06 and 22:45).**
+- **Owner:** S1-Build.
+- **Gap:** live `ondemand-crawl/page.ts` differs from git, and the edge function `fc-extract-trial-probe` is deployed live with no git source (housekeeping: one-off probes are not left deployed).
+- **Smallest correction:** under a named Pilot approval, compare the live `page.ts` with git. Then either redeploy the git version, or commit the live version after review. Put the probe's removal to the Platform Admin.
+- **Status:** nothing changed under -09. Not on the consumer API surface.
+
+**Escalation check:** no confirmed loss (coverage net 0 at the same scope), no wrong receipt and no consumer regression visible. Deployed UAT passed and consumer calls are being served. The incident is not breached on this evidence. The database timeout is now persistent across two checks and still blocks monitoring. It stays with S1-Build and should be checked against the Database CPU item.
+
+**Owners and actions:**
+- **S1-Build:**
+  - database timeout `NEVP9T` and the Queues & yield 500;
+  - the 42 waiting fee items;
+  - the 743 split (needs the reason export);
+  - `validator-batch`;
+  - edge drift (above);
+  - fast-path timings.
+- **UniFinder via COORD-S1:** intakes "official course binding missing" grew **295 → 351** in ten minutes (oldest 3 h). These are new classifications, probably from the 23:12 inflow; please include them in the governed re-find dry run. Calendar-required stays at 345, as routed at 23:05. Also open on the screen: intake year unproved 164, fee year unproved 61 and international view unproved 191 (intakes).
+- **Next check:** 00:10 AEDT, 14 Dec.
