@@ -1,0 +1,460 @@
+{
+  "assignment": "PC-OD3-20261213-06",
+  "requested_by": "SS-Programme-Control",
+  "for": "COORD-S1 with a confirmed authorised UniFinder owner",
+  "release": false,
+  "project": "fxcwkweaxjtknorudmwp",
+  "observed": "2026-12-13 AEDT",
+  "scope": "AU international 2027",
+  "contract": [
+    "Re-fetch effective module pointer, rule list and evidence hash first. Stop on drift. Skip unchanged inputs.",
+    "Isolated tests or supported course-scoped proposals only. Do not install an isolated heading rule provider-wide.",
+    "Use governed service routes and human decisions where required. Never write a catalogue value from this package.",
+    "Only one effective version for a verified provider configuration change. Reuse retained evidence and use automatic container deployment only where needed."
+  ],
+  "reader_replay": {
+    "repo": "msinghbs-ai/Coursefinder-Pilot",
+    "commit": "9060c137e501181e0e453be52c3e4a86b4102fbf",
+    "file": "supabase/functions/coverage-sweep/aer-table-map.ts",
+    "fn": "aerHeadingSectionRead",
+    "version": "aer-section-v1",
+    "method": "Local Node replay of the reader and its validation helpers on stored page_text_v1. No change to the deployed reader. Identical text input required for comparison."
+  },
+  "federation": {
+    "provider_id": "9cc8ef21-52ec-4c18-849a-598ba1072459",
+    "adapter_version": 25,
+    "adapter_md5": "063bb5008cc4be948e7616ece5725d90",
+    "case": "FB-12A.C22-01",
+    "scope": "085622M only. Verify EQ4, DEQ4 and registration identity before any proposal. The paragraph is under Alternative pathways.",
+    "status": "HOLD_FOR_IDENTITY_AND_PATHWAY_REVIEW",
+    "evidence": {
+      "course_code": "085622M",
+      "origin": "bound",
+      "active_version": 25,
+      "source_url": "https://www.federation.edu.au/courses/deq4-graduate-diploma-of-mining",
+      "evidence_id": "47d44605-21f6-47c7-8709-b8a6051dbee4",
+      "content_hash": "13250700b0a4a4318488238d642cf5f4d3c62e721ff145b8bbf2774b0480951f",
+      "is_current_binding": true,
+      "matched_text": "2026-12-06 10:30:27.934364+00",
+      "printed_0101340": false,
+      "printed_113431d": false,
+      "printed_085622m": false,
+      "stored_start_pattern_matches": false,
+      "fed_international": true,
+      "fed_domestic_nearby": true,
+      "active_entry": 0,
+      "english_rows_same_url": 0
+    },
+    "rule": {
+      "field": "aer",
+      "key": "heading_sections",
+      "apply": "offline fixture only. Never replace the provider rule with a course trial.",
+      "current_list_md5": "f2724894c6e761096c964d4cff42ffb8",
+      "current": [
+        "start=Admission criteria",
+        "start_prefix=Admission criteria for applicants with",
+        "stop=English language requirements",
+        "stop=How to apply",
+        "kind:work_experience=experience",
+        "kind:prior_qualification=bachelor degree",
+        "kind:prior_qualification=VET qualification",
+        "skip=IELTS",
+        "audience=all"
+      ],
+      "fixture_md5": "1f10dfbc6987aa53c74ad02274f012d8",
+      "fixture": [
+        "start=EQ4",
+        "stop=Domestic students",
+        "stop=How to apply",
+        "kind:prior_qualification=International students : A three or four years bachelor",
+        "audience=international",
+        "max_lines=4"
+      ],
+      "validator": "reader_rule_check_v1 passed, aer_heading_section_problem_v1 returned null",
+      "regression": {
+        "live_rule_replay": {
+          "pages": 128,
+          "hits": 35,
+          "rows": 74,
+          "cutPages": 2,
+          "targets": [
+            {
+              "c": "085622M",
+              "rows": [
+                "Successful completion of a Bachelor degree in engineering, science, business or information technology.",
+                "Successful completion of a relevant VET qualification at Certificate III level or higher.",
+                "5 years full-time or part-time of industry experience."
+              ],
+              "cuts": 0,
+              "why": null
+            }
+          ]
+        },
+        "fixture_replay": {
+          "pages": 128,
+          "hits": 1,
+          "rows": 1,
+          "cutPages": 0,
+          "targets": [
+            {
+              "c": "085622M",
+              "rows": [
+                "International students : A three or four years bachelor's degree in Engineering, Science, IT or Business."
+              ],
+              "cuts": 0,
+              "why": null
+            }
+          ]
+        }
+      }
+    },
+    "extra_negative_outputs": [
+      0,
+      0,
+      0
+    ],
+    "negative_conditions": [
+      "Remove international line",
+      "Remove EQ4 code",
+      "Relabel passage as domestic"
+    ],
+    "protect": "35 of 128 snapshots currently yield 74 proposals across the provider. Installing the isolated fixture would lose unrelated coverage. Preserve the provider rule."
+  },
+  "victoria_university": {
+    "provider_id": "bac82321-ded7-4e10-a71d-b18f3ae4d1c7",
+    "adapter_version": 26,
+    "adapter_md5": "3fd73837a2da0d6990e511221f2eadd3",
+    "case": "FB-12A.C38-01",
+    "scope": "0101340 only",
+    "status": "HOLD_FOR_BINDING_AND_CAMPUS",
+    "evidence": [
+      {
+        "course_code": "0101340",
+        "origin": "bound",
+        "active_version": 26,
+        "source_url": "https://www.vu.edu.au/vu-sydney/courses-at-vu-sydney/postgraduate-courses-vu-sydney/graduate-diploma-in-early-childhood-education",
+        "evidence_id": "ed8de0c1-2c61-456e-a6c3-bad010e015f9",
+        "content_hash": "a7a4a139e5565c7378273d5b256763d11fb68fc93e73792fa9b7c7b0b722e417",
+        "is_current_binding": true,
+        "matched_text": "2026-12-07 11:03:35.464284+00",
+        "printed_0101340": false,
+        "printed_113431d": true,
+        "printed_085622m": false,
+        "stored_start_pattern_matches": false,
+        "fed_international": false,
+        "fed_domestic_nearby": false,
+        "active_entry": 0,
+        "english_rows_same_url": 3
+      },
+      {
+        "course_code": "0101340",
+        "origin": "international candidate",
+        "active_version": 26,
+        "source_url": "https://www.vu.edu.au/courses/graduate-diploma-in-early-childhood-education-egec/international",
+        "evidence_id": "781cbab7-eb4a-412a-b4f5-34c2e4bfeb74",
+        "content_hash": "f4c3eac7dbbee50761007a82081b813a7364ed45f780e760941b1e0c395aa813",
+        "is_current_binding": false,
+        "matched_text": "2026-12-07 23:25:06.487278+00",
+        "printed_0101340": true,
+        "printed_113431d": true,
+        "printed_085622m": false,
+        "stored_start_pattern_matches": true,
+        "fed_international": false,
+        "fed_domestic_nearby": false,
+        "active_entry": 0,
+        "english_rows_same_url": 0
+      }
+    ],
+    "rule": {
+      "field": "aer",
+      "key": "heading_sections",
+      "apply": "offline fixture only. Never replace the provider rule with a course trial.",
+      "current_list_md5": "dbb0486627854424b5e09fbbba82a274",
+      "current": [
+        "start=Entry requirements",
+        "start=Admission criteria",
+        "stop=Credit for skills",
+        "stop=English language requirements",
+        "stop=How to apply",
+        "stop=Special entry programs",
+        "or=OR",
+        "and=PLUS",
+        "kind:work_experience=work experience",
+        "kind:prior_qualification=bachelor degree",
+        "kind:prior_qualification=graduate certificate",
+        "skip=does not guarantee",
+        "skip=IELTS",
+        "skip=TOEFL",
+        "skip=PTE:",
+        "skip=ISPLR",
+        "audience=all"
+      ],
+      "fixture_md5": "6659c33e0ce62bd51d56eb6bac906dbd",
+      "fixture": [
+        "start=Admission criteria",
+        "stop=Applicants with a Bachelor",
+        "stop=Additional information",
+        "stop=Credit & Entry pathways",
+        "kind:prior_qualification=Completion of an Australian Bachelor degree (or equivalent)",
+        "audience=international",
+        "max_lines=4"
+      ],
+      "validator": "reader_rule_check_v1 passed, aer_heading_section_problem_v1 returned null",
+      "regression": {
+        "live_rule_replay": {
+          "pages": 2,
+          "hits": 2,
+          "rows": 6,
+          "cutPages": 1,
+          "targets": [
+            {
+              "c": "vu_current",
+              "rows": [
+                "Completion of an Australian Bachelor degree (or equivalent)."
+              ],
+              "cuts": 0,
+              "why": null
+            },
+            {
+              "c": "vu_international",
+              "rows": [
+                "You'll also gain hands-on work experience in a range of settings, including childcare and kindergartens, gradu",
+                "When assessing your application, we consider your education, work experience, current skills and personal attr",
+                "You may also be eligible for course ‘credits’, where you are granted a unit or units towards your qualificatio",
+                "To be considered for postgraduate study, you will need to have specific academic qualifications, as outlined b",
+                "Completion of an Australian Bachelor degree (or equivalent)."
+              ],
+              "cuts": 1,
+              "why": null
+            }
+          ]
+        },
+        "fixture_replay": {
+          "pages": 2,
+          "hits": 1,
+          "rows": 1,
+          "cutPages": 0,
+          "targets": [
+            {
+              "c": "vu_current",
+              "rows": [],
+              "cuts": 0,
+              "why": "no mapped heading on the page"
+            },
+            {
+              "c": "vu_international",
+              "rows": [
+                "Completion of an Australian Bachelor degree (or equivalent)."
+              ],
+              "cuts": 0,
+              "why": null
+            }
+          ]
+        }
+      }
+    },
+    "protect": "The alternative lists 0101340 and 113431D. Require approved international course, campus and provider identity first. Review the 3 English rows tied to the Sydney URL separately."
+  },
+  "jcu": {
+    "provider_id": "fe6af182-f5ca-4a3c-bfb4-b0773ff1b113",
+    "adapter_version": 19,
+    "adapter_md5": "58869a68e3b84215db337755992201ca",
+    "scope": "Australian 2027 teaching periods. No default dates. Confirm campus and calendar applicability per course.",
+    "status": "PROPOSED_ONLY_BLOCKED_ON_DATE_PROOF_AND_GOVERNANCE",
+    "patch_type": "RFC 6902 against mapping only. If digest matches the already checked result skip. Otherwise require base digest and all tests.",
+    "patch": [
+      {
+        "op": "test",
+        "path": "/calendar/sources",
+        "value": {
+          "Semester 1": "https://www.jcu.edu.au/__data/assets/pdf_file/0003/2344800/S1-Academic-Calendar-2027.pdf",
+          "Semester 2": "https://www.jcu.edu.au/__data/assets/pdf_file/0004/2344801/Sem2-2027-Academic-Calendar.pdf",
+          "Trimester 1": "https://www.jcu.edu.au/__data/assets/pdf_file/0006/2344803/TR1-to-TR3-Academic-Calendars-2027.pdf",
+          "Trimester 2": "https://www.jcu.edu.au/__data/assets/pdf_file/0006/2344803/TR1-to-TR3-Academic-Calendars-2027.pdf",
+          "Trimester 3": "https://www.jcu.edu.au/__data/assets/pdf_file/0006/2344803/TR1-to-TR3-Academic-Calendars-2027.pdf"
+        }
+      },
+      {
+        "op": "test",
+        "path": "/calendar/pending",
+        "value": "CAPTURE_REQUIRED: the three JCU 2027 calendar PDFs are not stored yet; quotes come from a web read 21:25 AEDT and must be checked against stored page text before any row is dated."
+      },
+      {
+        "op": "replace",
+        "path": "/calendar/sources",
+        "value": {
+          "Semester 1": "https://www.jcu.edu.au/__data/assets/pdf_file/0003/2344800/Semester-1-2027-Academic-Calendars.pdf",
+          "Semester 2": "https://www.jcu.edu.au/__data/assets/pdf_file/0004/2344801/Semester-2-2027-Academic-Calendars.pdf",
+          "Trimester 1": "https://www.jcu.edu.au/__data/assets/pdf_file/0006/2344803/Trimesters-2027-Academic-Calendars.pdf",
+          "Trimester 2": "https://www.jcu.edu.au/__data/assets/pdf_file/0006/2344803/Trimesters-2027-Academic-Calendars.pdf",
+          "Trimester 3": "https://www.jcu.edu.au/__data/assets/pdf_file/0006/2344803/Trimesters-2027-Academic-Calendars.pdf"
+        }
+      },
+      {
+        "op": "replace",
+        "path": "/calendar/pending",
+        "value": "HELD. Recheck source scope, full date proof and calendar approval before use. No course dates inferred."
+      }
+    ],
+    "dry_run": {
+      "before": "58869a68e3b84215db337755992201ca",
+      "after": "018ef3f64e6cd50744859e898104ab13",
+      "checked": {
+        "ok": true,
+        "errors": []
+      },
+      "unrelated_unchanged": true
+    },
+    "artifacts": [
+      {
+        "evidence_id": "15af8427-91c6-433b-87a2-4330ba08034f",
+        "url": "https://www.jcu.edu.au/__data/assets/pdf_file/0003/2344800/Semester-1-2027-Academic-Calendars.pdf",
+        "sha256": "b970b013785878539868b878e952bdd5d812a88bb167254f070d60464a662d43",
+        "captured_aedt": "2026-12-08 12:04:00.039813",
+        "stored_mime": "text/html"
+      },
+      {
+        "evidence_id": "0d0cea7f-3255-4c53-9f40-d5c889af7ea5",
+        "url": "https://www.jcu.edu.au/__data/assets/pdf_file/0004/2344801/Semester-2-2027-Academic-Calendars.pdf",
+        "sha256": "fa9cbe064c4fd095409d176b9f52700d932882eb330c27c976acf94cfb9e43a8",
+        "captured_aedt": "2026-12-11 00:01:28.733303",
+        "stored_mime": "application/pdf"
+      },
+      {
+        "evidence_id": "83fa2990-a058-4b95-96b4-ad7819764537",
+        "url": "https://www.jcu.edu.au/__data/assets/pdf_file/0006/2344803/Trimesters-2027-Academic-Calendars.pdf",
+        "sha256": "3b992630eb5b5cf7e6302630c9a4e9ad06412b1f27c4b387d440b423bb53d888",
+        "captured_aedt": "2026-12-11 00:01:26.645307",
+        "stored_mime": "application/pdf"
+      },
+      {
+        "evidence_id": "92a14a7a-ff60-4bec-ab1d-04456bc1709c",
+        "url": "https://www.jcu.edu.au/students/academic-calendars/academic-calendars-2027/2027-calendars-and-important-dates",
+        "sha256": "63ffc40c8624e3b65e689f97fa1cb5b40c129c785f3748b493e5a063e93b9eae",
+        "captured_aedt": "2026-12-08 12:03:52.231749",
+        "stored_mime": "text/html"
+      }
+    ],
+    "human_reference_only": [
+      {
+        "period": "Trimester 1",
+        "reference_date": "2027-02-15",
+        "heading_n": 48,
+        "start_n": 51,
+        "month_year_matches": true,
+        "event_line_only": "AMBIGUOUS_OR_ABSENT_PRINTED_DATE",
+        "evidence_id": "83fa2990-a058-4b95-96b4-ad7819764537"
+      },
+      {
+        "period": "Semester 1",
+        "reference_date": "2027-02-22",
+        "heading_n": 9,
+        "start_n": 16,
+        "month_year_matches": true,
+        "event_line_only": "AMBIGUOUS_OR_ABSENT_PRINTED_DATE",
+        "evidence_id": "15af8427-91c6-433b-87a2-4330ba08034f"
+      },
+      {
+        "period": "Trimester 2",
+        "reference_date": "2027-05-31",
+        "heading_n": 158,
+        "start_n": 166,
+        "month_year_matches": true,
+        "event_line_only": "AMBIGUOUS_OR_ABSENT_PRINTED_DATE",
+        "evidence_id": "83fa2990-a058-4b95-96b4-ad7819764537"
+      },
+      {
+        "period": "Semester 2",
+        "reference_date": "2027-07-26",
+        "heading_n": 67,
+        "start_n": 74,
+        "month_year_matches": true,
+        "event_line_only": "AMBIGUOUS_OR_ABSENT_PRINTED_DATE",
+        "evidence_id": "0d0cea7f-3255-4c53-9f40-d5c889af7ea5"
+      },
+      {
+        "period": "Trimester 3",
+        "reference_date": "2027-09-13",
+        "heading_n": 308,
+        "start_n": 311,
+        "month_year_matches": true,
+        "event_line_only": "AMBIGUOUS_OR_ABSENT_PRINTED_DATE",
+        "evidence_id": "83fa2990-a058-4b95-96b4-ad7819764537"
+      }
+    ],
+    "do_not_use": [
+      "orientation",
+      "census",
+      "different campus or study period",
+      "unscoped research starts",
+      "cross-page month or year",
+      "a fabricated single-line quotation"
+    ],
+    "exit": "Require real accepted calendar proof and scope, then authorised calendar approval. Do not lower the qualification floor. No direct date writes."
+  },
+  "additional_samples": [
+    {
+      "course": "000725G",
+      "provider_id": "22657140-1cb0-4fa7-91df-90518ea8b35b",
+      "evidence_id": "5e37d3ed-d39e-42c4-88ca-1d6ea8f83512",
+      "sha256": "4433b6f4ede190bac1a24aa29e2877d9521eef335c9cf53d96257fcebbdc4739",
+      "assertion": "Do not infer annual tuition from a foundation programme total"
+    },
+    {
+      "course": "0100103",
+      "provider_id": "739948f6-6338-4ee9-8d0c-a8c8e953c29d",
+      "evidence_id": "1f06f1e2-e9c2-4b9e-b582-3fb880229b98",
+      "sha256": "f291fca74a6e3bdde022ebb923b0a6843b4d024554372cccb213204d10715932",
+      "assertion": "Commencement alone does not prove a fee"
+    },
+    {
+      "course": "0100910",
+      "provider_id": "fec52f92-a8a3-4de8-a862-06f355e4e2f7",
+      "evidence_id": "60b50edb-6bd0-46cc-9788-6c62b0fa4e80",
+      "sha256": "dce1e85dae529e47226ef39c8149abbbff89b2932611a4b8f03612ebea4770fa",
+      "assertion": "Exclude salary amounts"
+    },
+    {
+      "course": "003386G",
+      "provider_id": "f02d9d9b-0eb2-4f0e-8215-27a36ae63aa6",
+      "evidence_id": "047f00c0-58ef-4d00-b6cb-e087b112bde4",
+      "sha256": "cb426a106ea4a6ec771c03dc87f092f9d54d4931fd63ef097472f570827fbde4",
+      "assertion": "Keep 2026 fees separate from 2027 terms"
+    },
+    {
+      "course": "003308M",
+      "provider_id": "9109fe0c-9f44-4e2d-a136-eb00dec24701",
+      "evidence_id": "14c60470-571b-4b06-a493-5181ee3f48e1",
+      "sha256": "2985b67617ff2a1af565f9dd948a293cae97b700867899af15a5850318e77ccf",
+      "assertion": "Throughout the year has no start date"
+    },
+    {
+      "course": "002644C",
+      "provider_id": "0a42da16-8df1-4439-a929-4dfdd04b6d83",
+      "evidence_id": "df620da6-b604-4966-a3af-341af7aca43c",
+      "sha256": "52a56cc6a98c29ac4bc1ac9c90ded84d031b51b3382680455ec0689548eda0aa",
+      "assertion": "Guide year alone has no dated start"
+    },
+    {
+      "course": "074919G",
+      "provider_id": "8e1adb6c-e069-43db-9584-bd054255e702",
+      "evidence_id": "e5b93925-a9bd-41c0-b3b7-2819c6384ddd",
+      "sha256": "960a9b6a0f59b62fddb4019863c165a7679d8d4a5844fca936733d082739e846",
+      "assertion": "Prices do not establish starts"
+    },
+    {
+      "course": "001121E",
+      "provider_id": "9d22a19e-c3f7-4012-b738-17bc0b481e7f",
+      "evidence_id": "d0c037ab-6314-42a8-997f-c252922061c1",
+      "sha256": "dcf7798a730157ffa86dbd44dd6f252521650f7773cb2cc0437473e6e33072d6",
+      "assertion": "Research form has no proved dated start"
+    },
+    {
+      "course": "002093G",
+      "provider_id": "4f86e09a-557c-4544-a0a3-3eb5dc8468a9",
+      "evidence_id": "586188da-446a-4686-a955-6512459241f1",
+      "sha256": "602247d91d71a0028034e712382881693c4a90866cc2d300e9ecd31e8f8ff036",
+      "assertion": "Anytime has no exact day"
+    }
+  ]
+}

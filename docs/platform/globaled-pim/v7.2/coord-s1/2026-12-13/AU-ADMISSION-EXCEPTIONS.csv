@@ -1,0 +1,709 @@
+cricos,provider_id,active_link,fee,intake,coverage,read,search,last_official_status,queued_no_row,another_code,null_identity,no_job_position,reader_cricos,link_gate_if_gap,fee_gate_if_gap,intake_gate_if_gap,other,fee_stage,intake_stage
+097980A,030992c3-72c6-452d-8a3b-10ceb0fd77f2,0,0,0,bound,read,verified,inactive,0,0,0,0,,,,,,Official link missing,Official link missing
+004716J,0a42da16-8df1-4439-a929-4dfdd04b6d83,1,1,0,bound,read,,,1,1,0,0,121092G,,,,,Present,No matching intake decision
+020926K,0a42da16-8df1-4439-a929-4dfdd04b6d83,1,1,0,bound,read,verified,,0,0,0,0,,,,,,Present,No matching intake decision
+028941B,0a42da16-8df1-4439-a929-4dfdd04b6d83,1,1,0,bound,read,,,1,1,0,0,121095D,,,,,Present,No matching intake decision
+038636F,0a42da16-8df1-4439-a929-4dfdd04b6d83,1,1,0,bound,read,verified,,2,2,0,0,038638D,,,,,Present,No matching intake decision
+045234K,0a42da16-8df1-4439-a929-4dfdd04b6d83,1,1,0,bound,read,verified,,0,0,0,0,,,,,,Present,No matching intake decision
+047376B,0a42da16-8df1-4439-a929-4dfdd04b6d83,1,1,0,bound,read,verified,,0,0,0,0,,,,,,Present,No matching intake decision
+047377A,0a42da16-8df1-4439-a929-4dfdd04b6d83,1,1,0,bound,read,verified,,2,2,0,0,047375C,,,,,Present,No matching intake decision
+051989E,0a42da16-8df1-4439-a929-4dfdd04b6d83,1,1,0,bound,read,verified,,2,2,0,0,107771A,,,,,Present,No matching intake decision
+060015G,0a42da16-8df1-4439-a929-4dfdd04b6d83,1,1,0,bound,read,verified,,2,2,0,0,053051F,,,,,Present,No matching intake decision
+074775G,0a42da16-8df1-4439-a929-4dfdd04b6d83,1,0,0,bound,identity_mismatch,none,,2,2,0,0,074771M,,,,,No 2027 fee read,No matching intake decision
+074778D,0a42da16-8df1-4439-a929-4dfdd04b6d83,1,0,0,bound,identity_mismatch,none,,0,0,0,0,,,,,,No 2027 fee read,No matching intake decision
+075592F,0a42da16-8df1-4439-a929-4dfdd04b6d83,1,1,0,bound,read,,,0,0,0,0,,,,,,Present,No matching intake decision
+075595C,0a42da16-8df1-4439-a929-4dfdd04b6d83,1,0,0,bound,identity_mismatch,none,,2,2,0,0,075594D,,,,,No 2027 fee read,No matching intake decision
+077675J,0a42da16-8df1-4439-a929-4dfdd04b6d83,1,1,0,bound,read,verified,,1,1,0,0,121289E,,,,,Present,No 2027 intake read
+079418K,0a42da16-8df1-4439-a929-4dfdd04b6d83,1,1,0,bound,read,verified,,0,0,0,0,,,,,,Present,No matching intake decision
+079419J,0a42da16-8df1-4439-a929-4dfdd04b6d83,1,1,0,bound,read,,,2,2,0,0,079417M,,,,,Present,No matching intake decision
+080523K,0a42da16-8df1-4439-a929-4dfdd04b6d83,1,1,0,bound,read,verified,,2,2,0,0,059113D,,,,,Present,No matching intake decision
+080524J,0a42da16-8df1-4439-a929-4dfdd04b6d83,1,1,0,bound,read,,,0,0,0,0,,,,,,Present,No matching intake decision
+082817B,0a42da16-8df1-4439-a929-4dfdd04b6d83,1,0,0,bound,read,verified,,2,2,0,0,082816C,,,,,No 2027 fee read,No matching intake decision
+082818A,0a42da16-8df1-4439-a929-4dfdd04b6d83,1,1,0,bound,read,verified,,0,0,0,0,,,,,,Present,No matching intake decision
+083452G,0a42da16-8df1-4439-a929-4dfdd04b6d83,1,0,0,bound,identity_mismatch,none,,2,2,0,0,020067D,,,,,No 2027 fee read,No matching intake decision
+085900E,0a42da16-8df1-4439-a929-4dfdd04b6d83,1,1,0,bound,read,,,0,0,0,0,,,,,,Present,No matching intake decision
+099208K,0a42da16-8df1-4439-a929-4dfdd04b6d83,1,1,0,bound,read,,,2,2,0,0,046437B,,,,,Present,No matching intake decision
+102683H,0a42da16-8df1-4439-a929-4dfdd04b6d83,1,1,0,bound,read,verified,,0,0,0,0,,,,,,Present,No matching intake decision
+103246K,0a42da16-8df1-4439-a929-4dfdd04b6d83,1,1,0,bound,read,verified,,0,0,0,0,,,,,,Present,No matching intake decision
+105119A,0a42da16-8df1-4439-a929-4dfdd04b6d83,1,1,0,bound,read,verified,,0,0,0,0,,,,,,Present,No matching intake decision
+105121G,0a42da16-8df1-4439-a929-4dfdd04b6d83,1,1,0,bound,read,,,2,2,0,0,105122F,,,,,Present,No matching intake decision
+105500G,0a42da16-8df1-4439-a929-4dfdd04b6d83,1,1,0,bound,read,,,1,1,0,0,121504C,,,,,Present,No matching intake decision
+106256F,0a42da16-8df1-4439-a929-4dfdd04b6d83,1,1,0,bound,read,,,1,1,0,0,039996G,,,,,Present,No matching intake decision
+107190M,0a42da16-8df1-4439-a929-4dfdd04b6d83,0,0,0,bound,read,verified,inactive,0,0,0,0,,,,,,Official link missing,Official link missing
+107766J,0a42da16-8df1-4439-a929-4dfdd04b6d83,1,1,0,bound,read,verified,,2,2,0,0,045233M,,,,,Present,No matching intake decision
+107770B,0a42da16-8df1-4439-a929-4dfdd04b6d83,1,1,0,bound,read,verified,,0,0,0,0,,,,,,Present,No matching intake decision
+110621M,0a42da16-8df1-4439-a929-4dfdd04b6d83,1,1,0,bound,read,verified,,0,0,0,0,,,,,,Present,No matching intake decision
+110622K,0a42da16-8df1-4439-a929-4dfdd04b6d83,1,1,0,bound,read,verified,,0,0,0,0,,,,,,Present,No matching intake decision
+111238K,0a42da16-8df1-4439-a929-4dfdd04b6d83,1,1,0,bound,read,,,2,2,0,0,111240E,,,,,Present,No matching intake decision
+111239J,0a42da16-8df1-4439-a929-4dfdd04b6d83,1,1,0,bound,read,verified,,0,0,0,0,,,,,,Present,No matching intake decision
+111472M,0a42da16-8df1-4439-a929-4dfdd04b6d83,1,1,0,bound,read,,,2,2,0,0,111468G,,,,,Present,No matching intake decision
+116863M,0a42da16-8df1-4439-a929-4dfdd04b6d83,1,1,0,bound,read,verified,,2,2,0,0,023592C,,,,,Present,No successful field read
+119403D,0a42da16-8df1-4439-a929-4dfdd04b6d83,1,1,0,bound,read,verified,,1,1,0,0,119404C,,,,,Present,No matching intake decision
+062747K,141c895b-9fd5-4c10-9427-bf457593de37,1,0,0,bound,read,,,0,0,0,0,,,,,,Course identity unresolved,No matching intake decision
+080174D,141c895b-9fd5-4c10-9427-bf457593de37,1,0,0,bound,read,,,0,0,0,0,,,,,,Course identity unresolved,No matching intake decision
+102340J,141c895b-9fd5-4c10-9427-bf457593de37,1,0,0,bound,read,,,0,0,0,0,,,,,,Course identity unresolved,No matching intake decision
+102341H,141c895b-9fd5-4c10-9427-bf457593de37,1,0,0,bound,read,,,0,0,0,0,,,,,,Course identity unresolved,No matching intake decision
+102832M,141c895b-9fd5-4c10-9427-bf457593de37,1,0,0,bound,read,,,0,0,0,0,,,,,,Course identity unresolved,No matching intake decision
+105476B,141c895b-9fd5-4c10-9427-bf457593de37,1,0,0,bound,read,,,0,0,0,0,,,,,,Course identity unresolved,No matching intake decision
+105477A,141c895b-9fd5-4c10-9427-bf457593de37,1,0,0,bound,read,,,0,0,0,0,,,,,,Course identity unresolved,No matching intake decision
+105479K,141c895b-9fd5-4c10-9427-bf457593de37,1,0,0,bound,read,verified,,0,0,0,0,,,,,,Course identity unresolved,No matching intake decision
+105480F,141c895b-9fd5-4c10-9427-bf457593de37,1,0,0,bound,read,,,0,0,0,0,,,,,,Course identity unresolved,No matching intake decision
+108446F,141c895b-9fd5-4c10-9427-bf457593de37,1,0,0,bound,read,,,15,15,0,0,108445G,,,,,Course identity unresolved,No matching intake decision
+113154J,141c895b-9fd5-4c10-9427-bf457593de37,1,0,0,bound,read,verified,,15,15,0,0,113153K,,,,,Course identity unresolved,No matching intake decision
+113155H,141c895b-9fd5-4c10-9427-bf457593de37,1,0,0,bound,read,verified,,0,0,0,0,,,,,,Course identity unresolved,No matching intake decision
+0101798,1719c3ba-1ddf-483e-935e-c750124ba99c,1,1,0,bound,read,verified,,0,0,0,0,,,,,,Present,No matching intake decision
+014002E,1719c3ba-1ddf-483e-935e-c750124ba99c,1,1,1,bound,read,verified,,0,0,0,0,,,,NO_GATE,,Present,Publication gap
+018941G,1719c3ba-1ddf-483e-935e-c750124ba99c,1,1,1,bound,read,verified,,0,0,0,0,,,,NO_GATE,,Present,Publication gap
+040992A,1719c3ba-1ddf-483e-935e-c750124ba99c,1,1,1,bound,read,,,0,0,0,0,,,,NO_GATE,,Present,Publication gap
+041034F,1719c3ba-1ddf-483e-935e-c750124ba99c,1,1,1,bound,read,verified,,0,0,0,0,,,,NO_GATE,,Present,Publication gap
+041035E,1719c3ba-1ddf-483e-935e-c750124ba99c,1,1,0,bound,read,verified,,0,0,0,0,,,,,,Present,No matching intake decision
+041105G,1719c3ba-1ddf-483e-935e-c750124ba99c,1,1,1,bound,read,,,0,0,0,0,,,,NO_GATE,,Present,Publication gap
+041113G,1719c3ba-1ddf-483e-935e-c750124ba99c,1,1,1,bound,read,verified,,0,0,0,0,,,,NO_GATE,,Present,Publication gap
+041144M,1719c3ba-1ddf-483e-935e-c750124ba99c,1,1,1,bound,read,,,0,0,0,0,,,,NO_GATE,,Present,Publication gap
+041159D,1719c3ba-1ddf-483e-935e-c750124ba99c,1,1,1,bound,read,verified,,0,0,0,0,,,,NO_GATE,,Present,Publication gap
+042034J,1719c3ba-1ddf-483e-935e-c750124ba99c,1,1,1,bound,read,verified,,0,0,0,0,,,,NO_GATE,,Present,Publication gap
+044779G,1719c3ba-1ddf-483e-935e-c750124ba99c,1,1,1,bound,read,,,0,0,0,0,,,,NO_GATE,,Present,Publication gap
+044792K,1719c3ba-1ddf-483e-935e-c750124ba99c,1,1,1,bound,read,verified,,0,0,0,0,,,,NO_GATE,,Present,Publication gap
+044801C,1719c3ba-1ddf-483e-935e-c750124ba99c,1,1,1,bound,read,verified,,0,0,0,0,,,,NO_GATE,,Present,Publication gap
+051237A,1719c3ba-1ddf-483e-935e-c750124ba99c,1,1,1,bound,read,verified,,0,0,0,0,,,,NO_GATE,,Present,Publication gap
+054066B,1719c3ba-1ddf-483e-935e-c750124ba99c,1,1,1,bound,read,verified,,0,0,0,0,,,,NO_GATE,,Present,Publication gap
+057369G,1719c3ba-1ddf-483e-935e-c750124ba99c,1,1,1,bound,read,verified,,0,0,0,0,,,,NO_GATE,,Present,Publication gap
+059714A,1719c3ba-1ddf-483e-935e-c750124ba99c,1,1,1,bound,read,verified,,0,0,0,0,,,,NO_GATE,,Present,Publication gap
+061012B,1719c3ba-1ddf-483e-935e-c750124ba99c,1,1,1,bound,read,verified,,0,0,0,0,,,,NO_GATE,,Present,Publication gap
+061013A,1719c3ba-1ddf-483e-935e-c750124ba99c,1,1,1,bound,read,,,0,0,0,0,,,,NO_GATE,,Present,Publication gap
+061591M,1719c3ba-1ddf-483e-935e-c750124ba99c,1,1,1,bound,read,verified,,0,0,0,0,,,,NO_GATE,,Present,Publication gap
+061593J,1719c3ba-1ddf-483e-935e-c750124ba99c,1,1,1,bound,read,verified,,0,0,0,0,,,,NO_GATE,,Present,Publication gap
+063546M,1719c3ba-1ddf-483e-935e-c750124ba99c,1,1,1,bound,read,verified,,0,0,0,0,,,,NO_GATE,,Present,Publication gap
+064013K,1719c3ba-1ddf-483e-935e-c750124ba99c,1,1,1,bound,read,,,0,0,0,0,,,,NO_GATE,,Present,Publication gap
+064020M,1719c3ba-1ddf-483e-935e-c750124ba99c,1,1,1,bound,read,verified,,0,0,0,0,,,,NO_GATE,,Present,Publication gap
+064562C,1719c3ba-1ddf-483e-935e-c750124ba99c,1,1,1,bound,read,verified,,0,0,0,0,,,,NO_GATE,,Present,Publication gap
+064831J,1719c3ba-1ddf-483e-935e-c750124ba99c,1,1,1,bound,read,verified,,0,0,0,0,,,,NO_GATE,,Present,Publication gap
+067904F,1719c3ba-1ddf-483e-935e-c750124ba99c,1,1,1,bound,read,verified,,0,0,0,0,,,,NO_GATE,,Present,Publication gap
+067913E,1719c3ba-1ddf-483e-935e-c750124ba99c,1,1,1,bound,read,verified,,0,0,0,0,,,,NO_GATE,,Present,Publication gap
+071442G,1719c3ba-1ddf-483e-935e-c750124ba99c,1,1,1,bound,read,verified,,0,0,0,0,,,,NO_GATE,,Present,Publication gap
+074195E,1719c3ba-1ddf-483e-935e-c750124ba99c,1,1,1,bound,read,,,0,0,0,0,,,,NO_GATE,,Present,Publication gap
+074199A,1719c3ba-1ddf-483e-935e-c750124ba99c,1,1,1,bound,read,verified,,0,0,0,0,,,,NO_GATE,,Present,Publication gap
+074452D,1719c3ba-1ddf-483e-935e-c750124ba99c,1,1,1,bound,read,verified,,0,0,0,0,,,,NO_GATE,,Present,Publication gap
+075674D,1719c3ba-1ddf-483e-935e-c750124ba99c,1,1,1,bound,read,verified,,0,0,0,0,,,,NO_GATE,,Present,Publication gap
+079492M,1719c3ba-1ddf-483e-935e-c750124ba99c,1,1,1,bound,read,verified,,0,0,0,0,,,,NO_GATE,,Present,Publication gap
+079495G,1719c3ba-1ddf-483e-935e-c750124ba99c,1,1,0,bound,read,verified,,0,0,0,0,,,,,,Present,No matching intake decision
+079498E,1719c3ba-1ddf-483e-935e-c750124ba99c,1,1,1,bound,read,verified,,0,0,0,0,,,,NO_GATE,,Present,Publication gap
+080224K,1719c3ba-1ddf-483e-935e-c750124ba99c,1,1,1,bound,read,verified,,0,0,0,0,,,,NO_GATE,,Present,Publication gap
+082919G,1719c3ba-1ddf-483e-935e-c750124ba99c,1,1,0,bound,identity_mismatch,found,,0,0,0,0,,,,,,Present,No matching intake decision
+083030G,1719c3ba-1ddf-483e-935e-c750124ba99c,1,1,1,bound,read,verified,,0,0,0,0,,,,NO_GATE,,Present,Publication gap
+084080M,1719c3ba-1ddf-483e-935e-c750124ba99c,1,1,1,bound,read,verified,,0,0,0,0,,,,NO_GATE,,Present,Publication gap
+084731C,1719c3ba-1ddf-483e-935e-c750124ba99c,1,1,1,bound,read,verified,,0,0,0,0,,,,NO_GATE,,Present,Publication gap
+084733A,1719c3ba-1ddf-483e-935e-c750124ba99c,1,1,1,bound,read,verified,,0,0,0,0,,,,NO_GATE,,Present,Publication gap
+084734M,1719c3ba-1ddf-483e-935e-c750124ba99c,1,1,1,bound,read,verified,,0,0,0,0,,,,NO_GATE,,Present,Publication gap
+084736J,1719c3ba-1ddf-483e-935e-c750124ba99c,1,1,1,bound,read,verified,,0,0,0,0,,,,NO_GATE,,Present,Publication gap
+085662C,1719c3ba-1ddf-483e-935e-c750124ba99c,1,1,1,bound,read,,,0,0,0,0,,,,NO_GATE,,Present,Publication gap
+085665M,1719c3ba-1ddf-483e-935e-c750124ba99c,1,1,1,bound,read,verified,,0,0,0,0,,,,NO_GATE,,Present,Publication gap
+086124K,1719c3ba-1ddf-483e-935e-c750124ba99c,1,1,1,bound,read,verified,,0,0,0,0,,,,NO_GATE,,Present,Publication gap
+087773B,1719c3ba-1ddf-483e-935e-c750124ba99c,1,1,1,bound,read,verified,,0,0,0,0,,,,NO_GATE,,Present,Publication gap
+088189K,1719c3ba-1ddf-483e-935e-c750124ba99c,1,1,1,bound,read,verified,,0,0,0,0,,,,NO_GATE,,Present,Publication gap
+088190F,1719c3ba-1ddf-483e-935e-c750124ba99c,1,1,1,bound,fetch_failed,found,,0,0,0,0,,,,NO_GATE,,Present,Publication gap
+088191E,1719c3ba-1ddf-483e-935e-c750124ba99c,1,1,1,bound,read,verified,,0,0,0,0,,,,NO_GATE,,Present,Publication gap
+088712G,1719c3ba-1ddf-483e-935e-c750124ba99c,1,1,1,bound,read,verified,,0,0,0,0,,,,NO_GATE,,Present,Publication gap
+088714E,1719c3ba-1ddf-483e-935e-c750124ba99c,1,1,1,bound,read,verified,,0,0,0,0,,,,NO_GATE,,Present,Publication gap
+088716C,1719c3ba-1ddf-483e-935e-c750124ba99c,1,1,1,bound,read,verified,,0,0,0,0,,,,NO_GATE,,Present,Publication gap
+089201M,1719c3ba-1ddf-483e-935e-c750124ba99c,1,1,1,bound,read,verified,,0,0,0,0,,,,NO_GATE,,Present,Publication gap
+089203J,1719c3ba-1ddf-483e-935e-c750124ba99c,1,1,1,bound,read,verified,,0,0,0,0,,,,NO_GATE,,Present,Publication gap
+089205G,1719c3ba-1ddf-483e-935e-c750124ba99c,1,1,1,bound,read,,,0,0,0,0,,,,NO_GATE,,Present,Publication gap
+089210K,1719c3ba-1ddf-483e-935e-c750124ba99c,1,1,1,bound,read,verified,,0,0,0,0,,,,NO_GATE,,Present,Publication gap
+089211J,1719c3ba-1ddf-483e-935e-c750124ba99c,1,1,1,bound,read,verified,,0,0,0,0,,,,NO_GATE,,Present,Publication gap
+089212G,1719c3ba-1ddf-483e-935e-c750124ba99c,1,1,1,bound,read,verified,,0,0,0,0,,,,NO_GATE,,Present,Publication gap
+089215E,1719c3ba-1ddf-483e-935e-c750124ba99c,1,1,1,bound,read,verified,,0,0,0,0,,,,NO_GATE,,Present,Publication gap
+089386G,1719c3ba-1ddf-483e-935e-c750124ba99c,1,1,1,bound,read,verified,,0,0,0,0,,,,NO_GATE,,Present,Publication gap
+089429B,1719c3ba-1ddf-483e-935e-c750124ba99c,1,1,1,bound,read,verified,,0,0,0,0,,,,NO_GATE,,Present,Publication gap
+089438A,1719c3ba-1ddf-483e-935e-c750124ba99c,1,1,1,bound,read,verified,,0,0,0,0,,,,NO_GATE,,Present,Publication gap
+089442E,1719c3ba-1ddf-483e-935e-c750124ba99c,1,1,1,bound,read,verified,,0,0,0,0,,,,NO_GATE,,Present,Publication gap
+092783B,1719c3ba-1ddf-483e-935e-c750124ba99c,1,1,1,bound,read,verified,,0,0,0,0,,,,NO_GATE,,Present,Publication gap
+094541D,1719c3ba-1ddf-483e-935e-c750124ba99c,1,1,1,bound,read,verified,,0,0,0,0,,,,NO_GATE,,Present,Publication gap
+095723A,1719c3ba-1ddf-483e-935e-c750124ba99c,1,1,1,bound,read,verified,,0,0,0,0,,,,NO_GATE,,Present,Publication gap
+095724M,1719c3ba-1ddf-483e-935e-c750124ba99c,1,1,1,bound,read,verified,,0,0,0,0,,,,NO_GATE,,Present,Publication gap
+095774A,1719c3ba-1ddf-483e-935e-c750124ba99c,1,1,1,bound,read,,,0,0,0,0,,,,NO_GATE,,Present,Publication gap
+095799C,1719c3ba-1ddf-483e-935e-c750124ba99c,1,1,1,bound,read,verified,,0,0,0,0,,,,NO_GATE,,Present,Publication gap
+096601C,1719c3ba-1ddf-483e-935e-c750124ba99c,1,1,1,bound,read,verified,,0,0,0,0,,,,NO_GATE,,Present,Publication gap
+096602B,1719c3ba-1ddf-483e-935e-c750124ba99c,1,1,1,bound,read,verified,,0,0,0,0,,,,NO_GATE,,Present,Publication gap
+096605K,1719c3ba-1ddf-483e-935e-c750124ba99c,1,1,0,bound,read,verified,,0,0,0,0,,,,,,Present,No matching intake decision
+097540C,1719c3ba-1ddf-483e-935e-c750124ba99c,1,1,1,bound,read,verified,,0,0,0,0,,,,NO_GATE,,Present,Publication gap
+098472B,1719c3ba-1ddf-483e-935e-c750124ba99c,1,1,1,bound,read,verified,,0,0,0,0,,,,NO_GATE,,Present,Publication gap
+099346M,1719c3ba-1ddf-483e-935e-c750124ba99c,1,1,1,bound,read,verified,,0,0,0,0,,,,NO_GATE,,Present,Publication gap
+099363K,1719c3ba-1ddf-483e-935e-c750124ba99c,1,1,1,bound,read,verified,,0,0,0,0,,,,NO_GATE,,Present,Publication gap
+103728C,1719c3ba-1ddf-483e-935e-c750124ba99c,1,1,1,bound,read,verified,,0,0,0,0,,,,NO_GATE,,Present,Publication gap
+105744J,1719c3ba-1ddf-483e-935e-c750124ba99c,1,1,1,bound,read,verified,,0,0,0,0,,,,NO_GATE,,Present,Publication gap
+105990F,1719c3ba-1ddf-483e-935e-c750124ba99c,1,1,1,bound,read,verified,,0,0,0,0,,,,NO_GATE,,Present,Publication gap
+106080C,1719c3ba-1ddf-483e-935e-c750124ba99c,1,1,1,bound,read,verified,,0,0,0,0,,,,NO_GATE,,Present,Publication gap
+107229A,1719c3ba-1ddf-483e-935e-c750124ba99c,1,1,1,bound,read,verified,,0,0,0,0,,,,NO_GATE,,Present,Publication gap
+109090K,1719c3ba-1ddf-483e-935e-c750124ba99c,1,1,1,bound,read,verified,,0,0,0,0,,,,NO_GATE,,Present,Publication gap
+109098B,1719c3ba-1ddf-483e-935e-c750124ba99c,1,1,1,bound,read,verified,,0,0,0,0,,,,NO_GATE,,Present,Publication gap
+109243J,1719c3ba-1ddf-483e-935e-c750124ba99c,1,1,1,bound,read,,,0,0,0,0,,,,NO_GATE,,Present,Publication gap
+110869J,1719c3ba-1ddf-483e-935e-c750124ba99c,1,1,1,bound,read,verified,,0,0,0,0,,,,NO_GATE,,Present,Publication gap
+110871D,1719c3ba-1ddf-483e-935e-c750124ba99c,1,1,1,bound,read,verified,,0,0,0,0,,,,NO_GATE,,Present,Publication gap
+110873B,1719c3ba-1ddf-483e-935e-c750124ba99c,1,1,1,bound,read,verified,,0,0,0,0,,,,NO_GATE,,Present,Publication gap
+110875M,1719c3ba-1ddf-483e-935e-c750124ba99c,1,1,1,bound,read,verified,,0,0,0,0,,,,NO_GATE,,Present,Publication gap
+110876K,1719c3ba-1ddf-483e-935e-c750124ba99c,1,1,1,bound,read,verified,,0,0,0,0,,,,NO_GATE,,Present,Publication gap
+110879G,1719c3ba-1ddf-483e-935e-c750124ba99c,1,1,1,bound,read,verified,,0,0,0,0,,,,NO_GATE,,Present,Publication gap
+111250C,1719c3ba-1ddf-483e-935e-c750124ba99c,1,1,1,bound,read,,,0,0,0,0,,,,NO_GATE,,Present,Publication gap
+111859C,1719c3ba-1ddf-483e-935e-c750124ba99c,1,0,0,bound,read,verified,,0,0,0,0,,,,,,No 2027 fee read,No matching intake decision
+113137K,1719c3ba-1ddf-483e-935e-c750124ba99c,1,1,1,bound,read,verified,,0,0,0,0,,,,NO_GATE,,Present,Publication gap
+113851F,1719c3ba-1ddf-483e-935e-c750124ba99c,1,1,1,bound,read,verified,,0,0,0,0,,,,NO_GATE,,Present,Publication gap
+114981K,1719c3ba-1ddf-483e-935e-c750124ba99c,1,1,1,bound,read,,,0,0,0,0,,,,NO_GATE,,Present,Publication gap
+120235E,1719c3ba-1ddf-483e-935e-c750124ba99c,1,1,1,bound,read,verified,,0,0,0,0,,,,NO_GATE,,Present,Publication gap
+120236D,1719c3ba-1ddf-483e-935e-c750124ba99c,1,1,1,bound,read,verified,,0,0,0,0,,,,NO_GATE,,Present,Publication gap
+121178A,1719c3ba-1ddf-483e-935e-c750124ba99c,1,1,1,bound,read,verified,,0,0,0,0,,,,NO_GATE,,Present,Publication gap
+001603J,1822b40a-8b13-44dc-8c37-106ae31bb447,1,0,1,bound,read,,,0,0,0,0,,,,,,TARGET_YEAR_UNPROVED,Present
+0100473,1822b40a-8b13-44dc-8c37-106ae31bb447,1,0,1,bound,read,,,0,0,0,0,,,,,,TARGET_YEAR_UNPROVED,Present
+023103C,1822b40a-8b13-44dc-8c37-106ae31bb447,1,0,1,bound,read,,,0,0,0,0,,,,,,TARGET_YEAR_UNPROVED,Present
+029749E,1822b40a-8b13-44dc-8c37-106ae31bb447,1,0,1,bound,read,,,0,0,0,0,,,,,,TARGET_YEAR_UNPROVED,Present
+032796E,1822b40a-8b13-44dc-8c37-106ae31bb447,1,0,1,bound,read,,,0,0,0,0,,,,,,TARGET_YEAR_UNPROVED,Present
+095151K,1822b40a-8b13-44dc-8c37-106ae31bb447,1,0,1,bound,read,,,0,0,0,0,,,,,,TARGET_YEAR_UNPROVED,Present
+102643E,1822b40a-8b13-44dc-8c37-106ae31bb447,1,0,1,bound,read,,,0,0,0,0,,,,,,TARGET_YEAR_UNPROVED,Present
+106659J,1822b40a-8b13-44dc-8c37-106ae31bb447,1,1,0,bound,read,verified,,0,0,0,0,,,,,,Present,No matching intake decision
+111332A,1822b40a-8b13-44dc-8c37-106ae31bb447,1,0,1,bound,read,,,0,0,0,0,,,,,,TARGET_YEAR_UNPROVED,Present
+111333M,1822b40a-8b13-44dc-8c37-106ae31bb447,1,0,1,bound,read,,,0,0,0,0,,,,,,TARGET_YEAR_UNPROVED,Present
+113784A,1822b40a-8b13-44dc-8c37-106ae31bb447,1,0,1,bound,read,,,0,0,0,0,,,,,,TARGET_YEAR_UNPROVED,Present
+114390M,1822b40a-8b13-44dc-8c37-106ae31bb447,1,0,1,bound,read,verified,,0,0,0,0,,,,,,TARGET_YEAR_UNPROVED,Present
+115617M,1822b40a-8b13-44dc-8c37-106ae31bb447,1,0,1,bound,read,,,0,0,0,0,,,,,,TARGET_YEAR_UNPROVED,Present
+116127K,1822b40a-8b13-44dc-8c37-106ae31bb447,1,1,0,bound,read,verified,,0,0,0,0,,,,,,Present,No matching intake decision
+116244E,1822b40a-8b13-44dc-8c37-106ae31bb447,1,0,1,bound,read,verified,,0,0,0,0,,,,,,Course identity unresolved,Present
+117170K,1822b40a-8b13-44dc-8c37-106ae31bb447,1,0,1,bound,read,,,0,0,0,0,,,,,,TARGET_YEAR_UNPROVED,Present
+117171J,1822b40a-8b13-44dc-8c37-106ae31bb447,1,0,1,bound,read,,,0,0,0,0,,,,,,TARGET_YEAR_UNPROVED,Present
+117172H,1822b40a-8b13-44dc-8c37-106ae31bb447,1,0,1,bound,read,,,0,0,0,0,,,,,,TARGET_YEAR_UNPROVED,Present
+117173G,1822b40a-8b13-44dc-8c37-106ae31bb447,1,0,1,bound,read,,,0,0,0,0,,,,,,TARGET_YEAR_UNPROVED,Present
+001058G,22657140-1cb0-4fa7-91df-90518ea8b35b,1,0,0,bound,read,queued,,0,0,0,0,,approved,,,,No 2027 fee read,No 2027 intake read
+038393J,22657140-1cb0-4fa7-91df-90518ea8b35b,1,0,0,bound,read,verified,,0,0,0,0,,,,,,No 2027 fee read,No matching intake decision
+061905J,22657140-1cb0-4fa7-91df-90518ea8b35b,1,0,0,bound,read,verified,,0,0,0,0,,,,,,No 2027 fee read,No matching intake decision
+084279G,22657140-1cb0-4fa7-91df-90518ea8b35b,0,0,1,bound,read,verified,NO_HISTORY,0,0,0,0,,,,,,Official link missing,Present
+085793C,22657140-1cb0-4fa7-91df-90518ea8b35b,1,0,0,bound,read,queued,,0,0,0,0,,approved,,,,No 2027 fee read,No 2027 intake read
+098445E,22657140-1cb0-4fa7-91df-90518ea8b35b,1,0,0,bound,read,verified,,0,0,0,0,,,,,,No 2027 fee read,No matching intake decision
+031769E,2c4f515c-c146-4e90-ba8a-294130aa1f40,0,0,0,mismatch,read,verified,inactive,0,0,0,0,,,,,,Official link missing,Official link missing
+056390G,2c4f515c-c146-4e90-ba8a-294130aa1f40,0,1,1,mismatch,read,verified,unverified,0,0,0,0,,,,,,Present,Present
+0100318,349da14b-66b1-4c57-9dfd-6f9c36412432,1,0,1,bound,read,verified,,0,0,0,0,,,,,,Course identity unresolved,Present
+060728G,349da14b-66b1-4c57-9dfd-6f9c36412432,1,0,1,bound,read,verified,,0,0,0,0,,,,,,No portable fee proof,Present
+063366D,349da14b-66b1-4c57-9dfd-6f9c36412432,1,0,1,bound,read,verified,,0,0,0,0,,,,,,Course identity unresolved,Present
+063370G,349da14b-66b1-4c57-9dfd-6f9c36412432,1,0,1,bound,read,verified,,0,0,0,0,,,,,,Course identity unresolved,Present
+067096M,349da14b-66b1-4c57-9dfd-6f9c36412432,1,0,1,bound,read,verified,,0,0,0,0,,,,,,No portable fee proof,Present
+074406K,349da14b-66b1-4c57-9dfd-6f9c36412432,1,0,0,bound,read,verified,,0,0,0,0,,,,,,Course identity unresolved,No 2027 intake read
+075583G,349da14b-66b1-4c57-9dfd-6f9c36412432,1,0,1,bound,read,verified,,0,0,0,0,,,,,,Course identity unresolved,Present
+075585E,349da14b-66b1-4c57-9dfd-6f9c36412432,1,0,0,bound,read,verified,,0,0,0,0,,,,,,Course identity unresolved,No 2027 intake read
+078917K,349da14b-66b1-4c57-9dfd-6f9c36412432,1,0,1,bound,read,verified,,0,0,0,0,,,,,,No portable fee proof,Present
+079129G,349da14b-66b1-4c57-9dfd-6f9c36412432,1,0,0,bound,read,verified,,0,0,0,0,,,,,,Course identity unresolved,No matching intake decision
+085378G,349da14b-66b1-4c57-9dfd-6f9c36412432,1,0,0,bound,read,verified,,0,0,0,0,,,,,,Course identity unresolved,No matching intake decision
+085632J,349da14b-66b1-4c57-9dfd-6f9c36412432,1,0,1,bound,read,verified,,0,0,0,0,,,,,,No portable fee proof,Present
+087852C,349da14b-66b1-4c57-9dfd-6f9c36412432,1,0,0,bound,read,verified,,0,0,0,0,,,,,,Course identity unresolved,No matching intake decision
+088383G,349da14b-66b1-4c57-9dfd-6f9c36412432,1,0,1,bound,read,verified,,0,0,0,0,,,,,,Course identity unresolved,Present
+088387D,349da14b-66b1-4c57-9dfd-6f9c36412432,1,0,1,bound,read,verified,,0,0,0,0,,,,,,No portable fee proof,Present
+088397B,349da14b-66b1-4c57-9dfd-6f9c36412432,1,0,1,bound,read,verified,,0,0,0,0,,,,,,No portable fee proof,Present
+088398A,349da14b-66b1-4c57-9dfd-6f9c36412432,1,0,1,bound,read,verified,,0,0,0,0,,,,,,No portable fee proof,Present
+088404G,349da14b-66b1-4c57-9dfd-6f9c36412432,1,0,1,bound,read,verified,,0,0,0,0,,,,,,Course identity unresolved,Present
+088406F,349da14b-66b1-4c57-9dfd-6f9c36412432,1,0,1,bound,read,verified,,0,0,0,0,,,,,,No portable fee proof,Present
+088407E,349da14b-66b1-4c57-9dfd-6f9c36412432,1,0,1,bound,read,verified,,0,0,0,0,,,,,,No portable fee proof,Present
+088408D,349da14b-66b1-4c57-9dfd-6f9c36412432,1,0,1,bound,read,verified,,0,0,0,0,,,,,,No portable fee proof,Present
+092167D,349da14b-66b1-4c57-9dfd-6f9c36412432,1,0,1,bound,read,verified,,0,0,0,0,,,,,,No portable fee proof,Present
+092168C,349da14b-66b1-4c57-9dfd-6f9c36412432,1,0,1,bound,read,verified,,0,0,0,0,,,,,,No portable fee proof,Present
+092508K,349da14b-66b1-4c57-9dfd-6f9c36412432,1,0,1,bound,read,verified,,0,0,0,0,,,,,,No portable fee proof,Present
+092512C,349da14b-66b1-4c57-9dfd-6f9c36412432,1,0,0,bound,read,verified,,0,0,0,0,,,,,,Course identity unresolved,No 2027 intake read
+092696A,349da14b-66b1-4c57-9dfd-6f9c36412432,1,0,1,bound,read,verified,,0,0,0,0,,,,,,Course identity unresolved,Present
+092704F,349da14b-66b1-4c57-9dfd-6f9c36412432,1,0,1,bound,read,verified,,0,0,0,0,,,,,,No portable fee proof,Present
+092705E,349da14b-66b1-4c57-9dfd-6f9c36412432,1,0,1,bound,read,verified,,0,0,0,0,,,,,,No portable fee proof,Present
+092708B,349da14b-66b1-4c57-9dfd-6f9c36412432,1,0,0,bound,read,verified,,0,0,0,0,,,,,,Course identity unresolved,No 2027 intake read
+095827D,349da14b-66b1-4c57-9dfd-6f9c36412432,1,0,0,bound,read,verified,,0,0,0,0,,,,,,Course identity unresolved,No 2027 intake read
+095879C,349da14b-66b1-4c57-9dfd-6f9c36412432,1,0,1,bound,read,verified,,0,0,0,0,,,,,,No portable fee proof,Present
+097336G,349da14b-66b1-4c57-9dfd-6f9c36412432,1,0,0,bound,read,verified,,0,0,0,0,,,,,,Course identity unresolved,No matching intake decision
+097341K,349da14b-66b1-4c57-9dfd-6f9c36412432,1,0,0,bound,read,verified,,0,0,0,0,,,,,,Course identity unresolved,No 2027 intake read
+111771M,349da14b-66b1-4c57-9dfd-6f9c36412432,1,0,1,bound,read,verified,,0,0,0,0,,,,,,No portable fee proof,Present
+113000E,349da14b-66b1-4c57-9dfd-6f9c36412432,1,0,0,bound,read,verified,,0,0,0,0,,,,,,Course identity unresolved,No matching intake decision
+118323A,349da14b-66b1-4c57-9dfd-6f9c36412432,1,0,0,bound,read,verified,,0,0,0,0,,,,,,Course identity unresolved,No matching intake decision
+0100794,42ea5eb7-d243-4e4d-a780-22858a090377,0,0,0,mismatch,read,verified,unverified,0,0,0,0,,,,,,Official link missing,Official link missing
+0100795,42ea5eb7-d243-4e4d-a780-22858a090377,0,0,0,mismatch,read,verified,unverified,0,0,0,0,,,,,,Official link missing,Official link missing
+026640J,42ea5eb7-d243-4e4d-a780-22858a090377,0,0,0,mismatch,read,verified,unverified,0,0,0,0,,,,,,Official link missing,Official link missing
+026642G,42ea5eb7-d243-4e4d-a780-22858a090377,0,0,0,mismatch,read,verified,unverified,0,0,0,0,,,,,,Official link missing,Official link missing
+028845B,42ea5eb7-d243-4e4d-a780-22858a090377,0,0,0,mismatch,read,verified,unverified,0,0,0,0,,,,,,Official link missing,Official link missing
+028846A,42ea5eb7-d243-4e4d-a780-22858a090377,0,0,0,mismatch,read,verified,unverified,0,0,0,0,,,,,,Official link missing,Official link missing
+041913G,42ea5eb7-d243-4e4d-a780-22858a090377,0,0,0,mismatch,read,verified,unverified,0,0,0,0,,,,,,Official link missing,Official link missing
+063008D,42ea5eb7-d243-4e4d-a780-22858a090377,0,0,0,mismatch,read,verified,unverified,0,0,0,0,,,,,,Official link missing,Official link missing
+063014F,42ea5eb7-d243-4e4d-a780-22858a090377,0,0,0,mismatch,read,verified,unverified,0,0,0,0,,,,,,Official link missing,Official link missing
+065370C,42ea5eb7-d243-4e4d-a780-22858a090377,0,0,0,mismatch,read,verified,unverified,0,0,0,0,,,,,,Official link missing,Official link missing
+066415J,42ea5eb7-d243-4e4d-a780-22858a090377,0,0,0,mismatch,read,verified,unverified,0,0,0,0,,,,,,Official link missing,Official link missing
+066893A,42ea5eb7-d243-4e4d-a780-22858a090377,0,0,0,mismatch,read,verified,unverified,0,0,0,0,,,,,,Official link missing,Official link missing
+070697D,42ea5eb7-d243-4e4d-a780-22858a090377,0,0,0,mismatch,read,verified,unverified,0,0,0,0,,,,,,Official link missing,Official link missing
+072637M,42ea5eb7-d243-4e4d-a780-22858a090377,0,0,0,mismatch,read,verified,unverified,0,0,0,0,,,,,,Official link missing,Official link missing
+072639J,42ea5eb7-d243-4e4d-a780-22858a090377,0,0,0,mismatch,read,verified,unverified,0,0,0,0,,,,,,Official link missing,Official link missing
+074096G,42ea5eb7-d243-4e4d-a780-22858a090377,0,0,0,mismatch,read,verified,unverified,0,0,0,0,,,,,,Official link missing,Official link missing
+076977C,42ea5eb7-d243-4e4d-a780-22858a090377,0,0,0,mismatch,read,verified,unverified,0,0,0,0,,,,,,Official link missing,Official link missing
+078425G,42ea5eb7-d243-4e4d-a780-22858a090377,0,0,0,mismatch,read,verified,unverified,0,0,0,0,,,,,,Official link missing,Official link missing
+079913F,42ea5eb7-d243-4e4d-a780-22858a090377,0,0,0,mismatch,read,verified,unverified,0,0,0,0,,,,,,Official link missing,Official link missing
+080426M,42ea5eb7-d243-4e4d-a780-22858a090377,0,0,0,mismatch,read,verified,unverified,0,0,0,0,,,,,,Official link missing,Official link missing
+080427K,42ea5eb7-d243-4e4d-a780-22858a090377,0,0,0,mismatch,read,verified,unverified,0,0,0,0,,,,,,Official link missing,Official link missing
+081796K,42ea5eb7-d243-4e4d-a780-22858a090377,0,0,0,mismatch,read,verified,unverified,0,0,0,0,,,,,,Official link missing,Official link missing
+084892G,42ea5eb7-d243-4e4d-a780-22858a090377,0,0,0,mismatch,read,verified,unverified,0,0,0,0,,,,,,Official link missing,Official link missing
+084896D,42ea5eb7-d243-4e4d-a780-22858a090377,1,1,1,bound,read,,,0,0,0,0,,,NO_GATE,,,Publication gap,Present
+088621K,42ea5eb7-d243-4e4d-a780-22858a090377,0,0,0,mismatch,read,verified,unverified,0,0,0,0,,,,,,Official link missing,Official link missing
+090700D,42ea5eb7-d243-4e4d-a780-22858a090377,0,0,0,mismatch,read,verified,unverified,0,0,0,0,,,,,,Official link missing,Official link missing
+097013D,42ea5eb7-d243-4e4d-a780-22858a090377,0,0,0,mismatch,read,verified,unverified,0,0,0,0,,,,,,Official link missing,Official link missing
+098459K,42ea5eb7-d243-4e4d-a780-22858a090377,0,0,0,mismatch,read,verified,unverified,0,0,0,0,,,,,,Official link missing,Official link missing
+098460F,42ea5eb7-d243-4e4d-a780-22858a090377,0,0,0,mismatch,read,verified,unverified,0,0,0,0,,,,,,Official link missing,Official link missing
+098464B,42ea5eb7-d243-4e4d-a780-22858a090377,0,0,0,mismatch,read,verified,unverified,0,0,0,0,,,,,,Official link missing,Official link missing
+099037B,42ea5eb7-d243-4e4d-a780-22858a090377,1,0,1,bound,read,verified,,0,0,0,0,,,,,,Course identity unresolved,Present
+115025B,42ea5eb7-d243-4e4d-a780-22858a090377,0,0,0,mismatch,read,verified,unverified,0,0,0,0,,,,,,Official link missing,Official link missing
+115026A,42ea5eb7-d243-4e4d-a780-22858a090377,0,0,0,mismatch,read,verified,unverified,0,0,0,0,,,,,,Official link missing,Official link missing
+115030E,42ea5eb7-d243-4e4d-a780-22858a090377,0,0,0,mismatch,read,verified,unverified,0,0,0,0,,,,,,Official link missing,Official link missing
+110742B,4d6daad6-d58d-43b3-ad22-9a5571aa4048,1,1,1,bound,read,,,0,0,0,0,,,NO_GATE,,,Publication gap,Present
+110743A,4d6daad6-d58d-43b3-ad22-9a5571aa4048,1,1,1,bound,read,,,0,0,0,0,,,NO_GATE,,,Publication gap,Present
+022037E,4f86e09a-557c-4544-a0a3-3eb5dc8468a9,1,1,0,bound,read,verified,,3,0,3,0,,,,,,Present,No matching intake decision
+030972K,4f86e09a-557c-4544-a0a3-3eb5dc8468a9,1,1,0,bound,read,verified,,4,0,4,0,,,,,,Present,No matching intake decision
+062798K,4f86e09a-557c-4544-a0a3-3eb5dc8468a9,1,1,0,bound,read,verified,,1,0,1,0,,,,,,Present,No matching intake decision
+062804F,4f86e09a-557c-4544-a0a3-3eb5dc8468a9,1,0,0,bound,read,,,0,0,0,0,,,,,,No 2027 fee read,No matching intake decision
+062906M,4f86e09a-557c-4544-a0a3-3eb5dc8468a9,1,1,0,bound,read,verified,,0,0,0,0,,,,,,Present,No matching intake decision
+069741D,4f86e09a-557c-4544-a0a3-3eb5dc8468a9,1,1,0,bound,read,verified,,0,0,0,0,,,,,,Present,No matching intake decision
+075223J,4f86e09a-557c-4544-a0a3-3eb5dc8468a9,0,0,0,bound,read,verified,inactive,0,0,0,0,,,,,,Official link missing,Official link missing
+077460B,4f86e09a-557c-4544-a0a3-3eb5dc8468a9,0,0,0,bound,read,verified,inactive,0,0,0,0,,,,,,Official link missing,Official link missing
+083527D,4f86e09a-557c-4544-a0a3-3eb5dc8468a9,1,1,0,bound,identity_mismatch,none,,3,3,0,0,019479E,,,,,Present,No matching intake decision
+087774A,4f86e09a-557c-4544-a0a3-3eb5dc8468a9,1,1,0,bound,read,verified,,3,0,3,0,,,,,,Present,No matching intake decision
+089313C,4f86e09a-557c-4544-a0a3-3eb5dc8468a9,1,1,0,bound,read,,,1,0,1,0,,,,,,Present,No matching intake decision
+093397D,4f86e09a-557c-4544-a0a3-3eb5dc8468a9,0,0,0,bound,read,verified,inactive,0,0,0,0,,,,,,Official link missing,Official link missing
+095556M,4f86e09a-557c-4544-a0a3-3eb5dc8468a9,1,1,0,bound,read,verified,,1,0,1,0,,,,,,Present,No matching intake decision
+095691D,4f86e09a-557c-4544-a0a3-3eb5dc8468a9,1,1,0,bound,read,,,1,0,1,0,,,,,,Present,No matching intake decision
+102578J,4f86e09a-557c-4544-a0a3-3eb5dc8468a9,1,1,0,bound,read,,,0,0,0,0,,,,,,Present,No matching intake decision
+104541F,4f86e09a-557c-4544-a0a3-3eb5dc8468a9,0,0,0,bound,read,verified,inactive,0,0,0,0,,,,,,Official link missing,Official link missing
+104800C,4f86e09a-557c-4544-a0a3-3eb5dc8468a9,1,1,0,bound,read,,,4,0,4,0,,,,,,Present,No matching intake decision
+104803M,4f86e09a-557c-4544-a0a3-3eb5dc8468a9,1,1,0,bound,read,verified,,1,0,1,0,,,,,,Present,No matching intake decision
+104952J,4f86e09a-557c-4544-a0a3-3eb5dc8468a9,0,0,0,bound,read,verified,inactive,0,0,0,0,,,,,,Official link missing,Official link missing
+106469D,4f86e09a-557c-4544-a0a3-3eb5dc8468a9,0,0,0,bound,read,verified,inactive,0,0,0,0,,,,,,Official link missing,Official link missing
+106754K,4f86e09a-557c-4544-a0a3-3eb5dc8468a9,1,0,0,bound,read,,,2,0,2,0,,,,,,No 2027 fee read,No matching intake decision
+106758F,4f86e09a-557c-4544-a0a3-3eb5dc8468a9,1,0,0,bound,read,verified,,2,0,2,0,,,,,,No 2027 fee read,No matching intake decision
+106836H,4f86e09a-557c-4544-a0a3-3eb5dc8468a9,1,1,0,bound,read,,,0,0,0,0,,,,,,Present,No matching intake decision
+106837G,4f86e09a-557c-4544-a0a3-3eb5dc8468a9,1,0,0,bound,read,,,2,0,2,0,,,,,,No 2027 fee read,No matching intake decision
+107437D,4f86e09a-557c-4544-a0a3-3eb5dc8468a9,0,0,0,bound,read,verified,inactive,0,0,0,0,,,,,,Official link missing,Official link missing
+107719E,4f86e09a-557c-4544-a0a3-3eb5dc8468a9,0,0,0,bound,read,verified,inactive,0,0,0,0,,,,,,Official link missing,Official link missing
+110603B,4f86e09a-557c-4544-a0a3-3eb5dc8468a9,0,1,0,bound,read,verified,inactive,0,0,0,0,,,,,,Present,Official link missing
+114007A,4f86e09a-557c-4544-a0a3-3eb5dc8468a9,1,1,0,bound,read,verified,,2,0,2,0,,,,,,Present,No matching intake decision
+119013G,4f86e09a-557c-4544-a0a3-3eb5dc8468a9,1,0,0,bound,read,,,0,0,0,0,,,,,,No 2027 fee read,No matching intake decision
+119509E,4f86e09a-557c-4544-a0a3-3eb5dc8468a9,1,1,0,bound,read,verified,,3,3,0,0,0100864,,,,,Present,No matching intake decision
+119510A,4f86e09a-557c-4544-a0a3-3eb5dc8468a9,1,1,0,bound,read,verified,,3,0,3,0,,,,,,Present,No matching intake decision
+119511M,4f86e09a-557c-4544-a0a3-3eb5dc8468a9,1,1,0,bound,read,verified,,3,0,3,0,,,,,,Present,No matching intake decision
+052603J,543b87b8-f0dd-4bc7-80d6-76252cfaabec,1,0,0,bound,identity_mismatch,none,,0,0,0,0,,,,,,Course identity unresolved,No matching intake decision
+059818D,543b87b8-f0dd-4bc7-80d6-76252cfaabec,1,1,0,bound,read,verified,,0,0,0,0,,,,,,Present,No matching intake decision
+083175A,543b87b8-f0dd-4bc7-80d6-76252cfaabec,1,1,0,bound,identity_mismatch,none,,0,0,0,0,,,,,,Present,No matching intake decision
+097641J,543b87b8-f0dd-4bc7-80d6-76252cfaabec,1,1,0,bound,identity_mismatch,none,,0,0,0,0,,,,,,Present,No matching intake decision
+098599J,543b87b8-f0dd-4bc7-80d6-76252cfaabec,1,1,0,bound,read,verified,,0,0,0,0,,,,,,Present,No matching intake decision
+102559A,543b87b8-f0dd-4bc7-80d6-76252cfaabec,1,1,0,bound,identity_mismatch,none,,0,0,0,0,,,,,,Present,No matching intake decision
+116952K,543b87b8-f0dd-4bc7-80d6-76252cfaabec,0,0,0,bound,read,verified,inactive,0,0,0,0,,,,,,Official link missing,Official link missing
+116953J,543b87b8-f0dd-4bc7-80d6-76252cfaabec,0,0,0,bound,read,verified,inactive,0,0,0,0,,,,,,Official link missing,Official link missing
+116957E,543b87b8-f0dd-4bc7-80d6-76252cfaabec,0,0,0,bound,read,verified,inactive,0,0,0,0,,,,,,Official link missing,Official link missing
+116958D,543b87b8-f0dd-4bc7-80d6-76252cfaabec,0,0,0,bound,read,verified,inactive,0,0,0,0,,,,,,Official link missing,Official link missing
+116961J,543b87b8-f0dd-4bc7-80d6-76252cfaabec,0,0,0,bound,read,verified,inactive,0,0,0,0,,,,,,Official link missing,Official link missing
+116962H,543b87b8-f0dd-4bc7-80d6-76252cfaabec,0,0,0,bound,read,verified,inactive,0,0,0,0,,,,,,Official link missing,Official link missing
+121128M,543b87b8-f0dd-4bc7-80d6-76252cfaabec,1,0,1,bound,read,none,,0,0,0,0,,,,,,OFFICIAL_COURSE_BINDING_MISSING,Present
+067687K,551383f9-7732-4588-a843-dd2b97c13f6f,1,0,1,bound,read,,,0,0,0,0,,,,,,NATIVE_FEE_ROW_CONFLICT_OR_KEY_MISSING,Present
+0100420,58238b5c-07df-4140-b90f-0280f925f0c7,1,0,0,bound,read,verified,,0,0,0,0,,,,,,No 2027 fee read,No matching intake decision
+045086F,58238b5c-07df-4140-b90f-0280f925f0c7,1,0,0,bound,read,,,0,0,0,0,,,,,,No 2027 fee read,No matching intake decision
+082459G,58238b5c-07df-4140-b90f-0280f925f0c7,1,0,0,bound,read,verified,,0,0,0,0,,,,,,No 2027 fee read,No matching intake decision
+084838C,58238b5c-07df-4140-b90f-0280f925f0c7,1,0,0,bound,read,verified,,0,0,0,0,,,,,,Course identity unresolved,No matching intake decision
+089181K,58238b5c-07df-4140-b90f-0280f925f0c7,1,0,0,bound,read,,,0,0,0,0,,,,,,No 2027 fee read,No matching intake decision
+113364K,58238b5c-07df-4140-b90f-0280f925f0c7,1,0,0,bound,read,,,0,0,0,0,,,,,,No 2027 fee read,No matching intake decision
+001243F,62e61a02-9fcb-4c5e-bb11-1c43bed6eee6,1,0,0,bound,read,verified,,0,0,0,0,,,,,,No 2027 fee read,No matching intake decision
+001244E,62e61a02-9fcb-4c5e-bb11-1c43bed6eee6,1,0,0,bound,read,verified,,0,0,0,0,,,,,,No 2027 fee read,No matching intake decision
+001245D,62e61a02-9fcb-4c5e-bb11-1c43bed6eee6,1,0,0,bound,read,verified,,0,0,0,0,,,,,,No 2027 fee read,No matching intake decision
+001246C,62e61a02-9fcb-4c5e-bb11-1c43bed6eee6,1,0,0,bound,read,verified,,0,0,0,0,,,,,,No 2027 fee read,No matching intake decision
+003065C,62e61a02-9fcb-4c5e-bb11-1c43bed6eee6,1,0,0,bound,read,verified,,0,0,0,0,,,,,,No 2027 fee read,No matching intake decision
+012104D,62e61a02-9fcb-4c5e-bb11-1c43bed6eee6,1,0,0,bound,read,verified,,2,0,2,0,,,,,,No 2027 fee read,No matching intake decision
+028395A,62e61a02-9fcb-4c5e-bb11-1c43bed6eee6,1,0,0,bound,read,verified,,2,0,2,0,,,,,,No 2027 fee read,No matching intake decision
+028400J,62e61a02-9fcb-4c5e-bb11-1c43bed6eee6,1,0,0,bound,read,verified,,0,0,0,0,,,,,,No 2027 fee read,No matching intake decision
+048496G,62e61a02-9fcb-4c5e-bb11-1c43bed6eee6,1,0,0,bound,read,verified,,0,0,0,0,,,,,,No 2027 fee read,No matching intake decision
+059329K,62e61a02-9fcb-4c5e-bb11-1c43bed6eee6,1,0,0,bound,read,verified,,0,0,0,0,,,,,,No 2027 fee read,No matching intake decision
+066281G,62e61a02-9fcb-4c5e-bb11-1c43bed6eee6,1,0,0,bound,read,verified,,0,0,0,0,,,,,,No 2027 fee read,No matching intake decision
+069059M,62e61a02-9fcb-4c5e-bb11-1c43bed6eee6,1,0,0,bound,read,,,2,0,2,0,,,,,,No 2027 fee read,No matching intake decision
+072792M,62e61a02-9fcb-4c5e-bb11-1c43bed6eee6,1,0,0,bound,read,verified,,0,0,0,0,,,,,,No 2027 fee read,No matching intake decision
+072793K,62e61a02-9fcb-4c5e-bb11-1c43bed6eee6,1,1,0,bound,read,verified,,0,0,0,0,,,,,,Present,No matching intake decision
+072794J,62e61a02-9fcb-4c5e-bb11-1c43bed6eee6,1,0,0,bound,read,verified,,0,0,0,0,,,,,,No 2027 fee read,No matching intake decision
+072845C,62e61a02-9fcb-4c5e-bb11-1c43bed6eee6,1,1,0,bound,read,verified,,0,0,0,0,,,,,,Present,No matching intake decision
+072855A,62e61a02-9fcb-4c5e-bb11-1c43bed6eee6,1,0,0,bound,read,verified,,0,0,0,0,,,,,,No 2027 fee read,No matching intake decision
+072905G,62e61a02-9fcb-4c5e-bb11-1c43bed6eee6,1,1,0,bound,read,verified,,0,0,0,0,,,,,,Present,No matching intake decision
+074738A,62e61a02-9fcb-4c5e-bb11-1c43bed6eee6,1,1,0,bound,read,verified,,0,0,0,0,,,,,,Present,No matching intake decision
+075096M,62e61a02-9fcb-4c5e-bb11-1c43bed6eee6,1,0,0,bound,read,verified,,0,0,0,0,,,,,,No 2027 fee read,No matching intake decision
+078366C,62e61a02-9fcb-4c5e-bb11-1c43bed6eee6,1,1,0,bound,read,verified,,0,0,0,0,,,,,,Present,No matching intake decision
+079632D,62e61a02-9fcb-4c5e-bb11-1c43bed6eee6,1,1,0,bound,read,verified,,0,0,0,0,,,,,,Present,No matching intake decision
+083835C,62e61a02-9fcb-4c5e-bb11-1c43bed6eee6,1,0,0,bound,read,,,0,0,0,0,,,,,,No 2027 fee read,No matching intake decision
+084854C,62e61a02-9fcb-4c5e-bb11-1c43bed6eee6,1,0,0,bound,read,verified,,0,0,0,0,,,,,,No 2027 fee read,No matching intake decision
+087633C,62e61a02-9fcb-4c5e-bb11-1c43bed6eee6,1,1,0,bound,read,verified,,0,0,0,0,,,,,,Present,No matching intake decision
+087635A,62e61a02-9fcb-4c5e-bb11-1c43bed6eee6,1,1,0,bound,read,verified,,0,0,0,0,,,,,,Present,No matching intake decision
+087636M,62e61a02-9fcb-4c5e-bb11-1c43bed6eee6,1,1,0,bound,read,verified,,0,0,0,0,,,,,,Present,No matching intake decision
+087638J,62e61a02-9fcb-4c5e-bb11-1c43bed6eee6,1,1,0,bound,read,verified,,0,0,0,0,,,,,,Present,No matching intake decision
+087639G,62e61a02-9fcb-4c5e-bb11-1c43bed6eee6,1,1,0,bound,read,verified,,0,0,0,0,,,,,,Present,No matching intake decision
+091520M,62e61a02-9fcb-4c5e-bb11-1c43bed6eee6,1,1,0,bound,read,,,2,0,2,0,,,,,,Present,No matching intake decision
+091522J,62e61a02-9fcb-4c5e-bb11-1c43bed6eee6,1,0,0,bound,read,verified,,2,0,2,0,,,,,,No 2027 fee read,No matching intake decision
+092063A,62e61a02-9fcb-4c5e-bb11-1c43bed6eee6,1,1,0,bound,read,verified,,0,0,0,0,,,,,,Present,No matching intake decision
+092064M,62e61a02-9fcb-4c5e-bb11-1c43bed6eee6,1,0,0,bound,read,verified,,0,0,0,0,,,,,,No 2027 fee read,No matching intake decision
+094206G,62e61a02-9fcb-4c5e-bb11-1c43bed6eee6,1,0,0,bound,read,verified,,1,1,0,0,094205J,,,,,No 2027 fee read,No matching intake decision
+094535B,62e61a02-9fcb-4c5e-bb11-1c43bed6eee6,1,1,0,bound,read,verified,,0,0,0,0,,,,,,Present,No matching intake decision
+094536A,62e61a02-9fcb-4c5e-bb11-1c43bed6eee6,1,1,0,bound,read,verified,,0,0,0,0,,,,,,Present,No matching intake decision
+094537M,62e61a02-9fcb-4c5e-bb11-1c43bed6eee6,1,1,0,bound,read,verified,,2,0,2,0,,,,,,Present,No matching intake decision
+094794E,62e61a02-9fcb-4c5e-bb11-1c43bed6eee6,1,0,0,bound,read,,,0,0,0,0,,,,,,No 2027 fee read,No matching intake decision
+094797B,62e61a02-9fcb-4c5e-bb11-1c43bed6eee6,1,0,0,bound,read,,,2,0,2,0,,,,,,No 2027 fee read,No matching intake decision
+094802K,62e61a02-9fcb-4c5e-bb11-1c43bed6eee6,1,0,0,bound,read,verified,,0,0,0,0,,,,,,No 2027 fee read,No matching intake decision
+098260C,62e61a02-9fcb-4c5e-bb11-1c43bed6eee6,1,0,0,bound,read,verified,,0,0,0,0,,,,,,No 2027 fee read,No matching intake decision
+099678B,62e61a02-9fcb-4c5e-bb11-1c43bed6eee6,1,0,0,bound,read,verified,,0,0,0,0,,,,,,No 2027 fee read,No matching intake decision
+102889E,62e61a02-9fcb-4c5e-bb11-1c43bed6eee6,1,0,0,bound,read,,,2,0,2,0,,,,,,No 2027 fee read,No matching intake decision
+102894H,62e61a02-9fcb-4c5e-bb11-1c43bed6eee6,1,0,0,bound,deferred,verified,,2,0,2,0,,,,,,No 2027 fee read,No matching intake decision
+116960K,62e61a02-9fcb-4c5e-bb11-1c43bed6eee6,1,0,0,bound,read,verified,,2,0,2,0,,,,,,No 2027 fee read,No matching intake decision
+117155J,62e61a02-9fcb-4c5e-bb11-1c43bed6eee6,1,0,0,bound,read,verified,,2,0,2,0,,,,,,No 2027 fee read,No matching intake decision
+001292G,68022bdf-43e8-44b3-ac14-e9eed9f71e83,1,0,1,bound,read,verified,,0,0,0,0,,,,,,Course identity unresolved,Present
+006430G,68022bdf-43e8-44b3-ac14-e9eed9f71e83,1,0,1,bound,needs_render,found,,0,0,0,0,,,,,,FEE_LEVEL_BAND_MISSING,Present
+008426J,68022bdf-43e8-44b3-ac14-e9eed9f71e83,1,0,1,bound,read,,,0,0,0,0,,,,,,Course identity unresolved,Present
+009982F,68022bdf-43e8-44b3-ac14-e9eed9f71e83,1,0,1,bound,read,verified,,0,0,0,0,,,,,,Course identity unresolved,Present
+019182M,68022bdf-43e8-44b3-ac14-e9eed9f71e83,1,0,1,bound,read,verified,,0,0,0,0,,,,,,Course identity unresolved,Present
+023334K,68022bdf-43e8-44b3-ac14-e9eed9f71e83,1,0,1,bound,read,verified,,0,0,0,0,,,,,,Course identity unresolved,Present
+023939C,68022bdf-43e8-44b3-ac14-e9eed9f71e83,1,0,1,bound,read,verified,,0,0,0,0,,,,,,Course identity unresolved,Present
+050004D,68022bdf-43e8-44b3-ac14-e9eed9f71e83,1,0,1,bound,read,verified,,0,0,0,0,,,,,,Course identity unresolved,Present
+054757G,68022bdf-43e8-44b3-ac14-e9eed9f71e83,1,0,0,bound,read,verified,,0,0,0,0,,,,,,Course identity unresolved,No matching intake decision
+058362F,68022bdf-43e8-44b3-ac14-e9eed9f71e83,1,0,1,bound,read,none,,0,0,0,0,,,,,,Course identity unresolved,Present
+064059G,68022bdf-43e8-44b3-ac14-e9eed9f71e83,1,0,1,bound,needs_render,none,,0,0,0,0,,,,,,FEE_LEVEL_BAND_MISSING,Present
+068773D,68022bdf-43e8-44b3-ac14-e9eed9f71e83,1,0,1,bound,read,found,,0,0,0,0,,,,,,No portable fee proof,Present
+074185G,68022bdf-43e8-44b3-ac14-e9eed9f71e83,1,0,1,bound,read,,,0,0,0,0,,,,,,Course identity unresolved,Present
+074245M,68022bdf-43e8-44b3-ac14-e9eed9f71e83,1,0,1,bound,read,verified,,0,0,0,0,,,,,,Course identity unresolved,Present
+077102B,68022bdf-43e8-44b3-ac14-e9eed9f71e83,1,0,1,bound,read,none,,0,0,0,0,,,,,,Course identity unresolved,Present
+083632C,68022bdf-43e8-44b3-ac14-e9eed9f71e83,1,0,1,bound,read,verified,,0,0,0,0,,,,,,Course identity unresolved,Present
+084691F,68022bdf-43e8-44b3-ac14-e9eed9f71e83,1,0,1,bound,read,verified,,0,0,0,0,,,,,,Course identity unresolved,Present
+090281G,68022bdf-43e8-44b3-ac14-e9eed9f71e83,1,0,1,bound,read,verified,,0,0,0,0,,,,,,Course identity unresolved,Present
+108337M,68022bdf-43e8-44b3-ac14-e9eed9f71e83,1,0,1,bound,read,,,0,0,0,0,,,,,,Course identity unresolved,Present
+0101026,6f5cb7f7-7c70-4c06-970f-f368c3a786e2,1,1,0,bound,read,verified,,3,3,0,0,116335B,,,,,Present,No matching intake decision
+0101041,6f5cb7f7-7c70-4c06-970f-f368c3a786e2,1,1,0,bound,read,verified,,0,0,0,0,,,,,,Present,No matching intake decision
+0101046,6f5cb7f7-7c70-4c06-970f-f368c3a786e2,1,1,0,bound,read,verified,,1,0,1,0,,,,,,Present,No matching intake decision
+0101373,6f5cb7f7-7c70-4c06-970f-f368c3a786e2,1,1,0,bound,read,verified,,0,0,0,0,,,,,,Present,No matching intake decision
+0101689,6f5cb7f7-7c70-4c06-970f-f368c3a786e2,1,1,0,bound,read,verified,,0,0,0,0,,,,,,Present,No matching intake decision
+0101691,6f5cb7f7-7c70-4c06-970f-f368c3a786e2,1,1,0,bound,read,verified,,0,0,0,0,,,,,,Present,No matching intake decision
+0101693,6f5cb7f7-7c70-4c06-970f-f368c3a786e2,1,1,0,bound,read,verified,,0,0,0,0,,,,,,Present,No matching intake decision
+0102122,6f5cb7f7-7c70-4c06-970f-f368c3a786e2,1,1,0,bound,read,verified,,0,0,0,0,,,,,,Present,No matching intake decision
+060254C,6f5cb7f7-7c70-4c06-970f-f368c3a786e2,1,1,0,bound,read,verified,,0,0,0,0,,,,,,Present,No matching intake decision
+068567K,6f5cb7f7-7c70-4c06-970f-f368c3a786e2,1,1,0,bound,read,verified,,0,0,0,0,,,,,,Present,No matching intake decision
+077777C,6f5cb7f7-7c70-4c06-970f-f368c3a786e2,1,1,0,bound,read,verified,,0,0,0,0,,,,,,Present,No matching intake decision
+096877G,6f5cb7f7-7c70-4c06-970f-f368c3a786e2,1,1,0,bound,read,verified,,0,0,0,0,,,,,,Present,No matching intake decision
+097217C,6f5cb7f7-7c70-4c06-970f-f368c3a786e2,1,1,0,bound,read,verified,,0,0,0,0,,,,,,Present,No matching intake decision
+103124J,6f5cb7f7-7c70-4c06-970f-f368c3a786e2,1,1,0,bound,read,verified,,0,0,0,0,,,,,,Present,No matching intake decision
+107552A,6f5cb7f7-7c70-4c06-970f-f368c3a786e2,1,1,0,bound,read,verified,,3,3,0,0,118194E,,,,,Present,No matching intake decision
+108290K,6f5cb7f7-7c70-4c06-970f-f368c3a786e2,1,1,0,bound,read,verified,,0,0,0,0,,,,,,Present,No matching intake decision
+108296D,6f5cb7f7-7c70-4c06-970f-f368c3a786e2,1,1,0,bound,read,verified,,1,1,0,0,118219A,,,,,Present,No matching intake decision
+0100809,719403bc-6957-4d21-af69-2b3b102df578,1,0,1,bound,read,,,0,0,0,0,,,,,,FEE_OUTSIDE_LEVEL_BAND,Present
+095524G,719403bc-6957-4d21-af69-2b3b102df578,1,0,1,bound,blocked,found,,0,0,0,0,,,,,,Course identity unresolved,Present
+099192B,719403bc-6957-4d21-af69-2b3b102df578,1,0,1,bound,read,verified,,0,0,0,0,,,,,,Course identity unresolved,Present
+0101445,739948f6-6338-4ee9-8d0c-a8c8e953c29d,1,0,0,bound,read,,,0,0,0,0,,,,,,No 2027 fee read,No matching intake decision
+0101729,739948f6-6338-4ee9-8d0c-a8c8e953c29d,1,0,0,bound,read,,,0,0,0,0,,,,,,No 2027 fee read,No matching intake decision
+085653D,739948f6-6338-4ee9-8d0c-a8c8e953c29d,1,0,0,bound,read,,,2,2,0,0,108627A,,,,,No 2027 fee read,No 2027 intake read
+093908G,739948f6-6338-4ee9-8d0c-a8c8e953c29d,1,0,0,bound,read,,,0,0,0,0,,,,,,No 2027 fee read,No matching intake decision
+093909G,739948f6-6338-4ee9-8d0c-a8c8e953c29d,1,0,0,bound,read,,,3,3,0,0,093922K,,,,,No 2027 fee read,No matching intake decision
+093915J,739948f6-6338-4ee9-8d0c-a8c8e953c29d,1,0,0,bound,read,,,3,3,0,0,093914K,,,,,No 2027 fee read,No matching intake decision
+093916G,739948f6-6338-4ee9-8d0c-a8c8e953c29d,1,0,0,bound,read,,,0,0,0,0,,,,,,No 2027 fee read,No matching intake decision
+093918F,739948f6-6338-4ee9-8d0c-a8c8e953c29d,1,0,0,bound,read,,,0,0,0,0,,,,,,No 2027 fee read,No matching intake decision
+093921M,739948f6-6338-4ee9-8d0c-a8c8e953c29d,1,0,0,bound,read,,,3,3,0,0,062655C,,,,,No 2027 fee read,No matching intake decision
+111665B,739948f6-6338-4ee9-8d0c-a8c8e953c29d,1,0,0,bound,read,,,0,0,0,0,,,,,,No 2027 fee read,No matching intake decision
+006593K,8e1adb6c-e069-43db-9584-bd054255e702,1,1,0,bound,read,verified,,1,1,0,0,096092G,,,,,Present,Period without date
+0100711,8e1adb6c-e069-43db-9584-bd054255e702,1,1,0,bound,identity_mismatch,none,,1,1,0,0,121342E,,,,,Present,Period without date
+0101486,8e1adb6c-e069-43db-9584-bd054255e702,1,1,0,bound,read,,,0,0,0,0,,,,,,Present,No matching intake decision
+0101487,8e1adb6c-e069-43db-9584-bd054255e702,1,1,0,bound,read,,,0,0,0,0,,,,,,Present,No matching intake decision
+0101488,8e1adb6c-e069-43db-9584-bd054255e702,1,1,0,bound,read,,,2,2,0,0,0101485,,,,,Present,No matching intake decision
+0101489,8e1adb6c-e069-43db-9584-bd054255e702,1,1,0,bound,read,,,0,0,0,0,,,,,,Present,No matching intake decision
+0101490,8e1adb6c-e069-43db-9584-bd054255e702,1,1,0,bound,read,,,0,0,0,0,,,,,,Present,No matching intake decision
+037963K,8e1adb6c-e069-43db-9584-bd054255e702,1,1,0,bound,read,found,,3,0,3,0,,,,,,Present,No matching intake decision
+056416B,8e1adb6c-e069-43db-9584-bd054255e702,1,1,0,bound,read,verified,,0,0,0,0,,,,,,Present,No matching intake decision
+061076G,8e1adb6c-e069-43db-9584-bd054255e702,1,1,0,bound,read,verified,,0,0,0,0,,,,,,Present,No matching intake decision
+063200D,8e1adb6c-e069-43db-9584-bd054255e702,1,1,0,bound,read,found,,3,0,3,0,,,,,,Present,No matching intake decision
+073315K,8e1adb6c-e069-43db-9584-bd054255e702,1,0,1,bound,read,,,0,0,0,0,,,,,,Course identity unresolved,Present
+076961M,8e1adb6c-e069-43db-9584-bd054255e702,1,1,0,bound,read,found,,3,0,3,0,,,,,,Present,No matching intake decision
+076962K,8e1adb6c-e069-43db-9584-bd054255e702,1,1,0,bound,read,queued,,2,2,0,0,116912G,,,,,Present,No matching intake decision
+077047D,8e1adb6c-e069-43db-9584-bd054255e702,1,1,0,bound,identity_mismatch,none,,2,2,0,0,111188D,,,,,Present,No matching intake decision
+079629K,8e1adb6c-e069-43db-9584-bd054255e702,1,1,0,bound,identity_mismatch,none,,2,2,0,0,111186F,,,,,Present,No matching intake decision
+079772C,8e1adb6c-e069-43db-9584-bd054255e702,1,1,0,bound,identity_mismatch,none,,2,2,0,0,110992F,,,,,Present,No matching intake decision
+079778G,8e1adb6c-e069-43db-9584-bd054255e702,1,1,0,bound,identity_mismatch,none,,2,2,0,0,088786M,,,,,Present,No matching intake decision
+079786G,8e1adb6c-e069-43db-9584-bd054255e702,1,1,0,bound,read,verified,,2,2,0,0,117799F,,,,,Present,No matching intake decision
+079787G,8e1adb6c-e069-43db-9584-bd054255e702,1,1,0,bound,identity_mismatch,none,,0,0,0,0,,,,,,Present,No matching intake decision
+085025K,8e1adb6c-e069-43db-9584-bd054255e702,1,1,0,bound,identity_mismatch,none,,2,2,0,0,084995A,,,,,Present,No matching intake decision
+092360C,8e1adb6c-e069-43db-9584-bd054255e702,1,1,0,bound,read,found,,3,0,3,0,,,,,,Present,No matching intake decision
+093315M,8e1adb6c-e069-43db-9584-bd054255e702,1,0,1,bound,read,verified,,0,0,0,0,,,,,,Course identity unresolved,Present
+098561A,8e1adb6c-e069-43db-9584-bd054255e702,1,1,0,bound,read,none,,2,2,0,0,114569M,,,,,Present,No matching intake decision
+103208E,8e1adb6c-e069-43db-9584-bd054255e702,1,0,1,bound,read,,,0,0,0,0,,,,,,Course identity unresolved,Present
+103218C,8e1adb6c-e069-43db-9584-bd054255e702,1,1,0,bound,identity_mismatch,none,,2,2,0,0,078873F,,,,,Present,No matching intake decision
+103220J,8e1adb6c-e069-43db-9584-bd054255e702,1,1,0,bound,identity_mismatch,none,,2,2,0,0,084348K,,,,,Present,No matching intake decision
+103223F,8e1adb6c-e069-43db-9584-bd054255e702,1,1,0,bound,identity_mismatch,none,,2,2,0,0,084351D,,,,,Present,No matching intake decision
+103227B,8e1adb6c-e069-43db-9584-bd054255e702,1,1,0,bound,identity_mismatch,none,,2,2,0,0,079932C,,,,,Present,No matching intake decision
+103228A,8e1adb6c-e069-43db-9584-bd054255e702,1,1,0,bound,identity_mismatch,none,,2,2,0,0,079595D,,,,,Present,No matching intake decision
+103229M,8e1adb6c-e069-43db-9584-bd054255e702,1,1,0,bound,identity_mismatch,none,,2,2,0,0,0100719,,,,,Present,No matching intake decision
+103230G,8e1adb6c-e069-43db-9584-bd054255e702,1,1,0,bound,read,verified,,2,2,0,0,110797J,,,,,Present,No matching intake decision
+103236A,8e1adb6c-e069-43db-9584-bd054255e702,1,1,0,bound,identity_mismatch,none,,2,2,0,0,103234C,,,,,Present,No matching intake decision
+105217K,8e1adb6c-e069-43db-9584-bd054255e702,1,0,0,bound,read,queued,,2,2,0,0,118551M,,,,,Course identity unresolved,No matching intake decision
+105817H,8e1adb6c-e069-43db-9584-bd054255e702,1,1,0,bound,read,queued,,2,2,0,0,120664F,,,,,Present,No matching intake decision
+108040F,8e1adb6c-e069-43db-9584-bd054255e702,1,1,0,bound,read,queued,,1,1,0,0,120663G,,,,,Present,Period without date
+110047C,8e1adb6c-e069-43db-9584-bd054255e702,1,1,0,bound,read,found,,0,0,0,0,,,,,,Present,No matching intake decision
+113709A,8e1adb6c-e069-43db-9584-bd054255e702,1,1,0,bound,read,,,0,0,0,0,,,,,,Present,No matching intake decision
+116298B,8e1adb6c-e069-43db-9584-bd054255e702,1,1,0,bound,read,verified,,2,2,0,0,113708B,,,,,Present,No matching intake decision
+119171D,8e1adb6c-e069-43db-9584-bd054255e702,1,1,0,bound,read,none,,2,2,0,0,114569M,,,,,Present,No matching intake decision
+121138J,8e1adb6c-e069-43db-9584-bd054255e702,1,1,0,bound,read,verified,,0,0,0,0,,,,,,Present,No matching intake decision
+121139H,8e1adb6c-e069-43db-9584-bd054255e702,1,1,0,bound,read,verified,,0,0,0,0,,,,,,Present,No matching intake decision
+121140D,8e1adb6c-e069-43db-9584-bd054255e702,1,1,0,bound,read,,,0,0,0,0,,,,,,Present,No matching intake decision
+003875B,982fb12f-41ed-4358-9d1b-d7422b3089dd,0,0,0,bound,identity_mismatch,none,deprecated,2,2,0,0,110731E,,,,,Official link missing,Official link missing
+003890C,982fb12f-41ed-4358-9d1b-d7422b3089dd,1,1,0,bound,read,found,,2,2,0,0,108991C,,,,,Present,No matching intake decision
+003922M,982fb12f-41ed-4358-9d1b-d7422b3089dd,1,1,0,bound,read,found,,5,5,0,0,102612A,,,,,Present,No matching intake decision
+014167F,982fb12f-41ed-4358-9d1b-d7422b3089dd,1,0,1,bound,read,verified,,0,0,0,0,,,,,,NATIVE_FEE_ROW_CONFLICT_OR_KEY_MISSING,Present
+018030B,982fb12f-41ed-4358-9d1b-d7422b3089dd,1,0,1,bound,read,verified,,0,0,0,0,,,,,,NATIVE_FEE_ROW_CONFLICT_OR_KEY_MISSING,Present
+049881B,982fb12f-41ed-4358-9d1b-d7422b3089dd,1,1,0,bound,read,verified,,0,0,0,0,,,,,,Present,No matching intake decision
+050344F,982fb12f-41ed-4358-9d1b-d7422b3089dd,1,1,0,bound,read,verified,,0,0,0,0,,,,,,Present,No matching intake decision
+051616A,982fb12f-41ed-4358-9d1b-d7422b3089dd,1,0,1,bound,read,verified,,0,0,0,0,,,,,,NATIVE_FEE_ROW_CONFLICT_OR_KEY_MISSING,Present
+056083G,982fb12f-41ed-4358-9d1b-d7422b3089dd,0,0,0,bound,identity_mismatch,queued,deprecated,2,2,0,0,0100574,,,,,Official link missing,Official link missing
+074652G,982fb12f-41ed-4358-9d1b-d7422b3089dd,1,0,1,bound,read,verified,,0,0,0,0,,,,,,NATIVE_FEE_ROW_CONFLICT_OR_KEY_MISSING,Present
+096304A,982fb12f-41ed-4358-9d1b-d7422b3089dd,1,1,0,bound,read,verified,,0,0,0,0,,,,,,Present,No matching intake decision
+098138E,982fb12f-41ed-4358-9d1b-d7422b3089dd,1,1,0,bound,read,verified,,5,5,0,0,0100657,,,,,Present,No matching intake decision
+099031G,982fb12f-41ed-4358-9d1b-d7422b3089dd,1,0,0,bound,read,verified,,0,0,0,0,,,,,,Course identity unresolved,No matching intake decision
+099598B,982fb12f-41ed-4358-9d1b-d7422b3089dd,1,0,0,bound,read,verified,,6,0,6,0,033859J,,,,,No 2027 fee read,No matching intake decision
+103853J,982fb12f-41ed-4358-9d1b-d7422b3089dd,1,0,0,bound,read,verified,,0,0,0,0,,,,,,No 2027 fee read,No matching intake decision
+107665C,982fb12f-41ed-4358-9d1b-d7422b3089dd,1,0,1,bound,read,verified,,0,0,0,0,,,,,,NATIVE_FEE_ROW_CONFLICT_OR_KEY_MISSING,Present
+107684M,982fb12f-41ed-4358-9d1b-d7422b3089dd,1,1,0,bound,read,verified,,0,0,0,0,,,,,,Present,No matching intake decision
+107685K,982fb12f-41ed-4358-9d1b-d7422b3089dd,1,0,0,bound,read,verified,,0,0,0,0,,,,,,No 2027 fee read,No matching intake decision
+108520A,982fb12f-41ed-4358-9d1b-d7422b3089dd,1,1,0,bound,read,verified,,7,0,7,0,,,,,,Present,No matching intake decision
+114119D,982fb12f-41ed-4358-9d1b-d7422b3089dd,1,0,1,bound,read,verified,,0,0,0,0,,,,,,NATIVE_FEE_ROW_CONFLICT_OR_KEY_MISSING,Present
+114385H,982fb12f-41ed-4358-9d1b-d7422b3089dd,0,0,0,bound,identity_mismatch,none,NO_HISTORY,1,1,0,0,114119D,,,,,Official link missing,Official link missing
+001495G,9cc8ef21-52ec-4c18-849a-598ba1072459,0,0,0,bound,read,verified,inactive,0,0,0,0,,,,,,Official link missing,Official link missing
+0100646,9cc8ef21-52ec-4c18-849a-598ba1072459,1,1,1,bound,read,queued,,0,0,0,0,,NO_GATE,,NO_GATE,,Present,Publication gap
+015134G,9cc8ef21-52ec-4c18-849a-598ba1072459,0,0,0,bound,read,verified,inactive,0,0,0,0,,,,,,Official link missing,Official link missing
+016654G,9cc8ef21-52ec-4c18-849a-598ba1072459,0,0,0,bound,read,verified,inactive,0,0,0,0,,,,,,Official link missing,Official link missing
+023229M,9cc8ef21-52ec-4c18-849a-598ba1072459,0,0,0,bound,read,verified,inactive,0,0,0,0,,,,,,Official link missing,Official link missing
+023234C,9cc8ef21-52ec-4c18-849a-598ba1072459,0,0,0,bound,read,verified,inactive,0,0,0,0,,,,,,Official link missing,Official link missing
+033922G,9cc8ef21-52ec-4c18-849a-598ba1072459,0,0,0,bound,read,verified,inactive,0,0,0,0,,,,,,Official link missing,Official link missing
+041560F,9cc8ef21-52ec-4c18-849a-598ba1072459,0,0,0,bound,read,verified,inactive,0,0,0,0,,,,,,Official link missing,Official link missing
+044127K,9cc8ef21-52ec-4c18-849a-598ba1072459,0,0,0,bound,read,verified,inactive,0,0,0,0,,,,,,Official link missing,Official link missing
+062139A,9cc8ef21-52ec-4c18-849a-598ba1072459,1,1,1,bound,read,,,0,0,0,0,,NO_GATE,,NO_GATE,,Present,Publication gap
+081098C,9cc8ef21-52ec-4c18-849a-598ba1072459,0,0,0,bound,read,verified,inactive,0,0,0,0,,,,,,Official link missing,Official link missing
+085211G,9cc8ef21-52ec-4c18-849a-598ba1072459,0,0,1,bound,read,verified,inactive,0,0,0,0,,,,,,Official link missing,Present
+085212G,9cc8ef21-52ec-4c18-849a-598ba1072459,1,1,1,bound,read,queued,,0,0,0,0,,NO_GATE,,NO_GATE,,Present,Publication gap
+085611C,9cc8ef21-52ec-4c18-849a-598ba1072459,1,0,1,bound,read,,,0,0,0,0,,NO_GATE,,NO_GATE,,No 2027 fee read,Publication gap
+088661B,9cc8ef21-52ec-4c18-849a-598ba1072459,1,1,1,bound,read,queued,,0,0,0,0,,NO_GATE,,NO_GATE,,Present,Publication gap
+089465J,9cc8ef21-52ec-4c18-849a-598ba1072459,1,0,1,bound,read,queued,,0,0,0,0,,NO_GATE,,NO_GATE,,No 2027 fee read,Publication gap
+102480H,9cc8ef21-52ec-4c18-849a-598ba1072459,0,0,1,bound,read,verified,inactive,0,0,0,0,,,,,,Official link missing,Present
+104808F,9cc8ef21-52ec-4c18-849a-598ba1072459,0,1,1,bound,read,verified,inactive,0,0,0,0,,,,,,Present,Present
+109400A,9cc8ef21-52ec-4c18-849a-598ba1072459,0,0,0,bound,identity_mismatch,queued,NO_HISTORY,2,2,0,0,121313K,,,,,Official link missing,Official link missing
+114518M,9cc8ef21-52ec-4c18-849a-598ba1072459,1,0,0,bound,read,verified,,0,0,0,0,,,,,,Course identity unresolved,No matching intake decision
+115403C,9cc8ef21-52ec-4c18-849a-598ba1072459,1,1,1,bound,read,queued,,0,0,0,0,,NO_GATE,,NO_GATE,,Present,Publication gap
+116438F,9cc8ef21-52ec-4c18-849a-598ba1072459,1,1,1,bound,read,verified,,0,0,0,0,,NO_GATE,,NO_GATE,,Present,Publication gap
+116456D,9cc8ef21-52ec-4c18-849a-598ba1072459,0,1,0,bound,read,verified,inactive,0,0,0,0,,,,,,Present,Official link missing
+116471E,9cc8ef21-52ec-4c18-849a-598ba1072459,1,1,1,bound,read,,,0,0,0,0,,NO_GATE,,NO_GATE,,Present,Publication gap
+119893C,9cc8ef21-52ec-4c18-849a-598ba1072459,1,1,1,bound,read,verified,,0,0,0,0,,NO_GATE,,NO_GATE,,Present,Publication gap
+055277E,9d22a19e-c3f7-4012-b738-17bc0b481e7f,1,0,0,bound,read,,,0,0,0,0,,,,,,No 2027 fee read,No matching intake decision
+116838A,9d22a19e-c3f7-4012-b738-17bc0b481e7f,1,1,0,bound,read,verified,,0,0,0,0,,,,,,Present,No matching intake decision
+117554E,9d22a19e-c3f7-4012-b738-17bc0b481e7f,1,1,0,bound,read,verified,,0,0,0,0,,,,,,Present,No matching intake decision
+111611E,a2a42020-d3ed-495d-8bb6-7418253260af,1,0,0,bound,read,verified,,0,0,0,0,,,,,,No 2027 fee read,No matching intake decision
+111612D,a2a42020-d3ed-495d-8bb6-7418253260af,1,0,0,bound,read,verified,,0,0,0,0,,,,,,No 2027 fee read,No matching intake decision
+006759D,bac82321-ded7-4e10-a71d-b18f3ae4d1c7,1,0,0,bound,read,verified,,12,12,0,0,083310K,,,,,Course identity unresolved,No matching intake decision
+012133K,bac82321-ded7-4e10-a71d-b18f3ae4d1c7,1,0,0,bound,read,verified,,12,12,0,0,103253M,,,,,Course identity unresolved,No matching intake decision
+071581G,bac82321-ded7-4e10-a71d-b18f3ae4d1c7,1,1,1,bound,read,,,0,0,0,0,,,,NO_GATE,,Present,Publication gap
+075216G,bac82321-ded7-4e10-a71d-b18f3ae4d1c7,1,0,0,bound,read,,,4,0,0,4,,,,,,No 2027 fee read,No matching intake decision
+075219E,bac82321-ded7-4e10-a71d-b18f3ae4d1c7,1,1,1,bound,read,,,0,0,0,0,,,,NO_GATE,,Present,Publication gap
+077997B,bac82321-ded7-4e10-a71d-b18f3ae4d1c7,1,1,1,bound,read,,,0,0,0,0,,,,NO_GATE,,Present,Publication gap
+083309C,bac82321-ded7-4e10-a71d-b18f3ae4d1c7,1,1,1,bound,read,,,0,0,0,0,,,,NO_GATE,,Present,Publication gap
+083312G,bac82321-ded7-4e10-a71d-b18f3ae4d1c7,1,1,1,bound,read,,,0,0,0,0,,,,NO_GATE,,Present,Publication gap
+084106F,bac82321-ded7-4e10-a71d-b18f3ae4d1c7,1,0,0,bound,read,verified,,6,6,0,0,103521G,,,,,Course identity unresolved,No matching intake decision
+084107E,bac82321-ded7-4e10-a71d-b18f3ae4d1c7,1,0,0,bound,read,verified,,6,6,0,0,103519A,,,,,Course identity unresolved,No matching intake decision
+084110K,bac82321-ded7-4e10-a71d-b18f3ae4d1c7,1,0,0,bound,read,verified,,12,12,0,0,103256H,,,,,Course identity unresolved,No matching intake decision
+084111J,bac82321-ded7-4e10-a71d-b18f3ae4d1c7,1,1,1,bound,read,,,0,0,0,0,,,,NO_GATE,,Present,Publication gap
+084869G,bac82321-ded7-4e10-a71d-b18f3ae4d1c7,1,1,1,bound,read,,,0,0,0,0,,,,NO_GATE,,Present,Publication gap
+084878F,bac82321-ded7-4e10-a71d-b18f3ae4d1c7,1,1,1,bound,read,,,0,0,0,0,,,,NO_GATE,,Present,Publication gap
+084880A,bac82321-ded7-4e10-a71d-b18f3ae4d1c7,1,1,1,bound,read,,,0,0,0,0,,,,NO_GATE,,Present,Publication gap
+084881M,bac82321-ded7-4e10-a71d-b18f3ae4d1c7,1,1,1,bound,read,,,0,0,0,0,,,,NO_GATE,,Present,Publication gap
+085260K,bac82321-ded7-4e10-a71d-b18f3ae4d1c7,1,1,1,bound,read,,,0,0,0,0,,,,NO_GATE,,Present,Publication gap
+088597E,bac82321-ded7-4e10-a71d-b18f3ae4d1c7,1,0,0,bound,read,,,13,0,0,13,,,,,,No 2027 fee read,No matching intake decision
+088599C,bac82321-ded7-4e10-a71d-b18f3ae4d1c7,1,1,1,bound,read,,,0,0,0,0,,,,NO_GATE,,Present,Publication gap
+088781E,bac82321-ded7-4e10-a71d-b18f3ae4d1c7,1,0,0,bound,read,verified,,3,3,0,0,103517C,,,,,Course identity unresolved,No matching intake decision
+088782D,bac82321-ded7-4e10-a71d-b18f3ae4d1c7,1,1,1,bound,read,,,0,0,0,0,,,,NO_GATE,,Present,Publication gap
+089655C,bac82321-ded7-4e10-a71d-b18f3ae4d1c7,1,0,0,bound,read,verified,,0,0,0,0,,,,,,No 2027 fee read,No matching intake decision
+092496J,bac82321-ded7-4e10-a71d-b18f3ae4d1c7,1,0,0,bound,read,,,4,0,0,4,,,,,,No 2027 fee read,No matching intake decision
+093862F,bac82321-ded7-4e10-a71d-b18f3ae4d1c7,1,1,1,bound,read,,,0,0,0,0,,,,NO_GATE,,Present,Publication gap
+095617C,bac82321-ded7-4e10-a71d-b18f3ae4d1c7,1,0,0,bound,read,verified,,0,0,0,0,,,,,,Course identity unresolved,No matching intake decision
+095618B,bac82321-ded7-4e10-a71d-b18f3ae4d1c7,1,0,0,bound,read,verified,,0,0,0,0,,,,,,Course identity unresolved,No matching intake decision
+095830J,bac82321-ded7-4e10-a71d-b18f3ae4d1c7,1,1,1,bound,read,,,0,0,0,0,,,,NO_GATE,,Present,Publication gap
+096487M,bac82321-ded7-4e10-a71d-b18f3ae4d1c7,1,1,1,bound,read,,,0,0,0,0,,,,NO_GATE,,Present,Publication gap
+099055M,bac82321-ded7-4e10-a71d-b18f3ae4d1c7,1,1,1,bound,read,,,0,0,0,0,,,,NO_GATE,,Present,Publication gap
+102921K,bac82321-ded7-4e10-a71d-b18f3ae4d1c7,1,1,1,bound,read,,,0,0,0,0,,,,NO_GATE,,Present,Publication gap
+103253M,bac82321-ded7-4e10-a71d-b18f3ae4d1c7,1,1,1,bound,read,,,0,0,0,0,,,,NO_GATE,,Present,Publication gap
+103254K,bac82321-ded7-4e10-a71d-b18f3ae4d1c7,1,1,1,bound,read,,,0,0,0,0,,,,NO_GATE,,Present,Publication gap
+111133H,bac82321-ded7-4e10-a71d-b18f3ae4d1c7,1,0,0,bound,read,verified,,6,6,0,0,119575F,,,,,No 2027 fee read,No matching intake decision
+117293K,bac82321-ded7-4e10-a71d-b18f3ae4d1c7,1,1,1,bound,read,,,0,0,0,0,,,,NO_GATE,,Present,Publication gap
+0101531,c537423d-028a-4b06-b135-003f2c6c393d,1,0,0,bound,deferred,verified,,2,2,0,0,104943K,,,,,No 2027 fee read,No 2027 intake read
+075645J,c537423d-028a-4b06-b135-003f2c6c393d,1,0,0,bound,read,verified,,2,2,0,0,057959G,,,,,No 2027 fee read,No 2027 intake read
+081416E,c537423d-028a-4b06-b135-003f2c6c393d,1,0,0,bound,read,verified,,2,2,0,0,054987E,,,,,No 2027 fee read,No 2027 intake read
+109435A,c537423d-028a-4b06-b135-003f2c6c393d,1,0,0,bound,read,verified,,2,2,0,0,109057M,,,,,No 2027 fee read,No 2027 intake read
+006249D,c5c5d225-3d4c-4e41-8275-78eddd261073,1,0,0,bound,read,verified,,0,0,0,0,,,,,,Course identity unresolved,No 2027 intake read
+006253G,c5c5d225-3d4c-4e41-8275-78eddd261073,1,0,0,bound,read,verified,,0,0,0,0,,,,,,Course identity unresolved,No 2027 intake read
+006262G,c5c5d225-3d4c-4e41-8275-78eddd261073,1,0,0,bound,read,verified,,0,0,0,0,,,,,,Course identity unresolved,No 2027 intake read
+006265D,c5c5d225-3d4c-4e41-8275-78eddd261073,1,0,0,bound,read,verified,,0,0,0,0,,,,,,Course identity unresolved,No 2027 intake read
+012762C,c5c5d225-3d4c-4e41-8275-78eddd261073,1,0,1,bound,read,verified,,0,0,0,0,,,,,,No portable fee proof,Present
+088320A,c5c5d225-3d4c-4e41-8275-78eddd261073,1,0,1,bound,read,,,0,0,0,0,,,,,,DOMESTIC_VIEW_SELECTED,Present
+118364C,c5c5d225-3d4c-4e41-8275-78eddd261073,1,1,0,bound,read,verified,,0,0,0,0,,,,,,Present,No matching intake decision
+121326E,c5c5d225-3d4c-4e41-8275-78eddd261073,1,0,1,bound,read,verified,,0,0,0,0,,,,,,Course identity unresolved,Present
+0102071,cb666a5e-3874-45b9-9e77-588cd9f750ab,1,0,0,bound,read,,,2,0,2,0,,,,,,No 2027 fee read,No 2027 intake read
+0102072,cb666a5e-3874-45b9-9e77-588cd9f750ab,1,0,0,bound,read,,,2,0,2,0,,,,,,No 2027 fee read,No 2027 intake read
+0102074,cb666a5e-3874-45b9-9e77-588cd9f750ab,1,0,0,bound,read,,,2,0,2,0,,,,,,No 2027 fee read,No 2027 intake read
+099282M,cb666a5e-3874-45b9-9e77-588cd9f750ab,1,0,0,bound,read,none,,2,2,0,0,108379A,,,,,No 2027 fee read,No 2027 intake read
+108340E,cb666a5e-3874-45b9-9e77-588cd9f750ab,1,0,0,bound,read,none,,2,2,0,0,108383E,,,,,No 2027 fee read,No 2027 intake read
+108342C,cb666a5e-3874-45b9-9e77-588cd9f750ab,1,0,0,bound,read,verified,,2,2,0,0,112109M,,,,,No 2027 fee read,No 2027 intake read
+116462F,cb666a5e-3874-45b9-9e77-588cd9f750ab,1,0,0,bound,read,,,2,2,0,0,080053B,,,,,No 2027 fee read,No 2027 intake read
+117969D,de2201a1-69ee-40ff-b6aa-0e54e535e6c0,1,0,0,bound,fetch_failed,found,,0,0,0,0,,,,,,No 2027 fee read,No matching intake decision
+0101472,e47a940d-186f-4a17-bb22-2b794b73248c,0,0,0,bound,read,verified,inactive,0,0,0,0,,,,,,Official link missing,Official link missing
+048353A,e47a940d-186f-4a17-bb22-2b794b73248c,0,0,0,bound,read,verified,inactive,0,0,0,0,,,,,,Official link missing,Official link missing
+048387B,e47a940d-186f-4a17-bb22-2b794b73248c,0,0,0,bound,read,verified,inactive,0,0,0,0,,,,,,Official link missing,Official link missing
+048423C,e47a940d-186f-4a17-bb22-2b794b73248c,0,0,0,bound,read,verified,inactive,0,0,0,0,,,,,,Official link missing,Official link missing
+073983G,e47a940d-186f-4a17-bb22-2b794b73248c,0,0,0,bound,read,verified,inactive,0,0,0,0,,,,,,Official link missing,Official link missing
+073988B,e47a940d-186f-4a17-bb22-2b794b73248c,0,0,0,bound,read,verified,inactive,0,0,0,0,,,,,,Official link missing,Official link missing
+073993E,e47a940d-186f-4a17-bb22-2b794b73248c,0,0,0,bound,read,verified,inactive,0,0,0,0,,,,,,Official link missing,Official link missing
+078937F,e47a940d-186f-4a17-bb22-2b794b73248c,0,0,0,bound,read,verified,inactive,0,0,0,0,,,,,,Official link missing,Official link missing
+082266F,e47a940d-186f-4a17-bb22-2b794b73248c,1,0,0,bound,read,verified,,2,2,0,0,108303K,,,,,Course identity unresolved,No 2027 intake read
+082267E,e47a940d-186f-4a17-bb22-2b794b73248c,0,0,0,bound,read,verified,inactive,0,0,0,0,,,,,,Official link missing,Official link missing
+082272G,e47a940d-186f-4a17-bb22-2b794b73248c,1,0,0,bound,read,verified,,2,2,0,0,108306G,,,,,Course identity unresolved,No 2027 intake read
+082273G,e47a940d-186f-4a17-bb22-2b794b73248c,1,0,0,bound,read,verified,,2,2,0,0,108307F,,,,,Course identity unresolved,No 2027 intake read
+082300J,e47a940d-186f-4a17-bb22-2b794b73248c,0,0,0,bound,read,verified,inactive,0,0,0,0,,,,,,Official link missing,Official link missing
+082301G,e47a940d-186f-4a17-bb22-2b794b73248c,1,0,0,bound,read,verified,,0,0,0,0,,,,,,Course identity unresolved,No 2027 intake read
+082306C,e47a940d-186f-4a17-bb22-2b794b73248c,1,0,0,bound,read,verified,,4,4,0,0,108325D,,,,,Course identity unresolved,No 2027 intake read
+082307B,e47a940d-186f-4a17-bb22-2b794b73248c,1,0,0,bound,read,verified,,2,2,0,0,108326C,,,,,Course identity unresolved,No 2027 intake read
+082345G,e47a940d-186f-4a17-bb22-2b794b73248c,1,0,0,bound,read,verified,,2,2,0,0,102923H,,,,,Course identity unresolved,No 2027 intake read
+082352G,e47a940d-186f-4a17-bb22-2b794b73248c,0,0,0,bound,read,verified,inactive,0,0,0,0,,,,,,Official link missing,Official link missing
+082354F,e47a940d-186f-4a17-bb22-2b794b73248c,0,0,0,bound,read,verified,inactive,0,0,0,0,,,,,,Official link missing,Official link missing
+082356D,e47a940d-186f-4a17-bb22-2b794b73248c,1,0,0,bound,read,verified,,2,2,0,0,108332E,,,,,Course identity unresolved,No 2027 intake read
+082373C,e47a940d-186f-4a17-bb22-2b794b73248c,1,0,0,bound,read,verified,,0,0,0,0,,,,,,Course identity unresolved,No 2027 intake read
+082701C,e47a940d-186f-4a17-bb22-2b794b73248c,0,0,0,bound,read,verified,inactive,0,0,0,0,,,,,,Official link missing,Official link missing
+082708G,e47a940d-186f-4a17-bb22-2b794b73248c,0,0,0,bound,read,verified,inactive,0,0,0,0,,,,,,Official link missing,Official link missing
+082709F,e47a940d-186f-4a17-bb22-2b794b73248c,0,0,0,bound,read,verified,inactive,0,0,0,0,,,,,,Official link missing,Official link missing
+085331M,e47a940d-186f-4a17-bb22-2b794b73248c,0,0,0,bound,read,verified,inactive,0,0,0,0,,,,,,Official link missing,Official link missing
+085332K,e47a940d-186f-4a17-bb22-2b794b73248c,0,0,0,bound,read,verified,inactive,0,0,0,0,,,,,,Official link missing,Official link missing
+091188G,e47a940d-186f-4a17-bb22-2b794b73248c,1,0,0,bound,read,verified,,2,2,0,0,114606M,,,,,Course identity unresolved,No 2027 intake read
+091195G,e47a940d-186f-4a17-bb22-2b794b73248c,0,0,0,bound,read,verified,inactive,0,0,0,0,,,,,,Official link missing,Official link missing
+091197F,e47a940d-186f-4a17-bb22-2b794b73248c,0,0,0,bound,read,verified,inactive,0,0,0,0,,,,,,Official link missing,Official link missing
+091198E,e47a940d-186f-4a17-bb22-2b794b73248c,0,0,0,bound,read,verified,inactive,0,0,0,0,,,,,,Official link missing,Official link missing
+092388B,e47a940d-186f-4a17-bb22-2b794b73248c,0,0,0,bound,read,verified,inactive,0,0,0,0,,,,,,Official link missing,Official link missing
+093290D,e47a940d-186f-4a17-bb22-2b794b73248c,0,0,0,bound,read,verified,inactive,0,0,0,0,,,,,,Official link missing,Official link missing
+096437K,e47a940d-186f-4a17-bb22-2b794b73248c,1,0,0,bound,read,verified,,2,2,0,0,102925F,,,,,Course identity unresolved,No 2027 intake read
+096442B,e47a940d-186f-4a17-bb22-2b794b73248c,1,0,0,bound,read,verified,,2,0,2,0,,,,,,Course identity unresolved,No 2027 intake read
+099472E,e47a940d-186f-4a17-bb22-2b794b73248c,1,0,0,bound,read,verified,,4,4,0,0,103368M,,,,,Course identity unresolved,No 2027 intake read
+099473D,e47a940d-186f-4a17-bb22-2b794b73248c,0,0,0,mismatch,page_refused,verified,inactive,0,0,0,0,,,,,,Official link missing,Official link missing
+102928C,e47a940d-186f-4a17-bb22-2b794b73248c,0,0,0,bound,read,verified,inactive,0,0,0,0,,,,,,Official link missing,Official link missing
+103373C,e47a940d-186f-4a17-bb22-2b794b73248c,1,0,0,bound,read,verified,,2,2,0,0,119046J,,,,,Course identity unresolved,No 2027 intake read
+103867C,e47a940d-186f-4a17-bb22-2b794b73248c,0,0,0,bound,read,verified,inactive,0,0,0,0,,,,,,Official link missing,Official link missing
+103869A,e47a940d-186f-4a17-bb22-2b794b73248c,0,0,0,bound,read,verified,inactive,0,0,0,0,,,,,,Official link missing,Official link missing
+107177H,e47a940d-186f-4a17-bb22-2b794b73248c,0,0,0,bound,read,verified,inactive,0,0,0,0,,,,,,Official link missing,Official link missing
+108315F,e47a940d-186f-4a17-bb22-2b794b73248c,0,0,0,bound,read,verified,inactive,0,0,0,0,,,,,,Official link missing,Official link missing
+108331F,e47a940d-186f-4a17-bb22-2b794b73248c,1,0,0,bound,read,verified,,4,4,0,0,117468C,,,,,Course identity unresolved,No 2027 intake read
+114602D,e47a940d-186f-4a17-bb22-2b794b73248c,0,0,0,bound,read,verified,inactive,0,0,0,0,,,,,,Official link missing,Official link missing
+114603C,e47a940d-186f-4a17-bb22-2b794b73248c,0,0,0,bound,read,verified,inactive,0,0,0,0,,,,,,Official link missing,Official link missing
+118565E,e47a940d-186f-4a17-bb22-2b794b73248c,1,0,1,bound,read,verified,,0,0,0,0,,,,,,NATIVE_FEE_ROW_CONFLICT_OR_KEY_MISSING,Present
+119825D,e47a940d-186f-4a17-bb22-2b794b73248c,1,0,0,bound,read,verified,,2,2,0,0,119824E,,,,,Course identity unresolved,No 2027 intake read
+002057M,e55396d2-869a-46ef-9d17-841c7eab1313,1,1,0,bound,read,verified,,0,0,0,0,,,,,,Present,No matching intake decision
+0100690,e55396d2-869a-46ef-9d17-841c7eab1313,1,0,1,bound,read,verified,,0,0,0,0,,,,,,TARGET_YEAR_UNPROVED,Present
+0100691,e55396d2-869a-46ef-9d17-841c7eab1313,1,0,1,bound,read,verified,,0,0,0,0,,,,,,TARGET_YEAR_UNPROVED,Present
+025968D,e55396d2-869a-46ef-9d17-841c7eab1313,1,0,1,bound,read,verified,,0,0,0,0,,,,,,TARGET_YEAR_UNPROVED,Present
+025980G,e55396d2-869a-46ef-9d17-841c7eab1313,1,0,1,bound,read,verified,,0,0,0,0,,,,,,TARGET_YEAR_UNPROVED,Present
+056193A,e55396d2-869a-46ef-9d17-841c7eab1313,0,0,0,bound,read,verified,inactive,0,0,0,0,,,,,,Official link missing,Official link missing
+078842B,e55396d2-869a-46ef-9d17-841c7eab1313,0,0,0,bound,read,verified,inactive,0,0,0,0,,,,,,Official link missing,Official link missing
+079383E,e55396d2-869a-46ef-9d17-841c7eab1313,1,0,1,bound,read,verified,,0,0,0,0,,,,,,NATIVE_FEE_ROW_CONFLICT_OR_KEY_MISSING,Present
+082629F,e55396d2-869a-46ef-9d17-841c7eab1313,1,0,1,bound,read,verified,,0,0,0,0,,,,,reverse_fee_check,FIELD_ALREADY_FILLED,Present
+096808K,e55396d2-869a-46ef-9d17-841c7eab1313,0,0,0,bound,read,verified,inactive,0,0,0,0,,,,,,Official link missing,Official link missing
+102796K,e55396d2-869a-46ef-9d17-841c7eab1313,1,1,0,bound,read,verified,,0,0,0,0,,,,,,Present,No matching intake decision
+103152E,e55396d2-869a-46ef-9d17-841c7eab1313,1,0,1,bound,read,verified,,0,0,0,0,,,,,,TARGET_YEAR_UNPROVED,Present
+114807B,e55396d2-869a-46ef-9d17-841c7eab1313,0,0,0,bound,read,verified,inactive,0,0,0,0,,,,,,Official link missing,Official link missing
+121167D,e55396d2-869a-46ef-9d17-841c7eab1313,1,0,1,bound,read,verified,,0,0,0,0,,,,,,Course identity unresolved,Present
+121790C,e55396d2-869a-46ef-9d17-841c7eab1313,1,0,1,bound,read,,,0,0,0,0,,,,,,TARGET_YEAR_UNPROVED,Present
+121791B,e55396d2-869a-46ef-9d17-841c7eab1313,1,0,1,bound,read,,,0,0,0,0,,,,,,TARGET_YEAR_UNPROVED,Present
+121180G,f02d9d9b-0eb2-4f0e-8215-27a36ae63aa6,1,0,0,bound,read,verified,,3,0,3,0,,,,,,No 2027 fee read,No matching intake decision
+0101395,f30cd2cd-01fc-458e-a061-b7aa5faa8a00,1,0,1,bound,read,,,0,0,0,0,,,,,,FEE_OUTSIDE_LEVEL_BAND,Present
+016157C,f30cd2cd-01fc-458e-a061-b7aa5faa8a00,0,0,0,mismatch,read,verified,unverified,0,0,0,0,,,,,,Official link missing,Official link missing
+016179G,f30cd2cd-01fc-458e-a061-b7aa5faa8a00,0,0,0,mismatch,read,verified,unverified,0,0,0,0,,,,,,Official link missing,Official link missing
+019840D,f30cd2cd-01fc-458e-a061-b7aa5faa8a00,0,0,0,mismatch,read,verified,unverified,0,0,0,0,,,,,,Official link missing,Official link missing
+022342G,f30cd2cd-01fc-458e-a061-b7aa5faa8a00,1,0,0,bound,read,queued,,0,0,0,0,,,,,,Course identity unresolved,No 2027 intake read
+080919A,f30cd2cd-01fc-458e-a061-b7aa5faa8a00,0,0,0,mismatch,read,verified,unverified,0,0,0,0,,,,,,Official link missing,Official link missing
+086030E,f30cd2cd-01fc-458e-a061-b7aa5faa8a00,0,0,0,bound,read,verified,inactive,0,0,0,0,,,,,,Official link missing,Official link missing
+086031D,f30cd2cd-01fc-458e-a061-b7aa5faa8a00,0,0,0,mismatch,read,verified,unverified,0,0,0,0,,,,,,Official link missing,Official link missing
+086102E,f30cd2cd-01fc-458e-a061-b7aa5faa8a00,0,0,0,mismatch,read,verified,unverified,0,0,0,0,,,,,,Official link missing,Official link missing
+097605B,f30cd2cd-01fc-458e-a061-b7aa5faa8a00,0,0,0,mismatch,read,verified,unverified,0,0,0,0,,,,,,Official link missing,Official link missing
+104730A,f30cd2cd-01fc-458e-a061-b7aa5faa8a00,0,0,0,mismatch,read,verified,unverified,0,0,0,0,,,,,,Official link missing,Official link missing
+110584M,f30cd2cd-01fc-458e-a061-b7aa5faa8a00,1,0,0,bound,read,verified,,2,2,0,0,110583A,,,,,Course identity unresolved,No matching intake decision
+110585K,f30cd2cd-01fc-458e-a061-b7aa5faa8a00,1,0,0,bound,read,verified,,0,0,0,0,,,,,,Course identity unresolved,No matching intake decision
+110586J,f30cd2cd-01fc-458e-a061-b7aa5faa8a00,1,0,0,bound,read,verified,,2,2,0,0,110583A,,,,,Course identity unresolved,No matching intake decision
+110587H,f30cd2cd-01fc-458e-a061-b7aa5faa8a00,1,0,0,bound,read,,,3,3,0,0,111196D,,,,,Course identity unresolved,No matching intake decision
+110588G,f30cd2cd-01fc-458e-a061-b7aa5faa8a00,1,0,0,bound,read,,,3,3,0,0,111196D,,,,,Course identity unresolved,No matching intake decision
+110694E,f30cd2cd-01fc-458e-a061-b7aa5faa8a00,0,0,0,bound,read,verified,inactive,0,0,0,0,,,,,,Official link missing,Official link missing
+111198B,f30cd2cd-01fc-458e-a061-b7aa5faa8a00,0,0,0,mismatch,read,verified,unverified,0,0,0,0,,,,,,Official link missing,Official link missing
+115093A,f30cd2cd-01fc-458e-a061-b7aa5faa8a00,0,0,0,mismatch,read,verified,unverified,0,0,0,0,,,,,,Official link missing,Official link missing
+115094M,f30cd2cd-01fc-458e-a061-b7aa5faa8a00,0,0,0,mismatch,read,verified,unverified,0,0,0,0,,,,,,Official link missing,Official link missing
+115141J,f30cd2cd-01fc-458e-a061-b7aa5faa8a00,0,0,0,mismatch,read,verified,unverified,0,0,0,0,,,,,,Official link missing,Official link missing
+115142H,f30cd2cd-01fc-458e-a061-b7aa5faa8a00,0,0,0,mismatch,read,verified,unverified,0,0,0,0,,,,,,Official link missing,Official link missing
+115298K,f30cd2cd-01fc-458e-a061-b7aa5faa8a00,1,0,0,bound,read,,,0,0,0,0,,,,,,Course identity unresolved,No matching intake decision
+115300K,f30cd2cd-01fc-458e-a061-b7aa5faa8a00,1,0,0,bound,read,verified,,0,0,0,0,,,,,,Course identity unresolved,No matching intake decision
+117391H,f30cd2cd-01fc-458e-a061-b7aa5faa8a00,1,0,1,bound,read,,,0,0,0,0,,,,,,FEE_OUTSIDE_LEVEL_BAND,Present
+117713F,f30cd2cd-01fc-458e-a061-b7aa5faa8a00,1,0,1,bound,read,,,0,0,0,0,,,,,,FEE_OUTSIDE_LEVEL_BAND,Present
+117756F,f30cd2cd-01fc-458e-a061-b7aa5faa8a00,1,0,0,bound,read,,,1,1,0,0,117758D,,,,,Course identity unresolved,No matching intake decision
+117759C,f30cd2cd-01fc-458e-a061-b7aa5faa8a00,1,0,0,bound,read,,,3,3,0,0,117755G,,,,,Course identity unresolved,No matching intake decision
+117764F,f30cd2cd-01fc-458e-a061-b7aa5faa8a00,1,0,0,bound,read,,,0,0,0,0,,,,,,Course identity unresolved,No matching intake decision
+118520G,f30cd2cd-01fc-458e-a061-b7aa5faa8a00,1,0,1,bound,read,,,0,0,0,0,,,,,,FEE_OUTSIDE_LEVEL_BAND,Present
+0101014,f34fae5e-b5b9-4c82-a6ca-44bf0803020e,0,1,0,mismatch,read,verified,unverified,0,0,0,0,,,NO_GATE,,,Publication gap,Official link missing
+010599C,f34fae5e-b5b9-4c82-a6ca-44bf0803020e,1,1,0,bound,read,,,0,0,0,0,,,,,,Present,No matching intake decision
+012005G,f34fae5e-b5b9-4c82-a6ca-44bf0803020e,0,1,0,mismatch,read,verified,unverified,0,0,0,0,,,,,,Present,Official link missing
+017016G,f34fae5e-b5b9-4c82-a6ca-44bf0803020e,0,1,0,mismatch,read,verified,unverified,0,0,0,0,,,,,,Present,Official link missing
+017017G,f34fae5e-b5b9-4c82-a6ca-44bf0803020e,0,1,0,mismatch,read,verified,unverified,0,0,0,0,,,,,,Present,Official link missing
+022016K,f34fae5e-b5b9-4c82-a6ca-44bf0803020e,0,1,0,mismatch,read,verified,unverified,0,0,0,0,,,,,,Present,Official link missing
+022895G,f34fae5e-b5b9-4c82-a6ca-44bf0803020e,0,0,0,mismatch,read,verified,unverified,0,0,0,0,,,,,,Official link missing,Official link missing
+068869G,f34fae5e-b5b9-4c82-a6ca-44bf0803020e,0,1,0,mismatch,read,verified,unverified,0,0,0,0,,,,,,Present,Official link missing
+068968D,f34fae5e-b5b9-4c82-a6ca-44bf0803020e,1,1,0,bound,read,,,0,0,0,0,,,,,,Present,No matching intake decision
+071461E,f34fae5e-b5b9-4c82-a6ca-44bf0803020e,0,1,0,mismatch,read,verified,unverified,0,0,0,0,,,,,,Present,Official link missing
+074734E,f34fae5e-b5b9-4c82-a6ca-44bf0803020e,0,0,0,mismatch,read,verified,unverified,0,0,0,0,,,,,,Official link missing,Official link missing
+107934J,f34fae5e-b5b9-4c82-a6ca-44bf0803020e,0,0,0,mismatch,read,verified,unverified,0,0,0,0,,,,,,Official link missing,Official link missing
+107952G,f34fae5e-b5b9-4c82-a6ca-44bf0803020e,0,1,0,mismatch,read,verified,unverified,0,0,0,0,,,,,,Present,Official link missing
+109133D,f34fae5e-b5b9-4c82-a6ca-44bf0803020e,1,1,0,bound,read,verified,,0,0,0,0,,,NO_GATE,,,Publication gap,No 2027 intake read
+117250K,f34fae5e-b5b9-4c82-a6ca-44bf0803020e,0,1,0,mismatch,read,verified,unverified,0,0,0,0,,,,,,Present,Official link missing
+117253G,f34fae5e-b5b9-4c82-a6ca-44bf0803020e,0,1,0,mismatch,read,verified,unverified,0,0,0,0,,,,,,Present,Official link missing
+117609F,f34fae5e-b5b9-4c82-a6ca-44bf0803020e,1,1,1,bound,read,verified,,0,0,0,0,,,NO_GATE,,,Publication gap,Present
+120703D,f34fae5e-b5b9-4c82-a6ca-44bf0803020e,0,1,0,mismatch,read,verified,unverified,0,0,0,0,,,,,,Present,Official link missing
+120704C,f34fae5e-b5b9-4c82-a6ca-44bf0803020e,0,1,0,mismatch,read,verified,unverified,0,0,0,0,,,,,,Present,Official link missing
+000431K,fa0e0d13-838a-42ff-b6a3-9cea84bd80b2,0,0,0,mismatch,read,verified,unverified,0,0,0,0,,,,,,Official link missing,Official link missing
+000456A,fa0e0d13-838a-42ff-b6a3-9cea84bd80b2,0,1,0,mismatch,read,verified,unverified,0,0,0,0,,,,,,Present,Official link missing
+006311C,fa0e0d13-838a-42ff-b6a3-9cea84bd80b2,0,0,0,mismatch,read,verified,unverified,0,0,0,0,,,,,,Official link missing,Official link missing
+006330M,fa0e0d13-838a-42ff-b6a3-9cea84bd80b2,0,0,0,mismatch,read,verified,unverified,0,0,0,0,,,,,,Official link missing,Official link missing
+049930J,fa0e0d13-838a-42ff-b6a3-9cea84bd80b2,0,0,0,mismatch,read,verified,unverified,0,0,0,0,,,,,,Official link missing,Official link missing
+058150G,fa0e0d13-838a-42ff-b6a3-9cea84bd80b2,1,1,0,bound,read,verified,,0,0,0,0,,,,,,Present,No matching intake decision
+058962D,fa0e0d13-838a-42ff-b6a3-9cea84bd80b2,0,1,0,mismatch,read,verified,unverified,0,0,0,0,,,,,,Present,Official link missing
+058963C,fa0e0d13-838a-42ff-b6a3-9cea84bd80b2,0,0,0,mismatch,read,verified,unverified,0,0,0,0,,,,,,Official link missing,Official link missing
+065291B,fa0e0d13-838a-42ff-b6a3-9cea84bd80b2,0,0,0,mismatch,read,verified,unverified,0,0,0,0,,,,,,Official link missing,Official link missing
+066960F,fa0e0d13-838a-42ff-b6a3-9cea84bd80b2,0,0,0,mismatch,read,verified,unverified,0,0,0,0,,,,,,Official link missing,Official link missing
+069343G,fa0e0d13-838a-42ff-b6a3-9cea84bd80b2,0,1,0,mismatch,read,verified,unverified,0,0,0,0,,,,,,Present,Official link missing
+075533F,fa0e0d13-838a-42ff-b6a3-9cea84bd80b2,0,1,0,mismatch,read,verified,unverified,0,0,0,0,,,,,,Present,Official link missing
+075535D,fa0e0d13-838a-42ff-b6a3-9cea84bd80b2,0,1,0,mismatch,read,verified,unverified,0,0,0,0,,,,,,Present,Official link missing
+084829D,fa0e0d13-838a-42ff-b6a3-9cea84bd80b2,0,0,0,mismatch,read,verified,unverified,0,0,0,0,,,,,,Official link missing,Official link missing
+096384G,fa0e0d13-838a-42ff-b6a3-9cea84bd80b2,1,0,0,bound,read,verified,,2,2,0,0,012207G,,,,,No 2027 fee read,No matching intake decision
+001572M,fbe38fea-5f2c-4946-9097-1de27ea0940f,0,0,0,mismatch,read,verified,unverified,0,0,0,0,,,,,,Official link missing,Official link missing
+002977D,fbe38fea-5f2c-4946-9097-1de27ea0940f,0,0,0,mismatch,read,verified,unverified,0,0,0,0,,,,,,Official link missing,Official link missing
+002996A,fbe38fea-5f2c-4946-9097-1de27ea0940f,1,0,0,bound,read,verified,,0,0,0,0,,,,,,Course identity unresolved,No matching intake decision
+0101673,fbe38fea-5f2c-4946-9097-1de27ea0940f,1,0,0,bound,read,verified,,3,3,0,0,110889E,,,,,Course identity unresolved,No matching intake decision
+0101765,fbe38fea-5f2c-4946-9097-1de27ea0940f,0,0,0,mismatch,read,verified,unverified,0,0,0,0,,,,,,Official link missing,Official link missing
+0101766,fbe38fea-5f2c-4946-9097-1de27ea0940f,1,0,0,bound,read,verified,,3,3,0,0,110544H,,,,,Course identity unresolved,No matching intake decision
+010222C,fbe38fea-5f2c-4946-9097-1de27ea0940f,1,1,0,bound,read,verified,,0,0,0,0,,,,,,Present,No matching intake decision
+017549A,fbe38fea-5f2c-4946-9097-1de27ea0940f,0,0,0,mismatch,read,verified,unverified,0,0,0,0,,,,,,Official link missing,Official link missing
+027663E,fbe38fea-5f2c-4946-9097-1de27ea0940f,0,0,0,mismatch,read,verified,unverified,0,0,0,0,,,,,,Official link missing,Official link missing
+030196A,fbe38fea-5f2c-4946-9097-1de27ea0940f,1,0,0,bound,read,verified,,3,3,0,0,110888F,,,,,Course identity unresolved,No matching intake decision
+040026C,fbe38fea-5f2c-4946-9097-1de27ea0940f,0,0,0,mismatch,read,verified,unverified,0,0,0,0,,,,,,Official link missing,Official link missing
+050228K,fbe38fea-5f2c-4946-9097-1de27ea0940f,0,0,0,mismatch,read,verified,unverified,0,0,0,0,,,,,,Official link missing,Official link missing
+071543C,fbe38fea-5f2c-4946-9097-1de27ea0940f,0,0,0,mismatch,read,verified,unverified,0,0,0,0,,,,,,Official link missing,Official link missing
+079332E,fbe38fea-5f2c-4946-9097-1de27ea0940f,0,0,0,mismatch,read,verified,unverified,0,0,0,0,,,,,,Official link missing,Official link missing
+079334C,fbe38fea-5f2c-4946-9097-1de27ea0940f,0,0,0,mismatch,read,verified,unverified,0,0,0,0,,,,,,Official link missing,Official link missing
+079342C,fbe38fea-5f2c-4946-9097-1de27ea0940f,0,0,0,mismatch,read,verified,unverified,0,0,0,0,,,,,,Official link missing,Official link missing
+079343B,fbe38fea-5f2c-4946-9097-1de27ea0940f,0,0,0,mismatch,read,verified,unverified,0,0,0,0,,,,,,Official link missing,Official link missing
+083416M,fbe38fea-5f2c-4946-9097-1de27ea0940f,0,0,0,mismatch,read,verified,unverified,0,0,0,0,,,,,,Official link missing,Official link missing
+084237F,fbe38fea-5f2c-4946-9097-1de27ea0940f,1,0,0,bound,read,verified,,3,3,0,0,099495J,,,,,Course identity unresolved,No matching intake decision
+085578K,fbe38fea-5f2c-4946-9097-1de27ea0940f,1,0,0,bound,read,verified,,0,0,0,0,,,,,,Course identity unresolved,No matching intake decision
+089239G,fbe38fea-5f2c-4946-9097-1de27ea0940f,1,0,1,bound,read,verified,,0,0,0,0,,,,,,Course identity unresolved,Present
+096792B,fbe38fea-5f2c-4946-9097-1de27ea0940f,0,0,0,mismatch,read,verified,unverified,0,0,0,0,,,,,,Official link missing,Official link missing
+102199J,fbe38fea-5f2c-4946-9097-1de27ea0940f,0,0,0,mismatch,read,verified,unverified,0,0,0,0,,,,,,Official link missing,Official link missing
+103900G,fbe38fea-5f2c-4946-9097-1de27ea0940f,1,0,1,bound,read,verified,,0,0,0,0,,,,,,No portable fee proof,Present
+108257M,fbe38fea-5f2c-4946-9097-1de27ea0940f,0,0,0,mismatch,read,verified,unverified,0,0,0,0,,,,,,Official link missing,Official link missing
+110546F,fbe38fea-5f2c-4946-9097-1de27ea0940f,1,0,0,bound,read,verified,,3,3,0,0,079364G,,,,,Course identity unresolved,No matching intake decision
+112645J,fbe38fea-5f2c-4946-9097-1de27ea0940f,1,1,0,bound,read,verified,,3,0,3,0,,,,,,Present,No matching intake decision
+090269C,fec52f92-a8a3-4de8-a862-06f355e4e2f7,0,0,1,mismatch,read,verified,unverified,0,0,0,0,,,,,,Official link missing,Present
+113059H,fec52f92-a8a3-4de8-a862-06f355e4e2f7,1,0,0,bound,read,verified,,0,0,0,0,,,,,,No 2027 fee read,No matching intake decision
+113062B,fec52f92-a8a3-4de8-a862-06f355e4e2f7,1,0,0,bound,read,,,0,0,0,0,,,,,,No 2027 fee read,No matching intake decision
+113063A,fec52f92-a8a3-4de8-a862-06f355e4e2f7,1,0,0,bound,read,,,0,0,0,0,,,,,,No 2027 fee read,No matching intake decision
+113065K,fec52f92-a8a3-4de8-a862-06f355e4e2f7,1,0,0,bound,read,,,0,0,0,0,,,,,,No 2027 fee read,No matching intake decision
+121237F,fec52f92-a8a3-4de8-a862-06f355e4e2f7,0,0,1,mismatch,read,verified,unverified,0,0,0,0,,,,,,Official link missing,Present

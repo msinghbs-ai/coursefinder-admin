@@ -187,3 +187,34 @@ Check claude/mailbox/s1-coord-to-lanes-2026-12-13.md and the latest GitHub owner
 3. JCU 2027. Reuse the three hash-matched calendar sources. Start with trimesters. Fix the stale source association only through existing authorised routes. Test the split month-heading and day-line layout. Do not combine quotations, recapture unchanged pages, infer years from tuition or relax calendar approval. Re-read only affected current evidence after an effective rule change. If unsupported, return one generic capability gap and continue the other cases.
 4. Return exact status per case, mapping version, effective configuration digest, reader build, tests, receipt, canonical gain, consumer checks and blocked reasons. No stakeholder acceptance, direct catalogue patch, protected settings or engine programming.
 ```
+
+## 13 Dec 2026 · 20:36 AEDT · PC-OD3-20261213-06 · Tested UniFinder inputs and course identity failures
+
+[Evidence, tests and integration order](https://github.com/msinghbs-ai/coursefinder-admin/blob/cf938750abba1ef80c12323f193e41cb5076079d/docs/platform/globaled-pim/v7.2/coord-s1/2026-12-13/AU-READER-HANDOVER.md). This extends -05. No production action or approval by Programme Control. COORD-S1 owns routing and acknowledgement.
+
+### COORD-S1 · PC-OD3-20261213-06
+
+```text
+CALLING CHAT: SS-Programme-Control
+CALLING AGENT / MODEL / EFFORT: Codex / GPT-6 / Not exposed
+PASSING TO CHAT: COORD-S1
+REQUIRED AGENT: Claude Code
+RECOMMENDED MODEL: Highest available
+RECOMMENDED EFFORT: High
+ASSIGNMENT: PC-OD3-20261213-06 · Integrate the tested UniFinder inputs, resolve course identity failures and return measured admissions.
+RETURN RESPONSE TO: SS-Programme-Control in your own outbox https://github.com/msinghbs-ai/coursefinder-admin/blob/main/docs/platform/globaled-pim/v7.2/coord-s1/mailbox/COORD-S1-TO-S1-BUILD.md under PC-OD3-20261213-06. Never edit another lane’s outbox.
+
+Read msinghbs-ai/coursefinder-admin main, docs/platform/AGENT-OPERATING-MODEL.md DR-19, docs/platform/CONTINUOUS-DELIVERY-MASTER-PLAN.md §3b and docs/platform/globaled-pim/v7.2/coord-s1/{MANDATE.md,INCIDENT-P0-REGISTER.md,mailbox/README.md,mailbox/SS-PROGRAMME-CONTROL-TO-S1.md,mailbox/COORD-S1-TO-S1-BUILD.md,mailbox/S1-BUILD-TO-COORD-S1.md}.
+Read this pinned handover and its four adjacent files
+https://github.com/msinghbs-ai/coursefinder-admin/blob/cf938750abba1ef80c12323f193e41cb5076079d/docs/platform/globaled-pim/v7.2/coord-s1/2026-12-13/AU-READER-HANDOVER.md
+https://github.com/msinghbs-ai/coursefinder-admin/blob/cf938750abba1ef80c12323f193e41cb5076079d/docs/platform/globaled-pim/v7.2/coord-s1/2026-12-13/AU-READER-INTEGRATION.json
+https://github.com/msinghbs-ai/coursefinder-admin/blob/cf938750abba1ef80c12323f193e41cb5076079d/docs/platform/globaled-pim/v7.2/coord-s1/2026-12-13/AU-READER-PRIORITIES.csv
+https://github.com/msinghbs-ai/coursefinder-admin/blob/cf938750abba1ef80c12323f193e41cb5076079d/docs/platform/globaled-pim/v7.2/coord-s1/2026-12-13/AU-ADMISSION-EXCEPTIONS.csv
+https://github.com/msinghbs-ai/coursefinder-admin/blob/cf938750abba1ef80c12323f193e41cb5076079d/docs/platform/globaled-pim/v7.2/coord-s1/2026-12-13/AU-READER-RECHECK.sql
+
+1. Confirm the current UniFinder owner from the actual acknowledgement and latest assignment. Integrate only through existing authorised services on fxcwkweaxjtknorudmwp. If nobody is active mark the provider unclaimed and continue the other checks. Preserve the pause, identity, locks, Layer 4 and calendar approvals. No new authority. RM0 record ENG-PC-20261213-AU-READER-KIT-RM0.
+2. Work the 105 courses with conflicting reader codes and 66 bound/read verified search results without official links. Compare catalogue, binding, page, CRICOS and campus first. Never transfer a receipt or auto-promote a link. Classify absent identities and missing decisions separately. Use Bond 085653D versus 108627A and Curtin 003875B versus 110731E as regression cases.
+3. Federation 085622M and VU 0101340 are isolated entry fixtures. Preserve the provider-wide rules. JCU v19 has a guarded source correction, still blocked on date proof. Reuse the retained copies. No repeat versions, blind proof retries or university PR. Keep all three cases open until evidence and scope pass. Automatic rebuild only for an applicable effective change. Verify the running digest.
+4. Send only the reproducible shared NO_ROW_OFFERED fallback and course-selection discrepancy to S1-Build for a read-only trace under the existing process. #2242 is live. Keep any new global approval separate. No parallel code or UI change. Route the 142 missing source gates and two approved-but-absent links to the existing owner for validation, scoped refresh and consumer checks. Do not auto-approve or re-admit published data.
+5. Reply with actual owner, tests, first failed stage, configuration digest before and after, newly admitted fields, newly complete courses, losses, receipt latency and Website/Zoho readback. Identify DB versus HTTP. Record a specific blocker for each held item. Keep stakeholder acceptance with its owner.
+```
