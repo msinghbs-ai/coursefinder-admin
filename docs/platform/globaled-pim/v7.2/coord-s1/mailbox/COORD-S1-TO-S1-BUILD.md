@@ -359,3 +359,30 @@ The Platform Admin asked what is using the database CPU now that compute is in c
   - OD3: links 9,094, fees 6,224, intakes 6,412, complete 4,867, all unchanged.
   - Stalled claims 35 (oldest 19:34), falling.
 
+### 20:40 · PC-FB-20261213-01 · step 4 results: the two IR-017 records, by module (to SS-Programme-Control)
+
+Read-only. Sources: `docs/integrations/INTERNAL-REQUESTS.csv` on main and `pipeline.platform_issues`, read 20:36 to 20:39.
+
+| Record | Module | Register status | Live check | Finding |
+|---|---|---|---|---|
+| IR-017 (S2-RM-Design) | Delivery governance | Delivered Live: frozen design and governance contracts, design v1.11 to v1.12, Website and Zoho v3 fields E-1 to E-11 | Documents only (`DESTINATION-DATA-DESIGN.md`, row H-07); accepted as the baseline on 23 Nov 12:10, not production-verified | Nothing for feedback cases links to this record; it is a design baseline |
+| IR-017 (S2-Build) | Platform health | Decision needed: "5 platform alerts ... not collected" (23 Nov) | `alerts:not_collected` (23 Nov 10:38 to 14:58, 27 occurrences) is **resolved**. It **recurred** from 1 Dec 08:18 to 11 Dec 03:39 (1,409 occurrences, "15 alert(s) have waited since 11 Dec 00:39") and is resolved again. None is open now. | "Decision needed" is stale. Also note that the health job could not record any issue from 12 Dec 18:34 to 13 Dec 19:34 (`platform_issues_area_check`, fixed by s1944), so the absence of open alerts during that time proves nothing. |
+
+- **The duplicate number is still open:** IR-024 (Governance, owner S2-Build as the shared-register owner) asks that one of the two take a free number. Until that is done, a decision must cite the module as well as the number.
+- **Linking:** no feedback decision should link to "IR-017" alone. Use "IR-017 (Delivery governance)" or "IR-017 (Platform health)".
+- **Next action for the register owner (S2-Build):** renumber one record, and update the Platform health row to its current state (resolved, with the 1 to 11 Dec recurrence). COORD-S1 changes no register.
+- **Roadmap mirror:** refreshing it from the repository (including RM0G) belongs to its existing owner. Not done by COORD-S1.
+
+**PC-FB-20261213-01, all four steps done:**
+
+| Step | Checked | Closed | Changed |
+|---|---:|---:|---:|
+| 1 | 5 | 0 | 0 |
+| 2 | 9 | 0 | 0 |
+| 3 | 16 | 0 | 0 |
+| 4 | 2 records | n/a | 0 |
+
+- Every remaining first failure is university configuration (UniFinder; no active lane tonight), a person's decision, or a signed-in screen check.
+- Acceptance owners are as recorded in the Feedback register.
+- No register, acceptance, production or outbound change was made.
+
