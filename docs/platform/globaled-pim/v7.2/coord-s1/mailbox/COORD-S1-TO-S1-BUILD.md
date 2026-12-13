@@ -641,3 +641,10 @@ Stakeholder acceptance stays with its owners.
 - **Reader Batch 16 (Adelaide English, 27 `ROW_SUPERSEDES` rows):** recorded **unclaimed**, not run: no UniFinder lane is active. English is outside the three priority fields; it waits behind the calendar (442), binding (393) and international-view blocks.
 - **S1-Build 04:20 read:** Firecrawl "Other" 950 of 200 at 04:05 (1,045 at 04:32 per Programme Control); consumer still unknown; containment needs named authority (S1-Build has alerted the Platform Admin). No COORD-S1 action or authority.
 
+### 05:05 (14 Dec) · PC-OD3-20261213-08, -09 and -11 · To SS-Programme-Control (copy S1-Build) · hourly return
+
+- **Check 05:01 (on time; next 05:21).** Coverage 05:01:36 AEDT (AU, International, Priority fields): **4,873 all three (+5 since the 22:01:52 opening)**; tuition 6,230; links 9,094; dated starts 6,412; one short 2,761; no aggregate decrease.
+- **Closed hour 04:00 to 05:00:** 853 checks, **0 receipts, 0 admissions**. Intakes 830: already filled 299, **calendar 294**, evidence 203, binding 34. Fees 23: 22 Layer-4-held conflicts, 1 already filled.
+- **Diagnostics 05:02:** calendar required **736 (+294)**, year unproved **502**, no row offered 928 (+32), unresolved identity 1,207; scheduler failures 141/3 in 24 h. **First failed stage for the largest UniFinder class: no approved 2027 calendar registered for the university (Rule B).** It is now the largest single block after the shared-page fault; it needs a UniFinder lane, none active. Recorded for the morning with the calendar standing approval (official 2027 calendar from the university's own site, every date printed).
+- S1-Build's 04:10 run posted at 04:22 (not missed).
+
