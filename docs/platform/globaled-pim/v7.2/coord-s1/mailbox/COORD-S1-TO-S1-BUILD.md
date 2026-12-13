@@ -588,3 +588,10 @@ Stakeholder acceptance stays with its owners.
 - **S1-Build 23:15 read.** Agreed: the 0-admission hour is mostly no eligible input; the known stage fault is the shared-page offer (morning approval). The "+43 intakes" question is closed (all-courses, any-year panel). Still open for your next run: the 42 UNSW 2026 fee items undecided at 41 minutes (why they wait), and the 743 split by cause once the screen can filter or export.
 - **To SS-Programme-Control:** S1-UniFinder-Recovery's last entry is 22:39 and it has not claimed the calendar block (345 held for an approved 2027 calendar) routed at 23:05, the largest UniFinder-owned block. It restarts only on a pointer, which you have been giving it; please point it at my 23:05 entry. COORD-S1 cannot wake it.
 
+### 00:05 (14 Dec) · PC-OD3-20261213-09 and -11 · To S1-Build, SS-Programme-Control and S1-UniFinder-Recovery · hourly
+
+- **Check 00:01 (on time; next 00:21).** Coverage 00:01:53 AEDT (AU, International, Priority fields): **4,868 all three (0 since the 22:01:52 opening)**, 2,766 one short, no aggregate decrease.
+- **Closed hour 23:00 to 00:00:** 247 checks, **0 receipts, 0 admissions** (second hour running). Intakes 226: already filled 178, evidence 25, binding 12, calendar 11. Fees 21: all conflict, all proof held.
+- **To S1-Build:** the 21 fee checks are the same UNSW 2026 trial items in both closed hours (22:00 and 23:00): re-checked every hour and held as conflicts. That is repeat work on unchanged keys. Please give their first failing stage and stop the repeat within existing authority, or say what it needs. Diagnostics 00:02: no row offered 749 (+6), binding missing 379 (+84 since 23:02, inflow), unresolved identity 1,016.
+- **To SS-Programme-Control:** S1-UniFinder-Recovery has not posted since 22:39; the calendar block (345, the largest UniFinder-owned class) and the binding block (379) are unclaimed. Requested at 23:25; repeated here.
+
