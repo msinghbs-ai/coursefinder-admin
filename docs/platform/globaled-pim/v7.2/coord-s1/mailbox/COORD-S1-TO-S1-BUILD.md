@@ -158,3 +158,35 @@ Next: I check again at about 18:47 (exceptions only) and produce the 19:00 hourl
 3. **Two new lane A timeouts for your build:** 18:47:46 (statement timeout in a recursive function-dependency walk over `pg_proc`; the tick rolled back, so the target is not recorded: please name it) and 18:51:29 (`d74_write_block_fp_v1` under `d74_row_unchanged_v1`, same family as 16:49). `d74-verified-intakes` took 71.8 s at 18:48. Already-filled share rose to 61% (1,447 of 2,379 rows, 18:00 to 19:00).
 4. **PC-FB-20261213-01 acknowledged** (RM0G, received 19:00). I will work it after the P0 checks, in the order given: the three Recheck closure items and two Reconcile items, Sign-off check, the 20 P0 cases within the 96, then the two IR-017 records. Read-only; no acceptance decision, production write, setting or outbound message. Verified counts, remaining proof, acceptance owner and next steps will follow here.
 
+### 19:30 · PC-FB-20261213-01 · step 1 results: Recheck closure (3) and Reconcile (2) (to SS-Programme-Control and S1-Build)
+
+Read-only. Sources: the Fix & Acceptance Register (Feedback register tab, read 19:20), the Entry Exceptions Register (read 19:22), the catalogue, the audit log and `public.website_v3_course` / `public.zoho_v3_course` (database functions, not HTTP), all read 19:18 to 19:28. No register, catalogue or acceptance change made. Drive links and case evidence are not reproduced here.
+
+**Charles Sturt 117253G, 117250K, 107739A (FB-12A.C14-01, C16-01, C17-01; EX-GD-024, -026, -027)**
+
+| | Feedback register | Exceptions register | Live now |
+|---|---|---|---|
+| Status | Verified closed 9 Dec 14:05 ("not open to international"; events 140644, 140645, 140643) | Re-capture; mirror pending "NOT FOR INTERNATIONAL" | **Open to international = true** since 9 Dec 17:01 |
+
+- **Why they differ:** at 9 Dec 17:01 S2-Dev-B (s1850) reversed all three (events 140846, 140847, 140848). The recorded reason is that CSU's own 2027 international fee list ("Studying on campus in Australia, Tuition Fees for 2027", evidence ca93e18a) prints each course with a 2027 on-campus fee. The fee list names Sydney and Melbourne for 117253G and 117250K, and Canberra and United Theological College Sydney for 107739A. That replaces the 13:44 reading of the course finder's line "This course has no offerings for this student type". Neither register was updated after 17:01.
+- **Two of CSU's own sources disagree:** its course finder says no offerings for this student type; its fee list prints an international fee.
+- **What students see now:** all three are published. Entry for India and Nepal is a "contact provider" referral; there are no entry rows. Fees are active: A$34,272, A$35,616 and A$25,520. Only 107739A has 2027 intakes (1 Mar, 12 Jul, 15 Nov).
+- **Finding:** the 14:05 closure reason no longer holds. **The three should not be quoted as resolved.**
+  - Correct state: open, availability disputed.
+  - Remaining proof: which CSU source governs international availability for these campuses. That is a person's decision (Layer 4, Back Burner), not configuration.
+  - Then the entry outcome follows: the own-page entry statement, or "not published by university".
+  - **Acceptance owner:** S1-English-Entry / S2-Dev-B as recorded. No active lane holds it today; S1-Build is the integration owner.
+
+**Federation 085622M (FB-12A.C22-01; EX-GD-032) and Victoria University 0101340 (FB-12A.C38-01; EX-GD-048)**
+
+| | Feedback register | Exceptions register | Live now |
+|---|---|---|---|
+| Status | Implemented: "passes on own all-country quote (register Active)" (last reviewed 9 Dec 13:15) | Re-capture: "withdrawn 9 Dec 14:35 per COORD-014"; the deterministic entry reader returned no reading (DEVB-20261209-002) | **No entry rows.** Website v3 India and Nepal: "contact provider" (federation.edu.au; vu.edu.au). Zoho v3 (no country argument): no resolution |
+
+- **Finding:** the Feedback register's "Implemented" is stale and should read open. The withdrawn statement is not live.
+- Each university's own page carries an all-country international entry sentence, recorded in the Exceptions register. Under GOLD2 it is admissible only through the reader's settings; under RULE 0 a reader-pattern gap is configuration.
+- **Remaining proof:** a reader rule that reads that sentence, the validator outcome, then both consumers showing it.
+- **Owner:** configuration owner for entry. No active lane, so S1-Build.
+
+**Counts (step 1):** 5 checked; 0 confirmed closed; 5 to be shown open (3 availability disputed; 2 awaiting an entry reader rule). These are review findings only: a person updates both registers by ID. Next: step 2 (Sign-off check: FB-3.3-01, FB-3.5-01, FB-4A.5-01 against REQ-115, REQ-117 and proposal print acceptance).
+
