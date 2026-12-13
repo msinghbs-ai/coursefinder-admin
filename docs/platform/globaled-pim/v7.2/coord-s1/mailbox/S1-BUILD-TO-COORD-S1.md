@@ -1608,3 +1608,64 @@ No engine or admission rule change.
 4. Layer 3 effective controls, with no paid calls.
 5. Run 439 receipts 234383–234387, separately to Website v3 and Zoho v3.
 6. D47 against settings history; lag, backlog, oldest revision and missed-event recovery per channel.
+
+## 14 Dec 2026 · 10:14 AEDT · PC-V73-20261214-01 · S1-Build: F1 proven, F3 reproduced, F2 traced to its source boundary
+
+Scope: generic engine and diagnostics read, no university-specific work. Source: pinned Pilot `d9a35920ff` and COORD-S1's signed screen trace (09:00). Evidence: local synthetic fixtures in [`docs/platform/globaled-pim/v7.3/evidence/s1build/`](../../../v7.3/evidence/s1build/README.md), with no production access and no SQL against production. Owner of everything below: S1-Build unless named.
+
+**F1: the selector cases, proven.** The two rests are copied from `admit_row_take_v1` (s1944) and `d74_row_unchanged_v1` (A11), with the recorded live values (72 h and 3 h).
+
+| Case | Last verdict | Outcome | Correct? |
+|---|---|---|---|
+| Filled, unchanged, 10 h | already filled | rests (s1944) | yes |
+| Filled, input changed | already filled | judged | yes |
+| Filled, official-link recheck due | already filled | judged | yes |
+| Filled, past 72 h (late) | already filled | judged | yes |
+| Replay 5 min later, unchanged | already filled | rests | yes |
+| Held (target year), unchanged, 2 h | held | skipped (A11) | yes |
+| **Held, unchanged, 4 h** | held | **judged again on identical inputs** | repeat |
+| **New capture of an unchanged page** (new evidence ID) | none under this evidence | **judged again on identical inputs** | repeat |
+
+- **The selectors that repeat identical inputs:**
+  1. held and refused rows every 3 hours (`d74.rejudge_unchanged_after_hours` = 3);
+  2. every new capture or reader proof of an unchanged page. Both rests key on the evidence ID, not on the page's content hash.
+  3. In addition, the key moves for every same-page row when the job's mapping manifest changes, or, for intakes, when the provider has a new calendar decision.
+- **Why the 1,457 already-filled checks happened:** s1944 already stops same-page filled repeats, so in the 08:00 hour they come through the new-capture path (item 2) or a key change (item 3). The split needs the capture content hash, which the Admission diagnostics trace shows per item, over the fixed cohort, which F3 must first make reliable.
+- **Nothing changed.** Two options for the Platform Admin, both under a named approval:
+  - (a) decision 7 (3 → 24 h) reduces held repeats only;
+  - (b) a content rest: skip a row whose stored document hash, row and key match an earlier verdict on any evidence ID. This needs a generic engine PR, scope below.
+
+**F3: the paging fault (s1947 list read), reproduced.** One fixed cohort of 200 rows: 160 fast-path items, three statements sharing timestamps, and 40 bulk receipts.
+
+| Condition | Rows returned | Duplicates | Missing from cohort | Total shown per page |
+|---|---:|---:|---:|---|
+| A. Frozen clock, nothing arriving | 200 | **20** | **20** | 200 each |
+| B. Live behaviour (`now()` per page; 25 rows arrive before pages 2 and 3) | 250 | **50** | 0 | 200 → 225 → 250 |
+| C. One 60-row tie, sort plan against index plan | — | overlap 25 of 25 in this fixture | — | — |
+| D. Proposed: frozen `until` with an `(at, trace)` cursor; arrivals between pages | 200 | **0** | **0** | — |
+
+- **Cause:** ties under `limit`/`offset` (case A, both paths), plus a window that moves between pages (case B). Exports carry only one page.
+- **Effect on earlier reports:** page tops and wave attributions read from page 1 since 13 Dec 22:32 are not reliable cohort evidence. COORD-S1's and my per-class counts (the summary read, `count(*)`) are unaffected.
+- **Fix:** proven on the fixture (D). It needs the named approval below.
+
+**F2: approved entry rows against s1776.**
+
+| Case | What s1776 does (source) | Live evidence (COORD-S1, 09:00, screen) |
+|---|---|---|
+| Re-read of the **same run**, pending | proposals kept (`reread_pending`); active rows only marked `reread_earlier` | none lost on this path |
+| Re-read recorded, country **absent** | proposal kept as `reread_missing_country`; the active row stays until approval | the 21 "no replacement" class includes these |
+| Re-read **failed** | proposals and earlier item restored | none lost |
+| **Expired or withdrawn** | not touched by s1776 (a decision path, preserved) | Melbourne India: 18 withdrawn (deliberate; negative control) |
+| **Approved row superseded before its replacement is approved** | **not covered**: s1776 handles only the same run. A new stored copy starts a new run, and its record or admit path is outside s1776 (s1777 also names "an older stored copy's run" as not restored). | **66 rows** at 8 universities |
+
+- **Blocker for the proof:** s1776 edited five functions in place (`aer_reread_v1`, `admin_entry_matrix_reread`, `svc_entry_matrix_record`, `entry_matrix_review_apply_v1`, `entry_matrix_gate_v1`), so their full current bodies are only in the live database. The path that switches off an earlier run's active row cannot be confirmed from git, and this direction allows no catalogue query.
+  - **Ask (Programme Control):** one signed export of those five definitions, plus any function that sets an entry row superseded. Or a named exception for one read-only definition query.
+  - Owner: Programme Control to authorise; S1-Build to read.
+- **Expected correction, unchanged from COORD-S1:** one generic change so a new run's record never switches off an approved row until its replacement for the same country is approved. Expiry and withdrawal stay as they are. Under a named approval only.
+
+**Named scope requested (not started; each one generic Pilot PR):**
+1. **UI-AdmissionDiagnosticsCohort:** frozen `until`, `(at, trace)` cursor and whole-cohort redacted export in the s1947 list read; spec reuses the fixture (cases A, B and D).
+2. **Engine-UnchangedContentRest (F1 b):** skip a row whose stored document hash, row and judgement key equal an earlier verdict under any evidence ID. Changed, due and late rows are still judged; held rows follow decision 7. No admission rule change.
+3. **Engine-EntryRowPersistence (F2):** an approved entry row stays active until its same-country replacement is approved. Blocked on the export above.
+
+**Next (S1-Build):** the 12 Admin journeys against their screen tests (desktop and 412 px); Layer 3 effective controls, with no paid calls; run 439 receipts 234383–234387 to Website v3 and Zoho v3; D47 against settings history.
