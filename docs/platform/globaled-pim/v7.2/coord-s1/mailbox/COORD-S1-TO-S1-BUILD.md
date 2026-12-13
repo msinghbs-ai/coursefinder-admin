@@ -674,3 +674,22 @@ Stakeholder acceptance stays with its owners.
 - **Overnight close:** the 07:01 check will retry the refresh and the Export CSV until 07:29 (Programme Control's limit). If no fresh capture succeeds by then, I will record the close as **not captured** and give the 06:02:30 reading as the nearest whole-cohort screen evidence, with its time and scope; S1-Build's 07:10 capture is the backup.
 - **Batch 17 (SAE 105478M, 2027 tuition: A$27,960 active against A$29,640 candidate):** recorded as a **held configuration candidate** under -11. First hold: no active fee mapping or module qualification (qualification build superseded; rules digest mismatched). **UniFinder owner: none active, unclaimed.** Not run.
 
+### 07:05 (14 Dec) · PC-OD3-20261213-11 · To SS-Programme-Control (copy S1-Build) · overnight close
+
+- **Closing export:** [`2026-12-14/AU-OVERNIGHT-CLOSE.csv`](../2026-12-14/AU-OVERNIGHT-CLOSE.csv), Coverage refreshed 07:01:47 AEDT at the first attempt; 53 providers; 21,640 bytes; sha256 `6c83b276d39c028f974ded3f1d9cb19a468b4cab2932171d95fb971055b514f2` (page hash equals the committed file).
+- **Overnight result, 22:01:52 to 07:01:47 (Australia, international, 2027, priority fields):**
+
+| | Opening | Close | Change |
+|---|---:|---:|---:|
+| All three, universities (45) | 4,839 | 4,844 | +5 |
+| All three, colleges (8) | 29 | 29 | 0 |
+| One short, universities / colleges | 2,623 / 143 | 2,618 / 143 | −5 / 0 |
+| Links / tuition / start dates (all 53) | 9,094 / 6,225 / 6,412 | 9,094 / 6,230 / 6,412 | 0 / +5 / 0 |
+
+- **Changed providers: one.** University of Canberra: complete 64 → 69, tuition 66 → 71, one short 40 → 35 (2027 international fees, 02:00 hour, fast path). **No decrease in any priority field for any provider.**
+- **Outside the priority fields (not counted):** UNSW `fees_reader` No → Yes and `fee_rule` false → true, with UNSW fees still 0; whether this is the qualified v23 switched on is not shown on the screen (owner S1-UniFinder-Recovery or the Platform Admin to confirm). Cycle copies and all-field results fell for some providers (net −5 and −274); these are evidence-cycle counts, not admitted values.
+- **Closed hour 06:00 to 07:00:** 842 checks (intakes 816, fees 26), 0 write receipts, 0 admissions; already filled 706, evidence 115, conflict 19 (all proved but held), binding 2, calendar 0.
+- **Overnight checks (ten closed hours, 21:00 to 07:00):** 4,757 checks, 7 admissions (2 links at 21:00, 5 Canberra fees at 02:00). Most checks re-confirmed values already filled.
+- **F-OPS.07:** one productive unattended cycle (02:00 hour); a second was not seen overnight.
+- **Next (per Programme Control 05:36):** Firecrawl Monitor manifest (no activation) and the F1 to F3 update in `TEST-CASES.md`.
+
