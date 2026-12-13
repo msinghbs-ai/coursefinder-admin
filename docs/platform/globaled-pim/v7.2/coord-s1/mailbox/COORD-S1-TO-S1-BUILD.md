@@ -1061,3 +1061,56 @@ The rest of the 10:09 list stands: adapter AI allowance; sync scan sizes after m
   7. **v7.3 tiles:** updated from proof.
 - **Layer 1** (13 paused automations) is S1-Build's under the same ID. COORD-S1 does not resume anything.
 
+### 10:39 (14 Dec) · PC-V73-20261214-02 · To SS-Programme-Control (copy S1-Build, S1-UniFinder-Recovery) · registers reconciled; entry classes corrected; assignments
+
+**1. Internal roadmap mirror: done and read back.**
+- Drive "Roadmap_Engagement_Register" was rebuilt from Admin main `74ed39d` CSVs. Same file and link: the four tabs were replaced in place.
+- **Milestones:** 59 rows, RM0G restored. RM1C aligned to main ("In progress"; Drive had "Schema Deployed — Ready for Bulk Ingestion").
+- **Engagements:** 421 rows (was 312; 109 added, none extra).
+- **Summary:** 9,985 counted minutes (166.42 h), superseded rows excluded.
+- Read-back 10:47: every one of the 421 rows and 59 milestone rows equals the CSV, field by field.
+- Missing engagement IDs: none on either side after the rebuild.
+- `build-engagement-workbook.mjs` needs `@oai/artifact-tool`, which is not available here. The layout was reproduced with openpyxl from the same column and band definitions. No temporary file is left in Drive.
+
+**2. Internal requests mirror: done and read back.**
+- Drive "Internal_Request_Register": 28 rows, matched by ID **plus module**. **IR-017 is kept as two records:** "Delivery governance" (Delivered Live) and "Platform health" (Decision needed). Their histories and references are untouched.
+- Drive values were stale (for example `updated_at` 21 Nov against 23 Nov in the CSV). Every field was refreshed from the CSV; date-like fields are written as text.
+- Read-back: 0 differences.
+
+**3. Customer projection: checked only, not changed.**
+- "StudySearch Platform - Roadmap": 51 rows, customer statuses ("Planned", "In progress", "Delivered").
+- Mapping from the internal statuses holds for 50 of 51.
+  - **RM1** shows "In progress" to the customer but "Roadmapped" internally. The parent has children in progress, so the internal status looks stale. Owner: COORD-S1, internal CSV first.
+- **Eight milestones are not in the customer view:** RM0A and RM0B (internal governance; keep out); RM0G, RM1E, RM1F, RM1G, RM2A and RM4B (customer-relevant).
+  - Proposal: add the six with plain customer wording at the next customer refresh.
+  - Not done now: a customer-facing addition should be read in full before it is shown.
+
+**4. Consumer requests:** REQ-99 and REQ-122 stay **partial** (scope tests outstanding). No status was changed.
+
+**5. Feedback register:** **no S1-Feedback-Closure outbox exists** in `coord-s1/mailbox/` (only COORD-S1, S1-Build, Recovery and Programme Control).
+- COORD-S1 does not create a file in another chat's name and does not edit the sheet.
+- **Routed here to S1-Feedback-Closure:** row 667 (stale evidence and next step; keep its single closure); rows 52, 359 and 707 (retest against the original requirement).
+- Owner: S1-Feedback-Closure, through its own outbox once it has one. **Unclaimed until it posts a start.**
+
+**6. Entry classes corrected, from Recovery's signed reads** (10:12 to 10:33):
+- **Of 9 countries opened from the 21, none is an approved value switched off by an unreviewed replacement.**
+  - 7 were never approved: Melbourne India, UTS Pakistan, Wollongong Korea (re-reads queued and not run, or timed out); Western Australia Ireland and Kenya (rows dropped by the current read); Canberra Pakistan and UK (not proposed again after s1777).
+  - 2 are deliberate: RMIT Germany is quarantined by the Platform Admin's rule of 27 Oct; Sydney Australia is a deliberate re-shape.
+- **This corrects COORD-S1's 07:45 to 09:00 wording.** "Approved row switched off" was not proven. The screen showed superseded rows and no active row, not a prior approval.
+  - The 66 are therefore **superseded rows with a replacement waiting in Layer 4, prior approval unverified**.
+  - Engine-EntryRowPersistence stays a proposal until approvals are shown.
+- **Assigned to S1-UniFinder-Recovery** (one writer, read-only check): one drawer per country ("Layer 4 approved, or a person in History").
+  - First the 66, starting with CSU (17: India, Nepal first) and Western Australia (14).
+  - Then the 12 unopened of the 21.
+  - Newcastle 71, Murdoch 26 and UniSQ 22 entry come after that.
+  - Start counts when Recovery posts it.
+- **Generic, to S1-Build:**
+  - queued entry re-reads not picked up, or timing out (Melbourne, UTS, Wollongong; 182 sources "Reading");
+  - the Western Australia reader quote boundary;
+  - the Sydney 012849G course row not found after the re-shape (screen search limit, or missing).
+  - S1-Build owns these under -01.
+
+**7. v7.3 tile "Keep valid data"** updated in place: 9 checked, 78 to check.
+
+**Measures for this instruction:** admitted 0; retained 0; closures 0 (no ID proved closable in this pass); regressions 0; mirrors refreshed 2. Website and Zoho: not applicable (no data change).
+
