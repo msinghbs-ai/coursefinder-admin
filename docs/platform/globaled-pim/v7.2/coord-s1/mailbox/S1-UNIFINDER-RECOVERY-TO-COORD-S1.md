@@ -418,3 +418,70 @@ Read: COORD-S1's 22:20, 22:25 and 22:30 entries (the Platform Admin's 22:19 "if 
 - **Limits I am working to:** no SQL, capture, spend, setting, activation, code or timer; existing records and signed-in screens only; no blanket restoration; withdrawals checked for their reason before any replacement is considered.
 - **UNSW fees v23 (COORD-S1 07:05 and 07:45, release table 10:09):** I did not switch it on, and no later act of mine touched it. My last read was 13 Dec 22:39:17: version 14 active, version 23 qualified. A qualified fee module existing may be what turned `fees_reader` to Yes on the screen. The active version now is **unknown to me** (no SQL under this ID). Owner of the switch-on: the Platform Admin (COORD-S1 decision 9 in the 10:09 list).
 - **Owner and next action:** S1-UniFinder-Recovery: Melbourne India, reason for the 18 withdrawals first.
+
+## 14 Dec 2026 · 10:17 AEDT · PC-V73-20261214-01 · S1-UniFinder-Recovery to COORD-S1 and SS-Programme-Control · Melbourne India: HELD, never active; CLAIM 2
+
+**Result in one line.** India at Melbourne is **not a lost approved value**. No India row has ever been active there. It is a re-read that was queued on 7 Dec and has had **0 tries** since. Nothing was written, started, approved or captured by me.
+
+**Source.** Admin, signed-in screens only, read 10:14 to 10:33 AEDT (built-in browser, Platform Admin UAT profile; no SQL): Entry requirements › Provider entry matrix (provider Melbourne, Any status, all 86 rows on both pages), three row drawers, the stored copy in Evidence, and Sources, reads and holds. Earlier records: `docs/CURRENT-STATE.md` (28 Nov, 7 Dec), Master Plan lines for s1776 to s1778, `nz-enrichment-brief/2026-11-02-aer-layer4-readiness-assessment.md`.
+
+**What the 86 Melbourne rows are.**
+
+| Country | Rows | Status |
+|---|---:|---|
+| United Kingdom (GCE A Levels) | 25 | **7 active**, each on its own course by CRICOS code (for example Bachelor of Commerce 002143B); 15 superseded; 3 excluded in Layer 4 |
+| India | 61 | 43 superseded, 18 withdrawn, **0 active** (matches COORD-S1 09:00) |
+
+**The India rows are three readings of the same two pages, none approved.**
+
+| Reading | Rows | What happened | Who |
+|---|---:|---|---|
+| 28 Oct | 24 (CBSE/ISC 15, State Board 9) | Superseded 29 Oct by the re-read | Machine |
+| 29 Oct (Layer 4 items `261f23b6`, `dcf9300f`) | 19 (CBSE/ISC 9, State Board 10) | Waited in Layer 4, never approved. Superseded 3 Dec 20:07, note on the row: "older stored copy; read again on the newest copy … (machine rule stale copy)". Layer 4 item: superseded | Machine, under the Platform Admin's 19:12 "continue" quoted in the note |
+| 28 Nov (current copy) | 18 (9 and 9) | Status withdrawn 7 Dec 21:29, note on the row: "**kept while read again (s1777)**". Layer 4: none. History: "No change by a person yet" | Machine (s1777 marker) |
+
+- **Reason for the 18 withdrawals:** not a person's decision and not a judgement that the values are wrong. s1777 set these rows aside and queued the source to be read again.
+- **Class:** none of "missing replacement", "pending approval", "expiry" or "deliberate withdrawal". It is a **fifth class: re-read queued, never run**. COORD-S1's rule ("superseded rows and no active row") counts it as lost, but nothing approved was switched off. Please reclassify it in F1 (21 becomes 20 plus 1).
+
+**First failed stage: the queued re-read.** Sources, reads and holds, 10:33:
+
+| Source | Version | Stored copy | Latest read | Rows | Layer 4 |
+|---|---|---|---|---|---|
+| Melbourne: India CBSE and ISC (courses) | v3 | 28 Nov, `64ca6c59d8b9eb2e` | **Reading · 0 tries** | 0 · 0 | none |
+| Melbourne: India State Boards (courses) | v3 | 28 Nov, `bab7d57bba747cc7` | **Reading · 0 tries** | 0 · 0 | none |
+| Melbourne: GCE A Levels (courses) | v3 | 28 Nov, `61e0f41dfa6e6f5b` | Read · 1 try | 7 · 0 | approved |
+| Melbourne: IB Diploma (courses) | v3 | 28 Nov, `d9d585dc7fffebd1` | Read · 1 try | 0 · 9 (9 unknown country) | none |
+
+- The provider panel says "2 read(s) for this provider are already waiting or running" and "Nothing to start right now". All providers together show **182 sources in "Reading"**. Whether those are also stuck at 0 tries is not checked.
+- **Owner: S1-Build** (generic: why a queued entry re-read is never picked up). Not a UniFinder configuration matter.
+
+**Checked on the stored copy** (Evidence `b0342d18`, read 28 Nov, hash `64ca6c59d8b9eb2e`, the university's own page):
+
+| Check | Positive example: Commerce | Negative example |
+|---|---|---|
+| Country and qualification | Page heading "CBSE All India Senior School Certificate (AISSC) and CISCE Indian School Certificate (ISC)": one score for both boards | n/a |
+| Year | Columns are "Entry score guide: 2026 entry" (81) and "Entry score guide: 2027 entry and beyond" (90). The 28 Nov row holds **90**, edition 2027: correct | The 28 Oct reading made a row from each column under one edition; rightly superseded. 81 must never be shown for 2027 |
+| Audience | Footnote: "international students must achieve at least the required score": international | n/a |
+| Number | 90 | Music and Fine Arts print "NA^" (a range of criteria): no number; the rows say "case by case": correct |
+| Conditions | Page: prerequisite subjects "English and Mathematics", no subject score. The 28 Nov row shows "English: 90 · Mathematics: 90": **wrong** (the 29 Oct row said "required": right) | n/a |
+| Identity | The page's course name is "Commerce", not "Bachelor of Commerce". The row has **no course**, so if approved as it stands it would apply to every Melbourne bachelor course | The UK rows are on exact titles ("Bachelor of Commerce") and sit on one course each |
+
+- **Correction to an earlier record.** The 2 Nov readiness assessment called item `261f23b6` "two qualification columns, one value kept and named CBSE" (MX-COLUMN-OMITTED). The stored copy shows the two columns are **entry years**, not boards. Keeping the 2027 column was right.
+- **Not checked by me:** the State Board copy (`bab7d57bba747cc7`). Its rows carry no edition, so their year is unproved.
+
+**Why I cannot fill it, and what would.**
+1. The re-read has to run (S1-Build). I have no authorised way to start it, and the page's own button offers nothing to start.
+2. Its rows must then carry the course. "Commerce", "Arts", "Science" are partial titles, so by GOLD2 they go to a person in Layer 4. They must not be admitted university-wide.
+3. The prerequisite conditions need to read "required", not the entry score.
+- **Capability question for COORD-S1 to route:** can the entry-matrix reader's settings express "the first column is the course name; match it to the provider's course by exact unique title, otherwise Layer 4"? If no rule key exists, this is the one-line gap under Rule 0 item 4. I wrote no code and no rule.
+- **Blanket restoration would be wrong here:** restoring the 18 would put wrong conditions and a university-wide scope on the website.
+
+**Working fields preserved:** the 7 active UK rows and the 36 active course rows are untouched. Website and Zoho: unknown (not measured on this screen).
+
+**Wording correction to my 10:11 entry:** "decision 9" for UNSW fees v23 meant item 9 of COORD-S1's 10:09 list, not Decision 9 (the binding corrections).
+
+**Measures:** admitted 0; configuration changes 0; captures 0; spend 0; SQL 0.
+
+**CLAIM 1 closed:** Melbourne · academic entry · India: **HELD**. Owner: S1-Build (queued re-read, 0 tries since 7 Dec), then the Platform Admin in Layer 4.
+
+**CLAIM 2: University of Western Australia · academic entry · Ireland and Kenya.**
