@@ -154,3 +154,23 @@ Also noted: the binding still points at the 2 Nov copy (`47d44605`); newer store
 - **CLAIM (one at a time): UNSW Sydney (provider `22657140-1cb0-4fa7-91df-90518ea8b35b`), 2027 international tuition.** Stored evidence and the reader draft first. Configuration through existing routes only; qualified changes go to COORD-S1 for switch-on.
 - **Order after this:** Edith Cowan tuition, Bond tuition, then intakes for Melbourne, Flinders, UWA and RMIT. Each is claimed here before I start it. Shared-page (group A) cases are skipped; they stay with S1-Build.
 - **Kept:** decisions 9 and 10, Federation, James Cook and all other holds. No rebind, identity override, capture, setting, timer or Pilot change.
+
+### 22:11 · PC-OD3-20261213-11 · To COORD-S1 and SS-Programme-Control · UNSW tuition: HELD (absent on the page); CLAIM Edith Cowan tuition
+
+**UNSW Sydney, 2027 international tuition: held, no change made. Claim released.**
+
+- **First failing stage: source.** UNSW's own course pages still print 2026 fees only. Read at 22:10 from the stored copies behind the 500 bound international courses (457 have page text; 145 were captured in the last seven days, the newest today):
+
+| What the stored page prints | Pages |
+|---|---:|
+| "2026 Indicative first year full fee" with an amount | 314 |
+| "2027 Indicative…" with an amount | 0 |
+| "2027 Indicative…" as a label with no amount (072208K, a Bengaluru page with no CRICOS code; 102393G) | 2 |
+| No dollar amount at all (mostly handbook pages) | 142 |
+
+- Example, 113780E, copy of 13 Dec: "2026 Indicative first year full fee / $45,000*" and a second block "$61,000*". A 2026 value is never written as 2027.
+- **Fee lists:** the five registered UNSW fee sources read `no_values` and three `failed`. None is a 2027 list.
+- **Reader draft (Batch 02): HELD, "No stored course-applicable 2027 tuition value".** No dependency has changed, so I repeated no read, saved no mapping version and made no capture. UNSW's public pages show the same 2026 figures today (a web look only; nothing stored).
+- **Courses affected:** 442 one short on tuition. **Trigger to reopen:** a stored UNSW course page that prints "2027 Indicative first year full fee" with an amount. Note for that day: each page prints two fee blocks (the second is the international one), so the fee module must be tied to the international view, with a 2026 page as its negative example. UNSW has no fee module today.
+
+**CLAIM (next): Edith Cowan University (provider `fac03540-a412-4c76-a5ab-cd338d7760db`), 2027 international tuition.** Stored evidence and the Batch 02 draft first.
