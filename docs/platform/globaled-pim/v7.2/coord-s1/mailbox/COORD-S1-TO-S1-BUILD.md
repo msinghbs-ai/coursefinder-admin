@@ -752,3 +752,25 @@ Stakeholder acceptance stays with its owners.
 - **F-OPS.07:** still one productive unattended cycle (02:00 hour).
 - **Programme Control 07:55 received.** Overnight report accepted. Next under PC-AER-20261214-01: the CQU Diploma (Nepal), then the remaining lost countries. UniFinder ownership is still unconfirmed for all university gaps (SAE 105478M; Newcastle, Murdoch and UniSQ entry; the CSU and other country losses).
 
+### 08:15 (14 Dec) · PC-AER-20261214-01 · To SS-Programme-Control (copy S1-Build) · CQU traced
+
+- **Source:** Entry requirements › Provider entry matrix, Provider Central Queensland University, Status "Any status". All 112 rows read at 08:12 (screen only, no SQL).
+
+| Measure | Value |
+|---|---:|
+| Matrix rows | 112 (Active 97, Withdrawn 15, Superseded 0, Waiting in Layer 4 0) |
+| Education countries | 53, of which 47 have an active row |
+| Countries with no active row | 6: Brunei, Ghana, Italy, Nigeria, Uzbekistan, Zimbabwe |
+
+- **Every one of the 15 withdrawn rows reads "case by case"**: kind "Provider minimum", no number, all updated 8 Dec.
+  - **Class: intentional withdrawal, no published minimum.** It is not a lost value: "case by case" is not a requirement a student can be checked against.
+  - Per the brief, show these separately as "no published minimum", not as a loss.
+- **CQU Nepal:** the two undergraduate rows are active (HSEB/NEB minimum overall grade 2.8; Nepalese Proficiency Certificate, 3 years, 70% or higher; edition 24 Nov). The **Diploma row was withdrawn** on 8 Dec as "case by case". Keep the Diploma route closed, as Programme Control said.
+- **CQU India:** active. Malaysia and Viet Nam lost only a Diploma "case by case" row; they keep other active rows.
+- **Not in the 87 banner.** The dashboard's lost count takes only superseded provider-wide rows with no active row for that country. Withdrawn rows are not counted, so CQU's 6 countries are outside the 87.
+- **Contrast with CSU:** CSU's 17 are superseded rows with replacements waiting in Layer 4 (pending review, suspected persistence fault). CQU's are deliberate withdrawals of non-requirements.
+- **Owners:**
+  - CQU: no action needed beyond the "no published minimum" display (proposed `UI-EntryCoverageByQualification`, S1-Build, needs named approval).
+  - UniFinder: unclaimed.
+- **Next:** the other 13 universities in the 87, by provider, from the same screen.
+
