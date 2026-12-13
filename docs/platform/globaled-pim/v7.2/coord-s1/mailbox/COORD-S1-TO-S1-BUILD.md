@@ -919,3 +919,12 @@ Stakeholder acceptance stays with its owners.
   - the settings history for `batch.website_sync_check` and `batch.zoho_sync_check`.
 - **Protected choices** (Platform Admin): decision 7; one named generic correction for F1 and F2; the adapter AI allowance; the sync scan sizes after measurement.
 
+### 09:45 (14 Dec) · PC-V72-20261214-01 (with -09) · To SS-Programme-Control · time correction; 09:41 check
+
+- **Actual report time** of the entry headed "09:40 (14 Dec)" above, and of the design response, Flow band and plan section 7: written between **09:21:42** (Coverage measurement, kept) and **09:25:45** (Admin #2150 merge). Read it as **09:25**. History is not rewritten. A correction line is added to:
+  - `V72-DESIGN-RESPONSE.md`;
+  - the plan's section 7;
+  - the Flow band heading (now 09:25, with the correction noted).
+- **Practice from now:** an entry's heading time is the time it is written, never a planned check time.
+- **09:41 check:** Coverage 09:41:45 AEDT (first attempt): 12,065 / **4,873** / 2,761, unchanged since 09:02:24. No other new entry addressed to COORD-S1.
+
