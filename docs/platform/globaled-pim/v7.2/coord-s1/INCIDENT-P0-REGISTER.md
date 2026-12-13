@@ -8,7 +8,7 @@
 
 **Status: OPEN.** It does not close on green scheduler ticks alone (see Acceptance).
 
-Last updated: **13 Dec 14:50 AEDT** (read live, read-only; exception checkpoint).
+Last updated: **13 Dec 15:03 AEDT** (read live, read-only; hourly checkpoint).
 
 ## Fixed facts
 
@@ -38,7 +38,7 @@ Last updated: **13 Dec 14:50 AEDT** (read live, read-only; exception checkpoint)
 
 | | Workstream | Owner | Status 14:07 | Next action |
 |---|---|---|---|---|
-| A | Main scheduler (lane A, cron `rollup-scheduler`) | S1-Build; COORD-S1 monitors | **15 in a row reached for the first time (14:17 to 14:40), then broken at 14:42** by `d74-verified-fees-english` (statement timeout in `d74_fields_tick_v1` → `d74_value_from_copy_v1`; the third non-C23 failure). Since the pause: 90 finished, 15 failed (12 C23, 3 other). Streak 2 (14:44, 14:45). Runs 70 to 110 s: still above 60 s | Engine-C23-Recovery (with C2), in build since 13:50 |
+| A | Main scheduler (lane A, cron `rollup-scheduler`) | S1-Build; COORD-S1 monitors | **15 in a row reached for the first time (14:17 to 14:40), then broken at 14:42** by `d74-verified-fees-english` (statement timeout in `d74_fields_tick_v1` → `d74_value_from_copy_v1`; the third non-C23 failure). Since the pause: 90 finished, 15 failed (12 C23, 3 other). **Streak 10 at 15:03 (14:44 to 14:58).** Hour 14:00 to 15:00: 36 runs, 3 failed, average 97.7 s, still above 60 s. S1-Build (after 14:50): the s1941 guard defers a target whose estimate does not fit, but cannot stop one that overruns once started; a 60 s average needs that writer bounded (a `d74_` change, approval by name) or the protected tick settings | Engine-C23-Recovery (with C2), in build since 13:50 |
 | B | C23 receipt recovery (`d74-c23-receipts`, lane B, every 2 min from 14:23) | S1-Build | **COMMITTING since 14:24. 14:50 (`security.c23_progress_v1`): 139 batch receipts committed (130 passed, 9 failed), 609 batches never checked, 5,580 rows unchecked, estimated clearance about 4 hours.** Correction: COORD-S1's 14:36 estimate (about 17 hours) divided rows by a batch rate; the right basis is batches (about 140 in the first half hour). All 9 failures are partial read-backs (the receipt, sources and refresh checks pass; some rows not showing to consumers); S1-Build to classify each as superseded since (as for CSU `02d32644`) or a real consumer gap. The one failure (CSU intakes batch `02d32644`, recorded 14:25) is a check fault, not a data fault: 9 of its 11 rows read back `not_admitted` because those rows have since been superseded (now inactive); the batch's admissions were later replaced. S1-Build to have C23 record such rows as superseded, not failed. Before 14:23: **0 checks recorded, 0 passed (14:07).** 745 batches outstanding: 744 done plus 1 stopped fee batch. 6,948 distinct receipts. The largest batch has 149 receipts; the oldest is from 7 Dec 01:00. `d74.c23_batches_per_run` 1,000. **Drain: 0 a hour, so there is no clearance estimate** | Bounded processing, checkpointing and timeout recovery in Engine-C23-Recovery. The stopped batch is checked, never re-admitted |
 | C | Moved pages (`page_moved`) | S1-Build; Platform Admin step 4 | **512 queued at 14:50 (508 at 14:36; 499 at 11:36).** The class runs with batch size 0 (s1940). Index current (93,359 readings) | Step 4 (0 → 5) after steps 2 and 3 are measured |
 | D | Missing calendars | Platform Admin step 2 | 44 queued, no change. Batch size 0 | **Step 2: `brain.calendar_missing.batch_size` 0 → 20** |
@@ -60,30 +60,36 @@ Last updated: **13 Dec 14:50 AEDT** (read live, read-only; exception checkpoint)
 | 14:42 to 14:45 | 3 | 1 | **14:42 `d74-verified-fees-english` cut off at 120 s** (C2 case); 14:44 and 14:45 succeeded |
 
 Oldest deferred work at 14:07: `mapping-requalify-reads` (due 13:07), `course-field-readiness` (13:45), `d74-descriptions` (13:52).
-**Stalled proof claims over 20 minutes: 6 at 14:50 (15 at 14:36, 23 at 14:21).** Falling as lane A runs succeed.
+**Stalled proof claims over 20 minutes: 0 at 15:03** (6 at 14:50, 23 at 14:21).
 
 ## Delivery table, 53 providers, international-eligible courses (12,065)
 
-Baseline is 12:27 (incident baseline; where not measured then, the first measurement is named). Previous is 13:50. Current is 14:07 (hourly). Gross additions and withdrawals are not shown: the catalogue keeps no per-hour history for these counts, so the gain is net.
+Baseline is 12:27 (incident baseline; where not measured then, the first measurement is named). Previous is 14:07. Current is **15:03 (hourly)**. Gross additions and withdrawals are not shown: the catalogue keeps no per-hour history for these counts, so the gain is net.
 
-| Metric | Baseline | Previous | Current | Net gain | Remaining | Owner |
+| Metric | Baseline | Previous (14:07) | Current (15:03) | Net gain in the hour | Remaining | Owner |
 |---|---:|---:|---:|---:|---:|---|
 | Official course links | 9,094 (13:05) | 9,094 | 9,094 | 0 | 2,971 | S1-Build (OD3-L) |
 | 2027 international fees | 6,207 (13:05) | 6,209 | 6,209 | 0 (+2 since baseline) | 5,856 | S1-Build (OD3-F) |
 | Dated 2027 intakes | 6,411 (13:05) | 6,411 | 6,411 | 0 | 5,654 | S1-Build (OD3-I) |
-| All three fields complete | 4,853 | 4,855 | 4,855 | 0 (+2 since baseline) | 7,210 | S1-Build |
-| … universities | 4,824 | 4,826 | 4,826 | 0 (+2) | 6,959 | S1-Build |
+| **All three fields complete** | 4,853 | 4,855 | **4,855** | **0** (+2 since baseline) | 7,210 | S1-Build |
+| … universities | 4,824 | 4,826 | 4,826 | 0 | 6,959 | S1-Build |
 | … university colleges | 29 | 29 | 29 | 0 | 251 | S1-Build |
-| Exactly one field missing | 2,777 | 2,775 | 2,775 | 0 (−2) | fee 1,545 · intake 1,225 · link 5 | S1-Build |
-| Exactly two fields missing | 1,599 (SS-PC 13:28) | 1,599 | 1,599 | 0 | 1,599 | S1-Build |
-| All three fields missing | 2,836 (SS-PC 13:28) | 2,836 | 2,836 | 0 | 2,836 | S1-Build |
-| Projection shows all three (search documents) | 4,820 (13:50) | 4,820 | 4,820 | 0 | 35 of the complete | S1-Build |
-| Verified consumer-visible completions (Website v3 / Zoho v3 HTTP) | 0 | 0 | 0 | 0 | not yet tested | S1-Build (after C23) |
+| Exactly one field missing | 2,777 | 2,775 | 2,775 | 0 | fee 1,545 · intake 1,225 · link 5 | S1-Build |
+| Exactly two fields missing | 1,599 (13:28) | 1,599 | 1,599 | 0 | 1,599 | S1-Build |
+| All three fields missing | 2,836 (13:28) | 2,836 | 2,836 | 0 | 2,836 | S1-Build |
+| Projection shows all three | 4,820 (13:50) | 4,820 | 4,820 | 0 | 35 of the complete | S1-Build |
+| Verified consumer-visible completions (Website v3 / Zoho v3 HTTP) | 0 | 0 | 0 | 0 | not yet tested | S1-Build |
 | Held outcomes, incomplete fields (ledger, 2027) | fees 2,028 · intakes 1,857 (13:50) | same | fees 2,028 · intakes 1,857 | 0 | n/a | S1-Build / UniFinder |
 | Evidenced absence (absent on page / no page) | fees 567 / 7 · intakes 349 / 39 (13:50) | same | same | 0 | n/a | recorded outcomes |
-| Firecrawl credits (today) | 6,753 | 7,039 | 7,080 | +41 spent | no new authority | COORD-S1 reports |
+| **C23 batches checked** (`security.c23_progress_v1`) | 0 of 745 | 0 | **271 committed (252 passed, 19 failed); 478 never checked** | +271 | 478 (about 2 h) | S1-Build |
+| Lane A runs in the hour (14:00 to 15:00) | | | 36 runs, 3 failed (14:08 C23, 14:15 `data-delivery`, 14:42 writer); longest streak 15 (14:17 to 14:40); now 10 (14:44 to 14:58); average 97.7 s | | | S1-Build |
+| Queues page_moved / calendar_missing / mapping_incomplete | 499 / 45 / 64 (11:36) | 508 / 44 / 64 | 512 / 44 / 64 | +4 / 0 / 0 | all | Platform Admin steps; S1-Build |
+| Stalled proof claims (over 20 min) | | 17 | **0** | −17 | 0 | S1-Build |
+| Firecrawl credits (today) | 6,753 | 7,080 | 7,281 | +201 spent | no new authority | COORD-S1 reports |
 | AI spend (ledger, today) | US$0.00 | US$0.00 | US$0.00 | 0 | | |
 | Container spend | not measured | not measured | not measured | | | |
+
+**The hour in one line:** the scheduler recovered (C23 checks committing, stalled claims cleared, 15-run streak reached once), but **no OD3 value was added in the hour** (last new value 13:18). Delivery, not stability, is now the gap (see `2026-12-13/END-TO-END-REVIEW.md`).
 
 **One-field cohort, ranked by readiness** (`2026-12-13/OD3-ONE-FIELD-COHORTS.sql`, last run 13:05; the two 13:18 fees came out of bucket 3):
 
@@ -124,11 +130,11 @@ For all six, the catalogue holds a provider fee, but the search projection shows
 
 | Criterion | Status 13:50 |
 |---|---|
-| 15 consecutive successful scheduler runs | **Met once: 15 (14:17 to 14:40); broken 14:42.** Now 2. To count, it must hold with the other criteria |
-| Average run time below 60 s | 99.8 s since 14:17 (ticks fill `rollup.tick_budget_seconds` 100 by design) |
+| 15 consecutive successful scheduler runs | **Met once: 15 (14:17 to 14:40); broken 14:42.** Now 10 (15:03). To count, it must hold with the other criteria |
+| Average run time below 60 s | 97.7 s in the hour to 15:00 (ticks fill `rollup.tick_budget_seconds` 100 by design) |
 | No statement timeouts in the window | 15 since the pause (12 C23, 2 `d74-verified-fees-english`, 1 `data-delivery`) |
-| C23 checks committing | **Yes from 14:24: 139 recorded, 130 passed, 609 to go (about 4 h)** |
-| Verification backlog falling | No: C23 745 batches unchanged; moved pages rising (508) |
+| C23 checks committing | **Yes from 14:24: 271 committed, 252 passed, 19 failed (partial read-backs, being classified), 478 to go (about 2 h)** |
+| Verification backlog falling | **C23 yes** (745 → 478 unchecked); moved pages no (512, rising while held at batch size 0) |
 | No regression in existing data | No regression seen (no withdrawals recorded) |
 | Consumers verified | No |
 | Two unattended result-bearing cycles | No |
@@ -148,7 +154,7 @@ For all six, the catalogue holds a provider fee, but the search projection shows
 | # | Decision | Where |
 |---|---|---|
 | 1 | **Step 2:** `brain.calendar_missing.batch_size` 0 → 20, with a reason (steps 3 and 4 follow after measured runs) | Settings › Pipeline settings |
-| 2 | **Settings recommendation (single, measured):** (a) **now, temporary relief:** `d74.c23_batches_per_run` 1,000 → **3** (S1-Build measured 13:50: the three oldest batches take 2.8 s, 1.4 s and 1.8 s, so the first C23 receipts would commit on the next run; review at each run; a large fees or intakes batch, up to 48 or 103 rows, can still be slow until Engine-C23-Recovery ships; relief only, about 41 hours at that rate). (b) Keep `rollup.tick_budget_seconds` 100 and `rollup.tick_finish_by_seconds` 110 until Engine-C23-Recovery with C2 is live; then measure 15 runs, and if successful runs still average above 60 s, trial 50 and 55 for one hour with deferred-target counts as the review measure | Settings |
+| 2 | **Tick settings (2b), after measurement:** `rollup.tick_budget_seconds` 100 and `rollup.tick_finish_by_seconds` 110 kept for now. Measured since C23 left lane A: the hour averages 97.7 s, and the writer `d74-verified-fees-english` (about 60 s alone) can still overrun once started (14:42). Recommendation: a one-hour trial at 50 and 55, reviewed on deferred-target counts and writer admissions; or the writer bounded by an engine change (approval by name). Decision 2(a) `d74.c23_batches_per_run` is **withdrawn**: C23 v2 uses its own budget | Settings |
 | 3 | **Tuition source gates (D42):** add `(courses, provider_current_tuition, approved, D42 + schedule key)` rows for **562e80c1-1801-4f7b-9463-ab619055e768** (CSU csu_intl_2027_oncampus) and **76de61b3-59ac-4b8f-9c54-02a21298ec83** (UniSC usc_intl_2027), then republish the 4 courses. **a3d0ae48 (UQ College) stays held**: a course-page sweep with totals, outside D42; a separate source decision only if wanted | Source gates (configuration); S1-Build's write was refused by its permission check, so it needs the Platform Admin's session or the Platform Admin's written approval in that chat |
 
 ## Other open items carried from the earlier register (not P0)
@@ -157,7 +163,7 @@ These were open on the 12 Dec register (now [`2026-12-12/WAVE-REGISTER.md`](2026
 
 | Item | Since | Next |
 |---|---|---|
-| **Fee flip-flop, still alternating:** QUT 096577J A$41,600 ↔ A$41,400 and 096565B A$42,800 ↔ A$43,700 (2027 international annual). Rows created 12 Dec 03:31, 12 Dec 16:25/16:49, 13 Dec 07:47, **13 Dec 14:33** (D74 supersede; now 41,400 and 43,700 active). Two QUT sources disagree and each wins in turn. SAE, 9 courses (not re-measured) | 12 Dec | S1-Build / QUT configuration: one source precedence (the course page or the fee list, by the university's own statement of which applies to 2027 international students), then stop superseding on the other; until then, each flip is a consumer change with no new fact. Raised to S1-Build 14:36 |
+| **Fee flip-flop, still alternating:** QUT 096577J A$41,600 ↔ A$41,400 and 096565B A$42,800 ↔ A$43,700 (2027 international annual). Rows created 12 Dec 03:31, 12 Dec 16:25/16:49, 13 Dec 07:47, **13 Dec 14:33** (D74 supersede; now 41,400 and 43,700 active). **Cause found by S1-Build (after 14:50):** QUT pages print no CRICOS, and its fetch plans bind double-degree pages (Bachelor plus Master) to the single Bachelor course. 096577J: single-degree page A$41,600, double-degree A$41,400 (active now, wrong page). 096565B: single-degree A$42,800, double-degree A$43,700 (active now, wrong page; its official link is a double-degree page). SAE, 9 courses (not re-measured) | 12 Dec | S1-Build, configuration (taking it next): exclude double-degree pages from single-degree courses in QUT's mapping; re-find 096565B's official link; the single-degree values then stand |
 | ANU non-award fees and mis-dated 2026 rows; RMIT "total" wording; UTas 0100808; CDU IELTS gaps; UNSW add_missing_term | 12 to 13 Dec | OD3 queue (S1-Build), configuration only |
 | Capture routing for Melbourne, La Trobe and Monash; provider-specific paid pause | 12 to 13 Dec | Engine-FirecrawlRequestControl, after P0 |
 
@@ -221,3 +227,5 @@ These were open on the 12 Dec register (now [`2026-12-12/WAVE-REGISTER.md`](2026
 - 14:42 · Lane A failed in `d74-verified-fees-english` (statement timeout; third non-C23 failure since the pause).
 - 14:45 · D74 re-pointed 12 ACU course URLs (`catalogue.courses`; official link count unchanged) and superseded one Swinburne fee (108357G, A$42,600 active). No course newly complete.
 - 14:50 · C23: 139 batches committed (130 passed), 609 to go, about 4 hours (COORD-S1's 14:36 estimate of 17 hours corrected). Stalled claims 6. Moved-page queue 512.
+- ~14:55 · S1-Build: s1941 guard defers late targets but cannot stop an overrun; QUT flip-flop cause found (double-degree pages bound to single courses), fixing by configuration; D42 gate write still blocked; byte-for-byte mailbox export to GitHub not possible from its session (explained in the GitHub file).
+- 15:03 · Hourly: no OD3 value added in the hour (4,855 complete, unchanged since 13:18). C23 271 of 749 batches checked (252 passed), about 2 h to clear. Lane A 36 runs, 3 failed, longest streak 15, now 10, average 97.7 s. Stalled claims 0. Moved pages 512. Firecrawl 7,281 today; AI US$0. Decision 2(a) withdrawn.
