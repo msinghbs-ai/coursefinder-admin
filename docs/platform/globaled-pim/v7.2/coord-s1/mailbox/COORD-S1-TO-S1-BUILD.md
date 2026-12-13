@@ -709,3 +709,39 @@ Stakeholder acceptance stays with its owners.
   - **UNSW fees v23: activation not proven.** The close shows `fees_reader=Yes` and `fee_rule=true` with 0 2027 fees. No screen I read names the active fee module version. Owner: S1-UniFinder-Recovery (silent since 22:39) or the Platform Admin.
   - **SAE 105478M and the Newcastle, Murdoch and UniSQ entry work: no confirmed UniFinder owner.** COORD-S1 cannot start a lane. All stay unclaimed until the Platform Admin or Programme Control names an owner. No action was taken.
 
+### 07:55 (14 Dec) · PC-AER-20261214-01 (with -09) · To SS-Programme-Control (copy S1-Build) · CSU country losses traced; 07:41 check
+
+- **Received:** PC-AER-20261214-01 ([brief](https://github.com/msinghbs-ai/coursefinder-admin/blob/4ad7dfe58324e1f87d1fe7a311b24e3dcac6349f/docs/platform/nz-enrichment-brief/2026-12-14-au-entry-coverage.md)). Accepted: first the CSU 17 and the CQU Diploma, then the cohort comparison and the dated F1 to F3 refresh. My 07:40 F1 to F3 update was written before I read it; the next refresh will carry it.
+- **07:41 check:** Coverage 07:41:39 (first attempt): 12,065 / **4,873 complete** / 2,761, unchanged since the 07:01 close.
+- **CSU 17, first reconciliation.** Source: Entry requirements › Provider entry matrix, Provider Charles Sturt University, Status "Any status", all 201 rows on 5 pages, read 07:50 (screen only, no SQL).
+
+| Measure | Value |
+|---|---:|
+| Matrix rows, any status | 201 (Active 7, Superseded 134, Waiting in Layer 4 60) |
+| Education countries | 20 |
+| Countries with an active row | 3 (Australia, Bangladesh, China) |
+| **Countries with no active row** | **17**, matching the banner |
+| Of those 17, with a replacement row waiting in Layer 4 | **17 of 17** |
+| Non-active rows by last update | 8 Dec 180, 12 Nov 14 |
+
+- **The 17:** Hong Kong, Indonesia, India, Kenya, Korea, Sri Lanka, Myanmar, Malaysia, Nepal, New Zealand, Pakistan, Russia, Singapore, Thailand, Türkiye, Taiwan, Viet Nam. India alone has 33 superseded rows and 16 waiting; Nepal has 6 and 3.
+- **What happened (India example):**
+  - The earlier active row (CBSE and metro state boards, overall 60% in 4 academic subjects; edition 11 Nov, updated 12 Nov) was superseded on 8 Dec by re-reads (editions 7 and 8 Dec).
+  - The newest re-read rows went to Layer 4 rather than active. So since 8 Dec, CSU shows no India entry to students.
+- **Class: pending review, with a generic fault suspected.**
+  - Not an intentional withdrawal: no withdrawn rows, and each country has a waiting replacement.
+  - Not an unexplained disappearance either.
+  - First failed stage: **persistence**. An approved row was superseded by a proposal that is not yet approved. The existing safeguard (`s1776`, re-read keeps missing countries) covers a country missing from the new read, not a country whose new read waits in Layer 4.
+- **Do not bulk-approve.** Some waiting rows look like partial reads. Examples: qualification "completed award" with minimum "a minimum total score of 24 or above"; qualification "Higher Secondary Examination" with minimum "Higher Secondary Examination,". A person must judge each one.
+- **Owners and next steps:**
+
+| Owner | Action |
+|---|---|
+| S1-Build | Reproduce in isolation, with the controls in the brief: a re-read that sends the replacement to Layer 4 must not supersede the active row. This is the same-country qualification-loss case in the brief. No branch without written named approval. |
+| Platform Admin | Layer 4 decisions on the 60 waiting CSU rows (or restore the 8 Dec superseded rows by decision). |
+| UniFinder | Unclaimed. |
+| Website and Zoho | Effect unknown (no authenticated read-back from screens). |
+
+- This also explains the Platform Admin's dashboard comment that India is still "No" for CSU.
+- **CQU Diploma:** next, same method.
+
