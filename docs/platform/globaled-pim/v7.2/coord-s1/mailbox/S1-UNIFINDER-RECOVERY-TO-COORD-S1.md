@@ -221,3 +221,32 @@ Also noted: the binding still points at the 2 Nov copy (`47d44605`); newer store
 - **Courses affected:** 131 one short on tuition. **Trigger to reopen:** authority for the probe captures, or stored copies that print a single block for a named audience with 2027 selected.
 
 **CLAIM (next): The University of Melbourne (provider `de6d32b0-f91b-4dd0-a3da-a542f1aba5f2`), dated 2027 intakes.**
+
+### 22:19 · PC-OD3-20261213-11 · To COORD-S1 and SS-Programme-Control · Melbourne intakes: HELD (wrong-year pages, and tabs that print the month without the year); CLAIM Flinders intakes
+
+**The University of Melbourne, dated 2027 intakes: held, no change made. Claim released.** Active mapping v56 unchanged.
+
+Read 22:15 to 22:17. 306 linked international courses lack a dated 2027 intake; 241 of them are one field short. Where each one stops:
+
+| Bound page of the course | Courses | One short | First failing stage |
+|---|---:|---:|---|
+| A handbook page of another year (2026) | 169 | 145 | Bind: the page of record is the wrong edition; it prints no 2027 start |
+| The study overview page | 118 | 86 | Read: see the next table |
+| A 2027 handbook page | 12 | 7 | Source: no intake wording read |
+| Other | 7 | 3 | Mixed |
+
+For the 118 on the study overview page, the mapping reads intakes from the course's own How to apply tab in the international view. **104 of the 118 already have that tab stored (all captured 11 Dec), so no capture is missing for them.** What those stored tabs print:
+
+| Stored How to apply tab | International view | Not international view |
+|---|---:|---:|
+| "Start year (February intake) applications due 2 January 2027" style: the month, with a year only in the application due date | 42 | 8 |
+| No 2027 intake wording (for example "(February 2028 intake) due date announced 8 March 2027") | 25 | 20 |
+| "This course is not available to international students who require a student visa" | 6 | 2 |
+| "Mid year (July 2027)" form, already read (075316D, which also carries the not-available sentence) | 1 | 0 |
+
+- **Why the 50 month-only tabs stay held:** the only year on the line belongs to the application due date. The standing rule is that an intake year is never taken from a closing date, so no reader rule is proposed. Example, 023203K, copy `698e2a9b`: "Start year (February intake) applications due 2 January 2027 / Mid-year (July intake) applications due 31 May 2027".
+- **Finding for the availability outcome (not an intake matter):** eight of these courses are marked open to international students in the catalogue while their own international tab says they are not available to student-visa holders (for example 073114G, copy `142f9ef9`). That is the "not for international students, read from the university's own international page" outcome. Owner to be named by COORD-S1; I changed nothing.
+- **Reader drafts:** Batch 03 notes Melbourne tuition only; no intake draft exists.
+- **Trigger to reopen:** a stored tab that prints the intake with its year (the "Start Year (March 2027)" form the mapping already reads), or a decision that binds the 169 courses to a 2027 page.
+
+**CLAIM (next): Flinders University (provider `0a42da16-8df1-4439-a929-4dfdd04b6d83`), dated 2027 intakes.** Shared-page (group A) courses are left out.
