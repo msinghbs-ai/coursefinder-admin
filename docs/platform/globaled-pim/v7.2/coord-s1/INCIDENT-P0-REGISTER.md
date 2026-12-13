@@ -10,7 +10,7 @@
 
 **Status: OPEN.** It does not close on green scheduler ticks alone (see Acceptance).
 
-Last updated: **13 Dec 16:45 AEDT** (read live, read-only; PC-OD3-20261213-02 reconciliation). Every figure below carries its reading time; older summary rows were re-measured or removed at 16:09 to 16:12.
+Last updated: **13 Dec 16:50 AEDT** (read live, read-only; exception checkpoint). Every figure below carries its reading time; older summary rows were re-measured or removed at 16:09 to 16:12.
 
 ## Fixed facts
 
@@ -33,7 +33,7 @@ Last updated: **13 Dec 16:45 AEDT** (read live, read-only; PC-OD3-20261213-02 re
 |---|---|---|
 | Pilot #2165, indexed course lookup (G3 speed-only) | S1-Build | **Live 14:05:35**; Deployed UAT passed; `website_v2_course` 1,254 → 67 ms |
 | Pilot #2239, **Engine-C23-Recovery** (s1941) | S1-Build | **Live 14:23:19**; C23 in lane B every 2 min; durability and overlap shown live (S1-Build 14:34); first-pass backlog cleared by 16:00 |
-| **Next: one consolidated Pilot PR `Engine-AdmitWhatIsMissing`** (PC-OD3 proposal): missing-field-first processing (D74, bulk, capture); proven intakes in bulk; **Engine-C23-Accuracy** (link scope `links`; superseded only with traceable replacement; one bounded re-evaluation including the 53 aged-out failures); bounded `data-delivery` and `d74-verified-fees-english`; interrupted-claim recovery | S1-Build | **Named approval RECORDED by S1-Build** (its mailbox, 13 Dec 16:06, admin #2000): "I approve ONE consolidated Pilot PR named: Engine-AdmitWhatIsMissing", with Engine-C23-Accuracy in the same PR; 12 scope items. RM0 `ENG-S1-20261213-ADMITWHATISMISSING-RM0` (reused by COORD-S1). Design to be posted in S1-Build's mailbox before any branch |
+| **Next: one consolidated Pilot PR `Engine-AdmitWhatIsMissing`** (PC-OD3 proposal): missing-field-first processing (D74, bulk, capture); proven intakes in bulk; **Engine-C23-Accuracy** (link scope `links`; superseded only with traceable replacement; one bounded re-evaluation including the 53 aged-out failures); bounded `data-delivery` and `d74-verified-fees-english`; interrupted-claim recovery | S1-Build | **In build (16:40):** migration drafted, no `d74_` function edited, four rolled-back rehearsals (49071538229 applies, build key `3ebbad94` unchanged, 293 failed receipts queued; 49071991239 link scope `links` passes 6 of 6 sampled, 150 of 181 not-showing rows have proven supersede lineage, 31 do not; 49071815636 found the intake candidate pick takes 24 s against a 15 s tick, now given its own time; 49072532130 tick-by-tick rehearsal next). Item 3 corrected to `d74_proved_rows`. Adds a back-off for unchanged failed C23 batches (6,264 evaluations an hour for 764 receipts). **Named approval RECORDED by S1-Build** (its mailbox, 13 Dec 16:06, admin #2000): "I approve ONE consolidated Pilot PR named: Engine-AdmitWhatIsMissing", with Engine-C23-Accuracy in the same PR; 12 scope items. RM0 `ENG-S1-20261213-ADMITWHATISMISSING-RM0` (reused by COORD-S1). Design to be posted in S1-Build's mailbox before any branch |
 | Post-P0: Engine-FirecrawlRequestControl (approved 12:16) | S1-Build | Held until after P0 |
 
 ## Workstreams (reconciled 16:12)
@@ -59,7 +59,7 @@ Last updated: **13 Dec 16:45 AEDT** (read live, read-only; PC-OD3-20261213-02 re
 | 16:00 to 16:12 | 6 | 0 | |
 
 Oldest deferred work at 16:12: `course-field-readiness` (due 15:45), `course-completeness-build` (15:52), `d74-descriptions` (15:52), `layer2-onboarding-snapshot` (15:53).
-**Stalled proof claims over 20 minutes: 15 at 16:30 (25 at 16:14, 28 at 16:12)** (60 at 15:32, 53 at 15:45, 34 at 16:03); oldest claimed 14:56, all just before the 15:00 `data-delivery` failure. Interrupted-claim recovery is inside `Engine-AdmitWhatIsMissing`.
+**Stalled proof claims over 20 minutes: 3 at 16:47 (15 at 16:30, 28 at 16:12)** (60 at 15:32, 53 at 15:45, 34 at 16:03); oldest claimed 14:56, all just before the 15:00 `data-delivery` failure. Interrupted-claim recovery is inside `Engine-AdmitWhatIsMissing`.
 
 ## Hourly control table, 53 providers (12,065 eligible courses)
 
@@ -150,7 +150,7 @@ For all six, the catalogue holds a provider fee, but the search projection shows
 | 3 | **Moved pages**, after 2 is measured: `brain.page_moved.batch_size` 0 → 5 | 513 queued, rising; index current | Settings |
 | 4 | **Protected scheduler settings, only if still necessary** (`rollup.tick_budget_seconds`, `rollup.tick_finish_by_seconds`) | Last 15 runs average 93.4 s; failures come from two targets that overrun after starting, which bounding in `Engine-AdmitWhatIsMissing` addresses. COORD-S1 recommends **no change now**; re-measure after that release | Settings |
 | 5 | **D42 source gates** for 562e80c1-1801-4f7b-9463-ab619055e768 (CSU, csu_intl_2027_oncampus) and 76de61b3-59ac-4b8f-9c54-02a21298ec83 (UniSC, usc_intl_2027), then republish CSU 117609F, 0101014, 109133D and UniSC 084896D | S1-Build's insert was refused by its permission check (not retried) | Platform Admin's session |
-| 6 | **Holds:** UQ College 110742B and 110743A total fees stay held (a total is never an annual amount); **QUT 096577J and 096565B** shared CRICOS across single and double degrees: keep disputed values held for Layer 4 (Back Burner), no last-read-wins changes; escalate only the missing configuration capability | Active QUT values are the double-degree amounts (A$41,400, A$43,700) | Confirm the holds |
+| 6 | **Holds:** UQ College 110742B and 110743A total fees stay held (a total is never an annual amount); **QUT 096577J and 096565B** shared CRICOS across single and double degrees: keep disputed values held for Layer 4 (Back Burner), no last-read-wins changes | Active QUT values are now the single-degree amounts (A$41,600, A$42,800, since about 16:28; fifth switch). **S1-Build 16:40: no configuration route can stop D74 superseding these two; only the Platform Admin can hold them (a manual lock or a Layer 4 decision)** | Platform Admin: apply the QUT hold (manual lock or Layer 4); confirm UQ College |
 
 **Tracked:** `Engine-AdmitWhatIsMissing` named approval was given in S1-Build's chat and recorded by S1-Build at 16:06 (admin #2000). Not asked again.
 
@@ -243,3 +243,5 @@ These were open on the 12 Dec register (now [`2026-12-12/WAVE-REGISTER.md`](2026
 - 16:24 · Programme Control PC-OD3-20261213-02: intake proofs live in `pipeline.d74_proved_rows`; design item 3 corrected; the former 37 withdrawn as a queue; seven-field dashboard published (separate scope).
 - 16:28 · QUT flip-flop, fifth switch: two D74 supersedes put the single-degree values back (096577J A$41,600; 096565B A$42,800). Held for decision 6; values keep changing until a hold is applied.
 - 16:45 · COORD-S1: intake proof store verified (13,356 facts, 12,049 dated 2027; candidates table holds fees and English only); own-page intake yield 12 courses (8 one short). One-gap query corrected (bucket 1 now 0; bucket 7 binding added); register cohort table replaced. Mandate carries the configuration direction to all lanes. Stalled claims 15. No OD3 admission; no setting changed; queues unchanged.
+- 16:40 · S1-Build: `Engine-AdmitWhatIsMissing` rehearsals under way (four, rolled back). **Intake stall cause found:** the intake candidate pick takes 24 s against a 15 s tick, so many intake ticks time out before judging any job (explains much of the stall since 07:56); fixed in the build. QUT hold needs the Platform Admin (no configuration route). Lane A 35 in a row since 15:39 (average 94.3 s).
+- 16:50 · Stalled claims 3. Moved pages 517 (+4). Bulk route 42 held, 2 same. No OD3 admission; QUT single-degree values unchanged since 16:28; no setting changed.
