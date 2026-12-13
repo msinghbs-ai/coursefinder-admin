@@ -1,0 +1,54 @@
+measured_utc,country,year,scope,provider_id,provider,type,courses,priority_official_link_present,priority_tuition_present,priority_start_date_present,priority_complete,priority_one_short,description_present,official_link_present,fees_present,intakes_present,academic_entry_present,english_present,scholarships_present,all_seven_complete,all_seven_one_short
+2026-12-13T20:01:47.429Z,AU,2027,international,22657140-1cb0-4fa7-91df-90518ea8b35b,UNSW Sydney,university,667,470,0,444,0,442,327,470,0,444,309,422,628,0,227
+2026-12-13T20:01:47.429Z,AU,2027,international,68022bdf-43e8-44b3-ac14-e9eed9f71e83,The University of Sydney,university,649,423,320,343,290,82,233,423,320,343,227,615,629,135,117
+2026-12-13T20:01:47.429Z,AU,2027,international,543b87b8-f0dd-4bc7-80d6-76252cfaabec,Monash University,university,582,402,328,302,296,38,311,402,328,302,316,568,582,218,92
+2026-12-13T20:01:47.429Z,AU,2027,international,9d22a19e-c3f7-4012-b738-17bc0b481e7f,University of Technology Sydney (UTS),university,530,370,301,274,249,77,259,370,301,274,274,484,530,187,83
+2026-12-13T20:01:47.429Z,AU,2027,international,8e1adb6c-e069-43db-9584-bd054255e702,RMIT University (RMIT),university,507,403,382,266,260,128,247,403,382,266,326,498,506,170,133
+2026-12-13T20:01:47.429Z,AU,2027,international,de2201a1-69ee-40ff-b6aa-0e54e535e6c0,Adelaide University,university,499,257,202,220,196,30,180,257,202,220,226,475,474,148,61
+2026-12-13T20:01:47.429Z,AU,2027,international,0a42da16-8df1-4439-a929-4dfdd04b6d83,Flinders University,university,481,412,299,153,141,166,220,412,299,153,191,451,466,86,86
+2026-12-13T20:01:47.429Z,AU,2027,international,1822b40a-8b13-44dc-8c37-106ae31bb447,"The University of Newcastle (UoN), The University of Newcastle Language Centre, Sydney",university,457,207,205,174,154,34,163,207,205,174,89,426,457,59,92
+2026-12-13T20:01:47.429Z,AU,2027,international,de6d32b0-f91b-4dd0-a3da-a542f1aba5f2,The University of Melbourne (UniMelb),university,442,363,317,57,56,242,266,363,317,57,30,313,425,5,59
+2026-12-13T20:01:47.429Z,AU,2027,international,349da14b-66b1-4c57-9dfd-6f9c36412432,Swinburne University of Technology,university,409,237,176,183,149,58,200,237,176,183,203,405,359,113,66
+2026-12-13T20:01:47.429Z,AU,2027,international,e55396d2-869a-46ef-9d17-841c7eab1313,The University of Queensland,university,387,355,309,327,307,22,307,355,310,327,307,375,380,269,47
+2026-12-13T20:01:47.429Z,AU,2027,international,188103a5-1aba-4f99-bd3e-0416659086d3,Macquarie University,university,381,233,145,153,143,10,147,233,145,153,32,297,363,22,105
+2026-12-13T20:01:47.429Z,AU,2027,international,e47a940d-186f-4a17-bb22-2b794b73248c,Australian National University,university,377,339,279,322,279,43,272,339,279,322,289,360,377,215,67
+2026-12-13T20:01:47.429Z,AU,2027,international,982fb12f-41ed-4358-9d1b-d7422b3089dd,Curtin University,university,373,302,267,259,239,48,201,302,267,259,230,367,364,149,94
+2026-12-13T20:01:47.429Z,AU,2027,international,9109fe0c-9f44-4e2d-a136-eb00dec24701,The University of Western Australia,university,334,309,252,122,122,130,204,309,252,122,201,266,306,93,109
+2026-12-13T20:01:47.429Z,AU,2027,international,1719c3ba-1ddf-483e-935e-c750124ba99c,Western Sydney University,university,306,279,179,179,164,30,214,279,179,179,131,295,270,70,87
+2026-12-13T20:01:47.429Z,AU,2027,international,36086f5e-9fe0-4878-aa40-1897a7d8cb24,Griffith University,university,298,265,258,210,206,56,177,265,258,210,127,296,292,69,119
+2026-12-13T20:01:47.429Z,AU,2027,international,2c4f515c-c146-4e90-ba8a-294130aa1f40,Queensland University of Technology,university,294,210,192,190,184,13,191,210,192,190,173,279,294,151,31
+2026-12-13T20:01:47.429Z,AU,2027,international,bac82321-ded7-4e10-a71d-b18f3ae4d1c7,Victoria University,university,279,133,83,104,83,21,28,133,83,104,108,243,279,4,82
+2026-12-13T20:01:47.429Z,AU,2027,international,fbe38fea-5f2c-4946-9097-1de27ea0940f,Murdoch University,university,267,208,133,154,130,26,144,208,133,154,111,261,238,70,57
+2026-12-13T20:01:47.429Z,AU,2027,international,62e61a02-9fcb-4c5e-bb11-1c43bed6eee6,University of Wollongong,university,256,256,211,199,192,26,130,256,211,199,60,255,231,33,99
+2026-12-13T20:01:47.429Z,AU,2027,international,c5c5d225-3d4c-4e41-8275-78eddd261073,Deakin University (Deakin),university,252,211,208,183,177,29,177,211,208,183,192,245,244,145,49
+2026-12-13T20:01:47.429Z,AU,2027,international,4f86e09a-557c-4544-a0a3-3eb5dc8468a9,La Trobe University,university,249,233,159,110,104,59,145,233,159,110,50,234,232,19,42
+2026-12-13T20:01:47.429Z,AU,2027,international,719403bc-6957-4d21-af69-2b3b102df578,University of Tasmania (UTas),university,221,124,100,107,98,11,78,124,100,107,58,214,132,45,26
+2026-12-13T20:01:47.429Z,AU,2027,international,9cc8ef21-52ec-4c18-849a-598ba1072459,Federation University Australia,university,195,114,105,72,53,43,73,114,105,72,35,174,182,17,28
+2026-12-13T20:01:47.429Z,AU,2027,international,fec52f92-a8a3-4de8-a862-06f355e4e2f7,Torrens University Australia; Torrens University Language Centre; Chifley Business School at Torrens University Australia CBS at Torrens University Australia Blue Mountains International Hotel Management School at Torrens University Australia BMIHMS at To,university,191,124,0,113,0,111,98,124,0,113,95,121,134,0,59
+2026-12-13T20:01:47.429Z,AU,2027,international,739948f6-6338-4ee9-8d0c-a8c8e953c29d,Bond University Limited,university,184,165,0,131,0,131,123,165,0,131,35,169,153,0,21
+2026-12-13T20:01:47.429Z,AU,2027,international,0e1532b8-de30-4761-87fe-460684608633,University of Canberra,university,182,144,71,102,69,35,124,144,71,102,95,176,125,41,35
+2026-12-13T20:01:47.429Z,AU,2027,international,6f5cb7f7-7c70-4c06-970f-f368c3a786e2,Charles Darwin University,university,175,154,142,114,110,33,114,154,142,114,113,164,147,51,62
+2026-12-13T20:01:47.429Z,AU,2027,international,fac03540-a412-4c76-a5ab-cd338d7760db,Edith Cowan University,university,172,155,0,149,0,149,117,155,0,149,132,165,168,0,103
+2026-12-13T20:01:47.429Z,AU,2027,international,f30cd2cd-01fc-458e-a061-b7aa5faa8a00,Southern Cross University,university,153,117,56,70,56,14,93,117,56,70,62,138,77,22,25
+2026-12-13T20:01:47.429Z,AU,2027,international,030992c3-72c6-452d-8a3b-10ceb0fd77f2,Australian Catholic University,university,149,142,112,82,78,36,90,142,112,82,92,141,6,0,40
+2026-12-13T20:01:47.429Z,AU,2027,international,42ea5eb7-d243-4e4d-a780-22858a090377,University of the Sunshine Coast,university,148,112,97,100,94,9,52,112,97,100,79,143,130,32,48
+2026-12-13T20:01:47.429Z,AU,2027,international,dce54a01-39c1-4bdf-877d-b67da3afc81e,The University of Notre Dame Australia,university,131,112,21,0,0,19,91,112,21,0,77,117,86,0,15
+2026-12-13T20:01:47.429Z,AU,2027,international,fa0e0d13-838a-42ff-b6a3-9cea84bd80b2,University of New England,university,130,108,93,90,82,14,77,108,93,90,84,114,123,53,27
+2026-12-13T20:01:47.429Z,AU,2027,international,fe6af182-f5ca-4a3c-bfb4-b0773ff1b113,James Cook University,university,128,126,69,0,0,69,103,126,69,0,94,116,37,0,15
+2026-12-13T20:01:47.429Z,AU,2027,international,f02d9d9b-0eb2-4f0e-8215-27a36ae63aa6,Central Queensland University,university,106,89,0,71,0,71,30,89,0,71,54,80,84,0,16
+2026-12-13T20:01:47.429Z,AU,2027,international,cb666a5e-3874-45b9-9e77-588cd9f750ab,Alphacrucis College,university_college,87,79,0,70,0,70,58,79,0,70,57,73,0,0,0
+2026-12-13T20:01:47.429Z,AU,2027,international,f34fae5e-b5b9-4c82-a6ca-44bf0803020e,Charles Sturt University,university,67,45,46,28,24,14,4,45,46,28,4,57,63,0,2
+2026-12-13T20:01:47.429Z,AU,2027,international,551383f9-7732-4588-a843-dd2b97c13f6f,University of Southern Queensland,university,65,59,56,59,56,3,48,59,56,59,26,58,58,20,28
+2026-12-13T20:01:47.429Z,AU,2027,international,141c895b-9fd5-4c10-9427-bf457593de37,SAE University College,university_college,57,46,29,30,29,1,28,46,29,30,31,42,44,12,11
+2026-12-13T20:01:47.429Z,AU,2027,international,c537423d-028a-4b06-b135-003f2c6c393d,Excelsia University College,university_college,49,42,0,37,0,37,37,42,0,37,30,40,0,0,0
+2026-12-13T20:01:47.429Z,AU,2027,international,11e427cd-da7a-4f6f-b18a-99426b4d3b25,Australian University College of Divinity,university_college,41,41,0,0,0,0,10,41,0,0,0,41,0,0,0
+2026-12-13T20:01:47.429Z,AU,2027,international,0f5373c8-d724-4303-9267-739530a5ce53,Victoria University (Sydney and Brisbane),university,32,22,10,1,1,9,19,22,10,1,20,27,32,1,7
+2026-12-13T20:01:47.429Z,AU,2027,international,95a1f220-4617-4ea1-81e5-b50debd72404,Australian University of Theology Limited,university,29,11,0,0,0,0,7,11,0,0,6,21,0,0,0
+2026-12-13T20:01:47.429Z,AU,2027,international,ac672bf2-086b-4d9f-8aa6-6f3057f58a51,"Australian College of Applied Professions, ACAP University College",university_college,27,21,0,21,0,21,19,21,0,21,15,21,12,0,6
+2026-12-13T20:01:47.429Z,AU,2027,international,fd815678-46ec-49f1-bcc4-ac9b5880d76c,Avondale University,university,21,20,0,20,0,20,19,20,0,20,17,19,15,0,11
+2026-12-13T20:01:47.429Z,AU,2027,international,f4ed3151-b81e-46d9-8a6c-d7e302ab63ae,University of Divinity,university,17,16,16,0,0,16,14,16,16,0,16,15,0,0,0
+2026-12-13T20:01:47.429Z,AU,2027,international,ec5e44d4-33c9-4d0f-89b1-02fce066d591,National Institute of Dramatic Art,university_college,10,10,0,9,0,9,7,10,0,9,7,9,0,0,0
+2026-12-13T20:01:47.429Z,AU,2027,international,58238b5c-07df-4140-b90f-0280f925f0c7,USQ - Sydney Education Centre,university,9,6,0,0,0,0,0,6,0,0,0,6,0,0,0
+2026-12-13T20:01:47.429Z,AU,2027,international,a2a42020-d3ed-495d-8bb6-7418253260af,Moore College,university_college,7,7,0,5,0,5,4,7,0,5,1,7,0,0,0
+2026-12-13T20:01:47.429Z,AU,2027,international,4d6daad6-d58d-43b3-ad22-9a5571aa4048,UQ College Limited,university,4,4,2,3,2,1,3,4,2,3,1,4,0,0,1
+2026-12-13T20:01:47.429Z,AU,2027,international,ba4385a8-3d29-49ed-a779-ba30cb4b469f,Australian Film Television and Radio School,university_college,2,2,0,0,0,0,0,2,0,0,0,0,0,0,0
