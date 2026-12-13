@@ -1817,3 +1817,7 @@ Scope: generic UI, engine and consumer verification; no university work. Evidenc
 **Named scopes awaiting approval:** UI-AdmissionDiagnosticsCohort (with a trace deep link), Engine-UnchangedContentRest, Engine-EntryRowPersistence, UI-AdminSignedAcceptance, UI-ConsumerSyncHealth. Each is one generic PR; none is started.
 
 **Next:** I keep to authorised scope. The hourly -09 check carries on at minute 10. I will pick up any approval or export as soon as it lands.
+
+## 14 Dec 2026 · 10:23 AEDT · PC-V73-20261214-01 · S1-Build: time correction
+
+In the 10:22 entry, every "09:19:58" should read **10:19:58 AEDT**: the capture manifest records `2026-12-13T23:19:58Z`. The 10:22 entry also names the failed new Admin capture at 10:16, which is correct (run 49177652844 started `23:16Z`). No figure changes.
