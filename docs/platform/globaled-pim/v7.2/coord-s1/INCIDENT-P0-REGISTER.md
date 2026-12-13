@@ -152,6 +152,30 @@ Correction to the dispatch's list: the period-conflict group has **four** Curtin
 
 **New finding, not from the dispatch.** Scheduler target `platform-health-consolidated` has **failed on every run that was not deferred for 24 hours** (67 failed, 227 deferred, no success since 12 Dec 18:34). Error: a new `platform_issues` row breaks `platform_issues_area_check` (allowed areas: scheduled jobs, edge functions, coverage sweep, admission, Layer 3, scholarships, budgets, search/API, storage/DB). The health monitor therefore cannot raise issues. My lane A "0 failures" figures count scheduler ticks, not targets inside a tick; this target failure sat inside successful ticks. Owner: S1-Build (generic engine; a schema change needs the Platform Admin's named approval). Added to escalations.
 
+## PC-OD3-20261213-04: fault ownership and routing (COORD-S1, 19:50)
+
+Platform Admin direction through SS-Programme-Control, 19:29 (pasted to COORD-S1 at 19:37). RM0 `ENG-PC-20261213-ROUTING-RM0`.
+
+**Fallback withdrawn.** COORD-S1's earlier lines naming S1-Build as configuration owner "where no UniFinder lane is active" are withdrawn. That covers the 16:45 outbox item 4 and the 19:30 and 19:45 owner lines for Federation, VU and La Trobe. University configuration belongs to UniFinder; S1-Build owns only the shared engine. Assignments are in [MANDATE.md](MANDATE.md) section 1.
+
+**Routing (live 19:40 to 19:48)**
+
+| Item | First failed step | Distinct course-fields | Owner | Simplest reusable remedy |
+|---|---|---|---|---|
+| Federation 085622M and VU 0101340 entry | Read: the deterministic entry reader returned no reading of the printed all-country sentence | 2 course-fields; India and Nepal show "contact provider" in Website v3 | S1-UniFinder-Sydney (claim unconfirmed) | One reader-rule entry per university, through `security.reader_rule_set_v1`; qualified on stored positives and a negative |
+| JCU intakes 2027 | Qualify: no approved 2027 calendar (three decisions, all `held`), so Rule B holds 43 courses; 85 courses have no D74 intake row | 128 course-fields (69 complete the course) | S1-UniFinder-Sydney (unconfirmed) | Capture and present JCU's official 2027 calendar through the existing calendar route. 150 JCU intake proofs are already queued in the new fast path, so no new capture is needed for those |
+| Charles Sturt 117253G, 117250K, 107739A | Evidence conflict between two CSU sources | 3 courses | Human review (Layer 4, Back Burner) | Decision only |
+
+**Pilot #2241 (`Engine-ProofToAdmission`, s1944) against Programme Control's receipt regression**
+- **Merged 19:33:06** (squash; live migration head `20261217000000`, file md5 `ab4f7e3e`). The shipped matcher (lines 474 to 502) still ranks any receipt first: `order by i.id, (d.receipt_id is not null) desc, (d.row_number = i.ordinal) desc`, joined on evidence and course only.
+- That ordering lets a held, already-filled or untouched intake ordinal take another ordinal's receipt. Programme Control's historical replay found 99 already-filled and 2 campus-held items wrongly credited out of 122, against 21 correct receipts.
+- **Production impact at 19:37:41: none yet.** `pipeline.admit_ready_items` holds 1,284 items (intakes: 868 ready, 173 judged, 58 waiting for proof; fees 157 ready; English 24 ready, 4 not lacking). 3 runs so far. 0 items carry a receipt, so there are 0 ordinal mismatches and 0 reused receipts.
+- **Risk:** an untouched or held ordinal marked `written` leaves the queue and is never processed. That is a silent loss of work, and admissions would be over-counted.
+- **Engine fault:** S1-Build. The correction is one consolidated global change (exact proof identity including the intake ordinal and course; no cross-position ranking). #2241 is merged, so this needs the Platform Admin's named approval before a branch.
+- **COORD-S1 controls until then:**
+  - receipts are not counted as admissions from `admit_ready_items`; only D74 receipts joined on exact course, field, evidence and row number count;
+  - every check reports mismatched ordinals and reused receipts.
+
 ## Six tuition projection exceptions (verified 13:50)
 
 For all six, the catalogue holds a provider fee, but the search projection shows **no provider tuition** (`has_provider_current_tuition` false). Consumers therefore read the main tuition from the regulatory record. The cause is the same in each case: **the fee row's source has no `provider_current_tuition` gate** in `search.enrichment_source_gates`. There are 480 such gates for other sources.
@@ -314,3 +338,6 @@ These were open on the 12 Dec register (now [`2026-12-12/WAVE-REGISTER.md`](2026
 - 18:47, 18:51 · Lane A failed twice (statement timeouts: a function-dependency walk; then the D74 row-unchanged check). 19 and 20 since the pause.
 - 19:00 · Programme Control PC-FB-20261213-01 (feedback register reconciliation under RM0G) received in its outbox; acknowledged by COORD-S1 at 19:05; separate from P0.
 - 19:05 · Hourly: **net complete 4,867 (0 in the hour)**; fees 6,224 (+4, James Cook, audited re-verification route); intakes 6,412; links 9,094. Cohort: 52 of 53 providers unchanged, James Cook exactly +4 fee flags. D74 0 receipts; bulk 0 rows. Already-filled 61% (worse; decision 7). Lane A 2 timeouts in the hour. C23 736 of 776. Stalled claims 15. Queues unchanged. No setting changed by a person (last change 17:04).
+- 19:23 · D74 admitted one English row (Adelaide 115722K, IELTS 6.5 overall, receipt 231198). English is outside OD3; OD3 counts unchanged.
+- 19:33 · Pilot #2241 s1944 `Engine-ProofToAdmission` merged and live (head 20261217000000); its fast-path queue holds 1,284 proof items. The intake receipt matcher still ranks receipts before the exact ordinal (Programme Control regression); 0 receipts attributed so far.
+- 19:50 · PC-OD3-20261213-04 executed: the S1-Build configuration fallback is withdrawn; Federation and VU entry and JCU intakes assigned to S1-UniFinder-Sydney (unconfirmed; lane silent since 11:39); the CSU three held for human review; #2241 receipt fault sent to S1-Build for a named-approval correction.
