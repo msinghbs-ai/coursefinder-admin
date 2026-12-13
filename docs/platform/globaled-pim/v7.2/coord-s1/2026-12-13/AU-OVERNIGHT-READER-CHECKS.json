@@ -1,0 +1,235 @@
+{
+  "instruction": "PC-OD3-20261213-11",
+  "release": false,
+  "production_changes": 0,
+  "source_assessment": "Offline comparison of pinned GitHub records. Look up the review pointer in the referenced file. Never post this file as a configuration or replay its jobs.",
+  "mapping_check": "Script compares exact service argument keys, candidate value and MD5 of the recorded array. Verify currently effective settings and any changed dependency before reconsideration. Clear previous results on mismatch.",
+  "regex_check": "In-memory case-insensitive JavaScript checked the stored URL examples for extraction, with simple case folding and one code group. Four additional negatives per pattern changed host, protocol, child path and query-only embedding. The original reader runtime and PostgreSQL were not invoked here.",
+  "contracts": [
+    {
+      "batch": 6,
+      "provider": "Australian Catholic University",
+      "provider_id": "030992c3-72c6-452d-8a3b-10ceb0fd77f2",
+      "key": "heading_sections",
+      "field": "aer",
+      "reference": "https://github.com/msinghbs-ai/coursefinder-admin/blob/d8b067aa4c951e0781687ca34544f86414045d93/docs/platform/globaled-pim/v7.2/2026-12-12-au-delivery-technical-review/reader-lab-2026-12-12/au-2027-readers/batch-06/config-deltas.json",
+      "review_pointer": "/review_deltas/0",
+      "trial_value_md5": "58a97a80ec90ba44704b7b26a5ef8997",
+      "expected_mapping_version": 23,
+      "expected_mapping_sha256": "4d8b65a104db87e18d976a77a15a07b9fb62eee3c199e2b99887138d930922cc",
+      "baseline_rule": {
+        "rule_id": 277,
+        "key": "heading_sections",
+        "value_md5": "682db0ba601f46522e2473723b05b42a"
+      },
+      "fixture": "https://github.com/msinghbs-ai/coursefinder-admin/blob/d8b067aa4c951e0781687ca34544f86414045d93/docs/platform/globaled-pim/v7.2/2026-12-12-au-delivery-technical-review/reader-lab-2026-12-12/au-2027-readers/batch-06/cases.csv",
+      "pilot_contract_source": "https://github.com/msinghbs-ai/Coursefinder-Pilot/blob/c07b5b6d51dc0d3121a266543d77ee0a5b443c7a/supabase/functions/coverage-sweep/aer-table-map.ts",
+      "pilot_file_blob_verified": "50d86552eef882ef97ecd2f9109b947f025a3216",
+      "scope_check": "Recorded payload matches provider, field, key and candidate value. No production readback.",
+      "recorded_counts": {
+        "cases": 2,
+        "old": 3,
+        "trial": 4
+      },
+      "status": "offline_counts_only",
+      "next": "Preserve 111751D control and verify 089310F alternative before any change."
+    },
+    {
+      "batch": 6,
+      "provider": "Victoria University",
+      "provider_id": "bac82321-ded7-4e10-a71d-b18f3ae4d1c7",
+      "key": "heading_sections",
+      "field": "aer",
+      "reference": "https://github.com/msinghbs-ai/coursefinder-admin/blob/d8b067aa4c951e0781687ca34544f86414045d93/docs/platform/globaled-pim/v7.2/2026-12-12-au-delivery-technical-review/reader-lab-2026-12-12/au-2027-readers/batch-06/config-deltas.json",
+      "review_pointer": "/review_deltas/1",
+      "trial_value_md5": "4fa15c776f513489a1c720ddd8c4940f",
+      "expected_mapping_version": 26,
+      "expected_mapping_sha256": "0ba90abccf115090700ef663794ea7b7af2eaea7e05ea3915cbb3ebc02dd528f",
+      "baseline_rule": {
+        "rule_id": 174,
+        "key": "heading_sections",
+        "value_md5": "dbb0486627854424b5e09fbbba82a274"
+      },
+      "fixture": "https://github.com/msinghbs-ai/coursefinder-admin/blob/d8b067aa4c951e0781687ca34544f86414045d93/docs/platform/globaled-pim/v7.2/2026-12-12-au-delivery-technical-review/reader-lab-2026-12-12/au-2027-readers/batch-06/cases.csv",
+      "pilot_contract_source": "https://github.com/msinghbs-ai/Coursefinder-Pilot/blob/c07b5b6d51dc0d3121a266543d77ee0a5b443c7a/supabase/functions/coverage-sweep/aer-table-map.ts",
+      "pilot_file_blob_verified": "50d86552eef882ef97ecd2f9109b947f025a3216",
+      "scope_check": "Recorded payload matches provider, field, key and candidate value. No production readback.",
+      "recorded_counts": {
+        "cases": 10,
+        "old": 47,
+        "trial": 23
+      },
+      "status": "offline_counts_only",
+      "next": "Exclude Layer 4 and wrong identity cases. Block if any course rule would be removed."
+    },
+    {
+      "batch": 8,
+      "provider": "RMIT University (RMIT)",
+      "provider_id": "8e1adb6c-e069-43db-9584-bd054255e702",
+      "key": "course_code_patterns",
+      "field": "all",
+      "reference": "https://github.com/msinghbs-ai/coursefinder-admin/blob/d8b067aa4c951e0781687ca34544f86414045d93/docs/platform/globaled-pim/v7.2/2026-12-12-au-delivery-technical-review/reader-lab-2026-12-12/au-2027-readers/batch-08/config-deltas.json",
+      "review_pointer": "/review_deltas/0",
+      "trial_value_md5": "6f06509f33b237e2bfece85dddb1b00d",
+      "expected_mapping_version": 20,
+      "expected_mapping_sha256": "c2f1410055b10b0a24cabef84024953acd0a3c0e16616c5e04108a4e5e2946b2",
+      "baseline_rule": {
+        "key": "course_code_patterns",
+        "provider_rule": null,
+        "provider_course_code_identifiers": 0
+      },
+      "fixture": "https://github.com/msinghbs-ai/coursefinder-admin/blob/d8b067aa4c951e0781687ca34544f86414045d93/docs/platform/globaled-pim/v7.2/2026-12-12-au-delivery-technical-review/reader-lab-2026-12-12/au-2027-readers/batch-08/cases.csv",
+      "pilot_contract_source": "https://github.com/msinghbs-ai/Coursefinder-Pilot/blob/c07b5b6d51dc0d3121a266543d77ee0a5b443c7a/supabase/migrations/20261213249000_cf247_s1818_provider_course_codes.sql",
+      "pilot_file_blob_verified": "46041fcf2e9f7e4d53ed229ec6afc3a308817987",
+      "scope_check": "Recorded payload matches provider, field, key and candidate value. No production readback.",
+      "local_js_checks": {
+        "stored_fixtures": 8,
+        "exact_outcomes": 8,
+        "unambiguous_examples": 5,
+        "held_even_though_pattern_matches": 1,
+        "excluded": 2,
+        "synthetic_negative_count": 4,
+        "synthetic_negatives_excluded": 4,
+        "failed_cases": []
+      },
+      "status": "review_only_not_a_binding",
+      "next": "Use only with the existing uniqueness, evidence, data lock and identity checks. Confirm effective mapping and recheck on the actual running reader. A stored identifier cannot establish a new official link."
+    },
+    {
+      "batch": 9,
+      "provider": "Flinders University",
+      "provider_id": "0a42da16-8df1-4439-a929-4dfdd04b6d83",
+      "key": "course_code_patterns",
+      "field": "all",
+      "reference": "https://github.com/msinghbs-ai/coursefinder-admin/blob/d8b067aa4c951e0781687ca34544f86414045d93/docs/platform/globaled-pim/v7.2/2026-12-12-au-delivery-technical-review/reader-lab-2026-12-12/au-2027-readers/batch-09/config-deltas.json",
+      "review_pointer": "/review_deltas/0",
+      "trial_value_md5": "a65309e496a3648401f6172736acc70e",
+      "expected_mapping_version": 23,
+      "expected_mapping_sha256": "8e4da529572e4ed8e014fe1a3ca8bc217032fdd5b19cccb061232781c985b22c",
+      "baseline_rule": {
+        "key": "course_code_patterns",
+        "provider_rule": null,
+        "provider_course_code_identifiers": 0,
+        "course_page_preference": "existing active rule retained; field reading remains on www.flinders.edu.au/study/courses pages"
+      },
+      "fixture": "https://github.com/msinghbs-ai/coursefinder-admin/blob/d8b067aa4c951e0781687ca34544f86414045d93/docs/platform/globaled-pim/v7.2/2026-12-12-au-delivery-technical-review/reader-lab-2026-12-12/au-2027-readers/batch-09/cases.csv",
+      "pilot_contract_source": "https://github.com/msinghbs-ai/Coursefinder-Pilot/blob/c07b5b6d51dc0d3121a266543d77ee0a5b443c7a/supabase/migrations/20261213249000_cf247_s1818_provider_course_codes.sql",
+      "pilot_file_blob_verified": "46041fcf2e9f7e4d53ed229ec6afc3a308817987",
+      "scope_check": "Recorded payload matches provider, field, key and candidate value. No production readback.",
+      "local_js_checks": {
+        "stored_fixtures": 11,
+        "exact_outcomes": 11,
+        "unambiguous_examples": 7,
+        "held_even_though_pattern_matches": 2,
+        "excluded": 2,
+        "synthetic_negative_count": 4,
+        "synthetic_negatives_excluded": 4,
+        "failed_cases": []
+      },
+      "status": "review_only_not_a_binding",
+      "next": "Use only with the existing uniqueness, evidence, data lock and identity checks. Confirm effective mapping and recheck on the actual running reader. A stored identifier cannot establish a new official link."
+    },
+    {
+      "batch": 10,
+      "provider": "Macquarie University",
+      "provider_id": "188103a5-1aba-4f99-bd3e-0416659086d3",
+      "key": "course_code_patterns",
+      "field": "all",
+      "reference": "https://github.com/msinghbs-ai/coursefinder-admin/blob/d8b067aa4c951e0781687ca34544f86414045d93/docs/platform/globaled-pim/v7.2/2026-12-12-au-delivery-technical-review/reader-lab-2026-12-12/au-2027-readers/batch-10/config-deltas.json",
+      "review_pointer": "/review_deltas/0",
+      "trial_value_md5": "f5564d508b3a01db140a405f8bff525f",
+      "expected_mapping_version": 29,
+      "expected_mapping_sha256": "020e4e2fd14cce38d4cda977d41b3d0c638c9bd8a46ec33f69b498c0eddf5a1c",
+      "baseline_rule": {
+        "key": "course_code_patterns",
+        "provider_rule": null,
+        "provider_course_code_identifiers": 0,
+        "course_page_preference": "existing active rule retained; field reading remains on www.mq.edu.au/study/find-a-course/courses pages"
+      },
+      "fixture": "https://github.com/msinghbs-ai/coursefinder-admin/blob/d8b067aa4c951e0781687ca34544f86414045d93/docs/platform/globaled-pim/v7.2/2026-12-12-au-delivery-technical-review/reader-lab-2026-12-12/au-2027-readers/batch-10/cases.csv",
+      "pilot_contract_source": "https://github.com/msinghbs-ai/Coursefinder-Pilot/blob/c07b5b6d51dc0d3121a266543d77ee0a5b443c7a/supabase/migrations/20261213249000_cf247_s1818_provider_course_codes.sql",
+      "pilot_file_blob_verified": "46041fcf2e9f7e4d53ed229ec6afc3a308817987",
+      "scope_check": "Recorded payload matches provider, field, key and candidate value. No production readback.",
+      "local_js_checks": {
+        "stored_fixtures": 17,
+        "exact_outcomes": 17,
+        "unambiguous_examples": 9,
+        "held_even_though_pattern_matches": 6,
+        "excluded": 2,
+        "synthetic_negative_count": 4,
+        "synthetic_negatives_excluded": 4,
+        "failed_cases": []
+      },
+      "status": "review_only_not_a_binding",
+      "next": "Use only with the existing uniqueness, evidence, data lock and identity checks. Confirm effective mapping and recheck on the actual running reader. A stored identifier cannot establish a new official link."
+    },
+    {
+      "batch": 11,
+      "provider": "Federation University Australia",
+      "provider_id": "9cc8ef21-52ec-4c18-849a-598ba1072459",
+      "key": "course_code_patterns",
+      "field": "all",
+      "reference": "https://github.com/msinghbs-ai/coursefinder-admin/blob/d8b067aa4c951e0781687ca34544f86414045d93/docs/platform/globaled-pim/v7.2/2026-12-12-au-delivery-technical-review/reader-lab-2026-12-12/au-2027-readers/batch-11/config-deltas.json",
+      "review_pointer": "/review_deltas/0",
+      "trial_value_md5": "d5995a21314586807dfe3852e16b703d",
+      "expected_mapping_version": 25,
+      "expected_mapping_sha256": "eeafa9255e7e307d7cac088c96bdbeda5ec218389ca36cc5083d4271da6c8c0f",
+      "baseline_rule": {
+        "key": "course_code_patterns",
+        "provider_rule": null,
+        "provider_course_code_identifiers": 0,
+        "active_rules": [
+          {
+            "id": 172,
+            "field": "aer",
+            "key": "heading_sections",
+            "value_sha256": "a4d646bd294039b192acce06182eec03af4ccbac639b3dfb0e788fdbe08db5c7"
+          },
+          {
+            "id": 147,
+            "field": "intakes",
+            "key": "period_aliases",
+            "value_sha256": "b9dd764bccdb4405f33413c97570af60cca4cc01b3b01c3bfc6df09cf434f040"
+          }
+        ]
+      },
+      "fixture": "https://github.com/msinghbs-ai/coursefinder-admin/blob/d8b067aa4c951e0781687ca34544f86414045d93/docs/platform/globaled-pim/v7.2/2026-12-12-au-delivery-technical-review/reader-lab-2026-12-12/au-2027-readers/batch-11/cases.csv",
+      "pilot_contract_source": "https://github.com/msinghbs-ai/Coursefinder-Pilot/blob/c07b5b6d51dc0d3121a266543d77ee0a5b443c7a/supabase/migrations/20261213249000_cf247_s1818_provider_course_codes.sql",
+      "pilot_file_blob_verified": "46041fcf2e9f7e4d53ed229ec6afc3a308817987",
+      "scope_check": "Recorded payload matches provider, field, key and candidate value. No production readback.",
+      "local_js_checks": {
+        "stored_fixtures": 14,
+        "exact_outcomes": 14,
+        "unambiguous_examples": 8,
+        "held_even_though_pattern_matches": 0,
+        "excluded": 6,
+        "synthetic_negative_count": 4,
+        "synthetic_negatives_excluded": 4,
+        "failed_cases": []
+      },
+      "status": "review_only_not_a_binding",
+      "next": "Use only with the existing uniqueness, evidence, data lock and identity checks. Confirm effective mapping and recheck on the actual running reader. A stored identifier cannot establish a new official link."
+    }
+  ],
+  "fee_manifest_review": [
+    "https://github.com/msinghbs-ai/coursefinder-admin/blob/d8b067aa4c951e0781687ca34544f86414045d93/docs/platform/globaled-pim/v7.2/2026-12-12-au-delivery-technical-review/reader-lab-2026-12-12/au-2027-readers/batch-02/fees/qualified-existing-outcomes.csv",
+    "https://github.com/msinghbs-ai/coursefinder-admin/blob/d8b067aa4c951e0781687ca34544f86414045d93/docs/platform/globaled-pim/v7.2/2026-12-12-au-delivery-technical-review/reader-lab-2026-12-12/au-2027-readers/batch-03/fees/qualified-existing-outcomes.csv"
+  ],
+  "later_evidence": "https://github.com/msinghbs-ai/coursefinder-admin/blob/ee4ccb0fa32b3e479780b01111e54118935613ca/docs/platform/globaled-pim/v7.2/coord-s1/2026-12-13/AU-ADMISSION-EXCEPTIONS.csv",
+  "provider_observation": "https://github.com/msinghbs-ai/coursefinder-admin/blob/96d7109fcd493bb22af36dde69380c919b73105c/docs/platform/globaled-pim/v7.2/coord-s1/2026-12-13/AU-OVERNIGHT-OPEN.csv",
+  "next_owner": "COORD-S1 assigns one authorised UniFinder owner per provider and field. Existing controls apply. Do not save unmodified rules.",
+  "page_preference_check": {
+    "source": "https://github.com/msinghbs-ai/coursefinder-admin/blob/eebe4f519c91ed6c5ba3be1f5cc370a147f6f730/docs/platform/globaled-pim/v7.2/2026-12-12-au-delivery-technical-review/reader-lab-2026-12-12/au-2027-readers/batch-12/config-deltas.json",
+    "cases": "https://github.com/msinghbs-ai/coursefinder-admin/blob/eebe4f519c91ed6c5ba3be1f5cc370a147f6f730/docs/platform/globaled-pim/v7.2/2026-12-12-au-delivery-technical-review/reader-lab-2026-12-12/au-2027-readers/batch-12/cases.csv",
+    "provider": "Australian National University",
+    "provider_id": "e47a940d-186f-4a17-bb22-2b794b73248c",
+    "rule": "course_page_preference",
+    "trial_digest": "5d1d3430819b34d09f7766622ef8302b",
+    "evidence_attributed_to": "Batch 12, not a current canonical measure",
+    "new_links_projected": 0,
+    "positives": 17,
+    "excluded": 13,
+    "offline_pattern_mismatches": 0,
+    "guard": "Do not apply or rebind. Validate desired effect first. A matching existing course URL and an intake proof do not imply a missing or new field."
+  }
+}
