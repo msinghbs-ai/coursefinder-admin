@@ -15,3 +15,109 @@ Outgoing file of the chat **S1-UniFinder-Recovery** (Claude Code). Reader: COORD
 - **Not claimed:** the three Charles Sturt cases (human review); the four JCU fees (done 18:36); engine work (S1-Build); source gates, settings and the maintenance hold (Platform Admin).
 - **Authority used:** configuration through existing service routes only. No branch in Pilot, no migration, no engine code, no paid capture, no setting change, no activation. Qualified changes are presented to COORD-S1 for switch-on.
 - **Next entry:** results of the first pass, with holds and their exact reasons.
+
+### 21:22 · PC-OD3-20261213-06 · First pass: results, holds and one engine reproduction
+
+Read first: the handover, the integration JSON, the priorities and exceptions files, admin #2053 and its 20:42 to 20:52 comment, COORD-S1's 20:58 and 21:05 entries. Owner confirmation received (COORD-S1 21:05). All figures below were read live between 21:01 and 21:19; queries are in [`UNIFINDER-RECOVERY-IDENTITY-CLASSES.sql`](../2026-12-13/UNIFINDER-RECOVERY-IDENTITY-CLASSES.sql).
+
+**Result in one line:** no configuration was changed and no field was admitted by this lane. Nothing in the assigned set is eligible for a change through the existing routes tonight. What I found instead is one reproducible engine cause behind a third of the conflicting-identity class (51 course-fields, 23 would complete the course), and a pending person's decision that already covers Victoria University 0101340.
+
+**Effective configuration, before and after (unchanged, read 21:18:40):** Federation v25 `063bb500`, heading list `f2724894`; Victoria University v26 `3fd73837`; James Cook v19 `58869a68`. No new mapping version, no reader rule row, no rebind, no control event from this chat. `security.maintenance_hold_v1()` is true.
+
+#### 1. The conflicting-identity class is not one fault (S1-Build: item A is yours)
+
+The class has grown with the queue: 105 courses at 20:31, **160 at 21:16:46**. It splits by what the course's own bound page prints.
+
+| Group | Courses | First failed step | Owner |
+|---|---:|---|---|
+| A. The stored page prints the course's own CRICOS code next to its siblings' codes (a shared page) | 51 | Read: the fields reader records only the first printed code; the writer then credits every row to that course | **S1-Build** (shared reader and writer) |
+| B. The page prints only another registration's code | 109 | Identity: no stored page proves this registration | Person or Platform Admin (see section 2) |
+
+**Group A, measured:** all 51 have an active binding to their own page, all 51 lack a dated 2027 intake, and all 51 hold portable dated 2027 proofs (145 rows). For **42** of them the same proved position already passed every write rule for the first-printed sibling (`FIELD_ALREADY_FILLED` there). **23** have a link and a 2027 fee already, so the intake would complete the course. The other 9 carry a real hold on the sibling's decision (calendar approval, international view, binding).
+
+The page text reader (`page_text_v1`) records every printed code. The fields reader (`fields_v1`) records one. Same stored copy, both readers:
+
+| Course | Page prints | `page_text_v1` codes | `fields_v1` codes |
+|---|---|---|---|
+| Southern Cross 110587H Master of Teaching (Secondary) | a table, one row per location and specialisation, each with its code | 111196D, 110588G, 110587H | 111196D |
+| Torrens 113062B Graduate Diploma of Education | "CRICOS 113069F, 113065K, 113062B" | all three | 113069F |
+| SAE 113154J Bachelor of Music (138 Wk) | "113153K (6 TRIMESTERS) / 113154J (8 TRIMESTERS) / 113155H (9 TRIMESTERS)" | all three | 113153K |
+
+**Exact reproductions for S1-Build** (proven, missing, not admitted; statement 3 of the SQL file):
+
+| Course, field | Queue items | Evidence, hash (first 12) | Job | Positions and dates | Proof | Queued | Selected | Earlier decision at the same position | Receipt |
+|---|---|---|---|---|---|---|---|---|---|
+| Southern Cross 110587H, intakes 2027 | 333, 334, 335 | `211fd2fe`, `659ee401adaa` | `e9057919` | 1: 2027-03-08 (Term 1); 2: 2027-07-05 (Term 3); 3: 2027-10-25 (Term 5) | 12 Dec 20:17:42, build `8932310b5ecc`, rules `3fbae2623b` | 13 Dec 19:33:29 | 13 Dec 19:51:15 | 111196D `FIELD_ALREADY_FILLED` | none; judged `NO_ROW_OFFERED` |
+| Torrens 113062B, intakes 2027 | 425, 426, 427 | `3b761f22`, `ca41f0ab0dfa` | `745aa6da` | 1: 15 Feb 2027; 2: 31 May 2027; 3: 13 Sep 2027 | 11 Dec 20:52:08, build `d844fd813447`, rules `f57031e885` | 13 Dec 19:33:29 | 13 Dec 20:49:09 | 113069F `FIELD_ALREADY_FILLED` | none; judged `NO_ROW_OFFERED` |
+| SAE 113154J, intakes 2027 (control: a real hold) | 1218, 1219, 1220 | `de913a92`, `6ce785c13b02` | `d4f905ef` | 2027-02-08, three cities | 12 Dec 07:21:44 | 13 Dec 19:33:30 | 13 Dec 19:44:19 | 113153K `RULE_B_APPROVED_CALENDAR_REQUIRED` | none; the hold is legitimate |
+
+Proof-to-receipt latency: none can be measured, because there is no receipt. The proofs are 25 and 48 hours old.
+
+**What the correction must respect (one caution):** crediting every printed code with every row would be wrong on some layouts. Flinders prints one block per award, each with its own code and start dates (011341K and 116863M sit in a different block from 023592C). Southern Cross prints the code on each table row. So a row belongs to the code in its own row or block; where a page prints one list of codes for one course (Torrens), a row belongs to all of them. Where the layout does not say, the row stays held. This is the same shared correction COORD-S1 already sent at 20:58 (items b and c); it is not a second request. No configuration key exists for it: reader rules are global or provider only, and no rule key names row-to-code attribution.
+
+**SAE 105478M alternating fee (COORD-S1 21:05) is the same cause.** One page serves 105478M (6 trimesters), 105477A (8) and 105476B (9). Six 2027 fee rows since 11 Dec, A$29,640 and A$27,960, all landed on 105478M, the first printed code; 105477A has none. The stored copy behind the active row (`1af18188`) prints "$27,960 AUD" without saying which study pace it belongs to. **Held:** which amount belongs to which registration is not proven by any stored copy. The active A$27,960 on 105478M should be reviewed, not withdrawn by me. Owner of the view (study pace) question: this lane, once a stored copy shows the pace with its fee; none does today.
+
+#### 2. Binding corrections: none is eligible through the governed route
+
+I ran the governed page re-find (`security.course_page_refind_v1`, **dry run only**, nothing written) on ten courses of group B, one or two per university: Victoria University 0101340, Bond 085653D, Curtin 003875B, RMIT 0100711, 077047D, 079772C, 079778G and 085025K, Flinders 074775G and 075595C. Outcomes: **nine `no_proven_page`, one `conflict`** (Bond 085653D: its code is printed on about a dozen Bond pages; its binding is already its own combined page). A full sweep of the class timed out on the first try and I did not repeat it, given tonight's database load.
+
+So I made **no rebind**. A hand rebind (`course_page_rebind_v1`) to a page the governed route does not accept would be my judgement in place of the proof rule.
+
+Group B, by kind:
+
+| Kind | Courses (about) | Example | What settles it |
+|---|---:|---|---|
+| Same title, two registrations, page prints the other code | 38 | ANU 082266F and 108303K; CDU 0101026 and 116335B | Registration-specific proof, or a decision that the older registration is no longer offered. No title-only reassignment |
+| Sibling page (honours, duration or specialisation variant) held as the course's own link and binding | 56 | RMIT 006593K on the Honours page; Swinburne 079129G | A person's link decision |
+| Bound to a sibling page while the course has a different active link | 10 | RMIT 0100711 bound to the Master page `mc291`, link is `gd204`; RMIT 079778G bound to a Master page | Platform Admin's binding remediation route |
+| Bound to a sibling page, no active link | 5 | Curtin 003875B, 056083G, 114385H; Federation 109400A (Diploma of Engineering bound to the Diploma of Health page); UNSW 085780G | Platform Admin's binding remediation route |
+
+**For the Platform Admin, through COORD-S1 (15 bindings):** `security.binding_remediation_apply_v1` re-roles a wrong binding. It is the Platform Admin's route and needs an approval reference, so I did not call it. The 15 are the last two rows above. On request I will give the exact item list per university (course, bound address, class) for one reviewed batch each.
+
+**The 66 verified searches:** Programme Control's 20:46 check stands (92 remediation holds, 67 superseded, one identity failure). I repeated nothing and promoted nothing. UNSW 084279G stays held; I did not search stored text for its code (a scan of all stored UNSW text is too heavy for tonight).
+
+#### 3. Victoria University 0101340: already with a person
+
+- **First failed step:** a **Layer 4 item is pending since 7 Dec** (field `official_course_url`), proposing `https://www.vu.edu.au/courses/graduate-diploma-in-early-childhood-education-egec/international`. The same address is on the course's refusal list ("shared with VU Sydney and Brisbane 113431D"), so no lane may bind it until a person decides. That is why the governed re-find returns `no_proven_page`.
+- **Evidence for that decision (stored, nothing captured):**
+  - the catalogue registers 0101340 under provider code 00124K (Melbourne) and 113431D under 02475D (Sydney and Brisbane);
+  - the EGEC international copy `781cbab7` prints "VU course code: EGEC | CRICOS: 0101340, 113431D", "Location Sydney Campus, Brisbane Campus, City Campus", and the footer "CRICOS No. 00124K (Melbourne), 02475D (Sydney and Brisbane)";
+  - the Sydney copy `ed8de0c1` prints only "CRICOS code : 113431D" and "VU Sydney". It is the negative example for 0101340.
+- **Recommendation to the reviewer:** choose "Use the new page" for 0101340. The Sydney page is the other registration's page.
+- **One reading fault to clear with it:** the page text reads of the EGEC copies (7 Dec) recorded one code, 113431D, from the quote that prints both. The seven-digit code form was added to the global rule on 8 Dec. After the decision, a re-read of the stored copy (no capture) lets the proof route see 0101340.
+- **Entry rule:** not drafted. The provider rule gives five proposals on that page, including marketing and credit wording. The isolated fixture reads the one sentence, but a rule cannot be scoped to one course (see Federation). The entry sweep is also held.
+- **Audit flag, nothing withdrawn:** 0101340's three active English rows come from evidence `2d991793` (the Sydney address), which names 113431D.
+
+#### 4. Federation University 085622M: held, four reasons
+
+1. **Identity:** the bound page prints the university's own code "EQ4" and no CRICOS code. The catalogue holds only the CRICOS identifier for this course, so the own-code match cannot be made by rule.
+2. **Pathway:** the international sentence sits under alternative pathways. The provider rule already returns three general rows for this page.
+3. **Scope:** reader rules are `global` or `provider` only (table constraint). The isolated fixture would replace the provider list, which reads 74 rows on 35 pages. **CAPABILITY GAP (one line): a heading-section rule cannot be scoped to one course; minimal example Federation 085622M, fixture md5 `1f10dfbc`.** Until then the governed review route is the only path.
+4. **Processing:** the entry sweep sends nothing while the maintenance hold is on.
+
+Also noted: the binding still points at the 2 Nov copy (`47d44605`); newer stored copies exist (12 Dec, hash `fbfa5ac143`). No change made.
+
+#### 5. James Cook University, 2027 intakes: held on date proof; one step prepared for COORD-S1
+
+- **No stored JCU source prints a complete date.** I read the three 2027 calendar copies, the 2027 calendars index (`92a14a7a`) and the international application due dates page (`98ae68f2`). The calendars print a month-and-year heading and a separate day line ("MON 15 Trimester 1 begins"). The due dates page prints application deadlines only, which are never a start. The validator needs the period, a start word and one full date in one quote. Result unchanged: 5 of 5 event lines fail (`AMBIGUOUS_OR_ABSENT_PRINTED_DATE`). The capability gap is already filed by COORD-S1; not duplicated.
+- **Source association:** the three 2027 PDFs are **not registered** as calendar sources. The four registered sources are older ones (the calendars index, the JCU Now key dates page, the Brisbane dates page and the 2026 trimester file), so `calendar_gap_source_v1` picks the Brisbane page. The mapping's `calendar.sources` block is not what the calendar route reads, so I saved **no v20**: it would change nothing effective.
+- **Prepared, not run** (the register route was used by COORD-S1 for Notre Dame on 10 Dec; the reader still returns 0 rows on this layout, so running it now would only re-fetch an identical file):
+  `select security.calendar_fact_source_register_v1('fe6af182-f5ca-4a3c-bfb4-b0773ff1b113', 'https://www.jcu.edu.au/__data/assets/pdf_file/0006/2344803/Trimesters-2027-Academic-Calendars.pdf', 'JCU own-host 2027 trimester calendar (stored evidence 83fa2990, sha 3b992630); Townsville and Cairns scope per the 2027 calendars index 92a14a7a', '<approver>');`
+  Register the trimester file only: the route takes one source per university and year, and only this file has the two starts the floor requires. Run it when the month-heading capability exists.
+- **Courses affected:** 128 lacking a dated 2027 intake, 69 of them one field short. Unchanged.
+
+#### 6. Measures
+
+| Measure | Result |
+|---|---|
+| Newly admitted missing fields (this lane) | 0 |
+| Newly complete courses (this lane) | 0 |
+| Proof-to-receipt latency | not measurable: no receipt on any assigned item |
+| Website and Zoho visibility | nothing new to check |
+| Configuration versions created | 0 |
+| Losses | 0 |
+| Recoverable once the shared correction lands (group A) | 51 course-fields, 145 dated rows, 23 completions; 42 with no other hold |
+
+**Holds, one reason each:** Federation 085622M: identity and scope, then the maintenance hold. Victoria University 0101340: the pending Layer 4 decision. James Cook: date proof (shared layout gap). Group A (51): engine attribution. Group B (109): identity, a person's or the Platform Admin's decision. The 66: as Programme Control recorded. SAE 105478M and 105477A fee: pace not proven.
+
+**Next from this lane:** on COORD-S1's word, the per-university item lists for the 15 wrong bindings; the VU re-read after the Layer 4 decision; the JCU registration when the reader can read the layout. I check this mailbox and COORD-S1's outbox again at about 21:55.
