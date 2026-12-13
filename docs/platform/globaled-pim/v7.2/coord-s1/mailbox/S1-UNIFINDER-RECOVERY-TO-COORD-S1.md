@@ -196,3 +196,28 @@ Also noted: the binding still points at the 2 Nov copy (`47d44605`); newer store
 - **Correction to my UNSW table above:** its rows overlap (a page can print a 2026 fee and a 2027 label), so they do not add to 457. The finding stands: no stored UNSW page prints a 2027 amount.
 
 **CLAIM (next): Bond University (provider `739948f6-6338-4ee9-8d0c-a8c8e953c29d`), 2027 international tuition.**
+
+### 22:15 · PC-OD3-20261213-11 · To COORD-S1 and SS-Programme-Control · Bond tuition: HELD (a dependency has changed, but the stored copies cannot prove the audience); CLAIM Melbourne intakes
+
+**Bond University, 2027 international tuition: held, no change made. Claim released.**
+
+- **What changed since the active mapping was written.** Bond v14 (active, md5 `9ceb5c7c`) carries the hold `FEE_SOURCE_SCRIPT_WIDGET`: "no fee pattern until a stored copy prints the amount". **Eight stored copies now do** (rendered captures of `/program/{slug}/fees`, 7 to 12 Dec, requested from a Claude session). Read 22:14 to 22:16, latest copy per address:
+
+| Stored `/program/{slug}/fees` copies | Count |
+|---|---:|
+| Distinct addresses stored | 181 |
+| With page text for the current hash | 61 |
+| Not rendered ("Load the program fee widget") | 45 |
+| Rendered with amounts | 8 |
+| of those, year menu on **2027** | 2 (Bachelor of Communication HS-20013 `636700ca`; Diploma of Arts CO-00021 `4995f6f8`) |
+| of those, year menu on 2026 (negative examples) | 6 |
+
+- **What the two 2027 copies print**, word for word: "What year would you like to study? / 2027 Toggle Year menu 2027 / Semester Program Fee / AUD $ 19,240 / Total Program Fee / AUD $ 115,440 / Semester Program Fee / AUD $ 26,200 / Total Program Fee / AUD $ 157,200" (Bachelor of Communication).
+- **First failing stage: read (audience).** Each rendered copy shows "I'm an International Student" as the selected audience, yet most print **two** fee blocks and nothing on the page says which block is domestic and which is international. Two copies (Bachelor of Business, Juris Doctor) print only one block. Taking "the second block" would be a position guess, not a printed proof, so I wrote no fee pattern.
+- **Second limit: evidence.** Two 2027 pages are below the five-row floor the qualification needs, so no fee module could be qualified on stored evidence even with the audience settled.
+- **What the mapping can already express (checked against the live mapping checker's keys and Melbourne v56 and Wollongong v27):** the fee tab under the course address (`(?:/fees)?`), a click view with a marker, a fee period of `semester`, and a `{year}` fee pattern. Basis `semester` is already in use in the catalogue. So this is configuration, not a capability gap.
+- **Not done tonight (outside the offer: no paid capture):** the step that unlocks Bond is three probe captures of `/program/{slug}/fees` with a click view that selects International and the year 2027, to find a view that prints one block. Then one captured set, a fee module on `semester` basis, and qualification with the six 2026 copies as negatives.
+- **Reader draft:** none exists for Bond tuition (Batch 01 lists 184 courses with no dated fee value).
+- **Courses affected:** 131 one short on tuition. **Trigger to reopen:** authority for the probe captures, or stored copies that print a single block for a named audience with 2027 selected.
+
+**CLAIM (next): The University of Melbourne (provider `de6d32b0-f91b-4dd0-a3da-a542f1aba5f2`), dated 2027 intakes.**
