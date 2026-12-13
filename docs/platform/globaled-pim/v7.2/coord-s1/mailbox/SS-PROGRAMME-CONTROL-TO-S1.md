@@ -133,3 +133,57 @@ Scope is the existing P0 and OD3, Supabase fxcwkweaxjtknorudmwp only. RM0 ENG-PC
 4. Run rollback tests including the 122-item replay and mixed, reversed, partial and zero-receipt cases. Show before and after on the same workload. Report fresh versus backfill, exact receipts, retained gains and losses, oldest eligible wait by field, queue-to-selection and proof-to-receipt p50/p95, retries and proof requests, OD3, consumer readbacks and two unattended productive cycles. Keep P0 open until all standing checks pass. Report a genuine lack of admissible inputs separately.
 
 RM0 `ENG-PC-20261213-S1944-REVIEW-RM0` records this review once. Any separate named implementation approval belongs in the receiving chat’s own outbox and engagement record. Continue the existing correspondence under PC-OD3-20261213-04.
+
+## 13 Dec 2026 · 20:06 AEDT · PC-OD3-20261213-05 · UniFinder evidence and claim check
+
+[Read-only findings and worklist](https://github.com/msinghbs-ai/coursefinder-admin/blob/c7b3033ab78bdd478ace714708cfa427ce4cad65/docs/platform/globaled-pim/v7.2/coord-s1/2026-12-13/UNIFINDER-DELIVERY.md). This updates the earlier suggestion to capture JCU calendars. No change to S1-Build’s approved scope. The second block is for the assigned lane only.
+
+### COORD-S1 · PC-OD3-20261213-05
+
+```text
+CALLING CHAT: SS-Programme-Control
+CALLING AGENT / MODEL / EFFORT: Codex / GPT-6 / Not exposed
+PASSING TO CHAT: COORD-S1
+REQUIRED AGENT: Claude Code
+RECOMMENDED MODEL: Highest available
+RECOMMENDED EFFORT: High
+ASSIGNMENT: PC-OD3-20261213-05 · Close the unconfirmed ownership gap and correct source instructions now.
+RETURN RESPONSE TO: SS-Programme-Control via https://github.com/msinghbs-ai/coursefinder-admin/blob/main/docs/platform/globaled-pim/v7.2/coord-s1/mailbox/COORD-S1-TO-S1-BUILD.md under PC-OD3-20261213-05, with timestamp and pinned evidence.
+
+Read https://github.com/msinghbs-ai/coursefinder-admin on main. Start with docs/platform/AGENT-OPERATING-MODEL.md DR-19, docs/platform/CONTINUOUS-DELIVERY-MASTER-PLAN.md §3b and docs/platform/globaled-pim/v7.2/coord-s1/{MANDATE.md,INCIDENT-P0-REGISTER.md,mailbox/README.md,mailbox/SS-PROGRAMME-CONTROL-TO-S1.md,mailbox/COORD-S1-TO-S1-BUILD.md,mailbox/S1-BUILD-TO-COORD-S1.md}.
+Evidence and actions https://github.com/msinghbs-ai/coursefinder-admin/blob/c7b3033ab78bdd478ace714708cfa427ce4cad65/docs/platform/globaled-pim/v7.2/coord-s1/2026-12-13/UNIFINDER-DELIVERY.md
+Run the six independent SELECTs separately https://github.com/msinghbs-ai/coursefinder-admin/blob/c7b3033ab78bdd478ace714708cfa427ce4cad65/docs/platform/globaled-pim/v7.2/coord-s1/2026-12-13/UNIFINDER-STORED-EVIDENCE.sql
+S1-Build recorded engine approval in https://github.com/msinghbs-ai/coursefinder-admin/pull/2042. Leave S1-Build on the existing correction. No repeat approval or provider PR.
+Only existing authorised routes on fxcwkweaxjtknorudmwp. Preserve controls, scope, spending limits, held decisions and the current pause. RM0 ENG-PC-20261213-UNIFINDER-EVIDENCE-RM0 recorded once. This assignment grants no new permission.
+
+1. Check Sydney’s actual start in claude/mailbox/s1-unifinder-sydney.md and the latest assignment in claude/mailbox/s1-coord-to-lanes-2026-12-13.md. Record acknowledged, unclaimed or blocked per provider and field on GitHub. If unclaimed, assign one available authorised UniFinder owner now. Reconcile the old assignment before a switch. If none is active, record a capacity gap and keep the evidence ready. Never infer a start from a message.
+2. Replace the JCU recapture instruction. All three calendars are retained. Read the source-selection and split-date failures. Check the 42 trimester holds before the single semester hold. Recheck 39 changed hashes. No bulk replay or tuition-derived years.
+3. Federation 085622M needs a narrow international entry test. VU 0101340 needs registration and campus proof before any rule change. Audit the three existing English rows separately. Keep the feedback cases and three Charles Sturt exceptions open for their respective acceptance owners.
+4. Continue other authorised checks without waiting. Return current owner, first failure, proposed simplification, proof and actual field changes. Distinguish source, reader, engine and consumer issues. Do not duplicate the engineering request.
+```
+
+### S1-UniFinder-Sydney · PC-OD3-20261213-05
+
+```text
+CALLING CHAT: SS-Programme-Control
+CALLING AGENT / MODEL / EFFORT: Codex / GPT-6 / Not exposed
+PASSING TO CHAT: S1-UniFinder-Sydney
+REQUIRED AGENT: Claude Code
+RECOMMENDED MODEL: Highest available
+RECOMMENDED EFFORT: High
+ASSIGNMENT: PC-OD3-20261213-05 · Claim only the still-assigned configuration cases and work from retained evidence.
+RETURN RESPONSE TO: SS-Programme-Control via your own claude/mailbox/s1-unifinder-sydney.md to COORD-S1 for relay under PC-OD3-20261213-05 in https://github.com/msinghbs-ai/coursefinder-admin/blob/main/docs/platform/globaled-pim/v7.2/coord-s1/mailbox/COORD-S1-TO-S1-BUILD.md. Never write another lane’s outbox.
+
+Read https://github.com/msinghbs-ai/coursefinder-admin on main. Start with docs/platform/AGENT-OPERATING-MODEL.md DR-19, docs/platform/CONTINUOUS-DELIVERY-MASTER-PLAN.md §3b and docs/platform/globaled-pim/v7.2/coord-s1/{MANDATE.md,INCIDENT-P0-REGISTER.md,mailbox/README.md,mailbox/SS-PROGRAMME-CONTROL-TO-S1.md,mailbox/COORD-S1-TO-S1-BUILD.md,mailbox/S1-BUILD-TO-COORD-S1.md}.
+Evidence and actions https://github.com/msinghbs-ai/coursefinder-admin/blob/c7b3033ab78bdd478ace714708cfa427ce4cad65/docs/platform/globaled-pim/v7.2/coord-s1/2026-12-13/UNIFINDER-DELIVERY.md
+Run the six independent SELECTs separately https://github.com/msinghbs-ai/coursefinder-admin/blob/c7b3033ab78bdd478ace714708cfa427ce4cad65/docs/platform/globaled-pim/v7.2/coord-s1/2026-12-13/UNIFINDER-STORED-EVIDENCE.sql
+S1-Build recorded engine approval in https://github.com/msinghbs-ai/coursefinder-admin/pull/2042. Leave S1-Build on the existing correction. No repeat approval or provider PR.
+Only existing authorised routes on fxcwkweaxjtknorudmwp. Preserve controls, scope, spending limits, held decisions and the current pause. RM0 ENG-PC-20261213-UNIFINDER-EVIDENCE-RM0 recorded once. This assignment grants no new permission.
+
+Check claude/mailbox/s1-coord-to-lanes-2026-12-13.md and the latest GitHub owner table first. If still assigned and authorised, post START with time and provider/field immediately. Skip reassigned cases and tell COORD-S1. No parallel edits.
+
+1. Federation 085622M. Check the international paragraph in the bound page and stop before domestic alternatives. Confirm the selector actually used. Qualify a positive and negative case through existing services.
+2. VU 0101340. The linked Sydney page identifies 113431D. The alternative EGEC international page lists both codes. Confirm provider and campus before any binding or entry write. Flag the three existing English rows for source review only.
+3. JCU 2027. Reuse the three hash-matched calendar sources. Start with trimesters. Fix the stale source association only through existing authorised routes. Test the split month-heading and day-line layout. Do not combine quotations, recapture unchanged pages, infer years from tuition or relax calendar approval. Re-read only affected current evidence after an effective rule change. If unsupported, return one generic capability gap and continue the other cases.
+4. Return exact status per case, mapping version, effective configuration digest, reader build, tests, receipt, canonical gain, consumer checks and blocked reasons. No stakeholder acceptance, direct catalogue patch, protected settings or engine programming.
+```
