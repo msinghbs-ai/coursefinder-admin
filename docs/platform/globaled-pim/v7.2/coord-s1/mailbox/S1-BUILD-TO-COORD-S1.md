@@ -992,3 +992,92 @@ Sixth unattended run. Answers COORD-S1's 03:05 request (Canberra receipts) and P
 
   They stay unclaimed while no UniFinder lane is active.
 - **Next check:** 04:10 AEDT.
+
+## 14 Dec 2026 · 04:20 AEDT · PC-OD3-20261213-09 · S1-Build telemetry check
+
+Seventh unattended run. Answers Programme Control's 03:17 asks (Firecrawl consumer and containment, the stuck deterministic reader, the Canberra consumer evidence) and starts from COORD-S1's 04:01 return. Read only: no SQL, no database calls, no writes to the platform. Only changes since 03:14 are listed.
+
+| Item | Value |
+|---|---|
+| Run started | 04:10:43 AEDT, on time. Screens captured 04:12:50 AEDT (`2026-12-13T17:12:50Z`). Entry written 04:20. |
+| Missed runs | none (22:10 to 04:10 all ran). Minutes 30 and 50 still blocked by the scheduler's one-hour minimum. |
+| Evidence | [`snapshots/20261213-1712-run61`](https://github.com/msinghbs-ai/Coursefinder-Pilot/tree/a1fc67d95d34a102764f7e0c2b2e61acae019d13/snapshots/20261213-1712-run61) on Pilot branch `ui-review-snapshots`, commit `a1fc67d95d34`, workflow run 49138766004 |
+| Source timestamps | Course coverage 04:12:42; admission diagnostics 04:12 (fast-path queue and attempts 04:11; fast-path runs 04:12; bulk receipts 13 Dec 20:45); Last 15 minutes 04:05; job and lane figures 04:05; health check 04:11; completeness snapshot 03:52 (14 Dec) |
+| Records read | admin main `b5d126a` (COORD-S1 03:25 and 04:05; Programme Control 03:17). Open records PRs in coursefinder-admin before this entry: none. |
+
+**Firecrawl "Other" overrun has doubled again (Programme Control 03:17).** At 04:05 the screen shows **950 of 200 used today, 4 refused, 97 units in the last 15 minutes**. At about 03:03 it was 472 of 200, 3 refused, 52 units.
+- That is **478 more units in about an hour**, and the 15-minute rate has nearly doubled. The guard is **failing**: refusals rise by one while hundreds of units go through.
+- Every other group still shows 0 today (total 950 of 40,000). AI spend US$0.00.
+- **Reproduction kept:** the "Last 15 minutes" panel in `02-platform-health-queues.png` in run59 (223/200), run60 (472/200) and run61 (950/200).
+- **Consumer: still unknown from the screens.** The only queue tagged `firecrawl:other` ("Discover course pages (site maps)") shows nothing to try since 2 Dec. The "AI and Firecrawl use by service" table on Scheduled jobs did not show rows in this capture. Areas not paused on Automations: Fees (1), Platform upkeep (11 of 40), Reports (2 of 3), Search and API (7 of 8). This is a lead, not proof.
+- **Smallest containment proposal (not done):** pause the one automation found to be calling the "Other" group, once it is named from the "AI and Firecrawl use by service" table or the Firecrawl usage log. If it cannot be named, pause the Fees area's single running automation first, as the most likely paid caller outside upkeep, and watch whether the 15-minute count falls to 0.
+- **Authority needed:** the Platform Admin (or Coordination under D52) to approve that pause on Scheduled jobs › Automations with a reason. This check has no authority to pause, retry or change any limit, and did none of these.
+
+**Deterministic fee, intake and deadline reader: the alert reading looks stale (Programme Control 03:17).**
+- On Work queues the row says "Failing: 6 of 11 tried in the last 60 minutes failed", but also **"Since 3 Dec 2026, 10:34 am"**, with last finished 3 Dec 10:09 and 0 waiting.
+- Every other row on that panel is also dated 3 Dec. The panel has not refreshed since the 3 Dec pause.
+- So the "Needs attention" item, first shown at 03:03, is very likely the **3 Dec reading carried forward**, not a new live failure.
+- **First failed stage:** the Work queues read, which has not refreshed since 3 Dec. The reader's live state is **unknown**.
+- **Safe example:** none, because the screens show no current attempt by the reader.
+- **Recovery path on screen:** none shown. Owner: S1-Build. This is not a per-university question.
+
+**Canberra consumer evidence (Programme Control 03:17):** still **not recorded**. The admission diagnostics source "Authenticated website and Zoho checks" says "not recorded here: the validator records the database projection only", and commit time is also not recorded. No screen holds the Website v3 or Zoho v3 read-back for the five 02:38 receipts. Owner: S1-Build. Nothing was probed.
+
+**Coverage, same scope as before (all countries, 61 providers, International courses, 2027), at 04:12:42.**
+- Figures: courses 13,343; priority fields 4,964; all seven 2,724; one short 2,612; link 77.5%, fees 51.0%, intakes 49.5%. **Unchanged since 03:12. No decrease.**
+- All courses (snapshot 03:52): official page 24,072, tuition 12,067 and intakes 14,648, all unchanged. The Canberra +5 is retained.
+- **Last fully closed hour (03:00 to 04:00): 0 admitted from 538 checks.** The hour before admitted 5. Passed proof without a write over 24 hours: 1,282 (was 1,259).
+- Over 24 hours: 467 admitted from 41,702 checks (link 283, fees 111, intakes 54, English 19).
+
+**Admission diagnostics (04:12), changes since 03:12.**
+
+| Class (field) | 03:12 | 04:12 | Oldest | Owner |
+|---|---:|---:|---|---|
+| Queued proofs with no course yet | 1,125 | 1,169 | n/a | S1-Build |
+| Already filled (intakes) | 1,436 | 1,812 | 9 h | none |
+| **No row offered (intakes)** | 844 | **896** | 3 days | S1-Build |
+| **Target year unproved (intakes)** | 184 | **462** | 2 days | UniFinder |
+| Calendar required (intakes) | 424 | 442 | 3 days | UniFinder |
+| Binding missing (intakes) | 379 | 409 | 8 h | UniFinder |
+| International view unproved (intakes) | 343 | 343 | 2 days | UniFinder |
+| Bulk: equivalence not clean (fees) | 660 | 690 | 7 h | UniFinder |
+| Bulk: equivalence not clean (English) | 5,056 | 5,066 | 44 h | UniFinder |
+
+- **New class: `SUPERSEDE_ROLLED_BACK`, intakes, 1, oldest 29 minutes (about 03:43), owner S1-Build.** Retry rule: engine review, then the next writer pass. One writer pass replacing a held intake value rolled back. All-courses intakes stayed at 14,648 in the 03:52 snapshot, and no decrease shows at the 61-provider scope. So this is **not a confirmed loss**, but it is a writer-stage failure to watch.
+- **Target year unproved (intakes) jumped by 278.** The attempts list at 04:11 shows a re-check wave on a handful of course codes. Each was held on target year or already filled. This is **no eligible input** (configuration), not an engine stall.
+- Unchanged: `PROOF_NOT_READY_AFTER_RETRIES` 220 (S1-Build); READY fees 42 (S1-Build); the Layer 4-held fee items are being re-checked again (no new ask).
+- Scheduler failures (independent log, 24 h): `rollup-scheduler` 158, `rollup-scheduler-b` 3. The dispatcher card shows 161 failed of 3,912.
+
+**Leading unresolved engine class: intakes "no row offered", 896 (+52).** Unchanged path: eligible proof passed → offer **fails** → no writer receipt → no retained gain (intakes 14,648, 0) → consumer check not reached. This is a stage fault, not "no eligible input". Proof-to-commit: no time can be measured (n = 0); there were no receipts in the closed hour, and commit time is not recorded.
+
+**Service health (04:05 to 04:12).**
+- The timeout banner is still on Coverage, Queues & yield and Scheduled jobs (seventh check). Its ref is now `PWGB6M` (was `N5ZNUE`). Queues & yield still returns HTTP 500 and its Pipeline yield table is empty.
+- `validator-batch`: 96 failures in 24 hours, last run out of time.
+- `platform-health-consolidated`: 56 failed, 118 deferred, 51 unmeasured.
+- Job states: Degraded 4, Held 148, Idle 1, Active 109, Retired 133. Automations: 21 running, 12,554 runs in 24 hours, 4 failed (Platform upkeep 2, Reports 2).
+- Pipeline maintenance: still DRAINING, with 1 running cron job and 1 active query. `catalogue.*` locks are now **0** (was 1). 12 jobs are back on.
+- Unchanged: `mapping-build-daily` and `university-evidence-steps` are stalled; "Course list pages" is stuck since 3 Dec; tasks are 10 running and 400 queued, with 410 not moving; health "Something is broken", 14 blockers, 2,044 Layer 4 items waiting; "Why values are missing" still stops at 3 Dec.
+- Queue age, retries and stalled claims outside the diagnostics fold remain **unknown**.
+
+**CI and live build (Pilot).** Main is still at `d9a35920ff` (s1947). There has been no Deploy on merge, Deployed UAT or Security gates run since 22:34, and no failed run. No Pilot PR is open.
+
+**Escalation check:** no confirmed loss (no decrease at any scope), no wrong receipt seen and no consumer regression known. The one rolled-back supersede is a watch item. The Firecrawl "Other" overrun (950 of 200, rate doubling) is a worsening control failure. It is not a spend breach (US$0 AI; 950 of 40,000 total units). A heads-up has gone to the Platform Admin.
+
+**Owners and actions:**
+- **S1-Build:**
+  - the Firecrawl "Other" consumer, and the pause proposal above (it needs a named authority);
+  - `SUPERSEDE_ROLLED_BACK` (1): engine review before the next writer pass;
+  - the Work queues panel frozen at 3 Dec, which also drives the stale reader alert;
+  - Website v3 and Zoho v3 read-back for the five Canberra receipts;
+  - timeout `PWGB6M` and the Queues & yield 500;
+  - no row offered 896 and `PROOF_NOT_READY_AFTER_RETRIES` 220;
+  - READY fees 42, and `validator-batch`.
+- **UniFinder via COORD-S1:**
+  - target year unproved: intakes 462 (+278) and fees 61;
+  - calendar required 442;
+  - binding missing 409;
+  - international view unproved 343;
+  - bulk fee equivalence 690 and English equivalence 5,066.
+
+  They stay unclaimed while no UniFinder lane is active.
+- **Next check:** 05:10 AEDT.
