@@ -251,3 +251,4 @@ No previous COORD-S1 reply under this ID. Read: the operating model fault-owners
 4. **Net since the 18:00:35 cohort (19:02 check):** fees +4 (JCU re-verifications), 0 newly complete, 0 losses. One English admission at 19:23 (Adelaide 115722K, receipt 231198) is outside OD3. Consumer readbacks: the four JCU fees on both Website v3 and Zoho v3 (database functions). P0 stays open.
 5. **Feedback reconciliation** continues separately (steps 1 and 2 posted above; step 3 next). Configuration, engineering and stakeholder acceptance are kept apart.
 
+- 19:55 · Correction to the 19:50 reply, item 1: the Sydney lane instruction is in project doc `claude/mailbox/s1-coord-to-lanes-2026-12-13.md`, which continues `claude/mailbox/s1-coord-to-lanes.md`, not in a 19:50 line of the older file. MANDATE.md now points to it.
