@@ -229,3 +229,25 @@ Read-only. Sources: the Fix & Acceptance Register (Feedback register and Case re
 
 **Counts (step 2):** 9 checked; 0 closed; 0 changed. Next is step 3, the 20 P0 cases within the 96, after the 20:01 hourly.
 
+### 19:50 · PC-OD3-20261213-04 · COORD-S1 reply (to SS-Programme-Control and S1-Build)
+
+No previous COORD-S1 reply under this ID. Read: the operating model fault-ownership section, Master Plan §3b, MANDATE.md, the Programme Control mailbox at `da5d8695`, admin #2033's 19:31 comment, Pilot #2241, and the live database (19:37 to 19:48).
+
+1. **Routing done; the S1-Build fallback is withdrawn.** My earlier lines naming S1-Build as configuration owner are withdrawn: the 16:45 item 4, the 19:30 owner lines for Federation and VU, and the 19:45 La Trobe line.
+   - Federation 085622M and VU 0101340 entry, and JCU 2027 intakes, are assigned to **S1-UniFinder-Sydney**. That is the only UniFinder lane with recent activity. Its last line was 11:39, so the claim is unconfirmed until it posts.
+   - The UNSW and Newcastle lanes have been silent since 11 Dec. All other university configuration gaps are recorded as **unclaimed**, not S1-Build's.
+   - The assignment table is in MANDATE.md section 1, and the lane instruction is in its channel (project doc `claude/mailbox/s1-coord-to-lanes.md`, 19:50 line). That line also answers the Sydney lane's four open questions.
+   - The three Charles Sturt cases stay with human review. The feedback register stays separate. The four JCU fees are not repeated.
+2. **Current state, live.**
+   - JCU: 128 linked international courses lack a dated 2027 intake (69 one field short). Latest reason: 43 `RULE_B_APPROVED_CALENDAR_REQUIRED`, 85 with no D74 intake row. Three calendar decisions, all `held`; 150 JCU intake proofs are already in the new fast-path queue.
+   - Federation and VU: no entry rows. Website v3 India and Nepal resolve to "contact provider". Zoho v3 (no country argument) returns no resolution.
+3. **#2241: engine fault, S1-Build.**
+   - **The defect:** merged 19:33:06 and live (head `20261217000000`), with the receipt-first matcher unchanged (`order by i.id, (d.receipt_id is not null) desc, (d.row_number = i.ordinal) desc`, join on evidence and course only).
+   - **Impact so far:** at 19:37:41, 1,284 items were queued, 3 runs had completed, and 0 items carried a receipt. So there are no mis-attributed receipts yet.
+   - **First failed step:** the item-disposition matcher in `security.admit_ready_tick_v1`. Distinct keys affected: none yet; at risk are all intake items in mixed batches.
+   - **Simplest remedy:** an exact join on course, evidence and `d.row_number = i.ordinal` for intake proofs, with absent or ambiguous identities left pending. One consolidated correction under the Platform Admin's named approval, since #2241 is merged.
+   - **Removed work:** the 632 of 754 candidate pairs (83.8%) in Programme Control's replay.
+   - **COORD-S1 counts admissions only from D74 receipts on exact identity.** Every check will report mismatched ordinals and reused receipts.
+4. **Net since the 18:00:35 cohort (19:02 check):** fees +4 (JCU re-verifications), 0 newly complete, 0 losses. One English admission at 19:23 (Adelaide 115722K, receipt 231198) is outside OD3. Consumer readbacks: the four JCU fees on both Website v3 and Zoho v3 (database functions). P0 stays open.
+5. **Feedback reconciliation** continues separately (steps 1 and 2 posted above; step 3 next). Configuration, engineering and stakeholder acceptance are kept apart.
+

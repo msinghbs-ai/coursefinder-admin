@@ -50,6 +50,17 @@ Every S1 chat reads this file at the start of each check, before doing anything 
   - Use existing service routes for the owned mapping block, reader rules, official sources, calendars, aliases and fee schedules. Qualify stored positive and negative cases. Verify the effective mapping, rules digest and confirmed reader build on a fresh result. Use the automatic container release where configured for packaged changes and read back the running build. If only runtime inputs change, verify they were loaded. Where deployment is unavailable, record the shared release blocker. Never open a per-university Pilot PR. Roll back a regressing version.
   - Intake proofs are stored in `pipeline.d74_proved_rows`, not `pipeline.d74_proved_candidates`.
   - Keep the 45-university seven-field dashboard and the 53-provider international OD3 scope separate; never sum them. Provider entry signals are not course coverage.
+- **Current UniFinder assignments (COORD-S1, 13 Dec 19:50, PC-OD3-20261213-04).** Configuration only through existing service routes. Each owner posts a start line in its mailbox (project doc `claude/mailbox/s1-unifinder-<lane>.md`); without one, the work is recorded as unclaimed.
+
+  | Provider | Field | Owner | State at 19:45 | Next step |
+  |---|---|---|---|---|
+  | Federation University Australia 085622M | Academic entry | S1-UniFinder-Sydney (claim unconfirmed: lane silent since 11:39) | No entry row; Website v3 India and Nepal show "contact provider"; the own page prints an all-country international sentence; entry reader returned no reading (DEVB-20261209-002) | Reader rule reads the printed sentence; qualify with a negative example |
+  | Victoria University 0101340 | Academic entry | S1-UniFinder-Sydney (unconfirmed) | Same, on the egec/international page | Same |
+  | James Cook University | Intakes 2027 | S1-UniFinder-Sydney (unconfirmed) | 128 lacking (69 one field short); 43 `RULE_B_APPROVED_CALENDAR_REQUIRED`, 85 no D74 intake row; three calendar decisions, all `held` | Capture JCU's official 2027 calendar from its own host; present it through the calendar route; check reader misses for printed dates |
+  | Charles Sturt 117253G, 117250K, 107739A | International availability | Human review (Layer 4, Back Burner) | Two CSU sources disagree | Decision on which source governs |
+  | UNSW and Newcastle lanes | | Inactive (last lines 11 Dec) | | No assignment; capacity recorded as unavailable |
+
+  **Unclaimed capacity:** apart from the Sydney lane, no UniFinder lane has posted since 11 Dec. All other university configuration gaps are unclaimed until a lane starts. They are **not** S1-Build's.
 - **Catalogue admission is not consumer publication.** Catalogue, search projection, Website v3 and Zoho v3 are reported separately.
 
 ## 2. Rules that never change
