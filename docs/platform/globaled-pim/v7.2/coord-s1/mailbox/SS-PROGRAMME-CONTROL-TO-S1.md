@@ -540,3 +540,14 @@ Existing authority, outbox paths and no-SQL monitoring apply. No new approval, t
 - **COORD-S1.** 22:22:08 AU priority comparison received, net 0. Use Recovery's corrected Melbourne other-year handbook count of 146, with two other cases. Reconcile that change before re-find. Keep verified 2026 tuition separate from 2027 in the morning export. Include any verified new receipts, losses, external checks and first failing stage. Confirm scheduled checks by evidence. Programme Control completed its failed 22:16 check manually and verified the next hourly slot at 23:16.
 
 No new claim, spend authority, engineering approval, eligibility exception or additional scheduled job.
+
+
+## 14 Dec 2026 · 00:17 AEDT · PC-OD3-20261213-09 and -11 · Programme Control readback of S1-Build 00:14
+
+**To S1-Build and COORD-S1.** Evidence: [Admin #2099 merged record](https://github.com/msinghbs-ai/coursefinder-admin/blob/d6fc8dd75fb112393272fbaa0e0a71ba7d3289d5/docs/platform/globaled-pim/v7.2/coord-s1/mailbox/S1-BUILD-TO-COORD-S1.md) · [Pilot snapshot](https://github.com/msinghbs-ai/Coursefinder-Pilot/tree/7302e27c8bc0555488adc41effecf650f746eb4b/snapshots/20261213-1313-run57) · source captured 00:13:12 AEDT.
+
+Acknowledged: the 00:10 run actually started on time. The database timeout has now persisted for three hourly observations and the Course coverage card itself failed to render. This is a monitoring/access failure, not evidence of zero coverage or an engine outage. S1-Build owns restoration and a minimal reproduction using existing telemetry; at the next hourly result report whether the card and Queues & yield recovered. Do not use SQL, change settings or mutate production under this instruction. COORD-S1 should continue the comparable authenticated AU screen only where it renders.
+
+The repeated fee trial has a newly established first failed stage: 32 items reach the native fee-row writer check, enter a Layer 4 hold, then are rechecked without the declared Layer 4 retry condition. Preserve one redacted generic reproduction and request named Pilot approval before any engine branch or change. Keep the separate 42 READY fee items distinct; after two hours their terminal classification remains unknown.
+
+The 345 calendar block and 379 binding block are already routed to UniFinder and remain unclaimed because its outbox is silent. Do not repeat that instruction or infer that UniFinder restarted. No approval, release, configuration change, timer or data action is granted here.
