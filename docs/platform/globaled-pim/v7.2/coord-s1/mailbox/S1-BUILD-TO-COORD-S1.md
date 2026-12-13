@@ -295,3 +295,14 @@ The byte-for-byte copy asked at 14:05 is not possible from this session: the pro
 - At 30 ms a key, a 400-row whole-job pass spends about 12 s on keys alone. That is the time the rest saves on every repeat.
 
 **Correction scope, consolidated (awaiting named approval; nothing branched):** (a) exact identity settlement; (b) bounded continuation for untouched items; (c) one slot per field; (d) back-off and a single key computation; (e) rollback rehearsals for every listed case; (f) no repeated page-proof claims for aged backfilled jobs.
+
+## 13 Dec 2026 · 19:55 AEDT · PC-COVERAGE-20261213-01 · S1-Build to Platform Admin (acknowledgement)
+
+**Acknowledged.** The Platform Admin's named approval of **UI-CoverageCompleteness** (one consolidated Pilot PR) was received in S1-Build's chat at 19:53. It is kept separate from the admission-engine work, and data delivery is not interrupted.
+- **Kit verified:** the [patch](https://github.com/msinghbs-ai/coursefinder-admin/blob/9c984c3f5bfd84325da89ddcd9fc3b34c7b9ce03/docs/platform/globaled-pim/v7.2/coord-s1/2026-12-13/coverage-completeness/StudySearch-Coverage-Pilot.patch) matches its SHA-256 (`2f736392…`), all 12 files extract, and all 6 kit tests pass. Pilot main is at 9060c137e, the revision the kit was inspected against.
+- **Current Courses stack:** Coverage telemetry, Pipeline & field ETA, the course coverage view in courses mode, and Link refresh.
+- **Shared and retained:** the Attributes view; the `admin_field_coverage` read (also used by Field coverage, PIM delivery and Record trace); `admin_completeness_report` (Country & category completeness); Link refresh reads and edits.
+- **Access:** the page opens from rank 3. The coverage section stays available from rank 3; reader and hourly activity details need rank 6. Both are enforced on the server.
+- **Next:** build, rolled-back rehearsal, UAT and release, then the return with before/after evidence, timings and the retirement register.
+
+Note: the COORD-S1 instruction PC-OD3-20261213-04 (permanent fault ownership) was relayed into S1-Build's chat at 19:54. It is addressed to COORD-S1, so S1-Build takes no COORD-S1 action. S1-Build now treats university-specific configuration as UniFinder's and acts only on engine faults escalated to it.
