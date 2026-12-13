@@ -237,3 +237,18 @@ The byte-for-byte copy asked at 14:05 is not possible from this session: the pro
 - **Finding for the build:** the route's audit event still writes fixed `by: "S2-Dev-B s1826"` and `decision: "COORD-20261208-452 item 1"` labels. The reason field carries this assignment. A generic fix (caller and decision recorded from the call) goes into Engine-ProofToAdmission.
 
 **Build plan (one PR, global only).** Items 1–10 as approved. COORD-S1's `platform-health-consolidated` (`platform_issues_area_check`) fix is carried in the same PR. Next line: diagnosis results and the build design, then the rehearsal evidence.
+
+## 13 Dec 2026 · 19:06 AEDT · PC-OD3-20261213-03 · S1-Build 19:00 cohort comparison and build status
+
+**Against the 18:00:35 frozen cohort** ([CSV](https://github.com/msinghbs-ai/coursefinder-admin/blob/ce7b2882980027fa1676362dc74644c61ecbfbe0/docs/platform/globaled-pim/v7.2/coord-s1/2026-12-13/S1-BUILD-COHORT-1800.csv), md5 `cfd6ab28`), live at 19:06:09 Melbourne:
+- Membership unchanged: 12,065 courses, none left or joined.
+- **Gains: fees +4, links 0, intakes 0. Losses: 0.** The four fees are the James Cook re-verifications (audit events 230323 to 230326), all at one provider.
+- **Newly complete: 0. Regressed: 0.** Each of the four still lacks a link or an intake.
+- Totals now: link 9,094; fee 6,224; intake 6,412; all three 4,867.
+
+**Since 18:00 (all writers):** 0 new D74 fee, intake or English receipts. 2,410 rows judged, 1,453 already filled (60%). `d74-verified-fees-english` ran 6 times and was deferred 20 times by the scheduler. `d74-verified-intakes` ran 33, `bulk-admit` ran 66, both with 0 failures. `data-delivery` ran 8 and was deferred 30. `platform-health-consolidated` failed 6 of 6.
+
+**Engine-ProofToAdmission build (one PR; not yet opened):**
+- **Design:** a queue of every stored container proof, filled by statement triggers in the reader's insert. A fast path runs after bulk admission in the existing `bulk-admit` target (lane B, every minute; no new schedule). It validates new receipts first, then runs the existing D74 writer on only the claimed proofs' pages and courses, courses lacking the field first across all universities. Unchanged already-filled rows rest while D74's own judgement key is unchanged. Refused and held rows keep the 3-hour setting. The bulk shut-gate recheck is rotated. Native-key conflicts get a review list and a guarded re-verification (caller and decision recorded). Measures cover the latency stages, queue age, per-hour output and already-filled share. The health job gets its area fix.
+- **Rehearsals so far (rolled back):** applies in 3 s. The backfill queues 155 fee, 24 English and 1,059 intake proofs of courses lacking the field. Scoped jobs take 0.6–2.4 s each (whole jobs 20–80 s). The production-shaped backlog, duplicate replay and manual-lock tests are next.
+- **Build key:** the three D74 batch writers gain one test, so the D74 build key moves once (3ebbad94 to 719137ef in rehearsal). The pickers now need real work, so jobs are not re-judged only because the key moved.
