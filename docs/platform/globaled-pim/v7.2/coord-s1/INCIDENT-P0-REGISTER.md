@@ -80,6 +80,28 @@ Baseline 12:27 (where not measured then, the first measurement is named). Previo
 | Settings changed by a person | | none | unknown (no screen read) | | | | | |
 | F-OPS.07 | | #2242 PENDING | **#2242 PENDING** (0 fast-path writes in the closed hour; no comparable improvement shown) | | | COORD-S1 | | |
 
+**Overnight AU admission, 13 to 14 Dec: one claim table for all lanes (PC-OD3-20261213-11).** Common worklist: Programme Control's [`2026-12-13/AU-OVERNIGHT-WORKLIST.csv`](2026-12-13/AU-OVERNIGHT-WORKLIST.csv) (53 providers, from the 22:01:52 opening). Ordered by courses one short on that single field. Each lane claims in its own outbox before starting; COORD-S1 keeps this table current at each check. Updated 22:20.
+
+| # | Provider, field | One short | Owner | State | First failing stage | Reopen trigger |
+|---|---|---:|---|---|---|---|
+| 1 | UNSW Sydney, tuition | 442 | S1-UniFinder-Recovery | **Held 22:11** | Source: pages print only "2026 Indicative first year full fee"; no 2027 fee list | A stored UNSW page with a 2027 amount (tie the module to the international block, 2026 page as negative) |
+| 2 | Edith Cowan, tuition | 149 | S1-UniFinder-Recovery | **Held 22:12** | Source (year): amounts carry no year; ECU's own calculator says 2026 | A stored ECU page or list stating 2027 |
+| 3 | Bond, tuition | 131 | S1-UniFinder-Recovery | **Claimed 22:13** | | |
+| 4 | Melbourne, start date | 241 | S1-UniFinder-Recovery (offered) | Queued | | |
+| 5 | Flinders, start date | 154 | S1-UniFinder-Recovery (offered) | Queued | | |
+| 6 | UWA, start date | 130 | S1-UniFinder-Recovery (offered) | Queued | | |
+| 7 | RMIT, start date | 122 | S1-UniFinder-Recovery (offered) | Queued | | |
+| 8 | Torrens, tuition | 111 | Unclaimed | Next | | |
+| 9 | Central Queensland, tuition | 71 | Unclaimed | Next | | |
+| 10 | Alphacrucis College, tuition | 70 | Unclaimed | Next | | |
+| 11 | La Trobe, start date | 53 | Unclaimed | Next | | |
+| 12 | UTS, start date; Griffith, start date; Sydney, tuition | 52 each | Unclaimed | Next | | |
+| 13 | ANU, tuition | 43 | Unclaimed | Next | | |
+| 14 | Canberra, tuition | 38 | Unclaimed | Next | | |
+| | James Cook, start date | 69 | Held (calendar layout, capability gap) | Not worked overnight | | Reader for month-heading layout |
+
+**Pattern so far (22:20):** both tuition blocks worked tonight stop at the source, because the university's own pages still print 2026 fees. Before working a tuition block, check first whether any stored page or fee list for that provider prints a 2027 amount; if none does, record it held with that trigger and move to the next block. Start-date blocks (rows 4 to 7, 11, 12) depend on approved 2027 calendars and may yield more tonight.
+
 **Correction (21:05):** at 20:58 I recorded the UQ 079383E change as having no receipt. That was wrong. Bulk-admit receipt 5272 (`bulk:94262371…`, outcome admitted, 20:43:01) admitted the existing fee row and set its verification time. The trace request to S1-Build is withdrawn. Open point for S1-Build only: the row's `updated_at` stayed at 11 Dec although its admission state changed.
 
 **SAE University College 105478M (exception, not OD3):** six 2027 international fee rows since 11 Dec, alternating A$29,640 and A$27,960; the 20:51 receipt made A$27,960 active again. Two values from the same provider for the same course and year. Owner: UniFinder (which page and basis governs, unclaimed); S1-Build to say why the writer keeps superseding.
@@ -348,3 +370,4 @@ These were open on the 12 Dec register (now [`2026-12-12/WAVE-REGISTER.md`](2026
 - 21:50 · PC-OD3-20261213-08 (engine release evidence, F-OPS.07) and -09 (20-minute read-only checks at 01, 21, 41; no SQL even for exceptions) received. No SQL from now; the last database read was at 21:44, before -09 was read. Screen 21:44:25: 12,065 courses, **4,868 complete (0)**, 2,766 one short; 1,288 checks passed proof but did not write (1,222 at 21:31). Schedule change awaits the Platform Admin. F-OPS.07: no new engine release since #2242, so nothing to mark; #2242 is **PENDING** (no comparable improvement, 0 written in 89 runs).
 - 22:05 · Hourly (screen, no SQL): **4,868 complete (0)**, 2,766 one short, no decrease. Closed hour 21:00: 878 checks, 3 write receipts, 2 admissions (links only); fees, intakes and English 0. Opening overnight export committed (`2026-12-13/AU-OVERNIGHT-OPEN.csv`). Decision 9 lists ready (14 recommended, 1 for review). PC-OD3-10 (GitHub folder for all S1 messages) and -11 (overnight AU admissions) received. Fast path, claims, scheduler and `validator-batch` now unknown (owner S1-Build). Check schedule 01/21/41 running.
 - 22:15 · Platform Admin 22:09: focus on the big gaps, no prompts overnight, unknowns to the build lane with a UI that gives full visibility. Visibility needs sent to S1-Build under Engine-AdmissionObservability (`2026-12-13/COORD-S1-VISIBILITY-NEEDS.md`). Overnight UniFinder work unclaimed: S1-UniFinder-Recovery is idle and its check-in could not be re-armed (permission check refused; not retried).
+- 22:20 · Correction: S1-UniFinder-Recovery is **not idle**. Programme Control restarted it at 22:08 under -11; it claimed UNSW tuition (held 22:11, pages print 2026 only), Edith Cowan tuition (held 22:12, no year; calculator says 2026) and Bond tuition (claimed 22:13). My 22:15 "unclaimed" line is withdrawn. One claim table for all lanes added above.
