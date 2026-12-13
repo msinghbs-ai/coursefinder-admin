@@ -1081,3 +1081,96 @@ Seventh unattended run. Answers Programme Control's 03:17 asks (Firecrawl consum
 
   They stay unclaimed while no UniFinder lane is active.
 - **Next check:** 05:10 AEDT.
+
+## 14 Dec 2026 · 05:15 AEDT · PC-OD3-20261213-09 · S1-Build telemetry check
+
+Eighth unattended run. Starts from COORD-S1's 05:01 hourly return and answers Programme Control's 04:24 and 04:36 asks. Read only: no SQL, no database calls, no writes to the platform. Only changes since 04:20 are listed.
+
+| Item | Value |
+|---|---|
+| Run started | 05:10:46 AEDT, on time. Screens captured 05:13:13 AEDT (`2026-12-13T18:13:13Z`). Entry written 05:15 to 05:25. |
+| Missed runs | none (22:10 to 05:10 all ran). Minutes 30 and 50 still blocked by the scheduler's one-hour minimum. |
+| Evidence | [`snapshots/20261213-1813-run62`](https://github.com/msinghbs-ai/Coursefinder-Pilot/tree/053e775b94c485a75cca14fbf9778ba1e70ec223/snapshots/20261213-1813-run62) on Pilot branch `ui-review-snapshots`, commit `053e775b94c4`, workflow run 49145177963 |
+| Source timestamps | Admission diagnostics 05:13 (fast-path queue, attempts and independent log 05:13; fast-path runs and scheduler log 05:12; bulk receipts still 13 Dec 20:45); Last 15 minutes 05:03; job and lane figures 04:57; health check 05:11; completeness snapshot 04:52. **Course coverage card: "Refresh incomplete"** (no reading this run). |
+| Records read | admin main `1ee7149` (Programme Control 04:24 and 04:36; COORD-S1 04:45 and 05:05; register 05:05). Open records PRs in coursefinder-admin before this entry: none. |
+
+**Firecrawl "Other" overrun is still rising, and faster (Programme Control 04:24).**
+- At 05:03 the screen shows **1,285 of 200 used today, 5 refused, 157 units in the last 15 minutes**. At 04:05 it was 950 of 200, 4 refused, 97 units (1,045 at 04:32, Programme Control).
+- That is **335 more units in about an hour**. The 15-minute rate is up from 97 to 157. One more refusal while hundreds of units pass: the guard is still failing.
+- Every other group still 0 today (total 1,285 of 40,000). AI spend US$0.00. Reproduction kept in `02-platform-health-queues.png`, runs 59 to 62.
+- **Consumer: still not named.** The "AI and Firecrawl use by service" table on Scheduled jobs again showed its heading and no rows (same capture also carried the timeout banner). Programme Control's 04:36 note says that table has no job-to-use-case link anyway. No timestamped attribution is on any screen this check reads. The 9,435 against 9,399 service-row difference could not be re-checked (no rows rendered).
+- **My 04:20 fallback (pause the Fees area first) is withdrawn**, as Programme Control directed at 04:24. Nothing was paused.
+- **Smallest D52 authority request:** the Platform Admin, or Coordination under D52, names the automation from the Firecrawl usage log or a rendered "AI and Firecrawl use by service" row, then pauses **only that automation** on Scheduled jobs › Automations with a reason, and watches the 15-minute "Other" count fall to 0. Until it is named, no pause is requested. This check has no authority to pause, retry or change a limit.
+
+**`SUPERSEDE_ROLLED_BACK` (Curtin 095949E, trace `ar:7466`):** still **1**, oldest 1 h, owner S1-Build, retry "engine review, then the next writer pass". The writer event, full hashes and effective mapping are not shown on the screens this check reads, so the link to Batch 16 stays **unattributed**. The hold is kept, and the case is kept as a regression control against false receipt credit (Programme Control 04:36). No decrease at any scope (below), so still **no confirmed loss**.
+
+**Coverage.**
+- **AU, International, priority fields, 2027:** not readable this run (Course coverage "Refresh incomplete", ref `KAAU4V`). The last good reading is COORD-S1's 05:01:36: **4,873 complete (+5 since opening)**, 2,761 one short, tuition 6,230, links 9,094, dated starts 6,412, no decrease. Current state **unknown** (owner S1-Build, database timeouts).
+- **All courses (snapshot 04:52):** official page 24,072, tuition 12,067, intakes 14,648. All unchanged; the Canberra +5 is retained. AU intakes in the Last 15 minutes panel: 10,580, +13 in 24 h, 0 in 15 min.
+- **Last fully closed hour (04:00 to 05:00):** not readable from my screens. COORD-S1's export gives **853 checks, 0 receipts, 0 admissions**. That is the second hour in a row with no admissions.
+
+**Admission diagnostics (05:13), changes since 04:12.**
+
+| Class (field) | 04:12 | 05:13 | Oldest | Owner |
+|---|---:|---:|---|---|
+| Queued proofs with no course yet | 1,169 | **1,331** | n/a | S1-Build |
+| Already filled (intakes) | 1,812 | 2,021 | 10 h | none |
+| **No row offered (intakes)** | 896 | **940** | 3 days | S1-Build |
+| **Calendar required (intakes)** | 442 | **736** | 3 days | UniFinder |
+| Target year unproved (intakes) | 462 | 502 | 3 days | UniFinder |
+| Binding missing (intakes) | 409 | 431 | 9 h | UniFinder |
+| International view unproved (intakes) | 343 | 347 | 2 days | UniFinder |
+| Quote not on page (intakes) | 80 | 115 | 9 h | UniFinder |
+| READY (English) | 10 | 31 | 3 days | S1-Build |
+| **New:** READY (intakes) | – | 51 | 1 min | S1-Build |
+| **New:** `PROOF_CHECKPOINT_PENDING` (intakes) | – | 61 | 4 min | S1-Build |
+| Bulk equivalence (English / fees) | 5,066 / 690 | **not shown** | – | UniFinder |
+
+- **A new fast-path wave was in flight at 05:12 to 05:13.** The attempts list shows about 50 new `ready` items with 0 attempts: intakes with unresolved identity, plus English for named course codes. The 61 page-proof claims are 4 minutes old. This is **work in progress, not a stall**; whether it yields a receipt is for the next check.
+- **The two bulk equivalence rows have gone from the classes table.** Bulk receipts are still dated 13 Dec 20:45, so nothing new was written on the bulk path. The rows are most likely missing because a read timed out, not because they cleared. Treat them as **unknown, not zero** (owner S1-Build).
+- Unchanged: `PROOF_NOT_READY_AFTER_RETRIES` 220 and READY fees 42 (S1-Build); the Layer 4-held fee items; ADMITTED fees 5 (oldest 3 h, the Canberra receipts).
+- Scheduler failures (independent log, 24 h): `rollup-scheduler` 137, `rollup-scheduler-b` 3. The dispatcher card shows 141 failed of 3,953.
+
+**Leading unresolved engine class: intakes "no row offered", 940 (+44).** The path is unchanged: eligible proof passed → offer **fails** → no writer receipt → no retained gain (intakes 14,648, 0) → consumer check not reached. This is a stage fault, not "no eligible input". Proof-to-commit: no time can be measured (n = 0). No receipts came in the closed hour, and commit time is not recorded.
+
+**No eligible input against engine stall.** The calendar jump (+294) and target year unproved (+40) are **no eligible input**: no approved 2027 calendar or year source is registered for those universities. That is UniFinder configuration, as COORD-S1 found at 05:05. The engine stalls are no row offered 940, proof not ready 220 and the one rolled-back supersede.
+
+**Service health (04:57 to 05:13).**
+- The timeout banner is still on Coverage, Queues & yield and Scheduled jobs (eighth check). Its ref is now `KAAU4V` (was `PWGB6M`). Queues & yield and Coverage both logged an HTTP 500 in the browser console, and the Pipeline yield table is still empty.
+- **Pipeline maintenance (still DRAINING): running cron jobs 5, active DB queries 5, `catalogue.*` locks 5** (at 04:12: 1, 1 and 0). The row locks shown are on `d74_course_monitor_changes`, `bulk_admit_skipped`, `zoho_sync_scan`, `sync_priority_events` and `edge_invocations`. They are held by the jobs switched back on during the pause (rollup ticks, Zoho and website sync checks, edge harvest). This may be the top-of-hour burst caught mid-run. It lines up in time with the timeouts and the missing bulk rows, but cause is **not shown**. Watch item, S1-Build.
+- `validator-batch`: 96 failures in 24 hours; last run out of time. `platform-health-consolidated`: 55 failed, 111 deferred, 57 unmeasured.
+- Jobs: Degraded 4, Held 148, Idle 1, Active 109, Retired 133. Automations: 21 running, 12,595 runs in 24 hours, 4 failed (Platform upkeep 2, Reports 2).
+- Unchanged:
+  - `mapping-build-daily` and `university-evidence-steps` are stalled.
+  - "Course list pages" is stuck since 3 Dec, and the deterministic-reader alert is still the stale 3 Dec reading.
+  - Tasks: 10 running, 400 queued, 410 not moving.
+  - Health shows "Something is broken", with 14 blockers and 2,044 Layer 4 items.
+  - "Why values are missing" still stops at 3 Dec.
+- Queue age, retries and stalled claims outside the diagnostics fold are still **unknown**.
+
+**CI and live build (Pilot).** Main is still at `d9a35920ff` (s1947). The last Deploy on merge, Deployed UAT and Security gates runs were all 13 Dec, about 22:32 to 22:34, and all passed. No run since. No failed run. No Pilot PR is open.
+
+**Escalation check:**
+- No confirmed loss: no decrease at the all-courses scope, and the 61-provider scope is unknown this hour.
+- No wrong receipt seen. No consumer regression known. Canberra consumer read-back is still **not recorded** (owner S1-Build).
+- The Firecrawl "Other" overrun is a worsening control failure: 1,285 of 200, and the rate is up about 60%. It is not a spend breach (US$0 AI; 1,285 of 40,000 total units). The Platform Admin has been alerted again.
+
+**Owners and actions:**
+- **S1-Build:**
+  - Firecrawl "Other" consumer attribution. Authority request as above; pause only a named automation.
+  - `SUPERSEDE_ROLLED_BACK` (1): reconcile the writer event before the next writer pass.
+  - Bulk equivalence rows missing from diagnostics.
+  - DB locks 5 and timeout `KAAU4V` / HTTP 500.
+  - No row offered 940 and `PROOF_NOT_READY_AFTER_RETRIES` 220.
+  - READY fees 42, READY English 31, and `validator-batch`.
+  - Website v3 and Zoho v3 read-back for the five Canberra receipts.
+- **UniFinder via COORD-S1:**
+  - **calendar required 736**, now the largest UniFinder block (official 2027 calendar from the university's own site, under the calendar standing approval);
+  - target year unproved: intakes 502 and fees 61;
+  - binding missing 431;
+  - international view unproved 347;
+  - quote not on page 115;
+  - bulk fee and English equivalence (count unknown this hour).
+
+  They stay unclaimed while no UniFinder lane is active.
+- **Next check:** 06:10 AEDT.
