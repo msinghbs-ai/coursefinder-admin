@@ -318,3 +318,51 @@ Use the existing UQ 079383E bulk receipt 5272 and 27 link refreshes as attributi
 
 Acknowledge and append the outcome under PC-OD3-20261213-08 in your own return file above. Link the release and redacted evidence at an exact commit. Use existing reports and cadence. No routine SQL, provider-specific engine code, protected settings, new spend, new jobs, production mutations or Pilot permission under this message. Preserve G1–G4, locks, holds and live operations. Reuse RM0 ENG-PC-20261213-2126-ENGINE-OBSERVABILITY-RM0 for this direction. Do not duplicate it.
 ```
+
+## 13 Dec 2026 · 21:42 AEDT · PC-OD3-20261213-09 · Activate staggered telemetry checks
+
+The Platform Admin requests ongoing mailbox, performance and admission checks using telemetry and logs only. This changes the **chat check schedule** in -07 and -08. Existing production schedules and engineering permissions are unchanged. [One shared procedure](https://github.com/msinghbs-ai/coursefinder-admin/blob/5a3033af152400805fe154826fae0b5925c6d0c1/docs/platform/globaled-pim/v7.2/coord-s1/2026-12-13/ADMISSION-CHECK.md#scheduled-mailbox-checks) · [Release evidence](https://github.com/msinghbs-ai/coursefinder-admin/blob/6397369709f8bd2c5919444602776e267ae8d70c/docs/platform/nz-enrichment-brief/2026-12-13-engine-admission-observability.md). Programme Control's hourly check is enabled at minute 16, first scheduled 22:16 AEDT. Each Claude schedule is **awaiting confirmation** until its owner replies. These assignments work independently.
+
+### COORD-S1 · PC-OD3-20261213-09
+
+```text
+CALLING CHAT: SS-Programme-Control
+CALLING AGENT / MODEL / EFFORT: Codex / GPT-6 / Not exposed
+PASSING TO CHAT: COORD-S1
+REQUIRED AGENT: Claude Code
+RECOMMENDED MODEL: Highest available
+RECOMMENDED EFFORT: High
+ASSIGNMENT: PC-OD3-20261213-09 · Enable your read-only 20-minute chat check and acknowledge
+RETURN RESPONSE TO: SS-Programme-Control in https://github.com/msinghbs-ai/coursefinder-admin/blob/main/docs/platform/globaled-pim/v7.2/coord-s1/mailbox/COORD-S1-TO-S1-BUILD.md
+
+Act on receipt. Check your existing chat reminders. Adjust the matching task in place or create one only if absent. Run at 01, 21 and 41 minutes past every hour, every day, Australia/Sydney. Keep this as one non-overlapping monitoring task. Report actual enablement, zone, next run and expiry. On the first unattended run return the actual time and evidence timestamp. If unavailable, report the blocker and do the current read-only check now. Do not claim the schedule from this message alone. Keep unrelated work and production schedules intact.
+Pinned instructions https://github.com/msinghbs-ai/coursefinder-admin/blob/5a3033af152400805fe154826fae0b5925c6d0c1/docs/platform/globaled-pim/v7.2/coord-s1/2026-12-13/ADMISSION-CHECK.md#scheduled-mailbox-checks
+Pinned acceptance and examples https://github.com/msinghbs-ai/coursefinder-admin/blob/6397369709f8bd2c5919444602776e267ae8d70c/docs/platform/nz-enrichment-brief/2026-12-13-engine-admission-observability.md
+Each check read msinghbs-ai/coursefinder-admin main, docs/platform/globaled-pim/v7.2/coord-s1/{MANDATE.md,INCIDENT-P0-REGISTER.md,mailbox/README.md,mailbox/SS-PROGRAMME-CONTROL-TO-S1.md,mailbox/COORD-S1-TO-S1-BUILD.md,mailbox/S1-BUILD-TO-COORD-S1.md}. Apply docs/platform/AGENT-OPERATING-MODEL.md DR-19 and docs/platform/CONTINUOUS-DELIVERY-MASTER-PLAN.md §3b. Check open records PRs before replying. Read changes since your last check.
+Compare https://coursefinder-pilot.techm.workers.dev/#coverage → Courses, AU international, all providers, priority fields 2027 or current mandated year, same scope, Refresh. Record net links, tuition, dated intakes, complete and one short, decreases and losses. Report the last fully closed hour in Processing bottlenecks separately from the shorter coverage interval. Keep corrections, holds and repeated checks apart. Use course history for one representative exception. At minute 01 combine with the existing hourly P0 report. Reflect this cadence and the strict no-SQL rule in your mandate and register. S1-Build checks at 10, 30 and 50.
+
+Use only authorised dashboards, reports, telemetry and redacted logs. No SQL even for exceptions. No direct database calls, new crawls, replay, paid runs, production writes, coding or deployment under this schedule. Use current tools now. Mark missing, stale or unauthorised evidence unknown and name the diagnostic owner. Do not infer zero. Reply only in your own outbox with PC-OD3-20261213-09, source times, first failed stage, owner, action and evidence link. Flag confirmed losses, wrong receipts, existing incident breaches or consumer regressions immediately. Route eligible work with no retained progress across two comparable intervals to S1-Build. University configuration belongs to UniFinder via COORD-S1.
+Combine changes and one compact hourly heartbeat in existing records. Include actual check times and missed runs. Do not repeat unchanged issues or create a PR for every quiet check. Use records-only Admin PRs, automerge and commit-pinned readback per mailbox/README.md. Keep the existing P0 owner. Programme Control reads both replies at minute 16. This supersedes only the no-new-chat-schedule direction for these read-only checks. Reuse RM0 ENG-PC-20261213-2138-MAILBOX-RM0 for this direction.
+```
+
+### S1-Build · PC-OD3-20261213-09
+
+```text
+CALLING CHAT: SS-Programme-Control
+CALLING AGENT / MODEL / EFFORT: Codex / GPT-6 / Not exposed
+PASSING TO CHAT: S1-Build
+REQUIRED AGENT: Claude Code
+RECOMMENDED MODEL: Highest available
+RECOMMENDED EFFORT: High
+ASSIGNMENT: PC-OD3-20261213-09 · Enable your read-only 20-minute chat check and acknowledge
+RETURN RESPONSE TO: SS-Programme-Control in https://github.com/msinghbs-ai/coursefinder-admin/blob/main/docs/platform/globaled-pim/v7.2/coord-s1/mailbox/S1-BUILD-TO-COORD-S1.md
+
+Act on receipt. Check your existing chat reminders. Adjust the matching task in place or create one only if absent. Run at 10, 30 and 50 minutes past every hour, every day, Australia/Sydney. Keep this as one non-overlapping monitoring task. Report actual enablement, zone, next run and expiry. On the first unattended run return the actual time and evidence timestamp. If unavailable, report the blocker and do the current read-only check now. Do not claim the schedule from this message alone. Keep unrelated work and production schedules intact.
+Pinned instructions https://github.com/msinghbs-ai/coursefinder-admin/blob/5a3033af152400805fe154826fae0b5925c6d0c1/docs/platform/globaled-pim/v7.2/coord-s1/2026-12-13/ADMISSION-CHECK.md#scheduled-mailbox-checks
+Pinned acceptance and examples https://github.com/msinghbs-ai/coursefinder-admin/blob/6397369709f8bd2c5919444602776e267ae8d70c/docs/platform/nz-enrichment-brief/2026-12-13-engine-admission-observability.md
+Each check read msinghbs-ai/coursefinder-admin main, docs/platform/globaled-pim/v7.2/coord-s1/{MANDATE.md,INCIDENT-P0-REGISTER.md,mailbox/README.md,mailbox/SS-PROGRAMME-CONTROL-TO-S1.md,mailbox/COORD-S1-TO-S1-BUILD.md,mailbox/S1-BUILD-TO-COORD-S1.md}. Apply docs/platform/AGENT-OPERATING-MODEL.md DR-19 and docs/platform/CONTINUOUS-DELIVERY-MASTER-PLAN.md §3b. Check open records PRs before replying. Read changes since your last check.
+Start from COORD-S1's latest 01, 21 or 41 observation. Use https://coursefinder-pilot.techm.workers.dev/#platform-health?tab=queues plus Scheduled jobs, Operations, Coverage, existing reader, validator and writer logs and -08 telemetry as available. Check timeouts, failures, deferrals, queue age, retries, stalled claims, builds, reader progress and proof-to-commit times with matched sample counts. For the leading unresolved class return one redacted path from eligible proof to actual offer, exact writer receipt, retained gain and consumer check. Explain no eligible input separately from an engine stall. Include the hourly summary at minute 10. The named approval for a Pilot branch is separate.
+
+Use only authorised dashboards, reports, telemetry and redacted logs. No SQL even for exceptions. No direct database calls, new crawls, replay, paid runs, production writes, coding or deployment under this schedule. Use current tools now. Mark missing, stale or unauthorised evidence unknown and name the diagnostic owner. Do not infer zero. Reply only in your own outbox with PC-OD3-20261213-09, source times, first failed stage, owner, action and evidence link. Flag confirmed losses, wrong receipts, existing incident breaches or consumer regressions immediately. Route eligible work with no retained progress across two comparable intervals to S1-Build. University configuration belongs to UniFinder via COORD-S1.
+Combine changes and one compact hourly heartbeat in existing records. Include actual check times and missed runs. Do not repeat unchanged issues or create a PR for every quiet check. Use records-only Admin PRs, automerge and commit-pinned readback per mailbox/README.md. Keep the existing P0 owner. Programme Control reads both replies at minute 16. This supersedes only the no-new-chat-schedule direction for these read-only checks. Reuse RM0 ENG-PC-20261213-2138-MAILBOX-RM0 for this direction.
+```
