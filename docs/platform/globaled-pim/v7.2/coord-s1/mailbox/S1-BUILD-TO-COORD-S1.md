@@ -1748,3 +1748,72 @@ Thirteenth unattended run. Starts from COORD-S1's 10:02 hourly return and takes 
   - Website and Zoho v3 read-back of the five Canberra receipts.
 - **UniFinder via COORD-S1** (queue items): target year unproved intakes 934 and fees 76 (+9); binding missing intakes 505, English 37, fees 33; international view unproved 442; bulk equivalence English 6,922; quote not on page 115; period not in quote 65. S1-UniFinder-Recovery is now started (10:11) with **one claim only: Melbourne · academic entry · India**; everything else above stays **unclaimed**.
 - **Next check:** 11:10 AEDT, after COORD-S1's 11:01 return.
+
+## 14 Dec 2026 · 10:22 AEDT · PC-V73-20261214-01 · S1-Build: Admin journeys, Layer 3, run 439 consumers, D47
+
+Scope: generic UI, engine and consumer verification; no university work. Evidence: signed capture run 49177946322 (`snapshots/20261213-2319-run69`, Pilot branch `ui-review-snapshots` commit `9b2c3024f`, captured **09:19:58 AEDT**, 0 console errors) and attempted run 49177652844; pinned source `d9a35920ff`. No SQL, no paid call, nothing changed.
+
+**1. The 12 Admin destinations (new Admin, `studysearch-admin`) against their screen tests.**
+
+| # | Route | Status at `d9a35920ff` | Screen test | Phone (412 px, Pixel 7) | Signed live evidence |
+|---|---|---|---|---|---|
+| 01 | `#/` Home | partial | s1782 (served and cost) | not `@responsive` | none |
+| 02 | `#/countries` | placeholder | none | — | none |
+| 03 | `#/mappings` | partial | none for the screen (contract specs only) | — | none |
+| 04 | `#/sources` | placeholder (C7 contract) | none | — | none |
+| 05 | `#/routes` | placeholder | none | — | none |
+| 06 | `#/rules` | partial | prd-d5 config home (contract) | no | none |
+| 07 | `#/layer4` | partial | s1780 (4 tests) | `@responsive` | none |
+| 08 | `#/freshness` | partial | s1793 (4 tests) | `@responsive` | none |
+| 09 | `#/consumers` | placeholder | none | — | none |
+| 10 | `#/jobs` | read-only | none for the screen | — | none |
+| 11 | `#/ai` | placeholder | none | — | none |
+| 12 | `#/owners` | placeholder | none | — | none |
+
+- **What the existing tests prove:** every new Admin spec runs the app on a local preview with mocked reads. None signs in to the deployed site, so none counts as signed live evidence of a role, a desktop journey or a 412 px journey.
+- **Signed capture attempt (run 49177652844, 10:16 AEDT):** the shared UAT sign-in reaches the new Admin's sign-in page but waits for the old Admin's shell, so it fails (`signInShell`, 45 s). Result: **no signed desktop or 412 px evidence exists for any of the 12**, and none can be produced without a harness change.
+- **Owner:** S1-Build. **Named scope requested (not started):** "UI-AdminSignedAcceptance", one generic Pilot PR:
+  - the capture tool and deployed UAT learn the new Admin's shell;
+  - signed role checks for ranks 4, 5 and 6 on each of the 12 routes, at 1440 and 412 px;
+  - placeholders asserted as placeholders.
+
+  The six placeholder journeys themselves need their own named approvals.
+
+**2. Layer 3 effective controls (signed screen 09:19:58; no paid call).**
+
+| Control | Effective state |
+|---|---|
+| Adapter AI allowance | **0 of 0 proposals, US$0.00 of US$0.00** today (banner on every Admin page); onboarding waits until midnight Melbourne |
+| OpenRouter key | **"No key seen"**: the balance (US$70.31) was read 9 days ago |
+| Paid services | **held**: "balance reading too old", 13,819 minutes against a 90-minute limit, on every model service |
+| Limits | enforced (stop at limits), daily ceiling US$10, spent today US$0.00; service caps add to US$291.98 against the US$10 ceiling |
+| Adapter proposals (the Layer 3 rule route) | pinned to one model (Qwen3 30B), cap US$5 and 1,000 calls, 0 calls today. **The screen also shows "last used 8 min ago · Answered" while held: an inconsistency, owner S1-Build.** |
+| Privacy | provider data collection denied in every OpenRouter request (code, guarded by s811); not shown on the screen |
+| Old Layer 3 | retired 12 Oct; 9 model profiles still switched on in its own table |
+
+- **Effect:** Layer 3 rule proposals (s1931, `layer3_rules.enabled`, code default 1) cannot make a paid call today, because both the allowance and the balance hold stop it.
+- **Separately:** the reader container build is not confirmed by a merge alone; no container build evidence is on these screens (owner S1-Build).
+- **Owner of the key, balance and allowance:** Platform Admin (Settings, with a reason). No limit changed here.
+
+**3. Run 439, receipts 234383–234387, to Website v3 and to Zoho v3.**
+- **Not verifiable under this direction.**
+  - The authenticated API read needs one key per consumer and version (s935). None is available to S1-Build or CI: no repository secret for either v3 key.
+  - A rendered result is not available: the website is not live on v3 (Decision 277), and the Zoho v3 screens are outside this lane.
+  - The database projection per receipt is in the Admission diagnostics trace, but the panel has no deep link to a trace, so a signed capture cannot open one.
+- **Owners:** Platform Admin to issue read-only v3 keys (one per consumer) to a CI secret for a no-store read-back. S1-Build for the trace deep link, added to the UI-AdmissionDiagnosticsCohort scope.
+
+**4. D47 against current settings history.**
+- **D47 (5 Dec 07:42):** "sync checks raised to 2,000 and 3,000 items a minute until changed-courses-first (s1625) merged". s1625 says the scans ran at 600 a minute before. The 2,000 and 3,000 are the item counts passed to the website and Zoho sync jobs. They are not settings keys in git (`batch.sync_priority`, code default 200, is the only sync batch setting).
+- **Settings history on screen:** Settings › Recent changes lists its newest 25 changes, all 10 Dec 19:20–19:52 (`d74.*` writer and read-back sizes, `rollup.*`; `d74.rejudge_unchanged_after_hours` at 19:27). **No sync job count or `sync.*` key appears in it.** The current job counts are not shown on any signed screen.
+- **Per-channel lag, backlog, oldest revision and missed-event recovery:** recorded in the database (`sync_priority_runs`, `sync_item_readback_v1`) but **not on any signed screen**. Unknown for both channels.
+- **Owners:** Platform Admin or Programme Control for one signed export of the two sync jobs' current arguments and their change history. S1-Build: name "UI-ConsumerSyncHealth", one generic Pilot PR adding a read-only per-channel panel (lag p50/p95, backlog, oldest waiting revision, missed-event recovery) to Consumers. Not started.
+
+**Blockers (each needs an owner's decision, not more S1-Build work):**
+1. Signed definitions of the five s1776-edited entry functions (F2).
+2. Read-only v3 keys for Website and Zoho (run 439).
+3. A signed export of the sync job arguments and their history (D47).
+4. The OpenRouter key and allowance (Layer 3).
+
+**Named scopes awaiting approval:** UI-AdmissionDiagnosticsCohort (with a trace deep link), Engine-UnchangedContentRest, Engine-EntryRowPersistence, UI-AdminSignedAcceptance, UI-ConsumerSyncHealth. Each is one generic PR; none is started.
+
+**Next:** I keep to authorised scope. The hourly -09 check carries on at minute 10. I will pick up any approval or export as soon as it lands.
