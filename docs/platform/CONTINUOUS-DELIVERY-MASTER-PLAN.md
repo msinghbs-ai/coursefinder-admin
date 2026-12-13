@@ -2128,3 +2128,4 @@ Read-back before release: 224 native official-link receipts in seven days, with 
 - 13 Dec 2026 14:32 AEDT, Engine lane: s1941 live and read back; first C23 receipts committed 14:24 (50 by 14:30, 49 passed); durability and overlap shown live.
 - 13 Dec 2026 16:58 AEDT, Engine lane: s1943 Engine-AdmitWhatIsMissing (PC-OD3-20261213-01/-02), migration 20261216233000, recorded before merge.
 - 13 Dec 2026 17:11 AEDT, Engine lane: s1943 live and read back (Pilot #2240, head 20261216233000, build key unchanged); C23 re-evaluation done (253 passed, 26 superseded, 14 failed); already-filled share of judged rows 15% since release.
+- 13 Dec 2026 19:22 AEDT, Engine lane: s1944 Engine-ProofToAdmission (PC-OD3-20261213-03), migration 20261217000000, recorded before merge.
