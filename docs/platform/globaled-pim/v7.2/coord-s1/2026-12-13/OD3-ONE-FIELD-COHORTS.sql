@@ -1,6 +1,10 @@
 -- COORD-S1 · OD3 one-field cohorts with readiness buckets (read-only). 53 providers (university + university_college), AU.
 -- Buckets (Platform Admin ranking, 13 Dec 12:21):
---  1 stored evidence ready: latest fields_v1 reading of the course's stored cycle page has the 2027 value
+--  1 stored evidence ready: latest fields_v1 reading of the course's stored cycle page has the 2027 value, AND that page prints exactly
+--    one CRICOS code equal to the course's own (pipeline.page_cricos_index.single_code), AND no ledger outcome yet. (Corrected 13 Dec 16:40,
+--    PC-OD3-20261213-02: an overlap with a sibling's or another course's page is not evidence for this course.)
+--  7 binding: the value was read from a page not proven to be this course's own (sibling-shared, other course, or not indexed). Not ready.
+--    Goes to course binding (the course's own page), never to admission.
 --  2 extracted, needs verification: ledger 'held' for a value check (year unproved or in conflict, level band, validator differs, AUD not in quote, range, international view unproved)
 --  3 official fee schedule (fees) / approved 2027 calendar (intakes) available, or ledger RULE_B_APPROVED_CALENDAR_REQUIRED
 --  6 evidenced absence: ledger outcome absent_on_page or no_page (and no schedule or calendar)
@@ -11,7 +15,7 @@ with prov as (
   from catalogue.providers p join ref.provider_types pt on pt.id = p.provider_type_id
   join ref.countries co on co.id = p.country_id
   where co.iso_alpha2 = 'AU' and pt.code in ('university', 'university_college') and p.lifecycle_status = 'active'),
-c as (select c.id, c.provider_id, c.open_to_international from catalogue.courses c join prov on prov.id = c.provider_id where c.lifecycle_status = 'active'),
+c as (select c.id, c.provider_id, c.open_to_international, upper(split_part(c.stable_key, ':', 4)) own_code from catalogue.courses c join prov on prov.id = c.provider_id where c.lifecycle_status = 'active'),
 f as materialized (
   select c.*,
     exists (select 1 from catalogue.course_links x where x.course_id = c.id and x.link_type = 'official_course' and x.status = 'active'
@@ -30,7 +34,9 @@ one as materialized (
 ev as materialized (
   select o.id course_id, s.evidence_id,
          (select r.output from pipeline.reader_job_results r where r.evidence_id = s.evidence_id and r.route = 'fields_v1'
-           order by r.recorded_at desc limit 1) out
+           order by r.recorded_at desc limit 1) out,
+         exists (select 1 from pipeline.page_cricos_index pi where pi.evidence_id = s.evidence_id
+                   and pi.single_code is not null and upper(pi.single_code) = o.own_code) own_page
   from one o left join pipeline.course_page_cycle_state s on s.course_id = o.id),
 led as materialized (
   select l.course_id, l.field, l.outcome,
@@ -50,13 +56,18 @@ cal as (select distinct provider_id from pipeline.calendar_qualify_decisions
 b as (
   select o.id, o.provider_id, prov.display_name, prov.ptype, o.missing,
     case
-      when o.missing = 'fees' and (ev.out -> 'fee' ->> 'year') = '2027' and (ev.out -> 'fee' ->> 'amount') is not null then 1
-      when o.missing = 'intakes' and exists (select 1 from jsonb_array_elements(coalesce(ev.out -> 'intakes', '[]')) i
-                                              where i ->> 'year' = '2027' and i ->> 'date' is not null) then 1
+      when led.outcome is null and ev.own_page and (
+             (o.missing = 'fees' and (ev.out -> 'fee' ->> 'year') = '2027' and (ev.out -> 'fee' ->> 'amount') is not null)
+          or (o.missing = 'intakes' and exists (select 1 from jsonb_array_elements(case when jsonb_typeof(ev.out -> 'intakes') = 'array' then ev.out -> 'intakes' else '[]'::jsonb end) i
+                                              where i ->> 'year' = '2027' and i ->> 'date' is not null))) then 1
       when led.rc = 'verify' then 2
       when o.missing = 'fees' and fsr.cricos is not null then 3
       when o.missing = 'intakes' and (cal.provider_id is not null or led.rc = 'calendar') then 3
       when led.outcome in ('absent_on_page', 'no_page') then 6
+      when not coalesce(ev.own_page, false) and (
+             (o.missing = 'fees' and (ev.out -> 'fee' ->> 'year') = '2027' and (ev.out -> 'fee' ->> 'amount') is not null)
+          or (o.missing = 'intakes' and exists (select 1 from jsonb_array_elements(case when jsonb_typeof(ev.out -> 'intakes') = 'array' then ev.out -> 'intakes' else '[]'::jsonb end) i
+                                              where i ->> 'year' = '2027' and i ->> 'date' is not null))) then 7
       when led.rc = 'capture' then 5
       when led.rc = 'config' then 4
       when o.missing in ('fees', 'intakes') and ev.evidence_id is not null then 4
@@ -70,6 +81,7 @@ b as (
 select display_name, ptype, missing, count(*) n,
        count(*) filter (where bucket = 1) b1_ready, count(*) filter (where bucket = 2) b2_verify,
        count(*) filter (where bucket = 3) b3_schedule_or_calendar, count(*) filter (where bucket = 4) b4_config,
-       count(*) filter (where bucket = 5) b5_acquire, count(*) filter (where bucket = 6) b6_absent
+       count(*) filter (where bucket = 5) b5_acquire, count(*) filter (where bucket = 6) b6_absent,
+       count(*) filter (where bucket = 7) b7_binding
 from b group by grouping sets ((display_name, ptype, missing), (missing), ())
 order by (display_name is null) desc, missing, count(*) filter (where bucket in (1, 2, 3)) desc, n desc
