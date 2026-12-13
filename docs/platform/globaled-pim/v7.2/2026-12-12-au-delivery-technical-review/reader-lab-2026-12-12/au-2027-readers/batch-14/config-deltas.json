@@ -1,0 +1,98 @@
+{
+  "batch": "14",
+  "target_edition": 2027,
+  "review_branch_baseline": "dfaf7fcf4951f74a67565637004e496af00726d0",
+  "pilot_contract": {
+    "commit": "d9a35920ff1466c3ad179665cfe750a2d089dce0",
+    "rule0_blob": "651165885680c13c0042b337d9e115d9319139df",
+    "fields_reader_build": "8932310b5ecc",
+    "deadline_proofs_v1_definition_md5": "ea57537db8fe483d3a68ca81e06dc4b8",
+    "deadline_batch_v1_definition_md5": "8473907cdcc65c032157f2702bdea986",
+    "english_proofs_v2_definition_md5": "ecc24b969e5624a35db68ccb46c98c9c",
+    "english_policy_observation_v1_definition_md5": "1de93fa061aef2401458e1870d987051",
+    "reader_rule_check_v1_definition_md5": "6307184be3e46da4a215ecf6ad2f9747",
+    "english_per_band_migration_blob": "cec2f2bf382c78b76ad341f785dbfe598f37a17a",
+    "english_observation_rules_migration_blob": "73f9c7d3ede4078f77f7a211fa2b873b37a159d5"
+  },
+  "live_deltas": [],
+  "review_deltas": [],
+  "ready_existing_reader_routes": [
+    {
+      "provider": {
+        "id": "551383f9-7732-4588-a843-dd2b97c13f6f",
+        "name": "University of Southern Queensland",
+        "registration": "00244B",
+        "registration_evidence_id": "abd3b6da-c538-48e8-aeda-f5cec7b44a23",
+        "registration_evidence_sha256": "abf00680d64ff3f634e53e5c0f043342be5a6027c825642feb45c3865c0948ef"
+      },
+      "field": "deadline",
+      "job_id": "359bcdf5-a49a-4172-bace-8c000a326cc6",
+      "reader_build": "8932310b5ecc",
+      "result_settings_sha256": "55cc8d7c1fb8647a43c2e4003e54608683628f587a3c829fc62fc2b2bfb10b5f",
+      "active_mapping": {
+        "version": 9,
+        "sha256": "93daa227c126d45f992ed8b19e86f999c388482f94eca4998386845d6687104a",
+        "qualified_reader_build": "11945757b9bd",
+        "qualified_settings_sha256": "9f54c1c2e646e70f0c594230151de83a475ba6eb2c40555924812a329c7f53ef"
+      },
+      "active_rules_sha256": "bd993d1627111fdf0e41d94564e37db941a6c261c491e2b9bb48f61ca0176f38",
+      "active_provider_rule": {
+        "id": 223,
+        "key": "intakes.year_sources",
+        "value": ["quote", "calendar_edition"]
+      },
+      "course": {
+        "id": "c7d3b6d8-cb64-4328-9092-6accd1a073f6",
+        "title": "Master of Professional Psychology",
+        "registration": "089812F",
+        "registration_evidence_id": "8385e939-769b-48f3-aa27-00427863b6f8",
+        "registration_evidence_sha256": "022074989379dd274c86ec396844c0220e603f15552e1f329f981ba2367bfe17",
+        "official_url": "https://www.unisq.edu.au/study/degrees-and-courses/master-of-professional-psychology?studentType=international"
+      },
+      "intake": {
+        "id": "a7c6afc5-2ddd-4607-8d2e-afd26ba87eda",
+        "year": 2027,
+        "label": "Block 1",
+        "start_date": "2027-01-18",
+        "application_deadline_before": null,
+        "evidence_id": "bcf345a0-99a3-4318-af30-7aecf19b9911",
+        "evidence_sha256": "fbce926b3a601260a62a6a51970005283c438352d31bf85e8fc4fbdf049530a6"
+      },
+      "deadline_proof": {
+        "date": "2026-09-14",
+        "quote": "Applications close Monday 14 September 2026",
+        "evidence_id": "f75abe45-471f-439a-8be2-0d57b6da86c7",
+        "evidence_sha256": "87531dab9c80d37c9255fd5bd55d312a57f50d8259abf012ef60b52c482a01dd",
+        "reason": "ROW_VERIFIED"
+      },
+      "guardrails": {
+        "manual_locks": 0,
+        "open_locked_updates": 0,
+        "open_layer4_items": 0,
+        "prior_deadline_receipt_batches": 0,
+        "active_course_deadlines": 0
+      },
+      "decision": "READY_EXISTING_READER_ROUTE",
+      "instruction": "Authorised integration lane may recheck and use the existing governed D74 deadline writer. This batch did not invoke it."
+    }
+  ],
+  "holds": [
+    {
+      "provider_id": "2c4f515c-c146-4e90-ba8a-294130aa1f40",
+      "provider": "Queensland University of Technology",
+      "field": "English",
+      "job_id": "5ada98a8-50f7-4ce4-ae99-6ecbb3f279cc",
+      "reader_build": "8932310b5ecc",
+      "pages": 73,
+      "proof_candidates": 71,
+      "proof_result": "IELTS_BLOCK_INCOMPLETE",
+      "active_mapping_version": 13,
+      "active_mapping_sha256": "7bed727877c12b0a60e68fa79df789df3745029ab0f64576b6881f62f4987648",
+      "active_rules_sha256": "b932ca5736c59ecfa622caaf7a4fec10890509e7d847fb9fc49ab0857fb626fb",
+      "decision": "HELD_ENGINE_COMPLETE_BLOCK_BOUNDARY",
+      "reason": "Stored official pages expose an overall value and only one component minimum. Provider configuration cannot safely manufacture the missing IELTS components or change fields_v1 extraction."
+    }
+  ],
+  "new_admissions": 0
+}
+
