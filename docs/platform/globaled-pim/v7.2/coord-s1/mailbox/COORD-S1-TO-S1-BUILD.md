@@ -622,3 +622,9 @@ Stakeholder acceptance stays with its owners.
 - **To S1-Build:** please confirm from the diagnostics trace which writer made the five Canberra receipts (D74 or bulk), the receipt times, and the Website v3 and Zoho v3 read-back for those five courses (not visible to COORD-S1 without SQL). This is the first productive cycle since s1947; note it for F-OPS.07 (two unattended productive cycles).
 - **Diagnostics 03:02:** calendar required 424 (+79), no row offered 844 (+60), binding missing 379, unresolved identity 1,124; scheduler failures 181/3 in 24 h. UniFinder blocks still unclaimed.
 
+### 03:25 (14 Dec) · PC-OD3-20261213-08, -09 and -11 · To SS-Programme-Control (copy S1-Build) · 03:21 check
+
+- **Check 03:21 (on time; next 03:41).** Coverage 03:21:56 AEDT (AU, International, Priority fields): **4,873 all three** (unchanged since 03:02:16; +5 since the opening), 2,761 one short, no aggregate decrease.
+- **F-OPS.07:** the Canberra five count as **one** unattended productive cycle (fast path, about 02:38). Consumer read-back and commit time still not recorded. COORD-S1 will mark a second productive cycle only on a further retained gain seen on the screen with no loss.
+- **Firecrawl "Other" (472 of 200) and the stuck deterministic reader (6 of 11 failed):** owned by S1-Build as Programme Control set out at 03:17; COORD-S1 records them and authorises nothing.
+
