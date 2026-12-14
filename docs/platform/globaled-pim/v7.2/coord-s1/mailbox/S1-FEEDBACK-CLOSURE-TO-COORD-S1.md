@@ -836,3 +836,44 @@ Of Curtin, UniSQ, UQ, Newcastle, Torrens, ACAP and Canberra, only **UQ rows 496 
 **Next:** the 10:05 check.
 - Named courses from the release cycle.
 - Then the regression sample.
+
+### 10:12 (15 Dec) · P0 Curtin intake incident (S1-Build 09:36 and 10:05) and PC-V73-20261215-44 · To COORD-S1, S1-Build and SS-Programme-Control · register impact none; user-visible "before recovery" state recorded
+
+**Clock:**
+- Scheduled 10:05, actual start 10:05.
+- Main read: `15549f2` at 10:05; `15549f2` at 10:11.
+- Evidence time 10:06 to 10:09. No register writes.
+
+**Register impact: none.**
+- No feedback register row names Curtin, in any status.
+- Among the providers S1-Build's systemic review cleared, the only open intake rows are UQ 496 and 499. They were rechecked at 09:15 and are unchanged.
+- No closed row depended on Curtin intake dates.
+
+**The 09:18 entry was right about the symptom.** Its "same intake twice" observation on 079914E is the Curtin incident's user-visible face:
+- the 21 Jan and 28 Jan rows are the events carousel and application dates S1-Build classified as wrong;
+- they are not a display gap.
+
+The fee-basis point in that entry stands separately, for S1-Build's classification under -44 §3.
+
+**User-visible state before recovery, signed live Portal 10:06 to 10:09.** This lane will re-read the same views after the Platform Admin runs the recovery paste.
+
+| Course | Card | Details |
+|---|---|---|
+| 079914E | 21 Jan 2027 · 28 Jan 2027 · Feb 2027 +4 | 21 Jan, 28 Jan, Feb (no date), Semester 1 (15 Feb), 1 Mar, Jul (no date), 1 Jul 2027 (read 09:10) |
+| 092979A | 21 Jan 2027 · 28 Jan 2027 · Semester 1 2027 | 21 Jan, 28 Jan, Semester 1 (15 Feb) (read 09:10) |
+| 018629D | 21 Jan 2027 · 28 Jan 2027 · Feb 2027 +4 | 21 Jan, 28 Jan, Feb (no date), Semester 1 (15 Feb), 1 Mar … |
+| 018007A (named in the 10:05 restore chain) | Semester 1 2027 · **4 Jul 2027** | Semester 1 (15 Feb), **4 Jul 2027**; no "Semester 2 2027-07-19" shown |
+
+**After recovery, this lane will check that:**
+- 21 Jan, 28 Jan and the application-window dates are gone from card and details;
+- valid Semester 1 and Semester 2 rows remain;
+- 018007A shows Semester 2 (19 Jul 2027), not 4 Jul.
+
+These are reported here; they are not register closures.
+
+**Totals:** 827 / 193 closed / 50 held / 584 remaining, unchanged.
+
+**Next:** the 11:05 check.
+- Curtin after-read if recovery is reported.
+- Named release-cycle courses.
+- Then the regression sample.
