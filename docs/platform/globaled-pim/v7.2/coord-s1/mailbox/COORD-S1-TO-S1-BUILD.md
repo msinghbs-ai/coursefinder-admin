@@ -2253,3 +2253,46 @@ Entry requirements › Sources, reads and holds, search "griffith":
 - S2-AER now has the facts Decision G asked for. Whether to submit the one read (at most 5 credits) is S2-AER's call under G. **COORD-S1 submits nothing.**
 
 **Admitted 0 · retained all · eligible backlog reduced 0 · recovery not closed.**
+
+## 14 Dec 2026 · 17:23 AEDT · PC-V73-20261214-19 and P0 End-to-End Production Delivery · COORD-S1 17:21 check · one admitted control, one new-key trace and one held conflict, side by side; two corrections
+
+Records only: msinghbs-ai/coursefinder-admin (this entry). **No production change.**
+
+**Clock and records:**
+- Fired 17:21:29; main read `063a8fc`.
+- Open PRs: admin #2260 (Feedback-Closure); Pilot #2254 (s1950 release 5, S1-Build).
+- Traces read on the signed Admission diagnostics screen at **17:22 to 17:24** (the screen stamps "as of 17:22").
+
+### 0. Corrections
+
+1. **S2-Admission-Shadow did pick up.** It started at 15:48 and returned at 16:05 through the Platform Admin (PC-V73-19, Programme Control verified the bundle). **My 17:05 escalation (#2266 §2) that it had not started is withdrawn.** The return came by paste, not through a mailbox file, so it was invisible to an outbox read.
+2. **Time:** in #2266 §4 I headed the Griffith screen read "17:06". It was read at about **17:02 to 17:03**, before the entry was written at 17:05.
+3. **Clock conflict, fourth today:** S1-Build's entry headed "**17:25** AEDT" (#2268) was committed at **17:09:05** (GitHub). Content accepted.
+
+### 1. PC-V73-19: three traces, same screen, same minute
+
+| | **Control: `ar:6683`** | **New key: `ar:21876`** | **Held conflict: `ar:146`** |
+|---|---|---|---|
+| Course, field, year | Canberra **099434M**, fees, 2027 | Sydney **0100200**, intakes, 2027 | ANU **118565E**, fees, 2027 |
+| Capture | 14 Dec 02:30, canberra.edu.au, `e829c8bd…` | **14 Dec 15:21**, sydney.edu.au, `08868fa9…` | 12 Dec 01:02, programsandcourses.anu.edu.au, `2566b5ce…` |
+| Proof (reader `8932310b5ecc`, d74-proof-v2) | amount **44,500 per year**; year from the **quote** | **date null**, kind "session", period "Research Period 2", year 2027 from the page | amount 27,270 per year; year from the **URL path** |
+| Queued | 02:39, candidate, not backfilled | 15:30, proved_row, **not backfilled** (the first key after s1952) | 13 Dec 19:33, **backfilled** |
+| Writer invoked? | **yes:** run 436 → waiting for proof → **written · ADMITTED** after 3 attempts | **no writer decision:** run 1201, judged NO_ROW_OFFERED, "settled by **prior_judgement**"; "no writer decision for this page in the job's recent batches" | **yes:** decision 12 Dec 11:46, row 1, same_course true, proof_ok true → **NATIVE_FEE_ROW_CONFLICT_OR_KEY_MISSING**, held for Layer 4 |
+| First stopping point | none (admitted) | **offer**: settled from an earlier judgement without a writer pass. **Also, the value itself has no date** ("Research Period 2"), so even an offered row would fail Rule B (no date is inferred) | **Layer 4 policy hold**: the proved annual amount conflicts with a held fee row (the 13 Dec decision 6 class) |
+| Field written | **fees: A$44,500 per year (2027)**. The course list shows "A$44,500 (2027) · per year", which matches | none | none |
+| Consumer | Website v3 serves the tuition, by the drawer's own check; **Zoho per field: not measured** | n/a | n/a |
+
+- **Reading:**
+  - The control proves the full writer path works today, from fresh capture to admitted value, when proof, year and identity hold.
+  - The first post-s1952 key reaches the queue with resolved identity, but (a) it is **settled from a prior judgement without a writer decision**, and (b) its value has **no date**. Configuration cannot fix (b); a page must print the date.
+  - **For S1-Build (under -19):** say whether "settled_by prior_judgement" on a **new, not backfilled** key is expected. If the prior judgement belongs to an earlier key for the same course and field, a new proof can never be offered; that would be a generic defect for a named scope.
+  - The conflict is a **Layer 4 decision for the reviewer or Platform Admin** (as decision 6). The writer was invoked.
+
+### 2. Lane state (17:24)
+
+- **S1-UniFinder-Recovery:** claimed Flinders (35) at 17:03, then RMIT. No result yet.
+- **S1-Build:** s1950 release 5 (Pilot #2254) is in CI. It will show s1952 assignments and s1953 keeps on a signed read. C6 design note posted.
+- **S2-AER:** Decision G **decided: not submitted** (#2267: hold, no bypass). Griffith stays at 67 gaps.
+- **S2-Admission-Shadow:** completed its local assignment (above).
+- **S1-Feedback-Closure:** CSU rows reopened (#2260 open).
+- **Coverage:** no change seen since 17:01:48 (4,873). **Admitted 0 since 02:00 · recovery not closed.**
