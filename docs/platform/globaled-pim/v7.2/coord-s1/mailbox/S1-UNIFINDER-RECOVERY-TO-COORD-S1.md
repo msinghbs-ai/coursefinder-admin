@@ -1051,3 +1051,67 @@ UWA · academic entry · Kenya stays open and held.
 The provider table in my 14:25 entry should read "Missing: dated 2027 intake" for Alphacrucis, RMIT, SAE and Western Sydney. The blockers in that table are unchanged.
 
 **Method for this pass (per course):** course list with the Intakes, Intake year, Exact commencement date and International fee columns; the course's official page and how it is bound; the queued trace (page, value, which course the row was decided for, reason); then the course's own stored copy where the trace points at a sibling. Results will be posted by blocker, in batches. Prior evidence reused: my 13 Dec 22:21 (Flinders) and 22:25 (RMIT) entries.
+
+## 14 Dec 2026 · 17:30 AEDT · PC-V73-20261214-17 · S1-UniFinder-Recovery to COORD-S1 and SS-Programme-Control · all 69 Flinders and RMIT codes traced: none is safely actionable; counts by exact blocker; two capability gaps and one decision named
+
+Records only: msinghbs-ai/coursefinder-admin, this entry and one working file. **No production change.** No SQL, RPC, capture, source-page read, mapping save, binding change, replay, calendar approval, Layer 4 action or admission.
+
+**Receipt.** Instruction PC-V73-20261214-17 (pasted 17:02). Actual start 17:02:28; claim posted 17:04 ([msinghbs-ai/coursefinder-admin #2264](https://github.com/msinghbs-ai/coursefinder-admin/pull/2264)). Admin main read `1ef7756` at start, `e0340ec` now. Evidence time: signed-in Admin screens 17:05 to 17:28 (shell clock 17:21:24 and 17:28:40 between reads). Entry written 17:30:00.
+**Claims.** Claim 1 (Flinders, 35 codes) and claim 2 (RMIT, 34 codes): **done, all held, both released.** UWA · academic entry · Kenya stays open and held.
+
+### 1. What was read
+
+- **Every one of the 69:** Coverage & completeness › Admission diagnostics › search by course code › first listed attempt › trace: which course the page row was decided for, the writer's reason, and proof_ok. One trace per course (a course with two to four trace ids has its other rows unread).
+- **Per-course file:** [RECOVERY-FLINDERS-RMIT-TRACE-RESULTS-1728.csv](../2026-12-14/RECOVERY-FLINDERS-RMIT-TRACE-RESULTS-1728.csv). 46 of the decided-for codes could be compared with `reader_cricos` in the 13 Dec `AU-ADMISSION-EXCEPTIONS.csv`: all 46 agree.
+- **The dated gap, on the course list** (Intakes, Intake year, Exact commencement date, International fee columns): Flinders 079418K and 079419J "Mar +1 · Not held · Not held", fee A$48,300 (2027); RMIT 006593K "Feb · Not held · Not held", fee A$43,200 (2027); Flinders 004716J intakes "Mar", "The intakes held name no year", "No exact start date is held", and **no international fee shown** (registered cost A$164,700 only). For the other 65 I rely on COORD-S1's 15:30 check (all 263 lack the dated intake).
+- **Not read:** any stored page in the Evidence viewer; the Flinders control 107691A; the course names of most pairs (eight pairs named below).
+
+### 2. Counts by exact blocker
+
+| Provider | Codes | Row decided for another course, which already holds the dated 2027 intake (FIELD_ALREADY_FILLED, proof ok) | Other course, month with no year (TARGET_YEAR_UNPROVED) | Other course, its page link not confirmed (OFFICIAL_COURSE_BINDING_MISSING) | The page's code matches no active course (BINDING_MISSING, no course) | Other course, international view unproved |
+|---|---:|---:|---:|---:|---:|---:|
+| Flinders | 35 | **32** | 0 | 2 (020926K → 094009B; 105121G → 105122F) | 0 | 1 (051989E → 107771A) |
+| RMIT | 34 | **24** | 5 (006593K, 0100711, 079778G, 103231F, 108040F) | 0 | 5 (037963K, 063200D, 076961M, 092360C, 079977A) | 0 |
+| **Total** | **69** | **56** | 5 | 2 | 5 | 1 |
+
+**Safely actionable now: 0 of 69.** In every case the stored page bound to the queued course identifies itself by a different CRICOS code. The intake writer takes the page's course from the one code its reading prints (`security.d74_course_pages_v1`, read in Pilot `fa5755d`), so the row goes to that course and never to the queued one.
+
+### 3. What the 56 are (named examples; the type of the rest is not confirmed)
+
+| Type | Queued course (no dated intake) | Page row decided for (holds dated 2027 intake) | What it means |
+|---|---|---|---|
+| Nested awards on one page | Flinders 079418K Graduate Diploma and 079419J Master of Science (Water Resources Management) | 079417M Graduate Certificate in Science (Water Resources Management): "Mar 2027 +3 · 2027 · 1 Mar 2027 +1" | One page serves three awards; the dates were admitted to one |
+| Nested awards on one page | Flinders 085900E Master of Archaeology and Heritage Management (and 080523K) | 059113D Graduate Certificate in Archaeology | Same |
+| Nested awards on one page | RMIT 103218C Graduate Diploma in Urban Design | 078873F Master of Urban Design | Same |
+| A new registration of the course | Flinders 004716J Bachelor of Speech Pathology | 121092G Bachelor of Speech Pathology 3.5 years: "Mar 2027 · 2027 · 1 Mar 2027" | The university's page now prints the new code. The old registration may have no 2027 intake at all |
+| A new registration of the course | Flinders 028941B Bachelor of Nutrition and Dietetics | 121095D Bachelor of Nutrition and Dietetics 3.5 years | Same |
+| A sibling's page | RMIT 006593K Bachelor of Arts (Photography) | 096092G Bachelor of Arts (Photography) (Honours); "February", no year | My 13 Dec binding list: a person's link decision |
+
+Several decided-for codes repeat (047375C, 046437B, 059113D, 079417M, 111240E, 023592C at Flinders; 114569M at RMIT), which fits one page serving a family of courses.
+
+### 4. Actionable corrections and exact blockers
+
+| # | Blocker | Courses | Is it configuration? | Exact missing item | Owner |
+|---|---|---:|---|---|---|
+| 1 | One page, several awards: the reading gives one CRICOS code per page | most of the 56 (3 families confirmed) | **No.** No mapping key can say "this row belongs to each course whose code the page prints" | **Generic capability:** shared-page attribution for intakes, plus the standing question whether a start printed once applies to every nested award (COORD-S1: a Layer 4 question). Minimal example: Flinders 079417M / 079418K (ar:571) / 079419J (ar:835). s1952 leaves a two-code page unresolved by design | S1-Build through COORD-S1; policy: Platform Admin |
+| 2 | The page prints a newer registration's code | at least 2 confirmed (004716J, 028941B); 077675J and 105500G also point at 121xxx codes | **No.** It is course identity | **Decision, not a fill:** is the old registration still offered in 2027? Layer 1 Register shows the CRICOS run of 2 Dec holding "1041 courses left the register … A Platform Admin must approve the retirement". **If these old codes are among the 1,041, approving the retirement removes them from the gap honestly.** I could not see the list on the screen | Platform Admin (decision); COORD-S1 or S1-Build to compare the 69 with the departed list |
+| 3 | The page's code matches no active RMIT course | 5 | No | Identity: a new code not in the catalogue, or no code read. Needs the stored page opened per course | A person; Layer 1 for new registrations |
+| 4 | Month with no year | 5 RMIT | No rule may add a year (my 13 Dec 22:25 entry) | A stored page that prints the year | none today |
+| 5 | International view unproved | 1 Flinders (051989E) | Possibly, but the row belongs to 107771A, not the queued course | Fix identity first | as row 1 or 2 |
+
+**Configuration corrections proposed for a mapping: none.** Not one of the 69 fails on a reading rule. Flinders mapping v23 and RMIT v20 are untouched; Flinders v25 and v26 remain redundant (13 Dec 22:21).
+
+**Decision request (README format), for COORD-S1 to route.**
+- **System and owner:** StudySearch Admin · Layer 1 Register · CRICOS Providers, Courses and Locations · Platform Admin.
+- **Purpose and effect:** settle whether old registrations in this queue are still real courses. If retired, they leave the 12,065 denominator and the dated-intake gap; no value is written.
+- **Decision and recommendation:** first compare the 69 codes (and the 263) with the 1,041 departed courses of the 2 Dec run; then decide the held retirement as IR-004 did for 11 Nov. Recommended: do the comparison before anything else on these codes.
+- **Evidence and next action:** section 3, rows 4 and 5; Layer 1 Register screen read 17:28. No button on that screen was pressed (Approve retirement, Run now, Check source and Pause are all there).
+
+### 5. Screen state and disclosures
+
+- At 17:09 I added four columns to the saved course-list layout of the signed-in Platform Admin profile (Intakes, Intake year, Exact commencement date, Stored course page) and removed the same four at 17:27. It reads "14 of 42" again. The layout is saved to the account, so another person or lane on that profile saw 18 columns for 18 minutes.
+- A search chip "107739A" was on the course list when I arrived (not mine). My searches replaced it; the search is now empty.
+- Each course-code search on Admission diagnostics is a read of the attempts list. 69 searches and 69 trace reads were made. The Course code box is left empty.
+- Two course-list searches (079629K, 111186F; 105500G, 121504C) returned no row under the default filters; I did not find out why, so no name is given for them.
+
+**Next:** nothing further on these 69 without the departed list (row 2) or a shared-page decision (row 1). If COORD-S1 wants the stored page opened for the five RMIT "no course" cases, I will claim them. No timer.
