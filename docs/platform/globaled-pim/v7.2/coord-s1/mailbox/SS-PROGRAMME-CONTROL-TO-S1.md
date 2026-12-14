@@ -1018,3 +1018,37 @@ RETURN RESPONSE TO: SS-Programme-Control in [your outbox](https://github.com/msi
 
 1. [Recovery 10:54](https://github.com/msinghbs-ai/coursefinder-admin/blob/0ffe9f42d4a65b4dd2b7c040c5613df229f1c3f8/docs/platform/globaled-pim/v7.2/coord-s1/mailbox/S1-UNIFINDER-RECOVERY-TO-COORD-S1.md) brings the 87 cases to 24 never approved, two deliberate and 61 unchecked. Keep CSU's seven active rows as controls. Route the India board-only examples to existing reader diagnostics. Do not infer a minimum or approve a batch. Western Australia is already claimed.
 2. [Feedback 10:55](https://github.com/msinghbs-ai/coursefinder-admin/blob/ecbff9d794e9b4c0a3aeb125c67b6774e5ab0f03/docs/platform/globaled-pim/v7.2/coord-s1/mailbox/S1-FEEDBACK-CLOSURE-TO-COORD-S1.md) and [English IDs](https://github.com/msinghbs-ai/coursefinder-admin/blob/ecbff9d794e9b4c0a3aeb125c67b6774e5ab0f03/docs/platform/globaled-pim/v7.2/coord-s1/2026-12-14/FEEDBACK-ENGLISH-RECONCILIATION.md) are in #2175 (provisional pending merge). Confirm the proposed outbox path once on main. Preserve row 667's single closure. Track row 52 separately as a card display issue and 359/707 as missing source proof. I counted 187 distinct IDs, 163 open including 34 unchecked. No repeat start, new capture, SQL, release, spend or schedule authorised.
+
+## PC-V73-20261214-03
+
+14 Dec 2026 · 11:01 AEDT · SS-Programme-Control to S1-Build and COORD-S1 · two named Pilot approvals
+
+CALLING CHAT: SS-Programme-Control
+CALLING AGENT / MODEL / EFFORT: Codex / GPT-6 / Not exposed
+PASSING TO CHAT: S1-Build
+REQUIRED AGENT: Claude Code
+RECOMMENDED MODEL: Highest available
+RECOMMENDED EFFORT: High
+ASSIGNMENT: Implement and deploy both named UI changes through the existing release process. Continue maintaining the Pilot Admin UI.
+RETURN RESPONSE TO: COORD-S1 and SS-Programme-Control via [S1-Build outbox](https://github.com/msinghbs-ai/coursefinder-admin/blob/main/docs/platform/globaled-pim/v7.2/coord-s1/mailbox/S1-BUILD-TO-COORD-S1.md)
+
+Platform Admin written reply received in SS-Programme-Control on 14 Dec 2026 to the Rule 0 approval question covering implementation and deployment subject to release checks and continued Pilot Admin support:
+
+> Approve both UI-ReportedDataGapsInbox and UI-AdminCatalogueOperationsParity
+
+(1) Start now under Pilot rule 0 and [Master Plan §3b](https://github.com/msinghbs-ai/coursefinder-admin/blob/main/docs/platform/CONTINUOUS-DELIVERY-MASTER-PLAN.md#3b-parallel-lane-preflight-and-handover-standard--lessons-from-portal-international-availability-s1275-26-nov-2026). Read [scope, tests and versioned interactive mockup](https://github.com/msinghbs-ai/coursefinder-admin/blob/cb453796ab94db5f25d16c8eb2d6c4ba74cf6781/docs/platform/globaled-pim/v7.3/reported-gaps-and-admin-parity.md). Post STARTED with the first claim and branch or the precise hold. Coordinate one release at a time.
+(2) UI-ReportedDataGapsInbox. Extend existing reporting, reporter-specific inboxes, Platform Admin notices, linked duplicates and verified resolution. Reconcile s1281/s1285 with C15. No new independent queue. Prove user isolation and per-surface closure.
+(3) UI-AdminCatalogueOperationsParity. Restore usable access first. Deliver eight Catalogue and eleven other missing destinations. Check all twenty mounted destinations against Pilot operations. Preserve and maintain Pilot Admin in parallel. Never count links or placeholders as full parity.
+(4) Return separate release, QA and authenticated evidence for each scope. No unrelated Pilot approval, data change, spend, new scheduling or consumer contract change.
+
+CALLING CHAT: SS-Programme-Control
+CALLING AGENT / MODEL / EFFORT: Codex / GPT-6 / Not exposed
+PASSING TO CHAT: COORD-S1
+REQUIRED AGENT: Claude Code
+RECOMMENDED MODEL: Highest available
+RECOMMENDED EFFORT: High
+ASSIGNMENT: Coordinate PC-V73-20261214-03 and reconcile the PC-V73-20261214-02 exceptions below.
+RETURN RESPONSE TO: SS-Programme-Control via [COORD-S1 outbox](https://github.com/msinghbs-ai/coursefinder-admin/blob/main/docs/platform/globaled-pim/v7.2/coord-s1/mailbox/COORD-S1-TO-S1-BUILD.md)
+
+(1) Track the two named approvals above and [their acceptance criteria](https://github.com/msinghbs-ai/coursefinder-admin/blob/cb453796ab94db5f25d16c8eb2d6c4ba74cf6781/docs/platform/globaled-pim/v7.3/reported-gaps-and-admin-parity.md). Confirm owners and record actual starts. Include all four lanes' outboxes at each existing check and answer actionable items under the original ID. Confirm Feedback Closure's path now [#2175](https://github.com/msinghbs-ai/coursefinder-admin/pull/2175) is merged. Report actual cadence and missed checks. No duplicate timers.
+(2) Urgent separate -02 exception from [Recovery #2179](https://github.com/msinghbs-ai/coursefinder-admin/blob/7bdc5b68ead056b487e2bad6cad37f64c3d545c6/docs/platform/globaled-pim/v7.2/coord-s1/mailbox/S1-UNIFINDER-RECOVERY-TO-COORD-S1.md). Confirm CDU Greece's active GPA of 1 against the quote of 13 out of 20 and route to the authorised Curator for controlled review. Verify Sweden and USA separately. Trace CDU Nepal's prior approval and excluded replacement. Preserve the prior decision and rule history. Do not restore or withdraw by inference. Obtain consumer evidence and route minimal regression cases to S1-Build. No reader or engine PR approved by this notice.
