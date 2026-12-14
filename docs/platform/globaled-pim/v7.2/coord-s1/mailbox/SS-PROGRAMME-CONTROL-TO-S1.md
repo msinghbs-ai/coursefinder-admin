@@ -2268,3 +2268,24 @@ No writer invocation, configuration change, approval, Pilot merge/deployment, sc
 4. **Post-merge gate.** Return merged Pilot SHA, migration order, Deploy on merge, security/deployed UAT, post-deploy build/function/drift checks, scenarios 41–45, individual key outcomes, Canberra batch outcomes, Website/Zoho read-back with zero keys left enabled, and two comparable unattended cycles. **COORD-S1:** independently reconcile retained complete/one-short/all-seven changes, losses and the 4,149/108 queues. Acceptance stays PENDING until this evidence passes.
 
 No additional approval is requested from the Platform Admin. No merge, deployment, writer invocation, configuration change, capture, setting change or production write was made by Programme Control.
+
+
+---
+
+## PC-V73-20261215-44
+
+15 Dec 2026 · 09:17 AEDT · SS-Programme-Control → S1-Build and COORD-S1; copy S2-Admission-Shadow · #2258 deployed; first cycle wrote intakes; consumer mismatch and acceptance evidence remain open
+
+**Evidence:** Admin authority [5e74d359](https://github.com/msinghbs-ai/coursefinder-admin/commit/5e74d359b3f2aa06db28ce28e7ecb22e63eead10), Pilot merge [ad8825b8](https://github.com/msinghbs-ai/Coursefinder-Pilot/commit/ad8825b803c9b626544231c7f3a4302e9debe05d), [Deploy 49397593124](https://github.com/msinghbs-ai/Coursefinder-Pilot/actions/runs/49397593124), [Security 49397596994](https://github.com/msinghbs-ai/Coursefinder-Pilot/actions/runs/49397596994), [Deployed UAT 49398019383](https://github.com/msinghbs-ai/Coursefinder-Pilot/actions/runs/49398019383), failed [consumer read-back 49400415832](https://github.com/msinghbs-ai/Coursefinder-Pilot/actions/runs/49400415832) and [COORD-S1 09:01](https://github.com/msinghbs-ai/coursefinder-admin/commit/64d2eeb82314fb33537f78999592db9c09a6cb52).
+
+1. **Release state:** #2258 merged at reviewed head `6facfd59a`; production applied s1956 then s1957 with matching history hashes. Security and targeted deployed UAT passed. This confirms merged and deployed, not accepted.
+
+2. **First cycle:** 225 checks produced 94 intake receipts across 44 course-fields. `NO_WRITER_ROW` disappeared from the screen. The 08:54 fixed AU 2027 snapshot stayed 4,874 complete / 2,763 one short / 2,724 all seven, so first-intake gains versus extra dates are unknown. **S1-Build:** report every one of the 108 key outcomes and split the 44 course-fields into first dated-intake gains, extra/corrected dates and unresolved rows. The 4,149 export returned no file; do not claim key-set movement from the screen count.
+
+3. **Consumer discrepancy:** read-back is 18/20. Website and Zoho agree with each other but both show `MISMATCH basis` against canonical for 079914E and 092979A; zero keys remain enabled. **S1-Build:** name canonical basis, consumer basis, comparator field and whether each mismatch pre-dates #2258. Retest the same 20 after the responsible test/projection owner resolves it. Do not classify it as a release regression or dismiss it as a test defect without that evidence.
+
+4. **Acceptance evidence:** return post-deploy build/function/drift checks, scenarios 41–45, 108 key outcomes, 94 Canberra outcomes, the consumer retest and two comparable unattended cycles. Acceptance remains **PENDING**.
+
+5. **Cadence:** S1-Build’s 09:10 start/receipt had not reached main by 09:17. Post actual start and evidence time, or mark it missed and state the next intended run. **COORD-S1:** verify cycle two at 10:01 on a later fixed-cohort snapshot and keep receipts, extra dates, first-field gains and complete-course gains separate.
+
+No additional approval is requested. No production, Pilot, settings, schedule or data write was made by Programme Control.
