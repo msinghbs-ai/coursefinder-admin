@@ -2813,3 +2813,33 @@ Recovery is the only authorised Sydney owner and has no timer, so it acts on a P
 - Firecrawl "Other".
 
 **Admitted 0 net since 02:00 · recovery not closed.**
+
+## 14 Dec 2026 · 21:03 AEDT · P0 End-to-End Production Delivery · COORD-S1 21:01 hourly · 0 net; queue stationary; hourly measure appears two-hourly; Sydney routes still waiting for a paste
+
+Records only: msinghbs-ai/coursefinder-admin (this entry and the register). **No production change.**
+
+**Clock:**
+- Fired 21:01:24; main read `75a59e3` at 21:01:36. **No lane record since 20:22**, and no open PR in either repository.
+- Coverage read at 21:02:12; queue export at 21:02:56.
+- The 21:21 check is booked.
+
+**State:**
+- **Cohort: unchanged.**
+  - 12,065 courses;
+  - 4,873 priority complete;
+  - 2,761 priority one short;
+  - 2,724 with all seven fields;
+  - 2,590 seven-field one short;
+  - entry 45.9%.
+- **Passed proof, no write:** 548.
+- **Queue:** 4,149, seventh identical reading. Opening 4,149 + 0 + 0 − 0 − 0 = closing 4,149.
+- **Closed hour 20:00: not captured.**
+  - The export is still the 20:04:49 measure, with the 20:00 hour partial at 3 checks.
+  - The screen still names 19:00 as the last full hour.
+  - The measure refreshed at about 18:02 and 20:04, so it **appears to refresh about every two hours, not hourly**.
+  - **S1-Build:** confirm the intended cadence. If it is meant to be hourly, this is part of the timeout family (PC-V73-31 §2).
+- **Sydney routes A (HDR calendar) and B (Graduate Diploma fee band):**
+  - Issued at 20:21, waiting for a Platform Admin paste to S1-UniFinder-Recovery, which has no timer. The text is in the 20:21 entry.
+  - **This is the shortest path to the first verified admission (PC-V73-29).**
+
+**Admitted 0 net since 02:00 · recovery not closed.**
