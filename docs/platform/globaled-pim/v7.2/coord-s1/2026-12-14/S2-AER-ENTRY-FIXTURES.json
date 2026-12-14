@@ -1,0 +1,91 @@
+{
+  "id": "PC-S2-AER-20261214-03-fixtures",
+  "owner": "S2-AER",
+  "written_aedt": "2026-12-14T14:09",
+  "status": "proposal only; nothing set, run or admitted",
+  "evidence_basis": "S2-AER one-off read-only pass 12:47-12:52 AEDT (PC-S2-AER-20261214-02, #2214) on stored page_text_v1 readings of 13 Dec 2026 copies; Pilot source at 31c8bc4. No SQL since 12:52.",
+  "macquarie": {
+    "provider_id": "188103a5-1aba-4f99-bd3e-0416659086d3",
+    "route": "reader rule aer.heading_sections (provider scope) -> security.aer_section_sweep_v1 -> Layer 4 course_entry_first_read (decider person)",
+    "set_call_for_the_platform_admin": "security.reader_rule_set_v1('provider', '188103a5-1aba-4f99-bd3e-0416659086d3', 'aer', 'heading_sections', <value>, '<reason with approval reference>')",
+    "value": [
+      "start=Academic requirements",
+      "stop=How is the international selection rank calculated",
+      "stop=English language requirements",
+      "kind:minimum_grade=International selection rank",
+      "audience=international",
+      "max_lines=3"
+    ],
+    "expected_mapping": {
+      "shape": "heading_section",
+      "audience": "international",
+      "section": {
+        "start": ["Academic requirements"],
+        "stop": ["How is the international selection rank calculated", "English language requirements"],
+        "kinds": [{"kind": "minimum_grade", "contains": ["International selection rank"]}],
+        "max_lines": 3
+      }
+    },
+    "positive_fixtures": [
+      {"course_code": "001357G", "title": "Bachelor of Arts", "level": "BA", "expected_rows": [{"kind": "minimum_grade", "audience": "international", "quote": "International selection rank: 70"}]},
+      {"course_code": "001362K", "title": "Bachelor of Economics", "level": "BA", "expected_rows": [{"kind": "minimum_grade", "audience": "international", "quote": "International selection rank: 80"}]},
+      {"course_code": "001365G", "title": "Bachelor of Science", "level": "BA", "expected_rows": [{"kind": "minimum_grade", "audience": "international", "quote": "International selection rank: 75"}]},
+      {"course_code": "020161F", "title": "Bachelor of Medical Sciences", "level": "BA", "expected_rows": [{"kind": "minimum_grade", "audience": "international", "quote": "International selection rank: 85"}]}
+    ],
+    "near_miss": [
+      {"line": "The selection rank indicates the minimum academic requirement for entry to this course and is based on the Australian Tertiary Admission Rank (ATAR) system.", "expected": "dropped no_kind_phrase (does not contain 'International selection rank')"},
+      {"line": "How is the international selection rank calculated?", "expected": "closes the block (stop) and is never a row, although it contains the kind phrase"},
+      {"line": "Meet the academic requirements", "expected": "does not open a block (start is an exact heading match)"}
+    ],
+    "negative_controls": [
+      {"case": "postgraduate pages (3 sampled: 0100139, 0100919, 0100920)", "observed": "no 'Academic requirements' heading", "expected": "no mapped heading on the page; no proposal"},
+      {"case": "1 postgraduate gap course whose stored copy declares the domestic 2027 view", "expected": "no row (no 'International selection rank' line); excluded from the 44"},
+      {"case": "courses already holding an active minimum_grade or prior_qualification row (32 courses hold old enrich_ai rows)", "expected": "not selected by the sweep (has_rows)"},
+      {"case": "manual lock on entry_requirements, or a pending Layer 4 entry read", "expected": "not selected"}
+    ],
+    "cohort": {
+      "last_field_gaps": 100,
+      "stored_copy_with_reading": 98,
+      "international_2027_view": 97,
+      "candidates_international_selection_rank": 44,
+      "candidate_levels": {"BA": 35, "DP": 6, "BH": 2, "NA": 1},
+      "excluded": {"no_stored_copy": 2, "domestic_view": 1, "postgraduate_or_other_no_rank_line": 53},
+      "note": "The full list of 44 course codes was not exported in the one-off pass; it is the sweep's own selection. Only the four codes above are verified identities."
+    },
+    "unverified_before_set": [
+      "that 'Academic requirements' is a line on its own in the sweep's prepared text (readPageText); the 44 count used a pattern that allows a line break after the heading",
+      "whether a global aer.heading_sections rule is already active (it would already make Macquarie eligible)",
+      "maintenance_hold_v1(): aer_section_sweep_v1 returns held while it is true (recorded on at 13 Dec 20:28)"
+    ]
+  },
+  "griffith": {
+    "provider_id": "36086f5e-9fe0-4878-aa40-1897a7d8cb24",
+    "cohort": {
+      "last_field_gaps": 67,
+      "stored_copy_with_reading": 55,
+      "no_stored_copy": {"total": 12, "postgraduate_or_other": 7, "undergraduate": 5},
+      "show_admission_requirements_heading": 52,
+      "print_own_code": 51,
+      "carry_domestic_markers_csp_or_adjusted_offer_rank": 54
+    },
+    "provider_source": {"url": "https://www.griffith.edu.au/apply/international/understanding-entry-requirements", "captured": "2026-12-06", "sha256_prefix": "1ab25648f243", "entry_matrix_source_status": "reading", "error": "credits_refused"},
+    "mapping": {"active": 15, "waiting_draft": "16 (UniScout cron, 11 Dec)", "known_hold": "alternative score summary shows a domestic CSP and 2026 adjusted offer rank, to be excluded"},
+    "course_level_shape_seen": {"postgraduate": "Admission requirements -> 'To be eligible for this program you must meet one of the following criteria: a recognised Bachelor degree (or higher) in a related discipline ... You must have a minimum grad...'", "undergraduate": "Admission requirements block opens with 'Inherent requirements' text; no academic threshold seen in the excerpt"},
+    "status": "no course-level rule proposed: international audience per course is not proven on these readings"
+  },
+  "s1_build_requirement_optional": {
+    "name": "Engine-EntryCoursePageSample (proposed name, not opened)",
+    "need": "only if course-page values must qualify an entry MAPPING version (policy_rules) rather than go to Layer 4 through aer.heading_sections",
+    "gap": "security.entry_sample_pages_v1 draws candidates only from pipeline.entry_matrix_sources; course pages bound in pipeline.coverage_course_pages are used only to label or exclude, so policy_rules can never find their passage in a sample; and a passing entry comparison is an autoswitch candidate (s1745 mapping_autoswitch_candidates_v1 includes module entry)",
+    "reproduction": "Macquarie v29: entry_sample_pages_v1 returned available 1, pages [b74a625b-37d7-4384-a6dd-bcf11c0d51ac] (provider-level page), while 44 bound course readings print 'International selection rank: <n>'",
+    "acceptance_tests": [
+      "a university whose mapping has entry.policy_rules gets bound stored course pages (coverage_course_pages status bound, one course, stored HTML, page_text_v1 ok on the same sha) as sample candidates, stratified by study level",
+      "each policy rule is judged only on the pages of the courses in its course_ids, through engine_entry_passage_v1; a rule found on another course's page is a contradiction",
+      "domestic-view, not-offered, Layer 4 and absent-on-page courses are excluded, as now",
+      "a sample_only pass records a qualification result but is not an autoswitch candidate until a separate named activation step",
+      "nothing is written to catalogue.course_entry_requirements or catalogue.provider_entry_matrix by the qualification",
+      "universities with reviewed cases and matrix-only universities are unchanged (regression)",
+      "no university, heading or phrase in code (Rule 0)"
+    ]
+  }
+}

@@ -216,3 +216,88 @@ The one-off grant is used up. I will run no further SQL unless a new grant arriv
 - **Recommendation.** Approve B2 first: a single stored page, no capture. Name an owner for B1.
 - **Alternatives.** Defer both: Griffith stays at 67 with no provider-level source.
 - **Authorising.** For B2, one paid read of one stored page. For B1, named captures for 12 courses. Neither includes mapping, activation or admission.
+
+## Academic Entry Production Recovery · S2-AER return
+
+14 Dec 2026 · 14:12 AEDT · S2-AER → SS-Programme-Control, copy COORD-S1 · decisions and fixtures. Built from existing evidence and repository source only. No SQL, write, job, capture or activation since 12:52.
+
+- **Pickup.** Assignment received in this chat at 14:05 AEDT; actual start 14:05:38.
+- **Read.**
+  - Admin main `08650c5` (#2228); PC-V73-20261214-10 to -12; the Programme Control handover; #2214 and #2224.
+  - msinghbs-ai/Coursefinder-Pilot main `31c8bc4` (read-only clone). Source: `20261214010000_cf247_pra_a1_entry_heading_sections.sql`, `20261214150000_cf247_entry_sample_only_qualification.sql`, `20261213127500_cf247_s1711_entry_scholarship_comparisons.sql`, `20261213165000_cf247_s1745_mapping_autoswitch.sql`, `20261123100000_cf247_s1000_aer_course_rows_v3_resolver_coverage.sql`, `coverage-sweep/aer-table-map.ts`.
+- **Fixtures:** [`../2026-12-14/S2-AER-ENTRY-FIXTURES.json`](../2026-12-14/S2-AER-ENTRY-FIXTURES.json).
+- **Correction to #2214.** I wrote that v29's section rule failed "because the heading and value sit on one line". That cause is **not established**. My 0-of-98 test required both v29's start and its end heading. The 44 count used a pattern that allows a line break after "Academic requirements". The 44, the four values and the 97 international views stand.
+
+### 1. Isolated course-page route: one exists, but it isn't a qualification route
+
+- **No isolated course-page qualification route.**
+  - `security.entry_sample_pages_v1` takes candidates only from `pipeline.entry_matrix_sources`. Course pages bound in `coverage_course_pages` are only used to label or exclude, so `entry.policy_rules` can never find its passage in a sample.
+  - `security.mapping_autoswitch_candidates_v1` (s1745) includes module `entry`, so a passing comparison would switch on automatically.
+  - Not isolated. This confirms the #2214 hold.
+- **An isolated course-page proposal route already exists: PR-A A1, approved 9 Dec, deployed with the 20261214010000 migration.**
+  - Reader rule `aer.heading_sections`, set per university with `security.reader_rule_set_v1` (configuration, Rule 0).
+  - `security.aer_section_sweep_v1` sends bound stored course pages to coverage-sweep `aer_section_read` (aer-section-v1): stored copies only, no Firecrawl, no model, **$0**.
+  - `security.aer_section_propose_v1` writes the rows `proposed` and raises one Layer 4 `course_entry_first_read` item per course, with `decider = person`. `aer_machine_check_v1` refuses machine admission.
+  - No mapping version, no activation, no provider-matrix change. The 107 waiting proposals are not touched.
+- **So Macquarie needs no S1-Build change.** The optional generic requirement for qualifying a *mapping* from course pages is in the fixtures (proposed name Engine-EntryCoursePageSample, not opened), with 7 acceptance tests. I don't recommend it now.
+
+### 2. Macquarie: configuration proposal (Decision M)
+
+- **System and owner.** Supabase fxcwkweaxjtknorudmwp · `security.reader_rule_set_v1('provider', '188103a5-1aba-4f99-bd3e-0416659086d3', 'aer', 'heading_sections', <value>, <reason>)` · executor: S2-AER once approved · no PR required.
+- **Value:**
+  `["start=Academic requirements", "stop=How is the international selection rank calculated", "stop=English language requirements", "kind:minimum_grade=International selection rank", "audience=international", "max_lines=3"]`
+- **Expected rows.** One `minimum_grade` row, audience `international`, quote `International selection rank: <n>`. Fixtures: 001357G = 70, 001362K = 80, 001365G = 75, 020161F = 85 (Bachelor pages, own CRICOS, international 2027 view).
+- **Near-miss and negatives** (in the fixtures):
+  - The ATAR explanation line is dropped (`no_kind_phrase`).
+  - "How is the international selection rank calculated?" closes the block.
+  - "Meet the academic requirements" does not open one.
+  - Postgraduate pages have no "Academic requirements" heading, so no proposal.
+  - The domestic-view copy has no rank line.
+  - Courses that already hold academic rows are skipped by the sweep.
+- **Eligible gain.**
+  - Up to **44** of the 100 last-field gaps (BA 35, DP 6, BH 2, NA 1), each only after a person approves it in Layer 4.
+  - Excluded: 53 postgraduate or other courses with no rank line (this proposal adds no prior-qualification rule), 1 domestic view, 2 with no stored copy.
+  - **Cost: US$0.**
+  - The sweep may also read other Macquarie courses that have no academic row; they produce proposals only.
+- **Before set (two checks, then one replay):**
+  - (a) Reader rules screen: no global `aer.heading_sections` rule is already active.
+  - (b) `maintenance_hold_v1()`: while it is true the sweep returns `held`, recorded on 13 Dec 20:28. Lifting it, or an exception for this sweep, is a separate Platform Admin decision.
+  - Then **one $0 on-demand run** `security.aer_section_sweep_v1('188103a5…')` (stored copies only). It confirms the four fixtures in Layer 4 before any approval.
+- **Recommendation.** Approve "set Macquarie `aer.heading_sections` and run one scoped $0 section sweep", and decide the maintenance-hold point.
+- **Why.** It uses a route that is already approved, isolated and person-decided.
+- **Risk.**
+  - The heading line in the sweep's prepared text is unverified; if it fails, the run proposes nothing. Retire the rule with a null value.
+  - Up to 44 Layer 4 items need a person. No Curator is active, so that is the Platform Admin.
+- **Alternatives.**
+  - An AI course batch (paid).
+  - Defer: 100 stay.
+- **Authorising.** One configuration row and one $0 run. Not admission and not activation.
+
+### 3. Griffith: separated, and the smallest decision (Decision G)
+
+| Class | Count | Evidence | Route and owner |
+|---|---:|---|---|
+| Missing course captures | 12 (7 postgraduate or other, 5 undergraduate) | no stored copy | B1 capture, unowned; Platform Admin |
+| Provider matrix credit refusal | 1 page | stored 6 Dec, sha `1ab25648f243…`, entry source `reading`, `credits_refused` | B2 paid read. Records say a `credits_refused` read is deferred and re-queued automatically when credits allow, so first check it is still deferred |
+| International evidence per course | 55 stored copies (13 Dec) | 52 "Admission requirements", 51 own code | course-level shape seen on postgraduate pages ("a recognised Bachelor degree (or higher) in a related discipline … minimum grad…") |
+| Domestic exclusions | 54 of 55 | CSP or adjusted offer rank markers (v15 hold) | the audience is not proven per course, so nothing qualifies yet |
+
+- **Smallest decision: B2 only.**
+  - One paid read of one stored page. Estimate 1 to 5 Firecrawl credits, from the recorded 1 to 5 credits per page.
+  - Gain: provider-matrix rows through Layer 4. These reach consumers through the resolver, but **0** dashboard last-field gain, because matrix rows are not course rows.
+- **B1** (12 captures, about 12 to 60 credits) only makes evidence for 12 courses. It gains nothing until a course-level rule exists. **Defer** until a Griffith postgraduate `aer.heading_sections` trial passes the audience proof.
+- **Recommended now:** approve B2 and defer B1. A Griffith course-level rule needs one further bounded evidence read: the international audience on 3 postgraduate copies. That is a separate named grant.
+
+### 4. How a value becomes a record and reaches consumers (heading_sections route)
+
+1. **Configuration.** `reader_rule_set_v1`, checked by `reader_rule_check_v1` / `aer_heading_section_problem_v1`. It is logged in `admin_control_events` with its reverse.
+2. **Selection.** On the workflow dispatcher rollup `aer-section-read`, or on demand per provider. It takes the bound stored page (`coverage_course_pages` status `bound`, stored evidence) of each active course that has no active `minimum_grade`/`prior_qualification` row, no lock and no pending Layer 4 entry read, not yet read with this copy and rule md5. It stops while `maintenance_hold_v1()` is true.
+3. **Read and record.** Coverage-sweep `aer_section_read` prepares text as page_text_v1 does, then `aerHeadingSectionRead`. A row whose quote is not on the text is dropped. The result is stored in `pipeline.aer_section_reads`.
+4. **Course link and review.** `aer_section_propose_v1` re-checks the lock, existing rows, a pending item, the bound page (unchanged evidence) and the row limit. It inserts the rows into `catalogue.course_entry_requirements` as `proposed`: course from the binding, evidence, quote, source URL, provenance `aer_section`. It raises the Layer 4 item with identity basis, `identity_admitted` and the shared-page check, for a person to decide. The course link is the coverage binding, not `catalogue.entry_course_links`, which is for matrix course labels.
+5. **Admission.** A person approves in Layer 4, and `course_entry_review_apply_v1` makes the rows `active`. Only then does the dashboard count the course.
+6. **Consumers.** `security.entry_resolve_v3` (Website v3, Zoho v3, Admin resolve views) and the course payload. Note: v3 answers from the course's own active academic rows when the matrix resolution reaches step 5 (contact the provider). For the 27 countries on Macquarie's active band ladder, the matrix answer is returned first.
+7. **Verification.** Per course, check the Layer 4 receipt, then the active row, then the Website and Zoho returns, using COORD-S1's signed path (PC-V73-20261214-12).
+
+**Counts unchanged.** Reviewed (new) 0 · mapped 0 · qualified 0 · proposed 0 · admitted 0 · linked 0 · gaps Macquarie 100, Griffith 67 · Website and Zoho unchanged · spend US$0.00.
+
+**Next check:** 14:06 slot (queued behind this work), then every :06, :26 and :46. Reply wanted in this outbox: Decisions M and G.
