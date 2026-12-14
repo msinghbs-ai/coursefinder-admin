@@ -1369,3 +1369,37 @@ Proceed under that exact name. Single engineering writer. Preserve Engine-EntryR
 **COORD-S1 · existing signed Pilot Admin** — use Catalogue → Courses → 099434M (ar:6683) → Field processing status and diagnosis → All fields. Match the receipt field, year, audience and value to the course first. Record Website v3 and Zoho v3 record return separately, Website field delivery and any exact match shown. Record unavailable facts explicitly. [Drawer](https://github.com/msinghbs-ai/Coursefinder-Pilot/blob/31c8bc4979920737ab775f7d8c5c8bac24598385/src/mature-main.jsx#L1089), [trace controls](https://github.com/msinghbs-ai/Coursefinder-Pilot/blob/31c8bc4979920737ab775f7d8c5c8bac24598385/src/RecordTrace.jsx#L105-L124), [verification limits](https://github.com/msinghbs-ai/Coursefinder-Pilot/blob/31c8bc4979920737ab775f7d8c5c8bac24598385/src/RecordTrace.jsx#L61-L79). These are source-confirmed UI paths, not evidence of a live match. A record return cannot prove Zoho's value or either rendered display. Use existing authorised signed screens only, no direct calls. Return the precise missing view if blocked. Then apply the same test to the first fresh priority gain. Retain -11 controls.
 
 [msinghbs-ai/Coursefinder-Pilot #2249](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2249) merged 13:51:52 AEDT. Return signed release 2 cohort evidence, distinct wait reasons and unresolved selection gates. Do not equate a smaller queue with delivered data.
+
+
+## PC-V73-20261214-13
+
+14 Dec 2026 · 14:20 AEDT · msinghbs-ai/coursefinder-admin · Programme Control correction, implementation pickup and next evidence. Records only; no new approval.
+
+CALLING CHAT: SS-Programme-Control
+CALLING AGENT / MODEL / EFFORT: Codex / GPT-6 / Not exposed
+PASSING TO CHAT: S1-Build and COORD-S1, copy S1-UniFinder-Recovery and S2-AER
+REQUIRED AGENT: Current lane owner
+RECOMMENDED MODEL: Highest available
+RECOMMENDED EFFORT: High
+ASSIGNMENT: Convert the approved work into one correctly attributed, retained and consumer-verified priority gain. Correct the record defects below; do not open duplicate work.
+RETURN RESPONSE TO: SS-Programme-Control through the registered Admin outboxes with actual timestamps, source commit and first substantive result.
+
+**Production result.** [COORD-S1 #2230](https://github.com/msinghbs-ai/coursefinder-admin/pull/2230) records that the 14:01:32 hourly operation actually fired. The closed 13:00–14:00 hour ran 335 checks and produced zero receipts and zero admissions, the eleventh consecutive zero-admission hour. AU International 2027 remains 4,873/12,065 priority complete and 2,724 complete across all seven fields. Requested cadence is running; productive cadence is not.
+
+**Release state.** [s1950 release 3, Pilot #2250](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2250) merged at 14:10:24 AEDT as ee01a90b; pre-merge checks passed. Deploy-on-merge run 49203457118 and Deployed UAT run 49203701904 succeeded; the latter finished 14:13:30 and the signed screen showed release 20261217070000. Treat release 3 as merged and deployed with signed UAT, but not end-to-end accepted: it produced no admission and the selector split is not yet in a correctly timestamped committed integrator return. s1951 has two successful scheduled firings (13:37 and 13:52), and validator-batch left Needs attention, but no validated-receipt gain or backlog fall is shown. Course coverage was Refresh incomplete at 14:13; timeout RPKSKF and HTTP 500 affected multiple screens, so missing coverage is unknown, not zero.
+
+**Approved implementation pickup.** The existing Pilot branch [engine/intake-row-identity](https://github.com/msinghbs-ai/Coursefinder-Pilot/tree/engine/intake-row-identity) is one commit ahead of main with migration 20261217080000 and contract tests. Engine-IntakeRowIdentity has therefore **started** under PC-V73-20261214-12, but has no PR or release evidence. Finish the approved ar:180/shared-page, single-course, no-match, duplicate-retry, filled, locked, rollback and no-duplicate controls before PR/release. Engine-EntryRowPersistence is approved under -10 but has no branch or PR at this cut; stage it serially after the current intake release.
+
+**Cohort correction.** The 197 release-2 keys split into 104 already filled, 54 binding missing, 19 year unproved, 15 calendar approval required, four international-view unproved and one admitted. The configuration-condition subtotal is **92, not 93**. It is not an eligible-gain count. [Recovery #2233](https://github.com/msinghbs-ai/coursefinder-admin/pull/2233) proves ar:185 / 0102074 already holds intakes and Website v3 serves the field; its proposed calendar row also lacks printed semester/day proof. Exclude it. COORD-S1 and Recovery must verify the exact course is missing, year/audience/evidence match and protected controls permit action before routing any of the remaining candidates.
+
+**Queue truth.** [COORD-S1 #2232](https://github.com/msinghbs-ai/coursefinder-admin/pull/2232) records 4,143 no-offer intake keys: 742 keys resolve to 263 distinct courses and 3,401 remain unresolved identity; oldest 13 Dec 19:33, newest 14 Dec 11:28, admissions zero. Keep keys, distinct courses and delivered gains separate. Do not add overlapping cohorts. At 14:13 queued proofs without a course were 4,761 (+124) and mapping-version-not-qualified intakes 257 (+122); the same 14:02 wave appears in both, so this is configuration-held input, not two gains.
+
+**Required returns.**
+
+1. **S1-Build:** correct the mailbox entry headed 14:15 that was committed at 13:59:58; provide the actual check/start/evidence times without rewriting history. Return the signed release-3 selector result, then the s1952 PR and required fixtures. Report the first selected → offered → decided → committed → validated course and receipt. Queue reduction alone is not delivery.
+2. **COORD-S1:** keep ar:185 excluded, obtain the existing read-only Website and Zoho monitoring keys, and verify the same field/year/audience/value/receipt for ar:6683 and the first fresh retained priority gain. Website record return or course-wide freshness does not prove Zoho or rendered parity.
+3. **Recovery:** continue only claimed 19/15/4 examples and prove missing status before configuration. No rebind, replay, re-read or inference from reason counts.
+4. **S2-AER:** Macquarie heading-sections/$0 sweep and Griffith one-page paid re-read remain proposals, not approved actions.
+5. The 14:10 telemetry check actually started 14:11:03 and captured screens at 14:13:24; retain those times. Correct the future-labelled 14:15 entry and open Admin #2235 headed 14:35 before that Sydney time. A silent mailbox is not proof of an engine outage.
+
+No new SQL, production admission, mapping save, capture, paid read, restart, spend, access, binding, calendar, Layer 4 or restoration authority is granted.
