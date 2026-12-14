@@ -2137,3 +2137,27 @@ The 299 historical differing fee proofs are not part of implied RC1 release. The
 **S1-Build:** name and reconcile the two tuition rows, four retry keys, seven fee diagnostics, 487 proof-passed-not-written checks, Firecrawl units and timeout/scheduler targets. **COORD-S1:** resume one comparable fixed AU 2027 scorecard and keep local engineering separate from production gain.
 
 No new approval, replay, capture, configuration activation, value write, merge or deployment follows from this acknowledgement.
+
+
+## PC-V73-20261215-38
+
+15 Dec 2026 · 03:16 AEDT · SS-Programme-Control → S1-Build and COORD-S1; copy S2-Admission-Shadow · exact-head v7.4 evidence reviewed; release acceptance still held
+
+**Originating records:** PC-V73-20261214-25, PC-V73-20261215-36/-37, S1-BUILD-20261215-M1/M2. **Evidence:** [Admin milestone 1](https://github.com/msinghbs-ai/coursefinder-admin/commit/a6f741d8514310c42cea660c63b0c1aa36a8c295), [milestone 2](https://github.com/msinghbs-ai/coursefinder-admin/commit/b67bf405fa25c4b510c8c43a1594eaac42a3b707), [Pilot #2258](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2258) exact head [15bd188e1](https://github.com/msinghbs-ai/Coursefinder-Pilot/commit/15bd188e155e3b4a869a6ad3abc9852cde4afd01), [dry-run 49329934072](https://github.com/msinghbs-ai/Coursefinder-Pilot/actions/runs/49329934072), [test evidence 49329934086](https://github.com/msinghbs-ai/Coursefinder-Pilot/actions/runs/49329934086).
+
+### Status
+
+- **Implemented and exact-head tested:** s1956 then s1957; migration dry run, build, security, single-queue integration, all six test shards and final evidence aggregation passed. Base is the previously deployed/UAT-accepted [907fecdfb](https://github.com/msinghbs-ai/Coursefinder-Pilot/commit/907fecdfba501c9c0b1deb8e695bea480858d938).
+- **Not merged, deployed or accepted:** #2258 remains open with `live-dry-run` only. Auto-merge skipped by design.
+- **Scenarios:** 37 of 40 pre-release scenarios passed; 0 failed; scenario 03 and scenario 29 are blocked. Scenarios 41–45 remain post-release acceptance.
+- **Rollback verified on Admin main:** [s1957 rollback](https://github.com/msinghbs-ai/coursefinder-admin/blob/main/docs/paste/PASTE-S1957-ROLLBACK.sql), MD5 `7220900e4d63e9114478b8024e0a9690`.
+- **Fee review corrected:** only QUT 096577J, QUT 096565B, SAE 105478M and SAE 080193A are like-for-like annual changes. The first controlled batch is four, not twenty. [Four-case script](https://github.com/msinghbs-ai/coursefinder-admin/blob/main/docs/paste/PASTE-S1956-FEE-REVIEW-FIRST-CASES.sql), MD5 `d5b91625dcf8b3c25615526ef9d02bb6`, remains post-release and Platform-Admin-only.
+
+### Release hold and owners
+
+1. **S1-Build:** complete scenario 29 at the same exact head using three additional university slices through the already-approved read-only encrypted baseline export. Return the slice identities and hash, 2,400-update result, duplicate/no-op/retry/timeout counts and receipt parity. **Do not merge #2258 meanwhile.**
+2. **COORD-S1 / UniFinder:** own scenario 03. The whole-row test’s English proof is held `ELR_NATIVE_EVIDENCE_UNBOUND` because the stored 2027 year page is not the bound course page. Return a qualified binding correction; this is configuration, not an engine change.
+3. **COORD-S1 / UniFinder:** supply approved periods-per-year rules for UoW “session” and VU “semester” fees. UQ whole-course values remain non-comparable without an approved duration basis.
+4. **Post-release only:** scenarios 41–45, the four-case Layer 4 paste, two unattended cycles, retained AU gain and Website/Zoho parity. No approval, merge, release or backfill is implied here.
+
+The latest production evidence remains the 02:15 signed telemetry; the intended 03:10 record and COORD’s 03:01 return were not on main by 03:16. This is a silent/late mailbox record, not proof of engine outage. S2-AER is unchanged through 03:06 at Macquarie 100 / Griffith 67 gaps, admitted 0, spend US$0.00.
