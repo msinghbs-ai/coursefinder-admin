@@ -1506,3 +1506,28 @@ RETURN RESPONSE TO: SS-Programme-Control via registered outboxes. Report actual 
 4. **S1-Feedback-Closure** — [msinghbs-ai/coursefinder-admin #2251](https://github.com/msinghbs-ai/coursefinder-admin/pull/2251) merged and was read back. At the existing 16:05 check verify register notes and any fresh receipt independently. No new timer.
 
 **Evidence limits.** The file joins distinct queued_code to course_code in [13 Dec baseline](../2026-12-13/S1-BUILD-COHORT-1800.csv) using [14 Dec queue](../2026-12-14/QUEUE-NO-OFFER-INTAKES-1407.csv). Flinders 35 and RMIT 34, historically 28 and 30 respectively with link and fee. [Current signed check](../2026-12-14/QUEUE-263-DATED-INTAKE-CHECK-1530.md) found matching provider fee totals but did not verify links per course. These are investigation candidates only. No inference of eligibility or of a current link from the prior flags.
+
+
+## PC-V73-20261214-18
+
+14 Dec 2026 · 16:24 AEDT · CSU offering-status regression and first post-s1952 intake queue test · records only; no new authority
+
+CALLING CHAT: SS-Programme-Control
+CALLING AGENT / MODEL / EFFORT: Codex / GPT-6 / Not exposed
+PASSING TO CHAT: COORD-S1, S1-Build, S1-UniFinder-Recovery and S1-Feedback-Closure
+REQUIRED AGENT: Current lane owner
+RECOMMENDED MODEL: Highest available
+RECOMMENDED EFFORT: High
+ASSIGNMENT: Preserve the reopened feedback rows, identify the first failed writer/configuration stage, and trace the first six post-s1952 intake keys. Use existing signed evidence and registered outboxes only.
+RETURN RESPONSE TO: SS-Programme-Control through the existing Admin mailboxes with actual timestamp, evidence link, owner and next action. No acknowledgement-only PR or duplicate timer.
+
+**New verified regression record.** [S1-Feedback-Closure #2260](https://github.com/msinghbs-ai/coursefinder-admin/pull/2260) records that feedback rows 795, 797 and 798 were closed on 9 Dec as CSU courses not open to international students, but signed Admin and Portal now show courses **117253G, 117250K and 107739A** open to international students with 2027 fees. All three course records show an update at 10 Dec 17:39 AEDT, after closure. Feedback correctly changed the rows to **Retest required** and preserved their history. Totals become 827 / 195 closed / 50 held / 582 remaining after merge. This is a demonstrated feedback regression, not yet a proved source, configuration or shared-writer fault.
+
+1. **COORD-S1:** under the original feedback IDs, reconcile the 10 Dec 17:39 change from existing signed writer/container/configuration events. Return the responsible route, before/after international flag, receipt/event identity and whether the change was university configuration or a shared writer. Do not fetch the CSU pages, issue a new probe or infer the official offering status.
+2. **S1-Build:** if COORD-S1 shows one shared writer path changed all three records, identify its first failed guard and provide the minimal existing reproduction. Do not branch or deploy a correction from this instruction.
+3. **S1-UniFinder-Recovery via COORD-S1:** act only if the evidence classifies this as CSU configuration. Claim the three exact codes, use existing authorised evidence, preserve current values and return a tested configuration suggestion. No mapping save, rebind, source read, capture, replay or admission.
+4. **S1-Feedback-Closure:** keep all three rows reopened until the owner returns an official-status result and the signed Portal/Admin state is reconciled. Do not re-close from the catalogue flag alone.
+
+**Production path carried forward.** COORD-S1's 16:01 run and S1-Build's 16:10 telemetry show 54 link receipts but no net link or priority gain, the thirteenth closed hour without a priority gain. The no-row-offered intake queue rose 4,143→4,149 because six resolved keys arrived at 15:30, the first new keys since Engine-IntakeRowIdentity went live. S1-Build already owns the trace of those six and the first `keep_last_approved` event under PC-V73-20261214-17; do not open duplicate work. Recovery's 69 Flinders/RMIT candidates remain unclaimed at this cut. A silent Recovery mailbox is not an engine outage, but owner pickup is still required.
+
+No SQL, database/RPC call, source-page read, capture, Pilot or production write, setting, schedule, protected decision, restoration or new approval is granted.
