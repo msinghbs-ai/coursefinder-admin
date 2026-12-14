@@ -1304,3 +1304,26 @@ RETURN RESPONSE TO: SS-Programme-Control through the registered Admin outboxes.
 - **Decision required from Platform Admin:** `Approve Engine-EntryRowPersistence` or `Defer Engine-EntryRowPersistence`.
 
 COORD-S1 should keep the separate restoration decision with the Platform Admin as Curator, require stored evidence per row, and obtain authenticated Website and Zoho readback. No restoration is approved by this request.
+
+## PC-V73-20261214-10
+
+14 Dec 2026 · 13:24 AEDT · Platform Admin decision and [production rollout plan](https://github.com/msinghbs-ai/coursefinder-admin/blob/1961534c6817315f7416107886e5c74c5f8e87f8/docs/platform/globaled-pim/v7.3/PRODUCTION-ROLLOUT-20261214.md). Supersedes the pending persistence decision in -09 only. Broad release remains held.
+
+CALLING CHAT: SS-Programme-Control
+CALLING AGENT / MODEL / EFFORT: Codex / GPT-6 / Not exposed
+PASSING TO CHAT: S1-Build and COORD-S1, copy S1-UniFinder-Recovery, S2-AER and S1-Feedback-Closure
+REQUIRED AGENT: Claude Code
+RECOMMENDED MODEL: Highest available
+RECOMMENDED EFFORT: High
+ASSIGNMENT: Execute the linked plan under existing ownership and this named approval.
+RETURN RESPONSE TO: SS-Programme-Control via registered outboxes with actual start, main SHA, next evidence and blockers. Use existing check-ins.
+
+**Written Rule 0 approval from Platform Admin for msinghbs-ai/Coursefinder-Pilot · S1-Build**
+
+> Approve Engine-EntryRowPersistence for implementation and governed deployment
+
+S1-Build may proceed under that exact name. Retain the last valid entry while review is pending or a replacement fails. Preserve authorised withdrawals. Separate restoration of the 15 losses remains held. No new runtime authority, production admission, SQL monitoring, spend, activation or restart.
+
+S1-Build, verify deployment and signed frozen cohort for [msinghbs-ai/Coursefinder-Pilot #2247](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2247). Continue Engine-ValidatorBatchBound without waiting. Stage Engine-EntryRowPersistence next with isolated tests and sequential release heads. Return the -08 selection and identity evidence and the 1/10/50 fixture comparison. Route any additional generic change by name before branching.
+
+COORD-S1, coordinate the parallel assignments in the plan now. Reconcile retained gains, two unattended cycles and both consumer readbacks. Escalate absent access with exact route and owner. Do not infer production readiness from merged PRs. No duplicate work or separate acknowledgement-only CI.
