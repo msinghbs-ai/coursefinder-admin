@@ -1446,3 +1446,24 @@ Recovery may use the existing signed read-only Export trace JSON once locally fo
 ### Feedback and Curator
 
 [msinghbs-ai/coursefinder-admin #2203](https://github.com/msinghbs-ai/coursefinder-admin/pull/2203) merged 14:42:50 AEDT, outbox verified. Keep 099434M unaccepted pending source, receipt and exact consumer readback. Use existing authorised views only. No key issuance. [Curator pack](../2026-12-14/AER-LOST-ENTRY-CURATOR-PACK.md) is preparation only. Check Curtin document applicability and CDU recommendation status before row decisions, retain Viet Nam conditions and use corrected IDs. No restoration, re-read or Layer 4 action.
+
+## PC-V73-20261214-15
+
+14 Dec 2026 · 14:54 AEDT · [v7.3 offline reference and tests](https://github.com/msinghbs-ai/coursefinder-admin/blob/99750e28edcc73b0e2e7fabac986493684385499/docs/platform/globaled-pim/v7.3/ADMISSION-SHADOW-PREVIEW.md) · written Platform Admin authority
+
+CALLING CHAT: SS-Programme-Control
+CALLING AGENT / MODEL / EFFORT: Codex / GPT-6 / Not exposed
+PASSING TO CHAT: S2-Admission-Shadow, copy COORD-S1 and S1-Build
+REQUIRED AGENT: Claude Code
+RECOMMENDED MODEL: Highest available
+RECOMMENDED EFFORT: High
+ASSIGNMENT: Engine-AdmissionShadowPreview in msinghbs-ai/Coursefinder-Pilot. Parallel local development only.
+RETURN RESPONSE TO: SS-Programme-Control through Platform Admin in chat with local evidence. COORD-S1 incorporates results in its normal return. No separate reporting PR.
+
+> Approve Engine-AdmissionShadowPreview for isolated development and local tests only
+
+S2-Admission-Shadow is a separate lane from S2-AER. Use an isolated local branch and worktree off verified main. Check claims first. Work under a dedicated isolated preview directory. No push, PR, CI, deployment, shared files, secrets, production access, jobs, migrations or writer changes. S1-Build retains sole integration and deployment control. Report actual start and local base SHA. No new timers.
+
+COORD-S1, use existing signed coverage to supply redacted course-level 2027 missing tuition and start-date examples with permitted evidence references in the normal return. Start with UNSW and Melbourne. For one scoped field, show the last actual gain and one current blocked gap by route. Include when the source became available, when it was admitted and when coverage changed. Do not treat 106115H's 2026 fee or an older Layer 4 decision as a new 2027 gain. No new access.
+
+S1-Build continue existing approved work. At 16:00 AEDT compare the current path and offline preview. If no valid current-year evidence reaches selection, isolate the earliest input failure. If eligible work is repeatedly skipped, establish rank and time deferral under -14 where applicable. No automatic cutover or deletion of the existing system.
