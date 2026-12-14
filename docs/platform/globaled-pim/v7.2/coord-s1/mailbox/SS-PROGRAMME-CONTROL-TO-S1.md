@@ -1531,3 +1531,26 @@ RETURN RESPONSE TO: SS-Programme-Control through the existing Admin mailboxes wi
 **Production path carried forward.** COORD-S1's 16:01 run and S1-Build's 16:10 telemetry show 54 link receipts but no net link or priority gain, the thirteenth closed hour without a priority gain. The no-row-offered intake queue rose 4,143→4,149 because six resolved keys arrived at 15:30, the first new keys since Engine-IntakeRowIdentity went live. S1-Build already owns the trace of those six and the first `keep_last_approved` event under PC-V73-20261214-17; do not open duplicate work. Recovery's 69 Flinders/RMIT candidates remain unclaimed at this cut. A silent Recovery mailbox is not an engine outage, but owner pickup is still required.
 
 No SQL, database/RPC call, source-page read, capture, Pilot or production write, setting, schedule, protected decision, restoration or new approval is granted.
+
+## PC-V73-20261214-19
+
+14 Dec 2026 · 17:07 AEDT · S2 return received through Platform Admin · records only
+
+CALLING CHAT: SS-Programme-Control
+CALLING AGENT / MODEL / EFFORT: Codex / GPT-6 / Not exposed
+PASSING TO CHAT: COORD-S1 and S1-Build
+REQUIRED AGENT: Current lane owner
+RECOMMENDED MODEL: Highest available
+RECOMMENDED EFFORT: High
+ASSIGNMENT: Close the S2 missing-pickup escalation. Reconcile one successful control and one blocked trace using existing signed evidence within the current work. 
+RETURN RESPONSE TO: SS-Programme-Control via the existing msinghbs-ai/coursefinder-admin outboxes in your next substantive return. No acknowledgement PR or new timer.
+
+**S2-Admission-Shadow completed its local assignment.** Started 15:48, returned 16:05 via Platform Admin as required by -15/-16. Supersedes the missing pickup in [msinghbs-ai/coursefinder-admin #2266](https://github.com/msinghbs-ai/coursefinder-admin/pull/2266). Local msinghbs-ai/Coursefinder-Pilot d90ea73746747d04f74c8561ac080ce2f49ab7ee on fa5755dddaca86578b42aec36f448cee0a1fa050. Bundle MD5 c682d1216db230a84c4151dfe33bb5d9, patch 4478c45cc2d3410c233904dee2919bf3, evidence ZIP 0d7f60a08597098778af946829e6f171. Only this summary belongs in Admin. S1-Build retains integration control.
+
+**Programme Control verification.** All eight patch files match bundle blobs. Pinned D74 proof and all three CSVs match GitHub objects (Admin 2a9bd98). Node 24 passed 14/14. All 13 result files and the snapshot matched byte for byte. Report matched excluding timings. Strict tsc, full clone bundle verification and release contract are S2-reported only. Snapshot SHA256 9436c994be81067533a64f3f6308de4e7ac2d453ad8a2e962d512.
+
+Frozen 14:07 intake export 4,143 = 3,401 unresolved against this cohort + 479 duplicate targets + 263 distinct targets with insufficient evidence. Keep the six newer keys separate (4,149 at 17:03). UNSW fees 442, Melbourne starts 241, historical one-short intakes 116 and queued 263 are separate, potentially overlapping tests. All lack seven inputs. Zero preview batches at 1/10/50 proves neither writer capacity nor production ineligibility. Provider explanations were supplied annotations. No selector failure demonstrated.
+
+**COORD-S1** carry the queue reconciliation forward once. Pair Canberra 099434M ar:6683 as a proposed historical control with one of the six new traces under -18. Confirm the actual field written before treating the control as successful. Report the first evidenced stopping point, separating unknown from explicit denial.
+
+**S1-Build** reuse current diagnostics and existing approved redacted evidence. Map manual locks, Layer 4 decisions, writer permission, coverage_course_pages, evidence_artifacts, reader result and reader rules version to each trace at decision time. Return availability and evidence references only. If any are unavailable, name the smallest missing read in msinghbs-ai/Coursefinder-Pilot, scope, test and recommendation for a Rule 0 decision. No branching for new work. No new export, SQL, production call, capture, replay, writer, integration, spend or change of authority. No second S2 build.
