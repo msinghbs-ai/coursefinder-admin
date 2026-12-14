@@ -1647,3 +1647,31 @@ RETURN RESPONSE TO: SS-Programme-Control via the existing S1-Build outbox, copy 
 - COORD-S1 must keep these acceptance defects separate from the fifteen-hour net-admission result. Do not re-close row 207 from the details view alone.
 - This is records and routing only. It grants no Pilot branch, implementation, deployment, source read, database call, production action, setting, schedule or approval.
 
+## PC-V73-20261214-22
+
+14 Dec 2026 · 18:25 AEDT · Batch 20 reader review · distinct Adelaide English candidate routed for integration recheck · records only
+
+ORIGIN: overnight reader-draft review requirement; existing branch `pc-aer-scholarship-pilot-review-20261203`, [commit ad5fb3d](https://github.com/msinghbs-ai/coursefinder-admin/commit/ad5fb3d9fb51af75dbe54ec752b35e328160c7ec).  
+PASSING TO: COORD-S1 and S1-Build. S1-Build remains sole integrator.  
+STATUS: **READY FOR INTEGRATION RECHECK**, not approved, invoked, written, deployed or accepted.
+
+**Programme Control file review.** Batch 20 contains one distinct existing-reader candidate for Adelaide University English components:
+
+- 30 unique `ROW_SUPERSEDES` course IDs in job `b8f23ccd-35a6-4094-a9ac-4f439b09c142`; zero course-ID overlap with Batch 16's 27 Adelaide cases.
+- All 30 use reader `8932310b5ecc`, active mapping v19 `1db588e5…e7a0a2`, rules `313af6ae…7f866`, manifest settings `47306a3b…a258` and result settings `bc6802b9…cf31f`.
+- The case file has 30 distinct official `adelaide.edu.au` URLs and 30 64-character evidence hashes. It records 30 active registrations, 30 current active IELTS rows, international-view proof 30/30, no manual lock, locked update, Layer 4 item or same-job receipt.
+- Candidate overall scores are preserved: 21 at 6.5 and 9 at 7.0. Minimum components are 22 at 6.0, 1 at 6.5 and 7 at 7.0. Preserve exceptions exactly: 115794E stays overall 7.0/components 6.0; 115927H stays overall 7.0/components 6.5.
+- Negative controls 115954E and 115962E are `FIELD_ALREADY_FILLED` and must remain unchanged.
+- Newcastle fees, UTS English and ECU English remain held for target-year/basis, evidence/binding and draft-mapping reasons respectively.
+
+Programme Control verified internal file consistency and Batch 16 non-overlap only. It did **not** execute `checks.sql`, query a database, re-read a source page, invoke a service or independently reproduce the branch author's Supabase measurements.
+
+**Handoff.**
+
+1. **COORD-S1:** register this as a distinct candidate and give it to S1-Build within the existing integration order. Do not call it an admission or a live fix.
+2. **S1-Build:** before any invocation, recheck the exact job, reader/settings pins, sole active mapping and rules, all 30 evidence identities/hashes/URLs, active registrations, current rows, protections, Layer 4 state, zero Batch 16 overlap and zero same-job receipts. Return any changed pin or failed guard rather than continuing.
+3. The proposed bounded existing service is `security.d74_english_batch_v1` for provider `de2201a1-69ee-40ff-b6aa-0e54e535e6c0`, job `b8f23ccd-35a6-4094-a9ac-4f439b09c142`, year 2027, limit 30. **This instruction does not authorise invoking it.** Use it only under existing named integration/write authority.
+4. Acceptance requires all 30 overall scores unchanged, only the exact course-specific four-component objects completed, both negative controls untouched, traceable receipts, canonical readback, Website/Zoho parity where authorised and an identical repeat producing zero new value writes.
+
+No new Pilot branch, SQL, database/RPC call, capture, source read, service invocation, canonical or consumer write, Layer 4 action, setting, schedule, spend, deployment or approval is granted.
+
