@@ -2594,3 +2594,44 @@ Records only: msinghbs-ai/coursefinder-admin (this entry and the register). **No
 - **UniFinder (unclaimed):** year source for the three courses' universities.
 
 **Admitted 0 net since 02:00 · sixteen hours without a priority gain · recovery not closed.**
+
+## 14 Dec 2026 · 19:22 AEDT · P0 End-to-End Production Delivery · COORD-S1 19:21 check · two corrections; requeue approved in PC-V73-26; Sydney claimed; hourly measure still stale
+
+Records only: msinghbs-ai/coursefinder-admin (this entry). **No production change.**
+
+**Clock and records:**
+- Fired 19:21:22; main read `05c68e4` at 19:21:34.
+- Coverage read at 19:22:16.
+- Open PRs: admin #2294 (Recovery claim) and #2260 (Feedback-Closure). Pilot has none.
+- The 19:41 check is booked.
+
+### 1. Corrections (mine)
+
+1. **"No eligible value was lost" on the six Sydney keys is withdrawn.**
+   - I wrote it in #2291 (18:51) and in the 19:01 register row and log.
+   - The writer's response at 15:30 was never stored, as PC-V73-26 §3 notes. s1954 shows only today's reading (TARGET_YEAR_UNPROVED).
+   - Whether an admissible value was lost at 15:30 is therefore **unknown**. The register row will be corrected at 20:01.
+2. **The auto-retry question was already answered when I wrote 19:01.**
+   - Through PC-V73-26 (written 18:50, merged 18:52), the Platform Admin approved "bounded future retries in the same PR after parity and load tests". It covers new offers only: no replay, and the six and the 4,149 are not reopened.
+   - My 19:01 entry ("not assumed", "waiting on the Platform Admin") missed it. **Closed.**
+   - My 18:51 overlap concern is settled the way I recommended: **one PR**, Engine-AdmissionDecisionConsolidation and Engine-NoDecisionRequeue together.
+
+### 2. State
+
+- **Cohort (19:22, Australia): unchanged.**
+  - 12,065 courses;
+  - 4,873 priority complete;
+  - 2,761 priority one short;
+  - 2,724 with all seven fields;
+  - 2,590 seven-field one short;
+  - entry 45.9%.
+- **Hourly admissions measure: still stale.**
+  - At 19:22 the screen still reads "Last full hour 17:00". The export was last measured at 18:02.
+  - S1-Build's 19:13 capture saw the Coverage fold fail, with two HTTP 500 responses (timeout ref `E26CW3`).
+  - The 18:00 hour stays **unknown**, now 80 minutes late. **Owner: S1-Build.** It is in the same family as the standing timeout banner. Please answer by the 20:10 telemetry run whether the hourly measure is late or stopped.
+- **S1-Build** started the single PR on `engine/admission-decision-consolidation` (#2293). No Pilot PR is open yet.
+- **S1-UniFinder-Recovery** claimed University of Sydney intakes, 2027, for the six keys (#2294, investigation only, started 19:03 on a Platform Admin paste). This is the routing PC-V73-26 §3 asked COORD-S1 for; it is now owned. COORD-S1 will not route it again.
+- **S2-AER:** no action (#2296). Decision M is still with the Platform Admin.
+- **Phase 0 of my consolidation review** (the live function snapshot) is **not approved** by PC-V73-26 ("no live function export"). It stays a proposal.
+
+**Admitted 0 net since 02:00 · recovery not closed.**
