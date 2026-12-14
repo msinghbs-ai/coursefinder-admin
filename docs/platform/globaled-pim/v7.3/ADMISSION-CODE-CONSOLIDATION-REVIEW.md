@@ -100,3 +100,38 @@ tests/uat/admission/          one contract spec per stage, replacing the per-cha
 2. **Phase 1 named approval** ("Engine-AdmissionSourceCanonical"). Recommended after s1954's signed run.
 3. **The rule "no in-place text edits of live functions" from phase 1 on.** Recommended: yes. It is the main source of code liability.
 4. **Phase 4 (shared writer core):** design note first, then a separate decision.
+
+## 8. Reconciliation with PC-V73-25 (added 18:51 AEDT)
+
+Programme Control's audit (#2289) and the Platform Admin's decision for **Engine-AdmissionDecisionConsolidation** ("Approve implementation and governed deployment after parity tests") came in while this review was being written.
+
+**Agreed:**
+- Historical migrations stay intact; the change is a forward migration.
+- The scope is narrow: one shared exact intake identity match, and "no matching decision" kept distinct from "earlier decision with a null reason".
+- The eight decision-matching cases, parity tests, a rolled-back rehearsal, green main and a signed post-merge check.
+
+**Two points to add within that scope (no new authority):**
+
+1. **Take the bodies from live, not from the 25 files.**
+   - Programme Control's counts (127 declarations, 5 repeated names) leave out in-place text edits, and its audit says so.
+   - Across the whole repository, 94 migrations edit live functions in place.
+   - The forward migration should therefore start from the live definition: the md5 pre-check as now, ideally with a phase 0 snapshot. It should write a **full `create or replace`**, not another in-place text edit, so the consolidated match exists in git as readable code.
+2. **Record what is retired** in `pipeline.component_register` (`retiring`, `replaced_by`) in the same change. Drop it later by paste file only.
+
+**Overlap to settle before S1-Build branches:**
+- S1-Build's proposed **Engine-NoDecisionRequeue** (#2288) changes the same complete-pass branch of `admit_ready_tick_v1`:
+  - it records the writer's own return (`NO_WRITER_DECISION`);
+  - it keeps the key ready with a back-off.
+- PC-V73-25 says "Do not auto-retry".
+- Two pull requests on one function at the same time would collide.
+- COORD-S1 recommends:
+  - **record the writer's return inside the approved consolidation**, because it is the same "absent versus decided" distinction;
+  - **decide the back-off requeue separately.**
+
+**Not covered by the approval** (sections 3 to 5 stay separate decisions):
+- canonical `schema/admission/` files and the drift check;
+- retiring the 11 superseded versions;
+- splitting `coverage-sweep/index.ts`;
+- one shared writer core;
+- test consolidation;
+- the `layer1-ca-*` functions.

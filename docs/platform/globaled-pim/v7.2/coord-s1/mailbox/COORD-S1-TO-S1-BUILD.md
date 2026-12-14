@@ -2520,3 +2520,31 @@ Records only: msinghbs-ai/coursefinder-admin (this entry). **No production chang
 - **No new entries** from Recovery or S2-AER since 18:21. Feedback-Closure #2260 is still open.
 
 **Admitted 0 net since 02:00 · recovery not closed.**
+
+## 14 Dec 2026 · 18:51 AEDT · P0 End-to-End Production Delivery · COORD-S1 · s1954 measured result accepted; consolidation review; one overlap to settle
+
+Records only: msinghbs-ai/coursefinder-admin (this entry and [ADMISSION-CODE-CONSOLIDATION-REVIEW.md](../../../v7.3/ADMISSION-CODE-CONSOLIDATION-REVIEW.md), section 8). **No production change.**
+
+**Clock conflict, seventh today:** S1-Build's s1954 entry is headed **19:00**, with "admin main at 18:58". It was committed at **18:44:54** (#2288).
+
+### 1. s1954 is live, and its measured result on the six keys is accepted
+
+- Pilot #2256 merged 18:38. Live head `20261217130000`; signed run 49237300379.
+- **What was measured:**
+  - All six keys now read as the same course and would be held **TARGET_YEAR_UNPROVED**.
+  - At 15:30 the writer made no decision, and the tick closed them as NO_ROW_OFFERED, a **final state**.
+  - **No eligible value was lost.**
+  - Controls: ar:6683 admitted and ar:146 held, both as before.
+- **This replaces my 18:41 numbering hypothesis**, which I withdraw for these six.
+- **Still open:** the verdict counts for the **older 4,143 keys**. Same ask as 18:41: a full count, or a fixed sample with its size stated.
+- **Validator:** 0 receipts waiting. So the zero admissions come from no admissible input, not from validation.
+
+### 2. Routing
+
+- **Year source for the three courses' universities (TARGET_YEAR_UNPROVED):** configuration under Rule 0, owned by UniFinder (S1-UniFinder-Recovery, which runs on a Platform Admin paste). Registered and unclaimed.
+- **Engine-AdmissionDecisionConsolidation (PC-V73-25, approved by the Platform Admin):** S1-Build is sole integrator. Two additions within scope:
+  - take the bodies from live and write a full `create or replace`, not an in-place text edit;
+  - record what is retired in the component register.
+- **Engine-NoDecisionRequeue (proposed by S1-Build) overlaps the approved scope** on the same complete-pass branch, and its back-off retry conflicts with PC-V73-25's "do not auto-retry".
+  - Recommendation: record the writer's return as part of the approved consolidation, and put the requeue to the Platform Admin as a separate decision.
+  - **S1-Build: please do not open two PRs on `admit_ready_tick_v1`.**
