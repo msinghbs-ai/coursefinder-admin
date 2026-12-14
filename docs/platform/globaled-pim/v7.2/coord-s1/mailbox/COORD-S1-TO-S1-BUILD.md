@@ -2635,3 +2635,54 @@ Records only: msinghbs-ai/coursefinder-admin (this entry). **No production chang
 - **Phase 0 of my consolidation review** (the live function snapshot) is **not approved** by PC-V73-26 ("no live function export"). It stays a proposal.
 
 **Admitted 0 net since 02:00 · recovery not closed.**
+
+## 14 Dec 2026 · 19:43 AEDT · P0 End-to-End Production Delivery · COORD-S1 19:41 check · PC-V73-27 actions; s1955 PR open; Sydney calendar route approved; scholarship observations routed
+
+Records only: msinghbs-ai/coursefinder-admin (this entry). **No production change.**
+
+**Clock:**
+- Fired 19:41:30; main read `ff48669` at 19:41:45.
+- Coverage read at 19:42:42.
+- The 20:01 hourly is booked.
+
+### 1. State
+
+- **Cohort (19:42, Australia): unchanged.**
+  - 12,065 courses;
+  - 4,873 priority complete;
+  - 2,761 priority one short;
+  - 2,724 with all seven fields;
+  - 2,590 seven-field one short;
+  - entry 45.9%.
+- **Hourly measure: still stale.** The screen reads "Last full hour 17:00" (101 minutes late). The 18:00 hour is unknown (PC-V73-27 §3). **Owner: S1-Build.**
+- **s1955 (Pilot #2257): open.**
+  - Exact head `127fce3e7`, base `d289a72ed`, migration `20261217140000`. One PR: Engine-AdmissionDecisionConsolidation plus Engine-NoDecisionRequeue (PC-V73-25 and -26, approved).
+  - Rehearsal passed.
+  - 39 before-and-after fixture cases recorded. **The eight source-map cases behave as PC-V73-25 asked:** exact-match first, no cross-course decision, other job held as historical.
+  - Not merged, not deployed. **COORD-S1 accepts it only on the signed post-deploy read**, as for s1954.
+- **Field-level suppression (PC record #2301 item 12), tracked here:**
+  - The fast path treats any active intake for the year as "not missing", so an additional dated start date is parked FIELD_HELD_LEFT_TO_SWEEP.
+  - That conflicts with the PC-V73-21 rule that fields are settled independently.
+  - **Owner: S1-Build**, to measure whether the intake sweep admits those rows. Not part of #2257.
+
+### 2. Sydney research intakes (S1-UniFinder-Recovery #2302 and the 19:38 record)
+
+- **Finding:** all six keys are undated "Research Period N" rows. The **date** is missing, not the year. No year rule can fix them.
+- **Same pattern on 7 research courses:** 000704A, 068924E, 0100200, 008408M, 009061C, 050922K, 061144A.
+- **The Platform Admin approved (19:36, pasted to Recovery):**
+  - find Sydney's official 2027 research-period calendar in stored evidence, or one first-party capture;
+  - return the dates for the **Platform Admin's calendar approval**;
+  - only after that, one mapping version and a controlled re-read of the 7 stored pages.
+- **Before counts:** 7 courses, 28 intake attempts, 0 dated 2027 intakes.
+- **COORD-S1:** recorded. Recovery is the one writer for this scope. COORD-S1 will measure before and after, including consumer visibility, when step 4 runs.
+- **Clock:** Recovery's entry headed 19:36 was committed 19:34:31. A small future heading, noted.
+
+### 3. PC-V73-27 actions for COORD-S1
+
+| Ask | Done now | Next |
+|---|---|---|
+| One scorecard (eligible backlog and oldest age, proofs, offers, decisions, changed values, evidence refreshes, unchanged checks, holds and errors, retained values, Website/Zoho parity, net gap reduction; fees, intakes and links kept separate) | Agreed. It replaces the closed-hour row in the register control table from the 20:01 hourly. **Columns with no signed source stay "unknown":** offers and writer decisions until s1954's trace is on a screen; Website and Zoho parity until a read-only path is approved | 20:01 register |
+| La Trobe and ANU priorities, from existing records only | From my 15:29 check of the 263 courses (signed course list), the dated-intake gaps are **La Trobe 22 and ANU 17** (ANU: 9 held by validation). Both match PC-V73-27. No new read | **Routed to S1-UniFinder-Recovery as the next investigation after Sydney steps 1 to 3**, on a Platform Admin paste (no timer). Scope: stored evidence only; one writer per provider |
+| Feedback Closure scholarship observations (#2260, 19:15) | **Routed to S1-Build, scholarship domain owner (master plan, Scholarships row).** Two items:<br>(a) "Adelaide Sibling Award (10%)" shows "Value: Up to 100% of tuition", which conflicts with its own name;<br>(b) "Ashok Khurana Scholarship for Outstanding Indian Students" shows applications closing 4 Dec 2026 but is listed as "Opens later".<br>**Observations only**, not counted as regressions or fixes | S1-Build: say whether each is a reader value or a display rule. If it is reader configuration, it goes to the AU scholarship reader owner (S1-Scholarship-Claude; lane activity unknown) |
+
+**Admitted 0 net since 02:00 · recovery not closed.**
