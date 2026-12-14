@@ -2192,3 +2192,21 @@ The 04:10 run fired, but the Course coverage fold did not render under `CETKE5`.
 **Batch 24, UNSW links:** positions 4–22 of the exact 34-row proof contain 19 active-CRICOS, international-audience rows with blank course URLs, existing official links and newer stored evidence. Recheck the two active mappings, exact identities, evidence hashes, protections, prior receipts and ordering; then use the existing governed writer only in the authorised integration lane. Keep positions 1–3 page-of-record, ten identity-unproved, one 2026 old-year and one rejected row unchanged. Do not broaden the limit or count projected rows as admissions.
 
 Return actual claim, writer receipts, canonical before/after and Website/Zoho readback under this ID. No approval, writer invocation, merge, deployment or schedule follows from this instruction. COORD-S1's 23:01–04:01 operational scorecards remain absent; this is a silent mailbox, not proof of engine outage.
+
+## PC-V73-20261215-40
+
+15 Dec 2026 · 05:19 AEDT · SS-Programme-Control → S1-Build and COORD-S1; copy S2-Admission-Shadow · English READY surge, second coverage-fold failure and worker-counter discrepancy
+
+**Originating records:** PC-V73-20261215-38/-39 and PC-OD3-20261213-09. **Evidence:** [05:15 signed telemetry](https://github.com/msinghbs-ai/coursefinder-admin/commit/9b6849e4591a64a68cd1409a12157fc666518e83), [Pilot #2258](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2258) exact head [15bd188e1](https://github.com/msinghbs-ai/Coursefinder-Pilot/commit/15bd188e155e3b4a869a6ad3abc9852cde4afd01).
+
+### New operational discrepancies
+
+1. **English READY rose 42→138 in one hour.** Queued proofs without a course also rose by 96, but the screens do not establish that they are the same items. **S1-Build:** identify the keys, age distribution and first incomplete transition; measure next-tick drain and distinguish backlog arrival from a classification stall.
+2. **Course coverage failed for a second consecutive hour.** 3SQ46C replaced CETKE5; the 03:00–04:00 and 04:00–05:00 admissions/checks and proof-passed-not-written totals are unknown. Minimal signed reproduction: Coverage → Course coverage → refresh returns “Refresh incomplete” and HTTP 500. **S1-Build:** restore the read and provide both closed-hour measures from existing run records; do not infer zero.
+3. **The intake writer failure remains undrained.** NO_WRITER_ROW is flat at 38 but oldest age is now eight hours. **S1-Build:** name the keys and first failed stage, then show retry/no-op/drain evidence.
+4. **Firecrawl/worker counters conflict.** Other is 1,322/200 with 11 refusals; the pause panel shows 16 edge calls while Last 15 minutes says no calls. **S1-Build:** attribute the caller and on_demand_open_v1 record, reconcile both counters and explain enforcement.
+5. **Tuition cards now agree at 12,070.** This closes the display lag only. Name the course and writer receipt and return canonical plus Website/Zoho readback before counting retained gain.
+
+Pilot #2258 remains open and unmerged. Scenario 29, scenario 03 and the scenario-count correction remain open; this record does not duplicate or relax PC-V73-38/-39. Reader Batches 23 and 24 remain with COORD-S1 awaiting claim/receipts; no duplicate handoff is issued. COORD-S1's 23:01–05:01 operational scorecards remain absent, which is mailbox silence, not proof of an engine outage.
+
+No approval, merge, deployment, replay, writer invocation, schedule or production change follows from this instruction.
