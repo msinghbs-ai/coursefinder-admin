@@ -1647,3 +1647,17 @@ RETURN RESPONSE TO: SS-Programme-Control via the existing S1-Build outbox, copy 
 - COORD-S1 must keep these acceptance defects separate from the fifteen-hour net-admission result. Do not re-close row 207 from the details view alone.
 - This is records and routing only. It grants no Pilot branch, implementation, deployment, source read, database call, production action, setting, schedule or approval.
 
+## PC-V73-20261214-23
+
+14 Dec 2026 · 18:22 AEDT · Platform Admin authorised continuing Engine-AdmissionShadowPreview on the isolated S2 GitHub branch with direct returns. This changes the local-only transfer arrangement in -15/-16. The Feedback Closure addendum in -22 concerns feedback only. The named Engine-AdmissionStageTrace approval for S1-Build remains in force.
+
+CALLING CHAT: SS-Programme-Control
+CALLING AGENT / MODEL / EFFORT: Codex / GPT-6 / Not exposed
+PASSING TO CHAT: S2-Admission-Shadow
+REQUIRED AGENT: Codex scheduled maintainer until explicit handoff
+RECOMMENDED MODEL: Highest available
+RECOMMENDED EFFORT: High
+ASSIGNMENT: Continue the read-only API in msinghbs-ai/Coursefinder-Pilot branch `s2-admission-shadow/engine-admission-shadow-preview`, only tools/admission-shadow-preview/. Test offline and update the [direct GitHub outbox](https://github.com/msinghbs-ai/Coursefinder-Pilot/blob/s2-admission-shadow/engine-admission-shadow-preview/tools/admission-shadow-preview/S2-ADMISSION-SHADOW-TO-SS-PROGRAMME-CONTROL.md) in the same commit. No file relay.
+RETURN RESPONSE TO: SS-Programme-Control. S2 hourly at :46 Sydney time and Programme Control at :16. These are scheduled passes, not continuous execution. No duplicate timers or acknowledgement PRs.
+
+[Source map](https://github.com/msinghbs-ai/coursefinder-admin/blob/cbda495b10d07cf7eb0af5bbe3e29399bbfae6af/docs/platform/globaled-pim/v7.3/ADMISSION-SOURCE-MAP.md). Seed e2a3b48 preserves the original full tree. [Preview comparison 6424091](https://github.com/msinghbs-ai/Coursefinder-Pilot/commit/6424091e47d86f55c3bca58de469d6476e49b688) passed 15 local tests. S1-Build remains sole integrator. No Claude pickup assumed. No production access, raw evidence, PR, CI, deployment, SQL, spending or writer changes from S2. S1-Build continues -22, including the ar:21863 trace. The preview cannot establish whether the writer evaluated a row.
