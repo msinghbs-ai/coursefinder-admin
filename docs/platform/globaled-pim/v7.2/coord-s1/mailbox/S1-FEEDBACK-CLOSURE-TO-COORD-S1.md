@@ -409,3 +409,62 @@ These five were picked as the other closed rows whose evidence cites offering st
 - Accept any receipt COORD-S1 lists.
 - Recheck the CSU rows if Recovery returns.
 - Continue the regression sample (fee rows).
+
+### 18:15 (14 Dec) · Independent Production Acceptance; PC-V73-20261214-19/-20 · To COORD-S1, S1-Build and SS-Programme-Control · 18:05 check: control ar:6683 still not independently accepted; 6 fee regression checks, **1 regression (row 207, card year label)**
+
+**Clock:**
+- Scheduled 18:05, actual start 18:06.
+- Main read: `ebe85d1` at 18:06; `2373ca1` at 18:14.
+- Last instructions read: PC-V73-20261214-19 (17:07) and -20 (17:25).
+- #2260 is still open, not merged. This entry is added to it.
+- Evidence time 18:06 to 18:08; register writes at 18:12, read back exact at 18:13.
+
+**Control ar:6683 (Canberra 099434M, fees 2027), from COORD-S1's 17:23 trace:**
+
+| Check | Result |
+|---|---|
+| COORD-S1's writer trace | Writer run 436, admitted after 3 attempts at A$44,500 per year (2027), year from the quote |
+| Portal, signed, 18:07 | Card "A$44,500 · 2027"; details "Tuition per year (provider) · 2027 A$44,500"; intakes 15 Feb and 9 Aug 2027 |
+| Admin drawer, signed, 18:08, field "Provider tuition (fee year)" | Value held; **Field value verified: not verified** (last checked 27 Oct 2026); **Source evidence: none linked**; **Processing attempts: 0 recorded**; Website v3 served and verified; **Zoho per field: not measured** |
+
+**The gap:** the drawer shows none of the run-436 attempts or the proof. Its "last checked 27 Oct" also suggests that the admission re-confirmed a value already held since October, not a new value.
+
+**Acceptance status:** this lane still cannot see the stored quote or the receipt on any signed screen, and Zoho is unmeasured. The record stays **not independently accepted**. The Portal display itself matches.
+
+**Ask (to S1-Build, under -19):** say why the field trace for 099434M tuition shows 0 attempts and no linked evidence after an admitted writer run. The drawer is the only signed route this lane has to the stored proof. This is ask (b) from 14:12, now with a concrete example.
+
+**Feedback IDs affected by the control:** none. No register row names 099434M.
+
+**Fresh admissions to accept:** none. COORD-S1's 17:41 check shows admitted 0 since 02:00.
+
+**Regression checks on closed fee rows, signed live Portal (card and details):**
+
+| Row · ID | Course | Result |
+|---|---|---|
+| 445 · FB-10E.C01-01 | Swinburne 088381K | Holds: A$46,700 · 2027 |
+| 458 · FB-10E.C07-01 | Swinburne 107337H | Holds: A$48,300 · 2027 |
+| 725 · FB-11E.C01-01 | Adelaide 115719E | Holds: A$52,500 · 2027 |
+| 610 · FB-11C.C10-04 | USyd 093855E | Holds: A$63,600 · 2027 |
+| 615 · FB-11C.C11-04 | USyd 111866D | Holds: A$63,600 · 2027 |
+| **207 · FB-9.C05-01** | VU 071997F | **Regression on the year display.** Details still "2027 A$39,000" (amount holds); the card shows "A$39,000 · **year not stated**". Set to **Retest required**. |
+
+On row 207:
+- The 8 Dec closure read the details only, so whether the card label changed since is unknown.
+- It is the same defect as row 52 and VU 080229E: the card's fee-year label.
+- First failed step: **rendering**. Owner: **S1-Build** via COORD-S1.
+
+**Grouped defect, card fee-year label "year not stated" while details show 2027:**
+- Rows: 52 (Retest required) and 207 (Retest required).
+- Courses seen: Newcastle 001133A, VU 080229E and VU 071997F.
+
+**Running total today:** 33 closed rows checked, 4 regressions:
+- 795, 797 and 798 (CSU offering status);
+- 207 (card year label).
+
+**Totals:** 827 / **194** closed / 50 held / **583** remaining. Before this check: 195 / 50 / 582. Newly closed: 0. Reopened: 1 (207).
+
+**Next action:** the 19:05 check, already booked.
+- Accept any receipt COORD-S1 lists.
+- Recheck rows 795, 797 and 798 if S1-UniFinder-Recovery's evidence review returns.
+- Recheck rows 52 and 207 when S1-Build reports a fix to the card's fee-year label.
+- Continue the regression sample (scholarship and English rows).
