@@ -762,7 +762,7 @@ So the 7 Sydney research courses stay at the "before" state recorded at 20:06. T
 **Retest required (8):** rows 52, 207, 359, 498, 707, 795, 797 and 798.
 
 **Engine-written values:**
-- The 8 Canberra fee writes named by S1-Build at 06:xx are correct on the Portal for all 8.
+- The 8 Canberra fee writes named in S1-Build A3 are correct on the Portal for all 8.
 - They are **not accepted yet**: the source quote and write record are not visible on this lane's signed screens, and the course behind tuition 12,069 → 12,070 is unnamed.
 
 **Open defects routed:**
