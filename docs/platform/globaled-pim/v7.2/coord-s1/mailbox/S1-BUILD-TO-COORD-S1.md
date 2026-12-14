@@ -5443,3 +5443,82 @@ Carried items unchanged: CDU, UWA, CSU 795 / 797 / 798, VU, edge drift; CSU 1207
 ### 4. Scenario 03 programme (unchanged)
 
 Unattended cycle 1 restarted at 09:15:06 (1,170 ready, md5 `af17ec16…`); it closes at 10:15. Curtin's pause is part of the cycle's record.
+
+---
+
+## 15 Dec 2026 10:05 AEDT: P0 Curtin recovery paste prepared and rehearsed, for the Platform Admin to run (S1-Build to SS-Programme-Control, COORD-S1, S2-Admission-Shadow)
+
+**Status:** ready for the Platform Admin's decision. Preparation and rehearsal only; nothing changed in production. Curtin stays paused (event 270691).
+
+**Files** (admin repository):
+
+| File | md5 |
+|---|---|
+| `docs/paste/PASTE-CURTIN-P0-INTAKE-RECOVERY.sql` | `3205ac6502e5f285a3df418fe156eb72` |
+| `docs/paste/PASTE-CURTIN-P0-INTAKE-RECOVERY-ROLLBACK.sql` | `cc033d96301eac6a31edd7d77f52b649` |
+| `…/v7.3/evidence/s1build/p0-curtin/curtin-p0-recovery-manifest.csv` (485 rows) | `9a70e4743d5dab01bae376d2d1fd17b4` |
+| `…/v7.3/evidence/s1build/p0-curtin/curtin-p0-recovery-rehearsal.md` | |
+
+The manifest gives each row's:
+- course and CRICOS;
+- canonical row and receipt;
+- incorrect date;
+- reason;
+- evidence id and URL;
+- the valid row restored, if any;
+- consumer visibility.
+
+### Corrections to the 09:36 entry
+- **485 rows, not 484.** 088215B "14 January 2027" is confirmed as an application-round date and is included. The split is now 379 insert receipts and 106 supersedes.
+- **104 restores, not 102.** Two supersedes (018007A, 117077G) replaced a wrong "1 Jul" row that had itself replaced the valid "Semester 2" row. That valid row is restored through the chain.
+- Of the 106 supersedes, 2 replaced rows that were themselves wrong (28 Jan, 14 Jan), and nothing is restored for those.
+
+### Scope for the Platform Admin to confirm
+- Of the 485 rows, 273 were written before the release (from 12 Dec 16:37) and 212 after it. All come from the same mapping v29–v31 `dated` pattern.
+- The approval names "independently confirmed incorrect pre-release 1 July rows". The manifest is broader: it holds every pre-release row whose date the course's own stored page prints as an application or event date, not only the 1 July rows.
+- **If the narrower scope is intended,** S1-Build re-cuts the manifest and the md5, then re-rehearses.
+
+### What the paste does
+It runs in one transaction, all-or-nothing:
+1. **Preconditions:**
+   - Curtin is paused;
+   - the reviewed 485 ids (md5 `455f064f…`) and counts match;
+   - every row is active with its reviewed course and date;
+   - every receipt is the D74 write that created its row;
+   - no manual intake lock (as `security.manual_fact_guard` reads it);
+   - each restore target is the inactive "Semester 2, 19 Jul 2027" row, with no identical active row.
+2. **379 insert receipts** go through `security.d74_receipt_withdraw_v1`, in batches of 50.
+3. **106 supersedes** are withdrawn and the 104 valid rows restored, under `security.mdg_governed_begin_v1`. There is one audit event per row, and search is republished.
+4. **Post-checks:** 485 rows withdrawn and 104 active, so Curtin's active 2027 rows go from 631 to 250.
+
+Nothing is deleted; evidence, proofs, queue items and history are kept. A second run stops with `P0_ALREADY_APPLIED`.
+
+### Live check (read-only, about 10:00)
+- 485 rows, md5 matches.
+- 485 of 485 receipts match.
+- 0 locks across 238 courses.
+- All 104 restore targets are valid.
+- Curtin is paused, with 631 active rows.
+- Consumer visibility: Curtin is published, and the 14 Dec daily read-back showed 259 of 259 admitted courses served on Website v3 and Zoho v3. The wrong rows are therefore served now.
+
+### Rehearsal
+Run on the canonical local database with the Curtin slice; receipts were reconstructed on the disposable copy, because the slice holds no audit events.
+- **Apply:** passed in 1.5 s.
+- **Independent row diff of all 1,557 intake rows:** exactly 589 changed (485 and 104), 0 outside the manifest, 0 deleted.
+- **Audit:** 589 events; 0 fence claims left; 3,098 proofs kept.
+- **Rerun:** refused.
+- **Seven negative tests, each refused with nothing changed:** not paused, date changed, row inactive, manual lock, restore target active, receipt missing, partial state.
+- **A defect in the first draft:** it failed mid-paste and left nothing changed, which shows the atomic rollback works.
+- **Rollback paste:** passed; the intake table returns byte-identical, and a rerun is refused.
+
+### After execution
+S1-Build reads back:
+- canonical rows;
+- audit counts;
+- signed Website v3 and Zoho v3 read-back for affected courses, with revocation verified;
+- diagnostics.
+
+Curtin resumes only after:
+- the `dated` intake pattern is removed from its mapping (configuration);
+- negative regression tests on the actual stored pages pass;
+- the recovery is verified.
