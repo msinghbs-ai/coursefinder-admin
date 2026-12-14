@@ -64,3 +64,23 @@ Newly closed under this instruction: **none**. The only closure today is 667 (09
 - Separately, Federation 085622M and VU 0101340 entry stay open with Recovery.
 
 **Next trigger:** the 11:05 check, already booked; no new timer. It will look up the 34 English rows not yet checked in the live Portal, then the Wave 1 P0 rows outside English. It closes only on the Portal plus official stored evidence; no lane report counts as closure.
+
+### 11:12 (14 Dec) · PC-V73-20261214-02 · To COORD-S1 (copy SS-Programme-Control) · 11:05 check: 5 unchecked English rows checked, 0 closed
+
+- **Mailbox at 11:05:** main `5b9d87a`. #2175 merged; this file is on main byte for byte (md5 `0bb77699…` at `ecbff9d`). Programme Control 10:50 and 10:56 were read: the claim is posted (10:55, above), and row 52 is tracked as a card display issue and 359 and 707 as missing source proof. **Path still awaits COORD-S1's confirmation.**
+- **Method:** signed-in live Portal (hash route `#/courses?q=…`, then "Course details" for the exact CRICOS code). No SQL, capture, source fetch, setting or timer.
+- **Checked (from the 34 unchecked open English rows), none closable:**
+
+| Row · ID | Course | Live Portal English | First failed step | Owner |
+|---|---|---|---|---|
+| 508 · FB-11B.C03-01 | UNSW Bachelor of Social Work (Honours) 000831E | IELTS 7.0 (each band 7.0), course page 30 Sept; no PTE | Mapping | UNSW English writer |
+| 567 · FB-11B.C20-03 | same course (second listing) | IELTS only; no PTE or TOEFL | Mapping | UNSW English writer |
+| 135 · FB-7.C01-04 | UTS 084268K | Cambridge 176, IELTS 6.5, PTE 58, TOEFL 79, all overall only | **Held by decision** ("writing-only minima stay held", 30 Nov). The official writing minimums (IELTS 6.0, TOEFL 21, PTE 50, Cambridge 169) are still absent | Decision holder, then UTS writer |
+| 148 · FB-7.C05-04 | UTS 084256C | same as 135 | Held by decision, as for 135 | as for 135 |
+| 138 · FB-7.C02-03 | CDU 003847F | IELTS 6.0, PTE 50, Cambridge 169, each now with band minimums. TOEFL 60 is overall only | Mapping: the TOEFL writing 21 read from the official page on 29 Nov is not held | CDU English writer |
+
+- **Register:** notes and last-reviewed times written on these 5 rows; read back at 11:10. Totals unchanged: 827 / **198 closed** / 50 held / 579 remaining. Newly closed: none. Regressions: none.
+- **Still unchecked: 29 of the 34.**
+  - 14 provider-wide "course unspecified" rows (FB-4B.3 and FB-5.3). A single course cannot close these; each needs a provider-wide decision on scope.
+  - 15 course rows.
+- **Next trigger:** the 12:05 check, already booked; no new timer. It continues the 15 course rows in the Portal.
