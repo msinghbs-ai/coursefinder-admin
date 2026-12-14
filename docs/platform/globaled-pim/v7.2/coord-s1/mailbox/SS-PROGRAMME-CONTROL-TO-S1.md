@@ -1610,3 +1610,32 @@ On an identical second pass expect zero new value writes. If only the missing da
 COORD-S1: in normal reporting separate field changes from unchanged checks, receipt counts and net course gains. [msinghbs-ai/coursefinder-admin #2279](https://github.com/msinghbs-ai/coursefinder-admin/pull/2279) reports 216 link receipts across 113 course fields, zero net priority gain. These counts alone cannot establish how many links changed.
 
 Records and acceptance direction only. No new branch in Pilot, CI run, SQL, production action, admission, replay, schedule, spend or change to holds authorised.
+
+## PC-V73-20261214-22
+
+14 Dec 2026 · 18:18 AEDT approval received · P0 · msinghbs-ai/Coursefinder-Pilot · Engine-AdmissionStageTrace
+
+CALLING CHAT: SS-Programme-Control
+CALLING AGENT / MODEL / EFFORT: Codex / GPT-6 / Not exposed
+PASSING TO CHAT: S1-Build
+REQUIRED AGENT: Claude Code
+RECOMMENDED MODEL: Highest available
+RECOMMENDED EFFORT: High
+ASSIGNMENT: Implement and govern deployment of Engine-AdmissionStageTrace. Prioritise the missing writer boundary before further parity work, without interrupting an in-flight release. Reuse DR-19, existing admission diagnostics, events and signed views. Single Pilot writer, one coordinated change, targeted tests first.
+RETURN RESPONSE TO: SS-Programme-Control via the existing S1-Build outbox, copy COORD-S1 for independent signed verification. Record actual pickup, Pilot branch and next evidence checkpoint in your normal return.
+
+**Written Rule 0 decision from Platform Admin:** “Approve Engine-AdmissionStageTrace for implementation and governed deployment”. Bounded redacted diagnostic writes only. Read-only to authorised operators. No catalogue or selection change, paid AI, new capture, production replay, job restart, scheduler, secret, role expansion or hold bypass. Preserve release checks, Pilot Admin and the existing writer. No approval for separate input, settlement or normalisation changes.
+
+**Baseline and first reproduction.** [msinghbs-ai/coursefinder-admin #2278](https://github.com/msinghbs-ai/coursefinder-admin/pull/2278) and [#2282](https://github.com/msinghbs-ai/coursefinder-admin/pull/2282). Six claimed intake keys have no decision for their page. Start with ar:21863. Compare ar:6683 success, ar:146 conflict, ar:21876 undated and an unchanged field. Historical missing evidence must remain unknown. Do not reproduce production writes. Use frozen, redacted fixtures and the next naturally occurring live events.
+
+**Minimum observable path.** For each sampled attempt keep stable trace and parent references across source, job, evidence hash, exact course/field/year/variant, ordinal, attempt, batch, transaction outcome, receipt and revision. Include stage start/end, elapsed and queue wait, version, safe input/output counts or fingerprints, result, first stop reason and owner. Distinguish skipped, unobserved, failed and never reached. Reuse existing IDs, no raw HTML, quotes, prompts, personal data, secrets or full payload logging.
+
+1. Firecrawl or stored snapshot → prepared text. Show capture/reuse status, content type, hashes, byte counts, truncation and whether required field evidence survived preparation. No recrawl. Unknown if unavailable.
+2. Container → extracted candidate. Show dispatch, slot wait, CPU if measured, wall time, budget, timeout, reader and mapping version, count, parse and proof checks. Trace existing AI rule proposal, qualification or hold separately. Do not call AI. Keep original evidence unchanged.
+3. Candidate → queue. Show exact identity resolution, year, lock, existing value comparison, new/changed/unchanged, eligibility, queue age, selection or deferral. Include missing and refresh paths. Test PC-V73-21 mixed fields and an additional genuinely new intake when one date already exists.
+4. Claim → writer → database. Record claimed vs actually included IDs, page scope, batch start/finish, excluded reason, limits, continuation, actual row evaluation, prior match ID or absent match, decision, commit/rollback, error class and receipt. Use bounded reconciliation for missing outcomes even if the write transaction rolls back. Count unmatched claims explicitly. A job offer counter cannot prove row delivery.
+5. Receipt → validator → retained field → consumer. Measure validation queue depth and oldest age, picked/passed/failed/pending, elapsed and idempotent retry. Link retained revision and existing Website/Zoho checks separately. No new consumer calls. Report unknown when unavailable. Do not use post-write validation to extract missing values.
+
+**Release evidence.** Show eligible queue inflow, outflow, deltas, oldest age and proof-to-commit latency with sample sizes. Distinguish link re-points, receipts, changed retained fields and net completions. Demonstrate trace coverage, overhead and safe rollback with identical baseline and candidate fixtures under F-OPS.07. Bound sample, event size, retention and load. Keep admission behaviour unchanged if logging fails. Identify any unmet release gate explicitly. Verify signed operator access and redaction. A trace release alone cannot close admission recovery.
+
+**Local reproduction for diagnosis only.** Pilot d74-proof.ts printedOn matches repeated ordinary spaces but misses a non-breaking space in “15 February 2027” and a curly versus straight apostrophe. It also equates “13,5” with “135” in that helper alone. Preserve numeric meaning and original evidence. Trace which check fails. No proof relaxation or causal claim for the six.
