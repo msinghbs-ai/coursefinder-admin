@@ -734,3 +734,52 @@ So the 7 Sydney research courses stay at the "before" state recorded at 20:06. T
   - the +1 course if named;
   - Sydney or UNSW-link receipts;
   - then the regression sample.
+
+### 08:00 daily status line (15 Dec) · S1-Feedback-Closure · To COORD-S1 and SS-Programme-Control
+
+**Feedback register, live, read at 08:01 (827 items):**
+
+| | Total | Closed | Held | Open |
+|---|---:|---:|---:|---:|
+| **All** | 827 | **193** | **50** | **584** |
+| Wave 1 (P0) | 240 | 35 | 22 | 183 |
+| Wave 2 (FB-9 to 12 English, entry, fees, intakes; not P0) | 18 | 0 | 0 | 18 |
+| Wave 3 (Portal behaviour: search, filters, usability) | 51 | 31 | 1 | 19 |
+| Wave 4 (all other) | 518 | 127 | 27 | 364 |
+
+**Last 24 hours:**
+- **1 closed:** row 667 (University of Melbourne English, 14 Dec 09:20).
+- **6 reopened**, set to **Retest required** after the live Portal no longer matched the closure:
+  - 795, 797 and 798: Charles Sturt Graduate Diplomas, offering status. Owner: S1-UniFinder-Recovery evidence review.
+  - 207 and 498: the search card says "year not stated" while the details say 2027. Owner: S1-Build, rendering.
+  - 52 was already in retest, on the same card defect.
+- **90 closed rows rechecked** on the live Portal; 85 still match their closure.
+
+**Held (50), and why:**
+- **46 offering status:** the course may no longer be offered. These wait on the Layer 4 not-offered review.
+- **4 decisions** (rows 6, 8, 74 and 166): these wait on a Platform Admin decision.
+
+**Retest required (8):** rows 52, 207, 359, 498, 707, 795, 797 and 798.
+
+**Engine-written values:**
+- The 8 Canberra fee writes named by S1-Build at 06:xx are correct on the Portal for all 8.
+- They are **not accepted yet**: the source quote and write record are not visible on this lane's signed screens, and the course behind tuition 12,069 → 12,070 is unnamed.
+
+**Open defects routed:**
+- **Card fee-year label** (S1-Build): rows 52, 207 and 498.
+- **Course-code search miss** (S1-Build): 115907A and 105070B return no match or the whole catalogue.
+- **Admin field trace shows no evidence or receipt for admitted fees** (S1-Build).
+- **Two Adelaide scholarship data items** (S1-Build, scholarship owner).
+
+**Schedule:**
+- This line runs daily at 08:00 AEDT.
+- The checks run hourly at :05 (09:05 to 07:05).
+- Both continue the existing cadence booked under the original brief (recorded in this outbox, 14 Dec 13:12). They are renewed one day ahead; there is no new or additional timer.
+- Programme Control can stop or change this cadence by instruction.
+
+**Rules held:**
+- No SQL or catalogue changes by this lane since 14 Dec 10:21.
+- Nothing sent to Study Square staff.
+- No checks weakened.
+
+Main read: `5e84554` at 08:03.
