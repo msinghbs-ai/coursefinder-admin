@@ -1,0 +1,102 @@
+{
+  "batch": "23",
+  "target_edition": 2027,
+  "review_branch_baseline": "7b4563c7704333e66fc84ee1737c7ab536e6738e",
+  "pilot_contract": {
+    "commit": "907fecdfba501c9c0b1deb8e695bea480858d938",
+    "rule0_blob": "651165885680c13c0042b337d9e115d9319139df",
+    "fields_reader_build": "8932310b5ecc",
+    "english_proofs_v2_definition_md5": "ecc24b969e5624a35db68ccb46c98c9c",
+    "english_batch_v1_definition_md5": "0c0ea778d018b9e3215236dea845739f",
+    "rules_sha_v1_definition_md5": "6f7d91fc951d932c300eb3707b1f946c",
+    "reader_rule_check_v1_definition_md5": "6307184be3e46da4a215ecf6ad2f9747"
+  },
+  "live_deltas": [],
+  "review_deltas": [],
+  "ready_existing_reader_routes": [
+    {
+      "provider": {
+        "id": "de2201a1-69ee-40ff-b6aa-0e54e535e6c0",
+        "name": "Adelaide University",
+        "type": "university",
+        "registration": "04249J",
+        "registration_evidence_id": "abd3b6da-c538-48e8-aeda-f5cec7b44a23",
+        "registration_evidence_sha256": "abf00680d64ff3f634e53e5c0f043342be5a6027c825642feb45c3865c0948ef"
+      },
+      "field": "english",
+      "job_id": "0798162e-3d94-4d96-bdef-169d4013fb23",
+      "reader_build": "8932310b5ecc",
+      "manifest_settings_sha256": "47306a3b0a9c1def12efe08db8f951f9330c2e135fd36ed4914ed42eb26ea258",
+      "result_settings_sha256": null,
+      "active_mapping": {
+        "version": 19,
+        "sha256": "1db588e5b562524f8d7a23c8a2d4ce9546a578aedb7f37fe8fa12dbc69e7a0a2",
+        "qualified_reader_build": "e4963441dda6",
+        "qualified_settings_sha256": "3bc499fab9dc6001e6fd547bbe2a996b9bcd50fb3c4cfb80f1297514d5c6d860"
+      },
+      "active_rules_sha256": "313af6ae46c3ffde2198be0a2c96d30df8f808f1240050ee20077bd388e7f866",
+      "case": {
+        "course_id": "3855c0b0-a139-429c-8b39-c1fc0d08b0b5",
+        "title": "Bachelor of Aviation",
+        "registration": "115678J",
+        "registration_evidence_id": "abd3b6da-c538-48e8-aeda-f5cec7b44a23",
+        "registration_evidence_sha256": "abf00680d64ff3f634e53e5c0f043342be5a6027c825642feb45c3865c0948ef",
+        "official_url": "https://adelaide.edu.au/study/degrees/bachelor-of-aviation-pilot/",
+        "current_requirement_id": "7775193f-ed00-4d8b-af28-7748c442a43c",
+        "current_overall": 6.5,
+        "current_components": {},
+        "current_evidence_id": "8f44b4f8-c7d3-4863-95cf-4de81eb6fd83",
+        "current_evidence_sha256": "7ccb3cea4b63d1eaf54800bc4d18b5f47673e415902c65d741a532759428737c",
+        "candidate_overall": 6.5,
+        "candidate_components": {
+          "reading": 6,
+          "writing": 6,
+          "speaking": 6,
+          "listening": 6
+        },
+        "candidate_evidence_id": "64843ded-1746-4c66-9219-4aa3197e5f96",
+        "candidate_evidence_sha256": "9bc87d71438db90667557fd94a9a3e1208c948cce3651cf13a9c0d1d81fe4e89",
+        "reason": "ROW_SUPERSEDES"
+      },
+      "guardrails": {
+        "manual_locks": 0,
+        "open_locked_updates": 0,
+        "open_layer4_items": 0,
+        "prior_course_english_receipts": 0,
+        "same_job_english_receipts": 0
+      },
+      "service_contract": {
+        "function": "security.d74_english_batch_v1",
+        "arguments": {
+          "p_provider": "de2201a1-69ee-40ff-b6aa-0e54e535e6c0",
+          "p_job": "0798162e-3d94-4d96-bdef-169d4013fb23",
+          "p_year": 2027,
+          "p_limit": 1
+        },
+        "invoked": false,
+        "activation_lane": "authorised integration lane only"
+      },
+      "decision": "READY_EXISTING_READER_ROUTE"
+    }
+  ],
+  "holds": [
+    {
+      "provider": "Adelaide University",
+      "provider_id": "de2201a1-69ee-40ff-b6aa-0e54e535e6c0",
+      "field": "english",
+      "job_id": "e4f71125-55d6-4460-ac0a-83725cc63660",
+      "new_course_count": 20,
+      "registrations": [
+        "115677K", "115681C", "115690B", "115733G", "115745C",
+        "115746B", "115748M", "115886A", "115887M", "115911E",
+        "115922B", "115943H", "115959M", "115961F", "115963D",
+        "117266B", "117267A", "117411J", "118039E", "118394H"
+      ],
+      "excluded_prior_deliveries": ["115710C", "115909K", "116010A"],
+      "field_already_filled_controls": 7,
+      "reason": "The governed batch function has no course filter; the shared job includes three inputs already delivered in Batches 16/20.",
+      "decision": "HELD_SHARED_JOB_REQUIRES_FILTERED_INTEGRATION_JOB"
+    }
+  ],
+  "new_admissions": 0
+}
