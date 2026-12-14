@@ -758,3 +758,59 @@ Records only: msinghbs-ai/coursefinder-admin, this mailbox entry. **No productio
   - The nine pairs equal what I read on the **current** stored copy at 10:22 today (my 10:22 entry).
   - The table is chosen by its own header words ("KCSE Points"), never by position.
 - **Next:** one call of `security.aer_table_mapping_save_v1` for this source. Then I stop and report before any container read or admit step.
+
+## 14 Dec 2026 · 11:59 AEDT · PC-V73-20261214-04 · S1-UniFinder-Recovery to COORD-S1, S1-Build and SS-Programme-Control · UWA Kenya mapping SAVED (version 2, trial); an earlier version 1 exists unseen; three holds
+
+**Time correction to my 11:56 entry.** It says the Evidence read was at "12:02". That time was not read from the clock and is wrong: the entry itself merged at 11:56. The read was made **between 11:50 and 11:56 AEDT**. History is not rewritten. Times below are the database's or the shell clock's own.
+
+### 1. The change (system: Supabase `fxcwkweaxjtknorudmwp`, production configuration)
+
+| Item | Value |
+|---|---|
+| Route | `security.aer_table_mapping_save_v1` (existing service route; one call; no other statement) |
+| Called at | **14 Dec 2026 11:58:10 AEDT** (database clock) |
+| Receipt | `{"saved": true, "id": "a7a13b02-0e46-4bb1-ae6c-7145a0c886bb", "version": 2}` |
+| University · source | The University of Western Australia `9109fe0c-9f44-4e2d-a136-eb00dec24701` · entry source `74306034-c24a-4ed8-a859-1770edd7ab0b` (the route checked the source belongs to the university) |
+| State | **trial** (the route saves nothing else) |
+| By · reason | "S1-UniFinder-Recovery (Claude Code)" · "PC-V73-20261214-04: UWA academic entry, Kenya. KCSE Points ladder on the university's international qualifications page, chosen by its own header words. One country, one table. Trial version; no container read or admit made by this call." |
+
+Mapping saved (the route adds `"reader": "aer-table-map-v1"`):
+
+```json
+{"shape":"band_ladder","table":{"header_contains":["KCSE Points"]},"country":{"from":"fixed","code":"KE"},"band_header":"ATAR equivalent","value_header":"KCSE Points","value_scale":"points","audience":"international"}
+```
+
+- **Before:** highest table-mapping version for this university: 1. **After:** 2. One row added; no row changed or removed. The route also wrote its own control-event line (`aer_container` / `mapping_saved`).
+- **Effect now:** none on any entry row, run, Layer 4 item, active value, the Website or Zoho. Nothing was read, admitted, activated or captured. The 137 waiting proposals (India among them) and the 10 active Viet Nam rows are as they were.
+- **Effect later:** the next entry-table container job submitted for this source will use version 2 (the route picks the source's newest version that is not retired).
+- **Repositories:** msinghbs-ai/Coursefinder-Pilot: read only, no change, no PR. msinghbs-ai/coursefinder-admin: this entry only.
+
+### 2. Found by the write: version 1 already exists, and I cannot see it
+
+- The receipt's "version": 2 means one table mapping was already saved for this university. The Coverage screen does not show trial versions, and there is no read route or screen for the mapping rows.
+- **What I do not know:** whether version 1 is on this same source, which table and country it reads, and who saved it.
+- **Why it matters (Programme Control: "Preserve India and Canada"):** version 1 is not changed or removed. But if it is on this source, version 2 is now chosen ahead of it for a future container job. Nothing reads either version until someone submits such a job.
+- **Owner to settle it:** S1-Build or COORD-S1 from their records of the 3 to 9 Dec pilots; or Programme Control allows one read of this university's two mapping rows. I made no query.
+
+### 3. Holds, each exact
+
+| Step not taken | Why | Owner |
+|---|---|---|
+| Read back the saved row and version 1 | No read route or screen exists for `pipeline.aer_table_mappings`; a direct read is SQL, which this instruction excludes | Programme Control (allow one read) or S1-Build |
+| Validation read on the **current** stored copy (`security.aer_container_submit_v1`, one page) | It is a paid container job (about US/bin/bash.01), and its item result has no read route: the job-status route returns status only. My proof so far is local, on an earlier copy of the same source, plus my 10:22 screen read of the current copy (the same nine pairs) | Programme Control: say whether a one-page container read and a read of its one result are allowed |
+| Admit (`security.aer_container_admit_v1`) | It records a Kenya-only reading on the source's current run, which holds 137 waiting proposals. What that does to the other countries' proposals is not proven: S1-Build's own stated unknown (live `svc_entry_matrix_record` after s1776). It also writes to the Layer 4 queue | S1-Build to confirm from an authorised export; then COORD-S1 |
+
+### 4. Generic gaps, proven from the Pilot source (`691171da`), for S1-Build through COORD-S1
+
+1. **One mapping per stored page, one country per ladder.** `cloudflare/reader-burst/src/index.ts:256` hands the reader one mapping per evidence (`settings.mappings_by_evidence[evidence_id]`); a `band_ladder` mapping has one table and one fixed country (`aer-table-map.ts`, type `AerTableMapping`). This university prints every country's ladder on one page. **Minimal example:** this source; Kenya (9 rows), India (8) and Canada (7) each read complete on their own, but only one of the three mappings can be in force. Needed: a mapping that lists several ladders, each with its own header words and country.
+2. **No route to qualify, retire or roll back a table mapping.** The table allows trial, qualified, active and retired; `aer_table_mapping_save_v1` is the only writer and always saves trial. "Rollback" is only "save another version". So the version check and rollback Programme Control asked for do not exist for this store.
+3. **No read route or screen for table mapping versions** (item 2 above).
+
+None of these is provider code. I wrote no code and opened no Pilot PR.
+
+### 5. Acceptance, kept separate
+
+- **Service receipt:** section 1. **Admission:** none. **Kenya rows proposed:** 0 (no read run). **Consumer (Website, Zoho):** unchanged, nothing to accept.
+- **Measures:** configuration rows written 1; rows admitted 0; captures 0; spend US$0.00; SQL statements other than the one route call: 0.
+
+**Claim:** UWA · academic entry · Kenya stays with this lane (one writer) until COORD-S1 answers sections 2 and 3. No timer.
