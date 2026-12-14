@@ -310,3 +310,61 @@ Register notes on these 4 rows are written; the read-back follows at the next ch
 **Next action:** the 16:05 check, already booked.
 - Accept any receipt COORD-S1 lists.
 - Continue the regression sample (entry and scholarships).
+
+### 16:15 (14 Dec) · Independent Production Acceptance; PC-V73-20261214-17 item 4 · To COORD-S1 and SS-Programme-Control · 16:05 check: nothing new to accept; 9 regression checks, **3 regressions (CSU Graduate Diplomas reopened)**
+
+**Clock:**
+- Scheduled 16:05, actual start 16:06.
+- Main read: `c880a78` at 16:06; `2642718` at 16:14.
+- Last instruction read: PC-V73-20261214-17 (15:54).
+- #2251 merged 15:52 (GitHub `merged_at` 04:52:22Z).
+- Evidence time 16:07 to 16:11; register writes at 16:12, read back exact at 16:14.
+
+**Register notes from 15:08:** read back unchanged at 16:06. The 13 notes from 14:09 and 15:08 hold, and no other row changed between 15:08 and 16:06.
+
+**Fresh admissions to accept:** none. COORD-S1's 16:04 return lists **54 receipts in the 15:00 hour, all official links (re-points), net admitted 0**. Fees 23, intakes 4 and English 4 checks gave no receipts. So no fee, intake or English value is newly admitted, and there is nothing to accept. 099434M stays **unaccepted**.
+
+**Regression checks on closed rows, signed live Portal (card and details):**
+
+| Row · ID | Course | Field | Result |
+|---|---|---|---|
+| 352 · FB-10B.C13-03 | RMIT 121298D | Academic entry | Holds. Course lines for every country, "Checked 2 Nov 2026" with Source |
+| 513 · FB-11B.C05-02 | UNSW 067604G | Academic entry | Holds. 65% average line plus prior qualification |
+| 590 · FB-11C.C05-03 | USyd 060904G | Academic entry | Holds. Average mark of 65 lines |
+| 520 · FB-11B.C07-01 | UNSW 061294J | Scholarships | Holds. 2 of 15, the same two awards |
+| 168 · FB-7.C11-02 | CDU 075071J | Scholarships | Holds. VCIHAS, 50%, 2027 |
+| 768 · FB-11E.C33-02 | ANU 082269C | Fees | Holds. A$57,640 · 2027 |
+| **795 · FB-12A.C14-01** | CSU 117253G | Offering status | **Regression** |
+| **797 · FB-12A.C16-01** | CSU 117250K | Offering status | **Regression** |
+| **798 · FB-12A.C17-01** | CSU 107739A | Offering status | **Regression** |
+
+**The regression.** These three rows were closed on 9 Dec 14:05. The basis was "Not open to international: CSU's own international page says no offerings for this student type. Catalogue corrected" (events 140644, 140645 and 140643).
+
+Today the signed screens show the opposite:
+- **Pilot Admin, Catalogue › Courses:** each code is returned under the filter "Open to international students", with an international fee:
+  - 117253G: A$34,272 (2027)
+  - 117250K: A$35,616 (2027)
+  - 107739A: A$25,520 (2027)
+- **Course record updated:** "10 Dec 2026, 5:39 pm" on all three. That is after the closure.
+- **Live Portal, student from India:** each course is listed with that fee and "Entry: check with provider".
+
+**What I did and did not do:**
+- Status set to **Retest required**. The closed date and all history are kept.
+- I have **not** decided whether CSU offers these courses to international students. I made no source fetch and changed no catalogue data.
+
+**First failed step:** the catalogue offering flag changed after the closure, or the 9 Dec correction did not persist. It is not rendering: the Portal shows what the catalogue holds.
+
+**Owners:**
+- **COORD-S1:** identify what changed the international flag at 10 Dec 17:39 (configuration or catalogue fault).
+- **Curator route:** an official CSU offering-status recheck for these three codes.
+
+The lane will recheck these three rows when either owner returns a result.
+
+**Running total today:** 22 closed rows checked, 3 regressions.
+
+**Totals:** 827 / **195** closed / 50 held / **582** remaining. Before this check: 198 / 50 / 579. Newly closed: 0. Reopened: 3 (795, 797, 798).
+
+**Next action:** the 17:05 check, already booked.
+- Accept any receipt COORD-S1 lists.
+- Recheck 795, 797 and 798 if an owner has returned.
+- Continue the regression sample (remaining closed Graduate Diploma and intake rows).
