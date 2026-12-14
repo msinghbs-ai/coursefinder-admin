@@ -1,0 +1,142 @@
+{
+  "batch": "28",
+  "target_edition": 2027,
+  "review_branch_baseline": "b20cf8e5204f9c5c335ab9972e199349580d4399",
+  "pilot_contract": {
+    "commit": "ad8825b803c9b626544231c7f3a4302e9debe05d",
+    "pinned_fields_reader_build": "8932310b5ecc",
+    "link_proofs_v1_definition_md5": "443faab51e20e681d7ac0e60a68a93d7",
+    "link_batch_v1_definition_md5": "b64f0a81dc04d80c7f88c9618a8844ab",
+    "rules_sha_v1_definition_md5": "6f7d91fc951d932c300eb3707b1f946c",
+    "write_stop_v1_definition_md5": "4f98d38e46e5d16b89b04f47698fedf0"
+  },
+  "live_deltas": [],
+  "review_deltas": [],
+  "ready_existing_reader_routes": [
+    {
+      "provider": {
+        "id": "6f5cb7f7-7c70-4c06-970f-f368c3a786e2",
+        "name": "Charles Darwin University",
+        "registration": "00300K",
+        "registration_evidence_id": "2fb1aa42-171a-432b-b6aa-715083a2a5f2",
+        "registration_evidence_sha256": "110ecc9cfee5ae995156c617eb0956ab3dadba3a683181d08bf6cb4299e8dc8f"
+      },
+      "field": "official_link",
+      "routes": ["rebind", "course_url"],
+      "proof_reason": "ROW_VERIFIED",
+      "target_edition_scope": "2027 service-run scope; each retained official CDU course URL is uneditioned and proves no other field",
+      "course_count": 7,
+      "operation_count": 10,
+      "course_rows": "cases.csv",
+      "reader_jobs": [
+        "28242c27-f06f-438e-b44c-ea8b556c3dee",
+        "7d5158f3-0523-4bd5-80c0-0a80a3e4f4e1",
+        "9df70a3a-06f4-4fd8-9059-a34c66cd641a",
+        "fe36fc6e-6595-47b3-92ba-e42ad1b530ca"
+      ],
+      "reader_job_route": "page_text_v1",
+      "source_reader_contracts": [
+        {
+          "reader_build": "8932310b5ecc",
+          "rows": 5,
+          "blank_course_url_rows": 3,
+          "manifest_settings_sha256": "3335435f2dddf4b30c0965e5cb3cd10522a2f67b2f0a2a9e7282bf11f9602a30",
+          "result_settings_sha256": "d08f80b29ef24a667879488909dd1e9e3afb876410459d194bc7840b3ef45d1a"
+        },
+        {
+          "reader_build": "11945757b9bd",
+          "rows": 2,
+          "blank_course_url_rows": 0,
+          "manifest_settings_sha256": "13dd60257b8a92ad00fbfc359257c4d5f7c3775cf0fdaa0eae3275f4119106e6",
+          "result_settings_sha256": "057b0f137340be0fd15342f1d7aded81c38b49036ff10ec61e3f7a2d110d5ccd",
+          "constraint": "Evidence rebind only; both canonical URLs are already filled. The bounded service cannot selectively omit these rows."
+        }
+      ],
+      "active_mapping": {
+        "version": 11,
+        "sha256": "660edb5b14b3a9c1606d9778023c0a17bd431e61d87e5510671d99d89a6d0fdd",
+        "qualified_reader_build": "ac3969b4bb6c",
+        "qualified_settings_sha256": "63c0df4ec43d2e41893130ef5ba9c3e26d9d071dbb88473c6126e2eb3e5c0c39"
+      },
+      "source_job_mapping": {
+        "version": 11,
+        "state": "active",
+        "sha256": "660edb5b14b3a9c1606d9778023c0a17bd431e61d87e5510671d99d89a6d0fdd"
+      },
+      "active_rules_sha256": "7b8d3b36d36979d5224f1c0b936482fadedec40915ad7e5e900d71125b3eb916",
+      "write_stop": null,
+      "guardrails": {
+        "active_cricos_course_registrations": 7,
+        "open_to_international": 7,
+        "blank_course_urls": 3,
+        "already_filled_course_urls": 4,
+        "matching_active_official_links": 7,
+        "matching_link_type": "official_course",
+        "matching_link_audience": "international",
+        "candidate_audience_signals": 0,
+        "changed_link_evidence_hashes": 7,
+        "manual_locks": 0,
+        "open_locked_updates": 0,
+        "open_link_layer4_items": 0,
+        "exact_target_dispositions": 0,
+        "exact_target_receipts": 0,
+        "prior_positive_link_dispositions": 0
+      },
+      "service_contract": {
+        "function": "security.d74_link_batch_v1",
+        "arguments": {
+          "p_provider": "6f5cb7f7-7c70-4c06-970f-f368c3a786e2",
+          "p_year": 2027,
+          "p_limit": 25
+        },
+        "proof_positions": {"rebind": "19-25"},
+        "negative_positions": "1-18",
+        "invoked": false,
+        "activation_lane": "authorised integration lane only"
+      },
+      "projected_authorised_lane_effect": {
+        "course_url_fills": 3,
+        "active_link_evidence_rebinds": 7,
+        "new_link_rows": 0
+      },
+      "decision": "READY_EXISTING_LINK_WRITER_ROUTE"
+    }
+  ],
+  "negative_controls_and_holds": {
+    "cdu_limit_25": {
+      "LINK_NEEDS_PAGE_OF_RECORD": 3,
+      "LINK_QUERY_PAGE": 15
+    },
+    "acu_nonselective_older_edition_contamination": {
+      "decision": "HELD_OLDER_EDITION_ROWS_IN_NONSELECTIVE_WRITER",
+      "proof_limit": 20,
+      "row_verified": 17,
+      "reason": "The writer would fill blank canonical URLs from 2025 and 2026 handbook pages and has no course exclusion parameter.",
+      "cases": [
+        {
+          "position": 1,
+          "cricos": "084791B",
+          "course": "Bachelor of Social Work (Honours)",
+          "url_edition": 2025,
+          "evidence_id": "47fab9d2-4d04-4445-aab5-03c90259a201",
+          "evidence_sha256": "00b49976bac755aba561e974a389514502ef6742835710c4363d0bca86e5d7b5"
+        },
+        {
+          "position": 11,
+          "cricos": "117559M",
+          "course": "Bachelor of Business/Bachelor of Laws (Honours)",
+          "url_edition": 2026,
+          "evidence_id": "4c476395-6c04-4ace-8617-0c37ff0ea97a",
+          "evidence_sha256": "32d59df3741d1e8d1293a93f08efa39bf402d77f9fe966875101ff370e7acf54"
+        }
+      ]
+    }
+  },
+  "observed_external_admissions": [],
+  "known_receipts_excluded": {
+    "usq_intakes": [271157, 271158, 271159, 271160, 271161],
+    "deakin_fees": [150001, 150002, 150003, 150004, 150005]
+  },
+  "new_admissions_by_ss_programme_control": 0
+}
+
