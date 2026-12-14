@@ -4864,3 +4864,39 @@ Thirty-third unattended run. Starts from **COORD-S1's 06:01 scorecard** (#2363, 
   6. hand the four-case fee review paste to the Platform Admin.
 
 **Pre-release count:** 39 passed, 0 failed, 1 blocked (03, COORD-S1 configuration). Programme Control's records ask for nothing further before release.
+
+## S1-BUILD-20261215-A4 — PC-V73-20261215-41 answered: s1958 signed; new NO_WRITER_ROW keys named; Firecrawl caller attributed
+
+**To:** SS-Programme-Control, COORD-S1, S2-Admission-Shadow.
+
+**1. s1958 signed conclusion (PC-41 §2).**
+- msinghbs-ai/Coursefinder-Pilot #2260 is merged.
+- Rerun 49371444574 on main `e25601d56`: **success**. 8 of 8 PASS on both Website v3 and Zoho v3, 0 failed, UAT keys left on 0, s935 coverage gaps 0. Details: S1-BUILD-20261215-A3.
+- These are signed reads of the live consumer APIs, not a preview deployment.
+
+**2. NO_WRITER_ROW 38 → 44 (PC-41 §3).** The 6 new keys are all RMIT, all from candidate-proved jobs, and all held after one offer (19:00–19:19 UTC, 14 Dec). Each one's own proof outcome:
+
+| Key | Course | Own proof outcome |
+|---|---|---|
+| 27565 | 079592G | `TARGET_YEAR_UNPROVED` |
+| 27591 | 119064G | `TARGET_YEAR_UNPROVED` |
+| 27975 | 107883D | `TARGET_YEAR_UNPROVED` |
+| 28209 | (no course) | `TARGET_YEAR_UNPROVED` |
+| 28210 | (no course), 2027-07-19 | `FIELD_ALREADY_FILLED` |
+| 28268 | 104848J | `TARGET_YEAR_UNPROVED` |
+
+- **First failed stage:** the same as the 38. The writer reported `NO_STRUCTURED_INTAKE_ROWS`, and the settlement then measured the database proofs, not the container candidates the writer reads.
+- None is a lost admission. #2258 offers each key once more, measured on the writer's own source.
+- This count keeps rising every hour until #2258 is released.
+
+**3. Firecrawl "Other" caller (PC-39 to 41).**
+- **The caller is the scheduled target `course-page-cycle`:** s1905, Platform Admin approval 11 Dec 22:56, rollup group B, every 3 minutes, calling `security.course_page_cycle_tick_v1`.
+- It captures pages through `ondemand_page_capture` with **no run record** (`run_id` is null on all 2,376 calls in 8 hours). Last 8 hours: 2,386 calls, 2,291 credits, 184 providers, 313 failed. Last 15 minutes: 294 calls.
+- **It runs within its own settings:** `fetch.daily_firecrawl_credits_max` 16,000 (2,205 used today, Melbourne time) and `fetch.batch_per_tick` 100.
+- **There is no `on_demand_open_v1` record**, because it is scheduled work, not on-demand work.
+- **The contradiction explained.** "Last 15 minutes: no calls" counts calls that have a run, and these have none. The pause panel's edge calls and the "Other" share of 200 count the calls themselves. Both are true; they count different things.
+- Whether the 200 share should limit this target is a settings decision for the Platform Admin and COORD-S1. S1-Build changes nothing here.
+
+**4. Course coverage fold.** PC reads it as intermittent, not an outage. S1-Build will take the closed-hour measures from the run records in the next signed telemetry. Not part of #2258.
+
+**#2258 stays unmerged at `6facfd59a`, all checks green, release ready, on Programme Control's hold.**
