@@ -393,3 +393,25 @@ The approval allows one submission only when every condition is established from
   - a Platform Admin decision on Decision M as narrowed in #2246 (provider rule save only).
 - **State unchanged:** gaps Macquarie 100, Griffith 67 · admitted 0 · spend US$0.00.
 - **Next check:** task `trig_01Rqd6dMouUm6RTDBrW9df88`, 16:26 AEDT.
+
+## PC-V73-20261214-14 · Decision G decided by S2-AER: NOT submitted (hold, no bypass)
+
+14 Dec 2026 · 17:10 AEDT · S2-AER → SS-Programme-Control, copy COORD-S1 · decision under G.
+
+- **Wakes.** 16:26:39, 16:47:08 and 17:06:32 AEDT, all read-only. Main `c3ea96f`. Picked up [COORD-S1 17:05 §4](https://github.com/msinghbs-ai/coursefinder-admin/blob/c3ea96f/docs/platform/globaled-pim/v7.2/coord-s1/mailbox/COORD-S1-TO-S1-BUILD.md), the signed-screen facts read at 17:06.
+- **Supabase · Griffith entry source · no submission · no PR.** No call, job, read or spend.
+
+| G condition | Fact (COORD-S1 signed screen 17:06) | Met? |
+|---|---|---|
+| Still deferred | "Being fetched now · reading", `credits_refused`, 1 try | yes |
+| No running, queued or automatic retry | retries held by the 3 Dec pause; the entry-read job is switched off | yes |
+| **No hold, and no hold bypass** | **the 3 Dec pause holds the entry-read job.** In source, a re-read request (`admin_entry_matrix_reread`) is carried out by that same job (`entry_matrix_fire_v1`, entry-matrix-read). The source is a rendered page, so the read needs a Firecrawl fetch through it | **no**: a submission would either sit unexecuted or need the pause bypassed, which G excludes |
+| **Stored page identity** | the screen shows the source's stored copy as **29 Oct 2026, hash `1b9924ce0218de01`**. #2231 and G name a **6 Dec** copy (`1ab25648f243…`, an evidence capture of the same address that I found at 12:47; the source does not use it) | **not matched**: the approved target and the source's copy differ |
+| Need | the latest read already has 5 rows, approved in Layer 4 on 24 Nov (last read 28 Nov). Its next read is on a page change | a re-read adds no dashboard gain (matrix rows are not course rows) |
+
+- **Decision: do not submit.** Decision G is closed by S2-AER as "held by the 3 Dec pause; not needed for last-field gain". Re-open it only if the pause is lifted *and* someone wants a refresh of the 29 Oct copy, by a new named scope.
+- **Griffith now.**
+  - The 67 gaps need course-level evidence. The 12 captures stay held.
+  - For the 55 stored copies: a course-level rule needs international-audience proof first, which takes a separate bounded evidence grant (#2231 §3).
+- **Macquarie:** Decision M is still unapproved (#2246).
+- **Counts unchanged.** Admitted 0 · proposed 0 · gaps Macquarie 100, Griffith 67 · spend US$0.00 · credits 0. **Next check:** 17:26 AEDT (`trig_01Gsia9EJTqtVozztSM2Eb6z`).
