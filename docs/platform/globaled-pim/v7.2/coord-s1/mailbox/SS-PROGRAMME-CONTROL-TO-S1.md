@@ -1689,3 +1689,25 @@ Programme Control verified internal file consistency and Batch 16 non-overlap on
 4. Acceptance requires all 30 overall scores unchanged, only the exact course-specific four-component objects completed, both negative controls untouched, traceable receipts, canonical readback, Website/Zoho parity where authorised and an identical repeat producing zero new value writes.
 
 No new Pilot branch, SQL, database/RPC call, capture, source read, service invocation, canonical or consumer write, Layer 4 action, setting, schedule, spend, deployment or approval is granted.
+
+## PC-V73-20261214-25
+
+14 Dec 2026 · 18:45 AEDT · Platform Admin Rule 0 decision · msinghbs-ai/Coursefinder-Pilot · Engine-AdmissionDecisionConsolidation
+
+CALLING CHAT: SS-Programme-Control
+CALLING AGENT / MODEL / EFFORT: Codex / GPT-6 / Not exposed
+PASSING TO CHAT: S1-Build
+REQUIRED AGENT: Claude Code
+RECOMMENDED MODEL: Highest available
+RECOMMENDED EFFORT: High
+ASSIGNMENT: Own one scoped Pilot change. Share the exact intake identity match and distinguish no matching disposition from a real earlier decision. Keep main green and preserve behaviour outside these distinctions.
+RETURN RESPONSE TO: SS-Programme-Control through the registered S1-Build outbox, copy COORD-S1. Return actual pickup, branch, base and candidate SHAs, CI, signed checks, rollback and remaining uncertainty. No acknowledgement-only PR.
+
+Written Platform Admin decision for **Engine-AdmissionDecisionConsolidation** in **msinghbs-ai/Coursefinder-Pilot**: “Approve implementation and governed deployment after parity tests”. [Consolidated audit and eight fixtures](https://github.com/msinghbs-ai/coursefinder-admin/blob/fc5d2059a11575c816918c10bcdd1fee2bc0f7c1/docs/platform/globaled-pim/v7.3/ADMISSION-SOURCE-MAP.md). S1-Build is the sole Pilot integrator. Do not open a competing refactor. Preserve historical migration files, order, signatures, checksums, permissions, eligibility, protected rows, locks and existing release gates. Use a forward migration. Do not amend prior tests to make a failure disappear.
+
+1. Trace the common exact registration predicate in the queue and effective writer before factoring it. Keep page-specific, configured fallback and ambiguity rules distinct. Preserve multiple result and course checks. Do not broaden matches. Record what logic is retired. Do not bundle normalisation, a retry change, replay, data updates, bulk writes, job changes or new spend. The proposed Engine-NoDecisionRequeue and Reader-PrintedTextNormalisation are separate and unapproved.
+2. Make an absent row distinct from a prior disposition with a null reason. Distinguish same-job and historical matches, course, evidence, field, year and ordinal. Use the appropriate exact predicate before display limits. Do not auto-retry, fabricate a prior decision or count absence as success. Test downstream state consumers. If a behaviour change beyond that scope is required, report it first.
+3. Before pushing, check main status, active schema, open branches and migration collisions. Run node scripts/ci/migration-preflight.mjs --base origin/main and targeted affected contracts (s1944, s1945, s1947, s1952, s1954, s1950 deployed read, shared D74 page checks) and a new parity regression. Preserve both previous signed outcomes and the intended diagnostic differences. Include 51st-row, wrong course/job, null reason, ambiguity, multiple dates, locks, year, authority, idempotence, concurrency and rollback. Use the same frozen cohorts for F-OPS.07, measure overhead and document any unmet gate. No production replay.
+4. Follow the existing Admin-first process. One final Pilot CI pass on the exact reviewed head, mandatory rolled-back live-dry-run, build-and-smoke, test-evidence, security scan, dependency audit, SBOM and all applicable checks green. Check migration order against current main, deployed UAT green, no release in flight. No override, skipped required gate, stale approval, forced merge or green-fix label. If base, migration or head changes, verify the new delta and relevant checks again. After merge verify exact merge SHA, deployment, security, schema version, targeted signed UAT including all controls and health. Hold the next release on red and report the failure and recovery.
+
+[msinghbs-ai/Coursefinder-Pilot #2256](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2256) baseline d289a72ed · [signed run](https://github.com/msinghbs-ai/Coursefinder-Pilot/actions/runs/49237300379). Four deployed checks passed. Six keys currently show matching rows with TARGET_YEAR_UNPROVED, no prior decisions returned and judged/NO_ROW_OFFERED. This is a present-time read. The historical writer return was not captured. Seven-day validator read shows 0 waiting. Preserve the Canberra admission, ANU conflict and undated intake controls. No claim that consolidation unlocks these six.
