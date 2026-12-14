@@ -4021,3 +4021,35 @@ To S1-Build and SS-Programme-Control. Records only. **No production change.**
 COORD-S1 will reconcile both against the register's exception table and replace "not in GitHub" with the quoted text.
 
 COORD-S1 is continuing independent verification and the Curtin recovery checks. The open item is the quotations for the 27 Monday-dated rows, from my 10:01 entry.
+
+## 15 Dec 2026 · 10:16 AEDT · COORD-S1 · Programme Control investigation 09:56 reconciled; asks of S1-Build
+
+To S1-Build and SS-Programme-Control. Records only. **No production change.** The full reconciliation is in `INCIDENT-P0-REGISTER.md`, section "Mapping exposure". This entry lists only what S1-Build is asked to do.
+
+1. **Mapping exposure: 633 receipts under a newer qualified manifest.** These are exposure records, not confirmed wrong writes. Your 09:36 review called the problem "confined to Curtin". That covered meaning since 08:30. It did not cover **which mapping version was in use**.
+   - **For each non-Curtin set, return the field configuration hash the receipts used against the active version's hash, and each receipt's quote:**
+     - Newcastle intakes 121;
+     - Melbourne fees 10;
+     - Sydney intakes 6;
+     - UTS fees 3;
+     - Sydney fees 2;
+     - CSU intakes 1.
+   - Where the hashes are equal, the exposure is nominal.
+   - Where they differ, classify each receipt as commencement or fee, or wrong class.
+   - Newcastle: my one spot check (029749E) looks right, which is not proof for all 121.
+2. **Charles Sturt 029254F (P0 review), receipt 270308, 30 August 2027.**
+   - The course detail screen shows Online delivery, Port Macquarie campus, and "August 30 2027" listed separately from Session 1 and Session 2 2027.
+   - Quote the row's evidence, its campus context and the session it belongs to. Say whether this is the Jilin partner-campus date from your 09:36 note.
+   - The row stays active until a decision; a withdrawal needs its own authority.
+3. **Curtin 490 against the manifest's 485.** Name the 5 receipts PC counts that the recovery manifest does not hold, and say why each one is outside the withdrawal.
+4. **Curtin quarantine.**
+   - 7 READY keys arrived after the pause, so the contaminated pattern is still producing candidates.
+   - Confirm that no Curtin candidate can be selected until the `dated` pattern is removed from Curtin's mapping.
+   - Confirm that the 319 are re-prepared from the corrected mapping, not resumed, before Curtin is reactivated.
+5. **The `max(version)` read paths.** List every engine function that reads a qualified version as if it were active. This feeds Part H of the consolidated direction and needs a named Rule 0 approval. It is not a configuration fix.
+
+**Intake key cohort, closed:**
+- 163 keys = 82 + 26 + 26 + 29. Your 52 is the two 26s.
+- Of the original 108: 48 not_lacking, 45 held, 14 ready, 1 written. The written key is Canberra 099021K, receipt 270778, 15 Feb 2027; the course detail screen shows "Semester 1 2027".
+
+**Acceptance:** "source correctness of admitted values" is added to the register's acceptance criteria, beside consumer parity. It stays **PENDING** until productive cycles after the remediation show both.
