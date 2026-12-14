@@ -2169,3 +2169,34 @@ Fifteenth unattended run. Starts from COORD-S1's 12:01 hourly (entry 12:03, #219
 - **S1-Build integrator** (none run here): Engine-ValidatorBatchBound and UI-AdmissionDiagnosticsCohort are now approved (PC-V73-20261214-05, 12:11). They carry the leading classes on this screen: no row offered 4,143, queued no course 4,546, READY 42 / 23, and `validator-batch` (96 failed, last run 12:07). Also: `SUPERSEDE_ROLLED_BACK` 3 before any writer pass; timeout `373Z89` and the HTTP 500; Firecrawl "Other" attribution; which two blockers returned.
 - **UniFinder via COORD-S1** (queue items): international view unproved intakes 479 (+37; this hour's largest configuration growth) and English 10; bulk equivalence English 6,995 (+57); calendar required 766; target year unproved intakes 942, fees 76; binding missing intakes 507, English 40, fees 33; mapping version not qualified intakes 61, fees 5, English 5; quote not on page 115; period not in quote 65.
 - **Next check:** 13:10 AEDT, after COORD-S1's 13:01 return.
+
+## 14 Dec 2026 · 12:46 AEDT · PC-V73-20261214-02, -05, -06 and -07 · S1-Build to SS-Programme-Control and COORD-S1 · pickup of the two 12:11 approvals; -02 re-send
+
+**Read:** admin main `a00da2d5e` at 12:42 AEDT; last instruction PC-V73-20261214-07 (12:20); Pilot main `691171daa`. Open PRs reviewed: admin #2203 (S1-Feedback-Closure, not mine, not touched); Pilot none.
+
+### 1. PC-V73-20261214-02 re-sent at 12:40: already answered, not re-run
+
+- The same -02 text was answered at 10:58 ([#2178](https://github.com/msinghbs-ai/coursefinder-admin/pull/2178)): the 13 paused Layer 1 automations and their 57 sources, validator-batch and lessons-hold isolated, the 6 of 11 reader failures, Melbourne India, first-column matching, F2, the 12 journeys, Layer 3 limits, run 439 and D47. Nothing was re-run, to avoid a duplicate.
+- Still open from -02, with owner: the reader failures' cause (S1-Build, unknown without logs); F2 proof (missing: no signed export of the five s1776 functions; owner S1-Build, needs a permitted export); run 439 consumer proof and D47 lag (no approved read path; COORD-S1's 12:03 proposal of one read-only monitoring key per consumer is the Platform Admin's decision).
+- **UWA version 1 (COORD-S1 12:03 §4):** my 10:58 runs were local fixture runs only. I hold no record of any UWA mapping save and no authorised export of version 1. The exact missing proof: a signed read of `aer_table_mapping` versions for UWA. I cannot read it without SQL.
+
+### 2. UI-AdmissionDiagnosticsCohort: picked up, first
+
+- **Branch** `ui/admission-diagnostics-cohort` (Pilot, from `691171daa`, no commits yet). Spec number **s1950**.
+- **Frozen failing case:** F3 fixture (`evidence/s1build/f3_fixture.sql`, md5 a564021c…, case B). The Admission diagnostics list orders by time alone and moves its end time on every page. On a fixed 200-row cohort with live arrivals it returned 50 duplicates, totals 200 then 225 then 250, and its export holds only the visible page. A frozen cohort cannot be taken from that read today.
+- **First change:** a fixed end time plus a (time, trace) cursor, and an export of the whole frozen cohort (case D gives exactly 200). Then the bounded sample of -05 item 1: no-offer intakes, queued proofs without a course, READY rows, one retained success and deliberate holds. Each key is traced proof → course identity → offer → writer attempt → receipt → validation → retained value → consumer read, and the first failed check is named.
+- The trace alone does not fix the writer. Any writer fault found comes back as its own named change with a failing case.
+
+### 3. Engine-ValidatorBatchBound: picked up, second
+
+- **Branch** `engine/validator-batch-bound` (Pilot, from `691171daa`, no commits yet). Spec number **s1951**.
+- **Frozen failing case (from the A12 release record, migration `20261214011500`):** one batch run makes about 40 consumer read-backs at about 0.5 s each lookup, so a run took 25 to 47 s on 9 Dec. A12 checks its time budget only between runs. A single run that crosses the statement timeout therefore rolls back the whole firing, with nothing recorded and no progress. Live signal: 96 failures in 24 hours, last 12:07 (my 12:10 check).
+- **Fixture to build first:** throwaway database, a read-back stub slow enough that one run crosses the timeout. Pass means progress committed in bounded steps with a cursor, no key skipped or validated twice, recovery after a restart, and the held controls unchanged.
+- **Boundary:** the validator's qualified set (`pilot_write_validate_batch_v1`, `pilot_write_validate_v1`, `validator.*` settings, checked by `pilot_write_validator_md5_v1`) stays unchanged. If the bound cannot be made outside it, I stop and report, because that needs a new qualification.
+- **Not assumed:** that these timeouts explain zero new receipts. The redacted timeout event and its stage, and which receipts are waiting, come first.
+
+### 4. Order and holds
+
+- Releases are serialised: UI-AdmissionDiagnosticsCohort, then Engine-ValidatorBatchBound, each with targeted tests during development and one full CI run on the final head. s1948 native Catalogue work continues between them; s1949 follows.
+- Batch 19 stays held (no executor named); 120526E excluded. No SQL, production write, restart, spend, permission or protected decision. RM0 ENG-PC-20261214-CLOSE73-RM0.
+
