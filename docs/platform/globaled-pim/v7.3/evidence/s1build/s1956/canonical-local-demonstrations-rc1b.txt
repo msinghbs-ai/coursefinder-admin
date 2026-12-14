@@ -1,0 +1,37 @@
+## d8 approve (real route security.layer4_review_decide_impl)
+tick|{"ready": {"run": 1, "jobs": 0, "work": [], "order": ["english", "intakes", "fees"], "woken": 0, "parked": 1, "claimed": 0, "written": 0, "resolved": 0, "valida
+key|6888|held|FEE_CHANGE_LAYER4_REVIEW|layer4_review|{"held_fee": "a48037f1-23ed-4edf-b12a-3b6b4878e1f8", "held_amount": 39000.00, "layer4_item": "25ef417b-621b-455c-8784-7889be6ff35c", "proved_amount": 37500}
+held_fee_unchanged|39000.00|active
+layer4|25ef417b-621b-455c-8784-7889be6ff35c|provider_current_tuition_validation|pending|39000.00|{"basis": "annual", "amount": 37500, "audience": "international", "fee_year": 2027, "currency_code": "AUD"}|The university's page now shows a 2027 international fee of A$37,500.00, different from the A$39,000.00 we hold. The held fee stays until this change is approved.
+tick_repeat|{"ready": {"run": 2, "jobs": 0, "work": [], "order": ["intakes", "fees", "englis
+layer4_items_after_repeat|1
+00000000-0000-0000-0000-0000000000aa
+psql:d8.sql:17: NOTICE:  schema "pg_temp" does not exist, skipping
+decide|approve|{"ok": true, "action": "approve", "status": "approved", "decision_id": "fe0a4829-2da8-450e-a63c-769f7430fbdc", "final_value": {"basis": "annual", "amount": 37500, "audience": "international", "fee_year": 2027, "currency_code": "AUD"}, "review_item_id": "25ef417b-621b-455c-8784-7889be6ff35c", "refres
+item_after|approved
+fees_after_decision|37500.00|active|110955m:international:2027:annual
+fees_after_decision|39000.00|superseded|110955M:d74:2027
+
+## d8 reject
+tick|{"ready": {"run": 1, "jobs": 0, "work": [], "order": ["english", "intakes", "fees"], "woken": 0, "parked": 1, "claimed": 0, "written": 0, "resolved": 0, "valida
+key|6888|held|FEE_CHANGE_LAYER4_REVIEW|layer4_review|{"held_fee": "a48037f1-23ed-4edf-b12a-3b6b4878e1f8", "held_amount": 39000.00, "layer4_item": "fa0864a6-c64c-42c7-b861-a11ee6db8543", "proved_amount": 37500}
+held_fee_unchanged|39000.00|active
+layer4|fa0864a6-c64c-42c7-b861-a11ee6db8543|provider_current_tuition_validation|pending|39000.00|{"basis": "annual", "amount": 37500, "audience": "international", "fee_year": 2027, "currency_code": "AUD"}|The university's page now shows a 2027 international fee of A$37,500.00, different from the A$39,000.00 we hold. The held fee stays until this change is approved.
+tick_repeat|{"ready": {"run": 2, "jobs": 0, "work": [], "order": ["intakes", "fees", "englis
+layer4_items_after_repeat|1
+00000000-0000-0000-0000-0000000000aa
+decide|reject|{"ok": true, "action": "reject", "status": "rejected", "decision_id": "3bc982a1-7893-438b-a1d3-a94bea8c4207", "final_value": null, "review_item_id": "fa0864a6-c64c-42c7-b861-a11ee6db8543", "refresh_request_id": null, "publication_changed": false, "scalar_resolution_id": null, "search_refresh_require
+item_after|rejected
+fees_after_decision|39000.00|active|110955M:d74:2027
+
+## d1 restoration after the s1956 settlement fix
+missing_before|t
+tick1|{"ready": {"run": 1, "jobs": 1, "work": [{"ms": 288, "field": "fees", "fresh": 1, "state": "busy", "job_id": "80ee0b0a-2d07-4fd3-9119-8417fe06a940", "reason": "PROOF_CHECKPOINT_PENDING", "batches": 0, "claimed": 1, "lacking": 1, "partial": false, "written": 0, "provider_id": "0e1532b8-de30-4761-87fe
+prove|{"ms": 744, "claims": 2, "isolated": false, "pages_proved": 28, "resumed_from": 0}
+tick2|{"ready": {"run": 2, "jobs": 1, "work": [{"ms": 332, "field": "fees", "fresh": 1, "state": "done", "job_id": "80ee0b0a-2d07-4fd3-9119-8417fe06a940", "reason": "NO_STRUCTURED_FEE_ROWS", "batches": 0, "claimed": 1, "lacking": 1, "partial": false, "written": 0, "provider_id": "0e1532b8-de30-4761-87fe-460684608633"}], "order": ["intakes", "fees", "english"], "woken": 0, "parked": 0, "claimed": 1, "written": 0, "resolved": 0, "validated": 0, "deferred_time": 0, "waiting_passed": 0}}
+tick3|{"ready": {"run": 3, "jobs": 0, "work": [], "order": ["fees", "english", "intakes"], "woken": 0, "parked": 0, "claimed": 0, "written": 0, "resolved": 0, "validated": 0, "deferred_time": 0, "waiting_passed": 0}}
+key|6683|held|ADMITTED_VALUE_MISSING|prior_judgement|2||{"batch": "a978ba62-eee3-4756-9112-ed642006a6fe", "match": "same_job", "writer": {"state": "done", "reason": "NO_STRUCTURED_FEE_ROWS", "batches": 0}, "decided_at": "2026-12-14T02:42:00.497128+11:00", "earlier_reason": "ADMITTED", "value_missing_now": true}
+fee|70ba743f-8832-48c5-88c4-887d6fec15fa|44500.00|superseded|099434M:d74:2027
+psql:d1.sql:16: ERROR:  column "pilot_write_outcomes.state" must appear in the GROUP BY clause or be used in an aggregate function
+LINE 1: select 'validation', state, count(*) from pipeline.pilot_wri...
+                             ^

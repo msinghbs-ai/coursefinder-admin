@@ -1,6 +1,6 @@
 -- PASTE-S1956-ROLLBACK.sql · CF-247 s1956 (Engine-AdmissionSingleQueue RC1) rollback, prepared by S1-Build 15 Dec 2026. Run only on a Platform Admin decision,
 -- and only if Pilot migration 20261217150000 was applied. Restores the s1955 body of security.admit_ready_tick_v1 byte for byte from migration
--- 20261217140000, and removes the two s1956 edits from security.layer4_tuition_apply_impl (reverse text replacement, each anchor found once).
+-- 20261217140000, restores the s1955 body of security.admit_no_decision_settle_v1 byte for byte from the same migration, and removes the two s1956 edits from security.layer4_tuition_apply_impl (reverse text replacement, each anchor found once).
 -- Leaves security.admit_fee_change_review_v1, the setting admit.fee_change_layer4_on and the reason row in place (unused after rollback).
 -- Open Layer 4 review items and keys held FEE_CHANGE_LAYER4_REVIEW stay as they are; approving one after rollback writes a new fee without
 -- superseding the held one, so decide them before rolling back or supersede by hand.
@@ -280,6 +280,89 @@ begin
                                                         'deferred_time', v_deferred, 'claimed', v_claimed, 'written', v_written, 'work', v_out));
 end $f$;
 
+create or replace function security.admit_no_decision_settle_v1(p_run bigint, p_provider uuid, p_job uuid, p_field text, p_year integer, p_writer jsonb,
+                                                              p_cutoff timestamptz)
+returns jsonb language plpgsql security definer set search_path = '' as $function$
+-- CF-247 s1955. Called by security.admit_ready_tick_v1 (step 5b) only after a complete pass: not partial, not busy, error, held or waiting for a
+-- page proof. Never writes a value, a receipt or a judgement; never counts a key as admitted.
+declare
+  v_cap integer := greatest(1, security.pipeline_num_v1('admit.no_decision_max_offers', 3)::integer);
+  v_wait numeric := greatest(1, security.pipeline_num_v1('admit.no_decision_backoff_seconds', 300));
+  v_complete boolean := coalesce(p_writer->>'state', '') in ('done', 'awaiting_readback');
+  v_writer jsonb := jsonb_build_object('state', substring(coalesce(p_writer->>'state', '') from '^[a-z_]{1,40}'),
+                                       'reason', substring(coalesce(p_writer->>'reason', '') from '^[A-Z0-9_]{1,80}'),
+                                       'batches', case when jsonb_typeof(p_writer->'batches') = 'number' then p_writer->'batches' end);
+  v_prior integer := 0; v_rows jsonb := '[]'::jsonb; v_read text := 'not_needed'; v_out jsonb;
+begin
+  -- 1. an exact earlier decision settles the key as before; a matched decision without a reason is held, never judged
+  with m as (
+    select i.id, pj.match, pj.batch_id, pj.at, pj.reason, pj.row_number, pj.quote
+      from pipeline.admit_ready_items i
+      cross join lateral security.admit_prior_decision_v1(i.provider_id, i.job_id, i.field, i.reporting_year, i.evidence_id, i.course_id, i.ordinal) pj
+     where i.run_id = p_run and i.state = 'claimed' and (i.provider_id, i.job_id, i.field) = (p_provider, p_job, p_field)
+  ), u as (
+    update pipeline.admit_ready_items i set
+           state = case when m.reason = 'FIELD_ALREADY_FILLED' then 'already_filled' else 'held' end,
+           reason = coalesce(m.reason, 'PRIOR_DISPOSITION_NO_REASON'), row_number = coalesce(i.row_number, m.row_number), quote = coalesce(i.quote, m.quote),
+           settled_by = 'prior_judgement', settle_detail = jsonb_build_object('match', m.match, 'batch', m.batch_id, 'decided_at', m.at, 'writer', v_writer),
+           checked_at = now(), updated_at = now()
+      from m where i.id = m.id
+    returning 1
+  )
+  select count(*) into v_prior from u;
+
+  -- 2. no earlier decision: the writer's own current row for an intake ordinal (one read of the writer's input, only when needed and only
+  --    within the run's time; a key not measured for time waits for its next offer, within the same offer limit)
+  if v_complete and p_field = 'intakes' and clock_timestamp() >= p_cutoff then
+    v_read := 'no_time';
+  elsif v_complete and p_field = 'intakes' and exists (select from pipeline.admit_ready_items i where i.run_id = p_run and i.state = 'claimed'
+       and (i.provider_id, i.job_id, i.field) = (p_provider, p_job, p_field) and i.ordinal is not null) then
+    begin
+      select coalesce(jsonb_agg(jsonb_build_object('e', p.evidence_id, 'n', p.row_number, 'c', p.course_id, 'r', p.reason)), '[]'::jsonb) into v_rows
+        from security.d74_intake_proofs_v1(p_provider, p_job, p_year) p
+       where (p.evidence_id, p.row_number) in (select i.evidence_id, i.ordinal::bigint from pipeline.admit_ready_items i
+                                                where i.run_id = p_run and i.state = 'claimed' and (i.provider_id, i.job_id, i.field) = (p_provider, p_job, p_field));
+      v_read := 'read';
+    exception when others then
+      v_rows := '[]'::jsonb; v_read := 'unreadable';
+    end;
+  end if;
+  with k as (
+    select i.id, i.offers,
+           case when not v_complete or p_field <> 'intakes' or i.ordinal is null then 'not_measured'
+                when v_read = 'unreadable' then 'unreadable'
+                when v_read = 'no_time' then 'unmeasured'
+                when cur.n is null then 'absent'
+                when cur.n > 1 then 'ambiguous'
+                when i.course_id is not null and cur.c is distinct from i.course_id then 'other_course'
+                when cur.r is not null then coalesce(substring(cur.r from '^[A-Z0-9_]{1,80}'), 'hold')
+                else 'eligible' end now_row
+      from pipeline.admit_ready_items i
+      left join lateral (select count(*) n, (array_agg((x->>'c')::uuid))[1] c, (array_agg(x->>'r'))[1] r from jsonb_array_elements(v_rows) x
+                          where (x->>'e')::uuid = i.evidence_id and (x->>'n')::bigint = i.ordinal having count(*) > 0) cur on true
+     where i.run_id = p_run and i.state = 'claimed' and (i.provider_id, i.job_id, i.field) = (p_provider, p_job, p_field)
+  )
+  , u as (
+  update pipeline.admit_ready_items i set
+         state = case when k.now_row in ('eligible', 'unmeasured') and i.offers < v_cap then 'ready' else 'held' end,
+         reason = case when k.now_row in ('eligible', 'unmeasured') and i.offers < v_cap then 'NO_WRITER_DECISION_RETRY'
+                       when k.now_row in ('eligible', 'unmeasured') then 'NO_WRITER_DECISION_AFTER_RETRIES'
+                       when k.now_row = 'absent' then 'NO_WRITER_ROW'
+                       else 'NO_WRITER_DECISION' end,
+         next_at = case when k.now_row in ('eligible', 'unmeasured') and i.offers < v_cap then now() + make_interval(secs => v_wait * greatest(1, i.offers)) end,
+         run_id = case when k.now_row in ('eligible', 'unmeasured') and i.offers < v_cap then null else i.run_id end,
+         settled_by = 'no_decision',
+         settle_detail = jsonb_build_object('match', 'none', 'writer', v_writer, 'current_row', k.now_row, 'offers', i.offers, 'max_offers', v_cap),
+         checked_at = now(), updated_at = now()
+    from k where i.id = k.id
+    returning i.reason
+  )
+  select jsonb_build_object('prior', v_prior, 'current_rows', v_read,
+           'no_decision', coalesce((select jsonb_object_agg(x.reason, x.n) from (select u.reason, count(*) n from u group by 1) x), '{}'::jsonb)) into v_out;
+
+  return v_out;
+end $function$;
+
 do $l4$
 declare d text;
   n1 text := 'select coalesce(e.source_id, case when v_item.layer2_state->>''source'' = ''admit_fee_change_review_v1'' then nullif(v_item.layer2_state->>''source_id'', '''')::uuid end) into v_source from pipeline.evidence_artifacts e where e.id=v_item.evidence_id;  -- s1956: a D74 fee change item carries its source';
@@ -300,5 +383,8 @@ end $l4$;
 do $r$ begin
   if (select md5(regexp_replace(prosrc, '^--[^\n]*(\n|$)', '', 'gn')) from pg_proc where oid = 'security.admit_ready_tick_v1()'::regprocedure) <> '31ccb6466b359f578ca6d178d0321c76' then
     raise exception 'rollback: tick read-back failed'; end if;
+  if (select md5(regexp_replace(prosrc, '^--[^\n]*(\n|$)', '', 'gn')) from pg_proc
+       where oid = 'security.admit_no_decision_settle_v1(bigint,uuid,uuid,text,integer,jsonb,timestamptz)'::regprocedure) <> '67a441ad23d41ca4efaa04bf17461f58' then
+    raise exception 'rollback: settlement read-back failed'; end if;
 end $r$;
 commit;

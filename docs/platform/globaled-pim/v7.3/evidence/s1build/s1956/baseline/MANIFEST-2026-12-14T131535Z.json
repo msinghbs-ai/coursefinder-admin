@@ -1,0 +1,18 @@
+{
+ "project": "fxcwkweaxjtknorudmwp",
+ "slice_cricos": "099434M",
+ "slice_provider": "0e1532b8-de30-4761-87fe-460684608633",
+ "slice_jobs": 12,
+ "slice_evidence": 116,
+ "at": "2026-12-14T13:15:35Z",
+ "tables": [
+  {
+   "table": "pipeline.evidence_artifacts",
+   "file": "pipeline.evidence_artifacts.catalogue",
+   "mode": "derived",
+   "dropped_columns": [],
+   "kind": "ok",
+   "rows": 439
+  }
+ ]
+}

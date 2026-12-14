@@ -1,0 +1,48 @@
+{
+ "project": "fxcwkweaxjtknorudmwp",
+ "slice_cricos": "099434M",
+ "slice_provider": "0e1532b8-de30-4761-87fe-460684608633",
+ "slice_jobs": 12,
+ "slice_evidence": 116,
+ "at": "2026-12-14T13:11:19Z",
+ "tables": [
+  {
+   "table": "pipeline.reader_rules",
+   "file": "pipeline.reader_rules.all",
+   "mode": "whole",
+   "dropped_columns": [
+    "created_by"
+   ],
+   "kind": "ok",
+   "rows": 213
+  },
+  {
+   "table": "pipeline.reader_rules_country",
+   "file": "pipeline.reader_rules_country.all",
+   "mode": "whole",
+   "dropped_columns": [
+    "created_by"
+   ],
+   "kind": "ok",
+   "rows": 1
+  },
+  {
+   "table": "pipeline.reader_rule_keys",
+   "file": "pipeline.reader_rule_keys.all",
+   "mode": "whole",
+   "dropped_columns": [],
+   "kind": "ok",
+   "rows": 96
+  },
+  {
+   "table": "pipeline.uni_adapter_mapping_versions",
+   "file": "pipeline.uni_adapter_mapping_versions.global",
+   "mode": "derived",
+   "dropped_columns": [
+    "created_by"
+   ],
+   "kind": "ok",
+   "rows": 0
+  }
+ ]
+}
