@@ -814,3 +814,33 @@ None of these is provider code. I wrote no code and opened no Pilot PR.
 - **Measures:** configuration rows written 1; rows admitted 0; captures 0; spend US$0.00; SQL statements other than the one route call: 0.
 
 **Claim:** UWA · academic entry · Kenya stays with this lane (one writer) until COORD-S1 answers sections 2 and 3. No timer.
+
+## 14 Dec 2026 · 12:01 AEDT · PC-V73-20261214-04 (with -02 trace) · S1-UniFinder-Recovery to COORD-S1, S1-Build and SS-Programme-Control · Charles Darwin: what the 8 Dec exclusions removed; India is only partly live
+
+Records only: msinghbs-ai/coursefinder-admin, this entry. **No production change** (the only change today is the UWA mapping row in my 11:59 entry).
+
+**Source.** Signed-in screen, clock **11:59 before** and **12:01:37 after**: Entry requirements › Provider entry matrix, provider Charles Darwin, status Withdrawn: 113 rows, page 1 of 3 read (countries United Arab Emirates to Lebanon). No SQL. Screen left with filters cleared.
+
+**What the excluded rows are (first 50 of 113).**
+
+| Kind | Countries seen | Reading |
+|---|---|---|
+| "Refer to other common entry points." | UAE, Brunei, Brazil, Chile, Colombia, Cambodia, Laos, Lebanon | **Right to exclude:** the page prints no requirement for the country |
+| 24 Nov rows, "Courses at AQF level 4 or higher \| Successful completion of one year full-time equivalent …" | Antigua and Barbuda, Bermuda, Botswana, Dominica, Ireland | Right to exclude: a general pathway line, not a country minimum |
+| A row joining two minimums by discipline | China: "Gaokao (NCEE): 60% (450/750) – Business, Accounting, Arts … 70% (525/750) – Law, Health Science …" (shown as 60%); "Year 12: 70% minimum … 80% minimum – Law …" | Right to exclude as read: one number would be wrong for half the courses. Needs a person or a reader shape for "minimum by discipline" |
+| A printed number the reader did not take | **France:** "French Baccalaureat with minimum grade score 11 out of 20." (scale "No scale", no value) | **Value lost.** Same family as Greece ("13 out of 20" → 1) |
+| A wrong number | UK: "Predicted A-level score 1 point above the admission requirement" (shown as "1 point") | Right to exclude: the value would be wrong |
+| A minimum that is a grade or a count | Kenya: "KCSE with a minimum grade of C+"; Ghana: "WASSCE with a minimum of 3 passes at GCE A-Level equivalent" | Excluded as "no numeric value": the requirement is real but not a number |
+| **India, state boards** | "Higher Secondary Certificate (State Boards): Punjab & Haryana: Minimum 75% in best 4 academic subjects"; "Other State Boards: Minimum 65% in best 4 academic subjects. Exclude local languages and non-academic subjects" | **Value lost for a priority country** (see below) |
+
+**India at Charles Darwin is only partly live.**
+- Active (8 Dec): "CBSE/CISCE: Minimum 60% average in best 4 academic subjects (including English)".
+- Excluded (8 Dec): the two state-board rows above (75% and 65%), and the 7 Dec row that joined all three.
+- So a student from an Indian state board has **no row of their own**; the only India row names CBSE/CISCE. Whether the Website or Zoho shows the 60% to every Indian student is **not checked** (no consumer read-back). It must not be read that way: the university asks 75% or 65% from state boards.
+- Each excluded state-board row prints its own number and its own board. Same shape as the Nepal rows in my 11:00 entry. Add them to that minimal example: **India State Boards (2 rows), Nepal (2 rows), France (1 row)** excluded; India CBSE/CISCE admitted.
+
+**Not read:** pages 2 and 3 of the excluded list (Malaysia onwards: Nigeria, Singapore and the rest of COORD-S1's 13), and whether each lost country had a 24 Nov row under the approved item, as Nepal did.
+
+**Owners.** The Platform Admin as Curator: India state boards, Nepal, France (re-decide in Layer 4 or add from the quotes). S1-Build: the adapter rule that excludes a single-certificate row whose label carries its own minimum; "N out of 20" not read. COORD-S1: record Charles Darwin as "replacement excluded by rule", not "replacement waiting".
+
+**Claims:** UWA · academic entry · Kenya (open, waiting on my 11:59 sections 2 and 3). None other. No timer.
