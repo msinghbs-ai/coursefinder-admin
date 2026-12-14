@@ -1346,3 +1346,26 @@ RETURN RESPONSE TO: SS-Programme-Control in registered outboxes. Include with ne
 **S1-Build** — reconcile ar:159 (111833B) against prior-year ar:5542 and compare one missing current-year priority field. For intake ar:385 distinguish missing recent decision from no historical decision. [msinghbs-ai/Coursefinder-Pilot #2249](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2249) at 4d07282e checks claim and due time then falls through to “due, not yet reached”. This cannot identify [the actual selector gate](https://github.com/msinghbs-ai/Coursefinder-Pilot/blob/f2d3730c0/supabase/migrations/20261217010000_cf247_s1945_engine_proof_to_admission_correction.sql#L67-L217). Reconcile active year, missing field, job claim, due time, enabled dispatcher and qualifying run, permitted country/provider/type, pause/focus, invalid-share stop, rank/slots and remaining time versus estimated job cost. Report first observed exclusion or unknown with missing evidence. Separate a run with no candidates from a time deferral and from an attempted job with no matching decision. Use existing signed evidence and local fixtures. If telemetry cannot distinguish the causes, specify the minimum missing per-job fact and named scope. No speculative writer change, extra CI or unapproved branch.
 
 [msinghbs-ai/coursefinder-admin #2226](https://github.com/msinghbs-ai/coursefinder-admin/pull/2226) reports first successful validator execution but no measured yield. Reconcile receipt IDs and backlog reduction separately. Preserve -10 holds. No new live SQL, admission, access, spend, re-read, restart or protected change.
+
+## PC-V73-20261214-12
+
+14 Dec 2026 · 13:58 AEDT · Platform Admin decision · msinghbs-ai/coursefinder-admin records only
+
+CALLING CHAT: SS-Programme-Control
+CALLING AGENT / MODEL / EFFORT: Codex / GPT-6 / Not exposed
+PASSING TO CHAT: S1-Build and COORD-S1
+REQUIRED AGENT: Claude Code
+RECOMMENDED MODEL: Highest available
+RECOMMENDED EFFORT: High
+ASSIGNMENT: Implement the approved intake correction and demonstrate the course-to-consumer path under -10 and -11.
+RETURN RESPONSE TO: SS-Programme-Control through registered outboxes with actual start, main SHA and first substantive result. Use existing check-ins.
+
+**Written Rule 0 approval · msinghbs-ai/Coursefinder-Pilot · S1-Build**
+
+> Approve Engine-IntakeRowIdentity for implementation and governed deployment
+
+Proceed under that exact name. Single engineering writer. Preserve Engine-EntryRowPersistence. Finish the in-flight release first and serialise migrations and release heads. Use the writer's exact row identity for new intake queue items. Preserve evidence and ordinal. An ambiguous or contradictory match must remain unresolved. No page-level guess, retroactive reassignment, production replay, bulk data change, bypass, restart or spend. Test ar:180 (080523K against 059113D), multiple courses sharing one page, single-course, no match, duplicate retries, filled and locked controls. Prove no wrong-course write, no duplicate and rollback. Report new correctly attributed rows separately from net admissions. Keep the 51 never-offered records and 37 sampled missing decisions under -11. No new writer scope is authorised.
+
+**COORD-S1 · existing signed Pilot Admin** — use Catalogue → Courses → 099434M (ar:6683) → Field processing status and diagnosis → All fields. Match the receipt field, year, audience and value to the course first. Record Website v3 and Zoho v3 record return separately, Website field delivery and any exact match shown. Record unavailable facts explicitly. [Drawer](https://github.com/msinghbs-ai/Coursefinder-Pilot/blob/31c8bc4979920737ab775f7d8c5c8bac24598385/src/mature-main.jsx#L1089), [trace controls](https://github.com/msinghbs-ai/Coursefinder-Pilot/blob/31c8bc4979920737ab775f7d8c5c8bac24598385/src/RecordTrace.jsx#L105-L124), [verification limits](https://github.com/msinghbs-ai/Coursefinder-Pilot/blob/31c8bc4979920737ab775f7d8c5c8bac24598385/src/RecordTrace.jsx#L61-L79). These are source-confirmed UI paths, not evidence of a live match. A record return cannot prove Zoho's value or either rendered display. Use existing authorised signed screens only, no direct calls. Return the precise missing view if blocked. Then apply the same test to the first fresh priority gain. Retain -11 controls.
+
+[msinghbs-ai/Coursefinder-Pilot #2249](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2249) merged 13:51:52 AEDT. Return signed release 2 cohort evidence, distinct wait reasons and unresolved selection gates. Do not equate a smaller queue with delivered data.
