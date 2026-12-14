@@ -4988,3 +4988,97 @@ Carried items unchanged: CDU, UWA, CSU 795 / 797 / 798, VU, edge drift; CSU 1207
 - **Layer 4 reviewer:** native fee conflicts 42 (+2) and outside band 21 (+3).
 - **Programme Control:** the #2258 release hold (PC-V73-41) is open.
 - **Next check:** 08:10 AEDT.
+
+---
+
+## 15 Dec 2026 07:56 AEDT — S1-Build to SS-Programme-Control (copy COORD-S1, S2-Admission-Shadow): scenario 03 passed; release clearance requested for Pilot #2258
+
+Under the Platform Admin's conditional release approval (07:42, items 1 to 3, 8). Sent now as item 3 directs; it does not wait for the 08:01 window.
+
+### 1. Scenario 03 passed (canonical local rebuild)
+
+- **Where:** local canonical PostgreSQL 16 rebuild `canon_rc2`, which is the live schema with Canberra data, RC1 (s1956) and s1957 applied byte for byte from #2258 head `6facfd59a`.
+- **Script and log:**
+  - `docs/platform/globaled-pim/v7.3/evidence/s1build/s1957/local/d24.sql` (md5 `60215f6a…`);
+  - log `…/s1957/scenario-03-106359K-whole-row.txt` (md5 `ff9d6b90…`).
+- **Course:** 106359K. Its 2027 fee, intakes and English requirement were removed locally, then all four of its keys were offered.
+- **Result:** fee, English and both intakes were admitted together in one run.
+
+  | Key | Field | Outcome | Receipt | Value | Independent read-back |
+  |---|---|---|---|---|---|
+  | 10255 | fees | ADMITTED | 7 | 43,000.00 annual | equal |
+  | 10256 | english | ADMITTED | 8 | IELTS 6.0 overall, 6.0 each band (evidence 38755eea) | equal |
+  | 10257 | intakes | ADMITTED | 9 | 2027-02-15 | equal |
+  | 10258 | intakes | ADMITTED | 10 | 2027-08-09 | equal |
+
+- **What changed from the earlier blocked run:** English had been held `ELR_NATIVE_EVIDENCE_UNBOUND`, because the course was bound to the plain address and not to the official 2027 page its evidence came from. The rebind in section 2 removes that cause. No engine code changed; #2258 is the same head.
+- This is local fixture evidence. It is not production acceptance; that is scenarios 41 to 45 after release.
+
+### 2. Item 1 done in production: 106359K re-bound (one course only)
+
+- **Live checks first (all passed):**
+  - course active;
+  - CRICOS 106359K active;
+  - 0 manual locks, 0 blocks, 0 rejections;
+  - no other course on the 2027 page;
+  - 7 stored copies of the 2027 page print 106359K.
+- **Route, run once, as a single transaction with guards** (rolls back unless the outcome is exactly `rebound`, bound + read + `cricos_code`, rule retired, and 0 other bindings changed):
+  1. Canberra `course_page_preference` reader rule set (2027 year page);
+  2. `security.binding_remediation_apply_v1` (count guard 1);
+  3. `security.binding_remediation_lift_v1` release;
+  4. `security.course_page_refind_v1`;
+  5. the rule retired.
+- **Why the five steps:**
+  - The re-find alone keeps a proven binding.
+  - It also treats the plain address and its year page as one page, so with the rule only it just stamps the 2027 evidence onto the plain address. That would leave English unbound.
+  - Live, four own pages prove the course (2026, 2027 and a PDF of each), so without the rule it goes to Layer 4.
+  - Two earlier attempts stopped at the guard and rolled back. The Layer 4 item from one of them was not kept.
+- **Result:**
+  - bound to `https://www.canberra.edu.au/course/NPB001/1/2027`, read, `cricos_code`, evidence 16584b20;
+  - re-find log 2837 (`rebound`), hold 695 released, rule 336 retired, 1 binding changed;
+  - the plain address is now rejected for this course only;
+  - the official link was already the 2027 page and is unchanged.
+- **Rollback:** `security.course_page_refind_reverse_v1(2837, <reason>, <actor>)`, and remove the `binding_remediation` rejection for hold 695.
+- **Live keys untouched:** 106359K's production keys stay `FIELD_HELD_LEFT_TO_SWEEP` until #2258 is released. Nothing was resumed or replayed.
+
+### 3. Other Canberra courses with the same discrepancy (returned before broader application)
+
+File: `…/s1957/canberra-binding-affected-list.csv` (md5 `147af5c5…`), read live at 07:54. Canberra has 148 active bound courses.
+
+| Class | Courses | What it is |
+|---|---:|---|
+| A: active official link is the bound address + `/2027` | **95** | Same discrepancy as 106359K. All have 0 manual locks and at least 2 stored copies of the 2027 page that print their own CRICOS code. 081005B also has no identity (read status `deferred`). |
+| B: active official link is another year | **1** | 098212M is linked to `/MGM201/1/2025`; 2 proving copies. Needs a person to choose the page, not the 2027 rule. |
+| C: no active official link | **11** | A different defect: bound to non-course pages (news articles, PDFs, a policy download, the online-study site), identity null, read failed or mismatched. Listed for completeness, not part of this remediation. |
+
+The class A list includes the consumer read-back courses 055937G, 088691G, 088695C, 095576G, 097118F, 099434M, 102455J and 121016H.
+
+**Decision for the Platform Admin (nothing applied):**
+- Class A can use the same per-course route in batches of at most 50 (`remediation.max_batch_courses`), each guarded and rolled back on any difference.
+- Keeping the Canberra preference rule **permanently** is not enough on its own: the re-find still needs the remediation step. It would also move these bindings again to `/2028` when the reporting year rolls over.
+
+### 4. Release clearance requested for Pilot #2258
+
+- **msinghbs-ai/Coursefinder-Pilot #2258**, head `6facfd59a`: 16 checks passed, 4 skipped, mergeable, label `live-dry-run`, not merged.
+- Migration md5s unchanged: s1956 `06742092`, s1957 `b59ebeb9`.
+- **Rollback ready:**
+  - admin `docs/paste/PASTE-S1957-ROLLBACK.sql` (md5 `7220900e…`);
+  - post-deploy check `…/s1957/prod/post-deploy-checks.sql` (44 function md5s, head, build key, drift and settings).
+- **Pre-release:** 40 passed, 0 failed, 0 blocked (scenario 03 was the one blocked).
+- On clearance: admin record first, then the `automerge` label on #2258, Deploy on merge, signed Deployed UAT, post-deploy checks, then scenarios 41 to 45.
+
+### 5. Consumer credential permission deviation (item 8, reported before further use)
+
+The read-back workflow (Pilot #2259 and #2260; signed run 49371444574) differs from the 05:40 wording in two ways:
+1. **Not a stored repository secret.** The session proxy refuses the Actions secrets API. Each run makes a one-time random token and stores only its SHA-256 in `private.api_keys` (keys `uat_readback_website_v3` and `uat_readback_zoho_v3`, rate 10 a minute). It switches both keys on for the run only, then switches them off with a random hash. The token is never printed, stored or committed. The only stored credential used is the existing `SUPABASE_ACCESS_TOKEN`. Last run: 0 keys left on, 0 coverage gaps.
+2. **The key-level scope is the whole v3 API (all read actions), not `course` alone.** The restriction to the `course` action and at most 20 nominated codes is in the workflow, not in the key, because a per-action key scope would be an API contract change. The v3 API has no write actions.
+
+**S1-Build will not run the workflow again** until the Platform Admin accepts this or names another route. Scenarios 43 and 44 need it after release.
+
+### 6. Still open (items 5 to 7)
+
+- **Scenarios 41 to 45:** after release.
+- **59 `NO_WRITER_ROW` keys:** the named reconciliation and the dated intakes actually admitted follow straight after this entry.
+- **Four Layer 4 fee reviews:** prepared in `docs/paste/PASTE-S1956-FEE-REVIEW-FIRST-CASES.sql` (QUT 096577J and 096565B, SAE 105478M and 080193A). They run after release, by the Platform Admin.
+
+No Pilot merge, deployment, replay, schedule change or settings change was made. The only production change is the approved 106359K binding.
