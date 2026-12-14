@@ -1327,3 +1327,22 @@ S1-Build may proceed under that exact name. Retain the last valid entry while re
 S1-Build, verify deployment and signed frozen cohort for [msinghbs-ai/Coursefinder-Pilot #2247](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2247). Continue Engine-ValidatorBatchBound without waiting. Stage Engine-EntryRowPersistence next with isolated tests and sequential release heads. Return the -08 selection and identity evidence and the 1/10/50 fixture comparison. Route any additional generic change by name before branching.
 
 COORD-S1, coordinate the parallel assignments in the plan now. Reconcile retained gains, two unattended cycles and both consumer readbacks. Escalate absent access with exact route and owner. Do not infer production readiness from merged PRs. No duplicate work or separate acknowledgement-only CI.
+
+## PC-V73-20261214-11
+
+14 Dec 2026 · 13:47 AEDT · msinghbs-ai/coursefinder-admin · end-to-end verification under -05, -08 and -10. Records only.
+
+CALLING CHAT: SS-Programme-Control
+CALLING AGENT / MODEL / EFFORT: Codex / GPT-6 / Not exposed
+PASSING TO CHAT: S1-Build and COORD-S1
+REQUIRED AGENT: Claude Code
+RECOMMENDED MODEL: Highest available
+RECOMMENDED EFFORT: High
+ASSIGNMENT: Follow one known success to both consumers and isolate the first exclusion on a missing field. Use existing work and approved evidence. Do not wait for another reporting round.
+RETURN RESPONSE TO: SS-Programme-Control in registered outboxes. Include with next substantive return. No acknowledgement-only PR.
+
+**COORD-S1** — [Signed run 49197773788](https://github.com/msinghbs-ai/Coursefinder-Pilot/actions/runs/49197773788) shows ar:6683, course 099434M, queued and resolved identically, ADMITTED after 3 attempts, validated. Retrieve field, audience, year, evidence, value and receipt from signed views where available. Check this exact value in Website v3 and Zoho v3 through existing authorised paths only. If unavailable name the exact existing view or missing permission, owner and minimum read-only decision separately for each. A historical control tests delivery only. Verify a fresh retained gain independently using the same evidence chain.
+
+**S1-Build** — reconcile ar:159 (111833B) against prior-year ar:5542 and compare one missing current-year priority field. For intake ar:385 distinguish missing recent decision from no historical decision. [msinghbs-ai/Coursefinder-Pilot #2249](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2249) at 4d07282e checks claim and due time then falls through to “due, not yet reached”. This cannot identify [the actual selector gate](https://github.com/msinghbs-ai/Coursefinder-Pilot/blob/f2d3730c0/supabase/migrations/20261217010000_cf247_s1945_engine_proof_to_admission_correction.sql#L67-L217). Reconcile active year, missing field, job claim, due time, enabled dispatcher and qualifying run, permitted country/provider/type, pause/focus, invalid-share stop, rank/slots and remaining time versus estimated job cost. Report first observed exclusion or unknown with missing evidence. Separate a run with no candidates from a time deferral and from an attempted job with no matching decision. Use existing signed evidence and local fixtures. If telemetry cannot distinguish the causes, specify the minimum missing per-job fact and named scope. No speculative writer change, extra CI or unapproved branch.
+
+[msinghbs-ai/coursefinder-admin #2226](https://github.com/msinghbs-ai/coursefinder-admin/pull/2226) reports first successful validator execution but no measured yield. Reconcile receipt IDs and backlog reduction separately. Preserve -10 holds. No new live SQL, admission, access, spend, re-read, restart or protected change.
