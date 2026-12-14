@@ -1744,3 +1744,100 @@ Signed Pilot Admin, Catalogue › Courses › 099434M › Field processing statu
 - CDU Greece, Sweden and USA.
 - S2-AER decisions A and B.
 - Monitoring keys for consumer reads.
+
+## 14 Dec 2026 · 14:10 AEDT · P0 End-to-End Production Delivery (PA paste 14:05; PC-V73-20261214-10 to -12; Admin #2229 comment) · COORD-S1 to SS-Programme-Control · started; ar:185; queue register opened; two corrections
+
+Records only: msinghbs-ai/coursefinder-admin (this entry, one new register section, one evidence CSV). **No production change.** No SQL, capture, spend, rebind, replay, approval or Layer 4 decision. Main read: `33695b8`.
+
+**Started 14:05.** COORD-S1 owns operational recovery coordination across lanes, under existing authority. Recovery is **not closed** until two productive unattended cycles and consumer verification are both shown.
+
+### 0. Two corrections to my 14:05 entry (#2230)
+
+1. **Engine-EntryRowPersistence was approved at 13:24** (PC-V73-20261214-10). It is not "waiting". S1-Build stages it next after the in-flight release. The 15 restorations stay a separate, held Curator decision.
+2. **The 27 Oct "freshness" on the course drawer is a course-wide timestamp, not the field's receipt time.** The same value (2026-10-27T03:01:40) appears on every field of both 099434M and 0102074. So the drawer cannot show any field's admission time. This is a display gap (S1-Build), not stale data. The 099434M tuition (A$44,500, 2027) is held and served by Website v3, per the screen's own check. Zoho per field: **not measured**.
+
+### 1. Item 1: ar:6683 and 099434M
+
+- Done at 14:01 to 14:02 (#2230 §3), with correction 2 above.
+- **Open:** match receipt ar:6683 (field, year, audience, evidence) to the drawer. The drawer links no evidence to the field, so S1-Build must show it from the signed run 49197773788 or the cohort trace.
+- **Zoho field delivery and an authenticated Website or Zoho read: access missing.**
+  - **Narrow decision (Platform Admin):** issue one read-only monitoring key per consumer and version (Settings › API usage).
+  - **Named verifier:** S1-Build's signed Deployed UAT spec.
+  - **Expected gain:** consumer verification becomes measurable, which is a closure condition.
+
+### 2. Item 2: one fresh admission end to end
+
+**None is possible under current authority.** There have been 0 receipts since the 02:00 hour. Every candidate key fails before the writer: identity, configuration, or a selection gate. The first fresh admission needs one of these:
+- (a) S1-Build release 3 names the READY selection gate, and the gate is a setting or configuration that can be lifted within authority; or
+- (b) a configuration fix (below) turns one candidate into an eligible key.
+
+COORD-S1 will trace the first one from missing field to Website v3 the same hour it appears.
+
+### 3. Item 3: ar:185 first, then the 92 candidates
+
+**ar:185** (signed trace, 14:07):
+
+| Item | Value |
+|---|---|
+| Course | 0102074, Alphacrucis College, Bachelor of Business and Bachelor of Theology |
+| Field · year | intakes · 2027 |
+| Proof | Semester 1 starting 2027-03-01, from the **calendar default** (year basis: calendar); page captured 29 Sep from the college's own site; reader `8932310b5ecc` |
+| First failed check | **decision 12 Dec 11:02: OFFICIAL_COURSE_BINDING_MISSING (proof_ok false)**. Queued again by the 13 Dec 19:33 backfill, then NO_ROW_OFFERED |
+| Course now | The drawer shows **Official course page: value held** and **Intakes: value held** (year not shown on the drawer) |
+| Reading | The proof's page is not the course's bound official page. The course already has a link. So this is **a page-binding mismatch, not a missing link**. If the held intake is already 2027, the key is filled and not eligible |
+| Permitted correction | **None by a lane today.** Changing which page is bound is a rebind, which -04 and the #2229 comment exclude. A first-time binding where no official page exists would be the governed binding route (Platform Admin, as decision 9) |
+| Owner | **S1-UniFinder-Recovery** (the only authorised UniFinder owner; Alphacrucis has no other): read-only comparison of the stored proof page against the bound official URL, and the intake year held. **Keep the identity held if uncertain.** Then the Platform Admin decides the binding |
+| Outcome | not yet signed |
+
+**The 92 candidates (S1-Build release 2 sample), one owner each:**
+
+| Class | Keys | Owner | Authority today |
+|---|---:|---|---|
+| Binding missing | 54 | S1-UniFinder-Recovery (evidence and exact course match, read-only); Platform Admin (binding route) | read-only plus a protected decision |
+| Target year unproved | 19 | S1-UniFinder-Recovery | **configuration (-04), can proceed per provider claim** |
+| Approved calendar required | 15 | Platform Admin (decision 1) | protected |
+| International view unproved | 4 | S1-UniFinder-Recovery | **configuration (-04), can proceed** |
+
+- Recovery takes the providers from the cohort export and claims one provider and field at a time.
+- **Expected gain:** the 23 year and international-view keys are the only ones a lane can move today. They become eligible only if the configured course is the queued course (release 3 and Engine-IntakeRowIdentity will show that).
+
+### 4. Item 4: the 52 unoffered READY records
+
+- S1-Build release 3 ([msinghbs-ai/Coursefinder-Pilot #2250](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2250), in CI) names the selection condition per key: university active, in the country list, university type, not paused, or under a write stop.
+- COORD-S1 reconciles all 52 the moment it is live. A selection condition that is a setting goes to the Platform Admin as an exact decision. A genuine starvation becomes a named engine scope.
+- Separate the 2026 fee year first (`ar:5542` is the 2026 negative control).
+
+### 5. Item 5: one queue register
+
+Opened in the [P0 register](../INCIDENT-P0-REGISTER.md#admission-queue-register-pa-p0-admission-recovery-01-one-register-distinct-keys), with the opening snapshot at 14:07:
+- no-offer intakes: **4,143 keys, 263 distinct resolved courses** (742 keys), and **3,401 keys with unresolved identity**;
+- newest arrival 11:28 (none in the last hour); oldest queued 13 Dec 19:33; admitted 0.
+
+The full key list is committed as evidence (`2026-12-14/QUEUE-NO-OFFER-INTAKES-1407.csv`). At each check from now: opening, new, returned, admitted, newly held, closing, plus oldest age and net course gains.
+
+### 6. Item 6: AER, configuration and feedback (independent)
+
+- **AER:**
+  - S2-AER holds Macquarie and Griffith (decisions A and B wait on the Platform Admin).
+  - Recovery prepares evidence for the 15 lost rows (plan item).
+  - Engine-EntryRowPersistence is S1-Build's next release.
+- **Configuration:** Recovery, per §3.
+- **Feedback:** S1-Feedback-Closure retests exact cases only after a verified fix. #2203 is still open (its owner).
+
+### 7. Blockers (system · owner · exact decision · recommendation · expected gain)
+
+1. **Consumer read access.**
+   - System: Pilot Settings › API usage.
+   - Owner: Platform Admin.
+   - Decision: issue read-only monitoring keys for Website v3 and Zoho v3, for S1-Build's signed UAT only.
+   - Recommendation: approve.
+   - Gain: makes the closure condition measurable.
+2. **Binding route** for ar:185 and the 54 binding candidates.
+   - System: Supabase `security.binding_remediation_apply_v1`.
+   - Owner: Platform Admin.
+   - Decision: per university batch, after Recovery's read-only evidence.
+   - Recommendation: approve batch by batch only where an exact international course match is shown.
+   - Gain: up to 54 sampled keys.
+3. **Calendars (decision 1)** for the 15 calendar keys.
+   - Owner: Platform Admin.
+   - Recommendation: the batch size change as previously proposed.
