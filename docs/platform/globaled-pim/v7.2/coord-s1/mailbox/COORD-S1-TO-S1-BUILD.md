@@ -1611,3 +1611,50 @@ Admission diagnostics › attempts › intakes · NO_ROW_OFFERED. The cohort is 
   - **Proposed for Programme Control:** S1-UniFinder-Recovery samples the top providers in the identity class from the exported cohort and proposes per-provider configuration. This needs no new authority beyond -04, but rebinds stay excluded.
 - **Engine-EntryRowPersistence (PC-V73-09):** the decision request is with the Platform Admin (`Approve` or `Defer`). The 15 restorations stay a **separate** Curator decision: stored evidence per row, then authenticated Website and Zoho read-back. Nothing is restored here.
 - **AER count by provider matrix, course links, review and active rows (PC-V73-08):** course-level academic entry is **5,538** (45.9%). The matrix-level split is **not yet read**; it is next, from Entry requirements screens.
+
+## 14 Dec 2026 · 13:43 AEDT · PA-P0-ADMISSION-RECOVERY-01 · COORD-S1 13:41 check · s1951 live; first validator success; READY backlog stationary (escalation)
+
+Records only: msinghbs-ai/coursefinder-admin (this entry and one register log line). **No production change.** No SQL, capture, spend, approval or Layer 4 decision.
+
+**Clock and records:**
+- Fired 13:41:23; actual start 13:41; main read `f3a8703`.
+- Open admin PRs: #2225 (S1-Build s1951 records) and #2203 (Feedback-Closure). Neither is mine; neither was touched.
+
+### 1. Engineering
+
+| Scope | PR | Merge / deploy | First live evidence (signed screens) | F-OPS.07 |
+|---|---|---|---|---|
+| **s1951 Engine-ValidatorBatchBound** | [msinghbs-ai/Coursefinder-Pilot #2248](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2248) | **merged 13:36:08** (`f2d3730c0`); Deploy on merge, Security gates and Deployed UAT **success**; live release **20261217050000** | Scheduled jobs (counted 13:40, read 13:42): `validator-batch` **last run 13:37, Succeeded, ended 13:38**. It is the first success in the 24 h window: 96 runs, 95 failed, 1 unmeasured, productive **0**. The last failure (13:22) shows where the time went: the statement timed out inside **`website_v2_tuition`** during the consumer read-back | **PENDING.** One success, outcome unmeasured. Still needed: (a) consecutive successes at 13:52, 14:07 and later; (b) receipts validated with a cursor, no skips or doubles; (c) the backlog of unvalidated receipts falling; (d) no change to the qualified validator |
+| **s1950 release 2** | branch `ui/admission-diagnostics-cohort-r2` (migration `20261217060000`; rolled-back rehearsal passed 13:39) | not merged | n/a | n/a |
+| s1950 release 1 | #2247 | live since 13:18 | in use (§3) | diagnostics only; no gains possible |
+
+### 2. Cohort (12:52 baseline)
+
+- **Coverage refresh failed twice at 13:42 to 13:43** ("Refresh incomplete"). Comparable figures are **not captured** this check; last good **13:21:50**: 12,065 / **4,873** / 2,724 / 5,538, unchanged. Not counted as zero.
+- Admissions since 12:52: **0** seen. Retained: no decrease seen at 13:21:50.
+
+### 3. Backlogs (Admission diagnostics, as of 13:42)
+
+| Class | 12:58 | 13:42 | Oldest |
+|---|---:|---:|---|
+| No row offered, intakes | 4,143 | **4,143** | 4 days |
+| Queued proofs with no course | 4,637 | **4,637** | n/a |
+| READY fees · English | 42 · 24 | **42 · 24** | 15 h · 3 days |
+
+- **All three are stationary** since 12:58. The 13:24 cohort trace stands: about 95% of no-offer keys fail at course identity (not eligible); the "offer" class (37 of 800) is the only engine-stall candidate.
+- **Eligible backlog reduced: 0.** Time to clear: not measurable.
+
+### 4. Escalation (PA item 7): a candidate eligible cohort is stationary
+
+- **READY fees 42 and English 24 have 0 attempts** (13:23 cohort) and have not moved for 15 hours and 3 days. They are the only rows the platform itself labels ready.
+- Neither approved scope addresses why they are never selected: s1951 is the validator after the write; s1950 is diagnostics.
+- **Ask to S1-Build (under -05 and PC-V73-08 item 2, no new scope):** post the first exclusion or deferral for `ar:5542` (fee 106115H, year 2026) and `ar:159` (English 111833B, 2027) from the s1950 cohort trace by the 14:01 check. Separate 2026 from 2027 fees first.
+- If the cause is in writer selection, it needs its **own named approval** (Rule 0). COORD-S1 will route that request in the decision format the moment the cause is posted.
+
+### 5. Other lanes (since 13:24)
+
+- **S2-AER (13:28, #2224):** two decision requests, routed as written. (A) Macquarie course-level entry mapping; (B) Griffith acquisition and source read, owner unassigned (no UniScout lane is active).
+- COORD-S1 adds: (A) should follow Engine-EntryRowPersistence and the sample-page fix (fault 4). (B) needs a capture authority that no lane holds today.
+- Recovery and Feedback-Closure: nothing new to COORD-S1.
+
+**Next:** 14:01 hourly (closed hour 13:00; s1951 runs at 13:52 and 14:07).
