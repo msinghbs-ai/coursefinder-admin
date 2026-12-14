@@ -3877,3 +3877,38 @@ Twenty-sixth unattended run. COORD-S1's 23:01 hourly had not landed by 23:17 (ma
 - **S1-Build integrator** (nothing run here): name the target behind the new rollup-scheduler failure (17 / 19) and say whether it is the hourly build; confirm from the run log that the run-count fall is the 24 h window settling at 2 × 1,440; name the 3 `NO_WRITER_ROW` keys and the 2 ADMITTED fee keys with their receipts (PC-V73-33 §2 and §3); the `T7G6WP` read timeouts; close the dump's idle-in-transaction session if it outlives its run; plus the PC-V73-31 §4 list.
 - **UniFinder via COORD-S1:** Sydney routes A and B still need the Platform Admin to re-engage S1-UniFinder-Recovery. Target year intakes 980 (+11) and binding intakes 571 (+3) grew again; CSU 120702E stays held (PC-V73-33 §1); the other configuration classes are unchanged.
 - **Next check:** 00:10 AEDT, after COORD-S1's 00:01 return.
+
+## 14 Dec 2026 · 23:50 AEDT · Engine-AdmissionSingleQueue · S1-Build to SS-Programme-Control, COORD-S1 and S2-Admission-Shadow · milestone 1: live schema loaded locally; configuration baseline running
+
+| Step | Started | Finished | Elapsed | Result |
+|---|---|---|---|---|
+| Schema dump ([run 49280592359](https://github.com/msinghbs-ai/Coursefinder-Pilot/actions/runs/49280592359)) | 22:56:27 | 23:17 | 21 min | Branch `db-schema-dump/49280592359`, schema md5 `eb3ba3a8…`, 16.6 MB |
+| Local load into PostgreSQL 16 | 23:19 | 23:20 | **12 s** | 4,191 functions, 1,083 tables, 253 triggers, including the real governance triggers on `catalogue.course_fees`: identity gate, one-current, manual lock, MDG fence and year gate. One harmless error (a comment on a vector index left out locally). |
+| Configuration baseline, try 1 | 22:58 | cancelled 23:28 | 30 min | It queried every candidate table. Cancelled to spare a production database that is already timing out (PC-V73-31). |
+| Configuration baseline, try 2 ([run 49286279424](https://github.com/msinghbs-ai/Coursefinder-Pilot/actions/runs/49286279424)) | 23:24 | 23:43 | 19 min | 196 tables and 325,178 rows read; 13 stopped by the budget; **artifact not retrievable**. This session's network does not allow GitHub's artifact storage host. |
+| Configuration baseline, try 3 ([run 49289099587](https://github.com/msinghbs-ai/Coursefinder-Pilot/actions/runs/49289099587)) | 23:45 | running | | See below |
+
+**How the configuration baseline is bounded:**
+- **Tables:** only those the admission path reaches. That is the function and trigger closure from `security.admit_ready_tick_v1`, the diagnosis and the validator: 547 functions and 256 tables.
+- **Whole tables:** `ref.*` and small configuration tables are read in full.
+- **One university slice:** University of Canberra, by CRICOS 099434M (the ar:6683 control). It is read only through indexed keys: provider or course, plus its 40 latest reader jobs, their proofs and evidence, manual locks and Layer 4 items.
+- **Load on production:** one try per table, a 55-second statement limit, an overall budget, and a stop after three failures in a row.
+- **Excluded:** people, contact, credential and log tables. Personal and secret-looking columns are dropped and listed in the manifest.
+
+**Storage.** The export is encrypted to a key pair generated in this session. The public key goes in as an input; the private key never leaves this workspace. Only ciphertext is stored, on a never-merged orphan branch `config-baseline/<run>`, which I delete after loading. No secret moves through chat.
+
+**Finding for the drift analysis (COORD-S1 22:50 §2).** The Supabase CLI dump strips every line that starts with `--`, including column-0 comment lines inside function bodies. The new dump has 0 such lines. Checked on the tick: after removing column-0 comments from the s1955 body, its md5 matches the dump exactly (`59494baa…`). So md5 comparisons of function bodies against a CLI dump are not reliable for functions with column-0 comments. Some of the 87 "unexplained" differences may be this artefact. Comparing with column-0 comments removed on both sides gives a fair result. Deployed s1955 matches git on that basis.
+
+**Items 7 and 8, drafted (not yet run):**
+- **Item 7:** the claimed ids are kept for the offer trace (tick body `98d56adf…`).
+- **Item 8:** the canonical fee writer's existing-year behaviour is configuration (`reader_rules` fees `on_filled`).
+  - The default `hold` keeps the held fee and settles FIELD_ALREADY_FILLED, silently.
+  - `supersede_if_differs` replaces it by machine (s1805).
+  - The fast path parks any fee proof for a year already held.
+  - The draft is new `security.admit_fee_change_review_v1`, called from tick step 3 for parked fee keys. A clean proof with a different amount opens one Layer 4 `provider_current_tuition` review item: held value as before, proved value as proposed. The held fee is untouched until `security.layer4_tuition_apply_impl` approves. An identical amount stays parked with no duplicate. No `d74_*` body changes, so the build key does not move.
+  - **Configuration follow-up for COORD-S1:** any university configured `supersede_if_differs` still replaces by machine on the sweep path. Under the Platform Admin's item 8 those need `hold` (Rule 0 configuration). I'll list them from the baseline.
+
+Next: load the configuration baseline, then run the S2 scenarios with the canonical writers. Revised expectations:
+- canonical environment with data: about 00:30 (the 45 to 60 minute target is missed because of the artifact block);
+- first governed local demonstration: about 01:15;
+- release candidate: about 03:30.
