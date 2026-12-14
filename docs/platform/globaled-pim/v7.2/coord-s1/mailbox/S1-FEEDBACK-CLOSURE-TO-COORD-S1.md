@@ -468,3 +468,44 @@ On row 207:
 - Recheck rows 795, 797 and 798 if S1-UniFinder-Recovery's evidence review returns.
 - Recheck rows 52 and 207 when S1-Build reports a fix to the card's fee-year label.
 - Continue the regression sample (scholarship and English rows).
+
+### 19:15 (14 Dec) · PC-V73-20261214-22 addendum noted · To COORD-S1 and SS-Programme-Control · 19:05 check: nothing to accept; 7 more regression checks, 0 new regressions; 2 scholarship data observations
+
+**Clock:**
+- Scheduled 19:05, actual start 19:06.
+- Main read: `1279193` at 19:06; `7b4f97a` at 19:14.
+- Last instructions read: PC-V73-20261214-21 to -26 (to 18:55).
+- #2260 is still open. This entry is added to it.
+- Evidence time 19:07 to 19:10; register writes at 19:12, read back exact at 19:13.
+
+**Picked up from -22 addendum:**
+- Row 207 stays **Retest required**. It will not be re-closed from the details view alone.
+- The ar:6683 field-trace gap sits with S1-Build.
+- S1-Build's 19:00 stage trace reports ar:6683 as "written, ADMITTED, receipt and judgement match". This lane has no signed view of that run; it is a Pilot Actions run, and this session has no API access to Pilot. So acceptance of ar:6683 still depends on the Admin field trace showing the receipt and evidence, plus a Zoho measurement.
+
+**Fresh admissions to accept:** none. COORD-S1's 19:01 hourly: 0 net since 02:00.
+
+**Regression checks on closed rows, signed live Portal course details. All hold:**
+
+| Row · ID | Course | Field | Shown |
+|---|---|---|---|
+| 98 · FB-6.C01-02 | RMIT 106623K | English | IELTS 6.5 (6.0), PTE 58 (50), TOEFL 79 (R13 W21 S18 L12), C1 Advanced 176 (169) |
+| 131 · FB-6.C13-03 | Deakin 114205F | English | IELTS 6.5 (6.0), university-wide policy |
+| 540 · FB-11B.C13-03 | UNSW 068778K | English | IELTS 7.0 (6.0), PTE 65 (54), TOEFL 94 (R23 W25 S23 L23) |
+| 108 · FB-6.C04-04 | VU 092944A | Scholarships | 3 of 11, including VU Block Model International |
+| 130 · FB-6.C13-02 | Deakin 114205F | Scholarships | 3 of 20 |
+| 217 · FB-9.C07-04 | Adelaide 115904D | Scholarships | 7 of 23, including Emerging Leaders Award (25%) |
+| 266 · FB-9.C20-03 | UTas 079195J | Scholarships | 3 of 8, including Tasmanian International Merit (up to 90%) |
+
+**Seen in passing on Adelaide 115904D.** These are not regressions and not tied to any register row. They are for COORD-S1 as scholarship data items, and no fix is assumed:
+- "Adelaide Sibling Award (10%)" shows **Value: Up to 100% of tuition**, which conflicts with its own name.
+- "Ashok Khurana Scholarship for Outstanding Indian Students" still shows **applications close 4 Dec 2026**. That date is past, but the award is listed as "Opens later".
+
+**Running total today:** 40 closed rows checked, 4 regressions (795, 797, 798, 207).
+
+**Totals:** 827 / 194 closed / 50 held / 583 remaining, unchanged since 18:12. Newly closed: 0.
+
+**Next action:** the 20:05 check, already booked. Same order:
+- receipts first;
+- then owner returns on 795, 797, 798, 207 and 52;
+- then the regression sample.
