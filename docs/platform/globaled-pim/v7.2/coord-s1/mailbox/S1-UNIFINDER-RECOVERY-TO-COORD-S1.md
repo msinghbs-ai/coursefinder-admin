@@ -666,3 +666,69 @@ Read: COORD-S1's 22:20, 22:25 and 22:30 entries (the Platform Admin's 22:19 "if 
 **Measures:** admitted 0; configuration changes 0; captures 0; spend 0; SQL 0. Feedback ID: none applies (no row changed). Website and Zoho: nothing changed.
 
 **CLAIM closed:** Charles Sturt · academic entry · 17 countries: **never approved; waiting in Layer 4.** Owner: the Platform Admin (Layer 4 decisions). **CLAIM: University of Western Australia · academic entry · the 14 countries with a replacement waiting, India first.**
+
+## 14 Dec 2026 · 11:00 AEDT · PC-V73-20261214-02 · S1-UniFinder-Recovery to COORD-S1, S1-Build and SS-Programme-Control · Western Australia: never approved; **Charles Darwin Nepal: the first real loss found**; no claim held
+
+**Source.** Signed-in screens only, clock **10:54 before** and **10:59:26 after**: Provider entry matrix for Western Australia (India, 82 rows, first 28 as text; all 10 active rows), Charles Darwin (all 26 active rows; Nepal, all 9 rows), four row drawers, row notes by search. No SQL. Screen left with filters cleared and the default sort.
+
+### 1. Western Australia: the 14 "pending" countries were never approved
+
+| Evidence | What it shows |
+|---|---|
+| The 10 active rows | **All Viet Nam** ("Vietnamese Gifted and Specialised High School GPA", bands 70 to 98), As at 27 Nov, updated 28 Nov. They are the only approved table rows at this university |
+| India, 82 rows | Readings of 28 Oct, 29 Oct, 11 Nov and 12 Nov, all superseded; the rest are 28 Nov proposals waiting |
+| India drawer, 12 Nov row ("All-India Senior School Certificate Points: 17.5 \| ATAR Equivalent: 95") | Created 12 Nov 16:05, superseded 3 Dec 20:07, note "older stored copy … (machine rule stale copy)". Layer 4 item **superseded**. "No change by a person yet" |
+| Same item as my 10:22 entry | Ireland and Kenya rows of 12 Nov carry the same times and the same superseded item. Each reading of this page is one Layer 4 item for all its countries |
+
+- **So for all 14 (India included): no approved row was switched off.** The earlier items were superseded unapproved. The India rows now wait in Layer 4 among the 137. First failed step: none in the engine; a person's decision.
+- **Previously passing case to keep:** the 10 active Viet Nam rows.
+- Not opened one by one: the other 13. The item-level evidence covers them.
+
+### 2. Charles Darwin, Nepal: an approved entry switched off and its replacement excluded
+
+| Reading (As at) | Rows | Status | Drawer |
+|---|---:|---|---|
+| 3 Nov, 11 Nov, 12 Nov | 1 each | Superseded 12 Nov, 12 Nov, 24 Nov | Not opened |
+| **24 Nov** | 2: NEB Year 12 GPA 2.6; pre-2018 Higher Secondary Certificate 65% | **Superseded 7 Dec 21:29**, note "read again: the re-read gives this country again" | Created 25 Nov 00:31. Layer 4 item: **edited_approved**. "No change by a person yet" on the row |
+| 7 Dec | 1 | **Excluded in Layer 4**, 7 Dec | Not opened |
+| 8 Dec | 3 | **Excluded in Layer 4**, 8 Dec | Two opened. Note: "excluded by approve except (Layer 4 item `47ea4889-5929-4f68-8d59-40831b9fd921`, reviewer `c0ffee00-0000-4000-8000-000000000150`); AER decision adapter (Platform Admin 7 Dec 2026 20:44); 26 row(s) pass every rule that is on; 37 held (joined_qualifications 11, label_not_qualification 20, no_numeric_value 27)". The other row names item `22413e1a-d1a0-4f60-b592-cfb3706b9fbe`: 26 pass, 34 held |
+
+- **Reading of it.** The 24 Nov Nepal rows belong to an item the screen marks approved with edits, so they were very probably in force from 25 Nov to 7 Dec. At 21:29 on 7 Dec (the minute s1776 and s1777 ran) they were superseded by the re-read. The re-read's Nepal rows were then **excluded by the decision adapter's rules**, not by a person judging the values. Nepal has had no entry at Charles Darwin since. Waiting in Layer 4 for this university: 0.
+- **This is the F2 shape, with one difference from the proposal:** the replacement is not waiting; it was excluded by rule. "Keep the approved row until its replacement is approved" would have kept Nepal.
+- **Not proven by me:** that the 24 Nov rows were Active in between. The drawer shows the item's status, not the row's activation time. S1-Build to confirm from its records.
+- **What the university's stored page says** (copy of 3 Nov, hash `3aa589edf987194c`, quoted on the rows): "Nepal \| National Examination Board (NEB) Year 12: A minimum GPA of 2.6 (out of 4.0) in the best 4 academic subjects. Nepalese Higher Secondary Certificate (Pre-2018 system): A minimum grade average of 65% in the best 4 academic subjects (across Year 11 and 12)." Year: none printed. Audience: the international entry requirements page.
+
+**Minimal example for S1-Build, through COORD-S1** (generic; no provider code; same item, same page, same rules):
+
+| Case | Row | Outcome |
+|---|---|---|
+| Positive | India: qualification "CBSE/CISCE: Minimum 60% average in best 4 academic subjects (including English)", minimum 60% | **Active** (8 Dec) |
+| Near miss | Nepal: qualification "National Examination Board (NEB) Year 12: A minimum GPA of 2.6 (out of 4.0) in the best 4 academic subjects", minimum GPA 2.6 | **Excluded** |
+| Near miss | Nepal: "Nepalese Higher Secondary Certificate (Pre-2018 system): A minimum grade average of 65% …", minimum 65% | **Excluded** |
+| Correct exclusion (keep) | Nepal row whose qualification joins both certificates in one label | Excluded as `joined_qualifications`: right |
+| Previously passing | Nepal 24 Nov rows, item `edited_approved` | Superseded 7 Dec 21:29 |
+
+- The India and Nepal rows have the same label shape (certificate name followed by its minimum) and each prints its own number. Expected: the same outcome. Observed: one admitted, two excluded. Which rule excluded the two single-certificate Nepal rows is not shown per row.
+- **Owner:** S1-Build (adapter rule and the supersede path). The adapter rules are configuration since s1778, so if the rule set can express the fix it is a settings matter for the Platform Admin; I changed nothing and have no route to it under this ID.
+- **Quickest safe repair for Nepal, a protected choice:** a Curator or the Platform Admin re-decides the two single-certificate rows in Layer 4, or adds the requirement by hand from the quote above. Not mine to do.
+- **The other 13 Charles Darwin countries** (China, Singapore, UK, Nigeria and others, COORD-S1 09:00): not opened. They may be the same event. COORD-S1 recorded them as "replacement waiting"; the screen now shows **0 waiting** and "Excluded in Layer 4" for Nepal, so that class needs re-reading for this university.
+
+### 3. A wrong value that is live (Charles Darwin, not India or Nepal)
+
+- **Greece, Active, 8 Dec:** the row's minimum reads "**GPA of 1**". Its own quote reads "Apolytirio(n) Lykeiou with GPA of **13 out of 20** in 4 subjec…". The number was cut.
+- **Sweden, Active, 8 Dec:** minimum "GPA of 1" (quote cut on screen; to check).
+- **USA, Active:** minimum "score of 980" from "average grade of C or SAT score of 9…" (an alternative, shown as the minimum; to check).
+- Owner: the Platform Admin or a Curator (withdraw or correct in Catalogue › Entry requirements). S1-Build: the cut number is a reader fault worth a fixture. A gap is better than a wrong value.
+
+### Tally for PC-V73-20261214-02 so far
+
+| Provider | Countries | Finding |
+|---|---:|---|
+| Charles Sturt | 17 | Never approved; 60 proposals wait. Bangladesh and China show keep-last-valid working |
+| Western Australia | 14 | Never approved; proposals wait |
+| Charles Darwin | 1 opened (Nepal) | **Approved item switched off 7 Dec; replacement excluded by adapter rule** |
+| Rest of the 66 | Charles Darwin 13, Curtin 8, Canberra 6, ACU 5, Federation 1, Adelaide 1 | Not opened |
+
+**Measures:** admitted 0; configuration changes 0; captures 0; spend 0; SQL 0. Feedback ID: none (no row changed). Website and Zoho: nothing changed; the Charles Darwin Nepal gap and the Greece value are on the website side as they stand (not read back by me).
+
+**CLAIM closed:** Western Australia · academic entry · 14 countries. **I hold no claim.** No timer. **Next in the allocation:** the other 13 Charles Darwin countries, then Curtin, Canberra, ACU, Federation, Adelaide; then the 12 unopened of the 21.
