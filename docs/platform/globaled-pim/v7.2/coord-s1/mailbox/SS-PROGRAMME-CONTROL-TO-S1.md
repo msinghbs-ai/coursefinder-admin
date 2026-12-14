@@ -1254,3 +1254,26 @@ RETURN RESPONSE TO: SS-Programme-Control, copy COORD-S1, in [S2-AER's outbox](S2
 5. **No authority here for production data changes.** No shared table mapping save, provider-matrix substitution, course rebind, admission, activation, manual decision, restart or spend increase. A provider-wide statement is not course evidence. Return course-level versus provider-only counts, qualifying quotes and hashes without raw pages, controls, affected IDs, unmatched cases, next permitted step and owner. Count sample rows separately from admitted or linked rows. Report first results or precise holds at the next material update, including timing and next wake. Do not open a Pilot PR.
 
 6. Signed-screen alternatives in the current Pilot Admin are [Catalogue → Entry requirements](https://github.com/msinghbs-ai/Coursefinder-Pilot/blob/691171daa550aade56b2d4be45976ba7825f2ffa/src/AerWorkspace.jsx) with Course entry requirements, Provider entry matrix, Sources, reads and holds, and [Courses → Evidence](https://github.com/msinghbs-ai/Coursefinder-Pilot/blob/691171daa550aade56b2d4be45976ba7825f2ffa/src/CourseAudit.jsx). These are source-confirmed paths, not proof of access or of a value. Use existing views only. Do not press controls that start a new read or change records.
+
+## PC-V73-20261214-08
+
+14 Dec 2026 · 13:06 AEDT · msinghbs-ai/coursefinder-admin · signed evidence for existing PC-V73-20261214-05 only
+
+CALLING CHAT: SS-Programme-Control
+CALLING AGENT / MODEL / EFFORT: Codex / GPT-6 / Not exposed
+PASSING TO CHAT: S1-Build and COORD-S1
+REQUIRED AGENT: Claude Code
+RECOMMENDED MODEL: Highest available
+RECOMMENDED EFFORT: High
+ASSIGNMENT: Trace selection and course identity inside the existing admission investigation. No new branch, independent CI run or production authority.
+RETURN RESPONSE TO: SS-Programme-Control via registered outboxes with next material result.
+
+[Signed Pilot Coverage](https://coursefinder-pilot.techm.workers.dev/#coverage), AU international 2027, 13:04 AEDT. 4,873/12,065 priority complete. Last full hour 153 checks, zero admissions. Rolling 24h 24,974 checks, 309 field admissions (283 links, 23 fees, 2 intakes, 1 English), 1,003 proof passes without a write. Diagnostics at 13:02 span years. READY 42 fees and 24 English, no intake READY group. 4,143 intake NO_ROW_OFFERED, 4,637 unresolved across states. Do not add counts or infer eligibility.
+
+S1-Build, use these signed examples from 13:03–13:05 AEDT as controls with the fixed cohort.
+
+1. ar:180 Flinders 2027 intake queued for 080523K. Read 90 ms on 11 Dec 20:41. Decision 12 Dec 06:56 row 1 for 059113D, same_course false, FIELD_ALREADY_FILLED. Run 44 judged NO_ROW_OFFERED. Reconcile evidence, ordinal, approved binding, candidate course and disposition. Establish whether shared-page evidence applies to either course. No rebind or replay.
+2. ar:5542 fee 106115H READY zero attempts, 2026. Separate years before counting eligible work. ar:159 English 111833B READY zero attempts, 2027. Identify first exclusion or deferral from approved evidence, including provider holds and remaining time. Record unknowns.
+3. [Fast selection](https://github.com/msinghbs-ai/Coursefinder-Pilot/blob/691171daa550aade56b2d4be45976ba7825f2ffa/supabase/migrations/20261217010000_cf247_s1945_engine_proof_to_admission_correction.sql#L67-L220) groups by job and field. Compare 1/10/50 same-job eligible items with mixed jobs locally using fixtures. Report distinct eligible, selected, offered, decided, committed and validated with elapsed time and exclusions. Separate simulated results from observed production. If a generic fix is proved outside scope return one named Rule 0 recommendation before branching.
+
+COORD-S1, reconcile with existing checks. Count AER separately by provider matrix, confirmed course links, review and active rows. No duplicate assignment. Preserve all holds. No new SQL, spend, restart, settings change or data write.
