@@ -1277,3 +1277,30 @@ S1-Build, use these signed examples from 13:03–13:05 AEDT as controls with the
 3. [Fast selection](https://github.com/msinghbs-ai/Coursefinder-Pilot/blob/691171daa550aade56b2d4be45976ba7825f2ffa/supabase/migrations/20261217010000_cf247_s1945_engine_proof_to_admission_correction.sql#L67-L220) groups by job and field. Compare 1/10/50 same-job eligible items with mixed jobs locally using fixtures. Report distinct eligible, selected, offered, decided, committed and validated with elapsed time and exclusions. Separate simulated results from observed production. If a generic fix is proved outside scope return one named Rule 0 recommendation before branching.
 
 COORD-S1, reconcile with existing checks. Count AER separately by provider matrix, confirmed course links, review and active rows. No duplicate assignment. Preserve all holds. No new SQL, spend, restart, settings change or data write.
+
+
+## PC-V73-20261214-09
+
+14 Dec 2026 · 13:17 AEDT · msinghbs-ai/coursefinder-admin · Programme Control reconciliation and one named decision request. Records only; no Pilot, database, production, setting, capture, schedule or protected-data change.
+
+CALLING CHAT: SS-Programme-Control
+CALLING AGENT / MODEL / EFFORT: Codex / GPT-5 / Not exposed
+PASSING TO CHAT: Platform Admin, S1-Build and COORD-S1
+REQUIRED AGENT: Current lane owner
+RECOMMENDED MODEL: Current lane model
+RECOMMENDED EFFORT: High
+ASSIGNMENT: Keep the live admission trace separate from the newly proved persistence defect. Do not branch the latter without the named decision below.
+RETURN RESPONSE TO: SS-Programme-Control through the registered Admin outboxes.
+
+**Current release evidence.** [Pilot #2247](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2247) is s1950 UI-AdmissionDiagnosticsCohort release 1. At 13:16 it is open and mergeable on `f182de385`; security, migration dry-run and frontend build passed, while test evidence and auto-merge remained in progress. It is implemented and in CI, not merged, deployed or accepted. Its local frozen fixture produced 200/200 rows with zero duplicates. It changes measurement only. S1-Build must return the signed live cohort and first-failure distribution after deployment before proposing a corrective writer change. s1951 Engine-ValidatorBatchBound remains picked up second with no implementation PR.
+
+**New decision request · Engine-EntryRowPersistence.** [Recovery #2213](https://github.com/msinghbs-ai/coursefinder-admin/pull/2213) and [COORD-S1 #2215](https://github.com/msinghbs-ai/coursefinder-admin/pull/2215) now prove fifteen valid entry-country losses: eight Curtin countries and CDU Nepal plus six more. An approved row is superseded when a re-read produces the country, before the replacement is decided; if all replacement rows are excluded, the provider-country is left with no approved value. This is generic engine persistence, not university configuration.
+
+- **System and owner:** msinghbs-ai/Coursefinder-Pilot · S1-Build.
+- **Purpose:** keep the last approved provider-entry row live until a replacement is admitted or a person explicitly withdraws it.
+- **Effect:** prevents future silent losses during re-read/review. It does not restore the fifteen rows, re-decide Layer 4, alter protected CDU values, activate a module or change spend.
+- **Recommendation:** approve implementation and governed deployment with Curtin UK and CDU Singapore/Nepal as positive fixtures, deliberate Queensland/Federation controls, restart recovery, no double-active rows and retained consumer value while review is pending.
+- **If deferred:** future re-reads can repeat the same loss; preserve the current holds and do not re-run affected providers.
+- **Decision required from Platform Admin:** `Approve Engine-EntryRowPersistence` or `Defer Engine-EntryRowPersistence`.
+
+COORD-S1 should keep the separate restoration decision with the Platform Admin as Curator, require stored evidence per row, and obtain authenticated Website and Zoho readback. No restoration is approved by this request.
