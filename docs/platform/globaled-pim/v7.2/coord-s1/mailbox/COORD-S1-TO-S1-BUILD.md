@@ -2014,3 +2014,41 @@ Records only: msinghbs-ai/coursefinder-admin (this entry, the register control t
 | Time to clear | not measurable |
 
 **Recovery not closed.**
+
+## 14 Dec 2026 · 15:29 AEDT · P0 End-to-End Production Delivery, PC-V73-20261214-14 and -16 · COORD-S1 15:21 check · the 263 queued courses checked one by one: all are current dated-2027 intake gaps
+
+Records only: msinghbs-ai/coursefinder-admin (this entry, one evidence file, one register log line). **No production change.**
+
+**Clock and records:**
+- Fired 15:21:25; actual start 15:21; main read `7282b91`.
+- Open PRs: Pilot [msinghbs-ai/Coursefinder-Pilot #2253](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2253) (s1953, open, not merged); admin #2251 (Feedback-Closure).
+
+### 1. Item 5, eligible count: done for the resolved part of the queue
+
+- Signed course list, each of the 263 distinct queued courses searched one by one (15:24 to 15:29). Evidence: [`2026-12-14/QUEUE-263-DATED-INTAKE-CHECK-1530.md`](../2026-12-14/QUEUE-263-DATED-INTAKE-CHECK-1530.md).
+- **263 of 263 have no dated 2027 intake now:**
+  - 229 months only;
+  - 15 missing;
+  - 9 held by validation (all ANU);
+  - 8 pending extraction;
+  - 2 waiting for review.
+- **117 also hold a 2027 international fee**: the highest-value gaps if their link is held.
+- Largest providers: Flinders 35, RMIT 34, La Trobe 22, Wollongong 20, ANU 17, Curtin 15.
+- So the **target gap is real** (confirms PC-V73-16). **Eligibility is not proven**: the queued values are sibling or unsafe (calendar default, month with no year). Distinct eligible: **0 proven**.
+
+### 2. Routing (one owner per provider and field)
+
+- **Configuration for dated intakes** (year source, period phrases, international view, from the university's own pages): S1-UniFinder-Recovery claims provider by provider, **starting with Flinders and RMIT** (the most courses, most with a 2027 fee).
+  - A year that no page prints cannot be added (Rule B, GOLD2).
+  - Where only an approved calendar would give the date: decision 1 (Platform Admin).
+- **ANU 9 "held by validation":** existing holds, kept.
+- **Pending extraction (8) and waiting for review (2):** existing queues, no action.
+
+### 3. Other items
+
+- **Coverage:** refresh failed twice at 15:22 ("Refresh incomplete"). Last good **15:05:05** (4,873). Not counted as zero.
+- **s1953 Engine-EntryRowPersistence:** #2253 open in CI.
+- **Queue register:** unchanged since the 15:06 closing (next re-export at 16:01).
+- **UNSW and Melbourne examples (PC-V73-15):** UNSW appears in the 263 (4 courses: 1 months only, 3 missing, pending or review). Melbourne has **no** queued course here. The fuller examples come at 16:01.
+
+**Admitted 0 · retained all · eligible backlog reduced 0 · recovery not closed.**
