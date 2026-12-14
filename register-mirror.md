@@ -63,23 +63,22 @@ Oldest deferred work at 16:12: `course-field-readiness` (due 15:45), `course-com
 
 ## Hourly control table, 53 providers (12,065 eligible courses)
 
-Baseline 12:27 (where not measured then, the first measurement is named). Previous 13:01. **Current 14:01 (14 Dec)**, from the Coverage & completeness screen (no SQL), refreshed 14:04:12 AEDT after a page reload; fixed cohort baseline PA-P0-ADMISSION-RECOVERY-01 at 12:52: 12,065 / 4,873 / 2,761 / all seven 2,724 / academic entry 5,538, Australia, all 53 providers, International courses, 2027, Priority fields. Closed hour 13:00 to 14:00 from the hourly export, kept separate. Checks, queue items and courses are reported separately. Opening export: [`2026-12-13/AU-OVERNIGHT-OPEN.csv`](2026-12-13/AU-OVERNIGHT-OPEN.csv); closing export: [`2026-12-14/AU-OVERNIGHT-CLOSE.csv`](2026-12-14/AU-OVERNIGHT-CLOSE.csv). Returns for each check are in the COORD-S1 outbox.
+Baseline 12:27 (where not measured then, the first measurement is named). Previous 14:01. **Current 15:01 (14 Dec)**, from the Coverage & completeness screen (no SQL), refreshed 15:05:05 AEDT after a page reload; fixed cohort baseline PA-P0-ADMISSION-RECOVERY-01 at 12:52: 12,065 / 4,873 / 2,761 / all seven 2,724 / academic entry 5,538, Australia, all 53 providers, International courses, 2027, Priority fields. Closed hour 14:00 to 15:00 from the hourly export, kept separate. Checks, queue items and courses are reported separately. Opening export: [`2026-12-13/AU-OVERNIGHT-OPEN.csv`](2026-12-13/AU-OVERNIGHT-OPEN.csv); closing export: [`2026-12-14/AU-OVERNIGHT-CLOSE.csv`](2026-12-14/AU-OVERNIGHT-CLOSE.csv). Returns for each check are in the COORD-S1 outbox.
 
-| Metric | Baseline | Previous (13:01) | Current (14:01) | Change | Remaining | Owner |
+| Metric | Baseline | Previous (14:01) | Current (15:01) | Change | Remaining | Owner |
 |---|---:|---:|---:|---:|---:|---|
 | Official links | 9,094 (13:05) | 75.4% | 75.4% | 0 | 2,971 | UniFinder |
 | International 2027 tuition | 6,207 (13:05) | 51.6% | 51.6% | 0 | 5,835 | UniFinder |
 | Dated 2027 intakes | 6,411 (13:05) | 53.1% | 53.1% | 0 | 5,653 | UniFinder; S1-Build |
 | **All three (courses)** | 4,853 | 4,873 | **4,873** | 0 | 7,192 | |
-| One short (courses) | 2,777 | 2,761 | 2,761 (13:21 Priority 3) | 0 | | |
 | All seven fields (P0 cohort) | 2,724 (12:52) | 2,724 | 2,724 | 0 | | |
 | Academic entry present (P0 cohort) | 5,538 (12:52) | 45.9% | 45.9% | 0 | | |
 | Decreases | | 0 | **0** | | | |
-| **Closed hour 13:00 to 14:00 (checks)** | | 12:00 hour: 153 checks, 0 admissions | **335 checks, 0 receipts, 0 admissions.** Links 300 (ANU, RMIT, UQ 100 each; binding 250), fees 19, intakes 16. Already filled 64, conflict 19 (proved but held 19), evidence 2 | | | |
-| Passed proof, no write (rolling 24 h, checks) | | 1,001 | 944 (14:04) | | | S1-Build |
+| **Closed hour 14:00 to 15:00 (checks)** | | 13:00 hour: 335 checks, 0 admissions | **837 checks, 14 write receipts (all official links: QUT 10, Swinburne 4), 0 bulk.** Links 673 (binding 595), intakes 131, fees 24, English 9. Already filled 202, conflict 15 (proved but held 15). **Link share unchanged at 75.4%: the 14 are not new course links (re-points or re-confirmations; to verify)** | | | |
+| Passed proof, no write (rolling 24 h, checks) | | 944 | 868 (15:05) | | | S1-Build |
 | Lost entry countries (PC-AER-20261214-01) | | 87 (66 replacement waiting, 21 none) | **87, prior approval checked for all 87 (row drawers, 10:12 to 11:06):** **60 never approved** (kept out of the loss total); **27 had an approved Layer 4 item**: CDU 14, Curtin 8, Federation 2, UQ Australia 1, and two deliberate controls (Sydney Australia, RMIT Germany). So **25 loss candidates**; whether each row was ever active is unknown (F2). See the outbox entry of 11:16 | | | S1-Build; Platform Admin; UniFinder |
 | Live wrong values (CDU, confirmed 11:12) | | — | **3 active:** Greece "GPA of 1" (page 13 out of 20); Sweden "GPA of 1" (page 11.5 out of 20); USA "980" (one of five alternatives) | | | Curator or Platform Admin |
-| F-OPS.07 | | one productive cycle | **one** (02:00 hour); eleven closed hours since with no admissions | | | COORD-S1 |
+| F-OPS.07 | | one productive cycle | **one** (02:00 hour); the 14:00 hour wrote 14 link receipts but gained no course or link (to verify); twelve closed hours since with no net priority gain | | | COORD-S1 |
 
 ## Admission queue register (PA-P0-ADMISSION-RECOVERY-01; one register, distinct keys)
 
@@ -88,6 +87,7 @@ Source: signed Admission diagnostics cohort export (no SQL). Distinct keys are c
 | Class (fixed cohort AU 2027) | Snapshot | Keys | Distinct courses | Identity | Newest arrival | Oldest queued | Admitted | Evidence |
 |---|---|---:|---:|---|---|---|---:|---|
 | No row offered, intakes | **opening 14:07** | 4,143 | 263 resolved (742 keys); 3,401 keys unresolved | 18% resolved, 82% unresolved | 14 Dec 11:28 AEDT (0 in the last hour) | 13 Dec 19:33 AEDT (s1944 backfill) | 0 | [`2026-12-14/QUEUE-NO-OFFER-INTAKES-1407.csv`](2026-12-14/QUEUE-NO-OFFER-INTAKES-1407.csv) (sha256 `4835165db0ffada4…`) |
+| No row offered, intakes | **closing 15:06** | 4,143 | 263 resolved; 3,401 unresolved | unchanged | none since 11:28 | 13 Dec 19:33 AEDT | 0 | re-export 15:06: **identical key set** (count, sum, XOR, min and max all match the 14:07 file). **Opening 4,143 + new 0 + returned 0 − admitted 0 − newly held 0 = closing 4,143** |
 | Queued proofs with no course | 13:42 screen | 4,637 | n/a (unresolved) | unresolved | not shown | not shown | 0 | Admission diagnostics |
 | READY fees · English | 13:42 screen | 42 · 24 (52 of 68 never offered) | not exported yet | resolved | not shown | 15 h · 3 days | 0 | S1-Build release 2 |
 | Passed proof, no write | 14:04 screen | 944 **checks** (24 h events, not keys) | n/a | n/a | n/a | n/a | 0 | Coverage |
@@ -431,3 +431,4 @@ These were open on the 12 Dec register (now [`2026-12-12/WAVE-REGISTER.md`](2026
 - 13:43 · s1951 (msinghbs-ai/Coursefinder-Pilot #2248) merged 13:36 and deployed; `validator-batch` first success 13:37 (95 of 96 failed in 24 h; last failure timed out inside `website_v2_tuition`). F-OPS.07 pending. Coverage refresh failed twice at 13:42 (last good 13:21:50, 4,873). Backlogs stationary: no-offer intakes 4,143, proofs without course 4,637, READY fees 42 and English 24 never attempted: escalated to S1-Build.
 - 14:05 (14 Dec) · Hourly: **4,873 (0)** at 14:04:12; closed hour 13:00: 335 checks (links 300, binding-held 250), 0 admissions (eleventh hour). `validator-batch` succeeded at 13:37 and 13:52 (two in a row); yield not shown. Engine-IntakeRowIdentity approved 13:58. 099434M (ar:6683): Website v3 serves the tuition; Zoho per field not measured; the drawer shows 27 Oct provenance, not the 14 Dec receipt (S1-Build to reconcile).
 - 14:23 · Cohort 14:22:33 unchanged (4,873). s1950 release 3 (#2250) live 14:10; s1952 Engine-IntakeRowIdentity in PR (#2251). READY never offered 52: 10 provider type, 42 unexplained (ar:5542 is 2026, never selectable). Decision requested: Engine-ReadySelectionTrace (record per-run selection facts). ar:185 not eligible (intake already held; binding pending).
+- 15:07 (14 Dec) · Hourly: 4,873 (0) at 15:05:05. Closed hour 14:00: 837 checks, 14 official-link receipts (QUT 10, Swinburne 4), no change in link share: no net gain. No-offer intake queue 4,143, identical key set to 14:07 (stationary). Validator six consecutive successes 13:37 to 14:52; yield unmeasured. s1952 live 14:45. Correction: the four examples are dated-2027 intake gaps (months only); the candidate values stay unsafe.
