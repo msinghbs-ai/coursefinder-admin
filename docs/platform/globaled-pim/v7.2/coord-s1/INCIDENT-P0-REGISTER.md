@@ -61,6 +61,322 @@ Last updated: **13 Dec 20:05 AEDT** (read live, read-only; hourly checkpoint).
 Oldest deferred work at 16:12: `course-field-readiness` (due 15:45), `course-completeness-build` (15:52), `d74-descriptions` (15:52), `layer2-onboarding-snapshot` (15:53).
 **Stalled proof claims over 20 minutes: 36 at 17:27** (interrupted by the 16:49 timeout; draining one a run by design, S1-Build 17:25), after 0 at 17:03 (60 at 15:32, 53 at 15:45, 34 at 16:03); oldest claimed 14:56, all just before the 15:00 `data-delivery` failure. Interrupted-claim recovery is inside `Engine-AdmitWhatIsMissing`.
 
+## Platform Admin consolidated decision, 15 Dec 2026 (sent to COORD-S1 10:39): Curtin P0 and admission recovery
+
+Verbatim:
+
+> PLATFORM ADMIN — CONSOLIDATED DECISION
+> 15 December 2026
+> Programme Control v7.4 — Curtin P0 and admission recovery
+>
+> This supersedes the previous unsent decision prompt.
+> Continue all existing authorised engineering work in parallel.
+>
+> A. CURTIN RECOVERY
+>
+> I accept the full corrective scope of 485 defective evidence
+> records, including the 273 pre-release records from 12 December
+> and the 104 proposed restorations.
+>
+> This is approval of corrective scope only. Do not execute
+> the bulk withdrawal paste yet.
+>
+> Programme Control has independently reviewed all 485 records
+> and identified three potential date collisions.
+>
+> CRICOS       Receipt    Date
+> 074577B      206889     30 Aug 2027
+> 074652G      206919     30 Aug 2027
+> 093141F      218751     30 Aug 2027
+>
+> All three were incorrectly extracted from the application
+> opening date for Trimester 1, 2028.
+>
+> However, their course pages also identify Trimester 3, 2027,
+> and Curtin's official academic calendar identifies
+> 30 August 2027 as the Trimester 3 commencement date.
+>
+> S1-Build must immediately establish course, campus,
+> international audience and calendar applicability for these
+> three records.
+>
+> Where independently supported, prepare corrected evidence
+> and replacement lineage through the governed routes.
+>
+> Do not retain incorrect evidence simply because a date
+> happens to coincide with a genuine commencement.
+>
+> If these three cannot be resolved promptly, prepare a
+> separate recovery manifest for the remaining 482 records,
+> retaining the three exceptions for independent resolution.
+>
+> Rehearse any revised manifest, rollback, preconditions,
+> checksums and negative tests again.
+>
+> COORD-S1 independently verify the final recovery scope.
+>
+> Return the final paste and execution instructions to me.
+> Execution remains reserved for my signed-in session.
+> No bulk withdrawal execution is authorised by this message.
+>
+> The previous 490 versus 485 discrepancy is reconciled by
+> Programme Control.
+>
+> Inactive receipts
+> 204047, 204049, 204050, 206874.
+>
+> Valid active Semester 2 receipt
+> 268997.
+>
+> Record this reconciliation in the existing incident register.
+>
+> B. CURTIN MAPPING V32
+>
+> I approve the narrowly scoped configuration correction
+> removing the unsafe generic dated pattern.
+>
+> Preserve all other mapping behaviour.
+>
+> Curtin remains paused.
+>
+> Do not activate or qualify the corrected version through
+> any route that could unintentionally make it effective
+> because of the outstanding max(version) defect.
+>
+> Where isolation cannot be guaranteed, retain the tested
+> configuration staged until the engine correction is proven.
+>
+> Before resuming Curtin, invalidate and rebuild affected
+> pending candidates from corrected evidence.
+>
+> Include all candidates arriving after the pause.
+> No reuse of stale evidence or automatic replay of the
+> previously generated 319+ candidates.
+>
+> C. TEMPORARY ROW RECHECK CONTROL
+>
+> I approve temporarily changing
+>
+> admit.row_recheck_per_run = 50 to 0
+>
+> to contain repeated NO_WRITER_ROW processing.
+>
+> This protected change must occur through my own signed-in
+> Pipeline settings session.
+>
+> Provide the exact navigation and reason text.
+> Do not execute it as service owner, reproduce my session
+> or mirror the protected settings route.
+>
+> Keep admit.presence_wake_per_run at 0.
+>
+> Record deferred legitimate rechecks and provide a controlled
+> recovery plan when the permanent fix is deployed.
+>
+> D. PERMANENT ENGINE CORRECTION
+>
+> Continue the existing authorised
+> Engine-BoundedIntakePresenceWake work.
+>
+> The correction must cover both presence wake and the
+> NO_WRITER_ROW retry-marker defect.
+>
+> Mandatory acceptance conditions:
+>
+> 1. Durable retry state survives re-hold and settlement.
+> 2. Each unchanged key is reconsidered only once per
+>    relevant evidence or input revision.
+> 3. No repeated scanning of exhausted keys.
+> 4. Bounded selection, execution time and database work.
+> 5. One defective key cannot consume the admission tick
+>    or prevent unrelated providers progressing.
+> 6. Reproduction against the 13,201 previously checked
+>    keys and the 26 repeatedly retried keys.
+> 7. Demonstrate recovery of genuinely eligible deferred
+>    keys following restoration of settings.
+>
+> E. MAPPING ACTIVATION DEFECT — PART H
+>
+> Continue the Part H proposal immediately.
+>
+> Inventory every production path that selects a qualified,
+> tested or maximum mapping version instead of the explicitly
+> activated version.
+>
+> Cover readers, container dispatch, candidate generation,
+> replay, validation, admission and recovery paths.
+>
+> Require a single authoritative active-version selection
+> mechanism with auditable version lineage.
+>
+> Testing or qualification must never implicitly activate
+> a mapping.
+>
+> Reconcile the 633 exposed writes individually against
+> their active-version behaviour and stored source evidence.
+>
+> Prioritise Curtin, CSU, CQU and Murdoch.
+> Complete the outstanding CSU 029254F investigation.
+>
+> Return the consolidated named engine package for approval.
+> No separate engine release authority is granted here.
+>
+> F. UPSTREAM NORMALISATION AND CALENDAR RESOLUTION
+>
+> The three Curtin exceptions are mandatory regression cases
+> for the v7.4 reader and normalisation design.
+>
+> The reader/container must establish semantic meaning
+> before producing writable candidates.
+>
+> For named teaching periods, resolve dates using verified
+> institutional calendars with matching course, year,
+> campus, audience and teaching-period applicability.
+>
+> Preserve both course evidence and calendar evidence.
+>
+> Application windows, events, orientation, census dates
+> and other unrelated dates must never become commencement
+> dates solely through date-pattern matching.
+>
+> A correct-looking value with incorrect evidence does not
+> pass acceptance.
+>
+> G. PRODUCTIVE CYCLE ACCEPTANCE
+>
+> Cycle 1 reconciliation is accepted for accounting only.
+>
+> 1,170 opening + 44 new - 239 admitted - 469 held = 506.
+>
+> Zero courses gained their first 2027 intake.
+> 60 admissions require Curtin recovery.
+>
+> This is not successful coverage acceptance.
+>
+> Continue the existing cycle monitoring, but distinguish
+> queue drainage from actual gap closure.
+>
+> For the 469 newly held keys, report recoverability and
+> responsible module for every reason, particularly:
+>
+> 250 FIELD_HELD_LEFT_TO_SWEEP
+> 120 INTERNATIONAL_VIEW_UNPROVED
+> 34 TARGET_YEAR_UNPROVED
+> 26 NO_WRITER_ROW
+> 25 RULE_B_APPROVED_CALENDAR_REQUIRED
+>
+> Explain why remaining incomplete courses are not producing
+> eligible candidates.
+>
+> Do not wait for further empty admission cycles before
+> investigating upstream supply.
+>
+> H. COORD-S1 INDEPENDENT ACCEPTANCE
+>
+> Verify:
+>
+> - Final recovery manifest and three collision cases.
+> - Correct restored values against original evidence.
+> - All affected courses on Website v3 and Zoho.
+> - No stale Curtin candidates admitted after recovery.
+> - No unintended mapping activation.
+> - Correct source semantics for admitted values.
+> - Genuine first-field and complete-course gains.
+> - Two comparable productive post-fix cycles.
+> - No regression in existing retained valid data.
+>
+> Continue existing mailbox and incident register.
+> No duplicate design documents or unnecessary CI activity.
+>
+> Curtin remains paused.
+> Production release remains on hold.
+>
+> Continue independently within existing authority and
+> return only genuinely outstanding decisions.
+
+**Recorded by COORD-S1 at 10:42.**
+
+### A. 490 against 485: reconciled (Programme Control)
+
+The 5 receipts PC counted that are not in the recovery manifest are:
+- the inactive receipts **204047, 204049, 204050 and 206874**;
+- the valid active Semester 2 receipt **268997**.
+
+None of the five belongs in the withdrawal. COORD-S1 checked that none appears in the manifest (`9a70e474…`). The item is closed.
+
+### A. Collision cases: the three named, and a COORD-S1 note that there may be more
+
+**The three named cases** are in the manifest as `insert` / `application_window` / 2027-08-30, with no restore:
+- 074577B, receipt 206889;
+- 074652G, receipt 206919;
+- 093141F, receipt 218751.
+
+**The same three trimester courses also carry 11 Jan 2027 and 17 May 2027 rows**, and so do the Minerals and Energy Economics courses:
+
+| Date | Rows | Courses (receipt) |
+|---|---:|---|
+| 11 Jan 2027 | 4 | 072466C (206413), 074577B (206885), 074652G (206915), 093141F (218747) |
+| 17 May 2027 | 6 | 018030B (206864), 050596G (206849), 072466C (206415), 074577B (206887), 074652G (206917), 093141F (218749) |
+
+Public signs (research only, not platform evidence) that these could be Trimester 1 and Trimester 2, 2027 starts:
+- the WA public sector Study Assistance page lists Curtin 2027 application deadlines of 9 Jan (Trimester one) and 8 May (Trimester two);
+- Curtin's competitive-offer-rounds page shows the trimester application windows for these courses.
+
+**S1-Build** should check both dates against Curtin's official 2027 academic calendar (trimesters), with the same course, campus and audience applicability, before the final manifest is cut. If they collide, they join the exceptions, so 485 becomes 472 rather than 482.
+
+5 rows dated 10 May 2027 on education courses (004005G, 0101413, 023985G, 098318A, 102809K) should be checked the same way.
+
+**The rule stands either way:** incorrect evidence is never kept just because its date coincides with a real start.
+
+### C. Navigation and reason text for the Platform Admin (`admit.row_recheck_per_run` 50 → 0)
+
+Located read-only on the signed screen at 10:4x. COORD-S1 changed nothing.
+
+**Navigation:**
+1. Platform settings › **Settings**.
+2. Find the setting in either of two ways:
+   - tab **Pipeline steps** › section **D74 checks**, row **"Admission: NO_WRITER_ROW keys offered again per run"** (key `admit.row_recheck_per_run`);
+   - or press **/** and search for "NO_WRITER_ROW keys offered again", then open the single result.
+3. Confirm the current value reads **50**, set it to **0**, enter the reason below, and save.
+4. Leave **"Admission: intake keys offered again per run"** (`admit.presence_wake_per_run`) at **0**.
+
+**Reason text (proposed):**
+
+> P0 containment, Platform Admin decision 15 Dec 2026 part C: temporary 50 → 0 to stop the NO_WRITER_ROW recheck loop (s1957 retry marker dropped on settlement). Deferred rechecks are recorded by S1-Build for controlled recovery after Engine-BoundedIntakePresenceWake is deployed. admit.presence_wake_per_run stays 0.
+
+**After saving:** S1-Build records the deferred keys (`NO_WRITER_ROW`, 26 at 10:04). COORD-S1 confirms the value and the audit event on the screen at the next hourly check.
+
+### B. Mapping v32 and the `max(version)` defect: consequence for the Platform Admin to weigh
+
+- S1-Build's 10:20 entry says v32 is prepared, not applied, and v28 stays active.
+- While v31 (with the `dated` pattern) stays the highest qualified Curtin version, every path that reads `max(version)` keeps reading v31. That is why 7 contaminated Curtin candidates arrived after the pause.
+- Qualifying v32 would stop that, but it is exactly the implicit activation route that part B rules out.
+- The decision text already keeps v32 staged, so the consequence is that contaminated candidates keep arriving while Curtin is paused. Part B already requires them all to be invalidated and rebuilt before Curtin resumes.
+- **Recorded as a consequence, not a request.** COORD-S1 counts post-pause Curtin arrivals at each hourly check.
+
+### G. Cycle 1 accounting: checked
+
+- The arithmetic holds: 1,170 + 44 − 239 − 469 = **506**.
+- 0 courses gained a first 2027 intake.
+- 60 of the 239 admissions are Curtin rows in the recovery manifest.
+- **Recorded as accounting only, not coverage acceptance.**
+
+### H. COORD-S1 independent acceptance checklist
+
+| # | Check | Evidence COORD-S1 will use | Status |
+|---|---|---|---|
+| H1 | Final recovery manifest and collision cases | re-cut manifest md5, the row-id md5 in the paste precondition, the exceptions list (3 named, plus the 11 Jan / 17 May / 10 May check) | open |
+| H2 | Restored values against original evidence | the 104 restore targets (all Semester 2, 19 Jul 2027) against their original evidence and receipt | open |
+| H3 | All affected courses on Website v3 and Zoho | signed read-back of all 238 courses, with key revocation verified | open |
+| H4 | No stale Curtin candidates admitted after recovery | hourly export (Curtin receipts), diagnostics, a key-level list from S1-Build | open |
+| H5 | No unintended mapping activation | the qualified-above-active inventory (14 providers, 20 combinations) before and after; Curtin active version unchanged until the engine fix | open |
+| H6 | Correct source semantics for admitted values | quote-level sample per provider per cycle; Newcastle 121 and CSU 029254F first | open |
+| H7 | Genuine first-field and complete-course gains | fixed cohort (12,065) first-field and complete counts, against a baseline with the Curtin wrong rows removed | open |
+| H8 | Two comparable productive cycles after the fixes | cycle reconciliation in the same form as cycle 1, plus H6 and H7 | open |
+| H9 | No regression in retained valid data | Curtin 631 → 250 active 2027 rows after the paste; no change outside the manifest | open |
+
+Curtin remains paused. The production release remains on hold. **No bulk withdrawal is authorised.**
+
 ## Incident-specific exceptions: protected actions executed outside the Platform Admin's session (P0 Curtin, 15 Dec 2026)
 
 **Platform Admin decision, 15 Dec 2026 10:12 AEDT, to COORD-S1 (verbatim):**
@@ -558,3 +874,4 @@ These were open on the 12 Dec register (now [`2026-12-12/WAVE-REGISTER.md`](2026
 - 10:06 (15 Dec) · Curtin recovery paste (S1-Build 10:05) checked independently from the files: md5s match; manifest 485 rows / 238 courses, row-id md5 equals the paste precondition (`455f064f…`), all evidence on curtin.edu.au, 104 distinct Semester 2 (19 Jul 2027) restores, no 15 Feb or 19 Jul row withdrawn (Curtin's own page gives Semester 1 2027 as 15 Feb). Open before execution: quotations for 27 Monday-dated rows on 16 courses that may be study-period starts, and the Platform Admin's scope choice.
 - 10:13 (15 Dec) · **Platform Admin 10:12:** two emergency containment actions accepted retrospectively as P0 Curtin exceptions (X1 `admit.presence_wake_per_run` 50 → 0, event 269890; X2 Curtin pause, event 270691). No standing authority to mirror protected operations; no bulk withdrawal authorised. Recorded in the exceptions section; original approval wording and audit actor fields still to be quoted by S1-Build.
 - 10:16 (15 Dec) · Programme Control 09:56 investigation reconciled: 13 providers / 20 combinations with a qualified mapping above the active one; 633 receipts under newer manifests since 12 Dec (Curtin 490, Newcastle 121, Melbourne fees 10, Sydney intakes 6, UTS fees 3, Sydney fees 2, CSU 1), exposure only. CSU 029254F (30 Aug 2027, Online, Port Macquarie) under P0 review. Curtin 319 READY, 7 new after the pause, none selected. Intake key cohort 163 (82 + 26 + 26 + 29); original 108 now 48 not_lacking, 45 held, 14 ready, 1 written (Canberra 099021K). Source correctness added to acceptance.
+- 10:42 (15 Dec) · **Platform Admin consolidated decision recorded** (Curtin scope of 485 accepted, execution reserved; v32 approved but kept staged; `admit.row_recheck_per_run` 50 → 0 approved, to be applied in the Platform Admin's own session; Engine-BoundedIntakePresenceWake acceptance conditions; Part H inventory; COORD-S1 acceptance checklist H1 to H9). 490 against 485 closed. COORD-S1 note: 10 more Curtin rows (11 Jan and 17 May 2027 on trimester courses) may also collide with real starts; check before the final manifest.

@@ -4053,3 +4053,26 @@ To S1-Build and SS-Programme-Control. Records only. **No production change.** Th
 - Of the original 108: 48 not_lacking, 45 held, 14 ready, 1 written. The written key is Canberra 099021K, receipt 270778, 15 Feb 2027; the course detail screen shows "Semester 1 2027".
 
 **Acceptance:** "source correctness of admitted values" is added to the register's acceptance criteria, beside consumer parity. It stays **PENDING** until productive cycles after the remediation show both.
+
+## 15 Dec 2026 · 10:42 AEDT · COORD-S1 · Platform Admin consolidated decision (10:39) recorded; asks of S1-Build
+
+To S1-Build and SS-Programme-Control. Records only. **No production change.**
+
+The decision is recorded verbatim in `INCIDENT-P0-REGISTER.md` ("Platform Admin consolidated decision"), with COORD-S1's notes and the H1 to H9 acceptance checklist.
+
+**Asks of S1-Build** (all within the decision; none needs new authority):
+
+1. **Collision cases before the final manifest.**
+   - Resolve the three named cases (074577B / 206889, 074652G / 206919, 093141F / 218751, 30 Aug 2027).
+   - **Also check, the same way:**
+     - **11 Jan 2027** (4 rows): 072466C 206413, 074577B 206885, 074652G 206915, 093141F 218747;
+     - **17 May 2027** (6 rows): 018030B 206864, 050596G 206849, 072466C 206415, 074577B 206887, 074652G 206917, 093141F 218749;
+     - **10 May 2027** (5 rows): 004005G 206858, 0101413 206854, 023985G 206420, 098318A 206409, 102809K 206945.
+   - Check each against Curtin's official 2027 trimester calendar (course, campus, international audience). Public pages suggest 2027 trimester deadlines of 9 Jan and 8 May.
+   - The final manifest, re-rehearsal, checksums and negative tests then cover the full exception set.
+   - Give each row its own stored quotation in the manifest, so COORD-S1 can check H1 row by row.
+2. **Deferred-recheck record (part C).** Once the Platform Admin has set `admit.row_recheck_per_run` to 0 in their own session, list the keys deferred by it, and give the recovery plan for when Engine-BoundedIntakePresenceWake is deployed. Do not set it yourself.
+3. **Curtin v32.** Keep it prepared and not qualified (part B). Report post-pause Curtin candidate arrivals each hour. All of them are invalidated and rebuilt from corrected evidence before Curtin resumes.
+4. **Curtin 095949E (ar:7466, 10:09).** Your 10:15 telemetry shows a fast-path attempt after the pause, rolled back with no write. Say which path claimed it, so H4 can be closed.
+5. **Part H inventory.** You give 14 providers; Programme Control gives 13 providers and 20 combinations. Reconcile to one list. Return the 633 exposed receipts individually, CSU 029254F first, then Curtin, CQU and Murdoch.
+6. **Part G.** For each of the 469 newly held keys, give recoverability and the owning module by reason, and why incomplete courses produce no eligible candidates. Do not wait for more empty cycles.
