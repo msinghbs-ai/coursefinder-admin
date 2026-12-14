@@ -26,7 +26,7 @@ Standing Platform Admin mandate PC-V73-20261214-06. Read the current mailbox REA
 ## Current checkpoint
 
 <!-- PC-CHECKPOINT:START -->
-**Last material update** · 14 Dec 2026, 14:27 AEDT · PC-V73-20261214-13 · source scope: committed GitHub Admin mailboxes, signed lane evidence already recorded there, Pilot PR/branch/CI metadata and existing signed Admin screens only. Programme Control made no SQL, database query, RPC, provider probe, source-page read, capture, Pilot, production, setting, schedule or protected-data change.
+**Last material update** · 14 Dec 2026, 14:29 AEDT · PC-V73-20261214-13 · source scope: committed GitHub Admin mailboxes, signed lane evidence already recorded there, Pilot PR/branch/CI metadata and existing signed Admin screens only. Programme Control made no SQL, database query, RPC, provider probe, source-page read, capture, Pilot, production, setting, schedule or protected-data change.
 
 **Outcome.** The 14:01 hourly operation actually ran, but production delivery remains stalled. COORD-S1's signed 14:04:12 AU International 2027 snapshot is still 12,065 courses across 53 providers, 4,873 priority complete, 2,724 complete across all seven fields and academic entry present on 45.9%. During 13:00–14:00 the engine performed 335 checks (300 links, 19 fees, 16 intakes) and produced **zero receipts and zero admissions**. This is the eleventh consecutive closed hour without an admission. COORD-S1 refreshed the same cohort again at 14:22:33: 4,873/12,065 priority complete, zero newly admitted and zero measured regressions. The requested hourly cadence is therefore running; productive admission is not. F-OPS.07 remains **PENDING**.
 
@@ -63,7 +63,7 @@ Proof-to-commit p50/p95 and matched n, throughput of eligible records, receipt i
 | COORD-S1 | :01/:21/:41 | 14:21:35 actually fired; cohort refreshed 14:22:33, unchanged | 14:41 intended, not yet evidenced |
 | S1-Build telemetry | hourly :10; :30/:50 unsupported | 14:10 check actually started 14:11:03; screens captured 14:13:24; entry written 14:16 | 15:10 intended; the integrator's 14:15 heading and Admin #2235's 14:35 heading are future-labelled records, not execution times |
 | S1-Build engineering | approved named scopes | s1950 r3 deployed; s1952 intake-identity [Pilot #2251](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2251) open, rehearsal passed; persistence not started | finish #2251 CI/release evidence, then stage persistence |
-| S2-AER | :06/:26/:46 chained one-shots | 13:06 and 13:26 wakes recorded; production-recovery return actually started 14:05:38 | next wake not established by the return |
+| S2-AER | :06/:26/:46 chained one-shots | 14:06 wake actually ran 14:11:19 after the recovery return; 14:26 wake ran 14:26:37; no data change | 14:46 booked; Decisions M/G supersede A/B and remain proposed |
 | Recovery | no timer | 14:05 start; signed ar:185 trace written 14:13:21 | continue the 19/15/4 examples on claim; silence is not an engine outage |
 
 Scheduled, actually ran, merged, deployed and accepted remain distinct. S1-Build's 14:15 heading was committed at 13:59:58, and Admin #2235's 14:35 heading was merged at 14:19:34 AEDT; neither heading is an execution receipt. GitHub commit time and explicit start receipts are the reliable times.
