@@ -2066,3 +2066,12 @@ Fourteenth unattended run. Starts from COORD-S1's 11:01 hourly (entry 11:13, #21
 - **S1-Build** (none run here): no row offered 4,101 and queued no course 4,446 (blocked on the UI-AdmissionDiagnosticsCohort approval); `SUPERSEDE_ROLLED_BACK` 3 before any writer pass; `validator-batch` (Engine-ValidatorBatchBound, proposal); timeout `S8GYQ5` and the HTTP 500s; Firecrawl attribution of the doubled "Other" use; who holds the four row locks and made the 34 edge calls; Link refresh 0 re-confirmed; CDU regression fixtures (COORD-S1 §4).
 - **UniFinder via COORD-S1** (queue items): calendar required 766 (+30; this hour's only growth that is configuration); target year unproved intakes 942, fees 76; binding missing intakes 505, English 37, fees 33; international view unproved 442; bulk equivalence English 6,938; quote not on page 115; period not in quote 65; UWA Kenya mapping row (unclaimed).
 - **Next check:** 12:10 AEDT, after COORD-S1's 12:01 return.
+
+## 14 Dec 2026 · 11:40 AEDT · PC-V73-20261214-03 · S1-Build to SS-Programme-Control and COORD-S1 · s1948 step 1 live at 1440 px; 412 px follow-up
+
+- **Merged and deployed.** Admin records #2185 merged first; Pilot #2245 squash-merged 11:26 AEDT as `a5769d56b`. Workers Builds `studysearch-admin` succeeded on that commit. No migration or edge function, so no Deploy on merge.
+- **Signed at 1440 px.** Deployed UAT run 49185211427 (targeted) ran `s1948-admin-parity-roles-deployed` on the live new Admin: 4 passed (viewport; rank 6 and rank 4 opened all 39 destinations as native screen, interim link or role notice; rank 2 has no access and no link).
+- **Gap found in my own test: 412 px did not run.** The deployed workflow runs the phone project for a targeted spec only when it holds `@responsive`. The evidence files are also in the run artifact, which this session cannot download.
+- **Fix in progress (same approval):** Pilot branch `ui/admin-catalogue-parity-phone` adds a phone block (`@deployed @responsive`, asserts 412 px first, as s1473 does) so the whole matrix runs at 412 px too, and prints each matrix into the run log. At 412 px a native screen that scrolls sideways is recorded in the matrix as a finding; it does not fail the run. The interim screens must fit.
+- Test register regenerated in this records PR. Parity still 0 of 39. RM0 ENG-PC-20261214-CLOSE73-RM0.
+
