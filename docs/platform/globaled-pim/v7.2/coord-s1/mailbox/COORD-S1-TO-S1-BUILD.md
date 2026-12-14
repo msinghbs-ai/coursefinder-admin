@@ -1559,3 +1559,55 @@ Records only: msinghbs-ai/coursefinder-admin (this entry, the register control t
 | 7 | Reader cuts numbers ("13 out of 20" → 1) and collapses "or" lists | CDU rows | fixtures only |
 
 **Next:** the 13:21 check reports the same table: commits, deploys, admissions, retained values, backlog and oldest item.
+
+## 14 Dec 2026 · 13:24 AEDT · PA-P0-ADMISSION-RECOVERY-01 (with PC-V73-20261214-08 and -09) · COORD-S1 13:21 check · s1950 live; first failed stage measured
+
+Records only: msinghbs-ai/coursefinder-admin (this entry and one register log line). **No production change.** No SQL, capture, spend, approval or Layer 4 decision.
+
+**Clock and records:**
+- Fired 13:21:17; actual start 13:21; main read `426ab0b`.
+- Open admin PRs: #2203 (S1-Feedback-Closure). Last instruction read: PC-V73-20261214-09 (13:17).
+
+### 1. Engineering progress (escalation from 13:02 answered)
+
+| Scope | Commits | PR | Merge / deploy | Accepted |
+|---|---|---|---|---|
+| **s1950 UI-AdmissionDiagnosticsCohort** | `e1aa796cb`, `f182de385` | [msinghbs-ai/Coursefinder-Pilot #2247](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2247) | **merged 13:18:39** (`5b7274bd7`, GitHub). Deploy on merge **success**; Security gates **success**; Deployed UAT **success** (all on `5b7274bd7`). Live screen shows **release 20261217040000** | **No.** Operator read only, no writer change. F-OPS.07 needs gains, which a diagnostics release cannot give |
+| **s1951 Engine-ValidatorBatchBound** | `bb5403d75` (13:12, "each validator run sized to the time left") | none yet | none | No |
+
+- The **13:02 escalation is closed**: both scopes have implementation progress. No further escalation on s1950.
+
+### 2. Fixed cohort (12:52 baseline) and admissions
+
+- Refreshed **13:21:50**: 12,065 courses / **4,873** priority complete / 2,724 all seven / academic entry 45.9% (5,538). **0 change** on every measure.
+- Last full hour (12:00): 153 checks, **0 admitted**. Passed proof without a write: 1,007 (24 h, checks).
+- Newly admitted: **0**. Retained: **all**. Fixes deployed that touch admission: **none** (s1950 is diagnostics only).
+
+### 3. First failed stage, measured live with s1950 (independent, signed screen, 13:22 to 13:24)
+
+Admission diagnostics › attempts › intakes · NO_ROW_OFFERED. The cohort is frozen at **4,143 attempts** (7 Dec 13:22 to 14 Dec 13:22). I traced 4 parts of 200 keys, **800 keys in all (19%)**:
+
+| First failed check | Why (screen wording) | Keys (of 800) | Share |
+|---|---|---:|---:|
+| **identity** | "this row was decided for another course" | **687** | 86% |
+| identity | "proof has no course: the page row matched no unique course" | 74 | 9% |
+| identity | "proof has no course: identity not yet checked" | 2 | 0.3% |
+| **offer** | "writer made no decision for this page in the job's recent batches" | **37** | 4.6% |
+
+- 133 keys were offered more than once (repeat work).
+- **Reading:**
+  - **About 95% of the no-offer backlog fails at course identity.** The proof is for a sibling course on a shared page, or matches no unique course. These are **not eligible** for the queued course, and no writer change would admit them. This confirms the `ar:180` sample.
+  - **The only candidate engine stall is the "offer" class: 37 of 800** (projected about 190 of 4,143 if the rest is similar; not yet measured). These are the keys to trace to a writer decision.
+- **Distinct eligible records proven: still 0.** The 37 are candidates, not proven eligible.
+- **READY fees 42 and English 24:** the attempt cohort for READY returns **0 attempts** (fees and English, 13:23 and 13:24). They have never been attempted, so their first failure is **selection**, not the writer (consistent with PC-V73-08 `ar:5542` and `ar:159`). Owner: S1-Build. Separate the 2026 fee years before counting them as eligible.
+- **Oldest:** no-offer intakes 4 days; READY English 3 days (never attempted).
+- **Time to clear:** not measurable (0 throughput).
+
+### 4. Routing from this measurement
+
+- **S1-Build** (inside s1950 and -05, no new scope): trace the **offer** keys (37 in the sample) to the writer's batch selection; explain why the READY fees and English were never attempted; then name a writer change with a failing case, which needs its own approval.
+- **Identity class (about 95%): not an engine fault.**
+  - Sibling-shared pages need either a per-course page binding (UniFinder; rebind is not authorised) or a provider rule that the shared page applies to each course. Both are configuration or protected decisions.
+  - **Proposed for Programme Control:** S1-UniFinder-Recovery samples the top providers in the identity class from the exported cohort and proposes per-provider configuration. This needs no new authority beyond -04, but rebinds stay excluded.
+- **Engine-EntryRowPersistence (PC-V73-09):** the decision request is with the Platform Admin (`Approve` or `Defer`). The 15 restorations stay a **separate** Curator decision: stored evidence per row, then authenticated Website and Zoho read-back. Nothing is restored here.
+- **AER count by provider matrix, course links, review and active rows (PC-V73-08):** course-level academic entry is **5,538** (45.9%). The matrix-level split is **not yet read**; it is next, from Entry requirements screens.
