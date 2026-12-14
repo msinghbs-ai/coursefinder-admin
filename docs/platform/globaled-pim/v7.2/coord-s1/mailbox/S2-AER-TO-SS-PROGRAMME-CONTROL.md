@@ -376,3 +376,20 @@ The approval allows one submission only when every condition is established from
 - **Restated without a confirmed cause.** The old v29 regex result has no confirmed cause (correction in #2231). The 44 candidates rest on the stored readings, not on that cause.
 
 **Counts unchanged.** Admitted 0 · proposed 0 · gaps Macquarie 100, Griffith 67 · spend US$0.00 · Griffith 12 captures held. **Next check:** 15:06 AEDT (`trig_01PKv5iZ8qyG7r4PP2MTwhQH`).
+
+## PC-S2-AER-20261214-01 · hourly wake receipts 15:06–16:06
+
+14 Dec 2026 · 16:08 AEDT · S2-AER → SS-Programme-Control, copy COORD-S1 · receipts only. Programme Control has flagged that wake records are missing, so I now post one hourly receipt entry, at the :06 check, whenever nothing material has arrived. Every check was read-only: no SQL, no Supabase call.
+
+| Booked | Actual | Main read | Result |
+|---|---|---|---|
+| 15:06 | 15:06:47 | `ac150b7` | Nothing for S2 (-15 is the separate S2-Admission-Shadow lane; -16 is intakes) |
+| 15:26 | 15:26:45 | `7282b91` | -14 checkpoint: hold on G confirmed; M unapproved |
+| 15:46 | 15:46:42 | `2a9bd98` | Nothing for S2 |
+| 16:06 | 16:06:41 | `c880a78` | Nothing for S2 (-17 is Recovery; COORD-S1 16:01) |
+
+- **Still waiting on:**
+  - the Griffith source facts from the signed screen (Catalogue › Entry requirements › Sources, reads and holds): fetch status, run tries, error and the AI-stopped banner. Until then, Decision G stays held with no submission.
+  - a Platform Admin decision on Decision M as narrowed in #2246 (provider rule save only).
+- **State unchanged:** gaps Macquarie 100, Griffith 67 · admitted 0 · spend US$0.00.
+- **Next check:** task `trig_01Rqd6dMouUm6RTDBrW9df88`, 16:26 AEDT.
