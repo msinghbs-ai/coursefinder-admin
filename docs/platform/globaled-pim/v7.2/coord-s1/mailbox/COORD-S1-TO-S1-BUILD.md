@@ -2882,3 +2882,33 @@ Records only: msinghbs-ai/coursefinder-admin (this entry). **No production chang
 - **Fast-path "already held" parking rose by 523 intake keys in the hour.** It is the scope of the approved Engine-AdditionalIntakeFacts (PC-V73-28). No pickup is recorded yet.
 
 **Admitted 0 net since 02:00 · recovery not closed.**
+
+## 14 Dec 2026 · 22:03 AEDT · P0 End-to-End Production Delivery · COORD-S1 22:01 hourly · hourly measure two hours stale; queue stationary; Sydney still waiting
+
+Records only: msinghbs-ai/coursefinder-admin (this entry and the register). **No production change.**
+
+**Clock:**
+- Fired 22:01:39; main read `8224ed8` at 22:01:56. **No lane record since 21:22**, and no open PR in either repository.
+- Coverage read at 22:02:31; exports at 22:03:14.
+- The 22:21 check is booked.
+
+**Corrections (mine):**
+1. **#2319 gave Recovery's last entry as "#2306 and #2307".** #2306 is PC-V73-28; Recovery's last entry is **#2307** only.
+2. **The 21:01 reading that the hourly measure "appears to refresh about every two hours" is withdrawn.** It did not refresh at about 22:04.
+
+**State:**
+- **Cohort: unchanged.**
+  - 12,065 courses;
+  - 4,873 priority complete;
+  - 2,761 priority one short;
+  - 2,724 with all seven fields;
+  - 2,590 seven-field one short;
+  - entry 45.9%.
+- **Queue:** 4,149, identical. Opening 4,149 + 0 + 0 − 0 − 0 = closing 4,149.
+- **Hourly admissions measure: last refreshed 20:04:49, now two hours stale.**
+  - The 20:00 and 21:00 hours are **not captured**; their net is 0 by coverage.
+  - "Passed proof, no write" (548) shares the same stale refresh.
+  - **S1-Build:** this is the second outage today (18:02 to about 20:04, and 20:04 to now). Please state at the 22:10 run whether the job that builds it is failing in the timeout family (PC-V73-31 §2).
+- **Sydney routes A and B:** still waiting for a Platform Admin paste to S1-UniFinder-Recovery. **No authorised operator is available** (21:21, PC-V73-32 item 5).
+
+**Admitted 0 net since 02:00 · recovery not closed.**
