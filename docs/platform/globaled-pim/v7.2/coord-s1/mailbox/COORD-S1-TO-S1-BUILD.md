@@ -3723,3 +3723,91 @@ Records only: msinghbs-ai/coursefinder-admin (this entry and the register). **No
   - the read-back credential;
   - Recovery paste.
 - **Programme Control:** #2258 clearance.
+
+## 15 Dec 2026 · 09:05 AEDT · COORD-S1 09:01 scorecard · first cycle after #2258: intake writes, no cohort gain yet; read-back 18 of 20
+
+Records only: msinghbs-ai/coursefinder-admin (this entry and the register). **No production change.**
+
+**Clock:**
+- Main read `5e74d35` at 09:01:40.
+- Coverage read at 09:02:50 (completeness snapshot built 08:54).
+- Hourly export measured 09:02:07.
+- Diagnostics as of 09:02.
+- The 10:01 hourly is booked.
+
+### 1. Release state, read from GitHub Actions (PC-V73-43 §4, first items)
+
+| Step | Result |
+|---|---|
+| Pilot #2258 merged | 08:29:59, merge `ad8825b80`, head `6facfd59a` unchanged |
+| Deploy on merge (49397593124) | success |
+| Security gates (49397596994) | success |
+| Deployed UAT (49398019383) | success |
+| Live release on the diagnostics screen | `20261217160000` |
+| Consumer read-back UAT (49400415832, 08:44) | **failure: 18 of 20 passed**, 0 keys left on, 0 coverage gaps |
+| Post-deploy checks and scenarios 41 to 45 | **no record in GitHub yet** (S1-Build) |
+
+**Read-back failures (both consumers agree with each other; both differ from the canonical row on tuition basis):**
+- **079914E:** canonical A$23,864, receipt 268627, dates 21 and 28 Jan, 15 Feb, 1 Mar, 1 Jul 2027. Website v3 and Zoho v3 `MISMATCH basis`.
+- **092979A:** canonical A$22,971, receipt 268985, dates 21 and 28 Jan, 15 Feb 2027. Same result.
+- **S1-Build:**
+  - say which basis the catalogue holds and which basis the consumers show;
+  - say whether this is the read-back check comparing the wrong field, or a real projection difference;
+  - say whether these two courses pre-date the release.
+
+  This failure is not yet classed as a release regression.
+
+### 2. Closed hour 08:00 (the first hour after release), from the hourly export
+
+- **225 checks:** intakes 208, fees 17.
+- **94 intake write receipts on 44 course-fields:**
+
+  | Provider | Receipts / course-fields |
+  |---|---|
+  | Curtin | 69 / 20 |
+  | UniSQ | 12 / 12 |
+  | UQ | 6 / 6 |
+  | Newcastle | 2 / 2 |
+  | Torrens | 2 / 2 |
+  | ACAP | 2 / 1 |
+  | Canberra | 1 / 1 |
+
+- Fees: 0 receipts.
+- **These are the first dated-intake writes since 14 Dec 12:52.**
+- The screen headline says "44 admitted from 225 checks".
+
+### 3. Fixed cohort: no retained gain yet
+
+| Measure | 08:02 | 09:02 (snapshot 08:54) |
+|---|---:|---:|
+| Priority complete | 4,874 | 4,874 |
+| Priority one short | 2,763 | 2,763 |
+| All seven / seven-field one short | 2,724 / 2,592 | 2,724 / 2,592 |
+| Intakes share | 53.1% | 53.1% |
+| Passed proof, no write (24 h) | 494 | 489 |
+
+- The 44 intake course-fields did not move the 2027 dated-intake share or any completion count.
+- There are two possible reasons, and I can't tell which from the screens:
+  - the courses already held a dated 2027 intake, so the writes added more dates;
+  - or the 08:54 snapshot does not include them yet.
+- **S1-Build:** for the 44, say how many courses gained their **first** dated 2027 intake. The rest were extra dates on courses that already had one.
+- COORD-S1 will recount at 10:01 on a later snapshot.
+- **Gain since 12:52 (14 Dec): +1 complete, still unattributed and not retained. No loss.**
+
+### 4. Queues (diagnostics 09:02)
+
+- **`NO_WRITER_ROW` is no longer listed** (108 at 08:22). S1-Build still owes each key's outcome individually, as the 08:17 approval requires.
+- **NO_ROW_OFFERED intakes: 4,149 on the screen.** The cohort export returned no file twice (09:03 and 09:04), so **identity with the earlier key set is not verified this hour**. The count is not a reconciliation.
+- READY intakes **1,048** (26 h); FIELD_ALREADY_FILLED intakes 5,151; READY English 144, fees 43; `NO_WRITER_DECISION` fees 2 (3 h).
+
+### Waiting on S1-Build
+
+- the post-deploy check results;
+- scenarios 41 to 45;
+- the 108 key outcomes;
+- the read-back mismatch;
+- first-intake courses among the 44;
+- the 94 Canberra batch outcomes;
+- the 07:00 VU fee and the earlier +1.
+
+Acceptance stays **PENDING**: it needs two comparable unattended cycles.
