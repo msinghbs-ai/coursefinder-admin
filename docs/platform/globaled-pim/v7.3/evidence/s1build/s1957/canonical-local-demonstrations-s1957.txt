@@ -1,0 +1,210 @@
+######## d1
+missing_before|t
+tick1|{"ready": {"run": 1, "jobs": 1, "work": [{"ms": 254, "field": "fees", "fresh": 1, "state": "busy", "job_id": "80ee0b0a-2d07-4fd3-9119-8417fe06a940", "reason": "PROOF_CHECKPOINT_PENDING", "batches": 0, "claimed": 1, "lacking": 1, "partial": false, "written": 0, "provider_id": "0e1532b8-de30-4761-87fe
+prove|{"ms": 720, "claims": 2, "isolated": false, "pages_proved": 28, "resumed_from": 0}
+tick2|{"ready": {"run": 2, "jobs": 1, "work": [{"ms": 671, "field": "fees", "fresh": 1, "state": "done", "job_id": "80ee0b0a-2d07-4fd3-9119-8417fe06a940", "reason": "NO_STRUCTURED_FEE_ROWS", "batches": 1, "claimed": 1, "lacking": 1, "partial": false, "written": 1, "provider_id": "0e1532b8-de30-4761-87fe-460684608633"}], "order": ["intakes", "fees", "english"], "woken": 0, "parked": 0, "claimed": 1, "written": 1, "resolved": 0, "validated": 0, "deferred_time": 0, "waiting_passed": 0}}
+tick3|{"ready": {"run": 3, "jobs": 0, "work": [], "order": ["fees", "english", "intakes"], "woken": 0, "parked": 0, "claimed": 0, "written": 0, "resolved": 0, "validated": 1, "deferred_time": 0, "waiting_passed": 0}}
+key|6683|written|ADMITTED|own_disposition|2|{1}|
+fee|70ba743f-8832-48c5-88c4-887d6fec15fa|44500.00|active|099434M:d74:2027
+receipts|1|70ba743f-8832-48c5-88c4-887d6fec15fa|D74|44500
+validation|cannot_validate|1
+trace|offer|busy|PROOF_CHECKPOINT_PENDING|{"proof_wait:PROOF_CHECKPOINT_PENDING": 1}|[6683]
+trace|offer|done|NO_STRUCTURED_FEE_ROWS|{"own_disposition:ADMITTED": 1}|[6683]
+######## d2
+fee_before|0
+tick1|{"ready": {"run": 1, "jobs": 1, "work": [{"ms": 193, "field": "fees", "fresh": 1, "state": "busy", "job_id": "53fef759-0ba1-47ee-946d-46d9bbd864c6", "reason": "PROOF_CHECKPOINT_PENDING", "batches": 0,
+prove|27
+tick2|[{"ms": 575, "field": "fees", "fresh": 1, "state": "done", "job_id": "53fef759-0ba1-47ee-946d-46d9bbd864c6", "reason": "NO_STRUCTURED_FEE_ROWS", "batches": 1, "claimed": 1, "lacking": 1, "partial": false, "written": 1, "provider_id": "0e1532b8-de30-4761-87fe-460684608633"}]
+tick3_validated|1
+key|6888|written|ADMITTED|own_disposition|2|{1}
+fee_after|37500.00|active|annual|110955M:d74:2027
+receipt|1|pilot_write_v1|D74|37500
+validation|cannot_validate|1
+batch|awaiting_readback|ADMITTED|1
+######## d3
+tick1|{"ready": {"run": 1, "jobs": 2, "work": [{"ms": 263, "field": "intakes", "fresh": 2, "state": "busy", "job_id": "b9b7cca4-b72d-4da8-ad61-49cf735bce77", "reason": "PROOF_CHECKPOINT_PENDING", "batches":
+prove|54
+tick2|[{"ms": 420, "field": "intakes", "fresh": 2, "state": "done", "job_id": "b9b7cca4-b72d-4da8-ad61-49cf735bce77", "reason": "NO_STRUCTURED_INTAKE_ROWS", "batches": 1, "claimed": 2, "lacking": 2, "partial": false, "written": 0, "provider_id": "0e1532b8-de30-4761-87fe-460684608633"}, {"ms": 831, "field": "fees", "fresh": 1, "state": "done", "job_id": "53fef759-0ba1-47ee-946d-46d9bbd864c6", "reason": "NO_STRUCTURED_FEE_ROWS", "batches": 1, "claimed": 1, "lacking": 1, "partial": false, "written": 1, "provider_id": "0e1532b8-de30-4761-87fe-460684608633"}]
+tick3_validated|1
+prove_again|0
+tick4|[]
+tick5_validated|1
+key|6888|fees||written|ADMITTED|own_disposition|2|{1}
+key|21807|intakes|1|held|INTERNATIONAL_VIEW_UNPROVED|own_disposition|2|
+key|21808|intakes|2|held|INTERNATIONAL_VIEW_UNPROVED|own_disposition|2|
+fee|37500.00|active
+receipts|fees|1
+validation|fees|cannot_validate|consumer_not_showing|1
+######## d4
+tick1|{"ready": {"run": 1, "jobs": 1, "work": [{"ms": 241, "field": "intakes", "fresh": 1, "state": "busy", "job_id": "b9b7cca4-b72d-4da8-ad61-49cf735bce77", "reason": "PROOF_CHECKPOINT_PENDING", "batches":
+prove|27
+tick2|[{"ms": 441, "field": "intakes", "fresh": 1, "state": "done", "job_id": "b9b7cca4-b72d-4da8-ad61-49cf735bce77", "reason": "NO_STRUCTURED_INTAKE_ROWS", "batches": 1, "claimed": 1, "lacking": 1, "partial": false, "written": 0, "provider_id": "0e1532b8-de30-4761-87fe-460684608633"}]
+tick3_validated|0
+key|21807|1|not_lacking|FIELD_HELD_LEFT_TO_SWEEP|writer_state|0
+key|21808|2|held|INTERNATIONAL_VIEW_UNPROVED|own_disposition|2
+intake|February|2027-02-15|active
+######## d5
+tick1|{"ready": {"run": 1, "jobs": 1, "work": [{"ms": 219, "field": "fees", "fresh": 1, "state": "busy", "job_id": "53fef759-0ba1-47ee-946d-46d9bbd864c6", "reason": "PROOF_CHECKPOINT_PENDING", "batches": 0,
+prove|27
+tick2|[{"ms": 545, "field": "fees", "fresh": 1, "state": "done", "job_id": "53fef759-0ba1-47ee-946d-46d9bbd864c6", "reason": "NO_STRUCTURED_FEE_ROWS", "batches": 1, "claimed": 1, "lacking": 1, "partial": false, "written": 1, "provider_id": "0e1532b8-de30-4761-87fe-460684608633"}]
+tick3_validated|1
+key|6888|written|ADMITTED|own_disposition|{1}
+fees|2026|37500.00|superseded|110955M:d74:2026
+fees|2027|37500.00|active|110955M:d74:2027
+######## d6
+tick1|{"ready": {"run": 1, "jobs": 1, "work": [{"ms": 265, "field": "fees", "fresh": 1, "state": "busy", "job_id": "53fef759-0ba1-47ee-946d-46d9bbd864c6", "reason": "PROOF_CHECKPOINT_PENDING", "batches": 0,
+prove|27
+tick2|[{"ms": 457, "field": "fees", "fresh": 1, "state": "done", "job_id": "53fef759-0ba1-47ee-946d-46d9bbd864c6", "reason": "NO_STRUCTURED_FEE_ROWS", "batches": 1, "claimed": 1, "lacking": 1, "partial": false, "written": 0, "provider_id": "0e1532b8-de30-4761-87fe-460684608633"}]
+tick3_validated|0
+key|6888|held|NATIVE_FEE_LOCK_OR_FENCE|own_disposition|
+fee_rows_2027|0
+receipts|0
+locked_update_audit|1
+######## d7
+fee_before|0
+tick1|{"ready": {"run": 1, "jobs": 1, "work": [{"ms": 186, "field": "fees", "fresh": 1, "state": "busy", "job_id": "53fef759-0ba1-47ee-946d-46d9bbd864c6", "reason": "PROOF_CHECKPOINT_PENDING", "batches": 0,
+prove|27
+tick2|[{"ms": 794, "field": "fees", "fresh": 1, "state": "done", "job_id": "53fef759-0ba1-47ee-946d-46d9bbd864c6", "reason": "NO_STRUCTURED_FEE_ROWS", "batches": 1, "claimed": 1, "lacking": 1, "partial": false, "written": 1, "provider_id": "0e1532b8-de30-4761-87fe-460684608633"}]
+tick3_validated|1
+key|6888|written|ADMITTED|own_disposition|2|{1}
+fee_after|37500.00|active|annual|110955M:d74:2027
+receipt|1|pilot_write_v1|D74|37500
+validation|cannot_validate|1
+batch|awaiting_readback|ADMITTED|1
+tick1|{"ready": {"run": 4, "jobs": 0, "work": [], "order": ["english", "intakes", "fees"], "woken": 0, "parked": 1, "claimed": 0, "written": 0, "resolved": 0, "validated": 1, "deferred_time": 0, "waiting_pa
+prove|0
+tick2|[]
+tick3_validated|1
+tick1|{"ready": {"run": 7, "jobs": 0, "work": [], "order": ["english", "intakes", "fees"], "woken": 0, "parked": 1, "claimed": 0, "written": 0, "resolved": 0, "validated": 1, "deferred_time": 0, "waiting_pa
+prove|0
+tick2|[]
+tick3_validated|1
+dup_key|6888|not_lacking|FIELD_HELD_LEFT_TO_SWEEP|writer_state|2
+dup_fee_rows_active|1
+dup_receipts|1
+dup_dispositions|ADMITTED|1
+######## d9
+tick1|{"ready": {"run": 1, "jobs": 2, "work": [{"ms": 226, "field": "intakes", "fresh": 2, "state": "busy", "job_id": "b9b7cca4-b72d-4da8-ad61-49cf735bce77", "reason": "PROOF_CHECKPOINT_PENDING", "batches":
+prove|54
+tick2|[{"ms": 509, "field": "intakes", "fresh": 2, "state": "done", "job_id": "b9b7cca4-b72d-4da8-ad61-49cf735bce77", "reason": "NO_STRUCTURED_INTAKE_ROWS", "batches": 1, "claimed": 2, "lacking": 2, "partial": false, "written": 0, "provider_id": "0e1532b8-de30-4761-87fe-460684608633"}, {"ms": 575, "field": "fees", "fresh": 1, "state": "done", "job_id": "53fef759-0ba1-47ee-946d-46d9bbd864c6", "reason": "NO_STRUCTURED_FEE_ROWS", "batches": 1, "claimed": 1, "lacking": 1, "partial": false, "written": 1, "provider_id": "0e1532b8-de30-4761-87fe-460684608633"}]
+tick3_validated|1
+prove_again|0
+tick4|[]
+tick5_validated|1
+key|6888|fees||written|ADMITTED|own_disposition|2|{1}
+key|21807|intakes|1|held|INTERNATIONAL_VIEW_UNPROVED|own_disposition|2|
+key|21808|intakes|2|held|INTERNATIONAL_VIEW_UNPROVED|own_disposition|2|
+fee|37500.00|active
+receipts|fees|1
+validation|fees|cannot_validate|consumer_not_showing|1
+00000000-0000-0000-0000-0000000000aa
+offer|1|intakes|[21807, 21808]|[21807, 21808]|{"proof_wait:PROOF_CHECKPOINT_PENDING": 2}
+offer|1|fees|[6888]|[6888]|{"proof_wait:PROOF_CHECKPOINT_PENDING": 1}
+offer|2|intakes|[21807, 21808]|[21807, 21808]|{"own_disposition:INTERNATIONAL_VIEW_UNPROVED": 2}
+offer|2|fees|[6888]|[6888]|{"own_disposition:ADMITTED": 1}
+mismatches|0
+diagnose|6888|not_measured|written
+diagnose|21807|row_already_decided_earlier|held
+diagnose|21808|row_already_decided_earlier|held
+######## d10
+tick1|{"ready": {"run": 1, "jobs": 1, "work": [{"ms": 218, "field": "fees", "fresh": 1, "state": "busy", "job_id": "53fef759-0
+prove|27
+
+
+tick_during_failure|[{"ms": 2526, "field": "fees", "fresh": 1, "state": "done", "job_id": "53fef759-0ba1-47ee-946d-46d9bbd864c6", "reason": "NO_STRUCTURED_FEE_ROWS", "batches": 1, "claimed": 1, "lacking": 1, "partial": false, "written": 0, "provider_id": "0e1532b8-de30-4761-87fe-460684608633"}]
+key_after_failure|6888|ready|WRITE_TRANSIENT_RETRY|transient_retry|2|t
+fee_rows_after_failure|0
+
+tick_recovered|[{"ms": 742, "field": "fees", "fresh": 1, "state": "done", "job_id": "53fef759-0ba1-47ee-946d-46d9bbd864c6", "reason": "NO_STRUCTURED_FEE_ROWS", "batches": 1, "claimed": 1, "lacking": 1, "partial": false, "written": 1, "provider_id": "0e1532b8-de30-4761-87fe-460684608633"}]
+key_recovered|6888|written|ADMITTED|own_disposition|3|{1}
+######## d11
+intakes_before|2027-02-15:active 2027-08-09:active
+feb_row_id|11096472-69ae-4d13-af47-e97bdc8219db
+tick1|{"ready": {"run": 1, "jobs": 1, "work": [{"ms": 206, "field": "intakes", "fresh": 1, "state": "busy", "job_id": "80ee0b0a-2d07-4fd3-9119-8417fe06a940", "reason": "PROOF_CHECKPOINT_PENDING", "batches":
+prove|32
+tick2|[{"ms": 663, "field": "intakes", "fresh": 1, "state": "done", "job_id": "80ee0b0a-2d07-4fd3-9119-8417fe06a940", "reason": "NO_STRUCTURED_INTAKE_ROWS", "batches": 1, "claimed": 1, "lacking": 1, "partial": false, "written": 1, "provider_id": "0e1532b8-de30-4761-87fe-460684608633"}]
+tick3_validated|1
+key|6746|1|not_lacking|FIELD_HELD_LEFT_TO_SWEEP|writer_state|
+key|6747|2|written|ADMITTED|own_disposition|{1}
+intake|11096472-69ae-4d13-af47-e97bdc8219db|2027-02-15|active|088691g:current:february
+intake|7590969a-cd0f-4ec1-b102-d2f1952c38a0|2027-08-09|active|d74:2027-08-09:7829d825-4883-44ec-b47e-1e5e489422ce
+receipt|insert|2027-08-09
+######## d12 superseded
+case|superseded
+key_before|written|ADMITTED
+missing_now|t|restorable|t
+tick1|{"ready": {"run": 1, "jobs": 1, "work": [{"ms": 292, "field": "fees", "fresh": 1, "state": "busy", "job_id": "80ee0b0a-2d07-4fd3-9119-8417fe06a940", "reason": "PROOF_CHECKPOINT_PENDING", "batches": 0,
+prove|28
+tick2|[{"ms": 889, "field": "fees", "fresh": 1, "state": "done", "job_id": "80ee0b0a-2d07-4fd3-9119-8417fe06a940", "reason": "NO_STRUCTURED_FEE_ROWS", "batches": 1, "claimed": 1, "lacking": 1, "partial": false, "written": 1, "provider_id": "0e1532b8-de30-4761-87fe-460684608633"}]
+tick3_validated|1
+key|6683|written|ADMITTED|own_disposition|1|{1}
+fee|70ba743f-8832-48c5-88c4-887d6fec15fa|44500.00|active|099434M:d74:2027
+receipts|1|true
+######## d12 withdrawn
+case|withdrawn
+key_before|written|ADMITTED
+missing_now|t|restorable|f
+tick1|{"ready": {"run": 1, "jobs": 0, "work": [], "order": ["english", "intakes", "fees"], "woken": 0, "parked": 0, "claimed": 0, "written": 0, "resolved": 0, "validated": 0, "deferred_time": 0, "waiting_pa
+prove|0
+tick2|[]
+tick3_validated|0
+key|6683|held|ADMITTED_VALUE_REMOVED|value_check||{234383}
+fee|70ba743f-8832-48c5-88c4-887d6fec15fa|44500.00|inactive|099434M:d74:2027
+receipts|0|
+######## d12 deleted
+case|deleted
+key_before|written|ADMITTED
+missing_now|t|restorable|f
+tick1|{"ready": {"run": 1, "jobs": 0, "work": [], "order": ["english", "intakes", "fees"], "woken": 0, "parked": 0, "claimed": 0, "written": 0, "resolved": 0, "validated": 0, "deferred_time": 0, "waiting_pa
+prove|0
+tick2|[]
+tick3_validated|0
+key|6683|held|ADMITTED_VALUE_REMOVED|value_check||{234383}
+receipts|0|
+######## d12 superseded_then_delete
+case|superseded_then_delete
+key_before|written|ADMITTED
+missing_now|t|restorable|f
+tick1|{"ready": {"run": 1, "jobs": 0, "work": [], "order": ["english", "intakes", "fees"], "woken": 0, "parked": 0, "claimed": 0, "written": 0, "resolved": 0, "validated": 0, "deferred_time": 0, "waiting_pa
+prove|0
+tick2|[]
+tick3_validated|0
+key|6683|held|ADMITTED_VALUE_REMOVED|value_check||{234383}
+fee|70ba743f-8832-48c5-88c4-887d6fec15fa|44500.00|superseded|099434M:d74:2027
+receipts|0|
+######## d8 approve
+tick|{"ready": {"run": 1, "jobs": 0, "work": [], "order": ["english", "intakes", "fees"], "woken": 0, "parked": 1, "claimed": 0, "written": 0, "resolved": 0, "valida
+key|6888|held|FEE_CHANGE_LAYER4_REVIEW|layer4_review|{"held_fee": "a48037f1-23ed-4edf-b12a-3b6b4878e1f8", "held_amount": 39000.00, "layer4_item": "6e5a1e13-76dc-4631-b034-a1af4ead2f0f", "proved_amount": 37500}
+held_fee_unchanged|39000.00|active
+layer4|6e5a1e13-76dc-4631-b034-a1af4ead2f0f|provider_current_tuition_validation|pending|39000.00|{"basis": "annual", "amount": 37500, "audience": "international", "fee_year": 2027, "currency_code": "AUD"}|The university's page now shows a 2027 international fee of A$37,500.00, different from the A$39,000.00 we hold. The held fee stays until this change is approved.
+tick_repeat|{"ready": {"run": 2, "jobs": 0, "work": [], "order": ["intakes", "fees", "englis
+layer4_items_after_repeat|1
+00000000-0000-0000-0000-0000000000aa
+decide|approve|{"ok": true, "action": "approve", "status": "approved", "decision_id": "34f6c879-18c1-43f6-9b34-a5a89424e1b0", "final_value": {"basis": "annual", "amount": 37500, "audience": "international", "fee_year": 2027, "currency_code": "AUD"}, "review_item_id": "6e5a1e13-76dc-4631-b034-a1af4ead2f0f", "refres
+item_after|approved
+fees_after_decision|37500.00|active|110955m:international:2027:annual
+fees_after_decision|39000.00|superseded|110955M:d74:2027
+######## d8 reject
+tick|{"ready": {"run": 1, "jobs": 0, "work": [], "order": ["english", "intakes", "fees"], "woken": 0, "parked": 1, "claimed": 0, "written": 0, "resolved": 0, "valida
+key|6888|held|FEE_CHANGE_LAYER4_REVIEW|layer4_review|{"held_fee": "a48037f1-23ed-4edf-b12a-3b6b4878e1f8", "held_amount": 39000.00, "layer4_item": "ac92fe43-b37f-4b57-b2de-36f7768acd22", "proved_amount": 37500}
+held_fee_unchanged|39000.00|active
+layer4|ac92fe43-b37f-4b57-b2de-36f7768acd22|provider_current_tuition_validation|pending|39000.00|{"basis": "annual", "amount": 37500, "audience": "international", "fee_year": 2027, "currency_code": "AUD"}|The university's page now shows a 2027 international fee of A$37,500.00, different from the A$39,000.00 we hold. The held fee stays until this change is approved.
+tick_repeat|{"ready": {"run": 2, "jobs": 0, "work": [], "order": ["intakes", "fees", "englis
+layer4_items_after_repeat|1
+00000000-0000-0000-0000-0000000000aa
+decide|reject|{"ok": true, "action": "reject", "status": "rejected", "decision_id": "9fbbc3b2-aea8-4fe5-9e09-4f121be54170", "final_value": null, "review_item_id": "ac92fe43-b37f-4b57-b2de-36f7768acd22", "refresh_request_id": null, "publication_changed": false, "scalar_resolution_id": null, "search_refresh_require
+item_after|rejected
+fees_after_decision|39000.00|active|110955M:d74:2027
+tick1|{"ready": {"run": 1, "jobs": 4, "work": [{"ms": 271, "field": "intakes", "fresh": 1, "state": "busy", "job_id": "80ee0b0a-2d07-4fd3-9119-8417fe06a940", "reason": "PROOF_CHECKPOINT_PENDING", "batches":
+prove|89
+tick2|[{"ms": 538, "field": "intakes", "fresh": 1, "state": "done", "job_id": "80ee0b0a-2d07-4fd3-9119-8417fe06a940", "reason": "NO_STRUCTURED_INTAKE_ROWS", "batches": 1, "claimed": 1, "lacking": 1, "partial": false, "written": 1, "provider_id": "0e1532b8-de30-4761-87fe-460684608633"}, {"ms": 668, "field": "intakes", "fresh": 1, "state": "done", "job_id": "53fef759-0ba1-47ee-946d-46d9bbd864c6", "reason": "NO_STRUCTURED_INTAKE_ROWS", "batches": 1, "claimed": 1, "lacking": 1, "partial": false, "written": 1, "provider_id": "0e1532b8-de30-4761-87fe-460684608633"}, {"ms": 605, "field": "intakes", "fresh": 2, "state": "done", "job_id": "b9b7cca4-b72d-4da8-ad61-49cf735bce77", "reason": "NO_STRUCTURED_INTAKE_ROWS", "batches": 1, "claimed": 2, "lacking": 2, "partial": false, "written": 0, "provider_id": "0e1532b8-de30-4761-87fe-460684608633"}, {"ms": 448, "field": "intakes", "fresh": 1, "state": "done", "job_id": "c35905f2-04b9-4606-933a-f668977de0ce", "reason": "NO_STRUCTURED_INTAKE_ROWS", "batches": 1, "claimed": 1, "lacking": 1, "partial": false, "written": 0, "provider_id": "0e1532b8-de30-4761-87fe-460684608633"}]
+tick3_validated|2
+tick1|{"ready": {"run": 4, "jobs": 0, "work": [], "order": ["english", "intakes", "fees"], "woken": 0, "parked": 0, "claimed": 0, "written": 0, "resolved": 0, "validated": 2, "deferred_time": 0, "waiting_pa
+prove|0
+tick2|[]
+tick3_validated|2
+key|6746|not_lacking|FIELD_HELD_LEFT_TO_SWEEP|writer_state||
+key|6747|written|ADMITTED|own_disposition|1|{1}
+intake|11096472-69ae-4d13-af47-e97bdc8219db|2027-02-15|active
+intake|69bb565f-c5e4-4237-af21-84d0c4a91ce0|2027-08-09|active
+receipts|1

@@ -4307,3 +4307,55 @@ The 12,067 / 12,069 split and the 39 READY intakes are closed as watch items (se
   - The Macquarie deadline pairs stay with COORD-S1. I add nothing.
 - **COORD-S1:** resume the hourly scorecard (PC-V73-34 §4 to PC-V73-36 §4). The 23:01, 00:01, 01:01 and 02:01 scorecards were not received. The Coverage fold now loads, so a comparable AU 2027 cohort read is possible again.
 - **Next check:** 03:10 AEDT.
+
+## S1-BUILD-20261215-M1 — v7.4 Admission Completion: first working fixes (milestone 1)
+
+**To:** SS-Programme-Control, COORD-S1, S2-Admission-Shadow. **Mandate:** Platform Admin 02:11 AEDT (five named scopes).
+
+**What is built.** All four new scopes are coded in one migration on the existing release branch. They are tested on the canonical local PostgreSQL copy (disposable data) and rehearsed on live with a rollback.
+- Migration: `20261217160000_cf247_s1957_engine_admission_completion.sql`.
+- Branch: `engine/admission-single-queue`, head `eb3bc9cca`.
+- PR: msinghbs-ai/Coursefinder-Pilot #2258, still open, `live-dry-run` label only. Not merged (02:11: "Do not merge #2258 prematurely").
+- Spec: `cf-247-s1957-admission-completion-contract` (5 tests). 34 affected and governance tests pass locally. Pre-flight passes for both new files.
+- Live rehearsal: run 49323545784. Both files passed and were rolled back.
+  - Live head: `20261217140000`.
+  - s1956: md5 `e41cfba7`.
+  - s1957: md5 `137750ef`. Probe result: drift 0. The declared build key is `719137ef`, the same as the live key. Without the declaration the computed key would have moved to `7533b956`, and every job would have been judged again.
+
+**The fixes.**
+
+| Scope | What changes | Local result |
+|---|---|---|
+| Engine-BuildKeyStableIdentity | Build key declared from the live key; drift check; declare-with-reason | Build key and every page-proof key unchanged (`719137ef`, proofs `73862a86`). Writer changes no longer re-judge all jobs. |
+| Engine-TransientWriteRetry | Lock wait, time-out, deadlock, serialisation and connection-limit failures are retried after a back-off, with bounded tries | D10: a lock wait leaves no fee row, and the key is set `ready`/`WRITE_TRANSIENT_RETRY`. After the back-off the next run admits it, with 1 receipt and no duplicate. |
+| Engine-RestoreMissingAdmitted (fees) | The engine's own superseded row is written back from the stored page, using the same source key | D1 and D12 superseded: the same row (`70ba743f…`) is active again, with 1 receipt (`restored: true`). |
+| (same, scenario 20) | Withdrawn, deleted, or superseded-then-deleted values are never restored | D12 ×3: no restore, no receipt. The key is held `ADMITTED_VALUE_REMOVED` and no longer reported as admitted. |
+| Engine-IntakePresenceByStart | An intake is filled only by the same start date. An additional dated intake is written. Calendar defaults never add one | D11 and D13 (088691G): the February row is kept with the same id. The August intake is written with 1 receipt. The February key stays parked. |
+| RC1 correction (PC-36 §2) | Switch wording fixed: `admit.fee_change_layer4_on` 1 opens the review and 0 turns it off. Field is `provider_current_tuition_validation`. | Migration comment and #2258 body corrected. |
+
+**Scenarios, by number (canonical local copy).**
+- Passed (16): 01, 04, 05, 06, 07, 08, 09, 10 (partial: the February intake and the 2026 fee rows are unchanged), 11, 13, 16, 20, 21, 33, 34, 37.
+- Failed (0).
+- Blocked (6):
+  - 02: the test course's intake rows fail their own international-view check. This is an evidence finding, not a code fault. Another course is being chosen.
+  - 41 to 45: production acceptance, after a governed release only.
+- Untested (23): 03, 12, 14, 15, 17, 18, 19, 22 to 32, 35, 36, 38, 39, 40. These are next.
+
+**Timings (local).**
+- Writer pass: 0.2 to 0.7 s per job.
+- Transient recovery: the back-off (10 s locally, 60 s by default) plus 0.67 s.
+- Full rebuild and migration: under 1 minute.
+
+**Production measured gain.** Nothing has been released, so the measured gain is 0. Read-only live counts:
+- 652 dated intake keys (338 settled already-filled, 314 parked; about 300 courses) have their own start date unheld. They become eligible once (bounded, 50 per run).
+- PC-35 item: all 7 written ADMITTED fee keys still hold their current value. No restoration is needed live today.
+- 17 `unverified` engine fee rows are identity holds, not losses. They are left to the identity re-verify path.
+
+**Evidence.** `docs/platform/globaled-pim/v7.3/evidence/s1build/s1957/` (local scripts and the full output). The test register is regenerated.
+
+**Next.**
+1. Scenarios 02, 03, 12, 14, 15, 17 to 19 and 22 to 32 on disposable local copies, including synthetic load: 600 links from 4 producers, then 2,400 updates.
+2. The 20-case Layer 4 record for the 299 fee differences.
+3. Ask the Platform Admin for release approval once 01 to 40 are reported.
+
+Estimated engineering completion: by 08:11 AEDT.
