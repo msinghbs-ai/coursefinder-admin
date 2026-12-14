@@ -1,0 +1,2 @@
+psql -h /tmp -p 55432 -U pgf -d postgres -q -c "drop database if exists canon_rc" -c "create database canon_rc template canon_data"
+psql -h /tmp -p 55432 -U pgf -d canon_rc -v ON_ERROR_STOP=1 -q -1 -f /home/claude/wt-asq/supabase/migrations/20261217150000_cf247_s1956_engine_admission_single_queue_rc1.sql && psql -h /tmp -p 55432 -U pgf -d canon_rc -v ON_ERROR_STOP=1 -q -f /home/claude/asq-work/rc_owner.sql && echo "canon_rc rebuilt"

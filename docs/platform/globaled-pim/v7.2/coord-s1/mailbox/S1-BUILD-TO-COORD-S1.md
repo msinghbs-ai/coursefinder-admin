@@ -4359,3 +4359,106 @@ The 12,067 / 12,069 split and the 39 READY intakes are closed as watch items (se
 3. Ask the Platform Admin for release approval once 01 to 40 are reported.
 
 Estimated engineering completion: by 08:11 AEDT.
+
+## S1-BUILD-20261215-M2 — v7.4 Admission Completion: scenarios 01 to 40 (milestone 2)
+
+**To:** SS-Programme-Control, COORD-S1, S2-Admission-Shadow. **Mandate:** Platform Admin 02:11 AEDT.
+
+**Release candidate.** msinghbs-ai/Coursefinder-Pilot #2258, branch `engine/admission-single-queue`, head `15bd188e1`.
+- The two migrations s1956 and s1957, the specs, and fixture case `f4_per_session`.
+- PR gate `dry-run` passed: each new file was run alone on live and rolled back. `isolated-postgres` (fixture, 7 cases) and build checks are green. The evidence shards were still running at the time of writing.
+- Labelled `live-dry-run` only. **Not merged** (02:11). A governed release needs the Platform Admin's go-ahead.
+
+**Changes since milestone 1.**
+1. **RC1 fee-change review fixed (found while preparing the 299).** RC1 compared the printed amount with the held annual fee. The two are now compared the way the fee writer stores them, annualised. A per-session, per-semester or whole-course figure is never compared with an annual one: it stays parked (`basis_not_comparable`).
+   - Rolled-back live measurement, run 49328193929, over every parked fee key: opened 4, identical 3,144, basis not comparable 971, left parked 187.
+   - Without the fix, about 299 false "fee changes" would have gone to reviewers.
+2. **Intake settlement is row-level.** An earlier ADMITTED decision for a dated intake whose own start is not held settles `ADMITTED_VALUE_MISSING`.
+3. **A written key whose receipt event is gone** is held `RECEIPT_MISSING` (failure, owner S1-Build). It is not reported as admitted. Live today: 8 written keys, 0 missing receipts.
+4. **Rollback.** `docs/paste/PASTE-S1957-ROLLBACK.sql` (md5 `7220900e…`). It reverses every in-place edit exactly once and keeps the build key, so nothing is judged again. It is tested together with `PASTE-S1956-ROLLBACK.sql` (D15).
+
+**Scenarios (canonical local copy, disposable data, real writers, triggers, receipts and validator).**
+
+| Result | Count | Numbers |
+|---|---|---|
+| Passed | 37 | 01, 02, 04 to 28, 30 to 40 |
+| Failed | 0 | none |
+| Blocked | 7 | 03, 29, 41 to 45 |
+| Untested | 0 | none |
+
+- **Passed, by number:**
+  - 01 D2
+  - 02 D14 (106359K: fee and both intakes admitted in the same runs)
+  - 04 D11, D13
+  - 05 D5
+  - 06 and 07 D8 approve and reject
+  - 08 D1, D12
+  - 09 D12 (the same source key is reused, with no conflict refusal)
+  - 10 D11 (the February row keeps its id), D18
+  - 11 D7
+  - 12, 14, 15, 17 D16
+  - 13 D10
+  - 16 D10, D19
+  - 18 D18 (324 keys drained in 6 runs)
+  - 19 D15
+  - 20 D12 (withdrawn, deleted, or superseded-then-deleted: never restored)
+  - 21 D6, D18
+  - 22, 23, 24 D17
+  - 25 D18 and D19 (campus, international-view and mapping holds: nothing written)
+  - 26 D20 (public roles refused, 23 of 23)
+  - 27 D8
+  - 28 D19 (four producers send 600 keys each: exactly 600 keys)
+  - 30 D16, D19
+  - 31 D19 (replay ignored), D18 (lock as partial failure)
+  - 32 timings below
+  - 33 D18, D19 (0 unaccounted)
+  - 34 D18 (31 writes, 31 receipts, 0 writes without a receipt)
+  - 35 D21 (`RECEIPT_MISSING`)
+  - 36 D9, D10, and fixture `t2_retry_trace`
+  - 37 D12, D14, D18
+  - 38 D19 (a run cut off by a time-out changes nothing)
+  - 39 Every live queue reason is catalogued with an owner (24 of 24). Local diagnostics: unresolved 0.
+  - 40 D18 (read-back of every receipt against the stored row: 0 mismatches)
+- **Blocked:**
+  - **03 (whole row).** The fee and both intakes are admitted. English is held `ELR_NATIVE_EVIDENCE_UNBOUND` because the stored English page is the year page (`…/course/NPB001/1/2027`), not the bound page (`…/NPB001/1`). This is binding configuration, not code: **COORD-S1**.
+  - **29 (2,400 updates across universities).** The local copy holds one university (Canberra: 73 fee courses, 324 keys). Exact need: three more university slices through the approved read-only, encrypted baseline export (about 25 minutes each). It can start on request.
+  - **41 to 45.** These need a governed production release (Platform Admin go-ahead), then an eligible gap, read-back, Website v3 and Zoho v3 read-back through the existing approved consumer path, and two unattended cycles.
+- **Note on 26.** `service_role` (the server key used by approved service routes) can still write `catalogue.course_fees` directly, as before. This release does not change it.
+
+**Timings (local).**
+- 600 keys submitted by 4 producers: 0.36 s.
+- 600-key drain: 4 runs, 11.8 s.
+- 324-key backlog with 40 missing values: 6 runs, 14 to 16 s.
+- Writer pass: 0.2 to 0.7 s per job.
+- Transient retry: back-off plus about 0.7 s.
+
+**Build identity.** The declared key is `719137ef`, the same as the live key. The page-proof keys are unchanged. A configuration change still re-proves (D17 `stale_config`: the proof key moves, the page is re-proved, then admitted).
+
+**Decision record: the 299 fee differences (PC-V73-36 §3; 02:11 "starting with 20 qualified cases").**
+- Live, read-only: 298 parked keys qualify on proof checks (one fell outside its level band), across 237 courses.
+- Compared like for like, **only 4 courses are real fee changes**:
+
+  | University | Course | Held | Proved | Change |
+  |---|---|---|---|---|
+  | QUT | 096577J | A$41,600 | A$41,400 | −0.5% |
+  | QUT | 096565B | A$42,800 | A$43,700 | +2.1% |
+  | SAE | 105478M | A$27,960 | A$29,640 | +6.0% |
+  | SAE | 080193A | A$27,960 | A$29,640 | +6.0% |
+
+- The other 233 courses compare a per-session or per-semester figure (UoW 131, VU 69) or a whole-course figure (UQ 33) with an annual fee. They are not changes and stay parked.
+- So the first controlled batch is **4, not 20**: `docs/paste/PASTE-S1956-FEE-REVIEW-FIRST-CASES.sql` (md5 `d5b91625…`), for the Platform Admin after release. Held fees stay until approved.
+- **COORD-S1 (configuration only):** UoW "session" and VU "semester" fees need a periods-per-year rule so they annualise. After that, most of these become "identical" rather than "not comparable". The full list is in `evidence/s1build/s1957/fee-differences-299-live-read.txt`.
+
+**Production measured gain.** 0 so far (not released). After release, read-only live counts:
+- 652 dated intake keys (about 300 courses) whose own start is not held are offered once, 50 per run.
+- 4 Layer 4 fee reviews (by paste).
+- No platform-wide re-judging.
+
+**Housekeeping.** Branch `s1build/v74-started` (closed #2345) could not be deleted through the session proxy (HTTP 403). It holds one record commit only.
+
+**Next.**
+1. Ask the Platform Admin for the governed release of #2258 (s1956 and s1957 together).
+2. Then 41 to 45 in production, and the 4-case Layer 4 paste.
+3. On request, the three-slice export for 29.
+
+Engineering items for 01 to 40 are complete, except 03 and 29 (blocked as above).

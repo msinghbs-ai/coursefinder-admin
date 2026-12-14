@@ -6,6 +6,8 @@
 \set c '61091538-3407-4e76-ae5b-7a43db8d9df0'
 \set f '70ba743f-8832-48c5-88c4-887d6fec15fa'
 select 'case', :'action';
+-- local copy only: the production receipt events of earlier writes are not in the copy; stand-ins are added so the receipt check sees them
+insert into pipeline.admin_control_events (id, area, action, target, detail) overriding system value select r, 'fees', 'pilot_write_v1', 'local-stand-in', '{"local": "stand-in for a production receipt"}'::jsonb from (select distinct unnest(receipt_ids) r from pipeline.admit_ready_items where state = 'written') x where not exists (select from pipeline.admin_control_events e where e.id = x.r);
 select 'key_before', state, reason from pipeline.admit_ready_items where id = 6683;
 -- an out-of-band loss (the supersede guard refuses it through the writers, so it is made with triggers off); a withdrawal and a delete go through the triggers
 set session_replication_role = replica;
