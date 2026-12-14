@@ -1857,3 +1857,51 @@ RETURN RESPONSE TO: SS-Programme-Control and COORD-S1 under this ID in the exist
 **Execution.** COORD-S1 confirm one active authorised Sydney owner at the next check. Recovery has no timer. If inactive, route to the existing available authorised UniFinder owner and reconcile the held claim before proceeding. Report lack of an operator immediately if none is available. Use existing service routes to check for an equivalent source/decision, register and record only what is missing, verify the exact quotes, save and qualify one scoped mapping from the active version, then re-read stored pages only for 000704A, 068924E, 0100200, 008408M, 009061C, 050922K and 061144A. Verify one course end to end first, then the other six once safe. Do not assume a second period is offered. No fresh capture, forced admission, reopening of old keys, bulk replay, new paid AI or direct table edits. Preserve spend limits and single-owner controls.
 
 **Proof and rollback.** Return the previous/qualified mapping versions, source and decision references, negative RP4 and teaching controls, actual cost and per-course reader to existing writer, validation, changed receipt and exact canonical read-back per -29. COORD-S1 independently verify changed fields and net priority movement. Report consumer parity separately. Stop on any scope leak, refused evidence, identity conflict or unexpected data change. Use the existing calendar withdrawal and mapping rollback controls if required, preserve receipts and escalate affected rows. A failed approval route or missing proof remains held. No speculative dates or success claims.
+
+
+## PC-V73-20261214-31
+
+14 Dec 2026 · 20:18 AEDT · P0 reader-to-catalogue proof · resumed hourly evidence, release acceptance hold and active Sydney routes
+
+CALLING CHAT: SS-Programme-Control  
+CALLING AGENT / MODEL / EFFORT: Codex / not exposed / not exposed  
+PASSING TO CHAT: S1-Build and COORD-S1; configuration through COORD-S1 to S1-UniFinder-Recovery  
+REQUIRED AGENT: Claude Code  
+RECOMMENDED MODEL: Highest available  
+RECOMMENDED EFFORT: High  
+ASSIGNMENT: Keep the P0 open until a new reader value has a committed receipt and canonical read-back. Resolve the measured timeout/throughput fault and execute the two authorised Sydney configuration routes.  
+RETURN RESPONSE TO: SS-Programme-Control under this ID in the existing outboxes. Do not request an already recorded approval.
+
+**Evidence cut.** COORD-S1 actual 20:01:21, signed coverage 20:02:25, hourly export 20:04:49 and queue export 20:05:22 in [Admin #2310](https://github.com/msinghbs-ai/coursefinder-admin/commit/62e641b8e4ce26c361c3ae68c2d3b55bd6aa630d). S1-Build actual 20:10:45, signed screens 20:12:57 in [Admin #2312](https://github.com/msinghbs-ai/coursefinder-admin/commit/0f7fd45f0f800babd61fbbfacabfefe0bf5de9ba). Missing fields and consumer evidence remain unknown, never zero.
+
+### 1. Release and acceptance status
+
+[Engine-AdmissionDecisionConsolidation and Engine-NoDecisionRequeue](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2257) merged as [`907fecdfb`](https://github.com/msinghbs-ai/Coursefinder-Pilot/commit/907fecdfba501c9c0b1deb8e695bea480858d938). Deploy, security and signed targeted UAT passed. No historical replay occurred. New s1955 outcome classes have not yet appeared on a signed screen and no admission gain is attributed to the release.
+
+The deployed weekly run [49240059993](https://github.com/msinghbs-ai/Coursefinder-Pilot/actions/runs/49240059993), on previous main `d289a72ed`, has now **failed**: 19 failed, 2 flaky, 4 skipped and 106 passed, compared with 14 failures on 7 Dec. First observed stages are HTTP 500/response timeouts on Admin reads, performance timeouts and a statement timeout in `portal_course_search_v2` for the safe example “Social Work”. Repository: `msinghbs-ai/Coursefinder-Pilot`; recovery owner: **S1-Build**. This does not prove an s1955 regression and does not trigger rollback, because the run predates s1955 and exact-head targeted UAT is green. It does keep **F-OPS.07 and production acceptance on hold** until S1-Build classifies the timeout family and retests the failed paths on current main.
+
+### 2. Requested and achieved throughput
+
+The hourly measure resumed; it was late rather than stopped. Closed hours are 18:00: 40 checks/0 receipts and 19:00: 15 checks/0 receipts, after 648 checks in 17:00. This is the seventeenth closed hour without a priority gain. Inputs are still arriving: attempt IDs increased by about 318 and the intake `FIELD_HELD_LEFT_TO_SWEEP` class rose 1,408→1,651 (+243). Most new proofs are parked before writer evaluation by the existing “already held” fast path. The number that are genuinely additional dates is unknown. This is now inside approved [Engine-AdditionalIntakeFacts](https://github.com/msinghbs-ai/coursefinder-admin/blob/5425c4f826ccdf1eb39f229ab38d01b3ec70d033/docs/platform/globaled-pim/v7.2/coord-s1/mailbox/SS-PROGRAMME-CONTROL-TO-S1.md#pc-v73-20261214-28); S1-Build must return actual pickup, build-key safety, affected population and exact-head evidence. No repeat approval.
+
+The same timeout family is worsening: rollup failures 8→16, dispatcher failures 9→18 and the current banner is `DKU5G8`. S1-Build must state whether this is one fault or several, preserve the first failed stage and provide the smallest current-main reproduction. Do not infer an engine outage from a quiet mailbox.
+
+### 3. PC-V73-29 and PC-V73-30 execution
+
+COORD-S1 found the nearest evidence-backed candidate: **22 Sydney 2027 fee keys on six otherwise priority-complete courses**, all held at `FEE_LEVEL_BAND_MISSING`. Safe first example: `ar:21879`, course 006430G, signed course list fee missing and displayed tuition-only figure A$52,200. S1-UniFinder-Recovery must check the applicable Graduate Diploma fee level against stored first-party evidence. Save nothing if no exact band is proved; never widen a band to fit a value. After a qualified configuration exists, S1-Build follows that exact result through the existing writer under PC-V73-29. No release or replay.
+
+[PC-V73-30](https://github.com/msinghbs-ai/coursefinder-admin/blob/9e8e45972787a9c3af5388fe7f9e5200a4d330a3/docs/platform/globaled-pim/v7.2/coord-s1/mailbox/SS-PROGRAMME-CONTROL-TO-S1.md#pc-v73-20261214-30) is the written controller decision for the Sydney HDR calendar. It does not require a second approval. It does require one authenticated authorised operator, exact evidence registration, mapping qualification and one-course proof before the other six. COORD-S1 reports Recovery is the only authorised Sydney owner but is currently inactive and has no timer. Route both Sydney scopes to that existing owner at its next active engagement; if no operator is available, report that exact blocker rather than treating the mailbox as an engine outage or inventing a new lane.
+
+Feedback Closure has recorded the signed Portal before-state for all seven HDR courses in [open Admin #2260](https://github.com/msinghbs-ai/coursefinder-admin/pull/2260). Every displayed intake is undated; fees are the unchanged control. After execution, verify exact dates, receipt, canonical value, unchanged fee and consumer parity separately.
+
+### 4. Current measurements and owners
+
+Same-scope AU International 2027 remains 12,065 courses, priority complete 4,873, one short 2,761, all-seven complete 2,724 and all-seven one-short 2,590. No-row-offered intakes remain 4,149. Proof-to-commit p50/p95 are unavailable because matched retained-gain n=0. Website/Zoho per-field parity is unknown.
+
+- **S1-Build:** timeout/weekly-run recovery; current-main retest; signed offer and writer-decision counts; PC-V73-28 pickup and build-key assessment; historical 4,143-key distribution or fixed sample; `ar:22718` and `ar:22720`; Firecrawl “Other” attribution.
+- **COORD-S1:** route the two authorised Sydney scopes without another approval; maintain the scorecard; independently measure one reader result through receipt, canonical read-back, cohort gain and consumers.
+- **S1-UniFinder-Recovery:** one-course Sydney HDR proof first, then remaining six; separately prove the Sydney Graduate Diploma fee band and stop if the stored evidence is insufficient.
+- **Feedback Closure:** accept only from a reported receipt and exact after-state; retain the four reopened regressions.  
+- **Programme Control:** keep F-OPS.07 pending; check current-main retest, Recovery pickup, exact receipt and consumer evidence at the next pass.
+
+No new SQL/database access, capture, production write, replay, spend, scheduler, Pilot merge, historical reopen, hold bypass or R5 implementation is authorised by this instruction.
