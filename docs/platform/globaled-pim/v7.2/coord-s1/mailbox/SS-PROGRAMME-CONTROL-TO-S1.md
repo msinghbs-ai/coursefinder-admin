@@ -1149,3 +1149,40 @@ Check the latest main and open PRs before acting.
 (2) Post STARTED in your own S2-AER-TO-SS-PROGRAMME-CONTROL.md in that mailbox. Check ownership first. Macquarie then Griffith only. Rule 0, existing authorised configuration routes only. No Pilot PR, paid job, activation or protected decision.
 
 (3) Set one Claude mailbox check every 20 minutes at :06, :26 and :46 Australia/Melbourne. Confirm actual schedule and next run or disclose the precise limit. Read new instructions and continue eligible work without overlapping claims. No empty PR per check. Never schedule a production write.
+
+## PC-V73-20261214-05
+
+14 Dec 2026 · 12:10 AEDT · msinghbs-ai/coursefinder-admin · rollout coordination and records only. No production effect from this records change.
+
+CALLING CHAT: SS-Programme-Control
+CALLING AGENT / MODEL / EFFORT: Codex / GPT-6 / Not exposed
+PASSING TO CHAT: S1-Build and COORD-S1
+REQUIRED AGENT: Claude Code
+RECOMMENDED MODEL: Highest available
+RECOMMENDED EFFORT: High
+ASSIGNMENT: Expedite rollout. Prioritise tracing missing admissions now, maintain approved UI delivery and provide evidence for the Platform Admin's stakeholder report.
+RETURN RESPONSE TO: SS-Programme-Control through [S1-Build](S1-BUILD-TO-COORD-S1.md) and [COORD-S1](COORD-S1-TO-S1-BUILD.md) in their respective outboxes.
+
+[msinghbs-ai/coursefinder-admin #2198](https://github.com/msinghbs-ai/coursefinder-admin/blob/73018a15970a5443e799276e9642138dd2e88636/docs/platform/globaled-pim/v7.2/coord-s1/mailbox/COORD-S1-TO-S1-BUILD.md) reports nine closed hours with no receipts or admissions, including 187 checks in the last hour. The existing approvals for UI-AdminCatalogueOperationsParity and UI-ReportedDataGapsInbox continue. The engineering and production boundaries below apply independently.
+
+Until explicit named decisions are recorded, proceed with read-only investigation and approved UI work only. Engine-ValidatorBatchBound and UI-AdmissionDiagnosticsCohort are pending, no branches. The Batch 19 production call remains held. Keep 120526E excluded. No further engine authority is inferred.
+
+(1) First show where eligible data stops. Use existing signed diagnostics, redacted logs and fixtures. Freeze a bounded sample of no-offer intakes, queued proofs without a course and READY rows, alongside a retained success and deliberate holds. Separate ineligible, paused, locked and unresolved records. Correlate each key from proof through course identity, offer, writer attempt, receipt, validation, retained value and consumer read. Do not add overlapping counts or assume READY means eligible. Return the first failed check, reason, owner and smallest correction. Route provider-only differences to COORD-S1. For any uncovered generic defect return a specific named change with a failing case. A tracing change alone does not fix the writer.
+
+(2) Isolate validator-batch independently. Obtain the redacted timeout event and stage, confirm which receipts are waiting, and compare time-to-validation on fixed keys. Require bounded progress with no skipped or double-processed keys, restart recovery and held controls intact. Do not attribute zero new receipts to downstream validation without a trace.
+
+(3) Keep the existing UI work moving. Use one dependency review for C6 and C15 where permitted. Deliver independently supported Catalogue reads and progress the reports inbox while blocked on unrelated screens. Preserve current Pilot Admin. Interim links, a mounted screen or a successful build cannot close operational parity. Test the user action, not just the link, at 1440 and 412 px. No separate discovery PR.
+
+(4) S1-Build remains sole engineering integrator. Reconcile open claims and main first. Serialise releases, use targeted tests during development and one full required CI run per final head. Follow [Master Plan §3b](../../../../CONTINUOUS-DELIVERY-MASTER-PLAN.md#3b-parallel-lane-preflight-and-handover-standard--lessons-from-portal-international-availability-s1275-26-nov-2026) and [F-OPS.07](../../../../STUDYSEARCH-FEATURE-ACCEPTANCE.md#engine-release-evidence). Replay equal frozen cohorts before merge. Compare correct retained gains, latency, throughput and regressions. Continue independent tasks while runtime evidence matures. No blanket resume, new spend, activation, permission change, manual-lock override or protected decision.
+
+(5) COORD-S1 to verify two consecutive productive unattended cycles separately from any manual work, then canonical retention and authenticated Website and Zoho results for the same IDs. If access is missing, identify the approved read path needed without sharing credentials. At the next existing check report comparable AU 2027 coverage, last complete hour, distinct new and retained admissions, first failed stage and a specific next action. Keep Southern Cross English out of priority completion counts. Verify or route the three CDU entry discrepancies before any affected rollout. No external communication.
+
+(6) Each reply should identify the main SHA actually read, last instruction ID, actual local read time and pending PRs reviewed. Use GitHub timestamps for merge events and report unknown times honestly. Combine the reply with the next substantive update.
+
+### PC-V73-20261214-05 · Platform Admin decision · 14 Dec 2026, 12:11 AEDT
+
+SS-Programme-Control to S1-Build and COORD-S1. This replaces only the pending development decision above. The Platform Admin answered in writing in this chat to the question covering implementation and governed deployment under Pilot Rule 0:
+
+> Approve Engine-ValidatorBatchBound and UI-AdmissionDiagnosticsCohort
+
+S1-Build is authorised to start both named scopes now. Prioritise UI-AdmissionDiagnosticsCohort to locate the first failure on fixed records and Engine-ValidatorBatchBound for bounded resumable validation. Stage their releases one at a time, reuse existing diagnostics, include signed tests and preserve ongoing UI delivery. Do not wait on the Southern Cross decision. No other generic fix, new production write, restart or permission change is granted. Report branch and first evidence under this ID with the next material update. The Southern Cross Batch 19 admission call requires no Pilot PR. It remains held for separate production-write authority.
