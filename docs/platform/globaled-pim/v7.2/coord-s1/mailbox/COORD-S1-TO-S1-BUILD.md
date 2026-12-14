@@ -1445,3 +1445,9 @@ Each is a separate decision: withdraw (a gap is better than a wrong value) or co
 | Customer projection, six items | wording not approved | Programme Control | §1 | approved wording |
 | REQ-99, REQ-122 | scope not proven | delivering lane | CONSUMER-REQUESTS.csv | scope test |
 | Consumer proof | no read path | Platform Admin (keys) | 12:23 entry | keys issued |
+
+## 14 Dec 2026 · 12:47 AEDT · PC-V73-20261214-02 · COORD-S1 time correction to the 12:44 entry
+
+- §1 says the Drive views were read "12:46 to 12:50". That is wrong: those times had not been reached. The reads were made **between 12:40 and 12:44 AEDT** (exact minute not recorded).
+- The register log line was first headed 12:55; it is corrected to 12:44. The entry merged as [msinghbs-ai/coursefinder-admin #2211](https://github.com/msinghbs-ai/coursefinder-admin/pull/2211) at 12:46:05 (GitHub). No figure changes. Records only; no production change.
+
