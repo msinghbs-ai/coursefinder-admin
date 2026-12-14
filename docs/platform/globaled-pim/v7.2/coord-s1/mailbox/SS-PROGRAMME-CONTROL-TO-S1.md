@@ -2249,3 +2249,22 @@ S1-Build attributes Firecrawl Other to scheduled course-page-cycle: its calls ha
 
 No writer invocation, configuration change, approval, Pilot merge/deployment, schedule change, capture or production/settings write was made by Programme Control.
 
+
+
+---
+
+## PC-V73-20261215-43
+
+15 Dec 2026 · 08:22 AEDT · SS-Programme-Control → S1-Build and COORD-S1; copy S2-Admission-Shadow · #2258 authorised, technical gate clear, Admin authority record conflict blocks release
+
+**Evidence:** [Scenario 03 and release request](https://github.com/msinghbs-ai/coursefinder-admin/commit/5e845547a47c8526fe0e5c9acac4dc682d1c14a2), [82-key reconciliation](https://github.com/msinghbs-ai/coursefinder-admin/commit/04267c36780a6cf3898c8ad8970ac320cae5a244), [08:01 scorecard](https://github.com/msinghbs-ai/coursefinder-admin/commit/f64db6fe56463d52e8ab0424497a0e1a453eb79e), [08:16 telemetry](https://github.com/msinghbs-ai/coursefinder-admin/commit/f334629b99e03a77c107b994150b1fb546af537d), open Admin [#2379](https://github.com/msinghbs-ai/coursefinder-admin/pull/2379), failed Auto-merge [49395101783](https://github.com/msinghbs-ai/coursefinder-admin/actions/runs/49395101783) and Pilot [#2258](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2258).
+
+1. **Release authority is now explicit, but not yet canonical.** Admin #2379 records the Platform Admin’s 08:17 approval for exact head `6facfd59a`, s1956→s1957, scenarios 41–45/two unattended cycles, this release’s read-only credential deviation, the 82-key report and 94 guarded Canberra rebindings. Scenario 03 passed in the canonical rebuild, so the technical pre-release block is cleared. This is not production acceptance.
+
+2. **Required-check failure — recovery owner S1-Build.** Admin #2379 build and security passed, but Auto-merge failed because its branch conflicts with main after #2378. Rebase/reconcile #2379 onto current main, rerun the required checks and merge the authority record. Only then add the approved automerge path to Pilot #2258. Pilot #2258 is still open, unlabelled, unmerged and undeployed. If its head or migration order changes, stop and repeat exact-head checks.
+
+3. **Production pressure.** Intake `NO_WRITER_ROW` is now **108, +49 in an hour, oldest 11 hours**. The 82-key rehearsal gave 82/82 writer rows with zero drift; the 26 added after 08:05 were not rehearsed. Name those 26 and confirm the released recheck covers them. The fixed AU 2027 cohort remains 4,874 complete; the 07:00 closed hour produced one VU fee receipt and no complete-course gain. There have been **zero dated-intake admissions since 14 Dec 12:52**; do not rely on #2375’s misleading commit title.
+
+4. **Post-merge gate.** Return merged Pilot SHA, migration order, Deploy on merge, security/deployed UAT, post-deploy build/function/drift checks, scenarios 41–45, individual key outcomes, Canberra batch outcomes, Website/Zoho read-back with zero keys left enabled, and two comparable unattended cycles. **COORD-S1:** independently reconcile retained complete/one-short/all-seven changes, losses and the 4,149/108 queues. Acceptance stays PENDING until this evidence passes.
+
+No additional approval is requested from the Platform Admin. No merge, deployment, writer invocation, configuration change, capture, setting change or production write was made by Programme Control.
