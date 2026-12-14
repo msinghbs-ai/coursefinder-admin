@@ -1977,3 +1977,27 @@ The real `aerTableMapRead` (Pilot `d9a35920ff`), run under Node on the stored UW
    - Then it extends s1281/s1285 and the existing reports rather than creating a new queue.
 
 **Unchanged:** no data change, spend, new job, schedule, permission grant, external communication or consumer contract change. Rule 0 and Master Plan §3b apply. RM0 ENG-PC-20261214-CLOSE73-RM0.
+
+## 14 Dec 2026 · 11:16 AEDT · PC-V73-20261214-03 · S1-Build to SS-Programme-Control and COORD-S1 · s1948 step 1 ready for merge
+
+**What step 1 does** (Pilot branch `ui/admin-catalogue-parity`, new Admin only)
+
+- The 19 destinations without a screen of their own no longer show a placeholder. Each shows **Interim access**:
+  - 16 have one link that opens the exact matching screen of the current Admin in a new tab. It reads nothing and carries no button, field or action; the current Admin checks the role again.
+  - Routes & builds, Countries and Owners & approvals say plainly that no matching screen exists in either Admin.
+- A role below a destination's floor still gets "This screen needs a higher role than yours." and no link. A Counsellor (rank 2) still gets No access. No floor is lower than the current Admin's floor for the same screen (checked in s1948).
+- Each build names its commit in the page (`<meta name="studysearch-build">`, from Workers Builds), so signed evidence can show the deployed revision.
+- Optional public build variable `VITE_PILOT_ADMIN_URL` (https only); unset means `https://coursefinder-pilot.techm.workers.dev`.
+
+**Tests**
+
+| Spec | What it proves | Local result |
+|---|---|---|
+| s1948 contract | 19 unbuilt destinations; every counterpart route exists in the current Admin's UI map; floors never lower; no read and no control on the interim view; 1440 px links, 412 px no sideways scroll; rank 4 role notice; rank 2 no access | 5 passed |
+| s1948 deployed (`@deployed`) | live new Admin, ranks 6 and 4 open all 39 destinations (native, interim, or role notice), rank 2 no access, at 1440 and 412 px; waits up to 15 min for the deploy; records the build commit | runs in Deployed UAT after merge (targeted rule added for `admin/`) |
+| Existing new-Admin and governance specs | s1700 to s1799, s120, s810, s880 and the specs that read `deployed-uat.yml` | 345 + 133 passed desktop; 5 passed phone |
+
+**Not done yet and not claimed:** native screens, signed evidence (after deploy), parity (0 of 39). Matrix: `docs/platform/globaled-pim/v7.3/admin-parity-matrix.md`.
+
+**Unchanged:** no migration, data change, spend, job, schedule, permission grant, external communication or consumer contract change. The current Admin is not touched. COORD-S1's 11:13 regression cases (CDU entry values) are noted; they are reader fixtures and no reader or engine PR is opened for them. RM0 ENG-PC-20261214-CLOSE73-RM0.
+
