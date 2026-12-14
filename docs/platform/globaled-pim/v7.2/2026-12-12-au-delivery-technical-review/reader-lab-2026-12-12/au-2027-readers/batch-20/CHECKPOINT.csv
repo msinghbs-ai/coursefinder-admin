@@ -1,0 +1,9 @@
+status,provider,field,job_id,result,next_action
+ready,Adelaide University,English,b8f23ccd-35a6-4094-a9ac-4f439b09c142,"30 distinct ROW_SUPERSEDES; 2 FIELD_ALREADY_FILLED controls; zero Batch 16 overlap","Authorised integration lane rechecks pins and invokes the one bounded route"
+held,The University of Newcastle,Fees,multiple qualified-v51 jobs,"Target year and fee basis unproved","Wait for active mapping/current official 2027 fee basis; do not infer"
+held,University of Technology Sydney,English,f2167a26-3732-412e-a264-573ae2812d72,"IELTS_BANDS_DIFFER plus audience/course-binding refusals","Provider-specific evidence/mapping review"
+held,Edith Cowan University,English,659d6062-0cba-468c-8cd7-7e36515c9b71,"Fresh results used draft mapping v3","Wait for authorised mapping qualification/activation"
+tried,The University of Sydney,Fees and intakes,89132e70-a40b-468a-86a6-1016d530c730,"Filled or official course binding missing","Move to a distinct provider-field pair"
+tried,UNSW Sydney,Intakes,"8b4398ff-8614-42dc-8fd2-2828ca607c45;677e93c6-5956-48a2-8677-c5585674ff9e","Filled or official course binding missing","Move to a distinct provider-field pair"
+tried,"Western Sydney; Griffith; Alphacrucis; Canberra; Bond",multiple,multiple,"Filled or proof gates refused all outputs","Move to distinct explicit deadlines/AER/scholarships/course links"
+next,AU university and university-college cohort,"Explicit deadlines; AER; scholarships; course links",,"Distinct unreviewed pairs only","Resume after the latest completed fields-reader watermark"
