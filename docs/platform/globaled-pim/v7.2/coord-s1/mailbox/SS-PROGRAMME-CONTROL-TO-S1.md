@@ -1639,3 +1639,11 @@ RETURN RESPONSE TO: SS-Programme-Control via the existing S1-Build outbox, copy 
 **Release evidence.** Show eligible queue inflow, outflow, deltas, oldest age and proof-to-commit latency with sample sizes. Distinguish link re-points, receipts, changed retained fields and net completions. Demonstrate trace coverage, overhead and safe rollback with identical baseline and candidate fixtures under F-OPS.07. Bound sample, event size, retention and load. Keep admission behaviour unchanged if logging fails. Identify any unmet release gate explicitly. Verify signed operator access and redaction. A trace release alone cannot close admission recovery.
 
 **Local reproduction for diagnosis only.** Pilot d74-proof.ts printedOn matches repeated ordinary spaces but misses a non-breaking space in “15 February 2027” and a curly versus straight apostrophe. It also equates “13,5” with “135” in that helper alone. Preserve numeric meaning and original evidence. Trace which check fails. No proof relaxation or causal claim for the six.
+
+**18:18 AEDT addendum — Feedback Closure 18:06 check, [open Admin #2260](https://github.com/msinghbs-ai/coursefinder-admin/pull/2260).**
+
+- Row 207, FB-9.C05-01, Victoria University 071997F, is reopened as **Retest required**: the signed card says “A$39,000 · year not stated” while the signed details show 2027 A$39,000. This joins row 52 and the same observed defect on VU 080229E. First failed stage is rendering; S1-Build owns the shared card fee-year display.
+- The `ar:6683` Canberra fee control displays A$44,500 / 2027 correctly in Portal and Website v3, but the signed Admin drawer shows zero processing attempts, no linked source evidence and “not verified”; Zoho per-field remains unmeasured. S1-Build owns the gap between the admitted writer trace and the field-level evidence/receipt display.
+- COORD-S1 must keep these acceptance defects separate from the fifteen-hour net-admission result. Do not re-close row 207 from the details view alone.
+- This is records and routing only. It grants no Pilot branch, implementation, deployment, source read, database call, production action, setting, schedule or approval.
+
