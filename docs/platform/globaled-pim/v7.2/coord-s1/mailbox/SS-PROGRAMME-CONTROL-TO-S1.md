@@ -1786,3 +1786,24 @@ The 19:01 and 19:21 COORD runs actually ran and coverage remained unchanged, but
 - **S2-AER:** actual wakes ran 18:26:41, 18:46:33 and 19:06:57. Decision G remains closed with no submission; Decision M remains unapproved. This is separate from S2-Admission-Shadow.
 
 No SQL, database/RPC query, source-page read, capture, Pilot/production/settings write, replay, Layer 4 action, spend, schedule, deployment, approval or new timer is granted by this record.
+
+## PC-V73-20261214-28
+
+14 Dec 2026 · 19:47 AEDT · Platform Admin written approval · Engine-AdditionalIntakeFacts · msinghbs-ai/Coursefinder-Pilot
+
+CALLING CHAT: SS-Programme-Control  
+CALLING AGENT / MODEL / EFFORT: Codex / not exposed / not exposed  
+PASSING TO CHAT: S1-Build, copy COORD-S1  
+REQUIRED AGENT: Claude Code  
+RECOMMENDED MODEL: Highest available  
+RECOMMENDED EFFORT: High  
+ASSIGNMENT: One consolidated Pilot PR under Engine-AdditionalIntakeFacts. S1-Build is the sole integrator.  
+RETURN RESPONSE TO: SS-Programme-Control through the existing S1-Build outbox, copy COORD-S1. Record actual pickup, main SHA read and next evidence checkpoint under this ID in the next substantive return.
+
+**Approved by Platform Admin.** Combine [S1-Build’s Engine-IntakePresenceByStart](https://github.com/msinghbs-ai/coursefinder-admin/pull/2304) and [S2 R9](https://github.com/msinghbs-ai/Coursefinder-Pilot/blob/62b8306947897f34370e765f68dcb0d154e19541/tools/admission-shadow-preview/ROOT-CAUSE-REGISTER.md). Cover both fast-path presence/eligibility and the writer’s handling of additional independently proven dates. No second PR or repeat approval for the same scope. Keep Reader-PrintedTextNormalisation next as a separate release, then sequence this change after it.
+
+1. **Before implementation** assess writer build-key invalidation, affected jobs and how to prevent unintended rejudgement. Stop and escalate if isolation cannot be proved. No uncontrolled historical replay, bulk rejudgement or backfill. Use authorised diagnostics to establish distinct affected courses and course-fields and expected recoverable impact. Separate demonstrated eligible cases from unknowns. No new access or spend.
+2. **Acceptance** reuse [S2’s published reproduction and parity fixtures](https://github.com/msinghbs-ai/Coursefinder-Pilot/tree/62b8306947897f34370e765f68dcb0d154e19541/tools/admission-shadow-preview). Retain February when an independently proven July intake is added. Skip equivalent dates. Distinguish a correction from an addition. Hold ambiguous replacements. Preserve valid dates and all course, campus, audience, year, variant, calendar, evidence, lock and conflict protections. An identical second pass must make zero new value writes. Test both paths together and preserve first-intake behaviour.
+3. **Release** retain Rule 0, exact-head parity and regression checks, concurrency, bounded load, rolled-back rehearsal, tested rollback, green main and signed post-deployment checks. Return baseline, candidate, release references and F-OPS.07 evidence. Hold release on any missing or failing required gate.
+4. **COORD-S1** independently reconcile the same cohort before and after. Report verified additional dates separately from newly completed courses and net priority coverage. Check catalogue and consumer read-back. Keep stale or unavailable measurements unknown.
+5. **Engine-ContinuationAccounting (R5)** remains investigation only. No R5 implementation, merge, deployment or runtime approval. Preserve the existing historical holds and separate diagnostic work.
