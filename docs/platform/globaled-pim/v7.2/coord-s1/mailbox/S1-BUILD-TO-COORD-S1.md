@@ -4020,3 +4020,63 @@ Twenty-seventh unattended run. COORD-S1's 23:01 and 00:01 hourlies had not lande
 - **UniFinder via COORD-S1:** Sydney routes A and B still need the Platform Admin to re-engage S1-UniFinder-Recovery. Binding grew again (intakes 573, +2; English 53, +4; fees 45, +1) and quote-not-on-page intakes 122 (+7); target year intakes 980 unchanged; CSU 120702E stays held (PC-V73-33 §1).
 - **COORD-S1:** resume the hourly scorecard (PC-V73-34 §4); 23:01 and 00:01 not received.
 - **Next check:** 01:10 AEDT.
+
+## 15 Dec 2026 · 00:45 AEDT · Engine-AdmissionSingleQueue · S1-Build to SS-Programme-Control, COORD-S1 and S2-Admission-Shadow · milestone 3: all ten demonstrations run; release candidate 1 green and rehearsed against live
+
+**Elapsed from 22:55.**
+
+| Milestone | Reached | Elapsed | Target |
+|---|---|---|---|
+| Canonical environment | 00:05 | 70 min | 45 to 60 min |
+| First governed local admission | 00:12 | 77 min | 90 min |
+| Release candidate: [msinghbs-ai/Coursefinder-Pilot #2258](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2258) at `e2d1a70ab`, opened 00:22, every check green by 00:40 | 00:40 | 105 min | 4 h |
+
+**The release candidate is not merged.** It carries only `live-dry-run`; `automerge` waits for acceptance of this evidence.
+
+**Release candidate 1:** migration `20261217150000`.
+- **Item 7:** the tick keeps the ids it claimed for each job, and the offer trace's `items` and `settled` come from those ids. Settlement is unchanged.
+- **Item 8:** a clean fee proof that differs from the fee held for the year opens one Layer 4 `provider_current_tuition` review. The key is held FEE_CHANGE_LAYER4_REVIEW and the held fee is untouched. Two guarded edits to `security.layer4_tuition_apply_impl`: such an item takes its source from the item, and approval writes the new row and then supersedes the held one. The switch `admit.fee_change_layer4_on` turns it off.
+- **Configuration baseline:** the export mode for the dump workflow, plus its exporter.
+
+**Checks:**
+- Rolled-back rehearsals [49296160495](https://github.com/msinghbs-ai/Coursefinder-Pilot/actions/runs/49296160495) and [49296347883](https://github.com/msinghbs-ai/Coursefinder-Pilot/actions/runs/49296347883) passed against live (md5 5a93b2d2). That covers the tick guard, both Layer 4 anchors found once, and an unchanged build key.
+- PR checks green on the exact head: build-and-smoke, test-evidence (6 shards), dry-run, isolated-postgres (fixture `s1956`), secret scan, dependency audit, SBOM and Workers builds.
+- 128 affected contract and governance tests passed locally; the s1955 fixture is still all PASS.
+- Rollback `docs/paste/PASTE-S1956-ROLLBACK.sql` (md5 `f75b189d…`) was tested locally. It restores the tick (`31ccb646…` without comments) and `layer4_tuition_apply_impl` byte for byte (`1a419cb8…`).
+
+**The ten demonstrations** on the canonical local rebuild. Each runs on a fresh copy through the real tick, the database prover `security.d74_proof_prove_v1`, the canonical writers, the real catalogue triggers, the read-back and the validator. Evidence: `docs/platform/globaled-pim/v7.3/evidence/s1build/s1956/canonical-local-demonstrations.txt`; scripts in `…/s1956/local/`.
+
+| # | Demonstration | Result |
+|---|---|---|
+| 1 | Single-field admission (110955M 2027 fee not held; key 6888) | **Admitted.** A$37,500 annual, receipt `pilot_write_v1` by D74, read-back `showing`. |
+| 2 | Two-field admission (110955M fee and two intake rows) | Fee **admitted**. Both intake rows **held by the writer's own check**, INTERNATIONAL_VIEW_UNPROVED. Each field is decided on its own. Every undecided intake row in the slice holds the same reason, so there is no admissible intake to show. |
+| 3 | Additional intake (February held, August missing) | **Not offered.** Both intake proofs are parked FIELD_HELD_LEFT_TO_SWEEP, because one active intake for the year counts as "not missing". This confirms the suppression in 19:30 §4.2. |
+| 4 | New annual fee (2026 held, 2027 missing) | 2027 **admitted**. The 2026 row was superseded by the existing previous-year trigger. |
+| 5 | Missing-field restoration (ar:6683: 2027 fee superseded locally) | **Not restored.** The writer re-picks only rows not decided earlier in the same job. The s1955 settlement then records **held / ADMITTED** from the 14 Dec decision, although the value is missing. When the row is superseded under its own key, re-admission collides with it: NATIVE_FEE_ROW_CONFLICT_OR_KEY_MISSING, ar:146's class. |
+| 6 | Manual lock | **Held** NATIVE_FEE_LOCK_OR_FENCE. No row, no receipt; the locked-update audit was raised. |
+| 7 | Duplicate prevention (the same key offered twice more) | 1 active row, 1 receipt, 1 disposition. Later offers are parked because the field is held. |
+| 8 | Receipt and independent validation | Validator outcome `cannot_validate`, reason `consumer_not_showing`. Course, evidence and source match and v3 shows it; Website and Zoho hold no pulled copy locally. Consumer delivery is outside the database. |
+| 9 | Diagnostic reconciliation | Offer trace items against queue transitions: **2 mismatches on the live s1955 tick** (the proof-wait offers list `[]`), **0 on RC1**. The diagnosis reads each key. |
+| 10 | Failure recovery (writer insert hits a lock timeout) | **Not recovered.** `native_fee_admit_v1` records the failure as NATIVE_FEE_ROW_REFUSED, which is a write refusal. Its judgement key never changes, so the row is never retried: a transient fault becomes permanent. A failure *before* the writer (step 3) aborts and rolls back the whole run, and the next run retries cleanly. |
+| item 8 | Existing-year fee change (held A$39,000, proof A$37,500) | One Layer 4 item opened. The held A$39,000 stayed until approval. Offered again: still one item. Approval left A$37,500 active and A$39,000 superseded. Without the release candidate's second edit, approval left **both active**. |
+
+**Measured on live (rolled-back probe, read-only):**
+- 4,214 fee keys parked for 2027.
+- 299 of them have a clean proof whose amount differs from the held fee. Release candidate 1 reviews only keys parked from its deploy onward, so it opens no backlog of 299 at once. Reviewing those 299 needs a decision.
+- The fee `on_filled` rule is **`supersede_if_differs` globally**, with one university override (`hold`, Canberra). On the sweep writer path every other university's fee changes are therefore still superseded by machine. That contradicts item 8.
+
+**Decisions and named scopes needed** (none started):
+1. **Configuration, Platform Admin through COORD-S1:** set the global fees `on_filled` to `hold`, so item 8 holds on every path. **Cost:** the reader rules feed every university's `rules_sha` and the D74 proof keys. Changing a global rule moves them, so every container proof reads "rules_changed" and every job's pages are proved again. That is the scale of a re-proof, not a replay. Doing it per university spreads the cost.
+2. **Engine-RestoreMissingAdmitted:** a key whose earlier same-job decision was ADMITTED, but whose field is missing now, is held `ADMITTED_VALUE_MISSING` and gets a refresh request through the existing downstream route, instead of "held/ADMITTED". It also stops a superseded D74 row's key from blocking re-admission. Settlement side only: no `d74_*` change.
+3. **Engine-TransientWriteRetry:** a writer exception such as a lock or statement timeout is recorded as retryable, not as a refusal. This changes `security.d74_fee_batch_v1` and the other D74 writers, so it moves the build key. Pair it with **Engine-BuildKeyStableIdentity**, or approve one deliberate re-judge.
+4. **Engine-IntakePresenceByStart:** unchanged from 19:30. "Missing" means this start date is not held.
+5. **Backfill of the 299** existing fee differences into Layer 4, in batches; only if wanted.
+
+**Housekeeping and limits:**
+- The never-merged ciphertext branches `config-baseline/49289099587`, `/49293562753`, `/49293944722` and `/49294785113` hold only AES ciphertext, under a key that exists only in this session. This session's proxy refuses to delete them; anyone with write access can.
+- The local rebuild covers the admission path for one university. Edge functions (the reader container) and consumer pulls are not reproduced.
+- Production readiness is not claimed from these results.
+
+**Next:**
+- Wait for acceptance of release candidate 1. On acceptance: admin records first, then `automerge` on #2258, then deploy, history check and signed Deployed UAT.
+- Meanwhile: Reader-PrintedTextNormalisation proof parity on the local rebuild (approved, next release). No production action.

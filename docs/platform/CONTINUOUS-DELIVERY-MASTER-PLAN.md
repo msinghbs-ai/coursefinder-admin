@@ -2159,3 +2159,4 @@ Read-back before release: 224 native official-link receipts in seven days, with 
 - 14 Dec 2026 18:55 AEDT, S1-Build: s1954 Engine-AdmissionStageTrace (migration 20261217130000) recorded before merge; P0, ahead of further Admin parity work.
 - 14 Dec 2026 19:00 AEDT, S1-Build: s1954 Engine-AdmissionStageTrace live (Pilot #2256, signed run 49237300379). Proposed Engine-NoDecisionRequeue for approval.
 - 14 Dec 2026 19:50 AEDT, S1-Build: s1955 Engine-AdmissionDecisionConsolidation + Engine-NoDecisionRequeue live (msinghbs-ai/Coursefinder-Pilot #2257, `907fecdfb`, signed run 49246140979). Next: Reader-PrintedTextNormalisation (approved, separate release), then C6 parity spec and s1949 C15.
+- 15 Dec 2026 00:45 AEDT, S1-Build: Engine-AdmissionSingleQueue canonical local rebuild (70 min), first governed local admission (77 min), ten demonstrations, RC1 msinghbs-ai/Coursefinder-Pilot #2258 green and rehearsed, awaiting acceptance.

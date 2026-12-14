@@ -1,0 +1,162 @@
+# Engine-AdmissionSingleQueue canonical local demonstrations (live schema dump 49280592359, exact D74 bodies 49292712442 and 49292997670, configuration baseline 49289099587 + top-ups, RC1 e2d1a70ab), 2026-12-15T00:26:38+11:00
+
+## d2
+# -- D2 single-field admission: 110955M holds no 2027 fee (removed locally); its undecided fee proof (key 6888) is offered.
+# \set c '(select id from catalogue.courses where course_code = ''110955M'')'
+fee_before|0
+tick1|{"ready": {"run": 1, "jobs": 1, "work": [{"ms": 202, "field": "fees", "fresh": 1, "state": "busy", "job_id": "53fef759-0ba1-47ee-946d-46d9bbd864c6", "reason": "PROOF_CHECKPOINT_PENDING", "batches": 0,
+prove|27
+tick2|[{"ms": 754, "field": "fees", "fresh": 1, "state": "done", "job_id": "53fef759-0ba1-47ee-946d-46d9bbd864c6", "reason": "NO_STRUCTURED_FEE_ROWS", "batches": 1, "claimed": 1, "lacking": 1, "partial": false, "written": 1, "provider_id": "0e1532b8-de30-4761-87fe-460684608633"}]
+tick3_validated|1
+key|6888|written|ADMITTED|own_disposition|2|{1}
+fee_after|37500.00|active|annual|110955M:d74:2027
+receipt|1|pilot_write_v1|D74|37500
+validation|cannot_validate|1
+batch|awaiting_readback|ADMITTED|1
+
+## d3
+# -- D3 two-field admission: 110955M holds neither its 2027 fee nor its 2027 intakes; fee key 6888 and intake keys 21807 (row 1) and 21808 (row 2) are offered.
+# set session_replication_role = replica;
+tick1|{"ready": {"run": 1, "jobs": 2, "work": [{"ms": 197, "field": "intakes", "fresh": 2, "state": "busy", "job_id": "b9b7cca4-b72d-4da8-ad61-49cf735bce77", "reason": "PROOF_CHECKPOINT_PENDING", "batches":
+prove|54
+tick2|[{"ms": 473, "field": "intakes", "fresh": 2, "state": "done", "job_id": "b9b7cca4-b72d-4da8-ad61-49cf735bce77", "reason": "NO_STRUCTURED_INTAKE_ROWS", "batches": 1, "claimed": 2, "lacking": 2, "partial": false, "written": 0, "provider_id": "0e1532b8-de30-4761-87fe-460684608633"}, {"ms": 664, "field": "fees", "fresh": 1, "state": "done", "job_id": "53fef759-0ba1-47ee-946d-46d9bbd864c6", "reason": "NO_STRUCTURED_FEE_ROWS", "batches": 1, "claimed": 1, "lacking": 1, "partial": false, "written": 1, "provider_id": "0e1532b8-de30-4761-87fe-460684608633"}]
+tick3_validated|1
+prove_again|0
+tick4|[]
+tick5_validated|1
+key|6888|fees||written|ADMITTED|own_disposition|2|{1}
+key|21807|intakes|1|held|INTERNATIONAL_VIEW_UNPROVED|own_disposition|2|
+key|21808|intakes|2|held|INTERNATIONAL_VIEW_UNPROVED|own_disposition|2|
+fee|37500.00|active
+receipts|fees|1
+validation|fees|cannot_validate|consumer_not_showing|1
+
+## d4
+# -- D4 additional intake: 110955M keeps its February 2027 intake; the August one is missing locally; the intake proofs (21807, 21808) are offered.
+# set session_replication_role = replica;
+tick1|{"ready": {"run": 1, "jobs": 0, "work": [], "order": ["english", "intakes", "fees"], "woken": 0, "parked": 2, "claimed": 0, "written": 0, "resolved": 0, "validated": 0, "deferred_time": 0, "waiting_pa
+prove|0
+tick2|[]
+tick3_validated|0
+key|21807|1|not_lacking|FIELD_HELD_LEFT_TO_SWEEP|writer_state|0
+key|21808|2|not_lacking|FIELD_HELD_LEFT_TO_SWEEP|writer_state|0
+intake|February|2027-02-15|active
+
+## d5
+# -- D5 new annual fee: 110955M holds a 2026 fee (its 2027 row is moved to 2026 locally) and no 2027 fee; the 2027 proof (6888) is offered.
+# set session_replication_role = replica;
+tick1|{"ready": {"run": 1, "jobs": 1, "work": [{"ms": 220, "field": "fees", "fresh": 1, "state": "busy", "job_id": "53fef759-0ba1-47ee-946d-46d9bbd864c6", "reason": "PROOF_CHECKPOINT_PENDING", "batches": 0,
+prove|27
+tick2|[{"ms": 762, "field": "fees", "fresh": 1, "state": "done", "job_id": "53fef759-0ba1-47ee-946d-46d9bbd864c6", "reason": "NO_STRUCTURED_FEE_ROWS", "batches": 1, "claimed": 1, "lacking": 1, "partial": false, "written": 1, "provider_id": "0e1532b8-de30-4761-87fe-460684608633"}]
+tick3_validated|1
+key|6888|written|ADMITTED|own_disposition|{1}
+fees|2026|37500.00|superseded|110955M:d74:2026
+fees|2027|37500.00|active|110955M:d74:2027
+
+## d6
+# -- D6 manual lock: as D2, with a manual lock on the course's fees
+# set session_replication_role = replica;
+tick1|{"ready": {"run": 1, "jobs": 1, "work": [{"ms": 205, "field": "fees", "fresh": 1, "state": "busy", "job_id": "53fef759-0ba1-47ee-946d-46d9bbd864c6", "reason": "PROOF_CHECKPOINT_PENDING", "batches": 0,
+prove|27
+tick2|[{"ms": 462, "field": "fees", "fresh": 1, "state": "done", "job_id": "53fef759-0ba1-47ee-946d-46d9bbd864c6", "reason": "NO_STRUCTURED_FEE_ROWS", "batches": 1, "claimed": 1, "lacking": 1, "partial": false, "written": 0, "provider_id": "0e1532b8-de30-4761-87fe-460684608633"}]
+tick3_validated|0
+key|6888|held|NATIVE_FEE_LOCK_OR_FENCE|own_disposition|
+fee_rows_2027|0
+receipts|0
+locked_update_audit|1
+
+## d7
+# -- D7 duplicate prevention: D2, then the same key is offered twice more and the tick runs repeatedly
+# \i d2.sql
+fee_before|0
+tick1|{"ready": {"run": 1, "jobs": 1, "work": [{"ms": 213, "field": "fees", "fresh": 1, "state": "busy", "job_id": "53fef759-0ba1-47ee-946d-46d9bbd864c6", "reason": "PROOF_CHECKPOINT_PENDING", "batches": 0,
+prove|27
+tick2|[{"ms": 601, "field": "fees", "fresh": 1, "state": "done", "job_id": "53fef759-0ba1-47ee-946d-46d9bbd864c6", "reason": "NO_STRUCTURED_FEE_ROWS", "batches": 1, "claimed": 1, "lacking": 1, "partial": false, "written": 1, "provider_id": "0e1532b8-de30-4761-87fe-460684608633"}]
+tick3_validated|1
+key|6888|written|ADMITTED|own_disposition|2|{1}
+fee_after|37500.00|active|annual|110955M:d74:2027
+receipt|1|pilot_write_v1|D74|37500
+validation|cannot_validate|1
+batch|awaiting_readback|ADMITTED|1
+tick1|{"ready": {"run": 4, "jobs": 0, "work": [], "order": ["english", "intakes", "fees"], "woken": 0, "parked": 1, "claimed": 0, "written": 0, "resolved": 0, "validated": 1, "deferred_time": 0, "waiting_pa
+prove|0
+tick2|[]
+tick3_validated|1
+tick1|{"ready": {"run": 7, "jobs": 0, "work": [], "order": ["english", "intakes", "fees"], "woken": 0, "parked": 1, "claimed": 0, "written": 0, "resolved": 0, "validated": 1, "deferred_time": 0, "waiting_pa
+prove|0
+tick2|[]
+tick3_validated|1
+dup_key|6888|not_lacking|FIELD_HELD_LEFT_TO_SWEEP|writer_state|2
+dup_fee_rows_active|1
+dup_receipts|1
+dup_dispositions|ADMITTED|1
+
+## d8
+# -- D8 existing-year fee change goes to Layer 4 (item 8): 110955M holds a 2027 fee; its held amount is set to A$39,000 locally while the
+# -- stored page proves A$37,500. The proof (key 6888) is offered.
+tick|{"ready": {"run": 1, "jobs": 0, "work": [], "order": ["english", "intakes", "fees"], "woken": 0, "parked": 1, "claimed": 0, "written": 0, "resolved": 0, "valida
+key|6888|held|FEE_CHANGE_LAYER4_REVIEW|layer4_review|{"held_fee": "a48037f1-23ed-4edf-b12a-3b6b4878e1f8", "held_amount": 39000.00, "layer4_item": "749953e9-373c-4f74-ba1b-f1296637773b", "proved_amount": 37500}
+held_fee_unchanged|39000.00|active
+layer4|749953e9-373c-4f74-ba1b-f1296637773b|provider_current_tuition|pending|39000.00|{"basis": "annual", "amount": 37500, "audience": "international", "fee_year": 2027, "currency_code": "AUD"}|The university's page now shows a 2027 international fee of A$37,500.00, different from the A$39,000.00 we hold. The held fee stays until this change is approved.
+tick_again|{"ready": {"run": 2, "jobs": 0, "work": [], "order": ["intakes", "fees", "englis
+tick_repeat|{"ready": {"run": 3, "jobs": 0, "work": [], "order": ["fees", "english", "intake
+layer4_items_after_repeat|1
+approve|{"fee_key": "110955m:international:2027:annual", "source_gate": "already_open", "course_fee_id": "1bf3db60-5167-4de7-90a1-62c17af94223", "search_refreshed": true}
+fees_after_approval|37500.00|active|110955m:international:2027:annual
+fees_after_approval|39000.00|superseded|110955M:d74:2027
+
+## d10
+# -- D10 failure recovery: the writer fails mid-run (a lock wait timeout on catalogue.course_fees from another session); the key is kept and retried
+# set session_replication_role = replica;
+tick1|{"ready": {"run": 1, "jobs": 1, "work": [{"ms": 246, "field": "fees", "fresh": 1, "state": "busy", "job_id": "53fef759-0
+prove|27
+tick_during_failure|[{"ms": 2536, "field": "fees", "fresh": 1, "state": "done", "job_id": "53fef759-0ba1-47ee-946d-46d9bbd864c6", "reason": "NO_STRUCTURED_FEE_ROWS", "batches": 1, "claimed": 1, "lacking": 1, "partial": false, "written": 0, "provider_id": "0e1532b8-de30-4761-87fe-460684608633"}]
+key_after_failure|6888|held|NATIVE_FEE_ROW_REFUSED|own_disposition|2|
+fee_rows_after_failure|0
+tick_recovered|[]
+key_recovered|6888|held|NATIVE_FEE_ROW_REFUSED|own_disposition|2|
+
+## d9
+# -- D9 diagnostic reconciliation: every offer trace's items equal the keys whose queue transitions name that run; the diagnosis reads each key
+# \i d3.sql
+tick1|{"ready": {"run": 1, "jobs": 2, "work": [{"ms": 186, "field": "intakes", "fresh": 2, "state": "busy", "job_id": "b9b7cca4-b72d-4da8-ad61-49cf735bce77", "reason": "PROOF_CHECKPOINT_PENDING", "batches":
+prove|54
+tick2|[{"ms": 433, "field": "intakes", "fresh": 2, "state": "done", "job_id": "b9b7cca4-b72d-4da8-ad61-49cf735bce77", "reason": "NO_STRUCTURED_INTAKE_ROWS", "batches": 1, "claimed": 2, "lacking": 2, "partial": false, "written": 0, "provider_id": "0e1532b8-de30-4761-87fe-460684608633"}, {"ms": 830, "field": "fees", "fresh": 1, "state": "done", "job_id": "53fef759-0ba1-47ee-946d-46d9bbd864c6", "reason": "NO_STRUCTURED_FEE_ROWS", "batches": 1, "claimed": 1, "lacking": 1, "partial": false, "written": 1, "provider_id": "0e1532b8-de30-4761-87fe-460684608633"}]
+tick3_validated|1
+prove_again|0
+tick4|[]
+tick5_validated|1
+key|6888|fees||written|ADMITTED|own_disposition|2|{1}
+key|21807|intakes|1|held|INTERNATIONAL_VIEW_UNPROVED|own_disposition|2|
+key|21808|intakes|2|held|INTERNATIONAL_VIEW_UNPROVED|own_disposition|2|
+fee|37500.00|active
+receipts|fees|1
+validation|fees|cannot_validate|consumer_not_showing|1
+00000000-0000-0000-0000-0000000000aa
+offer|1|intakes|[21807, 21808]|[21807, 21808]|{"proof_wait:PROOF_CHECKPOINT_PENDING": 2}
+offer|1|fees|[6888]|[6888]|{"proof_wait:PROOF_CHECKPOINT_PENDING": 1}
+offer|2|intakes|[21807, 21808]|[21807, 21808]|{"own_disposition:INTERNATIONAL_VIEW_UNPROVED": 2}
+offer|2|fees|[6888]|[6888]|{"own_disposition:ADMITTED": 1}
+mismatches|0
+diagnose|6888|not_measured|written
+diagnose|21807|row_already_decided_earlier|held
+diagnose|21808|row_already_decided_earlier|held
+
+## d9 on the live s1955 tick (before RC1)
+offer|1|intakes|[]|[21807, 21808]|{}
+offer|1|fees|[]|[6888]|{}
+offer|2|intakes|[21807, 21808]|[21807, 21808]|{"own_disposition:INTERNATIONAL_VIEW_UNPROVED": 2}
+offer|2|fees|[6888]|[6888]|{"own_disposition:ADMITTED": 1}
+mismatches|2
+
+## d1 missing-field restoration (ar:6683)
+missing_before|t
+tick1|{"ready": {"run": 1, "jobs": 1, "work": [{"ms": 266, "field": "fees", "fresh": 1, "state": "busy", "job_id": "80ee0b0a-2d07-4fd3-9119-8417fe06a940", "reason": "PROOF_CHECKPOINT_PENDING", "batches": 0, "claimed": 1, "lacking": 1, "partial": false, "written": 0, "provider_id": "0e1532b8-de30-4761-87fe
+prove|{"ms": 629, "claims": 2, "isolated": false, "pages_proved": 28, "resumed_from": 0}
+tick2|{"ready": {"run": 2, "jobs": 1, "work": [{"ms": 235, "field": "fees", "fresh": 1, "state": "done", "job_id": "80ee0b0a-2d07-4fd3-9119-8417fe06a940", "reason": "NO_STRUCTURED_FEE_ROWS", "batches": 0, "claimed": 1, "lacking": 1, "partial": false, "written": 0, "provider_id": "0e1532b8-de30-4761-87fe-460684608633"}], "order": ["intakes", "fees", "english"], "woken": 0, "parked": 0, "claimed": 1, "written": 0, "resolved": 0, "validated": 0, "deferred_time": 0, "waiting_passed": 0}}
+tick3|{"ready": {"run": 3, "jobs": 0, "work": [], "order": ["fees", "english", "intakes"], "woken": 0, "parked": 0, "claimed": 0, "written": 0, "resolved": 0, "validated": 0, "deferred_time": 0, "waiting_passed": 0}}
+key|6683|held|ADMITTED|prior_judgement|2||{"batch": "a978ba62-eee3-4756-9112-ed642006a6fe", "match": "same_job", "writer": {"state": "done", "reason": "NO_STRUCTURED_FEE_ROWS", "batches": 0}, "decided_at": "2026-12-14T02:42:00.497128+11:00"}
+fee|70ba743f-8832-48c5-88c4-887d6fec15fa|44500.00|superseded|099434M:d74:2027
+psql:d1.sql:16: ERROR:  column "pilot_write_outcomes.state" must appear in the GROUP BY clause or be used in an aggregate function
+LINE 1: select 'validation', state, count(*) from pipeline.pilot_wri...
+                             ^
