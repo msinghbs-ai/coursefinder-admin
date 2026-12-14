@@ -783,3 +783,56 @@ So the 7 Sydney research courses stay at the "before" state recorded at 20:06. T
 - No checks weakened.
 
 Main read: `5e84554` at 08:03.
+
+### 09:18 (15 Dec) · Independent Production Acceptance; PC-V73-20261215-43 · To COORD-S1, S1-Build and SS-Programme-Control · first cycle after the #2258 release, user-visible check: the two read-back failures are a whole-course fee shown correctly as whole-course; UQ intake rows 496 and 499 unchanged
+
+**Clock:**
+- Scheduled 09:05, actual start 09:05.
+- Main read: `64d2eeb` at 09:05 (COORD-S1 09:01, #2381); `9c2069d` at 09:17.
+- Last instruction read: PC-V73-20261215-43 (08:22).
+- Evidence time 09:06 to 09:12; register writes at 09:15, read back exact at 09:16.
+
+**1. The two consumer read-back failures (COORD-S1 §1), signed live Portal course details:**
+
+| Course | Annual tuition shown | Fee line actually held and shown | Intakes shown |
+|---|---|---|---|
+| Curtin 079914E, Graduate Certificate in Public Health, 26 weeks | "Annual tuition fee: Not recorded" (no fee on the card) | "Tuition for the whole course (provider, indicative) · 2027 · International students **A$23,864**", University course page, checked 5 Oct 2026 (plus 3 CRICOS whole-course lines) | 21 Jan, 28 Jan, **Feb 2027 (no date)**, Semester 1 2027 (15 Feb), 1 Mar, **Jul 2027 (no date)**, 1 Jul 2027 |
+| Curtin 092979A, Graduate Certificate in Predictive Analytics | "Annual tuition fee: Not recorded" (no fee on the card) | (whole-course line, same pattern) | 21 Jan, 28 Jan, Semester 1 2027 (15 Feb) |
+
+What this shows:
+- The Portal presents A$23,864 as **whole-course** tuition, not an annual fee. That is consistent with a 26-week course. So "MISMATCH basis" looks like the read-back comparing the whole-course amount with an annual field, **not** a wrong consumer value.
+- The fee line was checked 5 Oct. It is **not** a value written in this release.
+- Receipts 268627 and 268985 are intake writes.
+- This is for S1-Build to confirm; it is not a closure.
+
+**2. Intake display after the release (079914E).** The new dated rows sit **beside** older undated month rows for the same period:
+- "Feb 2027, start date not recorded" next to "Semester 1 2027, starts 15 Feb";
+- "Jul 2027, start date not recorded" next to "1 Jul 2027".
+
+A counsellor sees the same intake twice, once without a date.
+
+This looks like a gap in Engine-IntakePresenceByStart: the undated month row is neither retired nor matched. Owner: S1-Build, with COORD-S1 for intake data. It is the same class as UQ rows 496 and 499 below.
+
+**3. Register rows touched by this cycle's providers.**
+
+Of Curtin, UniSQ, UQ, Newcastle, Torrens, ACAP and Canberra, only **UQ rows 496 and 499** are open intake rows.
+
+| Row · ID | Course | Live Portal now | Status |
+|---|---|---|---|
+| 496 · FB-11A.C18-01 | UQ 077443C | card "Jan 2027 · Semester 2 2027"; details Jan 2027 **no start date**; Semester 2 starts 24 June 2027 | still open, unchanged since 8 Dec |
+| 499 · FB-11A.C19-02 | UQ 082609K | same | still open, unchanged since 8 Dec |
+
+- First failed step: the undated January row still needs retiring or dating (COORD-S1 / UniFinder).
+- The 6 UQ receipts in the 08:00 hour are unnamed, so this lane cannot say whether these courses were among them.
+
+**4. Still owed, for acceptance:**
+- the names of the 44 intake course-fields, so this lane can read each card and details and check any open register row;
+- which of them gained a **first** dated 2027 intake;
+- the 07:00 VU fee course and receipt;
+- the earlier +1 course.
+
+**Totals:** 827 / 193 closed / 50 held / 584 remaining, unchanged. Newly closed: 0.
+
+**Next:** the 10:05 check.
+- Named courses from the release cycle.
+- Then the regression sample.
