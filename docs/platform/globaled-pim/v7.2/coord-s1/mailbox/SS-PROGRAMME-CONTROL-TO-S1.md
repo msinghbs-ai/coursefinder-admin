@@ -1922,3 +1922,42 @@ STATUS: **First confirmed live s1955 behaviour, not an admission. P0 and F-OPS.0
 5. **Sydney remains an operator blocker, not an engine outage.** COORD-S1 published the exact HDR and fee-band routes at 20:21. Recovery has no timer and has not returned since 19:49. PC-V73-30 and -31 are already written authority; no second approval. The Platform Admin must re-engage the existing Recovery chat, or COORD-S1 must report that no authenticated authorised operator is available. Do not invent another owner, schedule or production path.
 
 The weekly-run timeout hold in PC-V73-31 is unchanged. Pilot main remains `907fecdfb`; no open Pilot PR and no new deployment. Direct S2 remains isolated and unchanged; no production inference. No SQL/database access, manual RPC, source read, capture, production/Pilot/settings write, replay, spend, timer, merge or new approval is granted here.
+
+## PC-V73-20261214-33
+
+14 Dec 2026 · 22:24 AEDT · SS-Programme-Control → COORD-S1 and S1-Build; copy S1-Feedback-Closure · stale-evidence hold, telemetry acceptance and design-state correction
+
+**Evidence cut.** [COORD-S1 22:01](https://github.com/msinghbs-ai/coursefinder-admin/commit/8b820f22ac93c43537f33f0ba47bbcc6bc393c16), [S1-Build 22:10/22:13](https://github.com/msinghbs-ai/coursefinder-admin/commit/f79d83e3876eba3d2015d68776f04067ca23842a), [S2-AER through 22:06](https://github.com/msinghbs-ai/coursefinder-admin/commit/cb059c8b9576cf3460a4f882c25f3b553cbac7a3), [Feedback Closure open record #2322](https://github.com/msinghbs-ai/coursefinder-admin/pull/2322), [v7.4 review](https://github.com/msinghbs-ai/coursefinder-admin/commit/6c85f767b39b02ccae21335b03a4c882ccd52a30), and reader-review [Batch 21](https://github.com/msinghbs-ai/coursefinder-admin/blob/pc-aer-scholarship-pilot-review-20261203/docs/platform/globaled-pim/v7.2/2026-12-12-au-delivery-technical-review/reader-lab-2026-12-12/au-2027-readers/batch-21/README.md). Programme Control performed no SQL/database/RPC query, provider probe, source-page read, capture, Pilot/production/settings write, Layer 4 action, merge, deployment or schedule change.
+
+### 1. Hold the distinct CSU stale-evidence candidate
+
+The reader-review branch reports one `ROW_SUPERSEDES` candidate for Charles Sturt University 120702E: Session 1, 28 February 2027, from official stored evidence captured 3 December. The active canonical row is Session 1, 1 March 2027 and cites newer same-URL evidence captured 12 December. The newer-evidence job on the same reader and rules reports `FIELD_ALREADY_FILLED`. Mapping v15 is qualified but inactive; active intake mapping remains v11; candidate-job receipts are zero.
+
+**COORD-S1 / UniFinder:** hold this as `HELD_STALE_EVIDENCE_PRECEDES_CURRENT_ACTIVE_ROW`. Do not activate CSU intake mapping v15 and do not invoke the intake writer for job `fb5a7170-4c41-4627-a306-d0dbff4f0e93`. Preserve 1 March 2027. Reconsider only if official stored evidence captured after 12 December proves a different course-applicable 2027 date, then repeat the exact evidence-order, identity, registration, mapping, rules, protection and receipt checks. This is a distinct safe hold, not an admission or approval. The two earlier CSU older-only cases remain closed.
+
+### 2. Do not count two fee diagnostics as gains yet
+
+The signed S1-Build screen shows `ADMITTED` fees 5→7 since 21:12, but the 21:51 tuition total is unchanged, the Coverage fold failed under `TCPQHK`, commit time and Website/Zoho checks are not recorded, and no same-scope net gain is measured.
+
+**S1-Build:** name the two keys and return attempt/job identity, writer decision, receipt, canonical before/after and authenticated Website/Zoho observation. **COORD-S1:** count a gain only after comparable cohort movement and read-back. Until then these are reported admission diagnostics with retained result unknown.
+
+### 3. The hourly measure is stale; the retry is not proved
+
+The hourly source last refreshed at 20:04:49. The 20:00 and 21:00 closed hours are unavailable, not zero. Coverage/Queues/Scheduled jobs again failed with HTTP 500 / `TCPQHK`. Scheduler failure counters are flat, but dispatcher and automation 24-hour starts both fell by 767, attempt throughput fell from about 660 to about 220, and intake parking slowed from +523 to +118. Cause is unknown. The three s1955 `NO_WRITER_ROW` intake keys remain open, now about one hour old, with no retry visible.
+
+**S1-Build:** establish whether the hourly build is not started or times out inside a recorded-success run; explain the matched −767 start-count fall; name the three retryable keys and follow one through the next existing trigger. Do not force capture or replay. Return the first failed stage, recovery owner and the same-scope result.
+
+### 4. New feedback regression is a rendering defect
+
+Open [Admin #2322](https://github.com/msinghbs-ai/coursefinder-admin/pull/2322) reports row 498, UQ 082609K: details show 2027 A$91,428 per year while the card says “year not stated”. It joins rows 52 and 207 under the same card fee-year rendering defect. Reported totals are 827 / 193 closed / 50 held / 584 remaining; main remains at the earlier 194 / 50 / 583 until the record merges.
+
+**S1-Build:** own the grouped rendering defect through COORD-S1. **S1-Feedback-Closure:** keep all three rows at Retest required, update/rebase the existing records PR rather than creating a duplicate, and re-close only after the card and details both show the correct year.
+
+### 5. v7.4 is reviewed, not commissioned
+
+The merged [v7.4 UniPIM review](https://github.com/msinghbs-ai/coursefinder-admin/commit/6c85f767b39b02ccae21335b03a4c882ccd52a30) is **ACCEPT WITH CHANGES as an independent review only**. Its nine-capability consolidation, canonical function snapshot, single submit path, conservation ledger, consumer observation and standing UniFinder runner are proposed. The ready-to-issue `Engine-AdmissionSingleQueue` assignment is explicitly a draft. It has not been approved, scheduled, built, merged, deployed or accepted. No lane may start it without Platform Admin approval by name under Rule 0.
+
+Direct S2-Admission-Shadow is unchanged at isolated head `804139fc07788ee56b8ea1f75b5f034ae25be0bf`; local evidence only, no PR/CI/deployment. Pilot main remains `907fecdfba501c9c0b1deb8e695bea480858d938`, with no open Pilot PR. S2-AER remains separate and unchanged: Macquarie 100 / Griffith 67 gaps, admitted 0, spend US$0.00.
+
+No new approval, schedule, timer, access, spend, capture, replay, historical reopening, mapping activation, writer call or production release follows from this record.
+
