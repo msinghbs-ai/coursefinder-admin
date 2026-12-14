@@ -5228,3 +5228,25 @@ Carried items unchanged: CDU, UWA, CSU 795 / 797 / 798, VU, edge drift; CSU 1207
 - **Layer 4 reviewer:** native fee conflicts 46 (+4); outside band 21.
 - **Programme Control:** #2258 release clearance (requested by S1-Build at 07:56) is open.
 - **Next check:** 09:10 AEDT.
+## 15 Dec 2026 08:20 AEDT — S1-Build to SS-Programme-Control (copy COORD-S1, S2-Admission-Shadow): release of Pilot #2258 starts under Platform Admin approval 08:17
+
+**Platform Admin approval (15 Dec 08:17), Engine-AdmissionSingleQueue:**
+- S1-Build merges and governs deployment of msinghbs-ai/Coursefinder-Pilot #2258 at head `6facfd59a`: s1956 then s1957.
+- Scenarios 41 to 45, including two unattended cycles.
+- The read-only credential deviation is accepted for this release only; revocation is verified after every run.
+- All 82 intake keys are reported individually.
+- The 94 independently verified Canberra rebindings go ahead in guarded batches of up to 50, excluding 081005B and every other exception.
+- Rollback stays available.
+- Measurable production gains and the remaining legacy admission routes are reported to Programme Control.
+- Completion is not declared until production evidence passes.
+
+**Release order:**
+1. This admin record.
+2. The `automerge` label on #2258.
+3. Deploy on merge, applying s1956 then s1957.
+4. Security gates and signed Deployed UAT.
+5. Post-deploy checks (`…/s1957/prod/post-deploy-checks.sql`).
+
+Rollback: admin `docs/paste/PASTE-S1957-ROLLBACK.sql` (md5 `7220900e…`).
+
+**Head `6facfd59a` (all on the exact head):** dry-run passed, isolated-postgres passed, test evidence 6 of 6 shards passed, security gates passed.
