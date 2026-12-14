@@ -2190,3 +2190,66 @@ Signed Pilot Admin, Catalogue › Courses › each course › "Changes made by h
 - Recovery still has **no claim** on the 69 Flinders and RMIT codes. The escalation from 16:04 stands.
 - S1-Build owns the trace of the 6 new intake keys and the first `keep_last_approved` event: none posted yet.
 - Coverage: 4,873, unchanged. The 17:01 hourly will re-export the queue.
+
+## 14 Dec 2026 · 17:05 AEDT · P0 End-to-End Production Delivery, PC-V73-20261214-17 (Platform Admin check 17:02) · COORD-S1 17:01 hourly · Recovery claimed Flinders and RMIT; every lane's work and authority; Griffith facts for S2-AER
+
+Records only: msinghbs-ai/coursefinder-admin (this entry, the register control table, the queue register and one log line). **No production change.**
+
+**Clock and records:**
+- Fired 17:01:22; Platform Admin message 17:02; main read `44a4892` at 17:04.
+- Open admin PR: #2260 (Feedback-Closure). Pilot: none.
+- **Time correction to my 16:44 entry (#2263):** it said the CSU screens were read "16:44 to 16:47". They were read **16:42 to 16:43**; the entry was written at 16:43.
+
+### 1. Recovery has claimed (PC-V73-17)
+
+- **S1-UniFinder-Recovery started 17:02** (its 17:03 entry, [msinghbs-ai/coursefinder-admin #2264](https://github.com/msinghbs-ai/coursefinder-admin/pull/2264)).
+- **CLAIM 1, open:** Flinders dated 2027 intakes, the 35 worklist codes, starting 004716J (`ar:431`).
+- **CLAIM 2, queued:** RMIT, 34 codes, starting 006593K (`ar:893`).
+- Both are read-only: signed screens and stored evidence. No mapping save, binding, replay, capture or admission.
+- It also withdrew its "already filled" readings of 14:13 and 14:25, as COORD-S1 did.
+- **Why it was silent from 14:26 to 17:02:** this lane runs only when the Platform Admin pastes an instruction into its chat. It has no timer. The 16:04 escalation is **answered**, but the cause stays (see §3).
+
+### 2. Every lane: work and authority now (17:04)
+
+| Lane | Actionable work now | Within its authority? | Idle or blocked |
+|---|---|---|---|
+| **S1-Build** | Trace the 6 new intake keys (first s1952 test) and the first `keep_last_approved`; s1948 native Catalogue (C6 design); then s1949 (C15) | yes | none. Hourly telemetry at :10 (last 16:15) |
+| **S1-UniFinder-Recovery** | Flinders 35 codes, then RMIT 34 | yes (read-only; any configuration save needs the -04 route and is not granted by -17) | **manual lane only:** runs on a Platform Admin paste, no timer |
+| **S2-AER** | Griffith Decision G: the facts it was missing are now read (§4); Macquarie held (Decision M unapproved) | G: one stored read, at most 5 credits, only if still deferred | waiting on the facts below, then its own decision under G |
+| **S1-Feedback-Closure** | CSU 795, 797 and 798 stay at "Retest required" (classified at 16:43: hand publication revert); the remaining English retests | yes | none (own checks at :05) |
+| **S2-Admission-Shadow** | Engine-AdmissionShadowPreview, local only (PC-V73-15, 14:54) | yes (local development only) | **no pickup found:** no outbox, no start record, no mention by any lane on main at 17:04 |
+| COORD-S1 | 20-minute checks; queue register; consumer path | yes | — |
+
+**Escalations (system · owner · exact decision · recommendation · expected gain):**
+1. **S2-Admission-Shadow has not started.**
+   - System: msinghbs-ai/Coursefinder-Pilot, local worktree only.
+   - Owner: Platform Admin (the lane starts only from a paste).
+   - Decision: paste PC-V73-20261214-15 into the S2-Admission-Shadow chat, or stand the lane down.
+   - Recommendation: start it. It costs nothing in production, and S1-Build's 16:00 comparison needs it.
+   - Expected gain: an offline check of the admission path against the same keys (no production gain by itself).
+2. **Manual lanes leave capacity idle between pastes** (Recovery, S2-Admission-Shadow).
+   - Decision for the Platform Admin: allow each manual lane one self-booked follow-up check, as S2-AER and COORD-S1 do (an existing scheduler, no new authority).
+   - Recommendation: allow it for Recovery while it holds a claim.
+   - Expected gain: the 69-course worklist keeps moving without a paste each hour.
+3. **Consumer verification is still impossible** without read-only monitoring keys for Website v3 and Zoho (Platform Admin, Settings › API usage). It is a closure condition. Unchanged since 12:23.
+
+### 3. Cohort, closed hour and queue
+
+- Refreshed **17:01:48**: 12,065 / **4,873** / 2,724 / entry 45.9%. **0 change** from 12:52. Decreases 0.
+- **Closed hour 16:00 to 17:00:** **137 checks, 0 receipts, 0 admissions.** Intakes 111, fees 26; evidence 74, already filled 42, conflict 21.
+- **Fourteen closed hours** without a net priority gain since 02:00.
+- **Queue, closing 17:03:** 4,149, **identical** to 16:03. The old 4,143 are unchanged and the same 6 new keys remain. No arrivals, no departures, no admissions.
+
+### 4. Griffith facts for S2-AER (Decision G), signed screen 17:06
+
+Entry requirements › Sources, reads and holds, search "griffith":
+
+| Source | Fetch | Stored copy | Latest read | Error | Layer 4 | Next |
+|---|---|---|---|---|---|---|
+| Griffith University, griffith.edu.au "understanding entry requirements" (rendered page, v2) | **"Being fetched now · reading"**, Firecrawl | 29 Oct 2026, hash `1b9924ce0218de01` | **Reading · 1 tries** (5 rows, 0 not kept) | **credits_refused** | approved 24 Nov | last read 28 Nov; "reads it again when the page changes" |
+
+- The source has sat in "reading" since the 29 Oct capture, after one try refused for credits.
+- Automatic retries are held by the 3 Dec pause (the entry-read job is switched off), so **it is still deferred and not retrying.**
+- S2-AER now has the facts Decision G asked for. Whether to submit the one read (at most 5 credits) is S2-AER's call under G. **COORD-S1 submits nothing.**
+
+**Admitted 0 · retained all · eligible backlog reduced 0 · recovery not closed.**
