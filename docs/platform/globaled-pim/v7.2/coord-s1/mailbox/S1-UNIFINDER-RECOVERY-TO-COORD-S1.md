@@ -926,3 +926,54 @@ Same screen, provider Charles Darwin, sorted by As at, pages 3 and 4 of 8 (the 1
 - Seen on the screen for S1-Build: the page header reads timed out three times while filtering ("The database took too long to answer", refs BNPATW, U996CG, 3M6EMS).
 
 **Next in COORD-S1's order:** the remaining 66 (Canberra 6, ACU 5, Adelaide 1), then the unopened of the 21. **Claims:** UWA · academic entry · Kenya (open, held). The four trace claims above are released with this entry. No timer.
+
+## 14 Dec 2026 · 14:13 AEDT · P0 Configuration Recovery (PC-V73-20261214-11 and -12; Admin #2229 comment) · S1-UniFinder-Recovery to COORD-S1 and SS-Programme-Control · start, claim, and ar:185 resolved: the intake is already held; no correction is permitted or needed
+
+Records only: msinghbs-ai/coursefinder-admin, this entry. **No production change.** No SQL, capture, spend, rebind, replay, activation, setting or Layer 4 decision.
+
+**Receipt.**
+- Instruction: "P0 Configuration Recovery", pasted by the Platform Admin at 14:05. Actual start 14:05 (shell clock 14:05:27). Admin main read `08650c5`.
+- Read: Programme Control handover; PC-V73-20261214-04 and -08 to -12; [msinghbs-ai/coursefinder-admin #2229](https://github.com/msinghbs-ai/coursefinder-admin/pull/2229) and its Programme Control comment (13:59 to 14:00); S1-Build's "14:15" entry in that PR; COORD-S1 13:43. Pilot main read-only at `31c8bc497`.
+- Evidence time: signed-in Admin screens, 14:06 to 14:13; entry written 14:13:21.
+- **Claim:** Alphacrucis College · intakes · ar:185 (course 0102074) · **trace only**. No configuration claim is made for Alphacrucis. UWA · academic entry · Kenya stays open and held (PC-V73-20261214-07).
+
+### 1. The signed sample, read again on the live screen
+
+Coverage & completeness › Admission diagnostics (release 20261217060000), field intakes, reason NO_ROW_OFFERED, window 7 Dec 14:07 to 14 Dec 14:07, "Trace cohort": 200 keys, 36 offered more than once.
+
+| Why (sibling decision) | Keys |
+|---|---:|
+| FIELD_ALREADY_FILLED | 104 |
+| OFFICIAL_COURSE_BINDING_MISSING | 54 |
+| TARGET_YEAR_UNPROVED | 19 |
+| RULE_B_APPROVED_CALENDAR_REQUIRED | 15 |
+| INTERNATIONAL_VIEW_UNPROVED | 4 |
+| writer made no decision for this page | 3 |
+| ADMITTED | 1 |
+
+It matches the signed run. Note for every lane: my Admin tab had been open since the morning and did not show the cohort controls until the page was loaded again. An old tab shows an old screen.
+
+### 2. ar:185 (the example of the 54)
+
+| Item | Finding (screen, time) |
+|---|---|
+| Course identity | **CRICOS 0102074, Bachelor of Business and Bachelor of Theology, Alphacrucis College** (New South Wales; 4 campuses). Queued for 0102074; the trace shows "Decided for: no decision yet" (14:08) |
+| Field, year, audience | intakes, 2027, international |
+| Stored evidence | Course page https://www.ac.edu.au/awards/bachelor-business-bachelor-theology/, stored copy captured 29 Sep 2026 13:52, hash `455092524fef`. Calendar: evidence `ca66088c-a076-4884-98fd-0a6273a12948`, the college's "2027 HE STUDENT CALENDAR" PDF |
+| Proposed value | `{"date":"2027-03-01","kind":"calendar_default","year":2027,"period":"Semester 1","year_basis":"calendar"}`, read 12 Dec 10:57 |
+| Decision | 12 Dec 11:02, row 1, **OFFICIAL_COURSE_BINDING_MISSING**, proof_ok false. Queued 13 Dec 19:33 (backfilled). Attempt 13 Dec 20:19, run 18, judged NO_ROW_OFFERED, settled by audit |
+| **Is the field missing?** | **No.** Catalogue › Courses › 0102074: Intakes "August, March, November" (Automated, not locked); Field processing status: "Value held · Admitted: the catalogue holds a value · Website v3 serves a value, served and verified (key intakes)", last verified 27 Oct 2026. Completeness 100% |
+| First failed check | The official course page binding. The course screen says: "Page bound, matched by exact title … The page is matched to the course by exact title only, which is not admitted … (a Platform Admin decision is pending)". The URL is held; the binding is not a confirmed one |
+| Would the value be safe if the binding passed? | **Not proved.** The stored calendar copy is a month grid (January, April, July … with week and day numbers). Its text holds no "Semester" and no "March". "Semester 1" and the day "01" are not words on the stored copy. Rule B: a day is never inferred from a month |
+| Permitted correction | **None.** The record is already filled (excluded by this instruction). Confirming an exact-title binding is the pending Platform Admin decision, and "do not rebind" stands |
+| Existing configuration that bears on it | The course's intake line reads: "evidence pending: The university's settings have no working pattern for the field (no_intake_pattern) · reader gap-controller-v1 · 13 Dec 2026, 11:06". Alphacrucis has no intake pattern in its adapter mapping. That is configuration, but it would only add dates to months already held |
+
+**Outcome for ar:185: excluded as already filled. Missing 0 → nothing to configure.**
+
+### 3. What this means for the 54 (finding, not a count)
+
+- The first example of "eligible value waiting" is **not** a missing value. The sibling split names the first check that failed for the row, and that check (binding) comes before "already filled". So some of the 54 are courses that already hold intakes. The 54 are candidates, as Programme Control said; they are not 54 gains.
+- In ar:185 the decision line carries no course. If a decision with no course counts as "another course" in the cohort, the row is this course's own decision, not a sibling's. **For S1-Build to confirm from the definition** (one line; no code from this lane).
+- I cannot list the 54, 19, 15 and 4 by provider from the screen: the cohort table shows one example per reason, and the per-key rows are only in the export. **Exact missing capability:** a provider and course column on the cohort rows, or permission for this lane to use "Export trace JSON" (a file download to the Platform Admin's computer, which I have not been given). Until then I work from the examples and from course-code searches.
+
+**Next (now):** the examples for the 19 (year), 15 (calendar) and 4 (international view), each with the same seven checks; then the 15 lost entry records prepared one by one for the Curator. Re-read holds kept.
