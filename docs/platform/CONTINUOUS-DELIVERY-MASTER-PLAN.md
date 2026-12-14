@@ -2155,3 +2155,4 @@ Read-back before release: 224 native official-link receipts in seven days, with 
 - 14 Dec 2026 15:35 AEDT, S1-Build: s1953 Engine-EntryRowPersistence live (Pilot #2253, migration 20261217100000). Both approved engine fixes of the P0 are deployed.
 - 14 Dec 2026 17:15 AEDT, S1-Build: s1950 release 5 (migration 20261217110000, first s1952 intake keys and s1953 keeps on the signed read) recorded before merge.
 - 14 Dec 2026 17:45 AEDT, S1-Build: s1950 release 5 live (Pilot #2254); s1948 step 2, C6 and native Courses, Providers and Scholarships (migration 20261217120000) recorded before merge.
+- 14 Dec 2026 18:25 AEDT, S1-Build: s1948 step 2 live (Pilot #2255, C6 and native Courses, Providers and Scholarships, signed run 49231238000). Next: C6 parity spec, then s1949 C15.
