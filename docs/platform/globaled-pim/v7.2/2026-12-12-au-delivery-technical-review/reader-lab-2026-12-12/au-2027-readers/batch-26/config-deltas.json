@@ -1,0 +1,99 @@
+{
+  "batch": "26",
+  "target_edition": 2027,
+  "review_branch_baseline": "d83844130f1d150f737f7925d7ce225c1a251efa",
+  "pilot_contract": {
+    "commit": "e25601d56eab0be7b108c305515cb54b4d4b0a05",
+    "fields_reader_build": "8932310b5ecc",
+    "link_proofs_v1_definition_md5": "443faab51e20e681d7ac0e60a68a93d7",
+    "link_batch_v1_definition_md5": "b64f0a81dc04d80c7f88c9618a8844ab",
+    "rules_sha_v1_definition_md5": "6f7d91fc951d932c300eb3707b1f946c",
+    "write_stop_v1_definition_md5": "4f98d38e46e5d16b89b04f47698fedf0"
+  },
+  "live_deltas": [],
+  "review_deltas": [],
+  "ready_existing_reader_routes": [
+    {
+      "provider": {
+        "id": "ec5e44d4-33c9-4d0f-89b1-02fce066d591",
+        "name": "National Institute of Dramatic Art",
+        "registration": "00756M",
+        "registration_evidence_id": "abd3b6da-c538-48e8-aeda-f5cec7b44a23",
+        "registration_evidence_sha256": "abf00680d64ff3f634e53e5c0f043342be5a6027c825642feb45c3865c0948ef"
+      },
+      "field": "official_link",
+      "routes": ["rebind", "course_url"],
+      "proof_reason": "ROW_VERIFIED",
+      "course_count": 3,
+      "operation_count": 6,
+      "course_rows": "cases.csv",
+      "reader_jobs": ["2c32bdeb-9712-492e-905d-aec5f2391ddf"],
+      "reader_job_route": "page_text_v1",
+      "reader_build": "8932310b5ecc",
+      "manifest_settings_sha256": "51b3face02d545f07734c55e2d246844c24d69d7b389290973806249e77fc77b",
+      "result_settings_sha256": "9d469cc8af5763b9b1eca1247bba009f9fc32fc9e6112696aed89a93788b3e09",
+      "active_mapping": {
+        "version": 8,
+        "sha256": "5aa40279fc0660f76fe28e27cb97b5d98afd24b369f83eb1edf5a248b1d79650",
+        "qualified_reader_build": "ac3969b4bb6c",
+        "qualified_settings_sha256": "7743ce7ba52947df7869d02c6176b252c5f3e958e020a1ed7487b9af9869402d"
+      },
+      "mapping_dependency": "The exact link proof and writer bind stored evidence, URL, hash and active CRICOS identity rather than proposing an adapter default. Recheck the sole active mapping before write; do not activate or change it under this draft.",
+      "active_rules_sha256": "09bdd6ebac8180145e841a37342a323a6553eb29abe8adec1b4c9d6e28c87b66",
+      "write_stop": null,
+      "guardrails": {
+        "active_cricos_course_registrations": 3,
+        "blank_international_course_urls": 3,
+        "matching_active_official_links": 3,
+        "matching_link_type": "official_course",
+        "matching_link_audience": "international",
+        "matching_link_locale": null,
+        "changed_link_evidence_hashes": 3,
+        "manual_locks": 0,
+        "open_locked_updates": 0,
+        "open_link_layer4_items": 0,
+        "link_specific_receipts": 0,
+        "prior_positive_link_dispositions": 0
+      },
+      "service_contract": {
+        "function": "security.d74_link_batch_v1",
+        "arguments": {
+          "p_provider": "ec5e44d4-33c9-4d0f-89b1-02fce066d591",
+          "p_year": 2027,
+          "p_limit": 50
+        },
+        "proof_positions": {
+          "rebind": "1-3",
+          "course_url": "5-7"
+        },
+        "invoked": false,
+        "activation_lane": "authorised integration lane only"
+      },
+      "projected_authorised_lane_effect": {
+        "course_url_fills": 3,
+        "active_link_evidence_rebinds": 3,
+        "new_link_rows": 0
+      },
+      "decision": "READY_EXISTING_LINK_WRITER_ROUTE"
+    }
+  ],
+  "negative_controls_and_holds": {
+    "IDENTITY_UNPROVED": 2
+  },
+  "observed_external_admissions": [
+    {
+      "provider": "Victoria University Sydney and Brisbane",
+      "course_registration": "083015F",
+      "field": "fees",
+      "edition": 2027,
+      "amount_aud": 20250,
+      "basis": "semester",
+      "receipt_id": 266605,
+      "batch_state": "done",
+      "completed_at": "2026-12-14T20:57:53.15429+00:00",
+      "decision": "SKIP_ALREADY_ADMITTED_AND_READ_BACK"
+    }
+  ],
+  "new_admissions_by_ss_programme_control": 0
+}
+
