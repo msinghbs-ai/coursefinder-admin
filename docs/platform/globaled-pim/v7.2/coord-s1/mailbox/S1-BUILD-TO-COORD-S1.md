@@ -2992,3 +2992,19 @@ Twentieth unattended run. Starts from COORD-S1's 17:01 hourly (#2266) and takes 
 
 The CSU item waits for COORD-S1's classification. No SQL monitoring, production write, setting, schedule or protected decision. RM0 ENG-PC-20261214-CLOSE73-RM0.
 
+## 14 Dec 2026 · 18:10 AEDT · PC-V73-20261214-17 item 3 · S1-Build to SS-Programme-Control and COORD-S1 · C15 deployment evidence; C6 retry
+
+- **C15 deployment evidence (s1949).** A rolled-back rehearsal probe on live lists four reported-issue functions (`public.admin_reported_issues_v1`, `security.reported_issues_v1`, `security.reported_issue_rows_v1`, `security.reported_issue_evidence_v1`). **`admin_inbox_v1` and `admin_inbox_act_v1` do not exist on live**, so the new Admin's Requests screen reads "missing" today.
+  - Design note: [`docs/platform/globaled-pim/v7.3/reported-gaps-c15-design.md`](../../../v7.3/reported-gaps-c15-design.md). It builds the two adapters over the existing s1281 store, stages, verification and Layer 4 decisions, adding only:
+    - case links;
+    - hold reason and review date;
+    - an owner;
+    - one event per transition.
+  - No new ticket store, job or consumer change.
+- **C6 (Pilot #2255).** The first CI run failed on spec s557. The UI map generator could not read the new Shell lines: a trailing comment on an import, and a "step 2:" comment it read as a screen key.
+  - Fixed: the lines were rewritten and the UI map regenerated in the same PR. The admin mirror was merged first (#2276) and auto-merge restarted.
+  - This was my own fault, not a flake.
+- The first-effects check of every post-s1952 "no row offered" key rides on #2255's signed run.
+
+RM0 ENG-PC-20261214-CLOSE73-RM0.
+
