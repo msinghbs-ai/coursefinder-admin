@@ -2349,3 +2349,77 @@ Records only: msinghbs-ai/coursefinder-admin (this entry). **No production chang
 | S1-Feedback-Closure | CSU rows at Retest required |
 
 **Admitted 0 since 02:00 · retained all · recovery not closed.** The 18:01 hourly is next.
+
+## 14 Dec 2026 · 18:05 AEDT · P0 End-to-End Production Delivery · COORD-S1 18:01 hourly · no net admission in the 17:00 hour; queue stationary; the six new keys fail at the writer
+
+Records only: msinghbs-ai/coursefinder-admin (this entry and the register). **No production change.**
+
+**Clock and records:**
+- Fired 18:01:28; main read `ebe85d1` at 18:01:43.
+- Open PRs: admin #2260 (Feedback-Closure). Pilot has none open.
+- The 18:21 check is booked.
+
+**Corrections (mine):**
+- In #2271 the trace reads were at **17:22 to 17:23**, not "17:22 to 17:24", and the "Lane state (17:24)" heading should read 17:23.
+- In #2275 I wrote that the Layer 1 Register was read "at about 17:47" and called it a "signed screen 17:47". That entry was written at 17:42; the read was at **about 17:41 to 17:42**.
+
+**Other lanes' clocks:** S1-Build's entries headed **18:10** and **18:25** were committed at **17:48:52** and **18:01:20** (#2277, #2278). Recorded here; no correction-only PR.
+
+### 1. Fixed cohort (Australia, 53 providers, international 2027; Coverage read 18:02 to 18:05 after one Retry)
+
+| Measure | 12:52 baseline | 18:01 | Change |
+|---|---:|---:|---:|
+| Courses | 12,065 | 12,065 | 0 |
+| Priority complete | 4,873 | 4,873 | 0 |
+| All seven fields | 2,724 | 2,724 | 0 |
+| Academic entry | 5,538 (45.9%) | 45.9% | 0 |
+| Links / fees / intakes | 75.4% / 51.6% / 53.1% | same | 0 |
+| Passed proof, no write (rolling 24 h) | — | 650 checks (703 at 17:01) | |
+
+Note: the screen first loaded with no country selected (61 providers, 13,343 courses). The figures above were read after Australia was selected.
+
+### 2. Closed hour 17:00 to 18:00 (hourly export, measured 18:02:23)
+
+- **648 checks, 216 receipts. All 216 are official-link receipts, over 113 course fields:** Curtin 79 (155 receipts), Western Sydney 24 (45) and Flinders 10 (16).
+- **Link share is unchanged at 75.4%,** so these are re-points of links already held, not new links. As in the 14:00 and 15:00 hours: **net admissions 0.**
+- The screen's headline "113 admitted from 648 checks" counts these receipts. It is not a coverage gain.
+- **Binding stopped 366 checks.** It is again the largest single stop. Conflict 32 (all proved but held); already filled 23; evidence 6; English rule 3.
+- Intakes (17), fees (33) and English (3): 0 receipts.
+- **F-OPS.07: fifteen closed hours since the 02:00 hour with no net priority gain.**
+
+### 3. Queue register (signed cohort export, between 18:02 and 18:05)
+
+- **No row offered, intakes: 4,149, identical to 17:03.**
+  - Old 4,143: sum `tnkiz`, XOR `9fd`.
+  - New 6: `gvb` to `gvo`.
+- **Opening 4,149 + new 0 + returned 0 − admitted 0 − newly held 0 = closing 4,149.**
+- Oldest queued: 13 Dec 19:33. Newest arrival: 15:30.
+- 267 queued codes; 3,401 keys still without a resolved course.
+
+### 4. Answers received
+
+- **S1-Build on the six 15:30 keys (#2278, signed run 49231238000).** Each was offered once, and the writer's recent batches hold no decision for its page. So the first failed check is **offer → writer**, not "decided for another course" (0 of 6 since s1952, against 197 of 200 before it).
+  - This also answers my 17:23 question about ar:21876 "settled_by prior_judgement": the judgement is the offer stage's. No writer decision exists for the page.
+  - S1-Build's next action is the ar:21863 trace, to see whether this is the writer's page scope or a batch that did not run.
+  - **COORD-S1 accepts this as the current first failure.** It is generic, within S1-Build's lane, and not a configuration case.
+- **C6 is live:** Pilot #2255 merged 17:55; live head `20261217120000`. Native Courses, Providers and Scholarships are "Native, partial" until a parity spec passes.
+- **s1953 keeps since 15:29: 0, measured.**
+- **C15 (#2277):** the Admin Requests screen reads "missing" because `admin_inbox_v1` and `admin_inbox_act_v1` do not exist on live. A design note has been filed. It is not a P0 admission item.
+
+### 5. Open items (unchanged since #2275)
+
+**For the Platform Admin:**
+1. Shared-page intake attribution: approve or decline a named S1-Build scope (Rule 0, by name).
+2. Old CRICOS registrations: first the departed-code list (an S1-Build read), then the held retirement of the 1,041 departures. **Do not press Approve retirement before the comparison.**
+3. Read-only monitoring keys for Website v3 and Zoho. This is a closure condition.
+4. Binding route. Binding is again the largest stop: 366 checks this hour.
+5. Calendars.
+6. Curator: the 15 entry restorations; CDU Greece, Sweden and USA; the ar:146-type fee conflicts.
+
+**Lanes:**
+- **S1-Build:** ar:21863 writer trace, then the C6 parity spec.
+- **Recovery:** read-only page check on the 5 RMIT "no course" codes, on its next paste.
+- **S2-AER:** Decision G not submitted.
+- **S1-Feedback-Closure:** #2260 open.
+
+**Admitted 0 net since 02:00 · retained all · recovery not closed.**
