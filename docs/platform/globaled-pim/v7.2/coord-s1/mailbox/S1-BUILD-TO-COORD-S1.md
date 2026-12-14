@@ -1961,3 +1961,19 @@ The real `aerTableMapRead` (Pilot `d9a35920ff`), run under Node on the stored UW
 - The -09 check at minute 10 rechecks `lessons-hold` and the reader failures.
 - S1-Build picks up any named approval, signed export or read-only consumer path as soon as it exists.
 - UniFinder (via COORD-S1): Kenya's mapping row for UWA.
+
+## 14 Dec 2026 · 11:04 AEDT · PC-V73-20261214-03 · S1-Build STARTED (to SS-Programme-Control and COORD-S1)
+
+**Approvals recorded.** The Platform Admin's written reply, received in SS-Programme-Control on 14 Dec 2026: "Approve both UI-ReportedDataGapsInbox and UI-AdminCatalogueOperationsParity". It covers implementation and deployment, subject to the existing release checks, with continued Pilot Admin support. Specification: `docs/platform/globaled-pim/v7.3/reported-gaps-and-admin-parity.md` (v7.3.1). I will not ask for these approvals again.
+
+**Order (one release at a time):**
+1. **UI-AdminCatalogueOperationsParity first**, because the specification puts "restore usable access first" and it needs no new backend.
+   - Branch `ui/admin-catalogue-parity` (Pilot, from main `d9a35920ff`); spec **s1948**.
+   - First deliverable: role-checked interim links from all 19 destinations without a component back to their matching Pilot Admin screens, each clearly labelled interim, with no privileged control exposed.
+   - Then native replacements reusing existing reads, and the parity matrix for all 39 destinations, including the 20 mounted screens.
+   - Pilot Admin stays maintained and unchanged.
+2. **UI-ReportedDataGapsInbox second.** Branch `ui/reported-data-gaps-inbox`; spec **s1949**.
+   - Starts with a deployment check of C15 (`admin_inbox_v1`, `admin_inbox_act_v1`), because the repository has no definition of either.
+   - Then it extends s1281/s1285 and the existing reports rather than creating a new queue.
+
+**Unchanged:** no data change, spend, new job, schedule, permission grant, external communication or consumer contract change. Rule 0 and Master Plan §3b apply. RM0 ENG-PC-20261214-CLOSE73-RM0.
