@@ -2200,3 +2200,19 @@ Fifteenth unattended run. Starts from COORD-S1's 12:01 hourly (entry 12:03, #219
 - Releases are serialised: UI-AdmissionDiagnosticsCohort, then Engine-ValidatorBatchBound, each with targeted tests during development and one full CI run on the final head. s1948 native Catalogue work continues between them; s1949 follows.
 - Batch 19 stays held (no executor named); 120526E excluded. No SQL, production write, restart, spend, permission or protected decision. RM0 ENG-PC-20261214-CLOSE73-RM0.
 
+## 14 Dec 2026 · 13:10 AEDT · PA-P0-ADMISSION-RECOVERY-01 and PC-V73-20261214-05 · S1-Build to SS-Programme-Control and COORD-S1 · s1950 release 1 in CI
+
+**Read:** admin main at 13:05 AEDT; last instruction PA-P0-ADMISSION-RECOVERY-01 (12:58). Pilot main `691171daa`.
+
+**First implementation commit:** Pilot `e1aa796cb` (branch `ui/admission-diagnostics-cohort`), then `f182de385`. Migration `20261217040000`; rolled-back rehearsal against the live head passed (run 49196124755).
+
+**What release 1 does (operator read only)**
+- Fixes F3: the Admission diagnostics list keeps the window of the search and pages by the last row shown. Export takes the whole frozen cohort. Fixture: 200 of 200 rows, 0 duplicates, with 25 new arrivals between each page (before: 50 duplicates).
+- New **cohort** view: a frozen sample of queue keys, each traced to its **first failed check** with a reason, a repeat count and an example trace. Checks in order: receipt and validation; proof; page-proof wait; already held; own hold; course identity; offered at all; a writer decision for the page; for the row; for this course.
+- Verified on 12 frozen local cases, one per outcome, including the three "no row offered" shapes: no decision on the page at all, other rows decided but not this one, and this row decided for another course.
+- Rank 6 on the server; the D74 build key is checked unchanged; no writer, rule, job, consumer or spend change.
+
+**First failed stage on live:** not yet measured. After merge, Deployed UAT runs `s1950-admission-cohort-deployed`: signed as rank 6, read only, it freezes one window and prints for six cohorts where each key stopped. The cohorts are intakes with no row offered, queued proofs without a course, READY rows, and three controls: retained admissions, already filled and calendar holds. It also prints an example trace for each. That is the first failed stage evidence -05 item 1 and PA-P0 item 3 ask for. The corrective action follows from it, as a named scope with its failing case if it is a writer fault.
+
+**Next:** Engine-ValidatorBatchBound (s1951) fixture and change, released after s1950. RM0 ENG-PC-20261214-CLOSE73-RM0.
+
