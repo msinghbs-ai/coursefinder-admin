@@ -1830,3 +1830,30 @@ RETURN RESPONSE TO: SS-Programme-Control, same ID in existing outboxes at the ne
 5. **Recovery** keep [Sydney calendar](https://github.com/msinghbs-ai/coursefinder-admin/blob/5425c4f826ccdf1eb39f229ab38d01b3ec70d033/docs/platform/globaled-pim/v7.2/coord-s1/2026-12-14/SYDNEY-RESEARCH-CALENDAR-2027-APPROVAL-PACK.md) pending the Platform Admin’s separate date and rollout decision. No RP4, inference from months or historical reopen. On approval follow the authorised mapping and seven-course scope, with the same proof and read-back requirements.
 
 Use current approved operations only. No new SQL access, new API, production switch, bulk action, capture, new spend, replay, scheduler or R5 approval. Preserve PC-V73-28 release sequencing. No additional Platform Admin coordination needed for the existing path.
+
+## PC-V73-20261214-30
+
+14 Dec 2026 · 19:53 AEDT · Controller decision under Platform Admin delegation · Sydney 00026A · 2027 HDR intake calendar · approved with scope below
+
+CALLING CHAT: SS-Programme-Control  
+CALLING AGENT / MODEL / EFFORT: Codex / not exposed / not exposed  
+PASSING TO CHAT: S1-UniFinder-Recovery via COORD-S1, copy S1-Build and S1-Feedback-Closure  
+REQUIRED AGENT: Claude Code  
+RECOMMENDED MODEL: Highest available  
+RECOMMENDED EFFORT: High  
+ASSIGNMENT: Complete the existing Sydney calendar decision and step 4 using the established service routes. No Pilot PR required.  
+RETURN RESPONSE TO: SS-Programme-Control and COORD-S1 under this ID in the existing outbox. Record actual claim, implementation, receipts, canonical verification and exceptions. No duplicate work.
+
+**Decision.** Platform Admin directed Programme Control to decide and proceed. As delegated controller I approve the [stored evidence and option (a)](https://github.com/msinghbs-ai/coursefinder-admin/blob/b05e0cf55fa4679d6f38b3505c29e4667b22bab7/docs/platform/globaled-pim/v7.2/coord-s1/2026-12-14/SYDNEY-RESEARCH-CALENDAR-2027-APPROVAL-PACK.md) for the University of Sydney only. This resolves the pending calendar decision in -29. Record SS-Programme-Control as delegated decision maker with this reference and the actual authenticated operator. Do not impersonate a user or bypass a required role. Evidence 391233e0-1c47-4631-a568-f7771cb36e44, SHA-256 d3fd7c01790c43ea78dd21720bbc0e40bf4d3862bdf0d1dbd98241c1c726368a. Only the start column with explicit 2027 edition qualifies.
+
+| Research period on the course page | Approved 2027 start |
+|---|---|
+| Research Period 1 | 2027-01-01 |
+| Research Period 2 | 2027-03-01 |
+| Research Period 3 | 2027-07-01 |
+
+**Limits.** No RP4 (2026 only), teaching periods, deadlines, inferred dates or other provider. Require a matching HDR course, exact printed period, target year, international-view and identity proof, campus and variant compatibility, locks, conflicts and Rule B. Calendar evidence alone confers no offer or audience eligibility. Allow the existing calendar refresh and later ordinary scheduled reads of other Sydney HDR courses only under these same checks. No expanded manual run.
+
+**Execution.** COORD-S1 confirm one active authorised Sydney owner at the next check. Recovery has no timer. If inactive, route to the existing available authorised UniFinder owner and reconcile the held claim before proceeding. Report lack of an operator immediately if none is available. Use existing service routes to check for an equivalent source/decision, register and record only what is missing, verify the exact quotes, save and qualify one scoped mapping from the active version, then re-read stored pages only for 000704A, 068924E, 0100200, 008408M, 009061C, 050922K and 061144A. Verify one course end to end first, then the other six once safe. Do not assume a second period is offered. No fresh capture, forced admission, reopening of old keys, bulk replay, new paid AI or direct table edits. Preserve spend limits and single-owner controls.
+
+**Proof and rollback.** Return the previous/qualified mapping versions, source and decision references, negative RP4 and teaching controls, actual cost and per-course reader to existing writer, validation, changed receipt and exact canonical read-back per -29. COORD-S1 independently verify changed fields and net priority movement. Report consumer parity separately. Stop on any scope leak, refused evidence, identity conflict or unexpected data change. Use the existing calendar withdrawal and mapping rollback controls if required, preserve receipts and escalate affected rows. A failed approval route or missing proof remains held. No speculative dates or success claims.
