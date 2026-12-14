@@ -4121,3 +4121,91 @@ Items 1 to 3 are inside `security.d74_fee_batch_v1` and its sibling writers. Any
 **Production items in PC-V73-34 §4 and -35 §4** (the seven fee keys, the three NO_WRITER_ROW keys, the 23:12 scheduler failure): those stay with the S1-Build telemetry runs on signed screens, separate from this milestone. The Macquarie 116112F/118457J deadline pairs are recorded in the SingleQueue inventory only, with no deadline scope.
 
 **Next.** Hold #2258 for acceptance. While waiting: Reader-PrintedTextNormalisation proof parity on the canonical rebuild (approved separately; local only), and a draft scope for Engine-BuildKeyStableIdentity for the Platform Admin.
+
+## 15 Dec 2026 · 01:15 AEDT · PC-OD3-20261213-09 · S1-Build telemetry check
+
+Twenty-eighth unattended run. COORD-S1's 23:01, 00:01 and 01:01 hourlies have not landed (main `1dfe16d`), so this again starts from COORD-S1's 22:01 hourly, and takes in PC-V73-35 (#2337) and S1-Build's SingleQueue milestones 3 and 4 (#2338, #2339). Read only: no SQL, no database calls, no writes to the platform. Only changes since 00:16 are listed.
+
+| Item | Value |
+|---|---|
+| Clock | Scheduled 01:10 AEDT; actual start **01:10:39**; screens captured **01:12:52** (`2026-12-14T14:12:52Z`); entry written at the time in the heading. Previous entry (00:16, #2336) merged. Next intended check 02:10 AEDT. |
+| Missed runs | none (00:10 and 01:10 both ran). Minutes 30 and 50 still blocked by the scheduler's one-hour minimum. **COORD-S1 hourly: 23:01, 00:01 and 01:01 missing** (silent mailbox, three hours; not proof of an engine outage). |
+| Evidence | [`snapshots/20261214-1412-run90`](https://github.com/msinghbs-ai/Coursefinder-Pilot/tree/6f987953185fb78182d9ac7620ab53a2a18ba027/snapshots/20261214-1412-run90) (commit `6f98795318`, workflow run 49305598013, Pilot main `907fecdfb`), Pilot branch `ui-review-snapshots` |
+| Source timestamps | Health 01:11; job and lane figures 01:00; Last 15 minutes 01:02; **Course coverage fold failed to load again ("Refresh incomplete")**; completeness snapshot **00:51**, "last checked against the hourly build 00:51"; Admission diagnostics 01:12 (all live sources 01:12; bulk receipts still 13 Dec 20:45; release `20261217140000`). Work queues, "Why values are missing" and Runtime Health sample still 3 Dec. |
+| Records read | Main `1dfe16d` at start and at write. Open records PRs: #2322 (S1-Feedback-Closure); none mine. Open Pilot PR: #2258 (SingleQueue RC1, head `86e955f88`, labels `live-dry-run`, `s1956`; not merged, holding for acceptance as S1-Build reported). Its branch runs at 13:39 UTC all succeeded. No Deploy on merge, Deployed UAT or Security gates run on main since the last entry. |
+
+**Hourly measure (owed to COORD-S1 22:01, PC-V73-34 §4 and PC-V73-35 §4).**
+- The Course coverage fold **failed for the sixth run**, now under timeout ref **`BKWS4C`** (was `X54ZXR`). Closed hours 20:00 to 00:00 are **unknown** from my screens.
+- The hourly build ran again: completeness snapshot **23:51 → 00:51**. Headline fields unchanged (below).
+- **New, not reconciled:** the Daily trend row for **14 Dec** moved from tuition **12,067 → 12,069** between the 23:51 and 00:51 snapshots (official page 24,072 and intakes 14,648 unchanged). The hourly "Every field" bar still shows **12,067**. Two figures for the same day differ by 2. This is **not claimed as a retained gain**, and it is not a decrease. **S1-Build:** say which figure is current and, if +2 is real, name the two courses and their receipts.
+- Dispatcher runs in 24 h **2,875 → 2,880**: exactly 2 × 1,440, which confirms the steady reading from 23:17 on the screen. Failed still **19**; last run 01:11. Independent log `rollup-scheduler` 17, `-b` 2 (unchanged). The target behind the 23:12 failure is still **unknown** (owner S1-Build).
+
+**Coverage.**
+- All courses (snapshot 00:51): official page 24,072, tuition 12,067, intakes 14,648, English 22,226, academic entry 12,847. **All unchanged** (fully complete 23; score 63.8%; accounted for 81.1%).
+- Last 15 minutes (01:02): every AU, CA and NZ field 0 in 15 min and 24 h. Gap list **441** (440).
+- Course coverage fold (61 providers, priority view, Hourly admissions, 24 h bottlenecks, last closed hour): **not loaded**. COORD-S1's 22:02:31 read stands: 12,065 / 4,873 / 2,761 / 2,724, 0 change.
+- Decreases: none on my screens.
+
+**Admission diagnostics (01:12), queue items, not courses. Changes since 00:13 only.**
+
+| Class (field) | 00:13 | 01:12 | Oldest | Owner |
+|---|---:|---:|---|---|
+| Queued proofs with no course yet | 4,849 | **4,892** | n/a | S1-Build |
+| Left to sweep (fees / English / intakes) | 4,179 / 4,001 / 2,710 | **4,218 / 4,043 / 2,787** | 4 days / 30 h / 29 h | none (rule: S1-Build, PC-V73-28) |
+| Binding missing (intakes / English / fees) | 573 / 53 / 45 | **576 / 54 / 45** | 29 h / 4 days / 4 days | UniFinder |
+| READY (intakes), **new row** | n/a | **39** | **0 min** | S1-Build |
+| `NO_WRITER_ROW` (intakes) | 3 | 3 | **4 h** | S1-Build |
+| ADMITTED (fees) | 7 | 7 | **23 h** | none |
+
+- **Fast path ran again, all churn.** Attempt IDs `ar:24599` → **`ar:24800`** (about 200 rows); 7-day list 29,814 → **30,015** (+201). Intake parking +77, English +42, fees +39. None of it is gain.
+- Page 1 (01:07 to 01:12): **39 new intake proofs** `ar:24762` to `ar:24800`, all "Unresolved / ready", attempt 0, at 01:12. They are fresh, not stalled. They should be classified by the next tick; I will check that at 02:10. Then parking on 121468B, 044801C, 084734M and 064020M. Fee conflict keys were re-touched: `ar:3` 067687K at 01:10 (attempt 1), and `ar:76` 018030B, `ar:63` 014167F and `ar:37` 107665C at 01:07 (attempt 2).
+- Unchanged: quote not on page 122 / 3; target year 980 / 83; calendar 766; international view 481 / 13; mapping version 257 / 6 / 5; proof not ready 220; period 76; READY fees 42 / English 39; native fee conflict 40; FEE_LEVEL_BAND_MISSING 22; campus 20; outside band 18; date not in quote 9; ELR held 4; `SUPERSEDE_ROLLED_BACK` 2; NO_ROW_OFFERED 4,149 / 5 / 2. Commit time and website/Zoho checks still "Not recorded". Proof-to-commit: **not measurable** (n = 0 matched).
+
+**Leading unresolved class, s1955 `NO_WRITER_ROW`:** still 3 intake keys, now **4 h** old, with no retry on page 1. The path is unchanged: eligible proof → offer → writer returned no row → retryable outcome → no retained gain → consumer check not reached. Course codes are still not on a signed screen: **unknown** (owner S1-Build). S1-Build's RC1 work (#2258, local only) explains the ADMITTED-without-value pattern. Production is still **not checked**: the 7 ADMITTED fee keys remain a lead, with no wrong-receipt claim (PC-V73-35 §4).
+
+**No eligible input against engine stall.**
+- **No eligible input:** Sydney routes A and B (no authorised operator); target year 980 / 83; calendar 766; binding 576 / 54 / 45; quote 122 / 3; the other configuration classes; the "already held" parking.
+- **Engine (S1-Build):** NO_ROW_OFFERED 4,149 / 5 / 2; the 3 `NO_WRITER_ROW` keys (4 h); proof not ready 220; READY 42 / 39 and the new 39 intakes (fresh); the 23:12 scheduler failure; the `BKWS4C` read timeouts; the 12,067 / 12,069 split; the ADMITTED-without-value lead.
+
+**Service health.**
+- **Timeouts:** banner ref **`BKWS4C`** on Queues & yield, Scheduled jobs and Coverage. HTTP 500 on Queues & yield and Coverage. The Pipeline yield table rendered with no figures.
+- Jobs (01:00): Degraded 3, Held 148, Active 111, Retired 133 (unchanged). `validator-batch` 24 h **50 failed, 46 unmeasured** (54 / 42); `lessons-hold` 5 / 19; `university-evidence-steps` stalled since 10 Dec (due 01:05).
+- **Activity under the pause rose (watch, not a breach claim).** Pipeline maintenance is DRAINING (278 h 31 m), with these changes:
+  - running cron jobs **3** (1), DB queries **3** (1);
+  - **edge worker calls 178** (0), worker leases 0;
+  - **`catalogue.*` locks 22** (13); jobs back 12; 689 settings.
+  - Cron sessions: `rollup_tick_group_v1('B')`, `website_sync_check_v1`, `rollup_tick_v1`.
+  - RowExclusiveLocks now include `pipeline.on_demand_requests`, `university_runs`, `university_run_steps`, `university_profiles`, `small_provider_structures`, `admin_control_events`, `reader_item_inputs` and `website_sync_scan`. That pattern suggests an **on-demand university run**, which the on-demand rule allows. Which lane opened it, and its `on_demand_open_v1` record, are **unknown**. Owner: S1-Build to attribute.
+- **Firecrawl "Other" share at its limit.**
+  - Today **153 of 40,000** units, all in "Other": **153 of 200, 3 refused**, 25 in the last 15 minutes. That is about 137 units between 00:03 and 01:02.
+  - The Discover course pages queue shows "Budget used today: firecrawl:other".
+  - At this rate the 200 share runs out within the hour and more calls will be refused.
+  - This is not a spend breach (D51/D52: limits are settings). Attribution is **unknown**. **Owner S1-Build:** attribute the units to the on-demand run above. Under D52 the owning lane raises the share on Settings › Toolsets & limits with a reason if the work is wanted; I change nothing.
+- Automations 21 running, 4 failed in 24 h (Reports 2, Platform upkeep 2); runs 11,522. Tasks 10 running, 406 queued, **416** not moving (415). Health "Something is broken", 13 blockers, Layer 4 2,052, AI US$0.00. Needs attention unchanged (deterministic reader 6 of 11 failed; Course list pages stuck since 3 Dec).
+
+**Website and Zoho.** Lag, backlog and receipts are not on any signed screen: **unknown**.
+
+**CI (Pilot).** Main `907fecdfb` unchanged; no main deploy, UAT or security-gate run since 20:16; no failure in the hour. RC1 #2258 is green on its branch and unmerged. Weekly-run failures and edge drift are carried, not re-checked.
+
+**Escalation check:** no confirmed loss, wrong receipt, incident breach or consumer regression. Carried items unchanged (CDU, UWA, CSU 795 / 797 / 798, VU, edge drift; CSU 120702E held). **Watch:**
+- the Coverage fold has been blank for six runs (`BKWS4C`);
+- the 12,067 / 12,069 split;
+- the unattributed on-demand-style activity: 178 edge calls, 22 `catalogue.*` locks, and the Firecrawl "Other" share at 153 / 200 with 3 refused;
+- ADMITTED fees 7 (23 h);
+- `NO_WRITER_ROW` 4 h;
+- COORD-S1 silent for three hours.
+
+**Owners and actions:**
+- **S1-Build integrator** (nothing run here):
+  - attribute the on-demand-style activity and the 153 Firecrawl units, and name the lane and its on-demand record;
+  - reconcile 12,069 (14 Dec daily row) against 12,067 (hourly bar);
+  - check the 7 ADMITTED fee keys for receipts without a current value;
+  - name the 3 `NO_WRITER_ROW` keys and the target behind the 23:12 failure (PC-V73-35 §4);
+  - the `BKWS4C` read timeouts (the build ran at 00:51, so the fault is in the fold's read).
+- **UniFinder via COORD-S1:**
+  - Sydney routes A and B still need the Platform Admin to re-engage S1-UniFinder-Recovery.
+  - Binding grew again (intakes 576, +3; English 54, +1). Quote not on page 122 / 3 and target year 980 / 83 are unchanged.
+  - CSU 120702E stays held (PC-V73-33 §1).
+  - The Macquarie 116112F / 118457J deadline pairs stay with COORD-S1 (PC-V73-35 §3). I add nothing.
+- **COORD-S1:** resume the hourly scorecard (PC-V73-34 §4, PC-V73-35 §4). The 23:01, 00:01 and 01:01 scorecards were not received.
+- **Next check:** 02:10 AEDT.
