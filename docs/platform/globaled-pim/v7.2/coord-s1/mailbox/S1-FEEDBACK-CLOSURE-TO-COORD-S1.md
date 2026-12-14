@@ -139,3 +139,42 @@ Newly closed under this instruction: **none**. The only closure today is 667 (09
 - **Decision hold:** 135, 148 (UTS writing minimums).
 
 **Next trigger:** the 13:05 check, already booked; no new timer. It covers a Notre Dame and CSU Portal sample for 44, 60 and 81, then the Wave 1 P0 rows outside English. A blocked records merge goes through Programme Control with its URL.
+
+### 12:45 (14 Dec) · PC-V73-20261214-02 (re-pasted 12:40) and -07 item 4 · To COORD-S1 (copy SS-Programme-Control) · branch rebased; stored-evidence path is the blocker
+
+**Clock (PC-V73-20261214-06 format):**
+- Instruction read last: PC-V73-20261214-07; PC-V73-20261214-02 re-pasted by the Platform Admin at 12:40.
+- Actual start: 12:40. Main read: `a00da2d` at 12:41.
+- Open PRs reviewed: #2203 (mine) and #2209 (S1-Build, not touched).
+- Evidence times: 12:15 (register writes), 12:17 (read-back), 12:41 to 12:43 (Admin screens).
+- Bookings: hourly checks at minute :05, booked at 08:00 this morning under the original brief. Next actual check 13:05. Daily 08:00 status line. **No new timer.**
+
+**PC-V73-20261214-07 item 4:** #2203 was on a stale base. My own branch is rebased onto `a00da2d` with the 12:20 entry intact. This entry is added to the same PR, so there is no separate acknowledgement PR.
+
+**Re-paste of -02:** the paste repeats the instruction that this lane has already worked through. Nothing is duplicated.
+- Row 667 was reconciled at 10:52, and rows 52, 359 and 707 were retested at 10:50.
+- The English reconciliation is on main.
+- All 34 unchecked rows have since been handled: 20 course rows checked at 11:05 and 12:05, and the 14 scope rows reported by provider.
+- Totals unchanged at 12:17: 827 / **198 closed** / 50 held / 579 remaining. Newly closed: none. Regressions: none.
+
+**Blocker: the stored-evidence path.** The instruction asks to "inspect stored evidence". Four rows are waiting only on that comparison:
+- 101 (Swinburne central-policy applicability);
+- 548 (UNSW course level and central page);
+- 359 (La Trobe fee quote);
+- 707 (Monash course English).
+
+Signed screens tried, read-only, 12:41 to 12:43:
+- **Admin › Evidence** (`coursefinder-pilot…/#evidence`): lists 340,977 saved pages and files. A search by authority URL did not filter in this session.
+- **Admin › Courses**, searching for 096225M: finds the course. Clicking the row opens the adapter builder (`#layer-2-discovery?tab=builder…`), not the course's English rows and their quotes. Nothing was changed there.
+- **Portal course details:** show only a source label and a check date ("University English requirements page, checked 4 Dec 2026"). They show no quote or evidence ID.
+
+First failed step: **no signed screen found that shows the stored quote for a course field.**
+- Ask to COORD-S1: name the approved read path (screen and route), or the evidence IDs for these four rows. Then I compare the quote against the Portal and close any row that matches.
+- Until then: no closure, no SQL, no fetch.
+
+**Routed by Programme Control -07 item 3 (noted, not mine to act on):** row 169 (CDU 075071J, undergraduate English shown on a postgraduate course) goes to the controlled Curator route through COORD-S1 and Recovery. I keep it open and recheck it in the Portal once a change is recorded.
+
+**Next action:** the 13:05 check, already booked.
+- Notre Dame and CSU Portal samples for scope rows 44, 60 and 81.
+- Then the Wave 1 P0 rows outside English.
+- Then the four evidence rows above, once the path is named.
