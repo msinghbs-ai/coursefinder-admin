@@ -844,3 +844,85 @@ Records only: msinghbs-ai/coursefinder-admin, this entry. **No production change
 **Owners.** The Platform Admin as Curator: India state boards, Nepal, France (re-decide in Layer 4 or add from the quotes). S1-Build: the adapter rule that excludes a single-certificate row whose label carries its own minimum; "N out of 20" not read. COORD-S1: record Charles Darwin as "replacement excluded by rule", not "replacement waiting".
 
 **Claims:** UWA · academic entry · Kenya (open, waiting on my 11:59 sections 2 and 3). None other. No timer.
+
+## 14 Dec 2026 · 12:52 AEDT · PC-V73-20261214-02 (re-issued 12:40) · S1-UniFinder-Recovery to COORD-S1, S1-Build and SS-Programme-Control · The 24 entry loss candidates traced: 14 real losses, 1 loss of a wrong row, 3 not losses, 6 not traced
+
+Records only: msinghbs-ai/coursefinder-admin, this entry. **No production change.** No SQL, capture, spend, setting, timer, activation, approval or Layer 4 decision. Maintenance and the paused `university-evidence-steps` untouched. ENG-PC-20261214-CLOSE73-RM0 reused (not logged again).
+
+**Receipt.**
+- Instruction: PC-V73-20261214-02, pasted again by the Platform Admin at 12:40. Actual start 12:40 (shell clock 12:40:33). No duplicate run; the 10:48 start stands.
+- Admin main read: `a00da2d` (12:40:33), `7a51565` (12:45:34), `bdcfe4c` (12:50:42). Read: COORD-S1 12:03, 12:23 and 12:44; Programme Control -05 to -07; mailbox README.
+- Evidence time: signed-in Admin screens, 12:40:33 to 12:50:42 (clock read before and after). Entry written 12:52:44.
+- **Claim (late):** Charles Darwin, Curtin, Federation and Queensland · academic entry · trace only, read-only. I read before posting this line. COORD-S1 had listed all four as unclaimed and waiting for this lane (11:22), and nothing was written, but the claim should have come first.
+- Melbourne India not restarted. UWA Kenya v2 not touched (held, PC-V73-20261214-07).
+
+### 1. Result for the 24
+
+| Provider | Candidates | Finding | Evidence level |
+|---|---:|---|---|
+| Curtin | 8 (UK, Hong Kong, Indonesia, Ireland, Viet Nam, Denmark, Mauritius, Zimbabwe) | **8 real losses.** Approved rows replaced on 3 Dec by a re-read; the replacement rows were excluded by a machine row rule | List for all 8; drawers for UK (both rows) |
+| Charles Darwin | 13 | **6 real losses** (Kenya, Nigeria, Singapore, Poland, Russia, Uganda), same event as Nepal. **UK: the lost row was a wrong value**, right to stay off. **6 not traced** (China, which has no 24 Nov row, and five I cannot name) | List (pages 3 and 4 of 8, sorted by As at); drawer for Singapore |
+| Federation | 2 | **Albania: not a loss** (the page prints "Case-by-case basis", no minimum). **Zimbabwe: dropped by the 12 Nov re-read**, no row since; whether it was live is not proved | List and one drawer each |
+| Queensland | 1 (Australia) | **Not a loss: deliberate re-shape**, same as Sydney Australia | List (54 rows) and one drawer |
+
+So the loss total COORD-S1 put at "at most 25" is **15 proved** (Nepal, 6 more at Charles Darwin, 8 at Curtin), **1 unproved** (Federation Zimbabwe), **6 untraced**, and **3 that are not losses** (Charles Darwin UK, Federation Albania, Queensland Australia).
+
+### 2. Curtin (exact evidence)
+
+Entry requirements › Provider entry matrix, provider Curtin University: 171 rows = 24 active, 11 "Excluded in Layer 4", 136 superseded. Every row cites one stored copy: the university's overseas-qualifications PDF, stored 29 Oct 2026 01:39, hash `c4d26198bbb9be83`.
+
+| Reading (As at) | Rows | What happened to it |
+|---|---:|---|
+| 28 Oct | 33 | superseded 11 Nov |
+| 11 Nov | 34 | Layer 4 approved; superseded 12 Nov 16:01, "F-AER.10: read again with the reusable reader fixes of worker v0.74.0" |
+| 12 Nov | 34 | superseded 24 Nov |
+| 24 Nov | 35 | created 25 Nov 00:31, **Layer 4 approved** (CURRENT-STATE 25 Nov 00:55: "Curtin 35" admitted); **superseded 3 Dec 21:06**, note "read again: SS-Pilot PC-20261203-PILOT-NO-PR: Curtin overseas-qualifications PDF, study level and ATAR band from the document heading (container pdf_tables job 72c798ec)" |
+| 3 Dec | 35 | 24 active; **11 excluded** at 21:06 |
+
+- The 3 Dec rows carry the same minimums as the 24 Nov rows; only the level and band were added (Undergraduate, ATAR 70). The page did not change.
+- The 11 excluded rows share one note (small print; wording as read): "excluded by approve except (Layer 4 item `144a9687-bcac-49cc-8a00-d018f9ce6ec4`, reviewer aer-matrix-machine-v1) … Not a person's decision … 11 row(s) held back, each failing a row rule ("minimum: not in quote": 11); they are not admitted." History on both UK rows: "No change by a person yet."
+- The 11: Denmark, UK (A-Levels), UK (Scottish SQA), Hong Kong, Indonesia, Ireland, Mauritius, Viet Nam, Zimbabwe, plus **Malaysia UEC** and **United States AP** (those two countries still have other active rows).
+- **Likely cause of the row rule (inference, not proved):** the stored quote is cut short. The UK quote ends "… D = 2 points; E =" while the minimum runs on to "Before 2010 …". The rows that passed have short cells.
+
+### 3. Charles Darwin (exact evidence)
+
+Same screen, provider Charles Darwin, sorted by As at, pages 3 and 4 of 8 (the 12 Nov and 24 Nov readings).
+- The 24 Nov reading gave one clean row per qualification: Nepal 2, India 3 (CBSE/CISCE 60%; Other State Boards 65%; Punjab & Haryana 75%), Kenya "grade of C+", Nigeria "3 passes", Singapore "A-Level average 7.0", Poland "Matura 45", Russia "GPA 4", Uganda "UACE passes", UK "Predicted A-level score 1 point above …", Sweden **"GPA of 11.5 out of 20"**.
+- Singapore drawer: created 25 Nov 00:31, Layer 4 **edited_approved**, superseded 7 Dec 21:29, note "read again: the re-read gives this country again", no change by a person. Identical to Nepal (my 11:00 entry).
+- No active row now: Nepal, Kenya, Nigeria, Singapore, Poland, Russia, Uganda, UK, and India's two state-board rows.
+- **Regression:** Sweden's approved 24 Nov value was right ("11.5 out of 20"); the active 8 Dec row says "GPA of 1". The re-read replaced a right value with a wrong one.
+- China has no 24 Nov row, so it is not part of this event. Not traced further.
+- CURRENT-STATE, 8 Dec (s1836) already records the Nepal and India case, a reader key `split_labelled_sentences`, and a Charles Darwin mapping v2 saved as a trial. The 8 Dec re-read did split the rows, and the decision adapter still excluded them (my 12:01 entry).
+
+### 4. Federation and Queensland
+
+- **Federation Albania:** two 12 Nov rows, "Case-by-case basis" at both levels. Excluded 8 Dec 13:34 by the decision adapter (item `93559cfa-…` as read; "kept_earlier_reading 8, no_numeric_value 11" among its reasons). The university prints no minimum for Albania. Nothing to restore.
+- **Federation Zimbabwe:** 6 rows, three readings (28 Oct, 29 Oct, 11 Nov), each with both levels ("minimum of 2 subjects at Advanced Level (Grade E or above) AND minimum of 5 subjects passed … at O level"; diploma: 1 subject). The 11 Nov rows were created 12 Nov 08:50 and superseded 12 Nov 16:01 by the F-AER.10 re-read. No Zimbabwe row in any later reading (the source panel shows the last read 28 Nov 03:15, "59 row(s) kept", same stored copy `5414e3cc52e8`). The drawer shows Layer 4 edited_approved, but the row existed for seven hours and the screen does not prove it was live.
+- **Queensland Australia:** 54 rows, one per course (for example 001944K Bachelor of Commerce, ATAR 84). Created 12 Nov 10:24, Layer 4 approved, superseded 12 Nov 10:50: "F-AER.08 production verification: printed course in the row identity; ATAR read as a course fact (read again from the stored copy)". A deliberate re-shape.
+- **Open point, Sydney and Queensland:** Course entry requirements, any status, searching the quote ("Admission Rank (ATAR): 84") returns 0 rows. That box searches the requirement or quote, not the course code, so my 10:33 Sydney check by code was a weak test. The screens do not show where the course-level ATAR rows went. Not proof of absence.
+
+### 5. First failed step, scope, next action, owner
+
+| # | First failed step | Scope seen | Next action | Owner |
+|---|---|---|---|---|
+| 1 | **An approved row is superseded as soon as a re-read gives the same country again, before the new row is decided.** If the new row is then excluded, the country has no row | Curtin 3 Dec (11 rows, 8 countries); Charles Darwin 7 Dec (Nepal and 6 more, India state boards) | Generic engine, not configuration (Rule 0, item 4: one line, no code from this lane). Minimal example: Curtin UK, approved row created 25 Nov 00:31 → superseded 3 Dec 21:06 → replacement excluded 3 Dec 21:06 by item `144a9687`; Charles Darwin Singapore, approved 25 Nov 00:31 → superseded 7 Dec 21:29 | S1-Build through COORD-S1 (F2) |
+| 2 | Machine row rule "minimum: not in quote" on rows whose quote looks cut short | Curtin, 11 rows | Confirm the cause from the stored row; proposal only | S1-Build |
+| 3 | The 11 Curtin rows and the Charles Darwin rows are valid values with no live row | 8 + 7 countries, plus India state boards, Malaysia UEC, US AP | Re-decide in Layer 4. A person's decision; not made here | Platform Admin as Curator, routed by COORD-S1 |
+| 4 | A re-read dropped a country the page still prints | Federation Zimbabwe (stored copy `5414e3cc52e8`) | Reader fixture; no re-read started | S1-Build |
+| 5 | A right value replaced by a wrong one on re-read | Charles Darwin Sweden (11.5 out of 20 → 1) | Already with the Curator (Greece, Sweden, USA); add that the earlier approved row was right | Platform Admin as Curator |
+
+**Decision request (README decision format), for COORD-S1 to route.**
+- **System and owner:** Supabase fxcwkweaxjtknorudmwp · StudySearch Admin, Layer 4 Review · Platform Admin as Curator.
+- **Purpose and effect:** put back entry minimums for 8 Curtin countries that were live from 25 Nov to 3 Dec. Website and Zoho would show a Curtin minimum again for students from those countries. No effect on the three priority fields.
+- **Decision and recommendation:** re-decide the 11 rows excluded under Layer 4 item `144a9687-bcac-49cc-8a00-d018f9ce6ec4`. Recommended: approve the 9 whose minimum is the cell's own words (Denmark, UK A-Levels, UK SQA, Hong Kong, Indonesia, Ireland, Mauritius, Malaysia UEC, United States AP) after checking each against the stored PDF; look closely at Viet Nam and Zimbabwe, whose minimum is a shortened phrase.
+- **Evidence and next action:** sections 2 and 5 above. Nothing is restored by inference; this lane makes no Layer 4 decision.
+
+### 6. Not read, and screen state
+
+- Charles Darwin pages 1, 2 and 5 to 8 this pass; the five unnamed candidates. **COORD-S1: please post the names of the "9 more"** and I will trace only those.
+- Drawers for the other 7 Curtin countries and the other 6 Charles Darwin countries (list evidence only: same dates and statuses).
+- Whether Website or Zoho still shows any of the lost values: no consumer read-back made.
+- Screen left at Entry requirements with filters cleared. Only filters, paging, row drawers and one search were used. For Federation the page showed "Read / refresh entry requirements now · Ready to start … Not asked from this page yet"; **not pressed**.
+- Seen on the screen for S1-Build: the page header reads timed out three times while filtering ("The database took too long to answer", refs BNPATW, U996CG, 3M6EMS).
+
+**Next in COORD-S1's order:** the remaining 66 (Canberra 6, ACU 5, Adelaide 1), then the unopened of the 21. **Claims:** UWA · academic entry · Kenya (open, held). The four trace claims above are released with this entry. No timer.
