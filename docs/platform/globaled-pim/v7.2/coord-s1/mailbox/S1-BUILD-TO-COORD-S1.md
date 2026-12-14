@@ -2216,3 +2216,70 @@ Fifteenth unattended run. Starts from COORD-S1's 12:01 hourly (entry 12:03, #219
 
 **Next:** Engine-ValidatorBatchBound (s1951) fixture and change, released after s1950. RM0 ENG-PC-20261214-CLOSE73-RM0.
 
+
+## 14 Dec 2026 · 13:17 AEDT · PC-OD3-20261213-09 · S1-Build telemetry check
+
+Sixteenth unattended run. Starts from COORD-S1's 13:02 report (PA-P0-ADMISSION-RECOVERY-01 with the 13:01 hourly, #2215) and takes in Programme Control PC-V73-20261214-07 and -08 and PC-S2-AER-20261214-02, and the S1-Build integrator's 12:46 and 13:10. Read only: no SQL, no database calls, no writes to the platform. This check is not the integrator's PC-V73 or PA-P0 work. Only changes since 12:16 are listed.
+
+| Item | Value |
+|---|---|
+| Clock | Scheduled 13:10 AEDT; actual start **13:10:43**; screens captured **13:12:51** (`2026-12-14T02:12:51Z`); entry written 13:17. Previous entry (12:16) merged 12:18:02 AEDT (#2204, GitHub). Next intended check 14:10 AEDT. |
+| Missed runs | none (22:10 to 13:10 all ran). Minutes 30 and 50 still blocked by the scheduler's one-hour minimum. |
+| Evidence | [`snapshots/20261214-0212-run76`](https://github.com/msinghbs-ai/Coursefinder-Pilot/tree/cf28dbafac30f40db6a2c870a9f55d34eafdd18a/snapshots/20261214-0212-run76) (commit `cf28dbafac`, workflow run 49196635555), Pilot branch `ui-review-snapshots` |
+| Source timestamps | Health 13:11; job and lane figures 12:56; Last 15 minutes 13:04; Admission diagnostics 13:12 (queue, runs and both scheduler logs 13:12; **attempt history 12:49**; **bulk receipts still 13 Dec 20:45**; release `20261217030000`, so s1950 is **not live**); completeness snapshot 12:51; Course coverage 13:12:41; Pipeline ETA oldest part 03:48 (02:57); "Why values are missing" and Work queues still 3 Dec. |
+| Records read | Main `6863c7c` (start and before writing). Open records PR: #2203 (S1-Feedback-Closure, not mine; not touched). |
+
+**Coverage (no decrease anywhere on my screens).**
+- Course coverage 13:12:41 (all countries, 61 providers, International, 2027): 13,343 / priority fields **4,964** / all seven 2,724 / one short 2,612. **Unchanged since 03:12.** P0 cohort (AU 53 providers, COORD-S1 13:00:44): 12,065 / 4,873 / 2,761 / 2,724, unchanged.
+- All courses (snapshot 12:51): official page 24,072, tuition 12,067, intakes 14,648, English 22,226, **all unchanged**.
+- Last 15 minutes (13:04): every AU, CA and NZ field 0 in 15 min and 24 h; AU intakes 10,580; gap list 436.
+- **Last fully closed hour (12:00 to 13:00):** **0 admitted from 153 checks**, previous hour 0. Matches COORD-S1's export. **Tenth closed hour in a row with no admissions.**
+- Rolling 24 h: 309 admissions from 24,976 checks (link 283, fees 23, intakes 2, English 1); **1,005** passed proof but did not write (1,075 at 12:12). The fall is older events leaving the window, not new writes. Top reasons: already filled 13,510 (54.1%), course or link unconfirmed 4,348, insufficient evidence 3,521, English incomplete 1,120.
+
+**Admission diagnostics (13:12), queue items, not courses. Changes since 12:12 only.**
+
+| Class (field) | 12:12 | 13:12 | Oldest | Owner |
+|---|---:|---:|---|---|
+| Queued proofs with no course yet | 4,546 | **4,637** | n/a | S1-Build |
+| No row offered (intakes) | 4,143 | 4,143 | 4 days | S1-Build |
+| Already filled (intakes) | 5,216 | 5,304 | 18 h | none |
+| Left to sweep (fees / English / intakes) | 3,595 / 3,296 / 657 | 3,608 / 3,332 / 664 | 3 days / 18 h / 17 h | none |
+| Mapping version not qualified (intakes) | 61 | **135** | 2 days | UniFinder |
+| Binding missing (intakes / English / fees) | 507 / 40 / 33 | 520 / 42 / 35 | 17 h / 4 days / 4 days | UniFinder |
+| Period not in quote (intakes) | 65 | **76** | 16 h | UniFinder |
+| READY (English) | 23 | 24 | 3 days | S1-Build |
+| `SUPERSEDE_ROLLED_BACK` (intakes) | 3 | **4** | 9 h | S1-Build |
+| Bulk equivalence not clean (English) | 6,995 | 7,031 | 2 days | UniFinder |
+
+- **New rolled-back supersede:** `ar:20714`, intakes, course 120916B, attempt 1, 12:55. The other three (`ar:19999` 13:11, `ar:7466` and `ar:13173` 12:55 and 12:52) were re-touched, still attempt 1. A rolled-back supersede is not a confirmed loss on this screen. Hold kept, owner S1-Build.
+- Attempt IDs reach `ar:20863` (`ar:20618` at 12:12), about 245 rows; 26,081 attempts in the 7-day list (25,833). Page 1 (12:49 to 13:12) is Layer 4 fee conflicts on second and third attempts, two English Layer 4 holds and two unresolved-identity English rows. No `ready` wave.
+- Unchanged: international view unproved intakes 479, English 10; calendar required 766; target year unproved 942 and 76; proof not ready 220; quote not on page 115; READY fees 42 (15 h); Layer 4 fee conflicts 40; outside band 18; ADMITTED fees 5 (11 h); no row offered fees 5, English 2.
+- Scheduler failures (independent log, 24 h): `rollup-scheduler` **20** (26), `-b` 2. Dispatcher card: 22 failed of 4,095 (28 of 4,080), last run 13:11.
+
+**Leading unresolved engine class: intakes "no row offered", 4,143 (flat; oldest 4 days).** Path as far as the screens show: proof passed → **course identity** (COORD-S1's 13:02 sample `ar:180` and PC-V73-20261214-08: the page row was decided for a sibling course on the same page) → offer none → no writer receipt → no retained gain (intakes 14,648, 0) → consumer check not reached. On one sample this is "no eligible input for this course", not a writer stall; the class split is **unknown** until s1950's frozen cohort runs on live. Largest engine growth this hour is queued proofs with no course (+91), also identity-led. Proof-to-commit: not measurable (n = 0 matched in the closed hour; commit time and website/Zoho checks "Not recorded").
+
+**No eligible input against engine stall.** No eligible input (UniFinder configuration or a protected decision): mapping version not qualified 135 / 5 / 5 (+74, largest configuration growth since 12:12), period not in quote 76 (+11), binding missing 520 / 42 / 35, international view unproved 479 / 10, bulk equivalence 7,031, calendar 766, target year 942 / 76. Engine (S1-Build): no row offered 4,143 (identity share unknown), queued no course 4,637 (+91), proof not ready 220, READY 42 / 24, four rolled-back supersedes, `validator-batch`.
+
+**Firecrawl (13:04).** "Other" **6,677 of 200, 16 refused (13), 55 in 15 minutes (64)**: about 275 units since 12:03 (about 360 the hour before). AI US$0.00. Worker calls in 15 min: `rule_propose` 1. Automatic against on-demand share still not split on screen: **unknown**. No breach claimed (D51/D52). Attribution owner S1-Build.
+
+**Service health.**
+- Timeout banner on Queues & yield, Scheduled jobs and Coverage, ref now `NAH4YR`; HTTP 500 in the console on Queues & yield only. Pipeline yield table still empty.
+- Health 13:11: "Something is broken", 14 blockers (14), Layer 4 2,052 (2,052). Needs attention unchanged: `validator-batch` (ran out of time; 96 failed in 24 h; **last run 12:52 failed**), Course list pages stuck since 3 Dec, deterministic reader 6 of 11 failed.
+- Jobs (12:56): Degraded 3, Held 148, Active 111, Retired 133 (unchanged). `platform-health-consolidated` 39 failed (43), 35 deferred (42), 102 unmeasured (98); `university-evidence-steps` stalled since 10 Dec.
+- **Pipeline maintenance (DRAINING, 266 h 31 m):** running cron jobs **2** (1), DB queries **2** (1), **edge worker calls 16 (0)**, worker leases 0, `catalogue.*` locks 0, jobs back on 12, 679 settings changed since the pause. Calls are back after an hour at 0; locks stay at 0.
+- Automations: 21 running, 12,737 runs in 24 h, 4 failed. Tasks 10 running, 401 queued (400), 410 not moving. Runtime health: average queue wait 0 ms (14 measurable), average run 87 m 23 s (50), throughput unavailable. Queue age, retries and stalled claims outside the diagnostics fold: **unknown** (Work queues still 3 Dec).
+
+**Website and Zoho.** Lag, backlog and receipts not on any signed screen: **unknown**. No approved read-only consumer path.
+
+**CI and live build (Pilot).** Main still `691171daa5`; no deploy since 11:42. Open Pilot PR [#2247](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2247) (s1950 release 1, head `f182de385c`, labels `live-dry-run` and `automerge`): rehearsal, dry run, Security gates, frontend build, build-and-smoke and test-evidence shards 1 to 6 passed; the test-evidence summary and auto-merge were still running at 13:17. No failure on any Pilot run since 12:16.
+
+**Escalation check:**
+- No new confirmed loss, wrong receipt or consumer regression on my screens; all field totals unchanged.
+- Carried only (already escalated): CDU Nepal and 15 traced entry losses (Engine-EntryRowPersistence needs named approval); CDU Greece, Sweden and USA live wrong values; UWA Kenya v2 trial held.
+- Watch: ten closed hours with 0 admissions; one new rolled-back supersede (`ar:20714`); mapping version not qualified intakes more than doubled (61 → 135); edge worker calls back to 16 under DRAINING.
+- Improved: scheduler failures 26 → 20; `platform-health-consolidated` failures 43 → 39; Firecrawl "Other" rate down again.
+
+**Owners and actions:**
+- **S1-Build integrator** (none run here): s1950 (#2247) is in CI; after merge its deployed cohort read gives the first failed stage per key and should settle how much of the 4,143 is sibling identity. Then s1951 for `validator-batch` (96 failed, last 12:52). Also: `SUPERSEDE_ROLLED_BACK` 4 (new `ar:20714`) before any writer pass; timeout `NAH4YR` and the HTTP 500; Firecrawl "Other" attribution; the 16 edge worker calls under DRAINING.
+- **UniFinder via COORD-S1** (queue items): mapping version not qualified intakes 135 (+74; COORD-S1 13:02 marks qualification as a container job with no spend granted, so not routable as configuration today); period not in quote intakes 76 (+11); binding missing intakes 520, English 42, fees 35 (rebind not authorised); international view unproved intakes 479, English 10; bulk equivalence English 7,031; quote not on page 115.
+- **Next check:** 14:10 AEDT, after COORD-S1's 14:01 return.
