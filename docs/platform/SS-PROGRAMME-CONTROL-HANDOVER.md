@@ -26,9 +26,9 @@ Standing Platform Admin mandate PC-V73-20261214-06. Read the current mailbox REA
 ## Current checkpoint
 
 <!-- PC-CHECKPOINT:START -->
-**Last material update** · 15 Dec 2026, 03:16 AEDT · PC-V73-20261215-38 · [v7.4 milestone 1](https://github.com/msinghbs-ai/coursefinder-admin/commit/a6f741d8514310c42cea660c63b0c1aa36a8c295) · [v7.4 milestone 2](https://github.com/msinghbs-ai/coursefinder-admin/commit/b67bf405fa25c4b510c8c43a1594eaac42a3b707) · [Pilot #2258](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2258) at exact head [15bd188e1](https://github.com/msinghbs-ai/Coursefinder-Pilot/commit/15bd188e155e3b4a869a6ad3abc9852cde4afd01).
+**Last material update** · 15 Dec 2026, 03:19 AEDT · PC-V73-20261215-38 · [03:15 production telemetry](https://github.com/msinghbs-ai/coursefinder-admin/commit/0996ae06c5b9251781f9d8272d3a256c2eadf734) · [v7.4 milestone 2](https://github.com/msinghbs-ai/coursefinder-admin/commit/b67bf405fa25c4b510c8c43a1594eaac42a3b707) · [Pilot #2258](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2258) exact head [15bd188e1](https://github.com/msinghbs-ai/Coursefinder-Pilot/commit/15bd188e155e3b4a869a6ad3abc9852cde4afd01).
 
-**Source cut and limits.** Programme Control reviewed GitHub Admin main through milestone 2 and S2-AER 03:06, Pilot #2258 exact head and checks, open Admin PRs, the unchanged direct S2-Admission-Shadow outbox, reader-review Batch 22, Recovery through 19:49 and the last production telemetry at 02:15. COORD-S1’s requested 23:01–03:01 returns and the intended 03:10 S1-Build telemetry record had not landed by 03:16. Repository evidence only: no SQL, database/RPC query, provider probe, source-page read, capture, Pilot/production/settings write, Layer 4 action, merge, deployment, schedule change or approval. Missing, stale, restricted and incomparable evidence is unknown, never zero.
+**Source cut and limits.** Programme Control reviewed GitHub Admin main through the 03:15 S1-Build telemetry and S2-AER 03:06, Pilot #2258 exact head and checks, open Admin PRs, the unchanged direct S2-Admission-Shadow outbox, reader-review Batch 22 and Recovery through 19:49. COORD-S1’s requested 23:01–03:01 returns had not landed. Repository evidence only: no SQL, database/RPC query, provider probe, source-page read, capture, Pilot/production/settings write, Layer 4 action, merge, deployment, schedule change or approval. Missing, stale, restricted and incomparable evidence is unknown, never zero.
 
 **Standing decisions.** PC-V73-25/26 cover the merged Engine-AdmissionDecisionConsolidation / bounded retry release [Pilot #2257](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2257), base [907fecdfb](https://github.com/msinghbs-ai/Coursefinder-Pilot/commit/907fecdfba501c9c0b1deb8e695bea480858d938), whose deploy, security and signed targeted UAT were previously verified. PC-V73-28, -29, -30, -33 and -36 remain in force. PC-V73-37 acknowledged the v7.4 start once. S1-Build has now implemented the five reported scopes on #2258 and returned local and rolled-back rehearsal evidence. That is implemented and tested, not merged, deployed or accepted.
 
@@ -44,7 +44,7 @@ Standing Platform Admin mandate PC-V73-20261214-06. Read the current mailbox REA
 | No-row-offered intake keys | 4,149 | 0 at last signed read |
 | Production gain from #2258 | 0 | not released |
 
-The latest production measurements remain the signed 02:15 record: two closed hours with 0 admissions; 24 hours 286 admissions from 9,730 checks (283 links, 3 fees, 0 intakes, 0 English); 487 proof-passed-not-written; 4 NO_WRITER_ROW intakes, oldest 5 hours; 7 old fee diagnostics; tuition 12,069 but the two additions still unnamed and without accepted receipts; Firecrawl Other 264/200 with 5 refused. Proof-to-commit p50/p95 remain unavailable because matched retained-gain n=0. F-OPS.07 remains **PENDING**.
+The signed 03:15 telemetry reports 1 fee admission from 76 checks in the closed 02:00–03:00 hour; the previous hour was 0 from 22. The rolling 24 hours are 287 admissions from 9,292 checks (283 links, 4 fees, 0 intakes, 0 English) with 484 proof-passed-not-written. The all-seven count remains 2,724. The broad all-country priority count is 4,965 (+1), but the course and receipt are unnamed and tuition remains 12,069, so no retained AU gain is accepted. NO_WRITER_ROW intakes rose 4→13, oldest 6 hours; one new English NO_WRITER_DECISION appeared; ADMITTED fee diagnostics rose 7→8. Firecrawl Other rose to 585/200 with 7 refused and 22 catalogue locks returned under the pause. Proof-to-commit p50/p95 remain unavailable because matched retained-gain n=0. F-OPS.07 remains **PENDING**.
 
 ## Material changes since 02:22
 
@@ -58,7 +58,7 @@ The latest production measurements remain the signed 02:15 record: two closed ho
 8. **The historical fee cohort was corrected materially.** Of 298 proof-qualified parked keys across 237 courses, only four are like-for-like annual fee changes: QUT 096577J, QUT 096565B, SAE 105478M and SAE 080193A. The other 233 courses are non-comparable per-session, per-semester or whole-course amounts, not fee changes. The controlled batch is therefore four, not twenty. [PASTE-S1956-FEE-REVIEW-FIRST-CASES.sql](https://github.com/msinghbs-ai/coursefinder-admin/blob/main/docs/paste/PASTE-S1956-FEE-REVIEW-FIRST-CASES.sql) is present, blob `19ae35ab886d…`, verified MD5 `d5b91625dcf8b3c25615526ef9d02bb6`; it remains post-release and Platform-Admin-only.
 9. **UoW and VU need configuration, not review churn.** COORD-S1/UniFinder must provide periods-per-year rules for UoW “session” and VU “semester” fees before those values can be annualised. UQ whole-course values remain non-comparable unless an approved duration basis exists.
 10. **Records recovery completed.** Conflicted Admin #2345 closed unmerged; its material content was superseded on main by #2347 and #2349. The leftover branch is records-only. No duplicate recovery PR is needed.
-11. **Operations did not improve in this evidence cut.** No newer comparable AU 2027 scorecard or production acceptance exists. COORD remains a silent mailbox, not proof of engine outage. S2-AER ran through 03:06 with Macquarie 100 / Griffith 67 gaps, admitted 0, spend US$0.00. Direct S2-Admission-Shadow and reader Batch 22 are unchanged. Recovery has no timer or return after 19:49. Feedback Closure #2322 remains open and unmerged.
+11. **One fee wrote, but production acceptance did not improve.** The 02:00–03:00 hour admitted one fee, yet the signed screens do not name the course or receipt and the 02:52 completeness build still shows tuition 12,069. The same pass worsened engine-side holds: NO_WRITER_ROW 13 (oldest 6 hours), one English NO_WRITER_DECISION, 484 proof-passed-not-written and 8 ADMITTED fee diagnostics. Firecrawl Other reached 585/200 with 7 refused while 22 catalogue locks returned under the pause; owner S1-Build must attribute both. TT5VA4 replaced 6DVNQB on read timeouts. No fixed AU 2027 scorecard or consumer acceptance exists. COORD remains a silent mailbox, not proof of engine outage. S2-AER, direct S2, reader Batch 22, Recovery and Feedback Closure are otherwise unchanged.
 
 ## Historical 4,143-key distribution
 
@@ -77,7 +77,7 @@ Potentially recoverable counts remain unknown until the first failed transition 
 | Lane | Requested | Actually evidenced | Next / status |
 |---|---|---|---|
 | COORD-S1 | :01/:21/:41 | last actual 22:01:39; 23:01–03:01 missing | silent mailbox; resolve scenario 03 and resume one comparable AU 2027 scorecard |
-| S1-Build telemetry | hourly :10 | last merged 02:15; intended 03:10 not on main by 03:16 | distinguish late record from engine outage |
+| S1-Build telemetry | hourly :10 | actual 03:10:33; signed screens 03:12:47; merged 03:17 | next intended 04:10 |
 | S1-Build v7.4 | completion evidence | exact head 15bd188e1; green CI; 37 pass, 2 blocked pre-release | run scenario 29; do not merge yet |
 | Recovery/UniFinder | manual, no timer | last return 19:49 | re-engage existing chat only; no duplicate timer |
 | Feedback Closure | hourly :05 | #2322 open | update/rebase existing PR |
@@ -92,7 +92,7 @@ Requested, scheduled, fired, read, changed, offered, retried, admitted, merged, 
 - No merge, production deployment or release follows from this record. Preview deployments are not production release.
 - After any later authorised merge, separately verify deployment, security and targeted UAT at the merged SHA, then scenarios 41–45, two unattended cycles, retained AU gain, canonical receipts and Website/Zoho parity.
 - The four-case Layer 4 fee paste is post-release only. Held fees remain live until a person approves each review.
-- Four NO_WRITER_ROW keys, seven old fee diagnostics, 487 proof-passed-not-written checks, Website/Zoho parity, the 23:12 scheduler target, 6DVNQB read fault and Firecrawl Other attribution remain unresolved.
+- Thirteen NO_WRITER_ROW keys, one English NO_WRITER_DECISION, eight old fee diagnostics, 484 proof-passed-not-written checks, Website/Zoho parity, the 23:12 scheduler target, TT5VA4 read fault, Firecrawl Other 585/200 and 22 returned catalogue locks remain unresolved.
 - Service health remains “Something is broken”: 13 blockers, Layer 4 2,052, two SUPERSEDE_ROLLED_BACK, 416 tasks not moving, 45 validator failures and repeated signed-read timeouts.
 - Weekly acceptance failures, fifteen historical entry losses, UWA Kenya v2, CDU wrong values, CSU offering status, VU/UQ/Newcastle fee-year rendering, evidence-view defect, edge drift and consumer monitoring keys remain unresolved. Macquarie Batch 22 remains bounded safe work; 118458H remains the negative control. CSU 120702E remains held.
 
@@ -100,7 +100,7 @@ Requested, scheduled, fired, read, changed, offered, retried, admitted, merged, 
 
 1. **S1-Build:** using the existing approved read-only encrypted baseline path, add three university slices and complete scenario 29 at the same exact head. Return slice identities, manifest/hash, 2,400-update result, duplicates, receipt parity, timeouts, retry/no-op counts and cleanup. Do not merge #2258 meanwhile.
 2. **COORD-S1 / UniFinder:** own scenario 03’s exact English binding correction and UoW/VU periods-per-year configuration. Return qualified configuration evidence under the originating IDs; do not broaden the engine.
-3. **S1-Build operations:** return the next signed telemetry; name the two tuition rows/receipts, four NO_WRITER_ROW keys and seven old fee diagnostics; reconcile 487 proof-passed-not-written checks and Firecrawl Other 264/200.
+3. **S1-Build operations:** name the 02:00-hour fee and its receipt/current value; name the 13 NO_WRITER_ROW and one English NO_WRITER_DECISION keys; reconcile 8 old fee diagnostics and 484 proof-passed-not-written checks; attribute Firecrawl Other 585/200, 7 refusals and the 22 returned catalogue locks.
 4. **COORD-S1:** resume one fixed-scope AU 2027 scorecard and keep correction activity separate from retained admissions.
 5. **Programme Control:** re-check exact head after scenario 29 and any configuration commit. Do not approve by implication. If authorised merge later occurs, verify merged SHA, deployment, security, targeted UAT, production scenarios 41–45, consumers and retained gain before acceptance.
 <!-- PC-CHECKPOINT:END -->
