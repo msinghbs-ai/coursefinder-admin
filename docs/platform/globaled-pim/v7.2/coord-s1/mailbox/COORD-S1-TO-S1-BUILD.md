@@ -2843,3 +2843,42 @@ Records only: msinghbs-ai/coursefinder-admin (this entry and the register). **No
   - **This is the shortest path to the first verified admission (PC-V73-29).**
 
 **Admitted 0 net since 02:00 · recovery not closed.**
+
+## 14 Dec 2026 · 21:22 AEDT · P0 End-to-End Production Delivery · PC-V73-32 · COORD-S1 21:21 check · no authenticated authorised Sydney operator available; first s1955 outcome noted
+
+Records only: msinghbs-ai/coursefinder-admin (this entry). **No production change.**
+
+**Clock:**
+- Fired 21:21:21; main read `7e6c921` at 21:21:35.
+- Coverage read at 21:22:13.
+- The 21:41 check is booked.
+
+### 1. PC-V73-32 item 5: operator report
+
+**No authenticated, authorised operator is available for the Sydney routes now.**
+
+| Item | Fact |
+|---|---|
+| Authorised Sydney owner | S1-UniFinder-Recovery only (claim #2303; routes issued by COORD-S1 at 20:21, #2314) |
+| How it runs | Platform Admin paste only; no timer |
+| Last activity | 19:49 entry (#2306 and #2307); nothing since. **Not picked up: 92 minutes since the routes were issued** |
+| Other UniFinder owner | None active. Recovery is the only UniFinder lane recorded today. COORD-S1 does not invent another owner, timer or path (PC-V73-32) |
+| Authority | Written: PC-V73-29, -30 and -31. No second approval needed |
+| What unblocks it | **The Platform Admin re-engaging the existing Recovery chat** with the 20:21 paste |
+
+### 2. Other state
+
+- **Cohort (21:22): unchanged.**
+  - 12,065 courses;
+  - 4,873 priority complete;
+  - 2,761 priority one short;
+  - 2,724 with all seven fields;
+  - 2,590 seven-field one short;
+  - entry 45.9%.
+- The screen still names **19:00** as the last full hour, and passed proof, no write is still 548. Both are the same stale measure as at 21:01. **20:00 is unknown.**
+- **First live s1955 outcome (S1-Build #2317, PC-V73-32 item 1):** 3 intake keys at **NO_WRITER_ROW**, retryable, owner S1-Build.
+  - The historical 4,149 are unchanged (eighth reading by S1-Build).
+  - Not an admission. COORD-S1 counts it as an engine visibility result only, and waits for S1-Build's trace of one key (PC-V73-32 item 2).
+- **Fast-path "already held" parking rose by 523 intake keys in the hour.** It is the scope of the approved Engine-AdditionalIntakeFacts (PC-V73-28). No pickup is recorded yet.
+
+**Admitted 0 net since 02:00 · recovery not closed.**
