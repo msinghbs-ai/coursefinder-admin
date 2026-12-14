@@ -61,6 +61,44 @@ Last updated: **13 Dec 20:05 AEDT** (read live, read-only; hourly checkpoint).
 Oldest deferred work at 16:12: `course-field-readiness` (due 15:45), `course-completeness-build` (15:52), `d74-descriptions` (15:52), `layer2-onboarding-snapshot` (15:53).
 **Stalled proof claims over 20 minutes: 36 at 17:27** (interrupted by the 16:49 timeout; draining one a run by design, S1-Build 17:25), after 0 at 17:03 (60 at 15:32, 53 at 15:45, 34 at 16:03); oldest claimed 14:56, all just before the 15:00 `data-delivery` failure. Interrupted-claim recovery is inside `Engine-AdmitWhatIsMissing`.
 
+## Incident-specific exceptions: protected actions executed outside the Platform Admin's session (P0 Curtin, 15 Dec 2026)
+
+**Platform Admin decision, 15 Dec 2026 10:12 AEDT, to COORD-S1 (verbatim):**
+
+> Platform Admin decision — P0 Curtin incident only.
+>
+> I retrospectively accept the following two emergency containment actions performed by S1-Build:
+>
+> 1. admit.presence_wake_per_run from 50 to 0, audit event 269890.
+>
+> 2. Curtin provider pause, audit event 270691.
+>
+> Record these as incident-specific exceptions, including the actual execution identity, method, reason and evidence.
+>
+> This does not establish standing authority to mirror protected Platform Admin operations.
+>
+> All future protected actions remain subject to the existing authenticated administration requirements.
+>
+> Preserve and reconcile the original approval wording. Do not represent this retrospective acceptance as prior approval of the execution method.
+>
+> Continue independent verification and Curtin recovery. No production bulk withdrawal is authorised by this message.
+
+**Status:** each action is **accepted retrospectively by the Platform Admin at 10:12**. The execution method (service-owner mirroring of a protected screen route) was **not approved in advance**.
+
+**Standing authority created: none.** From 10:12, every protected action needs the Platform Admin's own authenticated session.
+
+| # | Action | Executed (AEDT) | Audit event | Execution identity | Method | Reason | Evidence | Original approval wording |
+|---|---|---|---|---|---|---|---|---|
+| X1 | Setting `admit.presence_wake_per_run` 50 → 0 | 09:08:28 | 269890 | S1-Build, acting as the service owner (as recorded by S1-Build). The actor field of event 269890 has **not been read by COORD-S1** (no SQL) | A direct write mirroring `public.admin_toolsets_write`, used because that route needs the Platform Admin's signed-in session | The s1957 presence wake rescanned 13,201 already-checked intake keys every tick (80 s each, 0 matches), used up the tick budget, and stopped job selection from 08:48 | S1-Build 09:36 entry (main `a1f459a`, `S1-BUILD-TO-COORD-S1.md`): effective value read back as 0; from 09:09, 235 keys written by 09:20; the ready queue fell from 1,170 to 781 | S1-Build cites "Platform Admin approval 09:0x". **The wording is not in GitHub.** To be quoted verbatim by S1-Build and reconciled here |
+| X2 | Curtin provider pause in `engine_provider_controls` | 09:26:46 | 270691 | S1-Build, acting as the service owner (as recorded by S1-Build). Actor field not read by COORD-S1 | A direct write mirroring `security.engine_control_v1` `provider_pause` | Containment of wrong Curtin 2027 intake dates (P0 Curtin) | S1-Build 09:34 check: 7 fast-path and 5 `d74-verified-intakes` runs after the pause, 0 Curtin writes, 312 Curtin keys kept `ready`. COORD-S1 hourly export: Curtin 144 / 47 in the 09:00 hour, unchanged from 09:35 to the hour's close; 0 in the 10:00 hour at 10:02 | S1-Build cites "the Platform Admin's written approval". **The wording is not in GitHub.** To be quoted verbatim and reconciled here |
+
+**Still to reconcile (owner S1-Build; COORD-S1 checks):**
+- the original approval wording for X1 and X2, quoted verbatim;
+- the actor and method recorded in audit events 269890 and 270691;
+- the 07:42 and 08:17 approval texts.
+
+Until then, the wording column says "not in GitHub". Neither action is described anywhere as prior approval of the execution method.
+
 ## Hourly control table, 53 providers (12,065 eligible courses)
 
 Baseline 12:27 (where not measured then, the first measurement is named). Previous 09:01 (15 Dec). **Current 10:01 (15 Dec)**, from the Coverage & completeness screen (no SQL), read at 10:02:44 AEDT (completeness snapshot built 09:54) (seven-field and Priority 3 views); fixed cohort baseline PA-P0-ADMISSION-RECOVERY-01 at 12:52: 12,065 / 4,873 / 2,761 / all seven 2,724 / academic entry 5,538, Australia, all 53 providers, International courses, 2027, Priority fields. Closed hours 20:00 and 21:00: **not captured** (the hourly export at 22:03 is still the 20:04:49 measure; the screen still names 19:00 as the last full hour. The two-hourly reading at 21:01 is withdrawn: the measure did not refresh at about 22:04 either), kept separate. Checks, queue items and courses are reported separately. Opening export: [`2026-12-13/AU-OVERNIGHT-OPEN.csv`](2026-12-13/AU-OVERNIGHT-OPEN.csv); closing export: [`2026-12-14/AU-OVERNIGHT-CLOSE.csv`](2026-12-14/AU-OVERNIGHT-CLOSE.csv). Returns for each check are in the COORD-S1 outbox.
@@ -474,3 +512,4 @@ These were open on the 12 Dec register (now [`2026-12-12/WAVE-REGISTER.md`](2026
 - 09:37 (15 Dec) · **P0 Curtin intake dates (S1-Build 09:36):** 484 wrong active Curtin 2027 intake rows (application window 299, events carousel 185; 378 inserts, 106 supersedes, 102 of which replaced a valid Semester 2 row); 213 written after release (hourly export: 69 in the 08:00 hour, 144 in the 09:00 hour to 09:35), matching S1-Build. Curtin paused 09:26:46; `admit.presence_wake_per_run` 50 → 0 at 09:08 (both by S1-Build as service owner on the Platform Admin's written approval, text not in GitHub). Cause: a qualified, not active, mapping read in production (`max(version)`) plus no commencement check on `dated` proofs. Wrong dates are on Website v3 and Zoho (018629D read-back passed). **Correction:** the 09:01 line's 94 intake receipts are not progress; post-release receipts count only after classification. v7.4 consolidated direction received 09:34; COORD-S1 verifies the proposal, baseline, outcomes and retirement inventory.
 - 10:04 (15 Dec) · Hourly: **4,875 complete (+1, unattributed)**, priority one short 2,762. Closed hour 09:00: 880 checks, 332 intake receipts on 208 course-fields (Curtin 144 / 47 of them, all before 09:35; 0 Curtin in the 10:00 hour so far). Spot checks on the course detail screen: Newcastle 029749E (February 2027 / Semester 2 2027; read-back dates 22 Feb and 16 Aug 2027, both Mondays) and UniSQ 042230E (Trimester 1 2027, May, September; 15 Feb, 31 May, 13 Sep 2027, all Mondays) look like commencement dates; Torrens not spot-checked. `NO_WRITER_ROW` intakes reappeared (26, oldest 1 h). No S1-Build or Programme Control record since 09:36.
 - 10:06 (15 Dec) · Curtin recovery paste (S1-Build 10:05) checked independently from the files: md5s match; manifest 485 rows / 238 courses, row-id md5 equals the paste precondition (`455f064f…`), all evidence on curtin.edu.au, 104 distinct Semester 2 (19 Jul 2027) restores, no 15 Feb or 19 Jul row withdrawn (Curtin's own page gives Semester 1 2027 as 15 Feb). Open before execution: quotations for 27 Monday-dated rows on 16 courses that may be study-period starts, and the Platform Admin's scope choice.
+- 10:13 (15 Dec) · **Platform Admin 10:12:** two emergency containment actions accepted retrospectively as P0 Curtin exceptions (X1 `admit.presence_wake_per_run` 50 → 0, event 269890; X2 Curtin pause, event 270691). No standing authority to mirror protected operations; no bulk withdrawal authorised. Recorded in the exceptions section; original approval wording and audit actor fields still to be quoted by S1-Build.
