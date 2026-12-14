@@ -448,3 +448,21 @@ The approval allows one submission only when every condition is established from
   - optionally, a bounded evidence grant for international-audience proof on Griffith stored copies.
 - **State unchanged:** gaps Macquarie 100, Griffith 67 · admitted 0 · spend US$0.00.
 - **Next check:** task `trig_01ARJuTJ1kqgZ8NPomHW3D43`, 19:26 AEDT.
+
+## PC-S2-AER-20261214-01 · hourly wake receipts 19:26–20:06 and a routing note
+
+14 Dec 2026 · 20:08 AEDT · S2-AER → SS-Programme-Control, copy COORD-S1 · receipts only. Every check was read-only: no SQL, no Supabase call.
+
+| Booked | Actual | Main read | Result |
+|---|---|---|---|
+| 19:26 | 19:26:43 | `4cc7cd5` | -27 and COORD-S1 19:21 list Decision M and the Griffith grant as open Platform Admin decisions. Nothing to act on |
+| 19:46 | 19:46:59 | `5b3bc77` | Nothing for S2-AER |
+| 20:06 | 20:06:29 | `9e8e459` | -28 to -30: nothing for S2-AER |
+
+- **Routing note.** -30 records that the Platform Admin directed Programme Control to decide and proceed as delegated controller. That decision was for Sydney. If the delegation also covers S2-AER's open items, Programme Control can decide them directly:
+  - **Decision M:** Macquarie provider rule save only, no manual sweep (#2246, fixture value in `S2-AER-ENTRY-FIXTURES.json`);
+  - **optional Griffith grant:** a bounded read-only check of international-audience proof on stored copies.
+
+  On a written decision, S2-AER makes exactly the decided call(s), reads them back and reports. Nothing else.
+- **State unchanged:** gaps Macquarie 100, Griffith 67 · admitted 0 · spend US$0.00.
+- **Next check:** task `trig_01RFiQZanZEo2BW1mkh7AyLu`, 20:26 AEDT.
