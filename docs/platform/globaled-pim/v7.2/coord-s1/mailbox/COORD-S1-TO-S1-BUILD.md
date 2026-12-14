@@ -2912,3 +2912,242 @@ Records only: msinghbs-ai/coursefinder-admin (this entry and the register). **No
 - **Sydney routes A and B:** still waiting for a Platform Admin paste to S1-UniFinder-Recovery. **No authorised operator is available** (21:21, PC-V73-32 item 5).
 
 **Admitted 0 net since 02:00 · recovery not closed.**
+
+## 14 Dec 2026 · 22:10 AEDT · To the Platform Admin and SS-Programme-Control · v7.4 UniPIM architecture review (independent; review only)
+
+Records only: msinghbs-ai/coursefinder-admin (this entry, the existing COORD-S1 channel; no new document). **No production change, no Pilot branch, nothing commissioned.**
+
+### Independent architectural review: globalED PIM v7.4 "UniPIM" capability baseline
+
+**Scope:** Platform Admin request (pasted 22:04): critique of the proposed v7.4 baseline before S1-Build submission. **Review only:** nothing implemented, approved or commissioned.
+
+**Sources:**
+- Pilot `main` `907fecdfb` (git only);
+- the live-capture baseline (19 Nov);
+- 791 forward migrations;
+- edge functions and the container code;
+- admin design documents (MDGC, V7.1-GDAM, operating model, v7.3);
+- today's signed screens and lane records (COORD-S1, S1-Build, Recovery, Programme Control).
+
+**Limits:**
+- **No SQL, so what is live is not proven.** Function and trigger counts come from git. 94 migrations edit live function text in place, so git does not hold the current body of several core writers. Every "active" claim below is either marked *proven* (signed screen or record) or flagged as *from git*.
+- **Throughput figures** are *measured* where a signed source exists, and *estimated* otherwise.
+
+---
+
+### A. Executive verdict: **ACCEPT WITH CHANGES**
+
+**What is right:**
+- One engine.
+- Logical responsibilities rather than services.
+- One governed admission mechanism.
+- No university-specific code.
+- Consolidation over addition.
+
+**What is wrong.** As written, the baseline describes a clean target that the code is far from. It also misplaces the bottleneck:
+- **The engine is not why admission is at 0.** Today's signed diagnostics show most eligible proofs stopped by **configuration and identity**:
+  - year 964 / 82;
+  - calendar 766;
+  - binding 561 / 49 / 44;
+  - international view 481 / 13;
+  - mapping version 257;
+  - 4,827 proofs with no course.
+  - Engine faults also exist and are being fixed (s1952 to s1955).
+- **UniAdmit would be a 9th admission route** unless the baseline says, explicitly, which existing routes it absorbs and retires.
+- **Two capability pairs duplicate each other:** UniVerify with UniValidate, and UniTrace with UniDiagnose.
+- **Three needs are missing or misdefined:** identity resolution, configuration throughput, and consumer acknowledgement for pull consumers.
+
+---
+
+### B. Critical design defects and corrections
+
+| # | Defect in the proposal | Evidence | Correction |
+|---|---|---|---|
+| B1 | **"One governed admission mechanism" is stated as an outcome, but the baseline never names the many existing routes it replaces** | From git, functions that write `catalogue.course_fees` **35**; `course_intakes` **22**; `course_links` **18**; `course_english_requirements` **19**; `courses` **45**. Automated entry routes include: admit-ready fast path (s1944 to s1955), D74 per-field ticks (about 20 `d74-*` job names in migrations), `bulk-admit`, `mdg-daily-cycle`, `reader_job_admit_*` (plain and governed), `svc_ondemand_admit_v1`, `coverage_apply_course_v1` (12 callers), `svc_coursefacts_apply_record` (7 callers), Layer 3 tuition admits, Layer 4 apply, admin edits | UniAdmit = **the existing queue `pipeline.admit_ready_items` plus one submit function**. Every automated route becomes a *submitter* to it; no route keeps its own writer. Retirements are named (H) and are a release gate, not later clean-up |
+| B2 | **UniWrite is "existing D74 proof and governed writes"**, but D74 is two things (proof store, and per-field writers) and is not the only writer | `native_fee_admit_v1` is the shared fee applier for 4 routes (on-demand, bulk, D74 fee batch, reader admit). `coverage_apply_course_v1` is a second shared applier | Define **one applier per field** (fees: `native_fee_admit_v1`; intakes and English: the D74 batch writers) behind one row-take contract (`admit_row_take_v1`). Keep D74 proofs as UniRead/UniAdmit input, not "write" |
+| B3 | **Git does not hold the current admission code** | The core writers `d74_intake_batch_v1`, `d74_fee_batch_v1` and `d74_english_batch_v1` were edited in place 7, 6 and 7 times (last in s1944). Their last full body in git is 13 Dec | Before any consolidation, run the existing read-only "Database function snapshot" for the admission set. Hold canonical files per stage, add a drift check, and ban in-place text edits (my review, admin #2290 and #2291). Without this, parity tests compare against the wrong code |
+| B4 | **UniVerify (C23) and UniValidate overlap** | Both read the row back after a receipt: `c23_row_readback_v1` and `pilot_write_validate_v1`. The validator has 0 waiting and 49,850 valid in 7 days (proven, S1-Build #2288). C23 needed recovery for unbounded batches (s1941) | **Merge into one post-commit check** with two outcomes: committed-as-intended (now) and retained (at T+n). Keep the validator's tables; retire C23 after a parity period |
+| B5 | **UniTrace and UniDiagnose split one capability** | s1947 trace, s1950 cohort, s1954 stage trace and diagnose already sit in one diagnostics module and screen | One module (UniTrace) with a diagnose function. A separate module adds a second event store |
+| B6 | **Diagnostics share the failure domain of the hot path** | Proven today: the hourly measure was stale 18:02 to 20:04 and again from 20:04 (two hours at 22:03). Coverage returned HTTP 500s; rollup failures went 8 → 16 and dispatcher failures 9 → 18; the weekly deployed run failed 19 tests | Make accounting a **conservation ledger** computed from durable tables (results → proofs → queue → decisions → receipts → validation → refresh), with an "as of" on every figure and a **staleness alarm**. It must run outside lane A's tick budget |
+| B7 | **"Downstream consumer acknowledgements" cannot exist for pull consumers** | Website v3 and Zoho v3 pull (`website_v3_sync` delta, Zoho edge). Diagnostics say "Authenticated website and Zoho checks: Not recorded" | Redefine: **consumer observed** = the API request log shows that consumer key pulled a delta or record whose revision is at least the commit revision; plus a **synthetic authenticated read-back** per consumer key. That is achievable with the existing `api_request_log_v1` and key registry |
+| B8 | **Identity resolution is missing as a capability** | 4,827 queued proofs have no course; 3,401 of 4,143 historical keys are unresolved; there are shared multi-award pages and old-to-new CRICOS registrations | Make **identity** an explicit stage in UniGovern (CRICOS, then university code, then exact unique title, per GOLD2), with its own held class and owner. It is not part of UniFinder mapping |
+| B9 | **The configuration bottleneck is treated as discovery (UniScout and UniFinder)** | Since 12:52, every eligible gap traced today (Flinders and RMIT 69 codes, Sydney HDR, Sydney fee band) stopped at configuration or identity. The only UniFinder lane has no timer and waits for Platform Admin pastes: 92+ minutes idle with approved routes | UniScout and UniFinder are **operator workflows over configuration**, not engine code. They need **capacity and an authorised standing runner** (bounded, configuration-only, qualified on stored positives and negatives), or admission stays at 0 whatever the engine does |
+| B10 | **Operating modes (Legacy / Compare / New / Pause) are global in the proposal** | Pause exists but is stuck: pipeline maintenance DRAINING 272 h; `university-evidence-steps` paused since 13 Dec 12:12. A shadow pattern already exists in the cron dispatchers | Modes **per submission route and field**, held in settings (G2). Compare means the same inputs with writes disabled and a diff report. Pause needs **exit criteria** and an owner. Use the existing dispatcher shadow pattern; no new scheduler |
+| B11 | **"Annual update" and "additional intake" conflict with the current fast-path rule** | Proven: any active intake for the year parks new rows `FIELD_HELD_LEFT_TO_SWEEP` (intakes 2,174; +523 in the 20:00 hour). Engine-AdditionalIntakeFacts is approved (PC-V73-28) | Field-level settlement (PA rule PC-V73-21) is a **v7.4 invariant**: each field, year and variant is settled on its own. A missing or locked field never vetoes another |
+| B12 | **The file architecture omits what is actually deployed and maintained** | The root `src/` (321 files) is the **operational Admin** (worker `coursefinder-pilot`). The new `admin/` has 3 of 39 destinations native-partial and 0 at parity. Also missing from the proposal: `tests/` (3,144 files), `scripts/`, `supabase/live-capture`, `migrations-archive` (1,862), `migration-history` (1,179), `held` (57), `tools/` | Add these to the baseline with owners and a retirement path (E, H). The legacy Admin is retired **per destination at proven parity**, never wholesale |
+| B13 | **Country-specific code still exists in the engine** | 32 `layer1-ca-*` edge functions, one per Canadian source, conflict with Rule 0 item 7 | Move them to `layer1-declarative-runner` configuration. This is not a P0 dependency |
+| B14 | **AI lanes ran production service routes through SQL** | Recovery disclosed it ran SQL calls of service routes "because the lane has no screen" (#2307, 19:49). The operating model's DR-19 item 7 says AI never runs SQL | UniAdmit's submit function and the configuration routes need **an authorised non-SQL caller** (signed screen action or edge route) for operator lanes. Until then, record each SQL call of a service route as an exception |
+
+**Where Codex misunderstood, overengineered or assumed:**
+- **Misunderstood:** D74 as a single writer layer (B2). "Acknowledgement" for pull consumers (B7). UniFinder as discovery rather than configuration throughput (B9).
+- **Overengineered:** twelve capabilities where nine suffice (B4, B5). Global operating modes (B10).
+- **Duplicated:** UniControl repeats MDG (s1533 controller, completeness, fences, reaper), the three cron dispatchers, the admit-ready tick budget and the maintenance hold. It must *be* those, renamed and consolidated, not sit above them.
+- **Incorrectly assumed:**
+  - that the current code is knowable from git (B3);
+  - that admission is failing in the engine rather than in configuration and identity (A, B9);
+  - that the current Admin is `admin/` (B12).
+
+---
+
+### C. Existing versus proposed capability matrix
+
+| Proposed | Existing implementation (git; *proven* where marked) | Verdict |
+|---|---|---|
+| 01 UniControl | MDG controller (s1533: completeness, fences, reaper, burst); `rollup-scheduler`, `admission-rule-runner` and `coverage-lane-dispatch` (each ×3); admit-ready budget settings; maintenance hold; toolset limits | **Keep the name, consolidate.** No new scheduler. Retire D74 per-field ticks into the admit-ready dispatch |
+| 02 UniScout | Source discovery and on-demand capture (`ondemand-crawl`, Firecrawl, calendar sources), lanes S1-UniScout | **Workflow, not engine.** Keep existing routes |
+| 03 UniFinder | Mappings (`uni_adapter_mapping_versions`), reader rules (`security.reader_rule_set_v1`), calendars, bands; Recovery lane | **Workflow plus configuration services.** Add a standing authorised runner (B9) |
+| 04 UniRead | `cloudflare/reader-burst` (16 Durable Object slots), `ondemand-reader-callback` (signed nonce), `svc_reader_job_results_v1`, `pipeline.reader_job_results`, and its 6 triggers including `d74_candidate_capture` → `d74_proved_rows` / `d74_proved_candidates` (*proven* flowing: attempt ids rose about 660 between 20:12 and 21:12) | **Keep** |
+| 05 UniAdmit | `admit_ready_items` (fed by triggers on proved rows and candidates), `admit_ready_tick_v1` (s1955), `bulk_admit_tick_v1` (bulk receipts last 13 Dec 20:45: *proven* idle), `svc_ondemand_admit_v1` (called by the `coverage-sweep` worker), reader admits | **Consolidate onto `admit_ready_items` plus one submit function.** Bulk import, preview and manual become submitters |
+| 06 UniGovern | Triggers on `course_fees` (10: identity gate, year gate, manual-lock guard, MDG fence, supersede, previous-year, evidence sync…); `course_intakes` (7); `course_links` (6; **no MDG fence or capture**); English (4); Layer 4; G3 | **Keep, and add identity (B8).** Fence coverage is uneven (links and English have no MDG fence in git): verify live |
+| 07 UniWrite | `d74_{intake,fee,english,link,description,deadline,duration}_batch_v1`, `native_fee_admit_v1`, `coverage_apply_course_v1`, `svc_coursefacts_apply_record`, `d74_row_dispositions`, receipts in `admin_control_events` | **Consolidate** to one row-take contract and one applier per field (B2) |
+| 08 UniVerify | C23 (`c23_record_v2`, `c23_row_readback_v1`) | **Merge with 09** (B4) |
+| 09 UniValidate | `pilot_write_validator_*` (s1951 bounded; *proven* 0 waiting) | **Keep as the single post-commit check**; add retention at T+n |
+| 10 UniPublish | `gdam_publish_v1` → `refresh_revision_request_v1` / `_ack_v1` → `search.refresh_course_enrichment_scoped_v1`; `publishing.set_course_publication_v1`; Website v3 and Zoho v3 pull | **Keep. Redefine acknowledgement as observation (B7)** |
+| 11 UniTrace | s1947 `admission_trace`, s1950 cohort, s1954 `admit_stage_trace` and diagnose, `edge_invocations`, `process_run_outcomes` | **Keep; add the conservation ledger and staleness alarm (B6)** |
+| 12 UniDiagnose | Same module as 11 | **Merge into 11** |
+| *Missing* | Identity resolution (B8); configuration throughput (B9); consumer observation (B7); canonical source of code (B3) | Each fits an existing module (06, 03, 10 and engineering governance). **No new module needed** |
+
+**Result: nine capabilities.**
+- UniControl;
+- UniScout and UniFinder (workflows);
+- UniRead;
+- UniAdmit;
+- UniGovern (with identity);
+- UniWrite;
+- UniValidate (absorbs C23);
+- UniPublish;
+- UniTrace (absorbs Diagnose).
+
+---
+
+### D. Minimum file and database change inventory
+
+Classification is from git. **Every RETIRE first needs a caller and activity check** on the component register; no drop is made by migration (paste file only).
+
+| Class | Item |
+|---|---|
+| **KEEP** | `cloudflare/reader-burst`; `supabase/functions/ondemand-reader-callback`; `svc_reader_job_results_v1`; `reader_job_results` triggers; `d74_proved_rows` and `d74_proved_candidates`; `admit_ready_items`; `d74_row_dispositions`; receipts in `admin_control_events`; `manual_fact_guard`; `mdg_write_fence_trg_v1`; fee identity and year gates; `pilot_write_validator_*`; `refresh_revisions` and `gdam_publish_v1`; diagnostics s1947, s1950, s1954 and s1955; Website v3 and Zoho v3 (G3 unchanged) |
+| **CHANGE** | `admit_ready_tick_v1` and `admit_field_missing_v1`: field-level settlement (PC-V73-28), and accept rows from the submit function. `d74_intake_batch_v1`, `d74_fee_batch_v1`, `d74_english_batch_v1`: rewrite as full definitions sharing `admit_row_take_v1`. `website_v3_sync` and Zoho edge: log the served revision per key, an additive log only (G3 surface untouched). Diagnostics: conservation ledger and staleness |
+| **CONSOLIDATE** | The D74 per-field ticks (`d74-verified-intakes`, `d74-verified-fees-english`, `d74-fields-tick`, `d74-intakes-tick`, `d74-official-links`, `d74-descriptions`, `d74-verified-deadline-duration`, `d74-promote`) into the admit-ready dispatch. `d74_fee_batch_v1` is called by 3 ticks today. `bulk_admit_*`, `svc_ondemand_admit_v1`, `reader_job_admit_*_governed_v1` and `mdg_cycle_admit_v1` become submitters. C23 folds into the validator |
+| **RETIRE (candidates)** | `reader_job_admit_fees_v1` and `reader_job_admit_intakes_v1` (ungoverned twins); `layer3_tuition_admit_assumed_annual_v1` (no callers in git; assumes annual, which contradicts the fee-basis rule); `native_fee_readmit_v1`; `_v1` functions with a `_v2` successor (`fee_identity_reverify`, `exit_awards_apply`, `d74_domestic_course_url`, `d74_english_on_filled`, `mdg_fee_scope` v1 and v2, and others: 11 admission families); `d74-proof-compare`; `svc_cf245_replay_observed_coursefacts`; the direct writes of `coverage_apply_course_v1` once its 12 callers submit instead |
+| **NEW (minimum)** | `security.admit_submit_v1(source, items[], idempotency_key)` writing into `admit_ready_items`: bulk, import, preview (dry-run flag) and manual. A conservation-ledger read (view or function; no new store). Canonical `supabase/schema/admission/` files plus a drift-check job (G1-registered). A consumer-observation read over `api_request_log` |
+
+---
+
+### E. Recommended final architecture
+
+```
+UniScout/UniFinder (operator workflows, configuration only)
+        │ versioned mappings, rules, calendars, bands, bindings
+UniRead  container → signed callback → reader_job_results → proofs (d74_proved_*)
+        │ triggers capture every proof row
+UniAdmit admit_ready_items  ◄── admit_submit_v1 (bulk / import / preview / manual / legacy routes)
+        │ UniControl: one tick family, budgets in settings, per-route modes (Legacy, Compare, New, Pause)
+UniGovern identity → manual lock → fence → Layer 4 → year/basis/band gates   (field by field)
+        │
+UniWrite one row-take contract, one applier per field, receipt in the same transaction
+        │
+UniValidate post-commit check (now) + retention check (T+n)        [C23 merged]
+        │
+UniPublish revision request → projection refresh → Website v3 / Zoho v3 pull
+        │ consumer observed = served revision per key + synthetic read-back
+UniTrace conservation ledger: submitted = admitted + held(by reason) + refused + pending + unknown, per window, with as-of and staleness
+```
+
+**Invariants:**
+- Each field, year and variant is settled independently. An identical repeat writes nothing.
+- A receipt and its canonical change commit together.
+- A manual lock always wins.
+- Every item is counted in exactly one ledger state.
+- The ledger is computed from durable rows, not events.
+- Canonical code is held in git as full definitions.
+
+---
+
+### F. Implementation sequence, effort and dependencies
+
+**Effort basis:** six narrow engine releases shipped today (s1950 to s1955), each within hours. Broad refactors carry parity and rollback testing, and S1-Build is the single integrator. All effort figures below are **estimates**.
+
+| Step | Content | Depends on | Estimate |
+|---|---|---|---|
+| 0 | Live function snapshot of the admission set (read-only, existing workflow); canonical files; drift check; no-text-edit spec | Platform Admin: who runs it | 1 to 2 days |
+| 1 (**minimum working path**) | Field-level settlement (PC-V73-28, approved); `admit_submit_v1`; conservation ledger and staleness alarm; consumer observation; one end-to-end proof on a real Sydney fee (PC-V73-29) | 0; Recovery configuring the fee band | **2 to 3 weeks** |
+| 2 | Route consolidation: D74 ticks, bulk, on-demand and reader admits become submitters; one applier per field; C23 merged into the validator; per-route modes | 1 | **6 to 10 weeks** (complete admission replacement) |
+| 3 | Retirements by paste file after the 14-day window; test consolidation per stage | 2 | 2 to 3 weeks, overlapping 2 |
+| 4 (**wider v7.4**) | Legacy Admin retired per destination at parity (39 destinations); `layer1-ca-*` moved to configuration; migration-history tidy | Independent of 1 to 3 | **4 to 6 months** |
+| Parallel (not engineering) | Standing authorised UniFinder runner for configuration (B9) | Platform Admin decision | Days to set up; ongoing |
+
+---
+
+### G. Acceptance scenarios: support, gaps and proof
+
+| Scenario | Existing support | Missing | Demonstrable proof |
+|---|---|---|---|
+| One field admitted | Fast path, D74 writer, receipt (*proven*: Canberra 5 fees 02:00; UQ 13 Dec) | Ledger | One key: proof → decision → receipt → canonical read-back → validator valid → served revision observed per consumer |
+| Two fields admitted | Per-field writers | Field independence (B11) | Two fields on one course; each with its own receipt; neither waits on the other |
+| Whole row admitted | Layer 1 and Layer 2 course create; no governed whole-row submit | `admit_submit_v1` with a whole-row item | Row and fields each receipted; identity proven; nothing outside the row changes |
+| Deleted fixture field restored | Retry after a hold clears (migration 20261215030000); s1953 keeps (*proven* 0 events) | A restoration item class | Fixture field removed in rehearsal; restored with a receipt; history keeps the removal |
+| Next year's fee, prior history kept | `course_previous_year_supersede_tg_v1`; one-current rule | Rule check against the PA 2026-shown rule | 2028 fee added; the 2027 row is kept as history and stays visible where the rule says |
+| Additional intake without removing dates | **Blocked today** (`FIELD_HELD_LEFT_TO_SWEEP`) | PC-V73-28 | February kept, July added; identical dates skipped; S2 fixtures |
+| 600 links, four producers | Callback is append-only; `SKIP LOCKED` claims | Submit function; fairness per producer | All 600 in the ledger; per-producer share within the fairness bound; no duplicate receipt |
+| Duplicate submission, zero mutations | Proof keys (s1897), claims (s1915), `FIELD_ALREADY_FILLED` | Idempotency key on submit | The repeat produces 0 catalogue changes, 0 receipts and 1 ledger entry marked duplicate |
+| Locked and unrelated fields unchanged | `manual_fact_guard` (manual locks) | Uneven fence coverage (C, UniGovern row) | Before and after hashes of locked and unrelated fields are identical |
+| Restart during processing | Leases, reaper, s1955 retry | Ledger "pending" across a restart | Kill mid-tick in rehearsal; the item resumes once; one receipt |
+| Lost acknowledgement after commit | Receipt in the same transaction | Submitter re-query by idempotency key | Same key returns the existing receipt; no second write |
+| Validator timeout | s1951 bounded batches | Ledger state "unvalidated" | Item shows committed and unvalidated, then validated after recovery |
+| Missing diagnostic event | **Not handled**: events are not the ledger | Ledger from durable rows (B6) | Delete a trace event in rehearsal; the ledger still balances and flags the gap |
+| One consumer unavailable | Pull model; projection independent | Consumer observation (B7) | One consumer key not pulling shows "not observed" for that consumer only; the other observes |
+| Legacy rollback without duplicate writes | Settings switches; receipts keyed | Per-route modes | Switch a route New → Legacy mid-stream; no key receipted twice |
+
+---
+
+### H. Features and code to retire
+
+Each retirement needs a caller check and the component register; drops are made by paste file only.
+- **Duplicate admission routes:**
+  - D74 per-field ticks;
+  - `bulk_admit_*` (idle since 13 Dec 20:45);
+  - ungoverned `reader_job_admit_*_v1`;
+  - `layer3_tuition_admit_assumed_annual_v1`;
+  - direct writes inside `coverage_apply_course_v1` and `svc_coursefacts_apply_record` callers once they submit.
+- **C23,** after the validator parity period.
+- **`_v1` twins of `_v2` functions** in 11 admission families.
+- **In-place text-edit migrations** as a practice (from step 0).
+- **The legacy root Admin**, per destination at parity.
+- **The `layer1-ca-*` per-source edge functions** (to configuration).
+- **Documentation sprawl:** the v7.3 admission source map and my consolidation review become sections of the single v7.4 document (no separate files after it is issued).
+
+---
+
+### I. Proposed v7.4 amendments (for the single v7.4 document)
+
+1. Nine capabilities (C), with UniScout and UniFinder as operator workflows over configuration.
+2. UniAdmit is **the existing queue plus one submit function**; every route is a submitter; named retirements are a release gate.
+3. Identity is a governance stage (GOLD2 order) with its own held class.
+4. Field-level settlement is an invariant.
+5. Consumer acknowledgement becomes **consumer observation** plus synthetic read-back.
+6. The conservation ledger, computed from durable rows, is the source of every count, with staleness alarms. It must not share lane A's budget.
+7. Modes are per route and field, with Pause exit criteria.
+8. Canonical code is held in git as full definitions, with a drift check; no in-place text edits.
+9. Operator lanes call service routes only through authorised non-SQL actions.
+10. The file architecture includes the legacy Admin, tests, scripts, live-capture, migration history and held files, each with an owner and a retirement path.
+
+---
+
+### J. Ready-to-issue S1-Build assignment (draft, **not issued**: Platform Admin approval by name required, Rule 0)
+
+> **CALLING CHAT:** Platform Admin · **PASSING TO:** S1-Build · **RETURN TO:** SS-Programme-Control and COORD-S1 · **SCOPE NAME:** Engine-AdmissionSingleQueue (step 0 and step 1 of the v7.4 review; extends the approved Engine-AdditionalIntakeFacts)
+> 1. **Step 0, read-only:** run the existing "Database function snapshot" for the admission set and commit full canonical definitions. Add the drift check (G1-registered) and a spec that refuses in-place text edits of admission functions.
+> 2. **Field-level settlement (PC-V73-28):** each field, year and variant is settled independently; additional intake dates are admitted without removing existing ones; identical dates are skipped.
+> 3. **`security.admit_submit_v1`:** writes items into `pipeline.admit_ready_items` with an idempotency key, a source, a dry-run (preview) flag and per-route mode. No new queue, scheduler or writer.
+> 4. **Conservation ledger:** a read over durable rows, with as-of and staleness, shown on Admission diagnostics; it must not run in lane A's tick.
+> 5. **Consumer observation:** an additive log of the served revision per consumer key in the Website v3 sync and the Zoho edge (G3 response shape unchanged; `-- Consumer API change approved` only if the Platform Admin decides the log touches the frozen surface).
+> 6. **Acceptance:** scenarios G1 to G15 in a rolled-back rehearsal; one live admission end to end on a real Sydney fee once Recovery has configured the band (PC-V73-29); F-OPS.07 evidence.
+>
+> **Out of scope:** route retirements (step 2), C23 merge, UI. No catalogue values in code; no replay; no consumer API change; one PR; green main; signed post-deploy read.
+
+**Decisions for the Platform Admin:**
+1. Accept this review as ACCEPT WITH CHANGES and fold section I into the one v7.4 document.
+2. Approve step 0 (read-only snapshot) and who runs it.
+3. Name the S1-Build scope (J) or amend it.
+4. Decide the standing UniFinder runner (B9). Without it, the engine work alone will not move priority coverage.
