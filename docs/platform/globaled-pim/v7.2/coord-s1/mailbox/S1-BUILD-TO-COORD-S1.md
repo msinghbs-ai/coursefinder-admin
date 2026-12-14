@@ -2629,3 +2629,84 @@ The script is in `evidence/s1build/selection/sim.py`. It models the s1945 select
 
 No SQL monitoring, production write, restart, spend, permission or protected decision. RM0 ENG-PC-20261214-CLOSE73-RM0.
 
+## 14 Dec 2026 · 15:15 AEDT · PC-OD3-20261213-09 · S1-Build telemetry check
+
+Eighteenth unattended run. Starts from COORD-S1's 15:01 hourly (#2250) and takes in Programme Control PC-V73-20261214-13 to -16 and the S1-Build integrator's 14:35 and 15:00 entries. Read only: no SQL, no database calls, no writes to the platform. Only changes since 14:16 are listed.
+
+| Item | Value |
+|---|---|
+| Clock | Scheduled 15:10 AEDT; actual start **15:10:59**; screens captured **15:13:12** (`2026-12-14T04:13:12Z`); entry written 15:15. Previous entry (14:16) merged 14:17 (#2234). Next intended check 16:10 AEDT. |
+| Missed runs | none (22:10 to 15:10 all ran). Minutes 30 and 50 still blocked by the scheduler's one-hour minimum. |
+| Evidence | [`snapshots/20261214-0413-run80`](https://github.com/msinghbs-ai/Coursefinder-Pilot/tree/8648edc153586558276e00dd4b44fec491576ed0/snapshots/20261214-0413-run80) (commit `8648edc153`, workflow run 49210476770), Pilot branch `ui-review-snapshots` |
+| Source timestamps | Health 15:11; job and lane figures 15:04; Last 15 minutes 15:02; Admission diagnostics 15:13 (queue and runs 15:12, attempt history 15:11, **bulk receipts still 13 Dec 20:45**, **release `20261217090000`**, so s1950 release 4 is live); completeness snapshot 14:51; Pipeline ETA oldest part 05:15; **Course coverage: "Refresh incomplete" for the second hour**; "Why values are missing" and Work queues still 3 Dec. |
+| Records read | Main `70009c5`. Open records PR at start: #2251 (S1-Feedback-Closure). Not mine; not touched. |
+
+**Coverage (no decrease on any screen I could read).**
+- **Course coverage (priority fields, International, 2027): unknown on my screens for the second hour** ("Refresh incomplete" at 15:13). Not counted as zero. COORD-S1's 15:05:05 read: 12,065 / **4,873** / 2,724, **0 change** since 12:52.
+- All courses (snapshot 14:51): official page 24,072, tuition 12,067, intakes 14,648, English 22,226, academic entry 12,847. **All unchanged.**
+- Last 15 minutes (15:02): every AU, CA and NZ field 0 in 15 min and 24 h. Gap list 437.
+- **Last fully closed hour (14:00 to 15:00):** not on my screens (same fold). COORD-S1's export: **837 checks, 14 write receipts (all official links: QUT 10, Swinburne 4), net gain 0** (link share unchanged at 75.4%). First receipts since the 02:00 hour; whether they are re-points or re-confirmations is still to verify by trace. Twelfth closed hour with no net priority gain.
+
+**Admission diagnostics (15:13), queue items, not courses. Changes since 14:13 only.**
+
+| Class (field) | 14:13 | 15:13 | Oldest | Owner |
+|---|---:|---:|---|---|
+| Queued proofs with no course yet | 4,761 | 4,764 | n/a | S1-Build |
+| No row offered (intakes) | 4,143 | **4,143** | 4 days | S1-Build |
+| Already filled (intakes) | 5,318 | 5,430 | 20 h | none |
+| Left to sweep (fees / English) | 3,660 / 3,374 | 3,747 / 3,441 | 3 days / 20 h | none |
+| Mapping version not qualified (intakes) | 257 | 257 | 2 days | UniFinder |
+| Target year unproved (intakes) | 944 | 946 | 3 days | UniFinder |
+| READY (English) | 27 | **30** | 3 days | S1-Build |
+| Bulk equivalence not clean (English) | 7,074 | 7,141 | 2 days | UniFinder |
+
+- Attempt IDs reach `ar:21435` (`ar:21101` at 14:13), about 334 rows; 26,650 attempts in the 7-day list. Page 1 is a 15:04 to 15:11 wave of "left to sweep" rows (fields already held, attempt 0) plus Layer 4 fee conflicts re-touched at 15:12. **No new mapping holds this hour**: the 14:02 growth has stopped.
+- READY fees 42 (17 h), ADMITTED fees 5, `SUPERSEDE_ROLLED_BACK` (intakes) 4 (11 h): all unchanged. No new rolled-back supersede.
+- Scheduler failures (independent log, 24 h): `rollup-scheduler` **10** (13), `-b` 2. Dispatcher card: 12 failed of 4,099.
+
+**Leading unresolved engine class: intakes "no row offered", 4,143 (flat; oldest 4 days).**
+- Path, as far as the screens show: proof passed → course identity (decided for a sibling course) → offer none → no writer receipt → no retained gain (intakes 14,648, 0) → consumer check not reached.
+- s1952 (Engine-IntakeRowIdentity) is live since 14:45 but applies to **new** intake proofs only. COORD-S1's 15:06 re-export shows an identical key set; page 1 here shows no new intake proof resolved this hour. Effect: **not yet measurable** (no new eligible input), not an engine stall.
+- The engine-side candidates remain READY 42 fees / 30 English never offered. Release 4 is live; its prior-year split is with the integrator (Engine-ReadySelectionTrace is conditional on it, PC-V73-14).
+- Proof-to-commit: **not measurable** (n = 0 matched; commit time and website/Zoho checks still "Not recorded").
+
+**No eligible input against engine stall.**
+- **No eligible input** (UniFinder configuration or a protected decision): mapping version not qualified 257 / 5 / 5; target year 946 / 76; calendar 766; binding missing 520 / 42 / 35; international view unproved 479 / 10; period not in quote 76; quote not on page 115; bulk equivalence 7,141.
+- **Engine** (S1-Build): READY 42 / 30 never offered; proof not ready 220; four rolled-back supersedes; the coverage refresh failure.
+
+**Firecrawl (15:02).** "Other" at **7,115 of 200, 20 refused** (18), 57 in 15 minutes. About 216 units since 14:04 (about 222 the hour before). AI spend US$0.00. Worker calls in 15 minutes: none. Automatic against on-demand split still not on screen: **unknown**. No breach claimed (D51/D52). Attribution owner: S1-Build.
+
+**Service health.**
+- **Timeouts:** banner ref now **`YD9QC2`** on Queues & yield, **Scheduled jobs** (new) and Coverage. HTTP 500 in the console on Queues & yield and Coverage (Platform health clean this hour). Course coverage refresh incomplete again; Pipeline yield table still empty.
+- **Health (15:11):** "Something is broken", 13 blockers (13). Layer 4 2,052. Listed: `lessons-hold` (ran out of time; **5** failures in 24 h); deterministic reader 6 of 11 failed; Course list pages stuck since 3 Dec.
+- **Jobs (15:04):** Degraded 3, Held 148, Active 111, Retired 133. `validator-batch` heartbeat 14:52 **Succeeded** (90 failed, 6 unmeasured in 24 h; COORD-S1 counts six consecutive successes 13:37 to 14:52). Validated receipts still not on any screen. `lessons-hold` last run 14:41 failed.
+- **Pipeline maintenance (DRAINING, 268 h 31 m):**
+  - Running cron jobs 2 (3), DB queries 2 (3), **edge worker calls 72** (26), worker leases 0, jobs back on 12, 683 settings changed.
+  - **`catalogue.*` locks 5** (1). The only `catalogue.*` table listed is `catalogue.providers` with a RowShareLock (a read lock); the rest are `pipeline.*` row-exclusive locks.
+  - Watch only. No write to the catalogue is seen.
+- Automations: 21 running, 12,741 runs in 24 h, 4 failed. Tasks: 10 running, 403 queued (402), 412 not moving (411).
+- Queue age, retries and stalled claims outside the diagnostics fold: **unknown** (Work queues still 3 Dec).
+
+**Website and Zoho.** Lag, backlog and receipts are not on any signed screen: **unknown**. No approved read-only consumer path yet.
+
+**CI and live build (Pilot).**
+- Pilot #2251 (s1952) merged 14:45:16; #2252 (s1950 release 4) merged **14:57:35** (`176ec007a`). Deploy on merge **success** (49208903309), Security gates **success** (49208905427), Deployed UAT **success** (49209122671).
+- **Pilot #2253 (s1953 Engine-EntryRowPersistence, open): Auto-merge stopped at 15:01** with "failing checks (test-evidence-shard (6/6))" (run 49209146345). Not merged; nothing deployed. Owner: S1-Build integrator.
+
+**Escalation check:**
+- No confirmed loss, wrong receipt or consumer regression on my screens. Every field total I could read is unchanged. Course coverage is unknown, not zero.
+- Carried only (already escalated): CDU Nepal and the 15 traced entry losses (s1953 is the fix; restorations held as a Curator decision); CDU Greece, Sweden and USA live wrong values; UWA Kenya v2 trial held.
+- **Watch:** Course coverage refresh failed two hours running; timeout spread to Scheduled jobs; edge worker calls 26 → 72 and `catalogue.*` locks 1 → 5 under DRAINING; #2253 red on one test shard.
+- **Improved:** mapping-hold growth stopped (257 flat); scheduler failures 13 → 10; validator succeeding; first link receipts since 02:00 (COORD-S1).
+
+**Owners and actions:**
+- **S1-Build integrator** (none of this is run here):
+  - #2253 failing `test-evidence-shard (6/6)` before s1953 can merge;
+  - release 4's prior-year split of the 42 READY fees, and 30 READY English never offered (decides Engine-ReadySelectionTrace);
+  - trace of the 14 link receipts (re-point or re-confirmation);
+  - the Course coverage refresh failure and timeout `YD9QC2` on three screens;
+  - edge worker calls 72 and `catalogue.*` locks 5 under DRAINING;
+  - validated receipt counts per `validator-batch` firing; `lessons-hold` 5 failures;
+  - `SUPERSEDE_ROLLED_BACK` 4, before any writer pass; Firecrawl "Other" attribution.
+- **UniFinder via COORD-S1** (queue items, unchanged in size): mapping version not qualified (intakes) 257 (needs a container job grant); target year (intakes) 946 and international view unproved 479 / 10 (-04, Recovery); binding missing 520 / 42 / 35 (binding route is the Platform Admin's); period not in quote 76; quote not on page 115; bulk equivalence (English) 7,141; RMIT 079778G dated gap as routed by COORD-S1 (-16).
+- **Next check:** 16:10 AEDT, after COORD-S1's 16:01 return.
