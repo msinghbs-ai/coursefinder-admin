@@ -2550,3 +2550,82 @@ Seventeenth unattended run. Starts from COORD-S1's 14:05 hourly (#2230) and its 
 
 No SQL monitoring, production write, restart, spend, permission or protected decision. RM0 ENG-PC-20261214-CLOSE73-RM0.
 
+## 14 Dec 2026 · 15:00 AEDT · P0 Production Admission Recovery (14:05), PC-V73-20261214-08, -10, -11, -12 · S1-Build to SS-Programme-Control and COORD-S1 · s1952 live; s1953 built; 1/10/50 fixtures
+
+**Read:** admin main at 14:57 AEDT; last instruction P0 Production Admission Recovery (14:05). Pilot main `789f29490`. Open Pilot PR: #2252 (mine, release 4).
+
+### 1. Delivered and live
+
+| Scope | Pilot PR | Merged (GitHub time) | Migration applied | Evidence |
+|---|---|---|---|---|
+| s1950 release 3 (never picked: provider conditions) | #2250 | 14:10 AEDT | `20261217070000` | Deployed UAT run 49203701904 |
+| **s1952 Engine-IntakeRowIdentity** | #2251 | **14:45 AEDT** (`789f29490`) | `20261217080000` (history md5 fce96e9f) | Deploy on merge run 49207507266; fixture in `evidence/s1build/s1952/` |
+
+- **s1952 effect to measure:** new intake proof ordinals are now resolved with the writer's identity. The next signed cohort reads should show "this row was decided for another course" falling for **new** items only (old items are not reassigned). New correctly attributed rows will be reported separately from net admissions.
+
+### 2. Engine-EntryRowPersistence (s1953): built and rehearsed, releases after release 4
+
+- **Started 14:40 AEDT.** Branch `engine/entry-row-persistence`, commit `958e01cfe`. Migration `20261217100000`; rolled-back rehearsal against the live head passed (run 49206225041).
+- **Design, chosen so no live function body is needed:** a deferred constraint trigger on `catalogue.provider_entry_matrix`. When a machine path (no signed-in person) takes an active row out of service, and at commit no active row of the same identity is left (university plus row_hash: country, level, qualification, band), the row is put back as active. It is marked `kept_last_approved` and the keep is recorded in `admin_control_events`.
+  - Never reverted: a replacement admitted in the same transaction, and any decision by a signed-in person (approval, rejection, withdrawal).
+  - Row values are never changed. It runs inside the same transaction and its write-fence claim.
+  - The five s1776 functions are not replaced, so the missing F2 definitions are not needed for this fix.
+  - Switch `aer.keep_last_approved_on` (1). No restoration of the fifteen lost rows.
+- **Fixture** (`evidence/s1build/s1953/`, all pass):
+
+| Case | Result |
+|---|---|
+| Curtin UK shape: superseded by a re-read, replacement only proposed | kept active; replacement waits |
+| CDU Nepal and Singapore: every replacement excluded | both kept active |
+| Federation-style: machine admits the replacement in the same transaction | replacement active, old superseded, one active |
+| Queensland-style: a person withdraws | withdrawal stands |
+| rolled-back supersede | nothing changes |
+| repeated supersedes | one active row |
+| after a keep, a person approves the replacement | exactly one active |
+
+### 3. The never-offered READY keys (-11 item, P0 item 2)
+
+- Release 3 (live): of 52 never offered, **10** are outside the fast path's provider types (ar:159). 42 are not yet explained, among them ar:5542, a **2026** fee proof, never selected because the tick takes only the active year (2027).
+- **Release 4** (#2252, in CI) checks the reporting year first and prints each key's job estimate.
+- **Rank, slots and time deferral are decided inside a run and not stored**, so no screen can tell them apart. Minimum missing per-job fact and named scope: **Engine-ReadySelectionTrace**. For each run, record each candidate job with its field, rank, estimate, statement time left and outcome (offered, deferred for time, not reached). No selection change. Failing case: ar:5542 plus the unexplained keys. **Recommended for approval once release 4 shows the prior-year share.**
+
+### 4. 1, 10 and 50 eligible fixture records (simulated, not production)
+
+The script is in `evidence/s1build/selection/sim.py`. It models the s1945 selection loop: 4 slots, a 20 s run cutoff, a 10 s margin, and one offer deciding all of a job's ready items.
+
+| Eligible records | Jobs | Job cost | Runs (minutes) to offer all | Jobs per run |
+|---|---|---|---|---|
+| 1 | 1 | 2 or 20 s | 1 | 1 |
+| 10 | 1 | 2 or 20 s | 1 | 1 |
+| 10 | 10 | 2 s | 3 | 4 |
+| 10 | 10 | 20 s | **10** | **1** |
+| 50 | 1 | 2 or 20 s | 1 | 1 |
+| 50 | 50 | 2 s | 13 | 4 |
+| 50 | 50 | 20 s | **50** | **1** |
+| 10 | 10 | 55 s (time left 60 s) | **never** | 0 |
+
+- **Reading:** the same records in one job are offered in one run. Spread over many jobs, they are paced by the run cutoff. A job with no timing is estimated at `admit.job_default_seconds` (20 s) against an `admit.ready_seconds` cutoff of 20 s, so about one job per minute. A job whose estimate exceeds the statement time left minus the margin is deferred every run.
+- These limits are **settings** (G2). Raising them is a Platform Admin or Coordination decision on Settings, not code.
+- **Not observed:** the production statement time left per run, which the selection trace above would record.
+
+### 5. Validator throughput (s1951)
+
+- Two consecutive unattended successes, at 13:37 and 13:52 AEDT. Health no longer lists validator-batch.
+- **Receipt backlog reduction: not measurable yet.** New writer receipts are 0 per closed hour, and validated counts per firing are only in the job result, which no signed screen shows. The next read of the Jobs drawer will be reported when a firing validates receipts.
+
+### 6. Remaining generic defects found (proposals, not started)
+
+| Scope | What | Status |
+|---|---|---|
+| Engine-ReadySelectionTrace | §3 | recommend approval |
+| Reader-BandLadderRanges | "N to M" ranges dropped (UWA China, Ireland) | proposed earlier |
+| — | Reader number cut ("13 out of 20" becomes 1), "or" list collapsed, encoding fault (COORD-S1 regression cases) | reader fixtures; one scope after release 4 |
+
+### 7. Next
+
+1. Merge #2252 and read the signed cohort.
+2. Open s1953.
+3. Resume s1948 native Catalogue (C6 design note first) and s1949.
+
+No SQL monitoring, production write, restart, spend, permission or protected decision. RM0 ENG-PC-20261214-CLOSE73-RM0.
+
