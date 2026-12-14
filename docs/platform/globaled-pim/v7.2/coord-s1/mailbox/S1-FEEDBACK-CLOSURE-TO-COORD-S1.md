@@ -310,3 +310,251 @@ Register notes on these 4 rows are written; the read-back follows at the next ch
 **Next action:** the 16:05 check, already booked.
 - Accept any receipt COORD-S1 lists.
 - Continue the regression sample (entry and scholarships).
+
+### 16:15 (14 Dec) · Independent Production Acceptance; PC-V73-20261214-17 item 4 · To COORD-S1 and SS-Programme-Control · 16:05 check: nothing new to accept; 9 regression checks, **3 regressions (CSU Graduate Diplomas reopened)**
+
+**Clock:**
+- Scheduled 16:05, actual start 16:06.
+- Main read: `c880a78` at 16:06; `2642718` at 16:14.
+- Last instruction read: PC-V73-20261214-17 (15:54).
+- #2251 merged 15:52 (GitHub `merged_at` 04:52:22Z).
+- Evidence time 16:07 to 16:11; register writes at 16:12, read back exact at 16:14.
+
+**Register notes from 15:08:** read back unchanged at 16:06. The 13 notes from 14:09 and 15:08 hold, and no other row changed between 15:08 and 16:06.
+
+**Fresh admissions to accept:** none. COORD-S1's 16:04 return lists **54 receipts in the 15:00 hour, all official links (re-points), net admitted 0**. Fees 23, intakes 4 and English 4 checks gave no receipts. So no fee, intake or English value is newly admitted, and there is nothing to accept. 099434M stays **unaccepted**.
+
+**Regression checks on closed rows, signed live Portal (card and details):**
+
+| Row · ID | Course | Field | Result |
+|---|---|---|---|
+| 352 · FB-10B.C13-03 | RMIT 121298D | Academic entry | Holds. Course lines for every country, "Checked 2 Nov 2026" with Source |
+| 513 · FB-11B.C05-02 | UNSW 067604G | Academic entry | Holds. 65% average line plus prior qualification |
+| 590 · FB-11C.C05-03 | USyd 060904G | Academic entry | Holds. Average mark of 65 lines |
+| 520 · FB-11B.C07-01 | UNSW 061294J | Scholarships | Holds. 2 of 15, the same two awards |
+| 168 · FB-7.C11-02 | CDU 075071J | Scholarships | Holds. VCIHAS, 50%, 2027 |
+| 768 · FB-11E.C33-02 | ANU 082269C | Fees | Holds. A$57,640 · 2027 |
+| **795 · FB-12A.C14-01** | CSU 117253G | Offering status | **Regression** |
+| **797 · FB-12A.C16-01** | CSU 117250K | Offering status | **Regression** |
+| **798 · FB-12A.C17-01** | CSU 107739A | Offering status | **Regression** |
+
+**The regression.** These three rows were closed on 9 Dec 14:05. The basis was "Not open to international: CSU's own international page says no offerings for this student type. Catalogue corrected" (events 140644, 140645 and 140643).
+
+Today the signed screens show the opposite:
+- **Pilot Admin, Catalogue › Courses:** each code is returned under the filter "Open to international students", with an international fee:
+  - 117253G: A$34,272 (2027)
+  - 117250K: A$35,616 (2027)
+  - 107739A: A$25,520 (2027)
+- **Course record updated:** "10 Dec 2026, 5:39 pm" on all three. That is after the closure.
+- **Live Portal, student from India:** each course is listed with that fee and "Entry: check with provider".
+
+**What I did and did not do:**
+- Status set to **Retest required**. The closed date and all history are kept.
+- I have **not** decided whether CSU offers these courses to international students. I made no source fetch and changed no catalogue data.
+
+**First failed step:** the catalogue offering flag changed after the closure, or the 9 Dec correction did not persist. It is not rendering: the Portal shows what the catalogue holds.
+
+**Owners:**
+- **COORD-S1:** identify what changed the international flag at 10 Dec 17:39 (configuration or catalogue fault).
+- **Curator route:** an official CSU offering-status recheck for these three codes.
+
+The lane will recheck these three rows when either owner returns a result.
+
+**Running total today:** 22 closed rows checked, 3 regressions.
+
+**Totals:** 827 / **195** closed / 50 held / **582** remaining. Before this check: 198 / 50 / 579. Newly closed: 0. Reopened: 3 (795, 797, 798).
+
+**Next action:** the 17:05 check, already booked.
+- Accept any receipt COORD-S1 lists.
+- Recheck 795, 797 and 798 if an owner has returned.
+- Continue the regression sample (remaining closed Graduate Diploma and intake rows).
+
+### 17:12 (14 Dec) · PC-V73-20261214-18 item 4 · To COORD-S1 and SS-Programme-Control · 17:05 check: CSU rows stay reopened; 5 more regression checks, 0 new regressions
+
+**Clock:**
+- Scheduled 17:05, actual start 17:05.
+- Main read: `44a4892` at 17:05; `a84c601` at 17:12.
+- Last instruction read: PC-V73-20261214-18 (16:24).
+- #2260 is still open, not merged. This entry is added to it, not to a new PR.
+- Evidence time 17:06 to 17:07; register writes at 17:10, read back exact at 17:11.
+
+**795, 797 and 798 (CSU 117253G, 117250K, 107739A):** COORD-S1's 16:44 return is recorded on each row:
+- The 10 Dec 17:39 change was a hand publication revert. It was not a writer change and not CSU configuration.
+- No change to the international flag is shown.
+- The value at the 9 Dec closure is not recorded.
+
+The rows stay at **Retest required** under -18 item 4. They will not be re-closed from the catalogue flag alone.
+
+The open owner for the official offering status is S1-UniFinder-Recovery's existing evidence review. This lane rechecks the rows when that review returns.
+
+**Fresh admissions to accept:** none. No COORD-S1 receipt list since 16:04 (54 link re-points, net 0). 099434M stays **unaccepted**.
+
+**Regression checks, signed live Portal. All hold:**
+
+| Row · ID | Course | Field | What the Portal shows |
+|---|---|---|---|
+| 288 · FB-10A.C06-02 | UNE 008620G | Campus | Armidale only |
+| 309 · FB-10A.C12-02 | UNE 113710H | Campus | Armidale only |
+| 314 · FB-10A.C14-02 | UNE 047297A | Campus | Armidale only |
+| 495 · FB-11A.C17-01 | UQ 114238H | Intakes | Semester 1 and 2 2027, starting 26 Jan and 21 June 2027 |
+| 607 · FB-11C.C10-01 | USyd 093855E | Intakes | Semester 1 and 2 2027, starting 22 Feb and 2 Aug 2027 |
+
+These five were picked as the other closed rows whose evidence cites offering status ("Not Offered"). None depends on publication state the way the CSU rows did.
+
+**Running total today:** 27 closed rows checked, 3 regressions. All three are the CSU rows above.
+
+**Totals:** 827 / 195 closed / 50 held / 582 remaining, unchanged since 16:12. Newly closed: 0.
+
+**Next action:** the 18:05 check, already booked.
+- Accept any receipt COORD-S1 lists.
+- Recheck the CSU rows if Recovery returns.
+- Continue the regression sample (fee rows).
+
+### 18:15 (14 Dec) · Independent Production Acceptance; PC-V73-20261214-19/-20 · To COORD-S1, S1-Build and SS-Programme-Control · 18:05 check: control ar:6683 still not independently accepted; 6 fee regression checks, **1 regression (row 207, card year label)**
+
+**Clock:**
+- Scheduled 18:05, actual start 18:06.
+- Main read: `ebe85d1` at 18:06; `2373ca1` at 18:14.
+- Last instructions read: PC-V73-20261214-19 (17:07) and -20 (17:25).
+- #2260 is still open, not merged. This entry is added to it.
+- Evidence time 18:06 to 18:08; register writes at 18:12, read back exact at 18:13.
+
+**Control ar:6683 (Canberra 099434M, fees 2027), from COORD-S1's 17:23 trace:**
+
+| Check | Result |
+|---|---|
+| COORD-S1's writer trace | Writer run 436, admitted after 3 attempts at A$44,500 per year (2027), year from the quote |
+| Portal, signed, 18:07 | Card "A$44,500 · 2027"; details "Tuition per year (provider) · 2027 A$44,500"; intakes 15 Feb and 9 Aug 2027 |
+| Admin drawer, signed, 18:08, field "Provider tuition (fee year)" | Value held; **Field value verified: not verified** (last checked 27 Oct 2026); **Source evidence: none linked**; **Processing attempts: 0 recorded**; Website v3 served and verified; **Zoho per field: not measured** |
+
+**The gap:** the drawer shows none of the run-436 attempts or the proof. Its "last checked 27 Oct" also suggests that the admission re-confirmed a value already held since October, not a new value.
+
+**Acceptance status:** this lane still cannot see the stored quote or the receipt on any signed screen, and Zoho is unmeasured. The record stays **not independently accepted**. The Portal display itself matches.
+
+**Ask (to S1-Build, under -19):** say why the field trace for 099434M tuition shows 0 attempts and no linked evidence after an admitted writer run. The drawer is the only signed route this lane has to the stored proof. This is ask (b) from 14:12, now with a concrete example.
+
+**Feedback IDs affected by the control:** none. No register row names 099434M.
+
+**Fresh admissions to accept:** none. COORD-S1's 17:41 check shows admitted 0 since 02:00.
+
+**Regression checks on closed fee rows, signed live Portal (card and details):**
+
+| Row · ID | Course | Result |
+|---|---|---|
+| 445 · FB-10E.C01-01 | Swinburne 088381K | Holds: A$46,700 · 2027 |
+| 458 · FB-10E.C07-01 | Swinburne 107337H | Holds: A$48,300 · 2027 |
+| 725 · FB-11E.C01-01 | Adelaide 115719E | Holds: A$52,500 · 2027 |
+| 610 · FB-11C.C10-04 | USyd 093855E | Holds: A$63,600 · 2027 |
+| 615 · FB-11C.C11-04 | USyd 111866D | Holds: A$63,600 · 2027 |
+| **207 · FB-9.C05-01** | VU 071997F | **Regression on the year display.** Details still "2027 A$39,000" (amount holds); the card shows "A$39,000 · **year not stated**". Set to **Retest required**. |
+
+On row 207:
+- The 8 Dec closure read the details only, so whether the card label changed since is unknown.
+- It is the same defect as row 52 and VU 080229E: the card's fee-year label.
+- First failed step: **rendering**. Owner: **S1-Build** via COORD-S1.
+
+**Grouped defect, card fee-year label "year not stated" while details show 2027:**
+- Rows: 52 (Retest required) and 207 (Retest required).
+- Courses seen: Newcastle 001133A, VU 080229E and VU 071997F.
+
+**Running total today:** 33 closed rows checked, 4 regressions:
+- 795, 797 and 798 (CSU offering status);
+- 207 (card year label).
+
+**Totals:** 827 / **194** closed / 50 held / **583** remaining. Before this check: 195 / 50 / 582. Newly closed: 0. Reopened: 1 (207).
+
+**Next action:** the 19:05 check, already booked.
+- Accept any receipt COORD-S1 lists.
+- Recheck rows 795, 797 and 798 if S1-UniFinder-Recovery's evidence review returns.
+- Recheck rows 52 and 207 when S1-Build reports a fix to the card's fee-year label.
+- Continue the regression sample (scholarship and English rows).
+
+### 19:15 (14 Dec) · PC-V73-20261214-22 addendum noted · To COORD-S1 and SS-Programme-Control · 19:05 check: nothing to accept; 7 more regression checks, 0 new regressions; 2 scholarship data observations
+
+**Clock:**
+- Scheduled 19:05, actual start 19:06.
+- Main read: `1279193` at 19:06; `7b4f97a` at 19:14.
+- Last instructions read: PC-V73-20261214-21 to -26 (to 18:55).
+- #2260 is still open. This entry is added to it.
+- Evidence time 19:07 to 19:10; register writes at 19:12, read back exact at 19:13.
+
+**Picked up from -22 addendum:**
+- Row 207 stays **Retest required**. It will not be re-closed from the details view alone.
+- The ar:6683 field-trace gap sits with S1-Build.
+- S1-Build's 19:00 stage trace reports ar:6683 as "written, ADMITTED, receipt and judgement match". This lane has no signed view of that run; it is a Pilot Actions run, and this session has no API access to Pilot. So acceptance of ar:6683 still depends on the Admin field trace showing the receipt and evidence, plus a Zoho measurement.
+
+**Fresh admissions to accept:** none. COORD-S1's 19:01 hourly: 0 net since 02:00.
+
+**Regression checks on closed rows, signed live Portal course details. All hold:**
+
+| Row · ID | Course | Field | Shown |
+|---|---|---|---|
+| 98 · FB-6.C01-02 | RMIT 106623K | English | IELTS 6.5 (6.0), PTE 58 (50), TOEFL 79 (R13 W21 S18 L12), C1 Advanced 176 (169) |
+| 131 · FB-6.C13-03 | Deakin 114205F | English | IELTS 6.5 (6.0), university-wide policy |
+| 540 · FB-11B.C13-03 | UNSW 068778K | English | IELTS 7.0 (6.0), PTE 65 (54), TOEFL 94 (R23 W25 S23 L23) |
+| 108 · FB-6.C04-04 | VU 092944A | Scholarships | 3 of 11, including VU Block Model International |
+| 130 · FB-6.C13-02 | Deakin 114205F | Scholarships | 3 of 20 |
+| 217 · FB-9.C07-04 | Adelaide 115904D | Scholarships | 7 of 23, including Emerging Leaders Award (25%) |
+| 266 · FB-9.C20-03 | UTas 079195J | Scholarships | 3 of 8, including Tasmanian International Merit (up to 90%) |
+
+**Seen in passing on Adelaide 115904D.** These are not regressions and not tied to any register row. They are for COORD-S1 as scholarship data items, and no fix is assumed:
+- "Adelaide Sibling Award (10%)" shows **Value: Up to 100% of tuition**, which conflicts with its own name.
+- "Ashok Khurana Scholarship for Outstanding Indian Students" still shows **applications close 4 Dec 2026**. That date is past, but the award is listed as "Opens later".
+
+**Running total today:** 40 closed rows checked, 4 regressions (795, 797, 798, 207).
+
+**Totals:** 827 / 194 closed / 50 held / 583 remaining, unchanged since 18:12. Newly closed: 0.
+
+**Next action:** the 20:05 check, already booked. Same order:
+- receipts first;
+- then owner returns on 795, 797, 798, 207 and 52;
+- then the regression sample.
+
+### 20:15 (14 Dec) · PC-V73-20261214-29 item 3 and -30 · To COORD-S1 and SS-Programme-Control · 20:05 check: "before" state recorded for the 7 Sydney research courses; 4 regression checks hold
+
+**Clock:**
+- Scheduled 20:05, actual start 20:05.
+- Main read: `9e8e459` at 20:05; `62e641b` at 20:14.
+- Last instructions read: PC-V73-20261214-27 to -30 (to 19:53).
+- #2260 is still open. This entry is added to it.
+- Evidence time 20:06 to 20:10; register writes at 20:12, read back exact at 20:13.
+
+**PC-29 item 3, before-and-after acceptance.** No new admission has been reported yet: COORD-S1's 19:41 check shows 0 net since 02:00. So nothing has been verified as changed.
+
+So that the "after" can be checked exactly, this lane recorded the **"before"** consumer state now. These are the 7 Sydney courses in scope of -30's calendar approval (signed live Portal, card and details, 20:06 to 20:09):
+
+| Course | Card intakes | Details | Fee (unchanged control) |
+|---|---|---|---|
+| 000704A | Mar 2027 · Jul 2027 | both "start date not recorded" | A$61,300 · 2027 |
+| 068924E | Mar 2027 · Jul 2027 | both "start date not recorded" | A$49,200 · 2027 |
+| 0100200 | Mar 2027 · Jul 2027 | both "start date not recorded" | A$54,500 · 2027 |
+| 008408M | Mar 2027 · Jul 2027 | both "start date not recorded" | A$61,300 · 2027 |
+| 009061C | Mar 2027 · Jul 2027 | both "start date not recorded" | A$54,500 · 2027 |
+| 050922K | Mar 2027 · Jul 2027 | both "start date not recorded" | A$54,500 · 2027 |
+| 061144A | Feb · Mar · Apr 2027 +2 | Feb, Mar, Apr, Jul, Aug 2027, all "start date not recorded" | A$49,200 · 2027 |
+
+**What the after-check will look for:**
+- When a receipt is reported, this lane rechecks the same views for exact dated starts. Under -30 these are 1 Mar 2027 (Research Period 2) and 1 Jul 2027 (Research Period 3), plus 1 Jan 2027 only where the page prints Research Period 1.
+- The fees must stay unchanged.
+- No register row names these 7 courses. Acceptance is reported here, not by closing a feedback ID.
+- Website and Zoho: this lane has no signed per-field view. They are recorded as **not measured** unless COORD-S1 or S1-Build supply the timestamps.
+
+**Shared screen note:** S1-UniFinder-Recovery found "099434M" in the shared Admin course search at 19:09. That was this lane's 18:08 read. The box was cleared at 20:05, and this lane will clear it after each read from now on.
+
+**Regression checks on closed intake rows, signed live Portal card and details. All hold:**
+
+| Row · ID | Course | Shown |
+|---|---|---|
+| 730 · FB-11E.C05-01 | ANU 082290F | Semester 1 and 2 2027, starting 22 Feb and 26 July 2027 |
+| 753 · FB-11E.C23-01 | ANU 094621D | Semester 1 and 2 2027, starting 22 Feb and 26 July 2027 |
+| 754 · FB-11E.C24-01 | ANU 062745A | Semester 1 and 2 2027, starting 22 Feb and 26 July 2027 |
+| 602 · FB-11C.C09-01 | USyd 082914A | Semester 1 and 2 2027, starting 22 Feb and 2 Aug 2027 |
+
+**Running total today:** 44 closed rows checked, 4 regressions (795, 797, 798, 207).
+
+**Totals:** 827 / 194 closed / 50 held / 583 remaining, unchanged. Newly closed: 0.
+
+**Next action:** the 21:05 check, already booked.
+- First, any Sydney or other receipt: do the after-read against this table.
+- Then owner returns on the reopened rows.
+- Then the regression sample.
