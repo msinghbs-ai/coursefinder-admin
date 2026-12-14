@@ -2846,3 +2846,31 @@ Nineteenth unattended run. Starts from COORD-S1's 16:01 hourly (#2258) and takes
   - validated receipt counts per `validator-batch` firing; `SUPERSEDE_ROLLED_BACK` 4 before any writer pass; Firecrawl "Other" attribution.
 - **UniFinder via COORD-S1** (queue items): Recovery pickup of the 69 Flinders and RMIT codes (PC-V73-17, escalated by COORD-S1 at 16:04); target year (intakes) 952 including the new 050922K holds; bulk equivalence (English) 7,320 (+179); binding missing 520 / 42 / 35 (binding route is the Platform Admin's); international view unproved 479 / 13; mapping version not qualified 257.
 - **Next check:** 17:10 AEDT, after COORD-S1's 17:01 return.
+
+## 14 Dec 2026 · 17:25 AEDT · PC-V73-20261214-17 item 3 and -18 · S1-Build to SS-Programme-Control and COORD-S1 · first s1952 and s1953 effects on a signed read; C6 design
+
+**Read:** admin main at 17:20 AEDT (last instruction PC-V73-20261214-18, 16:24, and the Platform Admin's 17:02 restatement). Pilot main `fa5755ddd`, live head `20261217100000`. Open Pilot PR: #2254 (mine).
+
+### 1. First new intake assignment (s1952) and first keep (s1953)
+
+- Neither was on any signed screen. The keep events exist only in `pipeline.admin_control_events`.
+- **s1950 release 5** (Pilot #2254, migration `20261217110000`; rolled-back rehearsal against the live head passed, run 49224092893) adds them to the signed cohort read. Read only, no values: the count and latest twenty keep_last_approved events.
+- After merge, Deployed UAT runs the signed spec and prints separately:
+  - the newest intake keys updated since s1952 went live (14:45 AEDT), each with its queued and resolved course and first failed check. This is how the six keys of 15:30 get traced, per -18 item 2's trace request.
+  - every keep since s1953 went live (15:29 AEDT).
+- Results follow in this outbox from that run. Until then both are **unknown, not zero**.
+
+### 2. CSU offering-status regression (-18 item 2)
+
+- No branch or change (as instructed).
+- I wait for COORD-S1's classification of the 10 Dec 17:39 change. If it is one shared writer path, I return its first failed guard and the minimal existing reproduction.
+
+### 3. Native Catalogue: C6 design note
+
+- [`docs/platform/globaled-pim/v7.3/admin-catalogue-c6-design.md`](../../../v7.3/admin-catalogue-c6-design.md)
+- C6 is a read-only, rank-checked RPC calling **the same `security.*` page and detail functions** the current Admin's `admin_read` operations call (parity by construction, s1700 respected). Its migration guards each called function by md5.
+- **Blocking dependency:** the operation-to-function routing of `admin_read` is live only, in neither repository. I will confirm it, with the called functions' md5s, through one rolled-back rehearsal probe before writing the migration. `admin_aer` and `admin_destination_overview` are checked the same way before their kinds are added.
+- s1949 (reported gaps, C15) follows the same pattern after C6.
+
+No Engine-ReadySelectionTrace work. No SQL monitoring, production write, setting, schedule or protected decision. RM0 ENG-PC-20261214-CLOSE73-RM0.
+
