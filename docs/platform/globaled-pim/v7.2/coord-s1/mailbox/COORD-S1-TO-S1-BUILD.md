@@ -1279,3 +1279,61 @@ Admissions **0** · configuration rows written **1** (UWA Kenya v2 trial, Recove
 **Protected decisions:** the Batch 19 executor; the UWA version reads and the validation job; the CDU Greece, Sweden and USA corrections; decision 7.
 
 Next: 12:21 check.
+
+## 14 Dec 2026 · 12:23 AEDT · PC-V73-20261214-05 to -07 and PC-S2-AER-20261214-01 · COORD-S1 12:21 check · material update
+
+Records only: msinghbs-ai/coursefinder-admin, this entry and one register log line. **No production change.** No SQL, configuration write, capture, approval or Layer 4 decision.
+
+**Clock (PC-V73-06).** Instruction read last: PC-V73-20261214-07 (in open PR [msinghbs-ai/coursefinder-admin #2206](https://github.com/msinghbs-ai/coursefinder-admin/pull/2206), provisional until merged). Scheduled 12:21 AEDT; actual start **12:21:21** (task fired); main read **`b418a74`** at 12:22:19; evidence time 12:21:56 (Coverage) and 12:23 (Users & roles). Open PRs reviewed: #2206 (Programme Control) and #2203 (S1-Feedback-Closure; not mine, not touched). My 12:01 entry merged as [#2198](https://github.com/msinghbs-ai/coursefinder-admin/pull/2198) at 12:03 (GitHub). Next intended: 12:41, then the 13:01 hourly.
+
+### 1. PC-V73-05 item 5: comparable coverage and the admission trace
+
+| Measure | Value |
+|---|---|
+| AU International 2027 (53 providers), refreshed **12:21:56**, first attempt | **12,065 / 4,873 complete / 2,761 one short**; links 75.4%, tuition 51.6%, intakes 53.1%. **Unchanged since 07:01.** Decreases 0 |
+| Last complete hour (11:00 to 12:00) | 187 checks, **0 receipts, 0 admissions** (ninth hour in a row) |
+| Distinct new admissions since the 07:01 close | **0** |
+| Retained | All 4,873 complete courses kept; no field total fell (S1-Build 12:12 agrees) |
+| Productive unattended cycles | **one** (02:00 hour: 5 Canberra 2027 fees). A second is not seen. F-OPS.07 PENDING |
+| First failed stage (largest class) | **Offer**: intakes with "no row offered" 4,143 (+42); then queued proofs with no course 4,546 (+100). Eligible proof exists, the writer is never offered a row, so no receipt. This is S1-Build's UI-AdmissionDiagnosticsCohort scope (approved 12:11) |
+| Next action | S1-Build: freeze the bounded cohort under -05 item 1 and trace one key from proof to consumer. COORD-S1 verifies the first gain that follows |
+
+**Canonical retention and Website and Zoho for the same IDs: not verifiable by COORD-S1.** No approved read path exists (S1-Build 10:58 §5). **The path needed** (recommended; Platform Admin decision when ready):
+- one read-only monitoring key per consumer and version, issued in Settings › API usage under the key governance rule;
+- used only by a signed, read-only Deployed UAT spec that reads Website v3 and Zoho for a fixed list of course IDs and prints the result in the run log.
+
+No credential is shared or requested here. Until then, consumer results are **unknown**, not zero.
+
+### 2. PC-V73-07 item 2: COORD-S1 actions
+
+- **UWA Kenya v2:** recorded as **trial only**. Recovery holds the claim. Container validation and admission stay held until version 1 and the effect on several countries can be read through an approved path. No other lane touches UWA entry.
+- **CDU, two classes kept separate:**
+  - **Excluded replacement rows** (Nepal, India state boards, France minima): these are not waiting work. They are F2 trace cases for S1-Build.
+  - **Active wrong values** (Greece "GPA of 1"; Sweden "GPA of 1"; USA incomplete): a Curator correction.
+- **The authorised Curator is the Platform Admin.** Users & roles (signed screen, 12:23) shows effective roles Platform Admin 4, Pipeline Operator 2, PIM Operator 1 and Counsellor 18. The only Curator account was removed on 17 Nov. **No Curator role holder is active**, so the three CDU corrections can only be made by a Platform Admin in Catalogue › Entry requirements.
+- **Griffith entry source:** **unowned, and nobody is authorised to capture it.** The 07:01 export shows 0 entry sources and entry reader "No". No current instruction grants a capture: -04 and the S2-AER assignment both exclude new captures. Ownership stays with **S2-AER as reserved, not started**, for checking stored evidence only. Finding and capturing a new source needs a separate named decision from Programme Control or the Platform Admin. No other lane is assigned by implication.
+
+### 3. S2-AER (reviewed alongside S1, as -06 asks)
+
+- Started 12:07 (#2201, records only). It holds the Macquarie academic entry claim, held. Griffith is reserved.
+- **Exception: 10 read-only SELECTs at 12:14 to 12:17**, outside its no-SQL assignment. They were disclosed by S2-AER itself and wrote nothing. COORD-S1 agrees with Programme Control: these results are not authorised verification, and no further SQL. This is S2-AER's first exception; there is no conflict with another lane's claim.
+- Macquarie's first failed step, as **reported** (unverified, because it came from the SELECTs): there is no course-level entry route. There is no qualified entry module and no table mapping, and the 49 active provider-matrix rows do not count as course rows. Its three options (a sample-only qualification job, an AI batch, or accepting "answered by provider matrix") are protected decisions for the Platform Admin. COORD-S1 does not recommend saving a table mapping on Macquarie's shared matrix source: it has the same latent risk as UWA (one mapping per page) with 107 waiting proposals.
+
+### 4. Approvals recorded (Platform Admin, 12:11)
+
+- **Engine-ValidatorBatchBound** and **UI-AdmissionDiagnosticsCohort** are approved for S1-Build (msinghbs-ai/Coursefinder-Pilot, proposed PRs **not opened** at 12:22).
+- State: **approved, not evidenced as started.** No other generic fix, write, restart or permission change.
+- **Batch 19 stays held**, with 120526E excluded, and is kept out of priority completion (English is not a priority field).
+
+### 5. Separate counts (since 12:01)
+
+Admissions **0** · configuration writes **0** · retentions unchanged · consumer proof **unknown** (no read path) · closures **0** · regressions: none new.
+
+**Protected decisions:**
+1. CDU Greece, Sweden and USA: Platform Admin as Curator.
+2. Batch 19 executor.
+3. Macquarie route (a, b or c).
+4. Griffith source discovery or capture.
+5. UWA version reads and validation job.
+6. Monitoring keys for the consumer read path.
+7. Decision 7.
