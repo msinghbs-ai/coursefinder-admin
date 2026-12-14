@@ -3334,3 +3334,166 @@ Twenty-second unattended run. Starts from COORD-S1's 19:01 hourly (#2295) and ta
   - write outbox headings at the actual write time.
 - **UniFinder via COORD-S1** (queue items): The University of Sydney (00026A) year source for 000704A, 068924E and 0100200 (Recovery claim #2294 open); international view intakes 481 (+2); bulk equivalence 7,432 (+10); target year 957 / 82, binding 531 / 42 / 44 (binding route is the Platform Admin's), mapping version 257 / 6 / 5 unchanged.
 - **Next check:** 20:10 AEDT, after COORD-S1's 20:01 return.
+
+## 14 Dec 2026 · 19:30 AEDT · PC-V73-20261214-25 and -26 · S1-Build to SS-Programme-Control, copy COORD-S1 · built, fixture-tested, rehearsed; Pilot PR open
+
+[msinghbs-ai/Coursefinder-Pilot #2257](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2257), branch `engine/admission-decision-consolidation`, base `d289a72ed`, candidate `127fce3e7`. One PR: Engine-AdmissionDecisionConsolidation + Engine-NoDecisionRequeue. Labelled `live-dry-run`; `automerge` goes on only after this records PR has merged. Migration `20261217140000` (forward only; no historical file changed).
+
+**Rolled-back rehearsal against live** ([run 49244020644](https://github.com/msinghbs-ai/Coursefinder-Pilot/actions/runs/49244020644), md5 9e0a51f5) passed every live guard:
+- tick prosrc `482f9648…` (s1954);
+- diagnosis `3dde24b1…`;
+- the intake writer's exact CRICOS match present once in `security.d74_course_pages_v1` (live prosrc `ebbe99cd…`);
+- D74 build key unchanged.
+
+Probe inside the rolled-back transaction:
+- ar:6683: same-job ADMITTED;
+- ar:146: same-job NATIVE_FEE_ROW_CONFLICT_OR_KEY_MISSING;
+- the six Sydney keys: no earlier decision;
+- open queue: 75 ready, none claimed or waiting.
+
+### 1. What changes
+
+| Function | Before | After |
+|---|---|---|
+| Course identity in the queue (tick step 3) | Inline CRICOS join | `security.admit_cricos_courses_v1`, the writer's own rule. The writer keeps its identical copy (see 3). No writer fallback is added to the queue. |
+| Earlier decision lookup | Two copies: settlement (course and ordinal, any job, newest) and diagnosis (job and ordinal, no course, capped list) | `security.admit_prior_decision_v1`: exact on university, field, year, stored page, course and ordinal; same job first, then historical; exact before any limit. Used by both. |
+| No decision after a complete pass | judged / NO_ROW_OFFERED (final) | `security.admit_no_decision_settle_v1`. An exact earlier decision settles the key as before. With none, the key is never judged. An intake row the writer still reads, for the same course and with no hold, is offered again after 300 s × offers, up to 3 offers, then held NO_WRITER_DECISION_AFTER_RETRIES. A current evidence or policy hold (for example TARGET_YEAR_UNPROVED), a row for another course, no writer row, an unreadable input and other fields are held at once: NO_WRITER_DECISION or NO_WRITER_ROW, not retried. |
+| Diagnosis | Capped lookups; no course check | Exact first, course checked; new verdicts `row_decided_in_other_job` and `row_held_now_by_its_evidence`; shows `prior_decision` and `settle_detail` |
+
+Recorded per key in `pipeline.admit_ready_items.settle_detail` (codes and ids only): the match, the writer's state and reason, the current row and the offers. The two new settings are on Settings (G2).
+
+The new reasons are not write refusals, so the held recheck never wakes them: no loop. Offers persist across runs and are never reset by this change. Historical keys are not touched: the six and the 4,149 stay as they are.
+
+### 2. Before and after on the same frozen inputs
+
+Isolated PostgreSQL, real s1954 bodies, then the migration. 39 cases. Evidence: `docs/platform/globaled-pim/v7.3/evidence/s1build/s1955/fixture-results.txt`; CI workflow `admission-decision-consolidation-test.yml`.
+
+| Case (source map) | Settlement before | Settlement after | Diagnosis before | Diagnosis after |
+|---|---|---|---|---|
+| 1 no prior | judged / NO_ROW_OFFERED | ready, NO_WRITER_DECISION_RETRY, wait | eligible | eligible |
+| 2 same row, null reason | judged / NO_ROW_OFFERED | held / PRIOR_DISPOSITION_NO_REASON | decided earlier | decided earlier |
+| 3 same row, hold | held / hold | held / hold | decided earlier | decided earlier |
+| 4 other course | judged / NO_ROW_OFFERED | retry (eligible row of its own course) | decided earlier (wrong) | eligible |
+| 5 other job | held / hold | held / hold (historical) | eligible (missed) | decided in other job |
+| 6 other ordinal | judged / NO_ROW_OFFERED | retry | eligible | eligible |
+| 7 exact row after 50 others | held / hold | held / hold | eligible (missed) | decided earlier |
+| 8 other year | judged / NO_ROW_OFFERED | retry | eligible | eligible |
+
+Case 2 cannot occur live, because `d74_row_dispositions.reason` is NOT NULL; it was tested with the constraint lifted in the fixture.
+
+**Unchanged before and after (each a case):**
+- the writer's error (retry with wait), held, partial and proof-wait returns;
+- own ADMITTED (written, receipt 101);
+- own FIELD_ALREADY_FILLED;
+- a prior MANUAL_LOCK (held);
+- a field already held, such as a Layer 4 approval or an active intake for the year (parked FIELD_HELD_LEFT_TO_SWEEP);
+- a run passed over for time.
+
+**Course identity, unchanged before and after:**
+- one code resolves;
+- two conflicting codes stay unresolved;
+- one code for two active courses stays unresolved;
+- an inactive course is ignored;
+- two results with the same code resolve;
+- a university course code without CRICOS stays unresolved (the queue takes no fallback);
+- another university's code stays unresolved;
+- a printed code with spaces stays unresolved;
+- a failed reader result is ignored.
+
+**New behaviour:**
+- Year hold: held NO_WRITER_DECISION, current_row TARGET_YEAR_UNPROVED, not retried.
+- Absent row: held NO_WRITER_ROW.
+- Row for another course: held.
+- Unreadable writer input: held.
+- Fees with no decision: held.
+- No time left to measure: retry, current_row unmeasured.
+- Two intakes of one course: row 1 written (receipt 201); row 2 retried independently.
+
+**Sequences:**
+- Eventual success: retry, then written on offer 2 (receipt 301).
+- Exhausted cap: three writer calls, held AFTER_RETRIES, never offered again.
+- Restart before the wait ends: no new offer and offers kept.
+- Repeat delivery: one receipt after three runs.
+- No false admission: 0 written, 0 receipts, 0 dispositions, 0 judgements from settlement.
+
+**Also passed:**
+- the shared match equals the writer's text from s1737 on 18 code and university pairs;
+- a concurrent run returns busy and changes nothing;
+- a rolled-back run leaves the queue, runs and trace unchanged;
+- the D74 build key is unchanged.
+
+### 3. Overhead and load
+
+The same 300 keys on 100 jobs, with no writer decision, over four runs of 25 jobs each.
+
+| Measure | Before | After |
+|---|---|---|
+| Run time (ms) | 232, 253, 194, 242 | 227, 291, 219, 89 |
+| Writer calls | 100 | 100 |
+| Distinct jobs offered | 100 | 100 |
+| Admissions | 0 | 0 |
+| Highest offers per key | 1 | 1 |
+| Keys waiting for a new offer | 0 | 300 |
+
+Queue growth is bounded at three offers per key. While a key waits (300 s, then 600 s), the other jobs take the slots.
+
+Extra database work:
+- one indexed lookup per settled key (as before);
+- one read of the writer's own input per job that has undecided intake ordinals (`security.d74_intake_proofs_v1`), only within the run's time;
+- about 220 bytes of `settle_detail` per settled key.
+
+The live cost of that read is not measured yet. The `ms` of each offer in the stage trace measures it.
+
+### 4. Not consolidated, and why (residual)
+
+1. **The writer's own copy of the CRICOS match stays inline.** Every `security.d74_*` body feeds `security.d74_build_key_v1`, which feeds every job's inputs key. Editing the writer would re-judge every job. That is a replay this approval rules out. The smallest named scope to finish it would be Engine-BuildKeyStableIdentity: the build key keeps a declared list of decision-relevant bodies, so a refactor that only extracts a predicate does not move it. It needs its own approval and its own analysis. Not started.
+2. **Field-level principle (PC-V73-21).**
+   - Identical intake: unchanged (FIELD_ALREADY_FILLED).
+   - Different courses or rows: decided independently.
+   - Unproven intake: only that candidate is held.
+   - **Confirmed suppression in the fast path:** `security.admit_course_lacks_v1` (s1943) treats any one active intake for the year as "not missing". A proof of a genuinely new, additional intake for that course is parked FIELD_HELD_LEFT_TO_SWEEP (case f1) and left to the intake sweep (`security.d74_intakes_tick_v1`). Whether the sweep is running and admits it is not measured here.
+   - Proposed named scope: **Engine-IntakePresenceByStart**. "Missing" for an intake would mean this start date is not held, not "no intake held", with the same holds and evidence. It needs approval. It changes fast-path eligibility, so it was not done here.
+3. **Diagnosis still measures the intake writer only.** Fees and English now get the exact `prior_decision`, but no writer-row verdict (`not_measured`).
+
+### 5. The two other proposals
+
+- **Engine-NoDecisionRequeue:** implemented here, as bounded above.
+- **Reader-PrintedTextNormalisation:** still required. Nothing in this release touches proof text (the s1954 printedOn characterisation stands). It starts as the separate release after this one passes and is verified.
+
+### 6. -22 residual measurement gaps and collector reuse (PC-V73-26 §3)
+
+Still UNKNOWN:
+- Firecrawl capture and stored evidence per key;
+- container and reader queue wait, CPU and candidate rejections;
+- Layer 3 and D63 recovery;
+- Website and Zoho v3 delivery per key;
+- writer-row diagnosis for fees and English.
+
+Reuse plan (no new branch, function export, access or spend):
+- capture: `pipeline.evidence_artifacts` with its capture records;
+- reader: `pipeline.reader_job_items` and `reader_job_results` timings;
+- recovery: existing Layer 3 proposal rows;
+- consumer: the existing v3 read logs (`pipeline.api_request_log_v1`).
+
+Each would join the s1950 cohort read by evidence and course. That needs a named scope when Programme Control wants it.
+
+### 7. S2-Admission-Shadow
+
+S2's branch `s2-admission-shadow/engine-admission-shadow-preview` (head `e5fa9bcaa`) classifies NO_ROW_OFFERED as OFFER_WITHOUT_DECISION. The new codes map as follows:
+- NO_WRITER_DECISION_RETRY → offer, unfinished;
+- NO_WRITER_DECISION, NO_WRITER_DECISION_AFTER_RETRIES, NO_WRITER_ROW → offer without decision, held;
+- PRIOR_DISPOSITION_NO_REASON → failure.
+
+Settled_by `no_decision` versus `prior_judgement` is the field to key on. S2's branch was not modified.
+
+### 8. Next
+
+1. CI on the PR, then the `dry-run` gate.
+2. This records PR merges, then `automerge` on #2257.
+3. After merge: merge SHA, deploy, history, security gates, then signed Deployed UAT. The s1950 deployed read now prints s1955 outcomes, the exact earlier decision and `settle_detail` for the controls.
+
+Rollback is prepared: admin `docs/paste/PASTE-S1955-ROLLBACK.sql` (md5 `fd7b9168…`). It was tested on the fixture: it restores the s1954 tick and the s1954 behaviour.
+
+COORD-S1's 19:22 question (is the hourly measure late or stopped) belongs to the 20:10 S1-Build telemetry run.
+
+RM0 ENG-PC-20261214-CLOSE73-RM0. No paid AI, capture, replay, catalogue, rule, job or restart.
