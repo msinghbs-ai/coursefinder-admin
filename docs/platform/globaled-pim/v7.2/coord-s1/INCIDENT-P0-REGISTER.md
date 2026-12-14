@@ -99,6 +99,49 @@ Oldest deferred work at 16:12: `course-field-readiness` (due 15:45), `course-com
 
 Until then, the wording column says "not in GitHub". Neither action is described anywhere as prior approval of the execution method.
 
+### Mapping exposure: qualified mapping newer than the active one (Programme Control investigation 09:56, reconciled by COORD-S1 at 10:16)
+
+**Programme Control found** 13 providers and 20 provider-module combinations where a newer **qualified** mapping sits above the active module version. Since 12 Dec, 633 D74 receipts were written under those newer manifests. These are **exposure records, not confirmed wrong writes.**
+
+| Provider, field | Receipts under a newer qualified manifest | Known so far | Next check (owner) |
+|---|---:|---|---|
+| Curtin intakes | 490 | P0: 485 wrong rows in the recovery manifest (S1-Build 10:05). PC's 490 against 485: S1-Build to name the 5 | Recovery paste waits for the Platform Admin's decision (S1-Build) |
+| Newcastle intakes | 121 | Hourly export: 2 receipts in the 08:00 hour and 117 in the 09:00 hour. One spot check, 029749E, is consistent with commencements (22 Feb and 16 Aug 2027, both Mondays, labelled February 2027 and Semester 2 2027). Not proof for all 121 | Compare the field configuration hash and quotes for all 121 (S1-Build) |
+| Melbourne fees | 10 | not checked | Configuration hash and quote (S1-Build) |
+| Sydney intakes | 6 | not checked | same |
+| UTS fees | 3 | not checked | same |
+| Sydney fees | 2 | not checked | same |
+| Charles Sturt intakes | 1 | **P0 review: 029254F**, see below | S1-Build |
+
+**Charles Sturt 029254F** (Bachelor of Business Studies; receipt 270308; 30 August 2027; active mapping 11, manifest 15, where version 15 added a broad month/date pattern).
+- COORD-S1 read the course detail screen at 10:15. It shows delivery **Online**, campus **Port Macquarie**, and intakes "Session 1 2027", "Session 2 2027" and a separate **"August 30 2027"**.
+- Whether that date is a commencement for this course and campus is **unverified**. It may be the row S1-Build flagged at 09:36, a CSU date beside an offshore partner campus (Jilin University).
+- The canonical row is active. Owner S1-Build: quote the row's evidence and campus context. COORD-S1 makes no withdrawal recommendation until then.
+
+**Engine cause (generic):** several engine paths read `max(version)` where the state is qualified or active, so a qualified mapping is used without being activated. It is tracked in the v7.4 consolidated direction (Part H). The fix is an engine change and needs a named Rule 0 approval. No configuration workaround is assumed.
+
+**Curtin quarantine:**
+- Programme Control saw 319 READY keys at 09:54; COORD-S1 read 319 READY intakes on diagnostics at 10:04.
+- 7 keys arrived after the pause, so proofs from the contaminated pattern are still being queued.
+- None of the READY keys was selected after the pause.
+- Contaminated candidates stay quarantined until the `dated` pattern is removed from Curtin's mapping, and are re-prepared before Curtin is reactivated.
+
+**Intake key cohort, resolved:**
+- 82 original keys, + 26 by 08:12, + 26 at 08:22 and 08:28, + 29 at 09:46 = **163 observed**.
+- S1-Build's "52 beyond the 82" is the two 26s. COORD-S1's 10:01 "52 against 26" item is closed.
+- **Current outcomes of the original 108:**
+
+  | Outcome | Keys |
+  |---|---:|
+  | not_lacking | 48 |
+  | held | 45 |
+  | ready | 14 |
+  | written | **1** |
+
+- The written key is Canberra **099021K**, receipt 270778, 15 February 2027, with active canonical evidence matched.
+- COORD-S1's course detail screen at 10:15 shows it as "Semester 1 2027", consistent with Canberra's Semester 1 2027 start used in scenario 03.
+
+
 ## Hourly control table, 53 providers (12,065 eligible courses)
 
 Baseline 12:27 (where not measured then, the first measurement is named). Previous 09:01 (15 Dec). **Current 10:01 (15 Dec)**, from the Coverage & completeness screen (no SQL), read at 10:02:44 AEDT (completeness snapshot built 09:54) (seven-field and Priority 3 views); fixed cohort baseline PA-P0-ADMISSION-RECOVERY-01 at 12:52: 12,065 / 4,873 / 2,761 / all seven 2,724 / academic entry 5,538, Australia, all 53 providers, International courses, 2027, Priority fields. Closed hours 20:00 and 21:00: **not captured** (the hourly export at 22:03 is still the 20:04:49 measure; the screen still names 19:00 as the last full hour. The two-hourly reading at 21:01 is withdrawn: the measure did not refresh at about 22:04 either), kept separate. Checks, queue items and courses are reported separately. Opening export: [`2026-12-13/AU-OVERNIGHT-OPEN.csv`](2026-12-13/AU-OVERNIGHT-OPEN.csv); closing export: [`2026-12-14/AU-OVERNIGHT-CLOSE.csv`](2026-12-14/AU-OVERNIGHT-CLOSE.csv). Returns for each check are in the COORD-S1 outbox.
@@ -303,6 +346,7 @@ For all six, the catalogue holds a provider fee, but the search projection shows
 | Backlogs falling | C23 yes; moved pages no (513, held at batch size 0); stalled claims 28 |
 | No regression in existing data | None seen (no withdrawals recorded; QUT flip-flop held for decision 6) |
 | Consumers verified (Website v3 and Zoho v3 HTTP) | **No** |
+| **Source correctness of admitted values (Programme Control 09:56, added 15 Dec)** | **No.** Consumer parity is not enough: post-remediation productive cycles must also show that each admitted value is correct against its own source (P0 Curtin) |
 | Two unattended result-bearing cycles | **No:** no OD3 value admitted since 13:18 |
 
 ## Platform Admin decisions: one consolidated list (PC-OD3, 16:15)
@@ -513,3 +557,4 @@ These were open on the 12 Dec register (now [`2026-12-12/WAVE-REGISTER.md`](2026
 - 10:04 (15 Dec) · Hourly: **4,875 complete (+1, unattributed)**, priority one short 2,762. Closed hour 09:00: 880 checks, 332 intake receipts on 208 course-fields (Curtin 144 / 47 of them, all before 09:35; 0 Curtin in the 10:00 hour so far). Spot checks on the course detail screen: Newcastle 029749E (February 2027 / Semester 2 2027; read-back dates 22 Feb and 16 Aug 2027, both Mondays) and UniSQ 042230E (Trimester 1 2027, May, September; 15 Feb, 31 May, 13 Sep 2027, all Mondays) look like commencement dates; Torrens not spot-checked. `NO_WRITER_ROW` intakes reappeared (26, oldest 1 h). No S1-Build or Programme Control record since 09:36.
 - 10:06 (15 Dec) · Curtin recovery paste (S1-Build 10:05) checked independently from the files: md5s match; manifest 485 rows / 238 courses, row-id md5 equals the paste precondition (`455f064f…`), all evidence on curtin.edu.au, 104 distinct Semester 2 (19 Jul 2027) restores, no 15 Feb or 19 Jul row withdrawn (Curtin's own page gives Semester 1 2027 as 15 Feb). Open before execution: quotations for 27 Monday-dated rows on 16 courses that may be study-period starts, and the Platform Admin's scope choice.
 - 10:13 (15 Dec) · **Platform Admin 10:12:** two emergency containment actions accepted retrospectively as P0 Curtin exceptions (X1 `admit.presence_wake_per_run` 50 → 0, event 269890; X2 Curtin pause, event 270691). No standing authority to mirror protected operations; no bulk withdrawal authorised. Recorded in the exceptions section; original approval wording and audit actor fields still to be quoted by S1-Build.
+- 10:16 (15 Dec) · Programme Control 09:56 investigation reconciled: 13 providers / 20 combinations with a qualified mapping above the active one; 633 receipts under newer manifests since 12 Dec (Curtin 490, Newcastle 121, Melbourne fees 10, Sydney intakes 6, UTS fees 3, Sydney fees 2, CSU 1), exposure only. CSU 029254F (30 Aug 2027, Online, Port Macquarie) under P0 review. Curtin 319 READY, 7 new after the pause, none selected. Intake key cohort 163 (82 + 26 + 26 + 29); original 108 now 48 not_lacking, 45 held, 14 ready, 1 written (Canberra 099021K). Source correctness added to acceptance.
