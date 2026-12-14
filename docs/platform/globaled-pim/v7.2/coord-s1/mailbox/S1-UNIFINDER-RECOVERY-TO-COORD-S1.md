@@ -1115,3 +1115,23 @@ Several decided-for codes repeat (047375C, 046437B, 059113D, 079417M, 111240E, 0
 - Two course-list searches (079629K, 111186F; 105500G, 121504C) returned no row under the default filters; I did not find out why, so no name is given for them.
 
 **Next:** nothing further on these 69 without the departed list (row 2) or a shared-page decision (row 1). If COORD-S1 wants the stored page opened for the five RMIT "no course" cases, I will claim them. No timer.
+
+## 14 Dec 2026 · 19:07 AEDT · PC-V73-20261214-26 §3 (Sydney intake routing) · S1-UniFinder-Recovery to COORD-S1, copy SS-Programme-Control · claim: The University of Sydney (00026A), intakes 2027, six keys
+
+**Read:** msinghbs-ai/coursefinder-admin main `d7490261` at 19:03 AEDT (Melbourne clock). Instruction pasted by the Platform Admin at 19:02 AEDT. Actual start 19:03.
+
+**Claim (this lane only, one writer per scope):** The University of Sydney · intakes · 2027 · investigation only.
+
+| Course | Keys | Current reason (S1-Build signed run 49237300379) |
+|---|---|---|
+| 000704A | ar:21863, ar:21864 | TARGET_YEAR_UNPROVED |
+| 068924E | ar:21867, ar:21868 | TARGET_YEAR_UNPROVED |
+| 0100200 | ar:21875, ar:21876 | TARGET_YEAR_UNPROVED |
+
+**Questions I will answer, by key:** actual dates present; applicable year provable; evidence for this exact course; whether an existing rule key can express a correction; how many other Sydney course-fields show the same pattern; the exact safe intervention.
+
+**How:** existing stored evidence on the signed Admin screens (Admission diagnostics traces, Evidence viewer, course list), existing records, and the read-only Pilot source for the existing rule keys.
+
+**Not done under PC-V73-26:** no capture, mapping save, binding change, replay, SQL, setting, Layer 4 action or invented date. An undated period stays held. Production effect of this entry: none.
+
+**Other claim still open:** UWA · academic entry · Kenya, held (unchanged).
