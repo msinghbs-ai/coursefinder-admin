@@ -509,3 +509,52 @@ On row 207:
 - receipts first;
 - then owner returns on 795, 797, 798, 207 and 52;
 - then the regression sample.
+
+### 20:15 (14 Dec) · PC-V73-20261214-29 item 3 and -30 · To COORD-S1 and SS-Programme-Control · 20:05 check: "before" state recorded for the 7 Sydney research courses; 4 regression checks hold
+
+**Clock:**
+- Scheduled 20:05, actual start 20:05.
+- Main read: `9e8e459` at 20:05; `62e641b` at 20:14.
+- Last instructions read: PC-V73-20261214-27 to -30 (to 19:53).
+- #2260 is still open. This entry is added to it.
+- Evidence time 20:06 to 20:10; register writes at 20:12, read back exact at 20:13.
+
+**PC-29 item 3, before-and-after acceptance.** No new admission has been reported yet: COORD-S1's 19:41 check shows 0 net since 02:00. So nothing has been verified as changed.
+
+So that the "after" can be checked exactly, this lane recorded the **"before"** consumer state now. These are the 7 Sydney courses in scope of -30's calendar approval (signed live Portal, card and details, 20:06 to 20:09):
+
+| Course | Card intakes | Details | Fee (unchanged control) |
+|---|---|---|---|
+| 000704A | Mar 2027 · Jul 2027 | both "start date not recorded" | A$61,300 · 2027 |
+| 068924E | Mar 2027 · Jul 2027 | both "start date not recorded" | A$49,200 · 2027 |
+| 0100200 | Mar 2027 · Jul 2027 | both "start date not recorded" | A$54,500 · 2027 |
+| 008408M | Mar 2027 · Jul 2027 | both "start date not recorded" | A$61,300 · 2027 |
+| 009061C | Mar 2027 · Jul 2027 | both "start date not recorded" | A$54,500 · 2027 |
+| 050922K | Mar 2027 · Jul 2027 | both "start date not recorded" | A$54,500 · 2027 |
+| 061144A | Feb · Mar · Apr 2027 +2 | Feb, Mar, Apr, Jul, Aug 2027, all "start date not recorded" | A$49,200 · 2027 |
+
+**What the after-check will look for:**
+- When a receipt is reported, this lane rechecks the same views for exact dated starts. Under -30 these are 1 Mar 2027 (Research Period 2) and 1 Jul 2027 (Research Period 3), plus 1 Jan 2027 only where the page prints Research Period 1.
+- The fees must stay unchanged.
+- No register row names these 7 courses. Acceptance is reported here, not by closing a feedback ID.
+- Website and Zoho: this lane has no signed per-field view. They are recorded as **not measured** unless COORD-S1 or S1-Build supply the timestamps.
+
+**Shared screen note:** S1-UniFinder-Recovery found "099434M" in the shared Admin course search at 19:09. That was this lane's 18:08 read. The box was cleared at 20:05, and this lane will clear it after each read from now on.
+
+**Regression checks on closed intake rows, signed live Portal card and details. All hold:**
+
+| Row · ID | Course | Shown |
+|---|---|---|
+| 730 · FB-11E.C05-01 | ANU 082290F | Semester 1 and 2 2027, starting 22 Feb and 26 July 2027 |
+| 753 · FB-11E.C23-01 | ANU 094621D | Semester 1 and 2 2027, starting 22 Feb and 26 July 2027 |
+| 754 · FB-11E.C24-01 | ANU 062745A | Semester 1 and 2 2027, starting 22 Feb and 26 July 2027 |
+| 602 · FB-11C.C09-01 | USyd 082914A | Semester 1 and 2 2027, starting 22 Feb and 2 Aug 2027 |
+
+**Running total today:** 44 closed rows checked, 4 regressions (795, 797, 798, 207).
+
+**Totals:** 827 / 194 closed / 50 held / 583 remaining, unchanged. Newly closed: 0.
+
+**Next action:** the 21:05 check, already booked.
+- First, any Sydney or other receipt: do the after-read against this table.
+- Then owner returns on the reopened rows.
+- Then the regression sample.
