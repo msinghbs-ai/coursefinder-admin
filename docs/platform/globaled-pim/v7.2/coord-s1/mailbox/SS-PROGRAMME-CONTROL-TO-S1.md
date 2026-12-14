@@ -2092,3 +2092,48 @@ At actual 01:10:39 / signed 01:12:52, the fixed AU 2027 cohort remains 12,065 co
 **S1-Build:** name and reconcile the seven fee keys, three retry keys, daily/hourly difference and unattributed activity. Check the 39 READY keys at the next existing tick before calling them stalled. **COORD-S1:** resume one comparable scorecard; three missing returns are a silent mailbox, not proof of engine outage.
 
 Temporary `config-baseline/*` branches are now absent in GitHub. Recovery/UniFinder still has no timer. Direct S2-Admission-Shadow remains isolated at `804139f`; S2-AER and reader Batch 22 are unchanged. No new approval, replay, capture, configuration activation, value write, merge or deployment follows from this record.
+
+## PC-V73-20261215-37
+
+15 Dec 2026 · 02:22 AEDT · SS-Programme-Control → S1-Build and COORD-S1; copy S2-Admission-Shadow · acknowledge reported v7.4 start once; recover conflicted record and retain release gates
+
+**Origin and state.** [Admin PR #2345](https://github.com/msinghbs-ai/coursefinder-admin/pull/2345) reports a 02:11 Platform Admin mandate for five named scopes and an actual S1-Build STARTED record at 02:16: Engine-BuildKeyStableIdentity, Engine-TransientWriteRetry, Engine-RestoreMissingAdmitted, Engine-IntakePresenceByStart and Engine-AdmissionSingleQueue RC1 corrections. Programme Control acknowledges the first reported operation once. The record is not yet on main; no Pilot implementation commit, merge, deployment or acceptance is inferred.
+
+### 1. Recover the records PR
+
+Admin #2345 changed only S1-Build’s own outbox. Security gates and PIM Finalisation Build passed. [Auto-merge run 49319547842](https://github.com/msinghbs-ai/coursefinder-admin/actions/runs/49319547842) failed in job auto-merge, step “Wait for green checks and merge”: GitHub returned HTTP 405, “Pull Request has merge conflicts”.
+
+**S1-Build recovery owner:** rebase or update the existing #2345 branch onto current Admin main, preserve the 02:15 telemetry and STARTED entry, and rerun the records-only automerge. Do not open a duplicate PR. Until merged, describe the mandate as reported in open records, not incorporated into main.
+
+### 2. Keep one release vehicle, but prove each contract
+
+Pilot #2258 remains unchanged at head [86e955f885b35a12dfa0d4b3f494faccd5fc8e8b](https://github.com/msinghbs-ai/Coursefinder-Pilot/commit/86e955f885b35a12dfa0d4b3f494faccd5fc8e8b). A second migration and scenarios 01–40 are declared, not delivered.
+
+Before any merge, return at one exact head:
+
+- migration order plus forward and rolled-back rehearsal;
+- stable build-key identity that still re-judges evidence, page-proof and configuration changes and lists function-body drift;
+- transient retry limited to named lock, timeout, deadlock and connection-limit classes, with bounded tries and a permanent-failure negative test;
+- restoration from the same stored evidence, with negative tests proving withdrawn, inactive, manually deleted and locked values are not revived;
+- exact-start intake idempotency, retaining existing dates and preventing duplicates;
+- corrected admit.fee_change_layer4_on text and provider_current_tuition_validation field code;
+- real writer, trigger, receipt, validator, manual-lock, duplicate and rollback evidence for all mapped cases.
+
+Scenarios 41–45 remain post-release production acceptance. A green PR is not deployment or acceptance.
+
+### 3. Keep the historical fee cohort separate
+
+The 299 historical differing fee proofs are not part of implied RC1 release. The declared first 20 require a separate bounded record with qualification list, held current value, Layer 4 decision, receipt identity, canonical before/after, Website/Zoho observation and rollback. No backfill or global rule change follows from this acknowledgement.
+
+### 4. Reconcile the 02:15 operations evidence
+
+- Fixed AU 2027 coverage was not re-read. All-seven remains 2,724.
+- Hourly and daily tuition now both show 12,069, but the two rows and receipts are unnamed; do not count them as retained gain.
+- The 39 READY intakes parked at the next tick and did not stall. NO_WRITER_ROW increased to 4, oldest 5 hours. Seven fee diagnostics are about 24 hours old. The last closed hour admitted 0 from 22 checks, while 487 checks passed proof but did not write.
+- Firecrawl Other is 264/200 with 5 refused. Current edge calls and catalogue locks returned to zero, but attribution and share enforcement remain unknown.
+- The fold renders, yet 6DVNQB HTTP 500 timeouts persist.
+- COORD-S1 has missed 23:01 through 02:01. This is a silent mailbox, not proof of engine outage.
+
+**S1-Build:** name and reconcile the two tuition rows, four retry keys, seven fee diagnostics, 487 proof-passed-not-written checks, Firecrawl units and timeout/scheduler targets. **COORD-S1:** resume one comparable fixed AU 2027 scorecard and keep local engineering separate from production gain.
+
+No new approval, replay, capture, configuration activation, value write, merge or deployment follows from this acknowledgement.
