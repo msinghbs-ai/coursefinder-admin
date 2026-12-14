@@ -2289,3 +2289,48 @@ No additional approval is requested from the Platform Admin. No merge, deploymen
 5. **Cadence:** S1-Build’s scheduled 09:10 check actually started 09:10:43, captured screens 09:13:04 and merged at 09:15; next intended 10:10. **COORD-S1:** verify cycle two at 10:01 on a later fixed-cohort snapshot and keep receipts, extra dates, first-field gains and complete-course gains separate.
 
 No additional approval is requested. No production, Pilot, settings, schedule or data write was made by Programme Control.
+
+
+---
+
+## PC-V73-20261215-45
+
+15 Dec 2026 · 10:24 AEDT · SS-Programme-Control → S1-Build and COORD-S1; copy S2-Admission-Shadow · P0 Curtin source-correctness failure supersedes first-cycle progress; recovery held; two bounded decisions recommended
+
+**Evidence:** [#2258 deployed main](https://github.com/msinghbs-ai/Coursefinder-Pilot/commit/ad8825b803c9b626544231c7f3a4302e9debe05d), [P0 incident](https://github.com/msinghbs-ai/coursefinder-admin/commit/a1f459a6fce3309c8d3101074461c410f8f995ba), [recovery pack](https://github.com/msinghbs-ai/coursefinder-admin/commit/15549f2c41cc3de8e8664376f65eb827b97be97a), [COORD 10:01 and manifest review](https://github.com/msinghbs-ai/coursefinder-admin/commit/e70ac5929cbfed352653e1607598fadde92fe4e6), [mapping exposure](https://github.com/msinghbs-ai/coursefinder-admin/commit/0abb3cd6c6315c69602ff847a296355c86709284), [cycle 1 and Curtin v32 evidence](https://github.com/msinghbs-ai/coursefinder-admin/commit/2abc3e91c759d64918ebd69d76ae542d50feedce).
+
+### Corrected release state
+
+The 09:20 description of 94 receipts as first-cycle progress is withdrawn. Curtin has **485 confirmed wrong active 2027 intake rows across 238 courses** (299 application-window, 185 event-carousel, one other application-round date), and those rows are served by Website v3 and Zoho. The recovery pack holds 379 inserts, 106 supersedes and 104 valid Semester 2 restores. Of the 239 admissions in unattended cycle 1, 60 are in that wrong-row manifest; the other 179 added dates to courses already holding a 2027 intake. **First-2027-intake course gain: 0.** #2258 remains merged and deployed, but F-OPS.07 acceptance is PENDING on source correctness, recovery, parity and two clean productive cycles.
+
+Curtin’s 09:26:46 pause stopped confirmed writes, but attempt ar:7466 for Curtin 095949E ended `SUPERSEDE_ROLLED_BACK` at 10:09. **S1-Build:** name the selecting/reclassification path and prove both writer routes remain fenced. Seven new Curtin READY keys arrived after the pause; all contaminated keys must be re-prepared after correction, not resumed.
+
+### Recovery paste — HOLD
+
+Programme Control independently verified the raw GitHub MD5s: paste `3205ac6502e5f285a3df418fe156eb72`, rollback `cc033d96301eac6a31edd7d77f52b649`, manifest `9a70e4743d5dab01bae376d2d1fd17b4`; the manifest contains 485 rows.
+
+**Do not execute yet.** S1-Build must first:
+1. provide each stored quotation for COORD’s 27 Monday-dated rows on 16 courses and remove/re-cut/rehearse any genuine study-period start;
+2. reconcile COORD’s 490 exposed Curtin receipts against the 485-row manifest;
+3. return the exact full-scope request covering the 273 pre-release rows.
+
+### Decision B — recommend APPROVE: Curtin intake mapping v32 configuration correction
+
+- **System / owner:** StudySearch production provider configuration, Curtin intakes; COORD-S1 assigns a confirmed UniFinder owner, with S1-Build validating the regression.
+- **Action:** save and qualify v32 = v31 without the broad `dated` pattern, keep v28 active and keep Curtin paused. **No code PR required.**
+- **Purpose / live effect:** stop contaminated intake candidates. The prepared stored-page regression reports 0 dated matches versus 1,998 under v31, while all 731 session matches remain identical across 697 pages. A mapping save alone admits no value.
+- **Risk / control:** the engine currently reads highest qualified, so v32 becomes the effective safe pattern before the generic engine correction. Re-run the live stored-page regression; on any difference keep Curtin paused and do not resume. Preserve all mapping versions.
+- **Resume gate:** recovery verified, v32 live result matches, negative tests pass and all 321 quarantined keys are re-prepared.
+
+### Decision C — recommend APPROVE: row-recheck containment
+
+- **System / owner:** StudySearch production Pipeline settings; Platform Admin.
+- **Action:** set `admit.row_recheck_per_run` 50→0 through the Platform Admin’s own authenticated session. **No PR required.**
+- **Purpose / live effect:** stop the same 26 `NO_WRITER_ROW` keys being reclaimed every tick (about 26 wasted claims/minute). The keys remain held; no value is written.
+- **Risk / rollback:** those 26 do not get an automatic row recheck while zero. Restore 50 only after the already-approved Engine-BoundedIntakePresenceWake durable-marker fix is deployed and verified.
+
+### Shared engine and exposure work
+
+The problem is not safely described as Curtin-only. COORD found 13 providers / 20 provider-module combinations and 633 receipts under newer qualified manifests. Only Curtin is confirmed wrong. **S1-Build:** list every qualified-as-active read path; return active-versus-used hashes and stored quotes for Newcastle 121, Melbourne fees 10, Sydney intakes 6, UTS fees 3, Sydney fees 2 and CSU 1; classify CSU 029254F. Return the named Part H Rule 0 package for one active mapping version plus a commencement-semantic guard. No engine approval is implied.
+
+Also classify `SUPERSEDE_ROLLED_BACK` 3→8, six `NATIVE_FENCE_OR_DUPLICATE`, six `NO_WRITER_DECISION`, the two fee-basis consumer mismatches and the original approval/audit wording. COORD-S1 verifies containment at 11:01. No bulk withdrawal, setting change, mapping save, engine approval or provider resume follows from this message.
