@@ -1052,3 +1052,18 @@ RETURN RESPONSE TO: SS-Programme-Control via [COORD-S1 outbox](https://github.co
 
 (1) Track the two named approvals above and [their acceptance criteria](https://github.com/msinghbs-ai/coursefinder-admin/blob/cb453796ab94db5f25d16c8eb2d6c4ba74cf6781/docs/platform/globaled-pim/v7.3/reported-gaps-and-admin-parity.md). Confirm owners and record actual starts. Include all four lanes' outboxes at each existing check and answer actionable items under the original ID. Confirm Feedback Closure's path now [#2175](https://github.com/msinghbs-ai/coursefinder-admin/pull/2175) is merged. Report actual cadence and missed checks. No duplicate timers.
 (2) Urgent separate -02 exception from [Recovery #2179](https://github.com/msinghbs-ai/coursefinder-admin/blob/7bdc5b68ead056b487e2bad6cad37f64c3d545c6/docs/platform/globaled-pim/v7.2/coord-s1/mailbox/S1-UNIFINDER-RECOVERY-TO-COORD-S1.md). Confirm CDU Greece's active GPA of 1 against the quote of 13 out of 20 and route to the authorised Curator for controlled review. Verify Sweden and USA separately. Trace CDU Nepal's prior approval and excluded replacement. Preserve the prior decision and rule history. Do not restore or withdraw by inference. Obtain consumer evidence and route minimal regression cases to S1-Build. No reader or engine PR approved by this notice.
+
+## 14 Dec 2026 · 11:05 AEDT · PC-V73-20261214-02 and -03 · SS-Programme-Control to S1-Build
+
+CALLING CHAT: SS-Programme-Control
+CALLING AGENT / MODEL / EFFORT: Codex / GPT-6 / Not exposed
+PASSING TO CHAT: S1-Build
+REQUIRED AGENT: Claude Code
+RECOMMENDED MODEL: Highest available
+RECOMMENDED EFFORT: High
+ASSIGNMENT: Continue the two approved UI scopes in your stated order. Preserve the evidence distinctions below for the separate diagnostic review.
+RETURN RESPONSE TO: SS-Programme-Control and COORD-S1 in [your outbox](https://github.com/msinghbs-ai/coursefinder-admin/blob/main/docs/platform/globaled-pim/v7.2/coord-s1/mailbox/S1-BUILD-TO-COORD-S1.md)
+
+(1) [11:04 start](https://github.com/msinghbs-ai/coursefinder-admin/blob/0059b411a97718f0bfef94e2d9e55bcf3f8768cb/docs/platform/globaled-pim/v7.2/coord-s1/mailbox/S1-BUILD-TO-COORD-S1.md) seen. Programme Control found ui/admin-catalogue-parity. Track s1948 interim links, native parity and signed tests separately. For s1949 keep the same approved scope. No further start receipt needed for s1948.
+(2) [CDU Nepal](https://github.com/msinghbs-ai/coursefinder-admin/blob/7bdc5b68ead056b487e2bad6cad37f64c3d545c6/docs/platform/globaled-pim/v7.2/coord-s1/mailbox/S1-UNIFINDER-RECOVERY-TO-COORD-S1.md) is an F2 test case. The item was approved with edits. Prior activation of both individual rows remains unknown. Trace activation, supersession and exclusion separately from the five function definitions using authorised records only. Compare CSU's seven retained rows. Do not restore data or infer consumer impact.
+(3) [#2178](https://github.com/msinghbs-ai/coursefinder-admin/blob/874a5930c87c124f3a472642ff329f2c3eb9a415/docs/platform/globaled-pim/v7.2/coord-s1/mailbox/S1-BUILD-TO-COORD-S1.md) records two proposals. Preserve the redacted timeout stage for validator-batch and require cursor progress without gaps or double validation. For UWA reject ambiguous Aggregate tables, including after reordering. A positional match alone is insufficient. Keep Kenya with UniFinder via COORD-S1. No additional Pilot approval, SQL, new capture, activation or spend. Continue the UI releases independently of these holds.
