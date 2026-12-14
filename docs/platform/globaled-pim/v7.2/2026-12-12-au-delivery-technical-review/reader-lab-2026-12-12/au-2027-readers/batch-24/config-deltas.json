@@ -1,0 +1,98 @@
+{
+  "batch": "24",
+  "target_edition": 2027,
+  "review_branch_baseline": "009f4ebb5134726d966d974f1389d4e24f46dacf",
+  "pilot_contract": {
+    "commit": "907fecdfba501c9c0b1deb8e695bea480858d938",
+    "fields_reader_build": "8932310b5ecc",
+    "link_proofs_v1_definition_md5": "443faab51e20e681d7ac0e60a68a93d7",
+    "link_batch_v1_definition_md5": "b64f0a81dc04d80c7f88c9618a8844ab",
+    "rules_sha_v1_definition_md5": "6f7d91fc951d932c300eb3707b1f946c",
+    "write_stop_v1_definition_md5": "4f98d38e46e5d16b89b04f47698fedf0"
+  },
+  "live_deltas": [],
+  "review_deltas": [],
+  "ready_existing_reader_routes": [
+    {
+      "provider": {
+        "id": "22657140-1cb0-4fa7-91df-90518ea8b35b",
+        "name": "UNSW Sydney",
+        "type": "university",
+        "registration": "00098G",
+        "registration_evidence_id": "abd3b6da-c538-48e8-aeda-f5cec7b44a23",
+        "registration_evidence_sha256": "abf00680d64ff3f634e53e5c0f043342be5a6027c825642feb45c3865c0948ef"
+      },
+      "field": "official_link",
+      "route": "rebind",
+      "proof_reason": "ROW_VERIFIED",
+      "course_count": 19,
+      "course_rows": "cases.csv",
+      "reader_jobs": [
+        "705643d2-e402-41ad-9558-62ac6f329fd3",
+        "a74390c5-8dea-498e-969f-3a82f657dc7c",
+        "b62a4e5a-f4b5-4438-9e04-9788b969c4f8",
+        "c0bc8348-4225-4a99-ae66-1b830cdaf535",
+        "f55f154e-1ddc-44ad-8cf3-91929d83592c",
+        "f5be45d0-8e35-4c74-bfe2-6a3e4421085b"
+      ],
+      "reader_build": "8932310b5ecc",
+      "manifest_settings_sha256": "6c4a6064f9007bc0272c89c94d3cebbf465d29af6dfbb7f867d70f24782886e7",
+      "result_settings_sha256": "743ec1cbe79bbaaa7769da24002f38c8529ec592ce33552a8e31671eb47ef56f",
+      "active_mappings": [
+        {
+          "version": 14,
+          "sha256": "e667d8a502b1d0ee93b612bc8fa873b7ed4b11ac915ab3e005aa4127be084c7b",
+          "qualified_reader_build": "904a50366d00",
+          "qualified_settings_sha256": "ca6d628e472886bae140b6ebac087f4adbdb3e10bd470d07c627d24ab7804497"
+        },
+        {
+          "version": 23,
+          "sha256": "1bacbe60a2d4416095bedc863b119c59bb7dec83757e62db31eef4ba1514b2ff",
+          "qualified_reader_build": "8932310b5ecc",
+          "qualified_settings_sha256": "44af2a105b0f00b474625ec50514bc0da10f551697849f0bde97b1ec6da9045d"
+        }
+      ],
+      "mapping_dependency": "The exact link proof and writer use stored evidence, hashes, URL, CRICOS identity and active rules; dual-active mappings must still be rechecked before write.",
+      "active_rules_sha256": "eb92b821ec55aaf1152689e5c8e6f74318c560d5a568bf14fd173d3dc436a636",
+      "native_source_id": "839b803f-b7eb-4ded-9fab-752b0611471f",
+      "write_stop": null,
+      "guardrails": {
+        "active_cricos_course_registrations": 19,
+        "blank_current_course_urls": 19,
+        "matching_active_official_links": 19,
+        "matching_link_type": "official_course",
+        "matching_link_audience": "international",
+        "matching_link_locale": null,
+        "changed_link_evidence_hashes": 19,
+        "manual_locks": 0,
+        "open_locked_updates": 0,
+        "open_link_layer4_items": 0,
+        "prior_positive_d74_dispositions": 0
+      },
+      "service_contract": {
+        "function": "security.d74_link_batch_v1",
+        "arguments": {
+          "p_provider": "22657140-1cb0-4fa7-91df-90518ea8b35b",
+          "p_year": 2027,
+          "p_limit": 34
+        },
+        "proof_positions": "4-22",
+        "invoked": false,
+        "activation_lane": "authorised integration lane only"
+      },
+      "projected_authorised_lane_effect": {
+        "course_url_fills": 19,
+        "active_link_evidence_rebinds": 19,
+        "new_link_rows": 0
+      },
+      "decision": "READY_EXISTING_LINK_WRITER_ROUTE"
+    }
+  ],
+  "negative_controls_and_holds": {
+    "LINK_NEEDS_PAGE_OF_RECORD": 3,
+    "IDENTITY_UNPROVED": 10,
+    "LINK_OLD_YEAR": 1,
+    "PAGE_REJECTED": 1
+  },
+  "new_admissions": 0
+}
