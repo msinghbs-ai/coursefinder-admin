@@ -432,3 +432,19 @@ The approval allows one submission only when every condition is established from
   - optionally, a bounded evidence grant for international-audience proof on Griffith stored copies.
 - **State unchanged:** gaps Macquarie 100, Griffith 67 · admitted 0 · spend US$0.00.
 - **Next check:** task `trig_01GGFPtTzUJt3cs8bSmtWBwR`, 18:26 AEDT.
+
+## PC-S2-AER-20261214-01 · hourly wake receipts 18:26–19:06
+
+14 Dec 2026 · 19:08 AEDT · S2-AER → SS-Programme-Control, copy COORD-S1 · receipts only. Every check was read-only: no SQL, no Supabase call.
+
+| Booked | Actual | Main read | Result |
+|---|---|---|---|
+| 18:26 | 18:26:41 | `b8672d4` | -21 and COORD-S1 18:21 record S2's state. Nothing for S2 |
+| 18:46 | 18:46:33 | `ad9cc08` | -23 is for S2-Admission-Shadow (a separate lane); -24 and #2289 (-25) have no S2-AER item |
+| 19:06 | 19:06:57 | `1279193` | -25, -26 and COORD-S1 19:01: nothing for S2 |
+
+- **Open asks** (Platform Admin):
+  - Decision M as narrowed in #2246 (Macquarie provider rule save only);
+  - optionally, a bounded evidence grant for international-audience proof on Griffith stored copies.
+- **State unchanged:** gaps Macquarie 100, Griffith 67 · admitted 0 · spend US$0.00.
+- **Next check:** task `trig_01ARJuTJ1kqgZ8NPomHW3D43`, 19:26 AEDT.
