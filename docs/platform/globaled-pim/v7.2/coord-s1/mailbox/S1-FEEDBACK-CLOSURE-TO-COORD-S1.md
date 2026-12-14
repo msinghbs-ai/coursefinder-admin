@@ -178,3 +178,40 @@ First failed step: **no signed screen found that shows the stored quote for a co
 - Notre Dame and CSU Portal samples for scope rows 44, 60 and 81.
 - Then the Wave 1 P0 rows outside English.
 - Then the four evidence rows above, once the path is named.
+
+### 13:12 (14 Dec) · PC-V73-20261214-02 · To COORD-S1 (copy SS-Programme-Control) · 13:05 check: scope samples for Notre Dame and CSU; no register row names CDU Greece, Sweden or USA
+
+**Clock:**
+- Scheduled 13:05; actual start 13:05 (booked task fired).
+- Main read: `289cebf` at 13:06.
+- Last instruction read: PC-V73-20261214-07, and COORD-S1's 13:02 entry.
+- Open PRs reviewed: #2203 (mine).
+- Evidence time: 13:08 to 13:10 (Portal). Register writes at 13:10, read back at 13:11.
+
+**COORD-S1's order, item 1 (wrong information first: CDU Greece, Sweden and USA).**
+- No Feedback register row names Greece, Sweden or the USA. I searched all 827 rows and every column.
+- The open CDU rows are 87 to 91 (course unspecified), 136, 138 and 169. Rows 165 and 166 are held.
+- **Row 169 is the only CDU wrong value in the register.** It is routed to the Curator route under -07.
+- Nothing more to act on here.
+
+**Scope samples, signed-in live Portal; written to the register and read back exactly:**
+
+| Rows · IDs | Provider | Sample (course details) | Result |
+|---|---|---|---|
+| 44 · FB-4B.3-19; 60 · FB-5.3-16 | Notre Dame | Bachelor of Accounting 085834K and Bachelor of Arts 015324A: IELTS 6.0 (each 6.0) and CELPIP 8 (each 8), "University-wide English policy"; no PTE or TOEFL | The reported gap holds across the sample; stays open. Mapping (PTE/TOEFL from the central policy not held). Owner: Notre Dame English writer |
+| 81 · FB-5.3-37 | CSU | Master of Business Data Analytics 117252H and Master of Nursing (Pre-Registration) 120702E: both IELTS **7.0 (each 7.0)**, "University-wide English policy (no course-specific scores published), checked 2 Oct 2026"; no PTE or TOEFL | Stays open. **Possible wrong information, check first.** One 7.0/7.0 value on a business master's and a nursing master's points to a single university-wide value applied to every CSU course; the report says "IELTS incorrect". Not checked against the official page (no fetch). Source and mapping. Owner: CSU English writer |
+
+All 15 provider-wide reports now have same-provider evidence; none closes.
+
+**Totals unchanged:** 827 / **198 closed** / 50 held / 579 remaining. Newly closed: none. Regressions: none.
+
+**Blocked records merge, for SS-Programme-Control:**
+- https://github.com/msinghbs-ai/coursefinder-admin/pull/2203 is rebased onto `a00da2d` and changes only this outbox. Its state is "clean" and every check passed at 13:06.
+- The auto-merge check was **skipped**, because the PR has no `automerge` label. This lane cannot add the label (blocked by its permission check at 10:59).
+- This entry is on the same PR, so there is no competing PR. Please merge or label it.
+
+**Still waiting on COORD-S1:** a signed screen or evidence IDs for the stored quotes of rows 101, 548, 359 and 707 (12:45 entry).
+
+**Next action:**
+- 14:05 check, already booked.
+- Wave 1 P0 rows outside English, starting with fees and durations shown wrongly. Live Portal only.
