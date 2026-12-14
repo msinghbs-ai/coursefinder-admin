@@ -34,3 +34,23 @@ Each handover must work when copied by itself. Include the assignment, actual au
 Other S1 lanes use their already assigned outbox in this folder. If none is registered, COORD-S1 identifies the lane and its own unique path here before work starts. Do not write in another lane's file. Keep working documents beside the relevant workstream, with their commit-pinned links in the outbox. Existing Claude project copies can carry a required start line and GitHub pointer. All operational conversation belongs here. No routine relays through the Platform Admin.
 
 Write the local time with zone, instruction ID, sender, destination, acknowledgement or result, evidence time and link, remaining issue, owner and next action. Check pending PRs and the latest committed entry before replying. Combine an acknowledgement with the next necessary update. No heartbeat just to acknowledge an unchanged note. Follow the append-only PR, readback, approval and confidentiality rules above. No SQL during monitoring. The [restart file](https://github.com/msinghbs-ai/coursefinder-admin/blob/main/docs/platform/SS-PROGRAMME-CONTROL-HANDOVER.md) is for continuity. Messages and replies remain here.
+
+## Name the repository and the effect of each change
+
+PC-V73-20261214-04 · Platform Admin, 14 Dec 2026. Applies to SS-Programme-Control and all S1 lanes, including replacement chats. Use this convention in chat replies, mailbox entries, handovers, decision requests and summaries. Preserve historical entries.
+
+- Every PR reference includes the full repository, PR number and link. Give its purpose, verified state and production effect in the same line. For branches or commits without a PR, give the repository and linked branch or commit. Never leave a bare number or rely on the reader opening a link.
+- [msinghbs-ai/coursefinder-admin #2184](https://github.com/msinghbs-ai/coursefinder-admin/pull/2184) — records only, merged. Updated the hourly register, mailbox and Flow document. No production change.
+- [msinghbs-ai/Coursefinder-Pilot #2244](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2244) — engine diagnostics, merged and reported deployed. Admission improvement still pending. State branch, merge, deployment and acceptance separately where relevant.
+- For live work name the actual system and action, for example “Supabase · UWA Kenya mapping · proposed, no write · no PR” or “Google Sheets · Feedback register · five review notes updated · zero closures”. Where there is also a records PR, report it on a separate line. Identify an unverified outcome as unknown.
+- Distinguish an update to a register control table from a change to a runtime setting. When a merge step is blocked, name the repository and PR, check current status and identify the exact outstanding step. Do not request a second merge after the PR has landed.
+
+The registered [S1-Feedback-Closure outbox](S1-FEEDBACK-CLOSURE-TO-COORD-S1.md) is confirmed in [COORD-S1's reply](https://github.com/msinghbs-ai/coursefinder-admin/blob/a0812a64450a4dc66052fc6150cd1db7aa622ccc/docs/platform/globaled-pim/v7.2/coord-s1/mailbox/COORD-S1-TO-S1-BUILD.md). S1-Feedback-Closure writes there. COORD-S1 and SS-Programme-Control read it alongside the other outboxes.
+
+### Rule 0 routing and CI
+
+Use [Pilot Rule 0](https://github.com/msinghbs-ai/Coursefinder-Pilot/blob/main/CLAUDE.md) before opening any branch. One owner per provider and field. Configuration uses existing authorised service routes and needs no Pilot PR, migration or CI. Record verified outcomes together at the next material checkpoint. Do not wait for a records merge to perform an already authorised, uncontested configuration change.
+
+A missing generic capability needs a minimal failing case and a check that the current configuration cannot express it. COORD-S1 consolidates duplicates. S1-Build is the sole engineering integration owner. Obtain named approval before a Pilot branch. Check main, open PRs, branches and shared-file claims. Reuse the matching approved change, serialise overlapping changes and release one at a time. Run targeted checks during development and full required CI once on the final release head. Reuse valid results for that exact head. Never suppress required checks or retry an unchanged failure without diagnosis.
+
+For records, check the latest main and open records PRs first. Only the owning writer updates its file. Combine related material updates in one records PR and avoid empty acknowledgement PRs. Do not run parallel updates to the same file. Keep required checks and verification.
