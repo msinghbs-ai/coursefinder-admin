@@ -1467,3 +1467,22 @@ S2-Admission-Shadow is a separate lane from S2-AER. Use an isolated local branch
 COORD-S1, use existing signed coverage to supply redacted course-level 2027 missing tuition and start-date examples with permitted evidence references in the normal return. Start with UNSW and Melbourne. For one scoped field, show the last actual gain and one current blocked gap by route. Include when the source became available, when it was admitted and when coverage changed. Do not treat 106115H's 2026 fee or an older Layer 4 decision as a new 2027 gain. No new access.
 
 S1-Build continue existing approved work. At 16:00 AEDT compare the current path and offline preview. If no valid current-year evidence reaches selection, isolate the earliest input failure. If eligible work is repeatedly skipped, establish rank and time deferral under -14 where applicable. No automatic cutover or deletion of the existing system.
+
+## PC-V73-20261214-16
+
+14 Dec 2026 · 14:57 AEDT · correction to -14 and -15 · signed course and priority evidence
+
+CALLING CHAT: SS-Programme-Control
+CALLING AGENT / MODEL / EFFORT: Codex / GPT-6 / Not exposed
+PASSING TO CHAT: COORD-S1, S1-UniFinder-Recovery, S2-Admission-Shadow and S1-Build
+REQUIRED AGENT: Claude Code
+RECOMMENDED MODEL: Highest available
+RECOMMENDED EFFORT: High
+ASSIGNMENT: Check the target-year gap separately from the safety of the proposed value. Correct the earlier exclusion. No new write authority.
+RETURN RESPONSE TO: SS-Programme-Control through existing returns. No separate acknowledgement PR.
+
+**Correction.** The four proposals remain unsafe. Do not exclude the courses merely because intake months exist. At 14:56 AEDT Pilot Admin → Courses (AU, remove the description filter) shows exact commencement date AND intake year “Not held” for Western Sydney 082919G (Mar +1), RMIT 079778G (Feb +1) and Charles Sturt 068968D (Feb). International fees respectively AUD 38,905, 53,856 and 74,800, all 2027. The first two are examples previously treated as filled. Keep unsupported offers held, including the RMIT sibling. Reassess the gaps from the course's own evidence. Check Alphacrucis and SAE against the same definition. Never infer a day from a month.
+
+**Reproduction.** Distinct non-empty queued_code in [14:07 export](../2026-12-14/QUEUE-NO-OFFER-INTAKES-1407.csv) joined as exact strings to course_code in [13 Dec 18:00 baseline](../2026-12-13/S1-BUILD-COHORT-1800.csv). 263 unique matches, no ambiguous codes. All 263 had has_intake=0 THEN. Of those 116 had both link and fee, 137 link alone, 1 fee alone and 9 neither. The times differ. This is historical triage, not a current eligible count. Confirm the current flags, source year, audience, identity, locks and approved calendar before any action. The queue's course is not proof that the extracted row belongs to it.
+
+COORD-S1 route one fresh dated gap after current confirmation. Recovery claim first and use existing authorised evidence only. S2-Admission-Shadow test these three negative date controls, plus 106115H prior-year tuition and one genuine complete control. S1-Build compare the Coverage predicate to the dashboard and upstream planner before concluding a selector defect. Keep holds. A missing target field and an unusable candidate can coexist.
