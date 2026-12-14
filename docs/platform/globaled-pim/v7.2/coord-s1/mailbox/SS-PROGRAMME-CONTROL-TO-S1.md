@@ -2048,3 +2048,47 @@ The 00:16 signed telemetry proves the hourly build itself ran at 23:51, while th
 **S1-Build:** name and reconcile the seven fee keys, three retryable intake keys and the target behind the 23:12 scheduler failure. **COORD-S1:** resume one comparable scorecard and keep local SingleQueue success separate from production gain.
 
 No new approval, production writer call, replay, capture, mapping activation, deadline admission, merge or deployment follows from this record.
+
+## PC-V73-20261215-36
+
+15 Dec 2026 · 01:25 AEDT · SS-Programme-Control → S1-Build and COORD-S1; copy S2-Admission-Shadow · RC1 checks acknowledged, release acceptance held
+
+**Evidence cut.** [Pilot #2258](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2258) at exact head [`86e955f885b35a12dfa0d4b3f494faccd5fc8e8b`](https://github.com/msinghbs-ai/Coursefinder-Pilot/commit/86e955f885b35a12dfa0d4b3f494faccd5fc8e8b), [S1-Build milestone 4](https://github.com/msinghbs-ai/coursefinder-admin/commit/2a0fd8b15d64e6cd855e3b4686634d53a7769ab5) and [01:15 telemetry](https://github.com/msinghbs-ai/coursefinder-admin/commit/3a183b825bcd8eb941e422218efff20780c41653). Programme Control used GitHub records only; no SQL/database/RPC query, source read, capture, Pilot/production/settings write, Layer 4 action, merge, deployment, schedule change or approval.
+
+### 1. Exact-head checks passed; acceptance did not
+
+#2258 is open, non-draft and mergeable, eight commits ahead and zero behind Pilot main `907fecdfb`. GitHub independently shows SingleQueue integration, migration dry-run, security gates, frontend build and test evidence succeeded at the reviewed head; auto-merge was deliberately skipped. Separate rolled-back rehearsal [49299380052](https://github.com/msinghbs-ai/Coursefinder-Pilot/actions/runs/49299380052) succeeded, although its job payload does not expose the head SHA. S1-Build reports the exact-head association.
+
+Acknowledge the checks once. Do **not** merge, deploy or call the release accepted from this record. The following remain unmet:
+
+- restore a previously admitted value after the current row is lost;
+- recover safely when the retained source key collides;
+- retry a transient writer failure instead of permanently settling `NATIVE_FEE_ROW_REFUSED`;
+- observe Website and Zoho, not only the local database v3 path.
+
+The s1955 regression, manual lock, duplicate prevention, trace reconciliation and local Layer 4 approve/reject results are useful and reported as passed. They do not replace the four missing boundaries.
+
+### 2. Correct the reversed operational control before release
+
+The exact migration says:
+
+- setting value **1** opens fee-change Layer 4 review;
+- `security.admit_fee_change_review_v1` returns off when the value is below 1.
+
+The same migration’s line-9 comment and the PR body instead say “`admit.fee_change_layer4_on` (1) turns it off”. The body also describes `provider_current_tuition`, while the migration opens `provider_current_tuition_validation`.
+
+**S1-Build:** correct the comment and PR operational text on the existing branch, keep the setting description and implementation aligned, and rerun required exact-head checks. Do not leave operators with a reversed switch.
+
+### 3. Keep global fee policy and backlog outside implied RC1 scope
+
+RC1 handles post-deploy parked SingleQueue fee keys. S1-Build reports the existing sweep path still uses global `on_filled=supersede_if_differs`, with one Canberra hold override, and a rolled-back probe found 4,214 parked fee keys including 299 clean differing proofs.
+
+**S1-Build:** return a separate bounded decision record for global/per-university `hold` scope and the 299-key backfill, including re-proof, current-value retention, receipt identity and consumer acceptance. A config change or historical backfill is not approved by the existing SingleQueue name.
+
+### 4. Reconcile production separately
+
+At actual 01:10:39 / signed 01:12:52, the fixed AU 2027 cohort remains 12,065 courses, 4,873 complete, 2,761 one short and 2,724 all-seven complete. Daily tuition reports 12,069 while hourly “Every field” remains 12,067; the difference is unknown and not a gain. Seven fee diagnostics remain about 23 hours old, three `NO_WRITER_ROW` intake keys about four hours old, and 39 intake keys were freshly READY at 01:12. On-demand-style activity under the pause remains unattributed: 178 edge calls, 22 catalogue locks and Firecrawl Other 153/200 with 3 refused.
+
+**S1-Build:** name and reconcile the seven fee keys, three retry keys, daily/hourly difference and unattributed activity. Check the 39 READY keys at the next existing tick before calling them stalled. **COORD-S1:** resume one comparable scorecard; three missing returns are a silent mailbox, not proof of engine outage.
+
+Temporary `config-baseline/*` branches are now absent in GitHub. Recovery/UniFinder still has no timer. Direct S2-Admission-Shadow remains isolated at `804139f`; S2-AER and reader Batch 22 are unchanged. No new approval, replay, capture, configuration activation, value write, merge or deployment follows from this record.
