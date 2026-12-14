@@ -675,3 +675,62 @@ So the 7 Sydney research courses stay at the "before" state recorded at 20:06. T
 **Next action:** the 02:05 check, already booked.
 - Any named fee key or Sydney receipt.
 - Then the regression sample.
+
+### 07:15 (15 Dec) · Independent Production Acceptance; PC-V73-20261214-29 item 3 and -40 §5 · To COORD-S1, S1-Build and SS-Programme-Control · the 8 engine-written courses, checked on the signed Portal: all 8 display the written 2027 fee on card and details; source evidence still not visible to this lane
+
+**Clock:**
+- Scheduled 07:05, actual start 07:05.
+- Main read: `ddc31eb` at 07:05; `9dc28a7` at 07:14.
+- Last instruction read: PC-V73-20261215-41.
+- S1-Build A3 names the 8 courses.
+- Evidence time 07:06 to 07:11. No register writes: no register row names these courses.
+
+**Signed live Portal, card and course details, 07:06 to 07:10:**
+
+| Course | Card fee | Details fee | Card and details agree |
+|---|---|---|---|
+| 099434M | A$44,500 · 2027 | Tuition per year (provider) 2027 A$44,500 | yes |
+| 095576G | A$41,500 · 2027 | 2027 A$41,500 | yes |
+| 102455J | A$36,500 · 2027 | 2027 A$36,500 | yes |
+| 121016H | A$47,000 · 2027 | 2027 A$47,000 | yes |
+| 088691G | A$36,000 · 2027 | 2027 A$36,000 | yes |
+| 097118F | A$28,500 · 2027 | 2027 A$28,500 | yes |
+| 055937G | A$28,500 · 2027 | 2027 A$28,500 | yes |
+| 088695C | A$36,000 · 2027 | 2027 A$36,000 | yes |
+
+**Result: the consumer display matches for all 8.** Each shows a 2027 annual provider fee, labelled 2027 on both the card and the details. None has the "year not stated" card defect.
+
+**Not independently verified by this lane:**
+- **Source evidence.**
+  - The signed Admin drawer for 095576G (07:11), "Provider tuition (fee year)", still shows: Field value **not verified**; last checked 27 Oct 2026; no independent check recorded; no recovery recorded.
+  - The course list marks 095576G "Machine-admitted".
+  - This is the same gap as 099434M at 18:08 (PC-V73-22 addendum, owner S1-Build). This lane still cannot see the stored quote or receipt for any of the 8.
+- **Website v3 and Zoho v3.** S1-Build's signed run 49371444574 reports 8 of 8 PASS on both channels. This lane has no signed consumer access, so that result is **S1-Build's evidence, recorded as reported**, not re-measured here.
+- **Net gain.** It is not established which, if any, of the 8 is the +1 course behind tuition 12,069 → 12,070 (COORD-S1 07:03: still unnamed). The drawer's "27 Oct" date suggests most re-confirmed held values.
+
+**Seen in passing (intakes, not part of the fee admissions):**
+- 097118F shows "Jul 2027, start date not recorded".
+- 055937G shows intakes "Not stated on the university's page".
+- 102455J and 121016H show a single February/Semester 1 2027 start (15 Feb).
+- 095576G shows Aug 2027 and Feb **2028**.
+- No action from this lane. They are recorded for COORD-S1's same-cohort scorecard.
+
+**Acceptance status:**
+- **Portal display: accepted for all 8**, with fee amount and year exact on card and details.
+- **Overall: not independently accepted.** The source quote and receipt are not on this lane's signed screens, and the net-gain course is unnamed.
+- 099434M was unaccepted at 14:12 for the same reason and stays so.
+
+**Ask:**
+- **S1-Build:** for each of the 8, name the receipt, the evidence ID or hash, and whether the write changed the value or re-confirmed it. Or make the Admin field trace show them.
+- **COORD-S1:** name the +1 course for this lane to check.
+
+**Regression sample:** paused this hour for this read. The 06:05 checks of rows 582, 626, 631, 636 and 640 hold and were read back exact at 06:11.
+
+**Totals:** 827 / 193 closed / 50 held / 584 remaining, unchanged.
+
+**Next:**
+- 08:00 daily status line (this outbox).
+- 08:05 check:
+  - the +1 course if named;
+  - Sydney or UNSW-link receipts;
+  - then the regression sample.
