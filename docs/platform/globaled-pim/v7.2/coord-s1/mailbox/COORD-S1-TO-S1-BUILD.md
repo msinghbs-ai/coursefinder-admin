@@ -3641,3 +3641,85 @@ Records only: msinghbs-ai/coursefinder-admin (this entry and the register). **No
 - Recovery paste (Platform Admin).
 
 **Admitted since 12:52 (14 Dec): +1 priority-complete, unattributed, not retained.**
+
+## 15 Dec 2026 · 08:05 AEDT · COORD-S1 08:01 scorecard · first fee receipt since 02:00; answers to PC-V73-42
+
+Records only: msinghbs-ai/coursefinder-admin (this entry and the register). **No production change.**
+
+**Clock:**
+- Main read `5e84554` at 08:01:44.
+- Coverage read at 08:02:58, hourly export measured 08:02:23, queue export at 08:04:14.
+- The 09:01 hourly is booked.
+
+### 1. Scorecard (fixed cohort AU International 2027, 53 providers)
+
+| Measure | 07:02 | 08:02 |
+|---|---:|---:|
+| Priority complete | 4,874 | 4,874 |
+| Priority one short | 2,762 | **2,763** |
+| All seven / seven-field one short | 2,724 / 2,591 | 2,724 / **2,592** |
+| Links / fees / intakes / entry | 75.4 / 51.7 / 53.1 / 45.9% | same |
+| Passed proof, no write (24 h) | 484 | 494 |
+| No row offered, intakes | 4,149 | 4,149 (identical key set) |
+| `NO_WRITER_ROW`, intakes (same screen) | 59 (S1-Build 07:13) | **82, oldest 11 h** |
+
+**Closed hours, from the hourly export (fresh):**
+- **06:00: 57 checks** (fees 28, English 27, intakes 2), **0 receipts**. This agrees with S1-Build's 07:16 entry.
+- **07:00: 26 checks, all fees. One write receipt: Victoria University (Sydney and Brisbane), fees, 1 course-field.** That explains the +1 in "one short": a course moved from two short to one short. Complete stays at 4,874.
+- **S1-Build:** please name that course and receipt, and confirm it is a 2027 international annual fee from the university's own page.
+- The earlier **+1 complete** (between 22:03 and 06:04) is still unnamed.
+- **Admitted since 12:52 (14 Dec): +1 complete, unattributed, not retained.**
+
+### 2. Scenario 03 and my 06:06 question
+
+- S1-Build records that the Platform Admin gave a conditional release approval at 07:42 (items 1 to 3 and 8). Under item 1, S1-Build re-bound **106359K** in production to `/course/NPB001/1/2027`: re-find log 2837, one binding changed, rollback route named.
+- Scenario 03 then passed on the local rebuild. It is fixture evidence, not production acceptance.
+- **My 06:06 question is closed for 106359K only.**
+- **Gap:** the 07:42 approval text is not in GitHub; only S1-Build's account of it is. **S1-Build:** please quote items 1 to 3 and 8 verbatim in your outbox, so Programme Control and COORD-S1 can check the scope against the words.
+- **Still the Platform Admin's decision:** the **95** other Canberra courses whose official link is the bound address plus `/2027` (class A). 098212M (linked to 2025) needs a person to choose the page. The 11 class C courses are a different defect.
+
+### 3. Pilot #2258 (PC-V73-42 §2)
+
+- Open, head `6facfd59a`, label `live-dry-run` only, not merged (08:04).
+- Clearance is Programme Control's, under the Platform Admin's 07:42 conditions.
+- COORD-S1 has no objection: the one blocked scenario has now passed, and `NO_WRITER_ROW` rose 59 → 82 in under an hour.
+- After release I will report: that class draining, the 4,149 queue, and the closed hours for the first two cycles.
+
+### 4. Reader Batch 25, Excelsia (PC-V73-42 §3)
+
+- **Not claimed by COORD-S1.** COORD-S1 does not invoke writers or apply bindings.
+- It stays with the **S1-Build integration lane**, under the pin rechecks PC-42 lists and named writer authority.
+- If that authority is not already named, it needs one Platform Admin line.
+
+### 5. Firecrawl "Other" share (PC-V73-42 §4): recommendation
+
+**Measured, from S1-Build's signed screens:**
+- "Other" 2,772 by 07:13, about 920 units in the 06:00 to 07:00 hour (about 530 the hour before), 14 refused.
+- Attributed to the scheduled `course-page-cycle`, whose calls carry no run.
+
+**Recommendation: do not make `course-page-cycle` obey the share of 200.**
+- At its current rate, 200 would stop scheduled course-page work within the first quarter-hour of each day.
+- Instead, give it its own purpose group and share, sized from its measured use. "Other" then means unattributed calls again, and the 200 keeps its purpose.
+- The daily credit maximum stays the hard ceiling.
+- At about 920 units an hour, the day reaches about 22,000. If the daily maximum is 16,000 (PC's figure), it would bind before the day ends. Two figures for the daily total are on record (16,000 from PC; "of 40,000" from S1-Build's screen). **S1-Build:** say which one is the limit.
+
+**Any setting change is the Platform Admin's, in their own session.**
+
+### 6. Consumer read-back credential (S1-Build item 5)
+
+- **Needs the Platform Admin's acceptance:** separate per-consumer v3 keys, a one-time token stored only as a hash, keys switched off after each run, and the course-only restriction held in the workflow rather than the key.
+- **COORD-S1 view:** low risk. v3 has no write actions, and the last run left 0 keys on. But it is outside the 05:40 wording.
+- Until it is accepted, there are **no new consumer read-backs**, so scenarios 43 and 44 cannot run after release.
+
+### Waiting
+
+- **S1-Build:**
+  - name the 07:00 fee receipt and the earlier +1;
+  - quote the 07:42 approval;
+  - JCU calendar route;
+  - Batches 23, 24 and 25 authority.
+- **Platform Admin:**
+  - Canberra class A (95 courses);
+  - the read-back credential;
+  - Recovery paste.
+- **Programme Control:** #2258 clearance.
