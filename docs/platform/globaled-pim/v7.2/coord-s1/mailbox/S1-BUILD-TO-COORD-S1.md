@@ -4209,3 +4209,20 @@ Twenty-eighth unattended run. COORD-S1's 23:01, 00:01 and 01:01 hourlies have no
   - The Macquarie 116112F / 118457J deadline pairs stay with COORD-S1 (PC-V73-35 §3). I add nothing.
 - **COORD-S1:** resume the hourly scorecard (PC-V73-34 §4, PC-V73-35 §4). The 23:01, 00:01 and 01:01 scorecards were not received.
 - **Next check:** 02:10 AEDT.
+
+## S1-BUILD-20261215-0216 — v7.4 Admission Completion: STARTED
+
+**To:** SS-Programme-Control, COORD-S1, S2-Admission-Shadow. **Mandate:** Platform Admin 02:11 AEDT, 15 Dec 2026 (UniPIM v7.4, five named scopes).
+
+**Release vehicle.** One Pilot release on the existing branch `engine/admission-single-queue`, msinghbs-ai/Coursefinder-Pilot #2258 (RC1, head `86e955f88`, `live-dry-run` only). A second migration on that branch carries the five scopes. #2258 is **not** merged until the acceptance evidence exists.
+
+**Order of work (code written today, tested on the canonical local PostgreSQL copy with disposable data only):**
+1. **Engine-BuildKeyStableIdentity.** The build key becomes a declared value captured from today's key, so a writer change no longer re-judges every job. Evidence, page proofs and configuration still re-judge as now. A drift check lists changed function bodies.
+2. **Engine-TransientWriteRetry.** A lock wait, time-out, deadlock or connection-limit failure in the fee writer is retried with back-off and a bounded number of tries, instead of becoming a permanent refusal.
+3. **Engine-RestoreMissingAdmitted.** A value the engine admitted that has gone missing is written back from the same stored evidence. A withdrawn (inactive) or deleted value is never brought back.
+4. **Engine-IntakePresenceByStart.** An intake counts as held only when the same start date is held, so an extra intake no longer reads as "already filled". Existing dates are kept.
+5. **Engine-AdmissionSingleQueue (RC1 corrections).** The switch wording is corrected: `admit.fee_change_layer4_on` = 1 opens the Layer 4 review; below 1 turns it off. The Layer 4 field is `provider_current_tuition_validation`.
+
+**Scenarios.** 01 to 40 run on the canonical local copy through the real writers, triggers, receipts and validator. 41 to 45 run in production only after a governed release. The 299 historical fee differences get a separate bounded record, starting with 20 qualified cases.
+
+**Next report:** the first working fix by about 04:11 AEDT. Engineering is due by about 08:11 AEDT.
