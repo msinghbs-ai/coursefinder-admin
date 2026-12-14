@@ -3403,3 +3403,103 @@ None of these needs to hold (see M6).
 - rolled-back rehearsal and green main;
 - the 14-day retention before any drop;
 - F-OPS.07 acceptance.
+
+## 14 Dec 2026 · 22:50 AEDT · To the Platform Admin and SS-Programme-Control · Measured: local reconstruction, deployed drift, machine timings; delivery re-plan
+
+Records only: msinghbs-ai/coursefinder-admin (this entry). **No production change, no production workflow dispatched, nothing commissioned.**
+Everything below ran in my isolated workspace: local PostgreSQL 16.16 with pg_cron and pgvector; Supabase platform objects stubbed (roles, auth, storage, net, vault). Times are wall-clock machine times.
+
+### 1. Can the canonical database be rebuilt locally from GitHub?
+
+| Step (measured) | Result | Time |
+|---|---|---:|
+| Install PostgreSQL 16.16, pg_cron and pgvector; init and start | ok | about 3 s |
+| Platform stand-ins | ok | 0.07 s |
+| 19 Nov production schema baseline (`supabase/live-capture/baseline`) | **2,889 functions, 720 tables**: exactly the production dump counts. 3 errors, all platform-only (`pg_net`, `supabase_vault`, the realtime publication) | **4.7 s** |
+| Replay of the 788 forward migrations, in order | **537 of 788 files fail** | 452 s |
+
+**What the 537 failures are:**
+
+| Count | Cause |
+|---:|---|
+| 253 | Reference data missing (for example the toolset rows that `platform_toolset_settings` points to) |
+| 109 | Objects missing, cascading from earlier failures |
+| 70 | Guards that check live configuration state |
+| 40 | Post-checks that expect live data rows |
+| 25 | In-place text-edit pre-checks (cascade) |
+| 4 | Session role required |
+| 36 | Other |
+
+**Verdict: the schema as of 19 Nov is reconstructable in seconds. The current head is not.**
+- **The cause is not code.** The baseline is schema-only (0 data rows), and the forward migrations assume production configuration and reference data that GitHub does not hold: toolsets, settings, model and prompt registries, job and lane registrations, qualifications, providers.
+- **Fastest fix:** a fresh **live schema dump** using the existing "Database schema dump" workflow (measured 13 to 15 min on 18 Nov and 2 Dec), plus a **reference-data export** of the configuration tables (no personal data). Loading a dump locally takes seconds, so no replay is needed.
+- Both read production, so both need authority to dispatch. I did not dispatch either.
+
+### 2. Actual drift: authorised deployed definition comparisons
+
+**Database functions.** The latest authorised live export is the 2 Dec schema dump (run 46901958036). I compared it with GitHub's baseline plus the migrations merged before that run:
+- 3,268 functions are in both; **226 bodies differ (6.9%)**;
+- **139** of those 226 were targets of in-place text-edit migrations (the proven mechanism);
+- **87** are unexplained at name level (overloads may collide; a signature-level check is needed);
+- 2 functions are live only, and 32 are in git only;
+- **18** admission-related functions differ, including `mdg_write_fence_trg_v1` and `coverage_admission_apply_v1`.
+
+**Edge functions.** The daily "Edge drift check", run 49249402603 at 19:58, **fails for the 3rd day running**:
+- live `ondemand-crawl/page.ts` differs from git;
+- `fc-extract-trial-probe` is deployed by hand and is not in git.
+
+### 3. Machine execution times (measured)
+
+| Activity | Time |
+|---|---:|
+| S2 end-to-end suite (3 databases, 39 + 39 regressions, 39 scenarios, restart verification) | **8.0 s** |
+| S2 link bench (21 runs, 30,000 links, restart) | **11.4 s** |
+| Pilot CI "Test evidence" | 9.4 min |
+| Rolled-back migration dry run | under 1 min |
+| Deploy on merge | about 0.5 min |
+| Deployed UAT | 2 to 3 min |
+| **Full release path** | **about 13 to 15 min per release** |
+| Pilot PR opened to merged today | 10 to 30 min (12 PRs) |
+| s1955 pickup to merge | 43 min |
+
+### 4. Re-plan, with time sources kept separate
+
+Column key:
+- **AI gen:** code generation time.
+- **Local:** local runs against the dump and the S2 harness.
+- **CI and deploy:** about 15 min per release.
+- **Observation:** waiting for the live system to show the result.
+- **External:** a decision or action outside engineering.
+
+| Deliverable | AI gen | Local | CI and deploy | Observation | External dependency | Elapsed |
+|---|---:|---:|---:|---:|---|---|
+| R0 Canonical rebuild (today's dump plus reference data, loaded locally) | 15 min (extend the dump workflow with a data-only list) | 5 s per load | 15 min (dump) + 15 min (one PR) | none | **Authority to dispatch a read-only production dump** | **about 45 min** |
+| Function inventory with live callers | 15 min | 1 min | none | none | R0 | **about 30 min after R0** |
+| Trace correction | 20 min | under 1 min per run | 15 min | 5 to 30 min (first retry offer) | Next approved PR slot | **about 1 h** |
+| **First governed end-to-end admission** | **0** (the existing path works: 5 Canberra fees, 02:00 hour) | none | none | writer tick 2 min + validator minutes | **Platform Admin paste to Recovery**; Sydney evidence must pass (international view; fee band) | **about 1 to 1.5 h after the paste** (Recovery's last evidence step took 13 min) |
+| Field-level settlement (PC-V73-28) | 45 min | 2 min | 15 min | 1 h (intake proofs arrive about 500 an hour) | R0 (live writer bodies); **fee-correction policy** | about 2.5 h |
+| Submit by proof, idempotency, retention in the validator, ledger, restoration, concurrency tests | 3 h in total | 10 min | 4 × 15 min | 2 unattended cycles (about 2 h) | R0; consumer read path for acceptance | **about 6 to 8 h** (minimum consolidated admission) |
+| Route consolidation (about 12 routes into one path; C23 into the validator) | 10 to 15 h | 30 min | 12 × 15 min | Compare windows run in **parallel** (24 h where the cron dispatcher rule applies) | Batched named approval | **2 to 3 days**; physical drops after the 14-day hold |
+| Wider v7.4 (36 Admin destinations; 32 CA sources to configuration) | 40 to 60 h across two lanes | minutes | serial PR slots | parity acceptance per destination | Batched approvals; UI and Layer 1 lanes | **about 1.5 to 2 weeks** |
+
+**Over four hours, and why:**
+
+| Item | What drives the time |
+|---|---|
+| Minimum consolidated admission | Serial release slots (one release at a time, deployed UAT green) and two observed unattended cycles. Code and tests are under 4 h |
+| Route consolidation | Each route needs its own Compare and switch, and the release slots are serial. The Compare windows themselves overlap |
+| Wider v7.4 | UI generation volume. It runs in parallel to admission, apart from merge slots |
+
+**Earliest demonstrable results:**
+- **About 45 min after authority:** canonical rebuild (R0).
+- **About 1 h:** trace fix.
+- **About 1 to 1.5 h after a Recovery paste:** first governed admission.
+
+**Revised against the Platform Admin targets:**
+- Function inventory, 2 h: **met** (30 min after R0).
+- Trace correction, 4 h: **met** (about 1 h).
+- First governed admission, 16 h → **4 h is met only if the external steps above happen**; engineering is not the limit.
+- Minimum consolidated admission, 4 days: **about 1 day.**
+- Complete consolidation, 3 weeks: **about 1 week** (drops at +14 days).
+- Wider v7.4, 6 weeks: **about 2 weeks.**
+- My earlier figures used conventional development rates and are **withdrawn**.
