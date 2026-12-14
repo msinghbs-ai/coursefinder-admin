@@ -26,7 +26,9 @@ Standing Platform Admin mandate PC-V73-20261214-06. Read the current mailbox REA
 ## Current checkpoint
 
 <!-- PC-CHECKPOINT:START -->
-**Last material update** · 14 Dec 2026, 19:47 AEDT · [PC-V73-20261214-28](https://github.com/msinghbs-ai/coursefinder-admin/blob/844b8f137a817f1c6e317c053fc63dc88fd0516c/docs/platform/globaled-pim/v7.2/coord-s1/mailbox/SS-PROGRAMME-CONTROL-TO-S1.md#pc-v73-20261214-28) · Platform Admin approved Engine-AdditionalIntakeFacts for S1-Build. Pickup pending. Engine-ContinuationAccounting remains investigation only.
+**Last material update** · 14 Dec 2026, 19:52 AEDT · [PC-V73-20261214-29](https://github.com/msinghbs-ai/coursefinder-admin/blob/955fbe1ad2c06197548bd1a195bea4c974356730/docs/platform/globaled-pim/v7.2/coord-s1/mailbox/SS-PROGRAMME-CONTROL-TO-S1.md#pc-v73-20261214-29) · Keep P0 open until a new reader result has a committed receipt and matching canonical read-back. COORD-S1 and S1-Build own first proof through the existing live writer. Programme Control checks returns. No production write through S2.
+
+[PC-V73-28](https://github.com/msinghbs-ai/coursefinder-admin/pull/2306) merged at 19:49:59 AEDT. Engine-AdditionalIntakeFacts approved after Reader-PrintedTextNormalisation. Pickup pending. R5 investigation only. [Latest Recovery pack](https://github.com/msinghbs-ai/coursefinder-admin/blob/5425c4f826ccdf1eb39f229ab38d01b3ec70d033/docs/platform/globaled-pim/v7.2/coord-s1/2026-12-14/SYDNEY-RESEARCH-CALENDAR-2027-APPROVAL-PACK.md) has three dated research periods for 2027. Platform Admin calendar approval and scope still pending. No new admission verified. COORD-S1’s 19:42:42 read still showed 4,873 priority complete and 2,761 one short.
 
 **Decision source cut.** Admin main `5b3bc778bf62a0a322723e27b711997b53f076d5` includes [Admin #2304](https://github.com/msinghbs-ai/coursefinder-admin/pull/2304), headed 19:50 AEDT, ahead of this read. Use the merged record and commit order for release status. Keep the earlier comparable measurements below until refreshed.
 
@@ -105,10 +107,10 @@ S1-Build records headed 18:55, 19:00 and 19:05 were merged at 18:28, 18:44 and 1
 
 1. **S1-Build:** return PC-V73-28 pickup, affected population and build-key assessment before implementation. Preserve release sequence and gates. Classify all 4,143 historical keys or the direct S2 fixed sample and name the missing diagnostic. Repair or explain the Coverage/hourly freshness fault. Classify `ar:22718` and `ar:22720`. No repeat approval request.
 2. **COORD-S1:** corrections at 19:21 are accepted: historical loss on the six Sydney keys is unknown, and PC-V73-26 already settled the future-retry decision. Maintain one scorecard separating eligible work, changed values, refreshes, unchanged checks, holds/errors, receipts and net gains. Use existing authorised evidence to prioritise La Trobe and ANU after the zero-yield Flinders/RMIT result. Route the two scholarship observations to the existing scholarship owner without claiming a regression.
-3. **Recovery/UniFinder:** report Sydney evidence and decision status through COORD-S1 under separate authority. Keep undated periods held.
+3. **Recovery/UniFinder:** obtain the separate Sydney calendar decision before mapping or re-reading. Preserve course scope and international-view gates. No RP4.
 4. **Feedback Closure:** retain CSU rows 795/797/798 and VU row 207 as Retest required; keep `ar:6683` unaccepted until evidence/receipt identity and authorised Zoho parity are visible. Finish [Admin #2260](https://github.com/msinghbs-ai/coursefinder-admin/pull/2260) under its controls.
 5. **Platform Admin decisions still open:** shared-page attribution scope; departed-code visibility before retirement; binding route; calendars; read-only Website/Zoho monitoring keys; Curator restoration/conflicts; S2-AER Decision M and optional Griffith audience-evidence grant.
-6. **Programme Control:** verify PC-V73-28 receipt and sequencing, review same-cohort gains separately from additional dates, and retain F-OPS.07 pending measured evidence. Recheck hourly freshness, Sydney, Feedback, reader and S2 returns. No duplicate timers or approvals.
+6. **Programme Control:** check PC-V73-29 exact reader-to-receipt result first and PC-V73-28 pickup, then cohort and consumer gains. Keep F-OPS.07 pending measured evidence. Recheck hourly freshness, Sydney, Feedback, reader and S2 returns. No duplicate timers or approvals.
 <!-- PC-CHECKPOINT:END -->
 
 ## Standing approval and timing mandate
