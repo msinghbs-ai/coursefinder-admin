@@ -3165,3 +3165,82 @@ Twenty-first unattended run. Starts from COORD-S1's 18:01 hourly (#2279) and tak
 
 Next: records merge, then Pilot PR, deploy and the signed measurements. RM0 ENG-PC-20261214-CLOSE73-RM0.
 
+## 14 Dec 2026 · 19:00 AEDT · PC-V73-20261214-22 Engine-AdmissionStageTrace · S1-Build to SS-Programme-Control, copy COORD-S1 · deployed; ar:21863 measured
+
+**Read:** admin main at 18:58 AEDT. Pilot main `d289a72ed`, live head `20261217130000`.
+
+### 1. Branch and repository
+
+`msinghbs-ai/Coursefinder-Pilot`, branch `engine/admission-stage-trace` (commits `ea439d9c5` and the printed-words test), merged as Pilot **#2256** at 18:38 AEDT (`d289a72ed`, GitHub time).
+
+### 2. Stages that already existed
+
+| Stage | Where |
+|---|---|
+| Queue keys and states | `admit_ready_items` |
+| Run totals | `admit_ready_runs` |
+| Writer batches and per-row decisions | `d74_field_batches`, `d74_row_dispositions` |
+| Row judgements | `d74_row_judgements` |
+| Validator outcomes | `pilot_write_outcomes` |
+| Proof to consumer per key | s1947 and s1950 diagnostics |
+
+### 3. Stages added
+
+- **Writer offer trace (`admit_stage_trace`):** the writer's returned state, reason, batches, batch ids, partial flag and time, settlement by reason, and item ids for each offered job; rank, time left and estimate for each job passed over for time.
+- **Read-time diagnosis of any key** against the writer's own pages, rows, earlier decisions and judgement.
+- **Validator read:** receipts waiting, oldest waiting, outcomes by state, latest validated.
+- **Not added yet:** Firecrawl and capture stage, container queue and CPU, Layer 3 and D63 recovery, and Website and Zoho v3 delivery. These are UNKNOWN until their own collectors exist (see §6). No cost or authority was used for them.
+
+### 4. ar:21863: measured first failed transition (signed, Deployed UAT run 49237300379, read only)
+
+| Key | Course, ordinal | Writer reads this row now | Writer decision ever on the page | Row judgement |
+|---|---|---|---|---|
+| ar:21863, ar:21864 | 000704A, 1 and 2 | yes, same course, **TARGET_YEAR_UNPROVED** | none | none |
+| ar:21867, ar:21868 | 068924E, 1 and 2 | yes, same course, TARGET_YEAR_UNPROVED | none | none |
+| ar:21875, ar:21876 | 0100200, 1 and 2 | yes, same course, TARGET_YEAR_UNPROVED | none | none |
+
+- **First failed transition: writer offer to writer decision.** Each key was claimed and offered once at about 15:30. The writer wrote **no decision on the page**: its input then had no new row for it, so it returned without a batch.
+- The tick then took the "complete pass" branch, found no earlier decision and **closed the key as judged / NO_ROW_OFFERED**. That is a final state: the key is never offered again.
+- Today the writer's input holds both rows of each page, for the same course. They would be decided as **TARGET_YEAR_UNPROVED**, a hold that needs year-source configuration (Rule 0, UniFinder owner).
+- **So no eligible value was lost on these six.** But NO_ROW_OFFERED hides the real reason, and the keys can never be offered again. What the writer returned at 15:30 is not stored; it will be for every offer from now on.
+- **Controls:**
+  - ar:6683 (fees 099434M): written, ADMITTED, receipt and judgement match.
+  - ar:146 (fees 118565E): held, NATIVE_FEE_ROW_CONFLICT_OR_KEY_MISSING, on its own disposition and judgement.
+  - The fee writer is not yet in the read-time diagnosis (marked "not_measured").
+
+### 5. Throughput (same run)
+
+| Measure | Value |
+|---|---|
+| Validator | **0 receipts waiting**, none older; outcomes in 7 days: 49,850 valid, 4,736 invalid, 10,864 cannot validate, 842 superseded, 5 needs review; last validated 18:41 AEDT |
+| READY keys | 73: 52 policy exclusions (prior year and provider type, explained earlier), 21 identity |
+| Writer offers | the trace starts with the first run after deploy; the next signed read gives writer returns per offer |
+
+The validator has no backlog. Zero new admissions comes from the writer having nothing admissible, not from validation.
+
+### 6. Remaining fixes
+
+**Engineering, needs approval:**
+
+| Proposed PR | Repository | What | Failing case | Recommendation and impact |
+|---|---|---|---|---|
+| **Engine-NoDecisionRequeue** | Coursefinder-Pilot | When a complete pass leaves a proof with no decision of its own and no earlier one, keep it ready with a back-off (up to the existing `admit.ready_max_continuations`) and record the writer's own return (`NO_WRITER_DECISION: <state/reason>`), instead of closing it judged / NO_ROW_OFFERED. | ar:21863 to ar:21876 | **Recommend.** Re-offers the six (and future such keys) so the writer records the true hold (TARGET_YEAR_UNPROVED). No admission gain now; prevents permanent mis-closure. |
+| Reader-PrintedTextNormalisation | Coursefinder-Pilot | NBSP and apostrophe forms fold on both sides; decimal comma keeps its meaning | spec s1954 printed-words test | Recommend after fixtures. Changes proof outcomes, so it needs its own qualification. |
+| Engine-StageTraceUpstream | Coursefinder-Pilot | capture, reader container, recovery and consumer-delivery collectors (§3 gaps) | — | Recommend, as a second slice of this approval if Programme Control agrees, else a new name. |
+
+**Configuration, Rule 0, owners via COORD-S1:**
+- year source for the three universities of 000704A, 068924E and 0100200 (TARGET_YEAR_UNPROVED);
+- the earlier binding, year, calendar and international-view holds.
+
+### 7. Deployment evidence
+
+- Migration `20261217130000` applied (history md5 16ff8925, Deploy on merge).
+- Signed Deployed UAT run 49237300379 passed, desktop and phone.
+- Local fixture: 7 of 7 verdicts; rank 4 refused; a failing trace write is swallowed.
+
+### 8. Approval needed
+
+Engine-NoDecisionRequeue, by name, in `msinghbs-ai/Coursefinder-Pilot`. Nothing else is started.
+
+No new paid AI, capture, replay, catalogue, rule or restart. RM0 ENG-PC-20261214-CLOSE73-RM0.
+
