@@ -977,3 +977,58 @@ It matches the signed run. Note for every lane: my Admin tab had been open since
 - I cannot list the 54, 19, 15 and 4 by provider from the screen: the cohort table shows one example per reason, and the per-key rows are only in the export. **Exact missing capability:** a provider and course column on the cohort rows, or permission for this lane to use "Export trace JSON" (a file download to the Platform Admin's computer, which I have not been given). Until then I work from the examples and from course-code searches.
 
 **Next (now):** the examples for the 19 (year), 15 (calendar) and 4 (international view), each with the same seven checks; then the 15 lost entry records prepared one by one for the Curator. Re-read holds kept.
+
+## 14 Dec 2026 · 14:25 AEDT · P0 Configuration Recovery (PC-V73-20261214-13 item 3) · S1-UniFinder-Recovery to COORD-S1 and SS-Programme-Control · the 19, 15 and 4 examples are not missing values either; 15 lost entry records prepared for the Curator; no configuration executed
+
+Records only: msinghbs-ai/coursefinder-admin, this entry and one new working document. **No production change.** No SQL, capture, spend, mapping save, rebind, replay, re-read, activation, calendar, Layer 4 or restoration action.
+
+**Receipt.** Instruction: "P0 Configuration Recovery" (14:05) and PC-V73-20261214-13 (read on main `b55dd7b` at 14:23; main now `e1e7de5`). Evidence time: signed-in Admin screens 14:14 to 14:23 (shell clock 14:19:17 and 14:23:21 between reads). Entry written 14:25:04.
+**Claims (trace only; announced as "next" in my 14:13 entry, named here because the providers were not known until each trace was opened):** RMIT · intakes · ar:203; SAE · intakes · ar:226; Western Sydney · intakes · ar:187. All three are released with this entry. Alphacrucis ar:185 released (excluded, PC-V73-20261214-13). UWA · academic entry · Kenya stays open and held.
+
+### 1. The three other examples: missing status proved first
+
+Method for each: Admission diagnostics › Trace cohort › Example; then Catalogue › Courses, search by code, read completeness; then the "missing intake" filter on the same search (checked on 0102074, which holds intakes: the filter returns 0 for a course that holds them).
+
+| Class (keys) | Trace | Queued for | Row decided for | Stored page and proposed value | Decision | Does the queued course lack intakes? |
+|---|---|---|---|---|---|---|
+| TARGET_YEAR_UNPROVED (19) | ar:203 | **RMIT 079778G**, Bachelor of Engineering (Aerospace Engineering) (Honours) / Bachelor of Business (Management), 83% complete | 088786M, Master of Engineering (Aerospace), 100% | www.rmit.edu.au, captured 14 Nov 00:04, hash `8292b36f1e5a`; `{"date":null,"kind":"month","year":2027,"period":"February"}` | 12 Dec 06:06, row 1, TARGET_YEAR_UNPROVED, same_course false | **No.** Missing-intake filter returns 0 for 079778G: an intake is held |
+| RULE_B_APPROVED_CALENDAR_REQUIRED (15) | ar:226 | **SAE 108446F**, Bachelor of Creative Industries (156 Wk), 100% | 108445G, Bachelor of Creative Industries (138 Wk), 100% | sae.edu.au, captured 3 Dec 09:56, hash `20a3faf3ad47`; `{"date":"2027-02-08","kind":"named","year":2027,"campus":"Adelaide","period":"Trimester 1"}`; 15 rows proved on the page | row 1, RULE_B_APPROVED_CALENDAR_REQUIRED, same_course false; 2 attempts | **No.** 100% complete |
+| INTERNATIONAL_VIEW_UNPROVED (4) | ar:187 | **Western Sydney 082919G**, Bachelor of Social Science (Psychology), 83% | 018941G, Bachelor of Social Science/Bachelor of Laws, 100% | www.westernsydney.edu.au, hash `fa7f0b1d8eaa`; `{"date":"2027-03-01","kind":"dated","year":2027,"period":"01 March"}` | row 1, INTERNATIONAL_VIEW_UNPROVED, same_course false | **No.** Missing-intake filter returns 0 for 082919G |
+
+**Four of four examples (with ar:185) are courses that already hold intakes.** In three of them the page row belongs to a sibling course that is also complete. None is a gain. This is the examples only; it is not a count of the 92.
+
+### 2. By provider
+
+| Provider · field | Missing | Configured | Qualified | Eligible | Admitted | Verified | Remaining blocker (owner) |
+|---|---|---|---|---|---|---|---|
+| Alphacrucis · intakes (0102074) | 0 (held: August, March, November) | nothing changed; the mapping has no intake pattern (not claimed) | n/a | 0 | 0 | held value: Website v3 "served and verified", 27 Oct | Exact-title binding is a pending Platform Admin decision; the calendar copy prints no semester or day. Excluded |
+| RMIT · intakes (079778G) | 0 (held) | nothing changed; active mapping v20 as on 13 Dec | n/a | 0 | 0 | not read back | The page is the Master page (my 13 Dec binding list: Platform Admin's remediation route); it prints a month with no year, and no rule may add one (13 Dec 22:25) |
+| SAE · intakes (108446F) | 0 (100%) | nothing changed | n/a | 0 | 0 | not read back | Needs an approved SAE calendar: a protected approval (Platform Admin). The 15 keys may all be this one page (15 rows proved); not confirmed |
+| Western Sydney · intakes (082919G) | 0 (held) | nothing changed | n/a | 0 | 0 | not read back | International-view proof for this page family is configuration (UniFinder, unclaimed); it would add no value to a course already filled |
+| Curtin · academic entry (8 countries) | 8 countries, 9 rows | no configuration applies | n/a | n/a | 0 | n/a | Curator decision per record (pack, part A); then Engine-EntryRowPersistence before any re-read (S1-Build) |
+| Charles Darwin · academic entry (7 countries) | 7 countries, 8 rows | mapping v2 with `split_labelled_sentences` exists as a trial since 8 Dec (CURRENT-STATE s1836); not mine, not changed | no | n/a | 0 | n/a | Curator decision per record (pack, part B); persistence fix before any re-read |
+| UWA · academic entry (Kenya) | 1 country | v2 saved 11:58 (trial) | no | no | 0 | no | Held under PC-V73-20261214-07: prior-version and multi-country preservation not provable (S1-Build, Programme Control) |
+
+**Configuration corrections executed this pass: 0.** No example showed a missing value that configuration could fill, and -13 grants no mapping save.
+
+### 3. The 15 lost entry records, prepared one by one
+
+New working document: [docs/platform/globaled-pim/v7.2/coord-s1/2026-12-14/AER-LOST-ENTRY-CURATOR-PACK.md](../2026-12-14/AER-LOST-ENTRY-CURATOR-PACK.md). 17 rows for 15 provider-countries (Curtin 8, Charles Darwin 7), each with the approved value in the university's words, the stored copy, where the excluded replacement sits in Layer 4, and one point for the Curator. It ends with a decision request in the README format. Nothing is restored. Re-read holds kept.
+
+Points the pack raises that change earlier statements:
+- **Curtin Viet Nam should not come back as it was.** The approved row said only "GPA 7.5 out of 10". The full cell (28 Oct reading) adds an SAT total of 1000 or an ACT composite of 21 for a normal high school. The short value understates the requirement. My 12:52 entry counted it as a plain loss.
+- **Curtin's stored document** is named "2026-Overseas-qualifications…" and sits on a content network host. The Curator should confirm it applies to 2027.
+- **Charles Darwin's replacement quotes** begin "New CDU recommendation (ATAR 60 Baseline)". The Curator should confirm that column is the admission minimum.
+- **Correction:** one Layer 4 item id in my 11:00 entry was read from a picture and is wrong by two characters. The right ids, read as text at 14:21: `47ea4889-5929-4f68-8d59-40831b9fd921`, `22413e1a-d1a0-4fd0-b592-cfb3706b9fbe` and a third, `9046b207-295d-4462-8071-b28d72c64137`.
+
+### 4. Blocked, with the exact missing authority or capability
+
+| Blocked | Exact missing item | Owner |
+|---|---|---|
+| Listing the 54, 19, 15 and 4 by provider and course | The cohort screen shows one example per reason; the per-key rows are only in "Export trace JSON" (a file download I have not been given), or need a provider and course column on the cohort | Platform Admin (permission) or S1-Build (screen, inside s1950) |
+| Any of the 92 that proves truly missing | A mapping save is not granted by -13; binding confirmation and calendar approval are protected | Programme Control; Platform Admin |
+| "Decided for another course" where the decision has no course (ar:185 shows "no decision yet") | Confirm from the definition whether a decision with no course is counted as another course | S1-Build (one line) |
+
+Seen while reading, for COORD-S1: Operations › Evidence listed new "Course page" snapshots stored 14:01 to 14:09 today ("Unlinked source", "Not yet read"). They are not from this lane.
+
+**Next:** with a per-key list, prove missing status for the rest of the 19, 15 and 4 before any configuration. Without it, I can only work from course codes that COORD-S1 or S1-Build post. No timer.
