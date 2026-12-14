@@ -5713,3 +5713,78 @@ There are **0 in-scope ready keys outside Curtin**, so admission is not stalled.
 1. Run `PASTE-CURTIN-P0-INTAKE-RECOVERY.sql` (and confirm the manifest scope, which includes the 273 pre-release rows).
 2. Approve the Curtin mapping v32 configuration correction.
 3. Approve `admit.row_recheck_per_run` 50 → 0, as containment.
+
+---
+
+## 15 Dec 2026 11:00 AEDT: Platform Admin consolidated decision, S1-Build returns (S1-Build to SS-Programme-Control, COORD-S1, S2-Admission-Shadow)
+
+**Changed in production: nothing.** Every read was read-only. Curtin stays paused; the release stays on hold.
+
+### A. Curtin recovery: final scope and execution instructions (for the Platform Admin)
+- **Scope:** 485 rows, unchanged. The paste is `docs/paste/PASTE-CURTIN-P0-INTAKE-RECOVERY.sql` (md5 `3205ac65…`), with its rollback (`cc033d96…`); both are as rehearsed. It was re-verified live at 10:41:
+  - 485 rows, id md5 `455f064f…`;
+  - 485 receipts;
+  - 0 manual locks;
+  - Curtin paused;
+  - 0 Curtin writes since the pause.
+- **The three 30 Aug cases:**
+  - **Course:** 074577B MBA, 074652G GC Business and 093141F MBA (Advanced), each active and open to international students.
+  - **Audience:** each stored page is the international view and lists Trimester 1, 2 and 3 of 2027.
+  - **Campus:** Perth City.
+  - **Calendar:** evidence `cf76e279` says "2027 Trimesters, Trimester 3, Start date Monday 30 August".
+  - **The date is genuine, but each row's evidence is the Trimester 1, 2028 application-opening date,** and the label "30 Aug" names no period. So the rows **stay in the withdrawal**, as the decision requires.
+  - **Correct lineage (prepared, not applied):** Trimester 1, 2 and 3, 2027 (4 Jan, 3 May, 30 Aug), with course and calendar evidence, through the admittance flow once Curtin resumes. It needs two things:
+    - the calendar proof to cover the 2027 trimesters (they are on the stored page but not proved);
+    - Trimester session patterns in Curtin's mapping (no version has them). This goes beyond the narrow v32, so it needs a decision (see the list below).
+- **Systematic check of all 485 rows:** 160 rows fall on a date that starts some 2027 period in Curtin's calendar. Only the three above are offered by their own course. COORD-S1's extra candidates are not collisions:
+  - 11 Jan: no period starts on it;
+  - 17 May: only ELB census, last-enrolment and SSAF dates;
+  - 10 May: Block Session 4, which the five education courses do not offer.
+- **Execution instructions:** see `v7.3/evidence/s1build/p0-curtin/curtin-p0-collision-cases-and-execution.md` §3. In brief: Supabase dashboard › project `fxcwkweaxjtknorudmwp` › SQL Editor › paste the whole file (check its md5) › Run. The expected messages are given there. Any `P0_ABORT` means nothing changed. Tell S1-Build the time it finished, for read-back and COORD-S1 verification (H1–H9).
+- **490 against 485:** confirmed live and recorded in the incident register (10:58 line).
+
+### B. Mapping v32
+- **Staged in the repository only:** `…/p0-curtin/curtin-mapping-v32-staged.json`. It is live v31 without the `dated` pattern, and its `jsonb` md5 `3c17486a…` equals live `md5((v31.mapping #- '{patterns,intakes,0}')::text)`.
+- **Not written to the database.** Drafts are dispatched (v29 drafts ran in 2 reader jobs), and auto-build and requalification jobs run over versions, so isolation cannot be guaranteed (part E).
+- **Before Curtin resumes:** invalidate and rebuild candidates from corrected evidence. Curtin has 321 ready keys now, all from v31 jobs, including jobs after the pause (the last at 09:37). None will be replayed.
+
+### C. Row recheck control (for the Platform Admin's own session)
+- **Navigation, reason text and checks:** `v7.3/evidence/s1build/row-recheck-containment.md`.
+- **The deferred recheck register:** the 26 VU intake keys (9 courses), 66 attempts each by 10:45 and climbing by one a minute. The controlled recovery plan is in the same file.
+- `admit.presence_wake_per_run` stays 0.
+
+### D. Engine-BoundedIntakePresenceWake
+Continuing under the existing approval. Both defects are in scope:
+- the presence-wake rescan;
+- the `row_recheck` marker lost on settlement.
+
+Acceptance runs against conditions 1–7, including the 13,201 previously checked keys and the 26 VU keys.
+
+### E. Mapping activation defect (Part H evidence)
+In `v7.3/evidence/s1build/mapping-version-exposure-and-supply.md`:
+- **Dispatch** (`svc_ondemand_submit_v1`) sends the newest qualified version, not the active one.
+- **The write gate** (`d74_job_mapping_qualified_v1`) accepts any qualified version.
+- **Inventory:** 87 functions; 16 select with no state filter. The TypeScript dispatch is the next item.
+- **711 receipts written under a newer version:** Curtin 490, Newcastle 121, Excelsia 73, Sydney 22, UTS 3, CSU 1, ANU 1. Reconciliation against Programme Control's 633 is a matter of definition and is in progress.
+- **CSU 029254F, complete:** the 30 Aug 2027 Term 3 is printed for the offshore partner campus "Jilin Uni - Finance & Economics" only, not Port Macquarie. Receipt 270308 was written at 09:18 by qualified v15 with no campus. Withdrawal is proposed (one receipt).
+
+### G. Supply, not throughput
+- 5,649 international Australian university courses lack a 2027 intake:
+
+  | Where supply stops | Courses |
+  |---|---:|
+  | No official page bound | 2,960 |
+  | Bound, but no intake mapping | 248 |
+  | Bound and mapped, but no candidate ever produced | 2,093 |
+  | Candidate held | 148 |
+  | Candidate ready | 0 |
+
+- **In the held set,** about 67 keys sit on courses with no 2027 intake: JCU 25 (Rule B calendar), ACU 29 (year), CQU 7, RMIT 4, Adelaide 1, Griffith 1.
+- **FIELD_HELD_LEFT_TO_SWEEP and INTERNATIONAL_VIEW_UNPROVED (WSU)** are all on courses that already hold intakes.
+- The per-reason module table is in the evidence file.
+
+### Outstanding decisions (Platform Admin)
+1. **Run the recovery paste** (scope 485, as accepted) in your own session.
+2. **Apply `admit.row_recheck_per_run` 50 → 0** in your own session (instructions provided).
+3. **Curtin Trimester patterns:** may S1-Build stage, alongside v32, the addition of "Trimester 1, 2 and 3, {year}" session patterns resolved from the calendar, and the re-qualification of the stored academic-calendar proof to include the 2027 trimesters? Both stay staged until the engine correction is proven.
+4. **CSU 029254F:** withdraw receipt 270308 (the 30 Aug 2027 Term 3 at the Jilin offshore campus, written with no campus) through `security.d74_receipt_withdraw_v1`.
