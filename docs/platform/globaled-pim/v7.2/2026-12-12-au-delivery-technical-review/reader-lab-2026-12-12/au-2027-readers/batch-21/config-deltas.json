@@ -1,0 +1,121 @@
+{
+  "batch": "21",
+  "target_edition": 2027,
+  "review_branch_baseline": "ad5fb3d9fb51af75dbe54ec752b35e328160c7ec",
+  "pilot_contract": {
+    "commit": "907fecdfba501c9c0b1deb8e695bea480858d938",
+    "rule0_blob": "651165885680c13c0042b337d9e115d9319139df",
+    "fields_reader_build": "8932310b5ecc",
+    "intake_proofs_v1_definition_md5": "d0247665e15400d088318abfac864adf",
+    "intake_batch_v1_definition_md5": "ff55de7cd69c4f3dd48ead0b6761b021",
+    "mapping_module_activate_service_v1_five_arg_definition_md5": "92a86f19aa0edea68abfb5eaeb74ce43",
+    "rules_sha_v1_definition_md5": "6f7d91fc951d932c300eb3707b1f946c"
+  },
+  "live_deltas": [],
+  "review_deltas": [],
+  "ready_existing_reader_routes": [],
+  "holds": [
+    {
+      "provider": {
+        "id": "f34fae5e-b5b9-4c82-a6ca-44bf0803020e",
+        "name": "Charles Sturt University",
+        "type": "university"
+      },
+      "field": "intakes",
+      "target_edition": 2027,
+      "course": {
+        "id": "52c7b620-01ca-45f7-99a0-7f06d6b84d14",
+        "registration": "120702E",
+        "title": "Master of Nursing (Pre-Registration)",
+        "lifecycle_status": "active",
+        "open_to_international": true
+      },
+      "candidate_job": {
+        "id": "fb5a7170-4c41-4627-a306-d0dbff4f0e93",
+        "state": "done",
+        "route": "fields_v1",
+        "reader_build": "8932310b5ecc",
+        "reader_settings_sha256": "e6a96c5a0c3f73447a9fb7853ea6b2e9cd44af7990536470a1a00060a0180087",
+        "manifest_settings_json_sha256": "8f66e7e2b1d1429352d34b0da30db140b2ac7eacb9d8348d04ed9bf914e2a2db",
+        "finished_at": "2026-12-14T21:47:03+11:00"
+      },
+      "candidate": {
+        "start_date": "2027-02-28",
+        "intake_label": "Session 1",
+        "campus_id": null,
+        "evidence_id": "ea1aec98-871d-4e94-a18d-f32f76fb49e8",
+        "evidence_sha256": "5b8c2071db56759b6772c4e0ecac9017300d4193bb8ff4fdb4768d065bfcd65b",
+        "source_url": "https://study.csu.edu.au/international/courses/master-nursing-pre-registration",
+        "captured_at": "2026-12-03T09:54:40+11:00",
+        "proof_reason": "ROW_SUPERSEDES"
+      },
+      "current": {
+        "row_id": "a05bcbc2-5dc5-4b9c-9a76-8595a2cc38e9",
+        "start_date": "2027-03-01",
+        "intake_label": "Session 1",
+        "intake_year": 2027,
+        "campus_id": null,
+        "status": "active",
+        "evidence_id": "2b981679-cc90-4e89-87e6-6fa86284880b",
+        "evidence_sha256": "6dd148965aa4d17d235c6365633db0bd6d8faa5ad5fa77ff36fae64e722238f5",
+        "source_url": "https://study.csu.edu.au/international/courses/master-nursing-pre-registration",
+        "captured_at": "2026-12-12T02:13:58+11:00",
+        "proof_job_id": "056218bc-8ee2-4519-9f07-1e338fb348a9",
+        "proof_reason": "FIELD_ALREADY_FILLED"
+      },
+      "proof": {
+        "candidate_row_supersedes": 1,
+        "candidate_field_already_filled_controls": 1,
+        "candidate_target_year_unproved_controls": 1,
+        "current_field_already_filled": 1,
+        "candidate_precedes_current_evidence": true
+      },
+      "mapping": {
+        "candidate_job_version": 15,
+        "candidate_job_state": "qualified",
+        "candidate_job_sha256": "be56e2ecaa47fe88f18362e98e549c6cc2a87ed220c4cd4815d24c8d45d20646",
+        "candidate_qualification_reader_build": "8932310b5ecc",
+        "candidate_qualification_baseline": "sample_only",
+        "candidate_qualification_modules_passed": [
+          "fees",
+          "intakes"
+        ],
+        "candidate_qualification_sample_ok": 73,
+        "candidate_qualification_sample_rows": 73,
+        "candidate_qualification_intake_pages_with_rows": 17,
+        "candidate_qualification_intake_pages_read": 17,
+        "active_intake_version": 11,
+        "active_intake_sha256": "0dfd11b57dc49db848a6adecc5a7448d9d17e5514ef85426b50902e5a678b6d6"
+      },
+      "rules": {
+        "candidate_job_embedded_rules_sha256": "cad68c91e5e865252084a812f32d39eab251d72aa9dbdae546f70fb527f83276",
+        "current_active_rules_sha256": "cad68c91e5e865252084a812f32d39eab251d72aa9dbdae546f70fb527f83276",
+        "equal": true
+      },
+      "guardrails": {
+        "active_cricos_registrations": 1,
+        "manual_locks": 0,
+        "open_locked_updates": 0,
+        "open_layer4_items": 0,
+        "candidate_job_intake_receipts": 0
+      },
+      "service_contracts": {
+        "proof": {
+          "function": "security.d74_intake_proofs_v1",
+          "read_only_invoked": true
+        },
+        "writer": {
+          "function": "security.d74_intake_batch_v1",
+          "invoked": false
+        },
+        "mapping_activation": {
+          "function": "security.mapping_module_activate_service_v1",
+          "invoked": false
+        }
+      },
+      "decision": "HELD_STALE_EVIDENCE_PRECEDES_CURRENT_ACTIVE_ROW",
+      "instruction": "Do not activate CSU intake mapping v15 or invoke the intake writer for this job. Preserve the active 1 March 2027 row. Reconsider only if official stored evidence captured after 12 December 2026 proves a different course-applicable 2027 date, then rerun the exact proof, registration, mapping, rules, protection and receipt checks."
+    }
+  ],
+  "new_admissions": 0
+}

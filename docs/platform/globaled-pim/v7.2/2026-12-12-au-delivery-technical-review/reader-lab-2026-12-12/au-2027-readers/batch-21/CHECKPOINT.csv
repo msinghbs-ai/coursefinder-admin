@@ -1,0 +1,7 @@
+status,provider,field,job_id,result,next_action
+held,Charles Sturt University,Intakes,fb5a7170-4c41-4627-a306-d0dbff4f0e93,"1 ROW_SUPERSEDES from evidence captured 3 Dec; active Session 1 row cites newer same-URL evidence captured 12 Dec","Preserve 1 Mar 2027; do not activate v15 or invoke writer; revisit only on newer official evidence"
+unchanged,Charles Sturt University,Original older-only intakes,"075523G;103019K","No course-applicable 2027 international intake; prior close-out retained","Do not repeat without a changed official applicability dependency"
+unchanged,SAE University College,Fees,multiple,"Batch 17 hold unchanged; no active fee mapping or fee-module qualification","Wait for authorised current-build fee qualification"
+tried,"RMIT; Federation; Western Sydney; UWA; Wollongong; Canberra; Alphacrucis",multiple,multiple,"Active-mapping results were filled or refused by existing proof guards","Move to distinct provider-field pairs"
+tried,"ANU; CQU; Curtin; Sydney; Flinders; Murdoch",multiple,multiple,"Qualified-mapping results were filled or refused by existing proof guards","Move to distinct provider-field pairs"
+next,AU university and university-college cohort,"Explicit deadlines; AER; scholarships; course links",,"Distinct unreviewed pairs only","Resume after the latest completed fields-reader watermark"
