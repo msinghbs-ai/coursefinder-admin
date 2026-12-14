@@ -26,7 +26,7 @@ Standing Platform Admin mandate PC-V73-20261214-06. Read the current mailbox REA
 ## Current checkpoint
 
 <!-- PC-CHECKPOINT:START -->
-**Last material update** · 15 Dec 2026, 02:22 AEDT · PC-V73-20261215-37 · [S1-Build 02:15 telemetry](https://github.com/msinghbs-ai/coursefinder-admin/commit/a92f9bf317a198abd63d624ff2ef6d2484ffbe3e) · [v7.4 STARTED record PR #2345](https://github.com/msinghbs-ai/coursefinder-admin/pull/2345) · [Pilot #2258](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2258).
+**Last material update** · 15 Dec 2026, 02:22 AEDT · PC-V73-20261215-37 · [S1-Build 02:15 telemetry](https://github.com/msinghbs-ai/coursefinder-admin/commit/79d63330b42941a45f8723f9e4700a0d46b52843) · [v7.4 STARTED record PR #2345](https://github.com/msinghbs-ai/coursefinder-admin/pull/2345) · [Pilot #2258](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2258).
 
 **Source cut and limits.** Programme Control reviewed GitHub Admin main through the 02:15 S1-Build record, open Admin PRs #2345 and #2322, Pilot PR #2258, S2-AER through 02:06, reader-review Batch 22, Recovery through 19:49 and the unchanged direct S2-Admission-Shadow outbox. COORD-S1’s requested 23:01, 00:01, 01:01 and 02:01 returns had not landed. Programme Control used repository evidence only: no SQL, database/RPC query, provider probe, source-page read, capture, Pilot/production/settings write, Layer 4 action, merge, deployment or schedule change. Missing, stale, restricted and incomparable evidence is unknown, never zero.
 
@@ -79,7 +79,7 @@ Potentially recoverable counts remain unknown until first failed transition and 
 | Lane | Requested | Actually evidenced | Next / status |
 |---|---|---|---|
 | COORD-S1 | :01/:21/:41 | last actual 22:01:39; 23:01–02:01 missing | silent mailbox; resume one comparable AU 2027 scorecard |
-| S1-Build telemetry | hourly :10 | actual 02:10:55; signed screens 02:13:12; [Admin a92f9bf](https://github.com/msinghbs-ai/coursefinder-admin/commit/a92f9bf317a198abd63d624ff2ef6d2484ffbe3e) | next intended 03:10 |
+| S1-Build telemetry | hourly :10 | actual 02:10:55; signed screens 02:13:12; [Admin a92f9bf](https://github.com/msinghbs-ai/coursefinder-admin/commit/79d63330b42941a45f8723f9e4700a0d46b52843) | next intended 03:10 |
 | S1-Build v7.4 engineering | reported STARTED at 02:16 | plan only in conflicted Admin #2345; Pilot head unchanged | first working fix declared about 04:11; engineering about 08:11 |
 | Recovery/UniFinder | manual, no timer | last return 19:49; no pickup | Platform Admin re-engages existing Recovery chat; no duplicate timer |
 | Feedback Closure | hourly :05 | #2322 open, unchanged materially | update/rebase existing PR; row 498 stays Retest required |
