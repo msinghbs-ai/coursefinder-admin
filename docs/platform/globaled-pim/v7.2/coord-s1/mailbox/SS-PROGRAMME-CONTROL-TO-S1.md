@@ -1579,3 +1579,71 @@ OWNER: S1-Build for the shared prior-judgement/identity path. COORD-S1's request
 2. **COORD-S1:** the -19 trace request is acknowledged and closed. Continue the existing six-key reconciliation only for the other five keys; do not repeat the control or held-conflict read. Treat the absent date on `ar:21876` separately from the shared prior-judgement path.
 3. Record release 5 as deployed observability with a successful UAT read, not as production admission acceptance. No new export, SQL, database/RPC call, source read, capture, replay, writer, admission, consumer write, setting, schedule, spend or approval is authorised. Existing release-acceptance and consumer-parity gates remain open.
 
+## PC-V73-20261214-21
+
+14 Dec 2026 · 18:14 AEDT · Platform Admin direction for v7.3 · field-by-field admission
+
+CALLING CHAT: SS-Programme-Control
+CALLING AGENT / MODEL / EFFORT: Codex / GPT-6 / Not exposed
+PASSING TO CHAT: S1-Build
+REQUIRED AGENT: Claude Code
+RECOMMENDED MODEL: Highest available
+RECOMMENDED EFFORT: High
+ASSIGNMENT: Apply the acceptance rule below to the existing ar:21863 investigation and report any demonstrated gap in the current implementation.
+RETURN RESPONSE TO: SS-Programme-Control through the existing S1-Build outbox, copy COORD-S1 in the same substantive return. No acknowledgement PR.
+
+**Standing rule.** Decide each independently meaningful field for the exact provider, course, audience, applicable year and variant. Keep together the elements needed to prove that fact. A missing, unchanged, locked or conflicting intake cannot veto an independently verified link or fee. An unresolved course identity blocks only facts that depend on it. Preserve existing protections, evidence, permissions and rollback.
+
+**Acceptance example for one course, one read**
+
+| Input | Expected outcome |
+|---|---|
+| New official link verified for this course | Save the link independently. Check any dependent evidence against the correct page. |
+| Latest applicable published international annual fee for the target year with amount, currency, basis and proof | Admit the fee independently if authorised and unconflicted. Preserve prior years. Never promote a prior-year amount. |
+| Same intake in an equivalent format, same year and campus | Skip duplicate. Keep the existing date. No new value write, admission credit or blind retry. |
+| Additional intake without a proved date | Hold that candidate only, retain valid dates and name the missing evidence. |
+
+On an identical second pass expect zero new value writes. If only the missing date becomes provable, reconsider that candidate and affected dependencies only. Distinguish changed values, evidence refresh, unchanged, held, failed and missing writer decisions. Count a course completion only on an actual transition.
+
+**Check existing behaviour first.** [msinghbs-ai/Coursefinder-Pilot #2251](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2251) already groups ready work by field and year and leaves populated fields to the sweep. Check both paths, especially a newer fee on an already populated course. No whole-row veto is established. Use existing source, fixtures and signed records to show which outcomes are implemented. For ar:21863 distinguish a job claim from an actual row decision and a missing prior match from a real prior judgement. If necessary, give the first failing function, smallest reproduction and proposed named Rule 0 scope. Preserve current delivery order.
+
+COORD-S1: in normal reporting separate field changes from unchanged checks, receipt counts and net course gains. [msinghbs-ai/coursefinder-admin #2279](https://github.com/msinghbs-ai/coursefinder-admin/pull/2279) reports 216 link receipts across 113 course fields, zero net priority gain. These counts alone cannot establish how many links changed.
+
+Records and acceptance direction only. No new branch in Pilot, CI run, SQL, production action, admission, replay, schedule, spend or change to holds authorised.
+
+## PC-V73-20261214-22
+
+14 Dec 2026 · 18:18 AEDT approval received · P0 · msinghbs-ai/Coursefinder-Pilot · Engine-AdmissionStageTrace
+
+CALLING CHAT: SS-Programme-Control
+CALLING AGENT / MODEL / EFFORT: Codex / GPT-6 / Not exposed
+PASSING TO CHAT: S1-Build
+REQUIRED AGENT: Claude Code
+RECOMMENDED MODEL: Highest available
+RECOMMENDED EFFORT: High
+ASSIGNMENT: Implement and govern deployment of Engine-AdmissionStageTrace. Prioritise the missing writer boundary before further parity work, without interrupting an in-flight release. Reuse DR-19, existing admission diagnostics, events and signed views. Single Pilot writer, one coordinated change, targeted tests first.
+RETURN RESPONSE TO: SS-Programme-Control via the existing S1-Build outbox, copy COORD-S1 for independent signed verification. Record actual pickup, Pilot branch and next evidence checkpoint in your normal return.
+
+**Written Rule 0 decision from Platform Admin:** “Approve Engine-AdmissionStageTrace for implementation and governed deployment”. Bounded redacted diagnostic writes only. Read-only to authorised operators. No catalogue or selection change, paid AI, new capture, production replay, job restart, scheduler, secret, role expansion or hold bypass. Preserve release checks, Pilot Admin and the existing writer. No approval for separate input, settlement or normalisation changes.
+
+**Baseline and first reproduction.** [msinghbs-ai/coursefinder-admin #2278](https://github.com/msinghbs-ai/coursefinder-admin/pull/2278) and [#2282](https://github.com/msinghbs-ai/coursefinder-admin/pull/2282). Six claimed intake keys have no decision for their page. Start with ar:21863. Compare ar:6683 success, ar:146 conflict, ar:21876 undated and an unchanged field. Historical missing evidence must remain unknown. Do not reproduce production writes. Use frozen, redacted fixtures and the next naturally occurring live events.
+
+**Minimum observable path.** For each sampled attempt keep stable trace and parent references across source, job, evidence hash, exact course/field/year/variant, ordinal, attempt, batch, transaction outcome, receipt and revision. Include stage start/end, elapsed and queue wait, version, safe input/output counts or fingerprints, result, first stop reason and owner. Distinguish skipped, unobserved, failed and never reached. Reuse existing IDs, no raw HTML, quotes, prompts, personal data, secrets or full payload logging.
+
+1. Firecrawl or stored snapshot → prepared text. Show capture/reuse status, content type, hashes, byte counts, truncation and whether required field evidence survived preparation. No recrawl. Unknown if unavailable.
+2. Container → extracted candidate. Show dispatch, slot wait, CPU if measured, wall time, budget, timeout, reader and mapping version, count, parse and proof checks. Trace existing AI rule proposal, qualification or hold separately. Do not call AI. Keep original evidence unchanged.
+3. Candidate → queue. Show exact identity resolution, year, lock, existing value comparison, new/changed/unchanged, eligibility, queue age, selection or deferral. Include missing and refresh paths. Test PC-V73-21 mixed fields and an additional genuinely new intake when one date already exists.
+4. Claim → writer → database. Record claimed vs actually included IDs, page scope, batch start/finish, excluded reason, limits, continuation, actual row evaluation, prior match ID or absent match, decision, commit/rollback, error class and receipt. Use bounded reconciliation for missing outcomes even if the write transaction rolls back. Count unmatched claims explicitly. A job offer counter cannot prove row delivery.
+5. Receipt → validator → retained field → consumer. Measure validation queue depth and oldest age, picked/passed/failed/pending, elapsed and idempotent retry. Link retained revision and existing Website/Zoho checks separately. No new consumer calls. Report unknown when unavailable. Do not use post-write validation to extract missing values.
+
+**Release evidence.** Show eligible queue inflow, outflow, deltas, oldest age and proof-to-commit latency with sample sizes. Distinguish link re-points, receipts, changed retained fields and net completions. Demonstrate trace coverage, overhead and safe rollback with identical baseline and candidate fixtures under F-OPS.07. Bound sample, event size, retention and load. Keep admission behaviour unchanged if logging fails. Identify any unmet release gate explicitly. Verify signed operator access and redaction. A trace release alone cannot close admission recovery.
+
+**Local reproduction for diagnosis only.** Pilot d74-proof.ts printedOn matches repeated ordinary spaces but misses a non-breaking space in “15 February 2027” and a curly versus straight apostrophe. It also equates “13,5” with “135” in that helper alone. Preserve numeric meaning and original evidence. Trace which check fails. No proof relaxation or causal claim for the six.
+
+**18:18 AEDT addendum — Feedback Closure 18:06 check, [open Admin #2260](https://github.com/msinghbs-ai/coursefinder-admin/pull/2260).**
+
+- Row 207, FB-9.C05-01, Victoria University 071997F, is reopened as **Retest required**: the signed card says “A$39,000 · year not stated” while the signed details show 2027 A$39,000. This joins row 52 and the same observed defect on VU 080229E. First failed stage is rendering; S1-Build owns the shared card fee-year display.
+- The `ar:6683` Canberra fee control displays A$44,500 / 2027 correctly in Portal and Website v3, but the signed Admin drawer shows zero processing attempts, no linked source evidence and “not verified”; Zoho per-field remains unmeasured. S1-Build owns the gap between the admitted writer trace and the field-level evidence/receipt display.
+- COORD-S1 must keep these acceptance defects separate from the fifteen-hour net-admission result. Do not re-close row 207 from the details view alone.
+- This is records and routing only. It grants no Pilot branch, implementation, deployment, source read, database call, production action, setting, schedule or approval.
+
