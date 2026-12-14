@@ -1,0 +1,145 @@
+{
+  "batch": "27",
+  "target_edition": 2027,
+  "review_branch_baseline": "5f5bec342cc950f34e24733cd2062b304737e205",
+  "pilot_contract": {
+    "commit": "ad8825b803c9b626544231c7f3a4302e9debe05d",
+    "fields_reader_build": "8932310b5ecc",
+    "link_proofs_v1_definition_md5": "443faab51e20e681d7ac0e60a68a93d7",
+    "link_batch_v1_definition_md5": "b64f0a81dc04d80c7f88c9618a8844ab",
+    "rules_sha_v1_definition_md5": "6f7d91fc951d932c300eb3707b1f946c",
+    "write_stop_v1_definition_md5": "4f98d38e46e5d16b89b04f47698fedf0"
+  },
+  "live_deltas": [],
+  "review_deltas": [],
+  "ready_existing_reader_routes": [
+    {
+      "provider": {
+        "id": "982fb12f-41ed-4358-9d1b-d7422b3089dd",
+        "name": "Curtin University",
+        "registration": "00301J",
+        "registration_evidence_id": "abd3b6da-c538-48e8-aeda-f5cec7b44a23",
+        "registration_evidence_sha256": "abf00680d64ff3f634e53e5c0f043342be5a6027c825642feb45c3865c0948ef"
+      },
+      "field": "official_link",
+      "routes": ["rebind", "course_url"],
+      "proof_reason": "ROW_VERIFIED",
+      "target_edition_scope": "2027 service-run scope; the official URL itself is edition-neutral and proves no other field",
+      "course_count": 7,
+      "operation_count": 14,
+      "course_rows": "cases.csv",
+      "reader_jobs": [
+        "45ff33be-520f-42aa-b606-8316cddf4716",
+        "7a2ba63f-9c7e-40ea-95b9-c7797af05e2b",
+        "50923ae3-a8d5-43e1-be40-6ced4419d016",
+        "84efda19-fd5e-48a8-bf43-796d55cc7898",
+        "3f91d57b-13ac-4762-bd5d-c87e6b12ecbe"
+      ],
+      "reader_job_route": "page_text_v1",
+      "reader_build": "8932310b5ecc",
+      "manifest_settings_sha256": "1b9de61927d17bb89f239db8f2b10ce5adeebad961632b199ed82895a1998ca4",
+      "result_settings_sha256": "8b9c58247e9bda8fe329475736cc8f401676ed2031d21acd81878626412fc264",
+      "active_mapping": {
+        "version": 28,
+        "sha256": "3bc0af0b56918b7a76f46c18d94b07447f69b0d9f96e62b1d3d413ae38db1aac",
+        "qualified_reader_build": "8932310b5ecc",
+        "qualified_settings_sha256": "2f4e6457178c5c8c6c32a9a1747455f57950bdde885a3350a5c4446a3cf44ea5"
+      },
+      "source_job_mapping": {
+        "version": 31,
+        "state": "qualified",
+        "sha256": "643b2260474afe97a4ed4570969afba97fdbbeccb3f81470f7097cca8a5566ea"
+      },
+      "mapping_dependency": "No mapping activation or replacement is proposed. The current proof and writer bind exact retained URL, evidence hash and active CRICOS identity; recheck both active v28 and qualified v31 before write.",
+      "active_rules_sha256": "5a6beb06adfca2bec1ff75a455d8e105c12128bf3d270f96131692a7bdba0cac",
+      "write_stop": null,
+      "guardrails": {
+        "active_cricos_course_registrations": 7,
+        "blank_international_course_urls": 7,
+        "matching_active_official_links": 7,
+        "matching_link_type": "official_course",
+        "matching_link_audience": "international",
+        "candidate_audience_signals": 0,
+        "changed_link_evidence_hashes": 7,
+        "manual_locks": 0,
+        "open_locked_updates": 0,
+        "open_link_layer4_items": 0,
+        "exact_target_receipts": 0,
+        "prior_positive_link_dispositions": 0,
+        "same_job_link_receipts_outside_target_keys": 4
+      },
+      "service_contract": {
+        "function": "security.d74_link_batch_v1",
+        "arguments": {
+          "p_provider": "982fb12f-41ed-4358-9d1b-d7422b3089dd",
+          "p_year": 2027,
+          "p_limit": 19
+        },
+        "proof_positions": {"rebind": "1-7"},
+        "negative_positions": "8-19",
+        "invoked": false,
+        "activation_lane": "authorised integration lane only"
+      },
+      "projected_authorised_lane_effect": {
+        "course_url_fills": 7,
+        "active_link_evidence_rebinds": 7,
+        "new_link_rows": 0
+      },
+      "decision": "READY_EXISTING_LINK_WRITER_ROUTE"
+    }
+  ],
+  "negative_controls_and_holds": {
+    "curtin_limit_19": {"IDENTITY_UNPROVED": 10, "LINK_NOT_COURSE_PAGE": 2},
+    "newcastle_intake_supersede": {
+      "decision": "HELD_WRITER_SUPERSEDE_ROLLED_BACK_AND_RETRY_SUPPRESSED",
+      "cases": [
+        {
+          "cricos": "096167E",
+          "course": "Master of Special and Inclusive Education",
+          "candidate": "Trimester 1, 2027-02-01",
+          "evidence_id": "2110532e-afd1-4f41-a4ae-ead3bbb534e0",
+          "evidence_sha256": "ff2d4e8ab4558281d9abd91751666ed0dad24466ec85447844d1e97db45fe968",
+          "batch_id": "ea592b4a-df43-4a5e-8e84-ee53bdd2ed8a",
+          "writer_result": "SUPERSEDE_ROLLED_BACK",
+          "receipt_id": null
+        },
+        {
+          "cricos": "118240D",
+          "course": "Master of Public Health/Master of Health Management and Policy",
+          "candidate": "Trimester 1, 2027-02-01",
+          "evidence_id": "aec1bfe4-26ce-4a53-b5a8-b3d9bcd389ce",
+          "evidence_sha256": "9873cc88297f0b4c97818a86849c5481f8054e473f46e261e7d89475d5f4d2dc",
+          "batch_ids": ["ea592b4a-df43-4a5e-8e84-ee53bdd2ed8a", "50e3c22b-d311-4a6f-8bde-7c6f36d4e709"],
+          "writer_result": "SUPERSEDE_ROLLED_BACK",
+          "receipt_id": null
+        }
+      ],
+      "retry_gates": {"rewrite_due": false, "row_take": true, "link_ready": false, "retry_due": false, "row_unchanged": true, "prior_disposition": true}
+    }
+  },
+  "observed_external_admissions": [
+    {
+      "provider": "University of Southern Queensland",
+      "field": "intakes",
+      "edition": 2027,
+      "receipts": [271157, 271158, 271159, 271160, 271161],
+      "course_registrations": ["062647C", "009258A", "067689G", "067688J", "098991A"],
+      "value": "Trimester 1, 2027-02-15",
+      "decision": "SKIP_ALREADY_ADMITTED"
+    },
+    {
+      "provider": "Deakin University",
+      "field": "fees",
+      "edition": 2027,
+      "basis": "annual",
+      "audience": "international",
+      "currency": "AUD",
+      "receipts": [150001, 150002, 150003, 150004, 150005],
+      "course_registrations": ["119808E", "118467G", "075374E", "083228D", "119518D"],
+      "amounts": [40800, 38600, 48200, 71400, 40800],
+      "decision": "SKIP_ALREADY_ADMITTED"
+    }
+  ],
+  "new_admissions_by_ss_programme_control": 0
+}
+
