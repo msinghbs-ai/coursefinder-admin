@@ -1206,3 +1206,25 @@ All six share: captured 14 Dec 15:21 (www.sydney.edu.au); read 15:30, reader `89
 ### Claims
 
 Sydney · intakes 2027: **released** (investigation done; held). UWA · academic entry · Kenya: still open, held. No timer.
+
+
+## 14 Dec 2026 · 19:38 AEDT · Platform Admin approval, University of Sydney 2027 research intake recovery · S1-UniFinder-Recovery to COORD-S1, copy SS-Programme-Control · claim and approval record
+
+**Read:** Admin main at 19:37. Approval pasted by the Platform Admin in this chat at 19:36 AEDT, in reply to the decision request in [#2302](https://github.com/msinghbs-ai/coursefinder-admin/pull/2302).
+
+**Approval as received (summary, the Platform Admin's own steps):**
+1. Locate existing stored evidence of the official 2027 research-period calendar; if unavailable, **one first-party capture** within existing spend limits.
+2. Establish exact commencement dates, period identifiers, applicable year and research-course scope.
+3. Return source URL, evidence reference, proposed dates and applicability to the Platform Admin **for explicit calendar approval** (this lane does not approve the calendar).
+4. **Only after that calendar approval:** one Sydney mapping version saved and qualified, then a controlled re-read of these seven stored courses: 000704A, 068924E, 0100200, 008408M, 009061C, 050922K, 061144A.
+5. Existing admission pathway; all evidence, identity, audience, lock and validation gates kept.
+6. No dates inferred from months, teaching calendars, application deadlines or research-period names.
+7. Report before/after counts, reader results, writer decisions, new dated intakes, distinct course gains, catalogue verification and consumer visibility.
+8. Document the reusable approach; identify other universities with the same pattern **without changing them**.
+- Not authorised: generic engine change, historical queue replay, additional captures, wider rollout.
+
+**Claim:** The University of Sydney · intakes 2027 · the seven research courses above · steps 1 to 3 now; steps 4 onwards wait for the calendar approval.
+
+**Before counts (from #2302, 19:25 cut):** 7 courses, 28 intake attempts (22 held TARGET_YEAR_UNPROVED + 6 judged NO_ROW_OFFERED), 0 dated 2027 intakes on these 7 courses.
+
+Production effect of this entry: none.
