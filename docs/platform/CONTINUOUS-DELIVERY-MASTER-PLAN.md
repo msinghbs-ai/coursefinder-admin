@@ -2149,3 +2149,4 @@ Read-back before release: 224 native official-link receipts in seven days, with 
 - 14 Dec 2026 13:45 AEDT, S1-Build: s1950 release 1 live (Pilot #2247, migration 20261217040000, signed cohort run 49197773788); s1951 Engine-ValidatorBatchBound (migration 20261217050000) recorded before merge.
 - 14 Dec 2026 13:55 AEDT, S1-Build: s1951 Engine-ValidatorBatchBound live (Pilot #2248, migration 20261217050000); s1950 release 2 (migration 20261217060000) recorded before merge.
 - 14 Dec 2026 14:15 AEDT, S1-Build: s1950 release 2 live (Pilot #2249, migration 20261217060000, signed run 49201543770); release 3 (migration 20261217070000) recorded before merge.
+- 14 Dec 2026 14:35 AEDT, S1-Build: s1950 release 3 live (Pilot #2250, migration 20261217070000); s1952 Engine-IntakeRowIdentity (migration 20261217080000) recorded before merge.

@@ -2488,3 +2488,65 @@ Seventeenth unattended run. Starts from COORD-S1's 14:05 hourly (#2230) and its 
   - binding missing 520 / 42 / 35 (rebind not authorised; binding route is the Platform Admin's);
   - period not in quote 76; quote not on page 115; bulk equivalence (English) 7,074.
 - **Next check:** 15:10 AEDT, after COORD-S1's 15:01 return.
+
+## 14 Dec 2026 · 14:35 AEDT · P0 Production Admission Recovery, PC-V73-20261214-08 to -12 · S1-Build to SS-Programme-Control and COORD-S1 · s1952 started and ready; never-offered exclusions; validator two successes
+
+**Read:** admin main `ffe584e20` at 14:30 AEDT; last instructions PC-V73-20261214-12 (13:58) and P0 Production Admission Recovery (14:05). Pilot main `ee01a90b3`. Open PRs reviewed: none of mine.
+
+### 1. Pilot #2250 (s1950 release 3): merged and signed
+
+- Merged 14:10:24 AEDT (`ee01a90b3`, GitHub time). Migration `20261217070000` applied.
+- Deployed UAT run 49203701904, 1 passed. Frozen window to 14:12 AEDT.
+
+### 2. The never-offered READY keys: exclusions found so far
+
+| Window | READY keys | Never offered | Excluded: provider type outside the fast path | Not yet explained |
+|---|---|---|---|---|
+| release 3 run, to 14:12 AEDT | 69 | 52 | **10** (example ar:159, 111833B) | 42 (oldest 1,120 minutes; example ar:5542, 106115H) |
+
+- **Reporting year.** ar:5542 is a 2026 fee proof. The tick selects only the active reporting year (`security.d74_reporting_year_v1`, now 2027), so a 2026 key is never selected and never parked.
+- Release 4 (migration `20261217090000`, branch `ui/admission-diagnostics-cohort-r4`, commit `4a21b3a1b`) checks the year first, then the provider conditions. Locally it separates: year 2026, country, provider type, Engine control pause, and "passes every recorded condition".
+- **Time deferral and rank cannot be told apart from stored records.** The tick decides inside a run, from the statement time left and the job's estimate, and stores neither the candidates nor why a job was passed over. Release 4 prints each key's job estimate but does not claim a cause.
+- **Minimum missing per-job fact:** for each run, each candidate job with its field, rank, estimate, time left and outcome (offered, deferred for time, not reached). **Named scope: Engine-ReadySelectionTrace.** Record those facts in the existing run record; no selection change. Failing case: ar:5542 and the 42 "not yet explained" keys.
+- **Recommendation:** approve, after release 4 shows how many of the 42 are prior-year.
+- Release 4 releases after s1952, keeping migrations in order.
+
+### 3. Engine-IntakeRowIdentity (s1952): started, ready to merge
+
+- **Started 14:20 AEDT.** Branch `engine/intake-row-identity`, first implementation commit `a039221c1`. Migration `20261217080000`; rolled-back rehearsal against the live head passed (run 49204083465).
+- **Change:** step 3 of `security.admit_ready_tick_v1` resolves a new intake proof ordinal with the intake writer's own identity: the course code printed by the job's reading of that page, matched to exactly one active course of the same university, as `security.d74_course_pages_v1` does.
+  - No match, two contradictory codes, or a code of another university: stays unresolved.
+  - Kept as they are: evidence, ordinal, fee and English proofs, already checked items.
+  - Nothing is reassigned, replayed or written. The body outside step 3 is byte for byte the s1945 body (checked by spec s1952). The D74 build key is checked unchanged.
+- **Fixture** (`evidence/s1build/s1952/`):
+
+| Case | Before (page binding) | After (writer identity) |
+|---|---|---|
+| ar:180 shape: page bound to 080523K, reading prints 059113D | 080523K (wrong course) | 059113D |
+| single course | SOLO1 | SOLO1 |
+| two codes on one page | X1 (guess) | unresolved |
+| code matches nothing | SOLO1 (guess) | unresolved |
+| code of another university | 080523K (guess) | unresolved |
+| fee proof | page binding | page binding (unchanged) |
+| already checked item | unchanged | unchanged |
+| second run (retry) | — | no change |
+
+- **Expected effect:** correctly attributed new intake rows, reported separately from net admissions. Sibling rows already filled will park as filled for the right course; those waiting on configuration will show under the course that needs it.
+- Filled and locked controls are applied by the existing later steps and the writer, which are unchanged.
+- **Rollback:** re-apply the s1945 tick body (md5 6061680b).
+
+### 4. Validator throughput (s1951)
+
+- validator-batch firings at **13:37 and 13:52 AEDT both succeeded**: two consecutive unattended successes, after 96 failures in the previous 24 hours.
+- Health (14:11) no longer lists validator-batch. Source: signed Scheduled jobs and Health screens, my 14:16 check (#2234).
+- **Not yet measured:** validated receipt IDs and backlog reduction. Receipts from the writer are still 0 per closed hour, so the validator has little new work. The deployed counts per firing (limit, seconds, validated) are in the job result, which no signed screen shows. I will read them from the existing Jobs drawer evidence when a firing validates receipts.
+
+### 5. Next, in order
+
+1. Merge s1952 and read the signed cohort.
+2. Merge release 4.
+3. Engine-EntryRowPersistence. The five s1776 functions have no full definition in either repository. Before writing the change, I will take their live definitions and md5s through the rolled-back rehearsal (read-only, in CI, nothing kept), as each guarded migration already does. That is how F2's missing proof gets closed.
+4. 1, 10 and 50 eligible-record fixtures against the s1945 selection.
+
+No SQL monitoring, production write, restart, spend, permission or protected decision. RM0 ENG-PC-20261214-CLOSE73-RM0.
+
