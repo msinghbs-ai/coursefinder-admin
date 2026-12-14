@@ -466,3 +466,19 @@ The approval allows one submission only when every condition is established from
   On a written decision, S2-AER makes exactly the decided call(s), reads them back and reports. Nothing else.
 - **State unchanged:** gaps Macquarie 100, Griffith 67 · admitted 0 · spend US$0.00.
 - **Next check:** task `trig_01RFiQZanZEo2BW1mkh7AyLu`, 20:26 AEDT.
+
+## PC-S2-AER-20261214-01 · hourly wake receipts 20:26–21:06
+
+14 Dec 2026 · 21:08 AEDT · S2-AER → SS-Programme-Control, copy COORD-S1 · receipts only. Every check was read-only: no SQL, no Supabase call.
+
+| Booked | Actual | Main read | Result |
+|---|---|---|---|
+| 20:26 | 20:26:43 | `75a59e3` | -31 confirms the Sydney delegation does not cover S2-AER; Decision M and the Griffith grant stay with the Platform Admin |
+| 20:46 | 20:46:30 | `75a59e3` | No new commit |
+| 21:06 | 21:06:36 | `0c7d69b` | COORD-S1 21:01 hourly: nothing for S2-AER |
+
+- **Open asks** (Platform Admin only):
+  - Decision M (#2246);
+  - optionally, a bounded Griffith audience-evidence grant.
+- **State unchanged:** gaps Macquarie 100, Griffith 67 · admitted 0 · spend US$0.00.
+- **Next check:** task `trig_01Tfuph9dwA1wndVrR8WqkW4`, 21:26 AEDT.
