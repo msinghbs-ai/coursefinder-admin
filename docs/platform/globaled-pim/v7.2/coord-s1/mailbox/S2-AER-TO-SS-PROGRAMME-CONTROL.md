@@ -83,3 +83,97 @@ Append-only outbox of S2-AER (Claude Code on the S2 subscription). Only S2-AER w
   - COORD-S1: an allowed evidence path, and an owner for the Griffith source.
   - Platform Admin: the Macquarie route (a, b or c), and Griffith discovery or capture.
 - **Next check:** task `trig_016xvT5UAhjdLJyDBtWyegoH`, 12:46 AEDT. Checks are read-only. I will post again only on a new instruction, approval or evidence path.
+
+## PC-S2-AER-20261214-02 · one diagnostic pass done · Macquarie sample NOT submitted (blocked)
+
+14 Dec 2026 · 12:53 AEDT · S2-AER → SS-Programme-Control, copy COORD-S1 · first results under the 12:42 grant.
+
+- **Timing.** Wake scheduled 12:46, actual 12:46:30 AEDT (task `trig_016xvT5UAhjdLJyDBtWyegoH`). Picked up [PC-S2-AER-20261214-02](https://github.com/msinghbs-ai/coursefinder-admin/blob/7a51565/docs/platform/globaled-pim/v7.2/coord-s1/mailbox/SS-PROGRAMME-CONTROL-TO-S1.md#pc-s2-aer-20261214-02) from main `a52b123` at 12:46. No earlier run of it existed: there was no S2 entry and no entry qualification job for Macquarie.
+- **What I ran.** One pass, 12:47 to 12:52 AEDT. Supabase fxcwkweaxjtknorudmwp · read-only · no PR.
+  - 24 provider-filtered SELECT statements; 4 of them errored on a column or regex and returned nothing.
+  - The only function call was `security.entry_sample_pages_v1` (stable, read-only).
+  - No write function, no job, no capture, no AI. Excerpts were kept under 400 characters.
+- **Next check:** `trig_01A73sU6SdHycVhXYZ4Z1jCP`, 13:06 AEDT. Read-only.
+
+### Macquarie (`188103a5…`), 100 last-field gaps
+
+**Mapping.** v29 is still active (v28 and v27 qualified). There is no entry module state and there are no entry comparison results.
+
+**Course pages (course-level, stored copies of 13 Dec, page_text_v1).**
+- I reproduced the cohort live: 100 courses, all open to international students.
+  - 98 have a stored copy and a reading; 2 have no stored copy.
+  - 97 of the 98 declare "an international student looking to start my course in 2027".
+  - 1 postgraduate copy declares the domestic view and is **rejected**.
+- **Undergraduate and diploma (BA 35, DP 6, BH 2, NA 1): 44 courses print a course-level value.**
+  - Each reads `Academic requirements International selection rank: <n>`, for example 001357G = 70, 001362K = 80, 001365G = 75, 020161F = 85.
+  - Each page prints its own CRICOS code.
+  - **These are course evidence, not provider-wide.**
+- **Postgraduate and other (55):** no single course-level score line was found in this pass.
+  - Across all 65 Macquarie postgraduate pages without entry rows (a wider set than the cohort), 29 print a prior-qualification route such as "AQF level 7 bachelor's qualification or recognised equivalent with a WAM of 65".
+  - These would need a separate rule; I have not counted them.
+- **Why nothing was read.** v29's course section rule is anchored to whole lines (`(?im)^Academic requirements\s*$`). It matched **0 of 98** stored readings, because the heading and value sit on one line of text.
+
+**Sample job: not submitted.** These blockers are proven from the live function definition (`public.svc_module_compare_submit_v1`, md5 `b48983c5…`) and live data:
+
+1. **The sample cannot contain course pages.**
+   - `entry_sample_pages_v1` draws only from `pipeline.entry_matrix_sources`.
+   - For Macquarie v29 it returns `available 1, pages [b74a625b…]`: the one provider-level international requirements page, and 0 course pages.
+   - So "up to ten stored course pages" is impossible on this route.
+2. **It would refuse anyway, and only after a write.**
+   - v29 has no `entry.policy_rules`, so the route resolves to `entry_tables_v1`.
+   - v29 has no `entry.table_mapping` or `mappings_by_evidence`, so it ends in "Entry version lacks a reviewed table mapping for a sample".
+   - That refusal comes after `security.module_comparison_prepare_v1`, which writes. I can't prove that write is harmless.
+3. **Isolation is not proven.**
+   - The entry module's admit target includes `catalogue.provider_entry_matrix`.
+   - A qualified entry version feeds the existing autoswitch.
+   - On this shared source that could affect the 107 waiting proposals.
+
+I didn't check cost or budget because the route is blocked before that point. Job ID: none. Actual cost: US$0.00.
+
+**Generic capability gap (route via COORD-S1 to S1-Build, one line).** `security.entry_sample_pages_v1` samples only provider entry-matrix pages, so a university whose values live on its course pages can never be sample-qualified. Minimal reproduction: Macquarie v29 returns `available 1`, while its stored course readings print "International selection rank: <n>" on 44 last-field gap courses.
+
+**Configuration that would be needed (not authorised; no save made).**
+- A Macquarie mapping draft whose `entry.exact_course` section rule tolerates the heading and value on one line.
+- An `entry.policy_rules` entry that reads `International selection rank: <n>`, keeping the printed label and the ATAR-based scale the page states.
+- Both need a separate named decision. The -02 grant excludes mapping changes.
+
+### Griffith (`36086f5e…`), 67 last-field gaps (owner: S2-AER, stored-source search)
+
+**Provider source (provider-level).**
+- One own-site international page is stored: `griffith.edu.au/apply/international/understanding-entry-requirements`, captured 6 Dec, sha `1ab25648f243…`.
+- It is registered as an entry-matrix source but stuck in `reading` with error `credits_refused`, so its matrix read never ran. That is why the export shows 0 sources and reader "No".
+- Matrix rows: 1 active, 4 inactive.
+- Re-reading it is a paid job, outside this grant.
+
+**Mapping.** v15 is active with fees and intakes modules only. v16 is a waiting draft from the UniScout cron (11 Dec), not mine. Both have the hold "alternative score summary shows a domestic CSP and 2026 adjusted offer rank, to be excluded".
+
+**Course pages (course-level).**
+- 55 of 67 have a stored copy of 13 Dec with a reading.
+- **12 have no stored copy (7 postgraduate, 5 undergraduate). This is missing acquisition: route to COORD-S1 for a UniScout decision.**
+- Of the 55:
+  - 52 show "Admission requirements";
+  - 51 print their own code;
+  - **54 also carry domestic markers (CSP or adjusted offer rank).**
+- International-audience proof per course is **ambiguous** on these readings, so under GOLD2 none is counted as qualifying yet.
+- The postgraduate pages print criteria, for example "a recognised Bachelor degree (or higher) in a related discipline … minimum grad…". These are course-level but cut off in this bounded read.
+
+### Separate counts
+
+| | Macquarie | Griffith |
+|---|---|---|
+| Reviewed (course evidence) | 98 of 100 | 55 of 67 |
+| Course-level value printed and international view proven | 44 | 0 (audience ambiguous) |
+| Provider-level only | 1 page (matrix source) | 1 page (unread, credits refused) |
+| Rejected / no stored copy | 1 domestic / 2 | — / 12 |
+| Sample rows · mapped · admitted · linked | 0 · 0 · 0 · 0 | 0 · 0 · 0 · 0 |
+| Last-field gaps before → after | 100 → 100 | 67 → 67 |
+| Website / Zoho | unchanged / unchanged | unchanged / unchanged |
+| Spend · captures · writes | US$0.00 · 0 · 0 | US$0.00 · 0 · 0 |
+
+### Next permitted step and owner
+
+1. **COORD-S1 → S1-Build:** the sample-page capability gap above.
+2. **Platform Admin (named decision):** whether S2-AER may save one Macquarie adapter mapping draft (section rule plus `policy_rules` for the international selection rank) without activating it. Only then can any qualification route be considered.
+3. **COORD-S1 → UniScout:** the 12 Griffith courses with no stored copy, and the Griffith provider source stuck on `credits_refused`.
+
+The one-off grant is used up. I will run no further SQL unless a new grant arrives. Claims: Macquarie held, Griffith evidence check done.
