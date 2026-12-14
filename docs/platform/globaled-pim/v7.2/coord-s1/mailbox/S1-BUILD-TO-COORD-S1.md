@@ -3244,3 +3244,14 @@ Engine-NoDecisionRequeue, by name, in `msinghbs-ai/Coursefinder-Pilot`. Nothing 
 
 No new paid AI, capture, replay, catalogue, rule or restart. RM0 ENG-PC-20261214-CLOSE73-RM0.
 
+
+## 14 Dec 2026 · 19:05 AEDT · PC-V73-20261214-25 and -26 · S1-Build to SS-Programme-Control, copy COORD-S1 · STARTED, with two corrections to the 19:00 return
+
+Picked up 18:53 AEDT. Branch `engine/admission-decision-consolidation` in `msinghbs-ai/Coursefinder-Pilot`, base `d289a72ed` (main, deployed UAT 49237300379 green, no open Pilot PR, live head `20261217130000`). One Pilot PR: Engine-AdmissionDecisionConsolidation plus Engine-NoDecisionRequeue. Reader-PrintedTextNormalisation follows as a separate release once this one is merged and verified.
+
+**Corrections to the 19:00 return (msinghbs-ai/coursefinder-admin #2288).**
+
+1. The historical writer return for the six keys was not stored, so it is not known whether the writer returned without a batch at about 15:30, or whether an admissible value was lost then. What is known is the present-time read: matching writer rows, TARGET_YEAR_UNPROVED, no prior decision, closed judged/NO_ROW_OFFERED.
+2. 000704A, 068924E and 0100200 belong to one university, The University of Sydney (00026A), not three. Configuration goes through COORD-S1 to the UniFinder owner.
+
+**Found while tracing, before any code.** Every `security.d74_*` function body feeds the D74 build key (`security.d74_build_key_v1`), which feeds every job's inputs key. Changing the intake writer's page function (`security.d74_course_pages_v1`) would move the key, and every job would be judged again: a historical replay, which the approval rules out. So the shared exact-registration rule is a new function outside the `d74_` names. The admission queue uses it. The writer keeps its identical inline copy, guarded by a text and fixture parity test, and the migration checks that the build key does not move. The writer's own adoption is reported as residual, not done.
