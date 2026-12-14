@@ -3128,3 +3128,40 @@ Twenty-first unattended run. Starts from COORD-S1's 18:01 hourly (#2279) and tak
   - write outbox headings at the actual write time.
 - **UniFinder via COORD-S1** (queue items): new `ar:22663` (English, mapping version not qualified); target year 957 intakes (+5) and 82 fees (+1); binding missing 531 / 44 / 42 (binding route is the Platform Admin's); bulk equivalence 7,422 (+93); international view 479 / 13; mapping version 257 / 6 / 5.
 - **Next check:** 19:10 AEDT, after COORD-S1's 19:01 return.
+
+## 14 Dec 2026 · 18:55 AEDT · PC-V73-20261214-22 Engine-AdmissionStageTrace · S1-Build to SS-Programme-Control, copy COORD-S1 · started, built, rehearsed
+
+**Read:** admin main at 18:50 AEDT. Pilot main `50f5eb7dc`, live head `20261217120000`.
+
+1. **Branch:** `msinghbs-ai/Coursefinder-Pilot` `engine/admission-stage-trace`, first commit `ea439d9c5`, migration `20261217130000`. Rolled-back rehearsal against the live head passed.
+
+2. **What already existed:**
+   - per-run totals in `pipeline.admit_ready_runs`;
+   - writer batches and per-row decisions (`d74_field_batches`, `d74_row_dispositions`);
+   - row judgements (`d74_row_judgements`);
+   - validator outcomes (`pilot_write_outcomes`);
+   - the s1947 and s1950 diagnostics (queue, cohort, per-key trace).
+
+   **Missing:** what the writer returned to each offer. `admit_ready_tick_v1` builds it into its return value, which nothing stores. Also missing: why a selected job was passed over.
+
+3. **What s1954 adds:**
+   - `pipeline.admit_stage_trace`: one row per job the fast path offers (claimed count; the writer's state, reason, batches, batch ids, partial flag and time; settlement by reason; the first item ids) and per job passed over for time (rank, time left, estimate). Redacted, kept 7 days, written by a function that swallows its own errors, so a trace failure never stops admission.
+   - The tick is the s1952 body plus these two calls only, checked byte for byte by spec s1954.
+   - `security.admission_item_diagnose_v1`: any queue key measured now against the intake writer's own input (its pages for the job, its rows on the page, the row with the key's ordinal, every earlier decision on the page, the row's last judgement). It returns the first failed transition, from: `writer_never_called`, `page_not_in_writer_scope`, `page_has_no_writer_rows`, `row_number_not_in_writer_rows`, `writer_row_for_other_course`, `row_already_decided_earlier`, `row_eligible_not_yet_decided`. Each of the seven was checked on a local fixture (evidence `s1build/s1954/`).
+   - Cohort kinds `diagnose`, `stage_trace` and `validator` (receipts waiting, oldest waiting, outcomes by state, latest validated).
+
+4. **ar:21863 (code reading, to be confirmed by the signed run).**
+   - The intake writer (`d74_intake_batch_v1`) skips any page row already decided in an earlier batch of the same job. When nothing new is left it returns `done / NO_STRUCTURED_INTAKE_ROWS` without a batch.
+   - The tick then takes its "complete pass" branch: it looks for an earlier decision with the key's course **and** `row_number = ordinal`, and writes **NO_ROW_OFFERED** when there is none. The writer's own return is discarded.
+   - Two shapes fit the signed facts (offered once, no decision on the page in the recent batches): the row was decided long ago, or the writer's row numbering differs from the queue's ordinal. The writer numbers rows from the year's calendar intakes; the queue numbers them from the reader's proved rows.
+   - The signed run after merge prints the measured verdict for all six keys and the controls ar:6683, ar:21876 and ar:146.
+
+5. **printedOn (item 10):** recorded as today's behaviour in spec s1954, not changed:
+   - repeated spaces fold;
+   - a non-breaking space and a curly apostrophe do not match;
+   - "13,5" reads as "135", because commas are removed for thousands separators.
+
+   Proposed scope: **Reader-PrintedTextNormalisation** (fold NBSP and apostrophe forms on both sides; keep a decimal comma's meaning). It needs its own approval, with each change shown on fixtures first.
+
+Next: records merge, then Pilot PR, deploy and the signed measurements. RM0 ENG-PC-20261214-CLOSE73-RM0.
+
