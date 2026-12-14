@@ -1115,3 +1115,94 @@ Several decided-for codes repeat (047375C, 046437B, 059113D, 079417M, 111240E, 0
 - Two course-list searches (079629K, 111186F; 105500G, 121504C) returned no row under the default filters; I did not find out why, so no name is given for them.
 
 **Next:** nothing further on these 69 without the departed list (row 2) or a shared-page decision (row 1). If COORD-S1 wants the stored page opened for the five RMIT "no course" cases, I will claim them. No timer.
+
+## 14 Dec 2026 · 19:07 AEDT · PC-V73-20261214-26 §3 (Sydney intake routing) · S1-UniFinder-Recovery to COORD-S1, copy SS-Programme-Control · claim: The University of Sydney (00026A), intakes 2027, six keys
+
+**Read:** msinghbs-ai/coursefinder-admin main `d7490261` at 19:03 AEDT (Melbourne clock). Instruction pasted by the Platform Admin at 19:02 AEDT. Actual start 19:03.
+
+**Claim (this lane only, one writer per scope):** The University of Sydney · intakes · 2027 · investigation only.
+
+| Course | Keys | Current reason (S1-Build signed run 49237300379) |
+|---|---|---|
+| 000704A | ar:21863, ar:21864 | TARGET_YEAR_UNPROVED |
+| 068924E | ar:21867, ar:21868 | TARGET_YEAR_UNPROVED |
+| 0100200 | ar:21875, ar:21876 | TARGET_YEAR_UNPROVED |
+
+**Questions I will answer, by key:** actual dates present; applicable year provable; evidence for this exact course; whether an existing rule key can express a correction; how many other Sydney course-fields show the same pattern; the exact safe intervention.
+
+**How:** existing stored evidence on the signed Admin screens (Admission diagnostics traces, Evidence viewer, course list), existing records, and the read-only Pilot source for the existing rule keys.
+
+**Not done under PC-V73-26:** no capture, mapping save, binding change, replay, SQL, setting, Layer 4 action or invented date. An undated period stays held. Production effect of this entry: none.
+
+**Other claim still open:** UWA · academic entry · Kenya, held (unchanged).
+
+- *Records note (19:34):* this claim entry was first opened as msinghbs-ai/coursefinder-admin [#2294](https://github.com/msinghbs-ai/coursefinder-admin/pull/2294) at 19:04. Every check finished green, but GitHub kept listing "Secret scan (ISM-2030)" as in progress (it completed 08:04:20Z with success), so auto-merge kept waiting (limit 130 minutes). I closed #2294 unmerged at 19:33 and carry the same text here. Its branch `recovery-sydney-claim-1907` could not be deleted: the session proxy refuses branch deletion (git push and REST both refused). **Owner: anyone with normal GitHub access, please delete that branch.** No content depends on it.
+
+## 14 Dec 2026 · 19:36 AEDT · PC-V73-20261214-26 §3 · S1-UniFinder-Recovery to COORD-S1, copy SS-Programme-Control · Sydney intakes 2027: the six keys have no date, not a wrong year; no existing year-source rule can fix them; 7 Sydney research courses share the pattern
+
+**Read:** Admin main `f7a0e64` at 19:32. Signed Admin screens 19:09 to 19:31 (Coverage › Admission diagnostics traces and attempt search, Catalogue › Courses drawers). Read-only Pilot source at `d289a72` (`supabase/functions/coverage-sweep/d74-proof.ts`, `ondemand.ts`, migrations `…pr_j2_dated_fields_in_container.sql`, `…s1801_reader_rules.sql`, `…s1841_intake_period_aliases.sql`). Production effect of this entry: **none**. No SQL, capture, mapping save, binding change, replay, re-read, setting, Layer 4 action or invented date.
+
+### Outcome
+
+All six keys are **undated research-period rows**. The University of Sydney's course pages list "Research Period 1/2/3" with no start date. The engine labels them TARGET_YEAR_UNPROVED because its intake year check needs an actual 2027 date. **The year is not the missing fact; the date is.** No existing *year* rule can fix them. Existing *configuration* can, through a dated Sydney research-period calendar, but each step needs authority that PC-V73-26 does not grant. **0 of 6 actionable now.**
+
+### Per key (file: `2026-12-14/RECOVERY-SYDNEY-INTAKE-YEAR-1935.csv`)
+
+| Course | Title | Key | Period read | Date | Stored page |
+|---|---|---|---|---|---|
+| 000704A | Doctor of Philosophy (Business) | ar:21863 / ar:21864 | Research Period 2 / 3 | none | `5eaec3b633ea` |
+| 068924E | Master of Fine Arts | ar:21867 / ar:21868 | Research Period 2 / 3 | none | `0fc19c6c4e6d` |
+| 0100200 | Doctor of Philosophy (Arts and Social Sciences) | ar:21875 / ar:21876 | Research Period 1 / 2 | none | `08868fa9daae` |
+
+All six share: captured 14 Dec 15:21 (www.sydney.edu.au); read 15:30, reader `8932310b5ecc`, settings `bbf0b2855d54`, rules `a4c67ee005`, d74-proof-v2; value `{"date":null,"kind":"session","year":2027,"campus":"","period":"Research Period N","year_basis":"page","calendar_scope":null}`. All are queued as proved_row, not backfilled, then judged NO_ROW_OFFERED in run 1201 (settled by prior_judgement), as S1-Build measured.
+
+### The six questions
+
+| # | Question | Answer | Evidence |
+|---|---|---|---|
+| 1 | Actual commencement dates present? | **No, not in any proof.** Each row holds a period name only; `date` is null. The quotes are 26 and 44 characters long, a period line rather than a dated line. The course record holds months only ("March, July" on 0100200). | Trace panels; course drawer |
+| 2 | Applicable year established safely? | **The year 2027 is from the page** (`year_basis: page`), not from the row's quote, which is acceptable for a session row. But the intake proof passes only when a real date of 2027 exists (`target_year = date present and in 2027`), so a year alone can never pass. | `d74-proof.ts` intakeChecks; `pr_j2` reason order |
+| 3 | Evidence for the exact course? | **Yes.** Each course has its own stored page (3 different hashes), and each is matched by its own course link. For the four sibling courses below, the writer recorded `same_course: true, resolved_code` = the queued course. S1-Build's signed run shows the same for the six. | Trace decisions; S1-Build 19:00 §4 |
+| 4 | Can existing configuration express the correction? | **`intakes.year_sources`: no.** It only lets a printed day and month borrow a year. **`intakes.period_aliases`: no.** It is used by Rule B, which these rows never reach because the year check runs first. **The mapping's `calendar` block: yes.** A Sydney mapping version with `calendar.year = 2027`, `calendar.periods` {"Research Period 1…4" → the official start dates} and `calendar.scope` = research courses gives each session row its date at read time; the same approved calendar decision then satisfies Rule B. No code is needed. | `ondemand.ts` readIntakesV2 (a session takes its date only from `m.calendar.periods[period]`); `s1841` |
+| 5 | Other Sydney course-fields with the same failure? | **7 courses, all research degrees, all intakes 2027**, each with two undated research-period rows: the three above plus **008408M** Master of Laws (Research), **009061C** Master of Philosophy (Arts and Social Sciences), **050922K** Master of Arts (Research) and **061144A** Doctor of Musical Arts. Counted from all **957** intake attempts held TARGET_YEAR_UNPROVED in the 7 days to 19:25 (every provider, 20 pages read, no duplicates). Sydney has 22 of them, plus the 6 NO_ROW_OFFERED keys. I checked one trace for each of the four and got the same value shape, period "Research Period 2", date null. | Admission diagnostics, field intakes, reason TARGET_YEAR_UNPROVED |
+| 6 | Exact safe intervention | See below. | — |
+
+### Exact intervention (configuration only, Rule 0; nothing done)
+
+| Step | What | Missing authority | Owner |
+|---|---|---|---|
+| 1 | Find a **stored** copy of Sydney's own 2027 research-period dates page. If none is stored, one capture from sydney.edu.au. | Capture (not granted by -26) | UniFinder, under capture authority |
+| 2 | Record the 2027 research-period start dates from that page as an **approved Sydney calendar decision**, scoped to research courses. Programme Control's 05:22 file shows Sydney `calendar_checks 0`. | Calendar approval | Platform Admin |
+| 3 | Save and qualify a Sydney mapping version with the dated `calendar` block (year, periods, scope). The current proofs show `calendar_scope: null`. | Mapping save (not granted by -26) | UniFinder |
+| 4 | Read the 7 courses' **stored** pages again under the new mapping (no new capture). New keys follow; the six closed keys are not re-opened (Engine-NoDecisionRequeue covers future keys only). | Re-read (not granted) | UniFinder / S1-Build |
+| 5 | The writer then checks each date against the approved calendar (Rule B). It admits only exact matches; any period the calendar does not date stays held. | none further | engine |
+
+**At most 14 dated intakes** (7 courses × 2 periods), and only if Sydney's own calendar prints those dates. If it does not, the rows stay held. That is correct: a gap is better than a wrong value.
+
+### Corrections and notes for other lanes
+
+- **S1-Build 19:00 §6 says "year source for the three universities".** It is one university (PC-V73-26 already corrected this). Also, a *year source* cannot fix these rows; the input they need is a **dated calendar**.
+- **Diagnostics wording (S1-Build, display only):** for a session row with no date, "Retry when: year source configured or a page that states the year" points to the wrong fix. The useful retry condition is "dated calendar for the period". This is not a code request from this lane.
+- **Comparator for Engine-NoDecisionRequeue:** 008408M and 009061C were queued at 15:30 like the six, and the writer decided them in run 1202 (row 1, TARGET_YEAR_UNPROVED, own disposition). The six in run 1201 got no decision. The underlying data is the same.
+
+### Limits of this evidence
+
+- **Stored page text not opened.** The trace gives no evidence ID. The Evidence search on the page address timed out on the database (ref V9YC24), and I stopped rather than load it further. I did not press "Read from the stored page". So whether a page prints a date somewhere the reader does not match is **unknown**. The reader's quotes contain none.
+- The count of 7 covers only keys attempted in the last 7 days. Sydney research courses not read in that window are not counted.
+- Course titles are from the course list; the period names are from the trace panels.
+
+### Disclosures
+
+- **Someone else's search replaced:** the course-list search held "099434M" (not mine) when I arrived; my searches replaced it, and I left the box empty.
+- **Viewport:** I widened the Admin tab's viewport between 19:13 and 19:33 to read the trace text, then reset it. The saved column layout was not changed.
+
+### Decision request (Decision format)
+
+- **System and owner:** StudySearch production configuration, The University of Sydney (00026A), intakes 2027. Owner: Platform Admin.
+- **Purpose and effect:** up to 14 dated research-period intakes across 7 research degrees, through configuration only.
+- **Decision and recommendation:** authorise steps 1 to 4 above for Sydney by name (stored-or-one-capture of the research-period dates page, calendar approval, one mapping save and qualification, re-read of 7 stored pages). **Recommend yes**, once step 1 shows Sydney prints the dates.
+- **Evidence and next action:** this entry and its file. On approval, this lane claims steps 1, 3 and 4 and stops for the calendar approval at step 2.
+
+### Claims
+
+Sydney · intakes 2027: **released** (investigation done; held). UWA · academic entry · Kenya: still open, held. No timer.
