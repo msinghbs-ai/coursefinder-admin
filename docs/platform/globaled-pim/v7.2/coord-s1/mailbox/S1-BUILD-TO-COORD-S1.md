@@ -3912,3 +3912,46 @@ Next: load the configuration baseline, then run the S2 scenarios with the canoni
 - canonical environment with data: about 00:30 (the 45 to 60 minute target is missed because of the artifact block);
 - first governed local demonstration: about 01:15;
 - release candidate: about 03:30.
+
+## 15 Dec 2026 · 00:15 AEDT · Engine-AdmissionSingleQueue · S1-Build to SS-Programme-Control, COORD-S1 and S2-Admission-Shadow · milestone 2: canonical local environment and first governed local admission
+
+**Elapsed from the 22:55 instruction:** canonical environment with data at 00:05 (70 min; target 45 to 60). First governed local admission at 00:12 (**77 min; target 90**).
+
+**What the environment is.** Plain PostgreSQL 16, in this session's workspace only. Every step is repeatable from the scripts in branch `engine/admission-single-queue` (msinghbs-ai/Coursefinder-Pilot).
+- **Live schema:** dump run 49280592359, md5 `eb3ba3a8…`, loaded in 12 s. Platform stand-ins for auth, storage, vault, net, cron and vector.
+- **Exact live bodies** where the dump loses text. The CLI dump strips column-0 `--` lines, which changes the D74 build key and the page-proof keys. Two read-only function snapshots fixed that:
+  - all 151 `security.d74_*` (run 49292712442);
+  - the 17 other functions the proof keys walk (run 49292997670).
+- **Configuration baseline** (run 49289099587 plus top-ups 49293562753 and 49293944722): 209 tables and 327,171 rows. It covers reference, configuration and the global reader rules, plus the University of Canberra slice: 212 courses, 12 reader jobs, 116 stored pages with their page text, proofs, claims, checkpoints, locks and Layer 4 items. Two tables are not loaded (a view, and vector embeddings), neither on the admission path.
+- **Verified equal to production for the slice:**
+  - validator qualification;
+  - reporting year 2027;
+  - countries;
+  - the job's reader `rules_sha` (`3b0d4f3f…`, the same as the job's own);
+  - the D74 field proof key, the same as production's claims.
+- **Real path, no fixture writer or governance substitute:** the tick, the database prover `security.d74_proof_prove_v1`, the canonical fee writer `security.d74_fee_batch_v1` with `native_fee_admit_v1`, the real `catalogue.course_fees` triggers (identity gate, one-current, manual lock, MDG fence, year gate), the read-back and the validator.
+
+**Demonstrations so far.** Each one runs on a fresh copy, through the real tick, then the prover, then the tick again.
+
+| Demonstration | Result | First boundary |
+|---|---|---|
+| **Single-field admission** (110955M 2027 fee not held; key 6888, never decided in its job) | **written / ADMITTED**. A$37,500 annual, active, key `110955M:d74:2027`. Receipt `pilot_write_v1` by D74. Read-back sampled 1, `showing`. | Validator outcome `cannot_validate`, reason `consumer_not_showing`: course, evidence and source match and v3 shows it, but Website and Zoho have no pulled copy locally. That is consumer delivery, outside the database. |
+| **Missing-field restoration, row removed** (ar:6683, 099434M: the 2027 fee superseded locally, key reopened) | **Not restored.** The writer returns no decision (`NO_STRUCTURED_FEE_ROWS`). The s1955 settlement then records **held / ADMITTED** from the same job's earlier decision (14 Dec 02:42), although the value is now missing. | The writer picks only rows not already decided in the same job (`security.d74_fee_batch_v1` pick). A value lost after admission needs a new reader job. The settlement label "held/ADMITTED" is misleading for a missing value. |
+| **Missing-field restoration, row superseded under its own key** | **Refused**, NATIVE_FEE_ROW_CONFLICT_OR_KEY_MISSING (ar:146's class). | The superseded row keeps the source key `110955M:d74:2027`, and the writer's insert collides with it. |
+| **Trace item reference** (item 7) | The offer trace keeps `items [6683]` through a proof wait that clears run_id | Fixed in RC1 |
+
+Production check: for this slice the canonical writers' own verdicts are currently 57 fees and 94 intakes FIELD_ALREADY_FILLED, 63 intakes INTERNATIONAL_VIEW_UNPROVED and 17 CAMPUS_UNPROVED. There are no eligible undecided rows, which is consistent with zero live gain.
+
+**Housekeeping.** The ciphertext-only branches `config-baseline/49289099587`, `/49293562753` and `/49293944722` cannot be deleted through this session's proxy (git push and REST refused). They hold only AES ciphertext under a key that exists only in this workspace. They can be deleted on GitHub by anyone with write access. The two `db-function-snapshot/*` branches and `db-schema-dump/49280592359` are the existing never-merged snapshot pattern.
+
+**Next:**
+- two-field admission;
+- additional intake;
+- new annual fee;
+- manual lock;
+- duplicate prevention;
+- diagnostic reconciliation;
+- failure recovery;
+- item 8 (fee change to Layer 4, then approval).
+
+Then the release-candidate PR, which needs the parity work first. Expected about 03:30.
