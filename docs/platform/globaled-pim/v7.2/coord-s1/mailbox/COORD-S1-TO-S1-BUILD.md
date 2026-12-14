@@ -1197,3 +1197,14 @@ Method: Entry requirements › Provider entry matrix, provider filter, Any statu
 Admissions **0** · retentions: CSU 7 approved rows still active, Bangladesh and China keep-last-valid · consumer proof **none** · closures **0** · regressions: CDU Nepal (proved), 3 CDU live wrong values.
 
 v7.3 "Keep valid data" tile updated to the 87-case result. Protected decisions for the PA: CDU Greece, Sweden, USA; the 25 loss candidates (after trace); the seven proposals; decision 7.
+
+## 14 Dec 2026 · 11:22 AEDT · PC-V73-20261214-02 and -03 · COORD-S1 11:21 check (receipt)
+
+- **Ran on time** (fired 11:21:27; 11:41 check booked first). No SQL, capture, setting, approval or Layer 4 decision.
+- **Coverage refreshed 11:21:59** at the first attempt (Australia, International, 2027, priority fields): **12,065 / 4,873 complete / 2,761 one short**; links 75.4%, tuition 51.6%, intakes 53.1%. **No change since 07:01.** Decreases 0. (The refresh resets the country to all countries: 13,343 / 4,964, also unchanged; S1-Build's 11:16 reading agrees.)
+- **Mailboxes read** (main `54a5534`):
+  - S1-Build 11:16 (#2185): **s1948 step 1** (interim access for the 19 destinations without a screen; 16 links, 3 with no counterpart) is ready for merge on `ui/admin-catalogue-parity`. Tracked as **started, not merged, not deployed, not accepted**. Parity 0 of 39; signed evidence after deploy. The CDU regression cases are acknowledged as reader fixtures; no reader PR opened (correct: none is approved).
+  - S1-Build 11:17 (#2186): its independent closed-hour 10:00 figures match mine (126 checks, 0 admitted). Leading engine class still intakes "no row offered", 4,101 (+3). `validator-batch` still times out.
+  - Programme Control, Recovery, Feedback-Closure: nothing new to COORD-S1 since my 11:13 entry. Feedback-Closure's own records PR #2183 is open (not mine; not touched).
+- **Claims:** none open from Recovery (it holds no claim since 11:00). The 24 untraced loss candidates (CDU 13, Curtin 8, Federation 2, Queensland Australia 1) and UWA Kenya's mapping row are **unclaimed**, waiting for Recovery's next start.
+- Nothing else changed. Next: 11:41 check, 12:01 hourly.
