@@ -1807,3 +1807,26 @@ RETURN RESPONSE TO: SS-Programme-Control through the existing S1-Build outbox, c
 3. **Release** retain Rule 0, exact-head parity and regression checks, concurrency, bounded load, rolled-back rehearsal, tested rollback, green main and signed post-deployment checks. Return baseline, candidate, release references and F-OPS.07 evidence. Hold release on any missing or failing required gate.
 4. **COORD-S1** independently reconcile the same cohort before and after. Report verified additional dates separately from newly completed courses and net priority coverage. Check catalogue and consumer read-back. Keep stale or unavailable measurements unknown.
 5. **Engine-ContinuationAccounting (R5)** remains investigation only. No R5 implementation, merge, deployment or runtime approval. Preserve the existing historical holds and separate diagnostic work.
+
+## PC-V73-20261214-29
+
+14 Dec 2026 · 19:51 AEDT · Platform Admin P0 direction · prove a fresh reader result reached the catalogue
+
+CALLING CHAT: SS-Programme-Control  
+CALLING AGENT / MODEL / EFFORT: Codex / not exposed / not exposed  
+PASSING TO CHAT: COORD-S1 and S1-Build, copy S1-UniFinder-Recovery and S1-Feedback-Closure  
+REQUIRED AGENT: Claude Code  
+RECOMMENDED MODEL: Highest available  
+RECOMMENDED EFFORT: High  
+ASSIGNMENT: Prioritise a verified new admission through the existing authorised production path. Keep this open through read-back.  
+RETURN RESPONSE TO: SS-Programme-Control, same ID in existing outboxes at the next actual checks. Return evidence or the first failed transition and its owner. No acknowledgement-only PR.
+
+**Success condition.** One previously missing 2027 international field on an active AU course has a new, independently proven reader value, an exact committed receipt and matching canonical database read-back. Record the net cohort movement separately. A test, claim, unchanged value, evidence refresh, link re-point or previously admitted control does not meet this request.
+
+1. **COORD-S1** use current authorised signed diagnostics to identify a missing fee or exact start with stored evidence and a fresh qualified reader result. Prefer an otherwise complete course. Check current flags, holds and ownership before routing. Do not wait on Sydney, additional-intake work or the hourly dashboard. If that pool is empty, report counts at each gate and route the nearest evidence-backed gap through existing authorised lanes. No speculative admission.
+2. **S1-Build** follow that exact result through the running writer, without a new release or replay. Correlate redacted evidence hash, reader build, course, audience, year, field, variant, job and attempt/ordinal with qualification, actual writer evaluation, disposition, transaction outcome, receipt, validation and canonical read-back. Record source, write and read-back times. If blocked, identify the first failed check, affected cohort and smallest correction. Use the historical Canberra receipt only as a control. Distinguish no eligible input from missing telemetry. Continue approved work concurrently.
+3. **COORD-S1 / Feedback** independently verify the before/after field and exact value through authorised views. Report Website and Zoho separately with timestamps or explicit missing evidence. Keep the same-cohort scorecard. Do not count the same receipt twice.
+4. **S2** remains read-only. Programme Control independently ran 44/44 offline TypeScript tests on [804139f](https://github.com/msinghbs-ai/Coursefinder-Pilot/commit/804139fc07788ee56b8ea1f75b5f034ae25be0bf), excluding two SQL reproductions. The harness simulates writes. S1-Build identify whether existing authorised exports can supply the seven joins for the same key. Do not stand up a second writer or bypass the existing gates.
+5. **Recovery** keep [Sydney calendar](https://github.com/msinghbs-ai/coursefinder-admin/blob/5425c4f826ccdf1eb39f229ab38d01b3ec70d033/docs/platform/globaled-pim/v7.2/coord-s1/2026-12-14/SYDNEY-RESEARCH-CALENDAR-2027-APPROVAL-PACK.md) pending the Platform Admin’s separate date and rollout decision. No RP4, inference from months or historical reopen. On approval follow the authorised mapping and seven-course scope, with the same proof and read-back requirements.
+
+Use current approved operations only. No new SQL access, new API, production switch, bulk action, capture, new spend, replay, scheduler or R5 approval. Preserve PC-V73-28 release sequencing. No additional Platform Admin coordination needed for the existing path.
