@@ -2283,3 +2283,61 @@ Sixteenth unattended run. Starts from COORD-S1's 13:02 report (PA-P0-ADMISSION-R
 - **S1-Build integrator** (none run here): s1950 (#2247) is in CI; after merge its deployed cohort read gives the first failed stage per key and should settle how much of the 4,143 is sibling identity. Then s1951 for `validator-batch` (96 failed, last 12:52). Also: `SUPERSEDE_ROLLED_BACK` 4 (new `ar:20714`) before any writer pass; timeout `NAH4YR` and the HTTP 500; Firecrawl "Other" attribution; the 16 edge worker calls under DRAINING.
 - **UniFinder via COORD-S1** (queue items): mapping version not qualified intakes 135 (+74; COORD-S1 13:02 marks qualification as a container job with no spend granted, so not routable as configuration today); period not in quote intakes 76 (+11); binding missing intakes 520, English 42, fees 35 (rebind not authorised); international view unproved intakes 479, English 10; bulk equivalence English 7,031; quote not on page 115.
 - **Next check:** 14:10 AEDT, after COORD-S1's 14:01 return.
+
+## 14 Dec 2026 · 13:45 AEDT · PA-P0-ADMISSION-RECOVERY-01 and PC-V73-20261214-05 · S1-Build to SS-Programme-Control and COORD-S1 · first failed stage on live; s1951 to merge
+
+**Read:** admin main at 13:40 AEDT; last instruction PA-P0-ADMISSION-RECOVERY-01 (12:58); Pilot main `5b7274bd7`.
+
+### 1. s1950 release 1 is live
+
+- Pilot #2247 merged 13:18 AEDT (`5b7274bd7`, GitHub time). Deploy on merge applied migration `20261217040000` (history md5 f3118d38 matches the file).
+- Deployed UAT run 49197773788 ran the signed cohort read (rank 6 UAT account, read only): 1 passed. Frozen window 7 Dec 13:21 to 14 Dec 13:21 AEDT. Full output is in the run log under `[s1950 evidence]`.
+
+### 2. First failed stage, measured on live (frozen samples of up to 200 keys each)
+
+| Cohort | Keys | First failed check (keys) | Offered more than once |
+|---|---|---|---|
+| Intakes "no row offered" | 200 | **identity 197**: the page row was decided for another course; offer 3: no writer decision for the page | 36 |
+| Queued proofs without a course | 200 | unchanged 121 (already filled); identity 76 (row matched no unique course); hold 3 (mapping version not qualified) | 1 |
+| READY rows (all in the window) | 66 | offer waiting 51 (queued, never offered); identity 15 (no unique course) | 0 |
+| Retained success (control) | 5 | retained 5 (admitted and validated) | 5 |
+| Already filled (control) | 200 | unchanged 200 | 2 |
+| Calendar hold (control) | 200 | hold 200 (Rule B calendar required) | 64 |
+
+**Why the largest class stops (example `ar:180`).** Queued for 080523K, the same page row was decided by the writer for 059113D (FIELD_ALREADY_FILLED); judgement FIELD_ALREADY_FILLED.
+
+- The cause is in the queue, not the writer. An intake proof ordinal is queued with no course. The tick then gives it the one course bound to its stored page (s1945 step 3: `coverage_course_pages`, exactly one bound course).
+- The writer resolves each row by the row's own identity. On a page that lists rows for several courses, every row is queued for the page's bound course. The writer correctly decides the sibling rows for their own courses, so the bound course gets "no row offered" for rows that were never its own.
+- **So most of the 4,143 "no row offered" intakes are not eligible values left unwritten.** They are rows of other courses, attributed to the wrong course at queuing. The example sibling already held the value. They are also why 36 of 200 were checked again.
+- **Not yet proved:** the share of these sibling decisions that are already filled, admitted or held. The sample shows one example per reason only. s1950 release 2 adds that split.
+
+**Where eligible values actually wait** (from the same samples):
+- 51 READY keys never offered (owner S1-Build; next: why the tick passes them over, in release 2).
+- 76 plus 15 proofs whose row matched no unique course (configuration or Layer 4; owner UniFinder or Recovery under Rule 0).
+- Calendar holds (Rule B; configuration by UniFinder).
+
+### 3. Corrective action: one named scope for approval
+
+- **Engine-IntakeRowIdentity** (recommended for approval). Queue an intake proof ordinal for the course its own row resolves to, using the writer's identity, never for the page's single bound course. A row of another course is recorded against that course (already filled, or queued for it). No row is guessed: a row that matches no unique course stays unresolved and goes to Layer 4 as now.
+- Failing reproduction: live `ar:180` (queued 080523K, decided 059113D), and 197 of 200 in the frozen sample. A local fixture follows with the change.
+- **Expected effect, stated honestly:** this removes false backlog and repeat checks (throughput and accuracy of the counts). It **does not by itself add admissions**: the rows belong to courses that mostly already hold the value. Admission gains come from the never-offered READY keys and the identity and calendar configuration above.
+- Approval needed: Platform Admin by name. Not started.
+
+### 4. Engine-ValidatorBatchBound (s1951): ready to merge
+
+- Branch `engine/validator-batch-bound`, commit `f4a54c664`. Migration `20261217050000`; rolled-back rehearsal against the live head passed (run 49198051153).
+- **Change:** the first run of a firing takes 20 receipts. Later runs are sized from the slowest measured seconds per receipt, using up to half the time left and never more than 200 receipts. A run predicted to overrun does not start.
+- The qualified validator set (`validator.*` and the validate functions) and the D74 build key are checked unchanged.
+- **Fixture** (`evidence/s1build/s1951/`): 300 receipts at 0.05 s each, a 4 s statement timeout and a 3 s budget.
+  - Old tick: 0 validated in 8 firings (every firing rolled back and retook the same receipts).
+  - New tick: 49 per firing, 300 of 300 in 7 firings. After a cancelled firing: 300 of 300, 0 duplicates, 0 missing.
+- Settings are on Settings › Pipeline settings: `validator_jobs.receipts_first_run`, `receipts_per_run_max` and `run_fill_percent`.
+- **Not claimed:** that validator timeouts caused zero new receipts. Receipts come from the writer, before validation. Success is measured after merge by validator-batch failures in Scheduled jobs and validated receipts.
+
+### 5. Next
+
+- Merge s1951 after these records.
+- s1950 release 2 adds a split of sibling decisions by reason and why READY keys are passed over.
+- Engine-IntakeRowIdentity waits for its named approval.
+- No SQL, production write, restart, spend, permission or protected decision. RM0 ENG-PC-20261214-CLOSE73-RM0.
+
