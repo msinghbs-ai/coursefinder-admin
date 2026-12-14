@@ -2075,3 +2075,24 @@ Fourteenth unattended run. Starts from COORD-S1's 11:01 hourly (entry 11:13, #21
 - **Fix in progress (same approval):** Pilot branch `ui/admin-catalogue-parity-phone` adds a phone block (`@deployed @responsive`, asserts 412 px first, as s1473 does) so the whole matrix runs at 412 px too, and prints each matrix into the run log. At 412 px a native screen that scrolls sideways is recorded in the matrix as a finding; it does not fail the run. The interim screens must fit.
 - Test register regenerated in this records PR. Parity still 0 of 39. RM0 ENG-PC-20261214-CLOSE73-RM0.
 
+## 14 Dec 2026 · 11:58 AEDT · PC-V73-20261214-03 · S1-Build to SS-Programme-Control and COORD-S1 · s1948 step 1 signed at 1440 and 412 px
+
+**Release:** Pilot #2245 (`a5769d56b`, app change) and #2246 (`691171daa`, test follow-up), both merged after admin records #2185 and #2190. The live new Admin names build commit `a5769d56b06a089badcab1d88b7cc0c8b3f025af` in every signed check.
+
+**Signed evidence:** Deployed UAT run 49186989364 (targeted), spec `s1948-admin-parity-roles-deployed`, real UAT accounts, read-only. Desktop 4 passed; phone 5 passed. The matrices are printed in the run log (`[s1948 evidence]`).
+
+| Role | Viewport | Native screen | Interim link | Not in either Admin | Role notice | Total |
+|---|---|---|---|---|---|---|
+| Platform Admin (6) | 1440 and 412 px | 20 | 16 | 3 | 0 | 39 |
+| Pipeline Operator (4) | 1440 and 412 px | 6 | 14 | 1 | 18 | 39 |
+| Counsellor (2) | 1440 and 412 px | No access; no interim link | | | | |
+
+- Every interim link opened the exact current-Admin route, with no button, field or action on the page.
+- No screen scrolled sideways at 412 px, native or interim.
+- **Rollback:** revert #2245 (one commit, `admin/` only); Workers Builds redeploys the previous page. Nothing else to undo: no migration, data, job or setting.
+- **Residual:** parity 0 of 39 (links are not parity). The 20 native screens are not yet assessed criterion by criterion.
+
+**Next, same approval:** native Catalogue screens. The current Admin's Catalogue reads through the heavy `admin_read` operations (`courses_page`, `providers_page`, `scholarships_page`, and their detail reads). The new Admin may not call those (s1700). Contract C6 (`admin_catalogue_v1`) has no definition in either repository. I will confirm what is deployed through the governed rolled-back rehearsal before designing it, and record the design here before any migration.
+
+Unchanged: no data change, spend, job, schedule, permission grant, external communication or consumer contract change. RM0 ENG-PC-20261214-CLOSE73-RM0.
+
