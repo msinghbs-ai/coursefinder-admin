@@ -1,6 +1,6 @@
 # New Admin parity matrix (UI-AdminCatalogueOperationsParity, s1948)
 
-**Status** · 14 Dec 2026, step 1 of the approved work (Platform Admin approval by name, PC-V73-20261214-03). Owner: S1-Build. Verifier: COORD-S1.
+**Status** · 14 Dec 2026 17:45 AEDT, step 2 (Courses, Providers and Scholarships native on C6) recorded before merge; step 1 (Platform Admin approval by name, PC-V73-20261214-03). Owner: S1-Build. Verifier: COORD-S1.
 **Source** · Pilot branch `ui/admin-catalogue-parity`. The rows below are generated from the new Admin's screen register (`admin/src/lib/screens.js`), the Shell's built-screen list and the counterpart routes in `admin/src/lib/pilotAdmin.js`. Spec `s1948` checks every counterpart route against the current Admin's generated UI map.
 
 ## How to read it
@@ -20,10 +20,10 @@
 | # | Section | Destination | New Admin route | Role | Now | Current Admin counterpart (its role) | Parity |
 |---|---|---|---|---|---|---|---|
 | 1 | Home | Home | `/` | Curator | Native screen | `#dashboard` (Viewer) | Not yet assessed |
-| 2 | Catalogue | Courses | `/courses` | Curator | Interim link | `#courses` (Viewer) | Not parity |
-| 3 | Catalogue | Providers | `/providers` | Curator | Interim link | `#providers` (Viewer) | Not parity |
+| 2 | Catalogue | Courses | `/courses` | Curator | Native, partial (C6: search, paging, detail; filters and edits in the current Admin) | `#courses` (Viewer) | Not yet assessed |
+| 3 | Catalogue | Providers | `/providers` | Curator | Native, partial (C6: search, paging, detail; filters and edits in the current Admin) | `#providers` (Viewer) | Not yet assessed |
 | 4 | Catalogue | Provider contacts | `/provider-contacts` | Curator | Interim link | `#provider-contacts` (Viewer) | Not parity |
-| 5 | Catalogue | Scholarships | `/scholarships` | Curator | Interim link | `#scholarships` (Viewer) | Not parity |
+| 5 | Catalogue | Scholarships | `/scholarships` | Curator | Native, partial (C6: search, paging, detail; filters and edits in the current Admin) | `#scholarships` (Viewer) | Not yet assessed |
 | 6 | Catalogue | Entry requirements | `/entry-requirements` | Curator | Interim link | `#entry-requirements` (Viewer) | Not parity |
 | 7 | Catalogue | Rankings & statistics | `/rankings` | Curator | Interim link | `#statistics-rankings` (Viewer) | Not parity |
 | 8 | Catalogue | Destination data | `/destination-data` | Curator | Interim link | `#destination-data` (Curator) | Not parity |
@@ -64,7 +64,8 @@
 | Now | Count |
 |---|---|
 | Native screen | 20 |
-| Interim link | 16 |
+| Native, partial on C6 (step 2) | 3 |
+| Interim link | 13 |
 | Not available in either Admin (Routes & builds, Countries, Owners & approvals) | 3 |
 | Counted as parity | 0 |
 
