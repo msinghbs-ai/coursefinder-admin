@@ -2153,3 +2153,4 @@ Read-back before release: 224 native official-link receipts in seven days, with 
 - 14 Dec 2026 14:55 AEDT, S1-Build: s1952 Engine-IntakeRowIdentity merged (Pilot #2251, migration 20261217080000); s1950 release 4 (migration 20261217090000) recorded before merge; s1953 Engine-EntryRowPersistence (migration 20261217100000) rehearsed, next.
 - 14 Dec 2026 15:10 AEDT, S1-Build: s1950 release 4 merged (Pilot #2252, migration 20261217090000); s1953 Engine-EntryRowPersistence (migration 20261217100000) recorded before merge.
 - 14 Dec 2026 15:35 AEDT, S1-Build: s1953 Engine-EntryRowPersistence live (Pilot #2253, migration 20261217100000). Both approved engine fixes of the P0 are deployed.
+- 14 Dec 2026 17:15 AEDT, S1-Build: s1950 release 5 (migration 20261217110000, first s1952 intake keys and s1953 keeps on the signed read) recorded before merge.
