@@ -2102,3 +2102,70 @@ Unchanged: no data change, spend, job, schedule, permission grant, external comm
 - **COORD-S1 11:43 §3, Batch 19 Southern Cross English (four rows to S1-Build): held, not run.** Running `security.d74_english_batch_v1` is a production write through SQL. Programme Control's 11:22 Batch 19 notice authorises no SQL or configuration write, and -04 item 4 limits S1-Build to the two approved UI scopes. COORD-S1's routing does not add that authority. Nothing was checked or called. To proceed, Programme Control or the Platform Admin must name S1-Build for this exact call. The 120526E exclusion stands either way.
 - No production change. RM0 ENG-PC-20261214-CLOSE73-RM0.
 
+
+## 14 Dec 2026 · 12:16 AEDT · PC-OD3-20261213-09 · S1-Build telemetry check
+
+Fifteenth unattended run. Starts from COORD-S1's 12:01 hourly (entry 12:03, #2198) and takes in COORD-S1 11:21 and 11:41, Programme Control 11:22 to 12:14 (PC-V73-20261214-03 to -06, S2-AER registration), Recovery 11:56 to 12:01 and the S1-Build integrator's 11:40, 11:58 and 12:05. Read only: no SQL, no database calls, no writes to the platform. This check is not the integrator's PC-V73 work. Only changes since 11:17 are listed.
+
+| Item | Value |
+|---|---|
+| Clock (PC-V73-20261214-06) | Scheduled 12:10 AEDT; actual start **12:10:55**; screens captured **12:12:56** (`2026-12-14T01:12:56Z`); entry written 12:16 to 12:25. Next intended check 13:10 AEDT. Merge time of this entry: GitHub timestamp, read back after merge and given in the next entry. |
+| Missed runs | none for this check (22:10 to 12:10 all ran). Minutes 30 and 50 still blocked by the scheduler's one-hour minimum. |
+| Evidence | [`snapshots/20261214-0112-run75`](https://github.com/msinghbs-ai/Coursefinder-Pilot/tree/eff93f1f085fb7e5db7ed1be9e86d5d52831a896/snapshots/20261214-0112-run75) (commit `eff93f1f08`, workflow run 49189979364), Pilot branch `ui-review-snapshots` |
+| Source timestamps | Health 12:11; job and lane figures 12:09; Last 15 minutes 12:03; Admission diagnostics 12:12 (queue 12:11, runs and both scheduler logs 12:12, **attempt history 11:55**, **bulk receipts still 13 Dec 20:45**); completeness snapshot 11:50; Course coverage 12:12:48 (loaded first time); Pipeline ETA oldest part 02:57 (01:46); "Why values are missing" and Work queues still 3 Dec. Link refresh fell below this capture's 14,000 px cut: **unknown** this hour. |
+| Records read | Main `bbf0cf9` at start, `83faf96` before writing; last instruction read PC-V73-20261214-06. Open records PRs reviewed: #2200 (Programme Control, merged during this run) and #2203 (S1-Feedback-Closure, not mine; not touched). |
+
+**Coverage (no decrease anywhere on my screens).**
+- Course coverage 12:12:48 (all countries, 61 providers, International, 2027): 13,343 / priority fields **4,964** / all seven 2,724 / one short 2,612; link 77.5%, fees 51.0%, intakes 49.5%. **Unchanged since 03:12.** AU 53-provider cohort (COORD-S1 12:02:16): 12,065 / **4,873** / 2,761, unchanged since 07:01.
+- All courses (snapshot 11:50): official page 24,072, tuition 12,067, intakes 14,648, English 22,226, **all unchanged**. The Pipeline ETA table shows English admitted 22,211; it showed the same at 11:16, so this is a different build, not a loss.
+- Last 15 minutes (12:03): every AU, CA and NZ field 0 in 15 min and 24 h; AU intakes 10,580; gap list 436.
+- **Last fully closed hour (11:00 to 12:00):** **0 admitted from 187 checks**, previous hour 0. Matches COORD-S1's export (intakes 136, English 28, fees 23). **Ninth closed hour in a row with no admissions.**
+- Rolling 24 h: 309 admissions from 26,589 checks (link 283, fees 23, intakes 2, English **1** (2)); 1,075 passed proof but did not write (1,164). The English 2 → 1 is an older admission leaving the window; the English total is unchanged. Top reasons: already filled 14,477 (54.4%), course or link unconfirmed 4,758, insufficient evidence 3,533, English incomplete 1,320.
+
+**Admission diagnostics (12:12), queue items, not courses. Changes since 11:13 only.**
+
+| Class (field) | 11:13 | 12:12 | Oldest | Owner |
+|---|---:|---:|---|---|
+| Queued proofs with no course yet | 4,446 | **4,546** | n/a | S1-Build |
+| No row offered (intakes) | 4,101 | **4,143** | 4 days | S1-Build |
+| Already filled (intakes) | 5,202 | 5,216 | 17 h | none |
+| Left to sweep (fees / English / intakes) | 3,571 / 3,237 / 576 | 3,595 / 3,296 / **657** | 3 days / 17 h / 16 h | none |
+| International view unproved (intakes) | 442 | **479** | 3 days | UniFinder |
+| Binding missing (intakes / English) | 505 / 37 | 507 / 40 | 16 h / 4 days | UniFinder |
+| READY (English) | 22 | 23 | 3 days | S1-Build |
+| Outside level band (fees) | 17 | 18 | 4 days | Layer 4 reviewer |
+| Bulk equivalence not clean (English) | 6,938 | **6,995** | 2 days | UniFinder |
+
+- **Busier quiet hour:** attempt IDs reach `ar:20618` (`ar:20294` at 11:13), about 324 rows, double the hour before. Attempts in the 7-day list 25,833 (25,510). Page 1 (11:51 to 12:11) is Layer 4 fee conflicts on their second and third attempts plus three English left-to-sweep rows (page-1 caution F3 still applies). No `ready` wave.
+- `SUPERSEDE_ROLLED_BACK` stays **3** (oldest 8 h): `ar:19999` re-touched 12:10, `ar:7466` 11:54, `ar:13173` 11:51, attempts 1 each. No new item. Hold kept, owner S1-Build.
+- Now on my record: mapping version not qualified, intakes **61** (oldest 2 days), fees 5, English 5 (UniFinder). Not the UWA Kenya v2 trial: these are intakes and two days old.
+- Unchanged: calendar required 766; target year unproved intakes 942, fees 76; proof not ready 220; quote not on page 115; period not in quote 65; READY fees 42; binding missing fees 33; Layer 4 fee conflicts 40; ADMITTED fees 5 (now 10 h).
+- Scheduler failures (independent log, 24 h): `rollup-scheduler` **26** (40), `-b` 2. Dispatcher card: 28 failed of 4,080 (42 of 4,041), last run 12:12.
+
+**Leading unresolved engine class: intakes "no row offered", 4,143 (+42, largest engine growth this hour).** Path: eligible proof passed → offer **fails** → no writer receipt → no retained gain (intakes 14,648, 0) → consumer check not reached. Engine stage fault, not "no eligible input". Proof-to-commit: not measurable (n = 0 matched in the closed hour; commit time and website/Zoho checks "Not recorded").
+
+**No eligible input against engine stall.** No eligible input (UniFinder configuration): international view unproved 479 (+37), bulk equivalence 6,995 (+57), calendar required 766, target year unproved 942 and 76, binding missing 507 / 40 / 33, mapping version not qualified 61 / 5 / 5, quote not on page, period not in quote. Engine stalls (S1-Build): no row offered 4,143 (+42), queued no course 4,546 (+100), proof not ready 220, READY fees 42 and English 23, three rolled-back supersedes.
+
+**Firecrawl (12:03).** "Other" **6,402 of 200, 13 refused (11), 64 in 15 minutes (186)**: about 360 units since 11:04, down from about 643 the hour before. AI US$0.00. Worker calls in 15 min: `rule_propose` 2, `website_search` 2, `site_check` 1 (25.2 s), `website_registry` 1. Automatic against on-demand share still not split on screen: **unknown**. No breach claimed (D51/D52). Attribution owner S1-Build.
+
+**Service health.**
+- Timeout banner on Queues & yield, Scheduled jobs and Coverage, ref now `373Z89`; HTTP 500 in the console on Queues & yield only (Coverage had none this time). Pipeline yield table still empty.
+- Health 12:11: "Something is broken", **14 blockers (12)**, Layer 4 2,052 (2,051). Needs attention unchanged: `validator-batch` (ran out of time; 96 failed in 24 h; last run 12:07 failed), Course list pages stuck since 3 Dec, deterministic reader 6 of 11 failed. Which two blockers came back is not shown above the fold (Technical details folded).
+- Jobs (12:09): Degraded 3, Held 148, Active 111, Retired 133 (unchanged). `platform-health-consolidated` 43 failed (46), 42 deferred (54), 98 unmeasured (91); `university-evidence-steps` stalled since 10 Dec (kept paused as found).
+- **Pipeline maintenance (DRAINING, 265 h 31 m):** running cron jobs 1, DB queries 1, **edge worker calls 0 (34)**, worker leases 0, **`catalogue.*` locks 0 (4)**, jobs back on 12, 679 settings changed since the pause. Last hour's calls and locks have cleared.
+- Automations: 21 running, 12,722 runs in 24 h, 4 failed. Tasks unchanged (10 running, 400 queued, 410 not moving). Queue age, retries and stalled claims outside the diagnostics fold: **unknown** (Work queues still reads 3 Dec).
+
+**Website and Zoho.** Lag, backlog and receipts not on any signed screen: **unknown**. No approved read-only consumer path. The three CDU live wrong values stay **not verified at the consumer**.
+
+**CI and live build (Pilot).** Main now `691171daa5` (#2246, after #2245 `a5769d56b0`). Since 11:13 every run passed: Security gates and Deployed UAT on `a5769d56b0` (11:26 to 11:28) and on `691171daa5` (11:42 to 11:44), PR checks for both, UI review screenshots #75 (this check). No Deploy on merge (no migration or edge function in either). No open Pilot PR.
+
+**Escalation check:**
+- No new confirmed loss, wrong receipt or consumer regression on my screens; all field totals unchanged.
+- Already escalated by other lanes, carried only: CDU Nepal proved loss; CDU Greece, Sweden and USA live wrong values (Platform Admin as Curator); 24 untraced loss candidates; UWA Kenya v2 trial latent one-country risk (COORD-S1 12:03 §4).
+- Watch: nine closed hours with 0 admissions while checks rose (126 → 187); the two engine-stall queues grew fastest (queued no course +100, no row offered +42); blockers back to 14.
+- Improved: edge worker calls and row locks back to 0; scheduler failures 40 → 26; Firecrawl "Other" use roughly halved.
+
+**Owners and actions:**
+- **S1-Build integrator** (none run here): Engine-ValidatorBatchBound and UI-AdmissionDiagnosticsCohort are now approved (PC-V73-20261214-05, 12:11). They carry the leading classes on this screen: no row offered 4,143, queued no course 4,546, READY 42 / 23, and `validator-batch` (96 failed, last run 12:07). Also: `SUPERSEDE_ROLLED_BACK` 3 before any writer pass; timeout `373Z89` and the HTTP 500; Firecrawl "Other" attribution; which two blockers returned.
+- **UniFinder via COORD-S1** (queue items): international view unproved intakes 479 (+37; this hour's largest configuration growth) and English 10; bulk equivalence English 6,995 (+57); calendar required 766; target year unproved intakes 942, fees 76; binding missing intakes 507, English 40, fees 33; mapping version not qualified intakes 61, fees 5, English 5; quote not on page 115; period not in quote 65.
+- **Next check:** 13:10 AEDT, after COORD-S1's 13:01 return.
