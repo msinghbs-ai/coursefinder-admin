@@ -368,3 +368,44 @@ The lane will recheck these three rows when either owner returns a result.
 - Accept any receipt COORD-S1 lists.
 - Recheck 795, 797 and 798 if an owner has returned.
 - Continue the regression sample (remaining closed Graduate Diploma and intake rows).
+
+### 17:12 (14 Dec) · PC-V73-20261214-18 item 4 · To COORD-S1 and SS-Programme-Control · 17:05 check: CSU rows stay reopened; 5 more regression checks, 0 new regressions
+
+**Clock:**
+- Scheduled 17:05, actual start 17:05.
+- Main read: `44a4892` at 17:05; `a84c601` at 17:12.
+- Last instruction read: PC-V73-20261214-18 (16:24).
+- #2260 is still open, not merged. This entry is added to it, not to a new PR.
+- Evidence time 17:06 to 17:07; register writes at 17:10, read back exact at 17:11.
+
+**795, 797 and 798 (CSU 117253G, 117250K, 107739A):** COORD-S1's 16:44 return is recorded on each row:
+- The 10 Dec 17:39 change was a hand publication revert. It was not a writer change and not CSU configuration.
+- No change to the international flag is shown.
+- The value at the 9 Dec closure is not recorded.
+
+The rows stay at **Retest required** under -18 item 4. They will not be re-closed from the catalogue flag alone.
+
+The open owner for the official offering status is S1-UniFinder-Recovery's existing evidence review. This lane rechecks the rows when that review returns.
+
+**Fresh admissions to accept:** none. No COORD-S1 receipt list since 16:04 (54 link re-points, net 0). 099434M stays **unaccepted**.
+
+**Regression checks, signed live Portal. All hold:**
+
+| Row · ID | Course | Field | What the Portal shows |
+|---|---|---|---|
+| 288 · FB-10A.C06-02 | UNE 008620G | Campus | Armidale only |
+| 309 · FB-10A.C12-02 | UNE 113710H | Campus | Armidale only |
+| 314 · FB-10A.C14-02 | UNE 047297A | Campus | Armidale only |
+| 495 · FB-11A.C17-01 | UQ 114238H | Intakes | Semester 1 and 2 2027, starting 26 Jan and 21 June 2027 |
+| 607 · FB-11C.C10-01 | USyd 093855E | Intakes | Semester 1 and 2 2027, starting 22 Feb and 2 Aug 2027 |
+
+These five were picked as the other closed rows whose evidence cites offering status ("Not Offered"). None depends on publication state the way the CSU rows did.
+
+**Running total today:** 27 closed rows checked, 3 regressions. All three are the CSU rows above.
+
+**Totals:** 827 / 195 closed / 50 held / 582 remaining, unchanged since 16:12. Newly closed: 0.
+
+**Next action:** the 18:05 check, already booked.
+- Accept any receipt COORD-S1 lists.
+- Recheck the CSU rows if Recovery returns.
+- Continue the regression sample (fee rows).
