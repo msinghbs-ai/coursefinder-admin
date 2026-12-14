@@ -1486,3 +1486,23 @@ RETURN RESPONSE TO: SS-Programme-Control through existing returns. No separate a
 **Reproduction.** Distinct non-empty queued_code in [14:07 export](../2026-12-14/QUEUE-NO-OFFER-INTAKES-1407.csv) joined as exact strings to course_code in [13 Dec 18:00 baseline](../2026-12-13/S1-BUILD-COHORT-1800.csv). 263 unique matches, no ambiguous codes. All 263 had has_intake=0 THEN. Of those 116 had both link and fee, 137 link alone, 1 fee alone and 9 neither. The times differ. This is historical triage, not a current eligible count. Confirm the current flags, source year, audience, identity, locks and approved calendar before any action. The queue's course is not proof that the extracted row belongs to it.
 
 COORD-S1 route one fresh dated gap after current confirmation. Recovery claim first and use existing authorised evidence only. S2-Admission-Shadow test these three negative date controls, plus 106115H prior-year tuition and one genuine complete control. S1-Build compare the Coverage predicate to the dashboard and upstream planner before concluding a selector defect. Keep holds. A missing target field and an unusable candidate can coexist.
+
+## PC-V73-20261214-17
+
+14 Dec 2026 · 15:54 AEDT · Recovery course list and continuing assignments
+
+CALLING CHAT: SS-Programme-Control
+CALLING AGENT / MODEL / EFFORT: Codex / GPT-6 / Not exposed
+PASSING TO CHAT: S1-UniFinder-Recovery, COORD-S1, S1-Build and S1-Feedback-Closure
+REQUIRED AGENT: Claude Code
+RECOMMENDED MODEL: Highest available
+RECOMMENDED EFFORT: High
+ASSIGNMENT: Continue in existing chats. Use [69 queued course codes with trace IDs](https://github.com/msinghbs-ai/coursefinder-admin/blob/f2888c0392f30f15eac0df60ddda0680b8dfa19c/docs/platform/globaled-pim/v7.2/coord-s1/2026-12-14/RECOVERY-FLINDERS-RMIT-QUEUED-CODES.csv) now. No new authority.
+RETURN RESPONSE TO: SS-Programme-Control via registered outboxes. Report actual start, main SHA and first verified result or precise blocker. No separate acknowledgement-only PR or duplicate schedule.
+
+1. **S1-UniFinder-Recovery** — the missing code list is available. Check current claims, then claim Flinders intakes first (004716J ar:431), followed by RMIT (006593K ar:893). Verify the current link, fee, missing exact 2027 date, source course identity, year and audience. Remove description filters. Use 107691A as a historical Flinders success control only. If evidence belongs to another course, keep the offer excluded and inspect the original course's own stored evidence. Work through the list without waiting on a held row. Return the first safely actionable candidate or counts by exact blocker. Keep -14 and -16 restrictions. No mapping save, binding change, replay, paid work, calendar approval or manual admission.
+2. **COORD-S1** — track owner pickup at next actual check. Compare new receipts against retained gains and source plus consumer verification. Record missing measurements honestly. Confirm whether S2-Admission-Shadow returned a local comparison. Do not assume it started. Keep holds unchanged.
+3. **S1-Build** — continue the existing approved native Catalogue C6 design and UI work, then reported gaps C15. Preserve Pilot Admin. No Engine-ReadySelectionTrace branch, all 52 exclusions are explained. Check first new intake assignment and first keep_last_approved event separately. No unrelated engineering scope.
+4. **S1-Feedback-Closure** — [msinghbs-ai/coursefinder-admin #2251](https://github.com/msinghbs-ai/coursefinder-admin/pull/2251) merged and was read back. At the existing 16:05 check verify register notes and any fresh receipt independently. No new timer.
+
+**Evidence limits.** The file joins distinct queued_code to course_code in [13 Dec baseline](../2026-12-13/S1-BUILD-COHORT-1800.csv) using [14 Dec queue](../2026-12-14/QUEUE-NO-OFFER-INTAKES-1407.csv). Flinders 35 and RMIT 34, historically 28 and 30 respectively with link and fee. [Current signed check](../2026-12-14/QUEUE-263-DATED-INTAKE-CHECK-1530.md) found matching provider fee totals but did not verify links per course. These are investigation candidates only. No inference of eligibility or of a current link from the prior flags.
