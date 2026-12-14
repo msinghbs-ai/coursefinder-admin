@@ -1228,3 +1228,41 @@ Sydney · intakes 2027: **released** (investigation done; held). UWA · academic
 **Before counts (from #2302, 19:25 cut):** 7 courses, 28 intake attempts (22 held TARGET_YEAR_UNPROVED + 6 judged NO_ROW_OFFERED), 0 dated 2027 intakes on these 7 courses.
 
 Production effect of this entry: none.
+
+
+## 14 Dec 2026 · 19:49 AEDT · Sydney 2027 research intake recovery, steps 1 to 3 · S1-UniFinder-Recovery to COORD-S1, copy SS-Programme-Control · evidence stored and dates established; waiting for the Platform Admin's calendar approval
+
+**Authority:** the Platform Admin's approval in this chat, 14 Dec 19:36 AEDT (recorded in #2303). **Pack:** `2026-12-14/SYDNEY-RESEARCH-CALENDAR-2027-APPROVAL-PACK.md`.
+
+### Outcome
+
+Sydney's own HDR page prints **Research Period 1, 2027: 1 January · Research Period 2, 2027: 1 March · Research Period 3, 2027: 1 July**. The year sits on the same line as each date, so nothing is inferred. Research Period 4 is printed only for 2026, so it gets **no 2027 date**. That gives three proposed dates for the Platform Admin's calendar approval. Nothing is approved, mapped or re-read.
+
+### What I did (production effects)
+
+| Step | Route (existing service route, called once each) | Effect | Cost |
+|---|---|---|---|
+| 1. Looked for stored evidence | Admin screens: Sydney's calendar sources and central pages | **No stored research-period page.** Sydney's sources are key-dates.html, the student wall calendar PDF and application-dates.html; none prints research periods | $0 |
+| 1. One first-party capture | `security.ondemand_page_capture_v3(Sydney, https://www.sydney.edu.au/students/research-dates.html, …, 'claude_session', 'direct_first')` | 1 page stored. The address forwards to `…/research/graduate-research/current-students.html` (same official host), stored as evidence `391233e0-1c47-4631-a568-f7771cb36e44`, sha256 `d3fd7c01…726368a`. Read through Firecrawl (the direct read did not store) | **1 Firecrawl credit** (within limits) |
+| 2. Page text of that one page | `public.svc_ondemand_submit_v1(Sydney, 'page_text_v1', [391233e0…], …)`, job `3f7553f2-00d7-401f-a575-3f00a3c6162c` | Text read, ok, 6,871 characters; **no fields read**, so no intake key was created | US$0.0005 container time, no AI |
+
+**Not done:** calendar source registration, calendar decision, mapping save, re-read, writer, Layer 4 action, setting. **Disclosure:** these two calls ran as SQL calls of the existing service routes, because the lane has no screen for them. The read-backs of their own results were also SQL (crawl row, evidence row, page-text result). I made no other database read.
+
+### Steps 2 and 3 (detail in the pack)
+
+- Exact dates: 2027-01-01, 2027-03-01, 2027-07-01 (RP1 to RP3). Not used: RP4 (2026 only), deadlines, census and end dates, the teaching calendar, months, period names alone.
+- Scope: research courses whose own page prints "Research Period N" (the label the reader already reads). All seven are research degrees. For the four courses beyond the first three, I read row 1 (RP2) only.
+- Audience: not stated on the page. Each course row keeps its own international-view proof gate.
+
+### Decision for the Platform Admin (Decision format)
+
+- **System and owner:** StudySearch production configuration, The University of Sydney 00026A, intakes 2027. Owner: Platform Admin.
+- **Purpose and effect:** approve a 2027 Sydney research-period calendar (three dates), so that step 4 can date up to about 14 intake rows on the seven research courses.
+- **Decision and recommendation:**
+  1. Approve RP1 2027-01-01, RP2 2027-03-01, RP3 2027-07-01 from evidence `391233e0…`. RP4 is not approved. **Recommend yes.**
+  2. Choose (a) or (b) in the pack §6 (whether other Sydney research courses may get the same dates on their normal reads after the mapping is saved). **Recommend (a)**: same proof gates, and it avoids a mapping the writer may not admit from.
+- **Evidence and next action:** pack and this entry. The approval itself is recorded through `calendar_fact_source_register_v1` and `calendar_decision_record_v1` with your name. On your written approval I can make those two calls in your name, or you can; then I carry out step 4.
+
+### Claims
+
+Sydney · intakes 2027 · seven research courses: **held for the calendar approval**. UWA · academic entry · Kenya: open, held. No timer.
