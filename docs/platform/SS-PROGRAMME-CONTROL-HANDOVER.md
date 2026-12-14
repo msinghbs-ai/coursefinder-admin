@@ -26,22 +26,22 @@ Standing Platform Admin mandate PC-V73-20261214-06. Read the current mailbox REA
 ## Current checkpoint
 
 <!-- PC-CHECKPOINT:START -->
-**Last material update** · 14 Dec 2026, 17:08 AEDT · [PC-V73-20261214-19](https://github.com/msinghbs-ai/coursefinder-admin/blob/d0a2bcc0d736e0e546d2559be5837e7940b8fc29/docs/platform/globaled-pim/v7.2/coord-s1/mailbox/SS-PROGRAMME-CONTROL-TO-S1.md#pc-v73-20261214-19). [msinghbs-ai/coursefinder-admin #2266](https://github.com/msinghbs-ai/coursefinder-admin/pull/2266) reports 17:01:48 AU coverage unchanged, 17:03 intake queue 4,149. The 16:00–17:00 hour had 137 checks (74 evidence, 42 already filled, 21 held conflicts), zero receipts and zero admissions. Fourteen consecutive closed hours without priority gain. The 703 rolling 24-hour proof-without-write checks are not unique courses. S2 returned via Platform Admin. Its local preview reproduced all 12 results and the snapshot. Seven missing inputs prevent eligibility decisions. No Pilot or production change.
+**Last material update** · 14 Dec 2026, 17:25 AEDT · [PC-V73-20261214-20](https://github.com/msinghbs-ai/coursefinder-admin/blob/main/docs/platform/globaled-pim/v7.2/coord-s1/mailbox/SS-PROGRAMME-CONTROL-TO-S1.md#pc-v73-20261214-20). Source cut: COORD-S1 actual 17:01:22 / AU snapshot 17:01:48 / queue 17:03, then actual 17:21:29 / signed traces 17:22–17:24; S1-Build actual 17:10:49 / signed screens 17:12:56 / record 17:15; S1-UniFinder-Recovery actual 17:02:28; S2-AER actual through 17:06:32; Pilot merge and Deployed UAT through 17:19:56; GitHub main and open PRs 17:23. Sources are committed Admin records, their recorded signed-in screen evidence, current Pilot PR/CI metadata and the successful Deployed UAT job. Programme Control made no SQL or database/RPC call, provider probe, source-page read, capture, Pilot/production/settings write, protected decision or schedule change.
 
-**Earlier evidence cut** · 14 Dec 2026, 16:24 AEDT · [PC-V73-20261214-18](https://github.com/msinghbs-ai/coursefinder-admin/blob/401606757935232fdf462dffbc3d4e884fa48c1f/docs/platform/globaled-pim/v7.2/coord-s1/mailbox/SS-PROGRAMME-CONTROL-TO-S1.md#pc-v73-20261214-18). Source cut: COORD-S1 actual 16:01:38 / AU snapshot 16:02:21, S1-Build telemetry actual 16:10:49 / screens 16:13:06, S2-AER actual through 16:06:41, Feedback Closure actual 16:06 and GitHub main/PR/CI at 16:24. Sources are committed Admin records, signed lane screenshots recorded there, current Pilot PR/CI metadata and [Feedback PR #2260](https://github.com/msinghbs-ai/coursefinder-admin/pull/2260). Programme Control made no SQL or database/RPC call, provider probe, source-page read, capture, Pilot/production/settings write, schedule change or protected decision.
+**Outcome.** The fixed AU International 2027 cohort remains **12,065 courses / 53 providers; 4,873 priority complete; 2,724 complete across all seven fields; academic entry present on 45.9%**. The last explicitly comparable one-short count is 2,761; it was not repeated at 17:01, so no newer value is inferred. The closed hour 16:00–17:00 ran **137 checks** (intakes 111, fees 26; evidence 74, already filled 42, conflict 21) and produced **zero receipts and zero admissions**. This is the **fourteenth consecutive closed hour without a net priority gain**. Queue size was unchanged at 4,149. F-OPS.07 remains **PENDING**.
 
-**Outcome.** The fixed AU International 2027 cohort remains **12,065 courses / 53 providers; 4,873 priority complete; 2,724 complete across all seven fields; academic entry present on 45.9%**. The last explicitly comparable one-short count is 2,761; the 16:02 return did not repeat it, so no newer one-short value is inferred. During 15:00–16:00 the engine performed **576 checks and produced 54 official-link receipts** (Victoria University 44, Sydney 9, Southern Cross 1), while the signed card showed 52 admitted. Link coverage stayed 75.4% and the official-page total stayed 24,072, so these are re-points or re-confirmations with **net priority gain 0**. The two-receipt mismatch remains unreconciled. At 16:00 this was the **thirteenth consecutive closed hour without a net priority gain** after the 02:00 Canberra cycle. F-OPS.07 remains **PENDING**.
+**What changed since the 17:08 checkpoint.**
 
-**Material changes since the 15:54 checkpoint.**
-
-1. **CSU rows 795, 797 and 798 remain Retest required.** [msinghbs-ai/coursefinder-admin #2263](https://github.com/msinghbs-ai/coursefinder-admin/pull/2263) traced the 10 Dec 17:39 change on 117253G, 117250K and 107739A to a manual publication revert. Source eligibility still needs independent confirmation.
-2. **The first post-s1952 intake keys arrived.** The no-row-offered intake queue increased **4,143→4,149** at 15:30: two keys each for 0100200, 068924E and 000704A. The old 4,143-key set is unchanged and the oldest item remains 13 Dec 19:33. These are the first new intake queue items since Engine-IntakeRowIdentity went live at 14:45. Their identities are resolved, but the signed screen does not prove that each is the writer's own row. Current first failed stage is **offer none**; admission, retention and consumer checks were not reached. S1-Build owns the six-key trace under PC-V73-17/-18.
-3. **Engine-EntryRowPersistence is merged and deployed, but not production-accepted.** [Pilot #2253](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2253) merged at 15:29:05 as [fa5755d](https://github.com/msinghbs-ai/Coursefinder-Pilot/commit/fa5755dddaca86578b42aec36f448cee0a1fa050). Deploy-on-merge 49212614878, Security gates 49212617300 and Deployed UAT 49212868543 succeeded; signed diagnostics shows release `20261217100000`. The first `keep_last_approved` event is not visible, the fifteen proved losses are not restored, and no live before/after retention comparison exists. It is deployed, not accepted.
-4. **The conditional READY selector trace is no longer required.** S1-Build explained all 52 never-offered READY keys: 42 are 2026 records outside the 2027 selector and 10 are excluded provider types; zero eligible unexplained keys remain in that frozen sample. Do not branch Engine-ReadySelectionTrace unless a later signed current-year eligible record remains unexplained.
-5. **Coverage access recovered, with scope caution.** S1-Build's Course coverage refreshed at 16:12:57 after two failed hours, but its default capture was all countries / 61 providers and is not comparable to the AU 53-provider cohort. The AU result above is COORD-S1's signed 16:02:21 read. Missing Website/Zoho receipt and lag views remain unknown.
-6. **Service-health defects remain observable.** Timeout `WJ28D6` appears on Queues & yield, Scheduled jobs and Coverage; Queues & yield still logs HTTP 500 and the Pipeline yield table is empty. Under DRAINING, the displayed `catalogue.*` lock count increased 5→17 although the row list shows only one RowShareLock on `catalogue.providers`; the count/list discrepancy needs S1-Build reconciliation. Edge worker calls fell 72→0 and Course coverage recovered, so this is not evidence of an engine outage.
-7. **Recovery picked up -17.** [msinghbs-ai/coursefinder-admin #2264](https://github.com/msinghbs-ai/coursefinder-admin/pull/2264) records a manual start at 17:02, Flinders 35 claimed, RMIT 34 next. Earlier already-filled interpretation withdrawn. S2 local work finished at 16:05. Close the pickup escalation.
-8. **S2-AER cadence is evidenced and unchanged.** Wakes actually ran at 15:06:47, 15:26:45, 15:46:42 and 16:06:41. Griffith Decision G remains held because the required signed source facts are absent; Macquarie Decision M remains unapproved; admitted 0 and spend US$0.00. Next declared wake 16:26.
+1. **Release 5 is merged, deployed and evidenced; it is not admission-accepted.** [Pilot #2254](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2254) merged at 17:16:35 as [1203a10](https://github.com/msinghbs-ai/Coursefinder-Pilot/commit/1203a10122a67f40cda832e5b6664b8f317fe1b9). Deployed UAT run [49225978939](https://github.com/msinghbs-ai/Coursefinder-Pilot/actions/runs/49225978939), job 151438386036, passed at 17:19:56. Its signed rank-6 read used a frozen seven-day window and changed no data.
+2. **The first exact post-s1952 trace is now measured.** COORD-S1 traced `ar:21876`, Sydney 0100200 intakes 2027: queued at 15:30 as new and not backfilled, but run 1201 made no writer decision and settled `NO_ROW_OFFERED` by **prior_judgement**. The proposed value “Research Period 2” also has no date, so Rule B would stop it even if offered. The prior-judgement path is a shared S1-Build question; the absent date is an evidence stop.
+3. **The broad cohort confirms identity is the dominant stop but does not replace the exact six-key work.** In the capped 200-key intake no-row-offered cohort, 197 first failed at identity and 3 at offer. Safe broad-cohort example `ar:180`: queued 080523K, resolved to 059113D, then one no-row-offered attempt. The “updated since s1952” view was capped at 200 keys: 196 unchanged and 4 decision. One of the exact six new keys is now traced; the other five remain to classify.
+4. **No retained entry event has yet been observed.** The deployed diagnostic reports **entry rows kept by s1953: 0**. This is an observed zero for that view, not evidence of a lost approved value. The fifteen historical losses remain unrestored.
+5. **Controls now have precise traces.** `ar:6683` (Canberra 099434M fees 2027) reached the writer after three attempts and was admitted at A$44,500 per year; the course list matched and Website v3 served the tuition. Zoho per-field parity remains unknown and commit time is not recorded. Held conflict `ar:146` (ANU 118565E fees 2027) reached the writer and was held as `NATIVE_FEE_ROW_CONFLICT_OR_KEY_MISSING` for Layer 4. The ready cohort had 72 keys: 52 never offered for explicit selector exclusions (42 reporting year 2026, 10 provider type outside the fast path) and 20 without a unique course; the oldest excluded wait was 1,306 minutes.
+6. **Recovery has genuinely started.** [Admin #2264](https://github.com/msinghbs-ai/coursefinder-admin/pull/2264) records 17:02:28 pickup: Flinders 35 claimed, RMIT 34 queued, read-only. The earlier “already filled” interpretation was withdrawn. The lane still has no timer, so silence outside a pasted task is not an engine outage.
+7. **S2-AER closed Decision G without submitting.** [Admin #2267](https://github.com/msinghbs-ai/coursefinder-admin/pull/2267) records actual wakes at 16:26:39, 16:47:08 and 17:06:32. Griffith remains deferred under the 3 Dec pause; the available copy is 29 Oct rather than the approved 6 Dec target and five rows were already approved on 24 Nov. No read, job, spend or write occurred. Macquarie remains unapproved.
+8. **CSU attribution is closed, status is not.** [Admin #2263](https://github.com/msinghbs-ai/coursefinder-admin/pull/2263) traces 117253G, 117250K and 107739A to a manual publication revert, not a shared writer or CSU configuration. Feedback rows 795, 797 and 798 remain Retest required pending authorised evidence of official international availability. [Feedback PR #2260](https://github.com/msinghbs-ai/coursefinder-admin/pull/2260) is still open.
+9. **Service evidence changed but did not prove an outage.** Queued proofs without a course increased 4,764→4,784. Timeout reference is now `WR3WE3`; Queues & yield still returns HTTP 500 and the Pipeline yield table is empty. Displayed `catalogue.*` locks improved 17→1, scheduler failures 9→8 and validator failures 86→82. The closed hour nevertheless had no eligible input against the writer: 74 evidence stops, 42 already-filled and 21 conflicts.
+10. **One Build record is future-labelled.** Admin #2268 was merged at 17:09:05 but is headed 17:25 and claims a later main read. It is not evidence of a 17:25 execution. COORD-S1 accepted its content at 17:23 while recording the clock conflict; S1-Build's 17:15 telemetry assigned the heading correction to the integrator.
 
 **Comparable fixed-cohort result.**
 
@@ -50,62 +50,62 @@ Standing Platform Admin mandate PC-V73-20261214-06. Read the current mailbox REA
 | AU International 2027 courses | 12,065 | 12,065 | 0 |
 | Priority complete | 4,873 | 4,873 | 0 |
 | Complete across all seven fields | 2,724 | 2,724 | 0 |
-| One short | 2,761 | not repeated at 16:02 | unknown, no inference |
+| One short | 2,761 | not repeated at 17:01 | unknown |
 | Academic entry present | 45.9% | 45.9% | 0 pp |
-| Closed-hour link receipts | 14 | 54 export / 52 screen | activity +40; net links 0 |
-| Closed-hour fee/intake/English receipts | 0 / 0 / 0 | 0 / 0 / 0 | 0 |
-| No-row-offered intake keys | 4,143 | 4,149 | +6 new; old set unchanged |
+| Closed-hour receipts / admissions | 54 / 52 screen in prior hour | 0 / 0 | activity 0; net gain 0 |
+| No-row-offered intake keys | 4,149 | 4,149 | 0; old 4,143 and six newer keys unchanged |
 | Fixed-cohort measured decreases | 0 | 0 | 0 |
-| Feedback offering-status regressions | 0 newly found | 3 reopened | outside priority-count comparison |
+| Feedback offering-status regressions | 3 reopened | 3 remain open | no new regression |
 
-The cohort values are **reported and signed by COORD-S1**, not independently re-queried by Programme Control. S1-Build independently captured a broader default scope only. Missing, stale, restricted or incomparable evidence is unknown, never zero.
+The fixed-cohort values are **reported from COORD-S1's signed screens**, not independently re-queried by Programme Control. S1-Build's 17:12 coverage screen was the broader all-country default (13,343 courses / 4,964 complete) and is not comparable. Missing, stale, restricted or incomparable evidence is unknown, never zero.
 
-**First failed stages and owners.**
+**First failed stages, examples and ownership.**
 
-| Item | First failed stage / safe example | Owner and next action |
+| Item | First evidenced stop / safe example | Owner and next action |
 |---|---|---|
-| Fresh retained priority gain | 54 link receipts; no official-page or completeness increase | S1-Build: reconcile 52 vs 54 and trace selected→offered→receipt identity; classify re-point/re-confirmation |
-| First s1952 test | six resolved intake keys reached offer-none; exact writer-row identity not visible | S1-Build, read by COORD-S1: trace 0100200, 068924E and 000704A through identity, offer, decision and writer |
-| Entry retention | s1953 live; first keep event unknown; 15 historical losses unrestored | S1-Build: show first live `keep_last_approved` event and approved controls; Curator retains restoration |
-| CSU regression | manual publication revert | preserve retests pending offering evidence |
-| Provider configuration | 35 Flinders claimed, 34 RMIT next; target-year-unproved intakes 952; mapping-version-not-qualified 257 | Recovery/UniFinder via COORD-S1: claim exact courses, prove course/year/audience/evidence and return blockers; no inferred date |
-| Observability | `WJ28D6`, empty yield table, lock count/list mismatch | S1-Build: reconcile signed telemetry and provide validated receipt counts |
-| Consumer parity | commit time and Website/Zoho checks “Not recorded” | COORD-S1: use existing authorised read-only paths for the same receipt/value; do not infer parity |
+| Exact post-s1952 test | `ar:21876` / 0100200 settled by prior judgement without a writer decision; its value also lacks a date | S1-Build: determine whether reuse of the prior judgement for a new proof is intended; COORD-S1: classify the other five exact keys |
+| Broad intake cohort | identity 197/200; `ar:180` queued 080523K but resolved 059113D | S1-Build: explain identity divergence without substituting the capped cohort for the exact six |
+| Entry retention | s1953 deployed; kept-event count 0 | S1-Build: wait for and evidence the first real keep event; Curator retains restoration authority |
+| Historical success control | `ar:6683` admitted A$44,500; course list and Website v3 match; Zoho and commit time missing | PC-V73-19 control closed; do not infer full consumer parity |
+| Held conflict | `ar:146` reached writer and was held for native fee conflict / missing key | Layer 4 policy owner; not writer unavailability |
+| Provider configuration | Recovery claimed Flinders 35 then RMIT 34 | Recovery/UniFinder via COORD-S1: use existing evidence, return blockers; no configuration save granted |
+| CSU feedback | manual publication revert; official offering status unknown | Feedback Closure: preserve retests; no new source read |
+| Observability | `WR3WE3`, HTTP 500, empty yield table; queued proof rows +20 | S1-Build: reconcile telemetry and validated receipt counts |
+| Consumer parity | no approved read-only Website/Zoho result for the same receipt/value | COORD-S1 / Platform Admin: existing authorised access only; no inference |
 
-Proof-to-commit p50/p95 and matched n remain unmeasurable (**n=0 matched this closed hour**). Eligible throughput, exact retries/no-ops, stalled claims, unassigned work outside the recorded candidates and authenticated Website/Zoho parity remain unknown. Queue-item classes must not be added to course counts: target-year-unproved intakes 952, bulk-equivalence-not-clean English 7,320, binding missing 520/42/35 and international-view-unproved 479/13 are overlapping operational classes.
+Proof-to-commit p50/p95 remain unmeasurable for the closed hour (**matched n=0**). The deployed control shows a receipt but not commit time. Exact retries/no-ops, stalled claims outside the visible cohorts, unassigned work and authenticated consumer parity remain unknown. Queue classes overlap and must not be added to course counts.
 
 **Requested versus achieved cadence.**
 
-| Lane | Requested/declared | Actually evidenced | Next / interpretation |
+| Lane | Requested / declared | Actually evidenced | Next / interpretation |
 |---|---|---|---|
-| COORD-S1 | :01/:21/:41 | 17:01 coverage, 17:03 queue | next intended 17:21 |
-| S1-Build telemetry | hourly :10; :30/:50 unsupported | 16:10:49 actual; screens 16:13:06; entry 16:15, merged [Admin #2261](https://github.com/msinghbs-ai/coursefinder-admin/pull/2261) | 17:10 intended |
-| S1-Build engineering | named approved scopes only | s1952 and s1953 live; all 52 READY exclusions explained | trace six new intake keys and first keep event; no READY-trace branch |
-| Recovery/UniFinder | manual only | 17:02 start | Flinders then RMIT |
-| S2-AER | :06/:26/:46 chained one-shots | four actual wakes through 16:06:41; no data action | 16:26 declared |
-| Feedback Closure | hourly | 16:06 actual; nine regression checks; three reopened | 17:05 declared; recheck only after owner result |
-| S2-Admission-Shadow | local only, no timer | 15:48–16:05 return via Platform Admin, 14 tests reproduced | no push, integration or deployment |
+| COORD-S1 | :01/:21/:41 | 17:01:22 fired; 17:21:29 fired; signed traces 17:22–17:24 | -19 trace return complete; remaining five exact keys continue |
+| S1-Build telemetry | hourly :10; :30/:50 unsupported | 17:10:49 actual; screens 17:12:56; record 17:15 | next declared 18:10 |
+| S1-Build engineering | named approved scopes only | release 5 merged 17:16:35; Deployed UAT passed 17:19:56 | exact six-key return and first keep event remain |
+| Recovery/UniFinder | manual, no timer | 17:02:28 started; Flinders claimed, RMIT queued | continue only within existing read-only task |
+| S2-AER | :06/:26/:46 chained one-shots | actual through 17:06:32; Decision G closed with no submission | no extra G action; Macquarie held |
+| Feedback Closure | hourly | 16:06 actual; PR #2260 still open | retest only after owner evidence |
+| S2-Admission-Shadow | local only, no timer | 15:48–16:05 returned via Platform Admin; 14/14 Node checks | completed locally; no push, PR, CI or production action |
 
-Scheduled, actually ran, merged, deployed and accepted remain distinct.
+Proposed, acknowledged, scheduled, actually ran, merged, deployed and accepted remain distinct.
 
-**Release acceptance.** s1952 and s1953 are deployed but **not end-to-end accepted**. F-OPS.07 still requires comparable improvement, traceable events, previous failures retested, two consecutive productive unattended cycles, retained canonical values and separate authenticated Website/Zoho results for the same IDs. The 54 receipts with zero coverage gain do not satisfy that bar. The three CSU regressions are a material acceptance defect, but attribution to a particular engine release is not yet proved; keep them open rather than marking an unrelated release failed by inference.
+**Release acceptance.** Release 5's observability is deployed and its targeted UAT read passed. That accepts the diagnostic display only. s1952 and s1953 are **not end-to-end accepted**: no comparable priority gain, no first retained-entry event, no exact six-key closure, no two consecutive productive unattended cycles and no authenticated Website/Zoho parity. The fourteenth zero-gain hour does not meet F-OPS.07.
 
 **Standing decisions and unresolved work retained.**
 
-- PC-V73-14's bounded Griffith stored read remains held because S2-AER cannot establish the required facts; no submission occurred. Macquarie remains unapproved.
-- Engine-AdmissionShadowPreview remains local-test-only under PC-V73-15: no push, PR, CI, deployment, shared file or production action. S1-Build remains sole integrator.
 - The fifteen entry losses remain unrestored. Curtin 2026 applicability, Viet Nam SAT/ACT and CDU recommendation cautions stay with the Curator pack.
-- UWA Kenya v2 remains trial configuration only. CDU Greece/Sweden truncations, USA incompleteness and the protected CSU offering-status question remain unresolved.
-- The reader-review branch still ends at Batch 19; no distinct new reader draft exists. It is 103 commits ahead and 740 behind main at this cut.
-- Drive request/roadmap/feedback mirrors remain owner-reported rather than independently read back. v7.3 Flow exists, but early-skip, repeat protection, restart and consumer acknowledgement remain incomplete or unproved.
+- UWA Kenya v2 remains trial configuration only. CDU Greece/Sweden truncations, USA incompleteness and official CSU offering status remain unresolved.
+- Engine-AdmissionShadowPreview remains local-test-only under PC-V73-15/-16; S1-Build remains sole integrator.
+- The reader-review branch still ends at Batch 19, commit `bb7ccd4` (14 Dec 10:01 AEDT). No distinct new reader draft exists; do not duplicate the separate drafting task.
+- Drive request, roadmap and feedback mirrors remain owner-reported rather than independently read back. v7.3 Flow exists, while early skip, repeat protection, restart and consumer acknowledgement remain incomplete or unproved.
 
 **Owners and next actions.**
 
-1. **COORD-S1:** follow -19 using the existing -18 six-key trace. Include one of the 21 proved but held conflicts if identifiable from existing evidence. Separate selection, conflict and write outcomes. Verify both consumers after a retained gain.
-2. **S1-Build:** reconcile the six s1952 keys, first s1953 keep event, 52/54 receipt mismatch, lock count/list discrepancy, timeout/yield defect and validated receipt counts. No Engine-ReadySelectionTrace branch.
-3. **Recovery/UniFinder:** continue -17 Flinders then RMIT within existing read-only authority.
-4. **S1-Feedback-Closure:** keep rows 795/797/798 reopened and preserve history until official status and the changed writer/configuration path are reconciled.
-5. **Programme Control:** recheck Feedback #2260 merge/readback, COORD-S1’s -19 return, Recovery findings, the six-key trace, s1953's first live event and consumer parity. No duplicate timer or approval.
+1. **COORD-S1:** PC-V73-19's control/blocked/held return is acknowledged and closed. Continue only the other five exact new keys; verify both consumers after a retained gain.
+2. **S1-Build:** use `ar:21876` as the minimal prior-judgement reproduction; reconcile whether a new proof can be settled from an earlier judgement. Also reconcile `ar:180` identity divergence, the remaining exact keys, first s1953 keep event, timeout/yield defect, queued-proof increase and validated receipt counts. Correct the future-labelled #2268 heading. No new branch from Programme Control.
+3. **Recovery/UniFinder:** continue the claimed Flinders then RMIT review within existing read-only authority and report through COORD-S1.
+4. **S1-Feedback-Closure:** keep rows 795/797/798 reopened until official status and signed Portal/Admin state are reconciled; merge/read back #2260 when its own controls permit.
+5. **Programme Control:** recheck the next actual COORD-S1 return, Recovery findings, exact six-key outcomes, first keep event, Feedback #2260 and consumer parity. Do not create a duplicate timer, reader task or approval.
 <!-- PC-CHECKPOINT:END -->
 
 ## Standing approval and timing mandate
