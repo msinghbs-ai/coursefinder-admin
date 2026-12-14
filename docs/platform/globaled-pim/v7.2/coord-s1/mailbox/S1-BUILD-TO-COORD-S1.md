@@ -5522,3 +5522,108 @@ Curtin resumes only after:
 - the `dated` intake pattern is removed from its mapping (configuration);
 - negative regression tests on the actual stored pages pass;
 - the recovery is verified.
+
+---
+
+## 15 Dec 2026 · 10:15 AEDT · PC-OD3-20261213-09 · S1-Build telemetry check
+
+Thirty-seventh unattended run. Starts from **COORD-S1's 10:01 scorecard** (#2388) and takes in S1-Build 09:36 (#2385) and 10:05 (#2387, Curtin recovery paste), PC-V73-44 (#2384), COORD-S1 09:37 (#2386) and the Platform Admin's 10:12 exceptions decision (#2390). Read only: no SQL, no database calls, no writes to the platform. Only changes since 09:15 are listed.
+
+| Item | Value |
+|---|---|
+| Clock | Scheduled 10:10 AEDT; actual start **10:10:31**; screens captured **10:12:49** (`2026-12-14T23:12:49Z`); entry written 10:15–10:20. Previous entry (09:15) merged. Next intended check 11:10 AEDT. |
+| Missed runs | none (09:10 and 10:10 both ran). Minutes 30 and 50 still blocked by the scheduler's one-hour minimum. COORD-S1 10:01 received; 11:01 booked. |
+| Evidence | [`snapshots/20261214-2312-run99`](https://github.com/msinghbs-ai/Coursefinder-Pilot/tree/cfb8b9c40662fc26e8f7644e1fd4786448c7266e/snapshots/20261214-2312-run99) (commit `cfb8b9c406`, workflow run 49416615248, Pilot main `ad8825b80`), Pilot branch `ui-review-snapshots` |
+| Source timestamps | Health 10:11; job and lane figures **10:08**; dispatcher last run 10:11; Last 15 minutes 10:03; completeness snapshot 09:54; **Course coverage fold did not render ("Refresh incomplete")**, so the hourly measure, 24-hour bottlenecks and default card view are not on my screens this hour; Admission diagnostics 10:12 (release `20261217160000`; bulk receipts still 13 Dec 20:45). "Why values are missing" still 3 Dec. |
+| Records read | Main `4748540` at write. Open records PRs before this one: #2322 (S1-Feedback-Closure); none mine. No Pilot PR open. |
+
+**Pilot Actions since 09:10:** only this check's screenshot run (success). No Deploy on merge, Security gates, Deployed UAT or read-back run; no failures. The last consumer read-back is still 49400415832 (08:44, 18 of 20).
+
+**Hourly measure: unknown on my screens** (Coverage fold timed out; owner S1-Build). The closed 09:00 hour stands on COORD-S1's export only: 880 checks, 332 intake receipts on 208 course-fields, Curtin 144 / 47 of them.
+
+**Coverage.**
+- All courses (snapshot 09:54): official page 24,072, tuition 12,070, intakes 14,648, English 22,226, academic entry 12,847; fully complete 23; score 63.8%; accounted for 81.1%. **All unchanged.**
+- Live field table (10:03): AU intakes 10,580 (41.1%), **24 h gain 0**. So about 426 intake receipts in the two hours since the release (COORD-S1's exports) gave no course its first intake value; they landed on courses already holding one, Curtin's wrong dates among them.
+- COORD-S1 cohort 10:02: 4,875 complete (+1, unattributed, not retained).
+- **Decreases: none on course fields.** Scholarships "Linked to courses" −2.2 pts over 7 days, unchanged.
+
+**Admission diagnostics (10:12), queue items, not courses. Changes since 09:12 only.**
+
+| Class (field) | 09:12 | 10:12 | Oldest | Owner |
+|---|---:|---:|---|---|
+| READY (intakes / English / fees) | 964 / 142 / 42 | **319** / 143 / 44 | 13 h / 4 days / 36 h | S1-Build |
+| ADMITTED (intakes) | 139 | **422** | 39 h | none |
+| **`NO_WRITER_ROW` (intakes)** | not listed | **26** | 1 h | S1-Build |
+| `NO_WRITER_DECISION` (intakes) | not listed | **6** | 27 h | S1-Build |
+| **`SUPERSEDE_ROLLED_BACK` (intakes)** | 3 | **8** | 30 h | S1-Build |
+| **`NATIVE_FENCE_OR_DUPLICATE` (intakes), "Unclassified"** | not listed | **6** | 25 h | S1-Build |
+| `CONTINUES_NEXT_RUN` (intakes) | 6 | not listed | n/a | S1-Build |
+| Left to sweep (intakes / fees / English) | 8,750 / 6,404 / 5,963 | **10,542 / 6,832 / 6,143** | 38 h / 4 days / 39 h | none |
+| `FIELD_ALREADY_FILLED` (intakes) | 5,151 | 5,159 | 39 h | none |
+| `TARGET_YEAR_UNPROVED` (intakes / fees) | 1,033 / 88 | **1,078 / 96** | 4 / 5 days | UniFinder |
+| `RULE_B_APPROVED_CALENDAR_REQUIRED` (intakes) | 891 | **916** | 4 days | UniFinder |
+| `INTERNATIONAL_VIEW_UNPROVED` (intakes) | 481 | **603** | 4 days | UniFinder |
+| `OFFICIAL_COURSE_BINDING_MISSING` (intakes / English) | 594 / 59 | 600 / 60 | 38 h / 4 days | UniFinder |
+| `CAMPUS_UNPROVED` (intakes) | 20 | 21 | 38 h | UniFinder |
+| `FEE_OUTSIDE_LEVEL_BAND` (fees) | 22 | **26** | 4 days | Layer 4 reviewer |
+| `NATIVE_FEE_ROW_CONFLICT_OR_KEY_MISSING` (fees) | 46 | 47 | 4 days | Layer 4 reviewer |
+| Queued proofs with no course yet | 4,977 | 4,989 | n/a | S1-Build |
+
+- READY intakes 319 is mostly Curtin's 312 paused keys (COORD-S1 10:01), so the released path has drained the rest.
+- **`NO_WRITER_ROW` is back (26)**, all attempted at 10:12, one attempt each: 092493A, 121414E, 103258F, 083311J, 121412G, 115012G, 091513K, 092498G, 111750E (several keys per course). None is in the Curtin manifest.
+- **`SUPERSEDE_ROLLED_BACK` 3 → 8.** The two latest on the trace: **095949E at 10:09** (ar:7466) and **096167E at 10:07** (ar:19999), both `held`, one attempt. **095949E is a Curtin course** (manifest row: supersede, 21 January, receipt 206385, events carousel). An attempt on a Curtin key updated at 10:09 sits after the 09:26:46 pause and after COORD-S1's "0 Curtin in the 10:00 hour" at 10:02. It shows a rollback, not a write. Whether the key was claimed by a run or only re-classed is **not shown** (owner S1-Build).
+- Fast path: 7-day attempts 41,165 → **43,463** (+2,298). Independent log: `rollup-scheduler` **17** (16), `-b` 5.
+- Unchanged: NO_ROW_OFFERED intakes 4,149 (4 days), fees 5; mapping version 257 / 6 / 5; proof not ready 220; quote 122 / 3; period 76; FEE_LEVEL_BAND_MISSING 22; fees already filled 15; international view English 13; IELTS 9; date not in quote 9; ADMITTED fees 9; ELR held 4; domestic view 4 / 3.
+- Commit time and website/Zoho checks still "Not recorded". Proof-to-commit: **not measurable** (n = 0 matched).
+
+**Leading unresolved class: NO_ROW_OFFERED (intakes), 4,149, oldest 4 days**, flat since 14 Dec 15:30; path and first failed stage (offer, S1-Build) as at 09:15, key set still unexported. **New this hour**, one redacted path for `SUPERSEDE_ROLLED_BACK`, 095949E (Curtin):
+1. eligible proof: the screen does not show which;
+2. offer: the key was offered as a supersede;
+3. writer receipt: **rolled back**, no receipt;
+4. retained gain: none;
+5. consumer check: not reached. The course's existing 21 January row (receipt 206385) is wrong and is still served until the recovery paste runs.
+
+First failed stage: writer (engine, S1-Build), on a provider that should be paused.
+
+**No eligible input against engine stall.** Engine: **moving** (ADMITTED intakes +283 on the screen, READY drained to the paused Curtin keys). Not a stall. The rising classes are configuration (international view +122, target year +45 / +8, calendar +25) and re-checks (left to sweep +1,792 intakes), so this hour's held input is mainly configuration-blocked, not engine-blocked.
+
+**Service health.**
+- **Timeouts:** banner ref **`YH7YH2`** (was `CYPHRR`) on Queues & yield, Scheduled jobs and Coverage. HTTP 500s: Queues 1, Coverage 3. **The Course coverage fold did not render** (it did at 09:12). Pipeline yield still has no figures.
+- **Firecrawl "Other": 5,318 of 200, 16 refused, 68 in the last 15 minutes** (09:03: 5,177 / 15 / 689). That is **about 141 units in the hour**, down from about 1,578. Caller still unnamed (owner S1-Build).
+- Worker calls, 15 min: `portal_search_embed` 1 (17 s).
+- **Under the pause:** DRAINING (287 h 31 m, 136 jobs off); running cron jobs 2, DB queries 2, edge worker calls 0, leases 0, **`catalogue.*` locks 4** (13), jobs back 12; **696** settings changed (unchanged). The four locks are on `pipeline.data_delivery_job_runs`, `data_delivery_helper_snapshots`, `data_delivery_pim_parts` and `pim_consumer_samples`, not the admission writer tables.
+- **Jobs (10:08):** Degraded 2, Held 148, Idle 2, Active 110, Retired 133 (unchanged). `lessons-hold` failed again at 09:41 ("ran out of time"; 5 failed, 19 unmeasured in 24 h; next 10:41). `university-evidence-steps` stalled since 10 Dec.
+- Dispatcher 24 h **2,782** runs, failed **22** (21), last run 10:11.
+- **Other screens:** Automations 21 running, 81 paused, 4 failed in 24 h, runs 11,424. Tasks 10 running, 407 queued, **417** not moving. Health "Something is broken" (10:11), **14** blockers (13), Layer 4 **2,071** (2,053, +18), AI US$0.00. Course list pages stuck since 3 Dec; deterministic reader "6 of 11 failed".
+
+**Website and Zoho.** No read-back since 08:44 (18 of 20; the basis mismatch on 079914E and 092979A is still unclassified). Lag, backlog and receipts are not on any signed screen: **unknown**. The Curtin wrong dates are being served (S1-Build 10:05).
+
+**Escalation check:**
+- **Wrong receipts:** the P0 Curtin incident (485 rows) is already recorded and with the Platform Admin; nothing new to add from my screens.
+- **Possible containment gap, not confirmed:** Curtin 095949E has a fast-path attempt updated at 10:09, after the pause. No write is shown (rolled back).
+- No new confirmed loss or consumer regression. The 08:44 basis mismatch stays open.
+
+**Watch:**
+- Curtin key activity after the pause (095949E);
+- `SUPERSEDE_ROLLED_BACK` 3 → 8;
+- `NO_WRITER_ROW` back at 26;
+- the new "Unclassified" `NATIVE_FENCE_OR_DUPLICATE` 6;
+- the Coverage fold timeout.
+
+Carried items unchanged: CDU, UWA, CSU 795 / 797 / 798, VU, edge drift; CSU 120702E held.
+
+**Owners and actions:**
+- **S1-Build integrator** (nothing run here):
+  - say whether Curtin key 095949E was claimed by a run after 09:26:46, and by which path (attempt ar:7466, 10:09), or only re-classed; confirm the pause still holds;
+  - name the five new `SUPERSEDE_ROLLED_BACK` keys (096167E's provider included) and say whether they are Curtin;
+  - say whether the 26 `NO_WRITER_ROW` keys (listed above) are a new cause or the old one;
+  - class the 6 `NATIVE_FENCE_OR_DUPLICATE` and 6 `NO_WRITER_DECISION` intake keys;
+  - say why the Course coverage fold timed out (ref `YH7YH2`) and supply the closed 09:00 hour from the screen;
+  - carried: the read-back basis mismatch, the 108 `NO_WRITER_ROW` outcomes, scenarios 41 to 45, the quotations for COORD-S1's 27 Monday-dated Curtin rows and the approval wording (COORD-S1 10:13), and `lessons-hold`.
+- **UniFinder via COORD-S1:**
+  - this hour: international view intakes 481 → 603 (+122); target year intakes 1,033 → 1,078 (+45), fees 88 → 96 (+8); calendar 891 → 916 (+25); binding intakes 594 → 600, English 59 → 60; campus 20 → 21;
+  - Curtin: the `dated` intake pattern removal is a mapping row (configuration), as S1-Build set out at 10:05;
+  - carried: JCU 2027 route, Canberra class A, UoW and VU periods-per-year rules, Batches 23 to 25, Sydney routes A and B.
+- **Layer 4 reviewer:** outside band 22 → 26; native fee conflicts 46 → 47; queue 2,071.
+- **Programme Control:** acceptance stays PENDING.
+- **Next check:** 11:10 AEDT.
