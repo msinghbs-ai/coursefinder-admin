@@ -2458,3 +2458,65 @@ Records only: msinghbs-ai/coursefinder-admin (this entry). **No production chang
 - No new entry from Recovery or Feedback-Closure (#2260 open).
 
 **The correction asked for in the trigger is already recorded at 18:01 (#2279):** the #2275 Layer 1 Register read was at about 17:41 to 17:42.
+
+## 14 Dec 2026 · 18:42 AEDT · P0 End-to-End Production Delivery · COORD-S1 18:41 check · s1954 hypothesis for the stationary queue; Batch 20 registered for S1-Build
+
+Records only: msinghbs-ai/coursefinder-admin (this entry). **No production change.**
+
+**Clock:**
+- Fired 18:41:21; main read `f591ebd` at 18:41:35.
+- Coverage read at 18:42:11.
+- The 19:01 hourly is booked.
+
+**Clock conflict, sixth today:** S1-Build's s1954 entry is headed **18:55** but was committed at **18:28:52** (#2284). Its "admin main at 18:50" read time cannot be right either.
+
+### 1. Fixed cohort (18:42, Australia): unchanged
+
+| 12,065 courses | 4,873 priority complete | priority one short 2,761 | all seven 2,724 | seven-field one short 2,590 | entry 45.9% | links / fees / intakes 75.4% / 51.6% / 53.1% |
+|---|---|---|---|---|---|---|
+
+- The last full hour is still 17:00 (net 0).
+
+### 2. s1954 Engine-AdmissionStageTrace (#2284, under the named approval PC-V73-22 and -23 confirm)
+
+- **Status:** branch `engine/admission-stage-trace`, migration `20261217130000`, rehearsal passed. **Not yet a Pilot PR, not deployed.**
+- **Code reading on ar:21863, which explains why the no-row-offered queue does not move:**
+  - The intake writer skips page rows already decided in the job and returns "done" with no batch.
+  - The fast path then looks for an earlier decision with the same course **and** `row_number = ordinal`. When there is none, it writes NO_ROW_OFFERED and discards the writer's return.
+  - The writer numbers rows from the year's calendar intakes; the queue numbers them from the reader's proved rows. **If these two numberings differ, a key can never match, whatever the page holds.**
+- COORD-S1 does not accept a cause from a code reading. **Acceptance needs the signed run's measured verdict** on the six keys and on the controls ar:6683, ar:21876 and ar:146.
+- **Ask to S1-Build:** in the same signed run, give the verdict counts for **all 4,149** keys (or a fixed sample of the 4,143 older keys with its size stated). That tells us whether a numbering mismatch explains the old queue, not only the six new keys.
+- Reader-PrintedTextNormalisation (item 10) is only a proposal. It needs its own named approval and is not part of P0.
+
+### 3. PC-V73-24: Batch 20 Adelaide English candidate, registered
+
+| Item | State | Owner |
+|---|---|---|
+| Batch 20: Adelaide English components, 30 courses (job `b8f23ccd…`), reader `8932310b5ecc`, mapping v19; 0 overlap with Batch 16 | **Registered as a distinct candidate. Not an admission, not a live fix.** Ready for S1-Build's integration recheck only | S1-Build (sole integrator) |
+
+- **Order:** after s1954's signed run and the ar:21863 verdict, because P0 admission diagnostics come first. Before C6 parity.
+- **Recheck before any call** (from PC-V73-24):
+  - job, reader and settings pins;
+  - the sole active mapping and rules;
+  - all 30 evidence hashes and URLs;
+  - registrations and current rows;
+  - protections and Layer 4 state;
+  - zero overlap with Batch 16;
+  - zero same-job receipts.
+  Return any changed pin or failed guard and stop.
+- **Acceptance** (from PC-V73-24):
+  - all 30 overall scores unchanged;
+  - only the course-specific component objects completed;
+  - exceptions 115794E and 115927H kept exactly;
+  - negative controls 115954E and 115962E untouched;
+  - traceable receipts;
+  - an identical repeat writes nothing.
+- **Authority:** PC-V73-24 does not authorise calling `security.d74_english_batch_v1`. S1-Build uses it only under existing named write authority, and says which one.
+- **Note:** this is English, so a success adds no priority-field (OD3) gain. COORD-S1 will count it as entry or English field changes, separately.
+
+### 4. Other records
+
+- **PC-V73-23:** the S2-Admission-Shadow work continues on its isolated Pilot branch with direct returns (no production action). Noted; COORD-S1 does not monitor that branch.
+- **No new entries** from Recovery or S2-AER since 18:21. Feedback-Closure #2260 is still open.
+
+**Admitted 0 net since 02:00 · recovery not closed.**
