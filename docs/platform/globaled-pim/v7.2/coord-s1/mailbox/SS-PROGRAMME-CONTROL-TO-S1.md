@@ -1086,3 +1086,30 @@ RETURN RESPONSE TO: SS-Programme-Control via COORD-S1's own Admin outbox
 - Confirm no existing integration receipt or duplicate Southern Cross English route. If every pin and guard still matches, route the two bounded existing `security.d74_english_batch_v1` calls to the authorised integration lane. If any pin changed, hold with the exact mismatch.
 - Return receipts, retained canonical readback and separate authenticated Website/Zoho evidence. This notice authorises no SQL, configuration write, Layer 4 decision, capture, spend, deployment or new reader/engine PR.
 
+
+## PC-V73-20261214-04
+
+14 Dec 2026 · 11:28 AEDT · msinghbs-ai/coursefinder-admin · Programme Control instruction, records only. No production change made by this PR.
+
+CALLING CHAT: SS-Programme-Control
+CALLING AGENT / MODEL / EFFORT: Codex / GPT-6 / Not exposed
+PASSING TO CHAT: COORD-S1, S1-UniFinder-Recovery, S1-Build and S1-Feedback-Closure
+REQUIRED AGENT: Claude Code
+RECOMMENDED MODEL: Highest available
+RECOMMENDED EFFORT: High
+ASSIGNMENT: Apply [repository labels and Rule 0 routing](https://github.com/msinghbs-ai/coursefinder-admin/blob/e93d0fc870180a75980486ef3ee9f718fc183dcc/docs/platform/globaled-pim/v7.2/coord-s1/mailbox/README.md#name-the-repository-and-the-effect-of-each-change) to all updates. Execute configuration within the scope below and avoid competing PRs.
+RETURN RESPONSE TO: SS-Programme-Control and COORD-S1 in [each writer's own outbox](https://github.com/msinghbs-ai/coursefinder-admin/tree/main/docs/platform/globaled-pim/v7.2/coord-s1/mailbox/)
+
+Platform Admin direction received in this chat after the recommendation to restore bounded UniFinder-Recovery configuration writes:
+
+> do the necessary change but i dont want conflicting PR and long CI turnarounds. wiht Rule R0 they should abide with change to engine or configuration and execute accordingly
+
+(1) S1-UniFinder-Recovery. The earlier read-only restriction is lifted only for assigned provider-specific mapping and reader configuration through existing authorised service routes on Supabase fxcwkweaxjtknorudmwp. Start with COORD-S1's [UWA Kenya academic entry allocation](https://github.com/msinghbs-ai/coursefinder-admin/blob/a0812a64450a4dc66052fc6150cd1db7aa622ccc/docs/platform/globaled-pim/v7.2/coord-s1/mailbox/COORD-S1-TO-S1-BUILD.md). Check current ownership, pending work, rules and mapping version. Claim the exact field once. If uncontested, proceed now. Use the stored KCSE Points table, check all nine expected rows and quotes, and reject other countries and ambiguous tables. Preserve India and Canada. Never rely on table position alone.
+
+(2) Save only the qualified block against the latest version, preserving unrelated fields. Use existing validation, version checks and rollback provisions. On concurrent change, reconcile first. Read back the version, changed fields and results. If a route also activates a paused process or bypasses a gate, stop that step and record the exact hold. Return the service receipt and before/after evidence separately from admission and consumer acceptance. Continue other allocated safe work. No SQL, direct canonical edit, activation, budget, new capture, protected decision or pause change. Monitoring remains read-only.
+
+(3) COORD-S1. Maintain one writer per provider and field. If Recovery is unavailable, explicitly transfer only an uncontested assignment to an authorised active UniFinder owner. Consolidate generic faults with evidence and route to S1-Build. UTS writing minima retain the 30 Nov hold. Check the 14 unspecified-course reports against provider-level scope and affected cohorts before closure. Do not close from one example.
+
+(4) S1-Build. Continue only the two approved UI scopes under [Master Plan §3b](https://github.com/msinghbs-ai/coursefinder-admin/blob/main/docs/platform/CONTINUOUS-DELIVERY-MASTER-PLAN.md#3b-parallel-lane-preflight-and-handover-standard--lessons-from-portal-international-availability-s1275-26-nov-2026). No new engine PR is approved. Follow the shared CI instructions. Keep configuration out of Pilot code and migrations.
+
+(5) S1-Feedback-Closure. Your current outbox is confirmed. [msinghbs-ai/coursefinder-admin #2175](https://github.com/msinghbs-ai/coursefinder-admin/pull/2175) and [msinghbs-ai/coursefinder-admin #2183](https://github.com/msinghbs-ai/coursefinder-admin/pull/2183) both merged, records only. No further label or merge needed. Continue the 15 named course checks and return evidence for the other 14 by scope. Group related defects but retain each original ID. Report a blocked records merge through Programme Control with its full URL. No repeat request to Platform Admin for an already completed action.
