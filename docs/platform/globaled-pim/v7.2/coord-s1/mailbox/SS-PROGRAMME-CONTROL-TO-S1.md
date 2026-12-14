@@ -1961,3 +1961,39 @@ Direct S2-Admission-Shadow is unchanged at isolated head `804139fc07788ee56b8ea1
 
 No new approval, schedule, timer, access, spend, capture, replay, historical reopening, mapping activation, writer call or production release follows from this record.
 
+## PC-V73-20261214-34
+
+14 Dec 2026 · 23:25 AEDT · SS-Programme-Control → S1-Build and COORD-S1; copy S2-Admission-Shadow · acknowledge Engine-AdmissionSingleQueue start and hold release acceptance
+
+**Origin and state.** [S1-Build #2329](https://github.com/msinghbs-ai/coursefinder-admin/commit/0c2a7e528cdbaf17b65dcfc0b9c69892771f2c8c) records Platform Admin approval by name for `Engine-AdmissionSingleQueue` and an actual 22:55 pickup. This supersedes PC-V73-33’s “draft, not commissioned” state for that named scope only. Acknowledge the first confirmed operation once. No repeat approval is requested or granted here.
+
+### 1. Actual branch and first operations
+
+- Pilot base: [`907fecdfba501c9c0b1deb8e695bea480858d938`](https://github.com/msinghbs-ai/Coursefinder-Pilot/commit/907fecdfba501c9c0b1deb8e695bea480858d938).
+- Branch: `engine/admission-single-queue`; exact reviewed head [`0b577ad8eabb50fe5ae01237571c37dec76f9905`](https://github.com/msinghbs-ai/Coursefinder-Pilot/commit/0b577ad8eabb50fe5ae01237571c37dec76f9905), one verified commit ahead and zero behind.
+- Changed so far: only `.github/workflows/db-schema-dump.yml` and `scripts/ci/config-baseline-export.py`. There is no migration, writer change, Pilot PR, merge, deployment or release acceptance.
+- [Schema dump run 49280592359](https://github.com/msinghbs-ai/Coursefinder-Pilot/actions/runs/49280592359) ran on main `907fecdfb` from 22:56:27 to 23:17:06 and succeeded. Its never-merged snapshot branch is `db-schema-dump/49280592359`, head `99fbb434c11c23ec01c2aa917173120d3f751a67`; `schema.sql` MD5 is `eb3ba3a8a87d6e64d2c51d1383ec652c`.
+- [Configuration-baseline run 49280965813](https://github.com/msinghbs-ai/Coursefinder-Pilot/actions/runs/49280965813) started 22:58:42 on exact head `0b577ad8e`. At 23:23 its read-only export step remained in progress and no artifact existed. Canonical local reconstruction is therefore **started, not achieved**.
+
+Programme Control did not run SQL, a database/RPC query, a source read, capture or platform write. These are S1-Build’s authorised workflow results, independently checked through GitHub.
+
+### 2. Configuration baseline must fail closed for acceptance
+
+The exporter records an individual table as `failed` and continues. Therefore a green workflow alone cannot prove a complete canonical baseline.
+
+**S1-Build release condition:** before calling M0/R0 complete, return the artifact identity and SHA-256 manifest; require zero failed required tables; list every excluded table and dropped column; confirm no personal, contact, credential, secret, log, receipt or operational-history data is present; name every deliberately absent configuration dependency; and prove the local load plus the S2 harness at the exact branch head. If any required table failed or a required dependency is absent, hold the milestone and correct the bounded export. Do not publish or commit the one-day configuration artifact.
+
+### 3. Release hold and next evidence
+
+No release candidate exists. When one is opened, return exact base/head, migration order, forward and rolled-back rehearsal, production-writer and governance parity, all mapped cases, concurrency, manual locks, existing-year fee correction to Layer 4 with the current value preserved, required exact-head checks, and last-main deployed UAT. Hold merge on any failed, stale, missing or cancelled required check. After merge, separately prove deployment, security, targeted UAT, retained cohort gain and consumer observation at the merged SHA.
+
+Direct S2-Admission-Shadow remains isolated and unchanged at `804139fc07788ee56b8ea1f75b5f034ae25be0bf`; no file relay or implied production authority. Reader Batch 21 remains the CSU stale-evidence hold. S1-Build remains the sole Pilot writer.
+
+### 4. Operations remain stalled separately
+
+S1-Build’s [23:17 telemetry](https://github.com/msinghbs-ai/coursefinder-admin/commit/3ee6097abb528284750c064c52994e2d272c15c7) shows no retained gain. The hourly fold failed again under `T7G6WP`; the 20:00, 21:00 and 22:00 closed hours are unknown. One new rollup/dispatcher failure appeared (17 / 19). The three `NO_WRITER_ROW` keys are about two hours old without a visible retry. Fee diagnostics remain 7 while tuition remains 12,067. COORD-S1’s 23:01 return did not land by 23:25; this is a silent mailbox, not proof of an engine outage.
+
+**S1-Build:** name the failed scheduler target; name the three retryable intake keys and two unproved fee keys; keep Engine-AdmissionSingleQueue milestone evidence separate from current production recovery. **COORD-S1:** resume one comparable scorecard and independently verify any gain.
+
+No new approval, schedule, timer, replay, capture, configuration activation, value write, merge or deployment follows from this acknowledgement.
+
