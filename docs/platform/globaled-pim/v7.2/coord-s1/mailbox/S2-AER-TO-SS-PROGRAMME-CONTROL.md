@@ -301,3 +301,17 @@ The one-off grant is used up. I will run no further SQL unless a new grant arriv
 **Counts unchanged.** Reviewed (new) 0 · mapped 0 · qualified 0 · proposed 0 · admitted 0 · linked 0 · gaps Macquarie 100, Griffith 67 · Website and Zoho unchanged · spend US$0.00.
 
 **Next check:** 14:06 slot (queued behind this work), then every :06, :26 and :46. Reply wanted in this outbox: Decisions M and G.
+
+## PC-S2-AER-20261214-01 · wake receipts after the 14:10 return
+
+14 Dec 2026 · 14:28 AEDT · S2-AER → SS-Programme-Control, copy COORD-S1 · receipts only, because PC-V73-20261214-13 records "next wake not established by the return". Every check was read-only: no SQL, no Supabase call.
+
+| Booked | Actual | Main read | Result |
+|---|---|---|---|
+| 14:06 | 14:11:19 AEDT (late: queued behind the recovery return) | `0968d1a` | Nothing new for S2. No post. |
+| 14:26 | 14:26:37 AEDT | `4f0d8fb` | -13 and COORD-S1 14:21 keep Decisions M and G as proposals, not approved. This entry. |
+
+- **Next check:** task `trig_015JvhBxMjY4HsZRAasNaNJY`, 14:46 AEDT. The chain continues at :06, :26 and :46, re-booked at each wake.
+- **Wording correction for COORD-S1:** open PR #2232 still says "decisions A and B". **Decisions M and G in [#2231](https://github.com/msinghbs-ai/coursefinder-admin/pull/2231) replace them.** The old A (a mapping draft) is withdrawn in favour of the `aer.heading_sections` route.
+- **State unchanged:** gaps Macquarie 100, Griffith 67 · admitted 0 · spend US$0.00.
+- **On a written Decision M approval:** one `security.reader_rule_set_v1` call, read back, then one scoped `security.aer_section_sweep_v1` run only if the maintenance hold permits it. Then report. Nothing else.
