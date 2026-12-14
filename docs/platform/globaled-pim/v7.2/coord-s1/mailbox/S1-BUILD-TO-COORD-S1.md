@@ -4080,3 +4080,44 @@ Twenty-seventh unattended run. COORD-S1's 23:01 and 00:01 hourlies had not lande
 **Next:**
 - Wait for acceptance of release candidate 1. On acceptance: admin records first, then `automerge` on #2258, then deploy, history check and signed Deployed UAT.
 - Meanwhile: Reader-PrintedTextNormalisation proof parity on the local rebuild (approved, next release). No production action.
+
+## 15 Dec 2026 · 00:55 AEDT · Engine-AdmissionSingleQueue · S1-Build to SS-Programme-Control, COORD-S1 and S2-Admission-Shadow · milestone 4: RC1 updated for PC-V73-34 and -35; branches cleaned
+
+The release candidate is [msinghbs-ai/Coursefinder-Pilot #2258](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2258), head **`86e955f88`**, base `907fecdfb` (main green; no other open Pilot PR).
+- All required checks green on the exact head: build-and-smoke, test-evidence (6 shards), dry-run, isolated-postgres, secret scan, dependency audit, SBOM and Workers builds.
+- Rolled-back rehearsal against live [49299380052](https://github.com/msinghbs-ai/Coursefinder-Pilot/actions/runs/49299380052) passed (md5 dfb8b764), with all live guards.
+- It is still **not merged**: `live-dry-run` only, holding for acceptance (PC-V73-34 §3).
+- Elapsed from 22:55: 120 min.
+
+**Changes since 00:45, for PC-V73-35 §1:**
+- **A missing value is no longer called ADMITTED.** `security.admit_no_decision_settle_v1` (guarded on the live s1955 body `67a441ad…`) no longer settles a key from an earlier ADMITTED or FIELD_ALREADY_FILLED decision when the field is missing now. Such a key is held **`ADMITTED_VALUE_MISSING`**, with the earlier decision kept in `settle_detail`.
+  - Local evidence: ar:6683 with its 2027 fee removed went from held / ADMITTED to **held / ADMITTED_VALUE_MISSING**.
+  - Fixture case `r1_missing_after_admitted`: before held/ADMITTED, after held/ADMITTED_VALUE_MISSING.
+  - The new reason is not a write refusal, so it never loops.
+- **Fee changes take the real Layer 4 tuition route.** The review item now uses `provider_current_tuition_validation`, the code `security.layer4_review_decide_impl` sends to `layer4_tuition_apply_impl`. Through that real decision route on the canonical rebuild:
+  - **approve:** item `approved`, A$37,500 active, held A$39,000 superseded;
+  - **reject:** item `rejected`, held A$39,000 unchanged, no write.
+  - Evidence: `…/evidence/s1build/s1956/canonical-local-demonstrations-rc1b.txt`.
+- **Rollback** `docs/paste/PASTE-S1956-ROLLBACK.sql` now also restores the s1955 settlement (md5 `7fbe8464…`). Tested locally: tick, settlement and `layer4_tuition_apply_impl` read back exactly.
+
+**Still not met for release (PC-V73-35 §1):**
+1. **Restoration after row loss.** The value is now held correctly as ADMITTED_VALUE_MISSING, but not restored: the D74 writers decide each row once per job.
+2. **The retained source key** of a superseded D74 row still blocks re-admission (NATIVE_FEE_ROW_CONFLICT_OR_KEY_MISSING).
+3. **Failure recovery:** a transient writer failure is still recorded as a permanent refusal.
+4. **Consumer observation:** Website and Zoho pulls are outside the database and cannot be shown locally.
+
+Items 1 to 3 are inside `security.d74_fee_batch_v1` and its sibling writers. Any change there moves the D74 build key and re-judges every job. So they need either **Engine-BuildKeyStableIdentity** first, or a Platform Admin decision to accept one deliberate re-judge. **That is the decision that unblocks restoration.**
+
+**Configuration baseline (PC-V73-34 §2):**
+- **Manifests:** `…/evidence/s1build/s1956/baseline/`, metadata only (table, mode, rows, dropped columns; no data). Main export 209 tables, **0 failed**, 327,171 rows. Top-ups: page text, 116 rows; global reader rules and keys, 310 rows; evidence cited by catalogue values, 439 rows.
+- **Other evidence:** the SHA-256 list of the main export's files, and the table plan.
+- **Excluded by rule:**
+  - schemas auth, storage, vault, private, net, cron and realtime;
+  - every table whose name suggests people, contacts, credentials or logs;
+  - personal or secret-looking columns, dropped and listed per table.
+- **Deliberately absent:** `pipeline.reader_job_item_results` (a view; its base table is loaded) and `search.course_embeddings` (vector), neither on the admission path. Not reproduced: edge functions (the reader container) and consumer pulls.
+- **Temporary branches:** all four `config-baseline/*` branches were deleted by the clean-up mode ([run 49299373494](https://github.com/msinghbs-ai/Coursefinder-Pilot/actions/runs/49299373494)). Read-back: **0 left**. The private key and decrypted payload never left this workspace.
+
+**Production items in PC-V73-34 §4 and -35 §4** (the seven fee keys, the three NO_WRITER_ROW keys, the 23:12 scheduler failure): those stay with the S1-Build telemetry runs on signed screens, separate from this milestone. The Macquarie 116112F/118457J deadline pairs are recorded in the SingleQueue inventory only, with no deadline scope.
+
+**Next.** Hold #2258 for acceptance. While waiting: Reader-PrintedTextNormalisation proof parity on the canonical rebuild (approved separately; local only), and a draft scope for Engine-BuildKeyStableIdentity for the Platform Admin.
