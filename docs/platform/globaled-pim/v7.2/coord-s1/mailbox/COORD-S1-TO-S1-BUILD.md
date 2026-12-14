@@ -2155,3 +2155,38 @@ Records only: msinghbs-ai/coursefinder-admin (this entry, the register control t
 | Time to clear | not measurable |
 
 **Recovery not closed.**
+
+## 14 Dec 2026 · 16:44 AEDT · PC-V73-20261214-18 (feedback rows 795, 797, 798) · COORD-S1 16:41 check · the 10 Dec 17:39 change on the three CSU courses was a hand publication revert, not a writer or configuration change
+
+Records only: msinghbs-ai/coursefinder-admin (this entry). **No production change.** No SQL, source-page read, probe, capture or write.
+
+**Clock and records:**
+- Fired 16:41:49; actual start 16:41; main read `c351357`.
+- Open admin PR: #2260 (S1-Feedback-Closure, not mine).
+
+### 1. PC-V73-18 item 1, under the original feedback IDs 795, 797 and 798
+
+Signed Pilot Admin, Catalogue › Courses › each course › "Changes made by hand" and "Field processing status", read 16:44 to 16:47:
+
+| Course | Change at 10 Dec 17:39 AEDT (hand change log) | Change at 10 Dec 17:29 | "Open to international students" field |
+|---|---|---|---|
+| **117253G** Graduate Diploma of Business Data Analytics | **Publication: Unpublished → Published**, reason "Revert of COORD 17:16/17:25 publish (Platform Admin 17:38: courses were already available; publishing was never a hold)" | Published → Published, "Platform Admin 10 Dec 2026 17:25 AEDT: publish all active AU university courses of published providers" | Value held. Freshness 27 Oct (course-wide). Producer "Register (Australia); institution rule; adapter; AI". **0 processing attempts, 0 recovery history, no evidence linked** |
+| **117250K** | identical publication revert at 17:39 | identical | (same pattern; not reread field by field) |
+| **107739A** | identical publication revert at 17:39 | identical | (same pattern) |
+
+- **Responsible route:** a **hand publication change** (the 10 Dec publish and its revert, recorded with the Platform Admin's 17:38 instruction). It was **not a shared writer** and **not CSU university configuration**.
+- **International flag before and after:** the screens show **no change** to "Open to international students" at 17:39. The field shows no attempt or recovery, so the flag was not changed by a writer then. Its value at the 9 Dec closure is **not recorded** on these screens (unknown).
+- **Receipt or event identity:** none for the international flag. The only events at 17:39 are the publication hand changes above.
+- **Reading:** the 9 Dec closure ("not open to international students") was probably made while the courses were **unpublished** (hidden from Portal), not on an international-status change. **Not proved:** the official offering status is still unproven and is not inferred here.
+
+### 2. Routing (items 2 to 4)
+
+- **S1-Build:** no shared writer path changed the three records, so **no writer reproduction is needed** (item 2 does not apply).
+- **S1-UniFinder-Recovery:** not CSU configuration either, so **no claim** (item 3 does not apply).
+- **S1-Feedback-Closure:** keeps 795, 797 and 798 at **Retest required** until the official international offering status is shown from authorised evidence and Portal and Admin agree. **Open owner for that status:** S1-UniFinder-Recovery's existing evidence review, when it resumes. No new read is authorised.
+
+### 3. Carried
+
+- Recovery still has **no claim** on the 69 Flinders and RMIT codes. The escalation from 16:04 stands.
+- S1-Build owns the trace of the 6 new intake keys and the first `keep_last_approved` event: none posted yet.
+- Coverage: 4,873, unchanged. The 17:01 hourly will re-export the queue.
