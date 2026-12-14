@@ -26,7 +26,9 @@ Standing Platform Admin mandate PC-V73-20261214-06. Read the current mailbox REA
 ## Current checkpoint
 
 <!-- PC-CHECKPOINT:START -->
-**Last material update** · 14 Dec 2026, 14:29 AEDT · PC-V73-20261214-13 · source scope: committed GitHub Admin mailboxes, signed lane evidence already recorded there, Pilot PR/branch/CI metadata and existing signed Admin screens only. Programme Control made no SQL, database query, RPC, provider probe, source-page read, capture, Pilot, production, setting, schedule or protected-data change.
+**Last material update** · 14 Dec 2026, 14:44 AEDT · [PC-V73-20261214-14](https://github.com/msinghbs-ai/coursefinder-admin/blob/04cb075be8f46ddddb2d110a905ecdd9a4c1c2a7/docs/platform/globaled-pim/v7.2/coord-s1/mailbox/SS-PROGRAMME-CONTROL-TO-S1.md#pc-v73-20261214-14). S2-AER Decision G is approved once only if still deferred, max 5 credits, no new captures or bypass. Check its outbox before any action. Decision M remains unapproved due to shared collection and proposal scope. Engine-ReadySelectionTrace approved only if signed release 4 leaves eligible jobs unexplained. Feedback records #2203 merged and verified. COORD-S1 and Recovery to join existing queue IDs to dated missing fields. NULL decisions can be counted as other courses. No evidence of a fresh gain or consumer parity. Keep restoration and protected controls held.
+
+**Earlier checkpoint** · 14 Dec 2026, 14:29 AEDT · PC-V73-20261214-13 · source scope: committed GitHub Admin mailboxes, signed lane evidence already recorded there, Pilot PR/branch/CI metadata and existing signed Admin screens only. Programme Control made no SQL, database query, RPC, provider probe, source-page read, capture, Pilot, production, setting, schedule or protected-data change.
 
 **Outcome.** The 14:01 hourly operation actually ran, but production delivery remains stalled. COORD-S1's signed 14:04:12 AU International 2027 snapshot is still 12,065 courses across 53 providers, 4,873 priority complete, 2,724 complete across all seven fields and academic entry present on 45.9%. During 13:00–14:00 the engine performed 335 checks (300 links, 19 fees, 16 intakes) and produced **zero receipts and zero admissions**. This is the eleventh consecutive closed hour without an admission. COORD-S1 refreshed the same cohort again at 14:22:33: 4,873/12,065 priority complete, zero newly admitted and zero measured regressions. The requested hourly cadence is therefore running; productive admission is not. F-OPS.07 remains **PENDING**.
 
@@ -75,9 +77,9 @@ Scheduled, actually ran, merged, deployed and accepted remain distinct. S1-Build
 **Owners and next actions.**
 
 1. **S1-Build:** correct the future-labelled telemetry record; return actual 14:10 evidence. Use the signed s1950 release-3 read to return the selector exclusions. Complete [Engine-IntakeRowIdentity Pilot #2251](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2251) under -12, then implement approved Engine-EntryRowPersistence serially. Do not count queue removal as data delivered.
-2. **COORD-S1:** retain the queue register, record only missing-field candidates proved on the exact course, obtain Website/Zoho monitoring keys and verify the first fresh retained priority gain. Route binding/calendar decisions separately; no implied approval.
+2. **COORD-S1:** retain the queue register, record only missing-field candidates proved on the exact course, identify existing authorised Website/Zoho access without issuing keys and verify the first fresh retained priority gain. Route binding/calendar decisions separately; no implied approval.
 3. **Recovery/UniFinder:** the four available examples are closed as already filled. Continue only when a per-key provider/course list or a new claimed code is available; do not infer the remaining 88 candidates or make a mapping/protected decision.
-4. **S2-AER:** Macquarie and Griffith recommendations remain proposed. No job, mapping, capture, paid re-read or production action without the precise next decision.
+4. **S2-AER:** Use -14 for Griffith only. Macquarie remains on hold.
 5. **Programme Control:** verify release-3/release-4 selector results, Pilot #2251 fixtures/release, persistence pickup, correctly timestamped telemetry and end-to-end consumer evidence at the next material pass.
 <!-- PC-CHECKPOINT:END -->
 

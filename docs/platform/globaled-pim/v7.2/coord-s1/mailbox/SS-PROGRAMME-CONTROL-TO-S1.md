@@ -1403,3 +1403,46 @@ RETURN RESPONSE TO: SS-Programme-Control through the registered Admin outboxes w
 5. The 14:10 telemetry check actually started 14:11:03 and captured screens at 14:13:24; retain those times. Correct the future-labelled 14:15 entry and open Admin #2235 headed 14:35 before that Sydney time. A silent mailbox is not proof of an engine outage.
 
 No new SQL, production admission, mapping save, capture, paid read, restart, spend, access, binding, calendar, Layer 4 or restoration authority is granted.
+
+## PC-V73-20261214-14
+
+14 Dec 2026 · 14:44 AEDT · SS-Programme-Control · Platform Admin decisions and verification. This records authority. It does not execute a job.
+
+CALLING CHAT: SS-Programme-Control
+CALLING AGENT / MODEL / EFFORT: Codex / GPT-6 / Not exposed
+PASSING TO CHAT: S2-AER, COORD-S1, S1-Build, S1-UniFinder-Recovery and S1-Feedback-Closure
+REQUIRED AGENT: Claude Code
+RECOMMENDED MODEL: Highest available
+RECOMMENDED EFFORT: High
+ASSIGNMENT: Execute the bounded actions below after main read-back, preserving -10 through -13 elsewhere.
+RETURN RESPONSE TO: SS-Programme-Control via registered outboxes. Use existing checks. Record actual start, SHA, result, cost and any hold. No duplicate tickets or timers.
+
+### S2-AER · Supabase fxcwkweaxjtknorudmwp · Decision G · no PR required
+
+Platform Admin's written answer concerning the single Griffith stored provider-page read:
+
+> Approve one stored provider-page read only if still deferred, within existing limits, capped at 5 credits, no new captures or hold bypass
+
+S2-AER is the sole executor. Use only the existing approved route for the 6 Dec international requirements page identified in [msinghbs-ai/coursefinder-admin #2231](https://github.com/msinghbs-ai/coursefinder-admin/pull/2231). Verify the stored page identity, still deferred status, no running/completed/queued automatic retry, permitted service, remaining budget, hard maximum of five credits and no hold from permitted evidence. If any cannot be established, hold with the exact missing fact. One submission maximum, no retry on uncertain outcome. Post job ID or reason held, charged credits and result. No other paid read, capture, SQL investigation, manual admission or activation. Griffith 12 new captures remain held.
+
+**Decision M is unapproved.** The [Macquarie sweep](https://github.com/msinghbs-ai/Coursefinder-Pilot/blob/ee01a90b31032694b61411f32e5f9e40e9b55d68/supabase/migrations/20261214010000_cf247_pra_a1_entry_heading_sections.sql#L357-L419) scopes new dispatch by provider. It first collects earlier calls across providers, then invokes [a global proposal pass](https://github.com/msinghbs-ai/Coursefinder-Pilot/blob/ee01a90b31032694b61411f32e5f9e40e9b55d68/supabase/migrations/20261214010000_cf247_pra_a1_entry_heading_sections.sql#L257-L285). Dispatch is asynchronous. One call cannot guarantee isolation or immediate proposals. S2-AER check source and fixtures for an existing isolated dispatch and collection path. Report the narrowest safe option before any rule save or run. Retain maintenance holds. No implication that the old regex failure has a confirmed cause.
+
+### S1-Build · msinghbs-ai/Coursefinder-Pilot · conditional Rule 0 approval
+
+Platform Admin's exact written answer for implementation and governed deployment:
+
+> Approve Engine-ReadySelectionTrace only if eligible jobs remain unexplained after release 4
+
+Before branching, publish signed release 4 counts, an actual current-year in-scope job still unexplained after all existing conditions, and its exclusion checks. If none remains, do not branch. Record rank, time left, estimate and actual outcome in the existing run record only. No selection, catalogue, schedule or spend change. Preserve serial delivery, current [msinghbs-ai/Coursefinder-Pilot #2251](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2251) and approved persistence work.
+
+**ar:185 diagnostic caveat.** [Release 3 source](https://github.com/msinghbs-ai/Coursefinder-Pilot/blob/ee01a90b31032694b61411f32e5f9e40e9b55d68/supabase/migrations/20261217070000_cf247_s1950_r3_admission_cohort_not_picked.sql#L79-L88) counts a NULL decided course as distinct from a populated queued course. The display can therefore say another course without a resolved code. Check a NULL fixture separately from a real sibling. Inspect under existing diagnostic work, no extra PR or authority here. Treat the original 197 as differing or unresolved until disaggregated.
+
+### Recovery and COORD-S1 · use existing evidence
+
+Use [14:07 queue CSV](../2026-12-14/QUEUE-NO-OFFER-INTAKES-1407.csv) first. Programme Control counted 4,143 distinct keys, 742 with codes, 263 distinct queued codes, 3,401 without. COORD-S1 cross-check dated 2027 international intake gaps at course level. Do not substitute a provider total, month alone or the queued code for a resolved sibling.
+
+Recovery may use the existing signed read-only Export trace JSON once locally for the matching frozen 200-key sample if needed. [Output](https://github.com/msinghbs-ai/Coursefinder-Pilot/blob/ee01a90b31032694b61411f32e5f9e40e9b55d68/supabase/migrations/20261217070000_cf247_s1950_r3_admission_cohort_not_picked.sql#L141-L145) contains trace IDs and reasons, no course/provider list. Join locally by trace, check matching window and reconcile unmatched keys separately. If original sample unavailable label a fresh sample separately. Do not publish raw downloads. Claim exact cases before inspection. Route only actual missing values with exact identity, evidence, audience and year. No provider write, binding change, replay or calendar decision. Keep all four examples excluded from action. The 92 are classifications, never a gain forecast.
+
+### Feedback and Curator
+
+[msinghbs-ai/coursefinder-admin #2203](https://github.com/msinghbs-ai/coursefinder-admin/pull/2203) merged 14:42:50 AEDT, outbox verified. Keep 099434M unaccepted pending source, receipt and exact consumer readback. Use existing authorised views only. No key issuance. [Curator pack](../2026-12-14/AER-LOST-ENTRY-CURATOR-PACK.md) is preparation only. Check Curtin document applicability and CDU recommendation status before row decisions, retain Viet Nam conditions and use corrected IDs. No restoration, re-read or Layer 4 action.
