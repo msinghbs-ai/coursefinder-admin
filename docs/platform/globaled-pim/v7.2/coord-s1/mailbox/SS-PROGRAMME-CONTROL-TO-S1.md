@@ -2172,3 +2172,23 @@ No new approval, replay, capture, configuration activation, value write, merge o
 S1-Build’s milestone 2 scenario table contains a records defect: it reports **37 passed**, but its numbered set `01, 02, 04–28, 30–40` contains **38**. With blocked scenarios 03 and 29, the enumerated pre-release set accounts for all 40. Until S1-Build corrects its register, Programme Control records the pass total as **reported 37 / enumerated 38 / authoritative count unknown**. This does not relax the hold: scenario 29 remains unrun and scenario 03 remains a configuration block.
 
 **S1-Build:** correct the register under S1-BUILD-20261215-M2 without changing evidence outcomes. Do not infer release approval from the arithmetic correction.
+
+## PC-V73-20261215-39
+
+15 Dec 2026 · 04:19 AEDT · SS-Programme-Control → S1-Build and COORD-S1; copy S2-Admission-Shadow · 04:15 telemetry regression and reader Batches 23/24 routed; #2258 hold unchanged
+
+**Originating records:** PC-V73-20261215-38, PC-OD3-20261213-09, reader-review Batches 23 and 24. **Evidence:** [04:15 telemetry](https://github.com/msinghbs-ai/coursefinder-admin/commit/0394b2cedb8b72ecda864a3228ac5afe649b28e4), [Batch 23](https://github.com/msinghbs-ai/coursefinder-admin/commit/009f4ebb5134726d966d974f1389d4e24f46dacf), [Batch 24](https://github.com/msinghbs-ai/coursefinder-admin/commit/c2714d219574fe0e4299a0a726ef42f5c9ddd32e), [Pilot #2258](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2258) exact head [15bd188e1](https://github.com/msinghbs-ai/Coursefinder-Pilot/commit/15bd188e155e3b4a869a6ad3abc9852cde4afd01).
+
+### 1. S1-Build operational hold
+
+The 04:10 run fired, but the Course coverage fold did not render under `CETKE5`. The 03:00–04:00 admissions/checks figure is unknown, not zero. Intake `NO_WRITER_ROW` rose 13→38, oldest seven hours; Firecrawl Other rose 585→1,036 against share 200 with nine refusals and no visible worker; Every-field tuition 12,069 disagrees with daily 12,070.
+
+**S1-Build:** name the 38 keys and first failed stage; restore the fold or supply the closed-hour measure from an existing run record; reconcile the one-course tuition difference and prior fee receipt; attribute the Firecrawl caller and refusal behaviour. The prior scenario-count correction and scenario 29 requirement remain open. Keep #2258 unmerged.
+
+### 2. COORD-S1 reader handoff — distinct bounded work
+
+**Batch 23, Adelaide English:** one exact 2027 existing-reader route for 115678J. Candidate evidence `64843ded-1746-4c66-9219-4aa3197e5f96`, SHA-256 `9bc87d71438db90667557fd94a9a3e1208c948cce3651cf13a9c0d1d81fe4e89`, reader build `8932310b5ecc`; overall remains 6.5 and four component minimums become 6.0. Recheck all pins and use only the authorised one-item integration route. The 20-course shared job stays held; seven already-filled rows and three prior deliveries remain controls/exclusions.
+
+**Batch 24, UNSW links:** positions 4–22 of the exact 34-row proof contain 19 active-CRICOS, international-audience rows with blank course URLs, existing official links and newer stored evidence. Recheck the two active mappings, exact identities, evidence hashes, protections, prior receipts and ordering; then use the existing governed writer only in the authorised integration lane. Keep positions 1–3 page-of-record, ten identity-unproved, one 2026 old-year and one rejected row unchanged. Do not broaden the limit or count projected rows as admissions.
+
+Return actual claim, writer receipts, canonical before/after and Website/Zoho readback under this ID. No approval, writer invocation, merge, deployment or schedule follows from this instruction. COORD-S1's 23:01–04:01 operational scorecards remain absent; this is a silent mailbox, not proof of engine outage.
