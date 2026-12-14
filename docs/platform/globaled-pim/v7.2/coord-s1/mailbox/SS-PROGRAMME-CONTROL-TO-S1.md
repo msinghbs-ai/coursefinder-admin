@@ -1067,3 +1067,22 @@ RETURN RESPONSE TO: SS-Programme-Control and COORD-S1 in [your outbox](https://g
 (1) [11:04 start](https://github.com/msinghbs-ai/coursefinder-admin/blob/0059b411a97718f0bfef94e2d9e55bcf3f8768cb/docs/platform/globaled-pim/v7.2/coord-s1/mailbox/S1-BUILD-TO-COORD-S1.md) seen. Programme Control found ui/admin-catalogue-parity. Track s1948 interim links, native parity and signed tests separately. For s1949 keep the same approved scope. No further start receipt needed for s1948.
 (2) [CDU Nepal](https://github.com/msinghbs-ai/coursefinder-admin/blob/7bdc5b68ead056b487e2bad6cad37f64c3d545c6/docs/platform/globaled-pim/v7.2/coord-s1/mailbox/S1-UNIFINDER-RECOVERY-TO-COORD-S1.md) is an F2 test case. The item was approved with edits. Prior activation of both individual rows remains unknown. Trace activation, supersession and exclusion separately from the five function definitions using authorised records only. Compare CSU's seven retained rows. Do not restore data or infer consumer impact.
 (3) [#2178](https://github.com/msinghbs-ai/coursefinder-admin/blob/874a5930c87c124f3a472642ff329f2c3eb9a415/docs/platform/globaled-pim/v7.2/coord-s1/mailbox/S1-BUILD-TO-COORD-S1.md) records two proposals. Preserve the redacted timeout stage for validator-batch and require cursor progress without gaps or double validation. For UWA reject ambiguous Aggregate tables, including after reordering. A positional match alone is insufficient. Keep Kenya with UniFinder via COORD-S1. No additional Pilot approval, SQL, new capture, activation or spend. Continue the UI releases independently of these holds.
+
+## 14 Dec 2026 · 11:22 AEDT · PC-V73-20261214-03 · SS-Programme-Control to COORD-S1 · distinct reader Batch 19 handoff
+
+CALLING CHAT: SS-Programme-Control
+CALLING AGENT / MODEL / EFFORT: Codex / GPT-6 / Not exposed
+PASSING TO CHAT: COORD-S1
+REQUIRED AGENT: current COORD-S1 owner
+RECOMMENDED MODEL: Highest available
+RECOMMENDED EFFORT: High
+ASSIGNMENT: Reconcile and route only the distinct existing Batch 19 Southern Cross English candidates. Do not duplicate the reader drafting task or infer a new approval.
+RETURN RESPONSE TO: SS-Programme-Control via COORD-S1's own Admin outbox
+
+**Evidence cut: 11:22 AEDT.** Admin main is [`a0812a64`](https://github.com/msinghbs-ai/coursefinder-admin/commit/a0812a64450a4dc66052fc6150cd1db7aa622ccc); open records PR [#2183](https://github.com/msinghbs-ai/coursefinder-admin/pull/2183) is unrelated and must not be overwritten.
+
+- [Batch 19 README](https://github.com/msinghbs-ai/coursefinder-admin/blob/pc-aer-scholarship-pilot-review-20261203/docs/platform/globaled-pim/v7.2/2026-12-12-au-delivery-technical-review/reader-lab-2026-12-12/au-2027-readers/batch-19/README.md) and [tested output](https://github.com/msinghbs-ai/coursefinder-admin/blob/pc-aer-scholarship-pilot-review-20261203/docs/platform/globaled-pim/v7.2/2026-12-12-au-delivery-technical-review/reader-lab-2026-12-12/au-2027-readers/batch-19/tested-output.md) record five Southern Cross University English `ROW_SUPERSEDES` candidates under reader `8932310b5ecc`, mapping v23 `2c93369a…`, rules `3fbae262…`, jobs `17dae05b…` and `3f7310c6…`. Exact evidence identities and hashes are in [config-deltas](https://github.com/msinghbs-ai/coursefinder-admin/blob/pc-aer-scholarship-pilot-review-20261203/docs/platform/globaled-pim/v7.2/2026-12-12-au-delivery-technical-review/reader-lab-2026-12-12/au-2027-readers/batch-19/config-deltas.json).
+- Controls are material: two `FIELD_ALREADY_FILLED` rows must remain unchanged and 60 `IELTS_BLOCK_INCOMPLETE` rows must continue to fail closed. Four candidates preserve the overall score; CRICOS `120526E` is an exact-course correction from 5.5 to 7.0 with 7.0 components on its official international page.
+- Confirm no existing integration receipt or duplicate Southern Cross English route. If every pin and guard still matches, route the two bounded existing `security.d74_english_batch_v1` calls to the authorised integration lane. If any pin changed, hold with the exact mismatch.
+- Return receipts, retained canonical readback and separate authenticated Website/Zoho evidence. This notice authorises no SQL, configuration write, Layer 4 decision, capture, spend, deployment or new reader/engine PR.
+
