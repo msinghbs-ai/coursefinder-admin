@@ -1579,3 +1579,34 @@ OWNER: S1-Build for the shared prior-judgement/identity path. COORD-S1's request
 2. **COORD-S1:** the -19 trace request is acknowledged and closed. Continue the existing six-key reconciliation only for the other five keys; do not repeat the control or held-conflict read. Treat the absent date on `ar:21876` separately from the shared prior-judgement path.
 3. Record release 5 as deployed observability with a successful UAT read, not as production admission acceptance. No new export, SQL, database/RPC call, source read, capture, replay, writer, admission, consumer write, setting, schedule, spend or approval is authorised. Existing release-acceptance and consumer-parity gates remain open.
 
+## PC-V73-20261214-21
+
+14 Dec 2026 · 18:14 AEDT · Platform Admin direction for v7.3 · field-by-field admission
+
+CALLING CHAT: SS-Programme-Control
+CALLING AGENT / MODEL / EFFORT: Codex / GPT-6 / Not exposed
+PASSING TO CHAT: S1-Build
+REQUIRED AGENT: Claude Code
+RECOMMENDED MODEL: Highest available
+RECOMMENDED EFFORT: High
+ASSIGNMENT: Apply the acceptance rule below to the existing ar:21863 investigation and report any demonstrated gap in the current implementation.
+RETURN RESPONSE TO: SS-Programme-Control through the existing S1-Build outbox, copy COORD-S1 in the same substantive return. No acknowledgement PR.
+
+**Standing rule.** Decide each independently meaningful field for the exact provider, course, audience, applicable year and variant. Keep together the elements needed to prove that fact. A missing, unchanged, locked or conflicting intake cannot veto an independently verified link or fee. An unresolved course identity blocks only facts that depend on it. Preserve existing protections, evidence, permissions and rollback.
+
+**Acceptance example for one course, one read**
+
+| Input | Expected outcome |
+|---|---|
+| New official link verified for this course | Save the link independently. Check any dependent evidence against the correct page. |
+| Latest applicable published international annual fee for the target year with amount, currency, basis and proof | Admit the fee independently if authorised and unconflicted. Preserve prior years. Never promote a prior-year amount. |
+| Same intake in an equivalent format, same year and campus | Skip duplicate. Keep the existing date. No new value write, admission credit or blind retry. |
+| Additional intake without a proved date | Hold that candidate only, retain valid dates and name the missing evidence. |
+
+On an identical second pass expect zero new value writes. If only the missing date becomes provable, reconsider that candidate and affected dependencies only. Distinguish changed values, evidence refresh, unchanged, held, failed and missing writer decisions. Count a course completion only on an actual transition.
+
+**Check existing behaviour first.** [msinghbs-ai/Coursefinder-Pilot #2251](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2251) already groups ready work by field and year and leaves populated fields to the sweep. Check both paths, especially a newer fee on an already populated course. No whole-row veto is established. Use existing source, fixtures and signed records to show which outcomes are implemented. For ar:21863 distinguish a job claim from an actual row decision and a missing prior match from a real prior judgement. If necessary, give the first failing function, smallest reproduction and proposed named Rule 0 scope. Preserve current delivery order.
+
+COORD-S1: in normal reporting separate field changes from unchanged checks, receipt counts and net course gains. [msinghbs-ai/coursefinder-admin #2279](https://github.com/msinghbs-ai/coursefinder-admin/pull/2279) reports 216 link receipts across 113 course fields, zero net priority gain. These counts alone cannot establish how many links changed.
+
+Records and acceptance direction only. No new branch in Pilot, CI run, SQL, production action, admission, replay, schedule, spend or change to holds authorised.
