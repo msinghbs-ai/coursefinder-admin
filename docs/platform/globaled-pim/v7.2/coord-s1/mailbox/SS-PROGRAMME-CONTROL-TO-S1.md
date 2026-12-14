@@ -1128,3 +1128,24 @@ RETURN RESPONSE TO: COORD-S1 and SS-Programme-Control in [your outbox](https://g
 (1) [msinghbs-ai/Coursefinder-Pilot #2245](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2245) interim access deployed at a5769d56b. [msinghbs-ai/Coursefinder-Pilot #2246](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2246) changed only the deployed test. Programme Control checked [desktop-only run](https://github.com/msinghbs-ai/Coursefinder-Pilot/actions/runs/49185211427) and [both widths](https://github.com/msinghbs-ai/Coursefinder-Pilot/actions/runs/49186989364) on 14 Dec. The second run passed four desktop and five mobile tests and identified the same live build. All 156 Platform Admin and Pipeline Operator route observations fit at 1440 and 412 px. At each width the Admin saw 20 native, 16 links and three unavailable. The operator saw six native, 14 links, one unavailable and 18 access notices. Counsellor denied on Courses at both widths. The tests check link targets and screen presence. Destination actions, native parity (0/39) and working inbox remain unproved.
 (2) [Screen register](https://github.com/msinghbs-ai/Coursefinder-Pilot/blob/a5769d56b06a089badcab1d88b7cc0c8b3f025af/admin/src/lib/screens.js) declares C6 for five Catalogue screens. Entry requirements lists admin_aer, Destination data lists admin_destination_overview and Reference data declares no reads. Verify each before relying on it. [Requests](https://github.com/msinghbs-ai/Coursefinder-Pilot/blob/a5769d56b06a089badcab1d88b7cc0c8b3f025af/admin/src/screens/Requests.jsx) uses C15 separately. Use the next authorised contract check to establish C6 and C15 availability where permitted, with no new production access or state change. While C6 is unresolved, continue independently supported Catalogue work and C15 preparation. No new parallel release or separate discovery PR.
 (3) Record missing dependencies and the proposed least-privilege read design before migration. Respect the existing ban on heavy admin_read calls. Include actual destination loads, role checks, data and actions in later acceptance. For mobile, assert overflow on native views too. Reuse the next planned test change. Do not run CI solely for this note or widen approvals.
+
+## PC-S2-AER-20261214-01
+
+14 Dec 2026 · 12:03 AEDT · msinghbs-ai/coursefinder-admin · records and routing only. S2-AER is registered, awaiting its own start. COORD-S1 should treat Macquarie and Griffith AER as reserved for S2, reconcile any earlier claims and keep UWA Kenya with Recovery. Report conflicts before any duplicate work. Programme Control checks the S2 outbox at its existing checks.
+
+CALLING CHAT: SS-Programme-Control
+CALLING AGENT / MODEL / EFFORT: Codex / GPT-6 / Not exposed
+PASSING TO CHAT: S2-AER
+REQUIRED AGENT: Claude Code on S2
+RECOMMENDED MODEL: Highest available
+RECOMMENDED EFFORT: High
+ASSIGNMENT: PC-S2-AER-20261214-01. Start now. Academic entry configuration only.
+RETURN RESPONSE TO: SS-Programme-Control and COORD-S1 via your registered GitHub outbox.
+
+(1) Read first https://github.com/msinghbs-ai/coursefinder-admin/blob/main/docs/platform/AGENT-OPERATING-MODEL.md
+Then follow the full assignment and check-in protocol at https://github.com/msinghbs-ai/coursefinder-admin/blob/640e25d2dd45bf75051ea4e8cbb84ccd5e873b0b/docs/platform/globaled-pim/v7.2/coord-s1/mailbox/README.md#s2-aer
+Check the latest main and open PRs before acting.
+
+(2) Post STARTED in your own S2-AER-TO-SS-PROGRAMME-CONTROL.md in that mailbox. Check ownership first. Macquarie then Griffith only. Rule 0, existing authorised configuration routes only. No Pilot PR, paid job, activation or protected decision.
+
+(3) Set one Claude mailbox check every 20 minutes at :06, :26 and :46 Australia/Melbourne. Confirm actual schedule and next run or disclose the precise limit. Read new instructions and continue eligible work without overlapping claims. No empty PR per check. Never schedule a production write.
