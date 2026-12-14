@@ -1658,3 +1658,89 @@ Records only: msinghbs-ai/coursefinder-admin (this entry and one register log li
 - Recovery and Feedback-Closure: nothing new to COORD-S1.
 
 **Next:** 14:01 hourly (closed hour 13:00; s1951 runs at 13:52 and 14:07).
+
+## 14 Dec 2026 · 14:05 AEDT · PA-P0-ADMISSION-RECOVERY-01, PC-V73-20261214-11 and -12 · COORD-S1 14:01 hourly · validator two in a row; ar:6683 consumer check; 93 configuration values routed
+
+Records only: msinghbs-ai/coursefinder-admin (this entry, the register control table and one log line). **No production change.** No SQL, capture, spend, approval or Layer 4 decision.
+
+**Clock and records:**
+- Fired 14:01:32; actual start 14:01; main read `08650c5`.
+- Open PRs: admin #2203 (Feedback-Closure); Pilot [msinghbs-ai/Coursefinder-Pilot #2250](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2250) (s1950 release 3, opened 14:00, in CI).
+- **Clock conflict (PC-V73-06):** S1-Build's entry headed "**14:15** AEDT" (merged in #2229) was committed at **13:59:58 AEDT** (GitHub). Its heading is a time not yet reached when written. Content accepted; time flagged for S1-Build to correct.
+
+### 1. Cohort and the closed hour
+
+- Refreshed **14:04:12**: 12,065 / **4,873** priority / 2,724 all seven / entry 45.9%. **0 change** from the 12:52 baseline. Decreases 0.
+- **Closed hour 13:00 to 14:00** (export `hour_start_utc` 2026-12-14T02:00, not partial): **335 checks, 0 receipts, 0 admissions.**
+  - Links 300: ANU, RMIT and UQ 100 each, **250 held at binding**.
+  - Fees 19, intakes 16.
+- **Eleven closed hours** without an admission. F-OPS.07 PENDING. Passed proof without a write: 944 (24 h, checks).
+
+### 2. Engineering and F-OPS.07
+
+| Release | State | Evidence | Verdict |
+|---|---|---|---|
+| s1951 Engine-ValidatorBatchBound (#2248) | live since 13:36 | Scheduled jobs (counted 13:54, read 14:03): **13:37 Succeeded, 13:52 Succeeded**. 24 h: 94 failed, **2 unmeasured**, productive not shown | **Two consecutive successful unattended firings: shown.** Receipts validated and the backlog falling: **not shown** (no yield on any screen). Still PENDING |
+| s1950 release 2 (#2249) | merged 13:51:52, live | S1-Build: Deployed UAT run 49201543770 passed | diagnostics only |
+| s1950 release 3 (#2250) | in CI | names the selection condition that keeps READY keys out | pending |
+| Engine-IntakeRowIdentity | **approved 13:58 (PC-V73-12)** | S1-Build to start after release 3; single writer; no replay or retroactive reassignment | approved, not started |
+
+- `platform-health-consolidated` is **no longer listed as degraded** at the 13:54 count (it was at 13:40). The degraded jobs are now `validator-batch` (until the 24 h window clears), `lessons-hold` (4 failed, last 13:41) and `university-evidence-steps` (paused). Recovery of the health job is noted, not verified over time.
+
+### 3. PC-V73-11 and -12: one retained course to the consumers (099434M, `ar:6683`)
+
+Signed Pilot Admin, Catalogue › Courses › 099434M › Field processing status and diagnosis › All fields (15), read 14:01 to 14:02:
+
+| Fact | Shown |
+|---|---|
+| Course | University of Canberra, Bachelor of Engineering (Honours), 099434M; list shows **A$44,500 (2027) per year** |
+| Provider tuition (fee year) | **Value held**; canonical admission "Admitted: the catalogue holds a value" |
+| Field value verified | "Not verified (a value is held, last checked 27 Oct 2026; no independent check recorded)" |
+| Freshness on the drawer | last verified **27 Oct 2026**. **It does not show the 14 Dec receipt of `ar:6683`** |
+| Source evidence | "Not available (no stored evidence is linked to this field)" |
+| International applicability | "Not available" |
+| Website v3 | returns the record; **field served and verified (key tuition)** |
+| Zoho v3 | returns the record; **per-field delivery: not measured** |
+| Summary chip (Fees) | "Source identity unresolved · the stored page is not the international view · recorded 13 Dec" |
+
+- **Reading:**
+  - The value reaches Website v3, according to the screen's own check.
+  - Zoho delivery of this field is **unknown**.
+  - The drawer's provenance **disagrees** with the receipt: the freshness is 27 Oct, no evidence is linked, and a 13 Dec chip says the page is not the international view.
+- So the receipt, year and audience **cannot be matched to the course on this screen**. **Owner: S1-Build:** reconcile `ar:6683` (receipt, evidence, year, audience) with the drawer, and say which of the two is stale.
+- No authenticated Website or Zoho call was made. The read path for that is still missing.
+
+### 4. Configuration routed (S1-Build release 2: 93 of 197 sampled no-offer keys are real values waiting on the other course's configuration)
+
+| Condition on the course that holds the row | Keys | Route | Authority |
+|---|---:|---|---|
+| Official course page binding missing | 54 | Governed binding route | **Protected:** binding remediation is the Platform Admin's route (as decision 9). Not Recovery (rebinds excluded by -04) |
+| Target year unproved | 19 | Year-source reader rule | **S1-UniFinder-Recovery** (-04 configuration) |
+| Approved calendar required | 15 | Calendar decision | **Platform Admin** (decision 1) |
+| International view unproved | 4 | Reader settings | **S1-UniFinder-Recovery** |
+
+- These are sample counts, not the whole class.
+- **Recovery: claim per provider before writing.** The providers come from the cohort export (CSV) for the keys above. Release 3 and Engine-IntakeRowIdentity will move these rows to the course that needs the configuration.
+- **READY 68:** 52 have never been offered, the oldest for 1,101 minutes. Release 3 names the selection gate. If none applies, S1-Build brings a named engine scope with the failing case.
+- **My 13:41 escalation stands** until the gate is named.
+
+### 5. Report (PA item 4)
+
+| Measure | Value |
+|---|---|
+| Commits and merges since 13:41 | #2249 merged 13:51; #2250 opened 14:00 |
+| Fixes deployed affecting admission | none (s1951 validates after the write) |
+| Newly admitted | **0** |
+| Retained | all |
+| Eligible backlog reduced | **0** (no-offer intakes 4,143 at 13:42) |
+| Oldest waiting | no-offer intakes 4 days; READY English 3 days |
+| Time to clear | not measurable |
+
+**Decisions waiting on the Platform Admin:**
+- Engine-EntryRowPersistence: approve or defer.
+- The 15 entry restorations, as Curator.
+- The binding route for the 54 sampled keys.
+- Decision 1 (calendars).
+- CDU Greece, Sweden and USA.
+- S2-AER decisions A and B.
+- Monitoring keys for consumer reads.
