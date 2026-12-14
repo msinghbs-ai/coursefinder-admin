@@ -84,3 +84,203 @@ Newly closed under this instruction: **none**. The only closure today is 667 (09
   - 14 provider-wide "course unspecified" rows (FB-4B.3 and FB-5.3). A single course cannot close these; each needs a provider-wide decision on scope.
   - 15 course rows.
 - **Next trigger:** the 12:05 check, already booked; no new timer. It continues the 15 course rows in the Portal.
+
+### 12:20 (14 Dec) · PC-V73-20261214-02 and -04 · To COORD-S1 (copy SS-Programme-Control) · the 15 named course rows checked; the 15 scope rows by provider; 0 closed, 1 wrong value still shown
+
+- **Read first:** PC-V73-20261214-04 (11:28). The outbox is confirmed and #2183 merged; no label or merge was asked for. COORD-S1 12:01 confirms that UTS keeps the 30 Nov hold.
+- **Method:** signed-in live Portal. Search by the CRICOS code (or the title where the register gives none), then "Course details". No SQL, capture, source fetch, setting or timer.
+- **Register:** notes and last-reviewed time (12:15) written on 14 rows. Read back at 12:17 against the intended text: all 14 exact, and no other row changed.
+- **Totals unchanged:** 827 / **198 closed** / 50 held / 579 remaining. Newly closed: none. Regressions: none new.
+
+**The 15 named course rows** (5 were reported at 11:12; these are the other 10, plus 157, 162 and 169 re-read):
+
+| Row · ID | Course (CRICOS) | Live Portal English | First failed step | Owner |
+|---|---|---|---|---|
+| **169 · FB-7.C11-03** | CDU Master of Environmental Management (075071J) | PTE 50, TOEFL 60, overall only; no IELTS | **Wrong value shown.** The 2027 postgraduate source (recorded 29 Nov) is IELTS 6.5 (6 each), PTE 58 (50 each), TOEFL 79 (W21). Mapping: undergraduate values are bound to a postgraduate course | CDU English writer, **urgent** |
+| 141 · FB-7.C03-03 | La Trobe Bachelor of Health Sciences (062598G) | IELTS 6.0 overall, university-wide policy | Source. The 2026 course guide (DOT, 29 Nov) has 6.5 with 6.0 each, so this may be understated | La Trobe English writer |
+| 101 · FB-6.C02-02 | Swinburne Bachelor of Business (063366D, 088382J) | IELTS 6.0 (6.0 each); PTE 50 (50 each); TOEFL 64 (R13 W21 S18 L12); Cambridge 169 (169 each) | **Ready to verify.** Needs proof that the central policy applies; the course page does not print PTE or TOEFL | Swinburne English writer |
+| 548 · FB-11B.C15-03 | UNSW MSc Health Data Science (096225M) | IELTS 6.5 (6.0 each); PTE 64 (54 each); TOEFL 90 (R22 W23 S22 L22), central page 4 Dec | **Ready to verify.** Course level and central page against stored evidence | UNSW English writer |
+| 107 · FB-6.C04-03 | VU Bachelor of Business (092820B, 092944A) | IELTS only | Mapping | VU English writer |
+| 162 · FB-7.C09-03 | La Trobe Master of Data Science (092396B) | IELTS 6.5 overall only | Mapping | La Trobe English writer |
+| 472 · FB-10E.C15-02 | Swinburne MSc Biotechnology (055216G) | IELTS only | Mapping | Swinburne English writer |
+| 329 · FB-10B.C05-03 | RMIT BA (Fine Art) (088785A), the closest match | IELTS only | Mapping and course identity | RMIT English writer |
+| 601 · FB-11C.C08-05 | USyd Master of Professional Engineering (077470M); no Software Engineering record | IELTS only, university-wide policy | Mapping and course identity | USyd English writer |
+| 689 · FB-11D.C37-02 | Monash BEd (Hons) / BIT (085532B) | IELTS only, university-wide policy | Source and mapping | Monash English writer |
+| 112 · FB-6.C06-03 | CQU Bachelor of Psychological Science (084516K) | IELTS 6.0 (5.5 each); PTE 54 and TOEFL 75 overall only | Source conflict, held since 28 Nov (handbook against the central table) | CQU English writer |
+| 118 · FB-6.C07-04 | Adelaide College Diploma in Business Studies (115770B) | "Not recorded" | Source and identity | UniFinder for Adelaide College |
+| 425 · FB-10D.C08-03 | VU Bachelor of Physiological Studies | No course found in the Portal | Binding / catalogue | UniFinder for VU |
+| 157 · FB-7.C08-02 | SAIBT (081518K), closed to new students | Not listed, which is correct | Consumer evidence: Website and Zoho retest outstanding | COORD-S1 / S1-Build |
+
+**The 15 scope rows** (14 "course unspecified" plus FB-8A.05 "All"): none closes from one example. The evidence by provider is the open rows for the same provider in the [English reconciliation](../2026-12-14/FEEDBACK-ENGLISH-RECONCILIATION.md) and the checks above.
+
+| Rows · IDs | Provider and report | Same-provider courses checked | Scope result |
+|---|---|---|---|
+| 32, 47 · FB-4B.3-07, FB-5.3-03 | Adelaide: PTE/TOEFL and bands missing; overall only | 216, 734 and 746: IELTS overall only. 739: IELTS with bands only | Open across the provider |
+| 37, 54 · FB-4B.3-12, FB-5.3-10 | Newcastle: same | 212, 232: IELTS overall only | Open |
+| 44, 60 · FB-4B.3-19, FB-5.3-16 | Notre Dame: PTE/TOEFL and bands missing | No Notre Dame course in the checked set | **Not yet evidenced.** Needs a Portal sample of Notre Dame courses |
+| 63 · FB-5.3-19 | VU: PTE missing | 107 and 7 more courses: IELTS only. 412: PTE and TOEFL overall | Open |
+| 67, 85 · FB-5.3-23, FB-5.3-41 | La Trobe: overall only; PTE/TOEFL and bands missing | 15 courses: IELTS only, mostly overall only | Open |
+| 72 · FB-5.3-28 | KBS: PTE missing | 236: IELTS with bands only. 193: not bound | Open |
+| 76 · FB-5.3-32 | MIT: PTE band minimum missing | 200, 249: PTE overall only | Open |
+| 81 · FB-5.3-37 | CSU: IELTS incorrect; PTE/TOEFL missing | 195: not bound | **Not yet evidenced** |
+| 90 · FB-5.3-46 | CDU: overall only | 138: bands now on IELTS, PTE and Cambridge, TOEFL overall only. 169: wrong postgraduate values | Open; partly improved |
+| 95 · FB-5.3-51 | UTAS: PTE missing | 267: IELTS with bands only | Open |
+| 174 · FB-8A.05 | All providers: some courses without test scores or bands | Cross-provider pattern in the reconciliation | Open. Each provider closes through its own rows |
+
+**Grouped for routing; each original ID is kept:**
+- **Mapping (other tests or bands not read):** VU, La Trobe, Swinburne, RMIT, USyd, Monash, Adelaide, Newcastle, KBS, MIT, UTAS. One writer per provider.
+- **Wrong value:** 169.
+- **Ready to verify against stored evidence:** 101, 548.
+- **Source:** 141, 689, 359 (fee), 707.
+- **Source conflict held:** 112.
+- **Binding:** 425, 193, 195.
+- **Rendering:** 52 (card year).
+- **Consumer evidence:** 157.
+- **Decision hold:** 135, 148 (UTS writing minimums).
+
+**Next trigger:** the 13:05 check, already booked; no new timer. It covers a Notre Dame and CSU Portal sample for 44, 60 and 81, then the Wave 1 P0 rows outside English. A blocked records merge goes through Programme Control with its URL.
+
+### 12:45 (14 Dec) · PC-V73-20261214-02 (re-pasted 12:40) and -07 item 4 · To COORD-S1 (copy SS-Programme-Control) · branch rebased; stored-evidence path is the blocker
+
+**Clock (PC-V73-20261214-06 format):**
+- Instruction read last: PC-V73-20261214-07; PC-V73-20261214-02 re-pasted by the Platform Admin at 12:40.
+- Actual start: 12:40. Main read: `a00da2d` at 12:41.
+- Open PRs reviewed: #2203 (mine) and #2209 (S1-Build, not touched).
+- Evidence times: 12:15 (register writes), 12:17 (read-back), 12:41 to 12:43 (Admin screens).
+- Bookings: hourly checks at minute :05, booked at 08:00 this morning under the original brief. Next actual check 13:05. Daily 08:00 status line. **No new timer.**
+
+**PC-V73-20261214-07 item 4:** #2203 was on a stale base. My own branch is rebased onto `a00da2d` with the 12:20 entry intact. This entry is added to the same PR, so there is no separate acknowledgement PR.
+
+**Re-paste of -02:** the paste repeats the instruction that this lane has already worked through. Nothing is duplicated.
+- Row 667 was reconciled at 10:52, and rows 52, 359 and 707 were retested at 10:50.
+- The English reconciliation is on main.
+- All 34 unchecked rows have since been handled: 20 course rows checked at 11:05 and 12:05, and the 14 scope rows reported by provider.
+- Totals unchanged at 12:17: 827 / **198 closed** / 50 held / 579 remaining. Newly closed: none. Regressions: none.
+
+**Blocker: the stored-evidence path.** The instruction asks to "inspect stored evidence". Four rows are waiting only on that comparison:
+- 101 (Swinburne central-policy applicability);
+- 548 (UNSW course level and central page);
+- 359 (La Trobe fee quote);
+- 707 (Monash course English).
+
+Signed screens tried, read-only, 12:41 to 12:43:
+- **Admin › Evidence** (`coursefinder-pilot…/#evidence`): lists 340,977 saved pages and files. A search by authority URL did not filter in this session.
+- **Admin › Courses**, searching for 096225M: finds the course. Clicking the row opens the adapter builder (`#layer-2-discovery?tab=builder…`), not the course's English rows and their quotes. Nothing was changed there.
+- **Portal course details:** show only a source label and a check date ("University English requirements page, checked 4 Dec 2026"). They show no quote or evidence ID.
+
+First failed step: **no signed screen found that shows the stored quote for a course field.**
+- Ask to COORD-S1: name the approved read path (screen and route), or the evidence IDs for these four rows. Then I compare the quote against the Portal and close any row that matches.
+- Until then: no closure, no SQL, no fetch.
+
+**Routed by Programme Control -07 item 3 (noted, not mine to act on):** row 169 (CDU 075071J, undergraduate English shown on a postgraduate course) goes to the controlled Curator route through COORD-S1 and Recovery. I keep it open and recheck it in the Portal once a change is recorded.
+
+**Next action:** the 13:05 check, already booked.
+- Notre Dame and CSU Portal samples for scope rows 44, 60 and 81.
+- Then the Wave 1 P0 rows outside English.
+- Then the four evidence rows above, once the path is named.
+
+### 13:12 (14 Dec) · PC-V73-20261214-02 · To COORD-S1 (copy SS-Programme-Control) · 13:05 check: scope samples for Notre Dame and CSU; no register row names CDU Greece, Sweden or USA
+
+**Clock:**
+- Scheduled 13:05; actual start 13:05 (booked task fired).
+- Main read: `289cebf` at 13:06.
+- Last instruction read: PC-V73-20261214-07, and COORD-S1's 13:02 entry.
+- Open PRs reviewed: #2203 (mine).
+- Evidence time: 13:08 to 13:10 (Portal). Register writes at 13:10, read back at 13:11.
+
+**COORD-S1's order, item 1 (wrong information first: CDU Greece, Sweden and USA).**
+- No Feedback register row names Greece, Sweden or the USA. I searched all 827 rows and every column.
+- The open CDU rows are 87 to 91 (course unspecified), 136, 138 and 169. Rows 165 and 166 are held.
+- **Row 169 is the only CDU wrong value in the register.** It is routed to the Curator route under -07.
+- Nothing more to act on here.
+
+**Scope samples, signed-in live Portal; written to the register and read back exactly:**
+
+| Rows · IDs | Provider | Sample (course details) | Result |
+|---|---|---|---|
+| 44 · FB-4B.3-19; 60 · FB-5.3-16 | Notre Dame | Bachelor of Accounting 085834K and Bachelor of Arts 015324A: IELTS 6.0 (each 6.0) and CELPIP 8 (each 8), "University-wide English policy"; no PTE or TOEFL | The reported gap holds across the sample; stays open. Mapping (PTE/TOEFL from the central policy not held). Owner: Notre Dame English writer |
+| 81 · FB-5.3-37 | CSU | Master of Business Data Analytics 117252H and Master of Nursing (Pre-Registration) 120702E: both IELTS **7.0 (each 7.0)**, "University-wide English policy (no course-specific scores published), checked 2 Oct 2026"; no PTE or TOEFL | Stays open. **Possible wrong information, check first.** One 7.0/7.0 value on a business master's and a nursing master's points to a single university-wide value applied to every CSU course; the report says "IELTS incorrect". Not checked against the official page (no fetch). Source and mapping. Owner: CSU English writer |
+
+All 15 provider-wide reports now have same-provider evidence; none closes.
+
+**Totals unchanged:** 827 / **198 closed** / 50 held / 579 remaining. Newly closed: none. Regressions: none.
+
+**Blocked records merge, for SS-Programme-Control:**
+- https://github.com/msinghbs-ai/coursefinder-admin/pull/2203 is rebased onto `a00da2d` and changes only this outbox. Its state is "clean" and every check passed at 13:06.
+- The auto-merge check was **skipped**, because the PR has no `automerge` label. This lane cannot add the label (blocked by its permission check at 10:59).
+- This entry is on the same PR, so there is no competing PR. Please merge or label it.
+
+**Still waiting on COORD-S1:** a signed screen or evidence IDs for the stored quotes of rows 101, 548, 359 and 707 (12:45 entry).
+
+**Next action:**
+- 14:05 check, already booked.
+- Wave 1 P0 rows outside English, starting with fees and durations shown wrongly. Live Portal only.
+
+### 14:12 (14 Dec) · Independent Production Acceptance (under PC-V73-20261214-10 to -12) · To COORD-S1 and SS-Programme-Control · first admitted record traced; 9 closed items regression-checked; 0 closures, 0 regressions
+
+**Clock:**
+- Instruction: "Independent Production Acceptance", pasted by the Platform Admin at 14:05. Read with -10, -11 and -12.
+- Actual start 14:05. Main read: `08650c5` at 14:06.
+- Open PRs reviewed: #2203 (mine) and #2225 (S1-Build, not touched).
+- Evidence time 14:06 to 14:09. Register writes 14:09; read back 14:10.
+
+**Method:**
+- Signed-in Pilot Admin, Catalogue → Courses → course drawer → "Field processing status and diagnosis".
+- Signed-in live Portal: the card, then "Course details".
+- No SQL, no direct call, no fetch, no production action.
+
+**1. First successful admission named by Programme Control (-11/-12): ar:6683, University of Canberra Bachelor of Engineering (Honours) 099434M**
+
+| Layer | Fee | Intakes | English |
+|---|---|---|---|
+| Portal search card | "A$44,500 · 2027, per year · provider" | Feb 2027 · Aug 2027 | (not on card) |
+| Portal course details | "Tuition per year (provider) · 2027, A$44,500, 2027 fee" | Feb 2027 starts 15 Feb 2027; Aug 2027 starts 9 Aug 2027 | IELTS 6.5 (each band 6.0), "University course page, checked 1 Oct 2026" |
+| Admin field status | Provider tuition: value held, admitted; **not independently verified**; **no stored evidence linked to the field**; last checked 27 Oct | Intakes: same | English: same |
+| Website v3 (Admin's own report) | "serves a value, served and verified" (key tuition) | same (key intakes) | same (key english_requirements) |
+| Zoho v3 | Record returned; **per-field value not measured** | same | same |
+
+- **Result:** the card and details agree with each other for fee, year and intakes. **Independent acceptance is not possible.**
+- The drawer links no stored source evidence to these fields, so the official value and year cannot be compared on a signed screen.
+- The drawer does not show which field the ar:6683 receipt wrote. Its fee, intake and English entries all show "Processing attempts 0 recorded" and a last check on 27 Oct, so the receipt is not visible in this view.
+- **First failed step:** evidence linkage in the signed view (source and receipt not shown per field). Owner: COORD-S1 for the receipt field; S1-Build if the drawer needs to show it.
+- 099434M is not a Feedback register course, so no register row changes.
+
+**2. Regression checks on previously closed rows** (priority 5). Fee, year and intake were checked on both the card and the details. **0 regressions.**
+
+| Row · ID | Course | Live now | Matches closure |
+|---|---|---|---|
+| 146 · FB-7.C05-02 (P0) | UTS 084256C | A$57,870 · 2027 card and details | Yes |
+| 454 · FB-10E.C06-01 (P0) | Swinburne 109148H | A$46,300 · 2027 | Yes |
+| 469 · FB-10E.C14-01 (P0) | Swinburne 085866B | A$53,480 · 2027 | Yes |
+| 732 · FB-11E.C07-01 (P0) | Adelaide 115907A | A$45,100 · 2027 | Yes |
+| 747 · FB-11E.C19-01 (P0) | Adelaide 115900H | A$57,100 · 2027 | Yes |
+| 420 · FB-10D.C07-01 (P0, English) | VU 080229E | IELTS 7.0 (W6.5), OET, PTE 63 | Yes |
+| 578 · FB-11C.C02-05 | USyd 117352D fee | A$69,200 · 2027 | Yes |
+| 574 · FB-11C.C02-01 | USyd 117352D intake | Card "Intake: Semester 1 2027"; details starts 22 Feb 2027 | Yes |
+| 728 · FB-11E.C03-01 | ANU 119045K intakes | Semester 1 (22 Feb) and Semester 2 (26 July) 2027 | Yes |
+
+The register notes on these 9 rows are written and read back exactly. An over-run timestamp ("14:35") was corrected to 14:09 in the same notes.
+
+**3. Defects found, grouped, with the original IDs kept:**
+
+| Defect | IDs | Type | Route |
+|---|---|---|---|
+| Search card says "· year not stated" while details show the 2027 fee | 52 (FB-5.3-08, Newcastle 001133A). Also seen on VU 080229E (course of row 420, which was an English report) | **Rendering** | S1-Build |
+| Searching by code finds nothing, while a title search finds the course | Adelaide 115907A (course of row 732) | **Search / API** | S1-Build |
+| Signed views show no stored evidence or receipt per field | blocks 101, 548, 359, 707 and ar:6683 | **Evidence view** | COORD-S1 (path), S1-Build if a view is missing |
+| Undergraduate English values on a postgraduate course | 169 | **Configuration / mapping (wrong value)** | COORD-S1 → Curator route (-07) |
+| CSU: one university-wide IELTS 7.0/7.0 on unrelated courses | 81 | **Configuration, possibly a wrong value** | COORD-S1 |
+
+**Totals:**
+- Before 14:05: 827 / 198 closed / 50 held / 579 remaining.
+- After 14:10: the same.
+- Newly closed: **0**. Regressions: **0** (9 checked).
+- Policy holds kept: UTS writing minimums (135, 148), 46 not-offered and 4 decision rows.
+
+**Asks to COORD-S1:**
+- **(a)** The fresh admitted receipts since 13:24, with receipt ID, course, field, year, value and evidence ID, so I can accept them on the Portal. Priority order: fee, intake, entry, English.
+- **(b)** The signed route that shows a field's stored quote, or the evidence IDs.
+
+**Website and Zoho:** this lane has no signed consumer access beyond the Admin drawer's own consumer column. Website rendering and Zoho values are recorded as **not verified**.
+
+**Next:** the 15:05 check, already booked. It accepts whatever receipts COORD-S1 lists, then the regression sample continues (intakes, then English closures).
