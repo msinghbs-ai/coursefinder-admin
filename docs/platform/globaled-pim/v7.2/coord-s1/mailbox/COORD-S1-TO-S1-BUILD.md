@@ -3296,3 +3296,110 @@ So any requeued claim drops out of its own offer trace. Offers 14, 16, 18, 22 an
 2. Whether the trace fix (0a) rides the approved Engine-AdmissionStageTrace or waits for the new scope.
 3. Approval of step 0.
 4. Then naming the revised scope.
+
+## 14 Dec 2026 · 22:35 AEDT · To the Platform Admin and SS-Programme-Control · v7.4 delivery re-estimate (resource-loaded, milestone-based)
+
+Records only: msinghbs-ai/coursefinder-admin (this entry; no separate planning document). **No production change, nothing commissioned.**
+
+### Re-estimate: resource-loaded delivery plan for working admission and v7.4 (answers the Platform Admin's 22:33 challenge)
+
+**Basis: measured today** (Pilot GitHub API and records):
+
+| Measure | Today's value |
+|---|---|
+| Pilot PRs merged | 12 |
+| Pilot PR, opened to merged | 10 to 30 min |
+| s1955: pickup → PR opened → merged | 18:53 → 19:26 → 19:36 |
+| s1954 | PR 18:29, merged 18:38 |
+| CI "Test evidence" | 9.4 min |
+| Deployed UAT | 2 to 3 min |
+| Rolled-back migration dry run | under 1 min |
+| Deploy on merge | about 0.5 min |
+| S1-Build admin records in 12 hours | 39 |
+
+**Hours below are S1-Build engineering hours.** S1-Build is the sole Pilot integrator, so its hours are the critical-path resource. Observation, approval and acceptance windows are listed separately.
+
+**My earlier "4 to 6 months" for wider v7.4 is withdrawn.** It assumed:
+- one lane for everything;
+- per-PR approval waits;
+- acceptance of each Admin parity screen by people.
+
+None of these needs to hold (see M6).
+
+#### Assessment of the Platform Admin targets
+
+| Target | Verdict | Engineering hours | What actually limits it (evidence) |
+|---|---|---|---|
+| Function inventory, 2 h | **Achievable** for the export plus classification. **3 h** if each KEEP or RETIRE needs live caller evidence | 2 to 3 | The existing read-only "Database function snapshot" workflow (by name pattern). Live call activity needs an S1-Build live read (function call statistics and the component register). 184 admission functions in git; 94 in-place-edited migrations, so git alone is not enough |
+| Trace correction, 4 h | **Achievable** | 3 to 4 | The fix is local to the tick: claimed ids captured at claim; trace failures counted; reconciliation over `admission_trace_events`. The release path is about 1 h (today's measured releases) |
+| First governed admission, 16 h | **Achievable only if a UniFinder operator starts now and the evidence passes.** The engine is not the limit: the existing path admitted 5 Canberra fees in the 02:00 hour | 0 to 2 (S1-Build follows the key) | Critical path: (1) a Platform Admin paste to Recovery; (2) Sydney HDR rows passing their **international-view** proof, which is not stated on the page (Recovery 19:49); (3) the fee-band evidence being sufficient. If both fail on evidence, 16 h fails **for data reasons**, not engineering, and the next PC-V73-29 candidate is needed |
+| Minimum consolidated admission, 4 days | **Achievable in engineering** (about 45 to 50 h) | 45 to 50 | Acceptance needs: the eligible input above; two productive unattended cycles (hours); consumer verification. **The read-only consumer path decision has been open since this morning.** Risk: a fresh database rebuilt from the baseline may not run cleanly. The rebuild workflow last ran 10 Oct (about 5 min); the baseline is 19 Nov plus 791 migrations |
+| Complete admission consolidation, 3 weeks | **Achievable for switching every duplicate route off.** Physical removal lands in week 5 (14-day `hygiene.retire_after_days`, paste file only) | 95 to 110 | Serial integration (one release at a time, main green). S2-Admission-Shadow takes the fixture and test work in parallel offline (about 30 to 40% of the hours) |
+| Wider v7.4, 6 weeks | **Achievable with three lanes and batched approvals by name.** About 8 weeks with one UI lane | 280 to 380 across lanes | The binding constraint is legacy Admin parity for 36 remaining destinations (C6 delivered 3 native-partial in about one session) and Rule 0 named approval per Pilot PR. Batch the approvals per milestone |
+
+#### Milestones, owners and hours
+
+| M | Deliverable | Reused | New | Owner (hours) | Depends on | Proof |
+|---|---|---|---|---|---|---|
+| **M0** (H+2 to 3) | Live admission function snapshot; canonical files; KEEP / CHANGE / CONSOLIDATE / RETIRE with live callers | Snapshot workflow; #2323 list | Classification commit | S1-Build 2 to 3 | Platform Admin approval of the live read | Snapshot md5 manifest; drift check run |
+| **M1** (H+4) | Trace correction live | s1954 trace; `admission_trace_events`; S2 `diagnose.test.mjs` | Claimed-id capture; failure counter; reconciliation check | S1-Build 3 to 4 | M0 (or the s1955 body in git: the tick is fully defined there) | Signed read: 0 offers missing items across a retry; reconciliation 0 gaps |
+| **M2** (H+16) | **First governed admission:** one missing 2027 field, receipt, canonical read-back, Portal view | Existing writer, validator and receipts; PC-V73-30 calendar decision; fee-band route | None | Recovery 2 to 4 (config); S1-Build 1 (follow the key); COORD-S1 1; Feedback-Closure 1 | **Platform Admin paste to Recovery now**; evidence passes | Receipt id; live row equals the receipt; validator valid; Portal shows the value; ledger counts it once |
+| **M3** (Day 1) | Field-level settlement live (approved PC-V73-28) | S2 intake eligibility prototype and fixtures | Live writers and gates; fee-correction policy branch | S1-Build 8 to 10; S2 4 (fixtures) | M0; **fee-correction policy decision** | Additional July admitted with February kept; identical dates skipped; real triggers fire |
+| **M4** (Day 2) | `admit_submit_v1` (submit = record a proof), plus retention check in the validator | S2 idempotency contract and `verify.mjs` query | Route-tagged proof insert; T+n retention | S1-Build 10 to 12; S2 4 | M3 | Duplicate gives 0 mutations; lost acknowledgement gives 1 receipt; retention detects 5 corruptions with no trace dependency |
+| **M5** (Days 3 to 4) | **Minimum consolidated admission accepted:** ledger, restoration route, writer-concurrency tests, scenarios G1 to G15 on a rebuilt database | Ledger tables; S2 harness; baseline rebuild workflow | Restoration item class; harness on real schema | S1-Build 20 to 24; S2 8; COORD-S1 4 | M4; rebuild runs clean; consumer path decision | All 15 scenarios pass in rehearsal; two unattended productive cycles; COORD-S1 independent check |
+| **M6** (Weeks 2 to 3) | Every duplicate admission route becomes a submitter or is switched off; C23 merged into the validator; one applier per field; per-route modes; links, descriptions, deadlines and duration in the queue | `d74_link_batch_v1` (batching proven); validator; D74 writers | Conversions (see split below) | S1-Build 95 to 110; S2 30 to 40 (fixtures) | M5 | Each route: Compare (same inputs, writes off) then New; 0 duplicate receipts; register `retiring` |
+| **M7** (Weeks 2 to 6, parallel) | Legacy Admin retired per destination at parity (36); `layer1-ca-*` (32) moved to configuration; tests consolidated per stage; one v7.4 document | C6 pattern; parity spec; `layer1-declarative-runner` | Screens; configurations | UI lane 110 to 180; Layer 1 lane 60 to 80; S1-Build 20 (tests); PC 6 (document) | Batched named approvals; S1-Build integration slots | Parity spec per destination; CA output parity per source; register updated |
+
+**M6 split (S1-Build hours):**
+
+| Item | Hours |
+|---|---:|
+| Links into the queue | 8 |
+| Descriptions | 6 |
+| Deadline and duration | 6 |
+| Bulk | 4 |
+| On-demand (coverage-sweep edge) | 6 |
+| Reader admits | 3 |
+| `coverage_apply_course_v1` (12 callers) | 12 to 16 |
+| MDG cycle | 4 |
+| Layer 3 | 4 |
+| C23 into the validator | 6 |
+| Modes | 4 |
+| Applier per field | 8 |
+| Retirement register and paste files | 4 |
+| Stage tests | 8 |
+| Releases | 10 |
+
+#### Minimum demonstrable result every 24 hours
+
+| By | Demonstrable |
+|---|---|
+| H+4 | M0 and M1 live: inventory with live callers; trace correction signed |
+| H+16 | M2: first governed admission end to end, with Portal view |
+| Day 1 | M3: an additional intake admitted beside an existing one |
+| Day 2 | M4: duplicate and lost-acknowledgement scenarios at zero extra mutation; retention audit live |
+| Day 3 | Restoration route; writer-concurrency tests green |
+| Day 4 | M5 accepted: 15 scenarios plus two unattended cycles |
+| Days 5 to 15 | One route converted or switched off per day, plus at least one Admin destination at parity per day (UI lane) and about two CA sources per day (Layer 1 lane) |
+| Day 21 | M6 complete: one admission path |
+| Week 5 | Paste-file removals |
+| Week 6 | M7 complete; single v7.4 document issued |
+
+#### Unavoidable dependencies (not engineering)
+
+1. **Platform Admin paste to Recovery for M2 now.** Nothing else produces a governed admission tonight.
+2. **The fee-correction policy** (Layer 4 or hold) for M3.
+3. **The read-only consumer verification path,** open since this morning, for M5 acceptance.
+4. **Batched named approvals:**
+   - one for M0 to M5 (Engine-AdmissionSingleQueue);
+   - one for M6;
+   - one per M7 lane.
+   Per-PR approval would add hours per release.
+5. **The timeout family** (rollup failures 8 → 16; weekly deployed run 19 failures). If `main` turns red, only `main-green-fix` PRs may merge, which stalls every milestone. S1-Build should fix it inside M1 to M3 slack.
+
+**Not compromised:**
+- Rule 0 and GOLD2;
+- manual locks and G3;
+- rolled-back rehearsal and green main;
+- the 14-day retention before any drop;
+- F-OPS.07 acceptance.
