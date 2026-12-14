@@ -1821,3 +1821,143 @@ Scope: generic UI, engine and consumer verification; no university work. Evidenc
 ## 14 Dec 2026 · 10:23 AEDT · PC-V73-20261214-01 · S1-Build: time correction
 
 In the 10:22 entry, every "09:19:58" should read **10:19:58 AEDT**: the capture manifest records `2026-12-13T23:19:58Z`. The 10:22 entry also names the failed new Admin capture at 10:16, which is correct (run 49177652844 started `23:16Z`). No figure changes.
+
+## 14 Dec 2026 · 10:58 AEDT · PC-V73-20261214-02 · S1-Build: Layer 1 isolated from faults; Melbourne India; UWA band_ladder; open tests
+
+RM0 ENG-PC-20261214-CLOSE73-RM0 (reused). Continues PC-V73-20261214-01 (S1-Build 10:11, 10:14, 10:22 and the time correction; COORD-S1 10:35 and 10:39; Recovery 10:17 to 10:33 read first).
+- **No SQL. Nothing resumed, started, captured, spent or changed.**
+- **Signed screens:** Pilot branch `ui-review-snapshots`:
+  - `snapshots/20261213-2351-run70` (commit `999a5310e`, captured **10:51:04 AEDT**);
+  - `snapshots/20261213-2354-run71` (`83ba6b517`, **10:54:16**);
+  - `snapshots/20261213-2356-run72` (`abc66d63a`, **10:56:46**).
+- **Source:** Pilot `d9a35920ff`.
+- **F1, F2 and F3 below are engineering findings, kept separate from production acceptance (F-OPS.07 and P0 stay open).**
+
+### 1. Layer 1: paused work against genuine faults
+
+**The 13 Layer 1 automations** (Scheduled jobs › Automations › Layer 1 register, 10:54:16). Every one shows **Paused · Not run yet · 0 runs and 0 failures in 24 h**. They are held by the 3 Dec incident pause: maintenance panel "DRAINING … since 3 Dec 2026, 10:41 am. Reason: P0 incident 20261203-1014 … pause all enrichment jobs", 136 jobs switched off. The Jobs tab's newest run of 43,517 is **3 Dec 2026 09:49**.
+
+| # | Automation (schedule) | Sources it serves (from its own description on the screen) | State |
+|---|---|---|---|
+| 1 | NZ international-enrolment flag from NZQA (every 10 min) | NZQA Education Organisations | held |
+| 2 | Canada international-enrolment flag from the IRCC DLI list (daily 06:17) | IRCC Designated Learning Institutions | held |
+| 3 | NZ polytechnic transition re-check (daily 14:41) | NZQA provider search: organisation type | held |
+| 4 | Register refresh scheduler (hourly at :05, 20 a run) | every scheduled register and statistics source (weekly and monthly rows below) | held |
+| 5 | Register run driver (every minute, 3 a run) | moves the running refreshes of row 4 forward | held |
+| 6 | Register auto-ingest (hourly at :34) | ingests new register files when they appear | held |
+| 7 | Register end dates (CRICOS) (daily 15:41) | CRICOS Providers, Courses and Locations | held |
+| 8 | New statistics editions (monthly, day 5, 13:41) | QILT ESS, GOS, GOS-L and SES; PRISMS | held |
+| 9 | Layer 1 housekeeping (daily 14:17) | all register rows (tidy-up) | held |
+| 10 | Institution type (daily 14:47) | CRICOS institution type, TEQSA categories, NZQA organisation type | held |
+| 11 | Link ranked universities to providers (hourly at :37) | ARWU, THE, QS | held |
+| 12 | Ranking editions: new edition or stale import (daily 15:14) | ARWU, THE, QS | held |
+| 13 | Re-infer parser specs (hourly at :41, 3 a run) | sources with no parser (Carleton) | held |
+
+**The 57 sources** (Layer 1 Register, 10:51:04): 20 need attention, 0 running, 1 due, 20 paused, 16 healthy. Classes:
+- **held:** every scheduled source, because its automation is paused;
+- **stale:** held and past its own schedule;
+- **failed:** the last attempt before the pause failed;
+- **manual:** runs only when a person starts it;
+- **unknown:** the row drawer, which holds the error text, edition due and affected keys, was not opened by the capture.
+
+| Source (country, type) | Last run (as shown) | Schedule | Class | Next safe action |
+|---|---|---|---|---|
+| CRICOS Providers, Courses and Locations (AU, register) | completed 2 Dec 06:56 | weekly, next 9 Dec (passed) | **stale, held (due)** | first on resume; nothing now |
+| CRICOS Institutions: institution type (AU) | completed 5 Nov 20:35 | weekly, next 17 Dec | **stale, held** (needs attention) | on resume |
+| TEQSA National Register: provider categories (AU) | completed 19 Nov 22:35 | weekly, next 17 Dec | stale, held (needs attention) | on resume |
+| NZQA Education Organisations (NZ) | **failed 2 Dec 07:24** | weekly, next 9 Dec (passed) | **failed, then held** | error unknown on screen; owner S1-Build to read the drawer before any resume |
+| NZQA provider search: organisation type (NZ) | completed 3 Dec 01:35 | weekly, next 17 Dec | held (needs attention) | on resume |
+| Ontario public college programmes / APS (CA, paused source) | **failed 28 Nov 11:14** | monthly, paused | failed, source paused | none |
+| 10 Canadian college and IRCC sources (Algonquin, Cambrian, Conestoga, Durham, Georgian, IRCC DLI, Manitoba, Mohawk, Niagara, Sheridan, Yukon) | completed 8 Nov (Georgian: not run) | monthly, next 7 Jan 2027 (7 Dec run missed) | held (needs attention; reason unknown) | on resume |
+| ARWU 2026 (global) | completed 22 Nov 15:40 | yearly, next 22 Nov 2027 | held (needs attention) | none due |
+| UAC, VTAC, Study Australia, Migration Tasmania (AU) | not run | manual | **manual** (needs attention) | a person, after the pause |
+| 20 paused sources (Fair Work, Carleton (no parser yet), ECCC, IRCC permit rules, Job Bank, Ontario, Statistics Canada, Met Office, ONS × 2, CSO × 2, Irish immigration, Met Éireann, MBIE, NIWA, Stats NZ, BLS, NOAA, US Census) | not run (Ontario failed) | manual or paused | **held at the source** (paused before or apart from the incident) | none |
+| 16 healthy sources (ABS, BOM, PRISMS, Home Affairs, JSA, LIN 19/198, QILT × 4, SATAC, UKVI, QS, THE, Immigration NZ, USCIS) | 19 Nov or earlier | monthly or manual | **held** (monthly sources due 19 Dec; not yet stale) | none now |
+
+- **Owners:**
+  - COORD-S1 keeps the register (REGISTER-INDEX).
+  - S1-Build owns the NZQA failure and any parser fault.
+  - The Platform Admin alone decides the resume (incident 20261203-1014). **Nothing was resumed.**
+- **Unknown, exactly:** error text, edition due, last accepted edition and affected keys per source. They are in each row's drawer, and this capture tool cannot open drawers. Whether the drawer data is current also needs a person's signed look or a capture-tool change (owner S1-Build).
+
+**Genuine faults, isolated from the pause:**
+
+| Item | Signed evidence | Paused or genuine | First failed step | Owner and next action |
+|---|---|---|---|---|
+| `validator-batch` | Platform health 10:50: "Broken … ran out of time; 96 failures in the last 24 hours"; job table: degraded, failing, heartbeat 10:22, next 10:37 | **genuine** (an active job, not paused) | the validator run exceeds its time limit on every run, so receipts wait unvalidated (consistent with bulk receipt 5272 having no own validation) | S1-Build. Scope **Engine-ValidatorBatchBound** below. The timing statement is not on screen; it needs the run's redacted error. |
+| `lessons-hold` | 08:11 and 09:13 checks: last runs "ran out of time", 4 failed and 20 unmeasured in 24 h; **not listed on the 10:50 health page** | genuine (active job) | time limit | S1-Build. Recheck at the next -09 run before scoping; if it repeats, the same time-bound pattern as validator-batch. |
+| Deterministic fee, intake and deadline reader | Health 10:50: "6 of 11 tried in the last 60 minutes failed" | **genuine but not yet diagnosed** | unknown: the Technical details fold, which holds the raw messages, is not opened by the capture tool | S1-Build. No scope until the error class is seen. |
+| Course list pages stuck since 3 Dec 05:03 | Health 10:50 | **paused** (Course pages area: 15 automations, 15 paused) | — | none (held by the incident) |
+| HTTP 500 on Platform health | console, 10:51 capture | genuine (display) | unknown read | S1-Build, with the timeout banner of earlier checks |
+
+### 2. Melbourne India: queued re-read since 7 Dec, 0 tries
+
+- **Recovery's 10:17 trace (signed screens):** the two Melbourne India sources (CBSE and ISC; State Boards) show "Reading · 0 tries"; 182 sources platform-wide are "Reading".
+- **What starts a queued entry read (source):** job `entry-matrix-read` (`security.entry_matrix_fire_v1`, s1120). It sends a worker call only when:
+  - the job runs;
+  - `security.ai_use_allowed_v1('entry_matrix')` is true;
+  - the provider is enabled.
+- **Two independent holds, each enough to give 0 tries:**
+  1. the 3 Dec enrichment pause (136 jobs off; the Jobs tab's newest run is 3 Dec 09:49; the queue was set on 7 Dec, after the pause began);
+  2. the AI hold: Models & services (signed 10:19:58) shows service "Entry requirement matrices (provider pages)" **"Held: balance reading too old"** (13,819 minutes against a 90-minute limit), last used 10 days ago (failed).
+- **Class: held, not an engine fault.** The screen does not say why ("Nothing to start right now"), which is a display gap; it is not scoped separately.
+- **Withdrawals not reinstated.** The 18 India rows stay withdrawn; the re-read must run first.
+- **Ambiguous titles stay in Layer 4:** "Commerce", "Arts" and "Science" are partial titles.
+- **First-column exact unique course matching:**
+  - **Exists downstream:** `security.entry_course_link_v1` (s741, s1252) links a row's printed course label to exactly one active course of the provider by exact title **and study level**, reads protected manual decisions first, never links a twin, never overwrites. The grid readers (`entry-grid.ts`, the ruled-PDF grid) pass the printed course label to it.
+  - **Missing in the mapped table reader:** `aer-table-map.ts` sets `course_name: null` in every shape (label_by_level, band_ladder), so it has no way to name a course column.
+  - For Melbourne this would not help either: the page prints no level, and partial titles go to Layer 4 under GOLD2.
+  - **Rule 0 item 4 line, for COORD-S1 and the Platform Admin:** the entry mapping has no key for "this column is the course name"; adding one is a reader capability (generic code), not configuration.
+
+### 3. UWA: does the mapped band_ladder path already produce row quotes? (local fixture, no network or database)
+
+The real `aerTableMapRead` (Pilot `d9a35920ff`), run under Node on the stored UWA page (Pilot fixture, decompressed MD5 `54e3be9d…`). Runner and MD5s: [`evidence/s1build/`](../../../v7.3/evidence/s1build/README.md).
+
+| Mapping (header words, fixed country) | Rows | Dropped | Completeness | Example quote (as printed) |
+|---|---:|---:|---|---|
+| India, "All-India Senior School Certificate" | 8 | 0 | complete | "ATAR Equivalent: 70 \| All-India Senior School Certificate Points: 9.0" |
+| Canada, "Canadian High School" | 7 | 0 | complete | "ATAR equivalent: 70 \| Canadian High School Points: 60" |
+| **Kenya**, "KCSE Points" | **9** | 0 | complete | "ATAR equivalent: 75 \| KCSE Points: 60" |
+| China, "Gao Kao overall" | 0 | 8 `unreadable_minimum` | incomplete | "Gao Kao overall score of 750: 488 to 491" |
+| **Ireland**, aggregate table (reader index 13; the header names no country) | **0** | 9 `unreadable_minimum` | incomplete | "Aggregate: 330 to 339" |
+| Country from the page address | 0 | — | incomplete | "the page address names no country" (one page for all countries) |
+
+- **Answer: yes for plain ladders.** Each row's quote is two printed cells, and every quote is on the page.
+- **Kenya:** dropped by the current read only because no mapping points at its table. That is **configuration** (UniFinder via COORD-S1, one mapping row; GOLD1).
+- **Ireland and China:** print ranges as "N to M"; band_ladder accepts only "-" or "–", so they drop as `unreadable_minimum`. That is **generic reader code**.
+- **Also:** the qualification name comes from the page's `h1` ("International and overseas qualifications"), not the table's own header.
+- No course is inferred (`course_name: null`).
+- **Ireland's table is found by position only.** Its header names no country, and a second "Aggregate" table exists, so a positional mapping is fragile on page change. A mapping key that anchors a table to its heading would be a reader capability. Noted, not scoped.
+
+### 4. F2: proof of the supersession path
+
+- **Permitted signed exports searched:**
+  - Pilot fixtures `tests/fixtures/aer-qualification-first/live/public.svc_entry_matrix_record.sql` and `security.entry_matrix_review_apply_v1.sql` (11 Nov 2026);
+  - the daily component register snapshot (13 Dec 09:17 UTC).
+- **Result:** the 11 Nov exports are **not** the bodies s1776 edited. MD5 `16253ffa…` against s1776's precondition `0d8968e7…` (record), and `80c97f18…` against `e63f2c4d…` (review apply). The functions changed between 11 Nov and 7 Dec. The register snapshot carries no definitions or checksums.
+- **Exact missing proof:** the live bodies after s1776 of `svc_entry_matrix_record`, `entry_matrix_review_apply_v1`, `aer_reread_v1`, `admin_entry_matrix_reread`, `entry_matrix_gate_v1`, and any function that sets an earlier run's active entry row to superseded. **The transition "approved row superseded before its replacement is approved" is therefore unknown.** No definition query was made.
+
+### 5. Open tests
+
+- **12 Admin journeys and roles (desktop and 412 px):** the 10:22 split stands (6 partial, 1 read-only, 5 placeholder plus #/owners; mock-only tests; no signed evidence). The original helper was not rerun.
+  - **The intended shell, from source:** the new Admin renders `.shell`, `.top .who .pill` (role label) and `#admin-nav`, and a lower rank sees "This screen needs a higher role than yours."
+  - The shared helper waits for `[data-ui-admin-nav]`, `.m-role-pill` and `.m-release-pill`, which only the old Admin renders.
+  - Signed role checks are expressible against those markers, but need a test-harness change (scope UI-AdminSignedAcceptance; proposal only).
+- **Layer 3 effective limits (10:51 banner, unchanged since 10:19):** adapter AI allowance 0 of 0 proposals and US$0.00 of US$0.00; paid services held on a stale balance reading; ceiling US$10, spent US$0.00. No paid call made.
+- **Run 439 receipts 234383–234387:** **no approved read-only consumer path exists**: no workflow, script or screen in Pilot reads Website v3 or Zoho v3 for a receipt, and no key was transferred. API and render proof for both channels: **not verified**. Owner: Platform Admin (an approved read-only path); S1-Build to run it when it exists.
+- **D47 lag, backlog and missed changes:** `website-sync-check` and `zoho-sync-check` are among the jobs switched back on during the pause (maintenance panel, 10:51). Their lag, backlog, oldest waiting revision and missed-event recovery are not on any signed screen. **Unknown per channel.** Proposal UI-ConsumerSyncHealth.
+
+### 6. One bounded scope per genuinely generic fault (proposals only, none started; each needs its own named approval)
+
+| Scope | Fault | Bounded change |
+|---|---|---|
+| **Engine-ValidatorBatchBound** | validator-batch runs out of time on every run (96 a day) | the run stops cleanly at a setting-bound size and time, keeps a cursor, and the next run resumes; spec on a fixture backlog |
+| **Reader-BandLadderRanges** | band_ladder drops "N to M" ranges and names the qualification from the page title | accept "N to M" as a range (as "N–M" is); qualification from the table's own header when the mapping says so; spec on the stored UWA page (Ireland 9 rows, China 8) |
+| UI-AdmissionDiagnosticsCohort, Engine-UnchangedContentRest, Engine-EntryRowPersistence, UI-AdminSignedAcceptance, UI-ConsumerSyncHealth | as at 10:14 and 10:22 | unchanged; Engine-EntryRowPersistence stays blocked on the missing F2 proof |
+
+**Paused, not faults (no scope):** the 13 Layer 1 automations, Course list pages, and the Melbourne, UTS and Wollongong queued entry re-reads (enrichment pause and AI hold).
+
+**Next:**
+- The -09 check at minute 10 rechecks `lessons-hold` and the reader failures.
+- S1-Build picks up any named approval, signed export or read-only consumer path as soon as it exists.
+- UniFinder (via COORD-S1): Kenya's mapping row for UWA.
