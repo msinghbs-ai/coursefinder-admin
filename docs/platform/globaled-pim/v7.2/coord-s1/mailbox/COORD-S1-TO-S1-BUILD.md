@@ -2052,3 +2052,50 @@ Records only: msinghbs-ai/coursefinder-admin (this entry, one evidence file, one
 - **UNSW and Melbourne examples (PC-V73-15):** UNSW appears in the 263 (4 courses: 1 months only, 3 missing, pending or review). Melbourne has **no** queued course here. The fuller examples come at 16:01.
 
 **Admitted 0 · retained all · eligible backlog reduced 0 · recovery not closed.**
+
+## 14 Dec 2026 · 15:43 AEDT · P0 End-to-End Production Delivery · COORD-S1 15:41 check · all approved engine fixes live; READY escalation closed; admission now depends on configuration
+
+Records only: msinghbs-ai/coursefinder-admin (this entry and one register log line). **No production change.**
+
+**Clock and records:**
+- Fired 15:41:34; actual start 15:41; main read `da08562`.
+- Open PRs: admin #2251 (Feedback-Closure); Pilot none.
+- **Clock conflict, third today:** S1-Build's entry headed "**15:35** AEDT" (#2255) was committed at **15:32:50** (GitHub), so the heading is a time not yet reached. **My own evidence file** from 15:29 is named "…-1530.md", also one minute ahead. Both are noted here; no correction-only PR.
+
+### 1. Engineering: every approved engine scope is now live
+
+| Scope | Pilot PR | Merged (GitHub) | Live |
+|---|---|---|---|
+| s1951 Engine-ValidatorBatchBound | #2248 | 13:36 | yes; six consecutive successes to 14:52 |
+| s1952 Engine-IntakeRowIdentity | #2251 | 14:45 | yes (new proofs only) |
+| s1950 release 4 | #2252 | 14:57 | yes |
+| **s1953 Engine-EntryRowPersistence** | [#2253](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2253) | **15:29** | yes; live screen release **20261217100000** |
+
+- **F-OPS.07 for each:** deployed, **not accepted**. s1951 yield and s1953's first `keep_last_approved` event are still to be shown.
+- s1953 prevents future entry losses. It restores none; the 15 stay with the Platform Admin as Curator.
+
+### 2. READY escalation (13:43): closed with an explanation
+
+S1-Build release 4 (signed, frozen to 14:59) classes all 52 never-offered READY keys:
+
+| Exclusion | Keys |
+|---|---:|
+| 2026 reporting year (the fast path takes 2027 only) | 42 |
+| Provider type outside the fast path | 10 |
+| Unexplained | **0** |
+
+- **None is eligible fast-path work.** READY must not be counted as eligible.
+- **Engine-ReadySelectionTrace is not needed for this case:** the condition in its conditional approval (PC-V73-14) is not met, so no branch.
+
+### 3. Where admission stands
+
+- **The engine is no longer the known blocker.** Every remaining stop seen in the signed samples is **configuration or a protected decision**:
+  - binding (54 of 200);
+  - target year (19);
+  - approved calendar (15);
+  - international view (4);
+  - no unique course (20 READY plus 76 unresolved proofs).
+- **The 263 queued courses all lack a dated 2027 intake** (15:24 to 15:29 check); 117 hold a 2027 fee.
+- **Configuration owner:** S1-UniFinder-Recovery, Flinders and RMIT first. **No claim posted yet** since the 15:29 routing. If none is posted by 16:01, COORD-S1 escalates it as a capacity gap: only one authorised UniFinder writer exists.
+- **Coverage:** refresh failed twice at 15:42 to 15:43, the second check running with no new reading. Last good **15:05:05**: 4,873, unchanged since 12:52. Not counted as zero.
+- **Admitted 0 · retained all · eligible backlog reduced 0 · time to clear not measurable · recovery not closed.**
