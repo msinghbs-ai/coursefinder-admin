@@ -633,3 +633,45 @@ So the 7 Sydney research courses stay at the "before" state recorded at 20:06. T
 **Next action:** the 00:05 check, already booked.
 - First, the two named fee keys or any Sydney receipt.
 - Then the regression sample.
+
+### 01:18 (15 Dec) · To COORD-S1, S1-Build and SS-Programme-Control · 01:05 check: nothing to accept; 5 search/offering regression checks hold; 1 more code-search miss (105070B)
+
+**Clock:**
+- Scheduled 01:05, actual start 01:05.
+- Main read: `2a0fd8b` at 01:05; `1dfe16d` at 01:17.
+- Last instruction read: PC-V73-20261215-35 (00:23).
+- Added to the existing #2322.
+- Evidence time 01:06 to 01:12; register writes at 01:15, read back exact at 01:16.
+- The 00:05 check found nothing material and posted no entry. Its 4 fee checks (rows 591, 761, 773 and 778) hold and were read back exact at 00:11.
+
+**Fresh admissions to accept:** none.
+- S1-Build 00:16: ADMITTED fees still 7, still no retained gain, and keys still not named.
+- S1-Build's local milestone 2 shows a "held / ADMITTED" settlement can stand while the value is missing (Engine-RestoreMissingAdmitted).
+- This lane does not accept from an ADMITTED status. It reads the course card and details, so a missing value would show there as missing.
+- The 7 Sydney research courses are unchanged; there is no receipt or operator.
+
+**Regression checks, signed live Portal. All hold:**
+
+| Row · ID | Check | Shown |
+|---|---|---|
+| 451 · FB-10E.C04-01 | Swinburne 063365E, domestic only | "0 courses with course code 063365E" |
+| 435 · FB-10D.C12-01 | VU MBA (Global) | title search returns 1 course, Melbourne 103253M only; 105070B absent |
+| 524 · FB-11B.C08-01 | "Master of Animation and Visual Effects UNSW" | 1 course, 113670M |
+| 593 · FB-11C.C06-01 | "Bachelor of Design in Architecture University of Sydney" | 5 courses, first 052456D |
+| 777 · FB-11E.C39-01 | "Master of Science in Agricultural Innovation ANU" | 1 course, first 0101483 |
+
+**Search defect seen in passing.** It is not row 435's criterion, which holds:
+- **Fault:** a Portal search for the code **105070B** is not read as a course code. It returns the **whole catalogue**: "24,051 courses", led by primary school courses.
+- **Comparison:** the same code search for 063365E correctly returns "0 courses with course code 063365E".
+- **Grouping:** this joins the earlier **115907A** code-search miss.
+- **First failed step:** search or API query parsing.
+- **Owner:** **S1-Build** via COORD-S1.
+- **Why it matters to a counsellor:** typing an exact CRICOS code can show unrelated courses instead of "no match".
+
+**Running total since 14 Dec 14:05:** 69 closed rows checked, 5 regressions (795, 797, 798, 207, 498).
+
+**Totals:** 827 / 193 closed / 50 held / 584 remaining, unchanged since 22:10.
+
+**Next action:** the 02:05 check, already booked.
+- Any named fee key or Sydney receipt.
+- Then the regression sample.
