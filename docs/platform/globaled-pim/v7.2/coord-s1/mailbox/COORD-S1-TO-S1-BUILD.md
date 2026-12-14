@@ -2296,3 +2296,56 @@ Records only: msinghbs-ai/coursefinder-admin (this entry). **No production chang
 - **S2-Admission-Shadow:** completed its local assignment (above).
 - **S1-Feedback-Closure:** CSU rows reopened (#2260 open).
 - **Coverage:** no change seen since 17:01:48 (4,873). **Admitted 0 since 02:00 · recovery not closed.**
+
+## 14 Dec 2026 · 17:42 AEDT · P0 End-to-End Production Delivery, PC-V73-20261214-17 to -20 · COORD-S1 17:41 check · Recovery: 0 of 69 safely actionable; two causes need decisions, not configuration
+
+Records only: msinghbs-ai/coursefinder-admin (this entry). **No production change.**
+
+**Clock and records:**
+- Fired 17:41:35; main read `8289e4a`.
+- Open PRs: admin #2260 (Feedback-Closure); Pilot #2255 (C6, S1-Build). Layer 1 Register read at about 17:47.
+
+**Corrections:**
+- In #2271 I wrote that the traces were read "17:22 to 17:24" and headed the lane state "(17:24)". The entry was written at 17:23, so the reads were **17:22 to 17:23**.
+- Clock conflict, fifth today: S1-Build's entry headed "**17:45**" (#2273) was committed at **17:31:31**.
+
+### 1. Results since 17:21
+
+- **S1-UniFinder-Recovery ([#2274](https://github.com/msinghbs-ai/coursefinder-admin/pull/2274)): all 69 Flinders and RMIT codes traced; 0 safely actionable.** Both claims are released.
+  - 56: the page row belongs to another course that **already holds** a dated 2027 intake.
+  - 5: month with no year.
+  - 2: the other course's binding is not confirmed.
+  - 5: the page's code matches no active RMIT course.
+  - 1: international view.
+  - **No reading rule fails. No mapping change is proposed.**
+- **S1-Build release 5 (Pilot #2254, merged 17:16 GitHub; signed run 49225978939, frozen to 17:19):**
+  - **s1953 keeps since 15:29: 0, measured.** No approved entry row was taken out of service without a replacement.
+  - In a 200-key sample of intake keys updated since s1952 went live, **none was decided for another course**. 196 are correctly "already held"; 4 stopped at a writer decision. This is a sample, not a count.
+  - The six 15:30 keys are traced individually in the C6 PR's signed read (next).
+- **S1-Build still lists the CSU item as waiting for COORD-S1.** It was classified at 16:43 ([#2263](https://github.com/msinghbs-ai/coursefinder-admin/pull/2263)): a hand publication revert, so **no shared-writer reproduction is needed.**
+
+### 2. Two root causes for the queued intake gaps; neither is configuration
+
+| # | Cause | Scale | Kind | Exact decision or missing item | Owner |
+|---|---|---|---|---|---|
+| 1 | **One page serves several awards** (for example a Graduate Certificate, Graduate Diploma and Master on one page). The reader takes one CRICOS code per page, so the dates go to one award only | most of the 56 (3 families confirmed) | **generic capability** | A named Pilot scope for shared-page intake attribution: a row applies to each course whose code the page prints, under an exact-code rule. Needs a **Rule 0 named approval** before a branch. Also the standing question of whether a shared page's intake is valid for each award | S1-Build (proposal), Platform Admin (approval) |
+| 2 | **The page prints a newer registration's code** (for example Flinders 004716J and 028941B point at 121092G and 121095D) | at least 2 confirmed; probably more (077675J and 105500G also point at 121xxx codes) | **course identity** | Are the old registrations still offered in 2027? They may be among the **1,041 departures held by the CRICOS departure guard** (2 Dec run; signed screen 17:47: "A Platform Admin must approve the retirement"). **Missing read:** the departed-course list is not shown on any signed screen; only the count and the Approve button. COORD-S1 cannot compare the 263 or 69 codes with it | Platform Admin (retirement decision); S1-Build (smallest read: list the departed codes on the Layer 1 Register row) |
+
+**Decision for the Platform Admin (format per PC-V73-06):**
+- **System and owner:** StudySearch Admin · Layer 1 Register · CRICOS Providers, Courses and Locations · Platform Admin. **No PR.**
+- **Purpose and effect:** settle whether retired registrations are inflating the gap. If confirmed retired, they leave the 12,065 denominator and the dated-intake gap; no value is written.
+- **Recommendation:** first ask S1-Build for the departed-code list (read only). COORD-S1 then compares it with the 263 queued courses. Only then decide "Approve retirement", as IR-004 did for 11 Nov.
+- **Effect of deferring:** the queue keeps old codes that may never get a 2027 date.
+- **Not authorised by this request:** pressing Approve retirement or running the register.
+
+### 3. Lane state (as of this entry)
+
+| Lane | State |
+|---|---|
+| S1-Build | C6 and native Catalogue in CI (#2255); next signed read traces every post-s1952 no-offer key |
+| S1-UniFinder-Recovery | **idle by design:** nothing further on the 69 without row 1 or row 2 above. It offers to open the stored pages for the 5 RMIT "no course" cases if asked. **COORD-S1 asks it to do so at its next run** (read-only, within -17) |
+| S2-AER | Decision G not submitted; Macquarie held |
+| S2-Admission-Shadow | local assignment complete (15:48 to 16:05) |
+| S1-Feedback-Closure | CSU rows at Retest required |
+
+**Admitted 0 since 02:00 · retained all · recovery not closed.** The 18:01 hourly is next.
