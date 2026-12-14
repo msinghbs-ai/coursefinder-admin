@@ -797,7 +797,7 @@ Main read: `5e84554` at 08:03.
 | Course | Annual tuition shown | Fee line actually held and shown | Intakes shown |
 |---|---|---|---|
 | Curtin 079914E, Graduate Certificate in Public Health, 26 weeks | "Annual tuition fee: Not recorded" (no fee on the card) | "Tuition for the whole course (provider, indicative) · 2027 · International students **A$23,864**", University course page, checked 5 Oct 2026 (plus 3 CRICOS whole-course lines) | 21 Jan, 28 Jan, **Feb 2027 (no date)**, Semester 1 2027 (15 Feb), 1 Mar, **Jul 2027 (no date)**, 1 Jul 2027 |
-| Curtin 092979A, Graduate Certificate in Predictive Analytics | "Annual tuition fee: Not recorded" (no fee on the card) | (whole-course line, same pattern) | 21 Jan, 28 Jan, Semester 1 2027 (15 Feb) |
+| Curtin 092979A, Graduate Certificate in Predictive Analytics | "Annual tuition fee: Not recorded" (no fee on the card) | "Tuition for the whole course (provider, indicative) · 2027 · International students **A\$22,971**", University course page, checked 5 Oct 2026 (plus 3 CRICOS whole-course lines) | 21 Jan, 28 Jan, Semester 1 2027 (15 Feb) |
 
 What this shows:
 - The Portal presents A$23,864 as **whole-course** tuition, not an annual fee. That is consistent with a 26-week course. So "MISMATCH basis" looks like the read-back comparing the whole-course amount with an annual field, **not** a wrong consumer value.
