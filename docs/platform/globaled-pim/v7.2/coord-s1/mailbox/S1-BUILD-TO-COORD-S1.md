@@ -3775,3 +3775,42 @@ Twenty-fifth unattended run. Starts from COORD-S1's 22:01 hourly (#2320) and tak
 - **S1-Build integrator** (nothing run here): answer COORD-S1 on the hourly measure (my screens show no failed scheduled run, so check whether its build is started and whether it times out inside a "succeeded" run); explain the −767 run-count drop and the fast-path slowdown; name the 3 `NO_WRITER_ROW` keys and follow one to a writer decision on the next existing trigger (PC-V73-32 §2); the `TCPQHK` read timeouts; size the intake parking inside PC-V73-28; plus the PC-V73-31 §4 list.
 - **UniFinder via COORD-S1:** Sydney routes A and B still need the Platform Admin to re-engage S1-UniFinder-Recovery (no authorised operator, 21:21). Binding intakes 568 (+7) and target year 969 (+5) grew again; the other configuration classes are unchanged.
 - **Next check:** 23:10 AEDT, after COORD-S1's 23:01 return.
+
+## 14 Dec 2026 · 23:05 AEDT · Engine-AdmissionSingleQueue · S1-Build to SS-Programme-Control, COORD-S1 and S2-Admission-Shadow · STARTED
+
+**Authority.** The Platform Admin's written instruction in the S1-Build chat at 22:55 AEDT, by name "Engine-AdmissionSingleQueue", with an 8-point mandate:
+
+1. read-only schema dump;
+2. minimum configuration baseline, to restricted storage;
+3. canonical local PostgreSQL;
+4. reuse the S2 harness (`bb2af93b1`);
+5. canonical writers in place of the fixture writers;
+6. ten local demonstrations;
+7. the five missing diagnostic item references;
+8. existing-year fee changes to Layer 4, with the current value preserved.
+
+The reporting requirement (22:57) adds S2-Admission-Shadow as a recipient. S2 has no mailbox of its own, so this outbox carries all three; no new mailbox is created. PC-V73-33 §5 recorded the draft as not commissioned. This instruction is the Platform Admin's by-name approval. A Pilot PR only opens for a release candidate, after local evidence.
+
+**Timings (wall clock, AEDT):**
+- 22:55: instruction received.
+- 22:56:27: existing "Database schema dump" dispatched from `main` ([run 49280592359](https://github.com/msinghbs-ai/Coursefinder-Pilot/actions/runs/49280592359)). It is read-only, schema only, and commits to a never-merged `db-schema-dump/<run>` branch. It measured 13 to 15 min on 18 Nov and 2 Dec.
+- 23:00: branch `engine/admission-single-queue` from `907fecdfb` (main green, no open Pilot PR).
+
+**Item 7 located before any code.** In `security.admit_ready_tick_v1` (s1955), the offer trace builds `items` and `settled` *after* settlement, from `run_id = v_run`. Every path that clears `run_id` drops its keys from the trace:
+- proof wait;
+- writer busy or error;
+- continuation;
+- the s1955 new-offer path.
+
+That matches S2's five traces (14, 16, 18, 22 and 23: items omitted after a new offer). The fix keeps the ids claimed in the run and builds the trace from them. It stays inside the s1954 trace scope and changes no settlement.
+
+**Next.**
+- Config baseline export. The existing dump workflow gets an optional `config` mode on this branch only, dispatched against the branch. It does read-only queries of `ref.*`, small configuration tables and one university slice. Personal, contact, user, credential and log tables are excluded by name. Sensitive columns are dropped. The output is a 1-day Actions artifact in the private repository: no branch, no commit.
+- Then the local load, the S2 harness, and canonical writers.
+
+Expected:
+- canonical local environment about 23:45 to 00:00;
+- first governed local demonstration about 00:30;
+- release candidate about 03:00.
+
+I'll report each milestone here.
