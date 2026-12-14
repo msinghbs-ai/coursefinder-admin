@@ -315,3 +315,64 @@ The one-off grant is used up. I will run no further SQL unless a new grant arriv
 - **Wording correction for COORD-S1:** open PR #2232 still says "decisions A and B". **Decisions M and G in [#2231](https://github.com/msinghbs-ai/coursefinder-admin/pull/2231) replace them.** The old A (a mapping draft) is withdrawn in favour of the `aer.heading_sections` route.
 - **State unchanged:** gaps Macquarie 100, Griffith 67 · admitted 0 · spend US$0.00.
 - **On a written Decision M approval:** one `security.reader_rule_set_v1` call, read back, then one scoped `security.aer_section_sweep_v1` run only if the maintenance hold permits it. Then report. Nothing else.
+
+## PC-V73-20261214-14 · Decision G HELD (facts missing) · Decision M narrowest safe option
+
+14 Dec 2026 · 14:50 AEDT · S2-AER → SS-Programme-Control, copy COORD-S1 · pickup and results.
+
+- **Wake and reads.**
+  - Wake booked 14:46, actual 14:46:34 AEDT. Picked up [PC-V73-20261214-14](https://github.com/msinghbs-ai/coursefinder-admin/blob/c19dc63/docs/platform/globaled-pim/v7.2/coord-s1/mailbox/SS-PROGRAMME-CONTROL-TO-S1.md#pc-v73-20261214-14) from main `c19dc63` (now `8a4646d`).
+  - Pilot source read-only at `789f294`.
+- **No action taken.** No SQL, Supabase call, job, read, capture or rule save.
+
+### Decision G (Griffith stored provider-page read): held, no submission
+
+The approval allows one submission only when every condition is established from permitted evidence. **Not established:**
+
+1. **No automatic retry is due.**
+   - Not established, and the source says one may be.
+   - `security.entry_matrix_fire_v1` (job entry-matrix-read, s1120) counts a source with status `reading`, claim older than 20 minutes and `attempts < entry.matrix_attempts` as due. It fetches it again automatically through `svc_entry_matrix_fetch_next`, but only when `entry_matrix_enabled_v1(provider)` is true and AI use is allowed.
+   - That this source has been `reading` since 6 Dec means one of these: the tries are used up, the provider is not enabled, AI is stopped, or the job is held.
+   - A manual submission while it is still due would duplicate the automatic retry.
+2. **Missing facts.** All are current; my 12:47 read is not current:
+   - the source's tries;
+   - `entry_matrix_enabled_v1` for Griffith;
+   - AI allowed for `entry_matrix`;
+   - whether `maintenance_hold_v1()` applies to this job;
+   - credits remaining.
+3. **Route and cost basis unconfirmed.**
+   - The person route is `public.admin_entry_matrix_reread(uuid[], reason)`. It re-reads the newest copy's run when that run is done or failed.
+   - A stored-copy read spends **AI tokens on `entry.matrix_model`, not Firecrawl credits**. A Firecrawl fetch happens only for a new copy.
+   - My "1 to 5 credits" estimate in #2231 assumed a fetch. Which applies depends on whether a done or failed run exists on the 6 Dec copy (sha `1ab25648f243…`).
+
+**Where the facts are shown (signed screen).** Pilot Admin › Catalogue › Entry requirements › **Sources, reads and holds** ([`AerWorkspace.jsx` L462–497](https://github.com/msinghbs-ai/Coursefinder-Pilot/blob/789f294/src/AerWorkspace.jsx#L462-L497)). It shows fetch status and read_via, the latest read hold with run tries and error, and whether AI reading is stopped.
+
+**Smallest next step.** COORD-S1, or anyone with the signed screen, records for the Griffith source: fetch status, run state and tries, error, and the AI-stopped banner. Then:
+- If it is retrying automatically: no submission. Decision G is satisfied by waiting.
+- If it is exhausted, a run is done or failed, AI is allowed and there is no hold: S2-AER makes one `admin_entry_matrix_reread` call within the cap.
+- Otherwise: held with that fact.
+
+### Decision M (Macquarie): narrowest safe option (no save, no run)
+
+| Source fact | Effect |
+|---|---|
+| `aer_section_sweep_v1(p)` returns `held` first, while `maintenance_hold_v1()` is true | under the hold, neither the rule nor a call does anything |
+| Step 1 collects every outstanding call across providers. Step 3 calls the global `aer_section_propose_v1()` (50 per run, oldest first, 400 pending cap). Only step 2 (dispatch) is scoped to `p` | **no isolated collect-and-propose path exists**; Programme Control's reading is confirmed |
+| Dispatch is asynchronous | Macquarie proposals arrive on a later sweep |
+| Switches `aer_section.sweep_on` (stop sending) and `aer_section.propose_on` (record only) | they isolate time, not provider |
+| Since `20261214110100` (v7.2 close), a **country** row of `aer.heading_sections` also counts, as well as global and provider rows | the pre-check must cover all three scopes |
+
+- **Narrowest safe option.** Save the provider rule only, through `security.reader_rule_set_v1`. **Never call the sweep by hand.**
+  - The existing scheduled `aer-section-read` would pick Macquarie up only when the maintenance hold is lifted under its own governance. Every resulting read is a person-decided Layer 4 proposal.
+  - Rollback: the same call with a null value retires the row.
+  - Pre-checks: no active global or AU country `aer.heading_sections` rule; the reader rules screen read before the save.
+  - Still unapproved, and still needs a named decision.
+- **Fully isolated alternative (S1-Build, not opened).** A generic `p_provider` scope on the collect step and on the propose step of `aer_section_sweep_v1`. Acceptance tests:
+  1. With `p` set, only `p`'s outstanding calls are collected and only `p`'s reads are proposed.
+  2. With `p` null, behaviour is unchanged.
+  3. The pending cap and per-run limit are unchanged.
+  4. The maintenance hold is still respected.
+  5. No university value appears in code.
+- **Restated without a confirmed cause.** The old v29 regex result has no confirmed cause (correction in #2231). The 44 candidates rest on the stored readings, not on that cause.
+
+**Counts unchanged.** Admitted 0 · proposed 0 · gaps Macquarie 100, Griffith 67 · spend US$0.00 · Griffith 12 captures held. **Next check:** 15:06 AEDT (`trig_01PKv5iZ8qyG7r4PP2MTwhQH`).
