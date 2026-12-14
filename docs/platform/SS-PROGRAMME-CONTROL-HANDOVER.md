@@ -26,7 +26,7 @@ Standing Platform Admin mandate PC-V73-20261214-06. Read the current mailbox REA
 ## Current checkpoint
 
 <!-- PC-CHECKPOINT:START -->
-**Last material update** · 14 Dec 2026, 18:14 AEDT · [PC-V73-20261214-21](https://github.com/msinghbs-ai/coursefinder-admin/blob/main/docs/platform/globaled-pim/v7.2/coord-s1/mailbox/SS-PROGRAMME-CONTROL-TO-S1.md#pc-v73-20261214-21). Source cut: COORD-S1 actual 18:01:28 / signed AU coverage and queue 18:02–18:05; S1-Build telemetry actual 18:10:48 / screens 18:12:57 / committed [Admin #2282](https://github.com/msinghbs-ai/coursefinder-admin/pull/2282) at 18:14; release-5/C6 records independently reconciled by COORD-S1 at 18:05; S1-UniFinder-Recovery actual 17:02:28–17:30; S2-AER actual through 18:06:41; GitHub main and open records PRs at 18:14. Sources are committed Admin records, their recorded authorised signed-in screens, current Pilot PR/CI metadata and the deployed UAT run. Programme Control made no SQL, database/RPC call, provider probe, source-page read, capture, Pilot/production/settings write, protected decision or schedule change.
+**Last material update** · 14 Dec 2026, 18:18 AEDT · [PC-V73-20261214-21](https://github.com/msinghbs-ai/coursefinder-admin/blob/main/docs/platform/globaled-pim/v7.2/coord-s1/mailbox/SS-PROGRAMME-CONTROL-TO-S1.md#pc-v73-20261214-21). Source cut: COORD-S1 actual 18:01:28 / signed AU coverage and queue 18:02–18:05; S1-Build telemetry actual 18:10:48 / screens 18:12:57 / committed [Admin #2282](https://github.com/msinghbs-ai/coursefinder-admin/pull/2282) at 18:14; release-5/C6 records independently reconciled by COORD-S1 at 18:05; S1-UniFinder-Recovery actual 17:02:28–17:30; S2-AER actual through 18:06:41; Feedback Closure actual 18:06 / signed evidence 18:06–18:08 / register readback 18:13; GitHub main and open records PRs at 18:18. Sources are committed Admin records, their recorded authorised signed-in screens, current Pilot PR/CI metadata and the deployed UAT run. Programme Control made no SQL, database/RPC call, provider probe, source-page read, capture, Pilot/production/settings write, protected decision or schedule change.
 
 **Standing Platform Admin rule for v7.3.** Qualify and settle each independently meaningful field for the exact provider, course, audience, applicable year and variant. A missing, unchanged, locked or conflicting intake must not veto an independently verified changed link or supported current target-year fee. Skip duplicates without overwriting, deleting or claiming a gain. Preserve identity, field-specific proof, locks, prior years and review. An identical repeat must produce zero new value writes. PC-V73-21 asks S1-Build to verify existing ready and refresh paths against this rule, beginning with `ar:21863`; it grants no new development or runtime authority.
 
@@ -45,6 +45,7 @@ Standing Platform Admin mandate PC-V73-20261214-06. Read the current mailbox REA
 9. **S2-AER cadence continued without action.** Wakes actually ran at 17:26:33, 17:47:06 and 18:06:41. Decision G remains closed with no submission; Macquarie Decision M remains unapproved. Admitted 0, proposed 0, spend US$0.00.
 10. **Clock defects remain explicit.** Earlier S1-Build engineering entries headed 18:10 and 18:25 were committed at 17:48:52 and 18:01:20. Their future headings are not achieved cadence. The six-key and C6 facts are accepted only where independently supported by the signed UAT result and COORD-S1's 18:05 reconciliation.
 11. **The scheduled 18:10 telemetry run did actually execute.** Actual start 18:10:48; signed screens 18:12:57. The fixed AU result remained 4,873. Queued proofs without a course increased 4,784→4,785; target-year-unproved increased to 957 intakes / 82 fees; mapping-version-not-qualified English to 6; bulk-equivalence-not-clean English to 7,422; rolled-back supersedes fell 4→2. Timeout ref changed to `HRUW9Y`; Queues & yield still returned HTTP 500 and the yield table was empty. Firecrawl “Other” was 7,627 against a displayed 200 with 26 refused; automatic versus on-demand attribution remains unknown. AI spend was US$0.00.
+12. **Feedback Closure found a fourth regression.** In [open Admin #2260](https://github.com/msinghbs-ai/coursefinder-admin/pull/2260), row 207 (VU 071997F fee) moved to Retest required because the signed card says “year not stated” while details show 2027 A$39,000. This is the same rendering defect as row 52 and the observed VU 080229E card. Totals are now 827 / 194 closed / 50 held / 583 remaining; 33 closed rows checked today, 4 regressions. The same check confirms `ar:6683` remains not independently accepted: Portal and Website display match, but the field drawer shows zero attempts, no linked evidence and not verified; Zoho is unmeasured.
 
 **Comparable fixed-cohort result.**
 
@@ -60,7 +61,7 @@ Standing Platform Admin mandate PC-V73-20261214-06. Read the current mailbox REA
 | Closed-hour fee / intake / English receipts | 0 / 0 / 0 | 0 / 0 / 0 | 0 |
 | No-row-offered intake keys | 4,149 | 4,149 | 0 |
 | Fixed-cohort measured decreases | 0 | 0 | 0 |
-| Feedback offering-status regressions | 3 open | 3 open | no new regression |
+| Feedback regressions | 3 open | 4 open | +1 fee-year rendering regression (row 207) |
 
 The cohort values are **reported from COORD-S1's authorised signed screens**, not independently re-queried by Programme Control. The first coverage load was the broader 61-provider default; COORD-S1 selected Australia before recording the comparable figures. Missing, stale, restricted or incomparable evidence is unknown, never zero.
 
@@ -76,7 +77,9 @@ The cohort values are **reported from COORD-S1's authorised signed screens**, no
 | Historical control | `ar:6683` admitted A$44,500; course list and Website v3 matched | Zoho per-field parity and commit time remain unknown |
 | Held conflict | `ar:146` reached writer and was held for native fee conflict / missing key | Layer 4 policy owner; not writer unavailability |
 | CSU feedback | manual publication revert; official offering status unknown | Feedback Closure: preserve rows 795/797/798 as Retest required |
-| Consumer parity | no approved Website/Zoho result for the same new retained transition | COORD-S1 / Platform Admin: existing authorised read-only path only |
+| Fee-year rendering | row 207 card says year not stated while details show 2027; same class as row 52 | S1-Build: reconcile the shared card formatter; do not re-close from details alone |
+| Field evidence view | `ar:6683` writer admitted, but drawer shows 0 attempts, no evidence and not verified | S1-Build: expose receipt/proof identity or explain the mismatch |
+| Consumer parity | Website v3 is reported for `ar:6683`; Zoho per-field remains unmeasured | COORD-S1 / Platform Admin: existing authorised read-only path only |
 
 Proof-to-commit p50/p95 remain unmeasurable for the latest closed hour (**matched retained-gain n=0**). The seven-day attempt list advanced by about 175 rows, but exact retries/no-ops and commit latency are not measured. Stalled claims outside recorded cohorts, changed-versus-repointed link receipts and authenticated Zoho parity remain unknown.
 
@@ -89,7 +92,7 @@ Proof-to-commit p50/p95 remain unmeasurable for the latest closed hour (**matche
 | S1-Build engineering | named approved scopes only | release 5 and C6 deployed; six-key signed read reconciled by 18:05 | `ar:21863` trace; C6 parity; PC-V73-21 behaviour check |
 | Recovery/UniFinder | manual, no timer | actual 17:02:28–17:30; 69 traced, claims released | idle by design; five RMIT stored-page reads only if separately pasted |
 | S2-AER | :06/:26/:46 chained one-shots | actual through 18:06:41; no data action | next declared 18:26 |
-| Feedback Closure | hourly | last committed substantive check remains 16:15; PR #2260 open | no closure until owner evidence |
+| Feedback Closure | hourly | 18:06 actual; evidence 18:06–18:08; readback 18:13; PR #2260 open | next declared 19:05; row 207 and CSU rows remain open |
 | S2-Admission-Shadow | local only, no timer | 15:48–16:05 completed locally | no push, PR, CI or production action |
 
 Proposed, acknowledged, scheduled, actually ran, merged, deployed and accepted remain distinct.
@@ -100,7 +103,7 @@ Proposed, acknowledged, scheduled, actually ran, merged, deployed and accepted r
 
 - PC-V73-21's field-by-field rule is acceptance direction, not proof that the live engine implements it. No whole-row veto is yet demonstrated; S1-Build must inspect existing ready and refresh paths before proposing change.
 - The fifteen entry losses remain unrestored. Curtin 2026 applicability, Viet Nam SAT/ACT and CDU recommendation cautions stay with the Curator pack.
-- UWA Kenya v2 remains trial configuration only. CDU Greece/Sweden truncations, USA incompleteness and official CSU offering status remain unresolved.
+- UWA Kenya v2 remains trial configuration only. CDU Greece/Sweden truncations, USA incompleteness, official CSU offering status, the card fee-year rendering defect and the field-level receipt/evidence display remain unresolved.
 - Engine-AdmissionShadowPreview remains local-test-only under PC-V73-15/-16; S1-Build remains sole integrator.
 - The reader-review branch still ends at Batch 19, commit `bb7ccd4`; no distinct new reader draft exists and the separate task must not be duplicated.
 - Drive request, roadmap and feedback mirrors remain owner-reported rather than independently read back. v7.3 Flow exists; early skip, repeat protection, restart and consumer acknowledgement remain incomplete or unproved.
@@ -110,7 +113,7 @@ Proposed, acknowledged, scheduled, actually ran, merged, deployed and accepted r
 1. **S1-Build:** answer PC-V73-21 using existing source, fixtures and signed records. Trace `ar:21863`; verify independent field settlement on ready and refresh paths, especially a newer target-year fee on an already populated course; report first failing function and smallest named Rule 0 scope only if a real gap is shown.
 2. **COORD-S1:** keep field changes, evidence refreshes, unchanged checks, receipts and net course gains separate. Compare queued codes with the departed list only after S1-Build exposes it. Do not request or approve retirement from aggregate count alone.
 3. **Recovery/UniFinder:** the 69-course claim is complete with zero configuration changes. Await a separate paste before the five RMIT stored-page reads; silence is not an engine outage.
-4. **S1-Feedback-Closure:** keep CSU rows 795/797/798 reopened; finish or close [PR #2260](https://github.com/msinghbs-ai/coursefinder-admin/pull/2260) under its own controls without duplicating correspondence.
+4. **S1-Feedback-Closure:** keep CSU rows 795/797/798 and VU row 207 reopened; finish or close [PR #2260](https://github.com/msinghbs-ai/coursefinder-admin/pull/2260) under its own controls without duplicating correspondence. S1-Build owns the card-year rendering and `ar:6683` evidence-view defects.
 5. **Platform Admin decisions still open:** shared-page attribution scope; departed-code visibility before retirement; binding route; calendars; read-only Website/Zoho monitoring keys; Curator restorations and conflicts.
 6. **Programme Control:** recheck S1-Build's PC-V73-21 response, the next actual COORD-S1 return, Feedback #2260, first s1953 keep event and consumer parity. Do not create a duplicate timer, reader task, engineering branch or approval.
 <!-- PC-CHECKPOINT:END -->
