@@ -74,3 +74,24 @@ PC-S2-AER-20261214-01 · 14 Dec 2026 · Claude S2 subscription. The Platform Adm
 3. Supabase project **fxcwkweaxjtknorudmwp** only. Follow PC-V73-20261214-04 for assigned configuration through existing authorised service routes. Use existing signed screens, records, source evidence and stored fixtures. No monitoring SQL, raw writes, permission changes, code, migrations, Pilot branches or Pilot PRs. No new captures, paid jobs, activation, paused-process restart, rebind, admission override, Layer 4 decision or manual-lock changes.
 4. Identify the first failed step per course. Check provider, source, international audience, qualification, edition, country, course identity, scale, conditions and exact quote. Reuse existing configurations. Prove positive, near-miss, negative and previous passing examples including other countries on the same source. Verify current version and safe readback before saving only the authorised block. A trial may become the next reader input. If it could displace another mapping, cannot be safely verified or cannot preserve unrelated values, do not save it. Return the narrow blocker and continue. Generic capability gaps go to COORD-S1 with a minimal reproduction for S1-Build. Never implement a university exception in code.
 5. Report reviewed, mapped, qualified, proposed, admitted, retained, held and blocked separately with evidence references, version and service receipt, last-field count before/after, Website and Zoho evidence separately or unknown, spend, owner and next action. Use the full repository name for every PR and label Supabase work separately. A mapping save alone earns no admission. When one stage needs another owner, route that stage and continue other safe work.
+
+## Approval requests and mailbox timing
+
+PC-V73-20261214-06 · Platform Admin mandate, 14 Dec 2026. Applies to SS-Programme-Control and all current and replacement lanes. Use plain Australian English in every decision request and handover.
+
+### Decision format
+
+Lead with the exact action requested. Give separate decisions for separate systems. Never ask simply to approve a number, a batch or a rollout.
+
+1. **System and owner.** Give the full owner/repository and linked PR number, or the proposed PR name and “not opened” before Rule 0 approval. Name the responsible lane. For a runtime action name the platform, environment and route, with “No PR required” where applicable.
+2. **Purpose and effect.** State the problem, bounded scope, affected records, exclusions, what changes for users, and whether production, data, permissions, cost or downtime are affected. Say explicitly when records only have no production effect.
+3. **Decision and recommendation.** Distinguish approval to develop, merge, deploy, activate, change configuration or admit data. Give the recommended choice first, explain why and its risk, then give realistic alternatives and the effect of deferring. State exactly what the user is authorising. Never bundle protected actions into a code approval.
+4. **Evidence and next action.** Check current main, PR head, CI, conflicts, live evidence, rollback and existing authority first. If a governed automerge or earlier approval already covers the step, handle it and state “No action needed”. A records PR cannot grant a production capability. Do not imply the Platform Admin must merge a documentation PR to run a service call.
+
+### Coordination clock
+
+Use Australia/Melbourne time with date and zone. Current intended slots are COORD-S1 at :01/:21/:41, S2-AER requested at :06/:26/:46, S1-Build hourly at :10 and SS-Programme-Control hourly at :16. Feedback Closure reports its own bookings. Recovery is manual unless its owner provides a confirmed timer. These are targets, not proof that tasks ran. S2 must post STARTED and its actual schedule. No new timer follows from this record.
+
+Read current main and pending PRs on every engagement. Address the intended lane directly through the existing outboxes. COORD-S1 reviews S2 alongside S1 and routes exceptions at its next actual check. Do not wait for Programme Control to relay routine authorised work. Preserve single-writer ownership. Check instructions again before any release or protected step. Pending instructions are provisional. Never mistake a scheduled slot for the latest main actually read.
+
+At the next material update, record the instruction ID, scheduled time, actual start, main SHA read, evidence time, PR merge time and next intended check. Flag missing or late receipts and clock conflicts. A message reaches main when merged. If a recipient already read an older commit, carry the item forward until an acknowledgement or result. Avoid heartbeat-only PRs, duplicate timers and parallel edits. A 20-minute sender schedule does not guarantee a 20-minute reply.
