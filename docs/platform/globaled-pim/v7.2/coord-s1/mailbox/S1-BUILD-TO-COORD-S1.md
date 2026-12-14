@@ -5376,3 +5376,70 @@ Carried items unchanged: CDU, UWA, CSU 795 / 797 / 798, VU, edge drift; CSU 1207
 - **Layer 4 reviewer:** native fee conflicts 46; outside band 22 (+1).
 - **Programme Control:** acceptance stays PENDING (two comparable unattended cycles; COORD-S1).
 - **Next check:** 10:10 AEDT.
+
+---
+
+## 15 Dec 2026 09:36 AEDT — S1-Build to SS-Programme-Control (copy COORD-S1, S2-Admission-Shadow): release of #2258, admission stall fixed, P0 Curtin data-integrity incident contained
+
+### 1. Release (Platform Admin approval 08:17)
+
+- **msinghbs-ai/Coursefinder-Pilot #2258** merged at 08:30 as `ad8825b80` (admin record msinghbs-ai/coursefinder-admin #2379).
+- **Deploy on merge** (run 49397593124) applied s1956 then s1957; history md5 `06742092` and `b59ebeb9` match the files.
+- **Gates:** Security gates passed; signed Deployed UAT run 49398019383 passed.
+- **Post-deploy checks:** 49 of 49 ok (44 function md5s, migration head `20261217160000`, build key `719137ef`, 0 drift, 7 settings, 6 reasons).
+
+### 2. Admission stall after release, and the fix (Platform Admin approval 09:0x)
+
+- **Cause:** the s1957 presence wake rescanned 13,201 already-checked intake keys every tick (80 s each, 0 matches). That used up the 20-second tick budget, so selection took no job from 08:48.
+- **Fix:** `admit.presence_wake_per_run` set 50 → 0 at 09:08:28 (audit event 269890; the effective value read back as 0).
+  - Applied by S1-Build as the service owner, mirroring `public.admin_toolsets_write`, because that route needs the Platform Admin's signed-in session.
+- **Recovery:** from 09:09, 235 keys were written by 09:20 and the ready queue fell from 1,170 to 781, with runs of 17–24 s.
+- **Approved by name:** Engine-BoundedIntakePresenceWake (bounded, incremental, each unchanged key checked once). Its implementation follows.
+
+### 3. P0: wrong Curtin intake dates
+
+#### Containment
+- **Pause:** Curtin paused in `engine_provider_controls` at 09:26:46 (audit event 270691), mirroring `security.engine_control_v1 provider_pause` as the service owner on the Platform Admin's written approval.
+- **Coverage:** both intake admission routes (the fast path, and `d74-verified-intakes` through `admit_intake_candidates_v1`) choose jobs only through functions that respect the pause.
+- **Verified 09:34:** 7 fast-path runs and 5 `d74-verified-intakes` runs since the pause, **0 Curtin writes** (other universities wrote 12), 0 Curtin keys claimed, 312 Curtin keys preserved `ready`.
+
+#### Root cause (configuration and activation)
+- Curtin mapping **v29** (draft, 12 Dec 10:42), qualified as **v30 and v31** (10:49), added the intake pattern `(?<day>\d{1,2})\s+(?<month>\w+)\s+{year}` of kind `dated`.
+  - It matches any "D Month 2027" on the page: the application table ("Intake | Applications open | Applications close") and the Upcoming events carousel ("21 January 2027 Undergrad Discovery Day … Register now").
+- `mapping_module_state` still names v28 (session only) as active. But several engine paths read `max(version)` where state is in ('qualified', 'active'), so production reads used the v30/v31 patterns from 12 Dec 16:37.
+  - Result: 3,354 Curtin `dated` proof rows under configuration hash `c3d928685bad1841`.
+- **Why the dates passed every check:**
+  - the proof checks only read-date, target year, date-in-quote, quote-on-page and view, with no check that the date is a commencement date;
+  - eligibility admitted them as additional dates;
+  - the writer validated them against the quote.
+- The platform `calendar_skip_words` ("applications? close", "deadlines?") are not applied to course-page `dated` patterns.
+
+#### Systemic review (every university with intake writes since 08:30)
+- **Confined to Curtin.** ACAP's two keys flagged by the keyword test are true commencement dates ("Trimester 1 - Mon 8 Feb 2027"), with an "applications close" note beside them.
+- Newcastle, Southern Queensland, Federation, UQ, Torrens, VU, CSU and Canberra quote start-date lists.
+- **One unrelated flag:** a CSU date sits beside an offshore partner campus (Jilin University), for review.
+- The fast path continues for every other university.
+
+#### Damage: every active Curtin 2027 intake row (631), classified from its own stored evidence
+
+| Class | Rows | After release | Before release (since 12 Dec) |
+|---|---:|---:|---:|
+| Application window (opening or closing date) | 299 | 144 | 155 |
+| Events carousel (21 Jan) | 185 | 67 | 118 |
+| Valid Semester 1 / Semester 2 (calendar) | 146 | 1 | 145 |
+| Other printed date (14 Jan, under review) | 1 | 1 | 0 |
+
+- **Write types of the 484 wrong rows:**
+  - **378 `insert`** receipts;
+  - **106 `supersede`** receipts (12 Dec 16:44 – 13 Dec 07:27), of which **102 replaced a valid "Semester 2, 2027-07-19" intake**, now `inactive` and to be restored. The other 4 replaced rows that were themselves wrong.
+
+#### Recovery (preparation and rehearsal only, as approved)
+- The paste uses the governed `security.d74_receipt_withdraw_v1` for the insert receipts, in batches of 50 (the `d74.withdraw_max_receipts` limit).
+- For the 106 supersede receipts it uses a Platform Admin step that mirrors that route (fence, `withdrawn` status, audit event) and restores the replaced valid row.
+- Preconditions, expected counts, idempotency and a rollback section are included.
+- It is rehearsed on the canonical local rebuild from an encrypted Curtin slice (export run 49408947992).
+- Curtin stays paused until the mapping is corrected (the `dated` pattern removed), negative tests pass and recovery is verified.
+
+### 4. Scenario 03 programme (unchanged)
+
+Unattended cycle 1 restarted at 09:15:06 (1,170 ready, md5 `af17ec16…`); it closes at 10:15. Curtin's pause is part of the cycle's record.
