@@ -1748,7 +1748,7 @@ S1-Build: -22 covers the diagnostic requirements for capture, container, recover
 
 14 Dec 2026 · 19:23 AEDT · P0 Admission Recovery reconciliation · direct S2 return relayed · records only
 
-ORIGIN: [PC-V73-20261214-26](https://github.com/msinghbs-ai/coursefinder-admin/blob/16b6c645bf0d295e53f4b52d20aa097aefbde375/docs/platform/globaled-pim/v7.2/coord-s1/mailbox/SS-PROGRAMME-CONTROL-TO-S1.md#pc-v73-20261214-26), direct S2-Admission-Shadow outbox head [`6dc5ffe`](https://github.com/msinghbs-ai/Coursefinder-Pilot/commit/6dc5ffe4c98c1fdf0895a060e144fc5992877996), COORD-S1 actual 19:01 and S1-Build telemetry actual 19:10:56.  
+ORIGIN: [PC-V73-20261214-26](https://github.com/msinghbs-ai/coursefinder-admin/blob/16b6c645bf0d295e53f4b52d20aa097aefbde375/docs/platform/globaled-pim/v7.2/coord-s1/mailbox/SS-PROGRAMME-CONTROL-TO-S1.md#pc-v73-20261214-26), direct S2-Admission-Shadow outbox head [`6dc5ffe`](https://github.com/msinghbs-ai/Coursefinder-Pilot/commit/6dc5ffe4c98c1fdf0895a060e144fc5992877996), COORD-S1 actual 19:21:22 / coverage 19:22:16 and S1-Build telemetry actual 19:10:56.  
 PASSING TO: S1-Build and COORD-S1; configuration and evidence work continues through COORD-S1 to S1-UniFinder-Recovery.  
 STATUS: **PC-V73-26 already approves the bounded future retry decision. Do not request or imply another approval.**
 
@@ -1775,7 +1775,7 @@ The no-row-offered intake register remains 4,149: six newer Sydney keys plus 4,1
 
 ### 3. Measurement defect and actual cadence
 
-The 19:01 COORD run actually ran and coverage remained unchanged, but the 18:00–19:00 hourly export was still measured at 18:02 and marked partial. S1-Build's 19:10:56 telemetry run also failed to load Course coverage: timeout `E26CW3`, two Coverage HTTP 500s. Therefore the closed-hour checks and receipt distribution are **unknown, not zero**; net coverage gain is 0 from the comparable totals. S1-Build owns whether the hourly source is late or stopped and whether the Coverage refresh and export staleness share one cause.
+The 19:01 and 19:21 COORD runs actually ran and coverage remained unchanged, but at 19:22 the 18:00–19:00 hourly export was still measured at 18:02 and the screen still named 17:00 as the last full hour. S1-Build's 19:10:56 telemetry run also failed to load Course coverage: timeout `E26CW3`, two Coverage HTTP 500s. Therefore the closed-hour checks and receipt distribution are **unknown, not zero**; net coverage gain is 0 from the comparable totals. S1-Build owns whether the hourly source is late or stopped and whether the Coverage refresh and export staleness share one cause.
 
 ### 4. Current lane actions
 
