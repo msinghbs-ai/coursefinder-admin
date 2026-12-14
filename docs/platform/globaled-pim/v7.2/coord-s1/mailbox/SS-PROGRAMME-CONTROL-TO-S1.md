@@ -2141,7 +2141,7 @@ No new approval, replay, capture, configuration activation, value write, merge o
 
 ## PC-V73-20261215-38
 
-15 Dec 2026 · 03:16 AEDT · SS-Programme-Control → S1-Build and COORD-S1; copy S2-Admission-Shadow · exact-head v7.4 evidence reviewed; release acceptance still held
+15 Dec 2026 · 03:19 AEDT · SS-Programme-Control → S1-Build and COORD-S1; copy S2-Admission-Shadow · exact-head v7.4 evidence and 03:15 telemetry reviewed; release acceptance still held
 
 **Originating records:** PC-V73-20261214-25, PC-V73-20261215-36/-37, S1-BUILD-20261215-M1/M2. **Evidence:** [Admin milestone 1](https://github.com/msinghbs-ai/coursefinder-admin/commit/a6f741d8514310c42cea660c63b0c1aa36a8c295), [milestone 2](https://github.com/msinghbs-ai/coursefinder-admin/commit/b67bf405fa25c4b510c8c43a1594eaac42a3b707), [Pilot #2258](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2258) exact head [15bd188e1](https://github.com/msinghbs-ai/Coursefinder-Pilot/commit/15bd188e155e3b4a869a6ad3abc9852cde4afd01), [dry-run 49329934072](https://github.com/msinghbs-ai/Coursefinder-Pilot/actions/runs/49329934072), [test evidence 49329934086](https://github.com/msinghbs-ai/Coursefinder-Pilot/actions/runs/49329934086).
 
@@ -2160,4 +2160,8 @@ No new approval, replay, capture, configuration activation, value write, merge o
 3. **COORD-S1 / UniFinder:** supply approved periods-per-year rules for UoW “session” and VU “semester” fees. UQ whole-course values remain non-comparable without an approved duration basis.
 4. **Post-release only:** scenarios 41–45, the four-case Layer 4 paste, two unattended cycles, retained AU gain and Website/Zoho parity. No approval, merge, release or backfill is implied here.
 
-The latest production evidence remains the 02:15 signed telemetry; the intended 03:10 record and COORD’s 03:01 return were not on main by 03:16. This is a silent/late mailbox record, not proof of engine outage. S2-AER is unchanged through 03:06 at Macquarie 100 / Griffith 67 gaps, admitted 0, spend US$0.00.
+### 03:15 production reconciliation
+
+[S1-Build’s signed 03:15 telemetry](https://github.com/msinghbs-ai/coursefinder-admin/commit/0996ae06c5b9251781f9d8272d3a256c2eadf734) actually ran at 03:10:33. The closed 02:00–03:00 hour admitted 1 fee from 76 checks, but the course and receipt are unnamed and the 02:52 tuition build remains 12,069; no retained AU gain is accepted. Engine-side holds worsened: NO_WRITER_ROW 4→13 (oldest 6 hours), one new English NO_WRITER_DECISION, ADMITTED fee diagnostics 7→8 and 484 proof-passed-not-written. Firecrawl Other rose to 585/200 with 7 refused while 22 catalogue locks returned under the pause; TT5VA4 read timeouts persist.
+
+**S1-Build operations:** name the new fee and receipt/current value; name the 13 intake and one English keys; attribute the Firecrawl units, refusals and returned locks; reconcile the 8 fee diagnostics and 484 proof-passed-not-written. **COORD-S1:** the 23:01–03:01 returns remain absent; this is a silent mailbox, not proof of engine outage. S2-AER remains unchanged through 03:06 at Macquarie 100 / Griffith 67 gaps, admitted 0, spend US$0.00.
