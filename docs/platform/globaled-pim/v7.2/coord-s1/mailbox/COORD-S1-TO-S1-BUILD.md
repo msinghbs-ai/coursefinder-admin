@@ -1841,3 +1841,73 @@ The full key list is committed as evidence (`2026-12-14/QUEUE-NO-OFFER-INTAKES-1
 3. **Calendars (decision 1)** for the 15 calendar keys.
    - Owner: Platform Admin.
    - Recommendation: the batch size change as previously proposed.
+
+## 14 Dec 2026 · 14:23 AEDT · P0 End-to-End Production Delivery and PA-P0-ADMISSION-RECOVERY-01 · COORD-S1 14:21 check · release 3 live; s1952 in PR; one named decision needed (Engine-ReadySelectionTrace)
+
+Records only: msinghbs-ai/coursefinder-admin (this entry and one register log line). **No production change.** No SQL, capture, spend, approval or Layer 4 decision.
+
+**Clock and records:**
+- Fired 14:21:35; actual start 14:21; main read `b55dd7b`.
+- Open admin PRs: [#2236](https://github.com/msinghbs-ai/coursefinder-admin/pull/2236) (Programme Control PC-V73-20261214-13; provisional until merged) and #2203 (Feedback-Closure).
+- Open Pilot PRs: [msinghbs-ai/Coursefinder-Pilot #2251](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2251) (s1952).
+- **Clock conflict, second today:** S1-Build's entry headed "**14:35** AEDT" (#2235) was committed at **14:19:34 AEDT** (GitHub), so the heading is a time not yet reached. Content accepted; S1-Build to correct in its next regular entry (no correction-only PR).
+
+### 1. Cohort and admissions
+
+- Refreshed **14:22:33**: 12,065 / **4,873** / 2,724 / entry 45.9%. **0 change** from the 12:52 baseline. Last full hour (13:00): 335 checks, **0 admitted**. Passed proof without a write: 947.
+- Newly admitted **0**; retained **all**; regressions **0**.
+- **Queue register:** no new export this check (next at the 15:01 hourly, compared key by key with the 14:07 opening).
+
+### 2. Engineering
+
+| Item | State | Evidence | Effect on admission |
+|---|---|---|---|
+| s1950 release 3 ([msinghbs-ai/Coursefinder-Pilot #2250](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2250)) | **merged 14:10:24, deployed**; live screen release **20261217070000** | Deployed UAT run 49203701904 passed (S1-Build) | diagnostics only |
+| s1952 Engine-IntakeRowIdentity ([#2251](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2251)) | **in PR** (started 14:20; rehearsal passed) | fixture: `ar:180` shape moves to 059113D; ambiguous, unmatched and other-university cases stay unresolved | new intake proofs attributed to the right course. **Not an admission gain by itself** |
+| s1951 validator | live; **13:37 and 13:52 succeeded**. The 14:07 firing is **not visible**: the jobs snapshot was counted 14:05, read 14:22 | Scheduled jobs | validated receipts and backlog reduction **unknown** (no receipts arrive) |
+| Engine-EntryRowPersistence | approved 13:24; queued after s1952 | — | prevents future entry losses |
+| s1950 release 4 | branch `ui/admission-diagnostics-cohort-r4` (`4a21b3a1b`) | separates the 2026 year from provider conditions | diagnostics only |
+
+### 3. The 52 never-offered READY keys (item 4)
+
+| Explained by | Keys | Example |
+|---|---:|---|
+| Provider type outside the fast path | 10 | `ar:159` (111833B) |
+| Not yet explained | 42 | `ar:5542` (106115H), oldest 1,120 min |
+
+- `ar:5542` is a **2026** fee. The tick selects only the active reporting year (2027), so it can never be offered. It is a valid negative control, not a stuck eligible record.
+- Release 4 will show how many of the 42 are 2026.
+- **The remaining cause cannot be seen:** the tick stores neither the candidates nor why a job was passed over (time left, rank).
+
+### 4. Blocker: one named decision (decision format)
+
+| | |
+|---|---|
+| **System and owner** | msinghbs-ai/Coursefinder-Pilot · S1-Build · proposed PR **Engine-ReadySelectionTrace**, not opened |
+| **Purpose and effect** | Record, in the existing run record, each candidate job per run with field, rank, estimate, time left and outcome (offered, deferred for time, not reached). **No selection change, no data write, no spend.** Production effect: one more record per run |
+| **Recommendation** | **Approve, after release 4 shows how many of the 42 are 2026.** Without it, the never-offered READY keys cannot be classed as starved or excluded, and no fix can be named |
+| **Alternative** | defer: the 42 stay unexplained, and the selector stays a black box |
+| **Expected gain** | the explanation for up to 42 READY keys, the only rows the platform itself calls ready. Gains follow only from a later, separately approved selection fix |
+| **Decision for the Platform Admin** | `Approve Engine-ReadySelectionTrace` or `Defer Engine-ReadySelectionTrace` (after release 4) |
+
+### 5. Configuration (item 3)
+
+- **ar:185 resolved by Recovery (14:13):** the field is **not missing**. 0102074 holds intakes "August, March, November" (Website v3 serves it).
+  - The first failed check is the binding, matched by exact title only and pending a Platform Admin decision.
+  - Even with the binding, the value is not proved: the stored calendar is a month grid with no "Semester 1" or "March", and Rule B never infers a day.
+  - **No correction is permitted or needed.** Closed as not eligible.
+- **COORD-S1 note:** the held intakes carry months with no year. Whether 0102074 counts as having a dated 2027 intake in the priority fields is for the next coverage export to show. It is not changed here.
+- **Remaining assignments:** year unproved (19) and international view (4) → Recovery, per provider claim (none posted yet). Binding (54) → Recovery evidence, then the Platform Admin. Calendar (15) → decision 1.
+
+### 6. Report (PA item 4)
+
+| Measure | Value |
+|---|---|
+| Commits, merges and deploys since 14:05 | #2250 merged and deployed 14:10; #2251 opened |
+| Admission fixes deployed | none |
+| Admitted / retained | 0 / all |
+| Eligible backlog reduced | 0 |
+| Oldest | READY 1,120 min; no-offer intakes since 13 Dec 19:33 |
+| Time to clear | not measurable |
+
+**Recovery is not closed.**

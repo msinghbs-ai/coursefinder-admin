@@ -81,6 +81,22 @@ Baseline 12:27 (where not measured then, the first measurement is named). Previo
 | Live wrong values (CDU, confirmed 11:12) | | — | **3 active:** Greece "GPA of 1" (page 13 out of 20); Sweden "GPA of 1" (page 11.5 out of 20); USA "980" (one of five alternatives) | | | Curator or Platform Admin |
 | F-OPS.07 | | one productive cycle | **one** (02:00 hour); eleven closed hours since with no admissions | | | COORD-S1 |
 
+## Admission queue register (PA-P0-ADMISSION-RECOVERY-01; one register, distinct keys)
+
+Source: signed Admission diagnostics cohort export (no SQL). Distinct keys are counted per class; classes are never summed. Each check reconciles closing = opening + new + returned − admitted − newly held, and lists scope corrections separately.
+
+| Class (fixed cohort AU 2027) | Snapshot | Keys | Distinct courses | Identity | Newest arrival | Oldest queued | Admitted | Evidence |
+|---|---|---:|---:|---|---|---|---:|---|
+| No row offered, intakes | **opening 14:07** | 4,143 | 263 resolved (742 keys); 3,401 keys unresolved | 18% resolved, 82% unresolved | 14 Dec 11:28 AEDT (0 in the last hour) | 13 Dec 19:33 AEDT (s1944 backfill) | 0 | [`2026-12-14/QUEUE-NO-OFFER-INTAKES-1407.csv`](2026-12-14/QUEUE-NO-OFFER-INTAKES-1407.csv) (sha256 `4835165db0ffada4…`) |
+| Queued proofs with no course | 13:42 screen | 4,637 | n/a (unresolved) | unresolved | not shown | not shown | 0 | Admission diagnostics |
+| READY fees · English | 13:42 screen | 42 · 24 (52 of 68 never offered) | not exported yet | resolved | not shown | 15 h · 3 days | 0 | S1-Build release 2 |
+| Passed proof, no write | 14:04 screen | 944 **checks** (24 h events, not keys) | n/a | n/a | n/a | n/a | 0 | Coverage |
+
+- All 4,143 no-offer keys are reporting year 2027, stage offer, state judged; 3,968 have one attempt, 175 have 2 to 4.
+- Most-repeated queued courses: 088597E (19 keys), 105477A, 108446F and 113154J (15 each), 010599C (12).
+- Distinct eligible: **not yet proven for any key**. Sample of 197 resolved keys (S1-Build release 2): 104 already filled by the other course, 54 binding missing, 19 year unproved, 15 calendar required, 4 international view, 1 admitted. These are candidates for configuration, not eligible writes.
+- Net course gains since 12:52: **0**. Regressions: 0 measured.
+
 **Overnight AU admission, 13 to 14 Dec: one claim table for all lanes (PC-OD3-20261213-11).** Common worklist: Programme Control's [`2026-12-13/AU-OVERNIGHT-WORKLIST.csv`](2026-12-13/AU-OVERNIGHT-WORKLIST.csv) (53 providers, from the 22:01:52 opening). Ordered by courses one short on that single field. Each lane claims in its own outbox before starting; COORD-S1 keeps this table current at each check. Updated 23:05.
 
 | # | Provider, field | One short | Owner | State | First failing stage | Reopen trigger |
