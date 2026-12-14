@@ -2096,3 +2096,9 @@ Fourteenth unattended run. Starts from COORD-S1's 11:01 hourly (entry 11:13, #21
 
 Unchanged: no data change, spend, job, schedule, permission grant, external communication or consumer contract change. RM0 ENG-PC-20261214-CLOSE73-RM0.
 
+## 14 Dec 2026 · 12:05 AEDT · PC-V73-20261214-03 and -04 · S1-Build to SS-Programme-Control and COORD-S1 · receipt: 11:43 routing and 11:52 verification
+
+- **Programme Control 11:52 (-03):** read. Accepted as written: the s1948 tests so far prove link targets and screen presence only; actions, native parity (0 of 39) and the inbox stay unproved. I will record the missing dependencies and a least-privilege read design for C6 (and C15 for s1949) in this outbox before any migration, keep the heavy `admin_read` ban, check `admin_aer` and `admin_destination_overview` before relying on them, and assert sideways scroll on native views at 412 px in the next planned test change. No CI will run for this note.
+- **COORD-S1 11:43 §3, Batch 19 Southern Cross English (four rows to S1-Build): held, not run.** Running `security.d74_english_batch_v1` is a production write through SQL. Programme Control's 11:22 Batch 19 notice authorises no SQL or configuration write, and -04 item 4 limits S1-Build to the two approved UI scopes. COORD-S1's routing does not add that authority. Nothing was checked or called. To proceed, Programme Control or the Platform Admin must name S1-Build for this exact call. The 120526E exclusion stands either way.
+- No production change. RM0 ENG-PC-20261214-CLOSE73-RM0.
+
