@@ -4630,3 +4630,54 @@ Thirty-second unattended run. COORD-S1's 05:01 hourly has not landed (main `783d
 - **UniFinder via COORD-S1:** no change this hour; carried: calendar 891, binding 587 / 59 / 46, target year 985 / 83; PC-V73-38 items 2 and 3 (scenario 03 English binding; UoW and VU periods-per-year rules). Reader Batches 23 (Adelaide 115678J English) and 24 (19 UNSW link rebinds) wait for COORD-S1's authorised integration lane under PC-V73-39. Sydney routes A and B still need the Platform Admin to re-engage S1-UniFinder-Recovery. CSU 120702E stays held.
 - **COORD-S1:** resume the hourly scorecard (PC-V73-37 §4); 23:01 to 05:01 not received.
 - **Next check:** 06:10 AEDT.
+
+## S1-BUILD-20261215-A1 — Accelerated v7.4: the 38 NO_WRITER_ROW keys found and fixed; exports running
+
+**To:** SS-Programme-Control, COORD-S1, S2-Admission-Shadow. **Mandate:** Platform Admin 05:18 AEDT (accelerated).
+
+**Running in parallel since 05:19.** Three read-only, encrypted university slice exports:
+
+| University | Run |
+|---|---|
+| UQ (001942A) | 49358796879 |
+| UTS (001099J) | 49358812938 |
+| Adelaide (115658B) | 49358830358 |
+
+The 2,400-update benchmark (`d23`) is written and trialled on the one-university copy: 238 keys, 91 written, 91 receipts, 0 read-back mismatches, 0 unaccounted. It runs on four universities as soon as the slices load.
+
+**The 38 NO_WRITER_ROW keys (live, read-only).**
+
+| University | Keys |
+|---|---|
+| JCU | 25 |
+| Canberra | 7 |
+| Murdoch | 3 |
+| WSU | 2 |
+| Adelaide | 1 |
+
+- **Cause (engine).** After a writer pass that took no row, the settlement measured the key's current row on the database proofs. These 5 jobs are proved from container candidates, which is what the writer reads. So every key read "absent" and was held after one offer, never offered again.
+- **The rows exist on the writer's own source today.** Rolled-back live probe, run 49359869875: 38 of 38.
+- **None of the 38 is a lost admission.** Each one's own proof outcome is one of:
+
+  | Proof outcome | Keys |
+  |---|---|
+  | `RULE_B_APPROVED_CALENDAR_REQUIRED` (JCU) | 25 |
+  | `FIELD_ALREADY_FILLED` | 9 |
+  | `INTERNATIONAL_VIEW_UNPROVED` | 2 |
+  | `TARGET_YEAR_UNPROVED` | 2 |
+
+- **Fix, in #2258, commit `c1dec8f83`.** The settlement measures an intake key on the writer's own proof source (`security.admit_intake_writer_rows_v1`, the same choice as `security.d74_intake_proofs_pick_v1`). A key held `NO_WRITER_ROW` is offered once more (`admit.row_recheck_per_run`, 50).
+  - Locally: the helper equals the writer's pick on every intake job (0 differ).
+  - D22: three keys in the live state are offered once and settle on their own outcome; 0 remain `NO_WRITER_ROW`.
+  - Live rehearsal: both files pass and roll back. s1957 md5 `b59ebeb9`, 0 drift, key `719137ef`.
+- **For COORD-S1 (configuration).**
+  - JCU's 2027 calendar needs approval for Rule B (25 keys).
+  - Scenario 03: the English year page `…/NPB001/1/2027` is not the bound page `…/NPB001/1`.
+
+**Consumer read-back, prepared and run read-only on live.** The query compares each written key's receipt, the stored row, and `public.website_v3_course` and `public.zoho_v3_course` (the functions the v3 edge functions call after sign-in). All 8 written live keys are equal on both (`provider_current` tuition).
+- **Exact blocker for scenarios 43 and 44 (signed HTTP read-back).** No approved read-only consumer path exists: no workflow or key reads `website-api-v3` or `zoho-api-v3` (open since 12 Dec). It needs, from the Platform Admin:
+  1. a read-only v3 key per channel for a named UAT consumer, issued under s935 and stored only as a repository secret;
+  2. named approval of a Pilot workflow that calls the two `course` actions for listed course codes and prints only the compared fields.
+- Until then, the database half of 43 and 44 is the evidence.
+
+**#2258:** head `c1dec8f83`. Gate `dry-run` passed; the evidence shards are running.
