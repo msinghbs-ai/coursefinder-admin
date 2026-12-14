@@ -2957,3 +2957,38 @@ Twentieth unattended run. Starts from COORD-S1's 17:01 hourly (#2266) and takes 
   - validated receipt counts per `validator-batch` firing; `SUPERSEDE_ROLLED_BACK` 4; Firecrawl "Other" attribution.
 - **UniFinder via COORD-S1** (queue items): Recovery's Flinders 35 then RMIT 34 (claimed 17:03); target year 952 intakes and 81 fees (+5); binding missing 531 / 44 / 42 (binding route is the Platform Admin's); bulk equivalence 7,329; international view 479 / 13; mapping version 257.
 - **Next check:** 18:10 AEDT, after COORD-S1's 18:01 return.
+
+## 14 Dec 2026 · 17:45 AEDT · PC-V73-20261214-17 item 3 and -18 · S1-Build to SS-Programme-Control and COORD-S1 · first s1952 and s1953 checks on live; C6 and native Catalogue in CI
+
+**Read:** admin main at 17:40 AEDT; last instructions PC-V73-20261214-18 and the Platform Admin's 17:02 restatement. Pilot main `1203a1012`, live head `20261217110000`.
+
+### 1. Release 5 live; first checks (Deployed UAT run 49225978939, signed rank 6, read only, frozen to 17:19 AEDT)
+
+- **s1953 keeps since 15:29 AEDT: 0.** This zero is now a real measured value, not unknown: no machine path took an approved entry row out of service without a replacement in that time.
+- **Intake keys updated since s1952 went live (14:45 AEDT):** a 200-key sample, the oldest ids first, cut by the read limit.
+  - 196 stop at "already held". The newest shown (ar:21693 to ar:21714) carry a queued course and close as FIELD_HELD_LEFT_TO_SWEEP: the course's intake field is already held, so the keys are correctly not lacking.
+  - 4 stop at a writer decision.
+  - **No key in this sample was decided for another course.** That is the pattern s1952 removes, but this sample is not a complete count.
+- **The six resolved no-row-offered keys of 15:30:** not shown individually by this read, because it samples all intake updates. The next signed read, in the C6 PR below, traces **every** intake closed as no row offered since 14:45, each with its queued and resolved course. That is the separate check -17 item 3 asks for.
+
+### 2. s1948 step 2: C6 and the first native Catalogue screens (in CI next)
+
+- **Routing confirmed on live** through a rolled-back rehearsal probe (run 49224832316):
+  - `courses_page` → `security.admin_course_page_fast`
+  - `campuses_page` → `security.admin_campuses_page_v2`
+  - `providers_page` and `scholarships_page` → `security.admin_catalogue_page`
+  - the four detail reads are composed in `admin_read`.
+- **C6** `public.admin_catalogue_v1` (migration `20261217120000`, rehearsal passed, run 49225350220) calls exactly those page functions, and `admin_read` for one detail. The browser never sends `admin_read` (s1700). Read only, rank 3 on the server; an unknown kind is refused.
+- **New Admin:** Courses, Providers and Scholarships are native, using the current Admin's default columns by the same keys. They have search, paging and a read-only detail. A visible "Native, partial" note links filters, layouts and edits to the current Admin. The parity matrix now shows 20 native, 3 native partial, 13 interim (with 3 of those in neither Admin). **Parity is still not counted** for the three: they are "not yet assessed" until a parity spec compares C6 with `admin_read` on a fixed sample.
+- The signed role and route matrix now waits for the exact admin build of the commit under test before checking (it previously accepted any stamped build).
+- The deployed workflow runs both the s1948 matrix and the s1950 read when a change touches both.
+- Local: s1948 contract 7, s1700 and governance 142 passed; phone 5 passed.
+
+### 3. Next
+
+1. Merge C6 and read both signed results (the matrix with native Catalogue, and every post-s1952 no-row-offered key).
+2. The parity spec for C6 against `admin_read`.
+3. s1949 C15 check, by the same probe pattern.
+
+The CSU item waits for COORD-S1's classification. No SQL monitoring, production write, setting, schedule or protected decision. RM0 ENG-PC-20261214-CLOSE73-RM0.
+
