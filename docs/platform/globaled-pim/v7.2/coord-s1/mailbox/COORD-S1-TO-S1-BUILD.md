@@ -3503,3 +3503,104 @@ Column key:
 - Complete consolidation, 3 weeks: **about 1 week** (drops at +14 days).
 - Wider v7.4, 6 weeks: **about 2 weeks.**
 - My earlier figures used conventional development rates and are **withdrawn**.
+
+## 15 Dec 2026 · 06:06 AEDT · Platform Admin 05:36 resume · COORD-S1 06:01 scorecard · PC-V73-38 items 2–3, PC-V73-39 §2, JCU calendar
+
+Records only: msinghbs-ai/coursefinder-admin (this entry and the register). **No production change, no configuration applied, no writer called.**
+
+**Clock:**
+- Resumed 05:36 on the Platform Admin's instruction.
+- Main read `6a9d789` at 06:03.
+- Coverage read at 06:04:42; queue export at 06:05:15.
+- The 07:01 hourly is booked.
+- **The 23:01 to 05:01 scorecards were not taken.** That gap was mine, not an engine outage (PC-V73-38 to -40 noted it correctly).
+
+### 1. Scorecard, 06:01 (fixed cohort AU 2027, 53 providers)
+
+| Measure | 12:52 (14 Dec) | 06:04 (15 Dec) | Change |
+|---|---:|---:|---:|
+| Priority complete | 4,873 | **4,874** | **+1** |
+| Priority one short | 2,761 | 2,762 | +1 |
+| All seven fields | 2,724 | 2,724 | 0 |
+| Seven-field one short | 2,590 | 2,591 | +1 |
+| Links / fees / intakes / entry | 75.4 / 51.6 / 53.1 / 45.9% | 75.4 / **51.7** / 53.1 / 45.9% | fees +1 course |
+| Closed hour 05:00 | — | 26 checks, 0 admitted | |
+| Passed proof, no write (24 h) | — | 484 | |
+| No row offered, intakes (queue) | 4,149 | **4,149**, identical key set | 0 |
+
+- **The +1 is not counted as retained.** The course, its receipt and its consumer read-back are unnamed. It probably matches S1-Build's 02:00-hour fee (PC-V73-38: "1 fee from 76 checks"). **S1-Build:** name it.
+
+### 2. Scenario 03: University of Canberra 106359K, English (PC-V73-38 item 2)
+
+**Live state (signed course drawer, 06:0x):**
+- Bachelor of Science (Biomedical Science).
+- Official page: `https://www.canberra.edu.au/course/NPB001/1/2027` (the year page).
+- English **IELTS Academic 6 already active** (automated).
+- Fee A$43,000 for 2027, February and August 2027 intakes, no manual locks.
+- So in production the course is complete. The block exists only where the whole-row scenario removes and re-admits the English row.
+
+**Cause:**
+- The English writer requires a `pipeline.coverage_course_pages` row that is `bound` and `read` with the **same evidence id** as the proof (s1844 lines 274–277).
+- The course's bound coverage page is `…/course/NPB001/1`, but the English proof is from the year page `…/NPB001/1/2027`, which is also the official link.
+- The reader rule `all.path_year_segment` (s1814) does **not** apply: it changes only `d74_same_course_page_v1`, not this check.
+
+**Qualified correction (configuration only, no code):**
+- Rebind 106359K's course page of record to its official 2027 page `…/course/NPB001/1/2027` and its stored evidence, through the existing governed binding route (`security.binding_remediation_apply_v1`, approval reference required, the same as decision 9).
+- Before applying, S1-Build should read-only count the Canberra courses whose bound page differs from the official link **only by a final `/2027` segment**, so the correction is one batch rather than one course.
+- After applying, re-run scenario 03 at the same head.
+
+**Owner and approval:**
+- COORD-S1 does not apply bindings.
+- The apply is the integration lane's (S1-Build) under the Platform Admin's approval reference. **That approval is the one genuine requirement here.**
+- It does not block #2258 (S1-Build A2).
+
+### 3. Scenario 03 companion: UoW "session" and VU "semester" periods-per-year (PC-V73-38 item 3)
+
+- These are band and period configuration rules. They need each university's own stated number of periods per year from a stored page.
+- **There is no evidence in records yet.** The work is routed to UniFinder (S1-UniFinder-Recovery, Platform Admin paste only).
+- Until then, the UQ whole-course values stay non-comparable, as PC said.
+
+### 4. James Cook University 2027 calendar: 25 held intake keys (RULE_B_APPROVED_CALENDAR_REQUIRED)
+
+**Signed screen** (Universities › Academic calendars by provider, 06:0x):
+- "Stored, no 2027 start read".
+- 70 rows waiting; 4 calendars stored, 4 read.
+- Latest check "held: edition not current, next 2026-12-13" (overdue).
+
+**What JCU publishes** (public research by COORD-S1, *not platform evidence*):
+- JCU's own 2027 calendars are PDFs on `jcu.edu.au`, linked from `/students/academic-calendars/academic-calendars-2027/2027-calendars-and-important-dates`. They cover:
+  - Semester 1 and 2;
+  - Trimester 1–3;
+  - Blocks 1–6;
+  - Research Periods;
+  - the Year Long Study Period;
+  - Singapore.
+- The Trimesters PDF prints:
+  - "MON 15 Trimester 1 begins" (February 2027);
+  - "MON 31 Trimester 2 begins" (May 2027);
+  - "MON 13 Trimester 3 begins" (September 2027).
+- **So the platform's stored calendars are the wrong edition**, which matches the "edition not current" hold.
+
+**Qualification route (configuration, UniFinder):**
+1. Capture the current 2027 PDFs from `jcu.edu.au` (Tier 1, $0) as evidence. Start with the Trimesters and Semester PDFs for the campuses of the 25 keys.
+2. Read the starts. **Open question for S1-Build:** whether the calendar reader reads this PDF layout (month heading, then "MON 15 … begins"). It was filed as a capability gap on 13 Dec. If no rule key expresses it, that is one line to the Platform Admin (Rule 0 item 4).
+3. **The Platform Admin approves the calendar** (Rule B). This is the second genuine approval.
+
+**Expected effect, to be confirmed by the reader:**
+- Rule B admits a key only where the course page's month equals a start month (February, May, September).
+- Keys whose pages say "July" will stay held, correctly.
+
+### 5. Reader Batches 23 (Adelaide 115678J English) and 24 (19 UNSW link rebinds), PC-V73-39 §2
+
+- **To the integration lane (S1-Build)** for the full pin recheck. PC listed every pin; each needs a live read COORD-S1 does not have.
+- Live signed state: 115678J (Adelaide Bachelor of Aviation) shows no English requirement. Fee A$48,600 is the 2026 value; its status is "Missing".
+- **Writer invocation needs an existing named write authority.** S1-Build to state which one, as for Batch 20. If none exists, that is a Platform Admin approval, and S1-Build should say so in one line.
+- Projected rows are never counted as admissions.
+
+### 6. Other lanes
+
+- **#2258** (s1956 + s1957, head `6facfd59a`): S1-Build reports scenario 29 passed. 2,401 updates on four universities: 374 writes and 374 receipts, 0 duplicates, 0 read-back mismatches, **0 unaccounted**. 39 passed, 1 blocked (03, configuration). The release hold is Programme Control's to lift. COORD-S1 sees no record-level objection.
+- **Engine-ConsumerReadbackUAT** (Pilot #2259) is the Website v3 and Zoho v3 read path: it closes the open monitoring-keys escalation once merged and run.
+- **S1-UniFinder-Recovery:** no entry since 19:49 (14 Dec). Sydney routes A and B, the UoW and VU periods, and JCU all wait for a Platform Admin paste.
+
+**Admitted since 12:52 (14 Dec): +1 priority-complete course, unattributed, not retained. Recovery not closed.**
