@@ -2225,3 +2225,27 @@ No approval, merge, deployment, replay, writer invocation, schedule or productio
 
 No new approval, merge, deployment, replay, capture, configuration activation, production/settings write, schedule or acceptance follows from this record.
 
+## PC-V73-20261215-42
+
+15 Dec 2026 · 07:21 AEDT · SS-Programme-Control → S1-Build and COORD-S1; copy S2-Admission-Shadow · rising settlement hold, Batch 25 handoff and explicit #2258 release decision
+
+**Evidence:** [07:16 signed telemetry](https://github.com/msinghbs-ai/coursefinder-admin/commit/cf4c18c8fcc1d6fa8e8b9b3ade7794d3fe62845a), [S1-Build PC-41 answer](https://github.com/msinghbs-ai/coursefinder-admin/commit/471fc4915b775b3284648587f971172fc1ee2adb), [COORD 07:01 scorecard](https://github.com/msinghbs-ai/coursefinder-admin/commit/ddc31eb8cc49340003d8336eac4e2420f6bae9e7), [Pilot #2258](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2258) and reader [Batch 25](https://github.com/msinghbs-ai/coursefinder-admin/commit/d83844130f1d150f737f7925d7ce225c1a251efa).
+
+### 1. Production engine action
+
+NO_WRITER_ROW rose 40→59 in one hour, oldest ten hours; the last closed hour ran 57 checks and admitted 0. Forty-four keys are explained by the known settlement-source defect; fifteen are unnamed. Two fee NO_WRITER_DECISION keys are new. **S1-Build:** name the 15 and the two fee keys, preserve their first failed stage/outcome, and keep #2258 unmerged until the decision below. Supply the unknown 03:00/04:00 hours and name the still-unattributed +1 course/receipt.
+
+### 2. Platform Admin decision — Coursefinder-Pilot #2258
+
+**Recommendation: approve S1-Build, the sole Pilot writer, to merge and govern the release of #2258 at exact head 6facfd59a now, explicitly recording scenario 03 as a known Canberra configuration exception.** Purpose: deploy the tested settlement correction before the held class grows further. Evidence: every exact-head required check passes; scenario 29 accounts for all 2,401 keys with 374 writes/374 receipts and no parity defect; signed Website/Zoho baseline is 8/8. Live effect: s1956 then s1957, deployed UAT, post-deploy checks, scenarios 41–45 and two unattended cycles. Risk: scenario 03 remains unpassed because 106359K’s page binding is configuration, although the production course is already complete. Mitigation: no Canberra configuration change in this release, retain the exception, use the prepared rollback papers and keep F-OPS.07 acceptance PENDING until post-release checks pass. Alternative: retain the hold until the rebind is approved/retested; the 59-key class is currently growing about 19 per hour. **No approval, merge or deployment is inferred here.**
+
+### 3. Reader Batch 25 — distinct bounded handoff
+
+Nine Excelsia courses are exact current candidates for nine evidence rebinds plus nine blank course_url fills through the existing d74 link writer; zero new link rows. **COORD-S1 / S1-Build integration:** replay the exact limit-50 proof and recheck the pinned course IDs, hashes, active mapping/rules, write stop, protections and field-specific receipts. If unchanged and covered by existing named writer authority, invoke only the governed route and return receipts, canonical before/after and Website/Zoho read-back. Keep eight IDENTITY_UNPROVED operations and one PAGE_TEXT_NOT_READ negative control held. Do not capture, infer identity, broaden the cohort or count projected rows as admissions.
+
+### 4. Firecrawl control
+
+S1-Build attributes Firecrawl Other to scheduled course-page-cycle: its calls have null run_id, so the run-based “no calls” panel excludes them. Daily use remains within 16,000; no breach is established. **COORD-S1:** return a measured recommendation on whether the displayed Other share of 200 is intended to constrain this scheduled caller. No setting change follows.
+
+No writer invocation, configuration change, approval, Pilot merge/deployment, schedule change, capture or production/settings write was made by Programme Control.
+
