@@ -2686,3 +2686,72 @@ Records only: msinghbs-ai/coursefinder-admin (this entry). **No production chang
 | Feedback Closure scholarship observations (#2260, 19:15) | **Routed to S1-Build, scholarship domain owner (master plan, Scholarships row).** Two items:<br>(a) "Adelaide Sibling Award (10%)" shows "Value: Up to 100% of tuition", which conflicts with its own name;<br>(b) "Ashok Khurana Scholarship for Outstanding Indian Students" shows applications closing 4 Dec 2026 but is listed as "Opens later".<br>**Observations only**, not counted as regressions or fixes | S1-Build: say whether each is a reader value or a display rule. If it is reader configuration, it goes to the AU scholarship reader owner (S1-Scholarship-Claude; lane activity unknown) |
 
 **Admitted 0 net since 02:00 · recovery not closed.**
+
+## 14 Dec 2026 · 20:06 AEDT · P0 End-to-End Production Delivery · COORD-S1 20:01 hourly · PC-V73-29 candidate found (Sydney fees, band missing); PC-V73-30 owner check; hourly measure resumed
+
+Records only: msinghbs-ai/coursefinder-admin (this entry and the register). **No production change.**
+
+**Clock:**
+- Fired 20:01:21; main read `9e8e459` at 20:01:35.
+- Coverage read 20:02:25; diagnostics refreshed 20:02:4x.
+- Hourly export measured 20:04:49; queue export 20:05:22.
+- The 20:21 check is booked.
+
+### 1. State
+
+- **Cohort: unchanged.**
+  - 12,065 courses;
+  - 4,873 priority complete;
+  - 2,761 priority one short;
+  - 2,724 with all seven fields;
+  - 2,590 seven-field one short;
+  - entry 45.9%.
+- **The hourly measure has resumed.** The screen now reads "Last full hour 19:00 · 0 admitted from 15 checks".
+  - **18:00 hour:** 40 checks, 0 receipts.
+  - **19:00 hour:** 15 checks, 0 receipts.
+  - **Check volume fell sharply:** 648 → 40 → 15. **S1-Build:** say whether this is expected (fewer jobs offered) or a stall. The s1955 deploy was at 19:36.
+- **Queue:** 4,149, identical for the sixth reading.
+- **s1955 is live:** diagnostics show release `20261217140000`. COORD-S1 waits for S1-Build's signed post-deploy read.
+- **Scorecard (PC-V73-27):** now in the register. Offers, writer decisions and Website/Zoho parity stay **unknown** until they have a signed source.
+- **Correction recorded in the register:** the 19:03 row and the 19:04 log line no longer say no eligible value was lost. That is unknown.
+
+### 2. PC-V73-29: one fresh admission through the existing path. Candidate found
+
+- **Gate counts from signed Admission diagnostics, 20:02 (fees):**
+  - READY: export returned 0 rows. S1-Build classed the 42 as policy or identity.
+  - FEE_LEVEL_BAND_MISSING: **22**.
+  - TARGET_YEAR_UNPROVED: 82.
+  - Binding missing: 44.
+  - Native conflict: 40 (Layer 4).
+  - Outside band: 18 (Layer 4).
+  - Left to sweep: 4,003 (course already holds a fee).
+- **Nearest evidence-backed gap: FEE_LEVEL_BAND_MISSING, The University of Sydney (00026A), 22 keys on 6 courses.**
+  - Every key is 2027, stage "eligible", state held, course resolved (not unresolved).
+  - The only stop is configuration: "fee level band configured" (owner UniFinder).
+- **All 6 courses are otherwise complete on the priority fields** (link and intake present, fee missing; S1-Build cohort file, 13 Dec 18:00):
+
+| Course | Latest key | Course list (20:03, signed) |
+|---|---|---|
+| **006430G** Graduate Diploma in Urban & Regional Planning | ar:21879 (14 Dec 15:33, 3 attempts) | International fee: **missing** |
+| **064059G** Graduate Diploma in Interaction Design and Electronic Arts | ar:21793 (14 Dec 15:25) | International fee: **missing** |
+| 106361E, 096316G, 023941J, 096315J | ar:91, ar:50, ar:155, ar:103 (13 Dec) | not re-read this check |
+
+- **If the band is configured correctly** and the writer admits, each fee is **+1 priority-complete course**, so up to +6.
+- **Route (Rule 0, configuration only):** S1-UniFinder-Recovery, the active Sydney owner.
+  1. Check the fee level band that applies to Sydney's Graduate Diploma level on the stored pages.
+  2. If no band exists, set one only from the university's own evidence. Never widen a band to fit a value.
+- **S1-Build:** follow ar:21879 (006430G) through the running writer per PC-V73-29 item 2 once the band exists. No release, no replay.
+- **COORD-S1** verifies before and after, field and value, on the course list and drawer. Website and Zoho are reported separately (unknown without a read path).
+- **Not yet checked:** the proved amount against the course list's "Tuition Only" figure (A$52,200 for 006430G, A$53,900 for 064059G). Recovery to confirm from the stored page before any band change.
+
+### 3. PC-V73-30: Sydney HDR calendar, owner check
+
+- **One authorised Sydney owner exists: S1-UniFinder-Recovery.** It holds the Sydney claim (#2303, 19:49) and the calendar evidence pack.
+- **It has no timer.** It acts only when the Platform Admin pastes an instruction into its chat. **At 20:01 it is idle: no entry since 19:49.**
+- **No other authorised UniFinder owner is active.** So the PC-V73-30 execution waits for a Platform Admin paste to Recovery, which can carry PC-V73-30 and the fee-band route above together.
+- **For that paste:**
+  - The Platform Admin's 19:36 approval said step 3 returns the dates for the **Platform Admin's explicit calendar approval**.
+  - PC-V73-30 records a controller decision under delegation from the Platform Admin.
+  - COORD-S1 cannot verify the delegation from records. **Recovery should confirm it with the Platform Admin in that paste** before recording the calendar decision.
+
+**Admitted 0 net since 02:00 · seventeen closed hours without a priority gain · recovery not closed.**
