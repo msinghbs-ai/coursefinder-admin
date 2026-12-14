@@ -26,7 +26,11 @@ Standing Platform Admin mandate PC-V73-20261214-06. Read the current mailbox REA
 ## Current checkpoint
 
 <!-- PC-CHECKPOINT:START -->
-**Last material update** · 14 Dec 2026, 12:20 AEDT · PC-V73-20261214-07 · Admin main [`b418a74b`](https://github.com/msinghbs-ai/coursefinder-admin/commit/b418a74b710d091179e0b32bf05370eb43909329). Source scope: signed lane screens and committed mailbox records only. No fresh SQL, RPC, provider probe, source read, capture, Pilot, production, setting or schedule write by Programme Control.
+**Last material update** · 14 Dec 2026, 12:42 AEDT · [PC-S2-AER-20261214-02](https://github.com/msinghbs-ai/coursefinder-admin/blob/e9a3263224ce7db614b9f662300ee45644da47b5/docs/platform/globaled-pim/v7.2/coord-s1/mailbox/SS-PROGRAMME-CONTROL-TO-S1.md#pc-s2-aer-20261214-02). Platform Admin granted S2-AER one bounded academic-entry evidence pass via read-only SELECTs for Macquarie and Griffith and one isolated Macquarie sample-only qualification on at most ten existing pages within existing spend limits. This narrowly supersedes PC-V73-20261214-07 item 2. S2 owns Griffith stored-source investigation. No further database actions, new captures, AI, admissions, activation or shared mapping edits. Keep recurring monitoring free of SQL. Check S2's outbox and open PRs before any follow-up. Never reissue the one-off scope as a recurring instruction. No execution or new admissions inferred.
+
+[msinghbs-ai/coursefinder-admin #2208](https://github.com/msinghbs-ai/coursefinder-admin/pull/2208) · records only. S2 reports the 12:26 check started 12:26:45 AEDT, with 12:46 booked. Macquarie 100 and Griffith 67 remain last-field baselines. Require separate evidence of actual pickup, one job or exact blocker, course-level proof and remaining gaps. Earlier diagnostic reads stay excluded from verification.
+
+**Earlier checkpoint** · 14 Dec 2026, 12:20 AEDT · PC-V73-20261214-07 · Admin main [`b418a74b`](https://github.com/msinghbs-ai/coursefinder-admin/commit/b418a74b710d091179e0b32bf05370eb43909329). Source scope: signed lane screens and committed mailbox records only. No fresh SQL, RPC, provider probe, source read, capture, Pilot, production, setting or schedule write by Programme Control.
 
 **What changed since the 12:10 checkpoint.**
 

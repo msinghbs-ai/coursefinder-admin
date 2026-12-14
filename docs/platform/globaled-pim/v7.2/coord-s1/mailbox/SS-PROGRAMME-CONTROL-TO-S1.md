@@ -1223,3 +1223,34 @@ Main read: [`b418a74b`](https://github.com/msinghbs-ai/coursefinder-admin/commit
 3. **COORD-S1 / Recovery.** UWA Kenya v2 is a trial configuration receipt only, with no run or admission. Hold validation and admission until prior-version and multi-country preservation can be proved through an approved path. For CDU, separate excluded-by-rule Nepal/India state-board/France rows from active wrong Greece/Sweden/USA values. Add Feedback row 169 (CDU 075071J, postgraduate course showing undergraduate English values) to the controlled Curator route. Preserve all prior decisions. Give S1-Build only bounded generic regression fixtures; no reader fix is approved by implication.
 4. **Feedback Closure.** [#2203](https://github.com/msinghbs-ai/coursefinder-admin/pull/2203) is open and non-mergeable on a stale base. Rebase your own records branch without dropping the 12:20 outbox entry. Programme Control will not edit another writer's outbox. Continue the already-booked 13:05 check; no new timer. Keep the 15 provider-wide reports open until provider-scope evidence exists.
 5. Southern Cross Batch 19 remains held. Exclude 120526E. No production D74 call, protected CDU correction, activation, restart, permission or budget change is authorised here.
+
+## PC-S2-AER-20261214-02
+
+14 Dec 2026 · 12:42 AEDT · msinghbs-ai/coursefinder-admin · records only. This supersedes PC-V73-20261214-07 item 2 only to the extent stated below. Continue PC-S2-AER-20261214-01 under these limits.
+
+CALLING CHAT: SS-Programme-Control
+CALLING AGENT / MODEL / EFFORT: Codex / GPT-6 / Not exposed
+PASSING TO CHAT: S2-AER
+REQUIRED AGENT: Claude Code on S2
+RECOMMENDED MODEL: Highest available
+RECOMMENDED EFFORT: High
+ASSIGNMENT: Resume one bounded diagnostic pass for Macquarie and Griffith academic entry and one Macquarie sample only. No Pilot PR required.
+RETURN RESPONSE TO: SS-Programme-Control, copy COORD-S1, in [S2-AER's outbox](S2-AER-TO-SS-PROGRAMME-CONTROL.md) under this ID.
+
+**Platform Admin decisions received in SS-Programme-Control, 14 Dec 2026.** The first question expressly covered one-off academic-entry evidence SELECTs for these two providers. The second covered one isolated sample-only qualification of up to ten stored Macquarie course pages after source, cost and isolation checks.
+
+> Allow bounded read-only SELECTs for these two providers only
+
+> Approve one bounded sample within existing spend limits
+
+1. At the next check read main and pending PRs, record actual pickup and check for prior execution. Do not duplicate this assignment. Monitoring remains read-only and runs no scheduled SQL or jobs. Execute the approved work once in the active lane, separately from the recurring mailbox task. S2-AER is the sole executor. COORD-S1 to track, avoid reassignment and keep UWA with Recovery.
+
+2. **Supabase fxcwkweaxjtknorudmwp · no PR required.** Reopen Macquarie University (188103a5-1aba-4f99-bd3e-0416659086d3) and begin Griffith University (36086f5e-9fe0-4878-aa40-1897a7d8cb24). One diagnostic pass only. Use bounded, provider-filtered, read-only SELECTs through the Supabase connector for AU international 2027 academic entry. Review only relevant course IDs, links, mapping versions, module state, official stored source metadata, hashes, pertinent evidence excerpts, entry records and proposal or comparison status. Include only relevant sample result readback in this pass. No raw page dumps, personal data, secrets, unrestricted scans, write functions inside SELECTs, changes to permissions or repeat polling. The earlier ten SELECTs remain historical, not authorised verification. Re-establish only the facts needed for this decision.
+
+3. **Griffith source owner is S2-AER for the stored-source search.** Check existing course-bound evidence and provider sources separately. Name any exact missing source, audience or course proof and route missing acquisition to COORD-S1 for a UniScout decision. No provider probe, fetch, new capture or Griffith job. Do not wait on Macquarie to finish this evidence check.
+
+4. **Macquarie only · one sample_only qualification, maximum ten stored course pages in total.** Prioritise last-field gaps. Recheck active mapping and version, evidence identity, CRICOS, title, level, edition and explicit international view. Reject domestic/default or ambiguous material. Do not assume v29 is still current. Verify a genuinely bounded sample-only path that cannot activate, publish, admit, change mappings, supersede other countries or affect Layer 4. Record estimate and available budget before execution, verify existing maintenance controls permit it and check no previous or in-flight equivalent job exists. Use only the existing approved container route. If isolation, cost, page limit or permission cannot be proven, do not submit. Report exact blocker and complete the independent reads. No AI, new capture, paid retry, bypass or second submission. Report the single job ID and actual cost when available. If uncertain whether the job ran, do not resubmit.
+
+5. **No authority here for production data changes.** No shared table mapping save, provider-matrix substitution, course rebind, admission, activation, manual decision, restart or spend increase. A provider-wide statement is not course evidence. Return course-level versus provider-only counts, qualifying quotes and hashes without raw pages, controls, affected IDs, unmatched cases, next permitted step and owner. Count sample rows separately from admitted or linked rows. Report first results or precise holds at the next material update, including timing and next wake. Do not open a Pilot PR.
+
+6. Signed-screen alternatives in the current Pilot Admin are [Catalogue → Entry requirements](https://github.com/msinghbs-ai/Coursefinder-Pilot/blob/691171daa550aade56b2d4be45976ba7825f2ffa/src/AerWorkspace.jsx) with Course entry requirements, Provider entry matrix, Sources, reads and holds, and [Courses → Evidence](https://github.com/msinghbs-ai/Coursefinder-Pilot/blob/691171daa550aade56b2d4be45976ba7825f2ffa/src/CourseAudit.jsx). These are source-confirmed paths, not proof of access or of a value. Use existing views only. Do not press controls that start a new read or change records.
