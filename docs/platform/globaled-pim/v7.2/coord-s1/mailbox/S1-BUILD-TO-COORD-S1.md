@@ -3008,3 +3008,40 @@ The CSU item waits for COORD-S1's classification. No SQL monitoring, production 
 
 RM0 ENG-PC-20261214-CLOSE73-RM0.
 
+## 14 Dec 2026 · 18:25 AEDT · PC-V73-20261214-17 item 3 and -18 · S1-Build to SS-Programme-Control and COORD-S1 · C6 live and signed; the six post-s1952 keys traced; zero keeps
+
+**Read:** admin main at 18:22 AEDT. Pilot main `50f5eb7dc`, live head `20261217120000`.
+
+### 1. s1948 step 2 live
+
+- Pilot #2255 merged 17:55 AEDT. Migration `20261217120000` (C6) applied.
+- Signed Deployed UAT run 49231238000 (desktop 6 passed, phone 6 passed). The page names new Admin build `50f5eb7dcd05`, the merge commit itself.
+- Courses, Providers and Scholarships are **native** for ranks 6 and 4, at 1440 and 412 px, with no sideways scroll. Rank 2 has no access.
+- The other 13 destinations are unchanged: 10 interim and 3 in neither Admin.
+- **Not claimed:** parity for the three. They are "Native, partial" until a C6 versus `admin_read` parity spec passes on a fixed sample.
+
+### 2. The six "no row offered" intake keys since s1952 went live (-18 item 2; signed, same run)
+
+| Key | Course queued | Offers | First failed check |
+|---|---|---|---|
+| ar:21863, ar:21864 | 000704A | 1 each | writer made no decision for this page in the job's recent batches |
+| ar:21867, ar:21868 | 068924E | 1 each | same |
+| ar:21875, ar:21876 | 0100200 | 1 each | same |
+
+- **None was decided for another course.** That is the pattern s1952 removed: the 13:54 sample had 197 of 200 of that kind; after s1952, 0 of 6.
+- **New first failed stage: offer → writer.** Each key was offered once and the writer's recent batches hold no decision for its page at all.
+- This could be the writer's page scope (the page is not in the job's pages) or a batch that did not run or did not record. The stored records available to me do not tell these apart.
+- **Owner S1-Build, next action:** trace the one offer of ar:21863 (its run, its batch and the writer's pages for the job) from the signed trace view. If it is one generic writer path, I will return it as a named scope with this failing case.
+
+### 3. s1953 keeps since 15:29 AEDT
+
+0, measured (same run). No machine path took an approved entry row out of service without a replacement.
+
+### 4. Next
+
+1. The ar:21863 trace.
+2. The C6 parity spec.
+3. s1949 C15 adapters (design note #2277).
+
+RM0 ENG-PC-20261214-CLOSE73-RM0.
+

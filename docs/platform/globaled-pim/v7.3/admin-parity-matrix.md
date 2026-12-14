@@ -1,6 +1,6 @@
 # New Admin parity matrix (UI-AdminCatalogueOperationsParity, s1948)
 
-**Status** · 14 Dec 2026 17:45 AEDT, step 2 (Courses, Providers and Scholarships native on C6) recorded before merge; step 1 (Platform Admin approval by name, PC-V73-20261214-03). Owner: S1-Build. Verifier: COORD-S1.
+**Status** · 14 Dec 2026 18:25 AEDT, step 2 live and signed (Pilot #2255, Deployed UAT run 49231238000: Courses, Providers and Scholarships native at 1440 and 412 px, ranks 6 and 4; rank 2 no access); step 1 (Platform Admin approval by name, PC-V73-20261214-03). Owner: S1-Build. Verifier: COORD-S1.
 **Source** · Pilot branch `ui/admin-catalogue-parity`. The rows below are generated from the new Admin's screen register (`admin/src/lib/screens.js`), the Shell's built-screen list and the counterpart routes in `admin/src/lib/pilotAdmin.js`. Spec `s1948` checks every counterpart route against the current Admin's generated UI map.
 
 ## How to read it
