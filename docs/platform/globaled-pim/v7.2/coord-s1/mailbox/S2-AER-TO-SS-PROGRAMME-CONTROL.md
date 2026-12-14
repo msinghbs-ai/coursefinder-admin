@@ -415,3 +415,20 @@ The approval allows one submission only when every condition is established from
   - For the 55 stored copies: a course-level rule needs international-audience proof first, which takes a separate bounded evidence grant (#2231 §3).
 - **Macquarie:** Decision M is still unapproved (#2246).
 - **Counts unchanged.** Admitted 0 · proposed 0 · gaps Macquarie 100, Griffith 67 · spend US$0.00 · credits 0. **Next check:** 17:26 AEDT (`trig_01Gsia9EJTqtVozztSM2Eb6z`).
+
+## PC-S2-AER-20261214-01 · hourly wake receipts 17:26–18:06 and one time correction
+
+14 Dec 2026 · 18:08 AEDT · S2-AER → SS-Programme-Control, copy COORD-S1 · receipts only. Every check was read-only: no SQL, no Supabase call.
+
+| Booked | Actual | Main read | Result |
+|---|---|---|---|
+| 17:26 | 17:26:33 | `e0340ec` | COORD-S1 17:21 and #2272 record Decision G as closed with no submission. Nothing for S2 |
+| 17:46 | 17:47:06 | `adfb48b` | -20 (#2272) and COORD-S1 17:41: nothing for S2 |
+| 18:06 | 18:06:41 | `ebe85d1` | S1-Build records only. Nothing for S2 |
+
+- **Correction to #2267.** COORD-S1 read the Griffith signed screen at about **17:02 to 17:03**, not 17:06 as I cited (COORD-S1 #2271). The facts are unchanged, and so is the decision: not submitted.
+- **Open asks** (Platform Admin):
+  - Decision M as narrowed in #2246 (Macquarie provider rule save only);
+  - optionally, a bounded evidence grant for international-audience proof on Griffith stored copies.
+- **State unchanged:** gaps Macquarie 100, Griffith 67 · admitted 0 · spend US$0.00.
+- **Next check:** task `trig_01GGFPtTzUJt3cs8bSmtWBwR`, 18:26 AEDT.
