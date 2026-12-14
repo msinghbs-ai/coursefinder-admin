@@ -1,0 +1,102 @@
+{
+  "batch": "22",
+  "target_edition": 2027,
+  "review_branch_baseline": "e0af1f41e11b13d2b6c1a36c912b4d4b7d32e690",
+  "pilot_contract": {
+    "commit": "907fecdfba501c9c0b1deb8e695bea480858d938",
+    "rule0_blob": "651165885680c13c0042b337d9e115d9319139df",
+    "fields_reader_build": "8932310b5ecc",
+    "deadline_proofs_v1_definition_md5": "ea57537db8fe483d3a68ca81e06dc4b8",
+    "deadline_batch_v1_definition_md5": "8473907cdcc65c032157f2702bdea986",
+    "rules_sha_v1_definition_md5": "6f7d91fc951d932c300eb3707b1f946c",
+    "reader_rule_check_v1_definition_md5": "6307184be3e46da4a215ecf6ad2f9747"
+  },
+  "live_deltas": [],
+  "review_deltas": [],
+  "ready_existing_reader_routes": [
+    {
+      "provider": {
+        "id": "188103a5-1aba-4f99-bd3e-0416659086d3",
+        "name": "Macquarie University",
+        "type": "university",
+        "registration": "00002J",
+        "registration_evidence_id": "abd3b6da-c538-48e8-aeda-f5cec7b44a23",
+        "registration_evidence_sha256": "abf00680d64ff3f634e53e5c0f043342be5a6027c825642feb45c3865c0948ef"
+      },
+      "field": "deadline",
+      "job_id": "93d768de-b5e8-415c-95da-818df6aa42f4",
+      "reader_build": "8932310b5ecc",
+      "manifest_settings_sha256": "1db08f71aea8000efcf8c1c982860332cb5ca536aff23cfae9f68234e08e6317",
+      "result_settings_sha256": "612b40fffb55b32bbae6f3370573b8aa42f49e65a924624981e367d0ed970e5a",
+      "active_mapping": {
+        "version": 29,
+        "sha256": "020e4e2fd14cce38d4cda977d41b3d0c638c9bd8a46ec33f69b498c0eddf5a1c",
+        "qualified_reader_build": "d844fd813447",
+        "qualified_settings_sha256": "7ba837d262152f647e7a898450d13196515d478749ad9974b4993e76608e5e3b"
+      },
+      "active_rules_sha256": "0c461d90a66afbdcd735d0ad2975bf2b7405fb90dbb98e33bf0f99a7abaf9670",
+      "cases": [
+        {
+          "course_id": "5686273a-4117-4f5d-82cc-253abc7bee4f",
+          "title": "Bachelor of Education (Secondary)",
+          "registration": "116112F",
+          "registration_evidence_id": "5fd84b77-30d5-4219-b089-330c0e46e378",
+          "registration_evidence_sha256": "022074989379dd274c86ec396844c0220e603f15552e1f329f981ba2367bfe17",
+          "official_url": "https://www.mq.edu.au/study/find-a-course/courses/bachelor-of-education-secondary",
+          "intake_id": "51685c06-0b7a-4e91-a478-1dcb3c776328",
+          "intake_label": "Session 1",
+          "start_date": "2027-02-22",
+          "intake_evidence_id": "db5e6659-f9a6-4286-8c22-88e6917b0e0f",
+          "intake_evidence_sha256": "6fb83a69c000c28de923e0af34bf45feab9f1e36bab7023b729b514ac8c414ef",
+          "deadline": "2026-11-13",
+          "evidence_id": "fb24235c-ebd3-492d-af70-35fa305891fa",
+          "evidence_sha256": "284995c6a187fa7ef237a4c24cc7ed22947845a32e2b7a8ad144002fc941ef3e",
+          "evidence_captured_at": "2026-12-14T08:22:25.732574+00:00",
+          "reason": "ROW_VERIFIED"
+        },
+        {
+          "course_id": "78e315cf-94ce-435f-80a6-1b62d15ad516",
+          "title": "Bachelor of International Studies",
+          "registration": "118457J",
+          "registration_evidence_id": "5fd84b77-30d5-4219-b089-330c0e46e378",
+          "registration_evidence_sha256": "022074989379dd274c86ec396844c0220e603f15552e1f329f981ba2367bfe17",
+          "official_url": "https://www.mq.edu.au/study/find-a-course/courses/bachelor-of-international-studies",
+          "intake_id": "64fde2c3-2392-4c78-9b3e-cbc49b8465ec",
+          "intake_label": "Session 1",
+          "start_date": "2027-02-22",
+          "intake_evidence_id": "f74e84f1-8bfc-42a7-aab2-61a9f39d9628",
+          "intake_evidence_sha256": "ec646b1ecac1da69f6005e1f917fc9241007760848e6ae410a49bbb32b3abe58",
+          "deadline": "2026-11-13",
+          "evidence_id": "0929fc56-d485-4208-9381-38397ab59bfe",
+          "evidence_sha256": "08ec5c625d3dae69742837a1b5813cf1c8b6950a8d3323932294ac921f4522e5",
+          "evidence_captured_at": "2026-12-14T08:29:20.202346+00:00",
+          "reason": "ROW_VERIFIED"
+        }
+      ],
+      "negative_controls": [
+        {
+          "course_id": "96c4b1f6-dba8-4c20-ac79-2b375c1ae881",
+          "title": "Master of Education",
+          "registration": "118458H",
+          "official_url": "https://www.mq.edu.au/study/find-a-course/courses/master-of-education",
+          "intake_id": "d42a87dd-685e-445e-9fa3-2c8262a23085",
+          "start_date": "2027-02-22",
+          "deadline": "2026-07-05",
+          "evidence_id": "9484ab6b-d28f-4d6a-8a1b-af83943980f9",
+          "evidence_sha256": "e5829c5e56005684594b17677e09feb6d5251ddc757125f2dfcd8576eb969582",
+          "reason": "DEADLINE_TOO_FAR_BEFORE_START"
+        }
+      ],
+      "guardrails_per_case": {
+        "manual_locks": 0,
+        "open_locked_updates": 0,
+        "open_layer4_items": 0,
+        "same_job_deadline_receipts": 0,
+        "prior_course_deadline_receipts": 0,
+        "active_deadlines": 0
+      },
+      "decision": "READY_EXISTING_READER_ROUTE"
+    }
+  ],
+  "new_admissions": 0
+}
