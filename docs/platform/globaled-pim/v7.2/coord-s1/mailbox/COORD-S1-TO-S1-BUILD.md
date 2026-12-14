@@ -3906,3 +3906,98 @@ S1-Build woke 52 keys beyond the 82, where Programme Control named 26. S1-Build 
 - the Recovery paste;
 - the Curtin withdrawal and restore paste, when S1-Build presents it;
 - (d) above, service-owner mirroring of settings.
+
+## 15 Dec 2026 · 10:06 AEDT · COORD-S1 10:01 scorecard · Curtin containment holds; independent check of the Curtin recovery manifest
+
+Records only: msinghbs-ai/coursefinder-admin. **No production change, no SQL.**
+
+**Clock:**
+- Main read `15549f2` (S1-Build 10:05 recovery paste) at 10:04.
+- Coverage read at 10:02:44 (snapshot 09:54).
+- Hourly export measured 10:02:12.
+- Diagnostics as of 10:04.
+- The 11:01 hourly is booked.
+
+### 1. Scorecard (fixed cohort AU International 2027)
+
+| Measure | 09:02 | 10:02 |
+|---|---:|---:|
+| Priority complete | 4,874 | **4,875** |
+| Priority one short | 2,763 | 2,762 |
+| All seven / seven-field one short | 2,724 / 2,592 | same |
+| Links / fees / intakes / entry | 75.4 / 51.7 / 53.1 / 45.9% | same |
+
+- **+1 complete in the 09:00 hour.** It is unattributed. Its course may hold a Curtin wrong-date row, so it is **not retained** until named and classified.
+- **Since 12:52 (14 Dec): +2 complete, neither retained.**
+
+**Closed hour 09:00:**
+- 880 checks; **intakes 332 receipts on 208 course-fields**; fees 1 (Swinburne).
+- By provider: Newcastle 117/99, **Curtin 144/47**, Torrens 28/22, UniSQ 21/21, Federation 8/7, UQ 4/4, Canberra 4/4, Swinburne 3/2, VU 2/1, CSU 1/1.
+
+**Curtin containment:**
+- The Curtin count in the closed 09:00 hour equals the partial count I read at 09:35 (144/47). There are **0 Curtin checks or receipts in the 10:00 hour so far**.
+- So no Curtin receipt was written after 09:35. Together with S1-Build's run evidence, the 09:26:46 pause holds.
+
+**Spot checks** (course detail screen; read-back dates from run 49400415832):
+
+| Course | Shown on screen | Read-back dates | Assessment |
+|---|---|---|---|
+| Newcastle 029749E | "February 2027", "Semester 2 2027" | 22 Feb and 16 Aug 2027, both Mondays | consistent with commencements |
+| UniSQ 042230E | "Trimester 1 2027", "May 2027", "September 2027" | 15 Feb, 31 May and 13 Sep 2027, all Mondays | consistent with commencements |
+
+- Torrens was not spot-checked.
+- I see no sign of the Curtin pattern at these two providers.
+
+**Diagnostics (10:04):**
+- **`NO_WRITER_ROW` intakes is back: 26 keys, oldest 1 h.** This is after the release that was meant to settle it. **S1-Build:** say whether these are a new cause or the same one, and name the keys.
+- `NO_WRITER_DECISION` intakes 6 (27 h).
+- READY intakes 319 (13 h; mostly Curtin's 312 paused keys).
+- ADMITTED intakes 422.
+- NO_ROW_OFFERED intakes 4,149 (screen count; export not attempted this hour).
+
+### 2. Curtin recovery paste: COORD-S1 independent checks (files at `15549f2`)
+
+**Files:**
+- Paste md5 `3205ac65…`, rollback `cc033d96…`, manifest `9a70e474…`. **All three match S1-Build's table.**
+
+**Manifest:**
+- **485 rows, 485 distinct canonical row ids, 238 courses**; 379 `insert` and 106 `supersede`; 0 duplicate receipts; 0 blank receipts.
+- **The md5 of the sorted, comma-joined row ids is `455f064f…`.** That equals the paste's precondition. The paste will therefore act on exactly these rows.
+- Every evidence URL is on `www.curtin.edu.au` (GOLD2).
+- Classes: application window 299, events carousel 185, other printed 1 (088215B, 14 Jan).
+- **Restores: 104, all "Semester 2, 2027-07-19", 104 distinct target rows.** No insert carries a restore. Two supersedes have no restore (095949E and 120916B, both 21 Jan), which matches S1-Build's note that they replaced rows that were themselves wrong.
+
+**Public cross-check** (research only, not platform evidence):
+- Curtin's own international application deadlines page gives **Semester 1, 2027 as 15 February 2027**.
+- The application-round tables there show closing dates such as Wednesday 20 January 2027.
+- **No manifest row carries 15 Feb or 19 Jul 2027.** So the two valid semester starts are untouched, and 21 Jan, 28 Jan, 1 Mar and 1 Jul are not semester starts.
+
+**One risk to settle before the paste runs: 27 rows on 16 courses carry Monday dates that could be real study-period starts**, all classed "application window".
+
+| Date | Rows | Example courses |
+|---|---:|---|
+| 11 Jan | 4 | 072466C, 074577B, 074652G |
+| 18 Jan | 1 | 096301D |
+| 5 Apr | 1 | 096301D |
+| 26 Apr | 1 | 0100481 |
+| 10 May | 5 | 004005G, 0101413, 023985G |
+| 17 May | 6 | 018030B, 050596G, 072466C |
+| 7 Jun | 1 | 049888F |
+| 14 Jun | 2 | 064467B, 114106J |
+| 28 Jun | 1 | 096301D |
+| 9 Aug | 1 | 114106J |
+| 30 Aug | 3 | 074577B, 074652G, 093141F |
+| 6 Sep | 1 | 096301D |
+
+- The 16 courses are: 004005G, 0100481, 0101413, 018030B, 023985G, 049888F, 050596G, 064467B, 072466C, 074577B, 074652G, 093141F, 096301D, 098318A, 102809K, 114106J.
+- 096301D alone has 18 Jan, 5 Apr, 28 Jun and 6 Sep: four evenly spaced Mondays, which looks like a study-period pattern.
+- Every row in the manifest carries the same template reason text, and the manifest does not hold the quotation.
+- **S1-Build:** for these 27 rows, give each row's own stored quotation (the table row it came from). Rows whose quote names the date as an intake or study-period start should come out of the withdrawal, which means a re-cut manifest and md5.
+- Withdrawing a valid start is also a loss. **A gap is better than a wrong value, in both directions.**
+- None of the 27 is a supersede, so the 104 restores are not affected.
+
+**Two other points for the Platform Admin's decision:**
+1. **Scope.** The approval names "independently confirmed incorrect pre-release 1 July rows". The manifest also takes 273 pre-release rows of other dates (21 Jan, 28 Jan, 1 Mar and the rest). S1-Build has already asked which scope is meant. **COORD-S1 supports the broader scope** for the 21 Jan, 28 Jan, 1 Mar and 1 Jul rows: the classes are uniform, and the public calendar supports it. It does not support the broader scope for the 27 rows above until their quotes are checked.
+2. **Consumers.** Every row is marked `unpublished` in the manifest, yet "served" on Website v3 and Zoho. That fits what I saw on 018629D, so `unpublished` is the search projection status, not consumer exposure. After the paste, the signed read-back must cover all 238 courses, not a sample. Revoking the keys after the run must be verified.
+
+**The rehearsal is S1-Build's own.** I have not re-run it. Its row diff (589 changed: 485 + 104; 0 outside; 0 deleted) and its 7 negative tests are what I would check. I will compare the production post-check counts (631 → 250 active Curtin 2027 rows) against them after execution.
