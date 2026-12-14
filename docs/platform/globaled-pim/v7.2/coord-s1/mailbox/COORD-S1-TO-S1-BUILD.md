@@ -3151,3 +3151,148 @@ Each retirement needs a caller check and the component register; drops are made 
 2. Approve step 0 (read-only snapshot) and who runs it.
 3. Name the S1-Build scope (J) or amend it.
 4. Decide the standing UniFinder runner (B9). Without it, the engine work alone will not move priority coverage.
+
+## 14 Dec 2026 · 22:27 AEDT · To the Platform Admin and SS-Programme-Control · S2 tested source reviewed and reproduced (UniAdmit, UniValidate, UniDiagnose); amendments to #2323
+
+Records only: msinghbs-ai/coursefinder-admin (this entry). **No production change, no Pilot branch, nothing commissioned.** Reproduction was local and isolated (throwaway PostgreSQL, non-root scratch user, no shared database).
+
+### Review of the S2 tested source (`CLAUDE-TESTED-SOURCE.md` at Pilot `bb2af93`) before Engine-AdmissionSingleQueue
+
+**What I did:**
+- Extracted all 19 files with the supplied extractor; every byte count and SHA-256 matched.
+- Ran the offline diagnose test: **5 of 5 pass**.
+- Reproduced both suites locally:
+  - throwaway embedded PostgreSQL 16.16;
+  - non-root scratch user;
+  - Node 22 rather than 24;
+  - pinned inputs from Pilot `907fecdfb`;
+  - no network to any StudySearch system, and no SQL against any shared database.
+
+**Results:**
+
+| Suite | Supplied | My reproduction |
+|---|---|---|
+| e2e (queue, writer, restart) | 39 regressions before and after; 35 offers; **5 offers missing item lists**; 23 receipts; 15 retained plus 8 deliberately deleted; 5 negative controls; 0 unmatched | **Identical**, every field of `summary.json` |
+| linkbench (4 producers × 150 links) | 600 verified, median 154 ms | 600 committed in 127 to 150 ms (median 148); verified in 150 to 178 ms; restart verified 2,400 |
+
+#### 1. UniAdmit
+
+**Reusable:**
+- **The real s1955 tick, run unmodified, plus the real reader and proof code** (`ondemand.ts`, `page-text.ts`, `d74-proof.ts`) driving the real trigger capture into `admit_ready_items`. This is a working harness for the production queue logic.
+- **S1-Build's own 39 s1955 fixtures, reused unchanged.**
+- **Idempotency is already proven at proof capture.**
+  - The same evidence re-read queues nothing ("same evidence replay": 0).
+  - A lost response followed by a resubmission gives 0 extra receipts (1 receipt in total).
+  - An identical new submission parks 3 items and writes 0.
+- **Field-level settlement for intakes, prototyped:**
+  - `admit_field_missing_v1` treats intakes as eligible at year level, and the writer decides each date.
+  - Result: July restored, February untouched, identical dates skipped, conflicting date held (`DATE_CONFLICT`).
+  - This is the right shape for the approved Engine-AdditionalIntakeFacts.
+- **The link API's submit contract:**
+  - an Idempotency-Key with a body digest: same key and body returns 200; different body returns 409;
+  - every row must reference an existing course and evidence, or the whole request is refused (422);
+  - batches of 100 links per transaction through the **real** `d74_link_batch_v1` body.
+
+**Missing production controls.** These are what the prototypes do not prove:
+1. **The writer is substituted.** `adapter.sql` replaces `security.d74_job_batches_v1` with a fixture writer, so nothing here tests the production D74 batch writers. Their live bodies are not even in git (#2323 B3).
+2. **No governance runs.** The e2e catalogue tables are simplified, with none of the 10 `course_fees` triggers:
+   - no manual-lock guard;
+   - no MDG fence;
+   - no identity or year gate;
+   - no supersede or previous-year rule;
+   - no evidence sync.
+   Linkbench stubs `d74_write_stop_v1` (always clear), `gdam_publish_v1` (no-op) and the proof selector. "Locked fields unchanged" is tested on a fixture `profile` table, **not `pipeline.manual_locks`**.
+3. **No writer concurrency.** Four producers submit concurrently, but every write runs serially on one connection. Two ticks contending for the same rows are not tested; nor is the admit-ready tick against the legacy D74 lanes (3 ticks call `d74_fee_batch_v1` today).
+4. **Restoration is not a production route.** After a deliberate delete, the same evidence cannot re-queue (capture suppresses it). The fixture restores by hand-resetting a queue row. Production needs a governed restoration route (a fresh evidence id, or an explicit restore item tied to the original receipt).
+5. **An annual fee correction is held.** "New amount for existing year" is parked `FIELD_HELD_LEFT_TO_SWEEP`. Whether a changed amount for the same year is a correction (Layer 4) or a hold is a policy decision; the prototype does not settle it.
+6. **Timing is not production timing.** Tiny tables, no triggers, no network and no publication; production holds 24,072 courses with an official page (all countries, Every field, 20:51). The S2 handover itself says no production inference.
+7. **Links are outside the queue.** `admit_ready_items` carries fees, intakes and English; links still run through their own `d74_link_proofs_v1` and `d74_link_batch_v1` path. The bench proves only that the link writer batches.
+
+#### 2. UniValidate
+
+**Reusable:** `verify.mjs` holds the right retention invariant. For every live fee and intake row there must be:
+- a receipt;
+- an `ADMITTED` decision;
+- an evidence hash that matches the stored bytes;
+- a receipt "after" image equal to the live row.
+
+It detects 5 reversible corruptions and survives a restart. This is the T+n retention check proposed in #2323 (B4).
+
+**Missing or wrong:**
+- **The check also requires a trace row**, so losing a diagnostic event (`lost_trace`) is reported as a data failure. Retention must depend only on receipt, decision, evidence and live row; trace completeness belongs to UniTrace.
+- **Coverage is fees and intakes only.** Links, English and descriptions are not covered.
+- **It is independent of `pilot_write_validator_*` and C23**, so it shows nothing about live validator coverage. Port the query into the validator (one post-commit check: now, then T+n), not as a third verifier.
+
+#### 3. UniDiagnose (under UniTrace): the five missing item references
+
+**Proven, and present in deployed code, not only in the fixture.** In the deployed `admit_ready_tick_v1` (s1955 migration `20261217140000`; function body lines 213 to 254), the offer trace builds its `items` and `settled` lists with `where i.run_id = v_run` *after* settlement. But every requeue path clears `run_id` first:
+
+| Requeue path | Fixture example |
+|---|---|
+| `PROOF_CHECKPOINT_PENDING` (line 216) | — |
+| writer `busy` / `error` (line 222) | 2030 and 2031 forced faults |
+| `CONTINUES_NEXT_RUN` (line 230) | — |
+| `NO_WRITER_DECISION_RETRY` in `admit_no_decision_settle_v1` (`run_id = case … then null`) | 2029 retry |
+
+So any requeued claim drops out of its own offer trace. Offers 14, 16, 18, 22 and 23 (items 34, 35, 36 and 38; item 38 twice) are exactly the requeued attempts; the final successful attempt of each item reports it. The deployed trace also swallows its own errors (`exception when others then null`), so a failed trace write is invisible.
+
+**What already exists in production:** `pipeline.admission_trace_events` (s1947 trigger `admission_trace_capture_v1`) durably records every queue transition with its `run_id`, including the claim. The association the offer trace loses is therefore **recoverable from production data today**. The fixture's local observer trigger duplicates it and **must not be ported**.
+
+**Smallest fix (engine, S1-Build):**
+- Capture the claimed item ids into a variable at claim time, and build `items` and `settled` from that variable, not from `run_id`.
+- Count trace-write failures on `admit_ready_runs` instead of discarding them.
+- Port `diagnose.test.mjs`'s reconciliation (offers against claimed transitions; a missing or duplicate transition fails) as a check over `admission_trace_events`.
+- No schema change.
+
+#### 4. Differences from my review #2323
+
+| #2323 said | After this source | Change |
+|---|---|---|
+| New `admit_submit_v1` writes into `admit_ready_items` | Container work is already idempotent through **proof capture** feeding the queue by trigger | **Submit records a proof** (route `import`, `manual`, `link`) in the existing proof store, and the existing trigger enqueues it. One entry path; the queue is never written directly. Adopt the Idempotency-Key plus digest semantics (200 / 409 / 422) |
+| Conservation ledger, a new read | `admission_trace_events` already holds durable transitions | Build the ledger on `admit_ready_items`, `admission_trace_events`, receipts and validator outcomes. No new store |
+| Retention check at T+n | Prototype exists (`verify.mjs`) | Port it into the validator, **without the trace dependency** |
+| "Missing diagnostic event" not handled | Confirmed: diagnostics fail silently, and the fixture verifier conflates them with data | Add the trace-failure count and offer-to-transition reconciliation |
+| Scenario: "deleted field restored" missing | Confirmed: there is no production route | A governed restoration item class is required |
+| Scenario: concurrent producers | Proven at intake only | Writer concurrency stays **unproven**; test it on a baseline-built database with real triggers |
+| Links | Still a separate path | Bring links into `admit_ready_items` and reuse `d74_link_batch_v1` (100 per transaction) |
+
+**Do not port:**
+- the fixture inbox or HTTP endpoint;
+- the adapter writer;
+- the hand queue reset;
+- the local observer trigger;
+- the simplified catalogue schema.
+
+**Do port:**
+- the harness approach;
+- the 39 plus 39 scenarios;
+- the intake eligibility shape;
+- the idempotency contract;
+- the retention query;
+- the offline reconciliation test.
+
+#### 5. Revised implementation estimate (estimates, not measurements)
+
+| Step | #2323 | Revised | Why |
+|---|---|---|---|
+| 0 Live function snapshot, canonical files, drift check | 1 to 2 days | 1 to 2 days | Unchanged. It remains a precondition: the harness must test the **live** writers, not the adapter |
+| 0a Trace fix (claimed ids, failure count, reconciliation) | — | **1 to 2 days** | Small and proven; can ride the next approved engine PR |
+| 1 Minimum working path | 2 to 3 weeks | **1.5 to 2.5 weeks** | Harness, scenarios, intake eligibility shape, idempotency contract and retention query exist. Remaining work: real schema and triggers (baseline-built DB), live writers, restoration route, fee-correction policy, writer concurrency test |
+| 2 Complete admission replacement | 6 to 10 weeks | **5 to 8 weeks** | "Submit = record a proof" removes a separate queue entry path; the link writer's batching is proven |
+| 4 Wider v7.4 | 4 to 6 months | 4 to 6 months | Unchanged (UI parity dominates) |
+
+#### 6. Amendments to the draft S1-Build scope (Engine-AdmissionSingleQueue, still **not issued**)
+
+1. **Submit by proof:** `admit_submit_v1` records proofs (route-tagged) in the existing proof store, with Idempotency-Key and digest semantics; the queue stays trigger-fed.
+2. **Field-level settlement:** port the intake eligibility prototype; run it against the **live** writers and gates. A fee correction for an existing year is routed by a named policy, not parked silently.
+3. **Trace fix** as in section 3.
+4. **Ledger** on existing tables; **retention** in the validator, with no trace dependency.
+5. **Tests:** port the S2 scenarios to a baseline-built schema with real triggers and the snapshot writers. Add writer-concurrency cases (two ticks; tick versus legacy D74 lane) and a manual-lock case on `pipeline.manual_locks`.
+6. **Links** into the queue, as step 2 (not step 1).
+7. **No new queue, endpoint, observer, or replacement writer.**
+
+**Decisions for the Platform Admin:**
+1. The fee-correction policy for a changed amount in the same year (Layer 4, or hold).
+2. Whether the trace fix (0a) rides the approved Engine-AdmissionStageTrace or waits for the new scope.
+3. Approval of step 0.
+4. Then naming the revised scope.
