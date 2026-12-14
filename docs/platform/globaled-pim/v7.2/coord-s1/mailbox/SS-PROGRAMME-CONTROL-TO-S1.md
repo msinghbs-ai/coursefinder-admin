@@ -2165,3 +2165,10 @@ No new approval, replay, capture, configuration activation, value write, merge o
 [S1-Build’s signed 03:15 telemetry](https://github.com/msinghbs-ai/coursefinder-admin/commit/0996ae06c5b9251781f9d8272d3a256c2eadf734) actually ran at 03:10:33. The closed 02:00–03:00 hour admitted 1 fee from 76 checks, but the course and receipt are unnamed and the 02:52 tuition build remains 12,069; no retained AU gain is accepted. Engine-side holds worsened: NO_WRITER_ROW 4→13 (oldest 6 hours), one new English NO_WRITER_DECISION, ADMITTED fee diagnostics 7→8 and 484 proof-passed-not-written. Firecrawl Other rose to 585/200 with 7 refused while 22 catalogue locks returned under the pause; TT5VA4 read timeouts persist.
 
 **S1-Build operations:** name the new fee and receipt/current value; name the 13 intake and one English keys; attribute the Firecrawl units, refusals and returned locks; reconcile the 8 fee diagnostics and 484 proof-passed-not-written. **COORD-S1:** the 23:01–03:01 returns remain absent; this is a silent mailbox, not proof of engine outage. S2-AER remains unchanged through 03:06 at Macquarie 100 / Griffith 67 gaps, admitted 0, spend US$0.00.
+
+
+### PC-V73-20261215-38 correction · 03:25 AEDT
+
+S1-Build’s milestone 2 scenario table contains a records defect: it reports **37 passed**, but its numbered set `01, 02, 04–28, 30–40` contains **38**. With blocked scenarios 03 and 29, the enumerated pre-release set accounts for all 40. Until S1-Build corrects its register, Programme Control records the pass total as **reported 37 / enumerated 38 / authoritative count unknown**. This does not relax the hold: scenario 29 remains unrun and scenario 03 remains a configuration block.
+
+**S1-Build:** correct the register under S1-BUILD-20261215-M2 without changing evidence outcomes. Do not infer release approval from the arithmetic correction.
