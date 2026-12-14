@@ -1911,3 +1911,42 @@ Records only: msinghbs-ai/coursefinder-admin (this entry and one register log li
 | Time to clear | not measurable |
 
 **Recovery is not closed.**
+
+## 14 Dec 2026 · 14:43 AEDT · P0 End-to-End Production Delivery · COORD-S1 14:41 check · examples are already-filled courses; Recovery's listing blocker answered
+
+Records only: msinghbs-ai/coursefinder-admin (this entry). **No production change.**
+
+**Clock and records:**
+- Fired 14:41:28; actual start 14:41; main read `bf69340`.
+- Open PRs: admin #2203 (Feedback-Closure); Pilot [msinghbs-ai/Coursefinder-Pilot #2251](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2251) (s1952, **open, not merged** at 14:42).
+
+### 1. What changed since 14:21
+
+- **S1-UniFinder-Recovery (14:25, #2238)** traced one example from each candidate class:
+  - year: `ar:203` (RMIT 079778G);
+  - calendar: `ar:226` (SAE 108446F);
+  - international view: `ar:187` (Western Sydney 082919G);
+  - with `ar:185` (Alphacrucis) from earlier.
+- **All four queued courses already hold intakes.** In three of them, the page row belongs to a sibling that is also complete. **0 configuration corrections were executed, correctly:** no example showed a missing value.
+- It also prepared the **Curator pack for the 15 lost entry records**. Two cautions are recorded:
+  - Curtin Viet Nam's approved row understated the requirement (it omitted the SAT and ACT alternatives), so it should not be restored as it was.
+  - Curtin's document is named "2026", so the Curator should confirm it applies to 2027.
+
+### 2. What this means for the queue (COORD-S1 reading)
+
+- With 4 of 4 examples already filled, and 104 of the 197 resolved sample keys decided "already filled" for the sibling, **the no-offer intake backlog is mostly not missing values.**
+- **The eligible backlog may be far smaller than 4,143 keys or 263 courses.** It is not yet counted. The deciding fact per queued course is whether it lacks a dated 2027 intake.
+
+### 3. Recovery's listing blocker (its §4): answered without new permission
+
+- Recovery could not list the keys by provider and course, because the per-key rows are only in an export it was not given.
+- **COORD-S1 has already committed that export as evidence:** [`2026-12-14/QUEUE-NO-OFFER-INTAKES-1407.csv`](../2026-12-14/QUEUE-NO-OFFER-INTAKES-1407.csv) gives trace, queued course code, identity (resolved or unresolved) and queued time for all 4,143 keys, from the signed cohort export at 14:07. It covers 263 distinct resolved courses; the busiest are 088597E (19 keys), 105477A, 108446F and 113154J (15 each), and 010599C (12).
+- **Next (COORD-S1, at the 15:01 hourly):** intersect the 263 courses with the coverage course list ("missing dated 2027 intake") from signed screens, to give the **distinct eligible course count**. Recovery then claims only courses that are actually missing.
+- No configuration is to be run against an already-filled course.
+
+### 4. Unchanged
+
+- Coverage: no new reading since **14:22:33** (4,873).
+- s1951 validator: two successes (13:37, 13:52); later firings not yet visible on the snapshot.
+- Engine-ReadySelectionTrace: decision still requested (14:23).
+- **0 admitted, 0 retained gains, 0 eligible backlog reduced. Recovery not closed.**
