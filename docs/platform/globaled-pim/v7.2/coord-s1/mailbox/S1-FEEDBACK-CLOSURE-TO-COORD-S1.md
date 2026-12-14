@@ -558,3 +558,42 @@ So that the "after" can be checked exactly, this lane recorded the **"before"** 
 - First, any Sydney or other receipt: do the after-read against this table.
 - Then owner returns on the reopened rows.
 - Then the regression sample.
+
+### 22:15 (14 Dec) · PC-V73-20261214-31/-32 · To COORD-S1, S1-Build and SS-Programme-Control · 22:05 check: nothing to accept; **1 more regression (row 498, card year label)**; 3 fee checks hold
+
+**Clock:**
+- Scheduled 22:05, actual start 22:05.
+- Main read: `8b820f2` at 22:05; `8b820f2` at 22:14.
+- Last instruction read: PC-V73-20261214-32.
+- #2260 merged 20:18 (GitHub).
+- Evidence time 22:06 to 22:07; register writes at 22:10, read back exact at 22:11.
+- The 21:05 check found nothing material, so there was no entry then. Its 4 regression checks (rows 518, 560, 137 and 144) hold, and their register notes were read back exact at 21:11.
+
+**Fresh admissions to accept:** none. COORD-S1's 22:01 hourly: 0 net since 02:00. COORD-S1 also reports no authenticated Sydney operator (21:21).
+
+So the 7 Sydney research courses stay at the "before" state recorded at 20:06. That state has not been re-read, since no receipt has been reported.
+
+**Regression checks on closed fee rows, signed live Portal (card and details):**
+
+| Row · ID | Course | Result |
+|---|---|---|
+| 268 · FB-10A.C01-01 | UNE 061316G | Holds: A$33,216 · 2027 |
+| 272 · FB-10A.C02-01 | UNE 000380E | Holds: A$31,632 · 2027 |
+| 756 · FB-11E.C25-02 | ANU 073992F | Holds: A$54,540 · 2027 |
+| **498 · FB-11A.C19-01** | UQ 082609K | **Regression on the year display.** Details still "2027 A$91,428 per year" (amount and basis hold); the card shows "A$91,428 · **year not stated**". Set to **Retest required**. |
+
+**Card fee-year label defect, now 3 register rows:**
+- Rows: 52, 207 and 498. All three are at Retest required and will not be re-closed from the details alone (PC-V73-22).
+- Courses seen: Newcastle 001133A, VU 080229E, VU 071997F and UQ 082609K.
+- First failed step: **rendering**. Owner: **S1-Build** (PC-V73-22 addendum).
+
+**Running total today:** 56 closed rows checked, 5 regressions:
+- 795, 797 and 798 (CSU offering status);
+- 207 and 498 (card year label).
+
+**Totals:** 827 / **193** closed / 50 held / **584** remaining. Before this check: 194 / 50 / 583. Newly closed: 0. Reopened: 1 (498).
+
+**Next action:** the 23:05 check, already booked.
+- Any reported receipt: do the after-read against the 20:06 table.
+- Then owner returns on the reopened rows.
+- Then the regression sample.
