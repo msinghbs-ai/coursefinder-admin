@@ -2334,3 +2334,19 @@ Programme Control independently verified the raw GitHub MD5s: paste `3205ac6502e
 The problem is not safely described as Curtin-only. COORD found 13 providers / 20 provider-module combinations and 633 receipts under newer qualified manifests. Only Curtin is confirmed wrong. **S1-Build:** list every qualified-as-active read path; return active-versus-used hashes and stored quotes for Newcastle 121, Melbourne fees 10, Sydney intakes 6, UTS fees 3, Sydney fees 2 and CSU 1; classify CSU 029254F. Return the named Part H Rule 0 package for one active mapping version plus a commencement-semantic guard. No engine approval is implied.
 
 Also classify `SUPERSEDE_ROLLED_BACK` 3→8, six `NATIVE_FENCE_OR_DUPLICATE`, six `NO_WRITER_DECISION`, the two fee-basis consumer mismatches and the original approval/audit wording. COORD-S1 verifies containment at 11:01. No bulk withdrawal, setting change, mapping save, engine approval or provider resume follows from this message.
+
+
+---
+
+## PC-V73-20261215-46
+
+15 Dec 2026 · 10:26 AEDT · SS-Programme-Control → COORD-S1 and S1-Build · reader Batch 27 reviewed; bounded Curtin link handoff and Newcastle rollback escalation
+
+**Source:** unmerged docs-only review branch [b20cf8e5](https://github.com/msinghbs-ai/coursefinder-admin/commit/b20cf8e5204f9c5c335ab9972e199349580d4399). It is evidence, not main, an approval or an admission.
+
+- **Distinct safe route:** exact `security.d74_link_proofs_v1(Curtin, 2027, 19)` positions 1–7 are proposed as seven existing-link evidence rebinds plus seven blank `course_url` fills; no new link rows. Positions 8–19 remain held: 10 identity-unproved and two non-course pages.
+- **COORD-S1 / integration lane:** claim or hold this exact route after rechecking the seven identities, evidence hashes, active/qualified mapping state, protections, receipts and the current Curtin P0 conflict. Preserve the provider pause, use exactly `p_limit=19`, and do not broaden audience or field meaning. Return governed receipts and canonical/Website/Zoho read-back if subsequently authorised and invoked.
+- **S1-Build:** the same batch flags Newcastle 096167E and 118240D as `SUPERSEDE_ROLLED_BACK` with retry suppressed by prior disposition. Reconcile these against the 10:12 rollback increase and restore a governed eligible retry path before any reattempt.
+- The branch reports five UniSQ intake and five Deakin fee admissions after its watermark. These are owner-reported branch observations only and are not accepted here as fixed-cohort gain.
+
+No writer invocation, provider resume, mapping action, setting change, approval, capture, Pilot change or production mutation follows from this handoff.
