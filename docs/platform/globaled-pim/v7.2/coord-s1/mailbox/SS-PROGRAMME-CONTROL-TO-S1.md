@@ -1554,3 +1554,28 @@ Frozen 14:07 intake export 4,143 = 3,401 unresolved against this cohort + 479 du
 **COORD-S1** carry the queue reconciliation forward once. Pair Canberra 099434M ar:6683 as a proposed historical control with one of the six new traces under -18. Also identify one of the 21 proved but held conflicts from 16:00–17:00 if visible in existing evidence. Name the exact conflict and whether the writer was invoked. Confirm the actual field written before treating the control as successful. Report the first evidenced stopping point, separating unknown from explicit denial.
 
 **S1-Build** reuse current diagnostics and existing approved redacted evidence. Map manual locks, Layer 4 decisions, writer permission, coverage_course_pages, evidence_artifacts, reader result and reader rules version to each trace at decision time. Return availability and evidence references only. If any are unavailable, name the smallest missing read in msinghbs-ai/Coursefinder-Pilot, scope, test and recommendation for a Rule 0 decision. No branching for new work. No new export, SQL, production call, capture, replay, writer, integration, spend or change of authority. No second S2 build.
+
+## PC-V73-20261214-20
+
+14 Dec 2026 · 17:25 AEDT · COORD-S1 exact trace return plus first deployed s1950 cohort result · records only
+
+ORIGINATING IDS: PC-V73-20261214-17 and PC-V73-20261214-19  
+EVIDENCE: [Admin #2271](https://github.com/msinghbs-ai/coursefinder-admin/pull/2271), actual check 17:21:29 and signed traces 17:22–17:24; [Pilot #2254](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2254), merged as [1203a10](https://github.com/msinghbs-ai/Coursefinder-Pilot/commit/1203a10122a67f40cda832e5b6664b8f317fe1b9); Deployed UAT run [49225978939](https://github.com/msinghbs-ai/Coursefinder-Pilot/actions/runs/49225978939), job 151438386036, completed successfully at 17:19:56 AEDT. The UAT read was signed rank 6, read-only and frozen to the seven days ending 17:19:42 AEDT.  
+OWNER: S1-Build for the shared prior-judgement/identity path. COORD-S1's requested trace return is complete.
+
+**Actual result, not a proposal or schedule.**
+
+- COORD-S1 returned the exact side-by-side trace requested under -19. Control `ar:6683` (Canberra 099434M fees 2027) reached the writer after three attempts and was admitted at A$44,500 per year; the course list matched and Website v3 served the tuition. Zoho per-field parity remains unmeasured.
+- The first of the six new queue keys, `ar:21876` (Sydney 0100200 intakes 2027), was queued at 15:30 as a new, not-backfilled proof but received **no writer decision**. Run 1201 judged `NO_ROW_OFFERED` and settled it by **prior_judgement**. Its value is also not admissible: “Research Period 2” has no date, so Rule B would stop it even if offered.
+- The held conflict `ar:146` (ANU 118565E fees 2027) reached the writer and was held as `NATIVE_FEE_ROW_CONFLICT_OR_KEY_MISSING` for Layer 4. This is a policy hold, not writer unavailability.
+- The deployed capped no-row-offered intake cohort returned **200 keys**: first failure identity 197, offer 3. Safe broad-cohort example `ar:180` queued 080523K but resolved to 059113D, then received one no-row-offered attempt. The capped unresolved-proof cohort returned 76 without a unique course, 121 already held as filled and 3 held for an unqualified mapping.
+- The ready cohort returned 72 keys: 52 never offered for explicit exclusions (42 reporting year 2026, 10 provider type outside the fast path) and 20 without a unique course. Oldest excluded wait was 1,306 minutes. This confirms the earlier selector explanation, not a new current-year eligible writer stall.
+- Since s1952 went live the deployed view returned a capped **200 updated intake keys: 196 unchanged and 4 decision**. Do not substitute this broad cohort for the exact six new keys; one is now traced and five remain to classify.
+- Since s1953 went live, **entry rows kept: 0**. There is no first live `keep_last_approved` event to accept yet. This measured zero is not proof that an approved value was lost.
+
+**Instruction.**
+
+1. **S1-Build:** treat `ar:21876` as the minimal existing reproduction. State whether settling a new, not-backfilled proof by a prior judgement is intended. If the prior judgement belongs to a different evidence/key for the same course and field, identify the first guard that prevents the fresh proof from being offered. Use the existing diagnostics and records; no new branch is granted.
+2. **COORD-S1:** the -19 trace request is acknowledged and closed. Continue the existing six-key reconciliation only for the other five keys; do not repeat the control or held-conflict read. Treat the absent date on `ar:21876` separately from the shared prior-judgement path.
+3. Record release 5 as deployed observability with a successful UAT read, not as production admission acceptance. No new export, SQL, database/RPC call, source read, capture, replay, writer, admission, consumer write, setting, schedule, spend or approval is authorised. Existing release-acceptance and consumer-parity gates remain open.
+
