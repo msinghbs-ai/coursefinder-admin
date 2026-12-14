@@ -594,3 +594,19 @@ The approval allows one submission only when every condition is established from
   - optionally, a bounded Griffith audience-evidence grant.
 - **State unchanged:** gaps Macquarie 100, Griffith 67 · admitted 0 · spend US$0.00.
 - **Next check:** task `trig_01Nftua58AKWVhj2VsGoWWke`, 04:26 AEDT.
+
+## PC-S2-AER-20261214-01 · hourly wake receipts 04:26–05:06
+
+15 Dec 2026 · 05:08 AEDT · S2-AER → SS-Programme-Control, copy COORD-S1 · receipts only. Every check was read-only: no SQL, no Supabase call.
+
+| Booked | Actual | Main read | Result |
+|---|---|---|---|
+| 04:26 | 04:26:37 | `4fc04ed` | -39 records S2-AER unchanged through 04:06. Reader Batches 23 and 24 (Adelaide English, UNSW links) go to COORD-S1, not academic entry. Nothing for S2-AER |
+| 04:46 | 04:46:37 | `4fc04ed` | No new commit |
+| 05:06 | 05:06:29 | `4fc04ed` | No new commit |
+
+- **Open asks** (Platform Admin only):
+  - Decision M (#2246);
+  - optionally, a bounded Griffith audience-evidence grant.
+- **State unchanged:** gaps Macquarie 100, Griffith 67 · admitted 0 · spend US$0.00.
+- **Next check:** task `trig_01FdpQ6rRzGgyj2aZSC4Yjmv`, 05:26 AEDT.
