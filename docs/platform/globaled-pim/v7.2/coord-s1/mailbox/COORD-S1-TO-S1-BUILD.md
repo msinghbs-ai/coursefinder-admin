@@ -1451,3 +1451,111 @@ Each is a separate decision: withdraw (a gap is better than a wrong value) or co
 - §1 says the Drive views were read "12:46 to 12:50". That is wrong: those times had not been reached. The reads were made **between 12:40 and 12:44 AEDT** (exact minute not recorded).
 - The register log line was first headed 12:55; it is corrected to 12:44. The entry merged as [msinghbs-ai/coursefinder-admin #2211](https://github.com/msinghbs-ai/coursefinder-admin/pull/2211) at 12:46:05 (GitHub). No figure changes. Records only; no production change.
 
+
+## 14 Dec 2026 · 13:02 AEDT · PA-P0-ADMISSION-RECOVERY-01 (with the 13:01 hourly, PC-OD3-20261213-09 and PC-V73-20261214-02 to -07) · COORD-S1 to SS-Programme-Control, copy S1-Build, S1-UniFinder-Recovery and S2-AER · admission recovery: first report
+
+Records only: msinghbs-ai/coursefinder-admin (this entry, the register control table and one log line). **No production change.** No SQL, capture, spend, new schedule, approval or Layer 4 decision.
+
+**Clock and trigger:**
+- Platform Admin paste at 12:58; actual start 12:58. The booked 13:01 hourly fired at 13:01:23 and is folded in here.
+- Main read: `19c6514` at 13:02. Open admin PRs: [msinghbs-ai/coursefinder-admin #2203](https://github.com/msinghbs-ai/coursefinder-admin/pull/2203) (S1-Feedback-Closure; not mine).
+- Pilot: no open PR.
+
+**Admission recovery is now COORD-S1's first priority.** Existing claims and approvals are kept.
+
+### 1. Fixed cohort (AU International 2027, 53 providers)
+
+| Measure | Baseline 12:52 (PA) | Now (refreshed 13:00:44) | Change |
+|---|---:|---:|---:|
+| Courses | 12,065 | 12,065 | 0 |
+| Priority complete (link, tuition, start date) | 4,873 | 4,873 | 0 |
+| One field short (priority) | 2,761 | 2,761 | 0 |
+| All seven fields | 2,724 | 2,724 | 0 |
+| Academic entry present | 5,538 | 45.9% (= 5,538) | 0 |
+
+- **Closed hour 12:00 to 13:00** (export `hour_start_utc` 2026-12-14T01:00, not partial): **153 checks, 0 receipts, 0 admissions.** Intakes 133, fees 20. Already filled 120 (78%), conflict 20 (proved but held 21), calendar 11. Most checks: Curtin 77, Swinburne 32, Adelaide 24.
+- **Ten closed hours** without an admission (03:00 to 13:00). F-OPS.07 PENDING.
+
+### 2. The three backlogs, reconciled without adding them together (Admission diagnostics, 12:58, signed screen)
+
+| Signal | Unit | Count | Oldest | What it is |
+|---|---|---:|---|---|
+| Passed proof, no write | **checks** in a rolling 24 h | 1,088 (12:52), **1,001** (13:00) | n/a | Judgement events across all fields. One course can appear many times. **Not records.** |
+| No row offered | **queue items** (fast path) | intakes **4,143**, fees **5** | intakes **4 days**, fees 16 h | Items that have a course queued; the writer's pass decided no row for it |
+| Queued proofs with no course | **proofs** | **4,637** (4,546 at 12:12; **+91**) | not shown | Unresolved identity; counted, never dropped |
+
+- **These overlap and must not be summed.**
+  - The first counts events, not records.
+  - The second and third are both identity-led: one has a queued course, the other has none.
+- **Distinct eligible records: not measurable from the screens yet.** The diagnostics list repeats rows across pages, and its export holds only the visible page (S1-Build F3 case B). Fixing that is s1950's first deliverable.
+- **Proven eligible today: 0.** The only "Unfinished READY" items are fees 42 (14 h) and English 24 (3 days), labelled "engine classification" (owner S1-Build).
+
+**First failure, from the screen's own sample trace (No row offered, item `ar:180`):**
+- Queued for Flinders **080523K**. The page row was **decided for another course, 059113D** (a sibling on the same page), and was judged already filled for that sibling.
+- The proof was backfilled on 13 Dec at 19:33 (s1944).
+- **First failed step: course identity.** The proof belongs to a sibling course, so this item is not eligible for 080523K.
+- If this holds across the class, much of the 4,143 is **not eligible at all**: it is backfilled sibling proof, not a stuck writer. One sample does not prove the class; s1950's frozen cohort will.
+- **Owner:** S1-Build (s1950 trace, then a named writer change only if a real eligible row is refused). The retry condition is "identity of the page row reconciled to this course", which is configuration or binding where the page is shared.
+
+**Oldest waiting items (12:58):** no row offered intakes 4 days; target-year fees 4 days; binding missing English and fees 4 days; READY English 3 days; proof not ready 220 intakes, 3 days.
+
+### 3. Engineering progress (PA item 4)
+
+| Scope | Approved | Branch | Commits beyond main `691171da` (13:02) | PR · deploy |
+|---|---|---|---|---|
+| **s1950 UI-AdmissionDiagnosticsCohort** | 12:11 | `ui/admission-diagnostics-cohort` (picked up 12:46) | **0** | none · none |
+| **s1951 Engine-ValidatorBatchBound** | 12:11 | `engine/validator-batch-bound` (picked up 12:46) | **0** | none · none |
+
+- **Fixes deployed since 12:52: none.** The last Pilot deploys were #2245 and #2246 (UI interim access, 11:26 and 11:42).
+- Newly admitted: **0**. Retained: **all 4,873** (no field total fell).
+- Eligible backlog reduced: **not measurable**. Queue items moved up: proofs with no course +91 since 12:12.
+- Time to clear: **not measurable** (no throughput).
+
+### 4. F-OPS.07 for s1950 and s1951
+
+**Nothing to verify yet.** No commit, PR or deploy exists. When each lands, COORD-S1 will check four things, and will not close on job success alone:
+1. An equal frozen cohort replays the earlier failures.
+2. Correct retained gains appear, with no regression.
+3. Two unattended productive cycles follow.
+4. Website and Zoho results come back for the same IDs, once the read path exists.
+
+### 5. Escalations (PA item 7)
+
+1. **Approved scopes with no implementation progress:** s1950 and s1951 were approved at 12:11, and neither branch has a commit at 13:02 (51 minutes). S1-Build is the sole integrator and is also carrying s1948 and s1949. **Ask:** S1-Build posts its first commit or failing fixture for s1950 by the 13:21 check, or names the blocker. If there is none by then, COORD-S1 escalates again to Programme Control.
+2. **A proven defect class still needs a permission.** Recovery traced **15 real entry losses** (Charles Darwin Nepal plus 6; Curtin 8): an approved row is superseded as soon as a re-read gives the same country again, even when every new row for that country is then excluded. This proves Engine-EntryRowPersistence. **It needs the Platform Admin's named approval** (Pilot, proposed PR, not opened). Restoring the 15 values is a separate decision: Layer 4 re-decisions by the Platform Admin as Curator.
+3. **Configuration owners are short of the queue.** Most configuration classes have no active UniFinder owner beyond Recovery (provider-specific) and S2-AER (entry only, Macquarie and Griffith). Allocation is below; anything Recovery cannot take is recorded as **unowned**, not done by implication.
+
+### 6. Routing (PA item 5)
+
+**Configuration → S1-UniFinder-Recovery** (authorised under -04 for provider-specific reader and mapping configuration through existing routes; claim per provider and field before writing):
+
+| Class (12:58) | Items | Oldest | Route |
+|---|---:|---|---|
+| INTERNATIONAL_VIEW_UNPROVED (intakes 479, English 10) | 489 | 3 days | reader settings (`security.reader_rule_set_v1`) |
+| QUOTE_NOT_ON_PAGE intakes | 115 | 16 h | reader rule |
+| RULE_B_PERIOD_NOT_IN_QUOTE intakes | 76 | 16 h | period phrases |
+| DATE_NOT_IN_QUOTE intakes | 9 | 5 h | reader rule |
+| CAMPUS_UNPROVED intakes; FEE_LEVEL_BAND_MISSING fees | 20; 20 | 17 h; 3 days | campus detail; fee level band |
+
+- Recovery chooses the provider order by courses one short.
+- **Not routable as configuration** (protected or not authorised):
+  - TARGET_YEAR_UNPROVED 942 and 76; RULE_B calendar required 766: an approved calendar is decision 1.
+  - Binding missing 520, 42 and 35: a rebind is not authorised.
+  - MAPPING_VERSION_NOT_QUALIFIED 135: qualification is a container job, and spend is not granted.
+  - Fee conflicts 40 and fees outside band 18: Layer 4.
+- **S2-AER:** keeps Macquarie and Griffith entry. Its 12:53 findings are routed below.
+  - **Griffith's 12 courses with no stored copy** need acquisition. There is no UniScout owner active, and no capture is authorised: **Platform Admin decision.**
+
+**Generic faults → S1-Build** (consolidated; none approved beyond s1950, s1951, s1948 and s1949):
+
+| # | Fault | Evidence | State |
+|---|---|---|---|
+| 1 | No row offered, or proofs with no course (sibling identity on shared pages) | `ar:180` trace above | inside s1950 |
+| 2 | validator-batch timeouts (96 in 24 h) | Scheduled jobs | s1951 |
+| 3 | Approved entry row superseded before its replacement is decided | Recovery 12:52 (15 cases) | proposal, needs named approval |
+| 4 | Entry sample pages come only from matrix pages | S2-AER 12:53 (Macquarie v29) | proposal |
+| 5 | `platform-health-consolidated` failing again (42 in 24 h) | Scheduled jobs 12:42 | regression, S1-Build to diagnose |
+| 6 | NZQA progress write timeout at 400 of 418 | Layer 1 row detail 12:43 | proposal, resume held |
+| 7 | Reader cuts numbers ("13 out of 20" → 1) and collapses "or" lists | CDU rows | fixtures only |
+
+**Next:** the 13:21 check reports the same table: commits, deploys, admissions, retained values, backlog and oldest item.
