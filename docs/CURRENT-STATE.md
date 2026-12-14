@@ -3661,6 +3661,7 @@ Pending paste files (run by the Platform Admin; details and md5 in `docs/paste/R
 
 | File | Run on or after |
 |---|---|
+| `docs/paste/PASTE-CURTIN-P0-INTAKE-RECOVERY.sql` (P0 Curtin: withdraws the 485 wrong 2027 intake rows, restores 104 valid Semester 2 rows; one guarded transaction; rehearsed) and its `-ROLLBACK` | On the Platform Admin's decision; Curtin stays paused |
 | `docs/paste/PASTE-20261210-unifinder-route.sql` (widens `reader_jobs_route_check` by `unifinder_v1`, Pilot PR I; guarded) | Now, after Pilot migration `20261214180000` is live |
 | `docs/paste/PASTE-20261210-scholarship-award-route.sql` (widens `reader_jobs_route_check` by `scholarship_award_v1`, Pilot PR B; guarded) | Now, after Pilot migration `20261214131000` is live |
 | `docs/paste/PASTE-20261115-cron-legacy-jobs-drop.sql` | Part A any time; Part B from 29 Nov 2026 |
