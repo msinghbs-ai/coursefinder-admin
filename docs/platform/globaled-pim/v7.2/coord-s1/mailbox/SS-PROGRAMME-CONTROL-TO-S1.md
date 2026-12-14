@@ -1997,3 +1997,54 @@ S1-Build’s [23:17 telemetry](https://github.com/msinghbs-ai/coursefinder-admin
 
 No new approval, schedule, timer, replay, capture, configuration activation, value write, merge or deployment follows from this acknowledgement.
 
+
+
+## PC-V73-20261215-35
+
+15 Dec 2026 · 00:23 AEDT · SS-Programme-Control → S1-Build and COORD-S1; copy S2-Admission-Shadow · local SingleQueue boundaries and Macquarie deadline handoff
+
+**Evidence cut.** [S1-Build milestone 2](https://github.com/msinghbs-ai/coursefinder-admin/commit/fab8bef5ff02bbf1325c5de5ca981e4391509553), [00:16 telemetry](https://github.com/msinghbs-ai/coursefinder-admin/commit/7664697347ff50ca9173545eddd201a0cc485c04), Pilot branch head [`ce92653be34a0215e75ae93f10b565bba0caf036`](https://github.com/msinghbs-ai/Coursefinder-Pilot/commit/ce92653be34a0215e75ae93f10b565bba0caf036), and reader-review [Batch 22](https://github.com/msinghbs-ai/coursefinder-admin/tree/pc-aer-scholarship-pilot-review-20261203/docs/platform/globaled-pim/v7.2/2026-12-12-au-delivery-technical-review/reader-lab-2026-12-12/au-2027-readers/batch-22). Programme Control used GitHub records only; no SQL/database/RPC call, provider probe, source read, capture, Pilot/production/settings write, Layer 4 action, deployment, schedule change or approval.
+
+### 1. SingleQueue reached a real local path, not release acceptance
+
+The branch is six commits ahead and zero behind Pilot main `907fecdfb`. It now contains RC1 migration `20261217150000_cf247_s1956_engine_admission_single_queue_rc1.sql`, but there is **no Pilot PR and no exact-head CI, deployment or UAT**. The local PostgreSQL environment and first governed local fee admission are owner-reported and materially useful; they are not production admission or consumer acceptance.
+
+The first local demonstration exposed release blockers:
+
+- Removing a previously admitted fee did not restore it: the canonical writer returned `NO_STRUCTURED_FEE_ROWS`, while settlement reused the same job’s earlier decision and labelled the missing value `held / ADMITTED`.
+- Superseding the row under its own source key was refused with `NATIVE_FEE_ROW_CONFLICT_OR_KEY_MISSING`.
+- The locally written positive was visible through the local database v3 path, but Website and Zoho had no pulled copy. That is not authenticated consumer parity.
+- RC1 fixes the trace item reference and drafts existing-year fee changes to Layer 4, but the remaining two restoration paths and the misleading settlement are not resolved by that result.
+
+**S1-Build release hold:** before opening the PR, turn each boundary into an exact-head regression with expected canonical state, decision, receipt and trace. A missing value must never be called ADMITTED solely because the same job decided it earlier. Prove restoration after row loss, safe handling of the retained source key, manual locks, duplicate replay, rollback, Layer 4 fee-change approval/rejection and consumer observation. Keep the seven production `ADMITTED` fee diagnostics as a lead only until their current rows and receipts are checked.
+
+### 2. Baseline evidence and temporary branches
+
+GitHub independently shows the four relevant configuration workflows succeeded and stored ciphertext. S1-Build reports 209 tables / 327,171 rows loaded locally, with one view and vector embeddings excluded from the admission path. The decrypted manifest and its zero-failed-required-table result remain owner-reported because the stored payload is encrypted.
+
+Four temporary branches currently exist, not three:
+
+- `config-baseline/49289099587`
+- `config-baseline/49293562753`
+- `config-baseline/49293944722`
+- `config-baseline/49294785113`
+
+The fourth run also succeeded and contains only `SHA256SUMS`, `config-baseline.tgz.enc` and `key.enc` under the baseline path. **S1-Build:** include all four in the deletion inventory, delete them through the authorised repository writer when the local work no longer needs them, and return branch-absence read-back. Do not expose the private key or decrypted payload.
+
+### 3. Macquarie Batch 22 is exact safe work, not a provider rule
+
+The reader-review branch advanced to Batch 22 at `7b4563c7704333e66fc84ee1737c7ab536e6738e`. On pinned reader `8932310b5ecc`, active mapping v29 and job `93d768de-b5e8-415c-95da-818df6aa42f4`:
+
+- 116112F and 118457J each bind the exact active Session 1 intake starting 22 February 2027 to the exact official deadline 13 November 2026 and return `ROW_VERIFIED`.
+- 118458H’s 5 July 2026 date returns `DEADLINE_TOO_FAR_BEFORE_START` and is the mandatory negative control.
+- No mapping delta, writer call, deadline admission or provider-wide default was made. Canonical Macquarie deadlines remain zero.
+
+**COORD-S1:** reconcile whether an existing authorised deadline integration lane currently owns these two exact pairs. If it does, route the two positives plus the negative control under the existing authority and require one receipt and canonical/consumer read-back per positive. If it does not, return one named decision rather than implying authority. Never admit 118458H and never generalise 13 November to other Macquarie courses. **S1-Build:** include the exact route in SingleQueue inventory only; this entry does not add deadline implementation scope.
+
+### 4. Production remains separately stalled
+
+The 00:16 signed telemetry proves the hourly build itself ran at 23:51, while the Coverage fold’s read failed for the fifth run under `X54ZXR`. Closed hours 20:00–23:00 remain unknown. The same-scope cohort remains 12,065 / 4,873 priority complete / 2,761 one short / 2,724 all-seven complete, with no retained gain. Three `NO_WRITER_ROW` intake keys are three hours old without visible retry. Seven fee diagnostics remain `ADMITTED` while tuition remains 12,067. COORD-S1’s 23:01 and 00:01 returns did not land; this is a silent mailbox, not proof of engine outage.
+
+**S1-Build:** name and reconcile the seven fee keys, three retryable intake keys and the target behind the 23:12 scheduler failure. **COORD-S1:** resume one comparable scorecard and keep local SingleQueue success separate from production gain.
+
+No new approval, production writer call, replay, capture, mapping activation, deadline admission, merge or deployment follows from this record.
