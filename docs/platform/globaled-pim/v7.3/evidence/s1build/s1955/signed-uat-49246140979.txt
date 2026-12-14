@@ -1,0 +1,135 @@
+# Signed Deployed UAT run 49246140979 (merge 907fecdfb), s1950 deployed read, passing attempt (retry #1), cut from the run log
+[s1950 evidence]
+frozen window 2026-12-07T08:40:32.006Z to 2026-12-14T08:40:32.006Z (signed rank 6, read only)
+
+## intakes with no row offered {"field":"intakes","reason":"NO_ROW_OFFERED"}: 200 keys (limit 200), offered more than once 36
+by first failed check: {"offer":3,"identity":197}
+- identity | 104 keys | repeated 12 | this row was decided for another course: FIELD_ALREADY_FILLED | example ar:180
+- identity | 54 keys | repeated 9 | this row was decided for another course: OFFICIAL_COURSE_BINDING_MISSING | example ar:185
+- identity | 19 keys | repeated 0 | this row was decided for another course: TARGET_YEAR_UNPROVED | example ar:203
+- identity | 15 keys | repeated 15 | this row was decided for another course: RULE_B_APPROVED_CALENDAR_REQUIRED | example ar:226
+- identity | 4 keys | repeated 0 | this row was decided for another course: INTERNATIONAL_VIEW_UNPROVED | example ar:187
+- offer | 3 keys | repeated 0 | writer made no decision for this page in the job's recent batches | example ar:385
+- identity | 1 keys | repeated 0 | this row was decided for another course: ADMITTED | example ar:193
+  example ar:180: queued 080523K resolved ["059113D"] now judged/NO_ROW_OFFERED attempts 1
+  stages: capture > read > proof > page proof claim > decision(other course 059113D):FIELD_ALREADY_FILLED > page proof claim > page proof claim > page proof claim > page proof claim > queued > attempt:NO_ROW_OFFERED > judgement:FIELD_ALREADY_FILLED
+  gaps: the page row was decided for another course (queued and resolved identities differ); attempts before 13 Dec 2026 21:55 AEDT were not kept
+
+## queued proofs without a course {"unresolved":true}: 200 keys (limit 200), offered more than once 1
+by first failed check: {"hold":3,"identity":76,"unchanged":121}
+- unchanged | 121 keys | repeated 0 | already held: FIELD_ALREADY_FILLED | example ar:2051
+- identity | 76 keys | repeated 1 | proof has no course: the page row matched no unique course | example ar:1647
+- hold | 3 keys | repeated 0 | held by its own reason: MAPPING_VERSION_NOT_QUALIFIED | example ar:1571
+  example ar:2051: queued none resolved [] now already_filled/FIELD_ALREADY_FILLED attempts 1
+  stages: capture > judgement:FIELD_ALREADY_FILLED > read > proof > queued > attempt:FIELD_ALREADY_FILLED
+  gaps: no writer decision for this page in the job's recent batches; attempts before 13 Dec 2026 21:55 AEDT were not kept
+
+## ready rows {"state":"ready"}: 75 keys (limit 200), offered more than once 0
+by first failed check: {"identity":21,"offer_waiting":54}
+oldest never-offered key waited 1447 min
+- offer_waiting | 42 keys | repeated 0 | queued, never offered: never picked: reporting year 2026 is not the fast path's year 2027 | example ar:5542
+- identity | 21 keys | repeated 0 | proof has no course: the page row matched no unique course | example ar:4398
+- offer_waiting | 12 keys | repeated 0 | queued, never offered: never picked: provider type outside the fast path | example ar:159
+  example ar:5542: queued 106115H resolved [] now ready/null attempts 0
+  stages: capture > read > proof > attempt > queued
+  gaps: attempts before 13 Dec 2026 21:55 AEDT were not kept
+
+## retained success (control) {"reason":"ADMITTED"}: 5 keys (limit 200), offered more than once 5
+by first failed check: {"retained":5}
+- retained | 5 keys | repeated 5 | admitted and validated (consumer read not checked here) | example ar:6683
+  example ar:6683: queued 099434M resolved ["099434M"] now written/ADMITTED attempts 3
+  stages: capture > read > proof > queued > attempt > page proof claim > attempt > attempt:PROOF_CHECKPOINT_PENDING > page proof claim > attempt:PROOF_CHECKPOINT_PENDING > attempt:PROOF_CHECKPOINT_PENDING > attempt:PROOF_CHECKPOINT_PENDING > decision:ADMITTED/admitted > judgement:ADMITTED > receipt > attempt:PROOF_CHECKPOINT_PENDING > attempt:PROOF_CHECKPOINT_PENDING > attempt:ADMITTED > validation:matches > consumers
+  gaps: commit time not recorded (receipt time shown); attempts before 13 Dec 2026 21:55 AEDT were not kept
+
+## already filled (control) {"reason":"FIELD_ALREADY_FILLED"}: 200 keys (limit 200), offered more than once 2
+by first failed check: {"unchanged":200}
+- unchanged | 200 keys | repeated 2 | already held: FIELD_ALREADY_FILLED | example ar:22
+  example ar:22: queued 082629F resolved ["082629F"] now already_filled/FIELD_ALREADY_FILLED attempts 2
+  stages: capture > read > proof > decision:FIELD_ALREADY_FILLED > judgement:FIELD_ALREADY_FILLED > queued > page proof claim > page proof claim > page proof claim > page proof claim > page proof claim > attempt:FIELD_ALREADY_FILLED
+  gaps: attempts before 13 Dec 2026 21:55 AEDT were not kept
+
+## calendar hold (control) {"reason":"RULE_B_APPROVED_CALENDAR_REQUIRED"}: 200 keys (limit 200), offered more than once 64
+by first failed check: {"hold":200}
+- hold | 200 keys | repeated 64 | held by its own reason: RULE_B_APPROVED_CALENDAR_REQUIRED | example ar:189
+  example ar:189: queued 026853G resolved ["026853G"] now held/RULE_B_APPROVED_CALENDAR_REQUIRED attempts 2
+  stages: capture > read > proof > page proof claim > decision:RULE_B_APPROVED_CALENDAR_REQUIRED > judgement:RULE_B_APPROVED_CALENDAR_REQUIRED > page proof claim > queued > page proof claim > attempt:RULE_B_APPROVED_CALENDAR_REQUIRED
+  gaps: attempts before 13 Dec 2026 21:55 AEDT were not kept
+
+## intake keys updated since s1952 went live: 200 keys; by first failed check {"decision":2,"unchanged":198}
+- ar:21714 not_lacking/FIELD_HELD_LEFT_TO_SWEEP offers 0 | unchanged: already held: FIELD_HELD_LEFT_TO_SWEEP
+  queued 115416J resolved [] queued at ?
+- ar:21713 not_lacking/FIELD_HELD_LEFT_TO_SWEEP offers 0 | unchanged: already held: FIELD_HELD_LEFT_TO_SWEEP
+  queued 115416J resolved [] queued at ?
+- ar:21710 not_lacking/FIELD_HELD_LEFT_TO_SWEEP offers 0 | unchanged: already held: FIELD_HELD_LEFT_TO_SWEEP
+  queued 061147J resolved [] queued at ?
+- ar:21709 not_lacking/FIELD_HELD_LEFT_TO_SWEEP offers 0 | unchanged: already held: FIELD_HELD_LEFT_TO_SWEEP
+  queued 061147J resolved [] queued at ?
+- ar:21706 not_lacking/FIELD_HELD_LEFT_TO_SWEEP offers 0 | unchanged: already held: FIELD_HELD_LEFT_TO_SWEEP
+  queued 075432M resolved [] queued at ?
+- ar:21705 not_lacking/FIELD_HELD_LEFT_TO_SWEEP offers 0 | unchanged: already held: FIELD_HELD_LEFT_TO_SWEEP
+  queued 075432M resolved [] queued at ?
+- ar:21702 not_lacking/FIELD_HELD_LEFT_TO_SWEEP offers 0 | unchanged: already held: FIELD_HELD_LEFT_TO_SWEEP
+  queued 083636K resolved [] queued at ?
+- ar:21701 not_lacking/FIELD_HELD_LEFT_TO_SWEEP offers 0 | unchanged: already held: FIELD_HELD_LEFT_TO_SWEEP
+  queued 083636K resolved [] queued at ?
+- ar:21698 not_lacking/FIELD_HELD_LEFT_TO_SWEEP offers 0 | unchanged: already held: FIELD_HELD_LEFT_TO_SWEEP
+  queued 006441D resolved [] queued at ?
+- ar:21697 not_lacking/FIELD_HELD_LEFT_TO_SWEEP offers 0 | unchanged: already held: FIELD_HELD_LEFT_TO_SWEEP
+  queued 006441D resolved [] queued at ?
+- ar:21694 not_lacking/FIELD_HELD_LEFT_TO_SWEEP offers 0 | unchanged: already held: FIELD_HELD_LEFT_TO_SWEEP
+  queued 107888K resolved [] queued at ?
+- ar:21693 not_lacking/FIELD_HELD_LEFT_TO_SWEEP offers 0 | unchanged: already held: FIELD_HELD_LEFT_TO_SWEEP
+  queued 107888K resolved [] queued at ?
+
+## intakes closed as no row offered since s1952 went live: 6 keys; {"offer":6}
+- ar:21863 offers 1 | offer: writer made no decision for this page in the job's recent batches | queued 000704A resolved []
+- ar:21864 offers 1 | offer: writer made no decision for this page in the job's recent batches | queued 000704A resolved []
+- ar:21867 offers 1 | offer: writer made no decision for this page in the job's recent batches | queued 068924E resolved []
+- ar:21868 offers 1 | offer: writer made no decision for this page in the job's recent batches | queued 068924E resolved []
+- ar:21875 offers 1 | offer: writer made no decision for this page in the job's recent batches | queued 0100200 resolved []
+- ar:21876 offers 1 | offer: writer made no decision for this page in the job's recent batches | queued 0100200 resolved []
+
+## diagnosis against the writer (s1954)
+- ar:21863 intakes 2027 000704A ordinal 1 judged/NO_ROW_OFFERED offers 1 | row_held_now_by_its_evidence: the writer would read this row now and hold it (TARGET_YEAR_UNPROVED); it has not decided it yet
+  writer pages with this page 1; writer rows on page [{"row":1,"course":"000704A","reason":"TARGET_YEAR_UNPROVED"},{"row":2,"course":"000704A","reason":"TARGET_YEAR_UNPROVED"}]; earlier decisions []; judgement null
+  s1955 exact earlier decision null; writer rows on page 2; earlier decisions 0; settle null
+- ar:21864 intakes 2027 000704A ordinal 2 judged/NO_ROW_OFFERED offers 1 | row_held_now_by_its_evidence: the writer would read this row now and hold it (TARGET_YEAR_UNPROVED); it has not decided it yet
+  writer pages with this page 1; writer rows on page [{"row":1,"course":"000704A","reason":"TARGET_YEAR_UNPROVED"},{"row":2,"course":"000704A","reason":"TARGET_YEAR_UNPROVED"}]; earlier decisions []; judgement null
+  s1955 exact earlier decision null; writer rows on page 2; earlier decisions 0; settle null
+- ar:21867 intakes 2027 068924E ordinal 1 judged/NO_ROW_OFFERED offers 1 | row_held_now_by_its_evidence: the writer would read this row now and hold it (TARGET_YEAR_UNPROVED); it has not decided it yet
+  writer pages with this page 1; writer rows on page [{"row":1,"course":"068924E","reason":"TARGET_YEAR_UNPROVED"},{"row":2,"course":"068924E","reason":"TARGET_YEAR_UNPROVED"}]; earlier decisions []; judgement null
+  s1955 exact earlier decision null; writer rows on page 2; earlier decisions 0; settle null
+- ar:21868 intakes 2027 068924E ordinal 2 judged/NO_ROW_OFFERED offers 1 | row_held_now_by_its_evidence: the writer would read this row now and hold it (TARGET_YEAR_UNPROVED); it has not decided it yet
+  writer pages with this page 1; writer rows on page [{"row":1,"course":"068924E","reason":"TARGET_YEAR_UNPROVED"},{"row":2,"course":"068924E","reason":"TARGET_YEAR_UNPROVED"}]; earlier decisions []; judgement null
+  s1955 exact earlier decision null; writer rows on page 2; earlier decisions 0; settle null
+- ar:21875 intakes 2027 0100200 ordinal 1 judged/NO_ROW_OFFERED offers 1 | row_held_now_by_its_evidence: the writer would read this row now and hold it (TARGET_YEAR_UNPROVED); it has not decided it yet
+  writer pages with this page 1; writer rows on page [{"row":1,"course":"0100200","reason":"TARGET_YEAR_UNPROVED"},{"row":2,"course":"0100200","reason":"TARGET_YEAR_UNPROVED"}]; earlier decisions []; judgement null
+  s1955 exact earlier decision null; writer rows on page 2; earlier decisions 0; settle null
+- ar:21876 intakes 2027 0100200 ordinal 2 judged/NO_ROW_OFFERED offers 1 | row_held_now_by_its_evidence: the writer would read this row now and hold it (TARGET_YEAR_UNPROVED); it has not decided it yet
+  writer pages with this page 1; writer rows on page [{"row":1,"course":"0100200","reason":"TARGET_YEAR_UNPROVED"},{"row":2,"course":"0100200","reason":"TARGET_YEAR_UNPROVED"}]; earlier decisions []; judgement null
+  s1955 exact earlier decision null; writer rows on page 2; earlier decisions 0; settle null
+- ar:6683 fees 2027 099434M ordinal - written/ADMITTED offers 3 | not_measured: this read measures the intake writer only (the exact earlier decision is in prior_decision)
+  writer pages with this page -; writer rows on page null; earlier decisions [{"at":"2026-12-13T15:42:00.497128+00:00","row":1,"course":"099434M","reason":"ADMITTED","receipt":true,"same_job":true}]; judgement {"field":"fees","reason":"ADMITTED","batch_id":"a978ba62-eee3-4756-9112-ed642006a6fe","judged_at":"2026-12-13T15:42:00.497128+00:00","row_number":1,"evidence_id":"18b9a31e-1594-4af4-846a-ab7335b6f1a6","reporting_year":2027}
+  s1955 exact earlier decision {"at":"2026-12-13T15:42:00.497128+00:00","row":1,"batch":"a978ba62-eee3-4756-9112-ed642006a6fe","match":"same_job","course":"099434M","reason":"ADMITTED","receipt":true}; writer rows on page 0; earlier decisions 1; settle null
+- ar:146 fees 2027 118565E ordinal - held/NATIVE_FEE_ROW_CONFLICT_OR_KEY_MISSING offers 2 | not_measured: this read measures the intake writer only (the exact earlier decision is in prior_decision)
+  writer pages with this page -; writer rows on page null; earlier decisions [{"at":"2026-12-12T00:46:57.357269+00:00","row":1,"course":"118565E","reason":"NATIVE_FEE_ROW_CONFLICT_OR_KEY_MISSING","receipt":false,"same_job":true}]; judgement {"field":"fees","reason":"NATIVE_FEE_ROW_CONFLICT_OR_KEY_MISSING","batch_id":"0aea02dc-3620-4f63-89ae-2b9200afd1cb","judged_at":"2026-12-12T00:46:57.357269+00:00","row_number":1,"evidence_id":"8cb2850c-325c-4c01-a6e4-5609480008b1","reporting_year":2027}
+  s1955 exact earlier decision {"at":"2026-12-12T00:46:57.357269+00:00","row":1,"batch":"0aea02dc-3620-4f63-89ae-2b9200afd1cb","match":"same_job","course":"118565E","reason":"NATIVE_FEE_ROW_CONFLICT_OR_KEY_MISSING","receipt":false}; writer rows on page 0; earlier decisions 1; settle null
+
+## s1955 keys with no decision of their own (two hours)
+- NO_WRITER_DECISION: 0 keys {}
+- NO_WRITER_DECISION_RETRY: 0 keys {}
+- NO_WRITER_DECISION_AFTER_RETRIES: 0 keys {}
+- NO_WRITER_ROW: 0 keys {}
+- PRIOR_DISPOSITION_NO_REASON: 0 keys {}
+- NO_ROW_OFFERED: 0 keys {}
+  offers in two hours {"offer":4} {"done:NO_STRUCTURED_FEE_ROWS":2,"busy:PROOF_CHECKPOINT_PENDING":1,"done:NO_STRUCTURED_IELTS_ROWS":1}
+  - 2026-12-14T08:37:33.852936+00:00 english writer done:NO_STRUCTURED_IELTS_ROWS batches 1 ms 4817 settled {"own_disposition:OFFICIAL_COURSE_BINDING_MISSING":1} no_decision {"prior":0,"no_decision":{},"current_rows":"not_needed"}
+  - 2026-12-14T08:35:23.238754+00:00 english writer busy:PROOF_CHECKPOINT_PENDING batches 0 ms 986 settled {} no_decision null
+  - 2026-12-14T08:31:38.81611+00:00 fees writer done:NO_STRUCTURED_FEE_ROWS batches 1 ms 2580 settled {"own_disposition:NATIVE_FEE_ROW_CONFLICT_OR_KEY_MISSING":1} no_decision null
+  - 2026-12-14T08:01:11.775974+00:00 fees writer done:NO_STRUCTURED_FEE_ROWS batches 1 ms 2444 settled {"own_disposition:NATIVE_FEE_ROW_CONFLICT_OR_KEY_MISSING":1} no_decision null
+
+## stage trace rows since this read began: {} {}
+
+## validator (7 days): waiting 0, oldest waiting -, outcomes {"valid":50771,"invalid":4749,"needs_review":5,"cannot_validate":10950,"superseded_by_newer_valid":846}, latest validated 2026-12-14T08:37:00.090487+00:00
+
+## entry rows kept by s1953 since it went live: 0

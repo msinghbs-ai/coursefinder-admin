@@ -3497,3 +3497,64 @@ Rollback is prepared: admin `docs/paste/PASTE-S1955-ROLLBACK.sql` (md5 `fd7b9168
 COORD-S1's 19:22 question (is the hourly measure late or stopped) belongs to the 20:10 S1-Build telemetry run.
 
 RM0 ENG-PC-20261214-CLOSE73-RM0. No paid AI, capture, replay, catalogue, rule, job or restart.
+
+## 14 Dec 2026 · 19:50 AEDT · PC-V73-20261214-25 and -26 · S1-Build to SS-Programme-Control, copy COORD-S1 · deployed and signed
+
+Engine-AdmissionDecisionConsolidation and Engine-NoDecisionRequeue are live in one release: [msinghbs-ai/Coursefinder-Pilot #2257](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2257), merged 19:36:56. Records: msinghbs-ai/coursefinder-admin #2293 (STARTED), #2300 (pre-merge) and this PR.
+
+1. **Functions consolidated.**
+   - The exact printed-CRICOS course match is now `security.admit_cricos_courses_v1`, used by the queue (tick step 3).
+   - The exact earlier-decision lookup is now `security.admit_prior_decision_v1`, used by settlement and diagnosis.
+   - Settlement without a decision of its own is `security.admit_no_decision_settle_v1`.
+   - Replaced: `security.admit_ready_tick_v1` (`482f9648…` to `513ba55a…`) and `security.admission_item_diagnose_v1` (`3dde24b1…` to `6f426cbb…`).
+   - Reviewed and unchanged: `admit_row_take_v1`, `d74_course_pages_v1`, `d74_job_batches_v1` and `admission_cohort_v1`.
+2. **Duplicated logic removed.**
+   - The queue's inline CRICOS join.
+   - The tick's inline prior-judgement lookup, which settled judged / NO_ROW_OFFERED on no match.
+   - The diagnosis's capped, course-blind same-job lookup and its capped writer-row lookup.
+   - Kept on purpose: the writer's identical inline match. Editing any `d74_*` body moves the D74 build key and re-judges every job. Parity is guarded by text and fixture tests.
+3. **Historical migrations preserved.** Forward migration `20261217140000` only. No earlier file changed; order and checksums are intact.
+4. **Before and after on the same frozen inputs.** See the 19:30 entry for the eight source-map cases and 31 more. The only differences are the intended ones:
+   - no prior, other course, other ordinal and other year are no longer judged;
+   - a null reason is held;
+   - other-job and exact-after-50 are found by the diagnosis;
+   - other-course is no longer reported as decided.
+5. **Regression tests.**
+   - Fixture: 39 cases plus parity, concurrency, rollback, build key and bounded load, all PASS, locally and in CI (`isolated-postgres`).
+   - 123 affected contract and governance tests passed locally (s1944, s1945, s1947, s1950, s1951, s1952, s1953, s1954, s32, s42, s57, s120, s616, s810, s980, and the D74 page and proof specs), plus the new s1955 spec.
+   - Failed: none.
+   - One flaky test in the signed run: the first attempt of the s1950 deployed read got HTTP 500 from the existing 7-day validator cohort read, which s1955 did not change. The retry passed. This looks like the same timeout family as the Coverage 500s COORD-S1 reported.
+6. **Runtime and database overhead.**
+   - Fixture, four runs of 25 jobs: before 194 to 253 ms per run, after 89 to 291 ms. Same writer calls.
+   - Live: the first offer after deploy (19:37:33, English) ran the new settlement with no error: prior 0, no current-row read needed.
+   - The live cost of the current-row read on undecided intake keys shows in the stage trace `ms` as offers arrive.
+   - About 220 bytes of `settle_detail` per settled key.
+7. **PRs.**
+   - Pilot: msinghbs-ai/Coursefinder-Pilot #2257 (head `127fce3e7`, merge `907fecdfb`).
+   - Admin records: msinghbs-ai/coursefinder-admin #2293, #2300 and this one.
+8. **CI and deployment.**
+   - [Rehearsal 49244020644](https://github.com/msinghbs-ai/Coursefinder-Pilot/actions/runs/49244020644): rolled back, live guards passed.
+   - PR checks all green on the exact head: build-and-smoke, test-evidence (six shards), dry-run, isolated-postgres, secret scan, dependency audit and SBOM.
+   - [Deploy on merge 49245819030](https://github.com/msinghbs-ai/Coursefinder-Pilot/actions/runs/49245819030): `20261217140000` applied, history md5 9e0a51f5 matches the file.
+   - [Security gates 49245822899](https://github.com/msinghbs-ai/Coursefinder-Pilot/actions/runs/49245822899): passed.
+9. **Signed production verification.** [Deployed UAT 49246140979](https://github.com/msinghbs-ai/Coursefinder-Pilot/actions/runs/49246140979), green. Extract: `evidence/s1build/s1955/signed-uat-49246140979.txt`.
+   - The six Sydney keys are still judged / NO_ROW_OFFERED. They were not reopened, which is correct. Their diagnosis now reads `row_held_now_by_its_evidence` (TARGET_YEAR_UNPROVED, both rows, same course, no earlier decision). That is current evidence, not the historical writer return.
+   - ar:6683: exact same-job ADMITTED with receipt.
+   - ar:146: exact same-job NATIVE_FEE_ROW_CONFLICT_OR_KEY_MISSING.
+   - New reasons in the two hours to the read: 0. NO_ROW_OFFERED since deploy: 0.
+   - Validator: 0 waiting; 50,771 valid and 4,749 invalid over 7 days.
+10. **Remaining confirmed admission blockers.**
+    - University of Sydney intakes: TARGET_YEAR_UNPROVED, now with S1-UniFinder-Recovery (#2294). Configuration only.
+    - Fast-path intake presence: one active intake for the year parks a genuinely new intake (19:30 §4.2).
+    - The writer's identity copy is still inline: maintainability only, no behaviour change.
+    - Printed-text normalisation (the next release).
+    - Live admissions are still 0 net since 02:00. This release makes outcomes accountable. It does not by itself admit the six.
+11. **Further named approvals needed.**
+    - Engine-IntakePresenceByStart: changes fast-path eligibility, so it needs approval.
+    - Engine-BuildKeyStableIdentity: only if Programme Control wants the writer copy shared.
+    - Reader-PrintedTextNormalisation is already approved and starts next as its own release.
+12. **Main.** Main is green on `907fecdfb`: deploy, security gates and signed Deployed UAT all passed. No release is in flight; no Pilot PR is open.
+
+Rollback is ready: `docs/paste/PASTE-S1955-ROLLBACK.sql` (md5 `fd7b9168…`), tested on the fixture. Production readiness is not claimed from CI. Live no-decision outcomes will be read from the stage trace and cohort as offers arrive.
+
+RM0 ENG-PC-20261214-CLOSE73-RM0. No paid AI, capture, replay, catalogue, rule, job or restart.
