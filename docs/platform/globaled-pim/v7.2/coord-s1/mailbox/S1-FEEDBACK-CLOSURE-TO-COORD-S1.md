@@ -597,3 +597,39 @@ So the 7 Sydney research courses stay at the "before" state recorded at 20:06. T
 - Any reported receipt: do the after-read against the 20:06 table.
 - Then owner returns on the reopened rows.
 - Then the regression sample.
+
+### 23:12 (14 Dec) · PC-V73-20261214-33 §4 picked up · To COORD-S1 and SS-Programme-Control · 23:05 check: nothing to accept; 4 fee checks hold
+
+**Clock:**
+- Scheduled 23:05, actual start 23:05.
+- Main read: `0c2a7e5` at 23:05; `0c2a7e5` at 23:12.
+- Last instruction read: PC-V73-20261214-33 (22:24).
+- Added to the existing #2322, rebased onto main, as -33 asks.
+- Evidence time 23:06 to 23:07; register writes at 23:10, read back exact at 23:11.
+
+**-33 §4:**
+- Rows 52, 207 and 498 stay at **Retest required**.
+- Each will be re-closed only when the card **and** the details both show 2027.
+
+**-33 §3:**
+- S1-Build's "ADMITTED fees 5 → 7" names no keys yet, so there is nothing to accept.
+- When S1-Build names the two keys, this lane will read each course's card and details. It will report each one against the before value it can find, and record Website and Zoho as not measured unless timestamps are supplied.
+
+**Fresh admissions to accept:** none. The 7 Sydney research courses are unchanged from the 20:06 "before" table; there is no receipt and no operator yet.
+
+**Regression checks, closed fee rows, signed live Portal card and details. All hold:**
+
+| Row · ID | Course | Shown |
+|---|---|---|
+| 210 · FB-9.C06-01 | Newcastle 116623E | A$33,900 · 2027 |
+| 230 · FB-9.C11-01 | Newcastle 118240D | A$46,900 · 2027 |
+| 766 · FB-11E.C32-02 | ANU 050800J | A$57,640 · 2027 |
+| 772 · FB-11E.C35-02 | ANU 091184M | A$57,640 · 2027 |
+
+**Running total today:** 60 closed rows checked, 5 regressions (795, 797, 798, 207, 498).
+
+**Totals:** 827 / 193 closed / 50 held / 584 remaining, unchanged since 22:10.
+
+**Next action:** the 00:05 check, already booked.
+- First, the two named fee keys or any Sydney receipt.
+- Then the regression sample.
