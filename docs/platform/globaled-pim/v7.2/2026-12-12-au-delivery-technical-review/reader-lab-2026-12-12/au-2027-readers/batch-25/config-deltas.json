@@ -1,0 +1,90 @@
+{
+  "batch": "25",
+  "target_edition": 2027,
+  "review_branch_baseline": "c2714d219574fe0e4299a0a726ef42f5c9ddd32e",
+  "pilot_contract": {
+    "commit": "907fecdfba501c9c0b1deb8e695bea480858d938",
+    "fields_reader_build": "8932310b5ecc",
+    "link_proofs_v1_definition_md5": "443faab51e20e681d7ac0e60a68a93d7",
+    "link_batch_v1_definition_md5": "b64f0a81dc04d80c7f88c9618a8844ab",
+    "rules_sha_v1_definition_md5": "6f7d91fc951d932c300eb3707b1f946c",
+    "write_stop_v1_definition_md5": "4f98d38e46e5d16b89b04f47698fedf0"
+  },
+  "live_deltas": [],
+  "review_deltas": [],
+  "ready_existing_reader_routes": [
+    {
+      "provider": {
+        "id": "c537423d-028a-4b06-b135-003f2c6c393d",
+        "name": "Excelsia University College",
+        "type": "university_college",
+        "registration": "02664K",
+        "registration_evidence_id": "2fb1aa42-171a-432b-b6aa-715083a2a5f2",
+        "registration_evidence_sha256": "110ecc9cfee5ae995156c617eb0956ab3dadba3a683181d08bf6cb4299e8dc8f"
+      },
+      "field": "official_link",
+      "routes": ["rebind", "course_url"],
+      "proof_reason": "ROW_VERIFIED",
+      "course_count": 9,
+      "operation_count": 18,
+      "course_rows": "cases.csv",
+      "reader_jobs": [
+        "1eb43391-4d4d-4935-b02e-8ababfe98ce9",
+        "a80c2090-e9e2-4695-9fd3-ed8a72d6f4cc"
+      ],
+      "reader_build": "8932310b5ecc",
+      "manifest_settings_sha256": "bc43ffdcc430b3997563c4349af90bb224c90cd45dfc694c5e12f98edd5bcb1f",
+      "result_settings_sha256": "063b7db6ab55992f1f2137d82fd824ce247d020ae5760e0464bf20bd1f64657c",
+      "active_mapping": {
+        "version": 3,
+        "sha256": "4d37db0e083909b58bc7c8eee9709d56f20ae122e4b43ed110d5bddfa3fb7953",
+        "qualified_reader_build": "45a0b7eabcb9",
+        "qualified_settings_sha256": "4f24a20831d033030b9f9efd11f5f280a351bba2f1d00ae0552f39ea0f21b9a8"
+      },
+      "mapping_dependency": "The exact link proof and writer bind stored evidence, URL, hash and active CRICOS identity rather than proposing an adapter default. Recheck active mapping state before write; do not activate or change it under this draft.",
+      "active_rules_sha256": "74ff774ea7da8d1a4ee0dfe8df53674056bc58a29b548d76cd1a108db3dc8136",
+      "write_stop": null,
+      "guardrails": {
+        "active_cricos_course_registrations": 9,
+        "course_registration_evidence_id": "637e2946-834b-4cda-9385-346e6fa6a41f",
+        "course_registration_evidence_sha256": "022074989379dd274c86ec396844c0220e603f15552e1f329f981ba2367bfe17",
+        "blank_current_course_urls": 9,
+        "matching_active_official_links": 9,
+        "matching_link_type": "official_course",
+        "matching_link_audience": "international",
+        "matching_link_locale": null,
+        "changed_link_evidence_hashes": 9,
+        "manual_locks": 0,
+        "open_locked_updates": 0,
+        "open_link_layer4_items": 0,
+        "link_specific_receipts": 0,
+        "prior_positive_link_dispositions": 0
+      },
+      "service_contract": {
+        "function": "security.d74_link_batch_v1",
+        "arguments": {
+          "p_provider": "c537423d-028a-4b06-b135-003f2c6c393d",
+          "p_year": 2027,
+          "p_limit": 50
+        },
+        "proof_positions": {
+          "rebind": "1-9",
+          "course_url": "16-24"
+        },
+        "invoked": false,
+        "activation_lane": "authorised integration lane only"
+      },
+      "projected_authorised_lane_effect": {
+        "course_url_fills": 9,
+        "active_link_evidence_rebinds": 9,
+        "new_link_rows": 0
+      },
+      "decision": "READY_EXISTING_LINK_WRITER_ROUTE"
+    }
+  ],
+  "negative_controls_and_holds": {
+    "IDENTITY_UNPROVED": 8,
+    "PAGE_TEXT_NOT_READ": 1
+  },
+  "new_admissions": 0
+}
