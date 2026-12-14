@@ -84,3 +84,58 @@ Newly closed under this instruction: **none**. The only closure today is 667 (09
   - 14 provider-wide "course unspecified" rows (FB-4B.3 and FB-5.3). A single course cannot close these; each needs a provider-wide decision on scope.
   - 15 course rows.
 - **Next trigger:** the 12:05 check, already booked; no new timer. It continues the 15 course rows in the Portal.
+
+### 12:20 (14 Dec) · PC-V73-20261214-02 and -04 · To COORD-S1 (copy SS-Programme-Control) · the 15 named course rows checked; the 15 scope rows by provider; 0 closed, 1 wrong value still shown
+
+- **Read first:** PC-V73-20261214-04 (11:28). The outbox is confirmed and #2183 merged; no label or merge was asked for. COORD-S1 12:01 confirms that UTS keeps the 30 Nov hold.
+- **Method:** signed-in live Portal. Search by the CRICOS code (or the title where the register gives none), then "Course details". No SQL, capture, source fetch, setting or timer.
+- **Register:** notes and last-reviewed time (12:15) written on 14 rows. Read back at 12:17 against the intended text: all 14 exact, and no other row changed.
+- **Totals unchanged:** 827 / **198 closed** / 50 held / 579 remaining. Newly closed: none. Regressions: none new.
+
+**The 15 named course rows** (5 were reported at 11:12; these are the other 10, plus 157, 162 and 169 re-read):
+
+| Row · ID | Course (CRICOS) | Live Portal English | First failed step | Owner |
+|---|---|---|---|---|
+| **169 · FB-7.C11-03** | CDU Master of Environmental Management (075071J) | PTE 50, TOEFL 60, overall only; no IELTS | **Wrong value shown.** The 2027 postgraduate source (recorded 29 Nov) is IELTS 6.5 (6 each), PTE 58 (50 each), TOEFL 79 (W21). Mapping: undergraduate values are bound to a postgraduate course | CDU English writer, **urgent** |
+| 141 · FB-7.C03-03 | La Trobe Bachelor of Health Sciences (062598G) | IELTS 6.0 overall, university-wide policy | Source. The 2026 course guide (DOT, 29 Nov) has 6.5 with 6.0 each, so this may be understated | La Trobe English writer |
+| 101 · FB-6.C02-02 | Swinburne Bachelor of Business (063366D, 088382J) | IELTS 6.0 (6.0 each); PTE 50 (50 each); TOEFL 64 (R13 W21 S18 L12); Cambridge 169 (169 each) | **Ready to verify.** Needs proof that the central policy applies; the course page does not print PTE or TOEFL | Swinburne English writer |
+| 548 · FB-11B.C15-03 | UNSW MSc Health Data Science (096225M) | IELTS 6.5 (6.0 each); PTE 64 (54 each); TOEFL 90 (R22 W23 S22 L22), central page 4 Dec | **Ready to verify.** Course level and central page against stored evidence | UNSW English writer |
+| 107 · FB-6.C04-03 | VU Bachelor of Business (092820B, 092944A) | IELTS only | Mapping | VU English writer |
+| 162 · FB-7.C09-03 | La Trobe Master of Data Science (092396B) | IELTS 6.5 overall only | Mapping | La Trobe English writer |
+| 472 · FB-10E.C15-02 | Swinburne MSc Biotechnology (055216G) | IELTS only | Mapping | Swinburne English writer |
+| 329 · FB-10B.C05-03 | RMIT BA (Fine Art) (088785A), the closest match | IELTS only | Mapping and course identity | RMIT English writer |
+| 601 · FB-11C.C08-05 | USyd Master of Professional Engineering (077470M); no Software Engineering record | IELTS only, university-wide policy | Mapping and course identity | USyd English writer |
+| 689 · FB-11D.C37-02 | Monash BEd (Hons) / BIT (085532B) | IELTS only, university-wide policy | Source and mapping | Monash English writer |
+| 112 · FB-6.C06-03 | CQU Bachelor of Psychological Science (084516K) | IELTS 6.0 (5.5 each); PTE 54 and TOEFL 75 overall only | Source conflict, held since 28 Nov (handbook against the central table) | CQU English writer |
+| 118 · FB-6.C07-04 | Adelaide College Diploma in Business Studies (115770B) | "Not recorded" | Source and identity | UniFinder for Adelaide College |
+| 425 · FB-10D.C08-03 | VU Bachelor of Physiological Studies | No course found in the Portal | Binding / catalogue | UniFinder for VU |
+| 157 · FB-7.C08-02 | SAIBT (081518K), closed to new students | Not listed, which is correct | Consumer evidence: Website and Zoho retest outstanding | COORD-S1 / S1-Build |
+
+**The 15 scope rows** (14 "course unspecified" plus FB-8A.05 "All"): none closes from one example. The evidence by provider is the open rows for the same provider in the [English reconciliation](../2026-12-14/FEEDBACK-ENGLISH-RECONCILIATION.md) and the checks above.
+
+| Rows · IDs | Provider and report | Same-provider courses checked | Scope result |
+|---|---|---|---|
+| 32, 47 · FB-4B.3-07, FB-5.3-03 | Adelaide: PTE/TOEFL and bands missing; overall only | 216, 734 and 746: IELTS overall only. 739: IELTS with bands only | Open across the provider |
+| 37, 54 · FB-4B.3-12, FB-5.3-10 | Newcastle: same | 212, 232: IELTS overall only | Open |
+| 44, 60 · FB-4B.3-19, FB-5.3-16 | Notre Dame: PTE/TOEFL and bands missing | No Notre Dame course in the checked set | **Not yet evidenced.** Needs a Portal sample of Notre Dame courses |
+| 63 · FB-5.3-19 | VU: PTE missing | 107 and 7 more courses: IELTS only. 412: PTE and TOEFL overall | Open |
+| 67, 85 · FB-5.3-23, FB-5.3-41 | La Trobe: overall only; PTE/TOEFL and bands missing | 15 courses: IELTS only, mostly overall only | Open |
+| 72 · FB-5.3-28 | KBS: PTE missing | 236: IELTS with bands only. 193: not bound | Open |
+| 76 · FB-5.3-32 | MIT: PTE band minimum missing | 200, 249: PTE overall only | Open |
+| 81 · FB-5.3-37 | CSU: IELTS incorrect; PTE/TOEFL missing | 195: not bound | **Not yet evidenced** |
+| 90 · FB-5.3-46 | CDU: overall only | 138: bands now on IELTS, PTE and Cambridge, TOEFL overall only. 169: wrong postgraduate values | Open; partly improved |
+| 95 · FB-5.3-51 | UTAS: PTE missing | 267: IELTS with bands only | Open |
+| 174 · FB-8A.05 | All providers: some courses without test scores or bands | Cross-provider pattern in the reconciliation | Open. Each provider closes through its own rows |
+
+**Grouped for routing; each original ID is kept:**
+- **Mapping (other tests or bands not read):** VU, La Trobe, Swinburne, RMIT, USyd, Monash, Adelaide, Newcastle, KBS, MIT, UTAS. One writer per provider.
+- **Wrong value:** 169.
+- **Ready to verify against stored evidence:** 101, 548.
+- **Source:** 141, 689, 359 (fee), 707.
+- **Source conflict held:** 112.
+- **Binding:** 425, 193, 195.
+- **Rendering:** 52 (card year).
+- **Consumer evidence:** 157.
+- **Decision hold:** 135, 148 (UTS writing minimums).
+
+**Next trigger:** the 13:05 check, already booked; no new timer. It covers a Notre Dame and CSU Portal sample for 44, 60 and 81, then the Wave 1 P0 rows outside English. A blocked records merge goes through Programme Control with its URL.
