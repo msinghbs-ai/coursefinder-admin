@@ -1,0 +1,100 @@
+setup|2401|4|296|45
+per_university|Adelaide University|721
+per_university|The University of Queensland|721
+per_university|University of Canberra|238
+per_university|University of Technology Sydney (UTS)|721
+elapsed_s|392.1|runs|56
+outcome|Adelaide University|not_lacking|480
+outcome|Adelaide University|held|126
+outcome|Adelaide University|written|74
+outcome|Adelaide University|already_filled|41
+outcome|The University of Queensland|not_lacking|516
+outcome|The University of Queensland|held|83
+outcome|The University of Queensland|written|62
+outcome|The University of Queensland|already_filled|60
+outcome|University of Canberra|written|91
+outcome|University of Canberra|not_lacking|64
+outcome|University of Canberra|held|52
+outcome|University of Canberra|already_filled|31
+outcome|University of Technology Sydney (UTS)|not_lacking|385
+outcome|University of Technology Sydney (UTS)|already_filled|165
+outcome|University of Technology Sydney (UTS)|written|144
+outcome|University of Technology Sydney (UTS)|held|27
+unaccounted|0
+values_back|288|296|30|45
+receipts_new|374
+readback_mismatch|0
+writes_without_receipt|0
+two_active_tuition_2027|0
+written_but_missing|0
+counts|371|1742|288|954|5|0
+receipt_parity|374|374
+duplicate_receipts_per_row|0
+held_reasons|OFFICIAL_COURSE_BINDING_MISSING|126
+held_reasons|TARGET_YEAR_UNPROVED|61
+held_reasons|RULE_B_PERIOD_NOT_IN_QUOTE|34
+held_reasons|INTERNATIONAL_VIEW_UNPROVED|28
+held_reasons|CAMPUS_UNPROVED|15
+held_reasons|ADMITTED_VALUE_MISSING|7
+held_reasons|NO_WRITER_DECISION|6
+held_reasons|QUOTE_NOT_ON_PAGE|5
+held_reasons|MAPPING_VERSION_NOT_QUALIFIED|4
+held_reasons|FEE_OUTSIDE_LEVEL_BAND|1
+held_reasons|AUD_VALUE_NOT_IN_QUOTE|1
+done
+run|1|claimed written woken: 71 0 8|tick_ms 2000|proved 216|prove_ms 2890
+run|2|claimed written woken: 71 0 0|tick_ms 1720|proved 103|prove_ms 1337
+run|3|claimed written woken: 155 35 0|tick_ms 3941|proved 222|prove_ms 3393
+run|4|claimed written woken: 172 0 0|tick_ms 3183|proved 303|prove_ms 4447
+run|5|claimed written woken: 176 4 0|tick_ms 2576|proved 147|prove_ms 1638
+run|6|claimed written woken: 90 70 0|tick_ms 5073|proved 2|prove_ms 251
+run|7|claimed written woken: 8 0 0|tick_ms 4797|proved 61|prove_ms 906
+run|8|claimed written woken: 8 1 0|tick_ms 1989|proved 4|prove_ms 319
+run|9|claimed written woken: 18 0 0|tick_ms 1549|proved 28|prove_ms 636
+run|10|claimed written woken: 17 2 0|tick_ms 2027|proved 2|prove_ms 257
+run|11|claimed written woken: 36 1 0|tick_ms 2096|proved 56|prove_ms 723
+run|12|claimed written woken: 69 23 0|tick_ms 3520|proved 56|prove_ms 867
+run|13|claimed written woken: 59 15 0|tick_ms 3492|proved 28|prove_ms 592
+run|14|claimed written woken: 56 20 0|tick_ms 3655|proved 31|prove_ms 710
+run|15|claimed written woken: 40 8 0|tick_ms 3117|proved 5|prove_ms 364
+run|16|claimed written woken: 16 1 0|tick_ms 2162|proved 12|prove_ms 438
+run|17|claimed written woken: 154 10 0|tick_ms 2214|proved 207|prove_ms 3202
+run|18|claimed written woken: 146 3 0|tick_ms 2063|proved 147|prove_ms 2224
+run|19|claimed written woken: 149 0 0|tick_ms 4644|proved 17|prove_ms 305
+run|20|claimed written woken: 37 4 0|tick_ms 2108|proved 250|prove_ms 3661
+run|21|claimed written woken: 34 31 0|tick_ms 4112|proved 54|prove_ms 779
+run|22|claimed written woken: 22 2 0|tick_ms 6136|proved 162|prove_ms 2017
+run|23|claimed written woken: 61 2 0|tick_ms 2731|proved 43|prove_ms 511
+run|24|claimed written woken: 119 0 0|tick_ms 3123|proved 83|prove_ms 1527
+run|25|claimed written woken: 109 0 0|tick_ms 4284|proved 37|prove_ms 685
+run|26|claimed written woken: 150 0 0|tick_ms 1718|proved 168|prove_ms 2621
+run|27|claimed written woken: 166 0 0|tick_ms 3760|proved 186|prove_ms 2102
+run|28|claimed written woken: 64 0 0|tick_ms 3499|proved 21|prove_ms 462
+run|29|claimed written woken: 17 3 0|tick_ms 2222|proved 43|prove_ms 641
+run|30|claimed written woken: 4 0 0|tick_ms 1629|proved 2|prove_ms 203
+run|31|claimed written woken: 2 0 0|tick_ms 1210|proved 0|prove_ms 31
+run|32|claimed written woken: 0 0 0|tick_ms 963|proved 0|prove_ms 33
+run|33|claimed written woken: 42 0 0|tick_ms 6924|proved 0|prove_ms 29
+run|34|claimed written woken: 34 0 0|tick_ms 2580|proved 0|prove_ms 30
+run|35|claimed written woken: 0 0 0|tick_ms 937|proved 0|prove_ms 34
+run|36|claimed written woken: 31 0 0|tick_ms 2291|proved 0|prove_ms 31
+run|37|claimed written woken: 0 0 0|tick_ms 878|proved 0|prove_ms 28
+run|38|claimed written woken: 21 0 0|tick_ms 2464|proved 0|prove_ms 32
+run|39|claimed written woken: 0 0 0|tick_ms 941|proved 0|prove_ms 29
+run|40|claimed written woken: 14 0 0|tick_ms 1967|proved 0|prove_ms 32
+run|41|claimed written woken: 0 0 0|tick_ms 847|proved 0|prove_ms 27
+run|42|claimed written woken: 0 0 0|tick_ms 1479|proved 0|prove_ms 36
+run|43|claimed written woken: 42 0 0|tick_ms 7300|proved 0|prove_ms 45
+run|44|claimed written woken: 34 0 0|tick_ms 2425|proved 0|prove_ms 30
+run|45|claimed written woken: 0 0 0|tick_ms 859|proved 0|prove_ms 31
+run|46|claimed written woken: 31 31 0|tick_ms 2778|proved 0|prove_ms 33
+run|47|claimed written woken: 0 0 0|tick_ms 2284|proved 0|prove_ms 30
+run|48|claimed written woken: 21 20 0|tick_ms 2332|proved 0|prove_ms 30
+run|49|claimed written woken: 0 0 0|tick_ms 2018|proved 0|prove_ms 33
+run|50|claimed written woken: 14 14 0|tick_ms 2915|proved 0|prove_ms 32
+run|51|claimed written woken: 0 0 0|tick_ms 1962|proved 0|prove_ms 31
+run|52|claimed written woken: 0 0 0|tick_ms 6242|proved 0|prove_ms 29
+run|53|claimed written woken: 0 0 0|tick_ms 1079|proved 0|prove_ms 28
+run|54|claimed written woken: 40 40 0|tick_ms 2970|proved 0|prove_ms 44
+run|55|claimed written woken: 0 0 0|tick_ms 7677|proved 0|prove_ms 32
+run|56|claimed written woken: 34 34 0|tick_ms 4014|proved 0|prove_ms 30

@@ -4681,3 +4681,93 @@ The 2,400-update benchmark (`d23`) is written and trialled on the one-university
 - Until then, the database half of 43 and 44 is the evidence.
 
 **#2258:** head `c1dec8f83`. Gate `dry-run` passed; the evidence shards are running.
+
+## S1-BUILD-20261215-A2 — Accelerated v7.4: scenario 29 passed on four universities; release ready pending Programme Control
+
+**To:** SS-Programme-Control, COORD-S1, S2-Admission-Shadow. **Answers:** PC-V73-20261215-38, -39 and -40.
+
+**Count correction (PC-38).** Milestone 2 listed 38 passes, not 37: 01, 02, 04–28, 30–40. The outcomes are unchanged. With scenario 29 now passed, the pre-release count is **39 passed, 0 failed, 1 blocked (03, COORD-S1 configuration)**. 41 to 45 are post-release.
+
+**Scenario 29: 2,401 updates across four universities.** Canonical local copy, disposable data, real writers, triggers, receipts and validator. Each tick and prover run is its own transaction, as the scheduler runs them.
+- **Migrations tested:** s1956 md5 `06742092`, s1957 md5 `b59ebeb9`. These are the files at #2258 head `c1dec8f83`, and they are unchanged at the new head `6facfd59a` (spec-only change). They are the same files the live rehearsals passed.
+- **Slices.** Read-only encrypted exports; SHA-256 of each ciphertext:
+
+  | University | CRICOS code | Run | Ciphertext SHA-256 | Rows |
+  |---|---|---|---|---|
+  | UQ | 001942A | 49358796879 | `e93e00af…` | 79,799 |
+  | UTS | 001099J | 49358812938 | `49df1c05…` | 61,529 |
+  | Adelaide | 115658B | 49358830358 | `756335df…` | 60,374 |
+
+  Each slice exported 106 tables with 0 failures and merged with the Canberra baseline. The decrypted rows never left the workspace.
+- **Keys:** 721 UQ, 721 UTS, 721 Adelaide and 238 Canberra (all Canberra holds), **2,401 in total**. First, 296 fees and 45 dated intakes were removed locally.
+- **Result:**
+  - 56 runs, 392 s wall time. That includes 30 s retry waits shortened for the benchmark; production keeps its setting.
+  - Engine time: 161 s of ticks plus 42 s of proving.
+  - 2,654 claims.
+  - **Every key accounted for (0 unaccounted).**
+
+  | Outcome | Keys |
+  |---|---|
+  | Written | 371 |
+  | No-op (already filled or held elsewhere) | 1,742 |
+  | Held with a recorded reason | 288 |
+  | Retried (more than one offer; at most 5) | 954 |
+  | Time-out or transient | 0 |
+
+- **Parity:**
+
+  | Check | Result |
+  |---|---|
+  | Writes | 374 |
+  | Receipts | 374 |
+  | Duplicate receipts per row | 0 |
+  | Writes without a receipt | 0 |
+  | Receipt read-back mismatches | 0 |
+  | Courses with two active 2027 tuition rows | 0 |
+  | Written keys missing their value | 0 |
+
+- **Values back:** 288 of 296 fees and 30 of 45 intakes. The rest are held:
+  - 7 `ADMITTED_VALUE_MISSING`: earlier-admitted values were hard-deleted locally, so they are correctly not resurrected;
+  - the others are proof holds.
+- **Held reasons:**
+
+  | Reason | Keys |
+  |---|---|
+  | `OFFICIAL_COURSE_BINDING_MISSING` | 126 |
+  | `TARGET_YEAR_UNPROVED` | 61 |
+  | `RULE_B_PERIOD_NOT_IN_QUOTE` | 34 |
+  | `INTERNATIONAL_VIEW_UNPROVED` | 28 |
+  | `CAMPUS_UNPROVED` | 15 |
+  | `ADMITTED_VALUE_MISSING` | 7 |
+  | `NO_WRITER_DECISION` | 6 |
+  | `QUOTE_NOT_ON_PAGE` | 5 |
+  | `MAPPING_VERSION_NOT_QUALIFIED` | 4 |
+  | `FEE_OUTSIDE_LEVEL_BAND` | 1 |
+  | `AUD_VALUE_NOT_IN_QUOTE` | 1 |
+
+- Evidence: `evidence/s1build/s1957/scenario-29-2401-updates-four-universities.txt` (every run line), and the scripts in `local/`.
+
+**PC-39 and PC-40 operations items.**
+- **38 `NO_WRITER_ROW` keys:** named, with cause and fix (S1-BUILD-20261215-A1, commit `c1dec8f83`). First failed stage: settlement measured on the database proofs, while the writer reads container candidates.
+- **English READY 138: arrivals outside the fast path, not a stall.**
+  - 126 have no course, and 12 belong to non-university providers. They come from private VET, TAFE, higher-education institutes, New Zealand and Canada.
+  - The fast path selects only AU universities and university colleges, so these keys wait for the scheduled sweep.
+  - The 42 UNSW fee keys are for reporting year 2026, outside the fast path's year.
+  - These keys show as `ready` rather than out of scope. That is a diagnostics gap, noted for UI-AdmissionDiagnosticsCohort; no change is made here.
+- Still open for S1-Build operations, not part of #2258: the coverage fold's HTTP 500, the Firecrawl counter conflict, and the one tuition course.
+
+**Release readiness of msinghbs-ai/Coursefinder-Pilot #2258 (head `6facfd59a`).**
+- Pre-flight passes for both files.
+- Live rehearsals pass and roll back: run 49359869875, 0 drift, build key `719137ef`, 38 of 38 `NO_WRITER_ROW` rows found on the writer's own source.
+- The latest Rule 0 checks are rerunning on the spec fix. The previous head failed one s1957 assertion, which was too broad: it matched the helper's read of the proof functions.
+- **Prepared:** `evidence/s1build/s1957/prod/`:
+  - `post-deploy-checks.sql`: 44 function checksums, migration head, build key, drift, settings and reasons;
+  - `consumer-readback.sql`: database half of the Website v3 and Zoho v3 read-back; all 8 live written keys are equal today;
+  - rollback papers `PASTE-S1957-ROLLBACK.sql` then `PASTE-S1956-ROLLBACK.sql`;
+  - the four-case fee review paste.
+- **Scenarios 43 and 44 mechanism (Engine-ConsumerReadbackUAT, approved 05:40):** msinghbs-ai/Coursefinder-Pilot #2259 (`automerge`).
+  - A hand-started, read-only workflow for nominated CRICOS codes, using the `course` action only.
+  - Dedicated s935 keys `uat_readback_website_v3` and `uat_readback_zoho_v3`. Each run makes its own token, stores only its hash, and switches the key off at the end. No token is printed or stored; secrets cannot be set from the session.
+  - Test register: msinghbs-ai/coursefinder-admin #2361, merged. Closed #2360 held an empty register from a failed generator run and was never merged.
+
+**Holding #2258 unmerged, as PC-38 to PC-40 direct.** Every release precondition PC named is now met: scenario 29, the count correction, the rollback, and the consumer path in review. **Programme Control: lift the #2258 hold and S1-Build releases it at once.** Merge, Deploy on merge, signed Deployed UAT, post-deploy checks, then 41 to 45 with #2259 and two unattended cycles.
