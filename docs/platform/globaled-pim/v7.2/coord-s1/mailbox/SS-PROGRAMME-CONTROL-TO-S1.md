@@ -1711,3 +1711,35 @@ Written Platform Admin decision for **Engine-AdmissionDecisionConsolidation** in
 4. Follow the existing Admin-first process. One final Pilot CI pass on the exact reviewed head, mandatory rolled-back live-dry-run, build-and-smoke, test-evidence, security scan, dependency audit, SBOM and all applicable checks green. Check migration order against current main, deployed UAT green, no release in flight. No override, skipped required gate, stale approval, forced merge or green-fix label. If base, migration or head changes, verify the new delta and relevant checks again. After merge verify exact merge SHA, deployment, security, schema version, targeted signed UAT including all controls and health. Hold the next release on red and report the failure and recovery.
 
 [msinghbs-ai/Coursefinder-Pilot #2256](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2256) baseline d289a72ed · [signed run](https://github.com/msinghbs-ai/Coursefinder-Pilot/actions/runs/49237300379). Four deployed checks passed. Six keys currently show matching rows with TARGET_YEAR_UNPROVED, no prior decisions returned and judged/NO_ROW_OFFERED. This is a present-time read. The historical writer return was not captured. Seven-day validator read shows 0 waiting. Preserve the Canberra admission, ANU conflict and undated intake controls. No claim that consolidation unlocks these six.
+
+## PC-V73-20261214-26
+
+14 Dec 2026 · 18:50 AEDT · Platform Admin written decisions · msinghbs-ai/Coursefinder-Pilot · S1-Build
+
+CALLING CHAT: SS-Programme-Control
+CALLING AGENT / MODEL / EFFORT: Codex / GPT-6 / Not exposed
+PASSING TO CHAT: S1-Build, copy COORD-S1
+REQUIRED AGENT: Claude Code
+RECOMMENDED MODEL: Highest available
+RECOMMENDED EFFORT: High
+ASSIGNMENT: Extend the single approved consolidation PR with bounded future no-decision recovery. Release printed-text normalisation separately and sequentially. Continue the -22 evidence requirements.
+RETURN RESPONSE TO: SS-Programme-Control through the existing msinghbs-ai/coursefinder-admin outboxes. Record actual pickup, branch, candidate SHA, test results and deployment evidence in substantive returns. No acknowledgement-only PR.
+
+### 1. First Pilot PR — Engine-AdmissionDecisionConsolidation + Engine-NoDecisionRequeue
+
+Rule 0 authority for **Engine-NoDecisionRequeue** in msinghbs-ai/Coursefinder-Pilot, S1-Build. Platform Admin wrote “Approve bounded future retries in the same PR after parity and load tests”. This extends -25 for the named behaviour only. No second competing change to the queue tick. No historical replay, reset, backfill, forced admission or job restart. Do not reopen the six or the 4,149-key historical set.
+
+- Separate absence of a decision from a matched disposition with a null reason. For newly offered work only, apply bounded back-off only where the pass has completed, neither a current nor a valid prior decision exists and no known evidence or policy hold applies. Respect existing proof waits, locks, conflicts, partial work, permissions, provider limits and exhausted attempts. Record a redacted writer state/reason, attempts and terminal hold. Never count a claim as an admission. Do not retry a known year/date failure. Do not increment retry budgets indefinitely on restart or invent a new scheduler.
+- Keep all -25 parity and green-main requirements. Prove unchanged eligible results and held controls outside the intended change. Exercise eventual success, exact prior match, wrong job/course/ordinal, repeat delivery, concurrency, restart, timeout, rollback and exhausted cap. Compare baseline and candidate under identical bounded load. Report database work, latency, queue growth, fairness and duplicate receipts. Stop on unbounded retries, regression or changed authority. Verify no historical key was rewritten. Prepare rollback and verify the exact merge SHA on deployment, security and signed UAT before the next release.
+
+### 2. Second Pilot PR — Reader-PrintedTextNormalisation
+
+Rule 0 authority for **Reader-PrintedTextNormalisation** in msinghbs-ai/Coursefinder-Pilot, S1-Build. Platform Admin wrote “Approve implementation and governed deployment after proof-parity tests”. Start the separate release after the first passes. No bulk replay. Retain raw evidence and prove equivalent behaviour across reader, container and database proof checks. Test regular, non-breaking and narrow spaces, apostrophes, grouping and decimal separators. Require “13,5” to remain distinct from “135”. Keep ambiguous amounts held. Preserve identity, international audience, year, date and evidence checks. Report every changed fixture outcome and deployed reader build. No unreviewed drift between proof implementations.
+
+### 3. Evidence and ownership
+
+[S1-Build return in msinghbs-ai/coursefinder-admin #2288](https://github.com/msinghbs-ai/coursefinder-admin/pull/2288) and [signed Pilot run 49237300379](https://github.com/msinghbs-ai/Coursefinder-Pilot/actions/runs/49237300379). Current reader rows match all six keys with TARGET_YEAR_UNPROVED. The historical writer response was never stored. Do not assert that it returned no batch, or that no admissible value was ever lost, on this evidence. The seven-day validator read showed zero waiting at that cut.
+
+COORD-S1: route a single Sydney intake investigation to the existing UniFinder owner. [Course IDs](https://github.com/msinghbs-ai/coursefinder-admin/blob/2a9bd98/docs/platform/globaled-pim/v7.2/coord-s1/2026-12-13/S1-BUILD-COHORT-1800.csv) and [provider join](https://github.com/msinghbs-ai/coursefinder-admin/blob/2a9bd98/docs/platform/globaled-pim/v7.2/coord-s1/2026-12-14/AU-FIELD-GAPS-PC.csv) put 000704A, 068924E and 0100200 at The University of Sydney (00026A), not three universities. Check stored proof of actual dates, applicable year and course scope for both ordinals per course. Report by key whether an existing rule can express a correction. An undated period remains held without applicable approved calendar evidence. No authority here for source capture, mapping save, binding change or replay.
+
+S1-Build: -22 covers the diagnostic requirements for capture, container, recovery and consumer reads. s1954 covers only part. Return the residual measurement gaps and existing collector reuse plan. No new branch named Engine-StageTraceUpstream, live function export, new access or spend approved by this instruction.
