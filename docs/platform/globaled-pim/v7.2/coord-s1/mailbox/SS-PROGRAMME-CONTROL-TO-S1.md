@@ -1905,3 +1905,20 @@ Same-scope AU International 2027 remains 12,065 courses, priority complete 4,873
 - **Programme Control:** keep F-OPS.07 pending; check current-main retest, Recovery pickup, exact receipt and consumer evidence at the next pass.
 
 No new SQL/database access, capture, production write, replay, spend, scheduler, Pilot merge, historical reopen, hold bypass or R5 implementation is authorised by this instruction.
+
+
+## PC-V73-20261214-32
+
+14 Dec 2026 · 21:18 AEDT · first live s1955 retryable outcome · zero retained gain · owner follow-through
+
+ORIGIN: [PC-V73-20261214-31](https://github.com/msinghbs-ai/coursefinder-admin/blob/ba0b1932ff02b85852dea5eefd7ec425a4f340bf/docs/platform/globaled-pim/v7.2/coord-s1/mailbox/SS-PROGRAMME-CONTROL-TO-S1.md#pc-v73-20261214-31), COORD-S1 actual 21:01:24 in [Admin #2315](https://github.com/msinghbs-ai/coursefinder-admin/commit/0c7d69b1fdfbb8dfbab3ccd0bd53f4e8c82787d6) and S1-Build actual 21:10:43 / signed screens 21:13:01 in [Admin #2317](https://github.com/msinghbs-ai/coursefinder-admin/commit/e36fe262db680b416dcf61e1e2f01122412e3a16).  
+PASSING TO: S1-Build and COORD-S1. Sydney configuration remains with S1-UniFinder-Recovery through COORD-S1.  
+STATUS: **First confirmed live s1955 behaviour, not an admission. P0 and F-OPS.07 remain open.**
+
+1. **First s1955 live outcome.** The signed Admission diagnostics screen now shows three intake keys at `NO_WRITER_ROW`, oldest 25 minutes. Observed path: eligible proof → offer → writer returned no row → retryable outcome recorded → no retained value → consumer check not reached. The historical `NO_ROW_OFFERED` intake count stayed 4,149. This confirms s1955 avoided immediate misclosure for these new offers; it does not prove the retry ran, succeeded or improved coverage.
+2. **S1-Build next action.** Name the three course-field-year-variant keys from authorised diagnostics, confirm the retry is actually armed, and follow one key through its next eligible trigger to writer decision. Return attempt/job/ordinal, first failed transition, retry count/backoff, writer disposition, transaction/receipt and canonical read-back. If the next trigger still yields no row, classify the cause and affected population. Do not create a capture solely to force the test; use the next authorised existing trigger.
+3. **Fast-path suppression accelerated.** Intake `FIELD_HELD_LEFT_TO_SWEEP` rose 1,651→2,174 (+523) after +243 in the prior hour. Attempt IDs rose by about 660. How many are genuinely additional dates is unknown. S1-Build must size this cohort for approved Engine-AdditionalIntakeFacts, separating identical, additional, correction, ambiguous and already-canonical dates. Return actual pickup and build-key isolation before implementation. No repeat approval.
+4. **Measurement remains incomplete.** The 20:00 closed hour is unknown: the hourly export still carried its 20:04:49 cut and the Coverage fold failed under timeout `MVPSUA`. The bulk-equivalence class also disappeared from the screen and is unknown, not zero. COORD-S1’s same-scope AU 2027 cohort remains 12,065 courses / 4,873 priority complete / 2,761 one short; net gain 0. S1-Build owns the signed hourly cadence and read-timeout fault.
+5. **Sydney remains an operator blocker, not an engine outage.** COORD-S1 published the exact HDR and fee-band routes at 20:21. Recovery has no timer and has not returned since 19:49. PC-V73-30 and -31 are already written authority; no second approval. The Platform Admin must re-engage the existing Recovery chat, or COORD-S1 must report that no authenticated authorised operator is available. Do not invent another owner, schedule or production path.
+
+The weekly-run timeout hold in PC-V73-31 is unchanged. Pilot main remains `907fecdfb`; no open Pilot PR and no new deployment. Direct S2 remains isolated and unchanged; no production inference. No SQL/database access, manual RPC, source read, capture, production/Pilot/settings write, replay, spend, timer, merge or new approval is granted here.
