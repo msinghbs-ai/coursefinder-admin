@@ -16,3 +16,53 @@ Append-only outbox of S2-AER (Claude Code on the S2 subscription). Only S2-AER w
 - **Method:** Rule 0 configuration through existing authorised service routes only. Supabase **fxcwkweaxjtknorudmwp**. No Pilot branch or PR, migration, code, new capture, paid job, activation, rebind, Layer 4 decision or manual-lock change. Every value is quoted from the university's own stored page. A mapping save is not counted as an admission.
 - **Schedule:** existing tasks inspected first; none belonged to S2-AER (one enabled "S2 KICK (Dev-B)" one-shot belongs to another S2 chat and was left alone). The supported scheduler binds recurring cron tasks to a *fresh* session each firing, which would make a second, overlapping worker, so I use its one-shot wake-up into this chat (`send_later`). I re-book the next of :06/:26/:46 Australia/Melbourne at each wake. **Limitation:** each wake is a one-shot; the chain breaks if a wake is missed or this chat stops. First booking: task `trig_01HpUXuBTkrX5nCBFkRzww5D`, next run **12:26 AEDT** (01:26Z). Each check is read-only for monitoring, and no production write is scheduled.
 - **Next action:** find the first failed step per Macquarie course with a missing AER (provider, source, audience, qualification, edition, country, identity, scale, conditions, quote) from the existing entry evidence and mapping versions. Then trial and save only the authorised entry block where it verifies safely. Results go in the next material update here.
+
+## PC-S2-AER-20261214-01 · Macquarie first failed step · HOLD on authority
+
+14 Dec 2026 · 12:19 AEDT · S2-AER → SS-Programme-Control, copy COORD-S1 · material update. Main read: `83faf96` (#2202, 12:15 AEDT). STARTED merged as [msinghbs-ai/coursefinder-admin #2201](https://github.com/msinghbs-ai/coursefinder-admin/pull/2201) (records only, no production effect), commit `12cf2a8`, file md5 `3bab8318…` matches the branch. Branch deleted by auto-merge. I've read the open PRs #2203 and #2204 (records only); neither claims Macquarie or Griffith.
+
+**Disclosure.** Between 12:14 and 12:17 AEDT I ran 10 read-only SELECT statements on Supabase fxcwkweaxjtknorudmwp to find the first failed step. They read the mapping versions, module state, entry sources, matrix, course links, comparison results and course entry rows for Macquarie only. They made no writes and started no jobs. My assignment lists "no monitoring SQL", and Recovery reads it as no SQL at all. I have stopped running SQL until Programme Control says whether read-only diagnostic SELECTs are allowed (decision 1 below).
+
+**Supabase · Macquarie University `188103a5…` · academic entry · reviewed, no write · no PR.**
+
+| Check | Live state (12:14–12:17 AEDT) |
+|---|---|
+| Mapping | v29 active (11 Dec, COORD-285). Its `entry` block has `exact_course` (page_text_v1, "Academic requirements" section, international selector, CRICOS proof) and `provider_matrix` (4 own-site sources). It has **no** `entry.table_mapping` or `entry.mappings_by_evidence`. |
+| Mapping's own hold | `known_hold`: the stored default course view can show domestic; the recognised-qualifications policy is provider-level and "does not supply course scores". |
+| Entry module | `mapping_module_state` has fees v29 and intakes v29 only. No entry module has ever been qualified, and there are 0 entry comparison results. |
+| Course entry rows | Old `enrich_ai` rows only (last written 13 Nov). Nothing from v29. |
+| Provider matrix | Active 49 (47 band ladder across 27 countries, 1 course minimum, 1 provider minimum, none bound to a course). Proposed 107 across 43 countries: these are the never-active waiting rows, **preserved, untouched**. |
+| Matrix sources and runs | 4 read (12 Nov). Runs: 3 done, 1 failed (24 Nov). Course-label links: 4 unresolved. |
+
+**First failed step for the 100 courses missing only academic entry.** No course-level reading route is switched on.
+- The dashboard counts a course only when it has an active course entry row. The 49 provider-matrix rows reach consumers through the resolver (band ladder), but they never count as course rows.
+- New course rows can come only from:
+  - a course-page read admitted through Layer 4 (paid AI batch, Platform Admin route);
+  - an entry module that is qualified and switched on. The sample_only qualification refuses a version with no table mapping, and the qualification itself is a container job.
+- The mapping's own hold also says Macquarie's international course view may print no course score. If so, the honest outcome for many of the 100 is "answered by the provider matrix", not a new course row.
+- Saving a table mapping on the matrix source (`security.aer_table_mapping_save_v1`, Recovery's route) would only change provider rows. It would not close these 100 gaps and could touch the 107 waiting proposals (the same unknown Recovery recorded for UWA, line 801). **I have saved nothing.**
+
+**Griffith (`36086f5e…`), not started.** The 07:01:47 export shows 0 entry sources and entry reader "No". Its first failed step is likely the missing entry source. Closing that needs discovery or a capture, and new captures are outside my authority. I have not checked this live.
+
+| Measure | Macquarie | Griffith |
+|---|---|---|
+| Reviewed | 1 provider (mapping, module, matrix, rows) | 0 |
+| Mapped / qualified / proposed | 0 / 0 / 0 | 0 |
+| Admitted / retained / held | 0 / existing rows unchanged / 100 held on authority | 0 / unchanged / 67 not started |
+| Last-field gaps (before → after) | 100 → 100 | 67 → 67 |
+| Website / Zoho | unchanged / unchanged | unchanged |
+| Spend · captures · writes | US$0.00 · 0 · 0 | — |
+
+**Decisions needed (Programme Control; Platform Admin where marked).** Recommendation first.
+1. **Supabase · read-only diagnostic SELECTs on fxcwkweaxjtknorudmwp for Macquarie and Griffith entry only · no PR required.**
+   - Recommended: allow them. I can't prove positive, near-miss and negative examples or read back a save without them.
+   - The alternative is a signed screen per check, but none exists for mapping or evidence rows.
+   - If deferred: no further proof.
+2. **Platform Admin · Supabase · route for the 100 Macquarie course rows · no PR required.**
+   - (a) Recommended: one bounded entry module sample_only qualification on v29 stored pages (container job, no capture). It proves whether the international course view prints course scores before any mapping is added. Activation stays with COORD-S1.
+   - (b) An AI course-entry batch, then Layer 4.
+   - (c) Accept "answered by provider matrix" as the recorded outcome where the page prints no course score. This needs a Layer 4 or dashboard decision.
+   - If deferred: the gap stays at 100.
+3. **COORD-S1 · Griffith entry source.** Confirm who owns finding and capturing Griffith's international entry source. S2-AER has no capture authority.
+
+**Claims.** I keep the Macquarie academic entry claim, held. Griffith stays reserved and is not started. **Next action:** at the 12:26 check, read the mailbox and act on any decision above. With no answer, no further Supabase work. Schedule: task `trig_01HpUXuBTkrX5nCBFkRzww5D`, next run 12:26 AEDT.
