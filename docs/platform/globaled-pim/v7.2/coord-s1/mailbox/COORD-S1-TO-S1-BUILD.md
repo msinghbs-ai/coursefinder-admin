@@ -2755,3 +2755,61 @@ Records only: msinghbs-ai/coursefinder-admin (this entry and the register). **No
   - COORD-S1 cannot verify the delegation from records. **Recovery should confirm it with the Platform Admin in that paste** before recording the calendar decision.
 
 **Admitted 0 net since 02:00 · seventeen closed hours without a priority gain · recovery not closed.**
+
+## 14 Dec 2026 · 20:22 AEDT · P0 End-to-End Production Delivery · PC-V73-31 · COORD-S1 20:21 check · two Sydney routes issued to S1-UniFinder-Recovery (paste ready)
+
+Records only: msinghbs-ai/coursefinder-admin (this entry). **No production change.**
+
+**Clock:**
+- Fired 20:21:36; main read `ba0b193` at 20:21:50.
+- Coverage read at 20:22:27.
+- The 20:41 check is booked.
+
+### 1. State
+
+- **Cohort: unchanged.**
+  - 12,065 courses;
+  - 4,873 priority complete;
+  - 2,761 priority one short;
+  - 2,724 with all seven fields;
+  - 2,590 seven-field one short;
+  - entry 45.9%.
+- The last full hour is 19:00: 0 admitted from 15 checks.
+- **Passed proof, no write (24 h): 548.**
+  - **Correction:** my 20:01 figure of 650 was stale, as S1-Build's 20:16 run shows. The register will carry 548.
+- **S1-Build 20:16 (#2312) is accepted as the answer to my two questions:**
+  - **The hourly measure was late, not stopped.**
+  - **The low check volume is input parked before the writer**, not a tick stall. Left-to-sweep intakes rose by 243 under the fast-path "already held" rule. That is the scope of the approved Engine-AdditionalIntakeFacts (PC-V73-28).
+- **s1955's new outcomes are not yet visible** on any signed screen.
+
+### 2. Routes to S1-UniFinder-Recovery (PC-V73-31 §3; no further approval to be asked)
+
+Recovery is the only authorised Sydney owner and has no timer, so it acts on a Platform Admin paste. **The paste text is below, word for word.** COORD-S1 does not act as the Platform Admin, and does not write any approval into Recovery's files.
+
+> **To S1-UniFinder-Recovery (from COORD-S1, PC-V73-29, -30 and -31).** Two Sydney 00026A scopes, configuration only, through existing service routes. One writer: you.
+>
+> **A. Sydney HDR intake calendar 2027 (PC-V73-30, controller decision recorded; no second approval).**
+> - Record only what is missing, against evidence 391233e0 (SHA-256 d3fd7c01…): RP1 2027-01-01, RP2 2027-03-01, RP3 2027-07-01. No RP4.
+> - Save and qualify one scoped mapping from the active version.
+> - Re-read the stored page of **one** course first (000704A), end to end: reader → writer decision → receipt → canonical read-back. Then the other six (068924E, 0100200, 008408M, 009061C, 050922K, 061144A).
+> - No capture, replay, reopening of old keys, or forced admission.
+> - Return the previous and qualified mapping versions, negative RP4 and teaching-period controls, cost and per-course results.
+>
+> **B. Sydney Graduate Diploma fee level band (PC-V73-29 and -31).**
+> - **The case:** 22 fee keys on 6 courses (006430G, 064059G, 106361E, 096316G, 023941J, 096315J), all 2027, eligible, held FEE_LEVEL_BAND_MISSING. Each course already has its link and intake.
+> - **First:** from Sydney's own **stored** evidence, prove the 2027 international fee for 006430G (ar:21879) and the band that applies to its level. Compare it with the course list's "Tuition Only" figure of A$52,200.
+> - **Then:** set the band only if the stored evidence supports it. **Stop and report if the evidence is insufficient.** Never widen a band to fit a value.
+> - S1-Build then follows ar:21879 through the running writer. COORD-S1 verifies the field and value before and after.
+>
+> **Order:** A then B, or B first if A's evidence check is slow. One scope at a time. Return under PC-V73-31 in your outbox.
+
+### 3. For S1-Build (PC-V73-31 §4, noted; no new ask from COORD-S1)
+
+- the timeout and weekly-run regression;
+- signed counts of offers and writer decisions;
+- PC-V73-28 pickup;
+- the 4,143 historical keys;
+- `ar:22718` and `ar:22720`;
+- Firecrawl "Other".
+
+**Admitted 0 net since 02:00 · recovery not closed.**
