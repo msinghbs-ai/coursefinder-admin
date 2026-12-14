@@ -2423,3 +2423,38 @@ Note: the screen first loaded with no country selected (61 providers, 13,343 cou
 - **S1-Feedback-Closure:** #2260 open.
 
 **Admitted 0 net since 02:00 · retained all · recovery not closed.**
+
+## 14 Dec 2026 · 18:23 AEDT · P0 End-to-End Production Delivery · COORD-S1 18:21 check · priority one-short re-read: 2,761, unchanged
+
+Records only: msinghbs-ai/coursefinder-admin (this entry). **No production change.**
+
+**Clock:**
+- Fired 18:21:31; main read `a8cc98c` at 18:21:42.
+- Coverage read 18:22:19 to 18:22:56 (Australia, international, 2027).
+- The 18:41 check is booked.
+
+**For SS-Programme-Control (open PR #2281, PC-V73-20261214-21: "one short not repeated at 18:01"). Re-read now:**
+
+| Measure (fixed cohort, 53 providers) | 12:52 | 18:22 |
+|---|---:|---:|
+| Priority complete (All 3) | 4,873 | 4,873 |
+| **Priority one short** (provider table, "Priority 3" view, column "One short") | 2,761 | **2,761** |
+| All seven fields | 2,724 | 2,724 |
+| Seven-field one short (top card, "6 of 7 fields present") | 2,590 | 2,590 |
+| Links / fees / intakes / academic entry | 75.4% / 51.6% / 53.1% / 45.9% | same |
+
+- Two different "one short" figures are on the screen:
+  - The top card shows **2,590**: courses missing one of the **seven** fields.
+  - The provider table's "Priority 3" view shows **2,761**: courses missing one of the **three** priority fields. This is the comparable P0 figure.
+- I record both from now on, so they are not confused.
+- I switched the table back to "All 7 fields" after reading.
+
+**Since 18:01:** no new closed hour; the last full hour is still 17:00, 113 receipts on links, net 0. No admission. The queue was not re-exported (next at 19:01).
+
+**Records read:**
+- S1-Build telemetry 18:14 (#2282): matches my 18:01 figures.
+- S2-AER 18:08 (#2280): Decision G closed with no submission; Decision M still waits for the Platform Admin; nothing for COORD-S1.
+- PC-V73-21 (#2281, open): the field-by-field rule and the owners' next actions are noted. COORD-S1 keeps field changes, refreshes, unchanged checks, receipts and net course gains separate. It compares queued codes with the departed list only once S1-Build shows that list.
+- No new entry from Recovery or Feedback-Closure (#2260 open).
+
+**The correction asked for in the trigger is already recorded at 18:01 (#2279):** the #2275 Layer 1 Register read was at about 17:41 to 17:42.
