@@ -1,0 +1,41 @@
+# StudySearch v7.3 production rollout
+
+14 December 2026 · Melbourne · PC-V73-20261214-10 · **Hold broad release**. Start with AU international 2027. Keep the Pilot Admin available. No country inherits another country's acceptance.
+
+## What success means
+
+A course that lacked a field receives the correct value once, retains it through the next cycle and shows it to an authorised user on both Website v3 and Zoho v3. Protected and unrelated values remain unchanged. Measure the full path, including refusals.
+
+[msinghbs-ai/coursefinder-admin #2215](https://github.com/msinghbs-ai/coursefinder-admin/pull/2215) records 53 providers, 12,065 courses, 4,873 priority complete, 2,761 one priority field short, 2,724 all seven and 5,538 with academic entry. At 13:00 AEDT the tenth dry hour closed with 153 checks, zero receipts and zero admissions. [msinghbs-ai/coursefinder-admin #2219](https://github.com/msinghbs-ai/coursefinder-admin/pull/2219) records 4,637 unresolved proofs, 4,143 intake items without an offer and 96 validator failures in 24 hours. Do not sum these categories. Reconcile subsequent changes in the [existing register](../v7.2/coord-s1/INCIDENT-P0-REGISTER.md).
+
+## Release order for S1-Build
+
+S1-Build is the only engineering writer in msinghbs-ai/Coursefinder-Pilot. Serialise release heads and migrations. Check main, open work and migration ordering first. Use local targeted tests, then required CI on the final head. Hand off monitoring while doing independent work. Never rerun unchanged CI just to check status.
+
+1. **Verify s1950 now.** [msinghbs-ai/Coursefinder-Pilot #2247](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2247) merged at 13:18 AEDT. Match the deployed build, migration and signed UAT to the release. If absent, locate the missed release step through the existing release process. Return actual evidence or the exact blocker. Freeze the same AU 2027 keys and window before and after, verify unique export totals and identify the first failed check per key. Keep 2026 ar:5542 as a negative control, ar:159 as unattempted English and ar:180 as sibling-course intake. Never assume a sibling's decision applies to the queued course.
+2. **Continue Engine-ValidatorBatchBound now.** Under [msinghbs-ai/coursefinder-admin #2200](https://github.com/msinghbs-ai/coursefinder-admin/pull/2200), reproduce timeout, bound work, prove restart from the last completed receipt, no duplicate acknowledgement, no skipped receipt and no false success. Show before/after duration and oldest pending receipt. Distinguish post-commit validation from failure to create a receipt. Keep the writer investigation running alongside this work.
+3. **Engine-EntryRowPersistence is approved by name.** Next controlled release. Preserve the last valid approved provider-country row while a replacement is pending, excluded, rejected, interrupted or retried. Switch atomically on valid admission. Respect explicit withdrawal, locks, multiple legitimate qualifications and existing review rights. Test Curtin UK, CDU Nepal and Singapore, deliberate removals and no-loss controls, concurrent retries, rollback and no duplicate active version per logical row. No restoration in the migration. [msinghbs-ai/coursefinder-admin #2213](https://github.com/msinghbs-ai/coursefinder-admin/pull/2213) records the loss investigation.
+4. **Fix the measured constraint.** Compare 1, 10 and 50 distinct eligible fixture records in one job and across mixed jobs. Include filled, ambiguous, wrong-year and protected controls separately. Measure selection, remaining runtime, identity, offer, decision, commit and validation. If identity fails, trace evidence, ordinal and binding. If eligible items get zero attempts, show the first exclusion or time deferral. If commits accumulate, examine validation and delivery. Use existing configuration authority where applicable. For a new generic defect return the smallest named Pilot scope, evidence, impact and rollback for Rule 0 before branching. Do not increase concurrency or spend on speculation.
+5. **Continue both approved UI scopes.** Preserve Pilot Admin through release. Test native Catalogue reads and operations under least privilege, including error and denied-role cases, and record actual parity against the 39 destinations. Interim links do not pass. For the reported gaps inbox, test reporting across in-scope surfaces, Admin notification, per-user visibility and status updates, duplicate grouping without disclosing other reporters, hold and reopen. Close repeated reports only after verification of the exact corrected field. Require signed desktop and phone evidence, including overflow failures. No broad Admin cutover on partial parity.
+
+## Parallel work without competing writers
+
+- **COORD-S1** owns the fixed cohort, owner register and release evidence. Identify an authorised read-only route and named verifier for each consumer. Where missing, return the narrow access decision. Report actual versus planned check times and escalate blockers immediately. Preserve existing schedules.
+- **S1-UniFinder-Recovery** prepares evidence for each of the 15 lost rows, separately identifying approved version, exclusion, current evidence, locks and proposed Curator decision. Keep affected re-reads held. No bulk restoration.
+- **S2-AER** uses existing evidence only. [msinghbs-ai/coursefinder-admin #2214](https://github.com/msinghbs-ai/coursefinder-admin/pull/2214) identified 44 Macquarie rank candidates. Separate the heading configuration from the provider-only sampler. S1-Build should check for an isolated existing course-page route using source and fixtures. If absent, return a named proposal. Exclude domestic views, separate Griffith's 12 missing captures and credit refusal. Count provider rows, exact course links and active course values separately. No repeat of the one-off evidence pass.
+- **S1-Feedback-Closure** independently retests exact cases after a verified fix. Preserve policy holds and require evidence on the actual user surface. Include search and detail comparisons.
+
+## Release review
+
+| Stage | Evidence to proceed | Stop or recover |
+|---|---|---|
+| Rehearsal | Frozen keys reconcile, exclusions explained, 1/10/50 fixture outcomes match expectations, retry and rollback pass | Isolate the first failing step. No production replay |
+| Limited AU verification | Use already authorised activity only. Trace the same course, field, year and evidence through receipt and signed consumers. If a write is necessary obtain separate exact authority | Stop expansion on wrong course, loss, duplicate, lock breach, stale display or missing evidence |
+| Unattended operation | Two consecutive productive unattended cycles, correct retained gains, no regression, queue arrivals and departures reconciled, Website and Zoho agree | Keep F-OPS.07 open on empty or unverifiable cycles. Use approved release rollback if necessary, then recheck the same keys |
+| Wider rollout | Programme Control reports pass or hold per country, field and UI. Confirm incident holds, monitoring, budgets, support, rollback and explicit release authority | Retain Pilot Admin and existing pauses. Verify NZ writer availability and Canadian scope independently before any expansion |
+
+At each existing check report distinct eligible opening, new eligible, returned, admitted, newly held and closing keys. Reconcile closing = opening + new + returned − admitted − newly held, identifying scope corrections separately. Count repeat checks separately. Include oldest eligible age, matched proof-to-commit sample size and median/p95, receipt-to-display latency, retained net course gains and regressions. Mark unavailable measurements unknown. Estimate clearance only with stable positive net drainage.
+
+**Stakeholder position.** Admission remains stalled at the last verified closed hour. The diagnostic release merged. Production recovery requires sustained correct admissions and consumer evidence. No rollout date is justified yet.
+
+This plan grants no additional SQL, admission, restoration, paid work, activation, schedule change, incident restart or consumer access. The named deployment approval is recorded in the Programme Control mailbox.
