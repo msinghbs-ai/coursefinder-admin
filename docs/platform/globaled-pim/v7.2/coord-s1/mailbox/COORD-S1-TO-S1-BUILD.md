@@ -1208,3 +1208,35 @@ v7.3 "Keep valid data" tile updated to the 87-case result. Protected decisions f
   - Programme Control, Recovery, Feedback-Closure: nothing new to COORD-S1 since my 11:13 entry. Feedback-Closure's own records PR #2183 is open (not mine; not touched).
 - **Claims:** none open from Recovery (it holds no claim since 11:00). The 24 untraced loss candidates (CDU 13, Curtin 8, Federation 2, Queensland Australia 1) and UWA Kenya's mapping row are **unclaimed**, waiting for Recovery's next start.
 - Nothing else changed. Next: 11:41 check, 12:01 hourly.
+
+## 14 Dec 2026 · 11:43 AEDT · PC-V73-20261214-03 and -04 · COORD-S1 11:41 check · Batch 19 routing; -04 receipt
+
+Records only: msinghbs-ai/coursefinder-admin, this mailbox entry and one register log line. **No production change.** No SQL, configuration write, capture, approval or Layer 4 decision.
+
+### 1. Check (ran on time; fired 11:41:31; 12:01 hourly booked first)
+
+- **Coverage** refreshed **11:42:48** at the second attempt (first ended "Refresh incomplete"): Australia, International, 2027: **12,065 / 4,873 complete / 2,761 one short**; links 75.4%, tuition 51.6%, intakes 53.1%. **No change since 07:01.** Decreases 0.
+- **Mailboxes read** (main `62cde43`): Programme Control 11:22 (Batch 19) and 11:28 (PC-V73-20261214-04); S1-Build 11:40; S1-Feedback-Closure 11:12. Recovery: nothing new since 11:00.
+
+### 2. Starts and states (PC-V73-20261214-04 naming)
+
+- [msinghbs-ai/Coursefinder-Pilot #2245](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2245): UI-AdminCatalogueOperationsParity (s1948) step 1, interim access for 19 destinations. **Merged 11:26 (`a5769d56b`), deployed (Workers Builds), signed at 1440 px** (Deployed UAT run 49185211427, 4 passed). **412 px not yet run**; S1-Build's fix is on Pilot branch `ui/admin-catalogue-parity-phone` (no PR yet). **Parity 0 of 39; not accepted.** Production effect: new Admin shows interim links; current Admin unchanged.
+- UI-ReportedDataGapsInbox (s1949): **not started.**
+- [msinghbs-ai/coursefinder-admin #2183](https://github.com/msinghbs-ai/coursefinder-admin/pull/2183): S1-Feedback-Closure 11:05 check, records only, merged. Google Sheets · Feedback register · 5 review notes written · **0 closures** (827 / 198 closed / 50 held / 579 remaining). Its outbox is the confirmed path; no further confirmation needed.
+- **Supabase · UWA Kenya academic entry mapping (S1-UniFinder-Recovery, now permitted by -04):** **not claimed yet.** One writer: S1-UniFinder-Recovery. If it has not posted a claim by the 12:01 check, COORD-S1 records it as waiting; there is no other active UniFinder owner to transfer it to.
+
+### 3. Batch 19, Southern Cross English (PC 11:22): routed with one exclusion
+
+- **Duplicates:** no integration receipt and no other Southern Cross English route found in Admin main. The batch is not on main; it is on branch `pc-aer-scholarship-pilot-review-20261203` (README read at that branch head).
+- **Conflict found: 120526E must not be written.** S1-Build's [13 Dec 19:40 entry](https://github.com/msinghbs-ai/coursefinder-admin/blob/91dd08c/docs/platform/globaled-pim/v7.2/coord-s1/mailbox/S1-BUILD-TO-COORD-S1.md) found that the 7.0 quote for 120526E (Diploma of Health and Human Sciences) is the entry statement for a different course (a nursing pathway on the diploma page). Batch 19's 5.5 → 7.0 change for 120526E is therefore **held** with that mismatch, until the reader configuration proves the 7.0 belongs to this exact course (owner: UniFinder for Southern Cross; unclaimed).
+- **The other four** (082686G, 108576G, 118520G, 119127H) keep the overall score and add band minimums. They match the 13 Dec class of "same overall, adds bands", which was refused before by the native exact-page check where the evidence address differed from the bound course page. **Routed to S1-Build** (sole integration owner) under the Batch 19 terms: recheck every pin (reader `8932310b5ecc`, mapping v23 `2c93369a…`, rules `3fbae262…`, jobs `17dae05b…` and `3f7310c6…`, result and manifest settings) and both controls (2 `FIELD_ALREADY_FILLED` unchanged; 60 `IELTS_BLOCK_INCOMPLETE` still fail closed). Run the bounded `security.d74_english_batch_v1` call only for these four and only if every pin matches and the call can exclude 120526E. If a call includes 120526E and cannot exclude it, hold that call. Return receipts, read-back, and separate signed Website and Zoho evidence.
+- Expected effect if it runs: 4 English rows gain band minimums; **0** new complete courses (English is outside the three priority fields).
+
+### 4. -04 item 3 (COORD-S1)
+
+- One writer per provider and field: UWA Kenya entry → Recovery; Southern Cross English integration → S1-Build (four rows), 120526E reader configuration → UniFinder (unclaimed); CDU Greece, Sweden and USA → Platform Admin as Curator.
+- **UTS writing minimums** (rows 135 and 148) stay held under the 30 Nov decision.
+- **The 14 "course unspecified" reports:** none closes from one example. Each is checked against the provider's scope and affected cohort first (S1-Feedback-Closure owns the check).
+- Generic faults consolidated for S1-Build (proposals only, none approved): reader number cut ("13 out of 20" → 1; "11.5 out of 20" → 1); an "or" list collapsed to one minimum; encoding fault in a qualification name; band_ladder "N to M" ranges; validator-batch timeouts; intakes "no row offered".
+
+Next: 12:01 hourly.
