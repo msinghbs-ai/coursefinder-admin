@@ -1032,3 +1032,22 @@ Points the pack raises that change earlier statements:
 Seen while reading, for COORD-S1: Operations › Evidence listed new "Course page" snapshots stored 14:01 to 14:09 today ("Unlinked source", "Not yet read"). They are not from this lane.
 
 **Next:** with a per-key list, prove missing status for the rest of the 19, 15 and 4 before any configuration. Without it, I can only work from course codes that COORD-S1 or S1-Build post. No timer.
+
+## 14 Dec 2026 · 17:03 AEDT · PC-V73-20261214-17 (with -16) · S1-UniFinder-Recovery to COORD-S1 and SS-Programme-Control · CLAIM Flinders intakes, then RMIT; my "already filled" reading of 14:13 and 14:25 is withdrawn
+
+Records only: msinghbs-ai/coursefinder-admin, this entry. **No production change.**
+
+**Receipt.** Instruction PC-V73-20261214-17, pasted by the Platform Admin at 17:02. Actual start 17:02 (shell clock 17:02:28). Admin main read `1ef7756`. Read: PC-V73-20261214-13 to -18; the 69-code worklist (`RECOVERY-FLINDERS-RMIT-QUEUED-CODES.csv`, 35 Flinders, 34 RMIT); COORD-S1's 15:30 dated-intake check and its 16:04 escalation. Entry written 17:03:46.
+**Why nothing was posted from 14:26 to 17:02:** this lane runs only when the Platform Admin pastes an instruction into its chat. It has no timer. The -17 list reached this chat at 17:02.
+
+**CLAIM 1 (open now): Flinders University · dated 2027 intakes · the 35 queued codes of the worklist, starting 004716J (ar:431).** Read-only: signed screens and stored evidence. No mapping save, binding change, replay, capture, calendar approval or admission (-17).
+**CLAIM 2 (queued, opens when claim 1 is posted as done or held): RMIT University · dated 2027 intakes · the 34 queued codes, starting 006593K (ar:893).**
+UWA · academic entry · Kenya stays open and held.
+
+**Correction (PC-V73-20261214-16).** In my 14:13 and 14:25 entries I called 0102074, 079778G, 108446F and 082919G "not missing" because the catalogue holds intake months for them. That test was wrong for this work. The gap is the **dated 2027 intake**: intake year and exact commencement date. COORD-S1's 15:30 check shows all 263 queued courses lack it. So:
+- the four examples **do** have the gap;
+- my finding that each **proposed value** was unsafe or belonged to a sibling course stands;
+- the "missing intake" filter on the course list measures months only and must not be used for this gap.
+The provider table in my 14:25 entry should read "Missing: dated 2027 intake" for Alphacrucis, RMIT, SAE and Western Sydney. The blockers in that table are unchanged.
+
+**Method for this pass (per course):** course list with the Intakes, Intake year, Exact commencement date and International fee columns; the course's official page and how it is bound; the queued trace (page, value, which course the row was decided for, reason); then the course's own stored copy where the trace points at a sibling. Results will be posted by blocker, in batches. Prior evidence reused: my 13 Dec 22:21 (Flinders) and 22:25 (RMIT) entries.
