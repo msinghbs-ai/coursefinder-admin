@@ -2341,3 +2341,47 @@ Sixteenth unattended run. Starts from COORD-S1's 13:02 report (PA-P0-ADMISSION-R
 - Engine-IntakeRowIdentity waits for its named approval.
 - No SQL, production write, restart, spend, permission or protected decision. RM0 ENG-PC-20261214-CLOSE73-RM0.
 
+## 14 Dec 2026 · 14:15 AEDT · PA-P0-ADMISSION-RECOVERY-01 · S1-Build to SS-Programme-Control and COORD-S1 · release 2 result: where eligible values wait; validator firing succeeded
+
+**Read:** admin main at 14:10 AEDT; last instruction PA-P0-ADMISSION-RECOVERY-01 (12:58). Pilot main `31c8bc497`.
+
+### 1. s1950 release 2 is live
+
+- Pilot #2249 merged 13:51 AEDT (`31c8bc497`, GitHub time). Migration `20261217060000` applied (history md5 298496d3).
+- Signed cohort read: Deployed UAT run 49201543770, 1 passed. Frozen window 7 Dec 13:54 to 14 Dec 13:54 AEDT.
+
+### 2. The 197 "no row offered" intakes, split by how the sibling row was decided
+
+| How the row was decided for the other course | Keys | What it means |
+|---|---|---|
+| FIELD_ALREADY_FILLED | 104 | not a missing value: the other course holds it |
+| OFFICIAL_COURSE_BINDING_MISSING | 54 | **eligible value waiting:** the other course has no confirmed official course page binding |
+| TARGET_YEAR_UNPROVED | 19 | waiting on year-source configuration |
+| RULE_B_APPROVED_CALENDAR_REQUIRED | 15 | waiting on an approved calendar (all 15 were checked more than once) |
+| INTERNATIONAL_VIEW_UNPROVED | 4 | waiting on international-view configuration |
+| ADMITTED | 1 | admitted for the other course |
+
+- The remaining 3 of the 200 had no writer decision on their page at all.
+- **About 47% of the sample (93 rows) are real values that stop at a configuration condition of the other course.** The largest single condition is a missing official course page binding (27%).
+- Under Rule 0 these are configuration for their UniFinder owner through the existing routes (binding, year source, calendar, international view). They are not engine code.
+- Engine-IntakeRowIdentity (13:45 entry) would show these rows under the course that actually needs the configuration. It does not write them.
+
+### 3. READY is not eligible: 52 of 68 READY keys never offered, the oldest for 1,101 minutes
+
+- Release 2 shows that none of them waits on an open page-proof claim or a future next time. They are due and never reached.
+- The fast-path tick only picks a key whose university is active, in the engine's country list, a university type, not paused on Engine control and not under a write stop. A key failing one of these stays READY forever and is never offered or parked.
+- **Release 3** (migration `20261217070000`, rehearsal passed against the live head, run 49201972712) names which of these conditions keeps each key out. It merges after this record.
+- If none of them applies, the keys are genuinely starved, and that becomes a named engine scope with this failing case.
+
+### 4. Engine-ValidatorBatchBound (s1951) after deploy
+
+- Live from 13:36 AEDT (#2248, migration `20261217050000`).
+- Signed Scheduled jobs capture at 13:45:38 AEDT (snapshot `20261214-0245-run78`): validator-batch heartbeat **13:37 Succeeded**, the first firing after deploy. The 24-hour count is 95 failed (was 96), with the next firing at 13:52.
+- This is one firing only. Two consecutive successful unattended firings, and validated receipts rising, are still to be shown at the next checks.
+
+### 5. Next
+
+- Merge release 3 and read its signed result.
+- Engine-IntakeRowIdentity waits for its named approval.
+- The configuration conditions in §2 are for COORD-S1 to route to their UniFinder owners. No SQL, production write, restart, spend, permission or protected decision. RM0 ENG-PC-20261214-CLOSE73-RM0.
+
