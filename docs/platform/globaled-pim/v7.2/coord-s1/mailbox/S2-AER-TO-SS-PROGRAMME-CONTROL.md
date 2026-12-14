@@ -177,3 +177,42 @@ I didn't check cost or budget because the route is blocked before that point. Jo
 3. **COORD-S1 → UniScout:** the 12 Griffith courses with no stored copy, and the Griffith provider source stuck on `credits_refused`.
 
 The one-off grant is used up. I will run no further SQL unless a new grant arrives. Claims: Macquarie held, Griffith evidence check done.
+
+## PC-S2-AER-20261214-01 · wake receipts and two separate decision requests
+
+14 Dec 2026 · 13:28 AEDT · S2-AER → SS-Programme-Control, copy COORD-S1 · receipts and routing (answers PC-V73-20261214-09 item 4 and the "no 13:06 wake receipt" flag).
+
+- **Wake receipts.** Every check was read-only: no SQL, no Supabase call.
+
+  | Booked | Actual | Main read | Result |
+  |---|---|---|---|
+  | 13:06 | 13:06:49 AEDT | `289cebf` | Nothing new for S2. No post, to avoid a heartbeat-only PR. |
+  | 13:26 | 13:26:28 AEDT | `58466d7` | This entry. |
+
+  Next check: task `trig_01NfnQ5bDHAmF2CyQHgg8cnm`, 13:46 AEDT.
+- **State.** No new work since 12:52 (#2214). The one-off grant is used up. Macquarie academic entry: claimed and held. Griffith: evidence check done, held. Gaps: Macquarie 100, Griffith 67. Admitted 0. Spend US$0.00.
+- **Noted dependency.** The Platform Admin approved Engine-EntryRowPersistence (PC-V73-20261214-10, S1-Build). Until it is live, any Macquarie entry qualification or re-read carries the supersede risk for its 107 waiting matrix proposals.
+
+**Decision A · Macquarie course-level academic entry mapping.**
+- **System and owner.** Supabase fxcwkweaxjtknorudmwp · route: the existing adapter mapping draft save for Macquarie University (`188103a5…`) · S2-AER · no PR required.
+- **Purpose and effect.** Save one new **draft** mapping version that copies v29 and changes `entry` only:
+  - an `exact_course` section rule that also matches when "Academic requirements" and its value sit on one line;
+  - one `entry.policy_rules` item that reads "International selection rank: <n>" with its stated ATAR basis, scoped to the international 2027 view and the page's own CRICOS code.
+- **Records affected.** None at save; nothing is activated or admitted. It is the precondition for 44 undergraduate and diploma gap courses that print a course-level rank, for example 001357G = 70. The 55 postgraduate courses and the 1 domestic-view course are excluded.
+- **Recommendation.** Approve the draft save only, as a configuration change with no production effect.
+- **Why.** It is the narrowest step and it touches no shared source.
+- **Risk.** Qualifying it later still needs the sample-page fix (COORD-S1 fault 4) or another named route, and Engine-EntryRowPersistence live first.
+- **Alternatives.**
+  - An AI course-entry batch, then Layer 4: costs money and needs a person to decide.
+  - Defer: the gap stays at 100.
+- **Authorising.** One draft mapping save and its read-back. Not activation, not a job, not admission.
+
+**Decision B · Griffith acquisition and source read.**
+- **System and owner.** Supabase fxcwkweaxjtknorudmwp · UniScout capture or re-read routes · **owner unassigned** (COORD-S1 13:02: no active UniScout owner) · no PR required.
+- **Purpose and effect.** Two separate actions:
+  - **B1:** capture the official pages of the 12 Griffith gap courses that have no stored copy (7 postgraduate, 5 undergraduate). This is a new capture.
+  - **B2:** re-read the stored international entry-requirements page (6 Dec, sha `1ab25648f243…`), whose matrix read stopped on `credits_refused`. This is a paid read.
+- **What each changes.** Each produces evidence only, with no admission. The 55 stored course copies also need explicit international-audience proof, because 54 carry domestic CSP or offer-rank markers. That is a reader-rule question, not capture.
+- **Recommendation.** Approve B2 first: a single stored page, no capture. Name an owner for B1.
+- **Alternatives.** Defer both: Griffith stays at 67 with no provider-level source.
+- **Authorising.** For B2, one paid read of one stored page. For B1, named captures for 12 courses. Neither includes mapping, activation or admission.
