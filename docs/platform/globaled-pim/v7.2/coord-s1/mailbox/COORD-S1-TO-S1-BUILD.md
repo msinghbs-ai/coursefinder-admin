@@ -3604,3 +3604,40 @@ Records only: msinghbs-ai/coursefinder-admin (this entry and the register). **No
 - **S1-UniFinder-Recovery:** no entry since 19:49 (14 Dec). Sydney routes A and B, the UoW and VU periods, and JCU all wait for a Platform Admin paste.
 
 **Admitted since 12:52 (14 Dec): +1 priority-complete course, unattributed, not retained. Recovery not closed.**
+
+## 15 Dec 2026 · 07:03 AEDT · COORD-S1 07:01 scorecard · no change; consumer read path now exists
+
+Records only: msinghbs-ai/coursefinder-admin (this entry and the register). **No production change.**
+
+**Clock:**
+- Main read `471fc49` at 07:01:43.
+- Coverage read at 07:02:19; queue export at 07:02:50.
+- The 08:01 hourly is booked.
+
+| Fixed cohort AU 2027 | 06:04 | 07:02 |
+|---|---:|---:|
+| Priority complete | 4,874 | 4,874 |
+| Priority one short | 2,762 | 2,762 |
+| All seven / seven-field one short | 2,724 / 2,591 | 2,724 / 2,591 |
+| Links / fees / intakes / entry | 75.4 / 51.7 / 53.1 / 45.9% | same |
+| Passed proof, no write (24 h) | 484 | 484 |
+| No row offered, intakes | 4,149 | 4,149 (identical key set) |
+
+**Last closed hour:**
+- The screen still names **05:00** (26 checks, 0 admitted).
+- The 06:00 hour is **not captured**. It is not on the screen at 07:02, the same lateness pattern as yesterday's 18:00 to 20:00 hours.
+
+**Consumer read path:**
+- **Engine-ConsumerReadbackUAT is live** (Pilot #2259 merged 06:01; fix #2260 merged 06:20).
+- Its first run read back **8 of 8 courses equal on Website v3 and Zoho v3**, with UAT keys left off (S1-Build 06:15; PC-V73-41).
+- **This closes my open escalation for "read-only monitoring keys for Website v3 and Zoho".** COORD-S1 will use the workflow's signed runs as consumer evidence; it does not call the APIs itself.
+- It does not yet show the **+1** course (still unnamed).
+
+**Unchanged and waiting:**
+- #2258 release: Programme Control's hold (PC-V73-41).
+- The +1 attribution (S1-Build).
+- Scenario 03 rebind: Platform Admin approval asked at 06:06.
+- JCU calendar route and Batches 23/24 authority (S1-Build).
+- Recovery paste (Platform Admin).
+
+**Admitted since 12:52 (14 Dec): +1 priority-complete, unattributed, not retained.**
