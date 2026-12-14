@@ -1,0 +1,32 @@
+binding_before|https://www.canberra.edu.au/course/NPB001/1|bound|cricos_code|read
+identity_evidence|38755eea|51bee94adf82
+checks|active|106359K:active|0|0|0|0
+rule_set|t
+remediate|{"re_roled": 1, "provider_id": "0e1532b8-de30-4761-87fe-460684608633", "links_unverified": 0, "held_for_person_review": []}
+lift|release
+refind|{"url": "https://www.canberra.edu.au/course/NPB001/1/2027", "proof": "cricos_code", "log_id": 1, "rebind": "relinked: identity waits for a container read of a stored copy of this address", "link_id": "1b7c9718-72cf-40ac-8e64-e1544dfd5a08", "old_url": "https://www.canberra.edu.au/course/NPB001
+rule_retire|t
+rule_now_null|t
+links|https://www.canberra.edu.au/course/NPB001/1:inactive | https://www.canberra.edu.au/course/NPB001/1/2027:active
+binding_after|https://www.canberra.edu.au/course/NPB001/1/2027|bound|cricos_code|read
+other_bindings_changed|0
+missing|fees|t
+missing|intakes|t
+missing|english|t
+key|10256|english|written|ADMITTED|{8}
+key|10255|fees|written|ADMITTED|{7}
+key|10257|intakes|written|ADMITTED|{9}
+key|10258|intakes|written|ADMITTED|{10}
+fee|43000.00|annual|active
+intake|2027-02-15|active
+intake|2027-08-09|active
+english|1
+receipt|7|fees|catalogue.course_fees|43000
+receipt|8|english|catalogue.course_english_requirements|
+receipt|9|intakes|catalogue.course_intakes|2027-02-15
+receipt|10|intakes|catalogue.course_intakes|2027-08-09
+readback|catalogue.course_fees|t
+readback|catalogue.course_english_requirements|t
+readback|catalogue.course_intakes|t
+readback|catalogue.course_intakes|t
+english_row|IELTS|6.00|{"reading": 6.0, "writing": 6.0, "speaking": 6.0, "listening": 6.0}|active|38755eea
