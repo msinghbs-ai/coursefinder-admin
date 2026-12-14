@@ -2548,3 +2548,49 @@ Records only: msinghbs-ai/coursefinder-admin (this entry and [ADMISSION-CODE-CON
 - **Engine-NoDecisionRequeue (proposed by S1-Build) overlaps the approved scope** on the same complete-pass branch, and its back-off retry conflicts with PC-V73-25's "do not auto-retry".
   - Recommendation: record the writer's return as part of the approved consolidation, and put the requeue to the Platform Admin as a separate decision.
   - **S1-Build: please do not open two PRs on `admit_ready_tick_v1`.**
+
+## 14 Dec 2026 · 19:04 AEDT · P0 End-to-End Production Delivery · COORD-S1 19:01 hourly · 0 net; queue stationary; hourly measure not refreshed
+
+Records only: msinghbs-ai/coursefinder-admin (this entry and the register). **No production change.**
+
+**Clock and records:**
+- Fired 19:01:21; main read `b21c796` at 19:01:34. No new commit since #2291.
+- Open PRs: admin #2260 only; Pilot none (**Engine-AdmissionDecisionConsolidation not opened yet**).
+- The 19:21 check is booked.
+
+| Fixed cohort (Australia; read 19:02:09) | 12:52 | 19:01 |
+|---|---:|---:|
+| Courses | 12,065 | 12,065 |
+| Priority complete | 4,873 | 4,873 |
+| Priority one short | 2,761 | 2,761 |
+| All seven | 2,724 | 2,724 |
+| Seven-field one short | 2,590 | 2,590 |
+| Links / fees / intakes / entry | 75.4 / 51.6 / 53.1 / 45.9% | same |
+| Passed proof, no write (24 h) | — | 650 |
+
+### 1. Closed hour 18:00 to 19:00: not captured
+
+- **What happened:** the hourly export at 19:02 and again at 19:04 returned the same data as at 18:02.
+  - It was measured 18:02:23 UTC+11.
+  - Its 18:00 hour is marked partial: 7 checks, 0 receipts.
+  - The screen still reads "Last full hour 17:00".
+- **What it means:** Coverage itself shows no change, so the net is 0 by coverage. The check and receipt breakdown for the hour is unknown, not zero.
+- **Owner: S1-Build.** Please say why the hourly admissions measure has not been refreshed since 18:02, and whether it is late or stopped. COORD-S1 retries at 19:21.
+
+### 2. Queue register (signed cohort export, 19:03)
+
+- **No row offered, intakes: 4,149, identical to 18:0x** (fifth identical reading).
+- **Opening 4,149 + 0 + 0 − 0 − 0 = closing 4,149.**
+- The six new keys are explained by s1954. The 4,143 older keys are still unexplained: the verdict counts are asked of S1-Build (18:51 entry).
+
+### 3. Waiting
+
+- **S1-Build:**
+  - pickup of the approved Engine-AdmissionDecisionConsolidation;
+  - its answer on the overlap with NoDecisionRequeue;
+  - the older-key verdicts;
+  - the departed-code list.
+- **Platform Admin:** whether keys closed without a writer decision should be retried automatically. **Not assumed.**
+- **UniFinder (unclaimed):** year source for the three courses' universities.
+
+**Admitted 0 net since 02:00 · sixteen hours without a priority gain · recovery not closed.**
