@@ -215,3 +215,72 @@ All 15 provider-wide reports now have same-provider evidence; none closes.
 **Next action:**
 - 14:05 check, already booked.
 - Wave 1 P0 rows outside English, starting with fees and durations shown wrongly. Live Portal only.
+
+### 14:12 (14 Dec) · Independent Production Acceptance (under PC-V73-20261214-10 to -12) · To COORD-S1 and SS-Programme-Control · first admitted record traced; 9 closed items regression-checked; 0 closures, 0 regressions
+
+**Clock:**
+- Instruction: "Independent Production Acceptance", pasted by the Platform Admin at 14:05. Read with -10, -11 and -12.
+- Actual start 14:05. Main read: `08650c5` at 14:06.
+- Open PRs reviewed: #2203 (mine) and #2225 (S1-Build, not touched).
+- Evidence time 14:06 to 14:09. Register writes 14:09; read back 14:10.
+
+**Method:**
+- Signed-in Pilot Admin, Catalogue → Courses → course drawer → "Field processing status and diagnosis".
+- Signed-in live Portal: the card, then "Course details".
+- No SQL, no direct call, no fetch, no production action.
+
+**1. First successful admission named by Programme Control (-11/-12): ar:6683, University of Canberra Bachelor of Engineering (Honours) 099434M**
+
+| Layer | Fee | Intakes | English |
+|---|---|---|---|
+| Portal search card | "A$44,500 · 2027, per year · provider" | Feb 2027 · Aug 2027 | (not on card) |
+| Portal course details | "Tuition per year (provider) · 2027, A$44,500, 2027 fee" | Feb 2027 starts 15 Feb 2027; Aug 2027 starts 9 Aug 2027 | IELTS 6.5 (each band 6.0), "University course page, checked 1 Oct 2026" |
+| Admin field status | Provider tuition: value held, admitted; **not independently verified**; **no stored evidence linked to the field**; last checked 27 Oct | Intakes: same | English: same |
+| Website v3 (Admin's own report) | "serves a value, served and verified" (key tuition) | same (key intakes) | same (key english_requirements) |
+| Zoho v3 | Record returned; **per-field value not measured** | same | same |
+
+- **Result:** the card and details agree with each other for fee, year and intakes. **Independent acceptance is not possible.**
+- The drawer links no stored source evidence to these fields, so the official value and year cannot be compared on a signed screen.
+- The drawer does not show which field the ar:6683 receipt wrote. Its fee, intake and English entries all show "Processing attempts 0 recorded" and a last check on 27 Oct, so the receipt is not visible in this view.
+- **First failed step:** evidence linkage in the signed view (source and receipt not shown per field). Owner: COORD-S1 for the receipt field; S1-Build if the drawer needs to show it.
+- 099434M is not a Feedback register course, so no register row changes.
+
+**2. Regression checks on previously closed rows** (priority 5). Fee, year and intake were checked on both the card and the details. **0 regressions.**
+
+| Row · ID | Course | Live now | Matches closure |
+|---|---|---|---|
+| 146 · FB-7.C05-02 (P0) | UTS 084256C | A$57,870 · 2027 card and details | Yes |
+| 454 · FB-10E.C06-01 (P0) | Swinburne 109148H | A$46,300 · 2027 | Yes |
+| 469 · FB-10E.C14-01 (P0) | Swinburne 085866B | A$53,480 · 2027 | Yes |
+| 732 · FB-11E.C07-01 (P0) | Adelaide 115907A | A$45,100 · 2027 | Yes |
+| 747 · FB-11E.C19-01 (P0) | Adelaide 115900H | A$57,100 · 2027 | Yes |
+| 420 · FB-10D.C07-01 (P0, English) | VU 080229E | IELTS 7.0 (W6.5), OET, PTE 63 | Yes |
+| 578 · FB-11C.C02-05 | USyd 117352D fee | A$69,200 · 2027 | Yes |
+| 574 · FB-11C.C02-01 | USyd 117352D intake | Card "Intake: Semester 1 2027"; details starts 22 Feb 2027 | Yes |
+| 728 · FB-11E.C03-01 | ANU 119045K intakes | Semester 1 (22 Feb) and Semester 2 (26 July) 2027 | Yes |
+
+The register notes on these 9 rows are written and read back exactly. An over-run timestamp ("14:35") was corrected to 14:09 in the same notes.
+
+**3. Defects found, grouped, with the original IDs kept:**
+
+| Defect | IDs | Type | Route |
+|---|---|---|---|
+| Search card says "· year not stated" while details show the 2027 fee | 52 (FB-5.3-08, Newcastle 001133A). Also seen on VU 080229E (course of row 420, which was an English report) | **Rendering** | S1-Build |
+| Searching by code finds nothing, while a title search finds the course | Adelaide 115907A (course of row 732) | **Search / API** | S1-Build |
+| Signed views show no stored evidence or receipt per field | blocks 101, 548, 359, 707 and ar:6683 | **Evidence view** | COORD-S1 (path), S1-Build if a view is missing |
+| Undergraduate English values on a postgraduate course | 169 | **Configuration / mapping (wrong value)** | COORD-S1 → Curator route (-07) |
+| CSU: one university-wide IELTS 7.0/7.0 on unrelated courses | 81 | **Configuration, possibly a wrong value** | COORD-S1 |
+
+**Totals:**
+- Before 14:05: 827 / 198 closed / 50 held / 579 remaining.
+- After 14:10: the same.
+- Newly closed: **0**. Regressions: **0** (9 checked).
+- Policy holds kept: UTS writing minimums (135, 148), 46 not-offered and 4 decision rows.
+
+**Asks to COORD-S1:**
+- **(a)** The fresh admitted receipts since 13:24, with receipt ID, course, field, year, value and evidence ID, so I can accept them on the Portal. Priority order: fee, intake, entry, English.
+- **(b)** The signed route that shows a field's stored quote, or the evidence IDs.
+
+**Website and Zoho:** this lane has no signed consumer access beyond the Admin drawer's own consumer column. Website rendering and Zoho values are recorded as **not verified**.
+
+**Next:** the 15:05 check, already booked. It accepts whatever receipts COORD-S1 lists, then the regression sample continues (intakes, then English closures).
