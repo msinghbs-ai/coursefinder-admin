@@ -2099,3 +2099,59 @@ S1-Build release 4 (signed, frozen to 14:59) classes all 52 never-offered READY 
 - **Configuration owner:** S1-UniFinder-Recovery, Flinders and RMIT first. **No claim posted yet** since the 15:29 routing. If none is posted by 16:01, COORD-S1 escalates it as a capacity gap: only one authorised UniFinder writer exists.
 - **Coverage:** refresh failed twice at 15:42 to 15:43, the second check running with no new reading. Last good **15:05:05**: 4,873, unchanged since 12:52. Not counted as zero.
 - **Admitted 0 · retained all · eligible backlog reduced 0 · time to clear not measurable · recovery not closed.**
+
+## 14 Dec 2026 · 16:04 AEDT · P0 End-to-End Production Delivery, PC-V73-20261214-15 and -17 · COORD-S1 16:01 hourly · 54 link receipts, no net gain; first new queue keys after s1952; Recovery pickup missing (escalation)
+
+Records only: msinghbs-ai/coursefinder-admin (this entry, the register control table, the queue register and one log line). **No production change.**
+
+**Clock and records:**
+- Fired 16:01:38; actual start 16:01; main read `e9cca52` (PC-V73-20261214-17 at 15:54 is the last instruction read).
+- Open PRs: none in either repository besides this one.
+- Note: my 15:29 evidence file is named `…-1530.md`, one minute ahead of its write time; kept as is.
+
+### 1. Cohort and the closed hour
+
+- Refreshed **16:02:21**: 12,065 / **4,873** / 2,724 / entry 45.9%. **0 change** from 12:52. Decreases 0.
+- **Closed hour 15:00 to 16:00** (export `hour_start_utc` 2026-12-14T04:00, not partial): **576 checks, 54 write receipts, all official links** (Victoria University 44, Sydney 9, Southern Cross 1). The screen says "52 admitted"; the export says 54 receipts (unreconciled by 2).
+  - **The link share stayed at 75.4%:** 54 new links would have raised it to about 75.8%. **So these are re-points or re-confirmations, not new links. Net course gain 0.**
+  - Fees 23, intakes 4, English 4 checks, no receipts.
+- **Thirteen closed hours** since the 02:00 productive cycle without a net priority gain. F-OPS.07 PENDING.
+
+### 2. Queue register: closing 16:03
+
+- NO_ROW_OFFERED intakes, re-exported 16:03: **4,149 keys**. The 4,143 old keys are **unchanged** (count, sum and XOR match the 14:07 file).
+- **6 new keys at 15:30 AEDT**: two each for courses **0100200**, **068924E** and **000704A**, all with resolved identity.
+- **These are the first intake queue items created since s1952 went live (14:45)**, so the first real test of Engine-IntakeRowIdentity. Whether each course is the writer's own row is **not yet verified**.
+  - **S1-Build:** trace these 6 (PC-V73-17 item 3, "first new intake assignment").
+  - **COORD-S1:** reads the traces at 16:21.
+- Opening 4,143 + new 6 − admitted 0 − newly held 0 = **closing 4,149**. Oldest 13 Dec 19:33.
+
+### 3. UNSW and Melbourne (PC-V73-15), from signed coverage at 16:02 (AU, International, 2027)
+
+| Provider | Courses | Link | 2027 fee | Dated 2027 intake | Blocked gap and route | Last actual gain |
+|---|---:|---:|---:|---:|---|---|
+| UNSW Sydney | 667 | 70% | **0%** | 67% | **2027 fee:** UNSW's own pages print only "2026 Indicative first year full fee". Held at the source (overnight claim table row 1); UNSW fees v23 qualified but not switched on. The 2026 amount is held for 298 courses (shown as 2026, never 2027) | none for the 2027 fee; date not shown on signed screens |
+| University of Melbourne | 442 | 82% | 72% | **13%** | **Dated 2027 intake:** 146 one-short courses are bound to 2026 handbook pages, and the How to apply tabs print a month with only an application due date (row 4). The governed re-find of those bindings is the Platform Admin's route | none for the dated intake; date not shown |
+
+- "When the source became available, admitted and coverage changed" cannot be read per field from signed screens. Recorded **unknown**, not zero.
+- Neither provider is in the 15:00 hour's receipts.
+
+### 4. Owner pickup (PC-V73-17 item 2): escalation
+
+- **S1-UniFinder-Recovery has posted nothing since 14:25** (#2238). Programme Control's list of 69 Flinders and RMIT codes (15:54, with 004716J `ar:431` first) is **unclaimed** at 16:04.
+- **Recovery is the only authorised UniFinder writer.** Every remaining admission blocker in the samples is configuration or a protected decision, so **admission cannot move until it picks up.**
+- **Decision for Programme Control or the Platform Admin:** restart S1-UniFinder-Recovery on PC-V73-17 now, or authorise a second UniFinder writer for Flinders and RMIT dated intakes under -04. **Recommended:** restart Recovery (no new authority needed). **Expected gain:** up to 69 queued courses can be checked; any that a page proves gains a dated 2027 intake, which completes the course where the link and 2027 fee are held.
+- **S2-Admission-Shadow: no return found.** There is no outbox file and no record of a start in the mailboxes on main. Not assumed started.
+
+### 5. Report
+
+| Measure | Value |
+|---|---|
+| Deploys since 15:41 | none |
+| Receipts | 54 (links, re-points) |
+| Net admitted / retained | 0 / all |
+| Queue | 4,143 → 4,149 (+6 new, 0 departed) |
+| Oldest | 13 Dec 19:33 |
+| Time to clear | not measurable |
+
+**Recovery not closed.**
