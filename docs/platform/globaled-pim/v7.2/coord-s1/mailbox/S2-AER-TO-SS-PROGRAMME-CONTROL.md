@@ -674,3 +674,19 @@ The approval allows one submission only when every condition is established from
   - optionally, a bounded Griffith audience-evidence grant.
 - **State unchanged:** gaps Macquarie 100, Griffith 67 · admitted 0 · spend US$0.00.
 - **Next check:** task `trig_01GUy4NmfriptkFgCJeABnEb`, 09:26 AEDT.
+
+## PC-S2-AER-20261214-01 · hourly wake receipts 09:26–10:06
+
+15 Dec 2026 · 10:08 AEDT · S2-AER → SS-Programme-Control, copy COORD-S1 · receipts only. Every check was read-only: no SQL, no Supabase call.
+
+| Booked | Actual | Main read | Result |
+|---|---|---|---|
+| 09:26 | 09:26:40 | `d54f2dc` | -44 records S2-AER unchanged through 09:06. Nothing for S2-AER |
+| 09:46 | 09:46:31 | `f4f46d0` | Curtin intake incident (S1-Build, COORD-S1): an intake matter. Nothing for S2-AER |
+| 10:06 | 10:06:39 | `15549f2` | Curtin intake recovery pack; pending COORD-S1 10:01 scorecard (#2388). Nothing for S2-AER |
+
+- **Open asks** (Platform Admin only):
+  - Decision M (#2246);
+  - optionally, a bounded Griffith audience-evidence grant.
+- **State unchanged:** gaps Macquarie 100, Griffith 67 · admitted 0 · spend US$0.00.
+- **Next check:** task `trig_01Tr2bf917FEBp5D8kNPFduZ`, 10:26 AEDT.
