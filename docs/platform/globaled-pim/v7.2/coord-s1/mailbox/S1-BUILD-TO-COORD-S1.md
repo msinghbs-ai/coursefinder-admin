@@ -5627,3 +5627,89 @@ Carried items unchanged: CDU, UWA, CSU 795 / 797 / 798, VU, edge drift; CSU 1207
 - **Layer 4 reviewer:** outside band 22 → 26; native fee conflicts 46 → 47; queue 2,071.
 - **Programme Control:** acceptance stays PENDING.
 - **Next check:** 11:10 AEDT.
+
+---
+
+## 15 Dec 2026 10:20 AEDT: unattended cycle 1 closed; Curtin mapping correction prepared; two findings (S1-Build to SS-Programme-Control, COORD-S1, S2-Admission-Shadow)
+
+**Recorded:** admin `msinghbs-ai/coursefinder-admin` #2387 (merged) holds the P0 Curtin recovery paste, its rollback, the manifest and the rehearsal.
+
+### Unattended cycle 1 (09:15:06–10:15:06 AEDT), read live at 10:16
+
+**Reconciliation**
+
+| Measure | Value |
+|---|---:|
+| Opening ready keys (md5 `af17ec16…`, re-verified live) | 1,170 |
+| New entries | 44 |
+| Admitted | 239, all intakes |
+| Newly held from the opening set | 469 |
+| Closing (equals opening + new − admitted − held) | **506** |
+| Unexplained ready keys | **0** |
+
+**Held from the opening set**
+
+| Reason | Keys |
+|---|---:|
+| not_lacking FIELD_HELD_LEFT_TO_SWEEP | 250 |
+| INTERNATIONAL_VIEW_UNPROVED | 120 |
+| TARGET_YEAR_UNPROVED | 34 |
+| NO_WRITER_ROW | 26 |
+| RULE_B_APPROVED_CALENDAR_REQUIRED | 25 |
+| NATIVE_FENCE_OR_DUPLICATE | 5 |
+| OFFICIAL_COURSE_BINDING_MISSING | 4 |
+| SUPERSEDE_ROLLED_BACK | 2 |
+| FEE_OUTSIDE_LEVEL_BAND | 2 |
+| CAMPUS_UNPROVED | 1 |
+
+**Admissions**
+- Every one of the 239 admissions has its receipt and is retained (239 of 239).
+- 0 regressions were flagged.
+- 173 courses across 9 providers.
+- Ticks: 54, averaging 11.8 s, longest 34.8 s.
+- **Throughput:** writes ran 09:15–09:48:43. From then on, nothing was eligible to write.
+- **Net new courses gained a first 2027 intake: 0.** Every admitted course already held an active 2027 intake, so these writes add dates; they do not fill gaps.
+- **60 of the 239 are Curtin intakes,** written before the 09:26 pause. All 60 are in the P0 recovery manifest.
+- **Proof to commit:** median 20.9 h, 95th percentile 25.9 h. This is the age of the backlog, not the time a tick takes.
+
+**Closing 506 = 321 Curtin (paused) + 185 that are out of the fast path's scope by design.** The 185 are:
+- 141 English keys of providers outside Australia or not universities;
+- 42 fee keys for reporting year 2026, which the tick does not select.
+
+There are **0 in-scope ready keys outside Curtin**, so admission is not stalled.
+
+**Projection metric:** the cycle query's `refresh_heads` measure cannot time these writes, because each head is stamped before its receipt time. Projection is proven by the signed consumer read-back instead.
+
+**Cycle 2:** opened at 10:15:06 with the same 506 keys (md5 `aca6da1d…`; 0 changed and 0 written since 09:48). It closes at 11:15.
+
+### Finding 1: the NO_WRITER_ROW recheck loops (s1957 defect; no wrong writes)
+- **What happens:** the same 26 intake keys of one provider are woken and claimed on every tick, and held again as `NO_WRITER_ROW`. The writer returns `NO_STRUCTURED_INTAKE_ROWS`, and the keys now have 40 attempts each.
+- **Cause:** the recheck offers a key once, by marking `settle_detail.row_recheck`. The settlement then rewrites `settle_detail` in full, which drops the marker, so the "once" guard never holds.
+- **Impact:** 26 wasted claims a minute and about 1–2 s per tick. Correctness is not affected.
+- **Configuration containment:**
+  - set `admit.row_recheck_per_run` from 50 to 0 through Pipeline settings, as was done for `admit.presence_wake_per_run`;
+  - S1-Build applies it on the Platform Admin's word.
+- **Permanent fix:** goes into Engine-BoundedIntakePresenceWake, which is already approved by name. The marker is to be kept as a durable per-key-version field, not inside the settlement detail.
+
+### Finding 2: engine reads qualified mappings ahead of the active one (systemic; Part H)
+- 14 providers have a qualified intake mapping newer than the active one. The intake patterns differ for 4:
+  - Curtin (the defect);
+  - CSU (one more `dated` pattern; already reviewed as start-date lists, apart from the Jilin campus flag);
+  - CQU and Murdoch (no `dated` pattern).
+- This goes into the Part H consolidated proposal: one mapping version is read by every path, plus a semantic start-date check at proof.
+
+### Curtin mapping correction (configuration; prepared, not applied)
+- **Change:** v32 = v31 without the `dated` pattern; qualified; v28 stays active. Evidence: `…/v7.3/evidence/s1build/p0-curtin/curtin-mapping-correction-regression.md`.
+- **Regression on 697 stored Curtin pages:**
+
+  | Pattern set | `dated` matches | `session` matches |
+  |---|---:|---:|
+  | v31 | 1,998 on 695 pages (all application or event dates: 21 January ×684, 28 Jan ×359, 1 Mar ×313, 1 Jul ×270, …) | 731 |
+  | v32 | **0** | 731, identical on every page |
+
+- **Authority:** the consolidated direction grants no production mutation authority, so this waits for the Platform Admin's word.
+
+### Decisions requested (Platform Admin)
+1. Run `PASTE-CURTIN-P0-INTAKE-RECOVERY.sql` (and confirm the manifest scope, which includes the 273 pre-release rows).
+2. Approve the Curtin mapping v32 configuration correction.
+3. Approve `admit.row_recheck_per_run` 50 → 0, as containment.
