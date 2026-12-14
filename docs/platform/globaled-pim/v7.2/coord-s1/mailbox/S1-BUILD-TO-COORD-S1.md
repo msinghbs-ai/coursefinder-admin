@@ -5082,3 +5082,55 @@ The read-back workflow (Pilot #2259 and #2260; signed run 49371444574) differs f
 - **Four Layer 4 fee reviews:** prepared in `docs/paste/PASTE-S1956-FEE-REVIEW-FIRST-CASES.sql` (QUT 096577J and 096565B, SAE 105478M and 080193A). They run after release, by the Platform Admin.
 
 No Pilot merge, deployment, replay, schedule change or settings change was made. The only production change is the approved 106359K binding.
+
+---
+
+## 15 Dec 2026 08:12 AEDT — S1-Build to SS-Programme-Control (copy COORD-S1, S2-Admission-Shadow): item 6, `NO_WRITER_ROW` reconciled and dated intakes admitted
+
+Follows the 07:56 entry. Read live at 08:05.
+
+### 1. `NO_WRITER_ROW`: now 82 keys, all named, all cleared by #2258 in rehearsal
+
+- **List:** `docs/platform/globaled-pim/v7.3/evidence/s1build/s1957/no-writer-row-82-keys.csv` (md5 `5f40a887…`). It names every key with its university, CRICOS code (where the course is resolved), job, page, row and the time it was held.
+- **The count is still rising:** 59 at the Platform Admin's 07:42, 82 at 08:05. All 82 are first held between 14 Dec 20:47 and 15 Dec 07:33.
+
+| University | Keys |
+|---|---:|
+| Curtin | 29 |
+| James Cook | 25 |
+| Canberra | 7 |
+| RMIT | 6 |
+| Queensland | 4 |
+| ANU | 4 |
+| Murdoch | 3 |
+| Western Sydney | 2 |
+| Adelaide | 1 |
+| Griffith | 1 |
+
+- **Same pattern for all 82:**
+  - field intakes, year 2027, state `held`, source `proved_row`;
+  - offered once (of 3 allowed), then settled `no_decision`;
+  - the live writer ran and stopped with `NO_STRUCTURED_INTAKE_ROWS` (0 batches, match none, current row absent).
+- **Cause:** the live settlement measures the database's stored proofs, but these rows were proved from the job's candidates. The writer therefore finds no row of its own, and the key is held after one offer.
+- **Course resolution:**
+  - 28 keys on 11 pages have a resolved course: 115799M, 070091A, 121156G, 017881M, 085380B, 092515M, 079592G, 119064G, 107883D, 104848J and 094389G;
+  - 54 keys on 17 pages have no course resolved yet. They are resolved when the key is offered again.
+  - None of these courses holds a 2027 intake today.
+- **#2258 effect, rehearsed on live and rolled back** (run 49392003310, s1957 alone): 0 drift, build key `719137ef`, and **82 of 82 keys have a writer row** from the writer's own proof source (`security.admit_intake_writer_rows_v1`). An earlier run (49391573391) gave the same migration result, but its first probe timed out.
+- **After release:** s1957 rechecks each `NO_WRITER_ROW` key once (setting `admit.row_recheck_per_run` 50 a run). With 82 keys that is two runs. S1-Build will report each key's outcome and receipt from live.
+
+### 2. Dated intakes actually admitted: none since 14 Dec 12:52
+
+Read live for 14 Dec 12:52 AEDT onwards. Every source agrees:
+
+| Source | Since 14 Dec 12:52 |
+|---|---:|
+| Fast-path 2027 intake keys `written` | 0 (it has never written a 2027 intake; fees have 9 `written`) |
+| Intake write events (`admin_control_events`, any writer) | 0 |
+| Bulk admission receipts (any field) | 0 |
+| D74 intake batch receipts | 2 batches, 14 Dec 16:47 and 19:51; both `superseded`, `all_pass` false, no write |
+| Active 2027 dated intakes whose evidence was captured on 14 or 15 Dec | 0 |
+
+So **no additional dated intakes were admitted** in this window. Any earlier count that implied otherwise came from candidates or projections, not receipts. Active 2027 dated intakes held now: 12,237 rows on 6,762 courses.
+
+Nothing was run or changed for this entry, apart from the rolled-back rehearsal.
