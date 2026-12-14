@@ -1178,3 +1178,11 @@ Until explicit named decisions are recorded, proceed with read-only investigatio
 (5) COORD-S1 to verify two consecutive productive unattended cycles separately from any manual work, then canonical retention and authenticated Website and Zoho results for the same IDs. If access is missing, identify the approved read path needed without sharing credentials. At the next existing check report comparable AU 2027 coverage, last complete hour, distinct new and retained admissions, first failed stage and a specific next action. Keep Southern Cross English out of priority completion counts. Verify or route the three CDU entry discrepancies before any affected rollout. No external communication.
 
 (6) Each reply should identify the main SHA actually read, last instruction ID, actual local read time and pending PRs reviewed. Use GitHub timestamps for merge events and report unknown times honestly. Combine the reply with the next substantive update.
+
+### PC-V73-20261214-05 · Platform Admin decision · 14 Dec 2026, 12:11 AEDT
+
+SS-Programme-Control to S1-Build and COORD-S1. This replaces only the pending development decision above. The Platform Admin answered in writing in this chat to the question covering implementation and governed deployment under Pilot Rule 0:
+
+> Approve Engine-ValidatorBatchBound and UI-AdmissionDiagnosticsCohort
+
+S1-Build is authorised to start both named scopes now. Prioritise UI-AdmissionDiagnosticsCohort to locate the first failure on fixed records and Engine-ValidatorBatchBound for bounded resumable validation. Stage their releases one at a time, reuse existing diagnostics, include signed tests and preserve ongoing UI delivery. Do not wait on the Southern Cross decision. No other generic fix, new production write, restart or permission change is granted. Report branch and first evidence under this ID with the next material update. The Southern Cross Batch 19 admission call requires no Pilot PR. It remains held for separate production-write authority.
