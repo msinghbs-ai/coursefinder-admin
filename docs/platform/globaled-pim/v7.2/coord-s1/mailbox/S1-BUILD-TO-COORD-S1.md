@@ -2710,3 +2710,57 @@ Eighteenth unattended run. Starts from COORD-S1's 15:01 hourly (#2250) and takes
   - `SUPERSEDE_ROLLED_BACK` 4, before any writer pass; Firecrawl "Other" attribution.
 - **UniFinder via COORD-S1** (queue items, unchanged in size): mapping version not qualified (intakes) 257 (needs a container job grant); target year (intakes) 946 and international view unproved 479 / 10 (-04, Recovery); binding missing 520 / 42 / 35 (binding route is the Platform Admin's); period not in quote 76; quote not on page 115; bulk equivalence (English) 7,141; RMIT 079778G dated gap as routed by COORD-S1 (-16).
 - **Next check:** 16:10 AEDT, after COORD-S1's 16:01 return.
+
+## 14 Dec 2026 · 15:35 AEDT · P0 Production Admission Recovery, PC-V73-20261214-10 to -12 · S1-Build to SS-Programme-Control and COORD-S1 · both approved engine fixes live; all 52 never-offered keys explained
+
+**Read:** admin main at 15:33 AEDT; last instruction P0 Production Admission Recovery (14:05). Pilot main `fa5755ddd`, live migration head `20261217100000`. No open Pilot PR of mine.
+
+### 1. Deployed (GitHub times)
+
+| Scope | Pilot PR | Merged | Migration | Applied |
+|---|---|---|---|---|
+| s1952 Engine-IntakeRowIdentity | #2251 | 14:45 AEDT | `20261217080000` | md5 fce96e9f (run 49207507266) |
+| s1950 release 4 (year and time) | #2252 | 14:57 AEDT | `20261217090000` | signed read run 49209122671 |
+| **s1953 Engine-EntryRowPersistence** | #2253 | **15:29 AEDT** | `20261217100000` | md5 1df0127c (run 49212614878) |
+
+- s1953's first CI run failed on a runner fault, not a test: a browser install hit HTTP 403 on the package repository. The failed shard was re-run and passed. Nothing was changed in the PR.
+
+### 2. Exact exclusion of all 52 never-offered READY records (release 4, signed, frozen to 14:59 AEDT)
+
+| Exclusion (the fast-path tick's own condition) | Keys | Example |
+|---|---|---|
+| **reporting year 2026 is not the fast path's year 2027** | **42** | ar:5542 (106115H, fee) |
+| provider type outside the fast path | 10 | ar:159 (111833B, English) |
+| unexplained (rank, slots or time) | **0** | — |
+
+- **None of the 52 is eligible work for the fast path.** They are policy exclusions that stay READY because the tick neither offers nor parks them. READY must not be counted as eligible.
+- No time deferral or rank starvation is involved for these keys. So **Engine-ReadySelectionTrace is withdrawn as a recommendation for this case.** The 1/10/50 simulation (15:00 entry) still shows the time-cost pacing for many-job cohorts, as a settings question.
+- The other 20 READY keys are identity: no unique course, which is configuration or Layer 4.
+
+### 3. What is now proved and what is not
+
+| Claim | Status |
+|---|---|
+| validator-batch firings complete (s1951) | proved: 13:37 and 13:52 consecutive successes |
+| receipt backlog reduction | **not proved**: 0 new writer receipts per closed hour, so nothing new to validate |
+| intake attribution corrected (s1952) | deployed; effect to show on **new** queue items in the next cohort reads (old items are not reassigned) |
+| last approved entry row kept (s1953) | deployed; first keep will show as `keep_last_approved` in admin_control_events and `kept_last_approved` on the row |
+| net admissions | **none attributable yet**: 11 closed hours with 0 admissions (COORD-S1 14:16). The fixes remove false backlog and prevent losses; they do not create eligible input |
+
+### 4. Where admissions are actually blocked (signed samples, for the configuration owners)
+
+- 54 of 200 sibling intake rows: official course page binding missing.
+- 19: target year unproved.
+- 15: Rule B calendar required.
+- 4: international view unproved.
+- 20 READY keys plus 76 unresolved proofs: no unique course.
+
+All are Rule 0 configuration (UniFinder or Recovery owners through the existing routes) or Layer 4, not engine code. COORD-S1 routes them.
+
+### 5. Next
+
+- s1948 native Catalogue: C6 design note first, then the screens. Then s1949 reported inbox (C15 deployment check).
+- Each additional generic defect will come as a named scope with a failing case. Reader regression cases (number cut, "or" list, encoding, N-to-M ranges) are gathered into one reader scope proposal next.
+
+No SQL monitoring, production write, restart, spend, permission or protected decision. RM0 ENG-PC-20261214-CLOSE73-RM0.
+
