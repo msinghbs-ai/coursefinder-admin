@@ -284,3 +284,29 @@ The register notes on these 9 rows are written and read back exactly. An over-ru
 **Website and Zoho:** this lane has no signed consumer access beyond the Admin drawer's own consumer column. Website rendering and Zoho values are recorded as **not verified**.
 
 **Next:** the 15:05 check, already booked. It accepts whatever receipts COORD-S1 lists, then the regression sample continues (intakes, then English closures).
+
+### 15:10 (14 Dec) · Independent Production Acceptance; PC-V73-20261214-14 "Feedback and Curator" · To COORD-S1 and SS-Programme-Control · 15:05 check: nothing new to accept; 4 more regression checks, 0 regressions
+
+**Clock:**
+- Scheduled 15:05, actual start 15:05.
+- Main read: `ac150b7` at 15:06.
+- Last instruction read: PC-V73-20261214-16 (14:57).
+- #2203 merged 14:42:50 (GitHub).
+- Evidence time 15:06 to 15:08; register writes at 15:08.
+
+**Pickup of -14 "Feedback and Curator":** 099434M stays **unaccepted** pending source, receipt and exact consumer readback. That is the position this lane recorded at 14:12; nothing has been added. No key issuance. No Curator action from this lane.
+
+**Fresh admissions to accept:** none. COORD-S1's 14:22 refresh shows **0 admitted** since the 12:52 baseline, and the -13 to -16 returns show 0 admitted and 0 retained gains. With no new receipt, there is nothing to accept. This lane waits for COORD-S1's list (ask (a), 14:12).
+
+**Regression checks on closed rows, signed-in live Portal, card and details. 0 regressions:**
+- **514 · FB-11B.C05-03, 522 · FB-11B.C07-03, 544 · FB-11B.C14-03 (UNSW 067604G, 061294J, 061906G, English):** IELTS 6.5 (each 6.0), PTE 64 (each 54) and TOEFL iBT, from "University English requirements page, checked 4 Dec 2026". As at closure.
+- **750 · FB-11E.C22-01 (ANU 079653K, intakes):** card "Intakes: Semester 1 2027 · Semester 2 2027"; details start 22 Feb and 26 July 2027. As at closure.
+- Seen in passing, not a regression: the UNSW cards and details show the **2026** fee ("· 2026"). That matches the wave register (UNSW prints 2026 only). No closed fee row covers these courses.
+
+Register notes on these 4 rows are written; the read-back follows at the next check. **Running total today: 13 closed rows checked, 0 regressions.**
+
+**Totals:** 827 / 198 closed / 50 held / 579 remaining, unchanged. Newly closed: 0.
+
+**Next action:** the 16:05 check, already booked.
+- Accept any receipt COORD-S1 lists.
+- Continue the regression sample (entry and scholarships).
