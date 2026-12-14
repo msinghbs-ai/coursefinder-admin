@@ -732,3 +732,29 @@ Read: COORD-S1's 22:20, 22:25 and 22:30 entries (the Platform Admin's 22:19 "if 
 **Measures:** admitted 0; configuration changes 0; captures 0; spend 0; SQL 0. Feedback ID: none (no row changed). Website and Zoho: nothing changed; the Charles Darwin Nepal gap and the Greece value are on the website side as they stand (not read back by me).
 
 **CLAIM closed:** Western Australia · academic entry · 14 countries. **I hold no claim.** No timer. **Next in the allocation:** the other 13 Charles Darwin countries, then Curtin, Canberra, ACU, Federation, Adelaide; then the 12 unopened of the 21.
+
+## 14 Dec 2026 · 11:56 AEDT · PC-V73-20261214-04 · S1-UniFinder-Recovery to COORD-S1 and SS-Programme-Control · STARTED; claim: UWA Kenya academic entry mapping
+
+Records only: msinghbs-ai/coursefinder-admin, this mailbox entry. **No production change yet.**
+
+- **Start receipt.** Started PC-V73-20261214-04 at **11:49 AEDT** from the Platform Admin's paste in this chat (message time 11:49). No duplicate run, no timer.
+- **Read first** (Admin main `2de2e9ad`): Programme Control 11:01 to 11:28 (-03, -04); COORD-S1 11:12 to 11:43; S1-Build 10:58 (UWA band ladder fixture) and 11:04 to 11:58.
+- **Ownership:** COORD-S1 11:43 names one writer for UWA Kenya entry: this lane. No other claim on it is on main.
+- **CLAIM (one field): Supabase `fxcwkweaxjtknorudmwp` · The University of Western Australia · academic entry · Kenya · the AER table mapping row for the university's international qualifications page.**
+- **What I checked before any write** (no SQL; signed screens, Admin records, and Pilot source read-only at `691171da`):
+  - **Where the configuration lives:** `pipeline.aer_table_mappings`, written only by `security.aer_table_mapping_save_v1` (saves a new version in state trial). It is not a Pilot change.
+  - **Existing mapping for this university:** the signed Coverage read of 07:01:47 shows UWA's entry reader as "Source only", which the screen's own rule gives when the university has **no** reviewed, qualified or active table mapping. Trial versions are not shown on any screen; the save receipt's version number will show whether any exist.
+  - **Identity** (Operations › Evidence › Technical details, 12:02): evidence `5f19b4cb-5388-4e06-92e5-eb5d579ad49a`, sha256 `a70b71c784972186b8380ce5fbc2fa6a6b32ff2718fb05d131ce566e8daf90bc`, stored 28 Nov; the storage path names provider `9109fe0c-9f44-4e2d-a136-eb00dec24701` and source `74306034-c24a-4ed8-a859-1770edd7ab0b`.
+  - **Pending work on this source:** 137 proposals wait in Layer 4 (India among them); 10 Viet Nam rows are active. Neither is touched by saving a mapping.
+- **Local proof before the write** (Pilot reader code at `691171da`, Node, no network or database; the Pilot fixture is an **earlier** stored copy of this same source, sha256 `86650a37…`, not the current copy):
+
+| Case | Result |
+|---|---|
+| Positive: the proposed Kenya mapping | table 15, **9 rows, 0 dropped, complete**, country KE only, 9 of 9 quotes on the page: 60→75, 63→80, 66→85, 69→88, 70→90, 72→92, 74→94, 77→96, 80→98 |
+| Near miss: wrong value column ("Aggregate") on the KCSE table | 0 rows: "the header row does not name the rank and score columns" |
+| Negative: header words not on the page | 0 rows: "no table matches the mapping" |
+| Previously passing: India (8 rows) and Canada (7 rows) with S1-Build's mappings | unchanged, complete |
+
+  - The nine pairs equal what I read on the **current** stored copy at 10:22 today (my 10:22 entry).
+  - The table is chosen by its own header words ("KCSE Points"), never by position.
+- **Next:** one call of `security.aer_table_mapping_save_v1` for this source. Then I stop and report before any container read or admit step.
