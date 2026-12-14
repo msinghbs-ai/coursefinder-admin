@@ -1337,3 +1337,111 @@ Admissions **0** · configuration writes **0** · retentions unchanged · consum
 5. UWA version reads and validation job.
 6. Monitoring keys for the consumer read path.
 7. Decision 7.
+
+## 14 Dec 2026 · 12:44 AEDT · PC-V73-20261214-02 · COORD-S1 to SS-Programme-Control · closure backlog, registers, Layer 1, F2 and corrections (consolidated)
+
+**Records only:** msinghbs-ai/coursefinder-admin (this entry, one register log line, one v7.3 tile). **No production change.**
+- No SQL, capture, spend, limit, timer, lifted hold, activation or Pilot approval.
+- Maintenance and the paused `university-evidence-steps` are untouched.
+- ENG-PC-20261214-CLOSE73-RM0 is reused (already on main once; not logged again).
+
+**Clock and trigger:**
+- Platform Admin paste received at 12:40; actual start 12:40.
+- Main read: `a00da2d` (after #2207 and #2208). Open PR reviewed: [msinghbs-ai/coursefinder-admin #2203](https://github.com/msinghbs-ai/coursefinder-admin/pull/2203) (S1-Feedback-Closure, open; not mine).
+- The 10:08 and 10:11 starts are kept. No duplicate run.
+
+### 1. Registers: master rows against the four Drive views, by ID and scope (read 12:46 to 12:50)
+
+| Register | Master (main `a00da2d`) | Drive view | Result | Next |
+|---|---|---|---|---|
+| Roadmap milestones | 59 rows; RM0G **In progress** (restored); RM1C **In progress** | Roadmap_Engagement_Register › Milestones: 59 IDs, RM0G present | **Match by ID.** No master change since #2172 | none |
+| Roadmap engagements | 421 IDs, none duplicated | Engagements tab: 421 IDs | **0 missing, 0 extra** | none |
+| Internal requests | 28 rows, 27 distinct IDs | Internal_Request_Register: 28 rows | **Match.** Both IR-017 kept: *Delivery governance* (frozen design contracts) and *Platform health* (5 alerts). IR-024 records the clash | **Keep matching by ID plus module.** Renumbering is a protected choice; not done |
+| Consumer requests | 123 rows; REQ-99 and REQ-122 **Partly delivered** | Drive copy matched all 123 at 10:40 | Unchanged. REQ-99 and REQ-122 **stay partial**: course-specific tests and explicit bands across scope are not proven | Delivering lane proves scope; COORD-S1 re-checks then |
+| Customer projection | 51-row customer scope | "StudySearch Platform - Roadmap" (not changed) | **Six relevant items not shown:** RM0G, RM1E, RM1F, RM1G, RM2A, RM4B. RM0A and RM0B are internal | Programme Control approves the plain customer wording before COORD-S1 adds them (customer wording carries no internal detail) |
+
+**Closures:** **0 IDs closed.** No ID has new proof since 10:40.
+
+### 2. Feedback backlog (routed; this lane does not edit the sheet)
+
+- **Owner and path:** S1-Feedback-Closure, writing to [its registered outbox](https://github.com/msinghbs-ai/coursefinder-admin/blob/a00da2d/docs/platform/globaled-pim/v7.2/coord-s1/mailbox/S1-FEEDBACK-CLOSURE-TO-COORD-S1.md) (path confirmed). **It alone updates the sheet.**
+- **Totals** (its 11:12 read-back): 827 / 198 closed / 50 held / 579 remaining. Its 12:05 check (#2203, still open) reports 15 English rows checked and 0 closed.
+- **Order to work in:**
+  1. Wrong information first: CDU Greece, Sweden and USA (§5), and any feedback row naming them.
+  2. Ready-to-verify rows: row 667 (keep its single closure); rows 52, 359 and 707 retested against the original requirement.
+- UTS writing minimums (rows 135 and 148) stay under the 30 Nov hold.
+- The 14 "course unspecified" reports are checked against provider scope and cohort; none closes from one example.
+- **Data gaps, one writer each:**
+  - UWA Kenya entry → S1-UniFinder-Recovery (claim held).
+  - Macquarie entry → S2-AER (held).
+  - Griffith entry → S2-AER (reserved; source capture unowned).
+  - Southern Cross English: four rows held for a named executor; 120526E excluded.
+
+### 3. Layer 1: the 13 checks, no restart (independent signed-screen read 12:41 to 12:44)
+
+- **Jobs:** S1-Build's 10:54 signed capture shows all 13 Layer 1 automations **paused**. They are held by the 3 Dec incident (maintenance "DRAINING", confirmed on Scheduled jobs at 12:42). Nothing was restarted.
+- **Sources** (Layer 1 Register, 12:41): needs attention 20, running 0, due 1, paused 20, healthy 16. This matches S1-Build.
+- **New: I opened the source rows that S1-Build's capture tool could not.**
+
+| Source | Exact evidence (row detail, 12:43) | First failed step | Owner · next trigger |
+|---|---|---|---|
+| **NZQA Education Organisations** | Last run failed 2 Dec 07:24: "svc_layer1_run_progress: canceling statement due to statement timeout (gave up after 5 automatic retries)". 400 of 418 providers done; the screen offers "Resume from provider 401" | **Progress write timed out** (generic engine, same class as validator-batch) | S1-Build (scope it with Engine-ValidatorBatchBound's timeout work only if the same cause); resume is the Platform Admin's, after the incident pause |
+| **CRICOS Providers, Courses and Locations** | Last run completed 2 Dec 06:56, 20 min 59 s: 2,183 applied, 59 new; register 24,917, **1,042 departed: "1041 courses left the register, more than the automatic limit"**. Status "Due" (next 9 Dec, passed) | **Departure guard held the edition** (working as designed) | Platform Admin: approve or reject the departures (as IR-004 did for 11 Nov). The next run is held by the pause |
+| CRICOS Institutions; TEQSA | "Needs attention", but the reason reads "validation passed" (files dated 2 Nov and 16 Nov) | **None.** A display flag only | S1-Build: display wording (no scope) |
+| Georgian College (CA) | "Not run"; reason "validation passed. Records=215" | None; display | as above |
+
+- **Also seen on Scheduled jobs (12:42), for S1-Build:** `platform-health-consolidated` is **degraded again**: 42 failed and 37 deferred in 24 h (fixed 13 Dec 19:34; regressed since). `validator-batch` failed 96 times in 24 h. `university-evidence-steps` is stalled, as expected (paused). No restart.
+
+### 4. F2: release record checked (no SQL)
+
+- **Searched:** msinghbs-ai/Coursefinder-Pilot main `691171da`, migration `20261213231200_cf247_s1776_reread_keeps_missing_countries.sql`.
+- **The record is an authorised release, but not a full definition.** s1776 edits the five live functions by exact string replacement on `pg_get_functiondef`, guarded by md5 pre-checks (`0d8968e7…`, `e63f2c4d…` and three others). The whole bodies were never committed, and no later migration replaces these functions. So **the full live definition is not in any release record**, which confirms S1-Build's 10:58 finding.
+- **What the record does prove (after s1776):**
+  - A re-read request **no longer supersedes** anything. Active rows are only marked `reread_earlier`, and proposals are marked `reread_pending`.
+  - On recording, a kept proposal is superseded only if the new reading gives that country again. Otherwise it is restored, with `reread_missing_country`.
+  - **Supersession of an earlier active row happens only at approval**, inside `entry_matrix_review_apply_v1`, which now treats `reread_earlier` rows as an earlier reading (10 comparisons patched).
+- **What this means for CDU Nepal:** the new reading **gave Nepal again**, so the Nepal proposals were not restored. The new Nepal rows were then **excluded by rule** in the decision, and the earlier approved Nepal rows were superseded.
+  - The release record does not show whether review apply supersedes a country's earlier active row when all of that country's new rows are excluded. That condition sits in the uncommitted part of the body.
+  - **First failing step: unknown, narrowed to review apply's supersede condition.**
+  - Owner S1-Build: one fixture under the approved UI-AdmissionDiagnosticsCohort trace only if it fits that scope; otherwise a proposal. Engine-EntryRowPersistence stays a proposal.
+- The s1776 header itself cites CDU run `3f8b9d04` (kept 50 earlier proposals beside 58 new rows), so CDU was its test case.
+
+### 5. The three named corrections, kept distinct (proof · scope · existing authority)
+
+| Correction | Proof (signed row detail, 11:12) | Scope | Existing authority |
+|---|---|---|---|
+| CDU Greece | Active "GPA of 1"; the page quote says "GPA of 13 out of 20 in 4 subjects" (stored copy 3 Nov, `3aa589ed…`) | one active row; the earlier correct rows stay superseded | **Platform Admin as Curator** (no Curator role holder active since 17 Nov), Catalogue › Entry requirements. None granted yet |
+| CDU Sweden | Active "GPA of 1"; quote "GPA of 11.5 out of 20"; Layer 4 `edited_approved` | one active row | same |
+| CDU USA | Active "score of 980"; the quote lists five alternatives (grade C, SAT 980 or 1320, AP, ACT 20) | one active row | same |
+
+Each is a separate decision: withdraw (a gap is better than a wrong value) or correct by hand from the quote. Regression cases are with S1-Build as reader fixtures; no reader PR is approved.
+
+### 6. v7.3 tiles and separate counts
+
+- **Tile updated (Layer 1):** "13 of 13 paused · CRICOS held on departures · NZQA failed at 400 of 418". "Keep valid data" is unchanged from 11:13 (25 loss candidates, CDU Nepal proved).
+- **Counts since 07:01:**
+
+| Measure | Value |
+|---|---|
+| Admissions | **0** (coverage 12:21:56: 12,065 / 4,873 / 2,761) |
+| Retentions | all held; no field total fell |
+| Consumer proof | **unknown** (no approved read path; monitoring keys proposed 12:23) |
+| Closures | **0** |
+| Configuration writes | 1 (UWA Kenya v2 trial, Recovery 11:58) |
+| Regressions | CDU Nepal (proved); `platform-health-consolidated` failing again (new) |
+
+### 7. Unresolved items (first failing step · owner · evidence · next trigger)
+
+| Item | First failing step | Owner | Evidence | Next trigger |
+|---|---|---|---|---|
+| Admissions stopped (9 hours) | offer: no row offered (4,143) | S1-Build (UI-AdmissionDiagnosticsCohort, approved 12:11) | S1-Build 12:16 | first frozen-cohort trace posted |
+| F-OPS.07 | second productive cycle missing | S1-Build; COORD-S1 verifies | hourly exports 03:00 to 12:00 | first hour with admissions |
+| F2 | review apply supersede condition unknown | S1-Build | §4 | fixture or signed export |
+| CDU three wrong values | live; no Curator | Platform Admin | §5 | the Platform Admin's decision |
+| CDU 24 loss candidates | activation not traced | S1-UniFinder-Recovery (screens) | 11:13 entry | Recovery claim |
+| NZQA | progress write timeout | S1-Build, then Platform Admin to resume | §3 | end of incident pause |
+| CRICOS | departure guard | Platform Admin | §3 | departure decision |
+| `platform-health-consolidated` | failing again | S1-Build | Scheduled jobs 12:42 | S1-Build's 13:10 check |
+| Customer projection, six items | wording not approved | Programme Control | §1 | approved wording |
+| REQ-99, REQ-122 | scope not proven | delivering lane | CONSUMER-REQUESTS.csv | scope test |
+| Consumer proof | no read path | Platform Admin (keys) | 12:23 entry | keys issued |
