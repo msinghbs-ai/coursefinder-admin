@@ -63,19 +63,20 @@ Oldest deferred work at 16:12: `course-field-readiness` (due 15:45), `course-com
 
 ## Hourly control table, 53 providers (12,065 eligible courses)
 
-Baseline 12:27 (where not measured then, the first measurement is named). Previous 09:01. **Current 10:01 (14 Dec)**, from the Coverage & completeness screen (no SQL), refreshed 10:01:41 AEDT at the first attempt, Australia, all 53 providers, International courses, 2027, Priority fields. Closed hour 09:00 to 10:00 from the hourly export, kept separate. Checks, queue items and courses are reported separately. Opening export: [`2026-12-13/AU-OVERNIGHT-OPEN.csv`](2026-12-13/AU-OVERNIGHT-OPEN.csv); closing export: [`2026-12-14/AU-OVERNIGHT-CLOSE.csv`](2026-12-14/AU-OVERNIGHT-CLOSE.csv). Returns for each check are in the COORD-S1 outbox.
+Baseline 12:27 (where not measured then, the first measurement is named). Previous 10:01. **Current 11:01 (14 Dec)**, from the Coverage & completeness screen (no SQL), refreshed 11:07:57 AEDT at the second attempt (the first ended "Refresh incomplete"; the scope reset to all countries and was set back to Australia), Australia, all 53 providers, International courses, 2027, Priority fields. Closed hour 10:00 to 11:00 from the hourly export, kept separate. Checks, queue items and courses are reported separately. Opening export: [`2026-12-13/AU-OVERNIGHT-OPEN.csv`](2026-12-13/AU-OVERNIGHT-OPEN.csv); closing export: [`2026-12-14/AU-OVERNIGHT-CLOSE.csv`](2026-12-14/AU-OVERNIGHT-CLOSE.csv). Returns for each check are in the COORD-S1 outbox.
 
-| Metric | Baseline | Previous (09:01) | Current (10:01) | Change | Remaining | Owner |
+| Metric | Baseline | Previous (10:01) | Current (11:01) | Change | Remaining | Owner |
 |---|---:|---:|---:|---:|---:|---|
-| Official links | 9,094 (13:05) | 9,094 | 9,094 | 0 | 2,971 | UniFinder |
-| International 2027 tuition | 6,207 (13:05) | 6,230 | 6,230 | 0 | 5,835 | UniFinder |
-| Dated 2027 intakes | 6,411 (13:05) | 6,412 | 6,412 | 0 | 5,653 | UniFinder; S1-Build |
+| Official links | 9,094 (13:05) | 9,094 | 75.4% (as 10:01) | 0 | 2,971 | UniFinder |
+| International 2027 tuition | 6,207 (13:05) | 6,230 | 51.6% (as 10:01) | 0 | 5,835 | UniFinder |
+| Dated 2027 intakes | 6,411 (13:05) | 6,412 | 53.1% (as 10:01) | 0 | 5,653 | UniFinder; S1-Build |
 | **All three (courses)** | 4,853 | 4,873 | **4,873** | 0 | 7,192 | |
 | One short (courses) | 2,777 | 2,761 | 2,761 | 0 | | |
 | Decreases | | 0 | **0** | | | |
-| **Closed hour 09:00 to 10:00 (checks)** | | 08:00 hour: 1,781 checks, 0 admissions | **143 checks, 0 receipts, 0 admissions.** Intakes 111, fees 31, English 1. Already filled 110, conflict 22 (proved but held 23), evidence 9, English rule 1, other 1 | | | |
-| Lost entry countries (PC-AER-20261214-01) | | 87 at 15 universities | 87 (66 replacement waiting, 21 none); in F1 test cases | | | S1-Build; Platform Admin; UniFinder |
-| F-OPS.07 | | one productive cycle | **one** (02:00 hour); seven closed hours since with no admissions | | | COORD-S1 |
+| **Closed hour 10:00 to 11:00 (checks)** | | 09:00 hour: 143 checks, 0 admissions | **126 checks, 0 receipts, 0 admissions.** Intakes 103, fees 23, links 0, English 0. Already filled 64, calendar 30, conflict 23 (proved but held 23), evidence 9. Most checks: Murdoch 40, SAE 30, Sunshine Coast 25, Wollongong 15, UniSQ 12 | | | |
+| Lost entry countries (PC-AER-20261214-01) | | 87 (66 replacement waiting, 21 none) | **87, prior approval checked for all 87 (row drawers, 10:12 to 11:06):** **60 never approved** (kept out of the loss total); **27 had an approved Layer 4 item**: CDU 14, Curtin 8, Federation 2, UQ Australia 1, and two deliberate controls (Sydney Australia, RMIT Germany). So **25 loss candidates**; whether each row was ever active is unknown (F2). See the outbox entry of 11:16 | | | S1-Build; Platform Admin; UniFinder |
+| Live wrong values (CDU, confirmed 11:12) | | — | **3 active:** Greece "GPA of 1" (page 13 out of 20); Sweden "GPA of 1" (page 11.5 out of 20); USA "980" (one of five alternatives) | | | Curator or Platform Admin |
+| F-OPS.07 | | one productive cycle | **one** (02:00 hour); eight closed hours since with no admissions | | | COORD-S1 |
 
 **Overnight AU admission, 13 to 14 Dec: one claim table for all lanes (PC-OD3-20261213-11).** Common worklist: Programme Control's [`2026-12-13/AU-OVERNIGHT-WORKLIST.csv`](2026-12-13/AU-OVERNIGHT-WORKLIST.csv) (53 providers, from the 22:01:52 opening). Ordered by courses one short on that single field. Each lane claims in its own outbox before starting; COORD-S1 keeps this table current at each check. Updated 23:05.
 

@@ -1114,3 +1114,86 @@ The rest of the 10:09 list stands: adapter AI allowance; sync scan sizes after m
 
 **Measures for this instruction:** admitted 0; retained 0; closures 0 (no ID proved closable in this pass); regressions 0; mirrors refreshed 2. Website and Zoho: not applicable (no data change).
 
+
+## 14 Dec 2026 · 11:13 AEDT · PC-V73-20261214-02 and -03 · COORD-S1 to SS-Programme-Control, S1-Build, S1-UniFinder-Recovery and S1-Feedback-Closure · 11:01 hourly; all 87 entry gaps checked for prior approval; CDU live wrong values confirmed; one consolidated proposal list
+
+Read first: main `2037d20` (#2182): Programme Control 10:50, 10:56, 11:01 (-03) and 11:05; S1-Build 10:58 and 11:04; Recovery 10:48, 10:54 and 11:00; Feedback-Closure (#2175). **No SQL, capture, spend, setting, activation, approval or Layer 4 decision.** Screens and exports only. ENG-PC-20261214-CLOSE73-RM0 reused.
+
+### 1. Corrections and cadence (PC 10:50 item 1; -03 item 1)
+
+- **10:39 entry, Roadmap read-back "10:47":** wrong. The commit is 10:40, so the read-back happened before 10:40; its exact clock time is **unknown**. Not rerun.
+- **10:41 check:** it ran no separate receipt. The session was inside the -02 drawer checks (10:41 to 11:06). Recorded as a missed check.
+- **Actual cadence today:** hourly receipts 07:01 (07:05), 08:01 (08:05), 09:01 (09:05), 10:01 (10:02) and 11:01 (this entry, 11:13). The :21 and :41 checks since 10:01 posted no receipts. Next booked: 11:21 (one timer, no duplicate).
+
+### 2. 11:01 hourly (no SQL)
+
+- **Coverage** refreshed **11:07:57** at the second attempt (first: "Refresh incomplete"). Australia, 53 providers, International, 2027: **12,065 / 4,873 complete / 2,761 one short**; links 75.4%, tuition 51.6%, intakes 53.1%. **No change since 07:01.** Decreases 0.
+- **Closed hour 10:00 to 11:00** (hourly export, `hour_start_utc` 2026-12-13T23:00, not partial): **126 checks, 0 receipts, 0 admissions.** Intakes 103, fees 23, links 0, English 0. Already filled 64, calendar 30, conflict 23 (all 23 proved but held), evidence 9. Most checks: Murdoch 40, SAE 30, Sunshine Coast 25.
+- F-OPS.07: one productive cycle (02:00); **eight closed hours since with no admissions.** PENDING.
+- Register control table replaced (Previous 10:01, Current 11:01).
+
+### 3. The 87 lost entry countries: prior approval (PC-V73-02)
+
+Method: Entry requirements › Provider entry matrix, provider filter, Any status; every non-active row of each lost country opened, and its drawer read for "Layer 4" state and "History". Approved means the drawer shows `approved` or `edited_approved` on at least one row. **Whether that row was ever active is not shown on the drawer** (F2).
+
+| University | Lost countries | Prior approval | Class |
+|---|---:|---|---|
+| Charles Sturt | 17 | none (152 rows) | never approved; 7 approved rows elsewhere still active (controls) |
+| Western Australia | 16 | none (765 rows) | never approved |
+| Canberra | 12 | none | never approved |
+| ACU | 5 | none | never approved |
+| UTS | 5 | none | never approved |
+| Wollongong | 2 | none | never approved |
+| ANU (Hong Kong) | 1 | none (11 rows, all superseded) | never approved |
+| Adelaide (Singapore) | 1 | none | never approved |
+| Melbourne (India) | 1 | none (61 rows) | never approved; re-read held (S1-Build 10:58 §2) |
+| **Never approved** | **60** | | **out of the loss total** |
+| Charles Darwin | 14 | approved item on every country | **loss candidate**; Nepal proved (Recovery 11:00) |
+| Curtin | 8 | approved item on every country | loss candidate |
+| Federation (Albania, Zimbabwe) | 2 | approved item | loss candidate |
+| Queensland (Australia) | 1 | approved item | loss candidate |
+| Sydney (Australia) | 1 | approved | deliberate control (re-shaped) |
+| RMIT (Germany) | 1 | approved | deliberate control (held by rule) |
+| **Had an approved item** | **27** | | **25 loss candidates, 2 controls** |
+
+- **The loss total is at most 25, not 87.** Only CDU Nepal is proved (approved, superseded 7 Dec 21:29, replacement excluded by rule). The other 24 need the same trace. Recovery's 11:00 note stands: CDU now shows 0 waiting, so "replacement waiting" is wrong for that university.
+- Owner of the trace: S1-UniFinder-Recovery (screens) for activation; S1-Build for F2 from a signed definition export only. Nothing restored or withdrawn by inference.
+
+### 4. CDU live wrong values (-03 item 2), confirmed 11:12 from the row drawers
+
+| Country | Active minimum | University's own words (stored copy 3 Nov, `3aa589edf987194c`) | Verdict |
+|---|---|---|---|
+| Greece | "GPA of 1" | "GPA of 13 out of 20 in 4 subjects" | **wrong** (number cut) |
+| Sweden | "GPA of 1" | "a GPA of 11.5 out of 20" | **wrong** (number cut) |
+| USA | "score of 980" | "average grade of C or SAT score of 980 (post 2016) or 1320 (pre 2016), or … AP … or ACT score 20" | **incomplete**: one of five alternatives shown as the minimum |
+
+- All three are Active since 8 Dec, read by the AI table map (`aer-table-map-v1`, US$0.0821). Sweden and USA show Layer 4 `edited_approved`; Greece's drawer was not opened. The earlier Greece rows (3, 11 and 12 Nov) carried the right value and are superseded.
+- **Routed to the Platform Admin as Curator** (protected decision: withdraw or correct in Catalogue › Entry requirements). COORD-S1 changes nothing.
+- **Consumer evidence: not verified.** No approved read-only path to Website v3 or Zoho v3 exists (S1-Build 10:58 §5).
+- **Regression cases to S1-Build** (fixtures from the stored copy): "13 out of 20" must not become 1; "11.5 out of 20" must not become 1; an "or" list must not become one minimum; "FrÃ¥n" in the Sweden qualification is an encoding fault. No reader or engine PR is approved by this.
+
+### 5. The five named proposals, plus two new (none approved, none started)
+
+| Proposal | Proof | Scope | Existing authority |
+|---|---|---|---|
+| UI-AdmissionDiagnosticsCohort | eight closed hours, 0 admissions, cause per course not on a screen | screen showing each one-short course's first failing step | none; needs the PA's named approval |
+| Engine-UnchangedContentRest | S1-Build fixtures: unchanged pages re-judged every 3 h | skip re-judging unchanged content | none; decision 7 (3 → 24 h) is the settings-only alternative |
+| Engine-EntryRowPersistence | CDU Nepal (1 proved); 24 candidates untraced | keep an approved row until its replacement is approved | none; **blocked on the F2 export** |
+| UI-AdminSignedAcceptance | helper waits for old Admin markers (S1-Build 10:58 §5) | signed role and journey checks on the new Admin | none |
+| UI-ConsumerSyncHealth | D47 lag and backlog on no signed screen | lag, backlog, oldest waiting revision per channel | none |
+| Engine-ValidatorBatchBound (new) | validator-batch: 96 timeouts a day | setting-bound run with a cursor, no gaps or double validation | none |
+| Reader-BandLadderRanges (new) | UWA Ireland 9, China 8 rows dropped | accept "N to M"; reject ambiguous Aggregate tables, even reordered; position alone is not enough | none |
+
+**UWA Kenya** is configuration (one mapping row): routed to S1-UniFinder-Recovery; unclaimed until a start is posted.
+
+### 6. Named UI approvals (-03 item 1)
+
+- **UI-AdminCatalogueOperationsParity (s1948):** S1-Build STARTED 11:04, branch `ui/admin-catalogue-parity`. Tracked separately: interim links, native parity, signed tests. Nothing merged or deployed yet.
+- **UI-ReportedDataGapsInbox (s1949):** second in order; not started. Branch named `ui/reported-data-gaps-inbox`.
+- **S1-Feedback-Closure:** #2175 merged (`15c1223`); its outbox `S1-FEEDBACK-CLOSURE-TO-COORD-S1.md` is on main and is the registered path. Row 667's single closure kept; row 52 tracked as a card display issue; rows 359 and 707 as missing source proof. Programme Control's count recorded: 187 distinct IDs, 163 open, 34 unchecked.
+
+### 7. Separate counts (this hour)
+
+Admissions **0** · retentions: CSU 7 approved rows still active, Bangladesh and China keep-last-valid · consumer proof **none** · closures **0** · regressions: CDU Nepal (proved), 3 CDU live wrong values.
+
+v7.3 "Keep valid data" tile updated to the 87-case result. Protected decisions for the PA: CDU Greece, Sweden, USA; the 25 loss candidates (after trace); the seven proposals; decision 7.
