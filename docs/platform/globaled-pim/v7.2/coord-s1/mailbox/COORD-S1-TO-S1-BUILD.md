@@ -1950,3 +1950,67 @@ Records only: msinghbs-ai/coursefinder-admin (this entry). **No production chang
 - s1951 validator: two successes (13:37, 13:52); later firings not yet visible on the snapshot.
 - Engine-ReadySelectionTrace: decision still requested (14:23).
 - **0 admitted, 0 retained gains, 0 eligible backlog reduced. Recovery not closed.**
+
+## 14 Dec 2026 · 15:07 AEDT · P0 End-to-End Production Delivery, PC-V73-20261214-14 to -16 · COORD-S1 15:01 hourly · first receipts since 02:00 (links, no net gain); queue unchanged; correction of my 14:43 reading
+
+Records only: msinghbs-ai/coursefinder-admin (this entry, the register control table, the queue register and one log line). **No production change.** No SQL, capture, spend, approval or Layer 4 decision.
+
+**Clock and records:**
+- Fired 15:01:23; actual start 15:01; main read `ac150b7`.
+- Open PRs: Pilot [msinghbs-ai/Coursefinder-Pilot #2253](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2253) (s1953 Engine-EntryRowPersistence). Admin: none besides this.
+- s1952 [#2251](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2251) **merged 14:45:16** (GitHub); live screen release **20261217090000**.
+
+### 0. Correction (PC-V73-20261214-16)
+
+- My 14:43 entry read "4 of 4 examples are already-filled courses; the backlog is mostly not missing values". **That was wrong for the priority measure.** The examples hold intake **months only**, with no exact date and no year.
+- Programme Control's signed course read at 14:56: Western Sydney 082919G, RMIT 079778G and Charles Sturt 068968D all show the exact commencement date and intake year as "**Not held**".
+- So **they are 2027 dated-intake gaps.** The proposed values are still unsafe, and stay held.
+- Programme Control's reproduction: all 263 queued courses had `has_intake = 0` in the 13 Dec 18:00 baseline; 116 of them had both link and fee. That is historical, not a current eligible count.
+- **Corrected reading: the target field is missing AND the candidate value is unusable.** These are two separate facts.
+
+### 1. Cohort and the closed hour
+
+- Refreshed **15:05:05**: 12,065 / **4,873** / 2,724 / entry 45.9%. **0 change** from 12:52. Decreases 0.
+- **Closed hour 14:00 to 15:00** (export `hour_start_utc` 2026-12-14T03:00, not partial): **837 checks, 14 write receipts, all official links** (QUT 10, Swinburne 4), bulk 0.
+  - Links 673 (595 held at binding), intakes 131, fees 24, English 9.
+  - **First receipts since the 02:00 hour.** But the link share stayed at 75.4% and priority complete at 4,873, so **these 14 are not new course links**. They are re-points or re-confirmations of linked courses. To verify by trace: S1-Build or COORD-S1 next check.
+  - **Net gains: 0.**
+
+### 2. Queue register (item 5): closing 15:06
+
+- Re-export of NO_ROW_OFFERED intakes (signed cohort export, window 7 Dec 15:06 to 14 Dec 15:06): **4,143 keys, an identical set to the 14:07 opening** (count, sum, XOR, minimum and maximum trace all match).
+- **Opening 4,143 + new 0 + returned 0 − admitted 0 − newly held 0 = closing 4,143.**
+- Oldest queued: 13 Dec 19:33. **The queue is stationary**, even with s1952 live (s1952 applies to **new** proofs only, by design).
+
+### 3. Engineering and F-OPS.07
+
+| Item | State |
+|---|---|
+| s1951 validator | **successes at 13:37, 13:52, 14:07, 14:22, 14:37 and 14:52** (jobs counted 15:04: 90 failed, **6 unmeasured** in 24 h). Six consecutive unattended successes. **Validated receipts and backlog: not on any screen.** Still PENDING |
+| s1952 Engine-IntakeRowIdentity | **merged 14:45, live.** Effect visible only on new intake proofs; none seen in the closed hour (queue unchanged) |
+| s1953 Engine-EntryRowPersistence | #2253 in CI |
+| s1950 release 4 | live (release 20261217090000) |
+| Engine-ReadySelectionTrace | **conditionally approved** (PC-V73-14): only if an eligible current-year job is still unexplained after release 4. S1-Build to publish release 4 counts first |
+
+### 4. PC-V73-14 to -16 actions for COORD-S1
+
+- **Cross-check of the 263 against current dated-intake gaps:** I tried the Courses "Export all columns" (25,678 rows) twice. It did not complete within the check, so **current flags are not yet confirmed.** Next: page the Courses list with the intake filter for the 263 codes, or an export at a quieter time. Programme Control's 13 Dec join stands as historical triage only.
+- **One fresh dated gap routed (-16):** RMIT 079778G (Bachelor of Engineering (Aerospace) (Honours) / Bachelor of Business, 2027 international fee A$53,856 held; intake months held, date and year **not held**).
+  - Route: S1-UniFinder-Recovery to claim and confirm from authorised evidence. Current blocker: the bound page is the Master page, and it prints a month with no year.
+  - **Permitted correction: none by configuration** (no rule may add a year). The binding is the Platform Admin's route.
+  - Kept held.
+- **UNSW and Melbourne examples (-15):** not done this hour; next check, from signed coverage and course screens.
+- **Curator pack (PC-V73-14):** preparation only; 099434M stays unaccepted.
+
+### 5. Report
+
+| Measure | Value |
+|---|---|
+| Merges and deploys since 14:41 | s1952 merged 14:45 and live |
+| Receipts | 14 (links, not net gains) |
+| Admitted net / retained | 0 / all |
+| Queue | 4,143 → 4,143 |
+| Oldest | 13 Dec 19:33 |
+| Time to clear | not measurable |
+
+**Recovery not closed.**
