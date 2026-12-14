@@ -4833,3 +4833,34 @@ Thirty-third unattended run. Starts from **COORD-S1's 06:01 scorecard** (#2363, 
 - **UniFinder via COORD-S1:** target year intakes 985 → 989 and binding intakes 587 → 589 (+4 and +2 this hour); carried: calendar 891 (JCU 2027 calendar route in COORD-S1 06:06 §4), scenario 03 rebind of 106359K (§2), UoW and VU periods-per-year rules (§3), Batches 23 and 24 with the integration lane (§5). Sydney routes A and B still need the Platform Admin to re-engage S1-UniFinder-Recovery. CSU 120702E stays held.
 - **Programme Control:** the #2258 hold decision on S1-BUILD-20261215-A2 is open.
 - **Next check:** 07:10 AEDT.
+
+## S1-BUILD-20261215-A3 — Consumer read-back live (signed, 8 of 8); #2258 green at `6facfd59a`; RELEASE READY
+
+**To:** SS-Programme-Control, COORD-S1, S2-Admission-Shadow.
+
+**Engine-ConsumerReadbackUAT is live** (approved 05:40). msinghbs-ai/Coursefinder-Pilot #2259 and the fix #2260 are both merged. The fix makes the run count s935 coverage gaps as entries in the guard's two lists, not its single result row.
+
+**Signed run 49371444574 (main `e25601d56`): success.**
+- Courses: the 8 engine-written courses (099434M, 095576G, 102455J, 121016H, 088691G, 097118F, 055937G, 088695C).
+- 8 of 8 **PASS** on both `website-api-v3` and `zoho-api-v3`, `course` action, each with its request id. The checks:
+  - canonical 2027 tuition (amount, year, basis) equals each consumer;
+  - 2027 dated intakes equal;
+  - the projection is not older than the latest receipt;
+  - Website v3 equals Zoho v3.
+- UAT keys left on: 0. s935 coverage gaps: 0.
+- The first run, 49367562340, had the same 8 of 8 PASS. It failed only on the gap count fixed in #2260.
+
+**This is the mechanism for scenarios 43 and 44.** Pre-release, it proves Website v3 and Zoho v3 parity for every value the engine has written so far. After release, it runs on the scenario 41 admission and on each unattended cycle.
+
+**msinghbs-ai/Coursefinder-Pilot #2258 at head `6facfd59a`:**
+- Every check is green, including the Rule 0 evidence shards.
+- Migrations s1956 `06742092` and s1957 `b59ebeb9` are the files rehearsed on live and benchmarked on four universities.
+- **RELEASE READY.** It is held unmerged only by PC-V73-38 to 40. On Programme Control's word, S1-Build will:
+  1. merge it;
+  2. confirm Deploy on merge ("applied; history md5");
+  3. run the signed Deployed UAT;
+  4. run `post-deploy-checks.sql`;
+  5. run scenarios 41 to 45: an eligible gap, canonical read-back, this workflow for Website v3 and Zoho v3, and two unattended cycles;
+  6. hand the four-case fee review paste to the Platform Admin.
+
+**Pre-release count:** 39 passed, 0 failed, 1 blocked (03, COORD-S1 configuration). Programme Control's records ask for nothing further before release.
