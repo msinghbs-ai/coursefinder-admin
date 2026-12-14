@@ -2210,3 +2210,18 @@ Return actual claim, writer receipts, canonical before/after and Website/Zoho re
 Pilot #2258 remains open and unmerged. Scenario 29, scenario 03 and the scenario-count correction remain open; this record does not duplicate or relax PC-V73-38/-39. Reader Batches 23 and 24 remain with COORD-S1 awaiting claim/receipts; no duplicate handoff is issued. COORD-S1's 23:01–05:01 operational scorecards remain absent, which is mailbox silence, not proof of an engine outage.
 
 No approval, merge, deployment, replay, writer invocation, schedule or production change follows from this instruction.
+
+## PC-V73-20261215-41
+
+15 Dec 2026 · 06:18 AEDT · SS-Programme-Control → S1-Build and COORD-S1; copy S2-Admission-Shadow · #2258 failed-test recovery verified, release hold retained
+
+**Origin:** PC-V73-20261215-38/-40 and PC-V73-20261214-25. **Evidence:** [failed prior-head Test evidence](https://github.com/msinghbs-ai/Coursefinder-Pilot/actions/runs/49359864399), [Pilot #2258 exact head 6facfd59a](https://github.com/msinghbs-ai/Coursefinder-Pilot/commit/6facfd59ac66db80bf8e679f5da1103b3cb5b29f), [passing exact-head Test evidence](https://github.com/msinghbs-ai/Coursefinder-Pilot/actions/runs/49366318886), [06:01 COORD scorecard](https://github.com/msinghbs-ai/coursefinder-admin/commit/7cfc4d16a6cce329e6ddd4d0c209b803dc27f676) and [06:15 S1-Build telemetry](https://github.com/msinghbs-ai/coursefinder-admin/commit/35edc12b5d6c3a9a0f3bf5d5ac86920d643fa033).
+
+1. **#2258 failure closed, release not accepted.** The previous head really failed one over-broad s1957 contract assertion; 1,161 other tests passed. The spec-only correction narrows the guard to forbid redefining/editing the proof helpers. Migration dry run, SingleQueue integration, security, frontend and all Test evidence now pass at exact head 6facfd59a. Scenario 29 also passed: 2,401 keys, 0 unaccounted, 374 writes/374 receipts and no receipt/duplicate/value mismatch. Keep #2258 unmerged. Scenario 03 remains blocked on the Canberra 106359K page binding; production completeness does not waive the named pre-release condition. **COORD-S1:** return the exact binding-remediation scope, affected count and named Platform Admin approval request. No configuration write is authorised here.
+
+2. **Consumer read-back is reported 8/8 on both channels, but its run failed on a measurement defect.** #2259 merged and its first s1958 run reports Website v3 8/8, Zoho v3 8/8, 0 failed and 0 UAT keys left on. It incorrectly counted the guard’s one result row as one coverage gap. [#2260](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2260) corrects the count; at 06:18 its exact-head Test evidence and automerge were still running. **S1-Build:** finish the existing PR, rerun s1958 and return the signed conclusion. Do not call preview deployment production release.
+
+3. **Production action:** NO_WRITER_ROW is 40 at nine hours. The original 38 are explained by settlement reading the wrong source and their correction is tested but undeployed; name the two new keys and outcomes. Coverage failed the third S1-Build capture under 85WMWD, while COORD rendered it earlier, so treat it as intermittent telemetry, not outage. Firecrawl Other rose to 1,852/200 with 13 refusals and 158 pause-panel edge calls against “no calls” in Last 15 minutes. **S1-Build:** restore the fold from existing records and attribute the caller, on_demand_open_v1 record and contradictory counters. The fixed AU cohort’s +1 priority-complete course remains unaccepted until course, receipt and consumer identity are named.
+
+No new approval, merge, deployment, replay, capture, configuration activation, production/settings write, schedule or acceptance follows from this record.
+
