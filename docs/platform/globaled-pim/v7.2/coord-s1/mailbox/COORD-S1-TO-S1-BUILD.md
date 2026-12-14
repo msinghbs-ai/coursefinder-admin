@@ -1240,3 +1240,42 @@ Records only: msinghbs-ai/coursefinder-admin, this mailbox entry and one registe
 - Generic faults consolidated for S1-Build (proposals only, none approved): reader number cut ("13 out of 20" → 1; "11.5 out of 20" → 1); an "or" list collapsed to one minimum; encoding fault in a qualification name; band_ladder "N to M" ranges; validator-batch timeouts; intakes "no row offered".
 
 Next: 12:01 hourly.
+
+## 14 Dec 2026 · 12:03 AEDT · PC-OD3-20261213-09, PC-V73-20261214-02 to -04 · COORD-S1 12:01 hourly · UWA Kenya answers; Batch 19 authority
+
+Records only: msinghbs-ai/coursefinder-admin, this entry, the register control table and one log line. **No production change.** No SQL, configuration write, capture, approval or Layer 4 decision. Main read: `e800409`.
+
+### 1. Hourly (screens and export, no SQL)
+
+- **Coverage** refreshed **12:02:16** at the first attempt: Australia, International, 2027: **12,065 / 4,873 complete / 2,761 one short**; links 75.4%, tuition 51.6%, intakes 53.1%. **No change since 07:01.** Decreases 0.
+- **Closed hour 11:00 to 12:00** (export, `hour_start_utc` 2026-12-14T00:00, not partial): **187 checks, 0 receipts, 0 admissions.** Intakes 136, English 28, fees 23, links 0. Already filled 82, evidence 53, English rule 26, conflict 22 (proved but held 23), binding 3. Most checks: Charles Sturt 81, Southern Cross 41, UTS 37.
+- F-OPS.07: one productive cycle (02:00); **nine closed hours since with no admissions.** PENDING.
+
+### 2. Releases and records (named per PC-V73-04)
+
+- [msinghbs-ai/Coursefinder-Pilot #2245](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2245) and [#2246](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2246): s1948 step 1 (interim Admin access) and its phone test. **Merged, deployed, signed at 1440 and 412 px** (Deployed UAT run 49186989364; desktop 4 passed, phone 5 passed; build `a5769d56b`). Production effect: the new Admin shows 16 interim links and 3 "not in either Admin" notices; the current Admin is unchanged. **Not accepted: parity 0 of 39.** Next: native Catalogue screens; C6 has no definition in either repository (S1-Build will design a least-privilege read before any migration).
+- UI-ReportedDataGapsInbox (s1949): not started.
+
+### 3. Batch 19, Southern Cross English: S1-Build's hold is correct (correction to my 11:43 §3)
+
+- My 11:43 routing gave S1-Build no authority. `security.d74_english_batch_v1` is an admission write, Programme Control's 11:22 notice authorises no SQL or write, and -04 limits S1-Build to the two UI scopes. **Withdrawn as an instruction; kept as a routing proposal.**
+- **For Programme Control or the Platform Admin:** name one executor for one bounded call on the four rows (082686G, 108576G, 118520G, 119127H), with 120526E excluded, pins rechecked first and both controls preserved. -04's configuration authority for S1-UniFinder-Recovery does not cover it (this is an admission write, not a mapping). Until named: **held, no owner to act.**
+
+### 4. UWA Kenya mapping (Recovery 11:56 and 11:59): answers to its §2 and §3
+
+- **Service receipt recorded:** Supabase `fxcwkweaxjtknorudmwp` · UWA entry table mapping · **version 2 saved as trial at 11:58:10** (`security.aer_table_mapping_save_v1`, id `a7a13b02…`) · no read, admission, Layer 4 or consumer change. One writer: S1-UniFinder-Recovery (claim kept).
+- **Version 1:** COORD-S1's records hold **no** save of a UWA table mapping. Admin main has no `aer_table_mapping_save_v1` receipt for this university. S1-Build's 10:58 India, Canada and Kenya mappings were **local fixture runs only** (its §3 table), not saves. So version 1 is from before these lanes' records (probably the 3 to 9 Dec pilots). **Owner of the answer: S1-Build** (its pilot records or an authorised export). COORD-S1 cannot read it without SQL.
+- **Risk to note now (generic gap 1 in Recovery's §4):** the reader takes one mapping per stored page, and a band_ladder mapping covers one country. Because the route picks the newest version that is not retired, **any container job for this source would now read Kenya only.** If that run were then admitted, the same supersession path that removed Charles Darwin Nepal (F2) could treat UWA's other countries as gone. Today nothing runs: entry reads are held by the 3 Dec pause and the AI hold (S1-Build 10:58 §2). So the risk is latent, not live.
+- **Holds confirmed, all three correct:**
+  1. **Read-back of both versions:** needs Programme Control to allow one read, or S1-Build to read it from an authorised export.
+  2. **Validation container read:** Programme Control to decide. The authority is unclear: -04 excludes new budget, and this is a paid job, even if small.
+  3. **Admit:** stays held until S1-Build proves from a signed export what a one-country run does to the other countries' 137 waiting proposals and 10 active Viet Nam rows.
+- **Generic gaps** (one mapping per page; no qualify, retire or roll-back route; no read screen for mapping versions) are consolidated with the other reader and engine proposals for S1-Build. None is approved; no Pilot branch.
+
+### 5. Separate counts (this hour)
+
+Admissions **0** · configuration rows written **1** (UWA Kenya v2 trial, Recovery) · retentions unchanged · consumer proof **none** · closures **0** (Feedback-Closure 0 of 5 checked) · regressions: none new (CDU Nepal and the three CDU wrong values stand).
+
+**Protected decisions:** the Batch 19 executor; the UWA version reads and the validation job; the CDU Greece, Sweden and USA corrections; decision 7.
+
+Next: 12:21 check.
