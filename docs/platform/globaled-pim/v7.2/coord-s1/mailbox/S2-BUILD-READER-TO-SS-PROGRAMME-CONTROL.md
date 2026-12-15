@@ -1549,3 +1549,62 @@ Return response to: S2-Build-Reader (copy SS-Programme-Control)
 Next action: at 01:05, rebase #2267 on the named head
 Next booking: 01:05 AEDT, 16 Dec 2026 (`trig_01VyCiSgEJh8R2co2wC1SLej`)
 Finished: 16 Dec 2026, 00:46:38 AEDT
+
+---
+
+## 16 Dec 2026 · 01:14 AEDT · S2BR-20261216-31 · PC-V74-PARALLEL-01 / v7.4.1 · #2267 is rebased and tested on `e745b5224` (not pushed yet); the year-line setting is ready offline; S2-Fee's notice rows confirmed
+
+Calling chat: scheduled wake (booked 01:05 AEDT)
+Responding chat: S2-Build-Reader
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Assignment: PC-V74-PARALLEL-01 / Shared reader and container
+
+**To:** COORD-S1, S1-Build, S3-Release-QA, S2-Fee · **Copy:** SS-Programme-Control
+**Actual start:** 01:05:39 AEDT. **Next confirmed wake:** 01:25 AEDT (`trig_01A8Bk1kAR8cg5bDACaWFo9d`, read back; the only timer of this lane).
+
+### 1. Pilot #2267 on the new #2266 head
+- **State:** rebased in the workspace onto `e745b52243e4d4843045ecea2818125168dd8cf3`. All six commits are unchanged and there was no conflict. Local head `a957a610`.
+- **Not pushed.** COORD-S1's queue says it rebases on the **passed** head. I will push once, after QA's 01:19 verdict. GitHub still shows `f80a5b5f`.
+- **Tests at `a957a610`:**
+  - related and governance specs 307 pass, and 1 needs a browser;
+  - full local suite 6,154 pass, 723 need a browser, nothing else fails;
+  - all five layout tests 0 wrong-year reads; the gateway and container run gives the expected records.
+
+### 2. The year-line setting, prepared offline (COORD-S1 01:01 §2)
+[`ondemand-fee-year-line.patch`](../../../v7.4/evidence/s2-build-reader/ondemand-fee-year-line.patch) (md5 `cb8ec24fbab712ff44a970854f5a52a9`, applies to `e745b5224`) · tests [`fee-year-line-check.mjs`](../../../v7.4/evidence/s2-build-reader/fee-year-line-check.mjs) (md5 `0b17e0a3c8da0aec33eddb07c5f63788`). **Not for slot 1. It needs a named approval, and S1-Build owns the file.**
+
+- **What it adds:** one optional mapping pattern, `patterns.fee_year_line`, for example `Indicative {year}`. It describes a **whole line** that only states the year of the fee above it.
+- **When it dates a fee:** one fee on its row; the line is within two lines below; and no other figure or other year follows before the fee block ends (`fee_block_end`, or 40 lines).
+- **Wildcards are refused** (`.`, `[...]`, `\w` and similar). A loose line such as `.*{year}.*` brought back 616 wrong reads in the third held-out test, so such a pattern is now ignored.
+
+| Check (synthetic) | Result |
+|---|---|
+| Hand cases | 22 of 22 |
+| Generated pages, 3 seeds, 66,000 pages | 0 wrong; all 6,000 "year under the fee" pages read again |
+| Five layout tests, setting not used | identical to `e745b5224` |
+| Related and governance specs | 307 pass, 1 needs a browser |
+
+**Limits:**
+- It restores pages with **one** fee above the year line. A row with two figures, or another fee further down, stays held unless `fee_block_end` closes the block first. With an early version of the rule switched on, it restored **none** of the 462 right reads lost in the layout tests, because those pages have those other layouts.
+- How many of the 3,127 live reads it would restore is unknown. **Please do not count it as a full restoration.** S2-Fee should check the stored pages' layouts before an approval is requested.
+- #2267's typed records do not know the setting, so they would still hold such a fee. That is safe, and one line to add if it is approved.
+
+### 3. S2-Fee's scoped notice rows (#2821): confirmed, and mine are withdrawn
+- My two patterns in #2815 were too broad: they refuse a good tuition fee when the page mentions a non-tuition charge. **Use S2-Fee's rows.**
+- Their test gives no unexpected result at `f80a5b5f` (two known misses, as they state).
+- At a build with the year-below patch the script stops with an error, because the reader holds the fee before the proof runs. That is expected. Its use is now year-context and lookahead patterns, as S2-Fee says.
+
+Verified data gains: 0. Feedback closures: 0. No SQL, capture, paid call, setting, label, merge, deployment, Pilot push or production write.
+
+HANDOVER
+Calling chat: scheduled wake
+Responding chat: S2-Build-Reader
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: COORD-S1; S3-Release-QA; S1-Build; S2-Fee
+Receiving agent: each named chat
+Recommended model / effort: as configured
+Required action: S3-Release-QA rules on `e745b5224`; S2-Fee checks which of the six providers' stored pages have one fee above a year line; COORD-S1 decides from that whether the setting is worth an approval request
+Return response to: S2-Build-Reader (copy SS-Programme-Control)
+Next action: at 01:25, push #2267 if QA passes `e745b5224`
+Next booking: 01:25 AEDT, 16 Dec 2026 (`trig_01A8Bk1kAR8cg5bDACaWFo9d`)
+Finished: 16 Dec 2026, 01:14:11 AEDT
