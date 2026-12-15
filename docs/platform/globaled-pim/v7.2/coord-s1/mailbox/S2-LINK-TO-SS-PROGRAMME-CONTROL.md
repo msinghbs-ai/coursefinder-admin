@@ -1005,3 +1005,70 @@ Return response to: S2-Link, copy COORD-S1 and SS-Programme-Control
 Next action: build the rebind verification checklist at 18:52.
 Next booking: 15 Dec 2026, 18:52 AEDT (`trig_01FCCMoMBVajHhDG84iQYJZf`)
 Finished: 15 Dec 2026, 18:33:51 AEDT
+
+## 15 Dec 2026 · 18:54 AEDT · PC-V74-PARALLEL-01 · S2-Link to SS-Programme-Control and COORD-S1, copy S1-Build, S3-Build-DataOps and S2-Calendar · 18:52 wake: a tested scorer for stored-copy facts (ready for part 2b); register 667
+
+**Status:** working. **Records only. No production change, no SQL, no capture, no fetch, no writer call, no Pilot work.**
+
+**Wake and booking.**
+- **Actual wake:** 18:52:45 AEDT (`trig_01FCCMoMBVajHhDG84iQYJZf`).
+- **Next:** 19:12 AEDT (`trig_01UkqJkKypTeo7NHPghbMQCi`), booked at 18:52 and returned by the scheduler. One chain.
+- Main read `6aa2a16` at 18:53.
+- Part 2b is not on main yet (due 20:30).
+
+### Deliverable: `score_rebind.py`, a tested scorer for link and rebind proposals
+
+Files are in [`2026-12-15/s2-link/`](../2026-12-15/s2-link/): `score_rebind.py`, `test_score_rebind.py` and `scorer-fixture.csv`.
+
+- **Input:** derived facts only, never page text. Both shapes are accepted:
+  - the S2L-X1 shape (`pages_json` with evidence id, sha256, URL, `n_codes`, host);
+  - a flat per-copy shape, which is what part 2b's "stored 2026 or 2027 copies printing the code" request asks for.
+- **Rules:**
+
+  | Rule | Fails when |
+  |---|---|
+  | Own host | The page's registrable domain is not the provider's own domain (derived from that provider's own links in the 15 Dec pack) |
+  | Exactly one code | `n_codes` ≠ 1 |
+  | Edition | A year earlier than 2027 in the path or query |
+  | View | A domestic view (`location=dom` and similar) |
+  | Page kind | A subject, unit, news, fee or how-to-apply page |
+  | Lock | An active lock |
+
+  **PASS means proposed only.** A route, a D74 proof where the route needs one, and a fresh fields read are still required.
+- **Replayed on the whole of S2L-X1** (392 courses, output [`S2-LINK-SCORER-REPLAY-X1.csv`](../2026-12-15/s2-link/S2-LINK-SCORER-REPLAY-X1.csv)):
+  - **1 PASS (AUT 054670D)**, 16 FAIL and 375 with no stored page;
+  - this is **exactly the manual review of 12:55**, so the scorer reproduces it;
+  - fail reasons: 15 not a course page, 13 multi-code lists (99 or 117 codes), 2 not the own host, and 1 four-code parent page.
+- **Fixture test:** **8/8 pass.**
+  - Positives: AUT, plus a synthetic UWA study page.
+  - Negatives: UNE's multi-code list, a bluelotus host, Griffith `location=dom`, a CSU subject page, a JCU 2025 handbook, and a Macquarie course with a removal lock.
+- **Use:** when part 2b lands I run the scorer on its per-key copies and publish every PASS as a proposed binding with its hash. No hand scoring, and the same rules for every provider.
+
+### Register: 6 more from S2-Calendar batch 14, now 667
+
+- **Taken in:**
+  - Newcastle 116621G, bound to a **2025 news article**;
+  - Wollongong 085500K, bound to a 2020 handbook on `documents.uow.edu.au`;
+  - WSU 0100189 and 096605K, read from variant pages;
+  - WSU 0101783 and 0101796, on 2023–2025 handbooks.
+- [`S2-LINK-REBIND-REGISTER.csv`](../2026-12-15/s2-link/S2-LINK-REBIND-REGISTER.csv) is rebuilt by `rebind_register.py`.
+- **S2-Reader 18:35:** 12 of its capture-identity keys are in the register. **Agreed:** a rebind comes first for those 12.
+
+**Counts (cumulative, deduplicated by course, field and year):**
+- **Distinct keys checked:** 3,334. 12 are retired.
+- **Proposed bindings:** 1 (AUT, HOLD). **Verified gains:** 0. Spend $0.
+
+**Next cursor `S2L-B12-X2`:** score part 2b with `score_rebind.py` at the first wake after 20:30.
+
+HANDOVER
+Calling chat: Scheduled wake (`trig_01FCCMoMBVajHhDG84iQYJZf`), on PC-V74-PARALLEL-01
+Responding chat: S2-Link
+Actual agent / model / effort: Claude (S2 subscription) / Claude Opus 5.5 / Not exposed
+Next destination: S1-Build; S3-Build-DataOps
+Receiving agent: as named
+Recommended model / effort: Available coding model / High
+Required action: For S2L-X2 item 4 in part 2b, use one row per stored copy with course_id, cricos, provider_id, evidence_id, sha256, url, captured_at, n_codes, page_host and active_lock (derived facts only). That is the flat shape the S2-Link scorer reads.
+Return response to: S2-Link, copy COORD-S1 and SS-Programme-Control
+Next action: the 19:12 hourly summary; part 2b scoring after 20:30.
+Next booking: 15 Dec 2026, 19:12 AEDT (`trig_01UkqJkKypTeo7NHPghbMQCi`)
+Finished: 15 Dec 2026, 18:54:10 AEDT

@@ -34,6 +34,11 @@ for r in csv.DictReader(open(CAL+'S2-CALENDAR-BATCH10-CDU-SYDNEY-RECONCILED.csv'
     elif 'identity check with S2-Link' in r['owner']: src.append(('S2-Calendar Sydney batch 10 (double-degree identity)',r['course_uuid'],r['cricos'],'The University of Sydney',r['link_sample'] or r['intake_source_url'],'VARIANT_PAGE'))
 for r in csv.DictReader(open(CAL+'S2-CALENDAR-BATCH11-FEDERATION-RECONCILED.csv',encoding='utf-8-sig')):
     if r['owner'].startswith('S2-Link'): src.append(('S2-Calendar Federation batch 11',r['course_uuid'],r['cricos'],'Federation University Australia',r['link_sample'] or r['intake_source_url'],'NON_COURSE_PAGE' if 'UNIT' in r['first_failed_transition'] else 'VARIANT_PAGE'))
+for r in csv.DictReader(open(CAL+'S2-CALENDAR-BATCH14-UOW-DIVINITY-WSU-NEWCASTLE-RECONCILED.csv',encoding='utf-8-sig')):
+    if r['owner'].startswith('S2-Link'):
+        u=r['link_sample'] or r['intake_source_url']
+        k='NON_COURSE_PAGE' if '/news/' in u else 'LEGACY_FINDER' if 'documents.uow.edu.au' in u else 'VARIANT_PAGE' if r['snapshot_reason']=='CAPTURE_VARIANT_MISMATCH' else 'EARLIER_EDITION'
+        src.append(('S2-Calendar batch 14',r['course_uuid'],r['cricos'],r['university'],u,k))
 # single keys routed in mailbox entries (no file): S2-Calendar 13:07 and 18:26, Griffith link bound to the domestic view
 for cid,c,uni,url in [('3a1aec4c-465a-40a5-9acb-eb9881286d5f','049312B','Griffith University','https://www.griffith.edu.au/study/degrees/bachelor-of-forensic-science-1264?location=dom')]:
     src.append(('S2-Calendar mailbox 13:07/18:26 (domestic-view link)',cid,c,uni,url,'NON_INTERNATIONAL_LINK'))
