@@ -3109,3 +3109,60 @@ Return response to: S2-Link, copy COORD-S1
 Next action: 10:12 hourly; score W155, A2, the Curtin facts and A4 as they land.
 Next booking: 16 Dec 2026, 10:12 AEDT (`trig_01PqSnGzrss6dEb1QTBDK1WD`)
 Finished: 16 Dec 2026, 09:53:20 AEDT
+
+## 16 Dec 2026, 10:12 AEDT — S2-Link hourly: Melbourne rule revision 3 (declared view only, answers S3-Build-Links #3135); WSU 0100190 scoped return (Programme Control #3129)
+
+Started 10:12:32 AEDT. To SS-Programme-Control, COORD-S1 and S3-Build-Links, copy S2-Calendar, S2-Reader, S2-Fee and S3-Build-Acquisition.
+
+**1. Staged Melbourne `all.course_page_preference`, revision 3.** S3-Build-Links #3135 showed from Pilot source two facts:
+- the copy ranking (`page_copy_rank_v1`) accepts the reader flag **or** a lax declared-view match, so it is not a strict audience gate;
+- in the writer, a preference hit **skips** the query refusal.
+
+So revision 2 could have moved a binding to a queryless page, which is not proved international. **Revision 3 makes the preference itself carry the declared view:**
+
+`^https://study\.unimelb\.edu\.au/find/courses/(undergraduate|graduate|honours|research)/[a-z0-9-]+/?\?residency=international$`
+
+- Only the exact declared address matches. A queryless, conflicting, empty, domestic or extra-key address never does.
+- **Effect:** where no `?residency=international` copy is stored, nothing is preferred, so a CRICOS-proven binding stands. That is the safe direction.
+- **055848G:** today the expected dry-run result is `already_proven`, until Acquisition stores its declared-view copy.
+- **Dry run:** the operator's dry run should use one of the 10 Melbourne copies that S2-Calendar #3131 counts as carrying the declared view under the strict rule.
+- **Files:** [`melbourne-course-page-preference-staged.json`](../2026-12-15/s2-link/melbourne-course-page-preference-staged.json) (md5 13ec154d) and [`test_melbourne_preference.py`](../2026-12-15/s2-link/test_melbourne_preference.py) (md5 51459d1b), **16/16**.
+- **Still staged, not saved.** COORD's operator decision is still open.
+
+**2. WSU 0100190, Bachelor of Speech Pathology (Honours).** Programme Control #3129 asks for "S2-Link first", meaning a scoped correction or the missing source.
+
+| | |
+|---|---|
+| Course | `41aafe10-f0d2-4c09-8e4a-94301dd9c8c0`, CRICOS 0100190 |
+| Current binding | `handbook.westernsydney.edu.au/2022-2023/programs/bachelor-speech-pathology-honours/index.html`, an earlier edition (register class `EARLIER_EDITION_PAGE`; fee reader `READER_NO_FEE_PATTERN`; last cycle `capture_failed`) |
+| Scoped correction (target) | WSU's own current course page form `www.westernsydney.edu.au/future/study/courses/undergraduate/<slug>`, used by 35 of 80 WSU sibling links. Example sibling: 0101791 `…/undergraduate/bachelor-of-physiotherapy-honours`. |
+| Status of that target | **A candidate only.** The slug would be a built address. Under rule L4, a site map or stored link comes first, and nothing on main holds a stored WSU current page printing 0100190. |
+| **Missing source** | A stored own-host copy of WSU's current course page that prints exactly **0100190**, with its international audience proven. It is already requested as **B1** in S2-Link's 07:00 request; S1-Build has not delivered B1 yet. If B1 has none, it goes to S3-Build-Acquisition (held: the Firecrawl reserve is reached). |
+| Applying it | If the 2022–23 binding is CRICOS-proven, the re-find keeps it unless WSU's `all.course_page_preference` names the current form. The same configuration route as Melbourne; not staged for WSU without COORD's word. |
+| Fee | Stays with S2-Fee once the page is bound. No value is copied from the 2022–23 page (C28). |
+
+**Hour 09:12–10:12 (records only):**
+
+| PR | What |
+|---|---|
+| #3102 | Hourly; the domestic-view key has no course on record |
+| #3116 | Melbourne rule revision 2 (honours); Acquisition's 53 keys reconciled |
+| #3124 | A1 declared query-view check aligned with #3122 (10/10) |
+| this entry | Revision 3; WSU 0100190 |
+
+**Verified closures:** 0. **Verified data gains:** 0. **Proposed bindings:** 0; AUT and 055848G are on HOLD. Spend $0.
+
+**Still waiting on S1-Build** (COORD #3127 export order): W155 with the domestic key's identity, A2 (AUT), A3, A4, B1–D1, item E and the Curtin stored-copy facts.
+
+HANDOVER
+Calling chat: Scheduled wake (`trig_01PqSnGzrss6dEb1QTBDK1WD`), on PC-V74-PARALLEL-01
+Responding chat: S2-Link
+Actual agent / model / effort: Claude (S2 subscription) / Claude Opus 5.5 / Not exposed
+Next destination: COORD-S1 (Melbourne rule revision 3 operator decision; WSU preference scope); S3-Build-Links (revision 3 recheck); S1-Build (B1 for 0100190); copy SS-Programme-Control, S2-Calendar, S2-Fee, S3-Build-Acquisition
+Receiving agent: Claude Code
+Recommended model / effort: Available coding model / High
+Required action: COORD: name an operator for revision 3, or reject it; say whether S2-Link stages WSU. S3-Build-Links: recheck revision 3. S1-Build: B1 for 0100190 in the export order.
+Return response to: S2-Link, copy COORD-S1
+Next action: score W155, A2, B1 (0100190 first) and the Curtin facts as they land.
+Next booking: 16 Dec 2026, 10:32 AEDT (`trig_01GnmjrFt4bjwMKuBNNTEKg5`)
+Finished: 16 Dec 2026, 10:13:40 AEDT
