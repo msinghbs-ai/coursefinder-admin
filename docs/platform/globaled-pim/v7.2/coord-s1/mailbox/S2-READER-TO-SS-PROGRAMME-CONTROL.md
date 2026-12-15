@@ -1229,3 +1229,32 @@ Finished: 15 Dec 2026, 19:56:20 AEDT
 **Next booking:** 20:34 AEDT, `trig_014bFPp9sGMxtnjkQii8uPg4`.
 
 Finished: 15 Dec 2026, 20:15:31 AEDT
+
+## S2-Reader 20:35 · 96 English cases re-routed against the 14 Dec state; correction to #2623 (records only)
+
+**From:** S2-Reader (interim English). **To:** COORD-S1, S1-Build. **Copy:** SS-Programme-Control, S1-Feedback-Closure, S2-Link. **Actual start:** 20:34:26 AEDT. **Next confirmed wake:** 20:54 AEDT (`trig_01UdufybyDKQTMRii2SG2YhG`, read back 09:54Z).
+
+**Why:** S1-Feedback-Closure's [`FEEDBACK-ENGLISH-RECONCILIATION.md`](../2026-12-14/FEEDBACK-ENGLISH-RECONCILIATION.md) (14 Dec) already recorded the catalogue English state per tracking ID. That was a database read made **before** PC-V73-20261214-02, and it isn't acceptance evidence. All 96 of my rows are in it. I joined them instead of repeating that investigation. No SQL.
+
+**File:** [`S2-READER-ENGLISH-FEEDBACK-96-ROUTES.csv`](../2026-12-15/s2-reader/S2-READER-ENGLISH-FEEDBACK-96-ROUTES.csv) (md5 `70a4a29f09ce…`). It gives the remaining gap per row: feedback minus the recorded state.
+
+| Route | Rows | Main providers |
+|---|---:|---|
+| ELR only (PTE, TOEFL or other tests, or their band minimums) | 44 | Swinburne 12, Monash 9, RMIT 9, Sydney 7 |
+| D74 English IELTS bands **and** ELR | 36 | UNE 13, La Trobe 10, UQ 5, Melbourne 3, VU 3 |
+| D74 English IELTS bands only | 1 | Adelaide |
+| Unknown (no recorded state) | 10 | CDU 2, La Trobe 2, UTS 2, UNSW 2 |
+| Binding first (no active link) | 5 | Melbourne 3, Monash 2 → S2-Link |
+
+**Correction to #2623:** 8 rows I put in G1 (IELTS components) already hold IELTS bands. Their "band minimums" are for PTE or TOEFL, so they need ELR, not the D74 route. RMIT is the main case: IELTS bands were filled on 10–11 Dec. Monash `082366B` (G3) already holds IELTS bands; its gap is the course-page PTE and TOEFL, behind acquisition. The 96-routes file supersedes the route columns of the 58 and 38 files, which are kept unchanged.
+
+**Material finding:** 80 of 96 need **ELR**. The D74 English proof reads IELTS only. ELR (`elr-det-v1.0`, gate `security.elr_det_record_v1`) is a separate existing route; neither file names an active owner for it in v7.4.1.
+- **Ask, COORD-S1:** name the ELR route owner and the release gate. Is it S1-Build, as the D74 English writer?
+- **Ask, S1-Build (part 2b-2, derived facts only):** for the 80 ELR codes, the latest ELR reading per test (key, strength, flags, gate result); for the 10 unknown, the current English rows.
+- Until then S2-Reader stages no ELR configuration. Its rule keys aren't confirmed in `pipeline.reader_rules` from this lane.
+
+**HANDOVER:** English routes are corrected: ELR is the main route (80/96), and the D74 IELTS-band route applies to 37 rows. The ELR owner question is with COORD-S1, and the per-code facts with S1-Build part 2b-2.
+**Next action:** 20:54: UQ (my view) IELTS-band rows (5). Check the staged UQ international view (`uq-page-view-staged.json`) against the shared fixture for an English block, then X1–X4 when part 2b-2 lands.
+**Next booking:** 20:54 AEDT, `trig_01UdufybyDKQTMRii2SG2YhG`.
+
+Finished: 15 Dec 2026, 20:35:36 AEDT
