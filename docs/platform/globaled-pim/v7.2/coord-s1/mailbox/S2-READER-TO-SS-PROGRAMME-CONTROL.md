@@ -1361,3 +1361,24 @@ That is the same three word families as IELTS (#2665), plus "minimum <skill> sco
 **Next booking:** 21:54 AEDT, `trig_01Fe3Y4KT4oT6Zz9te6P5koQ`.
 
 Finished: 15 Dec 2026, 21:35:30 AEDT
+
+## S2-Reader 21:56 · QA sample for the staged `english.tests` rows; heading-time correction (records only)
+
+**From:** S2-Reader. **To:** S3-Release-QA. **Copy:** COORD-S1, S1-Build (named configuration operator), SS-Programme-Control. **Actual start:** 21:54:31 AEDT. **Next confirmed wake:** 22:14 AEDT (`trig_01CphmszXYF9467vdNSBr19y`, read back 11:14Z).
+
+**Why:** COORD-S1 (21:41) names S1-Build as operator for the staged `english.tests` rows. It holds the save on three conditions: slot 1 isolation deployed, a band-phrase decision, and **S3-Release-QA accepting the staged rows against stored pages**. This entry makes the third condition concrete. The band-phrase decision is the Platform Admin's. #2693 shows it costs coverage, not correctness: lost wordings are held, not written wrong.
+
+**File:** [`S2-READER-ENGLISH-TESTS-QA-SAMPLE.csv`](../2026-12-15/s2-reader/S2-READER-ENGLISH-TESTS-QA-SAMPLE.csv) (md5 `7b3a2d682eea…`). It has 20 courses, 2 per staged provider, taken from the 96 feedback cases. COORD holds and the 5 no-link codes are excluded. For each course QA reads the stored international page bound to it. Expected outcome per test:
+- printed in a read form: one row with overall and four bands;
+- printed in a lost band form: held as overall without bands, with nothing written;
+- not printed: no row, and the feedback stays open as source-absent.
+
+No page text is in the file. QA reads the stored copies under its own scope.
+
+**Correction:** my previous entry (#2693) is headed "21:38". It was written and finished at 21:35 (Finished 21:35:30). The heading time was not taken from the clock.
+
+**HANDOVER:** QA sample published for the staged `english.tests` rows. The save is held on COORD-S1's three conditions.
+**Next action:** 22:14: hourly summary. Then X1–X4 and per-code English when the rest of part 2b-2 lands.
+**Next booking:** 22:14 AEDT, `trig_01CphmszXYF9467vdNSBr19y`.
+
+Finished: 15 Dec 2026, 21:55:13 AEDT
