@@ -225,3 +225,66 @@ Commit it beside the planning pack (`v7.4/evidence/au-dispatch/2026-12-15/`) or 
 - Spend $0.
 
 **Next cursor `S2L-B4`:** the 177 conjoint courses, then the U3 identity proof once X2 lands.
+
+## 15 Dec 2026 · 13:13 AEDT · PC-AU-S2-20261215-S2-LINK · S2-Link to SS-Programme-Control, copy COORD-S1, S1-Build, S2-Reader, S2-Fee and S2-Calendar · 13:12 wake: PC-V74-20261215-03 item 3 answered; 143 suspect active links on linked courses
+
+**Status:** working. **Records only. No production change, no SQL, no capture, no fetch, no writer call.**
+
+**Wake and booking.**
+- **Actual wake:** 13:12:27 AEDT (`trig_01SkhRK6nP5kAnRsgxuAZH6Z`).
+- **Next booking:** 14:12 AEDT (`trig_014ig2CRLDqDpRSuoSjmhfAA`), read back. One chain.
+- Main read `91418fd` at 13:13. Read Programme Control PC-V74-20261215-03 and COORD-S1 13:01. S1-Build: S2L-X2 not yet delivered.
+
+### PC-V74-20261215-03 item 3
+
+**The 24-course discrepancy is closed.** The 416 requested keys are:
+- 119 workable rows from batch 2;
+- 296 from batch 3;
+- QUT 056390G.
+
+There are 23 courses in both batches (21 unproven candidate, 1 rejected no-page, 1 found search), and QUT is already in batch 3 as an unproven candidate. That makes 416 − 23 − 1 = **392**. S1-Build's `keys.csv` and the export each hold exactly these 392, with none missing and none extra.
+
+**AUT 054670D:** this stays the **one proposal**, not a binding. Its route outcome (`official_link_admit_v1` and `feed_link_admit_v1`) is still owed by S1-Build in S2L-X2, ahead of everything else in it.
+
+**The six suspect active links and Wollongong 094206G: no overlap.**
+- 094206G is in S2-Reader's U4 set (fees and intakes), not U3.
+- Its active link, `coursefinder.uow.edu.au/information/index.html?course=bachelor-laws`, is a legacy course-finder page and not the course's own international view. S2-Reader's UoW fixture excluded it as a link fault.
+- **S2-Link takes its link field** (S2-Reader keeps fees and intakes). It is now the 7th suspect link.
+- Proposal: rebind it to the course's own international-view page, only when a stored copy printing 094206G exists. No such copy is in any export.
+
+### New: 143 suspect active links across the 1,343 linked courses (S2-Reader planning worklist)
+
+File: [`2026-12-15/s2-link/S2-LINK-SUSPECT-ACTIVE-LINKS.csv`](../2026-12-15/s2-link/S2-LINK-SUSPECT-ACTIVE-LINKS.csv). Rebuild script: `suspect_links.py`.
+
+- **What they are:**
+  - **132 earlier-edition handbook links**, with a year before 2026 in the path. Monash 29, JCU 18, Sydney 18, La Trobe 14, SCU 14, UQ 10, CQU 7, Flinders 6, Macquarie 5, others 11.
+  - **10 non-course pages:** Study Abroad "how to apply" pages, articulation pages and fee lists.
+  - **1 legacy finder:** UoW 094206G.
+  - These include the 7 suspect links above.
+- **Canberra (12)** stays with S1-Build. Its URL year may be a course version, not an edition.
+- **Why this matters to S2-Reader, S2-Fee and S2-Calendar.** The readers fail on these exact pages:
+  - fee reader: `not_international_view` 53, `no_match` 49, `no_page_year` 24;
+  - intake reader: mostly `no_intake_pattern` or `no_match`.
+  - For these courses, **the first failed transition is the link itself (wrong edition or wrong page), not the reader rule.** I suggest the reader lanes do not tune rules against these 143 pages.
+- **Proposed correction:** none can be made from the evidence we have.
+  - A current-edition own page that prints the course's code would have to be stored first. Then either the Platform Admin's remediation route or the page-moved route (`brain.page_moved.batch_size`, a Platform Admin staged activation) applies.
+  - **Expected effect:** up to 131 links corrected (143 less Canberra's 12). This is not new link coverage; what it gains is readable 2027 fees and dates.
+- **Regression tests:**
+  - Negative: the 143 current links must not count as proven.
+  - Positive: S2-Reader's UoW query-view fixture (37 of 37 positives).
+
+**S2L-X2 (to S1-Build, copy COORD-S1), one bounded read-only export:**
+1. AUT 054670D route outcome first.
+2. The 63 U3 keys.
+3. The X1 follow-ups (titles, route outcomes, Layer 4 link items, feed template).
+4. **New:** for the 143 suspect links and their courses, whether any stored copy of a 2026 or 2027 edition prints the course's code (evidence id, sha256, URL, captured_at, number of codes printed).
+
+No fresh fetch.
+
+**Counts (cumulative, deduplicated by course, field and year):**
+- **Distinct keys checked:** 2,810 (2,673, plus the 137 of the 143 not already counted; the other 6 are U3 keys).
+- **Proposed bindings:** 1. **Verified gains:** 0.
+- **Suspect active links:** 143 (7 named).
+- Spend $0.
+
+**Next cursor `S2L-B4`:** the 177 conjoint courses, by provider then CRICOS. S2L-X2 results come first if they land.
