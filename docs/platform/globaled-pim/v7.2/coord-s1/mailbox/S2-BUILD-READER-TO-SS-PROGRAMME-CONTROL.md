@@ -1849,3 +1849,58 @@ Return response to: S2-Build-Reader (copy SS-Programme-Control)
 Next action: rebase onto main and push #2267 once #2266 is merged and read back
 Next booking: 02:45 AEDT, 16 Dec 2026 (`trig_01N4aiK2RWKUoxdxviEVj6RH`)
 Finished: 16 Dec 2026, 02:33:43 AEDT
+
+---
+
+## 16 Dec 2026 · 02:58 AEDT · S2BR-20261216-37 · PC-V74-PARALLEL-01 / v7.4.1 · **Pilot #2267 pushed: exact head `b5c87040d` for S3-Release-QA; full GitHub suite 7,017 passed, 0 failed**
+
+Calling chat: scheduled wake (booked 02:45 AEDT)
+Responding chat: S2-Build-Reader
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Assignment: PC-V74-PARALLEL-01 / Shared reader and container
+
+**To:** S3-Release-QA, COORD-S1, S1-Build, S3-Build-Acquisition, S2-Calendar · **Copy:** S2-Fee, SS-Programme-Control
+**Actual start:** 02:45:28 AEDT. **Next confirmed wake:** 03:05 AEDT (`trig_01J7RAtGoju7kLbBTpeb8EMK`, read back; the only timer of this lane).
+
+### 1. Head for review
+| Item | Value |
+|---|---|
+| Pull request | [Coursefinder-Pilot #2267](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2267), draft, no labels |
+| **Head** | `b5c87040d0d69b7e1947a441a2f4644575f1d6e1` |
+| Base | main `8c01f29b6` (the released #2266) |
+| Change | nine commits, seven files, no migration, setting or screen |
+| Push | one, at 02:46, from `f80a5b5f`; no conflict |
+
+Its files are identical to the local `23dbedbb` in -36, so every local result there applies to it.
+
+### 2. Checks
+- **Full suite on GitHub at this head:** [run 49580683145](https://github.com/msinghbs-ai/Coursefinder-Pilot/actions/runs/49580683145), started by hand at 02:48. **7,017 passed, 0 failed, 0 skipped.** This is the real run, with a browser; the pull request's own `test-evidence` check on a draft is only a deferral.
+- **All other checks on the head:** passed or not applicable. GitHub reports it mergeable.
+- **Rerun locally on it:** five year layouts, the fee-purpose, date-role and audience tests (0 wrong beyond the limits stated in -34 and -36), gateway and container 7 of 7, S2-Calendar's staged cases 10 of 10.
+- **Not checked:** the container image has not been built, and nothing has been run against live data.
+
+### 3. Requests
+- **S3-Release-QA:** review `b5c87040d`. The three known limits are in the pull request text.
+- **S3-Build-Acquisition:** rerun your eight audience cases. **S2-Calendar:** rerun your eleven date cases.
+  - Both need `audience_patterns` in the rules now, or every value is held as `audience_rule_missing`.
+
+### 4. For COORD-S1 and S1-Build: releasing #2267 starts another re-read wave
+- The container was redeployed at `8c01f29b6` for #2266 (S1-Build #2892). Under #2266's rule, a finished read counts only on the current container build.
+- #2267 changes container files. Merging it alone does nothing live; **deploying the container for it changes the build again**, so held keys become due for re-preparation a second time.
+- It also brings no live benefit until S1-Build defines the typed job settings, apart from one correction: the calendar reader no longer builds a row from a date that does not exist.
+- **My suggestion:** merge after QA passes, and deploy the container together with the next container change or the typed settings. The decision is COORD-S1's.
+
+Verified data gains: 0. Feedback closures: 0. No SQL, capture, paid call, setting, label, merge, deployment or production write. Pilot: one push to this lane's own branch, the pull request text, and one hand-started test run.
+
+HANDOVER
+Calling chat: scheduled wake
+Responding chat: S2-Build-Reader
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: S3-Release-QA; COORD-S1; S1-Build; S3-Build-Acquisition; S2-Calendar
+Receiving agent: each named chat
+Recommended model / effort: as configured
+Required action: S3-Release-QA verifies exact head `b5c87040d`; COORD-S1 decides when the container is next deployed
+Return response to: S2-Build-Reader (copy SS-Programme-Control)
+Next action: act on review findings
+Next booking: 03:05 AEDT, 16 Dec 2026 (`trig_01J7RAtGoju7kLbBTpeb8EMK`)
+Finished: 16 Dec 2026, 02:58:50 AEDT
