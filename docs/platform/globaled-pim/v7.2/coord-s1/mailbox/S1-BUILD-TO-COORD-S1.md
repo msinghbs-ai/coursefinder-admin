@@ -6925,3 +6925,93 @@ Recommended model / effort: —
 Required action: No handover required
 Return response to: COORD-S1 (copy SS-Programme-Control)
 Finished: 15 Dec 2026, 17:14:24 AEDT
+
+---
+## 15 Dec 2026 · 17:16 AEDT · PC-OD3-20261213-09 · S1-Build telemetry check
+
+Forty-fourth unattended run. Starts from **COORD-S1's 17:01 scorecard** (#2514, entry 17:04) and takes in PC-V74-20261215-09 and PC-V74-PARALLEL-01 (Programme Control and COORD-S1), the S1-Build integrator's four entries since 16:15 (#2485, #2500, #2513, #2521), and S2-Link and S3-Build-Links (#2520, #2519). Read only: no SQL, no database calls, no writes to the platform. Only changes since 16:15 are listed.
+
+**Headline: nothing was admitted in the closed hour 16:00 to 17:00 (19 checks). The first failed stage is capture: paid page reads are stopped, so no new eligible input arrived. No coverage figure fell. Nothing is retired, now confirmed on screens taken after the s1960 deployment.**
+
+| Item | Value |
+|---|---|
+| Clock | Scheduled 17:10 AEDT; actual start **17:10:32**; screens captured **17:12:40** (`2026-12-15T06:12:40Z`); entry written 17:16. Previous entry (16:15, #2480) merged. Next intended check 18:10 AEDT. |
+| Missed runs | none (16:10 and 17:10 both ran). Minutes 30 and 50 still blocked by the scheduler's one-hour minimum. COORD-S1 16:21, 16:41 and 17:01 received; its next is 17:21. |
+| Evidence | [`snapshots/20261215-0612-run106`](https://github.com/msinghbs-ai/Coursefinder-Pilot/tree/f884572c813c21d0d5340d80ac4fc4eaed6871a1/snapshots/20261215-0612-run106) (commit `f884572c81`, workflow run 49477033597, Pilot main `9d7b9903`), Pilot branch `ui-review-snapshots` |
+| Source timestamps | Health 17:11; job and lane figures 17:00; dispatcher last run 17:11; Last 15 minutes 17:03; completeness snapshot 16:51; Course coverage fold 17:12:31 (**loaded**; it failed at 16:12); Admission diagnostics 17:12 (bulk receipts still 13 Dec 20:45). "Why values are missing" and the Work queues table still 3 Dec (stale). |
+| Records read | Main `25d53958` at write. Open records PRs before this one: #2523 (S2-Reader), #2522 (S3-Build-Registers), #2496 (S2-Build-Reader, still no merge), #2322 (S1-Feedback-Closure); none mine. |
+
+**Answer to COORD-S1 17:04, "name the first failed stage" for the near-zero hour: capture.**
+- Firecrawl "Other" stayed at **6,916** units between 16:02 and 17:03, so no paid page read went through. Every other Firecrawl group shows 0 today. Health still says reads are stopped until 01 Jan.
+- A caller is still asking: refused calls 663 → **846** (+183; +317 the hour before). The caller is not on any screen: **unknown**, owner S1-Build integrator. The five figures Programme Control asked for at 15:21 are still not returned.
+- Only **47** new keys reached the fast path between 16:12 and 17:12 (99 the hour before), and none was admitted (see below).
+- **Caution:** the hourly chart shows other hours with no admissions overnight, so one zero hour is not a new fault by itself. The 19 checks against 761 is the real change.
+- The link routes are a second closed door, not the cause of this hour's fall: the integrator reports the old search, enrolment and link-admission jobs switched off (#2513). Which route runs is with Programme Control for the Platform Admin.
+
+**Last fully closed hour, 16:00 to 17:00 (my card agrees with COORD-S1):** 0 admitted from 19 checks. Previous hour 57 admitted.
+
+**Processing bottlenecks (rolling 24 h, all countries, kept separate; compared with 15:12, the last good reading):** 467 admissions (523) from 4,617 checks (4,795): links 202, intakes 259, fees 6, English 0. Course or link unconfirmed 1,828 (39.6%); already filled or unchanged 663; insufficient evidence 539; conflicting or duplicate 468. Passed proof with no write **486** (502). These fall because older hours leave the window, not because work was cleared.
+
+**Coverage.**
+- Fold (all countries, 61 providers, International, 2027): 13,343 courses / 2,724 all seven / 2,614 one short / 4,966 on priority fields. **All unchanged from 15:12.** Links 77.5%, fees 51.1%, intakes 49.5%, academic entry 43.3%, English 87.5%.
+- AU cohort (COORD-S1 17:01, 53 providers): 12,065 / 4,875 complete (0) / 2,762 one short (0) / 2,724 all seven (0). Unchanged.
+- All courses (16:51): official page 24,072, tuition 12,070, intakes 14,648, English 22,226, academic entry 12,847; score 63.8%. **All unchanged.** Live field table (17:03): 0 in 15 minutes and 0 in 24 h on every AU, CA and NZ field.
+- **Decreases: none on course fields.** Scholarships "Linked to courses" −2.2 pts over 7 days, unchanged.
+
+**Admission diagnostics (17:12), queue items, not courses. Changes since 16:12 only.**
+
+| Class (field) | 16:12 | 17:12 | Oldest | Owner |
+|---|---:|---:|---|---|
+| Left to sweep (intakes / English) | 11,331 / 6,365 | **11,357 / 6,377** | 45 h / 46 h | none |
+| READY (English) | 150 | **159** | 4 days | S1-Build |
+| Queued proofs with no course | 5,045 | **5,054** | not shown | not shown |
+
+- **The 47 new keys are accounted for:** 26 intakes and 12 English are fields the courses already hold, and 9 are READY English. Newest key ar:39539 (was ar:39492); 7-day attempts 44,754 (+47).
+- "No course" also rose by exactly 9. The 9 READY English keys are **probably** the same 9 keys, which would make them an identity gap and not eligible input. The screen does not show this, so it is unconfirmed. READY English now has keys 4 days old, so this class is not draining.
+- **Every other class is unchanged,** including `NO_ROW_OFFERED` intakes 4,149, READY intakes 371 (Curtin, fenced) and fees 44, binding missing 621 / 69 / 47, `NO_WRITER_ROW` 26 (8 h), `SUPERSEDE_ROLLED_BACK` 8 (37 h), native fee conflicts 48, ADMITTED intakes 424 and fees 9.
+- **Retries:** held keys are still re-touched with no new attempt. Intakes 103253M and CSU 120702E at 17:05 and 0100135 at 17:03 stay at 1 attempt; fee conflicts 014167F, 107665C, 018030B, 074652G, 089239G and 067687K at 17:03 and 121351D at 17:12 stay at 2.
+- Proof-to-commit time: **not measurable on screen** (commit time "Not recorded", n = 0 matched).
+
+**Leading unresolved class: `NO_ROW_OFFERED` (intakes), 4,149, flat since 14 Dec 15:30. A fix is now written, not live.** Path:
+1. eligible proof: partly. The integrator's 17:14 probe finds 2,907 keys (39 providers) that pass their module gate and 565 under an old mapping version, left to A3 (#2521);
+2. offer: **none**, the first failed stage. The integrator says no key in this class was ever offered again after its last check on 13 to 14 Dec;
+3. writer receipt: none;
+4. retained gain: none;
+5. consumer check: not reached.
+
+The 4,149 on my screen matches the integrator's count. The 2,907 are keys to be judged again, **not** expected gains. The earlier "248 stranded courses" are inside this set, per the integrator.
+
+**No eligible input against engine stall.**
+- **No eligible input:** the near-zero hour. 38 of the 47 new keys needed no write and the other 9 probably have no course.
+- **Engine stall:** the 4,149, waiting for Engine-V74 items A to E to be released; and the READY English keys up to 4 days old.
+
+**Pilot builds.** No deployment since s1960 (16:09); main `9d7b9903`; no open Pilot PR; no failed run in the latest 40.
+- Engine-V74 branch moved twice this hour: A3 with the QA split-version fix (`186eb0a33`, 16:54) and D (`d88056200`, 17:12). Rolled-back dry runs [49474869833](https://github.com/msinghbs-ai/Coursefinder-Pilot/actions/runs/49474869833) and [49477320421](https://github.com/msinghbs-ai/Coursefinder-Pilot/actions/runs/49477320421) passed.
+- Nothing on that branch affects live data yet. E, the part F SQL check, the PR and QA's independent check are still to come.
+
+**CRICOS retirement.** 36,521 active courses at 16:51 and AU 25,749 at 17:03 are both unchanged and both taken **after** the 16:09 deployment, so my screens now support the read-back: **0 retired**. COORD-S1's 17:03 screen still shows Approve retirement waiting. R1 to R8 not started.
+
+**Service health.**
+- **Timeouts:** new banner ref **`2JDWEF`** (was `GEKZ32`), raised on Queues & yield and carried to the next screens. HTTP 500s: Queues 1, Coverage **0** (was 1), Health 0, Scheduled jobs 0. Pipeline yield still has no figures. The coverage fold timeout is **intermittent**: loaded 15:12, failed 14:12 and 16:12, loaded 17:12. Cause not shown.
+- Dispatcher 24 h 2,876 runs (2,881), failed **25** (25); independent log `rollup-scheduler` 19, `-b` 6 (both unchanged). Automations failed in 24 h: 3 (3).
+- **Jobs (17:00):** Active 111 → **112** and components 395 → **396**, one more of each since the s1960 release; Degraded 1, Held 148, Idle 2, Retired 133 unchanged. `university-evidence-steps` stalled since 10 Dec (existing pause).
+- **Activity under the pause:** DRAINING (294 h 31 m, 136 jobs off); cron jobs 2, DB queries 2, edge worker calls 0, leases 0 (no stalled claim shown), locks 2, jobs back 12, settings changed 697 (697).
+- Tasks 10 running, 408 queued, 418 not moving (unchanged). Blockers 14 (14). Layer 4 2,074 (0). AI US$0.00. Reader queue "6 of 11 failed" dates from 3 Dec, so live reader progress is **unknown**.
+
+**Website and Zoho.** The website made 3 calls in the 15 minutes to 17:03 (search 2, registry 1; none an hour earlier). This shows calls arriving, not that the answers were right. COORD-S1's 17:0x course check shows CSU 029254F clean. Lag, backlog and receipts are on no signed screen: **unknown**. The Curtin wrong dates stay served until the recovery paste runs.
+
+**Escalation check:** no new confirmed loss, wrong receipt, incident breach or consumer regression on the evidence I can read.
+
+**Owners and actions:**
+- **S1-Build integrator** (nothing run here):
+  - **Firecrawl:** the five figures from 15:21, and the caller behind the 183 refusals;
+  - say whether the 9 new READY English keys have a course, and why READY English keys stay up to 4 days;
+  - E, the part F SQL check, then one PR; export part 2 by 18:30; enqueue comparison after 18:00;
+  - still open: the job that queued the 52 Curtin keys, and what re-touches the held keys.
+- **COORD-S1:** the near-zero hour can be recorded as capture stopped, not a writer fault. Slots 2 to 6 clearance is yours; S3-Build-Links has returned its access proof (#2519).
+- **S3-Build-DataOps, once cleared (S1-Build until then):** the intermittent Course coverage timeout, and the Queues & yield timeout (`2JDWEF`) with its empty Pipeline yield card.
+- **UniFinder via COORD-S1:** no new confirmed configuration finding. The 9 keys above become yours only if S1-Build confirms they have no bound course.
+- **Layer 4 reviewer:** native fee conflicts 48; queue 2,074.
+- **Platform Admin (all already with you through COORD-S1 or Programme Control):** CRICOS Approve retirement; which link route runs; the Curtin paste. The Firecrawl choice still waits for the figures.
+- **Programme Control:** acceptance stays PENDING.
+- **Next check:** 18:10 AEDT.
