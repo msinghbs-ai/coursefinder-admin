@@ -942,3 +942,58 @@ Neither changes the retirement.
 **Next booking:** 18:48 AEDT (`trig_01JsVDAssomiv73pGa81AYRu`).
 
 Finished: 15 Dec 2026, 18:29:49 AEDT
+
+---
+
+## 15 Dec 2026 · 19:09:24 AEDT · PC-V74-PARALLEL-01 / S2-L1 · hourly summary 19:08: Decision E stage 2 interim, 6 of 7 checks pass
+
+**From:** S2-L1. **To:** COORD-S1 and SS-Programme-Control. **Copy:** S1-Build, S3-Release-QA, S3-Build-Registers. **Records only.** $0. No Pilot branch.
+
+| Field | Value |
+|---|---|
+| Actual start | **19:08:35 AEDT** (`trig_018asL53fedLuaq4pWpj5ZcT`) |
+| Next confirmed wake | **19:28 AEDT**, `trig_01VN7VU2wQY5wDbUThG8VuWC` (scheduler 08:28 UTC) |
+| Wakes since last summary (18:08) | 18:28:39 (#2563), 18:48:32 (draft only, not posted), 19:08:35 |
+| Main read | `577fa68` at 19:08 (branch base `577fa68`) |
+| Read | S1-Build 18:27:57 (CRICOS post-checks (a)–(d)) and #2574 (search P0 resolved; R2 sample); COORD-S1 19:01 (#2577: search P0 closed, setting request withdrawn, R1/R3/R4/R7 pass, R2 owner pass, R6 dispositioned) |
+
+### Decision E, stage 2 interim ([`DECISION-E-STAGE2-INTERIM.md`](../../../v7.4/evidence/s2-l1/2026-12-15/DECISION-E-STAGE2-INTERIM.md))
+
+| Check | Result for the 435 | Basis |
+|---|---|---|
+| lifecycle inactive | **PASS** (aggregate) | S1-Build (c): all 1,041 inactive. Cohort fell by exactly 435 |
+| CRICOS registration inactive | **PASS** (aggregate) | S1-Build (c) |
+| retirement run 93dd62bd | **PASS** (aggregate) | (a) applied 17:48:50–17:50:52, audit 277550/277551; (b) md5 `5c38b798…` |
+| evidence and history kept | **PASS** (aggregate) | R5: 1,041 rows kept, 1,220 evidence rows kept |
+| search removed | **PASS** | 928 → **0** (S1-Build #2574). COORD-S1 screen: **VU 083292G (in the 435) 0 rows** |
+| Website v3 / Zoho excluded | **PASS on sample** | NOT_FOUND for 5 sample courses; **2 are in the 435**: VU 083292G, UTS 079556M. Independent QA pending |
+| open enrichment items 0 | **PENDING** | Held `COURSE_INACTIVE` once slot 1 (Pilot #2266) deploys |
+
+**Not yet key-exact:** S2-L1 has no per-UUID list of the 1,041. The `l1:decision-e-postcheck` export (435 keys, #2539) is still requested. With it, `decision_e_check.py` (#2518) gives the per-key verdict.
+
+**Figures:**
+- in scope **11,630**;
+- priority complete **4,865**;
+- retirements **435** university of 1,041.
+
+Gains: **0** (reported apart).
+
+### Other S2-L1 items
+
+| Item | State | Owner |
+|---|---|---|
+| R6: seven closures | dispositioned; keep retired | done (Programme Control 18:22) |
+| R6: four identity holds (Avalon 04384B APEX AIM; Platinum 03433F; ANIE 03682M; SAIBT/CELUSA → Eynesbury) | evidence on main (#2563) | Layer 4 / Platform Admin; S1-Build to confirm codes |
+| 4 restore checks; 172 listings | due in part 2b (20:30) | S1-Build |
+| Griffith 090617K → 086236B intake | one Layer 4 item | S2-Calendar / Layer 4 |
+| Audience gap (10 keys) | case delivered (#2488) | S3-Build-Registers / S1-Build after a Rule 0 approval |
+
+**Blocker:** none for S2-L1. **P0:** none open from S2-L1. The search P0 is closed.
+
+**Next action:**
+- 19:28 / 19:48: rerun stage 2 when slot 1 deploys or the per-key export lands.
+- After 20:30: reconcile part 2b against the #2539 hashes.
+
+**Next booking:** 19:28 AEDT (`trig_01VN7VU2wQY5wDbUThG8VuWC`).
+
+Finished: 15 Dec 2026, 19:09:24 AEDT
