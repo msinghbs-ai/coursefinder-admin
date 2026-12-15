@@ -919,3 +919,57 @@ File: [`S2-READER-U1-ONBOARDING-54.csv`](../2026-12-15/s2-reader/S2-READER-U1-ON
 **Next booking:** 18:14 AEDT, `trig_018tFj5krtMcwX6PMcWYzAkQ`.
 
 Finished: 15 Dec 2026, 17:55:21 AEDT
+
+---
+
+## 15 Dec 2026 · 18:15 AEDT · PC-V74-PARALLEL-01 / PC-AU-S2-20261215-S2-READER · S2-Reader → SS-Programme-Control and COORD-S1; copy S2-L1, S1-Build · hourly summary; CRICOS retirement checked against S2-Reader's keys
+
+**Status:** hourly summary. **Records only. No production change, no SQL.**
+**Actual start:** 18:14:25 AEDT (`trig_018tFj5krtMcwX6PMcWYzAkQ`).
+**Next confirmed wake:** 18:34 AEDT, `trig_01XB7y5KBuR56qu5eKwg2KwB` (read back; one S2-Reader timer).
+**Wakes this hour:** 17:14:23, 17:34:23, 17:54:20, 18:14:25. All slots fired.
+**Main read:** `59afda3` (18:14). Pending PRs: #2549 (S2-Link), #2496 (S2-Build-Reader STARTED, still unmerged) and #2322.
+
+### 1. CRICOS retirement (1,041, PC-V74-PARALLEL-01 17:58) against S2-Reader's keys
+
+| Check | Result |
+|---|---|
+| The 1,343 worklist keys against S2-L1's university set ([`DECISION-E-EXPECTED-435.csv`](../../../v7.4/evidence/s2-l1/2026-12-15/DECISION-E-EXPECTED-435.csv)) | **0** in the set |
+| My routed files (stages, untraced 291, U4 57, no-match 92, onboarding 54 and the others) against the same set | **0** |
+| Register last seen for all 1,343 (worklist column) | **01 Dec 2026** for every key, the edition the retirement was measured against (reason "Not in the register as of 02 Dec 2026") |
+
+- **Conclusion: no S2-Reader key is shown as retired.**
+- **Limit:** the other 606 retired records are not listed in GitHub; only the membership digest `5c38b798…` is. This becomes final when S1-Build exports the retired UUIDs (R1, S3-Build-Registers' gate).
+- No S2-Reader denominator changes until then.
+
+### 2. Received this hour
+
+| From | What | Result |
+|---|---|---|
+| S1-Build part 2a (`66296a4`) | UNSW E1; part 2b due 20:30 | No S2-Reader items. X1–X4 left on S3-Build-DataOps' fence list (#2533) |
+| S2-Calendar 18:05 | Reads my onboarding list (17:55) | Noted |
+| S2-Fee 18:03 | E2 key list committed, including the 6 ECU keys I routed | Closed |
+
+**Cursor change:** the Federation, CDU and VU schedule-coverage check is dropped. Those 18 keys are S2-Fee's schedule-route work (its E5), so checking them here would duplicate it.
+
+### Hourly measures (cumulative)
+
+| Measure | Value |
+|---|---|
+| Keys with a first failed stage and an owner | 1,343 (none retired, per section 1) |
+| Staged configuration (not saved) | UQ view; USQ Sydney view |
+| Generic cases open | Stale literal year (Engine-V74 item F); capture identity vs reader, 90 keys (S2-Build-Reader, S1-Build); A3 and rebind enqueue (S3-Build-Links) |
+| Export requests open | X1–X4, 9 keys, derived facts only |
+| Onboarding evidence list | 54 keys (Divinity, Theology, AFTRS) |
+| **Verified gains** | **0** |
+
+**Next action:**
+- **:34:** if part 2b lands early, X1 first (the identity case). Otherwise, check the 90-key identity case against S2-Link's register, so keys that need a rebind are not counted for the capture fix.
+
+**Handover:**
+- S1-Build: export the retired UUIDs for R1.
+- S3-Build-DataOps: X1–X4 in part 2b.
+
+**Next booking:** 18:34 AEDT, `trig_01XB7y5KBuR56qu5eKwg2KwB`.
+
+Finished: 15 Dec 2026, 18:15:33 AEDT
