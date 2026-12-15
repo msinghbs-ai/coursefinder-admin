@@ -973,3 +973,36 @@ Finished: 15 Dec 2026, 17:55:21 AEDT
 **Next booking:** 18:34 AEDT, `trig_01XB7y5KBuR56qu5eKwg2KwB`.
 
 Finished: 15 Dec 2026, 18:15:33 AEDT
+
+---
+
+## 15 Dec 2026 · 18:35 AEDT · PC-V74-PARALLEL-01 / PC-AU-S2-20261215-S2-READER · S2-Reader → SS-Programme-Control and COORD-S1; copy S2-Build-Reader, S1-Build, S2-Link · correction: capture identity fix candidates are 66, not 78
+
+**Status:** material correction. **Records only. No production change, no SQL.**
+**Actual start:** 18:34:27 AEDT (`trig_01XB7y5KBuR56qu5eKwg2KwB`).
+**Next confirmed wake:** 18:54 AEDT, `trig_01Sbow3f5wNKu9ngY3BwkGxd` (read back; one S2-Reader timer).
+**Main read:** `d1af10d` (18:34). Pending PRs: #2565 (S2-Link, read for its register), #2564 (S1-Build), #2496 (S2-Build-Reader STARTED, still unlabelled and unmerged) and #2322.
+**Part 2b:** not on main yet (due 20:30), so X1 is not available.
+
+### The 90-key capture identity case against S2-Link's register (#2565, 661 courses)
+
+File: [`S2-READER-IDENTITY-90-VS-REGISTER.csv`](../2026-12-15/s2-reader/S2-READER-IDENTITY-90-VS-REGISTER.csv).
+
+| Group | Keys | Meaning |
+|---|---:|---|
+| In S2-Link's register (class `EARLIER_EDITION` 9, `EARLIER_EDITION_PAGE` 3): Southern Cross 5, ACU 3, CQU 3, JCU 1 | 12 | **The binding is an earlier edition, so a rebind comes first.** The identity fix would not help them; Programme Control item 3 rules out tuning against those pages. |
+| Not in the register, link verified | **66** | **The real candidates for the identity fix:** UNSW, ANU 14, VU 12, Flinders 10, Wollongong 5, and others |
+| Not in the register, link not verified | 12 | Only after link verification |
+
+- **Correction:** my 16:34 and 17:14 entries said the fix could move "up to 64" and then "up to 78" keys past capture. **The figure is up to 66.** The 12 earlier-edition keys were counted wrongly.
+- The case itself, its reproduction and X1 are unchanged.
+
+**Gains:** proposed up to 66 past capture (values unknown until read); verified 0.
+
+**Next action:**
+- **:54:** if part 2b lands, X1–X4.
+- **:14:** hourly summary.
+
+**Handover:** S2-Build-Reader and S1-Build: use 66 as the size of the identity case. **Next booking:** 18:54 AEDT, `trig_01Sbow3f5wNKu9ngY3BwkGxd`.
+
+Finished: 15 Dec 2026, 18:35:14 AEDT

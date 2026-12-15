@@ -1,0 +1,91 @@
+course_uuid,cricos,university,link_search,in_s2_link_register,register_class,identity_fix_candidate
+eaca40e9-9e46-41d3-a26a-c429e91aecf8,0102076,Australian Catholic Univ,verified,False,,yes
+480e35c5-fa24-4e75-a201-533376c4d962,0102080,Australian Catholic Univ,verified,True,EARLIER_EDITION_PAGE,no: rebind first
+93777518-04b7-4421-b38c-c6ce7780d9b3,068238E,Australian Catholic Univ,verified,False,,yes
+9c17677e-fb80-428f-9c74-8a14edc11967,074588K,Australian Catholic Univ,verified,True,EARLIER_EDITION_PAGE,no: rebind first
+cfa27ac9-a04f-4bc1-8b04-ce2baa530608,090709F,Australian Catholic Univ,verified,True,EARLIER_EDITION_PAGE,no: rebind first
+23b0a6cc-14e4-4c87-934a-1820a66c266a,082266F,Australian National Univ,verified,False,,yes
+3848fe3d-9ec8-44d2-9358-ee5650cb6ce1,082272G,Australian National Univ,verified,False,,yes
+02d33663-8b3e-497b-a202-82fb93121ef8,082273G,Australian National Univ,verified,False,,yes
+759f1085-4f53-4d57-b137-6efa5993f789,082301G,Australian National Univ,verified,False,,yes
+b4ab16a8-7edd-4c80-b6c2-6f0f7f34d7f0,082306C,Australian National Univ,verified,False,,yes
+b7c1754c-78db-4fea-8267-30a711afd760,082307B,Australian National Univ,verified,False,,yes
+fe6324bd-a715-4e6a-9b26-70f4c06a3b11,082345G,Australian National Univ,verified,False,,yes
+1ebf5aac-afbb-42ed-825d-c224de85950c,082356D,Australian National Univ,verified,False,,yes
+f179f6da-387d-4606-9616-ca11af16980c,082373C,Australian National Univ,verified,False,,yes
+d65e431b-f0f0-4a73-a276-ec1b89ee49e9,091188G,Australian National Univ,verified,False,,yes
+05dcfb08-0464-4fa9-993a-5c7e6ded876d,096437K,Australian National Univ,verified,False,,yes
+91151017-cb66-45fe-a392-8ed3ce406fa0,099472E,Australian National Univ,verified,False,,yes
+08ae39fe-70db-45d1-a539-12ee4e1f2ffa,103373C,Australian National Univ,verified,False,,yes
+aafd0e99-e1e9-451e-9bf0-bbb14a12fc21,108331F,Australian National Univ,verified,False,,yes
+b973e326-edae-4dc0-9375-a35b48cfd497,081701M,Central Queensland Unive,verified,True,EARLIER_EDITION,no: rebind first
+f68b30f1-0d7b-4f0f-a98a-b12157120912,083582G,Central Queensland Unive,verified,True,EARLIER_EDITION,no: rebind first
+ee25e83b-019d-46d3-96d0-93837f6bde7c,096208A,Central Queensland Unive,verified,True,EARLIER_EDITION,no: rebind first
+f139b148-3b2e-4595-8a95-bc2f4c54e360,114539F,Federation University Au,verified,False,,yes
+3c47bcc1-db1c-49a7-bcaf-0429568643db,0100688,Flinders University,verified,False,,yes
+d5e593cb-89ca-4a59-a5f2-1ac849769bbb,011341K,Flinders University,verified,False,,yes
+1f2d19a0-0fe3-44df-a21b-71d2e8a78d02,060409M,Flinders University,verified,False,,yes
+5046fee7-e8df-44f6-9d8c-65999de8f6ff,096852F,Flinders University,verified,False,,yes
+e467b13d-e32c-4043-8ea0-118dae2b603d,105116D,Flinders University,verified,False,,yes
+98dbb418-e1f0-4c0f-b213-9874b0c06b05,113343D,Flinders University,verified,False,,yes
+03836260-0782-43a8-a75a-4196546279ff,116630F,Flinders University,verified,False,,yes
+15dced9f-f35e-43e2-a2af-bf6c7e6b3a4e,117735M,Flinders University,verified,False,,yes
+3a705dac-4bef-41a5-a780-e3a20da2f55c,119308C,Flinders University,verified,False,,yes
+339fdfab-2366-422a-91f7-5a82b2cafbfd,121292K,Flinders University,found,False,,only after link verification
+0006aed5-9a45-42e7-92f6-83c6a5c3dee0,086056F,James Cook University,verified,True,EARLIER_EDITION,no: rebind first
+1fe685d4-b5a4-4877-b65e-1b4a92abd5e1,106732E,James Cook University,verified,False,,yes
+eed96d50-84d6-4448-8be5-0c45e00c9e03,114484E,Macquarie University,verified,False,,yes
+e3211ec8-fe85-4ca2-a57a-b8570c66e60d,114485D,Macquarie University,verified,False,,yes
+3df5ad76-c522-43a3-887e-9cf7808ef9ac,110546F,Murdoch University,verified,False,,yes
+3568bf32-b7b3-4199-a864-78d14db3b577,0101553,Queensland University of,verified,False,,yes
+36b5187f-89dc-4d91-915b-052c25f56968,045502F,Queensland University of,,False,,only after link verification
+cd5844bc-53e2-4196-9d20-89a0eb5c4229,084929M,Queensland University of,,False,,only after link verification
+1f75fcbf-ffab-41b4-896b-761acbdd0784,055689G,Southern Cross Universit,verified,True,EARLIER_EDITION,no: rebind first
+1e6873e8-d31a-4870-bcd0-c67d42ce5114,055690C,Southern Cross Universit,verified,True,EARLIER_EDITION,no: rebind first
+1df66b2c-ea0c-4319-ad5c-847b021a1a45,102203G,Southern Cross Universit,verified,True,EARLIER_EDITION,no: rebind first
+acbbd384-caf0-4784-901f-02605d3d2513,102913K,Southern Cross Universit,verified,True,EARLIER_EDITION,no: rebind first
+74ef67f3-9b48-4513-8c8b-027947d3bc3c,109436M,Southern Cross Universit,verified,True,EARLIER_EDITION,no: rebind first
+0257e629-9f60-4603-86c2-eebc59dbb8cc,085104M,The University of Melbou,verified,False,,yes
+27000cf5-d75c-4de8-836d-fc9638f14520,093585M,The University of Melbou,verified,False,,yes
+c04711b1-90a6-4fa1-be1a-1aef469b86fd,083871K,The University of Wester,,False,,only after link verification
+9b914c56-a2b1-4241-b4cb-d5056002f5fd,001009E,UNSW Sydney,queued,False,,only after link verification
+a8baf09e-9758-4eb5-8643-74766f70929f,001014G,UNSW Sydney,verified,False,,yes
+ed8feff4-afcb-45d9-8d6d-3482ba98c14f,001023G,UNSW Sydney,verified,False,,yes
+8a660434-6df3-4ae0-9d18-2da6c39614c8,001051C,UNSW Sydney,verified,False,,yes
+bc5fddb6-56ce-43f3-8d80-9ab91c6fe949,008927K,UNSW Sydney,verified,False,,yes
+52055dd6-84eb-4518-a217-6bfb9ea1a0b6,008976A,UNSW Sydney,verified,False,,yes
+a659082b-18cc-431a-a803-675e1f2367c3,0100678,UNSW Sydney,verified,False,,yes
+15873c18-16c7-4050-b5d3-88bd80a45005,028106D,UNSW Sydney,verified,False,,yes
+0c080e73-2a6d-4295-bf47-fb778fdba556,037084G,UNSW Sydney,verified,False,,yes
+21704266-b670-4c17-9ec5-70c656c7115d,038393J,UNSW Sydney,verified,False,,yes
+86761595-33dc-4afd-bcbc-58577ea6110f,066586A,UNSW Sydney,verified,False,,yes
+4f203a23-8495-4b08-9150-173d20443e6c,070978F,UNSW Sydney,verified,False,,yes
+04743c50-3e7a-4f3d-8a29-bac7475f6ee8,079181D,UNSW Sydney,,False,,only after link verification
+12b96548-313e-42bb-a643-349d7309ac97,079506K,UNSW Sydney,verified,False,,yes
+5b23a6f2-1259-403b-bfbb-bdadd19dd161,084048M,UNSW Sydney,verified,False,,yes
+4d8e9a53-f2a4-4e80-8418-4138b5f45cc2,085783E,UNSW Sydney,none,False,,only after link verification
+f59f4bb1-4632-47d4-ba54-0c4f122fffa0,085797K,UNSW Sydney,verified,False,,yes
+95d7d31a-59cf-4eca-8c0e-5c9483c50c5c,085798J,UNSW Sydney,verified,False,,yes
+973cc122-f172-4ef6-a2f4-b9450faab781,0100420,USQ - Sydney Education C,verified,False,,yes
+40887347-a454-42fb-95f7-969cf3cb337f,082459G,USQ - Sydney Education C,verified,False,,yes
+dd846918-982d-4763-b58d-cc2dcb10db0b,084838C,USQ - Sydney Education C,verified,False,,yes
+5e916465-ca38-4934-98f7-45bfa6d4aa69,069344F,University of New Englan,verified,False,,yes
+440eab2c-9b01-419a-922f-956380b4288b,0100553,University of Tasmania (,verified,False,,yes
+13d31937-25a8-4114-8d93-9574d9671a2d,012104D,University of Wollongong,verified,False,,yes
+3fd98456-2c88-44bd-a5a0-ca1cb928351d,028395A,University of Wollongong,verified,False,,yes
+9195cab8-4a73-4159-8503-78fbc4ef043b,075096M,University of Wollongong,verified,False,,yes
+fc7a6c09-b9d0-45a2-bb21-d77fbaa81ff4,094802K,University of Wollongong,verified,False,,yes
+8b0ce2b9-caff-4bb2-bc01-36777839896a,098260C,University of Wollongong,verified,False,,yes
+286650a2-b0cc-4c82-9819-fb571be0cd55,006759D,Victoria University,verified,False,,yes
+6129db4f-2186-46f6-a3fd-b81149893b99,012133K,Victoria University,verified,False,,yes
+93b97be2-f7f3-4650-a389-e953c2dddc04,075216G,Victoria University,,False,,only after link verification
+f62df372-6e06-4a2e-85ad-b84c3b954b6a,088597E,Victoria University,,False,,only after link verification
+6d35b9f7-4bfa-40ae-b623-d79b22737495,088781E,Victoria University,verified,False,,yes
+ffcb3dfc-58b8-42e5-972f-2e0918627932,089655C,Victoria University,verified,False,,yes
+3d7c4013-7022-42f2-9bcc-4a97cffc293f,092496J,Victoria University,,False,,only after link verification
+15811527-1923-4a9e-b16c-de3551454e6e,095617C,Victoria University,verified,False,,yes
+ed67d76d-ae59-43db-8522-b6d732028101,095618B,Victoria University,verified,False,,yes
+ecba1bee-b107-4ac7-af9c-682d38a62f05,096958G,Victoria University,,False,,only after link verification
+09f143e1-3c6d-47f9-93dd-d2d133c06715,111133H,Victoria University,verified,False,,yes
+aeb2cecc-68c8-4cf6-9f80-0c96393d140c,116634B,Victoria University,,False,,only after link verification
+d8bd2bf9-182c-4831-a970-f34b88c8ceea,111859C,Western Sydney Universit,verified,False,,yes
