@@ -1,0 +1,2 @@
+The University of Melbourne (UniMelb) | "residency=international" | rows 240 | copies 238 | declared lax 10 strict 10 | bound-link positives lax 9/9 strict 9/9 | changed []
+Griffith University | "location=intl" | rows 52 | copies 52 | declared lax 2 strict 2 | bound-link positives lax 0/1 strict 0/1 | changed []
