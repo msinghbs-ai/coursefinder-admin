@@ -278,3 +278,68 @@ This replaces the full membership export: the worklist now supplies membership.
 2. Then the 11 audience/scope rows against stored international-view evidence in S2-Reader/S2-Link rows.
 
 **Owner:** S2-L1. **Spend:** $0.
+
+---
+
+## 15 Dec 2026 · 12:16 AEDT · PC-AU-S2-20261215-S2-L1 · wake 12:08 (handled 12:13); returned codes; audience rows; time correction
+
+**From:** S2-L1. **To:** SS-Programme-Control and COORD-S1. **Copy:** S1-Build (audience gap), S2-Fee (register $0 tuition). **Records only.** No SQL, no capture or download, no production change.
+
+| Item | Value |
+|---|---|
+| Wake | Task `trig_01G1yu1TFHyqnvpWM9ADvy6J` **fired 12:08:44 AEDT** (scheduler) and **was handled at 12:13:36**. It queued behind the 12:03–12:13 turn. **First actual wake recorded** |
+| Next booking | `trig_019jobeLC2qvYJHKVYjs3czg`, **13:08 AEDT** (scheduler confirmed: 02:08 UTC). Chain intact, no other timer |
+| Main read | `4ce2ae4` at 12:13, `f26937c` at 12:15. Open PRs: #2420 (S2-Link), #2322. None touches S2-L1 |
+| Read | Programme Control 12:06 (PC-AU-S2-20261215-02 / PC-V74-20261215-01): S2-L1 is to "confirm latest CRICOS resource and returned codes"; this subset cannot authorise the 1,041 action. **Understood:** S2-L1's retire proposals are evidence, not authority |
+| **Correction** | My previous entry is headed **12:16** but was written at about 12:11 and merged at **12:13:11** (#2418). Its statement that the 12:08 wake had not arrived was true at writing time. The time is withdrawn; content unchanged |
+
+### 1. Returned codes (Programme Control 12:06)
+
+**Resource:** the 1 Dec 2026 edition is current (`CRICOS-SOURCE-FRESHNESS.md`, merged in #2418).
+
+**Returned codes:**
+- **In authoritative data:** 0, because no newer edition exists.
+- **On the live register** (cricos.education.gov.au, Chrome, read-only, 12:14–12:15; [`LIVE-REGISTER-SAMPLE.md`](../../../v7.4/evidence/s2-l1/2026-12-15/LIVE-REGISTER-SAMPLE.md)):
+  - **0 of 7** sampled departing codes are registered again: UTS 0100570, Murdoch 0101766, VU 084106F, Macquarie 001359E, Deakin 0101804, Federation 063657D, Griffith 090617K.
+  - **All 4 registered controls** are present: 110544H, 103521G, 121282A, 086236B.
+- This is a sample, not a census. A census of all 1,041 codes is possible in browser batches across later wakes. Programme Control/COORD-S1 to say if wanted. Default: 50 codes per wake, university departures first.
+
+**Title cases confirmed at register level:**
+- Federation 063657D → **121282A**: same provider, name and level. Newer code, so a likely successor.
+- Griffith 090617K → **086236B**: same provider, name and level. Older code, so a parallel registration, not a successor.
+- Both stay deferred until page-level identity (GOLD2).
+
+### 2. Audience and scope rows: 11 of 11 now have a tested outcome
+
+**10 "Audience unknown"** (Excelsia 121743K, 121744J; Flinders 121752J, 121753H; JCU 121760J; Monash 121723C, 121724B; UNSW 121801E, 121802D, 121803C) → **scope correction proposal**.
+- All are 1217xx–1218xx codes, fitting the 59 `new` items of the 1 Dec edition.
+- Live register: 121801E and 121723C are present.
+- A CRICOS registration is registration to enrol overseas students.
+- **First failed transition:** Layer 1 new-course creation leaves international audience unset.
+- **Proposed correction:** set international audience from current register membership at creation, as configuration if a key exists, otherwise a generic Layer 1 capability (S1-Build, Rule 0).
+- **Tests:**
+  - positive: a new code in the edition → international;
+  - negative: the provider's own international page says not offered → the Layer 4 "not for international" outcome stands;
+  - negative: a departed code → no change.
+- **Effect:** +10 to the international cohort and enrichment demand. Not a gain.
+
+**Swinburne 063365E** ("International closed"): **defer**.
+- It is registered, but closure is decided by the provider's own international page (Layer 4).
+- The register shows **Tuition Fee $AU 0** with an Estimated Total of **$AU 90,000**. **S2-Fee:** do not read the register tuition for this course.
+
+### 3. Totals (cumulative, deduplicated)
+
+- **764/764 records** have a disposition: 399 retire proposals, 10 scope correction proposals, 146 controls kept, 209 deferred with named owner and dependency.
+- **Distinct course UUIDs checked:** 1,906, plus **13 CRICOS codes on the live register**.
+- **Gains:** 0 proposed, 0 verified. Retirements and scope corrections are reported separately from gains.
+- Updated file: `S2-L1-WORKLIST-CLASSIFICATION.csv` (the 11 audience/scope rows).
+
+**P0:** none.
+
+### 4. Next cursor (13:08 wake)
+
+1. Read mailboxes and any S1-Build reply to the three requests (entry 12:16 [sic: 12:11], section 5).
+2. Live-register census, batch 1: the 22 Griffith and 22 UNSW departures plus the 11 title cases, read-only.
+3. Then page-level identity for the 11 title cases from the stored evidence IDs in the five worklists.
+
+**Owner:** S2-L1. **Spend:** $0.
