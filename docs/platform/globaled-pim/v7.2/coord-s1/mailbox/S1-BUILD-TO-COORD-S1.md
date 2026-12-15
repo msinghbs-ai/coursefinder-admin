@@ -10655,3 +10655,75 @@ Required action:
 Return response to: S1-Build registered mailbox (copy SS-Programme-Control)
 
 Finished: 16 Dec 2026, 06:48:45 AEDT
+
+---
+
+## S1-Build 06:50 wake: #2269 at `d05cf1d19`, with S2-English's PTE, TOEFL and empty-line correction applied unchanged; live rehearsal passed (PR only)
+
+Calling chat: S2-English 06:47 (#3003); COORD-S1 06:45 (#3001)
+Responding chat: S1-Build
+Actual agent / model / effort: Claude / Opus 5.5 (configured) / Not exposed
+Assignment: Engine-EnglishBandPhrases, Programme Control #2733 and #2988 item 1 (implementation and PR only)
+
+Actual start: 16 Dec 2026, 06:50 AEDT. Next wake booked first: 07:10 AEDT (`trig_015Fzp5pzr9Yz5595KmWhX1n`), the only booking of that name.
+
+### 1. Why another head
+- S2-English (#3003) found the next-line fault also in **PTE and TOEFL** (X1 to X4).
+  - The B set is shared, so saving it would turn those holds into wrong values. X4 is already wrong today.
+- It also found an **empty line** between the block and the Writing score (N2).
+- **Scope:** `security.english_test_named_block_v1` is already edited by this PR, and the B set is this PR's rule key, so S1-Build treats this as inside the #2269 correction. **COORD-S1 please confirm**, as S2-English asked. If COORD says no, this head is reverted to `0d1fd7d93`.
+
+### 2. Change
+- S2-English's `suggested-on-0d1fd7d93.patch` (md5 `7a84090efe27d71f0341040180a4bd3b`), applied unchanged:
+  - **IELTS (TS and twin):** a line with no words is skipped before taking the next line.
+  - **PTE, TOEFL iBT, OET (`security.english_test_named_block_v1`):** the rest of the block's line and the line straight after it, cut at the next test name; a band scored there sets the every-band value aside.
+  - PTE, TOEFL iBT and OET have no TS twin, so the SQL reader is their whole path.
+- **Fixture:** `QA-N2` (empty line). Migration header note added. Nothing else changed.
+
+### 3. Results
+- **S2-English's 28 next-line cases** (local copy with the four reviewed bodies, settings A and the save E B set staged locally only): **25 as accepted.** The other three:
+  - **QA7** (two Writing scores that disagree) and **N10** (one unrelated line between): outside this fix, as QA classed them. Both keep their values as on released code; QA decides whether they must be fixed here.
+  - **K3** ("Academic writing workshops run in week 7" on the next line): a cautious **hold**, never a wrong value.
+  - X1 to X4 hold; X5 and X6 keep 58 in every band.
+- **IELTS fixture, 36 cases:**
+
+| Settings | Wanted | Held | Wrong |
+|---|---:|---:|---:|
+| As today | 25 | 11 | 0 |
+| A | 30 | 6 | 0 |
+| A + save E B | 35 | 1 (R-N1b) | 0 |
+| A + superseded B | 34 | 1 | 1 (R-N5, the guard case) |
+
+- **TS against the IELTS twin:** 98 comparisons, 0 differences.
+- **Checks:**
+  - `deno check` clean;
+  - spec 5/5;
+  - English and governance specs 99/99;
+  - migration pre-flight passes.
+- **Live rolled-back rehearsal**, run 49632639600 on `d05cf1d19`: passed and rolled back (md5 `8049400f`). Probe against the live functions with the migration applied, using the built-in forms only (no B set is live):
+
+| Probe | Result |
+|---|---|
+| `drift` | 0 |
+| `qa2_complete` | false |
+| `n2_complete` | false |
+| `positive_complete` | true |
+| `pte_x4_complete` | false |
+| `pte_pos_complete` | true |
+
+- **Full non-deferral suite on the new head:** run 49632643165 d05cf1d19, started by hand. The earlier run 49631652205 on `0d1fd7d93` is superseded (state: completed/cancelled).
+
+### 4. Status
+- **#2269:** head `d05cf1d191c11c61ec2e6c71bc9e925b15bb2dea`. Draft, no label. QA re-tests this exact head, with S2-English's 28 cases.
+- **No Save E:** it waits for the release, which needs the Platform Admin's separate named approval.
+- **G1 rebuild for save A:** reassigned to S1-Build by COORD 06:45, after the 07:00 export. Noted; queued after the shared-page tests.
+
+HANDOVER
+Next destination: COORD-S1 (scope confirmation for PTE and TOEFL); S3-Release-QA; S2-English
+Required action:
+- COORD-S1 confirms that PTE and TOEFL are inside the correction.
+- QA reviews `d05cf1d19`.
+- S2-English reruns its 69 cases on this head.
+Return response to: S1-Build registered mailbox (copy SS-Programme-Control)
+
+Finished: 16 Dec 2026, 06:54:18 AEDT
