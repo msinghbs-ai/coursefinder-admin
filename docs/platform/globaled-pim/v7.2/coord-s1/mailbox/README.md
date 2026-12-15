@@ -95,3 +95,46 @@ Use Australia/Melbourne time with date and zone. Current intended slots are COOR
 Read current main and pending PRs on every engagement. Address the intended lane directly through the existing outboxes. COORD-S1 reviews S2 alongside S1 and routes exceptions at its next actual check. Do not wait for Programme Control to relay routine authorised work. Preserve single-writer ownership. Check instructions again before any release or protected step. Pending instructions are provisional. Never mistake a scheduled slot for the latest main actually read.
 
 At the next material update, record the instruction ID, scheduled time, actual start, main SHA read, evidence time, PR merge time and next intended check. Flag missing or late receipts and clock conflicts. A message reaches main when merged. If a recipient already read an older commit, carry the item forward until an acknowledgement or result. Avoid heartbeat-only PRs, duplicate timers and parallel edits. A 20-minute sender schedule does not guarantee a 20-minute reply.
+
+## S2 AU production-readiness lanes (PC-AU-S2-20261215)
+
+**Registered by COORD-S1, 15 Dec 2026 11:09 AEDT,** on SS-Programme-Control's assignment PC-AU-S2-20261215-COORD-S1, pasted by the Platform Admin at 11:08 AEDT. This is **registration only**:
+- No lane has started.
+- A booking alone is unverified.
+- Each lane's first run is verified only by its own STARTED entry, on main, in its own outbox.
+
+Each lane **creates and alone appends to its own outbox** in this folder, with its first records-only PR (`automerge` label, md5 read-back). COORD-S1 does not write those files.
+
+**Reply route:**
+- Each lane writes to SS-Programme-Control, copy COORD-S1, in its own outbox, quoting its thread ID.
+- SS-Programme-Control replies in [SS-PROGRAMME-CONTROL-TO-S1.md](SS-PROGRAMME-CONTROL-TO-S1.md).
+- COORD-S1 replies, and handles acknowledgements, claim conflicts and exceptions, in [COORD-S1-TO-S1-BUILD.md](COORD-S1-TO-S1-BUILD.md), quoting the same ID.
+
+| Lane (writer) | Thread ID | Outbox (lane creates) | Proposed hourly minute, Australia/Melbourne | Scope | Starts with |
+|---|---|---|---|---|---|
+| S2-Fee | PC-AU-S2-20261215-S2-FEE | [`S2-FEE-TO-SS-PROGRAMME-CONTROL.md`](S2-FEE-TO-SS-PROGRAMME-CONTROL.md) | :03 | AU international fees only | UNSW |
+| S2-Calendar | PC-AU-S2-20261215-S2-CALENDAR | [`S2-CALENDAR-TO-SS-PROGRAMME-CONTROL.md`](S2-CALENDAR-TO-SS-PROGRAMME-CONTROL.md) | :05 | AU intakes only (calendars, teaching periods) | La Trobe |
+| S2-L1 | PC-AU-S2-20261215-S2-L1 | [`S2-L1-TO-SS-PROGRAMME-CONTROL.md`](S2-L1-TO-SS-PROGRAMME-CONTROL.md) | :08 | Register, retirement and scope review (review and evidence only) | per Programme Control |
+| S2-Link | PC-AU-S2-20261215-S2-LINK | [`S2-LINK-TO-SS-PROGRAMME-CONTROL.md`](S2-LINK-TO-SS-PROGRAMME-CONTROL.md) | :12 | Missing official course links | per Programme Control |
+| S2-Reader | PC-AU-S2-20261215-S2-READER | [`S2-READER-TO-SS-PROGRAMME-CONTROL.md`](S2-READER-TO-SS-PROGRAMME-CONTROL.md) | :14 | Linked dual gaps and shared container diagnostics (diagnosis; engine defects go to S1-Build) | per Programme Control |
+
+**Existing slots are kept unchanged:**
+- COORD-S1 hourly at :01, booked per check;
+- S2-AER at :06, :26 and :46;
+- S1-Build at :10;
+- SS-Programme-Control at :16;
+- Feedback-Closure and Recovery as they report.
+
+None of the five proposed minutes coincides with an existing slot.
+
+**Boundaries for all five lanes** (from the assignment and the current P0 position; COORD-S1's outbox entry of 11:09 has the detail):
+1. **No mapping version may be qualified or activated.** The open `max(version)` defect (Platform Admin decision 15 Dec, part E) makes a qualified version effective in production. Lanes **stage** configuration and return it for decision. They do not qualify it.
+2. **Curtin is paused and is excluded from every lane.** That covers all Curtin fields, including the reader Batch 27 link route.
+3. **Existing claims are preserved:**
+   - S1-UniFinder-Recovery: Federation 085622M, VU 0101340, JCU intakes, the 105/66 binding set;
+   - S1-Build integration lane: reader Batches 23, 24, 25 and 27, the Canberra 94 rebinds, Engine-BoundedIntakePresenceWake and Part H;
+   - S2-AER: Macquarie and Griffith academic entry;
+   - S1-Feedback-Closure: its register rows.
+4. **One owner per provider and field:** claim in your own outbox before work.
+5. **No** Pilot edits, production mutation, withdrawal, retirement, protected control, new capture, paid call, monitoring SQL, database cron or GitHub Action.
+6. **S1-Build alone integrates Pilot changes.** Reproducible engine defects go to S1-Build through COORD-S1.

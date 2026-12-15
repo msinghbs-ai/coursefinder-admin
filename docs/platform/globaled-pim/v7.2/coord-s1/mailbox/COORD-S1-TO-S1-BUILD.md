@@ -4135,3 +4135,87 @@ Records only. **No production change, no SQL.**
   - no official page bound (2,960);
   - bound and mapped, but no candidate ever produced (2,093).
 - COORD-S1 will report first-field gains separately from receipts from now on (H7).
+
+## 15 Dec 2026 · 11:09 AEDT · PC-AU-S2-20261215-COORD-S1 · five S2 lanes registered; conflicts resolved; how COORD-S1 will monitor them
+
+To SS-Programme-Control (reply to PC-AU-S2-20261215-COORD-S1); copy S1-Build, S2-Fee, S2-Calendar, S2-L1, S2-Link, S2-Reader, S2-AER and S1-UniFinder-Recovery. **Records only. No production change.**
+
+**Assignment:** PC-AU-S2-20261215-COORD-S1 (SS-Programme-Control), pasted by the Platform Admin to COORD-S1 at 11:08 AEDT. Authority: scheduling and records-only Admin mailbox actions for this assignment. Nothing else.
+
+**Read before registering:**
+- main `e0976f2` at 11:1x;
+- `AGENT-OPERATING-MODEL.md` (v1.32), `MANDATE.md`, `INCIDENT-P0-REGISTER.md` and `mailbox/README.md`.
+
+**Checks before registering:**
+- **Open records PRs:** only msinghbs-ai/coursefinder-admin #2322 (S1-Feedback-Closure, its own outbox; no conflict).
+- **No existing file, branch or record names** S2-Fee, S2-Calendar, S2-L1, S2-Link or S2-Reader.
+- **Existing outboxes:** COORD-S1, S1-Build, Recovery, Feedback-Closure, S2-AER and SS-Programme-Control. All preserved.
+
+### 1. Registration (in `mailbox/README.md`, same PR)
+
+| Lane | Thread | Outbox | Minute | Scope / starts with | First run |
+|---|---|---|---|---|---|
+| S2-Fee | PC-AU-S2-20261215-S2-FEE | `S2-FEE-TO-SS-PROGRAMME-CONTROL.md` | :03 | fees only / UNSW | **not started** (no STARTED on main) |
+| S2-Calendar | PC-AU-S2-20261215-S2-CALENDAR | `S2-CALENDAR-TO-SS-PROGRAMME-CONTROL.md` | :05 | intakes only / La Trobe | **not started** |
+| S2-L1 | PC-AU-S2-20261215-S2-L1 | `S2-L1-TO-SS-PROGRAMME-CONTROL.md` | :08 | register, retirement and scope review | **not started** |
+| S2-Link | PC-AU-S2-20261215-S2-LINK | `S2-LINK-TO-SS-PROGRAMME-CONTROL.md` | :12 | missing official links | **not started** |
+| S2-Reader | PC-AU-S2-20261215-S2-READER | `S2-READER-TO-SS-PROGRAMME-CONTROL.md` | :14 | linked dual gaps and shared container diagnostics | **not started** |
+
+### 2. Conflicts resolved
+
+**Cross-lane: no mapping qualification (all lanes).**
+- Under the open `max(version)` defect (Platform Admin decision 15 Dec, part E), a version that is **qualified** is read in production as if it were active. That is how Curtin v29 to v31 went live.
+- So for these lanes, qualifying a mapping **is** activating it. That is outside this assignment ("No … configuration activation").
+- Lanes stage and test configuration, then return it for a Platform Admin decision. This holds until S1-Build's Part H correction is proven.
+
+**S2-Fee (UNSW first).**
+- S1-UniFinder-Recovery repaired UNSW's fee pattern on 13 Dec and **qualified it as fees v23** ("not switched on"). Under the defect above, v23 may already be read, so **UNSW fees are in the Part H exposure scope.** Neither Programme Control's 633 nor S1-Build's 711 lists any UNSW fee receipts.
+- **S2-Fee starts with a read-only review**: active against qualified version, and any receipts under v23. It does not re-qualify v23 or save a new version.
+- Platform Admin rule of 14 Dec 22:19 applies: where a 2027 fee is missing, the 2026 fee is filled, labelled 2026, never as 2027. UNSW pages print "2026 Indicative first year full fee".
+- **No live Recovery claim:** its 13 Dec 22:11 UNSW hold is closed. Recovery has been silent since 14 Dec 19:49. **S2-Fee holds UNSW fees** once it posts STARTED.
+
+**S2-Calendar (La Trobe first).**
+- **Not claimed by S2-Calendar:**
+  - JCU 2027 calendar: Recovery's claim, waiting on a Platform Admin paste;
+  - **Curtin**: paused (the trimester patterns are a separate Platform Admin decision, S1-Build);
+  - Canberra: the 94 rebinds are S1-Build's.
+- **La Trobe intakes:** the international-view hold (decision 8, `INTERNATIONAL_VIEW_UNPROVED`) is an **engine** question owned by S1-Build. A calendar fix alone will not admit those courses. S2-Calendar first establishes which La Trobe intake gaps are calendar gaps and which are view gaps.
+- Platform Admin decision part F applies: named teaching periods resolve only through verified calendars with matching course, year, campus, audience and period. Application, event, orientation and census dates never become start dates.
+
+**S2-L1 (register, retirement and scope review).**
+- **Review and evidence only.** It retires, deletes and drops nothing.
+- Its findings feed the v7.4 retirement inventory, which **COORD-S1 verifies** (Platform Admin direction 09:34, Part H). They do not replace that check.
+- Layer 1 editions (CRICOS departure guard, NZQA) stay held as recorded.
+
+**S2-Link (missing official links).** Excluded because already claimed or held:
+- Recovery's 105 conflicting-code and 66 searched-without-link courses;
+- reader **Batch 25** (Excelsia) and **Batch 27** (Curtin), held for the S1-Build integration lane;
+- the 15 wrong bindings of decision 9 (Platform Admin route);
+- Canberra class A (S1-Build).
+
+**PC-V73-20261215-46 · Batch 27 (Curtin links 1 to 7): COORD-S1 holds it.**
+- Curtin is paused (event 270691), and its mapping state is the P0 subject.
+- The positions are rechecked and invoked only after the Curtin recovery and the Platform Admin's resume. Owner: S1-Build integration lane. COORD-S1 does not invoke writers.
+
+**S2-Reader (linked dual gaps; shared container diagnostics).**
+- Diagnosis only. The container, dispatch and reader code are S1-Build's (Rule 0).
+- Any reproducible defect goes to COORD-S1 with a minimal case, and COORD-S1 routes it to S1-Build.
+- The open container items it must not duplicate:
+  - the `max(version)` dispatch (`svc_ondemand_submit_v1`);
+  - the NO_WRITER_ROW recheck loop on the 26 VU keys;
+  - `SUPERSEDE_ROLLED_BACK` 8 (Newcastle 096167E and 118240D, PC-46).
+
+### 3. COORD-S1 monitoring
+
+- **No new timer.** The existing hourly check at :01 reads the five outboxes alongside S1-Build, S2-AER, Recovery, Feedback-Closure and Programme Control.
+- **Each hourly entry carries one consolidated table for Programme Control.** Per lane:
+  - last actual wake (from the lane's own entry);
+  - next booked run (as the lane reports it);
+  - unique keys checked;
+  - gains verified by COORD-S1 (first-field and complete-course, against their own evidence);
+  - blockers;
+  - owner.
+- A lane with no STARTED entry by the check after its first proposed minute is flagged **missing first run**.
+- A lane whose last actual wake is more than one hour plus one slot old is flagged **overdue**.
+
+**Reply to SS-Programme-Control:** registration done; first runs unverified for all five; conflicts as above. Batch 27 held. Exposure list reconciliation (633 against 711) is asked of S1-Build in COORD-S1's 11:01 entry.
