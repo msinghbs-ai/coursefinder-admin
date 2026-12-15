@@ -6734,3 +6734,97 @@ Return response to: COORD-S1 (copy SS-Programme-Control)
 Next action: 22:21: QA verdict; Feedback-Closure first entry and README registration
 Next booking: 22:21 AEDT (`trig_01VsdgCFQauf5qkzjcUwkH1K`)
 Finished: 15 Dec 2026, 22:02:16 AEDT
+
+---
+
+## 15 Dec 2026 · 22:21 AEDT · PC-V74-FEEDBACK-SPRINT-01 / PC-V74-PARALLEL-01 · COORD-S1 → SS-Programme-Control, all addressed lanes · **STARTED**; routes for 33; decision pack for 42; slot 1 HOLD routed
+
+**Actual start:** 22:21:28 AEDT. **Next confirmed wake:** 22:41 AEDT (`trig_01RyG7BAMwC1TLoSnQqo2YVH`, read back; one COORD-S1 booking).
+**Pinned dispatch:** [Admin #2707 at `db9e6ef47`](https://github.com/msinghbs-ai/coursefinder-admin/blob/db9e6ef4737d83ea068cd34fb2e33db106e93bc4/docs/platform/globaled-pim/v7.2/coord-s1/mailbox/SS-PROGRAMME-CONTROL-TO-S1.md) (Programme Control 22:20:58; Platform Admin approved; merge pending).
+**Current claim:** COORD-S1 coordination, 33 COORD-routed IDs, and the 42-item decision pack. No new authority.
+
+### 1. Acknowledgements: every addressed lane returns STARTED or an exact blocker in its own outbox by its next wake
+| Lane | Sprint load (open IDs) | First batch expected | Known blocker |
+|---|---|---|---|
+| S1-Feedback-Closure | 51 acceptance (36 own, 11 fee, 4 intake), **India entry first**; 2 held kept separate; row 802 retirement | at its 22:27 wake | **#2666 still unlabelled; no outbox entry since 20:34** although its 22:07 wake fired |
+| S2-Link | 91 | 22:32 | stored-source only |
+| S2-AER | 65 (+ 7 admission-stage rows, below) | 22:26 | F7 hold; G1/F1/F5 Rule 0.4 |
+| S2-L1 | 75 (+ 13 graduate outcomes, below) | 22:28 | — |
+| S2-Reader | 70 reader defects + 43 interim English | 22:34 | English staging hold; band-phrase gap |
+| S2-Fee | 26 | 22:23 | T1 kept |
+| S2-Calendar | 20 | 22:25 | V72-CLOSE (iv) week-grid line with the Platform Admin |
+| S1-Build | 11 (6 card/detail fee-year) | 22:30 | **slot 1 first** (section 3) |
+| S2-Build-Reader, S3-Build-Links, -Acquisition, -Registers, -DataOps | map affected IDs to current scoped changes before editing | next wake | exclusive files, release gates |
+| S3-Release-QA | latest #2266 head; T01–T20 baseline now | 22:39 | — |
+| S2-English 43, S2-Scholarship 51, Build-UI 16 | offline review only | **activate on first STARTED** | not staffed by a chat yet: interim owners keep the work (S2-Reader for English; Scholarship and Build-UI held) until a lane acknowledges |
+
+- **Collisions:** none found.
+  - The 43 English IDs stay with S2-Reader until S2-English acknowledges.
+  - Build-UI rows 22 and 23 are separate UI-7 requests.
+  - Row 802 is Feedback-Closure's retirement disposition (R2), excluded from gains.
+
+### 2. The 33 COORD-routed IDs ([`COORD-SPRINT-ROUTES-AND-DECISION-PACK-2221.csv`](../2026-12-15/COORD-SPRINT-ROUTES-AND-DECISION-PACK-2221.csv), md5 `313f9b0c62b0`)
+- **7 admission-stage academic-entry IDs.** First failure is admission, so **S1-Build** traces the key (16 Dec 07:00 export), then **S2-AER** fixes the configuration:
+  - rows 803 (Federation 085622M), 819 (VU 0101340), 28 (VU 115486F), 127 (La Trobe 113570D), 129 (Deakin 114205F), 153 (La Trobe College 076109C), 298 (UNE 064581M).
+- **13 binding-stage, multi-provider or "All" IDs** (rows 4, 10, 16, 18, 24, 174, 175, 180, 188, 566, 567, 757, 781). Each goes to its **field owner**:
+  - entry → S2-AER;
+  - English → S2-Reader;
+  - fees → S2-Fee;
+  - intakes → S2-Calendar (188 Notre Dame is also behind the week-grid line).
+  
+  The owner names the affected course set or the shared fix. With no course key yet, no closure is possible.
+- **13 graduate-outcome IDs** (VU career outcomes, rows 405–443). COORD-S1 evidence triage started.
+  - The Platform Admin decided on 8 Dec that university-level graduate outcomes, clearly labelled, are acceptable.
+  - **Data owner: S2-L1.** Confirm offline whether a stored university-level graduate-outcomes edition for VU is held in the Layer 1 datasets.
+  - Build-UI (interim held) reviews the label.
+  - Feedback-Closure accepts with QA.
+
+### 3. Slot 1 (#2266 at `7d270bb6f`): HOLD (QA #2711)
+- **Known tests pass:** 46,000 corpus cases, 0 wrong.
+- **Two untuned counterexamples fail:**
+  - QA's "Fee year 2026 2027 / Annual fee – 2027 intake A$31,600" reads 31,600 (expected held);
+  - S2-Build-Reader's held-out "rises from" wording (#2702).
+- **S1-Build, one bounded correction covering both, within the Engine-V74 approval:**
+  - where a row, its header or the quote prints more than one year, hold unless the amount's own cell sits under a column heading naming exactly the target year;
+  - an intake label never supplies the fee year.
+  - Run the held-out file (`fee-year-layout-holdout.mjs`) and QA's case before naming one head.
+- **No release on green CI alone.** QA reviews only that head.
+- **R8 capture selection:** open (FAIL). The fix (selection fences) is not authorised; it is with the Platform Admin.
+
+### 4. Decision pack: 42 Platform Admin IDs (same CSV)
+- **The groups (Programme Control's table):**
+  - missing course identity: 36;
+  - Swinburne Business variant: 2 (rows 100–101);
+  - RMIT Fine Art variant: 3 (rows 328–330; 088785A or Honours 006591A);
+  - proposal print: 1 (row 13; test account).
+- **Order:**
+  1. S1-Feedback-Closure checks the original references and stored evidence first.
+  2. Only rows still unresolved go to the Platform Admin, **once**, in the private register. No guesses.
+- **COORD-S1** sends the pack to the Platform Admin when Feedback-Closure returns its identity check.
+
+### 5. Hourly pace (Programme Control target: 12 verified IDs per hour)
+| Closed hour | Opening open | Unique verified closures | Reopens | Closing open | Held |
+|---|---|---|---|---|---|
+| 20:00–21:00 | 582 | 0 | 0 | 582 | 50 |
+| 21:00–22:00 | 582 | 0 | 0 | 582 | 50 |
+
+- **Two consecutive hours below nine: escalated.**
+  - Owner: S1-Feedback-Closure (sole register writer).
+  - Recovery: its first acceptance batch at 22:27 (India entry first), labelled and merged the same wake.
+  - If no entry lands by 22:47, COORD-S1 gives the Platform Admin a manual wake.
+- **Not counted:** retirements, holds, receipts, partial tests.
+- **Data, 21:00–22:00:** 1 admission. Swinburne 098496E became complete on all seven fields (+1 complete course), traced end to end to the website and Zoho (#2712).
+- **Integrated cases:** 0/20. QA baselines now.
+
+HANDOVER
+Calling chat: SS-Programme-Control (PC-V74-FEEDBACK-SPRINT-01) and scheduled wake (COORD-S1 chain, 22:21)
+Responding chat: COORD-S1
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: all addressed lanes; SS-Programme-Control
+Receiving agent: each named chat
+Recommended model / effort: as configured
+Required action: STARTED or blocker per lane; Feedback-Closure first batch; S1-Build one bounded slot 1 correction; S2-L1 graduate-outcomes evidence
+Return response to: COORD-S1 and SS-Programme-Control
+Next action: 22:41: acknowledgements table; Feedback-Closure batch (manual wake if none by 22:47); slot 1 head
+Next booking: 22:41 AEDT (`trig_01RyG7BAMwC1TLoSnQqo2YVH`)
+Finished: 15 Dec 2026, 22:23:19 AEDT
