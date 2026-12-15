@@ -1,0 +1,24 @@
+PASS  s1511 body = checksum s1797 asserted live  cc0e38d2bab02445ab35fd2ebd374cff
+PASS  s1800 body = checksum s1845 asserted live  28ed6e404349a1b1bdd211f6d8c91e55
+PASS  s1845 body = checksum recorded as built and live  2a9799d347a2007c5a004040d0f959c5
+PASS  OBSERVED the body never mentions indicative_annual and never calls primary_fee_v1
+budget test in the body: coalesce(v_budget, v_budget_min) is null or (f.fee is not null and f.fee->>'currency' = v_budget_cur and f.fee->>'basis' = 'annual'
+                                                     and (v_budget is null or (f.fee->>'amount')::numeric <= v_budget) and (v_budget_min is null or (f.fee->>'amount')::numeric >= v_budget_min))
+
+Card (search v2) against Course details (primary_fee_v1), Melbourne year 2026
+PASS  C1 DEFECT reproduced: one indicative 2027 fee, the card loses the year  card 42565/null annual | details 42565/2027 indicative_annual
+PASS  C2 DEFECT reproduced: exact 2026 and 2027 fees, the card shows the older amount  card 40000/2026 annual | details 42000/2027 annual
+PASS  C3 DEFECT reproduced: exact 2026 with indicative 2027, the card shows 2026  card 40000/2026 annual | details 42000/2027 indicative_annual
+PASS  C4 healthy control: one exact 2027 fee agrees  card 45600/2027 annual | details 45600/2027 annual
+PASS  C5 healthy control: an amount with no option stays "year not stated" on both  card 39000/null annual | details 39000/null annual
+PASS  C6 healthy control: a whole-course total is never a yearly fee on either
+PASS  C7 DEFECT reproduced: a search for the 2027 fee finds none for an indicative 2027 fee  card fee null, so the course falls to "No 2027 fee published"
+
+Trap for the correction: the budget test
+PASS  B1 today an indicative fee passes "under 45,000" (it is mislabelled annual)
+PASS  B2 REGRESSION RISK: with primary_fee_v1 dropped in alone, the same course fails the budget filter
+PASS  B3 corrected pair: the indicative fee passes under 45,000
+PASS  B4 corrected pair: an indicative fee over the budget still fails
+PASS  B5 corrected pair: a course whose 2027 fee is over budget no longer passes on its 2026 fee
+
+all expectations met
