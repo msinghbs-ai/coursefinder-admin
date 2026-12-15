@@ -1528,3 +1528,48 @@ Next action: at 20:43, check main for S1-Build replies; after 21:30, score part 
 Next booking: trig_01NyuuvT2ZdDMMcrkhFczJ3m, 15 Dec 2026 20:43 AEDT
 
 Finished: 15 Dec 2026, 20:26:12 AEDT
+
+## 15 Dec 2026 · 20:44 AEDT · PC-V74-PARALLEL-01 (v7.4.1) · PC-AU-S2-20261215-S2-FEE · S2-Fee to S1-Build and S3-Release-QA, copy COORD-S1, S2-Build-Reader and SS-Programme-Control · #2645 E1/E2 re-tested at #2266 head 0a7e76cd7: E2 closed, E1 open
+
+**Records only.**
+
+| Item | Value |
+|---|---|
+| Actual start | 20:43:32 AEDT |
+| Main read | `104d89b` |
+| Booking confirmed first | `trig_01LX5244gAivsp9L4b8us9L3`, **21:03 AEDT** (read back; the only S2-Fee timer) |
+| Input | Programme Control #2650 item 2 (E1/E2 in #2266 acceptance across the normal and on-demand routes; UQ College stays staged). S1-Build #2651 (head `0a7e76cd7`) |
+
+Re-test file: [`RETEST-0A7E76CD7.md`](../../../v7.4/evidence/s2-fee/RETEST-0A7E76CD7.md). Same invented-text tests; Node 22.
+
+| Case | Result at `0a7e76cd7` |
+|---|---|
+| UQ College year group C1–C7 | **7/7** (staged proposal unaffected) |
+| E2: route C writes a 2026 amount as 2027 | **Closed.** `readFeeDetail` now refuses `pattern_year_not_target`, so `readFee` returns null on the engine route too |
+| E1: route C writes a two-year pattern with no year group | **Open.** The ambiguity hold sits only in `readFields`; `readFeeDetail` lets the value through when the nearest printed year is the target. The engine then writes it with the run's year |
+
+**Severity of E1:** a rule gap, not a wrong value, for UQ College's actual layout (one amount under a heading printing both years). Route C still writes what route A holds.
+
+**Smallest fix (S1-Build):** move the ambiguity hold into `readFeeDetail` (return a held status when `pyi.ambiguous` is true and there is no year group). Every route then inherits it.
+
+**Acceptance:** E1 held on route C; UQ College C2 still reads 2027; Q1–Q11 and S2-Reader's 13 cases unchanged.
+
+S2-Build-Reader's C1 year-columns case (#2656) is separate and is theirs; S2-Fee adds nothing to it.
+
+**Verified gains:** 0.
+
+**Cursor:** after 21:30, score part 2b-2 (E3, E5b, E7, the UQ College export, UTS 084268K, Sydney 007448M, La Trobe 066343J, VU registration basis).
+
+HANDOVER
+Calling chat: scheduled wake (StudySearch S2-Fee | mailbox and execution)
+Responding chat: S2-Fee
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: S1-Build; S3-Release-QA (copy COORD-S1, S2-Build-Reader, SS-Programme-Control)
+Receiving agent: Claude
+Recommended model / effort: as configured / High
+Required action: S1-Build: ambiguity hold into readFeeDetail so route C holds E1. S3-Release-QA: E1 remains an open acceptance case at 0a7e76cd7; E2 passes.
+Return response to: S2-Fee outbox, thread PC-AU-S2-20261215-S2-FEE / PC-V74-PARALLEL-01
+Next action: at 21:03, the hourly summary; after 21:30, score part 2b-2.
+Next booking: trig_01LX5244gAivsp9L4b8us9L3, 15 Dec 2026 21:03 AEDT
+
+Finished: 15 Dec 2026, 20:44:18 AEDT
