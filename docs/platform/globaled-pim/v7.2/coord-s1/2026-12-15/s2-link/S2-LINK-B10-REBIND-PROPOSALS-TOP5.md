@@ -1,0 +1,19 @@
+# S2-Link B10 · rebind proposals by provider (top five of the register, plus CDU)
+
+PC-V74-PARALLEL-01 · records only · built from `S2-LINK-REBIND-REGISTER.csv` (658 courses) on GitHub. **No capture, fetch or write.** These are ready-to-verify proposals. Each target shape is taken from links already on GitHub (planning pack samples or existing bindings), never invented. **Nothing is bound until a stored own-host copy prints exactly the course's CRICOS** (GOLD2).
+- **Address order (L4):** site map or stored link first, a built address only as the last resort.
+- **Dependencies for every row:**
+  1. a live link route. Programme Control has asked the Platform Admin to choose the v7.2 `d74-official-links` path (decision 2, #2530).
+  2. stored copies. Paid capture is stopped until 1 January.
+  3. a fresh fields read after each rebind (S2-Reader's #2523 dependency, for S3-Build-Links to confirm).
+
+| Provider | Courses | Current link pattern | Fault | Proposed target | Positive test | Negative tests |
+|---|---:|---|---|---|---|---|
+| UNSW Sydney | 124 | `handbook.unsw.edu.au/{research,postgraduate,undergraduate}/programs/2026/<code>` (55); 69 rows routed by S2-Fee with no page of record | Handbook page: no international view and no fee. A 2026 edition for 2027 fields | The course's own UNSW study page, `unsw.edu.au/study/<level>/<slug>` (this shape appears in the 15 Dec planning pack's link samples), printing its CRICOS. The 2027 handbook entry only once published and stored | Stored copy prints exactly the course's code; the international view is declared | A 2026 handbook copy never proves a 2027 field; a handbook page printing several codes is refused |
+| UWA | 112 | `handbooks.uwa.edu.au/coursedetails?code=<code>` | The handbook prints no intake period (S2-Calendar batch 5) | The UWA study course page (`uwa.edu.au/study/courses/<slug>`, as bound for 0101919) printing the CRICOS. S2-Calendar's 0101919 is the proven example: stored copy `22a31c57` prints only its own code | 0101919 | A handbook `coursedetails` copy stays fee and identity evidence only |
+| Western Sydney | 76 | `handbook.westernsydney.edu.au/<yyyy>-<yyyy>/programs/<slug>` and similar | Handbook host with no international view (39); earlier edition (35); 2 Study Abroad pages | The WSU course page, `westernsydney.edu.au/future/study/courses/…` (76 samples of this shape in the 15 Dec planning pack), printing the CRICOS | A stored course-page copy with the code | An earlier-year handbook; the Study Abroad pages **stay** (programme page) |
+| Monash | 47 | `handbook.monash.edu/<year>/courses/<code>` (34), `www3.monash.edu/pubs/<year>handbooks/…` (12) | Earlier editions 2020–2025 | The Monash course page, `monash.edu/study/courses/find-a-course/…` or `monash.edu/study/course/<code>?international=true` (both shapes appear in the 15 Dec planning pack), or the current handbook year once stored | A stored copy with the code and an international view | Any `pubs/<year>handbooks` copy (legacy); a year before 2027 for 2027 fields |
+| Flinders | 44 | `handbook.flinders.edu.au/courses/<year>/<code>` (41) | 2026 edition (34), earlier (7) | The Flinders course page `flinders.edu.au/study/courses/<slug>` (3 already bound this way) printing the CRICOS | The 3 already bound on `flinders.edu.au/study/courses` | Handbook years before 2027 |
+| CDU (S2-Calendar batch 10) | 4 | `cdu.edu.au/study/course/<slug>?year=2026` | The year is chosen by address (as with UoW `year=`). This is the 2026 view | The same page with the 2027 year parameter, once a stored copy shows 2027 and the code. Rollover per C44 | A stored `?year=2027` copy with the code | A `?year=2026` copy never proves 2027 |
+
+**Ownership note:** a page view declared by address (CDU, UoW, Griffith, UQ, Sydney) is mapping configuration. It stays with the one view owner per provider that COORD-S1 names. S2-Link proposes only the binding.

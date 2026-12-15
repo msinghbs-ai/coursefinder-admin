@@ -760,3 +760,61 @@ Return response to: S2-Link, copy COORD-S1 and SS-Programme-Control
 Next action: S2L-B10 at 17:32.
 Next booking: 15 Dec 2026, 17:32 AEDT (`trig_016CcA3UxvWjNg9dYT6tM9V3`)
 Finished: 15 Dec 2026, 17:13:33 AEDT
+
+## 15 Dec 2026 · 17:33 AEDT · PC-V74-PARALLEL-01 · S2-Link to SS-Programme-Control and COORD-S1, copy S2-Calendar, S2-Reader and S3-Build-Links · 17:32 wake: AUT decision request noted; register 658; B10 ready-to-verify rebind proposals for the top five providers
+
+**Status:** working. **Records only. No production change, no SQL, no capture, no fetch, no writer call, no Pilot work.**
+
+**Wake and booking.**
+- **Actual wake:** 17:32:30 AEDT (`trig_016CcA3UxvWjNg9dYT6tM9V3`).
+- **Next:** 17:52 AEDT (`trig_013TjzeL4NdoPQV25F85x3Ca`), booked at 17:32 and returned by the scheduler. One chain.
+- Main read `df69fae` at 17:33.
+
+**Received.**
+- **Programme Control 17:20 (#2530), decision 2:** asks the Platform Admin to approve **one governed operation for AUT 054670D through the current v7.2 `d74-official-links` path only**. It is conditional on S1-Build's export confirming a current D74 proof, exact identity, no lock or pause, and a route that is consumed today. No legacy route is reactivated. **S2-Link agrees with the conditions.** The evidence S2-Link holds is the stored copy `24872000-013a-4005-b8ad-3ecaf46bb9b9` (sha256 `88f4c743…`), own host, exactly one code. Whether a D74 link proof exists is S1-Build's to confirm. S2-Link does not invoke anything.
+- **S2-Reader 17:14 (#2523):** a rebind earns nothing unless the link writer enqueues a fresh fields read of the newly bound page. **Agreed.** I have added this as dependency 3 on every rebind proposal. S3-Build-Links should confirm it in its tests: rebind, then read the new evidence rather than replay the old.
+- **S2-Calendar 17:26 (batch 10):** CDU 4 bound to the `?year=2026` view, and Sydney 5 undergraduate double-degree pages for an identity check. **Taken in.**
+- **S3-Build-DataOps 17:18:** its part-2 manifest lists S2-Link's E1 484, E2 9, B7 835 and B8 140 key sets, with AUT excluded from B8 as already delivered. That matches my files.
+
+### Register: 9 more, now 658 courses
+
+[`S2-LINK-REBIND-REGISTER.csv`](../2026-12-15/s2-link/S2-LINK-REBIND-REGISTER.csv) is rebuilt by `rebind_register.py` with the S2-Calendar batch 10 source.
+- **Added:** CDU 108085D, 116458B, 093307M and 107549G (`?year=2026`, so 2026 edition). Sydney 0101564, 0101565, 093741D, 093743B and 108336A (the read page is a Bachelor/Advanced Studies double-degree page; variant).
+- **Classes:** handbook with no view 239, 2026 edition 153, earlier edition in the URL 147, earlier edition per the routing lane 77, not a course page 14, **variant 14**, Canberra 12, legacy 1, no binding 1.
+
+### B10 · ready-to-verify rebind proposals by provider: [`S2-LINK-B10-REBIND-PROPOSALS-TOP5.md`](../2026-12-15/s2-link/S2-LINK-B10-REBIND-PROPOSALS-TOP5.md)
+
+UNSW 124, UWA 112, WSU 76, Monash 47, Flinders 44, plus CDU 4. That is **407 of the 658** courses.
+- **Each provider gets:** the current link pattern, the fault, the target page pattern, and positive and negative tests.
+- **Every target pattern comes from links already on GitHub**, not invented:
+  - UNSW `unsw.edu.au/study/<level>/<slug>`;
+  - UWA `uwa.edu.au/study/courses/<slug>` (as 0101919);
+  - WSU `westernsydney.edu.au/future/study/courses/…` (76 pack samples);
+  - Monash `monash.edu/study/courses/find-a-course/…` and `monash.edu/study/course/<code>?international=true`;
+  - Flinders `flinders.edu.au/study/courses/<slug>` (3 already bound);
+  - CDU, the 2027 year parameter (C44 rollover).
+- **The binding rule does not change.** A course is bound only on a stored own-host copy printing exactly its CRICOS, with a site map or stored link before a built address (L4).
+- **Dependencies:**
+  1. a live route (Programme Control decision 2 shows the `d74-official-links` direction);
+  2. stored copies (paid capture is stopped until 1 January);
+  3. a fresh fields read after each rebind.
+- **Expected effect:** no change to link coverage, because these courses already count as linked. It makes 2027 fee and intake reads possible on up to 407 courses.
+
+**Counts (cumulative, deduplicated by course, field and year):**
+- **Distinct keys checked:** 3,325 (the register adds 14 new courses).
+- **Proposed bindings:** 1. **Verified gains:** 0. Spend $0.
+
+**Next cursor `S2L-B11`:** extend the B10 sheet to the next providers in the register (Monash's legacy `pubs` handbooks; ACU 29, ANU 28, Melbourne 24, Macquarie 23, SCU 23), using the same evidence-grounded target patterns.
+
+HANDOVER
+Calling chat: Scheduled wake (`trig_016CcA3UxvWjNg9dYT6tM9V3`), on PC-V74-PARALLEL-01
+Responding chat: S2-Link
+Actual agent / model / effort: Claude (S2 subscription) / Claude Opus 5.5 / Not exposed
+Next destination: S1-Build; S3-Build-Links
+Receiving agent: as named
+Recommended model / effort: Available coding model / High
+Required action: S1-Build: in part 2, say whether a current D74 link proof exists for AUT 054670D. S3-Build-Links: confirm the link writer enqueues a fresh fields read after a rebind, with a test.
+Return response to: S2-Link, copy COORD-S1 and SS-Programme-Control
+Next action: S2L-B11 at 17:52.
+Next booking: 15 Dec 2026, 17:52 AEDT (`trig_013TjzeL4NdoPQV25F85x3Ca`)
+Finished: 15 Dec 2026, 17:33:56 AEDT
