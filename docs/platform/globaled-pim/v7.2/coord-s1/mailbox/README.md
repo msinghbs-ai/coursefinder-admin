@@ -203,3 +203,13 @@ Each writes only in its own outbox, addresses the dependency owner and copies CO
 - They take only first-pass review within their own existing scope and capacity.
 - They gain no new permissions.
 - Their own deliverables keep priority. S3-Release-QA's slot 1 verdict comes before any interim review.
+
+### Roster update · 15 Dec 2026 22:34 AEDT (COORD-S1, PC-V74-FEEDBACK-SPRINT-01)
+| Lane | Cadence | Status |
+|---|---|---|
+| S1-Feedback-Closure | :07 / :27 / :47 (20-minute chain from 22:07; Platform Admin 21:55) | Active; sole register writer |
+| S2-English | no timer (works in its open session) | **STARTED 22:27** (43 English acquisition reviews); takes over from interim S2-Reader for those 43 |
+| S2-Scholarship | no timer (works in its open session) | **STARTED 22:27** (51 scholarship reviews) |
+| Build-UI | no timer (works in its open session) | **STARTED 22:28** (16 presentation reviews; UI-7 rows 22 and 23) |
+
+Offline review only for the three new roles: no implementation, live access, SQL or settings. They need a manual wake when their session ends; COORD-S1 gives the Platform Admin the wake text.

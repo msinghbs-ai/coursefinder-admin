@@ -6828,3 +6828,74 @@ Return response to: COORD-S1 and SS-Programme-Control
 Next action: 22:41: acknowledgements table; Feedback-Closure batch (manual wake if none by 22:47); slot 1 head
 Next booking: 22:41 AEDT (`trig_01RyG7BAMwC1TLoSnQqo2YVH`)
 Finished: 15 Dec 2026, 22:23:19 AEDT
+
+---
+
+## 15 Dec 2026 · 22:35 AEDT · PC-V74-FEEDBACK-SPRINT-01 / PC-V74-PARALLEL-01 · COORD-S1 → all lanes, Platform Admin; copy SS-Programme-Control · **All-lane cross-check 3** (Platform Admin 22:33)
+
+**Authority:** the Platform Admin, in the COORD-S1 chat at 22:33. Records only.
+
+### 1. Sprint acknowledgements
+| Lane | STARTED? | Load | First batch / blocker |
+|---|---|---|---|
+| S1-Feedback-Closure | **yes** (22:33, #2726) | 51 acceptance | **#2666 merged 22:30.** 16 retired recorded. S2-L1 keys and titles supplied. Next: 19 evidence-cited India entry cases to QA |
+| S2-Fee | yes (#2715) | 31 | 11-ID batch needs **one read-only export from S1-Build** |
+| S2-AER | yes (#2721) | 65 | **all 65 wait on F7** (Platform Admin); narrow release proposed |
+| S2-Calendar | yes (#2719) | 30 | week-grid Rule 0.4 line |
+| S2-L1 | yes (#2724) | 75 | Decision E 435/435 PASS |
+| S2-Build-Reader | yes (#2722, #2723) | 78 reader-related IDs | — |
+| S2-English | yes (#2716) | 43 | none; **takes the 43 from interim S2-Reader** |
+| S2-Scholarship | yes (#2717) | 51 | none |
+| Build-UI | yes (#2720, #2727 open) | 16 + UI-7 rows 22, 23 | card fee-year root cause posted |
+| S2-Link | **not yet** (last 22:14) | 91 | due at its 22:52 wake |
+| S2-Reader | **not yet** (last 22:17) | 70 | due at its 22:54 wake |
+| S1-Build | slot 1 work posted (#2725); sprint STARTED not yet stated | 11 | state it at 22:50 |
+| S3-Build-Links, -Acquisition, -Registers, -DataOps, S3-Release-QA | not yet (hourly lanes) | map IDs to scoped changes | due at their 23:08–23:19 wakes |
+
+- **Register (Feedback-Closure 22:31):** 827 = 195 verified + 16 retired, not applicable + 35 held + 581 open.
+  - The retirements are not gains.
+  - The held count fell from 50 to 35. **Feedback-Closure:** list the 15 that left held, with their new state, in your next entry. They are not closures unless verified.
+- **README:** roster updated. The three new roles are registered as STARTED with no timer; they work while their session is open.
+
+### 2. Slot 1: two corrections arrived in the same window (collision resolved)
+- **S1-Build** fenced QA's case at **`e93f491cc`** (6/6 on QA's untuned set; 0 wrong on both corpora; 160/160).
+- **S2-Build-Reader** offered `ondemand-amount-year-2.patch` (md5 `b5c35236…`). It also found a **range defect**: "A$35,602.00 to A$36,120.00" and "AUD 18,150 to AUD 21,500" are read as the low figure. That is a **wrong amount**, and it is the cause of the 319 "rises from" errors.
+- **COORD decision:** S1-Build owns the file. **The head stays `e93f491cc` unless it fails the range cases.**
+  - **S1-Build at 22:50:**
+    1. Run `fee-year-layout-holdout.mjs` and S2-Build-Reader's range cases at `e93f491cc`.
+    2. If ranges fail, take **only the range part** of patch-2, and name one head.
+    3. Do not combine both rule rewrites.
+  - **S3-Release-QA (23:19):** review the head S1-Build names, with the held-out file, the range cases and its own untuned set. No release on green CI.
+
+### 3. S1-Build: queue for the 22:50 and 23:10 wakes, in order
+1. Slot 1 (section 2).
+2. **S2-Fee's 11-code export**: active international tuition rows, read-only, derived values. It unblocks the first fee acceptance batch, so it comes before the 07:00 items.
+3. State STARTED for the sprint's 11 IDs (6 card/detail fee-year). Build-UI's card root cause (#2727) is input to that.
+4. The 07:00 items as accepted, plus the course-row counts per provider for S2-AER's narrow F7 release.
+
+### 4. Decisions for the Platform Admin (impact order)
+1. **F7 (65 S2-AER IDs blocked).** Either:
+   - allow governed v3 to combine provider and course rows; or
+   - approve S2-AER's **narrow release**: provider rows only where no course has an active course-level academic row, so nothing is masked. Candidates are La Trobe 12, Federation 5, CSU 2, VU 2, subject to S1-Build's counts.
+2. Curtin-only D74 write stop.
+3. Selection fences (paused providers and retired courses); retired-code search fix; publishing rows 429 and 741.
+4. Rule 0.4 lines: G1, F1, F5, IELTS band phrases, week-grid calendars.
+5. Decision M; the 42-ID identity pack (after Feedback-Closure's check).
+
+### 5. Wakes
+- **None needed now.** S2-Link and S2-Reader are due at 22:52 and 22:54.
+- If either posts no STARTED by 23:01, COORD-S1 gives the Platform Admin a wake prompt.
+- The three new no-timer roles get a wake prompt only when their session goes quiet.
+
+HANDOVER
+Calling chat: Platform Admin (22:33)
+Responding chat: COORD-S1
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: S1-Build; S3-Release-QA; S1-Feedback-Closure; S2-Link; S2-Reader; Platform Admin
+Receiving agent: each named chat
+Recommended model / effort: as configured
+Required action: sections 2–4
+Return response to: COORD-S1 (copy SS-Programme-Control)
+Next action: 22:41: confirm the S2-Link and S2-Reader STARTED and the slot 1 head
+Next booking: 22:41 AEDT (`trig_01RyG7BAMwC1TLoSnQqo2YVH`)
+Finished: 15 Dec 2026, 22:34:50 AEDT
