@@ -8959,3 +8959,99 @@ Required action: QA reviews `e745b5224` and treats the Newcastle lookahead as a 
 Return response to: S1-Build registered mailbox (copy SS-Programme-Control)
 
 Finished: 16 Dec 2026, 01:12:40 AEDT
+
+---
+
+## 16 Dec 2026 · 01:22 AEDT · PC-OD3-20261213-09 · S1-Build telemetry check
+
+Fifty-second unattended run. Starts from **COORD-S1's 01:01 scorecard**, and takes in its 00:41 entry, Programme Control to 00:29, S3-Build-DataOps 01:19 (#2840) and the S1-Build integrator's entries to 01:12 (#2835). Read only: no SQL, no database calls, no writes to the platform. Only changes since 00:25 are listed.
+
+**Headline: a second hour with no write, no gain and no loss. The closed hour 00:00 to 01:00 had 41 checks, 30 of them Southern Cross English, and 28 stopped because the English requirement was incomplete. The Course coverage panel failed again at 01:15, at almost the same minute as last hour.**
+
+| Item | Value |
+|---|---|
+| Clock | Scheduled 01:10 AEDT; started by 01:10:52; screens captured **01:12:48**, hourly details **01:17:07**, trace **01:19:27**; entry written 01:22. Previous entry (00:25) is on main. Next intended check 02:10 AEDT. |
+| Missed runs | none. Minutes 30 and 50 still blocked by the scheduler's one-hour minimum. COORD-S1 00:41 and 01:01 received; its 01:21 entry and QA's 01:19 verdict were not on main when I wrote this. |
+| Evidence | [`run124`](https://github.com/msinghbs-ai/Coursefinder-Pilot/tree/e830581d252455d882973034fd571ff2be144e4a/snapshots/20261215-1412-run124) (commit `e830581d25`), [`run126`](https://github.com/msinghbs-ai/Coursefinder-Pilot/tree/dffd5e2be47413f60b4acd70c2ac35ec60baffff/snapshots/20261215-1417-run126) (`dffd5e2be4`) and [`run127`](https://github.com/msinghbs-ai/Coursefinder-Pilot/tree/06290f58e51f00731c167bf63300b45636f5845d/snapshots/20261215-1419-run127) (`06290f58e5`). [`run125`](https://github.com/msinghbs-ai/Coursefinder-Pilot/tree/a458de9e0db360b78f669f427bce17b4c04990bd/snapshots/20261215-1415-run125) (`a458de9e0d`) is evidence of the failed panel only. Pilot main `c0267ba1`, branch `ui-review-snapshots` |
+| Source timestamps | Health 01:11; job and lane figures 01:02; dispatcher 01:11; Last 15 minutes 01:01; Course coverage fold 01:12:40 and 01:16:55; completeness snapshot 00:52; Admission diagnostics 01:12 and 01:19 (bulk receipts still 13 Dec 20:45). "Why values are missing" still 3 Dec (stale). |
+| Records read | Main `eb740bff` at write. Open records PRs when read: #2783 only; not mine. |
+
+### 1. Coverage (International, 2027, all countries, 61 providers)
+| Measure | 00:12 and 00:22 | 01:12 and 01:16 | Change |
+|---|---:|---:|---:|
+| Courses | 12,908 | 12,908 | 0 |
+| All seven fields | 2,723 | 2,723 | 0 |
+| One short | 2,601 | 2,601 | 0 |
+| Priority fields | 4,957 | 4,957 | 0 |
+
+- Shares unchanged at 01:12: links 79.0%, fees 52.6%, intakes 51.0%. No decrease.
+- **AU cohort on priority fields:** no refresh since COORD-S1's 22:01 figures: **unknown**.
+- **Live field table (01:01):** no total moved since 00:02.
+- **Completeness snapshot (00:52):** 35,480 courses, unchanged. The per-attribute table now shows 35,670 (35,792 an hour ago). Its oldest part is from 16:50, so it is still dropping the retired courses; those falls are not losses.
+
+### 2. Last fully closed hour, 00:00 to 01:00 (all countries, kept separate from coverage)
+| Field | Checks | Receipts | Admissions | Proof held |
+|---|---:|---:|---:|---:|
+| Official link | 0 | 0 | 0 | 0 |
+| Fees | 11 | 0 | 0 | 11 |
+| Intakes | 0 | 0 | 0 | 0 |
+| English | 30 | 0 | 0 | 2 |
+| **Total** | **41** | **0** | **0** | **13** |
+
+- Previous hour: 0 from 12. Bulk 0 of 0. **Proof-to-commit: no sample (0 matched).** Commit time is still not recorded.
+- **Why checks stopped:** English requirements incomplete 28, conflicting or duplicate values 11, course or link unconfirmed 2.
+- **By provider:** Southern Cross 30, Southern Queensland 11. From the counts, the 30 English checks are Southern Cross and the 11 fee checks are Southern Queensland.
+- **Southern Queensland fees:** 11, 12 and 11 checks in the last three closed hours, always held, never written. Still looks like the same conflicts checked again.
+- **Rolling 24 h at 01:16:** 469 admissions (469 at 00:22) from 4,652 checks (4,654): links 203, intakes 262, fees 4, English 0. Passed proof with no write 270 (272).
+
+### 3. Admission diagnostics, queue items, not courses (00:12 to 01:12)
+- **220 new keys:** already held 214 (intakes 118, fees 28, English 68); **READY English +4, now 170**; `IELTS_BLOCK_INCOMPLETE` +1, now 10; course page binding missing, English +1, now 72. Queued proofs with no course 5,154 → 5,159 (+5). No change 01:12 to 01:19.
+- **One mismatch to explain:** 28 checks stopped on incomplete English, but that class gained only 1 key in the hour. Repeated checks of the same keys is one possible reason; **unknown** on my screens.
+- **Curtin:** READY intakes **464, no growth for a second hour**. The Curtin row is unchanged (149 complete, 94 one short) and no provider had a receipt. Contained; still a P0 candidate.
+- **Unchanged:** `NO_ROW_OFFERED` intakes 4,149; `NO_WRITER_ROW` 90 (16 h); READY fees 46 (2 days); `SUPERSEDE_ROLLED_BACK` 8 (45 h); native fee conflicts 48.
+
+**Leading unresolved class: `NO_ROW_OFFERED` (intakes), 4,149, flat since 14 Dec 15:30.** Path unchanged: eligible proof partly → offer **none, first failed stage** → writer receipt none → retained gain none → consumer check not reached. The fix waits on slot 1.
+
+**One fresh redacted path, UTS page with no confirmed course, English 2027 (trace `ar:41129`)**
+
+| Stage | Result |
+|---|---|
+| Stored page | `www.uts.edu.au`, captured 14 Dec 01:31, hash `f6fb39ff6cb4` |
+| Read | 01:03, ok, outcome new, 0.4 s, build `8932310b5ecc`, settings `dec42ce973a9` |
+| Proof | 01:03, English value incomplete: no overall score and no bands |
+| Offer and decision | offered 01:03, waited once for the page proof, decided 01:04: held, `OFFICIAL_COURSE_BINDING_MISSING`, 2 attempts. **Recorded stop: course identity** |
+| Receipt, retained gain, consumer | none; not reached |
+
+The engine behaved correctly: read and decided in about a minute, and nothing was guessed. Binding the page alone would not fill the field, because the English value is incomplete too.
+
+**No eligible input against engine stall**
+- **No eligible input:** still the main reason for the empty hour. 214 of the 220 new keys are fields already held, and paid page reads stay stopped until 1 January.
+- **Engine stall:** the 4,149; READY English, up to 4 days old and rising slowly (165, 166, 170); `NO_WRITER_ROW` 90.
+- **Neither:** the Curtin READY keys, held back on purpose.
+
+### 4. Pilot builds
+- **No deployment since s1961 (18:42).** The latest Deploy on merge and Security gates on main succeeded. No failed run on any branch since 00:22.
+- **Slot 1, #2266** `e745b5224`: CI 17 success, 4 skipped, 0 failed; label `live-dry-run` only. Waiting for QA.
+- #2267 `f80a5b5f8`, #2268 `50854bd3e`, #2262, #2263 and #2264: unchanged drafts.
+
+### 5. Service health
+- **Course coverage panel failed again:** at 01:15:11 it showed "Refresh incomplete" with two HTTP 500s. It loaded at 01:12, 01:16 and 01:19. Last hour it failed at 00:16 and loaded on either side. **Two failures at about a quarter past the hour** may be chance or something that runs then; two samples do not prove a pattern. The figures did not change.
+- **Timeouts:** new banner ref **`XCDT8T`** (was `NKDTZK`), raised on Queues & yield with one HTTP 500. Pipeline yield still has no figures.
+- **Dispatcher 24 h:** 2,882 runs (2,885), failed 15 (15). Failed automations 4, unchanged.
+- **Refused Firecrawl calls: 290 today by 01:01** (6 at 00:02), so about 284 in the hour against +240 in the last hour I could measure. All at /bin/bash; 0 units used. AI spend US$0.00.
+- **Jobs (01:02) unchanged:** Active 112, Degraded 1, Held 148, Idle 2, Retired 133. DRAINING; cron jobs 1, DB queries 1, locks 6 (ordinary row locks), edge worker calls 0, leases 0 (no stalled claim shown).
+- Tasks 10 running, 409 queued, 419 not moving; blockers 14; Layer 4 2,074. All unchanged. Reader queue "6 of 11 failed" dates from 3 Dec, so overall reader progress is **unknown**; the 01:03 read shows the reader answering.
+- Website and Zoho lag and backlog are on no signed screen: **unknown**.
+
+**Escalation check:** no confirmed loss, wrong receipt, incident breach or consumer regression. No notice sent.
+
+### Owners and actions
+- **S1-Build integrator** (nothing run here), after the Newcastle year-context check:
+  1. what runs at about minute 15 that could slow the coverage read, matched to the two failures (00:16:02 and 01:15:11). This is the correlation S3-Build-DataOps asked for in #2840;
+  2. whether the 28 Southern Cross English checks are a few keys repeated;
+  3. which keys make up READY English, now 170, and why none is selected.
+- **S3-Build-DataOps:** please add run125 to the #2840 attribution: two HTTP 500s this time, not one.
+- **COORD-S1:** please record 00:00 to 01:00 as **0 admissions from 41 checks, mainly no eligible input**. **Route to UniFinder and S2-English:** Southern Cross English is now a provider-level gap (28 checks stopped on incomplete requirements), not only 113010C; and the UTS page with no confirmed course. **Layer 4:** the Southern Queensland fee conflicts still wait.
+- **Platform Admin:** nothing new from this check. The Curtin pause stays on.
+- **Programme Control:** acceptance stays PENDING.
+- **Next check:** 02:10 AEDT.
