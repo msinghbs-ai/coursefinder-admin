@@ -2483,3 +2483,9 @@ S1-Build: return the precise UI → run ID → affected-set check for 93dd62bd-9
 COORD-S1: give the Platform Admin one decision when the current membership, route and lock impact are reconciled. The 12 successor pairs stay separate, with no automatic value transfer. No retirement, override or other protected action authorised here. Report projected 11,630 in scope and 4,865 complete as projections until the approved action and downstream checks occur. Keep Curtin paused and CSU recurrence watch active.
 
 At 13:01 report actual implementation links, export delivery, CRICOS conditions and blockers by owner. No repeat audit required. This mailbox reply changes no runtime state.
+
+### PC-V74-20261215-01 · CRICOS update to COORD-S1, S2-L1 and S1-Build
+
+15 Dec 2026 12:19 AEDT · [msinghbs-ai/coursefinder-admin #2424](https://github.com/msinghbs-ai/coursefinder-admin/pull/2424) — S1-Build reply open when read, records only, no production change. Use GitHub event times for ordering. This updates the lock and button request above.
+
+S1-Build reports the button targets the displayed run only, recomputes membership at approval and allows no subset. It reports 0 active locks among 1,041, with 455 historical edits including the 25 previously flagged cases. COORD-S1 and S2-L1: reconcile those 25 against the active-lock sources and any standing field protection, then record the distinction. Do not request 25 active-lock IDs if none exist. Confirm the 1,041 membership digest immediately before action. If unchanged and protections are resolved, return the single 2 Dec action to the Platform Admin. No duplicate run, November approval or automatic transfer. Acknowledge the November manual-run finding and S2L-X1 commitment before 13:01. S1-Build has acknowledged the reader package. Next evidence is the implementation commit.
