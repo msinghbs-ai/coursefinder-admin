@@ -1,0 +1,255 @@
+provider,category,first_failed_stage,rows
+Adelaide College,Academic entry,binding,1
+Adelaide College,English requirements,binding,1
+Adelaide College,Fees,binding,1
+Adelaide College,Intakes,binding,1
+Adelaide University,Academic entry,binding,2
+Adelaide University,Academic entry,none on screen; acceptance evidence pending,2
+Adelaide University,Campus,acquisition,2
+Adelaide University,Catalogue,registration,1
+Adelaide University,English requirements,binding,2
+Adelaide University,English requirements,reader,4
+Adelaide University,Fees,acquisition,1
+Adelaide University,Fees,binding,1
+Adelaide University,Fees,none on screen; acceptance evidence pending,1
+Adelaide University,Scholarships,presentation,2
+Adelaide University,Search / catalogue,registration,5
+Adelaide University,Specialisations,acquisition,3
+All,Academic entry,binding,1
+All,Analytics,presentation,1
+All,English requirements,binding,1
+All,Fees,binding,2
+All,Filters,presentation,1
+All,Freshness,presentation,1
+All,Issue reporting,presentation,1
+All,Representation,presentation,2
+All,Search,presentation,1
+All,UAT,presentation,1
+All,Usability,presentation,2
+All,Workflow,presentation,1
+All,Workflow,presentation (untested),1
+All; CDU,Intakes,binding,1
+Analytics Institute of Australia,Academic entry,acquisition,1
+Analytics Institute of Australia,Fees,acquisition,1
+Analytics Institute of Australia,Intakes,acquisition,1
+Australian National University,Delivery mode,acquisition,4
+Australian National University,Fees,acquisition,1
+Australian National University,Fees,binding,1
+Australian National University,Search / catalogue,registration,2
+CDU,Catalogue,registration,1
+CIHE Australia,Fees,registration,1
+CQUniversity,Academic entry,binding,1
+CQUniversity,Campus,acquisition,1
+CQUniversity,English requirements,binding,1
+CQUniversity,Fees,binding,1
+CQUniversity,Scholarships,normalisation,1
+Central Queensland University,Academic entry,acquisition,13
+Charles Darwin University,Academic entry,binding,1
+Charles Darwin University,Academic entry,none on screen; acceptance evidence pending,1
+Charles Darwin University,Campus,acquisition,1
+Charles Darwin University,Duration,acquisition,1
+Charles Darwin University,English requirements,binding,1
+Charles Darwin University,English requirements,reader,2
+Charles Darwin University,Official URL / availability,registration,1
+Charles Darwin University,Scholarships,presentation,1
+Charles Darwin University,Study-level filtering,presentation,1
+Charles Sturt University,Academic entry,acquisition,2
+Charles Sturt University,Academic entry,binding,2
+Charles Sturt University,Academic entry,registration,3
+Charles Sturt University,Campus,acquisition,1
+Charles Sturt University,English requirements,binding,2
+Deakin University,Academic entry,admission,1
+Engineering Institute of Technology,Academic entry,acquisition,1
+Engineering Institute of Technology,English requirements,reader,1
+Engineering Institute of Technology,Fees,acquisition,1
+Federation University,Academic entry,none on screen; acceptance evidence pending,2
+Federation University,Fees,reader,2
+Federation University Australia,Academic entry,acquisition,7
+Federation University Australia,Academic entry,admission,1
+Federation University Australia,Academic entry,registration (retired),1
+James Cook University,Academic entry,acquisition,2
+James Cook University,Fees,binding,1
+James Cook University,Fees,none on screen; acceptance evidence pending,2
+James Cook University,Intakes,acquisition,2
+James Cook University,Intakes,binding,1
+James Cook University,Scholarships,normalisation,3
+Kaplan Business School,Academic entry,binding,3
+Kaplan Business School,Campus,acquisition,3
+Kaplan Business School,Catalogue,registration,1
+Kaplan Business School,English requirements,binding,3
+Kaplan Business School,Fees,binding,2
+Kaplan Business School,Scholarships,normalisation,2
+Kaplan Business School,Specialisations,acquisition,1
+La Trobe,Provider contacts,presentation,1
+La Trobe College Australia,Academic entry,admission,1
+La Trobe University,Academic entry,acquisition,11
+La Trobe University,Academic entry,admission,1
+La Trobe University,Academic entry,binding,2
+La Trobe University,Academic entry,registration,3
+La Trobe University,Campus,acquisition,7
+La Trobe University,Catalogue,registration,1
+La Trobe University,English requirements,acquisition,8
+La Trobe University,English requirements,binding,2
+La Trobe University,English requirements,reader,7
+La Trobe University,English requirements,registration,3
+La Trobe University,Entry minimum display,acquisition,1
+La Trobe University,Fees,acquisition,1
+La Trobe University,Overview,acquisition,10
+La Trobe University,Scholarships,presentation,1
+La Trobe; JCU,Academic entry,binding,1
+Melbourne Institute of Technology,Academic entry,binding,1
+Melbourne Institute of Technology,Academic entry,registration,2
+Melbourne Institute of Technology,English requirements,binding,1
+Melbourne Institute of Technology,English requirements,registration,2
+Melbourne Institute of Technology,Fees,registration,2
+Melbourne Institute of Technology,Specialisations,acquisition,1
+Monash University,Academic entry,acquisition,3
+Monash University,English requirements,acquisition,6
+Monash University,English requirements,binding,1
+Monash University,English requirements,none on screen; acceptance evidence pending,4
+Monash University,English requirements,reader,8
+Monash University,Fees,acquisition,4
+Monash University,Fees,binding,1
+Monash University,Fees,reader,3
+Monash University,Intakes,acquisition,7
+Monash University,Intakes,binding,1
+Monash University,Official URL / availability,registration,5
+Monash; VU,Fees,binding,1
+Monash; VU,Intakes,binding,1
+Multiple providers,Intake,binding,1
+National Academy of Professional Studies,Intakes,binding,1
+RMIT University,Academic entry,acquisition,3
+RMIT University,Academic entry,binding,1
+RMIT University,Academic entry,none on screen; acceptance evidence pending,4
+RMIT University,Academic entry,registration,4
+RMIT University,English requirements,acquisition,1
+RMIT University,English requirements,binding,1
+RMIT University,English requirements,reader,9
+RMIT University,English requirements,registration,5
+RMIT University,Fees,acquisition,1
+RMIT University,Intakes,binding,1
+RMIT University,Intakes,none on screen; acceptance evidence pending,1
+RMIT University,Official URL / availability,registration,1
+RMIT University,Overview,acquisition,5
+RMIT University,Scholarships,normalisation,3
+SAIBT,Academic entry,registration,1
+SAIBT,English requirements,registration,1
+SAIBT,Entry minimum display,registration,1
+SAIBT,Official URL / availability,registration,1
+Southern Cross University,Academic entry,acquisition,2
+Southern Cross University,Academic entry,registration,1
+Southern Cross University,Campus,acquisition,3
+Southern Cross University,English requirements,none on screen; acceptance evidence pending,1
+Southern Cross University,English requirements,reader,1
+Southern Cross University,English requirements,registration,1
+Southern Cross University,Fees,publishing,2
+Southern Cross University,Fees,registration,1
+Southern Cross University,Scholarships,normalisation,2
+Swinburne University,Academic entry,binding,1
+Swinburne University,English requirements,binding,1
+Swinburne University,Scholarships,normalisation,1
+Swinburne University of Technology,Academic entry,none on screen; acceptance evidence pending,5
+Swinburne University of Technology,English requirements,binding,1
+Swinburne University of Technology,English requirements,reader,13
+Swinburne University of Technology,Fees,none on screen; acceptance evidence pending,1
+Swinburne University of Technology,Overview,acquisition,1
+The University of Melbourne,Academic entry,acquisition,1
+The University of Melbourne,English requirements,acquisition,3
+The University of Melbourne,English requirements,reader,4
+The University of Melbourne,English requirements,registration,1
+The University of Melbourne,Fees,reader,1
+The University of Melbourne,Fees,registration,2
+The University of Melbourne,Intakes,acquisition,7
+The University of Queensland,Academic entry,acquisition,1
+The University of Queensland,Duration,acquisition,8
+The University of Queensland,English requirements,none on screen; acceptance evidence pending,1
+The University of Queensland,English requirements,reader,5
+The University of Queensland,Fees,none on screen; acceptance evidence pending,1
+The University of Queensland,Fees,publishing,1
+The University of Queensland,Intakes,normalisation,2
+The University of Queensland,Official URL / availability,registration,2
+The University of Queensland,Overview,acquisition,1
+The University of Queensland,Search / catalogue,registration,1
+The University of Sydney,Academic entry,acquisition,6
+The University of Sydney,Academic entry,none on screen; acceptance evidence pending,5
+The University of Sydney,Academic entry,registration,2
+The University of Sydney,English requirements,acquisition,13
+The University of Sydney,English requirements,none on screen; acceptance evidence pending,1
+The University of Sydney,English requirements,registration,2
+The University of Sydney,Fees,none on screen; acceptance evidence pending,2
+The University of Sydney,Fees,registration,2
+The University of Sydney,Intakes,acquisition,1
+The University of Sydney,Intakes,none on screen; acceptance evidence pending,1
+The University of Sydney,Intakes,registration,1
+The University of Sydney,Scholarships,acquisition,17
+UNSW Sydney,Academic entry,binding,2
+UNSW Sydney,Academic entry,none on screen; acceptance evidence pending,1
+UNSW Sydney,Duration,acquisition,15
+UNSW Sydney,English requirements,acquisition,2
+UNSW Sydney,English requirements,binding,3
+UNSW Sydney,Intakes,none on screen; acceptance evidence pending,2
+UNSW Sydney,Scholarships,normalisation,5
+UNSW Sydney,Search / catalogue,registration,2
+UTS,Academic entry,acquisition,2
+UTS,English requirements,reader,2
+UTS,Fees,none on screen; acceptance evidence pending,1
+UTS,Official URL / availability,registration,1
+UTS,Scholarships,normalisation,2
+University of New England,Academic entry,acquisition,6
+University of New England,Academic entry,admission,1
+University of New England,Campus,acquisition,1
+University of New England,English requirements,acquisition,13
+University of New England,English requirements,none on screen; acceptance evidence pending,1
+University of New England,English requirements,registration,1
+University of New England,Overview,acquisition,4
+University of New England,Scholarships,acquisition,8
+University of Newcastle,Academic entry,acquisition,1
+University of Newcastle,Academic entry,binding,2
+University of Newcastle,Academic entry,registration,1
+University of Newcastle,Campus,acquisition,2
+University of Newcastle,Delivery mode,acquisition,1
+University of Newcastle,English requirements,binding,2
+University of Newcastle,English requirements,reader,1
+University of Newcastle,English requirements,registration,1
+University of Newcastle,Fees,binding,1
+University of Newcastle,Fees,publishing,1
+University of Newcastle,Scholarships,normalisation,4
+University of Notre Dame Australia,Academic entry,binding,2
+University of Notre Dame Australia,Campus,acquisition,2
+University of Notre Dame Australia,English requirements,binding,2
+University of Notre Dame Australia,Fees,binding,1
+University of Notre Dame Australia,Intakes,binding,2
+University of Notre Dame Australia,Scholarships,presentation,1
+University of Notre Dame Australia; James Cook University,Intakes,binding,1
+University of Tasmania,Academic entry,binding,1
+University of Tasmania,Academic entry,none on screen; acceptance evidence pending,1
+University of Tasmania,Campus,acquisition,1
+University of Tasmania,Delivery mode,acquisition,1
+University of Tasmania,English requirements,binding,1
+University of Tasmania,English requirements,reader,1
+University of Tasmania,Fees,none on screen; acceptance evidence pending,1
+University of Tasmania,Scholarships,presentation,1
+University of the Sunshine Coast,Academic entry,acquisition,2
+University of the Sunshine Coast,English requirements,acquisition,2
+University of the Sunshine Coast,Fees,none on screen; acceptance evidence pending,2
+University of the Sunshine Coast,Scholarships,normalisation,2
+Victoria University,Academic entry,acquisition,4
+Victoria University,Academic entry,admission,2
+Victoria University,Academic entry,binding,1
+Victoria University,Academic entry,none on screen; acceptance evidence pending,4
+Victoria University,Academic entry,registration (retired),15
+Victoria University,Campus,acquisition,2
+Victoria University,Career outcomes,acquisition,13
+Victoria University,Catalogue,registration,3
+Victoria University,English requirements,binding,1
+Victoria University,English requirements,none on screen; acceptance evidence pending,2
+Victoria University,English requirements,reader,9
+Victoria University,English requirements,registration,1
+Victoria University,Fees,acquisition,2
+Victoria University,Fees,publishing,2
+Victoria University,Official URL / availability,registration,2
+Victoria University,Overview,acquisition,10
+Victoria University,Scholarships,presentation,2
+Western Sydney University,Academic entry,none on screen; acceptance evidence pending,1
+Western Sydney University,Catalogue,registration,1
+Western Sydney University,Scholarships,normalisation,1
