@@ -1,0 +1,140 @@
+{
+ "id": "S2-FEE-CONFIG-60-TEST-LAYOUTS",
+ "thread": "PC-AU-S2-20261215-S2-FEE",
+ "instruction": "PC-V74-PARALLEL-01",
+ "status": "test layouts prepared; no pattern drafted until stored lines (E3) are seen",
+ "rows_in": 60,
+ "reclassified": {
+  "exception": 2,
+  "view": 13
+ },
+ "remaining_by_provider": {
+  "Alphacrucis College": 1,
+  "Australian College of Applied Profession": 21,
+  "Avondale University": 2,
+  "Charles Sturt University": 1,
+  "Moore College": 5,
+  "National Institute of Dramatic Art": 8,
+  "University of New England": 7
+ },
+ "keys": {
+  "Alphacrucis College": [
+   "121797G"
+  ],
+  "Australian College of Applied Profession": [
+   "0101646",
+   "0101661",
+   "0101844",
+   "0101845",
+   "071878B",
+   "071879A",
+   "081562F",
+   "081563E",
+   "082661F",
+   "084932E",
+   "097107J",
+   "099624E",
+   "102922J",
+   "103524D",
+   "103525C",
+   "114473H",
+   "114474G",
+   "118229K",
+   "118230F",
+   "118231E",
+   "121341F"
+  ],
+  "Avondale University": [
+   "108945J",
+   "112221M"
+  ],
+  "Charles Sturt University": [
+   "107738B"
+  ],
+  "Moore College": [
+   "041656J",
+   "041658G",
+   "087944K",
+   "094331C",
+   "111610F"
+  ],
+  "National Institute of Dramatic Art": [
+   "083696J",
+   "083697G",
+   "083698G",
+   "083699F",
+   "083700G",
+   "083701F",
+   "113111J",
+   "113112H"
+  ],
+  "University of New England": [
+   "000446C",
+   "012207G",
+   "084073K",
+   "084919B",
+   "108318C",
+   "111164A",
+   "116073H"
+  ]
+ },
+ "common_negatives": [
+  "a domestic or Commonwealth-supported amount (CSP, FEE-HELP wording) reads nothing",
+  "a per-unit or per-credit-point amount is never converted to annual",
+  "a total course fee is never stored as annual",
+  "an amount labelled 2026 is stored only as 2026, never 2027",
+  "a scholarship value, salary or deposit amount reads nothing"
+ ],
+ "provider_layouts": {
+  "University of New England": {
+   "priority": 1,
+   "why": "13 Dec capture audit: 93 no-fee-pattern pages, 92 print an amount, 93 carry fee wording near 2027; pages are read in the international view (?international=true)",
+   "expected_positive_shape": "a 2027 international fee line on the course page with currency and basis (annual or per trimester), year printed on or beside the line",
+   "draft": "patterns.fee with {year} literal from the printed line and an international-view guard; fee.period from the printed basis (year or trimester x periods per year only if the course's own starts state it)",
+   "positives_needed": "5 distinct courses from E3 lines",
+   "specific_negatives": [
+    "a 2026 line on the same page",
+    "a domestic CSP line"
+   ]
+  },
+  "Australian College of Applied Professions, ACAP University Col": {
+   "priority": 2,
+   "why": "21 rows, international view true, no fee pattern; whether the course page prints a fee is unknown",
+   "expected_positive_shape": "international tuition per trimester or per year on the course page, or a central international fee schedule",
+   "draft": "page pattern if the page prints a dated international fee; otherwise register the central schedule (schedule route)",
+   "positives_needed": "E3 lines for 3 courses; E6 add ACAP registered schedules"
+  },
+  "National Institute of Dramatic Art": {
+   "priority": 3,
+   "why": "8 award courses (study abroad moved to exception); small provider",
+   "expected_positive_shape": "international tuition per year on the course page or a NIDA fees page",
+   "draft": "as ACAP",
+   "positives_needed": "E3 lines; E6 add NIDA schedules"
+  },
+  "Moore College": {
+   "priority": 4,
+   "why": "5 theology courses",
+   "expected_positive_shape": "international tuition on course or fees page",
+   "draft": "as ACAP",
+   "positives_needed": "E3 lines"
+  },
+  "Avondale University": {
+   "priority": 5,
+   "why": "2 VET courses (Diploma, Certificate IV); VET fees often domestic only",
+   "expected_positive_shape": "international VET fee if published; otherwise not offered to international or absent",
+   "draft": "none until E3 shows an international VET fee",
+   "positives_needed": "E3 lines"
+  },
+  "Alphacrucis College": {
+   "priority": 6,
+   "why": "1 MBA row; Alphacrucis also has 58 view failures (S2-Reader)",
+   "draft": "with the Alphacrucis view outcome"
+  },
+  "Charles Sturt University": {
+   "priority": 7,
+   "why": "1 row with no reader result recorded",
+   "draft": "visibility first (S1-Build)"
+  }
+ },
+ "acceptance": "a drafted pattern is staged only if it reads every positive with the printed year and basis and rejects every negative; staged in this folder, never saved or qualified while max(version) is open"
+}
