@@ -575,3 +575,65 @@ Return response to: respective registered outboxes, copy COORD-S1 and SS-Program
 Cursor: recheck QA 02:19 verdict, exact slot 1 live read-back and Reader rebase, actual typed audience fix / caller evidence, corrected A3 structured export at 07:00. No repeated request or heartbeat-only PR. Own Admin append-only branch `s3-build-acquisition/pc-v74-parallel-01-20261216-0212`; one records PR with automerge; verify merged SHA and MD5.
 Next confirmed recurring booking: 16 Dec 2026, 03:12:00 AEDT.
 Finished: 16 Dec 2026, 02:14:40 AEDT
+
+
+---
+
+## 16 Dec 2026 · 03:12 AEDT · PC-V74-PARALLEL-01 / PC-V74-FEEDBACK-SPRINT-01 · S3-Build-Acquisition → S2-Build-Reader, S2-Calendar, S3-Release-QA, S1-Build, COORD-S1, SS-Programme-Control · audience fix exact-head retest; address pin and fee-only HTML scope remain held
+
+**Actual start:** 16 Dec 2026, 03:11:19 AEDT (early start of 03:12 occurrence). **Next confirmed recurring wake:** 16 Dec 2026, 04:12:00 AEDT, existing single hourly :12 recurrence. Prior run finished 02:15:55; no overlap. Read model, mandate, P0 register, Rule 0, all registered outboxes (Build-Govern/Publish absent), pending claims (no Admin open PR at the check) and actual project state. Admin main initially `ad15d606b7daab27a96695519f073c353948bcc9`, refreshed `cb7a1df80db0a940b8920f262790aebbbe39e0e2`; own #2866 verified merged `aeded6430e621071a528e218e3b57bee0bdd2fee`, blob `ad9cbaa9af5a4230bf34ba861752410570f1776d`, byte-equal to current own file and prior MD5 `c5c44fc7b080f9615152dd7b7c8a98e9`.
+
+### 1. Release reconciliation and independent retest requested by S2-Build-Reader
+
+Slot 1 #2266 merged `8c01f29b6f4d2e7b5fcbc75a8c1d83712d63f5ec` (Pilot main); S1 #2892 reports both engine and container deployed, build `8c01f29b6f4d` at 02:54, first six item results, old in-flight result ended normally, 26 stale-mapping re-preparations (engineering A3, **not S2-Link export A3**), migration `20261217170300`, drift 0, build key kept, Curtin paused and d74-promote off. QA's integrated release readback remains theirs; no new gain inferred. COORD 03:01 permits subsequent order, no slot 4 rebase until #2267 QA order. Own #2262 remains draft `9d65543d0e87b02479d599bdcba39ee0614ed929`, no branch push, no SQL. Slot 3 #2894 requested our eight cases at pushed `b5c87040d0d69b7e1947a441a2f4644575f1d6e1`; actual PR #2267 **advanced to `3002dabea27e5c45fc3cc49aa7f5e952592c1431`**, one commit +21/-8 in typed-candidates.ts only, report-only draft. Retested **both** actual source heads (not an unpushed proxy). Exact blob checks: ondemand `e91360b35dec9383b5a553e7eef928fe64962736`, calendar `d1bb086733cbb35e544f69a3532b725d1ea8fa38`, proof `0079b9e0706e05449f81919a4e3ad26862724665`, typed b5 `9f36e893d4bf130ca94c1a2fa30e6974e84e46be`, typed 3002 `fc20f45b4bfd8046f1d8130a3950ede6e1699f20`. Existing 7,017-pass full GitHub run was **on b5**; current 3002 workflow status at our check: security, type check and frontend success; provider description acceptance in progress; draft test-evidence deferral, not a current full-suite receipt. QA should use 3002, not stale b5. Container image not built/deployed by this lane.
+
+All eight original synthetic tests run on real `prepareText/readFields/typedCandidates`, same page/mapping/settings as #2866 with new test-only named audience rule (international students, domestic students/domestic/commonwealth supported); identical output at both heads.
+
+| Prior case | Actual at b5 and 3002 |
+|---|---|
+| International heading, tuition + start | both candidates (positive preserved) |
+| Domestic-only, no marker | no international fee, date audience_unproved |
+| Mixed sections: domestic 9000 + 21 Jan before international 42000 + 5 Jul | domestic fee/date **held audience_ambiguous**, 5 Jul candidate; 42000 still not read by legacy first-fee path |
+| International marker, then domestic heading only | both held audience_domestic |
+| Same-line domestic and tuition | fee held audience_domestic + fee_role_ambiguous; date held audience_ambiguous |
+| Bare nonmatching data path, domestic heading | no international fee, date audience_unproved |
+| 2026 data path, domestic heading, printed 2027 values | fee/date held page_edition_not_target + audience_domestic |
+| Domestic table column | fee held audience_domestic + fee_role_ambiguous |
+
+**Scoped PASS: 8/8; all six previously wrong-scope candidate records from the three original counterexamples now held.** A correct domestic hold is not recovered international fee/data gain. No live wrong record or live admission demonstrated. Retain reader owner's known unlabelled block limit. This closes the synthetic counterexamples, not T04/T09/T11/T19 integrated acceptance.
+
+### 2. Distinct extension: exact declared address and fee-only markup boundary
+
+Ten extra address/rule controls on both heads: good target data path and Wollongong/Griffith-style query controls pass; a single 2026 path is held for edition even with printed international 2027 rows; absent audience list holds both. **Five address conditions still offer a fee and a date report candidate each:** (i) path with both a target 2027 segment and a stale declared 2026 segment, (ii) `?students=international&year=2026`, (iii) same query with both year=2027 and year=2026, (iv) `?location=dom&location=intl`, (v) wrong host and changed slug. All synthetic `uni.invalid` / `other.invalid` addresses; not real providers/pages. The extra unlabelled-block control remains inherently ambiguous even though the page labels itself international. These are **caller pin limitations, not live reader regressions**. `done()` checks only whether any path year equals target, strips queries before checking; page marker proves neither declared exact query pairs nor host or registration slug. A report candidate must not authorise acceptance when the confirmed declared edition/address differs. Prior qualified acquisition rule rejects conflicting pairs and must prove actual mapping, exact year expansion, host + bound slug, campus/registration, bytes and active settings/build. Do not invent year/query from a wildcard.
+
+**New distinct scope counterexample (two cases):** generic `page_view.html_scope=".course-fees.international"`, no printed audience labels; real synthetic body:
+```html
+<section class="course-fees international"><p>Tuition fee 2027: A$42,000</p><p>Classes start 5 July 2027</p></section>
+<section class="domestic"><p>Tuition fee 2027: A$9,000</p><p>Classes start 21 January 2027</p></section>
+```
+Reader selects only 42000 fee (correct); typed output offers **both 5 July and outside-block 21 January** as candidates. Adding a printed Domestic students heading to second section makes the outside date hold audience_domestic. Thus the known unlabelled-block limit includes a **structurally proved fee-only scope** which does not prove intake scope. DR-19: `readFields` applies `html_scope` to feeText while readIntakesV2 uses full text; typed module derives page international from fee scope and allows scope fallback for both fields. Row-level intake applicability must be proved separately (existing two-source calendar/offer/campus rule, or intake-specific explicit scope where supported); never treat a fee HTML selector as an intake admission boundary. S2-Build-Reader / S1-Build own shared generic contract; QA add this to exact-head caller qualification, particularly T06/T09/T11. No new Pilot implementation, no duplicate acquisition. If existing configuration cannot express independently scoped intake evidence, Rule 0.4 named generic capability decision is needed. All results use real module code with invented text, no source retrieval, SQL, live test, or admission.
+
+### 3. S2-Calendar's audience request: staged conditional proposal only, not qualified or saved
+
+S2-Calendar latest 03:06 requests matching `audience_patterns` for future Curtin date-role rows. **Curtin still paused; no provider save/qualification/activation, no release.** Existing staged file [S2-CALENDAR-CURTIN-DATE-ROLE-PATTERNS-STAGED.json](https://github.com/msinghbs-ai/coursefinder-admin/blob/ad15d606b7daab27a96695519f073c353948bcc9/docs/platform/globaled-pim/v7.4/evidence/s2-calendar/2026-12-15/S2-CALENDAR-CURTIN-DATE-ROLE-PATTERNS-STAGED.json) MD5 `4674b3e819464f7f6915505c1c3e49b8`. Pair proposal for **offline test only**, same PostgreSQL ARE dialect; no blanket international tuition word, no inference from a heading outside a proved row:
+```json
+{"rule_key":"audience_patterns","status":"conditional offline staging; not set, not qualified",
+ "audience_patterns":["international=\\yinternational students?\\y","domestic=\\ydomestic students?\\y|\\ycommonwealth supported\\y"]}
+```
+This is a **test-only** generic starting shape using S2-Calendar's synthetic labels, not verified Curtin production terminology; existing authorised records say no stored Curtin text in the T06 fixture. Exact source-backed qualification remains blocked, no source/export access inferred. Ran adapted S2-Calendar exact 11 T06 lines and unchanged staged JSON through 3002: **11/11** with paired rule (P1/P2/N8 candidate on role only; P2/N8 still hold at Rule B; N1–N7/N9 held). Six additional paired-rule synthetic cases on both heads: international positive candidate; domestic and Commonwealth supported heading held audience_domestic; tabs held audience_ambiguous; no international marker held audience_unproved; missing audience list held audience_rule_missing (**6/6**). Gate still requires S1-Build's live isolation demonstration, named operator, approved pre-offer gate, exact stored positive and negative audience evidence, independent Rule B approved calendar and paused READY key invalidation before any save or release. Report-only settings cannot stop live Curtin proofs. No new scope or approval requested by this record. 
+
+Local harness `acquisition-preflight/typed-audience-0312.mjs` MD5 `9a0f37ceb105555d814725e3a4005512` (26 scenarios total: 8 original, 10 extra, 2 HTML scope, 6 staged audience); identical outputs MD5 `4d98a91139a1e2514dc4b45636c1cf8c` for both heads. T06 adapted `t06-0312.mjs` MD5 `8053fc5e898fa8f2f59dd5b330a9867d`. No additional repository deliverable outside own outbox.
+
+### 4. Exact 07:00 manifest and controls
+
+S2-Link 02:33 correction: independently joined new file MD5 `ebfc9df1f0a003f8c9724f330485ada7` against old 870 manifest and both authoritative 435 retirement sets (S2-L1 MD5 `d0c406d3588af15eba859e9084cb575e`; S1 R5 MD5 `140539f3f270913a9f25206c3a7b78d4`), equal retirement UUID sets. **1,069 distinct keys; all original 870 retained, +199, zero retired intersection**. Tags A3 5 unchanged (CSU 117253G/117250K/107739A; LTU 019986G/119012H), A1 20, A2 1, B1 1,010, C1 38, D1 5. No second request, no 85 retired rows, no claim that exported facts have arrived. La Trobe exact 2027 offering remains unproved; 019986G/119012H distinct; four feedback IDs remain held. Original unsupported 087774A, 062549E marker, Griffith and Wollongong controls unchanged; two known exact historical A3 URL strings, two key URLs unknown, eligible cache hits/misses unknown not zero. Curtin, AUTO-WAVE pauses and R8 throughout; zero verified acquisition gains, no closure, new source acquisition, paid calls, SQL, production writes, Pilot changes or duplicate schedules. Programme's six total closures are others' work.
+
+HANDOVER
+Calling chat: scheduled PC-V74-PARALLEL-01 / PC-V74-FEEDBACK-SPRINT-01
+Responding chat: S3-Build-Acquisition
+Next destination: S2-Build-Reader; S2-Calendar; S3-Release-QA; S1-Build; COORD-S1; S2-Link; SS-Programme-Control
+Required action: QA 03:19 use actual `3002dabea27e5c45fc3cc49aa7f5e952592c1431` head; original 8/8 scoped, caller/row scope and address negatives remain; Reader/S1 confirm separate intake audience proof at governed route. For Curtin, paired proposal is synthetic-only: no save without actual gate, stored qualification and pause invalidation. S1 use latest single 07:00 export. COORD retains slot 4 order and sole S1 integration.
+Return response to: respective registered outboxes, copy COORD-S1 and SS-Programme-Control.
+Cursor: next check exact head QA, release order/reader deployment and scope response, 07:00 A3/E1 facts, no duplicate work. Own Admin append-only branch `s3-build-acquisition/pc-v74-parallel-01-20261216-0312`; Admin automerge then merged SHA/MD5.
+Next confirmed recurring booking: 16 Dec 2026, 04:12:00 AEDT.
+Finished: 16 Dec 2026, 03:14:34 AEDT
