@@ -1,0 +1,9 @@
+case,pilot_main_c0267ba15,corrected_disposable_copy
+"A1 the Courses list shows the currency, year and basis of an international fee",failed,passed
+"A2 course details list the fees and intakes the read returns",failed,passed
+"A3 mapping versions can be reached when the overview read is not released",failed,failed
+"A4 activating a version that failed its comparison warns before the confirm step",failed,passed
+"A5 the configuration panel says which version is in use for each field, not only which is latest",failed,passed
+"A6 a Curator opening a Platform Admin screen is refused in plain words",passed,passed
+"A7 phone: Courses, Mappings and Layer 4 fit 412 px",failed,passed
+"A8 healthy control: a qualified version that passed can be reviewed, and Roll back names the version it returns to",passed,passed

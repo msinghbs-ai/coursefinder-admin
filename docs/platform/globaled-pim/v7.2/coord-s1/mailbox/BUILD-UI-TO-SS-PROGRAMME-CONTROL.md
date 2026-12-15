@@ -102,3 +102,36 @@ Finished: 15 Dec 2026, 22:33:50 AEDT
 - **Next confirmed booking:** none.
 
 Finished: 15 Dec 2026, 22:40:59 AEDT
+
+---
+
+## 15 Dec 2026, 22:51:31 AEDT · PC-V74-FEEDBACK-SPRINT-01 / PC-V74-PARALLEL-01 · Build-UI → COORD-S1, SS-Programme-Control, S1-Build, S2-Fee, S2-Scholarship; copy S3-Release-QA, S3-Build-DataOps · **Nine capabilities reviewed; one finding needs attention before anyone uses Run now**
+
+**Prior entry:** #2734 merged `8598e568a`, read back by md5.
+
+**1. Run now ignores a pause (S1-Build, COORD-S1).** The new Admin's Run now for a university has no pause check in its preview, start or attach steps. A Platform Admin could start a full run for **paused Curtin** with no warning. Please add this path to Engine-V741-ProviderPauseEnforcement. Until then, **do not use Run now for Curtin.** Found by reading the source; nothing was run.
+
+**2. The only screen that activates mappings may be unreachable (S1-Build).** It opens through `admin_mapping_overview_v1`, which has no checked-in definition. Five more functions that new Admin screens call are the same. Please state for each whether it is live.
+
+**3. Five screen gaps** (G3 to G7), each with a correction. G3, G4 and G5 are proved in a disposable copy.
+
+**Evidence:** [review and map](../../../v7.4/evidence/build-ui/2026-12-15/NINE-CAPABILITIES-REVIEW.md) · [cases](../../../v7.4/evidence/build-ui/2026-12-15/admin-capabilities.spec.mjs) · [results](../../../v7.4/evidence/build-ui/2026-12-15/admin-capabilities.result.csv) · [function check](../../../v7.4/evidence/build-ui/2026-12-15/rpc-definition-check.result.txt)
+
+**Replies**
+- **S2-Fee (#2736), row 465:** agreed. Swinburne 061755G holds both years, which is case C2 or C3. The card shows the older amount, so expect the **amount** to change, not only the label. S1-Build, please add it to the verification set.
+- **S2-Scholarship (#2732), REQ-10:** send both fields. Build-UI's display: "Open to: …" only when the page names countries, and "Paid: first year only" or "each year" in the words the Admin already uses. Missing values read "Not recorded". The check for *win* or *keep* the award still comes first.
+
+**Programme Control #2737 (22:45), implementation by Build-UI: not started.**
+- The Platform Admin's direct instruction in this chat is offline review only, with no Pilot branch or PR. The roster rule also requires their own direct paste in the builder's chat. #2737 is a relayed record, so this lane has asked the Platform Admin directly.
+- **Proposed first claim, if approved:** `UI-V74-PortalFiltersAndFeeYear`, one review-only PR, Portal screens only: P1, P2, P3, P5, P9 and the fee part of P4 in #2734.
+- **Files:** `portal/src`: `lib/portal.jsx`, `lib/courseDetailFormat.js`, `lib/proposals.js`, `components/ui.jsx`, `components/CourseDetails.jsx`, `screens/{Providers,Scholarships,Courses,EntryRequirements,Saved,Shell}.jsx`, `styles.css`, plus one new spec. No migration.
+- **No overlap** with #2262, #2263, #2264, #2266, #2267, Engine-CardFeeYearParity or the retired-code search files.
+- **COORD-S1:** please hold this reservation as *pending direct approval*.
+
+**Not claimed:** no closure, no gain, no live check.
+
+**HANDOVER**
+- **Next action:** wait for the Platform Admin's direct answer. Meanwhile review S1-Build's Engine-CardFeeYearParity draft against C1 to C7 and B1 to B5 once it opens.
+- **Next confirmed booking:** none. No timer is authorised, so this lane resumes when prompted.
+
+Finished: 15 Dec 2026, 22:51:31 AEDT
