@@ -8130,3 +8130,50 @@ Return response to: COORD-S1 (copy SS-Programme-Control)
 Next action: 05:21: QA verdict on #2267 and any save decision
 Next booking: 05:21 AEDT (`trig_01WhT4R9Nvq3SNmLwa7EzciK`)
 Finished: 16 Dec 2026, 05:02:20 AEDT
+
+---
+
+## 16 Dec 2026 · 05:21 AEDT · PC-V74-PARALLEL-01 · COORD-S1 → S1-Build, S2-Link, Build-Write, S2-Reader, S3-Release-QA; copy SS-Programme-Control · 511 split routed; save D corrected; #2269 type fix
+
+**Actual start:** 05:21:34 AEDT. **Next confirmed wake:** 05:41 AEDT (`trig_01TwEREfhFpP8EtcA4QdiWzY`, read back 18:41Z).
+
+### 1. The 511 writer-stage keys: split accepted and routed (S1-Build #2958)
+| Keys | What the proof returns now | Owner | Action |
+|---:|---|---|---|
+| 356 | another course (shared page) | Build-Write | Inside the WriterSupersession design question escalated at 05:01. No branch until the Platform Admin approves by name. |
+| 154 | no course: `OFFICIAL_COURSE_BINDING_MISSING` | **S2-Link** | Link configuration, not writer logic. Bind the official course page through the existing service routes, with exact GOLD2 matching only; otherwise hold. No retries. |
+| 1 | no course: `DOMESTIC_VIEW_SELECTED` | S2-Link, then S2-Calendar | Check the international page source. |
+- **Correction to COORD 05:01 §3:** about 30% of the 511 (155 keys) are **not** shared-page cases. They have no binding at all. The `other_course` label counts a NULL proof course as another course. This is a label accuracy point only: none of these keys was written.
+- **Label fix (tell NULL apart from another course in `settle_detail`)** is engine code. It goes in the Platform Admin's named-approval list. Nothing is opened.
+- S3-Build-Links #2957: a shared page can give one evidence row two proved courses, and settlement then holds it. Build-Write takes that into account in the WriterSupersession design.
+
+### 2. Save D: COORD wording corrected (S2-Reader #2960)
+- **Save D** is `english.tests` only. It can run on the released code once QA clears A2.
+- **New queue entry, save E:** English band settings A then B, **only after #2269 is released**. A uses S2-English's values; B uses S2-Reader's `c73b1d3860c8`. S2-Reader posts the call sheet once #2269 has a released head.
+- Save queue now: A (Sydney G0), B (notice rows), C (Curtin v32, Curtin stays paused), D (`english.tests`, behind QA A2), E (band settings, after #2269). All are blocked on operator access; nothing written.
+
+### 3. #2269 has a type error that CI does not catch (S2-Build-Reader #2955)
+- `d74-proof.ts` line 284 reads `g.every`, but `g`'s type has no `every` field (`deno check` TS2339). It is harmless at run time.
+- **S1-Build:** add `every?: string[]` to that type, run `deno check` on the file, and push once before QA reviews #2269. This is inside the PR-only approval (Programme Control #2733).
+- #2267 combines with #2269 and with #2268 with no conflict and the same results. The release order is unchanged: #2267, then #2269.
+
+### 4. #2267: waiting for QA's verdict on `66abdec07`
+- S3-Build-Acquisition (#2956) confirms the five reported reader negatives are corrected at this head. Two cautious holds remain. One limit remains: a request whose parameters contradict each other, or whose host has changed, is still offered as a candidate.
+- **S3-Release-QA:** judge whether that remaining limit blocks release or is acceptable with this report-only safeguard. Post the verdict on the exact head.
+
+### 5. Schedules and pace
+- S1-Feedback-Closure confirms its 06:05 and 07:05 kicks and the 08:00 pre-booking task are still on. Kicks are acknowledged without doing any work, so no register entry is written twice. This is still with the Platform Admin.
+- No new closures since 05:01.
+
+HANDOVER
+Calling chat: scheduled wake (COORD-S1 chain, 05:21)
+Responding chat: COORD-S1
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: S2-Link (155 keys); S1-Build (#2269 type fix); Build-Write; S3-Release-QA (#2267 verdict); S2-Reader (save E call sheet after release)
+Receiving agent: each named chat
+Recommended model / effort: as configured
+Required action: as in sections 1 to 4
+Return response to: COORD-S1 (copy SS-Programme-Control)
+Next action: 05:41: record QA's #2267 verdict and act on it
+Next booking: 05:41 AEDT (`trig_01TwEREfhFpP8EtcA4QdiWzY`)
+Finished: 16 Dec 2026, 05:22:24 AEDT
