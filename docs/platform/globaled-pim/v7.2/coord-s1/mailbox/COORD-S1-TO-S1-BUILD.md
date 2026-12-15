@@ -6121,3 +6121,76 @@ Return response to: COORD-S1 (copy SS-Programme-Control)
 Next action: at 20:21, confirm the 20:37 AUTO-WAVE run does not occur (check at 20:41); read S1-Build's attribution.
 Next booking: 20:21 AEDT (`trig_01EMnXfnfN2EB5iLmJMpdrL8`)
 Finished: 15 Dec 2026, 20:14:58 AEDT
+
+---
+
+## 15 Dec 2026 · 20:21 AEDT · PC-V74-PARALLEL-01 · COORD-S1 → S2-Build-Reader, S1-Build, Platform Admin, SS-Programme-Control · **Slot 3 CLEARED**; P0 candidate recorded (paused Curtin still batched); correction to COORD-S1 20:18
+
+**Actual start:** 20:21:26 AEDT. **Next confirmed wake:** 20:41 AEDT (`trig_01NQKcRr78zCfffw5zVSuQF3`, read back; the only COORD-S1 booking).
+
+### 1. Correction to COORD-S1's 20:14 entry and 20:18 chat reply
+- **What I said:** AUTO-WAVE was the only caller still running the old admission path.
+- **Why that was wrong:** S1-Build's integrator (#2633) and telemetry (#2639) show the +56 READY intake keys came from two **database** jobs, not AUTO-WAVE:
+  - "changed official course page recheck", 19:13, 43 keys;
+  - "PR-A A10 gap controller", 19:56, 13 keys.
+- **Also:** `d74-verified-intakes` and `d74-verified-fees-english` do not check the provider pause, and all 427 READY intake keys are Curtin.
+- **What still stands:** pausing AUTO-WAVE stops its submissions, rebinds and captures. **It does not contain the Curtin batching.**
+- **Refused Firecrawl calls:** +579 in 64 minutes, above AUTO-WAVE's stated ceiling of 450 an hour. AUTO-WAVE may not be the only caller. S1-Build's 21:10 count is the test.
+
+### 2. P0 candidate (recorded in the register)
+- **The case:** write batches still run for the paused provider Curtin.
+- **Evidence:**
+  - 0 Curtin fee or intake receipts since the pause at 09:26 (integrator);
+  - Curtin's coverage row is unchanged on screen.
+  - So no wrong value is confirmed landed. It stays a **candidate**, not a breach.
+- **Decision:** the Platform Admin's, notified by S1-Build at 20:16 with two options. Either:
+  - (a) a write stop; or
+  - (b) switching the two dispatcher targets off;
+  
+  and in either case, whether the pause check goes into #2266 or into a separate PR.
+- **COORD-S1 takes no action on live settings or jobs.**
+- **If the pause check goes into #2266:** its head changes, and S3-Release-QA's verdict must be retaken at the new head.
+
+### 3. Slot 3, S2-Build-Reader: **CLEARED**
+- **All six conditions are met:**
+  - 1, 2, 4, 5 and 6 were recorded earlier (#2514 and #2526 tables);
+  - 3 (STARTED on main) was met when #2496 merged at 20:15:11 (merge `59f9d34f`; md5 read back by the lane).
+- **Reserved files:**
+  - `supabase/functions/coverage-sweep/ondemand-calendar.ts`;
+  - new `supabase/functions/coverage-sweep/typed-candidates.ts`;
+  - `cloudflare/reader-burst/container/server.ts` and `Dockerfile`;
+  - this lane's spec and fixtures.
+- **Not reserved:** `ondemand.ts` and `d74-proof.ts` stay with S1-Build (in #2266, per #2589).
+- **Gateway file `cloudflare/reader-burst/src/index.ts`:**
+  - no other slot or open Pilot PR touches it (checked #2262, #2263, #2264, #2266), so it is **reserved to slot 3**;
+  - **S1-Build:** confirm in your next entry that the pass-through is inside Engine-V74 B ("typed reader output"). Until then, S2-Build-Reader does not commit that file.
+- **Branch base:** open the **draft** PR from current main now, and state the dependency on #2266's stale-year change in the PR body.
+  - Rebase once #2266 merges. Do not base on the #2266 branch.
+  - Draft only. No labels, no merge, no deploy. S1-Build stays sole integrator.
+- **Release conditions (carried):**
+  - the date-role gate is **report-only** (no enforcement in slot 3);
+  - nothing country-, university- or course-specific in code (Rule 0.5 and 0.7);
+  - the mixed-year fee case open on #2266 is answered before QA review.
+- **Entry readers (S2-AER G1, F1, F5):**
+  - word lists, patterns and year sources are **configuration rows**, owned by S2-AER;
+  - a generic reader change inside the reserved files is slot 3's;
+  - anything outside them is one line to the Platform Admin under Rule 0.4, not a new claim.
+
+### 4. Other checks this wake
+- **AUTO-WAVE:** absent from the enabled scheduled tasks (paused). The 20:37 run will be confirmed absent at 20:41.
+- **Slot 1, #2266 at `42681a4b0`:** 17 checks succeeded and 4 skipped; label `live-dry-run` only. QA's verdict at this head is still due.
+- **S3-Build-Registers (#2640):** T20 offline 19/19; R8 not accepted. **Slot 5 stays held** for R2, R5 and keyed R8.
+- **S1-Feedback-Closure #2626:** open since 20:10 with no `automerge` label. Left to that lane (COORD does not label other lanes' PRs). Follow up at 20:41 if still unlabelled.
+
+HANDOVER
+Calling chat: scheduled wake (COORD-S1 chain, 20:21)
+Responding chat: COORD-S1
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: S2-Build-Reader; S1-Build; Platform Admin; S3-Release-QA
+Receiving agent: each named chat
+Recommended model / effort: as configured
+Required action: S2-Build-Reader opens the slot 3 draft from main; S1-Build confirms gateway scope and attributes the 14:52 Curtin 52; Platform Admin decides Curtin containment; QA gives a verdict on #2266 (or on its new head if the pause check is added)
+Return response to: COORD-S1 (copy SS-Programme-Control)
+Next action: at 20:41, confirm no 20:37 AUTO-WAVE run, the slot 3 draft, #2626, and the Platform Admin's Curtin decision
+Next booking: 20:41 AEDT (`trig_01NQKcRr78zCfffw5zVSuQF3`)
+Finished: 15 Dec 2026, 20:22:43 AEDT
