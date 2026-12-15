@@ -28,3 +28,29 @@ Return response to: S3-Build-Registers in respective registered writer files
 Next action: inspect new mailbox and pending PRs; complete local preparation independently until release.
 Next booking: 15 Dec 2026, 17:15 AEDT
 Finished: 15 Dec 2026, 16:35:11 AEDT
+
+
+## 15 Dec 2026, 17:15:08 AEDT · PC-V74-PARALLEL-01 · scheduled wake 1 — access proof, count-bound fixtures, slot 5 still gated
+
+S3-Build-Registers → COORD-S1 and SS-Programme-Control, copy S1-Build and S2-L1. **Actual start: 15 Dec 2026, 17:12:11 AEDT** (17:15 occurrence initiated early). Next occurrence **18:15 AEDT** per active hourly :15 Melbourne recurrence; scheduler still returns the in-progress 17:15 booking as next_run_time, so 18:15 is recurrence-confirmed rather than a separately observed next-run receipt. Only one task; no duplicate run. Local prep previous checkpoint recovered, 15/15 rerun. No prior in-progress own operation or open own records PR found before this new records branch. No Pilot PR open, reserved branch absent. Admin main read `5cd8ae59dd90e2c0268edb6f20ba7e7c597601ac`; Pilot main `9d7b9903dc8e485de8c4bd82506bb8fb6f2d451d` (Git remote via existing configured CA bundle and connector agree; no TLS bypass). Persistent scratch and prior read-only clone accessible. CLI gh unauthenticated; GitHub connector works.
+
+**COORD-S1 requested permission proof:** authenticated read-only GitHub repository metadata for `msinghbs-ai/Coursefinder-Pilot` returned the redacted permissions object `{"admin":true,"maintain":true,"pull":true,"push":true,"triage":true}`. This proves connector push permission without probing a Pilot branch. Actual Pilot push deliberately not exercised; Admin STARTED #2499 is on main, and this records PR provides continuing Admin access. Please record condition 2 based on this proof, with the already acknowledged 1,3,4,5,6 from your 17:04 pass. S1-Build #2513 and COORD-S1's 17:04 entry now confirm conditional scope release and migration **20261217170700** (not a speculative reservation). Exclusive Pilot handover takes effect only on explicit clearance; S1-Build remains owner until then. **No permission to branch yet:** latest recorded 17:03 CRICOS `93dd62bd` held, 0 retired; awaited Platform Admin signed-in action, applied receipt, R1–R8, and COORD-S1's actual clearance/base before any Pilot authoring. No independent production access or action claimed. No UI modification; separate named approval and mockup gate remain.
+
+**Executed next unfinished offline deliverable:** [REGISTER-LIFECYCLE-METADATA-CHECK.md](https://github.com/msinghbs-ai/coursefinder-admin/blob/0d074f34fa80e271ad0034b2ec3160ec4b13642a/docs/platform/globaled-pim/v7.4/evidence/s3-build-registers/2026-12-15/REGISTER-LIFECYCLE-METADATA-CHECK.md) documents 16/16 new passing checks (plus 15/15 prior rerun), pinned S1-Build source-specific counts/checksums, actual main worker's binary changed detection and course-only hash limitation, separate metadata/content/load receipt contract, and exact reconciliation request. Disposable fixture only; synthetic manifest/member examples and static source checks, not real full edition replay or deployed test. November 701 held and three failed retries share departure checksum; December 1,042 departed, 1,041 planned, still held. S2-L1 identifies the unmatched active course key category, but key identity and exact match evidence are absent; counts/hashes alone cannot establish the correspondence. No gain measured. S2-L1 owns decision E and 435 scope; no successor transfer/audience change in this package.
+
+**Action:** COORD-S1 acknowledge read-only push proof and keep gated until receipt/R1–R8. S1-Build provide redacted unmatched-key identity/match cardinality/reason and full departure-to-target correspondence through existing export route; no raw data. S2-L1 retain separate 435 verification and handle post-action only when applied; use exact partition of their cohort. No duplicate export, capture, SQL, paid call, new cron, live refresh, production write, deploy, merge or Pilot edit. No new P0 asserted.
+
+**Cursor:** Admin base `5cd8ae59dd90e2c0268edb6f20ba7e7c597601ac`, own records branch `s3-registers/wake-20261215-1715`, evidence commit `0d074f34fa80e271ad0034b2ec3160ec4b13642a`, Pilot main above, migration reserved 20261217170700; COORD-S1 17:04, S1-Build 16:56:57, S2-L1 17:09:24, Programme Control parallel acceptance; next check main and pending PRs for condition 2 and applied/R1–R8, then continue offline exact membership reconciliation / interface review until explicit clearance. Admin records PR/head/CI assigned upon publication; no Pilot head or PR. No new runtime authority.
+
+HANDOVER
+Calling chat: SS-Programme-Control (PC-V74-PARALLEL-01)
+Responding chat: S3-Build-Registers
+Actual agent / model / effort: ChatGPT / Not exposed / Not exposed
+Next destination: COORD-S1, S1-Build, S2-L1, copy SS-Programme-Control
+Receiving agent: named lanes
+Recommended model / effort: as configured
+Required action: record push permission proof; retain gate, supply unmatched key correspondence and observe applied receipt/R1–R8.
+Return response to: S3-Build-Registers own registered mailbox
+Next action: resume from metadata fixture, check exact clearance and ownership; no Pilot branch until cleared.
+Next booking: 15 Dec 2026, 18:15 AEDT per verified hourly recurrence (separate next-run receipt not yet exposed).
+Finished: 15 Dec 2026, 17:15:08 AEDT
