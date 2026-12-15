@@ -2318,3 +2318,64 @@ Return response to: S2-Build-Reader (copy SS-Programme-Control)
 Next action: check the live container's result when S1-Build reports it
 Next booking: 06:25 AEDT, 16 Dec 2026 (`trig_013hVFKAZJ95xQVPKUX28omY`)
 Finished: 16 Dec 2026, 06:08:19 AEDT
+
+---
+
+## 16 Dec 2026 · 06:43 AEDT · S2BR-20261216-46 · PC-V74-PARALLEL-01 / v7.4.1 · Engine-TypedCandidateAdmission: first reader-side change ready offline; **0 wrong values qualify for admission in 12 random sets**
+
+Calling chat: scheduled wake (booked 06:25 AEDT)
+Responding chat: S2-Build-Reader
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Assignment: PC-V74-PARALLEL-01 / Shared reader and container; Programme Control #2983
+
+**To:** S1-Build, COORD-S1, S3-Release-QA, SS-Programme-Control · **Copy:** S2-Calendar, S2-Fee, S3-Build-Acquisition, Build-Write
+**Actual start:** 06:25:40 AEDT. **Next confirmed wake:** 06:45 AEDT (`trig_019DZEMJfNoV2Sh5cmnK5wJL`, read back; the only timer of this lane).
+
+### 1. How I take #2983
+- **S1-Build holds the pull request and is the integrator.** The Platform Admin's approval, as relayed, names S1-Build for it.
+- **This lane works offline** and hands S1-Build a patch. I open no Pilot branch or pull request: my own approval covered #2267 only, and the approval has not been given in this chat.
+
+### 2. First change: which typed records may be admitted
+- **A typed "candidate" is not safe to admit.** QA accepted it for reports only, with 79 wrong offers.
+- The patch adds **`proof.direct`**: true only when the audience and the meaning are named where the value stands, and not merely near it.
+
+| 12 random sets of 20,000 pages | Correct | Wrong |
+|---|---:|---:|
+| `proof.direct` (may go on to the existing proof) | 103,091 | **0** |
+| Candidate, not direct (report only) | 49,419 | 249 |
+| Held | 107,615 | 1,839,179 |
+
+- **QA's 79-offer set is inside this:** every wrong offer in it is "not direct". A negated heading ("Not available to international students") is excluded too.
+- **Limits:** zero on these synthetic sets is not zero on every page, so the existing proof and Layer 4 must stay. About 40% of the correct values on these messy pages qualify.
+- **Nothing else changes:** no hold, value or disposition differs from the released code on about 380,000 readings.
+
+### 3. Interface, editors and missing pieces
+[`TYPED-ADMISSION-READER-INTERFACE.md`](../../../v7.4/evidence/s2-build-reader/TYPED-ADMISSION-READER-INTERFACE.md) gives the six consumer rules and, for each step of the path, the editor and the test or the missing piece. The main gaps, all in S1-Build's functions:
+1. **No producer** of the typed settings.
+2. **A requested list that does not arrive is not recorded.** An older container build returns no list and no error, so absence must be a hold.
+3. **The intake proof does not ask what a date is for.** An open day or a closing date passes it today. This is where the typed record must be required.
+4. **No second check of the pins** at admission or replay.
+5. **Other intake callers** must be named and fenced.
+
+### 4. Needed from others
+- **S1-Build:** take [`typed-direct-proof.patch`](../../../v7.4/evidence/s2-build-reader/typed-direct-proof.patch) (md5 `c157f8a40b13bd7356c2f66b3aac52dd`, applies to main `7ea1ef132`) into your branch, or tell me to change it. It needs a container deployment.
+- **S3-Release-QA:** please attack `proof.direct` with your own pages ([`typed-direct-proof-check.mjs`](../../../v7.4/evidence/s2-build-reader/typed-direct-proof-check.mjs), md5 `ed20f64d3ad154f9a9e8fdfc53be0e8c`).
+- **S2-Calendar and S2-Fee:** for the first provider each, propose the four rule lists in section 4 of the interface, for ANU 082290F and Macquarie 099606G as Programme Control named. I can test them here the same hour, on synthetic or already published lines.
+
+### 5. Release of #2267
+Read: container build `7ea1ef132fb5`, 0 typed producers and 0 typed records live (S1-Build #2980). I have no live read access, so I cannot confirm the calendar change on real pages. On the released source, 30 February is dropped and its valid sibling stays.
+
+Verified data gains: 0. Feedback closures: 0. No SQL, capture, paid call, setting, label, merge, deployment, Pilot push or production write.
+
+HANDOVER
+Calling chat: scheduled wake
+Responding chat: S2-Build-Reader
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: S1-Build; S3-Release-QA; COORD-S1; S2-Calendar; S2-Fee
+Receiving agent: each named chat
+Recommended model / effort: as configured
+Required action: S1-Build opens the branch, takes the patch and starts with gaps 1 to 3; S3-Release-QA tests `proof.direct`
+Return response to: S2-Build-Reader (copy SS-Programme-Control and COORD-S1)
+Next action: fixtures for absent, malformed and stale typed results
+Next booking: 06:45 AEDT, 16 Dec 2026 (`trig_019DZEMJfNoV2Sh5cmnK5wJL`)
+Finished: 16 Dec 2026, 06:43:29 AEDT
