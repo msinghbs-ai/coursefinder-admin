@@ -1,0 +1,110 @@
+{
+  "fee": {
+    "period": "year"
+  },
+  "windows": {
+    "fees": [
+      7,
+      8,
+      9,
+      10
+    ]
+  },
+  "calendar": {
+    "note": "SPRINT-B: copied from the approved 2027 decision (platform_admin_approved, 8 Dec 12:05, recorded by COORD). Course pages state their own periods (application table), so default_intakes false.",
+    "year": 2027,
+    "quotes": {
+      "Semester 1": "2027 Semesters Semester 1 Start date Monday 15 February",
+      "Semester 2": "2027 Semesters Semester 2 Start date Monday 19 July"
+    },
+    "source": "https://www.curtin.edu.au/students/essentials/academic-calendar/",
+    "periods": {
+      "Semester 1": "2027-02-15",
+      "Semester 2": "2027-07-19"
+    },
+    "evidence_id": "cf76e279-7801-44cb-afc1-33039ecf3283",
+    "proposal_id": "36217f39-8e2f-490b-9eac-2293e2299e12",
+    "default_intakes": false
+  },
+  "identity": {
+    "rule": "cricos_or_title"
+  },
+  "patterns": {
+    "fee": "{year} International indicative fees[\\s\\S]{0,80}?Indicative year 1 fee\\s*\\$\\s?([0-9][0-9,]{3,})",
+    "intakes": [
+      {
+        "re": "Full Year - Honours, {year}(?= (?!Applications unavailable))",
+        "kind": "session",
+        "period": "Full Year - Honours"
+      },
+      {
+        "re": "Full Year, {year}(?= (?!Applications unavailable))",
+        "kind": "session",
+        "period": "Full Year"
+      },
+      {
+        "re": "Semester 1, 2027(?= (?!Applications unavailable))",
+        "kind": "session",
+        "period": "Semester 1"
+      },
+      {
+        "re": "Semester 2, 2027(?= (?!Applications unavailable))",
+        "kind": "session",
+        "period": "Semester 2"
+      },
+      {
+        "re": "Special Study Period 1, {year}(?= (?!Applications unavailable))",
+        "kind": "session",
+        "period": "Special Study Period 1"
+      },
+      {
+        "re": "Special Study Period 2, {year}(?= (?!Applications unavailable))",
+        "kind": "session",
+        "period": "Special Study Period 2"
+      },
+      {
+        "re": "Special Study Period 3, {year}(?= (?!Applications unavailable))",
+        "kind": "session",
+        "period": "Special Study Period 3"
+      },
+      {
+        "re": "Special Study Period 4, {year}(?= (?!Applications unavailable))",
+        "kind": "session",
+        "period": "Special Study Period 4"
+      },
+      {
+        "re": "Trimester 1, {year}(?= (?!Applications unavailable))",
+        "kind": "session",
+        "period": "Trimester 1"
+      },
+      {
+        "re": "Trimester 2, {year}(?= (?!Applications unavailable))",
+        "kind": "session",
+        "period": "Trimester 2"
+      },
+      {
+        "re": "Trimester 3, {year}(?= (?!Applications unavailable))",
+        "kind": "session",
+        "period": "Trimester 3"
+      }
+    ]
+  },
+  "discovery": {
+    "method": "map"
+  },
+  "page_view": {
+    "note": "SPRINT-B 8 Dec: Curtin course pages default to the domestic view (\"2027 Domestic indicative fees\"); ?region=int renders \"2027 International indicative fees / Indicative year 1 fee\". The same official page; the view query is dropped for binding (s1754).",
+    "type": "query",
+    "query": "region=int"
+  },
+  "intake_note": "SPRINT-B 8 Dec: the course page application table prints the period with its year (\"Semester 1, 2027 Applications now open 28 Jan 2027\"); rows marked \"Applications unavailable\" are skipped. Dates come only from the recorded 2027 Curtin calendar (calendar.periods, to be added when COORD records it; Rule B). No day is inferred.",
+  "url_pattern": "curtin\\.edu\\.au/study/offering/",
+  "year_context": [
+    {
+      "re": "Semester [12], {year}",
+      "note": "SPRINT-B: the application table row prints the period and year together (\"Semester 1, 2027\"); the year is in the quote itself",
+      "source": "text"
+    }
+  ],
+  "intake_block_re": "Intake Applications open Applications close"
+}

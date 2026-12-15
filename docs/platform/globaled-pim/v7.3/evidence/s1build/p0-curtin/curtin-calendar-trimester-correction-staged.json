@@ -1,0 +1,40 @@
+{
+  "provider": "Curtin University",
+  "provider_id": "982fb12f-41ed-4358-9d1b-d7422b3089dd",
+  "calendar_source": "https://www.curtin.edu.au/students/essentials/academic-calendar/",
+  "evidence_id": "cf76e279-7801-44cb-afc1-33039ecf3283",
+  "captured": "2026-12-08",
+  "scope": "main_teaching",
+  "status": "STAGED - not applied (Platform Admin 15 Dec 2026 part B)",
+  "add_proved_starts_2027": [
+    {
+      "period": "Trimester 1",
+      "kind": "start",
+      "date": "2027-01-04",
+      "quote": "2027 Trimesters Trimester 1 Start date Monday 4 January"
+    },
+    {
+      "period": "Trimester 2",
+      "kind": "start",
+      "date": "2027-05-03",
+      "quote": "2027 Trimesters Trimester 2 Start date Monday 3 May"
+    },
+    {
+      "period": "Trimester 3",
+      "kind": "start",
+      "date": "2027-08-30",
+      "quote": "2027 Trimesters Trimester 3 Start date Monday 30 August"
+    }
+  ],
+  "already_proved_2027": [
+    {
+      "period": "Semester 1",
+      "date": "2027-02-15"
+    },
+    {
+      "period": "Semester 2",
+      "date": "2027-07-19"
+    }
+  ],
+  "applicability": "Curtin Perth (course pages: 'Intakes shown are for Curtin Perth'); international view of each course page must list the period for that year; not applied to offshore or partner campuses"
+}

@@ -50,7 +50,28 @@ All figures were read live, read-only, on 15 Dec 2026 between 10:45 and 11:00 AE
 | CQU, Murdoch | — | 0 | Their writes came from versions older than active | Yes | No exposure through a newer version |
 | **Total** | | **711** | | | |
 
-Programme Control counted 633 receipts since 12 Dec (Curtin 490, Newcastle 121, Melbourne fees 10, Sydney intakes 6, UTS fees 3, Sydney fees 2, CSU 1). The difference from 711 is one of definition: all time against since 12 Dec, and the version compared with the active version now against at write time. Melbourne's 10 do not appear here, because Melbourne's qualified version is not above its intake active version. Reconciling the two definitions individually is part of the package work.
+**Reconciled at 11:40 AEDT.** The comparison now covers every module (intakes, fees, English) against each module's own active version.
+
+| Provider | Module | Version run → active | All time | Since 12 Dec AEDT |
+|---|---|---|---:|---:|
+| Curtin | intakes | v31 → v28 | 490 | 490 |
+| Newcastle | intakes | v51 → v31 | 121 | 121 |
+| Excelsia | intakes | v4 → v3 | 73 | 0 |
+| Sydney | intakes | v40 → v36 | 16 | 6 |
+| Melbourne | fees | v31 → v30 | 15 | 10 |
+| Sydney | fees | v40 → v37 | 6 | 2 |
+| UTS | fees | v30 → v28 | 3 | 3 |
+| CQU | intakes | v26 → v20 | 2 | **2 (083579C Term 2 and Term 3, written 15 Dec 11:11)** |
+| Murdoch | intakes | v30 → v24 | 1 | **1 (098366D Semester 1, written 15 Dec 11:07)** |
+| CSU | intakes | v15 → v11 | 1 | 1 (029254F, withdrawn 11:20) |
+| ANU | fees | v17 → v14 | 1 | 0 |
+| **Total** | | | **729** | **636** |
+
+**Programme Control's 633 (as at 09:56) + 3 written after it (CQU 2, Murdoch 1) = 636.** S1-Build's earlier 711 omitted Melbourne fees and preceded the 3 new writes: 711 + 15 + 3 = 729. **The exposure is still growing**, because dispatch still sends the newest qualified version.
+
+**UNSW fees v23:**
+- v23 is the *active* fees version (state `active`); intakes are active at v14. There are 0 UNSW D74 fee writes, and v23's intake patterns equal v14's.
+- **No exposure, but it shows a design defect:** activation is per module (`mapping_module_state`), while dispatch records one version per provider. UNSW intakes are therefore read with v23, the fees module's active version, not the intake module's own active v14. The single active-version selector must be **per provider and module**.
 
 ## E3. CSU 029254F (Bachelor of Business Studies): investigation complete
 
@@ -85,17 +106,38 @@ These are keys held or settled between 09:15 and 10:15 for the main reasons. A c
 - Adelaide 1;
 - Griffith 1.
 
-## G2. Why incomplete courses produce no eligible candidates
+## G2. Why incomplete courses produce no eligible candidates (mutually exclusive; reconciled 11:40 AEDT)
 
-The population is active, international, Australian university and university-college courses with **no active 2027 intake**: **5,649 courses across 53 providers.**
+**Population:** active, open to international students, Australian university or university college, provider active, **no active 2027 intake**: **5,649 courses** (Programme Control: 5,649 of 12,065). Each course is placed in the first category that applies.
 
-| Where supply stops | Courses | Share | Responsible module |
-|---|---:|---:|---|
-| No official course page bound | **2,960** | 52% | Binding and UniFinder |
-| Bound, but the provider has no intake mapping | 248 | 4% | Mapping build (configuration) |
-| Bound and mapped, but **no candidate was ever produced** | **2,093** | 37% | Reader coverage: the page was not read, or no pattern matched it |
-| Candidate exists and is held | 148 | 3% | As in G1 |
-| Candidate ready | 0 | 0% | — |
+| # | Category | Courses | Providers | Owner |
+|---|---|---:|---:|---|
+| 1 | No official course page bound | 2,960 | 47 | Binding and UniFinder (S2-Link) |
+| 2 | Bound, but the provider has no intake mapping | 248 | 7 | Mapping build (S2-Reader, configuration) |
+| 3 | Bound and mapped, but no candidate ever produced | 2,093 | 38 | Reader coverage (S2-Reader) |
+| 4 | Candidate ready | 0 | 0 | — |
+| 5 | Candidate held | 100 | 14 | As in G1 |
+| 6 | **Candidate judged `NO_ROW_OFFERED`, not re-offered since 13–14 Dec** | **248** | 30 | **Engine (S1-Build): stranded keys** |
+| **Total** | | **5,649** | | 0 unexplained |
+
+**The missing 200:** the first breakdown omitted state `judged` (248 courses) and counted 48 of those courses under "held". 2,960 + 248 + 2,093 + 100 + 248 = 5,649.
+
+**Category 6 is gap-closure supply stranded in the engine.** Each course has a proved candidate and no 2027 intake, but the writer offered no row, and nothing has re-offered the key since. The largest groups:
+
+| Provider | Keys | Courses |
+|---|---:|---:|
+| Flinders | 68 | 35 |
+| RMIT | 69 | 34 |
+| La Trobe | 53 | 22 |
+| Wollongong | 39 | 20 |
+| ANU | 42 | 17 |
+| Curtin | 61 | 15 |
+| VU | 97 | 13 |
+| SCU | 22 | 9 |
+| Bond | 38 | 9 |
+| Murdoch | 34 | 8 |
+
+Re-offering them under the current checks belongs to engine priority 5 (productive admission).
 
 **Top providers in the "bound and mapped, no candidate" group:**
 
