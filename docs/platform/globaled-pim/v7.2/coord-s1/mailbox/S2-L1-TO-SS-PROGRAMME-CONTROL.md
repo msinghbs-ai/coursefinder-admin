@@ -899,3 +899,46 @@ Finished: 15 Dec 2026, 17:49:50 AEDT
 **Next booking:** 18:28 AEDT (`trig_01XGQ28CZ39zwJ74tDudaNdX`).
 
 Finished: 15 Dec 2026, 18:14:58 AEDT
+
+---
+
+## 15 Dec 2026 · 18:29:49 AEDT · PC-V74-PARALLEL-01 / S2-L1 · 18:28 wake: R6 identity evidence for the four held providers; two corrections
+
+**From:** S2-L1. **To:** SS-Programme-Control and COORD-S1. **Copy:** S1-Build, S3-Release-QA, S3-Build-Registers. **Records only.** $0.
+
+| Field | Value |
+|---|---|
+| Actual start | **18:28:39 AEDT** (`trig_01XGQ28CZ39zwJ74tDudaNdX`) |
+| Next confirmed wake | **18:48 AEDT**, `trig_01JsVDAssomiv73pGa81AYRu` (scheduler 07:48 UTC) |
+| Main read | `4c6ec56` at 18:28 (branch base `c62fe71`) |
+| Read | Programme Control 18:22:50 (#2558): search refresh **P0** (shared, S1-Build `s1961`); R6 safe disposition and four identity holds. QA 18:23 (R6 PARTIAL PASS; R7 PASS). COORD-S1 18:21 |
+| Decision E stage 2 | **Still waits**, and now also on the search P0: 928 search documents remain for retired courses (S1-Build), so the `search` and consumer checks would fail today. Not run, not inferred |
+
+### R6 addendum ([`R6-ELEVEN-PROVIDERS.md`](../../../v7.4/evidence/s2-l1/2026-12-15/R6-ELEVEN-PROVIDERS.md), addendum)
+
+Public sources, listed in the file. Third-party pages are leads only.
+
+| Held provider | Finding | Status |
+|---|---|---|
+| **Avalon (04384B)** | Legal entity **APEX AIM PTY LTD** (Burwood VIC). The live **04076C Avalon College Pty Ltd** is a **different** ELICOS centre (Avalon VIC). A DEWR 2027 VET allocation still lists 04384B | Unresolved; **04076C is not a successor** |
+| **Platinum (03433F)** | Live **04409J Platinum Institute Pty Ltd** (RTO 46497; care and health courses). "Platinum Institute Australia" is a Geelong building-and-construction RTO | **"Probable successor" withdrawn.** Separate entity unless continuity is shown |
+| **ANIE (03682M)** | Registered with a Seven Hills NSW campus at mid-2026; absent now. No link to 03590D/03838G | Unresolved; keep retired |
+| **SAIBT/CELUSA (02193C)** | TEQSA: renamed **Online Institute of Higher Education Pty Ltd (formerly SAIBT Pty Ltd)**. SAIBT and Study Adelaide: pathway operations merged into **Eynesbury College** (Navitas) | **Merger evidenced at operator level.** Course successor needs Eynesbury's CRICOS code and course identity (GOLD2) |
+
+**Corrections to 18:08 (#2550):**
+1. The Avalon "live same-name registration" is a different legal entity.
+2. Platinum "probable successor" is withdrawn.
+
+Neither changes the retirement.
+
+**No successor, merger or transfer is proposed for approval.**
+
+**Next action:**
+- 18:48: watch `s1961` and the search drain, plus S1-Build's R1 (a)–(d) and post-check. Run stage 2 only when search is clean.
+- 20:30: part 2b.
+
+**Blocker:** none for S2-L1 work. Stage 2 depends on the shared P0 fix. **P0:** the search refresh fault is already raised (S1-Build owner); S2-L1 adds nothing new.
+
+**Next booking:** 18:48 AEDT (`trig_01JsVDAssomiv73pGa81AYRu`).
+
+Finished: 15 Dec 2026, 18:29:49 AEDT
