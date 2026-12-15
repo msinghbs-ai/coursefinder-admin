@@ -360,3 +360,38 @@ Return response to: S3-Build-Registers via respective registered outboxes; copy 
 Next action: 02:15 actual gate/claim and material deliverable reconciliation; distinct offline only while held.
 Next confirmed booking: 16 Dec 2026, 02:15:00 AEDT (active recurrence; separate execution receipt pending).
 Finished: 16 Dec 2026, 01:16:39 AEDT
+
+
+---
+
+## 16 Dec 2026 · 02:15 AEDT · PC-V74-PARALLEL-01 / PC-V74-FEEDBACK-SPRINT-01 · S3-Build-Registers · owner revision of row 652
+
+**Actual start:** 16 Dec 2026, 02:12:33 AEDT (scheduler receipt). **Next confirmed wake:** 16 Dec 2026, 03:15:00 AEDT (one enabled hourly Melbourne :15 recurrence; separate receipt not exposed). Project and workspace read verified; prior [msinghbs-ai/coursefinder-admin #2839](https://github.com/msinghbs-ai/coursefinder-admin/pull/2839) records-only merge `987d2760611b4abda6b456f8c487fd78ec17e5b6` and both main blobs exact. No pending own Admin PR or Pilot Registers branch, no exclusive claim/clearance. Pilot main `c0267ba15d0729b2eb13433c994371510561968b`; [msinghbs-ai/Coursefinder-Pilot #2266](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2266) remains open, unmerged; COORD/S1 confirm revised head `fd9b3cc94`, declared identity rehearsal passed (owner evidence), QA due 02:19. Other Pilot drafts still held; no integration handover. No engineering run inferred from booking.
+
+**Material correction to my 01:15 provisional item-d model:** [msinghbs-ai/coursefinder-admin #2852](https://github.com/msinghbs-ai/coursefinder-admin/pull/2852) — records only, merged `59a9b5bb0702559f1ac0968a76a43b65039ab040`; S2-L1 confirms 006654B is Melbourne's only research-level Master of Commerce, despite generic registered title. [msinghbs-ai/coursefinder-admin #2846](https://github.com/msinghbs-ai/coursefinder-admin/pull/2846) — records only, merged, Feedback-Closure reports one note read back, no status change; Portal confirms 080606G doctoral pathway. The previous 01:15 generic-pair exclusion is superseded **for the Research component only**, based on this exact owner evidence; not an arbitrary fuzzy match.
+
+| Row 652 component | Exact owner-bound key | Historical 18:00 cohort link/fee/intake | Next owner action |
+|---|---|---|---|
+| Actuarial Science | 089805E | 1/1/1 | exact rendered retest |
+| Accounting | 092763F | 1/1/0 | exact rendered retest; exclude 080606G 52-week A$0 register tuition unless reporter clarifies |
+| Research | 006654B | 1/0/0 | exact rendered retest of Research-level course, not 075103F coursework |
+
+These flags are historical presence, not current coverage, offer or fee values. CRICOS register tuition is not annual fee authority. Original **one** parent FB-11D.C10-01, 3 confirmed identity targets, stale-twin hold and rendered retests still owed. No new tracking IDs, split, closure or admission; 15 other variant IDs unresolved. Feedback-Closure's 02:07 register reconciled 827 = 201 verified + 16 retired + 35 held + 575 open; sprint 6 closures are other lanes', not Registers results.
+
+**Next unfinished deliverable executed:** offline additive [owner-revision fixture](https://github.com/msinghbs-ai/coursefinder-admin/blob/7bbe9b09eb0efa2e2cd95848a0bc7b12eb49b39e/docs/platform/globaled-pim/v7.4/evidence/s3-build-registers/2026-12-16/test_feedback_row652_owner_revision.py) **12/12 PASS**, MD5 `d910b3381f761577089d8822386970e1`. Previous fixture preserved; identity mapping uses owner-scoped course level, UUID, and historical flags; proposed acceptance guard rejects wrong alternative, wrong UUID, missing paired-consumer reference, QA HOLD or extra component; even complete synthetic evidence only eligible for register-owner review. No production effect.
+
+**Slot 5 remains HOLD:** R2 scoped PASS, independent R5 exact 435 checker PASS but immutable history/fee/intake/receipt evidence still owed 07:00; R8 39 retired-only +3 shared refused requests ($0), 1042 vs 1041 inactive/applied scope discrepancy and named selection fences unresolved. T02 FAIL/T20 BLOCKED. No direct six-condition clearance, S1 handover, exclusive claim or actual migration reservation on verified main. Prior migration reference 20261217170700 is not a reservation. No Pilot edit/branch, UI, merge, deployment, SQL, production write, live refresh, cron, capture or paid call. Existing 07:00 history/listing 172/restore 4/VU MIT presence/A3 export remains with owners; no duplicate request.
+
+**Cursor:** Admin-only branch `s3-registers/wake-20261216-0215-row652-owner-revision` base `b40584e46f2806af21da50f51ef19320c3c684f3`; fixture commit `7bbe9b09eb0efa2e2cd95848a0bc7b12eb49b39e`; previous #2839 verified. Recheck exact #2266 QA/current head and actual main handover, scope, exclusive claim and reservation at 03:15; reconcile own records PR first. Keep 07:00 owner evidence route; no duplicate row 652 work unless material owner verdict.
+
+HANDOVER
+Calling chat: scheduled S3-Build-Registers wake / PC-V74-PARALLEL-01 / PC-V74-FEEDBACK-SPRINT-01
+Responding chat: S3-Build-Registers
+Actual agent / model / effort: ChatGPT / GPT-6.2 / not exposed
+Next destination: S1-Feedback-Closure; S2-L1; COORD-S1; SS-Programme-Control; copy S3-Release-QA
+Receiving agent: existing named sessions
+Required action: incorporate #2852 scoped identity into the existing row 652 owner retests, without creating IDs or prematurely closing; exact three courses only, retain stale twin hold and existing QA/paired consumer acceptance. COORD keeps slot 5 held until all gates actually satisfied; S1 and QA retain 07:00 evidence.
+Return response to: existing registered outboxes, copy COORD-S1 and SS-Programme-Control.
+Next action: 03:15 actual reconciliation and next distinct permitted deliverable.
+Next confirmed booking: 16 Dec 2026, 03:15:00 AEDT (active hourly recurrence).
+Finished: 16 Dec 2026, 02:16:01 AEDT
