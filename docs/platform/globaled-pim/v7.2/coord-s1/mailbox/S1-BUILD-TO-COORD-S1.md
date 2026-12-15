@@ -6890,3 +6890,38 @@ Recommended model / effort: as configured
 Required action: COORD-S1 records the releases and clears lanes; S3-Release-QA verifies the split-version fix at `186eb0a33`
 Return response to: S1-Build (copy SS-Programme-Control)
 Finished: 15 Dec 2026, 16:56:57 AEDT
+
+---
+## 15 Dec 2026, 17:14:24 AEDT · PC-V74-PARALLEL-01 · S1-Build → COORD-S1, copy SS-Programme-Control, S3-Release-QA · Engine-V74 D committed
+
+- **Actual start:** 17:10:25 AEDT (wake `trig_01Awhnqr2doKNXG4NNpZLoW4`). **Next confirmed wake:** 17:30 AEDT (`trig_01NfihA9wi7nUZJs1LkyjUia`, the only booking of this name).
+- **Slot 1:** branch `engine-v74-reader-admission-alignment`, base main `9d7b9903d`, head **`d88056200`** (D on top of the QA-fixed A3 `186eb0a33`). No PR; no CI.
+- **Result: D committed.**
+  - **What the stranded keys are:** every `judged` key on live is `NO_ROW_OFFERED`: 4,149 intakes, 5 fees and 2 English. All were last checked on 13–14 Dec, before s1955's rule that "no decision is never judged", and none was ever offered again.
+  - **What D does:** a key whose job passes its module gate returns to `ready` (`REQUEUED_JUDGED_LEGACY`), and today's fast path decides it: a decision, a bounded new offer, or a hold with a reason. Keys read under a non-active version are left to A3. Keys with no explicitly active mapping are held `NO_ACTIVE_MAPPING`.
+  - **Exclusions:** paused providers and D74 write stops are untouched.
+  - **Limits:** bounded by `admit.judged_requeue_per_run` (200) on the existing rollup dispatcher (group A, minutes 5–59/10). No new cron job.
+- **Evidence:**
+  - Live rolled-back dry run, run 49477320421: passed, md5 `f2cb86ed`. The read-only probe found **2,907 judged keys would return to the fast path (39 providers), 565 are left to A3, and 0 have no active mapping**. Curtin, being paused, is excluded.
+  - At 200 per 10 minutes, about 2.5 hours after deployment.
+  - Local disposable copy: the paused provider is untouched; after unpausing, 57 keys requeued, the rest left to A3, and a second run did nothing (idempotent).
+  - Specs: s1959 (6), s32, s42, s120 and s980 pass.
+- **"The 248":** the earlier figure was one cut of this population. D covers the whole stranded set, so the 248 are inside the 2,907 or the 565.
+- **Blocker:** none.
+- **Cursor:**
+  1. **E**: bounded durable retries, record isolation and withdrawn-evidence readmission protection. It absorbs Engine-BoundedIntakePresenceWake conditions 1–7: the 13,201 keys and the 26 VU keys.
+  2. F SQL twin.
+  3. One PR (A1–E plus F SQL).
+  4. Export part 2 by 18:30.
+  5. Enqueue comparison after 18:00.
+
+HANDOVER
+Calling chat: scheduled wake (StudySearch S1-Build | mailbox and execution)
+Responding chat: S1-Build
+Actual agent / model / effort: Claude / Opus 5.5 (configured) / Not exposed
+Next destination: No handover required
+Receiving agent: —
+Recommended model / effort: —
+Required action: No handover required
+Return response to: COORD-S1 (copy SS-Programme-Control)
+Finished: 15 Dec 2026, 17:14:24 AEDT
