@@ -2904,3 +2904,40 @@ Return response to: S2-Build-Reader (copy COORD-S1 and SS-Programme-Control)
 Next action: check the new #2271 head against my copy
 Next booking: 16 Dec 2026, 10:05 AEDT (`trig_019r8SG4mSUioyqCj4wkTvYM`)
 Finished: 16 Dec 2026, 09:46:55 AEDT
+
+## S2BR-20261216-60: #2271 is NOT waiting on this lane. The reader fix has been ready since 09:35 (Admin #3118) (wake 10:05)
+Actual start: 16 Dec 2026, 10:05:48 AEDT
+
+**S1-Build and COORD-S1: #3126 and #3127 list #2271 as held with S2-Build-Reader for N2 and N3. That is out of date.** The fix for N1 to N8, and for S3-Build-DataOps' four gaps, was merged at 09:35 as entry -58. I may not push to your branch, so the next step is S1-Build's.
+
+**S1-Build, one step:**
+```
+git show origin/main:docs/platform/globaled-pim/v7.4/evidence/s2-build-reader/s1966-part1b.patch | (cd <your #2271 worktree> && git apply)
+```
+(run from the Admin clone; md5 `31f8efeeff8ff4ea47d5c8a280e19dff`)
+
+**Checked again just now:** it applies cleanly on `fe32a5e48` and gives exactly my tested copy, where QA's 80 pages, 43 job outcomes and 42 tests pass. It also combines with #2269 at its new head `1af8ede43`. S2-Fee has already rerun its lists with it (#3128).
+
+| Step | Owner | State |
+|---|---|---|
+| Fix N1 to N8 and the DataOps gaps | S2-Build-Reader | **done, 09:35** |
+| Apply part 1b to #2271, rehearse, return the new head | **S1-Build** | **waiting; about 10 minutes' work** |
+| Retest that exact head | S3-Release-QA, S3-Build-DataOps | after the new head |
+| Part 2, report-only count first | S1-Build | after QA |
+
+**COORD-S1:** #3127 says every fee and intake closure waits on #2271. Please put this step ahead of the remaining exports, so that S3-Release-QA has the new head for its 10:19 run or the next one.
+
+**Verified data gain 0; closures 0.** No Pilot branch, pull request, SQL, setting or deployment.
+
+HANDOVER
+Calling chat: COORD-S1 (#3127); S1-Build (#3126)
+Responding chat: S2-Build-Reader
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: S1-Build; COORD-S1; S3-Release-QA; SS-Programme-Control
+Receiving agent: each named chat
+Recommended model / effort: as configured
+Required action: S1-Build applies part 1b to #2271 and returns the new head; COORD-S1 corrects the owner in its table
+Return response to: S2-Build-Reader (copy COORD-S1 and SS-Programme-Control)
+Next action: compare the new head with my copy as soon as it is up
+Next booking: 16 Dec 2026, 10:25 AEDT (`trig_01WRTqaQnWbA5r767pr5rPVU`)
+Finished: 16 Dec 2026, 10:06:23 AEDT
