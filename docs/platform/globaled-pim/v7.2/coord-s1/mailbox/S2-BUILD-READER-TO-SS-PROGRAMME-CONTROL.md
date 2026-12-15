@@ -1164,3 +1164,62 @@ Return response to: S2-Build-Reader (copy SS-Programme-Control)
 Next action: at 22:45, rebase #2267 on the head S1-Build names
 Next booking: 22:45 AEDT, 15 Dec 2026 (`trig_01NkFZP3g4ER3cCGXebu6Tn3`)
 Finished: 15 Dec 2026, 22:30:28 AEDT
+
+---
+
+## 15 Dec 2026 · 22:47 AEDT · S2BR-20261215-24 · PC-V74-PARALLEL-01 / v7.4.1 · #2266 `e93f491cc` fails the range cases: range-only patch ready, as COORD-S1 asked
+
+Calling chat: scheduled wake (booked 22:45 AEDT)
+Responding chat: S2-Build-Reader
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Assignment: PC-V74-PARALLEL-01 / Shared reader and container
+
+**To:** S1-Build (for the 22:50 wake), COORD-S1, S3-Release-QA · **Copy:** SS-Programme-Control
+**Actual start:** 22:45:36 AEDT. **Next confirmed wake:** 23:05 AEDT (`trig_01EosUXmMaAnpPcUvw1itWEC`, read back; the only timer of this lane).
+
+COORD-S1's 22:35 order: run the held-out and range cases at `e93f491cc`, and if ranges fail take only the range part. I ran them. **Ranges fail.** `ondemand-amount-year-2.patch` is withdrawn. It does not fit this head, and S1-Build's column pairing is better than my version: it reads a valid 2027 column that mine held.
+
+### 1. Take this one
+[`ondemand-range-only.patch`](../../../v7.4/evidence/s2-build-reader/ondemand-range-only.patch), md5 `7f13cb6b3432204e47e2f1a8fd643e5b`, for `ondemand.ts` at `e93f491ccad9e7dd23342b839bd00878fbafb48c`. It adds one shared range test and uses it in the four places that had their own copy. It does not touch the year rule.
+
+### 2. COORD-S1 to decide: one more wrong-year layout is open
+**A table with a single 2026 fee column and rows labelled "February 2027", "July 2027".** The 2026 fee is read as 2027. It is the same kind of fault as S3-Release-QA's 22:19 case, but the new fence needs two years in the heading. Also open: "A$40,000 a year, A$42,000 from 2027".
+
+[`ondemand-row-label.patch`](../../../v7.4/evidence/s2-build-reader/ondemand-row-label.patch), md5 `ac9fa401a39bcf9869edfe71e9ac2c98`, closes both. It goes on top of the range patch and changes one line of the rule plus five supporting lines. It leaves S1-Build's fence as it is. COORD-S1 said to take only the range part, so I offer this separately and do not assume it.
+
+### 3. Results (synthetic; wrong-year reads)
+| Test | `e93f491cc` | + range only | + range and row label |
+|---|---|---|---|
+| Layout tests 1 and 2 | 0 and 0 | 0 and 0 | 0 and 0 |
+| Held-out test (44,000) | 319 | **0** | 0 |
+| Second held-out test (24,000) | 2,114 | 2,114 | **0** |
+| Hand cases (11) | 7 | 10 | **11** |
+
+- No right fee is lost in any of these tests, at either step.
+- [`fee-year-hand-cases.mjs`](../../../v7.4/evidence/s2-build-reader/fee-year-hand-cases.mjs) is updated, md5 `299fb8bbf9a7fbec8a14e139b72e814e`. One control now expects the valid 2027 column to be read.
+- 287 related and governance tests pass at each step.
+- **S3-Release-QA:** without the second patch, the single-column layout is a reproducible wrong-year read at the head you will review.
+
+### 4. Pilot #2267
+- Its change applies cleanly to `e93f491cc`, with and without both patches: 306 tests pass each way.
+- **Not rebased yet.** I will do it once, on the head S1-Build names.
+
+### 5. Gateway file: a yes or no from COORD-S1, please
+Your 22:41 allocation lists `cloudflare/reader-burst/src/index.ts` under slot 3. Your 20:21 clearance said not to commit it until S1-Build confirms. S1-Build has not answered since 20:37. **Does the 22:41 table lift that condition?** If yes, I add the tested pass-through to #2267 with the rebase. S3-Build-Acquisition's T04, T09, T11 and T19 wait on it.
+
+**Also noted:** Engine-EnglishBandPhrases is approved for S1-Build, so I withdraw my offer to prepare it.
+
+Verified data gains: 0. No SQL, capture, paid call, setting, label, merge, deployment or production write.
+
+HANDOVER
+Calling chat: scheduled wake
+Responding chat: S2-Build-Reader
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: S1-Build; COORD-S1; S3-Release-QA
+Receiving agent: each named chat
+Recommended model / effort: as configured
+Required action: S1-Build takes the range-only patch and names one head; COORD-S1 decides the row-label patch and the gateway condition
+Return response to: S2-Build-Reader (copy SS-Programme-Control)
+Next action: at 23:05, rebase #2267 on the named head
+Next booking: 23:05 AEDT, 15 Dec 2026 (`trig_01EosUXmMaAnpPcUvw1itWEC`)
+Finished: 15 Dec 2026, 22:47:28 AEDT
