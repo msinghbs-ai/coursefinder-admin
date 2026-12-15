@@ -32,4 +32,7 @@ PASS | acu-1 month-only "February 2027" with a February read date | RULE_B_NO_MA
 PASS | acu-2 same quote dated 1 March (a calendar.months February->Semester 1 entry) | RULE_B_PERIOD_NOT_IN_QUOTE
 PASS | acu-3 "July 2027" dated 2 August | RULE_B_PERIOD_NOT_IN_QUOTE
 PASS | acu-4 valid sibling: a page printing "Semester 1" dated 1 March | PASS
-checks 33 fail 0 findings 1
+PASS | jcu-1 day line only, every date form (refused: the quote for trimester 1 prints no day ) | refused
+PASS | jcu-2 day line with period_quote, every date form (refused: the quote for trimester 1 prints no day ) | refused
+PASS | jcu-3 valid sibling: day and month on one line | ('2027-02-15', 'year_heading')
+checks 36 fail 0 findings 1

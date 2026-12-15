@@ -20,7 +20,10 @@ FORM = {
     'month_day': r'(' + MON + r')\s+(\d{1,2})(?:st|nd|rd|th)?',
     'day_month_year_slash': r'(\d{1,2})/(\d{1,2})/(\d{4})',
     'day_hyphen_month': r'(\d{1,2})-(' + MON + r')(?:-(\d{4}))?',
+    'day_month_year_dot': r'(\d{1,2})\.(\d{1,2})\.(\d{4})',
+    'year_month_day': r'(\d{4})-(\d{1,2})-(\d{1,2})',
 }
+ALL_FORMS = list(FORM)
 DEFAULT_FORMS = ['day_month', 'month_day', 'day_month_year_slash']
 M3 = ['jan', 'feb', 'mar', 'apr', 'may', 'jun', 'jul', 'aug', 'sep', 'oct', 'nov', 'dec']
 
@@ -36,7 +39,8 @@ def date_parts(hit, forms):  # security.calendar_date_parts_v1
         if f == 'day_month': return int(m[1]), M3.index(m[2][:3]) + 1
         if f == 'month_day': return int(m[2]), M3.index(m[1][:3]) + 1
         if f == 'day_hyphen_month': return int(m[1]), M3.index(m[2][:3]) + 1
-        if f == 'day_month_year_slash': return int(m[1]), int(m[2])
+        if f in ('day_month_year_slash', 'day_month_year_dot'): return int(m[1]), int(m[2])
+        if f == 'year_month_day': return int(m[3]), int(m[2])
     return None
 
 def period_pos(text, period):
@@ -161,6 +165,18 @@ def run():
     check('acu-2 same quote dated 1 March (a calendar.months February->Semester 1 entry)', rule_b(acu, 2027, 'month', '', 'Start dates February 2027, July 2027', datetime.date(2027, 3, 1)), 'RULE_B_PERIOD_NOT_IN_QUOTE')
     check('acu-3 "July 2027" dated 2 August', rule_b(acu, 2027, 'month', '', 'Start dates February 2027, July 2027', datetime.date(2027, 8, 2)), 'RULE_B_PERIOD_NOT_IN_QUOTE')
     check('acu-4 valid sibling: a page printing "Semester 1" dated 1 March', rule_b(acu, 2027, 'session', 'Semester 1', 'Semester 1, 2027', datetime.date(2027, 3, 1)), 'PASS')
+
+    # ---- JCU 00117J (69 keys): month-heading week grid, a heading "FEBRUARY 2027" and a separate day line (Recovery 14 Dec, section 5) ----
+    # V7.2 close item (iv), left out pending approval by name: no configured date form reads a month from a heading above the quote.
+    jl = ['FEBRUARY 2027', 'MON 1', 'MON 8', 'MON 15 Trimester 1 begins']
+    for name, q in [('jcu-1 day line only, every date form', {'period': 'trimester 1', 'date': '2027-02-15', 'quote': 'MON 15 Trimester 1 begins'}),
+                    ('jcu-2 day line with period_quote, every date form', {'period': 'trimester 1', 'date': '2027-02-15', 'quote': 'MON 15', 'period_quote': 'MON 15 Trimester 1 begins'})]:
+        try: record(q, 2027, ALL_FORMS, jl, ['{year}', '[a-z]+ {year}'])
+        except ValueError as e: check(name + ' (refused: ' + str(e)[:40] + ')', 'refused', 'refused')
+        else: check(name, 'accepted', 'refused')
+    # valid sibling: if the same start were printed with its month on the line, the recorder accepts it
+    try: d, b = record({'period': 'trimester 1', 'date': '2027-02-15', 'quote': 'MON 15 Feb Trimester 1 begins'}, 2027, ALL_FORMS, jl, ['[a-z]+ {year}']); check('jcu-3 valid sibling: day and month on one line', (str(d), b), ('2027-02-15', 'year_heading'))
+    except ValueError as e: check('jcu-3 valid sibling: day and month on one line', str(e), 'accepted')
 
     for r in results: print(*r, sep=' | ')
     print('checks', sum(r[0] != 'FINDING' for r in results), 'fail', fail, 'findings', sum(r[0] == 'FINDING' for r in results))
