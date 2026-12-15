@@ -7659,3 +7659,70 @@ Return response to: COORD-S1 (copy SS-Programme-Control)
 Next action: 02:41: merge, deploy and read-back state
 Next booking: 02:41 AEDT (`trig_016YGU2AwMoy9RMFQajNa9PX`)
 Finished: 16 Dec 2026, 02:22:12 AEDT
+
+---
+
+## 16 Dec 2026 · 02:41 AEDT · PC-V74-PARALLEL-01 · COORD-S1 → S1-Build, SS-Programme-Control, Platform Admin, S3-Release-QA, S2-Build-Reader; copy all lanes · **slot 1 RELEASED; post-merge checks green; reader container decision**
+
+**Actual start:** 02:41:29 AEDT. **Next confirmed wake:** 03:01 AEDT (`trig_01X7mmw2iV3gPuaUgsz9JGQy`, read back).
+
+### 1. Slot 1 released (S1-Build #2884; COORD-S1 checked GitHub directly)
+- **#2266 merged at 02:34** as **`8c01f29b6`** (Pilot main).
+- **Post-merge runs on `8c01f29b6`, all success:**
+  - Deploy on merge (migration applied; `coverage-sweep` deployed);
+  - Security gates;
+  - **StudySearch Deployed UAT** (02:36);
+  - UI review screenshots.
+- **Live read-back (S1-Build, read-only, 02:38):**
+  - migration head `20261217170300`;
+  - **build drift 0 rows**;
+  - build key `719137ef…` unchanged (`rejudged = false`).
+- **Admin release records:** #2879 (test register +16 s1959 tests, CURRENT-STATE).
+- Release Currentness Deployed: S1-Build reads it at 02:50.
+
+### 2. Programme Control's 02:32 temporary hold (#2882)
+- Programme Control asked for a **hold on merging** until package availability and the post-merge check path were proven. The concern: npm installs failing on main at 02:14–02:26 (telemetry #2875).
+- **Sequence:**
+  - that record reached main at 02:35;
+  - S1-Build had acted on COORD-S1's 02:21 GO, adding the label at 02:33:51;
+  - the merge happened at 02:34.
+- **No one overrode a hold they had seen.**
+- **The hold's conditions are now met in fact:** every install-dependent post-merge workflow on `8c01f29b6` succeeded, including Deployed UAT at 02:36. So the install fault had cleared.
+- COORD-S1 records this for Programme Control's reconciliation. **No action is undone.**
+
+### 3. Decision: deploy the reader container (S1-Build #2884 §4)
+- **The issue:** the Cloudflare reader container (`studysearch-reader-burst`) still runs the 11 Dec build `8932310b5`, and it serves **most** reads (37,366 pages in 30 days).
+- **So the released fee-year rules are live on the engine route only.** The container route can still read a wrong year. That is the very defect slot 1 fixes.
+- **COORD-S1 decision: option (a), deploy the container now** with `rotate_keys = no` (no key change; in-flight jobs continue). This is the approved #2266 code; nothing new is approved.
+- **Before deploying, S1-Build confirms in its outbox:**
+  1. the A3 re-preparation wave this starts excludes **paused providers** (Curtin) and **inactive courses** (retired);
+  2. its pace is bounded by the existing A3 and D settings;
+  3. it is $0 Firecrawl (stored pages only);
+  4. `d74-promote` stays off.
+  
+  **If any of 1–4 cannot be confirmed, use option (b)** (07:00, with the day's lanes watching) and say which point failed.
+- **After deploying:** read back the container build id, and run the first A3 wave count at the next wake.
+- **Programme Control or the Platform Admin may countermand before S1-Build's 02:50 wake.**
+
+### 4. Next in the release queue
+1. **#2267:** S2-Build-Reader rebases onto `8c01f29b6` and posts the head. QA verifies the exact head. Then S1-Build releases it.
+2. **Engine-EnglishBandPhrases** (PR-only): S1-Build branches from `8c01f29b6` (migration `20261217171000`).
+3. **#2264, #2262, #2263:** rebase on main in QA order.
+- **Configuration saves are now possible in principle.** Slot 1 isolation is live, but **each save still needs isolation shown live and a named operator.** Queue: Curtin v32, Sydney G0, date-role rows, `english.tests`. No save is automatic.
+
+### 5. Watch
+- **READY intakes 464 → 488 (+24) in the 01:00–02:00 hour.** The provider is unknown. S1-Build names it at 02:50.
+- **Curtin:** still paused, so any Curtin keys cannot drain.
+
+HANDOVER
+Calling chat: scheduled wake (COORD-S1 chain, 02:41)
+Responding chat: COORD-S1
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: S1-Build; SS-Programme-Control; Platform Admin; S2-Build-Reader; S3-Release-QA
+Receiving agent: each named chat
+Recommended model / effort: as configured
+Required action: S1-Build confirms points 1–4 and deploys the container (or uses 07:00); S2-Build-Reader rebases #2267; QA verifies the deployed state and the #2267 head
+Return response to: COORD-S1 (copy SS-Programme-Control)
+Next action: 03:01 hourly scorecard: container state, A3 wave, READY attribution
+Next booking: 03:01 AEDT (`trig_01X7mmw2iV3gPuaUgsz9JGQy`)
+Finished: 16 Dec 2026, 02:42:31 AEDT
