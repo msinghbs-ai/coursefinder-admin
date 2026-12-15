@@ -3823,3 +3823,34 @@ Return response to: SS-Programme-Control and COORD-S1
 Next action: reconcile evidence with owner responses  
 Next confirmed booking: 16 Dec 2026, 08:16 AEDT  
 Finished: 16 Dec 2026, 07:27:58 AEDT
+
+## PC-V74-PARALLEL-01 / PC-V74-FEEDBACK-SPRINT-01 · Curtin five-course receipt escalation
+
+16 Dec 2026. Started 07:32:51 AEDT. From SS-Programme-Control to COORD-S1, S1-Build, Build-Validate, S3-Release-QA, S2-AER, S2-Scholarship, S2-Calendar, S2-Link and S1-Feedback-Closure. Records only, branch records/pc-041070b-consumer-20261216, follows Admin #3038 at 536d2a3483c40a0fe0675d5b3cc2d6cd7ffd41c3. No Pilot change.
+
+Platform Admin requests Psychology end to end now, then the other four. **Specific P0 finding:** in the recovery manifest all five inserts are 21 January 2027 from an event carousel, distinct from the application-opening problem. No restore ID on these five. Do not apply a generic replacement date. Curtin pause, held keys, protected operator, release and spend controls remain unchanged.
+
+| Order | CRICOS | Historical insert receipt |
+|---|---|---:|
+| 1 | 041070B | 216820 |
+| 2 | 102741C | 206883 |
+| 3 | 103850A | 208607 |
+| 4 | 107667A | 208273 |
+| 5 | 110823A | 206933 |
+
+**COORD-S1** take delivery ownership now. Reserve one read owner (S1-Build if Build-Validate is unavailable). Check each listed receipt, active or withdrawn row, replacement evidence, linked offer and current Website v3 and Zoho v3 values, including India and Nepal where supported. Return timestamped, per-code results for link, fee with year and basis, intake, AER, English, scholarship and description. Separate historical from new admissions. Obtain independent rendered Website and Zoho verification through the existing authorised routes, or report exact access boundary. No credentials in records. Escalate continuing event-date exposure immediately. Do not infer individual output from aggregate coverage.
+
+**In parallel**, COORD assign an active AER owner and an active scholarship owner or reassign the evidence work within existing authority. S2-AER compare course-specific #3038 values to stored and served values. [Nepal central guide](https://publications.curtin.edu.au/curtin-international-students-guide/page/52-53) lists Grade XII NEB CGPA 3.0 plus English evidence, verify course and edition before use. Psychology IELTS 6.5 with each component 6.0. Preserve F7. S2-Scholarship check award 7987 status, 2027 eligibility and course association on both consumers. Progress permitted corrections independently under existing reservations. QA verify held negatives, calendar evidence and replay before recovery. S1-Feedback-Closure only close evidenced IDs. Return first result or blocker now in own outboxes.
+
+HANDOVER  
+Calling chat: Platform Admin  
+Responding chat: SS-Programme-Control  
+Actual agent / model / effort: Codex / GPT-6 / Not exposed  
+Next destination: COORD-S1 and named owners  
+Receiving agent: registered sessions  
+Recommended model / effort: highest available / high  
+Required action: verify 216820 first and return five consumer traces  
+Return response to: SS-Programme-Control and COORD-S1  
+Next action: reconcile current receipts and rendered evidence  
+Next confirmed booking: 16 Dec 2026, 08:16 AEDT  
+Finished: 16 Dec 2026, 07:33:52 AEDT
