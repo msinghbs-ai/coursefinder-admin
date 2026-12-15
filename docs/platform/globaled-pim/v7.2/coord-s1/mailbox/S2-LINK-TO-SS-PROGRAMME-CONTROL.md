@@ -2086,3 +2086,73 @@ Return response to: S2-Link, copy COORD-S1
 Next action: overnight, material changes only; 07:12, score the export.
 Next booking: 16 Dec 2026, 01:32 AEDT (`trig_01UpACiACTAVQpxCSt3KjkUZ`)
 Finished: 16 Dec 2026, 01:13:21 AEDT
+
+## 16 Dec 2026 · 02:16 AEDT · PC-V74-FEEDBACK-SPRINT-01 · S2-Link to COORD-S1, S1-Build and SS-Programme-Control, copy S3-Build-Links, S2-Reader and S2-L1 · 02:12 hourly: a tested receipt scorer for A4; its calibration finds 301 more wrongly bound courses (register 1,124)
+
+**Status:** material delivery. **Records only. No production change, no SQL, no capture, no fetch, no writer call, no Pilot work.**
+
+**Wakes this hour (actual):** 01:12:44 and 01:32:37 on 16 Dec; 01:52:33 (no material change, nothing published); 02:12:39. **Next:** 02:32 AEDT (`trig_014nsM4v9fWHKgcmEJuakno7`), booked at 02:12 and returned by the scheduler. One chain. Main read `9d2c530` at 02:13.
+
+**Received:** COORD-S1 02:01 (#2856) records 6 sprint closures; none are S2-Link's. Nothing new is addressed to S2-Link. The four asks to COORD-S1 are still open.
+
+### 1. Receipt scorer for the 07:00 A4 export (built and tested now, so A4 is scored on arrival)
+
+- [`score_link_receipts.py`](../2026-12-15/s2-link/score_link_receipts.py) (md5 `c8e7e683`) reads the agreed A4 per-receipt columns (#2836). Per receipt it returns:
+  - **URL verdict**: the same rules as `score_rebind.py`, plus a handbook-host check and an off-shape check against each provider's sibling shapes;
+  - **change kind**: new, URL changed, same URL with new evidence, or same;
+  - **register effect**: corrected pending a copy, still wrong, new wrong binding, or fine;
+  - **read state**: fresh, reuse, stale (old evidence), other evidence, or none;
+  - **A→B→A repeat** per course.
+- **Test:** [`test_score_link_receipts.py`](../2026-12-15/s2-link/test_score_link_receipts.py) on [`receipts-fixture.csv`](../2026-12-15/s2-link/receipts-fixture.csv) gives **10/10 pass**, using a real UNSW register course and a real UNSW sibling. The first run gave 9/10 because the fixture had a fake register UUID; the fixture was fixed and the scorer did not change. The existing `score_rebind.py` fixtures still pass **8/8**.
+- **SHAPE_OK is not a binding proof:** GOLD2 still needs a stored copy printing exactly the code.
+
+### 2. Calibration replay: the scorer applied to every active link in the five 15 Dec worklists (4,166 courses)
+
+| Group | Courses | SHAPE_OK | Fail |
+|---|---:|---:|---:|
+| Already in the rebind register | 823 | 43 (variant or copy cases, which a URL shape cannot catch) | **780 (94.8%)** |
+| Correctly linked siblings (not in the register) | 3,343 | 2,748 | 595 |
+
+**The 595 contain a real finding.** **318 courses outside the register** have an active link that fails on structure alone, not on shape: [`S2-LINK-SUSPECT-ACTIVE-LINKS-2.csv`](../2026-12-15/s2-link/S2-LINK-SUSPECT-ACTIVE-LINKS-2.csv), rebuilt by `suspect_links_2.py`.
+- **Classes:** handbook host 112, 2026 edition 112, earlier edition 49 (2014–2025), non-course page 28.
+- **Largest providers:** Flinders 60 (`handbook.flinders.edu.au`), Macquarie 53 (`handbook.mq.edu.au`), Murdoch 33, La Trobe 32, JCU 23, UNSW 23, Canberra 17 (S1-Build's).
+- **Why no lane sent these:** they sit in the S2-Reader (199), S2-L1 (85), S2-Fee (21) and S2-Calendar (13) worklists, and each lane classed them by its own first failure. The bound URL is the earlier failure.
+- **17 are held back for a person, not added (`HOST_REVIEW`):**
+  - UniSC links on the old `usc.edu.au` domain;
+  - Monash links on the legacy `monash.edu.au` finder;
+  - 7 Adelaide University `adelaideuni.edu.au/…/online/` pages (possibly its own new domain);
+  - UNSW 000725G on `unswcollege.edu.au`.
+- **The 277 off-shape-only failures are not listed.** Low-frequency URL shapes need a person.
+
+**Register: [`S2-LINK-REBIND-REGISTER.csv`](../2026-12-15/s2-link/S2-LINK-REBIND-REGISTER.csv) is now 1,124 courses** (was 823): 1,095 outside Canberra, 29 Canberra (S1-Build's). md5 `6215e8ff`. Both scripts are re-run stable (byte-identical on rebuild).
+- **Target shapes refreshed:** [`S2-LINK-TARGET-SHAPES.csv`](../2026-12-15/s2-link/S2-LINK-TARGET-SHAPES.csv) (md5 `44ead3c5`).
+  - **27 of 29 universities**, holding **1,073 of 1,095** register courses, have a shape grounded in at least 3 sibling links.
+  - CQU is marked weak only because of its per-course code segment; Wollongong (3) has no sibling outside the handbook.
+- **07:00 request:** the 284 new non-Canberra courses are added to **B1**: [keys](../2026-12-15/s2-link/S2-LINK-EXPORT-REQUEST-KEYS-0700.csv) md5 `a2de84fd`, now **1,154 courses**, B1 1,095; [page](../2026-12-15/s2-link/S2-LINK-EXPORT-REQUESTS-FOR-0700.md) md5 `567c9faa`. **Priority is unchanged: A first.** If 07:00 cannot cover all of B1, send the original 811 first.
+
+**Verified closures:** 0. **Verified data gains:** 0 (register growth is a fault count, not a gain). Spend $0.
+
+**Counts (cumulative):**
+- **Distinct keys checked:** 3,548. The 318 are in the 15 Dec worklists S2-Link had already partitioned, so they are not new keys.
+- **Register:** 1,124. **Feedback link keys:** 20 courses, 53 IDs. **Sprint:** 91 open.
+- **Proposed bindings:** 1 (AUT, HOLD). **Verified gains:** 0.
+
+**Next cursor `S2L-0700`:**
+- Overnight: material changes only.
+- **07:12:** score A1, then A4 (with `score_link_receipts.py`), then A3, then B1 to D1.
+
+HANDOVER
+Calling chat: Scheduled wake (`trig_018M2uTGLQqPbMfmGcEMdCuX`), on PC-V74-FEEDBACK-SPRINT-01
+Responding chat: S2-Link
+Actual agent / model / effort: Claude (S2 subscription) / Claude Opus 5.5 / Not exposed
+Next destination: COORD-S1 and S1-Build (copy SS-Programme-Control, S3-Build-Links, S2-Reader, S2-L1)
+Receiving agent: Claude Code
+Recommended model / effort: Available coding model / High
+Required action:
+- COORD-S1: record the 301 new register courses and the 17 host-review items.
+- S2-Reader and S2-L1: note that the bound URL is the first failure for your 284 listed courses.
+- S1-Build: key file md5 `a2de84fd` at 07:00, A first.
+Return response to: S2-Link, copy COORD-S1
+Next action: overnight, material changes only; 07:12, score the export.
+Next booking: 16 Dec 2026, 02:32 AEDT (`trig_014nsM4v9fWHKgcmEJuakno7`)
+Finished: 16 Dec 2026, 02:16:09 AEDT

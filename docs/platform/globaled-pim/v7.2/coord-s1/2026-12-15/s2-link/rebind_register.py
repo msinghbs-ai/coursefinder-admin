@@ -5,6 +5,10 @@ B='docs/platform/globaled-pim/'
 src=[]
 for r in csv.DictReader(open(B+'v7.2/coord-s1/2026-12-15/s2-link/S2-LINK-SUSPECT-ACTIVE-LINKS.csv')):
     src.append(('S2-Link suspect (S2-Reader pack)',r['course_uuid'],r['cricos'],r['university'],r['active_link'],r['flag']))
+# S2-Link suspect pass 2 (16 Dec): structural failures of active links found by the score_link_receipts.py calibration replay
+for r in csv.DictReader(open(B+'v7.2/coord-s1/2026-12-15/s2-link/S2-LINK-SUSPECT-ACTIVE-LINKS-2.csv')):
+    if r['class_']=='HOST_REVIEW': continue
+    src.append(('S2-Link suspect pass 2 (calibration replay)',r['course_uuid'],r['cricos'],r['university'],r['current_link'],r['class_']))
 for r in csv.DictReader(open(B+'v7.2/coord-s1/2026-12-15/s2-reader/S2-READER-VIEW-FAILS-ON-HOST-62.csv')):
     src.append(('S2-Reader view-fails-on-host',r['course_uuid'],r['cricos'],r['university'],r['link_sample'],'HANDBOOK_NO_VIEW'))
 fee={r['course_id']:r for r in csv.DictReader(open(B+'v7.4/evidence/s2-fee/S2-FEE-EARLIER-EDITION-BINDINGS.csv',encoding='utf-8-sig'))}
@@ -71,6 +75,7 @@ for x in by.values():
     if 'Canberra' in x['university']: cls,own='EXCLUDED_CANBERRA','S1-Build'
     elif 'Curtin' in x['university']: cls,own='EXCLUDED_CURTIN_PAUSED','held'
     elif fl & {'NON_COURSE_PAGE','LEGACY_FINDER'}: cls,own=sorted(fl & {'NON_COURSE_PAGE','LEGACY_FINDER'})[0],'S2-Link; Platform Admin remediation decision'
+    elif 'NOT_OWN_HOST' in fl: cls,own='NOT_OWN_HOST','S2-Link; the bound address is not the provider own host'
     elif 'COPY_NOT_BOUND_LINK' in fl: cls,own='COPY_NOT_BOUND_LINK','S3-Build-Acquisition (copy read is not the bound link); S2-Link confirms the binding'
     elif 'NON_INTERNATIONAL_LINK' in fl: cls,own='NON_INTERNATIONAL_LINK','S2-Link; the bound address selects the domestic view'
     elif 'VARIANT_PAGE' in fl: cls,own='VARIANT_PAGE','S2-Link; the read page is another variant (e.g. a double degree)'
