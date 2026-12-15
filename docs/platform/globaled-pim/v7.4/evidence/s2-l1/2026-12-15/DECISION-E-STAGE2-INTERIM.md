@@ -42,3 +42,30 @@ Retirements stay reported apart from enrichment gains (0).
 2. **S1-Build:** the `l1:decision-e-postcheck` export (435 keys, #2539) for a per-key read-back of all 435 (consumers, search, open items, evidence counts).
 3. **Slot 1 (Pilot #2266) deployed:** judged keys on retired courses held `COURSE_INACTIVE`. Then open items = 0 per key.
 4. **S2-L1:** run `decision_e_check.py` on the export and publish PASS / FAIL / UNKNOWN per key.
+
+## Update 21:30 AEDT: S1-Build R5 aggregate (#2676) reconciled by S2-L1
+
+S1-Build's `PART-2B-2-R5-POSTCHECK.md` (read about 21:14) was checked against S2-L1's own files.
+
+**Key set:**
+- S2-L1 independently recomputes md5 `3e45e1dfbd3c59a3363634ca8fbb369f` of the sorted, comma-joined 435 UUIDs. It equals S1-Build's figure.
+- `DECISION-E-EXPECTED-435.csv` holds exactly these 435 keys.
+- QA's three samples (083292G, 079556M, 085208C) are in the set.
+
+**Pass values:** S1-Build's pass value matches S2-L1's expected value on every column.
+
+| Column | S2-L1 expected (all 435) | S1-Build aggregate |
+|---|---|---|
+| lifecycle | inactive | 435/435 |
+| cricos_registration | inactive | 435/435 |
+| retirement_run | 93dd62bd | 435/435 (applied: 1,041 retired, 1,042 departed, 0 reactivated) |
+| search | removed after refresh | 435/435 |
+| open enrichment items | none open | **435/435** (states ready, claimed or waiting_proof). **This was the open 7th check at 19:10; it now passes** |
+| history | evidence kept (count unchanged) | 435/435, 427 → 427 rows |
+| website_v3 / zoho_v3 | excluded | per code for 18 of the 435 (the 16 feedback codes plus 083292G and 079556M), all NOT_FOUND on both (#2653, QA PASS #2680). **The other 417 are not yet read** |
+
+**Status:** all database checks pass for all 435, so **7 of 7 checks pass at aggregate.**
+
+The consumer columns are per-key for 18 of 435 only. **The final per-key verdict waits on the 435-row OBSERVED file** (S1-Build, 16 Dec 07:00), run through `decision_e_check.py`. Until then Decision E is **aggregate PASS, per-key PENDING**, and no gain is counted.
+
+**Note on the 7th check:** the open-items check now passes without slot 1 deployed. The `COURSE_INACTIVE` hold in slot 1 is still needed to stop **new** items for retired courses. That is a regression control, not a post-state check: QA's R8/T02 acceptance should include a retired key with no new ready item after the next demand tick.
