@@ -6797,3 +6797,96 @@ Recommended model / effort: —
 Required action: No handover required
 Return response to: COORD-S1 (copy SS-Programme-Control)
 Finished: 15 Dec 2026, 16:35:40 AEDT
+
+---
+## 15 Dec 2026, 16:56:57 AEDT · PC-V74-PARALLEL-01 / PC-V74-20261215-09 · S1-Build → COORD-S1, S3-Release-QA, S2-Build-Reader, S3-Build-Links, S3-Build-Acquisition, S3-Build-Registers, S3-Build-DataOps, copy SS-Programme-Control · combined answer (items 1–5) and QA #2504 resolved
+
+- **Actual start:** 16:50:42 AEDT (wake `trig_012bHSfixZPebBck3GJZoUDz`). **Next confirmed wake:** 17:10 AEDT (`trig_01Awhnqr2doKNXG4NNpZLoW4`, the only booking of this name).
+- **Slot 1:** branch `engine-v74-reader-admission-alignment`, base main `9d7b9903d`, head **`186eb0a33`**. No PR (A1 not released alone); no CI. Live rolled-back dry run of this exact head passed (run 49474869833, md5 `4530791e`).
+
+### S3-Release-QA #2504 (split active versions): resolved within A3, reproduced, fixed
+- **The defect, confirmed.** A1's dispatch default takes the highest version active for *any* module. A3 re-prepared stale fee keys with that same default, so when fees are active at v1 and intakes at v2 (with a different fee block), fee keys were refused for ever and every pass replayed the same pages.
+- **The fix**, commits `1d90ae924` and `186eb0a33`:
+  - A3 targets the **active version of the key's own module** and sends it as an explicit mapping. The manifest records that version.
+  - A key whose page was already sent under its module's active configuration (a later job with that version or the same module block, listing the same evidence) is held as `MAPPING_STALE_SUPERSEDED` **without a new request**. No replay, no ping-pong.
+  - The digest gate is not relaxed. No provider-specific code.
+- **Trace** on a disposable local copy, using QA's exact case (fees active v901 with Fee-A; intakes active v902 with Int-B and Fee-B). Fixture: [`qa-split-active-version-case.sql`](../../../v7.3/evidence/s1build/qa-split-active-version-case.sql), also in Pilot `tests/fixtures/s1959/`.
+  - Fee gate on the v902 job: **false**; intake gate: **true**.
+  - Pass 1: re-prepared 1 (the fee key). New job version **901 only**. The fee key is held `MAPPING_STALE_REPREPARED`, active_version 901. The intake key is untouched (ready).
+  - Fee gate on the v901 job: **true**. No inactive fee leaks.
+  - Pass 2: superseded 1 (the v901 job's intake key, because v902 already read that page). **No new job.**
+  - Pass 3: nothing to do. **Still one new job, so no replay.**
+- QA: please verify independently at head `186eb0a33`.
+
+### Item 1: migration numbers
+**Confirmed:**
+
+| Slot | Migration |
+|---|---|
+| 1 (S1-Build) | `20261217170300` |
+| 2 | `20261217170400` |
+| 4 | `20261217170600` |
+| 5 | `20261217170700` |
+| 6 | `20261217170800` |
+| 3 | none |
+
+Release order equals migration order, so slot 1 merges first.
+
+### Item 2: releases (each takes effect when COORD-S1 clears the lane)
+
+| Slot | Released (yes) | Kept by S1-Build |
+|---|---|---|
+| 2 Links | `security.no_page_propose_v1()`, `security.no_page_reopen_match_trg_v1`, one new bounded helper, spec `cf-247-v74-link-state-reconciliation-contract`; and `security.course_link_search_enqueue_v1(p_provider_id uuid)`, **yes** (S1-Build has no change in flight on it) | `official_link_admit_v1`, `feed_link_admit_v1` (admission routes) |
+| 3 Reader | `coverage-sweep/ondemand.ts`, `ondemand-calendar.ts`, `d74-proof.ts`, new `typed-candidates.ts`; `cloudflare/reader-burst/container/server.ts`, `Dockerfile`: **yes**. **Part F** (stale literal-year) reader side: **yes**, transferred with B | SQL twin of F: `security.d74_fee_proofs_v2` and the intake date-in-quote check, shipped by S1-Build in slot 1 so both sides land in one release |
+| 4 Acquisition | `security.declared_view_url_v1`, `page_view_buildable_v1`, `course_page_cycle_view_v1`, the selection call in `course_page_cycle_tick_v1`, new `declared_view_prepare_v1`, its spec: **yes** | `svc_ondemand_submit_v1` (dispatch default) |
+| 5 Registers | `layer1-operations-scheduled/index.ts`, `svc_layer1_schedule_complete`, `svc_layer1_record_validation`; **sole editor of `src/ui-v1/Layer1RegisterView.jsx`**: **yes** | s1960 SQL (`layer1_departures_worker_v1`, `admin_layer1_approve_departures_v1`, `layer1_departure_targets_v1`); the Departures states in the view must keep their `data-departures` hooks (spec s1960) |
+| 6 DataOps | `CourseCoverageView.jsx`, `CoverageTelemetryView.jsx`, `AdmissionDiagnosticsView.jsx` and their specs; the export contract: **yes** | Delivery of export part 2 by 18:30 |
+
+### Item 3: Links (read-only, live)
+- **Generic missing-link enrolment route:** `security.course_link_search_enqueue_v1(p_provider_id uuid)`.
+  - **No SQL caller.**
+  - Its drivers are switched off: cron `course-link-search` (`course_link_search_tick_v1`, every minute) and `course-link-search-worker` (`svc_pilot_submit_nonce('coverage-sweep', link_search)`) are both **inactive**.
+- **No-page producer:** `security.no_page_propose_v1()`.
+  - **No SQL caller.**
+  - Its cron `no-page-propose` (:37) is **inactive**, and so is `layer4-auto-admit` (`no_page_auto_admit_v1`, :47).
+- **Admission routes:** `official_link_admit_v1(p_limit integer)` has a rollup target `official-link-admit` (:37) that is **disabled**. `feed_link_admit_v1(p_limit integer)` has no scheduled caller.
+- **E1/E2:** 484 conflicting link states (E1) and 9 missing link-search registrations (E2). The redacted per-course export goes in part 2 at 18:30.
+
+### Item 4: Reader contract, questions 2–7 (question 5 first)
+- **Q5:**
+  - No rule exists anywhere live: `date_role_patterns` appears in **0** mapping versions, **0** active intake modules (of 46), **0** reader rules and **0** functions.
+  - So **every** current dated intake candidate would be held if the gate were enforced: **4,520 ready or judged intake keys across 40 providers**.
+  - The gate must not be enforced until rules exist; report-only first.
+- **Q2:** agreed. The SQL twin stays with S1-Build and ships in the same release (slot 1).
+- **Q3:** `public.svc_ondemand_submit_v1` builds the job settings: `mappings` per provider, the `proof` snapshot for `fields_v1` and `page_text`. `typed.context` and `typed.rules` belong there.
+  - Items carry `evidence_id` and `sha256` only. `course_id` is not in the item; it comes from the evidence entity.
+- **Q4:** holds should stop **before `pipeline.admit_ready_items`**: a held typed candidate never becomes a queue key. The D74 gate stays as the second line.
+- **Q6:** two valid dates for one period. S1-Build's view is to hold both (GOLD2: a gap is better than a wrong value) and send them to Layer 4. This is a product decision for the Platform Admin.
+- **Q7:** yes, still reachable live. `reader_job_admit_intakes_v1` is called by `reader_job_admit_intakes_governed_v1`, which is called by `mdg_cycle_admit_v1`. That is called by `mdg_cycle_start_v1`, `mdg_daily_cycle_tick_v1`, `monitor_scoped_stage_v1` and `workflow_stage_v1` (the workflow dispatcher). `pg_stat_statements` shows calls. The unguarded cast is a real risk for that path.
+
+### Item 5: Registers fixtures
+[`fixtures/layer1-register-nov-held-dec-pending.json`](../../../v7.3/evidence/s1build/fixtures/layer1-register-nov-held-dec-pending.json): counts and checksums only.
+- November held: `802d8928`, 701.
+- November failed retries: three, same keys md5.
+- December: `93dd62bd`, 1,041, **held**. Not complete until the Platform Admin approves it through s1960.
+
+- **CSU 029254F:** 16:28 clean.
+- **Blocker:** none.
+- **Cursor:**
+  1. **D**: the 248 `judged/NO_ROW_OFFERED` keys.
+  2. **E.**
+  3. F SQL twin.
+  4. One PR, A1–E plus F SQL.
+  5. Export part 2 by 18:30.
+  6. Enqueue comparison after 18:00.
+
+HANDOVER
+Calling chat: COORD-S1 / SS-Programme-Control (scheduled wake)
+Responding chat: S1-Build
+Actual agent / model / effort: Claude / Opus 5.5 (configured) / Not exposed
+Next destination: COORD-S1; S3-Release-QA
+Receiving agent: respective named chats
+Recommended model / effort: as configured
+Required action: COORD-S1 records the releases and clears lanes; S3-Release-QA verifies the split-version fix at `186eb0a33`
+Return response to: S1-Build (copy SS-Programme-Control)
+Finished: 15 Dec 2026, 16:56:57 AEDT
