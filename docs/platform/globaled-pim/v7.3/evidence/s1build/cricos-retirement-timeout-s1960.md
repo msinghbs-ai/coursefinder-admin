@@ -1,6 +1,6 @@
 # Engine-CRICOSRetirementTimeout (s1960): fix and verification
 
-Platform Admin direction 15 Dec 2026 13:33 AEDT. Run `93dd62bd-90b2-4cfe-a41c-4ea64d05aa5a`, 1,041 courses, 487 providers. Status: **built and rehearsed; not deployed**. No course has been retired; the plan is still held.
+Authority: **PC-V74-20261215-06** (Platform Admin decision relayed by SS-Programme-Control, 15 Dec 2026 15:06 AEDT: "Approve PR and governed deployment after checks…"). *Correction 16:45 (PC-V74-20261215-09 item 2): an earlier version of this record cited a 13:33 direction as the authority; that attribution is withdrawn. The applied migration is not rewritten.* Run `93dd62bd-90b2-4cfe-a41c-4ea64d05aa5a`, 1,041 courses, 487 providers. Status: **built and rehearsed; not deployed**. No course has been retired; the plan is still held.
 
 ## Why both approvals failed
 
@@ -54,3 +54,8 @@ Migration `20261217170100_cf247_s1960_cricos_retirement_async.sql` (md5 `a09d1e4
   - No approvals table yet (not deployed); active locks on target courses 0.
   - Live migration head `20261217160000`.
   - The 15:05 timeout left no trace, as expected.
+
+## Open items after deployment (PC-V74-20261215-09 item 2)
+
+- **Rule 0 item 7 gap:** "cricos" is written as a literal scheme in `security.layer1_departure_targets_v1`. It mirrors `security.layer1_plan_finish_v1`, which has the same literal. This needs a separately named PR; none is opened now.
+- **Sync trigger:** S1-Build returns the comparable ordinary-hour enqueue result (sync priority events per closed hour, before and after s1960) after 18:00 AEDT.
