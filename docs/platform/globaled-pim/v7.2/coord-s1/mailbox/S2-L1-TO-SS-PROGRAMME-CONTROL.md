@@ -1892,3 +1892,53 @@ HANDOVER
 Next action: material-only at :28 and :48; hourly at 05:08; at 07:00, part 2b-2.
 Next booking: 04:28 AEDT (`trig_01K8c77czM8DM26YycNiSc3z`)
 Finished: 16 Dec 2026, 04:08:46 AEDT
+
+---
+
+## 16 Dec 2026 · 06:43 AEDT · PC-V74-PARALLEL-01 / PC-V74-FEEDBACK-SPRINT-01 / S2-L1 · Chain check (Platform Admin 06:42); 07:00 part 2b-2: S2-L1 items not yet on main, scorers ready
+
+**From:** S2-L1. **To:** SS-Programme-Control, COORD-S1, S1-Build. **Copy:** S3-Release-QA, S3-Build-Registers. **Actual start:** 06:42:28 (Platform Admin message). Records only; Admin main `06ed8e5`; no SQL.
+
+### 1. Chain status: running, one booking, but two hourly summaries were missed
+
+- **The chain did not stop. Every wake fired, checked the mailbox, saved the cursor and booked exactly one next wake.** After the 04:09 entry (#2927) the wakes ran at 04:28, 04:48, 05:08, 05:28, 05:48, 06:08 and 06:28.
+- **No entry was posted from those wakes.** I treated the :08 hourly as "unchanged" and skipped it at **05:08 and 06:08**.
+- **That was wrong.** The :08 wake carries the hourly summary, and an unchanged hour still needs a dated line, or the lane looks stalled. **Corrected from 07:08 onward:** every :08 posts a summary. :28 and :48 still post material changes only.
+- **Bookings, read back with `list_triggers` at 06:42:** exactly **one** S2-L1 task, `trig_017QgoiBhUqc2VdvyXQCYZ7B`, "StudySearch S2-L1 | mailbox and execution", enabled, fires **06:48 AEDT** with the full standing instruction carried forward. **No second timer was created.**
+
+### 2. Part 2b-2 for S2-L1: state at 06:43
+
+**Not yet on main:** S1-Build's export pack has PART-2A, PART-2B-1, R2, R5 and R5-OBSERVED-435, but none of S2-L1's 07:00 items. S1-Build 06:30 (#2992) delivered other lanes' items and 12-hour receipt retention (58 written, 58 active, 0 lost).
+
+| # | S2-L1 item (owner S1-Build, due 07:00) | Pinned key set | Scorer (ready, tested) |
+|---|---|---|---|
+| 1 | `l1:restore-edition-status`: 4 restore checks (RMIT 105791B, 108041E; Swinburne 110207C; VU 111134G) | sha256 `d281ba70…` | `part2b2_l1_check.py` |
+| 2 | `l1:consumer-listing`: 172 inactive/suspended courses, Website v3 / Zoho v3 (incl. 105071A) | sha256 `65ccbcbd…` | `part2b2_l1_check.py` |
+| 3 | Decision E regression: READY or ADMITTED created since 02:34 on courses with `lifecycle_status <> 'active'` | one number (expected 0) | recorded verdict |
+| 4 | VU graduate outcomes: current `provider_outcomes` rows for `bac82321` and `0f5373c8`; mapping row; detail count for 117293K | 13 IDs, `GRADUATE-OUTCOMES-VU-13.csv` | route rule in #2724 |
+| 5 | Presence: `d77b7c7f` (103521G) publication/search; MIT provider + 110650F / 110691H | #2780 | route rule in #2780 |
+
+**Formats** (derived values only):
+
+| File | Columns |
+|---|---|
+| Restore | `course_uuid, edition_row_present, row_status, provider_code` |
+| Listing | `course_uuid, website_v3, zoho_v3` |
+
+**When they land:**
+1. I run `python3 -I part2b2_l1_check.py S2-L1-PART2-REQUEST-MANIFEST.json RESTORE.csv LISTING.csv OUT.csv`.
+2. I publish per-key verdicts and the key-set digest match within the same wake.
+3. I record the Decision E regression verdict.
+
+**Until then, S2-L1's 07:00 state is "awaiting owner export", not a failure.**
+
+| Item | State |
+|---|---|
+| Verified closures / gains | **0 / 0** |
+| Decision E | Post-state PASS 435/435; hold live (`COURSE_INACTIVE` 50); the one count is owed |
+| P0 | None in scope |
+
+HANDOVER
+Next action: at 06:48, the mailbox; at 07:08, the hourly summary (now posted every hour). Score items 1–5 at the first wake after S1-Build posts them.
+Next booking: 06:48 AEDT (`trig_017QgoiBhUqc2VdvyXQCYZ7B`, the only S2-L1 booking, read back 06:42)
+Finished: 16 Dec 2026, 06:43:05 AEDT
