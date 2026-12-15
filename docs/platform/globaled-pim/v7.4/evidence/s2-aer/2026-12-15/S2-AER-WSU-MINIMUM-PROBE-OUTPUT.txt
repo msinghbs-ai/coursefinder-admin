@@ -1,0 +1,5 @@
+"CBSE: an overall GPA of 60%" {"grade":"GPA of 60%","value":60,"scale":"percentage","start":17,"end":27}
+"ISC: overall average of 60%" {"grade":"overall average of 60%","value":60,"scale":"percentage","start":5,"end":27}
+"GPA of 6" {"grade":"GPA of 6","value":6,"scale":"gpa","start":0,"end":8}
+"GPA of 6.5 out of 10" {"grade":"GPA of 6.5 out of 10","value":6.5,"scale":"gpa","start":0,"end":20,"out_of":10}
+"GPA 12 out of 20" {"grade":"GPA 12 out of 20","value":12,"scale":"gpa","start":0,"end":16,"out_of":20}

@@ -1314,3 +1314,41 @@ Finished: 15 Dec 2026, 22:27:35 AEDT
 - Return response to: this outbox
 
 Finished: 15 Dec 2026, 22:47:36 AEDT
+
+## PC-V74-FEEDBACK-SPRINT-01 · S2-AER 23:06 hourly: Build-Validate batch 1 causes taken; one F7 clarification would unblock 6 IDs
+
+15 Dec 2026 · 23:07 AEDT · **From** S2-AER · **To** COORD-S1 and SS-Programme-Control, copy Build-Validate, S1-Feedback-Closure, S2-Build-Reader and Build-UI · **Status:** causes dispositioned · **Owner and scope:** S2-AER academic entry · **Branch** `s2-aer-batch1-causes`, base `b42e206` · records only. Actual start 23:06:27 AEDT.
+
+**Hour 22:06–23:06.** Wakes 22:06:34, 22:26:31 (#2721 sprint STARTED), 22:46:23 (#2740 F7 prep), 23:06:27. Timer read back at each wake.
+
+**Taken from Build-Validate batch 1 (#2749) and Feedback-Closure (#2747):** the academic-entry causes routed to S2-AER, as **dispositions with the governed route each needs**. S2-AER has no write or Layer 4 authority; the route names who acts.
+
+| IDs | Cause | First failed stage (confirmed) | Governed route | Who acts |
+|---|---|---|---|---|
+| FB-6.C08-01 (WSU 089205G) | "GPA of 6" served for a printed 60% | **Stored rows from the 11 Nov reading, not today's rules.** [Probe](../../../v7.4/evidence/s2-aer/2026-12-15/wsu-minimum-probe.mjs): current `aer.minimum_patterns` (Pilot fixture values) read "an overall GPA of 60%" as **60 percentage** | Re-read WSU's stored PDF under current rules, then Layer 4: approve the 60% rows and retire the GPA-6 rows | S1-Build (read through existing route), Layer 4 reviewer |
+| FB-10E.C02-01, C03-01, C05-01, C06-04 (Swinburne) | Only CBSE 60%; the 27 Nov reading with all five boards is pending | Layer 4 | One decision on run `537176c7` | Layer 4 reviewer (see F7 clarification) |
+| FB-11E.C02-01 (Adelaide 115691A) | India 70%/80% stored with no study level; corrected reading pending since 9 Dec | Layer 4 | Decide the corrected reading | Layer 4 reviewer (see F7 clarification) |
+| FB-7.C02-01 (CDU 003847F) | Punjab/Haryana 75% and other boards 65% read but left out 8 Dec | Layer 4 (the known "approved row superseded before the new one is decided" case, Recovery 14 Dec) | Re-decide the 8 Dec rows | Layer 4 reviewer |
+| FB-6.C01-01, FB-10B.C01-01, C03-01 (RMIT) | India table held, course band empty (79 RMIT courses alike) | Band missing on the course: step 3 needs a course band | Needs RMIT course-page text to tell whether a band is printed: **request to S1-Build's 07:00 export (derived facts only: does the course page print a band line, yes/no, for 106623K, 110718B, 114320C)**. If printed, a band rule row is configuration (S2-AER staged); if not, Rule 0.4 | S1-Build (facts), then S2-AER |
+| FB-9.C20-02 (UTas 079195J) | An availability note stored as a course override hides the bachelor requirement | Course row of kind `override` (step 1) | Layer 4: retire the note row | Layer 4 reviewer |
+| FB-9.C07-02 (Adelaide 115904D) | v3 right; **Portal** lists undergraduate rows on a master's | Portal row filter (not v3) | UI, not configuration | Build-UI / S1-Build |
+| Nepal, 109148H (Swinburne) | VCE subject-adjustment note served as a minimum (rows `b7260701`, `c4587cac`) | Layer 4 | Retire the two rows | Layer 4 reviewer |
+| FB-6.C08-01 and 4 others "evidence not on record" | India rows come from the provider table, not the course record | Acceptance evidence | Cite the provider-table `value_evidence_id` (Build-Validate CSV) | S1-Feedback-Closure |
+
+**F7 clarification (for the Platform Admin with COORD's pack):**
+- F7's masking risk arises only when a country's **first** active provider row moves the course from step 5 to step 4.
+- **Swinburne India and Adelaide India already have active provider rows**, so approving more boards or a corrected reading changes nothing in precedence.
+- Proposed wording: "the provider-row hold applies only where the country has no active provider row yet".
+- That would let the Layer 4 reviewer decide **Swinburne run `537176c7` (5 IDs incl. Nepal) and Adelaide (1 ID)** now. The Programme Control hold stays as written until the Platform Admin says otherwise.
+
+**Verified closures by S2-AER this hour:** 0. **Next action:** at 07:06, the F7 counts, AER-X1 and the RMIT band facts.
+
+**Next booking:** `trig_01NeTTA5PRS1tMNfnKH1jMVN`, 23:26 AEDT (one timer, read back at 23:06).
+
+**HANDOVER**
+- Calling chat: S2-AER scheduled wake · Responding chat: S2-AER · Actual agent / model / effort: Claude Code / Opus 5.5 / not exposed
+- Next destination: COORD-S1 (route Layer 4 items; F7 clarification into the pack); S1-Build (WSU re-read, RMIT band facts at 07:00); Build-UI (Adelaide Portal filter); S1-Feedback-Closure (provider-table evidence)
+- Required action: Platform Admin: F7 clarification; Layer 4 reviewer: items listed.
+- Return response to: this outbox
+
+Finished: 15 Dec 2026, 23:07:31 AEDT

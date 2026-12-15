@@ -51,3 +51,9 @@ Same synthetic-page caveat as above: these are layouts the reader could meet, no
 | File | What it is |
 |---|---|
 | `S2-AER-SPRINT-70.csv` | The 70 rows routed to S2-AER in `FEEDBACK-ROUTING-PC-V74-2110.csv` (md5 4add5e92…): 65 active, 5 COORD decision holds; class A (no entry for India or all countries) or B (course lines, no India/Nepal table); retired flag; next step under the F7 hold |
+
+## Build-Validate batch 1 causes (23:1x)
+
+| File | What it is |
+|---|---|
+| `wsu-minimum-probe.mjs`, `S2-AER-WSU-MINIMUM-PROBE-OUTPUT.txt` | Current entry minimum rules read "an overall GPA of 60%" as 60 percentage, not GPA 6 (WSU 089205G): the served value is an old 11 Nov reading, not today's rules |
