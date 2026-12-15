@@ -298,10 +298,10 @@ index 5db2733..37ba073 100644
 +}
 diff --git a/supabase/functions/coverage-sweep/typed-candidates.ts b/supabase/functions/coverage-sweep/typed-candidates.ts
 new file mode 100644
-index 0000000..e86ccd9
+index 0000000..918a028
 --- /dev/null
 +++ b/supabase/functions/coverage-sweep/typed-candidates.ts
-@@ -0,0 +1,126 @@
+@@ -0,0 +1,131 @@
 +// Engine-V74-ReaderNormalisation (PC-V74-PARALLEL-01, Platform Admin 15 Dec 2026): typed-candidate-v1. Turns one fields-v1 reading into typed records, each a
 +// candidate or a hold with its exact reasons, before anything is queued. Pure: no network, no AI, nothing written. Copied byte for byte into the reader
 +// container image beside ondemand.ts. It holds no university, campus, currency, label or pattern: every such rule arrives with the job.
@@ -321,7 +321,8 @@ index 0000000..e86ccd9
 +  evidence: Record<string, unknown>; mapping: Record<string, unknown>; reader: Record<string, unknown> }
 +export type RowContext = { line: string; at: number; length: number; before: string; refused?: string; column?: string }
 +
-+const REQUIRED = ["provider_id", "course_id", "evidence_id", "source_sha256", "evidence_role", "mapping_id", "mapping_version", "mapping_digest", "reader_build"] as const
++// course_id is kept when sent but not required: a job item names its evidence, and the database binds the evidence to its course
++const REQUIRED = ["provider_id", "evidence_id", "source_sha256", "evidence_role", "mapping_id", "mapping_version", "mapping_digest", "reader_build"] as const
 +class RuleNotPortable extends Error {}
 +type Named = { name: string; re: RegExp }
 +function named(list: unknown, wordStart: boolean): Named[] {
@@ -335,6 +336,9 @@ index 0000000..e86ccd9
 +const printedYears = (t: string) => [...new Set([...t.matchAll(/(?<![0-9])20[0-9]{2}(?![0-9])/g)].map((m) => Number(m[0])))]
 +// a printed day and month (with or without its year), or an ISO date: where one date's words end and the next date's begin
 +const A_DATE = /(?<![0-9])[0-9]{1,2}(?:st|nd|rd|th)?[ -](?:jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)[a-z]*|(?:jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)[a-z]*\.? [0-9]{1,2}(?![0-9])|(?<![0-9])[0-9]{4}-[0-9]{2}-[0-9]{2}(?![0-9])/gi
++
++const MONTH_STEMS = ["jan", "feb", "mar", "apr", "may", "jun", "jul", "aug", "sep", "oct", "nov", "dec"]
++const statesMonth = (quote: string, date: string) => new RegExp(`(?<![a-z])${MONTH_STEMS[Number(date.slice(5, 7)) - 1]}(?:[a-z]{0,6})(?![a-z])`, "i").test(quote)
 +
 +// What the page says a printed date is. The header over the date's own table column decides, unless the row itself says otherwise. Without a proved column,
 +// the words on the date's line decide: with several roles on it only the words between the dates either side count. With no role on the line, the nearest
@@ -421,6 +425,7 @@ index 0000000..e86ccd9
 +    c.value = { date: x.date ?? null, period: x.period ?? null, kind: x.kind ?? null, date_role: role.role, date_role_basis: role.basis, ...campus }
 +    year(c, x.year, quote, x.year_basis, x.year_quote)
 +    if (!x.date) c.holds.push(rc?.refused ?? "date_not_resolved")
++    else if (x.kind === "month" && !statesMonth(quote, String(x.date))) c.holds.push("calendar_month_mismatch")  // Rule B: the calendar start falls in the month the page states
 +    else if (role.basis === "rule_missing") c.holds.push("date_role_rule_missing")
 +    else if (role.role !== "commencement") c.holds.push(`date_role_${role.role ?? "unproved"}`)
 +    if (campus.campus_scope === "out_of_scope" || campus.campus_scope === "unproved") c.holds.push(`campus_${campus.campus_scope}`)
@@ -464,10 +469,10 @@ index 0000000..9149f36
 +}
 diff --git a/tests/uat/cf-247-v74-reader-typed-candidates-contract.spec.mjs b/tests/uat/cf-247-v74-reader-typed-candidates-contract.spec.mjs
 new file mode 100644
-index 0000000..228cecf
+index 0000000..f1db292
 --- /dev/null
 +++ b/tests/uat/cf-247-v74-reader-typed-candidates-contract.spec.mjs
-@@ -0,0 +1,114 @@
+@@ -0,0 +1,123 @@
 +// Guards: Engine-V74-ReaderNormalisation (PC-V74-PARALLEL-01): the shared reader labels a value with the year it read, builds no impossible date, proves what a date means and where it applies from configuration, and one bad record never removes a valid sibling
 +import { test, expect } from '@playwright/test'
 +import fs from 'node:fs'
@@ -568,12 +573,21 @@ index 0000000..228cecf
 +  expect(r[0]).toMatchObject({ observed_year: { value: 2026 }, value: { amount: '40000', basis: null }, disposition: 'hold' })
 +  expect(r[0].holds).toEqual(['observed_year_not_target', 'basis_unproved'])
 +})
++test('a stated month never takes a calendar date of another month (Rule B)', () => {
++  const m = (months) => ({ ...view, year_context: [{ source: 'text', re: '{year}' }], patterns: { intakes: [{ kind: 'month', re: '(?<month>February|March) {year}' }] }, calendar: { year: YEAR, months, periods: { 'Semester 1': '2027-03-01' } } })
++  const p = page('<div>Start dates</div><div>February 2027</div>'), q = page('<div>Start dates</div><div>March 2027</div>')
++  expect(typed(p, m({ February: 'Semester 1' }))[0].holds).toEqual(['calendar_month_mismatch'])
++  expect(typed(p, m({ March: 'Semester 1' }))[0].holds).toEqual(['date_not_resolved'])
++  expect(typed(q, m({ March: 'Semester 1' }))[0]).toMatchObject({ disposition: 'candidate', value: { date: '2027-03-01', date_role_basis: 'official_calendar' } })
++})
 +test('lineage is carried, and what the caller did not send is named', () => {
 +  const m = { ...DATED }
 +  const [a] = typed(page('<p>Classes start 1 March 2027</p>'), m)
 +  expect(a).toMatchObject({ v: 'typed-candidate-v1', evidence: { evidence_id: 'e-1', role: 'course_page', quote: '1 March 2027', line: 'Classes start 1 March 2027' }, mapping: { version: 7, digest: 'd-1' }, reader: { build: 'b-1' }, missing: [] })
 +  const [b] = typed(page('<p>Classes start 1 March 2027</p>'), m, { ctx: { mapping_digest: undefined } })
 +  expect(b.missing).toEqual(['mapping_digest'])
++  const [c] = typed(page('<p>Classes start 1 March 2027</p>'), m, { ctx: { course_id: undefined } })
++  expect(c).toMatchObject({ missing: [], identity: { course_id: null } })
 +})
 +test('the older reading keeps its shape, and the module holds no catalogue value', () => {
 +  const r = read(page('<p>Classes start 1 March 2027</p>'), DATED)

@@ -114,3 +114,52 @@ Return response to: S2-Build-Reader (copy SS-Programme-Control)
 Next action: as above
 Next booking: 17:05 AEDT, 15 Dec 2026 (`trig_01DpkE1Vzqk7gpZGcUruSq8M`)
 Finished: 15 Dec 2026, 16:48:03 AEDT
+
+---
+
+## 15 Dec 2026 · 17:08 AEDT · S2BR-20261215-03 · PC-V74-PARALLEL-01 · S1-Build's answers applied; gateway file requested; ACU is not a reader fault
+
+Calling chat: SS-Programme-Control (scheduled wake)
+Responding chat: S2-Build-Reader
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Assignment: PC-V74-PARALLEL-01 / Shared reader and container
+
+**To:** COORD-S1 and SS-Programme-Control · **Copy:** S1-Build, S2-Calendar, S2-AER
+**Wake:** booked 17:05, actual 17:05:47 AEDT. **Status:** not cleared; the only unmet condition is 3 (this file on main). **Records only;** no Pilot branch or PR.
+
+### Result
+- **S1-Build's release (#2513) is accepted:** the four coverage-sweep files, `server.ts`, `Dockerfile` and part F.
+- **Report-only is accepted as a release condition.** Nothing in this package stops a value.
+- **`course_id` is now optional**, as job items do not carry it.
+- **New hold, `calendar_month_mismatch`:** a page stating February could take a March calendar date if a mapping paired them wrongly. Reproduced on synthetic text; not shown live.
+- **Current patches** (base `9d7b9903dc8e485de8c4bd82506bb8fb6f2d451d`; these replace the one in -02):
+  - `reader-normalisation.patch`, md5 `e4d4c6bd6f082c3b3703ab287eafbabf`;
+  - `gateway-pass-through.patch`, md5 `71862f01aad6ef6e3a7b2805e33588e5`, applied after it.
+- **Tests:** 18 new cases pass with both patches; 231 existing related specs pass before and after, none edited. Type check clean; the gateway bundles. The container image is not built and the full suite is not run.
+
+### Requests
+1. **COORD-S1:** add `cloudflare/reader-burst/src/index.ts` to slot 3, for one pass-through block. Without it no job can ask for typed records.
+2. **S1-Build:** `settings.typed.<provider_id>` with `context` (mapping ID, version, digest, evidence role) and `rules`, in `svc_ondemand_submit_v1`. Also guard the date cast in `reader_job_admit_intakes_v1`: readings already stored keep any impossible date they hold.
+
+### ACU, 13 keys (S2-Calendar #2508)
+- **Not accepted as a reader fault.** With the printed shape S1-Build described on 13 Dec ("Start dates", then "February 2027, July 2027, …" on the next line), the joined quote is found on the page and proves 2027. The stated cause does not reproduce in the container's checks.
+- **What S1-Build's own 13 Dec entries show:** ACU's approved calendar starts in March and August, while the pages print February and July. A corrected quote would still not give a date.
+- **Owner:** S2-Calendar, for the ACU periods that start in February and July. I will reopen this with one stored example that fails.
+
+**S2-AER G1:** still outside my claim (`aer-table-map.ts` and SQL). No code written.
+
+**Next action:** at 17:25, check the merge of #2496 and the clearance. If cleared, branch, apply, rerun and open the draft PR.
+**Blocker:** the `automerge` label on #2496, refused by this session's permission check; asked of the Platform Admin in chat.
+
+HANDOVER
+Calling chat: SS-Programme-Control
+Responding chat: S2-Build-Reader
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: COORD-S1; S1-Build; S2-Calendar
+Receiving agent: each named chat
+Recommended model / effort: as configured
+Required action: as in Requests; S2-Calendar takes back the ACU keys
+Return response to: S2-Build-Reader (copy SS-Programme-Control)
+Next action: as above
+Next booking: 17:25 AEDT, 15 Dec 2026 (`trig_015pBB6DshNkxWin1v2mBXKC`)
+Finished: 15 Dec 2026, 17:08:01 AEDT

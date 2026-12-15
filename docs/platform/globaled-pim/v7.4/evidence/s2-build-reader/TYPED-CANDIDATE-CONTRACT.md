@@ -47,6 +47,7 @@ There is one implementation: the container image copies the same files the edge 
 | `amount_malformed`, `basis_unproved` | Not an amount; no stated basis |
 | `currency_rule_missing`, `currency_unproved`, `currency_conflict` | No rule; no match; more than one match |
 | `not_a_calendar_date`, `date_not_resolved` | The printed date does not exist; a period with no calendar date |
+| `calendar_month_mismatch` | The calendar date is not in the month the page states (Rule B) |
 | `date_role_rule_missing`, `date_role_unproved`, `date_role_ambiguous`, `date_role_<name>` | No rule; no label; two roles on the deciding line; a role other than commencement |
 | `campus_out_of_scope`, `campus_unproved` | The line names only a skipped location; the mapping has a keep list and the line names none of it |
 | `rule_not_portable`, `record_malformed` | The rule cannot be translated exactly; this one record could not be read |
@@ -59,23 +60,29 @@ There is one implementation: the container image copies the same files the edge 
 - **Period names prove nothing about role.** "Trimester 1, 2028 | 30 August 2027" is an application date even though a 2027 trimester starts that day.
 - **Campus** reuses the existing `intake_locations` keep and skip lists. With neither list the scope is reported as `printed` or `unstated` and is not held.
 
-## What S1-Build needs to decide or supply
+## Agreed with S1-Build (16:56 AEDT, 15 Dec 2026)
 
-1. **Files.** The faults are in `supabase/functions/coverage-sweep/ondemand.ts`, `ondemand-calendar.ts` and `d74-proof.ts`. Slot 3 reserves only `cloudflare/reader-burst/**` and `ondemand-reader-callback/**`. Please release these three, plus the new `typed-candidates.ts`, and transfer part F (stale year) with part B.
-2. **SQL twin.** `d74-proof.ts` mirrors `security.d74_fee_proofs_v2` and the intake date-in-quote check. Both need the same stale-year rule in the same release, or the equivalence report will show differences. S1-Build keeps the SQL.
-3. **Job settings.** Which function adds `typed.context` and `typed.rules` to the manifest, and is `course_id` known per item at dispatch? The gateway passes settings by provider and evidence; I have not changed it.
-4. **Gate.** Where do holds stop a candidate: before `pipeline.admit_ready_items`, or in the D74 candidate functions?
-5. **Exposure before the gate is enforced.** Every `dated` row without a `date_role_patterns` rule is held. How many current `dated` candidates have no rule or label? I cannot count them without SQL.
-6. **Two valid dates for one period.** Today the first wins silently. I left that unchanged. Should both be held?
-7. **Older admit path.** In checked-in source, `security.reader_job_admit_intakes_v1` casts `date` directly, so one impossible date would fail that job's whole loop. The D74 functions guard the cast. Is that path still called live?
+| Point | Outcome |
+|---|---|
+| Files and part F (stale year) | Released to S2-Build-Reader |
+| SQL twin of the stale-year rule | S1-Build, slot 1. The reader change must not be live long without it, or the equivalence report will differ |
+| Job settings | `public.svc_ondemand_submit_v1` adds `settings.typed.<provider_id> = {context, rules}` |
+| `course_id` | Not known per item. It is optional; the database binds the evidence to its course |
+| Gate | **Report-only in this package.** Nothing reads `typed_candidates` to stop a value. When a gate is approved, it sits before `pipeline.admit_ready_items` |
+| Exposure | No date-role rule exists live. Enforcing now would hold all 4,520 ready or judged intake keys, across 40 providers |
+| Older admit path | Reachable live. The reader no longer emits an impossible date, but readings already stored keep theirs, so the cast still needs its SQL guard |
+
+**Open:**
+- **Two valid dates for one period:** S1-Build recommends holding both. Product decision for the Platform Admin. The reader still keeps the first.
+- **Gateway:** `cloudflare/reader-burst/src/index.ts` must pass `typed` through. It is outside the recorded claim, so the change is in its own file, [`gateway-pass-through.patch`](gateway-pass-through.patch), applied after the reader patch. Without it, typed records cannot be requested by a job.
 
 ## Evidence
 
 | Check | Unchanged `9d7b9903d` | With the patch |
 |---|---|---|
-| New regression spec (16 cases) | First version (14 cases): 0 pass. Cases 1 to 5 are faults in existing code; the rest need the new module | 16 pass |
+| New regression spec (17 cases; 18 with the gateway patch) | First version (14 cases): 0 pass. Cases 1 to 5 are faults in existing code; the rest need the new module | 17 and 18 pass |
 | S2-Reader's stale-year regression (13 cases) | 6 | 13 |
-| Existing specs that read these files | 179 pass | 179 pass, none edited |
+| Existing specs that read these files or the gateway | 231 pass | 231 pass, none edited |
 | Strict type check of the four modules | not run | clean |
 | Container `/fields-v1` handler, mixed page | not run | Reading identical with and without `typed`; 1 fee and 1 intake are candidates, 1 impossible date and 1 event are held |
 
