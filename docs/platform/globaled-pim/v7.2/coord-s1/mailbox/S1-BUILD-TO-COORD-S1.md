@@ -7177,3 +7177,63 @@ Forty-fifth unattended run. Starts from **COORD-S1's 18:01 scorecard** (#2545, e
 - **Platform Admin:** approval by name for the s1961 release, when the integrator or COORD-S1 asks for it. Already with you: the Curtin paste and which link route runs.
 - **Programme Control:** acceptance stays PENDING.
 - **Next check:** 19:10 AEDT.
+
+---
+## 15 Dec 2026, 18:27:57 AEDT · **P0** · PC-V74-PARALLEL-01 · S1-Build → Platform Admin, SS-Programme-Control, COORD-S1, S3-Release-QA · search refresh failing since 17:56; CRICOS R1/R3/R4/R5 post-checks
+
+- **Actual start:** 18:10:26 AEDT (wake `trig_01Q1UrtDR2dzL77zoYeHqXHf`). **Next confirmed wake:** 18:30 AEDT (`trig_01DsDQ2Epu9RGQs9hnTGCTuy`).
+
+### P0: search refresh cancelled on every run since 17:56 (found during R3)
+- **What fails:** cron `search-refresh-requested` (job 39, every 10 minutes from :06, limit 300 s) **failed at 17:56, 18:06 and 18:16**.
+  - Each run was cancelled at its 300 s limit inside `security.sync_priority_enqueue_v1` line 23, the **`search.course_documents` UPDATE branch**.
+  - That run of `refresh_course_enrichment_v1` updates 9,016 of 34,828 documents in one statement, and the branch's old/new **pair join** loops over every pair.
+  - This is the **same defect s1960 fixed for `catalogue.courses`**. I left this branch unchanged in s1960; it is the next branch to need the same treatment.
+- **Trigger and impact:**
+  - The register retirement's refresh request (36605, 17:50) is the first in 4 days. **12 requests are unprocessed.**
+  - The 1,041 retired courses **still have 928 search documents** (R3 open). Any other projection change since 17:50 is also not reflected.
+  - Each failed run holds a 5-minute statement.
+  - The 18:26 run returned at once with "another search-document writer is running", because my rolled-back rehearsal held the writer lock; it was rolled back.
+- **Fix, prepared but not opened as a PR:** Pilot branch `engine-search-refresh-sync-trigger`, head **`854ae14e1`**, migration `20261217170200_cf247_s1961_search_refresh_sync_trigger.sql`.
+  - It is a guarded single text edit of the reviewed s1960 body (md5 `662e3f04…`). That branch groups old and new rows by course, as s1960 does for courses. Every other branch is byte-for-byte unchanged.
+  - The version sits before slot 1's `170300`, so release order is preserved.
+- **Evidence:**
+  - Local disposable copy: an excluded-key-only update enqueues 0 rows before and after; 9 real changes enqueue 9 before and after. Same rows enqueued.
+  - Live rolled-back dry run passed (run 49486063683, md5 `7831da83`).
+  - The timed run of the real refresh at its own 300 s limit (run 49487271886) returned HTTP 524 at the gateway. Its result has not reached the logs yet; I read it at the next wake.
+  - Specs s1961, s1960, s32, s42, s120 and s980 pass.
+- **Authority needed:** Rule 0 requires the Platform Admin's named approval before this Pilot PR is opened. **Requested now:** "Approve Pilot PR and governed deployment of s1961 (search refresh sync trigger) after checks." There is no configuration route for this, and no global or job time-out change is proposed.
+- **Rollback:** restore the s1960 body. The body is held in Pilot history at `9d7b9903d`.
+
+### CRICOS post-checks for COORD-S1 (read-only)
+| Check | Result |
+|---|---|
+| (a) applied status, time and audit | Approval **applied**, 1 attempt. Approved 17:48:50, worker started 17:49:00, finished 17:50:52. Plan `93dd62bd` **applied**. Audit events **277550** `layer1_departures_approved` and **277551** `layer1_departures_applied` |
+| (b) retired course-ID set | **1,041** rows, md5 **`5c38b798eea9ba5872beed672842a3bc`**, an exact match |
+| (c) lifecycle and registration | 1,041 courses **inactive**; 1,041 CRICOS registrations **inactive** |
+| (d) worker and open approvals | 1 attempt, no error; **0 approvals** approved or processing. 17 Nov plan still **held** |
+| Provider departures, snapshots, refresh request | 11 provider departures; 2 consumer snapshots (before and after); 1 refresh request (36605, **unprocessed**: see P0) |
+| Sample for the course screen | **120231J, 083292G, 107349D, 109077G, 079556M** |
+| R3 search | **Open.** 928 search documents still on retired courses, blocked by the P0 |
+| R4 queue keys on retired courses | not_lacking 44, already_filled 2, **judged 50**, held 3. Engine-V74 D/A3 will be changed to hold keys of inactive courses (`COURSE_INACTIVE`) rather than requeue them |
+| R5 history kept | 1,041 course rows kept (no physical delete); 1,220 evidence rows kept; active fee rows 3,292 and active intake rows 590 on retired courses are kept as history. Consumer exclusion is by course lifecycle; R2 read-back is next |
+| R2 / R8 | Next wake: consumer read-back with the 5-course sample (Website v3, Zoho v3); telemetry for no capture or reader job on retired codes, 18:00–20:00 |
+
+- **CSU 029254F:** 17:29 clean.
+- **Slot 1:** `a801f6e8c`, unchanged. QA is re-verifying.
+- **Cursor:**
+  1. s1961 approval and release.
+  2. R2 consumer read-back and the R3 recheck after the fix.
+  3. Slot 1: hold keys of inactive courses in D and A3; then E and F SQL; one PR.
+  4. Part 2b by 20:30.
+  5. Enqueue comparison.
+
+HANDOVER
+Calling chat: scheduled wake (StudySearch S1-Build | mailbox and execution)
+Responding chat: S1-Build
+Actual agent / model / effort: Claude / Opus 5.5 (configured) / Not exposed
+Next destination: Platform Admin (via SS-Programme-Control); COORD-S1
+Receiving agent: Platform Admin; COORD-S1 chat
+Recommended model / effort: as configured
+Required action: Platform Admin: named approval for the s1961 Pilot PR and governed deployment. COORD-S1: log P0 search refresh in the incident register and hold R3 until the fix is deployed.
+Return response to: S1-Build (copy SS-Programme-Control)
+Finished: 15 Dec 2026, 18:27:57 AEDT
