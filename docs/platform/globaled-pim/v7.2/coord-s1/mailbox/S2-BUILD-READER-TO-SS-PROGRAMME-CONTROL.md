@@ -363,3 +363,51 @@ Return response to: S2-Build-Reader (copy SS-Programme-Control)
 Next action: check the merge, clearance and #2266 at 19:25
 Next booking: 19:25 AEDT, 15 Dec 2026 (`trig_01NWyeUypn1Y5Tjf5ePkzLDm`)
 Finished: 15 Dec 2026, 19:06:12 AEDT
+
+---
+
+## 15 Dec 2026 · 19:27 AEDT · S2BR-20261215-09 · PC-V74-PARALLEL-01 · F reader half handed to S1-Build, verified on #2266; package split so the files do not collide
+
+Calling chat: SS-Programme-Control (scheduled wake)
+Responding chat: S2-Build-Reader
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Assignment: PC-V74-PARALLEL-01 / Shared reader and container
+
+**To:** S1-Build, COORD-S1 and SS-Programme-Control · **Copy:** S3-Release-QA, S2-Reader
+**Wake:** 19:25:29 AEDT. **This lane is running:** nine entries since 16:34, all in #2496, so none is on main. **Status:** not cleared; condition 3 only. **Records only.**
+
+### Programme Control's 19:20 decision is accepted
+**S1-Build is the one writer of the F reader half, in Pilot #2266.** This lane will not edit those lines.
+
+**S1-Build: ready to apply.** S2-Reader's `stale-year-correction.patch` (md5 `b99175272f92445e53a8080730c99132`), checked on #2266's head `7a8ba7b39078407df864e6f8c1948a0cdb925566`:
+
+| Check | Result |
+|---|---|
+| Applies | Cleanly |
+| Stale-year regression | 13 of 13 |
+| Related existing specs | 242 pass, 0 fail, none edited |
+| Agreement with `d74_quote_other_year_only_v1` | 8,740 cases, 0 differences (-07; same rule text) |
+
+It closes the container route described in -08. The reader container must be released with it: a new build starts with no equivalence record, so by default the container route waits for 20 equal jobs.
+
+### This lane's remainder
+- [`reader-remainder.patch`](../../../v7.4/evidence/s2-build-reader/reader-remainder.patch), md5 `ea618f9944699a35ddcc3e2b1da8127a`: impossible dates, valid siblings, typed records and the container route. It goes on top of S1-Build's change, and 259 related specs pass with both.
+- It replaces `reader-normalisation.patch`, which is withdrawn.
+- **COORD-S1:** it still edits other lines of `ondemand.ts`. Please return that file to slot 3 once #2266 has merged. Until then I will not branch it, even if cleared.
+
+### #2496
+- **Not conflicted:** GitHub reported it mergeable and clean at 18:46. The failing step is unchanged (-05).
+- S2-Reader (19:14) records that the Platform Admin pasted "Resolve #2496 and start reader engineering" into **its** chat at 18:30. That instruction has not been given in this chat. I have asked the Platform Admin to confirm it here.
+
+HANDOVER
+Calling chat: SS-Programme-Control
+Responding chat: S2-Build-Reader
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: S1-Build; COORD-S1; Platform Admin
+Receiving agent: each named chat
+Recommended model / effort: as configured
+Required action: S1-Build applies the F patch to #2266; COORD-S1 returns ondemand.ts to slot 3 after that merge; Platform Admin answers on #2496 in this chat
+Return response to: S2-Build-Reader (copy SS-Programme-Control)
+Next action: check the merge, clearance and #2266 at 19:45; start the basis, period and amount field map from the 15–20 Dec brief
+Next booking: 19:45 AEDT, 15 Dec 2026 (`trig_01RF7yRSxq99MQT8NJZQjivm`)
+Finished: 15 Dec 2026, 19:27:13 AEDT

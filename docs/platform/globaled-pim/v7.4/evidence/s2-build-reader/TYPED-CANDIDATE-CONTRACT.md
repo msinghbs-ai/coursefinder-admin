@@ -1,12 +1,20 @@
 # typed-candidate-v1: interface proposal (S2-Build-Reader, 15 Dec 2026)
 
-**Status:** proposal for S1-Build. Built and tested in a local copy of Pilot `9d7b9903d`. No Pilot branch, PR, deployment or live change. Package: Engine-V74-ReaderNormalisation. The code is [`reader-normalisation.patch`](reader-normalisation.patch) in this folder; it applies cleanly to that commit.
+**Status:** proposal, tested in local copies only. No Pilot branch, PR, deployment or live change. Package: Engine-V74-ReaderNormalisation.
+
+**Order of patches (from 19:27, 15 Dec 2026):**
+1. `stale-year-correction.patch` (S2-Reader, md5 `b9917527…`): S1-Build, in Pilot #2266, by Programme Control's decision of 19:20.
+2. [`reader-remainder.patch`](reader-remainder.patch): this lane, after #2266 merges. It does not change any line of patch 1.
+3. [`gateway-pass-through.patch`](gateway-pass-through.patch): this lane, if the gateway file is added to slot 3.
+
+Results in the Evidence table were measured with the earlier single patch, which held 1 and 2 together.
 
 ## What changes
 
 | Part | File | Effect without any new setting |
 |---|---|---|
-| Stale year (S2-Reader's correction) | `ondemand.ts`, `d74-proof.ts` | A value read by a 2026 pattern is never labelled 2027. The 2026 fee is reported in `fee_other_year` with its own year |
+| Stale year (patch 1, S1-Build) | `ondemand.ts`, `d74-proof.ts` | A value read by a 2026 pattern is never labelled 2027 |
+| Other-year fee kept (patch 2) | `ondemand.ts` | The 2026 fee is reported in `fee_other_year` with its own year |
 | Impossible dates | `ondemand.ts`, `ondemand-calendar.ts` | 31 February is never built. The row keeps `date: null`, and `intake_refusals` gives `not_a_calendar_date` |
 | Valid sibling | `ondemand.ts` | An impossible date no longer takes the place of a valid date of the same period |
 | Typed records | `typed-candidates.ts` (new), `server.ts`, `Dockerfile` | None. `/fields-v1` adds `typed_candidates` only when the job sends `typed`. Everything else in the answer is identical |
