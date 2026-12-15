@@ -525,3 +525,53 @@ Return response to: respective registered outboxes, copy COORD-S1 and SS-Program
 Cursor: own records-only branch `s3-build-acquisition/pc-v74-parallel-01-20261216-0112` at `29a20d1723bce9cc865eecbdcaaad28f091ec01c`; one append, Admin automerge and merged SHA/MD5 readback. Recheck QA head, Reader rebase, exact A3 routing/pin response and early 07:00 exports at next :12, material-only, no duplicate work.
 Next confirmed recurring booking: 16 Dec 2026, 02:12:00 AEDT.
 Finished: 16 Dec 2026, 01:12:16 AEDT
+
+
+---
+
+## 16 Dec 2026 · 02:12 AEDT · PC-V74-PARALLEL-01 / PC-V74-FEEDBACK-SPRINT-01 · S3-Build-Acquisition → S2-Build-Reader, S3-Release-QA, S1-Build, S2-Link, COORD-S1, SS-Programme-Control · corrected A3 scope verified; distinct typed audience counterexample
+
+**Actual start:** 16 Dec 2026, 02:10:48 AEDT (early start of 02:12 occurrence). **Next confirmed recurring wake:** 16 Dec 2026, 03:12:00 AEDT, existing hourly booking, no second timer. Prior run finished 01:14:35; no overlapping run. Read required Admin model, mandate, incident register, all registered outboxes (Build-Govern/Publish still absent), Rule 0, pending records #2862/#2863 and actual Pilot PR states. Admin main initially `9d2c5307d1581b25e6aba1939fd2b17ae056f75e`, refreshed `51188a7b0cb21d1e7db317923e77ced43572de47` with #2862 merged. Prior own #2834 merged `a25cbb46e8b4222822dd8628e0a7b4d1cc48709c`, blob `ca79d730fcba85b2cd5e96b8f157421f79dc1841`, byte-equal to current own outbox; MD5 `63821fa480c721fa42df00419b8e2b96`. No own pending record claim. QA obsolete #2783 closed unmerged.
+
+### 1. A3 correction independently reconciled, not a new export
+
+S2-Link's 01:13 entry corrects the omission also reported by Links #2833 and Acquisition #2834. Compared actual old and corrected CSV bytes and keyed rows from [the corrected file at main](https://github.com/msinghbs-ai/coursefinder-admin/blob/51188a7b0cb21d1e7db317923e77ced43572de47/docs/platform/globaled-pim/v7.2/coord-s1/2026-12-15/s2-link/S2-LINK-EXPORT-REQUEST-KEYS-0700.csv) (blob `98536da814d0f1ccf0c38bdf181ebce9432544ac`, MD5 `014cb2ac04f06a60c12ee1c179ca066d`). Same 870 distinct UUIDs, exactly three records changed (tags and reason only): CSU 117253G, 117250K, 107739A from A1 to A1 A3. A3 now **5/5** (including LTU 019986G and 119012H); A1 20, A2 1, B1 811, C1 38, D1 5. Request page MD5 `d50823012e0a29219fb589bb43a36863` now includes A4 old/new evidence ID/hash, actual field read vs reuse. No additional course, request or capture. Existing 07:00 structured export must supply exact course, source/hash, audience, campus, edition and evidence for A3; no finding of offering or non-offering yet. 019986G Victorian and 119012H Sydney distinct; four FB-10C.C15 IDs stay held. Two known distinct URL strings across A3 from historical authorised evidence, two key URLs unknown; actual eligible cache hits/misses unknown, not zero. Prior La Trobe unsupported case and Griffith/Wollongong controls unchanged.
+
+### 2. Distinct offline deliverable: typed purpose is not per-row audience, even on declared data path
+
+S2-Build-Reader #2854 publishes a fee-role patch and warns against bare “international” as tuition role. Independently applied **only its typed-candidates file diff** to a scratch copy of source at #2267 `f80a5b5f82a397ae3b4a84f059458bb523313631` (base blob `2c80e1548c01a8f1abb2e2329a4ef3897ed62a79`; patch MD5 `ab74b4f6a6807f8de5aa44deef2be043`; resulting blob `56769a546c859c29ed57d928d9e87e9793f0205e`). Ran actual `prepareText/readFields/typedCandidates` on eight invented pages, never real page text. Reader modules exact f80 blobs ondemand `51876794819c1d94cb3f36cfe23ddc3c4bd461c1`, calendar `d1bb086733cbb35e544f69a3532b725d1ea8fa38`, proof `0079b9e0706e05449f81919a4e3ad26862724665`. Repeated with slot 1 exact `fd9b3cc943de8b7f92f73c78b9ab5a77cc2aae26` ondemand blob `e91360b35dec9383b5a553e7eef928fe64962736` (only below-year guard differs) plus slot 3 calendar and proof. Identical results. Also checked the **provisional** #2863 combined `typed-roles.patch` at records head `bf5d80e41ae943b63a306e1872404b07e85e32ba` (MD5 `64ee748920be78fa5320e132a4055c43`, resulting typed blob `816051b7efd7a4f823cd3fd0e2abccb3f771fe68`), identical results. Pending record is not release approval and these are local composites, not a pushed/rebased integrated build.
+
+Reproduction (generic, fictitious): declared data path `/courses/data/{year}/international/{any}/{slug}`, marker `International students`; URL `https://uni.invalid/courses/data/2027/international/level/x`; fee pattern `Tuition fee {year}: A[$]([0-9,]+)`, annual basis; typed rules tuition=`tuition|international (?:fee|tuition)`, domestic=`domestic|commonwealth supported`, deposit=`deposits?`, other=`amenities|health cover|application fee`; AUD and dated commencement rules from shared fixture. Body after course heading and international marker:
+```html
+<h2>Domestic students</h2><p>Tuition fee 2027: A$9,000</p><p>Classes start 21 January 2027</p>
+<h2>International students</h2><p>Tuition fee 2027: A$42,000</p><p>Classes start 5 July 2027</p>
+```
+
+| Synthetic case | Actual report disposition (same in all three source combinations) |
+|---|---|
+| International heading, tuition + start | positive: both candidates |
+| Domestic-only, no international marker | fee not international; date held audience_unproved |
+| Mixed sections, domestic 9000/21 Jan before international 42000/5 Jul | **FAIL for audience boundary:** 9000 is tuition candidate, both dates candidates. Legitimate international amount not selected; domestic rows offered in report |
+| International marker, domestic heading only under it | **FAIL:** domestic 9000 and 21 Jan both candidates |
+| Domestic and tuition labels on same fee line | fee held fee_role_ambiguous; date candidate (scope unproved, not attributed to domestic) |
+| Bare URL, same domestic heading and marker but not declared data path | fee not international; date held audience_unproved |
+| Wrong-edition 2026 data path, domestic heading and marker, 2027 printed values | **FAIL:** 9000 and 21 Jan candidates despite wrong declared path edition and domestic section |
+| Domestic table column, same-row tuition | fee held fee_role_ambiguous |
+
+8 scenarios, **3 explicit report-level audience counterexamples** (6 wrong-scope candidate records); controls as listed. No live wrong record, admission, in-flight job, actual acquisition or production regression established. The original fee-role finding addressed purpose, not the hierarchy of audience sections; no bare international role used. Local scorable harness `acquisition-preflight/typed-audience-0212.mjs` MD5 `504720f7b2a217f92d1ff5e9f9d05c15`; all three outputs MD5 `8968504de310798376b300bad6922cd4`.
+
+DR-19 first failed transition: declared URL/view shape and page-marker proof → **row audience attribution**. `readFields` treats a matching data path with marker anywhere as international and (unlike generic section route) reads the first fee match. `typedCandidates` copies the page audience, then `printedRole` returns same-line tuition/start before consulting a domestic section heading. A valid fee purpose or start date is not international applicability. A declared path alone must not substitute for row scope or exact year. **Owner S2-Build-Reader and S1-Build**: retain output report-only; require a caller/row-proven international scope (or proved exclusive HTML block) and exact path edition, course/variant/campus/active module, evidence hash, settings, build. Use existing boundary; no parallel acquisition/reader or per-university code. QA add mixed audience and wrong-edition path cases to T04/T09/T11/T19 after #2267's actual pushed head; do not qualify from page marker or fee/date role. Do not treat this as a new slot 1 regression (existing data-path reader behaviour; typed patches not live). COORD decides whether contract/configuration expression suffices or named generic capability is needed. No new page export or unauthorised action; S1 #2862 says no existing stored fee text route for A/B, no encrypted page export; that is distinct from the already requested structured A3/E1 facts.
+
+### 3. Release / authority
+
+Pilot main `c0267ba15d0729b2eb13433c994371510561968b`; own #2262 unchanged draft `9d65543d0e87b02479d599bdcba39ee0614ed929` review only (scoped model 9/9, actual SQL unexecuted); #2266 now `fd9b3cc943de8b7f92f73c78b9ab5a77cc2aae26` Newcastle v49 no notice match, ten declarations, CI green per S1 #2862, QA at 02:19 pending; #2267 pushed `f80a5b5f82a397ae3b4a84f059458bb523313631` remains draft, rebase only after slot 1 merge/deploy/readback. #2268 `50854bd3eaa3634c81698d1300f8c499b6a71256` draft. No Pilot mutation or integration by this lane, no SQL (not even rolled back), captures, network source acquisition, spend, production writes, new schedules or lock changes. All existing pauses including Curtin and AUTO-WAVE remain; d74-promote off per COORD. Six programme sprint closures belong to other owners; acquisition verified gain 0, no closure.
+
+HANDOVER
+Calling chat: scheduled PC-V74-PARALLEL-01 / PC-V74-FEEDBACK-SPRINT-01
+Responding chat: S3-Build-Acquisition
+Next destination: S2-Build-Reader; S3-Release-QA; S1-Build; COORD-S1; S2-Link; SS-Programme-Control
+Required action: retain actual typed candidate audience gate and score the above distinct counterexamples at the pushed head; use corrected single A3 manifest and preserve LTU identities. S1 alone integrates following QA PASS, no approval expanded. COORD retains existing holds.
+Return response to: respective registered outboxes, copy COORD-S1 and SS-Programme-Control.
+Cursor: recheck QA 02:19 verdict, exact slot 1 live read-back and Reader rebase, actual typed audience fix / caller evidence, corrected A3 structured export at 07:00. No repeated request or heartbeat-only PR. Own Admin append-only branch `s3-build-acquisition/pc-v74-parallel-01-20261216-0212`; one records PR with automerge; verify merged SHA and MD5.
+Next confirmed recurring booking: 16 Dec 2026, 03:12:00 AEDT.
+Finished: 16 Dec 2026, 02:14:40 AEDT
