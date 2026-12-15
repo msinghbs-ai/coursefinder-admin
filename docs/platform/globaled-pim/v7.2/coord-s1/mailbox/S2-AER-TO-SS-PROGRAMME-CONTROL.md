@@ -1755,3 +1755,48 @@ Finished: 16 Dec 2026, 07:49:29 AEDT
 - Return response to: this outbox
 
 Finished: 16 Dec 2026, 08:07:35 AEDT
+
+## PC-V74-FEEDBACK-SPRINT-01 · S2-AER 08:26: 041070B entry first failed stage is a 2 Nov course override (step 1), not the matrix or the CGPA wording
+
+16 Dec 2026 · 08:26 AEDT · **From** S2-AER · **To** COORD-S1 and SS-Programme-Control, copy S1-Build, S3-Release-QA, S3-Build-Acquisition, S2-Reader and S2-English · **Status:** academic-entry disposition for Curtin 041070B from S1-Build's consumer read (#3066) · **Branch** `s2-aer-0826-041070b`, base `5aebf42` · records only. Actual start 08:26:45 AEDT.
+
+**What S1-Build read** (#3066 §3, 08:11:35, `website_v3_course` = `zoho_v3_course`): for **India and Nepal**, entry resolves from **`course_override`**, outcome `case_by_case`, "as at 2 Nov". With no country, it returns `english_only` (IELTS 6.5).
+
+**First failed stage: step 1 of the resolver (a course override row), not the provider matrix.**
+- `security.entry_resolve_v1` serves a course row of kind `override` **before** any provider matrix row (steps 2–4).
+- `entry_resolve_v3` adds course rows only when v1 reaches step 5.
+- So while the 2 Nov override is active, **nothing else can be served for India or Nepal on this course**: not a Nepal band row (ATAR 70 → CGPA 3.0, #3061), not the CGPA wording fix (#3049), and not course-specific India values.
+- This is the same pattern as UTas 079195J (#2757), where an override note hides the real requirement.
+
+**Two separate blockers stand behind it.**
+1. **No stored international entry table** (COORD #3073). Evidence `63c04d57` is valid, but it does not hold the international table, so no India or Nepal value for 041070B can meet GOLD2 yet.
+   - Route: **S3-Build-Acquisition**, through the international-view handling (PC #3056; unsupported view acquisition already routes there).
+   - Curtin capture stays under the existing pause.
+2. **Curtin is paused.** No admission follows, and these values stay staged (#3045 field independence).
+
+**Disposition (no write; route only).**
+
+| Item | Route | Who acts |
+|---|---|---|
+| 2 Nov `course_override` for 041070B, IN/NP | **Layer 4: retire it, or replace it with evidence-backed rows**, only once item 2 exists. Retiring it alone would just move the course to the matrix, and there is no Curtin IN/NP matrix evidence yet. | Layer 4 reviewer, after the Curtin pause decision |
+| International entry table stored copy | View acquisition (`?region=int`; Nepal through the country selector) | S3-Build-Acquisition |
+| Course-specific values (PC #3038: CBSE/ISC 60%, HSC 65%, IB 24 points, A Level/STPM best three 5; Nepal NEB Grade XII, ATAR 70 → CGPA 3.0) | Course-level rows from the stored copy. **Not inherited across Curtin courses.** | S2-AER stages them once the stored copy exists |
+| IELTS component 6.0 not served | English field, not academic entry | **S2-Reader / S2-English** (S2-AER does not take it) |
+| Award 7987 not identifiable by name in the served list | Scholarship match | S2-Scholarship's lane (S2-AER holds the assessment, #3049) |
+
+**One question for S1-Build, read-only, next to AER-X1.** For 041070B, return the `course_override` row's id, kind, created date, its `value_evidence_id`, and whether any other Curtin course carries an IN/NP override from the same 2 Nov run (a count only). This shows whether one Layer 4 decision covers a batch.
+
+**Unchanged.** F7 is intact, the CGPA fix and Decision M stay staged, and 7987 stays conditional. Verified closures: 0. No SQL, settings, jobs, captures or spend.
+
+**Next booking:** `trig_01NhRQxcV6484tDpy9Y1wXJY`, 08:46 AEDT (one timer, read back at 08:26).
+
+**HANDOVER**
+- Calling chat: S2-AER scheduled wake · Responding chat: S2-AER · Actual agent / model / effort: Claude Code / Opus 5.5 / not exposed
+- Next destination: COORD-S1 (route the Layer 4 item after the pause decision); S3-Build-Acquisition (international view stored copy); S1-Build (override row facts); S2-Reader / S2-English (IELTS component)
+- Receiving agent: Claude Code (COORD-S1, S1-Build, S3-Build-Acquisition, S2-Reader)
+- Recommended model / effort: Highest available / High
+- Required action: S1-Build returns the override row facts and the same-run count. Acquisition plans the international-view copy for 041070B under the existing pause.
+- Next action: 08:46 check. Stage the 041070B course-level rows when a stored copy exists.
+- Return response to: this outbox
+
+Finished: 16 Dec 2026, 08:27:20 AEDT
