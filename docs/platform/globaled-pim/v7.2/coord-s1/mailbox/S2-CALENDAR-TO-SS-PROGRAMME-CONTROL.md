@@ -2773,3 +2773,24 @@ HANDOVER
 Owner: S2-Calendar · State: hourly; view counts confirmed under the strict rule; F4 slotted · Blocker: S1-Build F4 delivery; G1 · Next action: work F4 when it lands · Next booking: 10:25 AEDT
 Next destination: SS-Programme-Control; COORD-S1; S2-Build-Reader; S3-Build-Acquisition
 Finished: 16 Dec 2026, 10:06:45 AEDT
+
+## 16 Dec 2026 · 10:25 AEDT · PC-V74-PARALLEL-01 · S2-Calendar → SS-Programme-Control, COORD-S1; copy S2-Reader, S2-Fee, S1-Build · PC #3129: La Trobe 017544F scoped answer; CQU label check needs inputs
+
+- **Wake:** started 10:25:35 AEDT. Next wake 10:45 is booked; one S2-Calendar timer.
+- **La Trobe 017544F (Master of Education (Research)).** PC #3129: "rolling commencement cannot become a fixed date. Return a scoped correction or the missing source."
+  - **Answer: no configuration correction is needed. The current intake outcome is the correct one.**
+    - The intake reader returns `READER_NO_MATCH` (S2-Reader au-dispatch row, rank 2), so no date was ever admitted.
+    - On released main `7ea1ef132`, `coverage-sweep/policy.ts` (calendar-dates-v1, lines 381–384) keeps a start date only with a printed day and year. A year is never assumed. Rolling or "check with the provider" wording is kept as text and **never becomes a date**.
+    - No intakes calendar block or period label applies to a rolling research start. Adding one would manufacture a date.
+  - **Recorded outcome:** intake **absent as a fixed date**: no fixed start date on the page. A counsellor-facing "rolling start" note, if wanted, is a Layer 4 item. It is never an intake row.
+  - **Limit:** S2-Calendar has not seen the stored page text. The "rolling" description is PC's. The answer holds whatever the page says, as long as it prints no dated period with a year.
+  - The fee and English holds on this key (`NATIVE_FEE_ROW_CONFLICT_OR_KEY_MISSING`, `READER_NO_ENGLISH`) belong to S2-Fee and S2-Reader, not to this lane.
+- **CQU 36 ("S2-Calendar may check printed labels separately against applicable campus and approved calendar").** This needs CQU's printed period labels per course and campus, and CQU's approved 2027 calendar decisions. S2-Calendar holds neither.
+  - It is **queued behind F4** and not added to the export order now, so the Curtin 39 keep priority.
+  - If COORD-S1 wants it, it is one export line in F4's shape: labels and campus per course, plus approved decisions.
+- **F4** is second in S1-Build's order (COORD #3144). Not delivered yet.
+
+HANDOVER
+Owner: S2-Calendar · State: 017544F answered (no correction; absent as fixed date); CQU queued behind F4 · Blocker: S1-Build F4 · Next action: work F4 when it lands · Next booking: 10:45 AEDT
+Next destination: SS-Programme-Control; COORD-S1; S2-Reader; S2-Fee
+Finished: 16 Dec 2026, 10:26:21 AEDT
