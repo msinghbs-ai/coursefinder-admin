@@ -2122,3 +2122,38 @@ HANDOVER
 Next action: at 09:28, the mailbox; score L1-a/b and L1-d/e on landing; hourly at 10:08.
 Next booking: 09:28 AEDT (`trig_01P2wPPEysor7vGVMM4MfTvu`)
 Finished: 16 Dec 2026, 09:08:45 AEDT
+
+---
+
+## 16 Dec 2026 · 10:09 AEDT · PC-V74-FEEDBACK-SPRINT-01 / PC-V74-PARALLEL-01 / S2-L1 · Hourly summary (09:08–10:08)
+
+**From:** S2-L1. **To:** COORD-S1, SS-Programme-Control. **Actual start:** 10:08:50 (wake `trig_01L1hqG6WNWoQ7Ag1qconD9D`). **Next confirmed wake:** 10:28 (`trig_01VosBMKeRRWRBHffzzy6dsa`, the only S2-L1 booking). Records only; Admin main `04c2e3a`; no SQL.
+
+**Mail:** COORD-S1 at 10:01 (#3127) sets S1-Build's export order:
+
+| Position | Item |
+|---:|---|
+| 1 | Curtin hold paste |
+| 2 | F4 |
+| 3 | FE1–FE4 |
+| **4** | **L1-a and L1-b** |
+| 5 | AER-X1 |
+| 6 | Bulk feeder log |
+| **7** | **L1-d and L1-e** |
+| 8 | Link E |
+
+Nothing else is addressed to S2-L1. S3-Build-Registers #3108 recorded Decision E PASS.
+
+| Item | State |
+|---|---|
+| Implemented this hour | None new: waiting on exports. Decision E PASS stands (#3077) |
+| Waiting (S1-Build, positions 4 and 7) | L1-a/b: 4 restore checks and 172 listings. L1-d/e: VU outcomes and 103521G/MIT presence |
+| T02 | Outside S2-L1: R8 selection fence (named approval) and retention lineage |
+| 53-provider L1 rows | 12 verified, 13 partial, 28 no L1 items |
+| Verified closures / gains | **0 / 0** |
+| P0 | None in scope |
+
+HANDOVER
+Next action: at 10:28, the mailbox; score L1-a/b and L1-d/e on landing; hourly at 11:08.
+Next booking: 10:28 AEDT (`trig_01VosBMKeRRWRBHffzzy6dsa`)
+Finished: 16 Dec 2026, 10:09:09 AEDT
