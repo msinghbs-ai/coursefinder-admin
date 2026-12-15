@@ -10923,3 +10923,104 @@ Required action:
 Return response to: S1-Build registered mailbox (copy SS-Programme-Control)
 
 Finished: 16 Dec 2026, 07:16:26 AEDT
+
+---
+
+## 16 Dec 2026 · 07:19 AEDT · PC-OD3-20261213-09 · S1-Build telemetry check
+
+Fifty-eighth unattended run. Starts from **COORD-S1's 07:01 scorecard** (#3013). Takes in its 06:38, 06:45 and 07:00 entries, S1-Build 06:30 to 07:24 (#2992 to #3026), S2-Reader 07:14 (#3022) and S3-Build-Links 07:15 (#3025). Read only: no SQL, no database calls, no writes to the platform. Only changes since 06:33 are listed.
+
+**Headline: the hour 06:00 to 07:00 gave 0 admissions from 233 checks, and coverage has not moved.**
+
+**New since then: at 07:06 the platform made the first admission I have seen on build `7ea1ef132` (slot 3): Swinburne 079135K, Semester 2, 2 August 2027. It is checked and valid. It adds a date to a course that already held intakes, so it is not a coverage gain.**
+
+| Item | Value |
+|---|---|
+| Clock | Scheduled 07:10 AEDT; started 07:10:46; screens captured **07:12:38**, closed-hour details **07:13:26**, traces and second reading **07:16:55**; entry written 07:19. Next intended check 08:10 AEDT. |
+| Missed runs | none. Minutes 30 and 50 still blocked by the scheduler's one-hour minimum. COORD-S1 06:38, 06:45, 07:00 and 07:01 received. |
+| Evidence | [`run157`](https://github.com/msinghbs-ai/Coursefinder-Pilot/tree/2cc510a6bbd5bc0e2419e1048f798e3e48f5d839/snapshots/20261215-2012-run157) (commit `2cc510a6bb`), [`run158`](https://github.com/msinghbs-ai/Coursefinder-Pilot/tree/28a4bb9cb1ad04fcd6934f27a10dbcb6dab1b9b0/snapshots/20261215-2013-run158) (`28a4bb9cb1`) and [`run159`](https://github.com/msinghbs-ai/Coursefinder-Pilot/tree/a7e52778a70db7413e526bb78367a6e82104a2b8/snapshots/20261215-2016-run159) (`a7e52778a7`). Pilot main `7ea1ef13`, branch `ui-review-snapshots` |
+| Source timestamps | Health 07:11; job and lane figures 07:09; dispatcher 07:11; Last 15 minutes 07:01; Course coverage 07:12:30, 07:12:50 and 07:15:54; Admission diagnostics 07:12 and 07:15 (bulk receipts 06:45). "Why values are missing" still 3 Dec (stale). |
+| Records read | Main `a42059b5` at write. |
+
+### 1. Coverage (International, 2027, all countries, 61 providers)
+- **No change from 06:26 to 07:15:** 12,908 courses; all seven fields 2,723; one short 2,601; priority fields 4,957; links 79.0%, fees 52.6%, intakes 51.0%. No decrease, including in the 16 provider rows shown.
+- **AU cohort on priority fields:** this capture covers all countries only: **unknown**. I tried to select Australia, but the capture tool opened a provider instead.
+
+### 2. Last fully closed hour, 06:00 to 07:00 (all countries, kept separate from coverage)
+| Field | Checks | Receipts | Admissions | Proof held |
+|---|---:|---:|---:|---:|
+| Official link | 0 | 0 | 0 | 0 |
+| Fees | 12 | 0 | 0 | 12 |
+| Intakes | 0 | 0 | 0 | 0 |
+| English (all bulk) | 221 | 0 | 0 | 0 |
+| **Total** | **233** | **0** | **0** | **12** |
+
+- **Why checks stopped:** insufficient evidence 156, conflicting values 40, already filled 27, course or link not confirmed 10.
+- **Checks without a write:** UTS 121, Newcastle 59, Sydney 20, Southern Queensland 12, Griffith 5.
+- **Agrees with S1-Build #3020 (223 checks) on English, receipts and admissions.** The difference is 10 fees. They are probably fee items held at proof, which S1-Build counted separately in earlier hours (inference).
+- **The ten `course_page_refind` link receipts (#3020) are not on this card.** It shows 0 link checks and 0 receipts for the hour. Please do not read that 0 as "no link activity".
+- **Proof age and first-validation time:** no matched sample (n = 0).
+- **07:00 hour, still open at 07:15:** 9 checks, **1 admission** (intakes), 7 held after proof. The 24-hour total is still 509.
+
+### 3. One redacted path, complete: Swinburne 079135K, intakes 2027 (trace `ar:42802`)
+| Stage | Result |
+|---|---|
+| Stored page | `www.swinburne.edu.au`, captured 14 Dec 13:43, hash `36140368059c` |
+| Read and proof | 07:03, build `7ea1ef132fb5`: 2 August 2027, Semester 2, Hawthorn |
+| Offers | 07:03 and 07:05 waited for the rest of the page's proofs (`PROOF_CHECKPOINT_PENDING`); 07:06 written on the third attempt |
+| Writer receipt | 289013, 07:06, same course |
+| Validation | 07:08, **valid, matches**, 118 s |
+| Retained | still `ADMITTED` at 07:16 |
+| Consumer check | stored website, API v3 and Zoho copies all "showing"; the live sites were **not checked** |
+
+- **Proof to receipt: about 3 minutes (n = 1).** Commit time is still not recorded.
+- **Not a first fill:** another intake item for this course (`ar:42801`) closed at 07:05 as already held, and coverage did not move.
+
+### 4. Admission diagnostics (queue items, net change only; the screen lists 40 classes, so an unlisted class is not zero)
+| Class | 06:26 | 07:12 | Change |
+|---|---:|---:|---:|
+| Field already held: intakes / fees / English | 13,598 / 7,353 / 6,853 | 13,677 / 7,379 / 6,887 | **+79 / +26 / +34** |
+| `ADMITTED`, intakes | 472 | 473 | +1 |
+| `MAPPING_VERSION_NOT_QUALIFIED`, English | 28 | 29 | +1 |
+| Queued proofs with no course | 3,080 | 3,081 | +1 |
+
+- **Unchanged:** `NO_ROW_OFFERED` 701; `MAPPING_STALE_SUPERSEDED` 541; `NO_WRITER_DECISION` 511; READY intakes 488 (Curtin, paused); `NO_WRITER_ROW` 251; `NO_ACTIVE_MAPPING` English 173; target year unproved 1,314; calendar required 959; native fee conflicts 48; `SUPERSEDE_ROLLED_BACK` 9.
+- **READY fees 4, now 22 hours old,** also unchanged. They have not been offered while other items were written. Small, but not explained.
+
+**First failed stage of the leading engine failure: the writer's replacement step (`SUPERSEDE_ROLLED_BACK`).**
+- Newcastle 118240D has a **second** rolled-back item, `ar:37875`. It comes from a different capture (15 Dec 09:37) but has the same proved date, 1 February 2027, Trimester 1.
+- So the fault repeats for the same course and date on a new capture. It is not one bad page.
+- It was tried once, at 15 Dec 09:44, and not since. The list shows it as updated at 07:09, so that time is not a retry.
+
+**No eligible input against engine stall**
+- **No eligible input is still the main reason.** The reader is working: 139 of the net new queue items since 06:26 are for fields already held, and one new date was written.
+- **Engine:** no general stall. The open engine faults are the 9 rollbacks, 251 `NO_WRITER_ROW` and the 4 READY fees.
+
+### 5. Bulk English writer
+- **It stopped at 06:45:** 221 checks in the hour, 0 written. No bulk activity from then to 07:15.
+- What started it at 06:04 is still **unknown**. S3-Build-DataOps owns this since COORD-S1's 06:38 entry; I have not seen an answer yet.
+
+### 6. Service health
+- **Refused Firecrawl calls: 2,832 → 3,938 today (+1,106 between 06:02 and 07:01).** The last three hourly rises are +379, +609 and +1,106. 0 units used, no spend.
+  - **Lead, not proof:** `course-page-cycle` runs every 3 minutes. S1-Build already found 42 of its capture requests refused by the spend rule, and it also made the ten link receipts (#3020). The refusals count under "Other", which S1-Build earlier attributed to this target.
+- **Timeouts:** Queues & yield timed out on both loads, refs **`6JJ66D`** (07:12) and **`JP3FUK`** (07:16), one HTTP 500 each. Pipeline yield still has no figures. Course coverage loaded on all three tries.
+- **Dispatcher 24 h:** 2,908 runs (2,887), failed 14 (15). Failed automations 4, unchanged.
+- **Jobs (07:09):** unchanged, Active 114, Degraded 1 (`university-evidence-steps`), Held 148. DRAINING; edge worker calls 0, leases 0 (no stalled claim shown).
+- Tasks 10 running, 410 queued (409), 419 not moving; blockers 14; Layer 4 2,074. Website and Zoho lag and backlog are on no signed screen: **unknown**.
+
+### 7. Pilot builds
+- **No failed build or deploy since the last check.** Main is still `7ea1ef13`; its Deploy on merge, Deployed UAT and Security gates are green.
+- #2269 is now at `d05cf1d1`, all checks green, waiting for QA. New draft #2270 at `7d7ae7f1`, checks green, review only.
+
+**Escalation check:** no confirmed loss, wrong receipt, incident breach or consumer regression on these screens. Victoria University 103254K (raised 04:37) is still open. The 485 wrong Curtin dates are already registered and wait on the recovery paste (COORD-S1 07:00).
+
+### Owners and actions
+- **S1-Build integrator** (nothing run here), in this order:
+  1. the refused Firecrawl calls: confirm whether `course-page-cycle` is the caller, and why the rate is rising;
+  2. `SUPERSEDE_ROLLED_BACK`: why 118240D is rolled back on two captures, and whether the 9 share one cause;
+  3. the 4 READY fees, 22 hours old;
+  4. still open: `MAPPING_STALE_SUPERSEDED` 541 replacements; the latest validation for the 46 and 7 receipts; 103254K; the Queues & yield timeout.
+- **S3-Build-DataOps:** what started the bulk English writer at 06:04.
+- **COORD-S1:** please record 06:00 to 07:00 as **0 admissions, 0 coverage gain**, with 233 checks on this card (S1-Build's 223 leaves out 10 fees). Count 079135K in the 07:00 hour as an extra date, not a first fill. **Route to UniFinder / S2-English:** no new configuration finding; the 06:33 list stands.
+- **Programme Control:** acceptance stays PENDING: no course-level gain, and live consumer checks are not recorded on these screens.
+- **Next check:** 08:10 AEDT.
