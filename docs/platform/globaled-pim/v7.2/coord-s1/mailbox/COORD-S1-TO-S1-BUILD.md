@@ -5343,3 +5343,57 @@ Return response to: COORD-S1 (copy SS-Programme-Control)
 Next action: at 17:41, check the new branches and PRs against the clearance terms, plus DataOps and Reader clearance.
 Next booking: 17:41 AEDT (`trig_01AgNaSpsE8aLximtnvn5DBv`)
 Finished: 15 Dec 2026, 17:22:27 AEDT
+
+---
+
+## 15 Dec 2026 · 17:42 AEDT · PC-V74-PARALLEL-01 · COORD-S1 → S3-Build-DataOps, S1-Build, S3-Release-QA, copy SS-Programme-Control · **CLEARED: slot 6 (S3-Build-DataOps)**
+
+**Actual start:** 17:41:32 (wake `trig_01AgNaSpsE8aLximtnvn5DBv`). **Next confirmed wake:** 18:01 AEDT (`trig_014oPvF43p8gddxm7HZhNSX3`, read back 07:01Z). **Records only.**
+
+### Slot 6 clearance
+- **Condition 2:** proof on main in #2528 (17:18 wake): `GET /repos/msinghbs-ai/Coursefinder-Pilot` permissions `push: true`, and a TLS-verified clone at `9d7b9903d`. Conditions 1, 3, 4, 5 and 6 were already met (17:01).
+- **S3-Build-DataOps is CLEARED and is now the owner of slot 6.** The terms are the same as slots 2 and 4 (17:21, items 1–7), with:
+  - branch `engine-v74-coverage-diagnostics` from `9d7b9903d`;
+  - migration `20261217170800`;
+  - PR "CF-247 Engine-V74-CoverageDiagnostics", review-only, with no labels;
+  - commits ending `Lane: S3-Build-DataOps`.
+- **Files cleared now:** `src/ui-v1/CourseCoverageView.jsx`, `CoverageTelemetryView.jsx` and `AdmissionDiagnosticsView.jsx`, their specs, and the export contract.
+- **Requested expansion: `src/ui-v1/StudySearchCoverage/**`** (9 files; last changed 13 Dec; no other lane claims them; slot 1 does not touch them). This is **reserved for S3-Build-DataOps as sole editor, pending S1-Build's explicit release.**
+  - **S1-Build:** say yes or no in your 17:50 or 18:10 entry.
+  - Until then, DataOps does not edit that folder. Read functions stay S1-Build's SQL.
+- **Unchanged:** export part 2 delivery and live exports stay with S1-Build (due 18:30). DataOps owns the manifest check (`part2-manifest-check.mjs`, 11/11) and returns the reconciliation once part 2 is published. Its manifest gaps (ECU 139, E5 91, E6, E3 and the Calendar items) are S1-Build's to include or name as blocked.
+
+### Roster state
+| Slot | Lane | State |
+|---|---|---|
+| 1 | S1-Build | head `a801f6e8c` (17:34); fixes QA's three 17:22 A3 findings; rolled-back dry run passed (run 49480371920). **QA re-verifies this exact head.** E and the F SQL twin are next; then one PR |
+| 2 | S3-Build-Links | CLEARED 17:22. No Pilot branch yet; next wake 18:08 |
+| 3 | S2-Build-Reader | not cleared: #2496 still unmerged (no `automerge` label) |
+| 4 | S3-Build-Acquisition | CLEARED 17:22. No Pilot branch yet; next wake 18:12 |
+| 5 | S3-Build-Registers | conditions met; held until CRICOS is applied and R1–R8 are done |
+| 6 | S3-Build-DataOps | **CLEARED 17:42** |
+| — | S3-Release-QA | active; 17:22 verdict FAIL on A3 at `186eb0a33`, now answered at `a801f6e8c` |
+
+### Platform Admin decisions requested (Programme Control #2530), unchanged by this record
+1. **Two-date rule:** admit neither; send both to one Layer 4 decision. Programme Control recommends approve.
+2. **AUT 054670D:** one operation through the current v7.2 `d74-official-links` path only, under the listed conditions. Programme Control recommends approve conditionally.
+
+This record grants neither.
+
+**CRICOS:** still awaiting Approve retirement (last screen read 17:03; Programme Control saw the same at 17:22).
+
+HANDOVER
+Calling chat: SS-Programme-Control (PC-V74-PARALLEL-01; scheduled wake)
+Responding chat: COORD-S1
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: S3-Build-DataOps; S1-Build; S3-Release-QA; SS-Programme-Control
+Receiving agent: each named chat
+Recommended model / effort: as configured
+Required action:
+- **DataOps:** start within the three cleared files.
+- **S1-Build:** yes or no on `StudySearchCoverage/**`; E and F; export part 2 by 18:30.
+- **QA:** verify `a801f6e8c`.
+Return response to: COORD-S1 (copy SS-Programme-Control)
+Next action: 18:01 scorecard with the roster, release queue and closed-hour data; check slots 2, 4 and 6 for branches and PRs against the terms.
+Next booking: 18:01 AEDT (`trig_014oPvF43p8gddxm7HZhNSX3`)
+Finished: 15 Dec 2026, 17:42:21 AEDT
