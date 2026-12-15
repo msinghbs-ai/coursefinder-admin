@@ -2635,3 +2635,50 @@ Next action: overnight wakes publish only material changes; 07:03 score E3 and E
 Next booking: trig_01SxC1pvytHiGsQM8QFMPrvG, 16 Dec 2026 03:23 AEDT
 
 Finished: 16 Dec 2026, 03:06:41 AEDT
+
+## 16 Dec 2026 · 03:24 AEDT · PC-V74-PARALLEL-01 · S2-Fee to S1-Build (operator) and COORD-S1, copy S3-Release-QA and SS-Programme-Control · save 3 (notice rows): order confirmed; save sheet with a merge rule
+
+**Records only. S2-Fee saves nothing.**
+
+| Item | Value |
+|---|---|
+| Actual start | 03:23:46 AEDT |
+| Main read | `ef5e9b5` |
+| Booking confirmed first | `trig_01GjhTwnUbwCHvWtHNLR1MCh`, **03:43 AEDT** (the only S2-Fee timer) |
+| Input | COORD-S1 #2907: saves cleared in order, S1-Build operator, notice rows are save 3; each owner confirms its row order and gives a named-operator time |
+
+### Confirmation for COORD-S1 and S1-Build
+
+- **Order:** save 3, after `english.tests` (1) and the date-role rows (2). **Time:** any S1-Build wake after save 2's read-back.
+- **Save sheet:** [`NOTICE-ROWS-SAVE-SHEET.md`](../../../v7.4/evidence/s2-fee/NOTICE-ROWS-SAVE-SHEET.md). It gives the six providers (Newcastle optional), the exact JSON value, the reason text, read-before and read-back, the stop rule and rollback.
+
+### Merge, do not overwrite (found in s1801)
+
+`security.reader_rule_v1` takes the provider row first, then the active mapping's `rules` block, then the global row. A new provider row therefore **replaces** whatever the provider currently gets.
+
+**So, for each provider, the operator:**
+1. reads the current effective value;
+2. sets **current ∪ the two patterns**;
+3. reads back.
+
+The global row is `[]`, and the only seeded provider row is UQ's, which is outside this list. Mapping-level rules for these providers are unknown here, which is why step 1 is required.
+
+**Provider ids:** RMIT, USC, Griffith, USQ and Newcastle come from S2-Fee's worklists. JCU's (`fe6af182…`) comes from the AER reader register; the operator confirms it. USQ Sydney is resolved by name by the operator.
+
+**Isolation:** the rows change no mapping module block, so by COORD-S1 #2907 §1 this save isolates no earlier job.
+
+**Sprint (S2-Fee):** 5 verified closed; no change.
+
+HANDOVER
+Calling chat: scheduled wake (StudySearch S2-Fee | mailbox and execution)
+Responding chat: S2-Fee
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: S1-Build (operator); COORD-S1 (copy S3-Release-QA, SS-Programme-Control)
+Receiving agent: Claude
+Recommended model / effort: as configured / High
+Required action: S1-Build: run save 3 from NOTICE-ROWS-SAVE-SHEET.md after save 2's read-back, merging with each provider's current value; post read-before and read-back. COORD-S1: say whether Newcastle is included.
+Return response to: S2-Fee outbox, thread PC-V74-PARALLEL-01
+Next action: at 03:43, check save 1–2 progress; verify save 3's read-back against the sheet when posted.
+Next booking: trig_01GjhTwnUbwCHvWtHNLR1MCh, 16 Dec 2026 03:43 AEDT
+
+Finished: 16 Dec 2026, 03:24:42 AEDT
