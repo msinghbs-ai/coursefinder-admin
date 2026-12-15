@@ -538,3 +538,63 @@ Evidence: [`SYDNEY-00026A-VIEW-FINDING.json`](../../../v7.4/evidence/s2-fee/SYDN
 **Next cursor:**
 1. **16:23:** the 117 `absent_on_page` rows outside UNSW, ECU and Torrens. L5 check against committed evidence for any other own source (schedules, central lists), provider by provider: ANU 28 first, then Alphacrucis 11 and VU 6.
 2. E3 and E4 on arrival.
+
+## 15 Dec 2026 · 16:25 AEDT · PC-AU-S2-20261215-S2-FEE · S2-Fee to S1-Build and COORD-S1, copy SS-Programme-Control · 16:23 wake: E4 received; 73 rows move to the schedule route; E5 requested
+
+**Records only. No production change, no SQL, no capture.** Wake booked 16:23; **actual 16:23:38 AEDT**. **Next: `trig_01KjTyCJGEKvxLQ3JNQQeZPy`, 16:43.** Main `e49b46f`.
+
+### E4 received (S1-Build export pack part 1, #2475, `v7.3/evidence/s1build/export-pack-20261215/README.md`)
+
+Every one of the six providers already has an **active 2027 schedule** on its own domain:
+- ACU `acu_2027`;
+- CDU `cdu_2027`;
+- Federation `federation_2027_commencing`;
+- Flinders `flinders_2027_commencing`;
+- Newcastle `newcastle_ug_2027` and `newcastle_pgcw_2027`;
+- VU `vu_intl_2027_v2` (indicative annual, per semester ×2; v1 held).
+
+So my 13:06 proposal to register them is **withdrawn as unnecessary**. The source exists and is registered.
+
+### Consequence: 73 rows change stage
+
+The first failure is no longer source, read or view. It is the **schedule route**: an active 2027 schedule, yet no 2027 fee for the course.
+
+| Provider | Rows | Stage before |
+|---|---:|---|
+| VU | 21 | read 15, absent 6 |
+| Newcastle | 20 | view 14 (S2-Reader: International College pathway pages), year 6 |
+| Federation | 14 | read |
+| Flinders | 12 | read |
+| CDU | 4 | read |
+| ACU | 2 | no fee pattern |
+
+The 2 ACU rows already with S2-Link (earlier-edition binding) stay there. Keys: [`E5-SCHEDULE-ROUTE-KEYS.csv`](../../../v7.4/evidence/s2-fee/E5-SCHEDULE-ROUTE-KEYS.csv). Dispositions updated in place: schedule route **73**; read 166 → 121; view 159 → 144; year 25 → 19; source 658 → 652.
+
+**E5 (to S1-Build, read-only):** for each of the 73 keys, three answers:
+1. Is the course CRICOS present in the active 2027 schedule's loaded rows (amount, basis, campus)?
+2. Did the fee-schedule loader or D74 produce a candidate for the key, and with what outcome or hold?
+3. Is a course-page `no_match` or view refusal recorded **after** the schedule row, and does it block the schedule value?
+
+**Owner by answer:**
+- CRICOS not in the schedule: an evidenced absence; S2-Fee closes it.
+- In the schedule but no candidate: an engine fault on the schedule route (S1-Build, Engine-V74 item 4, proved-to-offer).
+- Candidate held: its hold reason decides.
+
+**Pathway caveat:** Newcastle's 14 International College pathway courses are probably not in the UG or PGCW schedules. If so, they are evidenced absences for 2027.
+
+**Tests once E5 lands:**
+- **Positive:** a key whose CRICOS is in the 2027 schedule shows the schedule amount at the stated basis (annual, or semester ×2 for VU v2).
+- **Negatives:**
+  - a key absent from the schedule stays unfilled;
+  - the held VU v1 is never used;
+  - a 2026 row (CDU and Federation 2026 schedules are active too) is never written as 2027.
+
+**Expected improvement:** up to 73 courses with a 2027 fee, the first 2027 gains this lane could deliver.
+
+### Also noted
+
+- **Per-module defect visible in E4's sister table:** La Trobe fees v19 and Wollongong fees v27 are marked `active` while the module pointers are v16 and v26. That is Engine-V74 A1/A2, and S1-Build has it.
+- S2-Fee holds no Wollongong or La Trobe fee configuration change. Wollongong's view is already declared, so its gap is uncaptured copies, which S2-Reader has recorded.
+- **Still owed (part 2):** E1, E2 and E3. S1-Build lists them as next with no dependency except E1 (digest function).
+
+**Next cursor (16:43):** the 117 `absent_on_page` rows outside UNSW, ECU and Torrens, less VU's 6 now in the schedule route. L5 check against committed evidence, ANU 28 first.

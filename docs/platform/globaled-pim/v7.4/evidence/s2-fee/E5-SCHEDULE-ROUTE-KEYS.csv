@@ -1,0 +1,74 @@
+provider,cricos,course_id,stage_and_reason_before,active_2027_schedule_E4
+Australian Catholic University,0100201,79b602b3-80d3-4365-8529-c79ecbcf1285,configuration / READER_NO_FEE_PATTERN,acu_2027 (annual)
+Australian Catholic University,0100202,b1ba1e6f-6800-4843-86a3-8ddf8655eaef,configuration / READER_NO_FEE_PATTERN,acu_2027 (annual)
+Charles Darwin University,112342B,9ff39505-cc12-40aa-a16c-a2d404537c5e,read / READER_NO_MATCH,cdu_2027 (annual)
+Charles Darwin University,112343A,b429834d-a166-4411-b7a5-4a8d0ddc546e,read / READER_NO_MATCH,cdu_2027 (annual)
+Charles Darwin University,117203F,4407078e-9412-4d8a-9958-f01add8e33da,read / READER_NO_MATCH,cdu_2027 (annual)
+Charles Darwin University,117204E,7326ac18-3062-4b40-9a90-15f169667d3a,read / READER_NO_MATCH,cdu_2027 (annual)
+Federation University Australia,049564D,360de3ab-7cbc-4379-9a67-685813001fab,read / READER_NO_MATCH,federation_2027_commencing (indicative_annual)
+Federation University Australia,085611C,3ea5e651-dbcc-4ef4-8143-1de6900e012e,read / READER_NO_MATCH,federation_2027_commencing (indicative_annual)
+Federation University Australia,085617G,c6dc2d02-6995-45a5-b976-8eadc0886d6c,read / READER_NO_MATCH,federation_2027_commencing (indicative_annual)
+Federation University Australia,085618G,c88e1fc0-ba39-42fe-9607-1b0b646d4e89,read / READER_NO_MATCH,federation_2027_commencing (indicative_annual)
+Federation University Australia,085619F,ff364e7b-c155-4678-b30f-3f1174efa9b4,read / READER_NO_MATCH,federation_2027_commencing (indicative_annual)
+Federation University Australia,088144A,676aa839-2e8c-44ff-9e4e-82c56a86df53,read / READER_NO_MATCH,federation_2027_commencing (indicative_annual)
+Federation University Australia,089465J,45c09528-3304-4829-89c4-d3f76236c298,read / READER_NO_MATCH,federation_2027_commencing (indicative_annual)
+Federation University Australia,097977G,747a221f-bb3b-4448-bf59-59ebddf7e0e0,read / READER_NO_MATCH,federation_2027_commencing (indicative_annual)
+Federation University Australia,103251B,622ed5f7-90a3-4b28-b4ff-546e1bb2391d,read / READER_NO_MATCH,federation_2027_commencing (indicative_annual)
+Federation University Australia,106032M,4d8aac8a-24b3-4165-9991-4ef6a312ee6f,read / READER_NO_MATCH,federation_2027_commencing (indicative_annual)
+Federation University Australia,106308K,7fb8cc7a-be02-4fc8-b3b7-de35fe6b7c59,read / READER_NO_MATCH,federation_2027_commencing (indicative_annual)
+Federation University Australia,114514D,32ca5f93-6e72-4073-b072-a7e94ed10b2e,read / READER_NO_MATCH,federation_2027_commencing (indicative_annual)
+Federation University Australia,115257H,93cf7901-186f-4dc2-b42d-4613a685916f,read / READER_NO_MATCH,federation_2027_commencing (indicative_annual)
+Federation University Australia,121282A,23df41fa-6535-474c-98e3-0e0586c2851a,read / READER_NO_MATCH,federation_2027_commencing (indicative_annual)
+Flinders University,037584K,0f5e4cb6-ef56-48d4-a3a4-e61962e7a553,read / READER_NO_MATCH,flinders_2027_commencing (annual)
+Flinders University,082816C,0dd3d029-73cd-4229-b7ee-a1ba1f04ca96,read / READER_NO_MATCH,flinders_2027_commencing (annual)
+Flinders University,094010J,4f9775f1-856f-4cc9-b56a-b6fd71ac6b1a,read / READER_NO_MATCH,flinders_2027_commencing (annual)
+Flinders University,119370H,c9b09f69-1ae9-46b2-af66-80b5b87f6e10,read / READER_NO_MATCH,flinders_2027_commencing (annual)
+Flinders University,121143A,465bbbee-dc0a-468f-8797-44289ef5038f,read / READER_NO_MATCH,flinders_2027_commencing (annual)
+Flinders University,121289E,b20ac05f-3768-4c78-8b50-4a4840f9e17d,read / READER_NO_MATCH,flinders_2027_commencing (annual)
+Flinders University,121290A,f1ac3f0b-6f4d-40af-a949-ce6b1e679e21,read / READER_NO_MATCH,flinders_2027_commencing (annual)
+Flinders University,121291M,f3f7099c-8803-4536-84cc-b86a0b601470,read / READER_NO_MATCH,flinders_2027_commencing (annual)
+Flinders University,121362A,ccd74100-7b39-40d5-abe8-be1475e31f7e,read / READER_NO_MATCH,flinders_2027_commencing (annual)
+Flinders University,121374H,f0e7c079-b5c8-4dd6-a480-ee1ab5068212,read / READER_NO_MATCH,flinders_2027_commencing (annual)
+Flinders University,121503D,c5967a40-faa4-4a78-bcda-75c204c37538,read / READER_NO_MATCH,flinders_2027_commencing (annual)
+Flinders University,121504C,55f110d8-f874-4be8-ae30-e0020234fb59,read / READER_NO_MATCH,flinders_2027_commencing (annual)
+"The University of Newcastle (UoN), The U",001603J,127ab5bd-a37b-46db-ad88-eeb51eaaeb97,view / READER_NOT_INTERNATIONAL_VIEW,newcastle_ug_2027 / newcastle_pgcw_2027 (indicative_annual)
+"The University of Newcastle (UoN), The U",0100473,32e463db-16c5-4a1f-9358-b350af803df1,view / READER_NOT_INTERNATIONAL_VIEW,newcastle_ug_2027 / newcastle_pgcw_2027 (indicative_annual)
+"The University of Newcastle (UoN), The U",018786B,9bf97189-56a8-43d1-8ad0-3a558dafc487,view / READER_NOT_INTERNATIONAL_VIEW,newcastle_ug_2027 / newcastle_pgcw_2027 (indicative_annual)
+"The University of Newcastle (UoN), The U",023103C,6587fbb1-0be1-4dfd-beb6-65476d716d7f,view / READER_NOT_INTERNATIONAL_VIEW,newcastle_ug_2027 / newcastle_pgcw_2027 (indicative_annual)
+"The University of Newcastle (UoN), The U",029749E,f4fde4f0-e9ed-4f31-a243-2834ec21075c,view / READER_NOT_INTERNATIONAL_VIEW,newcastle_ug_2027 / newcastle_pgcw_2027 (indicative_annual)
+"The University of Newcastle (UoN), The U",032765A,e89bc736-874b-4b4d-82f5-e5e5096934a0,view / READER_NOT_INTERNATIONAL_VIEW,newcastle_ug_2027 / newcastle_pgcw_2027 (indicative_annual)
+"The University of Newcastle (UoN), The U",032796E,0dd19929-6f55-461a-8da5-ac23b7cc0467,view / READER_NOT_INTERNATIONAL_VIEW,newcastle_ug_2027 / newcastle_pgcw_2027 (indicative_annual)
+"The University of Newcastle (UoN), The U",111304E,4bd9f05d-b026-4e8a-885b-4976943013da,view / READER_NOT_INTERNATIONAL_VIEW,newcastle_ug_2027 / newcastle_pgcw_2027 (indicative_annual)
+"The University of Newcastle (UoN), The U",111332A,f68b7321-84e3-4b6b-91f0-a4bd51616d9a,view / READER_NOT_INTERNATIONAL_VIEW,newcastle_ug_2027 / newcastle_pgcw_2027 (indicative_annual)
+"The University of Newcastle (UoN), The U",115617M,a07dc9a2-bb6a-43a4-8cc0-dbffc6dd7844,view / READER_NOT_INTERNATIONAL_VIEW,newcastle_ug_2027 / newcastle_pgcw_2027 (indicative_annual)
+"The University of Newcastle (UoN), The U",116244E,02d8cbea-55dd-41fd-bc9a-25e15b5fb4ac,view / READER_NOT_INTERNATIONAL_VIEW,newcastle_ug_2027 / newcastle_pgcw_2027 (indicative_annual)
+"The University of Newcastle (UoN), The U",117170K,2432c8d9-4496-4b04-a1cc-f20d6f1103f0,view / READER_NOT_INTERNATIONAL_VIEW,newcastle_ug_2027 / newcastle_pgcw_2027 (indicative_annual)
+"The University of Newcastle (UoN), The U",117172H,4b8d413f-b008-474d-99bf-28009543ad6d,view / READER_NOT_INTERNATIONAL_VIEW,newcastle_ug_2027 / newcastle_pgcw_2027 (indicative_annual)
+"The University of Newcastle (UoN), The U",117173G,ca3ce206-3f3a-4fd5-a84d-5b19da6fe83f,view / READER_NOT_INTERNATIONAL_VIEW,newcastle_ug_2027 / newcastle_pgcw_2027 (indicative_annual)
+"The University of Newcastle (UoN), The U",095151K,17715b09-d530-4f22-bf66-606fd5b3f276,year proof / TARGET_YEAR_UNPROVED,newcastle_ug_2027 / newcastle_pgcw_2027 (indicative_annual)
+"The University of Newcastle (UoN), The U",102643E,79741a83-3a9d-46ee-8d0a-0ed6be1c522d,year proof / TARGET_YEAR_UNPROVED,newcastle_ug_2027 / newcastle_pgcw_2027 (indicative_annual)
+"The University of Newcastle (UoN), The U",111333M,b5d0f4e8-793b-4e34-8909-93b1824837eb,year proof / TARGET_YEAR_UNPROVED,newcastle_ug_2027 / newcastle_pgcw_2027 (indicative_annual)
+"The University of Newcastle (UoN), The U",113784A,8d1edfa6-4036-4b17-ae06-bdd7c6fcfed3,year proof / TARGET_YEAR_UNPROVED,newcastle_ug_2027 / newcastle_pgcw_2027 (indicative_annual)
+"The University of Newcastle (UoN), The U",114390M,68e4dc1e-b49e-4237-902f-465f574c8b52,year proof / TARGET_YEAR_UNPROVED,newcastle_ug_2027 / newcastle_pgcw_2027 (indicative_annual)
+"The University of Newcastle (UoN), The U",117171J,0276d26a-4f9a-467a-863e-6c8ee2008693,year proof / TARGET_YEAR_UNPROVED,newcastle_ug_2027 / newcastle_pgcw_2027 (indicative_annual)
+Victoria University,082777E,33f0922d-f5cd-4235-a600-753955675d0f,read / READER_NO_MATCH,"vu_intl_2027_v2 (indicative_annual, semester x2)"
+Victoria University,083311J,c57b3725-786b-43a0-a8ec-ac5bc2c6e621,read / READER_NO_MATCH,"vu_intl_2027_v2 (indicative_annual, semester x2)"
+Victoria University,091513K,20b2c33a-4cba-44cc-befa-46d7e18f323c,read / READER_NO_MATCH,"vu_intl_2027_v2 (indicative_annual, semester x2)"
+Victoria University,092493A,9a600e9a-b802-49c0-bf43-e96b044dc7bc,read / READER_NO_MATCH,"vu_intl_2027_v2 (indicative_annual, semester x2)"
+Victoria University,092498G,03001efe-3ba3-491a-abf0-c80e220fa425,read / READER_NO_MATCH,"vu_intl_2027_v2 (indicative_annual, semester x2)"
+Victoria University,103252A,52b8eee3-681c-4508-87cf-8029cb729830,read / READER_NO_MATCH,"vu_intl_2027_v2 (indicative_annual, semester x2)"
+Victoria University,103258F,885d1fbb-7b09-4b34-81d5-cc332d2751f1,read / READER_NO_MATCH,"vu_intl_2027_v2 (indicative_annual, semester x2)"
+Victoria University,109765E,7f16fc42-3327-40f0-ad54-9a87b2483cab,read / READER_NO_MATCH,"vu_intl_2027_v2 (indicative_annual, semester x2)"
+Victoria University,111750E,1eed6559-c56e-4589-b0e9-a335662af579,read / READER_NO_MATCH,"vu_intl_2027_v2 (indicative_annual, semester x2)"
+Victoria University,113430E,70c45a66-c4f5-4cab-9b2e-dedc7779faac,read / READER_NO_MATCH,"vu_intl_2027_v2 (indicative_annual, semester x2)"
+Victoria University,115012G,4cb1f55e-7be4-40e9-b011-f7cb82a86081,read / READER_NO_MATCH,"vu_intl_2027_v2 (indicative_annual, semester x2)"
+Victoria University,118572F,8891bef6-231f-4ba0-b49b-7bd15fc7c20c,read / READER_NO_MATCH,"vu_intl_2027_v2 (indicative_annual, semester x2)"
+Victoria University,119575F,8be691fa-6d15-4784-b53d-447725e9b65c,read / READER_NO_MATCH,"vu_intl_2027_v2 (indicative_annual, semester x2)"
+Victoria University,121412G,a6e757bb-c33b-46b0-bd0c-19eeebcf1d61,read / READER_NO_MATCH,"vu_intl_2027_v2 (indicative_annual, semester x2)"
+Victoria University,121414E,71ed647c-ad02-453e-b0d3-a0ee283ace87,read / READER_NO_MATCH,"vu_intl_2027_v2 (indicative_annual, semester x2)"
+Victoria University,064447F,97d463d4-928d-4ec3-9112-5b1a4a56938b,source / absent_on_page,"vu_intl_2027_v2 (indicative_annual, semester x2)"
+Victoria University,099052C,0d7cd76d-668c-491f-947a-d39ce9a29893,source / absent_on_page,"vu_intl_2027_v2 (indicative_annual, semester x2)"
+Victoria University,099077E,f4fb0a52-a17a-4c33-a7d5-b9734ddd27a4,source / absent_on_page,"vu_intl_2027_v2 (indicative_annual, semester x2)"
+Victoria University,099078D,63da1ad3-3988-4f90-819e-76241b4b2eb2,source / absent_on_page,"vu_intl_2027_v2 (indicative_annual, semester x2)"
+Victoria University,099079C,b2f3a05f-c915-4453-816f-3f45324e66c3,source / absent_on_page,"vu_intl_2027_v2 (indicative_annual, semester x2)"
+Victoria University,099080K,7d9adb50-744a-4dcb-8a09-3933528ffaf6,source / absent_on_page,"vu_intl_2027_v2 (indicative_annual, semester x2)"
