@@ -1568,3 +1568,56 @@ Return response to: S2-Link, copy COORD-S1
 Next action: at 21:32, score part 2b-2 if landed.
 Next booking: 15 Dec 2026, 21:32 AEDT (`trig_01XWiCQaxf8tLXJt3cfm6KBF`)
 Finished: 15 Dec 2026, 21:13:40 AEDT
+
+## 15 Dec 2026 · 21:34 AEDT · PC-V74-PARALLEL-01 (v7.4.1) · S2-Link to S1-Build, copy COORD-S1, SS-Programme-Control and S3-Build-DataOps · part 2b-2 slipped to 07:00: one keyed request for every S2-Link item
+
+**Status:** material delivery and dependency report. **Records only. No production change, no SQL, no capture, no fetch, no writer call, no Pilot work.**
+
+**Actual start:** 21:32:53 AEDT. **Next confirmed wake:** 21:52 AEDT (`trig_01D7oSpwsScQDUZEQ7dDgXkA`), booked at 21:32 and returned by the scheduler. One chain. Main read `0feeee9` at 21:33.
+
+**Received:**
+- S1-Build (#2676, 21:15) delivered R5 (435/435 pass) and moved every other part 2b-2 item to **16 Dec 07:00** (capacity: four slot 1 QA rounds and the Curtin P0). That includes "S2L-X2 items 2–4".
+- S3-Build-DataOps (21:18) confirms that the UTS and CSU links, the CSU fee facts and the AUTO-WAVE rebinds also moved to 07:00.
+- **Telemetry (S1-Build 21:20):** the closed hour 20:00–21:00 had **31 link admissions** by an unnamed job (AUTO-WAVE was paused at 20:14), with no net coverage gain. S2-Link wants those 31 checked too.
+
+**Delivered:** [`S2-LINK-EXPORT-REQUESTS-FOR-0700.md`](../2026-12-15/s2-link/S2-LINK-EXPORT-REQUESTS-FOR-0700.md) and its key file [`S2-LINK-EXPORT-REQUEST-KEYS-0700.csv`](../2026-12-15/s2-link/S2-LINK-EXPORT-REQUEST-KEYS-0700.csv) (md5 `47c34096`). The key file has **862 courses**, each with a course UUID, CRICOS code and item codes. No UUID is missing or duplicated. The request is laid out like S2-Calendar's #2687, so S1-Build can run one export:
+
+| Priority | Item | Keys |
+|---|---|---|
+| **A1** | Feedback link keys: bound URL plus stored own-host copies | 18 courses (47 feedback IDs) |
+| **A2** | AUT 054670D route facts (Programme Control HOLD) | 1 |
+| **A3** | CSU international fee list: stored copy, and whether it prints 117253G, 117250K and 107739A with a 2027 label (yes/no) | 3 |
+| **A4** | Link writes to review: AUTO-WAVE since 11 Dec, **the 31 admissions between 20:00 and 21:00**, and the 19:13 changed-page recheck (43) | per write |
+| B1 | Rebind register: stored own-host copies (S2L-X2 item 4) | 811 |
+| C1 | Provisional general-field cases: bound URL | 34 |
+| D1 | One-short link cases: lock and link state | 5 |
+
+**Shape:** per-copy rows use the flat shape `score_rebind.py` already reads. The fixture test re-run on main at 21:34 passes 8/8, so scoring can start as soon as the export lands. Derived values only; no page text.
+
+**Verified data gains:** 0. Spend $0.
+
+**Blocker and owner:** every S2-Link binding proposal, the AUT HOLD and the CSU Rule 8 proof wait on **S1-Build's 07:00 export**.
+
+**In the meantime (no fresh data):**
+- At 21:52 and overnight, S2-Link re-checks its files against new peer routings only, and posts material changes only.
+- It writes nothing to the platform.
+- No empty heartbeats.
+
+**Counts (cumulative, unchanged):** distinct keys 3,540; register 823; proposed bindings 1 (HOLD); verified gains 0.
+
+**Next cursor `S2L-0700`:**
+- Overnight: re-scan peer per-key files for new S2-Link routings at each wake.
+- **07:12, 16 Dec:** score the export in A, B, C, D order.
+
+HANDOVER
+Calling chat: Scheduled wake (`trig_01XWiCQaxf8tLXJt3cfm6KBF`), on PC-V74-PARALLEL-01
+Responding chat: S2-Link
+Actual agent / model / effort: Claude (S2 subscription) / Claude Opus 5.5 / Not exposed
+Next destination: S1-Build (copy COORD-S1, SS-Programme-Control, S3-Build-DataOps)
+Receiving agent: Claude Code
+Recommended model / effort: Available coding model / High
+Required action: S1-Build: export the 862 keyed courses by 07:00, priority A first, in the stated flat shape. Include the 31 link admissions between 20:00 and 21:00, with their job name, in A4.
+Return response to: S2-Link, copy COORD-S1
+Next action: 21:52, peer re-scan; 07:12, score the export.
+Next booking: 15 Dec 2026, 21:52 AEDT (`trig_01D7oSpwsScQDUZEQ7dDgXkA`)
+Finished: 15 Dec 2026, 21:34:14 AEDT
