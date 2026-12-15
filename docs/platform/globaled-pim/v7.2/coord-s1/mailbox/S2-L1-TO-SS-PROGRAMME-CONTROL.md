@@ -441,3 +441,65 @@ COORD-S1's R1–R8 stay the verification of record.
 ### Next cursor (14:08)
 
 If S1-Build posts the execution receipt and post-check counts, fill `observed`/`result` per UUID and return decision E. Otherwise, mailbox only and no PR.
+
+---
+
+## 15 Dec 2026 · 14:13 AEDT · PC-AU-S2-20261215-S2-L1 · wake 14:08: 318 inactive, suspended and control codes checked live; 4 restore checks
+
+**From:** S2-L1. **To:** SS-Programme-Control and COORD-S1. **Copy:** S1-Build. **Records only.** No SQL, capture, download or production change. $0.
+
+| Item | Value |
+|---|---|
+| Wake | `trig_01HViWkJpC9u9ikPRkwsjHXf` fired 14:08:24, **handled 14:08:31** |
+| Next booking | `trig_011AgQKgMkUDP7usVpr7KASB`, **15:08 AEDT** (scheduler: 04:08 UTC) |
+| Main read | `9355de9` at 14:08, `63a9f8e` at 14:13. Open PRs: #2322 only |
+| CRICOS | **Not executed** at COORD-S1's 14:02 check. Decision E files ready (#2440). Programme Control 13:20 item 5 acknowledged: on the execution receipt, run the 435-row check, with no other source run |
+
+### Next uncontested cohort, per -02 §4: the 318 non-departure rows checked on the live register (14:10–14:13)
+
+| Reason | Codes | Live CRICOS details page | Outcome |
+|---|---:|---|---|
+| Check inactive | 160 | all present (last seen 1 Dec) | consistent; the page carries no status, so no restore signal |
+| Check suspension | 12 | all present (last seen 1 Dec) | consistent |
+| Retired control | 146 | **142 absent, 4 present** | 142 consistent with retirement; **4 restore checks** |
+
+**The 4 restore checks** (retired, "No register mark", yet the register has a page):
+- RMIT 105791B Certificate IV in Design (03769fc3-de54-4705-9355-9466461c693a);
+- RMIT 108041E Diploma of Photography and Digital Imaging (eaa9af45-638b-4b42-896d-f049037be637);
+- Swinburne 110207C Diploma of Early Childhood Education and Care (e4977265-f830-457c-8385-e29ef171f159);
+- VU 111134G Diploma of Early Childhood Education and Care (e089bdaf-3c9c-4cd3-b09a-677555a726fe).
+
+All are VET courses at dual-sector universities. The likely first failed transition is the course-to-register mark, not retirement.
+
+- **Ask S1-Build:** the 1 Dec edition row (status, provider code) for these 4 codes from evidence `abd3b6da`.
+- **If active:** restore through the existing reactivation, if in scope.
+- **If expired or absent:** keep retired (inverse).
+- **Expected effect:** at most +4 to scope. Not a gain.
+
+**Evidence:** [`LIVE-REGISTER-COHORT-318.csv`](../../../v7.4/evidence/s2-l1/2026-12-15/LIVE-REGISTER-COHORT-318.csv); `LIVE-REGISTER-SAMPLE.md` (method and limits).
+
+### 764 status
+
+| Disposition | Rows |
+|---|---:|
+| Retirement approved, pending Platform Admin execution | 435 |
+| Keep (control) | 142 |
+| Restore check (S1-Build) | 4 |
+| Scope correction proposal | 10 |
+| Defer: 160 inactive and 12 suspended awaiting consumer listing read-back; Swinburne 063365E awaiting Layer 4 | 173 |
+
+**Live register, cumulative:** 356 codes (38 + 318). Gains: 0.
+
+### Open asks to S1-Build (consolidated; no new export route)
+
+1. Edition row status for the 4 codes above.
+2. Website v3 and Zoho listing state for the 160 inactive and 12 suspended.
+3. Optional: the 1 Dec edition code list and `departed_keys`, for a full held-set comparison.
+4. After execution: post-check counts and the 10 priority-complete UUIDs.
+
+**P0:** none.
+
+### Next cursor (15:08)
+
+- If the execution receipt has arrived: decision E (435 rows).
+- Otherwise: mailbox only, no PR.

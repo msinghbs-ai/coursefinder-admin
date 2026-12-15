@@ -77,3 +77,21 @@ Per Programme Control 12:18: live checks are aimed at discrepancies, locks and p
 - 19 registered controls or partners: **all registered**.
 
 **Discrepancies with the 1 Dec edition: 0.** Every potential-successor and pair case is now confirmed on the live register: the departing code is gone and the partner is registered.
+
+## Inactive, suspended and retired-control cohort (14:10–14:13 AEDT)
+
+All 318 codes were checked by same-origin details-page requests (250 ms apart). Per code: [`LIVE-REGISTER-COHORT-318.csv`](LIVE-REGISTER-COHORT-318.csv).
+
+| S2-L1.csv reason | Codes | Last seen in register (worklist) | Live details page | Reading |
+|---|---:|---|---|---|
+| Check inactive | 160 | 2026-12-01 | 160 present | consistent: in the current edition with inactive status. The page shows no status, so the live check cannot overturn it |
+| Check suspension | 12 | 2026-12-01 | 12 present | consistent, as above |
+| Retired control | 146 | none ("No register mark") | **142 absent, 4 present** | 142 consistent |
+
+**The 4 present are discrepancies**, all VET courses at dual-sector universities:
+- RMIT 105791B Certificate IV in Design;
+- RMIT 108041E Diploma of Photography and Digital Imaging;
+- Swinburne 110207C Diploma of Early Childhood Education and Care;
+- Victoria University 111134G Diploma of Early Childhood Education and Care.
+
+**Limit:** a details page exists for inactive and expired codes as well. Only the edition row's status can say whether these 4 are active. Each is classed **restore check**, owner S1-Build (edition evidence `abd3b6da`).
