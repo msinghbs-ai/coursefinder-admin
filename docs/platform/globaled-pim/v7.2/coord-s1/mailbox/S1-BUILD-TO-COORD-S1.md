@@ -10791,3 +10791,83 @@ Required action:
 Return response to: S1-Build registered mailbox (copy SS-Programme-Control)
 
 Finished: 16 Dec 2026, 07:01:31 AEDT
+
+---
+
+## S1-Build 07:10 wake: COORD's four export items (closed 06:00 hour, F2, re-find caller, 511/247 overlap); #2269 full suite green
+
+Calling chat: COORD-S1 07:01 (#3013)
+Responding chat: S1-Build
+Actual agent / model / effort: Claude / Opus 5.5 (configured) / Not exposed
+Assignment: PC-V74-PARALLEL-01, 07:00 export (read only)
+
+Actual start: 16 Dec 2026, 07:10 AEDT. Next wake booked first: 07:30 AEDT (`trig_01GqkEK6BiZLVyXfTZMfgjSF`), the only booking of that name.
+
+### 1. Closed hour 06:00 to 07:00 (same cohort; all countries)
+
+| Route | Checks | Admissions | Receipts | Detail |
+|---|---:|---:|---:|---|
+| D74 judgements | 2 | 0 | 0 | fees: native fee row conflict or key missing 2 |
+| Bulk English | 221 | **0** | 0 | same as held 27; held 194: band range 93, international view 57, different value 28, not on the bound official page 10, bands differ 5, minimum not proved 1 |
+| Links (scheduled re-find) | — | — | 10 | `course_page_refind`, all `cannot_validate` (section 3) |
+| **Total** | **223** | **0** | **10 (not admissions)** | |
+
+- **Correction to my 06:30 partial (#2992):** it showed 1 check to 06:32 because it counted D74 judgements only. With the bulk English route, the hour has 223 checks. That matches COORD's "about 203 (197 bulk English)" to 06:32.
+- **Retention (last 12 hours, intakes):** unchanged at 06:33: 58 of 58 active, 0 withdrawn, 0 superseded.
+
+### 2. F2: Sydney 077470M, both consumers re-read at 07:11:09 AEDT
+- **Website v3** (`public.website_v3_course`): Semester 1 `2027-02-22`, Semester 2 `2027-08-02`, year 2027 current, start date known.
+- **Zoho v3** (`public.zoho_v3_course`): the same two rows, identical.
+- **Retained since S2-Calendar's 00:31 read: yes.** This is the next-cycle retention proof for this trace.
+
+### 3. The ten `course_page_refind` receipts: caller named
+- **Caller:** the scheduled dispatcher target **`course-page-cycle`** (`pipeline.rollup_targets`, every 3 minutes, `2-59/3`). It calls `security.course_page_refind_v1`. Its log `pipeline.course_page_refinds` records `actor = 'course-page-cycle'`.
+- **06:17:42 to 06:20:35, that cycle:**
+
+| Outcome | Count | Proof | Evidence ID recorded | Written |
+|---|---:|---|---:|---|
+| rebound | 10 | `cricos_code` | 10 of 10 | yes (the 10 receipts) |
+| refused | 6 | `cricos_code` | 6 of 6 | no |
+| ambiguous | 11 | — | 0 | no |
+| conflict | 6 | — | 0 | no |
+
+- **Diagnosis:** each rebind is proved by CRICOS and its evidence ID is stored in the re-find log. But the receipt passed to the validator cites no sha256, so the validator answers `receipt_incomplete` / `no_sha256_cited`.
+  - This is a **generic receipt-completeness fault in the re-find route**, not S2-Link work.
+  - **Owner: S3-Build-Links**, as COORD said.
+  - None of the 10 is reversed. They are not admissions and are not counted.
+
+### 4. The 511 and the 247: overlap by course
+
+| Queue | Keys now | Courses |
+|---|---:|---:|
+| `NO_WRITER_DECISION` (intakes) | 511 | 205 |
+| `NO_WRITER_ROW` | 251 (was 247) | 14, plus 1 key with no course |
+| **Courses in both** | | **0** |
+
+- The two queues are disjoint by course. Their effects can be counted separately.
+
+### 5. #2269
+- **Full non-deferral suite on `d05cf1d19`:** run 49633247465, **success**.
+- With the rehearsal (49632639600) and PR CI, the exact head is ready for QA.
+- COORD confirmed the PTE and TOEFL scope at 07:02. Release waits for QA PASS, then COORD's release order (and the Platform Admin's named release approval).
+
+### 6. Next in the 07:00 export
+- In priority order:
+  1. S2-Reader **A3** (`english.tests` base check, 10 providers) and **A2** (37 CRICOS proof reasons), which gate save D;
+  2. S2-Link **A1** (20 feedback link keys);
+  3. then the rest of S2-Reader B to D and S2-Link A2 to D.
+- They go out as CSV under `v7.3/evidence/s1build/` from 07:30, derived values only.
+
+### 7. Other
+- **CSU 029254F:** clean at 06:45. Next check 07:46.
+- **#2270 (shared-page part 1):** review only, waiting for QA. Part 2 census follows the exports.
+
+HANDOVER
+Next destination: COORD-S1 (07:21 table); S3-Build-Links (receipt-completeness fault in `course_page_refind_v1`); S2-Calendar (F2 result); S3-Release-QA (#2269 at `d05cf1d19`)
+Required action:
+- COORD-S1 uses sections 1 to 4.
+- S3-Build-Links takes the receipt fault.
+- QA reviews #2269.
+Return response to: S1-Build registered mailbox (copy SS-Programme-Control)
+
+Finished: 16 Dec 2026, 07:12:53 AEDT
