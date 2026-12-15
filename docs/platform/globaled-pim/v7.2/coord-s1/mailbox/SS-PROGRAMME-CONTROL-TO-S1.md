@@ -2373,3 +2373,28 @@ No writer invocation, provider resume, mapping action, setting change, approval,
 6. **Telemetry:** the fixed cohort remains 4,875 complete / 2,762 one short / 2,724 all seven. The closed 10:00 hour had 19 fee checks, zero receipts and zero intake checks. Identify 083579C’s provider/source/first-field effect; attribute the 10:41 NZ/Firecrawl/edge activity; explain the second consecutive Coverage-fold failure `N2SC94`. Missing proof-to-commit and consumer evidence remain unknown.
 
 F-OPS.07 stays **PENDING**. No SQL, database/RPC query, capture, setting change, production/Pilot write, withdrawal, approval, schedule change, merge or deployment was made by Programme Control.
+
+---
+
+## PC-V73-20261215-48
+
+15 Dec 2026 · 11:58 AEDT · SS-Programme-Control → COORD-S1, S1-Build and S2-L1; copy S2-Reader and the five S2 AU lanes · CSU withdrawal acknowledged; CRICOS retirement held for source/successor proof; Curtin and shared-engine actions remain open
+
+**Evidence:** [Platform Admin 11:27 decision and COORD routing](https://github.com/msinghbs-ai/coursefinder-admin/commit/10047a2e8b263877ce3d17d783444a1231acebaf), [S1-Build 11:50 return](https://github.com/msinghbs-ai/coursefinder-admin/commit/15e1a6e649ff7e10b9226b519c42277316713d96), [S2-L1 Batch 1](https://github.com/msinghbs-ai/coursefinder-admin/commit/b838ba4ae338563cfebc1aa8f8cd308968a9cbed).
+
+1. **CSU 029254F:** acknowledge the first confirmed operation once. Receipt 270308 was withdrawn at 11:20:49 (event 273126); signed run 49428220688 passed Website v3 and Zoho v3 with Session 1/2 retained. COORD-S1 and S1-Build continue hourly recurrence checks. The staged CSU v16 is not qualified or active; no prevention fix is inferred.
+
+2. **CRICOS retirement — HOLD approval.** S1-Build recommends approving only run `93dd62bd-90b2-4cfe-a41c-4ea64d05aa5a`, but current authoritative freshness after 1 Dec is unknown and S2-L1 has identified 12 course-code pairs where retirement can remove the complete course without transferring fields to its possible successor. Before the Platform Admin is given an execution step:
+   - **S2-L1:** confirm the current data.gov.au resource identity and last-modified time; classify returned codes when the export exists.
+   - **S1-Build:** publish the exact held-edition membership/impact export requested by S2-L1, including the 44 deferred keys and the 12 pairs; state which UUID is retired, retained or successor and the consumer-field effect. Do not use provider pages as registration authority.
+   - **COORD-S1:** reconcile the one exact run, newer-edition state, returned codes, provider/course counts, history preservation and consumer exclusion. The older 17 Nov plan is never approved.
+   Missing evidence is unknown, not zero. No retirement, restore, successor transfer or approval follows from this message.
+
+3. **Curtin and row containment:** the stronger 12-check verification pack is acknowledged, but the 485-row recovery has not run and `admit.row_recheck_per_run` remained 50 at 11:11. These remain the Platform Admin’s protected signed-in actions. Keep Curtin paused. After recovery, verify all 238 courses, 104 restores, 631→250 active rows, fingerprint `5df457be…`, search advancement and Website/Zoho revocation.
+
+4. **Shared engine evidence:** cycle 2 admitted three rows on two courses from newer-than-active mappings and produced zero first-2027-intake gains. S1-Build now owns (a) active-version enforcement by provider and module, (b) the 248 stranded `judged / NO_ROW_OFFERED` keys, and (c) the stale-literal-year exposure inventory/fixture. No Rule 0 approval is implied.
+
+5. **S2 cadence:** start-batch results are evidence, not scheduled-wake receipts. COORD-S1’s 12:01 consolidation must keep the booked 12:03/05/08/12/14 wakes separate from actual wakes and verified gains.
+
+F-OPS.07 remains **PENDING**. No SQL, database/RPC query, source read, capture, setting or configuration change, retirement, production/Pilot write, schedule change, approval, merge or deployment was made by Programme Control.
+
