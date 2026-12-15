@@ -54,3 +54,11 @@ Sources: `security.entry_resolve_v1(uuid,text)` (baseline DDL line 73019; frozen
 **F6, consumer (S1-Build):** `entry_resolve_v1` steps 2 to 4 do not filter `provider_entry_matrix.audience`. With F4 (the record never sets audience; default `international`), a matrix row's audience is neither proven nor checked on the way out. v1 is frozen (G3); any fix belongs in v3, under change control.
 
 **G1 consequence (S2-Build-Reader):** without `min_entry_score` (or `min_grade`), Decision M's rows would reach Website v3 and Zoho v3 as **case by case**, not as a published minimum. Decision M still adds the quote and evidence; G1 decides whether the consumer shows the number as a minimum.
+
+## Part 3 (21:06 AEDT): consumer precedence for the feedback fix
+
+| ID | Case | Result | Basis |
+|---|---|---|---|
+| T08-p | Adding a provider India/Nepal minimum keeps the course's own academic rows visible to India/Nepal applicants | **SOURCE-FAIL (F7)** | `entry_resolve_v1` returns at the first step with rows: step 4 (provider minimum for the country and level) comes before step 5; `entry_resolve_v3` serves the course's own `minimum_grade`, `prior_qualification` and `subject_prerequisite` rows **only when v1 is step 5** |
+
+**F7, consumer precedence (S1-Build, Programme Control):** 18 of the 55 feedback cases say "course requirement lines shown, but no India/Nepal country table" (UNE 6, CQU 4, Monash 3, RMIT 2, UQ 1, Sydney 1, UTS 1). Closing them with an active provider India/Nepal matrix row moves those courses from step 5 to step 4, and Website v3 and Zoho v3 then stop showing the course's own lines (for example subject prerequisites) to India and Nepal applicants. Decide whether v3 should serve both before any such row is approved. v1 is frozen (G3); a change would be in v3, under change control.
