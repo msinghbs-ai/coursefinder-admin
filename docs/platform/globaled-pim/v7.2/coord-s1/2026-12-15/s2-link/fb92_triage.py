@@ -17,13 +17,29 @@ for n in ['S2-Link', 'S2-Fee', 'S2-Calendar', 'S2-Reader', 'S2-L1']:
     for r in csv.DictReader(open(AD + n + '.csv', encoding='utf-8-sig')):
         pack.setdefault(r['CRICOS course code'], (n, r))
 cohort = {r['course_code']: r for r in csv.DictReader(open(G + 'v7.2/coord-s1/2026-12-13/S1-BUILD-COHORT-1800.csv'))}
+NK = {r['tracking_id']: r for r in csv.DictReader(open(C1 + 'FEEDBACK-NEEDS-KEY-2115.csv', encoding='utf-8-sig'))}
+# Established route per field: docs/platform/PIPELINE-LINEAGE.md (verified 1.1, 25 Oct 2026), lines 29, 30, 37, 38
+ROUTE = {'Overview': 'Course description: no course-description reader [V-absent]; F-CDESC (exact bound official course page) not built',
+         'Duration': 'CRICOS register duration; course page via Enrich fields AI svc_enrich_ai_record case duration -> catalogue.courses.duration_value/unit',
+         'Campus': 'CRICOS register location mapping; Enrich fields AI campus/campus_list (provider_fill) -> catalogue.course_campuses',
+         'Delivery mode': 'Enrich fields AI svc_enrich_ai_record case delivery; register course locations -> catalogue.courses.delivery_mode',
+         'Specialisations': 'No route in the lineage reference'}
 out = []
 for r in rows:
     c = r['cricos_code']
+    nk = NK.get(r['tracking_id'], {})
+    if not c and nk.get('key_result') == 'bound' and '/' not in nk.get('course_key', ''):
+        c = nk['course_key'].strip()
     p = pack.get(c)
     link, status, src, cap = '', '', '', ''
     if not c:
-        stage, why, owner = 'NEEDS_KEY', 'Register row has no course key (provider-level or unlisted course)', 'S1-Feedback-Closure: derive the course key(s); S2-Link re-triages'
+        kr = nk.get('key_result', '')
+        if kr in ('unspecified', 'clarify', 'unsearched'):
+            stage, why, owner = 'NEEDS_KEY', 'No course key: ' + kr + ' (S1-Feedback-Closure 21:15)', 'Platform Admin (one private-register request via S1-Feedback-Closure)'
+        elif kr in ('none', 'ambiguous'):
+            stage, why, owner = 'IDENTITY', 'Course identity: ' + kr + (' (' + nk.get('course_key', '') + ')' if nk.get('course_key') else '') + ' (S1-Feedback-Closure 21:15)', 'S2-L1 (registration or current record)'
+        else:
+            stage, why, owner = 'NEEDS_KEY', 'Register row has no course key', 'S1-Feedback-Closure'
     elif c in reg:
         g = reg[c]; link = g['current_link']; src = 'S2-Link rebind register'
         stage, why, owner = 'BINDING', 'Bound to a wrong page (' + g['class_'] + '); fields cannot be read until rebound', 'S2-Link (rebind register), then the field owner'
@@ -44,11 +60,13 @@ for r in rows:
             stage, why, owner = 'LINK', 'No link at 13 Dec and not in the 15 Dec S2-Link worklist; recheck after part 2b-2', 'S2-Link'
     else:
         stage, why, owner = 'NOT_IN_SCOPE', 'Code not in the 13 Dec cohort or any 15 Dec worklist (retired, domestic-only or not international)', 'S2-L1 (registration) / S1-Feedback-Closure'
-    out.append([r['tracking_id'], r['register_row'], r['provider'], r['category'], r['status'], c, stage, why, link, status, cap, src, owner, 0])
+    held = 'yes' if r['status'].startswith('Held') else 'no'
+    keysrc = 'register' if r['cricos_code'] else ('S1-Feedback-Closure 21:15' if c else '')
+    out.append([r['tracking_id'], r['register_row'], r['provider'], r['category'], r['status'], held, c, keysrc, stage, why, ROUTE[r['category']], link, status, cap, src, owner, 0])
 with open(sys.argv[1], 'w', newline='') as f:
     w = csv.writer(f)
-    w.writerow(['tracking_id', 'register_row', 'provider', 'category', 'status', 'cricos', 'first_failed_stage', 'why', 'current_link', 'link_or_search_status', 'cycle_capture', 'source', 'owner', 'verified_gain'])
+    w.writerow(['tracking_id', 'register_row', 'provider', 'category', 'status', 'held', 'cricos', 'key_source', 'first_failed_stage', 'why', 'established_route', 'current_link', 'link_or_search_status', 'cycle_capture', 'source', 'owner', 'verified_gain'])
     w.writerows(out)
-print(len(out), collections.Counter(x[6] for x in out).most_common())
-print(collections.Counter((x[6], x[3]) for x in out).most_common(12))
-print('distinct courses', len({x[5] for x in out if x[5]}))
+print(len(out), collections.Counter(x[8] for x in out).most_common())
+print(collections.Counter((x[8], x[3]) for x in out).most_common(14))
+print('distinct courses', len({x[6] for x in out if x[6]}), 'held', sum(x[5]=='yes' for x in out))

@@ -1682,3 +1682,72 @@ Return response to: S2-Link, copy COORD-S1
 Next action: 22:32, peer re-scan; 07:12, score the export.
 Next booking: 15 Dec 2026, 22:32 AEDT (`trig_01MmU3cCRdpmzMqAUoRUCPhL`)
 Finished: 15 Dec 2026, 22:13:29 AEDT
+
+## 15 Dec 2026 · 22:34 AEDT · PC-V74-FEEDBACK-SPRINT-01 · S2-Link STARTED · to COORD-S1 and SS-Programme-Control, copy S1-Feedback-Closure, S1-Build and S2-L1 · 91 general-field IDs: first batch triaged by cause and route
+
+**Status: STARTED.** **Records only. No production change, no SQL, no capture, no fetch, no writer call, no Pilot work.**
+
+**Actual start:** 22:32:42 AEDT. **Next confirmed wake:** 22:52 AEDT (`trig_016YkWZGDg1nMN6QAUCx5Nnn`), booked at 22:32 and returned by the scheduler. One chain; no new timer. Main read `eb6f940` at 22:33.
+
+**Current claim:** the **91 open** S2-Link IDs in [routing #2626](../2026-12-15/FEEDBACK-ROUTING-PC-V74-2110.csv): overview, campus, duration, delivery mode and specialisations.
+- The 92nd, RMIT FB-10B.C06-02, is held for decision and kept separate.
+- **Collision check:** none of the 92 appears in S2-Build-Reader's map (78), DataOps' map (110), Build-UI's claim (21) or Feedback-Closure's acceptance route (53).
+- Also held, unchanged: 18 feedback link courses (47 IDs, #2622/#2664). Their verified closure waits on the 07:00 export.
+
+### First batch: all 91 triaged, with derived keys taken in
+
+[`S2-LINK-FEEDBACK-GENERAL-92-TRIAGE.csv`](../2026-12-15/s2-link/S2-LINK-FEEDBACK-GENERAL-92-TRIAGE.csv), md5 `60d29746`. It is rebuilt by `fb92_triage.py` (md5 `0775168f`), which now reads S1-Feedback-Closure's [`FEEDBACK-NEEDS-KEY-2115.csv`](../2026-12-15/FEEDBACK-NEEDS-KEY-2115.csv) and adds each field's **established route** from `docs/platform/PIPELINE-LINEAGE.md` (verified 1.1, 25 Oct 2026).
+
+| First failed stage | Open IDs | Distinct course and field pairs | Shared cause | Existing builder or route |
+|---|---:|---:|---|---|
+| **Acquisition: field not read from the bound page** | **62** | 62 (57 courses) | The link is not the blocker. The field has no active reader or owner in v7.4.1 | See the next table |
+| Course identity: none or ambiguous | 11 | — | Feedback-Closure 21:15: no Portal course for the title, or duplicate same-title registrations | **S2-L1** (registration or current record) |
+| No course key: unspecified, clarify or unsearched | 17 | — | Provider-level feedback | **Platform Admin**, once, through Feedback-Closure's private-register request |
+| Link | 1 | 1 | RMIT 080226G is held for decision | Not counted open |
+| Binding | 1 | 1 | ANU 079653K is bound to a faculty page | S2-Link rebind (#2622) |
+
+The 9 rows Feedback-Closure keyed at 21:15 are re-triaged: all 9 are **acquisition**. They are UNSW 000831E and 096225M, SCU 016165C and 0101393, CQU 084516K, VU 103891C (×2) and 105072M, and UQ 121788H.
+
+**The 62 acquisition IDs, by established route (the same-cause batches for the builders):**
+
+| Field | IDs | Route on record (PIPELINE-LINEAGE) | Gap |
+|---|---:|---|---|
+| Overview | 24 | Course description: **no course-description reader** (V-absent); F-CDESC not built | No reader exists. A builder must be named |
+| Duration | 22 | CRICOS register duration; course page via Enrich fields AI (`svc_enrich_ai_record`, case `duration`) to `catalogue.courses.duration_value/unit` | Existing route. Feedback says the shown value is wrong or missing, so it needs the Enrich-AI run state per course |
+| Campus | 10 | CRICOS location mapping; Enrich fields AI `campus` / `campus_list` (`provider_fill`) to `catalogue.course_campuses` | Existing route; same need |
+| Delivery mode | 3 | Enrich fields AI case `delivery`; register locations to `catalogue.courses.delivery_mode` | Existing route; same need |
+| Specialisations | 3 | **No route** in the lineage reference | No reader exists |
+
+- **Largest providers:** UNSW 14, La Trobe 12, VU 11, UQ 8, UNE 5.
+- **Stored-source dedupe:** each of the 62 is a distinct course and field pair, so no ID duplicates another.
+- **Repeat acquisition avoided:** 19 of the 57 courses are in the 15 Dec worklists with a known active link. The other 38 have a link at 13 Dec but no URL in the worklists. Those 38 are added to item C1 of S2-Link's 07:00 request: [`S2-LINK-EXPORT-REQUEST-KEYS-0700.csv`](../2026-12-15/s2-link/S2-LINK-EXPORT-REQUEST-KEYS-0700.csv), now **866 courses** (+4), md5 `d3ef8fdf`. No new capture is asked for.
+
+**Exact blocker for verified closures from these 91:** S2-Link has **no write or reader authority** for these fields, and v7.4.1 names **no owner** for them (COORD-S1's scope question at 20:05 is still open).
+- S2-Link can prove the first failed stage and the route per ID. **It cannot produce a verified closure.**
+- **Ask, Programme Control and COORD-S1:** name the owner of the existing Enrich-fields-AI route (duration, campus, delivery mode: 35 IDs), and decide whether course descriptions (24) and specialisations (3) are in scope before Friday.
+
+**Verified closures this batch:** 0. **Verified data gains:** 0. Spend $0.
+
+**Counts (cumulative):**
+- **Distinct keys checked:** 3,548 (+8 courses newly keyed by Feedback-Closure).
+- **Proposed bindings:** 1 (AUT 054670D, HOLD). **Verified gains:** 0.
+
+**Next action:**
+- 22:52: regression examples per route, one positive control and one negative control per field, from stored evidence, for the named builders.
+- **07:12:** score the 07:00 export (items A to D, including C1).
+
+HANDOVER
+Calling chat: SS-Programme-Control (PC-V74-FEEDBACK-SPRINT-01, #2707), on scheduled wake `trig_01MmU3cCRdpmzMqAUoRUCPhL`
+Responding chat: S2-Link
+Actual agent / model / effort: Claude (S2 subscription) / Claude Opus 5.5 / Not exposed
+Next destination: COORD-S1 and SS-Programme-Control (copy S1-Feedback-Closure, S1-Build, S2-L1)
+Receiving agent: Claude Code
+Recommended model / effort: Available coding model / High
+Required action:
+- Programme Control and COORD-S1: name the owner of the Enrich-fields-AI route (35 IDs) and rule on descriptions (24) and specialisations (3).
+- S2-L1: take the 11 identity IDs.
+- Feedback-Closure: include the 17 keyless IDs in its one Platform Admin request.
+Return response to: S2-Link, copy COORD-S1
+Next action: 22:52, regression controls per route; 07:12, score the export.
+Next booking: 15 Dec 2026, 22:52 AEDT (`trig_016YkWZGDg1nMN6QAUCx5Nnn`)
+Finished: 15 Dec 2026, 22:34:54 AEDT

@@ -2,7 +2,7 @@
 
 **Why this file exists.** S1-Build moved part 2b-2 to 16 Dec 07:00 (S1-BUILD-TO-COORD-S1, 15 Dec 21:15, #2676). Its list names "S2L-X2 items 2–4", but S2-Link's later requests are not on that list (the feedback keys, the UTS and CSU links, the CSU fee list, the AUTO-WAVE rebinds). This page states every S2-Link request once, with exact keys, so one export answers them all.
 
-**Key file:** [`S2-LINK-EXPORT-REQUEST-KEYS-0700.csv`](S2-LINK-EXPORT-REQUEST-KEYS-0700.csv). It has **862 courses**, each with a course UUID, CRICOS code, provider and item codes. No UUID is missing or duplicated.
+**Key file:** [`S2-LINK-EXPORT-REQUEST-KEYS-0700.csv`](S2-LINK-EXPORT-REQUEST-KEYS-0700.csv). It has **866 courses** (862 at 21:32; 4 added at 22:34 from Feedback-Closure's 21:15 keys), each with a course UUID, CRICOS code, provider and item codes. No UUID is missing or duplicated.
 
 **Rules for every item:**
 - Derived structured values only, with **no page text**. The repository is public.
@@ -23,7 +23,7 @@
 | A3 | CSU international fee list | CSU 117253G, 117250K, 107739A | Stored copy of `study.csu.edu.au/international/course-fees`: evidence ID, sha256, `captured_at`. For each of the three codes: printed (yes/no), and a 2027 year label printed (yes/no) | Rule 8 international-offering proof, then S2-AER's entry value | 20:52 |
 | A4 | Link writes to review | AUTO-WAVE since 11 Dec; the 31 link admissions between 20:00 and 21:00 on 15 Dec; the changed-page recheck at 19:13 (43 keys) | Per write: `course_id`, `cricos`, old URL, new URL, time, job name, evidence ID | S2-Link checks each new URL with the scorer. A write that fails goes on the register | COORD-S1 20:14 |
 | B1 | Rebind register | 811 non-Canberra courses (`B1`) | Every stored own-host copy captured on or after 1 Jan 2026 that prints the code, in the flat shape (this is S2L-X2 item 4); plus the current bound URL and `active_lock` | Score every register course. A PASS becomes a proposed binding with its hash | 18:52 |
-| C1 | Provisional general-field cases | 34 courses (`C1`) | Current bound URL and evidence ID | Confirm "acquisition", or move the case to "binding" | 20:12 |
+| C1 | Provisional general-field cases | 38 courses (`C1`) | Current bound URL and evidence ID | Confirm "acquisition", or move the case to "binding" | 20:12 |
 | D1 | One-short link cases | 5 courses (`D1`) | Current lock status, link state, and any new stored own-host copy printing the code | Release check for the five link-only courses | 19:32 |
 
 **Not requested:**
