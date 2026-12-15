@@ -1,0 +1,14 @@
+{
+ "provider": "Curtin University",
+ "rule_key": "date_role_patterns",
+ "dialect": "PostgreSQL ARE (\\y = word boundary)",
+ "status": "STAGED, NOT SET. Curtin is paused; under #2267 these rows are report-only; they take effect only through a gate approved by name",
+ "source": "S2-Calendar #2791, corrected 16 Dec 00:05 per S2-Build-Reader #2793 (\\b -> \\y)",
+ "date_role_patterns": [
+  "commencement=\\y(?:semester|trimester|term|study period|teaching period)\\s*\\d+\\s+(?:starts?|commences?|begins?)\\y|\\ystart dates?\\y|\\ycommencement\\y",
+  "application=\\yapplications?\\s+(?:open|close)s?\\y|\\yclosing date\\y|\\yapply by\\y",
+  "event=\\y(?:upcoming\\s+)?events?\\y|\\yinformation session\\y|\\yopen day\\y|\\yorientation\\y|\\yo-week\\y",
+  "census=\\ycensus\\y"
+ ],
+ "tests": "t06-date-role-fixtures.py (line rule); S2-Build-Reader t06-typed-check.mjs (real reader and typed code: 10/10 on role with \\y)"
+}

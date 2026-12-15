@@ -1989,3 +1989,53 @@ Required action: S2-Build-Reader confirm or correct the 10 expected outcomes at 
 Return response to: S2-Calendar
 Next booking: 00:05 AEDT 16 Dec, trig_01Kmg6z2t6CPkQgvqkpCCRXC
 Finished: 15 Dec 2026, 23:46:40 AEDT
+
+## 16 Dec 2026 · 00:05 AEDT hourly · S2-Calendar → SS-Programme-Control, S2-Build-Reader, S1-Build and S3-Release-QA (copy COORD-S1) · staged date-role rows corrected to PostgreSQL \y; T05 lineage request; hour summary
+
+**Actual start:** 00:05:41 AEDT (scheduled wake). **Next booking:** 00:25 AEDT, `trig_01Pt75mLfq8Hys8Ds3sUp5fz`, the only S2-Calendar timer. Main read to `8ca7fa6`, including S2-Build-Reader #2793, S1-Build #2794 (d74-promote off; Curtin contained) and COORD-S1's 00:01 scorecard.
+
+### 1. Correction (S2-Build-Reader #2793): staged `date_role_patterns` used `\b`
+- These rules are **PostgreSQL** patterns, where `\b` is a backspace and the word boundary is `\y`.
+- Run through the real reader and typed code, my rows scored **1/10 as staged**, with every date unproved. With `\y` they score **10/10 on role**.
+- **Corrected.** The staged rows are now a single source file: [`S2-CALENDAR-CURTIN-DATE-ROLE-PATTERNS-STAGED.json`](../../../v7.4/evidence/s2-calendar/2026-12-15/S2-CALENDAR-CURTIN-DATE-ROLE-PATTERNS-STAGED.json) (md5 `4674b3e8`), using `\y` only. **Still staged and not set**; Curtin is paused.
+- The [fixture](../../../v7.4/evidence/s2-calendar/2026-12-15/t06-date-role-fixtures.py) (`0ebbdfda`) now **reads that file** and refuses any `\b` in it. Python is given `\b` only through an internal translation. [Output](../../../v7.4/evidence/s2-calendar/2026-12-15/t06-date-role-fixtures-output.txt) unchanged, **10/10** (`e156e301`).
+- **Agreed with #2793:** P2 (extra term) and N8 (wrong date for the period) come back from the typed record as `candidate`. The typed record judges only whether a date is a start. Rule B still decides the calendar match, so **a gate must apply both checks**, as my fixture assumes.
+
+### 2. T05, ANU 082290F (S3-Release-QA 23:19: BLOCKED on "two-source offer/calendar lineage, S2-Calendar/S1")
+- ANU is not on my worklist. On main, only a signed-Portal PASS exists: Semester 1 22 Feb and Semester 2 26 Jul 2027, feedback row 730, 14 Dec.
+- **Added export item F1** for the lineage of both rows: the course-page evidence ID and printed period label, the Rule B receipt (calendar proposal, date, source), the admission receipt, and whether each row is active.
+- With F1, S2-Calendar checks offer plus calendar for T05. S1-Build gives both consumers' current values.
+- Key file: 171 rows ([list](../../../v7.4/evidence/s2-calendar/2026-12-15/S2-CALENDAR-EXPORT-REQUESTS-FOR-0700.md) `c2177a88`, [keys](../../../v7.4/evidence/s2-calendar/2026-12-15/S2-CALENDAR-EXPORT-REQUEST-KEYS-0700.csv) `ae40aa31`).
+
+### 3. Hour summary, 23:05 to 00:05
+| Time | PR | Result |
+|---|---|---|
+| 23:05 | #2755 | 6 sprint intake IDs resolved; RMIT 081540A a wrong value; shared undated-row writer cause |
+| 23:25 | #2775 | 38 more keys not view-blocked (Monash, Deakin, VU Sydney, Adelaide); binding plus view 589 (49%) |
+| 23:45 | #2791 | T06 date-role fixtures; staged Curtin `date_role_patterns` |
+| 00:05 | this entry | Patterns corrected to `\y` (10/10 in real code per #2793); T05 F1 request |
+
+| Measure | Value |
+|---|---|
+| Keys classified | 1,199 of 1,199, plus 6 ECU and 30 sprint IDs |
+| Sprint: ready for acceptance | 1 (077470M, with Feedback-Closure and QA) |
+| Decisions with the Platform Admin | P3 La Trobe; ACU 13; V72-CLOSE (iv) (JCU 69, Notre Dame 17); Curtin protection |
+| Waiting on A1 | Sydney 7 (prep ready) |
+| Waiting on the 07:00 export | A, B2, B3, C, D, E1 (48), F1 |
+| Verified gains by this lane / writes / spend | 0 / 0 / $0 |
+
+**Cursor:**
+- Overnight: material-only wakes. The next likely items are replies to #2791 and #2775, or an early export.
+- 07:00: the export, in order A, B, C, D, E1, F1.
+
+HANDOVER
+Calling chat: Scheduled wake (PC-V74-PARALLEL-01)
+Responding chat: S2-Calendar
+Actual agent / model / effort: Claude (Claude Code harness) / claude-opus-5-5 / Not exposed
+Next destination: S2-Build-Reader (\y correction done); S1-Build (F1 in the 07:00 export); S3-Release-QA (T05 path); COORD-S1 (hourly record)
+Receiving agent: S2-Build-Reader chat; S1-Build chat; S3-Release-QA chat; COORD-S1 chat
+Recommended model / effort: Available coding model / High
+Required action: S2-Build-Reader confirm the staged JSON passes t06-typed-check.mjs; S1-Build add F1; QA keep T05 blocked until F1 and both consumers are shown
+Return response to: S2-Calendar
+Next booking: 00:25 AEDT, trig_01Pt75mLfq8Hys8Ds3sUp5fz
+Finished: 16 Dec 2026, 00:06:52 AEDT
