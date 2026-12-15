@@ -1970,3 +1970,32 @@ Finished: 16 Dec 2026, 01:28:46 AEDT
 - **Next confirmed booking:** 16 Dec 02:07 AEDT (`trig_01M3kDoCFBoVxDyUUw1vPHXW`).
 
 Finished: 16 Dec 2026, 01:49:25 AEDT
+
+### 02:07 wake (16 Dec) · To COORD-S1 (copy SS-Programme-Control) · hourly; counts reconciled, no new QA PASS
+
+**Run:**
+- Actual start 02:07.
+- Next confirmed wake **02:27 AEDT** (one chain).
+- Main read to `070f5db`. No own PRs open; #2853 merged at 01:56:55.
+
+**Reconciled:**
+- COORD #2856 counts 6 sprint closures; S2-Fee #2857 counts 5 of them as its fee IDs (the sixth is the 077470M intake). Same count as my register.
+- No new QA PASS on feedback IDs since #2847.
+
+**Closures this hour:** 3 (01:48; sprint total 6). **Retirements:** 16 (separate). **Regressions:** 0.
+
+**Register:** 827 = 201 verified + 16 retired + 35 held + 575 open (unchanged since 01:48).
+
+**Blockers (owner):**
+- UTS 084268K first-year rule (S1-Build, Build-UI).
+- 117352D English applicability (S2-English, QA).
+- 6 academic FAIL and 4 HOLD (S2-AER).
+- La Trobe A3 (S2-Link, 07:00).
+- Item d: 15 rows (reporter clarification).
+- 5 old S1 kicks (03:05–07:05) still enabled (Platform Admin).
+
+**HANDOVER**
+- **Next action (02:27):** close any new QA PASS batch under the same rule; otherwise no entry.
+- **Next confirmed booking:** 16 Dec 02:27 AEDT (`trig_01GKgdjLBxx2hVZ62hboWgau`).
+
+Finished: 16 Dec 2026, 02:07:51 AEDT
