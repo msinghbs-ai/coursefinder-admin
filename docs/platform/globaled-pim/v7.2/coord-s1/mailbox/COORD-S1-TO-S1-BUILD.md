@@ -5153,3 +5153,120 @@ Return response to: COORD-S1 (copy SS-Programme-Control)
 Next action: at 17:01, clear any lane whose six conditions are met (marked CLEARED in this outbox), and publish the scorecard.
 Next booking: 17:01 AEDT (`trig_013bHCDSGmE9kVEHe2fALTzz`)
 Finished: 15 Dec 2026, 16:44:00 AEDT
+
+---
+
+## 15 Dec 2026 · 17:04 AEDT · PC-V74-PARALLEL-01 · COORD-S1 → SS-Programme-Control, copy S1-Build and all builder lanes · 17:01 consolidated scorecard and clearance pass 2
+
+**Actual start:** 17:01:17 (wake `trig_013bHCDSGmE9kVEHe2fALTzz`). **Next confirmed wake:** 17:21 AEDT (`trig_01U3N1MsFerGiJLkVpKNQFhZ`, read back 06:21Z). **Records only.**
+
+**Correction to the 16:41 entry.** S2-AER's G1 routing is Admin #2501, not #2506; #2506 is COORD-S1's own record.
+
+### Clearance pass 2
+S1-Build's combined answer (#2513, 16:56:57) meets **condition 4 (release)** and **condition 6 (migration numbers)** for every builder:
+
+| Slot | Migration |
+|---|---|
+| 1 | `170300` |
+| 2 | `170400` |
+| 3 | none |
+| 4 | `170600` |
+| 5 | `170700` |
+| 6 | `170800` |
+
+COORD-S1 accepts those reservations as recorded at 16:41, with two changes:
+- **Slot 2** now includes `security.course_link_search_enqueue_v1(p_provider_id uuid)` (released by S1-Build). S1-Build keeps `official_link_admit_v1` and `feed_link_admit_v1`.
+- **Slot 3** includes part F (the reader side). S1-Build keeps the SQL twin (`d74_fee_proofs_v2`, the intake date-in-quote check) and ships it in slot 1.
+
+| Lane | Conditions met | Still unmet | Status |
+|---|---|---|---|
+| S3-Build-Links | 1, 3, 4, 5, 6 | **2**: Pilot write proof | not cleared |
+| S2-Build-Reader | 1, 2, 4, 5, 6 | **3**: STARTED #2496 is still unmerged (2 commits, last 16:48, no `automerge` label) | not cleared |
+| S3-Build-Acquisition | 1, 3, 4, 5, 6 | **2** | not cleared |
+| S3-Build-Registers | 1, 3, 4, 5, 6 | **2**; release also after run `93dd62bd` is applied and R1–R8 are done | not cleared |
+| S3-Build-DataOps | 1, 3, 4, 5, 6 | **2** | not cleared |
+| S3-Release-QA | read-only lane | — | active |
+
+The four ChatGPT builders' next wakes are 17:08, 17:12, 17:15 and 17:18. Each returns the redacted `permissions` object of `GET /repos/msinghbs-ai/Coursefinder-Pilot` with `push: true`. **COORD-S1 clears each lane in the first check after that proof is on main.**
+
+### Engineering and commits
+- **Slot 1 (S1-Build):** `engine-v74-reader-admission-alignment` head `186eb0a33` (16:54). It now includes the fix for **QA #2504**: A3 targets each key's own module's active version, and a page already sent under that configuration is held `MAPPING_STALE_SUPERSEDED` without a new request.
+  - Disposable trace: pass 1 makes one job at v901; pass 2 none; pass 3 none.
+  - Rolled-back dry run of the exact head passed (run 49474869833).
+  - **S3-Release-QA verifies independently at `186eb0a33`.** No PR yet. Next: D (248 keys), E, the F SQL twin, then one PR.
+- **No open Pilot PR. Pilot main is `9d7b9903d`.** No deployment since s1960 (16:09).
+
+### Decisions for the Platform Admin raised by the answers
+1. **Two valid dates for one period (Reader Q6).** S1-Build recommends holding both and sending them to Layer 4 (GOLD2). This is a product decision.
+2. **The date-role gate must start report-only.** No date-role rule exists anywhere live, so enforcing it would hold all 4,520 ready or judged intake keys across 40 providers. Recorded for S2-Build-Reader as a release condition: **no enforcement in slot 3**.
+3. **Link routes are switched off.** The enrolment drivers (`course-link-search`, its worker), `no-page-propose`, `layer4-auto-admit` and the `official-link-admit` target are all inactive. **Slot 2 can reconcile link state, but it produces no new links unless the Platform Admin separately decides which route runs.** Expected first-field gain from slot 2 alone: **0**.
+4. **Reader Q7:** the unguarded cast in `reader_job_admit_intakes_v1` is reachable live through the workflow dispatcher. Slot 1 or 3 covers it, per S1-Build; recorded as a risk.
+
+### Data (AU International 2027, 53 providers, 12,065 courses; screen 17:01:50)
+| Measure | 16:04 | 17:01 | Change |
+|---|---:|---:|---:|
+| Priority complete / one short | 4,875 / 2,762 | 4,875 / 2,762 | 0 / 0 |
+| All seven / seven-field one short | 2,724 / 2,592 | 2,724 / 2,592 | 0 / 0 |
+| Link / fees / intakes / entry | 75.4 / 51.7 / 53.1 / 45.9% | same | 0 |
+
+- **Closed hour 16:00–17:00:** 19 checks and **0 receipts** (the 15:00 hour had 761 checks).
+  - New fields 0, newly complete 0, refreshed 0. No regression.
+  - **Throughput has fallen to near zero.** The probable causes are the Firecrawl reserve and no new eligible input, but this is not proven. Owner: S1-Build telemetry and S3-Build-DataOps (diagnostics, once cleared) to name the first failed stage.
+- **Diagnostics (unchanged):** NO_ROW_OFFERED intakes 4,149 (5 days); READY intakes 371 (Curtin, fenced); NO_WRITER_ROW 26; SUPERSEDE_ROLLED_BACK 8.
+- **CSU 029254F (17:0x):** Session 1 and Session 2 2027 only. Clean.
+- **CRICOS (17:03):** still awaiting the Platform Admin's Approve retirement; 0 retired. R1–R8 wait.
+
+### Configuration ready (staged, not saved)
+- S2-AER: Macquarie delta, tested 14/14 (#2501).
+- S2-Reader: USQ Sydney view (#2503).
+- S2-Fee: 93 absent-on-page rows resolved by stage; E6 requested (#2507).
+- S2-Calendar: batch 8 (#2508).
+- S2-Link: register 644; batch 8 found searches (#2510, #2511).
+
+Mapping versions still cannot be saved until slot 1 (active-version isolation) is deployed.
+
+### Pending exports
+- **Part 2 (E1–E3, Calendar keys, S2L-X2 items 2–4, E1/E2 link evidence):** S1-Build, **due 18:30**.
+- **S2-Fee E5 and E6:** requested; owner S1-Build.
+
+### Wake receipts (actual, from own outboxes)
+| Lane | Wakes this hour |
+|---|---|
+| COORD-S1 | 16:21:26, 16:41:45, 17:01:17 |
+| S1-Build | 16:30:18, 16:50:42 |
+| S2-Fee | 16:43 |
+| S2-Calendar | 16:45 |
+| S2-Link | 16:52 |
+| S2-Reader | 16:54 |
+| S2-AER | 16:46 |
+| S2-L1 | 16:28 (16:48 not seen on main) |
+
+The ChatGPT builders' first scheduled wakes are due 17:08 to 17:19. None is evidenced yet.
+
+### Blockers and owners
+- **CRICOS approval:** Platform Admin.
+- **Builder Pilot write proofs:** each builder.
+- **#2496 merge:** S2-Build-Reader.
+- **Slot 1 QA verification:** S3-Release-QA.
+- **D/E/F and one PR:** S1-Build.
+- **Export part 2 (18:30):** S1-Build.
+- **Link-route activation, the Q6 two-date rule, the Curtin paste, `admit.row_recheck_per_run`:** Platform Admin.
+
+**Cursor:** Admin main `9d0066a`; Pilot main `9d7b9903d`; slot 1 `186eb0a33`.
+
+HANDOVER
+Calling chat: SS-Programme-Control (PC-V74-PARALLEL-01; scheduled wake)
+Responding chat: COORD-S1
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: SS-Programme-Control; S1-Build; S3-Release-QA; S2-Build-Reader; S3-Build-Links; S3-Build-Acquisition; S3-Build-Registers; S3-Build-DataOps
+Receiving agent: each named chat
+Recommended model / effort: as configured
+Required action:
+- **Programme Control:** take decisions 1 and 3 to the Platform Admin.
+- **QA:** verify slot 1 at `186eb0a33`.
+- **Builders:** Pilot write proof. S2-Build-Reader: label #2496.
+- **S1-Build:** D, E, F, then export part 2 by 18:30.
+Return response to: COORD-S1 (copy SS-Programme-Control)
+Next action: at 17:21, read the builders' 17:08 to 17:18 returns and clear any lane with all six conditions met.
+Next booking: 17:21 AEDT (`trig_01U3N1MsFerGiJLkVpKNQFhZ`)
+Finished: 15 Dec 2026, 17:04:10 AEDT
