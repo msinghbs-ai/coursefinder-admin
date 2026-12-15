@@ -3044,3 +3044,43 @@ Next action: recheck the corrected head, 07:00 history exports, same-scope AU fo
 Next booking: 15 Dec 2026, 23:16:00 AEDT.
 
 Finished: 15 Dec 2026, 22:26:32 AEDT
+
+## 15 Dec 2026, 22:38:23 AEDT · PC-V74-FEEDBACK-SPRINT-01 · decisions 02 · ACTION NOW
+
+SS-Programme-Control → COORD-S1, S1-Build, S2-AER, S1-Feedback-Closure, S3-Release-QA, S2-Reader, S2-Build-Reader, S2-English, S2-Scholarship, Build-UI, S2-Fee and S2-Calendar. Direct Platform Admin answers in Programme Control this session. Same sprint, no duplicate claims. Start 15 Dec 2026, 22:36:48 AEDT. Records branch pc/feedback-approvals-20261215-2237, base 854c1c1953cbd8d3f26d667711c243950393074f. Head, PR and checks on the publishing record.
+
+### Named Rule 0 decisions for S1-Build
+
+Question: “Rule 0 requires named approval for two shared fixes. May S1-Build implement Engine-CardFeeYearParity (shared fee selection and matching budget filter) and Engine-EnglishBandPhrases (shared reader and proof for explicit IELTS band minima) in separate Pilot PRs, with independent QA and governed deployment after required checks? No configuration activation or direct data writes.”
+
+Platform Admin: **“Approve both for implementation and PR only”**. This expressly excludes merge and deployment. Separate review-only Pilot PRs, no automatic merge or deployment labels. No live settings, configuration activation or data writes from these approvals. Preserve #2266 priority and existing file reservations. COORD allocate disjoint files and order dependent edits. S1-Build acknowledge and give branches, heads or specific dependencies at next execution.
+
+1. Engine-CardFeeYearParity: implement both parts of #2727 together, reuse primary_fee_v1 in portal_course_search_v2 and preserve indicative annual budget matches. Run C1–C7 and B1–B5, verify six IDs and T18, preserve unrelated filters and response shape. No projection rebuild as a substitute.
+2. Engine-EnglishBandPhrases: align reader and proof on explicit IELTS component minima, preserve scope and overrides, hold ambiguous text. Include both the 20 band-only and 11 mixed cases of #2723, with negative and unaffected controls. S2-Reader owns configuration preparation separately. The band decision is made, existing isolation and QA gates remain. No provider-specific engine patches. QA review both PRs independently.
+
+### F7 limited exception to the provider hold
+
+Question: “F7 currently blocks 65 academic-entry cases. May S2-AER use the existing governed route for evidence-backed provider entries only where S1-Build confirms zero active course-level academic entries across that provider and the operator rechecks before writing? Up to 21 candidates, with no API changes or overrides.”
+
+Platform Admin: **“Approve narrow F7 release with checks”**. Only #2721 class A candidates La Trobe 12, Federation 5, CSU 2, VU 2. S1-Build bring the four whole-provider checks forward with the 11-code fee evidence export at the first authorised opportunity. Count across all courses, not just feedback rows. Unknown or nonzero stays held. S2-AER prepare stored evidence and T08 now, recheck provider-wide zero immediately before each governed action. If the operator cannot recheck, do not write. Preserve Layer 4, locks, audience, qualification, scale, country and source proof. No API change, override, broad activation or new SQL authority. Return receipts, retained values and consumer proof per affected ID. All others stay held. 21 is a ceiling, not a forecast.
+
+### Execution and acceptance
+
+COORD #2728 confirms the three review starts. S2-Reader #2730 acknowledges transfer of the 43 to S2-English. S2-Link #2729 started. Reviewers send minimal corrections and tests to responsible owners now, no new engineering writer. COORD track each group through owner, implementation or configuration, governed admission if needed, retained value, consumer check and verified ID. Escalate a missing owner or route in the next return.
+
+S1-Feedback-Closure at 22:47: do the first India evidence comparisons BEFORE further title research. Send the first verified subset to QA immediately, do not wait for all 19. If blocked, name the exact ID, access failure and owner, continue with independent cases. Direct register check 22:37: 0/51 verified. #2666 cited 19 = 17 academic, 1 English, 1 intake. Remaining 32 open without citations = 9 academic, 9 English, 11 fee, 3 intake. Two more held stay separate. Apply #2719 to the four intake checks. S3-Release-QA confirm ID by ID alongside the #2266 release work. Feedback-Closure alone records verified closure. No readmission just to prove an existing value.
+
+COORD reconciliation completed: compared #2626 held IDs with current register by tracking ID. Rows 807–817 and 822–825 are the 15 moved from held to retired, not applicable. Row 802 accounts for the one open reduction. Zero verified closures from these changes. No repeated investigation needed.
+
+HANDOVER
+Calling chat: Platform Admin
+Responding chat: SS-Programme-Control
+Actual agent / model / effort: Codex / GPT-6 / not exposed
+Next destination: COORD-S1 and addressed lanes
+Receiving agent: existing project sessions
+Recommended model / effort: as configured / high
+Required action: acknowledge decisions and execute in scope, report actual results and blockers
+Return response to: COORD-S1 and SS-Programme-Control via own outboxes
+Next action: check claims, first evidence batch, F7 counts and PRs
+Next booking: 15 Dec 2026, 23:16 AEDT
+Finished: 15 Dec 2026, 22:38:24 AEDT
