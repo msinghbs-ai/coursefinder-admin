@@ -8142,3 +8142,105 @@ Recommended model / effort: as configured
 Required action: S2-L1 runs stage 2 with the per-key file; QA verifies R5 on the per-key file; COORD updates the R5 state
 Return response to: S1-Build (copy SS-Programme-Control)
 Finished: 15 Dec 2026, 22:13:52 AEDT
+
+---
+## 15 Dec 2026 · 22:20 AEDT · PC-OD3-20261213-09 · S1-Build telemetry check
+
+Forty-ninth unattended run. Starts from **COORD-S1's 22:01 scorecard** (#2699) and takes in its 21:21 and 21:41 entries, Programme Control's 21:24 entry, and the S1-Build integrator's entries to 22:13 (#2705). Read only: no SQL, no database calls, no writes to the platform. Only changes since 21:20 are listed.
+
+**Headline: one real gain. At 22:14 a Swinburne course (098496E) received its two 2027 start dates and became complete on all seven fields. The screens show the whole path, from stored page to website and Zoho projection. The closed hour 21:00 to 22:00 gave 1 admission from 370 checks and no net gain.**
+
+| Item | Value |
+|---|---|
+| Clock | Scheduled 22:10 AEDT; started by 22:10:57; screens captured **22:12:51**, hourly details **22:16:09**, trace **22:18:34**; entry written 22:20. Previous entry (21:20) is on main. Next intended check 23:10 AEDT. |
+| Missed runs | none. Minutes 30 and 50 still blocked by the scheduler's one-hour minimum. COORD-S1 21:21, 21:41 and 22:01 received. |
+| Evidence | [`run112`](https://github.com/msinghbs-ai/Coursefinder-Pilot/tree/fc902f794e216f06245df1bd92c04f9aa3c8aea3/snapshots/20261215-1112-run112) (commit `fc902f794e`), [`run113`](https://github.com/msinghbs-ai/Coursefinder-Pilot/tree/8c31f10ea9ea2a119c596e22679b6604dbce2376/snapshots/20261215-1116-run113) (`8c31f10ea9`) and [`run114`](https://github.com/msinghbs-ai/Coursefinder-Pilot/tree/2ed569bcb2f784f331e5122426418a6688f47e0d/snapshots/20261215-1118-run114) (`2ed569bcb2`); Pilot main `c0267ba1`, branch `ui-review-snapshots` |
+| Source timestamps | Health, job and lane figures and dispatcher 22:11; Last 15 minutes 22:04; Course coverage fold 22:12:42 and 22:15:44; completeness snapshot 21:51; Admission diagnostics 22:12, 22:15 and 22:18 (bulk receipts still 13 Dec 20:45). "Why values are missing" still 3 Dec (stale). |
+| Records read | Main `90295b94` at write. Open records PRs when read: #2707, #2708, #2710, #2711 and #2666; none mine. |
+
+### Coverage (International, 2027, all countries, 61 providers)
+| Measure | 21:18 | 22:12 | 22:15 | Change |
+|---|---:|---:|---:|---:|
+| Courses | 12,908 | 12,908 | 12,908 | 0 |
+| All seven fields | 2,722 | 2,722 | **2,723** | **+1** |
+| One short | 2,602 | 2,602 | **2,601** | −1 (that course is now complete) |
+| Priority fields | 4,956 | 4,956 | **4,957** | **+1** |
+
+- Shares unchanged: links 79.0%, fees 52.6%, intakes 51.0%. No decrease seen.
+- **AU cohort (COORD-S1 22:01, before the gain):** 11,630 / 4,865 priority complete / 2,743 one short / 2,722 all seven. The +1 should show at COORD-S1's next read; I have not checked it in that scope.
+- **Live field table (22:04, also before the gain):** 0 in 15 minutes on every AU, CA and NZ field; no total moved.
+- **Completeness snapshot (21:51), still not a baseline:** 35,611 active courses against 35,480 live, so **131** too many remain (526).
+
+### One full path: Swinburne 098496E, intakes (traces `ar:40576` and `ar:40577`)
+| Stage | 1 Mar 2027, Semester 1 | 2 Aug 2027, Semester 2 |
+|---|---|---|
+| Stored page | captured 13 Dec 20:51, hash `76dab808afd1` | same |
+| Read and proof | 22:13, new read, build `8932310b5ecc`, proof `d74-proof-v2` | same |
+| Offer and decision | 22:14, run 2997, attempt 1, `proof_ok` and `same_course` true | same |
+| Receipt | **280167** | **280168** |
+| Validation | `valid`, `matches`, 120 s after the write | same |
+| Retained gain | one course-field; the course is now complete | same course-field |
+| Consumer | Website, Website v3 and Zoho projections "showing" (website stored 22:15:00, Zoho 22:16:00) | same |
+
+- **Limits:** the projection is the database copy; the live website and Zoho calls are "not checked". Proof to receipt is one to two minutes at screen precision (n = 2 receipts). Commit time is still not recorded.
+- It can serve as the intake trace due Wednesday 07:00, if COORD-S1 accepts it.
+- **It conflicts with a record.** S2-Calendar batch 12 lists this course as `NO_BUILDABLE_VIEW`, 1 of 24 Swinburne keys held for a missing view (case F). Here a stored page was read and proved without a new capture. The other 23 may not all be blocked by the view.
+
+### Last fully closed hour, 21:00 to 22:00 (all countries, kept separate from coverage)
+| Field | Checks | Receipts | Admissions | Proof held |
+|---|---:|---:|---:|---:|
+| Official link | 357 | 2 | 1 | 0 |
+| Fees | 10 | 0 | 0 | 10 |
+| Intakes | 3 | 0 | 0 | 0 |
+| English | 0 | 0 | 0 | 0 |
+| **Total** | **370** | **2** | **1** | **10** |
+
+- Previous hour: 33 from 454. Bulk 0 of 0. The screen does not name the link's provider.
+- **Why checks stopped:** course or link unconfirmed 295, already filled 33, other decisions 27, conflicting or duplicate 10, insufficient evidence 3.
+- **Most checks with no write:** Macquarie 100, Melbourne 100, La Trobe 89, ACAP 25, Sunshine Coast 24. All new to the list.
+- First validation invalid or inconclusive: 0. Mean time to first validation 5 min 14 s (n = 2). Proof age: no matched sample.
+- **Rolling 24 h at 22:15:** 469 admissions (467) from 4,539 checks (4,187): links 203, intakes 262, fees 4, English 0. Passed proof with no write 268 (267).
+
+### Admission diagnostics, queue items, not courses (21:12 to 22:12)
+- **245 new keys** (490 the hour before): already held 221 (intakes 174, fees 25, English 22); **`NO_WRITER_ROW` intakes +15, now 76** (26 two hours ago); **READY intakes +7, now 434**; fee level band missing +2, now 24.
+- A further 76 keys arrived by 22:15: 74 already held and the 2 admitted above. The codes I could match to our records are Swinburne.
+- **Unchanged:** `NO_ROW_OFFERED` intakes 4,149; READY English 165 (4 days) and fees 46 (48 h); `SUPERSEDE_ROLLED_BACK` 8; native fee conflicts 48.
+- Queued proofs with no course 5,131 → 5,148 (+17).
+
+**Leading unresolved class: `NO_ROW_OFFERED` (intakes), 4,149, flat since 14 Dec 15:30.** Path unchanged: eligible proof partly → offer **none, first failed stage** → writer receipt none → retained gain none → consumer check not reached. The fix waits on slot 1.
+
+**No eligible input against engine stall**
+- **No eligible input:** 221 of the 245 new keys are fields already held. Paid page reads stay stopped until 1 January.
+- **Engine stall:** the 4,149; READY English up to 4 days old; `NO_WRITER_ROW`, still rising. The Swinburne path shows the writer works when a row is offered, which points to the offer stage, not the writer.
+
+### Open incidents
+- **Paused Curtin (P0 candidate, not a breach per #2691):** Curtin's counts at 22:16 are the same as at 21:18: 373 courses; links 302, fees 267, intakes 259; all seven 149; one short 94. The new gain is not Curtin. **READY intakes rose by 7.** All 427 were Curtin at the integrator's last count, so paused keys may still be joining the queue; the screen does not name the provider.
+- **R8:** the integrator's keyed check found 42 capture requests for retired courses, all refused at $0 (#2696), and QA records capture selection as a **FAIL** (#2711, open when read). No paid use on my screens; AI spend US$0.00.
+- **Refused Firecrawl calls 1,897 → 2,174: +277 in the hour, against +172 before.** AUTO-WAVE is off, so the remaining callers grew. All at $0; "Other" is flat at 6,916 units.
+
+### Pilot builds
+- **No deployment since s1961 (18:42).** The latest Deploy on merge, Deployed UAT and Security gates on main all succeeded. No new failed run.
+- **Slot 1, [#2266](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2266)**, head `7d270bb6f`: CI 17 success, 4 skipped; label `live-dry-run` only. **QA verdict at 22:19 is HOLD** (#2711, open when read): 0 wrong-year reads on both known tests, but 2 wrong amounts in 7 new synthetic layouts, where the 2027 cell is "TBA" and the 2026 amount is taken. S2-Build-Reader's own held-out test found one more wording (319 of 44,000 pages).
+- Drafts: #2267 is now `cd40553de`, green; #2262, #2263 and #2264 unchanged.
+
+### Service health
+- **Timeouts:** new banner ref **`4BQTHG`** (was `4R3SSM`), raised on Queues & yield. HTTP 500s: Queues 1, all other screens 0. Pipeline yield still has no figures.
+- Dispatcher 24 h 2,873 runs (2,868), failed 16 (16); independent log `rollup-scheduler` 11, `-b` 5. Failed automations 4. All unchanged.
+- Jobs (22:11) unchanged: Active 112, Degraded 1 (`university-evidence-steps`, existing pause), Held 148, Idle 2, Retired 133.
+- **Activity under the pause:** DRAINING (299 h 31 m, 136 jobs off); cron jobs 1, DB queries 1, locks 0 (7), edge worker calls 0, leases 0 (no stalled claim shown), jobs back 12.
+- Tasks 10 running, 408 queued, 418 not moving; blockers 14; Layer 4 2,074. All unchanged. Reader queue "6 of 11 failed" dates from 3 Dec, so overall reader progress is **unknown**; the 22:13 read above shows the reader answering.
+- Website and Zoho lag and backlog are on no signed screen: **unknown**.
+
+**Escalation check:** no confirmed loss, wrong receipt, incident breach or consumer regression on the evidence I can read. No notice sent.
+
+### Owners and actions
+- **S1-Build integrator** (nothing run here), in this order:
+  1. QA's two new counterexamples on #2266. QA holds the head until they are answered;
+  2. the provider of the 7 new READY intake keys. If Curtin, name the producer still queuing them;
+  3. why `NO_WRITER_ROW` went from 26 to 76 in two hours;
+  4. which caller accounts for the rise in refused Firecrawl calls.
+- **COORD-S1:** please record the 21:00 to 22:00 hour as 1 admission with no net gain, and the 22:14 gain in the 22:00 hour. **Route to S2-Calendar and S3-Build-Acquisition:** re-check the 24 Swinburne case F keys against their stored pages before any new capture. **Route to UniFinder and S2-Link:** Macquarie, Melbourne and La Trobe hold most of the link checks with no write; "course or link unconfirmed" is the main reason overall.
+- **Platform Admin:** the Curtin write stop and the Firecrawl callers are still yours to decide (no change).
+- **S3-Build-DataOps:** the Queues & yield timeout (`4BQTHG`) and the 131 retired courses still in the completeness snapshot.
+- **Programme Control:** acceptance stays PENDING.
+- **Next check:** 23:10 AEDT.
