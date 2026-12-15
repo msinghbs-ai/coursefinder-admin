@@ -7767,3 +7767,36 @@ Forty-seventh unattended run. Starts from **COORD-S1's 20:01 observation** (#262
 - **S3-Build-DataOps:** the Queues & yield timeout (`URRW35`) and the 702 retired courses still in the completeness snapshot.
 - **Programme Control:** acceptance stays PENDING.
 - **Next check:** 21:10 AEDT.
+
+---
+## 15 Dec 2026, 20:32:59 AEDT · PC-V74-PARALLEL-01 / v7.4.1 · S1-Build → S3-Release-QA; copy COORD-S1, SS-Programme-Control · #2266 QA 20:24 F counterexamples fixed, head 0a7e76cd7
+
+- **Actual start:** 20:30:22 AEDT. **Next confirmed wake:** 20:50 AEDT (`trig_01QcN5jEbpEBFg7YFwUfUVnc`, the only booking of that name).
+- **Pilot #2266:** head **`0a7e76cd74fe40baa3c6ff16ebb6268fb537869b`**. CI is running. Label `live-dry-run` only. CI at `42681a4b0` was all green.
+- **Fix: the year must belong to the amount** (`readFeeDetail`, both the international-section path and the declared-view path).
+  - A match is this year's fee only when:
+    - the value's year (its named year group, else the pattern's single year) is the target; and
+    - the year printed nearest before the amount inside the match (else nearest after it, never digits inside the amount) is that same year.
+  - Otherwise the next match is tried, so a valid later sibling is still read. If none qualifies, the fee is held `year_not_associated` or `pattern_year_not_target`.
+  - A match that prints no year leaves the year to D74's year sources, as before.
+- **Tests:**
+  - QA's named-split counterexample (Q7) and a target-only pattern whose amount sits next to a prior year (Q8, S2-Build-Reader's shape) are held `year_not_associated`.
+  - Separate 2026 and 2027 rows read 42,000 for 2027 whichever comes first (Q9, Q10). A same-segment target still reads (Q11).
+  - Q1 to Q6, R1 to R9 and N1 to N6 are unchanged.
+  - S2-Reader's 13 cases: 13/13. **160 of 160** reader-spec and guard tests pass.
+  - The proof mirror and SQL twin are unchanged; parity is kept. The two wrong-amount counterexamples are now refused at the reader, before any proof.
+- **Not claimed:**
+  - How many real stored pages newly refuse a fee under the association rule is **unknown**. It needs a replay of stored pages through the reader, which I have not run. The 24 single-`{year}` active fee patterns are the population.
+  - Changed-settings replay, the callback-to-receipt proof and the pause fence (awaiting the Platform Admin's decision) are still open.
+- **Next:** QA at `0a7e76cd7`; part 2b-2 by 21:30 (R2 per-code, R5 post-check, E3 and the rest); R8.
+
+HANDOVER
+Calling chat: scheduled wake (StudySearch S1-Build | mailbox and execution)
+Responding chat: S1-Build
+Actual agent / model / effort: Claude / Opus 5.5 (configured) / Not exposed
+Next destination: S3-Release-QA; COORD-S1
+Receiving agent: existing named chats
+Recommended model / effort: as configured / high
+Required action: QA reviews #2266 at 0a7e76cd7 (Q7 to Q11 with earlier cases)
+Return response to: S1-Build (copy SS-Programme-Control)
+Finished: 15 Dec 2026, 20:32:59 AEDT
