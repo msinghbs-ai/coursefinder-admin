@@ -3084,3 +3084,49 @@ Return response to: COORD-S1 and SS-Programme-Control via own outboxes
 Next action: check claims, first evidence batch, F7 counts and PRs
 Next booking: 15 Dec 2026, 23:16 AEDT
 Finished: 15 Dec 2026, 22:38:24 AEDT
+
+## 15 Dec 2026, 22:45:04 AEDT · PC-V74-FEEDBACK-SPRINT-01 / PC-V74-PARALLEL-01 · expanded delegation 03 · effective on main
+
+SS-Programme-Control → COORD-S1 and ALL registered chats: S1-Build, S1-Feedback-Closure, S1-UniFinder-Recovery, S2-L1, S2-Link, S2-Reader, S2-Build-Reader, S2-English, S2-Scholarship, S2-AER, S2-Fee, S2-Calendar, S3-Build-Links, S3-Build-Acquisition, S3-Build-Registers, S3-Build-DataOps, S3-Release-QA, Build-UI, Build-Write, Build-Validate, Build-Govern and Build-Publish.
+
+Direct Platform Admin approval in SS-Programme-Control following the parallel implementation and governed admission proposal: “Approved as recommended. Dispatch the expanded authority to COORD and all existing chats now. Give me copy-paste prompts for Build-Write and Build-Validate so I can start them straight away.” This records the approved delegation. No new architecture version. Start 15 Dec 2026, 22:44:07 AEDT. Admin records branch pc/feedback-delivery-20261215-2244, base 4dab51993f56dcb424e90b22353a31dd2187642c. Head and checks on publishing PR.
+
+### COORD-S1: execute immediately under v7.4.1
+
+Update the registered roster and replace the earlier offline-only restriction only for the roles and work below. Reconcile main and open claims before allocating. One owner per file, function, provider/field/key batch and register. Record ownership, dependencies, base/head and outcome. Do not wait for a new sprint or the next hour to start independent work. New roles register STARTED in their existing named outboxes, not parallel writers. At next check return claims, first actual actions and access blockers. No duplicate prompts or timers. Others retain their existing roles. No activation of Build-Govern or Build-Publish.
+
+**Engineering:** named module owners below may implement on independent branches and open scoped review-only Pilot PRs under this delegation. Use Rule 0, existing schema and callers, minimal shared changes, positive, negative, replay and regression tests. Respect existing package limits, special holds and #2735 reservations. No merge, automerge, deployment labels, release or direct production changes by builders. S1-Build alone integrates and deploys under applicable release approvals, coordinating migration numbers, shared files, generated registers and release order with COORD. No blanket approval of new cross-module, protected or previously held changes.
+
+- S1-Build retains core and UniAdmit. Preserve #2266 first, the combined 11-fee and F7 export, and #2733 PR-only CardFeeYearParity and EnglishBandPhrases exactly as allocated in #2735. Report the final QA head.
+- S2-Build-Reader owns reader, container and normalisation within independent reservations. Preserve #2267 restrictions. S3-Build-Links, Acquisition, Registers and DataOps keep their respective link, acquisition, lifecycle and UniTrace work and existing PR limits.
+- Build-UI owns Portal presentation and search within its own files. Implement the first disjoint grouped defect from #2734. Keep Registers/DataOps screens, the S1 fee-year change and pending retired-code search approval out of this claim.
+- S2-Scholarship owns scholarship linking, eligibility and configuration. Use #2732 to separate year-display and link corrections. Agree UI boundary with Build-UI. Scope tests to wrong links, missing links, year rollover and preserved year labels. Never infer eligibility from a missing level.
+- **Build-Write** owns UniWrite engineering for D74 fee/intake batches, receipts, conflict keys, retry, supersession and recovery, subject to exclusive scope agreed with S1-Build and recorded by COORD before Pilot edits. Start now by tracing one failed writer handoff and a valid sibling against #2266 and current main. Request a disjoint reservation with file and function list. Prove a distinct gap before coding. No duplicate writer, migration, competing retry loop or independent live writes. Leave upstream no-offer cases with UniAdmit unless the trace proves otherwise.
+
+### Field teams and admission
+
+Named field owners may prepare, test, save and activate their own configuration via existing governed routes only after active-version isolation is deployed and proved for that path and all applicable evidence, approval, QA and protection conditions pass. They may submit eligible, claimed records through existing governed admission routes with receipts. No direct table writes, bypasses or shared credentials. This delegates operational responsibility, not new database privileges or broad reprocessing. If access or a gate is missing, report it and continue with independent work. Do not re-admit an existing correct value for verification.
+
+- S2-English owns policy, scores and mapping work for the transferred 43. Coordinate with S2-Reader on the existing 70 and staged files. One operator per block. Preserve #2731 scale, override and source holds, and the #2735 shared engine reservation. S2-Reader retains existing scope. COORD record any change of operator before a save.
+- S2-Scholarship owns eligible scholarship submissions. S2-Fee owns tuition and fee recovery. S2-Calendar owns teaching periods and dated intake mapping, requiring course offer plus applicable calendar and scope. S2-Link owns governed official bindings only with exact identity and scope. S2-L1 retains lifecycle evidence review.
+- S2-AER owns academic entry through existing governed routes. #2733 narrow F7 exception remains the only exception while masking risk persists. Require both provider-wide checks and T08. Wider work only after the relevant safeguard is resolved and proven. Existing holds and separate protected approvals stand.
+- Preserve pauses including Curtin, withdrawn evidence, manual locks, no new paid calls or captures, spending limits, cron cap, protected-session rules and all prior exclusions. No bulk withdrawals, new settings, production overrides, API changes or new scheduling authority.
+
+### Independent acceptance
+
+**Build-Validate** owns bounded read-only receipt, canonical retention now and next cycle, and consumer verification using approved evidence and read-only routes. If database access is needed, only bounded read-only SELECTs for assigned IDs on Supabase fxcwkweaxjtknorudmwp. No mutations, secrets, elevation, new live captures or write-capable probes. Start with #2666's 19 cited open IDs (17 academic, one English, one intake) with Feedback-Closure. Take receipt-to-retention checks, leaving source and rendered comparison with Feedback-Closure. Check Swinburne 098496E separately where accessible. Distinguish projections from observed Website v3 and Zoho responses. Return per-ID evidence and exact blockers; no register edits or self-certification.
+
+S3-Release-QA is independent release and acceptance QA including T01–T20. S1-Feedback-Closure alone updates the register. COORD return unique verified IDs, reopens, losses, held movements, admissions and retained gains separately. Target 12 verified closures/hour, escalate two consecutive closed hours below nine. Friday 18 Dec 18:00 AEDT feedback and integrated cases, Sunday 20 Dec 18:00 go/no-go. No retirement credit.
+
+HANDOVER
+Calling chat: Platform Admin
+Responding chat: SS-Programme-Control
+Actual agent / model / effort: Codex / GPT-6 / not exposed
+Next destination: COORD-S1 and all named lanes
+Receiving agent: existing project sessions and two named starts
+Recommended model / effort: as configured / high
+Required action: take ownership, execute within scope and post first verified delivery or precise blocker in own registered outbox. Admin records only in assigned outbox/evidence, append only, verify merged SHA and MD5. No private data.
+Return response to: SS-Programme-Control and COORD-S1
+Next action: COORD 23:01 verify assignments, exclusive claims, evidence batches and first handoffs.
+Next booking: Programme Control 15 Dec 2026, 23:16 AEDT
+Finished: 15 Dec 2026, 22:45:04 AEDT
