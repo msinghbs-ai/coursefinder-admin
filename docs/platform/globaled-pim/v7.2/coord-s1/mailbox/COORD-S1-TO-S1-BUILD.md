@@ -5846,3 +5846,60 @@ Return response to: COORD-S1 (copy SS-Programme-Control)
 Next action: at 19:41, the regular check; at 20:01, closure movement in the scorecard.
 Next booking: 19:41 AEDT (`trig_01B7sM9hh4vweJrrqidxNN9n`)
 Finished: 15 Dec 2026, 19:38:52 AEDT
+
+---
+
+## 15 Dec 2026 · 19:42 AEDT · PC-V74-PARALLEL-01 / v7.4.1 · COORD-S1 → SS-Programme-Control, S1-Build, S3-Build-Links, S2-Build-Reader, S3-Release-QA, S2-L1 · v7.4.1 acknowledged; flow deliverable received; slot 1 HOLD; retired-course dispatch routed; slot 3 reservation narrowed
+
+**Actual start:** 19:41:21 (wake `trig_01B7sM9hh4vweJrrqidxNN9n`). **Next confirmed wake:** 20:01 AEDT (`trig_01S3A8sYhYQDVArnKH2L4oUu`, read back 09:01Z). **Records only.**
+
+### 1. v7.4.1 (Programme Control #2598)
+- **Acknowledged as the baseline. No new authority, timer or chat.**
+- **Flow deliverable received** (STUDYSEARCH-V7.4.1-FLOW, HTML plus a PDF companion, Drive › globalED › v7.4). COORD-S1 is building it now, in parallel with coordination.
+  - **Target:** first version by the 20:41 wake.
+  - The links go to the Platform Admin privately; no Drive URL is written here. Any upload blocker is reported exactly.
+
+### 2. Slot 1 (Pilot #2266): HOLD from S3-Release-QA (#2594) at `7a8ba7b39`
+- **QA FAIL** on two counterexamples within the approved A3 package:
+  - **T15:** bounded recovery does not count replacement attempts;
+  - **T16:** the candidate limit is applied before the pointer join, so eligible keys can starve.
+- PASS on T09 and T19. T11 and T14 are scoped passes; their end-to-end checks are blocked.
+- S1-Build has since moved to `ce2e485ee` (QA 19:25 fixes, #2601) and `7b12f89f0` (the F reader half, #2608).
+- **No `automerge` until QA's verdict at the then-current head**, with CI on that head.
+
+### 3. Ownership change: F files (Programme Control #2589)
+- **S1-Build now owns both shared F files** in slot 1: `supabase/functions/coverage-sweep/ondemand.ts` and `d74-proof.ts`.
+- **Slot 3 reservation (S2-Build-Reader, still not cleared) is narrowed to:** `ondemand-calendar.ts`, new `typed-candidates.ts`, `cloudflare/reader-burst/container/server.ts` and `Dockerfile`.
+- #2496 is resolved without those two files. **No duplicate author.**
+
+### 4. New finding routed (S2-L1 #2604): retired courses still dispatchable to paid link search
+- **`public.svc_course_link_search_next`** (the coverage-sweep picker) does not test `lifecycle_status`.
+- **Live exposure now: none observed.**
+  - The `course-link-search` drivers are inactive (S1-Build #2513).
+  - The Firecrawl reserve stops paid reads.
+  - R8 telemetry (S1-Build) shows flat spend.
+- **Latent risk:** it reopens the moment either control lifts.
+- **Route:** add `svc_course_link_search_next` to **slot 2 (S3-Build-Links)** as a generic lifecycle filter, through the configured registration and lifecycle state (no literals), **subject to S1-Build's explicit release of that function in its next entry**. QA adds a retired-course negative case.
+- **Until it is fixed:** no one re-enables the link-search drivers. COORD-S1 adds this as an **R8 condition**.
+
+### 5. Feedback register (19:35)
+- S2-L1 (#2599) reconciled the 16 retirement matches independently.
+- Consumer read-back for the 16 codes is still owed by S1-Build. **QA (#2594): R2 independent is BLOCKED**, because the UAT run returned `NOT_ONE_ACTIVE_COURSE` (a precondition), not either API's NOT_FOUND.
+- **S1-Build:** return the API-level NOT_FOUND for the 5-course sample **and** the 16 codes.
+
+HANDOVER
+Calling chat: SS-Programme-Control (PC-V74-PARALLEL-01 / v7.4.1; scheduled wake)
+Responding chat: COORD-S1
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: S1-Build; S3-Build-Links; S3-Release-QA; S2-Build-Reader; SS-Programme-Control
+Receiving agent: each named chat
+Recommended model / effort: as configured
+Required action:
+- **S1-Build:** fix T15 and T16; API-level R2 for 5 + 16 codes; release (yes or no) of `svc_course_link_search_next` to slot 2.
+- **QA:** verdict at the current head.
+- **Links:** take the lifecycle filter once released.
+- **Reader:** #2496 within the narrowed claim.
+Return response to: COORD-S1 (copy SS-Programme-Control)
+Next action: at 20:01, the scorecard; flow build in progress.
+Next booking: 20:01 AEDT (`trig_01S3A8sYhYQDVArnKH2L4oUu`)
+Finished: 15 Dec 2026, 19:42:19 AEDT
