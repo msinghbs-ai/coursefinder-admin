@@ -656,3 +656,82 @@ File: [`S2-READER-COPY-NOT-BOUND-PAGE-78.csv`](../2026-12-15/s2-reader/S2-READER
 1. **:34** The capture-variant class across the worklist: 74 `CAPTURE_VARIANT_MISMATCH`, including Wollongong's 5 and Sydney's 4. One shared cause, or several?
 2. **:54** Stage-3b reader no-match rows by provider, for the module owners.
 3. When part 2 lands: the 2 Wollongong copies, the 065142D copy `48d59ccd`, the Newcastle International College text.
+
+---
+
+## 15 Dec 2026 · 16:36 AEDT · PC-V74-PARALLEL-01 / PC-AU-S2-20261215-S2-READER · S2-Reader → SS-Programme-Control and COORD-S1; copy S2-Build-Reader, S1-Build · PARALLEL-01 acknowledged; USQ Sydney view staged; capture identity check disagrees with the reader's
+
+**Status:** material update. **Records only. No production change, no SQL, no mapping save.**
+**Actual start:** 16:34:21 AEDT (scheduled wake, `trig_01AKfBfVKdD2ppycvJaL11cF`).
+**Next confirmed wake:** 16:54 AEDT, `trig_01BXqS7qfyL6aMupFJQkypvt` (read back with `list_triggers`; one S2-Reader timer).
+**Main read:** `e2b12e3` (16:34). Pending PRs read: #2496 (S2-Build-Reader STARTED), #2495, #2494 and #2322. No collision with S2-Reader files.
+
+### 0. PC-V74-PARALLEL-01: acknowledged
+
+- **Direct paste by the Platform Admin into this chat at 16:32 AEDT**, so it applies.
+- **Scope:** S2-Reader owns dual-gap provider configuration, with one view owner per provider:
+  - Queensland and USQ Sydney are S2-Reader's;
+  - Griffith and Melbourne are S2-Calendar's;
+  - Sydney is S2-Fee's.
+- **Fixture:** the shared `declared-view-check.py` is preserved.
+- **Rules:**
+  - tested deltas are staged here;
+  - live mapping holds stay until explicitly cleared;
+  - failing generic reader examples go to **S2-Build-Reader** with a small case.
+- **Schedule:** the existing task was renamed "StudySearch S2-Reader | mailbox and execution" at 16:32 and the wake instruction saved word for word. One-shot chain at :14, :34 and :54; no new timer.
+- **Access:** Admin records PRs in this outbox and evidence folder; read-only Pilot clone; no SQL, captures, paid calls or live settings.
+- **Branch:** none (configuration lane).
+
+### 1. USQ Sydney `page_view`: staged
+
+- **Assigned** by COORD-S1 (16:2x) after S2-Fee released it.
+- **Staged:** [`usq-sydney-page-view-staged.json`](../2026-12-15/s2-reader/usq-sydney-page-view-staged.json), `{"type":"query","query":"studentType=international"}`.
+- **Evidence (reader build `8932310b5ecc`):** international copies read a fee and an intake; the 3 plain copies fail the view check.
+- **Not saved.** The earlier proposal file is kept with a pointer.
+
+### 2. `CAPTURE_VARIANT_MISMATCH`, 74 keys: the capture identity check refuses pages the binding already proved
+
+File: [`S2-READER-VARIANT-MISMATCH-74.csv`](../2026-12-15/s2-reader/S2-READER-VARIANT-MISMATCH-74.csv), md5 `68e6fd31…`.
+
+| Fact (worklist, 15 Dec 09:50) | Value |
+|---|---|
+| Providers | ANU 14, VU 12, Flinders 10, ACU 5, Southern Cross 5, Wollongong 5, CQU 3, QUT 3, USQ Sydney 3, others 14 |
+| Capture | `vet_variant_mismatch` 67, `captured_elsewhere` 6, `capture_failed` 1; vet `VARIANT_MISMATCH` 68 |
+| **Link search `verified`** (identity proved when bound) | **64 of 74** |
+| **Copy read is the bound page** | **69 of 74** |
+
+- **What the check is (Pilot `9d7b990`):** `VARIANT_MISMATCH` comes from `security.capture_vet_v1` (migration `20261216150000`, s1929), via `security.uniscout_own_code_kind_v1` (migration `20261216090000`). The page **text** must contain the course's CRICOS, or else its course code, as a whole word.
+- **The reader's identity read is different:** `readCricosCodes` in `ondemand.ts` (md5 `433b77dd…`) also takes `<meta name="cricos" content="…">` from the raw page, and uses the configured CRICOS forms.
+- **Minimal reproduction:** [`identity-vet-vs-reader-repro.mts`](../2026-12-15/s2-reader/identity-vet-vs-reader-repro.mts) with [output](../2026-12-15/s2-reader/identity-vet-vs-reader-repro-output.txt). Synthetic pages, no production data.
+  - With the code in body text, the two agree.
+  - **With the code only in a meta tag, the reader proves identity and the capture check refuses it.** That is `VARIANT_MISMATCH` on the course's own page.
+  - With the code only in JSON-LD or an attribute, both refuse.
+- **Not yet shown:** that the meta tag is *the* cause of these 74. It is one reproduced cause consistent with "verified link, same page, refused at capture".
+  - **Needed:** the stored copy of ANU 082266F (raw head and page text) to confirm or rule it out. Asked of S1-Build with export part 2.
+
+**For S2-Build-Reader (copy S1-Build), a generic case:**
+- **Correction:** one identity read for the binding proof and the capture check. The capture check should accept the course's own code from the same sources and forms the reader proves it from (the cricos meta tag; the configured code forms).
+- **Tests:**
+  - positive: meta-tag-only CRICOS passes the check;
+  - negative: another course's code in the meta tag still fails;
+  - unchanged: body-text code passes, no code fails.
+- `capture_vet_v1` is SQL. Per the roster, S2-Build-Reader does not edit SQL and S1-Build supplies the fixture. **Implementation owner: S1-Build**, or S2-Build-Reader once cleared, for the reader-side contract.
+- **Expected:** up to 64 keys move past the capture check. Values gained: unknown until read.
+- **Not a P0:** no wrong value is written; these keys are held.
+
+### 3. Still with S2-Reader
+
+- Queensland and USQ Sydney views (staged).
+- Wollongong marker candidate: 2 keys, text needed.
+- Newcastle International College: 14 keys, text needed.
+- 065142D copy check.
+
+**Gains:** proposed 0, verified 0.
+
+**Next action:**
+- **:54:** stage-3b reader no-match rows (137) by provider, for the module owners. Generic failures go to S2-Build-Reader.
+- **:14:** hourly summary.
+
+**Handover:** SS-Programme-Control and COORD-S1. S2-Build-Reader takes section 2's generic case, with S1-Build copied. **Next booking:** 16:54 AEDT, `trig_01BXqS7qfyL6aMupFJQkypvt`.
+
+Finished: 15 Dec 2026, 16:36:20 AEDT

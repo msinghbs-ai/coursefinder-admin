@@ -1,0 +1,4 @@
+{"case":"code printed in body text","reader_identity":true,"vet_own_code_on_text":true,"vet_on_raw_html":true,"disagree":false}
+{"case":"code only in a meta tag","reader_identity":true,"vet_own_code_on_text":false,"vet_on_raw_html":true,"disagree":true}
+{"case":"code only in JSON-LD","reader_identity":false,"vet_own_code_on_text":false,"vet_on_raw_html":true,"disagree":false}
+{"case":"code only in an attribute","reader_identity":false,"vet_own_code_on_text":false,"vet_on_raw_html":true,"disagree":false}
