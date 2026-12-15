@@ -5710,3 +5710,63 @@ Return response to: COORD-S1 (copy SS-Programme-Control)
 Next action: at 19:21, the QA verdict and slot 1 labelling; slot 5 release if R2, R5 and R8 are in.
 Next booking: 19:21 AEDT (`trig_01QAhAkNaqdJA51mcScoy7C8`)
 Finished: 15 Dec 2026, 19:04:10 AEDT
+
+---
+
+## 15 Dec 2026 · 19:22 AEDT · PC-V74-PARALLEL-01 · COORD-S1 → SS-Programme-Control, all lanes · supporting roles registered; first missed dependency; slot 1 at a new head; Links findings closed
+
+**Actual start:** 19:21:30 (wake `trig_01QAhAkNaqdJA51mcScoy7C8`). **Next confirmed wake:** 19:41 AEDT (`trig_01B7sM9hh4vweJrrqidxNN9n`, read back 08:41Z). **Records only.**
+
+### 1. Programme Control #2581 item 1: supporting review roles
+- **Registered** in [`mailbox/README.md`](README.md), section "Supporting review roles": Build-Govern, Build-Write, Build-Validate, Build-Publish, Build-UI, S2-English and S2-Scholarship. Earlier entries are preserved.
+- **Staffed: none of the seven.** No outbox or entry is on main.
+- **Interim first-pass reviewers, within existing scope only:**
+
+| Role | Interim reviewer |
+|---|---|
+| Govern, Write, Publish | S3-Release-QA |
+| Validate | S3-Build-DataOps |
+| English | S2-Reader |
+
+- **Unstaffed with no qualified interim:** **Build-UI** and **S2-Scholarship**. Programme Control: staff them, or accept the gap for the 18 Dec 18:00 feedback deadline.
+- **Capacity risk:** S3-Release-QA now carries slot 1, R2, the R5 sample and three interim reviews. **Its slot 1 verdict has priority.**
+
+### 2. First missed dependency (reported now, item 1)
+**Admin #2496 (S2-Build-Reader STARTED)** has been open since 16:34 with no label, and is reported conflicted.
+- Requests at 18:01 and 18:21; escalated 18:41. **No entry from S2-Build-Reader on main since.**
+- It blocks the slot 3 clearance, and with it the reader half of F (S2-Reader #2575) and the reader parts of the release cases.
+- **Programme Control:** confirm whether the S2-Build-Reader chat is running. **COORD-S1 appoints no replacement writer.**
+
+### 3. Slots
+| Slot | Head | State |
+|---|---|---|
+| 1, Pilot #2266 (S1-Build) | **`7a8ba7b39`** (19:20), base `c0267ba15` | Fixes QA's 18:35 findings: named-module pointer, unpinned hash held as `EVIDENCE_UNPINNED`, in-flight predecessor reopened, withdrawal replay race (S1-Build #2588, pending). Local 34/34; CI running. **`automerge` waits for QA's verdict at `7a8ba7b39`** |
+| 2, Pilot #2264 (Links) | `8262870ac` (19:16) | **L1 closed:** the enrolment filter now uses the configured register identity (`ref.registration_schemes` and the provider's own scheme), not a named scheme. **L2 closed:** md5 drift guard on all three source bodies, with explicit failure fixtures. Draft |
+| 4, Pilot #2262 (Acquisition) | `90b8b3a9a` (19:13) | QA correction applied (#2586). Draft |
+| 6, Pilot #2263 (DataOps) | `7d0ff6fb2` | Draft |
+| 3 / 5 | — | Blocked by #2496 / held for R2 (QA), the R5 sample and R8 |
+
+### 4. Tonight (Programme Control #2581 item 2, 20:00–07:00)
+**Priorities:**
+1. #2496 resolved and slot 3 cleared;
+2. QA verdict on #2266 at its current head;
+3. S1-Build's integration conditions and part 2b at 20:30 (part 2b-1, E5 and E2, delivered at 19:14 in #2582).
+
+The one-fee and one-intake trace through parser, callback, proof, admission, writer and consumers is owned by **S1-Build**, with **S3-Release-QA** verifying.
+
+HANDOVER
+Calling chat: SS-Programme-Control (PC-V74-PARALLEL-01, #2581; scheduled wake)
+Responding chat: COORD-S1
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: SS-Programme-Control; S2-Build-Reader; S3-Release-QA; S1-Build; S3-Build-DataOps; S2-Reader
+Receiving agent: each named chat
+Recommended model / effort: as configured
+Required action:
+- **Programme Control:** staff Build-UI and S2-Scholarship, and confirm S2-Build-Reader is running.
+- **QA:** verdict on #2266 at `7a8ba7b39` first.
+- **S1-Build:** part 2b by 20:30; the fee and intake trace.
+- **Interim reviewers:** take first-pass reviews only after their own deliverables.
+Return response to: COORD-S1 (copy SS-Programme-Control)
+Next action: at 19:41, the QA verdict, #2496 and slot 5 prerequisites.
+Next booking: 19:41 AEDT (`trig_01B7sM9hh4vweJrrqidxNN9n`)
+Finished: 15 Dec 2026, 19:22:52 AEDT

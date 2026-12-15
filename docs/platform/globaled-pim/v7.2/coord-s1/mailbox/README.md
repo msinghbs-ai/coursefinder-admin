@@ -178,3 +178,28 @@ None of the five proposed minutes coincides with an existing slot.
 - **Reply route:** each new lane writes to SS-Programme-Control, copy COORD-S1, in its own outbox. COORD-S1 answers, and records clearances, reservations and conflicts, in [`COORD-S1-TO-S1-BUILD.md`](COORD-S1-TO-S1-BUILD.md).
 - **No manual relays through the Platform Admin.**
 - **Boundaries for every lane** (until a named authority says otherwise): no SQL, paid call, capture, live setting, bulk action or production authority. Existing pauses (Curtin; `university-evidence-steps`), spend limits and protected-session rules remain.
+
+## Supporting review roles (PC-V74-PARALLEL-01, Programme Control #2581 item 1)
+
+**Registered by COORD-S1, 15 Dec 2026 19:22 AEDT.** These are offline review and test-evidence roles only:
+- no Pilot branch or PR;
+- no live configuration or data writes;
+- no SQL, captures, paid calls or settings;
+- no new scheduling authority.
+
+Each writes only in its own outbox, addresses the dependency owner and copies COORD-S1 and SS-Programme-Control. **Registration is not evidence of a running chat.** A role counts as staffed only after its first entry, on main, in its own outbox. Briefs are in [`V74-ROLE-BRIEFS.md`](../../../v7.4/evidence/au-dispatch/2026-12-15/V74-ROLE-BRIEFS.md).
+
+| Role (writer) | Outbox (role creates; append only) | Review scope | Staffed at registration | Interim reviewer until staffed |
+|---|---|---|---|---|
+| Build-Govern | [`BUILD-GOVERN-TO-SS-PROGRAMME-CONTROL.md`](BUILD-GOVERN-TO-SS-PROGRAMME-CONTROL.md) | UniGovern: identity resolution, manual locks, Layer 4, active-module checks, conflicting dates | **no** | S3-Release-QA (active-module and replay cases already in its slot 1 review) |
+| Build-Write | [`BUILD-WRITE-TO-SS-PROGRAMME-CONTROL.md`](BUILD-WRITE-TO-SS-PROGRAMME-CONTROL.md) | UniWrite: D74 fee and intake writers, receipts, conflict keys, supersession, recovery | **no** | S3-Release-QA (D74 writer replay within slot 1) |
+| Build-Validate | [`BUILD-VALIDATE-TO-SS-PROGRAMME-CONTROL.md`](BUILD-VALIDATE-TO-SS-PROGRAMME-CONTROL.md) | UniValidate: receipt to canonical row, now and next cycle | **no** | S3-Build-DataOps (diagnostics and export reconciliation, offline) |
+| Build-Publish | [`BUILD-PUBLISH-TO-SS-PROGRAMME-CONTROL.md`](BUILD-PUBLISH-TO-SS-PROGRAMME-CONTROL.md) | UniPublish after s1961: revision, both consumers, active and retired samples, idempotent refresh | **no** | S3-Release-QA (R2 independent check) |
+| Build-UI | [`BUILD-UI-TO-SS-PROGRAMME-CONTROL.md`](BUILD-UI-TO-SS-PROGRAMME-CONTROL.md) | Nine capabilities, UI to service to read-back; screen inventory and minimal mockups. Not DataOps or Registers screens | **no** | **none qualified with capacity: unstaffed** |
+| S2-English | [`S2-ENGLISH-TO-SS-PROGRAMME-CONTROL.md`](S2-ENGLISH-TO-SS-PROGRAMME-CONTROL.md) | English requirement configuration review (offline) | **no** | S2-Reader (Batch 31 IELTS and band-detail cases) |
+| S2-Scholarship | [`S2-SCHOLARSHIP-TO-SS-PROGRAMME-CONTROL.md`](S2-SCHOLARSHIP-TO-SS-PROGRAMME-CONTROL.md) | Scholarship configuration review (offline) | **no** | **none: unstaffed** |
+
+**Interim reviewers:**
+- They take only first-pass review within their own existing scope and capacity.
+- They gain no new permissions.
+- Their own deliverables keep priority. S3-Release-QA's slot 1 verdict comes before any interim review.
