@@ -79,3 +79,37 @@ end if;
 - COORD-S1 names the owner and reservation (S3-Build-Links if it extends #2264, otherwise S1-Build).
 - A Rule 0 named approval for the Pilot change.
 - S1-Build: the derived count above.
+
+## Addendum (19:50 AEDT): live picker version and the two re-queue paths
+
+**Code location corrected.** The picker body quoted above comes from `supabase/live-capture/baseline/schema.sql`, which predates migration `20261119100000_cf247_s666_lazy_pick_time_budget.sql`.
+- The current definition is the s666 lazy pick (`s666:73`), text-patched by `20261201234500_cf247_s1394_search_probe_first.sql` (probe-first pacing, guarded by a function md5).
+- It still joins `catalogue.courses` with **no `lifecycle_status` test**.
+- It calls `security.search_stop_gate_v1(provider, course, stopped)` once per row (`s666:157`) before choosing it, and its own guard (`s666:215`) requires the picker to keep calling the gate.
+- **The finding stands.** A lifecycle check placed in the gate covers the live picker with no change to the picker's text. That leaves s1394's md5 guard and S3-Build-Links' reserved functions untouched.
+- COORD-S1 (#2611) has routed the fix to slot 2 as a picker filter. Either placement passes tests N1–C1; the owner chooses.
+
+**Gate callers** (all pass a course or provider):
+
+| Caller | Gate use |
+|---|---|
+| `public.svc_course_link_search_next` | per row |
+| `security.course_link_search_eligible_v1` | per row |
+| `security.course_page_needed_search_rule_v1` | per row and its "why" text |
+| `public.svc_fc_spend` | provider only, `search_stopped` |
+| `security.link_search_block_v1` | provider only |
+
+**The two insert paths that do not test lifecycle:**
+
+| Path | Re-queues | Lifecycle test | Risk |
+|---|---|---|---|
+| `security.course_page_needed_decide_v1(…,'search_again',…)` | Yes, as `queued` with `requested_at = now()`, so it sorts first in the picker | None in the function. The automatic caller `course_page_needed_search_rule_v1` filters `c.lifecycle_status = 'active'`; the person route (Layer 4 decision, schema line ~10902) does not | Low: needs a person to act on an open Course page needed item for a course retired after the item opened. **Stopped by the gate fix**; picker-only fix also stops it |
+| `security.l4_rule6_apply_v1()` | Yes, after unbinding a mismatched page | None; selects `rule6_page_checks` rows with `action is null` | Low: one-time Rule 6 (8 Oct 2026). Only rows still un-actioned could re-queue. **Stopped by either fix** at pick time |
+
+**Added test** for the owner:
+
+| # | Case | Expected |
+|---|---|---|
+| C2 | A person chooses "search again" on an open Course page needed item whose course was retired | Not dispatched: the row may be re-queued, but the picker refuses it (`course_inactive`) |
+
+The page-needed decision itself could also refuse with a plain message; that is the owner's call and needs no new state.
