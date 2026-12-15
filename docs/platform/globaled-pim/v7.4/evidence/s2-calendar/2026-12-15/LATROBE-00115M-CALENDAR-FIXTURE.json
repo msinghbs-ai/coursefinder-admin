@@ -1,0 +1,62 @@
+{
+  "fixture": "S2-Calendar La Trobe 00115M 2027 calendar regression fixture",
+  "thread": "PC-AU-S2-20261215-S2-CALENDAR",
+  "provider": {"name": "La Trobe University", "cricos_provider": "00115M", "provider_id": "4f86e09a-557c-4544-a0a3-3eb5dc8468a9"},
+  "status": "PROPOSED, NOT VERIFIED AGAINST STORED EVIDENCE",
+  "source_of_lines": {
+    "note": "Lines below come from a $0 public read made by S2-Calendar on 15 Dec 2026 about 12:04 AEDT. They are not stored evidence and must not be admitted from. Before any use, each line must be found word for word in stored evidence f68dbfc1 (the copy named in V72-CLOSE-READER-GAPS item 1). Replace or confirm each line from that copy.",
+    "calendar_url_read": "https://www.latrobe.edu.au/calendar/downloads/2027-LTU-Academic-Calendar-V1.2.pdf",
+    "calendar_title_read": "Academic Year 2027",
+    "calendar_version_note": "The site also serves 2027-LTU-Academic-Calendar-V1.1.pdf, which zero-pads days (for example 04-Jan). V1.2 does not (4-Jan). The recorded LTU-CAL quote '1-Mar W10 7-Mar' matches the V1.2 form. Which version f68dbfc1 holds is not yet confirmed.",
+    "corroborating_url_read": "https://www.latrobe.edu.au/calendar/all-students/census-dates",
+    "corroborating_note": "Its 2027 table of standard teaching periods prints a Start Date column, with the full year, for every period. The dates match the calendar rows below. It is corroboration only: it is not a registered calendar source, and adding it would need a capture."
+  },
+  "scope_findings": {
+    "calendar_scope_line": "none printed (no campus, student-group or course limitation on the calendar)",
+    "census_page_named_exceptions": [
+      "Open Universities Australia students use OUA dates",
+      "PSB Academy Singapore students have their own term dates",
+      "non-standard teaching periods (for example 'Week 06-24') have their own dates",
+      "research subjects have a moving census date"
+    ],
+    "consequence": "The standard periods are university-wide and carry no audience or campus exception for onshore CRICOS courses. Courses in non-standard periods, OUA, PSB or research candidature are NOT covered and stay unresolved."
+  },
+  "calendar_decision_proposal": {
+    "route": "security.calendar_decision_record_v1(provider, 2027, '<f68dbfc1 address>', <quotes>, <reason>, <approved by>)",
+    "authority": "Platform Admin written approval of LTU-CAL (DECISIONS.md). S2-Calendar does not call it.",
+    "existing_rules": "Provider reader rules 256 intakes.calendar_date_forms and 257 intakes.calendar_year_heading_patterns (set 10 Dec). No new rule is needed.",
+    "quotes": [
+      {"period": "semester 1", "date": "2027-03-01", "quote": "1-Mar W10 7-Mar", "period_quote": "1-Mar W10 7-Mar Semester 1 starts", "in_recorded_LTU_CAL": true},
+      {"period": "semester 2", "date": "2027-07-12", "quote": "12-Jul W29 18-Jul", "period_quote": "12-Jul W29 18-Jul Semester 2 starts", "in_recorded_LTU_CAL": true},
+      {"period": "term 1", "date": "2027-01-04", "quote": "4-Jan W02 10-Jan", "period_quote": "4-Jan W02 10-Jan Term 1 starts", "in_recorded_LTU_CAL": false},
+      {"period": "term 2", "date": "2027-03-01", "quote": "1-Mar W10 7-Mar", "period_quote": "1-Mar W10 7-Mar Term 2 starts", "in_recorded_LTU_CAL": false},
+      {"period": "term 3", "date": "2027-05-03", "quote": "3-May W19 9-May", "period_quote": "3-May W19 9-May Term 3 starts", "in_recorded_LTU_CAL": false},
+      {"period": "term 4", "date": "2027-07-12", "quote": "12-Jul W29 18-Jul", "period_quote": "12-Jul W29 18-Jul Term 4 starts", "in_recorded_LTU_CAL": false},
+      {"period": "term 5", "date": "2027-09-06", "quote": "6-Sep W37 12-Sep", "period_quote": "6-Sep W37 12-Sep Term 5 starts", "in_recorded_LTU_CAL": false},
+      {"period": "term 6", "date": "2027-11-01", "quote": "1-Nov W45 7-Nov", "period_quote": "1-Nov W45 7-Nov Term 6 starts", "in_recorded_LTU_CAL": false},
+      {"period": "summer 27/28", "date": "2027-11-01", "quote": "1-Nov W45 7-Nov", "period_quote": "1-Nov W45 7-Nov Summer 27/28 starts", "in_recorded_LTU_CAL": false}
+    ],
+    "weekday_check": "Every proposed date is a Monday (checked by date arithmetic) and is the printed start of the week row labelled 'starts'."
+  },
+  "negative_controls": [
+    {"line": "22-Feb W09 28-Feb Semester 1 Orientation", "expect": "never a start date (orientation; Platform Admin 15 Dec part F)"},
+    {"line": "5-Jul W28 11-Jul Semester 2 Orientation", "expect": "never a start date"},
+    {"line": "25-Oct ... Summer Orientation", "expect": "never a start date"},
+    {"line": "29-Mar W14 4-Apr Semester 1 Census date", "expect": "never a start date (census)"},
+    {"line": "18-Jan W04 24-Jan Term 1 census date", "expect": "never a start date (census)"},
+    {"line": "1-Feb W06 7-Feb Summer 26/27 ends", "expect": "never a 2027 start (an end row; Summer 26/27 began in 2026)"},
+    {"line": "Key University Holidays - all dates are TBC", "expect": "never a date"},
+    {"line": "census page 'Census' and 'Last Date to Enrol' columns", "expect": "never a start date; only the Start Date column corroborates"},
+    {"line": "any 2028 date (for example the Summer 27/28 end in Feb 2028)", "expect": "not a 2027 intake"}
+  ],
+  "course_side_tests": [
+    {"case": "course page (bound, prints its own CRICOS, international view) names 'Semester 1' for 2027", "expect": "2027-03-01 with course quote plus calendar quote (both lineages kept)"},
+    {"case": "course page names 'Term 3'", "expect": "2027-05-03, only if term periods are recorded in the decision"},
+    {"case": "course page names only a month ('March')", "expect": "held: two periods start in March (Semester 1 and Term 2), so Rule B must not choose (S2-Reader: collision gives no date), even though both start on 1 March"},
+    {"case": "course page names a non-standard period ('Week 06-24') or 'start any time' (research)", "expect": "held: not covered by the calendar"},
+    {"case": "page prints a 2026 period or no year", "expect": "held: year not proven (JCU control: month or year never inferred)"},
+    {"case": "062549E, 069561G, 110457G (INTERNATIONAL_VIEW_UNPROVED)", "expect": "still held; the calendar does not fix the view"},
+    {"case": "083527D (wrong binding, prints 019479E); 119509E (prints 0100864)", "expect": "still held; identity first"},
+    {"case": "Curtin application-window, event and orientation dates (negative control set)", "expect": "unchanged; not affected by a La Trobe decision"}
+  ]
+}

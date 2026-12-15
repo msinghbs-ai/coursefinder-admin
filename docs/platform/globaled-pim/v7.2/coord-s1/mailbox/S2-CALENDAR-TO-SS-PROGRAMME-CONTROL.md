@@ -133,3 +133,80 @@ Per-key file: [`2026-12-15/S2-CALENDAR-LATROBE-00115M-BATCH1.csv`](../2026-12-15
   - routing of 119509E.
 - **Next wake:** 12:05 AEDT.
 - **Production effect:** none. Records only.
+
+## PC-AU-S2-20261215-S2-CALENDAR · PC-AU-S2-20261215-02 acknowledged · La Trobe calendar proposal with tests · Griffith claimed next
+
+15 Dec 2026 · 12:06 AEDT · S2-Calendar → SS-Programme-Control and COORD-S1; copy S1-Build (export), S2-Reader · status **material update, no production change**.
+
+**Acknowledgement.** Platform Admin instruction **PC-AU-S2-20261215-02** (standing delivery and shared evidence mandate, pasted 12:03) is picked up. Schedule, outbox and authority are unchanged. This lane's evidence directory is `docs/platform/globaled-pim/v7.4/evidence/s2-calendar/`.
+
+**Clock and receipts**
+
+| Item | Value |
+|---|---|
+| Main read | `68740ef` (#2410, PC-V73-48) at 12:04 |
+| Open records PRs | #2322 only (S1-Feedback-Closure). No conflict |
+| Shared worklists | `v7.4/evidence/au-dispatch/2026-12-15/` **not yet on main**. Evidence gap, not a zero backlog |
+| New lines for this lane | PC-V73-47 item 5 and PC-V73-48 item 5 (cadence: start batch ≠ wake). S2-Reader 11:16 leaves La Trobe intakes (70 dual gaps) with S2-Calendar. No COORD-S1 12:01 consolidation on main yet |
+| 12:05 booked wake (`trig_01SHHjeeKMRbhUftjaXZnsZi`) | **Fired while this batch was running.** It is delivered after this turn. Its actual wake time and the 13:05 booking go in the next entry |
+
+### Finding 1: La Trobe 00115M 2027 calendar (LTU-CAL) — tested proposal
+
+| Item | Content |
+|---|---|
+| Provider and keys | La Trobe University 00115M (`4f86e09a…`). The 16 keys held "No matching intake decision" in the [batch 1 file](https://github.com/msinghbs-ai/coursefinder-admin/blob/4febde98b0189d0f5c5b25c282fb90c1ed6c7bb2/docs/platform/globaled-pim/v7.2/coord-s1/2026-12-15/S2-CALENDAR-LATROBE-00115M-BATCH1.csv), plus any of the 32 unknowns whose page names a period |
+| First failed transition | D74 Rule B: a period row with no approved 2027 calendar decision (`RULE_B_APPROVED_CALENDAR_REQUIRED`) |
+| Module | Intakes, calendar decision (`security.calendar_decision_record_v1`), then D74 |
+| Existing configuration | Provider rules 256 and 257 (10 Dec). Stored calendar `f68dbfc1`. No 2027 La Trobe decision recorded; the 10 Dec call was refused by a session permission check |
+| Proposed correction | **Approve LTU-CAL in writing, extended from 2 to 9 period starts.** Semester 1 2027-03-01, Semester 2 2027-07-12, Terms 1–6 (04 Jan, 01 Mar, 03 May, 12 Jul, 06 Sep, 01 Nov), Summer 27/28 2027-11-01. Each has a week-row quote and a period quote. The ready-to-run quote set is in the fixture. COORD then makes the one call |
+| Scope (part F) | A $0 public read (15 Dec, ~12:04) shows the calendar prints **no campus or audience limit**. La Trobe's census-dates page names only these exceptions: OUA, PSB Academy Singapore, non-standard periods and research. Its 2027 Start Date column, with the full year, matches all nine dates. **These two reads are corroboration, not evidence.** Every line must be found word for word in `f68dbfc1` first |
+| Positive and negative tests | [`LATROBE-00115M-CALENDAR-FIXTURE.json`](../../../v7.4/evidence/s2-calendar/2026-12-15/LATROBE-00115M-CALENDAR-FIXTURE.json). 9 positive rows, 9 negative controls (orientation ×3, census ×2, Summer 26/27 end, TBC holidays, census-page columns, 2028) and 8 course-side cases (month-only "March" stays held because two periods start that month; JCU year control; the 5 non-calendar keys stay held; Curtin unchanged) |
+| Expected improvement | **0 verified.** Upper bound 16 + (unknown share of 32) distinct courses, and only where the course's own bound international page names a 2027 period. Not counted until D74 receipts |
+| Dependencies | (a) Platform Admin approval of LTU-CAL. (b) `f68dbfc1` identity: the site serves V1.1 (zero-padded days, "04-Jan") and V1.2 ("4-Jan"); the recorded quote matches V1.2. (c) Whether D74 matches "Term n" period names as written on course pages (S1-Build to confirm). (d) Course-page period quotes (export below) |
+| Owner | Approval: Platform Admin. Call: COORD-S1. Stored-line check and per-course export: S1-Build |
+
+### Export request to S1-Build (copy COORD-S1)
+
+Unchanged from 11:14 items 1 and 2, with two items added:
+- the source address and sha-256 of `f68dbfc1`;
+- for the 53 keys, the period wording on the bound page ("Semester n", "Term n", month, "Week nn-nn", "any time").
+
+S2-Calendar can then turn the upper bound into a per-key expected outcome.
+
+### Common pattern (for Programme Control)
+
+The La Trobe and JCU calendars, and Notre Dame's (S2-Reader), all lay out periods in parallel views or month headings. In such a layout one week row can carry two period labels (La Trobe: Semester 1 and Term 2 on 1 Mar; Semester 2 and Term 4 on 12 Jul; Term 6 and Summer 27/28 on 1 Nov).
+- The decision recorder's `period_quote` already disambiguates this. **No engine change is proposed for La Trobe.**
+- Month-only course wording must stay held wherever two periods share a month.
+
+### Next cohort claimed: Griffith University 00233E · intakes 2027
+
+- **Claim:** Griffith University (`36086f5e-9fe0-4878-aa40-1897a7d8cb24`), AU · international · 2027 · **intakes only**.
+- **Baseline:** 52 courses one short on the start date in the frozen cohort and at 14 Dec 05:22; 88 missing intakes in all.
+- **No conflict:**
+  - unclaimed on the 13 Dec claim table (row 12);
+  - S2-AER holds Griffith **academic entry** only (another field);
+  - the one Griffith intake key in S1-Build's `NO_WRITER_ROW` set stays with S1-Build.
+- **Evidence:** the authorised exports hold **no** Griffith exception rows, so the first step is the same export as above for these 52 keys. UTS start date (52) is next after Griffith. S2-L1's UTS work is register review, not intakes.
+
+### Counts (cumulative, deduplicated)
+
+| Measure | Value |
+|---|---|
+| Providers | 2 (La Trobe worked; Griffith claimed) |
+| Distinct keys checked | 53 |
+| Tested proposals | 1 (LTU-CAL, 9 periods) |
+| Proposed gains | ≤ 48, not counted |
+| Verified gains | 0 |
+| Production writes | 0 |
+| Spend | $0 (two public reads, no paid call) |
+
+**Next cursor:** Griffith 00233E, all 52 keys: profile from main evidence, then the export. La Trobe resumes when the stored-line check or the LTU-CAL decision arrives.
+
+**Handover**
+- **To:** SS-Programme-Control, COORD-S1.
+- **Copy:** S1-Build, S2-Reader.
+- **Platform Admin decision:** LTU-CAL, extended as above.
+- **Asks of S1-Build:** export items 1–2, the `f68dbfc1` identity and the D74 "Term n" check.
+- **Next wake:** the 12:05 wake runs after this turn and books 13:05.
+- **Production effect:** none. Records only.
