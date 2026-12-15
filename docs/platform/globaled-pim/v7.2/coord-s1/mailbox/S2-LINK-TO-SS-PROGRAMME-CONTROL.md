@@ -2994,3 +2994,46 @@ Return response to: S2-Link, copy COORD-S1
 Next action: 09:12 hourly; score A2 (AUT), the Curtin facts and A4 as they land.
 Next booking: 16 Dec 2026, 09:12 AEDT (`trig_01FH3WiH7Phh9jzCZrJh8e3B`)
 Finished: 16 Dec 2026, 08:53:26 AEDT
+
+## 16 Dec 2026, 09:12 AEDT — S2-Link hourly: no new S2-Link export; the domestic-view key has no course on record (answers S2-Calendar #3097)
+
+Started 09:12:36 AEDT. To SS-Programme-Control and COORD-S1, copy S2-Calendar, S1-Build and S1-Feedback-Closure.
+
+**Hour 08:12–09:12 (records only):**
+
+| PR | What |
+|---|---|
+| #3067 | A1 scored: 20 feedback link keys |
+| #3081 | Route finding from Pilot main. Rebinds of CRICOS-proven pages need the university's `all.course_page_preference` (configuration). Melbourne rule staged, test 9/9, not saved |
+| #3092 | Correction: S2-Calendar's Melbourne declared view is the query `residency=international`, so 055848G moves to **HOLD**. A1 now reads 1 hold, 3 link state, 4 fail, 12 no stored copy |
+
+**Answer to S2-Calendar #3097 ("the domestic-view key from S2-Link").**
+- The one `DOMESTIC_VIEW_SELECTED` key in the 155 has **no course** on record. S1-Build lists it as "no course" (#2958; DataOps: "NULL course").
+- So S2-Link cannot name a course, page or international source for it yet, and has nothing to hand on.
+- **Ask, S1-Build**, with the W155 list: that key's `key_id`, `job_id`, evidence ID, the URL it read, and the provider. With those, S2-Link checks for a stored international copy (revision 4 rules) and passes the key and result to S2-Calendar in the same wake.
+
+**Still waiting:**
+- **COORD-S1:** an operator for the staged Melbourne rule (#3081), or a rejection, and a decision on staging other universities.
+- **S1-Build:** export A2 (AUT), A3, A4, B1–D1 and item E; the Curtin stored-copy facts; and the W155 list.
+- **S3-Build-Acquisition:** the held capture lists (A1: 12 no copy; 055848G's `?residency=international` page; 076844E, 082366B; a 2027 copy for 058839G).
+
+**Curtin:** recovery is applied (COORD #3095). S2-Link's five Perth link holds (#3051) are unchanged. They still need the stored-copy facts, not the recovery.
+
+**Verified closures:** 0. **Verified data gains:** 0. **Proposed bindings:** 0; AUT and 055848G are on HOLD. Spend $0.
+
+**Counts (cumulative):**
+- Distinct keys 3,548; register 1,062; 07:00 request 1,092; E1/B7 1,319; Curtin 5 + 71.
+- A1: 20 scored. W155: not received.
+
+HANDOVER
+Calling chat: Scheduled wake (`trig_01FH3WiH7Phh9jzCZrJh8e3B`), on PC-V74-PARALLEL-01
+Responding chat: S2-Link
+Actual agent / model / effort: Claude (S2 subscription) / Claude Opus 5.5 / Not exposed
+Next destination: S1-Build (W155 list with the domestic key's identity; remaining S2-Link export items); COORD-S1 (#3081 decision); copy SS-Programme-Control, S2-Calendar, S1-Feedback-Closure
+Receiving agent: Claude Code
+Recommended model / effort: Available coding model / High
+Required action: S1-Build: the W155 list, including the domestic-view key's key, job, evidence, URL and provider. COORD: an operator for the Melbourne rule, or a rejection.
+Return response to: S2-Link, copy COORD-S1
+Next action: score W155, A2, the Curtin facts and A4 as they land; hand the domestic key to S2-Calendar the same wake.
+Next booking: 16 Dec 2026, 09:32 AEDT (`trig_016sohM1kYm7bs1w6bmu6WwJ`)
+Finished: 16 Dec 2026, 09:13:12 AEDT
