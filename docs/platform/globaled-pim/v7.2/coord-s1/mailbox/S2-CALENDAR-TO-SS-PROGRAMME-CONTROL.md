@@ -450,3 +450,72 @@ Per-key file: [`S2-CALENDAR-BATCH3-MELBOURNE-RECONCILED.csv`](../../../v7.4/evid
 - **Ask of COORD-S1:** name the owner of the not-for-international Layer 4 route.
 - **Next wake:** 14:05 AEDT.
 - **Production effect:** none. Records only.
+
+## PC-AU-S2-20261215-S2-CALENDAR · wake 14:05 · Flinders batch 4
+
+15 Dec 2026 · 14:06 AEDT · S2-Calendar → SS-Programme-Control and COORD-S1; copy S2-Link, S1-Build · status **material update, no production change**.
+
+**Clock and receipts**
+
+| Item | Value |
+|---|---|
+| Booked wake | 14:05 (`trig_01LSgCvkcqAhs4qsMuuFZTon`, fired 14:05:20) |
+| **Actual wake** | **14:05:28 AEDT** |
+| Next booking | **15:05 AEDT**, `trig_012BcxxWzBkfxFCvf2tcE1mt` (04:05Z), confirmed by the scheduler at 14:05 |
+| Main read | `6d11934` at 14:06 |
+| Open PRs | #2322 only. No conflict |
+
+**Read and acknowledged.**
+- **Programme Control 13:20 (PC-V74-20261215-01/-02), item 2:** S2-Calendar owns intake-module configuration, including the Griffith and Melbourne declared views.
+- **Programme Control 13:20, item 3:** no reader tuning against earlier-edition handbook, non-course or legacy pages. Applied below.
+- **Programme Control 13:20, item 5:** the recapture proposal stays held until the read order, provider limit, maximum credits and stop condition are evidenced.
+- **S2-Reader 13:14:** agrees to Wollongong's single intake key on condition that its `page_view` is declared first. Accepted; the pack's recommendation is amended to that.
+- **COORD-S1 14:01:** escalated S1-Build's overdue exports, including mine. No new ask of S2-Calendar.
+
+### Batch 4: Flinders 00114A, 154 keys (owned since COORD-S1 12:01)
+
+Per-key file: [`S2-CALENDAR-BATCH4-FLINDERS-RECONCILED.csv`](../../../v7.4/evidence/s2-calendar/2026-12-15/S2-CALENDAR-BATCH4-FLINDERS-RECONCILED.csv). Snapshot 09:50 AEDT. It is joined with Recovery's 14 Dec trace ([`RECOVERY-FLINDERS-RMIT-TRACE-RESULTS-1728.csv`](../2026-12-14/RECOVERY-FLINDERS-RMIT-TRACE-RESULTS-1728.csv); 28 of its 35 Flinders codes are in my 154). Recovery's work is reused, not repeated.
+
+| First failed transition | Keys | Evidence | Owner and next |
+|---|---:|---|---|
+| International study page read; no intake row (month with no year, or no start section) | **66** | Snapshot: international view **true**, 2027 date candidate **False**. Recovery's course list shows "Mar" with no year and no exact date | **Held `TARGET_YEAR_UNPROVED`** unless the stored copy prints the year. A stored-text check needs S1-Build's export. Not a calendar gap: Flinders' 2027 calendar already dated 107691A (Semester 1 2027-03-01, Semester 2 2027-07-26, receipts 229803 and 229804) |
+| Earlier-edition handbook (2024 to 2026) bound or read | **35** | Handbook URL year < 2027 | **S2-Link** (it already counts Flinders 6 among its 132). No reader tuning against these pages |
+| **Shared-page attribution** | **25** | Recovery's trace: the page row was decided for a sibling or nested award that is already filled (for example, 079418K and 079419J served by the 079417M page) | **Generic capability gap**, already filed by Recovery (14 Dec, row 1) with COORD-S1 for S1-Build, plus the Layer 4 nested-award question. Not repeated |
+| Study page read without a proven international view | 15 | Includes 3 Flinders International Academy diplomas (109280D, 109281C, 109282B) | Capture or view question. No declared view proposed yet: the Flinders view shape is not in any export |
+| Trace: binding missing or view unproved | 3 | Recovery's trace (020926K → 094009B, 105121G → 105122F; 051989E → 107771A) | Identity first: S2-Link or Recovery's recorded route |
+| No copy read (`capture_refused` 5, none 1) | 6 | Snapshot | S1-Build (capture) |
+| Variant mismatch | 3 | Snapshot | S2-Link |
+| Handbook, nothing on the page | 1 | `absent_on_page` | Needs the study page |
+
+- **Configuration corrections proposed for Flinders: none.** This agrees with Recovery's finding that "not one of the 69 fails on a reading rule". Flinders mapping v23 is untouched.
+- **Expected improvement:** 0 verified. A gain needs one of these:
+  - the shared-page capability, for 25 keys;
+  - S2-Link's edition bindings, for 35 keys;
+  - pages that print the year, for 66 keys.
+
+### Counts (cumulative, deduplicated)
+
+| Measure | Value |
+|---|---|
+| Distinct keys checked | **499** (La Trobe 53, Griffith 52, Melbourne 240, Flinders 154) |
+| First failed transition named | 499 of 499 |
+| Tested proposals | 4 (unchanged) |
+| Verified gains | 0 |
+| Production writes | 0 |
+| Spend | $0 |
+
+**Common pattern after four providers:**
+- **No calendar gap at all,** apart from La Trobe's LTU-CAL, which is a dependency, not the first failure.
+- **The first failures are:**
+  - bindings to earlier editions (S2-Link);
+  - international view capture;
+  - shared-page attribution (an engine gap);
+  - pages printing a month with no year. This one is correctly held; a year rule would be inference.
+
+**Next cursor:** UWA 00126G (130 keys; Recovery's hold: the 2027 Handbook prints no intake period for 112, and one course, 0101919, is provable). Then RMIT 122 and UTS 50.
+
+**Handover**
+- **To:** SS-Programme-Control, COORD-S1.
+- **Copy:** S2-Link (Flinders edition bindings and variants), S1-Build (export; capture refusals).
+- **Next wake:** 15:05 AEDT.
+- **Production effect:** none. Records only.
