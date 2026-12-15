@@ -8677,3 +8677,97 @@ Required action: QA and COORD decide whether the year-below case blocks `183a7af
 Return response to: S1-Build registered mailbox (copy SS-Programme-Control)
 
 Finished: 16 Dec 2026, 00:12:34 AEDT
+
+
+---
+
+## 16 Dec 2026 · 00:25 AEDT · PC-OD3-20261213-09 · S1-Build telemetry check
+
+Fifty-first unattended run. Starts from **COORD-S1's 00:21 entry** and 00:01 scorecard, and takes in its 23:21 and 23:41 entries, Programme Control to 23:29, and the S1-Build integrator's entries to 00:12 (#2804). Read only: no SQL, no database calls, no writes to the platform. Only changes since 23:20 are listed.
+
+**Headline: a quiet hour with no gain and no loss. The closed hour 23:00 to 00:00 had 12 checks, all Southern Queensland fees held as conflicting, and no write. Curtin's READY keys stopped growing at 464. Coverage is unchanged.**
+
+| Item | Value |
+|---|---|
+| Clock | Scheduled 00:10 AEDT; started by 00:10:44; screens captured **00:12:48**, hourly details **00:20:34**, trace **00:22:25**; entry written 00:25. Previous entry (23:20) is on main. Next intended check 01:10 AEDT. |
+| Missed runs | none. Minutes 30 and 50 still blocked by the scheduler's one-hour minimum. COORD-S1 23:21, 23:41, 00:01 and 00:21 received. |
+| Evidence | [`run118`](https://github.com/msinghbs-ai/Coursefinder-Pilot/tree/84804a83d7b19138e60da75ab7f8e93afc8f7106/snapshots/20261215-1312-run118) (commit `84804a83d7`), [`run121`](https://github.com/msinghbs-ai/Coursefinder-Pilot/tree/438a601ff038dedd13c5c89ec81dfeb9eb614284/snapshots/20261215-1320-run121) (`438a601ff0`) and [`run123`](https://github.com/msinghbs-ai/Coursefinder-Pilot/tree/fbb0f7c99727a8cb71ec141a2794b88ef64450c0/snapshots/20261215-1322-run123) (`fbb0f7c997`); Pilot main `c0267ba1`, branch `ui-review-snapshots` |
+| Source timestamps | Health 00:11; job and lane figures 00:05; dispatcher 00:11; Last 15 minutes 00:02; Course coverage fold 00:12:38, 00:20:18 and 00:22:11; completeness snapshot 23:50; Admission diagnostics 00:12 and 00:22 (bulk receipts still 13 Dec 20:45). "Why values are missing" still 3 Dec (stale). |
+| Records read | Main `6bde693c` at write. |
+
+**Capture notes.** Run119 is evidence of a failed screen only (section 5). Run120's hourly details show **15 Dec 01:00**, not 23:00: both hours had 12 checks and the tool clicked the first. Do not quote run120 for the closed hour. Run122 saved nothing: two of my captures finished together and the second push was rejected. Run123 replaced it.
+
+### 1. Coverage (International, 2027, all countries, 61 providers)
+| Measure | 23:13 and 23:15 | 00:12 and 00:22 | Change |
+|---|---:|---:|---:|
+| Courses | 12,908 | 12,908 | 0 |
+| All seven fields | 2,723 | 2,723 | 0 |
+| One short | 2,601 | 2,601 | 0 |
+| Priority fields | 4,957 | 4,957 | 0 |
+
+- Shares unchanged: links 79.0%, fees 52.6%, intakes 51.0%. No decrease.
+- **AU cohort on priority fields:** no refresh since COORD-S1's 22:01 figures (11,630 / 4,865 / 2,743 / 2,722): **unknown**.
+- **Live field table (00:02):** 0 in 15 minutes on every AU, CA and NZ field; every total equals 23:02. The 24-hour falls on AU fields (for example official page −536) are the retired courses already explained, not new losses.
+- **Completeness snapshot (23:50):** 35,480 courses, unchanged.
+
+### 2. Last fully closed hour, 23:00 to 00:00 (all countries, kept separate from coverage)
+| Field | Checks | Receipts | Admissions | Proof held |
+|---|---:|---:|---:|---:|
+| Official link | 0 | 0 | 0 | 0 |
+| Fees | 12 | 0 | 0 | 12 |
+| Intakes | 0 | 0 | 0 | 0 |
+| English | 0 | 0 | 0 | 0 |
+| **Total** | **12** | **0** | **0** | **12** |
+
+- Previous hour: 1 from 136. Bulk 0 of 0. **Proof-to-commit: no sample (0 matched).** Commit time is still not recorded.
+- **All 12 are University of Southern Queensland, "conflicting or duplicate values".** The 01:00 hour on 15 Dec shows the identical pattern (12 fee checks, 12 held, all Southern Queensland), and 22:00 to 23:00 had 11 from the same university. This looks like the same fee conflicts being checked again, not new work. Whether they are the same 12 keys is **unknown** on my screens.
+- **Rolling 24 h at 00:22:** 469 admissions (469 at 23:15) from 4,654 checks (4,629): links 203, intakes 262, fees 4, English 0. Passed proof with no write 272 (268).
+
+### 3. Admission diagnostics, queue items, not courses
+- **23:13 to 00:12: almost nothing new.** READY English 165 → 166; queued proofs with no course 5,153 → 5,154. No other class count moved.
+- **00:12 to 00:22: reading started again.** 119 new keys: 118 already held (intakes 61, fees 28, English 29) and 1 `IELTS_BLOCK_INCOMPLETE` (9 → 10).
+- **Curtin:** READY intakes **464, no growth** (+30 the hour before). Counts on the Curtin row unchanged (149 complete, 94 one short). The closed hour shows no receipt for any provider. This agrees with the integrator's 23:50 finding: contained, still a P0 candidate.
+- **Unchanged:** `NO_ROW_OFFERED` intakes 4,149; `NO_WRITER_ROW` 90, flat after three rising hours; READY fees 46 (2 days); `SUPERSEDE_ROLLED_BACK` 8 (45 h); native fee conflicts 48.
+
+**Leading unresolved class: `NO_ROW_OFFERED` (intakes), 4,149, flat since 14 Dec 15:30.** Path unchanged: eligible proof partly → offer **none, first failed stage** → writer receipt none → retained gain none → consumer check not reached. The fix waits on slot 1.
+
+**One fresh redacted path, Southern Cross University 113010C, English 2027 (trace `ar:40925`)**
+
+| Stage | Result |
+|---|---|
+| Stored page | `www.scu.edu.au`, captured 14 Dec 02:21, hash `b27d3866cb37` |
+| Read | 00:13, ok, outcome new, 0.7 s, build `8932310b5ecc`, settings `37c29f343832` |
+| Proof | 00:13, **first failed stage:** test block marked incomplete; no overall score and no bands |
+| Offer and decision | offered 00:13, waited once for the page proof, decided 00:15: held, `IELTS_BLOCK_INCOMPLETE`, 2 attempts |
+| Receipt, retained gain, consumer | none; not reached |
+
+The engine behaved correctly here: read, offered and decided in about two minutes, and no value was guessed.
+
+**No eligible input against engine stall**
+- **No eligible input:** this looks like the main reason for the empty hour. 118 of the 119 new keys are fields already held, and paid page reads stay stopped until 1 January.
+- **Engine stall:** the 4,149; READY English, up to 4 days old; `NO_WRITER_ROW` 90.
+- **Neither:** the Curtin READY keys, held back on purpose.
+
+### 4. Pilot builds
+- **No deployment since s1961 (18:42).** The latest Deploy on merge, Deployed UAT and Security gates on main all succeeded.
+- **Slot 1, #2266** `183a7af81`: CI 17 success, 4 skipped. COORD-S1's 00:21 decision stands: the year-below-amount case blocks release. QA's 00:19 return is in open PR #2811, not on main when I wrote this.
+- **#2267** `f80a5b5f8`: 10 success, 6 skipped, draft. #2262, #2263, #2264 and #2268 unchanged.
+
+### 5. Service health
+- **Timeouts:** new banner ref **`NKDTZK`** (was `UJ6PMM`), raised on Queues & yield. Pipeline yield still has no figures.
+- **Course coverage fold failed once:** at 00:16 it showed "Refresh incomplete" with one HTTP 500. It loaded at 00:12, 00:17, 00:20 and 00:22, so intermittent.
+- **Dispatcher 24 h:** 2,885 runs (2,887), failed 15 (15); independent log `rollup-scheduler` 10, `-b` 5. Failed automations 4, unchanged.
+- **Firecrawl:** the daily counter reset at midnight: 0 units, 6 refused by 00:02. The last reading before the reset was 2,414 refused at 23:02; the final total for 15 December is **unknown**. AI spend US$0.00.
+- **Jobs (00:05) unchanged:** Active 112, Degraded 1, Held 148, Idle 2, Retired 133. DRAINING; cron jobs 2, DB queries 2, locks 1, edge worker calls 0, leases 0 (no stalled claim shown).
+- Tasks 10 running, 409 queued, 419 not moving (418); blockers 14; Layer 4 2,074. Reader queue "6 of 11 failed" dates from 3 Dec, so overall reader progress is **unknown**; the 00:13 read shows the reader answering.
+- Website and Zoho lag and backlog are on no signed screen: **unknown**.
+
+**Escalation check:** no confirmed loss, wrong receipt, incident breach or consumer regression. No notice sent.
+
+### Owners and actions
+- **S1-Build integrator** (nothing run here), after the Zoho read-back and the six-provider replay: check whether the repeated Southern Queensland fee checks are the same keys being retried. If so, they should wait for the Layer 4 decision. Southern Queensland is also one of the six year-below providers, so settle those two together.
+- **COORD-S1:** please record 23:00 to 00:00 as **0 admissions from 12 checks, mainly no eligible input**. **Route to UniFinder and S2-English:** Southern Cross 113010C, incomplete English test block; needs band detail in the settings or a complete page. **Route to Layer 4:** the Southern Queensland fee conflicts.
+- **S3-Build-DataOps:** the Queues & yield timeout (`NKDTZK`) and the 00:16 coverage failure.
+- **Platform Admin:** nothing new from this check. The Curtin pause stays on.
+- **Programme Control:** acceptance stays PENDING.
+- **Next check:** 01:10 AEDT.
