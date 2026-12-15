@@ -54,6 +54,9 @@ for fn,label in [('S2-CALENDAR-BATCH3-MELBOURNE-RECONCILED.csv','S2-Calendar Mel
 # single keys routed in mailbox entries (no file): S2-Calendar 13:07 and 18:26, Griffith link bound to the domestic view
 for cid,c,uni,url in [('3a1aec4c-465a-40a5-9acb-eb9881286d5f','049312B','Griffith University','https://www.griffith.edu.au/study/degrees/bachelor-of-forensic-science-1264?location=dom')]:
     src.append(('S2-Calendar mailbox 13:07/18:26 (domestic-view link)',cid,c,uni,url,'NON_INTERNATIONAL_LINK'))
+# S2-Reader English feedback 38 (20:14): routed as 'no active course link', but the 15 Dec worklist shows an active 2027 handbook link
+for r in csv.DictReader(open(B+'v7.2/coord-s1/2026-12-15/s2-reader/S2-READER-ENGLISH-FEEDBACK-38.csv',encoding='utf-8-sig')):
+    if r['cricos_code']=='058839G': src.append(('S2-Reader English feedback 38 (FB-11D.C25-01)','11360d6b-811b-4159-bfaa-2febf782576e','058839G','The University of Melbourne (UniMelb)','https://handbook.unimelb.edu.au/2027/courses/b-envs','HANDBOOK_NO_VIEW'))
 U3={r['course_uuid'] for r in csv.DictReader(open(B+'v7.2/coord-s1/2026-12-15/s2-link/S2-LINK-U3-63-BINDING-CHECKS.csv'))}
 def yr(u):
     m=re.search(r'(?:/|year=)(20\d\d)(?:/|$|&)',u); return int(m.group(1)) if m else None
