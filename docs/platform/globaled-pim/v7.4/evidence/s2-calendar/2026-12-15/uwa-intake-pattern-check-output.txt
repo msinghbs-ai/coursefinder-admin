@@ -1,0 +1,12 @@
+PASS 'INTAKE PERIOD / Semester 1, 2027' ['semester 1']
+PASS 'INTAKE PERIOD\nSemester 1, 2027' ['semester 1']
+PASS 'INTAKE PERIOD\nSemester 2, 2027' ['semester 2']
+PASS 'INTAKE PERIOD / Semester 1' []
+PASS 'Semester 1, Semester 2' []
+PASS 'January 2027' []
+PASS 'INTAKE PERIOD / Trimester 1, 2027' []
+PASS 'Not available in 2027' []
+PASS 'INTAKE PERIOD / Semester 1, 2026' []
+PASS 'INTAKE PERIOD / Semester 1, 20271' []
+PASS 'Applications close Semester 1, 2027 for INTAKE PERIOD' []
+cases 11 fail 0
