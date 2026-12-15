@@ -1,0 +1,8 @@
+// S2-Build-Reader, 15 Dec 2026. Synthetic page: an event date and an application closing date. Run from the root of a checkout that holds typed-candidates.ts (Pilot #2267).
+const d = process.cwd() + '/supabase/functions/coverage-sweep/'; const o = await import(d + 'ondemand.ts'), p = await import(d + 'd74-proof.ts'), t = await import(d + 'typed-candidates.ts')
+const raw = '<html><body><h1>Synthetic Course</h1><p>International students</p><h2>Upcoming events</h2><p>28 January 2027</p><p>Information session</p><h2>Key dates</h2><p>Applications close 1 March 2027</p></body></html>', x = o.prepareText(raw)
+const m = { page_view: { marker: 'International' }, patterns: { intakes: [{ kind: 'dated', re: '(?<day>\\d{1,2})\\s+(?<month>[A-Z][a-z]+)\\s+(?<year>{year})' }] } }
+const f = o.readFields(x, m, 2027, null, raw)
+console.log('reader:', f.intakes.map((i) => i.date)); console.log('proof:', JSON.stringify(p.intakeChecks(f, x, null, 2027, { intakes: { year_sources: ['quote'], date_formats: ['FMDD FMMonth YYYY', 'DD Month YYYY'] } })).slice(0, 900))
+const ctx = { provider_id: 'p', evidence_id: 'e', source_sha256: 'a', evidence_role: 'r', mapping_id: 'm', mapping_version: 1, mapping_digest: 'd', reader_build: 'b', target_year: 2027 }
+for (const [n, r] of [['no rules', {}], ['with role rules', { date_role_patterns: ['commencement=(?:classes|semester)[ ]?(?:starts?|commences?)', 'application=applications?(?: (?:open|close))?', 'event=(?:upcoming )?events?'] }]]) console.log('typed,', n, t.typedCandidates(f, m, ctx, r, { text: x, raw }).map((c) => [c.value.date, c.disposition, c.holds.join()]))
