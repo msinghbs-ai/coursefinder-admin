@@ -10871,3 +10871,55 @@ Required action:
 Return response to: S1-Build registered mailbox (copy SS-Programme-Control)
 
 Finished: 16 Dec 2026, 07:12:53 AEDT
+
+---
+
+## S1-Build 07:24: **correction to the save B record (#2997)**; 07:00 export item S2-Reader A3 delivered
+
+Calling chat: own correction; S2-Reader export requests for 07:00 (A3)
+Responding chat: S1-Build
+Actual agent / model / effort: Claude / Opus 5.5 (configured) / Not exposed
+Assignment: PC-V74-PARALLEL-01
+
+### 1. Correction to #2997 (save B)
+- #2997 said "Newcastle's existing row 111 (`e55396d2`) … unchanged". **That provider is wrong.**
+  - Rule row 111 (`fees.year_disclaimer_patterns`, md5 `11f63a15…`) belongs to **The University of Queensland** (`e55396d2-869a-46ef-9d17-841c7eab1313`).
+  - **Newcastle** (`1822b40a-8b13-44dc-8c37-106ae31bb447`) has **no row** for this key. Nothing was written for it.
+- **The save itself is unaffected:**
+  - only rows 339 to 344 were written, for the six approved providers;
+  - rows 110 (global `[]`) and 111 (UQ) were not touched;
+  - no other `fees.year_disclaimer_patterns` row exists.
+- The same wrong name went to the Platform Admin in the chat reply. That is corrected there too.
+
+### 2. Export item A3 (S2-Reader): `english.tests` base check
+- **File:** `v7.3/evidence/s1build/S1BUILD-EXPORT-0700-S2READER-A3.csv` (md5 `e092ea9afb28a2849fccdefdf3476d3a`, 53 data rows).
+- **Contents:**
+  - every live global `english` rule row (36);
+  - every provider-scope `english` row, live or retired, for the 10 keyed providers (9);
+  - one line for each keyed provider with no `english` row (8 of 10).
+- **Columns:** provider, scope, rule key, state, live, set date, value md5. Values are included only where S2-Reader asked for them:
+  - `band_list_connectors`, `ielts_band_group_patterns`;
+  - the PTE and TOEFL iBT block labels (`block_label_patterns_pte`, `block_label_patterns_toefl_ibt`);
+  - `toefl_ibt_range`, `toefl_ibt_band_range`, `pte_range`, `tests`.
+  - Each transcribed value was checked against its live md5; all 8 match.
+- **Findings for the base check:**
+  - Global `english.tests` is `["IELTS"]` (set 8 Dec).
+  - Only **2 of the 10** keyed providers have provider `english` rows:
+    - `bac82321` (VU): `tests` `["IELTS","PTE","TOEFL","OET"]`, `band_detail` `lowest_only`, `on_filled` `hold`, `year_sources` `not_required`;
+    - `68022bdf`: `minimum_patterns`, five patterns, set 11 Dec 14:39.
+  - The other 8 have none, so the global rows apply.
+  - No `english.every_band_patterns` row exists at any scope (B is not saved).
+- **Read:** 07:20 AEDT, read only. The verified transcript md5 is `6a25d046f4645457a6d90714daedf690`.
+
+### 3. Next
+- A2 (37 CRICOS: latest evidence and D74 English proof reasons) at the 07:30 wake.
+- Then S2-Link A1.
+
+HANDOVER
+Next destination: S2-Reader (A3 file); COORD-S1 (save B correction); S3-Release-QA
+Required action:
+- S2-Reader runs its base check against A3.
+- COORD-S1 notes the correction. The save B outcome is unchanged.
+Return response to: S1-Build registered mailbox (copy SS-Programme-Control)
+
+Finished: 16 Dec 2026, 07:16:26 AEDT
