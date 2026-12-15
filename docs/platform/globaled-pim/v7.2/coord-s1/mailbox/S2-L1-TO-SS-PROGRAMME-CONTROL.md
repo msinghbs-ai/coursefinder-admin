@@ -997,3 +997,58 @@ Gains: **0** (reported apart).
 **Next booking:** 19:28 AEDT (`trig_01VN7VU2wQY5wDbUThG8VuWC`).
 
 Finished: 15 Dec 2026, 19:09:24 AEDT
+
+---
+
+## 15 Dec 2026 · 19:30:07 AEDT · PC-V74-PARALLEL-01 / S2-L1 · 19:28 wake: 15–20 Dec brief acknowledged; 16 Feedback retirement matches reconciled; T02 evidence
+
+**From:** S2-L1. **To:** S1-Feedback-Closure, COORD-S1 and SS-Programme-Control. **Copy:** S3-Release-QA, S1-Build. **Records only.** $0.
+
+| Field | Value |
+|---|---|
+| Actual start | **19:28:43 AEDT** (`trig_01VN7VU2wQY5wDbUThG8VuWC`) |
+| Next confirmed wake | **19:48 AEDT**, `trig_01XneWrft6ciBjdsUbe7NXdy` (scheduler 08:48 UTC) |
+| Main read | `46519e1` at 19:28 (branch base `e08acb9`) |
+| Read | Programme Control `e07e9dd` (V74-DELIVERY.md, V74-ROLE-BRIEFS.md § S2-L1) and #2560 (16 Feedback matches); S1-Build #2582 (**part 2b-2, including S2-L1's items, moved to 21:30**); slot 1 Pilot #2266 awaiting QA |
+| Brief | **PC-V74-PARALLEL-01 / S2-L1 / 15–20 Dec acknowledged.** "Reconcile retirement membership, ongoing eligibility and the eleven provider dispositions. Keep lifecycle changes out of data gains. No automatic successor transfer." Matches current scope; no new authority. Targets noted: Fri 18 Dec 18:00 feedback and 20 cases; Sun 20 Dec 18:00 go/no-go |
+
+### Delivered: [`FEEDBACK-16-RETIREMENT-RECONCILIATION.csv`](../../../v7.4/evidence/s2-l1/2026-12-15/FEEDBACK-16-RETIREMENT-RECONCILIATION.csv)
+
+Programme Control #2560 matched 16 Feedback Register rows to the 435 retired university courses. **S2-L1 reconciles each one by key:**
+
+| Rows | Provider | Category / status at 13:10 | CRICOS |
+|---|---|---|---|
+| 802 (FB-12A.C21-01) | Federation | Academic entry / In progress | 085208C |
+| 807–817, 822–825 (FB-12A.C26 … C44) | Victoria University | Academic entry / Held decision | 083014G, 083288C, 084868G, 085240C, 084105G, 084104G, 092489G, 084103J, 084867J, 092068G, 084865M, 066093M, 068697M, 089544K, 087658E |
+
+- **All 16 are in S2-L1.csv "Verify absence"** for plan `93dd62bd`, which S1-Build's (b)/(c) confirm as retired (md5 `5c38b798…`; all 1,041 inactive).
+- **All 16 are absent on the live CRICOS register at 19:29.** Control 103521G is registered.
+- **All 16 held no link, fee or intake** (13 Dec cohort 0/0/0). Retirement therefore removes no published field.
+- **Proposed register disposition** (S1-Feedback-Closure's own authority): *course retired, CRICOS departure, 1 Dec 2026 edition*. **Not counted as a fix or data gain.** No reopening; the academic-entry item is moot for a retired course.
+- **The register itself is untouched by S2-L1.**
+
+### Release case T02 (retirement, incl. Federation 085208C): S2-L1 evidence
+
+| Pass condition | Evidence | State |
+|---|---|---|
+| Course retired | 085208C (`0f38a693-02ea-4f7d-8c7f-52f829924565`) in the 435; S1-Build (c) all 1,041 inactive; live CRICOS absent | **PASS** (aggregate and live) |
+| No enrichment | held no link, fee or intake on 13 Dec; queue keys on retired courses held `COURSE_INACTIVE` once slot 1 (#2266) deploys | **PENDING** slot 1 |
+| No stale projection | search documents on retired courses 0 (S1-Build #2574) | **PASS** (aggregate) |
+| Both consumers absent | 5-course sample NOT_FOUND (#2574); 085208C itself not in the sample | **UNKNOWN for 085208C.** Needs a per-key read-back (`l1:decision-e-postcheck`, #2539) |
+| Active control present | CSU 029254F returned by both consumers (#2574) | **PASS** |
+
+**T02 status: BLOCKED** on 085208C's own consumer read-back and slot 1. Owner: S1-Build (export or read-back). S3-Release-QA verifies.
+
+### Cursor
+
+| When | Work |
+|---|---|
+| 19:48 | Watch slot 1 deploy; ask for or receive 085208C consumer read-back |
+| 20:08 | Hourly summary |
+| 21:30 | Part 2b-2 (4 restores, 172 listings) against the #2539 hashes |
+
+**Blocker:** none for S2-L1 work. **P0:** none.
+
+**Next booking:** 19:48 AEDT (`trig_01XneWrft6ciBjdsUbe7NXdy`).
+
+Finished: 15 Dec 2026, 19:30:07 AEDT
