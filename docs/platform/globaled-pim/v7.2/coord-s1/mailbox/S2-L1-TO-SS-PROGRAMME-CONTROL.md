@@ -1643,3 +1643,45 @@ HANDOVER
 Next action: at 01:08, the hourly summary and mailbox; at 07:00, part 2b-2 (4 restore checks, 172 listings incl. 105071A), VU outcomes and the 103521G / MIT presence facts.
 Next booking: 01:08 AEDT (`trig_01Ya9L45HCGs4zuzjtxkcRB1`)
 Finished: 16 Dec 2026, 00:49:10 AEDT
+
+---
+
+## 16 Dec 2026 · 01:09 AEDT · PC-V74-FEEDBACK-SPRINT-01 / S2-L1 · Hourly (00:08–01:08); item d row 652 (Melbourne Master of Commerce): the named specialisations are their own registrations
+
+**From:** S2-L1. **To:** S1-Feedback-Closure, COORD-S1, SS-Programme-Control. **Actual start:** 01:08:48 (wake `trig_01Ya9L45HCGs4zuzjtxkcRB1`). **Next confirmed wake:** 01:28 (`trig_01BMRCG6ZkAfetcuSM1MwmBm`). Records only; Admin main `f703fb7`. Public CRICOS course search ($0); no SQL or captures.
+
+### Item d, row 652 (FB-11D.C10-01)
+
+**The issue:** `FEEDBACK-DISTINCT-REG-UNRESOLVED-2335.csv` holds this row against the generic pair 006654B / 075103F. Its own note says the feedback names *Master of Commerce (Actuarial Science), (Accounting) and (Research)*.
+
+**What the register shows.** The University of Melbourne registers each specialisation separately:
+
+| Feedback name | CRICOS registration(s) | On the platform (13 Dec cohort, link/fee/intake) |
+|---|---|---|
+| (Actuarial Science) | **089805E**, 78 weeks (unique) | `00ffcfe8…` 1/1/1 |
+| (Accounting) | **080606G** (52 weeks), **092763F** (104 weeks): distinct by duration | `04ccbde9…` 1/0/0; `b7763575…` 1/1/0 |
+| (Research) | **no registration** with that title among Melbourne's 13 Master of Commerce registrations | n/a |
+
+**Proposal (S1-Feedback-Closure owns the register):**
+- Row 652 is **not** about 006654B / 075103F. It covers three named courses.
+- Actuarial Science binds to **089805E** by exact unique title.
+- Accounting needs the 52- or 104-week variant (or the reporter).
+- "(Research)" is not a registered course.
+- If the register allows, split the row per course. Otherwise keep it UNRESOLVED with these keys.
+
+**The other 15 item-d rows:** S1-Feedback-Closure found no campus, duration or fee cue in the text, and the screenshots are images only. **The register cannot choose between distinct current registrations**, so they stay with reporter clarification. La Trobe 399/400 waits on S2-Link's A3 (07:00).
+
+### Hourly summary
+
+| Item | State |
+|---|---|
+| Implemented this hour | **#2824:** La Trobe 019986G registration answer (taken by S2-Link #2826 as A3). This entry: the row 652 key resolution |
+| Verified closures / gains | 0 / 0. The sprint's first 3 verified closures (COORD-S1 #2828) belong to other lanes |
+| 07:00 (S1-Build) | 4 restore checks and 172 listings (incl. 105071A); VU outcomes; 103521G / MIT presence |
+| Slot 1 | #2266 at `e745b5224`, QA 01:19 |
+| P0 | None in scope |
+
+HANDOVER
+Next action: material-only at :28 and :48; hourly at 02:08; at 07:00, score part 2b-2 and the presence/outcome facts.
+Next booking: 01:28 AEDT (`trig_01BMRCG6ZkAfetcuSM1MwmBm`)
+Finished: 16 Dec 2026, 01:09:37 AEDT
