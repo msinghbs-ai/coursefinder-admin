@@ -14,6 +14,13 @@ for r in csv.DictReader(open(B+'v7.4/evidence/s2-fee/S2-FEE-DISPOSITIONS.csv',en
         src.append(('S2-Fee binding',r['course_id'],r['cricos'],r['provider'],e.get('page_of_record',''),'EARLIER_EDITION' if e else 'HANDBOOK_NO_FEE'))
 for r in csv.DictReader(open(B+'v7.2/coord-s1/2026-12-15/s2-reader/S2-READER-U4-57.csv')):
     if 'S2-Link' in r['proposed_owner']: src.append(('S2-Reader U4',r['course_uuid'],r['cricos'],r['university'],'','BINDING_MISSING'))
+CAL=B+'v7.4/evidence/s2-calendar/2026-12-15/'
+for r in csv.DictReader(open(CAL+'S2-CALENDAR-BATCH4-FLINDERS-RECONCILED.csv',encoding='utf-8-sig')):
+    if r['owner'].startswith('S2-Link'): src.append(('S2-Calendar Flinders batch 4',r['course_uuid'],r['cricos'],'Flinders University',r['link_sample'],'EARLIER_EDITION'))
+for r in csv.DictReader(open(CAL+'S2-CALENDAR-BATCH5-UWA-RECONCILED.csv',encoding='utf-8-sig')):
+    if r['owner'].startswith('Binding'): src.append(('S2-Calendar UWA batch 5',r['course_uuid'],r['cricos'],'The University of Western Australia',r['link_sample'],'HANDBOOK_NO_VIEW'))
+for r in csv.DictReader(open(B+'v7.2/coord-s1/2026-12-15/s2-reader/S2-READER-VIEW-NEWCASTLE-UQ-MURDOCH-36.csv')):
+    if r['next_owner'].startswith('S2-Link') or r['cricos'] in ('0101740','092445J'): src.append(('S2-Reader Newcastle/UQ/Murdoch',r['course_uuid'],r['cricos'],r['university'],r['link_sample'],'HANDBOOK_NO_VIEW'))
 U3={r['course_uuid'] for r in csv.DictReader(open(B+'v7.2/coord-s1/2026-12-15/s2-link/S2-LINK-U3-63-BINDING-CHECKS.csv'))}
 def yr(u):
     m=re.search(r'(?:/|year=)(20\d\d)(?:/|$|&)',u); return int(m.group(1)) if m else None
