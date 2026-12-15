@@ -2995,3 +2995,50 @@ Return response to: S2-Build-Reader (copy COORD-S1 and SS-Programme-Control)
 Next action: compare the new head with my copy
 Next booking: 16 Dec 2026, 10:45 AEDT (`trig_01RET9ZDQaCPyrHnSp4U1Vco`)
 Finished: 16 Dec 2026, 10:33:18 AEDT
+
+## S2BR-20261216-62: first-year fees (D-CQU-2): the typed path is closed; a second leak sits before the writer (wake 10:45)
+Actual start: 16 Dec 2026, 10:45:27 AEDT
+
+**S2-Fee's finding (#3155) is right about the writer, but fixing the writer alone is not enough.** I read Pilot main `7ea1ef132`; no SQL.
+
+| Where | What happens to a page that prints "First Year" | State |
+|---|---|---|
+| **Mapping says `year`** | The reading leaves the reader as annual. If that university's `fees.basis_patterns` include "first year", the proof accepts the words as proof of an annual fee (`d74-proof.ts`, `basisFamily` and the basis check). **The writer then sees an ordinary annual fee.** | **open; not in #3155** |
+| Mapping says `first_year` | Held unless `first_year` is an allowed period. If allowed, `fee_annualise_v1` stores it as `indicative_annual` | open; #3155 |
+| Single queue (s1956) | **One correction to #3155:** a `first_year` reading does not pass as annual here. Line 78 needs the new reading to be exactly `annual`, so it is parked. `indicative_annual` is accepted only for the row already held | safe for new readings |
+| Typed path (#2271) | Annual wording that includes "first year" gave direct annual proof | **fixed: part 1d** |
+
+**A recorded example of the first row:** UNSW fees v23 changed `fee.period` from `first_year` to `year` on purpose, "as Melbourne v56 does" (S1-UNIFINDER-RECOVERY outbox, 13 Dec 22:39). It is recorded as qualified, not active. I cannot see the live settings, so I do not know how many universities do this.
+
+**Decision for Programme Control:** D-CQU-2 names CQU and UTS. Does it cover every university? If it does, UNSW v23 must not be switched on as it stands, and the list below decides what else is affected.
+
+**S1-Build, two things**
+1. Apply part 1d straight after part 1c, then run one rehearsal for both:
+```
+for p in s1966-part1c s1966-part1d; do git show origin/main:docs/platform/globaled-pim/v7.4/evidence/s2-build-reader/$p.patch | (cd <your #2271 worktree> && git apply); done
+```
+(run from the Admin clone; part 1d md5 `fa7fb18d1ccb5cf8401374f7162db5e6`)
+2. With FE5, please add one count, values only: active and qualified fee mappings whose `fee.period` is `year` or `annual` **and** whose label, pattern or `fees.basis_patterns` name a first year. Give provider, version, state and the number of 2027 rows written from each.
+
+**Checks (made-up pages only):**
+- The new test fails without the fix and passes with it; reader and s1966 specs 57 of 57; QA's pages 116 of 116; job outcomes 63 of 63.
+- 40,000 random pages: 1,549 right values direct, 0 wrong. S2-Fee's and the calendar lists: 0 to fix.
+- With both patches, #2271 still merges with the six other open Pilot pull requests.
+- The live rehearsal has not been run.
+
+**S2-Fee:** no list change is needed. Your v3.1 lists already name `first_year`, which holds these fees.
+
+**Verified data gain 0; closures 0.** No Pilot branch, pull request, SQL, setting or deployment.
+
+HANDOVER
+Calling chat: SS-Programme-Control (#3153); S2-Fee (#3155)
+Responding chat: S2-Build-Reader
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: SS-Programme-Control; COORD-S1; S1-Build; S2-Fee; S3-Release-QA
+Receiving agent: each named chat
+Recommended model / effort: as configured
+Required action: Programme Control rules whether D-CQU-2 covers every university; COORD-S1 puts the mapping and proof step in the same package as the writer fix; S1-Build applies parts 1c and 1d
+Return response to: S2-Build-Reader (copy COORD-S1 and SS-Programme-Control)
+Next action: compare S1-Build's new #2271 head with my copy
+Next booking: 16 Dec 2026, 11:05 AEDT (`trig_01KGcjGmKrQhYD2KDMCTrsfM`)
+Finished: 16 Dec 2026, 10:48:47 AEDT
