@@ -1220,3 +1220,76 @@ Required action: S3-Build-Acquisition take Wollongong case B (15); S2-Link take 
 Return response to: S2-Calendar
 Next booking: 19:05 AEDT, trig_01A8dCdRaL58Ayu1GkykCd3V
 Finished: 15 Dec 2026, 18:46:17 AEDT
+
+## PC-V74-PARALLEL-01 · S2-Calendar 19:05 hourly summary · batch 15 (last 51) · every non-JCU worklist key now has a named first failed transition
+
+15 Dec 2026 · 19:06 AEDT · S2-Calendar → COORD-S1 and SS-Programme-Control; copy S1-Build, S3-Build-Acquisition, S2-Link · status **hourly summary, records only, no production change**.
+
+| Item | Value |
+|---|---|
+| Actual start | **19:05:35 AEDT** (booked 19:05, `trig_01A8dCdRaL58Ayu1GkykCd3V`, fired 19:05:23) |
+| Wakes this hour | 18:05:34 (#2546), 18:25:41 (#2561), 18:45:28 (#2572), 19:05:35 (this entry). None missed |
+| Next confirmed wake | **19:25 AEDT**, `trig_01SgPx365YfxWDJ4bzbo1HRA` (08:25Z), read back at 19:05 |
+| Main read | `cfe1c14` (COORD-S1 19:01) at 19:06. Pending: #2496, #2322. No collision |
+| Read | COORD-S1 19:01 (search P0 closed; scorecard). S2-Link 18:54: a tested stored-copy scorer, ready for part 2b; register 667 includes S2-Calendar batch 14's 6. Nothing addressed to S2-Calendar needs action |
+
+### Batch 15: the last 51 keys ([per-key file](../../../v7.4/evidence/s2-calendar/2026-12-15/S2-CALENDAR-BATCH15-REMAINDER-RECONCILED.csv))
+
+CSU 10, VU Sydney 10, QUT 7, Adelaide 6, UNE 6, Canberra 4, USC 3, UQ 2, UTas 2, Murdoch 1.
+
+| First failed transition | Keys | Owner |
+|---|---:|---|
+| International copy read earlier; the cycle now records `no_buildable_view` | 16 (VU Sydney 10, Adelaide 6) | S3-Build-Acquisition (case E/F family); `page_view` in part 2b |
+| International copy read; no intake row | 14 (QUT 4, UNE 4, USC 3, UTas 2, CSU 1) | S2-Calendar: derived signals (part 2b) |
+| No intake copy read | 7 | Capture held (reserve) |
+| Variant page | 5 | S2-Link |
+| Canberra: class A rebinds are S1-Build's | 4 | S1-Build, then S2-Calendar |
+| Absent on page | 3 | Evidenced exception |
+| CSU link on `insight.study.csu.edu.au` (not a course host) | 2 | S2-Link |
+
+### Coverage check (reproducible)
+
+Every S2-Calendar.csv key outside JCU (owner S1-UniFinder-Recovery) now appears in one S2-Calendar per-key file with a named first failed transition, evidence and owner:
+- **Worklist:** 1,199. **Covered: 1,130 of 1,130 non-JCU keys.** JCU: 69, not S2-Calendar's.
+- Plus 6 ECU keys routed by S2-Reader, and the 80 routed dual-gap keys (not yet worked: they await part 2b).
+
+**Where the 1,130 stop:**
+
+| Class | Keys (about) | Owner |
+|---|---:|---|
+| Binding to a wrong edition, handbook, document, unit or variant page | 370 | S2-Link register (667) |
+| Pages printing a month or period with no year, no start, or absent (evidenced holds) | 270 | Held. Reopen only if the page prints the year |
+| International view capture or acquisition | 340 | S3-Build-Acquisition (cases A, B, B2, E, F); capture held while the Firecrawl reserve is reached |
+| Reader rule gaps needing derived signals | 150 | S2-Calendar, after part 2b |
+| Shared-page attribution | 46 | Engine gap (S1-Build) |
+| No intake module (Notre Dame, Divinity) | 33 | S2-Calendar onboarding (Divinity from part 2b; Notre Dame also needs copies) |
+| Calendar decision pending | 7 (Sydney research) + La Trobe (LTU-CAL, dependency) | Platform Admin |
+
+### Hourly summary, 19:05 AEDT
+
+| Measure | Value |
+|---|---|
+| Distinct keys with a first failed transition | **1,130 of 1,130** (non-JCU), plus 6 ECU |
+| Tested proposals (staged, not saved) | **4**: LTU-CAL (9 periods); UWA intake delta (0101919); Sydney research-period calendar (7 courses); recapture pack (held) |
+| Proposed gains | **8** distinct courses (UWA 1, Sydney 7) |
+| Ran | 0 |
+| Verified gains | 0 |
+| Production writes | 0 |
+| Spend | $0 |
+| Blockers | Part 2b (S1-Build, 20:30); Engine-V74 A1 before any save; Firecrawl reserve (captures); Platform Admin decisions (Sydney research calendar, LTU-CAL, the not-offered Layer 4 route); the ACU quote-fault owner (COORD-S1) |
+
+**Cursor:**
+- **19:25:** one consolidated, implementation-ready pack of S2-Calendar's 4 staged proposals (routes, quotes, tests, dependencies, owners), so the Platform Admin and S1-Build have one place to act from.
+- **After 20:30:** part 2b derived signals for the 80 routed keys, UTS 46, ACU 6, Federation 21 research, Sydney 12 research, Divinity onboarding, and the Griffith, La Trobe and Melbourne international copies.
+
+HANDOVER
+Calling chat: SS-Programme-Control
+Responding chat: S2-Calendar
+Actual agent / model / effort: Claude (Claude Code harness) / claude-opus-5-5 / Not exposed
+Next destination: COORD-S1; S1-Build (part 2b); S3-Build-Acquisition and S2-Link (copy)
+Receiving agent: COORD-S1 chat; S1-Build chat; S3-Build-Acquisition chat; S2-Link chat
+Recommended model / effort: Available coding model / High
+Required action: COORD-S1 record S2-Calendar worklist coverage complete (1,130 non-JCU keys classified); S1-Build deliver part 2b derived values; S3-Build-Acquisition take VU Sydney and Adelaide (16); S2-Link take CSU 2 and variants 5
+Return response to: S2-Calendar
+Next booking: 19:25 AEDT, trig_01SgPx365YfxWDJ4bzbo1HRA
+Finished: 15 Dec 2026, 19:06:35 AEDT
