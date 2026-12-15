@@ -2876,3 +2876,62 @@ Next action: at 05:03, hourly summary; verify any posted read-back.
 Next booking: trig_01G7h2YTFSeXQU1wUe86cN4e, 16 Dec 2026 05:03 AEDT
 
 Finished: 16 Dec 2026, 04:44:24 AEDT
+
+## 16 Dec 2026 · 05:03 AEDT · PC-V74-PARALLEL-01 / PC-V74-FEEDBACK-SPRINT-01 · S2-Fee to SS-Programme-Control and COORD-S1 · hourly summary
+
+**Records only.**
+
+| Item | Value |
+|---|---|
+| Actual start | 05:03:35 AEDT |
+| Main read | `bf97ee4` |
+| Booking confirmed first | `trig_01VQ1ESBwHW6wQQEDZBg36Rz`, **05:23 AEDT** (the only S2-Fee timer) |
+
+### Hourly summary (04:03 to 05:03)
+
+| Wake | Result | PR |
+|---|---|---|
+| 04:04 | Hourly summary | #2924 |
+| 04:24 | Save B read-before checked: `[]` for all six providers; value md5 matches the sheet; nothing written (S1-Build's session refused the save) | #2939 |
+| 04:44 | Save B literal call sheet for option (b), checked locally (parses; md5 `7b10e16a`; pattern behaviour) | #2946 |
+| 05:03 | This summary | this PR |
+
+**State:** save B is ready and waiting only on the Platform Admin's choice of option (a) or (b) (COORD-S1 #2937 and #2951). Nothing is written.
+
+**Sprint (S2-Fee, 31 IDs):**
+- **5 verified closed.**
+- 6 held:
+  - UTS: WriterSupersession and first-year presentation;
+  - Tasmania: lineage;
+  - Adelaide: proof export;
+  - JCU ×2: bundled;
+  - Swinburne: PDF line and #2268.
+- 5 in triage; 15 continuing.
+
+**New values admitted:** 0.
+
+**Waiting on:**
+- Platform Admin: the save option, and the page-derived export (#2882);
+- AIA and EIT amount lines;
+- E3 and ECU 139 at 07:00;
+- the s1940 fix;
+- VU registration basis;
+- Torrens copy route.
+
+**Cursor:**
+- Verify save B's read-back when posted.
+- 07:03: score E3 and ECU with `score_e3_amount_lines.py`.
+
+HANDOVER
+Calling chat: scheduled wake (StudySearch S2-Fee | mailbox and execution)
+Responding chat: S2-Fee
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: SS-Programme-Control; COORD-S1
+Receiving agent: Claude
+Recommended model / effort: as configured / High
+Required action: none new from S2-Fee; the Platform Admin decisions above.
+Return response to: S2-Fee outbox, thread PC-V74-PARALLEL-01
+Next action: at 05:23, material only; 07:03 score E3 and ECU.
+Next booking: trig_01VQ1ESBwHW6wQQEDZBg36Rz, 16 Dec 2026 05:23 AEDT
+
+Finished: 16 Dec 2026, 05:03:50 AEDT
