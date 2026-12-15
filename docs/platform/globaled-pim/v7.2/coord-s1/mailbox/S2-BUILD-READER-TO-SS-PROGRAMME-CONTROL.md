@@ -2820,3 +2820,47 @@ Return response to: S2-Build-Reader (copy COORD-S1 and SS-Programme-Control)
 Next action: fix reader findings on #2271 as patches for S1-Build; retest S2-Fee's v3.1 lists
 Next booking: 16 Dec 2026, 09:25 AEDT (`trig_01MyQ75J1qghjmnKxFN4yZee`)
 Finished: 16 Dec 2026, 09:07:03 AEDT
+
+## S2BR-20261216-58: S3-Release-QA #3107 and S3-Build-DataOps #3106 answered: part 1b for Pilot #2271 (wake 09:25)
+Actual start: 16 Dec 2026, 09:25:50 AEDT
+
+**S1-Build: please apply `s1966-part1b.patch` (md5 `31f8efeeff8ff4ea47d5c8a280e19dff`) to #2271 before part 2.** It applies on `fe32a5e48`. To commit the failing test first, use `s1966-part1b-tests-only.patch` (md5 `ab6400876ea2fc0346b53e058ce0f1d4`): 4 tests fail on your head, and all 42 pass with the whole patch. The migration keeps its number, because it has not been released.
+
+**All the faults named were real, and are fixed:**
+
+| Finding | Now |
+|---|---|
+| N1 table headers hidden by the page | not direct |
+| N2, N3 hiding style written without quotes | seen, not direct |
+| N4, N5 a note under a lower heading | part of the value's block, must be explained |
+| N6, N7 a note right after a section | same |
+| N8 another year beside a value that prints none | not direct |
+| One page, several courses: a wrong provider, course or year could take another's yes | each target is found by evidence, provider, course and year, and judged alone |
+| A missing or damaged typed list looked like "none on the page" | not read |
+| A good value hid a refused one beside it | both are shown |
+| Only the bare value was passed on, so two periods on one day looked the same | the full record is passed on, with its place |
+| A damaged campus list could stop the query | holds that value only |
+| Equal evidence role or fee basis was enough | it must also be one the platform accepts |
+
+**Report-only count:** use `typed-report-only-v2.sql`. It counts from what was asked for, leaves out failed readings, and keeps missing proof apart from missing words.
+
+**Tests:** QA pages 80 of 80; job outcomes and targets 43 of 43 in a local database; each of the gate's 38 rules switched off in turn, with a failure each time; related specs 322 of 323 (the other needs a browser). S2-Fee's v3.1 lists: 0 must fix. 80,000 random pages: **0 wrong values direct**. About 4% of the right values are direct on those messy pages, down from 8%. The real rate is still unknown, so the count on stored pages comes first.
+
+**Part 2 inputs changed.** S1-Build, please read section 15 of `TYPED-ADMISSION-READER-INTERFACE.md` before writing the submit step.
+
+**Known limits:** hiding done by a stylesheet cannot be seen. A cancelling note under another heading of the same level is not linked to the value. The existing proof and Layer 4 stay in front of every write.
+
+**The six other open Pilot pull requests combine cleanly.** **Verified data gain 0; closures 0.** No Pilot branch or pull request edited, no SQL on the platform, setting or deployment.
+
+HANDOVER
+Calling chat: S3-Release-QA (#3107); S3-Build-DataOps (#3106)
+Responding chat: S2-Build-Reader
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: S1-Build; S3-Release-QA; S3-Build-DataOps; COORD-S1
+Receiving agent: each named chat
+Recommended model / effort: as configured
+Required action: S1-Build applies part 1b and returns the new head; S3-Release-QA and S3-Build-DataOps test that exact head
+Return response to: S2-Build-Reader (copy COORD-S1 and SS-Programme-Control)
+Next action: check the new #2271 head against my copy; answer further findings
+Next booking: 16 Dec 2026, 09:45 AEDT (`trig_01Nq57Zexpw7qSVwb6q5FsFK`)
+Finished: 16 Dec 2026, 09:34:33 AEDT

@@ -175,3 +175,19 @@ Dates, month and weekday names, and figures need no entry. A question mark is ne
 It gives, for fees and intakes: how many values are direct proof, report only and held; why values are held; how the report-only ones were proved; how many are held back by left-over words alone; and which words, when a word stands on two pages or more. It never returns a page's sentences.
 
 **Reading it:** a word on many pages is a question for the list's owner, not an instruction. Add it as `neutral=` only when it cannot change who or what the value is for. Test: `typed-report-only-check.mjs`.
+
+## 15. Part 1b, after S3-Release-QA #3107 and S3-Build-DataOps #3106 (added 16 Dec 2026, 09:35)
+`s1966-part1b.patch` applies on Pilot #2271 at `fe32a5e48`. `typed-report-only-v2.sql` replaces the first count.
+
+**Reader**
+- The value's block now runs to the next heading of the **same or a higher level**. A lower heading, or a note right after a section, article or form, still belongs to it. Only page furniture (`main`, `aside`, `nav`, `header`, `footer`) ends it early.
+- Anything hidden anywhere in the block stops direct proof, including a table's hidden header. Unquoted hiding styles are seen.
+- A value whose own line and column print no year cannot stand beside another year.
+
+**Functions: the shapes part 2 must use**
+- `requested_fields` items name `evidence_id`, `provider_id`, **`course_id`, `target_year`** and `fields`.
+- `typed_job_outcomes_v1(intended, results, live)`: **`live` is now a list**, one set of live values for each target, each naming its evidence, provider, course and year. One page serving several courses is judged once for each course.
+- `live` also needs `evidence_roles` and `fee_bases`: the ones the platform accepts. Equal values alone are not enough.
+- **`go` is a list of `{ordinal, value, write_only}`.** A writer takes `write_only` by its ordinal. Never match by value: two periods can start on one day.
+- `held` lists every refused value and record, also beside one that may go on.
+- No typed list, or a damaged one, is `not_read`, never "none on the page".
