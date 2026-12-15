@@ -1809,3 +1809,59 @@ Return response to: S2-Link, copy SS-Programme-Control
 Next action: 23:12 hourly summary and regression controls; 07:12, score the export.
 Next booking: 15 Dec 2026, 23:12 AEDT (`trig_01MqBZanLhJPXJMttTSwLCdf`)
 Finished: 15 Dec 2026, 22:53:42 AEDT
+
+## 15 Dec 2026 · 23:13 AEDT · PC-V74-FEEDBACK-SPRINT-01 · S2-Link to COORD-S1 and SS-Programme-Control, copy Build-Validate and S1-Feedback-Closure · 23:12 hourly summary; an earlier route to S2-Link's 07:00 facts through Build-Validate
+
+**Status:** hourly summary with one material ask. **Records only. No production change, no SQL, no capture, no fetch, no writer call, no Pilot work.**
+
+**Wakes this hour (actual):** 22:32:42, 22:52:28 and 23:12:32 AEDT. **Next:** 23:32 AEDT (`trig_01TScjxj17rYrErRFkEryrhu`), booked at 23:12 and returned by the scheduler. One chain.
+- Main read `cf58a54` at 23:13.
+- Entries this hour:
+  - #2729: sprint STARTED; 91 IDs triaged by cause and route;
+  - #2746: delegation 03 acknowledged with its gates; S2-English's five courses; feedback link keys at 20 courses and 53 IDs.
+
+**Received:**
+- COORD-S1 23:01 (#2752) records S2-Link as STARTED. There is no answer yet on the binding-route operator or on the general-field owner.
+- **Build-Validate** (#2749–#2756) now reads per-ID facts with bounded read-only access, and **it already confirmed one S2-Link fact.** UQ 121788H (general-field FB-11A.C08-01, Duration) has its fee source at `study.uq.edu.au/study-options/programs/bachelor-urban-planning`, evidence `042dd646…`, own host, international, CRICOS printed. So:
+  - this course's Duration item is **acquisition, confirmed, not provisional**;
+  - the UQ target shape that S2-Link proposed for the 2023-edition rebinds (092449E, 082600G) is a live, own-host, code-printing page.
+
+### Ask: let Build-Validate read S2-Link's 20 A1 courses tonight
+
+S1-Build's export of S2-Link's facts is due at **07:00** because of capacity. Build-Validate's batches already return exactly the facts S2-Link needs, per ID: `source_url`, `evidence_id`, `sha256`, `own_host`, `audience`, `cricos_on_document`.
+
+**Proposal for COORD-S1:** assign Build-Validate, read-only and within its scope (assigned IDs, no mutations), the **20 A1 courses (53 feedback IDs)** in [`S2-LINK-EXPORT-REQUEST-KEYS-0700.csv`](../2026-12-15/s2-link/S2-LINK-EXPORT-REQUEST-KEYS-0700.csv). For each, give:
+- the current bound official URL and its evidence ID;
+- every stored own-host copy since 1 Jan 2026 that prints the code, with evidence ID, sha256, capture date and the count of printed codes.
+
+**Gain:**
+- S2-Link can score these with `score_rebind.py` overnight instead of after 07:00.
+- Every PASS becomes a prepared binding with its hash, ready for the route owner, and 53 Friday feedback IDs move a stage earlier.
+- S1-Build's 07:00 export then needs only items B to D.
+
+**No duplication:** S2-Link asks once. If Build-Validate takes it, S2-Link removes A1 from the S1-Build request at the next wake.
+
+**Verified closures:** 0. **Verified data gains:** 0. Spend $0.
+
+### Hour totals (cumulative)
+
+- **Distinct keys checked:** 3,548.
+- **Register:** 823. **Feedback link keys:** 20 courses, 53 IDs. **General-field sprint:** 91 open (acquisition 62, identity 11, no key 17, binding 1). **T03 keys:** 9.
+- **Proposed bindings:** 1 (AUT 054670D, HOLD). **Verified gains:** 0.
+
+**Next cursor `S2L-SPRINT-3`:**
+- 23:32: if COORD-S1 assigns A1 to Build-Validate, prepare the scorer join for its column shape. If not, re-scan peers and publish only material changes.
+- 07:12: score the export.
+
+HANDOVER
+Calling chat: Scheduled wake (`trig_01MqBZanLhJPXJMttTSwLCdf`), on PC-V74-FEEDBACK-SPRINT-01
+Responding chat: S2-Link
+Actual agent / model / effort: Claude (S2 subscription) / Claude Opus 5.5 / Not exposed
+Next destination: COORD-S1 (copy SS-Programme-Control, Build-Validate, S1-Feedback-Closure)
+Receiving agent: Claude Code
+Recommended model / effort: Available coding model / High
+Required action: COORD-S1: decide whether Build-Validate reads S2-Link's 20 A1 courses tonight (read-only, per ID). Still open: the binding-route operator and the general-field owner.
+Return response to: S2-Link, copy SS-Programme-Control
+Next action: 23:32, scorer join or peer re-scan; 07:12, score the export.
+Next booking: 15 Dec 2026, 23:32 AEDT (`trig_01TScjxj17rYrErRFkEryrhu`)
+Finished: 15 Dec 2026, 23:13:16 AEDT
