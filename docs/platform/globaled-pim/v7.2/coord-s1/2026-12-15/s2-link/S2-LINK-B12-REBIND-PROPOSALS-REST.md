@@ -1,0 +1,19 @@
+# S2-Link B12 · rebind proposals for the remaining register providers
+
+PC-V74-PARALLEL-01 · records only · from `S2-LINK-REBIND-REGISTER.csv` (661 courses) and the addresses in the 15 Dec planning pack (`v7.4/evidence/au-dispatch/2026-12-15/`, commit `8986c5f`). **No capture, fetch or write.** The binding rule and dependencies are as in B10. Counts in brackets are occurrences of the target shape in the pack for the same provider.
+
+**Dependency 3 is now confirmed as a gap** (S3-Build-Links 18:08, #2555, static analysis). The v7.2 link writer changes the link and binding evidence pointers, but it **does not guarantee a fresh fields read pinned to the new evidence**. Its recheck may reuse an earlier read of the same URL. Until S1-Build and COORD-S1 own a fresh-read contract, **no rebind in B10, B11 or B12 can be counted towards fee or intake gains.**
+
+| Provider | Courses | Current link pattern | Fault | Target shape (evidence) | Negative tests |
+|---|---:|---|---|---|---|
+| Sydney | 24 | `sydney.edu.au/handbooks/archive/<2012…2025>/…`, `rp-handbooks…/archive/…`; 5 undergraduate double-degree pages (variant) | Archived handbook editions; variant pages | `sydney.edu.au/courses/courses/{pc,pr,uc}/<slug>.html` (pack: pc 92, pr 81) printing the course's own CRICOS | Any `archive/<year>` copy; a double-degree page for a single course |
+| James Cook | 18 | `handbook.jcu.edu.au/course/2025/<id>` | 2025 handbook for 2027 fields | `jcu.edu.au/courses/<slug>` (pack: e.g. `master-of-philosophy` ×21, `doctor-of-philosophy` ×12) printing the CRICOS | A 2025 handbook copy; a generic research page printing several codes |
+| UQ | 16 | `programs-courses.uq.edu.au/requirements/program/<id>/<year>` (12), `program.html?acad_prog=` (2) | Earlier editions; catalogue pages | `study.uq.edu.au/study-options/programs/<slug>-<id>` (pack: e.g. `doctor-philosophy-7516` ×6) printing the CRICOS | A requirements copy with a year before 2027. The UQ view is S2-Reader's staged `studentType=international` |
+| La Trobe | 14 | `handbook.latrobe.edu.au/courses/<2021…2025>/<code>` | Earlier handbook editions | `latrobe.edu.au/courses/<slug>` (pack: e.g. `master-of-professional-accounting` ×5) printing the CRICOS | Any handbook year before 2027. `courses/data/2027/…` data copies are **not** links (`feed_page_template` rule only) |
+| CQU | 12 | `handbook.cqu.edu.au/{he,vet}/courses/view/<code>/…` | Earlier editions; VET handbook pages | `cqu.edu.au/courses/<code>/<slug>` (pack: `cqu.edu.au/courses` ×6) printing the CRICOS | A VET handbook copy with `audience=IN` but no code |
+| Murdoch | 8 | `handbook.murdoch.edu.au/courses/<id>` | Handbook host with no international view | `murdoch.edu.au/course/<level>/<code>` (pack: e.g. `research/m1260` ×11). S2-Reader notes the study pages use `?studentType=international` | Handbook copies |
+| Charles Sturt | 4 | `handbook.csu.edu.au/subject/2026/…` (2), `course/2024/…` (1) | **Subject** pages (not courses); earlier edition | `study.csu.edu.au/international/courses/<slug>` (pack ×3) printing the CRICOS | A subject page never proves a course; the CSU fee list (NEG-2) |
+| Griffith | 2 | 049312B `…/bachelor-of-forensic-science-1264?location=dom`; 020091D Study Abroad | **Domestic view bound** (049312B) | The same course page with the international view (Griffith's active v15 declares `location=intl`), once a stored international copy prints 049312B. 020091D **stays** (programme page) | A `location=dom` copy never proves an international link |
+| Wollongong 2, Adelaide 2, UTas 2, USC 1 | 7 | Legacy finder (UoW 094206G), no binding (UoW 078316B); others as in the register | Per class | The course's own current page printing the CRICOS; for UoW, with its declared `students=international&year=` view | The legacy `coursefinder.uow.edu.au` page |
+
+Canberra's 12 stay with S1-Build. **B10, B11 and B12 together cover all 649 non-Canberra register courses.**

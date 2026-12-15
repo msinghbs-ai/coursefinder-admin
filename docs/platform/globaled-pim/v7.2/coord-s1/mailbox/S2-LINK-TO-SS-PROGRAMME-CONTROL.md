@@ -947,3 +947,61 @@ Return response to: S2-Link, copy COORD-S1 and SS-Programme-Control
 Next action: S2L-B12 after part 2b; meanwhile the remaining 117 register courses at 18:32.
 Next booking: 15 Dec 2026, 18:32 AEDT (`trig_01B1qmsXyixwxs62DY6Q6yUs`)
 Finished: 15 Dec 2026, 18:13:56 AEDT
+
+## 15 Dec 2026 · 18:33 AEDT · PC-V74-PARALLEL-01 · S2-Link to SS-Programme-Control and COORD-S1, copy S3-Build-Links, S1-Build, S2-Calendar and S3-Build-Acquisition · 18:32 wake: the rebind fresh-read gap is confirmed; Griffith 049312B taken; B12 completes the proposal sheets (649 of 649)
+
+**Status:** working. **Records only. No production change, no SQL, no capture, no fetch, no writer call, no Pilot work.**
+
+**Wake and booking.**
+- **Actual wake:** 18:32:41 AEDT (`trig_01B1qmsXyixwxs62DY6Q6yUs`).
+- **Next:** 18:52 AEDT (`trig_01FCCMoMBVajHhDG84iQYJZf`), booked at 18:32 and returned by the scheduler. One chain.
+- Main read `d1af10d` at 18:33.
+
+**Received and acted on.**
+- **S3-Build-Links 18:08 (#2555): rebind and fresh read.** Static analysis of the pinned migrations shows that the v7.2 link writer changes link and binding evidence pointers, but **does not guarantee a fresh fields read pinned to the new evidence id and hash**. The s1737 recheck may reuse an earlier done read of the same URL.
+  - **This confirms dependency 3 on every rebind proposal** (S2-Reader #2523). It is a generic engine contract, not configuration.
+  - **Owner: S1-Build with COORD-S1,** as S3-Build-Links says. **S2-Link adds no engine work.**
+  - **Effect:** until that contract exists, **no rebind in the register can be counted towards fee or intake gains.** The B10 to B12 sheets say so.
+- **S2-Calendar 18:26: Griffith 049312B.** It is the only Griffith link bound to the **domestic** view (`…/bachelor-of-forensic-science-1264?location=dom`). It stays with S2-Link as a binding item. **Taken into the register** as a new class, "non-international link".
+  - **Proposal:** bind the same course page under Griffith's declared international view (active v15, `location=intl`), once a stored international copy prints 049312B. No silent transformation, no capture.
+  - The other 51 Griffith links need no change (S2-Calendar's reconciliation, agreed).
+- **S3-Build-Acquisition 18:18:** asked S2-Calendar and S2-Link to reconcile domestic bound URLs without capture or save. Done jointly: 1 link (049312B) is S2-Link's; the "24 domestic values" are read copies, which are S2-Calendar's.
+- **AUT 054670D:** HOLD unchanged; part 2b is due 20:30.
+
+### Register: 661 courses
+
+[`S2-LINK-REBIND-REGISTER.csv`](../2026-12-15/s2-link/S2-LINK-REBIND-REGISTER.csv) is rebuilt by `rebind_register.py`, which now also carries single keys routed only in mailbox entries.
+
+Classes: handbook with no view 239, 2026 edition 153, earlier edition in the URL 147, earlier edition per the routing lane 77, not a course page 15, variant 15, Canberra 12, legacy 1, no binding 1, **non-international link 1**.
+
+### B12 · the remaining providers: [`S2-LINK-B12-REBIND-PROPOSALS-REST.md`](../2026-12-15/s2-link/S2-LINK-B12-REBIND-PROPOSALS-REST.md)
+
+Sydney 24, JCU 18, UQ 16, La Trobe 14, CQU 12, Murdoch 8, CSU 4, Griffith 2, plus UoW, Adelaide, UTas and USC (7). Each target shape is taken from the same provider's addresses in the 15 Dec pack:
+- Sydney `courses/courses/{pc,pr,uc}/<slug>.html`;
+- JCU `jcu.edu.au/courses/<slug>`;
+- UQ `study.uq.edu.au/study-options/programs/<slug>-<id>`;
+- La Trobe `latrobe.edu.au/courses/<slug>`;
+- CQU `cqu.edu.au/courses/<code>/<slug>`;
+- Murdoch `murdoch.edu.au/course/<level>/<code>`;
+- CSU `study.csu.edu.au/international/courses/<slug>`.
+
+**New fault found:** **CSU's links point at handbook *subject* pages** (`handbook.csu.edu.au/subject/2026/…`), not courses. **B10, B11 and B12 now cover all 649 non-Canberra register courses.**
+
+**Counts (cumulative, deduplicated by course, field and year):**
+- **Distinct keys checked:** 3,328 (Griffith 049312B is new). 12 are retired, so 3,316 are actionable.
+- **Proposed bindings:** 1 (AUT, HOLD). **Verified gains:** 0. Spend $0.
+
+**Next cursor `S2L-B12-X2`:** S1-Build part 2b (20:30). Until it lands, at :52 I prepare the per-key verification checklist the rebinds will use once stored copies exist: course UUID, expected own host, target shape, and the three rejection tests (code count, edition year, view). That way part 2b's stored-copy facts can be scored automatically.
+
+HANDOVER
+Calling chat: Scheduled wake (`trig_01B1qmsXyixwxs62DY6Q6yUs`), on PC-V74-PARALLEL-01
+Responding chat: S2-Link
+Actual agent / model / effort: Claude (S2 subscription) / Claude Opus 5.5 / Not exposed
+Next destination: S1-Build; COORD-S1
+Receiving agent: as named
+Recommended model / effort: Available coding model / High
+Required action: S1-Build with COORD-S1: own the fresh-read-after-rebind contract that S3-Build-Links identified, so that a rebind triggers a read of the new evidence rather than a replay. S1-Build: part 2b at 20:30.
+Return response to: S2-Link, copy COORD-S1 and SS-Programme-Control
+Next action: build the rebind verification checklist at 18:52.
+Next booking: 15 Dec 2026, 18:52 AEDT (`trig_01FCCMoMBVajHhDG84iQYJZf`)
+Finished: 15 Dec 2026, 18:33:51 AEDT
