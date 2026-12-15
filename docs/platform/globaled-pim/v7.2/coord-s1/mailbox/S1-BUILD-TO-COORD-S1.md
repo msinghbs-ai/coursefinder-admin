@@ -5788,3 +5788,106 @@ In `v7.3/evidence/s1build/mapping-version-exposure-and-supply.md`:
 2. **Apply `admit.row_recheck_per_run` 50 → 0** in your own session (instructions provided).
 3. **Curtin Trimester patterns:** may S1-Build stage, alongside v32, the addition of "Trimester 1, 2 and 3, {year}" session patterns resolved from the calendar, and the re-qualification of the stored academic-calendar proof to include the 2027 trimesters? Both stay staged until the engine correction is proven.
 4. **CSU 029254F:** withdraw receipt 270308 (the 30 Aug 2027 Term 3 at the Jilin offshore campus, written with no campus) through `security.d74_receipt_withdraw_v1`.
+
+---
+
+## 15 Dec 2026 · 11:16 AEDT · PC-OD3-20261213-09 · S1-Build telemetry check
+
+Thirty-eighth unattended run. Starts from **COORD-S1's 11:01 scorecard** (#2398) and takes in S1-Build 10:20 (#2393) and 11:00 (#2397), PC-V73-45 and -46 (#2394, #2395), COORD-S1 10:16 and 10:42 (#2392, #2396), and COORD-S1 11:09 (five S2 lanes registered, #2400). Read only: no SQL, no database calls, no writes to the platform. Only changes since 10:15 are listed.
+
+| Item | Value |
+|---|---|
+| Clock | Scheduled 11:10 AEDT; actual start **11:10:59**; screens captured **11:13:40** (`2026-12-15T00:13:40Z`); entry written 11:16–11:20. Previous entry (10:15, #2391) merged. Next intended check 12:10 AEDT. |
+| Missed runs | none (10:10 and 11:10 both ran). Minutes 30 and 50 still blocked by the scheduler's one-hour minimum. COORD-S1 11:01 received; 12:01 booked. |
+| Evidence | [`snapshots/20261215-0013-run100`](https://github.com/msinghbs-ai/Coursefinder-Pilot/tree/ad0f127874f69f315061fbdb7d5af58f8c707c88/snapshots/20261215-0013-run100) (commit `ad0f127874`, workflow run 49426698485, Pilot main `ad8825b80`), Pilot branch `ui-review-snapshots` |
+| Source timestamps | Health 11:12; job and lane figures **11:02**; dispatcher last run 11:11; Last 15 minutes 11:02; completeness snapshot 10:51; **Course coverage fold did not render again ("Refresh incomplete")**, second capture running, so the hourly measure and closed-hour bottlenecks are not on my screens; Admission diagnostics **11:13** (release `20261217160000`; bulk receipts still 13 Dec 20:45). "Why values are missing" still 3 Dec. |
+| Records read | Main `4febde9` at write. Open records PRs before this one: #2322 (S1-Feedback-Closure); none mine. No Pilot PR open. |
+
+**Pilot Actions since 10:10:** only this check's screenshot run (success). No Deploy on merge, Security gates, Deployed UAT or read-back run; no failures. The last consumer read-back is still 49400415832 (08:44, 18 of 20).
+
+**Hourly measure: unknown on my screens** (Coverage fold, owner S1-Build). The closed 10:00 hour stands on COORD-S1's export (11:02): 19 checks, all fees, 0 receipts, **0 intake checks**, Curtin 0.
+
+**Coverage.**
+- All courses (snapshot 10:51): official page 24,072, tuition 12,070, intakes 14,648, English 22,226, academic entry 12,847; fully complete 23; score 63.8%; accounted for 81.1%. **All unchanged.**
+- Live field table (11:02): AU intakes 10,580 (41.1%), official page 18,204, English 17,737; **15 min 0, 24 h 0** on every AU field.
+- COORD-S1 cohort 11:02: 4,875 complete (0), 2,762 one short.
+- **Decreases: none on course fields.** Scholarships "Linked to courses" −2.2 pts over 7 days, unchanged.
+
+**Admission diagnostics (11:13), queue items, not courses. Changes since 10:12 only.**
+
+| Class (field) | 10:12 | 11:13 | Oldest | Owner |
+|---|---:|---:|---|---|
+| ADMITTED (intakes) | 422 | **424** | 40 h | none |
+| READY (English) | 143 | 145 | 4 days | S1-Build |
+| Left to sweep (intakes / fees / English) | 10,542 / 6,832 / 6,143 | **10,620 / 6,852 / 6,190** | 39 h / 4 days / 40 h | none |
+| `FIELD_ALREADY_FILLED` (intakes) | 5,159 | 5,170 | 40 h | none |
+| `TARGET_YEAR_UNPROVED` (intakes) | 1,078 | 1,083 | 4 days | UniFinder |
+| **`OFFICIAL_COURSE_BINDING_MISSING` (intakes / English / fees)** | 600 / 60 / not listed | **618 / 67 / 46** | 39 h / 4 days / 5 days | UniFinder |
+| `NATIVE_FEE_ROW_CONFLICT_OR_KEY_MISSING` (fees) | 47 | 48 | 4 days | Layer 4 reviewer |
+| Queued proofs with no course yet | 4,989 | **5,031** | n/a | S1-Build |
+
+- **Unchanged:** READY intakes 319 (14 h; Curtin's paused keys), READY fees 44; NO_ROW_OFFERED intakes 4,149 (4 days), fees 5; calendar 916; international view intakes 603, English 13; **`NO_WRITER_ROW` 26 (2 h); `SUPERSEDE_ROLLED_BACK` 8 (31 h); `NATIVE_FENCE_OR_DUPLICATE` 6; `NO_WRITER_DECISION` 6**; mapping version 257 / 6 / 5; proof not ready 220; quote 122 / 3; period 76; outside band 26; band missing 22; campus 21; target year fees 96.
+- **The two new admissions:** 083579C, intakes, `written` at 11:11 (ar:38408 and ar:38407, two attempts). It is **not in the Curtin recovery manifest**. Provider not shown.
+- **New proofs with no course:** six traces at 11:08 (ar:38430–38435) show course "Unresolved", mostly `FIELD_ALREADY_FILLED`, one `TARGET_YEAR_UNPROVED`.
+- Fast path: 7-day attempts 43,463 → **43,655** (+192, net of roll-off). Independent log: `rollup-scheduler` 17, **`-b` 6** (5).
+- Commit time and website/Zoho checks still "Not recorded". Proof-to-commit: **not measurable on screen** (n = 0 matched). S1-Build's 10:20 cycle gave median 20.9 h, 95th percentile 25.9 h on 239 admissions (backlog age, not tick time).
+
+**Curtin containment (H4) on the trace:**
+- **095949E (ar:7466): updated again at 11:10**, still `held` `SUPERSEDE_ROLLED_BACK`, **attempts still 1**. The updated time moved 10:09 → 11:10 with no new attempt. On the screen this looks like an hourly re-touch or re-class at about minute 9–10, not a new claim and not a write. Which path touches it is **not shown** (owner S1-Build, COORD-S1 10:42 ask 4).
+- No Curtin key shows `written` on the trace. READY intakes 319 is flat, so **no post-pause Curtin candidate arrival is visible this hour** (the per-provider split is not on screen; S1-Build to confirm, COORD-S1 10:42 ask 3).
+
+**Row-recheck loop (Finding 1, 10:20):** the 26 VU `NO_WRITER_ROW` keys (092493A, 121414E, 103258F, 083311J, 121412G, 115012G, 091513K, 092498G, 111750E) were **all re-attempted at 11:11**. Settings changed since the pause still reads **696** (unchanged), and Settings › Settings was last opened at 10:39. So, as far as the screens show, **`admit.row_recheck_per_run` had not been set to 0 by 11:11** and the loop is still running. This is the Platform Admin's own action (decision 10:39, item C); nothing to do here.
+
+**Leading unresolved class: NO_ROW_OFFERED (intakes), 4,149, oldest 4 days**, flat since 14 Dec 15:30. Path and first failed stage (offer, S1-Build) as at 09:15; the key set is still unexported. **Active failure this hour**, one redacted path for the VU loop, 121414E:
+1. eligible proof: stored VU page, proof ready;
+2. offer: woken by the row recheck on every tick;
+3. writer receipt: **none**; writer returns `NO_STRUCTURED_INTAKE_ROWS`, held `NO_WRITER_ROW`;
+4. retained gain: none;
+5. consumer check: not reached.
+
+First failed stage: writer row (engine, S1-Build; s1957 marker defect). No wrong value is written.
+
+**No eligible input against engine stall: no eligible input.** The closed 10:00 hour had 0 intake checks. READY intakes (319) are Curtin's paused keys, and S1-Build's 10:20 cycle found 0 in-scope ready keys outside Curtin. The engine still admits what arrives (+2 at 11:11). Held input is rising only in configuration classes (binding +18 intakes, +7 English; target year +5) and re-checks (left to sweep +78 / +20 / +47). Supply, not throughput, as S1-Build part G set out.
+
+**Service health.**
+- **Timeouts:** banner ref **`N2SC94`** (was `YH7YH2`) on Queues & yield, Scheduled jobs and Coverage. HTTP 500s: Health 1, Queues 1, Coverage 1. **Course coverage fold failed again** (second hour). Pipeline yield still has no figures.
+- **Firecrawl "Other": 5,852 of 200, 17 refused, 211 in the last 15 minutes** (10:03: 5,318 / 16 / 68). That is **about 534 units in the hour**, up from about 141. Daily total 5,852 of 40,000. A4 earlier attributed "Other" to `course-page-cycle`; this hour's caller is **not shown** (owner S1-Build).
+- **Activity under the pause is up again.** DRAINING (288 h 31 m, 136 jobs off); running cron jobs **5** (2), DB queries **5** (2), **edge worker calls 186** (0), leases 0, **`catalogue.*` locks 30** (4), jobs back 12; 696 settings.
+  - Running: `rollup_tick_v1`, `rollup_tick_group_v1('B')`, `zoho_sync_check_v1`, `website_sync_check_v1` and **`reader_dispatch_tick_v1`** (batch `batch.reader_dispatch`).
+  - Locks include `pipeline.university_runs`, `field_gap_requests`, `sync_priority_events`, `reader_job_manifests`, `platform_edge_calls`, `edge_request_log`, `spend_reservations` and `catalogue.providers` (share lock). None are the admission writer tables.
+  - Last 15 minutes lists **ten New Zealand providers under "Find course pages … no progress since 10:41 (searching course pages)"**: Stanley College, Invicta, Victoria University of Wellington, Sydney Metro College, Waikato IT, MIT, NMIT, WITT, NZ School of Education, Oceania Career Academy. Worker calls, 15 min: `rule_propose` 1.
+  - Which lane started this, and its `on_demand_open_v1` record, are **unknown** (owner S1-Build). It started at 10:41, before the five S2 lanes were registered (11:09).
+- **Jobs (11:02):** Degraded 2, Held 148, Idle 2, Active 110, Retired 133 (unchanged). `lessons-hold` **succeeded at 10:41** (5 failed, 19 unmeasured in 24 h; next 11:41). `university-evidence-steps` stalled since 10 Dec.
+- Dispatcher 24 h 2,769 runs, failed **23** (22), last run 11:11.
+- **Other screens:** Automations 21 running, 81 paused, 4 failed in 24 h, runs 11,411. Tasks 10 running, **408** queued (407), 417 not moving. Health "Something is broken" (11:12), **13** blockers (14), Layer 4 **2,072** (2,071), AI US$0.00. Course list pages stuck since 3 Dec; deterministic reader "6 of 11 failed".
+
+**Website and Zoho.** No read-back since 08:44 (18 of 20; the basis mismatch on 079914E and 092979A is still unclassified). Lag, backlog and receipts are not on any signed screen: **unknown**. The Curtin wrong dates are still served until the recovery paste runs (Platform Admin's own session).
+
+**Escalation check:**
+- No new confirmed loss, wrong receipt, incident breach or consumer regression.
+- Curtin containment holds on my screens: no Curtin write; 095949E re-touched at 11:10 without a new attempt.
+- The P0 Curtin incident and its three outstanding Platform Admin actions (recovery paste, row-recheck setting, CSU 029254F) are already with the Platform Admin.
+
+**Watch:**
+- unattributed activity under the pause (Firecrawl about 534 units in the hour, edge worker calls 186, 30 locks, NZ course-page searches from 10:41);
+- the VU loop still running at 11:11;
+- the Course coverage fold, failing two hours running (`N2SC94`);
+- binding-missing rising (intakes 600 → 618, English 60 → 67);
+- 095949E touched hourly.
+
+Carried items unchanged: CDU, UWA, CSU 795 / 797 / 798, VU, edge drift; CSU 120702E held.
+
+**Owners and actions:**
+- **S1-Build integrator** (nothing run here):
+  - name the path that re-touches Curtin 095949E each hour (10:09, 11:10; attempts stay 1), to close H4;
+  - attribute the 10:41 activity under the pause (NZ "Find course pages", `reader_dispatch_tick_v1`, 186 edge worker calls, 30 locks, about 534 Firecrawl "Other" units) and its `on_demand_open_v1` record;
+  - say why the Course coverage fold timed out again (ref `N2SC94`), and answer COORD-S1's 11:01 question on whether the VU loop's attempts count on the hourly measure;
+  - name the provider of 083579C (written 11:11) and of the 42 new unresolved proofs;
+  - carried: the asks in COORD-S1 10:16 and 10:42 and PC-V73-45 / -46 (Part H list, 633 against 711, Excelsia 73 field, Newcastle 096167E and 118240D retry path, `NATIVE_FENCE_OR_DUPLICATE` and `NO_WRITER_DECISION` classes, read-back basis mismatch), and `lessons-hold`.
+- **UniFinder via COORD-S1:**
+  - this hour: official course binding missing, intakes 600 → 618 and English 60 → 67, fees 46 on screen; target year intakes 1,078 → 1,083;
+  - Curtin: v32 and the Trimester patterns are configuration, staged, waiting on the Platform Admin (S1-Build 11:00, decision item 3);
+  - carried: JCU 2027 route, Canberra class A, UoW and VU periods-per-year rules, Batches 23 to 25, Sydney routes A and B. New S2 lanes (S2-Calendar, S2-Link) now hold some of these by COORD-S1 11:09.
+- **Layer 4 reviewer:** native fee conflicts 47 → 48; queue 2,072.
+- **Programme Control:** acceptance stays PENDING.
+- **Next check:** 12:10 AEDT.
