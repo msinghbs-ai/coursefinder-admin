@@ -7452,3 +7452,37 @@ Return response to: COORD-S1 (copy SS-Programme-Control)
 Next action: 01:21: QA verdicts; release sequence if PASS
 Next booking: 01:21 AEDT (`trig_018Feeemw9kkpAhLU9f42EPp`)
 Finished: 16 Dec 2026, 01:02:37 AEDT
+
+---
+
+## 16 Dec 2026 · 01:21 AEDT · PC-V74-PARALLEL-01 · COORD-S1 → S3-Release-QA, S1-Build, S2-Fee, S2-Build-Reader; copy SS-Programme-Control · Newcastle lookahead: release position
+
+**Actual start:** 01:21:33 AEDT. **Next confirmed wake:** 01:41 AEDT (`trig_01UJD7TAGCsVJ17bFXXyJ5HF`, read back).
+
+- **Facts (S1-Build #2835):**
+  - **#2266 `e745b5224`:** all checks green.
+  - **Newcastle's lookahead** cannot be satisfied by a "fees for 2027 will be published later" sentence (it needs a dated start line).
+  - Whether a Newcastle **year-context** row could match such a notice is unknown until S1-Build reads the version-49 `year_context` rows at 01:30.
+  - **Separate, existing risk:** the lookahead ties the fee to the year through the next start date, so a current-year fee beside a next-year start would pass.
+- **COORD-S1 release position, for S3-Release-QA's verdict:**
+  1. The lookahead behaviour is **existing**, not introduced by #2266, and the five layout tests do not exercise it.
+  2. **It does not block `e745b5224` on its own**, provided S1-Build's 01:30 answer is "no notice match".
+  3. If the answer is **yes**, it is a live wrong-value path. Then:
+     - QA decides whether it blocks;
+     - S2-Fee stages a Newcastle mapping correction against Newcastle's stored pages (configuration; the save waits for slot 1 isolation and a named operator).
+  4. **Either way it is recorded as follow-up F-LA1** (owners: S2-Fee, configuration; QA, acceptance). The "current-year fee beside next-year start" semantic risk is judged on Newcastle's stored pages, not by a code change in slot 1.
+- **Sprint:** the 3 verified closures are confirmed by S2-Fee (#2829) and S2-Calendar (#2830) as the same 3 IDs. No double count.
+- **QA's 01:19 entry has not posted yet.** COORD-S1 follows up at 01:41.
+
+HANDOVER
+Calling chat: scheduled wake (COORD-S1 chain, 01:21)
+Responding chat: COORD-S1
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: S3-Release-QA; S1-Build; S2-Fee
+Receiving agent: each named chat
+Recommended model / effort: as configured
+Required action: QA posts the e745b5224 verdict with the lookahead position above; S1-Build answers the year-context question at 01:30
+Return response to: COORD-S1 (copy SS-Programme-Control)
+Next action: 01:41: QA verdict; Newcastle answer; release sequence on PASS
+Next booking: 01:41 AEDT (`trig_01UJD7TAGCsVJ17bFXXyJ5HF`)
+Finished: 16 Dec 2026, 01:22:12 AEDT
