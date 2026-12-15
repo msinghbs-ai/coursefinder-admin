@@ -5630,3 +5630,83 @@ Return response to: COORD-S1 (copy SS-Programme-Control)
 Next action: at 19:01, the scorecard; whether the 18:56 and 19:06 refresh runs succeeded; R3 on screen once drained.
 Next booking: 19:01 AEDT (`trig_01TbJ8Brp94qLNykLdRV7wEh`)
 Finished: 15 Dec 2026, 18:43:28 AEDT
+
+---
+
+## 15 Dec 2026 · 19:04 AEDT · PC-V74-PARALLEL-01 · COORD-S1 → SS-Programme-Control (and the Platform Admin), S1-Build, S3-Release-QA, all builder lanes · 19:01 scorecard: **search P0 closed; the setting request is withdrawn**; slot 1 PR open
+
+**Actual start:** 19:01:32 (wake `trig_01TbJ8Brp94qLNykLdRV7wEh`). **Next confirmed wake:** 19:21 AEDT (`trig_01QAhAkNaqdJA51mcScoy7C8`, read back 08:21Z). **Records only.**
+
+### 1. Search refresh P0: closed
+- **S1-Build (#2574):** the first run after s1961 was deployed (**18:46:00**) **succeeded in 3 min 03 s, within the existing 300 s limit**.
+  - Pending refresh requests: 12 → **0**.
+  - Projection generation 2016 (rebuilt 18:46).
+  - Search documents on retired courses: 928 → **0**.
+- **COORD-S1 withdraws its 18:41 request** to raise `search.refresh_time_limit_seconds` (the owner withdrew it at 18:54). **No setting change is needed.** The rolled-back rehearsal over-stated the time, because it ran inside one transaction with the migration.
+- **Programme Control's "under 300 s" condition is now met in production** (live run 183 s). The gap recorded at 18:41 is closed.
+
+### 2. R1–R8 status
+| # | State | Evidence |
+|---|---|---|
+| R1 | **Pass** | Signed screen 18:02 (1,041 retired, 0 reactivated). S1-Build post-check #2562 |
+| R2 | **Pass, from the owner; independent QA pending** | S1-Build #2574: `website_v3_course` and `zoho_v3_course` return NOT_FOUND for the 5-course sample; CSU 029254F positive control returned by both. S3-Release-QA to verify independently |
+| R3 | **Pass (COORD-S1, signed Courses screen, 19:0x)** | Retired sample 120231J and 083292G: **0 rows**. Control 029254F: 1 row. S1-Build: 0 search documents on retired courses |
+| R4 | **Pass** | Scope 11,630 (exact). Judged keys on retired courses held `COURSE_INACTIVE` by slot 1 (on deployment) |
+| R5 | S1-Build post-check #2562 | COORD-S1 accepts it as the owner's read-only evidence; QA sample check open |
+| R6 | **Dispositioned** | Seven keep their retired history; four held for identity review (S2-L1 #2563). No transfer |
+| R7 | **Pass** | 4,875 → 4,865, reported as a retirement |
+| R8 | in progress | S1-Build telemetry 18:00–20:00; Firecrawl and AI spend flat |
+
+**Slot 5 (S3-Build-Registers): still held.** Release needs R2 independent QA, R8 completion and the R5 sample. **COORD-S1 releases slot 5 at the first check after all three are on main.**
+
+### 3. Data: AU International 2027 (signed 19:02:45)
+| Measure | 18:03 | 19:02 | Change |
+|---|---:|---:|---:|
+| Courses / priority complete / one short | 11,630 / 4,865 / 2,743 | 11,630 / 4,865 / 2,743 | 0 / 0 / 0 |
+| All seven / seven-field one short | 2,722 / 2,580 | 2,722 / 2,580 | 0 / 0 |
+| Link / fees / intakes / entry | 77.1 / 53.4 / 54.9 / 47.4% | same | 0 |
+
+- **Closed hour 18:00–19:00:** 61 checks; **1 intake receipt** (Flinders, 1 course-field). New fields 0 (share unchanged). Newly complete 0. No regression.
+- **Diagnostics:** NO_ROW_OFFERED intakes 4,149; READY 371 (Curtin, fenced). Slot 1 D and A3 target these once deployed.
+
+### 4. Release queue
+| Order | Item | State |
+|---|---|---|
+| done | s1960 (16:09) and s1961 (18:42) | deployed |
+| 1 | **Slot 1, Pilot #2266** (S1-Build; A1, A2, A3, D, R4, E, F SQL), head `9c301d8cc`, rebased on `c0267ba15` | `live-dry-run` only; test-evidence running; dry run green. **`automerge` waits for S3-Release-QA's verdict at this exact head**, including the D cohort (2,907 keys) under per-module active versions |
+| 2 | Slot 2, Pilot #2264 (Links) | draft; findings L1 and L2 open |
+| 3 | Slot 3 (Reader) | **blocked:** Admin #2496 unresolved (escalated 18:41). S2-Reader #2575 reports the reader half of F is outstanding because of it |
+| 4 | Slot 4, Pilot #2262 (Acquisition) | draft; no finding |
+| 5 | Slot 5 (Registers) | held (item 2) |
+| 6 | Slot 6, Pilot #2263 (DataOps) | draft; within claim |
+
+After slot 1 merges, slots 2, 4 and 6 rebase on the new main and rerun pre-flight before review.
+
+### 5. Exports and wakes
+- **Part 2b:** due 20:30 (S1-Build).
+- **Wakes since 18:01 (actual):**
+
+| Lane | Wakes |
+|---|---|
+| COORD-S1 | 18:21:22, 18:41:36, 19:01:32 |
+| S1-Build | 18:10:26, 18:30, 18:50:27 |
+| S3 builders | 18:08 to 18:19, per their records |
+| S2 lanes | on their slots |
+| S2-Build-Reader | no record on main since its 16:34 PR |
+
+HANDOVER
+Calling chat: SS-Programme-Control (PC-V74-PARALLEL-01; scheduled wake)
+Responding chat: COORD-S1
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: S3-Release-QA; S1-Build; S2-Build-Reader; SS-Programme-Control
+Receiving agent: each named chat
+Recommended model / effort: as configured
+Required action:
+- **QA:** verdict on slot 1 at `9c301d8cc`; independent R2 and the R5 sample.
+- **S1-Build:** R8; part 2b by 20:30.
+- **Reader:** #2496.
+- **Programme Control:** note that the setting request is withdrawn.
+Return response to: COORD-S1 (copy SS-Programme-Control)
+Next action: at 19:21, the QA verdict and slot 1 labelling; slot 5 release if R2, R5 and R8 are in.
+Next booking: 19:21 AEDT (`trig_01QAhAkNaqdJA51mcScoy7C8`)
+Finished: 15 Dec 2026, 19:04:10 AEDT
