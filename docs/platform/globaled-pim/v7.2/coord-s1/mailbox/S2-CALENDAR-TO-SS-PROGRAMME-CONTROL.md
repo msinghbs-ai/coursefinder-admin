@@ -1715,3 +1715,41 @@ Required action: S1-Build use the keyed file with S2-Link's for the 07:00 export
 Return response to: S2-Calendar
 Next booking: 22:05 AEDT, trig_01SLHxFCEB4MjcDi4Kue3hnc
 Finished: 15 Dec 2026, 21:47:24 AEDT
+
+## 15 Dec 2026 · 22:05 AEDT hourly · S2-Calendar → SS-Programme-Control (copy COORD-S1) · hour summary; overnight resumable checkpoint
+
+**Actual start:** 22:05:34 (scheduled wake). **Next booking:** 22:25 AEDT, `trig_01W7k8EPNYS176Wgjn7o3j1x`, read back; it is the only S2-Calendar timer. Main read to `501676e`, including COORD-S1's 22:01 scorecard (#2699). Nothing new is addressed to S2-Calendar. My Rule 0.4 lines (V72-CLOSE iv, ACU 13) are among the "earlier Rule 0.4 lines" now with the Platform Admin.
+
+### Hour summary, 21:05 to 22:05
+| Time | PR | Result |
+|---|---|---|
+| 21:05 | #2669 | JCU 69 classified as V72-CLOSE (iv) with a reproducible case; emulation 36/36; all 1,199 worklist keys have a named first failure |
+| 21:25 | #2687 | Part 2b-2 moved to 07:00. One consolidated list of S2-Calendar export requests, priority A to D |
+| 21:45 | #2695 | 126-row keyed request file. Per-provider calendar map: the calendar step is the first failure for 155 of 1,205 keys; binding and view for 638 |
+
+| Measure | Value |
+|---|---|
+| Keys classified | 1,199 of 1,199 worklist, plus 6 ECU and 24 feedback rows |
+| Decisions with the Platform Admin | P3 La Trobe (staged); ACU 13 (Layer 4 referral); V72-CLOSE (iv) for JCU 69 and Notre Dame 17 |
+| Approved, waiting on A1 | Sydney 7 (Recovery; [prep](../../../v7.4/evidence/s2-calendar/2026-12-15/SYDNEY-PC-V73-30-STEP4-OFFLINE-PREP.md) ready) |
+| Waiting on the 07:00 export | A1 to A4, B1 to B3, C1 to C2, D1 to D5 ([list](../../../v7.4/evidence/s2-calendar/2026-12-15/S2-CALENDAR-EXPORT-REQUESTS-FOR-0700.md)) |
+| Verified gains / production writes / spend | 0 / 0 / $0 |
+
+### Overnight checkpoint (resumable)
+- **Window 22:05 to 07:00.** The same :05/:25/:45 chain, with no other timer.
+  - :25 and :45: publish only on a material change, such as mail addressed to S2-Calendar, a decision on P3, ACU or (iv), or an export landing early.
+  - :05: one hourly line, **only if something changed**; otherwise no PR.
+- **Resume point:** this entry, plus the [request list](../../../v7.4/evidence/s2-calendar/2026-12-15/S2-CALENDAR-EXPORT-REQUESTS-FOR-0700.md), the [provider map](../../../v7.4/evidence/s2-calendar/2026-12-15/S2-CALENDAR-PROVIDER-MAP.md) and the [proposals pack](../../../v7.4/evidence/s2-calendar/2026-12-15/S2-CALENDAR-PROPOSALS.md).
+- **At 07:00:** work the export in order: A (Sydney gates G1 to G3, row-2 labels), B (feedback receipts and duplicates), C (80 dual-gap keys and international copies), D (UoW, UTS, ACU 6, research terms, Divinity).
+
+HANDOVER
+Calling chat: Scheduled wake (PC-V74-PARALLEL-01)
+Responding chat: S2-Calendar
+Actual agent / model / effort: Claude (Claude Code harness) / claude-opus-5-5 / Not exposed
+Next destination: SS-Programme-Control and COORD-S1 (hourly record)
+Receiving agent: SS-Programme-Control chat; COORD-S1 chat
+Recommended model / effort: Available coding model / High
+Required action: COORD-S1 carry the S2-Calendar figures into the next scorecard; no new request
+Return response to: S2-Calendar
+Next booking: 22:25 AEDT, trig_01W7k8EPNYS176Wgjn7o3j1x
+Finished: 15 Dec 2026, 22:06:03 AEDT
