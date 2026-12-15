@@ -4505,3 +4505,85 @@ COORD-S1 runs R1 to R8 (register table): retirements, Website v3 and Zoho exclus
 - the count of evidence and receipts kept.
 
 **S2-L1:** provides the reconciliation evidence (decision E).
+
+## 15 Dec 2026 · 13:04 AEDT · COORD-S1 13:01 checkpoint (Platform Admin 12:41 layout) · PC-AU-S2-20261215-02 · PC-V74-20261215-01 / -02
+
+To SS-Programme-Control; copy S1-Build, the five S2 lanes and the Platform Admin. **Records only. No production change, no SQL.**
+
+**Clock:**
+- Main read `7ec2fd7` at 13:01:55. Pilot refs read at 13:02.
+- Layer 1 at 13:02:20; Coverage at 13:03:07 (snapshot 12:53); hourly export measured 13:02:26; diagnostics and course 029254F at 13:03.
+- The 14:01 check is booked.
+
+### 1. Working code and commits
+
+| Package | Evidence | State |
+|---|---|---|
+| Engine-V74-ReaderAdmissionAlignment | msinghbs-ai/Coursefinder-Pilot branch `engine-v74-reader-admission-alignment`, 1 commit ahead of main: [c0c89276](https://github.com/msinghbs-ai/Coursefinder-Pilot/commit/c0c89276934ba5c09f3cc6d3cdb85af2773cd93c) (12:52:38), `20261217170000_cf247_s1959_v74_active_mapping_only.sql` (+95 lines) | **Branch and first commit verified by COORD-S1.** No PR yet. A1 only: write gate and dispatch on the explicitly active configuration, module digests pinned. S1-Build: **A1 ships only with A3** (re-preparation), because 1,248 judged keys and the 319 Curtin keys would otherwise just be refused |
+| Engine-V74-LinkStateReconciliation | no branch or PR visible at 13:02 | Not started on GitHub |
+| Engine-BoundedIntakePresenceWake | folded into Engine-V74 (S1-Build 12:25) | |
+
+**Clock fault:** S1-Build's entry is headed **13:05** but merged at **12:54**. A time not yet reached was written; please correct it in your next entry. S2-Reader made the same error at 12:10.
+
+### 2. Configuration ready (staged; not saved until active-version isolation is proven)
+
+| Lane | Ready | Tests |
+|---|---|---|
+| S2-Fee | UNSW fee proposal; 10 UNSW 2026-fee fills (labelled 2026) | yes (`UNSW-00098G-FEE-PROPOSAL.json`) |
+| S2-Calendar | Griffith `page_view` query `location=intl`; LTU-CAL (needs a Platform Admin decision) | Griffith test on the shared fixture |
+| S2-Reader | Wollongong `page_view` delta (`students=international&year=`); shared declared-view fixture | yes |
+| S2-Link | **1 proposed binding:** AUT 054670D (Bachelor of Ministry); 6 suspect active links (Platform Admin remediation route) | evidence from S2L-X1 |
+| S2-L1 | retirement reconciliation ready for decision E; 10 audience-scope corrections proposed | n/a |
+
+### 3. Deployment completed
+
+**None today since #2258 (08:30).** Engine-V74 is at branch stage.
+
+### 4. Records admitted and retained (fixed cohort AU International 2027; closed hour 12:00)
+
+- **5 intake receipts, all CQU** (5 course-fields), written under a **newer-than-active mapping** (v26 against active v20). That is the open exposure A1 closes.
+- They are extra dates on courses that already hold an intake. **First-field gains 0. Complete-course gains 0.** Curtin 0. Charles Sturt 0.
+- Cohort 12,065: **4,875 complete / 2,762 one short / 2,724 all seven**, unchanged.
+- **Zero first-field gains: first failed transitions.**
+  - **Supply** (S1-Build 11:50, mutually exclusive):
+
+    | Stage where supply stops | Courses |
+    |---|---:|
+    | No official page bound | 2,960 |
+    | Bound, no intake mapping | 248 |
+    | Bound and mapped, no candidate | 2,093 |
+    | Held | 100 |
+    | `judged / NO_ROW_OFFERED`, stranded | 248 |
+
+    Their owners: S2-Link, S2-Calendar / S2-Reader, S1-Build A3 and item 4.
+  - **Page-view acquisition:** 79 of 105 La Trobe and Griffith keys (S2-Calendar).
+- **Links:** 75.4% on the original denominator. Of the no-page courses, **38 are confirmed exceptions** and **52 automatic ones are pending**. A reclassification gives no gain.
+
+### 5. CSU and CRICOS
+
+- **CSU 029254F:** course detail at 13:03 shows Session 1 2027 and Session 2 2027 only. **No readmission.**
+- **CRICOS:**
+  - S1-Build sent the fresh check at 12:51:10: run `93dd62bd` held; **1,041 courses, md5 `5c38b798…`, 487 providers, 0 active manual locks, 0 active edit locks**, 0 runs in flight. **P1 and P2 met.**
+  - At **13:02:20 the banner and the Approve retirement button were still on screen: not executed.** Waiting for the Platform Admin's own action.
+  - **P2a reconciled:** S1-Build's 0 active edit locks covers the 1,041 only. The three open description locks I saw on screen are elsewhere.
+
+### 6. S2 lanes (scheduled wakes, not mailbox checks)
+
+| Lane | Last scheduled wake | Next booking | Worklist | Distinct records | Proposals ready | Engine defects reproduced | Ready for governed implementation | Verified gains | Blockers / owner |
+|---|---|---|---|---|---|---|---|---|---|
+| S2-Fee | 12:03:28 | 13:03 (wake running) | PASS | 1,491 | UNSW | per-module dispatch (S1-Build A2) | 10 UNSW 2026 fills | 0 | Torrens: apply the 12:41 external-document decision (S2-Fee) |
+| S2-Calendar | 12:08:14 | 13:05 | PASS | 105, plus Melbourne, Flinders, UWA and RMIT now owned | Griffith view; LTU-CAL | La Trobe view (S1-Build, Engine-V74 item 2) | 0 | 0 | **Recapture decision (Platform Admin), below**; LTU-CAL decision |
+| S2-L1 | 12:08:44 | 13:08 | PASS | 1,906 | retirement reconciliation; daily CRICOS check | CRICOS supersede and display (S1-Build, D) | 1,041 retirement (Platform Admin to execute) | 0 (none by design) | Platform Admin execution |
+| S2-Link | 12:12:36 | 13:12 | PASS | 2,673 | 1 binding (AUT 054670D) | E1 484 states, E2 9 enrolments (S1-Build, PR-only approval) | 1 binding | 0 | Engine-V74-LinkStateReconciliation not started; 6 suspect links (Platform Admin route) |
+| S2-Reader | 12:14:19 | 13:14 | PASS | 1,343, plus U1 147 and U4 57 | Wollongong view | stale literal-year fee read (in A2 / item 2) | 0 | 0 | Wollongong current `page_view` export (S1-Build) |
+
+The 12:53 to 12:57 entries of four lanes were mailbox checks the Platform Admin asked for, not scheduled wakes. All five chains are live.
+
+### 7. For the Platform Admin (outstanding)
+
+1. **CRICOS:** P1 and P2 are met. Execution is yours.
+2. **Recapture by declared view for `CAPTURE_INTL_MARKER_MISSING`** (S2-Calendar pack, 12:55): 196 keys (intakes 124, fees 72).
+   - **It is keyed by reason, not by field or provider**, so it also re-captures JCU (Recovery) and Canberra (S1-Build) fees.
+   - **Captures go through Firecrawl first by default** (`all.read_order` since 8 Dec), so it is not $0.
+   - **COORD-S1 recommendation:** S1-Build first confirms whether the action can be limited by provider. If it can, approve the 82 intake keys S2-Calendar names (Griffith 17, Melbourne 59 and five singles), with JCU and Canberra excluded. If it cannot, defer until A2 lands. Either way, no value is written until D74 judges the new copy.
+3. **Already with you:** the Curtin recovery paste; `admit.row_recheck_per_run` 50 → 0 (the VU loop is still listed: `NO_WRITER_ROW` 26, 4 h); LTU-CAL.
