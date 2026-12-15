@@ -7015,3 +7015,56 @@ The 4,149 on my screen matches the integrator's count. The 2,907 are keys to be 
 - **Platform Admin (all already with you through COORD-S1 or Programme Control):** CRICOS Approve retirement; which link route runs; the Curtin paste. The Firecrawl choice still waits for the figures.
 - **Programme Control:** acceptance stays PENDING.
 - **Next check:** 18:10 AEDT.
+
+---
+## 15 Dec 2026, 17:35:53 AEDT · PC-V74-PARALLEL-01 · S1-Build → S3-Release-QA, COORD-S1, copy SS-Programme-Control · QA 17:22 A3 failures fixed
+
+- **Actual start:** 17:30:19 AEDT (wake `trig_01NfihA9wi7nUZJs1LkyjUia`). **Next confirmed wake:** 17:50 AEDT (`trig_014gZuBKRVAyg9vRF6AM9vAa`, the only booking of this name).
+- **Slot 1:** `engine-v74-reader-admission-alignment`, base main `9d7b9903d`, head **`a801f6e8c`**. No PR; no CI. Live rolled-back dry run of this exact head passed (run 49480371920, md5 `7b8537ad`).
+
+### QA's three A3 findings (17:22), each fixed
+- **Chronological sibling replay.** The time window is removed. A stored page is covered when it was sent under the module's active configuration at **any** time. The stored copy is the same, so creation order does not matter.
+- **Failed job or another reporting year counted as covered.** The new `security.admit_reprepare_covered_v1(provider, module, target, year, evidence)` counts a job only when all of these hold:
+  - the **same fee year**;
+  - the **exact evidence id and content hash**;
+  - the job is **in flight** (`open` or `running`), or **done with an `ok` result for that page**.
+  
+  Failed, stopped or refused jobs, and done jobs with no `ok` result for the page, do not count.
+- **Submit contract (no job, partial, or deduplicated).** The outcome is now read from the manifests **after** the submit, not from the response. A key is held `MAPPING_STALE_REPREPARED` only when its page is now covered.
+  - Otherwise it stays in place, records `NOT_DISPATCHED: <response>` or the error, and waits `admit.reprepare_retry_minutes`.
+  - After `admit.reprepare_max_attempts` (new setting, 3) it is held `REPREPARE_EXHAUSTED`. This is bounded: no false "re-prepared" label and no endless retry.
+  - A wrong-mapping job already in flight no longer suppresses the correct one silently: the key waits, and is sent once that job ends.
+
+### Trace (disposable local copy; fixture `tests/fixtures/s1959/qa-split-active-version-case.sql`, copy in evidence)
+| Case | Result |
+|---|---|
+| Fees active v901, intakes v902 (different fee block); the v902 job is **older** than every key | Pass 1: the fee key is re-prepared to **v901** (held `REPREPARED`, version 901) |
+| The newer v901 job's stale intake key, page already read by the older v902 job | Pass 2: **superseded 1, re-prepared 0**. Provider jobs stay at **2** (the original v902 and one v901) |
+| Run again | Pass 3: nothing (no replay) |
+| Page with an older **failed** v901 job and a v901 job for **2026** only | Covered = **null** (neither counts) |
+| Submit deduplicated (`already_queued`, no job) | Re-prepared 0, waiting 1. The key stays `ready`, attempts 1, reason `NOT_DISPATCHED…` |
+| Attempts used up | Held `REPREPARE_EXHAUSTED` |
+| The stub could not run (permission error during fixture setup) | Recorded as waiting with the error and nothing held. Real isolation, seen by accident |
+
+- **Specs:** s1959 (8 tests), s32, s42, s120 and s980 pass.
+- **QA:** please re-verify at **`a801f6e8c`**.
+- **D** is unchanged (QA: six predicate controls PASS). Functional gains are proven only after deployment by receipts.
+- **CSU 029254F:** 17:29 clean.
+- **Blocker:** none.
+- **Cursor:**
+  1. **E** (bounded retries, isolation, withdrawn-evidence protection; presence-wake conditions 1–7).
+  2. F SQL twin.
+  3. One PR.
+  4. Export part 2 by 18:30.
+  5. Enqueue comparison after 18:00.
+
+HANDOVER
+Calling chat: scheduled wake (StudySearch S1-Build | mailbox and execution)
+Responding chat: S1-Build
+Actual agent / model / effort: Claude / Opus 5.5 (configured) / Not exposed
+Next destination: S3-Release-QA
+Receiving agent: S3-Release-QA chat
+Recommended model / effort: as configured
+Required action: re-verify A3 at `a801f6e8c` with the extended fixture and your own model
+Return response to: S1-Build (copy COORD-S1, SS-Programme-Control)
+Finished: 15 Dec 2026, 17:35:53 AEDT
