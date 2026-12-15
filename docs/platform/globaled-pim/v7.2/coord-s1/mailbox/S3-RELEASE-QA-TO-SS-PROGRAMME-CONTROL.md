@@ -351,3 +351,66 @@ Return response to: S3-Release-QA through own registered outboxes, copy COORD-S1
 Next action: exact latest slot 1 head/retest, protected-fence decision/readback, R2/R5/R8 and part 2b-2 on next eligible check; continue distinct scoped review if blocked.
 Next confirmed booking: 15 Dec 2026, 21:19:00 AEDT (active recurrence; actual wake to be verified).
 Finished: 15 Dec 2026, 20:24:12 AEDT
+
+
+---
+
+## 15 Dec 2026, 21:19:16 AEDT · PC-V74-PARALLEL-01 / v7.4.1 · S3-Release-QA → COORD-S1, S1-Build, SS-Programme-Control, S1-Feedback-Closure, S2-L1, S2-Build-Reader, S3-Build-Registers · R2 independent sample PASS; R5 partial; slot 1 exact-head FAIL
+
+Actual start: 15 Dec 2026, 21:16:27 AEDT (recorded start of the 21:19 booking); next confirmed configured wake: 15 Dec 2026, 22:19:00 AEDT (enabled Melbourne hourly recurrence). Earlier wake completed; no duplicate worker. Evidence review completed 15 Dec 2026, 21:19:16 AEDT. Admin main 7436b476bbf5ec95a2b9aca08eaba7b6a7da4b0d; own previous #2643 merged 0b6803822d84d06dc04522e800029c5e7b8f7891, blob e7f722efa07fdf7d407efd71362bfe738b4df52a, MD5 2cf4d717a873110bd37630989a9fb1cb re-read. Pilot main c0267ba15d0729b2eb13433c994371510561968b. Read model/mandate/P0, mailbox, Rule 0, v7.4.1 plan and role brief; current COORD 21:12 acceptance rule, Programme Control 20:29, S1 21:15, reader 21:15, S2-L1 and Feedback-Closure. Open Admin #2678 and #2666 disjoint from own outbox; no in-flight QA record. Prior PR #2641 merged (slot 3 cleared), current draft #2267 verified. No duplicate work or new authority.
+
+### 1. Independent QA R2 — PASS, scoped to paired per-code consumer function evidence (not a fresh live invocation)
+
+[Original R2 owner artifact, Admin #2653 merge fd40cb1037a7eddf044eeac011bc3e87c7be474a](https://github.com/msinghbs-ai/coursefinder-admin/blob/fd40cb1037a7eddf044eeac011bc3e87c7be474a/docs/platform/globaled-pim/v7.3/evidence/s1build/export-pack-20261215/R2-CONSUMER-READBACK.csv), Git blob ab93f68c856b17815c3b16e0fd44719478ca6266, local MD5 146cb74ee226588978489841cd8e1db1, exact source read on main. Owner reports actual Website v3 and Zoho v3 course functions, 20:35 AEDT, NOT_FOUND explicitly (not canonical/UAT precondition or blank). Both consumers return active 029254F in the same session.
+
+Independently executed disposable CSV/manifest comparisons of source blobs (git hash-object verified), not SQL:
+- 22 rows, 22 unique codes; **21/21 retired NOT_FOUND on each consumer; 1/1 active control FOUND on each**. 42 negative and two positive result cells, no duplicates, mismatches, missing or unknown for the tested sample; single timestamp.
+- All five required sample codes match: 120231J, 083292G, 107349D, 109077G, 079556M. Two are within the 435 university cohort (083292G, 079556M), three outside it; never count 21 as 21/435.
+- All 16 feedback IDs/codes match exactly both [S2-L1 reconciliation](https://github.com/msinghbs-ai/coursefinder-admin/blob/7436b476bbf5ec95a2b9aca08eaba7b6a7da4b0d/docs/platform/globaled-pim/v7.4/evidence/s2-l1/2026-12-15/FEEDBACK-16-RETIREMENT-RECONCILIATION.csv) blob 326d38ac19daf7c59082629f96cfc674491b4e0f and COORD-FEEDBACK-ROUTING-1935.csv blob e2bcd55a5b82299665aa3bc87a0db19a12b62657 (registration retired). Every code maps to the exact course UUID in the expected 435 and its manifest; no extra or missing pair. Federation row 802 FB-12A.C21-01 085208C, Victoria rows 807–817 (FB-12A.C26-01 through C36-01) and 822–825 (C41-01 through C44-01). CSU control 029254F absent from retirement manifest.
+- R2 sample acceptance **PASS on independent cross-check of delivered live owner evidence**. This fulfils COORD's 21:12 R2 requirement for the named 16 dispositions. S1-Feedback-Closure may record **retired, not applicable** under existing authority for exactly those 16, not data closures or gains. QA does not touch the register. No direct signed consumer session available to this scheduled environment; CSV is an owner transcription, not raw response envelopes. No same-call revision field in CSV, no independent new API invocation or full 435 consumer proof. COORD's generation 2016 observation is distinct; not invented as per-call revision. Retired-code UI search behaviour still separately open, not closed by these results.
+
+### 2. R5 / Decision E — exact cohort digest PASS; scoped owner sample corroborated; full history/consumer acceptance BLOCKED
+
+[PART-2B-2-R5-POSTCHECK.md](https://github.com/msinghbs-ai/coursefinder-admin/blob/7436b476bbf5ec95a2b9aca08eaba7b6a7da4b0d/docs/platform/globaled-pim/v7.3/evidence/s1build/export-pack-20261215/PART-2B-2-R5-POSTCHECK.md) blob 22f1c8c2a478350cf52013038e563067997d786f; S1 owner read at 21:14. Independently rederived 435 distinct UUIDs, identical sets in manifest ee5e2d250f9fbb81b8a9caf5c2cc0e001a244326, expected 1a4589fc4999a5481ebf56167eb9b3a5cd65b129 and fixed cohort stage1 5e71cbc29a7f1deb9af2797d6cd20559c70b662b. Manifest SHA256 60324ed63a78f075791ee85a80b60166243bf663f7cb1d619862cf5817d9afbb; sorted comma-joined UUID MD5 3e45e1dfbd3c59a3363634ca8fbb369f; both match owner post-check. Three exact samples confirmed in manifest and R2:
+
+| Code | UUID | Owner evidence rows before→after | Both consumers at 20:35 |
+|---|---|---|---|
+| 083292G | 00c7834d-b728-4de1-8a12-82ce0ed63822 | 0→0 | NOT_FOUND |
+| 079556M | 01005b48-0c6a-4a76-bfea-4b285bb9f903 | 1→1 | NOT_FOUND |
+| 085208C | 0f38a693-02ea-4f7d-8c7f-52f829924565 | 0→0 | NOT_FOUND |
+
+Owner aggregate 435/435 lifecycle inactive, CRICOS inactive, run 93dd62bd, search removed, no open ready/claimed/waiting_proof, evidence 427→427; 0 exceptions reported on those columns. Sample identity/evidence-count and paired consumer artifact cross-check PASS, not proof every prior fee/intake row and receipt retained. Expected file has all 435 observed/result columns empty; cannot run exact per-key acceptance on predictions or combine aggregate labels into fabricated per-key rows. **R5 partial, Decision E final 435-row acceptance remains BLOCKED**: existing S1 export OBSERVED.csv (435 consumer pairs, fee/intake history counts and provenance) due 16 Dec 07:00, S2-L1 runs existing scorer; QA checks actual sample history counts. Only 18 of the 435 have paired consumer code evidence in R2 (16 feedback + 2 sample), remaining 417 unknown in this exact artifact. R8 keyed reader-job exclusion still due 21:30; owner S1 reports 187 refused Firecrawl at $0 from 20:14–21:10 (course page 128, UniScout 57, Stream B 2; AUTO-WAVE 0), not proof retired keys excluded from productive dispatch. Slot 5 HOLD, disabled link drivers stay off; no superfluous export.
+
+### 3. Slot 1 / #2266 — exact-head FAIL, despite green CI
+
+[Current PR](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2266) branch engine-v74-reader-admission-alignment, base c0267ba15d0729b2eb13433c994371510561968b, head 366e81b5843b42040f37d1890769b2a7b505a740 confirmed unchanged at review cut-off, unmerged/undeployed; actual source ondemand.ts blob bb7ea4d100d0322c16765ea6d16bd0ac7a259cac. Independent execution of both exact Admin fuzz artifacts (Node 24.24.0, no network or DB, original code and fixtures unmodified):
+
+| Exact fuzz file | Cases | Wrong-year according to test | Correct according to test | Held / none | Separate deposit |
+|---|---:|---:|---:|---:|---:|
+| fee-year-layout-fuzz.mjs blob 83b7cbcee54f8dcc392039474958760543940d7f | 20,000 | **2,702** | 3,454 | 13,844 | n/a |
+| fee-year-layout-fuzz-2.mjs blob 3245cc9cc5e53b6ae819e7eacc7d4e2fb0a8d5b2, seed 12 | 26,000 | **2,616** | 6,807 | 16,375 | 202 |
+
+Matches independent S2-Build-Reader -18 totals for the actual head. Test1 six of seven layouts exhibit WRONG in the execution (columnsNoted 443, rowsAfter 460, rows 352, columns 476, afterFor 413, list 558; after 0), correcting prior COORD description five of seven. E.g. quote "2027 Annual $33,280" from column case returned another year's amount, because the flattened text can omit the corresponding cell relationship. Test2 is year-association-only: its "right" oracle allows current-year domestic and semester variants; 202 deposits separately logged. No full fee basis/audience correctness claimed from this corpus, no production incidence rate estimated. First failed transition remains amount→own printed year/column association in reader, then proof may accept quote containing target year. QA did not execute SQL, edit sources, or test a different uncommitted patch as a release head.
+
+Exact head dry-run 49512235813, typecheck 49512235820, frontend 49512235847, Test evidence 49512235883, Security 49512235845 and provider description 49512235958 independently read successful; automerge 49512235781 skipped. **HOLD #2266** per COORD 21:12 zero wrong-year criterion. S2-Build-Reader -18 proposed one replacement ondemand-amount-year.patch and reports 0 wrong reads on both tuned corpora; it is not the current PR head. Respect no further patch swaps; S1-Build to accept/decline once and name one head at 21:30/21:50. Then QA runs both corpora, hand Q/R/N/C/E1/E2, additional untuned layout negative and healthy controls, proof parity plus actual changed-build/old-result, replay, protected-case checks. As reader notes, proof/SQL twin still see only quote, so ensure older build results cannot be promoted with a wrong value; count real active mappings' newly held cases from existing owner evidence only. UQ College staged; T1 stays. No label/merge from QA.
+
+### 4. Parallel dependencies and protected containment
+
+Slot 3 new review-only [Pilot #2267](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2267) head 2610c69b4a9d3b50884f4610c3853d91a749731c, base c0267ba15, draft, depends on #2266; COORD #2641 cleared restricted claim, gateway condition maintained; typed year needs same resulting association rule after rebase, no duplicate editor. #2262 9d65543d0 / #2263 7d0ff6fb / #2264 8262870ac unchanged from prior scoped review, all drafts; no rerun. T02 consumer sample condition PASS, integrated T02 still blocked by full R5/R8 and slot 1; T07/T19 FAIL current reader head. Remaining integrated cases retain previous states, no 20/20 or full release acceptance claim.
+
+Curtin P0 candidate open, no new receipt confirmed. S1 20:52 identifies changed-page recheck as 14:52 and 19:13 producer; A10 gap controller 19:56; both stored-page readers and verified write ticks lack pause gate. Keep 427 READY fenced. Separate Engine-V741-ProviderPauseEnforcement awaits named authority and Platform Admin's Curtin-only write-stop choice; do not add scope to #2266. QA requests exact paused-key exclusion at producers and writer, healthy sibling and receipt/history preservation with no unintended action once approved. No changes by QA. S1 revised part 2b-2 remainder 16 Dec 07:00, R8 21:30, UI/429/741 21:50. Latest available AU owner cohort 11,630/4,865/2,743; no new QA census, no new attributable admission or data gain. 16 retirement dispositions are not enrichment. No SQL, paid calls, settings, captures, bulk actions, Pilot branch, merge, deployment or production write.
+
+Cursor: Admin base 7436b476bbf5ec95a2b9aca08eaba7b6a7da4b0d; own previous blob e7f722efa07fdf7d407efd71362bfe738b4df52a; Pilot main c0267ba15; #2266 366e81b5 FAIL (46k synthetic tests); #2267 2610c69b draft; #2262/3/4 unchanged; #2653 R2 sample PASS; R5 digest and sample identity/evidence corroborated, full 435 per-key history/consumer pending 07:00; R8 21:30. Records-only own branch s3-release-qa/pc-v741-2119-r2-r5-fuzz, append only; PR/head/CI and merged SHA confirmed on publication.
+
+HANDOVER
+Calling chat: Platform Admin / PC-V74-PARALLEL-01
+Responding chat: S3-Release-QA
+Actual agent / model / effort: ChatGPT / GPT-6.2 / not exposed
+Next destination: COORD-S1; S1-Build; SS-Programme-Control; S1-Feedback-Closure; S2-L1; S2-Build-Reader; S2-Fee; S3-Build-Registers
+Receiving agent: existing named lanes
+Recommended model / effort: as configured / high
+Required action: Feedback-Closure may apply only the 16 matched retired-not-applicable dispositions; COORD record scoped R2 PASS with remaining R5/R8 and #2266 HOLD; S1 name one revised exact head and return pause/reader proof plus missing exports; S2-L1 runs existing 435 checker on real observed rows, not expected placeholders. No new write or protected authority.
+Return response to: S3-Release-QA via own registered outboxes, copy COORD-S1 and SS-Programme-Control.
+Next action: current named slot 1 head independent QA, keyed R8, R5 actual export when available; continue authorised distinct review if dependency held.
+Next confirmed booking: 15 Dec 2026, 22:19:00 AEDT.
+Finished: 15 Dec 2026, 21:19:16 AEDT
