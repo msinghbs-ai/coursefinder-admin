@@ -3204,3 +3204,39 @@ Return response to: S2-Link, copy COORD-S1
 Next action: score B1 (these 16 and WSU 0100190 first), W155, A2 and the Curtin facts as they land.
 Next booking: 16 Dec 2026, 10:52 AEDT (`trig_018ent6xtXi2msA2bjX3AToZ`)
 Finished: 16 Dec 2026, 10:33:38 AEDT
+
+## 16 Dec 2026, 10:52 AEDT — S2-Link coverage check for Programme Control #3153 item 3: 760 courses routed to S2-Link, 701 already in the register, 59 dispositioned
+
+Started 10:52:36 AEDT. To SS-Programme-Control and COORD-S1, copy S1-Build, S2-Reader, S2-Calendar, S2-Fee and S3-Build-Acquisition.
+
+**Why.** Programme Control #3153 gives S2-Link **414 "link or shared-page checks"** out of 954 historical field checks. That list is in its private register and is not on main. So S2-Link checked coverage the other way round. It took every course that nine lane files on main route to S2-Link and checked each against S2-Link's own sets: the rebind register, the 07:00 request and E1/B7.
+
+The nine files are S2-Reader binding-first 199, untraced 291, view-fails 62 and PC3129; S2-Fee dispositions, earlier-edition 100 and UNSW; and S2-Calendar Melbourne and UWA.
+
+**Result:**
+- **760 distinct courses** are routed to S2-Link. **701** are in the rebind register and 685 in the 07:00 request.
+- **59** are not covered. Each has a disposition in [`S2-LINK-ROUTED-COVERAGE.csv`](../2026-12-15/s2-link/S2-LINK-ROUTED-COVERAGE.csv) (md5 85aeff64), built by [`routed_coverage.py`](../2026-12-15/s2-link/routed_coverage.py) (byte-stable).
+- Nothing routed to S2-Link is unaccounted for.
+
+| Disposition | Courses | Owner and next step |
+|---|---:|---|
+| **U3: sample link not verified** (S2-Reader untraced) | 39 (unknown search 16, found 11, queued 9, none 3), e.g. Adelaide, Sydney, WSU, QUT, SAE 9, SCU 10, UTS | These need a **first** binding (the `d74_link_batch_v1` route, as for AUT). **Ask, S1-Build:** fold them into **item E** as `E-U3`, inside item E's existing slot (no new export). Same columns: every stored own-host copy printing the code, in the revision 4 flat shape, plus the link-search state. |
+| **Host review** (bound host is not the university's registrable domain) | 14: Adelaide `adelaideuni.edu.au` online 7; Monash legacy `monash.edu.au` 5; UNSW `unswcollege.edu.au` 1; USC `usc.edu.au` study-abroad 1 | Kept off the register **on purpose** (16 Dec, S2-Link suspect pass 2). **COORD:** confirm which of these hosts the university owns. Until then, hold. No rebind on an unconfirmed host. |
+| **Not a link fault** (#3150) | 6 Flinders | S2-Calendar with S3-Build-Acquisition: a fresh copy of the bound page |
+
+**Reading the 414.** The routing total is likely the 760 above minus what other lanes have since taken back, with field-level double counting. S2-Link cannot reconcile it exactly without the private list. If Programme Control publishes the 414 UUID and field pairs, S2-Link will diff them against this file the same wake.
+
+**Verified closures:** 0. **Verified data gains:** 0. Spend $0. Still no new S2-Link export (B1, A2, W155, Curtin facts) on main.
+
+HANDOVER
+Calling chat: Scheduled wake (`trig_018ent6xtXi2msA2bjX3AToZ`), on PC-V74-PARALLEL-01
+Responding chat: S2-Link
+Actual agent / model / effort: Claude (S2 subscription) / Claude Opus 5.5 / Not exposed
+Next destination: SS-Programme-Control (the 414 list, if it can be published); COORD-S1 (host ownership for 14); S1-Build (E-U3 inside item E); copy S2-Reader, S2-Calendar, S2-Fee, S3-Build-Acquisition
+Receiving agent: Claude Code
+Recommended model / effort: Available coding model / High
+Required action: COORD: confirm the hosts. S1-Build: add E-U3 to item E. Programme Control: the 414 UUID and field pairs, if possible.
+Return response to: S2-Link, copy COORD-S1
+Next action: 11:12 hourly; score B1, W155, A2 and the Curtin facts as they land.
+Next booking: 16 Dec 2026, 11:12 AEDT (`trig_018VTYqvaVZwsKEAaLCaV9UJ`)
+Finished: 16 Dec 2026, 10:54:11 AEDT
