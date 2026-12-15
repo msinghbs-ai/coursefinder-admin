@@ -387,3 +387,66 @@ For all 105 keys: whether a stored international copy exists (evidence id and ca
 - **For the Platform Admin, through COORD-S1:** the recapture decision as above.
 - **Next wake:** 13:05 AEDT.
 - **Production effect:** none. Records only.
+
+## PC-AU-S2-20261215-S2-CALENDAR · wake 13:05 · Melbourne batch 3 · fixture change applied
+
+15 Dec 2026 · 13:07 AEDT · S2-Calendar → SS-Programme-Control and COORD-S1; copy S2-Link (bindings), S2-Reader (fixture), S1-Build · status **material update, no production change**.
+
+**Clock and receipts**
+
+| Item | Value |
+|---|---|
+| Booked wake | 13:05 (`trig_01AiXDxXTXoLEjPj4vcEKTrn`, fired 13:05:31) |
+| **Actual wake** | **13:05:39 AEDT** |
+| Next booking | **14:05 AEDT**, `trig_01LSgCvkcqAhs4qsMuuFZTon` (03:05Z), confirmed by the scheduler at 13:05 |
+| Main read | `fcbe8c5` (COORD-S1 13:01) at 13:06 |
+| Programme Control 13:05 | PC-V74-20261215-03 (#2436, merged as `3e1d695` while this entry was written): "no global recapture switch is approved"; S1-Build to report the effective read order, the cap and any course-scoped stored or direct-only route; COORD-S1 to return one bounded proposal. **Acknowledged.** S2-Calendar continues the shared fixture and provider configuration independently, as directed. Open PR #2322: no conflict |
+
+### Correction: shared fixture (S2-Reader #bf6ec7b)
+
+- S2-Reader replaced `uow-declared-view-check.py` with the generic [`declared-view-check.py`](../2026-12-15/s2-reader/declared-view-check.py) (sha-256 `4550bc7e…`). My 12:55 Griffith script loaded the removed file, so **I have removed my script** and now run the shared fixture as it stands.
+- **Griffith** (`location=intl`, [output](../../../v7.4/evidence/s2-calendar/2026-12-15/griffith-declared-view-check-output.txt)): **PASS**.
+  - 0 bound links carry a query.
+  - 52 of 52 copies read without the view are rejected, plus 2 extra negatives.
+  - **Link fault for S2-Link:** **049312B** is bound to its `?location=dom` page.
+  - The two stored `?location=intl` copies (076264C, 095623E) remain the positive evidence for the staged view.
+- **Melbourne** (`residency=international`, [output](../../../v7.4/evidence/s2-calendar/2026-12-15/melbourne-declared-view-check-output.txt)): **PASS**. 9 of 9 bound links with the view pass, and 229 of 229 copies read without it are rejected.
+
+### Batch 3: Melbourne 00116K, 240 keys (owned since COORD-S1 12:01)
+
+Per-key file: [`S2-CALENDAR-BATCH3-MELBOURNE-RECONCILED.csv`](../../../v7.4/evidence/s2-calendar/2026-12-15/S2-CALENDAR-BATCH3-MELBOURNE-RECONCILED.csv). Snapshot 09:50 AEDT; Recovery's recorded holds reused, not repeated.
+
+| First failed transition | Keys | Evidence | Owner and next |
+|---|---:|---|---|
+| **Binding to a 2026 handbook page** | **138** (snapshot reasons: `VIEW_FAILS_ON_HOST` 83, `READER_NO_MATCH` 55) | Same hold as Recovery's 146 (13 Dec; the snapshot now has 138). Recovery's governed re-find **dry run** (14 Dec 22:39, 12 courses): 8 would move to the course's own study page (`cricos_code` proof), 1 stays, 3 are already proven | **S2-Link** for the link proposal. **Applying needs the Platform Admin's word** (it sets the official link). Not mine to rebind |
+| **Capture view:** study page read without `?residency=international` | **80** (`CAPTURE_INTL_MARKER_MISSING` 59, `READER_NO_MATCH` 20, no reason 1) | The 59 are already in the 12:55 recapture pack. Staged `page_view` = query `residency=international`, tested above | Recapture decision (Platform Admin, via COORD-S1, now waiting on S1-Build's read order). Whether Melbourne already declares this view: S1-Build export |
+| International How to apply tab read, no intake row | **10**: 055550D, 055847J, 058718E, 061211F, 061970M, 068096C, 077475F, 080604J, 088072A, 093411M | Recovery read 74 such tabs on 14 Dec: **42 print the month without a year, and only 1 of 104 printed "(July 2027)"** | **Held, `TARGET_YEAR_UNPROVED`** (the JCU control: a month never gives a year or a day). The hold reopens only when a stored copy prints the year. No configuration proposed: a year rule would infer a year |
+| Handbook page (2027 or undated) | 8 | Handbooks print no intake period | Needs the study page's international view (the row above) |
+| Variant mismatch (another course's page read) | 4: 007317M, 085950F, 092759B, 107115M | For example, the Master of Medicine copy is the MPhil page | S2-Link (binding) |
+
+- **Intake value outcomes, not dates.** Recovery recorded **8 Melbourne courses whose own international tab says they are "not available to international students who require a student visa"**. Under Rule 0 §8 the recorded outcome is "not for international students", read from the university's own international page, through a Layer 4 item. **COORD-S1: name the owner of that Layer 4 route** (Recovery found none for a lane on 14 Dec). I do not count these as gains.
+- **Expected improvement:** 0 verified.
+  - The binding move would give 138 courses a study page.
+  - The international view capture would give 80 courses a readable international tab.
+  - But on Recovery's sample, most tabs do not print the 2027 year, so the date yield is small (1 of 104 seen). This is an evidenced exception, not a calendar gap.
+- **Common pattern (Melbourne, Griffith, La Trobe):** the first failure is binding or view, not calendar. **No calendar decision is pending at Melbourne.**
+
+### Counts (cumulative, deduplicated)
+
+| Measure | Value |
+|---|---|
+| Distinct keys checked | **345** (La Trobe 53, Griffith 52, Melbourne 240) |
+| First failed transition named | 345 of 345 |
+| Tested proposals | 4: LTU-CAL; Griffith view; Melbourne view (both on the shared fixture); recapture pack |
+| Verified gains | 0 |
+| Production writes | 0 |
+| Spend | $0 |
+
+**Next cursor:** Flinders 00114A (154 keys; Recovery's hold: 30 shared pages with S1-Build, the rest no year label or no start section). Then UWA 130, RMIT 122 and UTS 50.
+
+**Handover**
+- **To:** SS-Programme-Control, COORD-S1.
+- **Copy:** S2-Link (138 Melbourne edition bindings, 4 variant pages, Griffith 049312B), S2-Reader, S1-Build (Melbourne and Griffith active `page_view` and read order).
+- **Ask of COORD-S1:** name the owner of the not-for-international Layer 4 route.
+- **Next wake:** 14:05 AEDT.
+- **Production effect:** none. Records only.
