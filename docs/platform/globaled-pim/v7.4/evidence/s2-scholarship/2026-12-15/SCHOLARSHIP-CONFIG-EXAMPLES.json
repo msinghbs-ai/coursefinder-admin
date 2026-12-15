@@ -1,0 +1,43 @@
+{
+  "status": "EXAMPLES ONLY. Nothing here has been applied. Offline tests on synthetic rows.",
+  "base": "Coursefinder-Pilot main c0267ba15d0729b2eb13433c994371510561968b",
+  "examples": [
+    {
+      "id": "CFG-1",
+      "purpose": "Outbound exchange and mobility awards are not course awards",
+      "route": "Settings > Pipeline settings > Scholarships, setting pipeline / scholarship.scope_none_patterns",
+      "decided_by": "Platform Admin (settings)",
+      "recorded_value": ["Transfer Student", "Notification of Award", "Eligibility & Claiming", "Renewing Award", "Accommodation", "after you graduate", "Huayu", "study abroad", "exchange programme", "exchange program"],
+      "recorded_value_source": "migrations-archive/20261118153000_cf247_scholarship_scope_auto_decide.sql; the live value must be read first",
+      "add": ["Exchange Scholarship", "Exchange Grant", "Global Mobility", "Mobility Grant"],
+      "matching": "Case ignored, anywhere in the award's name (security.scholarship_scope_auto_decide_v1). The setting's help text also says description; the code reads the name only",
+      "positive": "Outbound Exchange Scholarship, description 'For undergraduate students going overseas for one semester.': bachelor links before, none after (C01, C02)",
+      "negative": "Stock Exchange Finance Award keeps its bachelor links (C03)",
+      "limits": "Acts only on awards with proposed links and no earlier decision. An award already decided needs one re-decision. Check the live award list for names the new wording would catch before saving",
+      "feedback_ids": "Only those SCH-B items where the section 6 read shows an exchange or mobility award"
+    },
+    {
+      "id": "CFG-2",
+      "purpose": "A research-only award linked to coursework courses",
+      "route": "Layer 4 > Scholarship course links, 'Only matching courses' (public.admin_scholarship_links_decide)",
+      "decided_by": "Signed-in Pipeline Operator or above, one award at a time",
+      "value": {"decision": "filter", "filter": {"levels": ["<ref.study_levels id of doctorate>", "<ref.study_levels id of masters_research>"]}, "reason": "The award's own page limits it to research degrees"},
+      "positive": "Research courses only after the decision (C05)",
+      "negative": "The next page reading does not restore the coursework links (C06)",
+      "limits": "Refused when the award has no proposed links ('this scholarship has no proposed course links')",
+      "source_backed_case": {
+        "award": "Western Sydney University, Cowley PhD Scholarship in Medicine, 0683711d",
+        "stored_proof": "levels [], fields asced-06; page wording 'full-time domestic and international PhD applicants'",
+        "source": "docs/platform/AU-SCHOLARSHIP-MAPPING-RULE-BATCH10-2026-11-28.md, section 1. State on 28 Nov 2026; current state not read"
+      },
+      "feedback_ids": "FB-11C.C03-02 (PhD award on a coursework master, seen 15 Dec 19:4x) and any SCH-B item the read confirms"
+    }
+  ],
+  "source_backed_cases_for_the_engine_requirements": [
+    {"requirement": "REQ-3", "case": "WSU Honours Scholarship 8269136a: levels list undergraduate and postgraduate coursework; its sentence says Bachelor Honours year", "source": "batch 10, section 1"},
+    {"requirement": "REQ-2", "case": "WSU Cowley PhD Scholarship in Medicine 0683711d: no level, linked by field", "source": "batch 10, section 1"},
+    {"requirement": "REQ-10", "case": "WSU AUS Access Scholarship 14f501db: for WSU Vietnam students, nationality list empty", "source": "batch 10, section 1"},
+    {"requirement": "REQ-5", "case": "Curtin Global Merit c255cd55, stored label '2027 or 2028'", "source": "Pilot migration 20261201014000 (s1333)"},
+    {"requirement": "REQ-5", "case": "Griffith International Academic Merit b9e31f81, stored label 'Trimester 3, 2025 to 2027' (withdrawn)", "source": "Pilot migration 20261201014000 (s1333)"}
+  ]
+}
