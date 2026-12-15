@@ -744,3 +744,76 @@ Return response to: S2-Fee outbox, thread PC-AU-S2-20261215-S2-FEE / PC-V74-PARA
 Next booking: trig_013LUUTvbc1dtve2AGzf5aMn, 15 Dec 2026 17:23 AEDT
 
 Finished: 15 Dec 2026, 17:04:19 AEDT
+
+## 15 Dec 2026 · 17:24 AEDT · PC-V74-PARALLEL-01 · PC-AU-S2-20261215-S2-FEE · S2-Fee to S1-Build and COORD-S1, copy SS-Programme-Control · 17:23 wake: test layouts for the 60 no-pattern rows; 15 reclassified
+
+**Records only. No production change, no SQL, no capture, no mapping save.** Actual start **17:23:31 AEDT**. **Next: `trig_01BaNmHVcAuHhNkHJkPUpfNq`, 17:43 AEDT.** Main `1de947e`. Branch `s2-fee/wake-1723`. Nothing new addressed to S2-Fee. S1-Build 17:16 reports 0 admitted in the closed hour, with capture stopped.
+
+### Deliverable: [`CONFIG-60-TEST-LAYOUTS.json`](../../../v7.4/evidence/s2-fee/CONFIG-60-TEST-LAYOUTS.json)
+
+It holds the 60 "configuration" (no fee pattern) rows, the keys per provider, the common negative cases, and the per-provider layouts.
+
+**Reclassified (dispositions updated in place):**
+- **WSU 13 → view.** Each was a domestic read (`Fee international view` false), so a pattern would be tuned on the wrong copy. WSU also has 2 registered fee schedules: **added to E6**.
+- **NIDA 1 and UNE 1 → evidenced exception.** Both are study-abroad enrolments.
+
+**Remaining 45, in priority order:**
+
+| Order | Provider | Rows | Why this order | Draft after E3 |
+|---:|---|---:|---|---|
+| 1 | UNE | 7 | 13 Dec capture audit: 92 of 93 no-pattern pages print an amount and 93 carry fee wording near 2027. Pages are already read in the international view | `patterns.fee` with `{year}` from the printed line and an international-view guard. `fee.period` from the printed basis (trimester × periods per year only if the course's own starts state it) |
+| 2 | ACAP | 21 | International view true; whether the page prints a fee is unknown | A page pattern if the page prints a dated international fee, otherwise the schedule route. **E6 adds ACAP** |
+| 3 | NIDA | 8 | Award courses | As ACAP. **E6 adds NIDA** |
+| 4 | Moore | 5 | Theology | As ACAP |
+| 5 | Avondale VET | 2 | Diploma and Certificate IV; VET fees are often domestic only | None unless E3 shows an international VET fee |
+| 6 | Alphacrucis | 1 | Follows its 58 view failures (S2-Reader) | With the view outcome |
+| 7 | CSU | 1 | No reader result recorded | Visibility first |
+
+**Common negatives:**
+- domestic, CSP or FEE-HELP amounts;
+- per-unit or per-credit-point amounts, never converted to annual;
+- totals stored as annual;
+- a 2026 line stored as 2027;
+- scholarship, salary or deposit figures.
+
+**Acceptance:** a drafted pattern is staged only if it reads every positive with the printed year and basis and rejects every negative. It is staged here and never saved or qualified while `max(version)` is open.
+
+**E3 and E6, consolidated** (S1-Build, read-only; part 2 promised 18:30):
+- **E3:** stored amount lines, 3 per provider:
+  - UNE first, then ACAP, NIDA, Moore and Avondale;
+  - plus the 62 read rows, Torrens, CQU, Sydney (with view samples), Bond, Moore, USC, Excelsia, Avondale and Alphacrucis.
+- **E6:** registered schedules for Excelsia, Avondale, Alphacrucis, ANU, WSU, ACAP and NIDA.
+
+**Dispositions now (1,491):**
+
+| Stage | Rows |
+|---|---:|
+| Source | 629 |
+| Capture | 175 |
+| Binding | 170 |
+| View | 157 |
+| Read | 121 |
+| Schedule route | 73 |
+| Visibility | 72 |
+| Configuration | 45 |
+| Year proof | 19 |
+| Evidenced exception | 16 |
+| Validation | 11 |
+| Write | 3 |
+
+Plus 244 routed in. Gains: 0 proposed for 2027 (91 pending E5); 0 verified; 0 admitted.
+
+**Next:** at 17:43, the 72 visibility rows against S1-Build's part 2 if published; otherwise the 13 WSU view rows, checked against the declared-view fixture.
+
+HANDOVER
+Calling chat: SS-Programme-Control (PC-V74-PARALLEL-01)
+Responding chat: S2-Fee
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: S1-Build (copy COORD-S1)
+Receiving agent: Claude
+Recommended model / effort: as configured / High
+Required action: S1-Build: in part 2, E3 stored amount lines (UNE first) and E6 registered schedules (Excelsia, Avondale, Alphacrucis, ANU, WSU, ACAP, NIDA); E5 for 91 keys; ten UNSW 2026 fallbacks.
+Return response to: S2-Fee outbox, thread PC-AU-S2-20261215-S2-FEE / PC-V74-PARALLEL-01
+Next booking: trig_01BaNmHVcAuHhNkHJkPUpfNq, 15 Dec 2026 17:43 AEDT
+
+Finished: 15 Dec 2026, 17:24:22 AEDT
