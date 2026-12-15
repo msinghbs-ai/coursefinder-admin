@@ -1,0 +1,39 @@
+{
+  "provider_id": "1719c3ba-1ddf-483e-935e-c750124ba99c",
+  "provider": "Western Sydney University",
+  "reporting_year": 2027,
+  "proof_limit": 12,
+  "proof_counts": {"ROW_VERIFIED": 6, "IDENTITY_UNPROVED": 6},
+  "positive_positions": [1, 2, 3, 4, 5, 6],
+  "positive_course_codes": ["079492M", "044818E", "095774A", "079262C", "079261D", "089386G"],
+  "positive_kind": "rebind",
+  "cohort_sha256": "00f7034d3ef215d22068c193e24f12f636380b1a9517ebd326613907d2d6bafd",
+  "positive_sha256": "a4414ef55e8e604601622d8d955cf5194534232cb3808794be04a2e751dead62",
+  "control_sha256": "6835c3ee914a9e63e4b04d862a39b5aecc3abf3f66b301d62a47e515af09eba7",
+  "limit_boundary_tests": {
+    "12": {"verified": 6, "old_2024_2025_verified": 0, "identity_unproved": 6},
+    "14": {"verified": 8, "old_2024_2025_verified": 1, "identity_unproved": 6},
+    "30": {"verified": 16, "old_2024_2025_verified": 2, "identity_unproved": 7, "data_copy_no_template": 7}
+  },
+  "guard_results": {
+    "active_cricos_registrations": 6,
+    "active_open_to_international_courses": 6,
+    "blank_course_urls": 3,
+    "matching_active_official_links": 6,
+    "manual_locks": 0,
+    "open_locked_updates": 0,
+    "open_link_layer4_items": 0,
+    "exact_dispositions": 0,
+    "prior_target_receipts": 0,
+    "active_overlap_jobs": 0,
+    "job_mapping_qualified": [true, true, true],
+    "write_stop": null
+  },
+  "writer_contract": {
+    "uses_link_proofs": true,
+    "checks_row_verified": true,
+    "definition_md5": "b64f0a81dc04d80c7f88c9618a8844ab"
+  },
+  "writer_invoked": false,
+  "live_mutations": 0
+}

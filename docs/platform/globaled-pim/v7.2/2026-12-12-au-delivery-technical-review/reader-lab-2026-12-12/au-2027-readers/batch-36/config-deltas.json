@@ -1,0 +1,128 @@
+{
+  "batch": "36",
+  "target_edition": 2027,
+  "review_branch_baseline": "2e62ffb39b4e915ff32a63dbe0473d9ea7b05959",
+  "pilot_contract": {
+    "commit": "c0267ba15d0729b2eb13433c994371510561968b",
+    "pinned_fields_reader_build": "8932310b5ecc",
+    "link_proofs_v1_definition_md5": "443faab51e20e681d7ac0e60a68a93d7",
+    "link_batch_v1_definition_md5": "b64f0a81dc04d80c7f88c9618a8844ab",
+    "rules_sha_v1_definition_md5": "6f7d91fc951d932c300eb3707b1f946c",
+    "write_stop_v1_definition_md5": "4f98d38e46e5d16b89b04f47698fedf0",
+    "job_mapping_qualified_v1_definition_md5": "86a1d28a4ab32703d6d7174c0c75b6af"
+  },
+  "live_deltas": [],
+  "review_deltas": [],
+  "ready_existing_reader_routes": [
+    {
+      "provider": {
+        "id": "1719c3ba-1ddf-483e-935e-c750124ba99c",
+        "name": "Western Sydney University",
+        "registration": "00917K",
+        "registration_status": "active",
+        "registration_valid_to": null,
+        "registration_evidence_id": "abd3b6da-c538-48e8-aeda-f5cec7b44a23",
+        "registration_evidence_sha256": "abf00680d64ff3f634e53e5c0f043342be5a6027c825642feb45c3865c0948ef"
+      },
+      "field": "official_link",
+      "target_edition_scope": "2027 service-run scope; limits above 12 remain excluded because they include older handbook editions",
+      "proof_reason": "ROW_VERIFIED",
+      "course_count": 6,
+      "course_rows": "cases.csv",
+      "reader_jobs": [
+        {
+          "id": "cb5ceff1-fccf-4a51-8589-39081fe8f12c",
+          "route": "page_text_v1",
+          "state": "done",
+          "reader_build": "8932310b5ecc",
+          "items_total": 20,
+          "items_done": 20,
+          "items_failed": 0,
+          "manifest_settings_sha256": "0991002ab5b8a493ec1c2f0ed822232009fae74ae6b262cdd693632ca46fe9de",
+          "result_settings_sha256": "761f0780b3d88faf4b562930984f47225b01e069495e9b8802e1a0190fa1c176",
+          "job_mapping_qualified": true
+        },
+        {
+          "id": "42c492fe-ad44-4cfc-9815-c143b1f3b7fc",
+          "route": "page_text_v1",
+          "state": "done",
+          "reader_build": "8932310b5ecc",
+          "items_total": 2,
+          "items_done": 2,
+          "items_failed": 0,
+          "manifest_settings_sha256": "0991002ab5b8a493ec1c2f0ed822232009fae74ae6b262cdd693632ca46fe9de",
+          "result_settings_sha256": "761f0780b3d88faf4b562930984f47225b01e069495e9b8802e1a0190fa1c176",
+          "job_mapping_qualified": true
+        },
+        {
+          "id": "bf8d6a79-a070-4935-a0f3-9b94db301a0a",
+          "route": "page_text_v1",
+          "state": "done",
+          "reader_build": "8932310b5ecc",
+          "items_total": 20,
+          "items_done": 20,
+          "items_failed": 0,
+          "manifest_settings_sha256": "0991002ab5b8a493ec1c2f0ed822232009fae74ae6b262cdd693632ca46fe9de",
+          "result_settings_sha256": "761f0780b3d88faf4b562930984f47225b01e069495e9b8802e1a0190fa1c176",
+          "job_mapping_qualified": true
+        }
+      ],
+      "active_mapping": {
+        "version": 31,
+        "state": "active",
+        "sha256": "aa53e64a053ca68af3c9bdf2acab53f2e6e3ee3b862b99a791059f392c2d9c1d",
+        "qualified_reader_build": "d844fd813447",
+        "qualified_settings_sha256": "fad5d988c9d3758b094a14e575ffe07f7ff7f61d0c969231d669bdc0c8af37b1"
+      },
+      "active_rules_sha256": "52e56fd44fbf978dcaa2d156343a9da9ca2fb549f90e1505c66a006c1eb64ae5",
+      "write_stop": null,
+      "guardrails": {
+        "active_cricos_course_registrations": 6,
+        "active_open_to_international_courses": 6,
+        "blank_course_urls": 3,
+        "matching_active_exact_links": 6,
+        "exact_target_dispositions": 0,
+        "prior_target_receipts": 0,
+        "manual_locks": 0,
+        "open_locked_updates": 0,
+        "open_link_layer4_items": 0,
+        "active_overlap_jobs": 0
+      },
+      "service_contract": {
+        "function": "security.d74_link_batch_v1",
+        "arguments": {
+          "p_provider": "1719c3ba-1ddf-483e-935e-c750124ba99c",
+          "p_year": 2027,
+          "p_limit": 12
+        },
+        "positive_positions": [1, 2, 3, 4, 5, 6],
+        "negative_controls": {"IDENTITY_UNPROVED": 6},
+        "cohort_sha256": "00f7034d3ef215d22068c193e24f12f636380b1a9517ebd326613907d2d6bafd",
+        "positive_sha256": "a4414ef55e8e604601622d8d955cf5194534232cb3808794be04a2e751dead62",
+        "control_sha256": "6835c3ee914a9e63e4b04d862a39b5aecc3abf3f66b301d62a47e515af09eba7",
+        "invoked": false,
+        "activation_lane": "authorised integration lane only"
+      },
+      "projected_authorised_lane_effect": {
+        "new_official_link_rows": 0,
+        "course_url_fills": 3,
+        "existing_course_urls_replaced": 0,
+        "active_official_links_before": 334,
+        "active_official_links_after": 334,
+        "active_international_courses_with_url_before": 243,
+        "active_international_courses_with_url_after": 246,
+        "active_international_courses_without_url_before": 63,
+        "active_international_courses_without_url_after": 60
+      },
+      "decision": "READY_EXISTING_LINK_WRITER_ROUTE"
+    }
+  ],
+  "negative_controls_and_holds": {
+    "western_sydney_limit_12": {"IDENTITY_UNPROVED": 6},
+    "western_sydney_limits_above_12": "HELD_OLDER_EDITION_VERIFIED_ROWS",
+    "murdoch_links": "NEXT_DISTINCT_CURRENT_PAGE_RECONCILIATION",
+    "torrens_links": "PENDING_PRIOR_LAYER4_AND_RECEIPT_RECONCILIATION"
+  },
+  "observed_external_admissions": [],
+  "new_admissions_by_ss_programme_control": 0
+}
