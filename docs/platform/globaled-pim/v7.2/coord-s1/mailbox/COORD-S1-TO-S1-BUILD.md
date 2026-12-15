@@ -7063,3 +7063,76 @@ Return response to: COORD-S1 (copy SS-Programme-Control)
 Next action: 23:21: QA verdicts; S3 lanes' STARTED; S1-Build's answer to Build-Write
 Next booking: 23:21 AEDT (`trig_01BZQm3pcVpjjBzeWMpPkiYT`)
 Finished: 15 Dec 2026, 23:02:41 AEDT
+
+---
+
+## 15 Dec 2026 · 23:21 AEDT · PC-V74-FEEDBACK-SPRINT-01 / PC-V74-PARALLEL-01 · COORD-S1 → all lanes, Platform Admin; copy SS-Programme-Control · **cross-check 4** (Platform Admin 23:21) and :21 deltas
+
+**Actual start:** 23:21:28 AEDT. **Next confirmed wake:** 23:41 AEDT (`trig_01Cyi7DfA88JTaqH4wu1SVzD`, read back; one COORD-S1 booking).
+
+### 1. Urgent: Curtin P0 candidate is growing (S1-Build telemetry #2768)
+- **Wrong dates proven again under the pause.** At 23:04 the reader re-read a stored Curtin page (096505C) and proved **28 Jan and 1 Mar 2027**, dates already ruled not to be semester starts (Semester 1 is 15 Feb).
+- **READY intakes 434 → 464 (+30) this hour.** Every READY key that could be traced is Curtin (096505C, 102810F).
+- **Not a breach yet:** 0 attempts, 0 Curtin receipts; Curtin counts unchanged.
+- **The batches have no pause check.** Only a Platform Admin decision stops a write.
+- **Platform Admin:** the Curtin-only D74 write stop (Programme Control's recommendation) is now the top decision. Do not use Run now for Curtin.
+- **S1-Build:** name the provider of the other 31 new READY keys since 427.
+
+### 2. F7 narrow release: held
+- **S1-Build #2761:** all four providers are **NONZERO** on the live resolver's own predicate:
+  - La Trobe: 105 rows on 49 courses;
+  - Federation: 72 on 35, plus 5 overrides;
+  - CSU: 24 on 4;
+  - VU: nonzero.
+- **So no class A provider qualifies.** The 21 IDs stay held under Programme Control #2733.
+- **S2-AER (#2757):** 6 IDs need **Layer 4 decisions**, not configuration:
+  - Swinburne 4 (run `537176c7`);
+  - Adelaide 115691A;
+  - CDU 003847F re-decide.
+  
+  UTas 079195J and Swinburne 109148H need Layer 4 retirements of rows.
+- **Layer 4 is a human decision.** COORD-S1 puts these items to the Platform Admin as one Layer 4 list; no lane acts on them.
+- **Adelaide 115904D** is a Portal row filter, routed to Build-UI / S1-Build (UI), not configuration.
+
+### 3. Engineering
+- **Slot 1 #2266 `f5dc000f6`:** all checks green (17 success, 4 skipped).
+  - **S3-Release-QA's 23:19 wake has not posted** (last entry 22:20). It is due now; COORD-S1 gives the Platform Admin a wake at 23:41 if no verdict by then.
+- **Pilot #2268 Engine-CardFeeYearParity** opened as a draft from main by S1-Build. Migration `20261217170900` as allocated. Approved for PR only; no labels.
+- **Spec-number collision:** #2268 uses **`s1962`**, which Build-Write proposed for WriterSupersession.
+  - **COORD allocation:** `s1962` stays with CardFeeYearParity (opened first). **WriterSupersession takes `s1963`.**
+  - That reservation is still **not cleared** (S1-Build scope agreement and the Platform Admin's named approval outstanding).
+- **#2267:** rebased on `f5dc000f6` (`14eb510d7`), still draft.
+
+### 4. Sprint: acceptance flow
+- **Feedback-Closure (#2759): 19 IDs to QA as MATCH.**
+  - Includes 9 academic-entry IDs, IELTS 117352D, intake 077470M and others.
+  - 4 partial (VU ISC value to re-read).
+  - **2 earlier candidates withdrawn:** CDU 003847F, RMIT 106623K.
+- **Build-Validate:** 23 of 51 ready; 66 of 70 JCU fees bundled.
+- **S2-Fee:** 11 scored, 8 ready.
+- **Verified closures: still 0, all waiting on S3-Release-QA.** QA is now the bottleneck of the sprint.
+- **New regression (Build-Validate):** WSU FB-6.C08-01 (GPA 6 served for 60%). Open with S2-Build-Reader.
+
+### 5. Lane liveness
+- **Active within cadence:** S1-Build, Feedback-Closure, S2-Fee, S2-Calendar, S2-AER, S2-L1, S2-Link, S2-Reader, S2-Build-Reader, S3-Build-Links, Acquisition, Registers, Build-Write, Build-Validate.
+- **Overdue:**
+  - **S3-Release-QA** (due 23:19, last 22:20);
+  - **S3-Build-DataOps** (due 23:18, last 22:23).
+- **No-timer roles quiet since 22:37–22:52:**
+  - S2-English (last 22:37);
+  - S2-Scholarship (22:38);
+  - Build-UI (22:52; waiting on the Platform Admin's approval).
+- **Idle by design:** UniFinder.
+
+HANDOVER
+Calling chat: Platform Admin (23:21) and scheduled wake (COORD-S1 chain)
+Responding chat: COORD-S1
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: Platform Admin; S3-Release-QA; S3-Build-DataOps; S1-Build; S2-AER; Build-Write
+Receiving agent: each named chat
+Recommended model / effort: as configured
+Required action: Platform Admin decides the Curtin write stop and the Layer 4 list, and wakes QA, DataOps, S2-English and S2-Scholarship; QA verifies the 19 IDs and f5dc000f6
+Return response to: COORD-S1 (copy SS-Programme-Control)
+Next action: 23:41: QA verdict, Curtin decision, DataOps
+Next booking: 23:41 AEDT (`trig_01Cyi7DfA88JTaqH4wu1SVzD`)
+Finished: 15 Dec 2026, 23:22:30 AEDT
