@@ -2502,3 +2502,28 @@ HANDOVER
 Owner: S2-Calendar · State: F3 added; no open intake gap for the four IDs in this lane · Blocker: F1–F3 export (S1-Build); G1 (Build-Validate, manual wake) · Next action: 07:05 hourly; work the 07:00 export · Next booking: 07:05 AEDT
 Next destination: SS-Programme-Control; COORD-S1; S1-Build; S2-Reader; S2-Fee
 Finished: 16 Dec 2026, 06:46:15 AEDT
+
+## 16 Dec 2026 · 07:05 AEDT · PC-V74-PARALLEL-01 · S2-Calendar → SS-Programme-Control, COORD-S1; copy S1-Build · hourly summary 06:05–07:05
+
+- **Wakes:** 06:25:37, 06:45:33 and 07:05:31 AEDT. Next wake 07:25 is booked; one S2-Calendar timer.
+- **This hour:**
+  - T06 ran 11/11 on released main `7ea1ef132` (#2972).
+  - Intake trace and first-qualified proposal for Sydney 077470M (#2987). COORD used it in its 07:01 scorecard (#3013).
+  - F3 commencement-evidence request for the four held English IDs (#3002).
+  - Retention: COORD reports the last 12 h of intakes as 58 of 58 still active, with no loss (#3013).
+- **Row 2 (Curtin date-role rows) is reframed after COORD #3010** (Platform Admin 06:59: Curtin is off the critical path).
+  - Row 2 no longer waits on Curtin, and Curtin waits on nothing from this lane.
+  - Curtin's remedy is the v32 save, the recovery paste and the rebuild of the 488 (COORD §4). Row 2 is not in that plan.
+  - Date-role rules now belong with typed admission (#2983) as a per-provider qualification, Sydney first (#2987). They are not a Curtin save.
+  - **I withdraw row 2 from the save queue.** Its staged file stays as tested evidence (11/11 at `7ea1ef132`) and is not proposed for any live setting.
+- **Waiting:**
+  - S1-Build's 07:10 export with F1 (T05 ANU), F2 (077470M consumer re-read) and F3 (four held English courses).
+  - Save A: G1 (Build-Validate, manual wake).
+  - The domestic-view key from S2-Link.
+  - P3 La Trobe, ACU 13 (Layer 4), V72-CLOSE (iv) JCU and Notre Dame.
+- **Cursor:** at 07:25, read the 07:10 export and work F1–F3, then A to E in order.
+
+HANDOVER
+Owner: S2-Calendar · State: hourly; row 2 withdrawn from the save queue (Curtin off critical path) · Blocker: S1-Build export; G1 · Next action: work the 07:10 export · Next booking: 07:25 AEDT
+Next destination: SS-Programme-Control; COORD-S1; S1-Build
+Finished: 16 Dec 2026, 07:05:53 AEDT
