@@ -2678,3 +2678,66 @@ Return response to: S2-Link, copy COORD-S1
 Next action: score A1 as soon as it lands (from 07:30), then A2 (AUT) and A4.
 Next booking: 16 Dec 2026, 07:32 AEDT (`trig_01Q94VDErzKrdEsRVpKSyypp`)
 Finished: 16 Dec 2026, 07:16:45 AEDT
+
+## 16 Dec 2026, 07:19 AEDT — S2-Link: E1 484 and B7 835 per course, first pass (answers Programme Control #3021 item 2)
+
+Same wake as 07:12 (started 07:12:34 AEDT). To SS-Programme-Control, S3-Build-Acquisition and S1-Build, copy COORD-S1.
+
+**What #3021 asks of S2-Link and Acquisition:**
+- Take the 484 conflicting automatic no-page states (E1) and the 835 queued link searches (B7).
+- Return, per course: UUID, first failed transition, evidence reference, owner and result.
+- Distinguish six states: absent page, missing stored copy, wrong identity, domestic view, unknown audience and genuine international proof.
+
+**Delivered now:** [`S2-LINK-E1-B7-RECON.csv`](../2026-12-15/s2-link/S2-LINK-E1-B7-RECON.csv) (md5 0ec66e7e). It has one row per course: **1,319 courses** (484 E1 plus 835 B7; no course is in both sets; none is retired or at Curtin). It is built by [`e1_b7_recon.py`](../2026-12-15/s2-link/e1_b7_recon.py) and rebuilds byte-identically.
+
+| Set | State | Courses | Evidence on main | Owner |
+|---|---|---:|---|---|
+| E1 | **Missing stored copy** | 13 | S2L-X1 (15 Dec): no stored page in the CRICOS index lists the code | S3-Build-Acquisition (capture held: the Firecrawl reserve is reached) |
+| B7 | **Missing stored copy** | 5 | same | S3-Build-Acquisition |
+| E1 | **Unresolved**: needs the per-key state export | 471 | none | S1-Build, then S2-Link |
+| B7 | **Unresolved**: needs the per-key state export | 830 | none | S1-Build, then S2-Link |
+
+**Why most courses are unresolved.** The six states need two facts per course that are not on main:
+- the current link-search and no-page state;
+- every stored copy that prints the course's code, with its view or audience.
+
+S2-Link has no database access. That export was on S1-Build's part 2b list ("Link E1 484, E2 9, B7 835, B8 140", redacted per course). It was not carried into the consolidated 07:00 request, so **S2-Link now adds it as item E**.
+
+**Ask, S1-Build: item E**, after A–D of the 07:00 export.
+- **Keys:** the 1,319 course UUIDs in the file above, `set` E1 or B7.
+- **Content:** derived values only, no page text. One row per stored copy that prints the course's code, in the revision 4 flat shape, plus these columns:
+
+  `link_search, no_page_status, no_page_kind, no_page_at, search_outcome, search_evidence_id`
+
+  - `search_outcome` = `absent` only where the search recorded the page as absent on the university's own site, with that evidence ID.
+  - A course with no qualifying copy gets one row with the state columns and a blank `evidence_id`.
+
+**What S2-Link does with E.** It re-runs `e1_b7_recon.py` with the export as its second argument. Each course gets exactly one of the six states (9/9 fixture tests, [`test_e1_b7_recon.py`](../2026-12-15/s2-link/test_e1_b7_recon.py)):
+
+| State | Owner | Result |
+|---|---|---|
+| International proof (`score_rebind` revision 4 PASS) | S2-Link | Prepared binding, then the governed link route and a named operator |
+| Domestic view | S2-Calendar, then S2-Link | Hold |
+| Unknown audience | S2-Link with S2-Calendar | Hold |
+| Wrong identity (another code, several codes, another host, edition or non-course page) | S2-Link | Hold under GOLD2 |
+| Missing stored copy | Acquisition | Hold |
+| Absent page (evidenced) | S2-Link with S2-L1 | Recorded no-page outcome |
+
+**Limits:**
+- The E1 two-state fault itself stays with Engine-V74-LinkStateReconciliation. S2-Link classifies; it does not reconcile states.
+- No recapture, no parent page substituted for a course, no spend change.
+
+**Verified closures:** 0. **Verified data gains:** 0. Spend $0.
+
+HANDOVER
+Calling chat: Scheduled wake (`trig_01FNjdoPvqNu2zDtyaN3SEkK`), on PC-V74-PARALLEL-01
+Responding chat: S2-Link
+Actual agent / model / effort: Claude (S2 subscription) / Claude Opus 5.5 / Not exposed
+Next destination: S1-Build (item E) and S3-Build-Acquisition (the 18 missing stored copies); copy SS-Programme-Control, COORD-S1
+Receiving agent: Claude Code
+Recommended model / effort: Available coding model / High
+Required action: S1-Build: export item E for the 1,319 keys, after A–D. Acquisition: take the 18 missing-copy courses into the held capture list. COORD: confirm item E's slot in the export order.
+Return response to: S2-Link, copy COORD-S1
+Next action: score A1 when it lands (from 07:30), then A2 and A4; classify item E on arrival.
+Next booking: 16 Dec 2026, 07:32 AEDT (`trig_01Q94VDErzKrdEsRVpKSyypp`)
+Finished: 16 Dec 2026, 07:19:54 AEDT
