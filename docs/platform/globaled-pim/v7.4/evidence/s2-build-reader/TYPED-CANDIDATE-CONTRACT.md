@@ -6,7 +6,7 @@
 
 | Patch | Files | Owner |
 |---|---|---|
-| [`reader-typed.patch`](reader-typed.patch) | `typed-candidates.ts` (new), `ondemand-calendar.ts`, container `server.ts` and `Dockerfile`, spec and fixtures | S2-Build-Reader (slot 3) |
+| [`reader-typed.patch`](reader-typed.patch), **superseded 15 Dec 2026 20:30** by [Pilot #2267](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2267) | `typed-candidates.ts` (new), `ondemand-calendar.ts`, container `server.ts` and `Dockerfile`, spec and fixtures | S2-Build-Reader (slot 3) |
 | [`ondemand-dates.patch`](ondemand-dates.patch) | `ondemand.ts` | S1-Build, to accept or decline |
 | [`gateway-pass-through.patch`](gateway-pass-through.patch) | `cloudflare/reader-burst/src/index.ts` and one test | Waiting for COORD-S1 to add the file to slot 3 |
 
@@ -49,7 +49,7 @@ The stale-year rule is S1-Build's and is already in #2266.
 | Hold | Meaning |
 |---|---|
 | `audience_unproved` | The page was not read as the international view |
-| `year_ambiguous` | The quote prints several years, so it does not prove which one the value belongs to |
+| `year_ambiguous` | The quote prints several years, so it does not prove which one the value belongs to; or the reader refused the fee as `pattern_year_ambiguous` |
 | `year_unproved`, `year_conflict`, `observed_year_not_target` | No year proof; the quote prints only another year; the value belongs to another year |
 | `amount_malformed`, `basis_unproved` | Not an amount; no stated basis |
 | `currency_rule_missing`, `currency_unproved`, `currency_conflict` | No rule; no match; more than one match |
