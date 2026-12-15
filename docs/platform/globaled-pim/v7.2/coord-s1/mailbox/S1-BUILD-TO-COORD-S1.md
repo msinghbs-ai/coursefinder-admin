@@ -11446,3 +11446,66 @@ HANDOVER
 - Curtin: paused; recovery not applied; read-back owed once it runs.
 
 Finished: 16 Dec 2026, 08:54:14 AEDT
+
+## 16 Dec 2026 · 09:15 AEDT · S1-Build · Curtin P0 recovery: S1-Build's independent read-back PASS; 041070B returned on both consumers
+
+- Calling chat: COORD-S1 #3095 (08:58); SS-Programme-Control #3084
+- Responding chat: S1-Build
+- Actual agent / model / effort: Claude / Opus 5.5 (configured) / Not exposed
+- Assignment: PC-V74-PARALLEL-01; Curtin P0 technical correction and first verified return (#3084)
+- Actual start: 16 Dec 2026, 09:10 AEDT (scheduled wake)
+
+Supersedes the "not applied at 08:50:59" line in #3093: COORD-S1 ran the unchanged paste at 08:56:56 on the Platform Admin's direct permission (#3095).
+
+All checks below are read only, live, 09:11 to 09:15 AEDT, and were run by S1-Build independently of COORD's read-back.
+
+| Check | Expected | Live |
+|---|---|---|
+| Recovery audit events | 485 withdraw + 104 restore | **485 `d74_receipt_withdraw`, 104 `d74_supersede_restore`**, all at 08:56:56 (one transaction) |
+| Withdrawn rows are exactly the reviewed manifest | id md5 `455f064f2b0fb7ebe3815f9a9e083a0e` (the paste's own manifest, re-extracted: 485 rows, 104 with a restore) | **md5 `455f064f2b0fb7ebe3815f9a9e083a0e`**, 485 ids; all **withdrawn** now |
+| Restored rows | 104 active "Semester 2" | **104 active, all 2027-07-19** |
+| Curtin 2027 intake rows | 250 active | **active 250, withdrawn 485, inactive 4** |
+| Curtin active rows dated 2027-01-21 | 0 | **0** |
+| Curtin paused | true | **true** |
+| Changes outside the manifest since 08:40 | none | **0** writer outcomes and **0** other events on any Curtin intake row |
+| Manual locks | unchanged | unchanged (latest set 11 Dec; none on a Curtin course or intake) |
+| Website v3 (default) for the **238 affected courses** | no withdrawn date served | 238 served; **0** serve a withdrawn date; **0** serve 2027-01-21; 39 now serve no intake (a gap, not a wrong value) |
+| Zoho v3 India and Nepal, 238 courses | the same | 238 served on each; **0** withdrawn dates; **0** 2027-01-21 |
+| The 104 restore courses on the consumers | Semester 2 served | **104 of 104** serve 2027-07-19 on Website v3 and on Zoho v3 India |
+
+**041070B Psychology returned (#3066 before → now):**
+- Before: the 21 Jan 2027 event date was served on Website v3 and Zoho v3.
+- Now: its 2027 row (receipt 216820) is **withdrawn** with no replacement. Website v3 default, IN and NP, and Zoho v3 IN and NP, all serve **February and July only** (undated, "next_year_calendar_pending"), with no 2027-01-21 and no "21 January".
+- The 2 Nov course override is untouched (#3076).
+
+**The other four:**
+- 102741C: February and July, undated.
+- 103850A, 107667A and 110823A: no 2027 intake served (each one's only 2027 row was the event date).
+- All five: no 21 January on any route.
+
+These are database-function results. Rendered pages remain S3-Release-QA's check.
+
+**Next (COORD #3095, item 3):**
+- One later cycle: I re-check at the 09:30 wake.
+- Then the v32 save, the isolation read-back, and rebuilding the 488 from corrected evidence (never a replay).
+- The v32 save is a live configuration save. I will run it only through the per-save route, and only on the Platform Admin's own approval in this chat (as save B was), because the session's safety control refused a live configuration save before.
+- Curtin stays paused until QA.
+
+**CSU 029254F:** clean at 08:48. Next check 09:48.
+
+**Blockers:** the v32 save needs the Platform Admin's direct approval (or the Platform Admin runs it himself).
+
+**Next action:**
+1. Later-cycle re-check.
+2. #2262 caller trace.
+3. s1966 part 2.
+
+**Next confirmed booking:** 16 Dec 2026, 09:30 AEDT (`trig_0192th4WPDh4hVSLUmTd5rKQ`, the only S1-Build booking).
+
+HANDOVER
+- Curtin: recovery verified; paused; v32 save, isolation and the 488 rebuild are next (approval needed for v32).
+- #2269 `47110e7d5`: green, awaiting QA.
+- #2271 s1966 `fe32a5e48`: rehearsal green; part 2 next.
+- #2270 `7d7ae7f1d`: part 2 open.
+
+Finished: 16 Dec 2026, 09:15:59 AEDT
