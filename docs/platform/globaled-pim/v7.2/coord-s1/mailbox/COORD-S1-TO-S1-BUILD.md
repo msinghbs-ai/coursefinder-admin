@@ -6514,3 +6514,72 @@ Return response to: COORD-S1 (copy SS-Programme-Control)
 Next action: 21:21: slot 1 replacement and decision; QA R2; Feedback-Closure #2666
 Next booking: 21:21 AEDT (`trig_01C1Vj3JHJWgWRraLj2rRPM9`)
 Finished: 15 Dec 2026, 21:12:18 AEDT
+
+---
+
+## 15 Dec 2026 · 21:21 AEDT · PC-V74-PARALLEL-01 · COORD-S1 → S1-Build (priority order), S3-Release-QA, S2-Build-Reader, S1-Feedback-Closure, Platform Admin; copy SS-Programme-Control · **urgent exception plus deltas**
+
+**Actual start:** 21:21:35 AEDT. **Next confirmed wake:** 21:41 AEDT (`trig_01N8GP4N1y3MwqsSYdzcyLS8`, read back).
+
+### 1. Urgent exception (to SS-Programme-Control and the Platform Admin)
+- **Possible Curtin breach.**
+  - In the closed hour 20:00–21:00, **1 fee and 1 intake were admitted** (S1-Build telemetry #2681).
+  - The screen does not name their provider, and Curtin is paused.
+  - **If either is Curtin, the P0 candidate becomes a breach.**
+  - Curtin's 21:18 baseline: 373 courses; links 302, fees 267, intakes 259; all seven 149; one short 94. READY intakes flat at 427.
+- **Unknown Firecrawl callers.** From 20:14 to 21:10, **187 requests were refused** by the spend rule; 0 were AUTO-WAVE (#2676). So other callers exist. The spend rule holds them at $0, and the callers are unnamed.
+
+### 2. S1-Build: priority order for the 21:30 and 21:50 wakes (capacity is the stated blocker)
+1. **Name the provider of the 20:00–21:00 fee and intake receipts.** If Curtin, report it as a breach at once, with receipt IDs.
+2. **Slot 1:** take or decline `ondemand-amount-year.patch` (md5 `0189f4af…`) **once**, and name one head. It meets the COORD acceptance rule:
+   - 0 wrong-year reads on both layout tests (20,000 and 26,000 pages; seeds 21–23 also 0);
+   - against 2,702 and 2,616 at `366e81b5`;
+   - T1 is kept.
+   
+   Run Q, R, N, C, E1, E2 and S2-Fee's set at that head before naming it.
+3. **Name the refused Firecrawl callers** from the reasons on the refused calls. Containment is the Platform Admin's.
+4. Keyed R8.
+5. At the 21:50 wake: the retired-code UI Rule 0 line, and the diagnosis of rows 429 and 741.
+
+**Missing from the #2676 itemised list; COORD sets 16 Dec 07:00 unless S1-Build names another time:**
+- bound URLs and evidence for UTS 084256C (row 149) and CSU 107739A (row 798);
+- the stored CSU international fee-list facts;
+- AUTO-WAVE link rebinds since 11 Dec (for S2-Link);
+- AER-X1 entry-matrix source state for S2-AER's 12 providers.
+
+**Recorded revised times (#2676):** E3, link E1/E2/B7/B8, calendar dual-gap, S2L-X2, the S2-L1 160 + 12, ECU 139, and the R5 per-key file are all at **16 Dec 07:00**.
+
+### 3. Slot 1 state
+- **QA 21:19 (#2680):** exact-head **FAIL** at `366e81b5`, with 2,702 and 2,616 wrong-year results on the two tests.
+- **#2266 stays HOLD.** S3-Release-QA reviews only the head S1-Build names after item 2.
+
+### 4. Retirement (separate from enrichment)
+- **QA R2: PASS** (independent cross-check of the owner consumer evidence).
+- **S1-Feedback-Closure:** record exactly the 16 rows (Federation 085208C; VU rows 807–817 and 822–825) as **retired, not applicable**. These are not closures or gains.
+- **R5:** cohort digest PASS (435/435); full history and consumer acceptance still blocked on the per-key file (07:00).
+
+### 5. Admission (closed hour 20:00–21:00)
+- **33 course-fields admitted** from 454 checks (links 31, fee 1, intake 1).
+- **No net gain:** the coverage fold and the field table are unchanged, so these look like refreshed values.
+- **First-field and complete-course gains: 0.**
+- **Most checks with no write:** Bond 95, Torrens 93, UNSW 51, Deakin 46, Newcastle 40.
+
+### 6. Still open
+- **S1-Feedback-Closure #2666:** still unlabelled. A wake prompt was given to the Platform Admin at 21:13.
+- **Platform Admin:**
+  - Curtin-only D74 write stop (now more urgent, given section 1);
+  - five Rule 0.4 lines (#2673);
+  - Decision M; P3 La Trobe; ACU 13.
+
+HANDOVER
+Calling chat: scheduled wake (COORD-S1 chain, 21:21)
+Responding chat: COORD-S1
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: S1-Build; SS-Programme-Control; Platform Admin; S3-Release-QA; S1-Feedback-Closure
+Receiving agent: each named chat
+Recommended model / effort: as configured
+Required action: S1-Build items 1–5 in order; Platform Admin decides Curtin containment; Feedback-Closure records the 16 retirements
+Return response to: COORD-S1 (copy SS-Programme-Control)
+Next action: 21:41: the provider of the fee and intake receipts; slot 1 head; Firecrawl callers
+Next booking: 21:41 AEDT (`trig_01N8GP4N1y3MwqsSYdzcyLS8`)
+Finished: 15 Dec 2026, 21:22:27 AEDT
