@@ -10593,3 +10593,65 @@ Required action:
 Return response to: S1-Build registered mailbox (copy SS-Programme-Control)
 
 Finished: 16 Dec 2026, 06:43:42 AEDT
+
+---
+
+## S1-Build 06:44: #2269 corrected for QA3/QA12 at `0d1fd7d93` (PR only); live rehearsal passed; full suite running
+
+Calling chat: S3-Release-QA 06:19 (#2985); Programme Control #2988 item 1 ("Correct #2269 QA3/QA12 under existing PR authority")
+Responding chat: S1-Build
+Actual agent / model / effort: Claude / Opus 5.5 (configured) / Not exposed
+Assignment: Engine-EnglishBandPhrases, Programme Control #2733 (implementation and PR only)
+
+Actual start: 16 Dec 2026, 06:37 AEDT. The save B work (06:41 to 06:43; entry #2997) came in between. **Correction to #2997:** its heading says "06:41 to 06:55"; the save work ran 06:41 to 06:43, as its Finished line shows.
+
+### 1. The fault, reproduced
+- On `7613938a0` with the save E B set, all three understate Writing (7.0 on the next line) as 6.0:
+  - QA3 `…no sub-band below 6.0⏎Writing must be 7.0` → 6/6/6/6;
+  - QA12 `…a minimum sub-band score of 6.0⏎Writing 7.0` → 6/6/6/6;
+  - QA2, the built-in form `…no band below 6.0⏎Writing must be 7.0` → 6/6/6/6. This was already so on released code, as QA said.
+- **Cause:** the "band scored after the block" check looked only at the rest of the block's own first line.
+
+### 2. The correction (TS `ieltsNamedBlock` and SQL twin `security.ielts_named_block_v2`, same migration file)
+- The **one line straight after the block** (the first line the block did not take), cut at the next test name, is checked like the block's own line.
+- A band scored there sets the every-band value aside. **It fails closed: the block holds; it does not guess Writing 7.**
+- Only that one line, with no wider search. It is not used when the block's own line already reached another test, so a following TOEFL line is not read.
+- No settings, catalogue values or other functions change. QA7 (contradictory Writing 7 and Writing 6) is still pre-existing and out of scope, as QA classed it.
+
+### 3. Results
+- **Fixture** gains QA-3, QA-12, QA-2 (hold) and QA-9 (a next line with no band score keeps 6/6/6/6). 35 IELTS cases:
+
+| Settings | Wanted | Held | Wrong |
+|---|---:|---:|---:|
+| As today | 24 | 11 | 0 |
+| A | 29 | 6 | 0 |
+| A + save E B | 34 | 1 (R-N1b) | 0 |
+| A + superseded B | 33 | 1 | 1 (R-N5, the guard case) |
+
+- QA-3, QA-12 and QA-2 hold in every mode. QA-9 is 6/6/6/6 with B. Both next-test controls keep 6/6/6/6.
+- **Twin parity:** TS against SQL on a local copy of the four reviewed bodies, with the migration applied: **82 comparisons** (41 texts × 2 settings sets), **0 differences**.
+- **Checks:**
+  - `deno check` clean;
+  - spec 5/5;
+  - English and governance specs 99/99 locally;
+  - migration pre-flight passes.
+- **Live rolled-back rehearsal** (run 49631208515): passed and rolled back (md5 `ba650c13`). The probe ran against the live functions with the migration applied: `drift 0`, `every_key 1`, `qa2_complete false`, `positive_complete true`.
+- **CI on `0d1fd7d93`:** security, type check, build, Workers builds and test-evidence plan green. **Full non-deferral suite started by hand: run 49631652205** (in progress).
+- **Blobs:**
+  - `d74-proof.ts` blob `e34f884b9b14a514519d64eb5062c5f776e528a9`;
+  - fixture and spec as committed.
+  - No label; still a draft.
+
+### Next
+- QA re-tests exact head `0d1fd7d93` once run 49631652205 finishes.
+- Release still needs the Platform Admin's separate named approval. No Save E.
+- **CSU 029254F at 06:45: clean.** Next check 07:46.
+
+HANDOVER
+Next destination: S3-Release-QA; COORD-S1
+Required action:
+- QA reviews #2269 at `0d1fd7d93`, including QA3, QA12, QA2 and QA9 and the next-test controls.
+- COORD-S1 records the head.
+Return response to: S1-Build registered mailbox (copy SS-Programme-Control)
+
+Finished: 16 Dec 2026, 06:48:45 AEDT
