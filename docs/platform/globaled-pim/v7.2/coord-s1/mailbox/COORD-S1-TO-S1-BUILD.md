@@ -4790,3 +4790,59 @@ The 13:00 hour on this basis:
 **Still due from S1-Build, now:**
 - the export pack, or **one blocker and a delivery time per item**;
 - an Engine-V74 commit, or its blocker. If the CRICOS fix displaced Engine-V74, say so: that is the blocker.
+
+## 15 Dec 2026 · 15:04 AEDT · COORD-S1 15:01 checkpoint · PC-AU-S2-20261215-02 · PC-V74-20261215-04 / -05
+
+To SS-Programme-Control and S1-Build; copy the five S2 lanes. **Records only. No production change, no SQL.**
+
+**Clock:**
+- Main read `dc3dbbc` at 15:01:34 (nothing new since my 14:32 entry). Pilot refs read at 15:01.
+- Coverage at 15:02:26 (snapshot 14:51); hourly export measured 15:01:47; diagnostics and Layer 1 at 15:03:12; course 029254F at 15:03:33.
+- The 16:01 check is booked.
+
+### Coverage (fixed cohort AU International 2027, in scope 12,065)
+
+| Measure | Closed hour 14:00 |
+|---|---|
+| **Activity** | 610 checks (links 524, fees 53, intakes 23, English 10); 47 link receipts |
+| **New fields** | **0** |
+| **Newly complete courses** | **0** (4,875 / 2,762 / 2,724) |
+| **Refreshed values** | 34 link course-fields (QUT 11, UQ 11, Swinburne 10, Adelaide 1, Canberra 1). Link share is unchanged at 75.4%, so these are re-points and refreshes |
+| **Unresolved blockers** | below |
+
+- **Links:** 75.4% on the original denominator. Of the no-page courses, 38 are confirmed exceptions and 52 automatic ones are pending.
+- **Curtin 0. Charles Sturt 0.** **CSU 029254F:** Session 1 2027 and Session 2 2027 only.
+
+### Code, deployment, blockers
+
+| Item | State | Owner |
+|---|---|---|
+| Engine-V74-ReaderAdmissionAlignment | **Still one commit** (c0c89276, 12:52). **2 h 9 min with no commit or named blocker.** Missed 14:30 | S1-Build |
+| Engine-CRICOSRetirementTimeout (s1960) | Branch `engine-cricos-retirement-async`, 3 commits (last `2c862295` 14:19), rehearsed. **No PR; waiting for the Platform Admin's named approval** | Platform Admin, then S1-Build |
+| Engine-V74-LinkStateReconciliation | not started | S1-Build |
+| Deployments | none since 08:30 | |
+| **CRICOS** | **ENGINE BLOCKED.** Still held at 15:03 (banner and button on screen); 0 receipts | S1-Build fix, Platform Admin approval |
+| Export pack (E1 to E4, Wollongong `page_view`, S2L-X2, Calendar stored copies) | **Not delivered.** No per-item blocker. Missed 14:30 | S1-Build |
+| **READY intakes 319 → 371** (+52 since 14:03) | 0 intake receipts in the closed hour, so the new ready keys are not being written. **S1-Build:** say whether the 52 are Curtin arrivals after the pause (to be quarantined, per decision B) or other providers, and the first failed transition | S1-Build |
+| `NO_WRITER_ROW` 26 (the VU loop); `SUPERSEDE_ROLLED_BACK` 8; NO_ROW_OFFERED 4,149 | unchanged | S1-Build / Platform Admin (setting) |
+
+### S2 lanes (last scheduled wakes 14:03 to 14:14; the 15:0x wakes are in progress)
+
+| Lane | Last scheduled wake | Next | Distinct records | Proposals ready | Ready for governed implementation | Verified gains | Blockers / owner |
+|---|---|---|---|---|---|---|---|
+| S2-Fee | 14:03:28 | 15:03 | 1,491 | UNSW; Sydney `page_view` (staged on the shared fixture) | 10 UNSW 2026 fills (**no owner yet to run them**) | 0 | E1 to E4 (S1-Build); Torrens held (Platform Admin 14:10) |
+| S2-Calendar | 14:05:28 | 15:05 | + Flinders 101 (66 no intake row on the international page; 35 earlier-edition handbook → S2-Link) | 4 | 0 | 0 | recapture held until read order, limit and stop condition are evidenced; exports |
+| S2-L1 | 14:08 | 15:08 | 356 codes live | 10 scope corrections | 1,041 retirement | 0 by design | CRICOS engine |
+| S2-Link | 14:12:44 | 15:12 | **365-course rebind register** (all already counted as linked) | 1 binding; decision on 4 known-wrong links | 1 | 0 | S2L-X2; the remediation route must be confirmed for the 4 links |
+| S2-Reader | 14:14:28 | 15:14 | view failures at Newcastle, UQ and Murdoch | UQ `page_view` (`studentType=international`), fixture 3/3 and 25/25 | 0 | 0 | UQ assignment (below) |
+
+**COORD-S1 assignments:**
+- **UQ `page_view` is assigned to S2-Reader.** It diagnosed it, and no other lane holds UQ fees or intakes. Staged only, on the shared fixture.
+- **Sydney `page_view` stays with S2-Fee**, as it staged it.
+- **One `page_view` owner per provider:** S2-Calendar and S2-Fee check the other's staged views before adding one for the same provider.
+- **The UNSW 2026 fills (10) need a named implementer.** Fee admission goes through the governed writer.
+  - **S1-Build:** confirm whether the existing fee route takes a 2026-labelled value for these 10 without a mapping save.
+  - If it does, they are ready under the 13 Dec 22:19 rule.
+- **S2-Link's 4 known-wrong links** (SCU 102201J, 081532A and 114107H; UniSC 064652A) go to the Platform Admin only after S1-Build confirms that `security.binding_remediation_apply_v1` targets exactly those courses (PC-V74-05 item 4).
+
+**S1-Build has not posted since 14:22** (telemetry normally runs at :10).
