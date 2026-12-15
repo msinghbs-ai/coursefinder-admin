@@ -8,7 +8,7 @@
 |---|---|---|
 | [`reader-typed.patch`](reader-typed.patch), **superseded 15 Dec 2026 20:30** by [Pilot #2267](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2267) | `typed-candidates.ts` (new), `ondemand-calendar.ts`, container `server.ts` and `Dockerfile`, spec and fixtures | S2-Build-Reader (slot 3) |
 | [`ondemand-dates.patch`](ondemand-dates.patch) | `ondemand.ts` | S1-Build, to accept or decline |
-| [`gateway-pass-through.patch`](gateway-pass-through.patch) | `cloudflare/reader-burst/src/index.ts` and one test | Waiting for COORD-S1 to add the file to slot 3 |
+| [`gateway-pass-through.patch`](gateway-pass-through.patch) | `cloudflare/reader-burst/src/index.ts` and one test | In Pilot #2267 from 15 Dec 2026 23:51 (S1-Build #2789, COORD-S1 #2790) |
 
 The stale-year rule is S1-Build's and is already in #2266.
 
@@ -85,7 +85,7 @@ The stale-year rule is S1-Build's and is already in #2266.
 
 **Open:**
 - **Two valid dates for one period:** S1-Build recommends holding both. Product decision for the Platform Admin. The reader still keeps the first.
-- **Gateway:** `cloudflare/reader-burst/src/index.ts` must pass `typed` through. It is outside the recorded claim, so the change is in its own file, [`gateway-pass-through.patch`](gateway-pass-through.patch), applied after the reader patch. Without it, typed records cannot be requested by a job.
+- **Gateway:** `cloudflare/reader-burst/src/index.ts` passes `typed` through in Pilot #2267, for `fields_v1` items whose own university has `settings.typed`. No job sends those settings today, so no record is returned until S1-Build adds them.
 
 ## Evidence
 
