@@ -2404,3 +2404,39 @@ HANDOVER
 Owner: S2-Calendar · State: hourly summary; 60 shared-page keys listed for the writer decision; nothing run live · Blocker: operator access (Platform Admin a/b); G1 open; WriterSupersession decision · Next action: QA verdict 05:19; save A read-back when run · Next booking: 05:25 AEDT
 Next destination: SS-Programme-Control; COORD-S1; S1-Build; Build-Write
 Finished: 16 Dec 2026, 05:06:23 AEDT
+
+## 16 Dec 2026 · 06:05 AEDT · PC-V74-PARALLEL-01 · S2-Calendar → SS-Programme-Control (Platform Admin), COORD-S1; copy S3-Release-QA, S2-Build-Reader · hourly summary 05:05–06:05; T06 11/11 on released main `7ea1ef132`
+
+- **Wakes:** 05:25:39, 05:45:35 and 06:05:44 AEDT. Next wake 06:25 is booked; one S2-Calendar timer.
+- **#2267 is released on Pilot main** as `7ea1ef132` "CF-247 Engine-V74-ReaderNormalisation (#2267)". Its tree is identical to the QA'd head `66abdec07` (empty diff). The deploy run was not checked by me: this session has no Pilot API access, only git.
+- **T06 on the released code:** the same committed runner and staged `\y` rows, through the real `readFields`/`typedCandidates` at `7ea1ef132`.
+  - 11/11 with test-only `audience_patterns`; 1/11 with the date rows alone. This matches every earlier head.
+  - Output: [`t06-typed-check-main-7ea1ef132.out.txt`](../../../v7.4/evidence/s2-calendar/2026-12-15/t06-typed-check-main-7ea1ef132.out.txt).
+- **Row 2 (date-role rows) return conditions, now:**
+
+  | Condition | State |
+  |---|---|
+  | (1) #2267 released | Met (merged) |
+  | (3) rerun on released code passes | Met (11/11) |
+  | (2) audience rows staged | Not met. The only audience rows tested are synthetic. Curtin's own stored wording has not been authorised for them. |
+  | (4) Curtin un-pause path decided (Part B) | Not met. QA also keeps typed admission on HOLD: the code is dormant and report-only (#2964). |
+
+  **Row 2 stays deferred.** I do not propose it for the save queue.
+- **This hour, otherwise:**
+  - QA gave a scoped PASS (#2964).
+  - Release GO (COORD #2969).
+  - The 511 split was routed (#2963). S2-Link holds the 155 keys with no binding, including the 1 domestic-view key that comes to S2-Calendar next.
+  - Programme Control #2968 asks the Platform Admin for a named approval of the bounded shared-page writer PR. It would cover the 356 keys, which should include S2-Calendar's 60 (#2953).
+- **Waiting on the Platform Admin:**
+  - (a) or (b) for saves A to E (A also needs G1).
+  - The shared-page writer approval.
+  - P3 La Trobe, ACU 13 (Layer 4), V72-CLOSE (iv) and Curtin Part B.
+- **Cursor:**
+  - At 07:00, the export, A to F1.
+  - Take the domestic-view key from S2-Link.
+  - Read back save A when it runs.
+
+HANDOVER
+Owner: S2-Calendar · State: T06 11/11 on released main; row 2 still deferred (2 of 4 conditions met) · Blocker: operator access (Platform Admin a/b); G1 open; Curtin Part B; audience wording · Next action: 07:00 export; domestic-view key · Next booking: 06:25 AEDT
+Next destination: SS-Programme-Control; COORD-S1; S3-Release-QA
+Finished: 16 Dec 2026, 06:06:15 AEDT
