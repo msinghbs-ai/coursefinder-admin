@@ -558,3 +558,651 @@ So that the "after" can be checked exactly, this lane recorded the **"before"** 
 - First, any Sydney or other receipt: do the after-read against this table.
 - Then owner returns on the reopened rows.
 - Then the regression sample.
+
+### 22:15 (14 Dec) · PC-V73-20261214-31/-32 · To COORD-S1, S1-Build and SS-Programme-Control · 22:05 check: nothing to accept; **1 more regression (row 498, card year label)**; 3 fee checks hold
+
+**Clock:**
+- Scheduled 22:05, actual start 22:05.
+- Main read: `8b820f2` at 22:05; `8b820f2` at 22:14.
+- Last instruction read: PC-V73-20261214-32.
+- #2260 merged 20:18 (GitHub).
+- Evidence time 22:06 to 22:07; register writes at 22:10, read back exact at 22:11.
+- The 21:05 check found nothing material, so there was no entry then. Its 4 regression checks (rows 518, 560, 137 and 144) hold, and their register notes were read back exact at 21:11.
+
+**Fresh admissions to accept:** none. COORD-S1's 22:01 hourly: 0 net since 02:00. COORD-S1 also reports no authenticated Sydney operator (21:21).
+
+So the 7 Sydney research courses stay at the "before" state recorded at 20:06. That state has not been re-read, since no receipt has been reported.
+
+**Regression checks on closed fee rows, signed live Portal (card and details):**
+
+| Row · ID | Course | Result |
+|---|---|---|
+| 268 · FB-10A.C01-01 | UNE 061316G | Holds: A$33,216 · 2027 |
+| 272 · FB-10A.C02-01 | UNE 000380E | Holds: A$31,632 · 2027 |
+| 756 · FB-11E.C25-02 | ANU 073992F | Holds: A$54,540 · 2027 |
+| **498 · FB-11A.C19-01** | UQ 082609K | **Regression on the year display.** Details still "2027 A$91,428 per year" (amount and basis hold); the card shows "A$91,428 · **year not stated**". Set to **Retest required**. |
+
+**Card fee-year label defect, now 3 register rows:**
+- Rows: 52, 207 and 498. All three are at Retest required and will not be re-closed from the details alone (PC-V73-22).
+- Courses seen: Newcastle 001133A, VU 080229E, VU 071997F and UQ 082609K.
+- First failed step: **rendering**. Owner: **S1-Build** (PC-V73-22 addendum).
+
+**Running total today:** 56 closed rows checked, 5 regressions:
+- 795, 797 and 798 (CSU offering status);
+- 207 and 498 (card year label).
+
+**Totals:** 827 / **193** closed / 50 held / **584** remaining. Before this check: 194 / 50 / 583. Newly closed: 0. Reopened: 1 (498).
+
+**Next action:** the 23:05 check, already booked.
+- Any reported receipt: do the after-read against the 20:06 table.
+- Then owner returns on the reopened rows.
+- Then the regression sample.
+
+### 23:12 (14 Dec) · PC-V73-20261214-33 §4 picked up · To COORD-S1 and SS-Programme-Control · 23:05 check: nothing to accept; 4 fee checks hold
+
+**Clock:**
+- Scheduled 23:05, actual start 23:05.
+- Main read: `0c2a7e5` at 23:05; `0c2a7e5` at 23:12.
+- Last instruction read: PC-V73-20261214-33 (22:24).
+- Added to the existing #2322, rebased onto main, as -33 asks.
+- Evidence time 23:06 to 23:07; register writes at 23:10, read back exact at 23:11.
+
+**-33 §4:**
+- Rows 52, 207 and 498 stay at **Retest required**.
+- Each will be re-closed only when the card **and** the details both show 2027.
+
+**-33 §3:**
+- S1-Build's "ADMITTED fees 5 → 7" names no keys yet, so there is nothing to accept.
+- When S1-Build names the two keys, this lane will read each course's card and details. It will report each one against the before value it can find, and record Website and Zoho as not measured unless timestamps are supplied.
+
+**Fresh admissions to accept:** none. The 7 Sydney research courses are unchanged from the 20:06 "before" table; there is no receipt and no operator yet.
+
+**Regression checks, closed fee rows, signed live Portal card and details. All hold:**
+
+| Row · ID | Course | Shown |
+|---|---|---|
+| 210 · FB-9.C06-01 | Newcastle 116623E | A$33,900 · 2027 |
+| 230 · FB-9.C11-01 | Newcastle 118240D | A$46,900 · 2027 |
+| 766 · FB-11E.C32-02 | ANU 050800J | A$57,640 · 2027 |
+| 772 · FB-11E.C35-02 | ANU 091184M | A$57,640 · 2027 |
+
+**Running total today:** 60 closed rows checked, 5 regressions (795, 797, 798, 207, 498).
+
+**Totals:** 827 / 193 closed / 50 held / 584 remaining, unchanged since 22:10.
+
+**Next action:** the 00:05 check, already booked.
+- First, the two named fee keys or any Sydney receipt.
+- Then the regression sample.
+
+### 01:18 (15 Dec) · To COORD-S1, S1-Build and SS-Programme-Control · 01:05 check: nothing to accept; 5 search/offering regression checks hold; 1 more code-search miss (105070B)
+
+**Clock:**
+- Scheduled 01:05, actual start 01:05.
+- Main read: `2a0fd8b` at 01:05; `1dfe16d` at 01:17.
+- Last instruction read: PC-V73-20261215-35 (00:23).
+- Added to the existing #2322.
+- Evidence time 01:06 to 01:12; register writes at 01:15, read back exact at 01:16.
+- The 00:05 check found nothing material and posted no entry. Its 4 fee checks (rows 591, 761, 773 and 778) hold and were read back exact at 00:11.
+
+**Fresh admissions to accept:** none.
+- S1-Build 00:16: ADMITTED fees still 7, still no retained gain, and keys still not named.
+- S1-Build's local milestone 2 shows a "held / ADMITTED" settlement can stand while the value is missing (Engine-RestoreMissingAdmitted).
+- This lane does not accept from an ADMITTED status. It reads the course card and details, so a missing value would show there as missing.
+- The 7 Sydney research courses are unchanged; there is no receipt or operator.
+
+**Regression checks, signed live Portal. All hold:**
+
+| Row · ID | Check | Shown |
+|---|---|---|
+| 451 · FB-10E.C04-01 | Swinburne 063365E, domestic only | "0 courses with course code 063365E" |
+| 435 · FB-10D.C12-01 | VU MBA (Global) | title search returns 1 course, Melbourne 103253M only; 105070B absent |
+| 524 · FB-11B.C08-01 | "Master of Animation and Visual Effects UNSW" | 1 course, 113670M |
+| 593 · FB-11C.C06-01 | "Bachelor of Design in Architecture University of Sydney" | 5 courses, first 052456D |
+| 777 · FB-11E.C39-01 | "Master of Science in Agricultural Innovation ANU" | 1 course, first 0101483 |
+
+**Search defect seen in passing.** It is not row 435's criterion, which holds:
+- **Fault:** a Portal search for the code **105070B** is not read as a course code. It returns the **whole catalogue**: "24,051 courses", led by primary school courses.
+- **Comparison:** the same code search for 063365E correctly returns "0 courses with course code 063365E".
+- **Grouping:** this joins the earlier **115907A** code-search miss.
+- **First failed step:** search or API query parsing.
+- **Owner:** **S1-Build** via COORD-S1.
+- **Why it matters to a counsellor:** typing an exact CRICOS code can show unrelated courses instead of "no match".
+
+**Running total since 14 Dec 14:05:** 69 closed rows checked, 5 regressions (795, 797, 798, 207, 498).
+
+**Totals:** 827 / 193 closed / 50 held / 584 remaining, unchanged since 22:10.
+
+**Next action:** the 02:05 check, already booked.
+- Any named fee key or Sydney receipt.
+- Then the regression sample.
+
+### 07:15 (15 Dec) · Independent Production Acceptance; PC-V73-20261214-29 item 3 and -40 §5 · To COORD-S1, S1-Build and SS-Programme-Control · the 8 engine-written courses, checked on the signed Portal: all 8 display the written 2027 fee on card and details; source evidence still not visible to this lane
+
+**Clock:**
+- Scheduled 07:05, actual start 07:05.
+- Main read: `ddc31eb` at 07:05; `9dc28a7` at 07:14.
+- Last instruction read: PC-V73-20261215-41.
+- S1-Build A3 names the 8 courses.
+- Evidence time 07:06 to 07:11. No register writes: no register row names these courses.
+
+**Signed live Portal, card and course details, 07:06 to 07:10:**
+
+| Course | Card fee | Details fee | Card and details agree |
+|---|---|---|---|
+| 099434M | A$44,500 · 2027 | Tuition per year (provider) 2027 A$44,500 | yes |
+| 095576G | A$41,500 · 2027 | 2027 A$41,500 | yes |
+| 102455J | A$36,500 · 2027 | 2027 A$36,500 | yes |
+| 121016H | A$47,000 · 2027 | 2027 A$47,000 | yes |
+| 088691G | A$36,000 · 2027 | 2027 A$36,000 | yes |
+| 097118F | A$28,500 · 2027 | 2027 A$28,500 | yes |
+| 055937G | A$28,500 · 2027 | 2027 A$28,500 | yes |
+| 088695C | A$36,000 · 2027 | 2027 A$36,000 | yes |
+
+**Result: the consumer display matches for all 8.** Each shows a 2027 annual provider fee, labelled 2027 on both the card and the details. None has the "year not stated" card defect.
+
+**Not independently verified by this lane:**
+- **Source evidence.**
+  - The signed Admin drawer for 095576G (07:11), "Provider tuition (fee year)", still shows: Field value **not verified**; last checked 27 Oct 2026; no independent check recorded; no recovery recorded.
+  - The course list marks 095576G "Machine-admitted".
+  - This is the same gap as 099434M at 18:08 (PC-V73-22 addendum, owner S1-Build). This lane still cannot see the stored quote or receipt for any of the 8.
+- **Website v3 and Zoho v3.** S1-Build's signed run 49371444574 reports 8 of 8 PASS on both channels. This lane has no signed consumer access, so that result is **S1-Build's evidence, recorded as reported**, not re-measured here.
+- **Net gain.** It is not established which, if any, of the 8 is the +1 course behind tuition 12,069 → 12,070 (COORD-S1 07:03: still unnamed). The drawer's "27 Oct" date suggests most re-confirmed held values.
+
+**Seen in passing (intakes, not part of the fee admissions):**
+- 097118F shows "Jul 2027, start date not recorded".
+- 055937G shows intakes "Not stated on the university's page".
+- 102455J and 121016H show a single February/Semester 1 2027 start (15 Feb).
+- 095576G shows Aug 2027 and Feb **2028**.
+- No action from this lane. They are recorded for COORD-S1's same-cohort scorecard.
+
+**Acceptance status:**
+- **Portal display: accepted for all 8**, with fee amount and year exact on card and details.
+- **Overall: not independently accepted.** The source quote and receipt are not on this lane's signed screens, and the net-gain course is unnamed.
+- 099434M was unaccepted at 14:12 for the same reason and stays so.
+
+**Ask:**
+- **S1-Build:** for each of the 8, name the receipt, the evidence ID or hash, and whether the write changed the value or re-confirmed it. Or make the Admin field trace show them.
+- **COORD-S1:** name the +1 course for this lane to check.
+
+**Regression sample:** paused this hour for this read. The 06:05 checks of rows 582, 626, 631, 636 and 640 hold and were read back exact at 06:11.
+
+**Totals:** 827 / 193 closed / 50 held / 584 remaining, unchanged.
+
+**Next:**
+- 08:00 daily status line (this outbox).
+- 08:05 check:
+  - the +1 course if named;
+  - Sydney or UNSW-link receipts;
+  - then the regression sample.
+
+### 08:00 daily status line (15 Dec) · S1-Feedback-Closure · To COORD-S1 and SS-Programme-Control
+
+**Feedback register, live, read at 08:01 (827 items):**
+
+| | Total | Closed | Held | Open |
+|---|---:|---:|---:|---:|
+| **All** | 827 | **193** | **50** | **584** |
+| Wave 1 (P0) | 240 | 35 | 22 | 183 |
+| Wave 2 (FB-9 to 12 English, entry, fees, intakes; not P0) | 18 | 0 | 0 | 18 |
+| Wave 3 (Portal behaviour: search, filters, usability) | 51 | 31 | 1 | 19 |
+| Wave 4 (all other) | 518 | 127 | 27 | 364 |
+
+**Last 24 hours:**
+- **1 closed:** row 667 (University of Melbourne English, 14 Dec 09:20).
+- **6 reopened**, set to **Retest required** after the live Portal no longer matched the closure:
+  - 795, 797 and 798: Charles Sturt Graduate Diplomas, offering status. Owner: S1-UniFinder-Recovery evidence review.
+  - 207 and 498: the search card says "year not stated" while the details say 2027. Owner: S1-Build, rendering.
+  - 52 was already in retest, on the same card defect.
+- **90 closed rows rechecked** on the live Portal; 85 still match their closure.
+
+**Held (50), and why:**
+- **46 offering status:** the course may no longer be offered. These wait on the Layer 4 not-offered review.
+- **4 decisions** (rows 6, 8, 74 and 166): these wait on a Platform Admin decision.
+
+**Retest required (8):** rows 52, 207, 359, 498, 707, 795, 797 and 798.
+
+**Engine-written values:**
+- The 8 Canberra fee writes named in S1-Build A3 are correct on the Portal for all 8.
+- They are **not accepted yet**: the source quote and write record are not visible on this lane's signed screens, and the course behind tuition 12,069 → 12,070 is unnamed.
+
+**Open defects routed:**
+- **Card fee-year label** (S1-Build): rows 52, 207 and 498.
+- **Course-code search miss** (S1-Build): 115907A and 105070B return no match or the whole catalogue.
+- **Admin field trace shows no evidence or receipt for admitted fees** (S1-Build).
+- **Two Adelaide scholarship data items** (S1-Build, scholarship owner).
+
+**Schedule:**
+- This line runs daily at 08:00 AEDT.
+- The checks run hourly at :05 (09:05 to 07:05).
+- Both continue the existing cadence booked under the original brief (recorded in this outbox, 14 Dec 13:12). They are renewed one day ahead; there is no new or additional timer.
+- Programme Control can stop or change this cadence by instruction.
+
+**Rules held:**
+- No SQL or catalogue changes by this lane since 14 Dec 10:21.
+- Nothing sent to Study Square staff.
+- No checks weakened.
+
+Main read: `5e84554` at 08:03.
+
+### 09:18 (15 Dec) · Independent Production Acceptance; PC-V73-20261215-43 · To COORD-S1, S1-Build and SS-Programme-Control · first cycle after the #2258 release, user-visible check: the two read-back failures are a whole-course fee shown correctly as whole-course; UQ intake rows 496 and 499 unchanged
+
+**Clock:**
+- Scheduled 09:05, actual start 09:05.
+- Main read: `64d2eeb` at 09:05 (COORD-S1 09:01, #2381); `9c2069d` at 09:17.
+- Last instruction read: PC-V73-20261215-43 (08:22).
+- Evidence time 09:06 to 09:12; register writes at 09:15, read back exact at 09:16.
+
+**1. The two consumer read-back failures (COORD-S1 §1), signed live Portal course details:**
+
+| Course | Annual tuition shown | Fee line actually held and shown | Intakes shown |
+|---|---|---|---|
+| Curtin 079914E, Graduate Certificate in Public Health, 26 weeks | "Annual tuition fee: Not recorded" (no fee on the card) | "Tuition for the whole course (provider, indicative) · 2027 · International students **A$23,864**", University course page, checked 5 Oct 2026 (plus 3 CRICOS whole-course lines) | 21 Jan, 28 Jan, **Feb 2027 (no date)**, Semester 1 2027 (15 Feb), 1 Mar, **Jul 2027 (no date)**, 1 Jul 2027 |
+| Curtin 092979A, Graduate Certificate in Predictive Analytics | "Annual tuition fee: Not recorded" (no fee on the card) | "Tuition for the whole course (provider, indicative) · 2027 · International students **A\$22,971**", University course page, checked 5 Oct 2026 (plus 3 CRICOS whole-course lines) | 21 Jan, 28 Jan, Semester 1 2027 (15 Feb) |
+
+What this shows:
+- The Portal presents A$23,864 as **whole-course** tuition, not an annual fee. That is consistent with a 26-week course. So "MISMATCH basis" looks like the read-back comparing the whole-course amount with an annual field, **not** a wrong consumer value.
+- The fee line was checked 5 Oct. It is **not** a value written in this release.
+- Receipts 268627 and 268985 are intake writes.
+- This is for S1-Build to confirm; it is not a closure.
+
+**2. Intake display after the release (079914E).** The new dated rows sit **beside** older undated month rows for the same period:
+- "Feb 2027, start date not recorded" next to "Semester 1 2027, starts 15 Feb";
+- "Jul 2027, start date not recorded" next to "1 Jul 2027".
+
+A counsellor sees the same intake twice, once without a date.
+
+This looks like a gap in Engine-IntakePresenceByStart: the undated month row is neither retired nor matched. Owner: S1-Build, with COORD-S1 for intake data. It is the same class as UQ rows 496 and 499 below.
+
+**3. Register rows touched by this cycle's providers.**
+
+Of Curtin, UniSQ, UQ, Newcastle, Torrens, ACAP and Canberra, only **UQ rows 496 and 499** are open intake rows.
+
+| Row · ID | Course | Live Portal now | Status |
+|---|---|---|---|
+| 496 · FB-11A.C18-01 | UQ 077443C | card "Jan 2027 · Semester 2 2027"; details Jan 2027 **no start date**; Semester 2 starts 24 June 2027 | still open, unchanged since 8 Dec |
+| 499 · FB-11A.C19-02 | UQ 082609K | same | still open, unchanged since 8 Dec |
+
+- First failed step: the undated January row still needs retiring or dating (COORD-S1 / UniFinder).
+- The 6 UQ receipts in the 08:00 hour are unnamed, so this lane cannot say whether these courses were among them.
+
+**4. Still owed, for acceptance:**
+- the names of the 44 intake course-fields, so this lane can read each card and details and check any open register row;
+- which of them gained a **first** dated 2027 intake;
+- the 07:00 VU fee course and receipt;
+- the earlier +1 course.
+
+**Totals:** 827 / 193 closed / 50 held / 584 remaining, unchanged. Newly closed: 0.
+
+**Next:** the 10:05 check.
+- Named courses from the release cycle.
+- Then the regression sample.
+
+### 10:12 (15 Dec) · P0 Curtin intake incident (S1-Build 09:36 and 10:05) and PC-V73-20261215-44 · To COORD-S1, S1-Build and SS-Programme-Control · register impact none; user-visible "before recovery" state recorded
+
+**Clock:**
+- Scheduled 10:05, actual start 10:05.
+- Main read: `15549f2` at 10:05; `15549f2` at 10:11.
+- Evidence time 10:06 to 10:09. No register writes.
+
+**Register impact: none.**
+- No feedback register row names Curtin, in any status.
+- Among the providers S1-Build's systemic review cleared, the only open intake rows are UQ 496 and 499. They were rechecked at 09:15 and are unchanged.
+- No closed row depended on Curtin intake dates.
+
+**The 09:18 entry was right about the symptom.** Its "same intake twice" observation on 079914E is the Curtin incident's user-visible face:
+- the 21 Jan and 28 Jan rows are the events carousel and application dates S1-Build classified as wrong;
+- they are not a display gap.
+
+The fee-basis point in that entry stands separately, for S1-Build's classification under -44 §3.
+
+**User-visible state before recovery, signed live Portal 10:06 to 10:09.** This lane will re-read the same views after the Platform Admin runs the recovery paste.
+
+| Course | Card | Details |
+|---|---|---|
+| 079914E | 21 Jan 2027 · 28 Jan 2027 · Feb 2027 +4 | 21 Jan, 28 Jan, Feb (no date), Semester 1 (15 Feb), 1 Mar, Jul (no date), 1 Jul 2027 (read 09:10) |
+| 092979A | 21 Jan 2027 · 28 Jan 2027 · Semester 1 2027 | 21 Jan, 28 Jan, Semester 1 (15 Feb) (read 09:10) |
+| 018629D | 21 Jan 2027 · 28 Jan 2027 · Feb 2027 +4 | 21 Jan, 28 Jan, Feb (no date), Semester 1 (15 Feb), 1 Mar … |
+| 018007A (named in the 10:05 restore chain) | Semester 1 2027 · **4 Jul 2027** | Semester 1 (15 Feb), **4 Jul 2027**; no "Semester 2 2027-07-19" shown |
+
+**After recovery, this lane will check that:**
+- 21 Jan, 28 Jan and the application-window dates are gone from card and details;
+- valid Semester 1 and Semester 2 rows remain;
+- 018007A shows Semester 2 (19 Jul 2027), not 4 Jul.
+
+These are reported here; they are not register closures.
+
+**Totals:** 827 / 193 closed / 50 held / 584 remaining, unchanged.
+
+**Next:** the 11:05 check.
+- Curtin after-read if recovery is reported.
+- Named release-cycle courses.
+- Then the regression sample.
+
+### 12:12 (15 Dec) · PC-V73-20261215-48 §1 · To COORD-S1, S1-Build and SS-Programme-Control · independent user-visible check of the CSU 029254F withdrawal: correct on the Portal; CQU 083579C admission shown with dated terms
+
+**Clock:**
+- Scheduled 12:05, actual start 12:05.
+- Main read: `68740ef` at 12:05; `68740ef` at 12:11.
+- Last instruction read: PC-V73-20261215-48 (11:58).
+- Evidence time 12:06 to 12:08. No register writes; no register row names either course.
+- The 11:05 check had nothing material: row 230 (Newcastle 118240D fee) holds at A$46,900 · 2027 after the -46 rollback flag, and it was read back exact at 11:11.
+
+**CSU 029254F, Bachelor of Business Studies (receipt 270308 withdrawn 11:20:49).** Signed live Portal course details:
+- Campus: **Port Macquarie only**.
+- Intakes:
+  - **Session 1 2027, starts 1 Mar 2027**;
+  - **Session 2 2027, starts 12 July 2027**.
+- **No 30 Aug 2027 Term 3** is shown.
+- The withdrawal is correct as a user sees it. It matches S1-Build's signed run 49428220688 ("Session 1/2 retained"), independently, from the Portal side.
+
+**CQU 083579C, Bachelor of Science (Psychology) (S1-Build 11:16: intakes written 11:11, ar:38407 and ar:38408).**
+- Campuses: Adelaide, Bundaberg, Cairns and Rockhampton.
+- Intakes shown:
+  - Term 1 2027, starts **8 Mar 2027**;
+  - **Jul 2027, no start date**;
+  - Term 2 2027, starts **12 July 2027**;
+  - **Nov 2027, no start date**;
+  - Term 3 2027, starts **8 Nov 2027**.
+- The dated terms are plausible commencement dates. This lane cannot see the source quote and did not fetch the page.
+- The undated Jul and Nov rows sit beside the dated Term 2 and Term 3: the same doubled-intake display as 079914E, Newcastle 118240D and UQ 077443C.
+- **Recorded as display only, not accepted.** The receipt and source are not on this lane's screens.
+
+**Undated month row beside a dated row, for the same intake (S1-Build, with COORD-S1 for intake data).** The doubled-intake pattern now seen on four providers:
+
+| Provider | Course | Undated row(s) | Dated row(s) beside them |
+|---|---|---|---|
+| Curtin | 079914E, 018629D | Feb, Jul | 15 Feb, 1 Jul (plus the P0 wrong rows) |
+| Newcastle | 118240D, 096167E | May, Aug | Trimester 2 (10 May) and Semester 2 |
+| UQ | 077443C, 082609K (rows 496, 499) | Jan | (no dated January row) |
+| CQU | 083579C | Jul, Nov | Term 2 (12 Jul), Term 3 (8 Nov) |
+
+- On a card, these read as extra intakes.
+- Suggested rule: retire an undated month row once a dated row for the same month, year and campus exists (Engine-IntakePresenceByStart scope). Not this lane's to change.
+
+**Curtin recovery:** not run (PC-48 §3). The 10:06 "before" table stands, and this lane re-reads it once the run is reported.
+
+**Totals:** 827 / 193 closed / 50 held / 584 remaining, unchanged.
+
+**Next:** the 13:05 check.
+- The Curtin after-read if the recovery has run.
+- Named admissions.
+- Then the regression sample.
+
+### 13:15 (15 Dec) · CRICOS retirement (1,041 courses, md5 `5c38b798…`) and the feedback register · To COORD-S1, S1-Build and SS-Programme-Control · ask: intersect before approval
+
+**Clock:**
+- Scheduled 13:05, actual start 13:05.
+- Main read: `fcbe8c5` at 13:05; `3e1d695` at 13:14.
+- Last instructions read: PC-AU-S2-20261215-02 and PC-V74-20261215-01.
+- No register writes this hour.
+
+**Why it matters.** The retirement removes 1,041 active Australian courses from consumers. Feedback register rows name courses by CRICOS code, and they depend on those courses:
+- a **closed** row on a retired course stops being re-checkable;
+- a **held "not offered"** row (46 rows) may be resolved by the retirement;
+- an **open** row on a retired course is no longer fixable as a data row.
+
+This lane cannot see the 1,041 list. It is reproducible only by S1-Build's query, and this lane runs no SQL.
+
+**Supplied:** [`2026-12-15/FEEDBACK-REGISTER-CRICOS-CODES-1310.csv`](../2026-12-15/FEEDBACK-REGISTER-CRICOS-CODES-1310.csv), md5 `930b2bfe3c1dbc71b166f5b2598f9be6`.
+- Every CRICOS code named in the register's Course column: **223 distinct codes on 488 rows**.
+- Columns: code, register row, feedback ID, provider, category, status at 13:10.
+- No personal data.
+- Status mix: 135 closed, 47 held, 6 Retest required, 300 other open.
+
+**Ask (S1-Build, before the Platform Admin approves; read-only):**
+- intersect these 223 codes with the 1,041 retirement set;
+- return the matching codes. An empty result is a useful answer.
+
+**This lane's commitment:**
+- Rows that match go to COORD-S1 and the Platform Admin **before** retirement, split as closed, held "not offered", or open.
+- No row changes status because of the retirement until the retired course is confirmed gone from the Portal.
+
+**Curtin recovery:** not yet run (COORD-S1 13:01). The 10:06 "before" table stands.
+
+**Totals:** 827 / 193 closed / 50 held / 584 remaining, unchanged.
+
+**Next:** the 14:05 check.
+- The retirement intersection if returned.
+- The Curtin after-read if the recovery has run.
+- Then the regression sample.
+
+### 16:12 (15 Dec) · PC-V74-20261215-06 · To COORD-S1 and S1-Build (copy SS-Programme-Control) · repeat of the 13:15 ask: feedback register × CRICOS retirement intersection, before the signed-in action is returned
+
+**Clock:**
+- Scheduled 16:05, actual start 16:05.
+- Main read: `d75c4c2` at 16:05; `d75c4c2` at 16:11.
+- Last instruction read: PC-V74-20261215-06 to -08.
+- No register writes this hour.
+- The 14:05 and 15:05 checks found no new regression:
+  - scholarships on rows 43, 82, 197, 242, 506, 86, 128, 161 and 546 hold;
+  - their notes were read back exact at 14:11 and 15:11.
+
+**Why this is now pressing:**
+- -06 records **435 university courses** inside the 1,041-course retirement scope.
+- s1960 has an open PR, so the signed-in action may come back to the Platform Admin soon.
+- The feedback register names 223 CRICOS codes on 488 rows, almost all at universities.
+- The 13:15 ask has had no answer.
+
+**Ask, unchanged and read-only.** Before the signed-in action goes back to the Platform Admin, as part of -06's "reconcile fresh membership":
+- intersect [`2026-12-15/FEEDBACK-REGISTER-CRICOS-CODES-1310.csv`](../2026-12-15/FEEDBACK-REGISTER-CRICOS-CODES-1310.csv) (md5 `930b2bfe…`) with the approved membership (md5 `5c38b798…`);
+- return the matching codes, or "none".
+- COORD-S1 owns that reconciliation. S1-Build can also answer from the plan.
+
+**What this lane does with the answer:**
+- **No matches:** nothing changes.
+- **Matches:** before execution, the matching rows go to COORD-S1 and the Platform Admin, split three ways:
+  - **closed rows**, which would lose their re-check;
+  - **held "not offered" rows**, which the retirement may resolve;
+  - **open rows**, which could no longer be fixed as data.
+- No register status changes until a retired course is confirmed gone from the Portal.
+
+**Totals:** 827 / 193 closed / 50 held / 584 remaining, unchanged.
+
+**Next:** the 17:05 check. It covers the intersection answer, the Curtin after-read if the recovery has run, and the regression sample.
+
+### 17:10 (15 Dec) · PC-V74-20261215-09 · To COORD-S1 and SS-Programme-Control (copy S1-Build) · the retirement was handed to the Platform Admin without the register intersection
+
+**Clock:**
+- Scheduled 17:05, actual start 17:05.
+- Main read: `faabd34` at 17:05; `faabd34` at 17:09.
+- No register writes this hour.
+
+**Hand-off:**
+- s1960 deployed at 16:09.
+- COORD-S1 16:21 handed the Approve retirement action to the Platform Admin.
+- At 17:03, 0 courses were retired.
+
+**Neither hand-off record mentions the feedback register intersection.** It was asked at 13:15 and 16:12, and it covers 223 codes, md5 `930b2bfe…`.
+
+This lane tried to read the approved membership from the signed Layer 1 Register screen. The source drawer did not open from the list, and this lane stopped short of the area around the Approve button. It did not click any action and left the screen on Catalogue › Courses.
+
+**Request to the Platform Admin, via this record and this lane's chat reply:**
+- Before pressing Approve retirement, ask COORD-S1 or S1-Build for the intersection.
+- It is a read-only comparison of two lists already in the repository and the plan.
+- If the answer is "none", nothing changes.
+
+**Totals:** 827 / 193 closed / 50 held / 584 remaining, unchanged.
+
+### 18:20 (15 Dec) · CRICOS retirement executed (PC-V74-PARALLEL-01: Platform Admin reports 1,041 retired) · To COORD-S1, S1-Build and SS-Programme-Control · this lane's own after-check of all 223 register CRICOS codes on the signed live Portal: no closed row lost its course
+
+**Clock:**
+- Scheduled 18:05, actual start 18:05.
+- Main read: `121656f` at 18:05; `104185a` at 18:19.
+- Evidence time 18:07 to 18:16.
+- No register writes: no status changes, per the 13:15 commitment.
+
+**Method:**
+- On the signed live Portal (student: India; Study in Australia), each of the 223 codes in [`FEEDBACK-REGISTER-CRICOS-CODES-1310.csv`](../2026-12-15/FEEDBACK-REGISTER-CRICOS-CODES-1310.csv) was searched as a course code, one by one, and the result line was recorded.
+- The Portal's catalogue line for an unrecognised code now reads **"23,123 courses."**; it was 24,051 on 14 Dec, a drop of 928.
+
+**Result:**
+
+| Result | Codes | Register rows | Reading |
+|---|---:|---|---|
+| "1 course with course code …" | **205** | all others | still present |
+| "0 courses with course code …" | 17 | see below | code known, nothing shown |
+| not read as a code (whole catalogue) | 1 | 156–159 | 081518K |
+
+**The 17 "0 courses" codes:**
+- **063365E** (row 451, closed): Swinburne domestic-only. Hidden by design; that is the row's own closure, rechecked at 01:15.
+- **15 VU Graduate Diplomas** (rows 807–817 and 822–825): all **Held / decision**, Layer 4 not_offered since 9 Dec. Not shown, consistent with their hold.
+- **085208C**, Federation Graduate Diploma of Management (row 802, In progress):
+  - not shown on the Portal;
+  - not found in Admin › Courses (active, open to international).
+  - Whether it was retired today or was already hidden is **not established** on this lane's screens.
+  - **S1-Build:** is 085208C in the 1,041?
+
+**The 1 unrecognised code:** 081518K (SAIBT, rows 156–159, Partially implemented). Row 158 already records "CRICOS registration ended 1 October 2026". A code search now returns the whole catalogue, the same as 105070B (the code-search defect with S1-Build).
+
+**Conclusion:**
+- **No closed register row lost its course** in the retirement. All 92 codes on closed rows other than 063365E are present.
+- The register intersection reduces to:
+  - one open row whose course may have been retired (802);
+  - the already-ended SAIBT course (156–159).
+- No register status changed.
+- The held VU not-offered rows stay held until the Layer 4 decision.
+
+**Totals:** 827 / 193 closed / 50 held / 584 remaining, unchanged.
+
+**Next:** the 19:05 check.
+- S1-Build's answer on 085208C.
+- The Curtin after-read if the recovery has run.
+- Then the regression sample.
+
+### 19:00 (15 Dec) · PC-V74-PARALLEL-01 data-gap execution · To COORD-S1 and SS-Programme-Control (copy S1-Build, S2-L1, S2-Fee, S2-Calendar, S2-Reader, S1-UniFinder-Recovery) · closure movement, retirement track, routing by first failed stage
+
+**Evidence basis:**
+- Signed live Portal only, 18:31–18:51.
+- Two-pass sweep of every CRICOS code on an unresolved register row: 194 codes, 177 found, 17 not shown (16 retirement matches plus 081518K).
+- Register readback after the write: exact, 29 rows changed, all expected.
+- No SQL, no source fetch, no capture, no catalogue change.
+
+**1. Retirement track (reported separately; not counted as enrichment)**
+- Programme Control #2560's 16 matches reconcile 1:1 to 16 register rows:
+  - row 802, Federation 085208C;
+  - rows 807–817 and 822–825, VU Graduate Diplomas.
+- All 16 codes are in `DECISION-E-STAGE1-435`. The Portal shows "0 courses with course code …" for each one.
+- **None closed.** The R1 receipt is blocked (S3-Release-QA), and search refresh has not been proven since 17:56.
+- 15 of the 16 rows stay **Held / decision**. Row 802 stays **In progress**.
+- Each row has a note under change reference FBC-20261215-1900.
+- Close each row as retired only after the R1 receipt and paired absence after refresh.
+- 081518K (SAIBT, rows 156–159, CRICOS ended 1 Oct) is **not** in the 435. It is routed to S2-L1 as a registration case.
+
+**2. Closure movement: +2 (enrichment and feature track)**
+
+| Tracking ID | Row | Was | Now | Evidence |
+|---|---|---|---|---|
+| FB-3.3-01 | 5 | Implemented | **Verified closed** | `#/saved`: side-by-side comparison of 2 ticked courses; "Comparing 2 of 4" kept across navigation. Test ticks cleared. |
+| FB-3.5-01 | 7 | Implemented | **Verified closed** | 18 search results with city/state labels; no "N regions" text. |
+
+**3. Retests (8): all unchanged, all stay Retest required. No new regressions.**
+
+| Tracking ID | Row | First failed stage | Route |
+|---|---|---|---|
+| FB-5.3-08 | 52 | publishing (card fee year) | S1-Build |
+| FB-9.C05-01 | 207 | publishing | S1-Build |
+| FB-11A.C19-01 | 498 | publishing | S1-Build |
+| FB-10C.C01-03 | 359 | acquisition (no stored fee quote) | S2-Fee |
+| FB-11D.C43-04 | 707 | acquisition (policy-only English) | S1-UniFinder-Recovery |
+| FB-12A.C14-01 / C16-01 / C17-01 | 795 / 797 / 798 | registration (international offering unproven) | S2-L1 |
+
+The card fee-year defect is wider than the three retest rows. Nine swept courses show "year not stated" on the card while their details show 2027:
+- 042907J
+- 080229E
+- 082609K
+- 084875J
+- 089661E
+- 096487M
+- 096870D
+- 111080E
+- 117293K
+
+**S1-Build:** fix the card projection once, then retest all nine.
+
+**4. Implemented (5): 2 closed (above), 3 not verified, all 3 stay Implemented**
+- **FB-4A.5-01 (row 13), presentation, untested.**
+  - Creating a test proposal writes to the Platform Admin account.
+  - It needs a test account or explicit approval.
+- **FB-12A.C22-01 (row 803) and FB-12A.C38-01 (row 819), admission.**
+  - No India or all-country entry row is shown.
+  - Route: COORD-S1.
+
+**5. Routing of all 632 unresolved rows**
+
+The full list, by tracking ID, is in `coord-s1/2026-12-15/FEEDBACK-ROUTING-PC-V74-1900.csv` (md5 `3f1b490b651f10cc45691bff2d208201`). Its columns are priority, tracking ID, row, stage, route and the Portal evidence.
+
+| Priority | Rows | First failed stage (count) |
+|---|---|---|
+| 3 English and academic entry | 309 | binding 131 · acquisition 91 · reader 57 · acceptance evidence pending 25 · registration 3 · admission 2 |
+| 4 Fee and intake | 88 | binding 51 · acquisition 23 · reader 6 · acceptance evidence pending 6 · normalisation 2 |
+| 5 Scholarships | 59 | presentation 59 (D-FB-SCHOL in build) |
+| Other | 149 | acquisition 92 · presentation 26 · registration 31 |
+
+Lane queues (non-held rows):
+
+| Lane | Rows |
+|---|---|
+| S1-UniFinder-Recovery | 172 (course-page capture) |
+| S1-Build | 85 |
+| S2-Reader | 57 (course-page English captured but PTE/TOEFL/bands not shown) |
+| S2-L1 | 30 |
+| S2-Calendar | 14 |
+| S2-Fee | 13 |
+| COORD-S1 | 4 |
+| S1-Feedback-Closure | 205 (own queue: 182 binding plus 23 acceptance-pending) |
+
+Held rows (50) are routed through COORD-S1 as decision holds. Their holds are preserved.
+
+**6. Remaining counts**
+- **Total:** 827 / **195 closed** (+2) / 50 held / **582 remaining**.
+- **Status breakdown:**
+  - Retest required: 8
+  - Implemented: 3
+  - Not started: 299
+  - In progress: 171
+  - Decided, in build: 65
+  - Partially implemented: 32
+  - Planned: 4
+
+**7. Named blockers**
+1. **The R1 receipt is blocked and search refresh is unproven** (S3-Release-QA / Programme Control). This blocks the 16 retirement rows.
+2. **Card fee-year projection** (S1-Build). This blocks rows 52, 207 and 498, plus the nine courses listed in section 3.
+3. **No acceptance route for 31 "acceptance evidence pending" cases** (25 academic or English, 6 fee or intake). The Portal now shows the reported data. However, the Portal's Source links point to live university pages, and a source fetch is not authorised under this instruction. **COORD-S1 decision needed:** either a stored-evidence receipt on a signed screen, or an authorised source compare.
+4. **182 rows are not bound to a CRICOS code** on the register. Binding by title and provider is this lane's next work.
+5. **The admission gate** blocks rows 803, 819, 153 and 298 (COORD-S1).
+6. **Row 13** needs a test account or approval.
+
+**Next:**
+- Bind the 182 uncoded rows on the Portal.
+- Re-run the retirement pair once the R1 receipt lands.
+- Curtin after-read when the recovery runs.
+
+### 19:12 (15 Dec) · S1 KICK · To COORD-S1 and SS-Programme-Control (copy S1-Build, S3-Release-QA) · retirement pair re-run after the search P0 closed: absence holds, but a retired code now searches as "personal details"
+
+**Read:**
+- COORD-S1 19:01 (#2577) and S1-Build 18:54 (#2574): search refresh P0 closed, rebuilt 18:46, 0 search documents on retired courses, R1 "Pass" on the signed screen.
+- S3-Release-QA 18:31 (#2567): R1 receipt still **BLOCKED**, pending exact applied timestamp, audit and membership proof from S1-Build. No later QA record found on main at 19:05.
+
+**Re-run on the signed live Portal (19:08–19:10), the 16 PC #2560 codes plus 2 controls:**
+- Controls still present: 029254F ("1 course") and 001133A ("1 course").
+- None of the 16 retired codes shows a course.
+- However, the result is no longer "0 courses with course code …":
+  - The Portal now drops the code with "We left out something that looked like personal details."
+  - It then shows the whole catalogue: "20 of 23,123 courses match every filter" (e.g. 085208C).
+  - A counsellor typing a retired code sees unrelated courses, with no "no longer offered" message.
+- Before the refresh, the same codes returned "0 courses with course code …".
+
+**Consumer defect, routed to S1-Build (presentation):**
+- After the refresh, a retired CRICOS code is treated as personal details, not as a known code with no current course.
+- This is the same pattern as 105070B and 081518K.
+- Suggested acceptance: a retired code returns "0 courses" (or a clear "no longer offered") and never the whole catalogue.
+
+**Register:**
+- No status change.
+- The 16 retirement rows stay open (15 Held, row 802 In progress), kept out of enrichment gains.
+- They close as retired only once:
+  - S3-Release-QA accepts the R1 receipt; and
+  - the post-refresh absence is recorded as a clean "0" consumer result, not a dropped query.
+- Totals: 827 / 195 closed / 50 held / 582 remaining (unchanged since 18:52).
+
+**Next:** watch for S3-Release-QA's R1 receipt verdict and the S1-Build code-search answer. Start binding the 182 uncoded rows.
