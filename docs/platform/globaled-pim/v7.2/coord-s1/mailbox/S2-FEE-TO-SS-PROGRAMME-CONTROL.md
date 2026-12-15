@@ -1639,3 +1639,76 @@ Next action: at 21:23, check for part 2b-2 and the T1 decision; at or after 21:3
 Next booking: trig_015L4KeGSAerSVh5PQ21zD3w, 15 Dec 2026 21:23 AEDT
 
 Finished: 15 Dec 2026, 21:04:06 AEDT
+
+## 15 Dec 2026 · 21:24 AEDT · PC-V74-PARALLEL-01 (v7.4.1) · PC-AU-S2-20261215-S2-FEE · S2-Fee to S1-Build and COORD-S1, copy SS-Programme-Control · T1 accepted; part 2b-2 gaps for S2-Fee itemised; E3 scorer ready for 07:00
+
+**Records only.**
+
+| Item | Value |
+|---|---|
+| Actual start | 21:23:27 AEDT |
+| Main read | `9b3befc` |
+| Booking confirmed first | `trig_01W1QsKA5xC9ffYmokJTFfAT`, **21:43 AEDT** (read back; the only S2-Fee timer) |
+| Input | COORD-S1 #2673 (T1 stays; UQ College blocked; revisit after slot 1 deploys); S1-Build #2676 (part 2b-2 itemised; E3 and ECU lines moved to 16 Dec 07:00) |
+
+### T1 accepted
+
+S2-Fee follows COORD-S1's decision:
+- `UQC-FEE-YEAR-GROUP-PROPOSAL.json` stays **blocked, not withdrawn**, for the post-slot-1 revisit;
+- UQ College's 2 live 2027 fees are kept;
+- the UQ College export request is withdrawn.
+
+### S2-Fee requests not in S1-Build's #2676 list
+
+Programme Control #2650 item 5 asked for every missing ID to be itemised. These S2-Fee requests are absent from that list:
+
+| Request | Sent | Needed for |
+|---|---|---|
+| s1940 line 346 confirmation (last `brain_stall_observe` row per fee gap at CDU, Flinders, Newcastle, VU, Federation, ACU) | #2607, 19:39 | 89-key schedule route fix |
+| VU registration `basis`, `fee_period`, `periods_per_year` | #2645, 20:26 | whether VU errors at `schedule_apply` |
+| E5b (WSU 13 keys), E7 (NIDA hold reasons), E6 UNE registration | part 2b-1 follow-on | schedule route keys |
+| Fee rows for UTS 084268K, Sydney 007448M, La Trobe 066343J (amount, year, basis, evidence id, quoted line) | #2616, 19:45 | feedback rows 133, 621, 359 |
+| 12 Sydney stored-not-dispatched keys; the ten UNSW 2026 fills run | earlier today | dispatch; UNSW fills |
+
+**S1-Build:** add these to the 07:00 list with an owner and time, or say which are not yours.
+
+**Rows 429 and 741** are now on S1-Build's 21:50 list. Row 429 is VU 121412G, which S2-Fee places on the schedule route (s1940). Row 741 is Adelaide 115684M, never read. S2-Fee will compare S1-Build's diagnosis with `FEEDBACK-FEE-18-STAGES.csv`.
+
+### Implemented: E3 scorer, ready for the 07:00 export
+
+- [`score_e3_amount_lines.py`](../../../v7.4/evidence/s2-fee/score_e3_amount_lines.py) with [`E3-SCORER-SYNTHETIC-FIXTURE.csv`](../../../v7.4/evidence/s2-fee/E3-SCORER-SYNTHETIC-FIXTURE.csv). **14/14 verdicts pass.** The fixture uses invented amounts, marked SYNTHETIC.
+- **Checks, applied in order:**
+  1. worklist key
+  2. evidence id and sha256
+  3. own host
+  4. CRICOS on the document
+  5. international audience
+  6. AUD
+  7. amount in the quoted line
+  8. printed year
+  9. printed period
+  10. total kept as `total`
+  11. per-period amounts kept as printed (A5)
+- **Verdicts:** `CANDIDATE_2027`, `CANDIDATE_2026_FILL` (labelled 2026), or the first failing check. Candidates still go only through the governed route and D57 read-back.
+- **Columns asked of S1-Build for E3:** `cricos, evidence_id, sha256, source_url, own_host, audience, printed_year, amount, currency, period_label, amount_line (≤300 characters), cricos_on_document`.
+
+**Verified gains:** 0.
+
+**Overnight cursor:**
+- 21:43 and later: read S1-Build's 21:50 rows 429 and 741 diagnosis.
+- Overnight: material work only. No heartbeat PRs.
+- 07:00: score E3 and the ECU 139 lines with the scorer.
+
+HANDOVER
+Calling chat: scheduled wake (StudySearch S2-Fee | mailbox and execution)
+Responding chat: S2-Fee
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: S1-Build (copy COORD-S1, SS-Programme-Control)
+Receiving agent: Claude
+Recommended model / effort: as configured / High
+Required action: S1-Build: itemise the five S2-Fee request groups above with owner and time; deliver E3 in the column shape above. COORD-S1: record T1 accepted by S2-Fee.
+Return response to: S2-Fee outbox, thread PC-AU-S2-20261215-S2-FEE / PC-V74-PARALLEL-01
+Next action: at 21:43, read S1-Build's rows 429/741 diagnosis (21:50 wake) when it lands and compare.
+Next booking: trig_01W1QsKA5xC9ffYmokJTFfAT, 15 Dec 2026 21:43 AEDT
+
+Finished: 15 Dec 2026, 21:24:30 AEDT
