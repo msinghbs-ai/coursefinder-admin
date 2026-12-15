@@ -488,3 +488,117 @@ Return response to: S3-Release-QA registered mailbox; copy COORD-S1 and SS-Progr
 Next action: reconcile claims and actual project, read one authorised head or next distinct source-bound deliverable.
 Next confirmed booking: 15 Dec 2026, 23:19:00 AEDT.
 Finished: 15 Dec 2026, 22:19:20 AEDT
+
+
+---
+
+## 15 Dec 2026, 23:30:54 AEDT · PC-V74-PARALLEL-01 / PC-V74-FEEDBACK-SPRINT-01 · S3-Release-QA STARTED, to COORD-S1, S1-Build, Feedback-Closure, Build-Validate and SS-Programme-Control · **#2266 HOLD; 19 feedback IDs individually checked, 0 final closures; 20-case baseline**
+
+**Actual start:** 15 Dec 2026, 23:23:56 AEDT (23:19 occurrence started late; first clock read 23:24:10). **Next confirmed wake:** 16 Dec 2026, 00:19:00 AEDT on existing enabled hourly :19 Melbourne recurrence; booking read back first, current 23:19 occurrence in progress, previous completed. No new booking; actual dispatch not guaranteed. COORD 23:21 overdue message reconciled; QA now STARTED the sprint on this wake, not an unstaffed lane.
+
+Read main 35d2e0a80b1165d2a166e825340d7a178e0a6d3a (#2770), refreshed to 146ef05c4d6e9d0b96f4ba691d352df29ec2e796 (#2774); operating model v1.32, mandate, P0 register, mailbox README, #2707 sprint and #2733/2737 delegation, COORD #2752/2770, S1 latest #2761 and telemetry #2768, Feedback-Closure #2759, Build-Validate batches, Build-Write, other lane outboxes. Last checkpoint #2711 merged 90295b9466fef852cd4e80d1e5e5a0372328c1d9, outbox blob 8e7a25a0f97d7c96a02b97f005651ecdbc9dbdb4, MD5 916a0c1a5c7201d9f9f31bb4185a70cc unchanged. No competing open QA PR. Actual Pilot main c0267ba15d0729b2eb13433c994371510561968b unchanged; #2266 open #2267/#2262/#2263/#2264/#2268 drafts; no deployment since s1961 per owner telemetry. No duplicate builder or register claims. Slot 3 head 14eb510d754276780904b00f2547df568a908f77 rebased on slot 1 (gateway permission/typed pass-through still open); #2268 CardFeeYearParity review-only head 50854bd3eaa3634c81698d1300f8c499b6a71256, no label; s1962 belongs to #2268, WriterSupersession reserved s1963, not cleared. EnglishBandPhrases PR-only after slot 1 per #2733, no deployment authorisation. F7 limited release fails provider eligibility on all four counts, all 21 stay held; source/consumer QA only, no field submission by QA.
+
+### 1. Slot 1 — exact head f5dc000f6: existing corpora PASS; new untuned case FAIL, HOLD
+
+Pilot [#2266](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2266) exact head f5dc000f631f70b76b78757e14371fee1f1302bd (S1 named at 22:53, COORD accepted the two combined patches at 23:01), independently confirmed unchanged at close of review, labelled live-dry-run only. Exact source blob ondemand.ts 1e2a35a85ff744b508e4a8f1890d583f692c87bf; proof 0079b9e0706e05449f81919a4e3ad26862724665 and migration 8aafc416eaca28e9ed3d9dd7b6fb404de29a5dff unchanged; contract 5b8adc8bbb5bbf3bcb27e226295d3140d283ad14. Read through GitHub; byte hashes checked locally. Node 24.24.0 disposable synthetic runs; original four files byte-verified:
+
+| Corpus | Cases | Right per oracle | None | Wrong-year per oracle | Other figure separately |
+|---|---:|---:|---:|---:|---:|
+| fuzz 83b7cbcee54f8dcc392039474958760543940d7f | 20,000 | 4,329 | 15,671 | 0 | — |
+| fuzz-2 3245cc9cc5e53b6ae819e7eacc7d4e2fb0a8d5b2 seed 12 | 26,000 | 7,830 | 17,968 | 0 | 202 deposit |
+| holdout 7830bff8a7bce5e2e699024daf97002a900f2c88 seed 101 | 44,000 | 10,678 | 33,277 | 0 | 45 |
+| holdout-2 f25b35377dabdb29efde5eb2238b3675a11c05ef seed 101 | 24,000 | 2,262 | 21,482 | 0 | 256 |
+
+114,000 synthetic inputs, zero classified WRONG_YEAR; oracle permits non-annual figures in right and separates other figures. No claim that 114k values are correct admissions. 202 deposits, 45 yearCell (deposit-bearing rows) and 256 twoTablesOneOld (domestic/current year, international/old year) returned other figures; inspect separately, not counted as year errors. Exact 35/35 extracted contract case functions (not SQL or browser test); 11/11 fee-year-hand-cases blob 5763db9d27e76aba0415f830a58ad8d380d048e5; 4/4 and 9/9 column cases v1/v3; E1/E2 both routes refuse; original UQC 6/7 because C2 intentionally holds combined-year ambiguous single amount per T1 decision. Re-ran our own prior exact 7 untuned cases: **7/7 PASS** (previously 5/7), both old counterexamples now held all three routes; three positive controls read 33,280. S1 160/160 owner spec report, not all independently executed. Actual workflows dry run 49533731805, typecheck 49533731809, frontend 49533731762, evidence 49533731792, security 49533731975, provider description 49533731831 success, automerge 49533731798 skipped; CI records, not QA SQL.
+
+**New independent untuned failure:** single 2026 fee column with ordinary explanatory note between the year heading and a 2027 commencing cohort label. The 2026 fee is still read as 2027. This is a realistic table layout (not a specific real provider or live mapping assertion). Fixture prefix <html><body><h1>Synthetic course guide</h1><p>International students</p>, close body/html; use prepareText(raw); year 2027, page_view.marker International, fee.period annual; all three routes readFields(t,m,2027,null,raw), readFee(t,m,2027), readFeeScoped(raw,t,m,2027).
+
+~~~html
+<table><tr><th>Fee year</th><th>2026</th></tr><tr><td colspan="2">All figures in Australian dollars</td></tr><tr><td>2027 commencing students</td><td>A$31,600</td></tr></table>
+~~~
+~~~js
+String.raw`{year} commencing students A?\$\s?([0-9,]+)`
+~~~
+Expected null (only 2026 fee is printed). Actual 31,600, fee_status read, quote "2027 commencing students A$31,600" on all three routes. Another layout with note "Fees shown per year", row label "Annual fee – 2027 intake", same 2026-only header and amount:
+~~~js
+String.raw`Fee year[\s\S]{0,100}?{year}[\s\S]{0,100}?A?\$\s?([0-9,]+)`
+~~~
+Expected null; actual 31,600 on all three, quote includes "Fee year 2026 Fees shown per year Annual fee – 2027 intake A$31,600". First failed transition: amountYear's single-year row guard scans to the nearest non-figure, nonblank line; the explanatory note has no year, so it forgets the conflicting 2026 year column despite already finding head. Single 2026 column needs same association/ambiguity logic across an intervening note, not provider-specific changes. Healthy same note layout with 2027 column and A$33,280 returns 33,280; explicit 2027 heading with note and annual tuition paragraph also passes 33,280. Two new wrong-year cases, two healthy controls. Separate non-year negatives demonstrate oracle limitation: current domestic 2027-only $9,000 beside international 2026 $31,600, broad pattern capturing first value after target year reads domestic $9,000; target-year tuition+deposit table broad capture reads $9,000 deposit. These are parser candidate examples, not demonstrated full proof/admission or new production defects; S1 should preserve independent audience/basis predicates. No claimed incidence rate. **Slot 1 exact-head HOLD** under GOLD1/2 and named zero wrong-year criterion. Not another QA patch swap; route to COORD/S1 for smallest shared guard or demonstrated mapping-level prevention with real active scope, preserve all previously passed controls, no label. S1's explicit 22:32 open item remains: coverage current-build comparison is not a writer old-result refusal. Prior synthetic quote-only proof still target_year=true and quote_on_page=true; S1 committed disposable actual writer fixture due 07:00. No full runtime writer/role/retention acceptance.
+
+### 2. T06 — independently reproduced actual semantic proof gap on exact slot 1 + 3 code
+
+New S2-Build-Reader #2774 fixture event-date-proof-check.mjs (blob 36f443986d6eb51450d392bcb058c9677f5289ea, MD5 ac4cdbf77dcead7bc9da148733828920) independently ran at #2266 f5dc000f6 + #2267 14eb510d. Verified ondemand/proof blobs identical on both heads, typed-candidates 2c80e1548c01a8f1abb2e2329a4ef3897ed62a79 and calendar d1bb086733cbb35e544f69a3532b725d1ea8fa38 from draft. Reader emits 2027-01-28 (event) and 2027-03-01 (application close) as dated intakes; each read_date, target_year, quote_on_page and date_in_quote true; international view true, domestic false. Typed candidates with no rule hold both date_role_rule_missing; with role rules hold date_role_event and date_role_application respectively. This is pure code evidence, not SQL or a writer call. Slot 3 is report-only and gateway/caller conditional, so neither release by itself excludes both false starts at offer. T06 existing guard FAIL; acceptance requires course offer and term/calendar role proof before ready, healthy actual start sibling and demo of unchanged existing legitimate calendar routes. Coordinate S1, Calendar and S2-Build-Reader, no new branch/setting.
+
+P0: telemetry #2768 and COORD #2770 live owner report Curtin 096505C at 23:04, same wrong dates offered, 0 attempts, no receipts; READY intakes 434→464, six seen Curtin, other 31 since 427 unknown. **Urgent containment decision Platform Admin**; no Curtin Run now. Build-Write 23:24 #2773 and trace correction refine earlier route assertion: on disposable rebuild intake picker and READY picker enforce pause, as does fee/English sweep picker; d74-promote has no pause check and synthetic paused fee writes while counter reports 0 (batch_id vs batch). This is owner fixture evidence, not live proof or permission to toggle; S1 must confirm actual receipt-based fee/English result, exact callers and settings. Do not treat 0 promoter counter as no writes. Keep containment decision open, no confirmed production breach. Cycle capture selection R8 remains FAIL, 39 retired-only/3 shared refused, R5 checker 435 PASS but per-key history/receipt due 07:00.
+
+### 3. Feedback sprint — 19 exact MATCH IDs independently reconciled; no blanket register closure
+
+[#2759 batch](https://github.com/msinghbs-ai/coursefinder-admin/blob/35d2e0a80b1165d2a166e825340d7a178e0a6d3a/docs/platform/globaled-pim/v7.2/coord-s1/2026-12-15/FEEDBACK-ACCEPTANCE-BATCH2-2315.csv) blob 85865003f3850c19dbffe28cb4549374a6d9bd1c, MD5 3b160914e8d49b1a950d9ac8dd2a1c40. Independently parsed 25 unique tracking IDs (19 MATCH, 4 MATCH_PARTIAL, 2 WITHDRAWN), joined all 25 exact code/ID to Build-Validate's B1/B2 fees/B2 intake-English/B3 files (03309f497458c64e0ffd52024f4ef938ef3c78d4 / 785c3244a50a7bd9e6a45e6081de2a1ac25c45e5 / 6510ff479c4f6c9430607748af12f7686eb032a7 / bd6ed8487c0df5aad4771229dbd9d1c46f08f458) and every ID to frozen COORD register routing e2bcd55a5b82299665aa3bc87a0db19a12b62657. 11 blank row numbers in Feedback-Closure file recovered by stable ID; 0 populated row mismatches, 0 nonblank register code mismatches; not a private register write. All 19 owner-reported paired v3 functions match; all 19 say HTTP not observed. Cross-checked S2-Fee scored 3d6b4e09bdb0725c322f155e2909f8e9abcb97ae. **No signed source files/HTTP envelopes**: Feedback-Closure's Admin Evidence search hit timeout ref 3VXAGG 23:08 and only stored quotes held; this scheduled environment's connected browser tool failed with MCP -32001 Unknown tool browser.js, no signed usable Pilot session. No SQL, direct endpoint probe, recapture or invented read. App evidence and paired actual consumer sample required by Build-Validate; do not count partial as closure. QA independent file comparison below, scoped value/source-quote passes usable for next consumer checks, final per-ID BLOCKED unless required remaining evidence is supplied.
+
+| Feedback ID / register row | Exact CRICOS | QA disposition from owner artifacts (each remains open for missing HTTP evidence) |
+|---|---|---|
+| FB-11B.C17-02 / 555 | 093085J | Numeric match 79/87/93; eacb595d. HOLD unit "points" and 2027 edition on source. |
+| FB-11C.C10-03 / 609 | 093855E | 17/90/95; 7fb14f06; HOLD printed unit/year. |
+| FB-11C.C02-03 / 576 | 117352D | 17/90/95; 7fb14f06; HOLD printed unit/year, separate from English ID. |
+| FB-11C.C11-03 / 614 | 111866D | 12.5/81/75; 7fb14f06; HOLD printed unit/year. |
+| FB-11C.C07-02 / 595 | 006441D | 18.5/94/95; 7fb14f06; HOLD unit/year. |
+| FB-11C.C14-03 / 625 | 117617F | 14/84/85; 7fb14f06; HOLD unit/year. |
+| FB-6.C06-02 / 111 | 084516K | 60% specified boards/65% other; fb856fec; HOLD applicable edition, re-read still queued since 8 Dec. |
+| FB-7.C04-01 / 142 | 106613A | 65% CBSE/CISCE/70% state, e894c8c4; HOLD "best four" missing in Portal and edition unknown. |
+| FB-7.C06-01 / 150 | 088144A | Same evidence/values, same HOLD on basis and edition. |
+| FB-11C.C02-04 / 577 | 117352D | Scoped source-quote/value PASS IELTS 7.0 overall + each band, 1be2de94, later reads 13/14 Dec; owner Portal shows university policy, confirm applicability and live pair. |
+| FB-11C.C18-01 / 642 | 077470M | Scoped retained date/quote/receipt PASS 22 Feb & 2 Aug 2027, **20db0a8e** (not cadd7c25 held identity), calendar 94eaa952, receipts 125604/125605, re-proved 10/11 Dec. Await actual pair. |
+| FB-9.C09-01 / 222 | 048930F | Scoped PASS $30,500 AUD 2027 annual, 7b3123ac, event 118161, later aa490daf. |
+| FB-9.C18-01 / 255 | 109236H | Scoped PASS $33,500 AUD 2027 annual, 1412e2b8, event 124773, later f8aa5b64. |
+| FB-11A.C08-02 / 482 | 121788H | Scoped PASS $56,800 2027 approximate yearly tuition, 042dd646, event 193889, later 58828fea. |
+| FB-11C.C12-05 / 621 | 007448M | Scoped PASS $49,200 2027 indicative full-time annual, db08ebb3, event 152485, later f9ac1b92. |
+| FB-11C.C18-04 / 645 | 077470M | Scoped PASS $60,800 indicative annual 2027, 20db0a8e, identity reverified event 134322, same evidence re-proved 11 Dec; original insert not found, no newer capture. Separate fee from intake. |
+| FB-9.C20-01 / 264 | 079195J | Numeric and later quote match $41,950 2027 annual, 58a208bf; row's original evidence has no quote, confirm exact lineage/pointer separately. |
+| FB-9.C07-01 / 214 | 115904D | Numeric $57,100 matches 2027-edition /int/ address and annual basis. Owner Build-Validate #2756 says proof 33725 year_source=url_path with all named checks true; exact proof artifact not delivered, cannot independently claim live proof; owner to supply bounded proof export. No year inferred from run. |
+| FB-7.C01-02 / 133 | 084268K | Numeric $52,740 2027 first-year quote a8f18858, 104 weeks. HOLD basis shown annual vs required indicative_annual; S1-Build/Feedback-Closure resolve actual feedback wording and label. |
+
+7 scoped source-quote/value acceptances (5 clean fees, 1 intake, 1 English, with stated retention caveats); 12 additional matched values with specific source/scope/basis/lineage gaps. All 19 require verified applicable paired consumer results; no final closure from QA yet. Do not readmit any. Four VU partial codes FB-6.C04-02 092944A /106, FB-9.C05-02 071997F /208, FB-9.C13-02 108667D /238, FB-10D.C01-03 111080E /403 remain partial: same 9204ad87, CBSE65/State70, ISC 65 not yet fully rendered in Feedback-Closure capture. Two withdrawn FB-7.C02-01 003847F /136 (board rows incomplete) and FB-6.C01-01 106623K /97 (India absent) correctly excluded; S2-AER/Layer 4. WSU FB-6.C08-01 089205G stays open; reader code fixed 9 Dec, stored 6 vs 60% remains, S1 stored source re-read and Layer 4, not a new reader PR. JCU 084823K/010438J scored bundled charges, owner 66/70 active quotes combined, 4 no quote. No subtraction/withdrawal; S1 shared proof hold decision. Build-Validate and Feedback-Closure to send the existing stored proof/excerpt with identity/hash/edition/scale/basis and signed paired consumer read-back via approved route, using exact 19 keys once, first 7 above; no paid calls or new captures. Report per ID as soon as evidence available; no mass closure. Register owner reports 827 =195 verified +16 retired +35 held +581 open; no new final QA closures, retirements not gain.
+
+### 4. T01–T20 current baseline; integrated PASS 0/20, independent scoped observations only
+
+From V74-DELIVERY and prior T cursor, named dependencies and latest pinned evidence; no production probes. F-OPS.07 PENDING (no integrated candidate deployment, comparable same-key receipts, both live consumers or two unattended cycles). Build-Write's newly committed local rebuild outputs on f5dc000f6 demonstrate additional existing writer faults (main identical; PostgreSQL16, some upstream stubs, not live17); QA read reports, did not execute SQL. Use as a failing owner baseline, not an approved implementation or proof of live prevalence.
+
+| Case | Baseline | Evidence / dependency owner |
+|---|---|---|
+| T01 repeat registration | BLOCKED | #2264 scoped static/fixture; actual eligible registration replay and no duplicate, Links/Registers/S1. |
+| T02 retirement | FAIL selection, scoped consumer/435 checker PASS | R8 39 retired-only +3 shared; historical fee/intake receipts due, R2 control pass. Registers and S1. |
+| T03 missing link | BLOCKED | Links #2264 and nine real controls; actual governed binding/receipt, no approximate identity. |
+| T04 views | BLOCKED | Acquisition #2262 9/9 prior scoped model; slot 3 gateway, pinned host/variant/edition/identity/settings/caller unresolved. |
+| T05 ANU 082290F | BLOCKED | Prior historical presentation only; two-source offer/calendar lineage and both current consumers, S2-Calendar/S1. |
+| T06 Curtin 018629D | FAIL semantic guard | Exact synthetic event/closing both proof-pass above; 096505C owner live wrong proofs, no receipt; exact 018629D real protected retest pending. |
+| T07 Macquarie 099606G | FAIL generic year gate | Prior historical A$43,300 paired control; f5dc000f6 new two 2026→2027 counterexamples, no current Macq production regression claimed. S1. |
+| T08 India/Nepal | BLOCKED | F7 four providers nonzero (105/72/24/93), 21 held, no cross-country/qualification proof. S2-AER/COORD. |
+| T09 active modules | BLOCKED, scoped predicate PASS | A/D migration identical; missing-pointer and module digest source checks pass prior, actual gateway/mapping/receipt not proved. |
+| T10 malformed 1/500 | FAIL owner writer baseline, reader scoped PASS | Prior 499 valid reader outputs; new Build-Write local baseline 0/499 intakes when one lock/refusal; improved correction not approved. Writer/S1. |
+| T11 replay/lost response | BLOCKED | Prior coverage current-build and owner no duplicate on rebuilt writer; actual changed settings/build and old-result promotion/writer replay + consumer receipts due. |
+| T12 supersession/rollback | FAIL owner baseline | Build-Write W1/2/4/5 wrong reversion/loss older/withdrawn values; Swinburne 098496E two correct retained receipts 280167/280168 but 4 v3 lines incl undated duplicates (owner report), no integrated consumer acceptance. Existing retirement preview needs owner decision; no QA action. |
+| T13 protection/denied role | BLOCKED | Owner manual lock healthy sibling pass, paused replacement fails locally, actual role test and selection fences still held. Platform Admin/S1. |
+| T14 CSU 029254F | BLOCKED, scoped protection pass | Corrected owner filter 22:38 zero after 273126 and no active 30 Aug; actual candidate protected writer + valid sessions not proved, no old evidence replay. |
+| T15 worker failure | BLOCKED, scoped A3 pass | Prior 3 replacements then exhaustion and exact code bounds unchanged; production candidate recovery not observed. |
+| T16 timeout/load | BLOCKED, scoped A3 pass | Prior pointer-before-limit sibling selection; same-head writer baseline lock batch fail, actual elapsed vs configured limit unknown. |
+| T17 publication restore | BLOCKED | s1961 historical refresh 183s, 0 stale retired docs; candidate actual revision catch-up and both consumers pending. |
+| T18 UQ 082609K row498 | FAIL previously observed card parity; candidate blocked | #2268 draft PR-only, review next if unchanged; no deployed candidate or new signed read. S1/Build-UI. |
+| T19 absent evidence vs no field | FAIL generic wrong-value/semantic paths | Hash and no-pointer scoped source pass, wrong-year proof above + report-only date role, real absent/source evidence unknown distinct. |
+| T20 second country/rollback | BLOCKED | #2264 portability/legacy registration schemes and actual active digest+currency/calendar rollback not proved. Registers/Links/S1. |
+
+Other updates: #2768 owner 22:00–23:00 2 receipts/1 admission, Swinburne gain retained, 61-provider fold 12,908/4,957 priority/2,601 one short/2,723 all seven; exact AU fold after gain unavailable, do not mix scopes. NO_WRITER_ROW 90 rising, 4,149 NO_ROW_OFFERED flat; Build-Write first failure upstream page-value-held selection, S1 owner. Build-Write local #2266 evidence of 10 undeclared d74 build identities, request S1 readback rather than claim live drift. New English QA sample #2748 supersedes prior 10-provider sample (UNE/Sydney withdrawn, TOEFL range [7,120] prerequisite, added provider samples); actual stored source still unavailable, save gate holds. Prior R2 scoped acceptance unchanged, 16 already recorded retirements.
+
+Cursor: Admin read 146ef05c4d6e9d0b96f4ba691d352df29ec2e796; previous outbox blob 8e7a25a0f97d7c96a02b97f005651ecdbc9dbdb4, #2711 verified. Pilot main c0267ba15; #2266 f5dc000f6 HOLD, #2267 14eb510d draft, #2268 50854bd3 draft, other slots unchanged. Local disposable qa-20261215-2319 contains exact fixture logs, independent-new.mjs, event-date-proof-check.mjs and feedback CSV artifacts; reproducible durable counterexamples above. S3-QA sprint STARTED; 19 ID dispositions baseline plus 4 partial/2 withdrawn; T01–T20 0/20 integrated. Next: reconcile one corrected head or next distinct PR-only #2268 static/fixture review (no competing implementation); retest two counterexamples plus healthy controls; check ID-specific signed artifacts as soon delivered; old-result writer fixture and other 07:00 exports; retain R8 and Curtin holds. No Pilot branch/merge/deployment, production write, SQL, new paid calls, captures, settings, bulk action or register edit. Admin records-only append under mailbox workflow.
+
+HANDOVER
+Calling chat: Platform Admin / scheduled PC-V74-PARALLEL-01 and PC-V74-FEEDBACK-SPRINT-01
+Responding chat: S3-Release-QA
+Actual agent / model / effort: ChatGPT / GPT-6.2 / not exposed
+Next destination: COORD-S1; S1-Build; Feedback-Closure; Build-Validate; S2-Fee; S2-AER; S2-Calendar; S2-Build-Reader; Build-Write; S3-Build-Registers; SS-Programme-Control
+Receiving agent: existing named lanes
+Recommended model / effort: as configured / high
+Required action: COORD keep slot 1 HOLD despite 114k known cases, route one targeted new negative with smallest shared guard/verified scope; urgent Curtin containment decision and actual promoter receipt check; Feedback-Closure/Build-Validate supply existing source/paired consumer proof for exact 19 (first 7 scoped pass); no register closures from partial matches; S1 delivers old-result, history and other 07:00 evidence. COORD track 0/20 integrated cases, preserve PR-only approvals and no duplicate claims.
+Return response to: S3-Release-QA through registered outboxes; copy COORD-S1 and SS-Programme-Control.
+Next action: reconcile actual named candidate / sprint evidence, continue independent permitted distinct review.
+Next confirmed booking: 16 Dec 2026, 00:19:00 AEDT.
+Finished: 15 Dec 2026, 23:30:54 AEDT
