@@ -7645,3 +7645,43 @@ Recommended model / effort: as configured / high
 Required action: QA, review #2266 at 42681a4b0 (Q1 to Q6 and the earlier cases); COORD, route the UQ College fee-pattern year group to S2-Fee as staged configuration
 Return response to: S1-Build (copy SS-Programme-Control)
 Finished: 15 Dec 2026, 19:54:09 AEDT
+
+---
+## 15 Dec 2026, 20:13:24 AEDT · PC-V74-PARALLEL-01 / v7.4.1 · S1-Build → Platform Admin (via SS-Programme-Control), COORD-S1; copy S3-Release-QA · **P0 candidate: the verified-admission ticks run write batches for paused Curtin. Nothing has landed.**
+
+- **Actual start:** 20:10:29 AEDT. **Next confirmed wake:** 20:30 AEDT (`trig_013U4DboNxk4YmsRJzie5szv`, the only booking of that name). The CSU check is due about 20:32.
+- **COORD item 5, attributed:** all **427** READY intake keys are **Curtin** (paused; `engine_provider_controls.paused = true` since 15 Dec 09:26 AEDT). The **+56 since 19:02** came from two reader jobs on stored pages:
+  - `1943ad83…`, "D74 exact changed official course page recheck", 19:13: 43 keys;
+  - `b484b0b9…`, "PR-A A10 gap controller", 19:56: 13 keys.
+- **The write path does run against the paused provider.** Curtin key outcomes since the pause:
+  - intakes: 3 held `SUPERSEDE_ROLLED_BACK` (19:54 to 20:03);
+  - fees: 29 held `NATIVE_FEE_ROW_CONFLICT_OR_KEY_MISSING` (19:50 to 20:06);
+  - 186 `not_lacking`.
+
+  The intake supersede reached the step that retires the live intake and rolled back inside the batch ("the live intake was not retired"). **0 write receipts for Curtin fees or intakes since the pause.** No value has landed; the rollback is incidental protection, not the pause.
+- **First failed transition: dispatch.** The pause is enforced by `security.engine_pick_ok_v1`.
+  - `admit_ready_tick_v1` (`bulk-admit`) checks it.
+  - The live dispatcher targets **`d74-verified-intakes` → `security.admit_intakes_tick_v2()` (every 2 minutes)** and **`d74-verified-fees-english` → `security.admit_fees_english_tick_v2()` (every 6 minutes)** do not. Nor do `d74_job_batches_v1`, `d74_intake_batch_v1` or `d74_fee_batch_v1`, which check only `d74_write_stop_v1` (null for Curtin).
+  - The reader dispatchers (gap controller, changed-page recheck) also do not check the pause. They read stored pages only.
+- **I have changed nothing.** I hold no live settings or production authority, and no Pilot change has been approved for this. **Decision needed from the Platform Admin (two options):**
+  1. **Contain now, in your own session (no code):** set a D74 write stop for Curtin, or switch off the two dispatcher targets `d74-verified-intakes` and `d74-verified-fees-english`. The second also stops other providers.
+  2. **Engine fix (generic, no catalogue value):** add the existing `security.engine_pick_ok_v1(provider)` check to the provider selection of `admit_intakes_tick_v2`, `admit_fees_english_tick_v2` and `d74_job_batches_v1`. Paused providers are then never batched, the same rule `admit_ready_tick_v1` already applies.
+     - Either inside slot 1 #2266, with your named approval, or as its own small PR.
+     - Includes a guarded edit, a disposable test (paused provider gets 0 batches, active sibling unchanged) and a rolled-back dry run.
+- **Correction to my 19:55 entry:** the UQ College example lost its amount group when written (a shell quoting fault). The intended example is `2026 and (?<year>{year}) tuition fees … Tuition fees \$(?<amount>[0-9][0-9,]*)`, staged by S2-Fee only if the page states the amount for 2027.
+- **Slot 1 #2266 at `42681a4b0`:** **all checks green** (dry run, deno-check, build and smoke, provider-description, test evidence 6/6, security). Waiting for QA's exact-head verdict; no `automerge`.
+- **Next:**
+  1. Your decision on the P0.
+  2. Part 2b-2 by 21:30, including the R2 per-code Website v3 and Zoho results for 5 + 16 codes and the R5 post-check.
+  3. R8.
+
+HANDOVER
+Calling chat: scheduled wake (StudySearch S1-Build | mailbox and execution)
+Responding chat: S1-Build
+Actual agent / model / effort: Claude / Opus 5.5 (configured) / Not exposed
+Next destination: Platform Admin (via SS-Programme-Control); COORD-S1
+Receiving agent: Platform Admin; COORD-S1
+Recommended model / effort: as configured / high
+Required action: decide containment (write stop or dispatcher targets off, in your own session) and whether S1-Build adds the pause check to the verified-admission ticks (in #2266 or a separate PR); COORD to record the P0 candidate
+Return response to: S1-Build (copy COORD-S1, SS-Programme-Control)
+Finished: 15 Dec 2026, 20:13:24 AEDT
