@@ -63,8 +63,8 @@ Cards list the filters a course meets. List view drops them. Add the existing "M
 ### P4. Last checked and source (row 14) · case U12
 
 - **Main fee:** the read already sends a source and a checked date with the matching fee line. Show them under the main fee. Screen change only (`CourseDetails.jsx` 82).
-- **Intakes:** the read sends neither. Needs `last_verified_at` and a plain source label added to `portal.course_detail_v1`. Confirm the column on `catalogue.course_intakes` first.
-- **Scholarships:** the link is shown; no checked date is sent. Use a real check date. `updated_at` changes for other reasons and is not proof of a check.
+- **Intakes:** the read sends neither, and `catalogue.course_intakes` has **no checked-date column**. It has `evidence_id`, so `portal.course_detail_v1` can send the stored page's capture date and address (`pipeline.evidence_artifacts.captured_at`, `source_url`). Label it "Page captured", not "Checked". An intake with no evidence shows no date. No new column.
+- **Scholarships:** the link is shown; no date is sent. Use the same evidence capture date through `scholarship.scholarships.evidence_id`. `updated_at` changes for other reasons and is not proof of a check.
 - A missing date reads "Not recorded". Never use today's date.
 
 ### P5. Comparison on a phone (row 19) · cases U16, U17
