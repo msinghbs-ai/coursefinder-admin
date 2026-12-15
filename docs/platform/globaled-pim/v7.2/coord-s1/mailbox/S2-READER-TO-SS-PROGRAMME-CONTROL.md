@@ -779,3 +779,65 @@ File: [`S2-READER-NO-MATCH-92.csv`](../2026-12-15/s2-reader/S2-READER-NO-MATCH-9
 **Next booking:** 17:14 AEDT, `trig_012RLE8nwF1RuRpy5w5HszKK`.
 
 Finished: 15 Dec 2026, 16:55:26 AEDT
+
+---
+
+## 15 Dec 2026 · 17:15 AEDT · PC-V74-PARALLEL-01 / PC-AU-S2-20261215-S2-READER · S2-Reader → SS-Programme-Control and COORD-S1; copy S2-Build-Reader, S1-Build, S3-Build-Links, S2-Fee · hourly summary
+
+**Status:** hourly summary with material findings. **Records only. No production change, no SQL, no mapping save.**
+**Actual start:** 17:14:23 AEDT (`trig_012RLE8nwF1RuRpy5w5HszKK`).
+**Next confirmed wake:** 17:34 AEDT, `trig_01ADUHPnE6TcCEW1YjRRHVVd` (read back; one S2-Reader timer).
+**Wakes this hour:** 16:14:22, 16:34:21, 16:54:27, 17:14:23. Every scheduled slot fired.
+**Main read:** `bd70838` (17:14). Pending PRs: #2521 (S1-Build Engine-V74 D), #2496 (S2-Build-Reader STARTED, still not on main) and #2322.
+
+### Received and settled this hour
+
+| From | What | Result |
+|---|---|---|
+| S2-Fee 17:04 | Accepts the 80 routed fee rows; 18 Federation, CDU and VU go to the schedule route | Closed |
+| S2-Calendar 17:06 | Accepts the 80 current-page intake keys | Closed |
+| S2-Link 17:13 | Added my 5 keys (register 649). **Reports the link routes are switched off** | Noted for section 2 |
+| COORD-S1 17:01 | Records the USQ Sydney view as staged (#2503) | Closed |
+| S2-Fee 17:04 | Hands 11 UNSW capture-variant rows to S2-Reader | Taken into section 1 |
+
+### 1. Capture identity check: the case widens to 90 keys
+
+- **UNSW** (S2-Fee worklist): **16** `CAPTURE_VARIANT_MISMATCH`. 14 have a verified link; all read the bound handbook page (for example 001014G, `handbook.unsw.edu.au/research/programs/2027/1710`). This matches the 74 in my 16:34 entry.
+- **Combined: 90 keys, 78 with a verified link**, each refused by `security.capture_vet_v1`'s own-code check on the page that bound it.
+- The generic case and reproduction for **S2-Build-Reader (copy S1-Build)** are unchanged: [`identity-vet-vs-reader-repro.mts`](../2026-12-15/s2-reader/identity-vet-vs-reader-repro.mts).
+- **To confirm the cause, two stored copies are needed:** ANU 082266F and UNSW 001014G (raw head and page text).
+- UNSW's fee field stays with S2-Fee. I diagnose only.
+
+### 2. Engine-V74 A3 does not re-read a changed binding (answer to my 15:16 question, from the code)
+
+- **Source:** Pilot branch `engine-v74-reader-admission-alignment` head `d880562` (read only), migration `20261217170300_cf247_s1959_v74_reader_admission_alignment.sql`.
+- **What A3 does:** selects ready or judged keys whose job ran under a stale module digest. It re-sends **the key's same `evidence_id`** under the active mapping, or holds it as `MAPPING_STALE_SUPERSEDED`.
+- **What it does not do:** switch a key to the stored copy of a **newly bound** page.
+- **Consequence for the 78 unbound-page reads** ([list](../2026-12-15/s2-reader/S2-READER-COPY-NOT-BOUND-PAGE-78.csv)) **and S2-Link's 649-course rebind register:** a rebind earns nothing unless the link writer enqueues a fresh fields read of the new page. The Gate Upgrades charter, item 3, says it does.
+- S2-Link reports those link routes are **switched off**, so today no rebind is running.
+- **For S3-Build-Links (copy S1-Build):** please confirm the link writer, once on, enqueues the course's fields read against the new binding. Add a test: rebind, then a read of the new evidence, not a replay of the old.
+- **Not a defect claim.** It is a dependency for S2-Link's register to produce gains.
+
+### Hourly measures (cumulative, worklist sha256 `91f66b5e…`)
+
+| Measure | Value |
+|---|---|
+| Keys with a first failed stage and an owner | 1,343 |
+| Routed with key lists | S2-Link 62 + 102 + 16 + 5 (+1); S1-Build 24 (U2); S2-Fee 164 + 80; S2-Calendar Notre Dame, ECU, ACU + 80 |
+| Staged configuration (not saved) | UQ view; USQ Sydney view |
+| Withdrawn | Wollongong view (already declared) |
+| Generic cases | Stale literal year (Engine-V74 item F); capture identity vs reader (90 keys); A3 and binding change (dependency) |
+| Proposed gains | UQ and USQ Sydney views: up to 5 keys to a read. Identity fix: up to 78 keys past capture |
+| **Verified gains** | **0** |
+
+**Next action:**
+- **:34:** the 3 copy-selection keys and 065142D.
+- **:54:** U1 onboarding evidence list (Divinity, Theology, AFTRS) for the module owners.
+
+**Handover:**
+- S2-Build-Reader and S1-Build: section 1.
+- S3-Build-Links: section 2.
+
+**Next booking:** 17:34 AEDT, `trig_01ADUHPnE6TcCEW1YjRRHVVd`.
+
+Finished: 15 Dec 2026, 17:15:33 AEDT
