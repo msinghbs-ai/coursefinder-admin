@@ -1,0 +1,31 @@
+PASS | recorder P1 Research Period 1 | ('2027-01-01', 'quote')
+PASS | recorder P1 Research Period 2 | ('2027-03-01', 'quote')
+PASS | recorder P1 Research Period 3 | ('2027-07-01', 'quote')
+PASS | recorder P1 RP4 2026 line refused (year) | refused
+PASS | recorder P1 census date given as start refused | refused
+PASS | Rule B: page "Research Period 2" row dated 2027-03-01 | PASS
+PASS | Rule B: page row "Research Period 2" with a wrong date | RULE_B_DATE_CONFLICT
+PASS | Rule B: period not printed in the course quote | RULE_B_PERIOD_NOT_IN_QUOTE
+PASS | Rule B: "Research Period 4" has no 2027 start | RULE_B_NO_MATCHING_START
+PASS | Rule B: semester row at a provider with only research decisions | RULE_B_NO_MATCHING_START
+PASS | Rule B: no read date (period only, no calendar block) | RULE_B_NO_MATCHING_START
+PASS | recorder P3 semester 1 | ('2027-03-01', 'year_heading')
+PASS | recorder P3 semester 2 | ('2027-07-12', 'year_heading')
+PASS | recorder P3 term 1 | ('2027-01-04', 'year_heading')
+PASS | recorder P3 term 2 | ('2027-03-01', 'year_heading')
+PASS | recorder P3 term 3 | ('2027-05-03', 'year_heading')
+PASS | recorder P3 term 4 | ('2027-07-12', 'year_heading')
+PASS | recorder P3 term 5 | ('2027-09-06', 'year_heading')
+PASS | recorder P3 term 6 | ('2027-11-01', 'year_heading')
+PASS | recorder P3 summer 27/28 | ('2027-11-01', 'year_heading')
+PASS | recorder P3 without rule 256 (day_hyphen_month) refused | refused
+FINDING | recorder P3 orientation row offered as Semester 1 is ACCEPTED: the recorder checks the period is printed in the period_quote, not that the row is a commencement; only the approver's choice of quote excludes it | accepted
+PASS | Rule B La Trobe: page "Semester 1" dated 1 Mar | PASS
+PASS | Rule B La Trobe: month-only "March" (Semester 1 and Term 2 share 1 Mar) | PASS
+PASS | Rule B La Trobe: month-only "November" (Term 6 and Summer share 1 Nov) | PASS
+PASS | Rule B La Trobe: page "Semester 1" dated 22 Feb (orientation) | RULE_B_DATE_CONFLICT
+PASS | Rule B La Trobe: "Trimester 1" not in the calendar | RULE_B_NO_MATCHING_START
+PASS | Rule B La Trobe: alias "semester one=semester 1" | PASS
+PASS | Rule B: month with two different starts | RULE_B_AMBIGUOUS_START
+PASS | Rule B: no approved decision at all | RULE_B_APPROVED_CALENDAR_REQUIRED
+checks 29 fail 0 findings 1

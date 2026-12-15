@@ -52,7 +52,7 @@
   "course_side_tests": [
     {"case": "course page (bound, prints its own CRICOS, international view) names 'Semester 1' for 2027", "expect": "2027-03-01 with course quote plus calendar quote (both lineages kept)"},
     {"case": "course page names 'Term 3'", "expect": "2027-05-03, only if term periods are recorded in the decision"},
-    {"case": "course page names only a month ('March')", "expect": "held: two periods start in March (Semester 1 and Term 2), so Rule B must not choose (S2-Reader: collision gives no date), even though both start on 1 March"},
+    {"case": "course page names only a month ('March')", "expect": "held, but by the reader, not by Rule B (corrected 15 Dec 2026 19:50 by the engine trace, INTAKE-CALENDAR-FIELD-MAP.md section 2): the reader dates a month only when the mapping calendar.months names one period for it; with none it leaves the date null and Rule B returns RULE_B_NO_MATCHING_START. Rule B itself counts distinct dates, so a dated March row would pass, because Semester 1 and Term 2 both start on 1 March. Do not add calendar.months March without a decision on which period a month-only page means"},
     {"case": "course page names a non-standard period ('Week 06-24') or 'start any time' (research)", "expect": "held: not covered by the calendar"},
     {"case": "page prints a 2026 period or no year", "expect": "held: year not proven (JCU control: month or year never inferred)"},
     {"case": "062549E, 069561G, 110457G (INTERNATIONAL_VIEW_UNPROVED)", "expect": "still held; the calendar does not fix the view"},
