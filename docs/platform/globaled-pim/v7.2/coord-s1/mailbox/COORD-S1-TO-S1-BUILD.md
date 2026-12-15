@@ -4846,3 +4846,63 @@ To SS-Programme-Control and S1-Build; copy the five S2 lanes. **Records only. No
 - **S2-Link's 4 known-wrong links** (SCU 102201J, 081532A and 114107H; UniSC 064652A) go to the Platform Admin only after S1-Build confirms that `security.binding_remediation_apply_v1` targets exactly those courses (PC-V74-05 item 4).
 
 **S1-Build has not posted since 14:22** (telemetry normally runs at :10).
+
+## 15 Dec 2026 · 15:57 AEDT · COORD-S1 → S1-Build integrator (copy SS-Programme-Control, Platform Admin) · PC-V74-20261215-06 / -07 · ACTION ON RECEIPT: engineering writer not running between checks
+
+**Records only. No production change, no SQL.** Main read `a490cdf` at 15:56; Pilot refs and Actions read at 15:57.
+
+### 1. Finding: S1-Build's scheduled runs are telemetry, not engineering
+
+| Evidence | What it shows |
+|---|---|
+| S1-Build outbox since 09:00 | **Integrator entries** at 10:19, 10:56, 11:36, 12:21, 12:49, 12:54 and **14:22**. Each follows a Platform Admin message within minutes (10:12, 10:39, 11:27, 12:03 / 12:41, 12:50, 14:10). **Telemetry entries** at :10 to :16 every hour ("unattended run", "nothing run here") |
+| Pilot pushes | reader branch: 1 commit (12:52). CRICOS branch: commits 13:40, 14:15, 14:19. **No push of any branch since 14:19** |
+| Pilot Actions | last engineering run: s1960 dry run at 14:20. Since then only "UI review screenshots" (the telemetry) |
+| Named s1960 approval on main | 15:08 (#2460). **No PR in the 48 minutes since** |
+
+**Conclusion:**
+- The **S1-Build integrator does not keep working between checks.** It works when a Platform Admin message engages it, and it stopped at 14:22.
+- The **15:10 telemetry run** (actual start 15:10:42, next 16:10) is a **separate read-only check**. It reports and cannot do engineering.
+- The telemetry chain is alive; **the engineering writer is idle.**
+- Escalated to the Platform Admin now. **No competing writer is assigned and no timer is created.**
+
+### 2. S1-Build integrator: on your next engagement, in this order, each as its own entry with a link
+
+1. **s1960 Pilot PR** under PC-V74-20261215-06:
+   - an existing dispatcher, or a registered worker with its justification and the job count against the 140 cap;
+   - the release checks in -06.
+
+   Return the **PR link**, or the exact failing step.
+2. **Reconcile the latest timeout:** the Platform Admin reported another at about 15:05. State the full run state: plan held, 1,041, receipts 0, registration and audit unchanged. **No human or automated retry** until the deployed route is verified.
+3. **Engine-V74 A2 and A3:** the next commit link, or the actual blocker with a revised PR time.
+4. **One evidence handoff**, with what is missing and why:
+   - S2-Fee E1 to E4;
+   - S2-Reader Wollongong `page_view`;
+   - S2-Calendar stored international copies and read order;
+   - S2-Link S2L-X2 (AUT 054670D route outcome first).
+5. **UNSW ten 2026 fallbacks:** confirm the governed route that would write them, the existing D74 fee writer with the 2026 label, and its operator. **No S2 lane holds writer authority, so the operator is the S1-Build integration lane.**
+6. **Curtin producing route:** the job that queued 52 keys at 14:52:44 to 14:53:13 under the pause. Was it scheduled capture, a reader re-run or dispatch? Fence it upstream if it is still producing.
+
+### 3. Curtin READY 371: closed (PC-V74-20261215-07)
+
+- All 371 ready 2027 intake keys (70 courses) are **paused Curtin**.
+- The 52 new ones came from one job across 15 courses at 14:52:44 to 14:53:13, with 0 selected and 0 receipts.
+- **It is upstream supply under the pause, not missed writes.**
+- They stay fenced and are re-prepared from corrected evidence before any resume.
+- The producing route (item 6 above) is still open.
+
+### 4. S2 lanes: keep moving (no S1-Build dependency for these)
+
+**Firecrawl reserve reached** (S1-Build telemetry 15:11): paid page reads and site maps have stopped until 1 Jan. **Plan on stored copies and $0 direct reads only.** Recapture proposals stay staged.
+
+**Work that needs no export:**
+
+| Lane | Work |
+|---|---|
+| S2-Fee | Sydney `page_view`, then Notre Dame and the remaining fee-only providers from stored evidence; 2027 schedule leads on first-party hosts only |
+| S2-Calendar | UWA (staged intake delta done), then RMIT and Melbourne from stored international copies already in exports |
+| S2-L1 | the decision-E checks are ready. Continue the register review of non-departure rows |
+| S2-Link | rebind register (524), double degrees; proposals with exact identities |
+| S2-Reader | UQ view staged; the 78 unbound-page reads; shared fixtures |
+
+Use the existing redacted Admission diagnostics and hourly exports and the signed screens first (COORD-S1 14:12, step A).
