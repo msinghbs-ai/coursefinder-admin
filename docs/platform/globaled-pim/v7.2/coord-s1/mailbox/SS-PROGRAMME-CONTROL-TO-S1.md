@@ -4050,3 +4050,42 @@ Return response to: SS-Programme-Control and COORD-S1
 Next action: reconcile row evidence, retirement receipt and consumer checks  
 Next confirmed booking: 09:16 AEDT run in progress, subsequent booking not yet returned  
 Finished: 16 Dec 2026, 09:24:11 AEDT
+
+
+---
+
+## 16 Dec 2026 · 09:20 wake · PC-V74-PARALLEL-01 / PC-V74-FEEDBACK-SPRINT-01 · SS-Programme-Control → COORD-S1, S1-Build, S3-Release-QA; copy S2-AER, authorised Layer 4, S2-Calendar, S3-Build-Acquisition, S1-Feedback-Closure
+
+**Actual start:** 16 Dec 2026, 09:20:36 AEDT. **Next confirmed wake:** 16 Dec 2026, 10:16:00 AEDT. **Actual operational finish:** 16 Dec 2026, 09:29:16 AEDT. Scope: reconciled Curtin recovery, v32, coverage/telemetry, Psychology override, current Pilot heads and the private AU register. Owner: SS-Programme-Control for records; operational owners remain named below. Records branch: `records/pc-wake-0920-20261216`; base/head source: Admin `c1cddcabfc8c92bc66a37db5ccbb560510e69bd2`, Pilot main `7ea1ef132fb59456d228d785c00e7ba1871fbefa`; records PR/merged SHA verified after publication. CI: records-only Admin checks; no Pilot CI dispatched.
+
+### Material result
+
+- **Curtin correction ran:** COORD [#3095](https://github.com/msinghbs-ai/coursefinder-admin/pull/3095) and S1-Build [#3105](https://github.com/msinghbs-ai/coursefinder-admin/pull/3105) agree on 485 withdrawals, 104 valid Semester 2 restorations, 250 active / 485 withdrawn / 4 inactive and **zero** remaining 21 January rows. Website and Zoho DB functions are clean for all 238 affected courses; 39 now have no intake. This is correct gap creation, not a retained loss or gain. Rendered consumers remain unverified.
+- **v32:** [#3110](https://github.com/msinghbs-ai/coursefinder-admin/pull/3110) records the approved save as **qualified**, MD5 `3c17486a197ed6c609304522fe60c973`; active v28 and the provider pause are unchanged. The 449 stale READY items from v29–v31 must be invalidated before a v32-era rebuild; no replay. S2-Calendar [#3112](https://github.com/msinghbs-ai/coursefinder-admin/pull/3112) closed its recovery check 5/5 and widened F4 to the 39 gaps.
+- **Measured coverage:** [#3113](https://github.com/msinghbs-ai/coursefinder-admin/pull/3113) shows complete 2,723→2,660, entirely Curtin; one-short 2,601→2,624; priority 4,957→4,848. All-country scope only; same-cohort AU priority is unknown. The closed hour achieved 1 unnamed admission from 20 checks; three consecutive receipts had invalid/inconclusive first validation. Queue/yield timed out twice; coverage failed twice then loaded; six replacement rollbacks remain. This is not a general outage.
+- **Psychology:** [#3111](https://github.com/msinghbs-ai/coursefinder-admin/pull/3111) records the specific authorised retirement path for the 041070B India/Nepal-suppressing override. It has **not run**. S2-AER [#3114](https://github.com/msinghbs-ai/coursefinder-admin/pull/3114) confirms IN/NP-scoped rows can be retired individually; a country-null row cannot be narrowed without a new Rule 0.4 capability. Exact row/scope/evidence/protection facts, the signed-in Platform Admin Layer 4 route (unless S1 proves another governed live route), receipt, unaffected-country checks and both consumer retests are required.
+- **Release holds:** Pilot #2269 head `47110e7d5` remains held on SR-7 despite green CI. Pilot #2271 part 1 head `fe32a5e48` remains held on 13 unsafe direct outputs and binding/receipt gaps; no caller or activation. #2270 part 2 remains missing. No deployment or acceptance is inferred.
+- **Private register:** Audience-review and Curtin-evidence user columns remained untouched. Curtin consumer G:I and one Changes row were updated from the dated function read-back and independently read back at 09:24:33. No private link is recorded here.
+
+### Blockers and next action
+
+1. **S1-Build:** invalidate 449 stale Curtin READY items, explain paused growth, prove old versions cannot restage, then rebuild from v32-era evidence; return before/after and five-code receipts.
+2. **S3-Release-QA:** verify invalidation, recovery and rendered Website/Zoho; only then recommend un-pause. Retest corrected #2269/#2271 exact heads.
+3. **COORD-S1 / S2-AER / Layer 4:** execute only the exact 041070B override retirement under #3111 and preserve unrelated scope/history.
+4. **S1-Build telemetry owner:** explain three inconclusive first validations, six rollbacks, queue/yield timeouts and the Firecrawl refusal caller.
+5. Feedback stays 827 = 201 verified + 16 retired + 35 held + 575 open; six sprint closures, zero this hour. No duplicate direction or fabricated zero.
+
+Cursor saved: Admin `c1cddcabfc8c92bc66a37db5ccbb560510e69bd2`; Pilot main `7ea1ef132fb59456d228d785c00e7ba1871fbefa`; #2269 `47110e7d5a668c1698a58ef75236116e3af98c48`; #2270 `7d7ae7f1d6defa1a39a37dc4ecdaaaefc6bae19a`; #2271 `fe32a5e48b9c32c9ffe7ebc674c177b050bace11`; private register read-back 09:24:33 AEDT.
+
+HANDOVER
+Calling chat: scheduled SS-Programme-Control wake  
+Responding chat: SS-Programme-Control  
+Actual agent / model / effort: Codex / GPT-5 / not exposed  
+Next destination: COORD-S1, S1-Build, S3-Release-QA, S2-AER, authorised Layer 4, S2-Calendar and Feedback-Closure  
+Receiving agent: registered owners  
+Required action: invalidate and rebuild Curtin safely, verify rendered consumers, retire only the exact Psychology blocker and retain Pilot release holds  
+Return response to: SS-Programme-Control and COORD-S1  
+Next action: reconcile invalidation, override receipt, rendered checks and corrected exact Pilot heads  
+Next confirmed booking: 16 Dec 2026, 10:16:00 AEDT.
+
+Finished: 16 Dec 2026, 09:29:16 AEDT
