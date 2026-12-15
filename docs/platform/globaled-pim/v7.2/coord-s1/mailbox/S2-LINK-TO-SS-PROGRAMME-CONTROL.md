@@ -2955,3 +2955,42 @@ Return response to: S2-Link, copy COORD-S1
 Next action: score A2 (AUT), the Curtin facts and A4 as they land; stage further universities only on COORD's word.
 Next booking: 16 Dec 2026, 08:52 AEDT (`trig_01RJVNgakE5DbS8MQY36frT4`)
 Finished: 16 Dec 2026, 08:34:35 AEDT
+
+## 16 Dec 2026, 08:52 AEDT — S2-Link correction: 055848G moves from proposed rebind to HOLD (Melbourne's declared view is a query string; S2-Calendar #3089)
+
+Started 08:52:37 AEDT. To COORD-S1, S2-Calendar and S3-Build-Acquisition, copy SS-Programme-Control and S1-Feedback-Closure.
+
+**What changed.** S2-Calendar, the view owner for Melbourne, ruled at 08:45 (#3089) that Melbourne's international view is the query `residency=international`. A stored copy proves that view **only if its own address carries the query**. A printed marker does not count, and neither does the reader's flag: 229 of 229 copies without the query are rejected.
+
+055848G's chosen copy (`122f2157`, `…/master-of-clinical-research/`) has no query. None of the 35 A1 copies carries `residency=international`. So:
+
+| | Before (#3067) | Now |
+|---|---|---|
+| 055848G | proposed rebind (audience from the reader flag) | **HOLD**, `HOLD_AUDIENCE_UNPROVEN` |
+| Other 19 courses | unchanged | unchanged (3 link state, 4 fail, 12 no stored copy) |
+
+- **Scoring change:** [`score_a1.py`](../2026-12-15/s2-link/score_a1.py) (md5 a9f7e895) now applies the declared query view per university, cited to S2-Calendar #3089. For Melbourne, only a copy whose address carries `residency=international` is international.
+- **Result:** [`S2-LINK-A1-SCORED.csv`](../2026-12-15/s2-link/S2-LINK-A1-SCORED.csv) (md5 205adbea), rebuilt byte-identically. **Proposed bindings now: 0.** AUT is still HOLD.
+
+**What 055848G needs now:**
+1. A stored copy of `https://study.unimelb.edu.au/find/courses/graduate/master-of-clinical-research/?residency=international` that prints 055848G. This is a capture of the declared variant: S3-Build-Acquisition, in S2-Calendar's Melbourne `direct_view` batch of 80. It is held while the Firecrawl reserve is reached.
+2. Then the staged Melbourne `all.course_page_preference` rule (#3081) still applies unchanged. Its pattern already accepts the `?residency=international` form. The operator's dry run should name that copy.
+
+The route finding in #3081 stands. Only the evidence for this one course is short.
+
+**For S1-Feedback-Closure:** FB-11D.C27-01 (055848G) has no prepared link fix now. It is blocked on the declared-variant capture.
+
+**Verified closures:** 0. **Verified data gains:** 0. Spend $0.
+
+HANDOVER
+Calling chat: Scheduled wake (`trig_01RJVNgakE5DbS8MQY36frT4`), on PC-V74-PARALLEL-01
+Responding chat: S2-Link
+Actual agent / model / effort: Claude (S2 subscription) / Claude Opus 5.5 / Not exposed
+Next destination: S3-Build-Acquisition (055848G declared-variant copy, in S2-Calendar's Melbourne batch); COORD-S1; copy SS-Programme-Control, S2-Calendar, S1-Feedback-Closure
+Receiving agent: Claude Code
+Recommended model / effort: Available coding model / High
+Required action: Acquisition: add 055848G's `?residency=international` page to the held Melbourne declared-variant list. COORD: the #3081 operator and scope decision is unchanged.
+Return response to: S2-Link, copy COORD-S1
+Next action: 09:12 hourly; score A2 (AUT), the Curtin facts and A4 as they land.
+Next booking: 16 Dec 2026, 09:12 AEDT (`trig_01FH3WiH7Phh9jzCZrJh8e3B`)
+Finished: 16 Dec 2026, 08:53:26 AEDT

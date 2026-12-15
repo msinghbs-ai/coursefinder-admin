@@ -3,7 +3,8 @@ Usage (repo root): python3 -I score_a1.py <out.csv>
 Adapter from the export to score_rebind.py revision 4 (stated, not inferred):
   prints_own_cricos = y   S1-Build selected each copy because its latest fields_v1 reading lists the course's own CRICOS (#3052).
   view                    reader international_view: 'true' -> international; 'false' -> blank (NOT domestic: the reader saw no
-                          international view, which leaves the audience unproven).
+                          international view, which leaves the audience unproven). Where the university's declared view is a query
+                          string (DECLARED_QUERY_VIEW, view owner S2-Calendar #3089), only a copy whose address carries it is international.
   current link            from the BOUND file: url other than 'none' is the course's current link (status taken as active);
                           locks blank = none.
 One row per course: the best copy's result, or NO_STORED_COPY (acquisition), plus the current-link facts."""
@@ -15,6 +16,14 @@ E = G + 'v7.3/evidence/s1build/'
 ns = {'__name__': 'score_rebind_lib'}
 exec(compile(open(D + 'score_rebind.py').read(), 'score_rebind.py', 'exec'), ns)
 RANK = {'PASS_PROPOSED': 4, 'LINK_STATE': 3, 'HOLD': 2, 'FAIL': 1}
+# Declared international view that is a QUERY STRING (view owner S2-Calendar #3089, from the active mapping's page_view): a copy proves the
+# international view only when its own address carries that query; the reader flag alone does not (08:52 correction to #3067).
+DECLARED_QUERY_VIEW = {'de6d32b0-f91b-4dd0-a3da-a542f1aba5f2': 'residency=international'}  # The University of Melbourne (00116K)
+def intl(c):
+    q = DECLARED_QUERY_VIEW.get(c['provider_id'])
+    if q is not None:
+        return 'international' if q in c['url'].split('?', 1)[-1].split('&') and '?' in c['url'] else ''
+    return 'international' if c['view'].strip().lower() == 'true' else ''
 
 def main(out):
     bound = {r['course_id']: r for r in csv.DictReader(open(E + 'S1BUILD-EXPORT-0700-S2LINK-A1-BOUND.csv'))}
@@ -31,7 +40,7 @@ def main(out):
                              url='', evidence_id='', sha256='', captured_at='', view='', audience_basis='')); continue
         best = None; tally = collections.Counter()
         for c in cs:
-            r = dict(c, prints_own_cricos='y', view='international' if c['view'].strip().lower() == 'true' else '',
+            r = dict(c, prints_own_cricos='y', view=intl(c),
                      audience='', current_link_url=cur, current_link_status='active' if cur else '')
             res, why = ns['score'](cid, c['cricos'], c['provider_id'], r, c['active_lock'])
             tally[res] += 1
@@ -40,7 +49,7 @@ def main(out):
         _, _, res, why, c = best
         rows.append(dict(base, n_copies=len(cs), result=res, reasons=why + ' | copies: ' + ', '.join(f'{k} {v}' for k, v in sorted(tally.items())),
                          url=c['url'], evidence_id=c['evidence_id'], sha256=c['sha256'], captured_at=c['captured_at'], view=c['view'],
-                         audience_basis='reader international_view flag; served heading/segment NOT yet confirmed' if res == 'PASS_PROPOSED' else ''))
+                         audience_basis=('declared query view on the address' if c['provider_id'] in DECLARED_QUERY_VIEW else 'reader international_view flag; served heading/segment NOT yet confirmed') if res == 'PASS_PROPOSED' else ''))
     w = csv.DictWriter(open(out, 'w', newline=''), fieldnames=list(rows[0])); w.writeheader(); w.writerows(rows)
     print(collections.Counter(r['result'] for r in rows))
     for r in rows: print(r['cricos'], r['result'], r['current_link'][:70], '|', r['url'][:70], '|', r['reasons'][:150])
