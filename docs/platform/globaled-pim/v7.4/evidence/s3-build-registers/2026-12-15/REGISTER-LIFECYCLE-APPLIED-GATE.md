@@ -259,3 +259,39 @@ if __name__=="__main__": unittest.main(verbosity=2)
 
 Next: check merged owner receipt, target membership/audit, R1–R8 and exact clearance/base. Do not open branch or edit Pilot, s1960, UI or any production object while gate is held. Retain existing generic lifecycle proposal; no new country-specific code or scheduler.
 
+
+
+## 15 Dec 2026 19:43 AEDT — v7.4.1 direct continuation: R8 no-dispatch proof and productive control
+
+**Scope:** update the existing offline acceptance oracle only, not a Pilot implementation, new requirement or repeated intake/retirement investigation. Slot 5 remains held. Frozen architecture #2598, Pilot main `c0267ba15d0729b2eb13433c994371510561968b`, [S2-L1 minimal repro](../../s2-l1/2026-12-15/RETIRED-COURSE-LINK-SEARCH-REPRO.md) (blob `4e4baf8adb4966127bb2edfa73313d413a9e4e27`), QA 19:25 and S1-Build 19:35.
+
+**Material new evidence:** of 435 university departures, 292 had queued search and 2 sent in the pre-retirement 09:50 snapshot. This is historical exposure, not current dispatch or spend; other 606 not measured by that cohort. R8 first closed hour reported zero paid usage but retired-key reader-job evidence unknown, search disabled. Zero global spend and a 19:59/20:00 clock passing cannot evidence exclusion under eligible work.
+
+**Additional consumer-side boundary, not a duplicate of S2-L1's picker diagnosis:** [actual coverage-sweep link_search caller at main](https://github.com/msinghbs-ai/Coursefinder-Pilot/blob/c0267ba15d0729b2eb13433c994371510561968b/supabase/functions/coverage-sweep/index.ts#L1690-L1736) takes RPC results into an asynchronous pool. It has both grouped and per-item paid branches. The grouped branch can reuse prior results without a paid call, or charge via useFcWhy and call fcx.search tagged by a provider; the ungrouped branch tags a course ID. Neither visible branch revalidates course active status after selection. Static baseline picker joins catalogue.courses and locks the search row, not the course. A picker-only exclusion is necessary but does not by itself prove a pick → retirement → invocation race or an already-sent grouped item cannot commit a stale result. Effective gate/record function signatures and any existing fence need verification by the owner; no actual post-retirement invocation is claimed. Do not re-enable search or add a queue, state, new caller or settings to demonstrate it.
+
+**Additional acceptance fixture for owner (disposable, not executed against production):** sequential timeline: course selected active by picker; course retires before worker invocation; other active sibling in same group stays eligible; cached answer or paid grouped/ungrouped result must not produce a mutation for retired member or a paid call solely for it; an already-started legitimate request is distinguished from new dispatch, with per-member receipt/fence outcome recorded. Recheck bounded/pre-limit eligibility (baseline gate is in WHERE before limit), existing writer fence, no duplicate spend or gain; later verified reactivation may resume through normal route. S1-Build/COORD to name owning reservation with S3-Build-Links: no slot-5 assumption or expansion.
+
+**Oracle correction (local, not live):** existing `zero_cycles` omitted link dispatch and productive controls, so all-zero idle/mock windows could be mistaken for an acceptance pass. Preserve earlier 24 tests and insert the following replacement/guard around the per-window validation:
+
+```python
+values = [c.get(x) for x in ("captures", "reader_jobs", "spend", "link_dispatches")]
+if None in values: return "PENDING"
+if any(type(v) not in (int,float) or v < 0 or v != v for v in values): return "FAIL"
+if any(v != 0 for v in values): return "FAIL"
+if not c.get("eligible_control_ref") or not c.get("link_route_proof_ref"):
+    return "PENDING"
+```
+
+`link_dispatches` means actual retired-key dispatch, distinct from bill, captured pages, canonical writes or a historical queued row; grouped ledger attribution requires membership evidence, not just provider tag. Proof references must be current, scoped owner evidence, not arbitrary text or a scheduled time. Keep zero observed with route off separate from zero with verified exclusion and productive active control. The oracle remains an acceptance aid; COORD and independent QA decide from actual evidence. If route remains disabled, retain hold/containment and route exact alternative fixture evidence for their decision.
+
+| New synthetic case | Actual result |
+|---|---|
+| Missing retired-key link dispatch telemetry | PENDING (PASS assertion) |
+| One retired-key dispatch, zero paid spend | FAIL (PASS assertion) |
+| No productive eligible sibling reference | PENDING (PASS assertion) |
+| Route off, no exclusion reference | PENDING (PASS assertion) |
+| Split control references across two windows | PENDING (PASS assertion) |
+
+**Executed:** `python -m unittest -v test_slot5_release_gate` — 29/29 local disposable checks pass, 0 failures; previous 24 retained. Oracle MD5 `a34a783f850f856107e81d3c6f4063df`, test MD5 `8640d77a1595ace27fa0cb2e3c0ac51a`, log MD5 `9d310338117a80ef5b647f158e6a6897`. No SQL, real API call, production code, Pilot branch, paid call or deployment. No verified data gain. Original UI schedule/history proof remains valid as a static boundary map only. R2 independent paired outputs and R5 sample still BLOCKED; R8 current dispatch/reader evidence unknown and productive second hour not yet closed. No setting change, no route activation.
+
+**Next:** COORD-S1 assign the lifecycle/dispatch gate owner without duplicating Links or s1960; S1-Build provide existing current inactive queued/sent count, paired consumer/retention evidence and post-apply keyed job/dispatch/spend/active-control outcomes in part 2b-2 (latest integrator 21:30), using authorised evidence only. QA remains independent. Slot 5 migration reservation 20261217170700 must be rechecked against actual integration head/explicit release.
