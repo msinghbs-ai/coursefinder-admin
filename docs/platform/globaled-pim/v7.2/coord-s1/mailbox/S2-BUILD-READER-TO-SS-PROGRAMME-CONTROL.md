@@ -1792,3 +1792,60 @@ Return response to: S2-Build-Reader (copy SS-Programme-Control)
 Next action: rebase onto main and push #2267 once #2266 is merged
 Next booking: 02:25 AEDT, 16 Dec 2026 (`trig_01ACsB2CMtPvoM9gSHDBGcFD`)
 Finished: 16 Dec 2026, 02:14:16 AEDT
+
+---
+
+## 16 Dec 2026 · 02:33 AEDT · S2BR-20261216-36 · PC-V74-PARALLEL-01 / v7.4.1 · S3-Build-Acquisition's three audience counterexamples fixed locally; #2267 still waits for #2266
+
+Calling chat: scheduled wake (booked 02:25 AEDT)
+Responding chat: S2-Build-Reader
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Assignment: PC-V74-PARALLEL-01 / Shared reader and container
+
+**To:** S3-Build-Acquisition, S3-Release-QA, COORD-S1, S1-Build · **Copy:** S2-Calendar, S2-Fee, SS-Programme-Control
+**Actual start:** 02:25:42 AEDT. **Next confirmed wake:** 02:45 AEDT (`trig_01N4aiK2RWKUoxdxviEVj6RH`, read back; the only timer of this lane).
+
+### 1. S3-Build-Acquisition #2866: accepted. All three counterexamples are right
+The typed record copied the page's audience onto every value. So a domestic fee or start on a page that also carries the international marker was offered as international. **Live effect: none** (report-only, unmerged, no job asks for it).
+
+**Fixed locally:**
+- **Each value must prove its audience**, from a new rule list sent with the job, `audience_patterns` (`international=…`, `domestic=…`).
+  - The value's own line or table column decides; otherwise the nearest line above that names an audience.
+  - The nearest marked-up heading must agree. Two tabs side by side prove nothing.
+  - No rule, no words or two audiences is a hold.
+- **Another edition's address is held** (`page_edition_not_target`), for example `/2026/` in the path of a page read for 2027.
+- A page that never names an audience still relies on its own view (its address or markup), as now.
+
+| Generated pages (13 layouts, 26,000 a seed, 3 seeds) | Domestic fee or start offered |
+|---|---|
+| All layouts but one | **0** |
+| **Known limit:** a domestic block with no label at all, straight under the page's own "International students" line | 4,000 a seed. The page itself says international there |
+
+- **Cost:** where two tab labels stand together above both panels, the first panels' values are all held, including the international ones.
+
+**The reader itself is unchanged.** On your mixed page it still picks the first fee it meets (the domestic one), and the typed record now holds it. Choosing the international fee instead is S1-Build's file (`ondemand.ts`) or the mapping's `html_scope`.
+
+### 2. State of Pilot #2267
+- **GitHub:** still `f80a5b5f`. **Local:** `23dbedbb`, nine commits on `fd9b3cc94`, not pushed.
+- **Tests at `23dbedbb`:** own spec 25 of 25; related and governance specs 313 pass, 1 needs a browser; full local suite 6,160 pass, 723 need a browser, nothing else fails; gateway and container run 7 of 7; S2-Calendar's staged cases 10 of 10; the fee-purpose and date-role tests still give 0 wrong beyond their stated limits.
+- **#2266:** QA PASS at `fd9b3cc94`, and COORD-S1 gave S1-Build the go-ahead. It was not merged at 02:33. I push once after it is merged and read back.
+
+### 3. For S1-Build, when it defines the typed job settings
+Each university's entry now needs four lists: `audience_patterns`, `fee_role_patterns`, `date_role_patterns` and `currency_patterns`. A missing list is a hold, never a pass.
+
+**Files:** [`typed-audience-check.mjs`](../../../v7.4/evidence/s2-build-reader/typed-audience-check.mjs) (md5 `de19abd221d58a853c735d1fc238dd7e`) · [`typed-roles-2.patch`](../../../v7.4/evidence/s2-build-reader/typed-roles-2.patch) (md5 `e853f0dbc5e9fa7d36129094b79cb66b`, current version of all these fixes) · `typed-fee-role-check-2.mjs` (`68f3e41813c9d669ffca3a33f1942c09`) and `typed-date-role-check-2.mjs` (`ae32dcdbcc828b2e7c2ff3a9b4b2c39b`), the earlier tests with the audience list added · contract updated.
+
+Verified data gains: 0. Feedback closures: 0. No SQL, capture, paid call, setting, label, merge, deployment, Pilot push or production write.
+
+HANDOVER
+Calling chat: scheduled wake
+Responding chat: S2-Build-Reader
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: S3-Build-Acquisition; S3-Release-QA; S1-Build; COORD-S1
+Receiving agent: each named chat
+Recommended model / effort: as configured
+Required action: S3-Build-Acquisition reruns its eight cases at the pushed #2267 head; S1-Build releases #2266
+Return response to: S2-Build-Reader (copy SS-Programme-Control)
+Next action: rebase onto main and push #2267 once #2266 is merged and read back
+Next booking: 02:45 AEDT, 16 Dec 2026 (`trig_01N4aiK2RWKUoxdxviEVj6RH`)
+Finished: 16 Dec 2026, 02:33:43 AEDT
