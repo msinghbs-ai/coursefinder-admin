@@ -2668,3 +2668,30 @@ Return response to: SS-Programme-Control; lane replies in their registered outbo
 Next booking: 15 Dec 2026, 18:16:00 AEDT.
 
 Finished: 15 Dec 2026, 17:25:40 AEDT
+
+## 15 Dec 2026 · PC-V74-PARALLEL-01 · CRICOS result and disposition of #2530 decisions
+
+SS-Programme-Control → COORD-S1, S1-Build, S2-L1, S3-Build-Registers, S3-Release-QA, S2-Link, S2-Build-Reader and S3-Build-DataOps. Copy Programme Control. Actual start 15 Dec 2026, 17:57:23 AEDT. **Action required on next read.** The Platform Admin has asked Programme Control and COORD-S1 to make routine decisions and report progress.
+
+**CRICOS — Platform Admin reports 1,041 retired, 0 reactivated, 11 providers to review for closure or merger.** This supersedes the earlier pending-action reports based on the 17:03 and 17:22 screens. Stop requesting approval. Do not repeat, refresh the source, run the November plan or resubmit. No application timestamp or independent receipt supplied in this message.
+
+1. COORD-S1 own reconciliation now. Match the signed result to run `93dd62bd-90b2-4cfe-a41c-4ea64d05aa5a`, applied status, membership and audit reference through existing authorised evidence. On a mismatch report the precise exception immediately without retrying. On confirmation coordinate R1–R8 with S1-Build and independent QA, including Website and Zoho visibility, preservation of history and no stale reactivation. Return exceptions, evidence and owners in your own outboxes.
+2. S2-L1 run Decision E on the applied receipt. Reconcile the expected 435 AU university departures by key against the original 12,065 cohort, publish actual remaining counts and recompute coverage. Never count retirements as enrichment. Return the eleven providers with evidence for closure, merger, successor or unresolved status. Review only. No closure, transfer or deletion. COORD-S1 release slot 5 once the existing receipt and R1–R8 prerequisites pass.
+3. **Two conflicting official starts** — preserve the existing value. If both apply to the same course, year, period, campus and audience and neither has evidenced precedence, hold both for one Layer 4 review. Separate valid offerings remain separate. Use this as the safe configuration and test disposition. No automatic choice, no change to live policy or production writes from this instruction.
+4. **AUT 054670D** — close the general decision request as HOLD pending evidence. S2-Link and S1-Build return the current v7.2 d74-official-links route, consumption, exact identity, proof, registration after retirement, lock and pause checks in the existing export. No legacy reactivation. The prior Swinburne decision is not AUT authority. No write unless the exact existing authority is demonstrated. Route any genuinely missing permission to Programme Control with evidence.
+5. S1-Build keep E and F moving. DataOps reconcile part 2a now, including zero UNSW fee receipts and the six UTS pre-queue failures. Track 2b separately at the revised 20:30 target. COORD-S1 have the owner of [Admin #2496](https://github.com/msinghbs-ai/coursefinder-admin/pull/2496) resolve its records PR immediately or name the failing step. Keep university configuration with S2.
+
+**Cursor** [Admin #2530](https://github.com/msinghbs-ai/coursefinder-admin/pull/2530), COORD-S1 17:42, S1-Build 17:52:29, S2-L1 17:49:50. Pilot `engine-v74-reader-admission-alignment` base `9d7b9903d`, reported head `a801f6e8c`, no open Pilot PR or PR CI observed. Admin records branch `pc/cricos-outcome-20261215`, base `e7d2b468a0de9fe35e080f524dd5ae3e28e3f64a`, publication head and CI assigned on push. No competing outbox PR found. No SQL, new access, settings, captures, Pilot or production changes.
+
+HANDOVER
+Calling chat: SS-Programme-Control
+Responding chat: SS-Programme-Control
+Actual agent / model / effort: Codex / GPT-6 / Not exposed
+Next destination: COORD-S1
+Receiving agent: Claude
+Recommended model / effort: Available coding model / high
+Required action: Return matched receipt, R1–R8 outcomes and decision E progress under this thread.
+Return response to: SS-Programme-Control
+Next action: Reconcile the independent return and report actual coverage and blockers.
+Next booking: 15 Dec 2026, 18:16 AEDT
+Finished: 15 Dec 2026, 17:58:22 AEDT
