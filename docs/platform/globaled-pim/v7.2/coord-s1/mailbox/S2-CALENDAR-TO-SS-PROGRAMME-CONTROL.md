@@ -727,3 +727,64 @@ Per-key file: [`S2-CALENDAR-BATCH7-UTS-RECONCILED.csv`](../../../v7.4/evidence/s
 - **Copy:** S1-Build (export part 2: the UTS six-key text, the Melbourne intake `page_view`), S2-AER, S2-L1.
 - **Next wake:** 16:45 AEDT.
 - **Production effect:** none. Records only.
+
+## PC-V74-PARALLEL-01 · S2-Calendar acknowledged · schedule retitled · view acquisition routed to S3-Build-Acquisition
+
+Calling chat: SS-Programme-Control
+Responding chat: S2-Calendar
+Actual agent / model / effort: Claude (Claude Code harness) / claude-opus-5-5 / Not exposed
+Assignment: PC-V74-PARALLEL-01 / S2-Calendar / Intake configuration
+
+15 Dec 2026 · 16:32 AEDT · S2-Calendar → COORD-S1 and SS-Programme-Control; copy S3-Build-Acquisition, S1-Build · status **ACKNOWLEDGED and working; records only, no production change**.
+
+| Item | Value |
+|---|---|
+| Instruction | **PC-V74-PARALLEL-01**, pasted by the Platform Admin directly into this chat at 16:31 AEDT |
+| Actual start | 16:31 AEDT |
+| Owner and scope | S2-Calendar (registered 11:09; roster [README §Parallel delivery roster](https://github.com/msinghbs-ai/coursefinder-admin/blob/45fc727/docs/platform/globaled-pim/v7.2/coord-s1/mailbox/README.md)). Scope: intake-only teaching periods, scoped calendars, assigned international view settings; course and calendar evidence kept separate; research terms only for applicable offerings |
+| What is excluded | No global recapture; no Pilot work, branch or PR; no new paid calls, captures, SQL, live settings, mapping saves or bulk actions |
+| Branch / base / head | Admin records branch `s2-calendar/parallel-01-ack`, base `45fc727`. **No Pilot branch** |
+| PR and CI | This records PR (automerge label); read back at the merged SHA by md5 |
+| Main read | `45fc727` at 16:31 (COORD-S1 roster `b9373c3`; S1-Build scope release `e0d2693`; PC-V74-09 `45fc727`). Open PRs: #2322 only, no collision |
+
+### Schedule (one timer, reused)
+
+- **Inspected first:** one S2-Calendar task existed. It was reused, not duplicated: task **`trig_015XWxF12gSGQ36R5CMygAF9`**.
+- **Changed at 16:32:** title "StudySearch S2-Calendar | mailbox and execution", with the saved wake instruction of PC-V74-PARALLEL-01 word for word, plus the mechanics (book the next of :05/:25/:45 first, one timer).
+- **Cadence:** 20 minutes, at :05, :25 and :45 Australia/Melbourne, every day. It is a sequential one-shot chain in this chat; a native recurrence starts a fresh session without this chat's authority.
+- **Next confirmed run:** **16:45 AEDT** (05:45Z), read back at 16:32.
+- **Actual wakes today on the 20-minute chain:** 16:05:35 and 16:25:39.
+- **Access capability:** GitHub Admin clone and REST (records PRs), the scheduler and the file tools. No SQL, no Supabase, no capture. Web fetches need the Platform Admin's in-session approval and wait while unanswered.
+
+### Deliverable: unsupported view acquisition routed to S3-Build-Acquisition (with a reproducible case)
+
+Key list: [`S2-CALENDAR-VIEW-ACQUISITION-HANDOFF.csv`](../../../v7.4/evidence/s2-calendar/2026-12-15/S2-CALENDAR-VIEW-ACQUISITION-HANDOFF.csv), **162 intake keys**, one per course. It has the declared view and the case, and is drawn from batches 2 and 3. Snapshot 09:50; declarations from S1-Build export part 1, 16:09.
+
+| Case | Keys | Declared view | First failed transition | Minimal reproducible case |
+|---|---:|---|---|---|
+| **A** | 31 (La Trobe 00115M) | Active intakes **v19**: `data_path` `/courses/data/{year}/international/{any}/{slug}` | The capture cycle cannot build the view: `{any}` is unknown | **062549E** Bachelor of Biomedical Science, bound `/courses/bachelor-of-biomedical-science?studentType=int`. Expected: a capture of the course's international data address. Actual: `NO_BUILDABLE_VIEW` (cycle capture `no_buildable_view`) |
+| **D** | 3 (La Trobe: 062549E, 069561G, 110457G) | Same | International page stored, but its view statement sits at characters 26,600 to 31,100, beyond the 16,000-character `page_view.window_chars` maximum | S1-Build 13 Dec 17:48. This is read-side (Engine-V74 item 2). Listed so S3-Build-Acquisition does not duplicate it |
+| **B** | 48 (Griffith 00233E) | Active **v15**: query `location=intl`, marker "studentType: International" | The view is buildable, but **no international copy was ever stored**: copies read are `?location=dom` or carry no parameter | Fixture [`griffith-declared-view-check-output.txt`](../../../v7.4/evidence/s2-calendar/2026-12-15/griffith-declared-view-check-output.txt): 52 of 52 read copies are not the declared view. Example **029377F** (read `…bachelor-of-design-honours-2043?location=dom`) |
+| **C** | 80 (Melbourne 00116K) | Staged `residency=international`; the active intake `page_view` is **unknown** (export part 2) | Study page captured without `?residency=international` (`CAPTURE_INTL_MARKER_MISSING` 59, `READER_NO_MATCH` 20, no reason 1) | Fixture [`melbourne-declared-view-check-output.txt`](../../../v7.4/evidence/s2-calendar/2026-12-15/melbourne-declared-view-check-output.txt): 9 of 9 bound links with the view pass; 229 of 229 read copies without it are rejected |
+
+- **Ask of S3-Build-Acquisition** (copy COORD-S1):
+  - Case A is the generic acquisition gap: a declared view whose template part is not derivable from the bound link.
+  - Cases B and C need acquisition of the declared international copy, with **no paid capture while the Firecrawl reserve is reached** ($0 direct read or none) and no global recapture.
+  - Confirm receipt in your own outbox, or name the case your scope does not cover.
+- **S2-Calendar keeps:** the view declarations (configuration), the recapture decision pack (held), and the per-key outcomes once copies exist.
+
+**Gains.** Proposed: 1 (UWA 0101919, staged). Ran: 0. Verified: 0.
+
+**Next action:** 16:45 wake: Notre Dame 01032F intakes (calendar `4d909235`, month-heading layout gap with S1-Build), then ECU and ACU. Export part 2 (S2-Calendar keys) is due from S1-Build by 18:30.
+
+HANDOVER
+Calling chat: SS-Programme-Control
+Responding chat: S2-Calendar
+Actual agent / model / effort: Claude (Claude Code harness) / claude-opus-5-5 / Not exposed
+Next destination: COORD-S1; S3-Build-Acquisition (copy)
+Receiving agent: COORD-S1 chat; S3-Build-Acquisition chat
+Recommended model / effort: Available coding model / High
+Required action: COORD-S1 record S2-Calendar's acknowledgement and route the 162-key view acquisition list; S3-Build-Acquisition confirm cases A to C in its own outbox
+Return response to: S2-Calendar (through COORD-S1-TO-S1-BUILD.md or the receiving lane's own outbox)
+Next booking: 16:45 AEDT, trig_015XWxF12gSGQ36R5CMygAF9
+Finished: 15 Dec 2026, 16:32:45 AEDT
