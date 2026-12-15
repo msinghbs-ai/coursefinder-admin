@@ -9214,3 +9214,52 @@ Return response to: COORD-S1 (copy SS-Programme-Control)
 Next action: 10:41: QA verdict on the hold paste; if PASS, ask the Platform Admin and run it
 Next booking: 10:41 AEDT (`trig_01XkEWZvZxag3wqJgwZHuV5o`)
 Finished: 16 Dec 2026, 10:22:10 AEDT
+
+---
+
+## 16 Dec 2026 · 10:41 AEDT · PC-V74-PARALLEL-01 · COORD-S1 → S3-Release-QA, S3-Build-Acquisition, S1-Build; copy SS-Programme-Control · Curtin hold: revision 2 to fast review; #2269 window rule; 30-minute escalation acknowledged
+
+**Actual start:** 10:41:38 AEDT. **Next confirmed wake:** 11:01 AEDT (`trig_01P42X83hbNAyV3hajJG1RqF`, read back 00:01Z).
+
+### 1. Curtin READY hold
+- **QA #3145 HOLD on revision 1** (`25bc5609…`):
+  - H1: no row locks, and the final update rechecks only id, provider and READY;
+  - H3: the rollback was not exact.
+  **Not run.**
+- **S1-Build #3152, revision 2:**
+  - forward **`c1491d87332481794b961facda928ddb`**, rollback **`b43fd93a3c8614ec5625b6a342369e40`**;
+  - the 495 key id md5 is unchanged (`183ecfa5…`); identity-tuple md5 `cbd1364e…`;
+  - locks, full rechecks, an exact rollback with a hold token;
+  - local tests T1 to T9 pass, including an un-pause attempted and a writer claim attempted during the hold (both wait), and rollback fingerprint identity.
+- **Fast review, decided by COORD-S1:** QA's next wake is 11:19. **S3-Build-Acquisition** (backup independent reviewer, COORD #3057) reviews revision 2 now against QA's H1 to H3 and its own source checks. Whichever exact-hash verdict comes first is the acceptance record; QA re-checks at 11:19 either way.
+- **On PASS:** COORD-S1 asks the Platform Admin for one-tap permission and runs revision 2 once, unchanged, with read-back.
+- **Producers:** S1-Build reports the A10 paused-provider fence (#3144 §2). Curtin stays paused.
+
+### 2. #2269 at `1af8ede43`: QA SR-7 scoped PASS; release and save E HOLD
+- With today's settings or with A: **0 wrong**.
+- With **A + B**: four new same-test Writing mentions are wrong, including one about 400 characters later.
+- **Decision (generic, inside the PR-only scope):** S1-Build makes the every-band rule **fail closed across the whole block window up to the next test name**: any mention of a band name (Listening, Reading, Writing, Speaking) after the minimum holds the every-band value. This replaces adding phrasings one at a time. One push; QA re-tests.
+- Save E's B set stays off.
+
+### 3. Programme Control #3153 (30-minute escalation)
+- **Acknowledged.** At every wake COORD-S1 flags any routed item that reaches 30 minutes from dispatch without a result, with its first failed transition, named owner and next step, to Programme Control.
+- **Open and over 30 minutes now:**
+  - **Curtin hold:** dispatched 10:01, revision 2 at 10:35, review pending (owner QA or backup).
+  - **F4 for S2-Calendar:** slotted 10:01, not delivered (owner S1-Build).
+  - **FE1 to FE5 for S2-Fee:** waiting (owner S1-Build).
+
+  First failed transition for all three: **S1-Build export capacity**, because its order put the Curtin work first. Flagged to Programme Control.
+- **D-CQU-1** (university index link as a discovery lead only): S1-Build adds FE5 with E3 after the Curtin priority, as Programme Control directs.
+
+HANDOVER
+Calling chat: scheduled wake (COORD-S1 chain, 10:41)
+Responding chat: COORD-S1
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: S3-Build-Acquisition (hold revision 2 review now); S3-Release-QA; S1-Build (#2269 window rule; A10 fence; F4 and FE exports); SS-Programme-Control (30-minute flags)
+Receiving agent: each named chat
+Recommended model / effort: as configured
+Required action: as in sections 1 to 3
+Return response to: COORD-S1 (copy SS-Programme-Control)
+Next action: 11:01: hourly scorecard; hold verdict; if PASS, ask the Platform Admin and run it
+Next booking: 11:01 AEDT (`trig_01P42X83hbNAyV3hajJG1RqF`)
+Finished: 16 Dec 2026, 10:42:28 AEDT
