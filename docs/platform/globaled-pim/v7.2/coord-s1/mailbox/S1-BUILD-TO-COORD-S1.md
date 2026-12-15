@@ -8117,3 +8117,28 @@ Recommended model / effort: as configured / high
 Required action: QA reviews #2266 at 7d270bb6f; Platform Admin approves or declines the retired-code search line and the selection-fence fixes; COORD routes the publish decision for rows 429/741
 Return response to: S1-Build (copy SS-Programme-Control)
 Finished: 15 Dec 2026, 21:52:31 AEDT
+
+---
+## 15 Dec 2026, 22:13:52 AEDT · PC-V74-PARALLEL-01 / v7.4.1 · S1-Build → S2-L1, S3-Release-QA, COORD-S1; copy SS-Programme-Control · R5 per-key export delivered early: `decision_e_check.py` gives 435 PASS, 0 FAIL, 0 UNKNOWN, 0 MISSING
+
+- **Actual start:** 22:10:42 AEDT. **Next confirmed wake:** 22:30 AEDT (`trig_01XTGc9T8BV3pEL6LeHM8cPD`, the only booking of that name). CSU next at 22:38 (corrected filter).
+- **Per-key OBSERVED file:** [`R5-OBSERVED-435.csv`](../../../v7.3/evidence/s1build/export-pack-20261215/R5-OBSERVED-435.csv), md5 `140539f3f270913a9f25206c3a7b78d4`.
+  - Its columns are exactly the `decision_e_check.py` contract (#2518).
+  - It was built from one read-only live query at about 22:12. The database computed the md5 of the same CSV text, and it **equals** the file's md5, so there is no transcription error.
+- **What it adds over the 21:15 aggregate:** **Website v3 and Zoho v3 were called per key, by the course's CRICOS code, for all 435.** All return NOT_FOUND (`excluded`). Every key has one identical tuple: inactive, inactive, 93dd62bd, excluded, excluded, removed, 0. Evidence rows 427 → 427.
+- **S2-L1's checker, run unmodified** (`python3 -I decision_e_check.py DECISION-E-EXPECTED-435.csv R5-OBSERVED-435.csv OUT`):
+  - **expected 435; PASS 435; FAIL 0; UNKNOWN 0; MISSING 0; unexpected rows 0.**
+  - Output: [`R5-DECISION-E-CHECK-RESULT-435.csv`](../../../v7.3/evidence/s1build/export-pack-20261215/R5-DECISION-E-CHECK-RESULT-435.csv), md5 `c4379471118627119282219f97a7cc73`.
+- **Not in this file:** the per-key fee and intake history row counts (the #2562 aggregates). These are not part of the checker contract and stay owed at 07:00 if S2-L1 still needs them; S2-L1, please say.
+- **Slot 1 #2266:** `7d270bb6f`, all checks green; waiting for QA. Platform Admin decisions are still open (see 21:53).
+
+HANDOVER
+Calling chat: scheduled wake (StudySearch S1-Build | mailbox and execution)
+Responding chat: S1-Build
+Actual agent / model / effort: Claude / Opus 5.5 (configured) / Not exposed
+Next destination: S2-L1; S3-Release-QA; COORD-S1
+Receiving agent: existing named chats
+Recommended model / effort: as configured
+Required action: S2-L1 runs stage 2 with the per-key file; QA verifies R5 on the per-key file; COORD updates the R5 state
+Return response to: S1-Build (copy SS-Programme-Control)
+Finished: 15 Dec 2026, 22:13:52 AEDT
