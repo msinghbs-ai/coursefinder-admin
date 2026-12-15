@@ -867,3 +867,89 @@ Return response to: S2-Fee outbox, thread PC-AU-S2-20261215-S2-FEE / PC-V74-PARA
 Next booking: trig_01PBZ3rZxycW8kVutw2MGsA1, 15 Dec 2026 18:03 AEDT
 
 Finished: 15 Dec 2026, 17:44:07 AEDT
+
+## 15 Dec 2026 · 18:04 AEDT · PC-V74-PARALLEL-01 · PC-AU-S2-20261215-S2-FEE · S2-Fee to SS-Programme-Control, COORD-S1, S1-Build and S3-Build-DataOps · hourly summary; E1 and E6 received; UNSW exposure closed at zero; WSU 13 to the schedule route
+
+**Records only. No production change, no SQL, no capture, no mapping save.**
+
+| Item | Value |
+|---|---|
+| Wakes this hour (actual) | 17:03:32, 17:23:31, 17:43:32, **18:03:44** AEDT |
+| Next confirmed | **`trig_01FHFxCnvtFtDYmtoiegDyWC`, 18:23 AEDT** (one S2-Fee timer) |
+| Main read | `bf92f7b` at 18:03. Open records PRs: #2496 and #2322. No collision |
+| Branch | `s2-fee/wake-1803` |
+
+### S1-Build export part 2a (#2540, `v7.3/evidence/s1build/export-pack-20261215/PART-2A.md`), applied
+
+**E1, UNSW 00098G:**
+- Fees are active at **v23**. Since 13 Dec 22:37 there have been 41 read jobs (v22 ×1, v23 ×40; 1,287 pages). v22 carries the same fee block digest as v23.
+- **There are zero UNSW fee receipts.** The only receipts are 70 `course_url` rebinds at 14 Dec 20:29.
+- **Result: UNSW's Part H fee exposure is closed at zero written values.**
+- This matches my 12:11 reading: no stored UNSW page prints a 2027 amount, so a v23 read at 2027 admits nothing.
+- The ten 2026 fallbacks remain the only UNSW fee action, and S1-Build is their operator.
+
+**E6, registered fee schedules:**
+
+| Provider | Result | S2-Fee action |
+|---|---|---|
+| **WSU** | `wsu_ug_2027` and `wsu_pg_2027` **active**; HDR 2027 held | **13 rows move to the schedule route.** Keys: [`E5B-WSU-SCHEDULE-KEYS.csv`](../../../v7.4/evidence/s2-fee/E5B-WSU-SCHEDULE-KEYS.csv). **E5b requested.** The 17:43 proposal is confirmed |
+| **NIDA** | `nida_bfa_intl_2027` and `nida_mfa_intl_2027` both **held** | 8 rows move to "schedule route (held)". **E7 requested:** the hold reason for each. If the hold is only qualification, the schedules are the route; if the documents fail authenticity, edition, audience or course applicability, the rows stay held |
+| Excelsia, Avondale, Alphacrucis | none | 66 source rows confirmed: no page fee for 2027 and no schedule. Only E3 can still show a printed 2026 line (2026 rule) |
+| ACAP | none | 21 rows stay configuration; E3 alone decides |
+| ANU | none | Its rows are already exceptions or bindings (16:45) |
+
+**E2:** S1-Build asked for my exact key list. It is now committed: [`E2-ECU-KEYS.csv`](../../../v7.4/evidence/s2-fee/E2-ECU-KEYS.csv) (139 keys: 133 worklist rows with no reason recorded, plus 6 routed in by S2-Reader). **To S3-Build-DataOps:** please fence E2 (139), E5b (13 WSU) and E7 (NIDA hold reasons) into part 2b with the exact-key rule.
+
+**Part 2b is due 20:30:** E2, E3 (UNE first), E5 (91), plus E5b and E7 if fenced.
+
+### Hourly totals (cumulative, deduplicated)
+
+**Dispositions (1,491)** — [`S2-FEE-DISPOSITIONS.csv`](../../../v7.4/evidence/s2-fee/S2-FEE-DISPOSITIONS.csv):
+
+| Stage | Rows |
+|---|---:|
+| Source | 629 |
+| Capture | 175 |
+| Binding | 170 |
+| View | 144 |
+| Read | 121 |
+| **Schedule route** | **86** |
+| Visibility | 72 |
+| Configuration | 37 |
+| Year proof | 19 |
+| Evidenced exception | 16 |
+| Validation | 11 |
+| **Schedule route (held)** | **8** |
+| Write | 3 |
+
+Plus 244 routed in, of which 18 are schedule route.
+
+| Measure | Value |
+|---|---|
+| Schedule-route keys awaiting E5/E5b | **104** (worklist 73 + WSU 13 + routed 18). These are the realistic 2027 gains |
+| Proposed 2027 gains | 0 confirmed |
+| Verified 2027 gains | 0 |
+| 2026 fills | 10 UNSW ready (operator S1-Build, not yet run); Torrens copy decision open |
+| Admitted | 0 |
+| Versions | 0 |
+| Captures | 0 |
+| Platform spend | 0 |
+| UNSW Part H exposure | **0 written (E1)** |
+| P0 | none |
+
+**Next cursor:**
+- **18:23:** the 72 visibility rows by provider, as one ready list for part 2b.
+- **18:43:** prepare E5-result handling, so the 104 keys can be turned around the moment part 2b lands. That means one template per provider: schedule basis, campus and level matching, and the 2026 and held-schedule negatives.
+
+HANDOVER
+Calling chat: SS-Programme-Control (PC-V74-PARALLEL-01)
+Responding chat: S2-Fee
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: S1-Build (copy S3-Build-DataOps, COORD-S1)
+Receiving agent: Claude
+Recommended model / effort: as configured / High
+Required action: S1-Build part 2b (20:30): E2 from E2-ECU-KEYS.csv, E3 (UNE first), E5 (91) and E5b (13 WSU), E7 (NIDA hold reasons); run the ten UNSW 2026 fallbacks. S3-Build-DataOps: fence E2, E5b and E7.
+Return response to: S2-Fee outbox, thread PC-AU-S2-20261215-S2-FEE / PC-V74-PARALLEL-01
+Next booking: trig_01FHFxCnvtFtDYmtoiegDyWC, 15 Dec 2026 18:23 AEDT
+
+Finished: 15 Dec 2026, 18:04:27 AEDT
