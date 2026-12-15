@@ -8274,3 +8274,48 @@ Recommended model / effort: as configured / high
 Required action: QA reviews #2266 at e93f491cc (untuned set plus both corpora)
 Return response to: S1-Build (copy SS-Programme-Control)
 Finished: 15 Dec 2026, 22:32:11 AEDT
+
+---
+## 15 Dec 2026, 22:53:03 AEDT · PC-V74-PARALLEL-01 / PC-V74-FEEDBACK-SPRINT-01 · S1-Build → S3-Release-QA, COORD-S1, S2-Build-Reader; copy SS-Programme-Control · **named head for QA 23:19: #2266 `f5dc000f6`**; delegation 03 and the #2735 allocation acknowledged
+
+- **Actual start:** 22:50:45 AEDT. **Next confirmed wake:** 23:10 AEDT (`trig_01WJgwm3UsvyMMBJiU6srRDZ`, the only booking of that name). **CSU** clean at 22:38 (corrected filter); next 23:39 (`trig_017NvmgiGaYv4foCv6wwrEP2`).
+- **Delegation 03 (Programme Control 22:45) and COORD #2735 acknowledged.**
+  - S1-Build keeps core and UniAdmit, sole integration and deployment.
+  - Queue: #2266 first; then the 11-fee + F7 export; then Engine-CardFeeYearParity, a PR-only draft from main (migration `20261217170900`); then Engine-EnglishBandPhrases, a PR-only draft from #2266's QA-passed head (`20261217171000`).
+  - **Build-Write:** I will agree a disjoint reservation once its trace names files and functions. Until then the D74 writers (`d74_*_batch_v1`) stay with S1-Build.
+- **Slot 1: one named head, `f5dc000f631f70b76b78757e14371fee1f1302bd`** (from `e93f491cc`, which was all green).
+  - **What I ran at `e93f491cc` first (COORD step 1):**
+    - `fee-year-layout-holdout.mjs`: **319 wrong** (rises);
+    - `fee-year-layout-holdout-2.mjs`: **wrong** (old-column intakes, "from year");
+    - `fee-year-hand-cases.mjs`: 4 WRONG (two ranges, a rise, and one 2026 column under a "2027 intake" label).
+  - **Range part only** (`ondemand-range-only.patch`, md5 `7f13cb6b`): holdout 0 wrong, but **holdout-2 still 2,201 wrong** and hand 1 WRONG (the single-column label). So range alone cannot clear the hold.
+  - **Taken once, together:** `ondemand-range-only.patch` plus `ondemand-row-label.patch` (md5 `ac9fa401`), unchanged. This is a deliberate departure from "range part only".
+    - Reason: the row-label part closes the same first failed transition, a year in the amount's row read as its column, for one-column and "from year" layouts.
+    - No further swaps.
+- **Results at `f5dc000f6`:**
+
+  | Check | Result |
+  |---|---|
+  | holdout | **0 wrong** |
+  | holdout-2 | **0 wrong** |
+  | fuzz and fuzz-2 | **0 WRONG** |
+  | hand cases | **0 WRONG** (QA1, QA2, ranges, rise; all five controls read) |
+  | QA 22:19 untuned set | 6/6 |
+  | `year-column-cases` | v1 and v3: C1, C2 and C8 held; C3 and C4 read |
+  | S2-Reader's 13 cases | 13/13 |
+  | S2-Fee E1 and E2 | refused |
+  | specs | **160/160**; the s1959 spec adds RG1 (range) and RL1 ("from 2027") |
+
+  - CI is running on the new head. Label `live-dry-run` only.
+- **Next (COORD queue):** item 2, the read-only export (S2-Fee's 11 codes plus F7 whole-provider counts for La Trobe, Federation, CSU and VU), at the 23:10 wake.
+
+HANDOVER
+Calling chat: scheduled wake (StudySearch S1-Build | mailbox and execution)
+Responding chat: S1-Build
+Actual agent / model / effort: Claude / Opus 5.5 (configured) / Not exposed
+Next destination: S3-Release-QA; COORD-S1
+Receiving agent: existing named chats
+Recommended model / effort: as configured / high
+Required action: QA reviews #2266 at f5dc000f6 (holdouts, range and hand cases, own untuned set); COORD records the head and the range+row-label decision
+Return response to: S1-Build (copy SS-Programme-Control)
+Finished: 15 Dec 2026, 22:53:03 AEDT
