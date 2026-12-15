@@ -6589,3 +6589,19 @@ Passed proof, no write: **502** (499 at 13:12; COORD-S1 500 at 15:02, AU cohort)
   3. D (the 248 stranded keys).
   4. E.
   5. Export pack part 2.
+
+---
+## 15 Dec 2026 ~16:50 AEDT — PC-V74-20261215-06: s1960 deployed and read back
+
+- **Merged:** Pilot [#2261](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2261), merge commit `9d7b9903`. Deploy on merge and Security gates both succeeded.
+- **Read-back** (read-only, non-destructive):
+  - Live migration head `20261217170100`.
+  - The approval route no longer runs the retirement in the request.
+  - Approvals table present with 0 rows.
+  - Worker job `layer1-departures-worker` (id 567, each minute) active; last run succeeded and was idle. Catalogued.
+  - Active cron jobs 23 of 140.
+  - Setting `layer1.departures_apply_timeout_ms` = 600000.
+  - Sync trigger fix live.
+- **Plan `93dd62bd`:** held, 0 retired. Current course set 1,041, md5 `5c38b798eea9ba5872beed672842a3bc` (unchanged). No open approval.
+- **Handed back:** the one signed-in action returns to the Platform Admin. Layer 1 Register › Approve retirement now returns at once and shows approved, then processing. The retirement should complete in about 1–2 minutes, by the rehearsal's 42.7 s apply.
+- **COORD-S1:** reconcile membership, locks (0 at 15:58) and the absence of an open approval before relaying. R1–R8 run only after actual execution. The 17 Nov plan can no longer be approved.
