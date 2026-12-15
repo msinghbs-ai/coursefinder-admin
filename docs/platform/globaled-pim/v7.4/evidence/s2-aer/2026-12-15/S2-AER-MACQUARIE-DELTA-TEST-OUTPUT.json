@@ -1,0 +1,204 @@
+{
+  "reader": "aer-section-v1",
+  "passed": 14,
+  "failed": 0,
+  "results": [
+    {
+      "name": "mapping equals the staged expected mapping",
+      "pass": true,
+      "detail": {
+        "shape": "heading_section",
+        "audience": "international",
+        "section": {
+          "start": [
+            "Academic requirements"
+          ],
+          "stop": [
+            "How is the international selection rank calculated",
+            "English language requirements"
+          ],
+          "kinds": [
+            {
+              "kind": "minimum_grade",
+              "contains": [
+                "International selection rank"
+              ]
+            }
+          ],
+          "connectors": {},
+          "max_lines": 3
+        }
+      }
+    },
+    {
+      "name": "mapping passes aerTableMappingProblem",
+      "pass": true,
+      "detail": null
+    },
+    {
+      "name": "P1 positive 001357G Bachelor of Arts",
+      "pass": true,
+      "detail": {
+        "rows": [
+          {
+            "kind": "minimum_grade",
+            "audience": "international",
+            "quote": "International selection rank: 70",
+            "min_entry_score": null
+          }
+        ],
+        "dropped": [
+          "no_kind_phrase"
+        ],
+        "reason": null
+      }
+    },
+    {
+      "name": "P2 positive 001362K Bachelor of Economics",
+      "pass": true,
+      "detail": {
+        "rows": [
+          {
+            "kind": "minimum_grade",
+            "audience": "international",
+            "quote": "International selection rank: 80",
+            "min_entry_score": null
+          }
+        ],
+        "dropped": [
+          "no_kind_phrase"
+        ],
+        "reason": null
+      }
+    },
+    {
+      "name": "P3 positive 001365G Bachelor of Science",
+      "pass": true,
+      "detail": {
+        "rows": [
+          {
+            "kind": "minimum_grade",
+            "audience": "international",
+            "quote": "International selection rank: 75",
+            "min_entry_score": null
+          }
+        ],
+        "dropped": [
+          "no_kind_phrase"
+        ],
+        "reason": null
+      }
+    },
+    {
+      "name": "P4 positive 020161F Bachelor of Medical Sciences",
+      "pass": true,
+      "detail": {
+        "rows": [
+          {
+            "kind": "minimum_grade",
+            "audience": "international",
+            "quote": "International selection rank: 85",
+            "min_entry_score": null
+          }
+        ],
+        "dropped": [
+          "no_kind_phrase"
+        ],
+        "reason": null
+      }
+    },
+    {
+      "name": "P5 heading printed with a trailing colon still opens the block",
+      "pass": true,
+      "detail": {
+        "rows": [
+          {
+            "kind": "minimum_grade",
+            "audience": "international",
+            "quote": "International selection rank: 70",
+            "min_entry_score": null
+          }
+        ],
+        "dropped": [],
+        "reason": null
+      }
+    },
+    {
+      "name": "P6 block repeated on the page (two layouts): one row, duplicate quote ignored",
+      "pass": true,
+      "detail": {
+        "rows": [
+          {
+            "kind": "minimum_grade",
+            "audience": "international",
+            "quote": "International selection rank: 70",
+            "min_entry_score": null
+          }
+        ],
+        "dropped": [],
+        "reason": null
+      }
+    },
+    {
+      "name": "N1 near miss: 'Meet the academic requirements' is not the exact heading",
+      "pass": true,
+      "detail": {
+        "rows": [],
+        "dropped": [],
+        "reason": "no mapped heading on the page"
+      }
+    },
+    {
+      "name": "N2 negative control: postgraduate page with no 'Academic requirements' heading",
+      "pass": true,
+      "detail": {
+        "rows": [],
+        "dropped": [],
+        "reason": "no mapped heading on the page"
+      }
+    },
+    {
+      "name": "N3 risk R1: heading and value joined on one line do not open a block",
+      "pass": true,
+      "detail": {
+        "rows": [],
+        "dropped": [],
+        "reason": "no mapped heading on the page"
+      }
+    },
+    {
+      "name": "N4 stop line holds the kind phrase but closes the block; a rank printed after it is not read",
+      "pass": true,
+      "detail": {
+        "rows": [],
+        "dropped": [],
+        "reason": "no line under the mapped headings holds a kind phrase"
+      }
+    },
+    {
+      "name": "N5 risk R2: more than max_lines=3 lines before the rank: cut as over_row_limit (held for a person)",
+      "pass": true,
+      "detail": {
+        "rows": [],
+        "dropped": [
+          "no_kind_phrase",
+          "no_kind_phrase",
+          "no_kind_phrase",
+          "over_row_limit"
+        ],
+        "reason": "no line under the mapped headings holds a kind phrase"
+      }
+    },
+    {
+      "name": "N6 hypothetical domestic wording 'Selection rank' without 'International' gives no row",
+      "pass": true,
+      "detail": {
+        "rows": [],
+        "dropped": [
+          "no_kind_phrase"
+        ],
+        "reason": "no line under the mapped headings holds a kind phrase"
+      }
+    }
+  ]
+}

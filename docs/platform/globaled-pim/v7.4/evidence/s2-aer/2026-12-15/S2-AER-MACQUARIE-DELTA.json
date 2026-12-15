@@ -1,0 +1,288 @@
+{
+ "id": "PC-V74-PARALLEL-01/S2-AER/MQ-DELTA-1",
+ "owner": "S2-AER",
+ "written_aedt": "2026-12-15T16:34",
+ "status": "staged and tested against the Pilot reader; not set, not run, not admitted. Decision M remains with the Platform Admin.",
+ "provider": {
+  "name": "Macquarie University",
+  "provider_id": "188103a5-1aba-4f99-bd3e-0416659086d3"
+ },
+ "pilot_source": {
+  "repo": "msinghbs-ai/Coursefinder-Pilot",
+  "commit": "9d7b9903d",
+  "files": [
+   "supabase/functions/coverage-sweep/aer-table-map.ts (aerHeadingSectionRead, aerTableMappingProblem)",
+   "supabase/migrations/20261214010000_cf247_pra_a1_entry_heading_sections.sql (aer_heading_section_mapping_v1, aer_section_propose_v1)"
+  ]
+ },
+ "rule": {
+  "scope": "provider",
+  "field": "aer",
+  "key": "heading_sections",
+  "set_call_for_the_platform_admin": "security.reader_rule_set_v1('provider', '188103a5-1aba-4f99-bd3e-0416659086d3', 'aer', 'heading_sections', <value>, '<reason quoting the approval>')",
+  "value": [
+   "start=Academic requirements",
+   "stop=How is the international selection rank calculated",
+   "stop=English language requirements",
+   "kind:minimum_grade=International selection rank",
+   "audience=international",
+   "max_lines=3"
+  ],
+  "expected_mapping": {
+   "shape": "heading_section",
+   "audience": "international",
+   "section": {
+    "start": [
+     "Academic requirements"
+    ],
+    "stop": [
+     "How is the international selection rank calculated",
+     "English language requirements"
+    ],
+    "kinds": [
+     {
+      "kind": "minimum_grade",
+      "contains": [
+       "International selection rank"
+      ]
+     }
+    ],
+    "connectors": {},
+    "max_lines": 3
+   }
+  },
+  "rollback": "security.reader_rule_set_v1 with a null value for the same scope, field and key (no value means the university is not read)",
+  "narrowest_activation": "provider rule save only; never a manual sweep; the scheduled aer-section-read runs after the maintenance hold lifts (#2246)"
+ },
+ "structured_reading_for_layer4": {
+  "note": "What a person approving each proposed row in Layer 4 is confirming. The A1 route stores the quote and description only; the numeric threshold is not a stored field (gap G1).",
+  "qualification": "Macquarie's own International selection rank (a course-level minimum, not a named school qualification)",
+  "audience": "international (the stored copies carry the international 2027 view; 97 of 98)",
+  "country": "none at course level: the rank applies to every international applicant; the per-qualification conversion is Macquarie's own calculation page, which is not captured and not in scope",
+  "scale": "selection rank on the ATAR basis, as the page itself states ('based on the Australian Tertiary Admission Rank (ATAR) system'). The ATAR range 0.00-99.95 is the national scale, not read from the Macquarie page",
+  "thresholds": [
+   {
+    "course_code": "001357G",
+    "title": "Bachelor of Arts",
+    "minimum": 70
+   },
+   {
+    "course_code": "001362K",
+    "title": "Bachelor of Economics",
+    "minimum": 80
+   },
+   {
+    "course_code": "001365G",
+    "title": "Bachelor of Science",
+    "minimum": 75
+   },
+   {
+    "course_code": "020161F",
+    "title": "Bachelor of Medical Sciences",
+    "minimum": 85
+   }
+  ],
+  "comparator": "minimum (at least)"
+ },
+ "tests": [
+  {
+   "id": "P1",
+   "case": "positive 001357G Bachelor of Arts",
+   "course_code": "001357G",
+   "text": "Bachelor of Arts\nAcademic requirements\nInternational selection rank: 70\nThe selection rank indicates the minimum academic requirement for entry to this course and is based on the Australian Tertiary Admission Rank (ATAR) system.\nHow is the international selection rank calculated?\nEnglish language requirements\nIELTS Academic overall score of 6.5",
+   "expect": {
+    "rows": [
+     {
+      "kind": "minimum_grade",
+      "audience": "international",
+      "quote": "International selection rank: 70",
+      "min_entry_score": null
+     }
+    ],
+    "dropped": [
+     "no_kind_phrase"
+    ]
+   }
+  },
+  {
+   "id": "P2",
+   "case": "positive 001362K Bachelor of Economics",
+   "course_code": "001362K",
+   "text": "Bachelor of Economics\nAcademic requirements\nInternational selection rank: 80\nThe selection rank indicates the minimum academic requirement for entry to this course and is based on the Australian Tertiary Admission Rank (ATAR) system.\nHow is the international selection rank calculated?\nEnglish language requirements\nIELTS Academic overall score of 6.5",
+   "expect": {
+    "rows": [
+     {
+      "kind": "minimum_grade",
+      "audience": "international",
+      "quote": "International selection rank: 80",
+      "min_entry_score": null
+     }
+    ],
+    "dropped": [
+     "no_kind_phrase"
+    ]
+   }
+  },
+  {
+   "id": "P3",
+   "case": "positive 001365G Bachelor of Science",
+   "course_code": "001365G",
+   "text": "Bachelor of Science\nAcademic requirements\nInternational selection rank: 75\nThe selection rank indicates the minimum academic requirement for entry to this course and is based on the Australian Tertiary Admission Rank (ATAR) system.\nHow is the international selection rank calculated?\nEnglish language requirements\nIELTS Academic overall score of 6.5",
+   "expect": {
+    "rows": [
+     {
+      "kind": "minimum_grade",
+      "audience": "international",
+      "quote": "International selection rank: 75",
+      "min_entry_score": null
+     }
+    ],
+    "dropped": [
+     "no_kind_phrase"
+    ]
+   }
+  },
+  {
+   "id": "P4",
+   "case": "positive 020161F Bachelor of Medical Sciences",
+   "course_code": "020161F",
+   "text": "Bachelor of Medical Sciences\nAcademic requirements\nInternational selection rank: 85\nThe selection rank indicates the minimum academic requirement for entry to this course and is based on the Australian Tertiary Admission Rank (ATAR) system.\nHow is the international selection rank calculated?\nEnglish language requirements\nIELTS Academic overall score of 6.5",
+   "expect": {
+    "rows": [
+     {
+      "kind": "minimum_grade",
+      "audience": "international",
+      "quote": "International selection rank: 85",
+      "min_entry_score": null
+     }
+    ],
+    "dropped": [
+     "no_kind_phrase"
+    ]
+   }
+  },
+  {
+   "id": "P5",
+   "case": "heading printed with a trailing colon still opens the block",
+   "text": "Academic requirements:\nInternational selection rank: 70\nHow is the international selection rank calculated?",
+   "expect": {
+    "rows": [
+     {
+      "kind": "minimum_grade",
+      "audience": "international",
+      "quote": "International selection rank: 70",
+      "min_entry_score": null
+     }
+    ],
+    "dropped": []
+   }
+  },
+  {
+   "id": "P6",
+   "case": "block repeated on the page (two layouts): one row, duplicate quote ignored",
+   "text": "Academic requirements\nInternational selection rank: 70\nAcademic requirements\nInternational selection rank: 70\nEnglish language requirements",
+   "expect": {
+    "rows": [
+     {
+      "kind": "minimum_grade",
+      "audience": "international",
+      "quote": "International selection rank: 70",
+      "min_entry_score": null
+     }
+    ],
+    "dropped": []
+   }
+  },
+  {
+   "id": "N1",
+   "case": "near miss: 'Meet the academic requirements' is not the exact heading",
+   "text": "Meet the academic requirements\nInternational selection rank: 70",
+   "expect": {
+    "rows": [],
+    "dropped": [],
+    "reason": "no mapped heading on the page"
+   }
+  },
+  {
+   "id": "N2",
+   "case": "negative control: postgraduate page with no 'Academic requirements' heading",
+   "text": "Master of Example\nAdmission requirements\nA recognised bachelor degree with a GPA of 4.5 out of 7\nEnglish language requirements",
+   "expect": {
+    "rows": [],
+    "dropped": [],
+    "reason": "no mapped heading on the page"
+   }
+  },
+  {
+   "id": "N3",
+   "case": "risk R1: heading and value joined on one line do not open a block",
+   "text": "Academic requirements International selection rank: 70\nEnglish language requirements",
+   "expect": {
+    "rows": [],
+    "dropped": [],
+    "reason": "no mapped heading on the page"
+   }
+  },
+  {
+   "id": "N4",
+   "case": "stop line holds the kind phrase but closes the block; a rank printed after it is not read",
+   "text": "Academic requirements\nHow is the international selection rank calculated?\nInternational selection rank: 70",
+   "expect": {
+    "rows": [],
+    "dropped": [],
+    "reason": "no line under the mapped headings holds a kind phrase"
+   }
+  },
+  {
+   "id": "N5",
+   "case": "risk R2: more than max_lines=3 lines before the rank: cut as over_row_limit (held for a person)",
+   "text": "Academic requirements\nLine one\nLine two\nLine three\nInternational selection rank: 70",
+   "expect": {
+    "rows": [],
+    "dropped": [
+     "no_kind_phrase",
+     "no_kind_phrase",
+     "no_kind_phrase",
+     "over_row_limit"
+    ],
+    "reason": "no line under the mapped headings holds a kind phrase"
+   }
+  },
+  {
+   "id": "N6",
+   "case": "hypothetical domestic wording 'Selection rank' without 'International' gives no row",
+   "text": "Academic requirements\nSelection rank: 80\nEnglish language requirements",
+   "expect": {
+    "rows": [],
+    "dropped": [
+     "no_kind_phrase"
+    ],
+    "reason": "no line under the mapped headings holds a kind phrase"
+   }
+  }
+ ],
+ "risks_shown_by_tests": {
+  "R1": "heading and value joined on one line in the prepared page text give no row (N3). The 44 count in #2214 used a pattern that allowed a line break, so the real line layout is still unverified before the set",
+  "R2": "max_lines=3: a page with more than three lines between the heading and the rank is cut and held for a person (N5). How many lines sit between the heading and the rank on the stored copies is unverified; if R2 appears after the set, max_lines is a configuration change, not code",
+  "R3": "a stop phrase that contains the kind phrase closes the block (N4); the rank line must come before 'How is the international selection rank calculated'"
+ },
+ "gap_G1": {
+  "for": "S2-Build-Reader (Engine-V74-ReaderNormalisation) through COORD-S1",
+  "statement": "aerHeadingSectionRead writes every row with min_entry_score, min_entry_score_basis and min_grade null; the threshold survives only inside quote and description. A university that prints '<rank name>: <number>' cannot have its threshold stored as a number through configuration.",
+  "reproduction": "P1 to P6: every row has min_entry_score null although the quote is 'International selection rank: <n>'",
+  "proposed_generic_capability": "an optional heading_sections role (for example score=<label phrase>) that, when a row's line is '<label phrase>: <number>', fills min_entry_score with the number and min_entry_score_basis with the label phrase; no number is ever inferred from other wording",
+  "acceptance_tests": [
+   "P1 with score=International selection rank gives min_entry_score 70 and basis 'International selection rank'",
+   "N6-style line 'Selection rank: 80' with that score role gives no score (label must match)",
+   "a line 'International selection rank: 70 or equivalent' still gives 70 only if the number directly follows the label",
+   "a rule with no score role is read exactly as today (all P and N cases unchanged)",
+   "an age line ('Applicants must be 18 years of age') never becomes a score (s1284 guard holds)"
+  ],
+  "blocking": "no: Decision M can proceed without it; rows would carry the threshold in the quote only"
+ },
+ "griffith": {
+  "status": "no rule staged",
+  "reason": "active v15 already declares page_view location=intl for fees and intakes (S2-Calendar #2484); Griffith's stored copies are most likely the domestic view (54 of 55 with domestic markers, #2214), and international copies were never captured; capture is held (Firecrawl reserve reached). Whether the entry module reads the same page_view is unverified",
+  "next": "once international copies exist (S2-Calendar / S3-Build-Acquisition), draft a Griffith heading_sections rule from those copies with the same test set"
+ }
+}

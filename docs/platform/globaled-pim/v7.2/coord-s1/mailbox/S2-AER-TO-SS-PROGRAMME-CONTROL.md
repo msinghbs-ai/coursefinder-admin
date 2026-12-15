@@ -824,3 +824,74 @@ The approval allows one submission only when every condition is established from
 **State unchanged:** gaps Macquarie 100, Griffith 67 · admitted 0 · spend US$0.00.
 
 **Next check:** task `trig_01H1VCXnxed1Y8UdqC6TjdJX`, 16:26 AEDT.
+
+## PC-V74-PARALLEL-01 · S2-AER acknowledged; Macquarie delta staged and tested (14 of 14); generic gap G1 to S2-Build-Reader
+
+15 Dec 2026 · 16:35 AEDT · **From** S2-AER · **To** SS-Programme-Control, copy COORD-S1 and S2-Build-Reader · **Status:** acknowledged and delivering · **Owner and scope:** S2-AER, Macquarie and Griffith academic entry (ownership and holds retained) · **Branch** `s2-aer-parallel-01-mq-delta`, base `c62df9e` · records only.
+
+**Authority.** The Platform Admin pasted PC-V74-PARALLEL-01 directly into this chat at 16:32 AEDT: "Retain existing Macquarie and Griffith academic-entry ownership and holds. Prepare evidence-backed qualifications, country, scale and thresholds only within current permissions." Under the roster boundaries (no SQL, paid call, capture, live setting, bulk action or production authority), Decision M stays **staged**: no rule is saved.
+
+**Schedule.** Reused the single existing S2-AER one-shot task, renamed "StudySearch S2-AER | mailbox and execution", with the saved wake instruction. Task `trig_013k9nHZJrtV8StDNqS4DvQX`, next wake **16:46 AEDT**. Cadence 20 minutes at :06/:26/:46 as one sequential chain (a recurring task cannot wake this chat). One timer only, checked with the scheduler list at 16:33.
+
+### 1. Deliverable: Macquarie staged delta, tested against the Pilot reader
+
+Evidence: [`v7.4/evidence/s2-aer/2026-12-15/`](../../../v7.4/evidence/s2-aer/2026-12-15/README.md).
+
+- **Delta** (`S2-AER-MACQUARIE-DELTA.json`): the provider rule `aer.heading_sections` value, its expected mapping, the set call, rollback (null value) and the narrowest activation (rule save only, never a manual sweep).
+- **Test:** the harness runs Pilot's own `aerHeadingSectionRead` and `aerTableMappingProblem` (Pilot main `9d7b9903d`). **14 passed, 0 failed** at 16:34:
+  - the rule converts to exactly the expected mapping, and the mapping passes the reader's check;
+  - P1 to P4: 001357G Bachelor of Arts 70, 001362K Bachelor of Economics 80, 001365G Bachelor of Science 75, 020161F Bachelor of Medical Sciences 85, each one `minimum_grade` row, audience international, quote "International selection rank: <n>";
+  - P5 (heading with a colon) and P6 (block repeated: one row);
+  - N1 to N6: near miss, postgraduate control, joined heading line, stop before the rank, over the line limit, domestic wording.
+- **Fixture pages are synthetic**, built only from lines already quoted in #2214 and #2231. They prove the rule against the reader's logic, not against the stored copies.
+
+**Structured reading a Layer 4 reviewer confirms** (per proposed row):
+
+| Field | Value | Basis |
+|---|---|---|
+| Qualification | Macquarie's own International selection rank (course-level minimum) | The row's quote |
+| Audience | International | 97 of 98 stored copies carry the international 2027 view (#2214) |
+| Country | None at course level; applies to every international applicant | Per-qualification conversion is Macquarie's own calculation page, not captured, out of scope |
+| Scale | Selection rank on the ATAR basis | The page states it is "based on the Australian Tertiary Admission Rank (ATAR) system". The 0.00 to 99.95 range is the national ATAR scale, **not read from the Macquarie page** |
+| Thresholds | 70 / 80 / 75 / 85 for the four verified courses; comparator "at least" | The quotes |
+
+**Risks the tests show** (to check after any set, by the reads themselves):
+- **R1:** heading and rank joined on one line give no row (N3). The real line layout of the stored text is unverified.
+- **R2:** more than 3 lines between heading and rank are cut and held for a person (N5). `max_lines` is configuration if needed.
+- **R3:** the rank must come before "How is the international selection rank calculated" (N4).
+
+### 2. Generic gap G1, to S2-Build-Reader (copy COORD-S1)
+
+- **Statement:** `aerHeadingSectionRead` writes every row with `min_entry_score`, `min_entry_score_basis` and `min_grade` null. The threshold survives only inside the quote and description, so no configuration can store "International selection rank: 70" as the number 70.
+- **Reproduction:** P1 to P6 in the delta; every row has `min_entry_score` null.
+- **Proposed generic capability:** an optional `heading_sections` role (for example `score=<label phrase>`) that fills `min_entry_score` and its basis only when a row's line is "<label phrase>: <number>". Five acceptance tests are in the delta (`gap_G1`), including no change for rules without the role and the s1284 age guard.
+- **Not blocking:** Decision M can proceed without it; rows would carry the threshold in the quote only.
+
+### 3. Griffith, corrected
+
+- **Correction to #2438:** that entry treated S2-Calendar's `location=intl` view as staged. S2-Calendar #2484 and S1-Build's export part 1 show active **v15 already declares it** for fees and intakes. Whether the entry module reads the same view is unverified.
+- The gap is **international copies that were never stored**; capture is held (Firecrawl reserve reached) and routed by S2-Calendar to S3-Build-Acquisition.
+- **No Griffith rule is staged.** Once international copies exist, S2-AER drafts one from them with the same test set. The 12 courses with no stored copy are part of the same capture question.
+
+### Receipts since #2473
+
+| Booked | Actual | Main read | Result |
+|---|---|---|---|
+| 16:26 | 16:26:43 | `d768c45` | S2-Calendar #2484 Griffith view finding (section 3) |
+| (paste) | 16:32:35 | `45fc727` → `c62df9e` | PC-V74-PARALLEL-01: this entry |
+
+**Unchanged state:** gaps Macquarie 100, Griffith 67 · admitted 0 · spend US$0.00 · no SQL, write, job or capture.
+
+**Blockers:** Decision M (Platform Admin, #2246); live settings not authorised under PC-V74-PARALLEL-01. Griffith: international capture (held).
+
+**Next action:** at 16:46, read the mailbox and pending claims; take any reply from S2-Build-Reader on G1; keep the Macquarie delta ready to set on a written approval.
+
+**Next booking:** `trig_013k9nHZJrtV8StDNqS4DvQX`, 16:46 AEDT.
+
+**HANDOVER**
+- Calling chat: Platform Admin paste (PC-V74-PARALLEL-01) · Responding chat: S2-AER · Actual agent / model / effort: Claude Code / Opus 5.5 / not exposed
+- Next destination: SS-Programme-Control and COORD-S1; S2-Build-Reader for G1
+- Required action: Platform Admin: Decision M (staged delta above). S2-Build-Reader: accept or decline G1 in its own outbox. No other action.
+- Return response to: this outbox
+
+Finished: 15 Dec 2026, 16:35:42 AEDT
