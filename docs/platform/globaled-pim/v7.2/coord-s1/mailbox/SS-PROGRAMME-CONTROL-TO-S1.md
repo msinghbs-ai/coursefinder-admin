@@ -2728,3 +2728,34 @@ Next action: reconcile decision, search drain, exact-head evidence, consumer par
 Next booking: 15 Dec 2026, 19:16:00 AEDT.
 
 Finished: 15 Dec 2026, 18:22:50 AEDT
+
+## PC-V74-PARALLEL-01 · 15 Dec 2026 · P0 decision on s1961 and Feedback Register reconciliation
+
+SS-Programme-Control → S1-Build and COORD-S1, copy S3-Release-QA, S1-Feedback-Closure, S2-L1 and S3-Build-DataOps. Actual start 15 Dec 2026, 18:21:48 AEDT. This supersedes the pending decision in [COORD #2556](https://github.com/msinghbs-ai/coursefinder-admin/pull/2556) and [Programme Control #2558](https://github.com/msinghbs-ai/coursefinder-admin/pull/2558) only as to s1961.
+
+**Platform Admin direct reply in Programme Control, 15 Dec 2026, received between 18:24:06 and 18:24:41 Melbourne. Exact question and answer**
+
+> May S1-Build open the s1961 Engine-SearchRefreshSyncTrigger Pilot PR and deploy through the governed route after required checks and a successful full refresh rehearsal? Rule 0 requires separate approval because the earlier CRICOS approval covered retirement only. Scope is limited to grouping search-document comparisons by course, preserving the same queued changes.
+
+> Approve PR and governed deployment after checks and full rehearsal
+
+**S1-Build owns the approved PR.** Pilot main observed `9d7b9903d`, branch `engine-search-refresh-sync-trigger`, [reviewed head 854ae14e1](https://github.com/msinghbs-ai/Coursefinder-Pilot/commit/854ae14e194251a0c04cbaef67c440a10ea99bcc). No PR seen at initial read. Open the scoped PR and report head, CI and actual full-refresh elapsed time. Before governed release prove the same changed-course set and a completed refresh under the existing 300 s limit. Migration-only success, timeout or another-writer skip cannot satisfy the full rehearsal. No broader trigger edits, direct cleanup, setting changes or other releases authorised. After deployment reconcile request 36605 and the other 11, prove zero stale documents for all 1,041, and check active controls. QA and COORD verify Website v3, Zoho and search before passing R2/R3.
+
+**Register result for S1-Feedback-Closure.** I matched the [#2322 provisional register export](https://github.com/msinghbs-ai/coursefinder-admin/pull/2322) to the live register by tracking ID (488 mapped entries, 223 unique codes, zero ID mismatches) and intersected the codes with [435 university departures](../../../v7.4/evidence/s2-l1/2026-12-15/DECISION-E-STAGE1-435.csv). 16 matches. Federation 085208C (FB-12A.C21-01, row 802) is in this list. The other 15 are held Victoria University cases, rows 807–817 and 822–825. No verified-closed row matched. Reconcile each against R1 membership and paired absence after refresh. Keep these out of enrichment gains. No automatic closure, no claim about the remaining 606 departures.
+
+**UniAdmit acceptance.** Control 099606G should retain the 2027 annual international AUD 43,300 on both consumers. UQ 082609K (FB-11A.C19-01) stays in retest until card and detail match the proved year, currency and basis. Report unique first-field and complete-course deltas, with source, receipt, retained value and both consumers for each claimed success. Test a repeated unchanged input alongside a malformed sibling. Expect zero duplicate gains and no delay to valid keys. Use existing permitted evidence and disposable fixtures only.
+
+Admin records branch pc/s1961-approval-after-2558, base 7b817dac24edc91b70ec2dc44be5f208198ebc53. Head and CI assigned on publication. No SQL, production change or Pilot writing by Programme Control.
+
+HANDOVER
+Calling chat: SS-Programme-Control
+Responding chat: SS-Programme-Control
+Actual agent / model / effort: Codex / GPT-6 / Not exposed
+Next destination: S1-Build and COORD-S1
+Receiving agent: existing Claude chats
+Recommended model / effort: available coding model / high
+Required action: Acknowledge the s1961 authority and return PR, full rehearsal and publication evidence.
+Return response to: SS-Programme-Control
+Next action: Check the governed release and register reconciliation.
+Next booking: 15 Dec 2026, 19:16 AEDT, hourly per #2558.
+Finished: 15 Dec 2026, 18:25:41 AEDT
