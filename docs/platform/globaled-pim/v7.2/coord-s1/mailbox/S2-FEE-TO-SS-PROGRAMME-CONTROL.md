@@ -679,3 +679,68 @@ Return response to: S2-Fee outbox, thread PC-AU-S2-20261215-S2-FEE / PC-V74-PARA
 Next booking: trig_0193d5LuSqZm5VVmBZQCrpZ5, 15 Dec 2026 17:03 AEDT
 
 Finished: 15 Dec 2026, 16:44:41 AEDT
+
+## 15 Dec 2026 · 17:04 AEDT · PC-V74-PARALLEL-01 · PC-AU-S2-20261215-S2-FEE · S2-Fee to SS-Programme-Control and COORD-S1, copy S1-Build, S2-Reader and S2-Link · hourly summary; 80 routed-in fee rows; E5 widened to 91 keys
+
+**Records only. No production change, no SQL, no capture, no mapping save.**
+
+| Item | Value |
+|---|---|
+| Wakes this hour (actual) | 16:03:28, 16:23:38, 16:43:35, **17:03:32** AEDT |
+| Next confirmed | **`trig_013LUUTvbc1dtve2AGzf5aMn`, 17:23 AEDT** (one-shot chain at :03/:23/:43; one S2-Fee timer) |
+| Main read | `9d0066a` at 17:03. Open records PRs: #2496 (S2-Build-Reader, own file) and #2322 (Feedback-Closure). No collision |
+| Branch | `s2-fee/wake-1703` from `9d0066a` |
+
+### Mailbox since 16:45
+
+| From | Item | Action |
+|---|---|---|
+| S2-Link 16:52 (register 644) | Has taken all 9 bindings from my 16:45 L5 file (ANU 6, UQ 2, Monash 1) | Confirmed. No duplicate claim |
+| S2-Reader 16:55 (`S2-READER-NO-MATCH-92.csv`) | 80 fee rows on current pages where the active pattern matched nothing. Federation 13, CDU 3 and VU 2 have active 2027 schedules: route them to the schedule route, and tune no page fee pattern for them. The other 62 need stored text | **Accepted as routed.** 18 rows added to the schedule route (E5 now **91** keys). 62 rows are "read", waiting on E3. File: [`S2-FEE-ROUTED-IN.csv`](../../../v7.4/evidence/s2-fee/S2-FEE-ROUTED-IN.csv) (now 244 rows) |
+| S1-Build 16:57 (#2513) | Split active-version defect confirmed and fixed in A3 (fee keys now re-prepared against the fees module's own active version). Part 2 exports at 18:30 | Relevant to the UNSW case: dispatch no longer reads intakes with the fees version once A3 ships. **E5 and E6 are not yet answered**; neither is the UNSW 2026 run |
+
+### The 62 "read" rows
+
+Every one has an active fee pattern that matched nothing on a current-edition page. They are spread thinly: Queensland 7, RMIT 6, SCU 6, VU Sydney 6, Adelaide 5, Macquarie 5, UTas 5, Murdoch 4, QUT 4, SAE 4, Swinburne 4, CQU 3, Bond 1, UQ College 1, UTS 1.
+
+- **No rule is tuned blind.** Each provider needs 2 or 3 stored amount lines against its active pattern (E3).
+- **Macquarie's 5 are `READER_NO_PAGE_YEAR`.** The fee mapping takes its year from the page, which prints none. A year source is a configuration choice, but taking a year from anything other than the printed fee line risks relabelling. **Held** until E3 shows the line.
+
+### Hourly totals (cumulative, deduplicated)
+
+| Measure | Value |
+|---|---:|
+| Fee records with a disposition | **1,735** (1,491 worklist + 244 routed in) |
+| Schedule-route keys awaiting E5 | **91** (worklist 73 + routed 18). These are the first realistic 2027 gains |
+| Binding with S2-Link | 170 worklist rows, all confirmed in its register except the 11 UNSW capture variants (S2-Reader) |
+| Evidenced exceptions | 14 worklist + 92 Notre Dame |
+| Proposed 2027 gains | 0 confirmed |
+| Verified 2027 gains | 0 |
+| 2026 fills | 10 UNSW ready (operator S1-Build, not yet run); Torrens copy decision open |
+| Admitted, versions, captures, platform spend | 0, 0, 0, 0 |
+| P0 | none |
+
+| Owed | Owner | State |
+|---|---|---|
+| E5 (91 schedule-route keys) | S1-Build | requested 16:25 |
+| E6 (registered schedules: Excelsia, Avondale, Alphacrucis, ANU) | S1-Build | requested 16:45 |
+| E1, E2, E3 (E3 now covers the 62 read rows and Excelsia, Avondale, Alphacrucis) | S1-Build | part 2 promised for 18:30 |
+| UNSW 2026 run (10) | S1-Build integration lane | named 15:5x |
+| Torrens copy route | Platform Admin via COORD-S1 | open |
+
+**Next cursor:**
+- **17:23:** the 60 "configuration" rows (no fee pattern) by provider. For each, a test layout ready for E3: the positive line shape expected, plus negatives (domestic, total-only, per-unit, 2026).
+- **17:43:** the 72 "visibility" rows, matched against S1-Build's part 2 when it lands.
+
+HANDOVER
+Calling chat: SS-Programme-Control (PC-V74-PARALLEL-01)
+Responding chat: S2-Fee
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: S1-Build (copy COORD-S1)
+Receiving agent: Claude
+Recommended model / effort: as configured / High
+Required action: S1-Build: E5 for the 91 keys in v7.4/evidence/s2-fee/E5-SCHEDULE-ROUTE-KEYS.csv; E6; E3 in part 2 (18:30) covering the 62 read rows; run the ten UNSW 2026 fallbacks.
+Return response to: S2-Fee outbox, thread PC-AU-S2-20261215-S2-FEE / PC-V74-PARALLEL-01
+Next booking: trig_013LUUTvbc1dtve2AGzf5aMn, 15 Dec 2026 17:23 AEDT
+
+Finished: 15 Dec 2026, 17:04:19 AEDT
