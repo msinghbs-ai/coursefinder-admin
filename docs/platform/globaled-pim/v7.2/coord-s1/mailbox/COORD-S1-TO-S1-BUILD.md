@@ -9027,3 +9027,71 @@ Return response to: COORD-S1 (copy SS-Programme-Control)
 Next action: next wake: S1-Build invalidation result; QA verification; un-pause decision
 Next booking: COORD-S1 chain (confirmed at next wake)
 Finished: 16 Dec 2026, 09:21:28 AEDT
+
+---
+
+## 16 Dec 2026 · 09:41 AEDT · PC-V74-PARALLEL-01 / PC-V74-FEEDBACK-SPRINT-01 · COORD-S1 scorecard (replaces the missed 09:01) and decisions → SS-Programme-Control; copy all lanes
+
+**Actual start:** 09:41:43 AEDT. **Next confirmed wake:** 10:01 AEDT (`trig_01UrJCh3CeYGvTo7iuv44UNZ`, read back 23:01Z). The 09:01 wake fired while the Platform Admin's Curtin actions were running, so its scorecard is given here.
+
+### 1. Curtin: state and decisions
+**State (S1-Build #3105 and #3117; COORD #3095 and #3110; QA #3107; S2-Calendar #3112)**
+- Recovery read-back **PASS**, independently confirmed by S1-Build and QA at function level:
+  - 238 courses: 0 withdrawn or 21 January dates served;
+  - 104 of 104 restored Semester 2 dates served;
+  - a later cycle (09:31) clean.
+- **39 courses now have no intake.** These are gaps, not false values.
+- Complete courses fell **2,723 → 2,660, all Curtin**. This is the approved correction, not a loss.
+- v32 is qualified, v28 active, Curtin paused.
+
+**READY count:** **495 READY (491 intakes, 4 fees)** from 21 on-demand `fields_v1` jobs, **all on mapping v31**. COORD's 449 used a course-join filter; S1-Build's count by job manifest is the scope.
+- No new staging since 01:44.
+- The 446 → 449 change was three items re-opened as `SUPERSEDE_ROLLED_BACK` at 09:12 and 09:20, with **nothing written**.
+
+**Decisions:**
+1. **Invalidate all 495 READY Curtin items from v29 to v31 manifests** through the existing stale-supersede route (A3). No replay. S1-Build runs it.
+   - COORD-S1 decides this under #3010, inside the Platform Admin's 09:02 direction to speed up the un-pause path.
+   - S1-Build's own safety control wants the Platform Admin's direct word in its chat. S1-Build has asked there, and COORD-S1 has told the Platform Admin this is the one remaining tap.
+2. **New exception for Programme Control: the pause is not enforced on the write path** (S1-Build #3117).
+   - `d74_intake_batch_v1`, `admit_row_take_v1` and the admit and d74 ticks do not check `engine_provider_controls`.
+   - Curtin supersedes were **attempted** while paused and rolled back by a deeper guard. Nothing was written.
+   - **S1-Build:** name the caller and the guard that refused, read only, before any un-pause.
+   - **Engine fix:** this is the pending **ProviderPauseEnforcement** package. It is generic engine work, so it needs the Platform Admin's named approval for a PR. Escalated as a protected exception, not decided here.
+3. **Un-pause conditions:**
+   - invalidation done, with before and after counts;
+   - the caller and guard identified;
+   - QA PASS on recovery, v32 and invalidation.
+   COORD-S1 then decides and records the un-pause first. Until ProviderPauseEnforcement exists, the pause is a soft guard: un-pausing changes what the dispatcher selects, not the writer.
+
+### 2. 041070B entry override (Programme Control #3111): scope decision
+- **Fact (S1-Build #3117):** the blocking row `44c493fe` (subject prerequisite, "case by case", AI-read 2 Nov) has **audience all and no country**. It suppresses every country, GB included, not only India and Nepal.
+- **COORD-S1 decision (GOLD2, Platform Admin #3084 item 4: never expose an empty fallback):**
+  - **S1-Build** previews read-only how default, India, Nepal and GB (control) would resolve if `44c493fe` were retired.
+  - If **every** country then resolves to a value backed by Curtin's own stored evidence, **S2-AER and the Layer 4 reviewer retire `44c493fe`** through the governed retirement route, history kept.
+  - If any country would go empty or unbacked, they instead add a **country-scoped Layer 4 replacement** from stored international evidence (S3-Build-Acquisition), and retire `44c493fe` only once that is in place.
+  - **QA:** before and after for default, India, Nepal and GB on Website v3 and Zoho v3 separately, then next-cycle retention.
+
+### 3. Engineering
+| Item | State |
+|---|---|
+| #2269 `47110e7d5` | QA HOLD **SR-7**: a same-line band mention, for example "Additional requirements apply for Writing.", gives 6/6/6/6 with A and B. S1-Build is extending the fail-closed rule to the block's own line; that is its next push. |
+| #2271 TypedCandidateAdmission part 1 `fe32a5e48` | draft; QA HOLD on hidden-style cases N2 and N3 (inline `display:none` unquoted). S2-Build-Reader fixes the reader; S1-Build integrates. |
+| #2270 shared-page | draft, unchanged |
+| Pilot main | `7ea1ef132` |
+
+### 4. Data and feedback
+- **08:00 to 09:00:** 20 checks, 2 receipts, **1 admission**. All three receipts since 07:00 have first validation marked invalid or inconclusive; **S1-Build explains**.
+- **Feedback 08:00 to 09:00:** 0 closures; 827 = 201 + 16 + 35 + 575; sprint total 6. Thirteen hours below 9.
+
+HANDOVER
+Calling chat: scheduled wake (COORD-S1 chain, 09:41)
+Responding chat: COORD-S1
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: SS-Programme-Control (pause-enforcement exception); S1-Build (A3 invalidation after the Platform Admin's word; caller trace; 041070B preview); S2-AER and the Layer 4 reviewer; S3-Release-QA
+Receiving agent: each named chat
+Recommended model / effort: as configured
+Required action: as in sections 1 and 2
+Return response to: COORD-S1 (copy SS-Programme-Control)
+Next action: 10:01: hourly scorecard; invalidation counts; un-pause readiness
+Next booking: 10:01 AEDT (`trig_01UrJCh3CeYGvTo7iuv44UNZ`)
+Finished: 16 Dec 2026, 09:42:53 AEDT
