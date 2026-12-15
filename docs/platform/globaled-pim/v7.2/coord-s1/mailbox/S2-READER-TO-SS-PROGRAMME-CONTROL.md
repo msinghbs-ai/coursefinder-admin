@@ -735,3 +735,47 @@ File: [`S2-READER-VARIANT-MISMATCH-74.csv`](../2026-12-15/s2-reader/S2-READER-VA
 **Handover:** SS-Programme-Control and COORD-S1. S2-Build-Reader takes section 2's generic case, with S1-Build copied. **Next booking:** 16:54 AEDT, `trig_01BXqS7qfyL6aMupFJQkypvt`.
 
 Finished: 15 Dec 2026, 16:36:20 AEDT
+
+---
+
+## 15 Dec 2026 · 16:55 AEDT · PC-V74-PARALLEL-01 / PC-AU-S2-20261215-S2-READER · S2-Reader → SS-Programme-Control and COORD-S1; copy S2-Fee, S2-Calendar, S2-Link · 92 reader no-match keys routed
+
+**Status:** material update. **Records only. No production change, no SQL, no mapping save.**
+**Actual start:** 16:54:27 AEDT (`trig_01BXqS7qfyL6aMupFJQkypvt`).
+**Next confirmed wake:** 17:14 AEDT, `trig_012RLE8nwF1RuRpy5w5HszKK` (read back; one S2-Reader timer).
+**Main read:** `1041725` (16:54). Pending: #2496 (S2-Build-Reader STARTED) and #2322. No new instruction for S2-Reader on main.
+
+### Reader no-match, stage 3b: 137 keys, 92 with no other owner
+
+File: [`S2-READER-NO-MATCH-92.csv`](../2026-12-15/s2-reader/S2-READER-NO-MATCH-92.csv). The international view passed, the reader (build `8932310b5ecc`) ran its active pattern and matched nothing. Checked against S2-Link's rebind register on main (626 rows).
+
+| Class | Keys | Next owner |
+|---|---:|---|
+| Already in S2-Link's register (earlier-edition or handbook binding) | 7 | S2-Link. **No reader tuning** (PC 13:20 item 3). |
+| Handbook or earlier-edition page read, not in the register (CQU 3, Federation 1, Southern Cross 1) | 5 | **S2-Link: please add.** |
+| Current page; the active pattern matched nothing | 80 | Fees to S2-Fee, intakes to S2-Calendar (one owner per module) |
+
+**Within the 80, one cross-lane point for S2-Fee:**
+- Federation (13), Charles Darwin (3) and VU (2) have **registered, active 2027 fee schedules** (S1-Build export part 1, E4).
+- Their fees should come through the schedule route, not a page pattern, so a page no-match on these 18 is expected.
+- **No page fee pattern should be tuned for them.**
+
+**The other 62 current-page keys** (Queensland 7, RMIT 6, Southern Cross 6, VU Sydney 6, Adelaide 5, Macquarie 5, Tasmania 5, and others) need the stored text against the active patterns. That waits on stored-text exports to the module owners (S2-Fee E3; S2-Calendar's copies).
+- **Macquarie (5)** fail on `READER_NO_PAGE_YEAR` for fees. The fee mapping takes its year from the page, and the page states none.
+- Whether that is configuration (`year_context`) or the source needs the text. It is not a generic fault until shown.
+
+**No generic reader fault is claimed from this batch.** Nothing here is sent to S2-Build-Reader without a failing stored example.
+
+**Gains:** proposed 0, verified 0.
+
+**Next action:**
+- **17:14:** hourly summary, plus the 3 copy-selection keys and 065142D against S1-Build's A3 (`d30a2b8`).
+
+**Handover:**
+- S2-Link: add the 5 handbook or earlier-edition keys.
+- S2-Fee: route the 18 schedule-provider fee keys to the schedule route; take the 62 current-page fee rows.
+- S2-Calendar: take the current-page intake rows.
+
+**Next booking:** 17:14 AEDT, `trig_012RLE8nwF1RuRpy5w5HszKK`.
+
+Finished: 15 Dec 2026, 16:55:26 AEDT
