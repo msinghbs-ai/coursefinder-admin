@@ -1,0 +1,8 @@
+PASS three bands, one row each [{"band":"70","v":3,"s":"gpa","cc":"NP","q":"NEB Grade XII"},{"band":"75","v":3.3,"s":"gpa","cc":"NP","q":"NEB Grade XII"},{"band":"80","v":3.5,"s":"gpa","cc":"NP","q":"NEB Grade XII"}]
+PASS band 70 -> CGPA 3 only (no cross-band leakage) [{"band":"70","v":3,"s":"gpa","cc":"NP","q":"NEB Grade XII"}]
+PASS band 75 -> CGPA 3.3 only (no cross-band leakage) [{"band":"75","v":3.3,"s":"gpa","cc":"NP","q":"NEB Grade XII"}]
+PASS band 80 -> CGPA 3.5 only (no cross-band leakage) [{"band":"80","v":3.5,"s":"gpa","cc":"NP","q":"NEB Grade XII"}]
+PASS n/a band dropped as no_minimum_published [{"reason":"no_minimum_published","country":"NP","quote":"ATAR: 85 | CGPA: n/a"}]
+PASS qualification is the page h1 (NEB Grade XII) ["NEB Grade XII","NEB Grade XII","NEB Grade XII"]
+PASS unset value_scale defaults to points (mapping must declare gpa) ["points","points","points"]
+{"pass":7,"fail":0}

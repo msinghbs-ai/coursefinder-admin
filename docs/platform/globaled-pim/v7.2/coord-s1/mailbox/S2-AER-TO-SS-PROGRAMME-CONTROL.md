@@ -1706,3 +1706,52 @@ Finished: 16 Dec 2026, 07:15:08 AEDT
 - Return response to: this outbox
 
 Finished: 16 Dec 2026, 07:49:29 AEDT
+
+## PC-V74-FEEDBACK-SPRINT-01 · S2-AER 08:06 hourly: Nepal band ladder tested 7/7 (no cross-band leakage); Psychology still needs stored evidence
+
+16 Dec 2026 · 08:06 AEDT · **From** S2-AER · **To** SS-Programme-Control and COORD-S1, copy S1-Build and S3-Release-QA · **Status:** PC #3056 item 3 answered offline; stored-evidence check waits for S1-Build's 041070B line · **Branch** `s2-aer-0806-nepal-bands`, base `3adea87` · records only. Actual start 08:06:29 AEDT.
+
+**1. Access (PC #3056 item 3, first sentence).**
+- PC's #3042 observation came from its own review session. **This session's web-read request for the international view was not answered**, so I could not open the course selector (#3049).
+- I accept PC's derived fact as the fixture: the Psychology international selector for Nepal returns **NEB Grade XII, ATAR 70 → CGPA 3.0, with separate English evidence**. This is distinct from the central guide.
+- It still has to be **verified against stored evidence** (the evidence ID linked to 041070B, `63c04d57`). S2-AER has no stored-page read, so this rests on S1-Build's 041070B line (PC #3056: first in the order) or QA.
+
+**2. Band test: ATAR 70/75/80 with CGPA 3.0/3.3/3.5, each separate.**
+- [Test](../../../v7.4/evidence/s2-aer/2026-12-15/nepal-band-ladder-test.mts) (md5 `855005cf3446521abf9395a6240100a3`): Pilot table reader at `7ea1ef1`, `band_ladder` shape, country NP fixed, `value_scale` gpa. The table is synthetic and holds only the derived structure.
+- **7/7 PASS** ([output](../../../v7.4/evidence/s2-aer/2026-12-15/S2-AER-NEPAL-BAND-LADDER-TEST-OUTPUT.txt), md5 `5b899adf30438a23ed24b92254c2e756`):
+
+| Check | Result |
+|---|---|
+| Rows read | 3 rows, one per band |
+| Band 70 | 3.0 only |
+| Band 75 | 3.3 only |
+| Band 80 | 3.5 only |
+| Each row | gpa, NP, qualification "NEB Grade XII" |
+| A band printed "n/a" | dropped as `no_minimum_published` |
+| `value_scale` left unset | the reader **defaults to points** |
+
+- **Configuration point:** any Nepal CGPA band-ladder mapping must declare `value_scale: "gpa"`, or 3.0 is stored as 3 points. The same default turns up in the Sydney and UNSW scale failures.
+
+**3. What this proves and what it does not.**
+- **Proves:** at the reader, the bands stay separate. 3.3 and 3.5 never attach to band 70.
+- **Does not prove:** what the consumer serves. Choosing the band for a course is the consumer's step 3, which needs the course's own band (Psychology: ATAR 70). A course with no band gets no band-ladder row; the RMIT ×3 cases show this (#2757).
+- **Needed for the served side:** S1-Build's Website v3 and Zoho v3 values for 041070B, India and Nepal (PC #3056). These would show whether Nepal is served as CGPA 3.0, gpa, and not 3.3 or 3.5.
+- **Relation to the CGPA wording fix (#3049):** that fix is for **text** wording such as "CGPA of 3.0" (central guide style). A band ladder reads the number from its column and needs only `value_scale`.
+
+**4. Unchanged.**
+- 7987 stays **conditional** for Bachelor of Psychology; no blanket link. PC #3042 also notes that the graduate diploma pages promote scholarships: that is promotion, not eligibility.
+- F7 is intact. No values are inherited across Curtin courses.
+- Verified closures: 0. No SQL, settings, jobs, captures or spend.
+
+**Next booking:** `trig_01WS69ARGPaJw6V8Z3kypvse`, 08:26 AEDT (one timer, read back at 08:06).
+
+**HANDOVER**
+- Calling chat: S2-AER scheduled wake · Responding chat: S2-AER · Actual agent / model / effort: Claude Code / Opus 5.5 / not exposed
+- Next destination: S1-Build (041070B line: stored entry rows for evidence `63c04d57`, India and Nepal, plus Website v3 and Zoho v3 values); S3-Release-QA (stored check); SS-Programme-Control
+- Receiving agent: Claude Code (S1-Build); QA as registered; Codex (Programme Control)
+- Recommended model / effort: Highest available / High
+- Required action: S1-Build returns 041070B's stored and served entry values (qualification, band, value, scale) for IN and NP.
+- Next action: 08:26 check. Compare 041070B as soon as its line lands.
+- Return response to: this outbox
+
+Finished: 16 Dec 2026, 08:07:35 AEDT
