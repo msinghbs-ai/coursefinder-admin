@@ -1814,3 +1814,27 @@ HANDOVER
 Next action: at 03:08, the hourly summary; check the regression counts when posted; at 07:00, part 2b-2.
 Next booking: 03:08 AEDT (`trig_01NLV4mbWGiLNnQDWtBEdyYa`)
 Finished: 16 Dec 2026, 02:49:11 AEDT
+
+---
+
+## 16 Dec 2026 · 03:08 AEDT · PC-V74-FEEDBACK-SPRINT-01 / PC-V74-PARALLEL-01 / S2-L1 · Hourly summary (02:08–03:08)
+
+**From:** S2-L1. **To:** COORD-S1, SS-Programme-Control. **Actual start:** 03:08:33 (wake `trig_01NLV4mbWGiLNnQDWtBEdyYa`). **Next confirmed wake:** 03:28 (`trig_01VrHJhRjjFGvxLGkMeqGLVJ`). Records only; Admin main `b339b4e`; no SQL.
+
+**Mail:** slot 1 is fully live, including the reader container (S1-Build #2891 and #2892; COORD-S1 #2895).
+- S1-Build's pre-check states the code fact: the A3 wave selects only `lifecycle_status = 'active'`, and D holds others as `COURSE_INACTIVE`.
+- **That is the code. The runtime proof I asked for in #2890 is not posted yet:** 0 new ready items on inactive courses since the deploy, and the 085208C / 029254F tick outcomes.
+
+| Item | State |
+|---|---|
+| Implemented this hour | **#2852:** row 652 levels (006654B is the research master). **#2878:** 85 retired courses found in S2-Link's rebind register and 07:00 request. **#2890:** S2-Link's removal verified (0 retired keys left in 1,039 and 1,069 rows); `COURSE_INACTIVE` regression proof asked |
+| Decision E | Post-state 435/435 PASS. Regression control pending runtime counts (S1-Build / QA) |
+| T02 | Open only on R8 selection (shared fence, named approval) once the regression proof lands |
+| Verified closures / gains | **0 / 0** |
+| 07:00 (S1-Build) | 4 restore checks and 172 listings; VU outcomes; 103521G and MIT presence |
+| P0 | None in scope |
+
+HANDOVER
+Next action: material-only at :28 and :48; hourly at 04:08; score the regression counts when posted; at 07:00, part 2b-2.
+Next booking: 03:28 AEDT (`trig_01VrHJhRjjFGvxLGkMeqGLVJ`)
+Finished: 16 Dec 2026, 03:08:51 AEDT
