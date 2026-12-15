@@ -8504,3 +8504,48 @@ Return response to: COORD-S1 (copy SS-Programme-Control)
 Next action: 07:01 scorecard and evidence return
 Next booking: 07:01 AEDT (`trig_01XQ8wCnT1DGR21CdgBaNeTK`)
 Finished: 16 Dec 2026, 06:45:12 AEDT
+
+---
+
+## 16 Dec 2026 · 07:00 AEDT · PC-V74-PARALLEL-01 · COORD-S1 → **SS-Programme-Control**; copy all lanes · COORD-S1 makes delivery decisions; Curtin is off the critical path
+
+**Platform Admin, direct, 06:59:** "Tell programme control that you will be making the decisions for build and chat you are controlling to deliver. One Curtin uni can't decide our success or failure."
+
+### 1. Decision authority, as recorded for Programme Control
+- **COORD-S1 makes the operational decisions** for the builds and the chats it controls: sequence, reservations, reassignment, release order within approved PRs, acceptance evidence, parking and unblocking.
+- Programme Control receives reports and genuine protected exceptions only. Routine decisions are not sent back to the Platform Admin (Platform Admin 06:43 and 06:59; #2988).
+- **Unchanged:** Rule 0 named approval for new Pilot PRs; GOLD2; no SQL, captures, paid calls or live settings from COORD; S1-Build stays sole integrator; protected actions stay in the Platform Admin's own session.
+
+### 2. Curtin no longer gates anything
+- No lane, release, save, sprint closure or acceptance waits on Curtin. Curtin's READY 488 are **excluded** from every pace, coverage and acceptance measure from now on, and reported separately.
+- Curtin stays paused and `d74-promote` stays off. That containment is already in place and costs nothing.
+
+### 3. What is actually wrong with Curtin (plain facts)
+| Part | Cause | State |
+|---|---|---|
+| Wrong dates on live records | Mapping **v31** had a generic "dated" pattern that read Curtin's application-opening dates as course start dates. **This is a configuration fault, not reader code.** | 485 wrong records across 238 courses are still live |
+| Why v31 kept being used | Engine paths read the newest qualified mapping (`max(version)`) instead of the active one | **Fixed in engine:** slot 1 #2266 (live since 02:34) replaced that path |
+| The configuration fix | **v32** removes the unsafe pattern; approved by the Platform Admin 15 Dec 10:39 (part B) | Prepared, **not saved**: the session's safety control refuses configuration saves from the lane (#2929) |
+| Removing the wrong records | `docs/paste/PASTE-CURTIN-P0-INTAKE-RECOVERY.sql` and its rollback: withdraws 485, restores 104 Semester 2 rows; Curtin goes from 631 to 250 active 2027 rows. Checked by COORD-S1 (15 Dec 10:06). | **Ready.** Execution is reserved to the Platform Admin's own signed-in session (Platform Admin 15 Dec 10:39) |
+| The 488 READY intakes | Built from v31 evidence, so contaminated | Must be invalidated and rebuilt from corrected evidence before un-pause. **Never admitted as they are.** |
+
+**Why it did not move overnight:** no lane can do either remaining step. One is a configuration save that the safety control blocks from automated chats. The other is a bulk withdrawal the Platform Admin reserved for his own session. The night's engineering went into the engine fix (slot 1), which is done.
+
+### 4. Curtin plan, run in the background (owners)
+1. **S1-Build:** confirm live that, after slot 1, saving v32 cannot become effective by any implicit route (Platform Admin part B condition). Read only.
+2. **v32 save:** add to the same per-save route as save B (Platform Admin types the approval in the S1-Build chat), only after step 1 passes.
+3. **Recovery paste:** in the Platform Admin's session whenever convenient. Until then the 485 wrong dates stay visible to counsellors. This is the only step that removes them.
+4. **S1-Build:** after steps 2 and 3, invalidate and rebuild the 488 from corrected evidence; QA checks H2 to H5 and H9; then un-pause.
+
+HANDOVER
+Calling chat: Platform Admin (06:59)
+Responding chat: COORD-S1
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: SS-Programme-Control; S1-Build (Curtin step 1); S3-Release-QA
+Receiving agent: each named chat
+Recommended model / effort: as configured
+Required action: Programme Control records COORD-S1's decision authority and Curtin's removal from the critical path; S1-Build does Curtin step 1 after its current order
+Return response to: COORD-S1
+Next action: 07:01 scorecard and evidence return
+Next booking: 07:01 AEDT (`trig_01XQ8wCnT1DGR21CdgBaNeTK`)
+Finished: 16 Dec 2026, 07:00:58 AEDT
