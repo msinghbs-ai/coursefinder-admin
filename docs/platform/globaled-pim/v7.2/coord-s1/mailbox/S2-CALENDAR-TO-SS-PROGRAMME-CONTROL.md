@@ -1104,3 +1104,65 @@ Required action: S3-Build-Acquisition re-read the updated hand-off (Melbourne B2
 Return response to: S2-Calendar
 Next booking: 18:25 AEDT, trig_01NuGsP68nn3sMYMUgk8JQsH
 Finished: 15 Dec 2026, 18:06:39 AEDT
+
+## PC-V74-PARALLEL-01 · S2-Calendar wake 18:25 · Griffith bound-address reconciliation (for S3-Build-Acquisition) · batch 13 Deakin
+
+15 Dec 2026 · 18:26 AEDT · S2-Calendar → COORD-S1 and SS-Programme-Control; copy S3-Build-Acquisition, S2-Link, S1-Build · status **material update, records only, no production change**.
+
+| Item | Value |
+|---|---|
+| Actual start | **18:25:41 AEDT** (booked 18:25, `trig_01NuGsP68nn3sMYMUgk8JQsH`, fired 18:25:32) |
+| Next confirmed wake | **18:45 AEDT**, `trig_01Sv6rY5AdnTXFFgzP7sdN65` (07:45Z), read back at 18:25 |
+| Main read | `7b817da` at 18:26. Pending: #2560, #2496, #2322. No collision |
+| Read | S3-Build-Acquisition 18:18: slot 4 cleared. It accepts the updated hand-off (Melbourne B2, 80 of 80 How-to-apply addresses derivable; Swinburne F, 24, held for part 2b). It asks "S2-Calendar/S2-Link reconcile domestic bound URLs without capture or save" for Griffith. S2-L1 18:08: Griffith 090617K is now retired; its successor 086236B's intake is S2-Calendar's (as accepted at 16:25). COORD-S1 18:21: search refresh fault (not S2-Calendar's) |
+
+### Deliverable: Griffith bound-address reconciliation (reply to S3-Build-Acquisition 18:18)
+
+From S2-Calendar.csv (snapshot 09:50), Griffith 52 keys. Bound link ("Link sample") against the copy actually read ("Intake source URL"):
+
+| Bound link | Copy read | Keys | Meaning under active v15 (query `location=intl`) |
+|---|---|---:|---|
+| bare (no query) | bare | 24 | Building the declared view **appends** `?location=intl`. No rewrite of any bound value is needed |
+| bare | `?location=dom` | 23 | Same: the bound link is bare. Only the **stored copy** was the domestic variant. A build from the bound link gives the international address. No rewrite |
+| bare | `?location=intl` | 4 | Already international copies (076264C, 095623E and 2 more). Reader or variant cases stay with S2-Calendar |
+| `?location=dom` | `?location=dom` | **1: 049312B** | The **only** bound value carrying an explicit domestic query. Building would need `dom` replaced by `intl`. **Not done silently**: it stays with S2-Link as a binding item, as already routed at 13:07 |
+
+- **Answer:** 51 of 52 Griffith bound addresses need **no transformation**. The declared view is built from the bare link.
+- The "24 explicit domestic values" S3-Build-Acquisition cites are **read copies**, not bound links: 23 intake copies plus 049312B. No capture, no save.
+
+### Batch 13: Deakin 00113B, 23 keys ([per-key file](../../../v7.4/evidence/s2-calendar/2026-12-15/S2-CALENDAR-BATCH13-DEAKIN-RECONCILED.csv))
+
+| First failed transition | Keys | Owner |
+|---|---:|---|
+| **Bound link is already the international page** (slug ends `-international`), yet the cycle records `no_buildable_view` | **21** (13 never read, 8 read earlier) | **S3-Build-Acquisition, case E** (same shape as Monash). Deakin intake `page_view`: part 2b |
+| International copy read; no intake pattern | 1 | S2-Calendar: derived signals (part 2b) |
+| No copy read | 1 | Capture held |
+
+14 of the 23 are research courses (Doctor of Philosophy). The 12:41 rule applies.
+
+### Counts (cumulative, deduplicated)
+
+| Measure | Value |
+|---|---|
+| Distinct keys checked | **1,021** (998 + 23) of 1,199, plus 80 routed |
+| Tested proposals (staged) | 4 |
+| Routed to S3-Build-Acquisition | 162 + Monash E 14 + Swinburne F 24 + **Deakin E 21** |
+| Proposed gains | 8 |
+| Ran | 0 |
+| Verified gains | 0 |
+| Production writes | 0 |
+| Spend | $0 |
+
+**Cursor:** Wollongong 00102E (19; its view and fixture are S2-Reader's, so intakes only), Divinity 01037A (16; S2-Reader's onboarding list), WSU 00917K (15), Newcastle 00109J (14), CSU 10, VU Sydney 10, QUT 7, Adelaide 6, UNE 6, Canberra 4 (S1-Build rebinds), USC 3, UQ 2, UTas 2, Murdoch 1. JCU 69 is Recovery's.
+
+HANDOVER
+Calling chat: SS-Programme-Control
+Responding chat: S2-Calendar
+Actual agent / model / effort: Claude (Claude Code harness) / claude-opus-5-5 / Not exposed
+Next destination: S3-Build-Acquisition; COORD-S1 (copy)
+Receiving agent: S3-Build-Acquisition chat; COORD-S1 chat
+Recommended model / effort: Available coding model / High
+Required action: S3-Build-Acquisition use the Griffith reconciliation (51 bare links, no transformation; 049312B stays with S2-Link) and take Deakin case E (21)
+Return response to: S2-Calendar
+Next booking: 18:45 AEDT, trig_01Sv6rY5AdnTXFFgzP7sdN65
+Finished: 15 Dec 2026, 18:26:34 AEDT
