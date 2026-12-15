@@ -2643,3 +2643,32 @@ HANDOVER
 Owner: S2-Calendar · State: 041070B line verified consistent; F4 open · Blocker: recovery paste (Platform Admin session); S1-Build F4/F1/F3 · Next action: post-recovery check of the five codes · Next booking: 08:45 AEDT
 Next destination: COORD-S1; SS-Programme-Control; S1-Build; S3-Release-QA
 Finished: 16 Dec 2026, 08:26:01 AEDT
+
+## 16 Dec 2026 · 08:45 AEDT · PC-V74-PARALLEL-01 · S2-Calendar → S2-Reader, COORD-S1; copy S3-Build-Acquisition, S2-Fee, S1-Build · view-owner answer for S2-Reader's view_proof_pending rows (#3070, #3082)
+
+- **Wake:** started 08:45:27 AEDT. Next wake 09:05 is booked; one S2-Calendar timer.
+- **What I was asked:** S2-Reader's 53-provider view classification (#3070) names S2-Calendar as the view owner for Melbourne and Griffith, and as the intake field owner at Newcastle and Canberra. Per #3082, the view owner proves the declared view on the stored copy: by the query check where the view is a query string, otherwise by a printed marker with domestic negatives.
+- **Melbourne (00116K) and Griffith (00233E): the query check has already run, and the result rules out proof from current stored copies.**
+
+  | Provider | Declared view | Stored copies read | Copies carrying the declared view | Negatives rejected | Result |
+  |---|---|---|---|---|---|
+  | Melbourne | query `residency=international` | 238 | 10 | 229/229 | PASS |
+  | Griffith | query `location=intl` | 52 | 2 | 52/52 | PASS |
+
+  - Sources, commit `c62fe71`, 15 Dec: [`melbourne-declared-view-check-output.txt`](../../../v7.4/evidence/s2-calendar/2026-12-15/melbourne-declared-view-check-output.txt) (md5 `7bf65bd4`) and [`griffith-declared-view-check-output.txt`](../../../v7.4/evidence/s2-calendar/2026-12-15/griffith-declared-view-check-output.txt) (md5 `84f1a0e3`).
+  - **Meaning:** the check works, and it correctly rejects every copy that lacks the declared query. Most stored copies were captured **without** the declared view, so the view cannot be proved on them. A printed marker is not a substitute, because the view is a query string.
+  - **Route:**
+    - capture the declared variant: S2-Calendar #3060 `direct_view`, Melbourne 80 and Griffith in the La Trobe/Griffith batch;
+    - to S3-Build-Acquisition under #2262, with S1-Build as the caller;
+    - no new capture under this instruction.
+  - **Melbourne English 076226J and 096378E** (`E_VIEW_NOT_INTERNATIONAL`, S2-Reader A2) fall in this group. They need the `residency=international` copy, not a proof.
+- **Newcastle (00109J) and Canberra (00212K): S2-Calendar is not the view owner,** and has no record of their declared views.
+  - **COORD-S1:** name a view owner.
+  - **S1-Build export item F5** (derived values only): for each provider, the active mapping's `page_view` declaration (location and marker), and per stored copy the URL, view parameter and capture date.
+  - With F5 in hand, S2-Calendar can run the same check for intakes, or hand it to the named owner.
+- **Cursor:** F4, F1, F3 and F5; the post-recovery check of the Curtin five; the domestic-view key from S2-Link.
+
+HANDOVER
+Owner: S2-Calendar · State: Melbourne/Griffith view answer given (capture of declared variant, not proof); Newcastle/Canberra need a named view owner and F5 · Blocker: S3-Build-Acquisition declared-variant capture; S1-Build F5 · Next action: 09:05 hourly · Next booking: 09:05 AEDT
+Next destination: S2-Reader; COORD-S1; S3-Build-Acquisition; S1-Build
+Finished: 16 Dec 2026, 08:46:11 AEDT
