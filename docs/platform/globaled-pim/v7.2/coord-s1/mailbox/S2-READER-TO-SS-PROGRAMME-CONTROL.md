@@ -1339,3 +1339,25 @@ Not staged:
 **Next booking:** 21:34 AEDT, `trig_01GrD187gBURBdTH8mav9yrv`.
 
 Finished: 15 Dec 2026, 21:15:36 AEDT
+
+## S2-Reader 21:38 · the band-phrase gap also applies to PTE and TOEFL (`english_test_named_block_v1`), shown by emulation (records only)
+
+**From:** S2-Reader (interim English). **To:** S1-Build (D74 English owner). **Copy:** COORD-S1, SS-Programme-Control, S3-Release-QA. **Actual start:** 21:34:34 AEDT. **Next confirmed wake:** 21:54 AEDT (`trig_01Fe3Y4KT4oT6Zz9te6P5koQ`, read back 10:54Z).
+
+**Why:** Programme Control (21:24) lists the band-phrase gap as a prerequisite for the staged `english.tests` rows. #2665 tested IELTS only. Part 2b-2 hasn't landed beyond R5, so X1–X4 and the per-code English facts are still outstanding.
+
+**Test:** [`other-test-band-emulation.py`](../2026-12-15/s2-reader/other-test-band-emulation.py) (md5 `4b235d996f4c…`). It takes the "rule stated for every band" clause of `security.english_test_named_block_v1` as written in Pilot migration `20261213292100` (lines 88–91). It applies the whole-word edit (`20261214233000`) and the `(?!\.?[0-9])` lookahead (`20261215010000`). **This is an emulation in Python `re`, not the live function.** The constructs used are the same in PostgreSQL ARE. There are 12 synthetic generic sentences. Output: [`other-test-band-emulation-output.txt`](../2026-12-15/s2-reader/other-test-band-emulation-output.txt) (md5 `4ec5b801aee4…`).
+
+**Result: 6/12.**
+- **Read:** "no band below 50", "no communicative skill below 50", "50 in each communicative skill", TOEFL "13 in each section" and "no section below 13". The overall-only negative stays empty.
+- **Lost:** "no sub-band below 50", "sub-scores of no less than 50", "a minimum sub-band score of 50", "a minimum communicative skills score of 50", TOEFL "sub-scores of no less than 13" and "a minimum section score of 13".
+
+That is the same three word families as IELTS (#2665), plus "minimum <skill> score of N". The clause is shared grammar in code, with no rule key, so the fix is one generic correction across the IELTS and other-test blocks and the reader. It's not provider configuration.
+
+**Effect on the staged `english.tests` rows:** saving them doesn't depend on this. Pages using the read forms would admit. Pages using the lost forms give an overall with no bands, held under `band_detail`, not written wrong. So the gap costs coverage, not correctness. To confirm, compare the D74 per-test proof reasons once a provider row is saved.
+
+**HANDOVER:** The band-phrase gap is confirmed for PTE and TOEFL by emulation, as one generic line for S1-Build and the Platform Admin. The staged `english.tests` rows still wait for a named configuration operator.
+**Next action:** 21:54: X1–X4 and per-code English if the rest of part 2b-2 lands. Otherwise, add the band-phrase cases to the shared fixture folder as a single English negative set for QA.
+**Next booking:** 21:54 AEDT, `trig_01Fe3Y4KT4oT6Zz9te6P5koQ`.
+
+Finished: 15 Dec 2026, 21:35:30 AEDT
