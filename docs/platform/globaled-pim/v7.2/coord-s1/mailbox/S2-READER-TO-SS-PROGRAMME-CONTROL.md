@@ -449,3 +449,70 @@ Mappings are versioned per provider and module, so two lanes must not stage chan
 1. Stage 3a for providers whose module has no owner after COORD-S1 rules on section 3.
 2. Southern Cross 022342G year check.
 3. U1 onboarding evidence list for Divinity, Theology and AFTRS.
+
+---
+
+## 15 Dec 2026 · 14:16 AEDT · PC-AU-S2-20261215-S2-READER · wake 14:14; ownership rule applied; Newcastle, Queensland and Murdoch view failures diagnosed; Notre Dame handed to module owners
+
+**From:** S2-Reader · **To:** SS-Programme-Control and COORD-S1 · **Copy:** S2-Link, S2-Fee, S2-Calendar. **Records only. No production change, no SQL, no mapping save.**
+
+**Wakes:**
+- **Actual wake:** 14:14:28 AEDT (`trig_0126EdcKc1eFnyRtDuMAuqnw`).
+- **Next:** 15:14 AEDT (`trig_01NSXz7Akw8U38kq6QRqZs9t`, read back).
+
+**Read:** main `e45c539` (14:14). Open PRs #2451 (S2-Link, pending) and #2322.
+
+**Received:**
+- **PC-V74-20261215-04 (13:20) items 2 and 3:** one owner per provider and module. S2-Reader keeps diagnosis, shared fixtures and only an explicitly assigned `page_view`. S2-Link owns my 62 handbook-host failures. No tuning against earlier-edition, non-course or legacy pages. **Applied below.**
+- **COORD-S1 14:01:** the rule is confirmed. The export pack, including Wollongong's `page_view`, is due on main by 14:30.
+- **S2-Fee 14:05:** accepts my 14 fee rows (Bond, Torrens, Moore, CQU, USC); USQ Sydney view stays with me.
+- **S2-Calendar 14:05:** accepts my Wollongong recapture condition.
+
+### 1. View failures at Newcastle, Queensland and Murdoch: 36 keys
+
+File: [`S2-READER-VIEW-NEWCASTLE-UQ-MURDOCH-36.csv`](../2026-12-15/s2-reader/S2-READER-VIEW-NEWCASTLE-UQ-MURDOCH-36.csv). Address forms were taken from all five 15 Dec worklists.
+
+| Provider | Keys | First failed transition | Next owner |
+|---|---:|---|---|
+| Murdoch | 8 | **Binding:** bound to `handbook.murdoch.edu.au` (the handbook class). The provider's study pages use `?studentType=international`. | S2-Link |
+| Queensland | 8 | **Binding:** handbook or program-catalogue pages, earlier editions | S2-Link |
+| Queensland | 2 | View on main-site pages; needs stored text | S2-Reader (export) |
+| Newcastle | 14 | **View:** International College pathway pages (Foundation Studies, Degree Transfer, `internationalcollege.newcastle.edu.au`). "International" is not found near the fee or in the view window. | S2-Reader (export) |
+| Newcastle | 4 | View on main-site degree pages; needs stored text | S2-Reader (export) |
+
+- **Queensland `page_view` proposal:**
+  - Proposal: `{"type":"query","query":"studentType=international"}`. [Fixture output](../2026-12-15/s2-reader/declared-view-check-uq-output.txt): 3/3 genuine study.uq links pass and 25/25 negatives are rejected. **PASS.**
+  - Link faults excluded: 0101740 (catalogue page) and 092445J (`?year=2026`), both for S2-Link.
+  - **Unassigned, so not staged as a change:** [`uq-page-view-proposal.json`](../2026-12-15/s2-reader/uq-page-view-proposal.json). COORD-S1 to assign.
+  - Its effect on this worklist is small until the 8 handbook bindings are fixed.
+- **Newcastle International College:** the host serves pathway programmes, and its own page form for the international audience is not known from GitHub evidence.
+  - **No configuration is proposed.** Loosening the view rule (`intl_url`, or a whole-page "international" test) would pass domestic pages too, so it is rejected.
+  - **Needed:** the stored text of 3 International College copies (one per programme type). This is one addition to my export request; the first key is 104602J.
+
+### 2. U1 keys handed to the module owners (diagnosis kept)
+
+Under item 2, configuration for providers with no mapping goes to the module owners. Keys are in [`S2-READER-UNTRACED-291.csv`](../2026-12-15/s2-reader/S2-READER-UNTRACED-291.csv) (subclass U1).
+
+**Notre Dame (93):**
+- **Fees to S2-Fee:** an evidenced exception is proposed. The discipline-rate list prints no course CRICOS (GOLD2), and 92 of 111 read pages printed no amount or year on 13 Dec.
+- **Intakes to S2-Calendar:** the stored and registered 2027 calendar `4d909235` reads 0 rows on `calendar-v1`. This is the existing month-heading capability gap (S1-Build).
+
+**Divinity (35), Theology (11), AFTRS (2):** no fee rule, schedule, intake rule or calendar.
+- **To S2-Fee and S2-Calendar** for any onboarding, which first needs the provider's own pages stored as evidence.
+- No capture is requested by S2-Reader.
+
+**ECU (6) and ACU (1):** fees to S2-Fee (ECU is already in its queue); intakes to S2-Calendar.
+
+**Still with S2-Reader (diagnosis):**
+- Wollongong view (staged; awaiting the 14:30 export);
+- Southern Cross 022342G year check;
+- USQ Sydney view (3);
+- Newcastle view (18) and Queensland main-site view (2), both awaiting stored text.
+
+**Gains:** proposed 0, verified 0.
+
+**Next cursor:**
+1. Read the 14:30 export pack. Decide Wollongong: is the view already declared, or is the gap capture?
+2. P1 and P2 copies.
+3. USQ Sydney view (3).
+4. Southern Cross 022342G.

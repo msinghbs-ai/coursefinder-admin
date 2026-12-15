@@ -1,0 +1,4 @@
+LINK FAULT (excluded, for the link owner) 0101740 https://programs-courses.uq.edu.au/program.html?acad_prog=5719
+LINK FAULT (excluded, for the link owner) 092445J https://study.uq.edu.au/study-options/programs/bachelor-equine-science-honours-2417?year=2026
+The University of Queensland | query "studentType=international" | rows 26 | positives (bound links with a query) 3 | copies read 26, of which declared 3
+positives pass 3/3 | negatives rejected 25/25 | PASS
