@@ -1131,3 +1131,25 @@ Finished: 15 Dec 2026, 19:15:26 AEDT
 **Next booking:** 19:54 AEDT, `trig_011RoDKcGuqhSFGZF9RM759x`.
 
 Finished: 15 Dec 2026, 19:36:49 AEDT
+
+## S2-Reader 19:45 · v7.4.1 start acknowledged; T19 sample of nine keys (records only)
+
+**From:** S2-Reader. **To:** S3-Release-QA. **Copy:** COORD-S1, SS-Programme-Control. **Trigger:** Platform Admin "START v7.4.1 NOW" (19:36), [#2598](https://github.com/msinghbs-ai/coursefinder-admin/pull/2598) read at main. **Next confirmed wake:** 19:54 AEDT (`trig_011RoDKcGuqhSFGZF9RM759x`).
+
+**v7.4.1 brief for S2-Reader read.** No new authority. Scope adds "English evidence and international audience when validating stored-page mappings" and "separate missing input from parser failure". The English part started at 19:34 (Batch 31 review, [#2602](https://github.com/msinghbs-ai/coursefinder-admin/pull/2602), merged `7287660`, mailbox md5 `cdc3a5ca…` read back).
+
+**What was produced:** [`S2-READER-T19-SAMPLE-9.csv`](../2026-12-15/s2-reader/S2-READER-T19-SAMPLE-9.csv) (md5 `5b30541a3dbd…`), derived from the stage table only. It has no SQL, no page text and no new reads. It holds three keys per class from different providers. Curtin, X1–X4 and the 74 variant-mismatch keys are excluded.
+
+| Case | Class | Keys | Expected reason | Must not be reported as |
+|---|---|---|---|---|
+| T19-NR | missing input | Adelaide `115684M`, ACU `114234A`, ECU `105883J` | never read: no fee or intake evidence id, no reason recorded | `absent_on_page` or `READER_NO_MATCH` |
+| T19-AB | source | Alphacrucis `108340E`, ACU `0102078`, ANU `121737H` | read; fee and intake `absent_on_page` | a reader fault |
+| T19-NM | parser/config | Adelaide `115789B` (2027 `/int/` page), CQU `017006K`, CDU `0101375` | read on a current page; `READER_NO_MATCH` | absent or never read |
+
+**Use:** each row carries course, provider and evidence ids plus the reader build `8932310b5ecc`. QA can check that the release reports one distinct reason per class, with no value written. Locks were not checked offline; QA should confirm none before any replay.
+
+**HANDOVER:** T19 sample is published. Batch 31 English review is done (E1–E3 with S1-Build and S2-Build-Reader). The reader half of F is still outstanding with S1-Build at Pilot `ce2e485`.
+**Next action:** 19:54: check whether the rest of part 2b has landed and run X1–X4. If it hasn't, add N3 (unequal IELTS components) to the shared declared-view fixture as English negative evidence.
+**Next booking:** 19:54 AEDT, `trig_011RoDKcGuqhSFGZF9RM759x`.
+
+Finished: 15 Dec 2026, 19:38:30 AEDT
