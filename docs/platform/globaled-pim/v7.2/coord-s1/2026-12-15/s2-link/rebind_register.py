@@ -34,6 +34,9 @@ for r in csv.DictReader(open(CAL+'S2-CALENDAR-BATCH10-CDU-SYDNEY-RECONCILED.csv'
     elif 'identity check with S2-Link' in r['owner']: src.append(('S2-Calendar Sydney batch 10 (double-degree identity)',r['course_uuid'],r['cricos'],'The University of Sydney',r['link_sample'] or r['intake_source_url'],'VARIANT_PAGE'))
 for r in csv.DictReader(open(CAL+'S2-CALENDAR-BATCH11-FEDERATION-RECONCILED.csv',encoding='utf-8-sig')):
     if r['owner'].startswith('S2-Link'): src.append(('S2-Calendar Federation batch 11',r['course_uuid'],r['cricos'],'Federation University Australia',r['link_sample'] or r['intake_source_url'],'NON_COURSE_PAGE' if 'UNIT' in r['first_failed_transition'] else 'VARIANT_PAGE'))
+# single keys routed in mailbox entries (no file): S2-Calendar 13:07 and 18:26, Griffith link bound to the domestic view
+for cid,c,uni,url in [('3a1aec4c-465a-40a5-9acb-eb9881286d5f','049312B','Griffith University','https://www.griffith.edu.au/study/degrees/bachelor-of-forensic-science-1264?location=dom')]:
+    src.append(('S2-Calendar mailbox 13:07/18:26 (domestic-view link)',cid,c,uni,url,'NON_INTERNATIONAL_LINK'))
 U3={r['course_uuid'] for r in csv.DictReader(open(B+'v7.2/coord-s1/2026-12-15/s2-link/S2-LINK-U3-63-BINDING-CHECKS.csv'))}
 def yr(u):
     m=re.search(r'(?:/|year=)(20\d\d)(?:/|$|&)',u); return int(m.group(1)) if m else None
@@ -48,6 +51,7 @@ for x in by.values():
     if 'Canberra' in x['university']: cls,own='EXCLUDED_CANBERRA','S1-Build'
     elif 'Curtin' in x['university']: cls,own='EXCLUDED_CURTIN_PAUSED','held'
     elif fl & {'NON_COURSE_PAGE','LEGACY_FINDER'}: cls,own=sorted(fl & {'NON_COURSE_PAGE','LEGACY_FINDER'})[0],'S2-Link; Platform Admin remediation decision'
+    elif 'NON_INTERNATIONAL_LINK' in fl: cls,own='NON_INTERNATIONAL_LINK','S2-Link; the bound address selects the domestic view'
     elif 'VARIANT_PAGE' in fl: cls,own='VARIANT_PAGE','S2-Link; the read page is another variant (e.g. a double degree)'
     elif 'BINDING_MISSING' in fl: cls,own='BINDING_MISSING','S2-Link'
     elif y and y<2027: cls,own='EARLIER_EDITION_%d'%y if y<2026 else 'EDITION_2026','S2-Link; needs a stored 2027 own page'
