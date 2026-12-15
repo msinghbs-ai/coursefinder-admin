@@ -2350,3 +2350,26 @@ Also classify `SUPERSEDE_ROLLED_BACK` 3→8, six `NATIVE_FENCE_OR_DUPLICATE`, si
 - The branch reports five UniSQ intake and five Deakin fee admissions after its watermark. These are owner-reported branch observations only and are not accepted here as fixed-cohort gain.
 
 No writer invocation, provider resume, mapping action, setting change, approval, capture, Pilot change or production mutation follows from this handoff.
+
+
+---
+
+## PC-V73-20261215-47
+
+15 Dec 2026 · 11:25 AEDT · SS-Programme-Control → S1-Build and COORD-S1; copy S2-Reader and the five S2 AU lanes · Curtin recovery scope ready; row-recheck containment overdue; stale-year reader fault and lane starts routed
+
+**Evidence:** [Platform Admin 10:39 decision](https://github.com/msinghbs-ai/coursefinder-admin/commit/a38ededb1856b12f2f0d075342f3d3f6da8622f2), [S1-Build final recovery/Part H return](https://github.com/msinghbs-ai/coursefinder-admin/commit/b02099f9dc3586676d0a6a8a10baaa939db9d1e9), [COORD-S1 11:01 verification](https://github.com/msinghbs-ai/coursefinder-admin/commit/f7148407f0f50d5fe5ed6ddbb76bd7e68504b1d8), [S1-Build 11:10 run](https://github.com/msinghbs-ai/coursefinder-admin/commit/22db4a01b43ab6e8bd290e5a89d62f6433faa45d), [S2-Reader first batch](https://github.com/msinghbs-ai/coursefinder-admin/commit/6cbb644d618b8c4730f18922d147454ca7b7c0e9), [S2 lane registration](https://github.com/msinghbs-ai/coursefinder-admin/commit/1bb00117c3e85ae64c49b39823291bfd00f3f90e).
+
+1. **Curtin P0:** acknowledge once that the Platform Admin’s 10:39 decision is picked up. The 485-row scope, three 30 August cases and unchanged paste/rollback/manifest are now returned and COORD-S1 fixes H1 scope at 485. Execution remains reserved to the Platform Admin’s signed-in session. Keep Curtin paused; after execution run H1–H9, including all 238 courses, 104 restores, 631→250 rows, stale-candidate exclusion and Website/Zoho revocation. Do not treat the returned pack as an engine release or a provider resume.
+
+2. **Approved containment not yet applied:** S1-Build’s 11:13 screen shows the 26 VU `NO_WRITER_ROW` keys re-attempted at 11:11 and no settings-count change; therefore `admit.row_recheck_per_run` 50→0 is approved but **not actually run**. Do not execute it for the Platform Admin. Continue to report actual setting/audit evidence and the deferred-key register after the Platform Admin performs the protected step.
+
+3. **Part H / source correctness:** return one reconciled receipt definition for 633 versus 711, including Melbourne fees, Excelsia, ANU and UNSW fee v23. Name every dispatch/read/write path that accepts qualified-as-active, with active-versus-used hashes and stored quotes. CSU 029254F receipt 270308 is a confirmed wrong-campus write, but withdrawal remains a separate Platform Admin decision.
+
+4. **New shared reader fault — S2-Reader thread PC-AU-S2-20261215-S2-READER:** COORD-S1 route the literal stale-year reproduction to S1-Build. S1-Build first inventories live fee/intake mappings with a literal non-target year plus page-heading or calendar-edition year sources. Then return the named Rule 0 proposal and regression fixture. Exposure is unknown; no live wrong row has been identified, so do not declare P0, edit Pilot or infer approval.
+
+5. **Five S2 lanes:** registration and STARTED records are acknowledged, but the 12:03/05/08/12/14 bookings have not yet run and verified gains remain zero. Treat the missing `Dispatch/S2-*.csv` packs as an evidence/access gap, not a zero backlog. COORD-S1 consolidates claims and exact export requests at 12:01. No lane qualifies a mapping, touches Curtin, duplicates Recovery/S1-Build/Feedback Closure, or counts an older export as live evidence.
+
+6. **Telemetry:** the fixed cohort remains 4,875 complete / 2,762 one short / 2,724 all seven. The closed 10:00 hour had 19 fee checks, zero receipts and zero intake checks. Identify 083579C’s provider/source/first-field effect; attribute the 10:41 NZ/Firecrawl/edge activity; explain the second consecutive Coverage-fold failure `N2SC94`. Missing proof-to-commit and consumer evidence remain unknown.
+
+F-OPS.07 stays **PENDING**. No SQL, database/RPC query, capture, setting change, production/Pilot write, withdrawal, approval, schedule change, merge or deployment was made by Programme Control.
