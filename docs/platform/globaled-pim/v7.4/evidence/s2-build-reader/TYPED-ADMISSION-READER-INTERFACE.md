@@ -134,3 +134,22 @@ Dates, month and weekday names, and figures need no entry. A question mark is ne
 **No new ledger.** The reasons are the reader's own `fee_status` and `intake_status`. The field check ledger already records both (`s1924`, `READER_<STATUS>`), and the gap controller already picks the next action. What is missing there is a reason for a value the typed gate held, for example `TYPED_NOT_DIRECT_PROOF`, or a pin that changed. Those are S1-Build's rows.
 
 **Tests:** `typed-fields-check.mjs`, 17 of 17. Run: `node typed-fields-check.mjs <checkout with v4> <folder with @electric-sql/pglite>`.
+
+## 12. Version 5 and the second drafts, after S3-Release-QA's two attacks (added 16 Dec 2026, 08:44)
+**Use these four together. They replace every earlier file of the same purpose:** `typed-direct-proof-v5.patch` (md5 `585f0a43…`, on Pilot main `7ea1ef132`), `typed-gate-v2.sql`, `typed-fields-v2.sql`, `typed-settings-v2.sql`. The three SQL files are drafts for S1-Build, not migrations.
+
+**Reader (v5).** `proof.direct` now also needs:
+- **the whole block explained:** every line from the audience heading to the next heading or page part, before and after the value. A value with no audience heading uses the nearest heading or page part before it;
+- **nothing hidden:** a label or value inside `hidden`, `aria-hidden`, an inline `display:none` or `visibility:hidden`, or a comment is never direct. Hiding done in a stylesheet cannot be seen;
+- **the fee basis proved** on the amount's line or column, from `fees.basis_patterns` and `fees.period_patterns`, which the platform already has;
+- no footnote mark left over; the currency code printed against the amount is the one named; a campus the mapping both keeps and skips is unproved.
+
+**Gate (v2).** New comparisons: course and the course the database binds the evidence to; evidence role; audience; currency; fee basis; date role, kind and period; campus; page variant; the reader's own status; `ok`. `live` needs the new items listed at the top of the file, and a missing one is a hold. A page read in a captured state (tab, switch, country) is held, because the typed record cannot say which state it was. `write_only` gives the exact values a writer may write; it must take them from nowhere else.
+
+**Fields (v2).** A value the reader refused is `held` with its reason. A missing or broken pattern, or a failed read, is `not_read`. Only `no_match` is `no_candidate`.
+
+**Settings (v2).** A university is ready only when the platform's own list of qualified provider and field pairs says so (`p_switched_on`). Shared lists alone never make it ready. `sources` says where each list came from.
+
+**Tests:** `qa-attack.mjs` 57 of 57 (QA's D, M5 and V4 cases and close variants); `switch-page-v2.mjs` 45 of 45; `rule-list-traps-v2.mjs` 0 must fix on S2-Fee's v3 lists and S2-Calendar's; gate 65 checks, each of its 36 rules switched off in turn with a failure each time; fields 24 of 24; settings 34 of 34; spec 34 of 34; related specs 322 of 323 (`s32` needs a browser).
+
+**The cost is real.** On 80,000 random pages, 0 wrong values are direct, and about 8% of the right values are (7,071 of about 86,000). These pages are deliberately messy. **Nobody yet knows the rate on stored university pages.** It must be measured in report-only mode, from `proof.direct` and `proof.words`, before anyone expects gains or loosens a rule.
