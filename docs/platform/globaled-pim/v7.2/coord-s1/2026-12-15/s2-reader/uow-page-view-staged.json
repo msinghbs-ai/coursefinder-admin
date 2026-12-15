@@ -1,0 +1,12 @@
+{
+  "status": "STAGED IN GITHUB ONLY. Not saved as a mapping version (COORD-S1 12:43; PC 12:18): no draft or qualified save until active-version isolation per provider and module (Engine-V74 item 1) is proven.",
+  "owner": "S2-Reader (configuration), PC-AU-S2-20261215-S2-READER",
+  "provider": {"name": "University of Wollongong", "provider_uuid": "62e61a02-9fcb-4c5e-bb11-1c43bed6eee6"},
+  "module": "fees and intakes (page_view is shared by both readers)",
+  "base": "UNKNOWN: current active version and its page_view are not in GitHub. Requested of S1-Build (S2-Reader 12:10, section 5b). Merge only into that version; if it already declares this view, drop this delta and treat the gap as capture.",
+  "delta": {"page_view": {"type": "query", "query": "students=international&year="}},
+  "effect": "security.page_view_declared_v1 and security.page_copy_rank_v1 (Pilot migration 20261214110400) rank a stored copy whose address carries students=international and a year first, so the fields reader is sent the international copy. No value is written by this change.",
+  "limit": "The year pair matches any value (page_view query syntax has no {year}). The target year still comes from the fee and intake year checks; see the stale-year correction for the case where they are weak.",
+  "tests": "declared-view-check.py on S2-Reader.csv (au-dispatch 2026-12-15, sha256 91f66b5e...): 37/37 bound links pass, 34/34 read copies without the view rejected, plus domestic, bare and year-only negatives. 094206G excluded as a link fault (legacy coursefinder.uow.edu.au page) for S2-Link.",
+  "expected": "Up to 30 keys move from 2_context_view to a read of the international copy, where one is stored. Distinct course gain unknown until read."
+}

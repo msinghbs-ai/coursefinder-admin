@@ -1,0 +1,3 @@
+LINK FAULT (excluded, for the link owner) 094206G https://coursefinder.uow.edu.au/information/index.html?course=bachelor-laws
+University of Wollongong | query "students=international&year=" | rows 38 | positives (bound links with a query) 37 | copies read 38, of which declared 7
+positives pass 37/37 | negatives rejected 34/34 | PASS
