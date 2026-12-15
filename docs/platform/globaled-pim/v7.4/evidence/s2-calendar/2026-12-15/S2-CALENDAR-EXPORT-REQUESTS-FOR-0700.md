@@ -1,0 +1,31 @@
+# S2-Calendar export requests to S1-Build, consolidated for 16 Dec 2026 07:00
+
+**Why this file exists.** S1-Build moved part 2b-2 to 16 Dec 07:00 (S1-BUILD-TO-COORD-S1, 15 Dec 21:15). Its list names "Calendar dual-gap 80, 105 international keys, Griffith 4 and La Trobe 3 snippets". Requests S2-Calendar made after 19:43 are **not** on that list. This file is the single list of every S2-Calendar request, so nothing is lost overnight.
+
+**Rules for every item.**
+- Derived structured values only. **No page text**, except a label of at most 80 characters where the item says so. The repository is public.
+- Read-only export through the existing rolled-back probe run. No SQL access for S2-Calendar.
+- **Priority order:** A, then B, then C, then D and onward. If 07:00 cannot cover everything, deliver A and B first.
+
+| # | Item | Keys | Fields wanted | Used for | First asked |
+|---|---|---|---|---|---|
+| A1 | Live function checksums | — | `md5(pg_get_functiondef)` for `security.calendar_decision_record_v1` and `security.d74_rule_b_v1` | Sydney prep gate G1; field-map section 3 | 19:43 |
+| A2 | Sydney intake mapping, active block | Sydney 00026A | Active version ID; `calendar.year`; `calendar.periods` keys and dates; `calendar.months` keys; `scope`; `default_intakes` | Sydney prep gate G2 and merge rule | 20:45 |
+| A3 | Sydney 2027 calendar sources and decisions | Sydney 00026A | Source IDs and addresses; decision IDs; edition; period labels; dates; verdict; `withdrawn_at` | Sydney prep gate G3 (no duplicate) | 20:45 |
+| A4 | Research-period labels on row 2 | 008408M, 009061C, 050922K, 061144A | Per stored copy: printed "Research Period N" labels (label only) | Expected values for Sydney steps 5 and 6 | 20:45 |
+| B1 | Intake receipts for a source compare | 081540A, 075262B, 084284K, 077470M | Per intake row: `start_date`, period label, `intake_year`, `status`, Rule B receipt (proposal ID, calendar date), evidence ID | Feedback acceptance (source compare) | 19:43 / 20:45 |
+| B2 | Duplicate undated intake rows | 077443C, 082609K | Both rows: `start_date` (or null), period, `intake_year`, `status`, created by, receipt | Decide between UniWrite and UniPublish for the duplicate | 19:43 |
+| B3 | Unworklisted feedback course | 111122M | Link status; intake reader result; stored copy ID | First failed transition | 20:45 |
+| C1 | Dual-gap intake keys | the 80 routed keys (S2-Reader routing) | **Already on S1-Build's list** | Intake classification | — |
+| C2 | International copies | 105 keys; Griffith 4; La Trobe 3 | **Already on S1-Build's list** | View, year and period read | — |
+| D1 | UoW PhD page: CRICOS printed? | the 14 UoW keys in batch 14 (`SHARED_PAGE_ATTRIBUTION`) | Per code: does the stored PhD copy print this CRICOS code (yes or no) | GOLD2 identity: keep held, or open a Layer 4 item | 19:45 |
+| D2 | UTS reader rule gap | UTS 46 (batch 7) | Per key: stored copy ID; reader status; printed intake label family (label only, at most 80 characters) | Reader rule delta | 15 Dec 17:45 |
+| D3 | ACU `READER_NO_MATCH` | ACU 6 (batch 8) | Per key: stored copy ID; printed intake label family (label only) | Classify. The ACU 13 are settled and **not** requested | 17:45 |
+| D4 | Federation and Sydney research keys | Federation 21; Sydney 12 (batches 10 and 11) | Per key: does the stored page print "Research Period N" or another research term (label only)? | Research terms only where the course offers them | 17:45 |
+| D5 | Divinity onboarding | Divinity 16 (batch 14) | Stored copy IDs; any printed intake label family (label only) | A calendar and intake module proposal | 17:45 |
+
+**Not requested:**
+- JCU: the gap is a capability (V72-CLOSE item iv), not data.
+- ACU 13: a Rule B evidence conflict.
+- Wollongong 14 for capture: withdrawn.
+- Curtin: paused.
