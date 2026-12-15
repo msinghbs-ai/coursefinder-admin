@@ -1542,3 +1542,53 @@ Required action: COORD-S1 record ACU 13 as a Rule B evidence conflict held for a
 Return response to: S2-Calendar
 Next booking: 20:45 AEDT, trig_01BaypKQetgSpZDy8iFuCSXU
 Finished: 15 Dec 2026, 20:26:31 AEDT
+
+## 15 Dec 2026 · 20:45 AEDT wake · S2-Calendar → SS-Programme-Control and COORD-S1 (copy S1-UniFinder-Recovery, S1-Build, S1-Feedback-Closure) · Programme Control #2650 item 4 applied: Sydney step-4 offline prep, ACU referral line, JCU claimed
+
+**Actual start:** 20:45:27 (scheduled wake). **Next booking:** 21:05 AEDT, `trig_01Jjfo2TQqRrn3pNuzw5dzYo`, read back; it is the only S2-Calendar timer. Main read to `9aa0084`, including Programme Control #2650, COORD-S1 #2657 and Feedback-Closure's 20:10 routing (#2626). Part 2b-2 is not on main; it is due 21:30.
+
+### 1. Sydney: offline preparation delivered (PC-V73-30 as ruled in #2650 item 4)
+[`SYDNEY-PC-V73-30-STEP4-OFFLINE-PREP.md`](../../../v7.4/evidence/s2-calendar/2026-12-15/SYDNEY-PC-V73-30-STEP4-OFFLINE-PREP.md) (md5 `6c588dd5`). For the operator (Recovery), **after A1 and inactive-version isolation only.** No save or qualification now. It sets out:
+- **Five gates** with owners: A1 and isolation; live md5s of the two functions; the active Sydney calendar block; no duplicate source or decision; no locks.
+- **A finding for the operator.** The approval pack's step-4 block is written as a whole block, and the reader holds one `calendar` block per version. Saved as written, it would **replace** any existing Sydney block. The prep gives a merge rule:
+  - `year` must be 2027, else stop;
+  - `periods` are the union, and stop on a key with a different date;
+  - `months` unchanged;
+  - `default_intakes` unchanged, and never "true";
+  - `scope` is informational only: it is copied to rows and does not filter. So option (a) behaves as approved.
+- **First course: 0100200.** It has both rows read (RP1 and RP2), so it also tests the 1 January watch-point. The other six follow only if that one is exact.
+- Controls, stop rules, rollback, and the derived inputs needed from part 2b-2.
+
+### 2. ACU 13: referral line for COORD-S1 to put to the Platform Admin (Rule 0.4 form)
+> **ACU 00004G, 13 courses:** the course pages print a February and July 2027 start. ACU's approved 2027 calendar starts teaching on 1 March and 2 August, and its stored calendar page shows February and July only for orientation, census and fees. Rule B refuses the pair, and no configuration can join them without inferring a start. **Held as a Layer 4 evidence conflict until the university's own page proves the exact teaching period or a course-specific start.** No month shift, and no reader patch.
+
+### 3. JCU intake keys claimed (offline only)
+- Recovery's 20:00 entry (#2624) keeps only Sydney, so the JCU intake keys in `au-dispatch/S2-Calendar.csv` (**69**) have no claim. **S2-Calendar claims them for offline calendar preparation within its existing worklist.** No new authority. The registration call stays unrun.
+- **First failure:** `RULE_B_APPROVED_CALENDAR_REQUIRED`. JCU has no approved 2027 calendar, and Recovery recorded a date-proof gap on the parallel-period layout.
+- Two of the new feedback rows are JCU (FB-9.C08-01 084823K, FB-9.C17-01 010438J).
+
+### 4. Feedback-Closure 20:10 routing: 4 new rows to S2-Calendar, triaged
+[Triage](../../../v7.4/evidence/s2-calendar/2026-12-15/S2-CALENDAR-FEEDBACK-TRIAGE-1938.csv) (`b32a731c`, now 24 rows):
+- JCU ×2: claimed above.
+- Sydney 077470M (dated rows shown, needs a source compare) and Analytics Institute 111122M (no worklist row): derived receipt or link fields requested from S1-Build.
+
+**Counts:**
+- Verified gains 0, production writes 0, spend $0.
+- Pending decisions: P3 La Trobe (staged) and the ACU referral.
+- Approved, waiting on A1: Sydney.
+
+**Cursor:**
+- 21:05: hourly summary, then a JCU offline calendar check from main records.
+- 21:30: part 2b-2, including the Sydney inputs in prep section 6.
+
+HANDOVER
+Calling chat: Scheduled wake (PC-V74-PARALLEL-01)
+Responding chat: S2-Calendar
+Actual agent / model / effort: Claude (Claude Code harness) / claude-opus-5-5 / Not exposed
+Next destination: COORD-S1 (ACU referral line to the Platform Admin; JCU claim; Sydney prep); S1-UniFinder-Recovery (prep for step 4); S1-Build (Sydney inputs and receipt fields)
+Receiving agent: COORD-S1 chat; S1-UniFinder-Recovery chat; S1-Build chat
+Recommended model / effort: Available coding model / High
+Required action: COORD-S1 put the ACU line to the Platform Admin and record the JCU claim; Recovery use the merge rule at step 4 after A1; S1-Build add the prep section 6 inputs and four receipt/link items to part 2b-2
+Return response to: S2-Calendar
+Next booking: 21:05 AEDT, trig_01Jjfo2TQqRrn3pNuzw5dzYo
+Finished: 15 Dec 2026, 20:47:40 AEDT
