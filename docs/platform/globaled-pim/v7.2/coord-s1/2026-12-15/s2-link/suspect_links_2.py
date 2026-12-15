@@ -6,16 +6,21 @@ listed (low-frequency shapes need a person). Run from the admin repo root; outpu
 import csv, sys, glob, collections, importlib.util
 D = 'docs/platform/globaled-pim/v7.2/coord-s1/2026-12-15/s2-link/'
 P = 'docs/platform/globaled-pim/v7.4/evidence/au-dispatch/2026-12-15/'
-spec = importlib.util.spec_from_file_location('slr', D + 'score_link_receipts.py'); slr = importlib.util.module_from_spec(spec); spec.loader.exec_module(slr)
+spec = importlib.util.spec_from_file_location('slr', D + 'score_link_receipts.py'); slr = importlib.util.module_from_spec(spec); sys.dont_write_bytecode = True; spec.loader.exec_module(slr)
 # exclude courses already in the register from any other source (so a rebuild that includes this file is stable)
 reg = {r['course_uuid'] for r in csv.DictReader(open(D + 'S2-LINK-REBIND-REGISTER.csv')) if r['sources'] != 'S2-Link suspect pass 2 (calibration replay)'}
+B = 'docs/platform/globaled-pim/'
+# Retired courses (run 93dd62bd; S2-L1 Decision E and S1-Build R5 lists) are never rebound, read or captured (R8)
+RETIRED=set()
+for _f in ('v7.4/evidence/s2-l1/2026-12-15/DECISION-E-STAGE1-435.csv','v7.3/evidence/s1build/export-pack-20261215/R5-OBSERVED-435.csv'):
+    RETIRED|={_r['course_uuid'] for _r in csv.DictReader(open(B+_f,encoding='utf-8-sig'))}
 seen = set(); out = []
 for f in sorted(glob.glob(P + 'S2-*.csv')):
     for r in csv.DictReader(open(f, encoding='utf-8-sig')):
         u, c = r['Link sample'], r['Course UUID']
         if not u or r['Sample link status'] != 'active' or c in seen: continue
         seen.add(c)
-        if c in reg: continue
+        if c in reg or c in RETIRED: continue
         v = slr.url_verdict(r['Provider UUID'], u)
         if v in ('SHAPE_OK', 'FAIL_OFF_SHAPE', 'NO_URL'): continue
         # a host other than the provider's main domain may be a legacy domain, a new brand domain or a partner college:
