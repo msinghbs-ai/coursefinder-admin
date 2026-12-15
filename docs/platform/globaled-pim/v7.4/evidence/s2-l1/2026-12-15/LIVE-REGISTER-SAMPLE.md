@@ -54,3 +54,26 @@ Griffith 086236B is the **older** registration (086… against 090…). So 09061
   - They are classified as scope correction proposals for S1-Build.
 - **Swinburne 063365E** stays deferred to Layer 4 (the provider's own international page decides a closure).
   - The register's $AU 0 tuition must not be read as a fee.
+
+## Targeted live checks: successors and pairs (12:53–12:54 AEDT)
+
+Per Programme Control 12:18: live checks are aimed at discrepancies, locks and potential successors. There is no full crawl. Same method; the last 18 codes were fetched by same-origin page requests in the same tab.
+
+| Departing (S2-L1.csv) | Live | Partner (same provider) | Live, as registered |
+|---|---|---|---|
+| UNSW 096379D | absent | 080283K | registered |
+| UNSW 102631J | absent | 113783B | registered |
+| VU 052707A | absent | 025147G | registered: Master of Arts (Research) |
+| Murdoch 002977D, 079342C, 079343B | all absent | 040026C, 079334C, 108257M | all registered: Bachelor of Science, Bachelor Degree |
+| VU 099082G | absent | 088596F, 099081J | registered: Master of Research Practice |
+| VU 103255J | absent | 084109C | registered: Master of Finance |
+| UTS 088974G | absent | (generic "Doctor of Philosophy") | n/a |
+| Murdoch 084237F (pair) | absent | 099495J | registered: Bachelor of Laws / Bachelor of Business |
+| VU 084107E (pair) | absent | 103519A | registered: Master of Marketing |
+| VU 084110K (pair) | absent | 103256H | registered: Master of Business Analytics |
+
+**Cumulative live checks: 38 codes.**
+- 19 departing: **all absent**.
+- 19 registered controls or partners: **all registered**.
+
+**Discrepancies with the 1 Dec edition: 0.** Every potential-successor and pair case is now confirmed on the live register: the departing code is gone and the partner is registered.

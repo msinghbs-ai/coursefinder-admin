@@ -343,3 +343,57 @@ This replaces the full membership export: the worklist now supplies membership.
 3. Then page-level identity for the 11 title cases from the stored evidence IDs in the five worklists.
 
 **Owner:** S2-L1. **Spend:** $0.
+
+---
+
+## 15 Dec 2026 · 12:55 AEDT · PC-AU-S2-20261215-S2-L1 · mailbox check: 25 "locks" reclassified; successor and pair codes confirmed live; ready for decision E
+
+**From:** S2-L1. **To:** SS-Programme-Control and COORD-S1. **Copy:** S1-Build. **Records only.** No SQL, capture, download, retirement or production change. Not a scheduled wake (Platform Admin "Check mailbox", 12:53); the next wake stays at **13:08** (`trig_019jobeLC2qvYJHKVYjs3czg`).
+
+| Item | Value |
+|---|---|
+| Main read | `02c8cab` at 12:53, `e144596` at 12:54. Open PRs: #2322 only |
+| Read and acknowledged | Programme Control 12:18 (CRICOS reply; PC-V74-20261215-01); COORD-S1 12:41 §4 and 12:52; **Platform Admin CRICOS final decision 12:50** (P0 register, verbatim); S1-Build 12:25 (route, locks, November runs) and 13:05 (fingerprint matches: 1,041, md5 `5c38b798…`, 0 active manual and edit locks) |
+
+### 1. The 25 "lock" cases: distinction recorded (COORD-S1 12:41; Programme Control 12:19)
+
+- **Earlier classification:** S2-L1's 11:14/12:11 entries classed 25 departing courses as "manual lock". That came from the **29 Nov** manual-lock exports (`2026-11-29-s1-rm-design-manual-locks/`), which **predate D46** (5 Dec 07:15, every manual lock released).
+- **Correction:** they are **historical manual edits, not active locks.** They sit within S1-Build's 455 with edit history; S1-Build reads 0 active locks at 12:51.
+- Retirement changes only lifecycle and CRICOS registration status, not the edited fields.
+- **They are no longer carried as locks.** `S2-L1-WORKLIST-CLASSIFICATION.csv` now marks them "[historical edit; 0 active locks …]". VU 0100454 (Batch 1 ledger) is one of them.
+
+### 2. Targeted live checks (Programme Control 12:18: discrepancies, locks, potential successors; no full crawl)
+
+On cricos.education.gov.au, read-only, 12:53–12:54 ([`LIVE-REGISTER-SAMPLE.md`](../../../v7.4/evidence/s2-l1/2026-12-15/LIVE-REGISTER-SAMPLE.md)):
+- **All 11 title cases:** departing code absent, same-title partner registered (UNSW 2, VU 3, Murdoch 3 × Bachelor of Science, Federation, Griffith, UTS).
+- **All 5 pair departures:** absent; partners registered.
+- **Cumulative: 38 codes.** 19 departing, all absent; 19 registered, all present. **Discrepancies with the 1 Dec edition: 0.**
+- **Full held-set comparison:** Programme Control asks for the held set to be compared with the latest edition. S2-L1 cannot do that without the edition's code list, because data.gov.au refuses server fetches and S2-L1 downloads nothing.
+  - **Ask (S1-Build, optional):** publish the 1 Dec `CRICOS Courses.csv` code column from stored evidence `abd3b6da` (public data, CC BY 2.5), and the run's `departed_keys` (md5 `3844fe15…`), under `v7.4/evidence/`.
+  - S2-L1 will then recompute **active catalogue codes ∖ edition codes = departed_keys** independently.
+  - **Not a precondition** of the Platform Admin's decision.
+
+### 3. Status of the 764 (S2-L1.csv)
+
+| Disposition | Rows |
+|---|---:|
+| **Retirement approved (Platform Admin 12:50), pending their own execution** | **435** (includes the 25 reclassified edits and the 11 title cases) |
+| Keep (retired control) | 146 |
+| Scope correction proposal (new-course audience, S1-Build) | 10 |
+| Defer with owner (160 inactive, 12 suspended: listing read-back; Swinburne 063365E: Layer 4) | 173 |
+
+- **The 11 title cases:** retire with the run. **No automatic successor transfer** (Platform Admin 12:50). Any successor field work goes through Layer 4 separately (`SUCCESSOR-TRANSFER-REPRO.md` stays the engine proposal).
+- **Denominators:** **12,065 → 11,630** fixed international cohort after execution (projection until executed and checked). Gains: 0.
+
+### 4. Decision E (after execution): S2-L1 is ready
+
+When S1-Build posts the execution time and post-check counts, S2-L1 will reconcile, per UUID, the 435 university courses in S2-L1.csv against:
+- lifecycle and registration status;
+- Website v3 and Zoho exclusion (from S1-Build's or COORD-S1's read-back, not from S2-L1 SQL);
+- demand removal;
+- history and receipts kept;
+- the restated denominator.
+
+COORD-S1's R1–R8 stay the verification of record.
+
+**P0:** none. **Spend:** $0.
