@@ -1,0 +1,26 @@
+{
+ "audience_patterns": [
+  "international=international (?:students?|applicants?)(?:,? 20[0-9]{2} entry)?",
+  "domestic=domestic|commonwealth[- ]supported(?: places?)?|australian(?: and new zealand)? (?:citizens?|students?|residents?)|new zealand (?:citizens?|students?)|permanent residents?|local students?|local residents?"
+ ],
+ "fee_role_patterns": [
+  "tuition=(?:indicative|approximate|estimated)(?: (?:annual|yearly))? (?:tuition )?fees?|(?:annual|yearly) tuition fees?",
+  "domestic=student contributions?|commonwealth[- ]supported",
+  "levy=student services and amenities fee|ssaf",
+  "neutral=fees?|amount|cost",
+  "total=total|(?:full|whole|entire) (?:course|program|degree)",
+  "unit=per (?:unit|credit point|semester|trimester|session|subject)",
+  "award=scholarships?|waivers?|discounts?|reductions?|rebates?|refunds?",
+  "deposit=deposits?|instalments?",
+  "previous=previous",
+  "first_year=first[- ]year|year (?:1|one)"
+ ],
+ "currency_patterns": [
+  "AUD=\\yAUD|\\yA[$]"
+ ],
+ "own": {
+  "audience": "International students, 2027 entry",
+  "fee": "Indicative annual fee",
+  "price": "A$60,800"
+ }
+}

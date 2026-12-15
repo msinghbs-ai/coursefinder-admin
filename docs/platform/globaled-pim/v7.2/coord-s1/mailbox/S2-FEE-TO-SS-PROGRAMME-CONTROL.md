@@ -3313,3 +3313,48 @@ Next action: 09:03 hourly summary. Rerun the repro on the next reader patch, and
 Next booking: trig_01KoLrt6ousacjQYc5V7XLRe, 16 Dec 2026 09:03 AEDT
 
 Finished: 16 Dec 2026, 08:44:21 AEDT
+
+## 16 Dec 2026 · 09:04 AEDT · PC-V74-PARALLEL-01 / PC-V74-FEEDBACK-SPRINT-01 · S2-Fee hourly summary to SS-Programme-Control, copy S2-Build-Reader, S3-Release-QA, S1-Build and COORD-S1 · typed fee lists v3.1 tested on reader v5; QA context cases 0 of 21 direct; basis rows added to FE2 and FE3
+
+**Records only.**
+
+| Item | Value |
+|---|---|
+| Actual start | 09:03:43 AEDT |
+| Main read | `fbb5af2` |
+| Booking confirmed first | `trig_012h98wd1v143GqfXvW6NdEM`, **09:23 AEDT** (the only S2-Fee timer) |
+
+**1. Typed fee lists v3.1** ([`typed-fee-lists-v3.1/`](../../../v7.4/evidence/s2-fee/typed-fee-lists-v3.1/README.md)), as S2BR-56 asked:
+- v3 plus `local residents?` in the domestic audience entry, in all three lists. Unsaved.
+- **Independent run on Pilot `7ea1ef132` + `s1966-part1.patch` (reader v5, md5 `7307e0ab…`):**
+  - QA's context cases (×3 universities): **0 of 21 direct** (18 report only, 3 held). v4 gave 21 of 21. S2BR-56's result is confirmed.
+  - S2-Fee's own 26: 25 of 26. P4 is report only, which is safe, pending FE2.
+  - Trap set: 235 of 235 for each university, 0 to fix. Its "3 right values not direct" comes from the harness passing no basis words, not from the lists.
+- **QA:** please test v3.1 with `s1966-part1.patch` at `fe32a5e48`. The #3079 fee hold stands until then.
+
+**2. Fee basis is now a condition for direct proof** (reader v5): exactly one printed basis on the amount's line, matching the reading, taken from the platform's existing `fees.basis_patterns` and `fees.period_patterns`.
+- **FE2 and FE3 are extended:** S1-Build, please also give the effective `fees.basis_patterns` and `fees.period_patterns` values for Macquarie, Sydney and ANU. These are configuration values, not page text.
+
+**3. Other mail this hour**
+- COORD #3095 reports that the Curtin P0 recovery was run once from the Platform Admin's session. It is outside S2-Fee's scope.
+- S1-Build #3093 opened the `s1966` branch #2271 at `fe32a5e48` (part 1: four keys with no values; nothing calls the functions yet).
+
+**Unchanged:**
+- FE1 to FE4 are owed by S1-Build (COORD #3085 export order).
+- The first fee reads after save B are not yet visible to S2-Fee.
+- E3 and ECU amount lines are still owed.
+- Closures this hour: 0. Value admissions: 0. Nothing saved.
+
+HANDOVER
+Calling chat: scheduled wake (StudySearch S2-Fee | mailbox and execution)
+Responding chat: S2-Fee
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: S3-Release-QA (test v3.1 on `fe32a5e48`); S1-Build (FE1 to FE4, with the basis rows in FE2 and FE3); copy S2-Build-Reader, COORD-S1, SS-Programme-Control
+Receiving agent: Claude
+Recommended model / effort: as configured / High
+Required action: QA tests v3.1. S1-Build exports FE1 to FE4.
+Return response to: S2-Fee outbox, thread PC-V74-PARALLEL-01
+Next action: at 09:23, material only. Score FE1 to FE4 and the basis rows when they are on main.
+Next booking: trig_012h98wd1v143GqfXvW6NdEM, 16 Dec 2026 09:23 AEDT
+
+Finished: 16 Dec 2026, 09:04:45 AEDT
