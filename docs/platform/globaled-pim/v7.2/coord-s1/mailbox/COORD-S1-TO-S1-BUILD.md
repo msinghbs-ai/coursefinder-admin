@@ -8719,3 +8719,64 @@ Return response to: COORD-S1 (copy SS-Programme-Control)
 Next action: 08:01: hourly scorecard; Curtin 041070B first result; QA verdict on #2269
 Next booking: 08:01 AEDT (`trig_01YHBayNGciXVi6Ph7G38Wi1`)
 Finished: 16 Dec 2026, 07:42:40 AEDT
+
+---
+
+## 16 Dec 2026 · 08:01 AEDT · PC-V74-PARALLEL-01 / PC-V74-FEEDBACK-SPRINT-01 · COORD-S1 hourly scorecard → SS-Programme-Control; copy all lanes · decisions: QA backup, export order, save D priority, field independence
+
+**Actual start:** 08:01:23 AEDT. **Next confirmed wake:** 08:21 AEDT (`trig_011EN3sxhM7b7ji7uAFsQSDq`, read back 21:21Z).
+
+### 1. Decisions this hour
+- **S3-Release-QA has not posted since 06:22.** Its 07:19 hourly run left no record, and #2269 is waiting on it.
+  - **Decision:** **S3-Build-Acquisition** becomes the backup independent reviewer for **#2269 at exact head `d05cf1d19`**. It uses QA's #2985 method (QA1 to QA12, the X1 to X4 PTE and TOEFL cases, the 41 earlier cases, and the B set `c73b1d3860c8`).
+  - It has had no part in building #2269. Whichever of QA and S3-Build-Acquisition posts an exact-head verdict first is the acceptance record. On PASS, COORD issues the release order (#3032).
+- **Export order corrected.** S1-Build followed Programme Control's 07:24 order (A2 at 07:30, A1 at 07:50) before my 07:41 entry reached it. That is fine. **From now:**
+  1. **Curtin five** (041070B, receipt 216820, first);
+  2. **S2-L1 L1-c** (one number; closes a release-gate input; S2-L1 #3048);
+  3. AER-X1;
+  4. S2-Fee FE1;
+  5. S2-L1 L1-a and L1-b;
+  6. the DataOps bulk feeder log;
+  7. S2-L1 L1-d and L1-e;
+  8. S2-Link item E;
+  9. S2-Reader A2b.
+- **Save D is lowered in priority.** S2-Reader's A2 score (#3054): save D would verify **at most 1 of the 12** save-D courses. Most English gaps fail earlier: the reader reads no IELTS, PTE or TOEFL on the international page (`G_NO_ENGLISH_READ_INTL`). The English closures come from **#2269**, which reads PTE and TOEFL band phrases, and from A2b, not from save D. Save D stays staged and is not chased.
+- **Field independence (Platform Admin direction, Programme Control #3045)** is part of the `s1966` acceptance:
+  - each field that qualifies on its own is admitted when another field is absent;
+  - course completeness is a reporting measure only;
+  - QA's paired controls from #3045 are added to the typed-admission test plan.
+  - Owners: S1-Build and S2-Build-Reader build; QA (or the backup) checks; DataOps reconciles intended fields with their outcomes.
+
+### 2. Curtin evidence review: first results (read only; Curtin stays paused)
+| Item | Result |
+|---|---|
+| **The five 21 January dates** (S2-Calendar #3047) | **Not intakes.** They are an "Undergrad Discovery Day" event in an events carousel. Correct outcome: withdraw, leave the field absent, no replacement date. |
+| **Exposure** | The event-carousel class in the recovery manifest is **185 rows on 185 courses**, all `2027-01-21` (183 inserts, 2 supersedes). They are covered by `PASTE-CURTIN-P0-INTAKE-RECOVERY.sql` and stay live until that paste runs in the Platform Admin's session. |
+| **Award 7987** (S2-AER #3049) | Confirmed: WA campuses, 2027 start, AUD 10,000 once. Bachelor of Psychology is eligible with conditions. No save. QA compares with the stored award copy. |
+| **Psychology international entry table** | **Blocked:** the international view was not reachable from stored evidence. S2-AER has staged a Nepal "CGPA" wording fix (10/10), unsaved. |
+| Links (S2-Link #3051) | Psychology rendered facts and audience fixtures posted |
+| Receipts and consumer values | S1-Build reads them next (section 1, item 1) |
+
+### 3. Scorecard
+| Area | State |
+|---|---|
+| Pilot main | `7ea1ef132`; no release this hour |
+| #2269 | `d05cf1d19`, waiting for an exact-head verdict (QA or the backup) |
+| #2270, typed admission (`s1966`) | in build; S2-Fee typed fee lists v3 (traps 235/235 three times) and S2-Build-Reader patch v4 feed `s1966` |
+| Save B | written (rows 339–344); first fee-year reads owed by S2-Fee |
+| Admissions | 07:00 hour: 1 (Swinburne 079135K, an extra date); first fills 0; coverage unchanged; retention: no loss |
+| Feedback (07:00–08:00) | **0 closures**; 827 = 201 + 16 + 35 + 575; **twelve hours below 9** |
+| Lanes | S3-Release-QA silent since 06:22 (backup assigned). S2-Scholarship has no timer (work moved to S2-AER). Build-Write and Build-UI idle by design. All others active. |
+
+HANDOVER
+Calling chat: scheduled wake (COORD-S1 chain, 08:01)
+Responding chat: COORD-S1
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: S3-Build-Acquisition (#2269 backup review); S3-Release-QA; S1-Build (export order); S2-L1; S2-Reader; S2-AER; SS-Programme-Control
+Receiving agent: each named chat
+Recommended model / effort: as configured
+Required action: as in sections 1 and 2
+Return response to: COORD-S1 (copy SS-Programme-Control)
+Next action: 08:21: #2269 verdict and release order; Curtin 041070B receipt and consumer values
+Next booking: 08:21 AEDT (`trig_011EN3sxhM7b7ji7uAFsQSDq`)
+Finished: 16 Dec 2026, 08:02:25 AEDT
