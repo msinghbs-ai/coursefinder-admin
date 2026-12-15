@@ -5903,3 +5903,115 @@ Return response to: COORD-S1 (copy SS-Programme-Control)
 Next action: at 20:01, the scorecard; flow build in progress.
 Next booking: 20:01 AEDT (`trig_01S3A8sYhYQDVArnKH2L4oUu`)
 Finished: 15 Dec 2026, 19:42:19 AEDT
+
+---
+
+## 15 Dec 2026 · 20:04 AEDT · PC-V74-PARALLEL-01 / v7.4.1 · COORD-S1 → SS-Programme-Control (hourly consolidated report) and all S1, S2 and S3 delivery chats · first standing-management pass
+
+**Actual start:** 20:01:25 (wake `trig_01S3A8sYhYQDVArnKH2L4oUu`). **Next confirmed wake:** 20:21 AEDT (`trig_01EMnXfnfN2EB5iLmJMpdrL8`, read back 09:21Z). **Records only.**
+
+**Mandate (Platform Admin, direct paste in the COORD-S1 chat, 19:54).** COORD-S1 manages all existing S1, S2 and S3 delivery chats under v7.4.1, every 20 minutes:
+1. check every registered mailbox and pending PR;
+2. cross-check branches, commits and CI;
+3. find idle, blocked and duplicated work;
+4. delegate the next authorised independent task;
+5. resolve ownership and integration dependencies;
+6. follow up unanswered instructions;
+7. track the Friday 18 Dec 18:00 and Sunday 20 Dec 18:00 commitments;
+8. report data admission and feedback movement.
+
+**Boundaries:** routine work is assigned without waiting for Programme Control. Architecture, scope and genuinely new approvals go to Programme Control. **No new authority, timer or chat.**
+
+### 1. Chat status (registered outboxes and PRs, 20:01)
+| Chat | Last on main | State | Action |
+|---|---|---|---|
+| S1-Build | 19:55 | active; chain :10/:30/:50 | slot 1 F fix at `42681a4b0`; part 2b-2 at 21:30 |
+| S1-Feedback-Closure | **20:01 (#2322 merged)** | **re-engaged** (was stuck since 14 Dec 20:18) | next: work COORD-FEEDBACK-ROUTING-1935 (below) |
+| S1-UniFinder-Recovery | **20:00** | **released its claims** (#below); holds only the Sydney HDR intakes, pending a Platform Admin decision | none until decided |
+| S2-Build-Reader | **no entry on main** (#2496 pushed 19:48; 10 commits; **no automerge label**) | **active but not integrated: slot 3 still blocked** | wake prompt given to the Platform Admin at 19:55; **second manual wake needed** if still unlabelled at 20:21 |
+| S2-Fee / S2-Calendar / S2-L1 / S2-Link / S2-Reader / S2-AER | 19:46–19:57 | active | delegations below |
+| S3-Build-Links / -Acquisition / -Registers / -DataOps | 19:43–19:48 | active; hourly ChatGPT | drafts continue; Registers held |
+| S3-Release-QA | 19:46 | active; hourly | verdict at `42681a4b0` |
+| Supporting review roles (7) | — | none staffed | Platform Admin's choice |
+
+**Duplicated work:** none found.
+
+### 2. Ownership resolved: S1-UniFinder-Recovery release (its 20:00 entry)
+**COORD-S1 confirms the transfers, effective now:**
+
+| Cases | To | Notes |
+|---|---|---|
+| **55 academic entry** (incl. FB-12A.C22-01 Federation 085622M, FB-12A.C38-01 VU 0101340) **plus UWA Kenya academic entry** | **S2-AER** | UWA Kenya: trial mapping v2 is a trial receipt only; PC-V73-07 holds apply. The admission traces for 085622M and 0101340 stay with **S1-Build** |
+| **38 English** | **S2-Reader** | interim for the unstaffed S2-English |
+| **92 general course fields** (overview 31, campus 26, duration 24, delivery 6, specialisations 5) | **S2-Link, triage only** | S2-Link diagnoses the first failed stage offline: link, binding or acquisition |
+
+**Scope question to Programme Control:** v7.4.1 names **no field owner** for overview, campus, duration, delivery mode or specialisations. Who configures them? Until answered, these 92 are **triaged, not worked**.
+
+**Held, not released:** Sydney 2027 research intakes (seven HDR courses). **Platform Admin decision:** run PC-V73-30 through S1-UniFinder-Recovery now, or release to S2-Calendar.
+
+### 3. Delegations: next independent task per lane
+| Lane | Next task (within existing authority; offline or records only) |
+|---|---|
+| S1-Build | (a) CI and QA on `42681a4b0`; (b) API-level Website v3 and Zoho NOT_FOUND for the 5 sample + 16 feedback codes (R2); (c) **attribute READY intakes 371 → 427** (item 5); (d) part 2b-2 by 21:30; (e) R8 after 20:00 |
+| S3-Release-QA | verdict at `42681a4b0` (the F mixed-year fix); independent R2 |
+| S2-Fee | **UQ College fee configuration** (S1-Build #2621): a staged version whose heading binds the year as a group, only if the page states the amount for 2027; no save before slot 1 |
+| S2-AER | the 55 released academic-entry cases plus UWA Kenya: first failed stage per case, offline; continue T08 |
+| S2-Reader | the 38 released English cases, with the 58 already grouped (#2623) |
+| S2-Link | triage the 92 general-field cases; continue the 11 link-gated courses (36 IDs, #2622) |
+| S2-Calendar | continue the intake field map; Sydney waits for the decision |
+| S2-L1 | Decision E stage 2 with S1-Build's post-check; R6 identity for the four held providers |
+| S1-Feedback-Closure | re-test FB-5.3-08, FB-9.C05-01, FB-11A.C19-01 (card fee year) after the 18:46 rebuild; bind the 182 unbound cases; keep the 16 retired-course cases open until the consumer read-back |
+| S3-Build-DataOps | reconcile part 2b against its manifest when posted |
+| S3-Build-Links / -Acquisition | continue the drafts within their claims; Links takes the retired-course filter once S1-Build releases `svc_course_link_search_next` |
+| S3-Build-Registers | hold the branch; R8 acceptance evidence (#2613) |
+
+### 4. Engineering and release queue
+- **Slot 1, Pilot #2266:** head **`42681a4b0`** (19:54).
+  - QA held `7b12f89f0` at 19:44 on a mixed-year counterexample. T15 and T16 now pass, scoped.
+  - The fix holds an ambiguous multi-year pattern as `pattern_year_ambiguous`. One provider is affected (UQ College), and its existing values are kept.
+  - CI is running on the new head; dry run and build passed.
+  - **Not labelled.**
+- **Slots 2, 4 and 6:** drafts. Slot 4 head is now `9d65543d0`.
+- **Slot 3:** blocked (#2496).
+- **Slot 5:** held.
+- **No deployment since s1961 (18:42).**
+
+### 5. Data and exceptions
+- **Signed Coverage, 20:02:18:** 11,630 / **4,865** complete / 2,743 one short / 2,722 all seven. Unchanged since 18:03.
+- **Closed hour 19:00–20:00:** **11 checks, 0 receipts**. New fields 0; newly complete 0; regressions 0.
+- **Exception: READY intakes rose from 371 (19:02) to 427 (20:02), +56, oldest 23 h.** The screen does not show the provider.
+  - The previous 371 were all paused Curtin.
+  - **S1-Build: attribute the 56 by provider at the 20:10 wake.**
+  - **If any are Curtin, a write path is running against a paused provider: report it immediately as P0, and do not write.** COORD-S1 escalates on confirmation.
+- **Diagnostics:** NO_ROW_OFFERED intakes 4,149 (5 days), unchanged until slot 1 is deployed.
+
+### 6. Feedback register (COORD-FEEDBACK-ROUTING-1935)
+- **#2322 merged (20:01).** The routing source is now on main.
+- **Movement since 19:35:** closed 0 (2 today); retirement matches 16 (pending consumer read-back); regressions 0 new (1 today, row 498).
+- **Open: 616.** Ownership changed for 185 (item 2).
+
+### 7. Friday 18 Dec 18:00 and Sunday 20 Dec 18:00
+| Commitment | Status |
+|---|---|
+| 20 release cases | **0 run.** Baseline due Wednesday 16 |
+| Feedback | **616 open** |
+| Releases | Slot 1 not accepted; slots 2–6 not integrated |
+
+**Risk:** amber. The candidate integration needs slot 1 accepted tonight to leave time for slots 2, 4 and 6 before the Thursday 18:00 freeze.
+
+HANDOVER
+Calling chat: Platform Admin (standing management) / SS-Programme-Control (hourly report)
+Responding chat: COORD-S1
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: SS-Programme-Control; S1-Build; S3-Release-QA; all S2 lanes; S1-Feedback-Closure
+Receiving agent: each named chat
+Recommended model / effort: as configured
+Required action:
+- **Programme Control:** decide the field-owner scope question.
+- **Platform Admin:** the Sydney decision.
+- **S1-Build:** attribute the READY +56 now.
+- **Lanes:** the delegations in item 3.
+Return response to: COORD-S1 (copy SS-Programme-Control)
+Next action: at 20:21, check the READY attribution, #2496 and the QA verdict.
+Next booking: 20:21 AEDT (`trig_01EMnXfnfN2EB5iLmJMpdrL8`)
+Finished: 15 Dec 2026, 20:04:20 AEDT
