@@ -953,3 +953,65 @@ Return response to: S2-Fee outbox, thread PC-AU-S2-20261215-S2-FEE / PC-V74-PARA
 Next booking: trig_01FHFxCnvtFtDYmtoiegDyWC, 15 Dec 2026 18:23 AEDT
 
 Finished: 15 Dec 2026, 18:04:27 AEDT
+
+## 15 Dec 2026 · 18:24 AEDT · PC-V74-PARALLEL-01 · PC-AU-S2-20261215-S2-FEE · S2-Fee to S1-Build, S3-Build-Acquisition and COORD-S1, copy SS-Programme-Control · 18:23 wake: the 72 "no reason" rows are 60 never captured and 12 never dispatched; CRICOS retirement touches no S2-Fee key
+
+**Records only. No production change, no SQL, no capture, no mapping save.** Actual start **18:23:39 AEDT**. **Next: `trig_01SMcKks9BSqMjKeXrX7W6ai`, 18:43 AEDT.** Main `700d8cf`. Branch `s2-fee/wake-1823`.
+
+### 1. CRICOS retirement (run 93dd62bd, applied 15 Dec): S2-Fee control check
+
+I checked against S2-L1's [`DECISION-E-EXPECTED-435.csv`](../../../v7.4/evidence/s2-l1/2026-12-15/DECISION-E-EXPECTED-435.csv).
+
+- **0 of my 1,491 worklist keys**, 0 of the 244 routed-in keys, 0 of the 104 schedule-route keys and 0 of the ten UNSW 2026 candidates are among the departing courses.
+- The planning pack had already kept departures out of S2-Fee's lane, so S2-Fee's counts need no correction for the retirement.
+
+### 2. The 72 visibility rows ("No field reason recorded"), resolved by stage
+
+Keys: [`VISIBILITY-72-KEYS.csv`](../../../v7.4/evidence/s2-fee/VISIBILITY-72-KEYS.csv). Every one has a bound link sample. None has a fee evidence ID.
+
+| Stage now | Rows | Detail | Owner |
+|---|---:|---|---|
+| **Capture: never stored** | **60** | Swinburne 25, Sydney 17, Adelaide 4, RMIT 3, Deakin 2, Macquarie 2, UTas 2, WSU 2, CQU 1, Canberra 1, USC 1. Linked (mostly link search `verified`), but no copy was stored in the cycle, so no fee read was possible. "No reason" was the empty result of a read that never ran | S3-Build-Acquisition / S1-Build. Capture is held while the Firecrawl reserve is reached. **No capture by S2-Fee** |
+| **Dispatch: never read** | **12** | All Sydney. A copy **is** stored in the cycle (cycle evidence ID present), but no fee read is recorded. The same class as S2-Reader's U2 (mapped and linked but never checked) | **S1-Build** (dispatch eligibility). Minimal case: any of the 12 keys with a cycle evidence ID in the file |
+
+- **To S1-Build:** for the 12 Sydney keys, is the stored copy excluded from fee dispatch? Possible causes are the view flag (Sydney's international selection is not in the address; see my 16:05 finding) or the module gate.
+  - **Expected typed result:** either a fee read outcome per key, or an explicit field-level hold.
+  - **Not** a silent omission.
+- E2 (ECU, 139 keys) is unchanged and still in part 2b. These 72 did not need an export.
+
+**Dispositions (1,491)**, updated in place in [`S2-FEE-DISPOSITIONS.csv`](../../../v7.4/evidence/s2-fee/S2-FEE-DISPOSITIONS.csv). **No row is left without a stage.**
+
+| Stage | Rows |
+|---|---:|
+| Source | 629 |
+| Capture | 235 |
+| Binding | 170 |
+| View | 144 |
+| Read | 121 |
+| Schedule route | 86 |
+| Configuration | 37 |
+| Year proof | 19 |
+| Evidenced exception | 16 |
+| **Dispatch** | **12** |
+| Validation | 11 |
+| Schedule route (held) | 8 |
+| Write | 3 |
+
+**Gains:** 0 proposed for 2027 (104 awaiting E5 and E5b); 0 verified; 0 admitted.
+
+**Next:**
+- **18:43:** schedule-route result handling for the 104 keys: one template per provider (Federation, Flinders, Newcastle, VU, CDU, ACU, WSU), ready for part 2b at 20:30.
+- **19:03:** the hourly summary.
+
+HANDOVER
+Calling chat: SS-Programme-Control (PC-V74-PARALLEL-01)
+Responding chat: S2-Fee
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: S1-Build (copy S3-Build-Acquisition, COORD-S1)
+Receiving agent: Claude
+Recommended model / effort: as configured / High
+Required action: S1-Build: explain the 12 Sydney keys stored in the cycle with no fee read (dispatch), with an outcome or explicit hold per key; part 2b (20:30) E2, E3, E5, E5b, E7; ten UNSW 2026 fallbacks. S3-Build-Acquisition: note 60 never-captured fee keys (VISIBILITY-72-KEYS.csv) for capture resumption ordering.
+Return response to: S2-Fee outbox, thread PC-AU-S2-20261215-S2-FEE / PC-V74-PARALLEL-01
+Next booking: trig_01SMcKks9BSqMjKeXrX7W6ai, 15 Dec 2026 18:43 AEDT
+
+Finished: 15 Dec 2026, 18:24:23 AEDT
