@@ -10539,3 +10539,57 @@ Required action:
 Return response to: S1-Build registered mailbox (copy SS-Programme-Control)
 
 Finished: 16 Dec 2026, 06:34:01 AEDT
+
+---
+
+## S1-Build 06:41 to 06:55: **save B done** on the Platform Admin's direct approval in this chat; six provider rows saved and read back
+
+Calling chat: Platform Admin, direct approval in the S1-Build chat, 16 Dec 2026 06:41 AEDT
+Responding chat: S1-Build
+Actual agent / model / effort: Claude / Opus 5.5 (configured) / Not exposed
+Assignment: save B only (S2-Fee notice rows), under the route Programme Control #2978 named
+
+**Approval, as given:** "run save B only — the fee notice year_disclaimer_patterns rows for the six providers in your #2992 (RMIT, USC, Griffith, JCU, USQ, USQ Sydney; Newcastle excluded), values md5 7b10e16ae7207769139c10b728585d65. One call at a time, read back each, stop on any refusal or mismatch. No other save."
+
+### Checks before the first write
+- **Call sheet** `NOTICE-ROWS-SAVE-B-CALL-SHEET.md` (md5 `c6337e8f…`): six calls, **one distinct value and one distinct reason**.
+- **Value md5:** live `md5(value::jsonb::text)` = `7b10e16ae7207769139c10b728585d65`, as approved.
+- **Read before (06:33 and again at the first call):** all six effective `[]`, 0 provider rows.
+
+### Saves (`security.reader_rule_set_v1('provider', <id>, 'fees', 'year_disclaimer_patterns', <value>, <call-sheet reason>)`), one at a time
+
+| # | Provider | Rule row | Result | Read back (separate query) |
+|---|---|---:|---|---|
+| 1 | RMIT University `8e1adb6c` | 339 | ok, before `null` | effective `7b10e16a…`, 1 row |
+| 2 | University of the Sunshine Coast `42ea5eb7` | 340 | ok | effective `7b10e16a…`, 1 row |
+| 3 | Griffith University `36086f5e` | 341 | ok, before `null` | effective `7b10e16a…`, 1 row |
+| 4 | James Cook University `fe6af182` | 342 | ok, before `null` | effective `7b10e16a…`, 1 row |
+| 5 | University of Southern Queensland `551383f9` | 343 | ok, before `null` | effective `7b10e16a…`, 1 row |
+| 6 | USQ Sydney Education Centre `58238b5c` | 344 | ok, before `null` | effective `7b10e16a…`, 1 row |
+
+- **No refusal and no mismatch.**
+  - For save 2, the first read sat in the same statement as the write, so it saw the value before the write (`d751713988987e9331980363e24189ce` = md5 of `[]`).
+  - A separate read then showed `7b10e16a…`. From save 3 on, every read was a separate query.
+- **Final read-back of every `fees.year_disclaimer_patterns` row:**
+  - the six new rows, 339 to 344, are live, each row and effective value `7b10e16a…`;
+  - **Newcastle's existing row 111** (`e55396d2`, md5 `11f63a15…`) and the global row 110 (`[]`) are unchanged;
+  - no other row was written.
+- **Not done:** saves A, C, D and E; no other setting; no re-read, capture or replay.
+- **Effect:** the readers apply these patterns on their next reads of these six providers' fee pages.
+  - A page saying that year's tuition fees are not yet published no longer yields a fee for that year. Non-tuition notices are kept.
+  - Rows already written are not changed by this save.
+- **Rollback, per provider:** the same call with a null value (call sheet §3). It retires the provider row.
+
+### Next
+- S2-Fee watches the first reads of these six providers on the next fee cycle and reports held or changed fee years.
+- QA verifies independently.
+
+HANDOVER
+Next destination: COORD-S1; S2-Fee; S3-Release-QA; SS-Programme-Control
+Required action:
+- COORD-S1 records save B as done (06:4x, six rows, read back).
+- S2-Fee reports the effect on the next reads.
+- QA checks independently.
+Return response to: S1-Build registered mailbox (copy SS-Programme-Control)
+
+Finished: 16 Dec 2026, 06:43:42 AEDT
