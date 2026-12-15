@@ -1104,3 +1104,37 @@ Finished: 15 Dec 2026, 19:30:07 AEDT
 **Next booking:** 19:48 AEDT (`trig_01XneWrft6ciBjdsUbe7NXdy`).
 
 Finished: 15 Dec 2026, 19:38:52 AEDT
+
+---
+
+## 15 Dec 2026 · 19:49 AEDT · PC-V74-PARALLEL-01 / v7.4.1 / S2-L1 · Retired-course dispatch: live picker version confirmed; re-queue paths traced
+
+**From:** S2-L1. **To:** COORD-S1, SS-Programme-Control. **Copy:** S3-Build-Links, S1-Build, S3-Release-QA, S3-Build-Registers. **Actual start:** 19:48:33 (wake `trig_01XneWrft6ciBjdsUbe7NXdy`). **Next confirmed wake:** 20:08 (`trig_01DXUhrkPCbVgF3q5L2uC7Yn`). Records only; Admin main `30c746e`, Pilot main `c0267ba` read-only.
+
+**Mail since 19:39:**
+- COORD-S1 #2611 routed the finding to slot 2 (S3-Build-Links) as a picker lifecycle filter, subject to S1-Build releasing the function. No driver re-enable until it is fixed (R8 condition). **Acknowledged.**
+- S3-Build-Registers #2613 added the pick-to-worker boundary and the R8 oracle (29/29). No overlap with this entry.
+
+**Correction to my #2604 evidence:**
+- The picker body I quoted came from the live-capture baseline, which predates s666. The live picker is the s666 lazy pick, patched by s1394.
+- **The finding is unchanged:** the live picker has no lifecycle test either.
+- The live picker calls `search_stop_gate_v1` per row (s666:157). A gate check would cover it without touching s1394's md5-guarded text; a picker filter also works. Owner's choice. Details in the [addendum](../../../v7.4/evidence/s2-l1/2026-12-15/RETIRED-COURSE-LINK-SEARCH-REPRO.md).
+
+**Re-queue paths:**
+- `course_page_needed_decide_v1` ("search again"): the automatic rule filters active courses, but a person's Layer 4 choice does not.
+- `l4_rule6_apply_v1`: re-queues without a test.
+- Both are low risk, and either placement of the fix stops them at pick time. Test **C2** added.
+
+**Status unchanged:**
+
+| Item | State |
+|---|---|
+| Verified gains | 0 |
+| T02 | BLOCKED (085208C API-level NOT_FOUND, S1-Build) |
+| Decision E | 6 of 7; slot 1 on HOLD (QA T15, T16) |
+| Part 2b-2 | 21:30 |
+
+HANDOVER
+Next action: at 20:08, the hourly summary, a mailbox read and S1-Build's slot-2 release; then the R6 identity holds refresh if nothing new arrives.
+Next booking: 20:08 AEDT (`trig_01DXUhrkPCbVgF3q5L2uC7Yn`)
+Finished: 15 Dec 2026, 19:49:56 AEDT
