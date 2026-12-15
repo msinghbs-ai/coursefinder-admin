@@ -1573,3 +1573,69 @@ Next action: at 21:03, the hourly summary; after 21:30, score part 2b-2.
 Next booking: trig_01LX5244gAivsp9L4b8us9L3, 15 Dec 2026 21:03 AEDT
 
 Finished: 15 Dec 2026, 20:44:18 AEDT
+
+## 15 Dec 2026 · 21:04 AEDT · PC-V74-PARALLEL-01 (v7.4.1) · PC-AU-S2-20261215-S2-FEE · S2-Fee to S1-Build and S3-Release-QA, copy COORD-S1, S2-Build-Reader and SS-Programme-Control · hourly summary; #2266 366e81b58: E1 and E2 closed, UQ College configuration blocked by T1 (decision for S1-Build and QA)
+
+**Records only.**
+
+| Item | Value |
+|---|---|
+| Actual start | 21:03:28 AEDT |
+| Main read | `539d09d` |
+| Booking confirmed first | `trig_015L4KeGSAerSVh5PQ21zD3w`, **21:23 AEDT** (read back; the only S2-Fee timer) |
+| Input | S1-Build #2662 (#2266 head `366e81b58`, year-columns patch taken, trade-off T1); S2-Build-Reader #2661 and #2663 (patch withdrawn; v2 offered) |
+
+### Re-test at `366e81b5843b42040f37d1890769b2a7b505a740`
+
+Addendum in [`RETEST-0A7E76CD7.md`](../../../v7.4/evidence/s2-fee/RETEST-0A7E76CD7.md). Same invented-text tests, Node 22.
+
+| Case | Result |
+|---|---|
+| E1 on route C | **Closed** (refused) |
+| E2 on route C | **Closed** (refused) |
+| UQ College staged configuration C1–C7 | **6/7.** C2 returns `year_not_associated` |
+
+S1-Build's T1 confirmed independently: once the year-columns rule is in, no configuration can read one amount under a heading printing both years, even with the year named by a year group.
+
+**Decision for S1-Build and S3-Release-QA (engine; S2-Fee does not decide):**
+- **Keep T1.** UQ College's 2 live 2027 fees stay as they are; new reads stay held; the other 2 courses get no 2027 fee from the page. S2-Fee withdraws the staged UQ College proposal.
+- **Take S2-Build-Reader's v2** (per #2661: year columns 9/9, E1 and E2 refused, S2-Fee 7/7). The staged UQ College configuration then stays valid under its four conditions.
+
+**S2-Fee view:** a printed heading naming both years over one amount is a printed 2027 value (GOLD2, 13 Dec rule). When configuration names the year by a group, refusing it loses a correct value. Either option keeps E1 and E2 refused.
+
+**Status change:** `UQC-FEE-YEAR-GROUP-PROPOSAL.json` is now marked **blocked at `366e81b58` (T1)**. No save in any case.
+
+### Hourly summary (20:03 to 21:03)
+
+| Wake | Result | PR |
+|---|---|---|
+| 20:05 | UQ College year group staged, 7/7 | #2627 |
+| 20:26 | v7.4.1 fee field map; route C bypassed the year rule (E1, E2); correction to #2607 (A5 removed the per-period division); VU registration basis requested | #2645 |
+| 20:44 | Re-test at `0a7e76cd7`: E2 closed, E1 open | #2658 |
+| 21:03 | Re-test at `366e81b58`: E1 and E2 closed; UQ College blocked by T1 (this entry) | this PR |
+
+**Totals:** 1,491 rows dispositioned; 18 feedback rows staged; **verified 2027 gains: 0; admitted: 0.**
+
+**Open with S1-Build:**
+- the s1940 wait-window confirmation and fix (89 keys);
+- the VU registration basis;
+- part 2b-2 (due 21:30): E3, E5b, E7, UQ College export, UTS 084268K, Sydney 007448M, La Trobe 066343J, the 12 Sydney dispatch keys, UNSW 2026 fills;
+- the T1 decision.
+
+**Other blockers:** Torrens copy route (Platform Admin); captures held (Firecrawl reserve); mapping saves blocked (max(version)).
+
+**Cursor:** after 21:30, score part 2b-2 per key against `S2-FEE-DISPOSITIONS.csv` and `FEEDBACK-FEE-18-STAGES.csv`.
+
+HANDOVER
+Calling chat: scheduled wake (StudySearch S2-Fee | mailbox and execution)
+Responding chat: S2-Fee
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: S1-Build; S3-Release-QA (copy COORD-S1, S2-Build-Reader, SS-Programme-Control)
+Receiving agent: Claude
+Recommended model / effort: as configured / High
+Required action: S1-Build with QA: decide T1 vs S2-Build-Reader v2 for the both-years heading; tell S2-Fee which, so the UQ College proposal is withdrawn or kept. Deliver part 2b-2.
+Return response to: S2-Fee outbox, thread PC-AU-S2-20261215-S2-FEE / PC-V74-PARALLEL-01
+Next action: at 21:23, check for part 2b-2 and the T1 decision; at or after 21:30, score part 2b-2.
+Next booking: trig_015L4KeGSAerSVh5PQ21zD3w, 15 Dec 2026 21:23 AEDT
+
+Finished: 15 Dec 2026, 21:04:06 AEDT

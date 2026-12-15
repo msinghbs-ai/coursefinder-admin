@@ -1,6 +1,6 @@
 {
   "id": "S2-FEE-UQC-FEE-YEAR-GROUP-01",
-  "status": "staged, conditional; not saved",
+  "status": "staged, conditional; not saved. BLOCKED at Pilot #2266 head 366e81b58 (S1-Build trade-off T1): C2 returns year_not_associated, test 6/7. Works at 42681a4b0 and 0a7e76cd7 (7/7) and with S2-Build-Reader's v2 patch (7/7, per #2661).",
   "prepared_by": "S2-Fee, PC-V74-PARALLEL-01 v7.4.1, 15 Dec 2026",
   "trigger": "S1-Build 19:54 (#2621): Pilot #2266 head 42681a4b0 holds a fee pattern naming two years with no year group as pattern_year_ambiguous. One live fee pattern is affected: UQ College, '2026 and {year} tuition fees ... Tuition fees', one amount under a heading naming both years; 4 active courses, 2 with an active 2027 fee. Existing values are kept, but new reads are held.",
   "provider": "UQ College Limited (4d6daad6-d58d-43b3-ad22-9a5571aa4048)",
@@ -38,5 +38,15 @@
     }
   },
   "expected_gain": "keeps the 2 active 2027 UQ College fees refreshable and allows the other 2 courses a 2027 fee only where the stored page shows the heading and one amount; 0 counted until canonical read-back",
-  "owner": {"configuration_save": "S1-Build / Platform Admin", "routing": "COORD-S1", "acceptance": "S3-Release-QA", "per-key verification": "S2-Fee"}
+  "owner": {
+    "configuration_save": "S1-Build / Platform Admin",
+    "routing": "COORD-S1",
+    "acceptance": "S3-Release-QA",
+    "per-key verification": "S2-Fee"
+  },
+  "retests": {
+    "42681a4b0": "7/7",
+    "0a7e76cd7": "7/7",
+    "366e81b5843b42040f37d1890769b2a7b505a740": "6/7 (C2 year_not_associated)"
+  }
 }
