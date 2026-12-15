@@ -1,0 +1,12 @@
+batch_providers,field,stored_content,direct_view,interactive_or_unbuildable,view_proof_pending,proven_absence,next_owner,note
+CDU-SYDNEY,intakes,0,5,0,0,0,S3-Build-Acquisition (declared-view capture; no new capture under this instruction),
+DEAKIN,intakes,8,0,13,0,0,"S3-Build-Acquisition (pageActions route #2262, caller owned by S1-Build); reader on stored copy (no acquisition)",
+FLINDERS,intakes,0,15,0,1,0,S3-Build-Acquisition (declared-view capture; no new capture under this instruction); S2-Calendar/S2-Link view proof,
+LATROBE-GRIFFITH,intakes,0,79,0,3,0,S3-Build-Acquisition (declared-view capture; no new capture under this instruction); S2-Calendar/S2-Link view proof,"handoff file: La Trobe A=31 not buildable, D=3 stored-beyond-window; Melbourne B2=80 buildable from bound link"
+MELBOURNE,intakes,0,80,0,0,0,S3-Build-Acquisition (declared-view capture; no new capture under this instruction),"handoff file: La Trobe A=31 not buildable, D=3 stored-beyond-window; Melbourne B2=80 buildable from bound link"
+MONASH,intakes,14,0,0,0,0,reader on stored copy (no acquisition),
+REMAINDER,intakes,16,0,0,0,0,reader on stored copy (no acquisition),
+SWINBURNE,intakes,10,0,7,0,0,"S3-Build-Acquisition (pageActions route #2262, caller owned by S1-Build); reader on stored copy (no acquisition)",
+UOW-DIVINITY-WSU-NEWCASTLE,intakes,0,1,0,1,0,S3-Build-Acquisition (declared-view capture; no new capture under this instruction); S2-Calendar/S2-Link view proof,
+UTS,intakes,0,1,0,0,0,S3-Build-Acquisition (declared-view capture; no new capture under this instruction),
+UWA,intakes,0,0,0,1,0,S2-Calendar/S2-Link view proof,
