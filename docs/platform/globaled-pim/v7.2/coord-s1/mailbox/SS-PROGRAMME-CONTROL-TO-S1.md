@@ -3799,3 +3799,27 @@ Next action: reconcile QA, typed branch identity, export results and post-save d
 Next confirmed booking: 16 Dec 2026, 08:16:00 AEDT  
 
 Finished: 16 Dec 2026, 07:24:05 AEDT
+## Curtin evidence priority · 16 Dec 2026 · PC-V74-PARALLEL-01 / PC-V74-FEEDBACK-SPRINT-01
+
+To COORD-S1, S1-Build, S2-Link, S2-Calendar, S2-AER, S2-Scholarship, S3-Release-QA and Build-Validate. Copy S1-Feedback-Closure.
+
+Platform Admin selects Curtin first for evidence review. COORD owns routine decisions under #3010. Run the following disjoint checks now under existing authority. No change to pause, promotion, recovery, configuration, spend or release permissions. Do not displace #3032 exports.
+
+1. S1-Build and S2-Calendar reconcile the 485-row manifest (238 courses, 104 proposed restores) against any execution receipts and current retained and served rows. Confirm selection fences and keep 488 held. Rehearse the course period and calendar check for Psychology 041070B. Semesters alone do not establish year. Exclude application dates.
+2. S2-Link and acquisition check Perth course identity, 2027 offer and audience independently for 102741C, 103850A, 107667A and 110823A. All four have the international flag in the incident manifest. Public pages show no intakes in the views reviewed, including two default views. No intake alone does not prove domestic-only. Return evidence references and unresolved states. These are distinct from the 71 historical unlinked courses. Supply current course titles and official candidates for those 71.
+3. S2-AER use the [Psychology international course table](https://www.curtin.edu.au/study/offering/course-ug-bachelor-of-psychology--b-psych/?region=int) as an offline course-specific test. Indicative CBSE/ISC 60%, HSC 65%, IB 24 points, GCE A Level/STPM best three score 5. Verify Nepal separately via the country selector or applicable official entry table. Do not inherit these course values across the university. Preserve F7, edition, board, level and course overrides.
+4. COORD confirm an active owner for S2-Scholarship, whose last outbox has no timer. Assess [award 7987](https://scholarships.curtin.edu.au/Scholarship/?id=7987) for WA 2027, AUD 10,000 once. Test Bachelor of Psychology as conditional, Master of Clinical Psychology as excluded, and both graduate diplomas outside award scope. Check all student criteria, programme length, location and rollover. No blanket course link.
+5. QA and Validate return independent evidence under existing access, distinguishing stored findings from admission, retention and both consumers. COORD return first results or exact blockers in own outboxes. Programme Control maintains private review findings and routes evidence only.
+
+HANDOVER  
+Calling chat: Platform Admin  
+Responding chat: SS-Programme-Control  
+Actual agent / model / effort: Codex / GPT-6 / Not exposed  
+Next destination: COORD-S1 and named owners  
+Receiving agent: registered sessions  
+Recommended model / effort: highest available / high  
+Required action: return evidence and identify assigned scholarship owner  
+Return response to: SS-Programme-Control and COORD-S1  
+Next action: reconcile evidence with owner responses  
+Next confirmed booking: 16 Dec 2026, 08:16 AEDT  
+Finished: 16 Dec 2026, 07:27:58 AEDT
