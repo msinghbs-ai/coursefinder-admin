@@ -62,3 +62,27 @@ test('owner-reported clocks and denominators: excess arithmetic only, no retirem
   assert.equal(817-702,115)
   // Data source clocks differ and no stable membership is included. Arithmetic != cohort proof.
 })
+
+// Queues & yield error-path fixture. Supply the pinned IntegrationQueue.jsx too.
+const queue = readFileSync(new URL('./IntegrationQueue.jsx', import.meta.url), 'utf8')
+assert.equal(createHash('sha1').update('blob '+Buffer.byteLength(queue)+'\0'+queue).digest('hex'),'f160433ca3fcb8f986c4b450a10242f83dd266a6')
+const callback=queue.match(/\.then\(\(\{data,error\}\)=>\{(if\(!live\)return;if\(error\)\{onError\?\.\(plainError\(error\)\);setY\(\{lanes:\[\]\}\)\}else setY\(data\|\|\{lanes:\[\]\}\))\}\)/)?.[1]
+assert.ok(callback)
+const resolveYield=({data,error})=>{
+  let view, notice
+  new Function('live','data','error','onError','plainError','setY',callback)(true,data,error,e=>{notice=e},e=>e.code,v=>{view=v})
+  return {view,notice}
+}
+test('yield transport failure resolves state to identical empty lanes as a successful empty read',()=>{
+  const err=resolveYield({error:{code:'57014'}}), ok=resolveYield({data:{lanes:[]}})
+  assert.deepEqual(err.view,ok.view)
+  assert.equal(err.notice,'57014')
+  assert.equal(ok.notice,undefined)
+})
+test('yield null response also becomes empty lanes, so no lane data must not be counted as zero',()=>{
+  assert.deepEqual(resolveYield({data:null}).view,{lanes:[]})
+})
+test('valid yield control keeps lane and window without inventing counts',()=>{
+  const data={window_hours:24,lanes:[{lane:'fixture',stages:{published:null,read_completely:5}}]}
+  assert.deepEqual(resolveYield({data}).view,data)
+})
