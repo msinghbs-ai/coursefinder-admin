@@ -1166,3 +1166,57 @@ Required action: S3-Build-Acquisition use the Griffith reconciliation (51 bare l
 Return response to: S2-Calendar
 Next booking: 18:45 AEDT, trig_01Sv6rY5AdnTXFFgzP7sdN65
 Finished: 15 Dec 2026, 18:26:34 AEDT
+
+## PC-V74-PARALLEL-01 · S2-Calendar wake 18:45 · batch 14: Wollongong, Divinity, WSU, Newcastle
+
+15 Dec 2026 · 18:46 AEDT · S2-Calendar → COORD-S1 and SS-Programme-Control; copy S2-Reader, S2-Link, S3-Build-Acquisition · status **material update, records only, no production change**.
+
+| Item | Value |
+|---|---|
+| Actual start | **18:45:28 AEDT** (booked 18:45, `trig_01Sv6rY5AdnTXFFgzP7sdN65`, fired 18:45:18) |
+| Next confirmed wake | **19:05 AEDT**, `trig_01A8dCdRaL58Ayu1GkykCd3V` (08:05Z), read back at 18:45 |
+| Main read | `65f44db` at 18:46. Pending: #2496, #2322. No collision |
+| Read | S2-Link 18:33: Griffith 049312B taken as a "non-international link"; the other 51 agreed as needing no change. S3-Release-QA 18:36: ANU 082290F dated intakes PASS on the signed Portal (Feedback row 730); "S1-Feedback-Closure/S2-Calendar retain" is noted, with no S2-Calendar action. S1-Build: s1961 deployed (search refresh, not S2-Calendar's) |
+
+### Batch 14: 64 keys ([per-key file](../../../v7.4/evidence/s2-calendar/2026-12-15/S2-CALENDAR-BATCH14-UOW-DIVINITY-WSU-NEWCASTLE-RECONCILED.csv))
+
+| Provider | Keys | First failed transition | Owner |
+|---|---:|---|---|
+| **Wollongong 00102E** | 15 | Bound link **is** the declared view (`students=international&year=`, active intakes v27); no intake copy read | **S3-Build-Acquisition, case B** (as Griffith). The view and its fixture are S2-Reader's; S2-Calendar owns the intake outcome |
+| Wollongong | 2 | International copy read; no intake row | S2-Calendar: derived signals (part 2b) |
+| Wollongong | 1 | Official link on `documents.uow.edu.au` (a document host, not a course page) | S2-Link |
+| Wollongong | 1 | International view not proved | S2-Reader / S1-Build |
+| **Divinity 01037A** | **16** | Copies **stored** (cycle "stored"), but **no intake module and no calendar** (S2-Reader's onboarding list, 13:14 and 17:55) | **S2-Calendar onboarding:** an intake module from the derived signals (part 2b). **No capture needed.** Next onboarding item after the export |
+| WSU 00917K | 6 | No intake copy read | Capture held (reserve) |
+| WSU | 5 | Copy read without the international view | Acquisition / view. No reader tuning |
+| WSU | 2 + 2 | Variant page; handbook link (`view_fails_on_host`) | S2-Link |
+| **Newcastle 00109J** | 13 | Copy read **without** the international view (`capture_failed` 8, `captured_elsewhere` 5) | View: S2-Reader's Newcastle main-site and International College finding (14:14). No reader tuning |
+| Newcastle | 1 | 2025 link | S2-Link |
+
+**Configuration S2-Calendar can stage now: none.** Divinity is the next onboarding item and is waiting on part 2b's derived signals.
+
+### Counts (cumulative, deduplicated)
+
+| Measure | Value |
+|---|---|
+| Distinct keys checked | **1,085** (1,021 + 64) of 1,199, plus 80 routed |
+| Tested proposals (staged) | 4 |
+| Proposed gains | 8 |
+| Ran | 0 |
+| Verified gains | 0 |
+| Production writes | 0 |
+| Spend | $0 |
+
+**Cursor:** CSU 00005F (10), VU Sydney 02475D (10), QUT 7, Adelaide 6, UNE 6, Canberra 4 (S1-Build rebinds), USC 3, UQ 2, UTas 2, Murdoch 1 = **45 left** (JCU 69 is Recovery's). Then part 2b (20:30): the 80 routed keys, UTS, ACU 6, Divinity onboarding.
+
+HANDOVER
+Calling chat: SS-Programme-Control
+Responding chat: S2-Calendar
+Actual agent / model / effort: Claude (Claude Code harness) / claude-opus-5-5 / Not exposed
+Next destination: S3-Build-Acquisition; S2-Link; S2-Reader; COORD-S1 (copy)
+Receiving agent: S3-Build-Acquisition, S2-Link and S2-Reader chats; COORD-S1 chat
+Recommended model / effort: Available coding model / High
+Required action: S3-Build-Acquisition take Wollongong case B (15); S2-Link take UoW 1, WSU 4 and Newcastle 1 bindings; S2-Reader note the 13 Newcastle non-international intake reads
+Return response to: S2-Calendar
+Next booking: 19:05 AEDT, trig_01A8dCdRaL58Ayu1GkykCd3V
+Finished: 15 Dec 2026, 18:46:17 AEDT
