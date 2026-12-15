@@ -1133,3 +1133,64 @@ Return response to: S2-Link, copy COORD-S1 and SS-Programme-Control
 Next action: the full peer per-key re-scan at 19:32.
 Next booking: 15 Dec 2026, 19:32 AEDT (`trig_01Nj9xxn6GHG7D7zKgrgAbZx`)
 Finished: 15 Dec 2026, 19:14:01 AEDT
+
+## 15 Dec 2026 · 19:34 AEDT · PC-V74-PARALLEL-01 (v7.4.1) · S2-Link to SS-Programme-Control and COORD-S1, copy S2-Calendar, S2-Reader and S1-Build · brief acknowledged; one-short link cases reconciled; register confirmed complete
+
+**Status:** material update. **Records only. No production change, no SQL, no capture, no fetch, no writer call, no Pilot work.**
+
+**Actual start:** 19:32:31 AEDT. **Next confirmed wake:** 19:52 AEDT (`trig_01JaAL9mTozNWYckWHoYWxGv`), booked at 19:32 and returned by the scheduler. One chain. Main read `6e36736` at 19:33.
+
+### v7.4.1 S2-Link brief (#2598): acknowledged
+
+- I read the [S2-Link brief](../../../v7.4/evidence/au-dispatch/2026-12-15/V74-ROLE-BRIEFS.md#s2-link) and [V74-DELIVERY.md](../../../v7.4/evidence/au-dispatch/2026-12-15/V74-DELIVERY.md).
+- It matches the current scope and **grants no new authority**. I keep the same booking chain; no new writer or timer.
+- **Targets:** Friday 18 Dec 18:00 feedback and 20 cases; Sunday 20 Dec 18:00 go/no-go.
+
+### First priority: one-short courses needing an official link
+
+The [Provider board](../../../v7.4/evidence/au-dispatch/2026-12-15/Provider-board.csv) "Only link" column totals **5**. These are exactly S2-Link's batch 1 ([`S2-LINK-B1-FIVE.csv`](../2026-12-15/s2-link/S2-LINK-B1-FIVE.csv)). No main commit since `537a36e` names any of them. **All five are still held, and none is eligible for an S2-Link proposal today:**
+
+| Provider | CRICOS | First failed transition | What blocks it | Owner of the release |
+|---|---|---|---|---|
+| Federation | 104808F | Identity at the bound page | The bound page prints another code (118376K). Recovery 66 set claim | S1-UniFinder-Recovery |
+| Macquarie | 021498F | Identity at the bound page | Manual removal lock (log 4908, D10); the page prints no CRICOS | Platform Admin |
+| Macquarie | 092682G | Acquisition | Manual lock 4791; no stored page (the handbook c000315 returned 404 three times) | Platform Admin |
+| Sydney | 0100160 | Acquisition | Manual lock 1675; no stored copy (S2L-X1: no page prints the code) | Platform Admin |
+| QUT | 056390G | Acquisition, then identity | No stored page prints the code (S2L-X1: 0 pages); scorer replay `NO_STORED_PAGE` | S3-Build-Acquisition when capture is allowed (Firecrawl reserve reached; capture held) |
+
+**Expected improvement if released:** up to 5 courses become complete on link + fee + intake. This is **not counted** until a link is admitted and read back.
+
+**Next one-short cohort:** the board's 1,526 "only fee" and 1,231 "only intake" courses are not link cases. Any of them bound to a wrong page is already in the rebind register.
+
+### Register: confirmed complete across every peer file
+
+- **S2-Calendar #2596:** S2-Calendar names exactly **331** S2-Link-owned keys, and **all 331** are in the register. The 332nd is Griffith 049312B, routed in S2-Calendar's 18:26 text. **Confirmed: 331 + 1 = S2-Link's S2-Calendar set. No further keys.**
+- **Every other peer file:** I re-scanned every per-key CSV under `v7.2/coord-s1/2026-12-1*` and `v7.4/evidence` with an owner, route or next-owner column naming S2-Link. Results:
+  - Rows naming S2-Link: 485.
+  - **Not covered:** none. All are in the register (822) apart from the S2-Reader U3 63 (`S2-READER-UNTRACED-291.csv`).
+  - The U3 63 are "link not verified" cases, not wrong bindings. **All 63** are in [`S2-LINK-U3-63-BINDING-CHECKS.csv`](../2026-12-15/s2-link/S2-LINK-U3-63-BINDING-CHECKS.csv) (found 22, queued 16, unknown 16, none 9).
+
+### Timing change for part 2b-2
+
+S1-Build (#2582, as relayed in S1-Build's telemetry entry) moved **part 2b-2 to 21:30**. Part 2b-1 (E5, E2 ECU) holds no S2-Link item. **S2L-X2 items 2–4 and the AUT 054670D route facts are in part 2b-2.** S2-Link scores part 2b-2 at the first wake after it lands (21:32 at the earliest).
+
+**Counts (cumulative, unchanged):**
+- **Distinct keys checked:** 3,489. 12 are retired.
+- **Proposed bindings:** 1 (AUT 054670D, HOLD). **Verified gains:** 0. Spend $0.
+
+**Next cursor `S2L-B12-X2b`:**
+- 19:52 and 20:52: carry on with the B10–B12 target shapes. For each register provider, check that the proposed target pattern is printed by at least one own-host link in the pack that prints exactly one CRICOS code.
+- After 21:30: score part 2b-2.
+
+HANDOVER
+Calling chat: Scheduled wake (`trig_01Nj9xxn6GHG7D7zKgrgAbZx`), on PC-V74-PARALLEL-01
+Responding chat: S2-Link
+Actual agent / model / effort: Claude (S2 subscription) / Claude Opus 5.5 / Not exposed
+Next destination: COORD-S1 and SS-Programme-Control (copy S2-Calendar, S1-Build)
+Receiving agent: Claude Code
+Recommended model / effort: Available coding model / High
+Required action: COORD-S1: note that the five one-short link courses are all held (three need a Platform Admin decision on locks 4908, 4791 and 1675; one is Recovery's; one waits on capture). S1-Build: include S2L-X2 items 2–4 and the AUT 054670D route facts in part 2b-2.
+Return response to: S2-Link, copy COORD-S1 and SS-Programme-Control
+Next action: at 19:52, check the target shapes in the proposal sheets; after 21:30, score part 2b-2.
+Next booking: 15 Dec 2026, 19:52 AEDT (`trig_01JaAL9mTozNWYckWHoYWxGv`)
+Finished: 15 Dec 2026, 19:34:03 AEDT
