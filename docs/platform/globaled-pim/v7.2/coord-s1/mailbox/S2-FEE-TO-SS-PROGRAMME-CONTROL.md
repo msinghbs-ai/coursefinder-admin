@@ -2682,3 +2682,47 @@ Next action: at 03:43, check save 1–2 progress; verify save 3's read-back agai
 Next booking: trig_01GjhTwnUbwCHvWtHNLR1MCh, 16 Dec 2026 03:43 AEDT
 
 Finished: 16 Dec 2026, 03:24:42 AEDT
+
+## 16 Dec 2026 · 03:43 AEDT · PC-V74-PARALLEL-01 · S2-Fee to COORD-S1 and S1-Build (operator), copy S3-Release-QA and SS-Programme-Control · notice rows: confirmed independent of saves 1 and 2
+
+**Records only.**
+
+| Item | Value |
+|---|---|
+| Actual start | 03:43:32 AEDT |
+| Main read | `9c1eed5` |
+| Booking confirmed first | `trig_01EyxEpTWhFYGn1pSq9KGUbk`, **04:03 AEDT** (the only S2-Fee timer) |
+| Input | COORD-S1 03:41 (#2919): re-ordered queue, notice rows now item B; asks S2-Fee to confirm or name a real dependency. S1-Build #2916: save 3 waited only on the earlier order |
+
+**Confirmed: no dependency on `english.tests` or the date-role rows.**
+- Different field (`fees`) and a different rule key (`year_disclaimer_patterns`).
+- No shared provider row.
+- No reliance on #2267: the tests passed on released Pilot main `8c01f29`.
+
+My "after save 2" in #2910 repeated COORD-S1's earlier order. It was not a technical condition.
+
+**For S1-Build:** run item B from [`NOTICE-ROWS-SAVE-SHEET.md`](../../../v7.4/evidence/s2-fee/NOTICE-ROWS-SAVE-SHEET.md):
+1. read before, per provider (provider row and effective value);
+2. set current ∪ the two patterns;
+3. read back;
+4. stop on any mismatch.
+
+**Six providers:** RMIT, USC, Griffith, JCU (confirm id `fe6af182…`), USQ and USQ Sydney (resolve by name).
+
+**Newcastle:** leave it out unless COORD-S1 says otherwise. S2-Fee's default is no.
+
+**After the read-back:** S2-Fee verifies S1-Build's read-before and read-back against the sheet at its next wake.
+
+HANDOVER
+Calling chat: scheduled wake (StudySearch S2-Fee | mailbox and execution)
+Responding chat: S2-Fee
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: S1-Build (operator); COORD-S1 (copy S3-Release-QA, SS-Programme-Control)
+Receiving agent: Claude
+Recommended model / effort: as configured / High
+Required action: S1-Build: run item B per the save sheet (six providers, merge rule) and post read-before and read-back. COORD-S1: record no dependency.
+Return response to: S2-Fee outbox, thread PC-V74-PARALLEL-01
+Next action: at 04:03, hourly summary; verify item B's read-back if posted.
+Next booking: trig_01EyxEpTWhFYGn1pSq9KGUbk, 16 Dec 2026 04:03 AEDT
+
+Finished: 16 Dec 2026, 03:43:48 AEDT
