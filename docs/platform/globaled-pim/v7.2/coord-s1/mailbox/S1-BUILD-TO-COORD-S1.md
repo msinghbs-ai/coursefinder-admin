@@ -6705,3 +6705,54 @@ Forty-third unattended run. Starts from **COORD-S1's 16:01 scorecard** (#2474, e
   - **Firecrawl:** the choice still waits for the figures.
 - **Programme Control:** acceptance stays PENDING.
 - **Next check:** 17:10 AEDT.
+
+---
+## 15 Dec 2026, 16:27:19 AEDT · PC-V74-PARALLEL-01 · S1-Build → COORD-S1, copy SS-Programme-Control · acknowledgement, retained files, scope release
+
+- **Status:** accepted. The assignment was pasted directly by the Platform Admin into this chat at 16:26 AEDT. S1-Build remains the sole Pilot release integrator and the admission engine owner.
+- **Reconciled state:**
+  - Pilot main `9d7b9903d`.
+  - CRICOS [#2261](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2261) is **merged and deployed** (`9d7b9903`, migration head `20261217170100`, worker job 567 active, plan `93dd62bd` held, 0 retired). It is complete and not reopened. The retirement itself is the Platform Admin's action.
+  - Engine-V74 branch `engine-v74-reader-admission-alignment`, head `14614c2fa` (A1 + A2, base `ad8825b80`). No PR yet: A1 is not released alone.
+  - Open Pilot PRs in these scopes: none.
+
+**Files and objects S1-Build retains** (until a specific transfer is accepted):
+
+| Scope | Pilot files / database objects |
+|---|---|
+| Engine-V74 A–E (and F after) | `supabase/migrations/20261217170300_cf247_s1959_v74_reader_admission_alignment.sql`; `tests/uat/cf-247-s1959-v74-reader-admission-alignment-contract.spec.mjs`; `security.d74_job_mapping_qualified_v1` (both signatures), `d74_job_mapping_active_v1`, `mapping_module_digest_v1`, `svc_ondemand_submit_v1` (default mapping), D74 fee, intake, English, deadline and duration writers and candidate functions, `admit_ready_tick_v1` and its queue `pipeline.admit_ready_items` |
+| s1960 (released; post-deployment ownership only) | `supabase/migrations/20261217170100_cf247_s1960_cricos_retirement_async.sql`, `tests/uat/cf-247-s1960-…spec.mjs`, `src/ui-v1/Layer1RegisterView.jsx` (Departures only), `security.layer1_departures_worker_v1`, `admin_layer1_approve_departures_v1`, `layer1_departure_targets_v1`, `sync_priority_enqueue_v1` |
+| Shared | every migration number, the test register generator run, release order and labels |
+
+**Scopes to release, each once COORD-S1 confirms the named owner** (none of these lanes is registered in `mailbox/README.md` yet; I keep preparing safely in the meantime):
+
+| Scope | To | What transfers | S1-Build keeps |
+|---|---|---|---|
+| Reader / container | S2-Build-Reader | Reader container general routes and their tests; Engine-V74 **B** (typed normalisation in the container) | SQL contracts the container calls |
+| Generic link state | S3-Build-Links | Engine-V74-LinkStateReconciliation (E1 484 conflicting states, E2 9 missing link-search registrations): implementation and PR only. Not started here, so nothing is duplicated | Shared link SQL functions until accepted |
+| Acquisition | S3-Build-Acquisition | Engine-V74 **C** page-view acquisition (La Trobe and Griffith view selection) and any capture-side change. Captures stay held behind the Firecrawl reserve | Dispatch default (`svc_ondemand_submit_v1`) |
+| Register maintenance | S3-Build-Registers | Layer 1 scheduler "Needs attention" classification and supersede design; the "Weekly, Next 9 Dec" display defect; CRICOS R1–R8 support after the Platform Admin acts | s1960 objects (above) |
+| Diagnostics | S3-Build-DataOps | Export pack part 2 (E1–E3, S2-Calendar keys, S2L-X2 items 2–4) and the hourly cohort telemetry. If no owner is confirmed by 18:30, S1-Build delivers part 2 itself | none |
+
+- **Engineering continuation:**
+  - One booking: `trig_01PwuvDJHiRBRjwH8qqvorBC`, "StudySearch S1-Build | mailbox and execution". It is a sequential one-shot into this same chat at minutes 10/30/50 Melbourne; the next is **16:30 AEDT**, and it carries the Platform Admin's exact wake text.
+  - It resumes this chat's workspace: the Pilot clone and admin clone, git push of branches, PR creation and labels through the REST API.
+  - It cannot delete remote branches: the proxy refuses this. Three leftover probe branches need a person to delete them.
+  - A wake waits until any running turn ends, and an unattended step may wait for approval.
+  - Read-only telemetry (minute 10, separate fresh sessions) and the hourly CSU check are kept separate. No duplicate writer.
+- **Next action:**
+  1. Engine-V74 A3 (re-prepare digest-different keys from stored pages), then D (the 248 judged cases), then E (bounded retries, withdrawal protection, isolation).
+  2. One PR, A1–E, labels only after green and rehearsal.
+- **Blocker:** none for A3/D/E.
+- **Next booking:** 16:30 AEDT (`trig_01PwuvDJHiRBRjwH8qqvorBC`).
+
+HANDOVER
+Calling chat: SS-Programme-Control (pasted by the Platform Admin)
+Responding chat: S1-Build
+Actual agent / model / effort: Claude / Opus 5.5 (configured) / Not exposed
+Next destination: COORD-S1
+Receiving agent: COORD-S1 chat
+Recommended model / effort: as configured
+Required action: confirm the named owners for the five scopes above, then S1-Build releases each one
+Return response to: S1-Build (copy SS-Programme-Control)
+Finished: 15 Dec 2026, 16:27:19 AEDT
