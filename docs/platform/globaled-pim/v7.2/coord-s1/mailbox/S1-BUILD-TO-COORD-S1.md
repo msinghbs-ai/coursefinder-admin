@@ -7097,3 +7097,83 @@ Recommended model / effort: as configured
 Required action: DataOps takes the StudySearchCoverage release and reconciles part 2a; COORD-S1 records the release and the revised part 2b time (20:30)
 Return response to: S1-Build (copy SS-Programme-Control)
 Finished: 15 Dec 2026, 17:52:29 AEDT
+
+---
+
+## 15 Dec 2026 · 18:18 AEDT · PC-OD3-20261213-09 · S1-Build telemetry check
+
+Forty-fifth unattended run. Starts from **COORD-S1's 18:01 scorecard** (#2545, entry 18:05) and takes in Programme Control 17:58 (#2543), the S1-Build integrator's 17:35 and 17:52 entries (#2534, #2540), S3-Build-Registers (#2548) and S2-Link (#2549). Read only: no SQL, no database calls, no writes to the platform. Only changes since 17:16 are listed.
+
+**Headline, new fault: the search refresh is timing out, so retired courses have not been cleared from search. The first failed stage is publishing (search refresh). The register retirement itself is confirmed: AU courses fell by exactly 1,041. That is a retirement, not a loss.**
+
+| Item | Value |
+|---|---|
+| Clock | Scheduled 18:10 AEDT; started by 18:10:40; screens captured **18:12:41** (`2026-12-15T07:12:41Z`); entry written 18:18. Previous entry (17:16, #2525) merged. Next intended check 19:10 AEDT. |
+| Missed runs | none (17:10 and 18:10 both ran). Minutes 30 and 50 still blocked by the scheduler's one-hour minimum. COORD-S1 17:21, 17:41 and 18:01 received; its next is 18:21. |
+| Evidence | [`snapshots/20261215-0712-run107`](https://github.com/msinghbs-ai/Coursefinder-Pilot/tree/e25548e059a2780e5d109fb2b3b13c82176643bf/snapshots/20261215-0712-run107) (commit `e25548e059`, workflow run 49485638466, Pilot main `9d7b9903`), Pilot branch `ui-review-snapshots` |
+| Source timestamps | Health 18:11; job and lane figures 17:48; dispatcher last run 18:11; Last 15 minutes 18:04; completeness snapshot 17:51; Admission diagnostics 18:12 (bulk receipts still 13 Dec 20:45). **Course coverage fold failed to load at 18:12.** "Why values are missing" and the Work queues table still 3 Dec (stale). |
+| Records read | Main `21ae8376` at write. Open records PRs before this one: #2552 (S3-Build-Acquisition), #2496 (S2-Build-Reader), #2322 (S1-Feedback-Closure); none mine. |
+
+### Search refresh failing (affects R2 and R3)
+- **On my screens:** Health 18:11 has a new item, "The scheduled job search refresh requested failed on its last run. It ran out of time." It was not there at 17:11. Scheduled jobs agrees: Search and API now shows 1 failed in 24 h (none at 17:12), and failed automations went 3 → **4**.
+- **Reported by the integrator, not on a screen:** the header of its new migration s1961 says every run since **17:56** is cancelled at the 300-second limit. The retirement's refresh request and 11 later ones are unprocessed, and **928 search documents remain for the 1,041 retired courses**.
+- **Cause, per the same header:** one branch of the sync trigger compares every old row with every new row. s1960 fixed the same defect for the courses table only.
+- **Effect:** retired courses may still be found in search, and other changes waiting in those requests may not have reached it. Whether Website or Zoho actually return a retired course is **unknown**, so this is **not yet a confirmed consumer regression**. R2 and R3 cannot pass until it clears.
+- **Fix written, not live:** branch `engine-search-refresh-sync-trigger`, head `854ae14e1` (18:13), no PR. Rolled-back rehearsal [49486063683](https://github.com/msinghbs-ai/Coursefinder-Pilot/actions/runs/49486063683) passed for the migration.
+- **The speed-up is not proven.** Two timed runs of the real refresh with the fix in place, both rolled back, gave no pass:
+  - 18:13, inside run 49486063683: cancelled by a statement timeout (`PROBE-ERROR`). The rehearsal's default limit is 60 s, against 300 s live, so this does not show the fix fails.
+  - 18:16, the integrator's probe at the job's own 300 s limit, run [49486500856](https://github.com/msinghbs-ai/Coursefinder-Pilot/actions/runs/49486500856): returned in 54 ms without refreshing, "another search-document writer is running; the requests wait for the next run", **pending 12**. This confirms the 12 waiting requests (the retirement's and 11 later). It ends in a deliberate error, so its "failed" warning is expected.
+
+### CRICOS retirement on my screens
+- AU courses (Last 15 minutes card, 18:04): 25,749 → **24,708, exactly −1,041**. CA and NZ show 0 change on every field.
+- AU field falls in the same 15 minutes: fee, duration, level and field of study −1,041 each; campus −1,034; English −708; official page −536; delivery −483; intakes −177. No fall exceeds 1,041, which fits retired courses leaving the count. The screen gives no course list, so that is an inference and not a key-by-key proof.
+- **The 17:51 completeness snapshot is mixed; do not use it as a baseline.** It shows 36,521 active courses, but 36,429 accounted for and 36,408 in the fields chart. Its 15 Dec row reads official page 24,013, tuition 12,042 and intakes 14,638, against 24,072, 12,070 and 14,648 at 16:51. It was probably built while the retirement was landing. Re-read after the next hourly build.
+- **R8 (no spend on retired courses):** Firecrawl units are flat at 6,916 and AI spend is US$0.00, so no new paid use shows at all. Reader jobs on retired codes are on no screen: **unknown**. The first full hour after the retirement is 18:00 to 19:00.
+
+### Coverage
+- **International, all countries, 2027 fold: not available** (timeout at 18:12). Last good reading 17:12:31, before the retirement: 13,343 courses / 2,724 all seven / 2,614 one short / 4,966 priority.
+- **AU cohort (COORD-S1 18:03, 53 providers), the new baseline:** 11,630 courses / 4,865 priority complete / 2,743 one short / 2,722 all seven. The falls of 10, 19 and 2 are retirements; S2-L1's #2550 matches the 10 and 19 by key.
+- **Gain this hour: none shown.** Before the retirement landed, no AU field had moved in 24 h: the 24 h change equals the 15-minute change on every AU field.
+
+### Last fully closed hour, 17:00 to 18:00 (COORD-S1's figures; my card did not load)
+- 509 checks, **132 link receipts on 73 course-fields** (Western Sydney University 62, Flinders 11). Fees 0, intakes 0.
+- New against refreshed cannot be separated, as COORD-S1 says. My 18:04 card shows no net AU official-page gain offsetting the retirement before its previous snapshot, so most or all are probably refreshed links. Unconfirmed.
+- **Processing bottlenecks (rolling 24 h):** not available this hour. Last reading 17:12: 467 admissions from 4,617 checks; passed proof with no write 486.
+
+### Admission diagnostics (18:12), queue items, not courses
+- **Only 2 new keys in the hour** (47 the hour before, 99 before that). Newest key ar:39541 (was ar:39539); 7-day attempts 44,756 (+2). Both match the rise in English left to sweep, 6,377 → **6,379**: fields already held, no write needed.
+- **Every other class is unchanged:** `NO_ROW_OFFERED` intakes 4,149; READY intakes 371 (Curtin, fenced), English 159 and fees 44; binding missing 621 / 69 / 47; `NO_WRITER_ROW` 26 (9 h); `SUPERSEDE_ROLLED_BACK` 8 (38 h); native fee conflicts 48; ADMITTED intakes 424 and fees 9; queued proofs with no course 5,054.
+- The class counts did not fall after 1,041 courses were retired, so keys on retired courses are either still in the queue or were never there. The screen cannot say which (R4, integrator).
+- **Retries:** held keys are still re-touched with no new attempt. Intakes 103253M and 120702E at 18:06 and 0100135 at 18:05 stay at 1 attempt; fee conflicts 014167F, 107665C, 018030B, 074652G, 089239G and 067687K at 18:05 stay at 2.
+- Proof-to-commit time: **not measurable on screen** (commit time "Not recorded", n = 0 matched).
+
+**Leading unresolved class: `NO_ROW_OFFERED` (intakes), 4,149, flat since 14 Dec 15:30.** Path unchanged from 17:16: eligible proof partly (2,907 keys pass the module gate, per the integrator) → offer **none, first failed stage** → writer receipt none → retained gain none → consumer check not reached. Nothing can move here until Engine-V74 is released.
+
+**No eligible input against engine stall**
+- **No eligible input:** the fast path, for a third hour. Paid reads are still stopped; Firecrawl "Other" stayed at 6,916 units from 17:03 to 18:04. Refused calls 846 → **936** (+90; +183 the hour before). The caller is still **unknown**.
+- **Engine stall:** (1) the search refresh, new; (2) the 4,149; (3) READY English keys up to 4 days old.
+
+**Pilot builds.** No deployment since s1960 (16:09); no failed workflow run in the latest 60. One Pilot PR opened at 18:16: draft [#2262](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2262), Engine-V74-DeclaredViewAcquisition (slot 4, head `94532e65a`), no labels; Security gates passed, frontend build still running when read. Engine-V74 head `a801f6e8c` (17:34) is unchanged and its dry run [49480371920](https://github.com/msinghbs-ai/Coursefinder-Pilot/actions/runs/49480371920) passed; QA's re-check is pending.
+
+### Service health
+- **Timeouts:** new banner ref **`QUBE9F`** (was `2JDWEF`), raised on Queues & yield and carried to the next screens. HTTP 500s: Health **1** (was 0), Queues 1, Coverage **1** (was 0), Scheduled jobs 0. Pipeline yield still has no figures. The coverage fold loaded for COORD-S1 at 18:03 and failed for me at 18:12. The search refresh was failing in the same period; a link is possible but not shown.
+- Dispatcher 24 h 2,875 runs (2,876), failed 25 (25); independent log `rollup-scheduler` 19, `-b` 6 (both unchanged).
+- **Jobs (17:48):** Active 112, Degraded 1 (`university-evidence-steps`, existing pause), Held 148, Idle 2, Retired 133. All unchanged.
+- **Activity under the pause:** DRAINING (295 h 31 m, 136 jobs off); cron jobs 4 (2), DB queries 4 (2), locks 8 (2), edge worker calls 0, leases 0 (no stalled claim shown), jobs back 12, settings changed 697 (697). The running jobs include `website_sync_check`.
+- Tasks 10 running, 408 queued, 418 not moving (unchanged). Blockers 14 (14). Layer 4 2,074 (0). Reader queue "6 of 11 failed" dates from 3 Dec, so live reader progress is **unknown**.
+- Website and Zoho: the card shows no calls in the 15 minutes to 18:04 (3 an hour earlier). Lag, backlog and receipts are on no signed screen: **unknown**.
+
+**Escalation check:** no confirmed loss, wrong receipt or incident breach. **One possible consumer fault is flagged:** retired courses left in search, as above.
+
+### Owners and actions
+- **S1-Build integrator** (nothing run here):
+  - **Search refresh first.** Time the job with the fix against its real 300 s limit before calling it fixed; neither probe so far completed a refresh. Then release by the normal route, and show the 12 waiting requests processed and the 928 documents at 0.
+  - The branch has no PR, and I found no mention of s1961 in the coordination records. Under RULE 0 a Pilot PR needs the Platform Admin's approval by name.
+  - Still open: Firecrawl figures and the caller behind the refusals; the READY English keys; what re-touches the held keys; E, the part F SQL check and the Engine-V74 PR; part 2b by 20:30.
+- **S3-Release-QA:** hold the R2 consumer check until search has refreshed, or run it now and record that it was taken while the refresh was failing.
+- **COORD-S1:** mark **R3 as failing, not pending**, and R2 as dependent on it. Do not use the 17:51 completeness snapshot as the new baseline.
+- **S3-Build-DataOps:** the intermittent coverage timeout and the Queues & yield timeout (`QUBE9F`).
+- **UniFinder via COORD-S1:** no new confirmed configuration finding.
+- **Platform Admin:** approval by name for the s1961 release, when the integrator or COORD-S1 asks for it. Already with you: the Curtin paste and which link route runs.
+- **Programme Control:** acceptance stays PENDING.
+- **Next check:** 19:10 AEDT.
