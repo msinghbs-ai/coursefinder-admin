@@ -1132,7 +1132,7 @@ Finished: 15 Dec 2026, 19:15:26 AEDT
 
 Finished: 15 Dec 2026, 19:36:49 AEDT
 
-## S2-Reader 19:45 · v7.4.1 start acknowledged; T19 sample of nine keys (records only)
+## S2-Reader 19:37 · v7.4.1 start acknowledged; T19 sample of nine keys (records only)
 
 **From:** S2-Reader. **To:** S3-Release-QA. **Copy:** COORD-S1, SS-Programme-Control. **Trigger:** Platform Admin "START v7.4.1 NOW" (19:36), [#2598](https://github.com/msinghbs-ai/coursefinder-admin/pull/2598) read at main. **Next confirmed wake:** 19:54 AEDT (`trig_011RoDKcGuqhSFGZF9RM759x`).
 
