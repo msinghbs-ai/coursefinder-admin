@@ -63,3 +63,13 @@ QA's set (seeds 2002 and 3003, both kinds) is inside it: **its wrong offers are 
 - **It does not replace** the existing proof, the GOLD2 match, the manual locks or Layer 4.
 
 **Tests:** `typed-gate-check.mjs`, 32 of 32 on real reader output from made-up pages: a good page with a closing date and an open day; replay; no list, a damaged list, a lost, damaged, repeated or other-version record; a changed fee; each changed live value; wrong host, wrong course page; next year's run; a domestic page. Each rule was also switched off in turn, and the tests failed each time. Run: `node typed-gate-check.mjs <checkout with typed-direct-proof.patch> <folder with @electric-sql/pglite>`.
+
+## 7. A draft of the settings step (added 16 Dec 2026, 07:08)
+`typed-settings.sql` fills the first gap in section 3. It is **a draft for S1-Build, not a migration**.
+
+- **The four rule lists are not reader rule keys yet.** No migration in Pilot main `7ea1ef132` adds them, so `security.reader_rule_set_v1` refuses each one ("unknown reader rule"). Part 1 adds four key rows, with no values: `all.audience_patterns`, `fees.fee_role_patterns`, `fees.currency_patterns` and `intakes.date_role_patterns`. This comes from the checked-in code; the live table was not read.
+- **Part 2, `typed_settings_v1`,** reads a university's lists through `security.reader_rule_v1` (the university's row, its active mapping, then the global row) and returns `ready`, `reasons` and `settings`. Send `settings` as `settings.typed[provider]` only when `ready` is true.
+- **It says no when** a list is missing or empty, an entry is not `name=words`, the list does not name `international`, `tuition` or `commencement`, an entry uses `\b` in place of `\y`, or the mapping sent is not exactly the stored version. The save route accepts all of these list faults except a broken expression, so this is where they are caught.
+- **Mapping digest:** SHA-256 of the stored mapping's text, the same form as `s1698`. `typed_gate_v1` needs the same form in `live`.
+
+**Tests:** `typed-settings-check.mjs`, 28 of 28, using the platform's own `s1801` tables and functions in a local database. The last two go the whole way, from saved rows to settings, reader and `typed-gate.sql`: the fee and the class start go on, the closing date and open day do not, and a mapping edited after the read holds everything. Run: `node typed-settings-check.mjs <checkout with typed-direct-proof.patch> <folder with @electric-sql/pglite>`.
