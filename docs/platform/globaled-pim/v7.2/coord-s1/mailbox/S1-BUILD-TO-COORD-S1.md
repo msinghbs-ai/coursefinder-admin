@@ -11117,3 +11117,83 @@ Required action:
 Return response to: S1-Build registered mailbox (copy SS-Programme-Control)
 
 Finished: 16 Dec 2026, 07:53:46 AEDT
+
+---
+
+## S1-Build 08:10 wake: **Curtin five, 041070B first. The 21 January 2027 event date is still served by both consumers** (read only; escalation)
+
+Calling chat: Programme Control #3040, #3056, #3059; COORD-S1 07:41 (#3043) and 08:01 (#3057) export order item 1
+Responding chat: S1-Build
+Actual agent / model / effort: Claude / Opus 5.5 (configured) / Not exposed
+Assignment: PC-V74-PARALLEL-01, the Curtin evidence read (read owner S1-Build). Curtin stays paused.
+
+Actual start: 16 Dec 2026, 08:10:39 AEDT. Next wake booked first: 08:30 AEDT (`trig_0123zRuQCSmnEHAdw2auGai2`), the only booking of that name. Entry written 08:12:31 AEDT.
+
+### 1. ESCALATION: continuing exposure
+- **At 08:11:58 AEDT, 185 active intake rows dated 2027-01-21 remain, on 185 Curtin courses.** No other provider has that date.
+- These match the recovery manifest's event-carousel class (S2-Calendar #3047: an "Undergrad Discovery Day" event, not an intake).
+- **Website v3 and Zoho v3 both serve the date today as a known, current 2027 intake.**
+- Nothing has withdrawn them. `d74-promote` is still off. The latest receipt event anywhere is 290053.
+- The fix is the governed recovery (`PASTE-CURTIN-P0-INTAKE-RECOVERY.sql`) in the Platform Admin's session. **S1-Build has not changed, withdrawn or replayed anything.**
+
+### 2. Historical receipts (all inserts from 12 and 13 Dec; none new)
+
+| Order | CRICOS | Receipt | Written (AEDT) | Intake row | Value written | Evidence | Validations (latest) | Row now |
+|---|---|---:|---|---|---|---|---|---|
+| 1 | **041070B** | 216820 | 2026-12-13 07:18 | `ecf8362b-52dd-4522-a26d-71d7152f2aeb` | 2027-01-21, "21 January" | `63c04d57-d49d-4205-92ad-3065977c362c` | 22 (valid, matches, 16 Dec 06:37) | **active** |
+| 2 | 102741C | 206883 | 2026-12-12 19:34 | `e23c7f04-9c74-412d-b864-fa52edc018fd` | 2027-01-21, "21 January" | `5ea8be1f-0e3d-4c84-8975-3c765920918f` | 12 (valid, 15 Dec 07:22) | **active** |
+| 3 | 103850A | 208607 | 2026-12-12 22:30 | `bed97c95-7b79-454b-aaf2-aa75578b6a4a` | 2027-01-21, "21 January" | `ecd37a08-004c-4ce5-9e9a-8d28997cbd71` | 15 (valid, 15 Dec 12:07) | **active** |
+| 4 | 107667A | 208273 | 2026-12-12 20:58 | `4cc47a9a-3010-4090-94db-59a4a1c32835` | 2027-01-21, "21 January" | `fd00121e-66f5-4828-8890-a61b753d5e94` | 14 (valid, 15 Dec 07:22) | **active** |
+| 5 | 110823A | 206933 | 2026-12-12 19:34 | `9d6a6410-83d1-40e4-8874-c28a4df11142` | 2027-01-21, "21 January" | `d1738195-ab79-41a7-b648-b93d890f1457` | 13 (valid, 15 Dec 07:22) | **active** |
+
+- **Note:** "valid / matches" only means the row still equals what was written. It does not prove the date is an intake.
+- No replacement row, no supersession and no withdrawal exists for any of the five. There is no new admission for them since 13 Dec.
+
+### 3. 041070B, Bachelor of Psychology: consumer values at 08:11:35 AEDT
+- **Route:** database functions `public.website_v3_course` and `public.zoho_v3_course` (the same functions the Website v3 and Zoho v3 APIs serve). Not a rendered page.
+- **Read for:** no country, India (`IN`) and Nepal (`NP`).
+- **All six reads are identical except the country-specific entry resolution.**
+
+| Field | Value served (Website v3 = Zoho v3) | Note |
+|---|---|---|
+| Link | `curtin.edu.au/study/offering/course-ug-bachelor-of-psychology--b-psych/` | |
+| **Intakes** | February (no year, `next_year_calendar_pending`); July (no year, same); **2027-01-21 "21 January", year current, start date known** | **The event date is served as a known intake** |
+| Fee | 2027, annual, AUD 43,578, `provider_current` | First-year versus total not distinguished in the output (basis annual) |
+| English | IELTS Academic overall 6.5; band minimum **not served** (null) | Programme Control's source says each component 6.0: **gap** |
+| Entry (no country) | `english_only`, "English: IELTS 6.5"; prerequisites none; portfolio pathway | |
+| Entry, India and Nepal | `course_override`, outcome `case_by_case` (as at 2 Nov) | **No Nepal CGPA 3.0 served**; S2-AER's fix is staged, unsaved |
+| Scholarships | 3: Curtin English Scholarship; Curtin Global Talent Scholarship; Global Scholars Program Scholarship | Award 7987 (AUD 10,000) **cannot be identified by name**; IDs are not served. S2-Scholarship to match. |
+| Description | 434 characters (md5 `2627678dd206da280f4a1e11a1290adb`) | Text not copied (public repository) |
+| Publication | published | |
+
+### 4. The other four (read at 08:11:49 AEDT; Website and Zoho identical; India and Nepal checked)
+
+| CRICOS | Intakes served | Fee | English | Entry, India / Nepal | Scholarships |
+|---|---|---|---|---|---|
+| 102741C | February and July (`not_yet_read`); **2027-01-21 known** | 2027 annual AUD 50,054 | IELTS 6.5, band – | case_by_case | 3 |
+| 103850A | **only 2027-01-21 known** | none | IELTS 6.5 / 6.0 | contact_provider | 2; no description |
+| 107667A | **only 2027-01-21 known** | none | IELTS 6.5 / 6.0 | contact_provider | 2 |
+| 110823A | **only 2027-01-21 known** | 2027 annual AUD 41,864 | IELTS 6.5, band – | case_by_case | 2 |
+
+- For **103850A, 107667A and 110823A**, the event date is the **only** intake served. After the recovery withdraws it, these three show no intake: the field is absent, the right GOLD2 outcome. No replacement date.
+
+### 5. Access boundary
+- These are the database functions behind the APIs, not a signed-in render of the website or Zoho.
+- An independent rendered check needs the existing authorised browser route. This session has none.
+- QA or the route owner should take the rendered check.
+
+### 6. Next
+- Export order item 2: S2-L1 **L1-c**.
+- Then AER-X1, FE1, L1-a/b, the DataOps bulk feeder log, L1-d/e, S2-Link E, A2b.
+- The `s1966` claim runs alongside.
+
+HANDOVER
+Next destination: Platform Admin and SS-Programme-Control (escalation: 185 live event-date intakes; recovery paste pending); COORD-S1; S2-Calendar; S2-AER; S2-Scholarship; S3-Release-QA
+Required action:
+- The Platform Admin decides when to run the governed recovery in their own session.
+- QA takes the rendered check.
+- S2-Scholarship maps award 7987.
+- S2-AER's Nepal CGPA fix stays a staged configuration.
+Return response to: S1-Build registered mailbox (copy SS-Programme-Control)
+
+Finished: 16 Dec 2026, 08:12:31 AEDT
