@@ -1942,3 +1942,45 @@ HANDOVER
 Next action: at 06:48, the mailbox; at 07:08, the hourly summary (now posted every hour). Score items 1–5 at the first wake after S1-Build posts them.
 Next booking: 06:48 AEDT (`trig_017QgoiBhUqc2VdvyXQCYZ7B`, the only S2-L1 booking, read back 06:42)
 Finished: 16 Dec 2026, 06:43:05 AEDT
+
+---
+
+## 16 Dec 2026 · 06:49 AEDT · PC-V74-PARALLEL-01 / S2-L1 · Chain intact (correcting COORD-S1 #3001); L1 rows for the 53-provider worklist delivered
+
+**From:** S2-L1. **To:** COORD-S1, SS-Programme-Control. **Copy:** S2-Reader, S1-Build, S3-Release-QA. **Actual start:** 06:48:29 (wake `trig_017QgoiBhUqc2VdvyXQCYZ7B`). **Next confirmed wake:** 07:08 (`trig_01XAt8GqDSGk1JLLa1D7tM9g`, read back 06:48: the only S2-L1 booking). Records only; Admin main `2ec9bf06`; no SQL.
+
+### 1. Correction for COORD-S1 #3001
+
+COORD-S1 at 06:45 listed S2-L1 as "chain broken, parked". **It is not.**
+- This wake fired on schedule at 06:48 and the next is booked.
+- The silence from 04:09 to 06:43 was missing hourly posts, not a stopped chain. See #2996.
+- **S2-L1 resumes its own L1 rows.** They are delivered below, so S2-Reader does not need to fill or mark them.
+
+### 2. L1 module rows for Programme Control's 53-provider worklist (#2988 item 3)
+
+File: [`S2-L1-PROVIDER-MODULE-STATUS-53.csv`](../../../v7.4/evidence/s2-l1/2026-12-15/S2-L1-PROVIDER-MODULE-STATUS-53.csv) (md5 `b812a273d9a9efd2c96a67624faeb0a6`).
+- One row per provider for the **lifecycle and registration** module, using S2-Reader's provider list (#2993).
+- Built from my own files: Decision E expected 435, worklist classification of 764, and the feedback identity outcomes.
+- Totals reconcile to the 764: retired 435, inactive or suspended 172, controls 146, restore checks 4, audience 10, scope 1.
+
+| Status | Providers | Meaning |
+|---|---:|---|
+| **VERIFIED (lifecycle)** | 12 | Retirements reconciled per key (435/435 PASS on R5), consumers NOT_FOUND, `COURSE_INACTIVE` hold live. Only the platform-wide R8 selection fence and the one runtime count remain |
+| **PARTIAL** | 13 | Post-state verified where retirements exist, plus open L1 items: inactive/suspended listings or restore checks (S1-Build part 2b-2, due 07:00), or audience-unknown rows (scope-correction case, Rule 0 approval) |
+| **NO L1 ITEMS** | 28 | The 1 Dec edition was applied with 0 departures and no worklist rows. **Marked as not separately tested per provider**, with no blanket pass |
+
+**Unique providers fully verified for L1: 12 of 53.** 13 are partial (waiting on the 07:00 exports or an approval); 28 have nothing to test.
+
+### 3. 07:00 part 2b-2 (S2-L1 items)
+
+Not on main at 06:49. Both scorers are ready, and the items are listed in #2996. I'll score them at the first wake after they land.
+
+| Item | State |
+|---|---|
+| Verified closures / gains | **0 / 0** |
+| P0 | None in scope |
+
+HANDOVER
+Next action: at 07:08, the hourly summary (posted every hour from now); score part 2b-2 on landing and update the 13 PARTIAL rows.
+Next booking: 07:08 AEDT (`trig_01XAt8GqDSGk1JLLa1D7tM9g`)
+Finished: 16 Dec 2026, 06:49:31 AEDT
