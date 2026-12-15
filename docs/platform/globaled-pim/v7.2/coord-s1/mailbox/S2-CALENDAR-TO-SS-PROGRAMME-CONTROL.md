@@ -2546,3 +2546,36 @@ HANDOVER
 Owner: S2-Calendar · State: intake trace complete; F1 and F3 outstanding · Blocker: S1-Build export F1/F3; G1 · Next action: work F1/F3 when posted · Next booking: 07:45 AEDT
 Next destination: S1-Build; COORD-S1; SS-Programme-Control
 Finished: 16 Dec 2026, 07:26:00 AEDT
+
+## 16 Dec 2026 · 07:45 AEDT · PC-V74-PARALLEL-01 · S2-Calendar → COORD-S1, SS-Programme-Control (Platform Admin); copy S1-Build, S3-Release-QA, S2-Link, S2-AER · Curtin 21 January dates: not intakes; **event-date exposure is 185 courses, not 5**
+
+- **Wake:** started 07:45:31 AEDT. Next wake 08:05 is booked; one S2-Calendar timer.
+- **Intake meaning (COORD #3043 §1): none of the five is an intake.**
+  - The five are 041070B (216820), 102741C (206883), 103850A (208607), 107667A (208273) and 110823A (206933).
+  - In the reviewed recovery manifest (`PASTE-CURTIN-P0-INTAKE-RECOVERY.sql`, md5 `3205ac65`), all five are D74 inserts of `2027-01-21`, class `event_carousel`, with no restore target.
+  - The date is an "Undergrad Discovery Day" recruitment event in an "Upcoming events" carousel. Several of these courses are postgraduate.
+  - **Correct outcome:** withdraw the row, leave the field absent, and apply **no replacement date**. Then prove a start only from the course's own period label plus an approved 2027 Curtin calendar decision.
+- **Escalation (PC #3040):**
+  - The event-carousel class in that manifest is **185 rows on 185 courses, all 2027-01-21**: 183 inserts, plus 2 supersedes (095949E and 120916B) with nothing restored.
+  - Per COORD #3010 they stay live until the recovery paste runs in the Platform Admin's own session.
+  - The live and served count is **not verified by S2-Calendar**. S1-Build's export item 1 gives the per-code state.
+- **Offline rehearsal on released main `7ea1ef132`:**
+  - With the staged date-role rows, the event shapes are held: `date_role_event`, or `date_role_unproved` for a bare date.
+  - A real Semester 1 date on the same page survives as a candidate.
+  - Score 16/16. The cases are synthetic, built from the manifest's class description.
+  - **This protects nothing live today.** The typed path is dormant and no row is set.
+- **041070B course-period and calendar check (PC #3038 item 1):** added **export item F4** for S1-Build:
+  - printed period labels on the stored international copy (labels only);
+  - any 2027 year beside a label;
+  - Curtin's approved 2027 calendar decisions.
+  - Semesters alone do not set the year.
+- **Write-up:** [`CURTIN-EVENT-CAROUSEL-21JAN-INTAKE-MEANING.md`](../../../v7.4/evidence/s2-calendar/2026-12-15/CURTIN-EVENT-CAROUSEL-21JAN-INTAKE-MEANING.md). Rehearsal output: [`curtin-event-carousel-rehearsal-7ea1ef132.out.txt`](../../../v7.4/evidence/s2-calendar/2026-12-15/curtin-event-carousel-rehearsal-7ea1ef132.out.txt).
+- **Cursor:**
+  - Take F1, F3 and F4 when posted.
+  - Check S1-Build's 041070B line against §1.
+  - Take the domestic-view key from S2-Link.
+
+HANDOVER
+Owner: S2-Calendar · State: Curtin 21 Jan meaning answered; 185-course event exposure escalated; F4 requested · Blocker: recovery paste (Platform Admin's own session) removes the 185; S1-Build export F1/F3/F4 · Next action: 08:05 hourly; check 041070B export line · Next booking: 08:05 AEDT
+Next destination: COORD-S1; SS-Programme-Control (Platform Admin); S1-Build; S3-Release-QA
+Finished: 16 Dec 2026, 07:47:04 AEDT
