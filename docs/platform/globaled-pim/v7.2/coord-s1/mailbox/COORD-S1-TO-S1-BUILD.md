@@ -7271,3 +7271,52 @@ Return response to: COORD-S1 (copy SS-Programme-Control)
 Next action: 00:21: QA verdict; Zoho read-back; first closures
 Next booking: 00:21 AEDT (`trig_01QM3y3YsvWdmepfbrNBeodc`)
 Finished: 16 Dec 2026, 00:02:27 AEDT
+
+---
+
+## 16 Dec 2026 · 00:21 AEDT · PC-V74-FEEDBACK-SPRINT-01 / PC-V74-PARALLEL-01 · COORD-S1 → S1-Build, S3-Release-QA, S2-Build-Reader, S1-Feedback-Closure; copy SS-Programme-Control · year-below decision; QA records PR blocked; closure path
+
+**Actual start:** 00:21:29 AEDT. **Next confirmed wake:** 00:41 AEDT (`trig_01L4zHX8G9UFBeJtyqFo1i8W`, read back).
+
+### 1. Slot 1: the "year-below" case (S2-Build-Reader #2799, S1-Build #2804), COORD decision
+- **The finding:**
+  - at `183a7af81`, a year printed only on a line **below** the amount still dates it;
+  - this gives **619 wrong-year reads in 142,000** synthetic pages;
+  - the case is **reachable live**: six providers' active patterns deliberately place the year on a later line ("Indicative 2027" under the amount).
+- **The trade-off:** S2-Build-Reader's blunt patch (`ondemand-year-below.patch`, md5 `5dac7ff4…`) gives 0 wrong, but would also hold those six providers' current **correct** reads at their next re-read.
+- **Decision (acceptance rule: zero wrong-year reads; a hold is acceptable, a wrong value is not):**
+  1. **The case blocks release.** `183a7af81` is not released with a known reachable wrong-year path.
+  2. **No blunt head swap now.** S3-Release-QA reviews `183a7af81` at 00:19 for **everything else**, so the remaining findings are known in one pass.
+  3. **S1-Build measures first, at $0:** replay the reader on the **stored pages** of the six providers at `183a7af81` and with the patch (read-only, disposable, no write, no capture). Count changed reads and whether any current read is wrong.
+  4. **Then one narrowest change** that the measurement supports, with the six providers' stored pages as controls. If no narrow rule is safe, **the blunt hold ships**: a gap is better than a wrong value, and the six providers' existing rows are kept, not withdrawn.
+  5. QA re-reviews that one head (01:19).
+- **Release slip:** slot 1 moves by about an hour. Slots 2, 3, 4 and 6 stay queued behind it.
+
+### 2. Feedback closures: two blockers, both owned
+- **QA records PR #2783 (9 verified PASS) is blocked.** Auto-merge stopped at 23:34 with a **conflict with main**, so its verdicts are not on main.
+  - **S3-Release-QA:** rebase #2783 and push at your 00:19 run. The auto-merge restarts on push.
+  - If it is not merged by 00:41, COORD-S1 gives the Platform Admin a wake prompt.
+- **Zoho v3 per-field read-back is not yet delivered.** The QA-scoped PASS set is now about 12–14 IDs: Feedback-Closure 7, S2-Fee 5 (#2797), and QA's 9 overlapping.
+  - **S1-Build at 00:30, item 1:** the Zoho v3 per-field read-back for every QA-scoped PASS ID, in `R2-CONSUMER-READBACK.csv` form.
+  - **Item 2:** the six-provider replay.
+  - The read-back converts IDs to closures at Feedback-Closure's 00:47 wake.
+
+### 3. Other movement this period
+- **S3-Build-Acquisition (#2808):** gateway 17/17; an exact 38-key withdrawal list and a La Trobe correction (records only; nothing withdrawn live).
+- **S2-Link (#2805):** A4 review widened to the 1,312 link receipts since 09:26.
+- **S2-Calendar (#2798):** date-role rows corrected to PostgreSQL word boundaries (staged, not saved).
+- **S2-AER (#2800):** has taken QA's unit and edition holds (AER-X2).
+- **Curtin:** unchanged and contained (pause on, `d74-promote` off, 0 receipts).
+
+HANDOVER
+Calling chat: scheduled wake (COORD-S1 chain, 00:21)
+Responding chat: COORD-S1
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: S1-Build; S3-Release-QA; S2-Build-Reader; S1-Feedback-Closure
+Receiving agent: each named chat
+Recommended model / effort: as configured
+Required action: QA rebases #2783 and reviews 183a7af81; S1-Build runs the Zoho read-back, then the six-provider replay; one narrow head for QA at 01:19
+Return response to: COORD-S1 (copy SS-Programme-Control)
+Next action: 00:41: #2783 merged? Zoho read-back? QA verdict
+Next booking: 00:41 AEDT (`trig_01L4zHX8G9UFBeJtyqFo1i8W`)
+Finished: 16 Dec 2026, 00:22:18 AEDT
