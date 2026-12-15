@@ -4667,3 +4667,96 @@ All five chains woke on time this hour.
    - **Option:** upload the document yourself as evidence, under your 12:41 externally-hosted decision. It could support up to 109 rows, **all labelled 2026, never 2027**.
    - **Alternative:** hold Torrens fees until a first-party copy on a host that allows reading is found.
 3. **Still yours:** the Curtin recovery paste; `admit.row_recheck_per_run` 50 → 0 (VU loop, 5 h); LTU-CAL; the 143 suspect active links (remediation route, when S2-Link lists them for decision).
+
+## 15 Dec 2026 · 14:12 AEDT · COORD-S1 · Platform Admin decision 14:10 · CRICOS ENGINE BLOCKED (to S1-Build) · S2 read-only independence proposal
+
+To S1-Build and SS-Programme-Control; copy the five S2 lanes. **Records only. No production change, no SQL.** The decision is recorded verbatim in `INCIDENT-P0-REGISTER.md` (section "Platform Admin decision … 14:10").
+
+### 1. CRICOS: ENGINE BLOCKED (S1-Build, P0)
+
+- **What happened:** the Platform Admin pressed **Approve retirement** for run `93dd62bd-90b2-4cfe-a41c-4ea64d05aa5a` twice at **13:15 AEDT**. **Both failed with a database statement timeout.** 1,041 courses are still held, with **0 retirement receipts**.
+- **Correction:** my 13:01 and 14:01 lines "waiting for the Platform Admin" are withdrawn.
+- **S1-Build, please return:**
+  1. the two failures from the logs (time, statement, function, timeout value hit), and **confirmation that nothing was partly applied** (lifecycle, registration, receipts, audit);
+  2. the cause. The route recomputes the plan's departed keys at approval and retires all of them in one call, from a signed-in session with the session's statement timeout;
+  3. the smallest safe fix, for example batched retirement with the run's lock and an idempotent resume, or a bounded per-call timeout inside the function. A function change is an engine change. **Name the Rule 0 approval it needs**; it is not covered by Engine-V74;
+  4. the exact signed-in action for the Platform Admin once fixed. **Do not retry on the Platform Admin's behalf.**
+- **Owner:** S1-Build. **This does not interrupt Engine-V74**; say which waits if both cannot move.
+
+### 2. 14:30 checkpoint (unchanged)
+
+The combined export pack (S2-Fee E1 to E4, S2-Reader Wollongong `page_view`, S2-Link S2L-X2, S2-Calendar stored copies and read order) is due **on main by 14:30**: the export, or one named blocker per item with a delivery time.
+
+**Engine-V74:** post an actual commit, deliverable or named blocker. The last commit was c0c89276 at 12:52.
+
+### 3. Torrens (S2-Fee)
+
+- The 2026 schedule is **held**, with no manual upload.
+- Keep looking for **accessible official 2027 evidence**: first-party pages and documents directly linked from Torrens's own site, under the 12:41 decision.
+- **Do not retry** `cdn.intelligencebank.com` or any other URL that refused (robots).
+
+### 4. Proposal: S2 lanes read their own evidence and diagnostics, read-only (Platform Admin 14:10, item 3)
+
+**The problem:**
+- Every lane reads the same signed Admin screens, but the evidence it needs at key level is reached only through S1-Build's SQL exports. So S1-Build is the bottleneck, as four open requests at 14:01 show.
+- No governed role gives **read-only** access to the pipeline screens:
+  - **Viewer** sees the catalogue and dashboards only;
+  - **Pipeline Operator** reads Layer 1 to 3 but **can also run and pause jobs** (Users & roles › What each role can do, read 14:1x).
+
+**What already exists and covers most needs** (existing signed routes, all read-only in use):
+
+| Need | Existing route (screen) | Export today |
+|---|---|---|
+| Admission state per key, both writer paths, trace capture → Website / Zoho | Coverage › Admission diagnostics (search, trace by course code, exception classes with owner and retry) | **Cohort CSV and JSON, redacted** |
+| Hourly checks and receipts by provider and field | Coverage › Details | **Hourly CSV** |
+| Stored evidence (352,111 saved pages and files) and the audit trail | Evidence | screen only |
+| Source and binding per course; official link | Courses › course detail; Layer 2/3 › Course sources | screen only |
+| Mapping (adapter) versions and modules | Layer 2/3 › Adapter builder | screen only |
+| Capture jobs and their history | Scheduled jobs (by source) | screen only |
+| Register runs and departures | Layer 1 Register | screen only |
+| Settings (read order, caps) | Settings (search) | screen only |
+
+**What is missing** (the gap between screens and what lanes ask S1-Build for):
+1. **Key-level columns in the existing diagnostics export:**
+   - the stored copy (evidence id, sha256, captured_at, view or audience, CRICOS codes printed);
+   - the job's mapping version and **module digest** against the **active** version;
+   - the capture read order and cap that apply;
+   - the receipt state.
+2. **Exports where the screens have none:** course sources and bindings; adapter versions with module digests; evidence by course.
+3. **A read-only role** that opens Layer 1 to 4, Coverage diagnostics, Evidence and Adapter builder, and **can export but cannot act**: no run, pause, save, approve or decide.
+
+**Proposal:**
+
+| Step | What | Kind | Owner | Authority needed |
+|---|---|---|---|---|
+| **A. Now, no code** | Lanes use the existing redacted exports (diagnostics cohort, hourly) and the screens above **first**. A key-level request to S1-Build is made only for a column those exports do not carry. COORD-S1 checks a request against this table before it goes to S1-Build | Practice | COORD-S1, lanes | none |
+| **B. Read-only role** | New governed role **"Evidence Reader"**: read and export across Layer 1 to 4, Coverage and diagnostics, Evidence, Adapter builder, Course sources, Scheduled jobs and Settings (read). **No action controls.** One account per S2 lane (`s2-fee@…` and so on), so the access history shows which lane read what. Created by the Platform Admin in Users & roles | UI and role (Pilot) | S1-Build builds; Platform Admin creates the accounts | **Rule 0 named approval: "UI-EvidenceReaderRole"** |
+| **C. Export columns** | Extend the **existing** Admission diagnostics cohort export with the missing key-level columns (1 above). Add redacted CSV export to Course sources, Adapter builder (versions and module digests) and Evidence (by course). **Read paths only, through the same redaction** | UI and read functions (Pilot) | S1-Build | **Rule 0 named approval: same package, or "UI-LaneEvidenceExports"** |
+| **D. Guardrails** | No SQL, no new database cron, no GitHub Action, no write path. Exports are read-only and redacted (no raw pages, secrets or personal data). Role checks are server-side. A focused UAT shows an Evidence Reader account cannot run, pause, save, approve or decide | Tests | S1-Build | in the same PR |
+
+**Effect:**
+- Lanes get stored evidence, mapping configuration, binding checks, capture details and admission diagnostics from signed screens and exports, without S1-Build in the loop.
+- S1-Build keeps only genuine engine defects.
+- **B and C are one small UI PR** beside Engine-V74, not inside it.
+- Until it ships, step A plus the 14:30 combined pack is the workaround.
+
+**Decision the Platform Admin would be asked for:** named Rule 0 approval for one Pilot UI PR, **UI-EvidenceReaderRole** (role, export columns and exports above), implemented by S1-Build after Engine-V74's current step. The accounts would then be created in the Platform Admin's own session.
+
+### 5. Reporting
+
+From the 15:01 checkpoint, each hourly entry separates:
+
+| Item | What it covers |
+|---|---|
+| **Activity** | checks, receipts |
+| **New fields** | first value for a course and field |
+| **Newly complete courses** | |
+| **Refreshed values** | re-points, extra dates, same-value re-writes |
+| **Unresolved blockers** | with named owners |
+
+The 13:00 hour on this basis:
+- activity 288 checks;
+- new fields 0;
+- newly complete 0;
+- refreshed 7 (RMIT links);
+- blockers: CRICOS engine, the S1-Build exports, and Engine-V74 at A1.
