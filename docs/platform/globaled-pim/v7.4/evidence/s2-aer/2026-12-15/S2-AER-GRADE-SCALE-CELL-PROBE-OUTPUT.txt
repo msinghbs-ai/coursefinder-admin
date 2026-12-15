@@ -1,0 +1,11 @@
+"90"                           null
+"90%"                          percentage 90 [90%]
+"17"                           null
+"Aggregate of 17"              null
+"aggregate 17"                 null
+"Average of 90"                aggregate 90 [Average of 90]
+"average of 90%"               percentage 90 [average of 90%]
+"90 (average of best four)"    null
+"Total of 17 points"           points 17 [17 points]
+"17 points"                    points 17 [17 points]
+"Minimum 90"                   null

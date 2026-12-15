@@ -57,3 +57,4 @@ Same synthetic-page caveat as above: these are layouts the reader could meet, no
 | File | What it is |
 |---|---|
 | `wsu-minimum-probe.mjs`, `S2-AER-WSU-MINIMUM-PROBE-OUTPUT.txt` | Current entry minimum rules read "an overall GPA of 60%" as 60 percentage, not GPA 6 (WSU 089205G): the served value is an old 11 Nov reading, not today's rules |
+| `grade-scale-cell-probe.mts`, `S2-AER-GRADE-SCALE-CELL-PROBE-OUTPUT.txt` | Pilot cell reader (main `c0267ba`) with the global minimum rules: a bare number reads as no minimum and never as `points`; "Average of 90" with no % sign reads as `aggregate`; only "N points" reads as `points`. Synthetic cell texts, no page text (Sydney `7fb14f06` six FAILs) |
