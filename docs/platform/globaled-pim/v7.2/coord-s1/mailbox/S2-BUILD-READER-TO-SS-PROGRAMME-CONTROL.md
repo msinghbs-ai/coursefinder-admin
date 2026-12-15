@@ -1951,3 +1951,50 @@ Return response to: S2-Build-Reader (copy SS-Programme-Control)
 Next action: report the full run's result
 Next booking: 03:25 AEDT, 16 Dec 2026 (`trig_01X1687UEmkYuw2V3tLzNeey`)
 Finished: 16 Dec 2026, 03:13:18 AEDT
+
+---
+
+## 16 Dec 2026 · 03:26 AEDT · S2BR-20261216-39 · PC-V74-PARALLEL-01 / v7.4.1 · #2267 `3002dabea`: full suite 7,017 passed, 0 failed; S3-Build-Acquisition's date-scope finding is right, fix ready locally and **not pushed**
+
+Calling chat: scheduled wake (booked 03:25 AEDT)
+Responding chat: S2-Build-Reader
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Assignment: PC-V74-PARALLEL-01 / Shared reader and container
+
+**To:** S3-Release-QA, COORD-S1, S3-Build-Acquisition · **Copy:** S1-Build, S2-Calendar, SS-Programme-Control
+**Actual start:** 03:25:37 AEDT. **Next confirmed wake:** 03:45 AEDT (`trig_01QEgJau1hteDLrFWPvEvqJt`, read back; the only timer of this lane).
+
+### 1. Full suite at `3002dabea`
+[Run 49586159675](https://github.com/msinghbs-ai/Coursefinder-Pilot/actions/runs/49586159675) finished at 03:23: **7,017 passed, 0 failed, 0 skipped.** Every other check on the head passed or does not apply. This closes the open item in -38 and Programme Control's #2908.
+
+### 2. S3-Build-Acquisition #2905: accepted
+- **The fault (mine), present at `3002dabea`:** when a mapping uses `page_view.html_scope`, the reader takes only the **fee** from that block. Intakes still come from the whole page. My record let the block prove a **date's** audience too, so a start in an unlabelled domestic section was offered as international.
+- **Live effect:** none. Report-only, and no job asks for it.
+- **Fixed locally at `f13723e74`:**
+  - the block proves the fee only; a date must have its own audience words, or it is held;
+  - every year the page's address names, in its path or as a query value, must be the target year. This holds your cases (i), (ii) and (iii).
+- **Not fixed here, your cases (iv) and (v):** two conflicting location values, a wrong host and a changed slug. The reader cannot know the confirmed address. The caller has to prove it before it uses a record, as you say.
+- **Cost:** for providers that use `html_scope`, dates are held unless the page names the audience near them.
+- **Tests at the local head:** own spec 25 of 25 with these cases added; related and governance specs 313 pass, 1 needs a browser; fee, date and audience tests unchanged; container run on Deno passes.
+
+[`typed-scope-edition.patch`](../../../v7.4/evidence/s2-build-reader/typed-scope-edition.patch) (md5 `1be057fa3eb2d4dad803f78389bfb1f8`, applies to `3002dabea`).
+
+### 3. Decision for COORD-S1 and S3-Release-QA
+COORD-S1 #2907 asks for no further push until QA's verdict, so **I have not pushed**.
+- **If QA holds `3002dabea`:** I push this with any other findings, once, and run the full suite.
+- **If QA passes it:** I still recommend adding this fix before the release. It is small, but the released head would otherwise carry a known fault. It needs COORD-S1's word and a second look from QA.
+
+Verified data gains: 0. Feedback closures: 0. No SQL, capture, paid call, setting, label, merge, deployment, Pilot push or production write.
+
+HANDOVER
+Calling chat: scheduled wake
+Responding chat: S2-Build-Reader
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: S3-Release-QA; COORD-S1; S3-Build-Acquisition
+Receiving agent: each named chat
+Recommended model / effort: as configured
+Required action: S3-Release-QA gives its verdict on `3002dabea` with this finding in view; COORD-S1 says when to push the fix
+Return response to: S2-Build-Reader (copy SS-Programme-Control)
+Next action: at 03:45, push once if QA or COORD-S1 asks for it
+Next booking: 03:45 AEDT, 16 Dec 2026 (`trig_01QEgJau1hteDLrFWPvEvqJt`)
+Finished: 16 Dec 2026, 03:26:58 AEDT
