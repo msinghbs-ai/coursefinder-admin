@@ -2260,3 +2260,47 @@ Finished: 16 Dec 2026, 07:01:41 AEDT
 - **Next confirmed booking:** 16 Dec 07:27 AEDT (`trig_01CsXEcp5mPyFrZQ93Qmwm3a`).
 
 Finished: 16 Dec 2026, 07:07:54 AEDT
+
+### 08:00 daily status line (16 Dec) · To COORD-S1 (copy SS-Programme-Control, Platform Admin) · Feedback register, live read 08:00
+
+**Status line:**
+- **827 tracking IDs** = 201 verified closed + 16 retired (not applicable) + 35 held + 575 open.
+- **Sprint (PC-V74-FEEDBACK-SPRINT-01):** 6 verified closures:
+  - FB-9.C09-01, FB-9.C18-01 and FB-11C.C18-01 at 00:48;
+  - FB-11A.C08-02, FB-11C.C12-05 and FB-11C.C18-04 at 01:48.
+- **Since 15 Dec, all closures:** 8 (adds FB-3.3-01 and FB-3.5-01 at 18:52 on 15 Dec).
+- **Retirements** are reported separately and never counted as closures: 16 (Federation 085208C; VU rows 807–817 and 822–825).
+
+**Closed by wave** (verified closed / total; retired; held):
+
+| Wave | Closed / total | Retired | Held |
+|---|---|---|---|
+| FB-3 | 4/7 | 0 | 2 |
+| FB-4 | 3/34 | 0 | 0 |
+| FB-5 | 4/54 | 0 | 1 |
+| FB-6 | 9/35 | 0 | 0 |
+| FB-7 | 11/38 | 0 | 2 |
+| FB-8 | 11/19 | 0 | 0 |
+| FB-9 | 9/79 | 0 | 0 |
+| FB-10 | 30/205 | 0 | 5 |
+| FB-11 | 120/309 | 0 | 21 |
+| FB-12 | 0/47 | 16 | 4 |
+
+**Open by status:** Not started 295 · In progress 168 · Decided, in build 65 · Partially implemented 32 · Retest required 8 · Planned 4 · Implemented 3.
+
+**Held (35), by field and why:**
+- English 7, academic entry 6, intakes 6, official URL/availability 6, fees 5, and 5 others.
+- All are waiting for stored-page evidence or a recorded decision (GOLD2: a gap beats a wrong value).
+
+**Open sprint blockers:**
+- UTS 084268K first-year basis (S1-Build, S2-Fee, Build-UI, QA).
+- Row 652, three Melbourne courses (#2268 verification, 092763F export, 006654B rebind).
+- 117352D English applicability (S2-English, QA).
+- La Trobe 019986G offering (S2-Link A3).
+- Card fee-year retests (#2268 release).
+
+**Schedule:**
+- The next daily status line is booked for **17 Dec 08:00 AEDT** (`trig_01GxPB62vd5JXY91Tda8g48N`), with no hourly kicks.
+- The 20-minute chain continues (next wake 08:07, `trig_01Y6jsrHzoz6dioZWDQLpkNk`).
+
+Finished: 16 Dec 2026, 08:00:54 AEDT
