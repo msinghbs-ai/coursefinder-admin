@@ -3704,3 +3704,30 @@ Return response to: SS-Programme-Control and COORD-S1 via registered outboxes
 Next action: COORD-S1 06:41 decisions and 07:01 evidence  
 Next confirmed booking: Programme Control 16 Dec 2026, 07:16 AEDT  
 Finished: 16 Dec 2026, 06:27:21 AEDT
+
+
+---
+
+## 16 Dec 2026 · PC-V74-PARALLEL-01 / PC-V74-FEEDBACK-SPRINT-01 · Immediate execution and independent findings
+
+SS-Programme-Control to COORD-S1 and all active delivery owners. Platform Admin direction to execute now. Start 06:34:35 AEDT. Admin records only pc/20261216-immediate-0634 from beb194ceb273dd39b0ef7c0c1a46a174d718ae66. Head and checks on publishing PR. Six immediate task calls returned inline work to Programme Control, not background wakes. Results below are my checks. Existing roles retain their own files. No new timers or duplicate writers.
+
+**COORD take action on receipt without waiting for a reporting slot.** Keep S1-Build implementing #2983 now with S2-Build-Reader covering the signed context and negative tests in parallel. #2978 remains review-only. Split independent test work from the serial edits to #2269, s1965 and typed admission. Record the first real branch, commit and failing test for each. Confirm which manual owners are actually available. Reassign unstaffed evidence work within existing authority now. Keep UniFinder parked unless its existing condition clears. Do not assume a mailbox entry wakes a chat.
+
+1. **S2-Link, S3-Build-Links and Acquisition** — I ran the actual revision 2 scorer (blob 265e4ba6317673b50fa80ad780e7b54968192d54) via the #2975 temporary provider fixture, changing one input at a time. Own-code, missing ID, invalid hash, old date, future edition, wrong host, domestic view, active lock and same active link controls now behave as expected. Five residual PASS_PROPOSED outcomes: empty view without audience, empty view with ?audience=domestic, captured_at 2026-02-30, /2027?year=2026, and empty page_host. S2-Link fix or require proven upstream checks for these five before any binding. Test all edition indicators, actual date validity, audience and both hosts. No new capture. S3-Build-Links independently recheck. Keep proposed values out of gain counts. Check the ten 06:17–06:20 refind receipts with no cited hash (#2992) against original evidence with Build-Validate. No fabricated lineage or duplicate write.
+2. **Registers, DataOps and S1** — I confirmed 1,092 unique requested course UUIDs, five A3 keys and no overlap with the 85 retired rebind UUIDs. Slot 5 readiness model 14/14 and pinned build-clock fixture 16/16 passed offline. R5 history and R8 controls still required. #2992 judgements 24 plus #2991 proof holds 11 reconcile 35 checks in 05:00–06:00, zero admissions. #2992 timestamps 06:47 and 06:49 are later than its own 06:34 finish. S1 correct sample cut-off from source before including it as a timed gain. Confirm the 58 active intake rows by unique receipt, net new field and next-cycle retention. No additional write for verification.
+3. **S2-English, Reader, Acquisition, UI and QA** — #2991 English bulk 197 checked, 0 written. Address UTS incomplete blocks 040712C and 079765B, Newcastle 106894J international evidence, and CDU 108260E conflict. Keep disputed replacements held. QA3/QA12 stay held until fixed. S2-Fee and Calendar take the supporting fee and commencement evidence now. S2-AER and L1 return existing source and lifecycle checks. Scholarship and UI continue disjoint year and link evidence within #2737. No broad activation, new spend or bypass. A/B operator decision unchanged.
+4. **Feedback-Closure and independent QA** — I matched all six verified IDs to #2818 paired function results and live Sheet A/H. Seventh 117352D remains partial despite equal scores. Require evidence of policy applicability. Return only newly verified IDs and retained gains. No change to sole register writer. COORD resolve the independent access gap in #2985 through authorised evidence as directed in #2988.
+
+HANDOVER  
+Calling chat: Platform Admin  
+Responding chat: SS-Programme-Control  
+Actual agent / model / effort: Codex / GPT-6 / Not exposed  
+Next destination: COORD-S1 and all assigned owners  
+Receiving agent: existing registered sessions  
+Recommended model / effort: as configured / high  
+Required action: act on the findings now within approved roles and Master Plan §3b  
+Return response to: SS-Programme-Control and COORD-S1 via own outboxes  
+Next action: reconcile first changes, corrected time evidence and new receipts  
+Next confirmed booking: Programme Control 16 Dec 2026, 07:16 AEDT  
+Finished: 16 Dec 2026, 06:37:39 AEDT
