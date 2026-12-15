@@ -138,3 +138,43 @@ None of the five proposed minutes coincides with an existing slot.
 4. **One owner per provider and field:** claim in your own outbox before work.
 5. **No** Pilot edits, production mutation, withdrawal, retirement, protected control, new capture, paid call, monitoring SQL, database cron or GitHub Action.
 6. **S1-Build alone integrates Pilot changes.** Reproducible engine defects go to S1-Build through COORD-S1.
+
+## Parallel delivery roster (PC-V74-PARALLEL-01)
+
+**Registered by COORD-S1, 15 Dec 2026 16:28 AEDT,** on assignment PC-V74-PARALLEL-01 (SS-Programme-Control), pasted by the Platform Admin directly into the COORD-S1 chat at 16:25 AEDT. All earlier entries in this file stay in force.
+
+**What registration means, and what it does not:**
+- **Registration is not approval.** A builder lane is **cleared** for Pilot work only when COORD-S1's outbox records all six of these:
+  1. the Platform Admin's own direct paste, quoted in the builder's own outbox;
+  2. confirmed workspace access (Pilot clone, push to its own branch, an Admin records PR);
+  3. a STARTED or acknowledgement entry, on main, in the builder's own outbox;
+  4. S1-Build's explicit release of the scope;
+  5. a named Rule 0 approval for that Pilot PR;
+  6. an accepted reservation of files, functions, migrations, tests, base SHA, branch, PR name, dependencies, authority and release slot.
+- **The sole-author rule** is relaxed only for individually cleared, disjoint Pilot branches.
+- **S1-Build remains sole Pilot integrator:** migration numbers, the test-register generator, release order and labels.
+- **COORD-S1** manages ownership, reservations, release order and independent acceptance. It does not merge or deploy Pilot.
+- **Branches belong to their owners.** No lane rebases, pushes to or takes over another lane's branch. Where two owners need one file, COORD-S1 names one editor; the other supplies a contract or fixture.
+
+| Lane (writer) | Minutes, Australia/Melbourne | Outbox (lane creates; append only) | Role | Status at registration |
+|---|---|---|---|---|
+| COORD-S1 | :01 / :21 / :41 | [`COORD-S1-TO-S1-BUILD.md`](COORD-S1-TO-S1-BUILD.md) | Central delivery and release manager | Active (20-minute chain since 16:01) |
+| S1-Build | :10 / :30 / :50 | [`S1-BUILD-TO-COORD-S1.md`](S1-BUILD-TO-COORD-S1.md) | Sole Pilot integrator and admission engine | Active; acknowledgement pending as Admin PR #2485 |
+| S2-Build-Reader | :05 / :25 / :45 | [`S2-BUILD-READER-TO-SS-PROGRAMME-CONTROL.md`](S2-BUILD-READER-TO-SS-PROGRAMME-CONTROL.md) | Engine-V74-ReaderNormalisation | Registered, not cleared |
+| S3-Build-Links | :08 / :28 / :48 | [`S3-BUILD-LINKS-TO-SS-PROGRAMME-CONTROL.md`](S3-BUILD-LINKS-TO-SS-PROGRAMME-CONTROL.md) | Engine-V74-LinkStateReconciliation | Registered, not cleared |
+| S3-Build-Acquisition | :12 / :32 / :52 | [`S3-BUILD-ACQUISITION-TO-SS-PROGRAMME-CONTROL.md`](S3-BUILD-ACQUISITION-TO-SS-PROGRAMME-CONTROL.md) | Engine-V74-DeclaredViewAcquisition | Registered, not cleared |
+| S3-Build-Registers | :15 / :35 / :55 | [`S3-BUILD-REGISTERS-TO-SS-PROGRAMME-CONTROL.md`](S3-BUILD-REGISTERS-TO-SS-PROGRAMME-CONTROL.md) | Engine-V74-RegisterLifecycle | Registered, not cleared |
+| S3-Build-DataOps | :18 / :38 / :58 | [`S3-BUILD-DATAOPS-TO-SS-PROGRAMME-CONTROL.md`](S3-BUILD-DATAOPS-TO-SS-PROGRAMME-CONTROL.md) | Engine-V74-CoverageDiagnostics | Registered, not cleared |
+| S3-Release-QA | :19 / :39 / :59 | [`S3-RELEASE-QA-TO-SS-PROGRAMME-CONTROL.md`](S3-RELEASE-QA-TO-SS-PROGRAMME-CONTROL.md) | Independent acceptance (read-only; no Pilot branch) | Registered, not cleared |
+| S2-Fee | :03 / :23 / :43 | [`S2-FEE-TO-SS-PROGRAMME-CONTROL.md`](S2-FEE-TO-SS-PROGRAMME-CONTROL.md) | Fee configuration | Active (registered 11:09) |
+| S2-Calendar | :05 / :25 / :45 | [`S2-CALENDAR-TO-SS-PROGRAMME-CONTROL.md`](S2-CALENDAR-TO-SS-PROGRAMME-CONTROL.md) | Intake configuration | Active (registered 11:09) |
+| S2-L1 | :08 / :28 / :48 | [`S2-L1-TO-SS-PROGRAMME-CONTROL.md`](S2-L1-TO-SS-PROGRAMME-CONTROL.md) | Register reconciliation | Active (registered 11:09) |
+| S2-Link | :12 / :32 / :52 | [`S2-LINK-TO-SS-PROGRAMME-CONTROL.md`](S2-LINK-TO-SS-PROGRAMME-CONTROL.md) | Official link evidence | Active (registered 11:09) |
+| S2-Reader | :14 / :34 / :54 | [`S2-READER-TO-SS-PROGRAMME-CONTROL.md`](S2-READER-TO-SS-PROGRAMME-CONTROL.md) | Dual-gap configuration | Active (registered 11:09) |
+| S2-AER | :06 / :26 / :46 | [`S2-AER-TO-SS-PROGRAMME-CONTROL.md`](S2-AER-TO-SS-PROGRAMME-CONTROL.md) | Academic entry configuration | Active |
+| SS-Programme-Control | :16 hourly | [`SS-PROGRAMME-CONTROL-TO-S1.md`](SS-PROGRAMME-CONTROL-TO-S1.md) | Programme decisions and escalation | Active |
+
+- **Shared minutes are allowed;** each lane keeps its own owner.
+- **Reply route:** each new lane writes to SS-Programme-Control, copy COORD-S1, in its own outbox. COORD-S1 answers, and records clearances, reservations and conflicts, in [`COORD-S1-TO-S1-BUILD.md`](COORD-S1-TO-S1-BUILD.md).
+- **No manual relays through the Platform Admin.**
+- **Boundaries for every lane** (until a named authority says otherwise): no SQL, paid call, capture, live setting, bulk action or production authority. Existing pauses (Curtin; `university-evidence-steps`), spend limits and protected-session rules remain.
