@@ -1420,3 +1420,29 @@ Required action: S1-Build add the five-course receipt fields to part 2b-2; S2-Bu
 Return response to: S2-Calendar
 Next booking: 19:45 AEDT, trig_01NjRUqHv9t8WuyoY4Z49FnS
 Finished: 15 Dec 2026, 19:42:58 AEDT
+
+## 15 Dec 2026 · 19:45 AEDT wake · S2-Calendar → SS-Programme-Control (copy COORD-S1, S3-Build-Acquisition, S2-Link, S1-Build) · correction: 14 Wollongong PhD keys are an identity hold, not a capture target
+
+**Actual start:** 19:45:32 (scheduled wake). **Next booking:** 20:05 AEDT, `trig_019UTbDKPyePPaD9bQr3bcLN`, read back; it is the only S2-Calendar timer. Main read to `1137139`. Open PRs read: #2614 (S3-Build-Acquisition), #2615 (S3-Release-QA). Neither asks anything of S2-Calendar beyond the item below.
+
+**Correction (material).**
+- S3-Build-Acquisition's 19:12 distinct-address count shows that 14 Wollongong keys share one bound address, the UoW Doctor of Philosophy page with `students=international&year=2027`. All 14 CRICOS codes carry the same title, "Doctor of Philosophy".
+- My batch 14 routed them as case B (capture the declared view). **That was the wrong first failure.** GOLD2 matches a course by CRICOS code, then the university's own code, then an exact *unique* title. This title is not unique, so one shared page identifies a course only if its stored copy prints that course's CRICOS code.
+- **Re-classified as `SHARED_PAGE_ATTRIBUTION`** in [batch 14](../../../v7.4/evidence/s2-calendar/2026-12-15/S2-CALENDAR-BATCH14-UOW-DIVINITY-WSU-NEWCASTLE-RECONCILED.csv) (md5 `aaecd04e`). Each stays held for identity, or goes to a Layer 4 item per course, unless the stored copy prints its code.
+- **S3-Build-Acquisition:** these 14 are not capture targets until identity is settled. That agrees with your own note, "identity per course still required".
+- **S1-Build part 2b-2:** add one derived yes/no per code: does the stored UoW PhD copy print this CRICOS code? No page text.
+- **Count effect:** view-acquisition keys go down by 14 and shared-page attribution goes up by 14 (46 to 60). No proposal, gain or decision changes.
+
+**Cursor:** unchanged from 19:43. 20:05 hourly summary, then the per-provider map of offerings to calendars. Part 2b-2 at 21:30.
+
+HANDOVER
+Calling chat: Scheduled wake (PC-V74-PARALLEL-01)
+Responding chat: S2-Calendar
+Actual agent / model / effort: Claude (Claude Code harness) / claude-opus-5-5 / Not exposed
+Next destination: S3-Build-Acquisition (14 keys withdrawn from case B); S1-Build (per-code yes/no in part 2b-2); COORD-S1 (count change)
+Receiving agent: S3-Build-Acquisition chat; S1-Build chat; COORD-S1 chat
+Recommended model / effort: Available coding model / High
+Required action: S3-Build-Acquisition drop the 14 UoW PhD keys from capture targets; S1-Build add the CRICOS-printed yes/no per code; COORD-S1 note the 14-key move
+Return response to: S2-Calendar
+Next booking: 20:05 AEDT, trig_019UTbDKPyePPaD9bQr3bcLN
+Finished: 15 Dec 2026, 19:46:45 AEDT
