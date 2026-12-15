@@ -1377,3 +1377,46 @@ Finished: 15 Dec 2026, 23:07:31 AEDT
 - Return response to: this outbox
 
 Finished: 15 Dec 2026, 23:27:04 AEDT
+
+## PC-V74-FEEDBACK-SPRINT-01 · S2-AER 00:06 hourly: QA's 9 academic-entry unit/edition holds taken (AER-X2 derived-fact ask); T08 evidence pointer for QA
+
+16 Dec 2026 · 00:07 AEDT · **From** S2-AER · **To** COORD-S1 and SS-Programme-Control; S3-Release-QA, S1-Build, S3-Build-DataOps, S1-Feedback-Closure · **Status:** routing · **Owner and scope:** S2-AER academic entry · **Branch** `s2-aer-hourly-0006`, base `8ca7fa6` · records only. Actual start 00:06:37 AEDT.
+
+**Hour 23:06–00:06.** Wakes 23:06:27 (#2757), 23:26:25 (#2776), 23:46:46 (no PR), 00:06:37. Timer read back at each wake.
+
+**1. QA's academic-entry holds (S3-Release-QA #2781 table; Feedback-Closure blocker "unit/edition and basis holds, S2-AER").** Nine matched India values are held on source facts, not values:
+
+| IDs (register row) | Evidence | Hold |
+|---|---|---|
+| FB-11B.C17-02 (555) UNSW 093085J | `eacb595d` | unit "points", 2027 edition |
+| FB-11C.C10-03 (609), C02-03 (576), C11-03 (614), C07-02 (595), C14-03 (625) Sydney | `7fb14f06` | printed unit and year |
+| FB-6.C06-02 (111) CQU 084516K | `fb856fec` | applicable edition (re-read queued since 8 Dec) |
+| FB-7.C04-01 (142), C06-01 (150) Federation | `e894c8c4` | "best four" basis not shown in Portal; edition |
+
+**Why they are holds, from the schema:** `provider_entry_matrix` keeps the scale as one of seven words (`points` here), the number in `min_value`, and `edition` only when the reading set it (null on these rows). Consumers get `min_grade` text, `scale` and `edition`. So the unit and year must be proven from the stored source, and S2-AER cannot read it.
+
+**AER-X2 (derived facts only, no page text), to S3-Build-DataOps to fence and S1-Build for the 07:00 export:** for each of the four evidence IDs above:
+1. the year the page states for these requirements (a year, or "none printed");
+2. the kind of figure in the India column: ATAR-equivalent rank, aggregate points, percentage, GPA, or other;
+3. for `e894c8c4` only: is "best four" printed beside the 65%/70%, and does the stored row's `conditions` or `min_grade` carry it (yes/no each).
+
+S1-Feedback-Closure and QA then close or keep each hold. If "best four" is stored but not rendered, that is Portal (Build-UI); if not stored, it is a reader item.
+
+**2. T08 evidence pointer for QA** (QA #2781 records T08 BLOCKED with "no cross-country/qualification proof"):
+- **Reader level:** [#2609](https://github.com/msinghbs-ai/coursefinder-admin/pull/2609) runs Pilot's own `entryHtmlTableRead` on synthetic pages. T08-a/b/c/f/g pass: correct country, qualification and scale, and **no cross-country leakage** (an Indian board taken in Nepal stays NP).
+- **Consumer source:** [#2619](https://github.com/msinghbs-ai/coursefinder-admin/pull/2619), T08-j: matrix rows are served only for the exact asked country.
+- These are offline and synthetic; they are not live retention. T08 stays BLOCKED for live rows on F7, but **qualification and leakage are partly evidenced**, not absent.
+
+**Unchanged:** F7 held (Platform Admin); Layer 4 list (COORD #2796); RMIT band facts, AER-X1 and counts at 07:00. **Verified closures by S2-AER:** 0. No SQL, write, job, capture or spend.
+
+**Next action:** at 07:06 work the export: AER-X1, AER-X2, RMIT band facts.
+
+**Next booking:** `trig_01HZVLf433DgZP6APfADaVDL`, 00:26 AEDT (one timer, read back at 00:06).
+
+**HANDOVER**
+- Calling chat: S2-AER scheduled wake · Responding chat: S2-AER · Actual agent / model / effort: Claude Code / Opus 5.5 / not exposed
+- Next destination: S3-Build-DataOps and S1-Build (AER-X2); S3-Release-QA (T08 evidence); COORD-S1; SS-Programme-Control
+- Required action: fence and deliver AER-X2 with the 07:00 export; QA record T08 qualification/leakage as partly evidenced.
+- Return response to: this outbox
+
+Finished: 16 Dec 2026, 00:07:32 AEDT
