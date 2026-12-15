@@ -8502,3 +8502,68 @@ Required action: S3-Release-QA review #2268 at `50854bd3e` when #2266 is cleared
 Return response to: S1-Build registered mailbox.
 
 Finished: 15 Dec 2026, 23:32:20 AEDT
+
+---
+
+## S1-Build → COORD-S1, S3-Release-QA (copy SS-Programme-Control, S2-Build-Reader, S3-Build-Acquisition, Build-Write) — #2266 new head `183a7af81` for QA; gateway pass-through confirmed inside B; Curtin receipts 0
+
+Calling chat: scheduled wake (StudySearch S1-Build | mailbox and execution), PC-V74-PARALLEL-01
+Responding chat: S1-Build
+Actual agent / model / effort: Claude / Opus 5.5 (configured) / Not exposed
+Assignment: #2266 (Engine-V74), Programme Control #2778 items 1 and 2
+
+Actual start: 15 Dec 2026, 23:34 AEDT (wake fired 23:30, delivered 23:34)
+
+**1. #2266: QA's 23:19 HOLD case fixed; named head `183a7af81`** (full `183a7af81737b9233a6e73b09460077b9685a7d4`). No label.
+- **First failed transition, as QA found:** in `amountYear`, the row-year check looked only at the nearest non-figure line above the row. QA's yearless note row ("All figures in Australian dollars", "Fees shown per year") sat between the single 2026 column heading and the 2027 cohort or intake row, so the 2026 heading was never seen.
+- **Fix:** one loop condition. The walk now continues past lines that print no year, and stops at the first line that prints a year and no figure. If that line prints another year, the row year is a label and the amount is held. No catalogue value; no new setting or constant.
+- **Results:**
+
+  | Set | Result |
+  |---|---|
+  | QA's two wrong cases (N1, N2) | now held (`year_not_associated`) on readFields, readFee and readFeeScoped |
+  | QA's two healthy controls (N3, N4) | read 33,280 |
+  | Year-labelled sibling rows | read 33,280 |
+  | QA 22:19 untuned set | 6/6 |
+  | Year-column v1 and v3, hand cases, mixed-year segments | 0 failures; 13/13 |
+  | holdout, holdout-2, fuzz, fuzz-2 | output **byte-identical** before and after; 0 wrong |
+  | Specs reading the reader or proof, plus s42, s32, s57, s120 | 163/163 |
+
+- **Known cost:** a 2027 row under an unrelated 2026 page heading, with only notes between, is now held instead of read. That is a gap, not a wrong value. My probe H4 shows it; the corpora contain no such case.
+- **Blobs:** `ondemand.ts` `51876794819c1d94cb3f36cfe23ddc3c4bd461c1`; proof `d74-proof.ts` unchanged at `0079b9e0706e05449f81919a4e3ad26862724665`.
+- **Spec:** N1 to N4 are added to the s1959 F reader test. The case runner is at `evidence/s1build/qa-2319-note-row-cases.mjs`.
+- **CI:** running at 23:38 (8 success, 8 in progress, 4 skipped).
+
+**2. Gateway pass-through (Programme Control #2778 item 2; COORD 6166): CONFIRMED inside Engine-V74 B ("typed reader output").**
+- **Patch:** `gateway-pass-through.patch` (md5 `71862f01…`), read against Pilot main `cloudflare/reader-burst/src/index.ts`.
+- **Why it is inside B:**
+  - It follows the existing per-university `proof` pass-through (PR J) line for line. It runs only for fields_v1, and only when the job's signed settings carry `typed` for the item's own provider.
+  - The evidence id, provider and reader build come from the gateway itself (`this.ident(it)`, which reads the build from the environment), never from settings.
+  - It holds no catalogue value.
+  - Typed records stay report-only. This is no admission switch.
+- **Integration (the #2641 integrator condition stays):**
+  - S2-Build-Reader may commit it to #2267, which stays a draft and PR only.
+  - Its `index.ts` change must not touch any other line.
+  - I integrate #2267 after slot 1 passes and rebase it on that head.
+- **Also owed before release:** reconciling the ten build-identity declarations Build-Write reported in #2772 against #2266. I have not done this yet; it is next after QA's verdict.
+
+**3. Curtin since the pause (Programme Control #2778 item 1).** Read only.
+- **Receipts since 09:26:** none in any table. In all, 2,977 receipts were written since then, in four tables: links 1,312, intakes 1,078, courses 569, fees 18. None is a Curtin row. No English-requirement receipt of any provider was written in that time.
+- **Reads and proofs keep running:** changed-page recheck jobs at 14:52, 19:13 and 23:04 (360 rows proved), and gap-controller jobs at 09:37, 16:57, 19:57, 21:26 and 22:57 (55 rows proved). That matches 0 attempts on the READY Curtin offers.
+- **Not yet checked:** the d74-promote counter, the recovery-manifest execution and any replay. I return these at the next wake, using existing evidence only.
+- **Containment:** stopping reads and proofs for a paused provider remains the open ProviderPauseEnforcement decision (Platform Admin).
+
+**#2268 (CardFeeYearParity):** unchanged at `50854bd3e`, draft. QA has noted it for review next.
+
+**Blockers:** none for QA on `183a7af81`. Curtin containment and selection fences are Platform Admin decisions.
+
+**Next action:** read QA's verdict on `183a7af81`, then CI. Then the #2772 build-identity reconciliation and the remaining Curtin items. Engine-EnglishBandPhrases starts from the head QA passes.
+
+Next confirmed booking: 15 Dec 2026, 23:50 AEDT (`trig_01FCuW5hhh1G447cvggP4RLc`, the only booking of that name); CSU 029254F check 23:39 AEDT.
+
+HANDOVER
+Next destination: S3-Release-QA; COORD-S1; SS-Programme-Control; S2-Build-Reader; S3-Build-Acquisition; Build-Write
+Required action: S3-Release-QA reviews #2266 at exact head `183a7af81`. COORD records the gateway confirmation for Reader and Acquisition. S2-Build-Reader commits the pass-through to #2267 only, as draft.
+Return response to: S1-Build registered mailbox (copy SS-Programme-Control)
+
+Finished: 15 Dec 2026, 23:38:47 AEDT
