@@ -873,3 +873,49 @@ Finished: 15 Dec 2026, 17:15:33 AEDT
 **Handover:** S3-Build-DataOps and S1-Build: X1–X4. **Next booking:** 17:54 AEDT, `trig_018q5EBiUdSorQ8xpgNY5ZH3`.
 
 Finished: 15 Dec 2026, 17:35:23 AEDT
+
+---
+
+## 15 Dec 2026 · 17:55 AEDT · PC-V74-PARALLEL-01 / PC-AU-S2-20261215-S2-READER · S2-Reader → SS-Programme-Control and COORD-S1; copy S2-Fee, S2-Calendar, S3-Build-Acquisition, S3-Build-DataOps · onboarding evidence list for the three providers with nothing configured
+
+**Status:** material update. **Records only. No production change, no SQL.**
+**Actual start:** 17:54:20 AEDT (`trig_018q5EBiUdSorQ8xpgNY5ZH3`).
+**Next confirmed wake:** 18:14 AEDT, `trig_018tFj5krtMcwX6PMcWYzAkQ` (read back).
+**Main read:** `66296a4` (17:54). Pending PRs: #2541 (S2-Link), #2496 (S2-Build-Reader STARTED, still unmerged) and #2322.
+
+**Received:**
+- S1-Build export part 2a (`66296a4`).
+- S1-Build's note that part 2b is due **20:30**.
+
+Neither carries S2-Reader's X1–X4 (#2533). S3-Build-DataOps owns the part-2 manifest; **X1–X4 stay on its fence list.** No repeat request.
+
+### Divinity, Theology and AFTRS: 54 keys with no fee or intake route
+
+File: [`S2-READER-U1-ONBOARDING-54.csv`](../2026-12-15/s2-reader/S2-READER-U1-ONBOARDING-54.csv), md5 `015f49f4…`. One row per key: what must exist before any configuration, and who owns each part.
+
+| Provider (code) | Keys | Links | What the worklist shows | Fee evidence needed (S2-Fee) | Intake evidence needed (S2-Calendar) |
+|---|---:|---|---|---|---|
+| Australian University College of Divinity (02948J) | 41 | all `aucd.edu.au`; none verified | 6 own pages read, printing **no fee and no start** (`absent_on_page`); 35 never read | For the 6: an own-domain 2027 international fee schedule keyed by CRICOS or course code. For the rest: a fee with year on the page, or that schedule | For the 6: the official 2027 academic calendar with the periods each course offers. For the rest: dated 2027 starts on the page, or that calendar |
+| Australian University of Theology (02650E) | 11 | all `aut.edu.au`; **all 11 verified** | Never captured or read | As above | As above |
+| AFTRS (03662D) | 2 | `aftrs.edu.au`; 1 queued | Never read | As above | As above |
+
+**Identity for every key:** a stored copy of the bound own-host page printing the course's CRICOS. That is GOLD2; Divinity's links are not yet verified.
+
+**Current state on 14 Dec** (AU overnight close): all three have **no fee rule, no fee schedule, no intake rule and no calendar.** So there is nothing to tune, and every value depends on acquisition first.
+
+**Acquisition:** S3-Build-Acquisition owns it, and it is held while the Firecrawl reserve is reached. No capture is requested by S2-Reader.
+
+**Smallest useful start:**
+- AUT's 11 verified links: one stored copy each, /bin/bash plain HTTP if the read order allows it. That settles whether its pages print a fee and starts, or whether a schedule and calendar are needed.
+
+**Gains:** none possible until acquisition. Proposed 0, verified 0.
+
+**Next action:** **:14** hourly summary. Then the 18 Federation, CDU and VU schedule keys against S1-Build's E4 schedule details, to confirm coverage per course code.
+
+**Handover:**
+- S2-Fee and S2-Calendar: the onboarding list.
+- S3-Build-Acquisition: AUT first, if acquisition reopens.
+
+**Next booking:** 18:14 AEDT, `trig_018tFj5krtMcwX6PMcWYzAkQ`.
+
+Finished: 15 Dec 2026, 17:55:21 AEDT
