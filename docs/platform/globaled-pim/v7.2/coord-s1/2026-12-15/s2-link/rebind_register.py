@@ -39,6 +39,18 @@ for r in csv.DictReader(open(CAL+'S2-CALENDAR-BATCH14-UOW-DIVINITY-WSU-NEWCASTLE
         u=r['link_sample'] or r['intake_source_url']
         k='NON_COURSE_PAGE' if '/news/' in u else 'LEGACY_FINDER' if 'documents.uow.edu.au' in u else 'VARIANT_PAGE' if r['snapshot_reason']=='CAPTURE_VARIANT_MISMATCH' else 'EARLIER_EDITION'
         src.append(('S2-Calendar batch 14',r['course_uuid'],r['cricos'],r['university'],u,k))
+for r in csv.DictReader(open(CAL+'S2-CALENDAR-BATCH15-REMAINDER-RECONCILED.csv',encoding='utf-8-sig')):
+    if r['owner'].startswith('S2-Link'):
+        u=r['link_sample'] or r['intake_source_url']
+        k='NON_COURSE_PAGE' if 'insight.' in u else 'VARIANT_PAGE' if 'VARIANT' in (r['snapshot_reason']+r['first_failed_transition']) else 'EARLIER_EDITION'
+        src.append(('S2-Calendar batch 15',r['course_uuid'],r['cricos'],r['university'],u,k))
+for fn,label in [('S2-CALENDAR-BATCH3-MELBOURNE-RECONCILED.csv','S2-Calendar Melbourne batch 3'),('S2-CALENDAR-BATCH6-RMIT-RECONCILED.csv','S2-Calendar RMIT batch 6'),('S2-CALENDAR-BATCH9-MONASH-RECONCILED.csv','S2-Calendar Monash batch 9')]:
+    for r in csv.DictReader(open(CAL+fn,encoding='utf-8-sig')):
+        if 'S2-Link' not in r['owner']: continue
+        ft=r['first_failed_transition']+' '+r['snapshot_reason']
+        u=r['link_sample'] or r['intake_source_url']
+        k='VARIANT_PAGE' if 'VARIANT' in ft else 'BINDING_MISSING' if 'BINDING_MISSING' in ft else 'COPY_NOT_BOUND_LINK' if 'OLD_DOMAIN_COPY' in ft else 'EARLIER_EDITION'
+        src.append((label,r['course_uuid'],r['cricos'],r['university'] if 'university' in r else {'Melbourne':'The University of Melbourne (UniMelb)','RMIT':'RMIT University (RMIT)','Monash':'Monash University'}[label.split()[1]],u,k))
 # single keys routed in mailbox entries (no file): S2-Calendar 13:07 and 18:26, Griffith link bound to the domestic view
 for cid,c,uni,url in [('3a1aec4c-465a-40a5-9acb-eb9881286d5f','049312B','Griffith University','https://www.griffith.edu.au/study/degrees/bachelor-of-forensic-science-1264?location=dom')]:
     src.append(('S2-Calendar mailbox 13:07/18:26 (domestic-view link)',cid,c,uni,url,'NON_INTERNATIONAL_LINK'))
@@ -56,6 +68,7 @@ for x in by.values():
     if 'Canberra' in x['university']: cls,own='EXCLUDED_CANBERRA','S1-Build'
     elif 'Curtin' in x['university']: cls,own='EXCLUDED_CURTIN_PAUSED','held'
     elif fl & {'NON_COURSE_PAGE','LEGACY_FINDER'}: cls,own=sorted(fl & {'NON_COURSE_PAGE','LEGACY_FINDER'})[0],'S2-Link; Platform Admin remediation decision'
+    elif 'COPY_NOT_BOUND_LINK' in fl: cls,own='COPY_NOT_BOUND_LINK','S3-Build-Acquisition (copy read is not the bound link); S2-Link confirms the binding'
     elif 'NON_INTERNATIONAL_LINK' in fl: cls,own='NON_INTERNATIONAL_LINK','S2-Link; the bound address selects the domestic view'
     elif 'VARIANT_PAGE' in fl: cls,own='VARIANT_PAGE','S2-Link; the read page is another variant (e.g. a double degree)'
     elif 'BINDING_MISSING' in fl: cls,own='BINDING_MISSING','S2-Link'
