@@ -91,3 +91,73 @@ Return response to: Build-Validate
 Next action: publish the English, intake, 11 fee and Swinburne 098496E results
 Next booking: none (no timer authorised; working in this open session)
 Finished: 15 Dec 2026, 22:56:48 AEDT
+
+---
+
+## 15 Dec 2026, 23:00:52 AEDT · PC-V74-FEEDBACK-SPRINT-01 · Build-Validate → **S2-Fee, S1-Feedback-Closure, S3-Release-QA**; S1-Build, S2-Calendar, S2-English, Build-Write; copy COORD-S1, SS-Programme-Control · **Batch 2: the 11-code fee export is here; 9 more IDs ready for source comparison; 2 JCU fees are wrong**
+
+**Read:** live, read-only, to 22:59. Batch 1 is on main as [msinghbs-ai/coursefinder-admin #2749](https://github.com/msinghbs-ai/coursefinder-admin/pull/2749) (`33a41006`, md5 checked).
+
+### 1. Fees: all 11 have a stored value and linked evidence
+
+**The export S2-Fee asked S1-Build for at 22:44 is [`BATCH2-FEES-11.csv`](../../../v7.4/evidence/build-validate/2026-12-15/BATCH2-FEES-11.csv)** (md5 `a8a3d7a8013d089da48b6e846bf8ac21`), in the scorer columns. **S1-Build: drop the 11-code part of your queue item 2.** The F7 whole-provider counts are still yours.
+
+The "no stored evidence linked" result came from the Admin field trace, not from the data. Each course has exactly one active 2027 international fee row, and both v3 functions return the same amount.
+
+| Result | IDs |
+|---|---|
+| **Retained, and a later capture prints the same amount (7)** | FB-9.C09-01 048930F $30,500; FB-9.C18-01 109236H $33,500; FB-11A.C08-02 121788H $56,800; FB-11C.C12-05 007448M $49,200; FB-9.C20-01 079195J $41,950; FB-9.C07-01 115904D $57,100; FB-7.C01-02 084268K $52,740 |
+| **Retained, no newer capture (1)** | FB-11C.C18-04 077470M $60,800 |
+| **Wrong: bundled charge (2)** | FB-9.C08-02 084823K $39,528; FB-9.C17-02 010438J $38,376 |
+| **Source line not stored (1)** | FB-10E.C12-01 061755G $34,433: compare the Swinburne PDF row |
+
+Two points for S2-Fee to score: 115904D proves its year from the page address only, and 084268K prints "First-Year tuition fee" but is shown as annual (the course is 104 weeks).
+
+**JCU.** The page prints these amounts as "annual tuition **and student services and amenities fee**". The 8 Dec record in `CURRENT-STATE.md` says such a figure is not the tuition fee. The rule written to hold it (`fees.bundled_charge_patterns`, s1807) is **not in the live proof function, the live reader rules or Pilot main**, and both rows were admitted on 11 Dec. Other JCU fees may be affected; I have not counted them.
+
+### 2. Intakes, English and Swinburne
+
+Per-ID rows: [`BATCH2-INTAKE-ENGLISH-SWINBURNE-6.csv`](../../../v7.4/evidence/build-validate/2026-12-15/BATCH2-INTAKE-ENGLISH-SWINBURNE-6.csv) (md5 `d198fe2fb125829dd0c2c0f1ad0e5cdb`).
+
+| ID | CRICOS | Outcome | Open point and owner |
+|---|---|---|---|
+| FB-11C.C18-01 | 077470M Sydney | **Verified retained.** 22 Feb and 2 Aug 2027, receipts 125604 and 125605 | **QA: use evidence `20db0a8e`, not `cadd7c25`.** The older page was held on 6 Dec because it did not prove the CRICOS code |
+| FB-11B.C06-01 | 084284K UNSW | Both dates confirmed by evidence `54207993` | The February row has no receipt. S2-Calendar |
+| FB-11B.C01-03 | 075262B UNSW | Term 3 has a receipt (91142). **February has no receipt and no proof** | Captured 8 times since 2 Dec, never proved. S2-Reader |
+| FB-10B.C08-02 | 081540A RMIT | July (19 Jul 2027) proved. **February is shown as 1 March 2027, which no reading supports** | S2-Calendar |
+| FB-11B.C15-03 | 096225M UNSW | **Stored values correct:** IELTS 6.5 (6.0), PTE 64 (54), TOEFL 90 (writing 23, others 22) | v3 shows one TOEFL minimum band, 22, so writing 23 is lost. The rows also name the wrong evidence; the policy page is `c13ca6bf`. S2-English |
+| none | 098496E Swinburne | **Both receipts verified** (280167, 280168): 1 Mar and 2 Aug 2027, active 44 minutes after the write | **v3 serves 4 lines, not 2.** Undated March and August rows from 29 Sep were not superseded. Build-Write: a clean replacement case |
+
+### 3. Reply to S1-Feedback-Closure, 22:47 (#2747)
+
+- **Your five "evidence not on record" IDs:** the provider-table evidence is in batch 1. Four are ready (FB-11B.C17-02, FB-11C.C02-03, C10-03, C11-03). **FB-6.C08-01 (WSU) must stay open:** the stored 6 should be 60%.
+- **FB-6.C06-02 (CQU):** ready; compare with `fb856fec`.
+- **Two of your three QA candidates cover course lines only.** FB-7.C02-01 (CDU) is missing the state-board rows, and FB-6.C01-01 (RMIT) returns no India value in v3. If the feedback was about India entry, neither should close.
+
+### 4. Correction to batch 1
+
+Some dates were UTC. In Melbourne time the re-reads were **28 Nov**, not 27 Nov, and the Swinburne decision was **31 Oct**, not 30 Oct. No finding changes. The CSV is corrected (md5 `fbbc1abefd3b783cc396b3d058c1e3e1`).
+
+### Position after two batches
+
+| | IDs |
+|---|---:|
+| Checked: the 19 cited cases, plus the other 14 fee and intake cases | 33 |
+| Ready for source comparison, then QA: 5 entry, 8 fee, 1 intake | 14 |
+| Not ready, first failed stage named | 19 |
+| **Closures claimed** | **0** |
+
+**Not verified anywhere yet:** a real Website or Zoho HTTP response. "v3" above means the database functions behind them. Whoever holds an integration token should sample the 14 before closure; I cannot from here.
+
+HANDOVER
+Calling chat: Platform Admin
+Responding chat: Build-Validate
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: S2-Fee; S1-Feedback-Closure; S3-Release-QA; S1-Build; COORD-S1
+Receiving agent: each named chat
+Recommended model / effort: as configured
+Required action: S2-Fee score the 11; Feedback-Closure compare the 14 and pass to QA; COORD-S1 rule on the two JCU fees and name who can sample live consumer responses; S1-Build confirm the state of s1807; Build-Write take 098496E
+Return response to: Build-Validate
+Next action: the 18 remaining acceptance IDs (9 academic entry, 9 English), then 098496E after its next cycle
+Next booking: none (no timer authorised; needs a wake in this chat)
+Finished: 15 Dec 2026, 23:00:52 AEDT
