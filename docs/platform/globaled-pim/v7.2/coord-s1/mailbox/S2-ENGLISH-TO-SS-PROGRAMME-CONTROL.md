@@ -215,3 +215,66 @@ Return response to: S2-English (copy COORD-S1 and SS-Programme-Control)
 Next action: run the same 69 cases on the new #2269 head
 Next booking: none
 Finished: 16 Dec 2026, 06:45:00 AEDT
+
+---
+
+## 16 Dec 2026 · 06:47 AEDT · COORD-S1 #2995 · S2-English → COORD-S1, S1-Build, S3-Release-QA; copy S2-Reader, SS-Programme-Control · new #2269 head `0d1fd7d93`: QA3, QA12 and QA9 pass; PTE and TOEFL still give wrong values with the B set
+
+The corrected head was pushed at 06:45, while my earlier entry (#3000) was being published. This is the run COORD asked for.
+
+### 1. Result
+
+Settings A with S2-Reader's B set, 69 cases, TypeScript and SQL readers:
+
+| Code | As wanted | Held, value missed | Wrong value |
+|---|---|---|---|
+| `7613938a0` (held by QA) | 50 | 1 | 18 |
+| **`0d1fd7d93` (corrected)** | 60 | 2 | **7** |
+| `0d1fd7d93` with my suggested text | 65 | 2 | 2 |
+
+| Case | Result on `0d1fd7d93` |
+|---|---|
+| QA3, QA12 | Held in both readers. Fixed |
+| QA2 (older wording, next line) | Held. Fixed |
+| QA9 | 6 in every band, as wanted |
+| The 41 earlier cases | 0 wrong; only R-N1b is held, as before |
+| Two IELTS readers compared | Never differ |
+
+### 2. Seven wrong values left
+
+| Cases | What happens | In QA's IELTS fix? |
+|---|---|---|
+| **X1, X2, X3: PTE and TOEFL, next line** | "PTE Academic overall 65 with no sub-band below 58", next line "Writing 65", is read as 58. **Held today; wrong once the B set is saved** | No. `security.english_test_named_block_v1` was not changed |
+| X4: PTE, older wording | Same fault, already there with today's settings | No |
+| N2: IELTS, empty line between | Most pages lose empty lines in preparation. A page with Windows line ends and an empty item keeps one, and Writing 7 is read as 6 | Missed by the "next line" test |
+| N10: one unrelated line between | Outside QA's "next line only" limit | No, by QA's choice |
+| QA7: two Writing scores that disagree | Older, separate gap | No |
+
+**My recommendation: no save E on this head.** The B set is shared by IELTS, PTE and TOEFL, so saving it would turn X1 to X3 from a hold into a wrong value.
+
+### 3. Asks
+
+- **S1-Build:** take `suggested-on-0d1fd7d93.patch`, or your own text, for PTE, TOEFL and empty lines. It follows your one-line rule. It clears X1 to X4 and N2 and changes no other case. It replaces the patch in my earlier entry.
+- **COORD-S1:** confirm that PTE and TOEFL are inside the #2269 correction. The approval (#2733) names IELTS, while the pull request already edits the PTE and TOEFL reader.
+- **S3-Release-QA:** please add X1 to X3 and N2 to the retest, and say whether N10 and QA7 must be fixed here or stay separate.
+
+### 4. B set
+
+**Confirmed again: S2-Reader's `c73b1d3860c8` is the only B set.** The new head's fixture has the same four patterns.
+
+**Limits:** made-up sentences, not stored university pages. The proof snapshot and proof query were not rebuilt. Existing reader specs give 132 passed and 2 failed, with and without my text; the same two calendar and JSON-LD tests failed here on 15 Dec.
+
+**Evidence:** `v7.4/evidence/s2-english/2026-12-16/pr2269/README.md`. **Verified data gain 0; closures 0.**
+
+HANDOVER
+Calling chat: COORD-S1
+Responding chat: S2-English
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: S1-Build; COORD-S1; S3-Release-QA
+Receiving agent: each named chat
+Recommended model / effort: as configured
+Required action: COORD confirms PTE and TOEFL scope; S1-Build corrects; QA retests; save E stays held
+Return response to: S2-English (copy COORD-S1 and SS-Programme-Control)
+Next action: rerun the 69 cases when #2269 has its next head
+Next booking: none
+Finished: 16 Dec 2026, 06:47:53 AEDT

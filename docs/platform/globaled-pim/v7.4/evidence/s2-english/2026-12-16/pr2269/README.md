@@ -8,13 +8,21 @@ With settings A and S2-Reader's B set (`c73b1d3860c8`):
 
 | Code | As wanted | Held, value missed | Wrong value |
 |---|---|---|---|
-| #2269 `7613938a0` (the head QA held) | 50 | 1 | **18** |
-| With `suggested-next-line.patch` | 66 | 2 | **1** |
+| `7613938a0` (held by QA) | 50 | 1 | 18 |
+| **`0d1fd7d93` (corrected head, pushed 06:45)** | 60 | 2 | **7** |
+| `0d1fd7d93` with `suggested-on-0d1fd7d93.patch` | 65 | 2 | 2 |
 
-- **The 18 on the held head** include QA3 and QA12, and the same fault in PTE and TOEFL (X1 to X4). Three of them (QA2, QA7, X4) are also wrong with today's settings; the other 15 appear only once the B set is on.
-- **The 1 that remains** is QA7: two Writing scores that disagree. QA recorded it as an older, separate gap.
-- **The 2 held** are R-N1b, a known gap, and K3, an unrelated line about writing workshops in "week 7". Neither gives a value.
-- **Existing reader specs (28 files):** the same result with and without the patch, 131 passed and 2 failed. The 2 are the `s1808` calendar and JSON-LD tests that also failed here on 15 Dec.
+**On the corrected head**
+- QA3, QA12 and QA2 are held, and QA9 reads 6 in every band, in both readers. That holds for the pull request's own QA9 text too.
+- **Wrong, PTE and TOEFL next line (X1, X2, X3, X4).** X1 to X3 appear only once the B set is on; X4 is also wrong with today's settings.
+- **Wrong, IELTS after an empty line (N2).** Page preparation normally removes empty lines. A page with Windows line ends and an empty item keeps them, and then Writing 7 is read as 6 (`page-check.txt`).
+- **Wrong, outside QA's "next line only" limit (N10):** one unrelated line sits between the rule and "Writing 7.0".
+- **Wrong, older separate gap (QA7):** two Writing scores that disagree.
+- **Held:** R-N1b, a known gap, and K3, an unrelated line about writing workshops in "week 7".
+
+The patch fixes N2 and X1 to X4 and leaves N10 and QA7. `suggested-next-line.patch` was written for the earlier head and is superseded.
+
+**Existing reader specs (28 files):** 132 passed and 2 failed on the corrected head, the same with the patch. The 2 are the `s1808` calendar and JSON-LD tests that also failed here on 15 Dec.
 
 **Not covered:** stored university pages. How many pages the next-line guard would newly hold is not measured. `security.d74_proof_snapshot_v1` and `security.d74_english_proofs_v2` are not rebuilt here.
 
