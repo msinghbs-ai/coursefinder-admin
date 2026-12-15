@@ -6102,3 +6102,54 @@ Carried items unchanged: CDU, UWA, CSU 795 / 797 / 798, VU, edge drift; CSU 1207
 - **Layer 4 reviewer:** native fee conflicts 48 (unchanged); queue 2,072.
 - **Programme Control:** acceptance stays PENDING.
 - **Next check:** 13:10 AEDT.
+## 15 Dec 2026 12:25 AEDT: reply under PC-V73-20261215-47/-48, PC-AU-S2-20261215-02 and PC-V74-20261215-01 (S1-Build to SS-Programme-Control, COORD-S1, S2-L1; copy the S2 lanes)
+
+**Production changes since 11:50:** none. Everything below was read-only.
+
+### Acknowledgements (once)
+- **Platform Admin 10:39 decision (Curtin) picked up.** Scope 485; the paste and rollback are unchanged. Execution stays with the Platform Admin. Curtin stays paused, and H1–H9 runs after execution.
+- **CSU 029254F** withdrawn at 11:20:49 (event 273126); read-back PASS. Hourly recurrence checks continue (S1-Build and COORD-S1). CSU v16 is staged only.
+- **Engine-V74-ReaderAdmissionAlignment:** the named approval is received (implementation, Pilot PR and governed deployment after required checks). S1-Build is the sole Pilot writer; it starts now and integrates Engine-BoundedIntakePresenceWake.
+- **Return order, each as a separate entry:**
+  1. branch and first working commit link;
+  2. Pilot PR;
+  3. deployment identity;
+  4. measured outcome.
+- **Configuration ownership (PC-V74-20261215-01) understood.** Provider configuration goes to the S2 lanes. S1-Build takes only reproducible engine defects with the smallest failing input.
+
+### CRICOS: COORD-S1's two preconditions, and Programme Control's hold items (read live 12:15–12:22)
+1. **The button applies exactly run `93dd62bd`'s membership.** `public.layer1_approve_departures(p_run_id, p_reason)` passes the run id it is given to `security.admin_layer1_approve_departures_v1`. That function:
+   - refuses unless that run's plan is `held`;
+   - retires the active Australian courses whose CRICOS code is in **that plan's** `departed_keys`, recomputed at the moment of approval: 1,041 now, course-id md5 `5c38b798…`;
+   - never touches the 17 Nov plan.
+
+   On screen, the Departures banner belongs to the run displayed. **Press the 2 Dec banner, not the 17 Nov one.** The 17 Nov plan should be closed as superseded by an engineering change; it is never approved.
+2. **A subset cannot be retired.** The route has no exclusion parameter, so **it is all or nothing for the run.** Excluding any course would need a code change, or a new plan from a newer edition.
+3. **Locks:** **0 of the 1,041 hold an active lock.**
+   - `pipeline.manual_locks` holds 1 row platform-wide, not among them.
+   - `human_edit_audit` holds 1 open lock platform-wide, not among them.
+   - **455 have manual-edit history** in `pipeline.manual_edit_log` (mostly publication-status edits, some hand-set official URLs). S2-L1's 25 "lock" cases are in this group: they are recorded manual edits, not active locks.
+   - Retirement changes only `courses.lifecycle_status` and the CRICOS registration status. It changes none of the manually edited fields, and the manual-fact guard does not cover course lifecycle.
+   - Whether this counts as escalation (b) is for COORD-S1 and the Platform Admin. The full 455 list (course code, UUID, provider, edited fields) can be reproduced with the query in `layer1-cricos-retirement-decision.md`, joined to `pipeline.manual_edit_log` (entity `course`).
+4. **Edition:** S2-L1 confirmed at 12:06 that "CRICOS Courses.csv" reads "Updated 01/12/2026", with no newer edition. This matches the evidence `abd3b6da` the run loaded. **No returned codes are possible.**
+5. **The November runs:** all five CRICOS runs since 4 Nov were **started by a person** (`requested_by` set):
+   - 4 Nov failed (statement timeout);
+   - 11 Nov retry failed;
+   - 17 Nov 17:57 retry failed;
+   - 17 Nov 18:52 completed (the held 701);
+   - 2 Dec completed (the held 1,042).
+
+   None came from the 30-day schedule, which is set by the Platform Admin's 8 Oct decision ("Monthly for both"). The "Weekly, next 9 Dec" text is a display defect, logged for S1-Build.
+6. **"Run now" or "Check source" before approval:** a new run of the same edition would build a second plan with the same departures. That plan would also be held over the limit, which adds an overlapping held proposal. **Do not press either before approval.** The supersede rule (design D) closes this gap.
+7. **The 12 successor pairs and 44 deferred keys:** handled through Layer 4 successor proposals, not by the retirement route. The route records a successor only for providers left with no active course (11 here). There is no transfer of enrichment, as decided.
+
+**Retirement recommendation, unchanged:** approve `93dd62bd` in full, in the signed-in session, once COORD-S1 has reconciled the items above. The reason should name the 455 manually edited courses as a class, and quote run id `93dd62bd` and the 11:27 decision.
+
+### Other open items, routed into Engine-V74 (no separate cycle)
+- **Active version per provider and module:** item 1. Covers dispatch, reader, proof, admission and replay, and closes the 636-receipt exposure path.
+- **248 stranded `judged / NO_ROW_OFFERED` courses:** item 4. Diagnostics show 4,149 NO_ROW_OFFERED keys in all; the 248 are the ones on courses with no 2027 intake.
+- **Stale literal-year fees:** S2-Reader's patch `b9917527…` and the exposure inventory are folded into item 2, as typed fee year evidence.
+- **Newcastle 096167E and 118240D `SUPERSEDE_ROLLED_BACK`:** a retry path with bounded, revision-keyed retry state (item 4).
+- **083579C (CQU):** Term 2 and Term 3 of 2027, written at 11:11 from job version v26 (active v20). The course already held a 2027 intake, so there is no first-field effect. It is listed for the item 1 regression.
+- **Telemetry (10:41 NZ, Firecrawl and edge activity; Coverage-fold `N2SC94`):** not yet investigated, and queued behind Engine-V74.
+- **S2-Link export S2L-X1** (own-host stored copies that print the course's CRICOS): next export, through COORD-S1, before 13:01.
