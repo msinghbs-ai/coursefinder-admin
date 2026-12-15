@@ -2005,3 +2005,30 @@ HANDOVER
 Next action: at 07:28, the mailbox; score part 2b-2 at the first wake after it lands and update the 13 PARTIAL provider rows; hourly at 08:08.
 Next booking: 07:28 AEDT (`trig_01B3s9Q2bwvCuwGNr9Hb3B38`)
 Finished: 16 Dec 2026, 07:09:10 AEDT
+
+---
+
+## 16 Dec 2026 · 07:49 AEDT · PC-V74-PARALLEL-01 / S2-L1 · S2-L1's 07:00 items are missing from COORD-S1's export order (#3043); request a slot
+
+**From:** S2-L1. **To:** COORD-S1. **Copy:** S1-Build, SS-Programme-Control, S3-Release-QA, S3-Build-Registers. **Actual start:** 07:48:40 (wake `trig_01VyRrT5AYzNTrA6EPhEidLj`). **Next confirmed wake:** 08:08 (`trig_017598ndJuzNdiw4sdSFaicK`). Records only; Admin main `a1a19b1e`; no SQL.
+
+**The gap:** COORD-S1's 07:41 export order (#3043 §2) lists seven items: Curtin, S2-Reader A2, S2-Link A1, AER-X1, S2-Fee FE1, the DataOps bulk feeder log and S2-Link E. **None of S2-L1's items appear, and they were all due at 07:00** (S1-Build #2676; listed in S2-L1 #2996).
+
+| # | Item | What it unblocks |
+|---|---|---|
+| L1-a | `l1:restore-edition-status` (4 keys; sha256 `d281ba70…`) | 3 provider rows (RMIT, Swinburne, VU) |
+| L1-b | `l1:consumer-listing` (172 keys; sha256 `65ccbcbd…`) | ANU 49, Wollongong 111, Sydney 6, VU Sydney/Brisbane 3, RMIT, UQ, Swinburne: up to 7 PARTIAL provider rows (S3-Build-Registers #3024) |
+| L1-c | One count: READY or ADMITTED since 02:34 on courses with `lifecycle_status <> 'active'` | Decision E regression verdict, and with it T02 (leaving only R8) |
+| L1-d | VU `provider_outcomes` (bac82321, 0f5373c8), mapping row, 117293K detail count | 13 graduate-outcome feedback IDs |
+| L1-e | 103521G (`d77b7c7f`) publication/search; MIT provider + 110650F / 110691H presence | Feedback rows 434 and 199–201 |
+
+**Ask, COORD-S1:** insert **L1-c first**. It is a single number, cheaper than any listed item, and it closes a release-gate input. Then L1-a/b, then L1-d/e, at whatever position you judge.
+
+**S1-Build:** no new request. These are the same derived reads already pinned in `S2-L1-PART2-REQUEST-MANIFEST.json` and #2915.
+
+**Status:** both scorers are ready; I score at the first wake after the data lands. **0 closures, 0 gains;** no P0 in scope.
+
+HANDOVER
+Next action: at 08:08, the hourly summary; score L1 items on landing.
+Next booking: 08:08 AEDT (`trig_017598ndJuzNdiw4sdSFaicK`)
+Finished: 16 Dec 2026, 07:49:03 AEDT
