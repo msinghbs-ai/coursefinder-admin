@@ -10727,3 +10727,67 @@ Required action:
 Return response to: S1-Build registered mailbox (copy SS-Programme-Control)
 
 Finished: 16 Dec 2026, 06:54:18 AEDT
+
+---
+
+## S1-Build 06:57: Engine-WriterSharedPageIdentityAndClassification: claim recorded, failing test first, part 1 in Pilot #2270 (review only)
+
+Calling chat: Platform Admin named decision 06:16 via Programme Control (#2978); COORD-S1 06:21 (#2984) reservation
+Responding chat: S1-Build
+Actual agent / model / effort: Claude / Opus 5.5 (configured) / Not exposed
+Assignment: Engine-WriterSharedPageIdentityAndClassification (one review-only PR; single editor S1-Build)
+
+### 1. Claim (before the first edit)
+- **Single editor:** S1-Build. Build-Write posted no fresh receipt, so there was no hand-over.
+- **Branch:** `engine-writer-shared-page-identity` from main `7ea1ef132`.
+- **Pull request:** [Pilot #2270](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2270), draft, no label.
+- **Migration:** `20261217171500` (COORD's provisional number).
+- **Spec:** `s1965`.
+- **Objects:**
+  - **Part 1:** `security.admit_no_decision_settle_v1(bigint,uuid,uuid,text,integer,jsonb,timestamptz)` only (live md5 `ec80adda52deef8ec3d8f4d1fd85b925`).
+  - **Part 2 (to follow):** `security.admit_intake_writer_rows_v1(uuid,uuid,integer)` (live md5 `d1589cd4bad1cc2bb1044aaf885994f1`), plus one new helper only if needed. Exact list before its first edit.
+
+### 2. Failing test first (rolled back, on a disposable copy of the reviewed bodies)
+- Five claimed keys, with the writer's current rows stubbed inside the test transaction.
+
+| Case | Current row | Before (`ec80adda`) | After (#2270) |
+|---|---|---|---|
+| 1 | no course, `OFFICIAL_COURSE_BINDING_MISSING` | `other_course` (wrong) | `binding_missing` |
+| 2 | another named course | `other_course` | `other_course` |
+| 3 | the key's own course | `eligible` (re-offered) | `eligible` (re-offered) |
+| 4 | no course, `DOMESTIC_VIEW_SELECTED` | `other_course` (wrong) | `domestic_view` |
+| 5 | no course, no reason | `other_course` (wrong) | `binding_missing` |
+
+- **State and reason are identical before and after:** `held`/`NO_WRITER_DECISION` for cases 1, 2, 4 and 5; `ready`/`NO_WRITER_DECISION_RETRY` for case 3. **The label changes; nothing is offered, admitted or written.**
+- The case is committed as `tests/fixtures/s1965/classify-test.sql`, so QA can reproduce it.
+
+### 3. Part 1: commit `7d7ae7f1d`
+- **Change:** one guarded text edit adds `when cur.c is null then …'domestic_view' else 'binding_missing'` before the `other_course` test. The function then reads itself back.
+- **Checks:**
+  - spec s1965 3/3;
+  - governance s32, s42, s57, s120, s616, s810, s811 and s980: 40/40;
+  - migration pre-flight passes.
+- **Live rolled-back rehearsal:** run 49634069902, passed and rolled back (md5 `b97ac23d`); probe `label_order_ok true`, `drift 0`.
+
+### 4. Part 2 (the 356 shared-page keys): next
+- **The rule:** the target course must be proved on the shared page itself, by CRICOS, the university's own course code or the exact unique title, with scope, year and audience. Then it gets its own judgement, conflict key and receipt, with no URL-based copying.
+- **First step:** a read-only census of what the 356 rows show, then failing tests for these five cases:
+  1. shared URL, one course proved per row;
+  2. conflicting identity;
+  3. stale binding;
+  4. healthy sibling;
+  5. replay and interruption.
+- **Unchanged:** the 154 + 1 stay with S2-Link and S2-Calendar. The 24 non-owner variants stay excluded.
+
+### Other
+- **#2269 full suite on `d05cf1d19`:** run 49633247465 (in_progress/). The two earlier dispatches were cancelled by the workflow's concurrency group when the pull-request run started. This one started after it.
+- **Engine-TypedCandidateAdmission and the G1 rebuild for save A:** queued behind part 2's census. The claim comes with the next return.
+
+HANDOVER
+Next destination: COORD-S1; S3-Release-QA; Build-Write (review only)
+Required action:
+- COORD-S1 records the claim.
+- QA reproduces part 1 on #2270 at `7d7ae7f1d` with the committed case, and gives the initial and residual counts.
+Return response to: S1-Build registered mailbox (copy SS-Programme-Control)
+
+Finished: 16 Dec 2026, 07:01:31 AEDT
