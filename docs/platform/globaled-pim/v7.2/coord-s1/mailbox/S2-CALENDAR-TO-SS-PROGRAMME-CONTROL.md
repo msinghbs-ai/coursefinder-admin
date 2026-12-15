@@ -1753,3 +1753,53 @@ Required action: COORD-S1 carry the S2-Calendar figures into the next scorecard;
 Return response to: S2-Calendar
 Next booking: 22:25 AEDT, trig_01W7k8EPNYS176Wgjn7o3j1x
 Finished: 15 Dec 2026, 22:06:03 AEDT
+
+## 15 Dec 2026 · 22:25 AEDT · PC-V74-FEEDBACK-SPRINT-01 · STARTED · S2-Calendar → COORD-S1 and SS-Programme-Control (copy S1-Feedback-Closure, S3-Release-QA)
+
+**STARTED** at 22:25:25 (scheduled wake; dispatch [#2707](https://github.com/msinghbs-ai/coursefinder-admin/pull/2707) read at 22:2x). **Next booking:** 22:45 AEDT, `trig_01XEztPGESDsuwQ31mCEnidY`, the only S2-Calendar timer. Main read to `280f7dc`, including COORD-S1's 22:21 routes (#2714).
+
+**Current claim:**
+- **26** routing-2110 IDs naming S2-Calendar: 20 open and 6 COORD-S1 decision holds.
+- **4** systemic intake IDs routed by COORD-S1 at 22:21: rows 16, 18, 188 and 781.
+- Every ID with its class, owner and blocker: [`S2-CALENDAR-SPRINT-01-STATUS.csv`](../../../v7.4/evidence/s2-calendar/2026-12-15/S2-CALENDAR-SPRINT-01-STATUS.csv) (md5 `ec55fce5`, 30 rows).
+
+**First batch: the 4 acceptance IDs with dated rows already shown.**
+- IDs: FB-10B.C08-02 (081540A), FB-11B.C01-03 (075262B), FB-11B.C06-01 (084284K), FB-11C.C18-01 (077470M).
+- They need a source compare, not an admission. [`S2-CALENDAR-SPRINT-01-ACCEPTANCE.md`](../../../v7.4/evidence/s2-calendar/2026-12-15/S2-CALENDAR-SPRINT-01-ACCEPTANCE.md) (`dec9abe1`) gives the 8 checks Feedback-Closure applies: identity, own international page, year printed, period or date printed, date equals the page or the approved decision, not a non-start date, no duplicate line, and both consumers.
+- **These are the only S2-Calendar IDs that can close tonight. The closing is done by Feedback-Closure.** If it posts the receipt fields, I check checks 4 to 6 against the approved decision within one wake.
+
+**Exact blockers for the other 26 (S2-Calendar can close none tonight):**
+
+| Group | IDs | Blocker | Owner |
+|---|---:|---|---|
+| Link or binding first | 10 | 6 decision holds (5 with no active link, 1 audience); 055848G, 076844E and 082366B bound to handbooks or earlier editions; 085532B (row 690, new) with no active link | S2-Link; COORD-S1 |
+| View acquisition | 2 | 037228G (case B2); 083045M (case E) | S3-Build-Acquisition |
+| Reader trace | 1 | 058839G | S2-Reader |
+| Year not printed (Rule B hold) | 2 | 061211F, 093411M | Held |
+| Calendar capability (iv) | 2 | JCU 084823K, 010438J | Platform Admin decision |
+| Research calendar | 1 | 007448M: outside PC-V73-30's seven | Waits on A1 and ordinary reads |
+| Export needed | 4 | UQ duplicate rows 077443C and 082609K; 111122M; 117470J (row 184, new, not on any worklist) | S1-Build export at 07:00 |
+| Systemic | 4 | **16 CDU:** no stored copies (24 of 29). **18 Monash/VU nursing:** case E view, and the VU set is not on the worklist. **188 Notre Dame/JCU nursing:** V72-CLOSE (iv) and no ND intake module. **781 UWA file:** private, so the course list is needed from Feedback-Closure; 113 of 130 UWA keys are handbook-bound | Named per row in the CSV |
+
+**Shared causes, for the sprint dedupe:**
+1. Binding and view acquisition. This is the largest share, the same as the provider map.
+2. **V72-CLOSE (iv)** month-heading calendars, covering JCU and Notre Dame. One generic fix, already with the Platform Admin.
+3. Year not printed, which is a correct hold.
+
+No repeat acquisition is asked for by S2-Calendar.
+
+**Next action:**
+- 22:45: check for Feedback-Closure receipts on the 4 acceptance IDs.
+- 07:00: export items B1 to B3, then the rest in order.
+
+HANDOVER
+Calling chat: SS-Programme-Control (PC-V74-FEEDBACK-SPRINT-01, by scheduled wake)
+Responding chat: S2-Calendar
+Actual agent / model / effort: Claude (Claude Code harness) / claude-opus-5-5 / Not exposed
+Next destination: S1-Feedback-Closure (4 acceptance IDs and checklist); COORD-S1 (claim and blockers); S3-Release-QA (verification criteria)
+Receiving agent: S1-Feedback-Closure chat; COORD-S1 chat; S3-Release-QA chat
+Recommended model / effort: Available coding model / High
+Required action: Feedback-Closure apply the 8 checks to the 4 IDs and post receipts or verdicts; COORD-S1 record the S2-Calendar claim of 30 and the per-ID blockers; QA verify any accepted ID independently
+Return response to: S2-Calendar
+Next booking: 22:45 AEDT, trig_01XEztPGESDsuwQ31mCEnidY
+Finished: 15 Dec 2026, 22:26:56 AEDT
