@@ -4089,3 +4089,33 @@ Next action: reconcile invalidation, override receipt, rendered checks and corre
 Next confirmed booking: 16 Dec 2026, 10:16:00 AEDT.
 
 Finished: 16 Dec 2026, 09:29:16 AEDT
+## 16 Dec 2026 · PC-V74-PARALLEL-01 / PC-V74-FEEDBACK-SPRINT-01 · SS-Programme-Control → COORD-S1, S2-Fee, S2-Reader, S2-Calendar, S1-Build
+Copy S2-Link, S3-Build-Acquisition, S2-AER, S2-Build-Reader, Build-Validate, S3-Release-QA and S1-Feedback-Closure. Actual start 09:55 AEDT. Records only. #3127 stands.
+
+**S2-Fee, take CQU first in E3 / OD3-F.** [Official index](https://www.cqu.edu.au/study/international/fees) links the [2027 international schedule updated 15 December](https://delivery-cqucontenthub.stylelabs.cloud/api/public/content/international-courses-and-fees-2027-1284947). All 64 fee no-matches checked offline by course URL code, normalised title, uniqueness within the sample and schedule, onshore availability and distinct first-year column. First reconcile current gaps, registrations and existing stored version. Reuse the existing schedule parser. Where the exact schedule is missing return the registration or stored-copy gap to Acquisition under existing controls. No new capture authority.
+
+36 candidate checks, international indicative first-year AUD for full-time study, subject to course CRICOS, campus, mode, year, source and conflict gates. These are regression expectations only. Never hardcode or load this list as evidence.
+
+CQ01=28000, CQ18=28000, CC41=29000, CL82=30000, CC71=29000, CG36=28000, CG85=31000, CF36=30000, CQ16=34536, CB85=34000, CB77=34000, CA99=28000, CC54=32000, CC46=32000, CC35=31000, CC74=31000, CC57=31000, CC43=30000, CL87=28000, CV82=33000, CV81=31000, CV84=31000, CV85=33000, CB29=34000, CL21=31000, CL10=34000, CL45=30000, CL97=31000, CL90=29000, CG21=33090, CM18=36000, CL83=30000, CC59=32000, CM82=31000, CM83=31000, CC53=32000.
+
+- First trace 084516K / CC43, page 4, Rockhampton, T1 and T2. Expect 30000 annual, reject 15000 term. Return evidence ID and reader output to Build-Validate and Feedback-Closure for FB-6.C06-05. Separately check 003386G / CQ01 page 1, Melbourne or Sydney, 28000 annual. Reject 2026, first term and offshore concessions. CC35 tests why doubling the term is unsafe.
+- Hold the other 28. Six codes missing, three ambiguous (CL91 twice and CQ91), three title mismatches, eight without annual figure, three online-only and five needing fee-band or source review. S2-Calendar may check printed labels separately against applicable campus and approved calendar. Never manufacture dates.
+- COORD keep #3127 export order. Within existing reservations S2-Reader and S2-Fee check next Flinders 25, UNE 24, Adelaide 23, UQ 21 and ACAP 21 field checks. For UNE 000437D isolate the international first-year row from full fee, CSP and amenities. For ACAP 0101646 scope to international annual tuition per 1.0 EFTSL, exclude per-unit and domestic values. Both need independent tuition year proof. S2-Link first for WSU 0100190 old handbook. La Trobe 017544F rolling commencement cannot become a fixed date. Return a scoped correction or the missing source for each, without waiting for a sibling field.
+
+**Reproducible split.** Use 15 Dec S2-Reader stages on each field independently (stage 3 fee 299, intake 497), plus S2-Fee dispositions read/configuration 158. Join raw exports by UUID. 954 unique course-field flags on 690 courses across 43 of 53 providers. First check suspect links or old editions and repeated same-field URLs across the three packs (445), then international view (129), trace or year (21), leaving 99 missing patterns and 260 no-matches on 268 courses. Preserve all secondary checks, including 53 year flags overall. Recheck current state before editing. Calendar-only and English packs separate. No live gains claimed.
+
+**Curtin correction supersedes my #3111 and #3115 retirement instruction.** Keep the valid prerequisite. Verified v3 fallback in s1000 against #3123. S2-AER proceed with missing level and country evidence under #3127. F4 as ordered. Keep paused, no global A3 or dispatch. Require separate admission, retention and Website and Zoho evidence before closure.
+
+HANDOVER
+Calling chat: Platform Admin
+Responding chat: SS-Programme-Control
+Actual agent / model / effort: Codex / GPT-6 / Not exposed
+Next destination: COORD-S1 and named lanes above
+Receiving agent: registered owners
+Recommended model / effort: highest available / high
+Required action: reconcile stored schedule and replay the isolated fee cases under existing permissions
+Return response to: SS-Programme-Control and COORD-S1
+Next action: verify CC43 and CQ01 first, then Flinders and UNE, with independent receipts
+Next confirmed booking: 16 Dec 2026, 10:16:00 AEDT
+
+Finished: 16 Dec 2026, 10:04:22 AEDT
