@@ -61,6 +61,183 @@ Last updated: **13 Dec 20:05 AEDT** (read live, read-only; hourly checkpoint).
 Oldest deferred work at 16:12: `course-field-readiness` (due 15:45), `course-completeness-build` (15:52), `d74-descriptions` (15:52), `layer2-onboarding-snapshot` (15:53).
 **Stalled proof claims over 20 minutes: 36 at 17:27** (interrupted by the 16:49 timeout; draining one a run by design, S1-Build 17:25), after 0 at 17:03 (60 at 15:32, 53 at 15:45, 34 at 16:03); oldest claimed 14:56, all just before the 15:00 `data-delivery` failure. Interrupted-claim recovery is inside `Engine-AdmitWhatIsMissing`.
 
+## Platform Admin decision, 15 Dec 2026 (sent to COORD-S1 at 11:27): Layer 1 CRICOS retirement and CSU containment
+
+Verbatim:
+
+> PLATFORM ADMIN DECISION — 15 DEC 2026
+> LAYER 1 CRICOS RETIREMENT AND CSU CONTAINMENT
+>
+> A. CSU 029254F
+>
+> Select Withdraw now, I monitor.
+>
+> I authorise immediate withdrawal of the specific
+> reconfirmed receipt 270308 through the governed route.
+>
+> Monitor for readmission hourly and report any recurrence
+> immediately.
+>
+> Prepare the CSU offshore-campus reader correction in
+> parallel using stored evidence and local tests.
+>
+> Do not activate or qualify a new mapping while the
+> mapping-version selection defect remains unresolved.
+>
+> The permanent protection against readmission of
+> withdrawn evidence remains an engineering priority.
+>
+> B. LAYER 1 CRICOS RETIREMENT
+>
+> I confirm the following standing business requirement.
+>
+> Every course confirmed to have departed the authoritative
+> CRICOS register must be retired from the active Australian
+> catalogue, regardless of its enrichment completeness,
+> existing fees, intakes, scholarships or admission status.
+>
+> This work proceeds independently of Curtin recovery,
+> v7.4 engineering and Layer 2 enrichment.
+>
+> A missing successor is not a reason to retain a course
+> which has genuinely departed CRICOS.
+>
+> Preserve historical records, evidence, audit history
+> and successor relationships. No physical deletion of
+> canonical course records.
+>
+> Do not automatically transfer enrichment to a successor
+> without separately verified identity.
+>
+> C. CURRENT HELD RETIREMENT
+>
+> Programme Control independently verified:
+>
+> Run ID
+> 93dd62bd-90b2-4cfe-a41c-4ea64d05aa5a
+>
+> Register total 24,917.
+> Departed keys 1,042.
+> Courses awaiting retirement 1,041.
+> Automatic threshold 499.
+> Failed 0.
+> Rejected 0.
+> Conflicted 0.
+>
+> All 435 previously identified active international
+> university courses match this held retirement cohort.
+>
+> S1-Build and S2-L1 must immediately establish:
+>
+> 1. Why the latest completed import is 2 December.
+> 2. Whether a newer authoritative edition is available.
+> 3. Whether any subsequent imports were blocked by
+>    the existing retirement hold.
+> 4. Whether any departed courses have since returned.
+> 5. The full provider and course impact of the latest
+>    confirmed retirement population.
+>
+> Prioritise confirming current edition completeness
+> and membership. Do not delay retirement for completion
+> of Layer 2 data or successor enrichment.
+>
+> Return the exact latest safe retirement action for my
+> signed-in Platform Admin session.
+>
+> Do not apply an older held edition or approve overlapping
+> retirement runs.
+>
+> D. PERMANENT SYNCHRONISATION
+>
+> Investigate the Layer 1 scheduler and all sources shown
+> as Needs attention.
+>
+> Separate:
+>
+> - Required scheduled registers.
+> - Failed or overdue scheduled registers.
+> - Manual reference sources.
+> - Deliberately paused sources.
+> - Obsolete or superseded sources.
+> - Sources awaiting configuration.
+>
+> The CRICOS retirement threshold remains a safety control.
+>
+> Design the correction so a held retirement decision
+> cannot indefinitely prevent subsequent register
+> synchronisation or reconciliation.
+>
+> A newer complete edition must supersede stale departure
+> proposals and reinstate genuinely returned registrations
+> through the governed lifecycle mechanism.
+>
+> E. DOWNSTREAM RECONCILIATION
+>
+> Once retirement is applied, verify:
+>
+> - Catalogue lifecycle and registration status.
+> - Website v3 and Zoho exclusion.
+> - Search index refresh.
+> - Removal from active enrichment demand.
+> - No further capture or reader spend on retired courses.
+> - Preservation of historical evidence and receipts.
+> - Recalculated coverage denominators.
+> - Separate reporting of retirement versus enrichment gains.
+>
+> S2-L1 owns reconciliation evidence.
+> S1-Build owns engineering and governed integration.
+> COORD-S1 owns independent verification.
+>
+> Continue through the existing mailbox.
+> Return the first actionable retirement decision immediately.
+
+**Recorded by COORD-S1 at 11:29.**
+
+**A. CSU 029254F.**
+- Withdrawal of receipt 270308 is authorised through the governed route (`security.d74_receipt_withdraw_v1`). Executor: S1-Build.
+- COORD-S1 monitors hourly for readmission on two signed screens:
+  - the course detail for 029254F, where "August 30 2027" must not reappear;
+  - hourly-export intake receipts for Charles Sturt.
+- **Baseline before withdrawal** (course detail, 10:15): intakes "Session 1 2027", "Session 2 2027", "August 30 2027"; Online; Port Macquarie.
+
+**C. Signed-screen facts read by COORD-S1 at 11:3x** (Layer 1 Register › "CRICOS Providers, Courses and Locations"; read only, nothing clicked except the row):
+
+| Item | Screen |
+|---|---|
+| Health | **Due** |
+| Last run | Completed **2 Dec 2026 06:56** (20 min 59 s) |
+| Checked / loaded | **Checked 2 Dec 06:05**, loaded 2 Dec 06:56. **No check since** |
+| Schedule | Weekly. **Next 9 Dec 2026 05:36, now 6 days past and not run** |
+| Register | 24,917 course rows, 189 evidence, change −1.1% |
+| Against the previous register | 59 new, 2,124 changed, 22,734 unchanged, **1,042 departed** |
+| Courses applied | 2,183 (59 new, 0 changed, 24,858 unchanged) |
+| Held message | "1041 courses left the register, more than the automatic limit of 499. A Platform Admin must approve the retirement." Button: **Approve retirement** |
+
+- **Agrees with Programme Control** on register total, departed keys and courses awaiting retirement. The run ID is not shown on this screen.
+- **Also needs attention:** "CRICOS Institutions: institution type" was last run 5 Nov (weekly, next 17 Dec). The Layer 1 list shows Needs attention 20, Due 1, Paused 20, Healthy 16 (input to D).
+
+**COORD-S1 hypothesis for item C1 and C3 (not proven):**
+- The source has not even been *checked* since 2 Dec 06:05, so the weekly run due on 9 Dec never started.
+- Its timing matches the pipeline-maintenance drain S1-Build reports: DRAINING for 284 h at 07:13 on 15 Dec, so since about 3 Dec 07:00.
+- Either the drain or the held retirement may be stopping the schedule. S1-Build to confirm which.
+
+**Public indicator for item C2** (research only, not platform evidence):
+- data.gov.au publishes CRICOS "Providers, Courses and Locations" snapshots near the start of each month (for example 2025-12-01, 2026-01-02, 2026-02-02 and 2026-03-02).
+- If that holds, the 2 Dec load may still be the latest authoritative edition, and the next one would be due in early January 2027.
+- S1-Build / S2-L1 must confirm from the source itself.
+
+**First actionable retirement decision (COORD-S1 view; for the Platform Admin's signed-in session only after both checks below are returned on main):**
+1. **Check 1, edition:** S1-Build or S2-L1 shows the newest authoritative CRICOS edition, and that it is the 2 Dec edition loaded by the held run (date and resource identity). If a newer edition exists, **do not approve**: the newer run must supersede the held proposal (decision C, "Do not apply an older held edition").
+2. **Check 2, returned courses:** S2-L1 shows that none of the 1,041 is registered again in that edition. Any returned course is listed and must not be retired.
+3. **Then the action:** Layer 1 Register › "CRICOS Providers, Courses and Locations" › **Approve retirement**, with a reason quoting this decision and the run ID.
+   - S1-Build confirms beforehand that the button applies exactly the 1,041 of run 93dd62bd, and whether it can exclude any returned course.
+   - If it cannot exclude a returned course, that course decides whether a subset route is needed first.
+4. **No overlapping run.** "Run now" and "Check source" are not pressed while the decision is open, unless S1-Build confirms they do not start a second retirement proposal.
+
+**Denominators (E):**
+- The 435 active international university courses in this cohort sit inside the fixed AU cohort of 12,065. After retirement, COORD-S1 reports the cohort before and after.
+- Retirement effects are reported separately from enrichment gains. The fixed-cohort baseline in the hourly table is restated, not silently changed.
+
 ## Platform Admin consolidated decision, 15 Dec 2026 (sent to COORD-S1 10:39): Curtin P0 and admission recovery
 
 Verbatim:
@@ -880,3 +1057,4 @@ These were open on the 12 Dec register (now [`2026-12-12/WAVE-REGISTER.md`](2026
 - 10:42 (15 Dec) · **Platform Admin consolidated decision recorded** (Curtin scope of 485 accepted, execution reserved; v32 approved but kept staged; `admit.row_recheck_per_run` 50 → 0 approved, to be applied in the Platform Admin's own session; Engine-BoundedIntakePresenceWake acceptance conditions; Part H inventory; COORD-S1 acceptance checklist H1 to H9). 490 against 485 closed. COORD-S1 note: 10 more Curtin rows (11 Jan and 17 May 2027 on trimester courses) may also collide with real starts; check before the final manifest.
 - 10:58 (15 Dec) · **S1-Build, final recovery scope:** 485 rows, unchanged (id md5 `455f064f…`; re-verified live at 10:41: 485 receipts, 0 locks, Curtin paused, 0 Curtin writes since the pause). The three 30 Aug cases are real Trimester 3, 2027 starts (calendar `cf76e279`: Trimester 3 Monday 30 August; international view; Perth). Their rows carry the Trimester 1, 2028 application date, so they stay in the withdrawal; correct values come later through the admission flow. A systematic check of all 485 rows against the calendar found 160 dates that start some period; only those 3 are offered by their own course. COORD-S1's 11 Jan, 17 May and 10 May rows are not collisions. 490 against 485 confirmed live (204047, 204049, 204050, 206874 inactive; 268997 valid). CSU 029254F: the 30 Aug 2027 Term 3 applies only at Jilin (offshore partner), written by qualified v15; withdrawal of receipt 270308 proposed. Evidence: `v7.3/evidence/s1build/p0-curtin/curtin-p0-collision-cases-and-execution.md`, `v7.3/evidence/s1build/mapping-version-exposure-and-supply.md`.
 - 11:03 (15 Dec) · Hourly: 4,875 complete (0), one short 2,762; closed hour 10:00: 19 fee checks, 0 receipts, 0 intake checks, Curtin 0. S1-Build 11:00: final Curtin scope 485 unchanged (COORD-S1 collision note answered and withdrawn; H1 scope verified); execution instructions given to the Platform Admin; v32 staged in the repository only; CSU 029254F found to be the Jilin offshore campus Term 3 (withdrawal of receipt 270308 proposed); 711 receipts under newer mapping versions, against Programme Control's 633; supply gap: 5,649 courses with no 2027 intake, 0 ready.
+- 11:29 (15 Dec) · **Platform Admin decision on CRICOS retirement and CSU 029254F recorded.** Receipt 270308 withdrawal authorised (S1-Build executes; COORD-S1 checks readmission hourly). CRICOS register screen: last check 2 Dec 06:05, weekly run due 9 Dec not started, 1,042 departed / 1,041 held for approval. COORD-S1's first actionable decision: approve the held run only after the edition and returned-course checks are on main.
