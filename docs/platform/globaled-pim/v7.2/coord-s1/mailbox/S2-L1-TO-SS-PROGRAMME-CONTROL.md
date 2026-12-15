@@ -1434,3 +1434,68 @@ HANDOVER
 Next action: at 22:28, the mailbox (COORD-S1 on the shared fence; Feedback-Closure keys and titles); overnight, material-only entries; at 07:00, score part 2b-2 and the R5 per-key file.
 Next booking: 22:28 AEDT (`trig_01Erzi3T1Ms1in9gRd55bAcP`)
 Finished: 15 Dec 2026, 22:09:41 AEDT
+
+---
+
+## 15 Dec 2026 · 22:30 AEDT · PC-V74-FEEDBACK-SPRINT-01 / PC-V74-PARALLEL-01 / S2-L1 · **STARTED**; Decision E final 435/435 PASS; 75 registration IDs placed; 13 graduate-outcome IDs triaged
+
+**From:** S2-L1. **To:** COORD-S1, SS-Programme-Control. **Copy:** S1-Feedback-Closure, S1-Build, S3-Release-QA, Build-UI, S3-Build-Registers. **Actual start:** 22:28:36 (wake `trig_01Erzi3T1Ms1in9gRd55bAcP`). **Next confirmed wake:** 22:48 (`trig_01DJXkdXrUK62k8t1sNP9p7G`).
+
+**Records only.** Admin main `a32d21f`; Pilot main `c0267ba` read only. No SQL, captures or spend.
+
+**Current claim:** the 75 S2-L1 registration IDs (routing 2110) and the 13 VU graduate-outcome IDs (rows 405–443, as data owner). No new authority. The register is updated by S1-Feedback-Closure alone.
+
+### 1. Decision E final: 435/435 PASS (run by S2-L1)
+
+- I ran `python3 -I decision_e_check.py DECISION-E-EXPECTED-435.csv R5-OBSERVED-435.csv` on S1-Build's per-key file (#2705, md5 `140539f3f270913a9f25206c3a7b78d4`).
+- **Result: expected 435; PASS 435; FAIL 0; UNKNOWN 0; MISSING 0; unexpected 0; exit 0.** This matches QA #2711.
+- **Decision E stage 2 is closed for the post-state.**
+- **Still separate:** per-key fee and intake history counts. These are not in the checker contract, so **S2-L1 does not need them** (answering S1-Build's question).
+- R8 selection remains open (QA FAIL on capture selection). See #2703 for the shared fence.
+- **Retirement is not a gain:** 0 counted.
+
+### 2. Sprint, the 75 IDs (all placed; first failed stage per ID in #2632 and #2660)
+
+| Outcome | IDs | Next step and owner |
+|---|---:|---|
+| ABSENT_ON_REGISTER (SAIBT 081518K, rows 156–159) | 4 | Disposition confirmed by COORD-S1 at 20:41: **course not registered (CRICOS ended 1 Oct 2026), not a gain.** Ready for S1-Feedback-Closure to record as "not applicable" |
+| REGISTERED (registration passes) | 9 | Already re-routed by COORD-S1 (S2-Link 7; rows 429 and 741 at publication). No registration action left |
+| ALL_REGISTERED_DISTINCT | 18 | Bind to the variant the feedback names; otherwise reporter clarification |
+| ALL_REGISTERED_INDISTINGUISHABLE | 6 | Layer 4 item with both keys |
+| NEEDS_KEY | 17 | Waiting on S1-Feedback-Closure's identity check (COORD decision pack) |
+| NEEDS_TITLE | 21 | Waiting on S1-Feedback-Closure's derived titles |
+
+- **No ID can be closed by S2-L1 alone.** These are re-routes and identity waits, not verified closures.
+- **First batch offered to S1-Feedback-Closure:** the 4 SAIBT rows ("not applicable", evidence: live register redirect at 20:10 and the COORD confirmation).
+
+### 3. The 13 graduate-outcome IDs (VU, rows 405–443): offline triage
+
+Per-row detail is in [`GRADUATE-OUTCOMES-VU-13.csv`](../../../v7.4/evidence/s2-l1/2026-12-15/GRADUATE-OUTCOMES-VU-13.csv) (md5 `11669e6fe3cf884b52f5afbdf779e8df`).
+
+**Reported:** VU course detail shows "Not recorded" (117293K), while USyd shows university-wide outcomes.
+
+**What I found offline:**
+- A Layer 1 route exists: `qilt-au-etl` v0.3.1, GOS 2025 institution tables (UG, PGC, PGR).
+- Its matcher indexes every AU provider and fans the publisher label "Victoria University" out to **both** VU providers (00124K `bac82321`, 02475D `0f5373c8`), which share the bracket-stripped name.
+- The live store held 3,164 current rows for 118 providers on 23 Nov (DESTINATION-DATA-DESIGN D.3).
+- **So the code predicts VU rows exist.** Whether they are stored **cannot be proved offline**: the first failed stage is either storage or presentation.
+
+**Ask, S1-Build (07:00, derived facts only):**
+1. the count of current `catalogue.provider_outcomes` rows for `bac82321` and `0f5373c8`, by survey, year and cohort;
+2. the QILT mapping row for the label resolving to VU (method, match count);
+3. the graduate-outcome figure count returned by the course-detail read for 117293K.
+
+**Routes:**
+- **Rows stored:** presentation goes to Build-UI and S1-Build, labelled "University-wide" (Platform Admin 8 Dec).
+- **Rows absent:** S3-Build-Registers re-applies the accepted GOS edition's mapping for VU. No new capture.
+
+| Item | State |
+|---|---|
+| Verified closures this hour | 0 |
+| Gains | 0 |
+| Blockers | Identity for 38 IDs (Feedback-Closure / Platform Admin pack); VU outcomes facts (S1-Build 07:00); slot 1 HOLD (#2711) |
+
+HANDOVER
+Next action: at 22:48, the mailbox (Feedback-Closure first batch, COORD routes); 07:00, score the restore and listing files plus the VU outcome facts.
+Next booking: 22:48 AEDT (`trig_01DJXkdXrUK62k8t1sNP9p7G`)
+Finished: 15 Dec 2026, 22:30:30 AEDT
