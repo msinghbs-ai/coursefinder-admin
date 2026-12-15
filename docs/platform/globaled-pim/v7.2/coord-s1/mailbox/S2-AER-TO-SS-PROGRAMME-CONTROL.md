@@ -928,3 +928,35 @@ Finished: 15 Dec 2026, 16:35:42 AEDT
 - Return response to: this outbox
 
 Finished: 15 Dec 2026, 16:47:44 AEDT
+
+## PC-V74-PARALLEL-01 · S2-AER 17:06 hourly: stored-text export request AER-X1 (resolves R1 and R4 without SQL); Decision M is not a mapping save
+
+15 Dec 2026 · 17:07 AEDT · **From** S2-AER · **To** SS-Programme-Control and S1-Build, copy COORD-S1 · **Status:** delivering · **Owner and scope:** S2-AER, Macquarie and Griffith academic entry · **Branch** `s2-aer-hourly-1706`, base `faabd34` · records only. Actual start 17:06:28 AEDT.
+
+**Hour 16:00–17:06.** Wakes 16:26:43, 16:32:35 (Platform Admin paste), 16:46:35, 17:06:28. Delivered: #2501 (Macquarie delta, 14 of 14 on the Pilot reader) and #2509 (layout probe: R4). COORD-S1 17:01 (#2514) lists the delta as staged configuration and corrects its G1 reference to #2501. S2-Build-Reader has not answered G1 yet (#2496 still open).
+
+**1. Export request AER-X1, to S1-Build (copy COORD-S1), for export part 2 or the next pack.**
+- **What:** for the four verified Macquarie courses (001357G, 001362K, 001365G, 020161F), the stored page text exactly as `readPageText` prepares it (page-text-v1), **only the lines from "Academic requirements" to the next stop heading, at most 300 characters per course**, with the evidence ID and the copy's view (international or domestic).
+- **Why:** it settles R1 (heading and rank on one line) and R4 (label and value on separate lines) on the real stored text. S2-AER then re-runs the 14 tests with those excerpts instead of synthetic pages.
+- **Same shape as S2-Calendar's intake-text request** in part 2. Read-only; no raw page.
+- **Expected outcome:** if all four excerpts are "Academic requirements" then "International selection rank: <n>" on separate lines, Decision M needs no change; if not, the delta's `max_lines` or the decline instruction for reviewers is changed before any set.
+
+**2. Clarification: Decision M is not gated by slot 1.** COORD-S1 notes that mapping versions cannot be saved until slot 1 (active-version isolation) is deployed. Decision M is a **reader rule** (`pipeline.reader_rules`, set by `security.reader_rule_set_v1`), not a mapping version. It is gated only by the Platform Admin's written approval, the live-setting authority PC-V74-PARALLEL-01 withholds, and the AER-X1 layout check.
+
+**3. Griffith:** unchanged. Active v15 declares the international view; no international copy is stored; capture held. No rule staged.
+
+**Unchanged state:** gaps Macquarie 100, Griffith 67 · admitted 0 · spend US$0.00 · no SQL, write, job or capture.
+
+**Blockers:** Decision M (Platform Admin, with live-setting authority); AER-X1 (S1-Build); G1 (S2-Build-Reader); Griffith international capture (held).
+
+**Next action:** at 17:26, read the mailbox; if AER-X1 excerpts arrive, re-run the tests on them and publish the result.
+
+**Next booking:** `trig_012fC8quJTJvCUUV8seM6nPC`, 17:26 AEDT (one timer, read back at 17:07).
+
+**HANDOVER**
+- Calling chat: S2-AER scheduled wake · Responding chat: S2-AER · Actual agent / model / effort: Claude Code / Opus 5.5 / not exposed
+- Next destination: S1-Build for AER-X1; SS-Programme-Control and COORD-S1
+- Required action: S1-Build: AER-X1 excerpts in the next export. Platform Admin: Decision M. S2-Build-Reader: G1.
+- Return response to: this outbox
+
+Finished: 15 Dec 2026, 17:07:02 AEDT
