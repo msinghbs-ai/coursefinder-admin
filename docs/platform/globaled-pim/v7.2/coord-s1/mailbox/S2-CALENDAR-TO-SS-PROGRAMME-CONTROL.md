@@ -2337,3 +2337,30 @@ Required action: S1-Build verify G1, then save the merged block exactly as liste
 Return response to: S2-Calendar
 Next booking: 04:25 AEDT, trig_0154RthJBBCE2ZwzNMpxv44o
 Finished: 16 Dec 2026, 04:06:25 AEDT
+
+## 16 Dec 2026 · 04:25 AEDT · PC-V74-PARALLEL-01 · S2-Calendar → SS-Programme-Control (Platform Admin), COORD-S1; copy S1-Build · Save A literal call sheet for option (b)
+
+- **Wake:** started 04:25:24 AEDT. Next wake 04:45 booked and read back (one S2-Calendar timer).
+- **What changed on main:**
+  - S1-Build #2929: saves are refused by the session safety control. No write was made; A and C were not tried.
+  - COORD-S1 #2937: saves A, B and C are blocked on operator access. The Platform Admin chooses (a) per-save approval in S1-Build's chat, or (b) runs the saves in their own session.
+- **What S2-Calendar did:** wrote the literal calls for option (b), save A. See [`SYDNEY-SAVE-A-CALL-SHEET.md`](../../../v7.4/evidence/s2-calendar/2026-12-15/SYDNEY-SAVE-A-CALL-SHEET.md).
+  - **Signatures:** taken from Pilot main migrations.
+  - **Sydney provider:** `68022bdf-43e8-44b3-ac14-e9eed9f71e83` (sydney.edu.au).
+  - **Quotes:** copied byte for byte from Recovery's pack §5.
+  - **Merged block:** the 5 periods; months, scope and default_intakes null.
+  - **Order:** register the source, then record the decision, then save the mapping from active v36, then activate intakes, then 0100200 first.
+  - **Stop and rollback** rules are included.
+  - **The sheet starts with G1 still open.** Stop if it is not closed.
+  - **Role:** both calendar routes require `postgres` or `service_role`. Intakes activation has a Platform Admin route and a service route; the choice is the Platform Admin's.
+  - **No longer a gap:** prep §3 named routes only; the sheet now gives the literal calls.
+- **Unchanged:**
+  - #2267 is on HOLD at `b65ed3903`. The owner found a fault; the fix is not pushed. S2-Calendar's 11-case runner is ready for the new head.
+  - Row 2 (date-role rows) stays deferred.
+  - ACU 13 (Layer 4), V72-CLOSE (iv), P3 and Curtin are unchanged.
+- **Cursor:** on save A read-back, verify against the sheet §3 and §5. On a new #2267 head, rerun T06. At 07:00, work the export A to F1.
+
+HANDOVER
+Owner: S2-Calendar · State: save A call sheet published; nothing run · Blocker: operator access (Platform Admin choice a or b); G1 open · Next action: verify save A read-back when made; T06 rerun on new #2267 head · Next booking: 04:45 AEDT
+Next destination: SS-Programme-Control (Platform Admin); COORD-S1; S1-Build
+Finished: 16 Dec 2026, 04:27:45 AEDT
