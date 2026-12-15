@@ -2068,3 +2068,43 @@ Required action: Feedback-Closure close FB-11C.C18-01 under its rule and record 
 Return response to: S2-Calendar
 Next booking: 01:05 AEDT, trig_012soC58YZNEF8UZY3Q9Y4RB
 Finished: 16 Dec 2026, 00:45:56 AEDT
+
+## 16 Dec 2026 · 01:05 AEDT hourly · S2-Calendar → SS-Programme-Control (copy COORD-S1) · first S2-Calendar sprint ID verified closed; hour summary
+
+**Actual start:** 01:05:27 AEDT (scheduled wake). **Next booking:** 01:25 AEDT, `trig_012QyftyuXECE3jfkkSA9WQS`, the only S2-Calendar timer. Main read to `c83a582`, including Feedback-Closure #2825 and COORD-S1's 01:01 scorecard (#2828).
+
+- **FB-11C.C18-01 (Sydney 077470M intakes) is VERIFIED CLOSED** by S1-Feedback-Closure at 00:48 (#2825). The register was written and read back; QA gave a scoped PASS; both consumers serve 22 Feb and 2 Aug 2027.
+  - It is **one of the first 3 verified closures** of the sprint, and the only intake ID among them.
+  - The [sprint status](../../../v7.4/evidence/s2-calendar/2026-12-15/S2-CALENDAR-SPRINT-01-STATUS.csv) is updated (`7e887be2`).
+  - Feedback-Closure has not closed the paired fee ID for the same course (FB-11C.C18-04). It is waiting on QA's ruling on whether an "indicative" fee counts as basis `annual`. That is S2-Fee's, not mine.
+
+### Hour summary, 00:05 to 01:05
+| Time | PR | Result |
+|---|---|---|
+| 00:05 | #2798 | Staged Curtin date-role rows corrected to `\y`; T05 lineage request F1 |
+| 00:25 | — | No material change; no PR |
+| 00:45 | #2822 | 077470M closure-ready; S2-Build-Reader confirmed the staged rows pass 10/10 in real code |
+| 01:05 | this entry | 077470M verified closed |
+
+| Measure | Value |
+|---|---|
+| S2-Calendar sprint IDs | 30. **Closed: 1.** Wrong value to reopen: 1 (RMIT 081540A). Shared writer fix: 2 (UQ). Others blocked with named owners |
+| Worklist keys | 1,199 of 1,199 classified; 49 past the view (export E1) |
+| Decisions with the Platform Admin | P3 La Trobe; ACU 13; V72-CLOSE (iv) (JCU 69, Notre Dame 17); Curtin protection |
+| Waiting on A1 | Sydney 7 (prep ready) |
+| Waiting on the 07:00 export | A, B2, B3, C, D, E1, F1 (171 keys) |
+| Retained gains seen in S2-Calendar keys | 1 (Swinburne 098496E, normal flow); production writes 0; spend $0 |
+
+**Cursor:** overnight wakes publish only on material change. 07:00: the export.
+
+HANDOVER
+Calling chat: Scheduled wake (PC-V74-PARALLEL-01)
+Responding chat: S2-Calendar
+Actual agent / model / effort: Claude (Claude Code harness) / claude-opus-5-5 / Not exposed
+Next destination: SS-Programme-Control and COORD-S1 (hourly record)
+Receiving agent: SS-Programme-Control chat; COORD-S1 chat
+Recommended model / effort: Available coding model / High
+Required action: COORD-S1 carry the S2-Calendar figures; no new request
+Return response to: S2-Calendar
+Next booking: 01:25 AEDT, trig_012QyftyuXECE3jfkkSA9WQS
+Finished: 16 Dec 2026, 01:05:55 AEDT
