@@ -1,0 +1,8 @@
+group,feedback_id,cricos_code,field,qa_scoped_value,zoho_v3_course(code AU),website_v3_course(code AU),value_match_both,basis_note,read_at
+QA scoped PASS,FB-9.C09-01,048930F,fee,30500 AUD 2027 annual,30500 AUD 2027 annual,30500 AUD 2027 annual,yes,,16 Dec 2026 00:31 AEDT
+QA scoped PASS,FB-9.C18-01,109236H,fee,33500 AUD 2027 annual,33500 AUD 2027 annual,33500 AUD 2027 annual,yes,,16 Dec 2026 00:31 AEDT
+QA scoped PASS,FB-11A.C08-02,121788H,fee,56800 AUD 2027 approximate yearly,56800 AUD 2027 annual,56800 AUD 2027 annual,yes,source says approximate yearly; both consumers serve basis annual,16 Dec 2026 00:31 AEDT
+QA scoped PASS,FB-11C.C12-05,007448M,fee,49200 AUD 2027 indicative full-time annual,49200 AUD 2027 annual,49200 AUD 2027 annual,yes,source says indicative; both consumers serve basis annual,16 Dec 2026 00:31 AEDT
+QA scoped PASS,FB-11C.C18-04,077470M,fee,60800 AUD 2027 indicative annual,60800 AUD 2027 annual,60800 AUD 2027 annual,yes,source says indicative; both consumers serve basis annual,16 Dec 2026 00:31 AEDT
+QA scoped PASS,FB-11C.C18-01,077470M,intake,2027-02-22;2027-08-02,2027-02-22;2027-08-02,2027-02-22;2027-08-02,yes,,16 Dec 2026 00:31 AEDT
+QA scoped PASS,FB-11C.C02-04,117352D,english,IELTS 7.0 overall and each band 7.0,IELTS 7.00 overall; band 7.0 (university_policy),IELTS 7.00 overall; band 7.0 (university_policy),yes,served source is university_policy (QA asked to confirm applicability),16 Dec 2026 00:31 AEDT
