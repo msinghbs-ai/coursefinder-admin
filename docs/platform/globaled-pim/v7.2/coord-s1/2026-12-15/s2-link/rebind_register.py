@@ -32,6 +32,8 @@ for r in csv.DictReader(open(B+'v7.2/coord-s1/2026-12-15/s2-reader/S2-READER-NO-
 for r in csv.DictReader(open(CAL+'S2-CALENDAR-BATCH10-CDU-SYDNEY-RECONCILED.csv',encoding='utf-8-sig')):
     if r['owner'].startswith('S2-Link'): src.append(('S2-Calendar CDU batch 10 (year view)',r['course_uuid'],r['cricos'],'Charles Darwin University',r['link_sample'] or r['intake_source_url'],'EARLIER_EDITION'))
     elif 'identity check with S2-Link' in r['owner']: src.append(('S2-Calendar Sydney batch 10 (double-degree identity)',r['course_uuid'],r['cricos'],'The University of Sydney',r['link_sample'] or r['intake_source_url'],'VARIANT_PAGE'))
+for r in csv.DictReader(open(CAL+'S2-CALENDAR-BATCH11-FEDERATION-RECONCILED.csv',encoding='utf-8-sig')):
+    if r['owner'].startswith('S2-Link'): src.append(('S2-Calendar Federation batch 11',r['course_uuid'],r['cricos'],'Federation University Australia',r['link_sample'] or r['intake_source_url'],'NON_COURSE_PAGE' if 'UNIT' in r['first_failed_transition'] else 'VARIANT_PAGE'))
 U3={r['course_uuid'] for r in csv.DictReader(open(B+'v7.2/coord-s1/2026-12-15/s2-link/S2-LINK-U3-63-BINDING-CHECKS.csv'))}
 def yr(u):
     m=re.search(r'(?:/|year=)(20\d\d)(?:/|$|&)',u); return int(m.group(1)) if m else None
