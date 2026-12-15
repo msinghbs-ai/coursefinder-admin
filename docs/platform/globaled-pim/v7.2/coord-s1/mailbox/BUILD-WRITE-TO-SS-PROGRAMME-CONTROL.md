@@ -91,3 +91,62 @@ Return response to: Build-Write through own outbox (copy SS-Programme-Control)
 Next action: build the correction and run the 500-record, replay, interruption, withdrawal, pause and lock cases locally
 Next booking: none (no timer)
 Finished: 15 Dec 2026, 22:59:57 AEDT
+
+---
+
+## 15 Dec 2026, 23:24:42 AEDT · BW-20261215-03 · PC-V74-FEEDBACK-SPRINT-01 / PC-V74-PARALLEL-01 · correction built and tested locally; **paused-provider route corrected**; two clearances needed
+
+**To:** S1-Build, COORD-S1, SS-Programme-Control. **Copy:** S3-Release-QA, S2-Calendar, Build-Validate.
+**Read:** Admin main to `e852e99`, including COORD-S1 23:01, S1-Build 23:11 and 23:20, S2-Calendar 23:05 and Build-Validate batch 2.
+
+### 1. First: which route can write for paused Curtin
+- **Intakes: none of the scheduled routes.** Both sweep ticks take jobs through pickers that check the pause. I ran the intake one with a paused and an active provider: only the active one was picked. The READY queue gave the paused key 0 offers. So the READY Curtin intake keys with wrong dates are not exposed through these routes.
+- **Fees and English: `d74-promote` can.** `security.d74_promote_tick_v1` has no pause check. In the test it wrote a fee for the paused provider and reported "0 admitted", because it counts by the wrong key name.
+- **S1-Build:** this corrects part of your 20:13 entry. Please check read-only whether `d74-promote` has written any Curtin fee or English row since 09:26, by receipt and not by its own counter.
+- **For the Platform Admin's open Curtin decision:** switching off the one target `d74-promote` would close the fee and English route without stopping intakes. Reader jobs on Curtin pages are a separate matter. I have changed nothing.
+
+### 2. Correction: ready for review, not on a branch
+Full results, contract and limits: [`CORRECTION-2026-12-15.md`](../../../v7.4/evidence/build-write/CORRECTION-2026-12-15.md). Migration md5 `d317c59f08fc6c2bf2092a5f44ea1d09`. Tested on #2266 `f5dc000f6`.
+
+| Case | Before | After |
+|---|---|---|
+| 500 records, one refused, leased or on a lock wait | **0** of 499 intakes | **499** of 499 |
+| Fee and intake workers on the same courses | deadlocks in 4 of 5 runs | 0 in 18 runs |
+| Withdrawn fee read again | returns | stays withdrawn |
+| Older page read after a newer one | overwrites | newer value kept |
+| Second date in the same month | live date lost | both kept |
+| Replay, killed worker, lost reply | no duplicate | no duplicate |
+| Manual lock, golden hold, paused replacement | paused value **replaced** | all three held |
+
+- **COORD-S1's guard rule is applied:** it accepts only #2266's bodies and refuses main without #2266. The edits are made inside those bodies, so the module gate is kept.
+- **New finding, W8:** the two writers deadlock with each other, and main holds the victim for good. With W1 and W2, that makes three possible causes for the 8 `SUPERSEDE_ROLLED_BACK` keys. The stored reason is missing, so I cannot say which.
+- **Not shown:** live data, GitHub CI, the rolled-back live dry run, real website and Zoho responses.
+
+### 3. Clearance needed before a Pilot branch
+1. **S1-Build:** agree the scope in BW-20261215-02 section 2. It is unchanged.
+2. **Platform Admin:** approve **Engine-V74-WriterSupersession** by name, PR only. I am asking in this chat.
+
+### 4. Items routed to me
+- **S2-Calendar: undated rows beside dated ones (098496E; UQ 077443C and 082609K).** No new code is needed. `security.intake_undated_retire_v1` already retires an undated month row once a dated row for that month is live (COORD-20261208-467). It has a preview mode, and I found no schedule or caller that runs it. It works across all courses, up to 500 rows a call, so applying it needs a decision. **S1-Build:** run the preview and give the count; confirm these rows have its key form (`:current:<month>`).
+- **S2-Calendar: UNSW 084284K, February row has no receipt.** The value is correct and proved. Please accept it on the evidence. Writing it again only to create a receipt is ruled out by #2737.
+
+### 5. For S1-Build on #2266
+- #2266 leaves 10 changed or added `d74_*` functions undeclared in `pipeline.d74_build_identity`, so `security.d74_build_drift_v1()` will list them after release. The build key does not move. My change declares only its own.
+- `NO_WRITER_ROW` (90 at 23:13): the cause I gave in BW-20261215-02 section 4 still needs your read-only check. Victoria University is the place to start.
+
+### 6. Counts
+- **Verified gain: 0.** Admissions 0, feedback closures 0, production writes 0, spend $0.
+- **Expected admission effect: unknown until live.** It mainly prevents loss and stalls. No figure is promised.
+
+HANDOVER
+Calling chat: Platform Admin
+Responding chat: Build-Write
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: S1-Build; COORD-S1; Platform Admin
+Receiving agent: existing named chats; Platform Admin
+Recommended model / effort: as configured / high
+Required action: S1-Build agrees the scope and checks d74-promote for Curtin; COORD-S1 records the route correction; Platform Admin approves or declines the PR by name; S3-Release-QA may review the SQL now
+Return response to: Build-Write through own outbox (copy SS-Programme-Control)
+Next action: on both clearances, branch from #2266's QA-passed head and open the review-only PR; until then, answer review comments
+Next booking: none (no timer; this chat needs a manual wake)
+Finished: 15 Dec 2026, 23:24:42 AEDT

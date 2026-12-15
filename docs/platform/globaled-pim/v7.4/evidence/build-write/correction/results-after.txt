@@ -1,0 +1,158 @@
+######## sup
+== B. one date changes A->B, then the page returns to A (three jobs, three captures)
+1|Semester 1 2027-03-01 active
+1|Semester 1 2027-03-01 inactive | Semester 1 2027-03-08 active
+1|Semester 1 2027-03-01 active | Semester 1 2027-03-01 inactive | Semester 1 2027-03-08 inactive|intakes#1 ADMITTED receipt ; intakes#1 ADMITTED receipt ; intakes#1 ADMITTED receipt
+== C. page prints two dates in one month under one label; one of them is live
+1|March 2027-03-01 active
+1|March 2027-03-01 active | March 2027-03-22 active
+0|March 2027-03-01 active | March 2027-03-22 active|intakes#1 ADMITTED receipt ; intakes#1 FIELD_ALREADY_FILLED ; intakes#2 ADMITTED receipt ; intakes#1 FIELD_ALREADY_FILLED ; intakes#2 PREVIOUS_FIELD_VALUE_AMBIGUOUS
+== D. first fill with two dates in one month under one label
+2|March 2027-03-01 active | March 2027-03-22 active|intakes#1 ADMITTED receipt ; intakes#2 ADMITTED receipt
+######## fence
+== E. three courses; E2 is leased by another owner when the batch runs
+-- intake batch
+{"batch": "5050914b-9bbc-4b33-b072-e92bbdd78a20", "state": "awaiting_readback", "valid": 0, "invalid": 0, "written": 2}
+-- fee batch
+{"batch": "a4e9be85-c8a3-4f58-88b1-231aa4281a09", "state": "awaiting_readback", "valid": 0, "invalid": 0, "written": 2}
+E1|March 2027-03-01 active|30000.00 annual active|intakes#1 ADMITTED receipt ; fees#1 ADMITTED [admitted] receipt
+E2|(none)|(none)|intakes#1 WRITE_TRANSIENT_RETRY [course_leased] ; fees#1 NATIVE_FEE_ROW_REFUSED [failed:UNFENCED_GOVERNED_WRITE: course:1a8b4434-624c-bffa-4a2d-cb951edc4049:fees (governed work writes only courses it claimed)]
+E3|March 2027-03-01 active|32000.00 annual active|intakes#1 ADMITTED receipt ; fees#1 ADMITTED [admitted] receipt
+######## fee
+== F. fee changes A->B->A->B (one capture each)
+1|40000.00 annual active
+1|40000.00 annual superseded | 42000.00 annual active
+1|40000.00 annual active | 40000.00 annual superseded | 42000.00 annual superseded
+fees#1 ADMITTED [admitted] receipt ; fees#1 ADMITTED [admitted] receipt ; fees#1 ADMITTED [admitted] receipt
+== G. the same evidence is judged again by a later job
+== H. fee key held by an unverified row, nothing live
+0|39000.00 annual unverified|fees#1 NATIVE_FEE_ROW_CONFLICT_OR_KEY_MISSING
+######## wd
+== M1. intake withdrawn, then the same date read again from a NEW page
+1
+1
+0|August 2027-08-30 withdrawn|intakes#1 ADMITTED receipt ; intakes#1 NATIVE_FENCE_OR_DUPLICATE
+== M2. withdrawn intake, another date live for the same label, withdrawn date read again (supersede route)
+1|August 2027-08-23 active | August 2027-08-30 withdrawn
+0|August 2027-08-23 active | August 2027-08-30 withdrawn|intakes#1 ADMITTED receipt ; intakes#1 NATIVE_FENCE_OR_DUPLICATE ; intakes#1 ADMITTED receipt ; intakes#1 NATIVE_FENCE_OR_DUPLICATE [withdrawn_value]
+== M3. fee withdrawn, another fee live, the SAME withdrawn page read again
+1
+1
+20000.00 annual inactive | 39000.00 annual active
+0|20000.00 annual inactive | 39000.00 annual active|fees#1 ADMITTED [admitted] receipt ; fees#1 NATIVE_FEE_ROW_CONFLICT_OR_KEY_MISSING [held:withdrawn_value]
+== J. an OLDER stored page re-read after a newer page set the value (intake, fee)
+1|1
+0|0
+March 2027-03-08 active|42000.00 annual active|intakes#1 ADMITTED receipt ; fees#1 ADMITTED [admitted] receipt ; intakes#1 FIELD_ALREADY_FILLED [newer_page_kept] ; fees#1 FIELD_ALREADY_FILLED [unchanged:newer_page_kept]
+######## tick
+== Q. the admission tick, five keys, one course leased by another owner
+NO_STRUCTURED_INTAKE_ROWS
+written|ADMITTED|4|1
+ready|WRITE_TRANSIENT_RETRY|1|1
+-- five more offers, back-off waived
+written|ADMITTED|4|1
+held|WRITE_TRANSIENT_RETRY|1|2
+4
+######## tick2
+== T1. tick 1: one of five leased; a key of a paused provider is ready
+active ready WRITE_TRANSIENT_RETRY x1 offers 1 | active written ADMITTED x4 offers 1 | paused ready - x1 offers 0
+-- 61 s later, lease still held
+active ready WRITE_TRANSIENT_RETRY x1 offers 2 | active written ADMITTED x4 offers 1 | paused ready - x1 offers 0
+-- the lease ends; 61 s later
+active written ADMITTED x5 offers 3 | paused ready - x1 offers 0|5 live intakes
+== T2. the batch called directly for a paused provider, nothing live yet (plain insert; not part of this change)
+1
+######## exh
+== X. a lock wait that never clears
+held|WRITE_TRANSIENT_AFTER_RETRIES|3|3 tries
+######## hard
+== R1. failed replacement: the new row is refused; the live value must stay
+intake 1, fee 1
+intake 0, fee 0|March 2027-03-01 active  //  40000.00 annual active  //  last: fees NATIVE_FEE_ROW_REFUSED [failed:fixture: insert refused] ; intakes SUPERSEDE_ROLLED_BACK [fixture: insert refused]
+== R2. failed replacement: the new row lands but the old one cannot be retired
+intake 0, fee 0|March 2027-03-01 active  //  40000.00 annual active  //  last: fees SUPERSEDE_ROLLED_BACK [held:supersede_rolled_back:fixture: retire refused] ; intakes SUPERSEDE_ROLLED_BACK [fixture: retire refused]
+== R3. replacement hits a lock wait: bounded retry, then written once when it clears
+intake 0, fee 0|March 2027-03-01 active  //  40000.00 annual active  //  last: fees WRITE_TRANSIENT_RETRY [failed:fixture: lock wait] ; intakes WRITE_TRANSIENT_RETRY [fixture: lock wait]
+intake 1, fee 1|March 2027-03-01 inactive | March 2027-03-08 active  //  40000.00 annual superseded | 41000.00 annual active  //  last: fees ADMITTED [admitted] ; intakes ADMITTED
+== R4. receipt for each admitted change, replacement receipts carry the earlier row
+insert|fees|1|0
+insert|intakes|1|0
+supersede|fees|1|1
+supersede|intakes|1|1
+== L. manual lock: live value kept, unlocked sibling written
+intake 1, fee 1|March 2027-03-01 active  //  40000.00 annual active  //  last: fees NATIVE_FEE_LOCK_OR_FENCE [held:refused_by_lock_or_fence] ; intakes SUPERSEDE_ROLLED_BACK [s1805: the new intake was not stored (lock, fence or duplica]
+March 2027-03-08 active  //  42000.00 annual active  //  last: fees ADMITTED [admitted] ; intakes ADMITTED
+== P. paused provider: no replacement
+intake 0, fee 0|March 2027-03-01 active  //  40000.00 annual active  //  last: fees SUPERSEDE_ROLLED_BACK [held:provider_paused] ; intakes SUPERSEDE_ROLLED_BACK [provider_paused]
+-- paused, page prints the live date and a second one (the W2 path)
+intake 0, fee 0|March 2027-03-01 active  //  40000.00 annual active  //  last: fees SUPERSEDE_ROLLED_BACK [held:provider_paused] ; intakes SUPERSEDE_ROLLED_BACK [provider_paused]
+== G. golden-page hold on one module of a provider
+intake 0, fee 0|(none)  //  (none)  //  last: fees NATIVE_FEE_ROW_REFUSED [failed:GOLDEN_PAGE_HOLD: course_fees 8c912dfe-50e4-e097-3e89] ; intakes NATIVE_ROW_REFUSED [GOLDEN_PAGE_HOLD: course_intakes 8c912dfe-50e4-e097-3e89-6f4]
+-- hold lifted: the same job is picked again by the existing wake rule
+intake 1, fee 1|March 2027-03-01 active  //  40000.00 annual active  //  last: fees ADMITTED [admitted] ; intakes ADMITTED
+== A. two pages of one course disagree and are re-read in turn (older page O, newer page N)
+March 2027-03-01 inactive | March 2027-03-08 active  //  27960.00 annual superseded | 29640.00 annual active  //  last: fees FIELD_ALREADY_FILLED [unchanged:newer_page_kept] ; intakes FIELD_ALREADY_FILLED [newer_page_kept]
+######## 500 records, leased
+== malformed kind: leased
+intakes|13|done|NO_STRUCTURED_INTAKE_ROWS
+Time: 8930.685 ms (00:08.931)
+fees|13|done|NO_STRUCTURED_FEE_ROWS
+Time: 13954.014 ms (00:13.954)
+intakes written 499, fees written 499, receipts 998, receipts matching a live row 998, rows without a receipt 0
+course 250:|(none)|(none)|intakes#1 WRITE_TRANSIENT_RETRY [course_leased] ; fees#1 NATIVE_FEE_ROW_REFUSED [failed:UNFENCED_GOVERNED_WRITE: course:868d8668-9b9c-84af-cc1a-2d061496fc71:fees (governed work writes only courses it claimed)]
+-- replay: same job again, then a new job over the same evidence
+after replay: intakes written 499, fees written 499, receipts 998, receipts matching a live row 998, rows without a receipt 0
+######## 500 records, raises
+== malformed kind: raises
+intakes|13|done|NO_STRUCTURED_INTAKE_ROWS
+Time: 8032.604 ms (00:08.033)
+fees|13|done|NO_STRUCTURED_FEE_ROWS
+Time: 13377.740 ms (00:13.378)
+intakes written 499, fees written 499, receipts 998, receipts matching a live row 998, rows without a receipt 0
+course 250:|(none)|(none)|intakes#1 NATIVE_ROW_REFUSED [fixture: database refused this row] ; fees#1 NATIVE_FEE_ROW_REFUSED [failed:fixture: database refused this row]
+-- replay: same job again, then a new job over the same evidence
+after replay: intakes written 499, fees written 499, receipts 998, receipts matching a live row 998, rows without a receipt 0
+######## 500 records, lock_timeout
+== malformed kind: lock_timeout
+intakes|13|done|NO_STRUCTURED_INTAKE_ROWS
+Time: 8272.919 ms (00:08.273)
+fees|13|done|NO_STRUCTURED_FEE_ROWS
+Time: 13885.618 ms (00:13.886)
+intakes written 499, fees written 499, receipts 998, receipts matching a live row 998, rows without a receipt 0
+course 250:|(none)|(none)|intakes#1 WRITE_TRANSIENT_RETRY [fixture: lock wait] ; fees#1 WRITE_TRANSIENT_RETRY [failed:fixture: lock wait]
+-- replay: same job again, then a new job over the same evidence
+after replay: intakes written 499, fees written 499, receipts 998, receipts matching a live row 998, rows without a receipt 0
+######## 500 records, bad_value
+== malformed kind: bad_value
+intakes|13|done|NO_STRUCTURED_INTAKE_ROWS
+Time: 8704.477 ms (00:08.704)
+fees|13|done|NO_STRUCTURED_FEE_ROWS
+Time: 14735.453 ms (00:14.735)
+intakes written 499, fees written 499, receipts 998, receipts matching a live row 998, rows without a receipt 0
+course 250:|(none)|(none)|intakes#1 NATIVE_ROW_REFUSED [start_date_missing] ; fees#1 NATIVE_FEE_ROW_REFUSED [held:no_amount]
+-- replay: same job again, then a new job over the same evidence
+after replay: intakes written 499, fees written 499, receipts 998, receipts matching a live row 998, rows without a receipt 0
+######## 500 records, bad_hash
+== malformed kind: bad_hash
+intakes|13|done|NO_STRUCTURED_INTAKE_ROWS
+Time: 9698.683 ms (00:09.699)
+fees|13|done|NO_STRUCTURED_FEE_ROWS
+Time: 14057.359 ms (00:14.057)
+intakes written 499, fees written 499, receipts 998, receipts matching a live row 998, rows without a receipt 0
+course 250:|(none)|(none)|intakes#1 RETAINED_HASH_MISMATCH ; fees#1 RETAINED_HASH_MISMATCH
+-- replay: same job again, then a new job over the same evidence
+after replay: intakes written 499, fees written 499, receipts 998, receipts matching a live row 998, rows without a receipt 0
+######## interruption and two workers
+killed mid-intakes: 1
+after the kill: 0 intakes, 0 fees, 0 receipts, 0 batches
+after the re-run: 120 intakes, 0 fees, 120 receipts, 3 batches
+reply lost, sent again: 120 intakes, 0 fees, 120 receipts, 3 batches
+killed mid-fees: 1
+after the kill: 120 intakes, 0 fees, 120 receipts, 3 batches
+after the re-run: 120 intakes, 120 fees, 240 receipts, 6 batches
+reply lost, sent again: 120 intakes, 120 fees, 240 receipts, 6 batches
+-- two workers on one job (new pages, same values changed for all 120)
+worker 2: intakes 3 done, fees 0 busy
+worker 1: intakes 0 busy, fees 3 done
+240 intakes, 240 fees, 480 receipts, 12 batches
+live per course: intakes 1, fees 1; receipts whose row is live as written: 240
