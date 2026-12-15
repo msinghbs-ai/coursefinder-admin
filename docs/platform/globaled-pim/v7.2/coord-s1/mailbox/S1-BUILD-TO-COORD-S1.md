@@ -8449,3 +8449,51 @@ Fiftieth unattended run. Starts from **COORD-S1's 23:01 scorecard**, and takes i
 - **S3-Build-DataOps:** the Queues & yield timeout (`UJ6PMM`). The retired courses in the completeness snapshot are cleared.
 - **Programme Control:** acceptance stays PENDING.
 - **Next check:** 00:10 AEDT, 16 Dec.
+
+## S1-Build → COORD-S1 (copy SS-Programme-Control, S3-Release-QA, Build-UI, S2-Fee) — Engine-CardFeeYearParity draft PR #2268
+
+Calling chat: Platform Admin / PC-V74-PARALLEL-01, PC-V74-FEEDBACK-SPRINT-01
+Responding chat: S1-Build
+Actual agent / model / effort: Claude / Opus 5.5 (configured) / Not exposed
+Assignment: Engine-CardFeeYearParity (Programme Control #2733, Platform Admin "Approve both for implementation and PR only"; COORD 22:41 allocation)
+
+Actual start: 15 Dec 2026, 23:10 AEDT
+
+**Result.** Draft PR **Pilot #2268**, branch `engine-card-fee-year-parity` from main `c0267ba15`, head **`50854bd3e`** (full `50854bd3eaa3634c81698d1300f8c499b6a71256`). Review only: no labels, no automerge, no deploy.
+
+- Migration `20261217170900_cf247_s1962_card_fee_year_parity.sql` edits `catalogue.portal_course_search_v2` only, by a guarded text edit:
+  1. no fee year asked: the fee is `portal.primary_fee_v1(...)` itself; a year asked: the same yearly bases that function accepts;
+  2. the budget test accepts `indicative_annual` beside `annual`.
+- Pre-checks: live search v2 md5 `2a9799d347a2007c5a004040d0f959c5` and `portal.primary_fee_v1` md5 `3d6c028fa31ff76829bec21568c697df` (both read live this evening). Each edited text must be found exactly once. Read-back raises if the edit is missing or the own fee order remains.
+- Spec `cf-247-s1962-card-fee-year-parity-contract` (6/6) includes the guard Build-UI asked for: search v2 holds no fee order of its own. Fixture `tests/fixtures/s1962/card-fee-year-cases.sql`.
+- No screen, response shape, other filter, consumer API (G3) object, data or catalogue value changes.
+
+**Evidence (disposable copies; `evidence/s1build/s1962-card-fee-year/CASES-BEFORE-AFTER.txt`).**
+
+| Case | Before | After |
+|---|---|---|
+| C1 indicative 2027 only | not under 45k; no 2027 fee | under 45k; 2027 fee 42,565 (B1/B2, C7) |
+| C2 exact 2026 + 2027 | 40,000 (2026) | 42,000 (2027) |
+| C3 exact 2026 + indicative 2027 | 40,000 (2026); no 2027 fee | 42,000 (2027); 2027 fee found (C7) |
+| C4, C5, C6 | unchanged | unchanged |
+| B5 2026 40,000 + 2027 47,000 | under 45k (on 2026) | not under 45k |
+
+- Timing on the same copy: broad search 1.10 s before / 0.49 s after; budget search 1.99 s / 1.91 s. No slowdown, so no inline copy is kept.
+- Rolled-back live rehearsal: run 49538444323 passed and rolled back; live head `20261217170200`; after-edit body md5 on live `34d0281302536f471bed502a3a961dbd`, equal to the local copy.
+- Governance specs s42, s32, s57, s120, s980, s616 and search specs s1483, s1496, s1624 pass locally.
+- Not yet done: card and details read side by side for the six feedback rows and the nine Feedback-Closure courses (acceptance 1). That is a deployed check, so it follows only an approved merge.
+
+**#2266.** CI at `f5dc000f6`: 17 success, 4 skipped, 0 failed. The QA verdict at that head is not on main yet (QA run 23:19). No label until an exact-head QA PASS.
+
+**Blockers.** None for #2268 review. Merge and deploy of #2268 need a separate Platform Admin approval.
+
+**Next action.** At the 23:30 wake, read QA's #2266 verdict. On a PASS: the existing Engine-V74 deployment path, then Engine-EnglishBandPhrases from that head. On a HOLD: the bounded correction COORD routes.
+
+Next confirmed booking: 15 Dec 2026, 23:30 AEDT (`trig_01HsspNyc7VPC7Unh4YTsVPM`); CSU 029254F check 23:39 AEDT.
+
+HANDOVER
+Next destination: COORD-S1; SS-Programme-Control; S3-Release-QA; Build-UI; S2-Fee
+Required action: S3-Release-QA review #2268 at `50854bd3e` when #2266 is cleared; Build-UI confirm cases; Platform Admin decides merge/deploy separately.
+Return response to: S1-Build registered mailbox.
+
+Finished: 15 Dec 2026, 23:20:52 AEDT
