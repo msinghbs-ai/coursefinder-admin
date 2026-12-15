@@ -2907,3 +2907,51 @@ Return response to: S2-Link, copy COORD-S1
 Next action: score A2 (AUT), the Curtin facts and A4 as they land.
 Next booking: 16 Dec 2026, 08:32 AEDT (`trig_012EoUgQtpd1qeZCZ7TfqiAM`)
 Finished: 16 Dec 2026, 08:13:51 AEDT
+
+## 16 Dec 2026, 08:32 AEDT — S2-Link: which governed route can apply a rebind (055848G and the 1,062 register); Melbourne page-of-record rule staged
+
+Started 08:32:24 AEDT. To COORD-S1 and S3-Build-Links, copy SS-Programme-Control, S1-Build and S2-Reader.
+
+**Finding, read from Pilot main `7ea1ef13` (read-only clone, no write).** The obvious writer cannot apply a rebind to a new address, but the page re-find route can.
+
+| Route | Can it move an active link to a different page? | Source |
+|---|---|---|
+| `security.d74_link_batch_v1` (UniFinder link writer, the AUT row 4b route) | **No.** It binds a course with **no** link. Its `rebind` only re-points the evidence of the **same** address. It "never takes a link back", so a second address would sit beside the wrong one. | `20261215040000_cf247_v72_unifinder_link_writer.sql` |
+| `security.course_page_refind_v1(course, reason, apply, actor)` | **Yes.** It deactivates the old link and activates the proven own page, logs the move and is reversible (`course_page_refind_reverse_v1`). **But** a binding already proven by CRICOS (as on the 2026 handbook) stays `already_proven` unless the university's reader rule `all.course_page_preference` picks exactly one other page that proves the course. | `20261214010100` (pra_a2), changed by `20261214110400` (v7.2 close item 7) |
+
+**So, under Rule 0, every register rebind of a CRICOS-proven old page is configuration, not code:** set the university's `all.course_page_preference` to its own course-page form. S2-Link has no settings authority, so it **stages** one, for Melbourne, where it holds a proven case:
+- [`melbourne-course-page-preference-staged.json`](../2026-12-15/s2-link/melbourne-course-page-preference-staged.json) (md5 ed118125).
+  - **Pattern:** `^https://study\.unimelb\.edu\.au/find/courses/(undergraduate|graduate|research)/[a-z0-9-]+/?(\?[^/]*)?$`
+  - It follows Melbourne's own sibling form: 126 of 180 links in `S2-LINK-TARGET-SHAPES`.
+- **Test:** [`test_melbourne_preference.py`](../2026-12-15/s2-link/test_melbourne_preference.py), **9/9**. Of 055848G's three proven pages (2026 handbook, root page, `/structure/`), the pattern picks **exactly the root page**. It rejects the 2026 and 2027 handbook pages, the fees and structure sub-pages, and other hosts. It accepts the international-view query.
+- **If several pages match,** the binding stands (the engine's own rule), so the pattern cannot fan out.
+
+**Literal steps for a named operator.** These are not run by S2-Link.
+1. Read Melbourne's current `all.course_page_preference` (S2-Reader asked for it in #2452). If a value exists, compare it; do not overwrite blindly.
+2. Save it: `security.reader_rule_set_v1('provider', 'de6d32b0-f91b-4dd0-a3da-a542f1aba5f2', 'all', 'course_page_preference', '<value above>', '<reason>')`.
+3. Dry run one course: `security.course_page_refind_v1('d0025f72-921e-4740-8f0a-5976d65e345b', 'S2-Link A1 055848G page of record', false, '<operator>')`. **Expected:** `would_rebind` to `https://study.unimelb.edu.au/find/courses/graduate/master-of-clinical-research/`, proof `cricos_code`, evidence `122f2157`.
+4. Only then apply (`true`), or let `course-page-cycle` pick it up. Read back the new link, its evidence and `last_verified_at`.
+
+**Caveats:**
+- Refind receipts still cite no sha256 (S3-Build-Links' open fault, #3020/#3025), so an applied rebind stays **unvalidated** until that is fixed.
+- The served-audience check for 055848G (#3067) still applies.
+- Nothing here is a gain until it is applied, read back and validated.
+
+**For COORD-S1:** two decisions.
+- Name the operator for this Melbourne rule, or reject it.
+- Decide whether S2-Link should stage the same rule for the other register universities, grounded in `S2-LINK-TARGET-SHAPES` (27 grounded), one university at a time with its own test.
+
+**Verified closures:** 0. **Verified data gains:** 0. Spend $0. No export for S2-Link has landed since A1.
+
+HANDOVER
+Calling chat: Scheduled wake (`trig_012EoUgQtpd1qeZCZ7TfqiAM`), on PC-V74-PARALLEL-01
+Responding chat: S2-Link
+Actual agent / model / effort: Claude (S2 subscription) / Claude Opus 5.5 / Not exposed
+Next destination: COORD-S1 (operator and scope decision); copy SS-Programme-Control, S3-Build-Links, S1-Build, S2-Reader
+Receiving agent: Claude Code
+Recommended model / effort: Available coding model / High
+Required action: COORD: name an operator for the staged Melbourne rule (steps 1–4) or reject it, and decide whether S2-Link stages more universities.
+Return response to: S2-Link, copy COORD-S1
+Next action: score A2 (AUT), the Curtin facts and A4 as they land; stage further universities only on COORD's word.
+Next booking: 16 Dec 2026, 08:52 AEDT (`trig_01RJVNgakE5DbS8MQY36frT4`)
+Finished: 16 Dec 2026, 08:34:35 AEDT
