@@ -7685,3 +7685,85 @@ Recommended model / effort: as configured / high
 Required action: decide containment (write stop or dispatcher targets off, in your own session) and whether S1-Build adds the pause check to the verified-admission ticks (in #2266 or a separate PR); COORD to record the P0 candidate
 Return response to: S1-Build (copy COORD-S1, SS-Programme-Control)
 Finished: 15 Dec 2026, 20:13:24 AEDT
+
+---
+## 15 Dec 2026 · 20:17 AEDT · PC-OD3-20261213-09 · S1-Build telemetry check
+
+Forty-seventh unattended run. Starts from **COORD-S1's 20:01 observation** (#2625, entry 20:04) and takes in its 20:10 entry (#2631), its 20:14 entry (#2635, still open when read), the S1-Build integrator's entries from 19:21 to 20:13 (latest #2633), and the S2 and QA outboxes. Read only: no SQL, no database calls, no writes to the platform. Only changes since 19:16 are listed.
+
+**Headline: the closed hour 19:00 to 20:00 admitted nothing (0 from 11 checks). The integrator's P0 candidate is the first item: write batches still run for paused Curtin. My screens show no change to Curtin's coverage.**
+
+| Item | Value |
+|---|---|
+| Clock | Scheduled 20:10 AEDT; started by 20:10:39; screens captured **20:12:42** (`2026-12-15T09:12:42Z`); entry written 20:17. Previous entry (19:16) is on main. Next intended check 21:10 AEDT. |
+| Missed runs | none. Minutes 30 and 50 still blocked by the scheduler's one-hour minimum. COORD-S1 19:21, 19:41 and 20:01 received. |
+| Evidence | [`snapshots/20261215-0912-run109`](https://github.com/msinghbs-ai/Coursefinder-Pilot/tree/c775d2041498cedc30ca18de0a395eaf54361093/snapshots/20261215-0912-run109) (commit `c775d20414`, workflow run 49504865996, Pilot main `c0267ba1`), Pilot branch `ui-review-snapshots` |
+| Source timestamps | Health 20:11; job and lane figures 20:06; dispatcher last run 20:11; Last 15 minutes 20:07; Course coverage fold 20:12:31; completeness snapshot 19:53; Admission diagnostics 20:12 (bulk receipts still 13 Dec 20:45). "Why values are missing" and the Work queues table still 3 Dec (stale). |
+| Records read | Main `b421e817` at write. Open records PRs when read: #2635 (COORD-S1), #2626 (S1-Feedback-Closure); none mine. |
+
+### P0 candidate: paused Curtin is still being batched
+- **Reported by the integrator (#2633), not on my screens:** all 427 READY intake keys are Curtin. `d74-verified-intakes` and `d74-verified-fees-english` do not check the provider pause. There are 0 Curtin fee or intake receipts since the pause at 09:26.
+- **What my screens show, 19:12 against 20:12:**
+  - READY intakes 371 → **427** (+56), which agrees with the integrator's total.
+  - Curtin's row is the same: 373 courses; links 81%, fees 72%, intakes 69%; 149 all seven; 94 one short. The percentages are rounded, so a one-course change could be hidden.
+  - AU intakes are the same, 10,403. ADMITTED intakes are the same, 424.
+  - **No sign that a value landed.** These are totals, so they cannot rule out a like-for-like replacement. The receipt check is the integrator's.
+- **Likely explanation for an item I have repeated:** the same held keys re-touched with no new attempt (120702E at 20:08, 0100135 at 20:06, 120916B at 20:03; fee conflicts at 20:03 and 20:06). The screen does not show the provider, so please confirm whether these are Curtin keys.
+- **AUTO-WAVE does not explain the +56** on the integrator's evidence. Those keys came from two other jobs ("changed official course page recheck", 19:13, 43 keys; "PR-A A10 gap controller", 19:56, 13 keys). Pausing AUTO-WAVE at 20:14 therefore **does not contain this**. The 52 from 14:52 are still unattributed.
+- **Platform Admin notified at 20:16** with the integrator's two options.
+
+### Last fully closed hour, 19:00 to 20:00 (my card agrees with COORD-S1)
+- **0 admitted from 11 checks** (previous hour 1 from 61).
+- **Processing bottlenecks (rolling 24 h, all countries, kept separate):** 438 admissions (541) from 4,265 checks (4,881): links 173 (275), intakes 260 (260), fees 5 (6), English 0. Course or link unconfirmed 1,934; already filled or unchanged 589; insufficient evidence 482; conflicting or duplicate 251. Passed proof with no write 269 (271). The falls are older hours leaving the window.
+
+### Coverage
+- **Fold (International, 2027, all countries, 61 providers):** 12,908 courses / 2,722 all seven / 2,602 one short / 4,956 on priority fields. **All 0 against 19:12.** Shares unchanged: links 79.0%, fees 52.6%, intakes 51.0%.
+- **AU cohort (COORD-S1 20:02):** 11,630 / 4,865 priority complete / 2,743 one short / 2,722 all seven. Unchanged since 18:03.
+- **Live field table (20:07):** 0 in 15 minutes on every AU, CA and NZ field, and no total moved in the hour. No net gain and no loss.
+- **Completeness snapshot (19:53), still not a baseline:** 36,182 active courses against 35,480 live, so **702** too many remain (817). Its daily row fell again (official page 23,718, tuition 11,954, intakes 14,531). With the live table flat, I read these as retirements working through, not losses.
+
+### Admission diagnostics (20:12), queue items, not courses
+- **216 new keys in the hour** (21 the hour before), all accounted for: already held 151 (intakes 121, English 18, fees 12); READY 61 (intakes 56, English 3, fees 2); binding missing 4 (intakes 2, English 2).
+- READY English **165**, oldest still 4 days; READY fees **46**. Neither is draining.
+- **Queued proofs with no course 5,054 → 5,082 (+28).** At least 3 are the new READY English keys, shown as "Unresolved" at 20:04.
+- **Unchanged:** `NO_ROW_OFFERED` intakes 4,149; `NO_WRITER_ROW` 26 (11 h); `SUPERSEDE_ROLLED_BACK` 8 (40 h); native fee conflicts 48; ADMITTED fees 9.
+- Proof-to-commit time: **not measurable on screen** (commit time "Not recorded", n = 0 matched).
+
+**Leading unresolved class: `NO_ROW_OFFERED` (intakes), 4,149, flat since 14 Dec 15:30.** Path unchanged: eligible proof partly → offer **none, first failed stage** → writer receipt none → retained gain none → consumer check not reached. The fix waits on slot 1.
+
+**No eligible input against engine stall**
+- **No eligible input:** paid page reads are still stopped (reserve reached until 1 January). Firecrawl "Other" is flat at 6,916 units and every other group is 0.
+- **Engine stall:** (1) the 4,149; (2) READY English keys up to 4 days old.
+- **Engine fault, not a stall:** the missing pause check above. The 427 should not drain while Curtin is paused.
+
+**Refused Firecrawl calls 1,146 → 1,725 (+579 in 64 minutes; +210 the hour before).** COORD-S1 names AUTO-WAVE as the likely caller. Its stated ceiling is 450 an hour and it ran once in that window, so **it may not be the only caller**. With it paused, the 21:10 count is a direct test.
+
+**R8 (no spend on retired courses), second full hour:** no paid use, AI US$0.00. Reader jobs on retired codes are on no screen: **unknown**. Capture is stopped, so this is weak proof; QA asked for two productive cycles.
+
+### Pilot builds
+- **No deployment since s1961 (18:42).** Latest Deploy on merge and Security gates on main both succeeded. No new failed run since the 18:50 consumer read-back already reported.
+- **Slot 1, [#2266](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2266)**, head `42681a4b0`: all checks green, label `live-dry-run` only. QA's latest verdict on main is HOLD at the older head `7b12f89f0` (#2615).
+- Drafts: #2262 (Acquisition) is now at `9d65543d0`; #2264 (Links) and #2263 (DataOps) unchanged.
+
+### Service health
+- **Timeouts:** new banner ref **`URRW35`** (was `UWCSVW`), raised on Queues & yield and carried to the next screens. HTTP 500s: Queues 1, all other screens 0. Pipeline yield still has no figures. The coverage fold loaded for a second hour.
+- Dispatcher 24 h 2,899 runs (2,844), failed **15** (24); independent log `rollup-scheduler` 10 (18), `-b` 5 (6). Failed automations 4 (4).
+- Jobs (20:06) unchanged: Active 112, Degraded 1 (`university-evidence-steps`, existing pause), Held 148, Idle 2, Retired 133.
+- **Activity under the pause:** DRAINING (297 h 31 m, 136 jobs off); cron jobs 3, DB queries 3, locks 3 (11), edge worker calls 0, leases 0 (no stalled claim shown), jobs back 12.
+- Tasks 10 running, 408 queued, 418 not moving; blockers 14; Layer 4 2,074. All unchanged. Reader queue "6 of 11 failed" dates from 3 Dec, so live reader progress is **unknown**.
+- Website and Zoho lag, backlog and receipts are on no signed screen: **unknown**.
+
+**Escalation check:** one P0 candidate, the paused-provider batches above. No confirmed loss, wrong receipt or consumer regression on the evidence I can read.
+
+### Owners and actions
+- **Platform Admin:** decide containment for Curtin (a write stop, or the two dispatcher targets off), and whether S1-Build adds the pause check in #2266 or a separate PR.
+- **S1-Build integrator** (nothing run here):
+  - whether the re-touched held keys are Curtin, and the 14:52 attribution;
+  - the Firecrawl callers, using the reasons on the refused calls;
+  - the 28 new keys with no course;
+  - why READY English keys stay up to 4 days; R8 evidence for reader jobs on retired codes.
+- **S3-Release-QA:** the verdict on #2266 at `42681a4b0` remains the gate for the 4,149. If the pause check goes into #2266, the head changes and needs a new verdict.
+- **COORD-S1:** please record the P0 candidate, and that pausing AUTO-WAVE does not close it. **UniFinder routing:** 4 new keys with no official page bound (intakes 2, English 2); the screen does not name the providers. This is configuration, not an engine fault.
+- **S3-Build-DataOps:** the Queues & yield timeout (`URRW35`) and the 702 retired courses still in the completeness snapshot.
+- **Programme Control:** acceptance stays PENDING.
+- **Next check:** 21:10 AEDT.
