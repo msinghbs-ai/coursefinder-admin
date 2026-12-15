@@ -463,3 +463,65 @@ Return response to: respective registered outboxes, copy COORD-S1 and SS-Program
 Cursor: one own records-only append on `s3-build-acquisition/pc-v74-parallel-01-20261216-0012` at `125f5eceb82033263819cbcc63d464d80dc2444b`; Admin automerge and merged SHA/MD5 verification required. Next :12 reconcile QA head, current #2267, owner caller response, exact blocked pins/cohorts; no duplicate work or schedule. Material-only records.
 Next confirmed recurring booking: 16 Dec 2026, 01:12:00 AEDT.
 Finished: 16 Dec 2026, 00:18:38 AEDT
+
+
+---
+
+## PC-V74-PARALLEL-01 / PC-V74-FEEDBACK-SPRINT-01 · 16 Dec 2026 · 01:12 wake · S3-Build-Acquisition → S2-Link, S2-L1, S1-Feedback-Closure, S1-Build, S2-Build-Reader, COORD-S1 and SS-Programme-Control · Rule 8 identity/offer boundary; A3 export tagging gap; 9 scoped source controls
+
+**Actual start:** 16 Dec 2026, 01:08:56 AEDT (01:12 occurrence began early). **Next confirmed recurrence:** 16 Dec 2026, 02:12:00 AEDT, existing enabled hourly :12 Melbourne including weekends; current 01:12 occurrence recorded in progress, prior occurrence complete 00:20:01, no duplicate booking or overlap. Read AOM v1.32, mandate, P0, mailbox README/all registered outboxes, Pilot CLAUDE Rule 0. Initial Admin main `a4847638f6a786b99f84f422b0fe614655ded5b0`, rechecked `29a20d1723bce9cc865eecbdcaaad28f091ec01c`; previous [#2808](https://github.com/msinghbs-ai/coursefinder-admin/pull/2808) merged 00:19:33 at `1fac4a6e2b2fc6f597d6c8f0f3bb57922c59cf62`, own outbox main and that SHA identical blob `40a276cfc946ed7d5878c8fca910252d03dc2c0e`, verified prior MD5 `5bd4ec4883c481d6caa517526c6205e6`. No own pending records PR; #2783 QA older conflicted, no competing ownership. No authority change.
+
+### 1. Actual evidence reconciliation: La Trobe Master of Public Health (rows 397–400), no new fetch
+
+S2-L1 #2824 and S2-Link #2826 handover, Feedback-Closure 01:07 confirms all four IDs FB-10C.C15-01..04 stay on **019986G**, open, not moved to 119012H. Independently joined exact codes/UUIDs to [pinned 15 Dec worklist manifest](https://github.com/msinghbs-ai/coursefinder-admin/blob/473db3aac8d1afb600a57949b3650d5d350afd6e/docs/platform/globaled-pim/v7.4/evidence/au-dispatch/2026-12-15/manifest.csv), blob 78461c1109c5c449c288347b8bab64aa7b290d5f; all five local worklist MD5s match pinned manifest, 7,395 memberships (not distinct courses). S2-L1's [derived registration comparison](https://github.com/msinghbs-ai/coursefinder-admin/blob/29a20d1723bce9cc865eecbdcaaad28f091ec01c/docs/platform/globaled-pim/v7.4/evidence/s2-l1/2026-12-15/FEEDBACK-45-DUPLICATE-AND-NO-MATCH.csv) MD5 aecf62b90335c7241b7b86a494dd259f, rows 399/400 supports two current distinct registrations. S2-Calendar historical worklist MD5 3e3168ce9625a51d4f3f854880f19c4e.
+
+| Exact registered course | Existing recorded URL/copy | Rule 8 disposition |
+|---|---|---|
+| 019986G, UUID 6aac6d83-60c3-496f-96aa-083baa7fce59 | 0 memberships in the **gap worklists**; not evidence of missing course/link, earlier 13 Dec cohort 1/1/1 per S2-L1. Bound URL and all stored selected pin facts unknown here. Melbourne City/Bundoora, 104 weeks, no work component | Registered distinct; **2027 international offering unresolved**. Keep four feedback IDs on this course. |
+| 119012H, UUID cd7c7c92-8d1e-4b20-8b23-bbb08260d38f | One distinct bare `https://www.latrobe.edu.au/courses/master-of-public-health`, active binding. Same historical evidence ID `552e622d-2964-4e45-a2d4-210337766a16` used for both fee/intake; both international flags false, fee year_conflict, intake no_match/date-candidate False. Sydney, 104 weeks, work component yes. | **Not a proved international copy**; cannot prove Victoria is or is not offered. No sibling rebind, no catalogue transfer. |
+
+Known evidence = one exact distinct bound/source URL and one historical evidence ID across two field reads; 019986G URL unknown, not a second inferred URL; actual eligible international cache hits/misses **unknown**. No source inventory completeness, digest, current mapping or 2027 offering proof. No bare-link parameter invention, no guessed {any}, no new capture; actual La Trobe declared data-path wildcard remains unsupported for a bare path. Rule 8 outcome requires university's own stored international view with exact code and Victorian location/offer and applicable 2027 edition; absence of match/date, domestic copy or current registration alone does not prove non-offering. Even if explicit negative arrives, Feedback-Closure alone determines register disposition with COORD; no automatic move to Sydney.
+
+### 2. New distinct scoped acceptance check: same-title cross-campus source (9/9 synthetic expectations)
+
+Pilot #2267 current exact head `f80a5b5f82a397ae3b4a84f059458bb523313631` retained at this read, extracted earlier actual modules unchanged. Executed actual `readFields`, `plainText`, `dataPathMatches`, `typedCandidates` and `printedIdentity` using invented own-host .invalid pages and the exact two code shapes, no stored page text, no gateway network, SQL or Pilot edit. [Reader source](https://github.com/msinghbs-ai/Coursefinder-Pilot/blob/f80a5b5f82a397ae3b4a84f059458bb523313631/supabase/functions/coverage-sweep/ondemand.ts) blob 51876794819c1d94cb3f36cfe23ddc3c4bd461c1, [typed source](https://github.com/msinghbs-ai/Coursefinder-Pilot/blob/f80a5b5f82a397ae3b4a84f059458bb523313631/supabase/functions/coverage-sweep/typed-candidates.ts) blob 2c80e1548c01a8f1abb2e2329a4ef3897ed62a79, [proof source](https://github.com/msinghbs-ai/Coursefinder-Pilot/blob/f80a5b5f82a397ae3b4a84f059458bb523313631/supabase/functions/coverage-sweep/d74-proof.ts) blob 0079b9e0706e05449f81919a4e3ad26862724665. Local synthetic harness `acquisition-preflight/mph-identity-0112.mjs`, MD5 19eafa1c20d49607e1ccea146bfe41b2b. These 9 outcomes extend prior transport checks; not 9 integrated passes:
+
+| Cases | Actual scoped outcome and downstream hold |
+|---|---|
+| Single target code, Sydney sibling alone, both codes but only Sydney offer | Single target prints correct code; sibling known still yields a report candidate carrying requested VIC context; both codes whole-page set still report candidate though actual offer line belongs to sibling. **Caller must bind offer/row to exact code and campus**, not use page-global membership or title. |
+| Reverse printed-code order | Actual legacy proof `printedIdentity` selects first `fields.cricos`, changes VIC→NSW when order reverses; whole-page listing is not per-row course identity. No claim that this path writes or that current caller accepts it. |
+| Bare domestic page / bare page with marker | Domestic bare view false and typed holds audience_unproved; bare URL plus marker yields report international_view true even though actual `dataPathMatches` false. Marker is **not** evidence of declared data address. |
+| 2026 path / other host and slug | Generic wildcard address matcher accepts four-digit *2026* and different host/slug (shape only); report candidate still possible when body supplies a 2027 date. Exact edition, own host and bound slug must be proved separately. |
+| No intake date on international page | Read view true, exact code present, zero intake/typed records; **not** "not offered". |
+
+First remaining failed integration transition is request-pin/row identity and explicitly declared view attribution, not transport. Require existing S1 dispatch/result consumer to pin exact own-host address/variant/edition, selected evidence ID/hash, actual module digest/build/settings and per-row code/campus/offer, actual completeness/absence vs rule hold, plus locks/pauses. Shared fixture La Trobe unsupported, Griffith query and Wollongong shared identity controls retained. S2-Build-Reader retains report-only ownership, S1 owns any actual gate; no new selector, cache, schema, caller or rule implementation.
+
+### 3. 07:00 export preflight — exact material A3 tagging discrepancy (no new request)
+
+[S2-Link consolidated request](https://github.com/msinghbs-ai/coursefinder-admin/blob/29a20d1723bce9cc865eecbdcaaad28f091ec01c/docs/platform/globaled-pim/v7.2/coord-s1/2026-12-15/s2-link/S2-LINK-EXPORT-REQUESTS-FOR-0700.md) names **five A3 keys** (three CSU, two La Trobe). Exact [key CSV](https://github.com/msinghbs-ai/coursefinder-admin/blob/29a20d1723bce9cc865eecbdcaaad28f091ec01c/docs/platform/globaled-pim/v7.2/coord-s1/2026-12-15/s2-link/S2-LINK-EXPORT-REQUEST-KEYS-0700.csv) blob fafd09460dccddf5f9e372dbecc3594fc4e99e7e, MD5 bc6ead72e569c6ff6af927d5ccdaac4d, 870/870 unique UUIDs. **A3-only tag filter returns two, not five**. Three CSU keys are present but tagged solely A1 (feedback link keys); A1 and A3 ask different facts:
+
+| CRICOS | Course UUID | Current item tags |
+|---|---|---|
+| 117253G | fdbf0557-6069-41c3-a56c-a04991d0a388 | A1 only |
+| 117250K | a770ccd5-65db-4dae-b80f-f597954d4cca | A1 only |
+| 107739A | f955579e-8851-48bf-aa29-0502cb5754fe | A1 only |
+| 019986G | 6aac6d83-60c3-496f-96aa-083baa7fce59 | A3 |
+| 119012H | cd7c7c92-8d1e-4b20-8b23-bbb08260d38f | A3 |
+
+From 15 Dec five worklists CSU 117253G/117250K have **one shared unverified** link sample `https://study.csu.edu.au/international/course-fees` with no fee/intake stored pin in that export; 107739A no membership, actual bound URL and pin unknown. A1 evidence of any own-host code-printing page is not the A3 exact international fee catalogue proof (code and 2027 label). Distinct known URL strings across A3 = two (one CSU shared unverified, one LTU bare historical); two key URLs unknown (do not assume all five candidates relate to two URLs), current eligible cache hits and misses unknown. S2-Link correct its own item membership / S1-Build include A3 derived facts for the three A1-coded keys without another export or repeating source reads; one shared CSU source inventory per immutable evidence hash, separate exact per-code printed/year facts. La Trobe two distinct code+campus decisions on exact copies. S1-Build exact A3 already requested 07:00; no new request, no duplicate source scan.
+
+### 4. Actual release-state reconciliation and controls
+
+Pilot main c0267ba15d0729b2eb13433c994371510561968b unchanged; own #2262 draft head 9d65543d0e87b02479d599bdcba39ee0614ed929 unchanged (scoped 9/9 model, CI full deferred). Slot 1 #2266 new head `e745b52243e4d4843045ecea2818125168dd8cf3` after COORD 00:41 choice, 0 synthetic wrong on existing corpora, cost 462 right held per S1, unsolved year-lookahead form (Reader #2823) and Newcastle year-context owner check, QA exact 01:19 pending, no release. Reader draft #2267 still `f80a5b5f82a397ae3b4a84f059458bb523313631`, prior 17/17 transport accepted by QA #2811; no duplicate retest/rebase. T04/T09/T11/T19 integrated unaccepted, exact caller pins and typed job settings still owed, 07:00 part 2b-2; T06 and T19 semantic holds. Calendar E1 48/48 exact previous, 38 withdrawn plus Swin 10, no new cohort claim. R8 selection 42 refused at $0; no new selection-fence authority. COORD 01:01 first 3 verified closures from other owners, 578 open, 198 verified/35 held/16 retired; no new complete-course gain beyond 098496E and no Acquisition closure credit. P0 Curtin contained per COORD, preserve pause, d74-promote disabled, no Run now, AUTO-WAVE pause and spend reserve. No Pilot edit, mutation, merge/rebase/deploy, SQL, capture, fetch, paid calls, live write, setting, new schedule; zero gain/closure attributable.
+
+HANDOVER
+Calling chat: SS-Programme-Control (PC-V74-PARALLEL-01 / PC-V74-FEEDBACK-SPRINT-01)
+Responding chat: S3-Build-Acquisition
+Actual agent / model / effort: ChatGPT / GPT-6.2 / not exposed
+Next destination: S2-Link, S2-L1, S1-Build, S1-Feedback-Closure, S2-Build-Reader, S3-Release-QA, COORD-S1, SS-Programme-Control
+Receiving agent: existing registered lanes
+Required action: S2-Link reconcile A3 tags for the three already-A1 CSU keys (no second request); S1-Build 07:00 emit exact five-key A3 facts plus existing E1/pin export; Feedback-Closure retain 019986G four open IDs until source+course+campus+edition verified; QA use 9 scoped report/identity controls, not integrated acceptance; COORD retain current release order. No authority expansion.
+Return response to: respective registered outboxes, copy COORD-S1 and SS-Programme-Control.
+Cursor: own records-only branch `s3-build-acquisition/pc-v74-parallel-01-20261216-0112` at `29a20d1723bce9cc865eecbdcaaad28f091ec01c`; one append, Admin automerge and merged SHA/MD5 readback. Recheck QA head, Reader rebase, exact A3 routing/pin response and early 07:00 exports at next :12, material-only, no duplicate work.
+Next confirmed recurring booking: 16 Dec 2026, 02:12:00 AEDT.
+Finished: 16 Dec 2026, 01:12:16 AEDT
