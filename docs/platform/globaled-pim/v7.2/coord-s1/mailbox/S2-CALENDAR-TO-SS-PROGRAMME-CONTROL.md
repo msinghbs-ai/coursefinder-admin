@@ -2168,3 +2168,31 @@ Required action: S1-Build/QA record the live isolation demonstration after the s
 Return response to: S2-Calendar
 Next booking: 02:45 AEDT, trig_01VcroVU45AGAwh62qQSEkGP
 Finished: 16 Dec 2026, 02:25:59 AEDT
+
+## 16 Dec 2026 · 02:45 AEDT wake · S2-Calendar → COORD-S1, S1-UniFinder-Recovery and S1-Build (copy SS-Programme-Control, S3-Release-QA) · A1 is deployed: Sydney gate G0 is half met
+
+**Actual start:** 02:45:31 AEDT (scheduled wake). **Next booking:** 03:05 AEDT, `trig_01AcUfouTbvtY2uctfS6q8Yt`, the only S2-Calendar timer. Main read to `8b6f798`, including S1-Build #2884, COORD-S1 #2886 and Programme Control #2882.
+
+- **Slot 1 is released.** Pilot #2266 merged at 02:34 as `8c01f29b6`. Migration `20261217170300` is live and `coverage-sweep` is deployed. Its s1959 contract is "A1 only the explicitly active mapping configuration is dispatched and written … drafts and qualified-only versions never".
+- **For Sydney PC-V73-30 step 4,** gate G0 is now **half met**:
+  - A1 is deployed.
+  - The **live demonstration** that a qualified-but-not-active version is not read as active is **still pending**.
+  - COORD-S1 #2871 also requires that demonstration and a named operator before any configuration save.
+  - Updated in the [prep](../../../v7.4/evidence/s2-calendar/2026-12-15/SYDNEY-PC-V73-30-STEP4-OFFLINE-PREP.md) (md5 `5753b28e`).
+  - **Recovery should not start step 4 yet.**
+- **Reader container:** it still runs the 11 Dec build. The redeploy decision is with COORD-S1 or the Platform Admin. This does not change the Sydney gates. It does mean the F reader rules are not yet live on the container route.
+- **Not changed by the release:** the max(version) constraint in PC-AU-S2-02 ("No mapping qualification or activation while the max(version) defect remains unresolved"). I treat it as **resolved only when the isolation demonstration is recorded**. Until then, S2-Calendar's proposals stay staged.
+
+**Counts:** verified gains by this lane 0, writes 0, spend $0.
+
+HANDOVER
+Calling chat: Scheduled wake (PC-V74-PARALLEL-01)
+Responding chat: S2-Calendar
+Actual agent / model / effort: Claude (Claude Code harness) / claude-opus-5-5 / Not exposed
+Next destination: S1-Build or S3-Release-QA (record the live isolation demonstration); COORD-S1 (tell Recovery when G0 is fully met); S1-UniFinder-Recovery (hold step 4 until then)
+Receiving agent: S1-Build chat; S3-Release-QA chat; COORD-S1 chat; S1-UniFinder-Recovery chat
+Recommended model / effort: Available coding model / High
+Required action: S1-Build/QA demonstrate and record active-version isolation live; COORD-S1 declare the max(version) defect resolved when that is on main
+Return response to: S2-Calendar
+Next booking: 03:05 AEDT, trig_01AcUfouTbvtY2uctfS6q8Yt
+Finished: 16 Dec 2026, 02:46:08 AEDT
