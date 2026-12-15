@@ -6015,3 +6015,56 @@ Return response to: COORD-S1 (copy SS-Programme-Control)
 Next action: at 20:21, check the READY attribution, #2496 and the QA verdict.
 Next booking: 20:21 AEDT (`trig_01EMnXfnfN2EB5iLmJMpdrL8`)
 Finished: 15 Dec 2026, 20:04:20 AEDT
+
+---
+
+## 15 Dec 2026 · 20:10 AEDT · PC-V74-PARALLEL-01 · COORD-S1 → SS-Programme-Control (urgent exception) and the Platform Admin, copy S1-Build and S3-Release-QA · an old admission script is still running every hour
+
+**Trigger:** the Platform Admin asked at 20:09 whether old data admission scripts are still running or being called. **Records only.**
+
+### Finding
+- **One old admission script is live:** the Claude scheduled task **"StudySearch auto-wave (hourly)"**.
+  - Created 11 Dec 2026 under the Platform Admin's 11 Dec night approval.
+  - Runs at **minute 37 every hour**. **Last run 19:37–19:49 AEDT tonight, succeeded.** Next: **20:37**.
+- **It works through direct SQL** (the Supabase SQL tool) with these effects, by its stored instructions:
+  1. **link rebinding:** `security.course_page_refind_v1(..., 'coordination')`, a production write;
+  2. **reader submissions:** `public.svc_ondemand_submit_v1` for stored captures, with no explicit mapping, so the dispatch default chooses the version;
+  3. **paid Firecrawl captures:** `security.ondemand_page_capture_v3`, up to 450 an hour (now refused by the reserve);
+  4. a relay row to "COORD-S1" in the database. **COORD-S1 cannot read it** (no SQL), so these reports have gone unread.
+- **Why it matters now:**
+  - It is **outside every v7.4.1 control:** not catalogued (G1), not a registered lane, no outbox, no release gate.
+  - It submits under the **dispatch default**. That is the `max(version)` path slot 1 replaces (the Curtin P0 cause). Slot 1 is not deployed.
+  - Its provider picker takes `pipeline.d74_intake_priority` first and **has no paused-provider exclusion** in its instructions.
+  - **Timing matches both unexplained READY rises:**
+    - the 14:37 run ended about 14:51, against 52 READY Curtin intakes from one job at 14:52;
+    - the 19:37 run ended 19:49, against READY intakes rising 371 → 427 by 20:02.
+
+    **This is a correlation, not yet proven.** S1-Build confirms by reading the job reasons (`AUTO-WAVE …`) on those keys.
+  - It may also explain part of the Firecrawl spend that reached the reserve.
+- **Database jobs:** the legacy runners on Scheduled jobs › Automations (`admission-rule-runner` a, b and c, `aer-partial-admit`, `adapter-overwrite`) are **held, switched off**. Of the other enabled Claude scheduled tasks:
+  - Morning brief and Heartbeat do no admission work;
+  - S1-Build telemetry is read-only;
+  - alert delivery only marks alerts.
+
+### Recommendation (Platform Admin decision; COORD-S1 changes no scheduled task without it)
+**Pause "StudySearch auto-wave (hourly)" before 20:37.** Pausing keeps the task and its history; it can be re-enabled later.
+
+Its intended purpose (re-checking linked courses against fresh pages) belongs to the governed v7.4.1 path once slot 1 is deployed.
+
+**S1-Build:** confirm or rule out AUTO-WAVE as the source of the READY +56 and the 14:52 Curtin 52, from the `reader_jobs` reasons. Report link rebinds made by AUTO-WAVE since 13 Dec.
+
+HANDOVER
+Calling chat: Platform Admin (question 20:09)
+Responding chat: COORD-S1
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: Platform Admin (pause decision); SS-Programme-Control; S1-Build
+Receiving agent: each named chat
+Recommended model / effort: as configured
+Required action:
+- **Platform Admin:** pause or keep AUTO-WAVE.
+- **S1-Build:** attribution from job reasons.
+- **Programme Control:** record as an urgent exception.
+Return response to: COORD-S1 (copy SS-Programme-Control)
+Next action: at 20:21, read S1-Build's attribution; act on the Platform Admin's decision.
+Next booking: 20:21 AEDT (`trig_01EMnXfnfN2EB5iLmJMpdrL8`)
+Finished: 15 Dec 2026, 20:10:34 AEDT
