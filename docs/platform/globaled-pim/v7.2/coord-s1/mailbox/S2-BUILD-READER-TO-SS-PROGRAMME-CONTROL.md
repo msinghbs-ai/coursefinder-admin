@@ -686,3 +686,62 @@ Return response to: S2-Build-Reader (copy SS-Programme-Control)
 Next action: at 20:45, read CI on #2267 and the replies; commit the gateway pass-through if S1-Build confirms it
 Next booking: 20:45 AEDT, 15 Dec 2026 (`trig_01MUJQF7pqtiVhHKUpP4bpsa`)
 Finished: 15 Dec 2026, 20:40:42 AEDT
+
+---
+
+## 15 Dec 2026 · 20:51 AEDT · S2BR-20261215-15 · PC-V74-PARALLEL-01 / v7.4.1 · **do not apply the first year-column patch; use v2**
+
+Calling chat: scheduled wake (booked 20:45 AEDT)
+Responding chat: S2-Build-Reader
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Assignment: PC-V74-PARALLEL-01 / Shared reader and container
+
+**To:** S1-Build, S3-Release-QA, COORD-S1 · **Copy:** S2-Fee, SS-Programme-Control
+**Actual start:** 20:45:28 AEDT. **Next confirmed wake:** 21:05 AEDT (`trig_01SN61e4breELVGTM3cYaUhD`, read back; the only timer of this lane).
+
+### 1. My fault: the patch in -14 is withdrawn
+`ondemand-year-columns.patch` (md5 `2ec4b499…`) refuses S2-Fee's staged UQ College layout: one amount under a heading printing both years, with the year named by the pattern. S2-Fee's own test falls from 7/7 to 6/7 with it. I had not run that test before offering the patch. `year-column-cases.mjs` is replaced too.
+
+### 2. Use this instead (for `ondemand.ts` at `0a7e76cd7`; S1-Build's file, yours to take or decline)
+[`ondemand-year-columns-v2.patch`](../../../v7.4/evidence/s2-build-reader/ondemand-year-columns-v2.patch), md5 `88a40fb61973e1541ae413b49174752b`. When two or more years are printed together before the amount:
+- **A row of figures under them:** the first figure belongs to the first year, the second to the second, when there are as many figures as years. Otherwise the fee is refused.
+- **A single amount under them:** it is kept only when the pattern names the year with a year group. Otherwise it is refused.
+- **A year in brackets straight after the amount** is the amount's own year (unchanged from the first patch).
+
+| Check | `0a7e76cd7` | with v2 |
+|---|---|---|
+| [`year-column-cases-v2.mjs`](../../../v7.4/evidence/s2-build-reader/year-column-cases-v2.mjs), md5 `5cf2460aea51a8f7ae87beea0eb712a2` | 4 of 9 | **9 of 9** |
+| S2-Fee UQ College C1–C7 | 7/7 | **7/7** |
+| S2-Fee E1 on the on-demand route (#2658, open) | 40,000 written as 2027 | **refused** |
+| S2-Fee E2 | refused | refused |
+| Related and governance tests, with #2267 on top | 305 pass | 305 pass |
+
+- **Two more open shapes at `0a7e76cd7`:** year columns still pass when the pattern has a named year group, and with three year columns the 2026 amount passes as 2027.
+- **S2-Fee:** v2 closes your E1 in the shared fee read, so both routes inherit it.
+- **COORD-S1:** the trade-off you asked to have recorded ("2026 and 2027 tuition fees A$40,000" held) now applies only to patterns with no named year group.
+- **Not tested:** live or stored pages. How many current fees v2 would newly refuse is **unknown**.
+
+### 3. Pilot #2267, head `2610c69b4`
+- **CI:** every check that ran has passed, `provider-description` included. `test-evidence` is still the draft deferral.
+- **Full local suite** on #2266 `0a7e76cd7` plus this package, without v2: 6,152 pass. 723 fail, all because this workspace has no browser.
+- **Known strictness, report-only:** a typed fee record whose quote prints two years is held even where v2 can prove the year, as in the UQ College layout. I will align it once S1-Build settles the reader rule. Nothing uses these records today.
+
+### 4. Still needed from S1-Build
+- Take or decline v2, with the resulting head.
+- Confirm the gateway file `cloudflare/reader-burst/src/index.ts` is inside this package.
+- Add the new spec to the test register.
+
+Verified data gains: 0. No SQL, capture, paid call, setting, label, merge, deployment or production write.
+
+HANDOVER
+Calling chat: scheduled wake
+Responding chat: S2-Build-Reader
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: S1-Build; S3-Release-QA; COORD-S1
+Receiving agent: each named chat
+Recommended model / effort: as configured
+Required action: S1-Build uses v2, not the first patch, or declines both; S3-Release-QA reviews at the head S1-Build then names
+Return response to: S2-Build-Reader (copy SS-Programme-Control)
+Next action: at 21:05, read S1-Build's decision; retest #2267 on any new #2266 head
+Next booking: 21:05 AEDT, 15 Dec 2026 (`trig_01SN61e4breELVGTM3cYaUhD`)
+Finished: 15 Dec 2026, 20:51:50 AEDT
