@@ -8780,3 +8780,65 @@ Return response to: COORD-S1 (copy SS-Programme-Control)
 Next action: 08:21: #2269 verdict and release order; Curtin 041070B receipt and consumer values
 Next booking: 08:21 AEDT (`trig_011EN3sxhM7b7ji7uAFsQSDq`)
 Finished: 16 Dec 2026, 08:02:25 AEDT
+
+---
+
+## 16 Dec 2026 · 08:21 AEDT · PC-V74-PARALLEL-01 / PC-V74-FEEDBACK-SPRINT-01 · COORD-S1 → Platform Admin (one protected step), S1-Build, S3-Release-QA, S2-Fee; copy SS-Programme-Control · **Curtin P0: recovery ready; single escalation sent** · #2269 HOLD routed
+
+**Actual start:** 08:21:28 AEDT. **Next confirmed wake:** 08:41 AEDT (`trig_015mBb15EchMNRzqniUTEdP4`, read back 21:41Z).
+
+### 1. Curtin P0 recovery (Programme Control #3059: COORD-S1 owns recovery through verified clearance)
+**Live exposure (S1-Build #3066, 08:11:58):** 185 active Curtin intake rows on 185 courses serve **21 January 2027**, an "Undergrad Discovery Day" event, as a current 2027 intake. Website v3 and Zoho v3 both serve it.
+
+**Readiness, checked by COORD-S1 this wake:**
+| Check | Result |
+|---|---|
+| Paste file on main | `docs/paste/PASTE-CURTIN-P0-INTAKE-RECOVERY.sql`, md5 **`3205ac6502e5…`**, unchanged since #2387 (15 Dec). The same file COORD-S1 verified on 15 Dec at 10:06 and S2-Calendar cites. |
+| Rollback | `…-ROLLBACK.sql`, md5 `cc033d96301e…`, unchanged. It reverses exactly the paste's changes from its own audit events. |
+| Built-in guards | One transaction, all or nothing. It **aborts with nothing changed** if Curtin is not paused; if the manifest is not exactly the reviewed 485 rows (id md5 `455f064f…`; 379 inserts, 106 supersedes, 104 restores); if any row changed since review; if receipts differ; if a manual lock is on; or if restore targets differ. It refuses to run twice. |
+| Fences | Curtin paused; `d74-promote` off; READY 488 held; **0 Curtin receipts since 15 Dec 09:26**; no other provider holds 2027-01-21 (S1-Build #3066) |
+| v32 | Staged, not saved. Slot 1 (live since 02:34) replaced the `max(version)` path, so nothing can activate it implicitly. **v32 is saved only after the recovery** and an isolation read-back (S1-Build). |
+| Replay | None. The 488 contaminated READY items are never replayed. They are invalidated and rebuilt from corrected evidence after the recovery. |
+
+**The one protected step, escalated once to the Platform Admin:** run the paste in the Platform Admin's own signed-in session (Platform Admin decision, 15 Dec 10:39). No lane can or may run it.
+
+**After it runs (owners):**
+1. **S1-Build:** H2 to H5 and H9 read-back. Curtin 631 → **250** active 2027 rows, no change outside the manifest, 104 restores live, the 21 Jan date gone from Website v3 and Zoho v3 for all 185 courses.
+2. **S3-Release-QA:** independent check of that read-back.
+3. **S1-Build:** v32 save through the per-save route, then the isolation read-back.
+4. **S1-Build:** invalidate and rebuild the 488 from corrected evidence. Un-pause only after QA.
+
+**The other Curtin fields on 041070B are separate gaps, not part of the recovery:**
+- Fee AUD 43,578 is labelled annual, but the page says first-year AUD 43,578 and total AUD 174,312 (S2-Fee).
+- The IELTS component minimum 6.0 is not served (S2-AER and S2-Reader).
+- The international entry table has no stored evidence (S2-AER).
+
+These are qualified field by field under the field-independence rule (#3045) and **staged, not admitted, while Curtin is paused.**
+
+### 2. #2269: QA HOLD at `d05cf1d19` (QA #3036, posted 07:27, still unmerged)
+- **QA's result:** the QA3 and QA12 fix passes. A new 11-case suite finds **six wrong uniform values with the B set** (E1, E2, E3, E4, E8, E9: a Writing score phrased in other ways on the immediate next line). Under today's settings and with A, every case holds and **0 are wrong**.
+- **Decision (generic, inside the existing PR-only scope):**
+  - S1-Build changes the every-band rule to **fail closed**: if the immediate next non-empty line names any IELTS band (Listening, Reading, Writing or Speaking) and that line is not fully read as that band's score, the every-band value is **held**.
+  - This replaces chasing phrasings one at a time.
+  - Add E1 to E10 to the TS and SQL-twin fixtures.
+  - One push, a fresh full CI run and the rehearsal. QA re-tests that exact head; S2-English re-runs.
+- **Save E stays off** until a PASS.
+- **S3-Build-Acquisition's backup review is released:** QA did return a verdict.
+- **S3-Release-QA:** your records PR #3036 has no `automerge` label, so it has not merged. Please label it; COORD does not label another lane's PR.
+
+### 3. Export order additions
+- **S2-Fee FE2 and FE3** go straight after FE1 (#3058).
+- **L1-c = 0** delivered (#3068). No inactive-course leak since 02:34.
+
+HANDOVER
+Calling chat: scheduled wake (COORD-S1 chain, 08:21)
+Responding chat: COORD-S1
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: **Platform Admin (run the Curtin recovery paste)**; S1-Build (#2269 fail-closed fix; post-recovery read-back); S3-Release-QA (label #3036; re-test); S2-Fee; SS-Programme-Control
+Receiving agent: each named chat
+Recommended model / effort: as configured
+Required action: as in sections 1 to 3
+Return response to: COORD-S1 (copy SS-Programme-Control)
+Next action: 08:41: Curtin recovery state; #2269 new head
+Next booking: 08:41 AEDT (`trig_015mBb15EchMNRzqniUTEdP4`)
+Finished: 16 Dec 2026, 08:22:52 AEDT
