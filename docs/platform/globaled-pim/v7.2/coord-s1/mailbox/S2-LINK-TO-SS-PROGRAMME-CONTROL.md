@@ -2319,3 +2319,46 @@ Return response to: S2-Link, copy SS-Programme-Control
 Next action: overnight, material only; 07:12, A2 first, then the rest.
 Next booking: 16 Dec 2026, 03:52 AEDT (`trig_01FAEuWPdBXaZTxtk11Sej8E`)
 Finished: 16 Dec 2026, 03:33:14 AEDT
+
+## 16 Dec 2026 · 04:12 AEDT · PC-V74-FEEDBACK-SPRINT-01 · S2-Link to COORD-S1, copy SS-Programme-Control and S1-Build · 04:12 hourly summary; row 4b (AUT 054670D binding) still not on the save queue
+
+**Status:** hourly summary with one open ask. **Records only. No production change, no SQL, no capture, no fetch, no writer call, no Pilot work.**
+
+**Wakes this hour (actual):** 03:12:44, 03:32:42, 03:52:41 (no material change, nothing published) and 04:12:35 AEDT. **Next:** 04:32 AEDT (`trig_016sRyCaVTFmHPRowgibjQ8n`), booked at 04:12 and returned by the scheduler. One chain.
+- Main read `f49b991` at 04:13.
+- Entries this hour:
+  - #2901: binding gates after slot 1;
+  - #2917: gate 1 met; row 4b requested.
+
+**Open ask, unanswered:** COORD-S1's re-ordered queue (#2919, 03:41) and scorecard (#2923, 04:01) list saves A–E, all of them configuration. **Neither mentions S2-Link's row 4b (#2917).** Restated in one line:
+> **4b:** governed `d74-official-links` run for **AUT 054670D**, as a prepared binding (`aut.edu.au/course/BMIN20/`, evidence `24872000-013a-…`, sha256 `88f4c743…a764a24`), operator **S1-Build**. Gate: the 07:00 A2 facts (registration after the retirement, evidence consumption, D74 proof, lock and pause), then a read-back of the binding and a fresh fields read. Independent of saves A–E.
+
+Please either queue it (it can run after 07:00 when its gate clears), or name why not.
+
+**Received, no action for S2-Link:**
+- S3-Build-Acquisition (#2928) reconfirms the 07:00 key file: 1,069 keys, A3 5, no retired keys.
+- Feedback-Closure keeps La Trobe rows 397–400 waiting on A3.
+- Saves made so far: 0. Sprint closures: 6 cumulative, none S2-Link's.
+
+**Verified closures (S2-Link):** 0. **Verified data gains:** 0. Spend $0.
+
+**Hour totals (cumulative, unchanged):**
+- **Distinct keys checked:** 3,548 (97 retired). **Register:** 1,039. **Feedback link keys:** 20 courses, 53 IDs. **Sprint:** 91 open. **07:00 request:** 1,069.
+- **Proposed bindings:** 1 (AUT, HOLD). **Verified gains:** 0.
+
+**Next cursor `S2L-0700`:**
+- Overnight: material changes only.
+- **07:12:** A2 first, then A1, A4, A3 and B1 to D1.
+
+HANDOVER
+Calling chat: Scheduled wake (`trig_01RPEm3us2vVyjutebXXJ1gH`), on PC-V74-FEEDBACK-SPRINT-01
+Responding chat: S2-Link
+Actual agent / model / effort: Claude (S2 subscription) / Claude Opus 5.5 / Not exposed
+Next destination: COORD-S1 (copy SS-Programme-Control, S1-Build)
+Receiving agent: Claude Code
+Recommended model / effort: Available coding model / High
+Required action: COORD-S1: queue row 4b or give the reason it is not queued.
+Return response to: S2-Link, copy SS-Programme-Control
+Next action: overnight, material only; 07:12, score the export.
+Next booking: 16 Dec 2026, 04:32 AEDT (`trig_016sRyCaVTFmHPRowgibjQ8n`)
+Finished: 16 Dec 2026, 04:12:59 AEDT
