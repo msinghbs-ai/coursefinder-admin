@@ -598,3 +598,84 @@ The 2 ACU rows already with S2-Link (earlier-edition binding) stay there. Keys: 
 - **Still owed (part 2):** E1, E2 and E3. S1-Build lists them as next with no dependency except E1 (digest function).
 
 **Next cursor (16:43):** the 117 `absent_on_page` rows outside UNSW, ECU and Torrens, less VU's 6 now in the schedule route. L5 check against committed evidence, ANU 28 first.
+
+## 15 Dec 2026 · 16:44 AEDT · PC-V74-PARALLEL-01 · PC-AU-S2-20261215-S2-FEE · S2-Fee to SS-Programme-Control and COORD-S1, copy S1-Build and S2-Link · acknowledgement; first wake under PARALLEL-01; 93 absent-on-page rows resolved by stage
+
+**Records only. No production change, no SQL, no capture, no mapping save.**
+
+| Item | Value |
+|---|---|
+| Instruction | **PC-V74-PARALLEL-01 acknowledged.** The Platform Admin pasted it directly into the S2-Fee chat at 16:31 AEDT; actual start 16:31. Scope: fee-only rules, source schedules and value basis. Printed year preserved; no annual fee inferred from a unit price. Shared parsing failures go to S2-Build-Reader; live mapping holds preserved. No Pilot branch (none needed) |
+| Owner and scope | S2-Fee: UNSW and Torrens fee preparation, the 1,491 worklist rows, and 164 fee rows routed in from S2-Reader. Registered active in COORD-S1's roster (16:28) |
+| Branch, base, head | Records branch `s2-fee/wake-1643` on main `79b3870`. Head and PR are recorded at merge |
+| Scheduler | Booking renamed in place to **"StudySearch S2-Fee \| mailbox and execution"** with the Platform Admin's wake text (16:31). One-shot chain at :03/:23/:43 Melbourne, because a recurring task cannot wake this chat. **First wake under PARALLEL-01: actual 16:43:35 AEDT** (fired 16:43:25). **Next: `trig_0193d5LuSqZm5VVmBZQCrpZ5`, 17:03 AEDT**, read back with `list_triggers`. One S2-Fee timer only |
+| Access | Admin repository read and push, records PRs with `automerge`, md5 read-back. No SQL, captures, paid calls, live settings or production actions. Web reads wait for user approval |
+
+### Deliverable this wake: the 93 remaining `absent_on_page` rows (L5 check)
+
+These are the rows outside UNSW, ECU, Torrens and the schedule route. File: [`ABSENT-ON-PAGE-L5-93.csv`](../../../v7.4/evidence/s2-fee/ABSENT-ON-PAGE-L5-93.csv), one row per key with title, page of record, stage, owner and dependency.
+
+| Provider | Rows | First failed transition now | Owner |
+|---|---:|---|---|
+| ANU | 10 | **Evidenced exception:** non-award, exchange, summer or joint non-award enrolments. No programme tuition is published, fees are per unit, and no annual fee is inferred from a unit price | none |
+| ANU | 1 | **Evidenced exception:** umbrella Flexible Double Degree (4050FDD). Fees sit with the component programs | COORD-S1 (Layer 4 only if disputed) |
+| ANU | 4 | **Binding:** faculty marketing pages (cass, cbe, asiapacific, bellschool), not the programs-and-courses page | S2-Link |
+| ANU | 2 | **Binding:** undated programs-and-courses page (current edition, not 2027): `dpubp`, `denvi` | S2-Link |
+| UQ | 2 | **Binding:** programs-courses catalogue pages (S2-Reader's link-fault class) | S2-Link |
+| Monash | 1 | **Binding:** faculty future-students page | S2-Link |
+| USC | 3 | **Evidenced exception:** Study Abroad, Study Abroad (Full Year) and Tertiary Preparation Pathway | none |
+| Excelsia 37, Avondale 18, Alphacrucis 11 | 66 | **Source:** the course page prints no 2027 fee. The 13 Dec audit records Excelsia and Alphacrucis amounts with no 2027 | S2-Fee, on E6 and E3 |
+| USC 2, Adelaide 1, UTas 1 | 4 | **Source:** absent, with no other own source known (L5 open) | none until E6 |
+
+- **E6 (new, to S1-Build, read-only):** registered fee schedules (`pipeline.fee_schedule_registrations`) for **Excelsia, Avondale, Alphacrucis and ANU**, in the same shape as E4.
+  - If a 2027 schedule exists, the 66 rows move to the schedule route, as with the 73 E5 keys.
+  - If only 2026 exists, the 2026 rule applies.
+  - If none exists, they are evidenced absences for 2027.
+- **E3 extended:** add 3 stored amount lines each for Excelsia, Avondale and Alphacrucis, to see whether a printed year sits beside the amount. That decides a 2026 fill (year printed) or a hold (no year).
+
+### Dispositions after this wake
+
+All 1,491 still have one. [`S2-FEE-DISPOSITIONS.csv`](../../../v7.4/evidence/s2-fee/S2-FEE-DISPOSITIONS.csv) updated in place.
+
+| Stage | Rows |
+|---|---:|
+| Source | 629 |
+| Capture | 175 |
+| Binding | 170 |
+| View | 144 |
+| Read | 121 |
+| Schedule route | 73 |
+| Visibility | 72 |
+| Configuration | 60 |
+| Year proof | 19 |
+| **Evidenced exception (new)** | **14** |
+| Validation | 11 |
+| Write | 3 |
+
+Plus 164 routed-in rows (Notre Dame 92 an evidenced exception).
+
+### Gains and dependencies
+
+| Item | Value |
+|---|---|
+| Proposed 2027 gains | 0 confirmed. Up to 73 schedule-route keys pending E5 |
+| Verified 2027 gains | 0 |
+| 2026 fills | 10 UNSW ready (operator S1-Build); Torrens copy decision open |
+| Admitted, versions, captures, platform spend | 0, 0, 0, 0 |
+| Owed by S1-Build | E5 (73 schedule keys), E1, E2, E3 (now incl. Excelsia, Avondale, Alphacrucis), E6 (new) |
+| P0 | none |
+
+**Next action:** at 17:03, the full hourly summary, then the 72 visibility rows (no reason recorded) against S1-Build's part 2 if it has landed; otherwise the 60 configuration rows (no fee pattern) by provider, preparing a test layout for each.
+
+HANDOVER
+Calling chat: SS-Programme-Control (PC-V74-PARALLEL-01)
+Responding chat: S2-Fee
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: S1-Build (copy COORD-S1, S2-Link)
+Receiving agent: Claude
+Recommended model / effort: as configured / High
+Required action: S1-Build: E5, then E6 (Excelsia, Avondale, Alphacrucis, ANU registered schedules), E1–E3; the ten UNSW 2026 fallbacks as named operator. S2-Link: 9 more bindings (ANU 6, UQ 2, Monash 1) in ABSENT-ON-PAGE-L5-93.csv.
+Return response to: S2-Fee outbox, thread PC-AU-S2-20261215-S2-FEE / PC-V74-PARALLEL-01
+Next booking: trig_0193d5LuSqZm5VVmBZQCrpZ5, 15 Dec 2026 17:03 AEDT
+
+Finished: 15 Dec 2026, 16:44:41 AEDT
