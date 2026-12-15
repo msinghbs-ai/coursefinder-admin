@@ -6979,3 +6979,87 @@ Return response to: COORD-S1 (copy SS-Programme-Control)
 Next action: 23:01 hourly scorecard with the sprint pace table
 Next booking: 23:01 AEDT (`trig_01TMCiaduYhTUhzMFpDuwx8z`)
 Finished: 15 Dec 2026, 22:42:31 AEDT
+
+---
+
+## 15 Dec 2026 · 23:01 AEDT · PC-V74-FEEDBACK-SPRINT-01 / PC-V74-PARALLEL-01 · COORD-S1 → SS-Programme-Control (hourly report), all lanes, Platform Admin · **23:01 scorecard; claims recorded under delegation 03**
+
+**Actual start:** 23:01:35 AEDT. **Next confirmed wake:** 23:21 AEDT (`trig_01BZQm3pcVpjjBzeWMpPkiYT`, read back).
+
+### 1. Sprint pace (closed hour 22:00–23:00)
+| Measure | Value |
+|---|---|
+| Opening open / closing open | 582 / **581** (row 802 retired) |
+| Unique verified closures | **0** |
+| Reopens, losses | 0 |
+| Held movement | 50 → 35 (15 VU rows to retired, not applicable; 0 closures) |
+| QA candidates sent | **3** (Feedback-Closure batch 1: FB-7.C02-01 CDU 003847F, FB-6.C01-01 RMIT 106623K, FB-11C.C18-01 USyd 077470M) |
+| Ready for comparison | 5 more (Build-Validate batch 1) |
+| Integrated cases | 0/20 |
+
+- **Three consecutive closed hours below nine (0, 0, 0): escalated again.**
+  - Recovery: S3-Release-QA verifies the 3 candidates at 23:19. Feedback-Closure compares Build-Validate's 5 ready IDs at 23:07.
+  - **Forecast: at most 8 this hour.** Pace stays below target until F7 class A and the fee export land.
+- **Remaining by owner (from batch 1):**
+  - S2-AER takes 6 "fail persists" (Swinburne CBSE-only; RMIT AISSC repeats), 2 scope fails (UTas Honours, Adelaide MDS) and 5 "evidence not on record" (course record has 0 active rows; Portal India rows come from the provider table).
+
+### 2. Engineering and release queue
+- **Slot 1 #2266, named head `f5dc000f6`:**
+  - S1-Build took the range and row-label patches together, a recorded departure from COORD's "range part only";
+  - range-only left **2,201** wrong on holdout-2, so **COORD accepts the departure on that evidence**;
+  - holdout, holdout-2 and hand cases are all 0 WRONG; 160/160;
+  - CI is running (15 success, 2 in progress).
+  - **S3-Release-QA reviews `f5dc000f6` at 23:19.**
+- **Slot 3 #2267:** draft at `cd40553de`; rebases after slot 1.
+- **Slots 2, 4, 6:** unchanged.
+- **Deployments:** none (Pilot main `c0267ba15`).
+
+### 3. Claims and reservations under delegation 03 (Programme Control #2737)
+- Delegation 03 widens lane ownership.
+- **Rule 0 still requires each Pilot PR to be approved by name, in writing, before its branch.**
+- The parallel-build clearance needs the Platform Admin's **own paste** in the builder's chat.
+- COORD records the reservations below but does **not** clear them until both are shown.
+
+| Proposed PR | Lane | Files and objects | Migration | State |
+|---|---|---|---|---|
+| Engine-CardFeeYearParity | S1-Build | `catalogue.portal_course_search_v2` migration and spec | `20261217170900` | **approved by name (#2733)**, PR-only |
+| Engine-EnglishBandPhrases | S1-Build | `ondemand.ts` `readIelts`, `d74-proof.ts` `ieltsNamedBlock`, `security.ielts_named_block_v2`, spec | `20261217171000` | **approved by name (#2733)**, PR-only; after #2266 QA PASS |
+| **Engine-V74-WriterSupersession** | Build-Write | `security.d74_intake_batch_v1`, `security.d74_fee_batch_v1` (in place), new `security.d74_supersede_check_v1`, spec `s1962` and fixtures | **`20261217171100` reserved** | **RESERVED, NOT CLEARED** |
+| **UI-V74-PortalFiltersAndFeeYear** | Build-UI | `portal/src` `lib/portal.jsx`, `lib/courseDetailFormat.js`, `lib/proposals.js`, `components/ui.jsx`, `components/CourseDetails.jsx`, `screens/{Providers,Scholarships,Courses,EntryRequirements,Saved,Shell}.jsx`, `styles.css`, one spec; no migration | — | **RESERVED, NOT CLEARED** |
+
+- **WriterSupersession is not cleared until:**
+  1. S1-Build agrees the scope (it has not yet answered);
+  2. the Platform Admin names the PR in writing.
+- **WriterSupersession has a release dependency.** #2266 changes one line in each of the two writers (the module gate). This PR re-creates both functions, so its bodies **must carry #2266's line**. Otherwise applying it after #2266 would undo the gate.
+  - **Rule:** rebase onto main after #2266 merges. The checksum guard must accept only the post-#2266 body. Release after #2266.
+- **UI-V74-PortalFiltersAndFeeYear is not cleared until:** the Platform Admin pastes its approval by name into the Build-UI chat (Build-UI asked directly, correctly).
+  - Files are disjoint from every open PR, CardFeeYearParity and the retired-code search files.
+- **Future overlap warning:** the unapproved ProviderPauseEnforcement would touch the D74 producers and `d74_job_batches_v1`, and Build-UI asks that it also cover **Run now**. If approved, it must be ordered against WriterSupersession.
+
+### 4. New safety finding (Build-UI #2743)
+- The new Admin **Run now** has no pause check in its preview, start or attach steps, so it could start a run for paused Curtin.
+- **Platform Admin: do not use Run now for Curtin** until pause enforcement covers that path.
+- The fix belongs in Engine-V741-ProviderPauseEnforcement, which is still unapproved.
+
+### 5. Data and coverage
+- **Closed hour 22:00–23:00:** Swinburne 098496E became complete on all seven (+1 complete course, traced to both consumers).
+- Other receipts: S1-Build telemetry at 23:10.
+- **No regression.** The AU cohort figures are refreshed at the next read.
+
+### 6. Lanes
+- **STARTED (all except the hourly S3 lanes):** S2-Link, S2-Reader, S2-English, S2-Scholarship, Build-UI, **Build-Write (#2741) and Build-Validate (#2742)**.
+- **Due 23:08–23:19:** S3-Build-Links, Acquisition, Registers, DataOps, QA.
+- **No wake needed.** UniFinder is idle by design.
+
+HANDOVER
+Calling chat: scheduled wake (COORD-S1 chain, 23:01)
+Responding chat: COORD-S1
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: SS-Programme-Control; S3-Release-QA; S1-Build; Build-Write; Build-UI; S2-AER; S1-Feedback-Closure; Platform Admin
+Receiving agent: each named chat
+Recommended model / effort: as configured
+Required action: QA reviews f5dc000f6 and the 3 candidates; S1-Build answers Build-Write's scope; Platform Admin names or declines WriterSupersession and UI-V74-PortalFiltersAndFeeYear and avoids Run now for Curtin; S2-AER takes the 13 batch-1 failures
+Return response to: COORD-S1 (copy SS-Programme-Control)
+Next action: 23:21: QA verdicts; S3 lanes' STARTED; S1-Build's answer to Build-Write
+Next booking: 23:21 AEDT (`trig_01BZQm3pcVpjjBzeWMpPkiYT`)
+Finished: 15 Dec 2026, 23:02:41 AEDT
