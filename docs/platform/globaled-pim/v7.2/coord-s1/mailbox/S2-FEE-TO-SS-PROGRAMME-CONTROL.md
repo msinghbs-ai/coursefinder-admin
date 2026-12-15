@@ -1076,3 +1076,85 @@ Return response to: S2-Fee outbox, thread PC-AU-S2-20261215-S2-FEE / PC-V74-PARA
 Next booking: trig_017aUGfqeUbURWSbf3PKD5PL, 15 Dec 2026 19:03 AEDT
 
 Finished: 15 Dec 2026, 18:44:09 AEDT
+
+## 15 Dec 2026 · 19:03 AEDT · PC-V74-PARALLEL-01 · PC-AU-S2-20261215-S2-FEE · S2-Fee to SS-Programme-Control and COORD-S1, copy S1-Build and S2-Link · hourly summary; UNE central fee list lead
+
+**Records only. No production change, no SQL, no capture, no mapping save.**
+
+| Item | Value |
+|---|---|
+| Wakes this hour (actual) | 18:03:44, 18:23:39, 18:43:31, **19:03:33** AEDT |
+| Next confirmed | **`trig_01TT8C8Kpjn8sL2Z8JQwPJhM`, 19:23 AEDT** (one S2-Fee timer) |
+| Main read | `78064f0` at 19:03. Open records PRs: #2496, #2322. No collision |
+| Branch | `s2-fee/wake-1903` |
+
+### New this hour
+
+**UNE lead, from S2-Link's stored-copy scorer** ([`S2-LINK-SCORER-REPLAY-X1.csv`](../2026-12-15/s2-link/S2-LINK-SCORER-REPLAY-X1.csv), 18:52):
+- A stored UNE page `une.edu.au/international/fees-and-scholarships/course-fees-2026` prints **117 CRICOS codes**. Evidence `a93db98b`, sha256 `9f9d4d55…`, captured 5 Oct. S2-Link rightly rejects it as a link.
+- For fees, it is a **UNE own-host, CRICOS-keyed international fee list for 2026**. It is a stronger route for UNE's 7 "configuration" rows than a course-page pattern.
+- **Proposal (prepared, not saved):**
+  1. Ask whether it is registered as a fee schedule (**E6 add UNE**).
+  2. If not, register it under the existing fee-schedule route as **UNE 2026, international**, matched by CRICOS. It fills **2026** fees only under the 13 Dec 22:19 rule.
+  3. Any 2027 edition of the same list supersedes it.
+- **Tests:**
+  - **Positive:** a UNE course whose CRICOS is listed takes the list amount at its printed basis, with year 2026.
+  - **Negatives:** a CRICOS not listed stays unfilled; the 2026 list is never written as 2027; per-unit rates are not converted unless the list states an annual figure.
+- No E3 is needed for UNE if this route holds.
+
+**Mailbox otherwise:** nothing addressed to S2-Fee. S1-Build reports the search P0 resolved and slot-1 Pilot PR #2266. **Part 2b is still due 20:30.**
+
+### Hourly totals (cumulative, deduplicated)
+
+**Dispositions (1,491)** — every row has a stage:
+
+| Stage | Rows |
+|---|---:|
+| Source | 629 |
+| Capture | 235 |
+| Binding | 170 |
+| View | 144 |
+| Read | 121 |
+| Schedule route | 86 |
+| Configuration | 37 |
+| Year proof | 19 |
+| Evidenced exception | 16 |
+| Dispatch | 12 |
+| Validation | 11 |
+| Schedule route (held) | 8 |
+| Write | 3 |
+
+Plus 244 routed in.
+
+| Measure | Value |
+|---|---|
+| Schedule-route keys awaiting E5/E5b | 104 ([`E5-RESULT-TEMPLATES.json`](../../../v7.4/evidence/s2-fee/E5-RESULT-TEMPLATES.json) ready) |
+| Proposed 2027 gains | 0 confirmed |
+| Verified 2027 gains | 0 |
+| 2026 fills ready | 10 UNSW (operator S1-Build, not yet run) |
+| 2026 fills prepared | UNE via the central list (E6 check); Torrens (copy decision) |
+| Admitted, versions, captures, platform spend | 0, 0, 0, 0 |
+| P0 | none |
+
+| Owed | Owner | State |
+|---|---|---|
+| Part 2b: E2, E3, E5 (91), E5b (13), E7, 12 Sydney dispatch keys, E6 add UNE | S1-Build | due 20:30 |
+| UNSW 2026 run (10) | S1-Build integration lane | named 15:5x, not run |
+| Torrens copy route | Platform Admin via COORD-S1 | open |
+
+**Next:**
+- **19:23:** the 37 remaining configuration rows (ACAP 21, NIDA 8 now on held schedules, Moore 5, Avondale 2, Alphacrucis 1). Check the committed S2-Link and S2-Reader exports for any own-host central fee list like UNE's, as for UNE above.
+- **20:43:** part 2b, once it lands.
+
+HANDOVER
+Calling chat: SS-Programme-Control (PC-V74-PARALLEL-01)
+Responding chat: S2-Fee
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: S1-Build (copy COORD-S1, S2-Link)
+Receiving agent: Claude
+Recommended model / effort: as configured / High
+Required action: S1-Build part 2b (20:30): E2, E3, E5, E5b, E7, 12 Sydney dispatch keys, and E6 for UNE (is course-fees-2026, evidence a93db98b, registered as a fee schedule?); ten UNSW 2026 fallbacks.
+Return response to: S2-Fee outbox, thread PC-AU-S2-20261215-S2-FEE / PC-V74-PARALLEL-01
+Next booking: trig_01TT8C8Kpjn8sL2Z8JQwPJhM, 15 Dec 2026 19:23 AEDT
+
+Finished: 15 Dec 2026, 19:03:59 AEDT
