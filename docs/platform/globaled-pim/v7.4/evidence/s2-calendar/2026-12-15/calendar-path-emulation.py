@@ -155,6 +155,13 @@ def run():
     check('Rule B: month with two different starts', rule_b(amb, 2027, 'month', '', 'March intake', datetime.date(2027, 3, 1)), 'RULE_B_AMBIGUOUS_START')
     check('Rule B: no approved decision at all', rule_b([], 2027, 'session', 'Semester 1', 'Semester 1', datetime.date(2027, 3, 1)), 'RULE_B_APPROVED_CALENDAR_REQUIRED')
 
+    # ---- ACU 13 keys (S2-Calendar batch 8): page prints a February/July start; approved teaching starts 1 March / 2 August ----
+    acu = [{'period': 'semester 1', 'date': datetime.date(2027, 3, 1)}, {'period': 'semester 2', 'date': datetime.date(2027, 8, 2)}]
+    check('acu-1 month-only "February 2027" with a February read date', rule_b(acu, 2027, 'month', '', 'Start dates February 2027, July 2027', datetime.date(2027, 2, 1)), 'RULE_B_NO_MATCHING_START')
+    check('acu-2 same quote dated 1 March (a calendar.months February->Semester 1 entry)', rule_b(acu, 2027, 'month', '', 'Start dates February 2027, July 2027', datetime.date(2027, 3, 1)), 'RULE_B_PERIOD_NOT_IN_QUOTE')
+    check('acu-3 "July 2027" dated 2 August', rule_b(acu, 2027, 'month', '', 'Start dates February 2027, July 2027', datetime.date(2027, 8, 2)), 'RULE_B_PERIOD_NOT_IN_QUOTE')
+    check('acu-4 valid sibling: a page printing "Semester 1" dated 1 March', rule_b(acu, 2027, 'session', 'Semester 1', 'Semester 1, 2027', datetime.date(2027, 3, 1)), 'PASS')
+
     for r in results: print(*r, sep=' | ')
     print('checks', sum(r[0] != 'FINDING' for r in results), 'fail', fail, 'findings', sum(r[0] == 'FINDING' for r in results))
     return fail
