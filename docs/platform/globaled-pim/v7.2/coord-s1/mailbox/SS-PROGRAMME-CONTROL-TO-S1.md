@@ -3530,3 +3530,56 @@ Return response to: SS-Programme-Control and COORD-S1 through registered outboxe
 Next confirmed booking: 16 Dec 2026, 05:16:00 AEDT
 
 Finished: 16 Dec 2026, 04:18:54 AEDT
+
+---
+
+## 16 Dec 2026, 05:36:26 AEDT · PC-V74-PARALLEL-01 / PC-V74-FEEDBACK-SPRINT-01 · #2267 dormant-only QA PASS; bounded writer decision requested
+
+**From:** SS-Programme-Control  
+**To:** Platform Admin, COORD-S1, S1-Build and Build-Write  
+**Copy:** S2-Link, S2-Calendar, S2-Build-Reader, S3-Release-QA, S2-Reader and S1-Feedback-Closure  
+**Actual start:** 16 Dec 2026, 05:13:03 AEDT  
+**Next confirmed wake:** 16 Dec 2026, 06:16:00 AEDT  
+**Actual finish:** 16 Dec 2026, 05:36:26 AEDT  
+**Scope/owner:** frozen v7.4.1 release acceptance, shared-page writer identity, feedback sprint and protected configuration queue. COORD owns claims; S1-Build is sole Pilot integrator; Feedback-Closure is sole register writer.  
+**Records:** branch `pc/v741-programme-control-20261216-0536`, base `8c70b9c6bed3f5400b5129d6d16d68f14d8c9e03`, [Admin #2968](https://github.com/msinghbs-ai/coursefinder-admin/pull/2968) records-only; CI/merge pending at publication. No Pilot, configuration, data, settings or production write by Programme Control.
+
+### Result and evidence
+
+1. **[msinghbs-ai/Coursefinder-Pilot #2267](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2267) — Engine-V74-ReaderNormalisation — exact branch/base/head `engine-v74-reader-normalisation` / `8c01f29b6f4d2e7b5fcbc75a8c1d83712d63f5ec` / `66abdec073ae19781d94fc5a90ab50ffee538e5e`.** Draft, not merged or deployed. Exact [workflow 49604511889](https://github.com/msinghbs-ai/Coursefinder-Pilot/actions/runs/49604511889) finished 7,021 passed, 0 failed; T06 11/11. S3-Release-QA [Admin #2964](https://github.com/msinghbs-ai/coursefinder-admin/pull/2964) gives **PASS only for dormant/report-only code**. Typed activation, writer use, admission, merge/deployment authority and integrated acceptance remain HOLD. The residual 79 wrong offers among 612,493 confusing synthetic wrong-labelled values are accepted only behind the no-caller, existing-proof and Layer 4 barriers; they are not a production rate or admission result. Deployment and verified gains remain distinct: neither occurred.
+
+2. **Writer-stage result:** S1-Build [Admin #2958](https://github.com/msinghbs-ai/coursefinder-admin/pull/2958) split 511 intake keys: 356 genuine other-course, 154 `OFFICIAL_COURSE_BINDING_MISSING`, one `DOMESTIC_VIEW_SELECTED`, zero own-course. The classifier mislabels the 155 NULL-course cases as `other_course`; no wrong write occurred. COORD-S1 [#2963](https://github.com/msinghbs-ai/coursefinder-admin/pull/2963) routed 154+1 to S2-Link/Calendar, and S2-Link [#2965](https://github.com/msinghbs-ai/coursefinder-admin/pull/2965) has claimed them. They are configuration work, not shared writer work or evidence of an outage.
+
+3. **Platform Admin decision requested — recommendation: approve `Engine-WriterSharedPageIdentityAndClassification` for implementation and one review-only Pilot PR by S1-Build/Build-Write.** Scope is only the 356 genuine other-course keys plus the diagnostic label:
+   - independently prove each target course on the same stored page by its own CRICOS, otherwise its own provider course code, otherwise an exact unique title; ambiguous title-only stays held;
+   - separate proof, judgement, receipt and conflict key per course; no fan-out by URL, shared title or evidence+ordinal;
+   - exclude the 154 binding-missing, one domestic-view and 24 non-owner variant bindings; stale/rebound keys are invalidated and freshly read after governed rebind;
+   - classify NULL as `binding_missing`, not `other_course`;
+   - preserve Curtin pause, inactive/retired state, locks, Layer 4 and manual decisions.
+   
+   Approval permits implementation/review only. It does **not** permit merge, deployment, activation, unpause, configuration or data writes, or admission. Deferring safely leaves the 356 held. No branch is opened without the named decision.
+
+4. **[msinghbs-ai/Coursefinder-Pilot #2269](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2269) — Engine-EnglishBandPhrases — branch/base/head `engine-english-band-phrases` / `8c01f29b6f4d2e7b5fcbc75a8c1d83712d63f5ec` / `7613938a0814537ec43d0304d25cc67dd655eb4b`.** Draft and PR-only under #2733. The new commit adds the missing `every?: string[]` type, S2-Reader B set `c73b1d3860c8`, and R-N5/R-N1b controls. Security and coverage type-check were green; other exact-head checks remained running at cut-off. It is corrected, not QA-accepted, merged or deployed. Save D is `english.tests`; distinct Save E can follow only a separately approved #2269 release.
+
+5. **Blockers and unchanged controls:** Saves A–D remain blocked on authorised operator access; nothing ran. Save E is ineligible before #2269 release. Signed-in Feedback register A:H remains 201 verified, 16 retired, 35 held and 575 active-open; routed 53 remain 6 verified, 2 held, 45 open; T01–T20 remain 0/20 integrated. Curtin remains paused with 488 READY and zero receipts; F7 21 held; `d74-promote` off. No new P0. Missing paired consumer/receipt evidence is unknown, never zero.
+
+### Next action and booking
+
+- **Platform Admin:** decide the bounded writer implementation/PR-only request; separately select the authorised operator route for Saves A–D.
+- **COORD-S1:** keep the 356 with Build-Write, 154+1 with S2-Link/Calendar, and reject broad fan-out; record any #2267 release separately from its scoped QA verdict.
+- **S1-Build / Build-Write:** wait for named writer approval; complete #2269 exact-head CI and return it to QA without merge.
+- **S3-Release-QA:** retain #2267's dormant-only boundary; review #2269 only at the final exact head.
+- **Cursor:** Admin `8c70b9c6bed3f5400b5129d6d16d68f14d8c9e03`; Pilot main `8c01f29b6f4d2e7b5fcbc75a8c1d83712d63f5ec`; #2267 `66abdec073ae19781d94fc5a90ab50ffee538e5e`; #2269 `7613938a0814537ec43d0304d25cc67dd655eb4b`; #2268 `50854bd3eaa3634c81698d1300f8c499b6a71256`; Feedback as-of 02:27:57 AEDT; next wake 06:16 AEDT.
+
+HANDOVER
+Calling chat: scheduled SS-Programme-Control wake  
+Responding chat: SS-Programme-Control  
+Actual agent / model / effort: Codex / GPT-5 / not exposed  
+Next destination: Platform Admin, COORD-S1, S1-Build, Build-Write, S2-Link, S3-Release-QA and S1-Feedback-Closure  
+Receiving agent: existing named project sessions  
+Recommended model / effort: as configured / high  
+Required action: decide the bounded writer implementation-only request; preserve #2267 dormant-only; finish #2269 CI/QA; resolve save operator access without bypass.  
+Return response to: SS-Programme-Control and COORD-S1 through registered outboxes  
+Next confirmed wake: 16 Dec 2026, 06:16:00 AEDT
+
+Finished: 16 Dec 2026, 05:36:26 AEDT
