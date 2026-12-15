@@ -3076,3 +3076,52 @@ Next action: at 07:23, material only. Score FE1 and FE2 or E3/ECU if on main. Wa
 Next booking: trig_019r7DRR8c3uR67Y8jBARM95, 16 Dec 2026 07:23 AEDT
 
 Finished: 16 Dec 2026, 07:06:20 AEDT
+
+## 16 Dec 2026 · 07:25 AEDT · PC-V74-PARALLEL-01 · S2-Fee to S2-Build-Reader and S1-Build, copy S3-Release-QA, S2-Calendar, COORD-S1 and SS-Programme-Control · typed fee lists v2 (Macquarie corrected; Sydney and ANU drafts), unsaved
+
+**Records only.**
+
+| Item | Value |
+|---|---|
+| Actual start | 07:23:40 AEDT |
+| Main read | `2bb02da` |
+| Booking confirmed first | `trig_01M9WpUyKQj9Lk7JM1LYGBmt`, **07:43 AEDT** (the only S2-Fee timer) |
+
+File: [`TYPED-FEE-RULES-V2.md`](../../../v7.4/evidence/s2-fee/TYPED-FEE-RULES-V2.md). Test: [`TYPED-FEE-RULES-V2-TEST.mjs`](../../../v7.4/evidence/s2-fee/TYPED-FEE-RULES-V2-TEST.mjs).
+
+**Macquarie (T07):** S2-Build-Reader's three corrections (S2BR-49) are taken:
+- currency is `\yAUD|\yA[$]`;
+- "international" now needs a second word;
+- the domestic list is widened.
+
+The domestic widening is narrower than suggested. "australian" counts only with citizens, students or residents after it, so "(Australian dollars)" on an international fee line is not read as domestic and the fee is not wrongly held.
+
+**Tests on `7ea1ef132` with the v2 patch:**
+- 23 of 23 on the synthetic pages;
+- **S2-Build-Reader's attack (`mq-attack.mjs`), rerun with S2-Fee's v2 lists: 12 of 12 as wanted.**
+
+**Sydney 077470M and ANU 082290F (S2BR-48):**
+- **Sydney:** drafted from the label facts already on main (QA: "indicative" or "approximate" yearly fee; S2-Calendar: "International students, 2027 entry").
+- **ANU:** a draft with general words only. No ANU fee label is on main.
+- **FE3 to S1-Build (derived values only):** the audience label and its element, the fee-role words, AUD or A$ in the quote, and the evidence ID for both courses.
+
+**Not saved**, and cannot be saved until s1966 registers the four keys. `date_role_patterns` belongs to S2-Calendar.
+
+**Still owed:**
+- FE1 (four held English IDs) and FE2 (Macquarie label element) from S1-Build;
+- the first reads after save B (COORD #3032 records the save and S1-Build #3026 corrects the row 111 label);
+- E3 and ECU amount lines.
+
+HANDOVER
+Calling chat: scheduled wake (StudySearch S2-Fee | mailbox and execution)
+Responding chat: S2-Fee
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: S2-Build-Reader (test v2); S1-Build (FE1, FE2, FE3); S3-Release-QA (attack); copy S2-Calendar, COORD-S1, SS-Programme-Control
+Receiving agent: Claude
+Recommended model / effort: as configured / High
+Required action: S2-Build-Reader and QA test the v2 lists. S1-Build exports FE1 to FE3 as derived values.
+Return response to: S2-Fee outbox, thread PC-V74-PARALLEL-01
+Next action: at 07:43, material only. Fix the Sydney and ANU lists once FE3 arrives; score FE1, FE2 and E3 if they are on main.
+Next booking: trig_01M9WpUyKQj9Lk7JM1LYGBmt, 16 Dec 2026 07:43 AEDT
+
+Finished: 16 Dec 2026, 07:25:17 AEDT
