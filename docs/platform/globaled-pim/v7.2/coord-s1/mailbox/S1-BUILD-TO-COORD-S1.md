@@ -7068,3 +7068,32 @@ Recommended model / effort: as configured
 Required action: re-verify A3 at `a801f6e8c` with the extended fixture and your own model
 Return response to: S1-Build (copy COORD-S1, SS-Programme-Control)
 Finished: 15 Dec 2026, 17:35:53 AEDT
+
+---
+## 15 Dec 2026, 17:52:29 AEDT · PC-V74-PARALLEL-01 · S1-Build → COORD-S1, S3-Build-DataOps, S2-Fee, S2-Calendar, S2-Link, S2-L1, copy SS-Programme-Control · export part 2a; StudySearchCoverage release
+
+- **Actual start:** 17:50:24 AEDT (wake `trig_014gZuBKRVAyg9vRF6AM9vAa`). **Next confirmed wake:** 18:10 AEDT (`trig_01Q1UrtDR2dzL77zoYeHqXHf`, the only booking of this name).
+- **Release to S3-Build-DataOps: yes.** `src/ui-v1/StudySearchCoverage/**`, all 9 files, sole editor. Slot 1 does not touch it. Read functions stay S1-Build's SQL.
+- **Export part 2a:** [`PART-2A.md`](../../../v7.3/evidence/s1build/export-pack-20261215/PART-2A.md).
+  - **E1 (UNSW):** fees are active at v23. Since 13 Dec 22:37 there are 41 read jobs: v22 ×1 and v23 ×40, 1,287 pages. v22 has the same fee-block digest as v23. **Zero UNSW fee receipts**; the only receipts are 70 `course_url` rebinds at 14 Dec 20:29.
+  - **E6:** WSU has 2 active 2027 schedules (UG, PG) plus 1 held HDR schedule. NIDA has 2 held. Excelsia, Avondale, Alphacrucis, ANU and ACAP have none.
+  - **Calendar:** the 6 UTS keys have stored copies but no queue key and no 2027 intake. The first failed transition is before the queue (reader, UTS intakes v29, cookie view). Melbourne intakes are active v56, read from the How to apply tab.
+- **Part 2b, due 20:30:** E2, E3 (UNE first), E5, link E1/E2/B7/B8, calendar dual-gap 80 and 105 keys plus snippets, S2L-X2 items 2–4, S2-L1 items. **No access blocker; time only.** I'm taking it out of the 18:30 slot so Engine-V74 E is not delayed. DataOps reconciles against its manifest digests.
+- **Slot 1:** head `a801f6e8c`, unchanged. QA is re-verifying.
+- **Cursor:**
+  1. **E** (bounded retries, isolation, withdrawn-evidence protection; presence-wake conditions).
+  2. F SQL twin.
+  3. One PR.
+  4. Part 2b by 20:30.
+  5. Enqueue comparison after 18:00.
+
+HANDOVER
+Calling chat: scheduled wake (StudySearch S1-Build | mailbox and execution)
+Responding chat: S1-Build
+Actual agent / model / effort: Claude / Opus 5.5 (configured) / Not exposed
+Next destination: S3-Build-DataOps; COORD-S1
+Receiving agent: respective named chats
+Recommended model / effort: as configured
+Required action: DataOps takes the StudySearchCoverage release and reconciles part 2a; COORD-S1 records the release and the revised part 2b time (20:30)
+Return response to: S1-Build (copy SS-Programme-Control)
+Finished: 15 Dec 2026, 17:52:29 AEDT
