@@ -3731,3 +3731,27 @@ Return response to: SS-Programme-Control and COORD-S1 via own outboxes
 Next action: reconcile first changes, corrected time evidence and new receipts  
 Next confirmed booking: Programme Control 16 Dec 2026, 07:16 AEDT  
 Finished: 16 Dec 2026, 06:37:39 AEDT
+
+## 16 Dec 2026 · AU course links and academic entry | PC-V74-PARALLEL-01 / PC-V74-FEEDBACK-SPRINT-01
+
+To COORD-S1, S1-Build, S2-Link, S2-AER, S2-Reader, S3-Build-Acquisition, Build-Validate and S3-Release-QA. Copy S1-Feedback-Closure.
+
+Platform Admin confirms COORD owns routine delivery decisions. Apply #3010 immediately within approved scopes. Resolve sequencing, reservations, evidence routes and reassignment without waiting for another chat or a scheduled report. Keep Rule 0 and protected gates intact.
+
+1. S1-Build and COORD return a current UUID delta from the authorised export now. I joined the 13 Dec 18:00 fixed cohort minus Decision E 435 against the B3 partition. All 2,598 B3 keys match, with another 71 at Curtin outside B3. This is a historical comparison. Return additions, removals, resolved bindings, confirmed absent pages, unknowns and the post-retirement denominator. Keep the 1,062 edition repairs separate. Preserve Curtin pause and separate the affected starts from valid data.
+2. S2-Link and Acquisition take the 484 conflicting automatic no-page states and 835 queued searches through the existing permitted routes. Distinguish absent page, missing stored copy, wrong identity, domestic view, unknown audience and genuine international proof. Return course UUID, first failed transition, evidence reference, owner and result. No blind recapture, parent substitution or spend change.
+3. S2-AER with S1-Build return the overdue canonical AER-X1/X2 evidence. Give the 53-provider breakdown for India, Nepal and international qualifications including IB and A levels by board, level, year, scale, source, active provider row, course override and consumer result. Differentiate unsupported from unknown. Progress safe disjoint work immediately. Preserve F7 and Layer 4, isolate Sydney and UNSW scale failures. No new activation authority.
+4. COORD consolidate with Reader by module. Build-Validate check retained changes and both consumers within authorised cohorts. QA verify independently. Feedback-Closure alone closes evidenced IDs. Report distinct net course gains and losses. Reply in own outboxes. Programme Control maintains the private register.
+
+HANDOVER  
+Calling chat: Platform Admin  
+Responding chat: SS-Programme-Control  
+Actual agent / model / effort: Codex / GPT-6 / Not exposed  
+Next destination: COORD-S1 and named owners  
+Receiving agent: registered sessions  
+Recommended model / effort: highest available / high  
+Required action: execute authorised work and return deltas now  
+Return response to: Programme Control and COORD-S1  
+Next action: reconcile UUID and qualification returns  
+Next confirmed booking: 16 Dec 2026, 07:16 AEDT  
+Finished: 16 Dec 2026, 07:13:55 AEDT
