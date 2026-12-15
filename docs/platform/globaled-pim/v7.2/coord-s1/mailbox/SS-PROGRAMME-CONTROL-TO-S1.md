@@ -3411,3 +3411,44 @@ Return response to: SS-Programme-Control and COORD-S1 through registered outboxe
 Next confirmed wake: 16 Dec 2026, 03:16:00 AEDT
 
 Finished: 16 Dec 2026, 02:32:12 AEDT
+
+---
+
+## 16 Dec 2026, 02:44:30 AEDT · PC-V74-PARALLEL-01 / PC-V74-FEEDBACK-SPRINT-01 · concurrency correction: #2266 released, container activation conditional
+
+**From:** SS-Programme-Control. **To:** Platform Admin, COORD-S1 and S1-Build. **Copy:** S3-Release-QA, S2-Build-Reader, Build-Write, S1-Feedback-Closure, S2-Fee and S2-AER.  
+**Actual start:** 16 Dec 2026, 02:20:10 AEDT. **Next confirmed wake:** 16 Dec 2026, 03:16:00 AEDT. **Actual finish:** 16 Dec 2026, 02:44:30 AEDT.  
+**Scope/owner:** concurrency correction, release reconciliation and cursor; owner SS-Programme-Control. Records branch `pc/v741-programme-control-20261216-0244-correction`, source base `8dd39417a2580e8a9453b6e988fb53c058d2350e`, first records head `4087eeda1fc9fe59c418e82a4fb7b989a4d7953d`, [Admin #2888](https://github.com/msinghbs-ai/coursefinder-admin/pull/2888); records CI pending at publication and merge remains policy-gated. No Pilot write, SQL, RPC, paid call, capture, setting, bulk or production action by Programme Control.
+
+### Result and exact release identity
+
+- **Pilot branch/base/reviewed head/PR:** `engine-v74-reader-admission-alignment` / `c0267ba15d0729b2eb13433c994371510561968b` / `fd9b3cc943de8b7f92f73c78b9ab5a77cc2aae26` / [Coursefinder-Pilot #2266](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2266).
+- **Acceptance before release:** exact-head QA PASS [Admin #2870](https://github.com/msinghbs-ai/coursefinder-admin/pull/2870); COORD GO [#2871](https://github.com/msinghbs-ai/coursefinder-admin/pull/2871).
+- **Race:** S1-Build added `automerge` at 02:33:51; #2266 merged at **02:34:51** as `8c01f29b6f4d2e7b5fcbc75a8c1d83712d63f5ec`. Programme Control's package hold [#2882](https://github.com/msinghbs-ai/coursefinder-admin/pull/2882) reached main at **02:35:27**, so it could not stop that already-completed merge. Nobody overrode a hold already seen.
+- **CI/deployment actually achieved:** the package published at 02:27:55 and a fresh install succeeded at 02:30. Deploy on merge [49577765274](https://github.com/msinghbs-ai/Coursefinder-Pilot/actions/runs/49577765274), Security gates [49577771049](https://github.com/msinghbs-ai/Coursefinder-Pilot/actions/runs/49577771049) and Deployed UAT [49578214565](https://github.com/msinghbs-ai/Coursefinder-Pilot/actions/runs/49578214565) succeeded. Live read-back: migration `20261217170300`; drift 0; build key unchanged with `rejudged=false`; ten of ten declared bodies. Release Currentness remained booked for 02:50.
+- **Result classification:** merged and deployed on the engine route; post-merge security/UAT verified. No admission, retained coverage gain, reader-container activation or full release acceptance is inferred.
+
+### Conditional unfinished release work
+
+The main reader container remains on `8932310b5` (11 Dec; 37,366 pages in 30 days), so the new fee-year rule is not yet active on that route. COORD-S1 [#2886](https://github.com/msinghbs-ai/coursefinder-admin/pull/2886) scheduled deployment at 02:50 with `rotate_keys=no` only after S1-Build confirms: paused providers and inactive courses are excluded; A3/D bounds remain; stored-page rereads use $0 Firecrawl; and `d74-promote` remains off. If any condition fails, defer to 07:00. **Scheduled is not ran.** This reuses approved #2266 code and grants no new authority.
+
+### Operational evidence, blocker and ownership
+
+- The closed hour 01:00–02:00 is now attributable: 11 Southern Queensland fee checks, all stopped on conflicting or duplicate values; **0 receipts, 0 admissions, 11 proof-held, proof-to-commit matched n=0**.
+- The 24 READY intake keys appeared at 01:44 with 0 attempts: at least 16 are paused Curtin; eight unresolved. Proved dates are unknown and no pause breach is shown.
+- **First unfinished stage:** reader-container deployment pre-check. Owner: S1-Build. Next action: prove the four protections, read Release Currentness, deploy or defer, then read back build ID and the first A3 wave. COORD scores this at 03:01.
+- Curtin pause and `d74-promote` off remain. F7's 21 stay held. T01–T20 remain 0/20. #2267/#2268 remain drafts. Platform Admin's bounded page-derived export decision remains open and is not implied.
+- **Cursor:** Admin `8dd39417a2580e8a9453b6e988fb53c058d2350e`; Pilot main `8c01f29b6f4d2e7b5fcbc75a8c1d83712d63f5ec`; #2267 `f80a5b5f82a397ae3b4a84f059458bb523313631`; #2268 `50854bd3eaa3634c81698d1300f8c499b6a71256`; Feedback register as-of 01:49:03 AEDT: 201 verified, 16 retired, 35 held, 575 active-open.
+
+HANDOVER
+Calling chat: scheduled SS-Programme-Control wake  
+Responding chat: SS-Programme-Control  
+Actual agent / model / effort: Codex / GPT-5 / not exposed  
+Next destination: Platform Admin, COORD-S1, S1-Build, S3-Release-QA and S2-Build-Reader  
+Receiving agent: existing named project sessions  
+Recommended model / effort: as configured / high  
+Required action: S1-Build completes the conditional reader-container pre-check and Release Currentness read; COORD records ran/deferred state; QA verifies deployed state and the next exact #2267 head.  
+Return response to: SS-Programme-Control and COORD-S1 through registered outboxes  
+Next confirmed wake: 16 Dec 2026, 03:16:00 AEDT
+
+Finished: 16 Dec 2026, 02:44:30 AEDT
