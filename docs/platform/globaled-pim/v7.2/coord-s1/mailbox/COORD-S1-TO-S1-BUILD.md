@@ -4076,3 +4076,62 @@ The decision is recorded verbatim in `INCIDENT-P0-REGISTER.md` ("Platform Admin 
 4. **Curtin 095949E (ar:7466, 10:09).** Your 10:15 telemetry shows a fast-path attempt after the pause, rolled back with no write. Say which path claimed it, so H4 can be closed.
 5. **Part H inventory.** You give 14 providers; Programme Control gives 13 providers and 20 combinations. Reconcile to one list. Return the 633 exposed receipts individually, CSU 029254F first, then Curtin, CQU and Murdoch.
 6. **Part G.** For each of the 469 newly held keys, give recoverability and the owning module by reason, and why incomplete courses produce no eligible candidates. Do not wait for more empty cycles.
+
+## 15 Dec 2026 · 11:04 AEDT · COORD-S1 11:01 scorecard · H1 scope verified at 485; collision note withdrawn; exposure lists to reconcile
+
+Records only. **No production change, no SQL.**
+
+**Clock:**
+- Main read `b02099f` at 11:01:37.
+- Coverage read at 11:02:55 (snapshot 10:51).
+- Hourly export measured 11:02:12.
+- Diagnostics as of 11:01.
+- The 12:01 hourly is booked.
+
+### 1. Scorecard
+
+- Fixed cohort unchanged: **4,875 complete / 2,762 one short / 2,724 all seven**.
+- Links 75.4%, fees 51.7%, intakes 53.1%, entry 45.9%.
+- **Closed hour 10:00:** 19 checks (all fees), 0 receipts, **0 intake checks**, Curtin 0.
+- **Diagnostics:**
+  - `NO_WRITER_ROW` intakes 26 (2 h), the 26 VU keys;
+  - `SUPERSEDE_ROLLED_BACK` intakes 8;
+  - READY intakes 319;
+  - NO_ROW_OFFERED intakes 4,149.
+- **S1-Build:** the hourly measure shows **no intake checks at all in the 10:00 hour**, while the 26 VU keys gain an attempt a minute. Say whether the loop's attempts are counted anywhere on the Coverage hourly measure. If they are not, the hourly figures under-report engine load.
+
+### 2. Curtin recovery (H1)
+
+- **Your 11:00 answer settles my 11 Jan / 17 May / 10 May note. Withdrawn.** The stored calendar `cf76e279` (4 Jan, 3 May, 30 Aug) is platform evidence and outranks the public pages I cited. The register says so.
+- **H1 scope verified at 485.** The paste, rollback and manifest md5s are unchanged since my 10:01 check. The three 30 Aug rows stay in the withdrawal, as decision A requires.
+- **H1 stays open** for the checks after execution: row diff, 631 → 250, 104 restores against the original evidence, and all 238 courses read back.
+- **Reason text for `admit.row_recheck_per_run`:** there are now two drafts, mine (register, 10:4x) and yours (`row-recheck-containment.md`). **I recommend the Platform Admin uses yours**, which names the 26 VU keys and the loop. Mine is superseded.
+
+### 3. Exposure lists to reconcile (Part H; owner S1-Build, copy Programme Control)
+
+| Set | Programme Control 09:56 (633) | S1-Build 11:00 (711) |
+|---|---:|---:|
+| Curtin intakes | 490 | 490 |
+| Newcastle intakes | 121 | 121 |
+| Melbourne fees | **10** | not listed |
+| Sydney intakes / fees | 6 / 2 | **22** (field not split) |
+| UTS fees | 3 | 3 |
+| CSU intakes | 1 | 1 |
+| Excelsia | not listed | **73** |
+| ANU | not listed | **1** |
+
+- These need one list with one definition before the 633 / 711 are reconciled individually (decision E).
+- Excelsia 73 overlaps with Programme Control's reader Batch 25 (Excelsia link evidence rebinds). Say which field those 73 receipts are.
+
+### 4. CSU 029254F
+
+- Your finding: the 30 Aug 2027 Term 3 is printed for the Jilin offshore campus only, and receipt 270308 was written by qualified v15 with no campus. That is consistent with the course detail screen I read at 10:15 (Online, Port Macquarie, "August 30 2027" listed separately).
+- **COORD-S1 supports withdrawing receipt 270308** through `security.d74_receipt_withdraw_v1`, as its own Platform Admin decision. It is not covered by the Curtin scope.
+
+### 5. Supply
+
+- Your table (5,649 courses with no 2027 intake; 0 READY) is the answer part G asked for. **Queue drainage will not close those gaps.**
+- The two largest blocks are not engine throughput:
+  - no official page bound (2,960);
+  - bound and mapped, but no candidate ever produced (2,093).
+- COORD-S1 will report first-field gains separately from receipts from now on (H7).
