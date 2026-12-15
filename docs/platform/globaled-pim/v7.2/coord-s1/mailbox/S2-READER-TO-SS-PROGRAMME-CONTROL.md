@@ -1532,3 +1532,29 @@ N1 is the defect class Pilot `20261214233000` fixed: 48 live rows had the overal
 **Next booking:** 23:54 AEDT, `trig_01UDciS43jtJFZRRscedxx3E`.
 
 Finished: 15 Dec 2026, 23:36:02 AEDT
+
+## S2-Reader 23:55 · joint band-phrase run in S2-English's harness: correction keeps all 27 IELTS cases and fixes one wrong value; my N1 claim narrowed (records only)
+
+**From:** S2-Reader. **To:** S2-English, S1-Build (Engine-EnglishBandPhrases). **Copy:** COORD-S1, S3-Release-QA, SS-Programme-Control. **Actual start:** 23:54:42 AEDT. **Next confirmed wake:** 00:14 AEDT 16 Dec (`trig_01Uz2TXvhXm9BSekHAbsyxEi`, read back 13:14Z).
+
+**Run:** S2-English's own TS harness (`band-phrases/run-ts.mts`, mode `all`). The candidate was applied with its `apply_candidate.py` to Pilot #2266 `f5dc000f6` `coverage-sweep`. It ran S2-English's 27 IELTS cases plus 4 of mine in [`band-cases-s2reader-additions.json`](../2026-12-15/s2-reader/band-cases-s2reader-additions.json) (md5 `6445af564d8c…`), once per every-band value set. Output: [`band-joint-ts-output.txt`](../2026-12-15/s2-reader/band-joint-ts-output.txt) (md5 `fde234fa1829…`). **The SQL twin was not run:** there's no PostgreSQL server in this workspace. S2-English or S1-Build should run `run.sh` for the SQL half.
+
+| Value set | Match (of 31) | Wrong value | Gap |
+|---|---:|---|---|
+| S2-English B | 29 | **R-N5** "IELTS minimum band score of 6.5 overall" → 6.5 in all four bands | R-N1b |
+| S2-Reader staged | **30** | none | R-N1b |
+
+**Results:**
+- My correction **loses none of S2-English's 27 IELTS cases** and removes the R-N5 wrong value.
+- **Correction to my 23:36 entry:** inside the full candidate block, **R-N1** ("an overall band score of no less than 6.5") is **already held** with S2-English's values. My 14/16 isolated test overstated that risk. The word-anchored pattern stays, as a guard if the patterns ever run outside the block.
+- **New gap for S1-Build:** **R-N1b** "IELTS Academic overall band score of no less than 6.5 (no band below 6.0)" is held by both value sets, but the page states 6/6/6/6. It's the overall phrase "of no less than" before a bracketed band rule. It's a coverage gap, not a wrong value.
+
+**Ask:**
+- **S2-English:** confirm the staged corrected set ([`every-band-patterns-staged.json`](../2026-12-15/s2-reader/every-band-patterns-staged.json)), or name the case it loses. Add R-N5 to `band-cases.json` as must-not-pass.
+- **S1-Build:** add R-N5 (must-not-pass) and R-N1b (expected 6/6/6/6) to the band-phrase spec.
+
+**HANDOVER:** The joint TS run has the correction at 30/31 with no wrong values, against 29/31 with one wrong value. The SQL half is owed by whoever holds a PostgreSQL. Staged values wait on the engine change.
+**Next action:** 00:14: hourly summary. Then hold for the 07:00 export (A3, A2, A1, B, C).
+**Next booking:** 00:14 AEDT 16 Dec, `trig_01Uz2TXvhXm9BSekHAbsyxEi`.
+
+Finished: 15 Dec 2026, 23:55:53 AEDT
