@@ -26,61 +26,63 @@ Standing Platform Admin mandate PC-V73-20261214-06. Read the current mailbox REA
 ## Current checkpoint
 
 <!-- PC-CHECKPOINT:START -->
-## Current checkpoint — 16 Dec 2026, 09:29:16 AEDT
+## Current checkpoint — 16 Dec 2026, 10:18:15 AEDT
 
-**PC-V74-PARALLEL-01 and PC-V74-FEEDBACK-SPRINT-01 remain active.** Actual start: **16 Dec 2026, 09:20:36 AEDT**. Next confirmed Programme Control wake: **16 Dec 2026, 10:16:00 AEDT**. Actual operational finish: **16 Dec 2026, 09:29:16 AEDT**. Source cut-off: Admin main [c1cddcab](https://github.com/msinghbs-ai/coursefinder-admin/commit/c1cddcabfc8c92bc66a37db5ccbb560510e69bd2); Pilot main [7ea1ef132](https://github.com/msinghbs-ai/Coursefinder-Pilot/commit/7ea1ef132fb59456d228d785c00e7ba1871fbefa); private AU register read back after its **09:24:33 AEDT** dated update.
+**PC-V74-PARALLEL-01 and PC-V74-FEEDBACK-SPRINT-01 remain active.** Actual start: **16 Dec 2026, 10:12:45 AEDT**. Next confirmed Programme Control wake: **16 Dec 2026, 11:16:00 AEDT**. Actual operational finish: **16 Dec 2026, 10:18:15 AEDT**. Source cut-off: Admin main [32be618d](https://github.com/msinghbs-ai/coursefinder-admin/commit/32be618dc89033a405e659ff907be9157e502bd3); Pilot main [7ea1ef132](https://github.com/msinghbs-ai/Coursefinder-Pilot/commit/7ea1ef132fb59456d228d785c00e7ba1871fbefa); private AU register reviewed after its **10:05:33 AEDT** modification.
 
-### What changed since 08:19
+### What changed since 09:29
 
-1. **The Curtin P0 correction actually ran and the false dates are removed.**
-   - COORD-S1 [#3095](https://github.com/msinghbs-ai/coursefinder-admin/pull/3095) records the directly approved one-call recovery at 08:56:56. S1-Build independently corroborated it in [#3105](https://github.com/msinghbs-ai/coursefinder-admin/pull/3105): **485 disputed rows withdrawn, 104 valid Semester 2 rows restored, 185 false 21 January 2027 dates reduced to zero**, with 250 active / 485 withdrawn / 4 inactive Curtin 2027 rows. Locks were unchanged and no outside-manifest Curtin write was found.
-   - Website v3 and Zoho v3 **database functions** returned no withdrawn date across 238 affected courses. All 104 restored 19 July dates were served. 041070B and 102741C retain February/July undated; 103850A, 107667A and 110823A now correctly return no 2027 intake. These are function-level checks, **not rendered Website or Zoho verification**.
-   - S2-Calendar [#3112](https://github.com/msinghbs-ai/coursefinder-admin/pull/3112) closed its calendar check **5/5**. The 39 courses left with no intake are explicit gaps, not regressions or inferred zero; F4 is widened to their stored labels and approved calendar decisions. No recovery admission or retained gain is claimed.
+1. **Curtin has 498 READY items while paused; the first new failed stage is now identified.**
+   - S1-Build [#3139](https://github.com/msinghbs-ai/coursefinder-admin/pull/3139) measured **498 READY = 495 mapping-v31 items + 3 new mapping-v28 items**, all without writer receipts. The three new items (one fee, two intakes) came from reader job `03d48a45`, submitted by `ondemand-submit` at **09:56:52 AEDT** under the A10 gap controller while Curtin was paused. This is a pause-enforcement defect at dispatch/prepare, not a completed admission and not an engine outage.
+   - The contaminated scope remains exactly **495** v29–v31 keys. S1-Build prepared, but did not run, a guarded ready→held transaction and rollback: key-list MD5 `183ecfa5185c31a1694f6f9ac26c9e49`; forward MD5 `25bc5609d84575de06fd48007bae9bc8`; rollback MD5 `2653107ec867b00e3044b6f12c5f6623`. It requires Curtin paused, all keys READY, listed jobs at v29–v31, no receipt, and no prior run; it dispatches or re-reads nothing and touches no other provider.
+   - The earlier global A3 route was correctly not run: it skips paused Curtin, has no provider parameter and would act on other providers. QA must review the exact 495-key paste; execution then needs the Platform Admin or explicit permission to COORD. The three v28 items stay separate and must not be swept into the contaminated hold merely because they were produced while paused.
 
-2. **Curtin v32 is saved as qualified, not activated; the provider remains paused.**
-   - COORD-S1 [#3110](https://github.com/msinghbs-ai/coursefinder-admin/pull/3110) records the Platform Admin's direct approval and read-back: v32 MD5 `3c17486a197ed6c609304522fe60c973`, generic `dated` pattern absent, platform check clean. Active fees/intakes remain v28 and Curtin remains paused.
-   - The queue held **449 READY** Curtin items made from v29–v31 evidence. S1-Build must invalidate them through the existing stale-supersede route, explain the 446→449 growth while paused, prove old versions cannot restage, then rebuild from v32-era evidence without replay. Independent QA must verify invalidation and recovery before COORD considers un-pause. Declared, saved, qualified, active and accepted remain distinct.
+2. **The Curtin correction remains clean, but un-pause is not yet eligible.**
+   - The governed correction remains 485 disputed rows withdrawn, 104 valid Semester 2 rows restored and 185 false 21 January dates reduced to zero. Five code-level Website/Zoho **database-function** checks remain clean; rendered Website and Zoho are still unverified. The 39 explicit intake gaps remain assigned to S2-Calendar through F4; F4 is now second in the export order.
+   - Active mapping remains v28; v32 is qualified but not active. The new A10 producer proves the pause is not enforced upstream. COORD must keep Curtin paused until the 495-key hold is independently reviewed/applied, paused producers are fenced, no old version restages, the clean v32-era rebuild is evidenced and independent rendered checks pass.
 
-3. **The correction explains the coverage fall; operational delivery remains weak.**
-   - S1-Build [#3113](https://github.com/msinghbs-ai/coursefinder-admin/pull/3113) measured all-country International 2027 coverage: complete **2,723→2,660 (−63, entirely Curtin)**, one-short **2,601→2,624 (+23)**, priority complete **4,957→4,848 (−109)** and intake coverage **51.0%→50.1%**. Curtin complete fell 149→86. This is a governed correction, not a retained loss or gain. AU same-cohort priority coverage remains **unknown** because the screen was all countries.
-   - Closed hour 08:00–09:00: **20 checks, 2 receipts, 1 admission, 12 proof-held**. The admitted course is not named. All three receipts since 07:00 have first validation marked invalid or inconclusive; owner explanation is due. READY intakes remain 488 while COORD reports 449 Curtin READY; the provider split is not reconciled.
-   - Queues & yield timed out on both loads; coverage failed twice before two successful loads. `SUPERSEDE_ROLLED_BACK` remains 6 and the Newcastle 118240D example still has no kept replacement. Refused Firecrawl calls rose 1,232 in the hour with zero units used; caller remains unknown. This evidence shows a silent/partial telemetry surface and specific engine faults, **not a general engine outage**.
+3. **041070B must keep its valid prerequisite; current India/Nepal evidence is still insufficient.**
+   - S2-AER [#3123](https://github.com/msinghbs-ai/coursefinder-admin/pull/3123), COORD [#3127](https://github.com/msinghbs-ai/coursefinder-admin/pull/3127) and Programme Control [#3129](https://github.com/msinghbs-ai/coursefinder-admin/pull/3129) supersede the retirement instruction. Row `44c493fe` is a country-null `subject_prerequisite` (“None”), not a v1 override. v1 is already step 5 for India, Nepal and GB; v3 relabels the course row as step 1/course_override. Retiring it would expose “contact provider”, not a stored academic minimum.
+   - Acquisition [#3138](https://github.com/msinghbs-ai/coursefinder-admin/pull/3138) found an existing **historical 2026** country-guide candidate and an old stored-job reference, but not a qualified current IN/NP course table, full evidence identity/hash, current edition/applicability or authoritative country selection. It is a lookup lead only. No new capture, selector action or admission is authorised.
+   - Next safe work: S1-Build returns the authorised AER-X1 derived export with exact course UUID, evidence identity, edition, audience/view, module/version and country applicability; S2-AER stages country-scoped rows only after the evidence qualifies; Layer 4 and QA then own the governed decision and both-consumer verification.
 
-4. **Psychology's case-by-case override now has an exact authorised removal path, not a completed removal.**
-   - Programme Control [#3111](https://github.com/msinghbs-ai/coursefinder-admin/pull/3111) records the Platform Admin's specific instruction to remove only the verified 2 November 041070B override suppressing India and Nepal. It does not unpause Curtin, remove locks, authorise blanket deletion or change other courses.
-   - S1-Build must first identify the exact active row, shared scope, evidence and protections. S2-AER [#3114](https://github.com/msinghbs-ai/coursefinder-admin/pull/3114) confirms that IN/NP-scoped rows can be retired individually; a country-null row cannot be narrowed without a new capability. Course-entry retirement requires the signed-in Platform Admin through Layer 4 unless S1-Build proves another governed live route. QA must verify the audit receipt, default/IN/NP plus an unaffected country, both consumers and next-cycle retention. Status is **authorised and assigned, not run**.
+4. **One genuinely new protected Rule 0.4 decision is required.**
+   - **Recommendation: approve.** Generic rule: `entry_resolve_v3` must not treat a `subject_prerequisite` row with no named subject and no academic minimum (“None”) as the course academic-entry outcome for every country. Impact: prevents a no-prerequisite statement masking country-specific entry minima. Until named approval, keep `44c493fe`, do not change the resolver, and use evidence-backed country-scoped rows for 041070B.
+   - This is the only new protected decision in this checkpoint. Provider-pause enforcement and existing reader packages retain their current approvals and owners.
 
-5. **Pilot work advanced but remains held.**
-   - [Pilot #2269](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2269) is draft at `47110e7d5a668c1698a58ef75236116e3af98c48`; full suite and rehearsal are green, but independent QA [#3107](https://github.com/msinghbs-ai/coursefinder-admin/pull/3107) reproduced SR-7: five unsafe same-line component cases wrote 6/6/6/6. Save E, merge and release remain held.
-   - [Pilot #2271](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2271), Engine-TypedCandidateAdmission part 1, is draft at `fe32a5e48b9c32c9ffe7ebc674c177b050bace11`. Approval and implementation started; no caller or activation exists. QA found 13 unsafe direct outputs across seven hidden/qualified-layout cases, while DataOps found binding, malformed-envelope, rejected-sibling and receipt-identity gaps. Part 2 and release acceptance are outstanding.
-   - [Pilot #2270](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2270) stays review-only at `7d7ae7f1d6defa1a39a37dc4ecdaaaefc6bae19a`; the 356-key part 2 is missing. No Pilot merge, deployment or acceptance is inferred.
+5. **Pilot review advanced, but no release is accepted.**
+   - [Pilot #2269](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2269) is draft at **`1af8ede4399735a443a2133562eb02ea496f469a`**. Exact-head required checks are successful; owner full suite and rolled-back rehearsal are green; S2-Reader independently reported 0 wrong across its ten cases. S3-Release-QA exact-head retest remains required. Save E, merge and release remain held.
+   - [Pilot #2271](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2271) moved to **`9754e3ca82cf9a6983d08fe991fc4d2c3e9d03e0`** after part 1b. Owner local 43/43 outcomes, 65/65 specs and rolled-back rehearsal are green. DataOps [#3141](https://github.com/msinghbs-ai/coursefinder-admin/pull/3141) independently modelled 76/76 field outcomes and says the prior four findings are addressed, while retaining malformed-member, manifest/attempt and campus conditions for part 2. Exact-head Provider Description isolated acceptance was still in progress at the source cut; the database workflow was skipped but the separate exact-head rollback rehearsal passed. QA exact-head retest, part 2, caller, receipts, retention and both consumers are outstanding.
+   - [Pilot #2270](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2270) remains review-only at `7d7ae7f1d6defa1a39a37dc4ecdaaaefc6bae19a`; part 2 is outstanding. No Pilot merge, deployment or acceptance is inferred.
 
-6. **Private register and feedback state.**
-   - Programme Control preserved blank user-response columns in Audience review and Curtin evidence. It updated only Curtin consumer-check columns G:I with the dated five-code function read-back and appended one dated Changes row; read-back succeeded. No private link or private data is copied into GitHub.
-   - Feedback remains **827 = 201 verified + 16 retired + 35 held + 575 open**, with six sprint closures and zero new verified closure this hour. T01–T20 remain unintegrated. Missing comparable evidence remains unknown.
+6. **Data-gap routing is active; count scopes must not be conflated.**
+   - Programme Control [#3129](https://github.com/msinghbs-ai/coursefinder-admin/pull/3129) already routed CQU first, then Flinders, UNE, Adelaide, UQ and ACAP under existing field-owner controls. S2-Reader [#3140](https://github.com/msinghbs-ai/coursefinder-admin/pull/3140) returned stage-3-only flags: Flinders 62, UNE 20, Adelaide 30 and UQ 26. These are not comparable with Programme Control’s cross-pack joined counts (25, 24, 23, 21). COORD must reconcile by UUID/field against the S2-Fee disposition and link packs before assigning; missing, stale or incomparable counts remain unknown.
+   - Feedback remains **827 = 201 verified + 16 retired + 35 held + 575 open**, with six sprint closures and no new QA-backed closure at 10:07. No gain is inferred from a staged rule, candidate, READY item or green CI.
+
+7. **Private register review.**
+   - Audience review G:H and Curtin evidence G:H remain blank; no user response was overwritten. Curtin consumer G:I remains the dated 09:11 function evidence; no new rendered evidence justified a change. The register was modified at 10:05:33 by the existing Programme Control work (reader priorities, CQU and Flinders records); this wake made no Sheet write and preserved manual edits.
 
 ### Owners, next action and cursor
 
-- **S1-Build:** invalidate the 449 stale Curtin READY items first; return before/after counts, the paused producer explanation and v32-only rebuild evidence. Explain the three inconclusive first validations, six replacement rollbacks, queue/yield failures and Firecrawl refusal caller. Continue #2271 on the same branch and repair #2269 SR-7; no release by green CI alone.
-- **COORD-S1:** keep Curtin paused until independent QA PASS; own routine un-pause decision only after invalidation/isolation/rebuild. Coordinate the exact 041070B override retirement under #3111 without touching unrelated scope.
-- **S3-Release-QA:** rendered Website and Zoho checks, recovery/v32/invalidation verification, then a recorded un-pause recommendation; independently retest corrected #2269/#2271 heads.
-- **S2-AER / authorised Layer 4 / Acquisition:** return exact stored evidence and selector scope for 041070B; retire only the verified blocker and preserve valid fallback/history.
-- **S2-Calendar:** resolve the 39 explicit intake gaps only from printed labels plus approved calendar decisions; no inference.
-- **Feedback-Closure:** remains sole register writer; close only paired, independently verified IDs.
-- **Programme Control cursor:** Admin `c1cddcabfc8c92bc66a37db5ccbb560510e69bd2`; Pilot main `7ea1ef132fb59456d228d785c00e7ba1871fbefa`; #2269 `47110e7d5a668c1698a58ef75236116e3af98c48`; #2270 `7d7ae7f1d6defa1a39a37dc4ecdaaaefc6bae19a`; #2271 `fe32a5e48b9c32c9ffe7ebc674c177b050bace11`; private register dated read-back **09:24:33 AEDT**.
+- **S3-Release-QA:** review the exact 495-key hold and rollback; independently retest #2269 at `1af8ede43` and #2271 at `9754e3ca8`; return exact-head verdicts and rendered consumer evidence.
+- **S1-Build:** stop the A10 paused-provider producer under the existing pause-enforcement scope, deliver F4 then the authorised export order, and keep the three v28 items separate from the 495 contaminated keys. No global A3, replay or unpause.
+- **COORD-S1:** obtain the protected `entry_resolve_v3` decision; reconcile field counts by UUID/field; request Platform Admin permission for the reviewed 495-key hold only after QA.
+- **S3-Build-Acquisition / S2-AER:** qualify existing stored 041070B evidence or return the exact missing identity/edition/audience fact; no new capture and no prerequisite retirement.
+- **S2-Calendar / S2-Fee / S2-Link / S2-Reader:** work the existing F4 and #3129 routes one field at a time; report evidence gaps rather than simulated values.
+- **Programme Control cursor:** Admin `32be618dc89033a405e659ff907be9157e502bd3`; Pilot main `7ea1ef132fb59456d228d785c00e7ba1871fbefa`; #2269 `1af8ede4399735a443a2133562eb02ea496f469a`; #2270 `7d7ae7f1d6defa1a39a37dc4ecdaaaefc6bae19a`; #2271 `9754e3ca82cf9a6983d08fe991fc4d2c3e9d03e0`; private register read-back **10:05:33 AEDT**.
 
 HANDOVER
 Calling chat: scheduled SS-Programme-Control wake under PC-V74-PARALLEL-01 and PC-V74-FEEDBACK-SPRINT-01  
 Responding chat: SS-Programme-Control  
 Actual agent / model / effort: Codex / GPT-5 / not exposed  
-Next destination: COORD-S1, S1-Build, S3-Release-QA, S2-AER, authorised Layer 4, S2-Calendar, S3-Build-Acquisition and S1-Feedback-Closure  
+Next destination: COORD-S1, S1-Build, S3-Release-QA, S3-Build-Acquisition, S2-AER, S2-Calendar, S2-Fee, S2-Link, S2-Reader and Feedback-Closure  
 Receiving agent: existing named project sessions  
 Recommended model / effort: as configured / high  
-Required action: invalidate stale Curtin candidates, independently verify rendered consumers, rebuild only from v32-era evidence, and execute the exact 041070B override retirement through the governed route; retain the #2269/#2271 release holds.  
+Required action: fence paused Curtin producers, independently review the exact 495-key hold, qualify Psychology’s country evidence, reconcile data-gap counts by UUID/field and retain all Pilot release holds.  
 Return response to: SS-Programme-Control and COORD-S1 through registered outboxes.  
-Next booking: 16 Dec 2026, 10:16:00 AEDT.
+Next booking: 16 Dec 2026, 11:16:00 AEDT.
 
-Finished: 16 Dec 2026, 09:29:16 AEDT
+Finished: 16 Dec 2026, 10:18:15 AEDT
 <!-- PC-CHECKPOINT:END -->
 
 ## Standing approval and timing mandate

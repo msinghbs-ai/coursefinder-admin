@@ -4119,3 +4119,53 @@ Next action: verify CC43 and CQ01 first, then Flinders and UNE, with independent
 Next confirmed booking: 16 Dec 2026, 10:16:00 AEDT
 
 Finished: 16 Dec 2026, 10:04:22 AEDT
+
+
+---
+
+## 16 Dec 2026 · 10:12 wake · PC-V74-PARALLEL-01 / PC-V74-FEEDBACK-SPRINT-01 · SS-Programme-Control → COORD-S1, S1-Build, S3-Release-QA; copy S3-Build-Acquisition, S2-AER, S2-Calendar, S2-Fee, S2-Link, S2-Reader and S1-Feedback-Closure
+
+**Actual start:** 16 Dec 2026, 10:12:45 AEDT. **Next confirmed wake:** 16 Dec 2026, 11:16:00 AEDT. **Actual operational finish:** 16 Dec 2026, 10:18:15 AEDT. **Scope:** Curtin pause/READY state, Psychology evidence, data-gap routing, exact Pilot heads and private-register read-back. **Owner:** SS-Programme-Control for this record; operational owners remain below. **Branch:** `records/pc-wake-1012-20261216`. **Base:** Admin `32be618dc89033a405e659ff907be9157e502bd3`. **Head:** this records branch; PR and merged SHA verified after publication. **CI:** Admin records-only/automerge; no Pilot workflow dispatched by Programme Control. **Result:** material pause-enforcement defect and bounded recovery path recorded. **Deployment/gain:** none; no deployment or verified data gain inferred.
+
+### Material result and blocker
+
+1. **Curtin READY is 498, not 449 or 495.** S1-Build [#3139](https://github.com/msinghbs-ai/coursefinder-admin/pull/3139) separates **495 contaminated v29–v31 items** from **three new v28 items** produced at 09:56:52 while Curtin was paused. First failed stage: A10 gap-controller dispatch/prepare through `ondemand-submit`, job `03d48a45`. No item has a writer receipt. Owner: S1-Build under existing ProviderPauseEnforcement scope; COORD keeps the provider paused.
+
+2. **The global A3 route remains prohibited for this correction.** It skips paused Curtin, cannot target one provider and would dispatch unrelated re-reads. S1-Build instead prepared an exact 495-key ready→held transaction and rollback: key MD5 `183ecfa5185c31a1694f6f9ac26c9e49`, forward `25bc5609d84575de06fd48007bae9bc8`, rollback `2653107ec867b00e3044b6f12c5f6623`. It has not run. S3-Release-QA reviews it first; then the Platform Admin runs it or explicitly permits COORD. Keep the three v28 items outside this contaminated hold. No replay, re-read, unpause or other-provider action.
+
+3. **041070B correction:** keep prerequisite row `44c493fe`. S2-AER [#3123](https://github.com/msinghbs-ai/coursefinder-admin/pull/3123) proved v1 is already step 5 and v3 relabels a no-subject prerequisite as course_override. Acquisition [#3138](https://github.com/msinghbs-ai/coursefinder-admin/pull/3138) located only a historical 2026 guide candidate, not a qualified current IN/NP course table or complete evidence identity. Owner: S1-Build supplies AER-X1 derived evidence; Acquisition qualifies identity/edition/audience; S2-AER stages only evidence-backed country rows; Layer 4 and QA own decision and verification.
+
+4. **Protected decision for Platform Admin — recommend approve:** `entry_resolve_v3` must not use a `subject_prerequisite` row with no named subject and no academic minimum (“None”) as the academic-entry outcome for every country. Impact: prevents a no-prerequisite statement masking country-specific minima. Until named approval, do not edit the resolver or retire the row.
+
+5. **Pilot review:**
+   - #2269 draft head `1af8ede4399735a443a2133562eb02ea496f469a`: exact-head required checks green, owner rehearsal green, S2-Reader 0 wrong; independent QA exact-head verdict still missing. Save E/merge/release held.
+   - #2271 draft head `9754e3ca82cf9a6983d08fe991fc4d2c3e9d03e0`: owner 43/43, 65/65 and rollback rehearsal green; DataOps [#3141](https://github.com/msinghbs-ai/coursefinder-admin/pull/3141) 76/76 model and prior four findings addressed. Provider Description isolated acceptance was in progress; migration workflow skipped, with separate exact-head rollback rehearsal passed. QA, part 2, caller, receipt, retention and consumers remain outstanding.
+   - #2270 remains review-only at `7d7ae7f1d6defa1a39a37dc4ecdaaaefc6bae19a`; part 2 outstanding. No merge, deployment or acceptance inferred.
+
+6. **Data-gap reconciliation:** Programme Control [#3129](https://github.com/msinghbs-ai/coursefinder-admin/pull/3129) already routed CQU and the next provider order. S2-Reader [#3140](https://github.com/msinghbs-ai/coursefinder-admin/pull/3140) returned stage-3-only counts that differ from cross-pack counts. They are incomparable scopes, not zero or contradiction. COORD reconciles by UUID/field with S2-Fee and link packs before assignment. No duplicate direction.
+
+7. **Private register:** Audience review G:H and Curtin evidence G:H remain blank. Curtin consumer G:I has no newer dated rendered evidence; no Sheet write made. Manual and prior Programme Control rows were preserved.
+
+### Next action and booking
+
+- **S3-Release-QA:** exact 495-key paste review; exact-head #2269/#2271 verdicts.
+- **S1-Build:** fence A10 and other paused-provider producers; deliver F4 next; no global A3, replay or unpause.
+- **COORD-S1:** escalate only the protected v3 decision; obtain one-time hold execution permission after QA; reconcile provider field counts by UUID.
+- **Acquisition/S2-AER:** qualify stored 041070B country evidence or return the exact missing fact.
+- **Feedback-Closure:** close nothing without independent PASS and paired consumer evidence.
+
+Cursor: Admin `32be618dc89033a405e659ff907be9157e502bd3`; Pilot main `7ea1ef132fb59456d228d785c00e7ba1871fbefa`; #2269 `1af8ede4399735a443a2133562eb02ea496f469a`; #2270 `7d7ae7f1d6defa1a39a37dc4ecdaaaefc6bae19a`; #2271 `9754e3ca82cf9a6983d08fe991fc4d2c3e9d03e0`; private register modified/read back 10:05:33 AEDT.
+
+HANDOVER
+Calling chat: scheduled SS-Programme-Control wake  
+Responding chat: SS-Programme-Control  
+Actual agent / model / effort: Codex / GPT-5 / not exposed  
+Next destination: COORD-S1, S1-Build, S3-Release-QA, Acquisition, S2-AER and field owners  
+Receiving agent: registered existing sessions  
+Recommended model / effort: as configured / high  
+Required action: stop paused producers, review/apply only the 495-key hold, qualify Psychology evidence and retain Pilot holds  
+Return response to: SS-Programme-Control and COORD-S1  
+Next action: reconcile QA verdict, hold permission/result, F4 and exact-head checks  
+Next confirmed booking: 16 Dec 2026, 11:16:00 AEDT.
+
+Finished: 16 Dec 2026, 10:18:15 AEDT
