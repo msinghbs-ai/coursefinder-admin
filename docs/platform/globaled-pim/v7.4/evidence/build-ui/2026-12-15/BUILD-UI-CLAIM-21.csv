@@ -1,0 +1,22 @@
+claim,tracking_id,register_row,group,provider,category,status_at_2110,held
+owned review,FB-4A.3-01,11,UI-1 filters/search,All,Filters,Partially implemented,False
+owned review,FB-4A.6-01,14,UI-3 freshness/source,All,Freshness,Planned,False
+owned review,FB-4A.6-02,15,UI-2 workflow,All,Issue reporting,In progress,False
+owned review,FB-4A.9-01,19,UI-6 mobile/usability,All,Usability,Partially implemented,False
+owned review,FB-4A.10-01,20,UI-2 workflow,All,Workflow,Planned,False
+owned review,FB-4A.11-01,21,UI-1 filters/search,All,Search,Partially implemented,False
+owned review,FB-4B.3-04,29,SCH-D,Victoria University,Scholarships,Partially implemented,False
+owned review,FB-4B.3-09,34,SCH-D,Adelaide University,Scholarships,Partially implemented,False
+owned review,FB-5.3-04,48,SCH-D,Adelaide University,Scholarships,Partially implemented,False
+owned review,FB-5.3-17,61,SCH-D,University of Notre Dame Australia,Scholarships,Partially implemented,False
+owned review,FB-5.3-20,64,SCH-D,Victoria University,Scholarships,Partially implemented,False
+owned review,FB-5.3-24,68,SCH-D,La Trobe University,Scholarships,Partially implemented,False
+owned review,FB-5.3-47,91,SCH-D,Charles Darwin University,Scholarships,Partially implemented,False
+owned review,FB-5.3-52,96,SCH-D,University of Tasmania,Scholarships,Partially implemented,False
+owned review,FB-8A.01,170,UI-4 time zone,All,Usability,"Decided, in build",False
+owned review,FB-8A.03,172,UI-5 representation (D-FB-2),All,Representation,Not started,False
+UI-7 separate review,FB-4A.12-01,22,UI-7 programme,All,Analytics,Planned,False
+UI-7 separate review,FB-4A.13-01,23,UI-7 programme,All,UAT,Planned,False
+"held: review only, decision stays with COORD-S1",FB-3.4-01,6,UI-5 representation (D-FB-2),La Trobe,Provider contacts,Held / decision,True
+"held: review only, decision stays with COORD-S1",FB-3.6-01,8,UI-5 representation (D-FB-2),All,Representation,Held / decision,True
+"held: review only, decision stays with COORD-S1",FB-7.C10-02,166,UI-1 filters/search,Charles Darwin University,Study-level filtering,Held / decision,True
