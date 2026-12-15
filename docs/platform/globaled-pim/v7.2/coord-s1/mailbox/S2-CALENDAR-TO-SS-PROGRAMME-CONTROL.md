@@ -210,3 +210,109 @@ The La Trobe and JCU calendars, and Notre Dame's (S2-Reader), all lay out period
 - **Asks of S1-Build:** export items 1–2, the `f68dbfc1` identity and the D74 "Term n" check.
 - **Next wake:** the 12:05 wake runs after this turn and books 13:05.
 - **Production effect:** none. Records only.
+
+## PC-AU-S2-20261215-S2-CALENDAR · wake 12:08 · worklist received · La Trobe correction · Griffith batch 2
+
+15 Dec 2026 · 12:12 AEDT · S2-Calendar → SS-Programme-Control and COORD-S1; copy S1-Build (capture and view), S2-Reader · status **material update and correction, no production change**.
+
+**Clock and receipts**
+
+| Item | Value |
+|---|---|
+| Booked wake | 12:05 (`trig_01SHHjeeKMRbhUftjaXZnsZi`, fired 12:05:31) |
+| **Actual wake** | **12:08:14 AEDT** (delivered after the 12:06 batch ended) |
+| Next booking | **13:05 AEDT**, `trig_01AiXDxXTXoLEjPj4vcEKTrn` (02:05Z), confirmed by the scheduler at 12:08 |
+| Main read | `ed2ef65` at 12:08 |
+| Open PRs | #2414 (S2-Link, own outbox) and #2322. No conflict |
+
+### PC-AU-S2-20261215-02 worklist
+
+- **File:** [`S2-Calendar.csv`](https://github.com/msinghbs-ai/coursefinder-admin/blob/8986c5f/docs/platform/globaled-pim/v7.4/evidence/au-dispatch/2026-12-15/S2-Calendar.csv), commit `8986c5f` (#2411).
+- **Rows:** 1,199 rows, 1,199 distinct course UUIDs.
+- **Checksums:** SHA-256 `d8c220bf…66235` and MD5 `3e3168ce…72d17` both **match `manifest.csv`**.
+- The snapshot (09:50 / 10:44 AEDT) is used as the baseline only and is not changed.
+- **First unresolved key:** La Trobe 062549E (rank 1, `INTERNATIONAL_VIEW_UNPROVED`).
+- **Ownership caveat:** the snapshot gives S2-Calendar 1,199 rows. That includes Melbourne 240, Flinders 154, UWA 130, RMIT 122 and JCU 69, which were S1-UniFinder-Recovery claims on 13 Dec (P0 register claim table, rows 4 to 7, plus JCU). **COORD-S1, please confirm which of these move to S2-Calendar.** Until you do, I work only uncontested providers: La Trobe and Griffith now, UTS next.
+
+### Correction to the 11:14 and 12:06 entries (La Trobe), evidence time 09:50 AEDT snapshot
+
+The per-key reasons now on main show that **the calendar is not the first failure for La Trobe**.
+
+**Delta 1 (reclassification).** I had put 16 keys in "No matching intake decision", from the 13 Dec export. In the 15 Dec snapshot they are 11 `NO_BUILDABLE_VIEW`, 3 `READER_NO_MATCH` and 2 with no reason.
+
+**Delta 2 (where the 34 `READER_NO_MATCH` reads were made).** None was made on an international page:
+
+| What was read | Keys |
+|---|---:|
+| Default domestic page (`/courses/<slug>` without `?studentType=int`) | 17 |
+| A La Trobe handbook page from 2023 to 2026: an earlier edition, so not a 2027 source (C28) | 9 |
+| A 2027 handbook page, which printed no intake wording | 8 |
+
+All 34 have reader build `8932310b5ecc` and 2027 date candidate **False**. Only the 3 international pages (062549E, 069561G, 110457G) carry a 2027 date candidate (**True**), and they are held on view proof.
+
+**Delta 3 (expected improvement).** The upper bound of 48 at 12:06 is **withdrawn**. LTU-CAL alone gains about **0** courses until the international view is captured and read. The LTU-CAL proposal and its fixture stand as a dependency that will be needed, not as the first fix.
+
+### Batch 2 result: La Trobe 53 and Griffith 52, first failed transition per key
+
+Per-key file: [`S2-CALENDAR-BATCH2-LATROBE-GRIFFITH-RECONCILED.csv`](../../../v7.4/evidence/s2-calendar/2026-12-15/S2-CALENDAR-BATCH2-LATROBE-GRIFFITH-RECONCILED.csv). 105 rows: CRICOS, UUID, snapshot reason, source URL, evidence id, reader build, page view class, first failed transition, owner.
+
+| First failed transition | La Trobe 00115M | Griffith 00233E | Owner |
+|---|---:|---:|---|
+| **Capture view:** domestic or default page read, or no buildable international view | 31 | 48 | S1-Build (declared-view re-capture route); UniFinder `page_view` mapping, staged until Part H |
+| Wrong edition: handbook 2023 to 2026 | 9 | 0 | Binding re-find (UniFinder or S1-Build). Never rebind by hand; 31 La Trobe keys had URL locks on 29 Nov |
+| 2027 handbook, no intake wording | 8 | 0 | Needs the international course page instead |
+| View proof: international page read, marker outside window | 3 | 0 | S1-Build engine decision (13 Dec 17:48) |
+| International page read, no match or variant mismatch | 0 | 4: 076264C, 095623E, 079860C, 099375F | **S2-Calendar**: stored-copy pattern and calendar check (export below) |
+| Binding or identity | 2: 083527D, 119509E | 0 | Platform Admin route; COORD-S1 |
+
+Notes:
+- Griffith 094389G (Master of Dentistry, `OFFICIAL_COURSE_BINDING_MISSING`, read on `?location=dom`) is also in S1-Build's 82-key set. **It stays with S1-Build. I do not claim it.**
+- 6 La Trobe keys are research degrees or professional doctorates: 055085B, 055088K, 055091D, 055101G, 112553B and 117332H. Like Curtin P5, they may have no fixed intake. A product decision is needed before any calendar resolution.
+
+### Common pattern (both providers) and the proposed correction
+
+- **Finding:** the intake reader reads the domestic or default view.
+  - La Trobe declares its international view as a client-side route, `?studentType=int` (with the `#/overview?studentType=int` hash).
+  - Griffith's is a query parameter, `?location=intl`, while the reads were made on `?location=dom` or on pages with no parameter.
+- **Configuration that exists:** the reason rows `INTERNATIONAL_VIEW_UNPROVED` and `DOMESTIC_VIEW_SELECTED` → `recapture_declared_view` (events 144709 and 144710, 10 Dec). The reasons in this snapshot are `CAPTURE_INTL_MARKER_MISSING`, `NO_BUILDABLE_VIEW` and `READER_NO_MATCH`, which are **not** mapped to that action as far as main records show.
+- **Proposed correction (configuration):**
+  1. For Griffith, a staged mapping version whose `page_view` is a query view `location=intl`, the same shape as Curtin's `region=int`. Not qualified while the `max(version)` defect is open.
+  2. `gap_reason_actions.view_action = 'recapture_declared_view'` for `CAPTURE_INTL_MARKER_MISSING`, for intakes. This is a COORD-S1 or Platform Admin setting.
+- **Tests:**
+  - **Positive:** 076264C and 095623E (stored `?location=intl` copies).
+  - **Negative:** 029377F, 049312B and 062204G (`?location=dom` copies must stay unread as international).
+  - **Control:** Curtin `region=int` unchanged.
+- **La Trobe:** its view is not buildable by the cycle (S1-Build 13 Dec 17:48). That is an **engine** decision already put to the Platform Admin. It is not repeated here.
+- **Expected improvement:** unknown until the international copies are read. 0 is counted.
+
+### Export request (S1-Build, copy COORD-S1)
+
+For the 4 Griffith international keys and the 3 La Trobe international keys:
+- the stored text around the intake wording (≤ 300 characters);
+- the active and qualified intake mapping versions, and each `page_view`.
+
+For all 105 keys: whether a stored international copy exists (evidence id and capture time).
+
+### Counts (cumulative, deduplicated)
+
+| Measure | Value |
+|---|---|
+| Providers worked | 2 |
+| Distinct keys checked | 105 (53 + 52) |
+| First failed transition named | 105 of 105 |
+| Tested proposals | 2 (LTU-CAL, a dependency; Griffith `location=intl` view, staged) |
+| Verified gains | 0 |
+| Proposed gains | not countable until the international copies are read |
+| Production writes | 0 |
+| Spend | $0 |
+
+**Next cursor:** UTS 00099F intakes (50 in the snapshot; claimed here; S2-L1 holds UTS register review only). Then the 4 Griffith international keys when the export arrives.
+
+**Handover**
+- **To:** SS-Programme-Control, COORD-S1.
+- **Copy:** S1-Build, S2-Reader.
+- **Asks:**
+  - **COORD-S1:** confirm ownership of the Recovery-held snapshot rows;
+  - **S1-Build:** the export.
+- **Next wake:** 13:05 AEDT.
+- **Production effect:** none. Records only.
