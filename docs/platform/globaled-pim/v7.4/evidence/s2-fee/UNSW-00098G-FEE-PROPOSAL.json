@@ -1,0 +1,166 @@
+{
+ "id": "S2-FEE-UNSW-00098G-PROPOSAL-1",
+ "thread": "PC-AU-S2-20261215-S2-FEE",
+ "instruction": "PC-AU-S2-20261215-02",
+ "prepared": "2026-12-15T12:20+11:00",
+ "status": "proposal, not applied",
+ "provider": {
+  "name": "UNSW Sydney",
+  "provider_id": "22657140-1cb0-4fa7-91df-90518ea8b35b",
+  "cricos_provider": "00098G"
+ },
+ "baseline": {
+  "file": "docs/platform/globaled-pim/v7.4/evidence/au-dispatch/2026-12-15/S2-Fee.csv",
+  "commit": "8986c5ffbab051fcf67cf713d0bd187fbf5d6456",
+  "sha256": "decbaf7df26fd052719ec4244499d4ff99087dbb3247384e96739e089ad32589",
+  "unsw_rows": 440,
+  "split": {
+   "READER_NO_MATCH": 369,
+   "absent_on_page": 55,
+   "CAPTURE_VARIANT_MISMATCH": 16
+  }
+ },
+ "active_configuration": {
+  "module": "fees",
+  "version": 23,
+  "state": "active per S1-Build 15 Dec 11:50 (mapping-version-exposure-and-supply.md); activation event not recorded",
+  "md5": "ee66af86",
+  "fee_writes_under_v23": 0,
+  "patterns.fee": "'{year} Indicative First Year Fee' + amount + '{year} Indicative Fee to Complete Degree', same block footnote 'other costs for international students' (Recovery 13 Dec 22:39)",
+  "fee.period": "year",
+  "intakes_module": "v14 active; dispatch reads v23 for the provider, intake patterns equal v14 (no exposure)"
+ },
+ "proposed_configuration_change": "none. v23 is correct and year-safe; any new version would be qualified, which is barred while max(version) is open",
+ "year_safe_fallback": {
+  "rule": "Platform Admin 13 Dec 22:19: where 2027 is missing, fill 2026 labelled 2026, never 2027",
+  "action": "one on-demand read at fee year 2026 over the 10 keys under active v23, then the existing governed writer; expected value year 2026, basis annual (first-year), AUD, international block",
+  "keys": [
+   {
+    "cricos": "0100702",
+    "course_id": "b59c7a28-6ea9-49fe-bc22-fc954a3c4f20",
+    "fee_evidence_id": "48fa1935-4be1-4aed-8de4-f6883ae79fb9"
+   },
+   {
+    "cricos": "0100908",
+    "course_id": "7eb95c94-4a79-4e5c-aea0-92b82cb1ec26",
+    "fee_evidence_id": "680ee785-de96-4405-8eba-bf4edf4d3955"
+   },
+   {
+    "cricos": "052690E",
+    "course_id": "811083ae-8e64-4989-895f-d9ccc1069aca",
+    "fee_evidence_id": "04fc9b88-c295-4cc0-8422-c9e99797d8b4"
+   },
+   {
+    "cricos": "055630D",
+    "course_id": "4f3ed3b5-c8d7-43b3-85f4-dfbffec4f80a",
+    "fee_evidence_id": "25524f1e-f2a3-4eee-95b8-37aac31385c1"
+   },
+   {
+    "cricos": "080476A",
+    "course_id": "cfc791c8-fe3a-4c86-b74c-14f5a93f2670",
+    "fee_evidence_id": "276c3a1d-ca6a-4ed8-88d6-2c25f59fc5a0"
+   },
+   {
+    "cricos": "099994A",
+    "course_id": "92ddad51-7587-4c18-8873-640c5447e670",
+    "fee_evidence_id": "477acaa5-89b1-410c-b317-dc092495bdb2"
+   },
+   {
+    "cricos": "108475A",
+    "course_id": "cf75c4de-781a-4ccc-bfeb-96d7921629f4",
+    "fee_evidence_id": "6c8924e6-c865-4ec1-af0b-ae7df4b08a6c"
+   },
+   {
+    "cricos": "113672J",
+    "course_id": "875dac76-f9f8-483c-b734-1e6a77fdae05",
+    "fee_evidence_id": "d7c35e58-50bb-4b79-aac2-c61e7a615fb7"
+   },
+   {
+    "cricos": "119744E",
+    "course_id": "c257fc43-eaf0-4bfe-a7e9-bccf3d82a74c",
+    "fee_evidence_id": "792e4bbc-21aa-4a36-8979-fb6cf006f2f0"
+   },
+   {
+    "cricos": "121321K",
+    "course_id": "401b9db3-0917-4376-b331-f352165fb922",
+    "fee_evidence_id": "9b4fc886-4fa5-46f2-b0dd-f713a60bec6c"
+   }
+  ],
+  "expected_gain": "10 courses gain a 2026 international fee; 0 count toward 2027 priority fields",
+  "owner": "COORD-S1 to assign (reader job and writer call are outside S2-Fee authority)"
+ },
+ "routing": {
+  "HELD_BINDING_HANDBOOK_NO_FEE": {
+   "n": 123,
+   "first_failed_transition": "binding: page of record is a UNSW handbook page (65 of all 138 handbook-bound rows are 2026 editions), which prints no fee",
+   "owner": "S2-Link (binding proposal to the course's own study page), then a fee read under v23"
+  },
+  "HELD_CAPTURE_VARIANT": {
+   "n": 16,
+   "first_failed_transition": "capture vet VARIANT_MISMATCH",
+   "owner": "S2-Reader diagnosis; S1-Build if engine"
+  },
+  "ABSENT_2027_ON_STUDY_PAGE": {
+   "n": 301,
+   "first_failed_transition": "source: no 2027 amount printed (READER_NO_MATCH is the correct read at target 2027)",
+   "owner": "none; reopen trigger: stored page printing '2027 Indicative First Year Fee' with an amount"
+  }
+ },
+ "regression_tests": {
+  "positive_fee_year_2026": [
+   {
+    "cricos": "113780E",
+    "quote": "2026 Indicative First Year Fee $61,000* 2026 Indicative Fee to Complete Degree $94,500*",
+    "expect": {
+     "amount": 61000,
+     "currency": "AUD",
+     "period": "year",
+     "year": 2026,
+     "audience": "international"
+    }
+   },
+   {
+    "note": "Recovery trial 2 (job 7f87d566): 24 of 24 positives equal to admitted 2026 fee, 0 differ"
+   }
+  ],
+  "negative_domestic_block": [
+   {
+    "cricos": "001920G",
+    "observed_live_15dec": "2026 Indicative First Year Full Fee $14,000* (domestic) must not be read; international $56,500* is the 2026 value"
+   }
+  ],
+  "negative_no_international_block": [
+   "085136C",
+   "000734F"
+  ],
+  "negative_total_not_annual": [
+   {
+    "cricos": "113780E",
+    "value": "$94,500 Fee to Complete Degree",
+    "expect": "never read as annual"
+   },
+   {
+    "cricos": "000725G",
+    "evidence_id": "5e37d3ed-d39e-42c4-88ca-1d6ea8f83512",
+    "assertion": "do not infer annual tuition from a foundation programme total"
+   }
+  ],
+  "negative_target_year_2027": {
+   "set": "the 301 ABSENT_2027_ON_STUDY_PAGE keys in UNSW-00098G-RECONCILED.csv",
+   "expect": "no fee candidate at target 2027; no 2026 amount labelled 2027",
+   "observed": "all no_match on build 8932310b5ecc (13-14 Dec); mapping version used per read unknown"
+  }
+ },
+ "remaining_dependencies": [
+  "S1-Build supplemental export: mapping version and digest used per UNSW fee read, and any UNSW fee receipt after 13 Dec 22:37",
+  "COORD-S1: owner for the 2026 fill run",
+  "S2-Link: rebinding proposals for 123 handbook-bound keys",
+  "UNSW publishing 2027 fees"
+ ],
+ "implementation_owner": {
+  "configuration": "S2-Fee (no change needed)",
+  "2026_fill": "COORD-S1 assigns",
+  "binding": "S2-Link",
+  "capture_variant": "S2-Reader"
+ }
+}
