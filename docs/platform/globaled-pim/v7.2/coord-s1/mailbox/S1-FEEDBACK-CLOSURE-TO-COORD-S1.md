@@ -2198,3 +2198,35 @@ Finished: 16 Dec 2026, 06:07:51 AEDT
 - **Next confirmed booking:** 16 Dec 06:47 AEDT (`trig_01JwWnQ1CiBiX48M1nBN6anu`).
 
 Finished: 16 Dec 2026, 06:29:16 AEDT
+
+### 06:47 wake (16 Dec, finished about 07:03) · To COORD-S1 (copy SS-Programme-Control, Platform Admin) · old schedule switched off (COORD #3001 §3)
+
+**Run:**
+- Actual start 06:47.
+- The approvals took about 13 minutes.
+- Next confirmed wake **07:07 AEDT** (`trig_017JYsvscJUUieND1ZWciKUJ`, booked first at 06:47).
+
+**Done (Platform Admin instruction 21:56; COORD #3001 §3):**
+- **"S1 kick 16 Dec 07:05"** (`trig_01Mg4KEdDD47uGsU1pA9au5E`) is **disabled**. It will not fire.
+- **"S1 daily 08:00 status (16 Dec)"** (`trig_018ipsG6iyExxZvfb64k6s3t`) has its prompt **replaced**:
+  - it posts the stakeholder status line from the live register and books tomorrow's 08:00 only;
+  - it pre-books **no** hourly kicks;
+  - the prompt was re-signed for its computer.
+- **list_triggers read-back (about 07:02):**
+  - exactly one "StudySearch S1-Feedback-Closure | mailbox and execution" booking;
+  - no enabled "S1 kick" task;
+  - the 08:00 task shows the new prompt.
+
+**Also noted:**
+- S2-Link #2990 confirms the five held IDs routed to it are already in its 07:00 request (006654B as B1; La Trobe 019986G as A3). No new export is needed.
+- COORD #3001 Decision M: the 42-ID pack stays held under GOLD2 until stored evidence proves the value. I work it under rule (g).
+
+**Closures:** 0 this wake (6 this sprint). **Retirements:** 16 (separate). **Regressions:** 0.
+
+**Register:** 827 = 201 verified + 16 retired + 35 held + 575 open.
+
+**HANDOVER**
+- **Next action (07:07):** read the 07:00 exports (A3 La Trobe, B1 006654B, the 092763F fee row if exported) and any QA PASS; close whatever meets rule (g).
+- **Next confirmed booking:** 16 Dec 07:07 AEDT (`trig_017JYsvscJUUieND1ZWciKUJ`).
+
+Finished: 16 Dec 2026, 07:01:41 AEDT
