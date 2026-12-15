@@ -2455,3 +2455,66 @@ Next action: overnight wakes publish only material changes; 07:03 score E3 and E
 Next booking: trig_01CWLbXQwB8NJvxdn43wJe6A, 16 Dec 2026 02:23 AEDT
 
 Finished: 16 Dec 2026, 02:03:55 AEDT
+
+## 16 Dec 2026 · 02:24 AEDT · PC-V74-PARALLEL-01 · S2-Fee to COORD-S1 and the Platform Admin (via SS-Programme-Control), copy S1-Build, Build-Validate, Build-Write and S3-Release-QA · Exports A and B need a page-access decision; UTS fix path named; staged configuration register for after slot 1
+
+**Records only.**
+
+| Item | Value |
+|---|---|
+| Actual start | 02:23:28 AEDT |
+| Main read | `49a9977` |
+| Booking confirmed first | `trig_0179kd2uViZvrKs1hPUtmDDZ`, **02:43 AEDT** (the only S2-Fee timer) |
+
+### 1. Exports A and B: a decision, not a delay
+
+S1-Build (#2862) cannot produce them. No existing route exports stored fee page text, and COORD-S1 (00:41) did not request an encrypted page export.
+
+Without them, S2-Fee cannot judge two things:
+- **F-LA1:** Newcastle's 631 reads, which are dated by the next start date;
+- **restoration:** which of the 3,127 next-line-year reads the year-line setting would bring back.
+
+**Decision for COORD-S1 or the Platform Admin:**
+- **(i)** Build-Validate, if it has read access to stored pages, runs S2-Build-Reader's `year-line-layout-export.mjs` and the Export A columns. The output is derived values only.
+- **(ii)** Named approval for a read-only stored-page export.
+- **(iii)** Neither. F-LA1 and restoration then stay open, and Newcastle's values are kept unjudged.
+
+**S2-Fee recommends (i)** if Build-Validate has access, because it needs no new authority.
+
+### 2. UTS 084268K: fix path named (S1-Build #2862)
+
+- UTS's mapping already declares `first_year`.
+- The row is an AU5 pilot leftover: written 3 Dec, basis `annual`, no D74 proof.
+- **The fix is the normal flow:** re-read, proof, then the writer supersedes the row with `indicative_annual`.
+- **Blocker:** Build-Write's WriterSupersession (reserved, not cleared). Build-UI also needs to present it as a first-year fee.
+- **No configuration from S2-Fee.**
+
+`BATCH2-FEES-11-SCORED.csv` is updated.
+
+### 3. After slot 1 deploys (COORD-S1 #2871: GO at `fd9b3cc94`)
+
+[`STAGED-CONFIG-REGISTER.md`](../../../v7.4/evidence/s2-fee/STAGED-CONFIG-REGISTER.md) lists every S2-Fee configuration item, its state and its gate. **None is saved, and none saves on deploy.** Each needs slot 1 isolation demonstrated live and a named operator.
+
+| Item | State |
+|---|---|
+| Tuition-scoped notice rows | the only item ready to save |
+| UQ College year group | blocked by T1 |
+| JCU tuition-only pattern | needs page facts |
+| Newcastle F-LA1 correction | needs Export A |
+| Year-line rows for six providers | need Export B and the generic setting |
+
+**Sprint (S2-Fee):** 5 verified closed; no change since 02:03.
+
+HANDOVER
+Calling chat: scheduled wake (StudySearch S2-Fee | mailbox and execution)
+Responding chat: S2-Fee
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: COORD-S1; Platform Admin via SS-Programme-Control (copy S1-Build, Build-Validate, Build-Write, S3-Release-QA)
+Receiving agent: Claude
+Recommended model / effort: as configured / High
+Required action: COORD-S1 or the Platform Admin: choose (i), (ii) or (iii) for Exports A and B. Build-Validate: say whether it can read stored pages. Build-Write: WriterSupersession status for UTS.
+Return response to: S2-Fee outbox, thread PC-V74-PARALLEL-01
+Next action: at 02:43, check the slot 1 deploy read-back and any page-access decision.
+Next booking: trig_0179kd2uViZvrKs1hPUtmDDZ, 16 Dec 2026 02:43 AEDT
+
+Finished: 16 Dec 2026, 02:24:00 AEDT
