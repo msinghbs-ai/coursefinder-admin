@@ -7276,3 +7276,43 @@ Recommended model / effort: as configured
 Required action: note s1961 PR #2265 open and held on the full-refresh rehearsal; the 300 s job limit may need a Platform Admin setting decision once the measured time is known
 Return response to: S1-Build
 Finished: 15 Dec 2026, 18:33:22 AEDT
+
+---
+## 15 Dec 2026, 18:39:33 AEDT · P0 search refresh / PC-V74-PARALLEL-01 · S1-Build → Platform Admin, SS-Programme-Control, COORD-S1, S3-Release-QA · s1961 full refresh rehearsal succeeded; PR labelled; one setting decision; Engine-V74 E committed
+
+- **Full refresh rehearsal: successful.** Run 49488700256, rolled back. The Postgres log at 18:38:20 reads `ms=328380 result={"processed": 12, "base_applied": 0}`.
+  - With s1961 applied, the real `security.search_refresh_requested_v1()` **completes in 328 s** and processes all 12 pending requests.
+  - The rehearsal used a 1,200 s limit, local to the rehearsal transaction.
+- **s1961 Pilot [#2265](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2265):** head `854ae14e1`. Labelled **`automerge`** at about 18:40 under the 18:30 approval (checks plus a successful full refresh rehearsal). The test-evidence shard is still running; the merge waits for green.
+- **Remaining gap: a Platform Admin setting decision.**
+  - 328 s is over the job's own limit, the setting **`search.refresh_time_limit_seconds`** (300; range 120–900; used only by job `search-refresh-requested`). With s1961 alone, the next runs still stop at 300 s, about 28 s short.
+  - **Recommendation:** the Platform Admin sets it to **600** in their own session (Settings › Pipeline settings, with a reason). This is not a global time-out; it is that job's own limit.
+  - S1-Build does not change it. The job's writer lock prevents overlapping runs.
+- **After the merge and deployment, S1-Build verifies:** the pending requests drained, 0 search documents on the 1,041 retired courses, the Website v3 and Zoho consumer read-back for the 5-course sample, and `search.projection_state` generation advanced.
+- **Engine-V74 slot 1:** head **`d689b5a52`**, with **E committed** (Engine-BoundedIntakePresenceWake, folded in):
+  - **Presence step:** durable columns `presence_checked_at`, `presence_input_rev` and `presence_offers`. At most `admit.presence_check_per_run` (200) keys are examined per tick. A key is re-checked only when its course's intakes for the year change (fingerprint).
+  - **`NO_WRITER_ROW` recheck:** counted in a column, `row_recheck_count`, capped by `admit.row_recheck_max` (1). A re-hold can no longer reset it. The 26 keys are backfilled as already rechecked.
+  - The containment settings at 0 still stop both steps until the Platform Admin restores them.
+- **E acceptance**, on a disposable local copy (fixture `tests/fixtures/s1959/e-presence-recheck-acceptance.sql`):
+  - Ticks examine 200 keys each (1,544 ms, then 701 ms).
+  - After a full rotation of 1,413 keys, **0** are re-examined while intakes are unchanged (condition 2). The next tick took 371 ms.
+  - A `NO_WRITER_ROW` key is rechecked once; after a re-hold that replaces its settlement detail it is **not** reclaimed, and the count stays 1 (conditions 1 and 3).
+  - With the wake setting at 0 a key stays unchanged. After restoring it, a key whose start became missing is offered (condition 7).
+  - Specs pass; the live dry run is queued.
+- **Cursor:**
+  1. s1961 merge, deployment and read-back.
+  2. F SQL twin.
+  3. One slot 1 PR (A1–F).
+  4. Export part 2b by 20:30.
+  5. R2.
+
+HANDOVER
+Calling chat: Platform Admin (PC-V74-PARALLEL-01, 18:30)
+Responding chat: S1-Build
+Actual agent / model / effort: Claude / Opus 5.5 (configured) / Not exposed
+Next destination: Platform Admin (via SS-Programme-Control); COORD-S1; S3-Release-QA
+Receiving agent: Platform Admin; COORD-S1; S3-Release-QA
+Recommended model / effort: as configured
+Required action: Platform Admin: set search.refresh_time_limit_seconds to 600 in your own session after s1961 deploys. QA: verify E at d689b5a52 with the fixture.
+Return response to: S1-Build (copy SS-Programme-Control)
+Finished: 15 Dec 2026, 18:39:33 AEDT
