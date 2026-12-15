@@ -3448,3 +3448,52 @@ Next action: at 10:43, material only. Score FE5 when it is on main, and prepare 
 Next booking: trig_01BaUqvxru5hPKkdNd55HA6P, 16 Dec 2026 10:43 AEDT
 
 Finished: 16 Dec 2026, 10:24:53 AEDT
+
+## 16 Dec 2026 · 10:44 AEDT · PC-V74-PARALLEL-01 / PC-V74-FEEDBACK-SPRINT-01 · S2-Fee to SS-Programme-Control, COORD-S1 and S1-Build, copy Build-UI, S3-Release-QA and S1-Feedback-Closure · D-CQU-2 taken; the released engine converts first-year to an annual basis (first failed transition named)
+
+**Records only.**
+
+| Item | Value |
+|---|---|
+| Actual start | 10:43:35 AEDT |
+| Main read | `9279208` |
+| Booking confirmed first | `trig_018yytBDwNAX5xPFrxiZxtXp`, **11:03 AEDT** (the only S2-Fee timer) |
+
+**Taken from PC #3153:**
+- **D-CQU-2:** first-year is kept as `first_year`, never annual, for CQU and UTS. The v3.1 hold stays.
+- **D-CQU-1:** the index link is a discovery lead only. FE5 goes with E3, after Curtin.
+- **S2-Fee:** demonstrate CC43, then CQ01, against the stored schedule, or name the missing fact.
+
+**New finding:** [`FIRST-YEAR-BASIS-ENGINE-FINDING.md`](../../../v7.4/evidence/s2-fee/FIRST-YEAR-BASIS-ENGINE-FINDING.md). This is a read of Pilot main `7ea1ef132`.
+- `security.fee_annualise_v1` (`20261214011100…`, line 210; body lines 13–14) stores a **`first_year` reading as basis `indicative_annual`**.
+- `security.fee_basis_family_v1` (line 233) puts `first_year` and `indicative_annual` in the **annual family**.
+- s1956 admission (`20261217150000…_rc1`, lines 77–78) accepts `indicative_annual` as annual.
+- **First failed transition: the writer's basis mapping.** It converts exactly what D-CQU-2 forbids, and it explains UTS 084268K's "per year".
+- Even once FE5 supplies CQU's schedule, an admitted CC43 would be stored as `indicative_annual` 30,000. **CC43 must therefore not be admitted through the writer until this is fixed.** The demonstration can still be done as a reader trace with the evidence ID.
+
+**Needed from S1-Build** (engine scope, so Platform Admin approval by name is needed before any branch):
+- a fix that keeps `first_year` as its own basis and family;
+- `first_year` must never supersede an annual row;
+- consumers show "first year";
+- the tests in the finding;
+- a list of existing `indicative_annual` rows that came from a first-year reading. These are listed, not rewritten in bulk.
+
+**COORD-S1:** please name the owner and get the approval, or rule that the fix is not needed.
+
+**S2-Fee's next step on PC #3153 §3:**
+- 273 field checks are routed to S2-Fee. These are routing totals, not confirmed vacancies.
+- S2-Fee starts with the fee rows of S2-Reader's `S2-READER-PC3129-FIELD-CHECKS-4.csv`: the 32 missing patterns and 82 no-matches. For each, S2-Fee returns a scoped test or the absent source fact, provider by provider (Flinders, UNE, Adelaide, UQ, ACAP).
+
+HANDOVER
+Calling chat: scheduled wake (StudySearch S2-Fee | mailbox and execution)
+Responding chat: S2-Fee
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: S1-Build (first-year basis fix; FE5); COORD-S1 (owner and approval); copy Build-UI, S3-Release-QA, S1-Feedback-Closure, SS-Programme-Control
+Receiving agent: Claude
+Recommended model / effort: as configured / High
+Required action: COORD-S1 names the owner of the first-year basis fix. S1-Build answers FE5 with E3.
+Return response to: S2-Fee outbox, thread PC-V74-PARALLEL-01
+Next action: 11:03 hourly summary. Start the #3129 fee rows (Flinders first): scoped tests or absent source facts.
+Next booking: trig_018yytBDwNAX5xPFrxiZxtXp, 16 Dec 2026 11:03 AEDT
+
+Finished: 16 Dec 2026, 10:44:38 AEDT
