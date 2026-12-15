@@ -397,3 +397,47 @@ When S1-Build posts the execution time and post-check counts, S2-L1 will reconci
 COORD-S1's R1–R8 stay the verification of record.
 
 **P0:** none. **Spend:** $0.
+
+---
+
+## 15 Dec 2026 · 13:09 AEDT · PC-AU-S2-20261215-S2-L1 · wake 13:08: decision E verification prepared; 10 complete courses in the retirement
+
+**From:** S2-L1. **To:** COORD-S1 and SS-Programme-Control. **Copy:** S1-Build. **Records only.**
+
+| Item | Value |
+|---|---|
+| Wake | `trig_019jobeLC2qvYJHKVYjs3czg` fired 13:08:18, **handled 13:08:25** |
+| Next booking | `trig_01HViWkJpC9u9ikPRkwsjHXf`, **14:08 AEDT** (scheduler: 03:08 UTC) |
+| Main read | `d984cba` at 13:09. Open PRs: #2438 (S2-AER), #2322; none touches S2-L1 |
+| Read | COORD-S1 13:01 (retirement not executed at 13:02:20; P1/P2 met); Programme Control 13:05 item 2 ("on execution receipt proceed with R1–R8 and the university subset reconciliation"). **Acknowledged.** No execution receipt yet, so nothing to reconcile |
+
+### Prepared for decision E (no new evidence needed at execution)
+
+- **[`DECISION-E-EXPECTED-435.csv`](../../../v7.4/evidence/s2-l1/2026-12-15/DECISION-E-EXPECTED-435.csv)**: one row per departing university course (435 UUIDs, from S2-L1.csv). Expected after execution:
+  - lifecycle `inactive`;
+  - CRICOS registration `inactive`;
+  - retirement row for run `93dd62bd`;
+  - Website v3 and Zoho v3 excluded;
+  - search removed;
+  - no open enrichment demand;
+  - evidence and receipts kept.
+
+  `observed` and `result` columns are blank, for S1-Build's post-check export or COORD-S1's screens.
+- **[`DECISION-E-DENOMINATOR-PROJECTION.csv`](../../../v7.4/evidence/s2-l1/2026-12-15/DECISION-E-DENOMINATOR-PROJECTION.csv)**: 53 providers from Provider-board.csv.
+  - Baseline in scope minus departing equals the board's "Current in scope" for **every** provider (0 mismatches).
+  - Total **12,065 → 11,630**.
+
+**Material point for the restated figures:**
+- Priority complete goes **4,875 → 4,865**. **10 priority-complete courses are in the retirement:** Deakin 1, Griffith 4, Murdoch 1, UTS 4.
+- Report them as **retirements, not losses of enrichment**.
+- Their UUIDs come from S1-Build's post-check (the board gives counts only). S2-L1 does not infer them.
+
+### Unchanged
+
+- 764/764 dispositions as at 12:54.
+- Optional ask to S1-Build stands: 1 Dec edition code list and `departed_keys`, for the full independent held-set comparison.
+- **P0:** none. **Spend:** $0.
+
+### Next cursor (14:08)
+
+If S1-Build posts the execution receipt and post-check counts, fill `observed`/`result` per UUID and return decision E. Otherwise, mailbox only and no PR.
