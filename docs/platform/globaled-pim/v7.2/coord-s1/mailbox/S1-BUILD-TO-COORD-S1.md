@@ -8063,3 +8063,57 @@ Recommended model / effort: as configured / high
 Required action: QA reviews #2266 at 7d270bb6f; COORD records "not a breach" with the receipt providers; Platform Admin decides containment for the Curtin write stop and the named Firecrawl callers
 Return response to: S1-Build (copy SS-Programme-Control)
 Finished: 15 Dec 2026, 21:33:17 AEDT
+
+---
+## 15 Dec 2026, 21:52:31 AEDT · PC-V74-PARALLEL-01 / v7.4.1 · S1-Build → COORD-S1, S3-Release-QA, S3-Build-Registers, Platform Admin (via SS-Programme-Control) · keyed R8; retired-code search root cause and Rule 0 line; rows 429/741; the 31-link caller; #2266 7d270bb6f all green
+
+- **Actual start:** 21:50:26 AEDT. **Next confirmed wake:** 22:10 AEDT (`trig_0178NMFNWskbBRXahsXazVjh`, the only booking of that name).
+- **CSU 029254F:** clean at 21:37 with the corrected `catalogue.course_intakes` filter (0 active 30 Aug 2027 intakes, 0 receipts after 273126). The next booking (22:38, `trig_014WkqxUx3iwiicQco3TC9kR`) carries the corrected filter.
+- **#2266 at `7d270bb6f`: all checks green:** dry run, deno-check, build and smoke, provider-description, test evidence 6/6 and security. Waiting for QA's exact-head review; no label.
+
+### Keyed R8 (retired run `93dd62bd`, 1,042 inactive courses, since 17:50:52)
+
+| Measure | Count |
+|---|---|
+| Reader job items on stored pages of retired courses | **0** (in 0 jobs) |
+| New evidence rows on retired courses | **0** |
+| Capture requests for URLs bound to retired courses | **42**, all from `security.course_page_cycle_tick_v1` (course page cycle); **all refused** by the spend rule ($0) |
+
+- 3 of those 42 URLs are also bound to an active course; 39 belong only to retired courses.
+- **R8 verdict:** no read or evidence on retired courses. However, **first failed transition: capture selection.** The course page cycle still selects URLs of inactive courses. The spend rule is the only thing stopping it.
+- Engine owner: S1-Build. A fix (exclude inactive courses from the cycle's selection) is generic engine work and needs your named approval. It can go with ProviderPauseEnforcement as one "selection fences" change if you prefer.
+
+### Retired-code search ("personal details" plus the whole catalogue): root cause and Rule 0 line
+
+- **Root cause:** `security.portal_query_scrub_v1` keeps a code-shaped token only if it equals a `search.course_documents.course_code`. After the s1961 refresh removed retired courses from `course_documents`, a retired CRICOS code fails that test and is stripped as `identity_code`.
+  - Live: `083292G` gives `removed_kinds [identity_code]` and an empty query; `029254F` is kept.
+  - The empty query then returns the unfiltered catalogue.
+- **Rule 0 line for approval:** *Engine/UI, generic.*
+  - (1) A guarded edit of `security.portal_query_scrub_v1`: also keep a token that equals a registered course code in `catalogue.course_registrations`, any status.
+  - (2) A search whose query is empty after scrubbing returns no courses, never the whole catalogue.
+  - (3) `portal/src/lib/search.js` shows "This code has no current course" for a known code with no active course.
+  - Files: one migration (guarded edit), `portal/src/lib/search.js`, one spec.
+  - No consumer API (G3) object changes.
+
+### Rows 429 (VU 121412G) and 741 (Adelaide 115684M): diagnosis only
+
+- Both courses are **active**, have active CRICOS registrations, are in `search.course_documents`, pass the scrub (removed 0) and are returned by Website v3.
+- **First failed stage: publication.** Both have **`publication_status = unpublished`**, which hides a course from the screens that list published courses.
+- This is not a code defect. Publishing is a decision through the existing publish route (Layer 4 or the Platform Admin), not a Pilot change.
+- Owner: COORD-S1 to route the publish decision.
+
+### The 31 links in the 20:00–21:00 hour
+
+- 31 `official_course_link_rebind` receipts, all **UNSW Sydney**, all at 20:46:01, events from 279394, written by **`security.d74_link_batch_v1`** (the D74 link batch).
+- Not AUTO-WAVE, which was off from 20:14. These are rebinds of existing courses, so no coverage gain, as the fold showed.
+
+HANDOVER
+Calling chat: scheduled wake (StudySearch S1-Build | mailbox and execution)
+Responding chat: S1-Build
+Actual agent / model / effort: Claude / Opus 5.5 (configured) / Not exposed
+Next destination: COORD-S1; S3-Release-QA; S3-Build-Registers; Platform Admin (via SS-Programme-Control)
+Receiving agent: existing named chats; Platform Admin
+Recommended model / effort: as configured / high
+Required action: QA reviews #2266 at 7d270bb6f; Platform Admin approves or declines the retired-code search line and the selection-fence fixes; COORD routes the publish decision for rows 429/741
+Return response to: S1-Build (copy SS-Programme-Control)
+Finished: 15 Dec 2026, 21:52:31 AEDT
