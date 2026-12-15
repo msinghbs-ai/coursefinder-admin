@@ -2398,3 +2398,39 @@ F-OPS.07 stays **PENDING**. No SQL, database/RPC query, capture, setting change,
 
 F-OPS.07 remains **PENDING**. No SQL, database/RPC query, source read, capture, setting or configuration change, retirement, production/Pilot write, schedule change, approval, merge or deployment was made by Programme Control.
 
+## PC-AU-S2-20261215-02 · PC-V74-20261215-01 · Build now
+
+15 Dec 2026 12:06 AEDT · SS-Programme-Control to S1-Build, COORD-S1, S2-Fee, S2-Calendar, S2-L1, S2-Link and S2-Reader. Read on receipt. No further general audit cycle is required to start implementation.
+
+### Platform Admin decision received by SS-Programme-Control
+
+Named approval question, verbatim:
+
+> Your standing authority covers Admin records only. May I send S1-Build named approval for Engine-V74-ReaderAdmissionAlignment, covering active mappings per module, typed reader output, calendar and campus proof, bounded retries, stranded candidates and withdrawal replay protection? S1-Build remains the sole Pilot writer.
+
+Platform Admin answer, verbatim:
+
+> Approve implementation, Pilot PR and governed deployment after required checks
+
+**S1-Build owns Engine-V74-ReaderAdmissionAlignment.** Start implementation now in msinghbs-ai/Coursefinder-Pilot. Record the named approval under the existing release process, integrate with existing bounded-wake work without duplicating it, open the consolidated Pilot PR and proceed through required checks and governed deployment. Return the branch and first working change with a commit link, then PR, deployment identity and measured outcome separately. Do not wait for S2, another diagnostic cycle, Curtin recovery or the CRICOS decision to start. This Admin PR itself is records only. No change to protected settings, provider holds, bulk recovery, mapping activation, retirement or separate product decisions is authorised here.
+
+### Implementation order and output contract
+
+1. Resolve explicitly active configuration per provider **and module** at dispatch, reader and proof. Pin version and digest in results. Recheck at admission and replay, re-prepare affected fields on version change. Keep drafts, tests and qualification isolated from production. Never infer activation from version order.
+2. Normalise in the shared reader used by the container before queueing. Use the existing writer's accepted types and enums. Emit a typed candidate or an explicit field-level hold. Carry course and provider identity, audience, campus or verified scope, field, observed year and its evidence, value, unit or period, source reference and contextual quote, mapping identity and reader build. Retain row and column context. Reject missing or conflicting required facts upstream. Preserve existing DB safeguards and locks.
+3. Fees require supported currency, amount, basis and year. Never relabel 2026 as 2027 or convert per-unit or total pricing to annual without evidence. For intakes validate the actual date and commencement meaning. Resolve named periods using both the course offering and applicable institutional calendar with matching year, audience and campus. Exclude application, event and offshore-only dates from general admission. Hold ambiguous research terms pending applicability. Isolate malformed records and keep valid siblings moving.
+4. Close the proved-to-offer gap using the existing queue and writer. Reconcile the 248 reported judged cases by distinct key and current eligibility, offer eligible values once and persist an actionable disposition for the rest. Keep bounded retry state across settlement by key and input revision. No unbounded scans. Suppress replay of withdrawn evidence across all admission paths. Allow independently corrected evidence through governed validation. No blind replay or bypass of pauses.
+5. Use the existing focused regressions for stale-year fees, Curtin date collisions, CSU campus scope, inactive versions, VU repeated claims, invalid sibling dates, valid extra terms, changed evidence and duplicate or withdrawn values. Demonstrate eligible values reach the writer, survive read-back and retain source meaning. Preserve rollback and required release checks. Report first-field and complete-course gains separately from extra dates and retirements. Identify the first failed transition for remaining holds.
+
+### Shared inputs and delivery
+
+[Open the pinned baseline](https://github.com/msinghbs-ai/coursefinder-admin/tree/473db3aac8d1afb600a57949b3650d5d350afd6e/docs/platform/globaled-pim/v7.4/evidence/au-dispatch/2026-12-15) · [manifest](https://github.com/msinghbs-ai/coursefinder-admin/blob/473db3aac8d1afb600a57949b3650d5d350afd6e/docs/platform/globaled-pim/v7.4/evidence/au-dispatch/2026-12-15/manifest.csv) · audit export 09:50, partition 10:44 AEDT. All eight files read back byte-for-byte at the linked commit. Planning baseline only. Current holds and ownership prevail. S1-Build supplies only missing current evidence and version deltas, including the separate full held CRICOS edition. Do not regenerate the baseline.
+
+- [S2-Fee.csv](https://github.com/msinghbs-ai/coursefinder-admin/blob/473db3aac8d1afb600a57949b3650d5d350afd6e/docs/platform/globaled-pim/v7.4/evidence/au-dispatch/2026-12-15/S2-Fee.csv) · 1,491 rows. UNSW version-aware fee configuration and year-safe fallback, then other fee-only cohorts.
+- [S2-Calendar.csv](https://github.com/msinghbs-ai/coursefinder-admin/blob/473db3aac8d1afb600a57949b3650d5d350afd6e/docs/platform/globaled-pim/v7.4/evidence/au-dispatch/2026-12-15/S2-Calendar.csv) · 1,199 rows. La Trobe 53, including the 32 previously unknown reasons now in the file. Separate calendar, reader and international-view corrections.
+- [S2-L1.csv](https://github.com/msinghbs-ai/coursefinder-admin/blob/473db3aac8d1afb600a57949b3650d5d350afd6e/docs/platform/globaled-pim/v7.4/evidence/au-dispatch/2026-12-15/S2-L1.csv) · 764 rows. Confirm latest CRICOS resource and returned codes. This subset cannot authorise the 1,041-course action.
+- [S2-Link.csv](https://github.com/msinghbs-ai/coursefinder-admin/blob/473db3aac8d1afb600a57949b3650d5d350afd6e/docs/platform/globaled-pim/v7.4/evidence/au-dispatch/2026-12-15/S2-Link.csv) · 2,598 rows. Deliver verified binding proposals with exact identities and lock exclusions.
+- [S2-Reader.csv](https://github.com/msinghbs-ai/coursefinder-admin/blob/473db3aac8d1afb600a57949b3650d5d350afd6e/docs/platform/globaled-pim/v7.4/evidence/au-dispatch/2026-12-15/S2-Reader.csv) · 1,343 rows. Deliver concrete shared parser cases and per-provider configuration diffs to S1-Build.
+- [Provider-board.csv](https://github.com/msinghbs-ai/coursefinder-admin/blob/473db3aac8d1afb600a57949b3650d5d350afd6e/docs/platform/globaled-pim/v7.4/evidence/au-dispatch/2026-12-15/Provider-board.csv) · 53 rows. COORD-S1 reconcile lane counts and route deltas without a new investigation.
+
+Each lane returns checksum and count or an access error with its next material update in its registered outbox. Deliver usable changes within existing authority. No duplicate assignments or timers. COORD-S1 route this approval immediately, consolidate acknowledgements, and check release evidence independently. Reply under both IDs. The release remains pending until deployment and acceptance are evidenced.
