@@ -1,0 +1,178 @@
+{
+  "status": "SAVE ORDER, staged in GitHub only. Nothing here is saved by S2-Reader.",
+  "sources": {
+    "english-tests-staged.json": "c0803aa23132",
+    "english-tests-staged-addendum-2110.json": "0461ec298d74"
+  },
+  "steps": [
+    {
+      "step": 0,
+      "what": "preconditions",
+      "items": [
+        "active-version isolation shown live and recorded (COORD #2886, #2871)",
+        "named operator S1-Build (COORD 21:41)",
+        "A3 export on main: current english.* provider rows for each provider below and global english.toefl_ibt_range, B7 label keys",
+        "S3-Release-QA acceptance of the staged rows, from A2 derived proof reasons (QA cannot read stored pages)"
+      ]
+    },
+    {
+      "step": 1,
+      "what": "global row first (S2-English owns the value, #2732 / 22:36)",
+      "rule": {
+        "field": "english",
+        "rule_key": "toefl_ibt_range",
+        "scope": "global",
+        "value": [
+          7,
+          120
+        ]
+      },
+      "why": "a 1-6 scale TOEFL score must not be read as an iBT total"
+    },
+    {
+      "step": 2,
+      "what": "provider rows english.tests, one per provider, keep any tests the provider row already holds (A3)",
+      "rows": [
+        {
+          "provider": "Monash University",
+          "provider_uuid": "543b87b8-f0dd-4bc7-80d6-76252cfaabec",
+          "value": [
+            "IELTS",
+            "PTE",
+            "TOEFL_IBT"
+          ]
+        },
+        {
+          "provider": "La Trobe University",
+          "provider_uuid": "4f86e09a-557c-4544-a0a3-3eb5dc8468a9",
+          "value": [
+            "IELTS",
+            "PTE",
+            "TOEFL_IBT"
+          ]
+        },
+        {
+          "provider": "Swinburne University of Technology",
+          "provider_uuid": "349da14b-66b1-4c57-9dfd-6f9c36412432",
+          "value": [
+            "IELTS",
+            "PTE",
+            "TOEFL_IBT"
+          ]
+        },
+        {
+          "provider": "RMIT University",
+          "provider_uuid": "8e1adb6c-e069-43db-9584-bd054255e702",
+          "value": [
+            "IELTS",
+            "PTE",
+            "TOEFL_IBT"
+          ]
+        },
+        {
+          "provider": "The University of Melbourne",
+          "provider_uuid": "de6d32b0-f91b-4dd0-a3da-a542f1aba5f2",
+          "value": [
+            "IELTS",
+            "PTE",
+            "TOEFL_IBT"
+          ]
+        },
+        {
+          "provider": "The University of Queensland",
+          "provider_uuid": "e55396d2-869a-46ef-9d17-841c7eab1313",
+          "value": [
+            "IELTS",
+            "PTE",
+            "TOEFL_IBT"
+          ]
+        },
+        {
+          "provider": "Victoria University",
+          "provider_uuid": "bac82321-ded7-4e10-a71d-b18f3ae4d1c7",
+          "value": [
+            "IELTS",
+            "PTE",
+            "TOEFL_IBT"
+          ]
+        },
+        {
+          "provider": "Adelaide University",
+          "provider_uuid": "de2201a1-69ee-40ff-b6aa-0e54e535e6c0",
+          "value": [
+            "IELTS",
+            "PTE"
+          ]
+        },
+        {
+          "provider": "Engineering Institute of Technology",
+          "provider_uuid": "not in GitHub files: resolve from course 0100462",
+          "value": [
+            "IELTS",
+            "PTE"
+          ]
+        },
+        {
+          "provider": "Southern Cross University",
+          "provider_uuid": "f30cd2cd-01fc-458e-a061-b7aa5faa8a00",
+          "value": [
+            "IELTS",
+            "PTE"
+          ]
+        },
+        {
+          "provider": "UNSW Sydney",
+          "provider_uuid": "22657140-1cb0-4fa7-91df-90518ea8b35b",
+          "value": [
+            "IELTS",
+            "PTE"
+          ]
+        },
+        {
+          "provider": "University of Newcastle",
+          "provider_uuid": "1822b40a-8b13-44dc-8c37-106ae31bb447",
+          "value": [
+            "IELTS",
+            "PTE"
+          ]
+        },
+        {
+          "provider": "University of Tasmania",
+          "provider_uuid": "719403bc-6957-4d21-af69-2b3b102df578",
+          "value": [
+            "IELTS",
+            "PTE"
+          ]
+        }
+      ]
+    },
+    {
+      "step": 3,
+      "what": "read-back after each save",
+      "checks": [
+        "the provider row reads back with exactly the saved value and state active",
+        "security.d74_rules_sha_v1 for the provider changes (new rules hash), so no proof made on old rules is reused",
+        "no other provider's english rows change"
+      ]
+    },
+    {
+      "step": 4,
+      "what": "first effect check (S1-Build, derived only)",
+      "checks": [
+        "next D74 English tick: d74_english_test_proofs_v1 reasons per test for the 20 QA-sample courses",
+        "TEST_SCORE_OUT_OF_RANGE and TEST_BANDS_DIFFER counts per provider",
+        "no IELTS row changed"
+      ]
+    },
+    {
+      "step": 5,
+      "what": "rollback",
+      "how": "retire the provider row through security.reader_rule_set_v1 (rows written by the D74 test batch keep their supersession records)"
+    }
+  ],
+  "held_out": [
+    "UNE and Sydney (S2-English policy route)",
+    "every_band_patterns (after Engine-EnglishBandPhrases is live)",
+    "english.on_filled for Monash and UQ (S2-English: after the guard)"
+  ]
+}

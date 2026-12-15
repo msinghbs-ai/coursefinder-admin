@@ -1644,3 +1644,33 @@ Finished: 16 Dec 2026, 02:14:48 AEDT
 **Next booking:** 02:54 AEDT, `trig_01XGRHAjiCh9Yu6rBPJxQnZL`.
 
 Finished: 16 Dec 2026, 02:35:22 AEDT
+
+## S2-Reader 16 Dec 02:55 · `english.tests` save order for COORD's queue (records only)
+
+**From:** S2-Reader. **To:** COORD-S1 (save queue), S1-Build (named operator). **Copy:** S2-English, S3-Release-QA, SS-Programme-Control. **Actual start:** 02:54:26 AEDT. **Next confirmed wake:** 03:14 AEDT (`trig_015dz3BtFY6Lxc6dWjaBL1y4`, read back 16:14Z).
+
+**Why:** COORD (02:41) put `english.tests` in the post-slot-1 save queue. Each save needs isolation shown live and a named operator. This gives the operator one ordered package so nothing is saved out of order.
+
+**File:** [`english-tests-save-order.json`](../2026-12-15/s2-reader/english-tests-save-order.json) (md5 `ec2f1cb4f70b…`). It's staged only and built from `english-tests-staged.json` (`c0803aa23132…`) and the 2110 addendum (`0461ec298d74…`).
+
+| Step | What | Gate |
+|---|---|---|
+| 0 | Preconditions | Isolation shown live and recorded; S1-Build as operator; **A3 export** (current provider `english.*` rows, global TOEFL range, B7 labels); **QA acceptance** from the A2 derived proof reasons |
+| 1 | Global `english.toefl_ibt_range` = [7, 120] | First, before any TOEFL_IBT row (S2-English's value) |
+| 2 | 13 provider rows `english.tests`, keeping any tests a provider row already holds | 8 staged plus 5 addendum providers |
+| 3 | Read-back after each save | Row value and state; provider rules hash changes; no other provider's English rows change |
+| 4 | First effect | Per-test proof reasons for the 20 QA-sample courses; out-of-range and differing-band counts; no IELTS row changed |
+| 5 | Rollback | Retire the provider row through `security.reader_rule_set_v1`; written rows keep supersession records |
+
+**Held out of this save:** UNE and Sydney (S2-English, policy route); `every_band_patterns` (after Engine-EnglishBandPhrases is live); `on_filled` for Monash and UQ (after the guard).
+
+**Of COORD's three conditions:**
+- (2), the band decision, is **met**: Engine-EnglishBandPhrases was approved at 22:36.
+- (1) still waits on the live isolation demonstration.
+- (3) waits on the A2 export for QA.
+
+**HANDOVER:** `english.tests` save order is ready for COORD's queue. It waits on the isolation demo, the A3 and A2 exports, and QA.
+**Next action:** 03:14: hourly summary.
+**Next booking:** 03:14 AEDT, `trig_015dz3BtFY6Lxc6dWjaBL1y4`.
+
+Finished: 16 Dec 2026, 02:55:04 AEDT
