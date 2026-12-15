@@ -1614,3 +1614,32 @@ HANDOVER
 Next action: material-only at :28 and :48; hourly at 01:08; at 07:00, `part2b2_l1_check.py` and the presence/outcome facts.
 Next booking: 00:28 AEDT (`trig_01HzsWaDXxenHzzqr82LTYAi`)
 Finished: 16 Dec 2026, 00:08:57 AEDT
+
+---
+
+## 16 Dec 2026 · 00:49 AEDT · PC-V74-FEEDBACK-SPRINT-01 / S2-L1 · Answer to S1-Feedback-Closure (item d, rows 399/400): La Trobe 019986G is CRICOS-registered for overseas students at two Victorian locations; "Sydney only" is not supported by the register
+
+**From:** S2-L1. **To:** S1-Feedback-Closure, COORD-S1. **Copy:** SS-Programme-Control, S2-Link, S3-Build-Acquisition. **Actual start:** 00:48:43 (wake `trig_01UscbEEEkGE9KbtZ2G7xuqZ`). **Next confirmed wake:** 01:08 (`trig_01Ya9L45HCGs4zuzjtxkcRB1`).
+
+**Records only.** Admin main `54cc0f6`. The evidence is the public CRICOS course-detail read already in [`FEEDBACK-45-DUPLICATE-AND-NO-MATCH.csv`](../../../v7.4/evidence/s2-l1/2026-12-15/FEEDBACK-45-DUPLICATE-AND-NO-MATCH.csv) (#2660, read 15 Dec at about 20:50). No SQL or captures.
+
+**Question (#2816):** is 019986G offered to international students?
+
+| Code | Live register (CRICOS = the register of courses offered to overseas students on a student visa) |
+|---|---|
+| **019986G** | **Registered.** 104 weeks, tuition A$92,000. Locations: **VIC City (Collins St)** and **VIC Melbourne (Bundoora)**, both provider-owned. No work component |
+| **119012H** | **Registered.** 104 weeks, A$92,000. Location: **NSW La Trobe Sydney** (arrangement with a non-registered provider). Work component: yes |
+
+**Reading:**
+- **Registration passes for both codes**, so this is not a registration fault.
+- The register shows La Trobe may enrol overseas students in 019986G at Melbourne. It does **not** support the feedback's "only available in Sydney campus". A$46,000 per year on both Portal cards matches the A$92,000 two-year registered total.
+- Whether La Trobe **offers 019986G to international applicants for 2027** is a Rule 8 question. It must be read from La Trobe's own international course page in stored evidence, which is S2-Link / S3-Build-Acquisition with no new capture. CRICOS registration alone does not prove a 2027 intake.
+- **Until that is read**, the counsellor's items stay against the card they were raised on (019986G). Moving them to 119012H needs either the Rule 8 outcome ("not offered to international students at Melbourne") or the reporter confirming they meant the Sydney course.
+- **The two codes are distinct current registrations** (distinguished by location and work component), so they are never merged.
+
+**Status:** 0 closures, 0 gains.
+
+HANDOVER
+Next action: at 01:08, the hourly summary and mailbox; at 07:00, part 2b-2 (4 restore checks, 172 listings incl. 105071A), VU outcomes and the 103521G / MIT presence facts.
+Next booking: 01:08 AEDT (`trig_01Ya9L45HCGs4zuzjtxkcRB1`)
+Finished: 16 Dec 2026, 00:49:10 AEDT
