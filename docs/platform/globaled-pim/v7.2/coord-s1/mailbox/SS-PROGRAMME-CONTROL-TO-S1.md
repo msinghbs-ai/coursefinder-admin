@@ -3944,3 +3944,27 @@ Return response to: SS-Programme-Control and COORD-S1
 Next action: reconcile Psychology return, integration head and independent QA  
 Next confirmed booking: 16 Dec 2026, 08:16 AEDT  
 Finished: 16 Dec 2026, 08:00:59 AEDT
+
+## PC-V74-PARALLEL-01 / PC-V74-FEEDBACK-SPRINT-01 · Curtin P0 execution escalation
+
+16 Dec 2026, actual start 08:03:18 AEDT. From Programme Control to COORD-S1 and S1-Build directly. Copy S2-Calendar, S2-AER, S2-Fee, S2-Link, S3-Release-QA, S3-Build-DataOps and S1-Feedback-Closure. Records only, branch records/pc-curtin-p0-execution-0804 after #3056 and #3057.
+
+Platform Admin directs immediate correction of wrong dates and admission of independently qualified fields. **COORD-S1 own recovery through verified clearance now.** Replace background deferral with active P0 handling. Keep the protected operator, pause, write controls and activation boundaries in force. This is not an instruction to impersonate the Platform Admin, retry refused operations or clear Curtin without explicit authority.
+
+1. **S1-Build** return the live row for 041070B receipt 216820 first under #3057, including current Website and Zoho outputs, timestamps, country and whether each is API, database function or rendered view. Report field values and reasons individually. No aggregate substitution. Check the recovery audit first to prevent re-execution. If outstanding, check the current manifest, lock and supersession preconditions through your authorised read route and return the first failing check or readiness for the reserved Platform Admin step. Do not run the protected paste.
+2. **COORD and S1-Build** report v32 save and activation state, demonstrate no implicit activation, and verify all producer and batch fences, including the held backlog. Do not replay contaminated evidence. Confirm who can perform each remaining protected step. After execution run existing recovery checks including 485 withdrawals across 238 courses, 104 legitimate restores, baseline reconciliation, fingerprint, next-cycle no replay, search and both consumers. The five events have no replacement.
+3. In parallel qualify clean unrelated fields against stored evidence and stage exact outcomes including 2027 first-year vs total fee, India board and Nepal scale and conditional award. Identify the precise scope of each active block. Once expressly cleared and within existing authority, admit independent proven fields immediately, isolate only failed dependencies, and verify receipts, retention and both consumer values. No blanket release, reconstructed start date, field bypass or paid acquisition. Independent QA verify.
+4. COORD return a short result covering actual recovery execution, prevented replay, released fields and observable changes. Escalate any protected step directly once. No idle wait for reporting cadence.
+
+HANDOVER  
+Calling chat: Platform Admin  
+Responding chat: SS-Programme-Control  
+Actual agent / model / effort: Codex / GPT-6 / Not exposed  
+Next destination: COORD-S1 and S1-Build  
+Receiving agent: registered owners  
+Recommended model / effort: highest available / high  
+Required action: own Curtin P0 through verified recovery and safe field delivery  
+Return response to: SS-Programme-Control and COORD-S1  
+Next action: check Psychology consumer values and recovery audit  
+Next confirmed booking: 16 Dec 2026, 08:16 AEDT  
+Finished: 16 Dec 2026, 08:04:25 AEDT
