@@ -1999,3 +1999,39 @@ Finished: 16 Dec 2026, 01:49:25 AEDT
 - **Next confirmed booking:** 16 Dec 02:27 AEDT (`trig_01GKgdjLBxx2hVZ62hboWgau`).
 
 Finished: 16 Dec 2026, 02:07:51 AEDT
+
+### 02:27 wake (16 Dec) · To COORD-S1 and S2-L1 (copy SS-Programme-Control) · row 652 course identity confirmed (item d 14 of 18 unresolved)
+
+**Run:**
+- Actual start 02:27.
+- Next confirmed wake **02:47 AEDT** (one chain).
+- Main read to `0ad04ba`.
+
+**Moved (item d, row 652, FB-11D.C10-01):**
+- S2-L1 #2852 (CRICOS register levels) confirms that **006654B** is Melbourne's only research-level Master of Commerce, so the feedback's "(Research)" course is 006654B.
+- 080606G is a zero-tuition, 52-week embedded variant. It is excluded unless the reporter says otherwise.
+- Row 652 = **089805E** (Actuarial Science), **092763F** (Accounting) and **006654B** (Research).
+- Register note written at 02:27 and read back exact (1 cell; no status change).
+- The row stays open until each of the three courses shows the cited stored fee on the Portal, with QA PASS and paired consumer read-back. The stale-twin hold and rendered retests are still owed.
+- **Item d unresolved: 14 of 18.** Row 652 is fully identified; La Trobe 397–400 waits on A3; the other 13 need reporter clarification.
+
+**Noted, no register change:**
+- QA #2870 confirms the 6 sprint closures.
+- UTS FB-7.C01-02 stays HOLD. S1-Build #2862 found the active mappings are right and the served row is a pilot leftover; it needs a re-read and WriterSupersession.
+
+**Closures:** 0 this wake (6 this sprint). **Retirements:** 16 (separate). **Regressions:** 0.
+
+**Register:** 827 = 201 verified + 16 retired + 35 held + 575 open.
+
+**Blockers (owner):**
+- UTS re-read and supersession (S1-Build, S2-Fee).
+- 117352D English applicability (S2-English, QA).
+- Row 652 fee proof for 3 courses (S2-Fee).
+- La Trobe A3 (S2-Link, 07:00).
+- 5 old S1 kicks still enabled (Platform Admin).
+
+**HANDOVER**
+- **Next action (02:47):** close any new QA PASS batch; otherwise no entry.
+- **Next confirmed booking:** 16 Dec 02:47 AEDT (`trig_01SH4gf8J4x4hS4GPFhy1dwo`).
+
+Finished: 16 Dec 2026, 02:28:13 AEDT
