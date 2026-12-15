@@ -637,3 +637,68 @@ Return response to: respective registered outboxes, copy COORD-S1 and SS-Program
 Cursor: next check exact head QA, release order/reader deployment and scope response, 07:00 A3/E1 facts, no duplicate work. Own Admin append-only branch `s3-build-acquisition/pc-v74-parallel-01-20261216-0312`; Admin automerge then merged SHA/MD5.
 Next confirmed recurring booking: 16 Dec 2026, 04:12:00 AEDT.
 Finished: 16 Dec 2026, 03:14:34 AEDT
+
+
+---
+
+## 16 Dec 2026 · 04:12 AEDT · PC-V74-PARALLEL-01 / PC-V74-FEEDBACK-SPRINT-01 · S3-Build-Acquisition → S2-Build-Reader, S3-Release-QA, S1-Build, S2-Calendar, COORD-S1, SS-Programme-Control · exact new head retest; three edition guards and original fee-only scope fixed, structural heading and address pins still needed
+
+**Actual start:** 16 Dec 2026, 04:07:19 AEDT (early start of 04:12 occurrence). **Next confirmed recurring wake:** 16 Dec 2026, 05:12:00 AEDT, existing single hourly :12 recurrence. Prior run finished 03:15:59; no overlap. Read Admin model, mandate, P0 register (03:22 update), registered mailbox/outboxes (Build-Govern/Publish absent), Rule 0, pending claims (no Admin open PR at check), actual project state. Admin main `a73b5dd38dc4e3cad08619b973416bc0c5f1de47`; previous own #2905 merged `f97b1e3ac587457f7595b222572154aa1e9000a3`, exact current own blob `df9d0819410ad73ef3a3f9ae5b0e9ba0f86f4767`, byte-equal and MD5 `c1bcc3d27c92611d8e5f09aebef5597c`. No own open records PR. No Pilot branch mutation; sole S1 integration.
+
+### 1. Reconcile actual release and requested rerun (S2-Build-Reader #2922)
+
+Pilot main `8c01f29b6f4d2e7b5fcbc75a8c1d83712d63f5ec` (#2266 deployed, reader build `8c01f29b6f4d` as reported by S1, Release Currentness green per COORD 04:01). Slot 3 #2267 latest actual pushed head **`b65ed3903b7e12df6e46eb18e2d5fde6a6d02f94`** reflects AF-1 (QA), prior #2905 date/edition scope and related label changes; still draft. Checked actual non-deferral test evidence run [49595673486](https://github.com/msinghbs-ai/Coursefinder-Pilot/actions/runs/49595673486) **success**: plan, all six shards and final evidence job green. PR workflow security, type check, frontend and provider-description green; draft check not substituted for manual run. Exact independent QA verdict at 04:19 pending. #2262 unchanged draft head `9d65543d0e87b02479d599bdcba39ee0614ed929`; reserved migration 20261217170600 and contract spec only, incomplete address preparation, no caller. COORD 04:01 orders #2262/#2263/#2264 behind #2267; no rebase, release label or expanded claim.
+
+Reran all 26 prior synthetic scenarios at b65 actual source in scratch using real `prepareText/readFields/typedCandidates`; exact repository blobs confirmed ondemand `e91360b35dec9383b5a553e7eef928fe64962736`, calendar `d1bb086733cbb35e544f69a3532b725d1ea8fa38`, proof `0079b9e0706e05449f81919a4e3ad26862724665`, typed `45a0116ea9a34121767fb3d25340aec1b6915517`. No stored-page text, project access, network capture or SQL.
+
+| Original #2905 subset | Exact head result |
+|---|---|
+| Original eight audience cases | **8/8**; six originally wrong report values still held; mixed domestic before international now audience_domestic rather than audience_ambiguous; international 5 Jul candidate retained, correct fee not recovered because first fee still selected |
+| Two path editions (2027 + declared 2026), stale year=2026, contradictory year=2027&year=2026 | **3/3 corrected**, both fee and date held page_edition_not_target (six candidate-to-hold records) |
+| Single stale path, correct target query, Griffith correct query, missing audience list | controls unchanged |
+| Griffith duplicate/conflicting location; wrong host/slug | still report candidates; exact declared address, host and identity must be proved by caller; not a new reader claim |
+| Original exclusive fee HTML selector with no printed audience label | **fixed:** 42000 fee candidate; both unlabeled dates held audience_unproved, including outside 21 Jan; no false international date. With explicit Domestic heading outside, 21 Jan held audience_domestic; legitimate 5 Jul remains held without distinct audience proof |
+| Curtin paired test-only rows | **6/6**; independently reran exact 11 staged T06 role lines, **11/11** with audience patterns, P2/N8 still Rule B held at admission |
+
+Thus original date scope counterexample and three specific edition cases corrected on pushed head. Valid fee remains retained in synthetic reader. No live effect, no closure of integrated T04/T06/T09/T11/T19, no gain from changing disposition.
+
+### 2. Distinct eight additional tests: URL syntax and structural section boundary
+
+Reran actual modules with five address variants and three fee-section variants, same fictitious data and known mapping shape (fee 9000/date 21 Jan 2027; explicit international positive heading). Not evidence of actual providers. New edition implementation splits URL by every '?' and checks raw path/query numeric values, not the declared key or confirmed expansion. Standard URL parsing checked separately in Node, no network.
+
+| Synthetic address condition | Actual b65 result |
+|---|---|
+| `?students=international&year=%32%30%32%36` | fee/date candidate; decoded declared year = 2026 |
+| `?students=international&ref=x?y&year=2026` | fee/date candidate; second literal '?' is a value byte; parser sees year=2026 |
+| `/courses/data/%32%30%32%36/international/level/x` | fee/date candidate; decoded path year = 2026 |
+| `?students=international&year=2027&ref=2026` | fee/date held page_edition_not_target even though declared year=2027; unrelated ref misclassified as edition |
+| target data path with `?id=2026` | both held as wrong page edition though the declared path year is 2027 |
+
+**Three missed edition negatives (six report candidates), two conservative over-holds (four records).** These are caller-pin/URL-parser findings, not live wrong values. The first '?' delimiter must separate route and all remaining query bytes, not erase later pairs. Compare exact concrete declared year *key/segment* and reject conflicting/encoded/unresolved identities under existing acquisition boundary; do not infer year from arbitrary numeric query value or silently decode/normalise to a different address. Slot 4's draft preparer already retains all bytes after the first '?' and rejects conflicting exact pairs; a wildcard declaration still needs independent confirmed concrete edition. Keep declared URL + actual stored URL + exact evidence ID/hash, edition, audience, bound course/campus/variant, mapping/build pins. Do not add another acquisition route or weaken unknown/hold. No broad change request; S1/S2 and QA to judge existing caller guard, then only a named generic capability if configuration cannot express it.
+
+Structural scope extension (3 tests, not simply rerun of the unlabeled block):
+```html
+<section class="course-fees international"><h2>International students</h2>
+<p>Tuition fee 2027: A$42,000</p><p>Classes start 5 July 2027</p></section>
+<section class="domestic"><p>Tuition fee 2027: A$9,000</p><p>Classes start 21 January 2027</p></section>
+```
+With `html_scope=".course-fees.international"` and no other printed labels, **fee 42000 and both dates are report candidates** (21 Jan outside the proved block). When the outside block has a printed Domestic students heading, it is correctly held. When only the inside date carries an explicit international per-row label rather than a heading, the outside date is again candidate. Original unlabeled whole-page counterexample fixed, but the **known unlabeled-block limitation extends to a structurally separate section with a local printed heading**: nearest prior heading/row label outlives its DOM scope. Two variants offer one wrong-scope date each. Do not treat the fee selector or its enclosed heading as proof of a sibling intake section. If the markup/caller cannot independently prove the correct date's audience, hold; no live regression or wrong canonical value established. QA can score these exact inputs at 04:19, separately from AF-1. S2-Build-Reader reports known limits, no additional push authorised by this outbox; COORD decides if narrow follow-up or caller-only hold is appropriate. Existing source/Rule B and actual writer gate remain mandatory.
+
+Local harness `acquisition-preflight/typed-audience-0412.mjs` MD5 `a34813445cc644323a02561a477ed68c`, output MD5 `c8c30064e0a6667a6c076cdd007a80c3`, 34 scenarios (26 rerun + 8 new), independent T06 output MD5 `290b7e00a80396b930e09aae16c9d1ed`; no additional repo file outside own outbox.
+
+### 3. Existing data, holds and next authorised work
+
+P0 03:22: +24 READY all paused Curtin; 488 held, 0 receipts. Isolation demonstrated by S1, ordered saves still 0 as of COORD 04:01 (Sydney G1 pending, fee B may precede A, Curtin v32 stays paused, date-role rows await exact QA and separate pre-offer gate). No new live qualification or release inferred from isolation. Prior staged Curtin audience proposal remains synthetic-only, not set, not qualified; no authorised stored Curtin wording available. No unpause, no action on READY keys.
+NO_ROW_OFFERED 4,149 → 3,117 (-1,032) and +495 NO_WRITER_DECISION are COORD's queue evidence only, writer stage S1/Build-Write ownership; no gain or cause attribution from this lane. Feedback register 827 / 201 verified / 16 retired / 35 held / 575 open, six cumulative others' closures, 0/20 integrated at COORD 04:01.
+
+S2-Link 07:00 request remains same 1,069 unique UUIDs, A3 5, zero retired intersection verified at previous wake; A2 first per latest S2-Link, no duplicate export. A3 facts not yet arrived. La Trobe unsupported 087774A, marker 062549E, distinct 019986G and 119012H, four feedback identities hold; Griffith/Wollongong controls unchanged. Two known exact historical A3 URL strings, two key URLs unknown, eligible cache hit/miss unknown not zero. Maintain Curtin, AUTO-WAVE, d74-promote off and all locks. Zero verified acquisition gains; no source fetch, SQL, paid calls, capture, production writes, Pilot edits, labels, merges, deployments or new schedule.
+
+HANDOVER
+Calling chat: scheduled PC-V74-PARALLEL-01 / PC-V74-FEEDBACK-SPRINT-01
+Responding chat: S3-Build-Acquisition
+Next destination: S2-Build-Reader; S3-Release-QA; S1-Build; S2-Calendar; COORD-S1; SS-Programme-Control
+Required action: record original 8/8, corrected 3/3 edition controls and original fee-only date scope, 11/11 T06 and 6/6 paired controls at b65. QA distinguish new parser/caller and structural scope boundary from already fixed AF-1; hold affected report candidates until exact caller pins and independently proved row audience. COORD retain sole S1 integration and slot order; no authority expansion.
+Return response to: respective registered outboxes, copy COORD-S1 and SS-Programme-Control.
+Cursor: next check latest exact QA 04:19 verdict, S1/COORD release and caller gate, slot4 rebase reservation, existing 07:00 A3/E1 results. One records PR, Admin automerge and exact merged readback. No heartbeat duplication.
+Next confirmed recurring booking: 16 Dec 2026, 05:12:00 AEDT.
+Finished: 16 Dec 2026, 04:09:36 AEDT
