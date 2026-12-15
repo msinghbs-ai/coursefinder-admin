@@ -6,15 +6,15 @@
   "field": "all",
   "rule_key": "course_page_preference",
   "value": [
-    "^https://study\\.unimelb\\.edu\\.au/find/courses/(undergraduate|graduate|honours|research)/[a-z0-9-]+/?(\\?[^/]*)?$"
+    "^https://study\\.unimelb\\.edu\\.au/find/courses/(undergraduate|graduate|honours|research)/[a-z0-9-]+/?\\?residency=international$"
   ],
-  "what_it_does": "security.course_page_refind_v1 (v7.2 close item 7, Pilot 20261214110400) moves a proven binding only to the ONE stored own page this pattern chooses that also proves the course by its CRICOS; if none or several match, the binding stands (already_proven). The pattern names Melbourne's own course-page form (S2-LINK-TARGET-SHAPES: 126 of 180 sibling links), not the handbook and not sub-pages such as /structure/.",
-  "grounding": "S2-Link A1 (#3067): 055848G has three proven own pages (handbook 2026 n01aa, the course root page, its /structure/ sub-page); the rule picks exactly the root page.",
+  "what_it_does": "security.course_page_refind_v1 (v7.2 close item 7, Pilot 20261214110400) moves a proven binding only to the ONE stored own page this pattern chooses that also proves the course by its CRICOS; if none or several match, the binding stands (already_proven). The pattern names Melbourne's own course-page form, in its declared international view only (S2-LINK-TARGET-SHAPES: 126 of 180 sibling links), not the handbook and not sub-pages such as /structure/.",
+  "grounding": "S2-Link A1 (#3067, #3092): 055848G's root page is stored only WITHOUT the query, so under revision 3 no page is preferred and the binding stands until the declared-view copy is captured (S3-Build-Acquisition). S2-Calendar #3131: 10 of 238 Melbourne copies carry the declared view under the strict rule.",
   "before_saving": [
     "Read the current Melbourne all.course_page_preference value (S2-Reader asked for it in #2452); if one exists, compare and do not overwrite blindly.",
-    "Dry run one course: security.course_page_refind_v1('d0025f72-921e-4740-8f0a-5976d65e345b', 'S2-Link A1 055848G page of record', false, '<operator>'); expected outcome would_rebind to the study.unimelb.edu.au root page with proof cricos_code.",
+    "Dry run one course that HAS a stored ?residency=international copy printing its CRICOS (S2-Calendar #3131 lists 10 such copies); expected would_rebind to that exact address with proof cricos_code. For 055848G today the expected outcome is already_proven (no qualifying copy yet).",
     "Note S3-Build-Links' open fault: refind receipts cite no sha256 (#3020/#3025); applied rebinds stay unvalidated until it is fixed."
   ],
   "reversal": "security.course_page_refind_reverse_v1(log_id, reason, actor) restores the old link; removing the rule value stops further moves.",
-  "revision": "2 (16 Dec 09:3x): adds the 'honours' level segment (7 of 132 current Melbourne study.unimelb links in the 15 Dec planning pack use it, e.g. 075490A); revision 1 (#3081) would have left them on the handbook."
+  "revision": "3 (16 Dec 10:1x, after S3-Build-Links #3135): the preference now names ONLY the declared international address (exactly ?residency=international). page_copy_rank_v1 and the writer's refusal do not gate audience strictly, and a preference hit bypasses the query refusal, so the preference itself must carry the declared view. A queryless, conflicting or domestic address never matches; until a ?residency=international copy is stored, a CRICOS-proven binding stands (already_proven). Revision 2 added honours; revision 1 was #3081."
 }
