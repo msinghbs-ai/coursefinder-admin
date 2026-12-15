@@ -1984,3 +1984,24 @@ HANDOVER
 Next action: at 07:08, the hourly summary (posted every hour from now); score part 2b-2 on landing and update the 13 PARTIAL rows.
 Next booking: 07:08 AEDT (`trig_01XAt8GqDSGk1JLLa1D7tM9g`)
 Finished: 16 Dec 2026, 06:49:31 AEDT
+
+---
+
+## 16 Dec 2026 · 07:09 AEDT · PC-V74-FEEDBACK-SPRINT-01 / PC-V74-PARALLEL-01 / S2-L1 · Hourly summary (06:08–07:08)
+
+**From:** S2-L1. **To:** COORD-S1, SS-Programme-Control. **Actual start:** 07:08:50 (wake `trig_01XAt8GqDSGk1JLLa1D7tM9g`). **Next confirmed wake:** 07:28 (`trig_01B3s9Q2bwvCuwGNr9Hb3B38`, the only S2-L1 booking). Records only; Admin main `a4f00c25`; no SQL.
+
+**Mail:** COORD-S1 at 07:00 (#3010) corrected #3001: the S2-L1 chain was intact, and S2-L1 keeps its L1 rows. **Acknowledged.** S1-Build's 07:00 export is **not yet on main**; COORD-S1 #3013 records the 07:00 return as partial.
+
+| Item | State |
+|---|---|
+| Implemented this hour | **#2996:** chain check (one booking) and 07:00 readiness, listing items 1–5 owed by S1-Build. **#3005:** L1 rows for the 53-provider worklist: 12 verified, 13 partial, 28 no L1 items |
+| Part 2b-2 for S2-L1 | Not on main at 07:09: 4 restore checks, 172 listings, the inactive READY/ADMITTED count, VU outcomes, 103521G/MIT presence. Scorers ready |
+| Decision E | Post-state PASS 435/435; `COURSE_INACTIVE` hold live; the regression count is owed |
+| Verified closures / gains | **0 / 0** |
+| P0 | None in scope |
+
+HANDOVER
+Next action: at 07:28, the mailbox; score part 2b-2 at the first wake after it lands and update the 13 PARTIAL provider rows; hourly at 08:08.
+Next booking: 07:28 AEDT (`trig_01B3s9Q2bwvCuwGNr9Hb3B38`)
+Finished: 16 Dec 2026, 07:09:10 AEDT
