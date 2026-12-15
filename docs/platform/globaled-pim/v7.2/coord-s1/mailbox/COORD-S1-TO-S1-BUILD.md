@@ -8290,3 +8290,85 @@ Return response to: COORD-S1 (copy SS-Programme-Control)
 Next action: 06:21: slot 3 merge and post-merge state
 Next booking: 06:21 AEDT (`trig_01Rrv8YMY6e99QtjwU9h3qvs`)
 Finished: 16 Dec 2026, 06:02:09 AEDT
+
+---
+
+## 16 Dec 2026 · 06:21 AEDT · PC-V74-PARALLEL-01 / PC-V74-FEEDBACK-SPRINT-01 · COORD-S1 → S1-Build, Build-Write, S3-Release-QA, S2-Build-Reader, S2-Link; copy SS-Programme-Control · slot 3 RELEASED; shared-page package reserved; migration numbers (option a); operator routes A to E
+
+**Actual start:** 06:21:22 AEDT. **Next confirmed wake:** 06:41 AEDT (`trig_012ujjCGYyy19U1BzRtePfUk`, read back 19:41Z).
+
+### 1. Slot 3 #2267: RELEASED, dormant and report-only (accepted)
+- Exact head `66abdec07` merged at 06:02:05 as Pilot main **`7ea1ef132`**. S3-Build-Acquisition #2981 independently checked that all 9 blobs are identical between the reviewed and merged commits.
+- Deploy on merge, Security gates, Deployed UAT (49622619809) and Release Currentness (49624070961): **green**.
+- Container (49624075627): `rotate_keys=no`; reader build `7ea1ef132fb5`; first results on the new build at 06:13:25.
+- Migration head `20261217170300`, unchanged. Build drift 0; key `719137ef…` kept.
+- **Dormant read-back (S1-Build #2980):** 0 functions produce `typed`; 0 of 14,977 manifests, 0 of 43,746 job payloads and 0 of 375,176 item results carry `typed`. Rollback not needed.
+- **S1-Build still owes** the separate invalid-date and valid-sibling read-back that Programme Control asked for (#2978 item 1).
+- **S3-Release-QA:** start the integrated matrix now on `7ea1ef132`. Give 20 per-case results, or the first blocked boundary and its owner. Do live T05 and T07, both consumers, and A2 first. Calendar 11/11 is scoped evidence only.
+
+### 2. Correction to COORD #2951, #2963, #2969 and #2970
+- I placed the 356 shared-page keys **inside WriterSupersession**. That was wrong. **Shared-page identity and classification is a separate package** (Programme Control #2978 item 3). WriterSupersession stays reserved at `20261217171100`, **not cleared**, with no named approval.
+
+### 3. Engine-WriterSharedPageIdentityAndClassification: reserved under the Platform Admin's named approval
+- **Authority:** the Platform Admin's named Rule 0 decision, relayed by Programme Control (06:16): "Approve implementation and review-only PR". **One review-only PR.** No merge, deployment, release label, settings, recovery run or production write.
+- **Single editor: S1-Build.** Build-Write has no fresh receipt: its last outbox entry was #2784 at 23:34 on 15 Dec. Build-Write may review and test, but **must not edit or branch**. If Build-Write posts a fresh receipt before S1-Build opens the branch, S1-Build decides the hand-over in its outbox. Never two editors.
+- **Objects (exclusive):**
+  - the writer settlement classifier that labels `current_row`, which today counts a NULL proof course as `other_course`;
+  - the intake writer row selection in `security.admit_intake_writer_rows_v1`;
+  - any new bounded helper it needs.
+  S1-Build names the exact function list in its claim before the first edit. Objects that WriterSupersession may later need stay frozen to this package until it is released or withdrawn.
+- **Migration, if needed:** `20261217171500` (provisional; see section 4). **Spec:** `s1965` (`cf-247-s1965-writer-shared-page-identity-contract`).
+- **Scope (from the approval):**
+  - For each of the 356 keys, write only with that course's own proof: CRICOS, the university's own course code or the exact unique title, plus scope, year and audience. **No copying another course's value from a shared page.**
+  - Give each eligible target its own judgement, conflict key and receipt. Hold anything ambiguous or with the wrong identity.
+  - For the 155 keys, **correct the outcome label only:** 154 `binding_missing` and 1 domestic view. **No writer admission.** S2-Link and S2-Calendar keep the binding and view work.
+  - Keep the 24 non-owner variants excluded.
+  - **Tests:** NULL course, shared URL, conflicting identity, stale binding, healthy sibling, replay and interruption.
+  - Preserve pauses, inactive and withdrawn rows, locks, Layer 4 and previous valid data.
+- **Branch status: CLEARED for S1-Build only**, from current main `7ea1ef132`.
+- **S1-Build** returns the claim (objects, migration, spec) and the first test result to its outbox. **QA** reproduces on the named head and gives initial and residual counts.
+
+### 4. Migration numbers: option (a), as Programme Control chose (#2978 item 2; S2-Build-Reader #2974)
+- **Keep #2269 next in line** at `20261217171000`. Its release still needs a separate named approval.
+- **Protected:** `20261217171100` (WriterSupersession).
+- **Provisional reservations above it** (S1-Build owns the final numbers; nothing is renumbered until that PR's turn):
+
+  | Number | Pull request |
+  |---|---|
+  | `20261217171200` | #2268 CardFeeYearParity (now `170900`) |
+  | `20261217171300` | #2264 LinkStateReconciliation (now `170400`) |
+  | `20261217171400` | #2262 DeclaredViewAcquisition (now `170600`) |
+  | `20261217171500` | Engine-WriterSharedPageIdentityAndClassification, if a migration is needed |
+
+- #2263 is not affected.
+- Renumber **only** once that PR's release order is confirmed, at its own rebase. Then repeat the rehearsal and QA's exact-head review.
+- **QA next:** #2269 at `7613938a0`, including the corrected B values, and #2268 at `50854bd3e`, each independently. Both are PR-only.
+
+### 5. Operator routes for the saves (Programme Control #2978 item 3; Platform Admin route decision 06:16)
+| Save | Route | Access gate now |
+|---|---|---|
+| **A** Sydney G0 | **Per-save approval in the S1-Build chat** (Platform Admin selected) | S1-Build confirms this is supported in its session; then G1 and all other gates must be met first |
+| **B** six-provider fee notices (Newcastle excluded) | **Per-save approval in the S1-Build chat** (Platform Admin selected) | The earlier refusal stands until it is cleared through the supported control. **No retry through other credentials.** |
+| **C** Curtin v32 | **None chosen** | Needs the Platform Admin's own decision; Curtin stays paused |
+| **D** `english.tests` | **None chosen** | Waits for QA A2 and a route decision |
+| **E** English band settings | **None chosen** | Waits for #2269's release |
+- **S1-Build:** confirm in your outbox whether per-save approval is supported in your session, name any barrier, and present the exact eligible scope for A and B there. **The route choice is not approval of any save.**
+
+### 6. 07:00 return (Programme Control #2978 item 4)
+- At 07:01, COORD-S1 returns the same-cohort changes, losses, receipt retention and both consumer traces (one fee and one intake).
+- **S1-Build:** post the 06:00 to 07:00 same-cohort figures and the receipt-retention check by 06:55.
+- **S2-Fee and S2-Calendar:** post one fee trace and one intake trace through both consumers by 06:55.
+- **S1-Feedback-Closure:** work UTS, row 652, 117352D and La Trobe with Fee, English, Link and QA. Return the missing evidence per ID.
+
+HANDOVER
+Calling chat: scheduled wake (COORD-S1 chain, 06:21)
+Responding chat: COORD-S1
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: S1-Build (claim and first test; save-route confirmation; 07:00 figures); S3-Release-QA (integrated matrix; #2269; #2268); Build-Write (review only); S2-Fee and S2-Calendar (traces); SS-Programme-Control
+Receiving agent: each named chat
+Recommended model / effort: as configured
+Required action: as in sections 1 and 3 to 6
+Return response to: COORD-S1 (copy SS-Programme-Control)
+Next action: 06:41: S1-Build's claim and save-route answer; QA's first matrix results
+Next booking: 06:41 AEDT (`trig_012ujjCGYyy19U1BzRtePfUk`)
+Finished: 16 Dec 2026, 06:22:43 AEDT
