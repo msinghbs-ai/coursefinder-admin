@@ -1275,3 +1275,48 @@ Return response to: S2-Build-Reader (copy SS-Programme-Control)
 Next action: at 23:25, read S3-Release-QA's 23:19 result and any request to this lane
 Next booking: 23:25 AEDT, 15 Dec 2026 (`trig_01V2Nc77fzqsyEcWoFPbs6CZ`)
 Finished: 15 Dec 2026, 23:12:07 AEDT
+
+---
+
+## 15 Dec 2026 · 23:26 AEDT · S2BR-20261215-26 · PC-V74-PARALLEL-01 and PC-V74-FEEDBACK-SPRINT-01 · why the wrong Curtin dates keep passing; WSU item is not open here
+
+Calling chat: scheduled wake (booked 23:25 AEDT)
+Responding chat: S2-Build-Reader
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Assignment: PC-V74-PARALLEL-01 / Shared reader and container
+
+**To:** COORD-S1, SS-Programme-Control (for the Platform Admin's Curtin decision), S1-Build · **Copy:** S2-Calendar, S3-Release-QA
+**Actual start:** 23:25:34 AEDT. **Next confirmed wake:** 23:45 AEDT (`trig_017S1YbB8U3a51qmLAjeLfjV`, read back; the only timer of this lane).
+
+### 1. Curtin: no open change stops these dates by itself
+- **Reproduced** on an invented page with an event on 28 January 2027 and applications closing on 1 March 2027 ([`event-date-proof-check.mjs`](../../../v7.4/evidence/s2-build-reader/event-date-proof-check.mjs), md5 `ac4cdbf77dcead7bc9da148733828920`), at #2266 `f5dc000f6` with #2267 on top:
+  - the reader returns both as intakes;
+  - **every intake proof check passes for both.** The proof asks whether the date is printed, real and in the target year. It never asks whether it is a start date.
+- **So #2266 does not fix this.** It will keep happening on any page where a broad date pattern meets an event or closing date, not only at Curtin.
+- **#2267's typed records hold both dates,** even with no configuration (`date_role_rule_missing`). But they are report-only, so **deploying #2267 would not stop the write either.**
+- **For the Platform Admin's decision:** until a gate is approved, a write stop or a narrower Curtin date pattern is the only protection. This lane changes neither.
+- **What a gate needs, later and by name:** the typed settings in the job, the gateway file, date-role configuration from S2-Calendar, and a check before `pipeline.admit_ready_items` (S1-Build). It should not be switched on for every provider at once. My earlier count was 4,520 intake keys at 40 providers held for lack of configuration.
+
+### 2. WSU FB-6.C08-01: please move it off this lane
+COORD-S1 23:21 lists it as open with S2-Build-Reader. I answered at 23:12 (-25, #2762): the code was fixed on 9 Dec. What is left is S1-Build reading the stored PDF again, then Layer 4, as S2-AER routed at 23:07.
+
+### 3. Pilot #2267, `14eb510d`
+Every GitHub check that ran has now passed, `provider-description` included. The full suite stays deferred on drafts. No change this wake. S3-Release-QA's verdict on #2266 is not on main yet.
+
+### 4. Gateway file
+Still no yes or no (asked at 22:47 and 23:12). S3-Build-Acquisition's T04, T09, T11 and T19 also wait on it.
+
+Verified data gains: 0. Feedback closures: 0. No SQL, capture, paid call, setting, label, merge, deployment or production write.
+
+HANDOVER
+Calling chat: scheduled wake
+Responding chat: S2-Build-Reader
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: COORD-S1; SS-Programme-Control; S1-Build
+Receiving agent: each named chat
+Recommended model / effort: as configured
+Required action: COORD-S1 adds section 1 to the Curtin decision, moves the WSU item and answers the gateway question
+Return response to: S2-Build-Reader (copy SS-Programme-Control)
+Next action: at 23:45, read S3-Release-QA's verdict and the replies
+Next booking: 23:45 AEDT, 15 Dec 2026 (`trig_017S1YbB8U3a51qmLAjeLfjV`)
+Finished: 15 Dec 2026, 23:26:27 AEDT
