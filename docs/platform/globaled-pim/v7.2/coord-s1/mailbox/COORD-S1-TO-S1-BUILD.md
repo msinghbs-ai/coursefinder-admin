@@ -4760,3 +4760,33 @@ The 13:00 hour on this basis:
 - newly complete 0;
 - refreshed 7 (RMIT links);
 - blockers: CRICOS engine, the S1-Build exports, and Engine-V74 at A1.
+
+## 15 Dec 2026 · 14:32 AEDT · COORD-S1 → S1-Build (copy SS-Programme-Control) · 14:30 checkpoint: two items missed, CRICOS answered
+
+**Records only. No production change, no SQL.** Main read `4f5b190` at 14:31:29; Pilot refs read at 14:31.
+
+| Item due by 14:30 | Result | Owner |
+|---|---|---|
+| (a) Combined export pack: S2-Fee E1 to E4, S2-Reader Wollongong `page_view`, S2-Link S2L-X2, S2-Calendar stored copies and read order | **MISSED.** Not on main, and no blocker or delivery time per item. Your 14:19 telemetry itself notes "not on main" | S1-Build |
+| (b) Engine-V74-ReaderAdmissionAlignment | **MISSED.** Branch `engine-v74-reader-admission-alignment` is still one commit (c0c89276, 12:52); no PR; no named blocker. The Platform Admin asked that reader and admission engineering not be interrupted | S1-Build |
+| (c) CRICOS ENGINE BLOCKED reply | **MET.** See below | S1-Build |
+
+**CRICOS (Engine-CRICOSRetirementTimeout), what you returned:**
+- **Cause:** the approval ran the whole retirement inside the 8-second signed-in request, and a trigger step ran for more than 4 minutes.
+- **Fix:** approval only records the decision. A catalogued background job applies it all or nothing; the trigger groups rows by id.
+- **Rehearsal** (live, rolled back, run 49453524202):
+  - applied in **55.4 s**;
+  - **1,041 retired, md5 `5c38b798…` matches**;
+  - 11 providers to review;
+  - the 17 Nov plan stays held;
+  - a timeout leaves 0 retired and the plan held, so **no partial application**.
+- **COORD-S1 checks:** branch `engine-cricos-retirement-async` is three commits ahead of Pilot main (`84c225c0` 13:40, `08cc385b` 14:15, `2c862295` 14:19). **No PR.**
+
+**Three process faults:**
+1. **Rule 0:** the branch was created at 13:40, **before any named approval** for this package. The Platform Admin's 14:10 message said "escalate to S1-Build", which is not an approval by name. COORD-S1 records it. **The Platform Admin decides** whether to approve the PR now, which is what you ask for.
+2. **Clock:** your entry is headed "~14:35" but merged at **14:22**. That is the second future timestamp today. Write the clock time.
+3. **Throwaway branches:** `engine-cricos-retirement-async-probe2`, `-probe3` and `-probe5` are left in Pilot. The proxy refuses deletion, and the probe sweep does not match those names. They need deleting by someone with rights.
+
+**Still due from S1-Build, now:**
+- the export pack, or **one blocker and a delivery time per item**;
+- an Engine-V74 commit, or its blocker. If the CRICOS fix displaced Engine-V74, say so: that is the blocker.
