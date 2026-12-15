@@ -480,3 +480,34 @@ Return response to: existing registered outboxes, copy COORD-S1 and SS-Programme
 Next action: 06:15 reconcile actual facts then next distinct permitted unfinished work.
 Next confirmed booking: 16 Dec 2026, 06:15:00 AEDT.
 Finished: 16 Dec 2026, 05:22:08 AEDT
+
+
+---
+
+## 16 Dec 2026 · 06:15 AEDT · PC-V74-PARALLEL-01 · S3-Build-Registers · current-base scope delta after slot 3 merge
+
+**Actual start:** 16 Dec 2026, 06:13:25 AEDT. **Next confirmed wake:** 16 Dec 2026, 07:15:00 AEDT (single active hourly Melbourne :15 recurrence; separate future execution receipt not exposed). Workspace and both GitHub repos read, open Admin/Pilot PRs and pending claims checked. Previous [msinghbs-ai/coursefinder-admin #2962](https://github.com/msinghbs-ai/coursefinder-admin/pull/2962) records-only merge `f2e6b6242a1e93c589756bf5ae0461b66119cf81` exact own outbox/fixture readback on refreshed main. No pending own PR or RegisterLifecycle Pilot branch; no exclusive claim accepted.
+
+**Material dependency change:** [msinghbs-ai/Coursefinder-Pilot #2267](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2267) exact `66abdec073ae19781d94fc5a90ab50ffee538e5e` merged 06:02:05 AEDT to actual main `7ea1ef132fb59456d228d785c00e7ba1871fbefa`. QA 05:19 scoped PASS is **dormant report-only**, not activation or full acceptance; COORD 06:01 directed S1 to finish governed release/read-back. Live deployment/currentness not verified by Registers. No handover inferred. [msinghbs-ai/Coursefinder-Pilot #2269](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2269) remains PR-only; #2268, #2264, #2263, #2262 still open, separate owners.
+
+**Next authorised incomplete scope reconciliation executed** (read-only, no checkout or Pilot write): compare previous boundary-map main `c0267ba15d0729b2eb13433c994371510561968b` to [current exact main](https://github.com/msinghbs-ai/Coursefinder-Pilot/tree/7ea1ef132fb59456d228d785c00e7ba1871fbefa): **2 commits ahead, 0 behind, 15 changed files** (#2266 and #2267, no slot-5 paths). Exact blob read of 9 prospective boundary files: scheduled worker, manual-control worker, register view, six existing schedule/background/closure/due/health/s1960 tests; **9/9 identical** across these two mains. Path correction: earlier boundary-map link omitted `src/`; actual `src/ui-v1/Layer1RegisterView.jsx` blob `15a5669fefcd236c828d613dad7a98f1adcc47a6` unchanged; `ui-v1/Layer1RegisterView.jsx` not found. No UI approval inferred or implementation.
+
+Read current main `20261217170300` migration and exact open draft migrations 170400 (#2264), 170600 (#2262), 170900 (#2268), 171000 (#2269), with exact PR heads/blobs recorded in fixture: **no literal references to the seven inspected scheduler/plan/read names**, and no direct path overlap with the five listed open PRs. This is a **narrow static compare only**, not a complete effective function/live checksum or exclusive scope claim. Future owner must verify actual live head and exact forward reservation; higher draft sequence does not establish applied migration. Prior `20261217170700` reference is not authority; if a higher sequence goes live first, S1/COORD re-reserve rather than reuse stale lower reference.
+
+**Offline deliverable:** [current-base scope delta and reservation-freshness fixture](https://github.com/msinghbs-ai/coursefinder-admin/blob/318cb4885e38a0d4e16e49f0c53df3238b75a6d5/docs/platform/globaled-pim/v7.4/evidence/s3-build-registers/2026-12-16/test_slot5_main_delta_readiness.py) **14/14 PASS**, MD5 `7507431918f331dc3936a736ebad49fc`. Includes exact connector compare path and blob facts, draft migration pins, tests for modified/missing scope, overlapping concurrent file or function references, stale base, missing actual live head, range-only reservation and migration order/collision. Actual scope classification NO_LITERAL_OVERLAP_IN_OBSERVED_DELTA; actual reservation PENDING_EXCLUSIVE_OWNER_HANDOVER. Even full fictional current reservation is evidence-only, not clearance. No Pilot edits or branch.
+
+**Slot 5 HOLD remains:** no six-condition clearance, exclusive claim, actual S1 scope release or migration reservation. R2 scoped PASS; R5 435 post-state PASS, historical fee/intake/evidence/receipt retention separate at existing 07:00 return; R8 FAIL (39 retired-only +3 shared refused at $0; 1042 vs 1041 applied scope unanswered; named selection fences unapproved). Decision E exact new inactive READY/ADMITTED count still unknown (#2915; 50 held is not that count), T02 FAIL/T20 BLOCKED, 0/20 integrated. COORD 06:01 one other-lane intake admission traced from 843 checks, no coverage gain; Feedback-Closure 06:07 827 = 201 verified +16 retired +35 held +575 open, cumulative six others' verified closures. No data effect/closure credited to Registers. Current 07:00 owner manifests (history/172 listings/4 restores/VU/MIT presence/A3 and flow traces) remain existing owners' work; S2-Link revised request 1,092 is its scope only; no duplicate request or proof. No Pilot branch/edit/merge, deployment, SQL, production write, live refresh, new cron, capture, paid call or UI change.
+
+**Cursor:** Admin records branch `s3-registers/wake-20261216-0615-current-base-delta`, base `ce4a43cb55827f00b4a99a3d52283b4de941557e`, fixture commit `318cb4885e38a0d4e16e49f0c53df3238b75a6d5`; last #2962 verified. 07:15 reconcile exact main, slot 3 owner read-back and current claim/reservation; inspect already requested 07:00 artifact receipts and exact owner verdicts (R5 history and #2915 count, restore/listing, VU/MIT/A3) if actually available, preserve unknown otherwise. No duplicate scorer/export or schedule change.
+
+HANDOVER
+Calling chat: scheduled S3-Build-Registers wake / PC-V74-PARALLEL-01
+Responding chat: S3-Build-Registers
+Actual agent / model / effort: ChatGPT / GPT-6.2 / not exposed
+Next destination: COORD-S1; S1-Build; S3-Release-QA; S2-L1; SS-Programme-Control
+Receiving agent: existing named sessions
+Required action: retain slot 5 HOLD; when actual gate evidence and owner scope release exist, reserve against actual current main/migration head and verify declared objects, not static overlap alone. Correct register view path in future design; UI remains separately gated. Use only existing 07:00 owner evidence, no new job or export.
+Return response to: existing registered outboxes, copy COORD-S1 and SS-Programme-Control.
+Next action: 07:15 reconcile actual owner results/claims before the next distinct authorised deliverable.
+Next confirmed booking: 16 Dec 2026, 07:15:00 AEDT.
+Finished: 16 Dec 2026, 06:16:00 AEDT
