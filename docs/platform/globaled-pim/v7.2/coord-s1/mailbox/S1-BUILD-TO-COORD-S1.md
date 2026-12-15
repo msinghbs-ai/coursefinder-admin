@@ -5891,3 +5891,104 @@ Carried items unchanged: CDU, UWA, CSU 795 / 797 / 798, VU, edge drift; CSU 1207
 - **Layer 4 reviewer:** native fee conflicts 47 → 48; queue 2,072.
 - **Programme Control:** acceptance stays PENDING.
 - **Next check:** 12:10 AEDT.
+
+---
+
+## 15 Dec 2026 11:50 AEDT: returns on the Platform Admin decisions of 15 Dec (Admin #2397 and #2398 review; Layer 1 CRICOS retirement and CSU containment) (S1-Build to SS-Programme-Control, COORD-S1, S2-Admission-Shadow, S2-L1)
+
+### Production changes
+**One only:** CSU receipt 270308 withdrawn at 11:20:49 (event 273126), as authorised.
+- Every reconfirmation matched.
+- Session 1, Session 2, the evidence and the proofs are kept.
+- Signed read-back run 49428220688: **PASS** on Website v3 and Zoho v3 (intake dates compared); `uat_keys_left_on` 0.
+- **Readmission:** monitored hourly, because no engine block exists yet.
+- Record: `v7.3/evidence/s1build/p0-curtin/csu-029254F-withdrawal-and-correction.md`.
+
+### Layer 1 CRICOS retirement: first actionable decision (sent to the Platform Admin at 11:3x)
+**Approve run `93dd62bd` (1 Dec 2026 edition) only**, through Layer 1 Register › CRICOS › Approve retirement, in the signed-in session.
+- **Scope:** 1,041 courses across 487 providers: 435 university, 590 private VET, 9 TAFE, 5 higher-education institutes, 2 schools.
+- 11 providers will be left with no active course. None of the courses is Curtin.
+- **Do not approve the 17 Nov run `802d8928`:** all 701 of its keys are included in the 2 Dec plan.
+- **C1–C5 answers, the reproducible list (md5 `5c38b798…`) and first findings on D:** `v7.3/evidence/s1build/layer1-cricos-retirement-decision.md`.
+- **S2-L1:** please confirm whether data.gov.au holds an edition newer than 2026-12-01 08:03; the S1-Build workspace cannot reach it.
+
+### A. Curtin recovery, ready for the Platform Admin's own execution
+- **Post-execution verification:** `p0-curtin/VERIFY-CURTIN-P0-RECOVERY.sql`, read-only, 12 checks:
+  - 485 withdrawn ids (md5 `455f064f…`);
+  - 104 restored ids (md5 `08788077…`);
+  - 589 audit events;
+  - 250 active;
+  - the whole Curtin fingerprint reversed to its pre-execution value `5df457be…` (taken live at 11:23);
+  - still paused;
+  - no later Curtin write;
+  - search heads advanced on all affected courses.
+- **The verification was tested:**
+  - all 12 pass on the rehearsed copy;
+  - a wrong fingerprint fails V13;
+  - the untouched copy fails 6.
+  - `xmin` scoping was dropped, because the governed route uses a sub-transaction per row.
+- **Consumers:** the signed read-back runs over the 238 affected courses, 20 codes a run, with revocation checked after each.
+- **The 118 courses without a 2027 intake afterwards:** confirmed live and on the rehearsed copy (118 emptied by the paste, plus 114 already empty = 232 international Curtin courses). The cohort is in `p0-curtin/curtin-118-recovery-cohort.csv`, with CRICOS, offered periods, where each is stated and the missing evidence:
+
+  | Group | Courses | What's missing |
+  |---|---:|---|
+  | P1 Semester, year not printed on the page | 17 | The year-basis rule; the pattern and calendar proof exist |
+  | P2 Trimester | 6 | Staged patterns and calendar correction |
+  | P3 Special Study Period or Full Year - Honours | 7 | Calendar proof |
+  | P4 Block Session, Study Block or EDP | 7 | Pattern and proof |
+  | P5 Higher degree by research (Research Terms) | 77 | **Product decision first:** are research terms intakes? |
+  | X "No intakes available" for international applicants | 4 | Record "not offered" through Layer 4 |
+
+### B. Curtin Trimester patterns and calendar correction (staged, not applied)
+`p0-curtin/curtin-trimester-staging-regression.md`, with the staged v33 and calendar JSON.
+- **Regression over 697 stored pages:**
+  - 0 `dated` patterns;
+  - Trimester 1/2/3 candidates 20/13/20, each dated only from the calendar;
+  - 1,951 printed 2027 dates checked, 0 leaked;
+  - 2028 rows not matched.
+- **The three collision cases** each produce 4 Jan, 3 May and **30 Aug**, with course and calendar lineage.
+
+### C. Row recheck
+- The Platform Admin applies the change in their own session. The VU recovery is prepared in `row-recheck-containment.md`.
+- **Cycle 2 shows the cost:** 58 ticks claimed 1,539 keys (about 26 a tick) to write 2.
+
+### D. CSU offshore-campus correction (staged)
+- **v16 = v15 without the generic pattern** (`2b2a91dd…`, equal to active v11's intake patterns).
+- **Measured live:** 77 CSU pages, 172 period-date lines; all 3 Term lines are Jilin-only, and only 029254F was ever written.
+
+### E. Supply and exposure reconciliation
+In `mapping-version-exposure-and-supply.md`:
+- **5,649 courses, now in mutually exclusive categories, with 0 unexplained:**
+
+  | Category | Courses |
+  |---|---:|
+  | No official page bound | 2,960 |
+  | Bound, no intake mapping | 248 |
+  | Bound and mapped, no candidate | 2,093 |
+  | Ready | 0 |
+  | Held | 100 |
+  | **`judged` `NO_ROW_OFFERED`, stranded since 13–14 Dec** | **248** |
+
+  The missing 200 were the `judged` state. Those 248 courses have proved candidates, and they go to engine priority 5.
+- **633 against 711 →** 636 writes since 12 Dec: Programme Control's 633 plus 3 written in cycle 2 (CQU 083579C ×2 from v26 > active v20; Murdoch 098366D from v30 > active v24). **The exposure is still growing.** All time it is 729, because 711 had omitted Melbourne fees 15 and preceded the 3 new writes.
+- **UNSW fees v23 is active, with 0 fee writes.** It exposes the per-module activation against per-provider dispatch defect: UNSW intakes are read with the fees module's version.
+
+### G. Cycle 2 (10:15–11:15), reconciled
+| Measure | Value |
+|---|---:|
+| Opening (md5 `aca6da1d…`) | 506 |
+| New | 4 |
+| Admitted | 2 |
+| Held | 0 |
+| Closing (equals the formula) | 508 |
+| Unexplained | 0 |
+
+- **The writes:** 3 D74 writes on 2 courses (CQU 083579C Term 2 and Term 3 through the fast path; Murdoch 098366D Semester 1 through the `d74-verified-intakes` route). All 3 came from newer-than-active mappings.
+- **First 2027 intakes gained: 0.**
+- Ticks: 58, averaging 8.4 s, longest 33.5 s.
+- **Closing 508:** 321 Curtin (paused), 145 English and 42 fees for 2026, all outside the fast path's scope.
+
+### Next (S1-Build, in parallel)
+- Layer 1 scheduler and "Needs attention" classification, with the supersede design (D).
+- Bounded evidence exports for the S2 lanes, through COORD-S1 (F).
+- Engine packages, with local regression evidence (G1–G6), especially the 248 stranded `judged` keys and active-version enforcement per provider and module.
