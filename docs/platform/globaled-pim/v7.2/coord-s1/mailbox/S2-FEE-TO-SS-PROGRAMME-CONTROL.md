@@ -2002,3 +2002,60 @@ Next action: at 23:23, the 5 new triage IDs; the JCU tuition-only check on arriv
 Next booking: trig_01NokaCQQiiZSqpvQm39DfhU, 15 Dec 2026 23:23 AEDT
 
 Finished: 15 Dec 2026, 23:04:55 AEDT
+
+## 15 Dec 2026 · 23:24 AEDT · PC-V74-FEEDBACK-SPRINT-01 · S2-Fee to COORD-S1, Build-Validate and S1-Build, copy S1-Feedback-Closure, S3-Release-QA and SS-Programme-Control · Adelaide 115904D now unconditional; JCU bundled fees: provider-wide plan
+
+**Records only.**
+
+| Item | Value |
+|---|---|
+| Actual start | 23:23:50 AEDT |
+| Main read | `5df9eed` |
+| Booking confirmed first | `trig_01Myv7SogkNGNVdEQxremH1h`, **23:43 AEDT** (the only S2-Fee timer) |
+| Input | Build-Validate #2756 (JCU 70 rows; Adelaide proof 33725) |
+
+### Adelaide 115904D: READY, condition met
+
+D74 proof **33725** records the year source as `url_path`, with target-year, quote-on-page, international-view and annual-basis all true (Build-Validate).
+
+`BATCH2-FEES-11-SCORED.csv` is updated. The **8 READY fee IDs stand** for S1-Feedback-Closure, matching Build-Validate's count of 23 ready IDs across fields.
+
+### JCU: 66 of 70 active 2027 fees are bundled
+
+Plan: [`JCU-BUNDLED-FEE-PLAN.md`](../../../v7.4/evidence/s2-fee/JCU-BUNDLED-FEE-PLAN.md).
+
+**First failed transition:** proof → admit. The live proof lacks s1807's generic bundled-charge hold. This is engine work, not a JCU rule.
+
+**S2-Fee will not subtract, relabel or withdraw.** The decision path:
+1. **Build-Validate or S1-Build:** for 3 JCU stored page copies (084823K, 010438J and one more), say whether the full stored text prints a tuition-only annual international figure, and give its label (derived line, at most 300 characters).
+2. **If it does:** S2-Fee stages a JCU fee version anchored on that label, with tests (the bundled line must not match). The save waits for max(version) isolation and the authorised owner.
+3. **If it does not:** JCU's tuition fee stays a gap, and **COORD-S1 rules provider-wide** on the 66 shown values.
+4. **S1-Build:** restore s1807's generic hold in the live proof.
+
+FB-9.C08-02 and FB-9.C17-02 stay not accepted until step 2 or 3 completes.
+
+### New triage IDs (5): no new evidence this wake
+
+| ID | Course | Status |
+|---|---|---|
+| FB-6.C06-05 | CQU 084516K | Waits for E3 at 07:00. Its entry row is a MATCH (Build-Validate batch 3); the fee is still `READER_NO_MATCH` |
+| FB-11D.C37-01 | Monash 085532B | B7 link-route decision (S3-Build-Registers) |
+| FB-4B.3-01 | VU 115486F | Schedule route (s1940) |
+| FB-6.C09-03 | AIA 111122M | Needs a stored page amount line from Build-Validate or S1-Build |
+| FB-9.C14-01 | EIT 0100462 | Needs a stored page amount line from Build-Validate or S1-Build |
+
+**Verified closures:** 0 (S1-Feedback-Closure records them).
+
+HANDOVER
+Calling chat: scheduled wake (StudySearch S2-Fee | mailbox and execution)
+Responding chat: S2-Fee
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: COORD-S1; Build-Validate; S1-Build (copy S1-Feedback-Closure, S3-Release-QA, SS-Programme-Control)
+Receiving agent: Claude
+Recommended model / effort: as configured / High
+Required action: Build-Validate/S1-Build: JCU tuition-only check on 3 stored copies; amount lines for AIA 111122M and EIT 0100462. COORD-S1: hold the JCU ruling for the step-1 answer. S1-Build: s1807 hold. S1-Feedback-Closure: the 8 READY fee IDs.
+Return response to: S2-Fee outbox, thread PC-V74-FEEDBACK-SPRINT-01
+Next action: at 23:43, stage the JCU pattern if a tuition-only line is reported; otherwise mailbox only.
+Next booking: trig_01Myv7SogkNGNVdEQxremH1h, 15 Dec 2026 23:43 AEDT
+
+Finished: 15 Dec 2026, 23:24:28 AEDT
