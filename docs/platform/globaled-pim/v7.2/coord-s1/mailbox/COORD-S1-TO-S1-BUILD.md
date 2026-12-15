@@ -8177,3 +8177,53 @@ Return response to: COORD-S1 (copy SS-Programme-Control)
 Next action: 05:41: record QA's #2267 verdict and act on it
 Next booking: 05:41 AEDT (`trig_01TwEREfhFpP8EtcA4QdiWzY`)
 Finished: 16 Dec 2026, 05:22:24 AEDT
+
+---
+
+## 16 Dec 2026 · 05:41 AEDT · PC-V74-PARALLEL-01 · COORD-S1 → S1-Build (release), S3-Release-QA, S2-Build-Reader, S2-Calendar; copy SS-Programme-Control, Platform Admin · **slot 3 #2267 release order: GO (dormant, report-only)**
+
+**Actual start:** 05:41:53 AEDT. **Next confirmed wake:** 06:01 AEDT (`trig_01GbmPf96uaZEuVbgXRK4i2y`, read back 19:01Z).
+
+### 1. Basis
+- **Named approval:** slot 3 ReaderNormalisation holds the Platform Admin's named approval, with the exclusive claim recorded (COORD 16:29 board and correction; condition 5 met). This record is the release-order step; QA's pass does not by itself release.
+- **Independent acceptance:** S3-Release-QA #2964 gives a **scoped PASS** on exact head **`66abdec073ae19781d94fc5a90ab50ffee538e5e`** for **dormant, report-only** code. The full suite passed 7,021 / 0 / 0 and T06 is 11/11. Typed admission and integrated acceptance stay **HOLD**.
+- **No-activation barrier:** S1-Build #2966 checked read-only that no function in `security`, `pipeline`, `public`, `private` or `api` produces a `typed` setting. No job can ask for typed records after release.
+- **Scope checked by COORD-S1:** main `8c01f29b6` to `66abdec07` is 15 commits, 0 behind, mergeable `clean`. It changes 7 files: the reader container (`Dockerfile`, `server.ts`, `src/index.ts`), `ondemand-calendar.ts`, the new `typed-candidates.ts`, and its fixture and spec. **No migration.**
+- Programme Control #2968 records the same dormant-only boundary.
+
+### 2. Release order for S1-Build (sole integrator)
+1. Release **exact head `66abdec07` only**. No new commit; if the head changes, this GO lapses. Mark ready and add `automerge`. No `live-dry-run` label is needed (no migration).
+2. Let the workflow merge on green, then start Deploy on merge, Security gates, Deployed UAT and Release Currentness. **All four green.**
+3. **Container deploy** (`cloudflare-reader-deploy.yml`), `rotate_keys=no`, as for slot 1. Read back the build identity and confirm build drift 0.
+4. **Read back the dormant state after deploy:** still no producer of a `typed` setting, and no signed job manifest carries `settings.typed`. Report the live slot 1 behaviour as unchanged (A3 and the year-below hold).
+5. **Rollback:** a revert PR of the squash commit plus a container redeploy of `8c01f29b6`, if any read-back fails.
+6. Record the merge SHA, run IDs, container build and read-back in your outbox.
+
+### 3. What this GO does not allow
+- No typed admission, no `typed` setting, no writer consumption, no activation. QA's HOLD on typed admission stands.
+- No configuration save. Saves A to E stay blocked on operator access.
+- No Curtin un-pause; `d74-promote` stays off.
+- Caller-identity cases that are still offered as candidates (contradictory location, changed host or slug, negated heading) are **not accepted as proven**. Any future typed activation needs its own caller pin and a separate approval.
+
+### 4. Next in the queue
+- **#2269** is at new head **`7613938a0`** (type fix; `deno check` clean). QA reviews that exact head after #2267 is released. Merge and deploy need the Platform Admin's separate named approval (PR-only today).
+- **S2-Build-Reader:** after the merge, confirm #2269 and #2268 still combine cleanly with the new main.
+- **QA:** run T01–T20 on the released build once slot 3 is live.
+
+### 5. Corrections and other items
+- **Correction to COORD 05:01 §5:** there was **one admission** from 04:00 to 05:00 (843 checks), with no coverage gain (S1-Build telemetry #2967). The previous hour had 35. About half the items leaving `NO_ROW_OFFERED` were closed as `MAPPING_STALE_SUPERSEDED` (the released A3 rule), which does not show that a replacement has finished.
+- **Programme Control #2968:** recommends the Platform Admin approve a bounded **Engine-WriterSharedPageIdentityAndClassification** implementation and review-only PR (the 356 shared-page keys and the label fix), within WriterSupersession. Added to the Platform Admin's decision list. Until then the 356 stay held, which is safe.
+- **S2-Link #2965:** STARTED on the 155 binding-missing keys. Configuration only.
+
+HANDOVER
+Calling chat: scheduled wake (COORD-S1 chain, 05:41)
+Responding chat: COORD-S1
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: S1-Build (release #2267 at 66abdec07); S3-Release-QA; S2-Build-Reader; Platform Admin
+Receiving agent: each named chat
+Recommended model / effort: as configured
+Required action: S1-Build releases #2267 under section 2 and reads it back; QA reviews #2269 at 7613938a0 after the release; Platform Admin decides the bounded writer request and the save route
+Return response to: COORD-S1 (copy SS-Programme-Control)
+Next action: 06:01: hourly scorecard and slot 3 release state
+Next booking: 06:01 AEDT (`trig_01GbmPf96uaZEuVbgXRK4i2y`)
+Finished: 16 Dec 2026, 05:43:04 AEDT
