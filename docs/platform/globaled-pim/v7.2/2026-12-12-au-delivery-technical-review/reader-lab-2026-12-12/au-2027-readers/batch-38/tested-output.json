@@ -1,0 +1,72 @@
+{
+  "batch": "38",
+  "target_edition": 2027,
+  "contracts": {
+    "field_candidates_v1_md5": "df70f574dd705c5ba97750f5e19d50e4",
+    "extra_candidates_v1_md5": "8ef0335ea3f4103f2011793b2b67fa68",
+    "fee_proofs_v2_md5": "d99f71d8b770c4b453e590c45f162435",
+    "intake_candidates_v1_md5": "c8d5d8a9bfb18ca3234f255222d51221",
+    "intake_proofs_from_candidates_v1_md5": "b215624f280e3ce74abe7ce27ca09119",
+    "job_mapping_active_v1_md5": "b140ee6ef115fc255f182832a76fd54f",
+    "job_mapping_qualified_module_v1_md5": "d849d4117db38c0775da5deea416adf5"
+  },
+  "feed_results": {
+    "field_pairs": 20,
+    "english_pairs": 10,
+    "english_active_qualified": 0,
+    "fee_pairs": 10,
+    "fee_active_qualified": 9,
+    "fee_filled_rows": 131,
+    "fee_held_rows": 17,
+    "intake_pairs": 10,
+    "intake_filled_rows": 118,
+    "intake_held_rows": 154,
+    "intake_zero_row_pairs": 1,
+    "deadline_pairs": 20,
+    "deadline_active_qualified": 0,
+    "writer_positive_rows": 0
+  },
+  "held_evidence": {
+    "griffith_fee": {
+      "evidence_ids": ["0da72d1d-910c-446a-8701-6a8f3cc21a68"],
+      "sha256": ["edbb730dd239f900b425246af1df8d059a306de5a24237c6977615be9e2f239b"]
+    },
+    "divinity_fees": {
+      "evidence_ids": ["06095837-0c18-4642-953b-5007f8f4a8a1","094b5e08-2720-43f7-b386-9179b95ff927","1d41141b-19e4-4f17-b310-e70bf09f7b8d","288a8d5b-47b9-47b4-99f8-39110b122766","3044b06c-b20f-414a-ac80-5fb78556a255","46b2dd22-861e-4f4c-bfda-5a44b8238ad6","51dbe56e-0619-4a51-8609-eec8a230d8cb","7503cc66-dc56-40f9-96dd-b9ae0f128884","b45c20e7-161d-4c30-8446-c617c8310460","defa019e-af65-4095-9e67-c784cd01fdad","e5e6ce7e-cb33-437c-a369-f8d4239223d4"],
+      "cohort_sha256": "63a4138656a495cac218e00c07fc6ff1f3508f88f8cca294675a7bde497f991d"
+    },
+    "wollongong_fee": {
+      "evidence_ids": ["b87594e2-fb2d-4e21-a343-bd2edec85c39"],
+      "sha256": ["99a82d62b96bffdb9367b36098cc09e4d7bee185b6b165a96f720472f4481ee4"]
+    },
+    "uq_college_fees": {
+      "evidence_ids": ["48f1ff9d-5ecc-41b8-b67a-65255946dd73","6af97581-df6c-4163-abd6-c6aab7459797","badfa8c6-96e1-499a-beda-59f1175d98c4","f5aaa430-9fa3-4e29-8225-597f709c94d3"],
+      "cohort_sha256": "7fe69c7981fa15d68fc0c7013dacc82682259360af54b5a7866387a3a84112a5"
+    },
+    "sae_intakes": {
+      "evidence_ids": ["0426e6b7-ae12-4646-abac-50c3bdc3e1e2","09c614da-9019-41ee-a45a-ec97476e57b5","0d578b31-8f25-4115-a337-2532a9f59398","27d677a0-a6aa-417a-9b57-0ee9af018177","459eb171-beb4-4f99-96c4-f0a64eeadd30","52591ce8-edb5-41c6-aa35-758cec47a872","67371079-541e-4352-82ff-31262c320d39","79e8cb62-0e14-4148-bab9-c422c65dbf8a","93cf7f73-0586-47f3-86b2-ce603d27dab0","9a6741d3-a4c6-4ce4-bfd6-0949b31bd6cd","a8a3a831-ff18-47ac-b5b5-465870392a41","cfe9ed64-2b6c-4944-8984-f638a71da9ef","ef7e1e0c-498b-49f2-a2a7-05ef68d1c4ed","eff1187d-4598-4eea-91c7-19dd5484c5e3","f9ab3ecd-36bf-47e1-863a-45a7bc6119d9"],
+      "cohort_sha256": "e542014a018abca48e50d79209b331e55185ab040fa53c0fb8bea7aa6afb9d29",
+      "distinct_courses": 15,
+      "distinct_campuses": 5,
+      "start_dates": ["2027-02-08","2027-05-31","2027-09-20"]
+    },
+    "unimelb_intake": {
+      "evidence_ids": ["82bf01d3-e26f-4874-9895-23e06fc87b61"],
+      "sha256": ["29845976502123615d05a74ebba3ea87aee316b1216601f1d0d05c61ff67d5e2"]
+    }
+  },
+  "concurrent_claim": {
+    "lane": "S2-Link",
+    "state": "STARTED",
+    "keys": 155,
+    "link_work_performed_by_ss_programme_control": false
+  },
+  "observed_external_admissions": [{
+    "provider": "The University of Newcastle",
+    "field": "intakes",
+    "receipt_id": 285216,
+    "course_code": "032796E",
+    "created_at_utc": "2026-12-15T17:47:14.675690Z"
+  }],
+  "new_admissions_by_ss_programme_control": 0
+}

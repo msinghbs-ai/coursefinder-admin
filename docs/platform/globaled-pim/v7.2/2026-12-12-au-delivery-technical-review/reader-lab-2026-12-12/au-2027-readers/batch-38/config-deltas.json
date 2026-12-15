@@ -1,0 +1,11 @@
+{
+  "batch": "38",
+  "target_edition": 2027,
+  "review_branch_baseline": "f120ba1c96a8e63e897b16bdde3405693dd06bcb",
+  "pilot_baseline": "8c01f29b6f4d2e7b5fcbc75a8c1d83712d63f5ec",
+  "service_compatible_provider_deltas": [],
+  "integration_actions_requested": [],
+  "decision": "CLOSE_OUT_NO_CURRENT_NON_OVERLAPPING_WRITER_POSITIVE",
+  "resume_on_material_dependency_change_only": true,
+  "live_mutations": 0
+}

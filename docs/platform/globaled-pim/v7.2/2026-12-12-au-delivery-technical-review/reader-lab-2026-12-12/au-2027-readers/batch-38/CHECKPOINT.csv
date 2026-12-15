@@ -1,0 +1,7 @@
+position,scope,pairs_or_rows,state,basis,next_action
+1,"field candidate feed",20,CLOSED_NO_WRITER_POSITIVE,"10 English pairs unaligned; aligned fee proofs are filled or held","Resume only on mapping, evidence, policy or proof-contract change"
+2,"intake candidate feed",10,CLOSED_NO_WRITER_POSITIVE,"118 filled; 153 protected-calendar holds; 1 binding hold; 1 zero-row job","Resume only on approved calendar, binding or current proof change"
+3,"explicit deadline feed",20,HELD_NO_ACTIVE_QUALIFIED_MAPPING,"Every current deadline pair fails active qualified mapping","Resume only when a deadline module mapping is active and qualified"
+4,"course links",155,SKIPPED_CONCURRENT_CLAIM,"COORD-S1 records S2-Link STARTED on binding-missing keys","Do not overlap; await its result"
+5,"scholarship and AER lanes",0,NO_D74_PROVIDER_DELTA_CONTRACT_IN_CURRENT_FEEDS,"Separate governed mechanisms; no compatible current candidate/proof payload exposed here","Do not invoke mutating or Layer 4 functions"
+6,"reader-building task",0,PAUSED_SUPPORTED_CLOSE_OUT,"Complete bounded pass found no current non-overlapping writer-positive pair","Wake only on material dependency change"
