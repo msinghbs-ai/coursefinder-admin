@@ -1,0 +1,43 @@
+"""S2-Link rebind register: one row per course from every binding fault routed to S2-Link.
+Usage (from repo root): python3 -I rebind_register.py <out.csv>"""
+import csv,re,sys,collections
+B='docs/platform/globaled-pim/'
+src=[]
+for r in csv.DictReader(open(B+'v7.2/coord-s1/2026-12-15/s2-link/S2-LINK-SUSPECT-ACTIVE-LINKS.csv')):
+    src.append(('S2-Link suspect (S2-Reader pack)',r['course_uuid'],r['cricos'],r['university'],r['active_link'],r['flag']))
+for r in csv.DictReader(open(B+'v7.2/coord-s1/2026-12-15/s2-reader/S2-READER-VIEW-FAILS-ON-HOST-62.csv')):
+    src.append(('S2-Reader view-fails-on-host',r['course_uuid'],r['cricos'],r['university'],r['link_sample'],'HANDBOOK_NO_VIEW'))
+fee={r['course_id']:r for r in csv.DictReader(open(B+'v7.4/evidence/s2-fee/S2-FEE-EARLIER-EDITION-BINDINGS.csv',encoding='utf-8-sig'))}
+for r in csv.DictReader(open(B+'v7.4/evidence/s2-fee/S2-FEE-DISPOSITIONS.csv',encoding='utf-8-sig')):
+    if r['first_failed_stage']=='binding':
+        e=fee.get(r['course_id'],{})
+        src.append(('S2-Fee binding',r['course_id'],r['cricos'],r['provider'],e.get('page_of_record',''),'EARLIER_EDITION' if e else 'HANDBOOK_NO_FEE'))
+for r in csv.DictReader(open(B+'v7.2/coord-s1/2026-12-15/s2-reader/S2-READER-U4-57.csv')):
+    if 'S2-Link' in r['proposed_owner']: src.append(('S2-Reader U4',r['course_uuid'],r['cricos'],r['university'],'','BINDING_MISSING'))
+U3={r['course_uuid'] for r in csv.DictReader(open(B+'v7.2/coord-s1/2026-12-15/s2-link/S2-LINK-U3-63-BINDING-CHECKS.csv'))}
+def yr(u):
+    m=re.search(r'(?:/|year=)(20\d\d)(?:/|$|&)',u); return int(m.group(1)) if m else None
+by=collections.OrderedDict()
+for s,cid,c,uni,url,f in src:
+    x=by.setdefault(cid,dict(course_uuid=cid,cricos=c,university=uni,current_link=url,sources=[],flags=set()))
+    x['sources'].append(s); x['flags'].add('EARLIER_EDITION_URL' if f=='EARLIER_EDITION' else f)
+    if url and not x['current_link']: x['current_link']=url
+out=[]
+for x in by.values():
+    u=x['current_link']; y=yr(u); fl=x['flags']
+    if 'Canberra' in x['university']: cls,own='EXCLUDED_CANBERRA','S1-Build'
+    elif 'Curtin' in x['university']: cls,own='EXCLUDED_CURTIN_PAUSED','held'
+    elif fl & {'NON_COURSE_PAGE','LEGACY_FINDER'}: cls,own=sorted(fl & {'NON_COURSE_PAGE','LEGACY_FINDER'})[0],'S2-Link; Platform Admin remediation decision'
+    elif 'BINDING_MISSING' in fl: cls,own='BINDING_MISSING','S2-Link'
+    elif y and y<2027: cls,own='EARLIER_EDITION_%d'%y if y<2026 else 'EDITION_2026','S2-Link; needs a stored 2027 own page'
+    else: cls,own='HANDBOOK_NO_VIEW','S2-Link; reader rule all.course_page_preference by its owner'
+    out.append(dict(course_uuid=x['course_uuid'],cricos=x['cricos'],university=x['university'],current_link=u,url_year=y or '',
+        class_=cls.split('_20')[0] if cls.startswith('EARLIER_EDITION') else cls,sources='; '.join(sorted(set(x['sources']))),in_u3='yes' if x['course_uuid'] in U3 else '',
+        first_failed_transition='binding',owner=own,
+        proposal='rebind to the course own current-edition international page, proven by a stored copy printing exactly this CRICOS; site map or stored link first, built address last (L4)' if not cls.startswith('EXCLUDED') else '',
+        evidence_needed='S2L-X2 item 4: stored 2026/2027 copies printing the code' if not cls.startswith('EXCLUDED') else '',proposed_binding='',verified_gain=0))
+w=csv.DictWriter(open(sys.argv[1],'w',newline=''),fieldnames=list(out[0])); w.writeheader(); w.writerows(out)
+print('sources',len(src),'distinct courses',len(out))
+print(collections.Counter(o['class_'] for o in out).most_common())
+print(collections.Counter(o['university'][:26] for o in out if not o['class_'].startswith('EXCLUDED')).most_common(15))
+print('multi-source',sum(';' in o['sources'] for o in out))

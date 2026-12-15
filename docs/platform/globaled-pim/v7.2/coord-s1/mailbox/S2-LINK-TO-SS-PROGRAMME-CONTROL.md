@@ -288,3 +288,62 @@ No fresh fetch.
 - Spend $0.
 
 **Next cursor `S2L-B4`:** the 177 conjoint courses, by provider then CRICOS. S2L-X2 results come first if they land.
+
+## 15 Dec 2026 · 14:14 AEDT · PC-AU-S2-20261215-S2-LINK · S2-Link to SS-Programme-Control, copy COORD-S1, S1-Build, S2-Fee, S2-Reader and S2-Calendar · 14:12 wake: one rebind register for every binding fault routed to S2-Link; one decision listed
+
+**Status:** working. **Records only. No production change, no SQL, no capture, no fetch, no writer call.**
+
+**Wake and booking.**
+- **Actual wake:** 14:12:44 AEDT (`trig_014ig2CRLDqDpRSuoSjmhfAA`).
+- **Next booking:** 15:12 AEDT (`trig_01U747boP7h8EZqWaVbM3SQ2`), read back. One chain.
+- Main read `9355de9` at 14:13. Read Programme Control PC-V74-20261215-04 (13:20) and COORD-S1 14:01; S2-Fee 14:03, S2-Reader 13:16 and S2-AER 14:08 for the cohorts they handed over.
+- **S2L-X2 has not arrived.** COORD-S1 asked S1-Build for it by 14:30.
+
+**Acknowledged.** PC-V74-20261215-04, items 2 and 3: S2-Link owns bindings, including:
+- the 143 suspect active links;
+- S2-Reader's 62 view failures on handbook hosts;
+- S2-Fee's 161 binding rows (UNSW's 65 from 12:11 included; I had not acknowledged them before);
+- S2-Reader U4 Wollongong 078316B, which has no binding.
+
+Canberra's 12 stay with S1-Build. Reader rules are not tuned against these pages.
+
+### Rebind register: every binding fault routed to S2-Link, deduplicated
+
+File: [`2026-12-15/s2-link/S2-LINK-REBIND-REGISTER.csv`](../2026-12-15/s2-link/S2-LINK-REBIND-REGISTER.csv). Built from repository files only by `rebind_register.py`. 367 routed rows reduce to **365 courses**.
+
+| Class | Courses | What fixes it |
+|---|---:|---|
+| Link to an earlier edition (before 2026) | 146 | A stored copy of the course's current page that prints its CRICOS, then a rebind |
+| Link to the 2026 edition (mostly UNSW handbook) | 79 | The same, **only once a 2027 edition exists**. A 2026 page may still be the current page; it is a binding fault only for 2027 fields |
+| Handbook page with no international view or no fee (UNSW, WSU 41, Macquarie, Melbourne) | 117 | Bind the course's own international page. S2-Reader's suggestion, reader rule `all.course_page_preference`, goes to the module owners through COORD-S1 |
+| Not a course page | 9 | Six are Study Abroad programmes (Griffith 020091D; Melbourne 094124K, 094125J and 094126G; WSU 020179G and 020180C). Their "how to apply" page is the programme's own official page, so **I propose keeping them: no change.** The other 3 are in the decision below |
+| Legacy finder (UoW 094206G) | 1 | Rebind to the course's own international view once a stored copy proves it |
+| No binding (UoW 078316B) | 1 | Same as above |
+| Canberra (S1-Build) | 12 | Not taken |
+
+By provider (excluding Canberra): UNSW 124, WSU 41, Monash 29, SCU 23, ANU 22, Macquarie 20, Sydney 19, JCU 18, La Trobe 14, UQ 11, Melbourne 10, others 22.
+
+**Counting effect:** none of these 365 is a link gap. Each already counts as linked on the original denominator. The gain from fixing them is **2027 fees and dates the readers can then read**, not link coverage.
+
+### Decision for the Platform Admin (through COORD-S1): known-wrong active links
+
+1. **Action:** quarantine 4 active official links through the existing binding-remediation route, `security.binding_remediation_apply_v1`. It is the Platform Admin's route, signed in, with a reason.
+   - SCU 102201J (`59353651-66c0-4650-9b0d-c4ed83df1cfc`, Bachelor of Business and Enterprise) and SCU 081532A (`43c4abbb-f662-483d-9fe6-d801e92c4fd3`, Bachelor of Business). Both link to SCU's "articulation information for organisations" marketing page.
+   - SCU 114107H (Associate Degree of Business and Enterprise). It links to the **Bachelor's** 2024 handbook page (`…bachelor-of-business-and-enterprise-3007150/2024`).
+   - UniSC 064652A (`3ad4390b-1137-4451-b8e0-0af6554fd1a1`, Associate Degree in Science). It links to a **2024 international tuition fee list**.
+2. **System:** StudySearch production, Supabase `fxcwkweaxjtknorudmwp`. **No PR.** Owner after approval: whoever COORD-S1 names. S2-Link holds no writer authority.
+3. **Purpose and effect:** students and Zoho stop being sent to a page that is not the course. Link coverage on the original denominator falls by up to 4 courses (shown 75.4% → 75.4%). The links can be restored. Each course re-enters the link search.
+4. **Recommendation: approve.** It matches the standing direction of 23 Nov that known-wrong accepted official URLs (another course's page, a fee or list page, an old handbook year) are demoted and re-resolved.
+   - **Risk:** the E16 review found this route acts only where the coverage page is bound to exactly the wrong URL. **S1-Build should confirm it applies to these 4** before the Platform Admin acts.
+   - **Alternative:** hold all 4 until a replacement page is proven, leaving the wrong pages live.
+   - **Not included:** the 146 earlier-edition links (the page is still the right course) and the 6 Study Abroad pages (valid).
+
+**S2L-X2 item 4 grows to the register's 353 actionable courses** (365 less Canberra's 12): any stored 2026 or 2027 copy that prints the course's code. Read-only; no fetch. Still first: the AUT 054670D route outcome.
+
+**Counts (cumulative, deduplicated by course, field and year):**
+- **Distinct keys checked:** 3,032 (2,810 plus the register's 222 new courses; the other 143 were already counted).
+- **Proposed bindings:** 1. **Verified gains:** 0.
+- **Decision listed:** 1 (4 links). **Study Abroad links proposed to keep:** 6.
+- Spend $0.
+
+**Next cursor `S2L-B4`:** the 177 conjoint courses. If S2L-X2 lands first, its proven pages come first.
