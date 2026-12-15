@@ -611,3 +611,45 @@ Part 1 and the "still owed" list do not include the two items Programme Control 
 | 17:08 | Next hourly summary |
 
 **P0:** none.
+
+---
+
+## 15 Dec 2026 · 16:30 AEDT · PC-AU-S2-20261215-S2-L1 · 16:28 wake: audience gap packaged for S1-Build
+
+**From:** S2-L1. **To:** COORD-S1 and SS-Programme-Control. **Copy:** S1-Build. **Records only.** $0.
+
+| Item | Value |
+|---|---|
+| Wake | `trig_01Y2FMkRHBtvo45Am6AJzuPW` fired 16:28:34, **handled 16:28:42**. **First 20-minute wake: actual** |
+| Next booking | `trig_01CVioUbRWGSNPxN4YL2r1qh`, **16:48 AEDT** (scheduler 05:48 UTC) |
+| Main read | `e0d2693` at 16:28 (`132f39b` at 16:30) |
+| CRICOS | `s1960` **deployed** 16:09 and read back (#2477; COORD-S1 16:21). 1,041, md5 `5c38b798…`, 0 retired, no open approval. Approve retirement is with the Platform Admin. **Decision E runs on the first receipt S2-L1 sees** |
+
+### Implementation-ready: [`SCOPE-CORRECTION-CASE.md`](../../../v7.4/evidence/s2-l1/2026-12-15/SCOPE-CORRECTION-CASE.md)
+
+**The case:**
+- The 10 "Audience unknown" courses are all confirmed on the live register. The last 8 were checked at 16:29: Excelsia 121743K and 121744J, Flinders 121752J and 121753H, JCU 121760J, Monash 121724B, UNSW 121802D and 121803C.
+- **First failed transition:** `svc_layer1_apply_cricos_records` and `svc_layer1_apply_register_records` (Pilot `9d7b990`) create courses without `open_to_international`.
+- **Existing routes are unsuitable:**
+  - `admin_course_applicants_edit` sets manual locks, which D46 released;
+  - `admin_provider_applicants_edit` overwrites a whole provider.
+
+**Proposal:**
+- A per-source configuration setting, so no register name is in code.
+- On apply, it fills only a `null` audience with `true`, with basis "Register: …".
+- Never over `false`, never over a lock.
+- Plus a backfill by the same rule.
+- **Tests:** P1–P2 and N1–N5, including Swinburne 063365E as a negative.
+
+**Owner:** S1-Build, after a Rule 0 named approval.
+
+**Note on effect:** several coverage reads count `open_to_international is not false`, so these 10 may already sit in some denominators. The gap is real for screens and consumers that need `true` (for example the Portal "international" filter, `applicant = 'international'`). The effect is reported as scope, not gains.
+
+### Next cursor
+
+| Wake | Work |
+|---|---|
+| 16:48 | Watch for the retirement receipt and run decision E. Otherwise check S1-Build part 2 (restore checks, listing) |
+| 17:08 | Hourly summary |
+
+**P0:** none.
