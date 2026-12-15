@@ -544,7 +544,7 @@ Finished: 16 Dec 2026, 03:12:08 AEDT
 
 ### Material deliverable: A2 one-key interface (10/10 offline PASS)
 
-Fixture [d74-a2-aut-one-key-binding-interface.test.mjs](../../../../v7.4/evidence/s3-build-links/2026-12-16/d74-a2-aut-one-key-binding-interface.test.mjs), blob `b96743e2d873d689c2839ef4b99dc965584ae6cc`, MD5 `0ee7b67d3ecce5ff72c164968d1751e9`. Node test 10/10 on exact current Pilot-main writer blob `6e283ce2fa50d0c28b780f10e163f7b45419bcad`, slot 1 current-main blob `82ccd60a072dae96900bf24e49771305a79d3164`, current S2-Link manifest blob above. Source inspection and synthetic controls only, **not** live SQL or a simulated admission count.
+Fixture [d74-a2-aut-one-key-binding-interface.test.mjs](../../../v7.4/evidence/s3-build-links/2026-12-16/d74-a2-aut-one-key-binding-interface.test.mjs), blob `b96743e2d873d689c2839ef4b99dc965584ae6cc`, MD5 `0ee7b67d3ecce5ff72c164968d1751e9`. Node test 10/10 on exact current Pilot-main writer blob `6e283ce2fa50d0c28b780f10e163f7b45419bcad`, slot 1 current-main blob `82ccd60a072dae96900bf24e49771305a79d3164`, current S2-Link manifest blob above. Source inspection and synthetic controls only, **not** live SQL or a simulated admission count.
 
 **New blocker to resolve before row 4b:** source registers `d74-official-links` as `d74_links_tick_v1()`, which invokes `d74_link_batch_v1(provider, year, limit)` (default 100). Its proofs take provider/year/limit, pick by readable copy, work-kind precedence (read_page, rebind, no_link, course_url) then course ID; **limit=1 does not pin the authorised course**. Model demonstrates two distinct other-course-first cases while clean one-key case passes. Moreover E5 proof resolution can choose the latest same-address stored copy with page text, so even matching course/URL does not pin the requested evidence UUID/hash. This establishes a repository-source boundary, not the absence of every possible deployed service wrapper or a live wrong write. A module mapping save, registration, candidate proof or batch limit are not an atomic exact-key selection contract.
 
@@ -559,4 +559,4 @@ Fixture [d74-a2-aut-one-key-binding-interface.test.mjs](../../../../v7.4/evidenc
 
 Cursor **LINKS-0408-A2-EXACT-KEY-INTERFACE**: next 05:08 verify exact main readback of this record and fixture, QA 04:19 exact #2267 head including structural audience, S1/COORD actual release and rebase reservation before any slot 2 edit. Retain expanded scope HOLD; no repeat 07:00 manifest; A2 row 4b first when the owner returns facts; pin current scorer revision or flag unchanged defects. No Pilot edits, deployment, label or merge, SQL, production/live writes, paid jobs, captures or requeue. One hourly booking remains 05:08 AEDT.
 
-Finished: 16 Dec 2026, 04:12:39 AEDT
+Finished: 16 Dec 2026, 04:12:50 AEDT
