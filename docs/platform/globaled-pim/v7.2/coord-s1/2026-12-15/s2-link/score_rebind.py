@@ -10,6 +10,9 @@ Accepted export shapes:
       [, prints_own_cricos][, view][, audience][, active_lock][, key_id][, job_id][, ordinal][, field][, year]
       [, current_link_url][, current_link_status][, current_link_evidence_id]
       In the flat shape prints_own_cricos must be an explicit yes: blank or anything else never passes.
+Revision 3 (16 Dec 06:5x, after Programme Control #2994): a blank view and audience is HOLD_AUDIENCE_UNPROVEN, never a pass;
+  any query value dom/domestic/local (any key) or a /domestic path is domestic; the capture date must be a real calendar date
+  between 2026-01-01 and 2026-12-31; EVERY 20xx year token anywhere in the URL (path or query) must be 2027; a blank page_host fails.
 Revision 2 (16 Dec 06:2x, after S3-Build-Links #2975 counterexamples). A PASS now also needs:
   explicit own-code yes; exactly one code printed; an evidence id; a 64-hex sha256; a capture date on or after 2026-01-01;
   the URL host AND the supplied page_host both on the provider's own domain; no edition year other than 2027 in the URL;
@@ -18,7 +21,7 @@ Revision 2 (16 Dec 06:2x, after S3-Build-Links #2975 counterexamples). A PASS no
   A flat row whose course already has an ACTIVE link to the same URL is LINK_STATE (not a new binding): it goes to S3-Build-Links.
   Key identity (key_id, job_id, ordinal, field, year) and link status are carried to the output row unchanged.
 Provider own domains are derived from the 15 Dec planning pack (most common registrable domain of each provider's own links)."""
-import csv, json, re, sys, collections, glob
+import csv, json, re, sys, collections, glob, datetime
 PACK = 'docs/platform/globaled-pim/v7.4/evidence/au-dispatch/2026-12-15/'
 def regdom(h):
     h = (h or '').lower().split(':')[0]
@@ -32,8 +35,10 @@ for f in glob.glob(PACK + 'S2-*.csv'):
             if r.get(k): own[r['Provider UUID']][host(r[k])] += 1
 OWN = {p: c.most_common(1)[0][0] for p, c in own.items()}
 NOT_COURSE = re.compile(r'/subject/|/units?/|/news/|how-to-apply|course-fees|/fees|tuition-fee|articulation|future-students|pathway-to-university', re.I)
-DOMESTIC = re.compile(r'location=dom|students=domestic|studentType=dom|residency=domestic', re.I)
-YEAR = re.compile(r'(?:/|year=|handbook-|handbooks?/|archive/)(20\d\d)(?:\D|$)')
+DOMESTIC = re.compile(r'[?&][a-z_]*=(?:dom|domestic|local|aus|australian)(?:[&#]|$)|/domestic(?:[/?#]|$)', re.I)
+YEAR = re.compile(r'(?<![0-9])(20[1-3][0-9])(?![0-9])')
+INTL = {'international', 'intl', 'int', 'overseas'}
+TODAY = datetime.date(2026, 12, 31)
 HEX64 = re.compile(r'^[0-9a-f]{64}$')
 NO_LOCK = {'', 'n', 'no', 'false', '0', 'none', 'null'}
 YES = {'y', 'yes', 'true', '1'}
@@ -57,15 +62,21 @@ def score(course, cricos, prov, page, lock, shape='flat'):
         if host(u) != dom: reasons.append('FAIL_NOT_OWN_HOST')
         if page.get('page_host') and regdom(page['page_host']) != dom: reasons.append('FAIL_PAGE_HOST_NOT_OWN')
     if str(page.get('n_codes')) != '1': reasons.append('FAIL_CODES_PRINTED_%s' % page.get('n_codes'))
+    if shape == 'flat' and not (page.get('page_host') or '').strip(): reasons.append('FAIL_PAGE_HOST_MISSING')
     if not (page.get('evidence_id') or '').strip(): reasons.append('FAIL_NO_EVIDENCE_ID')
     if not HEX64.match((page.get('sha256') or '').strip().lower()): reasons.append('FAIL_SHA256_INVALID')
-    cap = (page.get('captured_at') or '')[:10]
-    if not re.match(r'^\d{4}-\d{2}-\d{2}$', cap) or cap < '2026-01-01': reasons.append('FAIL_CAPTURE_DATE')
-    m = YEAR.search(u)
-    if m and int(m.group(1)) != 2027: reasons.append('FAIL_EDITION_%s' % m.group(1))
+    try:
+        cap = datetime.date.fromisoformat((page.get('captured_at') or '')[:10])
+        if not (datetime.date(2026, 1, 1) <= cap <= TODAY): raise ValueError
+    except ValueError:
+        reasons.append('FAIL_CAPTURE_DATE')
+    for y in sorted(set(YEAR.findall(u))):
+        if y != '2027': reasons.append('FAIL_EDITION_%s' % y)
     if DOMESTIC.search(u) or (page.get('view') or '').strip().lower() == 'domestic' or (page.get('audience') or '').strip().lower() == 'domestic':
         reasons.append('FAIL_DOMESTIC_VIEW')
     if NOT_COURSE.search(u): reasons.append('FAIL_NOT_COURSE_PAGE')
+    v, a = (page.get('view') or '').strip().lower(), (page.get('audience') or '').strip().lower()
+    if 'FAIL_DOMESTIC_VIEW' not in reasons and not (v in INTL or a in INTL): reasons.append('HOLD_AUDIENCE_UNPROVEN')
     if reasons:
         return ('HOLD' if all(x.startswith('HOLD') for x in reasons) else 'FAIL'), ';'.join(reasons)
     cl, cs = (page.get('current_link_url') or '').rstrip('/'), (page.get('current_link_status') or '').strip().lower()

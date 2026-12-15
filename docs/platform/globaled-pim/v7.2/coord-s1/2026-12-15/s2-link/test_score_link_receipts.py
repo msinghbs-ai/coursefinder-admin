@@ -12,5 +12,19 @@ for rid, e in exp.items():
            g['read_state'] == e['expected_read'], g['revision_repeat'] == e['expected_repeat'])
     good = all(res); ok += good
     print('ok  ' if good else 'FAIL', e['case'], g['url_verdict'], g['register_effect'], g['read_state'], g['revision_repeat'])
-print('%d/%d pass' % (ok, len(exp)))
-sys.exit(0 if ok == len(exp) else 1)
+# Direct url_verdict checks for the Programme Control #2994 residuals (revision 3 alignment)
+sys.dont_write_bytecode = True
+ns = {'__name__': 'slr_test'}
+src = open(D + 'score_link_receipts.py').read().split('def main(')[0]
+exec(compile(src, 'score_link_receipts.py', 'exec'), ns)
+UNSW = '22657140-1cb0-4fa7-91df-90518ea8b35b'
+direct = [('V-QUERY-YEAR-2026', 'https://www.unsw.edu.au/study/postgraduate/a?year=2026', 'FAIL_EDITION_2026'),
+          ('V-AUDIENCE-DOMESTIC', 'https://www.unsw.edu.au/study/postgraduate/a?audience=domestic', 'FAIL_DOMESTIC_VIEW'),
+          ('V-DOMESTIC-PATH', 'https://www.unsw.edu.au/domestic/postgraduate/a', 'FAIL_DOMESTIC_VIEW'),
+          ('V-EDITION-2028', 'https://www.unsw.edu.au/study/postgraduate/2028/a', 'FAIL_EDITION_2028')]
+for case, u, want in direct:
+    v = ns['url_verdict'](UNSW, u); good = want in v.split(';'); ok += good
+    print('ok  ' if good else 'FAIL', case, v)
+n_all = len(exp) + len(direct)
+print('%d/%d pass' % (ok, n_all))
+sys.exit(0 if ok == n_all else 1)

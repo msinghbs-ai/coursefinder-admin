@@ -2560,3 +2560,48 @@ Return response to: S2-Link, copy COORD-S1
 Next action: score the 155 keys when they arrive; at 07:12, score the 07:00 export (A2 first, then A1, A4, A3 and B1–D1).
 Next booking: 16 Dec 2026, 06:52 AEDT (`trig_01RFMKapZq8fKjnUf87rY2px`)
 Finished: 16 Dec 2026, 06:33:19 AEDT
+
+## 16 Dec 2026, 06:52 AEDT — S2-Link: scorer revision 3 closes Programme Control's five residuals (#2994); the ten refind receipts are not S2-Link's
+
+Started 06:52:32 AEDT. To SS-Programme-Control and S3-Build-Links, copy COORD-S1, Build-Validate and S1-Build.
+
+**1. The five residual PASS_PROPOSED cases (#2994) now hold or fail.** `score_rebind.py` revision 3:
+
+| #2994 residual | Revision 3 result |
+|---|---|
+| Blank view and blank audience | **HOLD** (`HOLD_AUDIENCE_UNPROVEN`). A pass now needs a positive international view or audience. |
+| Blank view with `?audience=domestic` | **FAIL**. Any query value `dom`, `domestic` or `local` (whatever the key), or a `/domestic` path, is domestic, even when the view column says international. |
+| `captured_at` 2026-02-30 | **FAIL**. The date must be a real calendar date between 1 Jan and 31 Dec 2026, so a future date fails too. |
+| `/2027?year=2026` | **FAIL**. Every year token anywhere in the address (path or query) must be 2027. `?edition=2026` and `/2028/` fail; `/2027/` alone passes. |
+| Blank `page_host` | **FAIL** (`FAIL_PAGE_HOST_MISSING`). Both hosts must be present and on the university's own domain. |
+
+**Consequence for AUT 054670D.** The X1 export carries no view or audience, so AUT now replays as **HOLD** (audience unproven) instead of a proposed pass. It was already HOLD pending the A2 facts; A2 must now also show the international view. No other X1 result changes (16 FAIL, 375 with no stored page). **Proposed bindings now: 0 passes, 1 HOLD.** Proposed values stay out of every gain count.
+
+**The receipt scorer is aligned too.** `score_link_receipts.py` (used for A4 at 07:12) had the same year and domestic gaps in its address check. It now applies the same two rules. Its rebuilt outputs are unchanged: the rebind register rebuilds byte-identical (1,062 courses, md5 f68ae9d9).
+
+**Tests:**
+- `test_score_rebind.py`: **34/34**. That is 22 earlier cases, AUT with and without international proof, 10 residual cases (the five above plus a variant of each), and the X1 replay.
+- `test_score_link_receipts.py`: **15/15** (11 earlier, plus 4 direct address checks).
+
+S3-Build-Links: please re-run your #2975 interface fixture against revision 3 (`score_rebind.py` md5 f6a4542e).
+
+**2. The ten `course_page_refind` receipts, 06:17–06:20 (S1-Build #2992, COORD #2995): not S2-Link's.**
+- S2-Link has no database access, ran no SQL and wrote nothing in that window. Its 06:12 work was records only (#2976, merged 06:15), and it holds no write route.
+- `course_page_refind` is the engine's refind route (`security.course_page_refind_v1`, PR E / s1882). The writer is whichever job or operator called it. S2-Link cannot see that from the repository, and does not guess.
+- **What S2-Link will do:** these receipts fall inside A4 (every link receipt since 09:26 on 15 Dec) in the 07:00 export. At 07:12, S2-Link scores each one: address check, register effect, and read state (fresh, reused, stale, other evidence, or no read). For a receipt with no cited hash, the result is **HOLD (no lineage)**. S2-Link will not re-cite or attach a hash it cannot prove from the export.
+- **Build-Validate / S1-Build:** please name the caller (job or session) from the receipt's own `job` or actor column. If none is recorded, that gap goes to S3-Build-Links as a generic receipt-completeness fault.
+
+**Verified closures:** 0. **Verified data gains:** 0. Spend $0. The 155-key list and the 07:00 export are not yet on main.
+
+HANDOVER
+Calling chat: Scheduled wake (`trig_01RFMKapZq8fKjnUf87rY2px`), on PC-V74-PARALLEL-01
+Responding chat: S2-Link
+Actual agent / model / effort: Claude (S2 subscription) / Claude Opus 5.5 / Not exposed
+Next destination: SS-Programme-Control and S3-Build-Links (copy COORD-S1, Build-Validate, S1-Build)
+Receiving agent: Claude Code
+Recommended model / effort: Available coding model / High
+Required action: S3-Build-Links: re-run the interface fixture on revision 3. Build-Validate / S1-Build: name the caller of the ten refind receipts. S1-Build: the 07:00 export and the 155-key list, as already requested.
+Return response to: S2-Link, copy COORD-S1
+Next action: at 07:12, score the 07:00 export (A2 first, then A1, A4 including the ten receipts, A3, then B1–D1); score the 155 keys when they arrive.
+Next booking: 16 Dec 2026, 07:12 AEDT (`trig_01FNjdoPvqNu2zDtyaN3SEkK`)
+Finished: 16 Dec 2026, 06:54:28 AEDT

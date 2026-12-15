@@ -30,6 +30,10 @@ def host(u): return regdom(re.sub(r'^https?://', '', u or '').split('/')[0])
 NOT_COURSE = re.compile(r'/subject/|/units?/|/news/|how-to-apply|course-fees|/fees|tuition-fee|articulation|future-students|pathway-to-university|english-pathways|english-language|/forms/|info-pack', re.I)
 DOMESTIC = re.compile(r'location=dom|students=domestic|studentType=dom|residency=domestic', re.I)
 YEAR = re.compile(r'(?:/|year=|handbook-|handbooks?/|archive/)(20\d\d)(?:\D|$)')
+# Verdict-only rules aligned with score_rebind.py revision 3 (Programme Control #2994): every 20xx token must be 2027;
+# any query value dom/domestic/local or a /domestic path is domestic. The shape-learning filter above keeps YEAR unchanged.
+YEAR_ANY = re.compile(r'(?<![0-9])(20[1-3][0-9])(?![0-9])')
+DOMESTIC_ANY = re.compile(r'[?&][a-z_]*=(?:dom|domestic|local|aus|australian)(?:[&#]|$)|/domestic(?:[/?#]|$)', re.I)
 HANDBOOK = re.compile(r'handbook|archive\.|/pubs/|courseinfo/', re.I)
 
 def shape(u):
@@ -60,9 +64,9 @@ def url_verdict(prov, u):
     dom = OWN.get(prov)
     if not dom: why.append('UNKNOWN_OWN_DOMAIN')
     elif host(u) != dom: why.append('FAIL_NOT_OWN_HOST')
-    m = YEAR.search(u)
-    if m and int(m.group(1)) < 2027: why.append('FAIL_EDITION_%s' % m.group(1))
-    if DOMESTIC.search(u): why.append('FAIL_DOMESTIC_VIEW')
+    for y in sorted(set(YEAR_ANY.findall(u))):
+        if y != '2027': why.append('FAIL_EDITION_%s' % y)
+    if DOMESTIC.search(u) or DOMESTIC_ANY.search(u): why.append('FAIL_DOMESTIC_VIEW')
     if NOT_COURSE.search(u): why.append('FAIL_NOT_COURSE_PAGE')
     if HANDBOOK.search(u): why.append('FAIL_HANDBOOK_HOST')
     if not why:
