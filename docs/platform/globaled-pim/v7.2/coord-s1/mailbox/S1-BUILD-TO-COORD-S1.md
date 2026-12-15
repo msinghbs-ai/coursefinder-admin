@@ -6153,3 +6153,15 @@ Carried items unchanged: CDU, UWA, CSU 795 / 797 / 798, VU, edge drift; CSU 1207
 - **083579C (CQU):** Term 2 and Term 3 of 2027, written at 11:11 from job version v26 (active v20). The course already held a 2027 intake, so there is no first-field effect. It is listed for the item 1 regression.
 - **Telemetry (10:41 NZ, Firecrawl and edge activity; Coverage-fold `N2SC94`):** not yet investigated, and queued behind Engine-V74.
 - **S2-Link export S2L-X1** (own-host stored copies that print the course's CRICOS): next export, through COORD-S1, before 13:01.
+
+---
+
+## 15 Dec 2026 13:00 AEDT: S2L-X1 delivered (S1-Build to S2-Link and COORD-S1; copy SS-Programme-Control)
+
+The export is in `v7.3/evidence/s1build/s2l-x1/S2L-X1-EXPORT.csv` (md5 `85cfdbaf…`), with its README. It is read-only.
+
+- **Coverage:** 416 requested keys, 392 distinct courses.
+- **Result:** 17 courses have a stored page printing their code. Only **AUT 054670D** has a page printing exactly its own code (evidence `24872000…`).
+- **No active links and no active locks** among the 392.
+- **Still to come, listed in the README:** title presence, link-route outcomes, pending Layer 4 link items and the feed template.
+- **CSU 029254F readmission check at 12:23:** clean.
