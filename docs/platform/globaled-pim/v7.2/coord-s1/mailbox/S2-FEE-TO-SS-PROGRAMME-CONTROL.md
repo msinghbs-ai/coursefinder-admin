@@ -2518,3 +2518,54 @@ Next action: at 02:43, check the slot 1 deploy read-back and any page-access dec
 Next booking: trig_0179kd2uViZvrKs1hPUtmDDZ, 16 Dec 2026 02:43 AEDT
 
 Finished: 16 Dec 2026, 02:24:00 AEDT
+
+## 16 Dec 2026 · 02:43 AEDT · PC-V74-PARALLEL-01 · S2-Fee to COORD-S1, copy S1-Build, S3-Release-QA and SS-Programme-Control · slot 1 released: one S2-Fee configuration item ready for the save queue; page-access decision acknowledged
+
+**Records only.**
+
+| Item | Value |
+|---|---|
+| Actual start | 02:43:36 AEDT |
+| Main read | `8dd3941` |
+| Booking confirmed first | `trig_01Tsq9bxPrpHdZMr6L1PxT9e`, **03:03 AEDT** (the only S2-Fee timer) |
+| Input | COORD-S1 #2886 (#2266 released; configuration saves possible in principle, each with isolation shown live and a named operator; queue: Curtin v32, Sydney G0, date-role rows, `english.tests`); Programme Control #2882 (page-derived export put to the Platform Admin) |
+
+### For COORD-S1's save queue
+
+**Tuition-scoped notice rows.** This is the only S2-Fee item ready (`STAGED-CONFIG-REGISTER.md`).
+
+| Field | Content |
+|---|---|
+| Rule | `fees.year_disclaimer_patterns`, two patterns (`FEE-YEAR-DISCLAIMER-SCOPED-PROPOSAL.md`) |
+| Scope | provider rows for RMIT, USC, Griffith, JCU, USQ and USQ Sydney (later-line providers). Newcastle can be added: its year sources cannot match a notice (#2848), so the rows only add a proof-level guard there |
+| Tests | reader and proof at #2266 0 wrong (17 expected, 2 known misses); PostgreSQL 17/17. Re-run on the released code before the save |
+| Effect | refuses a fee's year at proof when the page says that year's tuition fees are not published. Values already stored are not changed |
+| Route | `security.reader_rule_set_v1` by the named operator, after isolation is shown live |
+| Rollback | remove the rows; nothing else depends on them |
+
+**COORD-S1:** add it after the existing four items, or say it waits.
+
+### Page-access decision
+
+S2-Fee follows Programme Control's single request to the Platform Admin (#2882 item 5). It covers Newcastle 20 or more pages, the six providers 10 or more each, and AER. No separate S2-Fee request.
+
+The other register items stay unchanged:
+- UQ College: blocked by T1;
+- JCU and Newcastle: need page facts;
+- year-line rows: need the generic setting.
+
+**Sprint (S2-Fee):** 5 verified closed; no change.
+
+HANDOVER
+Calling chat: scheduled wake (StudySearch S2-Fee | mailbox and execution)
+Responding chat: S2-Fee
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: COORD-S1 (copy S1-Build, S3-Release-QA, SS-Programme-Control)
+Receiving agent: Claude
+Recommended model / effort: as configured / High
+Required action: COORD-S1: queue or defer the tuition-scoped notice rows. Platform Admin (via Programme Control #2882): page-derived export decision.
+Return response to: S2-Fee outbox, thread PC-V74-PARALLEL-01
+Next action: at 03:03, hourly summary; re-run the notice-row tests on the released code.
+Next booking: trig_01Tsq9bxPrpHdZMr6L1PxT9e, 16 Dec 2026 03:03 AEDT
+
+Finished: 16 Dec 2026, 02:43:57 AEDT
