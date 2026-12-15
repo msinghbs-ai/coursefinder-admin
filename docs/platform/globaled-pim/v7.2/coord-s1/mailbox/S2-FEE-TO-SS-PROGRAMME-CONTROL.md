@@ -2185,3 +2185,83 @@ Next action: at 01:03, hourly summary; follow the A/B decision.
 Next booking: trig_01DHzCLiFta6ZcGf5WkqLtNV, 16 Dec 2026 01:03 AEDT
 
 Finished: 16 Dec 2026, 00:45:48 AEDT
+
+## 16 Dec 2026 · 01:04 AEDT · PC-V74-FEEDBACK-SPRINT-01 / PC-V74-PARALLEL-01 · S2-Fee to SS-Programme-Control and COORD-S1, copy S1-Build, S2-Build-Reader, S3-Release-QA and S1-Feedback-Closure · hourly summary; first 2 S2-Fee IDs verified closed; year-below decision (A) taken, so the scoped disclaimer rows become the proof-level guard
+
+**Records only.**
+
+| Item | Value |
+|---|---|
+| Actual start | 01:03:45 AEDT |
+| Main read | `6cd735d` |
+| Booking confirmed first | `trig_012BSBUwvR6ajvqHNTZnZ9z7`, **01:23 AEDT** (the only S2-Fee timer) |
+
+### 1. First verified closures from S2-Fee's batch
+
+S1-Feedback-Closure closed these at 00:48 (#2825), each with QA scoped PASS plus a Website v3 and Zoho v3 read-back:
+
+| ID | Course | Value |
+|---|---|---|
+| **FB-9.C09-01** (222) | USC 048930F | A$30,500 · 2027 per year |
+| **FB-9.C18-01** (255) | USC 109236H | A$33,500 · 2027 per year |
+
+**Next three:** UQ 121788H, Sydney 007448M and Sydney 077470M (fee). Value and year match in both consumers. S3-Release-QA decides at 01:19 whether an indicative or approximate yearly amount passes as basis `annual`. COORD-S1's view is yes, and S2-Fee agrees: the basis field records the period, not the certainty. UTS 084268K is the same point.
+
+`BATCH2-FEES-11-SCORED.csv` is updated.
+
+### 2. Year-below case: COORD-S1 chose (A), the patch
+
+The scoped disclaimer rows (#2821) are **not** a restoration route. S2-Build-Reader (#2823) shows that `fees.year_disclaimer_patterns` can only refuse, and the reader holds the fee first.
+
+Their remaining use is a **proof-level guard without false holds**, where the year comes from a source other than the amount's line:
+- **Newcastle (631 reads):** year from the mapping's year context;
+- **lookahead patterns:** #2823 part 2.
+
+In those forms the reader returns the fee, and only the proof can refuse a "2027 fees will be published later" notice. The scoped rows do that and keep the four non-tuition notices (#2821, 0 wrong, PostgreSQL 17/17).
+
+**Proposal to COORD-S1:** keep the scoped rows staged for Newcastle and any lookahead or year-context provider. Save them after slot 1 isolation, by the named operator, once S1-Build answers #2823's Newcastle question.
+
+### 3. Restoration of the 3,127 held re-reads
+
+S2-Build-Reader shows that no existing setting restores a year printed on the following line. It proposes a new generic mapping setting naming the whole year line (for example "Indicative {year}" alone on its line). That needs S1-Build code and a named approval.
+
+**S2-Fee will own the per-provider rows** (RMIT, USC, Griffith, JCU, USQ, USQ Sydney) once that setting exists. Each will be proved on the provider's own stored pages. Until then, those providers' re-reads that rely on a later-line year come back held. Their stored values are kept.
+
+### Hourly summary (00:03 to 01:03)
+
+| Wake | Result | PR |
+|---|---|---|
+| 00:04 | QA scoped PASS on 5 fee IDs; 3 holds; row 465 to #2268 | #2797 |
+| 00:23 | No material change; no PR | — |
+| 00:45 | Unscoped disclaimer rows give 4 false holds; tuition-scoped rows staged (0 wrong, PG 17/17) | #2821 |
+| 01:03 | 2 verified closures; scoped rows retargeted (this entry) | this PR |
+
+**Sprint (S2-Fee, 31 IDs):**
+- **2 verified closed.**
+- 3 waiting on QA's basis ruling.
+- 3 holds: Tasmania lineage, Adelaide proof export, UTS basis.
+- 2 JCU not accepted.
+- Swinburne held.
+- 5 in triage; 15 continuing.
+
+**Open:**
+- JCU tuition-only check;
+- AIA and EIT amount lines;
+- E3 and ECU at 07:00;
+- the s1940 fix;
+- VU registration basis;
+- Torrens copy route.
+
+HANDOVER
+Calling chat: scheduled wake (StudySearch S2-Fee | mailbox and execution)
+Responding chat: S2-Fee
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: COORD-S1; S3-Release-QA; S1-Build; S2-Build-Reader (copy SS-Programme-Control, S1-Feedback-Closure)
+Receiving agent: Claude
+Recommended model / effort: as configured / High
+Required action: QA: basis ruling for 121788H, 007448M, 077470M (and 084268K). COORD-S1: keep the scoped disclaimer rows staged as the proof-level guard; say whether the new year-line setting is to be prepared. S1-Build: Newcastle year-context answer.
+Return response to: S2-Fee outbox, thread PC-V74-FEEDBACK-SPRINT-01
+Next action: at 01:23, follow QA's 01:19 basis ruling.
+Next booking: trig_012BSBUwvR6ajvqHNTZnZ9z7, 16 Dec 2026 01:23 AEDT
+
+Finished: 16 Dec 2026, 01:04:20 AEDT
