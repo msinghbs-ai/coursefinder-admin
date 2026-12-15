@@ -1,0 +1,25 @@
+{
+ "audience_patterns": [
+  "international=international (?:fee[- ]paying(?: (?:students?|applicants?))?|students?|applicants?)",
+  "domestic=domestic|commonwealth[- ]supported(?: places?)?|australian(?: and new zealand)? (?:citizens?|students?|residents?)|new zealand (?:citizens?|students?)|permanent residents?|local students?"
+ ],
+ "fee_role_patterns": [
+  "tuition=estimated annual fees?|(?:annual|estimated|indicative) tuition fees?",
+  "domestic=(?:estimated annual )?student contributions?|commonwealth[- ]supported",
+  "levy=student services and amenities fee|ssaf",
+  "neutral=fees?|amount|cost",
+  "total=total|(?:full|whole|entire) (?:course|program|degree)",
+  "unit=per (?:unit|credit point|semester|trimester|session|subject)",
+  "award=scholarships?|waivers?|discounts?|reductions?|rebates?|refunds?",
+  "deposit=deposits?|instalments?",
+  "previous=previous"
+ ],
+ "currency_patterns": [
+  "AUD=\\yAUD|\\yA[$]"
+ ],
+ "own": {
+  "audience": "International Fee-paying",
+  "fee": "Estimated annual fee",
+  "price": "AUD $43,300"
+ }
+}

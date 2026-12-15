@@ -97,3 +97,12 @@ QA's set (seeds 2002 and 3003, both kinds) is inside it: **its wrong offers are 
 On these sets no value moved between candidate and held; only `direct` changed. Spec 31 of 31. Related and governance specs 319 of 320; the other (`s32`) needs a browser. `typed-gate-check.mjs` and `typed-settings-check.mjs` pass unchanged with v2.
 
 **Zero here is zero on these sets, not a proof for every page.** Test: `typed-direct-proof-check-v2.mjs <checkout> <seed> 20000 0 titles` (or `titles-sections`).
+
+## 9. Patch v3, and one trap set for every rule list (added 16 Dec 2026, 07:30)
+**Use `typed-direct-proof-v3.patch` (md5 `4ff966ae…`).** It is v2 plus one guard: a currency sign that begins inside a word is another currency. "CA$29,000" is never "A$", even where the fee pattern's quote starts at "A$" or "$". Spec 32 of 32; related and governance specs 320 of 321 (the other, `s32`, needs a browser). 80,000 random pages: 0 wrong direct.
+
+**`rule-list-traps.mjs`** tests a university's lists before anyone saves them. It puts the university's own label in three layouts, then 89 wrong labels, titles and currencies. "MUST FIX" means a wrong value would be direct proof. Run: `node rule-list-traps.mjs <checkout with v3> <lists.json>`. **No list should be saved with a "MUST FIX".**
+
+**Why lists need the extra names:** the reader cannot know what "per unit" or "scholarship" means. A list that names only the right label accepts "Estimated annual fee per unit". Naming the wrong meaning as well makes the line say two things, and it is held.
+
+Suggested lists that pass are in `rule-lists-suggested/`. They are unsaved proposals for S2-Fee and S2-Calendar, who own them.
