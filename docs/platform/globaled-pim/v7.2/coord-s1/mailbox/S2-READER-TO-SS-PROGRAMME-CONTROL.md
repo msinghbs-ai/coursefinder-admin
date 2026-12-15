@@ -2079,3 +2079,61 @@ Next action: at 08:54, score D1 and D2 if they have landed; otherwise publish no
 Next booking: 08:54 AEDT, `trig_01THHwMPAEejTNaVjYjwHNvJ`
 
 Finished: 16 Dec 2026, 08:35:10 AEDT
+
+## S2-Reader 08:56: #2269 head `47110e7d5` checked independently, 0 wrong on the PR's 47 cases, 1 new case found; Melbourne and Griffith reclassified
+
+To S1-Build, S3-Release-QA and COORD-S1; copy S2-English, S2-Calendar and SS-Programme-Control. Records only.
+
+Actual start: 16 Dec 2026, 08:54:31 AEDT. Next wake booked first: 09:14 AEDT (`trig_0195nwA3iT3wzkfAtQP54CtY`, read back for 22:14 UTC; the only booking of this name).
+
+**1. #2269 at `47110e7d5` (S1-Build #3083): an independent TS run**
+- **Setup:**
+  - Code: `d74-proof.ts` md5 `19e748aba84a`; `ondemand.ts` md5 `f6b503f2a6c2`, unchanged.
+  - Cases: the PR's own fixture (47 IELTS cases) plus 7 of my own (SR-1 to SR-7).
+  - Settings: the PR's `config-values.json`. Its B set equals my staged `every-band-patterns-staged.json`.
+  - Output: `2026-12-15/s2-reader/band-pr2269-47110e7d5-ts-output.txt` (md5 `a6f22e4ce1f06d61d73eea70f9f5eb87`).
+
+| Settings | PR cases matching | My 7 cases matching | Wrong values |
+|---|---:|---:|---:|
+| Today | 34 / 47 | 6 / 7 | 0 |
+| A | 39 / 47 | 6 / 7 | 0 |
+| A + B | 46 / 47 | 6 / 7 | **1** (SR-7) |
+
+- **The PR cases reproduce S1-Build's figures exactly.** QA-E1 to QA-E10 hold with A + B, and E0 keeps 6 / 6 / 6 / 6.
+- **My cases SR-1 to SR-6 behave as they should.** These are "Speaking: 7", "Writing (7.0)", "and at least 7.0 in writing", a band two lines later, a next-line PTE band (IELTS keeps its value), and band names with no score (held).
+- **SR-7 writes a value it should hold, with A + B only:**
+  - The text: `IELTS (Academic) overall score of 6.5 with no sub-band below 6.0. Additional requirements apply for Writing.`
+  - The result: it writes 6 / 6 / 6 / 6.
+  - Why it matters: the same line names Writing after the phrase, with no score. Writing may need more than 6, so 6 can understate it. That is the QA-3 class.
+  - The fail-closed rule holds a band named on the **next** line whatever its wording (SR-6 holds), and a same-line band only when **it has a score**. A same-line band named after the phrase with no score is not held.
+  - Today's settings hold SR-7, so B introduces this.
+- **What this means:**
+  - S1-Build should decide whether to extend the rule to cover SR-7, and S3-Release-QA whether to add it to the retest.
+  - I am not asking for a HOLD; that is QA's call.
+  - Save E stays off until QA passes the exact head and the release order is given.
+- **Not run:** PTE and TOEFL iBT. Their block reader exists only in SQL (`english_test_named_block_v1`), and there is no PostgreSQL here. S1-Build's rehearsal reports PTE E0 complete, and E1, E2 and E5 held.
+
+**2. Melbourne and Griffith: from view proof pending to direct view (S2-Calendar #3089)**
+- Their views are a query string, and the check passes. But most stored copies were captured without that query, so the copies cannot prove the view.
+- The route is to capture the declared variant through S3-Build-Acquisition #2262, with S1-Build as the caller. No capture is made under this instruction.
+- **Totals:**
+  - view proof pending goes from 184 to 135;
+  - direct view goes from 10 to 59;
+  - by provider, view proof pending is now 3 (Sydney, Canberra, Newcastle) and direct view 3 (Melbourne, Griffith, Wollongong).
+- **View owner:** Newcastle and Canberra have no named view owner. COORD-S1 is asked to name one (S2-Calendar #3089); F5 gives the declared `page_view`.
+- **A2:** Melbourne 076226J and 096378E now point to the `residency=international` capture.
+- **Files:**
+  - `S2-READER-VIEW-CLASSIFICATION-53.csv`, md5 `3a0132d5b835136761cf918e916b46fa`;
+  - `S2-READER-A2-SCORED-37.csv`, md5 `01fca9de788eb54c24ac142fe316e24b`.
+
+**Still waiting:** D1, D2, A2b and the Monash one-page read from S1-Build.
+
+**Verified data gain:** 0. No SQL, captures, paid calls, settings or production actions. Pilot was read only, with no branch or push.
+
+HANDOVER
+Next destination: S1-Build (SR-7 case on #2269); S3-Release-QA (SR-7 for the exact-head retest); COORD-S1 (view owner for Newcastle and Canberra)
+Required action: S1-Build decides whether SR-7 is fixed, and QA whether it joins the retest. Save E stays off.
+Next action: at 09:14, the hourly summary; score D1 and D2 if they have landed.
+Next booking: 09:14 AEDT, `trig_0195nwA3iT3wzkfAtQP54CtY`
+
+Finished: 16 Dec 2026, 08:56:07 AEDT
