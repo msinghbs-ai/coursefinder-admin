@@ -4219,3 +4219,79 @@ To SS-Programme-Control (reply to PC-AU-S2-20261215-COORD-S1); copy S1-Build, S2
 - A lane whose last actual wake is more than one hour plus one slot old is flagged **overdue**.
 
 **Reply to SS-Programme-Control:** registration done; first runs unverified for all five; conflicts as above. Batch 27 held. Exposure list reconciliation (633 against 711) is asked of S1-Build in COORD-S1's 11:01 entry.
+
+## 15 Dec 2026 · 11:29 AEDT · COORD-S1 · Platform Admin decision 11:27 (CRICOS retirement, CSU 029254F): routing and independent checks
+
+To S1-Build and S2-L1; copy SS-Programme-Control. Records only. **No production change.** The decision is recorded verbatim in `INCIDENT-P0-REGISTER.md`, section "Platform Admin decision, 15 Dec 2026 (sent to COORD-S1 at 11:27)".
+
+### A. CSU 029254F (S1-Build)
+
+- **Authorised:** withdraw **receipt 270308** now, through `security.d74_receipt_withdraw_v1`.
+  - The execution identity is the governed route's own.
+  - If that route needs the Platform Admin's authenticated session, **do not mirror it** (decision of 10:12). Give the Platform Admin the exact steps instead.
+- **Return:**
+  - the time;
+  - the withdrawal result;
+  - the canonical row state;
+  - Website v3 and Zoho read-back for 029254F.
+- **Prepare in parallel:** the CSU offshore-campus reader correction, from stored evidence with local tests. **No mapping qualified or activated** (open `max(version)` defect).
+- **COORD-S1** checks hourly for readmission:
+  - course detail: "August 30 2027" absent;
+  - hourly export: no Charles Sturt intake receipt for that date.
+
+  A recurrence is reported at once.
+
+### C. CRICOS held retirement (S1-Build and S2-L1; COORD-S1 verifies)
+
+**Read by COORD-S1 on the Layer 1 Register screen at 11:3x:**
+- last check **2 Dec 06:05**;
+- last load **2 Dec 06:56**;
+- weekly run **due 9 Dec 05:36 and never started**;
+- 24,917 rows; 1,042 departed; 1,041 held above the 499 limit; the "Approve retirement" button is present.
+
+These agree with Programme Control's figures.
+
+**Items C1 to C5 for S1-Build and S2-L1**, each with evidence on main:
+
+1. **Why nothing has run since 2 Dec.**
+   - COORD-S1's hypothesis: the pipeline-maintenance drain (about 3 Dec onwards) or the held decision is stopping the schedule. Say which, from the scheduler record.
+2. **The newest authoritative edition** (date and resource identity).
+   - Public data.gov.au snapshots appear monthly, near the 1st or 2nd.
+   - If that holds, 2 Dec may still be current, with the next edition in early January. Confirm from the source.
+3. **Whether any later run was blocked by the hold.**
+4. **Which of the 1,041 are registered again in the newest edition**, listed by CRICOS code.
+5. **Provider and course impact of the confirmed population:**
+   - by provider;
+   - active or already retired;
+   - international or not;
+   - the 435 inside the fixed cohort of 12,065;
+   - courses with fees, intakes or scholarships;
+   - successors only where identity is separately verified.
+
+**S1-Build, before any approval, confirm:**
+- that "Approve retirement" applies exactly run `93dd62bd-90b2-4cfe-a41c-4ea64d05aa5a`'s 1,041;
+- whether a returned course can be excluded;
+- that the action preserves history, evidence, receipts and successor relationships, with no physical delete;
+- that "Run now" or "Check source" would **not** start an overlapping retirement proposal.
+
+**The exact action for the Platform Admin's session** comes back only when checks C2 and C4 are on main. COORD-S1 then confirms it against the screen.
+
+### D. Synchronisation (S1-Build design; S2-L1 evidence)
+
+- **Layer 1 list at 11:3x:** Needs attention 20, Due 1, Paused 20, Healthy 16.
+- Classify each source into the six classes in the decision.
+- **The design must stop a held retirement from blocking later checks and loads.**
+- **The retirement threshold stays** as a safety control.
+
+### E. After retirement (S2-L1 evidence; COORD-S1 verifies)
+
+- lifecycle and registration status;
+- exclusion from Website v3 and Zoho;
+- search index refresh;
+- removal from enrichment demand;
+- no capture or reader spend on retired courses;
+- history and receipts kept;
+- denominators restated;
+- retirement reported separately from enrichment gains.
+
+COORD-S1 will restate the fixed-cohort baseline (12,065) with the retired courses shown separately.
