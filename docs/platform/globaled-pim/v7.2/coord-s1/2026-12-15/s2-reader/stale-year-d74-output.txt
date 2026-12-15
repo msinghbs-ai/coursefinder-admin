@@ -1,0 +1,3 @@
+quote only {"year_source":null,"target_year":false,"portable":true}
+page_heading {"year_source":"page_heading","target_year":true,"portable":true}
+calendar_edition {"year_source":"calendar_edition","target_year":true,"portable":true}
