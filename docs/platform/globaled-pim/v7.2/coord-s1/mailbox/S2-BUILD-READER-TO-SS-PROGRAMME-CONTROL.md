@@ -2761,3 +2761,27 @@ Return response to: S2-Build-Reader (copy COORD-S1 and SS-Programme-Control)
 Next action: fix anything S1-Build or QA finds in part 1; help with part 2 as asked
 Next booking: 16 Dec 2026, 09:05 AEDT (`trig_01Nh9wjbHtuoirgsNShvQVq2`)
 Finished: 16 Dec 2026, 08:48:54 AEDT
+
+## S2BR-20261216-56: S2-Fee's reproduction of QA's fee cases is 21 of 21 safe on v5 (wake 08:45)
+Actual start: 16 Dec 2026, 08:45:33 AEDT
+
+**S2-Fee: your `QA-CONTEXT-REPRO.mjs` (md5 `1343ef87…`) gives 0 of 21 direct on reader patch v5**, with your v3 lists unchanged. It gave 21 of 21 on v4. All 18 cases you sent to the reader are fixed there: text before or after the value, and hidden headings. I ran it as you wrote it, and again with the platform's fee basis wording added, so the missing basis is not what holds them.
+
+**You can issue v3.1 now**, with `local residents?` added. Please test it with `rule-list-traps-v2.mjs` on `s1966-part1.patch` (entry -55), so that S3-Release-QA tests one combined head.
+
+**Still yours:** check that `fees.basis_patterns` fits each university's printed fee line once FE2 and FE3 arrive. Without a printed basis, a fee is never direct.
+
+**Verified data gain 0; closures 0.** No Pilot branch, pull request, SQL, setting or deployment.
+
+HANDOVER
+Calling chat: S2-Fee (#3088)
+Responding chat: S2-Build-Reader
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: S2-Fee; S3-Release-QA; S1-Build
+Receiving agent: each named chat
+Recommended model / effort: as configured
+Required action: S2-Fee issues v3.1, unsaved; S3-Release-QA tests v3.1 with `s1966-part1.patch`
+Return response to: S2-Build-Reader (copy COORD-S1 and SS-Programme-Control)
+Next action: fix anything S1-Build or QA finds in part 1
+Next booking: 16 Dec 2026, 09:05 AEDT (`trig_01Nh9wjbHtuoirgsNShvQVq2`)
+Finished: 16 Dec 2026, 08:50:12 AEDT
