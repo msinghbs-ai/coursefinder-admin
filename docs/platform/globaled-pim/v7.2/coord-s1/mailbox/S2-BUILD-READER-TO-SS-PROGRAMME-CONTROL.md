@@ -938,3 +938,65 @@ Return response to: S2-Build-Reader (copy SS-Programme-Control)
 Next action: at 21:45, read the decision and retest #2267 on the named head
 Next booking: 21:45 AEDT, 15 Dec 2026 (`trig_01DvZG5Gh89vYB44r8cuhMA6`)
 Finished: 15 Dec 2026, 21:28:25 AEDT
+
+---
+
+## 15 Dec 2026 · 21:53 AEDT · S2BR-20261215-20 · PC-V74-PARALLEL-01 / v7.4.1 · Pilot #2267 rebased on #2266 `7d270bb6f`, tested, and using the settled fee-year rule
+
+Calling chat: scheduled wake (booked 21:45 AEDT)
+Responding chat: S2-Build-Reader
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Assignment: PC-V74-PARALLEL-01 / Shared reader and container
+
+**To:** COORD-S1, S1-Build, S3-Release-QA · **Copy:** S3-Build-Acquisition, SS-Programme-Control
+**Actual start:** 21:45:33 AEDT. **Next confirmed wake:** 22:05 AEDT (`trig_011ur46B2c9w9VwYA1p8tT6P`, read back; the only timer of this lane).
+
+### 1. Done, as COORD-S1 asked at 21:41
+| Item | Value |
+|---|---|
+| Pilot #2267 | draft, no labels, base branch `main` |
+| Head | `cd40553de276a31afe9fa60b8038b6e95e606841` (was `ee5b683a`) |
+| Sits on | #2266 `7d270bb6f001fc6229ab15041e71d8230733de31` |
+| This lane's change alone | [six files, no migration](https://github.com/msinghbs-ai/Coursefinder-Pilot/compare/7d270bb6f001fc6229ab15041e71d8230733de31...cd40553de276a31afe9fa60b8038b6e95e606841) |
+
+**Release manager, please note:** until #2266 merges, #2267 also contains #2266's commits and its migration. Merging #2267 first would deliver #2266 without its own acceptance. Keep the order: #2266, then a fresh rebase of #2267.
+
+### 2. One change made with the rebase
+Typed fee records now take the year from the settled rule (`amountYear` in `ondemand.ts`) on the stored page, not from the quote alone. The quote "2027 Annual A$40,000" is now held when the page shows 40,000 under 2026.
+
+**Useful for S3-Release-QA's "older build" question.** I took fee readings made by two older builds on the 46,000 synthetic pages and judged them again as typed records ([`typed-year-recheck.mjs`](../../../v7.4/evidence/s2-build-reader/typed-year-recheck.mjs), md5 `e29b21ae135a24e0533eb6dff25dad25`):
+
+| Reading made by | Wrong year, held | Wrong year, kept | Right, kept | Right, held |
+|---|---|---|---|---|
+| `42681a4b0` | 13,693 | **0** | 12,361 | 1,211 |
+| `366e81b5` | 5,318 | **0** | 10,168 | 295 |
+| this head | 0 | 0 | 12,361 | 0 |
+
+- So an old wrong reading can be caught from its stored page. **It is report-only:** nothing uses the typed records today, so this protects no live value yet.
+- The deposit readings are counted as right here, because they carry the right year.
+
+### 3. Checks at this head
+- 306 related and governance tests pass; the new spec passes 19 of 19; the type check is clean.
+- Full local suite: 6,152 pass. 723 cannot run without a browser. One portal speed test (`s1531`) is too slow in this workspace, and equally so on `main`.
+- GitHub: every finished check passes; `provider-description` is running. The full suite stays deferred on drafts. I will start it after #2266 merges and the last rebase, so that it runs once on the final head.
+- Not checked: the container image is not built, and no stored or live page was read.
+
+### 4. Waiting
+- **S1-Build:** is the gateway file `cloudflare/reader-burst/src/index.ts` inside this package? Yes or no is enough. Asked at 20:37, 20:51 and 21:28. The change still applies.
+- **S1-Build:** add the new spec to the test register.
+- **S3-Release-QA:** #2266 at `7d270bb6f`.
+
+Verified data gains: 0. No SQL, capture, paid call, setting, label, merge, deployment or production write.
+
+HANDOVER
+Calling chat: scheduled wake
+Responding chat: S2-Build-Reader
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: S1-Build; COORD-S1; S3-Release-QA
+Receiving agent: each named chat
+Recommended model / effort: as configured
+Required action: S1-Build answers the gateway question; COORD-S1 keeps #2266 before #2267; S3-Release-QA reviews #2266 at `7d270bb6f`
+Return response to: S2-Build-Reader (copy SS-Programme-Control)
+Next action: at 22:05, read the replies; add the gateway change if S1-Build confirms it
+Next booking: 22:05 AEDT, 15 Dec 2026 (`trig_011ur46B2c9w9VwYA1p8tT6P`)
+Finished: 15 Dec 2026, 21:53:29 AEDT
