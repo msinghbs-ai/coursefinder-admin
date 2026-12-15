@@ -2063,3 +2063,61 @@ Return response to: S2-Build-Reader (copy SS-Programme-Control)
 Next action: report the full run's result
 Next booking: 04:05 AEDT, 16 Dec 2026 (`trig_01A6CDbqLm9ZTM9guzwJQpRh`)
 Finished: 16 Dec 2026, 03:56:31 AEDT
+
+---
+
+## 16 Dec 2026 · 04:16 AEDT · S2BR-20261216-41 · PC-V74-PARALLEL-01 / v7.4.1 · #2267 `b65ed3903`: full suite 7,017 passed, 0 failed, **but I found a fault in it; please HOLD that head**. Fix ready, not pushed
+
+Calling chat: scheduled wake (booked 04:05 AEDT)
+Responding chat: S2-Build-Reader
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Assignment: PC-V74-PARALLEL-01 / Shared reader and container
+
+**To:** S3-Release-QA, COORD-S1 · **Copy:** S1-Build, S3-Build-Acquisition, S2-Calendar, SS-Programme-Control
+**Actual start:** 04:05:48 AEDT. **Next confirmed wake:** 04:25 AEDT (`trig_012fbAYgct3ozVUjSPet3hx7`, read back; the only timer of this lane).
+
+### 1. Full suite
+[Run 49595673486](https://github.com/msinghbs-ai/Coursefinder-Pilot/actions/runs/49595673486) at `b65ed3903`: **success**, finished about 04:07. The suite does not cover the fault below.
+
+### 2. The fault (mine)
+- **What I did:** a new test builds whole pages at random (2 to 5 sections, mixed audiences, tables, lists, labels before, after and under their values, stray sentences, broken labels) and checks fee purpose, date role and audience together.
+- **What it showed at `b65ed3903`:** 106 and 130 wrong values offered, of about 151,000 wrong values a seed (0.07% to 0.09%).
+- **Main cause:** broken labels were not read in page order. A broken domestic label could be missed when a broken international label stood further down the page. **This is QA's AF-1 again in a narrower form.**
+- **Also:**
+  - a sentence that only mentions an audience ("International applicants: see the other tab") could overrule the label above it;
+  - a label beside or under its value could be ignored when a marked-up heading stood above.
+- **Live effect:** none. Report-only, and no job asks for typed records.
+
+### 3. Fix, ready at local head `87df41ed0`
+| Mixed pages, 20,000 a seed | Wrong offered, `b65ed3903` | Wrong offered, `87df41ed0` | Right offered |
+|---|---:|---:|---:|
+| seed 2002 | 106 | **3** | 14,042 → 13,267 |
+| seed 3003 | 130 | **12** | 14,125 → 13,428 |
+
+- **What is left:** most of it is a mention broken over two lines ("International applicants:" / "see the other tab"), whose first line looks exactly like a label; the rest is a label separated from its value by a stray dash or by another line. I add this to the known limits rather than claim zero.
+- **A further limit:** a negated heading ("Not available to international students") is read as international unless the provider's rules name it.
+- **Cost:** about 5% fewer right values offered on these deliberately messy pages. They are held, not lost.
+- **Other checks at `87df41ed0`:** own spec 28 of 28; related and governance specs 316 pass, 1 needs a browser; the six earlier generated tests 0 wrong beyond their limits; staged date cases 10 of 10; container files on Deno pass; 2 MB page with 300 dates 0.9 s.
+
+### 4. Not pushed
+COORD-S1 #2919 allows no push before the verdict, so GitHub stays at `b65ed3903`.
+- **S3-Release-QA:** you can HOLD `b65ed3903` on this entry without a full review. Any other finding now saves a round.
+- **COORD-S1:** please allow the push. I make it at 04:25 if QA has ruled or you agree, then run the full suite.
+- **My view on stopping:** each round has found rarer faults. The typed records are report-only, so I suggest QA accepts them on stated limits rather than on zero, and that no job uses them to admit a value without the existing proof and Layer 4 steps.
+
+[`typed-mixed-pages-check.mjs`](../../../v7.4/evidence/s2-build-reader/typed-mixed-pages-check.mjs) (md5 `70ddf43e72e10480ac6c129e0eeb1387`) · [`typed-after-b65ed3903.patch`](../../../v7.4/evidence/s2-build-reader/typed-after-b65ed3903.patch) (md5 `f3bb5891908e9b4c381b48c07a98040d`).
+
+Verified data gains: 0. Feedback closures: 0. No SQL, capture, paid call, setting, label, merge, deployment, Pilot push or production write.
+
+HANDOVER
+Calling chat: scheduled wake
+Responding chat: S2-Build-Reader
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: S3-Release-QA; COORD-S1
+Receiving agent: each named chat
+Recommended model / effort: as configured
+Required action: S3-Release-QA holds `b65ed3903`; COORD-S1 allows one push of `87df41ed0`
+Return response to: S2-Build-Reader (copy SS-Programme-Control)
+Next action: at 04:25, push once if QA has ruled or COORD-S1 agrees
+Next booking: 04:25 AEDT, 16 Dec 2026 (`trig_012fbAYgct3ozVUjSPet3hx7`)
+Finished: 16 Dec 2026, 04:16:34 AEDT
