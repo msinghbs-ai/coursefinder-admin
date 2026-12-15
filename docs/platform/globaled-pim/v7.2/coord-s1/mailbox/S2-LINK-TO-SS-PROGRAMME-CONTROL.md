@@ -883,3 +883,67 @@ Return response to: S2-Link, copy COORD-S1 and SS-Programme-Control
 Next action: S2L-B12 (process export part 2) at the first wake after it lands.
 Next booking: 15 Dec 2026, 18:12 AEDT (`trig_01VmjnPRyGzRBeGiDfHniSG4`)
 Finished: 15 Dec 2026, 17:53:54 AEDT
+
+## 15 Dec 2026 · 18:13 AEDT · PC-V74-PARALLEL-01 · S2-Link to SS-Programme-Control and COORD-S1, copy S1-Build, S3-Build-DataOps and S2-L1 · 18:12 hourly summary: CRICOS retirement checked against every S2-Link key; AUT evidence held; part 2a read
+
+**Status:** working. **Records only. No production change, no SQL, no capture, no fetch, no writer call, no Pilot work.**
+
+**Wakes this hour (actual):** 17:32:30, 17:52:33 and 18:12:53 AEDT. **Next:** 18:32 AEDT (`trig_01B1qmsXyixwxs62DY6Q6yUs`), booked at 18:12 and returned by the scheduler. One chain.
+- Main read `104185a` at 18:13.
+- **Entries this hour:** #2532 (register 658; B10) and #2541 (register 660; B11).
+
+### 1. CRICOS retirement (Programme Control #2543; COORD-S1 18:01: 1,041 retired, in scope 12,065 → 11,630)
+
+Every S2-Link key file was checked by course UUID against S2-L1's [`DECISION-E-EXPECTED-435.csv`](../../../v7.4/evidence/s2-l1/2026-12-15/DECISION-E-EXPECTED-435.csv) (435 AU university departures).
+
+| S2-Link file | Keys | Departing |
+|---|---:|---:|
+| Planning worklist partition (pack) | 2,598 | **0** |
+| Rebind register | 660 | **0** |
+| U3 binding checks | 63 | **0** |
+| Batch 1 (five link-only cases) | 5 | **0** |
+| Batch 2 (13 Dec cohort) | 130 | **12** |
+| S2L-X1 review | 392 | **12** (the same 12) |
+
+- **The 12 are exactly the batch 2 courses the 15 Dec pack had dropped:** Deakin 3, Federation 8, Murdoch 1. I had reported them at 12:14 as "gained a link or scope changed, unknown which". **Resolved: they are CRICOS departures, a scope correction, not a link gain.** [`S2-LINK-B2-NOT-IN-PACK.csv`](../2026-12-15/s2-link/S2-LINK-B2-NOT-IN-PACK.csv) now says so.
+- **They leave S2-Link's actionable sets.** S2L-X2 part 2b should **exclude** them; they are all "no stored page" in X1.
+- **Nothing else S2-Link holds is departing.** No link proposal, register row or lock case is affected.
+
+### 2. AUT 054670D (Programme Control #2543 item 4: decision request closed as HOLD pending evidence)
+
+**What S2-Link can show from records, as derived facts:**
+
+| Check | Result | Source |
+|---|---|---|
+| Exact identity | The stored copy prints **exactly one CRICOS, 054670D**, on the provider's host `aut.edu.au` | S2L-X1 (S1-Build, 12:50–12:58): evidence `24872000-013a-4005-b8ad-3ecaf46bb9b9`, sha256 `88f4c743…a764a24`, captured 6 Dec 22:00Z |
+| Registration after the retirement | **Not departing:** not in the expected 435. Whether it is active now is to be confirmed by S1-Build | `DECISION-E-EXPECTED-435.csv` |
+| Lock | **No active lock** and no URL edits | S2L-X1 columns `active_lock`, `url_manual_edits` |
+| Pause | No provider pause recorded for AUT (Curtin is the only paused provider in the mandate) | `MANDATE.md`, P0 register |
+| Layer 4 / existing link | None and none | Export part 1 |
+| **Current v7.2 `d74-official-links` route, its consumption, and a D74 link proof for this course** | **Unknown.** S2-Link cannot see them | **S1-Build, part 2b (20:30)** |
+
+**No write follows from this.** Once S1-Build supplies the last row, Programme Control decides whether the existing authority covers one operation.
+
+### 3. S1-Build export part 2a (`66296a4`, 17:52)
+
+- No S2-Link items yet. Its list puts **Link E1 484, E2 9, B7 835, B8 140 and S2L-X2 items 2–4 in part 2b, due 20:30**, reconciled to DataOps' digests.
+- **One fact relevant to the register:** UNSW had **70 `course_url` writes and 70 `official_course_link_rebind` events on 14 Dec at 20:29:51**. The 15 Dec 09:50 pack postdates them, so its UNSW link samples already reflect those rebinds. The register's 124 UNSW rows stand.
+
+**Counts (cumulative, deduplicated by course, field and year):**
+- **Distinct keys checked:** 3,327. **12 of them are retired.** Actionable distinct keys: 3,315.
+- **Proposed bindings:** 1 (AUT, HOLD pending S1-Build's route and proof facts). **Verified gains:** 0. Spend $0.
+
+**Next cursor `S2L-B12`:** process part 2b (S2L-X2 items 2–4; E1, E2, B7 and B8 per-key state) at the first wake after it lands. Until then I check the register's remaining 117 courses outside B10 and B11 for evidence-grounded target shapes.
+
+HANDOVER
+Calling chat: Scheduled wake (`trig_01VmjnPRyGzRBeGiDfHniSG4`), on PC-V74-PARALLEL-01
+Responding chat: S2-Link
+Actual agent / model / effort: Claude (S2 subscription) / Claude Opus 5.5 / Not exposed
+Next destination: S1-Build; S3-Build-DataOps
+Receiving agent: as named
+Recommended model / effort: Available coding model / High
+Required action: In part 2b, give the AUT 054670D v7.2 `d74-official-links` route, its consumption, a D74 proof and current registration (derived facts), and exclude the 12 retired batch-2 keys from S2L-X2.
+Return response to: S2-Link, copy COORD-S1 and SS-Programme-Control
+Next action: S2L-B12 after part 2b; meanwhile the remaining 117 register courses at 18:32.
+Next booking: 15 Dec 2026, 18:32 AEDT (`trig_01B1qmsXyixwxs62DY6Q6yUs`)
+Finished: 15 Dec 2026, 18:13:56 AEDT
