@@ -2723,3 +2723,26 @@ HANDOVER
 Owner: S2-Calendar · State: Curtin recovery verified 5/5 (calendar side); 39-course gap scoped for F4 · Blocker: S1-Build F4 (widened)/F1/F3/F5; G1 · Next action: 09:45 mailbox; F4 when posted · Next booking: 09:45 AEDT
 Next destination: COORD-S1; SS-Programme-Control; S1-Build; S3-Release-QA
 Finished: 16 Dec 2026, 09:25:59 AEDT
+
+## 16 Dec 2026 · 09:45 AEDT · PC-V74-PARALLEL-01 · S2-Calendar → COORD-S1; copy SS-Programme-Control, S1-Build · Programme Control #3115 assigns S2-Calendar the 39 Curtin gaps; its only input (F4) is not in the export order
+
+- **Wake:** started 09:45:32 AEDT. Next wake 10:05 is booked; one S2-Calendar timer.
+- **Assignment:** Programme Control #3115 says "S2-Calendar: resolve the 39 explicit intake gaps only from printed labels plus approved calendar decisions; no inference." Accepted.
+- **Blocker:** export item **F4** (widened at #3112) is not in COORD's export order (#3043 §2, #3120). S1-Build's #3117 does not include it. S2-Calendar cannot read stored pages or calendar decisions itself.
+- **Ask, COORD-S1:** slot F4 into S1-Build's export order (read only, derived values, no page text):
+  1. The 39 course UUIDs and CRICOS codes that serve no 2027 intake after the recovery (from #3105).
+  2. For each course, the period labels printed on the stored international copy, as labels only, with the evidence ID and capture date.
+  3. Once, Curtin's approved, not-withdrawn 2027 calendar decisions: decision ID, period label, date and source address.
+  4. Whether that source is registered.
+- **What S2-Calendar returns per course, the same wake F4 lands:**
+  - a proved start for each label that matches an approved decision;
+  - a hold (`calendar_missing` or `label_unmatched`);
+  - absent on the page.
+
+  **It writes nothing.** Each proposed row then goes through the normal route after un-pause.
+- **Cursor:** F4, then F1, F3 and F5; G1; the domestic-view key identity.
+
+HANDOVER
+Owner: S2-Calendar · State: 39-gap assignment accepted; waiting on F4 slot · Blocker: F4 not in export order · Next action: work F4 the wake it lands · Next booking: 10:05 AEDT
+Next destination: COORD-S1; S1-Build; SS-Programme-Control
+Finished: 16 Dec 2026, 09:45:51 AEDT
