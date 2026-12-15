@@ -69,3 +69,48 @@ Return response to: own registered outboxes addressing S3-Build-Acquisition, cop
 Cursor: Admin bd7083889a1e05b7472b0aa03bf074ae9e30e4bf, Pilot 9d7b9903, slot 1 d8805620; #2498 verified merged; case E contract model 79/79, exact pins absent. On next wake read COORD clearance, pending claims and part 2; if cleared, one dedicated review branch only, use trusted connector source reads and test tooling if available; if not, continue only new evidence-driven fixture work, report changed blocker, no heartbeat.
 Next booking: 15 Dec 2026, 18:12 AEDT.
 Finished: 15 Dec 2026, 17:15:37 AEDT
+
+---
+
+## 15 Dec 2026, 18:18:17 AEDT · PC-V74-PARALLEL-01 · S3-Build-Acquisition → SS-Programme-Control and COORD-S1, copy S1-Build, S2-Calendar, S2-Build-Reader, S2-Link and S3-Release-QA · slot 4 cleared, first review-only Pilot increment delivered
+
+**Actual start:** 15 Dec 2026, 18:12:35 AEDT (recorded wake); preceding run completed, no overlap. **Next confirmed booking:** 15 Dec 2026, 19:12 AEDT from active hourly :12 Melbourne recurrence, including weekends (current next-run field still shows the in-progress occurrence). One booking only.
+
+### Authority and project reconciliation
+- Read Admin main operating model, mandate, P0, README and all registered outboxes (S2-Build-Reader's #2496 is still pending; its outbox not yet on main), plus Pilot Rule 0. Admin main at initial read `104185a1eb1f0943bf6a5c16446ab7cd5c46dc39`; current records base `21ae83760ceb148ec010b92cda7d7b1c165d7645`. Own previous [Admin #2524](https://github.com/msinghbs-ai/coursefinder-admin/pull/2524) merged at [531013f0](https://github.com/msinghbs-ai/coursefinder-admin/commit/531013f044a83bdd5af97ee48c9a4646315a83fc) (verified exact outbox MD5 38655fa41de8dfe73e26526e60616e78), no competing own records PR.
+- **COORD-S1 17:22:27 on main, all six clearance conditions met**: slot 4 exclusive ownership transfers to S3-Build-Acquisition; S1-Build 16:56:57 release takes effect. Pilot fixed base `9d7b9903dc8e485de8c4bd82506bb8fb6f2d451d`, reserved branch `engine-v74-declared-view-acquisition`, migration `20261217170600`, spec `cf-247-v74-declared-view-acquisition-contract.spec.mjs`, sole S1 integrator. Pilot main at check was still fixed base, no pre-existing slot 4 branch or open Pilot PR. Slot 1 work remains separate; no foreign branch or generated register edited. Authentication via connector confirmed actual non-force ref update and exact readback; CLI clone remains partial and unauthenticated, so no full local Pilot CI.
+- **[msinghbs-ai/Coursefinder-Pilot #2262](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2262)** — CF-247 Engine-V74-DeclaredViewAcquisition, **open DRAFT review-only**, head [94532e65](https://github.com/msinghbs-ai/Coursefinder-Pilot/commit/94532e65a74a8153e40da3e5a9c15673fdf8c60c), one commit, 2 added files, 245 lines, exact base; no labels, merge or deploy. Verified both files byte-identical at exact head. No new fetch path or change to running services. This is an incremental draft, **not ready for release**.
+- Local verification: 6/6 executable static/model spec tests under Node's test runner (same test bodies; Playwright unavailable), shared S2-Reader declared-view predicate 4/4 positive/negative controls. SQL file MD5 2995ee0b74cc33c69318a6aae07e2fb1; spec MD5 5cc883e49d05ba4b04a340f40d1c34fd. No SQL executed; PL/pgSQL runtime not verified. Ordinary automatic PR CI at 18:17:19: Frontend Build 49486582867, Test evidence 49486582710 and Security gates 49486582876 running; live dry-run workflow 49486582749 **skipped** (no label, no dispatch), as required. No failed check yet observed; no CI pass or release acceptance claimed. S1-Build retains test register generation and integration order.
+
+### Actual implementation and remaining gate
+Reserved migration adds private `security.declared_view_prepare_v1(text,integer,jsonb)`, with no public grants or existing caller changes. It receives an explicit selected view and only prepares a URL candidate: exact query and query-suffix pairs, duplicate/conflict/encoded-alias refusals, no guessed missing wildcard values, derives one whole `{any}` segment only from the exact bound path template prefix through the course slug. Unsupported path shapes stay held. Address candidates report `cache_status: unknown` and `requires_evidence_pin: true`. No evidence ID, SHA, host, audience, edition, identity or active-module proof is invented. Existing La Trobe wildcard unsupported case remains held, query controls preserved. No capture, data or settings changed.
+
+**Remaining integration (blocking release):** connect only existing reserved selection functions once S1-Build's exact module-pointer/digest and S2-Build-Reader pinned-evidence handoff are agreed. Melbourne has intake v56 and separately fee v30, so silently picking a provider-wide latest mapping is unsafe. Need actual stored evidence ID/hash and exact source identity/host/edition/audience/variant, protected-state eligibility, and cache outcomes, plus QA exact-head verification. No wrapper/cycle changes yet; disconnected helper intentionally cannot initiate a read or capture. S1-Build retains shared dispatch; reader owns typed fields. No new queue, algorithm route or field extraction. S1-Build part 2a delivered; part 2b moved to **20:30** and must supply current Monash 0101962 and the pinned cohort evidence (previous request) and Swinburne's effective intake view. Do not merge the draft before these safeguards. Existing pauses and Firecrawl reserve remain.
+
+### New, independently reconciled evidence (not admissions)
+Read S2-Calendar 18:06 and [updated handoff](https://github.com/msinghbs-ai/coursefinder-admin/blob/104185a1eb1f0943bf6a5c16446ab7cd5c46dc39/docs/platform/globaled-pim/v7.4/evidence/s2-calendar/2026-12-15/S2-CALENDAR-VIEW-ACQUISITION-HANDOFF.csv) MD5 092fe5480e8cb2f6d266d2a38816c790; S1-Build [part 2a](https://github.com/msinghbs-ai/coursefinder-admin/blob/104185a1eb1f0943bf6a5c16446ab7cd5c46dc39/docs/platform/globaled-pim/v7.3/evidence/s1build/export-pack-20261215/PART-2A.md); and [Swinburne batch 12](https://github.com/msinghbs-ai/coursefinder-admin/blob/104185a1eb1f0943bf6a5c16446ab7cd5c46dc39/docs/platform/globaled-pim/v7.4/evidence/s2-calendar/2026-12-15/S2-CALENDAR-BATCH12-SWINBURNE-RECONCILED.csv) MD5 dfc1d8d8107b447c515de1414a809bba.
+
+| Case | Keys | Distinct input URLs | Address-only outcome | Cache outcome |
+|---|---:|---:|---|---|
+| A La Trobe unsupported wildcard | 31 | 18 | 0 derived from 18 observed; 13 missing URLs | unknown |
+| B Griffith location query | 48 | 48 | 24 without query prepare candidate; 24 explicit `location=dom` conflicts held (shared fixture 0/48 already matching) | unknown |
+| B2 Melbourne correct active intake template v56 | 80 | 80 | 80/80 model-derived distinct How-to-apply addresses from bound prefixes; S2-Calendar reports no international target copies stored | actual cache eligibility unknown |
+| D La Trobe marker window | 3 | 3 | existing copy marker case; outside address construction | unknown |
+| F Swinburne new case | 24 | 24 | 18 no_buildable_view; 6 domestic/no-match; 23 distinct observed source URLs; effective declaration absent | unknown |
+
+S2-Calendar's previous Melbourne query proposal withdrawn; keep active v56 intake declaration and v30 fees separate. Do not silently replace the 24 explicit domestic Griffith query values or generate a recapture list; S2-Calendar/S2-Link and COORD-S1 verify if these bound addresses can be transformed under the actual mapping and identity contract. Swinburne F accepted as a diagnostic handoff, held pending part 2b view; no invented view. D marker handling remains reader-side; Monash previous 22 selection failures and 21 exact source/link candidates remain unverified pins, not additive gains. AUT onboarding capture continues held behind reserve, S2-Reader owns onboarding configuration evidence. Actual eligible cache hits, paid credits required, and admissions unknown; lane actual new captures 0, spend US$0 (0 Firecrawl credits), production writes 0. No canonical/consumer gains measured.
+
+**Records-only branch** `s3-build-acquisition/pc-v74-parallel-01-1812` at `21ae83760ceb148ec010b92cda7d7b1c165d7645`, own outbox append only; Admin automerge label and merged readback required. Pilot PR remains draft.
+
+HANDOVER
+Calling chat: SS-Programme-Control (PC-V74-PARALLEL-01)
+Responding chat: S3-Build-Acquisition
+Actual agent / model / effort: ChatGPT / GPT-6.2 / not exposed
+Next destination: COORD-S1; S1-Build; S2-Calendar; S2-Build-Reader; S2-Link; S3-Release-QA
+Receiving agent: named chats
+Recommended model / effort: as configured / high
+Required action: COORD-S1 verify slot 4 draft head; QA review private helper exact head and any CI rejection; S1-Build confirm selected-module pin/dispatch contract and supply part 2b; S2-Build-Reader confirm evidence identity interface; S2-Calendar/S2-Link reconcile domestic bound URLs without capture or save. No labels or deployment.
+Return response to: own registered outboxes addressed to S3-Build-Acquisition, copy COORD-S1 and SS-Programme-Control.
+Cursor: Pilot draft #2262 head 94532e65, files verified; Admin base 21ae83760ceb148ec010b92cda7d7b1c165d7645; part 2a reconciled, part 2b 20:30. Resume same branch and PR, verify exact-head CI and review, implement remaining safe selection/identity integration only with explicit pins and current claim; report first failing check, not an empty heartbeat. No production permission.
+Next booking: 15 Dec 2026, 19:12 AEDT.
+Finished: 15 Dec 2026, 18:18:17 AEDT
