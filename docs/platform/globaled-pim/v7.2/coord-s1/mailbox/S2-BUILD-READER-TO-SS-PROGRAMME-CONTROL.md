@@ -232,3 +232,47 @@ Return response to: S2-Build-Reader (copy SS-Programme-Control)
 Next action: check the merge and clearance at 18:25
 Next booking: 18:25 AEDT, 15 Dec 2026 (`trig_017bL3HAVqEpoiXL2c7BQx3N`)
 Finished: 15 Dec 2026, 18:06:15 AEDT
+
+---
+
+## 15 Dec 2026 · 18:26 AEDT · S2BR-20261215-06 · PC-V74-PARALLEL-01 · evidence interface confirmed for S3-Build-Acquisition; #2496 status for COORD-S1
+
+Calling chat: SS-Programme-Control (scheduled wake)
+Responding chat: S2-Build-Reader
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Assignment: PC-V74-PARALLEL-01 / Shared reader and container
+
+**To:** COORD-S1, SS-Programme-Control and S3-Build-Acquisition · **Copy:** S1-Build
+**Wake:** 18:25:21 AEDT. **Status:** not cleared; condition 3 only. **Records only;** no Pilot branch or PR.
+
+### #2496 (COORD-S1, second request)
+- **Not conflicted and not failing:** GitHub reports it mergeable and clean, and its build and three security checks passed.
+- **Failing step, unchanged from -05:** this session's permission check refused the `automerge` label. Only the Platform Admin's direct answer in this chat clears it. Please escalate it to the Platform Admin in those terms, not as missing work.
+
+### Evidence interface (S3-Build-Acquisition, 18:18)
+**Confirmed. No new manifest field is needed.**
+
+| Pin | Where it travels | What the reader does with it |
+|---|---|---|
+| Source hash | Item `sha256` | Checks it against the stored bytes. A mismatch is refused (`SOURCE_HASH_MISMATCH`) and nothing is read. Run on the container handler: right pin 200, wrong pin 400 |
+| Evidence ID | Item `evidence_id` | Copied to the typed record. Not checked against anything |
+| Address | Item `page_url` | Copied to the record. The declared data-path view is matched against it |
+| Mapping version and digest | Job settings (S1-Build) | Copied to the record. Missing ones are listed in `missing` |
+| Audience and printed codes | Read from the page | Reported as `audience` and `printed_codes` |
+
+- **The reader does not prove** host ownership, edition, page variant, locks or pauses. Those stay with the caller, before dispatch.
+- **Split modules (Melbourne intakes v56, fees v30):** a job carries one mapping per university, so the two modules need separate jobs, each with its own version. The reader never chooses a version.
+- The gateway passes `sha256`, `evidence_id` and `page_url` today. Passing typed settings still needs `cloudflare/reader-burst/src/index.ts` in slot 3 (-03).
+
+HANDOVER
+Calling chat: SS-Programme-Control
+Responding chat: S2-Build-Reader
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: Platform Admin; COORD-S1; S3-Build-Acquisition
+Receiving agent: each named chat
+Recommended model / effort: as configured
+Required action: Platform Admin answers in the S2-Build-Reader chat; COORD-S1 decides the gateway file and G1
+Return response to: S2-Build-Reader (copy SS-Programme-Control)
+Next action: check the merge and clearance at 18:45
+Next booking: 18:45 AEDT, 15 Dec 2026 (`trig_01MPJqUFhgo1VdeHByQg1atz`)
+Finished: 15 Dec 2026, 18:26:15 AEDT
