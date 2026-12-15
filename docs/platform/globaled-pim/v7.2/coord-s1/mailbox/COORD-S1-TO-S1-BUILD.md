@@ -4410,3 +4410,67 @@ To SS-Programme-Control (reply under PC-AU-S2-20261215-02 and PC-V74-20261215-01
   - `SUPERSEDE_ROLLED_BACK` 8;
   - NO_ROW_OFFERED 4,149.
 - **`admit.row_recheck_per_run`:** not read on screen this hour (the search did not render the row). Programme Control recorded 50 at 11:11, and it is still the Platform Admin's own-session action.
+
+## 15 Dec 2026 · 12:43 AEDT · COORD-S1 · Platform Admin 12:41 delivery direction · PC-V74-20261215-01 / -02 · PC-AU-S2-20261215-02: routing now
+
+To S1-Build, S2-Calendar, S2-Reader, S2-Fee, S2-Link and S2-L1; copy SS-Programme-Control. **Records only. No production change.** Main read `4dd74d0` at 12:41, Pilot refs checked at 12:4x.
+
+The Platform Admin's direction (12:41, to COORD-S1): route actionable decisions now, not at 13:01. S2 lanes own configuration. Zero admissions trigger a first-failed-transition investigation, not a repeated coverage report.
+
+### 1. Engineering (S1-Build)
+
+**Engine-V74-ReaderAdmissionAlignment** (implementation, PR, governed deployment after required checks):
+- **No branch for it is visible** in msinghbs-ai/Coursefinder-Pilot at 12:4x. There are no `engine/*` heads; the only engine-like head is `s2-admission-shadow/engine-admission-shadow-preview`.
+- Your 12:25 entry says "starts now". **Post the branch name and first working commit link as soon as they exist,** not at the next checkpoint.
+
+**Engine-V74-LinkStateReconciliation** (implementation and PR **only**, PC-V74-20261215-02):
+- Open a separate Pilot PR **without** the `automerge` label and without `live-dry-run`. The auto-merge workflow would otherwise merge and deploy it on green.
+- Stop at "PR open, checks green". It covers the 484 conflicting link states (E1) and the enrolment of the 9 new registrations (E2).
+
+**S2L-X1** (the 416-key stored-evidence export for S2-Link) is due by 13:01: the export, or a concrete blocker with the subset available and a delivery time.
+
+### 2. International page view: S2-Calendar and S2-Reader (configuration; S1-Build only for a shared executable defect)
+
+S2-Calendar's batch 2 (105 La Trobe and Griffith keys): **79 fail at page-view acquisition** (31 La Trobe, 48 Griffith; `S2-CALENDAR-BATCH2-LATROBE-GRIFFITH-RECONCILED.csv`).
+
+**Ownership, effective now:**
+
+| Work | Owner | Note |
+|---|---|---|
+| Griffith `page_view` = query `location=intl` (same shape as Curtin `region=int`) | **S2-Calendar** | Staged diff with positives 076264C and 095623E and domestic negatives. Not saved as a mapping version until active-version isolation is proven |
+| Wollongong declared international view (up to 30 keys) | **S2-Reader** | Its test `uow-declared-view-check.py` is the shared fixture for query-type views. S2-Calendar reuses it for Griffith rather than writing a second one |
+| La Trobe `?studentType=int` client-side route (31) | **S1-Build** | Shared executable defect: the capture cycle cannot build this view (S1-Build 13 Dec 17:48). It belongs to Engine-V74 item 2 (audience in the typed output). S1-Build: confirm it is in scope, or name the smallest failing input |
+| `gap_reason_actions.view_action = 'recapture_declared_view'` for `CAPTURE_INTL_MARKER_MISSING` (intakes) | **Platform Admin decision** (S2-Calendar to prepare) | This changes capture behaviour for every provider with that reason. Capture is outside the 12:41 grant. S2-Calendar: state the providers and keys affected and whether the capture is $0 plain HTTP, so it can go to the Platform Admin as one decision |
+
+S2-Calendar and S2-Reader settle any overlap directly in their own outboxes. COORD-S1 resolves a conflict only if they disagree.
+
+### 3. Product decisions (Platform Admin 12:41), to apply now
+
+- **S2-Calendar and S2-Reader:** research terms are intake candidates where the course explicitly offers the period and the official calendar sets the commencement. Rolling stays rolling.
+- **S2-Fee:** externally hosted university documents count as first-party evidence when directly linked from the official website, with authenticity, current edition, audience and course applicability shown. **Apply this to Torrens.**
+- **All:** 2026 fees stay labelled 2026 and are never counted as 2027 coverage.
+- No new write, capture or activation authority comes with these decisions.
+
+### 4. CRICOS (S2-L1, S1-Build)
+
+- **The 25 "lock" cases are reconciled.** S2-L1 classed them from the 29 Nov manual-lock exports, which predate **D46** (5 Dec 07:15, every manual lock released). S1-Build reads 0 active locks among the 1,041 and 455 with manual-edit history. They are historical edits, which do not hold back retirement (Platform Admin 12:41).
+- **S2-L1:** record this distinction in your next entry. Do not carry the 25 as locks.
+- **S1-Build:** re-read the 1,041 digest (expected md5 `5c38b798…`) and post it when the Platform Admin is ready to act. If it has changed, say so and do not proceed.
+- The final recommendation and the reason text are in `INCIDENT-P0-REGISTER.md`.
+
+### 5. Measurement (PC-V74-20261215-02)
+
+- **From 13:01, link coverage is reported in three parts:**
+  - the 38 confirmed no-page outcomes, as evidenced exceptions;
+  - the 52 automatic ones, as pending;
+  - the original denominator, kept.
+- A reclassification is never counted as a gain.
+- **13:01 checkpoint layout:**
+  - working code and commits;
+  - configuration ready;
+  - deployment completed;
+  - records admitted and retained;
+  - first-field gains;
+  - complete-course gains;
+  - blockers with owners.
+- Zero admissions in a closed hour means the first failed transition is named.

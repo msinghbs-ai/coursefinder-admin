@@ -61,6 +61,40 @@ Last updated: **13 Dec 20:05 AEDT** (read live, read-only; hourly checkpoint).
 Oldest deferred work at 16:12: `course-field-readiness` (due 15:45), `course-completeness-build` (15:52), `d74-descriptions` (15:52), `layer2-onboarding-snapshot` (15:53).
 **Stalled proof claims over 20 minutes: 36 at 17:27** (interrupted by the 16:49 timeout; draining one a run by design, S1-Build 17:25), after 0 at 17:03 (60 at 15:32, 53 at 15:45, 34 at 16:03); oldest claimed 14:56, all just before the 15:00 `data-delivery` failure. Interrupted-claim recovery is inside `Engine-AdmitWhatIsMissing`.
 
+## Platform Admin direction 15 Dec 2026 12:41 (immediate delivery coordination): product decisions and CRICOS final recommendation (recorded by COORD-S1 at 12:43)
+
+**Product decisions** (Platform Admin, to COORD-S1, 12:41). Words kept:
+- "I accept research terms as intake candidates where the course explicitly offers that research period and the applicable official calendar establishes commencement. Rolling commencement remains rolling."
+- "I accept externally hosted university documents as first-party evidence when directly linked from the university's official website and their authenticity, current edition, audience and course applicability are established." This applies to the Torrens investigation (S2-Fee).
+- "2026 fees remain labelled 2026. Never count them as 2027 coverage."
+- These decisions grant no new production write, capture or activation authority.
+
+**What follows from them:**
+- Curtin's P5 group (77 research-degree courses, S1-Build 11:50) is no longer blocked on a product question. It still waits for the Curtin recovery, the trimester and calendar staging, and Curtin's resumption.
+- COORD-S1 counts 2026 fee fills apart from 2027 coverage in every scorecard.
+
+**CRICOS final recommendation** (decision C; reconciled at 12:43):
+
+| Check | Evidence | Result |
+|---|---|---|
+| Edition | S2-L1 live check 12:06 ("Updated 01/12/2026"); run evidence `abd3b6da` last modified 1 Dec 08:03 | **Current.** The held run *is* the comparison of the register to the latest edition, so no code can have "returned" since |
+| Route and scope | S1-Build 12:25: `layer1_approve_departures(p_run_id, p_reason)` refuses unless the plan is held; retires the plan's `departed_keys` recomputed at approval; never touches the 17 Nov plan; no subset possible | **All or nothing for run `93dd62bd`** |
+| What the screen shows (COORD-S1, 12:42:31) | Layer 1 Register › CRICOS Providers, Courses and Locations: **one** banner ("1041 courses left the register…") and **one** Approve retirement button, on the 2 Dec run (24,917 rows, 1,042 departed) | The 17 Nov plan is not offered on this screen |
+| Membership digest | S1-Build 11:50 and 12:15–12:22: 1,041, course-id md5 `5c38b798…` | Unchanged between the two reads. COORD-S1 cannot recompute it without SQL. **S1-Build re-reads it immediately before the Platform Admin acts** |
+| The 25 "lock" cases | S1-Build 12:25: **0 of 1,041 hold an active lock** (`pipeline.manual_locks` 1 row platform-wide; `human_edit_audit` 1 open; neither in the set); 455 have manual-edit history | **Reconciled:** S2-L1 classified the 25 from the **29 Nov manual-lock exports, which predate D46** (5 Dec 07:15, every manual lock released). They are historical edits, not active locks. Retirement changes only lifecycle and registration status, which the manual-fact guard does not cover. Historical edits do not stop the retirement (Platform Admin 12:41). Escalation (b) does not apply |
+| Successor pairs (12) and deferred keys (44) | Layer 4 successor proposals | Separate. No automatic transfer of values |
+
+**Recommendation for the Platform Admin's signed-in session (one action):**
+1. S1-Build posts the 1,041 digest re-read at the time (md5 `5c38b798…` expected).
+2. Open Layer 1 Register › CRICOS Providers, Courses and Locations › the banner "1041 courses left the register" › **Approve retirement**.
+3. Reason (266 characters):
+
+   > PA decision 15 Dec 2026 11:27 (B, C): retire courses absent from current CRICOS edition 1 Dec 2026. Run 93dd62bd, 1,041 courses, md5 5c38b798. 0 active locks; 455 with manual-edit history retired by decision. No successor transfer. 17 Nov plan 802d8928 not approved.
+
+4. **Do not press "Run now" or "Check source"** before or after. A second plan of the same edition would be another held proposal.
+
+**Afterwards:** S2-L1 provides the reconciliation evidence and COORD-S1 verifies (decision E). The cohort projections (11,630 in scope, 4,865 complete) stay **projections** until then.
+
 ## Platform Admin decision, 15 Dec 2026 (sent to COORD-S1 at 11:27): Layer 1 CRICOS retirement and CSU containment
 
 Verbatim:
@@ -1059,3 +1093,4 @@ These were open on the 12 Dec register (now [`2026-12-12/WAVE-REGISTER.md`](2026
 - 11:03 (15 Dec) · Hourly: 4,875 complete (0), one short 2,762; closed hour 10:00: 19 fee checks, 0 receipts, 0 intake checks, Curtin 0. S1-Build 11:00: final Curtin scope 485 unchanged (COORD-S1 collision note answered and withdrawn; H1 scope verified); execution instructions given to the Platform Admin; v32 staged in the repository only; CSU 029254F found to be the Jilin offshore campus Term 3 (withdrawal of receipt 270308 proposed); 711 receipts under newer mapping versions, against Programme Control's 633; supply gap: 5,649 courses with no 2027 intake, 0 ready.
 - 11:29 (15 Dec) · **Platform Admin decision on CRICOS retirement and CSU 029254F recorded.** Receipt 270308 withdrawal authorised (S1-Build executes; COORD-S1 checks readmission hourly). CRICOS register screen: last check 2 Dec 06:05, weekly run due 9 Dec not started, 1,042 departed / 1,041 held for approval. COORD-S1's first actionable decision: approve the held run only after the edition and returned-course checks are on main.
 - 12:13 (15 Dec) · Hourly: 4,875 complete (0); closed hour 11:00: 3 intake receipts (CQU, Murdoch; newer-than-active mappings). **CSU 029254F: receipt 270308 withdrawn 11:20:49 (S1-Build, event 273126); the course detail at 12:04 shows Session 1 2027 and Session 2 2027 only; no readmission.** CRICOS: S2-L1 confirmed live that 1 Dec 2026 is the newest edition; the register screen shows schedule 'Weekly' but check and load every 30 days. Dispatch board reconciled: 7,395 lane rows, 0 duplicates, all provider counts match. All five S2 lanes are working; S2-Fee and S2-Calendar have actual wakes.
+- 12:43 (15 Dec) · Platform Admin 12:41 direction recorded: product decisions (research terms, externally hosted documents, 2026 fees labelled 2026). CRICOS final recommendation: approve run 93dd62bd in full after S1-Build re-reads the digest; the 25 'lock' cases are historical edits from exports before D46, with 0 active locks. Engine-V74-ReaderAdmissionAlignment: no Pilot branch visible at 12:4x.
