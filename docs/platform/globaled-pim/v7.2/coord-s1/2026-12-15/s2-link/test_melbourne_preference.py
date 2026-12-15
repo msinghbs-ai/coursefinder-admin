@@ -12,6 +12,8 @@ cases = [
     ('2027 handbook', 'https://handbook.unimelb.edu.au/2027/courses/mc-commgmt', False),
     ('fees sub-page', 'https://study.unimelb.edu.au/find/courses/graduate/master-of-commerce/fees/', False),
     ('other host', 'https://www.example.edu.au/find/courses/graduate/x/', False),
+    ('honours level (075490A form)', 'https://study.unimelb.edu.au/find/courses/honours/bachelor-of-fine-arts-degree-with-honours/', True),
+    ('unknown level segment', 'https://study.unimelb.edu.au/find/courses/short-course/x/', False),
 ]
 ok = 0
 for name, u, want in cases:

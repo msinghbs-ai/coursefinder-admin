@@ -5,7 +5,9 @@
   "provider_id": "de6d32b0-f91b-4dd0-a3da-a542f1aba5f2",
   "field": "all",
   "rule_key": "course_page_preference",
-  "value": ["^https://study\\.unimelb\\.edu\\.au/find/courses/(undergraduate|graduate|research)/[a-z0-9-]+/?(\\?[^/]*)?$"],
+  "value": [
+    "^https://study\\.unimelb\\.edu\\.au/find/courses/(undergraduate|graduate|honours|research)/[a-z0-9-]+/?(\\?[^/]*)?$"
+  ],
   "what_it_does": "security.course_page_refind_v1 (v7.2 close item 7, Pilot 20261214110400) moves a proven binding only to the ONE stored own page this pattern chooses that also proves the course by its CRICOS; if none or several match, the binding stands (already_proven). The pattern names Melbourne's own course-page form (S2-LINK-TARGET-SHAPES: 126 of 180 sibling links), not the handbook and not sub-pages such as /structure/.",
   "grounding": "S2-Link A1 (#3067): 055848G has three proven own pages (handbook 2026 n01aa, the course root page, its /structure/ sub-page); the rule picks exactly the root page.",
   "before_saving": [
@@ -13,5 +15,6 @@
     "Dry run one course: security.course_page_refind_v1('d0025f72-921e-4740-8f0a-5976d65e345b', 'S2-Link A1 055848G page of record', false, '<operator>'); expected outcome would_rebind to the study.unimelb.edu.au root page with proof cricos_code.",
     "Note S3-Build-Links' open fault: refind receipts cite no sha256 (#3020/#3025); applied rebinds stay unvalidated until it is fixed."
   ],
-  "reversal": "security.course_page_refind_reverse_v1(log_id, reason, actor) restores the old link; removing the rule value stops further moves."
+  "reversal": "security.course_page_refind_reverse_v1(log_id, reason, actor) restores the old link; removing the rule value stops further moves.",
+  "revision": "2 (16 Dec 09:3x): adds the 'honours' level segment (7 of 132 current Melbourne study.unimelb links in the 15 Dec planning pack use it, e.g. 075490A); revision 1 (#3081) would have left them on the handbook."
 }
