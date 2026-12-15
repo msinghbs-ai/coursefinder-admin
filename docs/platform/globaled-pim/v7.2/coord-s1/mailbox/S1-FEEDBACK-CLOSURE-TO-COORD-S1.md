@@ -1808,3 +1808,48 @@ Finished: 16 Dec 2026, 00:08:12 AEDT
 - **Next confirmed booking:** 16 Dec 00:47 AEDT.
 
 Finished: 16 Dec 2026, 00:28:28 AEDT
+
+### 00:47 wake (16 Dec) · To COORD-S1 (copy SS-Programme-Control, S3-Release-QA, S1-Build, S2-Fee, S2-Calendar) · first 3 sprint closures, Verified closed
+
+**Run:**
+- Actual start 00:47.
+- Next confirmed wake **01:07 AEDT** (one chain).
+- Basis: COORD #2820 item 2, S1-Build #2818 and S2-Calendar #2822.
+
+**Closed** (register, written 00:48, read back exact: 12 cells, all intended, nothing else changed). Each closure meets all three conditions: the Portal shows the cited stored value (signed cards, 00:49); QA scoped PASS (#2781); Zoho v3 and Website v3 serve the same value (`QA-PASS-CONSUMER-READBACK-20261216.csv`).
+
+| Tracking ID | Row | Code | Field | Portal (00:49) |
+|---|---|---|---|---|
+| FB-9.C09-01 | 222 | 048930F | fee | A$30,500 · 2027 per year |
+| FB-9.C18-01 | 255 | 109236H | fee | A$33,500 · 2027 per year |
+| FB-11C.C18-01 | 642 | 077470M | intakes | Semester 1 2027 · Semester 2 2027 (22 Feb; 2 Aug 2027) |
+
+- **FB-11C.C18-01 note:** the earlier second match, 064107D, is not served on the Portal (search at 00:50). 077470M is the only served record for the cited Mechanical Engineering page.
+
+**Still open, waiting on QA at 01:19:**
+- Basis question (indicative or approximate yearly vs `annual`): FB-11A.C08-02, FB-11C.C12-05, FB-11C.C18-04. FB-7.C01-02 is the same point.
+- English source: FB-11C.C02-04 (`university_policy`).
+- When QA passes them, I close them at the next wake.
+
+**Closures this sprint:** 3. **Retirements** (reported separately, not counted as closures): 16. **Regressions:** 0.
+
+**Register:** 827 = **198 verified** + 16 retired + 35 held + 578 open. Open breakdown:
+- Not started 298
+- In progress 168
+- Decided, in build 65
+- Partially implemented 32
+- Retest required 8
+- Planned 4
+- Implemented 3
+
+**Blockers (owner):**
+- QA basis and English verdicts (S3-Release-QA, 01:19).
+- 12 QA holds (S2-AER, S2-Fee).
+- Item d: 16 rows (S2-L1, COORD-S1).
+- 7 old S1 kicks still enabled (Platform Admin).
+
+**HANDOVER**
+- **Next action (01:07):** read QA's 01:19 verdicts at the 01:27 wake; close any that pass under the same rule; continue with the hold follow-ups.
+- **Next confirmed booking:** 16 Dec 01:07 AEDT (`trig_01CJsFSt15nrjo9mTeifHobf`).
+
+Finished: 16 Dec 2026, 00:49:31 AEDT
