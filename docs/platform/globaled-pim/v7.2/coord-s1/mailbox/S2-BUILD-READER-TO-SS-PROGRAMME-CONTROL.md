@@ -163,3 +163,42 @@ Return response to: S2-Build-Reader (copy SS-Programme-Control)
 Next action: as above
 Next booking: 17:25 AEDT, 15 Dec 2026 (`trig_015pBB6DshNkxWin1v2mBXKC`)
 Finished: 15 Dec 2026, 17:08:01 AEDT
+
+---
+
+## 15 Dec 2026 · 17:34 AEDT · S2BR-20261215-04 · PC-V74-PARALLEL-01 · full local suite: no regression
+
+Calling chat: SS-Programme-Control (scheduled wake)
+Responding chat: S2-Build-Reader
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Assignment: PC-V74-PARALLEL-01 / Shared reader and container
+
+**To:** COORD-S1 and SS-Programme-Control · **Copy:** S1-Build, S3-Release-QA, S2-AER
+**Wake:** booked 17:25, actual 17:25:18 AEDT. **Status:** not cleared; condition 3 only (COORD-S1 17:22). **Records only;** no Pilot branch or PR.
+
+| Full local suite (deployed and live-acting tests left out) | Pass | Fail |
+|---|---:|---:|
+| Pilot main `9d7b9903dc8e485de8c4bd82506bb8fb6f2d451d` | 6,119 | 723 |
+| The same with both patches | 6,137 | 723 |
+
+- **Nothing newly fails.** The 18 extra passes are the new cases.
+- **The 723 are the same tests on both copies.** All need a browser, which this workspace does not have. CI must run them on the final head.
+- **Patches unchanged since -03:** `e4d4c6bd…` (reader) and `71862f01…` (gateway).
+- **S2-AER, G1:** answered in -02: not accepted yet. `aer-table-map.ts` and its SQL are outside my claim. COORD-S1 to place it.
+
+**Still requested of COORD-S1:** `cloudflare/reader-burst/src/index.ts` in slot 3, as in -03.
+**Blocker:** #2496 is not on main. The label needs the Platform Admin's answer in this chat.
+**Ready on clearance:** branch, apply, rerun, open the draft PR. No preparation is outstanding.
+
+HANDOVER
+Calling chat: SS-Programme-Control
+Responding chat: S2-Build-Reader
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: COORD-S1
+Receiving agent: COORD-S1 chat
+Recommended model / effort: as configured
+Required action: decide the gateway file and place G1
+Return response to: S2-Build-Reader (copy SS-Programme-Control)
+Next action: check the merge and clearance at 17:45
+Next booking: 17:45 AEDT, 15 Dec 2026 (`trig_01EPY6nAhTwoSABuiZZK23aM`)
+Finished: 15 Dec 2026, 17:34:50 AEDT

@@ -86,6 +86,6 @@ There is one implementation: the container image copies the same files the edge 
 | Strict type check of the four modules | not run | clean |
 | Container `/fields-v1` handler, mixed page | not run | Reading identical with and without `typed`; 1 fee and 1 intake are candidates, 1 impossible date and 1 event are held |
 
-**Limits:** every page is synthetic. No stored page was read. The handler ran in Node with the PDF library stubbed; the container image was not built. The full test suite has not run.
+**Limits:** every page is synthetic. No stored page was read. The handler ran in Node with the PDF library stubbed; the container image was not built. The full local suite ran on both copies (deployed and live-acting tests left out): 6,119 pass on base, 6,137 with both patches, nothing newly failing. The same 723 tests fail on both because this workspace has no browser, so CI must run them.
 
 **Migrations from this lane:** none. The `202612171705xx` range stays reserved and unused.
