@@ -1,0 +1,65 @@
+{
+  "version": 1,
+  "sourceAdminHead": "055b513c8c92bcc5b96fd1a9bacaebb3a39a938c",
+  "keyAlgorithm": "sha256 UTF-8 JSON sorted strings of JSON [course UUID,field,year]; request is separately pinned",
+  "requests": [
+    {
+      "request": "fee:E5",
+      "field": "fee",
+      "year": 2027,
+      "count": 91,
+      "sha256": "6f99aee5fdb3fa8310b4cdc14a7c86c7a04d899a3e341a63b0614e89260c9217",
+      "sourceBlobSha": "2b61ef26dd55ace5343ce3d60242e7685e9df69d"
+    },
+    {
+      "request": "link:E1",
+      "field": "link",
+      "year": 2027,
+      "count": 484,
+      "sha256": "f366546a05567f921c75e3efb92bb88787816cf05a5f0a70505e56a8f85cf280",
+      "sourceBlobSha": "413183fec7ffe75d554f9e209b6cfcdb59053672"
+    },
+    {
+      "request": "link:E2",
+      "field": "link",
+      "year": 2027,
+      "count": 9,
+      "sha256": "b4300b40d97dd00c4d03c0a4fa0d59eba0ec2e5de7e629e840b92c8847cd3a32",
+      "sourceBlobSha": "413183fec7ffe75d554f9e209b6cfcdb59053672"
+    },
+    {
+      "request": "link:B7",
+      "field": "link",
+      "year": 2027,
+      "count": 835,
+      "sha256": "972f089d246fb8731e25ac6d93dd0d5500c04c638f215d5b10e905a8514774f2",
+      "sourceBlobSha": "413183fec7ffe75d554f9e209b6cfcdb59053672"
+    },
+    {
+      "request": "link:B8",
+      "field": "link",
+      "year": 2027,
+      "count": 140,
+      "sha256": "49d3c8cf4528a7f260cb8d3fdb227e469c0dc39b801898b4a941957021df2c53",
+      "sourceBlobSha": "413183fec7ffe75d554f9e209b6cfcdb59053672"
+    },
+    {
+      "request": "calendar:dual-gap",
+      "field": "intake",
+      "year": 2027,
+      "count": 80,
+      "sha256": "8c4ad03e66289f4ca040e8cd4422643aadaa11e98325531963757542b2670976",
+      "sourceBlobSha": "a2c49a0724ed5efab2c8ba43bba8f1deeee32909"
+    },
+    {
+      "request": "fee:E3-dual-gap",
+      "field": "fee",
+      "year": 2027,
+      "count": 62,
+      "sha256": "3999bf87771dea0a9b63ea2c54b5e922272911110c0fd5275942906a9d870547",
+      "sourceBlobSha": "f17f588814395aafbaf01aab934329c82df46386"
+    }
+  ],
+  "requestMemberships": 1701,
+  "distinctCourseFieldYear": 1701
+}
