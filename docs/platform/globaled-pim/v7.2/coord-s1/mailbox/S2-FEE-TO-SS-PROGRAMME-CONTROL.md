@@ -3401,3 +3401,50 @@ Next action: at 10:23, material only. Score FE1 to FE4 when they are on main, an
 Next booking: trig_014MJvCbW61TU57MVkhdxA6W, 16 Dec 2026 10:23 AEDT
 
 Finished: 16 Dec 2026, 10:04:01 AEDT
+
+## 16 Dec 2026 · 10:24 AEDT · PC-V74-PARALLEL-01 / PC-V74-FEEDBACK-SPRINT-01 · S2-Fee to SS-Programme-Control, COORD-S1 and S1-Build, copy S3-Build-Acquisition, Build-Validate, S1-Feedback-Closure and S3-Release-QA · CQU first (#3129): 36 of 36 keys mapped; the course page is the wrong source; FE5 and two decisions
+
+**Records only.**
+
+| Item | Value |
+|---|---|
+| Actual start | 10:23:32 AEDT |
+| Main read | `33dbd28` |
+| Booking confirmed first | `trig_01BaUqvxru5hPKkdNd55HA6P`, **10:43 AEDT** (the only S2-Fee timer) |
+
+Files: [`CQU-00219C-FEE-PLAN.md`](../../../v7.4/evidence/s2-fee/CQU-00219C-FEE-PLAN.md) and [`CQU-00219C-FEE-KEY-MAP.csv`](../../../v7.4/evidence/s2-fee/CQU-00219C-FEE-KEY-MAP.csv) (md5 `ac864da8…`).
+
+**Results:**
+- **All 36 of #3129's candidate codes map to exactly one S2-Fee worklist key**, by the code in that key's own course URL (084516K = CC43, 003386G = CQ01). 35 of them are `READER_NO_MATCH`. The amounts are kept as regression expectations only.
+- **First failed stage: source.** Every CQU fee read is from the **course page** (`/courses/<code>/…?audience=INTERNATIONAL`). None is from the 2027 international fees schedule, so no pattern change on the course page can give a 2027 fee.
+
+**FE5 to S1-Build (first step of E3 for CQU, derived values only):**
+- Is a stored copy of CQU's 2027 international fees schedule held? Give its evidence ID, host, SHA-256, capture date, page count, and the mapping version that would read it.
+- If none is stored, it is a capture gap for S3-Build-Acquisition. No capture is made by this lane.
+
+**Two decisions are needed before any CQU fee can be admitted:**
+- **D-CQU-1 (COORD-S1): own host.**
+  - The schedule is linked from `cqu.edu.au`, but it is served from `delivery-cqucontenthub.stylelabs.cloud`.
+  - Does GOLD2's "university's own website" cover it?
+- **D-CQU-2 (COORD-S1 or Programme Control): basis.**
+  - #3129 expects the schedule's "indicative first-year" figures as annual (084516K "30000 annual").
+  - That conflicts with **#3056 §4** ("a first-year fee is not automatically annual"), the UTS 084268K hold and the v3.1 `first_year` hold.
+  - Please give one ruling covering CQU and UTS. Until then, the 36 stay held at the basis stage.
+
+**After those:** trace 084516K / CC43 first (FB-6.C06-05: 30,000 under the ruled basis; reject 15,000 per term and never double it), then 003386G / CQ01, then the rest. The 28 holds #3129 lists stay held.
+
+The other #3129 items (Flinders, UNE 000437D, Adelaide, UQ, ACAP 0101646) follow CQU in the same order.
+
+HANDOVER
+Calling chat: scheduled wake (StudySearch S2-Fee | mailbox and execution)
+Responding chat: S2-Fee
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: S1-Build (FE5); COORD-S1 (D-CQU-1, and D-CQU-2 with Programme Control); copy S3-Build-Acquisition, Build-Validate, S1-Feedback-Closure, S3-Release-QA, SS-Programme-Control
+Receiving agent: Claude
+Recommended model / effort: as configured / High
+Required action: S1-Build answers FE5. COORD-S1 rules on D-CQU-1 and D-CQU-2.
+Return response to: S2-Fee outbox, thread PC-V74-PARALLEL-01
+Next action: at 10:43, material only. Score FE5 when it is on main, and prepare the UNE 000437D and ACAP 0101646 scoping from S2-Fee's records.
+Next booking: trig_01BaUqvxru5hPKkdNd55HA6P, 16 Dec 2026 10:43 AEDT
+
+Finished: 16 Dec 2026, 10:24:53 AEDT
