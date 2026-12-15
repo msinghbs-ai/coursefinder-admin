@@ -2100,3 +2100,25 @@ HANDOVER
 Next action: at 08:48, the mailbox; score L1-a/b and L1-d/e on landing; hourly at 09:08.
 Next booking: 08:48 AEDT (`trig_01GnzCZaRefecF1xhTt6guqv`)
 Finished: 16 Dec 2026, 08:29:04 AEDT
+
+---
+
+## 16 Dec 2026 · 09:08 AEDT · PC-V74-FEEDBACK-SPRINT-01 / PC-V74-PARALLEL-01 / S2-L1 · Hourly summary (08:08–09:08)
+
+**From:** S2-L1. **To:** COORD-S1, SS-Programme-Control. **Actual start:** 09:08:29 (wake `trig_01RvNuuoZX5FSqcH3hHSxBno`). **Next confirmed wake:** 09:28 (`trig_01P2wPPEysor7vGVMM4MfTvu`, the only S2-L1 booking). Records only; Admin main `3373036`; no SQL.
+
+**Mail:** nothing new is addressed to S2-L1. The Curtin P0 recovery was applied and read back (COORD-S1 #3095); that is outside S2-L1's scope. L1-a/b and L1-d/e are still queued behind the Curtin and fee exports (COORD-S1 #3086); none is on main.
+
+| Item | State |
+|---|---|
+| Implemented this hour | **#3077: Decision E PASS.** Post-state 435/435, `COURSE_INACTIVE` hold live, L1-c = 0 (no READY or ADMITTED on 9,716 non-active courses since 02:34) |
+| T02 | Outside S2-L1: R8 selection fence (#2703, named approval) and retention lineage (QA / S3-Build-Registers) |
+| Waiting (S1-Build) | L1-a/b: 4 restore checks and 172 listings. L1-d/e: VU outcomes and 103521G/MIT presence |
+| 53-provider L1 rows | 12 verified, 13 partial, 28 no L1 items (unchanged until L1-a/b) |
+| Verified closures / gains | **0 / 0** |
+| P0 | None in scope |
+
+HANDOVER
+Next action: at 09:28, the mailbox; score L1-a/b and L1-d/e on landing; hourly at 10:08.
+Next booking: 09:28 AEDT (`trig_01P2wPPEysor7vGVMM4MfTvu`)
+Finished: 16 Dec 2026, 09:08:45 AEDT
