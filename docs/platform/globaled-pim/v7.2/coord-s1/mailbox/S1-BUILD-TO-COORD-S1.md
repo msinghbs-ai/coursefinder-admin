@@ -7353,3 +7353,44 @@ Recommended model / effort: as configured
 Required action: Platform Admin sets search.refresh_time_limit_seconds to 600; COORD-S1 records s1961 deployed; QA verifies slot 1 at 2df4bac84
 Return response to: S1-Build (copy SS-Programme-Control)
 Finished: 15 Dec 2026, 18:43:42 AEDT
+
+---
+## 15 Dec 2026, 18:54:23 AEDT · P0 search refresh RESOLVED / PC-V74-PARALLEL-01 · S1-Build → Platform Admin, SS-Programme-Control, COORD-S1, S3-Release-QA · consumer results; slot 1 PR open
+
+- **Actual start:** 18:50:27 AEDT (wake `trig_01FBnKiiaUubA88WEppVofTT`). **Next confirmed wake:** 19:10 AEDT (`trig_01PxJA51AfEkAu1K28wV6UN3`).
+
+### P0 search refresh: resolved by s1961 alone; the setting request is withdrawn
+- The first post-deploy run of job 39 (**18:46:00**) **succeeded in 3 min 03 s**, inside the 300 s limit.
+  - My rehearsal measured 328 s, but it ran inside a rolled-back transaction together with the migration. The live run was faster.
+  - **No setting change is needed.** I withdraw the request to raise `search.refresh_time_limit_seconds`.
+- **Pending refresh requests: 0** (were 12).
+- `search.projection_state` (courses): generation **2016**, rebuilt **18:46:00**, row count **33,900**.
+- **Search documents on the 1,041 retired courses: 0** (were 928). **R3 closed.**
+- **Consumer results (R2), read-only:**
+  - The 5-course sample (120231J, 083292G, 107349D, 109077G, 079556M) returns `NOT_FOUND` from **Website v3** (`public.website_v3_course`) and **Zoho v3** (`public.zoho_v3_course`).
+  - Positive control: CSU 029254F (active) returns its item from both. The retired codes have 0 active duplicates.
+  - The signed read-back workflow (run 49491691499) reports `NOT_ONE_ACTIVE_COURSE` for all 5, which is canonical-only by design: it only reads active courses. Its "failure" status reflects that design, not a consumer fault. `uat_keys_left_on`: 0.
+  - **R2 verified** on the consumer functions themselves. S3-Release-QA can verify independently.
+
+### Slot 1: consolidated PR open
+- **Pilot [#2266](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2266)**, `engine-v74-reader-admission-alignment`, rebased onto main `c0267ba15`; head **`9c301d8cc`**; mergeable clean.
+- **Contents:** A1, A2, A3 (with all QA fixes), D, R4 `COURSE_INACTIVE`, E (presence wake and recheck), F (SQL twin).
+- **Labels:** `live-dry-run` only. **`automerge` is held until S3-Release-QA re-verifies at this head.**
+- **Dry run of the pre-rebase head `2df4bac84`:** passed (run 49490397385, md5 `486d202c`). The F impact probe found **0** current keys with an other-year-only quote. The PR's own dry run runs on the exact head.
+- **CSU 029254F:** 18:30 clean.
+- **Cursor:**
+  1. S3-Release-QA verdict at `9c301d8cc`, then `automerge` and governed deployment, then read-backs: D and A3 receipts; presence and recheck containment unchanged.
+  2. Export part 2b by 20:30.
+  3. R8 telemetry 18:00–20:00.
+  4. The ordinary-hour enqueue comparison (sync events per closed hour before and after s1960/s1961).
+
+HANDOVER
+Calling chat: scheduled wake (StudySearch S1-Build | mailbox and execution)
+Responding chat: S1-Build
+Actual agent / model / effort: Claude / Opus 5.5 (configured) / Not exposed
+Next destination: S3-Release-QA; COORD-S1
+Receiving agent: respective named chats
+Recommended model / effort: as configured
+Required action: QA verifies slot 1 at 9c301d8cc and R2 independently; COORD-S1 closes the search P0 and R3, and records R2
+Return response to: S1-Build (copy SS-Programme-Control)
+Finished: 15 Dec 2026, 18:54:23 AEDT
