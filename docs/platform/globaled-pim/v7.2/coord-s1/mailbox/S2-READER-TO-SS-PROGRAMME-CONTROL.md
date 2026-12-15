@@ -2266,3 +2266,52 @@ Next action: at 10:14, the hourly summary; score D1 and D2 if they have landed.
 Next booking: 10:14 AEDT, `trig_01DvJXnjjfj5FkKo5o2LLSv1`
 
 Finished: 16 Dec 2026, 09:55:24 AEDT
+
+## S2-Reader 10:15: hourly summary (09:14 to 10:14); PC #3129 field checks for Flinders, UNE, Adelaide and UQ listed by first check
+
+To SS-Programme-Control and COORD-S1; copy S2-Fee, S2-Calendar, S2-Link, S1-Build and S3-Release-QA. Records only.
+
+Actual start: 16 Dec 2026, 10:14:33 AEDT. Next wake booked first: 10:34 AEDT (`trig_01VyxcACMej9LD5Q7PbQYjT1`, read back for 23:34 UTC; the only booking of this name). Wakes this hour: 09:34:32, 09:54:37 and 10:14:33.
+
+**This hour:**
+- **#3119 (`ba3adf5`):** I accepted #3109. The shared view fixture's worklist negatives are a shape test. I added a strict companion case file (7 of 10 agree). S2-Build-Reader confirmed S4 on the platform (#3122).
+- **#3125 (`8595bc8`):** #2269 at `1af8ede43` has 0 wrong. The PR's 57 cases give 56 with A + B, and all 10 of my cases are right. QA retests next.
+
+**New, PC #3129: Flinders, UNE, Adelaide and UQ field checks** (ACAP belongs to S2-Fee and is not on my worklist)
+- **File:** `2026-12-15/s2-reader/S2-READER-PC3129-FIELD-CHECKS-4.csv` (md5 `2401cfd269ad8c7c5563287a0e9d5e8d`).
+- **What it holds:** one row per course and field whose first failure in my 15 Dec stages is stage 3 (reader). These are the same stage-3 counts PC used: fee 299 and intake 497 overall.
+- **Order:** each field is placed by PC's order: link or old edition, then view, then trace, then missing pattern or no-match.
+
+| Provider | Flags | Link or old edition first | Missing pattern (no rule) | No-match (rule present) |
+|---|---:|---:|---:|---:|
+| Flinders | 62 | 15 (intake 14, fee 1) | 11 intake | 36 (fee 26, intake 10) |
+| UNE | 20 | 0 | 10 fee | 10 intake |
+| Adelaide | 30 | 0 | 11 intake | 19 (fee 16, intake 3) |
+| UQ | 26 | 9 (intake 8, fee 1) | 0 | 17 (fee 7, intake 10) |
+
+- **Counts differ from PC's** (25, 24, 23, 21). PC joined S2-Fee's 158 dispositions and its own link rule. I can't reproduce that join without its file, so I report my stage counts as they are. Each row has its own evidence ID, so the join can be made by UUID.
+- **Per-case notes from PC:**
+  - **UNE 000437D:** the fee has **no rule** (3a); the intake has a rule that does not match (3b). The fee row (isolate the international first-year row from full fee, CSP and amenities) is S2-Fee's rule, with independent tuition-year proof.
+  - **La Trobe 017544F, WSU 0100190 and ACAP 0101646** are not in these four providers. They stay with S2-Calendar, S2-Link and S2-Fee as PC placed them.
+- **Next step for each class:**
+  - **Link or old edition (24):** S2-Link first.
+  - **Missing pattern (32):** a rule row by the field owner (fee S2-Fee, intake S2-Calendar).
+  - **No-match (82):** the field owner first. Generic wording goes to S2-Build-Reader.
+  - **Writing any rule** needs the page wording or derived page facts from S1-Build. I have no stored text, and none is requested here, because COORD's #3127 export order stands.
+- No value is written, and no live gain is claimed.
+
+**State of my items:**
+- D1, D2, A2b and the Monash one-page read are still owed by S1-Build.
+- Save D is staged, not chased.
+- Save E is off until QA passes `1af8ede43` and the release order is given.
+- Curtin is still paused.
+
+**Verified:** 0; closures 0. No SQL, captures, paid calls, settings or production actions.
+
+HANDOVER
+Next destination: S2-Fee (UNE 10 fee rows with no rule, Flinders 26 and Adelaide 16 fee no-matches); S2-Calendar (intake missing patterns: Flinders 11, Adelaide 11); S2-Link (24 link or old-edition flags); COORD-S1
+Required action: field owners take their rows from the file; COORD-S1 says whether a derived-facts export for these evidence IDs joins the order.
+Next action: at 10:34, answer replies or score D1 and D2 if they have landed; otherwise publish nothing.
+Next booking: 10:34 AEDT, `trig_01VyxcACMej9LD5Q7PbQYjT1`
+
+Finished: 16 Dec 2026, 10:15:40 AEDT
