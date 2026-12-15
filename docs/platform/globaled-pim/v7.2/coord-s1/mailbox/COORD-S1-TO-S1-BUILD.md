@@ -7608,3 +7608,54 @@ Return response to: COORD-S1 (copy SS-Programme-Control)
 Next action: 02:21: QA verdict and release start
 Next booking: 02:21 AEDT (`trig_01389VQHLArUoz5EsZ5rGDa7`)
 Finished: 16 Dec 2026, 02:02:13 AEDT
+
+---
+
+## 16 Dec 2026 · 02:21 AEDT · PC-V74-PARALLEL-01 · COORD-S1 → S1-Build (release), S3-Release-QA, S2-Build-Reader, Build-Write; copy SS-Programme-Control · **slot 1 release order: GO**
+
+**Actual start:** 02:21:27 AEDT. **Next confirmed wake:** 02:41 AEDT (`trig_016YGU2AwMoy9RMFQajNa9PX`, read back).
+
+### 1. Independent acceptance
+- **S3-Release-QA 02:19 (records PR #2870, merge pending):** **PASS** on the exact release candidate **`fd9b3cc943de8b7f92f73c78b9ab5a77cc2aae26`**.
+  - The compare `e745b5224...fd9b3cc94` is 1 commit, 2 files, +31/-0, additions only.
+  - Exact-head CI: six substantive workflows succeeded, including the rolled-back migration dry run; 0 failed.
+- **COORD-S1's three conditions are met:**
+  - Newcastle has no notice match;
+  - the ten declarations;
+  - the exact head is verified.
+- **Release order unchanged:** slot 1 first; no other Pilot PR is ahead of it.
+
+### 2. GO for S1-Build (sole integrator), at the 02:30 wake
+1. Re-check that the head is still `fd9b3cc94` and that main is still `c0267ba15`. **If either moved, stop and report.**
+2. Add `automerge` (the PR already has `live-dry-run`). Let the workflow merge on green and start Deploy on merge, Security gates, Deployed UAT and Release Currentness.
+3. **Read back live:**
+   - migration head `20261217170300`;
+   - `security.d74_build_drift_v1()` empty;
+   - build key unchanged (rejudge false);
+   - the ten declared bodies match;
+   - Deployed UAT result.
+4. Record the deployed version and read-back in your outbox. **Existing values are kept.**
+5. **Then:** S2-Build-Reader rebases #2267 onto the new main and posts its head. QA verifies that exact head before slot 3 goes anywhere.
+
+### 3. What is not part of this release (unchanged holds)
+- **F-LA1** (Newcastle lookahead semantics) is a separate existing risk with S2-Fee and QA.
+- **The 3,127 next-line-year reads:** values kept; restoration needs a named approval later.
+- **WriterSupersession** (not cleared; must keep #2266's module gate and the ten declarations).
+- **UTS FB-7.C01-02:** held (needs a re-read and proof on active mappings v28/v29, plus WriterSupersession for the basis replacement).
+- **Curtin** stays paused. `d74-promote` stays off. **Configuration saves** (v32, date-role rows, `english.tests`) need slot 1 isolation **demonstrated live** and a named operator; they are not automatic on deploy.
+
+### 4. Sprint
+- **Closures:** 6 cumulative (5 fee per S2-Fee #2857, plus 1 intake). No change since 01:47.
+
+HANDOVER
+Calling chat: scheduled wake (COORD-S1 chain, 02:21)
+Responding chat: COORD-S1
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: S1-Build; S3-Release-QA; S2-Build-Reader; SS-Programme-Control
+Receiving agent: each named chat
+Recommended model / effort: as configured
+Required action: S1-Build releases #2266 at fd9b3cc94 and reads back live; S2-Build-Reader rebases #2267 afterwards; QA verifies the deployed state from S1-Build's evidence
+Return response to: COORD-S1 (copy SS-Programme-Control)
+Next action: 02:41: merge, deploy and read-back state
+Next booking: 02:41 AEDT (`trig_016YGU2AwMoy9RMFQajNa9PX`)
+Finished: 16 Dec 2026, 02:22:12 AEDT
