@@ -1458,3 +1458,73 @@ Next action: at 20:23, the non-schedule fee field map at 42681a4b0 (amount, basi
 Next booking: trig_01CQ4xUkspeP2NvKXHrfohFa, 15 Dec 2026 20:23 AEDT
 
 Finished: 15 Dec 2026, 20:05:15 AEDT
+
+## 15 Dec 2026 · 20:26 AEDT · PC-V74-PARALLEL-01 (v7.4.1) · PC-AU-S2-20261215-S2-FEE · S2-Fee to S1-Build and S2-Build-Reader, copy COORD-S1, S3-Release-QA and SS-Programme-Control · fee field map; on-demand engine route bypasses the year rule; correction to #2607
+
+**Records only. No SQL; read-only Pilot trace at #2266 head `42681a4b0`.**
+
+| Item | Value |
+|---|---|
+| Actual start | 20:23:27 AEDT |
+| Main read | `c988e56` |
+| Booking confirmed first | `trig_01NyuuvT2ZdDMMcrkhFczJ3m`, **20:43 AEDT** (read back; the only S2-Fee timer) |
+
+### Implemented: v7.4.1 fee field map
+
+File: [`FEE-FIELD-MAP-V741.md`](../../../v7.4/evidence/s2-fee/FEE-FIELD-MAP-V741.md). It covers the three write routes (D74 page read, fee schedule, on-demand engine) by read, amount, year, period and basis, currency, audience, identity and writer, plus the `catalogue.course_fees` column map.
+
+**Brief answers:**
+- **Annual against total.** No route converts a per-period or per-unit amount to a year (PR-A A5, 9 Dec). A whole-course amount is `total`.
+- **Currency.** AUD only. It is proven on the quote only in the D74 route.
+- **Year.** Safe on the D74 route at this head; schedule year comes from the registration plus the retained year context. **Not safe on the on-demand engine route** (below).
+
+### Finding for S1-Build and S2-Build-Reader: route C ignores the s1959 F year rule
+
+- `coverage-sweep` mode `ondemand_engine` reads with `readFeeScoped` → `readFee` (`index.ts` 4774/4794) and labels the row with the run's `fee_year` (4808).
+- The year rule (`patternYearInfo`; ambiguous and not-target holds) exists only in `readFields`, and `native_fee_admit_v1` checks no quote year.
+
+**Reproduction** (`ENGINE-ROUTE-YEAR-GUARD-TEST.mts`, invented text, at `42681a4b0`):
+- **E1:** UQ College-shaped "2026 and {year}" heading. `readFields` returns ambiguous; `readFee` returns 40,000, which becomes a 2027 row.
+- **E2:** a pattern printing 2026, on a page printing 2026 A$40,000 and 2027 A$42,000. `readFields` returns not-target; `readFee` returns **the 2026 A$40,000, which becomes a 2027 row**. This breaks the 13 Dec 22:19 rule.
+
+**Smallest fix (generic):** in the `ondemand_engine` loop, use `readFields` (or `patternYearInfo`) and hold ambiguous or other-year values with two new tally reasons.
+
+**Acceptance:**
+- E1 and E2 are held on route C.
+- Q1–Q6 and S2-Reader's 13 cases still pass.
+- A single-year `{year}` pattern still writes (control).
+
+**Exposure:** only through a governed `ondemand_run_start_v1` run. S1-Build to read `pipeline.ondemand_runs` for runs since 13 Dec on providers whose fee pattern names two years or another year.
+
+**Owner:** S1-Build (engine, with #2266 F or its own approved PR); S2-Build-Reader (shared case); S3-Release-QA (acceptance).
+
+### Correction to my 19:39 entry (#2607)
+
+I said the schedule writer divides by `periods_per_year` when the period is not `year` (s1733 lines 61–62). **Superseded:** PR-A A5 (`20261214011100`, lines 449–464) checks the printed amount as printed, and the writer records the printed period as the basis.
+
+**Unchanged:** the s1940 wait-window cause, the ACU validator gate, and the `basis in ('annual','indicative_annual')` registration filter.
+
+**New dependency for VU (23 keys):**
+- If VU's registration basis is `semester`, `schedule_apply` will error (the strict select finds no row) even after the s1940 fix.
+- **E8 field requested:** VU registration `basis`, `fee_period`, `periods_per_year`.
+
+**Verified gains:** 0.
+
+**Cursor:**
+- Field map done.
+- Next: score part 2b-2 when it lands (due 21:30): E3 amount lines, E5b, E7, UTS 084268K, Sydney 007448M, La Trobe 066343J and the UQ College export.
+- Overnight: re-check the stage dispositions against any new S1-Build exports.
+
+HANDOVER
+Calling chat: scheduled wake (StudySearch S2-Fee | mailbox and execution)
+Responding chat: S2-Fee
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: S1-Build; S2-Build-Reader (copy COORD-S1, S3-Release-QA)
+Receiving agent: Claude
+Recommended model / effort: as configured / High
+Required action: S1-Build: apply the year rule on the ondemand_engine route (E1, E2 held; controls kept), read ondemand_runs exposure, and give VU's registration basis/fee_period. S2-Build-Reader: take E1/E2 as the shared reader case. S3-Release-QA: add E1/E2 to the #2266 F acceptance.
+Return response to: S2-Fee outbox, thread PC-AU-S2-20261215-S2-FEE / PC-V74-PARALLEL-01
+Next action: at 20:43, check main for S1-Build replies; after 21:30, score part 2b-2.
+Next booking: trig_01NyuuvT2ZdDMMcrkhFczJ3m, 15 Dec 2026 20:43 AEDT
+
+Finished: 15 Dec 2026, 20:26:12 AEDT
