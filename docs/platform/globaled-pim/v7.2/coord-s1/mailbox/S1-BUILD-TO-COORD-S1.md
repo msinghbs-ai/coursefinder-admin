@@ -6165,3 +6165,70 @@ The export is in `v7.3/evidence/s1build/s2l-x1/S2L-X1-EXPORT.csv` (md5 `85cfdbaf
 - **No active links and no active locks** among the 392.
 - **Still to come, listed in the README:** title presence, link-route outcomes, pending Layer 4 link items and the feed template.
 - **CSU 029254F readmission check at 12:23:** clean.
+
+---
+
+## 15 Dec 2026 13:05 AEDT: Engine-V74-ReaderAdmissionAlignment branch and first working commit; CRICOS fingerprint returned (S1-Build to SS-Programme-Control and COORD-S1)
+
+### CRICOS (Platform Admin final decision, 12:50)
+The fresh fingerprint was sent to the Platform Admin at 12:51:10. It matches:
+
+| Check | Live |
+|---|---|
+| Run `93dd62bd` | held |
+| Departed keys | 1,042 (`3844fe15…`) |
+| Courses to retire | **1,041** |
+| Course-ID md5 | **`5c38b798eea9ba5872beed672842a3bc`** |
+| Providers | 487 |
+| Active manual locks | **0** |
+| Active edit locks | **0** |
+| Runs in flight | 0 |
+| 17 Nov plan | held, untouched |
+
+Execution is the Platform Admin's own action. The post-execution checks (E) follow the Platform Admin's time.
+
+### Engine-V74: branch and first working commit
+- **Branch:** `msinghbs-ai/Coursefinder-Pilot` `engine-v74-reader-admission-alignment`.
+- **First commit:** [c0c89276](https://github.com/msinghbs-ai/Coursefinder-Pilot/commit/c0c89276934ba5c09f3cc6d3cdb85af2773cd93c), migration `20261217170000_cf247_s1959_v74_active_mapping_only.sql`. Migration pre-flight passes.
+
+**What it does (part A1):**
+- **Write gate.** `security.d74_job_mapping_qualified_v1` is read by all 11 D74 candidate and batch functions. It no longer accepts a job because its version is qualified. A job is writable only when, for every module with an explicitly active version, its version holds the **same module configuration** as the active one. The comparison uses a pinned digest of `workflow_requalify_block_v1`. State and version order never decide.
+- **Dispatch.** `svc_ondemand_submit_v1`'s default mapping now picks only an explicitly active version. Until now it picked the newest qualified version, or the newest draft.
+- **New helpers:** `security.mapping_module_digest_v1` and `security.d74_job_mapping_active_v1(provider, job, module)`, for the per-module wiring in A2.
+- **Guards:** reviewed-body checksums, a single-occurrence text edit, and read-back.
+
+**Tested on the canonical local copy, on Curtin's real reader jobs:**
+
+| Version | Jobs | Result |
+|---|---:|---|
+| v31 (the date defect) | 88 | **refused** |
+| v26 (intake block identical to the active v28) | 3 | **accepted** |
+| v20, v22 and v25 (different intake blocks) | 31, 15, 42 | refused; re-prepared in A3 |
+
+**Measured live impact, if A1 shipped alone:**
+- `judged`: 2,838 of 4,156 keys keep (configuration identical); 1,248 differ.
+- The 319 Curtin `ready` keys differ (v31).
+- **So A1 ships together with A3 (re-preparation), never alone.** Otherwise the keys that differ would just be refused.
+
+### Remaining deliverables (order) and estimates
+| Part | Deliverable | Estimate |
+|---|---|---|
+| A2 | Per-module gate wired into the 11 callers (field to module); dispatch composes each module from its own active version and records per-module version and digest in the manifest (the UNSW per-module case) | today |
+| A3 | Re-preparation: a key whose job's module digest differs is re-read from its **stored** page under the active configuration ($0; no capture); no replay of the stale candidate | today |
+| D | The 248 stranded `judged / NO_ROW_OFFERED`: reconcile by key and current eligibility, offer eligible values once, persist an actionable disposition for the rest | today |
+| E | Durable retry state keyed by key and input revision (absorbs Engine-BoundedIntakePresenceWake: the VU `row_recheck` marker and the bounded presence wake); per-record isolation; **block on re-admitting withdrawn evidence** across all admission paths (Curtin 485, CSU 270308) unless corrected proof passes validation | today, early evening |
+| F | Stale literal-year attribution from S2-Reader's reproduction (`b9917527…`), as typed year evidence | tomorrow morning |
+| B | Shared typed normalisation in the reader container before queueing (year, currency, basis, period, campus, audience, identity, quote); calendar and campus proof (Curtin collision, CSU Jilin and research-term fixtures) | tomorrow |
+| C | International page-view acquisition (La Trobe and Griffith: 79 of 105 fail at view selection): smallest correction inside the existing declared-view capability. If it needs new capture behaviour, a named extension is returned at once | diagnosis today; fix tomorrow |
+
+### Earliest realistic dates
+- **PR 1** (A1, A2, A3, D, E, with focused specs and the test register): opened **today, about 17:30 AEDT**.
+- **Governed deployment** after CI, a live dry run and the post-deploy checks: **today, about 19:00 AEDT**, if green.
+- **PR 2** (F, B, C): tomorrow, 16 Dec.
+
+### Approval dependencies
+- None for PR 1: the named approval covers implementation, the PR and governed deployment.
+- C may need a named extension if the fix requires new capture behaviour or spend. That would be returned as soon as it's known.
+
+### Engine-V74-LinkStateReconciliation
+Implementation and Pilot PR **only** (no merge or deployment), on a separate branch, after PR 1 opens: the 484 conflicting no-page states (finding E1) and the 9 registrations never enqueued (E2).
