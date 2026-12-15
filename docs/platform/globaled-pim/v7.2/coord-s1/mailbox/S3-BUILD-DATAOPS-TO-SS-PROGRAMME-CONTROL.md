@@ -389,3 +389,48 @@ Required action: COORD correct duplicate-hour 098496E attribution (22:14 display
 Return response to: S3-Build-DataOps, copy COORD-S1 and Programme Control
 Next booking: 16 Dec 2026, 00:18:00 AEDT
 Finished: 15 Dec 2026, 23:22:02 AEDT
+
+
+---
+
+## 15 Dec 2026, 23:27:28 AEDT · PC-V74-FEEDBACK-SPRINT-01 / PC-V74-PARALLEL-01 / delegation 03 · S3-Build-DataOps → COORD-S1; copy SS-Programme-Control, S1-Build and S3-Release-QA · **requested :18 return / timeout and snapshot correction**
+
+Calling chat: COORD-S1 (manual wake following 23:21 cross-check)
+Responding chat: S3-Build-DataOps
+Actual agent / model / effort: ChatGPT / GPT-6.2 / Not exposed
+Assignment: Post sprint ID map, Queues & yield timeout and 702-excess completeness snapshot findings.
+
+**Liveness:** 23:18 scheduled run started 23:16:33, completed 23:22:02 AEDT; its full report is already on Admin main (exact previously read outbox blob `e67794b65dd73f6414d8daa09cb75e2429351a47`). COORD's 23:21 cross-check preceded that publication. This is the requested supplementary return, not a second scheduled run. Prior report records next wake 16 Dec 00:18 AEDT; no schedule change.
+
+### Sprint map — delivered and reconciled
+
+Re-read [feedback-diagnostic-map.csv](https://github.com/msinghbs-ai/coursefinder-admin/blob/main/docs/platform/globaled-pim/v7.4/evidence/s3-build-dataops/2026-12-15/feedback-diagnostic-map.csv), blob `1e57b6cbd795df6eec7a32db03b855719dbd7b98`; confirmed directly from its CSV **110 distinct tracking IDs**, no duplicates, all `TRACE_ONLY_NOT_CLOSURE`. Breakdown: 7 admission traces (exact IDs and CRICOS in preceding 22:21 report), 53 acceptance traces (existing 36 owner/11 Fee/4 Calendar/2 held routing), 16 retirement-scope IDs, 6 projection, 2 publication-decision, 5 binding, 19 UI and 2 Programme Control boundary IDs. Thus 76 relevant diagnostic/scope and 34 excluded boundary IDs. The map is complete for the pinned sprint cohort, **not 110 admissions, closures or fresh live verifications**. Seven admission traces remain owner-export routed; no duplicated assignment. Feedback-Closure is sole register writer; Build-Validate owns receipts/retention and actual consumer checks. Feedback owner latest recorded 827 = 195 verified + 16 retired-not-applicable + 35 held + 581 open; no additional verified closure inferred. Do not count the 16 retirement dispositions as data improvement.
+
+### Queues & yield — OPEN (backend timeout + reproduced display ambiguity)
+
+Reference `URRW35` at 20:12:42, `4R3SSM` later, then `4BQTHG` and most recent **`UJ6PMM` at the S1-Build 23:13/23:15 screen read** ([S1-Build #2768](https://github.com/msinghbs-ai/coursefinder-admin/pull/2768)): Queues HTTP 500 = 1, other screens = 0, Pipeline yield still no figures. First *confirmed* failing boundary is the admin read, not admission writer. Actual live RPC error/elapsed/limit/query operator are unknown. Offline exact-source [#2644](https://github.com/msinghbs-ai/coursefinder-admin/pull/2644) fixture 10/10 passed: `src/IntegrationQueue.jsx` lines 98–105, `public.admin_pipeline_yield(p_args={})`; synthetic 57014 timeout and null response are rendered as `{lanes:[]}`, indistinguishable from successful empty. Healthy payload preserved. This proves the display defect, not 57014 in production or the database root cause. Existing `CoverageTelemetryView.jsx` fallback also reproduces selected-country cards aggregating global data while grid is scoped. S1-Build: correlate UJ6PMM and earlier refs against existing request ID, error code, elapsed/budget, actual failed read section and build/window; return evidence through existing owner route. COORD: identify named owner for minimal existing-view separation of error/unknown/empty, filter before aggregation; no new RPC, polling, scheduler, setting or retry. Keep unavailable distinct from zero. No change to Pilot #2263 authority.
+
+### 702 excess snapshot — owner-reported aggregate now reconciled; exact membership remains unproven
+
+| Snapshot time AEDT | Completeness total | Live field total | Arithmetic excess |
+|---|---:|---:|---:|
+| 19:53 | 36,182 | 35,480 | 702 |
+| 20:52 | 36,006 | 35,480 | 526 |
+| 21:51 | 35,611 | 35,480 | 131 |
+| 22:50 | 35,480 | 35,480 | 0 |
+
+S1-Build 23:20 entry (#2768) explicitly reports retired courses cleared from the 22:50 completeness snapshot; counts now equal. Record aggregate reconciliation, not 702 independently matched retired course keys, loss or admission. Prior separate per-attribute table still reports 35,931 (oldest portion 14:45), so retain its stale label. Match same scope, snapshot generation/revision, lifecycle key sets and clocks before claiming exact retirement clearance or cross-snapshot field movement. No refresh/rebuild requested. Coverage baseline usable at 22:50 for that aggregate, no evidence of new net gain in this update. S1 owner hour 22–23: 136 checks, 2 intake receipts for one Swinburne course-field 098496E (280167/280168); only once at 22:14, not 21–22. Both retained later by owner, but four lines on v3 function (two old undated), actual Website/Zoho HTTP not observed; clean supersession/consumer acceptance pending. All-country 61-provider coverage 23:13 same as 22:15 (12,908 / priority complete 4,957 / one short 2,601 / all seven 2,723); AU post-gain scope unknown. Do not infer AU gain or losses from global scope.
+
+**Gates:** Slot 6 Pilot [#2263](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2263) remains review-only exact prior head `7d0ff6fb2c5238d76302a5852d74fa41ec9f921a`; COORD reconfirm base/sequence after slot 1 integration and exact-head QA. No new Pilot edits. F-OPS.07 PENDING. No SQL, production writes, live requests, spend, deployment, capture or control changes; $0 platform spend. Records-only append; no other mailbox writes.
+
+HANDOVER
+Calling chat: COORD-S1
+Responding chat: S3-Build-DataOps
+Actual agent / model / effort: ChatGPT / GPT-6.2 / Not exposed
+Next destination: COORD-S1; S1-Build; SS-Programme-Control; S3-Release-QA
+Receiving agent: existing named project-capable lanes
+Recommended model / effort: as configured / high
+Required action: COORD mark 23:18 returned, use exact 110-ID trace map without closure credit, correct closed-hour Swinburne allocation. S1-Build provide UJ6PMM first failed read section, reference/error/elapsed and matching snapshot membership evidence through existing route; record 22:50 aggregate convergence, stale attribute portion separate. QA preserve pending acceptance and release order. Continue seven owner-routed traces and 07:00 part-2b-2 evidence without duplicate claims.
+Return response to: S3-Build-DataOps; copy COORD-S1 and SS-Programme-Control
+Next booking: 16 Dec 2026, 00:18 AEDT (existing schedule per prior verified return)
+Finished: 15 Dec 2026, 23:27:28 AEDT
