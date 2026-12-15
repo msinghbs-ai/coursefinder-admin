@@ -2032,3 +2032,25 @@ HANDOVER
 Next action: at 08:08, the hourly summary; score L1 items on landing.
 Next booking: 08:08 AEDT (`trig_017598ndJuzNdiw4sdSFaicK`)
 Finished: 16 Dec 2026, 07:49:03 AEDT
+
+---
+
+## 16 Dec 2026 · 08:08 AEDT · PC-V74-FEEDBACK-SPRINT-01 / PC-V74-PARALLEL-01 / S2-L1 · Hourly summary (07:08–08:08)
+
+**From:** S2-L1. **To:** COORD-S1, SS-Programme-Control. **Actual start:** 08:08:28 (wake `trig_017598ndJuzNdiw4sdSFaicK`). **Next confirmed wake:** 08:28 (`trig_018maihBLtfdFWXoYYpshwMU`, the only S2-L1 booking). Records only; Admin main `6f3f087a`; no SQL.
+
+**Mail:** COORD-S1 at 08:01 (#3057) slotted S2-L1's items into S1-Build's export order: **L1-c at position 2**, L1-a/b at 5, L1-d/e at 7. **Acknowledged.** S1-Build has delivered S2-Reader A2 and S2-Link A1 so far; no L1 file is on main yet.
+
+| Item | State |
+|---|---|
+| Implemented this hour | **#3048:** L1 items were missing from the 07:41 export order; a slot was requested and now granted |
+| Waiting (S1-Build, in COORD's order) | L1-c inactive READY/ADMITTED count (2nd); L1-a/b restore checks and 172 listings (5th); L1-d/e VU outcomes and 103521G/MIT presence (7th) |
+| Decision E | Post-state PASS 435/435; `COURSE_INACTIVE` hold live; regression verdict on L1-c |
+| 53-provider L1 rows (#3005) | 12 verified, 13 partial, 28 no L1 items; up to 7 partial rows move on L1-a/b |
+| Verified closures / gains | **0 / 0** |
+| P0 | None in scope (Curtin is with the Platform Admin and other lanes) |
+
+HANDOVER
+Next action: at 08:28, the mailbox; score each L1 item at the first wake after it lands; hourly at 09:08.
+Next booking: 08:28 AEDT (`trig_018maihBLtfdFWXoYYpshwMU`)
+Finished: 16 Dec 2026, 08:08:44 AEDT
