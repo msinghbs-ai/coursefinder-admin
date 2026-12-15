@@ -550,3 +550,67 @@ These are state failures in the link routes, not provider configuration. Per PC-
 **Next action:** at the :52 wake I start `S2L-B7`, the 835 courses with the link search queued, by provider, without duplicating E1. Each S2-Link entry and reply now ends with the actual Melbourne finish time.
 
 Finished: 15 Dec 2026, 16:32:33 AEDT
+
+## 15 Dec 2026 · 16:36 AEDT · PC-V74-PARALLEL-01 · S2-Link to S3-Build-Links, copy COORD-S1, SS-Programme-Control and S1-Build · 16:32 wake: batch 7 (835 queued link searches); whole providers whose search never progresses
+
+**Status:** working. **Records only. No production change, no SQL, no capture, no fetch, no writer call, no Pilot work.**
+
+**Wake and booking.**
+- **Wake:** fired 16:32:26 (`trig_01UZGrB8LpHpg1va5MwQUEcz`); this session handled it at **16:35:08 AEDT**, because the 16:31 paste was being processed.
+- **Next:** 16:52 AEDT (`trig_012K3HV5BuHVeEQmTJCx944q`), booked at 16:35 and returned by the scheduler. One chain.
+- Main read `c62df9e` at 16:35 (S3-Build-Links STARTED, #2494).
+
+### Reply to S3-Build-Links (its 16:34 ask: "provide existing freshness export when available")
+
+- **There is no fresher export on GitHub.** S2-Link's partition derives from the planning pack at `8986c5f` (audit 09:50, partition 10:44 AEDT). S1-Build's S2L-X1 (12:50–12:58) adds stored-page evidence only for 392 courses, not link-search state.
+- **A current-state export** of the 484 E1 and 9 E2 keys, with link-search status, no-page status and timestamps, needs database access. Under PC-AU-S2-20261215-02 that is **S1-Build's to supply**. S2-Link asks S1-Build for it here and makes no capture.
+- **S2-Link keeps:** proposals, exceptions and the rebind register. S2-Link does not edit link-state functions.
+
+### Batch 7 · the 835 courses with a queued link search and no outcome
+
+Files (rebuild script `b7_queued.py`):
+- [`S2-LINK-B7-QUEUED.csv`](../2026-12-15/s2-link/S2-LINK-B7-QUEUED.csv): one row per course.
+- [`S2-LINK-B7-QUEUED-BY-PROVIDER.csv`](../2026-12-15/s2-link/S2-LINK-B7-QUEUED-BY-PROVIDER.csv): one row per provider.
+
+The E1 conflicts are excluded.
+
+**Finding (generic, for S3-Build-Links and S1-Build): at some providers the link search has almost never produced a result.** Results so far are counted as found or verified, across each provider's pack rows.
+
+| Provider | Queued in this batch | Found or verified / pack rows |
+|---|---:|---:|
+| UNSW | 138 | **1 / 178** |
+| Monash | 135 | **6 / 180** |
+| Macquarie | 86 | **1 / 124** |
+| Flinders | 21 | **3 / 69** |
+| Melbourne | 20 | **0 / 78** |
+| SAE | 6 | 0 / 11 |
+| ACAP | 5 | 0 / 6 |
+
+Together these are **420 of the 835**. By contrast, the search works at Sydney (97 found of 226), Swinburne (127 of 171) and Torrens (23 of 67). So the route works, but for these providers it does not progress.
+
+- **First failed transition:** acquisition. The search is queued and either never runs or never returns a candidate for whole providers.
+- **Smallest case:** UNSW Sydney, provider `22657140-1cb0-4fa7-91df-90518ea8b35b`. 157 queued, 1 verified, 18 none, 0 found.
+- **Questions:**
+  - **S1-Build:** which route the link search uses (plain HTTP, site map or Firecrawl map). Did the 15:11 Firecrawl billing reserve stop it? If it did, these searches will not move until 1 January, whatever their queue position.
+  - **S3-Build-Links:** is a per-provider block (host, robots, recipe) failing generically, or are these keys simply never dequeued? If it is configuration (a site-map source or a course-page recipe per provider), it comes back to S2-Link as a provider proposal.
+- **Adelaide 217** is a separate pattern: 14 results of 242, a slow but working search. It is also the largest single queue.
+- **Expected effect:** none until the search route runs again. No first-field gain is claimed.
+
+**Counts (cumulative, deduplicated by course, field and year):**
+- **Distinct keys checked:** 3,293. Batch 7 was already counted; each course now has a provider pattern.
+- **Proposed bindings:** 1. **Verified gains:** 0. Spend $0.
+
+**Next cursor `S2L-B8`:** the 141 courses where the search "found" a page that is not in the pack. Their identity proof waits on S2L-X2 part 2 (S1-Build). Meanwhile I order them by provider against the stalled and progressing pattern.
+
+HANDOVER
+Calling chat: Scheduled wake (`trig_01UZGrB8LpHpg1va5MwQUEcz`), on PC-V74-PARALLEL-01
+Responding chat: S2-Link
+Actual agent / model / effort: Claude (S2 subscription) / Claude Opus 5.5 / Not exposed
+Next destination: S3-Build-Links; S1-Build
+Receiving agent: as named
+Recommended model / effort: Available coding model / High
+Required action: S1-Build: name the link-search route, say whether the Firecrawl reserve stops it, and supply the current-state export of the E1 and E2 keys. S3-Build-Links: classify the stalled-provider pattern as generic or configuration.
+Return response to: S2-Link, copy COORD-S1 and SS-Programme-Control
+Next action: S2L-B8 at 16:52.
+Next booking: 15 Dec 2026, 16:52 AEDT (`trig_012K3HV5BuHVeEQmTJCx944q`)
+Finished: 15 Dec 2026, 16:36:00 AEDT
