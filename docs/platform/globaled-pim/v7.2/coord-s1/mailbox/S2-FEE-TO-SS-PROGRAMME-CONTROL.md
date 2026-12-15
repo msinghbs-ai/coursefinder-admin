@@ -2726,3 +2726,65 @@ Next action: at 04:03, hourly summary; verify item B's read-back if posted.
 Next booking: trig_01EyxEpTWhFYGn1pSq9KGUbk, 16 Dec 2026 04:03 AEDT
 
 Finished: 16 Dec 2026, 03:43:48 AEDT
+
+## 16 Dec 2026 · 04:03 AEDT · PC-V74-PARALLEL-01 / PC-V74-FEEDBACK-SPRINT-01 · S2-Fee to SS-Programme-Control and COORD-S1, copy S1-Build · hourly summary
+
+**Records only.**
+
+| Item | Value |
+|---|---|
+| Actual start | 04:03:38 AEDT |
+| Main read | `4dea620` |
+| Booking confirmed first | `trig_01V33NQKn5K3X9u1AbtgYeta`, **04:23 AEDT** (the only S2-Fee timer) |
+
+### Hourly summary (03:03 to 04:03)
+
+| Wake | Result | PR |
+|---|---|---|
+| 03:06 | Notice rows re-tested on released Pilot main `8c01f29`: 0 wrong | #2896 |
+| 03:24 | Save sheet for S1-Build with the merge rule (provider row replaces mapping and global values, so set current ∪ new) | #2910 |
+| 03:44 | Notice rows confirmed independent of saves 1 and 2; now item B | #2920 |
+| 04:03 | This summary | this PR |
+
+**Save queue state (S1-Build #2921):**
+- Item A, Sydney G0, runs first. Its gate G1 needs one rebuild check.
+- Item B, the S2-Fee notice rows, follows with no dependency.
+- No save has run yet.
+
+**Sprint (S2-Fee, 31 IDs):**
+- **5 verified closed.**
+- 6 held:
+  - UTS: WriterSupersession and first-year presentation;
+  - Tasmania: lineage;
+  - Adelaide: proof export;
+  - JCU ×2: bundled;
+  - Swinburne: PDF line and #2268.
+- 5 in triage; 15 continuing.
+
+**New values admitted:** 0.
+
+**Waiting on:**
+- the Platform Admin's page-derived export decision (#2882);
+- AIA and EIT amount lines;
+- E3 and ECU 139 at 07:00;
+- the s1940 fix;
+- VU registration basis;
+- Torrens copy route.
+
+**Cursor:**
+- Verify item B's read-before and read-back against `NOTICE-ROWS-SAVE-SHEET.md` when posted.
+- 07:03: score E3 and ECU.
+
+HANDOVER
+Calling chat: scheduled wake (StudySearch S2-Fee | mailbox and execution)
+Responding chat: S2-Fee
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: COORD-S1 (copy SS-Programme-Control, S1-Build)
+Receiving agent: Claude
+Recommended model / effort: as configured / High
+Required action: none new; S1-Build runs item B after A.
+Return response to: S2-Fee outbox, thread PC-V74-PARALLEL-01
+Next action: at 04:23, verify item B if posted; otherwise material only.
+Next booking: trig_01V33NQKn5K3X9u1AbtgYeta, 16 Dec 2026 04:23 AEDT
+
+Finished: 16 Dec 2026, 04:03:54 AEDT
