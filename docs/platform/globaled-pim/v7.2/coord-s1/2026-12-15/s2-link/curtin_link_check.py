@@ -1,7 +1,7 @@
 """S2-Link Curtin evidence check (Programme Control #3038 item 2), records only, from files on main. No fetch, capture or SQL.
 Usage (repo root): python3 -I curtin_link_check.py <out.csv>
 Rows:
-  PERTH4  102741C, 103850A, 107667A, 110823A: title, stored evidence ID and URL from the P0 manifest, and what that URL itself shows
+  PERTH5  041070B (Psychology, first in COORD #3043 order), 102741C, 103850A, 107667A, 110823A: title, stored evidence ID and URL from the P0 manifest, and what that URL itself shows
           (own host, course slug, declared region). Identity by CRICOS, 2027 offer and audience stay UNRESOLVED until a stored-copy fact
           (does the copy print exactly this CRICOS; any 2027 international offering) is exported. No intake on a page does not prove
           domestic-only.
@@ -13,7 +13,11 @@ csv.field_size_limit(10**9)
 G = 'docs/platform/globaled-pim/'
 CURTIN = '982fb12f-41ed-4358-9d1b-d7422b3089dd'
 NOTCOURSE = re.compile(r'//search\.|/results|//publications\.|/page/\d+', re.I)
-PERTH4 = ['102741C', '103850A', '107667A', '110823A']
+PERTH4 = ['041070B', '102741C', '103850A', '107667A', '110823A']
+# Programme Control #3042 (07:34-07:36, public rendered pages; NOT the stored capture): CRICOS printed on the live page, intake section
+PC3042 = {'041070B': 'live page prints 041070B; semesters 1 and 2 without year; audience switch returns a domestic segment',
+          '102741C': 'live page prints 102741C; no intake shown', '103850A': 'live page prints 103850A; no intake shown',
+          '107667A': 'live page prints 107667A; no intake shown', '110823A': 'live page prints 110823A; no intake shown'}
 MAN = G + 'v7.3/evidence/s1build/p0-curtin/curtin-p0-recovery-manifest.csv'
 COH = G + 'v7.2/coord-s1/2026-12-13/S1-BUILD-COHORT-1800.csv'
 RET = set()
@@ -36,12 +40,13 @@ def main(out):
         cu = next((r['course_id'] for r in coh if r['course_code'] == c), '')
         for ev, u in evs or [('', '')]:
             host, slug, region = url_facts(u) if u else ('', '', '')
-            rows.append(dict(set='PERTH4', cricos=c, course_uuid=cu, title=ms[0]['course_name'] if ms else '',
+            rows.append(dict(set='PERTH5', cricos=c, course_uuid=cu, title=ms[0]['course_name'] if ms else '',
                              evidence_id=ev, url=u, url_host=host, url_slug=slug, url_region=region,
                              open_to_international_flag=ms[0]['open_to_international'] if ms else '',
-                             identity_state='UNRESOLVED: title matches the URL slug; CRICOS on the stored copy not exported',
+                             live_render_pc3042=PC3042.get(c, ''),
+                             identity_state='UNRESOLVED: title matches the URL slug; live page prints the code (PC #3042) but the STORED copy is not shown to print it',
                              offer_2027_state='UNRESOLVED: no intake on the page does not prove domestic-only or no offer',
-                             audience_state=('URL_DECLARES_REGION_INT (view requested, not proof the copy served it)' if region == 'int' else 'UNRESOLVED'),
+                             audience_state=('UNRESOLVED: URL asks region=int; query or switch text is never proof (PC #3042), served heading and segment needed' if region == 'int' else 'UNRESOLVED'),
                              owner='S1-Build (stored-copy facts for this evidence ID), then S2-Link; S2-Calendar for the offering',
                              result='HOLD'))
     # titles and Curtin URLs already on main for the 71
@@ -63,7 +68,7 @@ def main(out):
     for c, r in sorted(codes.items()):
         t = ' | '.join(sorted(titles[c])); us = ' '.join(sorted(urls[c]))
         rows.append(dict(set='CURTIN71', cricos=c, course_uuid=r['course_id'], title=t, evidence_id='', url=us, url_host='', url_slug='',
-                         url_region='', open_to_international_flag='',
+                         url_region='', open_to_international_flag='', live_render_pc3042='',
                          identity_state=('REJECTED_NOT_COURSE_PAGE (search results or a publication page; title only)' if us and all(NOTCOURSE.search(x) for x in us.split())
                                          else 'CANDIDATE_ON_MAIN_UNPROVEN' if us else ('TITLE_ON_MAIN_NEEDS_EXPORT' if t else 'NEEDS_EXPORT')),
                          offer_2027_state='UNRESOLVED', audience_state='UNRESOLVED',

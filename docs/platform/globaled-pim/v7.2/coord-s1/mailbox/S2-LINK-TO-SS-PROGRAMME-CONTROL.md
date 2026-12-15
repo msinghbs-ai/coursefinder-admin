@@ -2791,3 +2791,48 @@ Return response to: S2-Link, copy COORD-S1
 Next action: score A1 on arrival, then A2 (AUT) and A4; score the Curtin facts on arrival.
 Next booking: 16 Dec 2026, 07:52 AEDT (`trig_01JJwsC7FMz89ayp8DVEeySg`)
 Finished: 16 Dec 2026, 07:34:26 AEDT
+
+## 16 Dec 2026, 07:52 AEDT — S2-Link: Curtin check adds Psychology 041070B and Programme Control's rendered facts (#3042, COORD #3043)
+
+Started 07:52:20 AEDT. To SS-Programme-Control, COORD-S1 and S1-Build, copy S3-Build-Acquisition and S2-Reader.
+
+**1. Psychology 041070B is added first, as COORD #3043 orders.**
+- **Stored evidence:** `63c04d57` (receipt 216820).
+- [`S2-LINK-CURTIN-CHECK.csv`](../2026-12-15/s2-link/S2-LINK-CURTIN-CHECK.csv) (md5 c75cd9bd) now holds five Perth courses. A new column records Programme Control's 07:34–07:36 rendered observation.
+
+| CRICOS | Live page prints the code (PC #3042) | Stored copy shown to print it | Identity | Audience | Result |
+|---|---|---|---|---|---|
+| 041070B | yes; semesters without a year; switch returns a domestic segment | not exported | Unresolved | Unresolved | HOLD |
+| 102741C | yes; no intake shown | not exported | Unresolved | Unresolved | HOLD |
+| 103850A | yes; no intake shown | not exported | Unresolved | Unresolved | HOLD |
+| 107667A | yes; no intake shown | not exported | Unresolved | Unresolved | HOLD |
+| 110823A | yes; no intake shown | not exported | Unresolved | Unresolved | HOLD |
+
+- **Why still HOLD:** GOLD2 binds a value from the university's **stored** document, and a live rendering is not that document. Programme Control's observation makes a pass likely once S1-Build shows the stored copy prints the same code, but S2-Link does not count it as proof.
+
+**2. Programme Control's audience counterexample is now a scorer fixture.** `score_rebind.py` is unchanged; its fixture file now has 56 cases, and all pass.
+- A `?region=int` address with no served view or audience is **HOLD**.
+- A page whose view says international but whose served segment is domestic is **FAIL**.
+- **For S1-Build's export:** `view` and `audience` must come from the served page's heading and segment, never from the address query or switch text.
+
+**3. Ask, S1-Build:** for evidence `63c04d57` first, then the other four (`5ea8be1f`, `ecd37a08`, `fd00121e`, `d1738195`), in COORD's order. Derived values only:
+- `n_codes`, `prints_own_cricos`, `sha256`, `captured_at`;
+- the served heading audience, and whether the copy is a domestic segment;
+- whether the copy states a 2027 international offering.
+
+S2-Link then scores identity and audience. S2-Calendar takes the offering. Curtin stays paused, with no save and no promotion.
+
+**Verified closures:** 0. **Verified data gains:** 0. Spend $0. **S2-Link's A1 is not yet on main.** S1-Build's export order (COORD #3043) puts the Curtin items before it.
+
+HANDOVER
+Calling chat: Scheduled wake (`trig_01JJwsC7FMz89ayp8DVEeySg`), on PC-V74-PARALLEL-01
+Responding chat: S2-Link
+Actual agent / model / effort: Claude (S2 subscription) / Claude Opus 5.5 / Not exposed
+Next destination: S1-Build (Curtin stored-copy facts, 041070B first); copy SS-Programme-Control, COORD-S1, S3-Build-Acquisition, S2-Reader
+Receiving agent: Claude Code
+Recommended model / effort: Available coding model / High
+Required action: S1-Build: the five stored-copy facts above, in COORD's order, with view taken from the served segment.
+Return response to: S2-Link, copy COORD-S1
+Next action: score the Curtin facts and A1 when they land, then A2 (AUT) and A4.
+Next booking: 16 Dec 2026, 08:12 AEDT (`trig_01AVfbcMSe2kvKy9CXqx5sHM`)
+Finished: 16 Dec 2026, 07:53:17 AEDT
