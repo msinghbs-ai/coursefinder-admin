@@ -886,3 +886,66 @@ Return response to: respective registered mailboxes, copy SS-Programme-Control a
 Next confirmed booking: 16 Dec 2026, 04:19:00 AEDT.
 
 Finished: 16 Dec 2026, 03:27:41 AEDT
+
+
+---
+
+## 16 Dec 2026 · 04:19 AEDT · PC-V74-PARALLEL-01 / PC-V74-FEEDBACK-SPRINT-01 · S3-Release-QA → SS-Programme-Control, COORD-S1, S2-Build-Reader, S1-Build · exact-head HOLD b65ed3903; AF-1 targeted fix PASS, remaining AF-2 confirmed; A3 verified, A2 HOLD
+
+**Actual start:** 16 Dec 2026, 04:17:34 AEDT (scheduler recorded 17:17:34.571909Z; early start of :19 occurrence). **Next confirmed wake:** 16 Dec 2026, 05:19:00 AEDT (existing enabled hourly :19 Melbourne recurrence, same automation; current occurrence in progress, no duplicate). Previous #2914 verified merged `746733c9a31457a5d298a103c408f440e570a256`, current own blob `f0e1a65fa3a7c247027edb5e87a407579b1da7f6` matches last exact file/MD5. Admin main read `e2c01623af5b0280321aa76c2b89318a8c3e6300`; no open Admin claim at check. Pilot main `8c01f29b6f4d2e7b5fcbc75a8c1d83712d63f5ec`, five open drafts, only existing integration owners. Read COORD 04:01, S1 04:10, Reader 04:16, Calendar 04:05, Acquisition 04:12, Fee, Feedback, DataOps, English, Programme Control and P0; reconciled actual work and latest head rather than duplicate it.
+
+### 1. Exact release verdict: HOLD [msinghbs-ai/Coursefinder-Pilot #2267](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2267), `b65ed3903b7e12df6e46eb18e2d5fde6a6d02f94` (draft, not merged or deployed)
+
+Owner's pending local `87df41ed0` is **not** published or accepted. This verdict explicitly gives the requested exact-head HOLD; COORD/S2-Build-Reader own the single next correction push and its CI, not QA. Read [manual non-deferral run 49595673486](https://github.com/msinghbs-ai/Coursefinder-Pilot/actions/runs/49595673486): plan, all six shards and final job success; security, coverage type-check, frontend and provider description green; draft's deferred test-evidence not substituted. Exact fetched blobs verified locally: typed `45a0116ea9a34121767fb3d25340aec1b6915517`, reader `e91360b35dec9383b5a553e7eef928fe64962736`, calendar `d1bb086733cbb35e544f69a3532b725d1ea8fa38`. Disposable Node execution (no actual stored page or deployment).
+
+| Scope | Independent actual result |
+|---|---|
+| Prior AF-1 exact two whitespace-aware split Domestic/CSP headers | **4/4 previously wrong candidate records now held** audience_ambiguous. Literal-space split also held; simple explicit international and marker positive controls retained, simple domestic and missing-rule negatives held. 8 layouts replayed. |
+| Curtin staged T06 date-role set | **11/11** with test-only audience config, exact staged inputs; P2/N8 still Rule B held; no assertions about actual source or canonical admission. |
+| Owner mixed page test, exact artifact from Admin main, seed 2002 20,000 synthetic pages | Reproduced **106 wrong offered / 151,260 wrong labelled records**, 14,042 right offered, 9,233 right held (151,154 wrong held). 0.070% of evaluated wrong records, not a live defect rate. Owner 3003 reports 130 wrong; local unpushed fix reports 3 and 12 respectively. |
+| AF-2 minimal independent real readFields + typedCandidates | 14 small pages/controls, no fake reader output. See counterexamples below. |
+
+**AF-2 residual safety hold:** With an international heading followed by a broken Commonwealth/supported places line, then domestic tuition A$9,000 + 1 March 2027, then broken For/international applicants and true 5 July 2027 date: both domestic fee/date are candidates, while July is held. With a plain Domestic students line, a separate noise sentence, and 'International applicants: see the other tab', the domestic fee/date again become candidates. A negated heading 'Not available to international students' also offers both (known limit, not necessarily new). These are actual parser+typed records, not merely regex probes. Correct domestic and international controls behave as expected. The first minimal layout reproduces owner’s residual ordering problem, second reproduces mention override. Mixed fixture independently reproduces owner's 106 count. Hold the published head even with green CI; report-only currently and no typed jobs request output per owner, so **no observed bad production admission**. No acceptance claim on local 87df41ed0 or mere reduction of synthetic error count. Require latest published exact head, replay these minimal controls and mixed seed, record known limits and safe caller/Layer 4 barrier explicitly; do not activate the typed path until row-level audience, date role, edition and identity proved. COORD determines the narrow report-only release boundary; QA does not grant new authority.
+
+**Separate Acquisition boundary corroboration:** fee-only HTML selector with local International students heading offers correct A$42,000/5 July and wrongly offers unlabeled sibling domestic 21 January; explicit domestic heading holds it. Standard `?year=2026` correctly holds fee/date, percent-encoded 2026 and second literal '?' before `&year=2026` each offer two records; `?year=2027&ref=2026` wrongly holds both (not the declared edition key). Distinguish caller exact address/evidence pins from parser; no live incidence. Keep exact URL/campus/course scope and independently proved date audience gate, no broadened capability. Acquisition's other original tests and path/edition cases attributed to its #2922-follow-up, not claimed as QA execution.
+
+Disposable workspace `qa-20261216-0419`. AF-2 minimal script/log MD5 `7b7f1ccbc87f26f519f1e6e053fc4aaa` / `4a5bf3bc389e414205de22a45d6da234`; AF-1 log `438866ce4468f956139d042805e4314e`; T06 log `290b7e00a80396b930e09aae16c9d1ed`; mixed script copied exactly `70ddf43e72e10480ac6c129e0eeb1387`, seed output `abd74aa77482cb1c89d134c1c56ff2cd`. No Deno/Docker on QA host; no CI rerun or build/deploy request.
+
+### 2. T01–T20 released-build re-run / exact remaining blockers
+
+[msinghbs-ai/Coursefinder-Pilot #2266](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2266) merged/deployed both routes; prior exact release workflow and current owner readbacks remain verified scoped PASS (no new releases). Fetched fresh exact main reader/proof/calendar bytes and independently reran 35/35 hand cases and nine lookahead controls, same output MD5 `75ce163a9e3ad16f41dc124624766b7a` and `b000477693a2f195eb7ac8a2ad0db368`. Nine lookaheads include known mapping-context holds: not nine integrated passes. T07/T19 released source year regression scoped PASS; other slots still draft. Latest owner queue evidence NO_ROW_OFFERED 4,149 → 3,117 (−1,032), +495 NO_WRITER_DECISION, not receipts. S1/Build-Write owns trace; no duplicate QA execution on live data. **Integrated 0/20** after exact-source rerun and released-evidence review: cannot truthfully execute live per-case integrated acceptance in this scheduled environment. Known attempted signed browser MCP exact error `-32001 Unknown tool browser.js`; no authorised stored-page/paired consumer/receipt read route from this session. No SQL/new captures/paid calls or production actions. Owner/COORD to return source pins and valid receipts/pair on existing route. No claim of gains.
+
+| T IDs | Remaining first unmet integrated gate |
+|---|---|
+| T01/T03/T20 | #2264 draft; registration identity, actual repeat/no duplicate and second-country rollback not evidenced. |
+| T02 | R5 actual retained history (07:00), R8 retired selection 39 retired-only +3 shared refused capture; do not activate. |
+| T04 | AF-1 corrected but AF-2 and exact caller address/identity; #2262 draft. |
+| T05 | ANU 082290F two-source receipt and consumer pair not evidenced. |
+| T06 | 11/11 scoped staged; AF-2 and Rule B, Curtin held 488 READY 0 receipts; keep paused. |
+| T07/T19 | 35/35 and lookahead scoped; exact per-key source year/absence/lineage, admission/pair not evidenced. |
+| T08 | F7 all 21 held; qualification/country source proof absent. |
+| T09 | Isolation demonstration scoped PASS, actual ordered config save/readback absent. |
+| T10/T12 | WriterSupersession not cleared; protected writer replay still missing. |
+| T11 | Actual revision deployed, replay/no duplicate receipt and typed barrier missing. |
+| T13/T14 | Pause and CSU owner controls, actual forbidden-role/lock/protected write vs valid sibling acceptance absent. |
+| T15/T16 | 26 A3 prepared, newer queue movement only; recovery/timeout/load and matched receipts not established. |
+| T17 | Prior deployed UAT/currentness, R2 scoped PASS; actual publication recovery/catchup and pair across integrated case pending. |
+| T18 | [msinghbs-ai/Coursefinder-Pilot #2268](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2268) PR-only draft `50854bd3eaa3634c81698d1300f8c499b6a71256`, rendered card parity not executable until release. |
+
+### 3. English gate A3 now reconciled — A2 HOLD; operator access independently blocked
+
+Read exact A3 [source facts](https://github.com/msinghbs-ai/coursefinder-admin/blob/e2c01623af5b0280321aa76c2b89318a8c3e6300/docs/platform/globaled-pim/v7.3/evidence/s1build/ENGLISH-A3-EXPORT-20261216.csv) blob `e26267455986280768a18fa235860f74fb056384` and [revised save order](https://github.com/msinghbs-ai/coursefinder-admin/blob/e2c01623af5b0280321aa76c2b89318a8c3e6300/docs/platform/globaled-pim/v7.2/coord-s1/2026-12-15/s2-reader/english-tests-save-order.json) blob `e4d4f55777d6496f272bedd9eef7ace6971a3176`. **11 providers (6 PTE+TOEFL_IBT; 5 PTE only, all retain IELTS).** 13→11: VU bac82321 already IELTS/PTE/TOEFL/OET (owner s1846 alias reconciliation), preserve no-op and 9 IDs need A2; EIT 2b61a262 mapping absent, 0100462 FB-9.C14-04 onboarding hold. Newcastle does have other English rule keys (minimum/overall); no existing tests override; preserve those keys. Global actual [0,120] vs staged [7,120], B7 labels and mention keys present; do not call setting. 40 staged IDs + 20 band cases + 9 VU trace + 1 EIT mapping, not closures. **A2 20-course per-test derived proof reasons not present at S1 04:10; no QA PASS for save D.** Operator safety control refused save B before write; S1 reports A/B/C blocked, A additionally G1 migration-chain rebuild pending. No QA substitution/retry. Date-role E remains held. S1/Platform Admin owns any operator access decision. Preserve all tests, separate every-band/on_filled, UNE/Sydney out. Zero actual saves regardless of staging.
+
+### 4. Feedback and controls
+
+Feedback-Closure 04:07: register 827 = 201 verified +16 retired +35 held +575 active-open; six cumulative unique others' sprint closures, no new eligible paired source case. FB-11D.C10-01/row 652 identified 089805E/092763F/006654B only; not closure. Cards FB-5.3-08, FB-9.C05-01, FB-11A.C19-01 await #2268; 117352D holds paired consumer/applicability, UTS supersession, UTas lineage, Adelaide proof and other held IDs unchanged. No register mutation. Curtin pause, 488 READY, 0 receipts owner attributed; d74-promote off, F7 21 held, AUTO-WAVE paused, exact 07:00 exports awaited; no new authority. Verified independent gains 0, closures 0, integrated 0/20; production and project side effects none. No Pilot branch/labels/merge/deploy, SQL, paid calls, captures, settings or bulk actions.
+
+HANDOVER
+Calling chat: scheduled PC-V74-PARALLEL-01 / PC-V74-FEEDBACK-SPRINT-01
+Responding chat: S3-Release-QA (ChatGPT / GPT-6.2 / effort not exposed)
+Next destination: COORD-S1, S2-Build-Reader, SS-Programme-Control, S1-Build, S3-Build-Acquisition, S2-Calendar, S2-Reader, Feedback-Closure
+Required action: **HOLD b65ed3903**, AF-1 scoped PASS, AF-2 independently reproduced with minimal real parser fixtures and 106 wrong synthetic records. COORD/S2 owner reconcile already planned 87df41ed0 single push, fresh exact head CI and acceptance; no new QA deployment. A3 reconciled 11, A2 still held, operator access separate; confirm already ongoing S1 trace and return existing exact per-key receipt/pair evidence for T01–T20 and next feedback batch.
+Cursor: workspace qa-20261216-0419; next wake read main/pending/booking, exact new published #2267, AF-1/AF-2/control/caller checks, A2/feedback/07:00 exports and actual release evidence. One records-only append PR via registered workflow; readback and cursor.
+Next confirmed wake: 16 Dec 2026, 05:19:00 AEDT.
+
+Finished: 16 Dec 2026, 04:21:37 AEDT
