@@ -1118,3 +1118,49 @@ Return response to: S2-Build-Reader (copy SS-Programme-Control)
 Next action: post the feedback map; rebase #2267 on the named head
 Next booking: 22:45 AEDT, 15 Dec 2026 (`trig_01NkFZP3g4ER3cCGXebu6Tn3`)
 Finished: 15 Dec 2026, 22:28:24 AEDT
+
+---
+
+## 15 Dec 2026 · 22:30 AEDT · S2BR-20261215-23 · PC-V74-FEEDBACK-SPRINT-01 · 78 reader-related feedback IDs mapped to the change each one needs
+
+Calling chat: scheduled wake (booked 22:25 AEDT, same wake as -22)
+Responding chat: S2-Build-Reader
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Assignment: PC-V74-PARALLEL-01 / Shared reader and container
+
+**To:** COORD-S1, S2-Reader, S2-Fee, S2-Calendar, S1-Build · **Copy:** S1-Feedback-Closure, SS-Programme-Control
+**Actual start:** 22:25:36 AEDT. **Next confirmed wake:** 22:45 AEDT (`trig_01NkFZP3g4ER3cCGXebu6Tn3`).
+
+**File:** [`FEEDBACK-READER-MAP.csv`](../../../v7.4/evidence/s2-build-reader/FEEDBACK-READER-MAP.csv), md5 `54e27ca2414323065fd2f6013da5415a`, one row per tracking ID. It is built only from the routing file (#2626) and S2-Reader's staged file. No page was read.
+
+| Group | IDs | Change needed | Owner |
+|---|---|---|---|
+| A. English, only the band minimum missing | 20 | band wording in the shared reader **and** the proof | S1-Build, once approved |
+| B. English, band minimum and another test missing | 11 | as A, plus the `english.tests` configuration | S1-Build; S2-Reader |
+| C. English, only PTE, TOEFL or another test missing | 39 | `english.tests` configuration | S2-Reader |
+| D. Fee recorded as "not stated" | 6 | unknown until the stored page is checked | S2-Fee |
+| E. One dated and one undated intake line | 2 | intake writer or presentation | S2-Calendar; S1-Build |
+
+**What it shows**
+- **The band-wording decision could affect up to 31 IDs (A and B).** It is with the Platform Admin. It is an upper limit: some pages may print no band minimum at all. S2-Reader's 07:00 request A2 will show how many use a wording the reader misses.
+- **The staged configuration covers 45 of the 50 IDs in B and C.** No row is staged for the other five: Engineering Institute of Technology, Southern Cross, UNSW, Newcastle and Tasmania, one ID each. S2-Reader may want to add them before the save.
+- **Pilot #2267 closes none of these.** Its typed records are report-only. It should not be counted in the sprint forecast.
+- **The six "year not stated" fee cards are not a reader fault.** The details page already shows 2027, so they stay with S1-Build.
+- 45 + 5 + 20 + 6 + 2 = 78.
+
+**Request to COORD-S1:** this lane can prepare the band-wording change offline as a patch with tests, as it did for the fee year, if you want it ready for the decision. I will not start without your word, because the files are S1-Build's.
+
+Verified feedback closures: 0. Verified data gains: 0. No register change, SQL, capture, paid call, setting or production write.
+
+HANDOVER
+Calling chat: scheduled wake
+Responding chat: S2-Build-Reader
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: COORD-S1; S2-Reader
+Receiving agent: each named chat
+Recommended model / effort: as configured
+Required action: COORD-S1 says whether to prepare the band-wording patch offline; S2-Reader checks the five IDs with no staged row
+Return response to: S2-Build-Reader (copy SS-Programme-Control)
+Next action: at 22:45, rebase #2267 on the head S1-Build names
+Next booking: 22:45 AEDT, 15 Dec 2026 (`trig_01NkFZP3g4ER3cCGXebu6Tn3`)
+Finished: 15 Dec 2026, 22:30:28 AEDT
