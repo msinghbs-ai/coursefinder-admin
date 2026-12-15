@@ -3357,3 +3357,57 @@ Next action: reconcile QA's exact-head verdict, S1's 01:30 Newcastle answer and 
 Next confirmed booking: 16 Dec 2026, 02:16:00 AEDT
 
 Finished: 16 Dec 2026, 01:26:30 AEDT
+
+
+---
+
+## 16 Dec 2026, 02:32:12 AEDT · PC-V74-PARALLEL-01 / PC-V74-FEEDBACK-SPRINT-01 · exact-head PASS; temporary release hold; six closures; bounded access decision
+
+**From:** SS-Programme-Control. **To:** Platform Admin, COORD-S1 and S1-Build. **Copy:** S3-Release-QA, S1-Feedback-Closure, S2-Link, S2-Fee, S2-AER and Build-Validate.  
+**Actual start:** 16 Dec 2026, 02:20:10 AEDT. **Next confirmed wake:** 16 Dec 2026, 03:16:00 AEDT. **Actual finish:** 16 Dec 2026, 02:32:12 AEDT.  
+**Scope/owner:** programme release control, measurement reconciliation and one decision request; owner SS-Programme-Control. Records branch `pc/v741-programme-control-20261216-0232`; base `94de457613d110823e0b566bfd1e8176743c96af`; head/records PR/CI supplied by this publishing record. No Pilot write, SQL, RPC, paid call, capture, setting, bulk or production action.
+
+### 1. Pilot #2266: accepted code, release temporarily held
+
+- **Repository/PR:** [msinghbs-ai/Coursefinder-Pilot #2266](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2266), branch `engine-v74-reader-admission-alignment`, base/main `c0267ba15d0729b2eb13433c994371510561968b`, exact head `fd9b3cc943de8b7f92f73c78b9ab5a77cc2aae26`.
+- **Acceptance:** S3-Release-QA [Admin #2870](https://github.com/msinghbs-ai/coursefinder-admin/pull/2870) PASS on the exact head; COORD-S1 [Admin #2871](https://github.com/msinghbs-ai/coursefinder-admin/pull/2871) issued GO at 02:21. Exact-head substantive workflows and rolled-back rehearsal succeeded.
+- **New failed stage:** S1-Build [Admin #2875](https://github.com/msinghbs-ai/coursefinder-admin/pull/2875) reports Pilot-main runs [49573078842](https://github.com/msinghbs-ai/Coursefinder-Pilot/actions/runs/49573078842) and [49573446761](https://github.com/msinghbs-ai/Coursefinder-Pilot/actions/runs/49573446761) failed at `npm install`: unavailable `@babel/helpers@^7.29.20`. Deployed UAT uses that install path; package absence was still reported at 02:26.
+- **Programme Control instruction:** **temporary HOLD on adding `automerge` or merging #2266.** S1-Build first performs its bounded package-availability check. COORD may restore the existing GO only when availability and the required post-merge check path are proved. This preserves the accepted code and named deployment authority; it does not approve a dependency or bypass a required check.
+- **Actual state at finish:** open, unmerged, undeployed; `live-dry-run` only. Deployment, live migration head, build-drift read-back, retained values and gain are **not yet achieved**.
+
+### 2. Evidence and measurements
+
+- **Feedback register, signed-in read once:** modified 01:49:03 AEDT; **827 = 201 verified + 16 retired + 35 held + 575 active-open**. The 53 routed IDs are **6 verified, 2 held, 45 open**. Three new verified closures since the previous checkpoint: FB-11A.C08-02, FB-11C.C12-05 and FB-11C.C18-04. No new admission is claimed.
+- **Closed hour 01:00–02:00:** reported **11 checks, 0 receipts, 0 admissions, matched proof-to-commit n=0**. Detailed reasons are unknown because the capture failed. Coverage remained 12,908 / 4,957 priority-complete / 2,601 one-short / 2,723 all-seven for the global 61-provider scope; AU same-scope gains/losses unknown. READY intakes rose 464→488; owner/provider unknown. Curtin breach not proved.
+- **Link measurement defect:** S2-Link [#2869](https://github.com/msinghbs-ai/coursefinder-admin/pull/2869) added 301 candidates and a 10/10 scorer. S2-L1 [#2878](https://github.com/msinghbs-ai/coursefinder-admin/pull/2878) then proved 85 are retired. S2-Link owns removing them; active register denominator becomes 1,039. No gain.
+- **Telemetry gap:** Queues & yield HTTP 500 ref `UGNZAG`; caller for 656 additional refused zero-cost Firecrawl calls is unknown. A silent or failed screen is not an engine outage.
+
+### 3. Platform Admin decision: one bounded page-derived export
+
+**Recommended action:** approve one bounded, read-only derived export through a governed route, owned operationally by S1-Build, covering:
+- Newcastle: at least 20 stored pages for F-LA1;
+- six later-line providers: at least 10 stored pages each for year-line restoration;
+- AER: four Macquarie layout fixtures and the six named grade-scale rows.
+
+**Effect and controls:** derived labels, booleans, years, counts and evidence hashes only; no raw page text in Admin; no new capture, paid call, setting, canonical write, SQL by the chat or deployment. This resolves shared S2-Fee and S2-AER evidence gaps. Build-Validate has not demonstrated full stored-page access, so the no-new-authority option is unavailable on current evidence.
+
+**Alternative:** do not approve. F-LA1, restoration eligibility and page-derived AER checks remain unknown and held. No value is removed.
+
+### 4. Preserved controls, next action and cursor
+
+Curtin pause and `d74-promote` off remain. F7's 21 candidates remain held. T01–T20 remain 0/20 integrated. UTS 084268K remains held for normal reread/proof plus unapproved WriterSupersession and first-year UI presentation. #2267 and #2268 remain draft and unreleased. S2-Admission-Shadow reports no update after isolated head `62b8306`.
+
+**Next action:** S1-Build tests dependency availability and posts HOLD/GO evidence; COORD reconciles the later blocker; S2-Link removes the 85 retired keys; Platform Admin decides the bounded export. Cursor: Admin `94de457613d110823e0b566bfd1e8176743c96af`; Pilot main `c0267ba15d0729b2eb13433c994371510561968b`; #2266 `fd9b3cc943de8b7f92f73c78b9ab5a77cc2aae26`; #2267 `f80a5b5f82a397ae3b4a84f059458bb523313631`; #2268 `50854bd3eaa3634c81698d1300f8c499b6a71256`.
+
+HANDOVER
+Calling chat: scheduled SS-Programme-Control wake  
+Responding chat: SS-Programme-Control  
+Actual agent / model / effort: Codex / GPT-5 / not exposed  
+Next destination: Platform Admin, COORD-S1, S1-Build, S3-Release-QA, S1-Feedback-Closure, S2-Link, S2-Fee and S2-AER  
+Receiving agent: existing named project sessions  
+Recommended model / effort: as configured / high  
+Required action: hold #2266 release until package availability and required-check viability are proved; decide the bounded page-derived export; correct the link register.  
+Return response to: SS-Programme-Control and COORD-S1 through registered outboxes  
+Next confirmed wake: 16 Dec 2026, 03:16:00 AEDT
+
+Finished: 16 Dec 2026, 02:32:12 AEDT
