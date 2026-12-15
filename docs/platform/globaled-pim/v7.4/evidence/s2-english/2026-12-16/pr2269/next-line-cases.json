@@ -1,0 +1,273 @@
+[
+ {
+  "id": "QA1",
+  "test": "IELTS",
+  "text": "IELTS Academic overall 7.0 with no sub-band below 6.0. Writing must be 7.0",
+  "accept": [
+   "hold",
+   "6/6/7/6"
+  ],
+  "why": "same line, next sentence (QA reports a hold)"
+ },
+ {
+  "id": "QA2",
+  "test": "IELTS",
+  "text": "IELTS Academic overall 7.0 with no band below 6.0\nWriting must be 7.0",
+  "accept": [
+   "hold",
+   "6/6/7/6"
+  ],
+  "why": "QA: older wording, already wrong on the released reader"
+ },
+ {
+  "id": "QA3",
+  "test": "IELTS",
+  "text": "IELTS Academic overall 7.0 with no sub-band below 6.0\nWriting must be 7.0",
+  "accept": [
+   "hold",
+   "6/6/7/6"
+  ],
+  "why": "QA3, exact text"
+ },
+ {
+  "id": "QA7",
+  "test": "IELTS",
+  "text": "IELTS Academic overall 7.0 with no band below 6.0, Writing 7.0 and Writing 6.0",
+  "accept": [
+   "hold"
+  ],
+  "why": "QA: two Writing scores that disagree; already read on the released reader"
+ },
+ {
+  "id": "QA9",
+  "test": "IELTS",
+  "text": "IELTS Academic overall 7.0 with no sub-band below 6.0",
+  "accept": [
+   "6/6/6/6"
+  ],
+  "why": "QA9 positive: one minimum for every band"
+ },
+ {
+  "id": "QA9b",
+  "test": "IELTS",
+  "text": "IELTS Academic overall 7.0 with a minimum sub-band score of 6.0\nApply by 30 November",
+  "accept": [
+   "6/6/6/6"
+  ],
+  "why": "positive: the next line is about something else"
+ },
+ {
+  "id": "QA12",
+  "test": "IELTS",
+  "text": "IELTS Academic overall 7.0 with a minimum sub-band score of 6.0\nWriting 7.0",
+  "accept": [
+   "hold",
+   "6/6/7/6"
+  ],
+  "why": "QA12, exact text"
+ },
+ {
+  "id": "N1",
+  "test": "IELTS",
+  "text": "IELTS Academic overall 7.0 with no sub-band below 6.0\n• Writing: 7.0",
+  "accept": [
+   "hold",
+   "6/6/7/6"
+  ],
+  "why": "bulleted next line"
+ },
+ {
+  "id": "N2",
+  "test": "IELTS",
+  "text": "IELTS Academic overall 7.0 with no sub-band below 6.0\n\nWriting 7.0",
+  "accept": [
+   "hold",
+   "6/6/7/6"
+  ],
+  "why": "blank line between"
+ },
+ {
+  "id": "N3",
+  "test": "IELTS",
+  "text": "IELTS Academic overall 7.0 with no sub-band below 6.0\n7.0 in Writing",
+  "accept": [
+   "hold",
+   "6/6/7/6"
+  ],
+  "why": "score before the band"
+ },
+ {
+  "id": "N4",
+  "test": "IELTS",
+  "text": "IELTS Academic overall 7.0 with no sub-band below 6.0\nMinimum of 7.0 for Writing and Speaking",
+  "accept": [
+   "hold",
+   "6/6/7/7"
+  ],
+  "why": "two bands on the next line"
+ },
+ {
+  "id": "N5",
+  "test": "IELTS",
+  "text": "IELTS Academic overall 7.0 with no sub-band below 6.0\r\nWriting 7.0",
+  "accept": [
+   "hold",
+   "6/6/7/6"
+  ],
+  "why": "Windows line ending"
+ },
+ {
+  "id": "N6",
+  "test": "IELTS",
+  "text": "IELTS Academic overall 7.0 with no sub-band below 6.0\nListening 6.0\nReading 6.0\nWriting 7.0\nSpeaking 6.0",
+  "accept": [
+   "hold",
+   "6/6/7/6"
+  ],
+  "why": "four bands listed under the rule"
+ },
+ {
+  "id": "N7",
+  "test": "IELTS",
+  "text": "IELTS Academic overall 7.0 with no sub-band below 6.0\nReading 6.0\nWriting 7.0",
+  "accept": [
+   "hold",
+   "6/6/7/6"
+  ],
+  "why": "the higher band is on the second line"
+ },
+ {
+  "id": "N8",
+  "test": "IELTS",
+  "text": "IELTS Academic overall 7.0 with no sub-band below 6.0\nIELTS Writing 7.0",
+  "accept": [
+   "hold",
+   "6/6/7/6"
+  ],
+  "why": "next line repeats the test name"
+ },
+ {
+  "id": "N9",
+  "test": "IELTS",
+  "text": "IELTS Academic overall 7.0 with no sub-band below 6.0\nThe Writing score must be at least 7.0",
+  "accept": [
+   "hold",
+   "6/6/7/6"
+  ],
+  "why": "words around the band"
+ },
+ {
+  "id": "N10",
+  "test": "IELTS",
+  "text": "IELTS Academic overall 7.0 with no sub-band below 6.0\nResults must be less than two years old\nWriting 7.0",
+  "accept": [
+   "hold",
+   "6/6/7/6"
+  ],
+  "why": "one unrelated line between"
+ },
+ {
+  "id": "N11",
+  "test": "IELTS",
+  "text": "IELTS Academic overall 7.0 with no sub-band below 6.0\nWriting 6.0",
+  "accept": [
+   "hold",
+   "6/6/6/6"
+  ],
+  "why": "next line agrees with the rule"
+ },
+ {
+  "id": "K1",
+  "test": "IELTS",
+  "text": "IELTS Academic overall 7.0 with no sub-band below 6.0\nPTE Academic overall 65 with Writing 65",
+  "accept": [
+   "6/6/6/6"
+  ],
+  "why": "positive: next line is another test"
+ },
+ {
+  "id": "K2",
+  "test": "IELTS",
+  "text": "IELTS Academic overall 7.0 with no sub-band below 6.0\nTOEFL iBT 94 with Writing 7",
+  "accept": [
+   "6/6/6/6"
+  ],
+  "why": "positive: another test's section score in the IELTS range"
+ },
+ {
+  "id": "K3",
+  "test": "IELTS",
+  "text": "IELTS Academic overall 7.0 with no sub-band below 6.0\nAcademic writing workshops run in week 7",
+  "accept": [
+   "6/6/6/6"
+  ],
+  "why": "positive: 'writing' and a 7 that are not a score"
+ },
+ {
+  "id": "K4",
+  "test": "IELTS",
+  "text": "IELTS Academic overall 6.5 with no band below 6.0\nDuration 2 years",
+  "accept": [
+   "6/6/6/6"
+  ],
+  "why": "positive: ordinary page"
+ },
+ {
+  "id": "X1",
+  "test": "PTE",
+  "text": "PTE Academic overall 65 with no sub-band below 58\nWriting 65",
+  "accept": [
+   "hold",
+   "58/58/65/58"
+  ],
+  "why": "QA3 shape for PTE"
+ },
+ {
+  "id": "X2",
+  "test": "PTE",
+  "text": "PTE Academic overall 65 with a minimum sub-band score of 58\nWriting must be 65",
+  "accept": [
+   "hold",
+   "58/58/65/58"
+  ],
+  "why": "QA12 shape for PTE"
+ },
+ {
+  "id": "X3",
+  "test": "TOEFL_IBT",
+  "text": "TOEFL iBT total 94 with a minimum section score of 20\nWriting 27",
+  "accept": [
+   "hold",
+   "20/20/27/20"
+  ],
+  "why": "QA12 shape for TOEFL"
+ },
+ {
+  "id": "X4",
+  "test": "PTE",
+  "text": "PTE Academic overall 65 with no section below 58\nWriting 65",
+  "accept": [
+   "hold",
+   "58/58/65/58"
+  ],
+  "why": "older wording, next line, PTE"
+ },
+ {
+  "id": "X5",
+  "test": "PTE",
+  "text": "PTE Academic overall 65 with no sub-band below 58\nApply by 30 November",
+  "accept": [
+   "58/58/58/58"
+  ],
+  "why": "positive: QA9 shape for PTE"
+ },
+ {
+  "id": "X6",
+  "test": "PTE",
+  "text": "PTE Academic overall 65 with no sub-band below 58\nIELTS Writing 7.0",
+  "accept": [
+   "58/58/58/58"
+  ],
+  "why": "positive: next line is another test"
+ }
+]

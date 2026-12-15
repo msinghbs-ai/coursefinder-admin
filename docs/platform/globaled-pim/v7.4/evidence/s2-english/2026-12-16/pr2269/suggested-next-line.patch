@@ -1,0 +1,52 @@
+--- a/supabase/functions/coverage-sweep/d74-proof.ts
++++ b/supabase/functions/coverage-sweep/d74-proof.ts
+@@ -255,7 +255,8 @@
+     m = match(win, "^(.*?[.])\\s+[A-Z]", false)
+     if (m) win = m[1]
+     // the same line after the cut, up to the next test: a band given its own score there is not covered by this block's every-band value
+-    let tail = full.split("\n")[0].slice(win.length)
++    // and the lines that follow (the first three with words, within the block's 400 characters): a band scored there is not covered either
++    let tail = full.slice(win.length).split("\n").map((x, i) => i === 0 ? x : x.trim()).filter((x, i) => i === 0 || x !== "").slice(0, 4).join("\n")
+     if (endRx != null) { const tm = match(tail, endRx, false); if (tm) tail = tail.slice(0, tail.indexOf(tm[1])) }
+     win = win.replace(/^[ ]+|[ ]+$/g, "")
+     let uniform: number | null = null
+--- a/supabase/migrations/20261217171000_cf247_s1964_english_band_phrases.sql
++++ b/supabase/migrations/20261217171000_cf247_s1964_english_band_phrases.sql
+@@ -42,7 +42,9 @@
+   skip_rx text; end_rx text;  --$b$);
+ select pg_temp.edit('security.ielts_named_block_v2(text,jsonb)', $a$  conn := p_rules->>'conn';$a$, $b$  conn := p_rules->>'conn';
+   select array_agg(x order by o) into every from jsonb_array_elements_text(case when jsonb_typeof(p_rules->'every') = 'array' then p_rules->'every' else '[]'::jsonb end) with ordinality t(x, o);$b$);
+-select pg_temp.edit('security.ielts_named_block_v2(text,jsonb)', $a$    win := btrim(win);$a$, $b$    tail := substr(split_part(substr(rest, at, 400), chr(10), 1), length(win) + 1);
++select pg_temp.edit('security.ielts_named_block_v2(text,jsonb)', $a$    win := btrim(win);$a$, $b$    -- the rest of the line and the first three lines with words that follow, within the block's 400 characters
++    select string_agg(x, chr(10) order by o) into tail from (select x, o from (select case when o = 1 then x else btrim(x, E' \t\r') end x, o
++      from unnest(string_to_array(substr(substr(rest, at, 400), length(win) + 1), chr(10))) with ordinality l(x, o)) l where o = 1 or x <> '' order by o limit 4) l;
+     m := case when end_rx is null then null else regexp_match(tail, end_rx) end;
+     if m is not null then tail := left(tail, strpos(tail, m[1]) - 1); end if;
+     win := btrim(win);$b$);
+@@ -68,8 +70,15 @@
+     if uniform is not null then$b$);
+ -- PTE, TOEFL iBT, OET
+ select pg_temp.edit('security.english_test_named_block_v1(text,text)', $a$  pre text; lm text[]; lead_txt text;$a$, $b$  pre text; lm text[]; lead_txt text;
+-  every text[]; named text[]; unread text[];  -- Engine-EnglishBandPhrases
++  every text[]; named text[]; unread text[]; tail text;  -- Engine-EnglishBandPhrases
+   not_subset constant text := '(?!\s+(?:in|for)\s+(?:the\s+)?(?:listening|reading|writing|speaking))';$b$);
++select pg_temp.edit('security.english_test_named_block_v1(text,text)', $a$    win := btrim(win);$a$, $b$    -- the rest of the line and the first three lines with words that follow, up to the next test
++    tail := substr(substr(t, pos, 500), length(win) + 1);
++    cut := regexp_instr(tail, nxt, 1, 1, 0, 'i');
++    if cut > 0 then tail := left(tail, cut - 1); end if;
++    select string_agg(x, chr(10) order by o) into tail from (select x, o from (select case when o = 1 then x else btrim(x, E' \t\r') end x, o
++      from unnest(string_to_array(tail, chr(10))) with ordinality l(x, o)) l where o = 1 or x <> '' order by o limit 4) l;
++    win := btrim(win);$b$);
+ select pg_temp.edit('security.english_test_named_block_v1(text,text)', $a$  if lab is null then return null; end if;$a$, $b$  if lab is null then return null; end if;
+   select array_agg(x order by o) into every from jsonb_array_elements_text(security.ielts_block_rules_v1()->'every') with ordinality t(x, o);$b$);
+ select pg_temp.edit('security.english_test_named_block_v1(text,text)', $a$    for m in select regexp_matches(win, '\m' || comp || '(?:\s+(?:band|score|section|component))?\s*(?:[:=-]|of|at\s+least|minimum)?\s*' || n, 'gi') loop$a$, $b$    for m in select regexp_matches(win, '(?<![0-9]\s)\m(' || cnc || '(?:' || conn || cnc || ')+)\s*(?:bands?|scores?|sections?)?\s*(?:[:=-]|of|at\s+least|minimum)?\s*' || n || not_subset, 'gi') where conn is not null loop
+@@ -85,7 +94,8 @@
+     if m is not null then uniform := m[1]::numeric; end if;
+     select array_agg(distinct lower(x[1])) into named from regexp_matches(win, '\m' || comp || '\M', 'gi') x;
+     select array_agg(x) into unread from unnest(named) x where not vals ? x;
+-    if unread is not null and not (array_length(named, 1) = 4 and vals = '{}'::jsonb) then uniform := null; end if;$b$);
++    if unread is not null and not (array_length(named, 1) = 4 and vals = '{}'::jsonb) then uniform := null; end if;
++    if tail ~* ('\m' || comp || '[^0-9]{0,30}' || n || '|' || n || '\s+(?:in|for)\s+(?:the\s+)?' || comp) then uniform := null; end if;$b$);
+ 
+ 
+ -- the proof snapshot carries the same every-band forms as security.ielts_block_rules_v1 (S2-English: not covered by the twin)

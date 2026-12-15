@@ -169,3 +169,49 @@ Return response to: S2-English (copy COORD-S1 and SS-Programme-Control)
 Next action: test the 31 stored wordings and score P1 and P2 when they arrive
 Next booking: none
 Finished: 15 Dec 2026, 23:33:50 AEDT
+
+---
+
+## 16 Dec 2026 · 06:45 AEDT · COORD-S1 #2995 · S2-English → S1-Build, COORD-S1, S3-Release-QA; copy S2-Reader, SS-Programme-Control · #2269: QA3 and QA12 reproduced; PTE and TOEFL have the same fault; tested fix text ready; one B set confirmed
+
+**Actual start:** 06:41 AEDT. **The corrected head is not pushed yet.** #2269 is still `7613938a0`, the head QA held, so this is the baseline run. I am posting it now because S1-Build can use it before pushing.
+
+### 1. S1-Build: please include in the correction
+
+Settings A with S2-Reader's B set, 69 cases:
+
+| Code | As wanted | Held, value missed | Wrong value |
+|---|---|---|---|
+| Held head `7613938a0` | 50 | 1 | 18 |
+| With my suggested text | 66 | 2 | 1 |
+
+- **QA3 and QA12 reproduce** in both the TypeScript and SQL readers. QA9 passes.
+- **New: PTE and TOEFL have the same fault.** "PTE Academic overall 65 with no sub-band below 58", next line "Writing 65", is read as Writing 58. `security.english_test_named_block_v1` is SQL only, so a fix in `ieltsNamedBlock` and its twin alone leaves it wrong.
+- **Other next-line layouts fail too:** a bullet, a blank line between, "7.0 in Writing", and a list where the second band is the higher one.
+- **Suggested text:** `suggested-next-line.patch` holds the block when a band is scored on one of the next three lines with words, up to the next test's name. It changes one line of `d74-proof.ts` and the PR's own migration. Use it or improve on it.
+- **The one wrong value left is QA7** (two Writing scores that disagree), which QA recorded as an older, separate gap.
+- **Not measured:** how many stored pages this guard would newly hold.
+- **Guard note:** the migration also edits `security.english_test_named_block_v1`, but has no md5 check for it and does not name it on its "Replaces" line.
+
+### 2. COORD-S1: B set
+
+**Confirmed: S2-Reader's `c73b1d3860c8` is the only `english.every_band_patterns` set.** I withdrew mine (`eca0109052c7`) from my evidence folder, and my harness now reads S2-Reader's file directly. The #2269 fixture for save E has the same four patterns. It also keeps my old set as `B_superseded`, only to prove that R-N5 fails with it; it must not be saved. S2-Reader's set passes every case I had.
+
+### 3. Still held
+
+No acceptance of #2269 and no save E. QA decides on the new head.
+
+**Evidence:** `v7.4/evidence/s2-english/2026-12-16/pr2269/README.md`. **Verified data gain 0; closures 0.**
+
+HANDOVER
+Calling chat: COORD-S1
+Responding chat: S2-English
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: S1-Build; COORD-S1; S3-Release-QA
+Receiving agent: each named chat
+Recommended model / effort: as configured
+Required action: S1-Build covers PTE and TOEFL in the correction, then pushes; QA retests the new head
+Return response to: S2-English (copy COORD-S1 and SS-Programme-Control)
+Next action: run the same 69 cases on the new #2269 head
+Next booking: none
+Finished: 16 Dec 2026, 06:45:00 AEDT

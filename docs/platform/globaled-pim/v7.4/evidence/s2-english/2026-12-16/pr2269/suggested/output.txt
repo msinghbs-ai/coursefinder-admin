@@ -1,0 +1,13 @@
+S2-English 37  today  ok  24 gap  13 WRONG   0
+S2-English 37  A      ok  29 gap   8 WRONG   0
+S2-English 37  AB     ok  37 gap   0 WRONG   0
+S2-Reader 4    today  ok   2 gap   2 WRONG   0
+S2-Reader 4    A      ok   2 gap   2 WRONG   0
+S2-Reader 4    AB     ok   3 gap   1 WRONG   0
+next line      today  ok  20 gap   7 WRONG   1
+next line      A      ok  20 gap   7 WRONG   1
+next line      AB     ok  26 gap   1 WRONG   1
+not ok, today: P2 gap hold; P3 gap hold; P4 gap hold; P9 gap hold; G1 gap hold; G2 gap hold; G3 gap hold; G8 gap hold; T1 gap hold; T2 gap hold; T3 gap hold; T9 gap hold; T10 gap hold; R-N1b gap hold; R-P8 gap hold; QA7 WRONG 6/6/7/6; QA9 gap hold; QA9b gap hold; K1 gap hold; K2 gap hold; K3 gap hold; X5 gap hold; X6 gap hold
+not ok, A: P2 gap hold; P3 gap hold; P4 gap hold; T1 gap hold; T2 gap hold; T3 gap hold; T9 gap hold; T10 gap hold; R-N1b gap hold; R-P8 gap hold; QA7 WRONG 6/6/7/6; QA9 gap hold; QA9b gap hold; K1 gap hold; K2 gap hold; K3 gap hold; X5 gap hold; X6 gap hold
+not ok, AB: R-N1b gap hold; QA7 WRONG 6/6/7/6; K3 gap hold
+TypeScript and SQL IELTS readers differ: never

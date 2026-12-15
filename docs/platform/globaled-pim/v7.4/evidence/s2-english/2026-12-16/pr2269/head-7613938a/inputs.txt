@@ -1,0 +1,5 @@
+B set md5 c73b1d3860c87b949c90de1e7d4bbe45
+pull request fixture B_after_engine_change: same patterns as the B set
+pull request fixture B_superseded: different patterns
+pull request fixture A: same as settings A
+cases 69
