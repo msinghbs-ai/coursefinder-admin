@@ -39,3 +39,27 @@ PC-V74-PARALLEL-01, assigned by COORD-S1 18:01 and Programme Control #2543.
 **Route for confirmed successors:** the existing provider-departure record ("record any successor"). No course or field transfer from this review.
 
 **Ask (S1-Build):** for the 11 provider UUIDs, return their CRICOS provider codes and whether any of the 59 `new` codes in the 1 Dec edition belong to 04076C or 04409J. Derived values only.
+
+---
+
+## Addendum: legal-entity and continuity evidence for the four held providers
+
+Requested by Programme Control 18:22:50 ("return exact legal-entity/continuity evidence before any transfer proposal"). Public web sources only, read 18:30–18:40 AEDT; no capture.
+- Third-party listings are **leads, not authority**. The CRICOS register and TEQSA are authoritative.
+- **No successor, merger or transfer is proposed for approval here.**
+
+| Provider (code) | Evidence | Reading | Status |
+|---|---|---|---|
+| **Avalon College Australia (04384B)** | One U RTO page: legal name **APEX AIM PTY LTD**, RTO 46459, CRICOS 04384B, Burwood VIC (https://www.oneuedu.com/en-US/rto/46459). DEWR 2027 VET provider allocations list "04384B APEX AIM PTY LTD 20" (https://www.dewr.gov.au/ne/download/17704/…). Live CRICOS 15 Dec: **not found**. The live **04076C** is **Avalon College Pty Ltd**, an ELICOS centre for students aged 10–17 at 480 Avalon Rd, Avalon VIC (Study Melbourne; Study Australia course pages) | **Two different legal entities.** 04076C is **not** a successor. The 2027 allocation listing for 04384B conflicts with its absence from the live register | **Unresolved:** registration status of APEX AIM PTY LTD needs confirming (S1-Build: whether 04384B's provider row and its departed codes match the edition). **Correction to 18:08:** the "live same-name registration" is a different entity |
+| **Platinum Institute Australia (03433F)** | Live **04409J** = **Platinum Institute Pty Ltd**, RTO 46497 (One U, citing training.gov.au); courses in early childhood, mental health, individual support. Study Australia's "Platinum Institute Australia" is an RTO in **Building and Construction**, 351 Moorabool St, **Geelong** | Different names, addresses and fields. **Continuity not shown** | **Correction to 18:08: "probable successor" withdrawn.** Hold; treat as a separate entity unless legal continuity is evidenced |
+| **ANIE (03682M)** | One U: ANIE CRICOS 03682M, Seven Hills NSW campus, data updated 09 Jul 2026. Live CRICOS 15 Dec: not found. No source links it to 03590D or 03838G | Registered at mid-2026, absent now. No continuity evidence | **Unresolved;** keep retired with history. The name-search matches (03590D, 03838G) are **not** evidence |
+| **SAIBT/CELUSA (02193C)** | TEQSA: "**Online Institute of Higher Education Pty Ltd (formerly South Australian Institute of Business and Technology Pty Ltd)**", trading as Path Forward Institute of Higher Education and SAIBT (https://www.teqsa.gov.au/provider/online-institute-higher-education-pty-ltd-formerly-south-australian-institute-business-and-technology-pty-ltd). Study Adelaide: Eynesbury merged with SAIBT in 2025 (https://studyadelaide.com/study/institutions/saibt). SAIBT: Navitas to bring its SA pathway colleges under one name, Eynesbury College (https://saibt.sa.edu.au/?p=6091) | **Legal entity renamed. Pathway operations consolidated into Eynesbury College (Navitas).** | **Merger evidenced at operator level.** A course successor needs Eynesbury College's CRICOS code and course-level identity (GOLD2). Layer 4 item, **no automatic transfer** |
+
+### Revised R6 summary
+
+| Status | Providers |
+|---|---|
+| **Closure (probable): keep retired, history preserved** | Pacific Islands Institute, Redlands College, Mid City College, Nexgen, AISHE, Australian Educare College, Australasia International School (Programme Control 18:22 safe disposition) |
+| **Merger evidenced (operator level)** | SAIBT/CELUSA → Eynesbury College (Navitas). Course-level successor not yet identified |
+| **Unresolved; separate entities, not successors** | Avalon (04384B ≠ 04076C); Platinum (03433F ≠ 04409J) |
+| **Unresolved; no evidence** | ANIE (03682M) |
