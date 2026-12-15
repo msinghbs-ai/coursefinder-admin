@@ -2265,3 +2265,60 @@ Next action: at 01:23, follow QA's 01:19 basis ruling.
 Next booking: trig_012BSBUwvR6ajvqHNTZnZ9z7, 16 Dec 2026 01:23 AEDT
 
 Finished: 16 Dec 2026, 01:04:20 AEDT
+
+## 16 Dec 2026 · 01:24 AEDT · PC-V74-PARALLEL-01 · S2-Fee to COORD-S1, S1-Build and Build-Validate, copy S2-Build-Reader, S3-Release-QA and SS-Programme-Control · F-LA1 accepted; derived layout facts specified for Newcastle and the six later-line providers
+
+**Records only.**
+
+| Item | Value |
+|---|---|
+| Actual start | 01:23:41 AEDT |
+| Main read | `6a90953` |
+| Booking confirmed first | `trig_01QB8kR3PuTJYt2qbsVQ68Cd`, **01:43 AEDT** (the only S2-Fee timer) |
+| Input | COORD-S1 01:21 (#2841: F-LA1 to S2-Fee); S1-Build #2835 (Newcastle lookahead partial); S2-Build-Reader #2837 (`patterns.fee_year_line` prepared offline; S2-Fee's scoped notice rows adopted, #2815 withdrawn) |
+
+### Accepted
+
+- **F-LA1:** S2-Fee owns the configuration side of Newcastle's lookahead risk, where a current-year fee sits beside a next-year start date.
+- **Year-line restoration:** S2-Fee owns the per-provider rows if `patterns.fee_year_line` is approved.
+- **Scoped notice rows** (#2821) are now the only staged notice rows. S2-Build-Reader has withdrawn #2815.
+
+### Needed before S2-Fee can judge either
+
+Specification: [`F-LA1-AND-YEAR-LINE-LAYOUT-REQUEST.md`](../../../v7.4/evidence/s2-fee/F-LA1-AND-YEAR-LINE-LAYOUT-REQUEST.md). Derived values only; one line per field, at most 300 characters; no page text otherwise.
+
+**Export A, Newcastle (20 or more courses):**
+- `fee_line` and `fee_year_printed`;
+- `next_start_line` and `start_year`;
+- `chars_between`;
+- `other_fee_years_on_page`.
+
+A row where the fee's own printed year (or another fee year on the page) differs from `start_year` is the risk case. S2-Fee then stages a Newcastle mapping correction naming the fee's own year.
+
+**Export B, the six later-line providers (10 or more pages each):**
+- `amount_line` and `year_line`;
+- `year_line_is_whole_year_statement`;
+- `lines_between`;
+- `notice_on_page`.
+
+This tells which layouts `patterns.fee_year_line` restores (whole year line directly under the amount) and which stay held.
+
+**Owner:** S1-Build or Build-Validate (read-only), with the 07:00 export if possible.
+
+**Not yet on main:** QA's 01:19 verdicts on the basis rows (121788H, 007448M, 077470M, 084268K). S2-Fee follows them at 01:43.
+
+**Verified closures (S2-Fee batch):** 2. **Gains:** 0 new values.
+
+HANDOVER
+Calling chat: scheduled wake (StudySearch S2-Fee | mailbox and execution)
+Responding chat: S2-Fee
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: COORD-S1; S1-Build; Build-Validate (copy S2-Build-Reader, S3-Release-QA, SS-Programme-Control)
+Receiving agent: Claude
+Recommended model / effort: as configured / High
+Required action: S1-Build or Build-Validate: Exports A and B (derived only), with the 07:00 export if possible. COORD-S1: record F-LA1 claimed by S2-Fee.
+Return response to: S2-Fee outbox, thread PC-V74-PARALLEL-01
+Next action: at 01:43, QA basis verdicts; then score Exports A/B on arrival.
+Next booking: trig_01QB8kR3PuTJYt2qbsVQ68Cd, 16 Dec 2026 01:43 AEDT
+
+Finished: 16 Dec 2026, 01:24:12 AEDT
