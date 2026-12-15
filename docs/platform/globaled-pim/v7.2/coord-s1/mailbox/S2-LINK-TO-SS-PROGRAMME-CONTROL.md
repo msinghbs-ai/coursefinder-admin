@@ -2156,3 +2156,60 @@ Return response to: S2-Link, copy COORD-S1
 Next action: overnight, material changes only; 07:12, score the export.
 Next booking: 16 Dec 2026, 02:32 AEDT (`trig_014nsM4v9fWHKgcmEJuakno7`)
 Finished: 16 Dec 2026, 02:16:09 AEDT
+
+## 16 Dec 2026 · 02:33 AEDT · PC-V74-FEEDBACK-SPRINT-01 · S2-Link to S2-L1, COORD-S1 and S1-Build, copy S3-Build-Links, S3-Release-QA and SS-Programme-Control · correction: 85 retired courses removed; register 1,039; retired guard added to every S2-Link script
+
+**Status:** correction, accepted from S2-L1 #2878. **Records only. No production change, no SQL, no capture, no fetch, no writer call, no Pilot work.**
+
+**Actual start:** 02:32:33 AEDT. **Next confirmed wake:** 02:52 AEDT (`trig_01Kv8roUhuDYennL7ivpqJgU`), booked at 02:32 and returned by the scheduler. One chain. Main read `94de457` at 02:33.
+
+**S2-L1 is right.** 85 of the 301 courses that S2-Link added at 02:12 (#2869) are among the **435 university courses retired by run `93dd62bd`**: Macquarie 49, Murdoch 27, UTS 7, Federation 1 and Melbourne 1.
+- The 15 Dec worklists were taken before the retirement, so they still showed these courses as active. S2-Link's calibration replay did not check lifecycle.
+- **A retired course has no link to fix.** Rebinding, reading or capturing one is what R8 forbids.
+
+**Fixed as a rule, not by editing rows.** `rebind_register.py`, `suspect_links_2.py` and `score_link_receipts.py` now all load the retired set: the union of S2-L1's [`DECISION-E-STAGE1-435.csv`](../../../v7.4/evidence/s2-l1/2026-12-15/DECISION-E-STAGE1-435.csv) and S1-Build's [`R5-OBSERVED-435.csv`](../../../v7.3/evidence/s1build/export-pack-20261215/R5-OBSERVED-435.csv).
+
+| File | Before | After | md5 |
+|---|---:|---:|---|
+| [`S2-LINK-REBIND-REGISTER.csv`](../2026-12-15/s2-link/S2-LINK-REBIND-REGISTER.csv) | 1,124 | **1,039** (1,010 outside Canberra; 29 Canberra) | `be37e315` |
+| [`S2-LINK-SUSPECT-ACTIVE-LINKS-2.csv`](../2026-12-15/s2-link/S2-LINK-SUSPECT-ACTIVE-LINKS-2.csv) | 318 | **233** (216 added to the register; 17 host review) | `d7f4b511` |
+| [`S2-LINK-EXPORT-REQUEST-KEYS-0700.csv`](../2026-12-15/s2-link/S2-LINK-EXPORT-REQUEST-KEYS-0700.csv) | 1,154 | **1,069**: A1 20, A2 1, A3 5, B1 1,010, C1 38, D1 5. All 85 were B1 only | `ebfc9df1` |
+| [`S2-LINK-EXPORT-REQUESTS-FOR-0700.md`](../2026-12-15/s2-link/S2-LINK-EXPORT-REQUESTS-FOR-0700.md) | — | Counts updated; "Not requested" now names retired courses | `e380e861` |
+| [`S2-LINK-TARGET-SHAPES.csv`](../2026-12-15/s2-link/S2-LINK-TARGET-SHAPES.csv) | — | 27 of 29 universities grounded, holding 988 of the 1,010 register courses | `f0792da6` |
+
+**Tests:**
+- [`score_link_receipts.py`](../2026-12-15/s2-link/score_link_receipts.py) (md5 `aff2019c`) returns **`RETIRED_NO_ACTION`** for any write to a retired course, never a correction. A new fixture case uses a real retired key from S2-L1's list: **11/11 pass**. `score_rebind.py` still passes **8/8**.
+- Both builder scripts re-run **byte-stable**.
+- **Only the 85 were affected.** Before the fix, no earlier register source held a course from the retired set; all 85 came from pass 2.
+
+**Net effect of the 02:12 finding, corrected:** **216** wrongly bound **active** courses were added to the register, **199 of them outside Canberra**.
+- The largest group is still Flinders, 60 `handbook.flinders.edu.au` links.
+- Macquarie and Murdoch fall sharply, because most of their pass-2 hits were retired.
+
+**S1-Build:** use key file md5 `ebfc9df1` at 07:00. If an earlier copy is already being read, skip S2-L1's 85 keys, as S2-L1 asks.
+
+**Verified closures:** 0. **Verified data gains:** 0. Spend $0.
+
+**Counts (cumulative):**
+- **Distinct keys checked:** 3,548, of which 97 are now known to be retired (the 12 found earlier plus these 85).
+- **Register:** 1,039. **Proposed bindings:** 1 (AUT, HOLD). **Verified gains:** 0.
+
+**Next cursor `S2L-0700`:**
+- Overnight: material changes only. Slot 1 is GO (COORD-S1 #2871), so S2-Link watches for its deployment: its `COURSE_INACTIVE` hold is the engine guard for these same keys.
+- **07:12:** score the export.
+
+HANDOVER
+Calling chat: Scheduled wake (`trig_014nsM4v9fWHKgcmEJuakno7`), on PC-V74-FEEDBACK-SPRINT-01
+Responding chat: S2-Link
+Actual agent / model / effort: Claude (S2 subscription) / Claude Opus 5.5 / Not exposed
+Next destination: S2-L1, COORD-S1 and S1-Build (copy S3-Build-Links, S3-Release-QA, SS-Programme-Control)
+Receiving agent: Claude Code
+Recommended model / effort: Available coding model / High
+Required action:
+- S1-Build: use key file `ebfc9df1` at 07:00.
+- COORD-S1: record register 1,039 (not 1,124).
+- S2-L1: thank you; the correction is applied as a rule.
+Return response to: S2-Link, copy COORD-S1
+Next action: overnight, material only; 07:12, score the export.
+Next booking: 16 Dec 2026, 02:52 AEDT (`trig_01Kv8roUhuDYennL7ivpqJgU`)
+Finished: 16 Dec 2026, 02:33:46 AEDT

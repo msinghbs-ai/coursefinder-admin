@@ -2,6 +2,10 @@
 Usage (from repo root): python3 -I rebind_register.py <out.csv>"""
 import csv,re,sys,collections
 B='docs/platform/globaled-pim/'
+# Retired courses (run 93dd62bd; S2-L1 Decision E and S1-Build R5 lists) are never rebound, read or captured (R8)
+RETIRED=set()
+for _f in ('v7.4/evidence/s2-l1/2026-12-15/DECISION-E-STAGE1-435.csv','v7.3/evidence/s1build/export-pack-20261215/R5-OBSERVED-435.csv'):
+    RETIRED|={_r['course_uuid'] for _r in csv.DictReader(open(B+_f,encoding='utf-8-sig'))}
 src=[]
 for r in csv.DictReader(open(B+'v7.2/coord-s1/2026-12-15/s2-link/S2-LINK-SUSPECT-ACTIVE-LINKS.csv')):
     src.append(('S2-Link suspect (S2-Reader pack)',r['course_uuid'],r['cricos'],r['university'],r['active_link'],r['flag']))
@@ -66,6 +70,7 @@ def yr(u):
     m=re.search(r'(?:/|year=)(20\d\d)(?:/|$|&)',u); return int(m.group(1)) if m else None
 by=collections.OrderedDict()
 for s,cid,c,uni,url,f in src:
+    if cid in RETIRED: continue
     x=by.setdefault(cid,dict(course_uuid=cid,cricos=c,university=uni,current_link=url,sources=[],flags=set()))
     x['sources'].append(s); x['flags'].add('EARLIER_EDITION_URL' if f=='EARLIER_EDITION' else f)
     if url and not x['current_link']: x['current_link']=url

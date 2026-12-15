@@ -11,7 +11,8 @@ Per receipt it returns:
                 none of the provider's sibling shapes (S2-LINK-TARGET-SHAPES / target_shapes.py logic).
                 SHAPE_OK is not a binding proof: GOLD2 still needs a stored copy printing exactly the CRICOS.
   change_kind   NEW_LINK, URL_CHANGED, SAME_URL_NEW_EVIDENCE, SAME
-  register_effect  REGISTER_CORRECTED_PENDING_COPY, REGISTER_STILL_WRONG, NEW_WRONG_BINDING, OK_NOT_IN_REGISTER
+  register_effect  REGISTER_CORRECTED_PENDING_COPY, REGISTER_STILL_WRONG, NEW_WRONG_BINDING, OK_NOT_IN_REGISTER,
+                RETIRED_NO_ACTION (course retired by run 93dd62bd: no rebind, read or capture, R8)
   read_state    FRESH (read of the new evidence, not reuse), REUSE, STALE (read of the old evidence),
                 OTHER_EVIDENCE, NO_READ
   revision_repeat  yes when the same course returns to an earlier (url, evidence) pair within the file (A->B->A)."""
@@ -37,6 +38,10 @@ def shape(u):
 
 # Provider own domain and sibling shapes from the 15 Dec planning pack (correctly linked, non-register, active, non-handbook)
 regc = {r['course_uuid'] for r in csv.DictReader(open(REG))}
+# Retired courses (run 93dd62bd): any write to one is flagged RETIRED_NO_ACTION, never a correction (R8)
+RETIRED = set()
+for _f in ('v7.4/evidence/s2-l1/2026-12-15/DECISION-E-STAGE1-435.csv', 'v7.3/evidence/s1build/export-pack-20261215/R5-OBSERVED-435.csv'):
+    RETIRED |= {_r['course_uuid'] for _r in csv.DictReader(open(G + _f, encoding='utf-8-sig'))}
 own = collections.defaultdict(collections.Counter)
 shapes = collections.defaultdict(collections.Counter)
 for f in glob.glob(PACK + 'S2-*.csv'):
@@ -80,6 +85,7 @@ def main(src, dst):
         inreg = g('course_id') in regc
         ok = v == 'SHAPE_OK'
         eff = ('REGISTER_CORRECTED_PENDING_COPY' if ok else 'REGISTER_STILL_WRONG') if inreg else ('OK_NOT_IN_REGISTER' if ok else 'NEW_WRONG_BINDING')
+        if g('course_id') in RETIRED: eff = 'RETIRED_NO_ACTION'
         re_ = g('read_evidence_id'); kind = g('read_kind').lower()
         if not re_ or kind == 'none': rs = 'NO_READ'
         elif kind == 'reuse': rs = 'REUSE'
