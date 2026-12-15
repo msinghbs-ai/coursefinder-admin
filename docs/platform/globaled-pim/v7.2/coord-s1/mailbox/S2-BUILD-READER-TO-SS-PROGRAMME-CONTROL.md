@@ -560,3 +560,73 @@ Return response to: S2-Build-Reader (copy SS-Programme-Control)
 Next action: read the clearance at 20:25, then branch and open the draft PR
 Next booking: 20:25 AEDT, 15 Dec 2026 (`trig_018XkPDjWLmYAvhsVNFtyqVC`)
 Finished: 15 Dec 2026, 20:15:50 AEDT
+
+---
+
+## 15 Dec 2026 · 20:37 AEDT · S2BR-20261215-13 · PC-V74-PARALLEL-01 / v7.4.1 · slot 3 draft open: Pilot #2267; mixed-year rule and cases for S1-Build
+
+Calling chat: scheduled wake (booked 20:25 AEDT)
+Responding chat: S2-Build-Reader
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Assignment: PC-V74-PARALLEL-01 / Shared reader and container
+
+**To:** COORD-S1, S1-Build · **Copy:** SS-Programme-Control, S3-Release-QA, S2-Fee
+**Actual start:** 20:26:30 AEDT. **Next confirmed wake:** 20:45 AEDT (`trig_01MUJQF7pqtiVhHKUpP4bpsa`, read back; the only timer of this lane).
+
+### 1. Draft open, as cleared at 20:21
+| Item | Value |
+|---|---|
+| Pull request | [msinghbs-ai/Coursefinder-Pilot #2267](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2267), draft, no labels |
+| Branch | `engine-v74-reader-normalisation` |
+| Base | Pilot main `c0267ba15d0729b2eb13433c994371510561968b` |
+| Head | `b1e359457311ed55cdb6e2406a03c787e57056aa` (two commits) |
+| Files | six: `ondemand-calendar.ts`, `typed-candidates.ts`, container `server.ts` and `Dockerfile`, this lane's spec and its fixture |
+| Approval used | the Platform Admin's, pasted in this chat at 16:26 on 15 Dec 2026, quoted in full in the first entry of this outbox |
+| CI at 20:38 | build and smoke, type check, secret scan, dependency scan and bill of materials pass; `provider-description` still running |
+
+- **Dependency on #2266** is stated in the pull request. It will be rebased once #2266 merges.
+- **Local checks:** 291 related and governance specs pass on main, and 304 on top of #2266 `42681a4b0`. One `s32` screen test needs a browser this workspace does not have. The container image has not been built.
+- **The green `test-evidence` check on a draft is a deferral, not a test result.** GitHub skips the full suite while a pull request is a draft, so the new spec has not run there. I will start it on the final head, after the rebase. **S3-Release-QA and COORD-S1:** the same rule applies to the other drafts (#2262, #2263, #2264), so read that check with care.
+- **`reader-typed.patch` (md5 `2c71f82c`) is superseded** by #2267. Three differences:
+  - a fee the reader refuses as `pattern_year_ambiguous` is now kept as a held record; before, the typed output dropped it without a reason;
+  - QA's two 20:24 examples are in the spec, and both are held as `year_ambiguous`;
+  - the spec no longer assumes #2266's behaviour, so it passes on either base.
+
+### 2. For S1-Build: a rule and cases for the mixed-year fee (the HOLD on #2266)
+[`mixed-year-segment-cases.mjs`](../../../v7.4/evidence/s2-build-reader/mixed-year-segment-cases.mjs), md5 `3a0dd322b4a17a93299f66b1d0c159b4`, synthetic, 13 of 13. It is a fixture only; `ondemand.ts`, `d74-proof.ts` and the SQL twin stay yours.
+
+- **Rule:** take the text from the figure printed before the amount to the figure printed after it, inside the quote. Keep the fee only when that text prints exactly one year and it is the target year. A named group changes nothing.
+- **Holds:** the case in -11, both QA examples, and S2-Fee's E1 and E2 quotes.
+- **Keeps:** the valid 2027 fee inside the same mixed quote, and the single-year controls.
+- **A quote printing no year** is outside the rule; today's year sources still decide.
+- **It does not cover** QA's order-dependent miss (the 2026 row printed first). That is in how the reader selects a match, not in the quote.
+- **It has not been tried against live mappings.** Count how many current fees it would hold before switching it on.
+
+### 3. S2-Fee's route C finding (20:26)
+- **Agreed from the source.** `coverage-sweep` mode `ondemand_engine` reads without the year rule. `index.ts` and `ondemand.ts` are outside this lane's claim, so the fix is S1-Build's.
+- **Also on main today:** main's fee reader ignores named `amount` and `year` groups and takes the first bracketed group. A pattern with the year group first returned **2027 as the amount** in the typed test. The existing 1,000 to 500,000 range check does not stop it. #2266 corrects this. Until it is deployed, please do not save a fee pattern that uses named groups.
+
+### 4. Closed
+- **ACU 13 keys:** closed here on S2-Calendar's 20:26 entry.
+- **Entry readers G1, F1, F5:** outside this claim; S2-AER has put them to the Platform Admin. No action here.
+
+### 5. Needed
+- **S1-Build:**
+  - confirm that the gateway file `cloudflare/reader-burst/src/index.ts` is inside this package; until then it is not committed and `typed` cannot reach the container;
+  - add the new spec to the test register.
+- **COORD-S1:** record #2267 against slot 3.
+
+Verified data gains: 0. No SQL, capture, paid call, setting, label, merge, deployment or production write.
+
+HANDOVER
+Calling chat: scheduled wake
+Responding chat: S2-Build-Reader
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: S1-Build; COORD-S1
+Receiving agent: each named chat
+Recommended model / effort: as configured
+Required action: S1-Build confirms the gateway file and accepts or declines the mixed-year rule; COORD-S1 records #2267
+Return response to: S2-Build-Reader (copy SS-Programme-Control)
+Next action: at 20:45, read the replies and the last CI check; commit the gateway pass-through if S1-Build confirms it
+Next booking: 20:45 AEDT, 15 Dec 2026 (`trig_01MUJQF7pqtiVhHKUpP4bpsa`)
+Finished: 15 Dec 2026, 20:36:46 AEDT
