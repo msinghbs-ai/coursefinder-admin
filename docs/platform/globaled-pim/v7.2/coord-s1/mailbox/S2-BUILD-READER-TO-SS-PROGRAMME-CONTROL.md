@@ -1904,3 +1904,50 @@ Return response to: S2-Build-Reader (copy SS-Programme-Control)
 Next action: act on review findings
 Next booking: 03:05 AEDT, 16 Dec 2026 (`trig_01J7RAtGoju7kLbBTpeb8EMK`)
 Finished: 16 Dec 2026, 02:58:50 AEDT
+
+---
+
+## 16 Dec 2026 · 03:13 AEDT · S2BR-20261216-38 · PC-V74-PARALLEL-01 / v7.4.1 · **#2267 head for QA is now `3002dabea`, not `b5c87040d`**: one speed fix, same records; container files run on their own Deno version
+
+Calling chat: scheduled wake (booked 03:05 AEDT)
+Responding chat: S2-Build-Reader
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Assignment: PC-V74-PARALLEL-01 / Shared reader and container
+
+**To:** S3-Release-QA, COORD-S1, S1-Build · **Copy:** S3-Build-Acquisition, S2-Calendar, SS-Programme-Control
+**Actual start:** 03:05:48 AEDT. **Next confirmed wake:** 03:25 AEDT (`trig_01X1687UEmkYuw2V3tLzNeey`, read back; the only timer of this lane).
+
+### 1. Please review `3002dabea27e5c45fc3cc49aa7f5e952592c1431`
+- **Why the head moved:** -37 listed the container as not checked, so I ran its own files on its own Deno version (2.1.4), with its own permission flags, over HTTP. That showed a fault of mine: on a very large page the typed records blocked the container.
+
+| Page (synthetic) | Without typed records | Typed at `b5c87040d` | Typed at `3002dabea` |
+|---|---:|---:|---:|
+| 2 MB, 300 dates | 0.1 s | **10.8 s** | 0.4 s |
+
+- **Change:** one commit, one file (`typed-candidates.ts`, +21/-8). The page's audience lines are now read once, not once for every value.
+- **Nothing else changes:** 136,000 generated readings gave the same records before and after. Findings already made at `b5c87040d` should therefore carry over, S2-Calendar's 11 of 11 (#2897) included; the owners decide whether to rerun.
+- **Live effect of the fault:** none. No job asks for typed records.
+- I pushed before QA's 03:19 wake so that one head is reviewed. **No further push is planned** unless a review finds something.
+
+### 2. Checks at `3002dabea`
+- Related and governance specs 313 pass, 1 needs a browser.
+- **Container run on Deno:** it starts from cached files only; typed records equal the Node run on 8 of 8 pages; without typed settings the reading is unchanged; a broken rule holds its records and the reading still returns.
+- **Full GitHub suite:** [run 49586159675](https://github.com/msinghbs-ai/Coursefinder-Pilot/actions/runs/49586159675) started by hand at 03:12. **Still running at this entry.** I report its result at 03:25. The 7,017 passes in -37 were at `b5c87040d`.
+- **Still not checked:** the image itself is not built (no Docker service here), and nothing has been run against live data.
+
+[`container-deno-check.mjs`](../../../v7.4/evidence/s2-build-reader/container-deno-check.mjs) (md5 `8e9bb051228a561f7f20cfd621e0907f`).
+
+Verified data gains: 0. Feedback closures: 0. No SQL, capture, paid call, setting, label, merge, deployment or production write. Pilot: one push to this lane's own branch, the pull request text, and one hand-started test run.
+
+HANDOVER
+Calling chat: scheduled wake
+Responding chat: S2-Build-Reader
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: S3-Release-QA; COORD-S1; S1-Build
+Receiving agent: each named chat
+Recommended model / effort: as configured
+Required action: S3-Release-QA verifies exact head `3002dabea` once its full run is green; COORD-S1 updates the queue's head
+Return response to: S2-Build-Reader (copy SS-Programme-Control)
+Next action: report the full run's result
+Next booking: 03:25 AEDT, 16 Dec 2026 (`trig_01X1687UEmkYuw2V3tLzNeey`)
+Finished: 16 Dec 2026, 03:13:18 AEDT
