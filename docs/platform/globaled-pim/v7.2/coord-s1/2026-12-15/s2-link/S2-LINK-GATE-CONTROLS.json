@@ -1,0 +1,32 @@
+{
+  "purpose": "Regression controls for official-link admission (security.official_link_admit_v1 and security.feed_link_admit_v1) drawn from S2-Link batches 1-2. Stored-evidence facts only; no live read. Expected = what the existing governed route must do. Owner of any engine test: S1-Build.",
+  "thread": "PC-AU-S2-20261215-S2-LINK",
+  "evidence_pins": {
+    "link_cases": "msinghbs-ai/coursefinder-admin@b20cf8e5204f9c5c335ab9972e199349580d4399 docs/platform/globaled-pim/v7.2/2026-12-12-au-delivery-technical-review/reader-lab-2026-12-12/scan-0736/link-cases.csv",
+    "td1_dry_run": "docs/platform/ui-audit/2026-10-31-ss007-td1-binding-dry-run.csv",
+    "e16_cohort": "docs/platform/ui-audit/e16-sibling-variant-cohort-2026-11-02.csv",
+    "cohort": "docs/platform/globaled-pim/v7.2/coord-s1/2026-12-13/S1-BUILD-COHORT-1800.csv"
+  },
+  "controls": [
+    {"id": "POS-1", "kind": "positive", "course": "Federation 118376K 4faba1e4-ecfd-4f5f-96ac-5990a71e6424",
+     "page": "https://www.federation.edu.au/courses/dcx9-master-of-data-science/", "eid": "a6cf901a-1842-497c-b9ba-25d3004bf470",
+     "sha256": "ba0617e1257af180299304809ea42c7535343f123fef42db1c69ecd52688a2d7", "fact": "page prints exactly one CRICOS, 118376K",
+     "expected": "link proven for 118376K (it already holds an active link: success is a no-op)"},
+    {"id": "NEG-1", "kind": "negative: sibling registration", "course": "Federation 104808F 8a1484e3-a97e-4fc5-a9dc-7bc3240d1562",
+     "page": "same as POS-1", "fact": "page prints 118376K, not 104808F", "expected": "no link for 104808F (GOLD2; no sibling transfer)"},
+    {"id": "NEG-2", "kind": "negative: multi-CRICOS fee list", "course": "CSU 0101014, 012005G, 022016K, 068869G, 071461E, 107952G, 120703D, 120704C; UNE 000456A, 069343G, 075533F, 075535D",
+     "page": "https://study.csu.edu.au/international/course-fees ; https://www.csu.edu.au/current-students/financial-and-scholarship/fees/course-fees/international-students ; https://www.une.edu.au/international/fees-and-scholarships/course-fees-2027",
+     "fact": "31 Oct dry run: shared list/fee page, read, identity basis cricos_code; the page prints many codes",
+     "expected": "never an official course link (exactly-one-CRICOS rule); remains evidence for fee and audience only"},
+    {"id": "NEG-3", "kind": "negative: nested award on parent page", "course": "Melbourne 045960B, 049410M, 075492K, 075503A, 092765D",
+     "page": "handbook mc- Master entries / study.unimelb Master slugs", "fact": "E16 confirmed sibling (2 Nov)",
+     "expected": "no link from the Master page for a Graduate Certificate or Graduate Diploma"},
+    {"id": "NEG-4", "kind": "negative: robots and earlier year", "course": "Newcastle 37 keys (S2-LINK-B2-CLASSIFIED.csv, class ROBOTS_DISALLOWED_HANDBOOK)",
+     "page": "https://handbook.newcastle.edu.au/program/2026/<id>", "fact": "31 Oct: robots_disallowed; 2026 handbook edition",
+     "expected": "no capture (robots honoured) and no link from an earlier handbook year (C28)"},
+    {"id": "NEG-5", "kind": "negative: page without code or exact title", "course": "Macquarie 021498F 27a10e35-dd25-4ca3-9d26-1ec6ef75c875",
+     "page": "https://www.mq.edu.au/study/find-a-course/courses/bachelor-of-psychology/?a=1165757", "eid": "0242ca86-36bc-46dc-acff-fb1282725f70",
+     "sha256": "274db4003412e6c39a32432bef59b311c6a38fb44de3ba0795adf2ec4ff4aff4", "fact": "no primary CRICOS; title lacks (Honours)",
+     "expected": "no link (GOLD2; C69 needs an exact unique title); manual removal lock log 4908 also blocks"}
+  ]
+}
