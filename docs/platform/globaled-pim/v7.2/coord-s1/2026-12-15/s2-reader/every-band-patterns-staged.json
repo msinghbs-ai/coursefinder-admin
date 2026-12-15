@@ -1,0 +1,16 @@
+{
+  "source": "S2-English config-values.json section B (md5 eca0109052c7), corrected by S2-Reader",
+  "staged_only": true,
+  "english.every_band_patterns": [
+    "no\\s+sub-?(?:band|score|test)s?(?:\\s+score)?\\s+(?:less|lower|below)(?:\\s+than)?\\s+{n}",
+    "(?:sub-?(?:band|score|test)|component|section|(?:communicative\\s+)?skill)(?:\\s+score)?s?\\s+of\\s+(?:no|not)\\s+less\\s+than\\s+{n}",
+    "\\m(?:each|every|all|individual)\\s+band(?:\\s+score)?s?\\s+of\\s+(?:no|not)\\s+less\\s+than\\s+{n}",
+    "minimum\\s+(?:sub-?(?:band|score|test)|band|component|section|(?:communicative\\s+)?skills?)(?:\\s+scores?)?\\s+of\\s+{n}(?!\\s*(?:\\(?\\s*)?overall)"
+  ],
+  "changes": [
+    "pattern 2 split: bare 'band' removed, so 'overall band score of no less than N' no longer copies the overall to every band (N1)",
+    "new pattern 3: 'each/every/all/individual band score(s) of no less than N' keeps the band-wide form",
+    "pattern 4 (was 3): refuses a score followed by 'overall' (N5: 'minimum band score of N overall' is held, not read as every band)",
+    "pattern 3 starts at a word (PostgreSQL \\m), so the 'all' inside 'overall' never matches: the 48-row 'overall band' defect class (Pilot 20261214233000)"
+  ]
+}

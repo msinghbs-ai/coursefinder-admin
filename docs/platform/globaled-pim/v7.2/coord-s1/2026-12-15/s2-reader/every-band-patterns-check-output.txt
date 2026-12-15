@@ -1,0 +1,37 @@
+## S2-English config-values.json section B (md5 eca0109052c7)
+PASS W4 IELTS no sub-band below: uniform=6.0 expected=6.0
+PASS W10 IELTS sub-scores of no less than: uniform=6.0 expected=6.0
+PASS W13 IELTS minimum sub-band score of: uniform=6.0 expected=6.0
+PASS P4 PTE no sub-band below: uniform=50.0 expected=50
+PASS P5 PTE sub-scores of no less than: uniform=50.0 expected=50
+PASS P6 PTE minimum sub-band score of: uniform=50.0 expected=50
+PASS P7 PTE minimum communicative skills score of: uniform=50.0 expected=50
+PASS T3 TOEFL sub-scores of no less than: uniform=13.0 expected=13
+PASS T4 TOEFL minimum section score of: uniform=13.0 expected=13
+FAIL N1 overall band score of no less than: uniform=6.5 expected=None
+PASS N2 overall only: uniform=None expected=None
+PASS N3 overall score of not less than, then bands: uniform=6.5 expected=6.5
+PASS N4 minimum overall band score of: uniform=None expected=None
+FAIL N5 minimum band score of N overall: uniform=6.5 expected=None
+PASS P8 each band score of no less than: uniform=6.5 expected=6.5
+PASS N6 PTE overall score of no less than: uniform=None expected=None
+RESULT 14/16
+
+## S2-Reader corrected every-band-patterns-staged.json
+PASS W4 IELTS no sub-band below: uniform=6.0 expected=6.0
+PASS W10 IELTS sub-scores of no less than: uniform=6.0 expected=6.0
+PASS W13 IELTS minimum sub-band score of: uniform=6.0 expected=6.0
+PASS P4 PTE no sub-band below: uniform=50.0 expected=50
+PASS P5 PTE sub-scores of no less than: uniform=50.0 expected=50
+PASS P6 PTE minimum sub-band score of: uniform=50.0 expected=50
+PASS P7 PTE minimum communicative skills score of: uniform=50.0 expected=50
+PASS T3 TOEFL sub-scores of no less than: uniform=13.0 expected=13
+PASS T4 TOEFL minimum section score of: uniform=13.0 expected=13
+PASS N1 overall band score of no less than: uniform=None expected=None
+PASS N2 overall only: uniform=None expected=None
+PASS N3 overall score of not less than, then bands: uniform=6.5 expected=6.5
+PASS N4 minimum overall band score of: uniform=None expected=None
+PASS N5 minimum band score of N overall: uniform=None expected=None
+PASS P8 each band score of no less than: uniform=6.5 expected=6.5
+PASS N6 PTE overall score of no less than: uniform=None expected=None
+RESULT 16/16
