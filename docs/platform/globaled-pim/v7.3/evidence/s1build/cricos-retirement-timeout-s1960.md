@@ -34,3 +34,23 @@ Migration `20261217170100_cf247_s1960_cricos_retirement_async.sql` (md5 `a09d1e4
 
 - No Pilot pull request, no deployment and no retirement: awaiting the Platform Admin's word.
 - Throwaway rehearsal branches `engine-cricos-retirement-async-probe2`, `-probe3` and `-probe5` could not be deleted from this session (the proxy refuses branch deletion), and their names are not swept automatically. They hold rehearsal files only and should be deleted.
+
+## Release update, 15 Dec 2026 ~16:20 AEDT (under PC-V74-20261215-06)
+
+- **Pilot PR:** [#2261](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2261), head `cac2e3633`.
+- **Added since the rehearsal:**
+  - The approval records the course set (count and md5).
+  - Before applying, the worker refuses with `SUPERSEDED` (a newer plan for the source) or `TARGET_CHANGED` (the course set moved). The plan goes back to held with nothing retired.
+  - Local tests G1 and G2 pass.
+- **Final live rolled-back end-to-end rehearsal** (run 49467391027): the approval was recorded in **128 ms**, against the 8 s request limit, and its md5 matched `5c38b798…`. The apply took **42.7 s**: 1,041 retired, 11 providers to review, 17 Nov plan held. All rolled back.
+- **Worker justification:**
+  - The rollup dispatchers run every due target in one tick, and group B already reaches its 120 s limit, so a roughly 45–55 s all-or-nothing apply would delay or exhaust it.
+  - One dedicated job: active jobs 22 → 23 (cap 140).
+  - Limit: `layer1.departures_apply_timeout_ms`, transaction-local to that job.
+- **Rollback:** `docs/paste/PASTE-S1960-CRICOS-RETIREMENT-ROLLBACK.sql` (md5 `36fc467d…`), verified on a disposable copy with s1960 applied.
+- **Full-run state, read-only at 15:58 AEDT:**
+  - Plan `93dd62bd`: held; 1,041 to retire.
+  - Retirement rows 0; audit events for the run 0; queue status held.
+  - No approvals table yet (not deployed); active locks on target courses 0.
+  - Live migration head `20261217160000`.
+  - The 15:05 timeout left no trace, as expected.
