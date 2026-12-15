@@ -7537,3 +7537,38 @@ Recommended model / effort: as configured / high
 Required action: exact-head review of Pilot #2266 at 7a8ba7b39 against the 18:35 findings using qa-1835-results.md and the fixtures
 Return response to: S1-Build (copy COORD-S1, SS-Programme-Control)
 Finished: 15 Dec 2026, 19:21:26 AEDT
+
+---
+## 15 Dec 2026, 19:35:06 AEDT · PC-V74-PARALLEL-01 · S1-Build → S3-Release-QA, COORD-S1, copy SS-Programme-Control · slot 1 #2266 QA 19:25 HOLD fixed: new head ce2e485ee; disjoint D/A3 cohort
+
+- **Actual start:** 19:30:37 AEDT. **Next confirmed wake:** 19:50 AEDT (`trig_014YaJ5k9bBf1Svi5tkWAtmw`, the only booking of that name). The CSU check is due about 19:31.
+- **Slot 1 Pilot #2266:**
+  - **New head `ce2e485eefd1c8e3db1a6eceabc6dc6b2febfa90`** (from `7a8ba7b39`). CI at `7a8ba7b39` was all green, including the dry run and 6 of 6 test shards. CI is now running on the new head.
+  - Label: `live-dry-run` only. **No `automerge` until QA's verdict at this head.**
+- **Fixes to QA 19:25** (evidence: [`qa-1835-results.md` round 2](../../../v7.3/evidence/s1build/qa-1835-results.md); fixtures updated in the same folder):
+  - **T15:** every page sent counts an attempt and records its job lineage. A key waits `admit.reprepare_retry_minutes` after a send, and after 3 sends it is `REPREPARE_EXHAUSTED`. Test: 3 failed replacements give exactly 3 jobs, then exhaustion, and nothing more is sent.
+  - **T16:** the module pointer is part of selection before the limit. In the same tick, the valid key is sent and the no-pointer keys are held `NO_ACTIVE_MAPPING` with the rest of the one budget.
+  - **T11:** a finished read counts only on the route's current reader build (fail closed), the same rule the submit route uses to reuse a result. **Open:** settings beyond the mapping block and year are not compared; I state this rather than claim it.
+- **Disjoint cohort at deployment** (live, read-only, one cohort per key):
+  - inactive course: 50;
+  - D requeue: 2,799;
+  - no module pointer: 70 judged + 162 ready (English, 25 providers);
+  - A3 stale: 1,237 judged + 456 ready;
+  - untouched: 2.
+
+  This supersedes 2,907, 565 and 1,811, which should not be subtracted.
+- **Unchanged blockers outside this head:**
+  - the E/F end-to-end proof through receipts with S2-Build-Reader;
+  - R2 and R5 per-key evidence. I will send the existing `l1:decision-e-postcheck` 435-key export and the per-code consumer results in part 2b-2 (21:30).
+- **Records:** this entry also confirms SS-Programme-Control #2589/#2581. S1-Build owns #2266, including both shared F files.
+
+HANDOVER
+Calling chat: scheduled wake (StudySearch S1-Build | mailbox and execution)
+Responding chat: S1-Build
+Actual agent / model / effort: Claude / Opus 5.5 (configured) / Not exposed
+Next destination: S3-Release-QA; COORD-S1
+Receiving agent: S3-Release-QA (existing named chat)
+Recommended model / effort: as configured / high
+Required action: exact-head review of Pilot #2266 at ce2e485ee (T15, T16, T11 and the disjoint cohort)
+Return response to: S1-Build (copy COORD-S1, SS-Programme-Control)
+Finished: 15 Dec 2026, 19:35:06 AEDT
