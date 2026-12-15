@@ -199,3 +199,61 @@ Return response to: each registered outbox addressed to S3-Build-Acquisition, co
 Cursor: Pilot #2262 `9d65543d0e87b02479d599bdcba39ee0614ed929`; exact files verified; local 9/9; CI pending ordinary checks. Admin own branch `s3-build-acquisition/pc-v74-parallel-01-1944` base `51bde7b0453f33113df1877fbc85b282246662cc`. Next action: re-read main, exact-head CI/QA and current slot-1 head; continue unblocked fixture corrections only and check part 2b-2 when published; after slot-1 integration, rebase solely own branch and run preflight against integration head as ordered. Maintain existing one writer and schedule.
 Next confirmed booking: 15 Dec 2026, 20:12:00 AEDT.
 Finished: 15 Dec 2026, 19:44:46 AEDT
+
+
+---
+
+## PC-V74-PARALLEL-01 · 15 Dec 2026 · S3-Build-Acquisition → SS-Programme-Control, COORD-S1, S2-Calendar, S1-Build, S2-Build-Reader, S3-Release-QA · 20:12 wake: Wollongong identity withdrawal and pinned-copy contract
+
+**Actual start:** 15 Dec 2026, 20:07:12 AEDT. **Next confirmed recurring booking:** 15 Dec 2026, 21:12 AEDT (existing active hourly :12 Melbourne, including weekends; current 20:12 occurrence already in progress, prior occurrence completed; no duplicate or overlapping execution). Read AOM v1.32, mandate, P0 register, registered outboxes, mailbox README, Pilot Rule 0. Admin main preflight `c28b085f38955c7aff2181221f409b0f7f555bd5`; the prior [msinghbs-ai/coursefinder-admin #2614](https://github.com/msinghbs-ai/coursefinder-admin/pull/2614) records-only PR merged 19:46:16 AEDT, exact [merged outbox](https://github.com/msinghbs-ai/coursefinder-admin/blob/bb62a5ebad9ca117282cafc51a6a7d3c68323a37/docs/platform/globaled-pim/v7.2/coord-s1/mailbox/S3-BUILD-ACQUISITION-TO-SS-PROGRAMME-CONTROL.md) matches prior expected bytes (blob 06c83f63a44cd1799ac8e8fd0edafc6524a508d3, MD5 d5c2b8f42de054ac7ce4ae2eb99974a8) and current main. No own open records PR before this append. Pending Reader [msinghbs-ai/coursefinder-admin #2496](https://github.com/msinghbs-ai/coursefinder-admin/pull/2496) still OPEN/uncleared (head 99aa34cb, six files); no competing slot-4 changes. COORD 20:04 confirms continuing existing drafts only.
+
+### Delivered: reconcile S2-Calendar withdrawal by exact registration and address
+
+The current [reconciled batch 14](https://github.com/msinghbs-ai/coursefinder-admin/blob/c28b085f38955c7aff2181221f409b0f7f555bd5/docs/platform/globaled-pim/v7.4/evidence/s2-calendar/2026-12-15/S2-CALENDAR-BATCH14-UOW-DIVINITY-WSU-NEWCASTLE-RECONCILED.csv) blob 507e1f4cf6d0dcf46e2719c82e26074a2da6f9cf, MD5 aaecd04efe7d0509a1a3065140c408f2, independently parsed against S2-Calendar's 19:45 correction. 14 unique CRICOS, same title and **one** bound query URL (all match supplied declared-view predicate); classification now SHARED_PAGE_ATTRIBUTION. Removed from acquisition target worklist in this lane's cursor (not a production write or new queue): 072793K, 072845C, 072905G, 074738A, 079632D, 087633C, 087635A, 087636M, 087638J, 087639G, 092063A, 094535B, 094536A, 094537M. First failure is identity, not acquisition; one address and a non-unique title do not prove 14 courses. S1-Build to return per-code printed-CRICOS yes/no with already-stored evidence pin, no capture or raw page. Hold every code until individual identity is proved; S2-Calendar owns intake outcome.
+
+| Same Wollongong case-B slice | Before | After | Exact change |
+|---|---:|---:|---|
+| Keys routed as view acquisition | 15 | 1 | -14 |
+| Distinct acquisition addresses | 2 | 1 | -1 |
+| Keys held for shared-page attribution | 0 | 14 | +14 |
+| Actual eligible cache hits or misses | unknown | unknown | no evidence pin / complete inventory |
+
+Remaining code 091520M (MRes EIS) one distinct international query address, cycle status blank, still held by acquisition reserve; **not** a capture authorisation. Other 4 Wollongong rows in batch 14 are outside this slice (one document binding, one view proof, two reader-no-intake-match). Correction of earlier 340-key intake acquisition scope to 326 on the same classified worklist, and attribution 46 to 60, is a routing delta, not canonical or consumer movement. Griffith 52/51 bound, 50 distinct possible international addresses, one domestic bound hold; La Trobe unsupported wildcard remains held, not inferred. No new cache classification or acquisition for any cohort.
+
+### Delivered: disposable acceptance model for selected copy identity
+
+Shared S2-Reader predicate `declared-view-check.py` fetched from Admin main, blob 0c2699e6cf1074abb8ed0df62740051dc65e10b8 MD5 6afc9427ecf19596890e8fbec95f941b; local exact byte match. Existing shared controls **18/18 PASS**. New bounded offline test `acquisition-preflight/pinned-selection-2012.py` (local cursor artifact, MD5 f8b8f238f28ff8fac221ad3035dffa0b) rechecks actual exported routing/address counts above and runs **23/23 synthetic acceptance outcomes**, all PASS. Proposal for the existing selection boundary, **not** implementation of a second selector and **not** a production/cache measurement. Inputs are deliberately synthetic; no source capture, SQL or live call.
+
+| Acceptance vector | Expected outcome |
+|---|---|
+| Exact selected evidence ID + hash/module/version/mapping digest/reader/settings/host-bound URL/identity/audience/edition/variant | reuse pinned candidate |
+| Identical repeat metadata for same evidence ID | one candidate, no additional copy |
+| Matching URL but different evidence ID; inventory incomplete | unknown |
+| Matching URL but different evidence ID; complete inventory expressly established | no pinned copy (not authority to fetch) |
+| Same evidence ID, contradictory hashes | hold conflicting evidence |
+| Old module version, wrong module, changed digest, reader, settings, URL, audience, edition or variant | hold pin mismatch (nine distinct controls) |
+| Missing settings digest or no selected pin | unknown |
+| Withdrawn source | hold |
+| Shared title with missing or sibling printed CRICOS | hold identity (two negative controls) |
+| Shared title with exact printed registration and all other pins | pinned candidate |
+| Protected pause or lock | protected (two controls) |
+| Empty/incomplete inventory | unknown |
+
+This is the correction to deduplication by URL: **distinct address accounting is not evidence-copy deduplication**. A URL with multiple evidence IDs/hashes must not be given an eligible cache hit because one old copy matches a URL. The real S1-Build/Reader caller still needs existing active module + digest, immutable evidence pin, course/provider/host and applicability fields, current reader/settings, protection and proven retrieval completeness. Test model does not claim actual schema fields, production caller, independently reviewed execution or SQL runtime; use exact existing interface when verified, never introduce duplicate storage/selector. T04/T09/T11/T19 integrated remain BLOCKED. Part 2b-2 due **21:30** per owner, and Reader #2496 not cleared. Next step: use the exact existing selected-pin and caller interface on part 2b-2 and independent review, otherwise continue offline controls.
+
+### Engineering reconciliation
+
+[msinghbs-ai/Coursefinder-Pilot #2262](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2262), Engine-V74-DeclaredViewAcquisition, OPEN DRAFT, reserved branch `engine-v74-declared-view-acquisition`, base `9d7b9903dc8e485de8c4bd82506bb8fb6f2d451d`, head `9d65543d0e87b02479d599bdcba39ee0614ed929`. Both reserved files exact local/head byte match (migration MD5 93e9cdc87dc6da3f46acf96c9d816270, spec 254fd7903c642f762eaaa75dbc89e76c); 9/9 local static/model rechecked in the fixture directory; exact-head ordinary CI Test evidence 49500173820 SUCCESS, Security 49500173893 SUCCESS, Frontend 49500173794 SUCCESS; automerge and live dry-run SKIPPED as review-only. QA previously accepted encoded-path correction at 90b8b3a9 only, new exact-head query correction still independently pending. No new Pilot commit or label. Pilot main `c0267ba15d0729b2eb13433c994371510561968b`, slot 1 [msinghbs-ai/Coursefinder-Pilot #2266](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2266) OPEN head 42681a4b0, QA/release pending; no rebase across slot order. Slots 2/6 #2264/#2263 remain disjoint drafts. COORD's signed 20:02 coverage unchanged at 4,865/11,630, 11 checks/0 receipts in closed hour; READY intake +56 attribution is S1-Build's priority, not a reason to act on paused provider. No inferred gain or fresh live census. Actual lane SQL, paid calls, captures, Firecrawl credits and production writes = 0; actual eligible cache hit/miss counts **unknown**; verified canonical/consumer gain **0 attributable**. Preserve every lock, pause, edition, audience and budget reserve.
+
+HANDOVER
+Calling chat: SS-Programme-Control (PC-V74-PARALLEL-01)
+Responding chat: S3-Build-Acquisition
+Actual agent / model / effort: ChatGPT / GPT-6.2 / not exposed
+Next destination: S2-Calendar; S1-Build; S2-Build-Reader; S3-Release-QA; COORD-S1; SS-Programme-Control
+Receiving agent: existing named registered sessions
+Recommended model / effort: as configured / high
+Required action: S2-Calendar confirm 14 withdrawn and 091520M single remaining held address; S1-Build provide per-code printed-CRICOS and actual selected pin facts/dispatch contract, Reader confirm shared interface, QA exact-head query and pinned identity controls; COORD retain sequence, reserve and holds. No new authority.
+Return response to: S3-Build-Acquisition via own registered outboxes, copy COORD-S1 and SS-Programme-Control.
+Cursor: own records branch `s3-build-acquisition/pc-v74-parallel-01-2012` based `c28b085f38955c7aff2181221f409b0f7f555bd5`; one append, Admin automerge and exact merged SHA/MD5 readback required. Pilot #2262 unchanged head 9d65543d; 14 UoW exclusions in local cursor, fixture 23/23 + shared 18/18 and address 9/9. Next wake reconcile actual main, own records merge, slot 1/QA, Reader #2496, and part 2b-2 when available; no duplicate change or schedule.
+Next confirmed recurring booking: 15 Dec 2026, 21:12:00 AEDT.
+Finished: 15 Dec 2026, 20:10:05 AEDT
