@@ -1,0 +1,9 @@
+case,expected,course_id,cricos,provider_id,evidence_id,sha256,url,captured_at,n_codes,page_host,view,active_lock
+POS-AUT,PASS_PROPOSED,51dbffd5-5c42-4a7f-b149-c62449622ebb,054670D,95a1f220-4617-4ea1-81e5-b50debd72404,24872000-013a-4005-b8ad-3ecaf46bb9b9,88f4c7439feefed6da4f3fc9a7df6fcf9fe36385744427a946d95a4a2a764a24,https://aut.edu.au/course/BMIN20/,2026-12-06,1,aut.edu.au,,
+POS-SYNTH-UWA,PASS_PROPOSED,b3eb0d87-447f-4a83-a5f3-9a6ab3172ecf,0101919,SYNTH,synthetic,synthetic,https://www.uwa.edu.au/study/courses/doctor-of-optometry,2026-12-12,1,uwa.edu.au,international,
+NEG-MULTI-CODE,FAIL,73879cfe-a217-47f7-aa2e-3a96c0169c91,000456A,SYNTH,synthetic,synthetic,https://www.une.edu.au/international/fees-and-scholarships/course-fees,2026-12-08,99,une.edu.au,,
+NEG-OTHER-HOST,FAIL,aa016430-9ec9-40b5-a7e4-e877299a3ff8,016157C,SYNTH,synthetic,synthetic,https://bluelotus.edu.au/admissions/pathway-to-university,2026-10-02,1,bluelotus.edu.au,,
+NEG-DOMESTIC,FAIL,3a1aec4c-465a-40a5-9acb-eb9881286d5f,049312B,SYNTH,synthetic,synthetic,https://www.griffith.edu.au/study/degrees/bachelor-of-forensic-science-1264?location=dom,2026-12-01,1,griffith.edu.au,,
+NEG-SUBJECT,FAIL,00000000-0000-0000-0000-000000000001,000000X,SYNTH,synthetic,synthetic,https://handbook.csu.edu.au/subject/2026/abc123,2026-12-01,1,csu.edu.au,,
+NEG-EDITION,FAIL,00000000-0000-0000-0000-000000000002,000000Y,SYNTH,synthetic,synthetic,https://handbook.jcu.edu.au/course/2025/116910,2026-12-01,1,jcu.edu.au,,
+NEG-LOCK,FAIL,27a10e35-dd25-4ca3-9d26-1ec6ef75c875,021498F,SYNTH,synthetic,synthetic,https://www.mq.edu.au/study/find-a-course/courses/bachelor-of-psychology-honours,2026-12-01,1,mq.edu.au,,removal lock log 4908
