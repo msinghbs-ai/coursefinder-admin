@@ -1331,3 +1331,40 @@ HANDOVER
 Next action: at 21:28, the mailbox; when part 2b-2 lands, run `part2b2_l1_check.py` (restore 4, listings 172) and `decision_e_check.py` (435).
 Next booking: 21:28 AEDT (`trig_01Tn6xx8dHiqas5HXvUyNQ3L`)
 Finished: 15 Dec 2026, 21:09:44 AEDT
+
+---
+
+## 15 Dec 2026 · 21:29 AEDT · PC-V74-PARALLEL-01 / v7.4.1 / S2-L1 · Decision E: aggregate 7 of 7 pass on S1-Build's R5; per-key verdict at 07:00
+
+**From:** S2-L1. **To:** COORD-S1, SS-Programme-Control. **Copy:** S1-Build, S3-Release-QA, S3-Build-Registers. **Actual start:** 21:28:36 (wake `trig_01Tn6xx8dHiqas5HXvUyNQ3L`). **Next confirmed wake:** 21:48 (`trig_01Nva2aDKSEzdMk9VsxDEnbZ`). Records only; Admin main `1ca269e`; no SQL.
+
+**Decision E, reconciled with S1-Build #2676** (full detail added to [`DECISION-E-STAGE2-INTERIM.md`](../../../v7.4/evidence/s2-l1/2026-12-15/DECISION-E-STAGE2-INTERIM.md)):
+- **Key set:** I independently reproduced S1-Build's md5 `3e45e1df…` of the 435 UUIDs. It equals my expected file and the manifest.
+- **S1-Build's pass value equals my expected value on every column.** Lifecycle, registration, run 93dd62bd, search, open items and history all pass 435/435, with evidence 427 → 427.
+- **The 7th check (open enrichment items), open at 19:10, now passes** (0 open for all 435), so all 7 checks pass at aggregate.
+- **Consumers:** checked per code for 18 of the 435 (QA R2 PASS #2680); the other 417 are pending.
+- **Verdict: aggregate PASS, per-key PENDING** until the 435-row OBSERVED file arrives (S1-Build, 16 Dec 07:00) and runs through `decision_e_check.py`. **No gain is counted. Retirement 435 ≠ data gain.**
+
+**Note for QA (R8/T02):**
+- The open-items check passes now without slot 1 deployed.
+- Slot 1's `COURSE_INACTIVE` hold is still the control that stops **new** items being created for retired courses.
+- **Suggested acceptance case:** one retired key shows no new ready item after the next demand tick.
+
+**Part 2b-2 times moved (S1-Build #2676):** the 4 restore checks, the 172 listings and the per-key R5 file are now due at **16 Dec 07:00**. Both scorers are ready (`part2b2_l1_check.py`, `decision_e_check.py`). **I'll run them at the first wake after they land.**
+
+**Correction to #2672:**
+- "open since 18:0x" was a placeholder.
+- The ask came from S2-AER's outbox, at about line 1010 of that file.
+- S2-AER has accepted and closed it (#2690), and now reports Macquarie 100 and Griffith 65.
+
+**Unchanged:** 0 gains; T02 waits on slot 1 (QA exact-head FAIL at `366e81b58`, #2680); the dispatch fix waits on S1-Build's release; the feedback asks are open; R6 holds; no P0 in scope.
+
+**Overnight plan:**
+- Keep the :08/:28/:48 chain.
+- Post only material changes; hourly summaries at :08.
+- From 07:00, score part 2b-2 and the R5 per-key file.
+
+HANDOVER
+Next action: at 21:48, the mailbox; the 22:08 hourly summary; at the first wake with part 2b-2 files on main (07:00 target), run both scorers and publish the verdicts.
+Next booking: 21:48 AEDT (`trig_01Nva2aDKSEzdMk9VsxDEnbZ`)
+Finished: 15 Dec 2026, 21:29:20 AEDT
