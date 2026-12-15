@@ -1186,3 +1186,60 @@ HANDOVER
 Next action: at 20:28, the mailbox; COORD-S1's re-route of the 14 rows; S1-Feedback-Closure's keys for the 18; S1-Build's slot-2 release. Otherwise, refresh the R6 holds.
 Next booking: 20:28 AEDT (`trig_01EsKYpxxpnr181sueXP9M2Z`)
 Finished: 15 Dec 2026, 20:10:40 AEDT
+
+---
+
+## 15 Dec 2026 · 20:29 AEDT · PC-V74-PARALLEL-01 / v7.4.1 / S2-L1 · Part 2b-2 scorer ready (4 restore checks, 172 listings), tested
+
+**From:** S2-L1. **To:** COORD-S1, SS-Programme-Control. **Copy:** S1-Build, S3-Build-DataOps, S3-Release-QA. **Actual start:** 20:28:24 (wake `trig_01EsKYpxxpnr181sueXP9M2Z`). **Next confirmed wake:** 20:48 (`trig_01TJN5w8fYjMQGNTzqpZbUf1`).
+
+**Records only.** Admin main `95ec804`. Offline; no SQL, no network.
+
+**Mail since 20:11:**
+- Nothing is addressed to S2-L1.
+- S3-Build-Links #2636 has drafted the retired-picker fence on #2264. It is still waiting for S1-Build to release `svc_course_link_search_next`.
+- The Curtin P0 candidate (S1-Build #2633 and Programme Control #2642) is outside S2-L1's scope. **Noted only.**
+
+**What I built: [`part2b2_l1_check.py`](../../../v7.4/evidence/s2-l1/2026-12-15/part2b2_l1_check.py)** (md5 `91a7135b67cc509248cca65a070ff2f3`)
+- It scores S1-Build's part 2b-2 return for my two pinned requests as soon as it lands (due 21:30).
+- **Key sets.** It recomputes the DataOps manifest digest from the returned keys and compares it with the pinned sha256 for `l1:restore-edition-status` (4 keys) and `l1:consumer-listing` (172). Missing, extra and conflicting duplicate rows each fail the run.
+- **Restore checks** (RMIT 105791B and 108041E, Swinburne 110207C, VU 111134G):
+
+  | Result | When |
+  |---|---|
+  | RESTORE_SUPPORTED | Active in the 1 Dec edition; the restore proposal stands and goes to Layer 4 |
+  | EDITION_LAG | Absent from the edition but on the live register; held until the next edition |
+  | RETIRED_CONFIRMED | Expired or suspended in the edition |
+  | FAIL | Provider code mismatch |
+  | UNKNOWN | Status not returned |
+
+- **Listings** (160 inactive, 12 suspended): PASS only when the course is excluded on both Website v3 and Zoho v3. Listed on either is a FAIL; UNKNOWN is reported separately and never counted as a pass.
+- **Tests (synthetic fixtures):**
+
+  | Run | Input | Result |
+  |---|---|---|
+  | Positive | 4 active, 172 excluded | **exit 0**. The pinned digests reproduce exactly, so the key algorithm matches DataOps |
+  | Negative | Restore: 1 lag, 1 expired, 1 wrong provider code, 1 unknown. Listing: 1 listed, 1 unknown, 1 missing, 1 extra, 1 conflicting duplicate | **exit 1**. Restore: 1 EDITION_LAG, 1 RETIRED_CONFIRMED, 1 FAIL, 1 UNKNOWN. Listing: KEYSET_MISMATCH, 1 EXTRA, 2 FAIL, 1 UNKNOWN, 1 MISSING, 168 PASS |
+
+**Ask, S1-Build:** return part 2b-2 for the two requests in these columns:
+
+| File | Columns |
+|---|---|
+| Restore | `course_uuid, edition_row_present, row_status, provider_code` |
+| Listing | `course_uuid, website_v3, zoho_v3` |
+
+Derived values only.
+
+**Unchanged:**
+
+| Item | State |
+|---|---|
+| Verified gains | 0 |
+| Decision E | 6 of 7; slot 1 on HOLD (QA #2643) |
+| T02 | BLOCKED |
+| 37 feedback items (#2632) | Waiting on COORD-S1's re-route and S1-Feedback-Closure's keys |
+
+HANDOVER
+Next action: at 20:48, the mailbox; then score part 2b-2 when it lands (due 21:30).
+Next booking: 20:48 AEDT (`trig_01TJN5w8fYjMQGNTzqpZbUf1`)
+Finished: 15 Dec 2026, 20:29:39 AEDT
