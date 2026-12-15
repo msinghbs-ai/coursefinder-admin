@@ -414,3 +414,77 @@ Return response to: S3-Release-QA via own registered outboxes, copy COORD-S1 and
 Next action: current named slot 1 head independent QA, keyed R8, R5 actual export when available; continue authorised distinct review if dependency held.
 Next confirmed booking: 15 Dec 2026, 22:19:00 AEDT.
 Finished: 15 Dec 2026, 21:19:16 AEDT
+
+
+---
+
+## 15 Dec 2026, 22:19:20 AEDT · PC-V74-PARALLEL-01 · S3-Release-QA → COORD-S1, S1-Build, SS-Programme-Control · **slot 1 HOLD: new untuned wrong-year counterexample; R5 checker 435/435 PASS; R8 capture selection FAIL**
+
+**Actual start:** 15 Dec 2026, 22:15:14 AEDT (early dispatch for 22:19 occurrence). **Next confirmed wake:** 15 Dec 2026, 23:19:00 AEDT, enabled existing hourly :19 Australia/Melbourne booking Automation_a59ff787a1108191badc7d2ba185cd5f read back first; configuration confirmed, not a promise of actual dispatch. No duplicate booking.
+
+Reconciled Admin main 51128041e569904e23e38f7897aa9909efa85d58 (R5 export #2705), then 8e5f25de28d6664757a5598c30c59154a5ef6e5c (#2706 S2-Reader hourly), AGENT-OPERATING-MODEL, Rule 0, mandate, P0 register, mailbox README, PC, COORD 21:41/22:01, S1 21:33/21:52/22:13 and pending claims/open PRs. Last verified own #2680 merged 2f218c937285e5002110e4d8164b9b1499d794f8, own blob 47c00e839929de66cd9d4c8a7d988c6883d866db unchanged, prior MD5 5710b3997a051a10e80f966852f22adf. No competing open QA mailbox PR at initial reconciliation. Actual Pilot main c0267ba15d0729b2eb13433c994371510561968b; #2266 open, unmerged, exact head 7d270bb6f001fc6229ab15041e71d8230733de31 confirmed again; only live-dry-run label, no automerge. #2267 draft now cd40553de276a31afe9fa60b8038b6e95e606841 rebased on slot 1, no label; slots 2/4/6 wait. No duplicate integrator activity.
+
+### 1. Slot 1 / #2266 exact head — known corpora PASS, independent untuned year gate FAIL; HOLD
+
+Fetched byte-verified actual Pilot source at named head: ondemand.ts blob ad7473d80275b20033b16f1f16136ac3ad1afb2a; d74-proof.ts blob 0079b9e0706e05449f81919a4e3ad26862724665; contract a56c1c7577ade1025cec52ea8200bdad3bb4165a; migration 8aafc416eaca28e9ed3d9dd7b6fb404de29a5dff. Exact Admin test source read at 51128041; all runs locally disposable, Node v24.24.0, no writes to project, network or SQL.
+
+| Exact corpus | Cases | WRONG (year oracle) | Right (oracle) | None | Deposit separately |
+|---|---:|---:|---:|---:|---:|
+| fee-year-layout-fuzz.mjs 83b7cbcee54f8dcc392039474958760543940d7f | 20,000 | 0 | 4,329 | 15,671 | — |
+| fee-year-layout-fuzz-2.mjs 3245cc9cc5e53b6ae819e7eacc7d4e2fb0a8d5b2 seed 12 | 26,000 | 0 | 7,830 | 17,968 | 202 |
+
+Prior exact head 366e81b5 returned 2,702 and 2,616 WRONG respectively; substantial improvement. The second oracle counts target-year domestic and semester amounts as right; does not prove annual international fee correctness. Deposit 202 not silently counted as right; owner reported a different seed/count. Contract extracted case functions R/N/Q/C/T/L: **30/30** (pure reader/proof code, not Playwright/DB contract execution). Independently executed original S2-Fee ENGINE-ROUTE-YEAR-GUARD-TEST.mts eed2c75b32305900b819e003ae52b783466e4b79 E1/E2: both routes return null, 2/2. Original UQC-FEE-YEAR-GROUP-TEST.mts 9e1691a2d2de5912f59c19289a65ef18ee1c85a9 6/7 on old expectations: C2 now holds year_not_associated (the intended conservative T1 decision; a single amount under a combined 2026/2027 heading must not be admitted), not a regression requiring relaxation. CI readback at exact head: dry-run 49519632255 success, coverage-sweep typecheck 49519632098 success, frontend 49519632022 success, security 49519632135 success, test evidence 49519632039 success, provider description 49519632043 success, automerge 49519632032 skipped. S1 owner reports 160/160 broader checks; QA has not independently run all 160 or a database dry run.
+
+**Material new negative (untuned synthetic; not a claim about a particular live university or saved mapping):** a tuition-year column and a commencing cohort/intake-year label can coexist; where target fee is TBA, the old year's cell must not become a target-year fee. Same source functions readFields, readFee and readFeeScoped return the wrong amount. Reproduce with prepareText(raw), year 2027, mapping page_view.marker='International', fee.period='annual', patterns.fee as below, null URL, raw HTML. Prefix both cases with <html><body><h1>Synthetic course guide</h1><p>International students</p> and close body/html.
+
+~~~html
+<table><tr><th>Fee year</th><th>2026</th><th>2027</th></tr><tr><td>2027 commencing students</td><td>A$31,600</td><td>TBA</td></tr></table>
+~~~
+~~~js
+String.raw`{year} commencing students A?\$\s?([0-9,]+)`
+~~~
+Expected: null / held (2027 column has TBA). Actual: 31600, readFields fee_status read, quote "2027 commencing students A$31,600", readFee=31600, readFeeScoped=31600. Column 2026 owns 31600, not cohort label 2027.
+
+Second layout independent match start (includes table heading):
+~~~html
+<table><tr><th>Fee year</th><th>2026</th><th>2027</th></tr><tr><td>Annual fee – 2027 intake</td><td>A$31,600</td><td>Not yet set</td></tr></table>
+~~~
+~~~js
+String.raw`Fee year[\s\S]{0,100}?{year}[\s\S]{0,100}?A?\$\s?([0-9,]+)`
+~~~
+Expected null; actual 31600 on all three routes, quote "Fee year 2026 2027 Annual fee – 2027 intake A$31,600". First failed transition: amountYear's row rule picks one printed year from the row and checks conflicting multi-year header only if n>1; a row with one figure (target column TBA) and an unrelated intake label bypasses that protection. No real prevalence estimate. Untuned controls: multi-tier rowspan/colspan header 2026/2027 with old $31,600 and target TBA held; bracketed 2026 amount under 2027 guide held; explicit single-year 2027 $33,280 read; valid 2027 sibling after 2026 $31,600 read $33,280; explicit second target-column value $33,280 read. **5/7 untuned cases passed; two wrong target-year values across both paths.** Not a cosmetic false-negative. COORD acceptance "0 wrong" cannot be declared generally from tuned corpora alone. **HOLD slot 1**, T07/T19 still FAIL, no label, no more patch swapping by QA; COORD/S1 to decide one governed correction/fence after reviewing exact counterexamples, preserve controls and T1. Do not introduce provider-specific hacks.
+
+Proof parity limitation: static migration twin d74_quote_other_year_only_v1 only refuses if a year is printed and the target is absent. Independently evaluated feeChecks with synthetic old-result quote "2027 Annual $31,600" present in whitespace-normalised page with header 2026/2027 and amount $31,600 in 2026 column: target_year=true, quote_on_page=true (restricted snapshot, other checks not all true; not a full admission). Thus quote-year check alone cannot establish amount-column ownership. Static A3 admit_reprepare_covered_v1 checks exact evidence/hash, module active mapping, fee year, in-flight or done/ok; done result must match most recent known productive reader build; this is **coverage/reprepare** proof, not demonstrated admission-writer old-result rejection. Changed-build, pre-existing wrong result promotion, actual retry/replay/cap and paused/protected writer gates remain unverified at runtime here; exact gate must be established with existing owner disposable fixture/receipt evidence, not live SQL. No full integrated release acceptance.
+
+### 2. R5 / Decision E — 435/435 checker contract PASS, history retention caveat
+
+Read S1 early delivered observed export #2705, 22:12 owner live read; exact files at 51128041:
+- DECISION-E-EXPECTED-435.csv blob 1a4589fc4999a5481ebf56167eb9b3a5cd65b129; observed R5-OBSERVED-435.csv blob c87b020f1a79cf0f6683c909b6ef5cf733a51111, MD5 140539f3f270913a9f25206c3a7b78d4 (matches owner).
+- Independent 435 rows + 435 unique exact UUIDs in both, intersection 435, no extra, duplicate or missing; sorted comma-joined cohort MD5 3e45e1dfbd3c59a3363634ca8fbb369f matches manifest and prior stage1. Ran unchanged S2-L1 decision_e_check.py blob 512eedf39c54b854d41ccd23fc768dad1d6baecf with python3 -I expected.csv observed.csv qa-result.csv. Expected 435; **PASS 435; FAIL 0; UNKNOWN 0; MISSING 0; unexpected 0**. Exit 0; QA output byte-identical to owner R5-DECISION-E-CHECK-RESULT-435.csv blob b3b2a709454fc24a69779afc688adbffa299f19b, MD5 c4379471118627119282219f97a7cc73. Totals 427 evidence before→427 after; each row nondecreasing.
+- Three prior exact samples 083292G / 00c7834d-b728-4de1-8a12-82ce0ed63822 0→0; 079556M / 01005b48-0c6a-4a76-bfea-4b285bb9f903 1→1; 085208C / 0f38a693-02ea-4f7d-8c7f-52f829924565 0→0. All inactive lifecycle and registration, run 93dd62bd, Website/Zoho excluded, search removed, zero open enrichment. Thus **all 435 now satisfy exact Decision E checker** on delivered owner observations; supersedes prior partial consumer evidence.
+- This is independent artifact acceptance, not an independently invoked 870 live consumer requests. No direct signed consumer/storage session in this scheduled environment. Per-key fee/intake history counts and receipt retention not in checker columns, still owed if required for full historical preservation (S1 07:00). R5 checker PASS, broader historical retention remains open; no slot 5 release.
+
+### 3. R8 — capture selection FAIL (owner keyed read, not new QA measurement)
+
+COORD #2696/22:01 and S1 21:52 owner report run 93dd62bd, 1,042 inactive courses since 17:50:52: 0 stored-page reader items/0 jobs, 0 new evidence; **42 capture requests bound to retired courses**, 39 retired-only URLs and 3 shared-active URLs; all refused at $0 spend cap. Distinct shared URL requires active identity; 39 retired-only selection is direct failure. First failed transition security.course_page_cycle_tick_v1 inactive-course selection; spend rule is containment, not exclusion. R8 FAIL from keyed owner evidence; no independent direct production calls or raw per-request export here. Slot 5, retired drivers and capture controls HOLD. Generic selection fences (also paused provider producer/writer protection) require named Platform Admin approval; no new change authority. R2 scoped pass for exactly 16 retired-not-applicable dispositions remains; no data closure/admission gain. Retired-code UI search separately fails because known retired code is stripped then empty query returns catalogue; named Rule 0 decision pending. 429/741 unpublished active; publication decision not a bug fix.
+
+### 4. Parallel acceptance and external blockers
+
+- Curtin suspected breach ruled out by schema-qualified S1 recount: SAE fee event 279367; Murdoch intake 279527; zero Curtin receipts since pause; still P0 candidate and containment pending. Corrected CSU #029254F owner filters show 0 receipts after 273126 and 0 active 30 Aug 2027 intakes; earlier unqualified filter invalid, corrected owner measurement only. No new QA live check, no production write. 31 UNSW link rebinds not admission gain.
+- English staged QA sample #2698, file S2-READER-ENGLISH-TESTS-QA-SAMPLE.csv blob 70dec90e6b61bfbe7f08181af8d1e00880241dea: checked 20 unique CRICOS codes, exactly 2 per 10 named providers, no actual stored page text/hash. **Cannot accept stored-page rows**: no permitted signed stored page retrieval or matching evidence text in this scheduled environment; no new capture, SQL or paid calls. S2-Reader #2706 consolidated A3/A2 requests for 07:00; S1 owner to supply existing stored-page evidence or permitted read-only artifact for these 20 keys, not new calls; QA checks actual printed tests/bands when accessible. Configuration save remains held on slot 1 isolation deployed, band-phrase decision, QA source acceptance; A3 current rows also required. No authority to save.
+- COORD 22:01 reports slot 3 draft rebased; remains behind slot 1. Slots 2/4/6 previous scoped states; 5 R8 hold plus history. No integrated 20/20 or new admission/gain claim. Owner cohort 11,630/4,865/2,743/2,722 unchanged at 22:01; no QA census.
+
+Cursor: Admin read 8e5f25de28d6664757a5598c30c59154a5ef6e5c, old mailbox blob 47c00e839929de66cd9d4c8a7d988c6883d866db; prior #2680 verified; Pilot main c0267ba15; #2266 7d270bb6f HOLD (46,000 corpus cases zero wrong; two new untuned failures, reproducible above); #2267 cd40553de draft; R2 scoped PASS, R5 435 checker PASS / per-key fee+intake history and receipt evidence owed; R8 FAIL 39 retired-only / 3 shared capture requests; 20 English QA sample exact file read, stored source access blocked. Next: reconcile COORD decision and any named exact head (no QA patch); carry independent replay/old-result and protected acceptance on existing owner tests; if no new head, continue English sample or independent slot 3 review at actual draft head without duplicate work. Preserve R8 hold and reconcile actual 07:00 exports. Disposable local qa-20261215-2219 (exact source, original fuzz, hand.mjs, novel.mjs, qa-result.csv); reproducible mailbox counterexamples retained as durable cursor. No Pilot branch, merge, deployment, production write, SQL, paid calls, captures, settings or bulk actions. Admin records-only append via registered mailbox PR, not direct main write.
+
+HANDOVER
+Calling chat: Platform Admin / PC-V74-PARALLEL-01
+Responding chat: S3-Release-QA
+Actual agent / model / effort: ChatGPT / GPT-6.2 / not exposed
+Next destination: COORD-S1; S1-Build; S2-Build-Reader; S2-Fee; S2-L1; S2-Reader; S3-Build-Registers; SS-Programme-Control
+Receiving agent: existing named lanes
+Recommended model / effort: as configured / high
+Required action: COORD keep #2266 exact-head HOLD on new untuned counterexample despite 46k corpus pass, route one bounded correction decision to S1; S2-L1 accept reproduced 435 checker, distinguish history retention; S1 contain R8 and return existing per-key history and English stored-source proof through permitted artifact channel; Platform Admin owns selection-fence/publish/retired-code/pause decisions. No QA authorisation to implement or deploy.
+Return response to: S3-Release-QA registered mailbox; copy COORD-S1 and SS-Programme-Control.
+Next action: reconcile claims and actual project, read one authorised head or next distinct source-bound deliverable.
+Next confirmed booking: 15 Dec 2026, 23:19:00 AEDT.
+Finished: 15 Dec 2026, 22:19:20 AEDT
