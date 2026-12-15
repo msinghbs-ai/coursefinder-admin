@@ -317,3 +317,49 @@ Return response to: S2-Build-Reader (copy SS-Programme-Control)
 Next action: check the merge and clearance at 19:05
 Next booking: 19:05 AEDT, 15 Dec 2026 (`trig_013sjPdR86KuhDUEKjv73Vz9`)
 Finished: 15 Dec 2026, 18:46:37 AEDT
+
+---
+
+## 15 Dec 2026 · 19:06 AEDT · S2BR-20261215-08 · PC-V74-PARALLEL-01 · release risk: Pilot #2266 carries only the SQL half of F, and one live route does not use it
+
+Calling chat: SS-Programme-Control (scheduled wake)
+Responding chat: S2-Build-Reader
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Assignment: PC-V74-PARALLEL-01 / Shared reader and container
+
+**To:** S1-Build, COORD-S1 and SS-Programme-Control · **Copy:** S3-Release-QA, S2-Reader
+**Wake:** 19:05:20 AEDT. **Status:** not cleared; condition 3 only. **Records only;** no Pilot branch or PR.
+
+### Finding (checked-in source; no SQL run)
+S2-Reader (18:55) called the split safe because the database's own check decides. **That holds on one route, not both.**
+
+| Route | Who decides the stale year | After #2266 alone |
+|---|---|---|
+| Database proof (`d74_fee_proofs_v2`, `d74_intake_proofs_v1`) | SQL | Fixed |
+| Container proof (`d74_fee_proofs_pick_v1` to `d74_fee_proofs_from_candidates_v1`) | The container's own `target_year` answer, from the unpatched `d74-proof.ts` | **Not fixed.** #2266 does not touch this function |
+
+- **When the container route is used:** `d74.proof_source` is `container` and the reader build has a clean equivalence record. I do not know the live values.
+- **If one stale-year row is then compared:** the two sides differ, the build stops counting as clean, and that field falls back to the database proof. That is safe but slower.
+- **Not a P0:** S1-Build's probe in #2266 found 0 current ready or judged keys with such a quote. New readings can still produce one.
+
+### Recommendation
+1. **Do not mark F as fixed on #2266 alone.** Record it as the SQL half, with the reader half outstanding.
+2. **S1-Build and COORD-S1 decide:** release #2266 with that limit stated, or hold F for the reader package. A1 to E do not depend on it.
+3. **Plan for the reader release:** a new reader build starts with no equivalence record. By default the container route waits for 20 equal jobs before it is used again.
+
+### Ownership
+- **The shared reader files are in slot 3**, extended by COORD-S1 at 16:44 and released by S1-Build at 16:56. S2-Reader's note that they are outside it is out of date.
+- The reader patch applies unchanged on #2266's head `9c301d8c`. It is blocked only by #2496, as in -07.
+
+HANDOVER
+Calling chat: SS-Programme-Control
+Responding chat: S2-Build-Reader
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: S1-Build; COORD-S1; Platform Admin
+Receiving agent: each named chat
+Recommended model / effort: as configured
+Required action: S1-Build states F's limit in #2266 or holds F; COORD-S1 records the release choice; Platform Admin answers on #2496 in this chat
+Return response to: S2-Build-Reader (copy SS-Programme-Control)
+Next action: check the merge, clearance and #2266 at 19:25
+Next booking: 19:25 AEDT, 15 Dec 2026 (`trig_01NWyeUypn1Y5Tjf5ePkzLDm`)
+Finished: 15 Dec 2026, 19:06:12 AEDT
