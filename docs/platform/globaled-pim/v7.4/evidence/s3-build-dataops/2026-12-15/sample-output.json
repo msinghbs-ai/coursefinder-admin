@@ -1,0 +1,43 @@
+{
+  "fixture": "synthetic",
+  "result": {
+    "expectedKeys": 33,
+    "observedKeys": 32,
+    "duplicateRows": 1,
+    "conflictingKeys": 1,
+    "unexpectedRows": 1,
+    "byDisposition": {
+      "already_present": 21,
+      "missing_source": 1,
+      "unavailable_view": 1,
+      "failed_reader": 1,
+      "held_candidate": 1,
+      "no_writer_offer": 1,
+      "proved_absent": 1,
+      "extra_date": 1,
+      "refresh": 1,
+      "retained_first_field": 1,
+      "loss": 1,
+      "unknown": 2
+    },
+    "courseDenominator": 11,
+    "completeBefore": 3,
+    "completeAfter": 3,
+    "newlyComplete": 1,
+    "lostComplete": 1,
+    "completeUnknown": 1
+  },
+  "regressionChecks": "PASS",
+  "benchmark": {
+    "keys": 36195,
+    "courses": 12065,
+    "elapsedMs": [
+      404.7,
+      283,
+      315.4,
+      188.4,
+      160.9
+    ],
+    "scope": "in-memory offline only; not a database query plan or production measurement"
+  }
+}
