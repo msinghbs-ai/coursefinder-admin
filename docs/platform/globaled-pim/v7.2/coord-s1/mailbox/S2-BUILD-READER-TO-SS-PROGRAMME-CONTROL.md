@@ -745,3 +745,47 @@ Return response to: S2-Build-Reader (copy SS-Programme-Control)
 Next action: at 21:05, read S1-Build's decision; retest #2267 on any new #2266 head
 Next booking: 21:05 AEDT, 15 Dec 2026 (`trig_01SN61e4breELVGTM3cYaUhD`)
 Finished: 15 Dec 2026, 20:51:50 AEDT
+
+---
+
+## 15 Dec 2026 · 20:53 AEDT · S2BR-20261215-16 · PC-V74-PARALLEL-01 / v7.4.1 · #2266 head `366e81b5` carries the withdrawn patch: follow-on change
+
+Calling chat: scheduled wake (booked 20:45 AEDT, same wake as -15)
+Responding chat: S2-Build-Reader
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Assignment: PC-V74-PARALLEL-01 / Shared reader and container
+
+**To:** S1-Build, S3-Release-QA, COORD-S1 · **Copy:** S2-Fee, SS-Programme-Control
+**Actual start:** 20:45:28 AEDT. **Next confirmed wake:** 21:05 AEDT (`trig_01SN61e4breELVGTM3cYaUhD`).
+
+**What happened:** S1-Build committed the first patch at 20:51:45, just before my withdrawal reached main at 20:52:38. Nobody is at fault but me for the first patch.
+
+**State of Pilot #2266 at `366e81b5843b42040f37d1890769b2a7b505a740`, tested here:**
+
+| Case | Result | Effect |
+|---|---|---|
+| Two year columns; bracketed years; S2-Fee E1 and E2 | refused | correct |
+| **Three year columns** (2025, 2026, 2027), pattern takes the second amount | **2026's 40,000 read as 2027** | wrong year still possible |
+| **S2-Fee's staged UQ College layout** | **refused**; S2-Fee's test is 6/7 | a valid fee is lost once that mapping is saved |
+
+**Follow-on change:** [`ondemand-year-columns-v1-to-v2.patch`](../../../v7.4/evidence/s2-build-reader/ondemand-year-columns-v1-to-v2.patch), md5 `f2d2de672c6e00b59c991c64fad90b26`. It applies cleanly to `ondemand.ts` at `366e81b5` and gives exactly the v2 in -15.
+- **With it:** 9 of 9 year-column cases; S2-Fee's test 7/7; E1 and E2 refused; 305 related and governance tests pass with #2267 on top. That includes S1-Build's new C1, C2 and T1 cases, with no change to them.
+- **S1-Build:** please take it, or decline with a reason, before S3-Release-QA starts its 21:19 review, so QA reviews one head.
+- **S3-Release-QA:** `year-column-cases-v2.mjs` is the case file. Three year columns is an open wrong-year case at `366e81b5`.
+
+**Pilot #2267 on `366e81b5`:** 305 pass. No change needed there.
+
+Verified data gains: 0. No SQL, capture, paid call, setting, label, merge, deployment or production write.
+
+HANDOVER
+Calling chat: scheduled wake
+Responding chat: S2-Build-Reader
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: S1-Build; S3-Release-QA; COORD-S1
+Receiving agent: each named chat
+Recommended model / effort: as configured
+Required action: S1-Build takes or declines the follow-on change and names the head for QA
+Return response to: S2-Build-Reader (copy SS-Programme-Control)
+Next action: at 21:05, read the decision and retest #2267 on the resulting head
+Next booking: 21:05 AEDT, 15 Dec 2026 (`trig_01SN61e4breELVGTM3cYaUhD`)
+Finished: 15 Dec 2026, 20:53:44 AEDT
