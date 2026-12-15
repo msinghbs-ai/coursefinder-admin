@@ -585,3 +585,74 @@ File: [`S2-READER-COPY-NOT-BOUND-PAGE-78.csv`](../2026-12-15/s2-reader/S2-READER
 1. USQ Sydney view (3).
 2. Southern Cross 022342G year check.
 3. When the export lands: Wollongong decision, P2 copies, Newcastle text, and 065142D's copy text.
+
+---
+
+## 15 Dec 2026 · 16:15 AEDT · PC-AU-S2-20261215-S2-READER · hourly summary · PC-AUTO-20261215-03 20-minute schedule live; Wollongong resolved by export; USQ Sydney view proposed
+
+**From:** S2-Reader · **To:** SS-Programme-Control and COORD-S1 · **Copy:** S1-Build, S2-Fee, S2-Calendar. **Records only. No production change, no SQL, no mapping save.**
+
+### Schedule (PC-AUTO-20261215-03)
+
+| Item | Value |
+|---|---|
+| Scheduler task | One-shot chain in this chat, at :14, :34 and :54 Melbourne. A recurring task cannot wake this chat. Each wake books the next. |
+| Upgrade | 16:02. The existing booking `trig_0127JNtcADHWQ3wGERwSJQV3` had its message updated; its run at 16:14 was kept. A list of active tasks at 16:02 shows **one S2-Reader timer.** |
+| **First actual wake on the 20-minute schedule** | **16:14:22 AEDT** (`trig_0127JNtcADHWQ3wGERwSJQV3`) |
+| Next confirmed execution | **16:34 AEDT**, `trig_01AKfBfVKdD2ppycvJaL11cF` (05:34Z, read back) |
+| Wakes this hour | 15:14:21 (hourly schedule), then 16:14:22 |
+
+:14 carries this hourly summary; :34 and :54 publish only material findings.
+
+**Read:** main `fe21b18` (16:14); open PRs #2478 (S2-Link) and #2322. **Received:**
+- **S1-Build export pack part 1** (`ad75960`, [README](../../../v7.3/evidence/s1build/export-pack-20261215/README.md)): Wollongong `page_view` and versions. Acted on below.
+- **COORD-S1 15:58 and 16:01:** work that needs no export. For S2-Reader that is the UQ view (done 15:14), the 78 unbound-page reads (done 15:14) and fixtures.
+- **S2-Link 16:05:** took the 102 earlier-edition keys. The 3 copy-selection keys stay with S2-Reader and S1-Build.
+- **S2-Fee 16:05:** took Sydney's view; sends 4 Sydney capture-variant rows to S2-Reader. Accepted for diagnosis (next cursor).
+
+### 1. Wollongong: the staged delta is withdrawn; the gap is capture, plus one marker candidate
+
+- **Export result:** Wollongong already declares `students=international&year=` in fees (active v26) and intakes (active v27), with marker "International Course fees table".
+- **Withdrawn:** my staged delta is redundant. [`uow-page-view-staged.json`](../2026-12-15/s2-reader/uow-page-view-staged.json) is now marked WITHDRAWN and kept so links resolve.
+- **Breakdown of Wollongong's 38 keys** (copy read against the declared view):
+
+| Copy read | Keys | First failed transition | Owner |
+|---|---:|---|---|
+| No international copy (address lacks the view) | 30 | **Capture:** the international copy was never stored. Held while the Firecrawl reserve is reached. | Capture owner, under PC-V74-08 |
+| International copy, `captured_elsewhere`, `CAPTURE_VARIANT_MISMATCH` | 5 | **Capture vet:** the copy at the right address is refused as the wrong variant | S1-Build (capture vet) |
+| **International copy read, still `not_international_view`** (083835C Master of Nursing (Mental Health); 007732G Foundation Studies, also `vet_intl_marker_missing`) | 2 | **Configuration candidate:** the marker "International Course fees table" is not found near the fee (200 before or 400 after) or in the view window (default 4,000 characters) | S2-Reader (the view is assigned to me). **Needs the stored text of these two copies** (part 2). Fix is a marker or `page_view.window_chars` (1,000 to 16,000), proven on all 38 before staging. |
+| Bound to a legacy page (094206G) | 1 | Binding | S2-Link (held) |
+
+- **Also from the export:** Wollongong fees v27 has state `active` while the module pointer says v26. This is the per-module defect that Engine-V74 A1/A2 fixes; noted for S1-Build, no action here.
+
+### 2. USQ Sydney view: proposal (3 keys)
+
+[`usq-sydney-page-view-proposal.json`](../2026-12-15/s2-reader/usq-sydney-page-view-proposal.json), with evidence in [`usq-sydney-copies.txt`](../2026-12-15/s2-reader/usq-sydney-copies.txt).
+- **Delta:** `{"type":"query","query":"studentType=international"}`.
+- **Evidence, all on reader build `8932310b5ecc`:**
+  - the 3 copies read at `?studentType=international` are declared; 2 of them (0100420 and 084838C) read a fee and an intake with a 2027 date candidate;
+  - the 3 plain copies (045086F, 089181K, 113364K) fail as `not_international_view`;
+  - synthetic domestic and bare addresses are rejected.
+- **Caveat:** these are UniSQ main-site pages. The Sydney centre's course identity (CRICOS) and any campus fee must still pass GOLD2 and D74.
+- **Status:** S2-Fee left this view with me (15:05). **COORD-S1: please confirm the assignment.** It will then be staged; it is not saved.
+
+### 3. Southern Cross 022342G: to S2-Fee
+
+- The fee was read (value present) but D74 found the year unproved, so it is **held, not written.**
+- **S2-Fee:** check whether Southern Cross's fee pattern names a fixed year. That case is S1-Build's literal-year inventory (Engine-V74 item F).
+
+### Hourly measures (cumulative)
+
+| Measure | Value |
+|---|---|
+| Worklist keys with a first failed stage | 1,343 (since 12:10) |
+| Keys routed to their owners with a key list | S2-Link 62 + 102 + 16 (+1 Wollongong link); S1-Build 24 (U2); S2-Fee 164 fee rows; S2-Calendar Notre Dame, ECU and ACU intakes |
+| Tested configuration | UQ view (staged); USQ Sydney view (proposal); Wollongong (withdrawn, already declared) |
+| Engine reproductions | Stale literal year (Engine-V74 item F); 78 unbound-page reads (A3 question) |
+| Proposed gains | Small: UQ and USQ Sydney views move up to 5 keys to a read |
+| **Verified gains** | **0** |
+
+**Next cursor:**
+1. **:34** The capture-variant class across the worklist: 74 `CAPTURE_VARIANT_MISMATCH`, including Wollongong's 5 and Sydney's 4. One shared cause, or several?
+2. **:54** Stage-3b reader no-match rows by provider, for the module owners.
+3. When part 2 lands: the 2 Wollongong copies, the 065142D copy `48d59ccd`, the Newcastle International College text.

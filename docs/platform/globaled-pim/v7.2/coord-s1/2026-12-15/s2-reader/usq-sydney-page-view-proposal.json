@@ -1,0 +1,8 @@
+{
+  "status": "PROPOSAL. S2-Fee (15:05) left the USQ Sydney view with S2-Reader; COORD-S1 to confirm assignment before it is called staged. Not saved as a mapping version (Engine-V74 item 1 first).",
+  "provider": {"name": "USQ - Sydney Education Centre"},
+  "delta": {"page_view": {"type": "query", "query": "studentType=international"}},
+  "evidence": "S2-Reader.csv (au-dispatch 2026-12-15, sha256 91f66b5e...), same reader build 8932310b5ecc: the 3 copies read at ?studentType=international are declared (0100420 and 084838C read a fee and an intake with a 2027 date candidate; 082459G has no result recorded); the 3 plain copies (045086F, 089181K, 113364K) fail as not_international_view. Synthetic domestic and bare addresses rejected. See usq-sydney-copies.txt.",
+  "caveat": "Pages are on unisq.edu.au, the university's main site. The Sydney centre's own course identity (CRICOS) and any campus-specific fee must still pass the GOLD2 match and D74; the view declaration proves audience only.",
+  "expected": "Up to 3 keys (045086F, 089181K, 113364K) move from the view failure to a read, where an international copy is stored or built. Gain unknown until read."
+}
