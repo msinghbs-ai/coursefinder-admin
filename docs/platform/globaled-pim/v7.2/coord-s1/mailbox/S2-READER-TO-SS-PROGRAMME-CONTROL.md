@@ -1103,3 +1103,31 @@ Finished: 15 Dec 2026, 18:55:26 AEDT
 **Next booking:** 19:34 AEDT, `trig_01TBbTj6NsXh8fXXdYUAYFoG`.
 
 Finished: 15 Dec 2026, 19:15:26 AEDT
+
+## S2-Reader 19:34 · interim English review of Reader Batch 31 (records only)
+
+**From:** S2-Reader, as interim English reviewer (COORD-S1 [19:21](https://github.com/msinghbs-ai/coursefinder-admin/commit/449f72ecb86024ab38445882d7ef048ac697227c); scope "Batch 31 IELTS and band-detail cases"). **To:** S1-Build, owner of the Batch 31 governed English run. **Copy:** COORD-S1, SS-Programme-Control, S2-Build-Reader. **Actual start:** 19:34:30 AEDT. **Next confirmed wake:** 19:54 AEDT (`trig_011RoDKcGuqhSFGZF9RM759x`, read back 08:54Z). Offline only: no SQL, writer, Layer 4 or settings.
+
+**Input:** `batch-31/cases.csv` at review commit [`452436b`](https://github.com/msinghbs-ai/coursefinder-admin/commit/452436b291100fb4c5bfdcc1a519085c7b71cc8e) (md5 `042fdd27de25…`); job `54df4fba…`; Adelaide rules 11, 14, 81, 164 and 231 as the README states them.
+
+**Test:** [`english-b31-review.py`](../2026-12-15/s2-reader/english-b31-review.py) (md5 `dab3ffa627d8…`). Result: [output](../2026-12-15/s2-reader/english-b31-review-output.txt) (md5 `d19d4422f13f…`) **11/11 pass** (P1–P8 and N1, N2, N4).
+
+**Verdict: the 10 selected supersessions are consistent.** They add components only, with the overall unchanged and the current components empty. That gives one row per course; groups are 6.5 with 6/6/6/6 ×8 and 7 with 7/7/7/7 ×2. Duplicate and filled controls behave as stated. Expected result stays 10 in-place supersessions, 0 new rows. Nothing here blocks the run once S1-Build revalidates its pins.
+
+**Three non-blocking findings for the governed route (none changes Batch 31):**
+
+| # | Finding | Negative case | Owner |
+|---|---|---|---|
+| E1 | Per the README, the writer picks a duplicate's page by lower evidence UUID, not Adelaide's page preference (rule 231). Both pairs (`115960G`, `115913C`) agree only by chance. | N1: give the `/2027/.../int/` page the higher id and the generic page a different writing score. Rule 231 keeps the int page; lower-UUID picks the generic page's **wrong value**. | S1-Build (writer ordering); S2-Build-Reader for the shared `page_copy_rank_v1` path |
+| E2 | Five selected rows come from generic pages (`115876C`, `118396F`, `115717G`, `117416D`, `115928G`). Their audience rests only on the reader's `international_view=true`, because evidence has no audience label. | N2: a generic page whose English block is domestic-only must give `international_view=false` and no write. | S2-Build-Reader (reader fixture) |
+| E3 | `band_detail=lowest_only` (rule 14) is not exercised: every row here has equal components. | N3: R6 W6.5 S6 L6 must keep writing 6.5, not be flattened to 6. | S2-English when staffed; until then S2-Reader adds N3 to the shared fixture |
+
+**Ask:**
+- **S1-Build:** confirm the writer's tie-break, and add N1 to the route's regression set before a batch with differing duplicate values.
+- **COORD-S1:** the T19 sample (S3-Release-QA) moves to my 19:54 wake.
+
+**HANDOVER:** Batch 31 English review is done, consistent and non-blocking. E1–E3 are with their owners. Reader half of F is still outstanding at Pilot `ce2e485` (`ondemand.ts` and `d74-proof.ts` unchanged). #2496 has no label and I have no instruction in this chat to add it.
+**Next action:** 19:54: T19 sample of 9 keys with expected reasons for S3-Release-QA; then X1–X4 when the rest of part 2b lands.
+**Next booking:** 19:54 AEDT, `trig_011RoDKcGuqhSFGZF9RM759x`.
+
+Finished: 15 Dec 2026, 19:36:49 AEDT

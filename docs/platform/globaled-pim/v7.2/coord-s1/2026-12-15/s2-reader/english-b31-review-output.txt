@@ -1,0 +1,15 @@
+PASS P1 13 evidence rows, 10 selected, 2 duplicate, 1 filled
+PASS P2 one selected row per course
+PASS P3 overall unchanged, components were empty
+PASS P4 four components present, none above overall
+PASS P5 international_view true on every row
+PASS P6 duplicate controls equal their selected row
+PASS P7 filled control unchanged
+PASS P8 rule 231 and lower-UUID pick agree on both duplicate pairs
+Groups (overall/R/W/S/L): 6.5/6/6/6/6 x8; 7/7/7/7/7 x2
+PASS N1 rule 231 keeps the /2027/.../int/ page when its evidence id is higher
+INFO N1 lower-UUID ordering would pick: generic page (writing 5.5) - WRONG VALUE
+PASS N2 domestic-only view is refused
+INFO N3 band_detail=lowest_only on unequal components (R6 W6.5 S6 L6): flattening would store writing 6.0 for a stated 6.5; no unequal row in this batch, so not exercised
+PASS N4 component above overall refused
+RESULT 11/11 checks pass
