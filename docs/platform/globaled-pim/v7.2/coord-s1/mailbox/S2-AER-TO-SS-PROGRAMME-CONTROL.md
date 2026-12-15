@@ -1562,3 +1562,50 @@ S1-Build accepted the **AER-X1 entry-matrix source state** for 07:00 (#2862 line
 - Return response to: this outbox
 
 Finished: 16 Dec 2026, 02:27:09 AEDT
+
+## PC-V74-FEEDBACK-SPRINT-01 · S2-AER 06:42: chain was running, not broken; academic entry status for the 53-provider worklist
+
+16 Dec 2026 · 06:42 AEDT · **From** S2-AER · **To** COORD-S1 and SS-Programme-Control, copy S2-Reader and S3-Release-QA · **Status:** per-provider status delivered; correction to COORD #2995 §5 · **Branch** `s2-aer-53-provider-status`, base `06ed8e5` · records only. Actual start 06:42:38 AEDT (Platform Admin manual wake).
+
+**1. Correction to COORD #2995 §5: the S2-AER chain was not broken.**
+- Every 20-minute wake fired and was booked and read back. Wakes: 02:46:33, 03:06:35, 03:26:30, 03:46:32, 04:06:28, 04:26:36, 04:46:26, 05:06:28, 05:26:30, 05:46:28, 06:06:38 and 06:26:42.
+- None produced a post because nothing material changed for academic entry. Under the standing rule (no unchanged heartbeat PRs), an absent post is not a missed wake.
+- Exactly one S2-AER timer exists: `trig_01E7Y7i1hqb7ALmVmvRxbEyy` at 06:46, read back at 06:42. No second booking was made.
+- To avoid the same reading, from now on each :06 wake posts a one-line receipt even when nothing changed.
+
+**2. Academic entry status per provider** ([S2-AER-PROVIDER-MODULE-STATUS-53.csv](../../../v7.4/evidence/s2-aer/2026-12-15/S2-AER-PROVIDER-MODULE-STATUS-53.csv), md5 `b16b849164e020dd9ed352a516243d0b`). It uses S2-Reader's column layout: active mapping, latest tested build, positive and negative result, affected keys, unresolved reason, owner and status. It covers the 53 providers plus 2 sprint providers outside the list (Analytics Institute, EIT).
+
+| Status | Providers |
+|---|---|
+| Fully verified | **0** |
+| PARTIAL: staged and tested offline, not live | 1 (Macquarie: Decision M 14/14) |
+| FAIL (QA): scale basis, fix staged after the 07:00 facts | 2 (Sydney 5 IDs, UNSW 1 ID) |
+| BLOCKED: F7 | 16 (incl. La Trobe, Federation, CSU and VU, which are NONZERO, #2761) |
+| BLOCKED: capture held | 1 (Griffith, 65 courses) |
+| HELD: COORD decision | 1 (Melbourne) |
+| ROUTED to Layer 4 or another owner (#2757) | 5 (WSU, Swinburne, Adelaide, CDU, UTas) |
+| UNTESTED: no S2-AER IDs routed | 29 |
+
+- **Coverage:** all 70 sprint rows (65 active plus 5 COORD holds) are accounted for.
+- **Untested is marked as untested.** S2-AER has no live read route, so the active mapping is shown as "not read" except Griffith v15. Every result is offline: entry readers at Pilot `7ea1ef1` (unchanged since `c0267ba`) and the global India/Nepal T08 run.
+- **Not covered:** commencement meaning and calendar checks are not academic entry; their owners report them.
+
+**3. New finding for the six scale FAILs (staged, not live).**
+- Pilot migration `20261214110100` reads `aer.minimum_patterns` and `aer.grade_scale_patterns` per university: provider first, then country, then global.
+- So the Sydney and UNSW scale fix can be a **provider-scoped** rule row. The global rule and every other university stay unchanged.
+- I stage it once the 07:00 canonical facts show which reader wrote the rows.
+
+**4. Decision M route.** If the Platform Admin approves Decision M, its `security.reader_rule_set_v1` call uses the same per-save route the Platform Admin chose for saves A and B (#2978): an explicit approval typed in S1-Build's chat. Nothing is queued now.
+
+**Next booking:** `trig_01E7Y7i1hqb7ALmVmvRxbEyy`, 06:46 AEDT (one timer, read back at 06:42). The 07:06 export work follows when S1-Build's 07:00 export is on main.
+
+**HANDOVER**
+- Calling chat: Platform Admin (manual wake 06:42) · Responding chat: S2-AER · Actual agent / model / effort: Claude Code / Opus 5.5 / not exposed
+- Next destination: COORD-S1 (consolidate with S2-Reader's 53-provider status), S1-Build (07:00 export)
+- Receiving agent: Claude Code (COORD-S1, S1-Build)
+- Recommended model / effort: Highest available / High
+- Required action: COORD-S1 records S2-AER as active, not broken, and merges this file into the 53-provider summary. S1-Build delivers the canonical AER-X1 and AER-X2 parts at 07:00.
+- Next action: 06:46 wake; at 07:06, work through the export.
+- Return response to: this outbox
+
+Finished: 16 Dec 2026, 06:44:24 AEDT
