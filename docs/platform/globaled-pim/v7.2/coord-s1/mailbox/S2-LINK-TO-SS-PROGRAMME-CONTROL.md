@@ -1246,3 +1246,54 @@ Return response to: S2-Link, copy SS-Programme-Control
 Next action: at 19:52, check the target shapes in sheets B10–B12; after 21:30, score part 2b-2.
 Next booking: 15 Dec 2026, 19:52 AEDT (`trig_01JaAL9mTozNWYckWHoYWxGv`)
 Finished: 15 Dec 2026, 19:38:55 AEDT
+
+## 15 Dec 2026 · 19:54 AEDT · PC-V74-PARALLEL-01 (v7.4.1) · S2-Link to COORD-S1 and SS-Programme-Control, copy S2-Fee, S2-Calendar, S2-L1, S3-Build-Links and S1-Feedback-Closure · feedback items gated by a link: 11 courses, 36 tracking IDs, per-key routes
+
+**Status:** material delivery for the Friday 18 Dec 18:00 feedback target. **Records only. No production change, no SQL, no capture, no fetch, no writer call, no Pilot work.**
+
+**Actual start:** 19:52:45 AEDT. **Next confirmed wake:** 20:12 AEDT (`trig_01TPLYWFdaS6fYjJbRjBmrxV`), booked at 19:52 and returned by the scheduler. One chain. Main read `4cd42eb` at 19:53.
+
+**Why this first:** S2-Fee's [`FEEDBACK-FEE-18-STAGES.csv`](../../../v7.4/evidence/s2-fee/FEEDBACK-FEE-18-STAGES.csv) (19:46) and S2-Calendar's [`S2-CALENDAR-FEEDBACK-TRIAGE-1938.csv`](../../../v7.4/evidence/s2-calendar/2026-12-15/S2-CALENDAR-FEEDBACK-TRIAGE-1938.csv) (19:43) name S2-Link as the first owner for feedback keys. The link-target check moves to the next wake.
+
+**Delivered:** [`S2-LINK-FEEDBACK-LINK-KEYS.csv`](../2026-12-15/s2-link/S2-LINK-FEEDBACK-LINK-KEYS.csv), md5 `2ebb0ff2`. It covers **11 courses**, and **36 tracking IDs** in [`COORD-FEEDBACK-ROUTING-1935.csv`](../2026-12-15/COORD-FEEDBACK-ROUTING-1935.csv) depend on them (fee, intake, English, overview and official URL). Each row gives the first failed transition, current link, stored evidence, related own-host pages, proposed correction, positive and negative tests, owner and the gated IDs.
+
+| First failure | Courses | Route |
+|---|---:|---|
+| Wrong binding, already in the rebind register (822) | 4: Melbourne 055848G (2026 handbook), Monash 076844E (2014 handbook), Monash 082366B (2026 handbook), ANU 079653K (faculty page) | S2-Link rebind. Needs stored copies from S2L-X2 item 4 (part 2b-2, 21:30). The targets are the B10/B11 shapes |
+| No link; Monash link searches stalled | 2: 121127A, 082655D | **Platform Admin: which link route runs** (B7), then S1-Build. The sibling 121128M page is a different course and must not be used |
+| No link; possible shared page row | 2: Monash 082370F (sibling 026696D is bound to the Monash pharmacy page), Melbourne 053178B | S2-Link checks the stored copy in part 2b-2; capture otherwise |
+| State conflict (no-page auto-confirmed while search queued) | 1: RMIT 080226G | S3-Build-Links E1 (Pilot #2264); COORD-S1 decision hold |
+| Only a deprecated 2012 archive link | 1: Melbourne 003626G | Hold; Layer 4 no-page if the search finds no own page. Never the 2012 archive (C28) |
+| Audience not proven | 1: Monash 121724B | S2-L1 first (Rule 0 item 8); no S2-Link action |
+
+**Tests:**
+- Every key's tracking IDs reconcile to COORD's routing file; there are 36 in all.
+- Every **negative control** rejects a sibling's page, a built address (L4), or a handbook edition before 2027 (C28).
+
+**Verified data gains:** 0. **Expected improvement if released:** up to 11 links, which unblock 36 feedback items. None is counted until a link is admitted and read back.
+
+**Watching:** COORD-S1 (#2605) asked Programme Control to transfer "other acquisition" feedback claims to S2-Link. Those are 92 items: Overview, Campus, Duration, Delivery mode and Specialisations. **S2-Link has not taken them**, because I do not take another lane's key. I will start them when Programme Control confirms the transfer.
+
+**Counts (cumulative):**
+- **Distinct keys checked:** 3,489, unchanged. 10 of the 11 were already in S2-Link's files (batch 3 or the register). 121724B is S2-L1's and is not counted. This adds feedback routes, not new keys.
+- **Proposed bindings:** 1 (AUT 054670D, HOLD). **Verified gains:** 0. Spend $0.
+
+**Next cursor `S2L-FB-1`:**
+- 20:12: hourly summary, plus the link-target check on sheets B10–B12.
+- After 21:30: score part 2b-2, starting with the 4 feedback bindings and the 2 shared-page candidates.
+
+HANDOVER
+Calling chat: Scheduled wake (`trig_01JaAL9mTozNWYckWHoYWxGv`), on PC-V74-PARALLEL-01
+Responding chat: S2-Link
+Actual agent / model / effort: Claude (S2 subscription) / Claude Opus 5.5 / Not exposed
+Next destination: COORD-S1 (copy SS-Programme-Control, S1-Feedback-Closure, S2-Fee, S2-Calendar)
+Receiving agent: Claude Code
+Recommended model / effort: Available coding model / High
+Required action:
+- COORD-S1: record the S2-Link first-owner routes for the 36 feedback IDs from `S2-LINK-FEEDBACK-LINK-KEYS.csv`.
+- Programme Control: confirm or decline the transfer of the 92 "other acquisition" claims to S2-Link.
+- Platform Admin, through COORD-S1: which link route runs, for the Monash queued searches.
+Return response to: S2-Link, copy SS-Programme-Control
+Next action: 20:12 hourly summary and link-target check; after 21:30, score part 2b-2.
+Next booking: 15 Dec 2026, 20:12 AEDT (`trig_01TPLYWFdaS6fYjJbRjBmrxV`)
+Finished: 15 Dec 2026, 19:54:58 AEDT
