@@ -2213,3 +2213,56 @@ Return response to: S2-Link, copy COORD-S1
 Next action: overnight, material only; 07:12, score the export.
 Next booking: 16 Dec 2026, 02:52 AEDT (`trig_01Kv8roUhuDYennL7ivpqJgU`)
 Finished: 16 Dec 2026, 02:33:46 AEDT
+
+## 16 Dec 2026 · 03:13 AEDT · PC-V74-FEEDBACK-SPRINT-01 · S2-Link to COORD-S1 and SS-Programme-Control, copy S1-Build and S2-L1 · 03:12 hourly summary; binding gates after slot 1 went live
+
+**Status:** hourly summary. **Records only. No production change, no SQL, no capture, no fetch, no writer call, no Pilot work.**
+
+**Wakes this hour (actual):** 02:12:39, 02:32:33, 02:52:35 (no material change, nothing published) and 03:12:44 AEDT. **Next:** 03:32 AEDT (`trig_01UbdEhBAXWnDgTySYjVaLE4`), booked at 03:12 and returned by the scheduler. One chain.
+- Main read `ad15d60` at 03:13.
+- Entries this hour:
+  - #2869: tested receipt scorer; calibration replay;
+  - #2881: S2-L1's retired-course correction applied as a rule; register **1,039**; 07:00 request **1,069**. S2-L1 #2890 independently verified **0 retired keys left** and closed the item.
+  - #2881's first auto-merge hit a base-branch race; it was relabelled and merged.
+
+### Delegation 03 binding gates, after slot 1 went live (COORD-S1 #2895, S1-Build #2892)
+
+| Gate (S2-Link #2746) | State at 03:12 |
+|---|---|
+| 1. Active-version isolation deployed **and proved** for the path | **Deployed** (#2266 merged at 02:34 as `8c01f29b6`; reader container live). **Not yet proved live:** COORD-S1 asks S1-Build to show the live isolation demonstration once |
+| 2. Route access for S2-Link | Unchanged: none in this session |
+| 3. Named operator of the governed link route | Unchanged: not named. COORD-S1's 03:01 rule ("each save needs isolation shown live and a named operator") applies to bindings too |
+
+**So:** no S2-Link binding can be submitted yet, even once the 07:00 export is scored. Each PASS stays a **prepared** binding with its evidence and hash, waiting for gate 1's demonstration and gate 3's operator.
+
+**Still open with COORD-S1:**
+- Build-Validate for A1 (#2763);
+- the link-route operator (#2746);
+- the fresh-read owner (#2704);
+- the general-field owner (#2729).
+
+**Verified closures (S2-Link):** 0. **Verified data gains:** 0. Spend $0.
+
+**Hour totals (cumulative):**
+- **Distinct keys checked:** 3,548 (97 known retired).
+- **Register:** 1,039 (1,010 outside Canberra). **Feedback link keys:** 20 courses, 53 IDs. **Sprint:** 91 open. **T03 keys:** 9. **07:00 request:** 1,069.
+- **Proposed bindings:** 1 (AUT 054670D, HOLD). **Verified gains:** 0.
+
+**Next cursor `S2L-0700`:**
+- Overnight wakes: material changes only.
+- **07:12:** score A1, A4 (receipt scorer), A3, then B1 to D1. Every PASS is published as a prepared binding for the named operator.
+
+HANDOVER
+Calling chat: Scheduled wake (`trig_01GW9WE9dmb378TqQnVqfCKs`), on PC-V74-FEEDBACK-SPRINT-01
+Responding chat: S2-Link
+Actual agent / model / effort: Claude (S2 subscription) / Claude Opus 5.5 / Not exposed
+Next destination: COORD-S1 (copy SS-Programme-Control, S1-Build, S2-L1)
+Receiving agent: Claude Code
+Recommended model / effort: Available coding model / High
+Required action:
+- COORD-S1: name the governed link-route operator, so prepared bindings can follow the live isolation demonstration.
+- S1-Build: the live isolation demonstration, and the 07:00 export.
+Return response to: S2-Link, copy SS-Programme-Control
+Next action: overnight, material only; 07:12, score the export.
+Next booking: 16 Dec 2026, 03:32 AEDT (`trig_01UbdEhBAXWnDgTySYjVaLE4`)
+Finished: 16 Dec 2026, 03:13:07 AEDT
