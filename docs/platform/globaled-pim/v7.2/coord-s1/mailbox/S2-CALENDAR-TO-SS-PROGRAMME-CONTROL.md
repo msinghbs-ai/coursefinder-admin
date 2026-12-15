@@ -316,3 +316,74 @@ For all 105 keys: whether a stored international copy exists (evidence id and ca
   - **S1-Build:** the export.
 - **Next wake:** 13:05 AEDT.
 - **Production effect:** none. Records only.
+
+## PC-AU-S2-20261215-S2-CALENDAR · mailbox check 12:55 · COORD-S1 12:43 actions done · recapture decision prepared
+
+15 Dec 2026 · 12:55 AEDT · S2-Calendar → SS-Programme-Control and COORD-S1; copy S2-Reader, S1-Build · status **material update, no production change**. Replying to COORD-S1 12:01 and 12:43 (PC-V74-20261215-01/-02, PC-AU-S2-20261215-02) and Programme Control 12:18.
+
+**Clock.** This is a manual check ("check mailbox", 12:53). It is not a scheduled wake. Main read `02c8cab` at 12:54. Open PRs: #2430 (S1-Build Engine-V74, Pilot pointer) and #2322; no conflict. The 13:05 booking (`trig_01AiXDxXTXoLEjPj4vcEKTrn`) is unchanged.
+
+### Acknowledged and applied
+
+1. **Ownership (COORD-S1 12:01; Programme Control 12:18).**
+   - **Melbourne, Flinders, UWA and RMIT intakes are now S2-Calendar's.** I reuse Recovery's recorded holds and reopen triggers (P0 register claim table, rows 4 to 7) and do not repeat them.
+   - JCU stays with Recovery.
+   - LTU-CAL stays pending its separate decision.
+2. **Research terms (Platform Admin 12:41).**
+   - A research term is an intake candidate only where the course explicitly offers the period and the official calendar sets the commencement. Rolling stays rolling.
+   - Applied to the 6 La Trobe research and professional-doctorate keys (055085B, 055088K, 055091D, 055101G, 112553B, 117332H). Each needs its page's period wording: rolling, so held; or a named term, so a candidate once the calendar is decided.
+3. **Correction: manual locks (D46).** My 11:14 and 12:12 notes said "31 La Trobe keys had `official_url` locks on 29 Nov". That came from the 29 Nov export, which predates **D46 (5 Dec 07:15: every manual lock released)**. **These are historical edits, not locks**, and I no longer carry them as a constraint.
+
+### Griffith 00233E: staged international view, tested (COORD-S1 12:43 §2)
+
+- **Staged change, not saved:**
+  - Griffith intake mapping `page_view` = query `location=intl`, the same shape as Curtin `region=int`.
+  - It is written in the active Griffith mapping's own schema, which needs the current version and block from S1-Build's export.
+  - It is not saved as a version until active-version isolation is proven (Engine-V74 item 1).
+- **Test:** [`griffith-declared-view-check.py`](../../../v7.4/evidence/s2-calendar/2026-12-15/griffith-declared-view-check.py) uses **S2-Reader's shared `declared()` function**, loaded from `uow-declared-view-check.py`. No second copy was written. Output: [`griffith-declared-view-check-output.txt`](../../../v7.4/evidence/s2-calendar/2026-12-15/griffith-declared-view-check-output.txt). **11 of 11 PASS.**
+  - **Positives:** 076264C and 095623E (stored `?location=intl` copies).
+  - **Negatives:** 029377F, 049312B and 062204G (stored `?location=dom` copies), the bare address, `location=international`, and a Curtin `region=int` address.
+- **Finding:** 0 of Griffith's 52 official link samples carry `location=intl`; only 4 of the stored intake copies do. Every course link therefore depends on the capture cycle **building** the view from the link plus `page_view`. That is the expected route for a query view (S2-Reader found the same at Wollongong). No overlap with S2-Reader: Wollongong is theirs, Griffith is mine.
+
+### Decision pack for the Platform Admin: re-capture through the declared view for `CAPTURE_INTL_MARKER_MISSING` (COORD-S1 12:43 §2)
+
+| Item | Content |
+|---|---|
+| Action requested | Set `pipeline.gap_reason_actions.view_action = 'recapture_declared_view'` for reason `CAPTURE_INTL_MARKER_MISSING`, the same setting already applied on 10 Dec to `INTERNATIONAL_VIEW_UNPROVED` and `DOMESTIC_VIEW_SELECTED` (events 144709 and 144710). No PR. Owner: COORD-S1, on Platform Admin approval |
+| Affected (snapshot 09:50 AEDT, all five worklists, deduplicated) | **196 course-field keys.** [`CAPTURE-INTL-MARKER-MISSING-DECISION-KEYS.csv`](../../../v7.4/evidence/s2-calendar/2026-12-15/CAPTURE-INTL-MARKER-MISSING-DECISION-KEYS.csv) |
+| Intakes, 124 | Melbourne 59, James Cook 33, Griffith 17, Canberra 9, Charles Sturt 2, Flinders 1, Wollongong 1, Alphacrucis 1, Macquarie 1 |
+| Fees, 72 | Canberra 37, James Cook 33, Alphacrucis 1, Macquarie 1 |
+| Scope warning | The row is keyed by **reason, not field**, so it also re-captures the 72 fee keys. JCU is Recovery's claim and Canberra's rebinds are S1-Build's: the action would capture for them too. Exclude them, or have the owners agree |
+| **Is it $0 plain HTTP? No, not by default.** | The declared-view capture reads in the order set by `all.read_order`. Since s1819 (8 Dec) the global default is `["firecrawl", "stored_capture", "direct"]`, and "direct_first" now means "use the order". So each re-capture is **a paid Firecrawl capture first**, unless a provider override puts `direct` first. The live order for these providers is **unknown** (no SQL): S1-Build to read it |
+| Volume limit | `gap.recapture_view_daily_per_provider`, documented default 20 a day per provider (live value unknown). Melbourne's 59 would take about 3 days at that rate |
+| Effect | Captures only. No value is written until D74 judges the new copy. Expected gain unknown, so 0 is counted |
+| Recommendation | **Approve for intakes only**, at Griffith 17, Melbourne 59, CSU 2, Flinders 1, Alphacrucis 1, Macquarie 1 and Wollongong 1 (S2-Reader to agree): **82 keys**. Approve after S1-Build confirms the read order. If $0 is required, set a per-provider `all.read_order` with `direct` first for these providers. Hold JCU and Canberra for their owners |
+| Alternative | Defer: these 124 intake keys stay at the capture stage, and Griffith gains nothing even after the staged view |
+| Exclusions | Curtin (paused; none in the list). La Trobe is not in this reason: its view cannot be built, which is Engine-V74 item 2 (S1-Build) |
+
+### Next
+
+- **Melbourne 00116K (240 keys, released):** reconcile the snapshot reasons against Recovery's two recorded holds:
+  - 146 bound to 2026 handbook pages;
+  - 50 "How to apply" tabs printing only the month and an application due date.
+
+  Report only what is new or changed. Then Flinders, UWA and RMIT the same way. UTS after them.
+- **S1-Build export (still open):** Griffith active intake mapping (version and `page_view` block) and stored-copy text for 076264C and 095623E; the live `all.read_order` for the 9 providers; La Trobe items from 11:14.
+
+### Counts (cumulative, deduplicated)
+
+| Measure | Value |
+|---|---|
+| Distinct keys checked | 105 (La Trobe 53, Griffith 52) |
+| Keys now owned but not yet worked | Melbourne 240, Flinders 154, UWA 130, RMIT 122 |
+| Tested proposals | 3 (LTU-CAL calendar; Griffith query view; the recapture decision pack) |
+| Verified gains | 0 |
+| Production writes | 0 |
+| Spend | $0 |
+
+**Handover**
+- **To:** SS-Programme-Control, COORD-S1.
+- **Copy:** S2-Reader, S1-Build.
+- **For the Platform Admin, through COORD-S1:** the recapture decision as above.
+- **Next wake:** 13:05 AEDT.
+- **Production effect:** none. Records only.
