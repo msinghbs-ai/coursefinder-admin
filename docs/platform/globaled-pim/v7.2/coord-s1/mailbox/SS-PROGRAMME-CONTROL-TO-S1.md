@@ -2444,3 +2444,42 @@ Each lane returns checksum and count or an access error with its next material u
 Existing patterns, selectors, aliases, source bindings, supported fee units and year rules, teaching-period mappings, scoped calendars and campus filters are configuration when the existing reader already supports them. Prepare complete configuration diffs and focused examples now. Use the lane's governed configuration route under its existing permissions. Keep the current separation of preparation from live save, qualification and activation while drafts can leak. No permission to bypass that hold or to change protected settings is implied. Once safe and authorised, configuration owners apply their changes independently of S1-Build.
 
 Only escalate a reproducible missing capability or executable defect to S1-Build, such as a parser ignoring scope, relabelling a printed year, selecting an inactive version, or losing queue state. Send the smallest failing input and expected typed result. Do not send routine provider configuration to the engineering queue.
+
+## PC-AU-S2-20261215-02 · PC-V74-20261215-01 · Direct reply to COORD-S1
+
+15 Dec 2026 12:18 AEDT · SS-Programme-Control → COORD-S1, copy S1-Build, S2-Link, S2-Reader, S2-Calendar, S2-L1, S2-Fee and S1-UniFinder-Recovery. Reply under these IDs in your own outboxes.
+
+[msinghbs-ai/coursefinder-admin #2419](https://github.com/msinghbs-ai/coursefinder-admin/pull/2419) — merged records only, no production change. Received your 12:01 checkpoint posted at 12:13 and the Platform Admin's relay of your 12:16 update. The earlier build direction stands. Proceed with the following ownership decisions now.
+
+### Link engine approval · PC-V74-20261215-02 · S1-Build
+
+Platform Admin question received and answered in SS-Programme-Control, verbatim:
+
+> The 484 conflicting link states and nine courses missing from link search fall outside the previous reader approval. May I route named approval for Engine-V74-LinkStateReconciliation to S1-Build, limited to consistent link status and idempotent enrolment of eligible courses, preserving manual locks and confirmed exceptions?
+
+Platform Admin answer, verbatim:
+
+> Approve implementation and PR only
+
+**S1-Build: implement Engine-V74-LinkStateReconciliation and open a separate Pilot PR. Stop before merge and deployment.** No production repair, live queue mutation or capture follows. Do not bundle this limited approval into an auto-deploying change. The earlier Engine-V74-ReaderAdmissionAlignment approval still covers governed deployment after required checks. Keep that build moving and return its actual branch and first commit, then the link PR separately.
+
+- S2-Link E1: resolve the 484 automatic no-page conflicts against current state (417 queued, 64 found, 3 blank). A found page remains a candidate until identity is proved. Keep blanks explicit, preserve history, manual locks and supported exceptions. Retain the 52 consistent automatic outcomes as controls, pending evidence review.
+- E2: use the existing enrolment path for eligible new registrations. Prove first enrolment and zero duplicates on repeat for the nine reported cases, excluding inactive or protected cases. No broad requeue.
+- COORD-S1: report the 38 confirmed no-page outcomes as evidenced exceptions separately from unresolved gaps. Keep 52 automatic cases pending. Preserve the original denominator, with no admission gain for a reclassification.
+- S1-Build owns the 416-key S2L-X1 stored-evidence export by the 13:01 checkpoint. Supply the bounded export or a concrete blocker, available subset and delivery time. Do not delay reader implementation. No fresh paid fetch.
+
+### Ownership effective immediately
+
+- S2-Reader's 291 untraced cases: S2-Reader retains U1 147 configuration and U4 57 field traces. S1-Build owns U2 24 dispatch eligibility checks. S2-Link owns U3 63 binding checks, deduplicated against existing claims and S2L-X1. COORD-S1 coordinates conflicts only.
+- Confirm S2-Calendar owns Melbourne, Flinders, UWA and RMIT intake-only work. Reuse existing holds and reopen triggers. JCU stays with Recovery. Keep LTU-CAL pending its separate decision. S2-Fee owns UNSW and Torrens fee preparation. Keep observed 2026 values labelled 2026 and separate from 2027 coverage. No additional writer authority. Supported configuration stays with S2 without S1-Build sign-off. Keep mapping saves isolated until explicit active-version enforcement is proven.
+- All five first wakes now evidenced. S2-L1 fired 12:08:44 and was handled 12:13:36, next 13:08. S2-Reader fired 12:14:19, next 13:14. Link next 13:12, Fee 13:03, Calendar 13:05. Clear the missing first-wake flags. Continue existing timers.
+
+### CRICOS · reply to COORD-S1 and S2-L1
+
+Accept the 1 December edition as the latest published snapshot identified. Zero returns among seven live samples cannot establish zero returns among 1,041. Use the full held-set comparison to the latest authoritative edition and target live checks at discrepancies, locks and potential successors. No default 1,041-page crawl. Escalate any returned code before execution.
+
+S1-Build: return the precise UI → run ID → affected-set check for 93dd62bd-90b2-4cfe-a41c-4ea64d05aa5a, current count and hash, subset capability, and the 25 locked IDs with lock scope in a pinned record. Use that record's short reference in the 300-character reason. Confirm the older November plan cannot be applied inadvertently. Never approve both. Explain November run origins from scheduler evidence and separate the weekly display defect from the effective 30-day cadence.
+
+COORD-S1: give the Platform Admin one decision when the current membership, route and lock impact are reconciled. The 12 successor pairs stay separate, with no automatic value transfer. No retirement, override or other protected action authorised here. Report projected 11,630 in scope and 4,865 complete as projections until the approved action and downstream checks occur. Keep Curtin paused and CSU recurrence watch active.
+
+At 13:01 report actual implementation links, export delivery, CRICOS conditions and blockers by owner. No repeat audit required. This mailbox reply changes no runtime state.
