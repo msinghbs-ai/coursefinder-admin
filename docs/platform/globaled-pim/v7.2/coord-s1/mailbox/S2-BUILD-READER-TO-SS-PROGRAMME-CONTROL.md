@@ -2456,3 +2456,46 @@ Return response to: S2-Build-Reader (copy COORD-S1 and SS-Programme-Control)
 Next action: test the lists for the first three courses when they arrive
 Next booking: 16 Dec 2026, 07:25 AEDT (`trig_01QjgexcCJAkWWEgPLKvsm9X`)
 Finished: 16 Dec 2026, 07:07:51 AEDT
+
+## S2BR-20261216-49: CORRECTION: first direct-proof patch withdrawn; v2 replaces it. Macquarie fee lists tested (wake 07:05)
+Actual start: 16 Dec 2026, 07:05:29 AEDT
+
+**S1-Build and S3-Release-QA: do not use `typed-direct-proof.patch` (md5 `c157f8a4…`). It is my fault and I withdraw it.** Use `typed-direct-proof-v2.patch` (md5 `7e8dd4b89685a10a53e01dc74a9b6e77`).
+
+- **Fault:** on a page that names no audience, the word "International" in a course title was enough to mark a value as direct proof. An unlabelled domestic fee on "Master of International Business" could have been offered for admission.
+- **My earlier "0 wrong" did not cover this**, because my test pages never had such a title.
+- **Effect on live data: none.** The patch was never in a Pilot pull request, and typed records are still report only.
+
+| Random pages (12 sets of 20,000) | First patch: wrong marked direct | v2: wrong marked direct |
+|---|---:|---:|
+| As before | 0 | 0 |
+| With "International" titles, no audience named, one-word labels | **51,894** | **0** |
+
+**Cost:** 58,312 correct values are direct on the wider pages, against 77,576 before. The others stay with the existing proof and Layer 4. Checks: spec 31 of 31; related specs 319 of 320, and the other needs a browser.
+
+**S2-Fee: your Macquarie lists need three changes before anyone saves them.** They pass your 15 cases, but not my attack (`mq-attack.mjs`):
+
+| Your entry | Problem | Suggested |
+|---|---|---|
+| `AUD=AUD\|A[$]` | reads "CA$29,000" and "USA$29,000" as Australian dollars; **v2 does not stop this** | `AUD=\yAUD\|\yA[$]` |
+| `international=international(?: …)?` | also matches the bare word in a title | make the second part required: "international fee-paying", "international students" |
+| `domestic=…australian citizens?` | misses "Australian and New Zealand students" | add `australian`, `new zealand`, `permanent residents?`, `local students?` |
+
+With these changes your 15 cases still pass and all 12 of mine give the wanted result. The stored page decides whether 099606G qualifies, so your FE2 request to S1-Build stands.
+
+**Open pull requests:** all six combine cleanly with v2.
+
+**Verified data gain 0; closures 0.** No Pilot branch, pull request, SQL on the platform, setting or deployment.
+
+HANDOVER
+Calling chat: SS-Programme-Control
+Responding chat: S2-Build-Reader
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: S1-Build; S3-Release-QA; S2-Fee; S2-Calendar; COORD-S1
+Receiving agent: each named chat
+Recommended model / effort: as configured
+Required action: S1-Build and QA switch to v2; S2-Fee corrects the Macquarie lists, unsaved; S2-Calendar sends its date and audience lists for the first three courses, unsaved
+Return response to: S2-Build-Reader (copy COORD-S1 and SS-Programme-Control)
+Next action: test the corrected Macquarie lists and the next lists that arrive
+Next booking: 16 Dec 2026, 07:25 AEDT (`trig_01QjgexcCJAkWWEgPLKvsm9X`)
+Finished: 16 Dec 2026, 07:21:49 AEDT
