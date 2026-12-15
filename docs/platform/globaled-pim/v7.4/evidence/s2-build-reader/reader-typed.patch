@@ -12,18 +12,9 @@ index 0c77a65..6d4ac53 100644
  RUN deno cache --allow-import server.ts && chown -R deno:deno /app
  USER deno
 diff --git a/cloudflare/reader-burst/container/server.ts b/cloudflare/reader-burst/container/server.ts
-index 5af6456..e7a9e26 100644
+index 5af6456..0a62ec7 100644
 --- a/cloudflare/reader-burst/container/server.ts
 +++ b/cloudflare/reader-burst/container/server.ts
-@@ -8,7 +8,7 @@ import { getDocumentProxy, getResolvedPDFJS } from "npm:unpdf@0.12.1";
- import { pdfPages, pdfTables, PDF_METHOD } from "./reader/pdf.ts";
- import type { PdfTableOptions } from "./reader/pdf.ts";  // v7.2 PR-A A3
- import { clipRunningFooter, entryTablePageScope } from "./reader/entry-pdf-scope.ts";
--import { plainText, readFields } from "./reader/ondemand.ts";  // s1571/s1575: the OnDemand readers, copied byte for byte
-+import { plainText, readFields, readingContexts } from "./reader/ondemand.ts";  // s1571/s1575: the OnDemand readers, copied byte for byte
- import { CALENDAR_V1, readCalendar } from "./reader/ondemand-calendar.ts";  // s1575: calendar-v1
- // s1592 (D26, D21): page-meta-v1 and description-v1, copied byte for byte
- import { readPageMeta } from "./reader/page-meta.ts";
 @@ -17,6 +17,7 @@ import { readDescription } from "./reader/ondemand-description.ts";
  import { readPageText } from "./reader/page-text.ts";
  // PR J (APPROVED BY NAME, Platform Admin 10 Dec 2026 15:33 AEDT): the page-local D74 checks at read time, from the job's proof snapshot
@@ -38,25 +29,29 @@ index 5af6456..e7a9e26 100644
        const proof = j.proof && typeof j.proof === "object" && prepared ? d74Proof(fields, prepared.text, j.url || null, j.proof) : undefined
 -      return out(200, { ok: true, request_id: rid, ...fields, ...(proof ? { d74_proof: proof } : {}), ...(j.prepared === true && prepared && !isPdf ? { prepared_page: prepared } : {}) });
 +      // a job that carries its typed context gets one typed record per value beside the reading; the source hash is the one verified above, never the caller's
-+      const typed = j.typed && typeof j.typed === "object" ? typedCandidates({ ...fields, ...readingContexts(text, j.mapping || {}, year, j.url || null, page) }, j.mapping || {},
-+        { ...(j.typed.context || {}), url: j.url || null, source_sha256: want, target_year: year }, j.typed.rules || {}) : undefined
++      const typed = j.typed && typeof j.typed === "object" ? typedCandidates(fields, j.mapping || {},
++        { ...(j.typed.context || {}), url: j.url || null, source_sha256: want, target_year: year }, j.typed.rules || {}, { text, raw: page }) : undefined
 +      return out(200, { ok: true, request_id: rid, ...fields, ...(proof ? { d74_proof: proof } : {}), ...(typed ? { typed_candidates: typed } : {}), ...(j.prepared === true && prepared && !isPdf ? { prepared_page: prepared } : {}) });
      } catch (e) {
        return out(422, { ok: false, error: String((e as Error).message || "READ_FAILED").slice(0, 120), request_id: rid });
      }
 diff --git a/supabase/functions/coverage-sweep/ondemand-calendar.ts b/supabase/functions/coverage-sweep/ondemand-calendar.ts
-index a8acc10..7e9f4c5 100644
+index a8acc10..d1bb086 100644
 --- a/supabase/functions/coverage-sweep/ondemand-calendar.ts
 +++ b/supabase/functions/coverage-sweep/ondemand-calendar.ts
-@@ -1,6 +1,7 @@
+@@ -1,6 +1,11 @@
  // CF-247 s1575 (S1-Build, 3 Dec 2026; Platform Admin direction 14:36, D8): calendar-v1, academic calendar tables to period start dates per campus (L45).
  // Pure functions, shared by the edge engine and the reader container (copied into the image byte for byte). Every date is returned with the words it
  // was read from; a date is kept only when its quote is in the stored copy (L44). No network, no AI.
-+import { calendarDate } from "./ondemand.ts"  // Engine-V74-ReaderNormalisation: a date the calendar does not have is never a row
++// Engine-V74-ReaderNormalisation: a date is built only when the calendar has it (31 February is never a date), so nothing later can fail on casting it
++export function calendarDate(y: number, mo: number, d: number): string | null {
++  const t = new Date(Date.UTC(y, mo - 1, d))
++  return Number.isInteger(d) && t.getUTCFullYear() === y && t.getUTCMonth() === mo - 1 && t.getUTCDate() === d ? t.toISOString().slice(0, 10) : null
++}
  const MONTHS: Record<string, number> = { jan: 1, feb: 2, mar: 3, apr: 4, may: 5, jun: 6, jul: 7, aug: 8, sep: 9, oct: 10, nov: 11, dec: 12 }
  // s1808 (COORD-20261208-426 item 4a): the period names a calendar row may start with, and the words that mark a line as not a teaching start
  const PERIOD = "(?:Semester|Session|Trimester|Term|Study Period|Teaching Period|Autumn Session|Spring Session|Summer Session)\\s*[0-9A-Z]?"
-@@ -8,7 +9,7 @@ const MONTH = "(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)[a-z]*\\.?"
+@@ -8,7 +13,7 @@ const MONTH = "(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)[a-z]*\\.?"
  const NOT_A_START = /\b(orientation|census|exam|break|withdraw|closing|admission|results|holiday|graduation|proposed|tentative|indicative)\b/i
  // "SESSION 1" as printed in capitals reads as "Session 1"
  const periodName = (p: string) => { const t = p.replace(/\s+/g, " ").trim(); return t === t.toUpperCase() ? t.toLowerCase().replace(/\b[a-z]/g, (c) => c.toUpperCase()) : t }
@@ -65,7 +60,7 @@ index a8acc10..7e9f4c5 100644
  export const CALENDAR_V1 = "calendar-v1.2.0"
  
  export type CalendarRow = { period: string; campus: string | null; date: string; quote: string }
-@@ -31,7 +32,8 @@ export function readCalendar(text: string, year: number, campuses: string[] = []
+@@ -31,7 +36,8 @@ export function readCalendar(text: string, year: number, campuses: string[] = []
        const d = NOT_A_START.test(line) ? null : new RegExp(`^\\s*(\\d{1,2})(?:st|nd|rd|th)?\\s+${MONTH}\\s+(${year})\\b(?!\\s*[-–]\\s*\\d)[^\\n]{0,24}?\\b(${PERIOD})\\s+(?:begins|commences|starts)\\b`, "i").exec(line)
        if (d) {
          const period = periodName(d[4]), key = `${campus ?? "-"}|${period.toLowerCase()}`
@@ -75,7 +70,7 @@ index a8acc10..7e9f4c5 100644
          continue
        }
        // s1808 (CQU international key dates): the year once at the start of the line, then each period and its day and month
-@@ -41,18 +43,19 @@ export function readCalendar(text: string, year: number, campuses: string[] = []
+@@ -41,18 +47,19 @@ export function readCalendar(text: string, year: number, campuses: string[] = []
          const quote = line.replace(/\s+/g, " ").trim().slice(0, 200)
          for (const x of line.matchAll(new RegExp(`\\b(${PERIOD})\\s*[-–:]\\s*(\\d{1,2})(?:st|nd|rd|th)?\\s+${MONTH}(?![a-z]*\\.?\\s+\\d{4})`, "gi"))) {
            const period = periodName(x[1]), key = `${campus ?? "-"}|${period.toLowerCase()}`
@@ -99,149 +94,12 @@ index a8acc10..7e9f4c5 100644
      seen.add(key)
      out.push({ period, campus, date, quote: (r ? r[0] : g![0]).replace(/\s+/g, " ").slice(0, 200) })
    }
-diff --git a/supabase/functions/coverage-sweep/ondemand.ts b/supabase/functions/coverage-sweep/ondemand.ts
-index b93641e..8037400 100644
---- a/supabase/functions/coverage-sweep/ondemand.ts
-+++ b/supabase/functions/coverage-sweep/ondemand.ts
-@@ -432,8 +432,8 @@ const MONTHS: Record<string, number> = { january: 1, february: 2, march: 3, apri
- export function readClosingDate(text: string, year: number): { date: string; quote: string } | null {
-   const r = new RegExp(`(applications? (?:close|closing date|deadline)[^.\\n]{0,40}?)(\\d{1,2}) (January|February|March|April|May|June|July|August|September|October|November|December) (${year - 1}|${year})`, "i").exec(text)
-   if (!r) return null  // a day is never inferred from a month (Rule B)
--  const mo = MONTHS[r[3].toLowerCase()], d = Number(r[2])
--  return { date: `${r[4]}-${String(mo).padStart(2, "0")}-${String(d).padStart(2, "0")}`, quote: r[0].replace(/\s+/g, " ").slice(0, 200) }
-+  const date = calendarDate(Number(r[4]), MONTHS[r[3].toLowerCase()], Number(r[2]))
-+  return date === null ? null : { date, quote: r[0].replace(/\s+/g, " ").slice(0, 200) }
- }
- 
- export function officialLink(url: string | null | undefined, m: { url_pattern?: string }): string | null {
-@@ -441,7 +441,21 @@ export function officialLink(url: string | null | undefined, m: { url_pattern?:
-   return rx(m.url_pattern)?.test(url) ? url : null
- }
- 
--export type IntakeRow = { period: string; campus: string; date: string | null; year: number; kind: string; quote: string; year_basis?: string; year_quote?: string; calendar_scope?: unknown }
-+// Engine-V74-ReaderNormalisation: a date is built only when the calendar has it (31 February is never a date), so nothing later can fail on casting it
-+export function calendarDate(y: number, mo: number, d: number): string | null {
-+  const t = new Date(Date.UTC(y, mo - 1, d))
-+  return Number.isInteger(d) && t.getUTCFullYear() === y && t.getUTCMonth() === mo - 1 && t.getUTCDate() === d ? t.toISOString().slice(0, 10) : null
-+}
-+// the words around a match, kept beside the reading: its own line, where it sits on it, and the lines above (a table's header, a heading)
-+export type RowContext = { line: string; at: number; length: number; before: string; refused?: string; column?: string }
-+const CONTEXT_CHARS = 400  // fixed: evidence kept with one record
-+export function rowContext(text: string, index: number, length: number): RowContext {
-+  const from = text.lastIndexOf("\n", index - 1) + 1, nl = text.indexOf("\n", index + length), to = nl < 0 ? text.length : nl
-+  const lo = Math.max(from, index - CONTEXT_CHARS), hi = Math.min(to, index + length + CONTEXT_CHARS)
-+  return { line: text.slice(lo, hi), at: index - lo, length, before: text.slice(Math.max(0, from - CONTEXT_CHARS), Math.max(0, from - 1)) }
-+}
-+
-+export type IntakeRow = { context?: RowContext; period: string; campus: string; date: string | null; year: number; kind: string; quote: string; year_basis?: string; year_quote?: string; calendar_scope?: unknown }
- // s1581: every intake pattern of the mapping (the legacy single pattern too); each row keeps the words it was read from; a page date is used only
- // when the page prints the day, month and year (dated); a row or named session takes its date only from the university's official calendar (Rule B)
- export function readIntakesV2(text: string, m: Mapping, year: number, url?: string | null): { rows: IntakeRow[]; status: "read" | "no_intake_pattern" | "no_match" | "bad_pattern"; month_only_seen: boolean } {
-@@ -467,7 +481,7 @@ export function readIntakesV2(text: string, m: Mapping, year: number, url?: stri
-       const y = inherited ? py!.year : g.year != null ? Number(g.year) : (patternYear(p.re, year) ?? year)  // S2-Reader proposal: the pattern's own year
-       if (y !== year && y !== year + 1) continue  // C32: only the anchored years
-       let period = (p.period ?? (g.period ? `${g.period}${g.num ? " " + g.num : ""}` : `${r[1] ?? ""} ${r[2] ?? ""}`)).replace(/\s+/g, " ").trim()
--      let date: string | null = null
-+      let date: string | null = null, refused: string | undefined
-       if (p.kind === "month") {
-         const mon = String(g.month || "").replace(/^./, (c) => c.toUpperCase())
-         const target = m.calendar?.months?.[mon]
-@@ -476,12 +490,12 @@ export function readIntakesV2(text: string, m: Mapping, year: number, url?: stri
-       } else if (p.kind === "dated" && g.day && g.month) {
-         // s1808: a month written as its number (a schema.org startDate, 2027-03-08) as well as its name
-         const mo = /^\d{1,2}$/.test(String(g.month)) && Number(g.month) >= 1 && Number(g.month) <= 12 ? Number(g.month) : MONTH_NO[String(g.month).slice(0, 3).toLowerCase()]
--        if (mo) date = `${y}-${String(mo).padStart(2, "0")}-${String(Number(g.day)).padStart(2, "0")}`
-+        if (mo && !(date = calendarDate(y, mo, Number(g.day)))) refused = "not_a_calendar_date"
-       } else if (m.calendar?.year === y) date = m.calendar?.periods?.[period] ?? null  // Rule B: a date only from the official calendar
-       const key = `${period}|${campus}|${y}`
-       if (seen.has(key)) continue
--      seen.add(key)
--      rows.push({ period, campus, date, year: y, kind: p.kind, quote: r[0].replace(/\s+/g, " ").slice(0, 200),
-+      if (!refused) seen.add(key)  // a date the calendar does not have never takes the place of a valid one of the same period
-+      rows.push({ context: { ...rowContext(text, r.index!, r[0].length), ...(refused ? { refused } : {}) }, period, campus, date, year: y, kind: p.kind, quote: r[0].replace(/\s+/g, " ").slice(0, 200),
-         ...(inherited ? { year_basis: "page", year_quote: py!.quote, calendar_scope: m.calendar?.scope ?? null } : {}) })
-     }
-   }
-@@ -528,8 +542,10 @@ export function nullReasons(text: string, m: Mapping & { url_pattern?: string },
-   return r
- }
- 
-+// Engine-V74-ReaderNormalisation: where each value was read, filled only for a caller that asks (typed-candidates.ts), so the reading itself keeps its shape
-+export type RowContexts = { fee_context?: RowContext | null; intake_context?: (RowContext | null)[] }
- // one entry point for the fields-v1 route (edge engine and container run the same code)
--export function readFields(text: string, m: Mapping & { url_pattern?: string }, year: number, url?: string | null, raw = "") {
-+export function readFields(text: string, m: Mapping & { url_pattern?: string }, year: number, url?: string | null, raw = "", contexts?: RowContexts) {
-   // s1588 (SS-Pilot B2): a mapping that names the international fee block by its markup reads the fee from that block only; without the block
-   // the fee is held (not_international_view), never read from the page's first (domestic) block
-   const scoped = m.page_view?.html_scope ? scopeHtml(raw, m.page_view.html_scope) : null
-@@ -562,18 +578,26 @@ export function readFields(text: string, m: Mapping & { url_pattern?: string },
-     const lp = periodByLabel(feeText, fee.index ?? 0, String(fee.quote || "").length, m)
-     if (lp) { feePeriod = lp.period; fee = { ...fee, period: lp.period, period_quote: lp.quote } } else { feeStatus = "no_period"; fee = null }
-   }
-+  const feeContext = (f: any) => f && f.index != null ? rowContext(feeText, f.index, String(f.quote || "").length) : null
-+  // the fee the page prints for another year keeps its own year: it is reported beside the reading and never stands as the target year's fee
-+  const other: any = !fee && feeOtherYear && feeRead?.fee ? { ...feeRead.fee, year: patternYear(m.patterns!.fee, year) } : null
-+  if (contexts) { contexts.fee_context = feeContext(fee ?? other); contexts.intake_context = intakes.rows.map((x) => x.context ?? null) }
-   if (fee) { const { index: _i, ...rest } = fee; fee = rest }
-+  if (other) delete other.index
-+  const refusals = intakes.rows.flatMap((x, i) => x.context?.refused ? [{ ordinal: i + 1, code: x.context.refused, quote: x.quote }] : [])
-   return {
-     text_prep: TEXT_PREP,
-     international_view: intl,
-     fee,
-     fee_status: feeStatus,
-+    ...(other ? { fee_other_year: other } : {}),
-     fee_refused: feeStatus === "read" || feeStatus === "no_match" ? null : feeStatus,
-     fee_period: feePeriod,
-     cricos: readCricosCodes(raw, text, m)[0] ?? null,  // s1576: the same identity read as the engine (pattern, meta tag, label window)
-     cricos_codes: readCricosCodes(raw, text, m),
-     intakes: intakes.rows.map((x) => ({ period: x.period, campus: x.campus, date: x.date, year: x.year, kind: x.kind, quote: x.quote,
-       ...(x.year_basis ? { year_basis: x.year_basis, year_quote: x.year_quote, calendar_scope: x.calendar_scope } : {}) })),
-+    ...(refusals.length ? { intake_refusals: refusals } : {}),
-     intake_status: intakes.status,
-     intake_month_only_seen: intakes.month_only_seen,  // month-only wording on the page: dating it waits for the Platform Admin (C32 / Rule B)
-     ielts: readIelts(text),
-@@ -584,3 +608,34 @@ export function readFields(text: string, m: Mapping & { url_pattern?: string },
-     null_reasons: nullReasons(text, m, url, feeStatus, fee, intakes.status, intakes.rows.length, raw, year),  // CF-247 s1932 (part L): why each empty field is empty
-   }
- }
-+// the same read, returning only where each value was read (a job that asks for typed records; the reading above is never altered by it)
-+export function readingContexts(text: string, m: Mapping & { url_pattern?: string }, year: number, url?: string | null, raw = ""): RowContexts {
-+  const c: RowContexts = {}
-+  readFields(text, m, year, url, raw, c)
-+  const rows = tableRows(raw)
-+  for (const x of [c.fee_context, ...(c.intake_context || [])]) {
-+    const heads = x ? (rows.get(x.line) || []).map((cells) => cells.find((k) => k.from <= x.at && k.to >= x.at + x.length)?.head ?? null) : []
-+    if (x && heads.length && heads[0] !== null && heads.every((h) => h === heads[0])) x.column = heads[0]  // the same row under two different headers proves no column
-+  }
-+  return c
-+}
-+// every plain table row of the page as the one line prepareText makes of it, with the header printed over each cell. Only a table whose header row and
-+// row have the same number of cells, none of them merged or nested, proves a column; any other row is left without one.
-+function tableRows(raw: string): Map<string, { from: number; to: number; head: string }[][]> {
-+  const out = new Map<string, { from: number; to: number; head: string }[][]>(), flat = (h: string) => prepareText(h).replace(/\s+/g, " ").trim()
-+  for (const t of String(raw || "").matchAll(/<table\b[^>]*>((?:(?!<table\b)[\s\S])*?)<\/table>/gi)) {
-+    if (/\b(?:col|row)span\s*=\s*["']?\s*(?!1\b)\d/i.test(t[1])) continue
-+    const trs = [...t[1].matchAll(/<tr\b[^>]*>([\s\S]*?)<\/tr>/gi)].map((x) => ({ html: x[0], cells: [...x[1].matchAll(/<(t[dh])\b[^>]*>([\s\S]*?)<\/\1>/gi)].map((k) => ({ th: k[1].toLowerCase() === "th", text: flat(k[2]) })) }))
-+    const head = trs[0]?.cells
-+    if (!head?.length || !head.every((k) => k.th)) continue
-+    for (const row of trs.slice(1)) {
-+      if (row.cells.length !== head.length) continue
-+      let line = ""
-+      const cells = row.cells.map((k, i) => { if (k.text && line) line += " "; const from = line.length; line += k.text; return { from, to: line.length, head: head[i].text } })
-+      if (!line || line !== flat(row.html)) continue
-+      const same = out.get(line)
-+      if (same) same.push(cells); else out.set(line, [cells])
-+    }
-+  }
-+  return out
-+}
 diff --git a/supabase/functions/coverage-sweep/typed-candidates.ts b/supabase/functions/coverage-sweep/typed-candidates.ts
 new file mode 100644
-index 0000000..918a028
+index 0000000..6925a3b
 --- /dev/null
 +++ b/supabase/functions/coverage-sweep/typed-candidates.ts
-@@ -0,0 +1,131 @@
+@@ -0,0 +1,180 @@
 +// Engine-V74-ReaderNormalisation (PC-V74-PARALLEL-01, Platform Admin 15 Dec 2026): typed-candidate-v1. Turns one fields-v1 reading into typed records, each a
 +// candidate or a hold with its exact reasons, before anything is queued. Pure: no network, no AI, nothing written. Copied byte for byte into the reader
 +// container image beside ondemand.ts. It holds no university, campus, currency, label or pattern: every such rule arrives with the job.
@@ -249,6 +107,8 @@ index 0000000..918a028
 +//   - A rule that is missing or cannot be read exactly is a hold of its own, never a guess.
 +//   - Each record is judged alone, so a bad one never removes a valid sibling.
 +import { pgRegex } from "./d74-proof.ts"
++import { prepareText } from "./ondemand.ts"
++import { calendarDate } from "./ondemand-calendar.ts"
 +
 +export const TYPED_CANDIDATE_V = "typed-candidate-v1"
 +export type TypedContext = { provider_id?: string; course_id?: string; evidence_id?: string; source_sha256?: string; evidence_role?: string; url?: string | null
@@ -259,7 +119,7 @@ index 0000000..918a028
 +  identity: { provider_id: string | null; course_id: string | null; printed_codes: string[] }; audience: "international" | "unproved"
 +  target_year: number; observed_year: { value: number | null; basis: string | null; quote: string | null }; value: Record<string, unknown>
 +  evidence: Record<string, unknown>; mapping: Record<string, unknown>; reader: Record<string, unknown> }
-+export type RowContext = { line: string; at: number; length: number; before: string; refused?: string; column?: string }
++export type RowContext = { line: string; at: number; length: number; before: string; column?: string }
 +
 +// course_id is kept when sent but not required: a job item names its evidence, and the database binds the evidence to its course
 +const REQUIRED = ["provider_id", "evidence_id", "source_sha256", "evidence_role", "mapping_id", "mapping_version", "mapping_digest", "reader_build"] as const
@@ -318,7 +178,48 @@ index 0000000..918a028
 +  return { campuses: campus ? [campus] : [], campus_scope: campus ? "printed" : "unstated" }
 +}
 +
-+export function typedCandidates(reading: any, m: any, ctx: TypedContext, rules: TypedRules = {}): TypedCandidate[] {
++// Where a quote is printed: every place the page's prepared text carries those words, each with its own line, the lines above and (in a plain table) the
++// header over its cell. The reader keeps a quote, not a position, so every place counts: a role is proved only when all of them agree.
++const CONTEXT_CHARS = 400  // fixed: evidence kept with one record
++const PLACES = 20  // fixed: a fire guard on one quote's places; a quote printed more often than this proves no role
++export function placesOf(quote: string, text: string, rows: ReturnType<typeof tableRows>): RowContext[] | null {
++  const q = quote.trim(), out: RowContext[] = []
++  if (!q) return []
++  for (const x of text.matchAll(new RegExp(q.split(/\s+/).map((w) => w.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")).join("\\s+"), "g"))) {
++    if (out.length === PLACES) return null
++    if (/[0-9]/.test(q[0]) && /[0-9]/.test(text[x.index! - 1] ?? "") || /[0-9]$/.test(q) && /[0-9]/.test(text[x.index! + x[0].length] ?? "")) continue  // "1 March 2027" is not printed in "21 March 2027"
++    const from = text.lastIndexOf("\n", x.index! - 1) + 1, nl = text.indexOf("\n", x.index! + x[0].length), to = nl < 0 ? text.length : nl
++    const lo = Math.max(from, x.index! - CONTEXT_CHARS), hi = Math.min(to, x.index! + x[0].length + CONTEXT_CHARS)
++    const c: RowContext = { line: text.slice(lo, hi), at: x.index! - lo, length: x[0].length, before: text.slice(Math.max(0, from - CONTEXT_CHARS), Math.max(0, from - 1)) }
++    const heads = (rows.get(c.line) || []).map((cells) => cells.find((k) => k.from <= c.at && k.to >= c.at + c.length)?.head ?? null)
++    if (heads.length && heads[0] !== null && heads.every((h) => h === heads[0])) c.column = heads[0]  // the same row under two different headers proves no column
++    out.push(c)
++  }
++  return out
++}
++// every plain table row of the page as the one line prepareText makes of it, with the header printed over each cell. Only a table whose header row and
++// row have the same number of cells, none of them merged or nested, proves a column; any other row is left without one.
++function tableRows(raw: string): Map<string, { from: number; to: number; head: string }[][]> {
++  const out = new Map<string, { from: number; to: number; head: string }[][]>(), flat = (h: string) => prepareText(h).replace(/\s+/g, " ").trim()
++  for (const t of String(raw || "").matchAll(/<table\b[^>]*>((?:(?!<table\b)[\s\S])*?)<\/table>/gi)) {
++    if (/\b(?:col|row)span\s*=\s*["']?\s*(?!1\b)\d/i.test(t[1])) continue
++    const trs = [...t[1].matchAll(/<tr\b[^>]*>([\s\S]*?)<\/tr>/gi)].map((x) => ({ html: x[0], cells: [...x[1].matchAll(/<(t[dh])\b[^>]*>([\s\S]*?)<\/\1>/gi)].map((k) => ({ th: k[1].toLowerCase() === "th", text: flat(k[2]) })) }))
++    const head = trs[0]?.cells
++    if (!head?.length || !head.every((k) => k.th)) continue
++    for (const row of trs.slice(1)) {
++      if (row.cells.length !== head.length) continue
++      let line = ""
++      const cells = row.cells.map((k, i) => { if (k.text && line) line += " "; const from = line.length; line += k.text; return { from, to: line.length, head: head[i].text } })
++      if (!line || line !== flat(row.html)) continue
++      const same = out.get(line)
++      if (same) same.push(cells); else out.set(line, [cells])
++    }
++  }
++  return out
++}
++
++export function typedCandidates(reading: any, m: any, ctx: TypedContext, rules: TypedRules = {}, page: { text: string; raw: string } = { text: "", raw: "" }): TypedCandidate[] {
++  const trs = tableRows(page.raw), places = (quote: string) => placesOf(quote, page.text, trs)
 +  const target = Number(ctx.target_year), missing = REQUIRED.filter((k) => ctx[k] == null || ctx[k] === "")
 +  const base = (field: "fees" | "intakes", ordinal: number, quote: string | null, rc: RowContext | null): TypedCandidate => ({
 +    v: TYPED_CANDIDATE_V, field, ordinal, disposition: "hold", holds: [], missing: [...missing],
@@ -344,9 +245,11 @@ index 0000000..918a028
 +    if (y !== target) c.holds.push("observed_year_not_target")
 +  }
 +  const out: TypedCandidate[] = []
-+  const fee = reading?.fee ?? reading?.fee_other_year
++  const fee = reading?.fee
++  // the reader refuses a fee its pattern read for another year and returns no amount: the refusal is kept as a held record, never as a missing one
++  if (!fee && reading?.fee_status === "pattern_year_not_target") out.push(guarded("fees", 1, () => { const c = base("fees", 1, null, null); c.holds.push("observed_year_not_target"); c.value = { amount: null, currency: null, basis: null, basis_quote: null }; return done(c) }))
 +  if (fee) out.push(guarded("fees", 1, () => {
-+    const quote = String(fee.quote ?? ""), c = base("fees", 1, quote, reading.fee_context ?? null)
++    const quote = String(fee.quote ?? ""), c = base("fees", 1, quote, places(quote)?.[0] ?? null)
 +    year(c, fee.year, quote, fee.year_basis, fee.year_quote)
 +    const amount = String(fee.amount ?? ""), basis = fee.period ?? reading.fee_period ?? null
 +    if (!/^[0-9]{1,9}([.][0-9]{1,2})?$/.test(amount)) c.holds.push("amount_malformed")
@@ -358,14 +261,18 @@ index 0000000..918a028
 +  }))
 +  const rows: any[] = Array.isArray(reading?.intakes) ? reading.intakes : []
 +  rows.forEach((x, i) => out.push(guarded("intakes", i + 1, () => {
-+    const rc: RowContext | null = reading.intake_context?.[i] ?? null, quote = String(x.quote ?? ""), c = base("intakes", i + 1, quote, rc)
++    const quote = String(x.quote ?? ""), at = places(quote), rc = at?.[0] ?? null, c = base("intakes", i + 1, quote, rc)
++    const iso = /^([0-9]{4})-([0-9]{2})-([0-9]{2})$/.exec(String(x.date ?? "")), date = iso ? calendarDate(+iso[1], +iso[2], +iso[3]) : null
 +    const printed = x.kind === "dated"
-+    const role = printed ? dateRole(rc, rules) : { role: x.date ? "commencement" : null, basis: x.date ? "official_calendar" : null }
-+    const campus = campusScope(String(x.campus ?? ""), rc?.line ?? quote, m)
-+    c.value = { date: x.date ?? null, period: x.period ?? null, kind: x.kind ?? null, date_role: role.role, date_role_basis: role.basis, ...campus }
++    const seen = printed ? (at?.length ? at : [null]).map((k) => dateRole(k, rules)) : []
++    const role = !printed ? { role: date ? "commencement" : null, basis: date ? "official_calendar" : null }
++      : seen.every((k) => k.role === seen[0].role) ? seen[0] : { role: "ambiguous", basis: "several_places" }
++    const scopes = (at?.length ? at : [null]).map((k) => campusScope(String(x.campus ?? ""), k?.line ?? quote, m))
++    const campus = scopes.every((k) => k.campus_scope === scopes[0].campus_scope) ? scopes[0] : { campuses: [], campus_scope: "unproved" }
++    c.value = { date, period: x.period ?? null, kind: x.kind ?? null, date_role: role.role, date_role_basis: role.basis, ...campus }
 +    year(c, x.year, quote, x.year_basis, x.year_quote)
-+    if (!x.date) c.holds.push(rc?.refused ?? "date_not_resolved")
-+    else if (x.kind === "month" && !statesMonth(quote, String(x.date))) c.holds.push("calendar_month_mismatch")  // Rule B: the calendar start falls in the month the page states
++    if (!date) c.holds.push(x.date || printed ? "not_a_calendar_date" : "date_not_resolved")  // a printed day and month that make no date; or a period with no calendar date
++    else if (x.kind === "month" && !statesMonth(quote, date)) c.holds.push("calendar_month_mismatch")  // Rule B: the calendar start falls in the month the page states
 +    else if (role.basis === "rule_missing") c.holds.push("date_role_rule_missing")
 +    else if (role.role !== "commencement") c.holds.push(`date_role_${role.role ?? "unproved"}`)
 +    if (campus.campus_scope === "out_of_scope" || campus.campus_scope === "unproved") c.holds.push(`campus_${campus.campus_scope}`)
@@ -409,10 +316,10 @@ index 0000000..9149f36
 +}
 diff --git a/tests/uat/cf-247-v74-reader-typed-candidates-contract.spec.mjs b/tests/uat/cf-247-v74-reader-typed-candidates-contract.spec.mjs
 new file mode 100644
-index 0000000..f1db292
+index 0000000..b4b3958
 --- /dev/null
 +++ b/tests/uat/cf-247-v74-reader-typed-candidates-contract.spec.mjs
-@@ -0,0 +1,123 @@
+@@ -0,0 +1,112 @@
 +// Guards: Engine-V74-ReaderNormalisation (PC-V74-PARALLEL-01): the shared reader labels a value with the year it read, builds no impossible date, proves what a date means and where it applies from configuration, and one bad record never removes a valid sibling
 +import { test, expect } from '@playwright/test'
 +import fs from 'node:fs'
@@ -424,33 +331,15 @@ index 0000000..f1db292
 +const od = await load('ondemand.ts'), cal = await load('ondemand-calendar.ts')
 +const tc = fs.existsSync(dir + 'typed-candidates.ts') ? await load('typed-candidates.ts') : null
 +const read = (raw, m) => od.readFields(od.prepareText(raw), m, YEAR, null, raw)
-+const readWithContext = (raw, m) => ({ ...read(raw, m), ...od.readingContexts(od.prepareText(raw), m, YEAR, null, raw) })
-+const typed = (raw, m, o = {}) => tc.typedCandidates(readWithContext(raw, m), m, { ...CTX, ...o.ctx }, o.rules ?? RULES)
++const typed = (raw, m, o = {}) => tc.typedCandidates(o.reading ?? read(raw, m), m, { ...CTX, ...o.ctx }, o.rules ?? RULES, { text: od.prepareText(raw), raw })
 +const intake = (rows, date) => rows.find((r) => r.field === 'intakes' && r.value.date === date)
 +
-+test('stale year: a printed 2026 fee is kept as 2026 and never labelled 2027', () => {
-+  const r = read(page('<p>International 2026 fee A$40,000</p>'), { ...view, patterns: { fee: FEE('2026') } })
-+  expect(r.fee).toBeNull()
-+  expect(r.fee_status).toBe('pattern_year_not_target')
-+  expect(r.fee_other_year).toMatchObject({ amount: 40000, year: 2026 })
++test('impossible date: held with its own reason, and the valid row beside it stays', () => {
++  const r = typed(PAGES.impossible, DATED)
++  expect(r.map((x) => [x.value.date, x.holds])).toEqual([[null, ['not_a_calendar_date']], ['2027-03-01', []]])
 +})
-+test('stale year: a 2026 start gives no 2027 date', () => {
-+  const m = { ...view, patterns: { intakes: [{ kind: 'dated', re: 'Starts\\s+(?<day>\\d{1,2})\\s+(?<month>[A-Z][a-z]+)\\s+2026' }] } }
-+  expect(read(page('<p>Starts 1 March 2026</p>'), m).intakes).toEqual([])
-+})
-+test('impossible date: never emitted, and reported', () => {
-+  const r = read(PAGES.impossible, DATED)
-+  expect(r.intakes.map((x) => x.date)).toEqual([null, '2027-03-01'])
-+  expect(r.intake_refusals).toEqual([{ ordinal: 1, code: 'not_a_calendar_date', quote: '31 February 2027' }])
-+})
-+test('impossible date: does not take the place of the valid sibling of the same period', () => {
-+  const m = { ...view, patterns: { intakes: [{ kind: 'dated', re: '(?<period>Semester)\\s+(?<num>1) starts (?<day>\\d{1,2})\\s+(?<month>[A-Z][a-z]+)\\s+(?<year>{year})' }] } }
-+  expect(read(PAGES.impossibleSamePeriod, m).intakes.map((x) => x.date)).toContain('2027-03-01')
-+})
-+test('impossible date: the calendar and closing-date readers refuse it and keep the valid row', () => {
++test('impossible date: the calendar reader refuses it and keeps the valid row', () => {
 +  expect(cal.readCalendar('Semester 1 starts 30 February 2027\nSemester 2 starts 19 July 2027', YEAR).map((x) => x.date)).toEqual(['2027-07-19'])
-+  expect(od.readClosingDate('Applications close 31 April 2027', YEAR)).toBeNull()
-+  expect(od.readClosingDate('Applications close 30 April 2027', YEAR).date).toBe('2027-04-30')
 +})
 +test('application and event dates are held, whatever period they coincide with', () => {
 +  const a = typed(PAGES.applicationWindow, DATED), e = typed(PAGES.event, DATED)
@@ -498,20 +387,27 @@ index 0000000..f1db292
 +})
 +test('mixed batch: valid siblings survive an invalid date, an event and a malformed record', () => {
 +  const m = { ...DATED, patterns: { ...DATED.patterns, fee: FEE('{year}') }, fee: { period: 'annual' } }
-+  const f = readWithContext(PAGES.mixed, m)
-+  f.intakes.splice(1, 0, null); f.intake_context.splice(1, 0, null)
-+  const r = tc.typedCandidates(f, m, CTX, RULES)
++  const f = read(PAGES.mixed, m)
++  f.intakes.splice(1, 0, null)
++  const r = typed(PAGES.mixed, m, { reading: f })
 +  expect(r.find((x) => x.field === 'fees')).toMatchObject({ disposition: 'candidate', value: { amount: '42000', currency: 'AUD', basis: 'annual' }, observed_year: { value: 2027, basis: 'quote' } })
 +  expect(intake(r, '2027-07-05').disposition).toBe('candidate')
 +  expect(intake(r, '2027-01-21').holds).toEqual(['date_role_event'])
 +  expect(r.filter((x) => x.holds.includes('record_malformed'))).toHaveLength(1)
 +  expect(r.filter((x) => x.holds.includes('not_a_calendar_date'))).toHaveLength(1)
 +})
-+test('a fee of another year is a held record carrying its own year; no basis is never made annual', () => {
++test('a fee the reader refused for another year is a held record, and no basis is never made annual', () => {
 +  const r = typed(page('<p>International 2026 fee A$40,000</p>'), { ...view, patterns: { fee: FEE('2026') } })
 +  expect(r).toHaveLength(1)
-+  expect(r[0]).toMatchObject({ observed_year: { value: 2026 }, value: { amount: '40000', basis: null }, disposition: 'hold' })
-+  expect(r[0].holds).toEqual(['observed_year_not_target', 'basis_unproved'])
++  expect(r[0]).toMatchObject({ disposition: 'hold', holds: ['observed_year_not_target'], value: { amount: null } })
++  const b = typed(page('<p>International 2027 fee A$40,000</p>'), { ...view, patterns: { fee: FEE('{year}') } })
++  expect(b[0]).toMatchObject({ holds: ['basis_unproved'], value: { amount: '40000', basis: null } })
++})
++test('a date printed in several places keeps a role only when every place agrees', () => {
++  const start = '<p>Classes start 1 March 2027</p>', event = '<h2>Upcoming events</h2><p>1 March 2027</p>'
++  expect(typed(page(start + start), DATED)[0].disposition).toBe('candidate')
++  for (const p of [start + event, event + start]) expect(typed(page(p), DATED)[0].holds).toEqual(['date_role_ambiguous'])
++  expect(typed(page('<p>Classes start 1 March 2027</p><h2>Upcoming events</h2><p>21 March 2027</p>'), DATED).map((x) => x.holds)).toEqual([[], ['date_role_event']])
 +})
 +test('a stated month never takes a calendar date of another month (Rule B)', () => {
 +  const m = (months) => ({ ...view, year_context: [{ source: 'text', re: '{year}' }], patterns: { intakes: [{ kind: 'month', re: '(?<month>February|March) {year}' }] }, calendar: { year: YEAR, months, periods: { 'Semester 1': '2027-03-01' } } })

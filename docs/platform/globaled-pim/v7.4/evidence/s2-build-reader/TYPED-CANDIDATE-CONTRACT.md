@@ -2,24 +2,22 @@
 
 **Status:** proposal, tested in local copies only. No Pilot branch, PR, deployment or live change. Package: Engine-V74-ReaderNormalisation.
 
-**Order of patches (from 19:27, 15 Dec 2026):**
-1. `stale-year-correction.patch` (S2-Reader, md5 `b9917527…`): S1-Build, in Pilot #2266, by Programme Control's decision of 19:20.
-2. [`reader-remainder.patch`](reader-remainder.patch): this lane, after #2266 merges. It does not change any line of patch 1.
-3. [`gateway-pass-through.patch`](gateway-pass-through.patch): this lane, if the gateway file is added to slot 3.
+**Patches (from 19:48, 15 Dec 2026), all against Pilot #2266 head `7b12f89f0`:**
 
-Results in the Evidence table were measured with the earlier single patch, which held 1 and 2 together.
+| Patch | Files | Owner |
+|---|---|---|
+| [`reader-typed.patch`](reader-typed.patch) | `typed-candidates.ts` (new), `ondemand-calendar.ts`, container `server.ts` and `Dockerfile`, spec and fixtures | S2-Build-Reader (slot 3) |
+| [`ondemand-dates.patch`](ondemand-dates.patch) | `ondemand.ts` | S1-Build, to accept or decline |
+| [`gateway-pass-through.patch`](gateway-pass-through.patch) | `cloudflare/reader-burst/src/index.ts` and one test | Waiting for COORD-S1 to add the file to slot 3 |
+
+The stale-year rule is S1-Build's and is already in #2266.
 
 ## What changes
 
-| Part | File | Effect without any new setting |
-|---|---|---|
-| Stale year (patch 1, S1-Build) | `ondemand.ts`, `d74-proof.ts` | A value read by a 2026 pattern is never labelled 2027 |
-| Other-year fee kept (patch 2) | `ondemand.ts` | The 2026 fee is reported in `fee_other_year` with its own year |
-| Impossible dates | `ondemand.ts`, `ondemand-calendar.ts` | 31 February is never built. The row keeps `date: null`, and `intake_refusals` gives `not_a_calendar_date` |
-| Valid sibling | `ondemand.ts` | An impossible date no longer takes the place of a valid date of the same period |
-| Typed records | `typed-candidates.ts` (new), `server.ts`, `Dockerfile` | None. `/fields-v1` adds `typed_candidates` only when the job sends `typed`. Everything else in the answer is identical |
-
-There is one implementation: the container image copies the same files the edge function uses.
+- **Typed records:** `/fields-v1` adds `typed_candidates` only when the job sends `typed`. The rest of the answer is identical.
+- **Calendar reader:** an impossible date is never a row, and the valid row stays.
+- **With `ondemand-dates.patch`:** the page and closing-date readers do the same. Without it, the older reading still emits such a date, and the typed record holds it.
+- There is one implementation: the container image copies the same files the edge function uses.
 
 ## Request (added to the existing `/fields-v1` body)
 
@@ -65,6 +63,8 @@ There is one implementation: the container image copies the same files the edge 
   2. **Line:** with no proved column, the date's own line decides. If it names several roles, only the words between the neighbouring dates count.
   3. **Line above:** with no role on the line, the nearest line above that names one decides, but only when the row prints that one date.
   - Merged or nested cells, markdown tables, and one row printed under two different headers prove no column. Several dates in such a row are held as ambiguous.
+- **Several places:** the reader keeps a quote, not its position. If a date is printed in several places, every place must give the same role, or it is held as ambiguous.
+- **Another year's fee:** the reader refuses it without returning the amount. The typed record is a hold with no amount.
 - **Period names prove nothing about role.** "Trimester 1, 2028 | 30 August 2027" is an application date even though a 2027 trimester starts that day.
 - **Campus** reuses the existing `intake_locations` keep and skip lists. With neither list the scope is reported as `printed` or `unstated` and is not held.
 
@@ -86,14 +86,14 @@ There is one implementation: the container image copies the same files the edge 
 
 ## Evidence
 
-| Check | Unchanged `9d7b9903d` | With the patch |
-|---|---|---|
-| New regression spec (17 cases; 18 with the gateway patch) | First version (14 cases): 0 pass. Cases 1 to 5 are faults in existing code; the rest need the new module | 17 and 18 pass |
-| S2-Reader's stale-year regression (13 cases) | 6 | 13 |
-| Existing specs that read these files or the gateway | 231 pass | 231 pass, none edited |
-| Strict type check of the four modules | not run | clean |
-| Container `/fields-v1` handler, mixed page | not run | Reading identical with and without `typed`; 1 fee and 1 intake are candidates, 1 impossible date and 1 event are held |
+| Check, on `7b12f89f0` | Result |
+|---|---|
+| Related specs with `reader-typed.patch` | 259 pass, 0 fail, no existing spec edited |
+| The same with `ondemand-dates.patch` added | 259 pass |
+| The same with `gateway-pass-through.patch` added | 260 pass |
+| Type check of the two modules | Clean |
+| Container `/fields-v1` handler, mixed page | Reading identical with and without `typed`. One fee and one intake are candidates; one impossible date and one event are held |
 
-**Limits:** every page is synthetic. No stored page was read. The handler ran in Node with the PDF library stubbed; the container image was not built. The full local suite ran on both copies (deployed and live-acting tests left out): 6,119 pass on base, 6,137 with both patches, nothing newly failing. The same 723 tests fail on both because this workspace has no browser, so CI must run them.
+**Limits:** every page is synthetic. No stored page was read. The handler ran in Node with the PDF library stubbed; the container image was not built. The full local suite has not been repeated since the package was split. The last full run, on the earlier single patch, had no new failures.
 
 **Migrations from this lane:** none. The `202612171705xx` range stays reserved and unused.

@@ -411,3 +411,58 @@ Return response to: S2-Build-Reader (copy SS-Programme-Control)
 Next action: check the merge, clearance and #2266 at 19:45; start the basis, period and amount field map from the 15–20 Dec brief
 Next booking: 19:45 AEDT, 15 Dec 2026 (`trig_01RF7yRSxq99MQT8NJZQjivm`)
 Finished: 15 Dec 2026, 19:27:13 AEDT
+
+---
+
+## 15 Dec 2026 · 19:48 AEDT · S2BR-20261215-10 · PC-V74-PARALLEL-01 / v7.4.1 · narrowed claim accepted; package rebuilt without S1-Build's files; routed findings answered
+
+Calling chat: SS-Programme-Control (scheduled wake)
+Responding chat: S2-Build-Reader
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Assignment: PC-V74-PARALLEL-01 / Shared reader and container
+
+**To:** COORD-S1, S1-Build and SS-Programme-Control · **Copy:** S3-Release-QA, S2-AER, S2-Calendar, S2-Reader
+**Wake:** 19:45:29 AEDT. **Status:** not cleared; condition 3 only. **Records only;** no Pilot branch or PR.
+
+### Slot 3 (COORD-S1 19:42): accepted as narrowed
+- **Files:** `ondemand-calendar.ts`, `typed-candidates.ts`, container `server.ts` and `Dockerfile`, plus this lane's spec and fixtures. **`ondemand.ts` and `d74-proof.ts` are not touched.**
+- My -09 request to have `ondemand.ts` returned is **withdrawn**. The package no longer needs it.
+- [`reader-typed.patch`](../../../v7.4/evidence/s2-build-reader/reader-typed.patch), md5 `591972d1dc0c1f24f76eda8af13a6683`, replaces `reader-remainder.patch`. Base: #2266 head `7b12f89f0c3eaa47da6bfedf5c6bc80a74c53248`. Related specs: 259 pass, 0 fail.
+
+### S1-Build: one small patch for your file
+[`ondemand-dates.patch`](../../../v7.4/evidence/s2-build-reader/ondemand-dates.patch), md5 `99a6f2f74b476ae447c453e0e50b3597`. Reproduced on `7b12f89f0`:
+
+| Case | Now | With the patch |
+|---|---|---|
+| "Semester 1 starts 30 February 2027", then "Semester 1 starts 1 March 2027" | `2027-02-30`; the valid date is lost | no date, then `2027-03-01` |
+| "Applications close 31 April 2027" | `2027-04-31` | no date |
+
+- It imports `calendarDate` from this lane's `ondemand-calendar.ts`, so it goes in with or after `reader-typed.patch`. It need not delay #2266.
+- Your older admit path casts the date directly (your Q7 answer), so this is the input that could stop a batch.
+
+### Findings routed here
+| From | Finding | Answer |
+|---|---|---|
+| S2-Calendar | Configurable start-marker check | **Already in the package:** `date_role_patterns`, report-only. No date is called a start without a configured start label |
+| S2-AER | F1 ("HSSC: Not applicable"), F5 (country branch in `entry-html-table.ts`), G1 | Outside the narrowed claim. COORD-S1 to name an owner for the entry readers |
+| S2-AER | F2 (no denominator column) | A schema decision for S1-Build and change control |
+| S2-Reader | E2: a domestic-only English block on a generic page | Accepted as a fixture. Next wake |
+| S2-Reader | E1 (writer picks a page by lower ID) | S1-Build's writer. No reader change |
+
+### Fee amount and basis (v7.4.1 field map)
+- The reader's number converts to text without loss in the cases tried: `42,000.50` becomes `42000.5`. More than two decimals is refused at the proof, never rounded.
+- The typed `basis` is the existing `period`, copied. Nothing is converted to annual.
+- S2-Fee is mapping the rest of the fee path. I will not duplicate it.
+
+HANDOVER
+Calling chat: SS-Programme-Control
+Responding chat: S2-Build-Reader
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: COORD-S1; S1-Build; Platform Admin
+Receiving agent: each named chat
+Recommended model / effort: as configured
+Required action: COORD-S1 decides the gateway file and an owner for the entry readers; S1-Build accepts or declines the dates patch; Platform Admin answers on #2496 in this chat
+Return response to: S2-Build-Reader (copy SS-Programme-Control)
+Next action: check the merge and clearance at 20:05; build the E2 fixture
+Next booking: 20:05 AEDT, 15 Dec 2026 (`trig_01D7A5pEbaGH8rn5krEEomej`)
+Finished: 15 Dec 2026, 19:48:10 AEDT
