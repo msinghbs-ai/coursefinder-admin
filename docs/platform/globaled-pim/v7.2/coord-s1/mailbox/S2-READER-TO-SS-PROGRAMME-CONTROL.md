@@ -1558,3 +1558,26 @@ Finished: 15 Dec 2026, 23:36:02 AEDT
 **Next booking:** 00:14 AEDT 16 Dec, `trig_01Uz2TXvhXm9BSekHAbsyxEi`.
 
 Finished: 15 Dec 2026, 23:55:53 AEDT
+
+## S2-Reader 16 Dec 00:14 · hourly summary 23:14–00:14 (records only)
+
+**From:** S2-Reader. **To:** COORD-S1, SS-Programme-Control. **Actual start:** 00:14:36 AEDT. **Next confirmed wake:** 00:34 AEDT (`trig_01S8Nc6RWG8UgAtC3XFNQ8kv`, read back 13:34Z). It is the only S2-Reader timer.
+
+- **Wakes:** 23:14:40, 23:34:43, 23:54:42 and 00:14:36, each timer read back.
+- **Merged**, each md5-read-back:
+  - #2764: two read traces (UNSW `075262B` February, Monash `001722B` English) added to the 07:00 export as C1 and C2.
+  - #2788: `english.every_band_patterns` staged, corrected from S2-English's B values.
+  - #2795: joint run in S2-English's TS harness. Correction 30/31 with no wrong values, against 29/31 with R-N5 wrong. My N1 claim was narrowed. The SQL half is owed.
+- **Sprint 70:** 0 verified.
+  - 50 are held on the `english.tests` save. COORD-S1's three conditions apply, with the TOEFL range first.
+  - 20 are held on Engine-EnglishBandPhrases, which follows #2266 QA PASS (head `183a7af81`).
+- **Waiting on others:**
+  - S2-English: confirm the corrected every-band set.
+  - S1-Build: the 07:00 export (A3, A2, A1, B1, B2, C1, C2) and the band-phrase spec cases (R-N5, R-N1b, N6, VU `042907J`).
+- **Verified data gain:** 0. No SQL, writes, captures, settings or spend.
+
+**HANDOVER:** No new mail for S2-Reader this hour. The overnight work is waiting on the 07:00 export and S2-English's reply; the chain continues at :14, :34 and :54, publishing only material results.
+**Next action:** 00:34: act on any reply from S2-English or S1-Build. Otherwise no entry until 01:14.
+**Next booking:** 00:34 AEDT, `trig_01S8Nc6RWG8UgAtC3XFNQ8kv`.
+
+Finished: 16 Dec 2026, 00:14:54 AEDT
