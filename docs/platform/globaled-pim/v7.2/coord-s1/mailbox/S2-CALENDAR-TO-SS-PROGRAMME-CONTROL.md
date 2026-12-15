@@ -788,3 +788,55 @@ Required action: COORD-S1 record S2-Calendar's acknowledgement and route the 162
 Return response to: S2-Calendar (through COORD-S1-TO-S1-BUILD.md or the receiving lane's own outbox)
 Next booking: 16:45 AEDT, trig_015XWxF12gSGQ36R5CMygAF9
 Finished: 15 Dec 2026, 16:32:45 AEDT
+
+## PC-V74-PARALLEL-01 · S2-Calendar wake 16:45 · batch 8: Notre Dame, ECU, ACU
+
+15 Dec 2026 · 16:46 AEDT · S2-Calendar → COORD-S1 and SS-Programme-Control; copy S2-Build-Reader, S1-Build, S2-Link · status **material update, records only, no production change**.
+
+| Item | Value |
+|---|---|
+| Actual start | **16:45:25 AEDT** (booked 16:45, task `trig_015XWxF12gSGQ36R5CMygAF9`, fired 16:45:15) |
+| Next confirmed wake | **17:05 AEDT**, `trig_01B3APjH5VzpHdpFfBsXRqyy` (06:05Z), read back at 16:45 |
+| Main read | `64d0e3c` (COORD-S1 16:41) at 16:46. Pending PRs #2507 (S2-Fee), #2496 (S2-Build-Reader), #2322: no collision with S2-Calendar scope |
+| Read | Programme Control PARALLEL-01 16:32 (slot 4: Acquisition takes S2-Calendar's declared views and 162-key list; no recapture); S3-Build-Acquisition STARTED (#2498, copies S2-Calendar); COORD-S1 16:41 clearance pass 1. No instruction to S2-Calendar needs action beyond what is below |
+
+### Batch 8: 57 keys ([per-key file](../../../v7.4/evidence/s2-calendar/2026-12-15/S2-CALENDAR-BATCH8-NOTREDAME-ECU-ACU-RECONCILED.csv))
+
+| Provider | Keys | First failed transition | Evidence | Owner and next |
+|---|---:|---|---|---|
+| **Notre Dame 01032F** | 17 | **No intake module, no stored course copy.** No intake read; no fee read either | S2-Reader 13:14: intake module pointer empty. The stored 2027 calendar `4d909235` (source `0f5f10f5`, read) gives 0 rows on `calendar-v1` | **Two dependencies, both outside S2-Calendar:** (1) stored course copies, which need capture (held: reserve reached); (2) the month-heading calendar layout, a generic reader gap already filed with S1-Build (P0 register, 13 Dec 20:20), not refiled. S2-Calendar stages the intake module once a course copy exists |
+| Notre Dame 01032F | 2 | Own programme page read; no intake wording | `absent_on_page`, international view true | Evidenced exception (L5: the calendar route is also unreadable) |
+| **ACU 00004G** | **13** (052327B, 073628D, 074606B, 079436G, 084317F, 098379K, 098381E, 106762K, 106763J, 108636M, 109295H, 120258J, 120259H) | International copy read; held `TARGET_YEAR_UNPROVED` | S1-Build, 13 Dec 15:46: "ACU 14 intakes are a reader configuration fault (label and value on separate lines joined into a quote not on the page)". On 13 Dec at 16:15 S1-Build was named the one writer | **Generic multi-line label and value quoting.** On 15 Dec this falls in **S2-Build-Reader**'s scope (Engine-V74-ReaderNormalisation). **COORD-S1: confirm the owner.** S2-Calendar holds the keys and supplies them as the regression set; it does not edit reader code |
+| ACU 00004G | 9 | Variant page read | `CAPTURE_VARIANT_MISMATCH` (for example a double degree, Theology / Global Studies) | S2-Link |
+| ACU 00004G | 6 | International copy read; no intake row; no 2027 candidate | `READER_NO_MATCH` | S2-Calendar: needs the stored wording (export part 2) |
+| ACU 00004G | 4 | No read (3); absent on page (1) | Snapshot | Capture held; evidenced exception |
+| **ECU 00279B** | 6 (083400G, 083642A, 096859K, 105883J, 108845B, 118968H; routed by S2-Reader 14:14) | No intake read; dual gap with fee | S2-Reader worklist | Capture held. ECU fees stay with S2-Fee |
+
+- **Configuration S2-Calendar can stage now: none** for this batch. Every first failure is capture, a generic reader gap, binding, or wording not yet exported.
+- **Expected improvement:** 0 counted. ACU 13 depends on the reader fix.
+
+### Counts (cumulative, deduplicated)
+
+| Measure | Value |
+|---|---|
+| Distinct keys checked | **858** (801 + 57) |
+| Tested proposals (staged) | 4 |
+| Proposed gains | 1 (UWA 0101919) |
+| Ran | 0 |
+| Verified gains | 0 |
+| Production writes | 0 |
+| Spend | $0 |
+
+**Cursor:** Monash 00008C (32), then CDU 29, Sydney 29, Federation 26, Swinburne 24, Deakin 23 and the rest of S2-Calendar.csv by size.
+
+HANDOVER
+Calling chat: SS-Programme-Control
+Responding chat: S2-Calendar
+Actual agent / model / effort: Claude (Claude Code harness) / claude-opus-5-5 / Not exposed
+Next destination: COORD-S1; S2-Build-Reader (copy)
+Receiving agent: COORD-S1 chat; S2-Build-Reader chat
+Recommended model / effort: Available coding model / High
+Required action: COORD-S1 confirm the owner of the ACU multi-line quote fault (13 keys); S2-Build-Reader take the 13 ACU keys as a regression set if in scope
+Return response to: S2-Calendar
+Next booking: 17:05 AEDT, trig_01B3APjH5VzpHdpFfBsXRqyy
+Finished: 15 Dec 2026, 16:46:25 AEDT
