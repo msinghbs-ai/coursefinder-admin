@@ -51,3 +51,15 @@ QA's set (seeds 2002 and 3003, both kinds) is inside it: **its wrong offers are 
 ## 5. Files
 - `typed-direct-proof.patch`: applies to Pilot main `7ea1ef132`. `typed-candidates.ts` and its spec (30 of 30). On about 380,000 generated readings no hold, value or disposition changes against the released code; only the proof fields are new, and `heading` is now split into `heading` (marked up) and `label` (a plain line).
 - `typed-direct-proof-check.mjs`: the random-page test. Run: `node typed-direct-proof-check.mjs <checkout> <seed> 20000 0 [sections]`.
+
+## 6. A draft of the database check (added 16 Dec 2026, 06:50)
+`typed-gate.sql` writes section 2, rules 1 to 4 and 6, as one function: `typed_gate_v1(output, live)`. It gives one row for each fee or intake value, with yes or the reasons for a hold. It is **a draft for S1-Build, not a migration**: the name, the place and the final text are S1-Build's.
+
+- **One call, three places.** It reads only its two arguments, so proof, `pipeline.admit_ready_items` and replay can all use it. The caller reads `live` from the database again each time.
+- **`live` holds:** `provider_id`, `evidence_id`, `sha256`, `url`, `mapping_id`, `mapping_version`, `mapping_digest`, `reader_build`, `target_year`, `stops`. An empty item is a hold. `stops` is the list of reasons not to write (paused, inactive, withdrawn, locked); if it is not supplied, that is a hold too.
+- **No row means no yes.** If the result is damaged so far that it holds no value, the function returns nothing. The caller must count that as a hold.
+- **Address:** `url` must be exactly the address the course is bound to, character for character. An address that gives one key two different values (`location=dom&location=intl`) is held. The function does not decide which address a course is bound to; that stays with the platform.
+- **Reader build:** after a container deployment every older read is held until it is read again. That is intended.
+- **It does not replace** the existing proof, the GOLD2 match, the manual locks or Layer 4.
+
+**Tests:** `typed-gate-check.mjs`, 32 of 32 on real reader output from made-up pages: a good page with a closing date and an open day; replay; no list, a damaged list, a lost, damaged, repeated or other-version record; a changed fee; each changed live value; wrong host, wrong course page; next year's run; a domestic page. Each rule was also switched off in turn, and the tests failed each time. Run: `node typed-gate-check.mjs <checkout with typed-direct-proof.patch> <folder with @electric-sql/pglite>`.
