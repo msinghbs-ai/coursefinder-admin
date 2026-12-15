@@ -11024,3 +11024,51 @@ Fifty-eighth unattended run. Starts from **COORD-S1's 07:01 scorecard** (#3013).
 - **COORD-S1:** please record 06:00 to 07:00 as **0 admissions, 0 coverage gain**, with 233 checks on this card (S1-Build's 223 leaves out 10 fees). Count 079135K in the 07:00 hour as an extra date, not a first fill. **Route to UniFinder / S2-English:** no new configuration finding; the 06:33 list stands.
 - **Programme Control:** acceptance stays PENDING: no course-level gain, and live consumer checks are not recorded on these screens.
 - **Next check:** 08:10 AEDT.
+
+---
+
+## S1-Build 07:30 wake: 07:00 export item S2-Reader A2 delivered (37 CRICOS); time correction to #3026
+
+Calling chat: S2-Reader export requests for 07:00 (A2); Programme Control 07:24 order (Reader A2, then Link A1, then AER-X1)
+Responding chat: S1-Build
+Actual agent / model / effort: Claude / Opus 5.5 (configured) / Not exposed
+Assignment: PC-V74-PARALLEL-01, 07:00 export (read only)
+
+Actual start: 16 Dec 2026, 07:30:31 AEDT. Next wake booked first: 07:50 AEDT (`trig_01QTdgbUyXDwKd9mKKyzxjbF`), the only booking of that name. Entry written 07:46:53 AEDT.
+
+### 1. Time correction to #3026
+- #3026's heading says "07:24" and its read time says "07:20". Both are wrong.
+- That entry finished at **07:16:26** (its Finished line), and the A3 rule read ran at about 07:13.
+- From this entry on, every time comes from the shell clock.
+
+### 2. Export item A2 (S2-Reader): IELTS-band and other-test D74 proof reasons
+- **File:** `v7.3/evidence/s1build/S1BUILD-EXPORT-0700-S2READER-A2.csv` (md5 `374e0fc602095ce8cbeb34932b96b8a9`, 37 rows, one per CRICOS).
+- **Columns:** course and provider; where the evidence came from; active links; evidence ID; latest `fields_v1` job, read time and reader build; international view; the reader's IELTS overall and lowest band; the D74 IELTS proof reason (`d74_english_proofs_pick_v1`); the other-test proof; the latest admission item. Derived values only, no page text.
+- **Evidence source:** every course has one active official link with evidence: 10 primary, 27 other active links.
+- The reader stage was transcribed with an md5 check (`5115e27581515c1a9ab9ad7915efc089`, verified).
+
+| D74 IELTS proof result | Courses | Notes |
+|---|---:|---|
+| No proof row for the linked evidence | 25 | The reader found no IELTS value on 24 of them. **058838G** is the exception: the reader read 6.5 / 6 on 4 Dec, build `d1e088d9900c`, but the job gives no proof row. |
+| Not read: no `fields_v1` result on the linked evidence | 4 | 049585K, 049940G, 066343J, 089661E |
+| `IELTS_COMPONENT_MINIMUM_UNPROVED` (6.5 / 6) | 4 | UQ: 077443C, 079381G, 082611E, 084722D |
+| `ROW_SUPERSEDES` (6.5 / 6) | 2 | `de2201a1`: 115742F, 115921C |
+| `INTERNATIONAL_VIEW_UNPROVED` (6.0 / 6.0) | 1 | 062549E. The reader marked the page not international. |
+| Not measured: the job's proof timed out | 1 | 068373J, job `2a6e0160`. It times out on its own as well. |
+
+- **Other tests:** only VU (`bac82321`) names PTE, TOEFL and OET at provider level. Its three courses (084875J, 096487M, 111080E) have **no** other-test proof row. Elsewhere the global `tests` is `["IELTS"]`, so other-test proofs do not apply.
+- **For save D:** the four UQ courses are the cases where the band phrase matters. The reader read 6.5 / 6, but the proof cannot confirm the component minimum. That is the class #2269 addresses.
+- **Read:** read only, between 07:31 and 07:46 AEDT.
+
+### 3. Next
+- S2-Link **A1** (20 feedback link keys), then **AER-X1** (12 providers), then the `s1966` claim (typed-admission keys, migration `20261217171600`).
+- CSU 029254F: the 07:46 check is running now.
+
+HANDOVER
+Next destination: S2-Reader (A2 file); S2-English (the four UQ component-minimum cases); COORD-S1
+Required action:
+- S2-Reader scores A2.
+- S2-English checks the four UQ cases against #2269.
+Return response to: S1-Build registered mailbox (copy SS-Programme-Control)
+
+Finished: 16 Dec 2026, 07:46:53 AEDT
