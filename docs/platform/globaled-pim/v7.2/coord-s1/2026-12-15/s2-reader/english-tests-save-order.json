@@ -1,5 +1,5 @@
 {
-  "status": "SAVE ORDER, staged in GitHub only. Nothing here is saved by S2-Reader.",
+  "status": "SAVE ORDER, staged in GitHub only. Nothing here is saved by S2-Reader. Revised 16 Dec after A3.",
   "sources": {
     "english-tests-staged.json": "c0803aa23132",
     "english-tests-staged-addendum-2110.json": "0461ec298d74"
@@ -11,7 +11,7 @@
       "items": [
         "active-version isolation shown live and recorded (COORD #2886, #2871)",
         "named operator S1-Build (COORD 21:41)",
-        "A3 export on main: current english.* provider rows for each provider below and global english.toefl_ibt_range, B7 label keys",
+        "A3 export delivered: evidence/s1build/ENGLISH-A3-EXPORT-20261216.csv (S1-Build 03:30)",
         "S3-Release-QA acceptance of the staged rows, from A2 derived proof reasons (QA cannot read stored pages)"
       ]
     },
@@ -31,7 +31,7 @@
     },
     {
       "step": 2,
-      "what": "provider rows english.tests, one per provider, keep any tests the provider row already holds (A3)",
+      "what": "provider rows english.tests for 11 providers (A3 16 Dec: none of the 11 has a provider english row today, so each row is new; effective tests today are the global [IELTS])",
       "rows": [
         {
           "provider": "Monash University",
@@ -88,25 +88,8 @@
           ]
         },
         {
-          "provider": "Victoria University",
-          "provider_uuid": "bac82321-ded7-4e10-a71d-b18f3ae4d1c7",
-          "value": [
-            "IELTS",
-            "PTE",
-            "TOEFL_IBT"
-          ]
-        },
-        {
           "provider": "Adelaide University",
           "provider_uuid": "de2201a1-69ee-40ff-b6aa-0e54e535e6c0",
-          "value": [
-            "IELTS",
-            "PTE"
-          ]
-        },
-        {
-          "provider": "Engineering Institute of Technology",
-          "provider_uuid": "not in GitHub files: resolve from course 0100462",
           "value": [
             "IELTS",
             "PTE"
@@ -174,5 +157,10 @@
     "UNE and Sydney (S2-English policy route)",
     "every_band_patterns (after Engine-EnglishBandPhrases is live)",
     "english.on_filled for Monash and UQ (S2-English: after the guard)"
-  ]
+  ],
+  "withdrawn_after_A3": {
+    "Victoria University (bac82321)": "already has provider row tests=[IELTS,PTE,TOEFL,OET]; 'TOEFL' names the TOEFL iBT reader (Pilot s1846 20261213292200: upper(x) 'TOEFL' -> 'TOEFL_IBT'), so a save is a no-op. Its 9 sprint IDs fail first somewhere else: needs A2 proof reasons. The second VU record 0f5373c8 holds none of the 9 IDs (all are bac82321) and is out of scope.",
+    "Engineering Institute of Technology (2b61a262)": "no active mapping version, so a provider row has nothing to read. Its 1 sprint ID (FB-9.C14-04, 0100462) is held at mapping absent, not configuration."
+  },
+  "reconciliation_13_vs_10": "COORD wrote 'ten providers' from #2678 (10 staged). #2748 withdrew UNE and Sydney (8 left), #2730 added 5 (13). A3 removes VU and EIT: 11 provider rows. This file is authoritative."
 }

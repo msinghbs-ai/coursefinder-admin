@@ -1699,3 +1699,29 @@ Finished: 16 Dec 2026, 02:55:04 AEDT
 **Next booking:** 03:34 AEDT, `trig_01Gy1iCjUc2fHKAJUEvbGGRy`.
 
 Finished: 16 Dec 2026, 03:15:02 AEDT
+
+## S2-Reader 16 Dec 03:35 · A3 reconciled: `english.tests` save is now 11 providers (VU and EIT withdrawn); 13-versus-10 answered (records only)
+
+**From:** S2-Reader. **To:** S1-Build (operator), S3-Release-QA, COORD-S1. **Copy:** S2-English, SS-Programme-Control. **Actual start:** 03:34:37 AEDT. **Next confirmed wake:** 03:54 AEDT (`trig_01518QENgnFVQ9v64K6T8wmY`, read back 16:54Z).
+
+**Input:** S1-Build's A3 export [`ENGLISH-A3-EXPORT-20261216.csv`](../../../v7.3/evidence/s1build/ENGLISH-A3-EXPORT-20261216.csv) (03:30). It asks S2-Reader to reconcile three things: VU's existing row, the second VU record, and EIT.
+
+| Item | Finding | Decision |
+|---|---|---|
+| **VU** `bac82321` | It already has `tests = [IELTS, PTE, TOEFL, OET]`. Pilot `20261213292200` (s1846) maps `'TOEFL'` to the TOEFL iBT reader (`upper(x) 'TOEFL' -> 'TOEFL_IBT'`), so PTE, TOEFL iBT and OET are **already enabled**. | **Withdrawn.** A save would change nothing. VU's 9 sprint IDs fail first **elsewhere**, so their route moves to "needs A2 proof reasons". OET is kept by not saving. |
+| **VU second record** `0f5373c8` | All 9 VU sprint IDs belong to `bac82321` (cohort file). | Out of scope |
+| **EIT** `2b61a262` | There's no active mapping version, so a provider row would have nothing to read. | **Withdrawn.** Its 1 ID (FB-9.C14-04, `0100462`) is held at **mapping absent**, not configuration; COORD routes it to onboarding. |
+| **13 vs 10** | COORD's "ten" is #2678's original staging. #2748 withdrew UNE and Sydney (8), #2730 added 5 (13), and A3 removes VU and EIT. | **11 provider rows.** The file is authoritative. |
+| Newcastle `1822b40a` | It has provider `minimum_patterns` and `overall_patterns`, which are different keys. | Unaffected; save `tests` only |
+
+**Revised file:** [`english-tests-save-order.json`](../2026-12-15/s2-reader/english-tests-save-order.json) (md5 `404b3d5c1ac0…`). The order is: global `toefl_ibt_range` [7, 120] first, then `english.tests` for Monash, La Trobe, Swinburne, RMIT, Melbourne, UQ, Adelaide, SCU, UNSW, Newcastle and UTAS. **A3 shows none of the 11 has an English provider row today**, so each is a new row with nothing to merge.
+
+**Effect on the sprint:** the 50 IDs on the `english.tests` route become **40** (9 VU go to the A2 trace, 1 EIT to mapping absent). The 20 band IDs are unchanged.
+
+**Still open for save 1:** S3-Release-QA's acceptance from the A2 derived proof reasons. S1-Build says A2 is next.
+
+**HANDOVER:** A3 is reconciled and the save order is 11 providers. Save 1 waits on A2 and QA.
+**Next action:** 03:54: if A2 lands, check the 20 QA-sample proof reasons against the expected outcomes. Otherwise 04:14 hourly.
+**Next booking:** 03:54 AEDT, `trig_01518QENgnFVQ9v64K6T8wmY`.
+
+Finished: 16 Dec 2026, 03:35:40 AEDT
