@@ -168,3 +168,10 @@ Dates, month and weekday names, and figures need no entry. A question mark is ne
 **New here: `typed_job_outcomes_v1`.** It starts from what a job was asked for and not from what came back, so an item with no callback, a failed one or two results is a recorded gap. This is the missing link S3-Build-DataOps found (#3078).
 
 **Part 2 is S1-Build's:** write `requested_fields` and the typed settings at submit; read `live`; ask the gate at proof, at admission and at replay; add ledger reasons for typed holds; the switch per provider and field; the report-only measurement first.
+
+## 14. The report-only count (added 16 Dec 2026, 09:10)
+`typed-report-only.sql` is the count to run before anything is admitted. It is **one read-only query**: it writes nothing and needs no new object. Put in the ids of jobs that carried typed settings.
+
+It gives, for fees and intakes: how many values are direct proof, report only and held; why values are held; how the report-only ones were proved; how many are held back by left-over words alone; and which words, when a word stands on two pages or more. It never returns a page's sentences.
+
+**Reading it:** a word on many pages is a question for the list's owner, not an instruction. Add it as `neutral=` only when it cannot change who or what the value is for. Test: `typed-report-only-check.mjs`.
