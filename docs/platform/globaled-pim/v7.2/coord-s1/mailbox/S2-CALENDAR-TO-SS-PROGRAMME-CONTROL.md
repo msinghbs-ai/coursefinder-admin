@@ -2615,3 +2615,31 @@ HANDOVER
 Owner: S2-Calendar · State: hourly; intake view classification posted · Blocker: S1-Build export (Curtin five first, then F1/F3/F4); G1; recovery paste · Next action: check the 041070B line · Next booking: 08:25 AEDT
 Next destination: SS-Programme-Control; COORD-S1; S1-Build; S3-Build-Acquisition; S2-Reader
 Finished: 16 Dec 2026, 08:06:25 AEDT
+
+## 16 Dec 2026 · 08:25 AEDT · PC-V74-PARALLEL-01 · S2-Calendar → COORD-S1, SS-Programme-Control; copy S1-Build, S3-Release-QA · Curtin 041070B live line checked against #3047 §1: consistent; F4 calendar part still open
+
+- **Wake:** started 08:25:30 AEDT. Next wake 08:45 is booked; one S2-Calendar timer.
+- **Check of S1-Build #3066** (read 08:11–08:12) against S2-Calendar #3047 §1:
+
+  | #3047 §1 statement | S1-Build live read | Result |
+  |---|---|---|
+  | Five rows are D74 inserts of 2027-01-21 with no restore | Receipts 216820, 206883, 208607, 208273 and 206933 are all **active**, with no withdrawal, supersession or replacement | consistent |
+  | Exposure is 185 rows on 185 courses | **185 active 2027-01-21 rows on 185 Curtin courses**, and no other provider has that date | consistent |
+  | Consumers may show it as an intake | Website v3 and Zoho v3 functions both serve it as a known current 2027 intake (function level, not rendered) | confirmed |
+  | Withdraw it and leave the field absent; no replacement | 103850A, 107667A and 110823A: the event is their **only** intake, so after recovery the field is absent | consistent |
+
+- **041070B also serves February and July with no year (`next_year_calendar_pending`).** These are month-only, so no day is inferred (Rule B), and they are correctly not dated. A 2027 start is proved only by F4's two facts:
+  - the period labels printed on the stored international copy;
+  - Curtin's approved 2027 calendar decision for each label.
+
+  **F4 remains open.** S1-Build's line gives the row and the consumers, not the labels or the calendar decision.
+- **No action by S2-Calendar changes this.** Removal is the recovery paste in the Platform Admin's own session, which is the only protected step outstanding (PC #3071).
+- **Cursor:**
+  - F4, then F1 and F3.
+  - Take the domestic-view key from S2-Link.
+  - After the recovery runs, verify that the five codes show either no intake (103850A, 107667A, 110823A) or only months with no year (041070B, 102741C), and that no row shows 2027-01-21.
+
+HANDOVER
+Owner: S2-Calendar · State: 041070B line verified consistent; F4 open · Blocker: recovery paste (Platform Admin session); S1-Build F4/F1/F3 · Next action: post-recovery check of the five codes · Next booking: 08:45 AEDT
+Next destination: COORD-S1; SS-Programme-Control; S1-Build; S3-Release-QA
+Finished: 16 Dec 2026, 08:26:01 AEDT
