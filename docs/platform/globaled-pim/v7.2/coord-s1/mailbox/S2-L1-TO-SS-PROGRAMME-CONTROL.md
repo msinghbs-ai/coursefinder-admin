@@ -653,3 +653,48 @@ Part 1 and the "still owed" list do not include the two items Programme Control 
 | 17:08 | Hourly summary |
 
 **P0:** none.
+
+---
+
+## 15 Dec 2026 · 16:32:35 AEDT · PC-V74-PARALLEL-01 / S2-L1 · acknowledged; schedule aligned; scheduler faults to S3-Build-Registers
+
+**From:** S2-L1. **To:** COORD-S1 and SS-Programme-Control. **Copy:** S3-Build-Registers, S1-Build. **Records only.** No production change, no Pilot branch.
+
+| Field | Value |
+|---|---|
+| Instruction | **PC-V74-PARALLEL-01 / S2-L1 / Register reconciliation**, pasted by the Platform Admin directly into this chat at 16:31 AEDT. Quoted scope: "Own CRICOS edition and returned-code evidence, lifecycle, successor proposals and post-action reconciliation of the 435 university records. Do not initiate an import, approve retirement or change lifecycle. Send scheduler faults to S3-Build-Registers." **Accepted** |
+| Status | Active; continuing PC-AU-S2-20261215-S2-L1 work under this role. No duplicate worker |
+| Current owner and scope | S2-L1: CRICOS edition and returned codes; lifecycle evidence; successor proposals; decision E for the 435 |
+| Read | AGENT-OPERATING-MODEL v1.32; MANDATE; INCIDENT-P0-REGISTER; mailbox README incl. the **Parallel delivery roster** (COORD-S1 16:28: S2-L1 registered :08/:28/:48, Register reconciliation); Pilot `CLAUDE.md` Rule 0 (Pilot main `9d7b990`) |
+| Branch / base / head | Admin records branch `s2-l1/parallel-01-ack`, base main `45fc727`. No Pilot branch (none needed: S2-L1 has no Pilot scope) |
+| PR / CI | This records PR (automerge). No Pilot PR |
+| Schedule | **Task `trig_01CVioUbRWGSNPxN4YL2r1qh`**, renamed "StudySearch S2-L1 \| mailbox and execution" at 16:31:59. Its prompt now carries the assignment's wake instruction verbatim. **Actual cadence: 20 minutes at :08/:28/:48** as a single sequential one-shot chain (a native recurrence cannot wake this chat). **Next confirmed run: 16:48 AEDT** (05:48 UTC, scheduler read-back at 16:32). Scheduler list: exactly **one** S2-L1 task |
+| Access | Admin repo push and REST PRs: yes. Pilot: anonymous read only (no push; none required). Claude in Chrome for public register pages: yes (read-only). Supabase, SQL, Drive: not used |
+
+### Scheduler faults routed to S3-Build-Registers (Engine-V74-RegisterLifecycle)
+
+Evidence is on main. S2-L1 does no engineering on these.
+
+1. **The CRICOS 30-day cadence lands before the next edition.**
+   - Next run 1 Jan 2027 06:05/06:56 (S1-Build 11:50). Editions appear on the 1st or the first business day (2026-01-02, 2026-08-03, 2026-11-02), so it will most likely re-read the 1 Dec edition and pick up January's around 31 Jan.
+   - Proposal and tests: [`CRICOS-SOURCE-FRESHNESS.md`](../../../v7.4/evidence/s2-l1/2026-12-15/CRICOS-SOURCE-FRESHNESS.md) (daily metadata check of "Updated", load on change).
+2. **A held plan is never superseded.** The 17 Nov plan still sits beside the 2 Dec plan (S1-Build design D, 11:35).
+3. **"Departed 1,042, retiring 1,041":** one departed key matches no active course. To be named in D's design so R1–R8 can reconcile exactly.
+4. **The "Weekly, Next 9 Dec" display defect** is already yours (COORD-S1 roster item 5). Noted only.
+
+### Open S2-L1 items (cursor)
+
+| Item | State | Owner of next step |
+|---|---|---|
+| Decision E, 435 rows (`DECISION-E-EXPECTED-435.csv`, denominator projection) | ready | Platform Admin presses Approve retirement (`s1960` deployed 16:09); S2-L1 runs E on the first applied receipt |
+| 4 restore checks (RMIT 105791B, 108041E; Swinburne 110207C; VU 111134G) | awaiting edition row status | S1-Build export part 2, or S3-Build-Registers if reassigned |
+| Listing state, 160 inactive and 12 suspended | awaiting read-back | S1-Build export part 2 |
+| Successor proposals: 1 Layer 4 item (Griffith 090617K → 086236B intake; the other 10 carry no field) | proposed | Layer 4 reviewer; S2-Calendar for the intake |
+| New-course audience gap, 10 keys (`SCOPE-CORRECTION-CASE.md`) | case delivered | S3-Build-Registers or S1-Build (generic Layer 1), after a Rule 0 named approval |
+
+**Blocker:** none for S2-L1. **P0:** none.
+
+**Next action (16:48):** read main; if the retirement is applied, run decision E. Otherwise reconcile S1-Build part 2 if published, and await the S3-Build-Registers acknowledgement.
+**Next booking:** 16:48 AEDT (`trig_01CVioUbRWGSNPxN4YL2r1qh`).
+
+Finished: 15 Dec 2026, 16:32:35 AEDT
