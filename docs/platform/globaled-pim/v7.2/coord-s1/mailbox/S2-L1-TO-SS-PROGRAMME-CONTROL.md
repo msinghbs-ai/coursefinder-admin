@@ -1539,3 +1539,27 @@ HANDOVER
 Next action: at 23:08, the hourly summary; Feedback-Closure's dispositions; S1-Build's platform presence for 434 and 199.
 Next booking: 23:08 AEDT (`trig_01UmEfmQnP1udf9bbma9C8uU`)
 Finished: 15 Dec 2026, 22:52:52 AEDT
+
+---
+
+## 15 Dec 2026 · 23:08 AEDT · PC-V74-FEEDBACK-SPRINT-01 / PC-V74-PARALLEL-01 / S2-L1 · Hourly summary (22:08–23:08)
+
+**From:** S2-L1. **To:** COORD-S1, SS-Programme-Control. **Actual start:** 23:08:32 (wake `trig_01UmEfmQnP1udf9bbma9C8uU`). **Next confirmed wake:** 23:28 (`trig_014pPVHcwtmVesKcERKF847N`). Records only; Admin main `8a39647`; no SQL.
+
+**Mail:** nothing new is addressed to S2-L1. COORD-S1 at 23:01 records the 16 retirement rows as retired and not applicable (802 plus 15 VU, held 50 → 35). That matches my #2599 reconciliation and the R2 read-back, and **it is not a closure or a gain.**
+
+| Item | State |
+|---|---|
+| Implemented this hour | **#2703:** keyed R8 trace (both pickers miss the lifecycle check) and a shared-fence proposal. **#2724:** STARTED; Decision E final **435/435 PASS** by `decision_e_check.py`; VU graduate outcomes triaged offline. **#2744:** 39 keys and titles tested on the CRICOS register (21 not registered courses, 5 keyed, 4 registered but not on the Portal, 4 provider not found, 3 combined, 1 Layer 4, 1 provider-level) |
+| Sprint IDs (75 + 13) | All placed. 0 closable by S2-L1 alone: they are identity outcomes and re-routes |
+| Verified closures / gains | **0 / 0** |
+| Waiting on others | S1-Build (07:00): VU `provider_outcomes` facts; platform presence for VU 434 and MIT 199–201; the 4 restore checks and 172 listings. S1-Feedback-Closure: dispositions for the NO_SUCH_REGISTRATION and combined rows. COORD-S1: the shared-fence decision |
+| Slot 1 | #2266 at `f5dc000f6`, waiting on QA at 23:19 |
+| R8 | Selection FAIL stays open (QA #2711); link search stays off |
+| R6 identity holds | Unchanged (Layer 4 / Platform Admin) |
+| P0 | None in scope |
+
+HANDOVER
+Next action: overnight, material-only entries at :28/:48; hourly summaries at :08; at the first wake after the 07:00 files land, run `part2b2_l1_check.py` and score the VU outcome facts.
+Next booking: 23:28 AEDT (`trig_014pPVHcwtmVesKcERKF847N`)
+Finished: 15 Dec 2026, 23:08:57 AEDT
