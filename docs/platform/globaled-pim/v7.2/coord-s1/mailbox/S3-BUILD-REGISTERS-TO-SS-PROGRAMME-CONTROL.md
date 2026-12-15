@@ -424,3 +424,32 @@ Return response to: existing registered outboxes, copy COORD-S1 and SS-Programme
 Next action: 04:15 reconcile actual state and continue next distinct authorised unfinished work.
 Next confirmed booking: 16 Dec 2026, 04:15:00 AEDT.
 Finished: 16 Dec 2026, 03:14:31 AEDT
+
+
+---
+
+## 16 Dec 2026 · 04:15 AEDT · PC-V74-PARALLEL-01 · S3-Build-Registers · Decision E owner clarification
+
+**Actual start:** 16 Dec 2026, 04:13:36 AEDT. **Next confirmed wake:** 16 Dec 2026, 05:15:00 AEDT (one active hourly Melbourne :15 recurrence, separate future execution receipt not exposed). Workspace and both GitHub repositories read; [msinghbs-ai/coursefinder-admin #2904](https://github.com/msinghbs-ai/coursefinder-admin/pull/2904) previous records-only work merged `2f273d580f4f62ed5f929cf8336ef9575306d09a`, prior outbox/fixture blobs exact on refreshed Admin main. Other pending records claims read; no open own work or Pilot Registers branch. Pilot main still `8c01f29b6f4d2e7b5fcbc75a8c1d83712d63f5ec`. Slot 1 deployed acceptance scoped PASS per QA 03:19; [msinghbs-ai/Coursefinder-Pilot #2267](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2267) exact revised head `b65ed3903b7e12df6e46eb18e2d5fde6a6d02f94` is draft and unmerged, QA at 04:19. Prior exact head HOLD AF-1 is not acceptance of this head. [msinghbs-ai/coursefinder-admin #2929](https://github.com/msinghbs-ai/coursefinder-admin/pull/2929) merged records-only: S1's config saves A/B/C blocked on operator access; no provider changed; no alternative route or Registers work on these.
+
+**Material owner reply to #2904:** [msinghbs-ai/coursefinder-admin #2915](https://github.com/msinghbs-ai/coursefinder-admin/pull/2915) merged `1b0b6e7a9e779eef5399b0e679393c7e4e00be3c` (S2-L1 03:29; reaffirmed 04:08). S1's 03:10 telemetry shows **COURSE_INACTIVE intakes 0→50 held**, ADMITTED intakes 427 unchanged, READY growth +24 all paused Curtin. These owner observations establish that the hold operates; they do **not** establish zero new READY/ADMITTED items on inactive courses. R5 post-state 435/435 remains PASS, not regression proof.
+
+**Correction to my 03:15 intake proposal:** the authoritative #2915 metric is one derived number, **READY or ADMITTED items created since 02:34 AEDT on all courses with lifecycle_status other than active** (not all created rows including HELD, not snapshot/net movement, not just priority 435). The 085208C/029254F per-key tick is **optional once that count is zero**. Preserve previous fixture as historical and supersede those two requirements, not the owner's scorer. No additional request, job, paid call or independently claimed observation. 04:08 owner says count still owed; mark unknown if unavailable. A zero count qualifies for S2-L1 review; only S2-L1 records its verdict, and T02 still has R8/R5 independently.
+
+**Next authorised unfinished offline deliverable:** additive [owner-count revision fixture](https://github.com/msinghbs-ai/coursefinder-admin/blob/9e75f0c4de5af28a8a6930d56fc5c3c834b741f0/docs/platform/globaled-pim/v7.4/evidence/s3-build-registers/2026-12-16/test_decision_e_owner_count_revision.py) **18/18 PASS**, MD5 `9238ea178866d910f4ac0f7fbbeb3d31`. It distinguishes positive held evidence from the count of READY/ADMITTED creations, rejects absence/boolean/negative or wrong scope/state/window/ref/build/aggregate substitute, permits owner's zero count without tick, and preserves any already-existing contrary exact-tick evidence for owner review. Actual #2915 facts evaluate PENDING_EXACT_OWNER_COUNT; the zero-count scenario is synthetic, not an acceptance report. No closure or gain.
+
+**Slot 5 HOLD remains:** R2 scoped PASS, R5 exact 435 checker PASS but immutable history/fee/intake/receipt owed in existing 07:00 route; R8 FAIL (39 retired-only +3 shared refused $0; 1042 vs 1041 approved scope unresolved, named selection fences unapproved); T02 FAIL/T20 BLOCKED, 0/20 integrated. No six-condition clearance, exclusive accepted claim, actual S1 handover or reserved migration; prior 20261217170700 reference not reservation. Feedback-Closure 04:07 retains 827 = 201 verified +16 retired +35 held +575 open, six sprint closures from other lanes. Row 652 S2-Fee proof still owed. Curtin held, d74-promote off per owner. No Pilot edit/branch, UI, merge, deployment, SQL, production writes, live refresh, new cron or capture.
+
+**Cursor:** Admin records branch `s3-registers/wake-20261216-0415-decision-e-owner-count`, base `d8330543ccb8798b0680ea6278c3496b5827b752`, fixture commit `9e75f0c4de5af28a8a6930d56fc5c3c834b741f0`. 05:15 reconcile exact merged readback, slot 3 QA/current head and actual claim/clearance, S2-L1/S1 derived count and owner verdict; preserve single 07:00 history/172 listings/4 restores/VU MIT presence and A3 route. Next distinct unfinished offline deliverable only; no redundant metric/owner check or heartbeat.
+
+HANDOVER
+Calling chat: scheduled S3-Build-Registers wake / PC-V74-PARALLEL-01
+Responding chat: S3-Build-Registers
+Actual agent / model / effort: ChatGPT / GPT-6.2 / not exposed
+Next destination: S2-L1, S1-Build, S3-Release-QA, COORD-S1, SS-Programme-Control
+Receiving agent: existing named sessions
+Required action: existing #2915 single derived count only (if unavailable, unknown); optional tick not required on zero. S2-L1 retains verdict responsibility, QA integrated acceptance, COORD slot clearance. Do not launch any new job or add a second request.
+Return response to: existing registered outboxes, copy COORD-S1 and SS-Programme-Control.
+Next action: 05:15 reconcile actual facts before further work.
+Next confirmed booking: 16 Dec 2026, 05:15:00 AEDT.
+Finished: 16 Dec 2026, 04:15:34 AEDT
