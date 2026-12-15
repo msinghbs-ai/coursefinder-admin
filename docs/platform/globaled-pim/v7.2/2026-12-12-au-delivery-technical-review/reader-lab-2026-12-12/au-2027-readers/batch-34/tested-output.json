@@ -1,0 +1,38 @@
+{
+  "provider_id": "fe6af182-f5ca-4a3c-bfb4-b0773ff1b113",
+  "provider": "James Cook University",
+  "reporting_year": 2027,
+  "proof_limit": 30,
+  "replay_count": 2,
+  "replays_identical": true,
+  "proof_counts": {
+    "ROW_VERIFIED": 2,
+    "LINK_OLD_YEAR": 14,
+    "LINK_NOT_COURSE_PAGE": 10,
+    "LINK_NOT_PAGE_OF_RECORD": 4
+  },
+  "positive_positions": [26, 27],
+  "positive_course_codes": ["086003G", "118036H"],
+  "positive_kind": "course_url",
+  "cohort_sha256_by_result": {
+    "ROW_VERIFIED": "e633db4ec27e33768b5a2e22a15ace43be4bccb7d9814033c48c849f40237c1f",
+    "LINK_OLD_YEAR": "b3dcc15c6c294e263f9533aef13c7d87e995a5501f05c691b4ef2acf3e1d8248",
+    "LINK_NOT_COURSE_PAGE": "5262a2e7ce1695883f35ac1cdd6b55012aa406cbfb7a308d3757bc04a6643589",
+    "LINK_NOT_PAGE_OF_RECORD": "62f309cfdacdc4e53316405e6d2aa0a1ccd23780954f5b8c013434aece82515b"
+  },
+  "guard_results": {
+    "active_cricos_registrations": 2,
+    "active_open_to_international_courses": 2,
+    "blank_course_urls": 2,
+    "matching_active_official_links": 2,
+    "manual_locks": 0,
+    "open_locked_updates": 0,
+    "open_link_layer4_items": 0,
+    "exact_dispositions": 0,
+    "active_overlap_jobs": 0,
+    "job_mapping_qualified": [true, true],
+    "write_stop": null
+  },
+  "writer_invoked": false,
+  "live_mutations": 0
+}

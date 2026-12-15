@@ -1,0 +1,156 @@
+{
+  "batch": "34",
+  "target_edition": 2027,
+  "review_branch_baseline": "16ff20cd06424136c1559ec88978e191ffebc209",
+  "pilot_contract": {
+    "commit": "c0267ba15d0729b2eb13433c994371510561968b",
+    "pinned_fields_reader_build": "8932310b5ecc",
+    "link_proofs_v1_definition_md5": "443faab51e20e681d7ac0e60a68a93d7",
+    "link_batch_v1_definition_md5": "b64f0a81dc04d80c7f88c9618a8844ab",
+    "rules_sha_v1_definition_md5": "6f7d91fc951d932c300eb3707b1f946c",
+    "write_stop_v1_definition_md5": "4f98d38e46e5d16b89b04f47698fedf0",
+    "job_mapping_qualified_v1_definition_md5": "86a1d28a4ab32703d6d7174c0c75b6af"
+  },
+  "live_deltas": [],
+  "review_deltas": [],
+  "ready_existing_reader_routes": [
+    {
+      "provider": {
+        "id": "fe6af182-f5ca-4a3c-bfb4-b0773ff1b113",
+        "name": "James Cook University",
+        "registration": "00117J",
+        "registration_status": "active",
+        "registration_valid_to": null,
+        "registration_evidence_id": "abd3b6da-c538-48e8-aeda-f5cec7b44a23",
+        "registration_evidence_sha256": "abf00680d64ff3f634e53e5c0f043342be5a6027c825642feb45c3865c0948ef"
+      },
+      "field": "official_link",
+      "target_edition_scope": "2027 service-run scope; fourteen older-edition controls remain excluded",
+      "proof_reason": "ROW_VERIFIED",
+      "course_count": 2,
+      "course_rows": "cases.csv",
+      "reader_jobs": [
+        {
+          "id": "bc215428-7059-4d42-a08d-cb3952c5c8a8",
+          "route": "page_text_v1",
+          "state": "done",
+          "reader_build": "8932310b5ecc",
+          "items_total": 3,
+          "items_done": 3,
+          "items_failed": 0,
+          "manifest_settings_sha256": "244ebad6b23db828a7920a301a6b76b809d584f4a37244310fdd7854964145c9",
+          "result_settings_sha256": "721100f69038f7e2696558b770d86e0baa42c0e186d2e5b5884e5971fa19115a",
+          "job_mapping_qualified": true
+        },
+        {
+          "id": "dda62645-b2ec-4b5e-8e93-598b0c58ed18",
+          "route": "page_text_v1",
+          "state": "done",
+          "reader_build": "8932310b5ecc",
+          "items_total": 26,
+          "items_done": 26,
+          "items_failed": 0,
+          "manifest_settings_sha256": "244ebad6b23db828a7920a301a6b76b809d584f4a37244310fdd7854964145c9",
+          "result_settings_sha256": "721100f69038f7e2696558b770d86e0baa42c0e186d2e5b5884e5971fa19115a",
+          "job_mapping_qualified": true
+        }
+      ],
+      "active_mapping": {
+        "version": 19,
+        "state": "active",
+        "sha256": "4807278373cd37ad17bf8545bb7fe34814edaa9aa401697a0546b9c96f4dc357",
+        "qualified_reader_build": "6a544707d971",
+        "qualified_settings_sha256": "21a5158c677ab597d34c62ef2709d0c791af0054e18945575328791e0b0228d1"
+      },
+      "active_rules_sha256": "bb65df272414cda76464c1495d3570081610e39955527bed72ad61680e83326b",
+      "write_stop": null,
+      "guardrails": {
+        "active_cricos_course_registrations": 2,
+        "active_open_to_international_courses": 2,
+        "blank_course_urls": 2,
+        "matching_active_exact_links": 2,
+        "exact_target_dispositions": 0,
+        "manual_locks": 0,
+        "open_locked_updates": 0,
+        "open_link_layer4_items": 0,
+        "active_overlap_jobs": 0
+      },
+      "service_contract": {
+        "function": "security.d74_link_batch_v1",
+        "arguments": {
+          "p_provider": "fe6af182-f5ca-4a3c-bfb4-b0773ff1b113",
+          "p_year": 2027,
+          "p_limit": 30
+        },
+        "proof_positions": {"course_url": [26, 27]},
+        "negative_controls": {
+          "LINK_OLD_YEAR": 14,
+          "LINK_NOT_COURSE_PAGE": 10,
+          "LINK_NOT_PAGE_OF_RECORD": 4
+        },
+        "cohort_sha256_by_result": {
+          "ROW_VERIFIED": "e633db4ec27e33768b5a2e22a15ace43be4bccb7d9814033c48c849f40237c1f",
+          "LINK_OLD_YEAR": "b3dcc15c6c294e263f9533aef13c7d87e995a5501f05c691b4ef2acf3e1d8248",
+          "LINK_NOT_COURSE_PAGE": "5262a2e7ce1695883f35ac1cdd6b55012aa406cbfb7a308d3757bc04a6643589",
+          "LINK_NOT_PAGE_OF_RECORD": "62f309cfdacdc4e53316405e6d2aa0a1ccd23780954f5b8c013434aece82515b"
+        },
+        "invoked": false,
+        "activation_lane": "authorised integration lane only"
+      },
+      "projected_authorised_lane_effect": {
+        "new_official_link_rows": 0,
+        "course_url_fills": 2,
+        "existing_course_urls_replaced": 0,
+        "active_official_links_before": 131,
+        "active_official_links_after": 131,
+        "active_international_courses_with_url_before": 34,
+        "active_international_courses_with_url_after": 36,
+        "active_international_courses_without_url_before": 94,
+        "active_international_courses_without_url_after": 92
+      },
+      "decision": "READY_EXISTING_LINK_WRITER_ROUTE"
+    }
+  ],
+  "negative_controls_and_holds": {
+    "jcu_limit_30": {
+      "LINK_OLD_YEAR": 14,
+      "LINK_NOT_COURSE_PAGE": 10,
+      "LINK_NOT_PAGE_OF_RECORD": 4
+    },
+    "uts_intakes_english": "INTERNATIONAL_VIEW_OR_BINDING_UNPROVED_AND_ACTIVE_MAPPING_CONFLICT",
+    "curtin_intakes": "OFFICIAL_COURSE_BINDING_MISSING_AND_QUALIFIED_MAPPING_NOT_ACTIVE",
+    "victoria_university": "FILLED_TARGET_YEAR_UNPROVED_OR_FEE_BASIS_CONFLICT",
+    "sae_intakes": "RULE_B_APPROVED_CALENDAR_REQUIRED",
+    "ecu_links": "NO_MISSING_FIELD_GAIN",
+    "flinders_links": "EXISTING_BATCH_9_INTEGRATION_HANDOVER"
+  },
+  "observed_external_admissions": [
+    {
+      "provider": "SAE University College",
+      "field": "fees",
+      "receipt_ids": [279367],
+      "course_codes": ["105478M"],
+      "value": "AUD 29640 annual international tuition, 2027"
+    },
+    {
+      "provider": "UNSW Sydney",
+      "field": "official_link",
+      "receipt_ids": [279394,279395,279397,279398,279400,279401,279403,279404,279406,279407,279409,279410,279412,279413,279415,279416,279418,279419,279421,279422,279424,279425,279427,279428,279430,279431,279433,279434,279436,279437,279439,279440,279442,279443,279445,279446,279448,279449,279451,279452,279454,279455,279457,279458,279460,279461,279463,279464,279466,279467,279469,279470,279472,279473,279475,279476,279478,279479,279481,279482,279484,279485],
+      "course_codes": ["0100357","0100682","0101074","0101083","015780K","015784F","017227G","053195A","059316D","061903M","074886M","074891C","077430G","080469M","082202M","082203K","082792F","083232G","085130J","085912A","087814J","088357K","088842G","088854D","088874M","088877G","089363D","093085J","096226K","110655A","113671K"]
+    },
+    {
+      "provider": "Murdoch University",
+      "field": "intakes",
+      "receipt_ids": [279527],
+      "course_codes": ["093249E"],
+      "value": "Semester 1, start 2027-02-22"
+    },
+    {
+      "provider": "La Trobe University",
+      "field": "official_link",
+      "receipt_ids": [279738,279739],
+      "course_codes": ["106836H"]
+    }
+  ],
+  "new_admissions_by_ss_programme_control": 0
+}
