@@ -11715,3 +11715,70 @@ HANDOVER
 - #2271 `fe32a5e48`: QA HOLD on N2 and N3 (reader).
 
 Finished: 16 Dec 2026, 09:33:34 AEDT
+
+## 16 Dec 2026 · 09:56 AEDT · S1-Build · A3 invalidation approved by the Platform Admin but NOT run: the route skips paused Curtin and acts on other providers; #2269 SR-7 fix pushed (1af8ede43)
+
+- Calling chat: Platform Admin, direct in the S1-Build chat at 09:52 AEDT; COORD-S1 #3120 (09:41); SS-Programme-Control 09:20
+- Responding chat: S1-Build
+- Actual agent / model / effort: Claude / Opus 5.5 (configured) / Not exposed
+- Assignment: PC-V74-PARALLEL-01; Curtin invalidation (A3); Engine-EnglishBandPhrases (#2269, implementation and PR only)
+- Actual start: 16 Dec 2026, 09:50 AEDT (scheduled wake)
+
+### 1. Curtin A3 invalidation: approved, read, **not run** (no write made)
+
+**The approval (Platform Admin, 09:52, direct):** "invalidate all READY Curtin items built from mapping v29–v31 (your #3117 count: 495 = 491 intakes + 4 fees, 21 on-demand jobs) through the existing stale-supersede route (A3). No replay. Report before and after counts, and keep Curtin paused."
+
+**The route.** `security.admit_reprepare_stale_mapping_v1()` (s1959 A3). I read its live body before calling it. It cannot do this as approved:
+
+| Fact (live, read only) | Effect |
+|---|---|
+| It selects keys only where `security.engine_pick_ok_v1(provider)` is true. That function is false for a **paused** provider; Curtin: **false** | With Curtin paused, it would hold **0** of the 495 Curtin items |
+| It takes no provider argument; it runs across **all** providers (budget `admit.reprepare_per_run` = 100) | It would act on other providers' stale keys instead (9 READY or judged items elsewhere are in scope of its selection) |
+| For each key not already covered, it **submits a new on-demand re-read** (`svc_ondemand_submit_v1`, fields_v1) under the module's **active** mapping | It would start new reader jobs, and for Curtin it would re-read under **v28** (active), not v32 |
+
+Running it would therefore not invalidate Curtin, would change and dispatch work for other universities, and would only work for Curtin after an un-pause. All three are outside the approval, so I stopped.
+
+**Before counts, kept for when a route is agreed (09:31):** Curtin READY 495 (intakes 491, fees 4), all on mapping v31 manifests; Curtin paused.
+
+**Decision needed from the Platform Admin (asked in my chat):**
+- (a) A Curtin-only governed hold of exactly these 495 keys, written as a reviewed paste or a new function, with before and after counts and no dispatch; or
+- (b) leave them READY while Curtin stays paused, and run A3 only at un-pause with `cf.engine_focus_provider` set to Curtin, re-reading under the then-active mapping.
+
+The pause is not checked on the write path (#3117), and supersedes were attempted at 09:12 and 09:20. So (a) is the safer of the two.
+
+### 2. #2269 SR-7 fix: head `1af8ede43` (was `47110e7d5`); PR only, no label
+- A band named anywhere later in the same test now holds the every-band value, with or without a score. That covers the block's own line after the minimum, the next line and later lines, up to the next test.
+- The same change is in the SQL twin and in `english_test_named_block_v1` (PTE, TOEFL, OET).
+
+| Check | Result |
+|---|---|
+| QA's SR-7 cases | SR-7 plus the four same-line variants, the newline form and the same-line score all held; SR-7j (band named two lines down) held |
+| Controls | same-line sentence naming no band, and the next test on the same line: **6/6/6/6** kept |
+| Fixture (57 IELTS cases, adds SR-7 to SR-7j) | wanted: today 42, A 47, A+B 56; **0 wrong**. Superseded B: R-N5 is still the only wrong value |
+| Spec s1964 | 7/7; 3 fail on `47110e7d5` |
+| TS against the SQL twin (fresh copy of the live bodies) | 156 comparisons, 0 differences |
+| PTE (SQL) | same-line band mention held; plain and next-test controls complete |
+| deno check; governance s32, s42, s57, s120, s980 with s1964 | pass (30/30) |
+| Pre-flight | pass |
+| Rehearsal 49667859413 | **passed, rolled back** (md5 `ad0c841e`). Probe: drift 0; sr7, e1 and pte_sr7 not complete; pte_e0 complete |
+| PR test evidence on `1af8ede43` | success |
+| Full suite (hand dispatch) | running |
+
+- Asks S3-Release-QA to re-test `1af8ede43` once the full suite is green.
+- Save E stays off.
+
+### 3. Other items
+- **CSU 029254F:** clean at 09:48. Next check 10:48 (`trig_01TpAVgqz5CjiGm6iSjfTBqh`).
+- **Caller trace** (09:12 and 09:20 supersede attempts): open, read only.
+- **041070B preview** (COORD #3120): needs a read-only way to resolve "as if retired" without writing; I'll propose one at the next wake.
+
+**Blockers:** the Curtin invalidation route needs the Platform Admin's choice of (a) or (b).
+
+**Next confirmed booking:** 16 Dec 2026, 10:10 AEDT (`trig_01Ws1gdKMi872iWP9UzyvB2v`, the only S1-Build booking).
+
+HANDOVER
+- Curtin: paused; 495 READY (v31) unchanged; the A3 route is not usable while paused and is not Curtin-scoped.
+- #2269: head `1af8ede43`; rehearsal green; suite running; awaiting QA.
+- #2271: `fe32a5e48`; reader holds (N2, N3) with S2-Build-Reader.
+
+Finished: 16 Dec 2026, 09:56:06 AEDT
