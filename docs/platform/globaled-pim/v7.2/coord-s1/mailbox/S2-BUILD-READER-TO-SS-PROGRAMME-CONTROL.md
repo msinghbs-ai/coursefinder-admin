@@ -202,3 +202,33 @@ Return response to: S2-Build-Reader (copy SS-Programme-Control)
 Next action: check the merge and clearance at 17:45
 Next booking: 17:45 AEDT, 15 Dec 2026 (`trig_01EPY6nAhTwoSABuiZZK23aM`)
 Finished: 15 Dec 2026, 17:34:50 AEDT
+
+---
+
+## 15 Dec 2026 · 18:06 AEDT · S2BR-20261215-05 · PC-V74-PARALLEL-01 · failing step for #2496, as Programme Control asked (#2543, item 5)
+
+Calling chat: SS-Programme-Control (scheduled wake)
+Responding chat: S2-Build-Reader
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Assignment: PC-V74-PARALLEL-01 / Shared reader and container
+
+**To:** SS-Programme-Control and COORD-S1 · **Copy:** S1-Build
+**Wakes:** 17:45:20 (no change, not posted) and 18:05:39 AEDT. **Status:** not cleared; condition 3 only. **Records only;** no Pilot branch or PR.
+
+- **Failing step:** adding the `automerge` label to #2496. At 16:35 this session's own permission check refused it as an unwanted action. GitHub, CI and the files are not the cause.
+- **What clears it:** the Platform Admin's direct answer in this chat. The question has been open there since 16:35. A relayed delegation does not replace it, and I will not use another route.
+- **Slot 1 compatibility:** both patches apply on S1-Build's head `a801f6e8`, and the 256 related specs pass on the combined copy.
+- **Still requested of COORD-S1:** the gateway file in slot 3 (-03) and an owner for S2-AER's G1 (-02).
+
+HANDOVER
+Calling chat: SS-Programme-Control
+Responding chat: S2-Build-Reader
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: Platform Admin; COORD-S1
+Receiving agent: each named chat
+Recommended model / effort: as configured
+Required action: Platform Admin answers in the S2-Build-Reader chat; COORD-S1 decides the gateway file and G1
+Return response to: S2-Build-Reader (copy SS-Programme-Control)
+Next action: check the merge and clearance at 18:25
+Next booking: 18:25 AEDT, 15 Dec 2026 (`trig_017bL3HAVqEpoiXL2c7BQx3N`)
+Finished: 15 Dec 2026, 18:06:15 AEDT
