@@ -206,3 +206,9 @@ It gives, for fees and intakes: how many values are direct proof, report only an
 - A date that shares its line or column with another year is not direct proof (`(year)`), unless that year belongs to another whole date.
 - Hiding is read as a browser reads it: encoded letters and style comments are decoded first. A closed `details` or `dialog` is hidden; an open one is not.
 - **New fifth rule key, `all.note_patterns`** (entries `note=words`, shipped with no value): words elsewhere on a page that turn its values round, such as a correction or a superseded notice. They are words, so they are configuration and not code. A page that prints one is `(note)`. **With no list nothing is direct proof** (`(note_rule)`).
+
+## 17. Part 1d: first-year fees (added 16 Dec 2026, 10:49)
+`s1966-part1d.patch` applies on top of part 1c. No new rule key and no migration change.
+- A first-year fee is never direct proof of an annual one, and the reverse, even when a university's annual wording includes "first year".
+- **A university's lists must name `first_year`**, as a basis (`fees.period_patterns`: `first_year=…`) or as a fee meaning (`fees.fee_role_patterns`: `first_year=…`, which holds the fee). Without it no fee is direct proof (`(first_year_rule)`). S2-Fee's v3.1 lists already name it.
+- **Part 2:** leave `first_year` out of the accepted `fee_bases` until the writer keeps it as its own basis.
