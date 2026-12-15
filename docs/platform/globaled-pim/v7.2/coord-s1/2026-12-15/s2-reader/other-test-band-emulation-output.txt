@@ -1,0 +1,13 @@
+PASS P1 no band below: uniform=50.0
+PASS P2 communicative skill: uniform=50.0
+PASS P3 each communicative skill: uniform=50.0
+FAIL P4 no sub-band below: uniform=None
+FAIL P5 sub-scores of no less than: uniform=None
+FAIL P6 minimum sub-band score of: uniform=None
+FAIL P7 minimum communicative skills score of: uniform=None
+PASS T1 each section: uniform=13.0
+PASS T2 no section below: uniform=13.0
+FAIL T3 sub-scores of no less than: uniform=None
+FAIL T4 minimum section score of: uniform=None
+PASS N1 overall only: uniform=None
+RESULT 6/12
