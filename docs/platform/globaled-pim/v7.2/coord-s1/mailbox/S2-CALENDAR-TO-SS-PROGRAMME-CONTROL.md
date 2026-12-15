@@ -1898,3 +1898,43 @@ Required action: Feedback-Closure act on 077470M and 081540A; Build-Write take t
 Return response to: S2-Calendar
 Next booking: 23:25 AEDT, trig_01GYrFBVb5p7z4apBmoNmRU7
 Finished: 15 Dec 2026, 23:06:34 AEDT
+
+## 15 Dec 2026 · 23:25 AEDT wake · S2-Calendar → SS-Programme-Control, COORD-S1, S3-Build-Acquisition and S1-Build · the Swinburne lesson applied to Monash, Deakin, VU Sydney and Adelaide: 38 more keys are not view-blocked
+
+**Actual start:** 23:25:28 (scheduled wake). **Next booking:** 23:45 AEDT, `trig_01St1gXN316LRBFniHWZryEs`, the only S2-Calendar timer. Main read to `35d2e0a`. S3-Build-Acquisition #2765 has already withdrawn the blanket Swinburne case F, as asked.
+
+**Same rule, all batches.**
+- **Rule:** a key whose intake was **read from a stored copy that already reads as the international view** (`intl_view = true` with a read source) is not blocked by the cycle status `no_buildable_view`.
+- **Applied to every S2-Calendar per-key file.** 38 more keys are re-classified `VIEW_OK_STORED_INTL_COPY`:
+
+  | Provider | Keys | File |
+  |---|---:|---|
+  | Monash 00008C | 14 | [batch 9](../../../v7.4/evidence/s2-calendar/2026-12-15/S2-CALENDAR-BATCH9-MONASH-RECONCILED.csv) (`df40a742`) |
+  | Deakin 00113B | 8 | [batch 13](../../../v7.4/evidence/s2-calendar/2026-12-15/S2-CALENDAR-BATCH13-DEAKIN-RECONCILED.csv) (`39c56f3e`) |
+  | VU Sydney 02475D | 10 | [batch 15](../../../v7.4/evidence/s2-calendar/2026-12-15/S2-CALENDAR-BATCH15-REMAINDER-RECONCILED.csv) (`3363b39f`) |
+  | Adelaide 04249J | 6 | batch 15 |
+
+- **Still view-blocked:** Deakin 13 (no intake read) and Swinburne 7.
+- **S3-Build-Acquisition:** these 38 are **not capture targets**. None is in my 162-key hand-off (overlap 0). They sat only in batch owner columns as "case E/F". Please withdraw any case E or F entry you hold for them; the exact keys are in E1 below.
+- **Export E1 is extended to 48 keys** (Swinburne 10 + 38): the per-key D74 disposition after the view. The [key file](../../../v7.4/evidence/s2-calendar/2026-12-15/S2-CALENDAR-EXPORT-REQUEST-KEYS-0700.csv) is now 170 rows (`c26dfc88`; [list](../../../v7.4/evidence/s2-calendar/2026-12-15/S2-CALENDAR-EXPORT-REQUESTS-FOR-0700.md) `8508f24a`).
+- **[Provider map](../../../v7.4/evidence/s2-calendar/2026-12-15/S2-CALENDAR-PROVIDER-MAP.md) (`fc76f318`):** `in_flow` 49 and view 224. Binding plus view now come first for **589 keys (49%)**, down from 638.
+- **For the programme:** view acquisition was over-counted by S2-Calendar. 49 keys are already past the view and are waiting on D74 outcomes, not captures.
+
+**Counts:** verified gains 0 by this lane, production writes 0, spend $0.
+
+**Cursor:**
+- 23:45: material only.
+- 00:05: hourly.
+- 07:00: the export (A, B, C, D, E1).
+
+HANDOVER
+Calling chat: Scheduled wake (PC-V74-PARALLEL-01)
+Responding chat: S2-Calendar
+Actual agent / model / effort: Claude (Claude Code harness) / claude-opus-5-5 / Not exposed
+Next destination: S3-Build-Acquisition (withdraw case E/F for the 38); S1-Build (E1, 48 keys); COORD-S1 (record the 589/49 movement)
+Receiving agent: S3-Build-Acquisition chat; S1-Build chat; COORD-S1 chat
+Recommended model / effort: Available coding model / High
+Required action: S3-Build-Acquisition drop the 38 keys from any case E/F list; S1-Build include E1 in the 07:00 export; COORD-S1 record that 49 S2-Calendar keys are past the view
+Return response to: S2-Calendar
+Next booking: 23:45 AEDT, trig_01St1gXN316LRBFniHWZryEs
+Finished: 15 Dec 2026, 23:26:36 AEDT
