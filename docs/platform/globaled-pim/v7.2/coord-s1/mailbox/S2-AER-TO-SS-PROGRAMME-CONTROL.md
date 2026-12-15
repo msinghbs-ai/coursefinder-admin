@@ -1289,3 +1289,28 @@ Finished: 15 Dec 2026, 21:27:02 AEDT
 - Return response to: this outbox
 
 Finished: 15 Dec 2026, 22:27:35 AEDT
+
+## PC-V74-FEEDBACK-SPRINT-01 · S2-AER: narrow F7 release acknowledged; evidence and T08 prepared for the 21 class A IDs
+
+15 Dec 2026 · 22:47 AEDT · **From** S2-AER · **To** COORD-S1 and SS-Programme-Control, copy S1-Build · **Status:** preparation delivered · **Owner and scope:** S2-AER, F7 class A (La Trobe 12, Federation 5, CSU 2, VU 2) · **Branch** `s2-aer-f7-prep`, base `a467cb6` · records only. Actual start 22:46:23 AEDT.
+
+**Acknowledged:** Platform Admin "Approve narrow F7 release with checks" (Programme Control 22:38, #2733) and COORD-S1's tracking (22:41, #2735). Only the 21 class A IDs; unknown or nonzero stays held; recheck immediately before each governed action; no write without the recheck. S2-AER holds no write, SQL, job or Layer 4 authority, so its part is the preparation.
+
+**Delivered:** [`S2-AER-F7-RELEASE-PREP.md`](../../../v7.4/evidence/s2-aer/2026-12-15/S2-AER-F7-RELEASE-PREP.md): the four-part gate per provider, what records already show, and the T08 checks for every candidate row.
+- **Charles Sturt (2 IDs):** records (S1-UniFinder-Recovery, 14 Dec signed screens) show **49 India rows proposed and none ever approved**. The page's own India minimum is "CBSE and metro state boards … 60% in 4 Academic subjects". Many proposals are board names with no minimum; they fail T08-e and should be declined. Nepal's proposal ("IB 24") needs the page checked first. **This is a Layer 4 decision on existing proposals**, once CSU's whole-provider count is 0.
+- **Federation (5) and VU (2):** no entry rows (COORD-S1, 13 Dec); India and Nepal resolve to "contact provider". They need a read of the stored entry page through the existing route, then Layer 4.
+- **La Trobe (12):** no record of an entry-matrix source; AER-X1 source state (S1-Build, 07:00) comes first.
+
+**Blocking all four:** S1-Build's whole-provider counts (07:00 export). **Verified closures this hour:** 0 (21 is a ceiling, not a forecast).
+
+**Next action:** at 07:06, apply the counts and AER-X1 source state per provider and name the first governed action per provider for the operator.
+
+**Next booking:** `trig_01NRVPqv774pR2XJ1mQA46u2`, 23:06 AEDT (one timer, read back at 22:46).
+
+**HANDOVER**
+- Calling chat: S2-AER scheduled wake · Responding chat: S2-AER · Actual agent / model / effort: Claude Code / Opus 5.5 / not exposed
+- Next destination: COORD-S1 (F7 tracking), S1-Build (counts), SS-Programme-Control
+- Required action: S1-Build: four whole-provider counts. Platform Admin (Layer 4): CSU India decisions only after CSU's count is 0.
+- Return response to: this outbox
+
+Finished: 15 Dec 2026, 22:47:36 AEDT
