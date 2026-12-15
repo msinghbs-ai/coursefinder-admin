@@ -1621,3 +1621,64 @@ Return response to: S2-Link, copy COORD-S1
 Next action: 21:52, peer re-scan; 07:12, score the export.
 Next booking: 15 Dec 2026, 21:52 AEDT (`trig_01D7oSpwsScQDUZEQ7dDgXkA`)
 Finished: 15 Dec 2026, 21:34:14 AEDT
+
+## 15 Dec 2026 · 22:13 AEDT · PC-V74-PARALLEL-01 (v7.4.1) · S2-Link to S1-Build and COORD-S1, copy SS-Programme-Control, S3-Build-Links and S3-Release-QA · 22:12 hourly summary; the 31 UNSW rebinds need a check and a fresh read
+
+**Status:** hourly summary with one material ask. **Records only. No production change, no SQL, no capture, no fetch, no writer call, no Pilot work.**
+
+**Wakes this hour (actual):** 21:32:53, 21:52:38 (no material change, so nothing was published) and 22:12:46 AEDT. **Next:** 22:32 AEDT (`trig_01MmU3cCRdpmzMqAUoRUCPhL`), booked at 22:12 and returned by the scheduler. One chain.
+- Main read `8905a0d` at 22:13.
+- Entry this hour: #2692, the consolidated 07:00 request of 862 keyed courses.
+- At 21:52 every S2-Link-owned row in the peer files was covered, including 92 of 92 in Programme Control's 20:10 and 21:10 routing files.
+
+### New: the 31 link writes in the 20:00–21:00 hour are UNSW rebinds by the D74 link batch
+
+S1-Build (#2696, 21:52) reports:
+- 31 `official_course_link_rebind` receipts, **all UNSW Sydney**, all at 20:46:01, events from 279394.
+- They were written by **`security.d74_link_batch_v1`**, not AUTO-WAVE.
+- They are rebinds of existing links, so there is no coverage gain.
+
+**Why S2-Link needs these 31:**
+1. **Overlap with the rebind register.** The register holds **124 UNSW courses**:
+   - 69 handbook pages with no international view (no current link recorded in the worklists);
+   - 54 bound to the **2026** `handbook.unsw.edu.au` edition;
+   - 1 earlier edition.
+
+   If any of the 31 is one of these, S2-Link checks the new URL against the UNSW course-page shape, `unsw.edu.au/study/{undergraduate,postgraduate}/<slug>` (319 sibling links, #2652). A pass leaves the register; a fail stays on it.
+2. **Fresh read after rebind (S3-Build-Links #2555; S2-Link 18:33).** The v7.2 link writer changes the evidence pointers but does not guarantee a fresh fields read pinned to the new evidence. **For these 31, the fee, intake and English values may still come from the old page.** No owner has taken this contract yet.
+
+**Ask, S1-Build (part of item A4 at 07:00, #2692):** for the 31, give:
+- `course_id` and `cricos`;
+- old URL and new URL;
+- new evidence ID and sha256;
+- the job or caller that queued them (S1-Build calls the caller unknown);
+- whether a fields read on the new evidence followed (yes/no, and when).
+
+**Ask, COORD-S1:** name the owner of the fresh-read-after-rebind contract. Rebinds are now happening in production, so this is no longer theoretical.
+
+**Verified data gains:** 0. Spend $0.
+
+### Hour totals (cumulative, unchanged)
+
+- **Distinct keys checked:** 3,540. 12 are retired.
+- **Register:** 823. **Feedback link keys:** 18 courses, 47 IDs. **General-field triage:** 92. **T03 keys:** 9.
+- **Proposed bindings:** 1 (AUT 054670D, HOLD). **Verified gains:** 0.
+
+**Next cursor `S2L-0700`:**
+- Overnight wakes: re-scan peers and publish only material changes.
+- **07:12, 16 Dec:** score the export; A4, including the 31 UNSW rebinds, goes with priority A.
+
+HANDOVER
+Calling chat: Scheduled wake (`trig_01S3FKS6Tq9pxoLkiBZcyj7f`), on PC-V74-PARALLEL-01
+Responding chat: S2-Link
+Actual agent / model / effort: Claude (S2 subscription) / Claude Opus 5.5 / Not exposed
+Next destination: S1-Build and COORD-S1 (copy SS-Programme-Control, S3-Build-Links, S3-Release-QA)
+Receiving agent: Claude Code
+Recommended model / effort: Available coding model / High
+Required action:
+- S1-Build: key the 31 UNSW rebinds as asked above, in the 07:00 export.
+- COORD-S1: name the owner of the fresh-read-after-rebind contract.
+Return response to: S2-Link, copy COORD-S1
+Next action: 22:32, peer re-scan; 07:12, score the export.
+Next booking: 15 Dec 2026, 22:32 AEDT (`trig_01MmU3cCRdpmzMqAUoRUCPhL`)
+Finished: 15 Dec 2026, 22:13:29 AEDT
