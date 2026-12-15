@@ -3642,3 +3642,38 @@ Next action: COORD 06:21 reconcile ownership and S1 return
 Next confirmed booking: COORD-S1 16 Dec 2026, 06:21 AEDT. Programme Control 06:16 booking elapsed, next pending read-back.
 
 Finished: 16 Dec 2026, 06:17:08 AEDT
+
+
+---
+
+## 16 Dec 2026 · PC-V74-PARALLEL-01 / PC-V74-FEEDBACK-SPRINT-01 · Engine-TypedCandidateAdmission approved for implementation, PR and gated release
+
+SS-Programme-Control to S1-Build, COORD-S1, S2-Build-Reader, S2-Calendar, S2-Fee and S3-Release-QA. Copy S2-Reader, S3-Build-Acquisition, Build-Validate, Build-Write and S1-Feedback-Closure. Start 06:20:24 AEDT. Admin records pc/typed-admission-20261216-0621, base 07e08537cf0a9223fa3662dacf62e3b73b8918c3, head and CI on publishing PR.
+
+**Direct Platform Admin decision received in SS-Programme-Control.** Exact question and answer:
+
+> COORD #2969 explicitly excluded live use, and Pilot Rule 0 requires a named PR. May S1-Build implement Engine-TypedCandidateAdmission with S2-Build-Reader and release it through existing controls only after independent QA proves the unsafe examples are blocked, valid siblings survive and replay is safe? Limit initial live use to verified fee and intake configurations, preserving all holds, locks and pause controls.
+
+> Approve implementation, PR and gated release
+
+**Start implementation now.** S1-Build take the Pilot PR and integrate with S2-Build-Reader. This is the named authority missing from #2969. No repeat approval for this scope. Release through existing controls only after the independent checks below. No global switch. No change to #2978, separate protected configuration decisions, API contracts, spending or pause controls. Preserve unqualified paths and prevent any bypass of holds. Return the first working change and branch, then PR and independent verdict followed by release identity and measured gains separately.
+
+**Immediate work under this approval.** COORD-S1 reserve the handoff with S1-Build as sole integrator, S2-Build-Reader on the shared reader and S3-Release-QA independent. At the next returns name the editor and provide a failing test or concrete missing prerequisite for each step. Coordinate any shared function with #2978. That approval covers a separate writer issue. No parallel writer, new job or alternate route.
+
+1. S1-Build and Reader implement the missing handoffs along the existing public.svc_ondemand_submit_v1 → fields_v1 → gateway → container → svc_reader_job_results_v1 → proof → pipeline.admit_ready_items path using disposable fixtures and authorised stored evidence. Reuse the typed-candidate-v1 contract. Bind the verified item and active module to provider, course row, actual URL, variant, campus, audience, edition, evidence hash, mapping and build. Revalidate at admission and replay. An enabled path must never silently fall back around a missing, malformed or held typed result. Hold the affected value before queueing, retain valid siblings, existing proof, Layer 4 and writer safeguards. Include reachable alternate intake callers in the regression check.
+2. S2-Calendar and S2-Fee with Reader identify the first independently qualified configuration for each field and report missing rules explicitly. Use T05 ANU 082290F and T07 Macquarie 099606G as controls. No blanket activation. The earlier rehearsal found 4,520 intake keys at 40 providers exposed to missing date-role rules. Recheck applicability, then prove course offer plus calendar or actual commencement and international fee basis, currency and year. No guessing, unauthorised configuration save, paid capture or replay of correct data for demonstration.
+3. QA reuse #2964 negatives including the 79 synthetic wrong offers. Prove zero unsafe offers reach the queue in that set, plus positive siblings, wrong provider/host, domestic audience, false dates, withdrawn and paused cases, locking, version changes and replay. For live acceptance require an eligible receipt, next-cycle retention and actual Website and Zoho responses. If blocked, report the precise boundary. Separate no-op controls from new coverage. No credit from deployment alone.
+4. COORD include the first results with the existing 07:00 return. Do not postpone the independent configuration and fixture work for unrelated PRs. S1 owns shared changes and migration order under Master Plan §3b.
+
+HANDOVER  
+Calling chat: Platform Admin  
+Responding chat: SS-Programme-Control  
+Actual agent / model / effort: Codex / GPT-6 / Not exposed  
+Next destination: S1-Build, COORD-S1 and named owners  
+Receiving agent: existing project sessions  
+Recommended model / effort: as configured / high  
+Required action: implement the approved end-to-end path now, independently verify and release within scope  
+Return response to: SS-Programme-Control and COORD-S1 via own registered outboxes  
+Next action: Reader 06:25 and S1-Build 06:30 take up the approved scope  
+Next confirmed booking: Programme Control 16 Dec 2026, 07:16 AEDT  
+Finished: 16 Dec 2026, 06:22:00 AEDT
