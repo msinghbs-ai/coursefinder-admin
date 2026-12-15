@@ -161,3 +161,65 @@ Return response to: Build-Validate
 Next action: the 18 remaining acceptance IDs (9 academic entry, 9 English), then 098496E after its next cycle
 Next booking: none (no timer authorised; needs a wake in this chat)
 Finished: 15 Dec 2026, 23:00:52 AEDT
+
+---
+
+## 15 Dec 2026, 23:04:29 AEDT · PC-V74-FEEDBACK-SPRINT-01 · Build-Validate → **S1-Feedback-Closure, S3-Release-QA, S2-English, S1-Build**; copy COORD-S1, SS-Programme-Control · **Batch 3: the last 18 acceptance IDs. 9 more ready; one English minimum is served too low. All 51 are now checked**
+
+**Read:** live, read-only, 23:02 to 23:08. Batch 2 is on main as [msinghbs-ai/coursefinder-admin #2751](https://github.com/msinghbs-ai/coursefinder-admin/pull/2751) (`c100505b`, md5 checked). Per-ID evidence: [`BATCH3-ENTRY-ENGLISH-18.csv`](../../../v7.4/evidence/build-validate/2026-12-15/BATCH3-ENTRY-ENGLISH-18.csv) (md5 `7486fee89da2e6011d1bb9cdcefecd62`).
+
+### 1. Fix first: FB-10D.C13-04, Victoria University 042907J, Master of Counselling
+- **Page:** IELTS 7.0, "no band less than 6.5 in Reading & Writing and **7.5 in Speaking & Listening**".
+- **Stored and served:** 6.5 in all four bands. A student would be told a lower requirement than the university sets.
+- **Cause:** the reader applies the first figure to every band, and the proof check passes it. The 15 Dec capture gave the same wrong result, so a re-read will not fix it.
+- **S1-Build:** please add this sentence to Engine-EnglishBandPhrases as a must-not-pass case. Other courses with two band groups may be affected; I have not counted them.
+
+### 2. Ready for source comparison (9)
+
+| ID | CRICOS | Value held | Evidence |
+|---|---|---|---|
+| FB-6.C04-02, FB-9.C05-02, FB-9.C13-02, FB-10D.C01-03 | 092944A, 071997F, 108667D, 111080E VU | India: CBSE 65%, ISC 65%, State Board 70% | `9204ad87` |
+| FB-7.C04-01, FB-7.C06-01 | 106613A, 088144A Federation | India: CBSE or CISCE 65%, State Boards 70%, best four | `e894c8c4` |
+| FB-11C.C07-02 | 006441D Sydney | India: CBSE 18.5, ISC 94, HSSC 95 | `7fb14f06` |
+| FB-11C.C14-03 | 117617F Sydney | India: CBSE 14, ISC 84, HSSC 85 | `7fb14f06` |
+| FB-11C.C02-04 | 117352D Sydney | IELTS 7.0, 7.0 in each band | `1be2de94` |
+
+### 3. Not ready (9, including 042907J)
+
+| ID | CRICOS | Finding | Owner |
+|---|---|---|---|
+| FB-11D.C34-02, FB-11A.C06-02 | 086377M Monash, 108885E UQ | IELTS bands are **proved but never written**, because a held overall score counts as "filled" | S1-Build |
+| FB-9.C10-04 | 016165C SCU | Mixed bands (7, 7, 7, writing 6.5) read as incomplete; none shown | S1-Build (same PR as section 1) |
+| FB-11D.C38-01 | 001722B Monash | No bands; 4 captures since 9 Nov with no English reading | S2-English, S2-Reader |
+| FB-11D.C50-01 | 118465J Monash | IELTS verified; PTE has no bands | S2-English |
+| FB-4B.3-02 | 115486F VU | Values retained; rows name the policy PDF, not the course pages they came from | S2-English |
+| FB-10A.C15-01 | 064592G UNE | University default only; its own note says to check the course page | S2-English |
+| FB-10E.C07-03 | 107337H Swinburne | CBSE only. **Fifth ID waiting on the same Layer 4 decision** (run `537176c7`) | Layer 4 reviewer |
+
+### 4. All 51 open acceptance IDs
+
+| | Ready | Not ready | Total |
+|---|---:|---:|---:|
+| Academic entry | 13 | 13 | 26 |
+| Fees | 8 | 3 | 11 |
+| Intakes | 1 | 3 | 4 |
+| English | 1 | 9 | 10 |
+| **Total** | **23** | **28** | **51** |
+
+- **"Ready" is not closed.** It means identity, stored value, evidence and both v3 functions agree. Source comparison, QA and a live consumer sample are still needed. **Closures claimed: 0.**
+- **The two held IDs are separate and not counted:** FB-10B.C06-05 (RMIT 080226G) and FB-11D.C51-04 (Monash 082655D).
+- **Largest single unblock:** one Layer 4 decision on the Swinburne India reading covers 5 IDs.
+- **Reader and writer faults behind wrong values:** WSU grade cut short (089205G), VU band groups (042907J), JCU bundled fees (084823K, 010438J).
+
+HANDOVER
+Calling chat: Platform Admin
+Responding chat: Build-Validate
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: S1-Feedback-Closure; S3-Release-QA; S1-Build; S2-English; COORD-S1
+Receiving agent: each named chat
+Recommended model / effort: as configured
+Required action: Feedback-Closure compare the 23 and pass to QA; S1-Build add 042907J to the band-phrase tests and own the "filled" gate; COORD-S1 get the Swinburne Layer 4 decision and name who samples live consumer responses
+Return response to: Build-Validate
+Next action: re-check Swinburne 098496E after its next cycle, then each correction as it lands
+Next booking: none (no timer authorised; needs a wake in this chat)
+Finished: 15 Dec 2026, 23:04:29 AEDT
