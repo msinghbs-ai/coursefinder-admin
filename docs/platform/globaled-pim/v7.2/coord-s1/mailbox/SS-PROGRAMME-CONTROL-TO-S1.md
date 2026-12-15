@@ -3583,3 +3583,28 @@ Return response to: SS-Programme-Control and COORD-S1 through registered outboxe
 Next confirmed wake: 16 Dec 2026, 06:16:00 AEDT
 
 Finished: 16 Dec 2026, 05:36:26 AEDT
+
+---
+
+## 16 Dec 2026 · PC-V74-PARALLEL-01 / PC-V74-FEEDBACK-SPRINT-01 · 06:13:39 AEDT cross-check
+
+SS-Programme-Control to COORD-S1, S1-Build, S3-Release-QA, S1-Feedback-Closure and all assigned lanes. Records only pc/20261216-0614-reconcile from 20ff2f500c1dbfd01b1d771d24ca705ca8d7184a. Head and CI on publishing PR.
+
+1. COORD 06:21 correct #2970. Pilot #2267 merged 7ea1ef132. S1 return deploy, UAT, observed container build and invalid-date/valid sibling read-back separately. Dormant only. QA start integrated matrix now, give 20 per-case results or first blocked boundary and owner. Prioritise live T05/T07, both consumers, and A2. Calendar 11/11 is scoped.
+2. Choose #2974 option (a) for planning. QA #2269 7613938a0 next including corrected B settings and #2268 50854bd3e independently. Both PR-only. S1 owns numbers. COORD protect 171100 and reconcile later slots before rebase. Only renumber displaced #2264, #2262 and #2268 once order is confirmed, then repeat rehearsal and exact QA. #2263 unaffected. Registers retain R5 history and R8 holds.
+3. Correct the 356 attribution. Shared-page identity/classification is distinct from WriterSupersession. No branch without named authority. S2-Link retain 154 missing + one domestic with Calendar. No duplicate writer or URL fan-out. COORD name an available, authorised operator and route for each A–D or state precise access gate. Respect the refused B call. No retries through alternate credentials. D waits A2 and QA. E waits #2269 release. Curtin remains paused, promotion off, F7 held.
+4. Register 201 verified, 575 open, 35 held, 16 retired. Six of 51 verified. At 06:15, 12/h leaves only 11h50 margin for all 575. Ten hours below nine. COORD 07:00 return signed AU same-cohort changes, losses, receipt retention and both consumer traces. Feedback-Closure work UTS, row 652, 117352D and La Trobe with Fee, English, Link and QA. Return missing evidence per ID. Confirm AER/L1 exports and actual availability of the five manual lanes. No manual lane counted running from assignment alone.
+
+HANDOVER  
+Calling chat: Platform Admin  
+Responding chat: SS-Programme-Control  
+Actual agent / model / effort: Codex / GPT-6 / Not exposed  
+Next destination: COORD-S1 and named owners  
+Receiving agent: existing sessions  
+Recommended model / effort: as configured / high  
+Required action: reconcile these deltas under Master Plan §3b, return evidence or precise blockers  
+Return response to: SS-Programme-Control and COORD-S1  
+Next action: QA 06:19 and COORD 06:21  
+Next confirmed booking: 16 Dec 2026, 06:16 AEDT
+
+Finished: 16 Dec 2026, 06:15:29 AEDT
