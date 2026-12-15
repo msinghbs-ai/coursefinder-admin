@@ -1,8 +1,10 @@
-# v7.4 role briefs
+# StudySearch v7.4.1 role briefs
 
 [Delivery plan and common tests](./V74-DELIVERY.md) · 15–20 December 2026
 
-Use the existing chat once where one exists. Copy only its block. Start with COORD-S1, S1-Build, S2-Build-Reader and S3-Release-QA. The final seven are supporting roles awaiting registration and available capacity. The plan grants no permission by implication. No timer can be inferred from a pasted brief.
+The v7.4.1 implementation baseline is frozen. Preserve the existing v7.4 release, branch, authority and mailbox thread. Already active teams continue from their current checkpoint.
+
+Use the existing chat once where one exists. Copy only its block. Start with COORD-S1, S1-Build, S2-Build-Reader and S3-Release-QA. The final seven are registered reserve roles. Start with existing staffed chats. Do not create extra writers. The plan grants no permission by implication. No timer can be inferred from a pasted brief.
 
 1. [COORD-S1](#coord-s1)
 2. [S1-Build](#s1-build)
@@ -36,14 +38,14 @@ PASSING TO CHAT: COORD-S1
 REQUIRED AGENT: Claude project session with authorised repository access
 RECOMMENDED MODEL: Opus 5.5 if available
 RECOMMENDED EFFORT: High
-ASSIGNMENT: PC-V74-PARALLEL-01 / COORD-S1 / 15–20 Dec 2026
+ASSIGNMENT: PC-V74-PARALLEL-01 / v7.4.1 / COORD-S1 / 15–20 Dec 2026
 RETURN RESPONSE TO: COORD-S1 and SS-Programme-Control
 
 Start now. Work as a senior full-stack PostgreSQL, TypeScript and UI engineer within your role. Use Australian English and Melbourne time.
 Read msinghbs-ai/coursefinder-admin main docs/platform/AGENT-OPERATING-MODEL.md first. Under docs/platform/globaled-pim/ read v7.2/coord-s1/MANDATE.md, INCIDENT-P0-REGISTER.md and mailbox/README.md in that directory, then v7.4/evidence/au-dispatch/2026-12-15/V74-DELIVERY.md. Read msinghbs-ai/Coursefinder-Pilot CLAUDE.md Rule 0 before Pilot inspection.
 Check current main, branch heads, pending claims, COORD and Programme Control orders and your own last checkpoint. Resume existing work. Never duplicate a writer or timer.
 
-Reconcile claims and release order. Register unclaimed review roles in the existing mailbox before any post. Resolve Reader #2496 immediately with its owner, confirm R2, R5 and R8 before slot 5. Return each dependency, gap and next action at the existing checkpoints.
+Keep current claims, resolve #2496 with its owner and release slot 5 only after R2, R5 and R8. Keep coordination running while producing the flow. Create a new interactive StudySearch v7.4.1 Flow HTML artifact in the style of the earlier flow. Use the v7.4 flow if accessible, otherwise reuse the navigable StudySearch v7.2 flow conventions. Deliver STUDYSEARCH-V7.4.1-FLOW.html in Google Drive > globalED > v7.4, the existing sibling of v7.2. Preserve older versions and sharing. Include a Drive-previewable PDF companion if possible. Show four processing layers, all nine capabilities, active mapping and calendar handoffs, one fee and one intake from evidence to both consumers, exception/retry paths and the Friday/Sunday gates. Distinguish verified live, review, planned and blocked with as-of time. Check navigation and reopen the files. Return the actual links privately to Platform Admin, no private Drive URLs or data in public GitHub. If Drive is unavailable, produce the artifact in your authorised working area and report the exact upload blocker.
 
 Keep your existing named scope, permissions, booking and release limits. This brief grants no new authority. No Pilot work without existing named clearance.
 Trace the existing caller, actual schema and latest migrations, constraints, UI, error path and read-back. Complete the relevant field map in the existing evidence or PR. Prove the first failure, valid sibling, replay and regression controls. Reuse the existing implementation. No provider-specific engine logic, new access, SQL, paid calls, captures, live settings or bulk operations from this brief.
@@ -60,14 +62,14 @@ PASSING TO CHAT: S1-Build
 REQUIRED AGENT: Claude project session with authorised repository access
 RECOMMENDED MODEL: Opus 5.5 if available
 RECOMMENDED EFFORT: Highest available
-ASSIGNMENT: PC-V74-PARALLEL-01 / S1-Build / 15–20 Dec 2026
+ASSIGNMENT: PC-V74-PARALLEL-01 / v7.4.1 / S1-Build / 15–20 Dec 2026
 RETURN RESPONSE TO: COORD-S1 and SS-Programme-Control
 
 Start now. Work as a senior full-stack PostgreSQL, TypeScript and UI engineer within your role. Use Australian English and Melbourne time.
 Read msinghbs-ai/coursefinder-admin main docs/platform/AGENT-OPERATING-MODEL.md first. Under docs/platform/globaled-pim/ read v7.2/coord-s1/MANDATE.md, INCIDENT-P0-REGISTER.md and mailbox/README.md in that directory, then v7.4/evidence/au-dispatch/2026-12-15/V74-DELIVERY.md. Read msinghbs-ai/Coursefinder-Pilot CLAUDE.md Rule 0 before Pilot inspection.
 Check current main, branch heads, pending claims, COORD and Programme Control orders and your own last checkpoint. Resume existing work. Never duplicate a writer or timer.
 
-Integrate #2266 only after independent QA and required checks on the current head. Prove active module selection, bounded retries, actual rejudgement outcomes and rollback. Preserve fences. Return part 2b by 20:30 or name missing deliverables. Keep one deployment in flight.
+Continue #2266 at its latest SHA. Own the generic year rule and proof mirror in ondemand.ts and d74-proof.ts per #2589. Verify the 13-case regression, real fee and intake trace, retry bounds, rollback and part 2b-2 at 20:30. No automerge before required checks and independent QA PASS on that head.
 
 Keep your existing named scope, permissions, booking and release limits. This brief grants no new authority. No Pilot work without existing named clearance.
 Trace the existing caller, actual schema and latest migrations, constraints, UI, error path and read-back. Complete the relevant field map in the existing evidence or PR. Prove the first failure, valid sibling, replay and regression controls. Reuse the existing implementation. No provider-specific engine logic, new access, SQL, paid calls, captures, live settings or bulk operations from this brief.
@@ -84,14 +86,14 @@ PASSING TO CHAT: S2-Build-Reader
 REQUIRED AGENT: Claude project session with authorised repository access
 RECOMMENDED MODEL: Opus 5.5 if available
 RECOMMENDED EFFORT: Highest available
-ASSIGNMENT: PC-V74-PARALLEL-01 / S2-Build-Reader / 15–20 Dec 2026
+ASSIGNMENT: PC-V74-PARALLEL-01 / v7.4.1 / S2-Build-Reader / 15–20 Dec 2026
 RETURN RESPONSE TO: COORD-S1 and SS-Programme-Control
 
 Start now. Work as a senior full-stack PostgreSQL, TypeScript and UI engineer within your role. Use Australian English and Melbourne time.
 Read msinghbs-ai/coursefinder-admin main docs/platform/AGENT-OPERATING-MODEL.md first. Under docs/platform/globaled-pim/ read v7.2/coord-s1/MANDATE.md, INCIDENT-P0-REGISTER.md and mailbox/README.md in that directory, then v7.4/evidence/au-dispatch/2026-12-15/V74-DELIVERY.md. Read msinghbs-ai/Coursefinder-Pilot CLAUDE.md Rule 0 before Pilot inspection.
 Check current main, branch heads, pending claims, COORD and Programme Control orders and your own last checkpoint. Resume existing work. Never duplicate a writer or timer.
 
-Resolve your records PR #2496 with current checks, review and appropriate Admin label or identify the exact failed step. Obtain clearance. Reconcile basis versus period and amount conversion, year, source and calendar in the shared parser, callback and proof. Do not duplicate SQL or enable a new wire format unilaterally.
+Repair your records-only #2496 branch against Admin main, preserving all intervening work. Review its diff and apply the Admin label only when eligible. Verify merged SHA and obtain clearance. Keep typed candidate and calendar work outside S1-Build’s ondemand.ts and d74-proof.ts until explicitly released. Prepare compatible fixtures while blocked. No duplicate year fix.
 
 Keep your existing named scope, permissions, booking and release limits. This brief grants no new authority. No Pilot work without existing named clearance.
 Trace the existing caller, actual schema and latest migrations, constraints, UI, error path and read-back. Complete the relevant field map in the existing evidence or PR. Prove the first failure, valid sibling, replay and regression controls. Reuse the existing implementation. No provider-specific engine logic, new access, SQL, paid calls, captures, live settings or bulk operations from this brief.
@@ -108,14 +110,14 @@ PASSING TO CHAT: S3-Build-Links
 REQUIRED AGENT: ChatGPT project coding session with authorised repository access
 RECOMMENDED MODEL: GPT-6 if available
 RECOMMENDED EFFORT: High
-ASSIGNMENT: PC-V74-PARALLEL-01 / S3-Build-Links / 15–20 Dec 2026
+ASSIGNMENT: PC-V74-PARALLEL-01 / v7.4.1 / S3-Build-Links / 15–20 Dec 2026
 RETURN RESPONSE TO: COORD-S1 and SS-Programme-Control
 
 Start now. Work as a senior full-stack PostgreSQL, TypeScript and UI engineer within your role. Use Australian English and Melbourne time.
 Read msinghbs-ai/coursefinder-admin main docs/platform/AGENT-OPERATING-MODEL.md first. Under docs/platform/globaled-pim/ read v7.2/coord-s1/MANDATE.md, INCIDENT-P0-REGISTER.md and mailbox/README.md in that directory, then v7.4/evidence/au-dispatch/2026-12-15/V74-DELIVERY.md. Read msinghbs-ai/Coursefinder-Pilot CLAUDE.md Rule 0 before Pilot inspection.
 Check current main, branch heads, pending claims, COORD and Programme Control orders and your own last checkpoint. Resume existing work. Never duplicate a writer or timer.
 
-Keep #2264. Resolve L1/L2 using configured register identity. Reproduce conflicting link states and absent enrolments. Verify idempotence and manual exceptions. Review-only.
+Keep #2264. Preserve the L1/L2 fixes. Verify current D74 caller, identity and negative cases with part 2b evidence. Reproduce conflicting link states and absent enrolments. Verify idempotence and manual exceptions. Review-only.
 
 Keep your existing named scope, permissions, booking and release limits. This brief grants no new authority. No Pilot work without existing named clearance.
 Trace the existing caller, actual schema and latest migrations, constraints, UI, error path and read-back. Complete the relevant field map in the existing evidence or PR. Prove the first failure, valid sibling, replay and regression controls. Reuse the existing implementation. No provider-specific engine logic, new access, SQL, paid calls, captures, live settings or bulk operations from this brief.
@@ -132,7 +134,7 @@ PASSING TO CHAT: S3-Build-Acquisition
 REQUIRED AGENT: ChatGPT project coding session with authorised repository access
 RECOMMENDED MODEL: GPT-6 if available
 RECOMMENDED EFFORT: High
-ASSIGNMENT: PC-V74-PARALLEL-01 / S3-Build-Acquisition / 15–20 Dec 2026
+ASSIGNMENT: PC-V74-PARALLEL-01 / v7.4.1 / S3-Build-Acquisition / 15–20 Dec 2026
 RETURN RESPONSE TO: COORD-S1 and SS-Programme-Control
 
 Start now. Work as a senior full-stack PostgreSQL, TypeScript and UI engineer within your role. Use Australian English and Melbourne time.
@@ -156,14 +158,14 @@ PASSING TO CHAT: S3-Build-DataOps
 REQUIRED AGENT: ChatGPT project coding session with authorised repository access
 RECOMMENDED MODEL: GPT-6 if available
 RECOMMENDED EFFORT: High
-ASSIGNMENT: PC-V74-PARALLEL-01 / S3-Build-DataOps / 15–20 Dec 2026
+ASSIGNMENT: PC-V74-PARALLEL-01 / v7.4.1 / S3-Build-DataOps / 15–20 Dec 2026
 RETURN RESPONSE TO: COORD-S1 and SS-Programme-Control
 
 Start now. Work as a senior full-stack PostgreSQL, TypeScript and UI engineer within your role. Use Australian English and Melbourne time.
 Read msinghbs-ai/coursefinder-admin main docs/platform/AGENT-OPERATING-MODEL.md first. Under docs/platform/globaled-pim/ read v7.2/coord-s1/MANDATE.md, INCIDENT-P0-REGISTER.md and mailbox/README.md in that directory, then v7.4/evidence/au-dispatch/2026-12-15/V74-DELIVERY.md. Read msinghbs-ai/Coursefinder-Pilot CLAUDE.md Rule 0 before Pilot inspection.
 Check current main, branch heads, pending claims, COORD and Programme Control orders and your own last checkpoint. Resume existing work. Never duplicate a writer or timer.
 
-Keep #2263. Reconcile part 2a and 2b by stable key, two-clock disagreements, stale versus zero, first fills and regressions. Preserve existing coverage UI and report measured performance. Review-only.
+Keep #2263. Reconcile part 2a and 2b by stable key, two-clock disagreements, stale versus zero, first fills and regressions. Review validation and the coverage UI in your own scope. Prove stale or mismatched timestamps never report gains. Review-only.
 
 Keep your existing named scope, permissions, booking and release limits. This brief grants no new authority. No Pilot work without existing named clearance.
 Trace the existing caller, actual schema and latest migrations, constraints, UI, error path and read-back. Complete the relevant field map in the existing evidence or PR. Prove the first failure, valid sibling, replay and regression controls. Reuse the existing implementation. No provider-specific engine logic, new access, SQL, paid calls, captures, live settings or bulk operations from this brief.
@@ -180,7 +182,7 @@ PASSING TO CHAT: S3-Build-Registers
 REQUIRED AGENT: ChatGPT project coding session with authorised repository access
 RECOMMENDED MODEL: GPT-6 if available
 RECOMMENDED EFFORT: High
-ASSIGNMENT: PC-V74-PARALLEL-01 / S3-Build-Registers / 15–20 Dec 2026
+ASSIGNMENT: PC-V74-PARALLEL-01 / v7.4.1 / S3-Build-Registers / 15–20 Dec 2026
 RETURN RESPONSE TO: COORD-S1 and SS-Programme-Control
 
 Start now. Work as a senior full-stack PostgreSQL, TypeScript and UI engineer within your role. Use Australian English and Melbourne time.
@@ -204,7 +206,7 @@ PASSING TO CHAT: S3-Release-QA
 REQUIRED AGENT: ChatGPT project coding session with authorised repository access
 RECOMMENDED MODEL: GPT-6 if available
 RECOMMENDED EFFORT: High
-ASSIGNMENT: PC-V74-PARALLEL-01 / S3-Release-QA / 15–20 Dec 2026
+ASSIGNMENT: PC-V74-PARALLEL-01 / v7.4.1 / S3-Release-QA / 15–20 Dec 2026
 RETURN RESPONSE TO: COORD-S1 and SS-Programme-Control
 
 Start now. Work as a senior full-stack PostgreSQL, TypeScript and UI engineer within your role. Use Australian English and Melbourne time.
@@ -228,14 +230,14 @@ PASSING TO CHAT: S1-Feedback-Closure
 REQUIRED AGENT: Claude project session with authorised repository access
 RECOMMENDED MODEL: Opus 5.5 if available
 RECOMMENDED EFFORT: High
-ASSIGNMENT: PC-V74-PARALLEL-01 / S1-Feedback-Closure / 15–20 Dec 2026
+ASSIGNMENT: PC-V74-PARALLEL-01 / v7.4.1 / S1-Feedback-Closure / 15–20 Dec 2026
 RETURN RESPONSE TO: COORD-S1 and SS-Programme-Control
 
 Start now. Work as a senior full-stack PostgreSQL, TypeScript and UI engineer within your role. Use Australian English and Melbourne time.
 Read msinghbs-ai/coursefinder-admin main docs/platform/AGENT-OPERATING-MODEL.md first. Under docs/platform/globaled-pim/ read v7.2/coord-s1/MANDATE.md, INCIDENT-P0-REGISTER.md and mailbox/README.md in that directory, then v7.4/evidence/au-dispatch/2026-12-15/V74-DELIVERY.md. Read msinghbs-ai/Coursefinder-Pilot CLAUDE.md Rule 0 before Pilot inspection.
 Check current main, branch heads, pending claims, COORD and Programme Control orders and your own last checkpoint. Resume existing work. Never duplicate a writer or timer.
 
-Reconcile all 827 stable IDs. Start with eight retests, five implemented cases and 16 retirement matches. Group shared causes, verify evidence and rendered values, retain reasoned holds. Return Friday totals without counting retirement as enrichment.
+Reconcile all 827 stable IDs. Start with eight retests, five implemented cases and 16 retirement matches. Group UI and scholarship gaps for routing. Verify rendered values and preserve reasoned holds. Return Friday totals without counting retirement as enrichment.
 
 Keep your existing named scope, permissions, booking and release limits. This brief grants no new authority. No Pilot work without existing named clearance.
 Trace the existing caller, actual schema and latest migrations, constraints, UI, error path and read-back. Complete the relevant field map in the existing evidence or PR. Prove the first failure, valid sibling, replay and regression controls. Reuse the existing implementation. No provider-specific engine logic, new access, SQL, paid calls, captures, live settings or bulk operations from this brief.
@@ -252,7 +254,7 @@ PASSING TO CHAT: S2-L1
 REQUIRED AGENT: ChatGPT project coding session with authorised repository access
 RECOMMENDED MODEL: GPT-6 if available
 RECOMMENDED EFFORT: High
-ASSIGNMENT: PC-V74-PARALLEL-01 / S2-L1 / 15–20 Dec 2026
+ASSIGNMENT: PC-V74-PARALLEL-01 / v7.4.1 / S2-L1 / 15–20 Dec 2026
 RETURN RESPONSE TO: COORD-S1 and SS-Programme-Control
 
 Start now. Work as a senior full-stack PostgreSQL, TypeScript and UI engineer within your role. Use Australian English and Melbourne time.
@@ -276,7 +278,7 @@ PASSING TO CHAT: S2-Link
 REQUIRED AGENT: ChatGPT project coding session with authorised repository access
 RECOMMENDED MODEL: GPT-6 if available
 RECOMMENDED EFFORT: High
-ASSIGNMENT: PC-V74-PARALLEL-01 / S2-Link / 15–20 Dec 2026
+ASSIGNMENT: PC-V74-PARALLEL-01 / v7.4.1 / S2-Link / 15–20 Dec 2026
 RETURN RESPONSE TO: COORD-S1 and SS-Programme-Control
 
 Start now. Work as a senior full-stack PostgreSQL, TypeScript and UI engineer within your role. Use Australian English and Melbourne time.
@@ -300,7 +302,7 @@ PASSING TO CHAT: S2-Calendar
 REQUIRED AGENT: ChatGPT project coding session with authorised repository access
 RECOMMENDED MODEL: GPT-6 if available
 RECOMMENDED EFFORT: High
-ASSIGNMENT: PC-V74-PARALLEL-01 / S2-Calendar / 15–20 Dec 2026
+ASSIGNMENT: PC-V74-PARALLEL-01 / v7.4.1 / S2-Calendar / 15–20 Dec 2026
 RETURN RESPONSE TO: COORD-S1 and SS-Programme-Control
 
 Start now. Work as a senior full-stack PostgreSQL, TypeScript and UI engineer within your role. Use Australian English and Melbourne time.
@@ -324,7 +326,7 @@ PASSING TO CHAT: S2-Fee
 REQUIRED AGENT: ChatGPT project coding session with authorised repository access
 RECOMMENDED MODEL: GPT-6 if available
 RECOMMENDED EFFORT: High
-ASSIGNMENT: PC-V74-PARALLEL-01 / S2-Fee / 15–20 Dec 2026
+ASSIGNMENT: PC-V74-PARALLEL-01 / v7.4.1 / S2-Fee / 15–20 Dec 2026
 RETURN RESPONSE TO: COORD-S1 and SS-Programme-Control
 
 Start now. Work as a senior full-stack PostgreSQL, TypeScript and UI engineer within your role. Use Australian English and Melbourne time.
@@ -348,14 +350,14 @@ PASSING TO CHAT: S2-Reader
 REQUIRED AGENT: ChatGPT project coding session with authorised repository access
 RECOMMENDED MODEL: GPT-6 if available
 RECOMMENDED EFFORT: High
-ASSIGNMENT: PC-V74-PARALLEL-01 / S2-Reader / 15–20 Dec 2026
+ASSIGNMENT: PC-V74-PARALLEL-01 / v7.4.1 / S2-Reader / 15–20 Dec 2026
 RETURN RESPONSE TO: COORD-S1 and SS-Programme-Control
 
 Start now. Work as a senior full-stack PostgreSQL, TypeScript and UI engineer within your role. Use Australian English and Melbourne time.
 Read msinghbs-ai/coursefinder-admin main docs/platform/AGENT-OPERATING-MODEL.md first. Under docs/platform/globaled-pim/ read v7.2/coord-s1/MANDATE.md, INCIDENT-P0-REGISTER.md and mailbox/README.md in that directory, then v7.4/evidence/au-dispatch/2026-12-15/V74-DELIVERY.md. Read msinghbs-ai/Coursefinder-Pilot CLAUDE.md Rule 0 before Pilot inspection.
 Check current main, branch heads, pending claims, COORD and Programme Control orders and your own last checkpoint. Resume existing work. Never duplicate a writer or timer.
 
-Validate stored-page mappings by provider and field including international audience. Preserve the shared reader owner. Separate missing input from parser failure.
+Include English evidence and international audience when validating stored-page mappings. Preserve the shared reader owner. Separate missing input from parser failure.
 
 Keep your existing named scope, permissions, booking and release limits. This brief grants no new authority. No Pilot work without existing named clearance.
 Trace the existing caller, actual schema and latest migrations, constraints, UI, error path and read-back. Complete the relevant field map in the existing evidence or PR. Prove the first failure, valid sibling, replay and regression controls. Reuse the existing implementation. No provider-specific engine logic, new access, SQL, paid calls, captures, live settings or bulk operations from this brief.
@@ -372,7 +374,7 @@ PASSING TO CHAT: S2-AER
 REQUIRED AGENT: ChatGPT project coding session with authorised repository access
 RECOMMENDED MODEL: GPT-6 if available
 RECOMMENDED EFFORT: High
-ASSIGNMENT: PC-V74-PARALLEL-01 / S2-AER / 15–20 Dec 2026
+ASSIGNMENT: PC-V74-PARALLEL-01 / v7.4.1 / S2-AER / 15–20 Dec 2026
 RETURN RESPONSE TO: COORD-S1 and SS-Programme-Control
 
 Start now. Work as a senior full-stack PostgreSQL, TypeScript and UI engineer within your role. Use Australian English and Melbourne time.
@@ -396,7 +398,7 @@ PASSING TO CHAT: Build-Govern
 REQUIRED AGENT: ChatGPT project coding session with authorised repository access
 RECOMMENDED MODEL: GPT-6 if available
 RECOMMENDED EFFORT: High
-ASSIGNMENT: PC-V74-PARALLEL-01 / Build-Govern / 15–20 Dec 2026
+ASSIGNMENT: PC-V74-PARALLEL-01 / v7.4.1 / Build-Govern / 15–20 Dec 2026
 RETURN RESPONSE TO: COORD-S1 and SS-Programme-Control
 
 Start now. Work as a senior full-stack PostgreSQL, TypeScript and UI engineer within your role. Use Australian English and Melbourne time.
@@ -420,7 +422,7 @@ PASSING TO CHAT: Build-Write
 REQUIRED AGENT: ChatGPT project coding session with authorised repository access
 RECOMMENDED MODEL: GPT-6 if available
 RECOMMENDED EFFORT: Highest available
-ASSIGNMENT: PC-V74-PARALLEL-01 / Build-Write / 15–20 Dec 2026
+ASSIGNMENT: PC-V74-PARALLEL-01 / v7.4.1 / Build-Write / 15–20 Dec 2026
 RETURN RESPONSE TO: COORD-S1 and SS-Programme-Control
 
 Start now. Work as a senior full-stack PostgreSQL, TypeScript and UI engineer within your role. Use Australian English and Melbourne time.
@@ -444,7 +446,7 @@ PASSING TO CHAT: Build-Validate
 REQUIRED AGENT: ChatGPT project coding session with authorised repository access
 RECOMMENDED MODEL: GPT-6 if available
 RECOMMENDED EFFORT: High
-ASSIGNMENT: PC-V74-PARALLEL-01 / Build-Validate / 15–20 Dec 2026
+ASSIGNMENT: PC-V74-PARALLEL-01 / v7.4.1 / Build-Validate / 15–20 Dec 2026
 RETURN RESPONSE TO: COORD-S1 and SS-Programme-Control
 
 Start now. Work as a senior full-stack PostgreSQL, TypeScript and UI engineer within your role. Use Australian English and Melbourne time.
@@ -468,7 +470,7 @@ PASSING TO CHAT: Build-Publish
 REQUIRED AGENT: ChatGPT project coding session with authorised repository access
 RECOMMENDED MODEL: GPT-6 if available
 RECOMMENDED EFFORT: High
-ASSIGNMENT: PC-V74-PARALLEL-01 / Build-Publish / 15–20 Dec 2026
+ASSIGNMENT: PC-V74-PARALLEL-01 / v7.4.1 / Build-Publish / 15–20 Dec 2026
 RETURN RESPONSE TO: COORD-S1 and SS-Programme-Control
 
 Start now. Work as a senior full-stack PostgreSQL, TypeScript and UI engineer within your role. Use Australian English and Melbourne time.
@@ -492,7 +494,7 @@ PASSING TO CHAT: Build-UI
 REQUIRED AGENT: Claude project session with authorised repository access
 RECOMMENDED MODEL: Opus 5.5 if available
 RECOMMENDED EFFORT: High
-ASSIGNMENT: PC-V74-PARALLEL-01 / Build-UI / 15–20 Dec 2026
+ASSIGNMENT: PC-V74-PARALLEL-01 / v7.4.1 / Build-UI / 15–20 Dec 2026
 RETURN RESPONSE TO: COORD-S1 and SS-Programme-Control
 
 Start now. Work as a senior full-stack PostgreSQL, TypeScript and UI engineer within your role. Use Australian English and Melbourne time.
@@ -516,7 +518,7 @@ PASSING TO CHAT: S2-English
 REQUIRED AGENT: ChatGPT project coding session with authorised repository access
 RECOMMENDED MODEL: GPT-6 if available
 RECOMMENDED EFFORT: High
-ASSIGNMENT: PC-V74-PARALLEL-01 / S2-English / 15–20 Dec 2026
+ASSIGNMENT: PC-V74-PARALLEL-01 / v7.4.1 / S2-English / 15–20 Dec 2026
 RETURN RESPONSE TO: COORD-S1 and SS-Programme-Control
 
 Start now. Work as a senior full-stack PostgreSQL, TypeScript and UI engineer within your role. Use Australian English and Melbourne time.
@@ -540,7 +542,7 @@ PASSING TO CHAT: S2-Scholarship
 REQUIRED AGENT: ChatGPT project coding session with authorised repository access
 RECOMMENDED MODEL: GPT-6 if available
 RECOMMENDED EFFORT: High
-ASSIGNMENT: PC-V74-PARALLEL-01 / S2-Scholarship / 15–20 Dec 2026
+ASSIGNMENT: PC-V74-PARALLEL-01 / v7.4.1 / S2-Scholarship / 15–20 Dec 2026
 RETURN RESPONSE TO: COORD-S1 and SS-Programme-Control
 
 Start now. Work as a senior full-stack PostgreSQL, TypeScript and UI engineer within your role. Use Australian English and Melbourne time.
