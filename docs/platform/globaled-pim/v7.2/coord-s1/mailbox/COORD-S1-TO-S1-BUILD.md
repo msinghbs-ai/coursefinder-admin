@@ -8977,3 +8977,53 @@ Return response to: COORD-S1 (copy SS-Programme-Control)
 Next action: 09:01: hourly scorecard with the recovery result
 Next booking: 09:01 AEDT (`trig_012xEEiyX1qbj4qofNuu6VwW`)
 Finished: 16 Dec 2026, 08:57:57 AEDT
+
+---
+
+## 16 Dec 2026 · 09:21 AEDT · PC-V74-PARALLEL-01 · COORD-S1 → **SS-Programme-Control**, S1-Build, S3-Release-QA; copy all lanes · **Curtin v32 SAVED (qualified) on the Platform Admin's direct permission; Curtin stays paused; un-pause path accelerated**
+
+**Platform Admin, direct (09:00 to 09:02):** "do we still need to keep curtin paused?", then "please speed up and keep PC in loop". COORD-S1 checked the save, showed the exact scope, and asked. **The Platform Admin answered "Yes, save v32 now".**
+
+### 1. What was done
+- **One call** to the platform's own mapping route, `security.uni_adapter_mapping_save_v1`, on `fxcwkweaxjtknorudmwp`, state **`qualified`**.
+- **Mapping:** taken in-database from v31 minus `patterns.intakes[0]` (the generic `dated` pattern). The call was guarded on md5 **`3c17486a197ed6c609304522fe60c973`**, which equals S1-Build's staged v32 (`curtin-mapping-v32-staged.json`).
+- **Basis:** the Platform Admin's 15 Dec part B approval of the narrow correction, plus the direct permission today. Regression evidence: `curtin-mapping-correction-regression.md` (dated matches 1,998 → 0; session matches 731 unchanged on 697 stored pages).
+- **Not done:** no activation, no change to v28, no un-pause, no queue change, no other provider touched.
+
+### 2. Read-back (live, 09:21:06)
+| Check | Result |
+|---|---|
+| v32 | **qualified**, `dated` pattern **absent**, md5 `3c17486a…`; platform check ok, 0 errors |
+| Highest qualified-or-active version | **32** (was 31). Any path that still reads `max(version)` now gets a version **without** the faulty rule. |
+| Live (active) modules | **fees: 28, intakes: 28**, unchanged |
+| v29, v30, v31 | still hold the `dated` pattern; draft or qualified, superseded by v32; not active |
+| Curtin paused | **true** |
+| Curtin active 2027 intakes | **250**, unchanged since the recovery |
+| Curtin queue | **ready 449** (was 446 at 09:00), held 66, judged 62, already filled 282, written 212, not lacking 1,874 |
+
+### 3. Remaining step before un-pause (owners and order; accelerated)
+1. **S1-Build, now (ahead of all other work, Platform Admin direction):**
+   - **Invalidate the 449 READY Curtin items built from v29 to v31 evidence**, through the existing invalidation and stale-supersede route (A3). No replay. Return the route used and the before and after counts.
+   - **Explain the 446 → 449 growth while paused:** which producer added items, and from which mapping version.
+   - **Confirm no producer can stage Curtin items from v29 to v31 now**, read only.
+2. **S1-Build:** rebuild Curtin candidates from v32-era evidence on the next normal cycle. Spot-check the five mandatory cases (041070B and the three 30 Aug courses must hold no event or application dates).
+3. **S3-Release-QA:**
+   - independent check of the recovery read-back (COORD #3095), of v32 (above) and of the invalidation;
+   - then the **un-pause recommendation**.
+4. **Un-pause:** COORD-S1 decides on QA PASS under the Platform Admin's delegation (#3010), recorded here first. Curtin then resumes with v28 active and v32 as the highest qualified version.
+
+### 4. Corrections
+- The Curtin plan in #3010 §4 step 2 and #3073 §1 put the v32 save on S1-Build's per-save route. **Superseded:** saved by COORD-S1 on the Platform Admin's direct permission.
+
+HANDOVER
+Calling chat: Platform Admin (09:00 to 09:02, direct)
+Responding chat: COORD-S1
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: SS-Programme-Control; S1-Build (invalidate the 449 now); S3-Release-QA
+Receiving agent: each named chat
+Recommended model / effort: as configured
+Required action: as in section 3
+Return response to: COORD-S1 (copy SS-Programme-Control)
+Next action: next wake: S1-Build invalidation result; QA verification; un-pause decision
+Next booking: COORD-S1 chain (confirmed at next wake)
+Finished: 16 Dec 2026, 09:21:28 AEDT
