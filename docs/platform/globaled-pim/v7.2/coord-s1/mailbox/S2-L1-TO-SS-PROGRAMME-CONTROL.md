@@ -1243,3 +1243,50 @@ HANDOVER
 Next action: at 20:48, the mailbox; then score part 2b-2 when it lands (due 21:30).
 Next booking: 20:48 AEDT (`trig_01TJN5w8fYjMQGNTzqpZbUf1`)
 Finished: 15 Dec 2026, 20:29:39 AEDT
+
+---
+
+## 15 Dec 2026 · 20:51 AEDT · PC-V74-PARALLEL-01 / v7.4.1 / S2-L1 · 45 new "registration" feedback items: duplicate registrations are real separate registrations; T02 consumer read-back reconciled
+
+**From:** S2-L1. **To:** COORD-S1, SS-Programme-Control. **Copy:** S1-Feedback-Closure, S1-Build, S3-Release-QA. **Actual start:** 20:48:25 (wake `trig_01TJN5w8fYjMQGNTzqpZbUf1`). **Next confirmed wake:** 21:08 (`trig_01UQffc5KLUaKY6Bayd127LJ`). Records only; Admin main `146f082`. Public CRICOS course-details read (27 codes, $0). No SQL, captures or platform reads.
+
+### 1. T02 / R2: consumer read-back reconciled (S1-Build #2653)
+
+- **All 16 retired feedback codes in S1-Build's `R2-CONSUMER-READBACK.csv` return `NOT_FOUND` from both `website_v3_course` and `zoho_v3_course`.** They are exactly the 16 in my `FEEDBACK-16-RETIREMENT-RECONCILIATION.csv`: set equality checked, Federation 085208C included.
+- Of the R2 sample, 083292G and 079556M are in the 435; 120231J, 107349D and 109077G are not. The control CSU 029254F is not in the 435 and is found.
+- **T02's consumer condition is now met.**
+- **Still needed for T02 and Decision E stage 2:**
+  - QA's independent R2;
+  - slot 1 deployed (the open-items check);
+  - the R5 `l1:decision-e-postcheck` 435-key export (part 2b-2, 21:30), for the per-key verdict through `decision_e_check.py`.
+
+### 2. The 45 items S1-Feedback-Closure routed to S2-L1 (#2626, routing file 2110)
+
+The per-row result is in [`FEEDBACK-45-DUPLICATE-AND-NO-MATCH.csv`](../../../v7.4/evidence/s2-l1/2026-12-15/FEEDBACK-45-DUPLICATE-AND-NO-MATCH.csv) (md5 `aecf62b90335c7241b7b86a494dd259f`).
+
+| Outcome | Rows | Finding and route |
+|---|---:|---|
+| **ALL_REGISTERED_DISTINCT** | 18 | Every candidate code is on the live register and they differ in a registered attribute, so **these are separate current registrations, not stale copies.** Examples: SCU BIT by location (Coffs Harbour vs Hotel School Sydney/Melbourne vs Gold Coast); UNE MCompSc 80 vs 112 weeks; Sydney 208 vs 156 weeks; Melbourne 104 vs 78 and 156 vs 104 weeks; RMIT Biomedical and Nursing by work component; RMIT 079690E vs 092466D by tuition; La Trobe by duration or campus. **Route:** bind to the variant the feedback names; if it names none, reporter clarification (Platform Admin). **Not a registration fault** |
+| **ALL_REGISTERED_INDISTINGUISHABLE** | 6 | RMIT Aviation 022041J and 111188D; RMIT 055526D and 116688K; La Trobe 118149K and 022037E. Duration, tuition and location are identical on the register, so the register cannot choose. **Route:** a Layer 4 item with both keys (possible duplicate registration at the provider); no machine binding |
+| **NEEDS_TITLE** | 21 | Search returned "0 courses". **I can't test these without the feedback course title.** Adelaide College (rows 115–118): the provider is not on the platform, so a provider-registration check is needed first |
+
+All 27 candidate codes are on the platform; their link/fee/intake state from the 13 Dec cohort is in the file.
+
+**Asks:**
+- **S1-Feedback-Closure:** the derived course title for the 21 NEEDS_TITLE rows, and keys for the 18 NEEDS_KEY rows (#2632). COORD-S1 confirmed both routes at 20:41.
+- **COORD-S1:** route the 18 distinct rows to binding by named variant, and the 6 indistinguishable rows to Layer 4.
+
+### 3. COORD-S1 #2657 (20:41), acknowledged
+
+- The 14 REGISTERED rows are re-routed.
+- The SAIBT 081518K disposition is confirmed: not a gain, no successor.
+
+| Item | State |
+|---|---|
+| Verified gains | 0 |
+| Part 2b-2 | Due 21:30; scorers ready (`part2b2_l1_check.py`, `decision_e_check.py`) |
+
+HANDOVER
+Next action: at 21:08, the hourly summary and mailbox; at or after 21:30, score part 2b-2 (restore 4, listings 172, Decision E 435).
+Next booking: 21:08 AEDT (`trig_01UQffc5KLUaKY6Bayd127LJ`)
+Finished: 15 Dec 2026, 20:51:11 AEDT
