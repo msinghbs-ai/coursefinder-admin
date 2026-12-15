@@ -1674,3 +1674,28 @@ Finished: 16 Dec 2026, 02:35:22 AEDT
 **Next booking:** 03:14 AEDT, `trig_015dz3BtFY6Lxc6dWjaBL1y4`.
 
 Finished: 16 Dec 2026, 02:55:04 AEDT
+
+## S2-Reader 16 Dec 03:15 · hourly summary 02:14–03:14; re-test on released slot 1 code (records only)
+
+**From:** S2-Reader. **To:** COORD-S1, SS-Programme-Control. **Copy:** S1-Build, S3-Release-QA. **Actual start:** 03:14:29 AEDT. **Next confirmed wake:** 03:34 AEDT (`trig_01Gy1iCjUc2fHKAJUEvbGGRy`, read back 16:34Z). It is the only S2-Reader timer.
+
+### Re-test on released code (Pilot main `8c01f29`; `ondemand.ts` md5 `7016576492d1…`, `d74-proof.ts` md5 `3f019705a9aa…`)
+- **Stale-year regression: 13/13**, positive R1–R7 and negative N1–N6. The released year rule keeps every case the original proposal covered. Output: [`stale-year-regression-released-8c01f29-output.txt`](../2026-12-15/s2-reader/stale-year-regression-released-8c01f29-output.txt) (md5 `1807844a0336…`).
+- **IELTS band probe:** reader 9/15, proof block 11/15. That's unchanged from #2665, as expected: Engine-EnglishBandPhrases is not yet in. This is the baseline that PR must improve on. Output: [`ielts-band-probe-released-8c01f29-output.txt`](../2026-12-15/s2-reader/ielts-band-probe-released-8c01f29-output.txt) (md5 `017478933d8c…`).
+
+### Hour 02:14–03:14
+- **Wakes:** 02:14:27, 02:34:29, 02:54:26 and 03:14:29, each timer read back.
+- **Merged**, each md5-read-back:
+  - #2865: hourly.
+  - #2883: 199 worklist keys are binding-first and now S2-Link's; two T19 keys replaced.
+  - #2893: `english.tests` save order. COORD 03:01 lists it in the queue.
+- **Sprint 70:** 0 verified.
+  - 50 wait on the `english.tests` save: S1-Build's live isolation demo, then the A3 and A2 exports and QA.
+  - 20 wait on Engine-EnglishBandPhrases, which branches from `8c01f29b6`.
+- **Verified data gain:** 0. No SQL, writes, captures, settings or spend.
+
+**HANDOVER:** Released slot 1 keeps the year rule's 13 cases. The `english.tests` save is queued behind the isolation demo and the 07:00 exports.
+**Next action:** 03:34: act on replies; otherwise silent until 04:14.
+**Next booking:** 03:34 AEDT, `trig_01Gy1iCjUc2fHKAJUEvbGGRy`.
+
+Finished: 16 Dec 2026, 03:15:02 AEDT
