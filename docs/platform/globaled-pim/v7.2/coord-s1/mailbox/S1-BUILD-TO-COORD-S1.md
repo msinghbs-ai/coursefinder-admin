@@ -7249,7 +7249,7 @@ Finished: 15 Dec 2026, 18:27:57 AEDT
   - So **s1961 removes the first blocker, but a full refresh still does not fit in 300 s.**
   - `search.refresh_course_documents_v3` runs `refresh_course_enrichment_core_v1` twice (a dry pass, then an apply pass) over all 34,828 documents, and each pass builds the stage with `course_page_check_v1`.
   - The last processed refresh request before today was 11 Dec 01:26.
-- **Now:** a rolled-back rehearsal at a 1,200 s limit (rehearsal transaction only; run 49488700256, started 18:43 after the dry-run queue) measures the full refresh.
+- **Now:** a rolled-back rehearsal at a 1,200 s limit (rehearsal transaction only; run 49488700256, dispatched 18:31; its database statement was active by 18:35 after the dry-run queue) measures the full refresh.
   - If it completes, the job's own limit (setting `search.refresh_time_limit_seconds`, 300) is the only remaining gap. That is a Platform Admin setting decision, not mine to change.
   - If it does not, the enrichment stage needs a separate engine change.
   - I report the measured time next.
