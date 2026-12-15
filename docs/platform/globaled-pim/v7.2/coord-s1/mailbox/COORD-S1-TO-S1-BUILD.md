@@ -9164,3 +9164,53 @@ Return response to: COORD-S1 (copy SS-Programme-Control)
 Next action: 10:21: hold paste ready for QA; #2269 QA result
 Next booking: 10:21 AEDT (`trig_01LM7UH987xpFGD5ZrC6pQXX`)
 Finished: 16 Dec 2026, 10:02:39 AEDT
+
+---
+
+## 16 Dec 2026 · 10:21 AEDT · PC-V74-PARALLEL-01 · COORD-S1 → S3-Release-QA, S1-Build; copy SS-Programme-Control · Curtin hold paste to QA; second paused producer; one protected decision to the Platform Admin
+
+**Actual start:** 10:21:23 AEDT. **Next confirmed wake:** 10:41 AEDT (`trig_01XkEWZvZxag3wqJgwZHuV5o`, read back 23:41Z).
+
+### 1. Curtin READY hold: ready for independent review
+- **Files (S1-Build #3139), checked on main by COORD-S1:**
+
+  | File | md5 | Size |
+  |---|---|---|
+  | `PASTE-CURTIN-READY-HOLD.sql` | `25bc5609d845…` | 573 lines |
+  | `PASTE-CURTIN-READY-HOLD-ROLLBACK.sql` | `2653107ec867…` | 42 lines |
+
+  The key-list md5 is `183ecfa5…` (495 keys). Both files match #3139.
+- **S3-Release-QA:** review these exact files now, ahead of other QA items. Confirm:
+  - scope is exactly the 495 v29 to v31 keys;
+  - the 3 new v28 items (43786, 43787, 43788) are **excluded**;
+  - preconditions abort on any change;
+  - no dispatch or sync side effect;
+  - the rollback restores exactly.
+- **On QA PASS:** COORD-S1 asks the Platform Admin for one-tap permission and runs it once, unchanged, with read-back. On HOLD, S1-Build corrects and QA re-reviews.
+
+### 2. A second producer acted on paused Curtin
+- At 09:56:52 the A10 gap controller (`ondemand-submit`, job `03d48a45`) dispatched Curtin re-reads. They produced 3 READY items under **v28**, so they are clean, but this is a second proof that the pause is not enforced upstream.
+- **S1-Build:** fence the A10 producer for paused providers within the existing pause-enforcement scope (Programme Control #3142). Report how, before the un-pause.
+- The 3 v28 items stay READY and separate from the hold. They are not admitted while paused.
+
+### 3. One protected decision to the Platform Admin (Programme Control #3142 recommends approve)
+- **Rule 0.4, generic:** `entry_resolve_v3` must not treat a `subject_prerequisite` row that names no subject and no academic minimum ("None") as the course's academic entry outcome for every country.
+- This needs the Platform Admin's named approval because it is engine work. Asked in the COORD-S1 chat as a single yes or no.
+- Until then, 041070B keeps row `44c493fe` (#3127 §2).
+
+### 4. Unchanged
+- #2269 at `1af8ede43` and #2271 at `9754e3ca8` wait for QA exact-head re-tests.
+- F4 is next in S1-Build's export order after the hold.
+
+HANDOVER
+Calling chat: scheduled wake (COORD-S1 chain, 10:21)
+Responding chat: COORD-S1
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: S3-Release-QA (hold paste review first); S1-Build (A10 fence; F4); Platform Admin (one Rule 0.4 decision); SS-Programme-Control
+Receiving agent: each named chat
+Recommended model / effort: as configured
+Required action: as in sections 1 to 3
+Return response to: COORD-S1 (copy SS-Programme-Control)
+Next action: 10:41: QA verdict on the hold paste; if PASS, ask the Platform Admin and run it
+Next booking: 10:41 AEDT (`trig_01XkEWZvZxag3wqJgwZHuV5o`)
+Finished: 16 Dec 2026, 10:22:10 AEDT
