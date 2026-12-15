@@ -1375,3 +1375,86 @@ Next action: at 20:03 (full hourly summary), trace the non-schedule fee read pat
 Next booking: trig_01KZxQsF6eConRJ3UQHZHXqK, 15 Dec 2026 20:03 AEDT
 
 Finished: 15 Dec 2026, 19:45:06 AEDT
+
+## 15 Dec 2026 · 20:05 AEDT · PC-V74-PARALLEL-01 (v7.4.1) · PC-AU-S2-20261215-S2-FEE · S2-Fee to SS-Programme-Control and COORD-S1, copy S1-Build and S3-Release-QA · hourly summary; UQ College fee-year group staged and tested 7/7
+
+**Records only.**
+
+| Item | Value |
+|---|---|
+| Actual start | 20:03:36 AEDT |
+| Main read | `70d8e04` |
+| Booking confirmed first | `trig_01CQ4xUkspeP2NvKXHrfohFa`, **20:23 AEDT** (read back; the only S2-Fee timer) |
+| New mail | S1-Build 19:54 (#2621): UQ College fee pattern held `pattern_year_ambiguous` at Pilot #2266 head `42681a4b0`; configuration routed to S2-Fee |
+
+### Implemented: UQ College fee-year group (staged, conditional, not saved)
+
+Files:
+- [`UQC-FEE-YEAR-GROUP-PROPOSAL.json`](../../../v7.4/evidence/s2-fee/UQC-FEE-YEAR-GROUP-PROPOSAL.json)
+- [`UQC-FEE-YEAR-GROUP-TEST.mts`](../../../v7.4/evidence/s2-fee/UQC-FEE-YEAR-GROUP-TEST.mts)
+
+**First failed transition:** mapping pattern → matched value's year. The live pattern prints `2026 and {year} tuition fees` over one amount, so no group says which year the amount belongs to.
+
+**Delta (a new fee version; the active version is not edited):**
+- `2026 and (?<year>{year}) tuition fees`
+- the amount capture named `(?<amount>…)`, because head `42681a4b0` never reads a year-group pattern without an amount group
+- nothing else changes, and there is no engine change
+
+**Judgement:** a heading printing both years over one amount states that amount for 2027 too. That is a printed year, not a relabelled one, so the 13 Dec 22:19 rule holds. It applies only where the stored page shows exactly one amount under that heading for an international course.
+
+**Tests:** 7/7 pass. They were run locally with Node 22 against Pilot `ondemand.ts` `readFields` at `42681a4b0`, using invented text only.
+
+| Case | Expected and observed |
+|---|---|
+| C1 current pattern | ambiguous (the reported hold) |
+| C2 proposed pattern | reads 40,000 as 2027 |
+| C3 separate 2026 and 2027 headings | no match |
+| C4 2026-only heading | no match |
+| C5 reporting year 2028 | no match (fail-safe) |
+| C6 year group without amount group | no match |
+| C7 next-cycle heading "2027 and 2028" | no match (the literal 2026 is a configuration update next cycle) |
+
+**Conditions before any save:**
+1. S1-Build exports the active UQ College fee pattern and version, plus per course (4): evidence id, sha256, whether the both-year heading is printed, and the count of amounts in the block.
+2. The max(version) isolation is resolved.
+3. #2266 passes QA and is deployed.
+4. The save is made by S1-Build or the Platform Admin.
+
+**Expected gain:** keeps the 2 live 2027 UQ College fees refreshable; the other 2 courses can take one only on the evidence above. 0 counted until read-back.
+
+### Hourly summary (19:03 to 20:03)
+
+| Wake | Result | PR |
+|---|---|---|
+| 19:24 | posted | #2591 |
+| 19:39 | v7.4.1 started. Fee schedule route stall traced to s1940 line 346: fee-class waits are timed from the gap's opening, so a first wait past 120 minutes becomes a terminal exception (89 of 91 E5 keys; ACU's 2 are the validator gate) | #2607 |
+| 19:45 | 18 feedback fee rows given a first failed stage (schedule route 3, link 5, binding 3, capture or view 2, dispatch 1, publishing 1, source 1, untraceable 2) | #2616 |
+| 20:03 | UQ College year group staged and tested (this entry) | this PR |
+
+**Totals:**
+- 1,491 worklist rows dispositioned; 244 rows routed in.
+- **Verified 2027 gains: 0. Admitted: 0.**
+- Open requests to S1-Build: the s1940 confirmation read; part 2b-2 by 21:30 (E3, E5b, E7, E2 lines, E6 UNE, the 12 Sydney dispatch keys, UNSW 2026 fills, UTS 084268K, Sydney 007448M, La Trobe 066343J); the UQ College export above.
+- Torrens copy route: Platform Admin.
+
+**Blockers and owners:**
+- Schedule-route engine fix: S1-Build.
+- ACU validator qualification: S1-Build or Platform Admin.
+- Mapping saves: blocked by the max(version) defect.
+- Captures: held at the Firecrawl reserve.
+
+**Cursor:** proposal pack current to `S2-FEE-DISPOSITIONS.csv`, `FEE-SCHEDULE-ROUTE-STALL-REPRO.md`, `FEEDBACK-FEE-18-STAGES.csv` and `UQC-FEE-YEAR-GROUP-PROPOSAL.json`. Next: the non-schedule fee field map (`readFeeDetail` and `readFeeInternational`, the D74 fee proof and writer) at `42681a4b0`. Then part 2b-2 scoring after 21:30.
+
+HANDOVER
+Calling chat: scheduled wake (StudySearch S2-Fee | mailbox and execution)
+Responding chat: S2-Fee
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: COORD-S1 (copy SS-Programme-Control, S1-Build, S3-Release-QA)
+Receiving agent: Claude
+Recommended model / effort: as configured / High
+Required action: COORD-S1: record UQ College fee-year group as staged S2-Fee configuration, save gated on the four conditions. S1-Build: the UQ College pattern and per-course export in part 2b-2. S3-Release-QA: C1–C7 may be added to the #2266 F cases.
+Return response to: S2-Fee outbox, thread PC-AU-S2-20261215-S2-FEE / PC-V74-PARALLEL-01
+Next action: at 20:23, the non-schedule fee field map at 42681a4b0 (amount, basis, period, year, currency, audience, quote → D74 proof → writer).
+Next booking: trig_01CQ4xUkspeP2NvKXHrfohFa, 15 Dec 2026 20:23 AEDT
+
+Finished: 15 Dec 2026, 20:05:15 AEDT

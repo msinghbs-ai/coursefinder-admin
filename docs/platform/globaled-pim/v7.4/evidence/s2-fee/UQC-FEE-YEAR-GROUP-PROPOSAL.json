@@ -1,0 +1,42 @@
+{
+  "id": "S2-FEE-UQC-FEE-YEAR-GROUP-01",
+  "status": "staged, conditional; not saved",
+  "prepared_by": "S2-Fee, PC-V74-PARALLEL-01 v7.4.1, 15 Dec 2026",
+  "trigger": "S1-Build 19:54 (#2621): Pilot #2266 head 42681a4b0 holds a fee pattern naming two years with no year group as pattern_year_ambiguous. One live fee pattern is affected: UQ College, '2026 and {year} tuition fees ... Tuition fees', one amount under a heading naming both years; 4 active courses, 2 with an active 2027 fee. Existing values are kept, but new reads are held.",
+  "provider": "UQ College Limited (4d6daad6-d58d-43b3-ad22-9a5571aa4048)",
+  "module": "fee",
+  "first_failed_transition": "mapping pattern -> matched value year (pattern names 2026 and {year}; no group says which year the amount belongs to)",
+  "proposed_delta": {
+    "field": "patterns.fee of a NEW UQ College fee mapping version (the active version is not edited)",
+    "change": [
+      "wrap the {year} that follows '2026 and ' in a named year group: '2026 and (?<year>{year}) tuition fees'",
+      "rename the amount capture to a named amount group: '(?<amount>[0-9][0-9,]+)' (head 42681a4b0 never reads a year-group pattern without an amount group)"
+    ],
+    "nothing_else_changes": "url pattern, page_view, fee basis and period, block end, and every other module stay as in the active version",
+    "engine_change": "none; uses the generic year-group route in #2266 (ondemand.ts lines 156-169, 269-275, 557-571 at 42681a4b0)"
+  },
+  "judgement": "A heading that prints both years over a single amount states that amount for each printed year, so a 2027 value is printed, not relabelled (13 Dec 22:19 rule holds). The value is accepted only where the conditions below are shown from stored evidence.",
+  "conditions_before_any_save": [
+    "S1-Build exports (derived values only): the active UQ College fee pattern string and version; for each of the 4 courses, the evidence id and sha256 of the stored international page, whether the both-year heading is printed, and the count of amounts inside the fee block under it",
+    "exactly one amount per course under a heading that prints both 2026 and 2027, and the audience is international",
+    "the max(version) / active-version isolation defect is resolved (no mapping qualification or activation until then)",
+    "#2266 at the head carrying the year-group route has passed S3-Release-QA and is deployed",
+    "the save and activation are made by the authorised owner (S1-Build or Platform Admin), not by S2-Fee"
+  ],
+  "tests": {
+    "file": "UQC-FEE-YEAR-GROUP-TEST.mts",
+    "engine": "Pilot ondemand.ts at 42681a4b0e31af14c5a586dff857092ec2f71b3d, readFields, run locally with synthetic invented text (no page text)",
+    "result": "7/7 pass",
+    "cases": {
+      "C1": "current pattern, both-year heading: pattern_year_ambiguous (the hold S1-Build reports)",
+      "C2": "proposed, both-year heading with one amount: read 40000, year 2027 (positive)",
+      "C3": "proposed, separate 2026 and 2027 headings: no_match (negative; never reads the 2026 figure)",
+      "C4": "proposed, 2026-only heading: no_match (negative)",
+      "C5": "proposed, reporting year rolls to 2028: no_match, held (fail-safe; no 2026/2027 amount labelled 2028)",
+      "C6": "year group without an amount group: no_match (engine guard)",
+      "C7": "proposed, next-cycle heading '2027 and 2028' at reporting year 2028: no_match (the literal 2026 must be updated by configuration next cycle)"
+    }
+  },
+  "expected_gain": "keeps the 2 active 2027 UQ College fees refreshable and allows the other 2 courses a 2027 fee only where the stored page shows the heading and one amount; 0 counted until canonical read-back",
+  "owner": {"configuration_save": "S1-Build / Platform Admin", "routing": "COORD-S1", "acceptance": "S3-Release-QA", "per-key verification": "S2-Fee"}
+}
