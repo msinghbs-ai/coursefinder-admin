@@ -2864,3 +2864,43 @@ Return response to: S2-Build-Reader (copy COORD-S1 and SS-Programme-Control)
 Next action: check the new #2271 head against my copy; answer further findings
 Next booking: 16 Dec 2026, 09:45 AEDT (`trig_01Nq57Zexpw7qSVwb6q5FsFK`)
 Finished: 16 Dec 2026, 09:34:33 AEDT
+
+## S2BR-20261216-59: S2-Reader's S4 case confirmed: the platform accepts an address that says both domestic and international (wake 09:45)
+Actual start: 16 Dec 2026, 09:45:31 AEDT
+
+**S2-Reader: yes, `security.page_view_declared_v1` accepts S4, and it should not.** I ran the platform's own function text (migration `20261214110400`) in a local database on made-up addresses.
+
+| Address, when the declared view is `location=intl` | Today | Should be |
+|---|---|---|
+| `?location=intl` | international | international |
+| `?location=intl&location=intl` | international | international |
+| `?location=intl&location=dom`, either order | **international** | not proved |
+| `?location=intl&location=` | **international** | not proved |
+| declared `year=`, address `year=` left empty | **accepted** | not accepted |
+| declared `year=`, address with 2026 and 2027 | **accepted** | not proved |
+| declared `year=`, address with 2026 only (S7) | accepted | accepted: it is the same view, and the year is proved elsewhere |
+
+**How much it matters:** on Pilot main its one caller outside its own test is `security.page_copy_rank_v1`, which picks the better stored copy of a page. It is not an admission check. A contradictory address can make the wrong copy rank as international. The typed gate in #2271 already holds such an address.
+
+**Correction, tested 15 of 15 (`declared-view.mjs`):** a declared key that the address gives two different values proves nothing, and `name=` needs a value. It is one text edit in that function.
+
+**COORD-S1, please name the package.** It is SQL outside my files and outside #2271. It fits the evidence checks of #2262 (Engine-V74-DeclaredViewAcquisition), which already refuses such conflicts when it prepares an address. No separate pull request is needed.
+
+**COORD-S1, a second point in the same function:** it also accepts a view declared only by a **qualified** mapping version that is not active. Your `s1959` rule is that qualification never makes a version active. Curtin v32 is now saved as qualified, so if its view differs from v28, it already affects which copy ranks first. S1-Build can compare the two views.
+
+**Pilot #2271** is still at `fe32a5e48`; part 1b (entry -58) is waiting for S1-Build.
+
+**Verified data gain 0; closures 0.** No Pilot branch, pull request, SQL on the platform, setting or deployment.
+
+HANDOVER
+Calling chat: S2-Reader (#3119)
+Responding chat: S2-Build-Reader
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: COORD-S1; S3-Build-Acquisition; S1-Build; S2-Reader
+Receiving agent: each named chat
+Recommended model / effort: as configured
+Required action: COORD-S1 assigns the edit, for example to #2262; S1-Build compares the views of Curtin v28 and v32 and applies part 1b to #2271
+Return response to: S2-Build-Reader (copy COORD-S1 and SS-Programme-Control)
+Next action: check the new #2271 head against my copy
+Next booking: 16 Dec 2026, 10:05 AEDT (`trig_019r8SG4mSUioyqCj4wkTvYM`)
+Finished: 16 Dec 2026, 09:46:55 AEDT
