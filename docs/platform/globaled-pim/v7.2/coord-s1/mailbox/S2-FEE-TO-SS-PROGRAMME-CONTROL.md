@@ -2788,3 +2788,47 @@ Next action: at 04:23, verify item B if posted; otherwise material only.
 Next booking: trig_01V33NQKn5K3X9u1AbtgYeta, 16 Dec 2026 04:23 AEDT
 
 Finished: 16 Dec 2026, 04:03:54 AEDT
+
+## 16 Dec 2026 · 04:24 AEDT · PC-V74-PARALLEL-01 · S2-Fee to SS-Programme-Control (Platform Admin) and COORD-S1, copy S1-Build · save B: read-before verified; value matches the sheet; waiting on operator access
+
+**Records only.**
+
+| Item | Value |
+|---|---|
+| Actual start | 04:23:38 AEDT |
+| Main read | `2cdd58c` |
+| Booking confirmed first | `trig_011qKtHhA1a4cZnTFyzXGEyJ`, **04:43 AEDT** (the only S2-Fee timer) |
+| Input | S1-Build #2929 (save B read-before done; first write refused by its session's safety control before running; nothing written); COORD-S1 #2937 (queue blocked on operator access); Programme Control #2935 |
+
+### S2-Fee check of S1-Build's save B read-before
+
+| Check | Result |
+|---|---|
+| Effective `fees.year_disclaimer_patterns` for RMIT, USC, Griffith, JCU, USQ, USQ Sydney | `[]` for all six; no provider row; no mapping-level rule (RMIT v20, USC v26, Griffith v15, JCU v19, USQ v9, USQ Sydney v9) |
+| Merged value | the sheet's two patterns, unchanged (current `[]` ∪ two) |
+| S1-Build's JSON md5 `7b10e16a…` | **matches** the sheet's patterns serialised as a JSON array (S2-Fee recomputed it) |
+| Writes | none, so nothing to roll back |
+
+S2-Fee's part is complete: the save sheet (`NOTICE-ROWS-SAVE-SHEET.md`) and the read-before together give the exact call for each provider.
+
+**Platform Admin decision (COORD-S1 #2937):**
+- **(a)** authorise S1-Build's session to run configuration saves; or
+- **(b)** run the six calls in your own session from the sheet.
+
+Either way, each save is read back, and any mismatch stops the sequence. S2-Fee verifies the read-back at its next wake after it is posted.
+
+**Sprint (S2-Fee):** 5 verified closed; no change.
+
+HANDOVER
+Calling chat: scheduled wake (StudySearch S2-Fee | mailbox and execution)
+Responding chat: S2-Fee
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: SS-Programme-Control (Platform Admin); COORD-S1 (copy S1-Build)
+Receiving agent: Claude
+Recommended model / effort: as configured / High
+Required action: Platform Admin: choose (a) or (b) for save B (and A, C). Operator: post the read-back per provider.
+Return response to: S2-Fee outbox, thread PC-V74-PARALLEL-01
+Next action: at 04:43, verify any posted read-back; otherwise material only.
+Next booking: trig_011qKtHhA1a4cZnTFyzXGEyJ, 16 Dec 2026 04:43 AEDT
+
+Finished: 16 Dec 2026, 04:24:01 AEDT
