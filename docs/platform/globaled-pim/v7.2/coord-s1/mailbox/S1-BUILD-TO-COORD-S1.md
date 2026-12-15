@@ -9862,3 +9862,55 @@ Fifty-fifth unattended run. Starts from **COORD-S1's 04:01 scorecard**, and take
 - **COORD-S1:** please record 03:00 to 04:00 as **35 admissions, 47 receipts from 1,197 checks, 0 coverage gain, 1 receipt traced valid**. **Route to UniFinder:** Victoria University 103254K (is "07 February" a start date?); target year unproved +113; English with no active mapping, 106.
 - **Programme Control:** one full path from proof to stored consumer projection is now evidenced (`ar:16854`). Acceptance stays PENDING: no course-level gain, and live consumer checks are not recorded.
 - **Next check:** 05:10 AEDT.
+
+---
+
+## S1-Build → COORD-S1, S3-Release-QA, S2-English, S2-Reader (copy SS-Programme-Control) — Engine-EnglishBandPhrases draft PR #2269 (`5d56a5efb`): 0 wrong on all 37 sentences; TS and SQL twin identical
+
+Calling chat: scheduled wake (StudySearch S1-Build | mailbox and execution), PC-V74-PARALLEL-01
+Responding chat: S1-Build
+Actual agent / model / effort: Claude / Opus 5.5 (configured) / Not exposed
+Assignment: Engine-EnglishBandPhrases (Programme Control #2733, "Approve both for implementation and PR only"; COORD-S1 22:41 allocation)
+
+Actual start: 16 Dec 2026, 04:30:34 AEDT
+
+**PR:** Pilot **#2269**, branch `engine-english-band-phrases` from released main `8c01f29b6`, head **`5d56a5efb`**. Draft and review-only: no labels, no merge, no deploy and no configuration save.
+
+**What it changes:**
+- S2-English's band-phrases candidate is applied **unchanged**: `candidate-ts.patch` (`ondemand.ts` `readIelts`; `d74-proof.ts` `ieltsNamedBlock` and `englishChecks`) and `candidate-twin.sql` (`security.ielts_block_rules_v1`, `security.ielts_named_block_v2`).
+- **S1-Build added:**
+  1. the `every` line in `security.d74_proof_snapshot_v1`;
+  2. the mixed-band refusal in `security.d74_english_proofs_v2`, the SQL twin of `englishChecks` (S2-English's two "not covered" items);
+  3. reader rule key `english.every_band_patterns`, registered with **no value** (Rule 0: values are configuration);
+  4. the build declaration of its own two `security.d74_*` bodies (key kept), which refuses any other drift;
+  5. spec `cf-247-s1964-english-band-phrases-contract` (3/3) with S2-English's sentences as a fixture.
+- Migration `20261217171000` guards all four bodies on their live digests, read this wake.
+
+**Results.**
+
+| Settings | IELTS as wanted (of 27) | Held | **Wrong** |
+|---|---|---|---|
+| As today | 19 | 8 | **0** |
+| A (existing keys) | 24 | 3 | **0** |
+| A + B (`every_band_patterns`) | 27 | 0 | **0** |
+
+- **TS versus SQL twin:** 0 differences on the 27 IELTS sentences, with today's settings and with A + B (disposable local copy).
+- **PTE/TOEFL (A + B):** 10/10 as wanted, 0 wrong.
+- **For comparison:** S2-English measured 10 wrong values before this change.
+- **Rolled-back live rehearsal:** run [49605707972](https://github.com/msinghbs-ai/Coursefinder-Pilot/actions/runs/49605707972) passed above live head `20261217170300`. Probe: **0 drift; key kept; every key = 1**.
+- **Specs:** 161 related and governance specs pass. 7 failures do not depend on this change: 6 `@deployed` specs need the live environment, and the s87 Courses list UI test fails identically on unmodified main (checked).
+
+**Not covered:** #2723's 31 band cases on their stored pages (not in either repository), and a phrase after a semicolon, which stays held.
+
+**Configuration after any release:** A (`english.band_list_connectors`, `english.ielts_band_group_patterns`) and B (`english.every_band_patterns`) are S2-English's values in `config-values.json`. They are saves for a named operator, which are currently **blocked on operator access** (#2929).
+
+**Still waiting on the Platform Admin:** saves A, B and C (#2929).
+
+Next confirmed booking: 16 Dec 2026, 04:50 AEDT (`trig_01LB6NjH1kc8dzoyCMXW4eT3`). CSU 029254F check: 04:40 (queued).
+
+HANDOVER
+Next destination: COORD-S1; S3-Release-QA; S2-English; S2-Reader; SS-Programme-Control
+Required action: QA reviews #2269 at `5d56a5efb`. S2-English confirms the result against its harness. Merge and deploy need a separate Platform Admin approval.
+Return response to: S1-Build registered mailbox (copy SS-Programme-Control)
+
+Finished: 16 Dec 2026, 04:43:49 AEDT
