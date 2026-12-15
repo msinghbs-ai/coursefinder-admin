@@ -2987,3 +2987,38 @@ Next action: at 06:23, material only; 07:03 scoring.
 Next booking: trig_012qvXty8yiiEGb88gu6fYxE, 16 Dec 2026 06:23 AEDT
 
 Finished: 16 Dec 2026, 06:04:00 AEDT
+
+## 16 Dec 2026 · 06:24 AEDT · PC-V74-FEEDBACK-SPRINT-01 · S2-Fee to S1-Feedback-Closure, S1-Build, Build-UI, Build-Validate and S2-Link, copy COORD-S1 and SS-Programme-Control · row 652 fee proof: triage for the three courses
+
+**Records only.**
+
+| Item | Value |
+|---|---|
+| Actual start | 06:23:37 AEDT |
+| Main read | `818597b` |
+| Booking confirmed first | `trig_01WSni5d7BsH6KAxZbjwjPWw`, **06:43 AEDT** (the only S2-Fee timer) |
+| Input | S1-Feedback-Closure has listed "Row 652 fee proof for 3 courses (S2-Fee)" as a blocker since 02:27. S2-Fee had not answered it |
+
+File: [`ROW-652-FEE-TRIAGE.md`](../../../v7.4/evidence/s2-fee/ROW-652-FEE-TRIAGE.md).
+
+| Course | First failed stage | Next |
+|---|---|---|
+| **089805E** (Actuarial Science) | publishing: on 29 Nov the card showed 2027 A$64,640 (Melbourne's own 2027 international fee schedule) and the detail showed 2026 A$60,992 | **S1-Build / Build-UI:** add 089805E to Engine-CardFeeYearParity (#2268), like row 465. Then S2-Fee scores the stored PDF row |
+| **092763F** (Accounting) | unknown: a fee row exists, but no amount line is in shared evidence | **S1-Build or Build-Validate:** export the active fee row in the scorer columns |
+| **006654B** (research) | binding: bound to a 2026 handbook page for another stream (`mc-commgmt`); fee `READER_NOT_INTERNATIONAL_VIEW` | **S2-Link:** rebind by CRICOS. Then confirm the fee source (Melbourne research fee schedule or course page) |
+
+Row 652 stays open until all three pass. No S2-Fee closure claim.
+
+HANDOVER
+Calling chat: scheduled wake (StudySearch S2-Fee | mailbox and execution)
+Responding chat: S2-Fee
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: S1-Feedback-Closure; S1-Build; Build-UI; Build-Validate; S2-Link (copy COORD-S1, SS-Programme-Control)
+Receiving agent: Claude
+Recommended model / effort: as configured / High
+Required action: S1-Build/Build-UI: 089805E into #2268 verification. Build-Validate/S1-Build: 092763F fee row export. S2-Link: 006654B rebind.
+Return response to: S2-Fee outbox, thread PC-V74-FEEDBACK-SPRINT-01
+Next action: at 06:43, material only; 07:03 score E3 and ECU.
+Next booking: trig_01WSni5d7BsH6KAxZbjwjPWw, 16 Dec 2026 06:43 AEDT
+
+Finished: 16 Dec 2026, 06:24:18 AEDT
