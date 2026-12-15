@@ -10,6 +10,13 @@ Accepted export shapes:
       [, prints_own_cricos][, view][, audience][, active_lock][, key_id][, job_id][, ordinal][, field][, year]
       [, current_link_url][, current_link_status][, current_link_evidence_id]
       In the flat shape prints_own_cricos must be an explicit yes: blank or anything else never passes.
+Revision 4 (16 Dec 07:2x, after S3-Build-Links #3019): URLs are percent-decoded before every check; any 20xx token other than 2027
+  fails; any query key (letters, digits, dash, dot) with a domestic value fails; a domestic view OR audience fails even if the other
+  says international; a non-international, non-domestic value beside an international one is HOLD_AUDIENCE_CONFLICT; capture time must
+  be a well-formed ISO date/time no later than today; a W155 row with some but not all of key_id/job_id/ordinal/field/year holds;
+  current link: unknown status or active-without-URL holds; same page after normalising host, trailing slash and fragment is
+  LINK_STATE; same path with a different query holds; a different active page is PASS_PROPOSED with reason REBIND_OF_ACTIVE_LINK,
+  and a course with no current link is FIRST_BINDING. provider_id is carried to the output.
 Revision 3 (16 Dec 06:5x, after Programme Control #2994): a blank view and audience is HOLD_AUDIENCE_UNPROVEN, never a pass;
   any query value dom/domestic/local (any key) or a /domestic path is domestic; the capture date must be a real calendar date
   between 2026-01-01 and 2026-12-31; EVERY 20xx year token anywhere in the URL (path or query) must be 2027; a blank page_host fails.
@@ -22,6 +29,7 @@ Revision 2 (16 Dec 06:2x, after S3-Build-Links #2975 counterexamples). A PASS no
   Key identity (key_id, job_id, ordinal, field, year) and link status are carried to the output row unchanged.
 Provider own domains are derived from the 15 Dec planning pack (most common registrable domain of each provider's own links)."""
 import csv, json, re, sys, collections, glob, datetime
+from urllib.parse import unquote, urlsplit
 PACK = 'docs/platform/globaled-pim/v7.4/evidence/au-dispatch/2026-12-15/'
 def regdom(h):
     h = (h or '').lower().split(':')[0]
@@ -35,10 +43,21 @@ for f in glob.glob(PACK + 'S2-*.csv'):
             if r.get(k): own[r['Provider UUID']][host(r[k])] += 1
 OWN = {p: c.most_common(1)[0][0] for p, c in own.items()}
 NOT_COURSE = re.compile(r'/subject/|/units?/|/news/|how-to-apply|course-fees|/fees|tuition-fee|articulation|future-students|pathway-to-university', re.I)
-DOMESTIC = re.compile(r'[?&][a-z_]*=(?:dom|domestic|local|aus|australian)(?:[&#]|$)|/domestic(?:[/?#]|$)', re.I)
-YEAR = re.compile(r'(?<![0-9])(20[1-3][0-9])(?![0-9])')
+DOMESTIC = re.compile(r'[?&][a-z0-9_.\-]*=(?:dom|domestic|local|aus|australian)(?:[&#;]|$)|/domestic(?:[/?#]|$)', re.I)
+YEAR = re.compile(r'(?<![0-9])(20[0-9][0-9])(?![0-9])')
 INTL = {'international', 'intl', 'int', 'overseas'}
-TODAY = datetime.date(2026, 12, 31)
+DOMV = {'domestic', 'dom', 'local', 'aus', 'australian'}
+TODAY = min(datetime.date.today(), datetime.date(2026, 12, 31))
+TS = re.compile(r'^\d{4}-\d{2}-\d{2}(?:[T ]\d{2}:\d{2}(?::\d{2}(?:\.\d{1,6})?)?(?:Z|[+-]\d{2}(?::?\d{2})?)?)?$')
+PINS = ('key_id', 'job_id', 'ordinal', 'field', 'year')
+LINK_STATUSES = {'', 'active', 'inactive', 'none', 'retired', 'withdrawn'}
+def decoded(u):
+    prev = None
+    while prev != u: prev, u = u, unquote(u)
+    return u
+def norm(u):
+    p = urlsplit(decoded(u or '').strip())
+    return (p.netloc.lower().removeprefix('www.'), p.path.rstrip('/'), p.query)
 HEX64 = re.compile(r'^[0-9a-f]{64}$')
 NO_LOCK = {'', 'n', 'no', 'false', '0', 'none', 'null'}
 YES = {'y', 'yes', 'true', '1'}
@@ -50,7 +69,9 @@ def lock_state(v):
     return 'unknown'
 
 def score(course, cricos, prov, page, lock, shape='flat'):
-    u = page.get('url', ''); reasons = []
+    u = decoded(page.get('url', '')); reasons = []
+    if shape == 'flat' and any((page.get(k) or '').strip() for k in PINS) and not all((page.get(k) or '').strip() for k in PINS):
+        reasons.append('HOLD_KEY_PIN_INCOMPLETE')
     ls = lock_state(lock)
     if ls == 'lock': reasons.append('FAIL_LOCK')
     elif ls == 'unknown': reasons.append('HOLD_LOCK_UNKNOWN')
@@ -66,7 +87,9 @@ def score(course, cricos, prov, page, lock, shape='flat'):
     if not (page.get('evidence_id') or '').strip(): reasons.append('FAIL_NO_EVIDENCE_ID')
     if not HEX64.match((page.get('sha256') or '').strip().lower()): reasons.append('FAIL_SHA256_INVALID')
     try:
-        cap = datetime.date.fromisoformat((page.get('captured_at') or '')[:10])
+        raw = (page.get('captured_at') or '').strip()
+        if not TS.match(raw): raise ValueError
+        cap = datetime.date.fromisoformat(raw[:10])
         if not (datetime.date(2026, 1, 1) <= cap <= TODAY): raise ValueError
     except ValueError:
         reasons.append('FAIL_CAPTURE_DATE')
@@ -76,15 +99,25 @@ def score(course, cricos, prov, page, lock, shape='flat'):
         reasons.append('FAIL_DOMESTIC_VIEW')
     if NOT_COURSE.search(u): reasons.append('FAIL_NOT_COURSE_PAGE')
     v, a = (page.get('view') or '').strip().lower(), (page.get('audience') or '').strip().lower()
-    if 'FAIL_DOMESTIC_VIEW' not in reasons and not (v in INTL or a in INTL): reasons.append('HOLD_AUDIENCE_UNPROVEN')
+    if 'FAIL_DOMESTIC_VIEW' not in reasons:
+        if v in DOMV or a in DOMV: reasons.append('FAIL_DOMESTIC_VIEW')
+        elif not (v in INTL or a in INTL): reasons.append('HOLD_AUDIENCE_UNPROVEN')
+        elif (v and v not in INTL) or (a and a not in INTL): reasons.append('HOLD_AUDIENCE_CONFLICT')
+    cs = (page.get('current_link_status') or '').strip().lower(); cl = (page.get('current_link_url') or '').strip()
+    if cs not in LINK_STATUSES: reasons.append('HOLD_CURRENT_LINK_STATUS_UNKNOWN')
+    elif cs == 'active' and not cl: reasons.append('HOLD_CURRENT_LINK_URL_MISSING')
     if reasons:
         return ('HOLD' if all(x.startswith('HOLD') for x in reasons) else 'FAIL'), ';'.join(reasons)
-    cl, cs = (page.get('current_link_url') or '').rstrip('/'), (page.get('current_link_status') or '').strip().lower()
-    if cl and cs == 'active' and cl == u.rstrip('/'):
-        return 'LINK_STATE', 'ACTIVE_LINK_SAME_PAGE (route: S3-Build-Links)'
-    return 'PASS_PROPOSED', ''
+    if cl and cs == 'active':
+        cn, un = norm(cl), norm(u)
+        if cn == un:
+            return 'LINK_STATE', 'ACTIVE_LINK_SAME_PAGE (route: S3-Build-Links)'
+        if cn[:2] == un[:2]:
+            return 'HOLD', 'HOLD_ACTIVE_LINK_SAME_PATH_DIFFERENT_QUERY'
+        return 'PASS_PROPOSED', 'REBIND_OF_ACTIVE_LINK (not a first binding)'
+    return 'PASS_PROPOSED', 'FIRST_BINDING'
 
-KEEP = ('key_id', 'job_id', 'ordinal', 'field', 'year', 'current_link_url', 'current_link_status', 'current_link_evidence_id')
+KEEP = ('key_id', 'job_id', 'ordinal', 'field', 'year', 'provider_id', 'current_link_url', 'current_link_status', 'current_link_evidence_id')
 
 def main(src, dst):
     out = []

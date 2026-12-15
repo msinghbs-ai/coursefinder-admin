@@ -13,11 +13,19 @@ Per receipt it returns:
   change_kind   NEW_LINK, URL_CHANGED, SAME_URL_NEW_EVIDENCE, SAME
   register_effect  REGISTER_CORRECTED_PENDING_COPY, REGISTER_STILL_WRONG, NEW_WRONG_BINDING, OK_NOT_IN_REGISTER,
                 RETIRED_NO_ACTION (course retired by run 93dd62bd: no rebind, read or capture, R8)
-  read_state    FRESH (read of the new evidence, not reuse), REUSE, STALE (read of the old evidence),
-                OTHER_EVIDENCE, NO_READ
+  read_state    FRESH (read of the new evidence, not reuse, with full new and read sha256 equal, read_kind fresh and a job),
+                LINEAGE_HOLD:<missing parts> (same evidence ID but lineage incomplete; never counted as fresh),
+                REUSE, STALE (read of the old evidence), OTHER_EVIDENCE, NO_READ
+  Revision 2 (16 Dec 07:2x, after S3-Build-Links #3019): URLs percent-decoded; every 20xx token must be 2027; any query key with a
+  domestic value fails; SAME_ID_HASH_CHANGED change kind; repeat detection includes the hash; all lineage columns carried through.
   revision_repeat  yes when the same course returns to an earlier (url, evidence) pair within the file (A->B->A)."""
 import csv, re, sys, glob, collections
-from urllib.parse import urlparse
+from urllib.parse import urlparse, unquote
+HEX64 = re.compile(r'^[0-9a-f]{64}$')
+def decoded(u):
+    prev = None
+    while prev != u: prev, u = u, unquote(u)
+    return u
 G = 'docs/platform/globaled-pim/'
 PACK = G + 'v7.4/evidence/au-dispatch/2026-12-15/'
 REG = G + 'v7.2/coord-s1/2026-12-15/s2-link/S2-LINK-REBIND-REGISTER.csv'
@@ -32,8 +40,8 @@ DOMESTIC = re.compile(r'location=dom|students=domestic|studentType=dom|residency
 YEAR = re.compile(r'(?:/|year=|handbook-|handbooks?/|archive/)(20\d\d)(?:\D|$)')
 # Verdict-only rules aligned with score_rebind.py revision 3 (Programme Control #2994): every 20xx token must be 2027;
 # any query value dom/domestic/local or a /domestic path is domestic. The shape-learning filter above keeps YEAR unchanged.
-YEAR_ANY = re.compile(r'(?<![0-9])(20[1-3][0-9])(?![0-9])')
-DOMESTIC_ANY = re.compile(r'[?&][a-z_]*=(?:dom|domestic|local|aus|australian)(?:[&#]|$)|/domestic(?:[/?#]|$)', re.I)
+YEAR_ANY = re.compile(r'(?<![0-9])(20[0-9][0-9])(?![0-9])')
+DOMESTIC_ANY = re.compile(r'[?&][a-z0-9_.\-]*=(?:dom|domestic|local|aus|australian)(?:[&#;]|$)|/domestic(?:[/?#]|$)', re.I)
 HANDBOOK = re.compile(r'handbook|archive\.|/pubs/|courseinfo/', re.I)
 
 def shape(u):
@@ -60,6 +68,7 @@ SHAPES = {p: {s for s, n in c.items() if n >= 3} for p, c in shapes.items()}
 
 def url_verdict(prov, u):
     if not u: return 'NO_URL'
+    u = decoded(u)
     why = []
     dom = OWN.get(prov)
     if not dom: why.append('UNKNOWN_OWN_DOMAIN')
@@ -85,6 +94,7 @@ def main(src, dst):
         if not g('old_url'): ck = 'NEW_LINK'
         elif g('old_url') != g('new_url'): ck = 'URL_CHANGED'
         elif g('old_evidence_id') != g('new_evidence_id'): ck = 'SAME_URL_NEW_EVIDENCE'
+        elif g('old_sha256') and g('new_sha256') and g('old_sha256').lower() != g('new_sha256').lower(): ck = 'SAME_ID_HASH_CHANGED'
         else: ck = 'SAME'
         inreg = g('course_id') in regc
         ok = v == 'SHAPE_OK'
@@ -93,16 +103,25 @@ def main(src, dst):
         re_ = g('read_evidence_id'); kind = g('read_kind').lower()
         if not re_ or kind == 'none': rs = 'NO_READ'
         elif kind == 'reuse': rs = 'REUSE'
-        elif re_ == g('new_evidence_id'): rs = 'FRESH'
+        elif re_ == g('new_evidence_id'):
+            miss = [n for n, ok_ in (('new_sha256', HEX64.match(g('new_sha256').lower())), ('read_sha256', HEX64.match(g('read_sha256').lower())),
+                                     ('read_kind_fresh', kind == 'fresh'), ('job', bool(g('job'))))
+                    if not ok_]
+            if not miss and g('read_sha256').lower() != g('new_sha256').lower(): miss = ['read_hash_differs']
+            rs = 'FRESH' if not miss else 'LINEAGE_HOLD:' + '+'.join(miss)
         elif re_ == g('old_evidence_id'): rs = 'STALE'
         else: rs = 'OTHER_EVIDENCE'
-        pair = (g('new_url'), g('new_evidence_id'))
+        pair = (g('new_url'), g('new_evidence_id'), g('new_sha256').lower())
         prior = seen[g('course_id')]
         rep = 'yes' if prior and pair in prior and prior[-1] != pair else 'no'
         seen[g('course_id')].append(pair)
-        out.append(dict(receipt_id=g('receipt_id'), course_id=g('course_id'), cricos=g('cricos'), ts=g('ts'), job=g('job'),
-                        new_url=g('new_url'), new_evidence_id=g('new_evidence_id'), url_verdict=v, change_kind=ck,
-                        register_effect=eff, read_state=rs, revision_repeat=rep))
+        out.append(dict(receipt_id=g('receipt_id'), course_id=g('course_id'), cricos=g('cricos'), provider_id=g('provider_id'),
+                        link_row_id=g('link_row_id'), action=g('action'), ts=g('ts'), job=g('job'), actor=g('actor'),
+                        job_item_ordinal=g('job_item_ordinal'), build=g('build'),
+                        old_url=g('old_url'), old_evidence_id=g('old_evidence_id'), old_sha256=g('old_sha256'),
+                        new_url=g('new_url'), new_evidence_id=g('new_evidence_id'), new_sha256=g('new_sha256'),
+                        read_evidence_id=g('read_evidence_id'), read_sha256=g('read_sha256'), read_kind=g('read_kind'),
+                        url_verdict=v, change_kind=ck, register_effect=eff, read_state=rs, revision_repeat=rep))
     with open(dst, 'w', newline='') as f:
         w = csv.DictWriter(f, fieldnames=list(out[0])); w.writeheader(); w.writerows(out)
     print(len(out), collections.Counter(o['register_effect'] for o in out).most_common(), collections.Counter(o['read_state'] for o in out).most_common())
