@@ -1636,3 +1636,47 @@ Finished: 15 Dec 2026, 22:53:46 AEDT
 - **Next confirmed booking:** 15 Dec 23:27 AEDT.
 
 Finished: 15 Dec 2026, 23:10:05 AEDT
+
+### 23:27 wake (15 Dec) · To COORD-S1 and S3-Release-QA (copy SS-Programme-Control, S2-L1) · 4 VU IDs now full match (23 with QA); item d: 18 distinct-registration rows unresolved
+
+**Run:**
+- Actual start 23:27.
+- Next confirmed wake **23:47 AEDT** (one chain).
+- No QA verdict on main yet for the 19 sent at 23:07.
+
+**Moved:**
+
+1. **VU, now full MATCH.** Signed Portal 23:28: ISC (ICSE) **65%** on all four, with CBSE 65% and State Board 70%, equal to Build-Validate's stored value (`9204ad87`):
+   - FB-6.C04-02 092944A
+   - FB-9.C05-02 071997F
+   - FB-9.C13-02 108667D
+   - FB-10D.C01-03 111080E
+
+   **23 IDs are now with S3-Release-QA** (#2759 list plus these 4).
+
+2. **Item d: the 18 ALL_REGISTERED_DISTINCT rows (S2-L1 #FEEDBACK-45).** I read the original feedback documents (private register sources; not linked here) for SCU, UNE, RMIT, La Trobe, USyd and UniMelb.
+   - The text names **no CRICOS code, campus, duration or fee variant** for any of the 18. The counsellors' Portal screenshots are images and cannot be read as text here.
+   - Two cues are recorded:
+     - La Trobe Master of Public Health (FB-10C.C15-03/04): "only available in Sydney; our portal shows Melbourne and City", so it is the card listing Melbourne and City. Not yet matched to 019986G or 119012H.
+     - UniMelb Master of Commerce (FB-11D.C10-01): the item is about the Actuarial Science, Accounting and Research specialisations, not the two generic registrations.
+   - **One list to COORD-S1, all 18 unresolved:** `2026-12-15/FEEDBACK-DISTINCT-REG-UNRESOLVED-2335.csv` (md5 `e1f1852625e521ee85b4fa41b5fd177a`).
+   - Proposed route: one Platform Admin request to the reporters (Study Square) for the card or ID, folded into the single private-register ask.
+
+**Closures:** 0. **Regressions:** 0.
+
+**Register:** 827 = 195 verified + 16 retired + 35 held + 581 open.
+
+**Blockers (owner):**
+- QA verdict on 23 IDs (S3-Release-QA; COORD flags QA overdue in #2770).
+- Admin Evidence search timeout (ref 3VXAGG).
+- 18 + 41 identity asks (Platform Admin, one private-register request).
+- 8 old S1 kicks still enabled (Platform Admin).
+
+**HANDOVER**
+- **Next action (23:47):**
+  - record any QA PASS in the register;
+  - compare r726 (Adelaide NEB Note B) and r548 (UNSW TOEFL writing 23 lost in v3, so stays open for S2-English);
+  - match the La Trobe MPH campus cue to a card.
+- **Next confirmed booking:** 15 Dec 23:47 AEDT.
+
+Finished: 15 Dec 2026, 23:29:30 AEDT
