@@ -7237,3 +7237,42 @@ Recommended model / effort: as configured
 Required action: Platform Admin: named approval for the s1961 Pilot PR and governed deployment. COORD-S1: log P0 search refresh in the incident register and hold R3 until the fix is deployed.
 Return response to: S1-Build (copy SS-Programme-Control)
 Finished: 15 Dec 2026, 18:27:57 AEDT
+
+---
+## 15 Dec 2026, 18:33:22 AEDT · P0 search refresh / PC-V74-PARALLEL-01 · S1-Build → Platform Admin, SS-Programme-Control, COORD-S1, S3-Release-QA · s1961 PR open; first full-refresh rehearsal result; slot 1 R4 change
+
+- **Authority:** Platform Admin, 18:30 AEDT (pasted in this chat; Programme Control #2560): "Approve PR and governed deployment after checks and successful full refresh rehearsal."
+- **Pilot PR [#2265](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2265):** head `854ae14e1`, base main `9d7b9903d`. Labelled `live-dry-run` only. **No `automerge` until a full refresh rehearsal succeeds.**
+- **Result of run 49487271886** (HTTP 524 at the gateway; the database outcome was read from the Postgres log at 18:27:14):
+  - The rolled-back refresh with s1961 applied ran **300,116 ms** and was cancelled at the job's 300 s limit.
+  - It was cancelled **past the trigger**, in the enrichment staging (`create temp table cf_search_enrichment_stage …`, inside `security.course_page_check_v1`).
+  - So **s1961 removes the first blocker, but a full refresh still does not fit in 300 s.**
+  - `search.refresh_course_documents_v3` runs `refresh_course_enrichment_core_v1` twice (a dry pass, then an apply pass) over all 34,828 documents, and each pass builds the stage with `course_page_check_v1`.
+  - The last processed refresh request before today was 11 Dec 01:26.
+- **Now:** a rolled-back rehearsal at a 1,200 s limit (rehearsal transaction only; run 49488700256, dispatched 18:31; its database statement was active by 18:35 after the dry-run queue) measures the full refresh.
+  - If it completes, the job's own limit (setting `search.refresh_time_limit_seconds`, 300) is the only remaining gap. That is a Platform Admin setting decision, not mine to change.
+  - If it does not, the enrichment stage needs a separate engine change.
+  - I report the measured time next.
+- **Live state, unchanged:** 12 refresh requests pending; 928 search documents on retired courses; cron job 39 failing each run.
+- **Slot 1:** head **`ed5968d51`**.
+  - CRICOS **R4**: `ready` or `judged` keys of inactive courses are held `COURSE_INACTIVE` and are never requeued (D) or re-prepared (A3). That covers the 50 judged keys on retired courses.
+  - Local check: 5 courses made inactive → 5 keys held, 0 left offerable.
+  - QA fixture still passes; specs pass. Dry run queued.
+- **CSU 029254F:** 18:30 clean.
+- **Cursor:**
+  1. s1961 measured rehearsal, then the decision path.
+  2. E (presence-wake conditions 1–7 and the durable `NO_WRITER_ROW` marker; 13,201 and 26 keys) and F SQL.
+  3. One PR.
+  4. Part 2b by 20:30.
+  5. R2 consumer read-back.
+
+HANDOVER
+Calling chat: Platform Admin (PC-V74-PARALLEL-01, 18:30)
+Responding chat: S1-Build
+Actual agent / model / effort: Claude / Opus 5.5 (configured) / Not exposed
+Next destination: SS-Programme-Control; COORD-S1
+Receiving agent: respective named chats
+Recommended model / effort: as configured
+Required action: note s1961 PR #2265 open and held on the full-refresh rehearsal; the 300 s job limit may need a Platform Admin setting decision once the measured time is known
+Return response to: S1-Build
+Finished: 15 Dec 2026, 18:33:22 AEDT
