@@ -1,0 +1,54 @@
+item,provider,scope,rule_key,state,live,set_at_aedt,value_md5,value_if_requested
+A3,global,global,band_detail,active,True,2026-12-08 07:41,91eda87395a2e718f691f6648bb9be05,
+A3,global,global,band_list_connectors,active,True,2026-12-09 20:58,1131b1eaf962f062b7701169cdea7e33,"[""\\s*,\\s*(?:and\\s+)?"", ""\\s+and\\s+"", ""\\s*&\\s*""]"
+A3,global,global,block_label_patterns_oet,active,True,2026-12-09 20:58,401c968fb17f3e8f74ffe43a817331f2,
+A3,global,global,block_label_patterns_pte,active,True,2026-12-09 20:58,a2583af353a47f43283c253934f2cf7e,"[""(?:\\mPTE\\M|\\mPearson Test of English\\M)(?:\\s+Academic)?""]"
+A3,global,global,block_label_patterns_toefl_ibt,active,True,2026-12-09 20:58,149cc284ec1c4c7c8eef1142533bc97e,"[""\\mTOEFL(?:\\s*[-]?\\s*iBT\\M|\\s+Internet[- ]based(?:\\s+Test)?)?""]"
+A3,global,global,exclude_patterns,active,True,2026-12-08 07:41,fb2fbf43d850d3474caf91caa6b6ad5a,
+A3,global,global,ielts_band_group_patterns,active,True,2026-12-09 20:58,9d5f54202919cf3362e11325621f736d,"[""{n}\\s+in\\s+each\\s+of\\s+the\\s+(?:two|three|four)\\s+components?\\s+of\\s+""]"
+A3,global,global,ielts_block_end_names,active,True,2026-12-09 20:58,6c54d95d35b519ea6f719477f867a209,
+A3,global,global,ielts_label_skip_patterns,active,True,2026-12-09 20:58,135196cca37f8cc47d05ac33bf5f77e4,
+A3,global,global,mention_patterns_cambridge,active,True,2026-12-09 20:58,defd2f26a55440bf1780c8675e5e84e0,
+A3,global,global,mention_patterns_celpip,active,True,2026-12-09 20:58,f7b72dc758e63eb94c27f51e2a1bc57f,
+A3,global,global,mention_patterns_ielts,active,True,2026-12-09 20:58,0cde86067606d10c2bb8e71229b076a6,
+A3,global,global,mention_patterns_oet,active,True,2026-12-09 20:58,b7ae137f455f749c1a9313b2a8fa8d24,
+A3,global,global,mention_patterns_pte,active,True,2026-12-09 20:58,48ecc6173ea5d2b754f14c43b3df6ab3,
+A3,global,global,mention_patterns_toefl_ibt,active,True,2026-12-09 20:58,7c8aa0cbc8fde6b46c7141c3ce72570d,
+A3,global,global,minimum_patterns,active,True,2026-12-11 00:32,27c3a9560107c20efbf6211e4153fff8,
+A3,global,global,non_academic_patterns,active,True,2026-12-08 07:41,bc5edd3878595f10d5e8cc03d737f811,
+A3,global,global,observation_minimum_patterns,active,True,2026-12-09 21:03,4b03bbbdc548b260c5fbb0f1373d7b61,
+A3,global,global,observation_overall_patterns,active,True,2026-12-09 21:03,4288bc7a421f7e54468bc24a8da07ec8,
+A3,global,global,observation_table_headers,active,True,2026-12-09 21:03,b0cfa57070f18e9fdd018dc54b28c7f8,
+A3,global,global,oet_range,active,True,2026-12-08 16:29,59b21462e6cbcd5ed73cfac827cc9645,
+A3,global,global,on_filled,active,True,2026-12-08 11:30,97554c0234a67756c82ec02261fa2f1a,
+A3,global,global,overall_patterns,active,True,2026-12-11 00:17,65c8466c97cd59aa18e6e6d8d3250fe8,
+A3,global,global,overall_range,active,True,2026-12-08 07:41,f01369e3a96339287bbed42d784c5b93,
+A3,global,global,pte_range,active,True,2026-12-08 16:29,c025647f6eab23d40305611e8d4f2d18,"[10, 90]"
+A3,global,global,quote_len,active,True,2026-12-08 07:41,0a33f2286c1f3b43f326ee176196dfc1,
+A3,global,global,score_lead_owner_patterns,active,True,2026-12-11 00:17,d2f2d9784971a45b93694503d92c6b65,
+A3,global,global,score_lead_patterns,active,True,2026-12-11 00:17,8af1a8241c3f5b2560748ca47fbd3c40,
+A3,global,global,sources,active,True,2026-12-08 07:41,4ef1a8d5a06c90f1981e8f4ca34c11d2,
+A3,global,global,test_band_group_patterns,active,True,2026-12-09 20:58,ad10802f1227eb1231b1b2553e2ca6c1,
+A3,global,global,test_block_end_names,active,True,2026-12-09 20:58,b97b6fe08efe122c52c372696c9423f3,
+A3,global,global,test_label_skip_patterns,active,True,2026-12-09 20:58,c1b0817273497f34c21cdaf02f59987f,
+A3,global,global,tests,active,True,2026-12-08 07:41,59b287f6633b1a9d2936cbd635fc81a4,"[""IELTS""]"
+A3,global,global,toefl_ibt_band_range,active,True,2026-12-08 16:29,4c021ab0c1d77b3fabaf34a1185c3c8b,"[0, 30]"
+A3,global,global,toefl_ibt_range,active,True,2026-12-08 16:29,a0b7cc631fadbc9736380d38e97e8f07,"[0, 120]"
+A3,global,global,year_sources,active,True,2026-12-09 19:50,df38f0a48ec4df2bbc365764abcc9065,
+A3,68022bdf-43e8-44b3-ac14-e9eed9f71e83,provider,minimum_patterns,active,True,2026-12-11 14:39,7ec189f9a629d9dd51e5495ed3533bad,
+A3,bac82321-ded7-4e10-a71d-b18f3ae4d1c7,provider,band_detail,retired,False,2026-12-08 17:04,8aff73326b14edef47915048fb50c22f,
+A3,bac82321-ded7-4e10-a71d-b18f3ae4d1c7,provider,band_detail,active,True,2026-12-08 19:45,91eda87395a2e718f691f6648bb9be05,
+A3,bac82321-ded7-4e10-a71d-b18f3ae4d1c7,provider,on_filled,retired,False,2026-12-08 17:04,97554c0234a67756c82ec02261fa2f1a,
+A3,bac82321-ded7-4e10-a71d-b18f3ae4d1c7,provider,on_filled,retired,False,2026-12-08 19:45,6414c600f06ebdba980fe031dc40b20b,
+A3,bac82321-ded7-4e10-a71d-b18f3ae4d1c7,provider,on_filled,retired,False,2026-12-08 20:42,97554c0234a67756c82ec02261fa2f1a,
+A3,bac82321-ded7-4e10-a71d-b18f3ae4d1c7,provider,on_filled,active,True,2026-12-08 20:43,6414c600f06ebdba980fe031dc40b20b,
+A3,bac82321-ded7-4e10-a71d-b18f3ae4d1c7,provider,tests,active,True,2026-12-08 17:04,89e4a0848bd78a1aa5f004db6dfe2aec,
+A3,bac82321-ded7-4e10-a71d-b18f3ae4d1c7,provider,year_sources,active,True,2026-12-08 17:04,df38f0a48ec4df2bbc365764abcc9065,
+A3,543b87b8-f0dd-4bc7-80d6-76252cfaabec,provider,(no english provider rows),,,,,the global rows apply
+A3,fa0e0d13-838a-42ff-b6a3-9cea84bd80b2,provider,(no english provider rows),,,,,the global rows apply
+A3,4f86e09a-557c-4544-a0a3-3eb5dc8468a9,provider,(no english provider rows),,,,,the global rows apply
+A3,349da14b-66b1-4c57-9dfd-6f9c36412432,provider,(no english provider rows),,,,,the global rows apply
+A3,8e1adb6c-e069-43db-9584-bd054255e702,provider,(no english provider rows),,,,,the global rows apply
+A3,de6d32b0-f91b-4dd0-a3da-a542f1aba5f2,provider,(no english provider rows),,,,,the global rows apply
+A3,e55396d2-869a-46ef-9d17-841c7eab1313,provider,(no english provider rows),,,,,the global rows apply
+A3,de2201a1-69ee-40ff-b6aa-0e54e535e6c0,provider,(no english provider rows),,,,,the global rows apply
