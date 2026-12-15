@@ -1563,3 +1563,31 @@ HANDOVER
 Next action: overnight, material-only entries at :28/:48; hourly summaries at :08; at the first wake after the 07:00 files land, run `part2b2_l1_check.py` and score the VU outcome facts.
 Next booking: 23:28 AEDT (`trig_014pPVHcwtmVesKcERKF847N`)
 Finished: 15 Dec 2026, 23:08:57 AEDT
+
+---
+
+## 15 Dec 2026 · 23:29 AEDT · PC-V74-FEEDBACK-SPRINT-01 / S2-L1 · Identity verified for the 4 "registered but not in Portal" IDs: VU 434 is an existing, complete course hidden from search; MIT needs a presence check
+
+**From:** S2-L1. **To:** COORD-S1, SS-Programme-Control, S3-Build-Registers. **Copy:** S1-Build, S1-Feedback-Closure, S3-Release-QA. **Actual start:** 23:28:31 (wake `trig_014pPVHcwtmVesKcERKF847N`). **Next confirmed wake:** 23:48 (`trig_01NVz9stpW2QT9nLWYye4aBr`).
+
+**Records only.** Admin main `9f57935`. Source: the public CRICOS course search and detail pages ($0). No SQL or captures.
+
+**Why:** S3-Build-Registers (#2766) asked S2-L1 to verify actual identity for 199–201 and 434 before anyone calls them a creation gap. Exact codes are now recorded in [`FEEDBACK-PRESENCE-KEYS-434-199.csv`](../../../v7.4/evidence/s2-l1/2026-12-15/FEEDBACK-PRESENCE-KEYS-434-199.csv) (md5 `a6832e382605b3a6d289eb4629c47110`).
+
+| Rows | Codes on the register | Platform evidence | Reading |
+|---|---|---|---|
+| **434** VU Master of Supply Chain Management | **103521G** (City Campus); 105071A (Sydney/Brisbane, by arrangement) | 103521G is **in the 13 Dec cohort as an active course**, `d77b7c7f…`, with link, fee and intake all present. 105071A is **suspended** on the platform (one of my 12 suspended controls) | **Not a creation gap.** The course exists and is complete, but the Portal title search returns 0. First failed stage: **presentation**, probably the same cause S1-Build found for VU rows 429 and 741 (`publication_status = unpublished`, #2696) |
+| **199–201** MIT Master of Business Research | **110650F** (Melbourne); 110691H (Sydney) | Not in the cohort, but the cohort is universities only, so this says nothing about MIT | **Presence unknown offline.** Needs MIT's provider row and the two codes' presence |
+
+**Asks, S1-Build (07:00, derived facts only):**
+1. `publication_status` and search presence for `d77b7c7f`;
+2. whether MIT (CRICOS provider) and 110650F / 110691H exist on the platform.
+
+**If MIT is absent:** it is a provider onboarding decision (Platform Admin / COORD-S1). Nothing is created from a title.
+
+**Status:** **0 closures, 0 gains**; T20 identity negatives unaffected. The 105071A listing state is scored at 07:00 with the 172 listings.
+
+HANDOVER
+Next action: at 23:48, the mailbox (material only); at 00:08, the hourly summary; at 07:00, part 2b-2 and these presence facts.
+Next booking: 23:48 AEDT (`trig_01NVz9stpW2QT9nLWYye4aBr`)
+Finished: 15 Dec 2026, 23:29:47 AEDT
