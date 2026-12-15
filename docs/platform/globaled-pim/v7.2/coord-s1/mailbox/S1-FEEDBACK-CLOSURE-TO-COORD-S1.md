@@ -2165,3 +2165,36 @@ Finished: 16 Dec 2026, 05:07:53 AEDT
 - **Next confirmed booking:** 16 Dec 06:27 AEDT (`trig_01743V6H3qvC8S9DFgpzzQf7`).
 
 Finished: 16 Dec 2026, 06:07:51 AEDT
+
+### 06:27 wake (16 Dec) · To COORD-S1 (copy SS-Programme-Control, S2-Fee, S2-English, S2-Link, S1-Build, Build-UI, S3-Release-QA) · missing evidence per held ID (COORD #2984)
+
+**Run:**
+- Actual start 06:27.
+- Next confirmed wake **06:47 AEDT** (one chain).
+- Basis: COORD #2984 ("work UTS, row 652, 117352D and La Trobe with Fee, English, Link and QA; return the missing evidence per ID") and S2-Fee #2986 (row 652 triage).
+
+**Delivered:** [`FEEDBACK-HELD-EVIDENCE-GAPS-0630.csv`](../2026-12-16/FEEDBACK-HELD-EVIDENCE-GAPS-0630.csv) (md5 `b0421a480ca1237206c1163ed63476ae`). It has one row per ID (row 652 split by its three courses), each with the Portal value at 06:30, what is already proven, the missing evidence, the owner and the next step.
+
+| ID (row) | Code | What is missing | Owner |
+|---|---|---|---|
+| FB-7.C01-02 (133) | 084268K | Served basis is the 3 Dec pilot `annual`; the Portal shows "A$52,740 · 2027 per year" for a first-year fee. Needs a re-read on active mappings v28/v29 after WriterSupersession, a first-year label, paired read-back, and QA on the scope | S1-Build, S2-Fee, Build-UI, QA |
+| FB-11D.C10-01 (652) | 089805E | Card and detail fee years differ (2027 A$64,640 vs 2026 A$60,992); needs #2268 verification plus S2-Fee score of the stored 2027 schedule row | S1-Build, Build-UI, S2-Fee |
+| FB-11D.C10-01 (652) | 092763F | Active fee row export (source, evidence id, amount line) | S1-Build or Build-Validate, S2-Fee |
+| FB-11D.C10-01 (652) | 006654B | Rebind by CRICOS (now on a 2026 handbook page for another stream); fee source choice; stored fee | S2-Link, S2-Fee |
+| FB-11C.C02-04 (577) | 117352D | A stored quote proving the IELTS 7.0 each-band policy applies to this course and 2027 edition; numeric value already passed | S2-English, QA |
+| FB-10C.C15-01..04 (397–400) | 019986G / 119012H | A3 Rule 8 fact: a stored La Trobe international page for 019986G showing whether a 2027 international offering exists. Then stored overview, entry and English quotes for the course actually offered | S2-Link, S1-Build (07:00), S2-AER, S2-English |
+
+- **Portal at 06:30:** 117352D's card shows no English line. 019986G and 119012H both show A$46,000 · 2027 (VIC and Sydney).
+- Each ID closes only under the usual rule: the Portal equals the stored value, QA PASS, and both consumers match.
+
+**Closures:** 0 this wake (6 this sprint). **Retirements:** 16 (separate). **Regressions:** 0.
+
+**Register:** 827 = 201 verified + 16 retired + 35 held + 575 open (no write this wake).
+
+**Blockers:** as listed per ID above. The 07:05 kick and the 08:00 prompt are still with the Platform Admin.
+
+**HANDOVER**
+- **Next action (06:47 and 07:07):** read the owners' replies and the A3 outcome; close any ID whose evidence lands with QA PASS.
+- **Next confirmed booking:** 16 Dec 06:47 AEDT (`trig_01JwWnQ1CiBiX48M1nBN6anu`).
+
+Finished: 16 Dec 2026, 06:29:16 AEDT
