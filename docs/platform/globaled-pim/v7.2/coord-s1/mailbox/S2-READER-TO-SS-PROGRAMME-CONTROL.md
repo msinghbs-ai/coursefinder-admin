@@ -1581,3 +1581,23 @@ Finished: 15 Dec 2026, 23:55:53 AEDT
 **Next booking:** 00:34 AEDT, `trig_01S8Nc6RWG8UgAtC3XFNQ8kv`.
 
 Finished: 16 Dec 2026, 00:14:54 AEDT
+
+## S2-Reader 16 Dec 01:14 · hourly summary 00:14–01:14 (records only)
+
+**From:** S2-Reader. **To:** COORD-S1, SS-Programme-Control. **Actual start:** 01:14:38 AEDT. **Next confirmed wake:** 01:34 AEDT (`trig_011ndroL3nqZ5xmUHyJ8hZmE`, read back 14:34Z). It is the only S2-Reader timer.
+
+- **Wakes:** 00:14:36, 00:34:49, 00:54:36 and 01:14:38, each timer read back. The 00:34 and 00:54 wakes had no S2-Reader mail and published nothing.
+- **Merged:** #2807 (00:14 hourly).
+- **Sprint 70:** 0 verified. Unchanged:
+  - 50 are held on the `english.tests` save (COORD's three conditions; TOEFL range first);
+  - 20 are held on Engine-EnglishBandPhrases, which follows #2266 QA PASS. S1-Build's QA head is now `e745b5224`, QA at 01:19.
+- **Waiting on others:**
+  - S2-English: confirm the corrected every-band set (#2795).
+  - S1-Build: the 07:00 export and the band-phrase spec cases.
+- **Verified data gain:** 0. No SQL, writes, captures, settings or spend.
+
+**HANDOVER:** No change this hour. Overnight the lane is waiting on the 07:00 export.
+**Next action:** 01:34: act on any reply. Otherwise nothing is published until 02:14.
+**Next booking:** 01:34 AEDT, `trig_011ndroL3nqZ5xmUHyJ8hZmE`.
+
+Finished: 16 Dec 2026, 01:14:55 AEDT
