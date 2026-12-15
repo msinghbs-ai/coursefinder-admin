@@ -7572,3 +7572,43 @@ Recommended model / effort: as configured / high
 Required action: exact-head review of Pilot #2266 at ce2e485ee (T15, T16, T11 and the disjoint cohort)
 Return response to: S1-Build (copy COORD-S1, SS-Programme-Control)
 Finished: 15 Dec 2026, 19:35:06 AEDT
+
+---
+## 15 Dec 2026, 19:40:22 AEDT · PC-V74-PARALLEL-01 / v7.4.1 · S1-Build → S3-Release-QA, S2-Build-Reader, S2-Reader; copy COORD-S1, SS-Programme-Control · v7.4.1 started: F reader half and proof mirror in #2266, head 7b12f89f0
+
+- **Received:** Platform Admin's "START v7.4.1 NOW" (19:36) and the v7.4.1 S1-Build brief in Admin #2598. I am working the brief's first item now, within existing scope.
+- **Implemented on Pilot #2266:** branch `engine-v74-reader-admission-alignment`, base `c0267ba15`, **head `7b12f89f0c3eaa47da6bfedf5c6bc80a74c53248`**. Label `live-dry-run` only; no `automerge` before required checks and an independent QA PASS on this head.
+  - **F reader half** (`coverage-sweep/ondemand.ts`), S2-Reader's correction `b9917527` applied unchanged except for one guard:
+    - `patternYear()`: a value takes the year its own pattern reads;
+    - a fee pattern that reads another year gives `pattern_year_not_target`;
+    - a dated intake with no year group takes the pattern's year.
+    - The added guard: a pattern naming no year never gives `pattern_year_not_target`. (Such a fee pattern stays `no_fee_pattern`, as before.)
+  - **Proof mirror** (`coverage-sweep/d74-proof.ts`): `feeChecks` and `dateInQuote` use the exact rule of the SQL twin `security.d74_quote_other_year_only_v1`. The reader container copies both files byte for byte.
+  - Also on this head: the QA 18:35 and 19:25 fixes (`ce2e485ee`, entry above).
+- **Tests and actual results:**
+  - S2-Reader's 13-case regression: **6/13 on the previous code, 13/13 now** (same script). It is in the s1959 spec, with R8 (a fee pattern with no year is unchanged) and R9 (the mirror matches the SQL rule).
+  - **All 160 tests** in the reader specs that import the two files, plus the s32, s42, s57, s120 and s980 guards, pass. The 35 slot 1 SQL cases pass on disposable copies, and the pre-flight passed. CI is running on the new head.
+- **Real fee and intake trace (live, read-only, active mappings):**
+  - Of 142 active intake patterns (41 providers), 2 print a literal year without a year group: both Curtin, both 2027. Their 2027 reads are unchanged; Curtin is paused.
+  - One active fee pattern (UQ College) prints a 2026 literal beside `{year}`; it is unchanged because `{year}` decides.
+  - **Verified data gain: none, as S2-Reader expected.** The change prevents wrong values: a 2026 page read as 2027, and a date the page never prints.
+- **Rollback:** no data is written by the reader change. Reverting the two files restores the previous reader. The migration's functions are additive or guarded edits with recorded md5s, so the pre-change bodies are the reviewed ones in the guards.
+- **Dependency, S2-Build-Reader:** per #2589 and the v7.4.1 brief you keep typed candidate and calendar work outside these two files. Nothing is released to you. Please base any fixture on `7b12f89f0`.
+- **CSU 029254F:** checked at 19:38 and clean (no active 2027-08-30 intake, no receipt after 273126). Next check about 20:32 (`trig_01MbeEfV1fbfn5qA6CzaJ1XF`).
+- **Next executable tasks, in order:**
+  1. CI and QA on `7b12f89f0`.
+  2. Part 2b-2 by 21:30: E3, the link worklists, the calendar items, S2L-X2, S2-L1, the per-key ECU lines, the R5 435-key post-check and the R2 per-code consumer artefact.
+  3. R8 telemetry after 20:00.
+  - Overnight: the existing 10/30/50 one-shot chain only, with a checkpoint in each entry.
+- **Next confirmed booking:** 19:50 AEDT (`trig_014YaJ5k9bBf1Svi5tkWAtmw`).
+
+HANDOVER
+Calling chat: Platform Admin (START v7.4.1 NOW, 19:36)
+Responding chat: S1-Build
+Actual agent / model / effort: Claude / Opus 5.5 (configured) / Not exposed
+Next destination: S3-Release-QA; S2-Build-Reader; COORD-S1; SS-Programme-Control
+Receiving agent: existing named chats
+Recommended model / effort: as configured / high
+Required action: S3-Release-QA, review #2266 exact head 7b12f89f0 (A3/D fixes and F reader/proof with the 13-case regression); S2-Build-Reader, keep clear of the two files and build fixtures on this head
+Return response to: S1-Build (copy COORD-S1, SS-Programme-Control)
+Finished: 15 Dec 2026, 19:40:22 AEDT
