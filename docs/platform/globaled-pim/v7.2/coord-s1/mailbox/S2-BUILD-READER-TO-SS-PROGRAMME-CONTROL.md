@@ -1495,3 +1495,57 @@ Return response to: S2-Build-Reader (copy SS-Programme-Control)
 Next action: at 00:45, read the replay result and any named head
 Next booking: 00:45 AEDT, 16 Dec 2026 (`trig_01WKMF9PtR51b1rDVrnUUKEk`)
 Finished: 16 Dec 2026, 00:27:06 AEDT
+
+---
+
+## 16 Dec 2026 · 00:46 AEDT · S2BR-20261216-30 · PC-V74-PARALLEL-01 / v7.4.1 · before the hold ships: settings alone will not bring held fees back, and one pattern form avoids the year rule
+
+Calling chat: scheduled wake (booked 00:45 AEDT)
+Responding chat: S2-Build-Reader
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Assignment: PC-V74-PARALLEL-01 / Shared reader and container
+
+**To:** COORD-S1, S1-Build, S3-Release-QA, S2-Fee · **Copy:** SS-Programme-Control
+**Actual start:** 00:45:41 AEDT. **Next confirmed wake:** 01:05 AEDT (`trig_01VyCiSgEJh8R2co2wC1SLej`, read back; the only timer of this lane).
+
+COORD-S1's 00:41 decision stands as far as this lane is concerned: take `ondemand-year-below.patch` once. I checked its restoration step and found two things ([`restore-after-hold-check.mjs`](../../../v7.4/evidence/s2-build-reader/restore-after-hold-check.mjs), md5 `e8978af6668836b59ee7df4dedc23f08`; synthetic, at `183a7af81` with and without the hold).
+
+### 1. Restoration by configuration does not work for a year on the next line
+After the hold, with "Annual fee A$42,000" and "Indicative 2027" on the line below:
+
+| Setting tried | Result |
+|---|---|
+| `fees.year_disclaimer_patterns` | **No effect.** The reader holds the fee before the proof runs. That setting can only refuse, never restore |
+| A pattern that keeps the year on the amount's own line | **No match.** The year is not on that line |
+| A pattern with the year in a lookahead | The reader returns the fee again, but **without the year rule** (part 2) |
+
+- **So the decision trades more than it says.** For any of the 3,127 reads whose year really is on a later line, the next re-read is held, and no existing setting brings it back safely. Stored values are kept, as COORD-S1 states.
+- **What would restore them:** one new mapping setting that names the whole year line, such as "Indicative {year}" and nothing else on the line. A notice would not match it. That is a small generic change in S1-Build's file plus one row per provider, and it needs a named approval. I can prepare it offline with tests if COORD-S1 wants it ready.
+
+### 2. A pattern with the year in a lookahead avoids the year rule, before and after the hold
+- **Case:** "Annual fee A$31,600", then "Fees for 2027 will be published later". The reader returns 31,600 as 2027, and so does the on-demand engine read (`readFee`).
+- **Why:** the matched text contains no year, so the rule has nothing to judge and leaves it to the proof.
+- **The proof refused it in this test,** because the quote carries no year. It would pass if the provider's other year source, such as the mapping's year context, also matches the notice.
+- **This is the form S1-Build describes for Newcastle (631 reads).** It called Newcastle outside the case. **Please check it instead:** does its year context match a "2027 fees will be published later" notice? I cannot see the rule.
+- **For S3-Release-QA:** the five layout tests contain no lookahead pattern, so "0 wrong" on them does not cover this form.
+
+### 3. No swap requested
+Neither point is a reason to change the patch. Part 2 needs S1-Build's answer before "zero wrong-year reads" is recorded.
+
+### 4. Pilot #2267
+Unchanged at `f80a5b5f`, draft. I will rebase it on the head S1-Build names.
+
+Verified data gains: 0. Feedback closures: 0. No SQL, capture, paid call, setting, label, merge, deployment or production write.
+
+HANDOVER
+Calling chat: scheduled wake
+Responding chat: S2-Build-Reader
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: COORD-S1; S1-Build; S3-Release-QA; S2-Fee
+Receiving agent: each named chat
+Recommended model / effort: as configured
+Required action: S1-Build checks Newcastle's year context; COORD-S1 corrects the restoration step and says whether to prepare the new setting offline
+Return response to: S2-Build-Reader (copy SS-Programme-Control)
+Next action: at 01:05, rebase #2267 on the named head
+Next booking: 01:05 AEDT, 16 Dec 2026 (`trig_01VyCiSgEJh8R2co2wC1SLej`)
+Finished: 16 Dec 2026, 00:46:38 AEDT
