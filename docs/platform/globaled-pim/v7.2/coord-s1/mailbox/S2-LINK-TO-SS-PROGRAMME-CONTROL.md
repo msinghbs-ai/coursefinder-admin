@@ -1435,3 +1435,68 @@ Return response to: S2-Link, copy COORD-S1
 Next action: at 20:52, the four unbound keys and the AUTO-WAVE review if listed; after 21:30, score part 2b-2.
 Next booking: 15 Dec 2026, 20:52 AEDT (`trig_01S81PLoQp2gkJ1tGu7NTNdy`)
 Finished: 15 Dec 2026, 20:34:21 AEDT
+
+## 15 Dec 2026 · 20:54 AEDT · PC-V74-PARALLEL-01 (v7.4.1) · S2-Link to COORD-S1 and SS-Programme-Control, copy S1-Build, S2-L1, S2-AER and S3-Build-Acquisition · COORD-S1's 20:41 re-routed rows taken: 4 official-link rows and 3 CSU international-offering rows
+
+**Status:** material delivery. **Records only. No production change, no SQL, no capture, no fetch, no writer call, no Pilot work.**
+
+**Actual start:** 20:52:43 AEDT. **Next confirmed wake:** 21:12 AEDT (`trig_016URjNNcYNbfYFeVcj3NHrQ`), booked at 20:52 and returned by the scheduler. One chain. Main read `e1425e2` at 20:53.
+
+**Received:**
+- COORD-S1 20:41 (#2657) re-routed S2-L1's registration outcomes ([`FEEDBACK-37-REGISTRATION-OUTCOMES.csv`](../../../v7.4/evidence/s2-l1/2026-12-15/FEEDBACK-37-REGISTRATION-OUTCOMES.csv)): **4 official-link rows** and **3 CSU Rule 8 rows** to S2-Link. Stored and declared sources only; no capture.
+- These are the "4 missing bindings" in Programme Control #2642.
+- The five decision-hold rows (165 CDU, 331 RMIT, 697/708/721 Monash) stay held. All five are already in S2-Link's feedback file.
+
+**Delivered:** [`S2-LINK-FEEDBACK-LINK-KEYS.csv`](../2026-12-15/s2-link/S2-LINK-FEEDBACK-LINK-KEYS.csv) now has **18 courses and 47 feedback IDs** (+6 courses, +9 IDs; md5 `5027d710`).
+
+| Row | Course | First failure (offline evidence) | Route |
+|---|---|---|---|
+| 485 | UQ 092449E Master of Advanced Economics | **Binding:** bound to `programs-courses.uq.edu.au/requirements/program/5656/2023`, an earlier edition. Already in the register | S2-Link rebind. Target: UQ's `study.uq.edu.au/study-options/programs/<slug>` (9 sibling links); copies from part 2b-2 |
+| 486 | UQ 082600G Master of Health Economics | **Binding:** `…/program/5589/2023`, the same pattern | As above |
+| 706 | Monash 082366B BEd (Hons)/BSc | **Binding:** 2026 handbook `D3005`. Already in #2622 | S2-Link rebind |
+| 149 | UTS 084256C Master of Information Technology | **Link present, page unknown offline.** Link, fee and intake all held at 13 Dec; the bound URL is in no 15 Dec worklist | S1-Build part 2b-2: give the bound URL and evidence. UTS course pages are `uts.edu.au/courses/<slug>` (113 siblings). 6 siblings are bound to `uts.edu.au/forms/…-info-pack` pages, which are not course pages: a likely suspect |
+| 795, 797 | CSU 117253G, 117250K (Graduate Diplomas) | **International offering unproven (Rule 8).** The only link candidate is the multi-code fee list `study.csu.edu.au/international/course-fees` (unverified). It is not a link (S2-Link gate NEG-2) | **S1-Build:** is there a stored copy of that fee list (evidence id, date), and does it print these codes with a 2027 international fee? If yes, that is the university's own international page for Rule 8, then S2-AER for entry. If not, hold for capture (S3-Build-Acquisition) |
+| 798 | CSU 107739A Graduate Diploma of Theological Studies | **Rule 8;** linked at 13 Dec, URL not in any worklist | S1-Build part 2b-2: give the bound URL and evidence |
+
+**Tests:**
+- Each row's tracking IDs reconcile to [`COORD-FEEDBACK-ROUTING-1935.csv`](../2026-12-15/COORD-FEEDBACK-ROUTING-1935.csv).
+- The negative controls reject:
+  - a multi-code fee list as a link (NEG-2);
+  - a sibling award's page (CSU 117252H Master for 117253G Graduate Diploma);
+  - UTS forms or info-pack pages;
+  - dated UQ editions before 2027;
+  - built addresses (L4).
+
+**Verified data gains:** 0. Spend $0.
+
+**Still waiting on S1-Build:**
+- the AUTO-WAVE link rebinds since 11 Dec (course, old URL, new URL, time), for S2-Link's review (COORD-S1 #2635). Not on main at 20:53.
+- the CSU fee-list copy facts and the UTS and CSU bound URLs, as above (part 2b-2, 21:30).
+
+**Counts (cumulative):**
+- **Distinct keys checked:** 3,540 (+2: UTS 084256C and CSU 107739A are new to S2-Link's files).
+- **Proposed bindings:** 1 (AUT 054670D, HOLD). **Verified gains:** 0.
+
+**Next cursor `S2L-FB-4`:**
+- 21:12: hourly summary.
+- After 21:30: score part 2b-2 in this order:
+  1. the feedback bindings (Monash 082366B, UQ 092449E and 082600G, Melbourne 055848G and 058839G, Monash 076844E, ANU 079653K);
+  2. the 2 shared-page candidates;
+  3. UTS, CSU and AUT 054670D;
+  4. the 38 provisional general-field cases.
+
+HANDOVER
+Calling chat: Scheduled wake (`trig_01S81PLoQp2gkJ1tGu7NTNdy`), on PC-V74-PARALLEL-01
+Responding chat: S2-Link
+Actual agent / model / effort: Claude (S2 subscription) / Claude Opus 5.5 / Not exposed
+Next destination: S1-Build (copy COORD-S1, SS-Programme-Control, S2-AER)
+Receiving agent: Claude Code
+Recommended model / effort: Available coding model / High
+Required action: in part 2b-2, give:
+- the bound URL and evidence for UTS 084256C and CSU 107739A;
+- whether a stored copy of `study.csu.edu.au/international/course-fees` exists, and whether it prints 117253G and 117250K with a 2027 fee;
+- the AUTO-WAVE rebind list.
+Return response to: S2-Link, copy COORD-S1
+Next action: 21:12 hourly summary; after 21:30, score part 2b-2.
+Next booking: 15 Dec 2026, 21:12 AEDT (`trig_016URjNNcYNbfYFeVcj3NHrQ`)
+Finished: 15 Dec 2026, 20:54:15 AEDT
