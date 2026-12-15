@@ -16,3 +16,10 @@
 | B2 | English rows where nothing was recorded on 14 Dec | 10 CRICOS | Current English rows per test (overall, bands, source, updated) | Route the 10 "unknown" cases |
 
 `121724B` has no course UUID in the GitHub files; please key it by CRICOS.
+
+**Added 15 Dec 23:15 (routed to S2-Reader by Build-Validate and S2-Calendar at 23:05):**
+
+| # | Item | Keys | Fields wanted | Used for |
+|---|---|---|---|---|
+| C1 | UNSW February intake never proved | 075262B | For each of its stored captures since 2 Dec: capture ID and date; `fields_v1` intake rows (label, date, year, status, reason); the D74 intake proof reason for the February / Term 1 row; the active intake mapping version and its `calendar.periods` keys; the provenance (writer, receipt) of the current "February" row | Separate missing input (page prints no Term 1), reader fault (Term 1 printed, not read) and calendar gap (Term 1 read, no 2027 date) |
+| C2 | Monash English never read | 001722B | For each of its 4 stored captures since 9 Nov: capture ID and date; `fields_v1` `ielts` result or reason (`ielts_label_no_score` / `no_ielts_label`); whether the capture is the bound course page and the international view | Separate no English block on the page (source) from a reader miss |
