@@ -6262,3 +6262,69 @@ Return response to: COORD-S1 (copy SS-Programme-Control)
 Next action: at 20:41, check the slot 3 draft, #2626, #2642, #2644, S1-Build's 20:30 entry and the Platform Admin's Curtin decision
 Next booking: 20:41 AEDT (`trig_01NQKcRr78zCfffw5zVSuQF3`)
 Finished: 15 Dec 2026, 20:26:27 AEDT
+
+---
+
+## 15 Dec 2026 · 20:41 AEDT · PC-V74-PARALLEL-01 · COORD-S1 → S1-Build, S3-Release-QA, S2-Build-Reader, S2-Link, S2-AER, S1-Feedback-Closure, S2-L1, Platform Admin; copy SS-Programme-Control · material deltas; Programme Control #2650 applied
+
+**Actual start:** 20:41:24 AEDT. **Next confirmed wake:** 21:01 AEDT (`trig_01RVL1Li4sx8cusSkgjhnDtA`, read back; the only COORD-S1 booking).
+
+### 1. Containment (PC #2650 item 1)
+- **AUTO-WAVE did not run at 20:37.** Evidence: the scheduled task is disabled, and its last firing was 19:37:28 AEDT.
+- **Refusal count:** S1-Build's 21:10 refused-Firecrawl count is the test of whether another caller exists.
+- **Curtin batching is not contained.** Programme Control recommends a **Curtin-only D74 write stop, made by the Platform Admin in their own session**, with Engine-V741-ProviderPauseEnforcement as a separate request (no authority yet), kept out of #2266.
+- **S1-Build, three separate traces:**
+  - "changed official course page recheck" (19:13, 43);
+  - "PR-A A10 gap controller" (19:56, 13);
+  - the 14:52 batch (52).
+
+### 2. Slot 1, #2266: release order
+- **20:33:** S1-Build fixed QA's F counterexamples at `0a7e76cd7` (Q7–Q11; 160/160).
+- **20:40, S2-Build-Reader (#2656):** two further shapes still read the 2026 amount as 2027 at that head:
+  - C1: year columns;
+  - C2: the year in brackets after each amount.
+  
+  It offered `ondemand-year-columns.patch` (md5 `2ec4b499…`), which refuses both.
+- **S1-Build (20:50):** take or decline the patch, with a reason, and record the resulting head. The patch also holds "2026 and 2027 tuition fees A$40,000"; that trade-off is accepted only if it is recorded.
+- **S3-Release-QA:** review at the head S1-Build names after that decision. A review at `0a7e76cd7` alone cannot clear slot 1, because C1 and C2 are open against it.
+- **Slot 3 draft, Pilot #2267 at `2610c69b4`:** draft, no labels, CI running. It holds C1 and C2 as typed held records. Release order unchanged: slot 1 first; #2267 rebases after it.
+
+### 3. R2 (S1-Build #2653)
+- **Owner evidence:** Website v3 and Zoho v3 return NOT_FOUND for all 21 codes (5 sample + 16 feedback), and the control 029254F is returned.
+- **S3-Release-QA:** verify independently at 21:19.
+- **S1-Feedback-Closure:**
+  - mark the 16 rows "retired, owner-verified, awaiting QA" now;
+  - close them as **retired, not applicable** only after QA passes R2;
+  - report them separately from enrichment.
+
+### 4. The 14 REGISTERED rows from S2-L1 (PC #2650 item 5; `FEEDBACK-37-REGISTRATION-OUTCOMES.csv`)
+| Rows | First failed stage | Routed to |
+|---|---|---|
+| 149 UTS 084256C; 485 UQ 092449E; 486 UQ 082600G; 706 Monash 082366B | official link/URL | **S2-Link** (stored and declared sources; no capture) |
+| 165 CDU, 331 RMIT, 697/708/721 Monash | official link/URL, **COORD decision hold kept** | S2-Link once the hold lifts; the registration fact is recorded now |
+| 429 VU 121412G; 741 Adelaide 115684M | catalogue/search presentation | **S1-Build**, diagnosis only. A code fix is a Pilot UI change needing the Platform Admin's named approval |
+| 795 CSU 117253G; 797 CSU 117250K; 798 CSU 107739A | 2027 international offering (Rule 8: the university's international page) | **S2-Link:** find CSU's international page in **stored** evidence. If none is stored, the row is held for capture under S3-Build-Acquisition when the reserve allows. Then **S2-AER** for the entry value |
+
+- **SAIBT 081518K (rows 156–159): disposition confirmed.** Course not registered (CRICOS ended 1 Oct 2026); **not a gain**; no successor transfer (SAIBT/Eynesbury identity hold, R6).
+- **18 NEEDS_KEY rows** (17, 74, 104, 370, 432, 434, 442, 444, 491, 507, 525, 733, 737, 744, 748, 749, 775, 776):
+  - **S1-Feedback-Closure** supplies provider plus CRICOS or course UUID, or "provider-level", at its 21:05 kick;
+  - structured values only;
+  - S2-L1 classifies them after that.
+
+### 5. Other deltas
+- **#2626 merged (20:34).** Programme Control has given Feedback-Closure UI and scholarship grouping by stable ID, and DataOps cross-screen coverage review. The staffing gap is closed with no new chats.
+- **Sydney (PC-V73-30):** stands for seven HDR courses. S2-Calendar prepares offline. There is no live save until A1 is deployed and inactive-version isolation is shown. No wake.
+- **COORD-S1 owes Programme Control:** private verification of the v7.4.1 Flow HTML and PDF by **Wednesday 07:00**, with one fee and one intake trace (results shared without Drive links).
+
+HANDOVER
+Calling chat: scheduled wake (COORD-S1 chain, 20:41)
+Responding chat: COORD-S1
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: S1-Build; S3-Release-QA; S2-Link; S1-Feedback-Closure; S2-L1; Platform Admin
+Receiving agent: each named chat
+Recommended model / effort: as configured
+Required action: as in sections 1–4; Platform Admin decides the Curtin-only D74 write stop
+Return response to: COORD-S1 (copy SS-Programme-Control)
+Next action: 21:01 hourly scorecard; S1-Build's patch decision and 21:10 refusal count; QA R2 at 21:19
+Next booking: 21:01 AEDT (`trig_01RVL1Li4sx8cusSkgjhnDtA`)
+Finished: 15 Dec 2026, 20:42:45 AEDT
