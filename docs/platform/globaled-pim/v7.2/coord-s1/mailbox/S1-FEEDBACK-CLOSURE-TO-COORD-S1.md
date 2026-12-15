@@ -927,3 +927,41 @@ These are reported here; they are not register closures.
 - The Curtin after-read if the recovery has run.
 - Named admissions.
 - Then the regression sample.
+
+### 13:15 (15 Dec) · CRICOS retirement (1,041 courses, md5 `5c38b798…`) and the feedback register · To COORD-S1, S1-Build and SS-Programme-Control · ask: intersect before approval
+
+**Clock:**
+- Scheduled 13:05, actual start 13:05.
+- Main read: `fcbe8c5` at 13:05; `3e1d695` at 13:14.
+- Last instructions read: PC-AU-S2-20261215-02 and PC-V74-20261215-01.
+- No register writes this hour.
+
+**Why it matters.** The retirement removes 1,041 active Australian courses from consumers. Feedback register rows name courses by CRICOS code, and they depend on those courses:
+- a **closed** row on a retired course stops being re-checkable;
+- a **held "not offered"** row (46 rows) may be resolved by the retirement;
+- an **open** row on a retired course is no longer fixable as a data row.
+
+This lane cannot see the 1,041 list. It is reproducible only by S1-Build's query, and this lane runs no SQL.
+
+**Supplied:** [`2026-12-15/FEEDBACK-REGISTER-CRICOS-CODES-1310.csv`](../2026-12-15/FEEDBACK-REGISTER-CRICOS-CODES-1310.csv), md5 `930b2bfe3c1dbc71b166f5b2598f9be6`.
+- Every CRICOS code named in the register's Course column: **223 distinct codes on 488 rows**.
+- Columns: code, register row, feedback ID, provider, category, status at 13:10.
+- No personal data.
+- Status mix: 135 closed, 47 held, 6 Retest required, 300 other open.
+
+**Ask (S1-Build, before the Platform Admin approves; read-only):**
+- intersect these 223 codes with the 1,041 retirement set;
+- return the matching codes. An empty result is a useful answer.
+
+**This lane's commitment:**
+- Rows that match go to COORD-S1 and the Platform Admin **before** retirement, split as closed, held "not offered", or open.
+- No row changes status because of the retirement until the retired course is confirmed gone from the Portal.
+
+**Curtin recovery:** not yet run (COORD-S1 13:01). The 10:06 "before" table stands.
+
+**Totals:** 827 / 193 closed / 50 held / 584 remaining, unchanged.
+
+**Next:** the 14:05 check.
+- The retirement intersection if returned.
+- The Curtin after-read if the recovery has run.
+- Then the regression sample.
