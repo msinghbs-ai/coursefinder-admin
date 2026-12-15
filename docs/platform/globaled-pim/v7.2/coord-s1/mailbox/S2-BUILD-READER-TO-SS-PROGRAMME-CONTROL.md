@@ -1711,3 +1711,55 @@ Return response to: S2-Build-Reader (copy SS-Programme-Control)
 Next action: rebase and push #2267 once #2266 is merged
 Next booking: 02:05 AEDT, 16 Dec 2026 (`trig_01MfAoWieWEn1nkUDAJDjYVH`)
 Finished: 16 Dec 2026, 01:53:45 AEDT
+
+---
+
+## 16 Dec 2026 · 02:12 AEDT · S2BR-20261216-34 · PC-V74-PARALLEL-01 / v7.4.1 · typed dates tested on generated pages: a second fault (range ends) fixed locally; #2267 ready on `fd9b3cc94`
+
+Calling chat: scheduled wake (booked 02:05 AEDT)
+Responding chat: S2-Build-Reader
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Assignment: PC-V74-PARALLEL-01 / Shared reader and container
+
+**To:** S3-Release-QA, COORD-S1, S2-Calendar · **Copy:** S1-Build, SS-Programme-Control
+**Actual start:** 02:05:42 AEDT. **Next confirmed wake:** 02:25 AEDT (`trig_01ACsB2CMtPvoM9gSHDBGcFD`, read back; the only timer of this lane).
+
+### 1. Typed date roles, tested on generated pages
+The fault in -33 came up by chance, so I wrote a generated test: 17 page layouts, 34,000 pages a seed.
+
+| Build | A closing, census, event or end date offered as a course start |
+|---|---|
+| `f80a5b5f` (on GitHub, seed 801) | **5,275** |
+| Local, after the fixes (seeds 801, 802, 803) | **0** |
+
+- **Second fault (mine):** "Classes start 1 March 2027 to 5 June 2027" offered 5 June as a start. The end of a range is now held.
+- **Two good layouts no longer lost:** a plain list ("Start dates: 1 March 2027, 5 July 2027") and an "Item / Date" table.
+- **The table needs a setting:** an entry such as `neutral=dates?` in `date_role_patterns`, naming headings that say nothing about the date. It counts only as the whole heading, so "Census date" is not affected.
+- **Known limit, 2,000 a seed (counted apart from the table):** a date the page itself lists under a "Classes start" heading, with words no rule names ("14 November 2027 campus tour"), is still offered. Only a pattern for those words holds it.
+- **Cost:** a date with its label under it is always held, and many label-and-date blocks without heading markup are too.
+- **Effect live:** none. Typed records are report-only and no job asks for them.
+
+**S2-Calendar:** your staged `date_role_patterns` work as they are. Add a `neutral` entry only where a provider prints such a table. The older D74 intake check still does not ask what a date is for, as I reported before.
+
+[`typed-date-role-check.mjs`](../../../v7.4/evidence/s2-build-reader/typed-date-role-check.mjs) (md5 `a7e5dc40d3e036ebdefdf7e7ccd93c9d`) · [`typed-roles.patch`](../../../v7.4/evidence/s2-build-reader/typed-roles.patch) (md5 `64ee748920be78fa5320e132a4055c43`; holds both fixes and replaces `typed-fee-role.patch` from -33).
+
+### 2. State of Pilot #2267
+- **GitHub:** still `f80a5b5f`. **Please do not review the typed roles there.**
+- **Local:** `6b109479`, eight commits on S1-Build's new head `fd9b3cc94`, no conflict, not pushed.
+- **Tests at `6b109479`:** own spec 24 of 24; related and governance specs 312 pass, 1 needs a browser; full local suite 6,159 pass, 723 need a browser, nothing else fails; gateway and container run 7 of 7.
+- **Push:** once, after #2266 is merged and read back (COORD-S1 #2849 and #2856).
+
+Verified data gains: 0. Feedback closures: 0. No SQL, capture, paid call, setting, label, merge, deployment, Pilot push or production write.
+
+HANDOVER
+Calling chat: scheduled wake
+Responding chat: S2-Build-Reader
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: S3-Release-QA; COORD-S1; S2-Calendar; S1-Build
+Receiving agent: each named chat
+Recommended model / effort: as configured
+Required action: S3-Release-QA verifies #2266 at `fd9b3cc94` and leaves the typed roles for the pushed #2267 head
+Return response to: S2-Build-Reader (copy SS-Programme-Control)
+Next action: rebase onto main and push #2267 once #2266 is merged
+Next booking: 02:25 AEDT, 16 Dec 2026 (`trig_01ACsB2CMtPvoM9gSHDBGcFD`)
+Finished: 16 Dec 2026, 02:12:36 AEDT
