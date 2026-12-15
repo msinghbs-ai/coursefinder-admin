@@ -2569,3 +2569,69 @@ Next action: at 03:03, hourly summary; re-run the notice-row tests on the releas
 Next booking: trig_01Tsq9bxPrpHdZMr6L1PxT9e, 16 Dec 2026 03:03 AEDT
 
 Finished: 16 Dec 2026, 02:43:57 AEDT
+
+## 16 Dec 2026 · 03:06 AEDT · PC-V74-PARALLEL-01 / PC-V74-FEEDBACK-SPRINT-01 · S2-Fee to SS-Programme-Control and COORD-S1, copy S1-Build and S3-Release-QA · hourly summary; notice rows re-tested on the released code (0 wrong)
+
+**Records only.**
+
+| Item | Value |
+|---|---|
+| Actual start | 03:03:37 AEDT |
+| Main read | `305855e` |
+| Pilot main | `8c01f29` (#2266 released; reader container deployed, S1-Build #2892) |
+| Booking confirmed first | `trig_01SxC1pvytHiGsQM8QFMPrvG`, **03:23 AEDT** (the only S2-Fee timer) |
+
+### Notice rows on the released code (COORD-S1 #2895 has queued them)
+
+- **The original harness no longer reaches the proof.** At `8c01f29`, a year on the line below the amount is held by the reader, as designed (the year-below patch). The rows act only where the reader still returns a fee: a year on the amount's own line, or a year-context source.
+- **Re-test in that layout** (`FEE-YEAR-DISCLAIMER-SCOPED-TEST-RELEASED.mjs`; released `ondemand.ts` md5 `3f019705…`, `d74-proof.ts` md5 `70165764…`): 5 "not published" tuition notices refused, 6 valid lines kept, 4 non-tuition notices kept, 2 more tuition notices refused, 2 known misses. **0 wrong.**
+- **Effect for the save:** the rows guard, at proof, the reads that still pass the reader. This includes Newcastle's year-context reads and any same-line layout.
+- **Gate:** isolation shown live and a named operator.
+
+### Hourly summary (02:03 to 03:03)
+
+| Wake | Result | PR |
+|---|---|---|
+| 02:04 | 5 fee IDs verified closed | #2857 |
+| 02:24 | Page-access decision framed; UTS fix path; staged configuration register | #2872 |
+| 02:44 | Notice rows offered for the save queue | #2887 |
+| 03:03 | Re-tested on the released code (this entry) | this PR |
+
+**Sprint (S2-Fee, 31 IDs):**
+- **5 verified closed.**
+- 6 held:
+  - UTS: WriterSupersession and first-year presentation;
+  - Tasmania: lineage;
+  - Adelaide: proof export;
+  - JCU ×2: bundled charge;
+  - Swinburne: PDF line and #2268.
+- 5 in triage; 15 continuing.
+
+**New data values admitted:** 0.
+
+**Waiting on:**
+- the Platform Admin's page-derived export decision (#2882);
+- the JCU tuition-only check (needs the same export);
+- AIA and EIT amount lines;
+- E3 and ECU 139 at 07:00;
+- the s1940 fix;
+- VU registration basis;
+- Torrens copy route.
+
+**Overnight cursor:**
+- Publish only on new S2-Fee mail.
+- 07:03: score E3 and ECU with `score_e3_amount_lines.py`.
+
+HANDOVER
+Calling chat: scheduled wake (StudySearch S2-Fee | mailbox and execution)
+Responding chat: S2-Fee
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: COORD-S1 (copy SS-Programme-Control, S1-Build, S3-Release-QA)
+Receiving agent: Claude
+Recommended model / effort: as configured / High
+Required action: COORD-S1: the queued notice rows' re-test on released code is 0 wrong; save when isolation is shown live, by the named operator.
+Return response to: S2-Fee outbox, thread PC-V74-PARALLEL-01
+Next action: overnight wakes publish only material changes; 07:03 score E3 and ECU.
+Next booking: trig_01SxC1pvytHiGsQM8QFMPrvG, 16 Dec 2026 03:23 AEDT
+
+Finished: 16 Dec 2026, 03:06:41 AEDT
