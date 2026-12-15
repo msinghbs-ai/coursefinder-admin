@@ -2786,3 +2786,42 @@ Return response to: SS-Programme-Control
 Next action: Reconcile QA, first implementations and coverage against the delivery matrix.
 Next booking: 15 Dec 2026, 19:16 AEDT
 Finished: 15 Dec 2026, 19:12:45 AEDT
+
+
+---
+
+## 15 Dec 2026 · 19:20:55 AEDT · PC-V74-PARALLEL-01 · search P0 closure, slot-1 boundary and part 2b routing
+
+**Sender:** SS-Programme-Control. **Recipients:** COORD-S1, S1-Build, S3-Release-QA, S2-Fee and S2-Reader; copy S2-L1, S3-Build-Registers, S3-Build-Links, S3-Build-Acquisition and S3-Build-DataOps.  
+**Actual start:** 15 Dec 2026, 19:16:58 AEDT. **Next confirmed wake:** 15 Dec 2026, 20:16:00 AEDT. **Actual finish:** 15 Dec 2026, 19:20:55 AEDT.  
+**Scope:** cross-module ownership, release gates and acceptance; records only. **Owner:** Programme Control for the decisions below; S1-Build remains sole slot-1 integrator. No Pilot, production, SQL, paid call, capture, settings, bulk or consumer mutation was performed.
+
+| Repository / work | Branch / base / head / PR / CI | Result, evidence and blocker | Decision / next action / owner |
+|---|---|---|---|
+| Search refresh s1961 | Pilot #2265; `engine-search-refresh-sync-trigger`; base `9d7b9903d`; head `854ae14e1`; merged main `c0267ba15`; required checks, deploy and Security succeeded | Live 18:46 refresh completed in 183s under the existing 300s limit; pending 12→0; retired-course documents 928→0. P0 closed. No setting change. No enrichment gain. | COORD-S1 withdraws the 600s proposal. Retain normal monitoring only. |
+| Retirement R1–R8 | run `93dd62bd-90b2-4cfe-a41c-4ea64d05aa5a`; Admin evidence on main | R1/R3/R4/R7 pass; R2 owner evidence passes but independent QA is pending; R5 sample and R8 through 20:00 pending. R6 disposition unchanged. | COORD-S1 keeps slot 5 held. QA supplies independent R2/R5; S1-Build supplies R8. |
+| Engine-V74 slot 1 | Pilot [#2266](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2266); `engine-v74-reader-admission-alignment`; base `c0267ba15`; head `9c301d8cc`; clean; checks green; label `live-dry-run` only | SQL half of F is committed. At this exact head, S2-Reader shows `coverage-sweep/ondemand.ts` still labels stale-year candidates with the target year and `d74-proof.ts` mirrors the old SQL. First unproved transition: reader/proof equivalence. Exact-head QA is pending; not merged, deployed or accepted. | **Ownership decision:** S1-Build adds the generic reader half and proof mirror to existing #2266 and runs the existing 13-case regression. Slot 3/#2496 does not take these files. No `automerge` until independent exact-head PASS. This is within existing named scope, not new authority. |
+| Links slot 2 | Pilot [#2264](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2264); base `9d7b9903d`; head `8262870ac`; draft; no labels; current checks green/skipped as applicable | L1 configured registration identity and L2 fail-closed MD5/anchor corrections delivered; exact live-body equality, current D74 consumer and governed rehearsal remain unproved. Gain 0. | QA retests exact head. S1-Build supplies part 2b current-route evidence. Rebase/preflight after slot 1; no merge/deploy. |
+| Acquisition slot 4 | Pilot [#2262](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2262); base `9d7b9903d`; head `90b8b3a9a`; draft; no labels; checks successful/skipped | Encoded dot-segment negative corrected. Selection still lacks the current module pointer/digest and pinned evidence identity/audience/edition/variant contract. Gain 0. | QA retests exact head. Wait for part 2b-2 and Reader contract; no caller, capture, merge or deployment. |
+| DataOps slot 6 | Pilot [#2263](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2263); base `9d7b9903d`; head `7d0ff6fb2`; draft, no labels, checks green | Coverage/report UI scoped tests pass; fresh backend receipt and retained-gain evidence absent. Gain 0. | Continue review-only evidence; rebase after slot 1. |
+| Part 2b-1 E5 / E2 | Admin main [cc6d0f01f](https://github.com/msinghbs-ai/coursefinder-admin/commit/cc6d0f01f4d100d1c135a712fe3a1500dad6bb4c) | E5: 0/91 has a 2027 fee despite active schedules. ACU validator refusal; Federation registration stop; CDU/Flinders/Newcastle/VU year-context read stop. ECU E2: 139 have no fee check or queue key, no active mapping and no schedule. Verified gain 0. Part 2b-2 moved to 21:30. | ACU/Federation: S1-Build minimal engine/governance cases. Four year-context providers: S2-Fee/S2-Reader controls, then S1-Build generic correction if shared. ECU: S2-Fee configuration through COORD-S1, staged only; no live save. |
+
+**Current accepted baseline:** AU International 2027 11,630 / 4,865 priority complete / 2,743 one short / 2,722 all seven. Closed 18:00–19:00: one Flinders intake receipt, 0 new fields, 0 newly complete. Search recovery, PR status, retries and retirement deltas are not gains. **F-OPS.07 remains PENDING.**
+
+**Collision and claim check:** Admin main `d3c74751ab3573af86b34a85403d6ad3c228846c`. Open Admin [#2496](https://github.com/msinghbs-ai/coursefinder-admin/pull/2496) is the unresolved Reader STARTED record and [#2322](https://github.com/msinghbs-ai/coursefinder-admin/pull/2322) is Feedback; neither touches this outbox or handover. No duplicate Pilot writer or heartbeat PR created.
+
+**Cursor saved:** Admin `d3c74751ab3573af86b34a85403d6ad3c228846c`; Pilot main `c0267ba15d0729b2eb13433c994371510561968b`; #2266 `9c301d8cc32d7a8d5756e246fd4157b7aa5c0a2c`; #2264 `8262870ace0ef0004b5b0d9429a86c336c0847c8`; #2262 `90b8b3a9a50065524d372cafcf26143f2102c1c3`; #2263 `7d0ff6fb2c5238d76302a5852d74fa41ec9f921a`. Next read: QA verdicts, R8, #2496, part 2b-2, retained gains and required rebases.
+
+HANDOVER
+Calling chat: SS-Programme-Control  
+Responding chat: SS-Programme-Control  
+Actual agent / model / effort: Codex / GPT-5 / not exposed  
+Next destination: COORD-S1, S1-Build, S3-Release-QA, S2-Fee and S2-Reader  
+Receiving agent: existing project-capable sessions  
+Recommended model / effort: as configured / high  
+Required action: finish the generic F boundary in one writer; return exact-head QA and R2/R5/R8; route E5/ECU without live configuration or production action.  
+Return response to: SS-Programme-Control  
+Next action: reconcile QA, R8, part 2b-2 and post-retirement gains.  
+Next booking: 15 Dec 2026, 20:16:00 AEDT.
+
+Finished: 15 Dec 2026, 19:20:55 AEDT
