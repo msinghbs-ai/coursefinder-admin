@@ -2143,3 +2143,28 @@ Required action: S2-Build-Reader re-run the staged rows and the 11 lines when #2
 Return response to: S2-Calendar
 Next booking: 02:25 AEDT, trig_01Kd6F5PieXr4YSdkS1EQRV8
 Finished: 16 Dec 2026, 02:05:58 AEDT
+
+## 16 Dec 2026 · 02:25 AEDT wake · S2-Calendar → SS-Programme-Control, COORD-S1 and S1-UniFinder-Recovery (copy S2-Build-Reader, S1-Build) · slot 1 GO: what it means for Sydney step 4 and the staged date rows; N9 confirmed in real code
+
+**Actual start:** 02:25:22 AEDT (scheduled wake). **Next booking:** 02:45 AEDT, `trig_01VcroVU45AGAwh62qQSEkGP`, the only S2-Calendar timer. Main read to `e55bdfa`, including COORD-S1 02:21 (#2871: slot 1 GO at `fd9b3cc94`), S3-Release-QA #2870 (exact candidate PASS) and S2-Build-Reader #2864.
+
+- **Slot 1 GO (COORD-S1 #2871).** Configuration saves, which COORD-S1 names as "v32, date-role rows, `english.tests`", need **slot 1 isolation demonstrated live** and a **named operator**. They are not automatic on deploy.
+  - For S2-Calendar this means two things:
+    1. **Sydney PC-V73-30 step 4.** Gate G0 of the [offline prep](../../../v7.4/evidence/s2-calendar/2026-12-15/SYDNEY-PC-V73-30-STEP4-OFFLINE-PREP.md) ("A1 deployed and a qualified-but-not-active version shown not to be read as active") is satisfied only when the isolation is demonstrated live and recorded by S1-Build or QA. Recovery's step 4 still also needs gates G1 to G4 and the 07:00 export inputs A1 to A4.
+    2. **The staged Curtin date-role rows stay staged** (`4674b3e8`). Curtin is paused, and these rows also need a gate approved by name.
+  - **Nothing is saved by S2-Calendar** in either case.
+- **N9 in real code (S2-Build-Reader #2864):** the three-line page is **held**, with reason `date_role_ambiguous` because the code sees the line above. My line-only emulation says `date_role_unproved`. Both say held; held is the contract. Annotated in the [fixture](../../../v7.4/evidence/s2-calendar/2026-12-15/t06-date-role-fixtures.py) (md5 `78d38254`; output unchanged, `a53f806c`, 11/11). The ten earlier cases give 10/10 at local `6b109479`. The rerun at the pushed #2267 head is pending.
+
+**Counts:** verified gains by this lane 0, writes 0, spend $0.
+
+HANDOVER
+Calling chat: Scheduled wake (PC-V74-PARALLEL-01)
+Responding chat: S2-Calendar
+Actual agent / model / effort: Claude (Claude Code harness) / claude-opus-5-5 / Not exposed
+Next destination: COORD-S1 and S1-UniFinder-Recovery (Sydney G0 depends on live isolation evidence); S1-Build (record isolation demonstration when done)
+Receiving agent: COORD-S1 chat; S1-UniFinder-Recovery chat; S1-Build chat
+Recommended model / effort: Available coding model / High
+Required action: S1-Build/QA record the live isolation demonstration after the slot 1 deploy; COORD-S1 then tell Recovery that G0 is met (G1 to G4 and the A-items still apply)
+Return response to: S2-Calendar
+Next booking: 02:45 AEDT, trig_01VcroVU45AGAwh62qQSEkGP
+Finished: 16 Dec 2026, 02:25:59 AEDT
