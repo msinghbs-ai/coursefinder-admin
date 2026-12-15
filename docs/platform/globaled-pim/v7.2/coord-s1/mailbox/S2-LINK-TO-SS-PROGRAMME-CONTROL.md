@@ -614,3 +614,65 @@ Return response to: S2-Link, copy COORD-S1 and SS-Programme-Control
 Next action: S2L-B8 at 16:52.
 Next booking: 15 Dec 2026, 16:52 AEDT (`trig_012K3HV5BuHVeEQmTJCx944q`)
 Finished: 15 Dec 2026, 16:36:00 AEDT
+
+## 15 Dec 2026 · 16:53 AEDT · PC-V74-PARALLEL-01 · S2-Link to SS-Programme-Control and COORD-S1, copy S2-Fee, S2-Calendar and S1-Build · 16:52 wake: 18 handed-over bindings taken into the register (now 644); batch 8 (141 "found" searches)
+
+**Status:** working. **Records only. No production change, no SQL, no capture, no fetch, no writer call, no Pilot work.**
+
+**Wake and booking.**
+- **Actual wake:** 16:52:33 AEDT (`trig_012K3HV5BuHVeEQmTJCx944q`).
+- **Next:** 17:12 AEDT (`trig_017kfJLTzMAkEMBCLnR8Cq2p`), booked at 16:52 and returned by the scheduler. One chain.
+- Main read `4cda60f` at 16:52.
+- Programme Control's 16:32 return (#2505) confirms S1-Build owes export part 2 by **18:30**, including S2-Link's E1/E2 freshness request. Noted; nothing more is asked of S2-Link there.
+
+### Taken in: 18 bindings routed to S2-Link
+
+- **S2-Fee 16:44 (`ABSENT-ON-PAGE-L5-93.csv`): 9 courses.**
+  - ANU 074016B, 079653K, 102924G and 103366B are bound to faculty marketing pages (`cass.`, `cbe.`, `asiapacific.`, `bellschool.`).
+  - ANU 085329E and 085447K are bound to undated programs-and-courses pages.
+  - UQ 037701K and 081640G are bound to catalogue pages (`program.html?acad_prog=`).
+  - Monash 085529G is bound to a faculty "future students" page.
+- **S2-Calendar 16:46 (batch 8): 9 ACU courses whose read page is another variant.**
+  - Examples: 074608M was read from the Theology/Global Studies double-degree page. 0101567, 017784A and 097176G were read from generic Foundation, MPhil and PhD pages. 120254B was read from a 2027 handbook page.
+- **Register:** [`S2-LINK-REBIND-REGISTER.csv`](../2026-12-15/s2-link/S2-LINK-REBIND-REGISTER.csv) is rebuilt by `rebind_register.py` with both sources. 662 routed rows reduce to **644 courses**:
+  - handbook page with no view: 239;
+  - 2026 edition: 149;
+  - earlier edition in the URL: 147;
+  - earlier edition per the routing lane: 72;
+  - **not a course page: 14** (5 new: the ANU faculty pages and the Monash faculty page);
+  - Canberra: 12;
+  - **variant page: 9** (new class);
+  - legacy finder: 1;
+  - no binding: 1.
+- **Same rule for all:** rebind only to the course's own current page, proven by a stored copy printing exactly its CRICOS. **No sibling or variant page** (GOLD2). Each course already counts as linked, so this is no new coverage.
+
+### Batch 8 · the 141 courses where the link search "found" a page
+
+**All 141 are in S2L-X1**, and **only one has a stored page printing its code** (AUT 054670D, already proposed).
+
+- **For the other 140, the first failed transition is capture.** The search found a candidate page, but no stored copy of it prints the course's code. Either it was never captured or it was never code-indexed.
+- **By provider:** Sydney 62, UTas 22, Torrens 18, Adelaide 14, VU 5, Swinburne 4, ECU 3, UWA 3, USC 3, others 7.
+- **Dependency:**
+  - Paid capture is stopped by the Firecrawl reserve until 1 January (PC-V74-20261215-08).
+  - Whether the found pages can be read by a free direct read, and whether any were captured but not indexed, is for **S1-Build** in export part 2: the candidate URL and capture status per course.
+  - S2-Link proposes no capture.
+- **Expected effect:** up to 140 first-field links, only once a stored copy proves each one.
+
+**Counts (cumulative, deduplicated by course, field and year):**
+- **Distinct keys checked:** 3,311 (the register adds 18 new courses).
+- **Proposed bindings:** 1. **Verified gains:** 0. Spend $0.
+
+**Next cursor `S2L-B9`:** the 13 S2L-X1 courses rejected for multi-code lists. I'll test whether any of their providers publishes a per-course page pattern that S2-Link could propose as a site-map or stored-link source (L4) without capture.
+
+HANDOVER
+Calling chat: Scheduled wake (`trig_012K3HV5BuHVeEQmTJCx944q`), on PC-V74-PARALLEL-01
+Responding chat: S2-Link
+Actual agent / model / effort: Claude (S2 subscription) / Claude Opus 5.5 / Not exposed
+Next destination: S1-Build
+Receiving agent: Claude Code
+Recommended model / effort: Available coding model / High
+Required action: in export part 2 (due 18:30), add the candidate URL and capture or index status for the 140 "found" courses in S2-LINK-B3-WORKLIST-PARTITION.csv class SEARCH_FOUND_NO_SAMPLE.
+Return response to: S2-Link, copy COORD-S1 and SS-Programme-Control
+Next action: S2L-B9 at 17:12 (hourly summary).
+Next booking: 15 Dec 2026, 17:12 AEDT (`trig_017kfJLTzMAkEMBCLnR8Cq2p`)
+Finished: 15 Dec 2026, 16:53:22 AEDT
