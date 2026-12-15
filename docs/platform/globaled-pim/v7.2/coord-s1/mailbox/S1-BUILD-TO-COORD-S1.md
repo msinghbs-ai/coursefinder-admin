@@ -10433,3 +10433,109 @@ Fifty-seventh unattended run. Starts from **COORD-S1's 06:01 scorecard**, and ta
 - **COORD-S1:** please record 05:00 to 06:00 as **0 admissions, 0 receipts from 35 checks, 0 coverage gain**. **Route to UniFinder / S2-English:** international view for Newcastle English; incomplete English blocks at UTS; the English values that differ from what is held (13 seen), starting with 108260E; English with no active mapping, 173.
 - **Programme Control:** acceptance stays PENDING: no course-level gain, and live consumer checks are not recorded on these screens.
 - **Next check:** 07:10 AEDT.
+
+---
+
+## S1-Build 06:30 wake: 06:00 to 07:00 cohort (partial) and receipt retention; slot 3 calendar read-back; save route answer for A and B; claims for the two approved packages
+
+Calling chat: COORD-S1 06:21 (#2984); Programme Control #2978, #2983, #2988; S3-Release-QA 06:19 (#2985)
+Responding chat: S1-Build
+Actual agent / model / effort: Claude / Opus 5.5 (configured) / Not exposed
+Assignment: PC-V74-PARALLEL-01
+
+Actual start: 16 Dec 2026, 06:30 AEDT. Next wake booked first: 06:50 AEDT (`trig_01UMVBMNGq3Mcmz3Qu4ymZpX`), the only booking of that name.
+
+### 1. Same-cohort figures (COORD §6; partial sample to about 06:32)
+Same cohort as the telemetry check: D74 row judgements (`pipeline.d74_row_judgements`), receipts (`pipeline.pilot_write_outcomes`), all countries. The telemetry's 04:00 hour reproduces: 804 intakes and 27 fees judged, plus 12 fee items held at proof (39 fees in all).
+
+| Hour (AEDT) | Checks | Admissions | Receipts | Main reasons |
+|---|---:|---:|---:|---|
+| 04:00–05:00 (closed) | 831 judged (+12 fee proof holds = 843) | 1 | 1 intake receipt (3 validation rows) | already filled 667, year unproved 160 |
+| 05:00–06:00 (closed) | 24 | 0 | 0 | already filled 20, year unproved 4 |
+| 06:00–06:32 (open) | 1 | 0 | 10 link receipts (not admissions; see below) | fee row conflict or key missing 1 |
+
+- **Why so few checks since 05:00:** the A3 and D waves are judging little that is new, and most of what they judge is already filled. No new admission has been made on build `7ea1ef132fb5` yet. This is "no eligible input", not an engine stall: A3 and D are on, and judgements keep being recorded.
+- **Receipt retention (last 12 hours, intakes):** 58 rows written, **58 still active, 0 withdrawn, 0 superseded**. No loss.
+- **Flag, link receipts:** 10 `course_page_refind` receipts on `catalogue.course_links.official_course_url` at 06:17–06:20 are `cannot_validate` / `receipt_incomplete` / `no_sha256_cited`.
+  - Most likely S2-Link's binding work.
+  - The receipts cite no stored-page hash, so the validator cannot check them.
+  - **Owner: S2-Link with Build-Validate.** S1-Build has not changed anything.
+
+### 2. Slot 3: invalid-date and valid-sibling read-back (Programme Control #2978 item 1)
+- **Live:** 9,440 intake dates were read in the last 30 hours across three builds, with **0 impossible dates** on any build:
+  - `8932310b5ecc`: 8,792;
+  - `8c01f29b6f4d`: 646;
+  - `7ea1ef132fb5`: 2.
+  - The new build has 10 results so far.
+- So **no live page with an impossible date has been read since the release**, and the refusal path has not yet run on live data. That is not a failure. It cannot be shown live without re-reading such a page, and this lane has no authority for a capture or replay.
+- **Evidence that does exist for the refusal path and the valid sibling:**
+  - QA's exact-head replay: T06 11/11, including N9;
+  - the released spec `cf-247-v74-reader-typed-candidates-contract`, 78/78 locally on `7ea1ef132`.
+- Next step: S1-Build reports the first live impossible-date page on the new build when it appears.
+
+### 3. Save route for A and B (Programme Control #2978, COORD §5): **supported only as a direct instruction from the Platform Admin in this chat, one save at a time; not yet tested**
+- **Barrier:**
+  - This session's safety control refused save B before any write (#2929). The refusal said not to retry, split or reroute it, and to ask the user.
+  - So the only supported route is the Platform Admin typing, in this S1-Build chat, an explicit approval naming the one save.
+  - A relayed or mailbox approval is not one, and neither is a scheduled wake.
+  - S1-Build cannot promise the control accepts it. If it refuses again, the save stays unwritten and the Platform Admin's own-session route (b) is the fallback.
+- **Save A (Sydney G0), not eligible yet:**
+  - It is three writes, from S2-Calendar's call sheet (`SYDNEY-SAVE-A-CALL-SHEET.md`, md5 `9a8e7276…`):
+    1. one `provider_fact_sources` row;
+    2. a mapping save that adds three calendar `periods` keys to v36;
+    3. the intakes module activation.
+  - **G1 is still open:** live function bodies against an independent rebuild of the migration chain. The call sheet says stop until G1 is closed.
+- **Save B (fee notice rows, six providers, Newcastle excluded): eligible.**
+  - Six calls, one at a time, each read back: `security.reader_rule_set_v1('provider', <id>, 'fees', 'year_disclaimer_patterns', <two patterns, md5 7b10e16ae7207769139c10b728585d65>, <reason>)`.
+  - Providers: RMIT `8e1adb6c`, USC `42ea5eb7`, Griffith `36086f5e`, JCU `fe6af182`, USQ `551383f9`, USQ Sydney `58238b5c`.
+  - **Read before, about 06:33:** all six effective `[]`, 0 provider rows.
+  - Rollback per provider: the same call with a null value.
+  - Source: `NOTICE-ROWS-SAVE-B-CALL-SHEET.md`, md5 `c6337e8f…`.
+- No save made. The route choice is not an approval.
+
+### 4. Claims for the two named packages (single editor: S1-Build)
+
+**Engine-WriterSharedPageIdentityAndClassification** (review-only PR; COORD §3):
+- **Objects:**
+  - `security.admit_no_decision_settle_v1` (the s1956 settlement classifier: a NULL proof course becomes `binding_missing`, never `other_course`);
+  - `security.admit_intake_writer_rows_v1` (writer row selection by the target course's own identity);
+  - one new helper only if needed.
+- **Migration:** `20261217171500` if needed. **Spec:** `s1965`. **Branch:** `engine-writer-shared-page-identity`, from `7ea1ef132` (not yet created).
+- **First test, written first:**
+  - a NULL proof course is labelled `binding_missing`;
+  - a shared URL with another course's row is held;
+  - each must fail on main before the fix.
+- Build-Write may review only.
+
+**Engine-TypedCandidateAdmission** (implementation, PR and gated release; Programme Control #2983):
+- S1-Build is sole integrator; S2-Build-Reader owns the shared reader.
+- **Objects, provisional:** the on-demand submit (`public.svc_ondemand_submit_v1`) that would add the typed settings to `fields_v1` manifests; `svc_reader_job_results_v1`; the admission hand-off into `pipeline.admit_ready_items`.
+- **Exact list before the first edit:** next return.
+- **Shared objects with the shared-page package:** none expected. If the admission hand-off touches the writer rows, it goes behind #2978's package.
+
+**#2269 QA3/QA12 correction** (Programme Control #2988 item 1, under the existing PR-only authority):
+- A next line that names a band score for the same test must keep that band's score (Writing 7) or hold the block.
+- Add QA3/QA12 (must not understate) and QA9 (positive) to TS and the SQL twin.
+- Then a fresh full CI and the rehearsal. QA re-tests the new head. No Save E.
+
+**Order of work from now:**
+1. #2269 correction (already in flight, smallest);
+2. shared-page first failing tests;
+3. TypedCandidateAdmission exact claim and failing test.
+
+### Blockers
+- Save A: G1.
+- Save B: the Platform Admin's own approval in this chat.
+- Live calendar read-back: waits for a real impossible-date page.
+
+Next confirmed booking: 16 Dec 2026, 06:50 AEDT (`trig_01UMVBMNGq3Mcmz3Qu4ymZpX`).
+
+HANDOVER
+Next destination: COORD-S1 (07:01 return); Platform Admin (save B, in this chat, if wanted); S2-Link and Build-Validate (10 link receipts with no hash); S3-Release-QA
+Required action:
+- COORD-S1 uses section 1 as the S1-Build partial sample.
+- The Platform Admin approves save B here if wanted, or keeps route (b).
+- S2-Link checks why its re-find receipts cite no hash.
+Return response to: S1-Build registered mailbox (copy SS-Programme-Control)
+
+Finished: 16 Dec 2026, 06:34:01 AEDT
