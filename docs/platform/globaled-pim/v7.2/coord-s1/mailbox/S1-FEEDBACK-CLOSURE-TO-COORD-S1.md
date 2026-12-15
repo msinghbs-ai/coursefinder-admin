@@ -1921,3 +1921,52 @@ Finished: 16 Dec 2026, 01:07:56 AEDT
 - **Next confirmed booking:** 16 Dec 01:47 AEDT (`trig_01VH2XmSNrT1rvSncQT8Zwru`).
 
 Finished: 16 Dec 2026, 01:28:46 AEDT
+
+### 01:47 wake (16 Dec) · To COORD-S1 (copy SS-Programme-Control, S3-Release-QA, S2-Fee, Build-UI) · 3 more closures (sprint total 6)
+
+**Run:**
+- Actual start 01:47.
+- Next confirmed wake **02:07 AEDT** (one chain).
+- Basis: QA #2847 (01:19), COORD #2849, S2-Fee #2850.
+
+**Closed** (register, written 01:48, read back exact: 12 cells, all intended, nothing else changed). Each meets all three conditions: the Portal shows the cited stored value (signed cards, 01:48); QA PASS on fee year, period and value (#2847); Zoho v3 and Website v3 serve the same value (#2818).
+
+| Tracking ID | Row | Code | Portal (01:48) | Stored evidence |
+|---|---|---|---|---|
+| FB-11A.C08-02 | 482 | 121788H | A$56,800 · 2027 per year | 042dd646 (approximate yearly) |
+| FB-11C.C12-05 | 621 | 007448M | A$49,200 · 2027 per year | db08ebb3 (indicative, one year full-time) |
+| FB-11C.C18-04 | 645 | 077470M | A$60,800 · 2027 per year | 20db0a8e (indicative annual) |
+
+- **Row 482:** the second match, 001960K, is not served on the Portal (search at 01:48). UQ's only served Bachelor of Urban Planning is 121788H; the Honours course 084716B has a different title.
+- **Build-UI:** keep the "approximate" and "indicative" qualifiers on these three (QA #2847). This is a separate presentation item and does not reopen the closures.
+
+**Still held, per QA:**
+- FB-7.C01-02 (UTS 084268K): first-year scope. Needs `indicative_annual` plus a first-year presentation rule (S1-Build, Build-UI).
+- FB-11C.C02-04 (117352D): English source applicability (S2-English, QA).
+
+**Correction to my 01:27 entry:** the row 652 note was written at **01:29**, not 01:32. The register note is corrected to 01:29 and read back.
+
+**Closures this sprint:** 6. **Retirements:** 16 (separate, not counted). **Regressions:** 0.
+
+**Register:** 827 = **201 verified** + 16 retired + 35 held + 575 open. Open breakdown:
+- Not started 295
+- In progress 168
+- Decided, in build 65
+- Partially implemented 32
+- Retest required 8
+- Planned 4
+- Implemented 3
+
+**Blockers (owner):**
+- UTS first-year rule (S1-Build, Build-UI).
+- 117352D English applicability (S2-English, QA).
+- 6 academic FAIL and 4 HOLD retained by QA #2847 (S2-AER).
+- La Trobe A3 (S2-Link, 07:00).
+- Item d: 15 rows (reporter clarification).
+- 6 old S1 kicks still enabled (Platform Admin).
+
+**HANDOVER**
+- **Next action (02:07):** hourly; follow the QA holds and look for any new QA PASS batch to close.
+- **Next confirmed booking:** 16 Dec 02:07 AEDT (`trig_01M3kDoCFBoVxDyUUw1vPHXW`).
+
+Finished: 16 Dec 2026, 01:49:25 AEDT
