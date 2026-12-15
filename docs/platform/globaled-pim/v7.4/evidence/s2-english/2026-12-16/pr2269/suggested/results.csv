@@ -1,0 +1,70 @@
+group,id,test,text,accepted,note,settings_today,settings_A,settings_A_and_B
+S2-English 37,P1,IELTS,IELTS Academic: overall 6.5; no sub-band below 6.0,hold,"phrase after a semicolon: the block ends at the semicolon today; kept as a hold, not changed here",ok: hold,ok: hold,ok: hold
+S2-English 37,P2,IELTS,IELTS Academic overall 6.5 with no sub-band below 6.0,6/6/6/6,phrase,gap: hold,gap: hold,ok: 6/6/6/6
+S2-English 37,P3,IELTS,IELTS overall 6.5 with sub-scores of no less than 6.0,6/6/6/6,phrase,gap: hold,gap: hold,ok: 6/6/6/6
+S2-English 37,P4,IELTS,IELTS overall 6.5 and a minimum sub-band score of 6.0,6/6/6/6,phrase,gap: hold,gap: hold,ok: 6/6/6/6
+S2-English 37,P5,IELTS,IELTS overall 6.5 and 6.0 in each skill,6/6/6/6,control,ok: 6/6/6/6,ok: 6/6/6/6,ok: 6/6/6/6
+S2-English 37,P6,IELTS,"IELTS: 6.5 overall, minimum of 6 in each component",6/6/6/6,control,ok: 6/6/6/6,ok: 6/6/6/6,ok: 6/6/6/6
+S2-English 37,P7,IELTS,IELTS overall 6.5 (no individual band below 6),6/6/6/6,control,ok: 6/6/6/6,ok: 6/6/6/6,ok: 6/6/6/6
+S2-English 37,P8,IELTS,IELTS overall band score of 6.5 with no band less than 6.0. Applicants must also,6/6/6/6,control,ok: 6/6/6/6,ok: 6/6/6/6,ok: 6/6/6/6
+S2-English 37,P9,IELTS,"IELTS overall 6.5 with no band below 6.0 in listening, reading, writing and speaking",6/6/6/6,control,gap: hold,ok: 6/6/6/6,ok: 6/6/6/6
+S2-English 37,P10,IELTS,"IELTS overall 6.5 with a minimum of 6.0 in each band (listening, reading, writing, speaking)",6/6/6/6,control,ok: 6/6/6/6,ok: 6/6/6/6,ok: 6/6/6/6
+S2-English 37,G1,IELTS,IELTS (or equivalent): Overall score of 7.0 (with no band less than 6.5 in Reading & Writing and 7.5 in Speaking & Listening),7.5/6.5/6.5/7.5,"two groups, FB-10D.C13-04",gap: hold,ok: 7.5/6.5/6.5/7.5,ok: 7.5/6.5/6.5/7.5
+S2-English 37,G2,IELTS,IELTS overall 7.0 with no band less than 6.5 in reading and writing and 7.0 in speaking and listening,7/6.5/6.5/7,two groups,gap: hold,ok: 7/6.5/6.5/7,ok: 7/6.5/6.5/7
+S2-English 37,G3,IELTS,"IELTS (Academic): minimum overall band of 7.0 (with no individual band less than 7.0 in reading, listening and speaking and no less than 6.5 in the writing band) or equivalent.",7/7/6.5/7,"control, s1843 read-back",gap: hold,ok: 7/7/6.5/7,ok: 7/7/6.5/7
+S2-English 37,G4,IELTS,"IELTS overall 7.0 (Listening, Reading and Speaking 7, Writing 6.5)",7/7/6.5/7,"list then score, FB-9.C10-04 shape",ok: 7/7/6.5/7,ok: 7/7/6.5/7,ok: 7/7/6.5/7
+S2-English 37,G5,IELTS,"IELTS overall 7.0: Listening 7.0, Reading 7.0, Writing 6.5, Speaking 7.0",7/7/6.5/7,control,ok: 7/7/6.5/7,ok: 7/7/6.5/7,ok: 7/7/6.5/7
+S2-English 37,G6,IELTS,IELTS overall 7.0 with no band below 6.5 and 7.0 in writing,6.5/6.5/7/6.5,one band higher,ok: 6.5/6.5/7/6.5,ok: 6.5/6.5/7/6.5,ok: 6.5/6.5/7/6.5
+S2-English 37,G7,IELTS,"IELTS overall 7.0, no band below 7.0 except writing 6.5",7/7/6.5/7,control,ok: 7/7/6.5/7,ok: 7/7/6.5/7,ok: 7/7/6.5/7
+S2-English 37,G8,IELTS,IELTS overall 7.0 with 6.5 in reading and writing 7.0 in speaking and listening,7/6.5/6.5/7,no separator,gap: hold,ok: 7/6.5/6.5/7,ok: 7/6.5/6.5/7
+S2-English 37,H1,IELTS,IELTS overall 7.0 with no band below 6.5 in writing,hold,must hold: only one band stated,ok: hold,ok: hold,ok: hold
+S2-English 37,H2,IELTS,IELTS overall 7.0 with no band less than 6.5 in reading and writing,hold,must hold: two bands stated,ok: hold,ok: hold,ok: hold
+S2-English 37,H3,IELTS,IELTS overall 7.0 with no band below 6.5 and writing must not fall under 7.0,hold,must hold: writing has other words,ok: hold,ok: hold,ok: hold
+S2-English 37,H4,IELTS,IELTS overall 7.0 with no band below 6.5; writing 7.0,hold,must hold: writing scored after the cut,ok: hold,ok: hold,ok: hold
+S2-English 37,H5,IELTS,IELTS overall 7.0 with no band below 6.5. Writing must be at least 7.0.,hold,must hold: writing scored in the next sentence,ok: hold,ok: hold,ok: hold
+S2-English 37,H6,IELTS,IELTS overall 6.5,hold,control: overall only,ok: hold,ok: hold,ok: hold
+S2-English 37,H7,IELTS,IELTS overall 6.5. PTE Academic 58 with no band below 50,hold,control: another test's band,ok: hold,ok: hold,ok: hold
+S2-English 37,H8,IELTS,IELTS overall 6.5 with no band below 6.25,hold,control: further digit,ok: hold,ok: hold,ok: hold
+S2-English 37,H9,IELTS,IELTS overall 6.5 with no band below 7.0,hold,control: band above overall,ok: hold,ok: hold,ok: hold
+S2-English 37,T1,PTE,PTE Academic overall 58 with no sub-band below 50,50/50/50/50,phrase,gap: hold,gap: hold,ok: 50/50/50/50
+S2-English 37,T2,PTE,PTE Academic overall 58 with sub-scores of no less than 50,50/50/50/50,phrase,gap: hold,gap: hold,ok: 50/50/50/50
+S2-English 37,T3,PTE,PTE Academic overall 58 with a minimum sub-band score of 50,50/50/50/50,phrase,gap: hold,gap: hold,ok: 50/50/50/50
+S2-English 37,T4,PTE,PTE Academic overall 65 with no score less than 58 in writing,hold,must hold: only one band stated,ok: hold,ok: hold,ok: hold
+S2-English 37,T5,PTE,"PTE Academic with a minimum overall score of 63 and the following minimum scores: 58 for listening, 59 for reading, 60 for writing and 76 for speaking",58/59/60/76,"control, s1844 read-back",ok: 58/59/60/76,ok: 58/59/60/76,ok: 58/59/60/76
+S2-English 37,T6,PTE,PTE Academic overall 65 with no section below 58 and writing must not fall under 65,hold,must hold: writing has other words,ok: hold,ok: hold,ok: hold
+S2-English 37,T7,PTE,"PTE Academic overall 65 (Listening, Reading and Speaking 65, Writing 58)",65/65/58/65,list then score,ok: 65/65/58/65,ok: 65/65/58/65,ok: 65/65/58/65
+S2-English 37,T8,TOEFL_IBT,"TOEFL iBT: 91, with Listening 22, Reading 22, Writing 26, Speaking 24.",22/22/26/24,"control, s1844 read-back",ok: 22/22/26/24,ok: 22/22/26/24,ok: 22/22/26/24
+S2-English 37,T9,TOEFL_IBT,TOEFL iBT total 79 with sub-scores of no less than 13,13/13/13/13,phrase,gap: hold,gap: hold,ok: 13/13/13/13
+S2-English 37,T10,TOEFL_IBT,TOEFL iBT total 79 with a minimum section score of 13,13/13/13/13,phrase,gap: hold,gap: hold,ok: 13/13/13/13
+S2-Reader 4,R-N1,IELTS,IELTS Academic with an overall band score of no less than 6.5,hold,S2-Reader: overall must not become every band,ok: hold,ok: hold,ok: hold
+S2-Reader 4,R-N1b,IELTS,IELTS Academic overall band score of no less than 6.5 (no band below 6.0),6/6/6/6,S2-Reader: overall phrase plus real band rule,gap: hold,gap: hold,gap: hold
+S2-Reader 4,R-N5,IELTS,IELTS minimum band score of 6.5 overall,hold,S2-Reader: score followed by overall,ok: hold,ok: hold,ok: hold
+S2-Reader 4,R-P8,IELTS,IELTS overall 7.0 with each band score of no less than 6.5,6.5/6.5/6.5/6.5,S2-Reader: band-wide form,gap: hold,gap: hold,ok: 6.5/6.5/6.5/6.5
+next line,QA1,IELTS,IELTS Academic overall 7.0 with no sub-band below 6.0. Writing must be 7.0,hold or 6/6/7/6,"same line, next sentence (QA reports a hold)",ok: hold,ok: hold,ok: hold
+next line,QA2,IELTS,IELTS Academic overall 7.0 with no band below 6.0 ↵ Writing must be 7.0,hold or 6/6/7/6,"QA: older wording, already wrong on the released reader",ok: hold,ok: hold,ok: hold
+next line,QA3,IELTS,IELTS Academic overall 7.0 with no sub-band below 6.0 ↵ Writing must be 7.0,hold or 6/6/7/6,"QA3, exact text",ok: hold,ok: hold,ok: hold
+next line,QA7,IELTS,"IELTS Academic overall 7.0 with no band below 6.0, Writing 7.0 and Writing 6.0",hold,QA: two Writing scores that disagree; already read on the released reader,WRONG: 6/6/7/6,WRONG: 6/6/7/6,WRONG: 6/6/7/6
+next line,QA9,IELTS,IELTS Academic overall 7.0 with no sub-band below 6.0,6/6/6/6,QA9 positive: one minimum for every band,gap: hold,gap: hold,ok: 6/6/6/6
+next line,QA9b,IELTS,IELTS Academic overall 7.0 with a minimum sub-band score of 6.0 ↵ Apply by 30 November,6/6/6/6,positive: the next line is about something else,gap: hold,gap: hold,ok: 6/6/6/6
+next line,QA12,IELTS,IELTS Academic overall 7.0 with a minimum sub-band score of 6.0 ↵ Writing 7.0,hold or 6/6/7/6,"QA12, exact text",ok: hold,ok: hold,ok: hold
+next line,N1,IELTS,IELTS Academic overall 7.0 with no sub-band below 6.0 ↵ • Writing: 7.0,hold or 6/6/7/6,bulleted next line,ok: hold,ok: hold,ok: hold
+next line,N2,IELTS,IELTS Academic overall 7.0 with no sub-band below 6.0 ↵  ↵ Writing 7.0,hold or 6/6/7/6,blank line between,ok: hold,ok: hold,ok: hold
+next line,N3,IELTS,IELTS Academic overall 7.0 with no sub-band below 6.0 ↵ 7.0 in Writing,hold or 6/6/7/6,score before the band,ok: hold,ok: hold,ok: hold
+next line,N4,IELTS,IELTS Academic overall 7.0 with no sub-band below 6.0 ↵ Minimum of 7.0 for Writing and Speaking,hold or 6/6/7/7,two bands on the next line,ok: hold,ok: hold,ok: hold
+next line,N5,IELTS,IELTS Academic overall 7.0 with no sub-band below 6.0\r ↵ Writing 7.0,hold or 6/6/7/6,Windows line ending,ok: hold,ok: hold,ok: hold
+next line,N6,IELTS,IELTS Academic overall 7.0 with no sub-band below 6.0 ↵ Listening 6.0 ↵ Reading 6.0 ↵ Writing 7.0 ↵ Speaking 6.0,hold or 6/6/7/6,four bands listed under the rule,ok: hold,ok: hold,ok: hold
+next line,N7,IELTS,IELTS Academic overall 7.0 with no sub-band below 6.0 ↵ Reading 6.0 ↵ Writing 7.0,hold or 6/6/7/6,the higher band is on the second line,ok: hold,ok: hold,ok: hold
+next line,N8,IELTS,IELTS Academic overall 7.0 with no sub-band below 6.0 ↵ IELTS Writing 7.0,hold or 6/6/7/6,next line repeats the test name,ok: hold,ok: hold,ok: hold
+next line,N9,IELTS,IELTS Academic overall 7.0 with no sub-band below 6.0 ↵ The Writing score must be at least 7.0,hold or 6/6/7/6,words around the band,ok: hold,ok: hold,ok: hold
+next line,N10,IELTS,IELTS Academic overall 7.0 with no sub-band below 6.0 ↵ Results must be less than two years old ↵ Writing 7.0,hold or 6/6/7/6,one unrelated line between,ok: hold,ok: hold,ok: hold
+next line,N11,IELTS,IELTS Academic overall 7.0 with no sub-band below 6.0 ↵ Writing 6.0,hold or 6/6/6/6,next line agrees with the rule,ok: hold,ok: hold,ok: hold
+next line,K1,IELTS,IELTS Academic overall 7.0 with no sub-band below 6.0 ↵ PTE Academic overall 65 with Writing 65,6/6/6/6,positive: next line is another test,gap: hold,gap: hold,ok: 6/6/6/6
+next line,K2,IELTS,IELTS Academic overall 7.0 with no sub-band below 6.0 ↵ TOEFL iBT 94 with Writing 7,6/6/6/6,positive: another test's section score in the IELTS range,gap: hold,gap: hold,ok: 6/6/6/6
+next line,K3,IELTS,IELTS Academic overall 7.0 with no sub-band below 6.0 ↵ Academic writing workshops run in week 7,6/6/6/6,positive: 'writing' and a 7 that are not a score,gap: hold,gap: hold,gap: hold
+next line,K4,IELTS,IELTS Academic overall 6.5 with no band below 6.0 ↵ Duration 2 years,6/6/6/6,positive: ordinary page,ok: 6/6/6/6,ok: 6/6/6/6,ok: 6/6/6/6
+next line,X1,PTE,PTE Academic overall 65 with no sub-band below 58 ↵ Writing 65,hold or 58/58/65/58,QA3 shape for PTE,ok: hold,ok: hold,ok: hold
+next line,X2,PTE,PTE Academic overall 65 with a minimum sub-band score of 58 ↵ Writing must be 65,hold or 58/58/65/58,QA12 shape for PTE,ok: hold,ok: hold,ok: hold
+next line,X3,TOEFL_IBT,TOEFL iBT total 94 with a minimum section score of 20 ↵ Writing 27,hold or 20/20/27/20,QA12 shape for TOEFL,ok: hold,ok: hold,ok: hold
+next line,X4,PTE,PTE Academic overall 65 with no section below 58 ↵ Writing 65,hold or 58/58/65/58,"older wording, next line, PTE",ok: hold,ok: hold,ok: hold
+next line,X5,PTE,PTE Academic overall 65 with no sub-band below 58 ↵ Apply by 30 November,58/58/58/58,positive: QA9 shape for PTE,gap: hold,gap: hold,ok: 58/58/58/58
+next line,X6,PTE,PTE Academic overall 65 with no sub-band below 58 ↵ IELTS Writing 7.0,58/58/58/58,positive: next line is another test,gap: hold,gap: hold,ok: 58/58/58/58

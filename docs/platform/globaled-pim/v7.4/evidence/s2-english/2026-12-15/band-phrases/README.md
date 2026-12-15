@@ -19,7 +19,8 @@ The 27 existing reader specs give 126 passed and 2 failed with and without the s
 | File | Use |
 |---|---|
 | `band-cases.json` | Sentences and wanted results, for S1-Build's spec |
-| `config-values.json` | Settings A (existing keys) and B (new key `english.every_band_patterns`) |
+| `config-values.json` | Settings A (existing keys). Settings B (new key `english.every_band_patterns`) are S2-Reader's `every-band-patterns-staged.json`; the set first kept here was withdrawn on 16 Dec 2026 |
+| [`../../2026-12-16/pr2269/`](../../2026-12-16/pr2269/README.md) | The later run on Pilot #2269, with next-line cases |
 | `candidate-ts.patch`, `candidate-twin.sql` | Suggested text for both readers; not a migration |
 | `on-filled.sql`, `on-filled-output.txt` | How `english.on_filled` treats a row with no bands |
 | `run.sh` | Runs everything: `PILOT_ROOT=<#2266 checkout> PGHOST=/tmp PGUSER=postgres bash run.sh` |

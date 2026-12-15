@@ -2,7 +2,7 @@
 # PILOT_ROOT=<read-only checkout of Pilot #2266 f5dc000f6> PGHOST=/tmp PGUSER=postgres bash run.sh [output folder]
 # Local only: drops and creates the scratch database s2eng_bands; no network, no platform access. Node 22.18 or later.
 set -euo pipefail
-cd "$(dirname "$0")"; O=${1:-$(mktemp -d)}; W=$(mktemp -d); DB=s2eng_bands
+cd "$(dirname "$0")"; O=${1:-$(mktemp -d)}; mkdir -p "$O"; W=$(mktemp -d); DB=s2eng_bands
 P="psql -d $DB -v ON_ERROR_STOP=1 -q -At"; export PGOPTIONS='-c client_min_messages=warning'
 mkdir -p "$W/cand/supabase/functions"; cp -r "$PILOT_ROOT/supabase/functions/coverage-sweep" "$W/cand/supabase/functions/"; [ -d "$PILOT_ROOT/supabase/functions/_shared" ] && cp -r "$PILOT_ROOT/supabase/functions/_shared" "$W/cand/supabase/functions/"
 python3 -I apply_candidate.py "$W/cand"
@@ -12,7 +12,7 @@ settings() { python3 - "$1" <<'PY'
 import json, sys
 c = json.load(open('config-values.json')); d = {}
 if sys.argv[1] in ('config', 'all'): d.update(c['A_settings_only'])
-if sys.argv[1] == 'all': d.update(c['B_after_engine_change'])
+if sys.argv[1] == 'all': k = 'english.every_band_patterns'; d[k] = json.load(open('../../../../../v7.2/coord-s1/2026-12-15/s2-reader/every-band-patterns-staged.json'))[k]  # S2-Reader's set
 for k, v in d.items(): print("insert into pipeline.rr values ('%s', $j$%s$j$) on conflict (k) do update set v = excluded.v;" % (k, json.dumps(v)))
 PY
 }

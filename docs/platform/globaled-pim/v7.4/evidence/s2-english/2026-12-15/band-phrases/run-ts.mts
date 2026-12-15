@@ -4,7 +4,7 @@ const R = await import(pathToFileURL(f + 'ondemand.ts').href), P = await import(
 const cfg = JSON.parse(fs.readFileSync('config-values.json', 'utf8')), alt = (x: string[]) => '(' + x.join('|') + ')'
 const base = { groups: [cfg.A_settings_only['english.ielts_band_group_patterns'][0]], conn: alt(['\\s*,\\s*(?:and\\s+)?', '\\s+and\\s+']) } as any
 if (mode !== 'today') { base.groups = cfg.A_settings_only['english.ielts_band_group_patterns']; base.conn = alt(cfg.A_settings_only['english.band_list_connectors']) }
-if (mode === 'all') base.every = cfg.B_after_engine_change['english.every_band_patterns']
+if (mode === 'all') base.every = JSON.parse(fs.readFileSync('../../../../../v7.2/coord-s1/2026-12-15/s2-reader/every-band-patterns-staged.json', 'utf8'))['english.every_band_patterns']  // S2-Reader's set
 const block = { ...base, skip_rx: alt(['Life Skills', 'UKVI General', 'General Training', 'One Skill', 'test', 'centre', 'preparation', 'course']), end_rx: '\\m(TOEFL|PTE|Pearson|Cambridge|Duolingo|OET|C1 Advanced|CAE)\\M' }
 const snap = { ielts_block: block, english: { year_sources: ['not_required'], sources: ['course_page'], band_detail: 'per_band', quote_len: [8, 400], overall_range: [4, 9], tests_rx: '\\m(IELTS)\\M',
   overall_rx: '(overall[[:space:]]+(score[[:space:]]+)?(of[[:space:]]+)?{n}(?![.0-9])|(^|[^.0-9]){n}[[:space:]]+overall\\M)', minimum_rx: '(no[[:space:]]+band([[:space:]]+score)?[[:space:]]+below[[:space:]]+{n}(?![.0-9])|minimum[[:space:]]+(score[[:space:]]+)?(of[[:space:]]+)?{n}[[:space:]]+in[[:space:]]+each)' } } as any
