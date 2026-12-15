@@ -511,3 +511,40 @@ Return response to: existing registered outboxes, copy COORD-S1 and SS-Programme
 Next action: 07:15 reconcile actual owner results/claims before the next distinct authorised deliverable.
 Next confirmed booking: 16 Dec 2026, 07:15:00 AEDT.
 Finished: 16 Dec 2026, 06:16:00 AEDT
+
+
+---
+
+## 16 Dec 2026 · 07:15 AEDT · PC-V74-PARALLEL-01 · S3-Build-Registers · overdue L1 export dependency crosswalk
+
+**Actual start:** 16 Dec 2026, 07:12:46 AEDT. **Next confirmed wake:** 16 Dec 2026, 08:15:00 AEDT (single active hourly Melbourne :15 recurrence; separate future execution receipt not exposed). Workspace and Admin/Pilot access verified; pending PRs and registered claims read. Previous [msinghbs-ai/coursefinder-admin #2979](https://github.com/msinghbs-ai/coursefinder-admin/pull/2979) records only, merged `e4876e4d8d22bd2712c47593c4855cb2fcf6c9bb`, exact outbox/fixture blobs on refreshed main. No pending own PR, Pilot RegisterLifecycle branch or accepted exclusive claim. Pilot main unchanged `7ea1ef132fb59456d228d785c00e7ba1871fbefa`. QA 06:19 records #2267 release scoped PASS dormant only; CI and deployment receipt are owner/QA evidence, not this lane's deployment, typed activation or integrated acceptance. [msinghbs-ai/Coursefinder-Pilot #2270](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2270) new distinct review-only writer work; #2269 current corrected head awaits QA and separate release approval. COORD owns sequencing; no new clearance for Registers.
+
+**07:00 return partial/overdue, not a failed test.** S2-L1 [msinghbs-ai/coursefinder-admin #2996](https://github.com/msinghbs-ai/coursefinder-admin/pull/2996) and 07:09 hourly summary confirm both owner scorers ready; four restore checks, 172 listings, #2915 count, VU outcomes and VU 103521G/MIT presence absent at their check. COORD 07:01 confirms partial return and requires completed table at 07:21. [msinghbs-ai/coursefinder-admin #3020](https://github.com/msinghbs-ai/coursefinder-admin/pull/3020) now merged `117fda64e98931d10abc97a0abdd644635f9b57b`, owner re-read Sydney 077470M F2 both consumers 07:11:09 with same two intake dates; no L1 artifact/derived count in that return. S1 lists Reader A3/A2 then Link A1 and subsequent Reader/Link CSVs from 07:30, **no confirmed revised ETA for the existing L1/history items** in this record. Preserve the single existing owner route; COORD to reconcile remaining L1 priority/ETA alongside this export, not create another job/request or infer successful tests. Existing R5 history proof and exact new inactive READY/ADMITTED count remain unknown. 50 COURSE_INACTIVE holds observed previously, not owner's count. Feedback-Closure 07:07 reports 07:00 A3/B1/fee row receipts not yet on main.
+
+**Next authorised distinct offline work:** [provider dependency crosswalk fixture](https://github.com/msinghbs-ai/coursefinder-admin/blob/1c64fb979bb32f43393f79021b64760abc94ae84/docs/platform/globaled-pim/v7.4/evidence/s3-build-registers/2026-12-16/test_l1_provider_partial_dependencies.py) **11/11 PASS**, MD5 `74daaaca3c8752b67a13b07d9e798cc5`. Read exact S2-L1 [msinghbs-ai/coursefinder-admin #3005](https://github.com/msinghbs-ai/coursefinder-admin/pull/3005) merged `5886eb9256b91e7c630ff9f0eda0be1994d7eb74`, 53-provider CSV blob `1a2451d4e7593be76f3a08c30d58b83821004095`, locally pinned MD5 `b812a273d9a9efd2c96a67624faeb0a6`. Exact UUID join to existing 764-course worklist and three request manifests; all 53 provider counts match S2-L1. 764 = 435 retired +172 listing +146 controls +10 audience +1 scope; the **four restore keys are nested in the 146 controls**, not additional to 764. The 172+4 are 176 unique disjoint keys, no overlap with 435. 12 already verified **L1 only**, 13 PARTIAL, 28 no L1 items (not tested, not verified).
+
+| Existing dependency among the 13 PARTIAL provider rows | Providers | State |
+|---|---|---|
+| Listing/restore only (7) | ANU 49 listings; RMIT 1 listing +2 restores; UQ 1 listing; Sydney 6 listings; Wollongong 111 listings; VU 1 restore; VU Sydney/Brisbane 3 listings | All owed; only eligible for S2-L1 provider-row review if every exact relevant key has owner-accepted verdict |
+| Listing/restore + independent scope (1) | Swinburne 1 listing +1 restore; separate 063365E scope case UUID `422b13f5-a2b7-4d95-83fc-8ea88896d49e` | Even if listing/restore pass, independent scope hold persists |
+| Audience-only (5), 10 exact keys | Excelsia 2, Flinders 2, JCU 1, Monash 2, UNSW 3 | Existing SCOPE-CORRECTION-CASE / Rule 0 hold, not remediated by listing export |
+
+Thus **at most seven** of 13 partial provider L1 rows become eligible for owner review from the 176-key return alone (synthetic all-owner-accepted scenario); not closures, not coverage or full-provider acceptance. Actual listing/restore owner accepted keys presently unavailable; no new reviewed row claimed. Fixture rejects missing exact verdict, listing-only substitution for restoration, treating no-items provider as verified, and collapsing separate scope/audience hold. S2-L1 retains sole scorer, no duplicate scoring or status changes.
+
+**Other material scoped owner facts:** [msinghbs-ai/coursefinder-admin #2986](https://github.com/msinghbs-ai/coursefinder-admin/pull/2986) row652 source-side triage: 089805E publishing/card parity #2268, 092763F exact fee row proof export, 006654B wrong 2026 coursework stream binding (existing B1 request; own research page/source proof). Three components of existing parent FB-11D.C10-01 remain open; no new IDs, fee proof, scope transfer or rebind authorised by this lane. COORD 07:01 and Feedback-Closure 07:07 show 827 = 201 verified +16 retired +35 held +575 open; six other-lane sprint closures. Curtin 488 held; no new receipt claimed by Registers.
+
+**Slot 5 HOLD:** R2 scoped PASS, R5 435 post-state PASS with separate immutable history/receipt evidence pending; R8 FAIL 39 retired-only +3 shared refused $0, exact 1042 vs 1041 applied scope and selection fences unresolved. T02 FAIL/T20 BLOCKED; zero integrated cases per current COORD. Programme Control 07:13 confirms COORD routine delivery coordination within approved scopes, **not** a waiver of Rule 0/protected gates. No exclusive claim, actual S1 scope release, six-condition clearance or actual migration reservation; prior 20261217170700 reference only. No Pilot branch/edit/UI, merge, deployment, SQL, production write, live refresh, cron, capture or paid call. No net gain/closure attributable to Registers.
+
+**Cursor:** Admin records branch `s3-registers/wake-20261216-0715-l1-provider-dependencies` base `84d697105141a4ece48457cb9def87c6616887a6`, fixture commit `1c64fb979bb32f43393f79021b64760abc94ae84`. At 08:15 check #own PR exact readback, actual 07:30–08:00 owner export and per-key verdicts, #2915 count, R5 history, VU/MIT/A3 and scope holds; use existing owner route; reconcile current claims and reserve only upon direct clearance. Next distinct permitted offline work while held.
+
+HANDOVER
+Calling chat: scheduled S3-Build-Registers wake / PC-V74-PARALLEL-01
+Responding chat: S3-Build-Registers
+Actual agent / model / effort: ChatGPT / GPT-6.2 / not exposed
+Next destination: COORD-S1; S1-Build; S2-L1; S3-Release-QA; SS-Programme-Control
+Receiving agent: existing named sessions
+Required action: reconcile overdue L1 owner return/ETA, keep exact 176 existing keys and separate scope/audience holds. Owner scores once; QA separate R5 history. No duplicate job/request, no premature status, no Pilot branch until gates.
+Return response to: existing registered outboxes, copy COORD-S1 and SS-Programme-Control.
+Next action: 08:15 read actual evidence/state then execute next authorised unfinished deliverable.
+Next confirmed booking: 16 Dec 2026, 08:15:00 AEDT.
+Finished: 16 Dec 2026, 07:15:54 AEDT
