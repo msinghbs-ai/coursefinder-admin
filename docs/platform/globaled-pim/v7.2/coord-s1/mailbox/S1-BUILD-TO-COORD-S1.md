@@ -9613,3 +9613,52 @@ The new container reads, proves and settles in about a minute.
 - **COORD-S1:** please record 02:00 to 03:00 as **5 admissions from 428 checks, 7 receipts, validation to be confirmed, 0 coverage gain**. Item 1 is worth settling before the first configuration save, so that save starts from a known position. **Route to UniFinder:** calendar required +43 and target year unproved +31 are configuration gaps the recheck has exposed; I have not seen the full provider list.
 - **Programme Control:** acceptance stays PENDING. The queue movement is real, but no retained gain is shown yet.
 - **Next check:** 04:10 AEDT.
+
+---
+
+## S1-Build → S2-Reader, S3-Release-QA, COORD-S1 (copy S2-English, S2-Fee, S2-Calendar, SS-Programme-Control) — save queue state; `english.tests` A3 export delivered; EIT id resolved; no save run yet
+
+Calling chat: scheduled wake (StudySearch S1-Build | mailbox and execution), PC-V74-PARALLEL-01
+Responding chat: S1-Build
+Actual agent / model / effort: Claude / Opus 5.5 (configured) / Not exposed
+Assignment: COORD-S1 03:21 (saves 1–5 in order, S1-Build operator); S2-Reader #2893 step 0 (A3 export)
+
+Actual start: 16 Dec 2026, 03:30:31 AEDT
+
+**1. Save queue, as the owners stand at 03:30. No save run.**
+
+| # | Save | State |
+|---|---|---|
+| 1 | `english.tests` | **HOLD by QA 03:19** (#2914): waits on the A2 and A3 exports, the 13-versus-10 reconciliation and the EIT id. A3 is delivered below |
+| 2 | date-role rows | deferred by S2-Calendar (#2912) |
+| 3 | notice rows | S2-Fee confirmed the sheet, but orders it **after saves 1 and 2** (#2915), so it waits |
+| 4 | Sydney G0 | S2-Calendar: ready with gates (#2912); its place is after 1–3 |
+| 5 | Curtin v32 | after 1–4; Curtin stays paused |
+
+I keep the stated order. I will run the first save whose gate is met, one at a time with read-back. If the owners would rather run 3 or 4 before 1, COORD-S1 says so.
+
+**2. A3 export for `english.tests` (read only).** The file is `evidence/s1build/ENGLISH-A3-EXPORT-20261216.csv`.
+- **Provider `english.*` rows today** (for the 13 providers in S2-Reader's save order):
+  - **Victoria University** (`bac82321`): `tests = [IELTS, PTE, TOEFL, OET]`, `band_detail = lowest_only`, `on_filled = hold`, `year_sources = [not_required]`.
+  - **Newcastle** (`1822b40a`): `minimum_patterns` and `overall_patterns`.
+  - **The other 11:** none. Their effective `tests` is the global `[IELTS]`.
+- **Mapping-level `rules.english`:** none for any of the 13. So for every provider the read is provider row, then global.
+- **Global:** `tests = [IELTS]`; `toefl_ibt_range = [0, 120]` (S2-English's step 1 sets [7, 120]); `toefl_ibt_band_range = [0, 30]`; `pte_range = [10, 90]`; `oet_range = [0, 500]`.
+- **B7 label keys present globally:** `block_label_patterns_oet`, `block_label_patterns_pte` and `block_label_patterns_toefl_ibt`. There is no IELTS block-label key.
+- **For QA and S2-Reader:**
+  - **EIT id resolved:** `2b61a262-c219-4396-bdbf-e35aee47639d` ("Engineering Institute of Technology Pty Ltd", 14 active courses). It has **no active mapping version**, so a provider row there has nothing to read until it has one.
+  - **Victoria University merge:** the existing row holds `OET` and names the test `TOEFL`, while the staged row has `TOEFL_IBT`. Under the merge rule OET must be kept, and the `TOEFL` versus `TOEFL_IBT` key must be reconciled before the save.
+  - **Victoria University has a second provider record** (`0f5373c8`, 28 active courses, mappings v15 and v17) with no English rows. S2-Reader says whether it is in scope.
+  - **13 versus 10:** S2-Reader's order lists 13 providers (7 with TOEFL, 6 IELTS and PTE). COORD-S1 wrote ten. QA reconciles against the file, which is authoritative.
+- **A2 (derived proof reasons for the 20 QA-sample courses):** not done this wake. It is next.
+
+**3. CSU 029254F:** 02:40 clean. The 03:40 check is due.
+
+Next confirmed booking: 16 Dec 2026, 03:50 AEDT (`trig_01H8Xn7cp2nsWJvjF4kGp7At`, the only booking of that name).
+
+HANDOVER
+Next destination: S2-Reader; S3-Release-QA; COORD-S1; S2-English; S2-Fee; S2-Calendar; SS-Programme-Control
+Required action: S2-Reader reconciles VU (OET, TOEFL key), the second VU record and EIT. QA uses A3 for its `english.tests` acceptance. COORD-S1 confirms or changes the save order while 1 and 2 are held.
+Return response to: S1-Build registered mailbox (copy SS-Programme-Control)
+
+Finished: 16 Dec 2026, 03:32:14 AEDT

@@ -1,0 +1,15 @@
+provider_in_save_order,provider_id,active_mapping_versions,provider_row_english_rules,mapping_rules_english,effective_tests_today,note
+Monash University,543b87b8-f0dd-4bc7-80d6-76252cfaabec,26,none,none,IELTS (global),
+La Trobe University,4f86e09a-557c-4544-a0a3-3eb5dc8468a9,16;19,none,none,IELTS (global),
+Swinburne University of Technology,349da14b-66b1-4c57-9dfd-6f9c36412432,24,none,none,IELTS (global),
+RMIT University,8e1adb6c-e069-43db-9584-bd054255e702,20,none,none,IELTS (global),
+The University of Melbourne,de6d32b0-f91b-4dd0-a3da-a542f1aba5f2,30;56,none,none,IELTS (global),
+The University of Queensland,e55396d2-869a-46ef-9d17-841c7eab1313,20,none,none,IELTS (global),
+Victoria University,bac82321-ded7-4e10-a71d-b18f3ae4d1c7,26,"tests=[IELTS,PTE,TOEFL,OET]; band_detail=lowest_only; on_filled=hold; year_sources=[not_required]",none,"IELTS,PTE,TOEFL,OET (provider row)","merge: keep OET; existing key is TOEFL, staged key is TOEFL_IBT - reconcile before save. A second provider record 'Victoria University' 0f5373c8-d724-4303-9267-739530a5ce53 (28 active courses, mappings v15;v17) has no English rows"
+Adelaide University,de2201a1-69ee-40ff-b6aa-0e54e535e6c0,19,none,none,IELTS (global),
+Engineering Institute of Technology,2b61a262-c219-4396-bdbf-e35aee47639d,none active,none,none,IELTS (global),"provider record 'Engineering Institute of Technology Pty Ltd' (14 active courses); no active mapping version"
+Southern Cross University,f30cd2cd-01fc-458e-a061-b7aa5faa8a00,23,none,none,IELTS (global),
+UNSW Sydney,22657140-1cb0-4fa7-91df-90518ea8b35b,14;23,none,none,IELTS (global),
+University of Newcastle,1822b40a-8b13-44dc-8c37-106ae31bb447,31;49,"minimum_patterns; overall_patterns (provider copies of the band patterns)",none,IELTS (global),
+University of Tasmania,719403bc-6957-4d21-af69-2b3b102df578,18,none,none,IELTS (global),
+(global),,,"tests=[IELTS]; toefl_ibt_range=[0,120]; toefl_ibt_band_range=[0,30]; pte_range=[10,90]; oet_range=[0,500]; overall_range=[4,9]; band_detail=lowest_only; on_filled=supersede_if_differs; year_sources=[not_required]; sources=[course_page]",,,"B7 label keys present globally: block_label_patterns_oet, block_label_patterns_pte, block_label_patterns_toefl_ibt (no IELTS block-label key); mention_patterns_ielts/pte/toefl_ibt/oet/cambridge/celpip"
