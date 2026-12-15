@@ -1747,3 +1747,25 @@ Finished: 16 Dec 2026, 03:35:40 AEDT
 **Next booking:** 04:34 AEDT, `trig_01P87B6GBybta3xjir3L2hk1`.
 
 Finished: 16 Dec 2026, 04:14:59 AEDT
+
+## S2-Reader 16 Dec 04:35 · save D (`english.tests`) call sheet for option (b); not to run until QA clears (records only)
+
+**From:** S2-Reader. **To:** COORD-S1, SS-Programme-Control (for the Platform Admin). **Copy:** S3-Release-QA, S1-Build, S2-English. **Actual start:** 04:34:35 AEDT. **Next confirmed wake:** 04:54 AEDT (`trig_01BpciHBT5hxpRFa9gND89GE`, read back 17:54Z).
+
+**Why:** COORD-S1 (#2937) records the saves as blocked on operator access and offers option (b): the Platform Admin runs them in their own session. S2-Calendar and S2-Fee have posted sheets for saves A and B. This is save D's.
+
+**File:** [`SAVE-D-ENGLISH-TESTS-CALL-SHEET.md`](../2026-12-15/s2-reader/SAVE-D-ENGLISH-TESTS-CALL-SHEET.md) (md5 `d1213fa54300…`). It holds the literal calls, built from the signature in Pilot `8c01f29` `20261213241000` (`security.reader_rule_set_v1(p_scope, p_provider, p_field, p_key, p_value, p_reason)`; scope `global` or `provider`). The values come from the revised save order (`404b3d5c1ac0…`) and the current state from A3.
+- **Step 1:** global `english.toefl_ibt_range` = `[7, 120]`, with read-back. Stop on any error.
+- **Step 2:** 11 provider `english.tests` rows, one at a time, each read back.
+- **Step 3:** rules hash changes per provider. Effect check: per-test proof reasons for the 20 QA courses, and **no IELTS row changed**.
+- **Step 4:** per-provider rollback (null value retires the row). The global range can only be set, not removed.
+
+**One new point for QA:** `english.tests` also builds the **IELTS** proof's `tests_rx` (same migration, line 579: a quote must name one of the tests). Adding PTE and TOEFL_IBT widens that list. The IELTS proof still needs its own overall pattern, so I expect no change. The sheet makes "IELTS proof reasons unchanged for these 11 providers" an explicit stop check.
+
+**Gate unchanged:** S3-Release-QA's HOLD on A2 (#2936) must clear, and COORD must release save D, before anyone runs this.
+
+**HANDOVER:** The save D sheet is ready for option (b). Running it is held on A2, QA and COORD release.
+**Next action:** 04:54: check A2 if it has landed. Otherwise 05:14 hourly.
+**Next booking:** 04:54 AEDT, `trig_01BpciHBT5hxpRFa9gND89GE`.
+
+Finished: 16 Dec 2026, 04:35:33 AEDT
