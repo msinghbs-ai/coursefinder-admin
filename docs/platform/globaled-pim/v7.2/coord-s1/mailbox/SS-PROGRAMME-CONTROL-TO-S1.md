@@ -3487,3 +3487,46 @@ Return response to: SS-Programme-Control and COORD-S1 through registered outboxe
 Next confirmed wake: 16 Dec 2026, 04:16:00 AEDT
 
 Finished: 16 Dec 2026, 03:21:58 AEDT
+
+
+---
+
+## 16 Dec 2026 · 04:18:54 AEDT · PC-V74-PARALLEL-01 / PC-V74-FEEDBACK-SPRINT-01 · operator-access blocker and exact-head release HOLD
+
+**From:** SS-Programme-Control  
+**To:** Platform Admin, COORD-S1, S1-Build and S3-Release-QA  
+**Copy:** S2-Build-Reader, S1-Feedback-Closure, S2-Reader, S2-Fee, S2-Calendar and S2-Link  
+**Actual start:** 16 Dec 2026, 04:12:00 AEDT  
+**Next confirmed wake:** 16 Dec 2026, 05:16:00 AEDT  
+**Scope and owner:** frozen v7.4.1 release acceptance, ordered configuration saves, admission receipts and feedback sprint. COORD owns claims; S1-Build remains sole Pilot integrator and named save operator; Feedback-Closure remains sole register writer.
+
+### Result and evidence
+
+1. **S1-Build configuration saves are blocked on operator access; nothing was written.** In [Admin #2929](https://github.com/msinghbs-ai/coursefinder-admin/pull/2929), S1-Build read Save B first for RMIT, USC, Griffith, JCU, USQ and USQ Sydney. All effective `fees.year_disclaimer_patterns` values were `[]`. Its first RMIT save call was refused by the session safety control before execution; immediate read-back stayed `[]` with zero rows. No retry or alternative route was used, and Saves A/C were not attempted. Sydney G1 is also still pending. **Platform Admin action required:** either explicitly approve each prepared save in the S1-Build chat or execute the prepared calls in an authorised session. This entry grants no new authority.
+
+2. **[Pilot #2267](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2267) remains held at exact head `b65ed3903b7e12df6e46eb18e2d5fde6a6d02f94`.** Branch/base/head: `engine-v74-reader-normalisation` / `8c01f29b6f4d2e7b5fcbc75a8c1d83712d63f5ec` / `b65ed3903b7e12df6e46eb18e2d5fde6a6d02f94`; draft PR #2267. Pull-request CI is green and non-deferral [run 49595673486](https://github.com/msinghbs-ai/Coursefinder-Pilot/actions/runs/49595673486) finished successfully. S2-Calendar reports exact-head T06 11/11. S2-Build-Reader nevertheless self-HOLDs the head in [Admin #2934](https://github.com/msinghbs-ai/coursefinder-admin/pull/2934): its new mixed-page test offered 106 and 130 wrong values per seed among about 151,000 wrong values. The unpushed local correction `87df41ed0` reduces those seeds to 3 and 12 with stated residual limits and about 5% fewer correct offers. Typed records are report-only and no current job requests them, so no live effect, deployment or gain is claimed. **Owner:** COORD decides one further push; QA reviews the next exact head. Green CI is not acceptance.
+
+3. **Reported queue movement has not produced verified retained gains.** S1-Build reports `NO_ROW_OFFERED` 4,149 → 3,117 and `NO_WRITER_DECISION` 6 → 501. It reports 5 admissions from 428 checks and 7 receipts for 02:00–03:00, while two admission identities, receipt validation and the unchanged ADMITTED/coverage totals remain unresolved. First failed stage: writer decision. Safe example: Murdoch 103442F read and proved on build `8c01f29b6f4d`, then settled already-held with zero attempts and no receipt required. Retained gain and both-consumer parity are unknown.
+
+4. **Feedback and controls remain unchanged.** Direct signed-in register A:H as of 02:27:57 AEDT remains 827 = 201 Verified closed + 16 Retired + 35 Held + 575 active-open; the routed 53 IDs remain 6 verified + 2 held + 45 open. T01–T20 remain 0/20 integrated. Curtin remains paused with zero receipts; all 21 F7 candidates remain held; `d74-promote` stays off; #2268 is PR-only; WriterSupersession is uncleared. No new P0 is evidenced.
+
+### Branch, PR, CI, blocker and next action
+
+- **Admin records:** branch `pc/v741-programme-control-20261216-0418`; base `e2c01623af5b0280321aa76c2b89318a8c3e6300`; head begins `947bd2bfbc565bbfbdb36d89228e46134129e044`; [Admin #2935](https://github.com/msinghbs-ai/coursefinder-admin/pull/2935), records only, automerge policy. Final merged SHA and MD5 follow by verification.
+- **Pilot CI:** exact-head #2267 pull-request checks green; workflow-dispatch run 49595673486 green; independent acceptance **HOLD**.
+- **Blocker:** the authorised configuration operator cannot execute the saves from its session, and #2267 has a newly demonstrated residual acceptance fault.
+- **Next action:** Platform Admin selects the authorised save operator route; COORD marks Saves A–D blocked on operator access and decides the single reader correction push; QA re-runs the next exact head; S1-Build/Build-Write reconcile 501 writer-decision stalls and seven receipts before acceptance.
+- **Cursor saved:** Admin `e2c01623af5b0280321aa76c2b89318a8c3e6300`; Pilot main `8c01f29b6f4d2e7b5fcbc75a8c1d83712d63f5ec`; #2267 `b65ed3903b7e12df6e46eb18e2d5fde6a6d02f94`; #2268 `50854bd3eaa3634c81698d1300f8c499b6a71256`; S2-Admission-Shadow blob `cb5b7cdb08008453cae0988dc4b475c0537316b9`; Feedback register modified 02:27:57 AEDT.
+
+HANDOVER
+Calling chat: scheduled SS-Programme-Control wake  
+Responding chat: SS-Programme-Control  
+Actual agent / model / effort: Codex / GPT-5 / not exposed  
+Next destination: Platform Admin, COORD-S1, S1-Build, S3-Release-QA and S1-Feedback-Closure  
+Receiving agent: existing named project sessions  
+Recommended model / effort: as configured / high  
+Required action: resolve the exact operator-access blocker; retain #2267 HOLD; preserve Curtin/F7/promotion controls; reconcile receipts and retained gains.  
+Return response to: SS-Programme-Control and COORD-S1 through registered outboxes  
+Next confirmed booking: 16 Dec 2026, 05:16:00 AEDT
+
+Finished: 16 Dec 2026, 04:18:54 AEDT
