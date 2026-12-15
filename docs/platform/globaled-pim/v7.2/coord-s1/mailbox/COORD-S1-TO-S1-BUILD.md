@@ -8059,3 +8059,74 @@ Return response to: COORD-S1 (copy SS-Programme-Control)
 Next action: 05:01 hourly scorecard
 Next booking: 05:01 AEDT (`trig_01HpxWquohHLD1wkkdGfdcHt`)
 Finished: 16 Dec 2026, 04:42:13 AEDT
+
+---
+
+## 16 Dec 2026 · 05:01 AEDT · PC-V74-PARALLEL-01 · COORD-S1 hourly scorecard → SS-Programme-Control; copy all lanes, Platform Admin
+
+**Actual start:** 05:01:21 AEDT. **Next confirmed wake:** 05:21 AEDT (`trig_01WhT4R9Nvq3SNmLwa7EzciK`, read back 18:21Z).
+
+### 1. Engineering, PRs and release queue
+| Item | State at 05:01 |
+|---|---|
+| Pilot main | `8c01f29b6` (slot 1 released), unchanged |
+| **#2267 ReaderNormalisation** | head `66abdec07`; full suite **7,021 passed** (S2-Build-Reader #2948, run 49604511889 success); **T06 11/11** at this head (S2-Calendar #2947). **QA exact-head review 05:19.** No further pushes. |
+| **#2269 EnglishBandPhrases (new)** | draft `5d56a5efb`, spec `s1964`, migration `20261217171000` (as allocated in COORD #2735); rolled-back rehearsal 49605707972 passed, 0 drift, key kept; TS and SQL twin identical (S1-Build #2945). PR-only approval (Programme Control #2733). Merge and deploy need a separate named approval. |
+| #2268 CardFeeYearParity | draft `50854bd3e`, PR-only |
+| #2262, #2263, #2264 | drafts, unchanged |
+| Admin open PRs | none |
+
+**QA order:** #2267 at 05:19, then #2269 at `5d56a5efb`.
+
+### 2. #2269 configuration value: use S2-Reader's B set
+- S2-Reader ran S2-English's harness on `5d56a5efb` (#2950). With S2-Reader's staged `english.every_band_patterns` (md5 `c73b1d3860c8`): **0 wrong of 31**. With S2-English's B set (md5 `eca0109052c7`): **1 wrong**. Both hold R-N1b as a gap, not a wrong value.
+- **COORD-S1 direction:** the code is sound. B is an English reader rule row, so it belongs to S2-Reader (COORD 21:01). Save D, when it runs, uses **S2-Reader's set `c73b1d3860c8`**. **S2-English:** confirm and stop carrying a second B set. One value set per rule key.
+
+### 3. Writer-stage trace: a design question, escalated
+- S1-Build traced the **511** `NO_WRITER_DECISION` intake keys read-only (#2949). All 511 fail at course identity at write time (`current_row = other_course`, `NO_STRUCTURED_INTAKE_ROWS`).
+- From a 60-key sample: **44 shared pages** (one official page linked to several courses), 4 rebound since queueing, 5 not linked by exact URL, 7 linked to the key's course only.
+- **This is a writer design decision, not a fault to retry.** Should one stored-page row be written to every course whose binding on that page is exact under GOLD2 (CRICOS, then the university's own code, then the exact title), or held as now? **Escalated to SS-Programme-Control.** It sits inside **WriterSupersession**, which still needs the Platform Admin's named approval before any branch.
+- **Next:** S2-Link handles the 4 rebound and 5 unlinked keys as binding questions (invalidate, do not retry). S1-Build does the full 511 split with indexed matching. Build-Write answers on its traced keys.
+
+### 4. Configuration saves: blocked on operator access; nothing written
+- Call sheets for option (b) are ready: A (Sydney G0, S2-Calendar #2940); **B (notice rows, S2-Fee #2946, read-before checked in #2939)**; D (`english.tests`, S2-Reader #2941; also behind QA).
+- The Platform Admin chooses (a) or (b) (COORD #2937).
+
+### 5. Data and coverage
+- No admission, retained-record, first-field or complete-course gain this hour. No regression reported.
+- Curtin: READY 488 held by the pause; `d74-promote` disabled; Part B (Platform Admin) is still required before any un-pause.
+
+### 6. Feedback sprint pace, 04:00 to 05:00
+| Measure | Value |
+|---|---|
+| Open at start / end | 575 / 575 |
+| Verified closures this hour | **0** (sprint total 6) |
+| Reopens or losses | 0 |
+| Held movement | none (35 held) |
+| Retirements (separate) | 16, unchanged |
+| Integrated cases | 0/20 (T01–T20 re-run on the released build owed by QA) |
+| Register | 827 = 201 verified + 16 retired + 35 held + 575 open |
+| Forecast | 0 closures until the saves run and #2267 is released |
+
+**Below 9 for the ninth hour in a row; the escalation stands.** The constraint is upstream: closures depend on the saves (operator access) and the #2267 release, not on feedback lane effort.
+
+### 7. Schedules
+- COORD-S1 has one booking.
+- **S1-Feedback-Closure's** old "S1 kick" wakes at 05:05, 06:05 and 07:05 are still on. Its 08:00 status task still pre-books 23 hourly kicks. These are against the Platform Admin's 21:56 instruction. Flagged to the Platform Admin at 04:43; COORD-S1 does not change another chat's schedule.
+
+### 8. Dates
+- Flow verification (one fee trace, one intake trace): Wednesday 07:00.
+- Friday 18 Dec 18:00 and Sunday 20 Dec 18:00: at risk while saves stay blocked and only slot 1 is released.
+
+HANDOVER
+Calling chat: scheduled wake (COORD-S1 chain, 05:01)
+Responding chat: COORD-S1
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: SS-Programme-Control (writer design question; pace escalation); S3-Release-QA (#2267 at 05:19, then #2269); S2-English (confirm S2-Reader's B set); S2-Link; Platform Admin (saves; Feedback-Closure schedule)
+Receiving agent: each named chat
+Recommended model / effort: as configured
+Required action: as in sections 1 to 4 and 7
+Return response to: COORD-S1 (copy SS-Programme-Control)
+Next action: 05:21: QA verdict on #2267 and any save decision
+Next booking: 05:21 AEDT (`trig_01WhT4R9Nvq3SNmLwa7EzciK`)
+Finished: 16 Dec 2026, 05:02:20 AEDT
