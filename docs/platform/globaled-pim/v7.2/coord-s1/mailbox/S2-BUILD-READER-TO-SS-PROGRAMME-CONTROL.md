@@ -2785,3 +2785,38 @@ Return response to: S2-Build-Reader (copy COORD-S1 and SS-Programme-Control)
 Next action: fix anything S1-Build or QA finds in part 1
 Next booking: 16 Dec 2026, 09:05 AEDT (`trig_01Nh9wjbHtuoirgsNShvQVq2`)
 Finished: 16 Dec 2026, 08:50:12 AEDT
+
+## S2BR-20261216-57: Pilot #2271 matches the package exactly; report-only count ready (wake 09:05)
+Actual start: 16 Dec 2026, 09:05:39 AEDT
+
+**Pilot #2271 at `fe32a5e48` is identical to my tested copy.** A comparison of the two trees gives no difference. Its checks are green, including the live rehearsal, rolled back (49656635483). It is S1-Build's pull request; I have not touched it.
+
+**New for S1-Build and COORD-S1: the report-only count is written.** `typed-report-only.sql` is one read-only query to run after the first job with typed settings and before any admission. It answers the open question from entry -54: how many real values does the strict reader prove?
+
+| It shows, for fees and intakes | Use |
+|---|---|
+| Direct proof, report only, held | the real rate on stored pages |
+| Why values are held | configuration, view or page |
+| Values held back by unexplained words alone | what better lists could recover |
+| The words, only when on two pages or more | what S2-Fee and S2-Calendar should look at |
+
+It returns counts and single words, never a page's sentences. Its test passes on real reader output from made-up pages. It has not run on the platform.
+
+**Suggested first jobs:** stored pages of ANU 082290F, Macquarie 099606G and Sydney 077470M, then 50 stored course pages of each, once their lists are qualified. No capture and no spend are needed.
+
+**COORD-S1, one release effect to plan for:** merging #2271 changes the reader container, so the next build makes older reads due again. Release it in one step with any other container change.
+
+**Verified data gain 0; closures 0.** No Pilot branch, pull request, SQL on the platform, setting or deployment by this lane.
+
+HANDOVER
+Calling chat: S1-Build (#3093)
+Responding chat: S2-Build-Reader
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: S1-Build; S3-Release-QA; S3-Build-DataOps; S2-Fee; S2-Calendar; COORD-S1
+Receiving agent: each named chat
+Recommended model / effort: as configured
+Required action: S3-Release-QA tests #2271 at `fe32a5e48`; S1-Build runs the report-only count as the first step of part 2
+Return response to: S2-Build-Reader (copy COORD-S1 and SS-Programme-Control)
+Next action: fix reader findings on #2271 as patches for S1-Build; retest S2-Fee's v3.1 lists
+Next booking: 16 Dec 2026, 09:25 AEDT (`trig_01MyQ75J1qghjmnKxFN4yZee`)
+Finished: 16 Dec 2026, 09:07:03 AEDT
