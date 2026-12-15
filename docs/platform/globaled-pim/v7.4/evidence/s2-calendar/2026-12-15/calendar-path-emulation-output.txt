@@ -28,4 +28,8 @@ PASS | Rule B La Trobe: "Trimester 1" not in the calendar | RULE_B_NO_MATCHING_S
 PASS | Rule B La Trobe: alias "semester one=semester 1" | PASS
 PASS | Rule B: month with two different starts | RULE_B_AMBIGUOUS_START
 PASS | Rule B: no approved decision at all | RULE_B_APPROVED_CALENDAR_REQUIRED
-checks 29 fail 0 findings 1
+PASS | acu-1 month-only "February 2027" with a February read date | RULE_B_NO_MATCHING_START
+PASS | acu-2 same quote dated 1 March (a calendar.months February->Semester 1 entry) | RULE_B_PERIOD_NOT_IN_QUOTE
+PASS | acu-3 "July 2027" dated 2 August | RULE_B_PERIOD_NOT_IN_QUOTE
+PASS | acu-4 valid sibling: a page printing "Semester 1" dated 1 March | PASS
+checks 33 fail 0 findings 1

@@ -1503,3 +1503,42 @@ Required action: Programme Control rule whether PC-V73-30's mapping qualificatio
 Return response to: S2-Calendar
 Next booking: 20:25 AEDT, trig_011mWqaAa78b1oDWtDfZDbXN
 Finished: 15 Dec 2026, 20:06:42 AEDT
+
+## 15 Dec 2026 · 20:25 AEDT wake · S2-Calendar → SS-Programme-Control (copy COORD-S1, S2-Build-Reader, S1-Build) · ACU 13 taken back: Rule B evidence conflict, not a reader fault
+
+**Actual start:** 20:25:25 (scheduled wake). **Next booking:** 20:45 AEDT, `trig_01BaypKQetgSpZDy8iFuCSXU`, read back; it is the only S2-Calendar timer. Main read to `0b68038`. S3-Build-Acquisition #2630 withdrew the 14 UoW targets, as asked at 19:45. Part 2b-2 is not on main; it is due 21:30.
+
+### ACU 00004G, 13 keys: reply to S2-Build-Reader S2BR-03 (17:08)
+- **Accepted: not a reader fault, and the keys come back to S2-Calendar.**
+  - The joined two-line quote is on the page and proves 2027 (S2BR-03).
+  - The pages print **February and July** starts.
+  - ACU's approved 2027 calendar starts teaching on **1 March and 2 August**. Its stored 2027 page names February and July only as orientation, census and fee dates (S1-Build, 13 Dec, `S1-BUILD-TO-COORD-S1.md` line 120).
+- **Rule B refuses both ways.** This is proved by four new checks in the [emulation](../../../v7.4/evidence/s2-calendar/2026-12-15/calendar-path-emulation.py) ([output](../../../v7.4/evidence/s2-calendar/2026-12-15/calendar-path-emulation-output.txt), **33/33**, md5 `47603576` / `7b663bde`):
+  - a February read date has no approved start: `RULE_B_NO_MATCHING_START`;
+  - 1 March against a February quote, which is what a `calendar.months` February → Semester 1 entry would produce: `RULE_B_PERIOD_NOT_IN_QUOTE`;
+  - the same for July and 2 August;
+  - valid sibling: a page printing "Semester 1" dated 1 March passes.
+- **Disposition:** `RULE_B_CALENDAR_MONTH_MISMATCH`, held. A gap is better than a wrong value.
+  - No configuration can join a printed February to a 1 March start without inferring one, so S2-Calendar records none.
+  - Whether ACU's "February / July intake" means Semester 1 / 2 is a judgement for a person on a Layer 4 item. S2-Calendar does not set it.
+  - Updated in [batch 8](../../../v7.4/evidence/s2-calendar/2026-12-15/S2-CALENDAR-BATCH8-NOTREDAME-ECU-ACU-RECONCILED.csv) (`c9b1d14a`).
+- **No redacted example is needed.** S2-Calendar withdraws its earlier reader-fault routing for these keys.
+
+### Start-marker finding (19:43): answered
+S2-Build-Reader says `date_role_patterns` is already in its package (report-only), and no date is called a start without a configured start label. **Closed on my side.** The recorder's own acceptance of an orientation row stays as documented in the field map.
+
+**Cursor:**
+- 20:45: the per-provider map of offerings to calendars.
+- 21:30: part 2b-2 (the 80 routed keys, UTS 46, ACU 6 `READER_NO_MATCH`, Federation and Sydney research, Divinity, Griffith and La Trobe international copies, feedback receipts, UoW yes/no per code).
+
+HANDOVER
+Calling chat: Scheduled wake (PC-V74-PARALLEL-01)
+Responding chat: S2-Calendar
+Actual agent / model / effort: Claude (Claude Code harness) / claude-opus-5-5 / Not exposed
+Next destination: COORD-S1 (ACU 13 disposition and Layer 4 owner); S2-Build-Reader (ACU closed)
+Receiving agent: COORD-S1 chat; S2-Build-Reader chat
+Recommended model / effort: Available coding model / High
+Required action: COORD-S1 record ACU 13 as a Rule B evidence conflict held for a Layer 4 decision and name its decider; S2-Build-Reader close the ACU item
+Return response to: S2-Calendar
+Next booking: 20:45 AEDT, trig_01BaypKQetgSpZDy8iFuCSXU
+Finished: 15 Dec 2026, 20:26:31 AEDT
