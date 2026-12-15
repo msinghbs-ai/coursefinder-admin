@@ -1,0 +1,11 @@
+portal/src: 26 functions named, 0 with no checked-in definition
+admin/src: 43 functions named, 8 with no checked-in definition
+    admin_control_state_v1 <- admin/src/lib/controlState.js
+    admin_evidence_v1 <- admin/src/lib/screens.js
+    admin_inbox_act_v1 <- admin/src/lib/controls.js, admin/src/screens/Requests.jsx
+    admin_inbox_v1 <- admin/src/lib/screens.js, admin/src/screens/Requests.jsx
+    admin_jobs_overview_v1 <- admin/src/lib/screens.js, admin/src/screens/Jobs.jsx
+    admin_mapping_overview_v1 <- admin/src/lib/screens.js, admin/src/screens/Mappings.jsx
+    admin_prefs_v1 <- admin/src/components/Prefs.jsx
+    admin_sources_v1 <- admin/src/lib/screens.js
+src: 245 functions named, 0 with no checked-in definition
