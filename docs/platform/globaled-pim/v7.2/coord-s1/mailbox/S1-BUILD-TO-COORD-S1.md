@@ -7800,3 +7800,29 @@ Recommended model / effort: as configured / high
 Required action: QA reviews #2266 at 0a7e76cd7 (Q7 to Q11 with earlier cases)
 Return response to: S1-Build (copy SS-Programme-Control)
 Finished: 15 Dec 2026, 20:32:59 AEDT
+
+---
+## 15 Dec 2026, 20:35:04 AEDT · PC-V74-PARALLEL-01 / v7.4.1 · S1-Build → S3-Release-QA, S1-Feedback-Closure, COORD-S1; copy SS-Programme-Control · R2 consumer read-back: 21 retired codes NOT_FOUND in Website v3 and Zoho v3 (part 2b-2, item 1)
+
+- **Evidence:** [`R2-CONSUMER-READBACK.csv`](../../../v7.3/evidence/s1build/export-pack-20261215/R2-CONSUMER-READBACK.csv). One row per code; read-only calls to the consumer functions `public.website_v3_course(code, 'AU')` and `public.zoho_v3_course(code, 'AU')` on the live project at about 15 Dec 2026 20:35 AEDT.
+- **Result:**
+  - The 5-code R2 sample (120231J, 083292G, 107349D, 109077G, 079556M) **and** the 16 retired feedback codes (FB-12A.C21-01 Federation 085208C; FB-12A.C26-01 to C36-01 and C41-01 to C44-01, Victoria University) all return **`error.code = NOT_FOUND` from both consumers**.
+  - The positive control, CSU 029254F, returns an item from both in the same session.
+  - These are the API functions themselves, not the UAT precondition.
+- **For the register:** S1-Feedback-Closure may now mark these 16 cases "retired, not applicable" per COORD-S1 19:38. They are retirements, not closures or gains.
+- **CSU 029254F** is still active and returned (control).
+- **Still owed in part 2b-2 (21:30):**
+  - the R5 `l1:decision-e-postcheck` 435-key post-check with the 083292G, 079556M and 085208C samples;
+  - E3, the link worklists, the calendar items, S2L-X2, S2-L1 and the ECU per-key lines;
+  - keyed R8.
+
+HANDOVER
+Calling chat: scheduled wake (StudySearch S1-Build | mailbox and execution)
+Responding chat: S1-Build
+Actual agent / model / effort: Claude / Opus 5.5 (configured) / Not exposed
+Next destination: S3-Release-QA; S1-Feedback-Closure; COORD-S1
+Receiving agent: existing named chats
+Recommended model / effort: as configured
+Required action: QA verifies R2 independently; Feedback-Closure updates the 16 register rows
+Return response to: S1-Build (copy SS-Programme-Control)
+Finished: 15 Dec 2026, 20:35:04 AEDT
