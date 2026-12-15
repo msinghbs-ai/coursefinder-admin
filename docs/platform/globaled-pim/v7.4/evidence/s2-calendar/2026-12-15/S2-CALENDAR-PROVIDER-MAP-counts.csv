@@ -1,32 +1,32 @@
-provider_code,university,keys,binding,identity,view,not_read,year,calendar,reader,absent,other
-00116K,The University of Melbourne (UniMelb),240,150,0,80,0,10,0,0,0,0
-00114A,Flinders University,154,41,25,16,6,66,0,0,0,0
-00126G,The University of Western Australia,130,113,0,0,4,12,0,1,0,0
-00122A,RMIT University (RMIT),122,4,21,0,16,79,0,0,2,0
-00117J,James Cook University,69,0,0,0,0,0,69,0,0,0
-00115M,La Trobe University,53,18,1,34,0,0,0,0,0,0
-00233E,Griffith University,52,4,0,48,0,0,0,0,0,0
-00099F,University of Technology Sydney (UTS),50,0,0,1,3,0,0,46,0,0
-00004G,Australian Catholic University,32,9,0,0,3,0,13,6,1,0
-00008C,Monash University,32,2,0,14,6,8,0,0,2,0
-00300K,Charles Darwin University,29,4,0,0,24,0,0,1,0,0
-00026A,The University of Sydney,29,5,0,5,0,0,19,0,0,0
-00103D,Federation University Australia,26,2,0,0,2,0,21,1,0,0
-00111D,Swinburne University of Technology,24,0,0,18,0,0,0,6,0,0
-00113B,Deakin University (Deakin),23,0,0,21,1,0,0,1,0,0
-00102E,University of Wollongong,19,1,14,2,0,0,0,2,0,0
-01032F,The University of Notre Dame Australia,19,0,0,0,0,0,17,0,2,0
-01037A,University of Divinity,16,0,0,0,0,0,16,0,0,0
-00917K,Western Sydney University,15,4,0,5,6,0,0,0,0,0
-00109J,"The University of Newcastle (UoN), The University of Newcastle Language Centre, Sydney",14,1,0,13,0,0,0,0,0,0
-00005F,Charles Sturt University,10,5,0,0,2,0,0,1,2,0
-02475D,Victoria University (Sydney and Brisbane),10,0,0,10,0,0,0,0,0,0
-00213J,Queensland University of Technology,7,2,0,0,0,0,0,4,1,0
-04249J,Adelaide University,6,0,0,6,0,0,0,0,0,0
-00003G,University of New England,6,0,0,0,2,0,0,4,0,0
-(routed),ECU routed keys,6,0,0,0,6,0,0,0,0,0
-00212K,University of Canberra,4,0,0,0,0,0,0,0,0,4
-01595D,University of the Sunshine Coast,3,0,0,0,0,0,0,3,0,0
-00025B,The University of Queensland,2,0,0,0,2,0,0,0,0,0
-00586B,University of Tasmania (UTas),2,0,0,0,0,0,0,2,0,0
-00125J,Murdoch University,1,0,0,0,1,0,0,0,0,0
+provider_code,university,keys,binding,identity,view,not_read,year,calendar,reader,absent,in_flow,other
+00116K,The University of Melbourne (UniMelb),240,150,0,80,0,10,0,0,0,0,0
+00114A,Flinders University,154,41,25,16,6,66,0,0,0,0,0
+00126G,The University of Western Australia,130,113,0,0,4,12,0,1,0,0,0
+00122A,RMIT University (RMIT),122,4,21,0,16,79,0,0,2,0,0
+00117J,James Cook University,69,0,0,0,0,0,69,0,0,0,0
+00115M,La Trobe University,53,18,1,34,0,0,0,0,0,0,0
+00233E,Griffith University,52,4,0,48,0,0,0,0,0,0,0
+00099F,University of Technology Sydney (UTS),50,0,0,1,3,0,0,46,0,0,0
+00004G,Australian Catholic University,32,9,0,0,3,0,13,6,1,0,0
+00008C,Monash University,32,2,0,14,6,8,0,0,2,0,0
+00300K,Charles Darwin University,29,4,0,0,24,0,0,1,0,0,0
+00026A,The University of Sydney,29,5,0,5,0,0,19,0,0,0,0
+00103D,Federation University Australia,26,2,0,0,2,0,21,1,0,0,0
+00111D,Swinburne University of Technology,24,0,0,7,0,0,0,6,0,11,0
+00113B,Deakin University (Deakin),23,0,0,21,1,0,0,1,0,0,0
+00102E,University of Wollongong,19,1,14,2,0,0,0,2,0,0,0
+01032F,The University of Notre Dame Australia,19,0,0,0,0,0,17,0,2,0,0
+01037A,University of Divinity,16,0,0,0,0,0,16,0,0,0,0
+00917K,Western Sydney University,15,4,0,5,6,0,0,0,0,0,0
+00109J,"The University of Newcastle (UoN), The University of Newcastle Language Centre, Sydney",14,1,0,13,0,0,0,0,0,0,0
+00005F,Charles Sturt University,10,5,0,0,2,0,0,1,2,0,0
+02475D,Victoria University (Sydney and Brisbane),10,0,0,10,0,0,0,0,0,0,0
+00213J,Queensland University of Technology,7,2,0,0,0,0,0,4,1,0,0
+04249J,Adelaide University,6,0,0,6,0,0,0,0,0,0,0
+00003G,University of New England,6,0,0,0,2,0,0,4,0,0,0
+(routed),ECU routed keys,6,0,0,0,6,0,0,0,0,0,0
+00212K,University of Canberra,4,0,0,0,0,0,0,0,0,0,4
+01595D,University of the Sunshine Coast,3,0,0,0,0,0,0,3,0,0,0
+00025B,The University of Queensland,2,0,0,0,2,0,0,0,0,0,0
+00586B,University of Tasmania (UTas),2,0,0,0,0,0,0,2,0,0,0
+00125J,Murdoch University,1,0,0,0,1,0,0,0,0,0,0
