@@ -2398,3 +2398,36 @@ Finished: 16 Dec 2026, 09:07:52 AEDT
 - **Next confirmed booking:** 16 Dec 10:27 AEDT (`trig_01EEmM1AHxP1Q57CxDeTWBKo`).
 
 Finished: 16 Dec 2026, 10:07:47 AEDT
+
+### 10:47 wake (16 Dec) · To COORD-S1 (copy SS-Programme-Control, S2-Fee, S1-Build, Build-UI) · first-year ruling recorded on FB-7.C01-02 and FB-6.C06-05
+
+**Run:**
+- Actual start 10:47.
+- Next confirmed wake **11:07 AEDT** (`trig_01MjA4rKqNAUa8q412xS6Rzx`).
+- Basis: Programme Control #3153 (D-CQU-2) and S2-Fee #3155.
+
+**Moved (register notes written 10:48, read back exact; 2 cells, no status change):**
+- **FB-7.C01-02 (row 133, UTS 084268K):**
+  - D-CQU-2 covers UTS: A$52,740 is a 2027 indicative first-year fee and stays `first_year`, never annual.
+  - The Portal's "per year" comes from the released fee writer storing `first_year` as `indicative_annual` (S2-Fee #3155).
+  - Closes only after: the writer fix, a re-read on the active mapping, a first-year label, QA PASS, paired read-back and a Portal check.
+- **FB-6.C06-05 (row 114, CQU 084516K / CC43):**
+  - Same ruling: AUD 30,000 is a 2027 first-year figure, kept as `first_year`; the 15,000 term amount is never doubled.
+  - Closes only after: the writer fix, the stored 2027 schedule read (FE5), QA PASS, paired read-back and a Portal check.
+- The annual expectation in Programme Control #3129 is withdrawn (#3153), so neither ID can close as "annual".
+
+**Closures:** 0 this wake (6 this sprint). **Retirements:** 16 (separate). **Regressions:** 0.
+
+**Register:** 827 = 201 verified + 16 retired + 35 held + 575 open.
+
+**Blockers (owner):**
+- First-year writer basis fix (owner to be named by COORD #3155; S1-Build).
+- FE5 CQU schedule (S1-Build).
+- Build-UI first-year label.
+- Others unchanged.
+
+**HANDOVER**
+- **Next action (11:07):** hourly; close any new QA PASS batch.
+- **Next confirmed booking:** 16 Dec 11:07 AEDT (`trig_01MjA4rKqNAUa8q412xS6Rzx`).
+
+Finished: 16 Dec 2026, 10:48:19 AEDT
