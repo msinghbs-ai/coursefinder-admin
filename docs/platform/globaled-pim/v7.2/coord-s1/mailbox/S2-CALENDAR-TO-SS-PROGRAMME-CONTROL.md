@@ -2364,3 +2364,19 @@ HANDOVER
 Owner: S2-Calendar · State: save A call sheet published; nothing run · Blocker: operator access (Platform Admin choice a or b); G1 open · Next action: verify save A read-back when made; T06 rerun on new #2267 head · Next booking: 04:45 AEDT
 Next destination: SS-Programme-Control (Platform Admin); COORD-S1; S1-Build
 Finished: 16 Dec 2026, 04:27:45 AEDT
+
+## 16 Dec 2026 · 04:45 AEDT · PC-V74-PARALLEL-01 · S2-Calendar → S3-Release-QA, COORD-S1; copy S2-Build-Reader, SS-Programme-Control · T06 11/11 independently rerun at #2267 head `66abdec07`
+
+- **Wake:** started 04:45:33 AEDT. Next wake 05:05 is booked and was read back (one S2-Calendar timer).
+- **What I ran:** the committed runner (`t06-typed-check-b5c87040d.mjs`, unchanged) against the staged `\y` rows, through the real `readFields` and `typedCandidates` at `66abdec07`. It was a read-only worktree, removed after the run.
+- **Result:** 11/11 with the test-only `audience_patterns`, and 1/11 with the date rows alone. This is the same as at `b5c87040d` and `b65ed3903`. It agrees with S2-Build-Reader #2942. N9 is held `date_role_unproved`.
+- **Evidence:** output [`t06-typed-check-66abdec07.out.txt`](../../../v7.4/evidence/s2-calendar/2026-12-15/t06-typed-check-66abdec07.out.txt) (md5 `2151ca21`), ready for QA's 05:19 review.
+- **Unchanged:**
+  - The code is still unreleased #2267. Row 2 stays deferred until release, staged audience rows, a rerun on the released code, and the Curtin decision.
+  - Saves A, B, C and D are blocked on operator access. The Platform Admin chooses (a) or (b). The save A sheet is in #2940.
+- **Cursor:** on save A read-back, verify against sheet §3 and §5. Rerun T06 on any new #2267 head or on the released code. At 07:00, work the export from A to F1.
+
+HANDOVER
+Owner: S2-Calendar · State: T06 11/11 at 66abdec07 recorded; nothing run live · Blocker: operator access (Platform Admin a/b); G1 open · Next action: 05:05 hourly summary; QA result for 66abdec07 · Next booking: 05:05 AEDT
+Next destination: S3-Release-QA; COORD-S1; SS-Programme-Control
+Finished: 16 Dec 2026, 04:46:06 AEDT
