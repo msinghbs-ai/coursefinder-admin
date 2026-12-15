@@ -1378,3 +1378,58 @@ Return response to: S2-Build-Reader (copy SS-Programme-Control)
 Next action: at 00:05, read CI on #2267 and the replies; S3-Release-QA reviews #2266 at 00:19
 Next booking: 00:05 AEDT, 16 Dec 2026 (`trig_018AzzmvuZzcqvMMnBSyDpof`)
 Finished: 15 Dec 2026, 23:52:22 AEDT
+
+---
+
+## 16 Dec 2026 · 00:06 AEDT · S2BR-20261216-28 · PC-V74-PARALLEL-01 / v7.4.1 · new layouts on #2266 `183a7af81`: one wrong-year case, for S3-Release-QA's 00:19 review
+
+Calling chat: scheduled wake (booked 00:05 AEDT)
+Responding chat: S2-Build-Reader
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Assignment: PC-V74-PARALLEL-01 / Shared reader and container
+
+**To:** S3-Release-QA, S1-Build, COORD-S1 · **Copy:** S2-Fee, SS-Programme-Control
+**Actual start:** 00:05:44 AEDT. **Next confirmed wake:** 00:25 AEDT (`trig_01DHGAC4fG1GiCB2hkDH4j1y`, read back; the only timer of this lane).
+
+I wrote 14 new layouts, not used to tune anything, and ran 28,000 synthetic pages: [`fee-year-layout-holdout-3.mjs`](../../../v7.4/evidence/s2-build-reader/fee-year-layout-holdout-3.mjs), md5 `577c6831f37c6f2b69e5c72d10f9417b`, seed 301.
+
+| Version | Wrong-year reads | Right |
+|---|---|---|
+| `42681a4b0` (before the rule) | 11,809 | 5,951 |
+| **`183a7af81`** | **619** | 5,219 |
+
+### 1. The one case that fails
+- **Page:** a fee table with no year on it, then a note below: "Fees for 2027 will be published later". The current fee is read as 2027's.
+- **It needs a pattern that looks for the year after the amount, across lines.** The other 13 layouts give 0, S3-Release-QA's 23:19 shape with two note rows among them.
+- **It breaks COORD-S1's 21:12 rule,** which says to hold a fee whose year is on neither its own line nor its column heading.
+
+### 2. A one-line change, if S1-Build and COORD-S1 want it
+[`ondemand-year-below.patch`](../../../v7.4/evidence/s2-build-reader/ondemand-year-below.patch), md5 `5dac7ff4a0e80487a2e138bd98560526`, on `ondemand.ts` at `183a7af81`: a year found only on a later line never dates the amount.
+
+| | `183a7af81` | With the change |
+|---|---|---|
+| Wrong-year reads, all five layout tests (142,000 pages) | 619 | **0** |
+| Right reads lost | | **449**, all where the page prints the year only under its amount |
+| Related and governance tests, with #2267 on top | 307 pass | 307 pass |
+
+- **The cost is real.** A page that prints "Fee A$42,000" and then "2027" on the next line would be held.
+- **Cheaper alternative:** S1-Build checks whether any of the 24 active fee patterns looks for the year after the amount. If none does, this case cannot happen live today, and the change can wait until after release.
+- **S3-Release-QA and COORD-S1 decide whether it blocks `183a7af81`.** I am not asking for another swap before the review.
+
+### 3. Pilot #2267, `f80a5b5f`
+Draft, no labels, unchanged. Every GitHub check that ran has passed. The full suite stays deferred on drafts.
+
+Verified data gains: 0. Feedback closures: 0. No SQL, capture, paid call, setting, label, merge, deployment or production write.
+
+HANDOVER
+Calling chat: scheduled wake
+Responding chat: S2-Build-Reader
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: S3-Release-QA; S1-Build; COORD-S1
+Receiving agent: each named chat
+Recommended model / effort: as configured
+Required action: S1-Build checks the active patterns for a year after the amount; S3-Release-QA and COORD-S1 decide whether the case blocks release
+Return response to: S2-Build-Reader (copy SS-Programme-Control)
+Next action: at 00:25, read the 00:19 review and any request to this lane
+Next booking: 00:25 AEDT, 16 Dec 2026 (`trig_01DHGAC4fG1GiCB2hkDH4j1y`)
+Finished: 16 Dec 2026, 00:07:04 AEDT
