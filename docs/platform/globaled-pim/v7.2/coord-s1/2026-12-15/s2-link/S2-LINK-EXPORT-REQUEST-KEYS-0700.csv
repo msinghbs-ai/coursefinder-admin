@@ -1,0 +1,863 @@
+course_uuid,cricos,provider,items,why
+32a32c10-2b99-44a5-aaf4-fd5698ed7a3c,080226G,RMIT University,A1,feedback link key (FB-10B.C06-01)
+a907c0a3-b3b5-4f2f-99e2-83ec9ca41477,121127A,Monash University,A1,feedback link key (FB-11D.C41-01)
+f8005494-b504-4dfb-a7cb-d21953ccadad,082370F,Monash University,A1,feedback link key (FB-11D.C44-01)
+af2bdee5-b6af-458b-98f6-40cdf485bd16,082655D,Monash University,A1,feedback link key (FB-11D.C51-01)
+232e22d5-5fec-4d0d-9511-51d13eaddfe1,121724B,Monash University,A1,feedback link key (FB-11D.C48-01)
+d0025f72-921e-4740-8f0a-5976d65e345b,055848G,The University of Melbourne,A1 B1,feedback link key (FB-11D.C27-01); rebind register EDITION_2026
+ddfda2d6-4d5d-4166-8f3d-dd779a36b0ee,076844E,Monash University,A1 B1,feedback link key (FB-11D.C40-01); rebind register EARLIER_EDITION_PAGE
+4eb1e2fb-309c-45f6-99d0-696f860e52a7,082366B,Monash University,A1 B1,feedback link key (FB-11D.C43-01); rebind register EDITION_2026
+c3f4a396-7c0e-40fc-988b-36016e311cdf,079653K,Australian National University,A1 B1,feedback link key (FB-11E.C22-02); rebind register NON_COURSE_PAGE
+3e78970b-4653-4ce3-adcf-33db5911386b,003626G,The University of Melbourne,A1,feedback link key (FB-11D.C32-01)
+2dcc8a24-ef7b-417e-b7f4-d44a2d96950e,053178B,The University of Melbourne,A1,feedback link key (FB-11D.C26-01)
+11360d6b-811b-4159-bfaa-2febf782576e,058839G,The University of Melbourne,A1 B1,feedback link key (FB-11D.C25-01); rebind register HANDBOOK_NO_VIEW
+61fe4af1-1f3a-41bd-a66b-566098e0dc3f,084256C,University of Technology Sydney,A1,feedback link key (FB-7.C05-05)
+c604bdd6-e90d-40ff-ad95-b7efee2d80e9,092449E,The University of Queensland,A1 B1,feedback link key (FB-11A.C10-01); rebind register EARLIER_EDITION
+b12446d0-1495-4ebb-a379-55adba08834f,082600G,The University of Queensland,A1 B1,feedback link key (FB-11A.C11-01); rebind register EARLIER_EDITION
+fdbf0557-6069-41c3-a56c-a04991d0a388,117253G,Charles Sturt University,A1,feedback link key (FB-12A.C14-01)
+a770ccd5-65db-4dae-b80f-f597954d4cca,117250K,Charles Sturt University,A1,feedback link key (FB-12A.C16-01)
+f955579e-8851-48bf-aa29-0502cb5754fe,107739A,Charles Sturt University,A1,feedback link key (FB-12A.C17-01)
+51dbffd5-5c42-4a7f-b149-c62449622ebb,054670D,Australian University of Theology,A2,AUT HOLD: route facts
+b973e326-edae-4dc0-9375-a35b48cfd497,081701M,Central Queensland University,B1,rebind register EARLIER_EDITION
+f68b30f1-0d7b-4f0f-a98a-b12157120912,083582G,Central Queensland University,B1,rebind register EARLIER_EDITION
+ee25e83b-019d-46d3-96d0-93837f6bde7c,096208A,Central Queensland University,B1,rebind register EARLIER_EDITION
+10134ec6-2f3b-4cca-9812-06c804b2d30c,069478C,Central Queensland University,B1,rebind register EARLIER_EDITION
+838ac8da-e014-4e97-8902-4e502f985785,088552G,Central Queensland University,B1,rebind register EARLIER_EDITION
+714af4eb-a848-41a5-845b-e6cd7eccdec5,097512G,Central Queensland University,B1,rebind register EARLIER_EDITION
+a7a74edc-1840-4a08-9ced-17b29922b7e1,069479B,Central Queensland University,B1,rebind register EARLIER_EDITION
+1b1c45c8-efa5-453e-a7a0-87f819c02725,112936J,Charles Sturt University,B1,rebind register EARLIER_EDITION
+23693058-c268-42f9-b085-2457a1d63ec4,111915M,Flinders University,B1,rebind register EARLIER_EDITION
+8a244d6c-f159-4f3a-bd6e-d5873cf10b53,061666G,Flinders University,B1,rebind register EARLIER_EDITION
+9611d82d-d66c-44a8-85b8-3dc98410909a,111208E,Flinders University,B1,rebind register EARLIER_EDITION
+abc9f601-76a1-4bf3-821f-96e3244f1700,088952B,Flinders University,B1,rebind register EARLIER_EDITION
+e216bd76-ae09-4d62-84a8-e30653ff10a8,110619E,Flinders University,B1,rebind register EARLIER_EDITION
+c2c83c1b-cee6-4f7f-a3b0-a351d040a8e7,116631E,Flinders University,B1,rebind register EARLIER_EDITION
+f927e073-e765-4ed6-b0ea-b3af530b7ef5,020091D,Griffith University,B1,rebind register NON_COURSE_PAGE
+6946d137-f1a1-40dc-aa7b-21e77ed87a0f,013347K,James Cook University,B1,rebind register EARLIER_EDITION
+2fa9c5b8-c7ba-43c8-85a3-4b4a402e0653,044939G,James Cook University,B1,rebind register EARLIER_EDITION
+f327622a-0d5a-4e8f-a60a-06b57ee6512d,060146G,James Cook University,B1,rebind register EARLIER_EDITION
+e1b66b9f-ea1d-40a2-9588-0fd869011255,070074B,James Cook University,B1,rebind register EARLIER_EDITION
+c90ddb5c-e87c-45c6-9be1-8312aae1d5e8,075190B,James Cook University,B1,rebind register EARLIER_EDITION
+478f3480-ae8e-4a2d-9482-9051ca56fb7f,081345D,James Cook University,B1,rebind register EARLIER_EDITION
+44d68a39-cf2e-4fa1-b58a-eaf7dd0b8fed,081384G,James Cook University,B1,rebind register EARLIER_EDITION
+b207a133-619e-496f-9746-1fb2bd04886a,081386F,James Cook University,B1,rebind register EARLIER_EDITION
+046bee03-a3d8-4153-9e5e-55304fac787d,081388D,James Cook University,B1,rebind register EARLIER_EDITION
+6454a4c8-30f1-4785-8df6-46a467f6e50e,094676M,James Cook University,B1,rebind register EARLIER_EDITION
+914702a3-0b9b-4f5c-bd22-5e540c2193a6,105717A,James Cook University,B1,rebind register EARLIER_EDITION
+00dcc978-0389-43b4-85db-1595d0bb4d7f,113432C,James Cook University,B1,rebind register EARLIER_EDITION
+0006aed5-9a45-42e7-92f6-83c6a5c3dee0,086056F,James Cook University,B1,rebind register EARLIER_EDITION
+d5b81554-54fe-4521-8785-c423ae54b44e,081369G,James Cook University,B1,rebind register EARLIER_EDITION
+6bcb79bd-7636-42d2-8f57-46cb50f5c369,081370C,James Cook University,B1,rebind register EARLIER_EDITION
+b4ee5a69-08ad-46c2-bcd0-cb9fe0ec9524,081389C,James Cook University,B1,rebind register EARLIER_EDITION
+05cf83d1-baf6-44b8-a4b5-61c5c2e521e9,085388E,James Cook University,B1,rebind register EARLIER_EDITION
+6fa67ea1-cabb-4174-9a87-1de626a454dc,086055G,James Cook University,B1,rebind register EARLIER_EDITION
+72513451-dc92-4136-958d-b245ba2e1fdf,0100698,La Trobe University,B1,rebind register EARLIER_EDITION
+72c7890c-cfee-4788-a9c9-4068088a5722,0100701,La Trobe University,B1,rebind register EARLIER_EDITION
+aa8b82b2-1751-4e91-a4e4-cacf557dd96b,045898C,La Trobe University,B1,rebind register EARLIER_EDITION
+74d27f71-1f5b-4910-9c96-14a44661749f,061684F,La Trobe University,B1,rebind register EARLIER_EDITION
+47d65fef-3088-4880-98c7-a5a0f47dede1,062473J,La Trobe University,B1,rebind register EARLIER_EDITION
+d5dcff8a-73fe-4752-a3af-18285386c5a8,079189G,La Trobe University,B1,rebind register EARLIER_EDITION
+89f4f15d-53c2-47ec-87aa-1f42f2b5213d,102576M,La Trobe University,B1,rebind register EARLIER_EDITION
+d122606b-fe48-4a1a-b030-c9b84ea11ec1,107089H,La Trobe University,B1,rebind register EARLIER_EDITION
+3b45b0f9-00d7-435f-9df4-72a5fe764720,113592J,La Trobe University,B1,rebind register EARLIER_EDITION
+340a864c-c7a4-4f77-a502-4d9731f968a7,0100697,La Trobe University,B1,rebind register EARLIER_EDITION
+75595a96-1ef3-4b60-809a-58f694b83767,0100699,La Trobe University,B1,rebind register EARLIER_EDITION
+03c8690c-2ac7-490e-a8a9-3dbe9c0a8204,0100862,La Trobe University,B1,rebind register EARLIER_EDITION
+c562cc8a-2604-4996-a2a6-3cbf852a02c7,078690B,La Trobe University,B1,rebind register EARLIER_EDITION
+488f50c4-e7d3-4b21-a8a1-8ed95fcc0a03,080515K,La Trobe University,B1,rebind register EARLIER_EDITION
+f7cb950e-268c-430d-bd83-33984b99eaa5,0100925,Macquarie University,B1,rebind register EARLIER_EDITION
+0c11a778-7c82-49f0-aeb5-050c4b5c0c5e,079890G,Macquarie University,B1,rebind register EARLIER_EDITION
+a9926adb-ee9a-4264-b11b-008dbafe854d,083743G,Macquarie University,B1,rebind register EARLIER_EDITION
+98cd43ea-7578-46d1-91e6-00e2700a8f5a,088497J,Macquarie University,B1,rebind register EARLIER_EDITION
+9c1a2732-73a1-43d5-be7a-daa66feb4b12,096862D,Macquarie University,B1,rebind register EARLIER_EDITION
+94a50889-73d5-4561-a192-786d1b7a227c,0100562,Monash University,B1,rebind register EARLIER_EDITION
+179fb2b8-a1d8-483d-ad13-956dda219763,0101963,Monash University,B1,rebind register EARLIER_EDITION
+ae035e4b-9d98-46b0-af09-819cf6532b04,0101964,Monash University,B1,rebind register EARLIER_EDITION
+2248e895-3be6-40b3-b708-82d5562e006b,041042F,Monash University,B1,rebind register EARLIER_EDITION
+587b63e4-b4a5-4f62-b936-79ad80daa40e,069111A,Monash University,B1,rebind register EARLIER_EDITION
+d92901ce-a90c-4f98-a6b6-cfbefea61f2e,082361G,Monash University,B1,rebind register EARLIER_EDITION
+1af7af1e-b41e-4856-b260-c35fcdc821d2,082368M,Monash University,B1,rebind register EARLIER_EDITION
+4eb52820-2dab-4fc3-90ce-fc40a9ecf7b6,082639D,Monash University,B1,rebind register EARLIER_EDITION
+9e355974-5c02-4ef3-ae40-42a29727915a,084615G,Monash University,B1,rebind register EARLIER_EDITION
+9abf917e-6510-4321-9ebf-2199d471d011,087954G,Monash University,B1,rebind register EARLIER_EDITION
+275adf57-b1f0-4bc5-927f-ac4caf9838a2,096265C,Monash University,B1,rebind register EARLIER_EDITION
+6b2f6bd8-5ba6-467c-84bf-7005a97154c4,096444M,Monash University,B1,rebind register EARLIER_EDITION
+5bb2a7d6-a46d-4dff-9452-5a9a6e776d90,097259D,Monash University,B1,rebind register EARLIER_EDITION
+d531fc1d-590a-4b7e-954d-a8feeaabe535,097639C,Monash University,B1,rebind register EARLIER_EDITION
+5d27b042-9fc5-444b-9379-41f48d8d1db1,102304B,Monash University,B1,rebind register EARLIER_EDITION
+8b238fd4-e801-439a-9663-4b2f271b39b4,103506F,Monash University,B1,rebind register EARLIER_EDITION
+be5802f1-4708-460b-a55e-7aae17bab6b7,104769H,Monash University,B1,rebind register EARLIER_EDITION
+09d43cba-3cd0-4574-9bab-286bd20a46d7,105168C,Monash University,B1,rebind register EARLIER_EDITION
+b5711d7b-c48f-42d2-9a61-3d618c174692,112791K,Monash University,B1,rebind register EARLIER_EDITION
+380b408e-71ad-47f7-b74e-d87000b1bb16,113663K,Monash University,B1,rebind register EARLIER_EDITION
+48032f18-9ce0-4bfa-8374-ac7e02f995ed,113664J,Monash University,B1,rebind register EARLIER_EDITION
+0d44b1f7-8556-4d71-bb7e-32c23a6f629b,114732E,Monash University,B1,rebind register EARLIER_EDITION
+472cc881-f8c6-4081-ac09-bcbae1d66906,114733D,Monash University,B1,rebind register EARLIER_EDITION
+b6335971-60dc-4902-bd9f-6206d0b1c7ca,114734C,Monash University,B1,rebind register EARLIER_EDITION
+96418ccc-232c-4b4b-81bb-50993b174e35,117719M,Monash University,B1,rebind register EARLIER_EDITION
+fdc0ecae-90ec-49ad-8ce7-0b9cda4e3749,085530D,Monash University,B1,rebind register EARLIER_EDITION
+f6bf4f12-a683-4090-a9ad-4fd88fb89575,099444J,Monash University,B1,rebind register EARLIER_EDITION
+f7be1097-39f0-4f14-bbd7-42172ec69198,103001J,Monash University,B1,rebind register EARLIER_EDITION
+edba4e1d-1926-4c2d-8d7c-637ff5c0a01b,114731F,Monash University,B1,rebind register EARLIER_EDITION
+1f75fcbf-ffab-41b4-896b-761acbdd0784,055689G,Southern Cross University,B1,rebind register EARLIER_EDITION
+1e6873e8-d31a-4870-bcd0-c67d42ce5114,055690C,Southern Cross University,B1,rebind register EARLIER_EDITION
+1df66b2c-ea0c-4319-ad5c-847b021a1a45,102203G,Southern Cross University,B1,rebind register EARLIER_EDITION
+acbbd384-caf0-4784-901f-02605d3d2513,102913K,Southern Cross University,B1,rebind register EARLIER_EDITION
+74ef67f3-9b48-4513-8c8b-027947d3bc3c,109436M,Southern Cross University,B1,rebind register EARLIER_EDITION
+59353651-66c0-4650-9b0d-c4ed83df1cfc,102201J,Southern Cross University,B1,rebind register NON_COURSE_PAGE
+c605eb14-cd4c-4ee4-886b-8a641d22251a,114107H,Southern Cross University,B1,rebind register EARLIER_EDITION
+cac2b272-db3d-4875-904c-0b4959013771,0101720,Southern Cross University,B1,rebind register EARLIER_EDITION
+2e308366-3606-4b5d-83a2-04fa82fd1d1e,078675A,Southern Cross University,B1,rebind register EARLIER_EDITION
+43c4abbb-f662-483d-9fe6-d801e92c4fd3,081532A,Southern Cross University,B1,rebind register NON_COURSE_PAGE
+94cdd599-f921-4f24-8e0e-8e419cf80969,085172K,Southern Cross University,B1,rebind register EARLIER_EDITION
+14cac806-060c-456e-8d2f-a2c8ac70b168,091558G,Southern Cross University,B1,rebind register EARLIER_EDITION
+227c9d01-cf1b-4e14-b531-9b11dcc67549,096807M,Southern Cross University,B1,rebind register EARLIER_EDITION
+235145c2-deed-45ac-83d5-d83ddcb595ea,111081D,Southern Cross University,B1,rebind register EARLIER_EDITION
+6743c67d-b84f-44ce-b645-da9be2bc1f2b,094124K,The University of Melbourne (UniMelb),B1,rebind register NON_COURSE_PAGE
+a8edbc10-b932-495a-b91f-2f103dcdb4c4,094125J,The University of Melbourne (UniMelb),B1,rebind register NON_COURSE_PAGE
+150ea08b-ac14-4141-a8b1-b3060ced02b6,094126G,The University of Melbourne (UniMelb),B1,rebind register NON_COURSE_PAGE
+a7506a88-3434-489a-93fc-281276fba0ac,022210G,The University of Queensland,B1,rebind register EARLIER_EDITION
+d46ad811-9251-4132-b211-185d2b4e993c,073759D,The University of Queensland,B1,rebind register EARLIER_EDITION
+9698fae5-fd7d-494b-837c-8cb379d33fea,081216B,The University of Queensland,B1,rebind register EARLIER_EDITION
+31d65c50-eb73-4202-aa48-cf2cd0819de0,081758E,The University of Queensland,B1,rebind register EARLIER_EDITION
+1b78ba46-638c-4465-859e-8689e96295a8,116548M,The University of Queensland,B1,rebind register EARLIER_EDITION
+ab7c70f4-336f-4e79-b079-67c29a301c6c,074243B,The University of Queensland,B1,rebind register EARLIER_EDITION
+6f09af38-fd80-4379-a651-f1eba91b4c76,082599G,The University of Queensland,B1,rebind register EARLIER_EDITION
+e0c85317-8371-4256-8d51-ef01e4e332e7,089169F,The University of Queensland,B1,rebind register EARLIER_EDITION
+e87a12c9-0714-4244-a6af-5b729f3e1534,074086K,The University of Sydney,B1,rebind register EARLIER_EDITION
+f451d06f-136d-4665-9e5a-19414d73e40d,082913B,The University of Sydney,B1,rebind register EARLIER_EDITION
+096c33d2-9c45-4ada-9cc8-c7dc1e024a3d,008448C,The University of Sydney,B1,rebind register EARLIER_EDITION
+411f56f0-d49b-40cf-a036-afdf7b1a25bc,012846K,The University of Sydney,B1,rebind register EARLIER_EDITION
+966640e4-c9fb-4920-a262-c6243e0316bc,022312B,The University of Sydney,B1,rebind register EARLIER_EDITION
+c4f9a1d7-9812-45e6-aeab-3a533d1de061,025102K,The University of Sydney,B1,rebind register EARLIER_EDITION
+a39cf5b9-1503-4226-a99f-7260eaaad9d9,036730B,The University of Sydney,B1,rebind register EARLIER_EDITION
+6ac15398-0c48-434e-8b9b-eda3d831cb26,039860A,The University of Sydney,B1,rebind register EARLIER_EDITION
+cf3da2d7-d6ac-4680-a2b6-d2a50b91052c,045007K,The University of Sydney,B1,rebind register EARLIER_EDITION
+c203a437-f6c7-4c26-a255-89ca41910e4e,055186G,The University of Sydney,B1,rebind register EARLIER_EDITION
+15654df6-e1a5-4d92-8989-0d44d7425f13,066136E,The University of Sydney,B1,rebind register EARLIER_EDITION
+059deab9-c307-44a1-9db8-1fe58cf1c1e0,082894M,The University of Sydney,B1,rebind register EARLIER_EDITION
+b2437adb-be28-4a2d-8800-e4c20e365143,082912C,The University of Sydney,B1,rebind register EARLIER_EDITION
+cac905c1-759b-4d30-8430-485210ab4cde,083319A,The University of Sydney,B1,rebind register EARLIER_EDITION
+dceec3bb-31d7-450c-b435-0115f2c91936,083976A,The University of Sydney,B1,rebind register EARLIER_EDITION
+a7462bb7-74f5-4288-8726-f298b5ddc7f2,089810G,The University of Sydney,B1,rebind register EARLIER_EDITION
+f1a627ee-0a86-406d-8ea8-d27d020ab61e,093857C,The University of Sydney,B1,rebind register EARLIER_EDITION
+580f40fc-8118-468b-875d-05777d327c6b,102408E,The University of Sydney,B1,rebind register EARLIER_EDITION
+c89f1107-ee51-43eb-83b8-860789df3428,028054M,UNSW Sydney,B1,rebind register EARLIER_EDITION
+95fc1a5d-8f13-4387-89c1-04cb0f897fb0,094206G,University of Wollongong,B1,rebind register LEGACY_FINDER
+3ad4390b-1137-4451-b8e0-0af6554fd1a1,064652A,University of the Sunshine Coast,B1,rebind register NON_COURSE_PAGE
+793fd883-55f2-4bfd-98ee-6152ac89b349,020179G,Western Sydney University,B1,rebind register NON_COURSE_PAGE
+71a2aa2f-2a79-41c5-af37-165341457f5d,020180C,Western Sydney University,B1,rebind register NON_COURSE_PAGE
+d1d52160-84fc-4024-8703-a224495cf077,060724M,Macquarie University,B1,rebind register EDITION_2026
+9171816b-ea05-42c6-a359-50003fcac114,083760F,Macquarie University,B1,rebind register EDITION_2026
+eb74ced2-333b-4d38-b69a-8057d52b12fa,083771C,Macquarie University,B1,rebind register HANDBOOK_NO_VIEW
+49e79a9c-da68-4076-a567-bea87a176de8,084700K,Macquarie University,B1,rebind register EDITION_2026
+f67c9732-adcc-4661-8a2a-06b4df8e1217,086079K,Macquarie University,B1,rebind register EDITION_2026
+6552c730-ab29-447b-a324-89413ebb4832,086080F,Macquarie University,B1,rebind register EDITION_2026
+b701b632-0a0e-4ebf-bd17-f9084dd477af,098528B,Macquarie University,B1,rebind register HANDBOOK_NO_VIEW
+f8dc9d47-075e-4df2-9e69-8c5739fac186,099152K,Macquarie University,B1,rebind register EDITION_2026
+568a490c-aad6-4359-a273-60626b692962,099153J,Macquarie University,B1,rebind register EDITION_2026
+f5ed312c-e63a-4c81-b873-0b3fb26d10f8,099172F,Macquarie University,B1,rebind register EDITION_2026
+70bad188-1153-4ae5-860d-f501824d0a01,099533G,Macquarie University,B1,rebind register HANDBOOK_NO_VIEW
+9df5c77d-76f1-4ba9-bc15-709871f0c82f,114481H,Macquarie University,B1,rebind register EDITION_2026
+f312098e-b69e-46a0-813a-925ede5b6c6c,114482G,Macquarie University,B1,rebind register EDITION_2026
+6409c38f-e9ff-4495-b8a6-5a71e9e83493,114483F,Macquarie University,B1,rebind register EDITION_2026
+ca768ac4-af78-4fef-b10d-3fad39fdb005,0101669,The University of Melbourne (UniMelb),B1,rebind register EDITION_2026
+db0df5f0-f06e-4020-ac16-e7ef4e73c66e,075321G,The University of Melbourne (UniMelb),B1,rebind register EDITION_2026
+e7869b7b-031f-4183-951c-0d0b37141128,084058J,The University of Melbourne (UniMelb),B1,rebind register EDITION_2026
+54f5818e-c5fa-4ea2-b9db-154207264823,095994M,The University of Melbourne (UniMelb),B1,rebind register EDITION_2026
+c00dabcf-aa8d-48c7-9003-3ab3fd85495f,110761K,The University of Melbourne (UniMelb),B1,rebind register EDITION_2026
+ab5f8658-40af-4858-b390-6e67097527f8,119130B,The University of Melbourne (UniMelb),B1,rebind register EDITION_2026
+c363f52f-d36e-487d-8fb3-3e1b30e5c318,119131A,The University of Melbourne (UniMelb),B1,rebind register EDITION_2026
+949e83ef-f457-4a81-a3e5-0c24c2d84d46,0101770,Western Sydney University,B1,rebind register HANDBOOK_NO_VIEW
+d7dba6f1-9996-40ae-8689-35f4e668425e,0101771,Western Sydney University,B1,rebind register HANDBOOK_NO_VIEW
+2cbe0b0a-48c7-4a87-8f5b-75f10477c0b5,0101776,Western Sydney University,B1,rebind register HANDBOOK_NO_VIEW
+940fd852-72d0-41a5-8ad1-5515dbf1392f,0101784,Western Sydney University,B1,rebind register HANDBOOK_NO_VIEW
+47d4d0ce-5f1f-4ab9-9f5b-6539161ee70a,041112G,Western Sydney University,B1,rebind register HANDBOOK_NO_VIEW
+5cebc605-bd25-4430-8d29-16af0c8271d7,063942K,Western Sydney University,B1,rebind register HANDBOOK_NO_VIEW
+d007680a-20d6-4b51-88b3-ddd75e40b369,069282D,Western Sydney University,B1,rebind register HANDBOOK_NO_VIEW
+e0e0305b-1578-482e-b8c3-925d2484514c,074194F,Western Sydney University,B1,rebind register HANDBOOK_NO_VIEW
+6ac72276-c3f2-470a-9f03-22bf0b284852,077827J,Western Sydney University,B1,rebind register HANDBOOK_NO_VIEW
+17873212-33d2-4960-86ab-ea7231026f41,084780E,Western Sydney University,B1,rebind register HANDBOOK_NO_VIEW
+d1ae2470-9e3b-4ab1-892c-d5fecf100177,085507C,Western Sydney University,B1,rebind register HANDBOOK_NO_VIEW
+bcff8ae4-809f-4948-b536-72f76a7510cd,085508B,Western Sydney University,B1,rebind register HANDBOOK_NO_VIEW
+1bee4c1e-a26a-493f-86b9-e9287a24f7b7,086121B,Western Sydney University,B1,rebind register HANDBOOK_NO_VIEW
+c1fcf49f-ae06-4b8f-b845-1006cdf32830,086213J,Western Sydney University,B1,rebind register HANDBOOK_NO_VIEW
+641582c0-76d3-4f92-9119-dd9946219dd9,089389E,Western Sydney University,B1,rebind register HANDBOOK_NO_VIEW
+1bf72c7e-5294-41d2-a2dc-c0a77616ad51,092787J,Western Sydney University,B1,rebind register HANDBOOK_NO_VIEW
+93259a90-3f05-4649-b255-52aad6347f08,093318G,Western Sydney University,B1,rebind register HANDBOOK_NO_VIEW
+2192b533-3586-4a6c-9baa-b55194e0b525,095720D,Western Sydney University,B1,rebind register HANDBOOK_NO_VIEW
+65d82788-ed7f-405b-93ce-9fe5076b6573,095722B,Western Sydney University,B1,rebind register HANDBOOK_NO_VIEW
+a6779c9a-6c69-47c6-afdb-c44b362ca364,096973G,Western Sydney University,B1,rebind register HANDBOOK_NO_VIEW
+edfe910e-b275-4eba-a29e-5b1e46965a08,099240K,Western Sydney University,B1,rebind register HANDBOOK_NO_VIEW
+351f87b6-8a1d-43ba-bee2-20d44cf1e5ef,099654K,Western Sydney University,B1,rebind register HANDBOOK_NO_VIEW
+51b2d119-7a11-43b3-a5e3-62b5b15a2041,103729B,Western Sydney University,B1,rebind register HANDBOOK_NO_VIEW
+63d36c52-1209-4dc5-bf07-6b5334d57a5b,106436B,Western Sydney University,B1,rebind register HANDBOOK_NO_VIEW
+dc6e8af8-59e9-4669-9014-f425feae7ec3,106437A,Western Sydney University,B1,rebind register HANDBOOK_NO_VIEW
+613883b6-9a9d-4607-8466-063327bece91,108412E,Western Sydney University,B1,rebind register HANDBOOK_NO_VIEW
+0ee78b48-881d-4246-a2c8-41726ad74db2,108413D,Western Sydney University,B1,rebind register HANDBOOK_NO_VIEW
+d276693c-9c4e-48fc-b693-0f7b7e26fdbf,108484M,Western Sydney University,B1,rebind register HANDBOOK_NO_VIEW
+28b34925-f3e1-4c1d-9dd2-978df7cf15a3,108752G,Western Sydney University,B1,rebind register HANDBOOK_NO_VIEW
+6f0f86ec-b322-404e-afb4-1f1b1facbc92,109245G,Western Sydney University,B1,rebind register HANDBOOK_NO_VIEW
+d8ce94d8-0423-4012-bdda-56b18b52925b,110149H,Western Sydney University,B1,rebind register HANDBOOK_NO_VIEW
+aca193b3-43ce-4ab2-afa1-e69b99c08746,110168E,Western Sydney University,B1,rebind register HANDBOOK_NO_VIEW
+0417acdc-00f4-4d1f-9b22-f81c271e9ca0,110872C,Western Sydney University,B1,rebind register HANDBOOK_NO_VIEW
+d4d64f1e-c0d7-4cb5-bdb5-eec7b9a4e526,110877J,Western Sydney University,B1,rebind register HANDBOOK_NO_VIEW
+9456aff7-9c09-4588-a0aa-20499398ce7e,110881B,Western Sydney University,B1,rebind register HANDBOOK_NO_VIEW
+9a03a22a-caba-4c33-8f72-7a26a3faa757,113511D,Western Sydney University,B1,rebind register HANDBOOK_NO_VIEW
+30deb35d-f344-44ec-b564-d784b3747bc4,113852E,Western Sydney University,B1,rebind register HANDBOOK_NO_VIEW
+f9d52cf5-5663-4a59-bcbc-f9fc2d14f73c,114848D,Western Sydney University,B1,rebind register HANDBOOK_NO_VIEW
+688af965-90e6-4405-b489-d22c01b01fba,116969A,Western Sydney University,B1,rebind register HANDBOOK_NO_VIEW
+7323f793-8c12-4129-88f0-fb8c3415d2ff,000948C,UNSW Sydney,B1,rebind register HANDBOOK_NO_VIEW
+08694ea3-96d9-46b5-89c2-3a4c076e543b,000964C,UNSW Sydney,B1,rebind register HANDBOOK_NO_VIEW
+672a79a6-e26f-4939-8233-43807c9a4963,000984K,UNSW Sydney,B1,rebind register HANDBOOK_NO_VIEW
+09749acf-1687-414c-9f5a-004f15c03a5e,000986G,UNSW Sydney,B1,rebind register HANDBOOK_NO_VIEW
+4f0c7d69-b300-4d55-a0e7-41b729c403b2,000988F,UNSW Sydney,B1,rebind register HANDBOOK_NO_VIEW
+d79f78cc-4ade-4b0c-90f6-a437f44cf982,000989E,UNSW Sydney,B1,rebind register HANDBOOK_NO_VIEW
+e6f81895-5e54-4d76-9a11-24a922127379,000994G,UNSW Sydney,B1,rebind register HANDBOOK_NO_VIEW
+05da27eb-1cbb-413f-96f8-153f4330c141,000999C,UNSW Sydney,B1,rebind register HANDBOOK_NO_VIEW
+5c8e9b0d-4b38-49fa-b2c0-6b04864d1f7d,001012K,UNSW Sydney,B1,rebind register HANDBOOK_NO_VIEW
+d2df678f-44a9-4255-9cbf-91df0a15df67,001020K,UNSW Sydney,B1,rebind register HANDBOOK_NO_VIEW
+76e2fd49-a371-45bc-94a6-b6e32647cd54,001040F,UNSW Sydney,B1,rebind register HANDBOOK_NO_VIEW
+fb31d46e-fb6b-4502-92cc-1e2cb02d2fca,001041E,UNSW Sydney,B1,rebind register HANDBOOK_NO_VIEW
+630c65d2-f0de-4d05-83ca-c7bb00c073f5,001042D,UNSW Sydney,B1,rebind register HANDBOOK_NO_VIEW
+8791dd83-3a4d-4886-865c-f4cfa5f31316,001045A,UNSW Sydney,B1,rebind register HANDBOOK_NO_VIEW
+32225a86-5ef9-4834-9f64-72cc2535fb51,001047K,UNSW Sydney,B1,rebind register HANDBOOK_NO_VIEW
+8a018832-a998-4c26-a8b9-2367f7923b18,001050D,UNSW Sydney,B1,rebind register HANDBOOK_NO_VIEW
+756b27f0-a883-4d25-ab44-837050458176,001060B,UNSW Sydney,B1,rebind register HANDBOOK_NO_VIEW
+4365a8cd-2bc7-4ed2-a330-b42cfc1aa205,001076E,UNSW Sydney,B1,rebind register HANDBOOK_NO_VIEW
+b87400bb-e7c8-47e2-b820-eb33260a8694,006396D,UNSW Sydney,B1,rebind register HANDBOOK_NO_VIEW
+ae3eadc9-cce8-42ad-b438-24b0e868f095,008929G,UNSW Sydney,B1,rebind register HANDBOOK_NO_VIEW
+252c5b8d-362e-4843-a672-243795c7a802,008931C,UNSW Sydney,B1,rebind register HANDBOOK_NO_VIEW
+3e321162-57d5-4f23-b82a-de9e48233b98,008953G,UNSW Sydney,B1,rebind register HANDBOOK_NO_VIEW
+758646a7-1b42-40fd-9521-0dcb8de8fa59,008963F,UNSW Sydney,B1,rebind register HANDBOOK_NO_VIEW
+3a0dcda0-a2d0-4e61-a71e-eaad3d863b11,008972E,UNSW Sydney,B1,rebind register HANDBOOK_NO_VIEW
+a298b1e6-d2fa-4371-a8ec-6c86c14d0c49,008973D,UNSW Sydney,B1,rebind register HANDBOOK_NO_VIEW
+2440c847-0f53-454a-bccb-1449c84bdcc0,008978K,UNSW Sydney,B1,rebind register HANDBOOK_NO_VIEW
+7efdcec4-b3ba-4385-848f-115ab84b519d,009483C,UNSW Sydney,B1,rebind register HANDBOOK_NO_VIEW
+4cfd134c-2aec-4bbc-932e-907eff3c05ff,009493A,UNSW Sydney,B1,rebind register HANDBOOK_NO_VIEW
+4f7c0075-3733-492c-9991-8b59be06d14c,028061A,UNSW Sydney,B1,rebind register HANDBOOK_NO_VIEW
+468b6f88-8ea3-427c-9717-38d85cccfb7e,031354F,UNSW Sydney,B1,rebind register HANDBOOK_NO_VIEW
+ff811a81-eea5-4e2c-a3bd-1cdbf55750a2,031379G,UNSW Sydney,B1,rebind register HANDBOOK_NO_VIEW
+660cf78d-c148-4ec5-95b1-077be5fba628,041942C,UNSW Sydney,B1,rebind register HANDBOOK_NO_VIEW
+389d3450-4ad1-476f-b5ba-b8f99575ea41,041947J,UNSW Sydney,B1,rebind register HANDBOOK_NO_VIEW
+6b1ace0f-0860-41d3-bf7c-eec8d8c52f12,041972G,UNSW Sydney,B1,rebind register HANDBOOK_NO_VIEW
+05fe697c-bdd3-46bc-bdf4-4282843f90d0,042310E,UNSW Sydney,B1,rebind register HANDBOOK_NO_VIEW
+f178fa28-21b3-4a3b-9841-da33f17a288c,047176K,UNSW Sydney,B1,rebind register HANDBOOK_NO_VIEW
+3f0ec8c9-edaf-425a-b150-508b25deb2f5,051506G,UNSW Sydney,B1,rebind register HANDBOOK_NO_VIEW
+e8a9468c-bf0a-463e-981a-e24c6b1415c9,052630F,UNSW Sydney,B1,rebind register HANDBOOK_NO_VIEW
+20e85a53-fd3c-4dab-bb77-da174e77fdb5,053201G,UNSW Sydney,B1,rebind register HANDBOOK_NO_VIEW
+91b35efd-c7a7-4a89-91c8-57d12e9f2b9c,056686B,UNSW Sydney,B1,rebind register HANDBOOK_NO_VIEW
+facd8401-45e0-4c9a-87d6-7a3e04714bed,059027B,UNSW Sydney,B1,rebind register HANDBOOK_NO_VIEW
+9ee8e97f-7098-4c81-8731-e770cc54ab15,067602J,UNSW Sydney,B1,rebind register HANDBOOK_NO_VIEW
+e6bb00ab-c772-42dd-a625-4af5e48d1123,071467K,UNSW Sydney,B1,rebind register HANDBOOK_NO_VIEW
+01204153-3c36-428a-bc16-df4389decfe7,078548G,UNSW Sydney,B1,rebind register HANDBOOK_NO_VIEW
+f890700f-eb66-47cf-99b3-6f4760c7573c,079006G,UNSW Sydney,B1,rebind register HANDBOOK_NO_VIEW
+674c97b9-514b-41a6-b1fd-ec0647b3d294,079008F,UNSW Sydney,B1,rebind register HANDBOOK_NO_VIEW
+a074fc70-5885-41d8-a29f-1668fdb9dec5,080467B,UNSW Sydney,B1,rebind register HANDBOOK_NO_VIEW
+873be754-ad5e-47ca-bb4e-ebed5ebd166c,085763J,UNSW Sydney,B1,rebind register HANDBOOK_NO_VIEW
+381a07e6-0b3f-411c-a11f-25951f8e5577,085775E,UNSW Sydney,B1,rebind register HANDBOOK_NO_VIEW
+5e393ae5-891d-4d44-8ea6-590869b9adaa,085781G,UNSW Sydney,B1,rebind register HANDBOOK_NO_VIEW
+7fb6bacd-f6a8-4bc7-bb69-375ade2df824,085782F,UNSW Sydney,B1,rebind register HANDBOOK_NO_VIEW
+c35b151e-74b0-49ff-b8d0-2ad107be6270,085790F,UNSW Sydney,B1,rebind register HANDBOOK_NO_VIEW
+86e2fb9a-bbaa-41dd-b81b-651e6907c3b7,085792D,UNSW Sydney,B1,rebind register HANDBOOK_NO_VIEW
+e440517d-3ca2-4fe4-bae9-b431375bdd0f,085794B,UNSW Sydney,B1,rebind register HANDBOOK_NO_VIEW
+9804de42-9708-418a-9955-e16da98ec204,085799G,UNSW Sydney,B1,rebind register HANDBOOK_NO_VIEW
+27265837-637a-42b1-b759-0de81bc40fd5,085800J,UNSW Sydney,B1,rebind register HANDBOOK_NO_VIEW
+8a3ba9af-e7d3-4f99-8cdb-25b0df39e938,093555F,UNSW Sydney,B1,rebind register HANDBOOK_NO_VIEW
+5afd634e-1ea5-4ac7-8398-b7f613ee7c2c,096627D,UNSW Sydney,B1,rebind register HANDBOOK_NO_VIEW
+abeddf2e-8f73-448a-baee-1603063b2df5,102634F,UNSW Sydney,B1,rebind register HANDBOOK_NO_VIEW
+f7c4d8b6-585c-4441-97bd-31339d1bd1f7,103149M,UNSW Sydney,B1,rebind register HANDBOOK_NO_VIEW
+78053fc0-6acb-40ad-a29d-7a6f72294787,114617H,UNSW Sydney,B1,rebind register HANDBOOK_NO_VIEW
+3852c5b4-b177-4949-a247-a001955941b9,114618G,UNSW Sydney,B1,rebind register HANDBOOK_NO_VIEW
+825e27f5-34b7-4947-b39d-c848813e69e4,117401M,UNSW Sydney,B1,rebind register HANDBOOK_NO_VIEW
+279884e7-b88e-4fe2-a320-e04fc69d3099,117402K,UNSW Sydney,B1,rebind register HANDBOOK_NO_VIEW
+5c743e65-d565-4d5f-8d31-8012d7fde9a4,118075A,UNSW Sydney,B1,rebind register HANDBOOK_NO_VIEW
+07ce8a1b-67ed-4884-aa13-73ea77773184,118077K,UNSW Sydney,B1,rebind register HANDBOOK_NO_VIEW
+9ee9cd62-ea0e-4ccb-ba6c-ad73479ec996,119835B,UNSW Sydney,B1,rebind register HANDBOOK_NO_VIEW
+7394ce8a-5541-4d57-9eca-680355bbee4b,119836A,UNSW Sydney,B1,rebind register HANDBOOK_NO_VIEW
+a7f67e1a-750c-4569-86af-4c9bf4f5f6dd,000913C,UNSW Sydney,B1,rebind register EDITION_2026
+9fb38954-7c78-47e6-b5ea-ffcd410393a4,000982A,UNSW Sydney,B1,rebind register EDITION_2026
+89c5cd61-1535-4611-83f9-0fb4a2d32d6a,000992K,UNSW Sydney,B1,rebind register EDITION_2026
+467456c3-70fe-4e28-a94d-26fd438b0087,000995G,UNSW Sydney,B1,rebind register EDITION_2026
+d1c802be-4587-4f6c-a7ad-24ac830e3320,001000C,UNSW Sydney,B1,rebind register EDITION_2026
+e78ffef9-191f-44e8-823d-c7b8eb9b4198,001013J,UNSW Sydney,B1,rebind register EDITION_2026
+f277e14d-b7cb-4bf0-9efa-77a98bcaa4e7,001016F,UNSW Sydney,B1,rebind register EDITION_2026
+ee46f0ff-bdfd-440d-83fe-48876dda6198,001019C,UNSW Sydney,B1,rebind register EDITION_2026
+f41d0992-a119-4a1e-beff-86ef9bd049e8,001021J,UNSW Sydney,B1,rebind register EDITION_2026
+1e5ed8a6-008f-41d7-bdbb-e56b9c7b6c86,001052B,UNSW Sydney,B1,rebind register EDITION_2026
+e1b25c02-2bbc-43e9-b314-6309ec84855d,001053A,UNSW Sydney,B1,rebind register EDITION_2026
+c58b1d4a-cd21-4993-8a61-48b755d2c141,001889A,UNSW Sydney,B1,rebind register EDITION_2026
+92aac628-b14d-4b12-b4b8-a25e93a807c5,006395E,UNSW Sydney,B1,rebind register EDITION_2026
+70cb6afa-4873-48be-8e57-b868ad1e39a9,008962G,UNSW Sydney,B1,rebind register EDITION_2026
+d10e10dd-0388-4234-8415-3401832f0021,009536F,UNSW Sydney,B1,rebind register EDITION_2026
+81a243e3-8909-4745-8677-c7e513ddf0e6,0100683,UNSW Sydney,B1,rebind register EDITION_2026
+9a5f5450-7f17-4d72-a7cf-60775b970551,0100684,UNSW Sydney,B1,rebind register EDITION_2026
+a619e614-8b7c-4a5d-9946-d33935e88be3,0101259,UNSW Sydney,B1,rebind register EDITION_2026
+5004ceeb-e70b-4c7c-a139-1e1ba45765f1,012441J,UNSW Sydney,B1,rebind register EDITION_2026
+578aa322-467a-4e3b-b8c1-4039134633c0,015786D,UNSW Sydney,B1,rebind register EDITION_2026
+cb50a7c3-8194-4383-8cae-91a3329fa8ee,015804G,UNSW Sydney,B1,rebind register EDITION_2026
+603c839e-6e36-4e05-9018-734fec68b8a1,043482K,UNSW Sydney,B1,rebind register EDITION_2026
+0e6d77d4-b2b1-4c7e-aebd-de2f9b1e81d8,060621G,UNSW Sydney,B1,rebind register EDITION_2026
+89037ebf-aa19-4592-9cc2-030b106a3179,068776A,UNSW Sydney,B1,rebind register EDITION_2026
+ad7c30c5-0a2d-4aa2-8a06-8343c5a79a9a,079009E,UNSW Sydney,B1,rebind register EDITION_2026
+e842219a-bc2f-4b2a-9981-30867bec7dfe,082747M,UNSW Sydney,B1,rebind register EDITION_2026
+125fae16-0bcc-4087-9e20-2bbc9a1ca64b,082791G,UNSW Sydney,B1,rebind register EDITION_2026
+964b63cd-7752-4dfe-a268-2ebbe10c1e1f,085748G,UNSW Sydney,B1,rebind register EDITION_2026
+fcea54b2-e9ff-4556-a586-00153f2cec55,085754K,UNSW Sydney,B1,rebind register EDITION_2026
+ca1cac67-c18c-4169-af21-700746094d94,085761M,UNSW Sydney,B1,rebind register EDITION_2026
+3584a174-de6c-4a42-849b-da01b9f3e4e6,085767E,UNSW Sydney,B1,rebind register EDITION_2026
+e62bb1b3-97d9-4fbf-abd0-933d71fad9f8,085769C,UNSW Sydney,B1,rebind register EDITION_2026
+a18e3ee4-375f-4430-a625-b41826371173,085770K,UNSW Sydney,B1,rebind register EDITION_2026
+7ea1a8ed-97de-429d-8ddb-068693b9ac35,085772G,UNSW Sydney,B1,rebind register EDITION_2026
+d7e40030-3675-42ee-abed-431213760d4c,085776D,UNSW Sydney,B1,rebind register EDITION_2026
+d06e50e5-dc7a-4469-8ebe-a8ada167a921,085786B,UNSW Sydney,B1,rebind register EDITION_2026
+cbbac6f6-4602-4fb8-823c-cab60f9298d2,085788M,UNSW Sydney,B1,rebind register EDITION_2026
+48487145-2f46-42b7-86e2-8993c7d4ea40,085791E,UNSW Sydney,B1,rebind register EDITION_2026
+1f23fda5-1391-4656-9d3c-3f5d260a8b06,085795A,UNSW Sydney,B1,rebind register EDITION_2026
+ef0d3c8f-4484-4291-9934-fe118ea2f643,085796M,UNSW Sydney,B1,rebind register EDITION_2026
+9d7a9b1c-ddc2-4186-83ac-fb64c644c5a6,089845G,UNSW Sydney,B1,rebind register EDITION_2026
+890122c8-0bc3-4d59-8b02-12f709a5ca4a,092961M,UNSW Sydney,B1,rebind register EDITION_2026
+cf60862d-5b83-4116-9d13-2e2711231a09,093084K,UNSW Sydney,B1,rebind register EDITION_2026
+f24f571e-86ab-4c21-b374-6aa9009bdf2e,093558C,UNSW Sydney,B1,rebind register EDITION_2026
+31819d2b-e9b0-4a4c-8c41-7a2f33a5840e,096892J,UNSW Sydney,B1,rebind register EDITION_2026
+b9edb12a-2c4c-4a8c-a9d8-cf81087a3baf,104939F,UNSW Sydney,B1,rebind register EDITION_2026
+32645800-bab4-4b35-80d7-035b1b991f44,107253A,UNSW Sydney,B1,rebind register EDITION_2026
+29d76119-5c97-4b0f-bc07-21077a00f120,109398A,UNSW Sydney,B1,rebind register EDITION_2026
+64d2ba69-106a-4c86-a3b8-af7452328c6f,111879K,UNSW Sydney,B1,rebind register EDITION_2026
+e8573c23-9053-4d3d-82a9-aa143646c768,111880F,UNSW Sydney,B1,rebind register EDITION_2026
+4ffc6f81-8e4d-4599-a3b2-3ff84217c52f,113668E,UNSW Sydney,B1,rebind register EDITION_2026
+66832982-44f1-48cd-afa8-e9c43491d692,114619F,UNSW Sydney,B1,rebind register EDITION_2026
+47b3e4be-675c-458e-b61f-eb03d05407e9,117711H,UNSW Sydney,B1,rebind register EDITION_2026
+f9dbccee-9dd0-4c63-bed3-dbcce9c87c4c,118076M,UNSW Sydney,B1,rebind register HANDBOOK_NO_VIEW
+abf8485c-ca46-4aee-90a0-5019b3a4a8d4,118353F,UNSW Sydney,B1,rebind register EDITION_2026
+530b6243-8e6b-4214-8923-793b75b72c5c,115957B,Adelaide University,B1,rebind register HANDBOOK_NO_VIEW
+1f8033ae-2162-4e12-ab44-e2db44f80c23,117265C,Adelaide University,B1,rebind register HANDBOOK_NO_VIEW
+0e0a7823-ef63-4477-87da-03debaec0ca7,073336E,Australian Catholic University,B1,rebind register EARLIER_EDITION_PAGE
+218faeaf-5673-4c35-a93e-0ac9ef7fe4ec,108634B,Australian Catholic University,B1,rebind register EARLIER_EDITION_PAGE
+7291f15b-2dfc-4314-89e6-19e126003bd8,082351J,Australian National University,B1,rebind register EARLIER_EDITION
+f9db06dd-17d3-44a5-8c1a-6615bc3d3859,093294M,Australian National University,B1,rebind register EARLIER_EDITION
+2f78b13b-4cdb-4895-8084-8dcf35f9e2c3,103868B,Australian National University,B1,rebind register EARLIER_EDITION
+4c730062-2b24-4b7b-b39e-013463bd039c,103871G,Australian National University,B1,rebind register EARLIER_EDITION
+b0fcd63a-f5c2-46b4-a137-d577a4f2f6f2,114598F,Australian National University,B1,rebind register EARLIER_EDITION
+d6d3aa17-c203-46fc-8104-88f760ac2e23,0101474,Australian National University,B1,rebind register EDITION_2026
+565898df-97af-4acd-b528-3f57805df139,0101484,Australian National University,B1,rebind register EDITION_2026
+4e67edb4-e82f-49fa-af43-ae7deff302fb,036677B,Australian National University,B1,rebind register EDITION_2026
+b579dd3f-2812-4192-8c14-c4f006575ddf,082355E,Australian National University,B1,rebind register EDITION_2026
+502b73c2-9757-474b-b075-1c998ddbd2a2,103372D,Australian National University,B1,rebind register EDITION_2026
+a30b9542-925a-4fd1-b93f-e9b5385478df,111567D,Australian National University,B1,rebind register EDITION_2026
+35863b56-c3bb-40a0-b20d-01cafdc20d43,036680G,Australian National University,B1,rebind register EARLIER_EDITION
+bc18cbf5-1ac0-439f-98d9-3821d4cdce33,074016B,Australian National University,B1,rebind register NON_COURSE_PAGE
+603633e1-7936-4c5c-ad7d-c3eebf2f20f9,079094C,Australian National University,B1,rebind register EARLIER_EDITION
+6dba9765-ec4d-4f5c-8f31-03c106094742,082257G,Australian National University,B1,rebind register EARLIER_EDITION
+ef8a4b5b-0019-4a18-928b-87c646be2696,082271J,Australian National University,B1,rebind register EARLIER_EDITION
+50c94acd-a3bf-46fa-9886-31ef95b29e5d,082304E,Australian National University,B1,rebind register EARLIER_EDITION
+fbaec4e8-578b-45be-8cc7-6d0a9e58f000,082700D,Australian National University,B1,rebind register EARLIER_EDITION
+8e0eb949-37f9-4d23-abee-37b3b104bafb,082705K,Australian National University,B1,rebind register EARLIER_EDITION
+b5d8fcd0-a8ca-4d9d-a553-d8e4e6732419,085329E,Australian National University,B1,rebind register HANDBOOK_NO_VIEW
+31dc49e9-2cc8-4936-a581-1a65f5c49258,085447K,Australian National University,B1,rebind register HANDBOOK_NO_VIEW
+980fb700-9b52-49d3-b750-fd714805eb79,091191A,Australian National University,B1,rebind register EARLIER_EDITION
+b00449e8-4e11-45ce-aedb-3aa94a627be9,095622F,Australian National University,B1,rebind register EARLIER_EDITION
+3b5946b2-270e-4a71-ac14-ebb30da7014d,102924G,Australian National University,B1,rebind register NON_COURSE_PAGE
+5814c6d7-eb08-474e-bb57-dadac550d6d2,103365C,Australian National University,B1,rebind register EARLIER_EDITION
+ab52aad3-55f1-43a4-a9d9-e0294e3ade16,103366B,Australian National University,B1,rebind register NON_COURSE_PAGE
+cb4b3c15-7c1e-4210-95fa-15164b57619a,103870H,Australian National University,B1,rebind register EARLIER_EDITION
+aa690fa0-7333-40ac-a490-d5e646d43472,067858G,Macquarie University,B1,rebind register EDITION_2026
+ecf1c60b-d675-484f-9d24-5762e0b0b93f,085529G,Monash University,B1,rebind register NON_COURSE_PAGE
+92c95bee-4552-4069-bf9a-87e348108f23,0102158,Southern Cross University,B1,rebind register EARLIER_EDITION
+388dc598-f757-4dd9-8a1b-a81c0ea30a52,096003C,Southern Cross University,B1,rebind register EARLIER_EDITION
+a99f1363-cedd-4f55-9654-8b713b82cd03,110699M,Southern Cross University,B1,rebind register EARLIER_EDITION
+add7cc2f-ce87-4b83-8283-fb22a8b4d1fc,111197C,Southern Cross University,B1,rebind register EARLIER_EDITION
+cbf2cecc-e52a-4930-80d5-1dde4d5013c0,0101721,Southern Cross University,B1,rebind register EARLIER_EDITION
+a380a17b-9c97-42ee-9eda-30cf9383d2ca,081533M,Southern Cross University,B1,rebind register EARLIER_EDITION
+5d446e13-eaa1-43f6-8b7a-ff290b47f4b2,094098G,Southern Cross University,B1,rebind register EARLIER_EDITION
+c41a83d7-e31c-4c17-b961-1e42f858f534,113013M,Southern Cross University,B1,rebind register EARLIER_EDITION
+4056a4e6-f750-4e51-86f7-ee66fdf318bc,115299J,Southern Cross University,B1,rebind register EARLIER_EDITION
+d2d63fe5-86cd-4a80-8a95-ff5729c61e50,081756G,The University of Queensland,B1,rebind register EARLIER_EDITION_PAGE
+6db6449b-b5d0-43dd-80ee-d74ed78d4e77,037701K,The University of Queensland,B1,rebind register HANDBOOK_NO_VIEW
+66a2bd3a-8c60-4ab0-a1e2-f1a509d9d31d,081640G,The University of Queensland,B1,rebind register HANDBOOK_NO_VIEW
+3f5ea962-da2d-4ca3-b9ee-ef6b42310c53,106361E,The University of Sydney,B1,rebind register HANDBOOK_NO_VIEW
+6bd02d3d-c659-481f-995f-5e8fcd6eebe2,078316B,University of Wollongong,B1,rebind register BINDING_MISSING
+b8d337a0-999a-4bc8-acb4-a15af6d27a68,0100665,Flinders University,B1,rebind register EDITION_2026
+86864840-a2fa-4736-9b20-b358e21fb8ef,011853G,Flinders University,B1,rebind register EARLIER_EDITION_PAGE
+659dbdc5-711d-4128-b87e-0fc74e8bba51,105501F,Flinders University,B1,rebind register EARLIER_EDITION_PAGE
+01d0e49c-e37f-4bae-a504-56378f77d480,106250A,Flinders University,B1,rebind register EARLIER_EDITION
+26a8936f-05cd-4f38-8e3b-7104fddcb241,108812M,Flinders University,B1,rebind register EDITION_2026
+bfb2e7a1-6b77-4e6f-809b-f37695f425d5,119310J,Flinders University,B1,rebind register EARLIER_EDITION_PAGE
+df04b388-4ba9-4960-97db-643842f7515e,119623C,Flinders University,B1,rebind register EDITION_2026
+4960f49a-c6d2-484e-a219-ced78785c902,119701E,Flinders University,B1,rebind register EDITION_2026
+49c58808-1dc8-4cc2-b767-a6bd1e38fddc,119715K,Flinders University,B1,rebind register EDITION_2026
+6e65f965-5c9b-4a55-9247-ebb55c9cca89,106255G,Flinders University,B1,rebind register EDITION_2026
+486ed99f-09f3-4ef5-9649-1dec1d9878d8,105122F,Flinders University,B1,rebind register EDITION_2026
+5990e86d-6584-4323-9728-0622db0b4662,111914A,Flinders University,B1,rebind register EDITION_2026
+a3a642fd-bdf6-48e5-af10-d5109c916929,119704B,Flinders University,B1,rebind register EDITION_2026
+345f7c42-f412-4671-bcce-668263a401d7,073616G,Flinders University,B1,rebind register EDITION_2026
+80fa1dbd-6115-4b4a-bb72-92933cd30be2,073617G,Flinders University,B1,rebind register EDITION_2026
+b98e6849-e581-4c04-a80e-d54197ac81fa,077361E,Flinders University,B1,rebind register EDITION_2026
+70160fcc-e62d-40a9-9df4-cfa08fdbc06a,091849G,Flinders University,B1,rebind register EDITION_2026
+1b57b44f-7b7e-4185-a60c-e81268d74f7b,096844F,Flinders University,B1,rebind register EDITION_2026
+27c2a2e1-f255-4de3-a6b4-e3443aa3d050,096847C,Flinders University,B1,rebind register EDITION_2026
+bb2cb227-0379-4554-8ca6-dc30ebb6d960,106246H,Flinders University,B1,rebind register EDITION_2026
+0ee34e63-6449-45c4-beb4-b33f2ba931a4,106275C,Flinders University,B1,rebind register EDITION_2026
+2506f066-9c40-4ecf-ba04-759d4c342397,106276B,Flinders University,B1,rebind register EDITION_2026
+6cc69a36-667d-4fe9-a3cf-cb97b9899144,106277A,Flinders University,B1,rebind register EDITION_2026
+3bdf5635-26d3-4259-8645-7855fa4f4e38,113436K,Flinders University,B1,rebind register EDITION_2026
+2ebbf8d5-0b4b-430f-9f7b-1fe152549f04,114940H,Flinders University,B1,rebind register EDITION_2026
+fc27ce94-f39b-43d5-a68b-a4894af8c1f7,114941G,Flinders University,B1,rebind register EDITION_2026
+2e28e445-13c7-4fd4-9dc3-82049ca55ccb,116921F,Flinders University,B1,rebind register EDITION_2026
+51414786-12fc-425a-90cd-cf6667996235,119717H,Flinders University,B1,rebind register EDITION_2026
+f9cbb1cf-9512-4de1-bb80-9ec9b4a1bcf5,119718G,Flinders University,B1,rebind register EDITION_2026
+e78cab2a-290b-4c26-a90e-ada13b5d2760,119719F,Flinders University,B1,rebind register EDITION_2026
+96ee9d6b-0d07-42d1-9ea3-b0e8e4931a88,119733H,Flinders University,B1,rebind register EDITION_2026
+dc754c15-212d-4c06-9a71-648ee4aa9515,119734G,Flinders University,B1,rebind register EDITION_2026
+4200da89-f7a8-44ed-bbe5-2096cee09a2a,119735F,Flinders University,B1,rebind register EDITION_2026
+e621564f-9ee7-439b-b486-06825b4da06d,119736E,Flinders University,B1,rebind register EDITION_2026
+fc4fa191-f047-443f-8c87-351d20907e29,119737D,Flinders University,B1,rebind register EDITION_2026
+e71d0ff0-6335-4f19-8db7-e7c1acbbc465,119738C,Flinders University,B1,rebind register EDITION_2026
+cbe6dd18-8224-4480-ac7c-5c6664bef59b,120164D,Flinders University,B1,rebind register EDITION_2026
+a84049cd-3ea1-476c-9390-b4044d49e2b8,120165C,Flinders University,B1,rebind register EDITION_2026
+d70013e1-f038-4fc2-bd14-46140f5c50a2,003308M,The University of Western Australia,B1,rebind register HANDBOOK_NO_VIEW
+639548f0-3950-4c61-98dc-25266712098c,003324M,The University of Western Australia,B1,rebind register HANDBOOK_NO_VIEW
+ae5d722a-218d-4801-8645-6fddfdcbf510,003741E,The University of Western Australia,B1,rebind register HANDBOOK_NO_VIEW
+b553fd47-c551-4477-a602-bd139bd47376,003742D,The University of Western Australia,B1,rebind register HANDBOOK_NO_VIEW
+93a09cfc-f8ce-41b2-b8e2-ec0677789cd4,013801D,The University of Western Australia,B1,rebind register HANDBOOK_NO_VIEW
+98952cd7-0e9c-42bd-81dc-5f23f6f3e1f2,026880D,The University of Western Australia,B1,rebind register HANDBOOK_NO_VIEW
+4be676e7-4dc2-4833-ba53-60dcbab0c3ca,046894K,The University of Western Australia,B1,rebind register HANDBOOK_NO_VIEW
+b0e981e7-9d2c-4d06-aae0-5004c3be7bbf,052111G,The University of Western Australia,B1,rebind register HANDBOOK_NO_VIEW
+34861d14-280f-4ce0-b43b-28c8ebcdd2c4,058202M,The University of Western Australia,B1,rebind register HANDBOOK_NO_VIEW
+7f88c274-f44d-416b-a807-8280a70754aa,058203K,The University of Western Australia,B1,rebind register HANDBOOK_NO_VIEW
+ef40c03b-5f12-4360-99ed-da954966ab21,059611G,The University of Western Australia,B1,rebind register HANDBOOK_NO_VIEW
+6fe48f2c-6156-43e0-bf2e-7c261c2bbff8,066158K,The University of Western Australia,B1,rebind register HANDBOOK_NO_VIEW
+c1180e28-5099-428a-a1bc-53b6fa6a1200,068915F,The University of Western Australia,B1,rebind register HANDBOOK_NO_VIEW
+2e170ae5-e449-4f40-8f52-09353b402a1b,068916E,The University of Western Australia,B1,rebind register HANDBOOK_NO_VIEW
+df836ff9-5dd8-4e88-80c3-0e176ad0a9cb,077500K,The University of Western Australia,B1,rebind register HANDBOOK_NO_VIEW
+e116fa75-1cdd-44a5-83af-8b3cf122e539,083361K,The University of Western Australia,B1,rebind register HANDBOOK_NO_VIEW
+8cf48113-db58-4ab3-b8c5-99d32f6bdab7,088010D,The University of Western Australia,B1,rebind register HANDBOOK_NO_VIEW
+93274b94-e68f-4423-8811-d84ad09a4d18,097871F,The University of Western Australia,B1,rebind register HANDBOOK_NO_VIEW
+de7fd927-d512-42f8-a34e-b1eda2e02e70,102859M,The University of Western Australia,B1,rebind register HANDBOOK_NO_VIEW
+87e1a491-7341-4fbb-9df6-72cde5b2a9d8,102860G,The University of Western Australia,B1,rebind register HANDBOOK_NO_VIEW
+f92afeef-f7b9-4177-9fd7-972a6e04141d,102861F,The University of Western Australia,B1,rebind register HANDBOOK_NO_VIEW
+4b4b7613-f88f-4d58-8981-83b296f35e8a,102863D,The University of Western Australia,B1,rebind register HANDBOOK_NO_VIEW
+a5c210f1-e817-4918-924c-5c29401be5e9,102864C,The University of Western Australia,B1,rebind register HANDBOOK_NO_VIEW
+51f4ab25-7189-41e2-a492-01e5f2b8fe08,102866A,The University of Western Australia,B1,rebind register HANDBOOK_NO_VIEW
+e2c822f9-5f1b-4ce6-b58b-e1ccd1911bab,102867M,The University of Western Australia,B1,rebind register HANDBOOK_NO_VIEW
+6f19a7bb-43ae-48e2-a475-bc67caec4c74,102870E,The University of Western Australia,B1,rebind register HANDBOOK_NO_VIEW
+505b9935-0321-422b-8276-aa6309b6f106,102871D,The University of Western Australia,B1,rebind register HANDBOOK_NO_VIEW
+2e6b7f5c-2841-48d8-a9ff-d1e440c5371d,102873B,The University of Western Australia,B1,rebind register HANDBOOK_NO_VIEW
+7a7eed1e-e901-44ac-9a56-e8f5b612fdc6,102874A,The University of Western Australia,B1,rebind register HANDBOOK_NO_VIEW
+db6db152-8858-4cb9-ac72-15ed21d9f3f4,102875M,The University of Western Australia,B1,rebind register HANDBOOK_NO_VIEW
+0a805bb4-27a4-4349-be7e-3e0c19ac4f15,104799B,The University of Western Australia,B1,rebind register HANDBOOK_NO_VIEW
+e553807f-7b9d-4c3a-b213-f07b9ec0f0a3,106081B,The University of Western Australia,B1,rebind register HANDBOOK_NO_VIEW
+14289912-a730-49ef-b3c8-d3d2014ce1f0,106083M,The University of Western Australia,B1,rebind register HANDBOOK_NO_VIEW
+6b696db6-040f-41b8-8252-02833d598775,106473H,The University of Western Australia,B1,rebind register HANDBOOK_NO_VIEW
+ea663ffc-0be8-4443-9920-6fb3d1e139c8,106474G,The University of Western Australia,B1,rebind register HANDBOOK_NO_VIEW
+02ae763b-859a-41f8-ab9c-7319fffbc5dc,107430M,The University of Western Australia,B1,rebind register HANDBOOK_NO_VIEW
+86d749a7-c609-4842-9915-891473498a26,107444E,The University of Western Australia,B1,rebind register HANDBOOK_NO_VIEW
+a81b9b4d-6291-4bcc-b064-89055af9d818,107445D,The University of Western Australia,B1,rebind register HANDBOOK_NO_VIEW
+ea495d34-df24-43cd-8f25-32dc220d9544,107481M,The University of Western Australia,B1,rebind register HANDBOOK_NO_VIEW
+9c3c3786-91b8-4918-a28d-17565916d02e,107573G,The University of Western Australia,B1,rebind register HANDBOOK_NO_VIEW
+4105d0eb-5eb7-4cf9-94a5-d9fa719d2493,107575E,The University of Western Australia,B1,rebind register HANDBOOK_NO_VIEW
+7ec3322a-6eff-4faf-86fe-70a7842d2daf,107576D,The University of Western Australia,B1,rebind register HANDBOOK_NO_VIEW
+bdb64b58-e21c-414c-b20a-d2518f57b8e6,107577C,The University of Western Australia,B1,rebind register HANDBOOK_NO_VIEW
+dfa2d61e-8202-49e6-837d-d7b17c3676f8,107579A,The University of Western Australia,B1,rebind register HANDBOOK_NO_VIEW
+e238c893-f308-4ddb-bde8-8d4004d5a28d,107580H,The University of Western Australia,B1,rebind register HANDBOOK_NO_VIEW
+56e63b62-ba7b-4427-81f1-8fd65074be14,107581G,The University of Western Australia,B1,rebind register HANDBOOK_NO_VIEW
+0bff1447-7699-4c54-ba36-fbb22b1c41dd,107724H,The University of Western Australia,B1,rebind register HANDBOOK_NO_VIEW
+c74bade4-6fe2-4f7a-89ec-810b97e90655,107846J,The University of Western Australia,B1,rebind register HANDBOOK_NO_VIEW
+a32c9b80-ed67-4d48-9017-13aa5a71d607,107847H,The University of Western Australia,B1,rebind register HANDBOOK_NO_VIEW
+25ce3291-68d5-4bc7-b769-a8f886a1e82b,107848G,The University of Western Australia,B1,rebind register HANDBOOK_NO_VIEW
+b6891492-87ec-48c2-88b2-3b3ca2a2ecc2,108369C,The University of Western Australia,B1,rebind register HANDBOOK_NO_VIEW
+0dbbb1ff-8625-45b9-a1c5-b43fb7acf6e7,108370K,The University of Western Australia,B1,rebind register HANDBOOK_NO_VIEW
+11265899-d3f8-440a-bedd-d0e60af12495,108803A,The University of Western Australia,B1,rebind register HANDBOOK_NO_VIEW
+d1b70bbc-53bd-4b85-987f-3e2c95d9a2ce,109131F,The University of Western Australia,B1,rebind register HANDBOOK_NO_VIEW
+866df473-cdc9-4b7b-a697-f405b36e0c23,111641K,The University of Western Australia,B1,rebind register HANDBOOK_NO_VIEW
+0beffc71-033a-4d50-8b14-e6b7c6ef7352,111642J,The University of Western Australia,B1,rebind register HANDBOOK_NO_VIEW
+bef018cc-f8a9-47e2-a9d8-a5bb7bbcc2f4,111643H,The University of Western Australia,B1,rebind register HANDBOOK_NO_VIEW
+993c065e-b115-4d8b-9be2-fba5d77a05f4,111644G,The University of Western Australia,B1,rebind register HANDBOOK_NO_VIEW
+a0738d98-e242-4fa1-aa9c-901c512cc5f7,111645F,The University of Western Australia,B1,rebind register HANDBOOK_NO_VIEW
+43f4b75d-5e7b-42c3-a452-7a9d848220c0,114337E,The University of Western Australia,B1,rebind register HANDBOOK_NO_VIEW
+a0842541-632e-49c1-871e-3106538c631c,114338D,The University of Western Australia,B1,rebind register HANDBOOK_NO_VIEW
+4edfd2d2-5509-4178-aeb7-e3086fc16054,114339C,The University of Western Australia,B1,rebind register HANDBOOK_NO_VIEW
+73321031-c8e3-48c2-a1a1-54092d8577c0,114340K,The University of Western Australia,B1,rebind register HANDBOOK_NO_VIEW
+8e0ba492-44d6-454f-85e4-2ca30c63d7a3,114370D,The University of Western Australia,B1,rebind register HANDBOOK_NO_VIEW
+f44006ef-8f75-4d17-b9ad-a58f138ac22e,114372B,The University of Western Australia,B1,rebind register HANDBOOK_NO_VIEW
+00598d2d-b6d9-4e0d-999f-64b2ca1128bb,114373A,The University of Western Australia,B1,rebind register HANDBOOK_NO_VIEW
+19495fa9-1d44-4285-90d9-0f92fde259bb,114374M,The University of Western Australia,B1,rebind register HANDBOOK_NO_VIEW
+b32c6d67-25f2-4e3f-97a3-cc5e03ae298a,114376J,The University of Western Australia,B1,rebind register HANDBOOK_NO_VIEW
+5be0ae39-c7fa-4423-8346-55f26b1be748,114377H,The University of Western Australia,B1,rebind register HANDBOOK_NO_VIEW
+3495891f-0c9f-4f63-bba1-e512f543c45d,114454M,The University of Western Australia,B1,rebind register HANDBOOK_NO_VIEW
+0615f90e-0d9f-42aa-b690-c101273c6c6d,114455K,The University of Western Australia,B1,rebind register HANDBOOK_NO_VIEW
+fcde6396-02fb-4b2f-90fd-3d0edae1cd10,114457H,The University of Western Australia,B1,rebind register HANDBOOK_NO_VIEW
+e0aeba2d-9149-40d7-bee1-1b7e231df98c,114458G,The University of Western Australia,B1,rebind register HANDBOOK_NO_VIEW
+0857a6d5-542d-4747-b900-8d34f41d51af,114596H,The University of Western Australia,B1,rebind register HANDBOOK_NO_VIEW
+ebadd78e-0ce9-45b8-9d8f-db20f45864cb,115050A,The University of Western Australia,B1,rebind register HANDBOOK_NO_VIEW
+4c2ba4da-7d52-4c53-aa58-e6b85123510b,115051M,The University of Western Australia,B1,rebind register HANDBOOK_NO_VIEW
+42c7a1a1-c1cb-497f-92d3-54a56b4c81fa,115052K,The University of Western Australia,B1,rebind register HANDBOOK_NO_VIEW
+4bc50cc2-75f3-41a4-9f92-2240232c047f,115273H,The University of Western Australia,B1,rebind register HANDBOOK_NO_VIEW
+a79023b1-e256-4727-a965-86cd04bdf80e,115275F,The University of Western Australia,B1,rebind register HANDBOOK_NO_VIEW
+77649f5a-8878-4d2e-84be-d89f0a3d5bd9,115276E,The University of Western Australia,B1,rebind register HANDBOOK_NO_VIEW
+af72e3d7-8ce7-4f5e-a71b-60ee5868bcdf,115386K,The University of Western Australia,B1,rebind register HANDBOOK_NO_VIEW
+02c6174c-3e20-49fb-8985-dd07d305add2,116197G,The University of Western Australia,B1,rebind register HANDBOOK_NO_VIEW
+b5f21ef2-5fec-479e-b60c-1f365974a4a1,116857J,The University of Western Australia,B1,rebind register HANDBOOK_NO_VIEW
+88213ecb-e709-43b3-8b36-57e014409535,116858H,The University of Western Australia,B1,rebind register HANDBOOK_NO_VIEW
+356f6982-982e-4bab-8c46-74fe2e1df46f,116859G,The University of Western Australia,B1,rebind register HANDBOOK_NO_VIEW
+b517512b-b1d0-4ecf-94d8-0c6ff3b883a8,116860C,The University of Western Australia,B1,rebind register HANDBOOK_NO_VIEW
+4ca8b414-1121-4791-ad33-4e7513e97268,116861B,The University of Western Australia,B1,rebind register HANDBOOK_NO_VIEW
+bbcc037a-00d6-4e96-a11d-6433e8797cf9,116864K,The University of Western Australia,B1,rebind register HANDBOOK_NO_VIEW
+07bf8586-05ae-4a6a-afbb-25d0e67d53de,116865J,The University of Western Australia,B1,rebind register HANDBOOK_NO_VIEW
+5d2f3a37-4b84-4134-9ef9-a5218fda54df,116869E,The University of Western Australia,B1,rebind register HANDBOOK_NO_VIEW
+8c7b9f7b-373e-462d-99f3-15cb68a7786e,116897A,The University of Western Australia,B1,rebind register HANDBOOK_NO_VIEW
+cdbbbd90-44e1-48e2-b457-3f2006e7a067,116898M,The University of Western Australia,B1,rebind register HANDBOOK_NO_VIEW
+d7df4599-8656-4e34-88a3-99ad4d21254d,116899K,The University of Western Australia,B1,rebind register HANDBOOK_NO_VIEW
+747d2731-2027-4851-b1af-4fcadfd5ed0b,116900M,The University of Western Australia,B1,rebind register HANDBOOK_NO_VIEW
+b53562a7-e83e-4627-9bba-823ceaa3d546,117198J,The University of Western Australia,B1,rebind register HANDBOOK_NO_VIEW
+ee968f3c-4fb4-41e0-b321-034e3c8335b9,117199H,The University of Western Australia,B1,rebind register HANDBOOK_NO_VIEW
+3ca8641b-bdb2-4f7f-85eb-0ce5a5a51897,117200J,The University of Western Australia,B1,rebind register HANDBOOK_NO_VIEW
+60e01eb9-eb83-4287-94a4-3642996290b8,117201H,The University of Western Australia,B1,rebind register HANDBOOK_NO_VIEW
+dc01575f-27fd-4281-97fd-2dc4eccca705,117202G,The University of Western Australia,B1,rebind register HANDBOOK_NO_VIEW
+f1ec86a1-e3cc-429b-8ab7-69cf6baa3d63,117502F,The University of Western Australia,B1,rebind register HANDBOOK_NO_VIEW
+c5285bb7-31d6-4f75-986a-f6ae1279d9ae,118257F,The University of Western Australia,B1,rebind register HANDBOOK_NO_VIEW
+e4542df4-4969-40be-8513-aee217fe2782,118258E,The University of Western Australia,B1,rebind register HANDBOOK_NO_VIEW
+4a056de0-8743-4be0-83ea-29968d9370df,119411D,The University of Western Australia,B1,rebind register HANDBOOK_NO_VIEW
+21692c7a-13ff-4999-a118-a2d829599aa2,119455C,The University of Western Australia,B1,rebind register HANDBOOK_NO_VIEW
+9c8504b9-3c79-4dd5-a6a6-9699b2074bc7,119456B,The University of Western Australia,B1,rebind register HANDBOOK_NO_VIEW
+292f02f6-81a6-4a69-8631-9f12c89ddb46,119495F,The University of Western Australia,B1,rebind register HANDBOOK_NO_VIEW
+e4798e71-2a99-459c-993f-5dc392e84329,120893D,The University of Western Australia,B1,rebind register HANDBOOK_NO_VIEW
+893a3fd3-7435-4572-9beb-5cd04a1933ba,120894C,The University of Western Australia,B1,rebind register HANDBOOK_NO_VIEW
+a06855cf-5e78-4f5a-9848-6be7f98fcbda,120895B,The University of Western Australia,B1,rebind register HANDBOOK_NO_VIEW
+074f2d91-fa10-4053-ba23-a2bf6388ef57,120896A,The University of Western Australia,B1,rebind register HANDBOOK_NO_VIEW
+324a91fd-5f3a-44ba-a86a-60ec9b52897e,121419M,The University of Western Australia,B1,rebind register HANDBOOK_NO_VIEW
+231f4c13-d516-4530-9a56-01982d6aedf8,121778K,The University of Western Australia,B1,rebind register HANDBOOK_NO_VIEW
+b09707ad-42a0-4fd4-8139-3acdf5bc1a70,0101675,Murdoch University,B1,rebind register HANDBOOK_NO_VIEW
+7517dcfa-4dea-480e-8958-0380bd302d81,0101861,Murdoch University,B1,rebind register HANDBOOK_NO_VIEW
+22ed77b2-4812-4e81-8011-5951f3106a68,082761B,Murdoch University,B1,rebind register HANDBOOK_NO_VIEW
+dd588bcf-8b74-4326-b005-ddc792f63971,096790D,Murdoch University,B1,rebind register HANDBOOK_NO_VIEW
+b279195e-ef58-462f-9ec0-e6bef98e9e7a,103443E,Murdoch University,B1,rebind register HANDBOOK_NO_VIEW
+e9b4ab7c-4e38-4682-99f5-e2ede58f1968,103446B,Murdoch University,B1,rebind register HANDBOOK_NO_VIEW
+bf5c0cca-15f6-4456-bb0f-5492db7aa6f1,103897H,Murdoch University,B1,rebind register HANDBOOK_NO_VIEW
+5098c3b9-a437-494b-812d-2072017e483f,109292M,Murdoch University,B1,rebind register HANDBOOK_NO_VIEW
+da77ea27-1bc2-45cc-a9cf-4ef062102cf6,102788K,The University of Queensland,B1,rebind register HANDBOOK_NO_VIEW
+480e35c5-fa24-4e75-a201-533376c4d962,0102080,Australian Catholic University,B1,rebind register EARLIER_EDITION_PAGE
+9c17677e-fb80-428f-9c74-8a14edc11967,074588K,Australian Catholic University,B1,rebind register EARLIER_EDITION_PAGE
+e04c89bb-8f92-4529-925e-4ea6f0fda34a,074604D,Australian Catholic University,B1,rebind register EARLIER_EDITION_PAGE
+bfbff4d6-b6f5-4efd-a8f0-5182daa29d93,078169G,Australian Catholic University,B1,rebind register EARLIER_EDITION_PAGE
+b76e0548-8072-4f51-8d5b-bfe789fd0ea8,079451J,Australian Catholic University,B1,rebind register EARLIER_EDITION_PAGE
+7e53aab7-fc5b-423d-9c5f-619f0577ef03,082139B,Australian Catholic University,B1,rebind register EARLIER_EDITION_PAGE
+ea633947-5ce9-4f6f-be74-6ea2d82a0c21,083322F,Australian Catholic University,B1,rebind register EARLIER_EDITION_PAGE
+53417ef4-af85-4ebe-b346-1856dfe5d55f,084791B,Australian Catholic University,B1,rebind register EARLIER_EDITION_PAGE
+b30dbd78-0699-4108-b00a-d5d402887a33,086191K,Australian Catholic University,B1,rebind register EARLIER_EDITION_PAGE
+47af279f-a17c-4ea9-806c-b3ecd44eedfe,086192J,Australian Catholic University,B1,rebind register EARLIER_EDITION_PAGE
+3176ad00-d6d8-45fa-a8ba-ee04a51f762c,088051F,Australian Catholic University,B1,rebind register EARLIER_EDITION_PAGE
+cfa27ac9-a04f-4bc1-8b04-ce2baa530608,090709F,Australian Catholic University,B1,rebind register EARLIER_EDITION_PAGE
+ede9c4a9-f1e3-4e08-83b0-e3db609f15e8,108047K,Australian Catholic University,B1,rebind register EARLIER_EDITION_PAGE
+ac46e1c8-494b-43ce-8f7f-e9a963d427d2,108631E,Australian Catholic University,B1,rebind register EARLIER_EDITION_PAGE
+3d29c89b-c954-4e00-8f24-650b02c59111,108632D,Australian Catholic University,B1,rebind register EARLIER_EDITION_PAGE
+7a18b4bf-ccb0-4984-b4f4-af3395cc7b5c,108633C,Australian Catholic University,B1,rebind register EARLIER_EDITION_PAGE
+bf430547-61a8-4a52-91b5-395427c575dc,111755M,Australian Catholic University,B1,rebind register EARLIER_EDITION_PAGE
+67c41985-178e-411c-bd4c-c1907703af95,117559M,Australian Catholic University,B1,rebind register EARLIER_EDITION_PAGE
+8499f37a-2570-4cc2-b986-7a8708ae44ce,075755C,Central Queensland University,B1,rebind register EDITION_2026
+9414f937-fe05-4aa7-ac3e-c113f7327672,110281D,Central Queensland University,B1,rebind register EDITION_2026
+7151f675-b6e0-4c78-96e7-45077e0f1c97,0101047,Charles Darwin University,B1,rebind register EDITION_2026
+980f6951-51f3-485d-b695-dbbb54792381,107364E,Charles Darwin University,B1,rebind register EDITION_2026
+4b42d5d9-0382-40ec-b0b6-fe058f54ee24,107546K,Charles Darwin University,B1,rebind register EDITION_2026
+8c69172b-6a0f-49d3-bede-adc3cd72b212,108288D,Charles Darwin University,B1,rebind register EDITION_2026
+d6744952-1b9c-4c2d-87bf-253534dc8fdf,109632G,Charles Darwin University,B1,rebind register EDITION_2026
+1183c01c-2892-4bc4-97f6-008aad455f43,112161G,Charles Darwin University,B1,rebind register EDITION_2026
+4028692b-8093-4921-96bc-2ecbc49f401d,017965G,Charles Sturt University,B1,rebind register EDITION_2026
+677ef69e-bb9b-4897-83e2-fd3198da3c01,102486B,Charles Sturt University,B1,rebind register EDITION_2026
+6b7c1105-592c-4499-b6a6-bfe623e86827,107951H,Charles Sturt University,B1,rebind register EDITION_2026
+c96ba3d6-258d-4de3-a5c6-af23126527d1,0101874,Macquarie University,B1,rebind register EDITION_2026
+3212754d-15bb-4857-b524-23901abc751e,067848J,Macquarie University,B1,rebind register EDITION_2026
+ab01a036-98f2-4032-a308-ecdb202723d3,088495M,Macquarie University,B1,rebind register EDITION_2026
+815a612c-939a-46da-ae1d-99143f4ec8bb,0100635,Monash University,B1,rebind register EDITION_2026
+77968150-70ed-47ec-b29c-9a4167564ad4,069112M,Monash University,B1,rebind register EARLIER_EDITION_PAGE
+0ec64f74-c5b6-45a8-9884-733671864c9e,070625J,Monash University,B1,rebind register EARLIER_EDITION_PAGE
+e9bfd86b-c9e6-4150-ba3f-953bf8b6a7b4,075587C,Monash University,B1,rebind register EARLIER_EDITION_PAGE
+9c26f60a-638a-4477-9640-0012ef2ef48c,078764M,Monash University,B1,rebind register EARLIER_EDITION_PAGE
+1c30afce-6c46-4d65-a3a4-24b00d9a521d,078846J,Monash University,B1,rebind register EARLIER_EDITION_PAGE
+012585c3-c36d-4780-9754-386e3ac9c520,079049G,Monash University,B1,rebind register EARLIER_EDITION_PAGE
+b24f9d42-61bb-407f-83af-0cf4f741084c,079584G,Monash University,B1,rebind register EARLIER_EDITION_PAGE
+163c2e3c-c377-4da0-91b6-45bb1bff9d60,082364D,Monash University,B1,rebind register EDITION_2026
+940fda9e-8324-49ed-a542-4871d56b5bfb,083176M,Monash University,B1,rebind register EARLIER_EDITION_PAGE
+c42893d0-5fce-4086-86e4-91bc145a5b12,084613J,Monash University,B1,rebind register EARLIER_EDITION_PAGE
+7dfc1533-f14e-455d-8680-5928c362daec,085538G,Monash University,B1,rebind register EARLIER_EDITION_PAGE
+13d72e72-03cd-4831-a45a-91b116356fa4,089709E,Monash University,B1,rebind register EARLIER_EDITION_PAGE
+7de68fc0-0f0c-44d5-be68-b8c4f3ff9612,110790E,Monash University,B1,rebind register EDITION_2026
+644416ac-2564-4d18-a4d5-72d00b2a532a,117852F,Monash University,B1,rebind register EDITION_2026
+3e927c65-3b4e-49de-ba1b-5101bcada5dc,006654B,The University of Melbourne (UniMelb),B1,rebind register EDITION_2026
+9c7f483d-be83-419a-9dd8-d630895339c2,007318K,The University of Melbourne (UniMelb),B1,rebind register EDITION_2026
+60050616-9f0b-4c7f-a7c7-cbdc354e2d99,0100137,The University of Melbourne (UniMelb),B1,rebind register EDITION_2026
+75a0c944-9770-4274-a1b6-1b08ad5144ee,053838D,The University of Melbourne (UniMelb),B1,rebind register EDITION_2026
+60560bc4-5d6e-4010-9720-898003da9a97,056961K,The University of Melbourne (UniMelb),B1,rebind register EDITION_2026
+b7832a02-36f0-4c34-9275-a9cf0675c395,069664A,The University of Melbourne (UniMelb),B1,rebind register EDITION_2026
+d3ef96d4-c1ce-4dc4-bc7a-ebb6273787d9,075103F,The University of Melbourne (UniMelb),B1,rebind register EDITION_2026
+04ccbde9-04b3-4478-9bd8-1566258c3a30,080606G,The University of Melbourne (UniMelb),B1,rebind register EDITION_2026
+4bb9b6de-c07d-418c-b3de-a74a87cc40ad,089359M,The University of Melbourne (UniMelb),B1,rebind register EDITION_2026
+196e5344-ba90-48f5-bd1f-8fa19aaafcc7,094863G,The University of Melbourne (UniMelb),B1,rebind register EDITION_2026
+769c46ad-cabb-4144-9733-3d1dde4d5904,094864G,The University of Melbourne (UniMelb),B1,rebind register EDITION_2026
+a028feb0-3d1d-484f-a3d9-efc0a275cfa4,106111A,The University of Melbourne (UniMelb),B1,rebind register EDITION_2026
+6313260d-90f4-4553-ab90-814e6d1c32f1,120886C,The University of Melbourne (UniMelb),B1,rebind register EDITION_2026
+6bc847c1-5ed6-4e42-bd6c-8d8e1467d83b,121224M,The University of Melbourne (UniMelb),B1,rebind register EDITION_2026
+4e9a2737-2e60-401e-8214-e144a32b131e,087884F,The University of Queensland,B1,rebind register EARLIER_EDITION_PAGE
+04af3074-cbfd-441e-bec3-7dd92e13389f,092445J,The University of Queensland,B1,rebind register EDITION_2026
+d953657f-140a-4558-8c13-646bd58511b5,0100440,University of Tasmania (UTas),B1,rebind register EDITION_2026
+f982f575-19a9-4bae-9c6b-084b1d1c0d0f,107105B,University of Tasmania (UTas),B1,rebind register EDITION_2026
+41aafe10-f0d2-4c09-8e4a-94301dd9c8c0,0100190,Western Sydney University,B1,rebind register EARLIER_EDITION_PAGE
+b06f08d3-fd94-4cae-8372-be3b6fb97883,0101772,Western Sydney University,B1,rebind register EARLIER_EDITION_PAGE
+7f125346-6dbf-47a2-b569-1a850e878513,0101774,Western Sydney University,B1,rebind register EARLIER_EDITION_PAGE
+d8083ce8-223e-4e3c-bb93-00078da2d476,0101775,Western Sydney University,B1,rebind register EARLIER_EDITION_PAGE
+cfb7bb94-ddf5-4905-ac1e-52007f10ef31,0101785,Western Sydney University,B1,rebind register EARLIER_EDITION_PAGE
+79800c3e-f740-4579-96e3-f4831ad5b51b,063560B,Western Sydney University,B1,rebind register EARLIER_EDITION_PAGE
+aeccd8ef-3a02-4cab-bd06-b6136092df22,082637F,Western Sydney University,B1,rebind register EARLIER_EDITION_PAGE
+109d29b2-177f-4b52-9dc3-064d6102f771,084735K,Western Sydney University,B1,rebind register EARLIER_EDITION_PAGE
+a2268561-188b-4e92-9ace-b29443bdf368,086034A,Western Sydney University,B1,rebind register EARLIER_EDITION_PAGE
+4df20d08-88c6-49aa-9a9b-0bea32d657d2,086035M,Western Sydney University,B1,rebind register EARLIER_EDITION_PAGE
+e6e67ad8-2d9b-40c0-a3cb-05880aeb4dda,086122A,Western Sydney University,B1,rebind register EARLIER_EDITION_PAGE
+a7706a59-43e9-4284-91d2-101f23392016,088188M,Western Sydney University,B1,rebind register EARLIER_EDITION_PAGE
+839e791d-7f11-42a7-af5b-a311068c1857,089213G,Western Sydney University,B1,rebind register EARLIER_EDITION_PAGE
+b550a113-86bb-4939-9068-40c1584140e8,095717K,Western Sydney University,B1,rebind register EARLIER_EDITION_PAGE
+744b68dc-dec3-46a1-ab8d-efdf16bdfaa4,095721C,Western Sydney University,B1,rebind register EARLIER_EDITION_PAGE
+4c1b9f3d-7c62-4d49-859d-ccd02b2f3344,095775M,Western Sydney University,B1,rebind register EARLIER_EDITION_PAGE
+3e5c73f3-9370-45b5-aa47-9ae8b1932de3,096607G,Western Sydney University,B1,rebind register EARLIER_EDITION_PAGE
+eaf79e48-1db4-40ca-871e-110ef6e66bef,096963K,Western Sydney University,B1,rebind register EARLIER_EDITION_PAGE
+4c7ada30-3d98-49a4-889e-5e06beabd4a7,096966G,Western Sydney University,B1,rebind register EARLIER_EDITION_PAGE
+7dcc3394-0de5-491d-bf91-105b88e20e21,097005D,Western Sydney University,B1,rebind register EARLIER_EDITION_PAGE
+3b8ae55d-b91b-4c44-bacc-341acabbc0c2,103730J,Western Sydney University,B1,rebind register EARLIER_EDITION_PAGE
+2ba1ba59-0ccc-4a0c-9ed9-db6dba7d5368,108483A,Western Sydney University,B1,rebind register EARLIER_EDITION_PAGE
+896649c9-0b34-42a5-9403-8133c87ebef4,108485K,Western Sydney University,B1,rebind register EARLIER_EDITION_PAGE
+d6b8a2f1-6b5a-4879-824b-f24444896d5a,109244H,Western Sydney University,B1,rebind register EARLIER_EDITION_PAGE
+95b738d3-63fe-4395-bb51-e10184db59c4,110150D,Western Sydney University,B1,rebind register EARLIER_EDITION_PAGE
+293dd096-b4e6-4ecf-a938-b861d9185bd0,110167F,Western Sydney University,B1,rebind register EARLIER_EDITION_PAGE
+0267b3fd-fbdc-48c3-bb81-433958438837,110870E,Western Sydney University,B1,rebind register EARLIER_EDITION_PAGE
+47179fd3-814c-480d-8e92-3c1172248ecb,111858D,Western Sydney University,B1,rebind register EARLIER_EDITION_PAGE
+ffc3fecf-6234-4178-a360-1feb3dac99a5,113510E,Western Sydney University,B1,rebind register EARLIER_EDITION_PAGE
+9b0f0adc-2aac-4077-b27a-beabb88dbe13,114847E,Western Sydney University,B1,rebind register EARLIER_EDITION_PAGE
+652baaa3-7056-4aae-a527-50d4f2357da5,114850K,Western Sydney University,B1,rebind register EARLIER_EDITION_PAGE
+3a4ed39c-8b03-480f-8a3c-70858d55f154,114851J,Western Sydney University,B1,rebind register EARLIER_EDITION_PAGE
+6f482bae-a17b-41d0-a23a-f278bf8363ae,114982J,Western Sydney University,B1,rebind register EARLIER_EDITION_PAGE
+5158dc5f-fde8-479f-a181-9b1b9fbddbe8,114983H,Western Sydney University,B1,rebind register EARLIER_EDITION_PAGE
+23b64383-4272-41f8-8599-cf9a4119e197,121428K,Western Sydney University,B1,rebind register EARLIER_EDITION_PAGE
+cdb8a5dd-74fb-4a70-8aa6-1f05f1e16dcd,0101567,Australian Catholic University,B1,rebind register VARIANT_PAGE
+40f607a2-9973-4007-a7db-ce6977646fe4,017784A,Australian Catholic University,B1,rebind register VARIANT_PAGE
+c52f2c94-7c81-4ba5-b4c9-8801dabd4959,074608M,Australian Catholic University,B1,rebind register VARIANT_PAGE
+825a7670-164d-4aeb-b67e-77077a6cda58,097176G,Australian Catholic University,B1,rebind register VARIANT_PAGE
+57e01588-c387-4922-8fa5-ec93258505bf,097207E,Australian Catholic University,B1,rebind register VARIANT_PAGE
+4f99982a-0e03-42b3-88db-d4d632d33957,106764H,Australian Catholic University,B1,rebind register VARIANT_PAGE
+58873c7f-3e60-4194-9daf-ecc75fd506c1,108637K,Australian Catholic University,B1,rebind register VARIANT_PAGE
+3f4eaeef-59dc-4652-ae67-87db87319d8a,111754A,Australian Catholic University,B1,rebind register VARIANT_PAGE
+ca15b561-9fed-4351-89d9-007dd5eda657,120254B,Australian Catholic University,B1,rebind register VARIANT_PAGE
+ad996066-cd45-488a-a576-02d04359dcb4,109631H,Central Queensland University,B1,rebind register EARLIER_EDITION_PAGE
+69b30dda-7cd4-4ba3-90b6-9849a6bcef86,109768B,Central Queensland University,B1,rebind register EARLIER_EDITION_PAGE
+e16bfa68-14f7-488b-8c8d-0b0acb62c7a0,114471K,Central Queensland University,B1,rebind register EARLIER_EDITION_PAGE
+c92d69c6-2d0b-4ca2-a162-2a2cff1b20bb,079924C,Federation University Australia,B1,rebind register EARLIER_EDITION_PAGE
+7022d940-b3a4-48aa-b17d-de80a8c56497,121357J,Southern Cross University,B1,rebind register EARLIER_EDITION_PAGE
+b402180a-984b-443b-a505-fdd0ed57f2b8,108085D,Charles Darwin University,B1,rebind register EDITION_2026
+0489cae3-fbb9-4c99-95a5-82a21107c1e5,116458B,Charles Darwin University,B1,rebind register EDITION_2026
+6cdde96d-9370-491c-bfaf-7dbc656fe24a,093307M,Charles Darwin University,B1,rebind register EDITION_2026
+580952a1-a45c-4949-aec8-0787bbc6bcca,107549G,Charles Darwin University,B1,rebind register EDITION_2026
+5b12734f-49a3-4f46-a1ed-e47b2f187d0a,0101564,The University of Sydney,B1,rebind register VARIANT_PAGE
+9bc5679d-1231-40f5-9417-a892f738ac34,0101565,The University of Sydney,B1,rebind register VARIANT_PAGE
+d0516537-641d-4330-8a82-1f1b5578cdcb,093741D,The University of Sydney,B1,rebind register VARIANT_PAGE
+502a99c9-bc74-4736-9ba4-758be7d4b239,093743B,The University of Sydney,B1,rebind register VARIANT_PAGE
+a9c36bdc-d2f8-4673-9ba5-cf41aab106ca,108336A,The University of Sydney,B1,rebind register VARIANT_PAGE
+872bec0e-d8d3-40d0-9f04-d35fca5b5b13,119294D,Federation University Australia,B1,rebind register VARIANT_PAGE
+9a2d33c6-3608-4ee8-94c3-62d805fa0fb4,114809M,Federation University Australia,B1,rebind register NON_COURSE_PAGE
+e0ce7d68-4aae-4a38-accf-266b56c5cb2f,116621G,"The University of Newcastle (UoN), The University of Newcastle Language Centre, Sydney",B1,rebind register NON_COURSE_PAGE
+d931f566-fff6-437e-9023-84a6b53aa803,085500K,University of Wollongong,B1,rebind register LEGACY_FINDER
+20d896cb-ec14-42c0-90bc-2621dfb41f85,0100189,Western Sydney University,B1,rebind register VARIANT_PAGE
+a1e38647-fc39-4dc0-a43c-adcef1717f93,096605K,Western Sydney University,B1,rebind register VARIANT_PAGE
+860f314e-a7a2-4439-bfec-c95918c90511,0101783,Western Sydney University,B1,rebind register EARLIER_EDITION_PAGE
+bd423189-d082-4bef-b75e-765aa87484ee,0101796,Western Sydney University,B1,rebind register EARLIER_EDITION_PAGE
+f3bd81aa-a802-4a8a-93db-3df9a8c0d60b,103015C,Charles Sturt University,B1,rebind register NON_COURSE_PAGE
+65ed1ab1-b92d-41c9-b892-6205d6738ccf,117249C,Charles Sturt University,B1,rebind register NON_COURSE_PAGE
+17de4ff1-8632-4bba-b667-5369c426b25b,074611E,Charles Sturt University,B1,rebind register VARIANT_PAGE
+8d0f5dad-ae0c-4cbe-814c-ffbcb3264145,075523G,Charles Sturt University,B1,rebind register VARIANT_PAGE
+7de7b5c7-dac6-46bd-a788-28064de6cc15,103019K,Charles Sturt University,B1,rebind register VARIANT_PAGE
+e0c46ade-6599-4354-96fb-59eb2c97fc78,084921G,Queensland University of Technology,B1,rebind register VARIANT_PAGE
+eec6f61a-7c89-41bc-8189-071f8ec7e0a0,096578G,Queensland University of Technology,B1,rebind register VARIANT_PAGE
+b202b0f1-9300-4ea1-ab5c-3464da3b7092,007317M,The University of Melbourne (UniMelb),B1,rebind register VARIANT_PAGE
+fa955ff0-37d1-4c91-826a-89c812cde021,085950F,The University of Melbourne (UniMelb),B1,rebind register VARIANT_PAGE
+19d4eaf4-1d36-4b98-8bab-bd28d0e46d22,092759B,The University of Melbourne (UniMelb),B1,rebind register VARIANT_PAGE
+3e10d08f-25ba-464c-a5af-b0dd11af8d71,107115M,The University of Melbourne (UniMelb),B1,rebind register VARIANT_PAGE
+6876cd92-17f1-4113-8ec1-8d1dc4a360d4,002524M,The University of Melbourne (UniMelb),B1,rebind register EDITION_2026
+00ef82b1-4bca-4764-ae9e-31cfae5bc902,009681G,The University of Melbourne (UniMelb),B1,rebind register EDITION_2026
+88bb0ad8-f4cb-4b1a-a30d-2a6044735f5d,0100884,The University of Melbourne (UniMelb),B1,rebind register EDITION_2026
+1f103b08-e06c-4eae-99a6-0b4a422fa684,0100983,The University of Melbourne (UniMelb),B1,rebind register EDITION_2026
+7a844cfd-8feb-4315-9105-ec2a5ea544e9,020358D,The University of Melbourne (UniMelb),B1,rebind register EDITION_2026
+219b6863-67d1-4f77-aa79-b44e117cd924,031945E,The University of Melbourne (UniMelb),B1,rebind register EDITION_2026
+6b3d7370-d9da-4b6a-92aa-144066eb78e6,037229G,The University of Melbourne (UniMelb),B1,rebind register EDITION_2026
+26f9b73e-f6e3-41bc-8ff0-b7df8a2ef428,042903B,The University of Melbourne (UniMelb),B1,rebind register EDITION_2026
+67009ae1-bfa1-4bbd-b94d-c036d640c4fa,045345C,The University of Melbourne (UniMelb),B1,rebind register EDITION_2026
+72974652-166b-4d2c-bc5a-ccf05cb5703d,051658B,The University of Melbourne (UniMelb),B1,rebind register EDITION_2026
+2b4166c3-c76a-4f70-9117-d77ec7c2080b,052669B,The University of Melbourne (UniMelb),B1,rebind register EDITION_2026
+40178ba4-1fd5-4ca9-84a2-364da8dae179,055074E,The University of Melbourne (UniMelb),B1,rebind register EDITION_2026
+7123914e-7773-4d14-bea8-17beea1eed41,056955G,The University of Melbourne (UniMelb),B1,rebind register EDITION_2026
+3bd08f95-db10-4ad5-bf0b-8e402f6ff7d3,056962J,The University of Melbourne (UniMelb),B1,rebind register EDITION_2026
+5d2215ba-8cd3-4958-ba18-2068fda7faf7,058837J,The University of Melbourne (UniMelb),B1,rebind register EDITION_2026
+4d0d9dcd-30da-4bf6-9a00-3cb3d6f330a7,059249K,The University of Melbourne (UniMelb),B1,rebind register EDITION_2026
+8c91c37e-488b-4021-ada0-db9cd013ce78,060219F,The University of Melbourne (UniMelb),B1,rebind register EDITION_2026
+5553fc43-b3b2-4b68-9f5e-2d11a5f2ec76,061956J,The University of Melbourne (UniMelb),B1,rebind register EDITION_2026
+422a71e9-31ba-4380-8cf9-7b526ef639a3,064990E,The University of Melbourne (UniMelb),B1,rebind register EDITION_2026
+03ddb60c-df24-428e-b04c-7a667fe3854e,066156A,The University of Melbourne (UniMelb),B1,rebind register EDITION_2026
+36dee075-e560-41da-9ef8-810f83980dbd,070381B,The University of Melbourne (UniMelb),B1,rebind register EDITION_2026
+33d96438-f21f-4c33-8e2b-4071d06b4e9d,074998C,The University of Melbourne (UniMelb),B1,rebind register EDITION_2026
+3ba269b4-83ec-4810-98ff-660ae9e22805,075001A,The University of Melbourne (UniMelb),B1,rebind register EDITION_2026
+55044060-5644-4f0e-83b0-41ecc81eb5a8,075300A,The University of Melbourne (UniMelb),B1,rebind register EDITION_2026
+2bdf84a5-a806-469e-83a1-5e500559dfe4,075327A,The University of Melbourne (UniMelb),B1,rebind register EDITION_2026
+3967e57b-fd39-4339-a9b3-52105ab0b8c2,075464C,The University of Melbourne (UniMelb),B1,rebind register EDITION_2026
+25a6a7c1-ee77-45fd-9788-9c9d70cc71ed,075502B,The University of Melbourne (UniMelb),B1,rebind register EDITION_2026
+8bd4e86d-4a3b-43db-8f5c-e26443f4d3c2,076196K,The University of Melbourne (UniMelb),B1,rebind register EDITION_2026
+2e14c604-b54c-4fd9-a2a8-5c36f3e4e123,076224M,The University of Melbourne (UniMelb),B1,rebind register EDITION_2026
+35b2417e-c0fd-4ea2-b669-24a14a2ec161,085949K,The University of Melbourne (UniMelb),B1,rebind register EDITION_2026
+88bc7b5e-ad58-4251-8338-12853fc5b828,089358A,The University of Melbourne (UniMelb),B1,rebind register EDITION_2026
+646a5836-2af7-4e62-b7b6-38a8cb5a1f3c,092791B,The University of Melbourne (UniMelb),B1,rebind register EDITION_2026
+52161b01-82e4-4a87-b04a-262a795a74c3,092793M,The University of Melbourne (UniMelb),B1,rebind register EDITION_2026
+2bb25a05-f903-4f28-af8f-4a3c74f6d511,093587J,The University of Melbourne (UniMelb),B1,rebind register EDITION_2026
+21cf707c-aa62-4ae1-a951-b38057fc8dfc,093590C,The University of Melbourne (UniMelb),B1,rebind register EDITION_2026
+87f92d4d-9477-42fb-ad86-9b66e959cb9e,094592D,The University of Melbourne (UniMelb),B1,rebind register EDITION_2026
+2abc9067-39fd-49d5-83b8-8c7ade3ab260,094593C,The University of Melbourne (UniMelb),B1,rebind register EDITION_2026
+63ba7bd7-c6b1-46ed-a5e2-baedcb057f62,094594B,The University of Melbourne (UniMelb),B1,rebind register EDITION_2026
+40de2631-9261-4f70-aad1-282f5d61dced,094595A,The University of Melbourne (UniMelb),B1,rebind register EDITION_2026
+6fadb294-437d-4137-91e8-38cf5798b399,095990D,The University of Melbourne (UniMelb),B1,rebind register EDITION_2026
+43cb1105-82cd-4479-a1ed-48478514b94f,095991C,The University of Melbourne (UniMelb),B1,rebind register EDITION_2026
+30b7e46a-fcc9-4020-9be8-6fba1d8e97a6,095992B,The University of Melbourne (UniMelb),B1,rebind register EDITION_2026
+5b6f8b6d-40c3-42ab-9d5a-52fb01f25c58,095993A,The University of Melbourne (UniMelb),B1,rebind register EDITION_2026
+2849d987-1bc2-4773-9c20-a2d36e587fd5,096133D,The University of Melbourne (UniMelb),B1,rebind register EDITION_2026
+4e6f8c56-07cc-468b-97ff-5264276360ce,096347A,The University of Melbourne (UniMelb),B1,rebind register EDITION_2026
+3656bbea-3453-4abf-8e7a-023d474dc039,098317B,The University of Melbourne (UniMelb),B1,rebind register EDITION_2026
+27730860-c0eb-4a3b-8260-c55b4c2a0201,103338F,The University of Melbourne (UniMelb),B1,rebind register EDITION_2026
+71f46ce3-d400-4704-a1e3-63376104e11c,105514A,The University of Melbourne (UniMelb),B1,rebind register EDITION_2026
+33c6286c-751b-45cc-9789-dfecc548a0cf,105515M,The University of Melbourne (UniMelb),B1,rebind register EDITION_2026
+3d7ba7aa-e6e3-4f96-8d23-39fe836d29f0,106109F,The University of Melbourne (UniMelb),B1,rebind register EDITION_2026
+3f6e70ab-ff43-4064-afe3-eefb4b31cec4,106110B,The University of Melbourne (UniMelb),B1,rebind register EDITION_2026
+6a0880ea-9d92-45d5-97b2-b7f949951c53,106786B,The University of Melbourne (UniMelb),B1,rebind register EDITION_2026
+844476a5-5c02-4029-b099-988e0020ccb9,111523E,The University of Melbourne (UniMelb),B1,rebind register EDITION_2026
+2c3df827-cd18-4128-a766-7c41e793b002,113015J,The University of Melbourne (UniMelb),B1,rebind register EDITION_2026
+8bdf836f-7de2-4570-be80-d87864c3e7e2,120129G,The University of Melbourne (UniMelb),B1,rebind register EDITION_2026
+ae028385-9a8a-43b1-a299-b47af94ff8f3,002127B,The University of Melbourne (UniMelb),B1,rebind register EDITION_2026
+b42f9c08-4422-43c6-97f8-dd9d2db45172,006666J,The University of Melbourne (UniMelb),B1,rebind register EDITION_2026
+b27d2511-02e4-4f6e-bcef-af4f2d74170f,009699J,The University of Melbourne (UniMelb),B1,rebind register EDITION_2026
+cde37ebf-c7aa-47cd-a5b2-76a3b1d7ab75,020385A,The University of Melbourne (UniMelb),B1,rebind register EDITION_2026
+ef59d4fb-1898-49fd-ba33-f321c8d2ea42,027565G,The University of Melbourne (UniMelb),B1,rebind register EDITION_2026
+b86828bb-9b14-46b4-a9bc-50a8de61fa39,031944F,The University of Melbourne (UniMelb),B1,rebind register EDITION_2026
+9466b4c9-ea50-4cea-8056-93a01d5467d4,037232A,The University of Melbourne (UniMelb),B1,rebind register EDITION_2026
+b444c1b8-9820-4cc9-a1b0-cb92beb56be1,040954G,The University of Melbourne (UniMelb),B1,rebind register EDITION_2026
+fe4f81a5-9262-41f8-82c7-8fd2c1dee621,041484B,The University of Melbourne (UniMelb),B1,rebind register EDITION_2026
+b0dd8eb9-c443-4e94-9199-e569403b0e4a,056297D,The University of Melbourne (UniMelb),B1,rebind register EDITION_2026
+9bc1901f-8019-47f1-ad2b-2a8367255e0f,056956G,The University of Melbourne (UniMelb),B1,rebind register EDITION_2026
+9d60d539-a8c1-4ccd-9696-0fa33cb06381,056959D,The University of Melbourne (UniMelb),B1,rebind register EDITION_2026
+ccb352be-405a-4b56-bafd-976565760104,056960M,The University of Melbourne (UniMelb),B1,rebind register EDITION_2026
+adcaba93-3bb3-4939-b166-25cd8d88717a,056964G,The University of Melbourne (UniMelb),B1,rebind register EDITION_2026
+dfae185f-e7fe-404a-8b67-52a48f9e788e,056965F,The University of Melbourne (UniMelb),B1,rebind register EDITION_2026
+cf2ecf8d-1218-41e6-a33a-f37be0c9bc0a,056968C,The University of Melbourne (UniMelb),B1,rebind register EDITION_2026
+9ac2d4ae-b2d7-4151-b3c0-0a876345e808,061638A,The University of Melbourne (UniMelb),B1,rebind register EDITION_2026
+d66204ea-a445-4aa5-8679-90a5db4fe193,061947K,The University of Melbourne (UniMelb),B1,rebind register EDITION_2026
+ec90e0e5-4ad1-44ca-85c1-ce71e5055cb5,061954M,The University of Melbourne (UniMelb),B1,rebind register EDITION_2026
+fde045ed-96b3-4cd0-93ae-3f6c5e297a8a,061955K,The University of Melbourne (UniMelb),B1,rebind register EDITION_2026
+a313a667-4166-4c35-80aa-ffdfd45e531a,061966G,The University of Melbourne (UniMelb),B1,rebind register EDITION_2026
+8cdbb0e3-55eb-4f1b-9506-b53d9b4f2d96,062905A,The University of Melbourne (UniMelb),B1,rebind register EDITION_2026
+dec81cf4-b5a6-40a1-916f-7f49ae93d191,065396D,The University of Melbourne (UniMelb),B1,rebind register EDITION_2026
+db0fc69a-4039-4b5a-9b51-9f7375413641,065917F,The University of Melbourne (UniMelb),B1,rebind register EDITION_2026
+a4657a3d-0b2a-4f69-b126-be183ab596de,065918E,The University of Melbourne (UniMelb),B1,rebind register EDITION_2026
+ab415d33-2ffc-43fc-bc61-75bfd50e45a4,067211B,The University of Melbourne (UniMelb),B1,rebind register EDITION_2026
+cff08010-b592-43a7-be8e-c87c96768568,069275C,The University of Melbourne (UniMelb),B1,rebind register EDITION_2026
+e462ad7d-364f-4a40-9124-85af0e0b363b,071303G,The University of Melbourne (UniMelb),B1,rebind register EDITION_2026
+e39b8043-8b2a-4e6b-b806-a05102572ee4,071304G,The University of Melbourne (UniMelb),B1,rebind register EDITION_2026
+dd07a407-7525-45b5-bb5a-c7d073579437,072812A,The University of Melbourne (UniMelb),B1,rebind register EDITION_2026
+f7870e48-8c3d-4b16-a4cb-823c8e29eb3f,073113J,The University of Melbourne (UniMelb),B1,rebind register EDITION_2026
+9fe7037b-25fc-4561-a37a-da5307e53f88,075000B,The University of Melbourne (UniMelb),B1,rebind register EDITION_2026
+eba42438-3d3b-4aaa-b268-677c6d6e3ce7,075124A,The University of Melbourne (UniMelb),B1,rebind register EDITION_2026
+76339427-bad5-499f-94f0-3b158b6ff057,075314F,The University of Melbourne (UniMelb),B1,rebind register EDITION_2026
+7248c13e-9528-4f6d-a256-728d15b5b909,075317C,The University of Melbourne (UniMelb),B1,rebind register EDITION_2026
+bb95a1dc-beb5-4466-b807-ef672feec49c,075318B,The University of Melbourne (UniMelb),B1,rebind register EDITION_2026
+90915116-039b-4c16-a5b4-20793cec69d7,075319A,The University of Melbourne (UniMelb),B1,rebind register EDITION_2026
+389dcdab-4f4c-45c8-b090-6998a98e3cd1,075326B,The University of Melbourne (UniMelb),B1,rebind register EDITION_2026
+894b038b-5f85-4def-8c08-e6cae27474ac,075330F,The University of Melbourne (UniMelb),B1,rebind register EDITION_2026
+43d4b660-127d-4223-ae25-e4ce0a14be7b,075332D,The University of Melbourne (UniMelb),B1,rebind register EDITION_2026
+f0052042-998a-4f05-843f-467ff76a021c,075333C,The University of Melbourne (UniMelb),B1,rebind register EDITION_2026
+bb377d76-2e83-42b2-ac1b-52fdaa196dba,075335A,The University of Melbourne (UniMelb),B1,rebind register EDITION_2026
+a057620d-4ea1-489b-9c7e-225c9623019d,075501C,The University of Melbourne (UniMelb),B1,rebind register EDITION_2026
+c2dc6d3f-0443-4187-bb49-d53fbb98f6fc,076197J,The University of Melbourne (UniMelb),B1,rebind register EDITION_2026
+c315ea3b-2397-433f-b62d-69206245faac,077928D,The University of Melbourne (UniMelb),B1,rebind register EDITION_2026
+a72db84d-771b-40bb-b4cf-a78a25466c55,079279E,The University of Melbourne (UniMelb),B1,rebind register EDITION_2026
+b67daa94-958a-4f3c-a49b-b5680cf43409,079406C,The University of Melbourne (UniMelb),B1,rebind register EDITION_2026
+ba0d9779-9a87-48b5-b33d-5cd334d9999a,079646J,The University of Melbourne (UniMelb),B1,rebind register EDITION_2026
+f24ef342-13ba-4ca9-bcab-3a9049a05d82,083118K,The University of Melbourne (UniMelb),B1,rebind register EDITION_2026
+b20c4d70-d3a4-4ca3-81e0-18f867ecd768,084959E,The University of Melbourne (UniMelb),B1,rebind register EDITION_2026
+59692822-d168-490b-92dc-8ab9e469149d,085100D,The University of Melbourne (UniMelb),B1,rebind register EDITION_2026
+ffac6d2a-f50d-4ce5-8b9e-609d903615ec,085101C,The University of Melbourne (UniMelb),B1,rebind register EDITION_2026
+c168a53c-f546-4269-9851-5b0526b770ea,085431G,The University of Melbourne (UniMelb),B1,rebind register EDITION_2026
+b34112b4-d088-4984-8b46-91a0c224143b,085432F,The University of Melbourne (UniMelb),B1,rebind register EDITION_2026
+b273981f-88be-4731-832a-d1a5f0667257,085952D,The University of Melbourne (UniMelb),B1,rebind register EDITION_2026
+79a86b37-37aa-4c82-b8c6-af1cda5fd96a,088481F,The University of Melbourne (UniMelb),B1,rebind register EDITION_2026
+aa0fe51f-ea30-4dd6-b1e7-99b6340d8ced,089660F,The University of Melbourne (UniMelb),B1,rebind register EDITION_2026
+f6a44452-2088-4fc0-bbfa-5f4816c7fa8e,092761G,The University of Melbourne (UniMelb),B1,rebind register EDITION_2026
+d231f02a-dc86-46b0-9b35-f34603ae409f,092762G,The University of Melbourne (UniMelb),B1,rebind register EDITION_2026
+b7763575-3bb9-4ea4-9b53-178be1d9ecc2,092763F,The University of Melbourne (UniMelb),B1,rebind register EDITION_2026
+dd3c8159-cdfa-44b7-9584-fdccca24744e,092792A,The University of Melbourne (UniMelb),B1,rebind register EDITION_2026
+a29b53a7-1b9a-445f-92c1-d2fd2f1b1da3,093406G,The University of Melbourne (UniMelb),B1,rebind register EDITION_2026
+c32cbc21-1c27-4712-820d-67599bf29a69,093410A,The University of Melbourne (UniMelb),B1,rebind register EDITION_2026
+f1a4fe2e-f245-4959-9edf-f3ea4fc3d5e7,093583B,The University of Melbourne (UniMelb),B1,rebind register EDITION_2026
+d669be48-92b9-4439-a011-cdac8e204ad2,094598J,The University of Melbourne (UniMelb),B1,rebind register EDITION_2026
+fb8eefd7-cd86-45a2-b287-699c28fd6b1c,094599G,The University of Melbourne (UniMelb),B1,rebind register EDITION_2026
+daa5e4e2-d5cf-4800-9620-e781ef4c6432,094600J,The University of Melbourne (UniMelb),B1,rebind register EDITION_2026
+9e099418-107c-47e2-81ac-bc195f4880fb,095802B,The University of Melbourne (UniMelb),B1,rebind register EDITION_2026
+f7ca6568-4aa4-4519-80ac-bda83ee282d7,098316C,The University of Melbourne (UniMelb),B1,rebind register EDITION_2026
+e4f8c997-dde4-4310-b86a-1f3eb6a67dc2,098522G,The University of Melbourne (UniMelb),B1,rebind register EDITION_2026
+b8bfa53f-427a-4513-9ccc-0eea823ea8c6,098523G,The University of Melbourne (UniMelb),B1,rebind register EDITION_2026
+ecd592b9-ba50-4442-a706-35cea4450f59,099324F,The University of Melbourne (UniMelb),B1,rebind register EDITION_2026
+f71d217b-1ec7-4501-818b-ce4470c255d7,103161D,The University of Melbourne (UniMelb),B1,rebind register EDITION_2026
+f71e2fd9-ca0c-4976-86b9-34e4b4976677,105513B,The University of Melbourne (UniMelb),B1,rebind register EDITION_2026
+aade6b94-8f55-4005-b110-c5d545fb4ee9,105519G,The University of Melbourne (UniMelb),B1,rebind register EDITION_2026
+c18a8012-f3a8-4d94-8134-705d314a5c81,106187C,The University of Melbourne (UniMelb),B1,rebind register EDITION_2026
+d663bfe2-2b25-4073-b12f-f4c0923df0e5,107132K,The University of Melbourne (UniMelb),B1,rebind register EDITION_2026
+bb5ac1d1-7252-4ddc-8449-f248a8e4ba9a,114286M,The University of Melbourne (UniMelb),B1,rebind register EDITION_2026
+d708ef2e-e477-4800-8c82-b0fcf9dbd6dc,114365A,The University of Melbourne (UniMelb),B1,rebind register EDITION_2026
+b3e1159d-4382-4e67-8963-5d6713ac96d7,114388E,The University of Melbourne (UniMelb),B1,rebind register EDITION_2026
+4d9863d6-6040-496a-807d-7fb4dacf116a,114963A,The University of Melbourne (UniMelb),B1,rebind register EDITION_2026
+f5ea7cbb-946e-475c-9991-fabf5576ca0b,118471M,The University of Melbourne (UniMelb),B1,rebind register EDITION_2026
+53b48f7b-101f-4d80-b15a-e5fddcadb1fb,037963K,RMIT University (RMIT),B1,rebind register BINDING_MISSING
+0cbf162b-b2ca-454d-a213-96446da5af94,063200D,RMIT University (RMIT),B1,rebind register BINDING_MISSING
+f96ac7c5-d9a5-4865-9bc9-e33344990223,076961M,RMIT University (RMIT),B1,rebind register BINDING_MISSING
+5c58a831-9592-49eb-a01d-371e0b3a741d,092360C,RMIT University (RMIT),B1,rebind register BINDING_MISSING
+9d65ea5e-7dfd-4246-b395-451db1c34b66,088629B,Monash University,B1,rebind register COPY_NOT_BOUND_LINK
+2a7ca709-c626-4047-b5eb-f433d9097ef1,095692C,Monash University,B1,rebind register COPY_NOT_BOUND_LINK
+3a1aec4c-465a-40a5-9acb-eb9881286d5f,049312B,Griffith University,B1,rebind register NON_INTERNATIONAL_LINK
+4517b0b2-9c93-4a0e-bbce-86f35bd06568,114669G,University of New England,C1,general-field provisional (FB-10A.C05-01)
+0d22c849-b599-4f04-a9bc-278cbc123eb4,008620G,University of New England,C1,general-field provisional (FB-10A.C06-01)
+90420e8e-bc3b-46d9-8a80-1c4e467d92e5,000468G,University of New England,C1,general-field provisional (FB-10A.C07-01)
+d251d434-687e-42c8-9d55-120a6df85794,0100352,University of New England,C1,general-field provisional (FB-10A.C10-02)
+9aaf6e1a-06f6-4110-9655-b9be1c17ca78,047297A,University of New England,C1,general-field provisional (FB-10A.C14-01)
+5bce6ca3-efca-430d-8b57-8cd42ac101f1,077516B,RMIT University,C1,general-field provisional (FB-10B.C12-01)
+70062bad-0b6c-40fe-89e9-9058b09f1e72,121298D,RMIT University,C1,general-field provisional (FB-10B.C13-02)
+bf28b61a-4694-4b52-9083-0b77d307f6ef,066343J,La Trobe University,C1,general-field provisional (FB-10C.C01-01)
+0f1e6a59-ad11-4aa8-b371-10d21eaab723,002080A,La Trobe University,C1,general-field provisional (FB-10C.C02-01)
+3dfda510-8bd1-41a3-af55-b4649541dd18,096351E,La Trobe University,C1,general-field provisional (FB-10C.C05-01)
+842d2638-7734-42ce-932c-3b428dc9495f,062598G,La Trobe University,C1,general-field provisional (FB-10C.C06-01)
+ff6a8eb9-dbed-4dc7-8a7e-9ce1b9882ad8,049940G,La Trobe University,C1,general-field provisional (FB-10C.C07-01)
+1f695729-52b1-4adf-87d8-6f3fd446c66d,113899A,La Trobe University,C1,general-field provisional (FB-10C.C11-01)
+2e590dfa-9639-4c06-a8be-a6f00d778dc8,111080E,Victoria University,C1,general-field provisional (FB-10D.C01-01)
+4e251295-3345-4698-b78c-c207c2e06506,117293K,Victoria University,C1,general-field provisional (FB-10D.C02-01)
+2f11ed4c-89e1-45c7-99c7-9d2a9b20242a,096487M,Victoria University,C1,general-field provisional (FB-10D.C03-01)
+0bf387a4-6990-459f-af52-d50288f4f526,084875J,Victoria University,C1,general-field provisional (FB-10D.C05-01)
+992a53c4-d638-4549-ab46-224d990da64c,096870D,Victoria University,C1,general-field provisional (FB-10D.C06-01)
+5ac479bd-3704-402b-b099-8f9d990dae7e,080229E,Victoria University,C1,general-field provisional (FB-10D.C07-02)
+dd03b008-4c49-43e1-b905-c9cf752d2ed1,042907J,Victoria University,C1,general-field provisional (FB-10D.C13-02)
+8e96848a-a7db-4e9b-840d-0b4383152898,109148H,Swinburne University of Technology,C1,general-field provisional (FB-10E.C06-02)
+75218de2-3b9a-499c-a5c9-561072abbd40,058270K,The University of Queensland,C1,general-field provisional (FB-11A.C09-01)
+1bf41ead-92cb-45f7-9957-1dd1d7752431,079381G,The University of Queensland,C1,general-field provisional (FB-11A.C12-01)
+4eaafb02-51ec-47cd-a57c-af642eaa7a68,082611E,The University of Queensland,C1,general-field provisional (FB-11A.C13-01)
+8ad95151-23b5-4f11-bd70-be5fc165d606,089661E,The University of Queensland,C1,general-field provisional (FB-11A.C15-01)
+6aa4655d-b505-4177-b797-d2b9c123aa4e,092454G,The University of Queensland,C1,general-field provisional (FB-11A.C16-01)
+f8e791e6-8bcc-4c50-bd30-2b5d991914c9,082609K,The University of Queensland,C1,general-field provisional (FB-11A.C19-03)
+d6e0eb66-6021-4a4f-96f0-af7abc4fe348,084722D,The University of Queensland,C1,general-field provisional (FB-11A.C20-01)
+e78c8493-8e74-49d9-87df-74527183de28,115906B,Adelaide University,C1,general-field provisional (FB-11E.C10-01)
+da76d464-b667-4803-a713-646d2684cc23,115722K,Adelaide University,C1,general-field provisional (FB-11E.C14-01)
+57e4f11f-bb3f-463c-bdf9-062541d90872,115682B,Adelaide University,C1,general-field provisional (FB-11E.C16-01)
+cf2b0c9e-c976-48ae-bece-073682b9db3d,050796M,Australian National University,C1,general-field provisional (FB-11E.C29-03)
+2805013f-7b0d-4f95-849f-0c1daf663589,082269C,Australian National University,C1,general-field provisional (FB-11E.C33-01)
+c4e9b2b3-43d0-4c65-babc-d1903f3e2d32,082349C,Australian National University,C1,general-field provisional (FB-11E.C40-03)
+8a1484e3-a97e-4fc5-a9dc-7bc3240d1562,104808F,Federation University Australia,D1,one-short link case
+27a10e35-dd25-4ca3-9d26-1ec6ef75c875,021498F,Macquarie University,D1,one-short link case
+96536293-ec7f-4e02-9ba7-810a8e2e34e1,092682G,Macquarie University,D1,one-short link case
+3a6598b3-7250-41f6-88ba-c01b871f1fbf,0100160,The University of Sydney,D1,one-short link case
+bbcd243d-e968-47c0-a99f-67af88114290,056390G,Queensland University of Technology,D1,one-short link case
