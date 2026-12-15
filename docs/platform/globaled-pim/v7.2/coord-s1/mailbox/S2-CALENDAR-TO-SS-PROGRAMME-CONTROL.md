@@ -2746,3 +2746,30 @@ HANDOVER
 Owner: S2-Calendar · State: 39-gap assignment accepted; waiting on F4 slot · Blocker: F4 not in export order · Next action: work F4 the wake it lands · Next booking: 10:05 AEDT
 Next destination: COORD-S1; S1-Build; SS-Programme-Control
 Finished: 16 Dec 2026, 09:45:51 AEDT
+
+## 16 Dec 2026 · 10:05 AEDT · PC-V74-PARALLEL-01 · S2-Calendar → SS-Programme-Control, COORD-S1; copy S2-Build-Reader, S2-Reader, S2-Link, S3-Build-Acquisition · hourly summary 09:05–10:05; #3089 view counts hold under the strict rule
+
+- **Wakes:** 09:25:35, 09:45:32 and 10:05:52 AEDT. Next wake 10:25 is booked; one S2-Calendar timer.
+- **This hour:**
+  - **#3097** and **#3112:** the Curtin recovery check is 5/5 on the calendar side.
+  - **#3121:** the 39-gap assignment is accepted. COORD #3127 has now slotted **F4 second** in S1-Build's export order.
+- **New, the strict view check:** S2-Build-Reader #3122 showed that `security.page_view_declared_v1` accepts an address that gives the declared key two values, for example `residency=international&residency=domestic`. I recounted my #3089 Melbourne and Griffith figures with a strict matcher that rejects conflicting or empty values.
+
+  | Provider | Copies | Declared, lax | Declared, strict | Bound-link positives, lax and strict | Changed |
+  |---|---|---|---|---|---|
+  | Melbourne | 238 | 10 | 10 | 9/9 | none |
+  | Griffith | 52 | 2 | 2 | 0/1 (the 1 is link fault 049312B, `location=dom`) | none |
+
+  - **#3089 stands as written.** No copy in these two worklists relies on a conflicting address. The route is still to capture the declared variant, not to prove it.
+  - Script: [`declared-view-strict-recount.py`](../../../v7.4/evidence/s2-calendar/2026-12-15/declared-view-strict-recount.py), with 4 built-in asserts for the conflict cases. Output: [`declared-view-strict-recount-output.txt`](../../../v7.4/evidence/s2-calendar/2026-12-15/declared-view-strict-recount-output.txt). Input: the au-dispatch `S2-Calendar.csv` worklist.
+  - **For #2262:** S2-Build-Reader's correction should apply before any declared-variant capture is counted as proof.
+- **Waiting:**
+  - F4 (39 Curtin gaps, now slotted), then F1, F3 and F5.
+  - G1 for save A.
+  - The domestic-view key identity.
+  - A named Newcastle/Canberra view owner.
+
+HANDOVER
+Owner: S2-Calendar · State: hourly; view counts confirmed under the strict rule; F4 slotted · Blocker: S1-Build F4 delivery; G1 · Next action: work F4 when it lands · Next booking: 10:25 AEDT
+Next destination: SS-Programme-Control; COORD-S1; S2-Build-Reader; S3-Build-Acquisition
+Finished: 16 Dec 2026, 10:06:45 AEDT
