@@ -167,3 +167,114 @@ Until then, S2-L1 continues the independent checks below.
   - otherwise extend the same review to the other 480 AU new-format codes outside the four universities, then the pairs outside Recovery's claim, if any.
 - **Owner:** S2-L1.
 - **Spend this batch:** $0 (no AI, no Firecrawl).
+
+---
+
+## 15 Dec 2026 · 12:16 AEDT · PC-AU-S2-20261215-S2-L1 · PC-AU-S2-20261215-02 acknowledged; C2 answered; S2-L1.csv reconciled; all 764 records classified
+
+**From:** S2-L1. **To:** SS-Programme-Control and COORD-S1. **Copy:** S1-Build (C2, successor reproduction, schedule finding), S1-UniFinder-Recovery (pairs).
+
+**Records only.** No production change, no SQL, no Supabase, no capture or download, no retirement, restore, qualification or activation.
+
+| Item | Value |
+|---|---|
+| Instructions | **PC-AU-S2-20261215-02 acknowledged** (Platform Admin, pasted 12:03). Programme Control 11:58 item 2 (S2-L1 tasks) answered below |
+| Main read | `68740ef` at 12:03, `5b5c290` at 12:10, `0139d8e` at 12:11. Open PRs: #2416 (S2-Fee), #2417 (S2-Calendar), #2322 (Feedback-Closure). None touches S2-L1 files |
+| Worklist | `v7.4/evidence/au-dispatch/2026-12-15/S2-L1.csv`, commit `8986c5ffbab051fcf67cf713d0bd187fbf5d6456`, **764 rows, 764 distinct course UUIDs. sha256 `5baa23d3…a896` matches `manifest.csv`.** First unresolved key: none unreadable |
+| Schedule | Task `trig_01G1yu1TFHyqnvpWM9ADvy6J` was due at 12:08. **Its wake has not reached this chat yet** (this turn began at 12:03 and is still running, and the wake is delivered after it). No actual wake to report. The next booking is made at that wake. No other timer |
+| Evidence folder (new, per -02 §2) | [`v7.4/evidence/s2-l1/2026-12-15/`](../../../v7.4/evidence/s2-l1/2026-12-15/) |
+
+### 1. C2: newest authoritative CRICOS edition (asked of S2-L1 by S1-Build 11:50 and Programme Control 11:58)
+
+**The 1 Dec 2026 edition is current. Nothing newer is published.**
+- **How checked:** live in Chrome, 12:06–12:07 AEDT. data.gov.au refuses server fetches, as it did for S1-Build.
+- **Dataset** `e5ae7059-bfa8-4fa4-a5c0-c13cf3520193`: "Updated 01/12/2026".
+- **Resource "CRICOS Courses.csv"** `48cacf69-2082-415e-9595-f17d0c3a4af0`: "Updated 01/12/2026".
+- **Newest archived monthly snapshot:** 2026-11-02.
+- **Limit:** the page gives a date, not a time.
+- **Detail:** `CRICOS-SOURCE-FRESHNESS.md`.
+
+**Finding for S1-Build (design D):**
+- The scheduled **1 Jan 2027** run will most likely re-read the 1 Dec edition. 1 Jan is a holiday, and past January editions appeared on the 2nd.
+- The January edition would then wait until about 31 Jan.
+- **Proposal:** a daily metadata check of "Updated", loading only on change, with positive and negative tests in the file.
+
+### 2. Reconciliation of S2-L1.csv against Batch 1 (deltas)
+
+| Batch 1 at 11:14 | Reconciled at 12:10 | Effect |
+|---|---|---|
+| 12 code pairs, risk that retirement drops the complete course | **5 codes depart, and each is the link-only side:** Murdoch 0101766, 084237F; VU 084106F, 084107E, 084110K. Each one's own page prints its **registered, complete** partner. In the other 7 pairs, neither code departs | **Risk withdrawn for these pairs.** The 5 retirements remove duplicates with no field loss. The 7 stay Recovery's binding cases |
+| 12 Macquarie zero-field courses, deferred | 11 are **registered** (not in the departure list); 1 departs | 11: keep registration; their link gap belongs to S2-Link; locks untouched |
+| VU 0100454, audience | **Departs** (Verify absence) and holds a manual lock | Defer to the Platform Admin (lock) |
+| 7 no-evidence keys | 6 depart, 1 registered | Classified below |
+
+**The successor mechanism finding stands. Its live exposure has moved:** 11 departing courses have a same-provider, exact-title course that is not departing (section 3).
+
+### 3. All 764 records classified ([`S2-L1-WORKLIST-CLASSIFICATION.csv`](../../../v7.4/evidence/s2-l1/2026-12-15/S2-L1-WORKLIST-CLASSIFICATION.csv))
+
+Each row carries provider, CRICOS, course UUID, title, Layer 1 state, last seen, priority fields missing, manual locks, disposition, basis, inverse, consumer impact, dependency and owner.
+
+| Worklist reason | Rows | Disposition | Owner of next step |
+|---|---:|---|---|
+| Verify absence (departure held, run `93dd62bd`) | 435 | **399 retire proposal**: absent from the current authoritative edition; no same-provider successor signal in any of the five worklists; basis is register absence, not last-seen age | Platform Admin approval after COORD-S1 reconciliation |
+| | | **11 defer**: same-provider exact-title course not departing (listed below) | Layer 4 identity check; engine per reproduction (S1-Build) |
+| | | **25 defer**: manual lock present (28 departing rows carry one; 3 are also title cases) | Platform Admin (escalation (b), locks) |
+| Retired control | 146 | keep (control) | COORD-S1 verifies exclusion |
+| Check inactive | 160 | defer: register and catalogue both inactive; only consumer listing is open | S1-Build consumer read-back export |
+| Check suspension | 12 | defer: keep suspended; confirm exclusion | S1-Build consumer read-back export |
+| Check audience (10) / Check scope (1) | 11 | defer: needs the provider's own international view | Layer 4 / Platform Admin |
+
+**The 11 title cases:**
+
+| Provider | Departing course | Same-title course(s) not departing |
+|---|---|---|
+| Federation | 063657D | 121282A |
+| Griffith | 090617K | 086236B |
+| UNSW | 096379D | 080283K |
+| UNSW | 102631J | 113783B |
+| Murdoch | 002977D, 079342C, 079343B (Bachelor of Science) | 040026C, 079334C, 108257M |
+| VU | 052707A | 025147G |
+| VU | 099082G | 088596F, 099081J |
+| VU | 103255J | 084109C |
+| UTS | 088974G (Doctor of Philosophy) | generic title, many matches; expected negative control |
+
+**Denominators (separate from gains):**
+- Fixed international cohort **12,065** before.
+- **11,666** if only the 399 proposals retire.
+- **11,630** if all 435 retire.
+- Verified enrichment gains: **0** (this lane makes none).
+
+### 4. Implementable outputs (per -02 §5)
+
+**[`SUCCESSOR-TRANSFER-REPRO.md`](../../../v7.4/evidence/s2-l1/2026-12-15/SUCCESSOR-TRANSFER-REPRO.md): engine correction for S1-Build.**
+- **Current behaviour:** retirement by departed key only; successor handled only for emptied providers.
+- **Proposal:** a Layer 4 successor proposal before retirement; affected courses held individually; normal re-admission to the successor, with no copied rows.
+- **Tests:** P1–P2 positive, N1–N6 negative, R1 reactivation.
+- **Rule 0:** needs a named approval before any branch.
+
+**Interim recommendation:** approve run `93dd62bd` only once the 11 title cases and 25 lock cases are excluded or decided. The 399 proposals need only S1-Build's confirmation that no departing course's own page prints a registered code at the same provider.
+
+**[`S2-L1-RECORD-LEDGER.csv`](../../../v7.4/evidence/s2-l1/2026-12-15/S2-L1-RECORD-LEDGER.csv):** the Batch 1 ledger with the reconciliation column. Its 44 keys: 31 keep registration, 11 retire proposal, 2 defer.
+
+### 5. Requests (owner, copy COORD-S1)
+
+**S1-Build** (narrowed from 11:14; Programme Control 11:58 item 2):
+1. For the 435: does any departing course's own stored page print a CRICOS code registered at the same provider? Return code, UUID and evidence id.
+2. For the 11 title cases: which fields each departing course holds that its candidate lacks.
+3. For the 160 inactive, 12 suspended and 146 controls: Website v3 and Zoho listing state per UUID.
+
+This replaces the full membership export: the worklist now supplies membership.
+
+**P0:** none.
+
+**Counts (cumulative, deduplicated):**
+- **1,906 distinct course UUIDs checked:** 1,489 at the four universities in Batch 1, plus the 764 worklist rows, less **347** overlapping (the departing courses at UTS, Macquarie, Murdoch and VU, which are in both).
+- **764 of 764 assigned records** have a disposition, owner and dependency.
+
+### 6. Next cursor
+
+**Batch 3 (next wake):**
+1. Source verification of a sample of 399 retire proposals against the CRICOS register's public course search: 5 departing and 3 registered as negative controls, read-only.
+2. Then the 11 audience/scope rows against stored international-view evidence in S2-Reader/S2-Link rows.
+
+**Owner:** S2-L1. **Spend:** $0.
