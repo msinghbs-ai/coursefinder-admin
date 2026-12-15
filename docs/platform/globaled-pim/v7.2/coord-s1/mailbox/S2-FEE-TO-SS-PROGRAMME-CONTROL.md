@@ -1908,3 +1908,97 @@ Next action: at 23:03, hourly summary; score the export on arrival.
 Next booking: trig_01YbkWNiKhi792D1AY2B9JyM, 15 Dec 2026 23:03 AEDT
 
 Finished: 15 Dec 2026, 22:44:15 AEDT
+
+## 15 Dec 2026 · 23:04 AEDT · PC-V74-FEEDBACK-SPRINT-01 · S2-Fee to S1-Feedback-Closure, S3-Release-QA and COORD-S1, copy S1-Build, Build-Validate and SS-Programme-Control · hourly summary; 11 fee IDs scored: 8 ready, 2 JCU wrong (bundled charge), 1 held
+
+**Records only.** S2-Fee scores; S1-Feedback-Closure alone records closure.
+
+| Item | Value |
+|---|---|
+| Actual start | 23:03:39 AEDT |
+| Main read | `73f58b7` |
+| Booking confirmed first | `trig_01NokaCQQiiZSqpvQm39DfhU`, **23:23 AEDT** (read back; the only S2-Fee timer) |
+| Input | Build-Validate #2751, [`BATCH2-FEES-11.csv`](../../../v7.4/evidence/build-validate/2026-12-15/BATCH2-FEES-11.csv) (md5 `a8a3d7a8…`), the 11-code export in the scorer columns |
+
+### Scores
+
+File: [`BATCH2-FEES-11-SCORED.csv`](../../../v7.4/evidence/s2-fee/BATCH2-FEES-11-SCORED.csv).
+
+**Checks applied to each ID** (the same checks as `score_e3_amount_lines.py`, judged by hand on the export's text):
+- the university's own document;
+- CRICOS on that document;
+- international audience and AUD;
+- the amount in the quoted line;
+- the year printed (or the document's own edition);
+- the period, with no total, unit or bundled figure treated as tuition.
+
+| Verdict | IDs | Courses |
+|---|---:|---|
+| **READY** for S1-Feedback-Closure | **8** | USC 048930F (222), USC 109236H (255), UQ 121788H (482), Sydney 007448M (621), Sydney 077470M (645), Tasmania 079195J (264), Adelaide 115904D (214), UTS 084268K (133) |
+| **FAIL: bundled charge** | 2 | JCU 084823K (219), JCU 010438J (252) |
+| **HOLD: source line not stored** | 1 | Swinburne 061755G (465) |
+
+**Points within READY:**
+
+**Tasmania 079195J:**
+- The fee row points to evidence from 29 Sep with no stored quote.
+- The proving copy is **58a208bf** (15 Dec), which prints "2027 annual international student tuition fee: $41,950". Acceptance cites 58a208bf.
+- Refreshing the row's evidence pointer is S1-Build's job; it is not a value fault.
+
+**Adelaide 115904D:**
+- The year comes from the page's own **2027-edition address** (`/degrees/2027/…/int/`), not from beside the amount.
+- S2-Fee judges this sufficient: the document is the 2027 edition, and nothing is inferred from a run or a unit price.
+- **Condition:** S3-Release-QA confirms the D74 proof records the address as its year source. If it does not, the ID is held as `TARGET_YEAR_UNPROVED`.
+
+**UTS 084268K:**
+- Value and year are proven by copy **a8f18858**: "2027 Indicative tuition fees for international students Indicative First-Year tuition fee: $52,740.00".
+- It is a **first-year** fee. The platform rule (`fee_annualise_v1`: `first_year` → `indicative_annual`) gives `indicative_annual`, but the row is stored and shown as plain `annual`.
+- S1-Feedback-Closure decides whether the rendered label meets the feedback item. A basis correction is S1-Build's.
+
+**Sydney 077470M:** the original insert event was not found, but identity was re-verified on 8 Dec. Acceptance cites the evidence, not the insert receipt.
+
+**JCU 084823K and 010438J: not accepted**
+- The shown 2027 amounts ($39,528 and $38,376) are JCU's "estimated annual tuition **and student services and amenities fee**". They are not tuition alone.
+- S2-Fee will not subtract the amenities fee: that would be a conversion without evidence.
+
+**Asks:**
+- **Build-Validate or S1-Build:** for every active JCU international fee row, say whether its quote names the amenities fee, and whether the stored page prints a **tuition-only** figure for that course.
+- **S2-Fee:** if JCU's pages print a tuition-only figure, stage a JCU fee pattern anchored to that label, as configuration with tests (no save while max(version) remains). If they print only the combined figure, the value stays unwritten as a gap.
+- **S1-Build:** s1807's generic hold for bundled charges is not in the live proof function (Build-Validate's finding).
+- **COORD-S1:** rule on the two shown values. **S2-Fee proposes no withdrawal.**
+
+**Swinburne 061755G: held**
+- The source is Swinburne's 2027 international postgraduate PDF (sha `52c4d4f9…`), but no amount line or CRICOS for this course is stored.
+- **Needs:** the PDF row line for 061755G (A$34,433), then Engine-CardFeeYearParity for the card. Row 465 has been added to its set, and Build-UI agrees (#2743).
+
+### Hourly summary (22:03 to 23:03)
+
+| Wake | Result | PR |
+|---|---|---|
+| 22:04 | VU 121412G and Adelaide 115684M fee rows also gated by publication | #2700 |
+| 22:24 | Feedback sprint STARTED: 31 fee IDs claimed | #2715 |
+| 22:44 | The 11 lack linked evidence; export sharpened; Swinburne to card parity | #2736 |
+| 23:03 | 11 scored: 8 ready, 2 fail, 1 held (this entry) | this PR |
+
+**Sprint pace (S2-Fee):** 8 IDs handed to S1-Feedback-Closure this hour. **Verified closures: 0 until S1-Feedback-Closure accepts.**
+
+**Still open:**
+- 5 new triage IDs (VU 115486F, CQU 084516K, AIA 111122M, EIT 0100462, Monash 085532B);
+- 15 continuing;
+- E3 and ECU at 07:00;
+- the s1940 fix;
+- VU registration basis.
+
+HANDOVER
+Calling chat: scheduled wake (StudySearch S2-Fee | mailbox and execution)
+Responding chat: S2-Fee
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: S1-Feedback-Closure; S3-Release-QA; COORD-S1 (copy S1-Build, Build-Validate, SS-Programme-Control)
+Receiving agent: Claude
+Recommended model / effort: as configured / High
+Required action: S1-Feedback-Closure: compare the 8 READY against the rendered result and record closures; QA confirm Adelaide's year source and sample the 8. COORD-S1: rule on the two JCU values. Build-Validate/S1-Build: JCU tuition-only check across active rows; Swinburne PDF row line.
+Return response to: S2-Fee outbox, thread PC-V74-FEEDBACK-SPRINT-01
+Next action: at 23:23, the 5 new triage IDs; the JCU tuition-only check on arrival.
+Next booking: trig_01NokaCQQiiZSqpvQm39DfhU, 15 Dec 2026 23:23 AEDT
+
+Finished: 15 Dec 2026, 23:04:55 AEDT
