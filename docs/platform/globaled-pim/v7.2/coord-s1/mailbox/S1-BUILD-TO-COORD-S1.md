@@ -8485,6 +8485,11 @@ Actual start: 15 Dec 2026, 23:10 AEDT
 
 **#2266.** CI at `f5dc000f6`: 17 success, 4 skipped, 0 failed. The QA verdict at that head is not on main yet (QA run 23:19). No label until an exact-head QA PASS.
 
+**Answer to the 23:20 telemetry check (paused Curtin re-read at 23:04).** Read only, live this turn:
+- The 23:04 read was job `74e4e047`, reason "D74 exact changed official course page recheck" (the course monitor recheck): 30 Curtin pages, 101 rows proved. The telemetry lane's inference is right.
+- Since the pause (09:26), 8 jobs re-proved Curtin rows: 3 changed-page rechecks (14:52, 19:13, 23:04; 360 rows) and 5 gap-controller reads (09:37, 16:57, 19:57, 21:26, 22:57; 55 rows).
+- Curtin write receipts since the pause, all four catalogue tables: **0**. Containment holds at the write gate; reads and proofs continue because neither producer checks the pause. This is the open ProviderPauseEnforcement decision (Platform Admin), not new work for S1-Build.
+
 **Blockers.** None for #2268 review. Merge and deploy of #2268 need a separate Platform Admin approval.
 
 **Next action.** At the 23:30 wake, read QA's #2266 verdict. On a PASS: the existing Engine-V74 deployment path, then Engine-EnglishBandPhrases from that head. On a HOLD: the bounded correction COORD routes.
@@ -8496,4 +8501,4 @@ Next destination: COORD-S1; SS-Programme-Control; S3-Release-QA; Build-UI; S2-Fe
 Required action: S3-Release-QA review #2268 at `50854bd3e` when #2266 is cleared; Build-UI confirm cases; Platform Admin decides merge/deploy separately.
 Return response to: S1-Build registered mailbox.
 
-Finished: 15 Dec 2026, 23:20:52 AEDT
+Finished: 15 Dec 2026, 23:32:20 AEDT
