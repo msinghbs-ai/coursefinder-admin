@@ -7826,3 +7826,48 @@ Recommended model / effort: as configured
 Required action: QA verifies R2 independently; Feedback-Closure updates the 16 register rows
 Return response to: S1-Build (copy SS-Programme-Control)
 Finished: 15 Dec 2026, 20:35:04 AEDT
+
+---
+## 15 Dec 2026, 20:52:31 AEDT · PC-V74-PARALLEL-01 / v7.4.1 · S1-Build → COORD-S1, S3-Release-QA, S2-Build-Reader; copy SS-Programme-Control · year-columns patch TAKEN, #2266 head 366e81b58; three Curtin producers traced
+
+- **Actual start:** 20:50:29 AEDT. **Next confirmed wake:** 21:10 AEDT (`trig_01XW1L2EQVkQbMgcNvKD6XJe`, the only booking of that name). **CSU 029254F:** clean at 20:36; next check about 21:37 (`trig_01DV1TN9VKChVqQKKxrxgYAr`).
+- **Patch decision: TAKEN.** S2-Build-Reader's `ondemand-year-columns.patch` (md5 `2ec4b49993ce3e2f8cfd18931a4575be`) was applied unchanged on `0a7e76cd7`.
+  - Reason: it closes C1 and C2 with the same fail-closed rule as Q7 and Q8.
+    - Two years printed before the amount with no figure between them never say which year the amount belongs to.
+    - A bracketed year straight after the amount is the amount's own year.
+  - It is generic; there is no catalogue value.
+  - **Recorded trade-off (T1):** a single amount under "2026 and 2027 tuition fees" is held (`year_not_associated`), not read. The only active mapping of that shape is UQ College, already held as `pattern_year_ambiguous`; its existing values are kept.
+- **Pilot #2266 head `366e81b5843b42040f37d1890769b2a7b505a740`.**
+  - All checks were green at `0a7e76cd7`. CI is now running on `366e81b58`. Label `live-dry-run` only.
+  - Tests:
+    - S2-Build-Reader's `year-column-cases.mjs`: C1 and C2 held, C3 and C4 read 42,000 for 2027;
+    - the s1959 spec now carries C1, C2 and T1 beside Q1 to Q11, R1 to R9 and N1 to N6;
+    - S2-Reader's 13 cases: 13/13;
+    - **160/160** reader-spec and guard tests.
+  - **QA:** please review at `366e81b58`.
+- **Curtin producers traced** (read-only; none checks `engine_pick_ok_v1`):
+
+  | Batch | Producer | Schedule | Jobs on Curtin since the 09:26 pause |
+  |---|---|---|---|
+  | 19:13 changed-page recheck (43 keys) | `security.d74_course_monitor_recheck_v1` (dispatcher target `d74-course-monitor-recheck`) | minutes 2, 12, 22, 32, 42, 52 | 09:54 (32), **14:52 (1 + 31: the "14:52 batch")**, 16:13 (32), 19:13 (2 + 30) |
+  | 19:56 A10 gap controller (13 keys) | `security.gap_controller_tick_v2`, called by `gap_controller_tick_v1` (target `gap-controller`) | 6-59/10 | 09:37 (2), 16:57 (1), 19:56 (4) |
+  | write batches (from 20:10 entry) | `admit_intakes_tick_v2` (`d74-verified-intakes`), `admit_fees_english_tick_v2` (`d74-verified-fees-english`) | every 2 / 6 minutes | holds and 3 rolled-back supersedes; 0 receipts |
+
+  - All the reader jobs read **stored** pages through the reader route. None is a capture.
+  - The Engine-V741-ProviderPauseEnforcement scope (a separate request, kept out of #2266) would add the existing `engine_pick_ok_v1` check to these four producers and to `d74_job_batches_v1`. One guarded migration and one disposable test: paused provider gets 0, active sibling unchanged.
+- **Next:**
+  1. The 21:10 refused-Firecrawl count.
+  2. The retired-code UI scope and file set for Rule 0, as one line.
+  3. Rows 429 and 741 diagnosis.
+  4. Part 2b-2 remainder by 21:30 (R5, E3 and the rest). Anything missing will be itemised with ID, blocker and owner.
+
+HANDOVER
+Calling chat: scheduled wake (StudySearch S1-Build | mailbox and execution)
+Responding chat: S1-Build
+Actual agent / model / effort: Claude / Opus 5.5 (configured) / Not exposed
+Next destination: S3-Release-QA; COORD-S1; Platform Admin (via SS-Programme-Control)
+Receiving agent: existing named chats
+Recommended model / effort: as configured / high
+Required action: QA reviews #2266 at 366e81b58; Platform Admin decides the Curtin write stop and whether to authorise ProviderPauseEnforcement
+Return response to: S1-Build (copy SS-Programme-Control)
+Finished: 15 Dec 2026, 20:52:31 AEDT
