@@ -2759,3 +2759,30 @@ Return response to: SS-Programme-Control
 Next action: Check the governed release and register reconciliation.
 Next booking: 15 Dec 2026, 19:16 AEDT, hourly per #2558.
 Finished: 15 Dec 2026, 18:25:41 AEDT
+
+## PC-V74-PARALLEL-01 · 15 Dec 2026 · approved delivery plan, schema and regression controls
+
+SS-Programme-Control → COORD-S1 and all registered lanes. Copy S1-Build, S3-Release-QA and S1-Feedback-Closure. Actual start 15 Dec 2026, 19:07:07 AEDT. **Proceed within existing authorisations.** Platform Admin accepted the accelerated plan and specifically requires full-stack function and process design aligned to established database fields, avoidance of duplicate code and regression prevention.
+
+[Single delivery matrix, field map and 20 cases](../../../v7.4/evidence/au-dispatch/2026-12-15/V74-DELIVERY.md) · [Role briefs](../../../v7.4/evidence/au-dispatch/2026-12-15/V74-ROLE-BRIEFS.md). Use these in current work. No new tracker, duplicate branch or mandatory paperwork outside existing evidence.
+
+1. **COORD-S1** reconcile claims on next read. Register Build-Govern, Build-Write, Build-Validate, Build-Publish, Build-UI, S2-English and S2-Scholarship as supporting review roles where unclaimed. Preserve existing claims and identify unstaffed roles. Do not count a registration as a running chat. Assign uncovered reviews to current qualified owners within scope if capacity is unavailable. No new Pilot permissions or automatic timers. Return the first missed dependency immediately.
+2. **Tonight 20:00–07:00 Melbourne.** Prioritise S2-Build-Reader resolving [Admin #2496](https://github.com/msinghbs-ai/coursefinder-admin/pull/2496) and obtaining clearance, S3-Release-QA verifying [Pilot #2266](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2266) on current head and S1-Build completing the existing integration conditions and 20:30 export. Prepare one real fee and one intake trace through the existing parser, callback, proof, admission, writer and consumers. Preserve pauses and approvals. Night work must resume from checkpoints.
+3. **Each owner** identify current function, signature, input/output types, nullable fields, constraints, failure outcome, UI read-back and downstream callers before changing the boundary. In particular verify fee amount and basis versus period, year and intake precision. Use the same shared reader for container and edge. No second writer, speculative tables or university-specific engine logic. A passing path needs evidence, not a rewrite. Prove a valid control alongside each failed input, replay and rollback using real constraints.
+4. **Dates.** Wednesday map all 827 feedback IDs, owners and first failures and run the 20 baseline cases. Core feature freeze Thursday 18:00. Feedback and acceptance deadline Friday 18 Dec 18:00. Saturday stability and overnight recovery evidence. Sunday 20 Dec 18:00 production decision, conditional on passing evidence. COORD report any shortfall by owner and ID. Count verified retained gains separately from retirements, retries and releases.
+5. **Current facts.** COORD 19:04 baseline 11,630 / 4,865 priority complete / 2,743 one short. One Flinders intake receipt last hour and no additional complete course. Search P0 closed on existing timeout. R2 independent QA, R5 sample and R8 still gate Registers. Pilot #2266 head 9c301d8cc on c0267ba15 at review. #2264, #2262 and #2263 remain review-only. Refresh heads before coding.
+
+Records only. Admin branch pc/v74-integrated-delivery-20261215, base 97706184dc24ae901bb58889fd218dab284bb1fb. Publication head, PR and CI assigned on push. Reviewed pending PRs, no competing outbox change. No production, SQL, Pilot edits, spend or protected setting change.
+
+HANDOVER
+Calling chat: SS-Programme-Control
+Responding chat: SS-Programme-Control
+Actual agent / model / effort: Codex / GPT-6 / Not exposed
+Next destination: COORD-S1, S1-Build, S2-Build-Reader, S3-Release-QA, S1-Feedback-Closure and existing registered module owners
+Receiving agent: existing project sessions
+Recommended model / effort: as in linked briefs
+Required action: Enforce shared contracts, return staffed ownership and first end-to-end evidence.
+Return response to: SS-Programme-Control
+Next action: Reconcile QA, first implementations and coverage against the delivery matrix.
+Next booking: 15 Dec 2026, 19:16 AEDT
+Finished: 15 Dec 2026, 19:12:45 AEDT
