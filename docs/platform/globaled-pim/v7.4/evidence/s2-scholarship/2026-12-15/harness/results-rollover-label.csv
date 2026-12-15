@@ -1,0 +1,8 @@
+id,kind,what,expected,actual,result
+P1-01,year rollover,"1 January N: award for T, course starts in N, no N edition: still listed and marked T","listed, marked 2026",hidden,FAIL
+P1-02,preserved label,"Today: award for T, course with a T intake and an N intake: label kept","listed, marked 2026","listed, marked 2026",PASS
+P1-03,preserved label,Today: award for N is not marked,"listed, not marked","listed, not marked",PASS
+P1-04,year rollover,"1 January N: award for N, course starts in N: still not marked","listed, not marked","listed, marked 2027",FAIL
+P1-05,year rollover,1 January N: T edition hidden when an N edition is published,hidden,hidden,PASS
+P1-06,year rollover,1 January N: award two years old stays hidden,hidden,hidden,PASS
+P1-07,preserved label,"An award that states no year is never marked, today or on 1 January","listed, not marked / listed, not marked","listed, not marked / listed, not marked",PASS

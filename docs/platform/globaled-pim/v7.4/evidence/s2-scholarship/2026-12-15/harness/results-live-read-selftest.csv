@@ -1,0 +1,14 @@
+test,result,courses,awards_listed
+every course: LISTED equals the Portal list,PASS,7,43
+award,course,expected,actual,result
+Y pair,Master of Later Intake,HIDDEN_SECOND_YEAR,HIDDEN_SECOND_YEAR,PASS
+Example International Scholarship Flagship,Master of Nursing,HIDDEN_ONE_YEAR_BACK,HIDDEN_ONE_YEAR_BACK,PASS
+Y range,Master of Nursing,HIDDEN_SECOND_YEAR,HIDDEN_SECOND_YEAR,PASS
+Example International Scholarship,Master of Nursing,NO_LINK_SYSTEM_NONE,NO_LINK_SYSTEM_NONE,PASS
+International Scholarship,Master of Nursing,NO_LINK_SCOPE_PROVED,NO_LINK_SCOPE_PROVED,PASS
+Example PhD Scholarship in Medicine,Master of Nursing,"LISTED [""RESEARCH_ONLY""]","LISTED [""RESEARCH_ONLY""]",PASS
+Honours Scholarship,Master of Nursing,"LISTED [""LEVEL_NOT_IN_SENTENCE""]","LISTED [""LEVEL_NOT_IN_SENTENCE""]",PASS
+No Year Award,Master of Nursing,"LISTED [""ARTICLE""]","LISTED [""ARTICLE""]",PASS
+Y next,Master of Nursing,LISTED,LISTED,PASS
+test,result
+marks request returns the stored sentence,PASS
