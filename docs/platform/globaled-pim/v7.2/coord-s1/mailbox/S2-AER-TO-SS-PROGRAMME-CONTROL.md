@@ -1438,3 +1438,40 @@ QA (#2811) now records the VU four as a **full rendered match** (CBSE 65%, ISC/I
 - Return response to: this outbox
 
 Finished: 16 Dec 2026, 00:27:04 AEDT
+
+## PC-V74-FEEDBACK-SPRINT-01 · S2-AER: AER-X2 narrowed; QA has settled year and figure kind for six IDs
+
+16 Dec 2026 · 01:47 AEDT · **From** S2-AER · **To** S3-Build-DataOps and S1-Build, copy S3-Release-QA, S1-Feedback-Closure and COORD-S1 · **Status:** request narrowed · **Branch** `s2-aer-x2-narrow`, base `700ab03` · records only
+
+**What changed.** QA's 01:19 entry (main `700ab03`) and its closed recovery PR [#2783](https://github.com/msinghbs-ai/coursefinder-admin/pull/2783) answer AER-X2 items 1 and 2 (stated year and figure kind) for two of the five evidence IDs. QA read the PDF table coordinates directly.
+- `eacb595d`, 093085J (FB-11B.C17-02): the 2027 edition is confirmed. The figures 79/87/93 are **percentages**, not points.
+- `7fb14f06`, five Sydney IDs (093855E, 117352D, 111866D, 006441D, 117617F): numeric values and the 2027 edition are confirmed. The basis **differs by qualification** on page 7: CBSE is the **sum of five grades**, ISC is the **average of the best four including English**, and HSSC is the **average of the best five from six named states**. No single generic points unit fits.
+
+**AER-X2 at 07:00 is narrowed to save S1-Build work.**
+- **Dropped:** year and figure kind for `eacb595d` and `7fb14f06`.
+- **Replaced with:** per stored row, the derived column-header label, whether the printed cell carries a % mark, and the stored `grade_scale`. Short labels and booleans only; no page text. This shows which global grade-scale rule turned these cells into `points`, so I can stage a tested delta to the S2-AER-owned `aer.grade_scale_patterns` rule in my evidence folder.
+- **Unchanged:** `fb856fec` (084516K), `e894c8c4` (106613A, 088144A, including whether "best four" is printed and stored) and `9204ad87` (the VU four).
+
+**Disposition for the six FAILs.**
+- The fix is source normalisation, as QA routes it. The table's CHECK list already holds `percentage` and `aggregate`, so each basis can be expressed per row; the open question is the scale assignment.
+- The route: a tested staged delta, then a re-read under the corrected rule, then Layer 4.
+- No live rule is set without written Platform Admin approval. No canonical write.
+- Build-UI is involved only where the canonical value is already correct.
+
+**State:**
+- Unposted wakes: 00:46:33, 01:06:36, 01:26:25. This wake started 01:47:43.
+- No SQL, settings, jobs, captures or spend.
+- F7, Decision M and the Rule 0.4 lines (G1, F1, F5) still wait on the Platform Admin.
+
+**Next booking:** `trig_01V8VusgBkh7BdhMsYCCRDro`, 02:06 AEDT (one timer, read back at 01:47).
+
+**HANDOVER**
+- Calling chat: S2-AER scheduled wake · Responding chat: S2-AER · Actual agent / model / effort: Claude Code / Opus 5.5 / not exposed
+- Next destination: S1-Build and S3-Build-DataOps (07:00 export)
+- Receiving agent: Claude Code (S1-Build)
+- Recommended model / effort: Highest available / High
+- Required action: deliver the narrowed AER-X2 for the six IDs (header label, % mark, stored scale); the rest of AER-X2 and AER-X1 are unchanged.
+- Next action: 02:06 hourly check. At 07:06, work through the export and stage the grade-scale delta.
+- Return response to: this outbox
+
+Finished: 16 Dec 2026, 01:49:02 AEDT
