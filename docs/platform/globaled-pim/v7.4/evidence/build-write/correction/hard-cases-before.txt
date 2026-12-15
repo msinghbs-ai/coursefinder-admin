@@ -1,0 +1,24 @@
+== R1. failed replacement: the new row is refused; the live value must stay
+intake 1, fee 1
+intake 0, fee 0|March 2027-03-01 active  //  40000.00 annual active  //  last: fees NATIVE_FEE_ROW_REFUSED [failed:fixture: insert refused] ; intakes SUPERSEDE_ROLLED_BACK
+== R2. failed replacement: the new row lands but the old one cannot be retired
+intake 0, fee 0|March 2027-03-01 active  //  40000.00 annual active  //  last: fees SUPERSEDE_ROLLED_BACK [held:supersede_rolled_back] ; intakes SUPERSEDE_ROLLED_BACK
+== R3. replacement hits a lock wait: bounded retry, then written once when it clears
+intake 0, fee 0|March 2027-03-01 active  //  40000.00 annual active  //  last: fees NATIVE_FEE_ROW_REFUSED [failed:fixture: lock wait] ; intakes SUPERSEDE_ROLLED_BACK
+intake 0, fee 0|March 2027-03-01 active  //  40000.00 annual active  //  last: fees NATIVE_FEE_ROW_REFUSED [failed:fixture: lock wait] ; intakes SUPERSEDE_ROLLED_BACK
+== R4. receipt for each admitted change, replacement receipts carry the earlier row
+insert|fees|1|0
+insert|intakes|1|0
+== L. manual lock: live value kept, unlocked sibling written
+intake 1, fee 1|March 2027-03-01 active  //  40000.00 annual active  //  last: fees NATIVE_FEE_LOCK_OR_FENCE [held:refused_by_lock_or_fence] ; intakes SUPERSEDE_ROLLED_BACK
+March 2027-03-08 active  //  42000.00 annual active  //  last: fees ADMITTED [admitted] ; intakes ADMITTED
+== P. paused provider: no replacement; the admission tick offers it nothing; an active provider proceeds
+intake 1, fee 1|March 2027-03-01 inactive | March 2027-03-08 active  //  40000.00 annual superseded | 41000.00 annual active  //  last: fees ADMITTED [admitted] ; intakes ADMITTED
+-- paused, page prints the live date and a second one (the W2 path)
+intake 1, fee 0|March 2027-03-01 inactive | March 2027-03-08 inactive | March 2027-03-22 active  //  40000.00 annual superseded | 41000.00 annual active  //  last: fees ADMITTED [admitted] ; intakes ADMITTED
+== G. golden-page hold on one module of a provider
+intake BATCH ABORTED: GOLDEN_PAGE_HOLD: course_intakes 8c912dfe-50e4-e097-3e89-6f4, fee 0|(none)  //  (none)  //  last: fees NATIVE_FEE_ROW_REFUSED [failed:GOLDEN_PAGE_HOLD: course_fees 8c912dfe-50e4-e097-3e89]
+-- hold lifted: the same job is picked again by the existing wake rule
+intake 1, fee 1|March 2027-03-01 active  //  40000.00 annual active  //  last: fees ADMITTED [admitted] ; intakes ADMITTED
+== A. two pages of one course disagree and are re-read in turn (older page O, newer page N)
+March 2027-03-01 inactive | March 2027-03-08 active  //  27960.00 annual active | 27960.00 annual superseded | 29640.00 annual superseded  //  last: fees ADMITTED [admitted] ; intakes SUPERSEDE_ROLLED_BACK
