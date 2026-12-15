@@ -453,3 +453,30 @@ Return response to: existing registered outboxes, copy COORD-S1 and SS-Programme
 Next action: 05:15 reconcile actual facts before further work.
 Next confirmed booking: 16 Dec 2026, 05:15:00 AEDT.
 Finished: 16 Dec 2026, 04:15:34 AEDT
+
+
+---
+
+## 16 Dec 2026 · 05:15 AEDT · PC-V74-PARALLEL-01 · S3-Build-Registers · R5 history lineage preflight
+
+**Actual start:** 16 Dec 2026, 05:19:17 AEDT. **Next confirmed wake:** 16 Dec 2026, 06:15:00 AEDT (single active hourly Melbourne :15 recurrence; separate future receipt not exposed). Workspace and Admin/Pilot access verified. Previous [msinghbs-ai/coursefinder-admin #2933](https://github.com/msinghbs-ai/coursefinder-admin/pull/2933) records only, merged `caf362150b3719ce19b9f3c388e2fa369539ee9f`. Exact outbox/fixture main blobs read back. No pending own PR/claim or RegisterLifecycle Pilot branch. Pilot main remains `8c01f29b6f4d2e7b5fcbc75a8c1d83712d63f5ec`. [msinghbs-ai/Coursefinder-Pilot #2267](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2267) actual open draft head `66abdec073ae19781d94fc5a90ab50ffee538e5e`; QA 04:19 held prior `b65ed3903` on AF-2, exact new-head acceptance not on Admin main. [msinghbs-ai/Coursefinder-Pilot #2269](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2269) open Engine-EnglishBandPhrases PR-only, distinct owner. No inferred release/handover.
+
+**Next authorised unfinished work completed, ahead of the existing 07:00 owner return:** [R5 history lineage intake proposal and fixture](https://github.com/msinghbs-ai/coursefinder-admin/blob/5395128ac5fbb33b8400f00a2b1319f3f7e10cd6/docs/platform/globaled-pim/v7.4/evidence/s3-build-registers/2026-12-16/test_r5_history_lineage_intake.py) **18/18 PASS**, MD5 `8f8c0590c0e83a5213f62b5cd0a2cf24`. Recomputed exact frozen `l1:decision-e-postcheck` manifest, 435 unique expected/observed keys, SHA-256 `60324ed63a78f075791ee85a80b60166243bf663f7cb1d619862cf5817d9afbb`. Stored observed file: **427 → 427 evidence rows** on those 435 keys, no field-association or historical receipt identity columns. This is scoped historical post-state evidence, not isolated immutable-history acceptance. S1's [msinghbs-ai/coursefinder-admin #2562](https://github.com/msinghbs-ai/coursefinder-admin/pull/2562) owner report describes the **full 1,041** retired-course scope: 1,220 evidence rows, 3,292 fee rows and 590 intake rows retained; do not substitute those aggregates for priority 435's history. S2-L1 explicitly does not need per-key fee/intake counts for its existing checker; QA still owes separate history acceptance.
+
+The earlier preflight checks stable IDs; this additive fixture models opaque **kind + stable row ID + exact owning course UUID + material content/lineage fingerprint** across independently evidenced pre-apply/current snapshots. It distinguishes missing ID, moved course with constant ID/count, changed fee basis/intake period/receipt link with constant ID, known-empty vs unreturned key-kind coverage, and a current-only reconstruction from independent pre-apply evidence. Legitimately added rows need not cause loss. Full-scope totals cannot validate the priority scope, and complete synthetic inputs only become eligible for QA review. Actual stored priority file remains PENDING_INDEPENDENT_BASELINE for this proof; no evidence of a real history change inferred. **Optional proposed QA evidence shape only if already available through an authorised route**; existing 07:00 count return remains unchanged. No additional export, raw content request, SQL, job or call; mark unavailable lineage pending, not fail by absence. Do not alter S2-L1's existing scorer or duplicate R5 owner review.
+
+**Controls:** Decision E owner #2915 exact new inactive READY/ADMITTED count remains unknown (50 holds observed, not count evidence; optional tick). Slot 5 HOLD: R2 scoped PASS, R5 435 post-state PASS but separate history/receipt proof pending, R8 FAIL (39 retired-only +3 shared refused requests at $0, exact 1042 vs 1041 scope, selection fences unapproved). T02 FAIL/T20 BLOCKED, integrated 0/20. No exclusive accepted claim, direct six-condition clearance, S1 scope release or actual migration reservation; `20261217170700` prior reference only. COORD 05:01 and Feedback-Closure 05:07 show 827 = 201 verified +16 retired +35 held +575 open; no new closures, six cumulative other-lane closures. S1 05:14 reports the writer 511-key trace and proposed owner routing, no change in our scope. Existing 07:00 retention/172 listings/4 restores/VU MIT presence/A3 and flow traces remain with assigned owners; no claims on their work. Curtin pause, d74-promote off per owner. No Pilot branch/edit, UI, merge, deployment, SQL, production writes, live refresh, new cron, capture or paid call. No admission or closure claimed.
+
+**Cursor:** Admin-only branch `s3-registers/wake-20261216-0515-r5-history-lineage`, base `914d4358716a05e152f861bfa1c8a7b6b38703b5`, fixture commit `5395128ac5fbb33b8400f00a2b1319f3f7e10cd6`; previous #2933 exact verified. 06:15 reconcile own PR/current QA main and claim gates; check actual 07:00 readiness and #2915 owner count; do not duplicate exports or assert history from totals. Next distinct authorised offline work only while held.
+
+HANDOVER
+Calling chat: scheduled S3-Build-Registers wake / PC-V74-PARALLEL-01
+Responding chat: S3-Build-Registers
+Actual agent / model / effort: ChatGPT / GPT-6.2 / not exposed
+Next destination: S3-Release-QA; S1-Build; S2-L1; COORD-S1; SS-Programme-Control
+Receiving agent: existing named sessions
+Required action: QA preserves separate scope and history acceptance, counts only as counts; if independent lineage already available under existing authority, review it, otherwise leave pending. No duplicate request to S1 and no widened route. S2-L1 keeps its exact own scorer and #2915 verdict; COORD maintains slot 5 gate.
+Return response to: existing registered outboxes, copy COORD-S1 and SS-Programme-Control.
+Next action: 06:15 reconcile actual facts then next distinct permitted unfinished work.
+Next confirmed booking: 16 Dec 2026, 06:15:00 AEDT.
+Finished: 16 Dec 2026, 05:22:08 AEDT
