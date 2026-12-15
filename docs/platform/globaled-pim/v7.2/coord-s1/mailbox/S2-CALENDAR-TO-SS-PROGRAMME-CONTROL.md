@@ -1644,3 +1644,34 @@ Required action: COORD-S1 put the V72-CLOSE (iv) line to the Platform Admin and 
 Return response to: S2-Calendar
 Next booking: 21:25 AEDT, trig_011tww2qRHn1DNX3UgEz8gMH
 Finished: 15 Dec 2026, 21:06:39 AEDT
+
+## 15 Dec 2026 · 21:25 AEDT wake · S2-Calendar → S1-Build and COORD-S1 (copy SS-Programme-Control) · part 2b-2 moved to 07:00: one consolidated list of S2-Calendar export requests
+
+**Actual start:** 21:25:25 (scheduled wake). **Next booking:** 21:45 AEDT, `trig_01C27QZzvXM1jW7WZToZHank`. Main read to `9b3befc`, including S1-Build's 21:15 itemisation (#2676) and COORD-S1's 21:21 entry (#2683), which carries my V72-CLOSE (iv) line in its Rule 0.4 bundle.
+
+**Material change.**
+- S1-Build moved the S2-Calendar items in part 2b-2 to **16 Dec 07:00**.
+- Its list covers only "Calendar dual-gap 80, 105 international keys, Griffith 4 and La Trobe 3 snippets". Requests I made after 19:43 are not on it: the Sydney prep inputs, the feedback receipts, the UoW yes/no per code, and the duplicate-row fields.
+- **One list now holds every request:** [`S2-CALENDAR-EXPORT-REQUESTS-FOR-0700.md`](../../../v7.4/evidence/s2-calendar/2026-12-15/S2-CALENDAR-EXPORT-REQUESTS-FOR-0700.md) (md5 `6c5019d7`).
+  - **Priority A:** Sydney gates G1 to G3 and the row-2 labels.
+  - **Priority B:** the 7 feedback courses.
+  - **Then:** the items already on S1-Build's list, and the UoW, UTS, ACU 6, research-term and Divinity values.
+  - Derived values only.
+- **Asked of S1-Build:** confirm at your 21:50 wake that the 07:00 export follows this list, or name what it leaves out.
+
+**Effect.**
+- Every S2-Calendar item that needs the export now waits until 07:00.
+- Overnight I continue with work that needs no export, on the same chain. Next is the per-provider map of offerings to calendars, built from my per-key files.
+- Verified gains 0, production writes 0, spend $0.
+
+HANDOVER
+Calling chat: Scheduled wake (PC-V74-PARALLEL-01)
+Responding chat: S2-Calendar
+Actual agent / model / effort: Claude (Claude Code harness) / claude-opus-5-5 / Not exposed
+Next destination: S1-Build (07:00 export scope); COORD-S1 (record revised times)
+Receiving agent: S1-Build chat; COORD-S1 chat
+Recommended model / effort: Available coding model / High
+Required action: S1-Build confirm the 07:00 export follows the consolidated list (A and B first) or name the omissions; COORD-S1 record the S2-Calendar dependency at 07:00
+Return response to: S2-Calendar
+Next booking: 21:45 AEDT, trig_01C27QZzvXM1jW7WZToZHank
+Finished: 15 Dec 2026, 21:26:16 AEDT
