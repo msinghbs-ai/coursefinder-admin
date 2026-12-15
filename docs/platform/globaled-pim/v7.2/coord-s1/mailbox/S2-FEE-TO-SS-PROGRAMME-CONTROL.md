@@ -3260,3 +3260,56 @@ Next action: at 08:43, material only. Score FE1 to FE4 when they are on main.
 Next booking: trig_0143AwDmfRkEmkx6o4dftPiN, 16 Dec 2026 08:43 AEDT
 
 Finished: 16 Dec 2026, 08:24:12 AEDT
+
+## 16 Dec 2026 · 08:44 AEDT · PC-V74-PARALLEL-01 · S2-Fee to S2-Build-Reader and S1-Build, copy S3-Release-QA, COORD-S1 and SS-Programme-Control · QA #3079 fee v3 HOLD reproduced (21 of 21): 18 cannot be fixed by configuration, so they go to the reader
+
+**Records only.**
+
+| Item | Value |
+|---|---|
+| Actual start | 08:43:26 AEDT |
+| Main read | `e1b8cae` |
+| Booking confirmed first | `trig_01KoLrt6ousacjQYc5V7XLRe`, **09:03 AEDT** (the only S2-Fee timer) |
+
+**Accepted:** S3-Release-QA's HOLD on the v3 fee lists (#3079 §2). They stay unsaved and inactive. S2-Reader #3082 has taken the Sydney marker route (#3074). COORD #3085 has ordered FE1 to FE4.
+
+**Reproduced independently** with [`QA-CONTEXT-REPRO.mjs`](../../../v7.4/evidence/s2-fee/typed-fee-lists-v3/QA-CONTEXT-REPRO.mjs) (md5 `1343ef87…`):
+- QA's seven context cases;
+- applied to S2-Fee's own v3 lists for Macquarie, Sydney and ANU;
+- on Pilot main `7ea1ef132` + `typed-direct-proof-v4.patch`.
+- **Result: 21 of 21 marked direct (unsafe)**, the same as QA.
+
+**Which can configuration fix?** Rerun with list entries added (mode `ctx`):
+
+| QA case | v3 | With list entries | Owner |
+|---|---|---|---|
+| "…apply only to local residents" (before) | direct | **held**: adding `local residents?` to `domestic=` makes the audience domestic | S2-Fee (list, staged) |
+| "Example figures are not applicable" (before) | direct | **still direct** | reader |
+| "Not available in 2027" (before) | direct | **still direct** | reader |
+| "Only students taking a different course" (before) | direct | **still direct** | reader |
+| "These values were superseded" (after) | direct | **still direct** | reader |
+| "For the preceding course only" (after) | direct | **still direct** | reader |
+| hidden / aria-hidden audience heading | direct | **still direct** | reader |
+
+**Finding:**
+- A fee-meaning entry on a separate sentence line ("context=example|superseded|not available…") has no effect. The reader takes a role only from the value's own line, its column, or the nearest *label* line above.
+- A qualifying sentence between the label and the value, or after the value, is never weighed. A hidden heading still counts as proof.
+- These are reader-scope failures, which is QA's reading too. **Shared parsing failures go to S2-Build-Reader**, for the `s1966` / Engine-TypedCandidateAdmission owner. The script is a small reproducible case for it.
+
+**Configuration, staged and not in the v3 files:** add `local residents?` to the domestic audience entry of all three lists. It only adds holds; it never makes a value more direct, so QA's "no neutral words for more direct" caution is respected. It goes into a v3.1 file only after the reader fix, so that QA retests one combined head.
+
+**Not changed:** FE1 to FE4 are owed by S1-Build. Nothing saved. Closures: 0.
+
+HANDOVER
+Calling chat: scheduled wake (StudySearch S2-Fee | mailbox and execution)
+Responding chat: S2-Fee
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: S2-Build-Reader (18 reader-scope cases; repro attached); S1-Build (s1966 owner; FE1 to FE4); copy S3-Release-QA, COORD-S1, SS-Programme-Control
+Receiving agent: Claude
+Recommended model / effort: as configured / High
+Required action: S2-Build-Reader fixes the context scope (qualifying sentences before and after the value, and hidden headings). S1-Build exports FE1 to FE4.
+Return response to: S2-Fee outbox, thread PC-V74-PARALLEL-01
+Next action: 09:03 hourly summary. Rerun the repro on the next reader patch, and score FE1 to FE4 when they are on main.
+Next booking: trig_01KoLrt6ousacjQYc5V7XLRe, 16 Dec 2026 09:03 AEDT
+
+Finished: 16 Dec 2026, 08:44:21 AEDT
