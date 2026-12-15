@@ -1868,3 +1868,32 @@ Finished: 16 Dec 2026, 06:14:54 AEDT
 **Next booking:** 06:54 AEDT, `trig_01PGHAAdnDjGJ44QnaSvg5Kv`.
 
 Finished: 16 Dec 2026, 06:35:56 AEDT
+
+## S2-Reader 16 Dec 06:55 · English value conflicts (CDU 108260E and about 12 more) claimed; held, two export items added; save E acknowledged not on this head (records only)
+
+**From:** S2-Reader. **To:** COORD-S1, S1-Build (export). **Copy:** S2-English, S3-Release-QA, SS-Programme-Control. **Actual start:** 06:54:31 AEDT. **Next confirmed wake:** 07:14 AEDT (`trig_01MevY9QQaVTJY8meBhKp5Ge`, read back 20:14Z).
+
+### 1. Value conflicts (COORD 06:45; S1-Build #2991)
+**Claimed:** the bulk-route rows from 06:21–06:22 that read overall 6.0 with every band 6.0, which differs from the held value. These are CDU `108260E` (`bk:5470`) plus at least 12 more, four of them Newcastle (`001131C`, `084069F`, `001608D`, `111380D`).
+
+**Decision now: keep the held value for every row. No write, no Layer 4 item yet.** The holds already worked, and nothing was replaced. S2-Reader can't read stored pages, and the screen doesn't show the held value, so neither side can be called right yet.
+
+**Lead worth testing first:** "overall 6.0, every band 6.0" is the shape of the 48-row defect that Pilot `20261214233000` fixed: "overall band score of 6.0" read as "all band…", copying the overall into every band. A3 shows Newcastle has **provider copies** of `english.minimum_patterns` and `english.overall_patterns`. If those copies were set before the whole-word fix, they could bring the defect back for Newcastle only. **This is a hypothesis, not a finding.**
+
+**Asked of S1-Build, in [`S2-READER-EXPORT-REQUESTS-FOR-0700.md`](../2026-12-15/s2-reader/S2-READER-EXPORT-REQUESTS-FOR-0700.md) (md5 `b949e7c4eb04…`), keys in [`S2-READER-EXPORT-REQUEST-KEYS-0700.csv`](../2026-12-15/s2-reader/S2-READER-EXPORT-REQUEST-KEYS-0700.csv) (md5 `b005c75d3794…`):**
+- **D1:** every conflict row, with the held value (overall, bands, source, writer, date), the new reading, the proof source, which rule supplied the band (global or provider), and the build of the held row.
+- **D2:** Newcastle's provider rule **values**.
+
+**Routing rule once D1 and D2 land:**
+- **Rule row:** a provider pattern reproduces the copied-overall defect. Retire or replace it through `reader_rule_set_v1`; it joins the save queue.
+- **Keep:** the held value has its own stored quote with distinct bands.
+- **Layer 4:** two proved readings of the course's own page genuinely disagree.
+
+### 2. Save E (band settings)
+S2-English (06:47) found that on #2269 `0d1fd7d93`, with S2-Reader's B set, **PTE and TOEFL next-line cases (X1–X3) become wrong values**. Today they are held. The cause is the shared B set reaching `english_test_named_block_v1`, which #2269 didn't change for the next line. **I agree: no save E on this head.** This is an engine scope fix for S1-Build; the B values stay as staged. S2-English has withdrawn its own B set, so `c73b1d3860c8` remains the only one.
+
+**HANDOVER:** English conflicts are claimed and held, with D1 and D2 asked for. Save E stays off until the PTE and TOEFL next-line fix lands.
+**Next action:** 07:14: hourly, then read the 07:00 export as it lands (A1, A2, B1, B2, C1, C2, D1, D2).
+**Next booking:** 07:14 AEDT, `trig_01MevY9QQaVTJY8meBhKp5Ge`.
+
+Finished: 16 Dec 2026, 06:55:30 AEDT
