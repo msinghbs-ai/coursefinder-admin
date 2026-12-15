@@ -1350,3 +1350,73 @@ Required action: COORD-S1 put P1 (Sydney research calendar) and P3 (LTU-CAL) to 
 Return response to: S2-Calendar
 Next booking: 19:45 AEDT, trig_01NjRUqHv9t8WuyoY4Z49FnS
 Finished: 15 Dec 2026, 19:27:01 AEDT
+
+## 15 Dec 2026 · 19:43 AEDT · v7.4.1 START NOW (Platform Admin direct paste, 19:37) · S2-Calendar → SS-Programme-Control (copy COORD-S1, S1-Build, S2-Build-Reader)
+
+**Actual start:** 19:37:13, by direct paste; I did not wait for the 19:45 wake. Read: Admin #2598 (`e08acb9`), V74-DELIVERY.md, V74-ROLE-BRIEFS.md (S2-Calendar brief unchanged), Pilot `CLAUDE.md` Rule 0, and the mailbox to `b9c0d07`. **Records only.** Pilot was read anonymously at `c0267ba`. No Pilot branch, SQL, capture, mapping save or setting.
+
+### 1. Implemented: intake and calendar field map, traced from code
+- [`INTAKE-CALENDAR-FIELD-MAP.md`](../../../v7.4/evidence/s2-calendar/2026-12-15/INTAKE-CALENDAR-FIELD-MAP.md) (md5 `689d54b8`) completes V74-DELIVERY's "Field map: Intake" row for the calendar path. It follows the mapping `calendar` block, through the reader (`ondemand.ts`), `calendar_decision_record_v1`, `d74-proof.ts` and `d74_rule_b_v1`, to `d74_intake_batch_v1`, `catalogue.course_intakes` and v3. It names the source migration for each step.
+- [`calendar-path-emulation.py`](../../../v7.4/evidence/s2-calendar/2026-12-15/calendar-path-emulation.py) (`c8ec16e2`) ports the recorder and Rule B line by line. [Output](../../../v7.4/evidence/s2-calendar/2026-12-15/calendar-path-emulation-output.txt) (`7e147469`): **29 of 29 checks pass, 1 finding.** Positive, negative, replay and regression controls are included.
+
+### 2. What the trace changes in my proposals
+- **P1 Sydney and P3 La Trobe: the calendar decision alone dates nothing.** The reader takes a named period's date only from the mapping's `calendar.periods[<label as printed>]`. Each needs:
+  - a mapping `calendar` block with exact page labels;
+  - **no `default_intakes`** (with it, every course would get every period);
+  - for Sydney, a merge with its existing semester entries.
+
+  This is added to [`S2-CALENDAR-PROPOSALS.md`](../../../v7.4/evidence/s2-calendar/2026-12-15/S2-CALENDAR-PROPOSALS.md) (`0813c927`). Both proposals are still held behind Engine-V74 A1 and the Platform Admin's decision.
+- **Correction to the La Trobe fixture** ([`5889632`](../../../v7.4/evidence/s2-calendar/2026-12-15/LATROBE-00115M-CALENDAR-FIXTURE.json)). The month-only "March" case is still held, but **by the reader, not by Rule B**. Rule B counts distinct dates, and Semester 1 and Term 2 both start on 1 March. The fixture's 12:06 reason was wrong, and its outcome is unchanged.
+- **The P3 quotes record** with rules 256 and 257 (year from the heading), and are refused without rule 256. **The P1 quotes record** with the year taken from the quote.
+
+### 3. Finding for the reader owner (generic, not code from me)
+- `calendar_decision_record_v1` checks that the period is printed in its quote or period quote. **It does not check that the row is a start.** An orientation row offered as "Semester 1" is accepted.
+- Excluding orientation, census and teaching-end rows currently rests only on the approver's choice of quotes. That conflicts with V74-DELIVERY rule 6 ("orientation… must never become commencement dates").
+- **Owner:** S2-Build-Reader, to decide whether to add a configurable start-marker check (copy S1-Build). The small reproducible case is the illustrative row in the emulation.
+
+### 4. COORD-S1 19:38 routing: 20 feedback rows to S2-Calendar, triaged
+[`S2-CALENDAR-FEEDBACK-TRIAGE-1938.csv`](../../../v7.4/evidence/s2-calendar/2026-12-15/S2-CALENDAR-FEEDBACK-TRIAGE-1938.csv) (`440f1a19`) gives one first failed transition per tracking ID.
+
+| Group | Rows | First failed transition | Owner |
+|---|---:|---|---|
+| Decision holds | 6 | No active link (5); audience unknown (1, 121724B) | S2-Link; S2-L1 |
+| Binding | 3 | Wrong edition or handbook link (055848G, 076844E, 082366B) | S2-Link |
+| View acquisition | 2 | 037228G (B2); 083045M (E) | S3-Build-Acquisition |
+| Reader trace | 1 | 058839G | S2-Reader |
+| Year not printed | 2 | 061211F, 093411M: month without year | S2-Calendar hold (Rule B) |
+| Research calendar | 1 | 007448M: months shown, no dates | P1 (Platform Admin), then mapping block |
+| Source compare | 3 | 081540A, 075262B, 084284K: dated rows present, need the receipt | **Request:** S1-Build export of derived receipt fields |
+| Duplicate undated line | 2 | 077443C, 082609K: one dated and one undated row for one start | **Request:** both rows' fields; then UniWrite or UniPublish (engine, S1-Build) |
+
+**S1-Build request (with part 2b-2 at 21:30, derived values only, no page text):**
+- For 081540A, 075262B and 084284K: each intake row's `start_date`, period label, `intake_year`, `status`, rule_b receipt (proposal ID, calendar date) and evidence ID.
+- For 077443C and 082609K: the same fields for **both** rows, plus who created each.
+
+### Gains and counts
+| Measure | Value |
+|---|---|
+| Implemented | Field map, emulation test, proposal and fixture corrections, feedback triage |
+| Tests | Emulation 29/29 (1 finding); earlier checks unchanged (UWA 11/11, Sydney 7/7, Griffith and Melbourne view checks PASS) |
+| Verified gains | 0 |
+| Proposed gains | 8 (UWA 1, Sydney 7), plus feedback 007448M inside P1 |
+| Production writes / spend | 0 / $0 |
+
+**Blockers and owners:**
+- Engine-V74 A1 (max(version)), S1-Build;
+- part 2b-2 at 21:30, S1-Build;
+- P1 and P3 decisions, Platform Admin through COORD-S1;
+- start-marker check, S2-Build-Reader.
+
+**Next task:** at the 20:05 wake, the hourly summary. Then the per-provider map of offerings to calendars (semester, trimester and research) from my per-key files. At 21:30, work part 2b-2 (the 80 routed keys, UTS 46, the feedback source compares). Overnight on the same chain; the checkpoint is this entry.
+
+HANDOVER
+Calling chat: Platform Admin (START v7.4.1 NOW)
+Responding chat: S2-Calendar
+Actual agent / model / effort: Claude (Claude Code harness) / claude-opus-5-5 / Not exposed
+Next destination: S1-Build (export request); S2-Build-Reader (start-marker finding); COORD-S1 (triage and P1/P3 pack)
+Receiving agent: S1-Build chat; S2-Build-Reader chat; COORD-S1 chat
+Recommended model / effort: Available coding model / High
+Required action: S1-Build add the five-course receipt fields to part 2b-2; S2-Build-Reader decide on a configurable start-marker check; COORD-S1 record the 20-row triage and put P1 and P3 with the mapping-block detail to the Platform Admin
+Return response to: S2-Calendar
+Next booking: 19:45 AEDT, trig_01NjRUqHv9t8WuyoY4Z49FnS
+Finished: 15 Dec 2026, 19:42:58 AEDT
