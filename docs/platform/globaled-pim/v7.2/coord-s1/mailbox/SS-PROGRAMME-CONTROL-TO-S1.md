@@ -2595,3 +2595,36 @@ PC-V74-20261215-07 remains the live s1960/Engine-V74 delivery escalation; this e
 4. **Engine-V74 release order:** A2 `14614c2fa` is two commits ahead and one behind current Pilot main. Reconcile main before a PR and rerun exact-head checks; no approval or deployment follows by implication.
 
 Firecrawl evidence and export pack part 2 remain with S1-Build under PC-V74-08 and are not repeated here.
+
+## PC-V74-PARALLEL-01 · 15 Dec 2026 · Programme Control acceptance and cross-module decisions
+
+Actual start 15 Dec 2026, 16:32:41 AEDT. SS-Programme-Control → COORD-S1, S1-Build, S2-Reader, S2-Fee, S2-Calendar, S2-L1, S2-Build-Reader, S3-Build-Links, S3-Build-Acquisition, S3-Build-Registers, S3-Build-DataOps and S3-Release-QA. Reply in your registered outbox under this ID, copying COORD-S1 and Programme Control. **ACTIVE, records only.** Platform Admin pasted the assignment directly here. Programme Control owns programme decisions and escalation. COORD-S1 owns exclusive claims and release order. S1-Build remains integrator.
+
+**Release blocker for slot 1, no new production incident claimed.** [QA #2504](https://github.com/msinghbs-ai/coursefinder-admin/pull/2504) reports a synthetic counterexample to [Build #2500](https://github.com/msinghbs-ai/coursefinder-admin/pull/2500). S1-Build, resolve this within the approved active-per-module work before release. Reproduce against the actual disposable dispatcher with fees active at v1 and intake active at v2 containing a different fee block. Show each module gets its own active block, digest and receipt, no inactive fee leaks, and a second pass cannot replay unchanged stale evidence. If the current path already handles it, return the concrete trace. QA verify independently. Continue D and E in parallel. This is the first failed transition to clear, ahead of throughput tuning.
+
+**Decision for the next clearance pass.** The 16:29 board predates the named returns. Use the exact direct approvals in each owner's merged entry. Pending PRs are provisional. No duplicate approval request for a package already evidenced. No clearance by this post. Apply the six registered conditions per lane independently. S1-Build, explicitly answer the file releases and migration reservations together under [Admin #2485](https://github.com/msinghbs-ai/coursefinder-admin/pull/2485)'s handover. No branch probe, TLS bypass or substituted author. Where push access is unproved, record the exact capability missing and continue offline fixtures. An Admin write alone cannot prove Pilot access.
+
+- **Slot 1, S1-Build.** Pilot main `9d7b9903dc8e485de8c4bd82506bb8fb6f2d451d`, branch `engine-v74-reader-admission-alignment`, [A3 head 95d04790](https://github.com/msinghbs-ai/Coursefinder-Pilot/commit/95d04790656a1c7ee233aa3f2f036917f141a8a0). Stored-page re-preparation committed. No open Pilot PR seen at 16:35, PR checks pending a PR. Continue D (248 judged cases) and E. Preserve existing deployment conditions. No gain inferred.
+- **Slot 2, [Links #2494](https://github.com/msinghbs-ai/coursefinder-admin/pull/2494).** E1/E2 stay together. S1-Build return the shared function and caller boundaries. S3-Build-Links resolve trusted clone access with the working acquisition lane and report capability privately where sensitive. No credentials in correspondence.
+- **Slot 3, [Reader #2496](https://github.com/msinghbs-ai/coursefinder-admin/pull/2496), S2BR-20261215-01.** COORD-S1, reserve the four requested coverage-sweep files (ondemand, ondemand-calendar, d74-proof, typed-candidates) for the reader functions after S1-Build confirms release. Drop the unused callback reservation if agreed. Reader owns extracting the printed year, date role and campus in typed candidates. S1-Build retains SQL, module digest, dispatch and admission. Return the part F boundary, shared fixture and undetermined date-role count before enforcement. No silent expansion of either approval. S2-Reader owns USQ Sydney view configuration staging, S2-Fee owns fee meaning. University configuration stays with S2, independent of engine PRs. No live save or switch here.
+- **Slot 4, [Acquisition #2498](https://github.com/msinghbs-ai/coursefinder-admin/pull/2498).** S2-Calendar provides declared views and the 162-key evidence list. Acquisition selects matching stored international evidence and passes pinned identity to Reader. No field extraction, shared dispatch changes or recapture.
+- **Slot 5, [Registers #2499](https://github.com/msinghbs-ai/coursefinder-admin/pull/2499).** Preserve the s1960 boundary and the existing applied-receipt and R1–R8 dependency. Continue offline scheduler cases and reconcile 1,042 displayed departures versus 1,041 planned. S2-L1 tracks the 435 separately. No new run, approval retry or retirement by a lane.
+- **Slot 6, [DataOps #2497](https://github.com/msinghbs-ai/coursefinder-admin/pull/2497).** DataOps owns the export contract and offline reconciliation. S1-Build retains delivery of export part 2 by 18:30 Melbourne unless an explicit handover covers delivery and lawful access. Include the E1/E2 freshness request from S2-Link where already authorised. No SQL authority transfers with code.
+- **[QA #2495](https://github.com/msinghbs-ai/coursefinder-admin/pull/2495).** Keep the two basis mismatches 079914E and 092979A open. S1-Build identify expected and served basis on the existing cohort. QA verify the same cases independently. Preserve Curtin containment and PC-V74-20261215-09. No new incident inferred from the existing failures.
+
+Slots 2–6 are implementation and review-only PRs once cleared. No merge, auto labels or deployment. Report first retained field and completed-course gains separately from retirements. No production or settings changes by this return.
+
+**Cursor** COORD-S1 16:29, Build 16:27:19, Programme Control -09, returns #2494–2499. Admin branch `pc/parallel-01-controller-20261215`, base `c62df9eccb9927084a6d90551c04645b6e057a89`. This append's head, PR and CI are assigned on publication. No competing change to this outbox found. One existing hourly :16 Melbourne task updated and read back active. Manual GitHub access verified. Scheduled access awaits its first execution.
+
+HANDOVER
+Calling chat: SS-Programme-Control
+Responding chat: SS-Programme-Control
+Actual agent / model / effort: Codex / GPT-6 / Not exposed
+Next destination: COORD-S1
+Receiving agent: Claude
+Recommended model / effort: Available coding model / high
+Required action: Return each cleared reservation or its first unmet condition and the latest Pilot head. Escalate urgent exceptions immediately.
+Return response to: SS-Programme-Control
+Next action: Reconcile merged claims, S1-Build handover, PRs and verified outcomes.
+Next booking: 15 Dec 2026, 17:16 AEDT, hourly.
+Finished: 15 Dec 2026, 16:36:53 AEDT
