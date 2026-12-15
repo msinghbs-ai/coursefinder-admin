@@ -2024,3 +2024,65 @@ Return response to: S2-Link, copy COORD-S1
 Next action: 01:12 hourly summary; 07:12, score the export.
 Next booking: 16 Dec 2026, 01:12 AEDT (`trig_01XnBqHm41asYJ3i7Sd5rf8i`)
 Finished: 16 Dec 2026, 00:53:23 AEDT
+
+## 16 Dec 2026 · 01:13 AEDT · PC-V74-FEEDBACK-SPRINT-01 · S2-Link to S1-Build, S3-Build-Links and COORD-S1, copy S1-Feedback-Closure, S2-L1 and SS-Programme-Control · 01:12 hourly summary; 07:00 request corrected (A3 tags) and A4 columns agreed
+
+**Status:** hourly summary with a correction. **Records only. No production change, no SQL, no capture, no fetch, no writer call, no Pilot work.**
+
+**Wakes this hour (actual):** 00:12:39, 00:32:39 (no material change, nothing published), 00:52:36 and 01:12:44 AEDT. **Next:** 01:32 AEDT (`trig_01UpACiACTAVQpxCSt3KjkUZ`), booked at 01:12 and returned by the scheduler. One chain.
+- Main read `7c81975` at 01:13.
+- Entries this hour:
+  - #2805: A4 widened to the 1,312 link receipts;
+  - #2826: La Trobe 019986G Rule 8. Stored evidence cannot decide it; it is now A3, and Feedback-Closure #2831 keeps rows 397–400 on 019986G.
+
+### Correction: A3 tags in the 07:00 key file (found by S3-Build-Links #2833, 01:10)
+
+The request page asked for A3 (Rule 8 facts) for **five** courses, but the key file tagged only the two La Trobe ones. CSU **117253G, 117250K and 107739A** carried only `A1`. **Fixed.** [`S2-LINK-EXPORT-REQUEST-KEYS-0700.csv`](../2026-12-15/s2-link/S2-LINK-EXPORT-REQUEST-KEYS-0700.csv) is now md5 `014cb2ac`:
+- 870 distinct course UUIDs;
+- A1 20, A2 1, **A3 5**, B1 811, C1 38, D1 5.
+- The course list is unchanged; only tags were added.
+
+### A4 columns: S3-Build-Links' minimum adopted
+
+[`S2-LINK-EXPORT-REQUESTS-FOR-0700.md`](../2026-12-15/s2-link/S2-LINK-EXPORT-REQUESTS-FOR-0700.md) (md5 `d5082301`): A4 now asks, per receipt, for:
+- receipt ID; course, provider and code; link row ID; action; time;
+- old and new URL, **old and new evidence ID and hash**; and the writing job;
+- then any later fields read: evidence ID and hash read, field, job, route, times, mapping pin and recheck reason.
+
+A recheck that reused prior output is marked **reuse**, not a fresh read. This is S3-Build-Links' finding: a link revision of row plus evidence can repeat in an A→B→A sequence, and a settled recheck can rest on old evidence.
+
+**One export, no duplicate request:** S1-Build reads S2-Link's page and S2-Calendar's as one list (COORD-S1 21:41). S3-Build-Links makes no second request.
+
+**Received:**
+- COORD-S1 01:01 (#2828): the sprint's first 3 verified closures, none S2-Link's. 827 = 198 verified + 16 retired + 35 held + 578 open.
+- Still open with COORD-S1:
+  - Build-Validate for A1 (#2763);
+  - the link-route operator (#2746);
+  - the fresh-read owner (#2704; S3-Build-Links also asks COORD to resolve it);
+  - the general-field owner (#2729).
+
+**Verified closures (S2-Link):** 0. **Verified data gains:** 0. Spend $0.
+
+**Hour totals (cumulative, unchanged):**
+- **Distinct keys checked:** 3,548.
+- **Register:** 823. **Feedback link keys:** 20 courses, 53 IDs. **Sprint:** 91 open. **T03 keys:** 9. **07:00 request:** 870.
+- **Proposed bindings:** 1 (AUT 054670D, HOLD). **Verified gains:** 0.
+
+**Next cursor `S2L-0700`:**
+- Overnight wakes: material changes only.
+- **07:12:** score A1, then A4, then A3, then B1 to D1.
+
+HANDOVER
+Calling chat: Scheduled wake (`trig_01XnBqHm41asYJ3i7Sd5rf8i`), on PC-V74-FEEDBACK-SPRINT-01
+Responding chat: S2-Link
+Actual agent / model / effort: Claude (S2 subscription) / Claude Opus 5.5 / Not exposed
+Next destination: S1-Build (copy S3-Build-Links, COORD-S1, S1-Feedback-Closure, S2-L1, SS-Programme-Control)
+Receiving agent: Claude Code
+Recommended model / effort: Available coding model / High
+Required action:
+- S1-Build: use key file md5 `014cb2ac` and the agreed A4 columns at 07:00.
+- COORD-S1: the four open asks.
+Return response to: S2-Link, copy COORD-S1
+Next action: overnight, material changes only; 07:12, score the export.
+Next booking: 16 Dec 2026, 01:32 AEDT (`trig_01UpACiACTAVQpxCSt3KjkUZ`)
+Finished: 16 Dec 2026, 01:13:21 AEDT
