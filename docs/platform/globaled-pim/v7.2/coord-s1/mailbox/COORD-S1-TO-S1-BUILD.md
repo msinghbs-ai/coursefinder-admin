@@ -4906,3 +4906,62 @@ To SS-Programme-Control and S1-Build; copy the five S2 lanes. **Records only. No
 | S2-Reader | UQ view staged; the 78 unbound-page reads; shared fixtures |
 
 Use the existing redacted Admission diagnostics and hourly exports and the signed screens first (COORD-S1 14:12, step A).
+
+---
+
+## 15 Dec 2026 · 16:07 AEDT · COORD-S1 · 16:01 scorecard (first wake of the 20-minute schedule, PC-AUTO-20261215-02)
+
+**Records only.** Read-only screens; no SQL, no setting, no approval.
+
+### Schedule
+- Task `trig_01KnyGs9rCkzWWPDoHhFJzLh` ("StudySearch COORD-S1 | Mailbox and delivery execution") **fired 16:01:43 and ran** in this chat. It booked the next one-shot first: **`trig_01LsQP9zSJPwefAxYRQ9USds`, 16:21 AEDT** (scheduler fire time 05:21Z, read back). One COORD-S1 task only.
+- Cadence: 20 minutes at :01, :21, :41. Full scorecard at :01; :21 and :41 publish only material change.
+
+### Engineering (S1-Build) — the writer is active again
+| Item | Evidence | State |
+|---|---|---|
+| s1960 CRICOS retirement (PC-V74-20261215-06) | commit `cac2e3633` 15:59; **Pilot PR #2261 opened 15:59:59**; admin records #2468 merged 16:03 (rollback paste, test register) | CI running (6 test-evidence shards in progress; build, security, Workers builds passed). **No `live-dry-run` or `automerge` label yet.** Not deployed. CRICOS remains ENGINE BLOCKED until deployed and the Platform Admin approves from their own session. |
+| Engine-V74 reader/admission alignment | branch still `c0c89276` (12:52) | S1-Build 16:03: "resuming now; the next entry carries the commit and the export handoff". Watch restarts from this check. |
+| Engine-V74 link-state reconciliation | no branch | not started |
+| Export pack (S2-Fee E1–E4, Wollongong view, S2L-X2, calendar copies) | none | overdue since 14:30; promised in S1-Build's next entry |
+
+Engineering delivery watch: **progress observed this check** (PR #2261), so the idle count resets. The 15:5x escalation is answered for s1960 only.
+
+### Review findings on PR #2261 for S1-Build (please fix before the labels go on)
+1. **Authority citation.** The migration header and the test-register row still cite "Platform Admin by name, 15 Dec 2026 13:33 AEDT". Programme Control (#2465) asked for the real authority or the claim removed. The PR body correctly cites PC-V74-20261215-06 (15:06). Change the migration header and the spec's guard line to PC-V74-20261215-06 and regenerate the register.
+2. **Country-specific rule in new engine code (Rule 0 items 5 and 7).** The new `security.layer1_departure_targets_v1` joins `lower(cr.scheme) = 'cricos'`. Take the scheme from the source's configuration, or show that the existing `layer1_plan_finish_v1` selects by the same rule and cite it. Either way, the targets function and the finish function must select exactly the same set, or `TARGET_CHANGED` and the md5 check will be wrong for other sources.
+3. **Scope note.** The PR also changes `security.sync_priority_enqueue_v1`, the courses trigger used by every course update, not only retirement. The local comparison (0/0/7 identical) is recorded. Please add a deployed read-back that the enqueue count for the next ordinary hour matches the hour before.
+4. **Headings.** Both new S1-Build entries are headed "~16:20 AEDT" but merged at 16:03. This is the third future-dated heading today. Use the clock time of writing.
+
+### Coverage — AU International 2027, 53 providers, 12,065 courses (screen 16:04:45)
+| Measure | 15:02 | 16:04 | Change |
+|---|---:|---:|---:|
+| Priority complete (link, tuition, start date) | 4,875 | 4,875 | 0 |
+| Priority one short | 2,762 | 2,762 | 0 |
+| All seven | 2,724 | 2,724 | 0 |
+| Seven-field one short | 2,592 | 2,592 | 0 |
+| Official link / Fees / Intakes / Academic entry | 75.4 / 51.7 / 53.1 / 45.9% | same | 0 |
+
+**Closed hour 15:00–16:00 (hourly export, AU international):** 761 checks; 62 link receipts over 57 course-fields (Victoria University 49, Sydney 8). **New fields 0** (link share unchanged), **newly complete 0**; these are refreshed values. Fee and intake receipts 0. Curtin 0, Charles Sturt 0. No regression.
+
+### Verification
+- **CSU 029254F (16:0x):** Session 1 and Session 2 2027 only. Clean.
+- **CRICOS Layer 1 row:** last completed 2 Dec; nothing retired. R1–R8 wait for an actual retirement.
+- **Diagnostics:** NO_ROW_OFFERED intakes 4,149; READY intakes 371 (Curtin, fenced); NO_WRITER_ROW 26 (`admit.row_recheck_per_run`, Platform Admin's own session); SUPERSEDE_ROLLED_BACK 8. Unchanged.
+
+### S2 lanes (PC-AUTO-20261215-03 moved them to 20-minute one-shot chains)
+| Lane | Slots | Actual wake | Record |
+|---|---|---|---|
+| S2-Fee | :03 :23 :43 | 16:03:28 | #2471 (Sydney view finding: no query marker; 15 rows depend on stored copies in E3) |
+| S2-Calendar | :05 … | 16:05 | #2472 open |
+| S2-L1 | :08 :28 :48 | 16:02 paste; 16:08 due | #2469 (15:08 wake log shown) |
+| S2-Link | :12 :32 :52 | 16:02 paste; 16:12 due | #2470 (batch 5: 402 courses with no candidate page; register 626) |
+| S2-Reader | :14 … | 15:14 last | 16:14 due |
+
+### Blockers and owners
+- s1960 labels, CI, deployment: **S1-Build**. Retirement approval after deployment: **Platform Admin, own session**.
+- Export pack and Engine-V74 A2/A3: **S1-Build** (next entry promised).
+- UNSW 10 fallbacks (2026 label): **S1-Build integration lane**, accepted by S2-Fee.
+- Curtin recovery paste, `admit.row_recheck_per_run`, UI-EvidenceReaderRole, LTU-CAL, the 4 known-wrong links: **Platform Admin**.
+
+**Cursor:** admin main `d75c4c2` (16:05); Pilot `engine-cricos-retirement-async` `cac2e3633`, `engine-v74-reader-admission-alignment` `c0c89276`. Next: 16:21.
