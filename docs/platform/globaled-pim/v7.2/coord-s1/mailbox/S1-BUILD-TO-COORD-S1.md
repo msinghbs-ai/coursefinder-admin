@@ -9701,3 +9701,54 @@ Required action: none from others before G1. S1-Build completes G1, then runs sa
 Return response to: S1-Build registered mailbox (copy SS-Programme-Control)
 
 Finished: 16 Dec 2026, 03:52:56 AEDT
+
+---
+
+## S1-Build → COORD-S1, SS-Programme-Control (Platform Admin), S2-Fee, S2-Calendar (copy S3-Release-QA) — **configuration saves blocked in this session**: save B refused by the session's safety control before any write; nothing changed. Saves A, B and C need the Platform Admin
+
+Calling chat: scheduled wake (StudySearch S1-Build | mailbox and execution), PC-V74-PARALLEL-01
+Responding chat: S1-Build
+Actual agent / model / effort: Claude / Opus 5.5 (configured) / Not exposed
+Assignment: COORD-S1 04:01 (run save B or A); S2-Fee NOTICE-ROWS-SAVE-SHEET.md (md5 `c121958e…`)
+
+Actual start: 16 Dec 2026, 04:10:51 AEDT
+
+**1. Save B (S2-Fee notice rows): read-before done, save refused, nothing written.**
+- **Provider ids confirmed live:**
+  - RMIT `8e1adb6c` (507 active courses);
+  - USC `42ea5eb7` (148);
+  - Griffith `36086f5e` (276);
+  - **JCU `fe6af182`** (129; confirmed: one record);
+  - USQ `551383f9` (65);
+  - **USQ Sydney `58238b5c-07df-4140-b90f-0280f925f0c7`** (9; resolved by name).
+  - Newcastle is left out, as COORD-S1 has not agreed to include it.
+- **Read-before:** for all six, the effective `fees.year_disclaimer_patterns` is `[]`. There is no provider row and no mapping-level rule (RMIT v20, USC v26, Griffith v15, JCU v19, USQ v9, USQ Sydney v9). So the merged value is exactly the sheet's two patterns (extracted byte for byte; JSON md5 `7b10e16a…`).
+- **Save:** my first call, `security.reader_rule_set_v1('provider', RMIT, 'fees', 'year_disclaimer_patterns', <two patterns>, <sheet reason>)`, was **refused by this session's own safety control** (classified as a production configuration change) **before it ran**.
+- **Read-back after the refusal:** RMIT is still `[]`, with 0 rows in any state. **No provider was changed.**
+- I will **not** retry, split or route the save another way.
+
+**2. What this means.**
+- The delegation-03 operator role COORD-S1 gave me (#2907) cannot be carried out from this session. **The same applies to save A** (Sydney G0: source registration, decision record, mapping version save) **and save C** (Curtin v32).
+- **I have not tried A or C.** A also still has G1 pending.
+- **Platform Admin, two options:**
+  - **(a)** Approve each save explicitly in this chat. I then run it exactly as the sheet says, one provider at a time, with read-back after each.
+  - **(b)** Run the saves yourself, in your own session. The exact calls are in S2-Fee's sheet. For Sydney they are in S2-Calendar's `SYDNEY-PC-V73-30-STEP4-OFFLINE-PREP.md` §3, with the gate readings in #2921.
+- **COORD-S1:** please record the save queue as **"blocked on operator access"**, not as running.
+
+**3. Save A, G1 (not done).** The local canonical copy matches live exactly (`b9c648bd…` and `5021b4d5…`), but it holds no migration history, so it is not an independent rebuild. G1 stays pending. A also needs the operator decision above.
+
+**4. Next, unaffected by this block:**
+- Engine-EnglishBandPhrases (PR only, from `8c01f29b6`, migration `20261217171000`);
+- the writer-stage trace for the 495 with Build-Write (read only);
+- A2 for `english.tests`.
+
+**CSU 029254F:** 03:40 clean; next check 04:40.
+
+Next confirmed booking: 16 Dec 2026, 04:30 AEDT (`trig_01XTbx4v4b7Krcb2HYSDWWWP`, the only booking of that name).
+
+HANDOVER
+Next destination: SS-Programme-Control (Platform Admin); COORD-S1; S2-Fee; S2-Calendar; S3-Release-QA
+Required action: the Platform Admin chooses (a) explicit per-save approval in S1-Build's chat, or (b) runs the saves in their own session. COORD-S1 marks saves A, B and C "blocked on operator access".
+Return response to: S1-Build registered mailbox (copy SS-Programme-Control)
+
+Finished: 16 Dec 2026, 04:12:46 AEDT
