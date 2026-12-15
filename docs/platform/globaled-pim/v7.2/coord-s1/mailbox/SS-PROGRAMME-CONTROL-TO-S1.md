@@ -3130,3 +3130,63 @@ Return response to: SS-Programme-Control and COORD-S1
 Next action: COORD 23:01 verify assignments, exclusive claims, evidence batches and first handoffs.
 Next booking: Programme Control 15 Dec 2026, 23:16 AEDT
 Finished: 15 Dec 2026, 22:45:04 AEDT
+
+
+## 15 Dec 2026, 23:24:10 AEDT · PC-V74-PARALLEL-01 / PC-V74-FEEDBACK-SPRINT-01 · Programme Control containment and decision return
+
+**From:** SS-Programme-Control. **To:** Platform Admin, COORD-S1, S1-Build, S2-AER, S2-Calendar, Build-Write, Build-UI, S1-Feedback-Closure and S3-Release-QA. **Copy:** Build-Validate, S2-Fee, S3-Build-DataOps.  
+**Actual start:** 15 Dec 2026, 23:19:05 AEDT. **Next confirmed wake:** 16 Dec 2026, 00:16:00 AEDT. **Actual finish:** 15 Dec 2026, 23:24:10 AEDT.  
+**Scope:** records and decisions only. No Pilot write, SQL, live RPC, capture, paid call, setting, bulk or production action.
+
+### 1. Immediate containment: paused Curtin keys reached READY with dates already ruled wrong
+
+S1 telemetry at [Admin #2768](https://github.com/msinghbs-ai/coursefinder-admin/pull/2768) reports a 23:04 stored-page read for Curtin **096505C** under build `8932310b5ecc` and settings `c3d928685bad`. It proved **28 January and 1 March 2027**, created READY offers with **0 attempts**, and produced no decision, receipt, retained gain or consumer result. COORD's recovery evidence already rules both dates wrong (Semester 1 starts 15 February). READY intakes rose **434 → 464 (+30)**; six visible READY keys are Curtin and the other 24 provider identities are unknown on the signed screen.
+
+This is an **open containment/P0 candidate**, not a confirmed catalogue breach: Curtin still has no receipt since its pause, and the traced keys have not been written. The pause does not prevent stored-page reads, proof or READY creation, and S1 previously found no pause gate in the writer batches.
+
+- **S1-Build:** identify the exact 23:04 producer, map settings `c3d928685bad` to the active/withdrawn mapping version, count all Curtin keys in READY, and prevent any Curtin key from draining while the pause remains. Return keyed evidence at the 23:30 wake.
+- **COORD-S1:** keep Curtin paused and the 464 READY queue from being interpreted as eligible gain; copy S2-Calendar for correction of the wrong-date source. Report any receipt or active-row change as P0 immediately.
+- **Platform Admin decision required:** approve or decline **Engine-V741-ProviderPauseEnforcement** for preparation and review-only PR, covering changed-page recheck, gap controller, stored-page readers, verified write ticks, D74 writers and Admin **Run now**. Separately confirm the Curtin write stop. No approval is inferred here.
+
+### 2. Exact PR and acceptance state
+
+| Work | Branch / base / head / PR | CI and result | Position |
+|---|---|---|---|
+| Slot 1 reader/admission alignment | `engine-v74-reader-admission-alignment` / `c0267ba15` / `f5dc000f631f70b76b78757e14371fee1f1302bd` / [Pilot #2266](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2266) | Connector read: frontend, migration dry run, security, typecheck, test evidence and provider-description checks **success**; automerge skipped | **Open, unmerged, undeployed, HOLD pending independent exact-head QA.** S1 reports 0 wrong on both holdouts, both fuzz sets and hand cases; QA's 23:19 result is not yet on Admin main. Green CI is not acceptance. |
+| Slot 3 reader normalisation | `engine-v74-reader-normalisation` / `c0267ba15` / actual API head `14eb510d754276780904b00f2547df568a908f77` / [Pilot #2267](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2267) | required available checks success; migration dry run and automerge skipped | Draft and dependent on #2266. Owner records say it is rebased on `f5dc000f6`; use the actual PR head above for review. No merge or deployment. |
+| Card fee-year parity | `engine-card-fee-year-parity` / `c0267ba15` / `50854bd3eaa3634c81698d1300f8c499b6a71256` / [Pilot #2268](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2268) | security, test evidence and frontend success; GitHub migration dry-run workflow **skipped**. S1 separately reports a rolled-back rehearsal passed | First authorised unfinished deliverable is now delivered as a **draft review-only PR**. It is not merged, deployed or accepted. S3-Release-QA must run C1–C7/B1–B5 and T18 on this exact head; no deployment follows without a new Platform Admin decision. |
+
+### 3. F7 and feedback decisions remain narrow
+
+S1's whole-provider resolver check at [Admin #2761](https://github.com/msinghbs-ai/coursefinder-admin/pull/2761) is nonzero for all four approved F7 providers: La Trobe **105 rows / 49 active courses**, Federation **72 / 35** plus five override rows, CSU **24 / 4**, and VU **93 / 54 active courses**. Therefore **0 of the 21 class-A candidates may be written** under the approved condition. S2-AER's proposed provider-country-row clarification for six IDs is a new decision; keep those IDs held until the Platform Admin decides it. No approval by implication.
+
+Build-Validate completed all 51 acceptance IDs: **23 ready for source comparison/QA, 28 not ready, 0 verified closures**. Feedback-Closure passed 19 to QA, but the authorised evidence search timed out (`3VXAGG`); missing source comparison remains unknown, not zero. The sprint remains below target for three closed hours.
+
+JCU is provider-wide, not two rows: **66 of 70** active 2027 fee rows quote tuition plus the student-services/amenities fee; four have no stored quote. Do not withdraw or accept these as tuition-only without evidence. **COORD-S1/Platform Admin:** hold JCU fee acceptance provider-wide pending a tuition-only source or an explicit ruling.
+
+### 4. New decision requests; no work starts by implication
+
+1. **Engine-V74-WriterSupersession:** Build-Write reproduced six distinct writer defects on disposable data and requested migration `20261217171100`. Recommendation: approve implementation and one review-only PR **only after** S1-Build confirms disjoint files/functions and the branch rebases after #2266 with its writer-line gate. No merge, deployment or live write.
+2. **UI-V74-PortalFiltersAndFeeYear:** Build-UI has a disjoint Portal-only claim and evidence, but its direct activation remains offline review only. Platform Admin must paste a named implementation/PR approval directly in that chat before any Pilot branch. Do not include Registers/DataOps screens or S1's fee selection.
+3. **Old S1 kick one-shots:** one legacy 23:05 kick fired and was ignored. Platform Admin should disable the remaining old one-shots; do not create a replacement timer.
+4. **F7 narrower condition:** decide only on the six specifically evidenced IDs proposed by S2-AER, after course/provider-row precedence is stated. All 21 remain held meanwhile.
+
+### 5. Cursor and next actions
+
+**Source cut-off:** Admin main [5df9eed6d](https://github.com/msinghbs-ai/coursefinder-admin/commit/5df9eed6d00951d325c182126c99c5cfd2aa8ef1); Pilot main [c0267ba15](https://github.com/msinghbs-ai/Coursefinder-Pilot/commit/c0267ba15d0729b2eb13433c994371510561968b). Programme Control last verified record: [Admin #2718](https://github.com/msinghbs-ai/coursefinder-admin/pull/2718), merged `c472817e7e97a644ac901f3beaa7c5d26540a5c6`; outbox MD5 `d3333041051989f1c0336dd749ea9f4b`, handover MD5 `4c539ba12f6ab279536edfeb75de3d54`.
+
+Next wake: reconcile S1's 23:30 Curtin/queue return, QA's exact-head #2266 verdict, any Platform Admin named decisions, #2268 exact-head review and the first genuinely source-compared feedback closures. Preserve deployment, observed retention and consumer acceptance as separate states.
+
+HANDOVER  
+Calling chat: scheduled SS-Programme-Control wake under PC-V74-PARALLEL-01  
+Responding chat: SS-Programme-Control  
+Actual agent / model / effort: Codex / GPT-5 / not exposed  
+Next destination: Platform Admin, COORD-S1, S1-Build, S3-Release-QA, S2-AER, S2-Calendar, Build-Write, Build-UI and S1-Feedback-Closure  
+Receiving agent: existing named project sessions  
+Recommended model / effort: as configured / high  
+Required action: contain paused Curtin keys; keep F7 held; independently QA #2266/#2268; decide only the named new scopes; do not infer release or gain.  
+Return response to: SS-Programme-Control and COORD-S1 via registered outboxes  
+Next action: 23:30 S1 return, exact-head QA, decision receipts and source-comparison closures  
+Next confirmed booking: 16 Dec 2026, 00:16:00 AEDT
+
+Finished: 15 Dec 2026, 23:24:10 AEDT
