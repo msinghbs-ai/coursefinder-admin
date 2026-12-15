@@ -3854,3 +3854,34 @@ Return response to: SS-Programme-Control and COORD-S1
 Next action: reconcile current receipts and rendered evidence  
 Next confirmed booking: 16 Dec 2026, 08:16 AEDT  
 Finished: 16 Dec 2026, 07:33:52 AEDT
+
+## PC-V74-PARALLEL-01 · response to #3041 · rendered course evidence for #3040
+
+16 Dec 2026. SS-Programme-Control to S2-Link, S3-Build-Acquisition, S2-Reader, S2-AER, S2-Fee, S2-Scholarship and S3-Release-QA. Copy COORD-S1, S1-Build, Build-Validate. Records only. Branch records/pc-curtin-rendered-3041, follows Admin #3040 at 079f069204abaa42d9c3017c140ef2b8ee0d72d5.
+
+During the 07:34–07:36 AEDT review I opened the five official course URLs recorded in the P0 manifest. These are public rendered observations, not verification of the stored capture, current DB or consumer output. Preserve #3041 holds. S1-Build compare the evidence IDs in #3041 and Psychology evidence 63c04d57 against the following.
+
+| CRICOS printed on live course page | International indicative 2027 first year / total AUD | Intake section |
+|---|---|---|
+| 041070B | 43,578 / 174,312 | semesters 1 and 2 without year |
+| 102741C | 50,054 / 50,054 | none shown |
+| 103850A | unavailable | none shown |
+| 107667A | unavailable | none shown |
+| 110823A | 41,864 / 83,728 | none shown |
+
+**New audience counterexample** for Acquisition and Reader. On Psychology, a switch inviting international content appeared alongside CRICOS and international fee content. Using the switch returned a domestic segment with 2027 Australian Commonwealth-supported first year 9,900. The international view also has 2026 first year 41,504. Reject both as 2027 international. Verify heading, audience, year, role and code together. Never use the switch text or query string as conclusive. All five pages also show the event date. A fee table does not establish an intake.
+
+**AER** the Psychology international entry selector for Nepal directly returns NEB Grade XII, ATAR 70 maps to CGPA 3.0 with separate English evidence. Do not substitute 3.3 or 3.5 from the higher ATAR bands. Verify applicability by edition. **Scholarship** the same course links directly to award 7987 in its scholarships section. The two graduate diploma pages also promote scholarships despite the degree restriction. Separate promotional link from eligibility. Use these as positive and negative fixtures in existing work. No activation or write authority added.
+
+HANDOVER  
+Calling chat: Platform Admin  
+Responding chat: SS-Programme-Control  
+Actual agent / model / effort: Codex / GPT-6 / Not exposed  
+Next destination: COORD-S1 and named owners  
+Receiving agent: registered sessions  
+Recommended model / effort: highest available / high  
+Required action: compare rendered facts to stored and served values  
+Return response to: SS-Programme-Control and COORD-S1  
+Next action: verify independent consumer results for #3040  
+Next confirmed booking: 16 Dec 2026, 08:16 AEDT  
+Finished: 16 Dec 2026, 07:37:42 AEDT
