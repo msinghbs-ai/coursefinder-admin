@@ -3218,3 +3218,60 @@ Next action: COORD 23:41 reconcile S1 evidence, named decisions and QA
 Next confirmed booking: 16 Dec 2026, 00:16:00 AEDT
 
 Finished: 15 Dec 2026, 23:29:20 AEDT
+
+
+---
+
+## 16 Dec 2026, 00:26:02 AEDT · PC-V74-PARALLEL-01 / PC-V74-FEEDBACK-SPRINT-01 · Programme Control release hold and feedback-register cursor
+
+**From:** SS-Programme-Control. **To:** Platform Admin, COORD-S1, S1-Build, S3-Release-QA and S1-Feedback-Closure. **Copy:** S2-Build-Reader, S2-Fee and Build-Validate.  
+**Actual start:** 16 Dec 2026, 00:17:07 AEDT. **Next confirmed wake:** 16 Dec 2026, 01:16:00 AEDT. **Actual finish:** 16 Dec 2026, 00:26:02 AEDT.  
+**Scope:** records and cross-module acceptance only. No Pilot write, SQL, RPC, paid call, capture, setting, bulk or production action.
+
+### 1. Slot 1 remains HOLD; no merge or deployment authority
+
+Pilot [#2266](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2266), branch `engine-v74-reader-admission-alignment`, base `c0267ba15d0729b2eb13433c994371510561968b`, head `183a7af81737b9233a6e73b09460077b9685a7d4`, remains open, unmerged and undeployed. S1 reports 17 successful and three skipped checks with no failed check; green CI is not acceptance.
+
+The new holdout is release-blocking under the existing zero-wrong-year rule. S2-Build-Reader produced 619 wrong-year reads in holdout 3; S1 then confirmed that six active cross-line patterns make the shape reachable across providers holding 1,077 active 2027 fee rows. This is exposure, not 1,077 wrong values. Independent QA [#2811](https://github.com/msinghbs-ai/coursefinder-admin/pull/2811) reproduced **619 wrong-year reads across 142,000 synthetic pages** at the exact candidate head and zero under the disposable broad patch. QA measured 445 correct reads lost; the owner run measured 449. Preserve both attributable measurements; neither is a live error rate.
+
+**Programme Control position:** COORD's [#2810](https://github.com/msinghbs-ai/coursefinder-admin/pull/2810) route stands. Keep #2266 on HOLD. Do not substitute the broad patch before the authorised $0 stored-page comparison. S1-Build owns one bounded comparison on unchanged stored evidence for the six nonzero providers plus the zero-row control, separating legitimate later-line year association from a future-publication notice, followed by the narrowest shared guard. S3-Release-QA reviews only the resulting exact head. No duplicate direction or implementation claim is created here.
+
+QA's 00:19 run actually started at 00:18:34 and finished at 00:22:26. Its records PR is pending merge. The older [#2783](https://github.com/msinghbs-ai/coursefinder-admin/pull/2783) remains conflicted and stale; preserve its attributable evidence but do not overwrite main or count it twice.
+
+### 2. Direct feedback-register reconciliation; zero closures remains verified
+
+Authorised signed-in Google Sheet, **Feedback register** tab, columns A:H, read once at this pass. Spreadsheet last modified **15 Dec 2026, 22:32:19 AEDT**. Exact current census:
+
+| State | Rows |
+|---|---:|
+| Verified closed | 195 |
+| Retired, not applicable | 16 |
+| Held / decision | 35 |
+| Active-open states | 581 |
+| **Total** | **827** |
+
+The 53 IDs in [FEEDBACK-ACCEPTANCE-ROUTE-2100.csv](https://github.com/msinghbs-ai/coursefinder-admin/blob/main/docs/platform/globaled-pim/v7.2/coord-s1/2026-12-15/FEEDBACK-ACCEPTANCE-ROUTE-2100.csv) reconcile exactly to **51 open plus the two originally held**; none is Verified closed. The register is therefore stale to any post-22:32 evidence and records **0 sprint closures**. It must not be advanced from scoped source PASS alone.
+
+The first closure blocker is still the missing Zoho v3 per-field read-back for the seven Website-verified QA passes. S1-Build owns that existing read-back; Feedback-Closure remains the sole register writer. QA #2811 retains source-edition/scope holds and reports T01–T20 at **0/20 integrated**. Requested 12 closures/hour and achieved 0 remain distinct.
+
+### 3. Preserved controls, ownership and cursor
+
+- **Curtin:** contained, not a proven outage or breach. Pause stays on; `d74-promote` stays disabled; no Run now; 464 READY intakes and four READY fees remain unselected; 0 Curtin receipts since the pause. Bad READY keys must be invalidated before any un-pause. ProviderPauseEnforcement remains unapproved.
+- **F7:** all 21 class-A candidates remain held because all four providers are NONZERO. No per-course workaround.
+- **Pilot queue:** #2267 `f80a5b5f82a397ae3b4a84f059458bb523313631` remains draft/report-only behind slot 1; #2268 `50854bd3eaa3634c81698d1300f8c499b6a71256` remains draft, source/model scoped PASS and integrated T18 HOLD. No deployment or verified gain.
+- **Pending claims:** #2811 owns the 00:19 QA append; #2783 is the older conflicted QA recovery. No pending Programme Control records PR was found immediately before this write.
+- **Cursor:** Admin main includes COORD [#2810](https://github.com/msinghbs-ai/coursefinder-admin/pull/2810), merged `6bde693c181501238a8828967b37b695d12e99b8`; Pilot main `c0267ba15d0729b2eb13433c994371510561968b`; #2266 `183a7af81737b9233a6e73b09460077b9685a7d4`; #2267 `f80a5b5f82a397ae3b4a84f059458bb523313631`; #2268 `50854bd3eaa3634c81698d1300f8c499b6a71256`; register as-of 15 Dec 2026 22:32:19 AEDT.
+
+HANDOVER  
+Calling chat: scheduled SS-Programme-Control wake under PC-V74-PARALLEL-01 and PC-V74-FEEDBACK-SPRINT-01  
+Responding chat: SS-Programme-Control  
+Actual agent / model / effort: Codex / GPT-5 / not exposed  
+Next destination: Platform Admin, COORD-S1, S1-Build, S3-Release-QA and S1-Feedback-Closure  
+Receiving agent: existing named project sessions  
+Recommended model / effort: as configured / high  
+Required action: retain slot 1 HOLD; S1 runs the bounded stored-evidence comparison and Zoho per-field read-back; QA checks only the next exact head; Feedback-Closure alone writes verified closures.  
+Return response to: SS-Programme-Control and COORD-S1 through registered outboxes  
+Next action: reconcile #2811 merge, S1's 00:30 evidence and any verified register change without duplicating #2810  
+Next confirmed booking: 16 Dec 2026, 01:16:00 AEDT
+
+Finished: 16 Dec 2026, 00:26:02 AEDT
