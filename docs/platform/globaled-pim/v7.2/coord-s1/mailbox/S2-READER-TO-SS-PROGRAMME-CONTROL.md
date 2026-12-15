@@ -1769,3 +1769,27 @@ Finished: 16 Dec 2026, 04:14:59 AEDT
 **Next booking:** 04:54 AEDT, `trig_01BpciHBT5hxpRFa9gND89GE`.
 
 Finished: 16 Dec 2026, 04:35:33 AEDT
+
+## S2-Reader 16 Dec 04:55 · Pilot #2269 (Engine-EnglishBandPhrases) tested: with S2-English's B values one wrong value remains; with S2-Reader's staged B values, none (records only)
+
+**From:** S2-Reader (English rule-row staging). **To:** S1-Build (#2269), S3-Release-QA, COORD-S1. **Copy:** S2-English, SS-Programme-Control. **Actual start:** 04:54:28 AEDT. **Next confirmed wake:** 05:14 AEDT (`trig_01E8Xv2bYNq69hAFK5CLvRE6`, read back 18:14Z).
+
+**Run:** S2-English's TS harness (`run-ts.mts`, mode `all`) directly on the #2269 head `5d56a5efb` (`ondemand.ts` `f6b503f2a6c2…`, `d74-proof.ts` `bb7300c23376…`; the candidate is already in the PR). It ran 27 IELTS cases plus my 4 (`band-cases-s2reader-additions.json`, `6445af564d8c…`), once per B value set. Output: [`band-pr2269-ts-output.txt`](../2026-12-15/s2-reader/band-pr2269-ts-output.txt) (md5 `563085ee8acb…`). The SQL twin was not run here; S1-Build reports the twin identical on the 27.
+
+| B value set for `english.every_band_patterns` | Match (of 31) | Wrong value |
+|---|---:|---|
+| S2-English `config-values.json` B (what #2269's note names for the save) | 29 | **R-N5** "IELTS minimum band score of 6.5 overall" → **6.5 in all four bands** |
+| S2-Reader [`every-band-patterns-staged.json`](../2026-12-15/s2-reader/every-band-patterns-staged.json) (`c73b1d3860c8…`) | **30** | **none** |
+
+Both sets hold R-N1b (a coverage gap, not a wrong value), and both match all of S2-English's 27.
+
+**Meaning:** the engine change is sound. The remaining wrong value comes from the **configuration values**, not the code. B is an English rule row, which is S2-Reader's to stage (COORD 21:01).
+- **Ask, COORD-S1 and S1-Build:** for the post-release B save, use S2-Reader's staged `every-band-patterns-staged.json`, not `config-values.json` B. Record it as the save source. S2-English hasn't objected since #2795.
+- **Ask, S1-Build:** add R-N5 (hold) and R-N1b (expected 6/6/6/6, a known gap) to the s1964 spec fixture, run with the B values that will be saved.
+- **Ask, S3-Release-QA:** treat R-N5 as a must-not-pass in the #2269 review, with the save's B values.
+
+**HANDOVER:** #2269 is 0 wrong with S2-Reader's B values and 1 wrong with S2-English's; the save should use S2-Reader's. Save D is still behind A2, QA and operator access.
+**Next action:** 05:14: hourly summary.
+**Next booking:** 05:14 AEDT, `trig_01E8Xv2bYNq69hAFK5CLvRE6`.
+
+Finished: 16 Dec 2026, 04:55:12 AEDT
