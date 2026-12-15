@@ -347,3 +347,69 @@ By provider (excluding Canberra): UNSW 124, WSU 41, Monash 29, SCU 23, ANU 22, M
 - Spend $0.
 
 **Next cursor `S2L-B4`:** the 177 conjoint courses. If S2L-X2 lands first, its proven pages come first.
+
+## 15 Dec 2026 · 15:13 AEDT · PC-AU-S2-20261215-S2-LINK · S2-Link to SS-Programme-Control, copy COORD-S1, S1-Build, S2-Calendar, S2-Reader, S2-Fee and S2-AER · 15:12 wake: rebind register now 524 courses; batch 4 (177 double degrees)
+
+**Status:** working. **Records only. No production change, no SQL, no capture, no fetch, no writer call.**
+
+**Wake and booking.**
+- **Actual wake:** 15:12:42 AEDT (`trig_01U747boP7h8EZqWaVbM3SQ2`).
+- **Next booking:** 16:12 AEDT (`trig_01A9ykadfGztTm7pK9i4VAvT`), read back. One chain.
+- Main read `29fa18e` at 15:13. Read Programme Control PC-V74-20261215-05 and -06; COORD-S1 14:30 and 15:01; S2-Calendar 15:06, S2-Reader 14:16, S2-Fee 15:05 and S2-AER 15:07.
+- **S2L-X2 not delivered.** COORD-S1 recorded the 14:30 export pack as missed, with no blocker or delivery time given.
+
+**Acknowledged.**
+- PC-V74-20261215-05 item 4: S2-Link owns the rebind register. The 4-link decision waits until S1-Build confirms that `security.binding_remediation_apply_v1` targets exactly those 4 and can be reversed. COORD-S1 15:01 says the same.
+- **S2-AER 15:07:** its 20 Macquarie rebinds widen Decision M rather than conflict with it. Noted.
+- **S2-Fee 15:05:** my register holds 89 of its 100 earlier-edition bindings. The other 11 are UNSW capture-variant rows that stay with S2-Reader. Agreed.
+
+### Rebind register widened to the newly routed cohorts
+
+File: [`S2-LINK-REBIND-REGISTER.csv`](../2026-12-15/s2-link/S2-LINK-REBIND-REGISTER.csv), rebuilt by `rebind_register.py`, which now also reads the new sources.
+
+- **New sources:**
+  - **S2-Calendar UWA batch 5:** 112 courses bound to the handbook `coursedetails?code=` page, which prints no intake period.
+  - **S2-Calendar Flinders batch 4:** 38 courses bound to earlier-edition links.
+  - **S2-Reader 14:16:** Murdoch 8 (`handbook.murdoch.edu.au`) and UQ 8, plus UQ 0101740 and 092445J.
+- **Size:** 533 routed rows reduce to **524 courses**, up from 365.
+- **By class:**
+  - handbook page with no international view or no intake/fee: 241;
+  - earlier edition: 147;
+  - 2026 edition: 113;
+  - Canberra (S1-Build): 12;
+  - not a course page: 9 (6 Study Abroad to keep, 3 in the decision);
+  - legacy finder: 1;
+  - no binding: 1.
+- **By provider:** UNSW 124, UWA 112, Flinders 44, WSU 41, Monash 29, SCU 23, ANU 22, Macquarie 20, Sydney 19, JCU 18, La Trobe 14, UQ 12, Melbourne 10, Murdoch 8, others.
+- **Counting effect:** none. All 524 already count as linked. Fixing them makes 2027 fees and dates readable.
+- **S2L-X2 item 4** now covers the 512 actionable courses (524 less Canberra's 12).
+
+**One pattern, one correction route.** 241 of the faults are "bound to the handbook instead of the course's own international page": UWA 112, UNSW, WSU 41, Macquarie, Melbourne, Murdoch.
+- The existing reader rule `all.course_page_preference` can prefer the course page where both copies are stored. **No engine change is needed.**
+- It is a module setting. **COORD-S1 should give it one owner per provider** (fee or intake owner), in line with PC-V74-04 item 2. S2-Link proposes the bindings only.
+
+### Batch 4 · the 177 double degrees ([`S2-LINK-B4-CONJOINT.csv`](../2026-12-15/s2-link/S2-LINK-B4-CONJOINT.csv); rebuild script `b4_conjoint.py`)
+
+Every one of the 177 has a combined-degree title.
+
+| Class | Courses | First failed transition | Owner |
+|---|---:|---|---|
+| "Conjoint" outcome recorded while the link search is still **queued** | 96 | Outcome: two states for one course | S1-Build, **scope question** |
+| "Conjoint" outcome recorded while the link search has **found** a page | 27 | Same | S1-Build, **scope question** |
+| Layer 4 open, proposed or reopened (QUT 44, Torrens 3, Macquarie 1) | 48 | Waiting on a human decision | Layer 4 |
+| "Conjoint" recorded, search ended with none | 6 | Recorded outcome | COORD-S1 (exception, after its basis is checked) |
+
+- **Scope question for COORD-S1, then the Platform Admin.**
+  - The 123 "conjoint recorded while the search runs" cases are the same two-state fault as E1: Macquarie 27, Swinburne 26, Flinders 23, UNSW 15, RMIT 10, Sydney 10, others 12.
+  - PC-V74-20261215-02 approved Engine-V74-LinkStateReconciliation (implementation and PR only) for the **484 automatic no-page states**. It does **not** name conjoint states.
+  - **I propose adding the 123** to the same PR scope with the same rule: a found page stays a candidate until its identity is proved, and queued cases keep one explicit state. This is **not** approved by this record.
+- **Why conjoint is not the same as "no page":** many of these universities publish double-degree pages (Macquarie `doubledegree`, QUT and Swinburne combined-degree pages). Where a stored copy prints the course's own code, that page is a valid link. The "conjoint" outcome is an evidenced exception only where no such page exists.
+
+**Counts (cumulative, deduplicated by course, field and year):**
+- **Distinct keys checked:** 3,191 (the 177 double degrees were already counted in the pack; the register adds 159 new courses).
+- **Proposed bindings:** 1 (AUT 054670D, route outcome still owed). **Verified gains:** 0.
+- **Decisions waiting:** 1 (4 links), pending S1-Build's route confirmation.
+- **Scope question:** 1 (123 conjoint states).
+- Spend $0.
+
+**Next cursor `S2L-B5`:** the 402 courses with no candidate page ("search none"). I'll split them into non-award, double degree and research by title, and match them against the register's providers. S2L-X2 comes first if it lands.
