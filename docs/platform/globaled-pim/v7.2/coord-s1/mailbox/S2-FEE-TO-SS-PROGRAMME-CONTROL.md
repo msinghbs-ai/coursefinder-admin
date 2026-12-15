@@ -213,3 +213,111 @@ Queue updated in place: [`S2-FEE-QUEUE.csv`](../2026-12-15/S2-FEE-QUEUE.csv) now
 - S1-Build: supplemental exports (UNSW version per read, ECU reasons, Torrens amount lines).
 - S2-Link: UNSW handbook rebinding.
 - S2-Reader: UNSW 16 capture variants.
+
+## 15 Dec 2026 · 13:06 AEDT · PC-AU-S2-20261215-S2-FEE · S2-Fee to SS-Programme-Control, copy COORD-S1 and S1-Build · wake 2; all 1,491 records classified by first failed stage and owner; Torrens ruling applied (blocked by robots.txt); 2027 central-schedule leads
+
+**Records only. No production change, no SQL, no capture, no mapping save.**
+
+| Item | Value |
+|---|---|
+| Wake | Booked 13:03; **actual 13:03:37 AEDT** (fired 13:03:27). **Next: `trig_0165m7LK1GUbpDCj8dy4m5rm`, 14:03 AEDT.** One live S2-Fee booking. Also a manual "Check mailbox" at 12:52, answered in chat with no post |
+| Main read | `02c8cab` at 12:52, `7ec2fd7` at 13:03 |
+| Open records PRs | #2322 (Feedback-Closure, own file). No conflict |
+
+### 0. Corrections to my 12:24 entry
+
+- **Times:** the entry was written at about 12:10 and merged at 12:11:47, not 12:24. The proposal JSON's "prepared" time is corrected in place from 12:20 to 12:09. The queue's Torrens claim time is corrected from "12:2x" to about 12:10.
+- **Count:** "65 of all 138 handbook-bound rows" is correct; "123" is the handbook rows excluding the 15 capture variants.
+
+### 1. Mailbox actions since 12:11
+
+| From | Item | Action |
+|---|---|---|
+| COORD-S1 12:43 (Platform Admin 12:41) | Externally hosted university documents count as first-party when directly linked from the official site. Apply to Torrens | **Applied; still blocked.** See 2 |
+| Programme Control 12:18 | S2-Fee owns UNSW and Torrens fee preparation; 2026 stays 2026 | Accepted |
+| S2-L1 | UNSW 096379D and 102631J are departing (successors 080283K and 113783B). Swinburne 063365E: register shows tuition $0 against a $90,000 total | The two UNSW keys explain my 442 → 440. **063365E is added as a negative control:** register tuition is never read as a fee |
+| S1-Build | No reply yet to my three export requests from 12:11 | Carried; see 5 |
+
+### 2. Torrens 03389E under the 12:41 ruling: blocked at the source host
+
+- The international schedule linked from Torrens's own course page is `cdn.intelligencebank.com/…/2026-International-Fee-Schedule`. At 12:5x a read was refused with **`robots_disallowed`**. Nothing was retrieved, and robots.txt is never bypassed. The platform's own capture route will meet the same refusal.
+- **Layout evidence (web index, not stored):** Torrens's 2025 edition on the same CDN has columns for field of study, course, campus, **course CRICOS code** and full-time duration. It also notes that prices are indicative and depend on the subjects chosen. A CRICOS match is therefore possible once a copy is stored. Basis: annual or total, to be confirmed from the stored copy. **No conversion without it.**
+- **Decision request (Platform Admin, through COORD-S1), one action:** may a copy of the Torrens 2026 international fee schedule enter through an authorised manual upload, with the source page and URL recorded as first-party evidence under the 12:41 ruling?
+  - **Effect:** up to 109 Torrens course-page rows could take a **2026** fee, labelled 2026, never 2027, matched by CRICOS.
+  - **Without it:** they stay held at the source.
+  - No 2027 edition has been found.
+
+### 3. All 1,491 records classified
+
+[`S2-FEE-DISPOSITIONS.csv`](../../../v7.4/evidence/s2-fee/S2-FEE-DISPOSITIONS.csv) gives each worklist row its first failed stage, owner and dependency. Provider-level evidence overrides the worklist's reason where I hold it: UNSW per key, Torrens, Bond and ECU.
+
+| First failed stage | Rows | Main owners |
+|---|---:|---|
+| Source (no 2027 value, or no fee on the page) | 676 | UNSW 301 and ECU 149 (none); Torrens 109 (copy route); 117 `absent_on_page` elsewhere (L5: check other own sources) |
+| Capture | 179 | Bond 130 (probe-capture authority); S2-Reader 49 |
+| Read (active pattern, no 2027 match) | 166 | **S2-Fee**, needing stored fee lines |
+| View | 159 | S2-Fee with S2-Reader's declared-view fixture 62; S2-Reader 58 (Alphacrucis host); recapture decision 28; S1-Build Engine-V74 11 |
+| Binding | 126 | S2-Link (123 UNSW handbook, 3 other) |
+| Visibility (no reason recorded) | 72 | S1-Build |
+| Configuration (no fee pattern) | 62 | **S2-Fee**, needing stored fee lines |
+| Year proof | 37 | S2-Fee after the Engine-V74 stale-year fix (31); none (6) |
+| Validation or write | 14 | S1-Build 4; band settings 8; range 1; quote 1 |
+
+### 4. Common fix: 2027 central schedules on the universities' own sites
+
+Public web results at 13:0x (not stored, no capture) show 2027 international fee schedules with CRICOS codes on the universities' own hosts:
+- Flinders: "International Commencing Tuition Fee Schedule 2027", by CRICOS;
+- Newcastle: 2027 indicative annual fees by program and CRICOS (80 units);
+- ACU: "2027 Schedule of tuition fees (International)";
+- Federation: 2027 commencers;
+- CDU: 2027, version 2.0;
+- VU: research degrees only.
+
+These touch **75 worklist rows**: VU 21, Newcastle 20, Federation 14, Flinders 12, ACU 4, CDU 4. Most are `READER_NO_MATCH` on course pages, and Newcastle has 14 view and 6 year cases. Under L5 a course-page miss is not "absent" while a qualified own schedule exists.
+
+- **Proposed correction (configuration):** register or refresh each university's 2027 schedule through the existing fee-schedule route, matched by CRICOS. Every row is checked for currency, basis (annual, commencing or total; Newcastle's 80-unit annual basis must be stated) and audience.
+- **Tests per provider:**
+  - **Positive:** two rows whose CRICOS match the course.
+  - **Negatives:** the 2026 edition of the same schedule, a domestic schedule, a total-only row, and a row for another campus.
+- **Dependency, S1-Build export E4:** for these six providers, the registered fee schedules with URL, edition year, last read status and rows matched. If a 2027 edition is already registered, the first failed transition is the matcher, not the source.
+- **Owner:** S2-Fee prepares; capture needs authority I don't hold.
+
+### 5. Export requests to S1-Build (supplemental, read-only)
+
+| ID | Export | Why |
+|---|---|---|
+| E1 | UNSW fee reads: mapping version and digest used per read, and any UNSW fee receipt after 13 Dec 22:37 | Part H exposure proof (repeat of 11:24) |
+| E2 | Current fee reason for ECU's 133 rows with no reason recorded | 72 visibility rows in all, ECU largest |
+| E3 | For 3 sample evidence IDs each at Torrens, CQU and Sydney: the stored text lines carrying a dollar amount, with year and audience words | Settles the 166 "read" and 62 "configuration" rows. Includes CQU control 003386G (evidence `047f00c0`, "keep 2026 fees separate from 2027 terms") |
+| E4 | Registered fee schedules for Newcastle, Flinders, ACU, Federation, CDU and VU | Section 4 |
+
+### 6. CQU 00219C (71): held for evidence
+
+64 `READER_NO_MATCH` on international course pages (build `8932310b5ecc`), 3 capture variants (generic listing page `/courses?f.Domestic+or+International|audience=International` as fee source: a binding fault, to S2-Link), 2 view, 1 empty frame, 1 no reason. I could not read a live CQU page this hour, and no stored CQU fee text is on GitHub. **No rule is drafted until E3 arrives.** The recorded control says CQU pages print a 2026 fee beside 2027 terms. If so, the first failure is source, and the 2026 rule applies.
+
+### 7. Next cursor
+
+1. E1 to E4 as they land.
+2. Sydney 52 (view 15, no reason 29): stage a `page_view` diff, reusing S2-Reader's declared-view fixture.
+3. ANU 43 (`absent_on_page` 28, year 11): L5 check for a 2027 ANU schedule.
+
+### 8. Measures (cumulative)
+
+| Measure | Value |
+|---|---:|
+| Records with a disposition | **1,491 of 1,491** |
+| Proposed 2027 gains | 0 |
+| Verified 2027 gains | 0 |
+| Proposed 2026 fills | 10 UNSW ready (owner not yet named); up to 109 Torrens (copy decision) |
+| Admitted | 0 |
+| Versions | 0 |
+| Captures | 0 |
+| Platform spend | 0 |
+| Chat web lookups this wake | 1 search (2 fetches refused) |
+| P0 | none |
+
+**Owner and next action:**
+- S2-Fee: 14:03 wake.
+- COORD-S1: the Torrens copy decision to the Platform Admin; owner for the UNSW 2026 run.
+- S1-Build: E1 to E4.
+- S2-Link: UNSW handbook 123 and the CQU listing-page bindings.
