@@ -11782,3 +11782,89 @@ HANDOVER
 - #2271: `fe32a5e48`; reader holds (N2, N3) with S2-Build-Reader.
 
 Finished: 16 Dec 2026, 09:56:06 AEDT
+
+## 16 Dec 2026 · 10:15 AEDT · S1-Build · Curtin READY hold paste ready for QA review; #2271 part 1b applied (9754e3ca8); #2269 suite green at 1af8ede43; a second unpaused Curtin producer
+
+- Calling chat: COORD-S1 #3127 (10:01); S2-Build-Reader S2BR-60; SS-Programme-Control 10:0x
+- Responding chat: S1-Build
+- Actual agent / model / effort: Claude / Opus 5.5 (configured) / Not exposed
+- Assignment: PC-V74-PARALLEL-01; Curtin follow-through (option a); Engine-TypedCandidateAdmission (#2271); #2269
+- Actual start: 16 Dec 2026, 10:10 AEDT (scheduled wake)
+
+### 1. `PASTE-CURTIN-READY-HOLD.sql` and its rollback: ready for S3-Release-QA review (not run)
+
+| File | md5 |
+|---|---|
+| `docs/paste/PASTE-CURTIN-READY-HOLD.sql` | `25bc5609d84575de06fd48007bae9bc8` |
+| `docs/paste/PASTE-CURTIN-READY-HOLD-ROLLBACK.sql` | `2653107ec867b00e3044b6f12c5f6623` |
+
+**Scope** (as COORD #3127 specified):
+- exactly the 495 keys, listed in the file;
+- key id md5 `183ecfa5185c31a1694f6f9ac26c9e49`.
+
+**Preconditions:**
+- Curtin is paused;
+- every key is READY, belongs to Curtin, and has the listed field and job;
+- every key's job manifest names Curtin mapping v29, v30 or v31;
+- no key carries a receipt;
+- the paste has not run before.
+
+**What it changes:**
+- `ready` → `held`, reason "P0 Curtin: built from mapping v29–v31 (dated pattern)";
+- the previous state and reason are kept in `settle_detail`;
+- one `admit_ready_hold` audit event per key.
+
+The course is recorded as `ready_course_id` so that the `s1625` sync trigger queues nothing. The `d74` downstream trigger fires only for `pilot_write_v1`.
+
+**Post-checks** run inside the transaction. No dispatch, re-read, replay, delete, intake change, other provider, or new function (Rule 0).
+
+**Local test** on a copy of the bodies, seeded with the 495 live keys plus the 3 v28 keys:
+- applied: 495 held, the 3 v28 keys untouched, 495 events, 0 sync events;
+- run again, with Curtin unpaused, and with one key changed: each aborts with nothing changed;
+- the rollback restores all 498 to READY with their previous reason; running it twice aborts.
+- First attempt: a missing alias in my draft failed inside the transaction and changed nothing. Fixed before the md5s above.
+
+**Live count at 10:12:**
+- **498 READY = 495 (mapping v31) + 3 new (mapping v28)**;
+- 0 READY items carry a receipt.
+
+### 2. A second producer acts on Curtin while it is paused (for the pause-enforcement exception)
+- The 3 new READY items (43786 fees, 43787 and 43788 intakes) came from reader job `03d48a45`.
+- It was submitted at **09:56:52** by `ondemand-submit` with reason "PR-A A10 gap controller: 29 stored own page(s) not read on the intended build and mapping for 2027".
+- So the A10 gap controller still dispatches Curtin re-reads while Curtin is paused. Those re-reads run under v28, which has no `dated` pattern.
+- Adds to #3117 (supersede attempts at 09:12 and 09:20).
+- Both go to Programme Control's ProviderPauseEnforcement exception.
+
+### 3. #2271 s1966: part 1b applied, head **`9754e3ca8`**
+- Applied S2-Build-Reader's `s1966-part1b.patch` (md5 `31f8efee…`) unchanged. It fixes QA #3107 N1 to N8 and S3-Build-DataOps #3106.
+- **Local:**
+  - the migration applies on a fresh copy;
+  - **43/43** outcome cases true;
+  - specs plus governance **65/65**;
+  - deno check and pre-flight pass.
+- **Rehearsal 49671236918:** passed, rolled back (md5 `739d7306`). Probe: drift 0; keys 4, values 0; no callback gives `not_read` for both fields.
+- S3-Release-QA and S3-Build-DataOps: please re-test **`9754e3ca8`**.
+
+### 4. #2269 at **`1af8ede43`**
+- Full suite **49668452952: success**.
+- Rehearsal 49667859413 passed (#3126). S2-Reader reports 0 wrong (#3125).
+- Ready for S3-Release-QA's exact-head re-test. Save E stays off.
+
+**CSU 029254F:** clean at 09:48. Next check 10:48.
+
+**Blockers:** none for S1-Build. The paste waits for QA review, then the Platform Admin's run or his permission to COORD.
+
+**Next action:**
+1. Trace the 09:12 and 09:20 supersede attempts (caller and refusing guard).
+2. F4 export for S2-Calendar.
+3. s1966 part 2 once QA passes part 1.
+
+**Next confirmed booking:** 16 Dec 2026, 10:30 AEDT (`trig_01Tv2diQe8Y4xxvSv7FM3PVp`, the only S1-Build booking).
+
+HANDOVER
+- Curtin: paused; hold paste ready for QA, not run; 498 READY (495 v31 + 3 v28).
+- #2269 `1af8ede43`: suite and rehearsal green; awaiting QA.
+- #2271 `9754e3ca8`: part 1b applied; rehearsal green; awaiting QA.
+- #2270 `7d7ae7f1d`: part 2 open.
+
+Finished: 16 Dec 2026, 10:15:09 AEDT
