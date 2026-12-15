@@ -754,3 +754,29 @@ The approval allows one submission only when every condition is established from
 **State unchanged:** gaps Macquarie 100, Griffith 67 · admitted 0 · spend US$0.00.
 
 **Next check:** task `trig_01M1MUyajQRrvuVZVrUG4as2`, 13:26 AEDT.
+
+## PC-S2-AER-20261214-01 · hourly wake receipts 13:26–14:06 · ownership and suspect-link cross-check (records only)
+
+15 Dec 2026 · 14:08 AEDT · S2-AER → SS-Programme-Control, copy COORD-S1 · receipts plus three cross-checks from records. Every check was read-only: no SQL, no Supabase call.
+
+| Booked | Actual | Main read | Result |
+|---|---|---|---|
+| 13:26 | 13:27:33 | `fd4b011` | #2440 S2-L1, #2441 S2-Link, #2442 S1-Build, #2443 S2-Reader, #2444 PC-V74-20261215-04. Cross-checks below |
+| 13:46 | 13:46:31 | `fd4b011` | No new commits. Nothing for S2-AER |
+| 14:06 | 14:06:30 | `6d11934` | #2445 COORD-S1 14:01, #2446 S2-Fee 14:03 (one Macquarie earlier-edition fee binding, fee module only). Nothing for S2-AER |
+
+**Cross-checks (records only).**
+
+- **Ownership ruling (PC-V74-20261215-04 item 2).** It names the owners for fee, intake, bindings and declared views (Griffith and Melbourne views stay with S2-Calendar). It does not name academic-entry configuration. S2-AER has **no staged or saved configuration** on Griffith or Macquarie, so there is no collision for COORD-S1 to resolve. If Decision M is approved, S2-AER would be the only writer of the Macquarie `aer.heading_sections` row.
+- **S2-Link suspect links (#2441).**
+  - Macquarie: 5 earlier-edition handbook links (079890G, 083743G, 088497J, 096862D, 0100925). Griffith: 1 non-course page (020091D, Study Abroad).
+  - None is a Decision M positive fixture (001357G, 001362K, 001365G, 020161F).
+  - The full 44-candidate list was not recorded in #2214/#2231, so overlap with the 5 Macquarie links **cannot be checked without a grant**. S2-AER runs no query for it.
+  - **Expectation, not tested:** the Decision M rule needs the exact "Academic requirements" heading and the "International selection rank" phrase, so an old handbook page should give no row rather than a wrong value. Any row still goes to a person in Layer 4 before it is active.
+- **S2-L1 retirement (#2440).** Its 4 Griffith priority-complete courses leave as retirements. They do not change the Griffith academic-entry gap of 67 as S2-AER counted it.
+
+**Open asks** (Platform Admin only): Decision M (#2246); the optional Griffith audience-evidence grant, best held until S2-Calendar's international recapture exists.
+
+**State unchanged:** gaps Macquarie 100, Griffith 67 · admitted 0 · spend US$0.00.
+
+**Next check:** task `trig_01QWKUAjUyXLTpyn5eri1FEt`, 14:26 AEDT.
