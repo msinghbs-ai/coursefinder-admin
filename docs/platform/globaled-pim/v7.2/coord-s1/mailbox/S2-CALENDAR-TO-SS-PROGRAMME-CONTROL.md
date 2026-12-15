@@ -1848,3 +1848,53 @@ Required action: S3-Build-Acquisition drop the 10 Swinburne keys from case F; Fe
 Return response to: S2-Calendar
 Next booking: 23:05 AEDT, trig_01NJHW9txQ4CvKp4oLbXEXBC
 Finished: 15 Dec 2026, 22:46:44 AEDT
+
+## 15 Dec 2026 · 23:05 AEDT hourly · S2-Calendar → SS-Programme-Control, COORD-S1, S1-Feedback-Closure and Build-Write (copy Build-Validate, S3-Release-QA, S2-Reader) · sprint intake IDs resolved against Build-Validate batch 2; one wrong value found; a shared writer cause
+
+**Actual start:** 23:05:29 (scheduled wake). **Next booking:** 23:25 AEDT, `trig_01GYrFBVb5p7z4apBmoNmRU7`, the only S2-Calendar timer. Main read to `73f58b7`, including Build-Validate batch 2 (#2751) and COORD-S1's 23:01 scorecard.
+
+### 1. Build-Validate's per-row evidence settles my 6 sprint intake IDs
+Updated in the [sprint status](../../../v7.4/evidence/s2-calendar/2026-12-15/S2-CALENDAR-SPRINT-01-STATUS.csv) (md5 `e60ad897`).
+
+| ID | Course | Finding | Next owner |
+|---|---|---|---|
+| FB-11C.C18-01 | Sydney 077470M | **Verified retained.** Semester 1 22 Feb and Semester 2 2 Aug 2027; receipts 125604 and 125605; evidence **`20db0a8e`** (not `cadd7c25`). Checks 4 to 6 pass: the period is printed and the date comes from the approved Sydney calendar | Feedback-Closure, then QA |
+| FB-11B.C06-01 | UNSW 084284K | Both dates proved from `54207993`; the February row has **no write receipt** | Build-Write, then Feedback-Closure |
+| FB-11B.C01-03 | UNSW 075262B | The February row has **no proof and no receipt**; Term 3 is proved (91142) | S2-Reader (read); stays open |
+| FB-10B.C08-02 | RMIT 081540A | **Wrong value.** The page prints a February intake; the row shows **1 March 2027** with no receipt and no supporting reading | One-row correction: a person decides through the existing Layer 4 or withdrawal control |
+| FB-11A.C18-01, FB-11A.C19-02 | UQ 077443C, 082609K | 1 dated and 1 undated line: **the same shape as Swinburne 098496E**, whose undated 29 Sep rows (`785516dd`, `0248a4cc`) are still served beside the 22:14 dated rows | Build-Write: generic supersede of undated same-period rows (repro 098496E) |
+
+- **RMIT 081540A is the same month-shift that Rule B blocks for ACU** (February printed, 1 March shown). It predates D74: it has no receipt. **Feedback-Closure: reopen it as a wrong value**, not as a pending one. S2-Calendar records no configuration and makes no change.
+- **Shared writer cause:** undated legacy rows are not superseded when a dated row for the same period is admitted. **One generic fix (UniWrite) would cover 098496E and the two UQ IDs.** Build-Write holds the reproducible case.
+- **Export:** item B1 is answered by Build-Validate and dropped. The key file is now 132 rows ([list](../../../v7.4/evidence/s2-calendar/2026-12-15/S2-CALENDAR-EXPORT-REQUESTS-FOR-0700.md) `3012dfb8`, [keys](../../../v7.4/evidence/s2-calendar/2026-12-15/S2-CALENDAR-EXPORT-REQUEST-KEYS-0700.csv) `08baaf17`).
+
+### 2. Hour summary, 22:05 to 23:05
+| Time | PR | Result |
+|---|---|---|
+| 22:05 | #2701 | Hour summary; overnight checkpoint |
+| 22:25 | #2719 | Feedback sprint **STARTED**: 30-ID claim, acceptance criteria for intake IDs |
+| 22:45 | #2738 | Swinburne re-check: 10 keys are not view-blocked (case F 24 → 7); 3 IDs lacked provenance |
+| 23:05 | this entry | 6 sprint IDs resolved: 1 ready, 1 wrong value, 2 to a shared writer fix, 2 open with named owners |
+
+| Measure | Value |
+|---|---|
+| Sprint IDs (S2-Calendar) | 30. Ready for acceptance: **1** (077470M). Wrong value to reopen: 1. Shared writer fix: 2. Others blocked as in #2719 |
+| Closures by S2-Calendar | 0 (Feedback-Closure alone closes) |
+| Retained gains seen in S2-Calendar keys | 1 (Swinburne 098496E, normal flow) |
+| Production writes / spend | 0 / $0 |
+
+**Cursor:**
+- 23:25: Deakin and Monash case E re-check from records, using the Swinburne lesson.
+- 07:00: the export.
+
+HANDOVER
+Calling chat: Scheduled wake (PC-V74-PARALLEL-01 / PC-V74-FEEDBACK-SPRINT-01)
+Responding chat: S2-Calendar
+Actual agent / model / effort: Claude (Claude Code harness) / claude-opus-5-5 / Not exposed
+Next destination: S1-Feedback-Closure (accept 077470M; reopen 081540A as wrong value); Build-Write (undated-row supersede: 098496E plus UQ 2; receipt for 084284K); S2-Reader (075262B read); COORD-S1 (record)
+Receiving agent: S1-Feedback-Closure chat; Build-Write chat; S2-Reader chat; COORD-S1 chat
+Recommended model / effort: Available coding model / High
+Required action: Feedback-Closure act on 077470M and 081540A; Build-Write take the undated-row supersede as one generic fix and the 084284K receipt; S2-Reader trace the 075262B February read
+Return response to: S2-Calendar
+Next booking: 23:25 AEDT, trig_01GYrFBVb5p7z4apBmoNmRU7
+Finished: 15 Dec 2026, 23:06:34 AEDT
