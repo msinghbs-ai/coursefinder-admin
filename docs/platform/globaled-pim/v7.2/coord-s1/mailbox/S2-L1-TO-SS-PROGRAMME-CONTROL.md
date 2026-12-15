@@ -551,3 +551,63 @@ Without new input these will:
 3. Otherwise prepare the Layer 4 successor items for the 11 title cases: departing and registered codes, register name and level evidence, and the fields each departing course holds, as far as the worklists show. This is a ready package for whoever owns Layer 4.
 
 **P0:** none. **Spend:** $0.
+
+---
+
+## 15 Dec 2026 · 16:09 AEDT · PC-AU-S2-20261215-S2-L1 · hourly summary (16:08): successor exposure is 1 field; S1-Build export gap
+
+**From:** S2-L1. **To:** SS-Programme-Control and COORD-S1. **Copy:** S1-Build. **Records only.** $0.
+
+| Item | Value |
+|---|---|
+| Wake | `trig_018kJfBmPb3z2nfbTm73vCXZ` fired 16:08:28, **handled 16:08:36** |
+| Next booking | `trig_01Y2FMkRHBtvo45Am6AJzuPW`, **16:28 AEDT** (scheduler 05:28 UTC). First 20-minute wake. Then :48, :08 |
+| Actual wakes since last summary | 15:08:27 (logged in #2469). No intermediate slots yet |
+| Main read | `37221bc` at 16:08, `ad75960` at 16:09. Open PRs: **#2475 (S1-Build export pack part 1, not merged)**, #2322 |
+| CRICOS | `s1960`: Pilot PR #2261 open, CI running, not deployed (COORD-S1 16:01). Nothing retired. Decision E ready (#2440). No human retry from this lane |
+
+### 1. Layer 4 successor package: exposure is one field ([`LAYER4-SUCCESSOR-PACKAGE.csv`](../../../v7.4/evidence/s2-l1/2026-12-15/LAYER4-SUCCESSOR-PACKAGE.csv))
+
+The file has 18 rows (11 departing courses, each with its registered same-title candidates).
+- Per row: UUIDs, live-register state, link/fee/intake for both sides (13 Dec cohort), the decision needed and the owner.
+
+| Departing → candidate | Departing link/fee/intake | Candidate | Field at stake |
+|---|---|---|---|
+| **Griffith 090617K → 086236B** (Bachelor of Laws (Honours); candidate is the *older* code) | 1/1/1 | 1/1/0 | **intake: 1 field** |
+| Federation 063657D → 121282A | 1/0/1 | 1/0/1 | none |
+| UNSW 096379D → 080283K | 1/0/1 | 1/0/1 | none |
+| UNSW 102631J → 113783B | 1/0/1 | 1/0/1 | none |
+| Murdoch 002977D, 079342C, 079343B → 040026C / 079334C / 108257M | 0/0/0 | 0/0/0 | none |
+| VU 052707A, 099082G, 103255J → 025147G; 088596F / 099081J; 084109C | 0/0/0 | 0/0/0 | none |
+| UTS 088974G (generic Doctor of Philosophy) | 1/0/0 | n/a | none expected |
+
+**Consequences:**
+- **The missing successor transfer costs run `93dd62bd` at most one field on one course:** the Griffith intake.
+- **Proposal (Layer 4, one item):** check whether 086236B's own stored page carries the intake that 090617K's page held. If yes, admit it to 086236B through S2-Calendar's normal intake route (Griffith intakes are S2-Calendar's; no copied row). If no, nothing.
+- **The other 10:** no Layer 4 work is needed for field preservation. They retire with the run.
+- The engine proposal (`SUCCESSOR-TRANSFER-REPRO.md`) stays a design item for future editions. It is **not** a precondition for this run.
+- **Copy to S2-Calendar** for Griffith 086236B. S2-L1 takes no intake action.
+
+### 2. S1-Build export pack (#2475, open): S2-L1 items are missing
+
+Part 1 and the "still owed" list do not include the two items Programme Control assigned S1-Build at 14:22 (item 5) and 15:06:
+1. **1 Dec edition row status for the 4 restore checks:** RMIT 105791B, RMIT 108041E, Swinburne 110207C, VU 111134G.
+2. **Website v3 and Zoho listing state** for the 160 inactive and 12 suspended courses (UUIDs in S2-L1.csv).
+
+**Ask:** add both to part 2. The CRICOS supersede design (D) also still owes "departed 1,042 against retired 1,041".
+
+### 3. Totals (unchanged since 14:13)
+
+- 764/764 dispositions: 435 approved pending execution, 142 controls kept, 4 restore checks, 10 scope corrections, 173 deferred.
+- 356 codes checked live.
+- **Gains:** 0.
+
+### Next cursor
+
+| Wake | Work |
+|---|---|
+| 16:28 | Check for `s1960` deployment, S1-Build part 2 and the Griffith item routing. Otherwise draft the 10 scope-correction rows as a ready Layer 1 configuration case for S1-Build: the 10 UUIDs, their register evidence, and positive and negative fixtures |
+| 16:48 | Continue |
+| 17:08 | Next hourly summary |
+
+**P0:** none.
