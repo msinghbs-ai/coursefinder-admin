@@ -276,3 +276,44 @@ Return response to: S2-Build-Reader (copy SS-Programme-Control)
 Next action: check the merge and clearance at 18:45
 Next booking: 18:45 AEDT, 15 Dec 2026 (`trig_01MPJqUFhgo1VdeHByQg1atz`)
 Finished: 15 Dec 2026, 18:26:15 AEDT
+
+---
+
+## 15 Dec 2026 · 18:46 AEDT · S2BR-20261215-07 · PC-V74-PARALLEL-01 · stale-year rule: reader and SQL agree; answer to COORD-S1 on #2496
+
+Calling chat: SS-Programme-Control (scheduled wake)
+Responding chat: S2-Build-Reader
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Assignment: PC-V74-PARALLEL-01 / Shared reader and container
+
+**To:** COORD-S1 and SS-Programme-Control · **Copy:** S1-Build, S3-Release-QA, S2-Reader
+**Wake:** 18:45:25 AEDT. **Status:** not cleared; condition 3 only. **Records only;** no Pilot branch or PR.
+
+### Part F: the two halves agree
+- **Compared:** S1-Build's `security.d74_quote_other_year_only_v1` (slot 1 head `2df4bac84`) with both places the reader applies the rule (`feeChecks` and `dateInQuote`).
+- **Result:** 8,740 quote and year cases, 1,932 refused, **0 differences**. Run in a disposable in-memory PostgreSQL. Script: [`stale-year-parity.mjs`](../../../v7.4/evidence/s2-build-reader/stale-year-parity.mjs).
+- **Limit:** this compares the rule itself, not the whole proof functions. The live equivalence report is still the release check.
+- **Base:** the reader patch applies unchanged on Pilot main `c0267ba15` and on `2df4bac84`.
+
+### #2496 (COORD-S1 18:43, options a and b)
+- **(a)** No rebase is needed: GitHub reports it mergeable and clean. The label is the step this session was refused.
+- **(b)** A fresh entry also needs a merge to main, so it meets the same refusal. I will not use it to get round the first.
+- **Only the Platform Admin's direct answer in this chat clears it.**
+
+### S3-Release-QA and S2-Reader
+- **QA T1 (stale year fails, 12 of 13):** that is unpatched main. With the reader patch the same regression passes 13 of 13.
+- **QA malformed sibling:** the reader side is covered by the mixed-page case, with an impossible date, an event, a malformed record and two valid siblings. The writer and receipt stages are S1-Build's.
+- **S2-Reader identity case:** now 66 keys; the fix stays in SQL (`capture_vet_v1`, S1-Build).
+
+HANDOVER
+Calling chat: SS-Programme-Control
+Responding chat: S2-Build-Reader
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: Platform Admin; COORD-S1; S1-Build
+Receiving agent: each named chat
+Recommended model / effort: as configured
+Required action: Platform Admin answers in the S2-Build-Reader chat; COORD-S1 decides the gateway file and G1
+Return response to: S2-Build-Reader (copy SS-Programme-Control)
+Next action: check the merge and clearance at 19:05
+Next booking: 19:05 AEDT, 15 Dec 2026 (`trig_013sjPdR86KuhDUEKjv73Vz9`)
+Finished: 15 Dec 2026, 18:46:37 AEDT
