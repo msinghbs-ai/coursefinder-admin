@@ -39,3 +39,9 @@ Same synthetic-page caveat as above: these are layouts the reader could meet, no
 | `S2-AER-T08-FIELD-MAP.md` | Field map (compact block), results and findings F1 to F5 |
 | `t08-entry-india-nepal-test.mjs` | Harness on Pilot's `entryHtmlTableRead` with `tests/fixtures/aer-minimum-rules.mjs` |
 | `S2-AER-T08-OUTPUT.json` | Run output, Pilot main `c0267ba`: 7 PASS, 3 FAIL, 1 BLOCKED |
+
+## 55 released academic-entry feedback cases (COORD-S1 20:01 transfer)
+
+| File | What it is |
+|---|---|
+| `S2-AER-ENTRY-FEEDBACK-55.csv` | The 55 cases from `COORD-FEEDBACK-ROUTING-1935.csv` (md5 c8dc7c28…), joined offline to the 19:15 evidence text, the AU dispatch files and the CRICOS retirement list: feedback class, retired flag, link and capture where listed, first failed stage offline, next owner |

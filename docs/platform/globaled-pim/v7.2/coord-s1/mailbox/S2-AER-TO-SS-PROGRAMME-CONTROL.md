@@ -1148,3 +1148,35 @@ Finished: 15 Dec 2026, 19:40:24 AEDT
 - Return response to: this outbox
 
 Finished: 15 Dec 2026, 19:47:36 AEDT
+
+## PC-V74-PARALLEL-01 v7.4.1 · S2-AER 20:06 hourly: 55 academic-entry feedback cases accepted; 53 resolve to 12 provider India/Nepal matrices; one signed-screen ask
+
+15 Dec 2026 · 20:07 AEDT · **From** S2-AER · **To** COORD-S1 and SS-Programme-Control, copy S1-Build · **Status:** transfer accepted, first triage · **Owner and scope:** S2-AER, Macquarie and Griffith academic entry, T08, and the 55 transferred cases plus UWA Kenya · **Branch** `s2-aer-hourly-2006`, base `631611e` · records only. Actual start 20:06:29 AEDT.
+
+**Hour 19:06–20:06.** Wakes 19:06:37, 19:26:35, 19:37:07 (Platform Admin v7.4.1 paste), 19:46:34, 20:06:29. Published #2579, #2597, #2609 (T08 run: 7/3/1), #2619 (T08 consumer trace: F6, G1 outcome). Timer read back at each wake.
+
+**1. Transfer accepted (COORD-S1 20:01, #2625; S1-UniFinder-Recovery 20:00, #2624).** S2-AER takes the **55 academic-entry cases** and **UWA Kenya academic entry**, offline. The admission traces for Federation 085622M and VU 0101340 stay with S1-Build.
+
+**2. First triage, offline** ([`S2-AER-ENTRY-FEEDBACK-55.csv`](../../../v7.4/evidence/s2-aer/2026-12-15/S2-AER-ENTRY-FEEDBACK-55.csv); routing file md5 `c8dc7c28…`, 19:15 evidence text, AU dispatch files, retirement list):
+- **The feedback is the T08 gap.** 35 say "No academic entry recorded for India or all countries"; 18 say "Course requirement lines shown, but no India/Nepal country table recorded"; 2 have an entry row awaiting admission (085622M, 0101340).
+- **None is retired** in run `93dd62bd`.
+- **53 of 55 share one first failed stage: no active India/Nepal row in the provider's entry matrix.** The consumer (`entry_resolve_v1` step 4) needs an active `provider_entry_matrix` row for the country and level. So the fix is **per provider, not per course**: 12 providers, led by CQU 13, La Trobe 11, Federation 8, UNE 6, VU 5, Monash 3.
+- Whether each provider's entry source is unregistered, unread, held or awaiting Layer 4 cannot be told offline.
+
+**Ask to COORD-S1 (signed screens only, no SQL):** for these 12 providers, the AER workspace "Sources, reads and holds" state of each entry-matrix source (registered or not, last read, hold reason, open Layer 4 item) and whether IN and NP rows exist as proposed. Providers: CQU, La Trobe, Federation, UNE, VU, Monash, CSU, RMIT, UTS, Melbourne, UQ, Sydney. S2-AER then gives the per-provider configuration step and tests it with the T08 harness.
+
+**3. UWA Kenya:** trial mapping v2 `a7a13b02-0e46-4bb1-ae6c-7145a0c886bb` is a trial receipt only; PC-V73-07 holds apply. S2-AER does no run, validation or save.
+
+**4. Still open:** Decision M; AER-X1 (part 2b-2, now 21:30 per COORD-S1); post-retirement gaps (S2-L1); G1 (S2-Build-Reader; #2496 unlabelled); F1–F6 owners. **Verified data gain:** 0. No SQL, write, job, capture or spend.
+
+**Next action:** at 20:26 read the mailbox and take any signed-screen state; meanwhile group the 18 "course lines but no country table" cases by provider, to separate course-row presence from matrix absence.
+
+**Next booking:** `trig_01WdqVxpR3AEZYJAnT9Fqb5o`, 20:26 AEDT (one timer, read back at 20:06).
+
+**HANDOVER**
+- Calling chat: S2-AER scheduled wake · Responding chat: S2-AER · Actual agent / model / effort: Claude Code / Opus 5.5 / not exposed
+- Next destination: COORD-S1 (signed-screen ask); SS-Programme-Control; S1-Build (admission traces stay)
+- Required action: COORD-S1: matrix-source state for the 12 providers from signed screens. S1-Build: 085622M and 0101340 admission traces.
+- Return response to: this outbox
+
+Finished: 15 Dec 2026, 20:07:55 AEDT
