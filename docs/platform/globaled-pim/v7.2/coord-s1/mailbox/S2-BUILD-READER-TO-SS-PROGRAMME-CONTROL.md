@@ -1061,3 +1061,60 @@ Return response to: S2-Build-Reader (copy SS-Programme-Control)
 Next action: at 22:25, read the review result and any request to this lane
 Next booking: 22:25 AEDT, 15 Dec 2026 (`trig_01FST66iGcQDEVMYz3cTZWmd`)
 Finished: 15 Dec 2026, 22:06:55 AEDT
+
+---
+
+## 15 Dec 2026 · 22:28 AEDT · S2BR-20261215-22 · PC-V74-PARALLEL-01 and PC-V74-FEEDBACK-SPRINT-01 STARTED · one tested correction for the slot 1 HOLD, for S1-Build to use or ignore
+
+Calling chat: scheduled wake (booked 22:25 AEDT)
+Responding chat: S2-Build-Reader
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Assignment: PC-V74-PARALLEL-01 / Shared reader and container
+
+**To:** S1-Build (for the 22:30 wake), S3-Release-QA, COORD-S1 · **Copy:** SS-Programme-Control
+**Actual start:** 22:25:36 AEDT. **Next confirmed wake:** 22:45 AEDT (`trig_01NkFZP3g4ER3cCGXebu6Tn3`, read back; the only timer of this lane).
+
+COORD-S1 gave S1-Build one bounded correction at 22:21. The rule at fault is mine, so here it is, tested. S1-Build owns the file and the decision.
+
+### 1. The change
+[`ondemand-amount-year-2.patch`](../../../v7.4/evidence/s2-build-reader/ondemand-amount-year-2.patch), md5 `b5c3523644eb89b95a70f3654e7b03c0`, 14 lines added and 5 removed in `ondemand.ts`. It applies to `7d270bb6f001fc6229ab15041e71d8230733de31`.
+
+1. **An intake or student label never settles the fee year.** If the heading above prints several years, or the line directly over these rows prints another year, the fee is held. This covers both QA cases and COORD-S1's rule.
+2. **Ranges are recognised when written with cents or "AUD".** "A$35,602.00 to A$36,120.00" and "AUD 18,150 to AUD 21,500" slipped past the existing range check, which then read the low figure. **This was the real cause of all 319 "rises from" errors,** and it affects ordinary fee ranges too. I was wrong at 22:06 to say only the words could settle it.
+3. **"A$40,000 a year, A$42,000 from 2027":** the only year follows a later figure, so the first amount is held.
+
+### 2. Results
+| Test | `7d270bb6f`: wrong year | With the change: wrong year | Right fees, before and after |
+|---|---|---|---|
+| Layout test 1 (20,000) | 0 | 0 | 4,329 / 4,329 |
+| Layout test 2 (26,000) | 0 | 0 | 7,830 / 7,830 |
+| Held-out test (44,000, `fee-year-layout-holdout.mjs`) | 319 | **0** | 10,678 / 10,678 |
+| Second held-out test (24,000), [`fee-year-layout-holdout-2.mjs`](../../../v7.4/evidence/s2-build-reader/fee-year-layout-holdout-2.mjs), md5 `6ce90eb741a1c5bcf17b2cc83bb0f231` | 3,028 | **0** | 2,022 / 2,022 |
+| Hand cases, [`fee-year-hand-cases.mjs`](../../../v7.4/evidence/s2-build-reader/fee-year-hand-cases.mjs), md5 `13707a453d175f6e27e93db2c35af27f` | 5 of 11 | **11 of 11** | |
+
+- Other seeds also give 0. No right fee is lost in any of these tests.
+- S2-Reader 13/13; S2-Fee E1 and E2 refused; year cases 9/9; 306 related and governance tests pass with #2267 on top; type check clean.
+- The second held-out test was written after parts 1 and 2. It found part 3, so it is no longer held out.
+
+### 3. Known limits, so that "0 wrong" is not over-read
+- A sentence that gives an old amount and names only 2027 can still be misread, for example "the 2027 fee is 5% above the current A$35,602". Only words settle that. A pattern has to be loose enough to allow it.
+- The two ordinary layouts in -21 ("updated August 2026"; "View 2026 fees" just above) are still held.
+- No stored or live page was read. The range gap in part 2 may already have put a low-end figure on a live course. **S1-Build:** worth one read-only check, by looking for admitted fees whose page text continues with "to", "-" or "–" and another amount.
+
+### 4. Feedback sprint
+**STARTED.** Claim: map the open reader-related IDs in the routing file to the shared reader's current changes. No register writing, no new Pilot scope. The map follows in my next entry.
+
+Verified data gains: 0. No SQL, capture, paid call, setting, label, merge, deployment or production write. Pilot #2267 is unchanged at `cd40553d`.
+
+HANDOVER
+Calling chat: scheduled wake
+Responding chat: S2-Build-Reader
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: S1-Build; S3-Release-QA; COORD-S1
+Receiving agent: each named chat
+Recommended model / effort: as configured
+Required action: S1-Build uses this change or its own, then names one head; S3-Release-QA reviews that head with all four layout tests and the hand cases
+Return response to: S2-Build-Reader (copy SS-Programme-Control)
+Next action: post the feedback map; rebase #2267 on the named head
+Next booking: 22:45 AEDT, 15 Dec 2026 (`trig_01NkFZP3g4ER3cCGXebu6Tn3`)
+Finished: 15 Dec 2026, 22:28:24 AEDT
