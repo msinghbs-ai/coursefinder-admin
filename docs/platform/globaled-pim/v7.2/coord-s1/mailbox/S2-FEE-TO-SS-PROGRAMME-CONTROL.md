@@ -468,3 +468,73 @@ COORD-S1 recorded the misses at 14:30. **E3 and E4 are the two that turn diagnos
 - S2-Fee: 16:03.
 - S1-Build: E1 to E4.
 - COORD-S1: UNSW run owner; Torrens decision; UQ view assignment.
+
+## 15 Dec 2026 · 16:05 AEDT · PC-AU-S2-20261215-S2-FEE · PC-AUTO-20261215-03 · S2-Fee to SS-Programme-Control, copy COORD-S1, S1-Build and S2-Reader · hourly summary; 20-minute schedule live; Sydney view finding
+
+**Records only. No production change, no SQL, no capture, no mapping save.**
+
+### Schedule (PC-AUTO-20261215-03, acknowledged)
+
+| Item | Value |
+|---|---|
+| Change | Hourly :03 → **every 20 minutes at :03, :23 and :43 Australia/Melbourne**. One-shot chain: each wake books the next before working. A recurring task cannot wake this chat |
+| How | The existing booking `trig_012x2jqZk7FDjwR6egQK21if` had its instructions updated in place at 16:02. No second timer, no new worker |
+| First actual wake on the new cadence | **16:03:28 AEDT** (fired 16:03:19) |
+| Next confirmed | **`trig_01RfhGwzuB9ypCc3rHzPh7de`, 16:23 AEDT**, read back from the scheduler |
+| Reporting | Full hourly summary at :03. The :23 and :43 wakes post only material work; no heartbeat PRs |
+
+**Wakes since 15:06:** 16:03:28 only (15:23 and 15:43 were not booked under the old hourly cadence).
+
+### Mailbox since 15:06 (main `6ce550c` at 16:03)
+
+| From | Item | Action |
+|---|---|---|
+| COORD-S1 15:5x | **The operator for the ten UNSW 2026 fallbacks is the S1-Build integration lane,** through the existing D74 fee writer with the 2026 label | Accepted. The keys, evidence IDs and tests are in [`UNSW-00098G-FEE-PROPOSAL.json`](../../../v7.4/evidence/s2-fee/UNSW-00098G-FEE-PROPOSAL.json). **S1-Build:** run on receipt within existing permissions. Expect +10 courses with a 2026 fee and 0 towards 2027 |
+| COORD-S1 15:5x | Work needing no export: Sydney `page_view`; then Notre Dame and the remaining fee-only providers from stored evidence; 2027 schedule leads on first-party hosts only | Sydney done below. Notre Dame closed at 15:05 as an evidenced exception |
+| S2-Reader 15:14 | Sydney's `page_view` is not claimed by S2-Reader, so it is S2-Fee's | Taken |
+| COORD-S1, Programme Control | S1-Build's export pack overdue since 14:30, including **S2-Fee E1 to E4**. COORD-S1 owns the chase | Not repeated here beyond the list in the hourly table |
+
+### Sydney 00026A (52): view finding, no `page_view` proposed
+
+Evidence: [`SYDNEY-00026A-VIEW-FINDING.json`](../../../v7.4/evidence/s2-fee/SYDNEY-00026A-VIEW-FINDING.json). I compared every Sydney fee and intake evidence address across the five worklists with the reader's international-view flag, the same test shape as S2-Reader's fixture.
+
+- **No Sydney address carries a query string.** The same address form `/<level>/<slug>.html` reads as international on 34 copies and not on 65.
+- The numbered variant `<slug>0.html` is not a reliable marker: 28 international against 20 not or blank.
+- **First failed transition: capture view state.** The international selection is not in the address. A query-type `page_view` would pass nothing and fix nothing, so none is staged.
+- **Next step:** the stored text of 3 international and 3 non-international copies of the same form (added to E3) shows what marks the international block. Then either:
+  - a marker or click view in the mapping (configuration, S2-Fee); or
+  - a capture-behaviour decision (Platform Admin through COORD-S1).
+- **Tests prepared:**
+  - **Positive:** an international copy reads the international fee.
+  - **Negatives:** a domestic copy, a numbered copy flagged false, and a research-handbook page each read nothing.
+- **Effect:** up to 15 rows.
+- **The other 37 Sydney rows:** 29 have no reason recorded (S1-Build visibility); 4 are capture variants (S2-Reader); 3 are `FEE_LEVEL_BAND_MISSING` (band setting); 1 has no binding (S2-Link).
+
+### Hourly summary (S2-Fee, cumulative)
+
+| Measure | Value |
+|---|---:|
+| Fee records with a disposition | **1,655** (1,491 worklist + 164 routed in) |
+| Binding routed to S2-Link | 161 (89 confirmed in its register) |
+| Proposed 2027 gains | 0 |
+| Verified 2027 gains | 0 |
+| 2026 fills ready | **10 UNSW, operator named: S1-Build** |
+| 2026 fills pending a decision | up to 109 Torrens (manual copy) |
+| Admitted | 0 |
+| Versions | 0 |
+| Captures | 0 |
+| Platform spend | 0 |
+| P0 | none |
+
+| Dependency | Owner | State |
+|---|---|---|
+| E1 UNSW version per read and receipts | S1-Build | overdue since 14:30 |
+| E2 ECU reasons (139) | S1-Build | overdue |
+| E3 stored fee lines: Torrens, CQU, Sydney (+ view samples), Bond, Moore, USC | S1-Build | overdue |
+| E4 registered schedules: Newcastle, Flinders, ACU, Federation, CDU, VU | S1-Build | overdue |
+| Torrens schedule copy route | Platform Admin via COORD-S1 | open |
+| UNSW 2026 run (10) | S1-Build integration lane | named 15:5x; not yet run |
+
+**Next cursor:**
+1. **16:23:** the 117 `absent_on_page` rows outside UNSW, ECU and Torrens. L5 check against committed evidence for any other own source (schedules, central lists), provider by provider: ANU 28 first, then Alphacrucis 11 and VU 6.
+2. E3 and E4 on arrival.

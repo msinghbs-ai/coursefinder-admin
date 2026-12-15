@@ -1,0 +1,56 @@
+{
+ "id": "S2-FEE-SYDNEY-00026A-VIEW-1",
+ "thread": "PC-AU-S2-20261215-S2-FEE",
+ "prepared": "2026-12-15T16:0x+11:00",
+ "status": "finding; no page_view proposed",
+ "provider": {
+  "name": "The University of Sydney",
+  "provider_id": "68022bdf-43e8-44b3-ac14-e9eed9f71e83",
+  "cricos_provider": "00026A"
+ },
+ "worklist": {
+  "rows": 52,
+  "READER_NOT_INTERNATIONAL_VIEW": 15,
+  "No field reason recorded": 29,
+  "CAPTURE_VARIANT_MISMATCH": 4,
+  "FEE_LEVEL_BAND_MISSING": 3,
+  "OFFICIAL_COURSE_BINDING_MISSING": 1
+ },
+ "method": "All Sydney fee and intake evidence addresses across the five 15 Dec au-dispatch worklists, compared with the reader's international-view flag. Same test shape as S2-Reader's declared-view-check.py (query branch).",
+ "observations": [
+  {
+   "address_form": "/courses/courses/<level>/<slug>.html, same as bound link",
+   "international_view_true": 34,
+   "international_view_false": 65
+  },
+  {
+   "address_form": "/courses/courses/<level>/<slug>0.html, same as bound link",
+   "international_view_true": 28,
+   "international_view_false": 8
+  },
+  {
+   "address_form": "<slug>0.html read while the bound link is <slug>.html",
+   "international_view_false_or_blank": 12
+  },
+  {
+   "address_form": "rp-handbooks.sydney.edu.au (research handbook)",
+   "international_view_false": 6
+  },
+  {
+   "query_strings": "none on any Sydney evidence or link address in the five worklists"
+  }
+ ],
+ "finding": "The international view is not expressed in Sydney's address: the same address form reads as international on some captures and not on others, and no address carries a query. A query-type page_view cannot be declared or qualified from these exports, and the numbered variant (<slug>0.html) is not a reliable international marker (28 true, 20 false or blank).",
+ "first_failed_transition": "capture view state (the international selection is not in the address); not a fee pattern",
+ "proposed_correction": "none yet. Needs the stored text of 3 view-false and 3 view-true copies of the same address form to see what marks the international block (E3, Sydney samples), then either a marker or click view in the mapping (configuration, S2-Fee for fees) or a capture behaviour change (Platform Admin decision, recapture route)",
+ "regression_tests_when_proposed": {
+  "positive": "a view-true copy at the same address reads the international fee",
+  "negative": [
+   "a view-false copy (domestic) reads nothing",
+   "a <slug>0.html copy flagged false reads nothing",
+   "rp-handbooks research page reads nothing"
+  ]
+ },
+ "expected_improvement": "up to 15 Sydney fee rows; 0 until the stored text is seen",
+ "owner": "S2-Fee (configuration) after E3; capture decision via COORD-S1 if the view cannot be expressed in the mapping"
+}
