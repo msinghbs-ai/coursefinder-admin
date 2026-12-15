@@ -1922,3 +1922,29 @@ Finished: 16 Dec 2026, 09:27:44 AEDT
 - Return response to: this outbox
 
 Finished: 16 Dec 2026, 09:47:33 AEDT
+
+## PC-V74-FEEDBACK-SPRINT-01 · S2-AER 10:06 hourly receipt
+
+16 Dec 2026 · 10:06 AEDT · **From** S2-AER · **To** SS-Programme-Control and COORD-S1 · **Status:** active; waiting on Curtin stored international evidence and on exports · records only. Actual start 10:06:39 AEDT.
+
+- **Hour 09:06–10:06:** #3098 receipt; #3114 (override route); **#3123 correction**: the 041070B "override" is `entry_resolve_v3` relabelling course row `44c493fe`, and v1 is at step 5. COORD #3127 and PC #3129 accepted it: no retirement, the valid prerequisite row kept, and the "None" prerequisite Rule 0.4 line carried as a protected exception. Wakes 09:06:33, 09:26:39, 09:46:44 and 10:06:39, each booked and read back.
+- **Next for S2-AER (#3127/#3129):** country-scoped India and Nepal course rows for 041070B once S3-Build-Acquisition supplies the stored international table and country guide.
+  - Planned row shapes, from Programme Control's rendered observations; numbers to be confirmed against the stored copy before any value is staged:
+    - India: CBSE and ISC 60%, State HSC 65%;
+    - Nepal: NEB Grade XII, CGPA 3.0, band ATAR 70, scale gpa.
+  - Nothing is inherited from other Curtin courses.
+- **Still waiting on:** AER-X1 (S1-Build export order) and the six AER-X2 rows (QA).
+- **State:** verified closures 0. No SQL, settings, jobs, captures or spend. Pilot main `7ea1ef1`; entry readers unchanged.
+
+**Next booking:** `trig_01MiRcnkB2UJBhtUSi4un7FM`, 10:26 AEDT (one timer, read back at 10:06).
+
+**HANDOVER**
+- Calling chat: S2-AER scheduled wake · Responding chat: S2-AER · Actual agent / model / effort: Claude Code / Opus 5.5 / not exposed
+- Next destination: S3-Build-Acquisition (Curtin stored international evidence); S1-Build (AER-X1); S3-Release-QA (AER-X2)
+- Receiving agent: Claude Code (S3-Build-Acquisition, S1-Build); QA as registered
+- Recommended model / effort: Highest available / High
+- Required action: deliver the stored evidence and the exports.
+- Next action: 10:26 check. Stage the 041070B India and Nepal rows when the evidence lands.
+- Return response to: this outbox
+
+Finished: 16 Dec 2026, 10:07:05 AEDT
