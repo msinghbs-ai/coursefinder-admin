@@ -1,0 +1,85 @@
+== B. one date changes A->B, then the page returns to A (three jobs, three captures)
+1|Semester 1 2027-03-01 active
+1|Semester 1 2027-03-01 inactive | Semester 1 2027-03-08 active
+0|Semester 1 2027-03-01 inactive | Semester 1 2027-03-08 active|intakes#1 ADMITTED receipt ; intakes#1 ADMITTED receipt ; intakes#1 SUPERSEDE_ROLLED_BACK
+== C. page prints two dates in one month under one label; one of them is live
+1|March 2027-03-01 active
+1|March 2027-03-01 inactive | March 2027-03-22 active
+0|March 2027-03-01 inactive | March 2027-03-22 active|intakes#1 ADMITTED receipt ; intakes#1 FIELD_ALREADY_FILLED ; intakes#2 ADMITTED receipt ; intakes#1 SUPERSEDE_ROLLED_BACK ; intakes#2 FIELD_ALREADY_FILLED
+== D. first fill with two dates in one month under one label
+2|March 2027-03-01 active | March 2027-03-22 active|intakes#1 ADMITTED receipt ; intakes#2 ADMITTED receipt
+
+== E. three courses; E2 is leased by another owner when the batch runs
+INSERT 0 2
+-- intake batch
+psql:fence.sql:10: ERROR:  UNFENCED_GOVERNED_WRITE: course:1a8b4434-624c-bffa-4a2d-cb951edc4049:intakes (governed work writes only courses it claimed)
+CONTEXT:  PL/pgSQL function security.mdg_write_fence_trg_v1() line 27 at RAISE
+SQL statement "insert into catalogue.course_intakes(course_id,intake_year,intake_label,start_date,campus_id,status,
+          source_id,evidence_id,confidence,source_intake_key)
+        values(item.course_id,p_year,item.intake_label,item.start_date,item.campus_id,'active',source,item.evidence_id,
+          security.pipeline_num_v1('structured_intake.confidence_verified',0.9),
+          'd74:'||item.start_date||':'||coalesce(item.campus_id::text,'all'))
+        on conflict (course_id,source_id,source_intake_key) where source_id is not null and source_intake_key is not null
+          do nothing returning id"
+PL/pgSQL function security.d74_intake_batch_v1(uuid,uuid,integer,integer) line 103 at SQL statement
+-- fee batch
+{"batch": "cd26e507-da2e-45d7-a799-42765c082b90", "state": "awaiting_readback", "valid": 0, "invalid": 0, "written": 2}
+E1|(none)|30000.00 annual active|fees#1 ADMITTED [admitted] receipt
+E2|(none)|(none)|fees#1 NATIVE_FEE_ROW_REFUSED [failed:UNFENCED_GOVERNED_WRITE: course:1a8b4434-624c-bffa-4a2d-cb951edc4049:fees (governed work writes only courses it claimed)]
+E3|(none)|32000.00 annual active|fees#1 ADMITTED [admitted] receipt
+
+== F. fee changes A->B->A->B (one capture each)
+1|40000.00 annual active
+1|40000.00 annual superseded | 42000.00 annual active
+1|40000.00 annual active | 40000.00 annual superseded | 42000.00 annual superseded
+fees#1 ADMITTED [admitted] receipt ; fees#1 ADMITTED [admitted] receipt ; fees#1 ADMITTED [admitted] receipt
+== G. the same evidence is judged again by a later job
+== H. fee key held by an unverified row, nothing live
+SET
+INSERT 0 1
+SET
+0|39000.00 annual unverified|fees#1 NATIVE_FEE_ROW_CONFLICT_OR_KEY_MISSING
+
+== M1. intake withdrawn, then the same date read again from a NEW page
+1
+1
+0|August 2027-08-30 withdrawn|intakes#1 ADMITTED receipt ; intakes#1 NATIVE_FENCE_OR_DUPLICATE
+== M2. withdrawn intake, another date live for the same label, withdrawn date read again (supersede route)
+1|August 2027-08-23 active | August 2027-08-30 withdrawn
+0|August 2027-08-23 active | August 2027-08-30 withdrawn|intakes#1 ADMITTED receipt ; intakes#1 NATIVE_FENCE_OR_DUPLICATE ; intakes#1 ADMITTED receipt ; intakes#1 SUPERSEDE_ROLLED_BACK
+== M3. fee withdrawn, another fee live, the SAME withdrawn page read again
+1
+1
+INSERT 0 1
+20000.00 annual inactive | 39000.00 annual active
+INSERT 0 1
+INSERT 0 1
+1|20000.00 annual active | 20000.00 annual inactive | 39000.00 annual superseded|fees#1 ADMITTED [admitted] receipt ; fees#1 ADMITTED [admitted] receipt
+== J. an OLDER stored page re-read after a newer page set the value (intake, fee)
+1|1
+UPDATE 1
+1|1
+March 2027-03-01 active | March 2027-03-08 inactive|40000.00 annual active | 42000.00 annual superseded|intakes#1 ADMITTED receipt ; fees#1 ADMITTED [admitted] receipt ; intakes#1 ADMITTED receipt ; fees#1 ADMITTED [admitted] receipt
+
+DELETE 0
+DELETE 5
+INSERT 0 1
+== Q. the admission tick, five keys, one course leased by another owner
+WRITER_ERROR: UNFENCED_GOVERNED_WRITE: course:ed90528a-fa82-a416-8a0a-2a5b19c7d4f7:intakes (governed work writes only courses it claimed)
+ready|WRITER_ERROR: UNFENCED_GOVERNED_WRITE: course:ed90528a-fa82-|5|1
+-- five more offers, back-off waived
+DO
+held|WRITER_ERROR_AFTER_RETRIES|5|6
+0
+
+== N. page prints two dated starts; the course holds the first from this page; the second row was never judged
+1
+-- queue says the start is missing | proof step says the page is already held, so it is not proved again
+t|t
+CREATE FUNCTION
+-- a later job reads the same stored page on the same build and mapping
+DELETE 4
+t
+NO_STRUCTURED_INTAKE_ROWS
+held|NO_WRITER_ROW|absent
+
