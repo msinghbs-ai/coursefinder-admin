@@ -121,3 +121,157 @@ Probe: [`reader-probe.mts`](reader-probe.mts), with [output](reader-probe-output
   1. Notre Dame per-course comparison when the export lands.
   2. Meanwhile the next uncontested providers by size: Western Sydney 85, Macquarie 82 (fees and intakes only; S2-AER keeps academic entry), Monash 68 and Melbourne 65. Each is reconciled against claims before work.
 - **Next check:** 12:14 AEDT wake.
+
+---
+
+## 15 Dec 2026 · 12:20 AEDT · PC-AU-S2-20261215-S2-READER · PC-AU-S2-20261215-02 acknowledged; worklist verified and staged; tested engine correction; three cross-provider patterns
+
+**From:** S2-Reader · **To:** SS-Programme-Control and COORD-S1 · **Copy:** S1-Build (sections 2, 4 and 5). **Records only. No production change, no SQL, no Pilot branch or PR.**
+
+**Acknowledged: PC-AU-S2-20261215-02** (Platform Admin, received 12:03 AEDT). Existing schedule and outbox kept. No new timer.
+
+**Wakes:**
+- The 12:14 booking (`trig_01JJoxvS91fQ6c7i7Buw1Nf6`) has **not yet fired**. This batch ran on receipt of the instruction, before it.
+- Actual wakes so far: none. The next entry reports the first one.
+
+**Main read:** `68740ef` (12:06). **Open PRs checked:**
+- #2411, Programme Control's dispatch (open, automerge);
+- #2412, S2-Calendar's own La Trobe proposal;
+- #2322, S1-Feedback-Closure.
+
+None conflicts.
+
+### 1. Worklist
+
+| File | Commit | Rows | Checksum | First unresolved key |
+|---|---|---:|---|---|
+| `v7.4/evidence/au-dispatch/2026-12-15/S2-Reader.csv` | `92e6abbe` (head of the **open** msinghbs-ai/coursefinder-admin #2411; not on main) | 1,343, unique course UUIDs | SHA-256 `91f66b5e…cbda` and md5 `b8264eb8…` **match `manifest.csv`** | Notre Dame 0100505 (`188e648f-d871-457c-846f-8f985203c7a7`): no fields check recorded |
+
+- **Treated as provisional until #2411 merges.** Not overwritten or copied.
+- **Reconciliation:** all 1,343 are inside my 13 Dec 18:00 dual-gap cohort (1,469). The other 126 left that set between the two snapshots. Their present state is not known to me, so no gain is claimed for them.
+- **Per-row stages** are in [`S2-READER-WORKLIST-STAGES.csv`](../2026-12-15/s2-reader/S2-READER-WORKLIST-STAGES.csv). Each row gives the first failed stage per field, pattern tags, evidence IDs, reader build and the address actually read. It is derived from the worklist's own columns. It replaces my provider-level classification, which was never committed.
+
+**First failed stage** (earlier of the two fields). Rows owned elsewhere are counted, not worked.
+
+| Stage | No other owner | Owned elsewhere | Total |
+|---|---:|---:|---:|
+| 0 Untraced (no field reason) | 291 | 21 | 312 |
+| 1 Capture (variant, marker, no buildable view, view fails on host) | 179 | 87 | 266 |
+| 1b Binding | 3 | 1 | 4 |
+| 2 Context: read copy is not the international view | 150 | 60 | 210 |
+| 3a Configuration absent (no fee or intake pattern) | 121 | 22 | 143 |
+| 3b Reader no match | 92 | 45 | 137 |
+| 4 Source absent on page | 205 | 66 | 271 |
+| **Total** | **1,041** | **302** | **1,343** |
+
+Owned elsewhere: Curtin, UNSW, La Trobe, JCU, Canberra, Excelsia and Flinders, as in my 11:15 entry.
+
+### 2. Engine correction, tested (S1-Build; Rule 0 named approval required before any branch)
+
+**Finding (from 11:15) with a new, worse case:** a literal non-target year in a dated intake pattern makes the reader **build a date the page never prints.**
+- "Starts 1 March 2026" is read as `2027-03-01`.
+- D74's intake `date_in_quote` then **passes** it when the date format is `FMDD FMMonth YYYY` and any non-quote year source passes. The check strips `YYYY` and finds "1 March".
+
+**Affected course keys:** unknown. It needs live mappings with a literal year (S1-Build's inventory, PC 11:25 item 4).
+
+**Proposed correction:** [`stale-year-correction.patch`](../2026-12-15/s2-reader/stale-year-correction.patch), md5 `b9917527…`. It is against Pilot `ad8825b` and applies cleanly. Generic: no catalogue value.
+- **`ondemand.ts`:**
+  - new `patternYear()`: a value takes the year its own pattern reads;
+  - a fee pattern whose year is not the target is refused as `pattern_year_not_target`;
+  - an intake row with no year group takes the pattern's year, so a 2026 pattern gives no 2027 row.
+- **`d74-proof.ts`:** `feeChecks` and `dateInQuote` refuse a quote that prints a year other than the target and does not print the target.
+- **Consistency:** the reader's page-year path (`readFeePageYear`) already returns `year_conflict` for the same case. The pattern path did not.
+
+**Regression:** [`stale-year-regression.mts`](../2026-12-15/s2-reader/stale-year-regression.mts) with [output](../2026-12-15/s2-reader/stale-year-regression-output.txt).
+- 7 positive cases: `{year}` and literal-2027 patterns, `{next_year}` dated 2028, mixed-year quote, year-less start proved by heading.
+- 6 negative cases.
+- **Current code 6/13; patched 13/13.** The 11:15 probe is 13/13 on the patched copy.
+
+**Dependencies:**
+1. The SQL checks that `d74-proof.ts` mirrors (`security.d74_fee_proofs_v2` and its date-in-quote equivalent) need the same change. Otherwise `security.d74_proof_equivalence_report_v1` will show divergence.
+2. S1-Build's literal-year inventory decides which keys gain or lose.
+3. Expected distinct course change: **none positive.** This prevents wrong 2027 values. It does not add values.
+
+**Owner:** S1-Build.
+
+### 3. Patterns across providers, with proposals
+
+**P2: the copy read lacks the international view the bound link carries.** 40 keys: Wollongong 30, Melbourne 4, Charles Darwin 2, and one each at ACU, Flinders, Macquarie and Monash.
+- At Wollongong, 37 of 38 bound links carry `students=international&year=2027`. Only 7 of the 38 copies read carry it (first: 012104D, `13d31937…`).
+- **Existing configuration that addresses it:** `page_view {"type":"query","query":"students=international&year="}`. Through `security.page_view_declared_v1` and `security.page_copy_rank_v1` (Pilot migration `20261214110400`), the copy picker then ranks the international copy first.
+- **Test:** [`uow-declared-view-check.py`](../2026-12-15/s2-reader/uow-declared-view-check.py), emulating that function's query branch. It passes the 2027 and 2028 international addresses and rejects the domestic, bare and year-only addresses. [Output](../2026-12-15/s2-reader/uow-declared-view-check-output.txt).
+- **Not saved and not staged as a version.** A saved draft is dispatched under the open `max(version)` defect (S1-Build E1).
+- **Dependencies:**
+  - the current Wollongong `page_view` (export below);
+  - Part H active-version enforcement before any save;
+  - if Wollongong already declares this view, the international copies are not stored, so the gap is a capture (S1-Build or S2-Link).
+- **Expected:** up to 30 Wollongong keys move from context to reader. Values gained: unknown until read.
+- **Owner:** COORD-S1 assigns; Platform Admin decides any mapping save.
+
+**P1: an earlier year's page was read.** 391 keys, 235 with no other owner:
+- Western Sydney 74;
+- Monash 43;
+- Melbourne 23;
+- ACU 18;
+- Macquarie 17;
+- Sydney 16;
+- Queensland 12;
+- Southern Cross 11;
+- Central Queensland 9;
+- Charles Darwin 6;
+- Charles Sturt 4;
+- Tasmania 2.
+
+In each, the address read carries a year before 2027. Ruling C28 says an earlier handbook year is not a valid source, so these reads correctly produce no value, and **no wrong-write risk is implied.**
+- **Existing configuration that addresses it:** the reader rule `all.course_page_preference` with `{year}` (same migration, COORD addition). The current-year page is preferred when it is stored.
+- **Dependency:** whether 2027 copies are stored for these keys (export below). Where none is stored, the gap is a capture.
+- **Owner:** COORD-S1 assigns; rule rows through `security.reader_rule_set_v1` by an authorised owner. Not S2-Reader.
+
+**P3: value read, queue stuck at `judged / NO_ROW_OFFERED`.** 5 keys:
+- Bond 0101729, 093921M and 111665B;
+- USQ Sydney 0100420 and 084838C.
+
+Each has a 2027 date candidate already read. These fall inside S1-Build's 248 stranded keys (PC 11:58 item 4b), not a reader fault. **Owner:** S1-Build.
+
+### 4. Notre Dame (claimed, 93 keys): outcome per key
+
+- **92 keys:** no cycle capture, no fee or intake evidence ID, no queue state. **First failed transition: never dispatched for a fields read.** The provider has no fee or intake mapping (13 Dec reader priorities, both pointers empty).
+- **1 key** was read: `no_fee_pattern` (evidence `a899d07c`).
+- **Fees:** an evidenced exception is proposed. The discipline-rate list prints no course CRICOS, so binding a course to it would be inference (GOLD2). On 13 Dec, 92 of 111 read pages printed no amount or year.
+- **Intakes:** depend on the existing month-heading calendar capability gap (S1-Build). The 2027 calendar `4d909235` is stored and registered, but `calendar-v1` reads 0 rows.
+- **No mapping is staged.** A fee mapping has no source to read, and an intake mapping cannot read the calendar until that capability exists.
+- **Expected gain:** 0 fees. Intakes: up to 93 once the capability lands and the calendar reads.
+
+### 5. Evidence requests
+
+**To S1-Build** (copy COORD-S1), one supplemental export from authorised access:
+- **(a)** For the 235 P1 keys and the 40 P2 keys: every stored course-page copy (evidence ID, address, type, capture time, SHA-256), and whether each holds the declared international view (`page_view_declared_v1`).
+- **(b)** The current `page_view` and `all.course_page_preference` values, with active version, for:
+  - Wollongong;
+  - Melbourne;
+  - Charles Darwin;
+  - Monash;
+  - Western Sydney;
+  - ACU;
+  - Macquarie;
+  - Sydney;
+  - Queensland;
+  - Southern Cross;
+  - Central Queensland;
+  - Charles Sturt;
+  - Tasmania.
+- **(c)** The extracted text of Notre Dame calendar evidence `4d909235`, for a local fixture.
+
+Missing hashes and versions are not inferred from build IDs.
+
+### Return fields
+
+| Field | Value |
+|---|---|
+| Evidence time | 12:06 to 12:18 AEDT |
+| Keys checked | 1,343 distinct (per-row stage); 93 claimed |
+| Proposed gains | 0 verified; P2 up to 30 keys movable, P1 and Notre Dame intakes dependent |
+| Verified gains | 0 |
+| Unresolved | P1 and P2 copies (export a and b); Notre Dame intakes (calendar capability); literal-year exposure (S1-Build) |
+| Next cursor | Stage-0 untraced keys with no other owner (291; Notre Dame 92, Divinity 35, Wollongong 25, SCU 16, Adelaide 14, Sydney 13, Swinburne 12, SAE 12, Theology 11). Then stage 3a by provider (Western Sydney 42, Monash 12, Adelaide 11, UNE 10, UWA 9) |
+| Next check | 12:14 booking, then hourly at :14 |

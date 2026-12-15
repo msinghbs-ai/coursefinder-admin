@@ -1,0 +1,65 @@
+--- a/supabase/functions/coverage-sweep/ondemand.ts	2026-12-15 12:04:17.712928480 +1100
++++ b/supabase/functions/coverage-sweep/ondemand.ts	2026-12-15 12:04:46.554100696 +1100
+@@ -152,6 +152,15 @@
+ export function anchored(pattern: string | undefined): boolean {
+   return !!pattern && /\{year\}|\{next_year\}|20[0-9]{2}/.test(pattern)
+ }
++// S2-Reader proposal (PC-AU-S2-20261215-S2-READER): the year a pattern reads. {year} is the target year, {next_year} the next one, otherwise the
++// year the pattern prints. A value is labelled with the year its own pattern reads, never with the run's target year by default.
++export function patternYear(pattern: string | undefined, year: number): number | null {
++  if (!pattern) return null
++  if (pattern.includes("{year}")) return year
++  if (pattern.includes("{next_year}")) return year + 1
++  const lit = /(?<![0-9])20[0-9]{2}(?![0-9])/.exec(pattern)
++  return lit ? Number(lit[0]) : null
++}
+ // s1583: a mapping's pattern is data; one that does not compile is reported (bad_pattern), never a crash of the whole item
+ export function rx(pattern: string | undefined | null, flags = "i"): RegExp | null {
+   if (!pattern) return null
+@@ -455,7 +464,7 @@
+       if (campus && skip.has(campus.toLowerCase())) continue
+       if (campus && keep.size && !keep.has(campus.toLowerCase())) continue
+       const inherited = p.kind === "session" || p.kind === "month"  // D11: the year comes from the page's own year_context
+-      const y = inherited ? py!.year : Number(g.year ?? year)
++      const y = inherited ? py!.year : g.year != null ? Number(g.year) : (patternYear(p.re, year) ?? year)  // S2-Reader proposal: the pattern's own year
+       if (y !== year && y !== year + 1) continue  // C32: only the anchored years
+       let period = (p.period ?? (g.period ? `${g.period}${g.num ? " " + g.num : ""}` : `${r[1] ?? ""} ${r[2] ?? ""}`)).replace(/\s+/g, " ").trim()
+       let date: string | null = null
+@@ -534,11 +543,13 @@
+   const range = hasFee && (sect ? sect.status === "fee_range" : feeRangeRefused(feeText, m, year))
+   const feeRead = sect ? (sect.fee ? { fee: sect.fee, status: "read" as const } : sect.status === "amount_unparsed" ? { fee: null, status: "amount_unparsed" as const } : null)
+                        : hasFee && intl && !range ? readFeeDetail(feeText, m, year) : null  // reader fix (a): amount_unparsed is reported
+-  let fee: any = feeRead?.fee ? { ...feeRead.fee, year } : null
++  // S2-Reader proposal: a fee pattern that reads another year (a printed 2026, or {next_year} alone) is never labelled the target year
++  const feeOtherYear = hasFee && !badFee && patternYear(m.patterns!.fee, year) !== year
++  let fee: any = feeRead?.fee && !feeOtherYear ? { ...feeRead.fee, year } : null
+   // s1808 (COORD-20261208-428): a mapping that asks for it reads its intake patterns over the page's schema.org course data too
+   const intakes = readIntakesV2(m.json_ld?.course_instances === true ? text + courseInstanceBlock(raw) : text, m, year, url)
+   // s1581: say why nothing was read (silent no-op lesson): a missing pattern is never an empty answer
+-  let feeStatus = !hasFee ? "no_fee_pattern" : badFee ? "bad_pattern" : range ? "fee_range" : fee ? "read" : sect ? (sect.status === "read" ? "no_match" : sect.status)
++  let feeStatus = !hasFee ? "no_fee_pattern" : badFee ? "bad_pattern" : feeOtherYear ? "pattern_year_not_target" : range ? "fee_range" : fee ? "read" : sect ? (sect.status === "read" ? "no_match" : sect.status)
+                   : !intl ? "not_international_view" : feeRead?.status === "amount_unparsed" ? "amount_unparsed" : "no_match"
+   if (!hasFee && m.fee?.year_from_page) {  // s1588 (D13): the fee takes the page's own year
+     const pf = readFeePageYear(feeText, url, m, year)
+--- a/supabase/functions/coverage-sweep/d74-proof.ts	2026-12-15 12:04:17.715388909 +1100
++++ b/supabase/functions/coverage-sweep/d74-proof.ts	2026-12-15 12:05:30.046781404 +1100
+@@ -201,7 +201,9 @@
+   const f = s.fees || {}
+   const base = { field: "fees" as const, amount, quote, period, quote_start: printed && quote ? fold(printed).indexOf(fold(quote)) : null }
+   try {
+-    const ys = yearSource(s, f.year_sources, year, quote, url, printed)
++    // S2-Reader proposal: a fee quote that prints a year, but not the target year, never proves the target year from another source
++    const otherYearOnly = quote != null && /(^|[^0-9])20[0-9]{2}([^0-9]|$)/s.test(quote) && !new RegExp(`(^|[^0-9])${year}([^0-9]|$)`, "s").test(quote)
++    const ys = otherYearOnly ? null : yearSource(s, f.year_sources, year, quote, url, printed)
+     const disclaimer = (f.year_disclaimer_patterns || []).some((dx) => !!test(dx.split("{year}").join(String(year)), printed ?? "", true))
+     const qNoComma = (quote ?? "").replace(/,/g, "")
+     const forms = amount ? amountFormsRx(amount, f.amount_forms) : null
+@@ -373,6 +375,8 @@
+   const fmts = Array.isArray(s.intakes?.date_formats) ? s.intakes!.date_formats! : []
+   if (fmts.some((f) => printedOn(quote, toChar(date, f)))) return true
+   if (!withYearSource) return false
++  // S2-Reader proposal: a quote that prints a year, but not the target year, never borrows the target year from another source
++  if (quote != null && /(^|[^0-9])20[0-9]{2}([^0-9]|$)/s.test(quote) && !new RegExp(`(^|[^0-9])${year}([^0-9]|$)`, "s").test(quote)) return false
+   const sources = (s.intakes?.year_sources || []).filter((x) => x !== "quote")
+   if (yearSource(s, sources, year, quote, url, printed) === null) return false
+   return fmts.some((f) => printedOn(quote, toChar(date, f.replace(/[ \t\n\r\f\v,]*YYYY/g, "").replace(/^ +| +$/g, ""))))

@@ -1,0 +1,28 @@
+PASS	positive	R1 {year} fee pattern reads the 2027 fee
+PASS	positive	R2 literal-2027 fee pattern still reads
+PASS	positive	R3 {year} dated start with a year group
+PASS	positive	R4 literal-2027 dated start, no year group
+FAIL	positive	R5 {next_year} dated start, no year group, dated 2028
+PASS	positive	R6 D74: a quote printing 2026 and 2027 proves 2027
+FAIL	negative	N1 literal-2026 fee pattern refused
+FAIL	negative	N2 literal-2026 dated start gives no 2027 row
+FAIL	negative	N3 D74 page_heading cannot prove a 2026-only quote
+FAIL	negative	N4 D74 calendar_edition cannot prove a 2026-only quote
+FAIL	negative	N5 {next_year}-only fee pattern is not labelled 2027
+PASS	positive	R7 D74: a start printed without a year, heading proves 2027
+FAIL	negative	N6 D74: a 2027 date from a quote printing 2026 is refused
+SUMMARY a: 6/13
+PASS	positive	R1 {year} fee pattern reads the 2027 fee
+PASS	positive	R2 literal-2027 fee pattern still reads
+PASS	positive	R3 {year} dated start with a year group
+PASS	positive	R4 literal-2027 dated start, no year group
+PASS	positive	R5 {next_year} dated start, no year group, dated 2028
+PASS	positive	R6 D74: a quote printing 2026 and 2027 proves 2027
+PASS	negative	N1 literal-2026 fee pattern refused
+PASS	negative	N2 literal-2026 dated start gives no 2027 row
+PASS	negative	N3 D74 page_heading cannot prove a 2026-only quote
+PASS	negative	N4 D74 calendar_edition cannot prove a 2026-only quote
+PASS	negative	N5 {next_year}-only fee pattern is not labelled 2027
+PASS	positive	R7 D74: a start printed without a year, heading proves 2027
+PASS	negative	N6 D74: a 2027 date from a quote printing 2026 is refused
+SUMMARY b: 13/13
