@@ -1,0 +1,135 @@
+{
+  "batch": "29",
+  "target_edition": 2027,
+  "review_branch_baseline": "cb4458bf889f3f2ead8955828b4b81ae5ea422d1",
+  "pilot_contract": {
+    "commit": "ad8825b803c9b626544231c7f3a4302e9debe05d",
+    "pinned_fields_reader_build": "8932310b5ecc",
+    "fee_proofs_v2_definition_md5": "9821774fc27288d3752f1f5072a3b3a5",
+    "fee_batch_v1_definition_md5": "a7a146b8d41c3eb4338b3bc73b1d811f",
+    "job_mapping_qualified_v1_definition_md5": "86a1d28a4ab32703d6d7174c0c75b6af",
+    "rules_sha_v1_definition_md5": "6f7d91fc951d932c300eb3707b1f946c",
+    "write_stop_v1_definition_md5": "4f98d38e46e5d16b89b04f47698fedf0"
+  },
+  "live_deltas": [],
+  "review_deltas": [],
+  "ready_existing_reader_routes": [],
+  "held_candidates": [
+    {
+      "provider": {
+        "id": "fbe38fea-5f2c-4946-9097-1de27ea0940f",
+        "name": "Murdoch University",
+        "registration": "00125J",
+        "registration_evidence_id": "2fb1aa42-171a-432b-b6aa-715083a2a5f2",
+        "registration_evidence_sha256": "110ecc9cfee5ae995156c617eb0956ab3dadba3a683181d08bf6cb4299e8dc8f"
+      },
+      "field": "fees",
+      "target_edition": 2027,
+      "proof_reason": "ROW_VERIFIED",
+      "course": {
+        "id": "3cf2b6e0-1ce9-4dad-8b23-2eeadda9be0d",
+        "cricos": "089239G",
+        "title": "Master of Biosecurity",
+        "open_to_international": true,
+        "amount": 46920,
+        "currency": "AUD",
+        "period": "year"
+      },
+      "evidence": {
+        "id": "24454d21-1931-486b-b17c-1e30cf656c82",
+        "sha256": "db5b646c02011c51ca28c47f92b9eeaa6a8b47be70ff9fea72e8e6c50cff9e7a",
+        "url": "https://www.murdoch.edu.au/course/postgraduate/m1248?studentType=international",
+        "international_view": true,
+        "fee_year_explicit": true
+      },
+      "reader_job": {
+        "id": "4a5f994e-3d08-47c8-b942-4b9a48de5c13",
+        "reader_build": "8932310b5ecc",
+        "result_settings_sha256": "436ff0e23f046a1db31cde81007f8780a31b2df9b1bdf8d8e8e3dabebf2389cf",
+        "manifest_settings_sha256": "3e6e4373f2e0bf90c4eb73f569151bff908a853a67745e38294585fcfe5b4563",
+        "manifest_mapping": {
+          "version": 30,
+          "state": "qualified",
+          "sha256": "fa753530afaef701d85dc0a9c8d5b0373a98d1d7a4d7d1e3fdc94e3695252f4c"
+        }
+      },
+      "active_mapping": {
+        "version": 24,
+        "state": "active",
+        "sha256": "2b615d031ec9595f490231f970a163eaa19188206576dc95483b23770efcb664"
+      },
+      "active_rules_sha256": "dc6de74ca2417f75b645f929b96b6716107748b14d097ae096c46d69979c86ff",
+      "write_stop": null,
+      "guardrails": {
+        "active_2027_provider_current_tuition_rows": 0,
+        "manual_fee_locks": 0,
+        "open_locked_fee_updates": 0,
+        "pending_tuition_layer4_items": 1,
+        "course_registration_status": "active",
+        "course_registration_valid_to": "2026-11-17",
+        "exact_prior_dispositions": 1,
+        "exact_receipts": 0
+      },
+      "prior_attempt": {
+        "batch_id": "23340147-ab6d-4ed5-b6e0-a3d8a378a239",
+        "state": "done",
+        "reason": "NATIVE_FEE_ROW_CONFLICT_OR_KEY_MISSING",
+        "receipt_id": null,
+        "created_at": "2026-12-15T00:11:42.779303Z"
+      },
+      "decision": "HELD_ALREADY_TRIED_REGISTRATION_LAYER4_MAPPING",
+      "release_conditions": [
+        "current exact CRICOS course-registration proof",
+        "authorised resolution of pending tuition Layer 4 item",
+        "reconciled active and manifest mapping state",
+        "diagnosed writer conflict and newly eligible retry",
+        "fresh exact proof, protection, disposition and receipt recheck"
+      ]
+    }
+  ],
+  "screened_negative_controls": {
+    "murdoch_same_job": {
+      "fee_field_already_filled": 4,
+      "intake_field_already_filled": 20,
+      "intake_target_year_unproved": 9
+    },
+    "wollongong": {
+      "fee_basis_conflict": 6,
+      "fee_field_already_filled": 2,
+      "english_overall_unproved": 8,
+      "intake_field_already_filled": 15
+    },
+    "sae_university_college": {
+      "fee_field_already_filled": 2,
+      "english_field_already_filled": 2,
+      "intake_approved_calendar_required": 30
+    },
+    "une_deadlines": {
+      "row_verified": 19,
+      "decision": "SKIP_ALREADY_DELIVERED_UNCHANGED"
+    }
+  },
+  "observed_external_admissions": [
+    {
+      "provider": "Murdoch University",
+      "field": "intakes",
+      "receipt_id": 272691,
+      "cricos": "098366D",
+      "course": "Master of Teaching (Secondary)",
+      "activity_at": "2026-12-15T00:10:37.454824Z"
+    },
+    {
+      "provider": "Central Queensland University",
+      "field": "intakes",
+      "receipt_ids": [272861, 272862],
+      "cricos": "083579C",
+      "course": "Bachelor of Science (Psychology)",
+      "activity_at": "2026-12-15T00:15:25.539638Z"
+    }
+  ],
+  "known_receipts_excluded": {
+    "usq_intakes": [271157, 271158, 271159, 271160, 271161],
+    "deakin_fees": [150001, 150002, 150003, 150004, 150005]
+  },
+  "new_admissions_by_ss_programme_control": 0
+}
