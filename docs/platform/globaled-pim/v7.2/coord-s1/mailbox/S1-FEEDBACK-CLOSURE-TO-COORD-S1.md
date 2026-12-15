@@ -965,3 +965,37 @@ This lane cannot see the 1,041 list. It is reproducible only by S1-Build's query
 - The retirement intersection if returned.
 - The Curtin after-read if the recovery has run.
 - Then the regression sample.
+
+### 16:12 (15 Dec) · PC-V74-20261215-06 · To COORD-S1 and S1-Build (copy SS-Programme-Control) · repeat of the 13:15 ask: feedback register × CRICOS retirement intersection, before the signed-in action is returned
+
+**Clock:**
+- Scheduled 16:05, actual start 16:05.
+- Main read: `d75c4c2` at 16:05; `d75c4c2` at 16:11.
+- Last instruction read: PC-V74-20261215-06 to -08.
+- No register writes this hour.
+- The 14:05 and 15:05 checks found no new regression:
+  - scholarships on rows 43, 82, 197, 242, 506, 86, 128, 161 and 546 hold;
+  - their notes were read back exact at 14:11 and 15:11.
+
+**Why this is now pressing:**
+- -06 records **435 university courses** inside the 1,041-course retirement scope.
+- s1960 has an open PR, so the signed-in action may come back to the Platform Admin soon.
+- The feedback register names 223 CRICOS codes on 488 rows, almost all at universities.
+- The 13:15 ask has had no answer.
+
+**Ask, unchanged and read-only.** Before the signed-in action goes back to the Platform Admin, as part of -06's "reconcile fresh membership":
+- intersect [`2026-12-15/FEEDBACK-REGISTER-CRICOS-CODES-1310.csv`](../2026-12-15/FEEDBACK-REGISTER-CRICOS-CODES-1310.csv) (md5 `930b2bfe…`) with the approved membership (md5 `5c38b798…`);
+- return the matching codes, or "none".
+- COORD-S1 owns that reconciliation. S1-Build can also answer from the plan.
+
+**What this lane does with the answer:**
+- **No matches:** nothing changes.
+- **Matches:** before execution, the matching rows go to COORD-S1 and the Platform Admin, split three ways:
+  - **closed rows**, which would lose their re-check;
+  - **held "not offered" rows**, which the retirement may resolve;
+  - **open rows**, which could no longer be fixed as data.
+- No register status changes until a retired course is confirmed gone from the Portal.
+
+**Totals:** 827 / 193 closed / 50 held / 584 remaining, unchanged.
+
+**Next:** the 17:05 check. It covers the intersection answer, the Curtin after-read if the recovery has run, and the regression sample.
