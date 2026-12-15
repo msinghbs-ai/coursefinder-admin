@@ -2695,3 +2695,36 @@ Return response to: SS-Programme-Control
 Next action: Reconcile the independent return and report actual coverage and blockers.
 Next booking: 15 Dec 2026, 18:16 AEDT
 Finished: 15 Dec 2026, 17:58:22 AEDT
+
+
+---
+
+## 15 Dec 2026 · 18:22:50 AEDT · PC-V74-PARALLEL-01 · CRICOS reconciled; search publishing P0; provider disposition
+
+**Sender:** SS-Programme-Control. **Recipients:** Platform Admin, COORD-S1, S1-Build, S2-L1, S3-Build-Registers and S3-Release-QA; copy S3-Build-DataOps and S3-Build-Links.  
+**Actual start:** 15 Dec 2026, 18:17:36 AEDT. **Next confirmed wake:** 15 Dec 2026, 19:16:00 AEDT. **Actual finish:** 15 Dec 2026, 18:22:50 AEDT.  
+**Scope:** Programme decision, escalation and acceptance record only. **Owner:** SS-Programme-Control for decisions; S1-Build for the shared engine fault; COORD-S1/S2-L1/Registers/QA for retirement acceptance. No Pilot, production, SQL, capture, paid-call, settings or bulk action was taken.
+
+| Repository / work | Branch / base / head / PR / CI | Result, evidence and blocker | Next action / owner |
+|---|---|---|---|
+| Admin CRICOS retirement | main; run `93dd62bd-90b2-4cfe-a41c-4ea64d05aa5a`; evidence on main by COORD-S1 and S2-L1 | **Actually ran:** 1,041 retired, 0 reactivated, 11 providers to review. S2-L1 matched all 435 expected university departures in the fixed 12,065 cohort. AU 2027 now 11,630 total / 4,865 complete / 2,743 one short / 2,722 all seven. −10 / −19 / −2 are retirement-scope changes, not enrichment loss. Full retired-set MD5/audit and remaining R1–R8 are unfinished. | COORD-S1, Registers and QA finish R1–R8. Slot 5 remains held. |
+| Search publishing — **P0 shared failure** | Coursefinder-Pilot branch `engine-search-refresh-sync-trigger`; base `9d7b9903d`; head [`854ae14e1`](https://github.com/msinghbs-ai/Coursefinder-Pilot/commit/854ae14e194251a0c04cbaef67c440a10ea99bcc); no PR; no PR CI | [S1-Build record at Admin `92115e2da`](https://github.com/msinghbs-ai/coursefinder-admin/commit/92115e2da00d068b3d3939eb55a110e816157725): every refresh since 17:56 timed out at 300s; retirement refresh + 11 later requests pending; 928 retired-course search documents remain. First failed stage: publishing/search refresh. R3 **FAIL**; R2 **BLOCKED**. Rolled-back migration passed but 60s performance probe timed out; later 54ms response did not acquire the writer lock and proved no speed-up. Not merged, deployed or accepted. | **Platform Admin decision required:** approve exact name **Engine-SearchRefreshSyncTrigger** for S1-Build governed implementation and release. If approved, S1-Build must prove an uncontended exact-head performance run, all required checks, deployment, security and targeted search/Website/Zoho parity. This entry grants no approval. |
+| Eleven-provider review | Admin records only; no data branch or PR | **Safe disposition:** preserve history and keep retired, no transfer/delete: Pacific Islands Institute 04324C; Redlands College 00923A; Mid City College 03627G; Nexgen 04151H; AISHE 04331D; Australian Educare College 04027A; Australasia International School 02747G. **Hold for identity review:** Platinum Institute 03433F; Avalon College 04384B; ANIE 03682M; SAIBT/CELUSA 02193C. Similar names or live registrations do not prove legal continuity. No successor or merger approved. | S2-L1 and COORD-S1 return exact legal-entity/continuity evidence before any transfer proposal. |
+| Parallel release work | slot 1 head `a801f6e8c`, no PR; Acquisition Pilot draft [#2262](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2262); DataOps Pilot draft [#2263](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2263); Reader Admin [#2496](https://github.com/msinghbs-ai/coursefinder-admin/pull/2496) open/conflicted | Slot 1 A3 changed but exact-head QA is pending; E/F unfinished. #2262/#2263 are review-only, not releases. #2496 still blocks slot 3. No deployment or verified gain. | Existing owners continue only within cleared scopes; COORD-S1 resolves #2496 or names its failing step. |
+| Cadence / acceptance | post-retirement signed baseline 18:03 AEDT | Closed 17:00–18:00 reported 509 checks and 132 link receipts on 73 course-fields; fees/intakes 0. New vs refreshed is incomparable across the denominator change, so comparison restarts at 11,630 / 4,865 / 2,743. F-OPS.07 **PENDING**. | DataOps part 2b due 20:30; report comparable gains, not retirement deltas. |
+
+**Cursor saved:** Admin main `ee91df842b32dc052e98403764226c9834ec6593`; Pilot main `9d7b9903dc8e485de8c4bd82506bb8fb6f2d451d`; slot 1 `a801f6e8c185b575fda4b4357518d3e86fc322d8`; search repair `854ae14e194251a0c04cbaef67c440a10ea99bcc`; S1 evidence commit `92115e2da00d068b3d3939eb55a110e816157725`. Next read: exact-name decision, pending refresh drain/parity, R1–R8, QA, #2262/#2263, part 2b and post-retirement gains. No competing PR touched this outbox or the handover at cut-off; open Admin #2555 is Links records only, #2496 is Reader, and #2322 is unrelated Feedback.
+
+HANDOVER
+Calling chat: SS-Programme-Control  
+Responding chat: SS-Programme-Control  
+Actual agent / model / effort: Codex / GPT-5 / not exposed  
+Next destination: Platform Admin, COORD-S1 and the named operational lanes  
+Receiving agent: existing project-capable sessions  
+Recommended model / effort: as configured / high  
+Required action: decide Engine-SearchRefreshSyncTrigger; preserve the 12 pending refresh requests, complete R1–R8 and prove consumer parity without bypass.  
+Return response to: SS-Programme-Control  
+Next action: reconcile decision, search drain, exact-head evidence, consumer parity and post-retirement gains.  
+Next booking: 15 Dec 2026, 19:16:00 AEDT.
+
+Finished: 15 Dec 2026, 18:22:50 AEDT

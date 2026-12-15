@@ -26,57 +26,44 @@ Standing Platform Admin mandate PC-V73-20261214-06. Read the current mailbox REA
 ## Current checkpoint
 
 <!-- PC-CHECKPOINT:START -->
-## Current checkpoint — 15 Dec 2026 17:22 AEDT
+## Current checkpoint — 15 Dec 2026 18:22 AEDT
 
-**PC-V74-PARALLEL-01 remains active.** This pass started at **15 Dec 2026, 17:20:00 AEDT**. Next confirmed Programme Control wake: **15 Dec 2026, 18:16:00 AEDT**. Records completion: **15 Dec 2026, 17:25:40 AEDT**. Source cut-off: Admin main [4c52d6b7f](https://github.com/msinghbs-ai/coursefinder-admin/commit/4c52d6b7f63028ef014c3d9c133c11eefac7ba16); Pilot main [9d7b9903d](https://github.com/msinghbs-ai/Coursefinder-Pilot/commit/9d7b9903dc8e485de8c4bd82506bb8fb6f2d451d).
+**PC-V74-PARALLEL-01 remains active.** Actual start: **15 Dec 2026, 18:17:36 AEDT**. Next confirmed Programme Control wake: **15 Dec 2026, 19:16:00 AEDT**. Actual operational finish: **15 Dec 2026, 18:22:50 AEDT**. Source cut-off: Admin main [ee91df842](https://github.com/msinghbs-ai/coursefinder-admin/commit/ee91df842b32dc052e98403764226c9834ec6593); Pilot main [9d7b9903d](https://github.com/msinghbs-ai/Coursefinder-Pilot/commit/9d7b9903dc8e485de8c4bd82506bb8fb6f2d451d).
 
-### What changed since 16:31
+### What changed since 17:22
 
-1. **Parallel ownership moved, but only for two review branches.** [COORD-S1's 17:22 clearance](https://github.com/msinghbs-ai/coursefinder-admin/blob/1de947e81e1b76c4ed588a4792258611a4a1f876/docs/platform/globaled-pim/v7.2/coord-s1/mailbox/COORD-S1-TO-S1-BUILD.md) clears:
-   - **slot 2 — S3-Build-Links**, branch `engine-v74-link-state-reconciliation`, migration `20261217170400`;
-   - **slot 4 — S3-Build-Acquisition**, branch `engine-v74-declared-view-acquisition`, migration `20261217170600`.
-   
-   Both are review-only: no automerge, live dry run, merge, deployment, SQL, capture, setting or production action. S1-Build retains release integration. Slot 5 Registers has all six clearance conditions but its branch remains held until CRICOS run `93dd62bd` is applied and R1–R8 finish. Slot 6 DataOps still lacks its first scheduled permission receipt on main. Slot 3 Reader remains uncleared because [Admin #2496](https://github.com/msinghbs-ai/coursefinder-admin/pull/2496) is open without `automerge`; its evidence is provisional. S3-Release-QA remains read-only.
+1. **CRICOS retirement actually ran and is independently reconciled.** COORD-S1's signed-in 18:02 result is **1,041 retired / 0 reactivated / 11 providers for review**. The fixed 12,065-course university cohort contains exactly **435 expected university departures** and S2-L1 matched all 435. Same-scope AU International 2027 moved from **12,065 / 4,875 priority complete / 2,762 one short / 2,724 all seven** to **11,630 / 4,865 / 2,743 / 2,722**. The changes of −10 complete, −19 one short and −2 all seven are retirement-scope changes, not enrichment losses or gains. Verified retained gain remains **0**. Full retired-set MD5/audit and the remaining R1–R8 checks are not complete; slot 5 stays held.
 
-2. **Engine-V74 advanced, but nothing is released.** S1-Build's slot-1 branch is [`d88056200`](https://github.com/msinghbs-ai/Coursefinder-Pilot/commit/d880562008d955bba8d47caff96e95b12607d3e6), six commits ahead and zero behind Pilot main, no PR and no CI. A3 now addresses QA's split active-version counterexample; D is committed and its exact-head rolled-back run [49477320421](https://github.com/msinghbs-ai/Coursefinder-Pilot/actions/runs/49477320421) is owner-reported passing. The probe reports 2,907 legacy judged keys across 39 providers could return to the fast path, 565 remain for A3 and 0 lack an active mapping; these are potential re-judgements, not gains. E, the F SQL twin, final PR, exact-head QA and release remain unfinished. Deployment and acceptance are both **not started**.
+2. **P0 shared failure: search publishing is blocked after retirement.** [S1-Build evidence at Admin commit 92115e2da](https://github.com/msinghbs-ai/coursefinder-admin/commit/92115e2da00d068b3d3939eb55a110e816157725) reports that every search refresh since 17:56 timed out at 300 seconds. The retirement refresh plus 11 later requests are pending, and **928 search documents** remain for the 1,041 retired courses. First failed stage: **publishing/search refresh**. R3 is **FAIL**; R2 is **BLOCKED** because search parity cannot yet pass. Website and Zoho exposure is unknown, not inferred.
 
-3. **The same-scope AU result is still flat and the closed-hour cadence collapsed.** The signed-in 17:01 AU International 2027 screen remains **12,065 courses / 4,875 priority complete / 2,762 one short / 2,724 all seven**, all unchanged. Closed 16:00–17:00: **19 checks, 0 receipts, 0 new fields, 0 newly complete, 0 refreshes and no reported regression**, versus 761 checks and 57 refreshed fields in the prior hour. S1-Build's 17:12 signed-in evidence independently agrees that no admission occurred and no retirement applied. Firecrawl paid reads stayed at 6,916 while refused calls increased to 846; the screen does not identify the caller. The first observed failed stage for the near-zero hour is **capture/no eligible input**, not a proved writer outage. A silent or timed-out screen remains unknown.
+3. **A repair exists but is not authorised for release.** S1-Build has Pilot branch `engine-search-refresh-sync-trigger`, head [854ae14e1](https://github.com/msinghbs-ai/Coursefinder-Pilot/commit/854ae14e194251a0c04cbaef67c440a10ea99bcc), against Pilot main `9d7b9903d`; no PR and no exact-name Rule 0 approval. A rolled-back migration rehearsal passed, but its 60-second performance probe timed out. A later 300-second probe returned in 54 ms without running because another writer held the lock; pending remained 12. The speed-up is **not proved**. Platform Admin decision requested: approve exact scope **Engine-SearchRefreshSyncTrigger** for S1-Build governed implementation and release, with exact-head migration rehearsal, an uncontended performance proof, required checks, deployment evidence and targeted search/Website/Zoho parity. This record grants no approval.
 
-4. **Persistent stalled work is now bounded more accurately.** `NO_ROW_OFFERED` remains **4,149 intakes**; D is a proposed recovery path, not live. READY English rose to 159, oldest four days; nine new keys may lack a course, but that identity is unconfirmed. Proof-to-commit remains unmeasurable (`n=0`, commit time not recorded). The Course coverage fold loaded at 17:12 after intermittent failures; Queues & yield still has timeout reference `2JDWEF` and no Pipeline yield figures. Current Website/Zoho correctness and lag remain unknown.
+4. **The eleven-provider review has a safe disposition without production change.** Preserve history and keep retired, with no transfer or deletion, for Pacific Islands Institute 04324C, Redlands College 00923A, Mid City College 03627G, Nexgen 04151H, AISHE 04331D, Australian Educare College 04027A and Australasia International School 02747G. Hold Platinum Institute 03433F, Avalon College 04384B, ANIE 03682M and SAIBT/CELUSA 02193C for provider-identity review; similar or live registrations are not evidence of legal continuity. No successor mapping or merger is approved. S2-L1/COORD-S1 must return exact legal-entity and continuity evidence before proposing any transfer.
 
-5. **Link delivery has an explicit control decision.** The legacy search/enrolment/link jobs and `official-link-admit` target are inactive; the status of the current v7.2 `d74-official-links` consumer is not yet independently verified. Slot 2 reconciles state and produces **zero links by itself**. S2-Link's register is now 649 courses. AUT 054670D has exact own-host stored evidence and an expected first-field gain of one, but no live caller has consumed it. Programme Control has asked Platform Admin to choose a bounded current-v7.2 route action and explicitly rejects reviving retired legacy jobs by implication.
+5. **Parallel work remains staged, not released.** Slot 1 `engine-v74-reader-admission-alignment` is at `a801f6e8c`, no PR; exact-head QA after A3 remains pending and E/F remain unfinished. Acquisition Pilot draft [#2262](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2262) has successful Frontend, Security and Test evidence checks but no release authority. DataOps Pilot draft [#2263](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2263) remains review-only. Links has a records return but no accepted release. Reader Admin [#2496](https://github.com/msinghbs-ai/coursefinder-admin/pull/2496) remains open/conflicted and slot 3 is not cleared. No Pilot deployment or verified gain follows from any PR state.
 
-6. **S2 work remains staged or diagnostic, not achieved delivery.** S2-Fee has **91** schedule-route keys awaiting E5; S2-Reader expanded the capture-identity case to **90 keys** (78 with verified links); S2-AER's Macquarie delta is 14/14 in its offline reader check; S2-L1's 435-row decision-E checker is ready. Verified retained gain from these items remains **0**. S1-UniFinder-Recovery is still silent after 14 Dec 19:49 and has no confirmed timer; silence is not an engine outage.
-
-7. **CRICOS remains the immediate operational blocker.** The signed screen still offers **Approve retirement** for held run `93dd62bd`; active counts remain unchanged after the s1960 deployment, so actual retired = **0**. R1–R8, decision E, consumer parity and slot 5 remain waiting. The prior instruction to press Approve retirement once is unchanged and was not duplicated in the mailbox.
-
-### Decisions now with Platform Admin
-
-- **Two valid dates for one course period:** approve the generic rule that, where two current official start dates are valid for the same course/period and no precedence is evidenced, the automatic writer admits neither and sends both evidence-backed candidates to one Layer 4 decision. Recommend **approve**; it preserves GOLD2 and current values. No code or data action follows until the named Reader scope is cleared and implements it.
-- **AUT 054670D link operation:** approve one governed operation through the **current v7.2 `d74-official-links` path only**, conditional on S1-Build's existing export confirming a current D74 proof, exact course identity, no lock/pause and a currently consumed route. Recommend **approve conditionally**. If any condition is absent, do not run and return the first missing gate. Do not reactivate retired legacy search, no-page, Layer 4 auto-admit or old official-link jobs.
-
-This record requests decisions; it grants none.
+6. **Cadence and evidence remain separate.** Closed 17:00–18:00 reported 509 checks and 132 link receipts on 73 course-fields, but new versus refreshed cannot be compared across the retirement denominator change. The post-retirement comparison restarts from the signed 18:03 baseline **11,630 / 4,865 / 2,743**. Fees and intakes admitted in that closed hour were 0. `NO_ROW_OFFERED` intakes remain 4,149; 371 Curtin READY intakes remain fenced; proof-to-commit remains unmeasurable. DataOps part 2a is delivered; part 2b is re-timed to 20:30. AUT 054670D remains HOLD. S1-UniFinder-Recovery remains silent with no confirmed timer; silence is not an engine outage.
 
 ### Acceptance and next ownership
 
-- **F-OPS.07: PENDING.** No new Pilot deployment, retained AU gain, productive unattended cycle or consumer parity proof exists.
-- **COORD-S1:** enforce slots 2/4 terms; clear other slots only on their recorded gates; observe CRICOS/R1–R8.
-- **S1-Build:** finish E/F and the one slot-1 PR; deliver export part 2 by 18:30; identify the Firecrawl refusal caller and current v7.2 link consumer.
-- **S3-Release-QA:** verify the exact final slot-1 head, including D under per-module active versions; verify R1–R8 only after application.
-- **Programme Control cursor:** Admin `4c52d6b7f`; Pilot main `9d7b9903d`; slot 1 `d88056200`; next pass checks the two decisions, retirement/application, slots 2/4 branches and PRs, DataOps/Reader gates, QA, export part 2 and retained AU gains.
+- **F-OPS.07: PENDING.** Retirement ran, but search parity, R1–R8, consumer parity, a productive unattended cycle and comparable retained gains have not passed.
+- **Platform Admin:** decide exact-name **Engine-SearchRefreshSyncTrigger**. No approval by implication.
+- **S1-Build:** preserve the 12 pending requests; do not bypass checks; on approval, prove the fix uncontended, release through the governed path, then return deployed SHA, security, targeted UAT and search/Website/Zoho parity.
+- **COORD-S1 / S2-L1 / S3-Registers / QA:** finish the retired-set audit and R1–R8; maintain the provider dispositions above; keep slot 5 held until all gates pass.
+- **Programme Control cursor:** Admin `ee91df842b32dc052e98403764226c9834ec6593`; Pilot main `9d7b9903dc8e485de8c4bd82506bb8fb6f2d451d`; slot 1 `a801f6e8c185b575fda4b4357518d3e86fc322d8`; search repair `854ae14e194251a0c04cbaef67c440a10ea99bcc`; next pass checks the Rule 0 decision, search refresh drain and parity, R1–R8, exact-head QA, drafts #2262/#2263, part 2b and comparable gains.
 
 HANDOVER
 Calling chat: scheduled SS-Programme-Control wake under PC-V74-PARALLEL-01  
 Responding chat: SS-Programme-Control  
 Actual agent / model / effort: Codex / GPT-5 / not exposed  
-Next destination: Platform Admin, COORD-S1 and the named S1/S2/S3 lanes  
+Next destination: Platform Admin, COORD-S1, S1-Build, S2-L1, S3-Build-Registers and S3-Release-QA  
 Receiving agent: existing project-capable sessions  
 Recommended model / effort: as configured / high  
-Required action: Platform Admin decide the two-date rule and bounded current-v7.2 AUT link operation; COORD-S1 and S1-Build continue the recorded gates without legacy-route reactivation.  
+Required action: Platform Admin decide exact-name Engine-SearchRefreshSyncTrigger; operational lanes preserve pending work, prove the repair and complete R1–R8 without bypass or successor inference.  
 Return response to: SS-Programme-Control, with lane replies in each registered outbox.  
-Next booking: 15 Dec 2026, 18:16:00 AEDT.
+Next booking: 15 Dec 2026, 19:16:00 AEDT.
 
-Finished: 15 Dec 2026, 17:25:40 AEDT
+Finished: 15 Dec 2026, 18:22:50 AEDT
 <!-- PC-CHECKPOINT:END -->
 
 ## Standing approval and timing mandate
