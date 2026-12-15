@@ -61,6 +61,85 @@ Last updated: **13 Dec 20:05 AEDT** (read live, read-only; hourly checkpoint).
 Oldest deferred work at 16:12: `course-field-readiness` (due 15:45), `course-completeness-build` (15:52), `d74-descriptions` (15:52), `layer2-onboarding-snapshot` (15:53).
 **Stalled proof claims over 20 minutes: 36 at 17:27** (interrupted by the 16:49 timeout; draining one a run by design, S1-Build 17:25), after 0 at 17:03 (60 at 15:32, 53 at 15:45, 34 at 16:03); oldest claimed 14:56, all just before the 15:00 `data-delivery` failure. Interrupted-claim recovery is inside `Engine-AdmitWhatIsMissing`.
 
+## Platform Admin CRICOS final decision, 15 Dec 2026 (sent to COORD-S1 at 12:50)
+
+Verbatim:
+
+> PLATFORM ADMIN — CRICOS FINAL DECISION
+> 15 December 2026
+>
+> I approve the full retirement scope of 1,041 courses
+> across 487 providers for the following run only:
+>
+> 93dd62bd-90b2-4cfe-a41c-4ea64d05aa5a
+>
+> CRICOS edition: 1 December 2026
+> Expected course-ID MD5:
+> 5c38b798eea9ba5872beed672842a3bc
+>
+> The 455 historical manual edits are acknowledged.
+> Zero active locks must be reconfirmed.
+>
+> S1-Build: return the fresh fingerprint and current
+> membership count immediately. Do not wait for the
+> next scheduled checkpoint.
+>
+> Provided these match, I will execute the retirement
+> through my own signed-in Platform Admin session.
+>
+> Do not execute on my behalf.
+>
+> The 17 November plan must never be approved separately.
+> No automatic successor enrichment transfer.
+>
+> After execution, independently verify:
+>
+> - 1,041 course and registration retirements.
+> - Website v3 and Zoho exclusion.
+> - Search index refresh.
+> - Removal from active enrichment demand.
+> - Preservation of historical evidence.
+> - Review of the 11 providers left without courses.
+> - Revised university coverage denominator.
+> - No further acquisition spend on retired courses.
+>
+> Continue v7.4 engineering independently.
+>
+> The next engineering evidence expected is the working
+> branch and first implementation commit for
+> Engine-V74-ReaderAdmissionAlignment.
+>
+> Do not delay implementation for further routine
+> diagnostics or the CRICOS execution.
+
+**Recorded by COORD-S1 at 12:52.**
+
+**Status:**
+- Approved in scope: run `93dd62bd` only, 1,041 courses.
+- **Not executed.** The Platform Admin executes it in their own session once S1-Build's fresh fingerprint and count match.
+
+**Pre-execution checks:**
+
+| # | Check | Owner | State at 12:52 |
+|---|---|---|---|
+| P1 | Fresh course-id md5 = `5c38b798eea9ba5872beed672842a3bc` and count 1,041 | S1-Build | **requested now**; last reads 11:50 and 12:15–12:22 matched |
+| P2 | Zero active locks among the 1,041 | S1-Build, reconfirm | S1-Build 12:25: 0 (`pipeline.manual_locks` 1 row, not in the set) |
+| P2a | COORD-S1 signed-screen cross-check (Human Edits & Periodic Audit › All Human Edits, 12:5x) | COORD-S1 | **3 open human-edit locks platform-wide, all descriptions:** Melbourne 093590C course description; a Media Design School course (NZ); Victoria University (Sydney and Brisbane) university description. **None is a departing AU course.** 093590C is "Current" in the register (last seen 1 Dec). Locked field updates waiting: none. S1-Build to reconcile "1 open" (12:25) against the 3 shown |
+| P3 | The screen offers only the 2 Dec run | COORD-S1 | 12:42: one banner ("1041 courses left the register"), one Approve retirement button; the 17 Nov plan is not offered |
+
+**After execution, COORD-S1 verifies (R1 to R8):**
+
+| # | Verification | Evidence COORD-S1 will use |
+|---|---|---|
+| R1 | 1,041 course and registration retirements | Layer 1 Register banner cleared or run state; S1-Build's post-check count by lifecycle and registration status; a sample on the course screen (archived or retired) |
+| R2 | Website v3 and Zoho exclusion | Signed read-back of a sample of retired codes (the 10 complete courses first), with keys verified revoked |
+| R3 | Search index refresh | Projection or search heads advanced for the retired courses (S1-Build); a sample absent from Courses search with the active filter |
+| R4 | Removal from active enrichment demand | Coverage in scope 12,065 → 11,630 (AU International 2027, fixed cohort); Admission diagnostics queue items on retired courses closed |
+| R5 | Historical evidence kept | Evidence and receipts counts unchanged for a sample; no physical delete (S1-Build audit counts) |
+| R6 | The 11 providers left without courses | List with S1-Build's successor note; each reviewed for lifecycle and provider publication. **No automatic successor transfer** |
+| R7 | Revised university denominator | Coverage: university scope and priority complete (4,875 → about 4,865), reported as retirement and not as a gain |
+| R8 | No further acquisition spend on retired courses | Hourly export and Firecrawl or capture activity for retired codes over the next two cycles (S1-Build telemetry) |
+
 ## Platform Admin direction 15 Dec 2026 12:41 (immediate delivery coordination): product decisions and CRICOS final recommendation (recorded by COORD-S1 at 12:43)
 
 **Product decisions** (Platform Admin, to COORD-S1, 12:41). Words kept:
@@ -1094,3 +1173,4 @@ These were open on the 12 Dec register (now [`2026-12-12/WAVE-REGISTER.md`](2026
 - 11:29 (15 Dec) · **Platform Admin decision on CRICOS retirement and CSU 029254F recorded.** Receipt 270308 withdrawal authorised (S1-Build executes; COORD-S1 checks readmission hourly). CRICOS register screen: last check 2 Dec 06:05, weekly run due 9 Dec not started, 1,042 departed / 1,041 held for approval. COORD-S1's first actionable decision: approve the held run only after the edition and returned-course checks are on main.
 - 12:13 (15 Dec) · Hourly: 4,875 complete (0); closed hour 11:00: 3 intake receipts (CQU, Murdoch; newer-than-active mappings). **CSU 029254F: receipt 270308 withdrawn 11:20:49 (S1-Build, event 273126); the course detail at 12:04 shows Session 1 2027 and Session 2 2027 only; no readmission.** CRICOS: S2-L1 confirmed live that 1 Dec 2026 is the newest edition; the register screen shows schedule 'Weekly' but check and load every 30 days. Dispatch board reconciled: 7,395 lane rows, 0 duplicates, all provider counts match. All five S2 lanes are working; S2-Fee and S2-Calendar have actual wakes.
 - 12:43 (15 Dec) · Platform Admin 12:41 direction recorded: product decisions (research terms, externally hosted documents, 2026 fees labelled 2026). CRICOS final recommendation: approve run 93dd62bd in full after S1-Build re-reads the digest; the 25 'lock' cases are historical edits from exports before D46, with 0 active locks. Engine-V74-ReaderAdmissionAlignment: no Pilot branch visible at 12:4x.
+- 12:52 (15 Dec) · **Platform Admin approved the CRICOS retirement scope** (run 93dd62bd, 1,041 courses, md5 5c38b798, edition 1 Dec 2026); the Platform Admin executes in their own session once S1-Build's fresh fingerprint and count match. COORD-S1 screen check: 3 open human-edit locks, all descriptions, none on a departing AU course. S2L-X1 export delivered by S1-Build (392 courses, #2428). Engine-V74-ReaderAdmissionAlignment: still no Pilot branch at 12:50.
