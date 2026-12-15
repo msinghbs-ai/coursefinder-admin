@@ -1,0 +1,126 @@
+{
+  "batch": "33",
+  "target_edition": 2027,
+  "review_branch_baseline": "72253c233b67f77ac25aeb160330dddb3c3fed40",
+  "pilot_contract": {
+    "commit": "c0267ba15d0729b2eb13433c994371510561968b",
+    "pinned_fields_reader_build": "8932310b5ecc",
+    "link_proofs_v1_definition_md5": "443faab51e20e681d7ac0e60a68a93d7",
+    "link_batch_v1_definition_md5": "b64f0a81dc04d80c7f88c9618a8844ab",
+    "rules_sha_v1_definition_md5": "6f7d91fc951d932c300eb3707b1f946c",
+    "write_stop_v1_definition_md5": "4f98d38e46e5d16b89b04f47698fedf0",
+    "job_mapping_qualified_v1_definition_md5": "86a1d28a4ab32703d6d7174c0c75b6af"
+  },
+  "live_deltas": [],
+  "review_deltas": [],
+  "ready_existing_reader_routes": [
+    {
+      "provider": {
+        "id": "2c4f515c-c146-4e90-ba8a-294130aa1f40",
+        "name": "Queensland University of Technology",
+        "registration": "00213J",
+        "registration_status": "active",
+        "registration_valid_to": null,
+        "registration_evidence_id": "4ee25b3e-6373-4d67-b952-f852abbbc6cd",
+        "registration_evidence_sha256": "022074989379dd274c86ec396844c0220e603f15552e1f329f981ba2367bfe17"
+      },
+      "field": "official_link",
+      "target_edition_scope": "2027 service-run scope; the retained official URLs are uneditioned and prove no other field",
+      "proof_reason": "ROW_VERIFIED",
+      "course_count": 9,
+      "course_rows": "cases.csv",
+      "reader_job": {
+        "id": "fbe4af55-5e30-4ba6-9dfa-e701906537eb",
+        "route": "page_text_v1",
+        "state": "done",
+        "reader_build": "ac3969b4bb6c",
+        "items_total": 300,
+        "items_done": 300,
+        "items_failed": 0,
+        "manifest_settings_sha256": "a8b40edb63158c761526e814ddb0b7177f45e0aedf7895e3895cfc85fa785809",
+        "result_settings_sha256": "48927161c39b76c69140d3d2889aef2fbfc9ea226cfd41ca238d7fc9479b4068"
+      },
+      "source_job_mapping": {
+        "version": 6,
+        "state": "active_at_job",
+        "sha256": "48754f860e435a25d5ac8ef2fcf0db9d7827f1e7969d367549422dc77e9663b3"
+      },
+      "active_mapping": {
+        "version": 13,
+        "state": "active",
+        "sha256": "7bed727877c12b0a60e68fa79df789df3745029ab0f64576b6881f62f4987648",
+        "qualified_reader_build": "ac3969b4bb6c",
+        "qualified_settings_sha256": "b62139b502b85a9309a2bdd248222fed3e3d635fbec43983afc612f19fe2b548",
+        "current_job_mapping_qualified": true
+      },
+      "active_rules_sha256": "b932ca5736c59ecfa622caaf7a4fec10890509e7d847fb9fc49ab0857fb626fb",
+      "write_stop": null,
+      "guardrails": {
+        "active_cricos_course_registrations": 9,
+        "active_open_to_international_courses": 9,
+        "blank_course_urls": 1,
+        "matching_active_exact_links": 0,
+        "courses_with_prior_other_url_receipts": 8,
+        "exact_target_dispositions": 0,
+        "manual_locks": 0,
+        "open_locked_updates": 0,
+        "open_link_layer4_items": 0,
+        "active_overlap_jobs": 0
+      },
+      "service_contract": {
+        "function": "security.d74_link_batch_v1",
+        "arguments": {
+          "p_provider": "2c4f515c-c146-4e90-ba8a-294130aa1f40",
+          "p_year": 2027,
+          "p_limit": 30
+        },
+        "proof_positions": {"read_page": [1, 2, 3, 4, 5, 6, 7, 8, 9]},
+        "negative_and_unchanged_controls": {
+          "FIELD_ALREADY_FILLED": 14,
+          "IDENTITY_UNPROVED": 5,
+          "LINK_HELD": 1,
+          "LINK_NOT_COURSE_PAGE": 1
+        },
+        "invoked": false,
+        "activation_lane": "authorised integration lane only"
+      },
+      "projected_authorised_lane_effect": {
+        "new_official_link_rows": 9,
+        "course_url_fills": 1,
+        "existing_course_urls_replaced": 0,
+        "active_official_links_before": 295,
+        "active_official_links_after": 304,
+        "active_international_courses_with_url_before": 113,
+        "active_international_courses_with_url_after": 114,
+        "active_international_courses_without_url_before": 181,
+        "active_international_courses_without_url_after": 180
+      },
+      "decision": "READY_EXISTING_LINK_WRITER_ROUTE"
+    }
+  ],
+  "negative_controls_and_holds": {
+    "qut_limit_30": {
+      "FIELD_ALREADY_FILLED": 14,
+      "IDENTITY_UNPROVED": 5,
+      "LINK_HELD": 1,
+      "LINK_NOT_COURSE_PAGE": 1
+    },
+    "newcastle_fees": "INTERNATIONAL_VIEW_FALSE_NO_PROVED_INTERNATIONAL_FEE",
+    "curtin_links": "QUALIFIED_MAPPING_NOT_ACTIVE_MAPPING",
+    "uq_bond_uow_intakes": "QUOTE_TARGET_YEAR_OR_BINDING_UNPROVED",
+    "swinburne_intakes": "FIELD_ALREADY_FILLED"
+  },
+  "observed_external_admissions": [
+    {
+      "provider": "Flinders University",
+      "field": "intakes",
+      "receipt_id": 277568,
+      "course_code": "085908G",
+      "course": "Bachelor of Psychological Studies (Graduate Entry)",
+      "intake_label": "Semester 2",
+      "start_date": "2027-07-26",
+      "completed_at": "2026-12-15T07:12:12.925621Z"
+    }
+  ],
+  "new_admissions_by_ss_programme_control": 0
+}
