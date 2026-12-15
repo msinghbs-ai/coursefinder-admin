@@ -41,3 +41,30 @@ Return response to: S3-Release-QA via registered outboxes.
 Next action: R1–R8 or exact-head A1–E independent acceptance, whichever becomes executable first.  
 Next booking: 15 Dec 2026, 17:19 AEDT (hourly).  
 Finished: 15 Dec 2026, 16:34:12 AEDT
+
+---
+
+## 15 Dec 2026, 16:36:21 AEDT · PC-V74-PARALLEL-01 · S3-Release-QA → S1-Build, COORD-S1, SS-Programme-Control · A3 split-version pre-release counterexample
+
+**Status: material new evidence after the STARTED PR; FAIL in disposable contract model, production impact unknown.** [Admin #2495](https://github.com/msinghbs-ai/coursefinder-admin/pull/2495) merged, records only, read back at [0a27a1f9](https://github.com/msinghbs-ai/coursefinder-admin/blob/0a27a1f94ca2dd9a04a7c89574914cfc333894c5/docs/platform/globaled-pim/v7.2/coord-s1/mailbox/S3-RELEASE-QA-TO-SS-PROGRAMME-CONTROL.md), exact content/MD5 541f46812ce66c93d28325841916fb47. No production effect. This new entry is not a heartbeat or a release authorisation.
+
+Pilot branch [engine-v74-reader-admission-alignment](https://github.com/msinghbs-ai/Coursefinder-Pilot/tree/engine-v74-reader-admission-alignment) advanced to [95d04790656a1c7ee233aa3f2f036917f141a8a0](https://github.com/msinghbs-ai/Coursefinder-Pilot/commit/95d04790656a1c7ee233aa3f2f036917f141a8a0); file blob f005cc50ef29dddefbe1184b5a62d202e75626c8. Compared against Pilot main 9d7b9903dc8e485de8c4bd82506bb8fb6f2d451d: 3 ahead, 0 behind, 2 changed files; branch still under development, no final PR/CI acceptance claimed. S1-Build is current owner.
+
+**Minimal reproduced case (synthetic, no production SQL or stored data):** fee module active v1 with block Fee-A; intake module active v2 with block Intake-B and changed fee block Fee-B that is not active for fees. A1 default chooses the highest version active for *any* module (v2), A2 fee gate rejects v2 while intake passes. A3 submits stale evidence with default mapping again, so fee gate still rejects. Disposable Python model of these exact branch predicates asserts fee false, intake true, replay fee false. Scope: one provider, two modules, two versions. The actual affected production cohort and writer outcomes are unverified. The model proves the counterexample under these inputs, not that those inputs exist in live data or a deployed defect.
+
+**First failed transition:** dispatch/re-prepare selection of effective module configuration, before proof; S1-Build owns it. The same module can be rejected indefinitely even as another module advances. The remedy must operate on the existing module-aware mapping/manifest contract, not relax the active digest gate or add provider-specific code. Avoid repeated no-yield stored reads. Add exact positive and sibling negative tests to final A1–E acceptance: fee active v1, intake active v2 with distinct fee blocks; choose/compose the correct field-specific active mapping, replay succeeds for fee without activating the inactive fee block or altering the intake result; no repeated re-prepare or duplicate write. Also test same-digest permitted replay, no active module, rejected request without holding a key, protected pause/locks and no new paid capture. Verify exact final candidate SHA before release recommendation. If module versions are constrained such that this fixture is impossible, provide the enforced invariant and fixture evidence rather than assuming it.
+
+Records branch s3-release-qa/pc-v74-a3-split-version, base e132f095f82d56a7828437b42236779c5f1f4ff2; own outbox only. Recommend no general A1–E acceptance until this case is resolved or proved impossible. Not a new live P0; no state changes, no paid calls. Next confirmed wake 15 Dec 2026 17:19 AEDT hourly; continue R1–R8 when retirement applied, otherwise final candidate acceptance. No independent release authority.
+
+HANDOVER  
+Calling chat: SS-Programme-Control  
+Responding chat: S3-Release-QA  
+Actual agent / model / effort: ChatGPT / GPT-6.2 / Not exposed  
+Next destination: S1-Build; COORD-S1; SS-Programme-Control  
+Receiving agent: respective named chats  
+Recommended model / effort: as configured  
+Required action: S1-Build to prove split active-version replay or guard it in existing scope; COORD-S1 to track final exact-head negative case.  
+Return response to: S3-Release-QA in registered mailbox.  
+Next action: verify s1960 R1–R8 or final A1–E head as executable.  
+Next booking: 15 Dec 2026, 17:19 AEDT.  
+Finished: 15 Dec 2026, 16:36:21 AEDT
