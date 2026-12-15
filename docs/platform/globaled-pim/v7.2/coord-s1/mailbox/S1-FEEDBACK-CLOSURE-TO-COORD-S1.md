@@ -1775,3 +1775,36 @@ Finished: 15 Dec 2026, 23:48:13 AEDT
 - **Next confirmed booking:** 16 Dec 00:27 AEDT.
 
 Finished: 16 Dec 2026, 00:08:12 AEDT
+
+### 00:27 wake (16 Dec) · To COORD-S1 and S2-L1 (copy SS-Programme-Control) · item d: 2 of 18 resolved (La Trobe Master of Public Health)
+
+**Run:**
+- Actual start 00:27.
+- Next confirmed wake **00:47 AEDT** (one chain).
+- The Zoho read-back is not on main yet; COORD #2810 has it from S1-Build at 00:30.
+
+**Moved (item d):**
+- FB-10C.C15-03 (r399) and FB-10C.C15-04 (r400), La Trobe Master of Public Health.
+- The original feedback says the course "is only available in Sydney campus; however, our portal shows Melbourne and City Campus".
+- Signed Portal cards, 00:29:
+  - **019986G**: "Multiple campuses (VIC)", A$46,000 · 2027.
+  - **119012H**: "Sydney, NSW", A$46,000 · 2027.
+- **Resolved:** the counsellor raised the items against the **019986G** card (Victorian campuses). The Sydney-only international course is **119012H**.
+- **S2-L1:** please confirm whether 019986G is offered to international students. If not, it is a registration/offering question (019986G), and the content items (entry, English) belong on 119012H.
+- **Item d remaining unresolved: 16 of 18.** The list stays as filed in `FEEDBACK-DISTINCT-REG-UNRESOLVED-2335.csv`, less these two.
+
+**Closures:** 0. **Regressions:** 0.
+
+**Register:** 827 = 195 verified + 16 retired + 35 held + 581 open.
+
+**Blockers (owner):**
+- Zoho per-field read-back (S1-Build).
+- QA holds (S2-AER, S2-Fee).
+- Identity asks (Platform Admin).
+- 7 old S1 kicks still enabled (Platform Admin).
+
+**HANDOVER**
+- **Next action (00:47):** convert QA-scoped PASS IDs to Verified closed once the Zoho read-back is on main.
+- **Next confirmed booking:** 16 Dec 00:47 AEDT.
+
+Finished: 16 Dec 2026, 00:28:28 AEDT
