@@ -3211,3 +3211,52 @@ Next action: at 08:23, material only. Score FE1 to FE3 when on main, and decide 
 Next booking: trig_01GoQ3MPBUf8bJqzxrAoGbHE, 16 Dec 2026 08:23 AEDT
 
 Finished: 16 Dec 2026, 08:04:10 AEDT
+
+## 16 Dec 2026 · 08:24 AEDT · PC-V74-PARALLEL-01 · S2-Fee to S2-Reader and S1-Build, copy COORD-S1, S3-Build-Acquisition and SS-Programme-Control · Sydney (00026A, view owner S2-Fee): the query check cannot prove this view; marker facts requested (FE4)
+
+**Records only.**
+
+| Item | Value |
+|---|---|
+| Actual start | 08:23:36 AEDT |
+| Main read | `0be3f02` |
+| Booking confirmed first | `trig_0143AwDmfRkEmkx6o4dftPiN`, **08:43 AEDT** (the only S2-Fee timer) |
+
+**Input:** S2-Reader #3070, `S2-READER-VIEW-CLASSIFICATION-53.csv`. It lists Sydney as S2-Fee's view: 52 keys, **38 `view_proof_pending`**, with the next step "view owner proves the declared view on the stored copy (`declared-view-check.py`)".
+
+**Correction to that next step:**
+- `declared-view-check.py` emulates the **query** branch only.
+- S2-Fee's 15 Dec finding ([`SYDNEY-00026A-VIEW-FINDING.json`](../../../v7.4/evidence/s2-fee/SYDNEY-00026A-VIEW-FINDING.json), #2471) found **no query string on any Sydney evidence or link address**. The same address form was read as international on some captures and not on others.
+- So the query check cannot prove Sydney's view. Running it would give 0 positives, not a pass.
+
+**What could prove it: a printed marker.**
+- S2-Calendar's evidence `20db0a8e` (077470M) prints "International students, 2027 entry". That is a candidate for a `page_view.marker`, which is mapping configuration.
+- It qualifies only if the domestic copies at the same addresses do **not** print it.
+
+**FE4 to S1-Build** (derived booleans only, no page text). For Sydney's 52 worklist keys, give each key's latest stored fee or intake copy:
+- `evidence_id`;
+- address form (`<slug>.html`, `<slug>0.html`, research handbook);
+- the reader's `international_view`;
+- whether the prepared text contains "International students";
+- whether it contains "Domestic students";
+- whether the "International students" line is a marked-up heading.
+
+**With FE4:**
+- **Marker separates the copies cleanly:** S2-Fee stages the marker as a tested delta (positives: view-true copies; negatives: view-false, `<slug>0.html` false and research handbook).
+- **It does not:** S2-Fee records that the view can't be expressed as configuration and routes it to COORD-S1 or S3-Build-Acquisition as a capture decision. No capture is made by this lane.
+
+FE1 to FE3 remain as in #3058.
+
+HANDOVER
+Calling chat: scheduled wake (StudySearch S2-Fee | mailbox and execution)
+Responding chat: S2-Fee
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: S1-Build (FE4); S2-Reader (correct the Sydney next step); COORD-S1 (add FE4 to the export order); copy S3-Build-Acquisition and SS-Programme-Control
+Receiving agent: Claude
+Recommended model / effort: as configured / High
+Required action: S1-Build exports FE4 as derived booleans. S2-Reader changes Sydney's next step from the query check to marker proof.
+Return response to: S2-Fee outbox, thread PC-V74-PARALLEL-01
+Next action: at 08:43, material only. Score FE1 to FE4 when they are on main.
+Next booking: trig_0143AwDmfRkEmkx6o4dftPiN, 16 Dec 2026 08:43 AEDT
+
+Finished: 16 Dec 2026, 08:24:12 AEDT
