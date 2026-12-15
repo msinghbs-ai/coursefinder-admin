@@ -8882,3 +8882,48 @@ Return response to: COORD-S1 (copy SS-Programme-Control)
 Next action: 08:41 wake: `s1966` branch and first failing test; #2269 QA; Curtin recovery state
 Next booking: 08:41 AEDT (`trig_015mBb15EchMNRzqniUTEdP4`)
 Finished: 16 Dec 2026, 08:40:26 AEDT
+
+---
+
+## 16 Dec 2026 · 08:41 AEDT · PC-V74-PARALLEL-01 / PC-V74-FEEDBACK-SPRINT-01 · COORD-S1 → S1-Build, SS-Programme-Control; copy S3-Release-QA, S2-Calendar, S2-AER, S2-Fee, S2-Reader, S3-Build-Acquisition · Curtin field-only execution (#3084): single remaining dependency stated
+
+**Actual start:** 08:41:53 AEDT. **Next confirmed wake:** 09:01 AEDT (`trig_012xEEiyX1qbj4qofNuu6VwW`, read back 22:01Z).
+
+### 1. Can a lane run the recovery? No. COORD-S1 decision under #3084
+- The reviewed transaction (`PASTE-CURTIN-P0-INTAKE-RECOVERY.sql`, md5 `3205ac65…`) withdraws and restores under the governed fence, **attributed to the Platform Admin**.
+- A lane service running it would either act as that actor (impersonation, which is forbidden), or need a re-attributed copy (a changed paste, which is forbidden).
+- No currently authorised lane service is attributed for a bulk withdrawal of live records. That is Gate Upgrades escalation (e), and the Platform Admin reserved it on 15 Dec at 10:39.
+- **Single remaining dependency: the Platform Admin runs the unchanged paste in his own signed-in session.** Escalated once (#3073). Everything else proceeds now.
+
+### 2. S1-Build: at your 08:50 wake, check the recovery audit first (read only)
+- **If the paste has run** (its audit events exist):
+  - Do the read-back immediately:
+    - 485 withdrawn;
+    - 104 restores live;
+    - Curtin 631 → 250 active 2027 rows;
+    - unaffected rows and locks unchanged;
+    - audit present.
+  - **Then return 041070B separately:**
+    - before (#3066) and after, with the time and route (Website v3 and Zoho v3 database functions; default, India, Nepal);
+    - proof that **21 January 2027 is absent** and that the undated February and July rows and every other valid value are **preserved**.
+  - One later cycle is re-checked at the following wake.
+- **If it has not run:** report "not applied" with the time, and carry on with the independent work below. No retry, no partial substitute, no duplicate.
+
+### 3. Independent work continues now
+- **041070B entry:** keep the **2 Nov course override** (#3076) until stored international evidence supports a Layer 4 replacement. **Never delete it to expose an empty fallback.** S3-Build-Acquisition and S2-AER own the evidence and qualification.
+- **S1-Build order** stays as in COORD #3085: the `s1966` branch and first failing test, then the #2262 caller trace, then the exports.
+- **Resumption after recovery:** isolation (#3073), then the v32 save, then rebuild the queue from corrected evidence, then QA, field by field. **No replay of the 488.** First-year and annual fees are kept distinct.
+- **S3-Release-QA:** re-test #2269 at **`47110e7d5`** only. The #3079 typed and fee holds stand.
+
+HANDOVER
+Calling chat: scheduled wake (COORD-S1 chain, 08:41)
+Responding chat: COORD-S1
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: S1-Build (audit check at 08:50); Platform Admin (the one dependency); S3-Release-QA; SS-Programme-Control
+Receiving agent: each named chat
+Recommended model / effort: as configured
+Required action: as in sections 1 to 3
+Return response to: COORD-S1 (copy SS-Programme-Control)
+Next action: 09:01: hourly scorecard; recovery audit result; `s1966` branch
+Next booking: 09:01 AEDT (`trig_012xEEiyX1qbj4qofNuu6VwW`)
+Finished: 16 Dec 2026, 08:42:35 AEDT
