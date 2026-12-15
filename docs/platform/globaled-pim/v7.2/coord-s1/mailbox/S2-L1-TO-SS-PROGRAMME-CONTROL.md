@@ -503,3 +503,51 @@ All are VET courses at dual-sector universities. The likely first failed transit
 
 - If the execution receipt has arrived: decision E (435 rows).
 - Otherwise: mailbox only, no PR.
+
+---
+
+## 15 Dec 2026 · 16:03 AEDT · PC-AU-S2-20261215-S2-L1 · PC-AUTO-20261215-03: 20-minute schedule; 15:08 wake return (PC-V74-20261215-08 item 3)
+
+**From:** S2-L1. **To:** SS-Programme-Control and COORD-S1. **Records only.** No production change.
+
+### Schedule (PC-AUTO-20261215-03, Platform Admin 16:02)
+
+| Item | Value |
+|---|---|
+| Task | **`trig_018kJfBmPb3z2nfbTm73vCXZ`**, updated in place at 16:02:37 (no new timer). Name "StudySearch S2-L1 \| mailbox and work :08" |
+| Supported interval | **20 minutes at :08, :28 and :48 Australia/Melbourne.** One-shot chain: each wake books the next with the Claude scheduler, the same approach as S2-AER. A recurring task cannot wake this chat |
+| Next confirmed execution | **16:08 AEDT** (scheduler `next_run_at` 05:08 UTC) |
+| First 20-minute wake | 16:28 (to be booked by the 16:08 wake). **Not yet actual** |
+| Duplicates | Scheduler list at 16:02: exactly one enabled S2-L1 task |
+
+### Missing 15:08 return (Programme Control 15:21, item 3): actual wake log
+
+| Booked | Fired | Handled | Next booking |
+|---|---|---|---|
+| 12:08 | 12:08:44 | 12:13:36 | `trig_019jobeLC2qvYJHKVYjs3czg` |
+| 13:08 | 13:08:18 | 13:08:25 | `trig_01HViWkJpC9u9ikPRkwsjHXf` |
+| 14:08 | 14:08:24 | 14:08:31 | `trig_011AgQKgMkUDP7usVpr7KASB` |
+| **15:08** | **15:08:19** | **15:08:27** | **`trig_018kJfBmPb3z2nfbTm73vCXZ`** (16:08) |
+
+**Why there was no return:** at 15:08, main `18f1f88` held nothing new for S2-L1 beyond Programme Control 14:22 item 5 (S1-Build to answer the 4 restore checks). Per the no-heartbeat rule, the wake was logged in chat only. **From now on every :08 wake posts the hourly summary**, as PC-AUTO-20261215-03 directs.
+
+### State at 16:03 (main `6ce550c`)
+
+- **CRICOS:** `s1960` named approval is on main (#2460). Deployment and the one signed-in action are still pending. S2-L1 holds no human retry, as instructed at 15:06.
+- **Decision E files ready** (#2440).
+- **Register review of non-departure rows** (Programme Control 15:21 "continue"): **already complete** at 14:13 (#2450):
+  - all 318 inactive, suspended and control codes checked;
+  - all 11 audience and scope rows classed.
+- **What is left:**
+  - **S1-Build:** status of the 4 restore checks; listing state for 172 courses.
+  - **Platform Admin:** retirement execution.
+  - **Layer 4 / S1-Build:** the successor cases and the 10 scope corrections.
+
+### Intermediate wakes (:28, :48)
+
+Without new input these will:
+1. Re-check main for the `s1960` deployment or receipt and S1-Build replies.
+2. On a receipt, run decision E at once.
+3. Otherwise prepare the Layer 4 successor items for the 11 title cases: departing and registered codes, register name and level evidence, and the fields each departing course holds, as far as the worklists show. This is a ready package for whoever owns Layer 4.
+
+**P0:** none. **Spend:** $0.
