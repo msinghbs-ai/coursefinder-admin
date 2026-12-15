@@ -1,0 +1,18 @@
+diff --git a/supabase/functions/coverage-sweep/ondemand.ts b/supabase/functions/coverage-sweep/ondemand.ts
+index b6738c54..1e2a35a8 100644
+--- a/supabase/functions/coverage-sweep/ondemand.ts
++++ b/supabase/functions/coverage-sweep/ondemand.ts
+@@ -292,7 +292,12 @@ export function amountYear(text: string, matchFrom: number, matchTo: number, fro
+   const own = years(row)
+   if (own.length) {
+     const y = pick(own)
+-    return y !== "unclear" && n > 1 && distinct(own) === 1 && head && distinct(years(head)) > 1 ? "unclear" : y
++    // the row's year may be a label here too: the line directly over these rows of figures prints another single year (one column, "2026"), or the
++    // row's only year comes after a later figure ("A$40,000 a year, A$42,000 from 2027")
++    let over = up(row)
++    for (let i = 0; over && i < ROWS_UP && (figures(over).length || !/[0-9A-Za-z]/.test(text.slice(over.from, over.to))); i++) over = up(over)
++    const later = figs.find((x) => x.at >= to)?.at
++    return y !== "unclear" && distinct(own) === 1 && ((over && years(over).some((x) => x.y !== y)) || (later !== undefined && own.every((x) => x.at > later))) ? "unclear" : y
+   }
+   // a year printed under the amount, before any other figure
+   const under: number[] = []
