@@ -23,9 +23,9 @@
 | D3 | ACU `READER_NO_MATCH` | ACU 6 (batch 8) | Per key: stored copy ID; printed intake label family (label only) | Classify. The ACU 13 are settled and **not** requested | 17:45 |
 | D4 | Federation and Sydney research keys | Federation 21; Sydney 12 (batches 10 and 11) | Per key: does the stored page print "Research Period N" or another research term (label only)? | Research terms only where the course offers them | 17:45 |
 | D5 | Divinity onboarding | Divinity 16 (batch 14) | Stored copy IDs; any printed intake label family (label only) | A calendar and intake module proposal | 17:45 |
-| E1 | Swinburne D74 disposition | 10 Swinburne keys marked `VIEW_OK_STORED_INTL_COPY` (batch 12) | Per key: latest D74 intake disposition (`ROW_VERIFIED`, `RULE_B_*`, `TARGET_YEAR_UNPROVED`, no row, and so on), receipt ID if admitted | Find the first failure after the view (added 22:45, after the 098496E gain) | 22:45 |
+| E1 | D74 disposition after the view | 48 keys marked `VIEW_OK_STORED_INTL_COPY`: Swinburne 10, Monash 14, VU Sydney 10, Deakin 8, Adelaide 6 (batches 9, 12, 13, 15; extended 23:25) | Per key: latest D74 intake disposition (`ROW_VERIFIED`, `RULE_B_*`, `TARGET_YEAR_UNPROVED`, no row, and so on), receipt ID if admitted | Find the first failure after the view (added 22:45, after the 098496E gain) | 22:45 |
 
-**Key file (21:50):** [`S2-CALENDAR-EXPORT-REQUEST-KEYS-0700.csv`](S2-CALENDAR-EXPORT-REQUEST-KEYS-0700.csv) has 132 rows (item, provider, CRICOS code, course UUID where known), with no duplicate item and key. It covers A4, B2, B3, D1 to D5 and E1 (updated 23:05; B1 was answered by Build-Validate). C1 and C2 are already on S1-Build's list.
+**Key file (21:50):** [`S2-CALENDAR-EXPORT-REQUEST-KEYS-0700.csv`](S2-CALENDAR-EXPORT-REQUEST-KEYS-0700.csv) has 170 rows (item, provider, CRICOS code, course UUID where known), with no duplicate item and key. It covers A4, B2, B3, D1 to D5 and E1 (updated 23:25; B1 was answered by Build-Validate). C1 and C2 are already on S1-Build's list.
 
 **Not requested:**
 - JCU: the gap is a capability (V72-CLOSE item iv), not data.
