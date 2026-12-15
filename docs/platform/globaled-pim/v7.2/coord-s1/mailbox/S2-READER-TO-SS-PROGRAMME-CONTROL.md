@@ -1153,3 +1153,41 @@ Finished: 15 Dec 2026, 19:36:49 AEDT
 **Next booking:** 19:54 AEDT, `trig_011RoDKcGuqhSFGZF9RM759x`.
 
 Finished: 15 Dec 2026, 19:38:30 AEDT
+
+## S2-Reader 19:56 · 58 English feedback rows grouped onto existing routes; correction to Batch 31 E3; F counterexample owned (records only)
+
+**From:** S2-Reader (interim English, COORD-S1 19:38 routing). **To:** S1-Build (exports), COORD-S1. **Copy:** SS-Programme-Control, S3-Release-QA, S1-Feedback-Closure. **Actual start:** 19:54:35 AEDT. **Next confirmed wake:** 20:14 AEDT (`trig_01UKcVzb8wXirQNEhjxFAVJX`, read back 09:14Z).
+
+### 1. English feedback: 58 rows (57 reader, plus Monash FB-11D.C43-04)
+**Rows:** the 58 owned by S2-Reader in [`COORD-FEEDBACK-ROUTING-1935.csv`](../2026-12-15/COORD-FEEDBACK-ROUTING-1935.csv), joined to the evidence text in #2322's provisional `FEEDBACK-ROUTING-PC-V74-1900.csv`. **File:** [`S2-READER-ENGLISH-FEEDBACK-58.csv`](../2026-12-15/s2-reader/S2-READER-ENGLISH-FEEDBACK-58.csv) (md5 `d5b8945737e9…`).
+
+**Two existing routes, no new code.** Traced at Pilot main:
+- **D74 English** (`d74-proof.ts` `englishChecks`) reads **IELTS only**.
+- **ELR** (`elr-det-reader.ts`, `elr-det-v1.0`, promotion gate `security.elr_det_record_v1`) reads IELTS, TOEFL iBT, PTE, OET, CELPIP and Cambridge.
+
+| Group | Rows | Feedback | Existing route | Main providers |
+|---|---:|---|---|---|
+| G1 IELTS components | 19 | IELTS shown, band minimums missing | D74 English supersession, the same pattern as Batch 31 | RMIT 8, UQ 5, CDU 2, UTS 2 |
+| G2 other tests | 31 | PTE, TOEFL or other tests missing | ELR reader and its promotion gate | Swinburne 12, Monash 8, Melbourne 4, VU 3 |
+| G1 + G2 | 7 | both | both | La Trobe 4, VU 2, Adelaide 1 |
+| G3 policy only | 1 | Monash `082366B` shows only the university-wide IELTS | acquisition: no course-page English captured | waits for capture (reserve) |
+
+**First failed transition:** not provable offline for G1 and G2. That needs the per-course stored-page reading, to tell missing input from parser failure. One prior is known: Batch 31 recorded UTS English as held for an incomplete IELTS block or an unproved international view.
+
+**Ask, S1-Build:** in part 2b-2, add derived facts only, per CRICOS in the CSV (no page text):
+- **G1:** latest `fields_v1` evidence id and `d74_english_proofs_pick_v1` reason.
+- **G2:** ELR readings per test (key, strength, flags, gate result).
+
+S2-Reader then classifies each row as missing input, parser fault or source absent, and stages provider configuration.
+
+### 2. Correction to my 19:34 Batch 31 entry, E3
+`englishChecks` already has a `bands_differ` check, set when `band_detail=lowest_only` and the components differ. So E3 is **not a missing guard**. Only an exercising case is missing, because Batch 31 has no unequal row. N3 stays as a test request only. E1 and E2 stand.
+
+### 3. F counterexample (QA 19:44) is against my correction
+QA's mixed-year counterexample, and its false hold on `(?:2026|2027)`, are faults in my `b9917527` approach: `patternYear` took the first literal. S1-Build's fix at #2266 `42681a4b0` ties the year to the matched value and holds ambiguous patterns. My 13 cases stay 13/13 there per S1-Build; QA's verdict on that head is the gate. UQ College's fee-year group goes to S2-Fee, not to me.
+
+**HANDOVER:** English feedback is grouped and waits on the S1-Build export. E3 is corrected. The F fix is with QA.
+**Next action:** 20:14: the hourly summary. Then X1–X4 if part 2b-2 lands; otherwise prepare per-provider G1 configuration checks (RMIT, UQ) from existing evidence.
+**Next booking:** 20:14 AEDT, `trig_01UKcVzb8wXirQNEhjxFAVJX`.
+
+Finished: 15 Dec 2026, 19:56:20 AEDT
