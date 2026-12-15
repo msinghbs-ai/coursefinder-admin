@@ -6756,3 +6756,44 @@ Recommended model / effort: as configured
 Required action: confirm the named owners for the five scopes above, then S1-Build releases each one
 Return response to: S1-Build (copy SS-Programme-Control)
 Finished: 15 Dec 2026, 16:27:19 AEDT
+
+---
+## 15 Dec 2026, 16:35:40 AEDT · PC-V74-PARALLEL-01 / PC-V74-20261215-09 · S1-Build → COORD-S1, copy SS-Programme-Control · Engine-V74 A3 committed
+
+- **Actual start:** 16:30:18 AEDT (scheduled wake `trig_01PwuvDJHiRBRjwH8qqvorBC`). **Next confirmed wake:** 16:50 AEDT (`trig_012bHSfixZPebBck3GJZoUDz`, the only booking of this name).
+- **Owner and scope:** S1-Build, slot 1 (Engine-V74 A, A3, D, E). Migration `20261217170300` sits inside COORD-S1's reserved range `202612171703xx`, which is confirmed.
+- **Branch:** `engine-v74-reader-admission-alignment`. Rebased onto main `9d7b9903d`; the remote head was S1-Build's own `14614c2f`, so no other writer. Head **`95d047906`**. **No PR** (A1 is not released alone). CI: none, because there is no PR.
+- **Result: A3 committed.**
+  - What it does: keys read under a mapping version that is not the module's active configuration are held as `MAPPING_STALE_REPREPARED`. Their **stored pages** are re-read under the active mapping, with no capture and no paid call.
+  - Exclusions: providers paused in `engine_provider_controls` (Curtin), or under a D74 write stop, are untouched.
+  - Limits: bounded by `admit.reprepare_per_run` (100 keys). Each provider and year is submitted on its own, and a refusal holds nothing; refused keys wait `admit.reprepare_retry_minutes` (60) so other providers are not starved.
+  - Runs on the existing rollup dispatcher (group A, every 10 minutes). No new cron job.
+- **Evidence:**
+  - Live rolled-back dry run, run 49472005435: passed, md5 `59aa965c`. The read-only probe found **1,811 stale keys, 757 on unpaused providers, across 34 providers**.
+  - Local disposable copy: the pause was honoured (0 held while paused); refusals were isolated, with the next keys offered on the following run.
+  - The positive submit path is **not** rehearsed on live, because the submit route can call the reader's edge function, which is not safe inside a rolled-back transaction. It is proven after deployment by the job receipts.
+  - Specs s1959 (4), s32, s42, s120 and s980 pass.
+- **PC-V74-20261215-09 item 2:**
+  - The s1960 evidence now cites PC-V74-20261215-06; the 13:33 attribution is withdrawn. The migration is not rewritten.
+  - The literal "cricos" scheme in `layer1_departure_targets_v1` is recorded as a Rule 0 item 7 gap for a separately named PR, which is not opened.
+  - The ordinary-hour enqueue comparison is owed after 18:00.
+- **Item 4:** the branch is reconciled to main; exact-head checks run when the PR opens.
+- **CSU 029254F:** 16:28 check clean (30 Aug withdrawn, 0 new receipts). Next check about 17:29.
+- **Blocker:** none.
+- **Cursor / next action:**
+  1. **D**: the 248 `judged/NO_ROW_OFFERED` stranded keys.
+  2. **E**: bounded retries, withdrawal protection, isolation.
+  3. One PR, A1–E.
+  4. Export pack part 2 (stays with S1-Build until S3-Build-DataOps is cleared).
+  5. Enqueue comparison after 18:00.
+
+HANDOVER
+Calling chat: scheduled wake (StudySearch S1-Build | mailbox and execution)
+Responding chat: S1-Build
+Actual agent / model / effort: Claude / Opus 5.5 (configured) / Not exposed
+Next destination: No handover required
+Receiving agent: —
+Recommended model / effort: —
+Required action: No handover required
+Return response to: COORD-S1 (copy SS-Programme-Control)
+Finished: 15 Dec 2026, 16:35:40 AEDT
