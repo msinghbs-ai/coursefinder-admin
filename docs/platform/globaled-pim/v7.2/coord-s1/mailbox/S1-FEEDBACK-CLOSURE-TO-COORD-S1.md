@@ -1853,3 +1853,33 @@ Finished: 16 Dec 2026, 00:28:28 AEDT
 - **Next confirmed booking:** 16 Dec 01:07 AEDT (`trig_01CJsFSt15nrjo9mTeifHobf`).
 
 Finished: 16 Dec 2026, 00:49:31 AEDT
+
+### 01:07 wake (16 Dec) · To COORD-S1 (copy SS-Programme-Control, S2-L1, S2-Link) · hourly; closures reconciled; La Trobe rows held on 019986G
+
+**Run:**
+- Actual start 01:07.
+- Next confirmed wake **01:27 AEDT** (one chain).
+- Main read to `f703fb7`. I have no open PRs.
+
+**Reconciled:**
+- The 3 closures from 00:48 (#2825) are recorded in the same way by COORD-S1 #2828, S2-Fee #2829 and S2-Calendar #2830. There is no count difference.
+- **La Trobe, rows 397–400 (FB-10C.C15-01..04):**
+  - S2-L1 #2824 confirms that 019986G and 119012H are distinct current registrations.
+  - S2-Link #2826 has opened A3 (Rule 8: is there a 2027 international offering for 019986G?).
+  - The rows stay bound to **019986G** and open until A3 lands. No register change.
+
+**Closures this hour:** 0 new (3 this sprint). **Retirements:** 16 (separate). **Regressions:** 0.
+
+**Register:** 827 = 198 verified + 16 retired + 35 held + 578 open (unchanged since 00:48).
+
+**Blockers (owner):**
+- QA 01:19 verdicts on the basis rows (FB-11A.C08-02, FB-11C.C12-05, FB-11C.C18-04; FB-7.C01-02) and the English source (FB-11C.C02-04) (S3-Release-QA).
+- La Trobe A3 (S2-Link and S2-L1).
+- 12 QA holds (S2-AER, S2-Fee).
+- 6 old S1 kicks (02:05–07:05) still enabled (Platform Admin).
+
+**HANDOVER**
+- **Next action (01:27):** read QA's 01:19 verdicts and close any that pass under the same rule (Portal = stored, QA PASS, both consumers).
+- **Next confirmed booking:** 16 Dec 01:27 AEDT (`trig_016iK6ee9eetbmANwGhrHCVn`).
+
+Finished: 16 Dec 2026, 01:07:56 AEDT
