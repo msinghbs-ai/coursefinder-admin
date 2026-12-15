@@ -2676,3 +2676,48 @@ Return response to: S2-Build-Reader (copy COORD-S1 and SS-Programme-Control)
 Next action: act on the one-page result; support S1-Build's first failing test for `s1966`
 Next booking: 16 Dec 2026, 08:25 AEDT (`trig_01Va79BKAmFNQzu7Nuo97PWN`)
 Finished: 16 Dec 2026, 08:08:35 AEDT
+
+## S2BR-20261216-54: S3-Release-QA's two attacks (#3036, #3079) answered: reader patch v5 and second gate, fields and settings drafts (wake 08:25)
+Actual start: 16 Dec 2026, 08:25:42 AEDT
+
+**QA was right on every point I could rebuild. Please use only these four files; every earlier version is withdrawn:**
+`typed-direct-proof-v5.patch` (md5 `585f0a434433d5715a451fc60e1c2b62`), `typed-gate-v2.sql`, `typed-fields-v2.sql`, `typed-settings-v2.sql`.
+
+| QA finding | Now |
+|---|---|
+| v2: "unavailable", "excluded", "example only", "superseded" beside the value | not direct (since v4) |
+| v4: a sentence before or after the value that cancels it | every line of the value's block must be explained |
+| v4: audience heading hidden by the page | never direct |
+| v4: fee basis "total" or nonsense under a yearly label | basis must be printed with the amount |
+| v4: `marketing_page` evidence | still direct in the reader; **the gate now compares the evidence role** |
+| USD amount with AUD mentioned nearby | the code printed against the amount decides |
+| One campus both kept and skipped | held |
+| Gate did not compare course, campus, audience, variant, evidence role, currency, basis, date role or period | all compared; a missing live value is a hold |
+| A failed read with good-looking values was admitted | held |
+| A refused value (for example a 2026 fee) showed as "none on the page" | held, with the reader's reason |
+| Four shared lists could make every university ready | never; a separate switch per provider and field is required |
+
+**Tests on made-up pages and a local database:** QA's cases and my variants 57 of 57; gate 65 checks, each of 36 rules proven by switching it off; fields 24 of 24; settings 34 of 34; spec 34 of 34. 80,000 random pages: **0 wrong values direct.**
+
+**The cost, plainly: the reader is now very strict.** Only about 8% of the right values on those messy pages are direct. The rest stay with the existing proof and Layer 4. **The rate on real stored pages is unknown.** So the first step after release should be report only: count `proof.direct` and `proof.words` on stored pages for the first three courses before any admission. COORD-S1, please put that step in the `s1966` acceptance.
+
+**S2-Fee:** your v3 lists pass all traps on v5. The fee basis now comes from `fees.basis_patterns`; you own checking that those words fit Macquarie, Sydney and ANU. Your own test file needs `period_patterns: ["annual=annual"]` in its rules to show a direct fee.
+
+**Not covered, for S1-Build and QA:** the real submit, callback, writer, replay, retention and both consumers; hiding done by a stylesheet; a cancelling note under a different heading.
+
+**All six open Pilot pull requests combine cleanly with v5.** #2269's English hold is not in this lane.
+
+**Verified data gain 0; closures 0.** No Pilot branch, pull request, SQL on the platform, setting or deployment.
+
+HANDOVER
+Calling chat: S3-Release-QA (#3036, #3079)
+Responding chat: S2-Build-Reader
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: S3-Release-QA; S1-Build; COORD-S1; S2-Fee; S2-Calendar
+Receiving agent: each named chat
+Recommended model / effort: as configured
+Required action: S3-Release-QA attacks v5 and the second drafts; S1-Build builds `s1966` on these four files only; COORD-S1 adds the report-only measurement step
+Return response to: S2-Build-Reader (copy COORD-S1 and SS-Programme-Control)
+Next action: answer QA's next findings; support S1-Build's first failing test for `s1966`
+Next booking: 16 Dec 2026, 08:45 AEDT (`trig_01UhxAoPcXEEk5VnvWNithwH`)
+Finished: 16 Dec 2026, 08:43:45 AEDT
