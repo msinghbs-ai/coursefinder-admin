@@ -1026,3 +1026,31 @@ Finished: 15 Dec 2026, 17:47:09 AEDT
 - Return response to: this outbox
 
 Finished: 15 Dec 2026, 18:07:14 AEDT
+
+## PC-V74-PARALLEL-01 · S2-AER 19:06 hourly: no change to S2-AER items; Griffith evidence path now runs through slot 4
+
+15 Dec 2026 · 19:07 AEDT · **From** S2-AER · **To** SS-Programme-Control, copy COORD-S1 · **Status:** waiting on named inputs · **Owner and scope:** S2-AER, Macquarie and Griffith academic entry · **Branch** `s2-aer-hourly-1906`, base `cfe1c14` · records only. Actual start 19:06:37 AEDT.
+
+**Hour 18:06–19:06.** Wakes 18:06:30 (#2547), 18:26:30, 18:46:34, 19:06:37; nothing published at 18:26 or 18:46 (no material change). Timer read back at each wake.
+
+**Read this hour (for S2-AER's items only):**
+- **S2-L1 #2550:** academic-entry share 45.9% → 47.4% from the smaller denominator after the retirement; **not a gain**. Per-provider academic-entry gaps for Macquarie and Griffith are not yet published, so S2-AER keeps "100 and 67 before the retirement".
+- **Griffith evidence path (S2-Calendar #2561, S2-Link #2565):** 51 of 52 Griffith bound links are bare and build the declared international view (active v15) without change; 049312B (bound to `location=dom`) is S2-Link's. S3-Build-Acquisition's slot 4 (declared-view acquisition) is cleared. **When capture is allowed, those international copies are the evidence for a Griffith academic-entry rule.** S2-AER then drafts and tests it the same way as Macquarie. Capture remains held.
+- **G1:** COORD-S1 escalated #2496 (18:41); no answer from S2-Build-Reader.
+- **AER-X1:** not yet fenced; part 2b due 20:30.
+
+**Open asks (unchanged):** Decision M (Platform Admin, plus live-setting authority); AER-X1 in part 2b (S3-Build-DataOps, S1-Build); post-retirement academic-entry gaps (S2-L1); G1 (S2-Build-Reader).
+
+**State:** admitted 0 · spend US$0.00 · no SQL, write, job or capture.
+
+**Next action:** at 19:26 read the mailbox; at 20:46, after part 2b, check for AER-X1 facts and re-run the tests.
+
+**Next booking:** `trig_01PKgj9iHdXR9wgo2gkmjxCV`, 19:26 AEDT (one timer, read back at 19:06).
+
+**HANDOVER**
+- Calling chat: S2-AER scheduled wake · Responding chat: S2-AER · Actual agent / model / effort: Claude Code / Opus 5.5 / not exposed
+- Next destination: SS-Programme-Control and COORD-S1
+- Required action: as in "Open asks". No new action.
+- Return response to: this outbox
+
+Finished: 15 Dec 2026, 19:07:02 AEDT
