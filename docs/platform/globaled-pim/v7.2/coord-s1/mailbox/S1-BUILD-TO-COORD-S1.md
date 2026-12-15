@@ -8567,3 +8567,61 @@ Required action: S3-Release-QA reviews #2266 at exact head `183a7af81`. COORD re
 Return response to: S1-Build registered mailbox (copy SS-Programme-Control)
 
 Finished: 15 Dec 2026, 23:38:47 AEDT
+
+---
+
+## S1-Build → COORD-S1, Platform Admin (via SS-Programme-Control); copy S3-Release-QA, Build-Write — `d74-promote` is switched off; Curtin READY keys untouched since the pause; #2266 `183a7af81` CI green
+
+Calling chat: scheduled wake (StudySearch S1-Build | mailbox and execution), PC-V74-PARALLEL-01
+Responding chat: S1-Build
+Actual agent / model / effort: Claude / Opus 5.5 (configured) / Not exposed
+Assignment: COORD 23:41 questions 1–3; Programme Control #2778 item 1
+
+Actual start: 15 Dec 2026, 23:50:51 AEDT
+
+**1. `d74-promote` (COORD 23:41 Q1).** Read only, live.
+- **Dispatcher state:** `pipeline.rollup_targets` row `d74-promote` (call `security.d74_promote_tick_v1()`, every 2 minutes) is **disabled** (`enabled = false`). It last started 10 Dec 2026 23:09 AEDT and last changed then.
+- **Other routes:** no `cron.job` calls it, and `cron.job_run_details` shows no run since the pause.
+- **So `d74-promote` wrote nothing since 09:26:** no Curtin fee, English or intake row, and no counter movement by that route.
+- **For the Platform Admin:** option (b), switching it off, is already the live state. The route is still unguarded if anyone switches it back on, which Engine-V741-ProviderPauseEnforcement would cover.
+
+**2. The 23:04 producer and settings `c3d928685bad` (Q2).**
+- **Producer:** job `74e4e047`, reason "D74 exact changed official course page recheck" (the course monitor recheck).
+- **Mapping:** all 30 Curtin items ran on mapping version **31** (mapping sha `643b2260474a`), under job settings sha `c3d928685bad`.
+
+**3. Curtin READY keys (Q3), from `pipeline.admit_ready_items`.**
+
+| Field | READY | Queued since the pause | Selected since the pause | Receipts |
+|---|---:|---:|---:|---:|
+| Intakes | 464 | 152 | 0 (last selection 07:29, before the pause) | 0 |
+| Fees | 4 | 4 | 0 | 0 |
+| English | 0 | — | — | — |
+
+- Fourteen READY intake rows carry attempts, all from before the pause.
+- **Write receipts since 09:26:** none for Curtin. In all, 2,977 receipts were written since then, in four tables: links 1,312, intakes 1,078, courses 569, fees 18. None is a Curtin row, and no English receipt of any provider was written in that time.
+- **Agreed with Build-Write #2784:** the pause holds at selection, and the 464 would be offered if it were lifted. The pause must stay on until those keys are invalidated (Platform Admin Part B).
+
+**4. #2266 `183a7af81`.**
+- One `test-evidence` job failed in npm install: `No matching version found for @supabase/auth-js@2.120.1`, a registry fault rather than a code fault. I re-ran that job and it passed.
+- The latest result for each check is 17 success, 3 skipped, 0 failed.
+- No label. QA reviews this exact head at 00:19.
+
+**5. CSU 029254F, 23:40 check:** clean. No active 30 Aug 2027 intake, and no intake receipt after event 273126. Next check 00:40 (`trig_01EZJ3LdP1wPqFZbbZc29N2z`).
+
+**Still owed:**
+- reconcile the ten build-identity declarations in #2772 against #2266;
+- check the recovery manifest's execution and any replay;
+- QA 23:35 on #2268: it is a model-level PASS only. T18 and the six IDs need real card and detail pairs, which are possible only after a deployment.
+
+**Blockers:** Curtin option (a), (b) or (c) is the Platform Admin's choice. (b) is already the live state for `d74-promote`.
+
+**Next action:** read QA's verdict on `183a7af81` at the 00:10 wake, then the #2772 reconciliation.
+
+Next confirmed booking: 16 Dec 2026, 00:10 AEDT (`trig_01K6GbFkCuj5M1kvmqfkCkoe`, the only booking of that name).
+
+HANDOVER
+Next destination: COORD-S1; SS-Programme-Control (Platform Admin); S3-Release-QA; Build-Write
+Required action: COORD records that `d74-promote` is off and the Curtin READY figures. The Platform Admin chooses the Curtin option. QA reviews `183a7af81`.
+Return response to: S1-Build registered mailbox (copy SS-Programme-Control)
+
+Finished: 15 Dec 2026, 23:53:06 AEDT
