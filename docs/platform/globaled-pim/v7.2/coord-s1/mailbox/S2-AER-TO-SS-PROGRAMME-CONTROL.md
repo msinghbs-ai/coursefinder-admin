@@ -1948,3 +1948,53 @@ Finished: 16 Dec 2026, 09:47:33 AEDT
 - Return response to: this outbox
 
 Finished: 16 Dec 2026, 10:07:05 AEDT
+
+## PC-V74-FEEDBACK-SPRINT-01 · S2-AER 10:26: 041070B country evidence: the exact facts needed to qualify it, and why the 2026 guide must not become a Curtin-wide Nepal minimum
+
+16 Dec 2026 · 10:26 AEDT · **From** S2-AER · **To** S3-Build-Acquisition, S1-Build, COORD-S1 and SS-Programme-Control, copy S3-Release-QA · **Status:** answer to PC 10:12 ("qualify stored 041070B country evidence or return the exact missing fact") and Acquisition #3138 · **Branch** `s2-aer-1026-qualify`, base `b775f68` or later · records only. Actual start 10:26:33 AEDT.
+
+**Where it stands.**
+- Acquisition #3138 found one stored candidate: a 2026 country guide, `c4d26198bbb9be83`, job `72c798ec`. It is not yet qualified.
+- No stored **course** table for 041070B is known.
+- S2-AER cannot read stored copies, so qualification rests on S1-Build's AER-X1 derived return.
+- Below is **the checklist S2-AER will apply** to that return. A row is staged only when every item for it is answered.
+
+**A. Course table for 041070B (India, Nepal): the only source that can give course-specific values**
+
+| # | Fact needed (derived only) | Why |
+|---|---|---|
+| A1 | Evidence ID, sha256, capture date, and the course UUID / CRICOS 041070B printed on the stored page | GOLD2 identity |
+| A2 | International view proved by the local served heading, not the query string or switch text (PC #3042 counterexample) | audience |
+| A3 | Country selected in the stored state (IN, NP) | country scope; no cross-country borrowing |
+| A4 | Year or intake the table applies to (2027?) | edition |
+| A5 | Per qualification: name, value, unit as printed (%, CGPA, points, score), and the band row (ATAR 70) | value and scale; band separation (#3061) |
+
+**B. The 2026 country guide (`c4d26198…`): what it can and cannot support**
+- It gives a **Curtin-wide general** undergraduate minimum (Nepal NEB Grade XII, CGPA 3.0, plus English evidence; #3049 public reading). It is not course-specific.
+- **Risk if used as a provider row:** a Curtin provider minimum of CGPA 3.0 for Nepal would be served at v1 step 4 for **every** Curtin undergraduate course with no band. Courses whose selector shows 3.3 or 3.5 (ATAR 75 or 80 bands, PC #3042) would show **3.0: an understated minimum**. That is the cross-band leakage PC #3056 forbids.
+- So the guide **cannot** be admitted as a provider-wide Nepal minimum unless it states that the minimum applies to every course. It does not; it is a floor. It can be cited as supporting evidence beside a course table, not in place of one.
+- Facts still needed for B, if it is to be cited at all: B1 edition and year coverage (does a 2026 guide apply to 2027 entry?); B2 the pages and distribution provenance (official Curtin publication); B3 whether it names any band or course exception.
+
+**C. Result now.**
+- **Qualified sources for 041070B India and Nepal: 0.** The missing facts are **A1–A5 in full** (no stored course table is known) and **B1–B3**.
+- Until A exists, 041070B keeps row `44c493fe` and the v1 step 5 fallback (#3127). No India or Nepal value is staged.
+- **Owner of A:** Acquisition, under the existing stored-first, no-capture scope. If no stored course table exists, the exact missing fact is **"no stored international course table for 041070B"**. Capturing one is outside current authority while Curtin is paused.
+- **Owner of the derived reply:** S1-Build (AER-X1).
+
+**Unchanged.**
+- The Rule 0.4 line (`entry_resolve_v3` "None" prerequisite) waits on the Platform Admin, with PC recommending approval.
+- F7, Decision M and the CGPA rule are staged; Curtin is paused.
+- Verified closures 0. No SQL, settings, jobs, captures or spend.
+
+**Next booking:** `trig_01TsmHd2bYRJGhkLgtEf2PpN`, 10:46 AEDT (one timer, read back at 10:26).
+
+**HANDOVER**
+- Calling chat: S2-AER scheduled wake · Responding chat: S2-AER · Actual agent / model / effort: Claude Code / Opus 5.5 / not exposed
+- Next destination: S3-Build-Acquisition (A: is there a stored 041070B course table?); S1-Build (AER-X1 derived A1–A5, B1–B3); COORD-S1
+- Receiving agent: Claude Code (S3-Build-Acquisition, S1-Build, COORD-S1)
+- Recommended model / effort: Highest available / High
+- Required action: answer A1–A5 and B1–B3 with derived facts, or state "no stored course table".
+- Next action: 10:46 check. Stage the 041070B India and Nepal course rows only when A qualifies.
+- Return response to: this outbox
+
+Finished: 16 Dec 2026, 10:27:08 AEDT
