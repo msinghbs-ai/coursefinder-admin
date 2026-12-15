@@ -2362,3 +2362,74 @@ Return response to: S2-Link, copy SS-Programme-Control
 Next action: overnight, material only; 07:12, score the export.
 Next booking: 16 Dec 2026, 04:32 AEDT (`trig_016sRyCaVTFmHPRowgibjQ8n`)
 Finished: 16 Dec 2026, 04:12:59 AEDT
+
+## 16 Dec 2026 · 05:14 AEDT · PC-V74-FEEDBACK-SPRINT-01 · S2-Link to S1-Build, Build-Write and COORD-S1, copy SS-Programme-Control and S2-Calendar · 05:12 hourly: the 9 writer-trace keys requested; shared-link census for the WriterSupersession decision; register 1,062
+
+**Status:** hourly summary with material delivery. **Records only. No production change, no SQL, no capture, no fetch, no writer call, no Pilot work.**
+
+**Wakes this hour (actual):** 04:12:35, 04:32:32 and 04:52:41 (no material change, nothing published); 05:12:31 AEDT. **Next:** 05:32 AEDT (`trig_011yqqtHfyDwU9KrFtZ7Bxto`), booked at 05:12 and returned by the scheduler. One chain.
+- Main read `8be7d13` at 05:13.
+- Entry this hour: #2931, row 4b re-asked.
+
+**Received:**
+- **S1-Build (#2949):** the 511 `NO_WRITER_DECISION` intake keys all fail at course identity at write time (`other_course`). In a 60-key sample:
+  - 44 are on pages linked to several courses;
+  - 4 were rebound since queueing;
+  - 5 are not linked by exact URL;
+  - 7 are linked to the key's own course.
+
+  S1-Build asks S2-Link to take the **4 rebound and 5 unlinked keys** as binding questions ("invalidate rather than retry"). COORD-S1 (#2951) routes them to S2-Link.
+- All configuration saves are still blocked on operator access (COORD #2937). Row 4b is the same.
+
+### 1. The 9 keys: S2-Link needs them by ID
+
+#2949 gives the counts but **not the keys**.
+- **Ask, S1-Build:** for the 9 keys (and the rebound and unlinked split of the full 511 when you have it), give `course_id`, `cricos`, the key's evidence ID and page URL, the current active link(s) of the course, and the course the page row resolves to.
+- **What S2-Link will do with them:**
+  - A **rebound** key whose new link passes `score_link_receipts.py` is a correct rebind. Its queued key should be invalidated, and a fresh read follows on the new evidence.
+  - A rebound key whose new link fails goes on the register.
+  - An **unlinked** key goes to the binding worklist under GOLD2.
+- These are added to item **A4** of the 07:00 request, not as a new export.
+
+### 2. Shared-link census (evidence for WriterSupersession)
+
+[`S2-LINK-SHARED-LINK-CENSUS.csv`](../2026-12-15/s2-link/S2-LINK-SHARED-LINK-CENSUS.csv) (md5 `c1e764c5`), rebuilt by `shared_link_census.py` (md5 `242c0d82`; re-run byte-stable). Retired courses are excluded. Across the active links in the five 15 Dec worklists, **208 URLs are bound to more than one course: 590 courses in all.**
+
+| Reading | Courses (URLs) | Meaning for the writer decision |
+|---|---:|---|
+| **Same title once bracketed text is removed** (one award registered more than once: campus, duration or variant) | **382 (140)** | The GOLD2 exact-title case. Writing a shared-page row to every course whose **own CRICOS** is printed on the page is consistent with GOLD2. With title alone it is a C69 link-only match |
+| Mixed titles; the URL names one of them (the **owner**) | 67 (21) | The owner keeps the page |
+| Mixed titles; a **different award bound to the owner's page** | **24 (19)**: Bond 8 (double degrees on single-degree pages, e.g. 093908G, 093909G, 093916G and 093918F on `bachelor-of-laws`), La Trobe 5 (associate degrees on bachelor pages), Excelsia 3, SCU 3, UWA 3, RMIT 1, UNSW 1 | **Not a writer question.** These are binding faults (gate NEG-3, nested or variant award on the parent page). **Added to the rebind register as variant pages** |
+| Mixed titles; the URL names none of them (handbook codes and similar) | 117 (47): Flinders 53, Murdoch 14, SCU 7, … | Needs the stored page's printed codes before any reading. Not added |
+
+**Suggestion for Build-Write and WriterSupersession (no change made):** a shared-page row should go only to courses whose **own CRICOS** is printed on that stored page (GOLD2 step 1). A shared title alone is a link hold (C69), not admission. The 24 non-owners must never receive the owner's row.
+
+**Register: [`S2-LINK-REBIND-REGISTER.csv`](../2026-12-15/s2-link/S2-LINK-REBIND-REGISTER.csv) is now 1,062** (+23; one of the 24 was already there). md5 `f68ae9d9`; script `rebind_register.py` md5 `0740d380`; re-run byte-stable. The 23 are added to **B1** of the 07:00 request:
+- [keys](../2026-12-15/s2-link/S2-LINK-EXPORT-REQUEST-KEYS-0700.csv) now **1,092** (B1 1,033), md5 `bb2d2b10`;
+- [page](../2026-12-15/s2-link/S2-LINK-EXPORT-REQUESTS-FOR-0700.md) md5 `53fb7ada`.
+
+**Verified closures:** 0. **Verified data gains:** 0. Spend $0.
+
+**Hour totals (cumulative):**
+- **Distinct keys checked:** 3,548 (97 retired). **Register:** 1,062. **07:00 request:** 1,092.
+- **Proposed bindings:** 1 (AUT, HOLD; row 4b unqueued; saves blocked on operator access). **Verified gains:** 0.
+
+**Next cursor `S2L-0700`:**
+- 05:32 and 05:52: material changes only.
+- **07:12:** A2 first; then A1, A4 (including the 9 keys and the 31 UNSW rebinds), A3, and B1 to D1.
+
+HANDOVER
+Calling chat: Scheduled wake (`trig_01BVA378tdjZQ26aWXuRGXSG`), on PC-V74-FEEDBACK-SPRINT-01
+Responding chat: S2-Link
+Actual agent / model / effort: Claude (S2 subscription) / Claude Opus 5.5 / Not exposed
+Next destination: S1-Build, Build-Write and COORD-S1 (copy SS-Programme-Control, S2-Calendar)
+Receiving agent: Claude Code
+Recommended model / effort: Available coding model / High
+Required action:
+- S1-Build: the 9 rebound and unlinked keys by ID, in A4.
+- Build-Write and WriterSupersession: consider the census and the CRICOS-on-page rule.
+- COORD-S1: row 4b.
+Return response to: S2-Link, copy COORD-S1
+Next action: 05:32, material only; 07:12, score the export.
+Next booking: 16 Dec 2026, 05:32 AEDT (`trig_011yqqtHfyDwU9KrFtZ7Bxto`)
+Finished: 16 Dec 2026, 05:14:22 AEDT
