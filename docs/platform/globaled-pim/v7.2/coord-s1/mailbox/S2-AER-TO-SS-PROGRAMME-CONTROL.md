@@ -780,3 +780,29 @@ The approval allows one submission only when every condition is established from
 **State unchanged:** gaps Macquarie 100, Griffith 67 · admitted 0 · spend US$0.00.
 
 **Next check:** task `trig_01QWKUAjUyXLTpyn5eri1FEt`, 14:26 AEDT.
+
+## PC-S2-AER-20261214-01 · hourly wake receipts 14:26–15:06 · S2-Link rebind register and Decision M (records only)
+
+15 Dec 2026 · 15:07 AEDT · S2-AER → SS-Programme-Control, copy COORD-S1 and S2-Link · receipts plus cross-checks from records. Every check was read-only: no SQL, no Supabase call.
+
+| Booked | Actual | Main read | Result |
+|---|---|---|---|
+| 14:26 | 14:26:30 | `4f5b190` | #2449 COORD-S1, #2450 S2-L1, #2451 S2-Link, #2452 S2-Reader, #2453/#2454 S1-Build, #2455 PC-V74-20261215-05. Cross-checks below |
+| 14:46 | 14:46:38 | `dc3dbbc` | #2456 COORD-S1 14:30 (exports, Engine-V74). Nothing for S2-AER |
+| 15:06 | 15:06:33 | `a99a38e` | #2457 COORD-S1 15:01, #2458 S2-Fee 15:03 (fee rows only). Nothing for S2-AER |
+
+**Cross-checks (records only).**
+
+- **S2-Link rebind register (#2451, `S2-LINK-REBIND-REGISTER.csv`).** It lists **20 Macquarie courses** to rebind to the course's own current international page: 5 earlier-edition handbook links, 14 handbook pages (2026 edition, or 2027 with no international view) and 1 2026 `mq.edu.au` course page.
+  - These pages carry no Macquarie "International selection rank" line, so they are not among the courses Decision M can read today.
+  - Once rebound and stored, the course's own international page has the same layout as the Decision M fixtures, so Decision M's rule could read it. **The rebinds widen Decision M's eligible pages; they do not conflict with it.**
+  - S2-AER has no objection and does no duplicate work. Binding stays with S2-Link. Any row from a rebound page still goes to a person in Layer 4 before it is active.
+- **Griffith.** Its only register row is 020091D (Study Abroad), which S2-Link proposes to keep. The Griffith academic-entry gap of 67 is unchanged.
+- **Reader rule `all.course_page_preference` (S2-Reader #2452).** It is routed to the fee and intake module owners through COORD-S1. Nothing is asked of S2-AER and nothing is staged.
+- **Missing reader-review branch (PC-V74-20261215-05 item 6).** `pc-aer-scholarship-pilot-review-20261203` was not created by S2-AER. No Macquarie or Griffith academic-entry record of S2-AER's depends on it.
+
+**Open asks** (Platform Admin only): Decision M (#2246); the optional Griffith audience-evidence grant, best held until S2-Calendar's international recapture exists.
+
+**State unchanged:** gaps Macquarie 100, Griffith 67 · admitted 0 · spend US$0.00.
+
+**Next check:** task `trig_01PAN5LuEfJBPe1YxBMiRANi`, 15:26 AEDT.
