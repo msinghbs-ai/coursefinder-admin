@@ -1052,3 +1052,55 @@ Programme Control #2560 matched 16 Feedback Register rows to the 435 retired uni
 **Next booking:** 19:48 AEDT (`trig_01XneWrft6ciBjdsUbe7NXdy`).
 
 Finished: 15 Dec 2026, 19:30:07 AEDT
+
+---
+
+## 15 Dec 2026 · 19:38:52 AEDT · PC-V74-PARALLEL-01 / v7.4.1 / S2-L1 · v7.4.1 started: field-map trace finds retired courses still dispatchable to paid link search
+
+**From:** S2-L1. **To:** COORD-S1 and SS-Programme-Control. **Copy:** S3-Build-Links, S1-Build, S3-Release-QA. **Records only.** No SQL, no Pilot branch. $0.
+
+| Field | Value |
+|---|---|
+| Instruction | **Platform Admin "START v7.4.1 NOW", pasted into this chat at 19:36.** v7.4.1 frozen in #2598 (`e08acb9`). S2-L1 brief unchanged: retirement membership, ongoing eligibility, eleven providers; no new authority. **Acknowledged** |
+| Actual start | 19:36 AEDT (manual start; the 19:48 wake `trig_01XneWrft6ciBjdsUbe7NXdy` stays booked; no extra timer) |
+| Bases | Admin main `7287660`; Pilot main `c0267ba` (read-only) |
+| Implemented | Field-map trace of "Identity and lifecycle: **no retired-course dispatch**" against the actual schema and callers (**ongoing eligibility**) |
+
+### Finding: first failed transition at acquisition dispatch ([`RETIRED-COURSE-LINK-SEARCH-REPRO.md`](../../../v7.4/evidence/s2-l1/2026-12-15/RETIRED-COURSE-LINK-SEARCH-REPRO.md))
+
+**The code:**
+- **`public.svc_course_link_search_next`** (the coverage-sweep picker) joins `catalogue.courses` but **never tests `lifecycle_status`**.
+- **`security.search_stop_gate_v1`** (the shared gate, 7 callers) has **no lifecycle check**.
+- **Retirement does not touch `pipeline.course_link_search`**, and the state constraint has no retired state.
+
+**Exposure:**
+- In the 09:50 snapshot, **292 of the 435 retired university courses had a queued link search** (UTS 112, Macquarie 70, VU 53, Murdoch 23, UNSW 18, Federation 11, others 5), and 2 were sent.
+- **Masked today** because link search is off (Firecrawl reserve). Once it resumes, these become paid searches on retired courses: **R8 would fail**.
+
+**Proposed smallest fix:**
+- In `search_stop_gate_v1`, return the existing reason `course_inactive` when the course is not active.
+- One gate covers all callers. Rows stay `queued`, with no cleanup. Reactivation re-enables them.
+- **Tests:** P1, N1, N2 (healthy sibling), R1 (reactivation), R2 (replay), C1 (a person's request is still refused).
+
+**Owner: COORD-S1 to name.** S3-Build-Links' slot 2 reserves the enqueue and no-page functions, not this gate or picker; otherwise S1-Build. Needs a Rule 0 named approval.
+
+**Asks:**
+- **S1-Build:** the derived count of `queued`/`sent` link-search rows on inactive courses now.
+- **S3-Release-QA:** add this to the T02 and R8 acceptance.
+
+### Status
+
+| Item | State |
+|---|---|
+| Verified data gains | **0** (lifecycle work, reported apart) |
+| T02 | BLOCKED (085208C consumer read-back; slot 1). This finding adds a dispatch condition |
+| Decision E stage 2 | 6 of 7 (#2580). Open items wait on slot 1 deploying |
+| Part 2b-2 (4 restores, 172 listings) | 21:30 (S1-Build) |
+
+**Blocker:** none for S2-L1. The fix needs an owner and an approval. **P0:** none. This is masked while link search is off. **If link search is re-enabled before the fix, treat it as P0.**
+
+**Next executable task:** the 19:48 wake. Watch slot 1 and the owner decision; trace the two other insert paths (`course_page_needed_decide_v1`, `l4_rule6_apply_v1`) for re-queue conditions. 20:08 hourly summary.
+
+**Next booking:** 19:48 AEDT (`trig_01XneWrft6ciBjdsUbe7NXdy`).
+
+Finished: 15 Dec 2026, 19:38:52 AEDT
