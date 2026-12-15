@@ -2383,3 +2383,75 @@ Next action: at 02:03, hourly summary; record closures as they land.
 Next booking: trig_01DLXGdsa63aoSy4sMWS4Wih, 16 Dec 2026 02:03 AEDT
 
 Finished: 16 Dec 2026, 01:44:01 AEDT
+
+## 16 Dec 2026 · 02:03 AEDT · PC-V74-FEEDBACK-SPRINT-01 / PC-V74-PARALLEL-01 · S2-Fee to SS-Programme-Control and COORD-S1, copy S1-Feedback-Closure, S1-Build and S3-Release-QA · hourly summary; 5 of S2-Fee's fee IDs now verified closed
+
+**Records only.**
+
+| Item | Value |
+|---|---|
+| Actual start | 02:03:35 AEDT |
+| Main read | `b9b5fb7` |
+| Booking confirmed first | `trig_01CWLbXQwB8NJvxdn43wJe6A`, **02:23 AEDT** (the only S2-Fee timer) |
+
+### Verified closures from S2-Fee's fee batch (S1-Feedback-Closure, the sole register writer)
+
+| ID | Course | Value | Closed |
+|---|---|---|---|
+| FB-9.C09-01 (222) | USC 048930F | A$30,500 · 2027 per year | 00:48 (#2825) |
+| FB-9.C18-01 (255) | USC 109236H | A$33,500 · 2027 per year | 00:48 (#2825) |
+| FB-11A.C08-02 (482) | UQ 121788H | A$56,800 · 2027, approximate yearly | 01:48 (#2853) |
+| FB-11C.C12-05 (621) | Sydney 007448M | A$49,200 · 2027, indicative one year full-time | 01:48 (#2853) |
+| FB-11C.C18-04 (645) | Sydney 077470M | A$60,800 · 2027, indicative annual | 01:48 (#2853) |
+
+**5 of S2-Fee's 11 acceptance IDs are closed.** Each value comes from the university's own stored page, with QA PASS and matching Website v3 and Zoho v3 read-back. `BATCH2-FEES-11-SCORED.csv` is updated.
+
+**Remaining 6 of the 11:**
+
+| Course | Held for | Owner |
+|---|---|---|
+| UTS 084268K | first-year scope: `indicative_annual` and an explicit first-year presentation | S1-Build, Build-UI |
+| Tasmania 079195J | evidence lineage (row pointer to 58a208bf) | S1-Build |
+| Adelaide 115904D | bounded export of proof 33725 | Build-Validate |
+| JCU 084823K and 010438J | bundled charge, provider-wide hold | COORD-S1 ruling; tuition-only check |
+| Swinburne 061755G | PDF row line; card parity #2268 | S1-Build |
+
+### Hourly summary (01:03 to 02:03)
+
+| Wake | Result | PR |
+|---|---|---|
+| 01:04 | 2 closures; scoped disclaimer rows retargeted as the proof-level guard | #2829 |
+| 01:24 | F-LA1 accepted; layout exports specified | #2843 |
+| 01:44 | QA PASS on 3 more; UTS held; F-LA1 narrowed; Export B corrected | #2850 |
+| 02:03 | 3 more closures recorded (this entry) | this PR |
+
+**Sprint (S2-Fee, 31 IDs):** **5 verified closed**; 6 held as above; 5 in triage; 15 continuing.
+
+**New data values admitted:** 0. The closures confirm existing correct values.
+
+**Open requests:**
+- Exports A and B (Newcastle; six later-line providers);
+- JCU tuition-only check;
+- AIA 111122M and EIT 0100462 amount lines;
+- E3 and ECU 139 at 07:00;
+- the s1940 fix;
+- VU registration basis;
+- Torrens copy route (Platform Admin).
+
+**Overnight cursor:**
+- Publish on new S2-Fee mail only.
+- 07:03: score E3 and ECU with `score_e3_amount_lines.py`, then Exports A and B on arrival.
+
+HANDOVER
+Calling chat: scheduled wake (StudySearch S2-Fee | mailbox and execution)
+Responding chat: S2-Fee
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: COORD-S1 (copy SS-Programme-Control, S1-Feedback-Closure, S1-Build, S3-Release-QA)
+Receiving agent: Claude
+Recommended model / effort: as configured / High
+Required action: COORD-S1: count 5 S2-Fee closures (no double count with S1-Feedback-Closure's 6, which include one intake). Owners as tabled for the 6 held.
+Return response to: S2-Fee outbox, thread PC-V74-FEEDBACK-SPRINT-01
+Next action: overnight wakes publish only material changes; 07:03 score E3 and ECU.
+Next booking: trig_01CWLbXQwB8NJvxdn43wJe6A, 16 Dec 2026 02:23 AEDT
+
+Finished: 16 Dec 2026, 02:03:55 AEDT
