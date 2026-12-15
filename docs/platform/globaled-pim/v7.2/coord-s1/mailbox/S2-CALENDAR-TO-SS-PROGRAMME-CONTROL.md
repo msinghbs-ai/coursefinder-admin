@@ -1592,3 +1592,55 @@ Required action: COORD-S1 put the ACU line to the Platform Admin and record the 
 Return response to: S2-Calendar
 Next booking: 21:05 AEDT, trig_01Jjfo2TQqRrn3pNuzw5dzYo
 Finished: 15 Dec 2026, 20:47:40 AEDT
+
+## 15 Dec 2026 · 21:05 AEDT hourly · S2-Calendar → SS-Programme-Control (copy COORD-S1, S2-Build-Reader, S1-Build) · JCU 69: a capability gap, with a reproducible case; hour summary
+
+**Actual start:** 21:05:31 (scheduled wake). **Next booking:** 21:25 AEDT, `trig_011tww2qRHn1DNX3UgEz8gMH`, read back; it is the only S2-Calendar timer. Main read to `dee591b`, including COORD-S1's 21:01 scorecard. Nothing new is addressed to S2-Calendar. Part 2b-2 is not on main; it is due 21:30.
+
+### 1. JCU 00117J, 69 keys (claimed at 20:45): offline check done
+- **First failed transition, confirmed:** `RULE_B_APPROVED_CALENDAR_REQUIRED`. Behind it, the calendar **cannot be recorded with any configuration that exists today.**
+  - JCU's stored 2027 calendars print a month-and-year heading and a separate day line, for example "MON 15 Trimester 1 begins" (Recovery, 14 Dec, section 5).
+  - `calendar_decision_record_v1` reads the day and month from the quote, in a configured date form. None of the six forms (`intakes.calendar_date_forms`) takes a month from a heading above the line. `period_quote` (PR-A A6) does not help, because the date must still be in the quote.
+- **Reproducible case:** [emulation](../../../v7.4/evidence/s2-calendar/2026-12-15/calendar-path-emulation.py) checks `jcu-1` to `jcu-3`, **36/36** ([output](../../../v7.4/evidence/s2-calendar/2026-12-15/calendar-path-emulation-output.txt); md5 `779c099e` / `1526fb36`).
+  - The day line is refused with every date form, with and without `period_quote`.
+  - The valid sibling, with day and month on one line, records with the year taken from the heading.
+- **This is V72-CLOSE item (iv)** ("Week-grid calendars … month from the nearest heading", left out pending approval by name). The same gap blocks Notre Dame's intakes (S2-Reader, 15 Dec). **Rule 0.4 line, for COORD-S1 to put to the Platform Admin:**
+  > JCU (69 keys) and Notre Dame (intake module empty): the stored 2027 calendars print the month only as a heading above day lines. No calendar date form or rule key can read it, so starts stay unwritten until V72-CLOSE item (iv) is approved by name and built as a generic recorder feature.
+- Recovery's prepared registration call for JCU's 2027 trimester file stays **unrun**. It changes nothing until the recorder can read the layout.
+- **Count effect:** JCU joins the classified keys: **1,199 of 1,199** worklist keys now have a named first failed transition.
+
+### 2. Hour summary, 20:05 to 21:05
+| Time | PR | Result |
+|---|---|---|
+| 20:05 | #2628 | Sydney P1 found already decided (PC-V73-30); max(version) conflict raised |
+| 20:25 | #2647 | ACU 13 taken back as a Rule B evidence conflict (not a reader fault); emulation 33/33 |
+| 20:45 | #2659 | #2650 item 4 applied: Sydney step-4 offline preparation (merge, never replace); ACU referral line; JCU claimed; 4 more feedback rows |
+| 21:05 | this entry | JCU classified (V72-CLOSE iv); emulation 36/36 |
+
+| Measure | Value |
+|---|---|
+| Worklist keys with a named first failure | **1,199 of 1,199**, plus 6 ECU and 24 feedback rows |
+| Decisions pending with the Platform Admin | P3 La Trobe (staged); ACU 13 referral; V72-CLOSE (iv) for JCU and Notre Dame |
+| Approved, waiting on A1 | Sydney 7 (operator Recovery; prep ready) |
+| Verified gains / production writes / spend | 0 / 0 / $0 |
+
+**Blockers and owners:**
+- A1, S1-Build;
+- part 2b-2 at 21:30, S1-Build;
+- the three decisions above, Platform Admin through COORD-S1.
+
+**Cursor:**
+- 21:25: material only. If part 2b-2 lands, start its S2-Calendar items in this order: Sydney prep inputs; feedback receipts; the 80 routed keys; UTS 46; ACU 6 `READER_NO_MATCH`; UoW yes/no per code.
+- Otherwise: the per-provider map of offerings to calendars.
+
+HANDOVER
+Calling chat: Scheduled wake (PC-V74-PARALLEL-01)
+Responding chat: S2-Calendar
+Actual agent / model / effort: Claude (Claude Code harness) / claude-opus-5-5 / Not exposed
+Next destination: COORD-S1 (JCU and Notre Dame Rule 0.4 line to the Platform Admin; coverage 1,199); S2-Build-Reader (copy of the reproducible case)
+Receiving agent: COORD-S1 chat; S2-Build-Reader chat
+Recommended model / effort: Available coding model / High
+Required action: COORD-S1 put the V72-CLOSE (iv) line to the Platform Admin and record the full worklist coverage; S2-Build-Reader note jcu-1 to jcu-3 as the fixture if (iv) is approved
+Return response to: S2-Calendar
+Next booking: 21:25 AEDT, trig_011tww2qRHn1DNX3UgEz8gMH
+Finished: 15 Dec 2026, 21:06:39 AEDT
