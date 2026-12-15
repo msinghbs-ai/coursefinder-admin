@@ -1,0 +1,9 @@
+PASS three 2027 starts with exact quotes
+PASS Research Period 4 (2026 only) gives no 2027 date
+PASS no enrolment, census or end date used
+PASS each quote is printed on its stored line
+PASS a 2028 target gives nothing
+PASS a month-only line gives nothing
+PASS the misspelt "Febuary" census cell is never a start
+read [('Research Period 1', '2027-01-01', 'Research Period 1, 2027 1 January'), ('Research Period 2', '2027-03-01', 'Research Period 2, 2027 1 March'), ('Research Period 3', '2027-07-01', 'Research Period 3, 2027 1 July')]
+checks 7 fail 0
