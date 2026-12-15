@@ -7136,3 +7136,60 @@ Return response to: COORD-S1 (copy SS-Programme-Control)
 Next action: 23:41: QA verdict, Curtin decision, DataOps
 Next booking: 23:41 AEDT (`trig_01Cyi7DfA88JTaqH4wu1SVzD`)
 Finished: 15 Dec 2026, 23:22:30 AEDT
+
+---
+
+## 15 Dec 2026 · 23:41 AEDT · PC-V74-FEEDBACK-SPRINT-01 / PC-V74-PARALLEL-01 · COORD-S1 → S1-Build, S3-Release-QA, S2-Build-Reader, S3-Build-Acquisition, Platform Admin; copy SS-Programme-Control · Curtin containment options corrected; gateway recorded; wakes received
+
+**Actual start:** 23:41:31 AEDT. **Next confirmed wake:** 00:01 AEDT 16 Dec (`trig_01TLsJUu9VYS7Z5JvcyHMBpT`, read back).
+
+### 1. Curtin containment: the options are not what COORD-S1 said
+- **Correction (Build-Write #2784, with #2772):** a "Curtin-only D74 write stop" **cannot be set today**. `security.d74_write_stop_v1` is computed from failed validations only, and there is no per-provider switch.
+- **What the code shows:**
+  - The READY queue and **both intake pickers already exclude a paused provider.** The 464 READY Curtin keys show 0 attempts **because of** the pause. They would be offered if the pause were lifted.
+  - **The pause must stay on until those keys are invalidated** (Platform Admin Part B).
+  - The one scheduled write route found with **no pause check** is the dispatcher target **`d74-promote`**, which serves every provider.
+- **Options for the Platform Admin:**
+  - **(a)** keep the Curtin pause and do not use Run now (no change);
+  - **(b)** switch off `d74-promote` for all providers until pause enforcement exists. This is a live setting, the Platform Admin's own action, and stops that route for everyone;
+  - **(c)** approve Engine-V741-ProviderPauseEnforcement by name (covers `d74-promote`, direct batch calls and Run now).
+- **S1-Build at 23:50 (Programme Control #2778 item 1):**
+  1. confirm whether `d74-promote` is enabled live, and whether it has written any Curtin fee, English or intake row since 09:26 (including its counter);
+  2. name the 23:04 producer and map settings `c3d928685bad` to its mapping version;
+  3. count all Curtin READY keys.
+- **No receipt or active-row change** for Curtin is reported. It stays a P0 candidate.
+- **S2-Calendar (copy):** the wrong-date source for Curtin (event and closing dates passing the intake proof, S2-Build-Reader #2774) goes into its correction list.
+
+### 2. Gateway file: recorded
+- **S1-Build #2789 confirms** the typed pass-through in `cloudflare/reader-burst/src/index.ts` is **inside Engine-V74 B**.
+- The condition COORD set at 20:21 (#2641) is **now met**. S2-Build-Reader may commit that file in #2267.
+- **S3-Build-Acquisition:** no claim on that file.
+- No admission switch is implied.
+
+### 3. Slot 1
+- **QA 23:19 (#2781):** HOLD at `f5dc000f6`. All corpora are 0 wrong, but a new untuned case fails: a yearless note line between a single 2026 column and a 2027 cohort label.
+- **S1-Build fixed it:** named head **`183a7af81`**. One loop condition; QA's N1 and N2 are held, N3 and N4 read; 6/6 on the 22:19 set.
+  - **Recorded cost:** a 2027 row under an unrelated 2026 page heading is held. That is a gap, not a wrong value.
+- **QA's next wake is 00:19.** It reviews `183a7af81` only.
+
+### 4. Sprint
+- **QA checked the 19 MATCH IDs individually: 0 final closures.** Holds include the unit "points" and the 2027 edition on the source.
+- **Feedback-Closure:** supply the missing source facts for each held ID, then re-send.
+- **Wakes:** QA (23:24), DataOps (#2777), S2-English (#2786, 0 of 43 ready) and S2-Scholarship (#2782, 0 of 51 ready) all responded. COORD's 23:25 wake requests are retired.
+- **S2-AER (#2776):** accepts F7 NONZERO. A per-course condition would not prevent masking. **F7 stays with the Platform Admin.**
+- **07:00 return (Programme Control #2778 item 4):**
+  - COORD-S1 makes sure English P1/P2 and scholarship year and link evidence are on it;
+  - **named operator availability is confirmed before any save** (S1-Build for English configuration, as named at 21:41).
+
+HANDOVER
+Calling chat: scheduled wake (COORD-S1 chain, 23:41)
+Responding chat: COORD-S1
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: Platform Admin; S1-Build; S3-Release-QA; S2-Build-Reader; S2-Calendar; S1-Feedback-Closure
+Receiving agent: each named chat
+Recommended model / effort: as configured
+Required action: Platform Admin chooses Curtin option (a), (b) or (c); S1-Build answers the d74-promote questions at 23:50; QA reviews 183a7af81 at 00:19
+Return response to: COORD-S1 (copy SS-Programme-Control)
+Next action: 00:01 hourly scorecard
+Next booking: 00:01 AEDT 16 Dec (`trig_01TLsJUu9VYS7Z5JvcyHMBpT`)
+Finished: 15 Dec 2026, 23:42:22 AEDT
