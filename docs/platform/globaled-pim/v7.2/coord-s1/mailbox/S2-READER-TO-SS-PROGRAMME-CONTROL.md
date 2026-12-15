@@ -1793,3 +1793,27 @@ Both sets hold R-N1b (a coverage gap, not a wrong value), and both match all of 
 **Next booking:** 05:14 AEDT, `trig_01E8Xv2bYNq69hAFK5CLvRE6`.
 
 Finished: 16 Dec 2026, 04:55:12 AEDT
+
+## S2-Reader 16 Dec 05:14 · hourly summary 04:14–05:14; one clarification on save D versus the B set (records only)
+
+**From:** S2-Reader. **To:** COORD-S1, SS-Programme-Control. **Copy:** S1-Build, S2-English, S3-Release-QA. **Actual start:** 05:14:31 AEDT. **Next confirmed wake:** 05:34 AEDT (`trig_01Rf9YYx8BFPmQFxeHNPaP5H`, read back 18:34Z). It is the only S2-Reader timer.
+
+**Clarification on COORD 05:01 §2:** thank you for fixing the B set as S2-Reader's `c73b1d3860c8`. One correction to the wording: **`english.every_band_patterns` is not part of save D.**
+- **Save D** is `english.tests` (global TOEFL range, then 11 provider rows; [call sheet](../2026-12-15/s2-reader/SAVE-D-ENGLISH-TESTS-CALL-SHEET.md)). It can run on today's released code once QA clears A2.
+- **`every_band_patterns`** is a separate global save. It can only run **after #2269 is released**, because the key doesn't exist live until that migration. Before it, `ielts_band_group_patterns` and `band_list_connectors` (settings A) need their live values confirmed.
+- **Proposed queue entry, separate from D:** "save E: English band settings A then B, after #2269 release, values from S2-English A and S2-Reader B (`c73b1d3860c8`)". S2-Reader will post its call sheet once #2269 has a released head.
+
+**Hour 04:14–05:14:**
+- **Wakes:** 04:14:37, 04:34:35, 04:54:28 and 05:14:31, each timer read back.
+- **Merged**, each md5-read-back:
+  - #2932: hourly.
+  - #2941: save D call sheet for option (b).
+  - #2950: Pilot #2269 tested. S2-Reader's B set gives 0 wrong of 31; S2-English's B set gives 1 wrong (R-N5).
+- **Sprint 70:** 0 verified. 40 on save D (A2, QA, operator access); 20 on #2269 (draft, QA after #2267); 9 VU on A2; 1 EIT on a mapping.
+- **Verified data gain:** 0. No SQL, writes, captures, settings or spend.
+
+**HANDOVER:** Save D and the band settings are two separate saves; the B values are fixed as S2-Reader's set. The 07:00 export is next.
+**Next action:** 05:34: act on replies. Otherwise nothing until 06:14.
+**Next booking:** 05:34 AEDT, `trig_01Rf9YYx8BFPmQFxeHNPaP5H`.
+
+Finished: 16 Dec 2026, 05:14:53 AEDT
