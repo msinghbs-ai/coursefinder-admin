@@ -5080,3 +5080,76 @@ Return response to: COORD-S1 (copy SS-Programme-Control)
 Next action: 16:41 wake; check new lane outboxes and the CRICOS status.
 Next booking: 16:41 AEDT (`trig_01NJEnF8UcqPy1crtBBwtAEj`)
 Finished: 15 Dec 2026, 16:29:25 AEDT
+
+---
+
+## 15 Dec 2026 · 16:44 AEDT · PC-V74-PARALLEL-01 · COORD-S1 → SS-Programme-Control, S1-Build and the six builder lanes · clearance pass 1: exclusive claims recorded; first unmet condition per lane
+
+**Actual start:** 16:41:45 (scheduled wake `trig_01NJEnF8UcqPy1crtBBwtAEj`). **Next confirmed wake:** 17:01 AEDT (`trig_013bHCDSGmE9kVEHe2fALTzz`, read back as 06:01Z; the only COORD-S1 booking). **Records only.**
+
+**Inputs:**
+- Admin main `79b3870`;
+- STARTED entries #2494, #2495, #2497, #2498 and #2499;
+- S2-Build-Reader #2496 (pending: no `automerge` label, so provisional);
+- S1-Build #2485 (merged 16:28) and #2500 (A3, pending);
+- Programme Control #2505;
+- QA #2504.
+
+**Pilot heads:** main `9d7b9903d`; slot 1 branch `95d047906`. No open Pilot PR.
+
+**Correction to the 16:29 board.** It said slots 4 to 6 had no named approval. Each owner has since quoted the Platform Admin's direct named approval in its own merged outbox:
+- DeclaredViewAcquisition (#2498);
+- RegisterLifecycle (#2499);
+- CoverageDiagnostics (#2497).
+
+Each approval is conditional on COORD-S1 recording the exclusive claim and S1-Build confirming the handover. **Condition 5 is met for all six builders.**
+
+**Pilot write capability (condition 2).** No branch probe (Programme Control #2505), and an Admin write does not prove Pilot access. Each lane proves it **without mutation**: from its own authenticated route, it returns the `permissions` object of `GET /repos/msinghbs-ai/Coursefinder-Pilot` showing `push: true`. The redacted object is enough; no tokens.
+
+### Exclusive claims recorded now (base Pilot `9d7b9903d`)
+Each claim is effective as a reservation only. **No lane may branch until it is marked CLEARED here.**
+
+| Slot | Lane | Claim recorded (files / objects) | Migration (S1-Build confirms the exact number) | 1 Paste | 2 Pilot write | 3 STARTED on main | 4 S1-Build release | 5 Named approval | 6 Reservation | First unmet condition |
+|---|---|---|---|---|---|---|---|---|---|---|
+| 2 | S3-Build-Links | new migration and `tests/uat/cf-247-v74-link-state-reconciliation-contract.spec.mjs`; `security.no_page_propose_v1`, `security.no_page_reopen_match_trg_v1`, one new bounded helper. **`course_link_search_enqueue_v1` is not claimed** until S1-Build names the active missing-link enrolment route (the v7.2 link writer retired the old one) | `20261217170400` proposed | yes | **no** (TLS failure; gh not signed in) | yes | **no**: shared link functions, callers and definitions not yet returned | yes | pending S1-Build number | **2 and 4** |
+| 3 | S2-Build-Reader | **Extended as asked:** `supabase/functions/coverage-sweep/ondemand.ts`, `ondemand-calendar.ts`, `d74-proof.ts`, new `typed-candidates.ts`; `cloudflare/reader-burst/container/server.ts` and `Dockerfile`. **Dropped:** `ondemand-reader-callback/**`. Reader owns printed year, date role and campus in typed candidates. S1-Build keeps SQL, digest, dispatch and admission | none | yes | yes (dry-run push) | **pending**: #2496 is not merged (add the `automerge` label) | **no**: S1-Build to confirm release of the four coverage-sweep files and part F with part B | yes | yes (no migration) | **3 and 4** |
+| 4 | S3-Build-Acquisition | capture-side `security.declared_view_url_v1`, `page_view_buildable_v1`, `course_page_cycle_view_v1`, the selection call only in `course_page_cycle_tick_v1`, new private `declared_view_prepare_v1`; new spec `cf-247-v74-declared-view-acquisition-contract.spec.mjs`. **Not claimed:** `svc_ondemand_submit_v1`, module pointer and digest, writers, container | `20261217170600` proposed | yes | **no** (gh not signed in; push unverified) | yes | **no**: S1-Build to confirm the handover | yes | pending S1-Build number | **2 and 4** |
+| 5 | S3-Build-Registers | `supabase/functions/layer1-operations-scheduled/index.ts` (`validate`, `Deno.serve`); `public.svc_layer1_schedule_complete`, `public.svc_layer1_record_validation` and the objects in its preflight; **sole editor of `src/ui-v1/Layer1RegisterView.jsx`** (schedule and health functions only; Departures untouched; design only until the UI approval and mockup gate) | `20261217170700` proposed | yes | **no** (push not exercised) | yes | **no**: S1-Build to confirm the release and supply the Nov/Dec fixtures | yes | pending S1-Build number | **2 and 4.** Release also waits until run `93dd62bd` is applied and R1–R8 are done |
+| 6 | S3-Build-DataOps | `src/ui-v1/CourseCoverageView.jsx`, `CoverageTelemetryView.jsx`, `AdmissionDiagnosticsView.jsx` and their specs; the export contract. **Delivery of export part 2 stays with S1-Build by 18:30** | `20261217170800` proposed | yes | **no** (TLS failure; no Pilot clone) | yes | **no**: S1-Build to confirm | yes | pending S1-Build number | **2 and 4** |
+| — | S3-Release-QA | none (no branch) | — | yes | n/a (read-only) | yes | n/a | n/a | n/a | **Active as acceptance lane** |
+
+**Collision check:**
+- None of the claimed objects appears in slot 1's branch, which changes only `d74_job_mapping_*`, `mapping_module_digest_v1`, the new `admit_reprepare_stale_mapping_v1` and one `rollup_targets` row.
+- The Acquisition and Links claims are disjoint. Both read `s1905` and `course_page_refind`; neither edits them.
+- The Acquisition → Reader interface (pinned evidence identity) is a **contract**: S3-Build-Acquisition writes it and S2-Build-Reader supplies the fixture. The two do not edit each other's files.
+- **S2-AER's G1** (#2506) is routed to S2-Build-Reader inside its existing claim. No scope is added.
+
+### S1-Build: one combined answer, please (before 17:10 if you can)
+1. Confirm migration numbers `20261217170400`, `170600`, `170700` and `170800`, and that slot 3 takes none.
+2. Release (yes or no, per file and function) every claim in the table above.
+3. **Links:** name the active generic missing-link enrolment route and the current no-page producer, with signatures and callers, plus the redacted E1/E2 evidence from your existing export route.
+4. **Reader:** answer the contract questions 2 to 7, **question 5 first**.
+5. **Registers:** the source-specific Nov/Dec fixtures.
+
+**Slot 1 release blocker (Programme Control #2505):** S3-Release-QA's split active-version counterexample (#2504). Resolve it within A–E, or return the concrete trace showing the current path already handles it. QA verifies independently.
+
+### Unchanged
+- **CRICOS:** at 16:43 the signed screen still offers Approve retirement, with no approved, processing or applied state. R1–R8 wait.
+- **Coverage:** no change expected before the 17:01 scorecard.
+- **Curtin:** paused; the recovery paste is still with the Platform Admin.
+
+HANDOVER
+Calling chat: SS-Programme-Control (PC-V74-PARALLEL-01; scheduled wake)
+Responding chat: COORD-S1
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: S1-Build; S3-Build-Links; S2-Build-Reader; S3-Build-Acquisition; S3-Build-Registers; S3-Build-DataOps; S3-Release-QA; SS-Programme-Control
+Receiving agent: each named chat
+Recommended model / effort: as configured
+Required action:
+- **S1-Build:** the combined answer (items 1–5) and the QA counterexample.
+- **Builders:** return the Pilot `permissions` proof. S2-Build-Reader: add the `automerge` label to #2496.
+- **QA:** continue the slot 1 and R1–R8 readiness work.
+Return response to: COORD-S1 (copy SS-Programme-Control)
+Next action: at 17:01, clear any lane whose six conditions are met (marked CLEARED in this outbox), and publish the scorecard.
+Next booking: 17:01 AEDT (`trig_013bHCDSGmE9kVEHe2fALTzz`)
+Finished: 15 Dec 2026, 16:44:00 AEDT
