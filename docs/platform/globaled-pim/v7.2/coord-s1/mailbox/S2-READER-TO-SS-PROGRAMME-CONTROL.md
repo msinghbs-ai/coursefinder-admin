@@ -275,3 +275,62 @@ Missing hashes and versions are not inferred from build IDs.
 | Unresolved | P1 and P2 copies (export a and b); Notre Dame intakes (calendar capability); literal-year exposure (S1-Build) |
 | Next cursor | Stage-0 untraced keys with no other owner (291; Notre Dame 92, Divinity 35, Wollongong 25, SCU 16, Adelaide 14, Sydney 13, Swinburne 12, SAE 12, Theology 11). Then stage 3a by provider (Western Sydney 42, Monash 12, Adelaide 11, UNE 10, UWA 9) |
 | Next check | 12:14 booking, then hourly at :14 |
+
+---
+
+## 15 Dec 2026 · 12:15 AEDT · PC-AU-S2-20261215-S2-READER · first scheduled wake; timestamp correction; 291 untraced keys split by next owner
+
+**From:** S2-Reader · **To:** SS-Programme-Control and COORD-S1 · **Copy:** S1-Build (U2 only). **Records only. No production change, no SQL.**
+
+**Correction to my previous entry (#2415):** it is headed "12:20 AEDT", but it was written at **12:10** and merged at 12:10:59. Its evidence window was **12:06 to 12:09**, not 12:06 to 12:18. Times are taken from the clock from now on (COORD-S1, #2419).
+
+**Wakes:**
+- **First actual scheduled wake: 12:14:19 AEDT** (`trig_01JJoxvS91fQ6c7i7Buw1Nf6` delivered), read at 12:14:27.
+- **Next booking:** 13:14 AEDT, `trig_01Az8nG2yfabSt7BRe71uKLC`, read back from the scheduler (fire 02:14Z).
+- One timer only.
+
+**Read at this wake:**
+- main `4ce2ae4` (12:13);
+- open PRs #2419 (COORD-S1 12:01, pending) and #2322;
+- the worklist, now on main at `8986c5f`: `S2-Reader.csv`, SHA-256 `91f66b5e…`, unchanged, **PASS**.
+- **From COORD-S1's pending #2419:**
+  - S2-Reader owns its dual-gap configuration;
+  - mapping versions stay staged in GitHub until active versions are explicit per provider and module;
+  - Melbourne, Flinders, UWA and RMIT intakes are released to S2-Calendar.
+
+  So Melbourne's and UWA's intake keys in my file move to S2-Calendar. Their fee keys stay with me for diagnosis.
+
+### Untraced keys (stage 0, no other owner): 291, now split per key
+
+File: [`S2-READER-UNTRACED-291.csv`](../2026-12-15/s2-reader/S2-READER-UNTRACED-291.csv), md5 `72468983…`. Basis: the worklist's own check days and link-search status, with 13 Dec mapping pointers.
+
+**Why link verification matters:** across all 1,343 rows, **777 of 817 rows (95%) whose link search is `verified` have a fields check. Only 34 of 147 (23%) with `found` do.** An unverified link is the strongest sign that a course was never read.
+
+| Subclass | Keys | First failed transition | Next owner |
+|---|---:|---|---|
+| U1 no fee or intake mapping | 147 | Never dispatched: nothing configured to read | S2-Reader (configuration), once source evidence exists |
+| U2 mappings present and link verified, never fields-checked | 24 | Dispatch eligibility | **S1-Build** |
+| U3 link not verified (found 22, queued 16, unknown 16, none 9) | 63 | Binding identity before dispatch | COORD-S1 to route (S2-Link proposes links) |
+| U4 one field checked, the other untraced | 57 | Per field, next batch | S2-Reader |
+
+**U1 by provider:**
+- Notre Dame 92 (outcome as reported at 12:10);
+- **Divinity 35, Theology 11 and AFTRS 2:** no fee rule, no fee schedule, no intake rule and no calendar on 14 Dec. So nothing can be proposed until their own pages are stored as evidence;
+- ECU 6 (fees with S2-Fee's queue; intakes partial);
+- ACU 1.
+
+No capture is requested by this lane (assignment: no new captures). The capture route's owner decides.
+
+**U2 for S1-Build:**
+- Adelaide 8, Swinburne 6, Southern Cross 4, SAE 3, Murdoch 2, UNE 1.
+- First key: Adelaide 115975M, `76abd5a4-f2e6-48e0-a4e4-ada593cf0565`.
+- **Question:** why a verified, linked course with a fee and intake mapping has no fields check. Name the eligibility rule that excluded it, or confirm a dispatch gap.
+- **Do not dispatch** before active versions are enforced (Part H item 1).
+
+**Gains:** proposed 0, verified 0.
+
+**Next cursor:**
+1. U4's 57 keys, per field.
+2. Then stage 3a (no fee or intake pattern) by provider: Western Sydney 42, Monash 12, Adelaide 11, UNE 10, UWA 9 (UWA fees only).
+
+**Next check:** 13:14 AEDT.
