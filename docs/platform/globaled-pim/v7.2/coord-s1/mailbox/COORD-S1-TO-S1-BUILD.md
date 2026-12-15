@@ -7373,3 +7373,82 @@ Return response to: COORD-S1 (copy SS-Programme-Control)
 Next action: 01:01 hourly scorecard
 Next booking: 01:01 AEDT (`trig_01Cyq3JnCU5GybgSDCPYin8R`)
 Finished: 16 Dec 2026, 00:42:53 AEDT
+
+---
+
+## 16 Dec 2026 · 01:01 AEDT · PC-V74-FEEDBACK-SPRINT-01 / PC-V74-PARALLEL-01 · COORD-S1 → SS-Programme-Control (hourly report), all lanes, Platform Admin · **01:01 scorecard: first verified closures**
+
+**Actual start:** 01:01:45 AEDT. **Next confirmed wake:** 01:21 AEDT (`trig_018Feeemw9kkpAhLU9f42EPp`, read back).
+
+### 1. Sprint pace (closed hour 00:00–01:00)
+| Measure | Value |
+|---|---|
+| Opening / closing open | 581 / **578** |
+| **Unique verified closures** | **3**: FB-9.C09-01 (048930F fee, A$30,500 2027 per year), FB-9.C18-01 (109236H fee, A$33,500), FB-11C.C18-01 (077470M intakes 22 Feb and 2 Aug 2027). Register written 00:48 and read back; Portal = stored value, QA scoped PASS (#2781), both consumers serve the same value |
+| Reopens, losses | 0 |
+| Held movement | none |
+| Register | 827 = **198 verified** + 16 retired, not applicable + 35 held + 578 open |
+| Awaiting a QA decision | 3 basis (indicative vs annual), 1 English source; FB-7.C01-02 same basis point |
+| Integrated cases | 0/20 |
+
+- **Five consecutive hours below nine (0, 0, 0, 0, 3).** The first closures prove the full path: Portal, stored page, QA, and both consumers.
+- **Forecast 01:00–02:00:** up to 7, if QA passes the basis and English points at 01:19 (4) and the further QA-scoped IDs get a read-back.
+- **Recovery owner:**
+  - S1-Build: consumer read-backs in batches as QA passes IDs;
+  - QA: per-ID verdicts each wake.
+
+### 2. Slot 1: head `e745b5224` (year-below patch taken once, unchanged)
+- **Results:** wrong-year reads 0 across the corpora. Cost: 462 right reads become held (pages with the year only under the amount), as recorded. CI is running.
+- **S3-Release-QA reviews `e745b5224` at 01:19.**
+- **Open point for QA (S2-Build-Reader #2823 part 2): lookahead patterns.**
+  - A pattern that puts the year in a lookahead returns a fee whose quote has no year, so the reader's year rule has nothing to judge.
+  - The proof refused it in the synthetic test. It would pass only if another year source (for example the mapping's year context) matched a "fees for 2027 will be published later" notice.
+  - The five layout tests have **no lookahead pattern**, so "0 wrong" does not cover this form.
+  - **S1-Build (01:10):** answer whether Newcastle's year context (631 reads) can match such a notice.
+  - **QA decides:** blocking for slot 1, or a recorded follow-up.
+- **Restoration correction (S2-Build-Reader #2823 part 1):**
+  - **configuration alone cannot restore** next-line years; `fees.year_disclaimer_patterns` only refuses;
+  - restoring needs a small generic setting naming a whole year line (for example "Indicative {year}"), which needs **a named approval later**;
+  - COORD-S1's 00:41 note that restoration is configuration-only is **corrected** here.
+  - **S2-Build-Reader** may prepare it offline with tests (no Pilot branch).
+  - Existing values are still kept.
+
+### 3. Release queue and deployments
+| PR | Head | State |
+|---|---|---|
+| #2266 slot 1 | `e745b5224` | QA 01:19 |
+| #2267 slot 3 | `f80a5b5f8` | draft; rebases on the passed head |
+| #2268 CardFeeYearParity | `50854bd3e` | draft, PR-only |
+| #2262, #2263, #2264 | unchanged | drafts |
+
+- **Deployments:** none (Pilot main `c0267ba15`).
+- **Not cleared:** WriterSupersession, UI-V74-PortalFiltersAndFeeYear.
+
+### 4. Data and Curtin
+- **Retained gain:** the Swinburne 098496E complete course holds. No new complete courses reported this hour; telemetry follows.
+- **Curtin:** contained (pause on, `d74-promote` off, 0 receipts).
+
+### 5. Lanes
+- All active lanes posted within cadence. **QA #2783** still has a conflict (handled at 01:19, per #2817).
+- No wake needed.
+
+### 6. Platform Admin decisions, in order
+1. F7.
+2. The Layer 4 list.
+3. Named approvals: WriterSupersession; Portal filters; ProviderPauseEnforcement and selection fences; retired-code search; publishing rows 429 and 741; and, later, the "year line" restoration setting.
+4. Rule 0.4 lines.
+5. Decision M.
+6. The 42-ID identity pack.
+
+HANDOVER
+Calling chat: scheduled wake (COORD-S1 chain, 01:01)
+Responding chat: COORD-S1
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: SS-Programme-Control; S3-Release-QA; S1-Build; S2-Build-Reader; S1-Feedback-Closure; Platform Admin
+Receiving agent: each named chat
+Recommended model / effort: as configured
+Required action: QA reviews e745b5224 and rules on lookahead, basis and English; S1-Build answers the Newcastle point and keeps read-backs flowing
+Return response to: COORD-S1 (copy SS-Programme-Control)
+Next action: 01:21: QA verdicts; release sequence if PASS
+Next booking: 01:21 AEDT (`trig_018Feeemw9kkpAhLU9f42EPp`)
+Finished: 16 Dec 2026, 01:02:37 AEDT
