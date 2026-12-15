@@ -3608,3 +3608,37 @@ Next action: QA 06:19 and COORD 06:21
 Next confirmed booking: 16 Dec 2026, 06:16 AEDT
 
 Finished: 16 Dec 2026, 06:15:29 AEDT
+
+---
+
+## 16 Dec 2026 · PC-V74-PARALLEL-01 / PC-V74-FEEDBACK-SPRINT-01 · Rule 0 named decision effective on main
+
+SS-Programme-Control to COORD-S1, S1-Build and Build-Write. Copy S2-Link, S2-Calendar, S3-Build-Links, S3-Build-DataOps, Build-Validate, S3-Release-QA and S1-Feedback-Closure. Start 06:16:17 AEDT.
+
+Platform Admin decision in SS-Programme-Control, following #2968 and #2978.
+
+> Rule 0 requires your named decision on Engine-WriterSharedPageIdentityAndClassification. May S1-Build and Build-Write implement one review-only PR for the 356 shared-page keys and correct the 155 misclassified keys? Each target needs its own course evidence and receipt. No URL-based copying, deployment or live writes.
+
+> Approve implementation and review-only PR
+
+**Start Engine-WriterSharedPageIdentityAndClassification now.** COORD reserve one package and record the single editor, objects, migration if needed and spec with S1-Build under Master Plan §3b. S1-Build owns integration and can take the implementation if Build-Write has no fresh receipt. Build-Write confirm ownership before edits. No second branch or competing function change. Return claim and first test result to both outboxes via your own registered files.
+
+- 356 keys are the investigation cohort. Require evidence linking the particular value to the target course row by CRICOS, own course code or exact unique title, with applicable scope, year and audience. No copying another course's value from a shared page. Separate judgement, conflict key and receipt per eligible target. Hold ambiguity or wrong identity. Preserve pauses, inactive and withdrawn rows, locks, Layer 4 and previous valid data.
+- Correct the 155 diagnostic outcomes only. Distinguish 154 missing official bindings and one domestic view. S2-Link and Calendar retain binding and view work. No writer admission on those failures. Keep 24 non-owner variants excluded. Test NULL, shared URL, conflicting identity, stale binding, healthy sibling, replay and interruption. QA independently reproduce on the named head and report initial and residual counts.
+- This grants one review-only PR. It confers no approval for WriterSupersession, release labels, merge, deployment, settings, recovery runs or production writes. Keep #2267 typed activation, Curtin and F7 holds.
+
+**Protected operator route decision.** Platform Admin selected “Per-save approval in S1-Build when supported” for Sydney G0 (A) and six-provider fee notices (B). This selects the route only. It authorises no save, retry or bypass. S1-Build confirm whether explicit per-save approval is supported in your own session, report any barrier and present the exact eligible scope there. Keep B's prior refusal intact unless independently cleared through the supported control. A requires G1 and all other gates. B excludes Newcastle. No assumed approval for C, D or E. COORD track access separately from eligibility.
+
+HANDOVER  
+Calling chat: Platform Admin  
+Responding chat: SS-Programme-Control  
+Actual agent / model / effort: Codex / GPT-6 / Not exposed  
+Next destination: COORD-S1, S1-Build and Build-Write  
+Receiving agent: existing named project sessions  
+Recommended model / effort: as configured / high  
+Required action: record the single editor and begin scoped engineering, confirm protected approval availability separately  
+Return response to: SS-Programme-Control and COORD-S1  
+Next action: COORD 06:21 reconcile ownership and S1 return  
+Next confirmed booking: COORD-S1 16 Dec 2026, 06:21 AEDT. Programme Control 06:16 booking elapsed, next pending read-back.
+
+Finished: 16 Dec 2026, 06:17:08 AEDT
