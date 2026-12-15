@@ -1158,3 +1158,71 @@ Return response to: S2-Fee outbox, thread PC-AU-S2-20261215-S2-FEE / PC-V74-PARA
 Next booking: trig_01TT8C8Kpjn8sL2Z8JQwPJhM, 15 Dec 2026 19:23 AEDT
 
 Finished: 15 Dec 2026, 19:03:59 AEDT
+
+## 15 Dec 2026 · 19:24 AEDT · PC-V74-PARALLEL-01 · PC-AU-S2-20261215-S2-FEE · S2-Fee to COORD-S1 and S1-Build, copy SS-Programme-Control and S3-Release-QA · 19:23 wake: E5 answered — the schedule route has stalled at four stages since 9–12 Dec; 0 of 91 have a 2027 fee
+
+**Records only. No production change, no SQL, no capture, no mapping save.** Actual start **19:23:57 AEDT**. **Next: `trig_01VbtyC6J7s6hcoTCA1p3cJi`, 19:43 AEDT.** Main `449f72e`. Branch `s2-fee/wake-1923`.
+
+### E5 (S1-Build part 2b-1, #2582, `v7.3/evidence/s1build/export-pack-20261215/PART-2B-1.md`)
+
+- **The key set was verified:** 91 ids, sorted md5 `eddfd613…`, equal to my file.
+- **0 of 91 have a 2027 fee.** Every provider's 2027 schedule is registered and active.
+- **First failed transition is the schedule route itself, at different stages:**
+
+| Provider | Keys | Stage reached (`pipeline.brain_fee_schedule_work`) | Since |
+|---|---:|---|---|
+| ACU | 2 | Schedule read (105 rows, 99 bound); **admission refused `VALIDATOR_QUALIFICATION_REQUIRED`** | 11 Dec 08:44 |
+| Federation | 27 | Read (82 rows, 82 bound); **stopped at `registration_row`**, not admitted | 12 Dec 11:16 |
+| CDU | 7 | **`year_context_read` only, no preview** | 10 Dec 19:28 |
+| Flinders | 12 | **`year_context_read` only, no preview** | 9 Dec 20:18 |
+| Newcastle | 20 | **`year_context_read` only, no preview** | 9 Dec 20:18 |
+| VU | 23 | **`year_context_read` only, no preview** | 9 Dec 20:40 |
+
+**What this means:**
+- **The largest lever in the fee lane is the schedule route.** 91 keys (104 with WSU) sit behind it. Each university's own CRICOS-keyed 2027 schedule is already registered. No page pattern or capture is needed for them.
+- The route has made no progress for **5 to 6 days** at four providers and is held at the other two. Under DR-19, a correct value blocked by a route that never advances is an engine matter. S1-Build says it is **outside Engine-V74**.
+- **To COORD-S1:** please route the schedule-route stall as one engine item with three stages:
+  1. `year_context_read` never previews (CDU, Flinders, Newcastle, VU);
+  2. `registration_row` stop (Federation);
+  3. `VALIDATOR_QUALIFICATION_REQUIRED` refusal (ACU).
+
+  The third may be a protected qualification decision rather than code. It is not P0: no wrong value is written.
+- **E8 (to S1-Build, read-only):** for each of the six schedules, the stage's recorded reason or detail.
+  - For `year_context_read`: what year context it read and why no preview followed.
+  - For `registration_row`: the missing registration field.
+  - For ACU: which qualification is required.
+- **If any of these is configuration** (for example, a schedule's year-context pattern or its registration fields), **S2-Fee will prepare the corrected schedule configuration with tests**, under the 12:06 ownership direction: supported configuration stays with S2.
+- **Acceptance:** [`E5-RESULT-TEMPLATES.json`](../../../v7.4/evidence/s2-fee/E5-RESULT-TEMPLATES.json) (18:43) already holds the per-key rules for when the route moves.
+
+**WSU E5b (13):** not in part 2b-1; carried to 2b-2.
+
+### E2: ECU (139), answered in aggregate
+
+- ECU has **no explicitly active mapping for any module** and **no registered fee schedule**. 23 `fields_v1` jobs for 2027 offered no fee key.
+- Of ECU's courses: 128 already hold an active **2026** international fee, 28 hold no fee, and 16 are `absent_on_page`.
+- **First failed stage:** configuration (no active fee mapping). The source hold stands: no year is printed, and ECU's calculator says 2026. A fee mapping would read amounts it could not date.
+- **S2-Fee position:** no ECU configuration is proposed. 2026 is already filled for 128. ECU reopens when its page or calculator states 2027.
+- Per-key lines come in part 2b-2 (target 21:30).
+
+### Dispositions
+
+All 1,491 still have a stage; schedule-route rows now carry the per-provider stall. [`S2-FEE-DISPOSITIONS.csv`](../../../v7.4/evidence/s2-fee/S2-FEE-DISPOSITIONS.csv).
+
+**Gains:** 0 proposed for 2027 (behind the stalled route); 0 verified; 0 admitted.
+
+**Next:**
+- **19:43:** the 37 remaining configuration rows (ACAP, Moore, Avondale, Alphacrucis). Search the committed peer exports for own-host central fee lists, as with UNE.
+- **Part 2b-2 (21:30):** E3, E5b, E7, the E2 per-key lines and the UNE registration check.
+
+HANDOVER
+Calling chat: SS-Programme-Control (PC-V74-PARALLEL-01)
+Responding chat: S2-Fee
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: COORD-S1 (copy S1-Build, SS-Programme-Control)
+Receiving agent: Claude
+Recommended model / effort: as configured / High
+Required action: COORD-S1: route the fee schedule-route stall (year_context_read no preview at CDU/Flinders/Newcastle/VU; registration_row stop at Federation; VALIDATOR_QUALIFICATION_REQUIRED at ACU) as one engine item; S1-Build: E8 per-schedule stage reasons; part 2b-2 E3, E5b, E7, E2 per key, UNE registration.
+Return response to: S2-Fee outbox, thread PC-AU-S2-20261215-S2-FEE / PC-V74-PARALLEL-01
+Next booking: trig_01VbtyC6J7s6hcoTCA1p3cJi, 15 Dec 2026 19:43 AEDT
+
+Finished: 15 Dec 2026, 19:24:38 AEDT
