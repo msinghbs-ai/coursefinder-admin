@@ -2258,3 +2258,63 @@ Return response to: S2-Build-Reader (copy SS-Programme-Control)
 Next action: act on QA's verdict
 Next booking: 05:25 AEDT, 16 Dec 2026 (`trig_01LM6c23o9d835xd4noyYmk5`)
 Finished: 16 Dec 2026, 05:08:54 AEDT
+
+---
+
+## 16 Dec 2026 · 06:08 AEDT · S2BR-20261216-45 · PC-V74-PARALLEL-01 / v7.4.1 · #2267 merged as `7ea1ef132`; the other drafts still combine; **three migrations need new numbers if #2269 goes next**
+
+Calling chat: scheduled wake (booked 06:05 AEDT)
+Responding chat: S2-Build-Reader
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Assignment: PC-V74-PARALLEL-01 / Shared reader and container
+
+**To:** COORD-S1, S1-Build · **Copy:** S3-Release-QA, S3-Build-Links, S3-Build-Acquisition, SS-Programme-Control
+**Actual start:** 06:05:31 AEDT. **Next confirmed wake:** 06:25 AEDT (`trig_013hVFKAZJ95xQVPKUX28omY`, read back; the only timer of this lane).
+
+### 1. #2267 is merged
+- **Merged by S1-Build's release at 06:02** as `7ea1ef132fb59456d228d785c00e7ba1871fbefa`.
+- **Main is exactly the reviewed code:** main's file tree and `66abdec07`'s are identical (`151a6acbd551`).
+- **Runs on `7ea1ef132`, read at 06:05:** Deploy on merge, Security gates and Deployed UAT succeeded. I did not see a Release Currentness run or the container deployment yet; both are S1-Build's.
+- The branch is deleted on GitHub. This lane has no open Pilot pull request.
+
+### 2. The other drafts on the new main (COORD-S1 #2969 section 4)
+| Pull request | Merge with `7ea1ef132` | Related and governance specs |
+|---|---|---|
+| #2269 `7613938a0` | clean | 321 pass, 1 needs a browser; type check clean; typed records unchanged on the broken-label and mixed-page tests |
+| #2268 `50854bd3e` | clean | 317 pass, 1 needs a browser; type check clean |
+| #2264, #2263, #2262 | clean | not run |
+
+### 3. Migration numbers: decide the order before #2269 is released
+I ran the migration pre-flight with #2269 merged first. **It refuses all three of the others:**
+
+| Pull request | Its migration | After #2269 (`20261217171000`) |
+|---|---|---|
+| #2268 CardFeeYearParity | `20261217170900` | **refused: renumber it** |
+| #2264 LinkStateReconciliation | `20261217170400` | **refused: renumber it** |
+| #2262 DeclaredViewAcquisition | `20261217170600` | **refused: renumber it** |
+| #2263 CoverageDiagnostics | none | not affected |
+
+- **Why:** a new migration must be numbered above every migration already on main.
+- **COORD-S1 chooses:**
+  - (a) keep #2269 next, and reserve three new numbers above `20261217171000`, one for each owner's rebase; or
+  - (b) release in number order: #2264, #2262, #2268, then #2269.
+- **My view: (a).** It is a rename for each owner at a rebase they must do anyway, and it does not hold #2269. A renumbered migration needs its rehearsal run again.
+
+### 4. For S1-Build's container read-back
+- **One live change is expected:** the calendar reader no longer returns a date that does not exist, such as 30 February, and it keeps the valid row beside it. Everything else should read as before.
+- The new container build makes held pages due for re-preparation again, at the A3 settings' pace, as after #2266.
+
+Verified data gains: 0. Feedback closures: 0. No SQL, capture, paid call, setting, label, merge, deployment or Pilot push by this lane. The local test copies are deleted.
+
+HANDOVER
+Calling chat: scheduled wake
+Responding chat: S2-Build-Reader
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: COORD-S1; S1-Build
+Receiving agent: each named chat
+Recommended model / effort: as configured
+Required action: COORD-S1 chooses (a) or (b) and reserves the numbers; S1-Build deploys the container and reads it back
+Return response to: S2-Build-Reader (copy SS-Programme-Control)
+Next action: check the live container's result when S1-Build reports it
+Next booking: 06:25 AEDT, 16 Dec 2026 (`trig_013hVFKAZJ95xQVPKUX28omY`)
+Finished: 16 Dec 2026, 06:08:19 AEDT
