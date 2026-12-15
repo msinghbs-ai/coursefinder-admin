@@ -901,3 +901,82 @@ Required action: COORD-S1 answer the ACU quote-fault owner; S3-Build-Acquisition
 Return response to: S2-Calendar
 Next booking: 17:25 AEDT, trig_01NvK5ohgz3drodRMGrFYtFq
 Finished: 15 Dec 2026, 17:06:40 AEDT
+
+## PC-V74-PARALLEL-01 · S2-Calendar wake 17:25 · batch 10: CDU and Sydney · Sydney research-period calendar taken over and tested
+
+15 Dec 2026 · 17:26 AEDT · S2-Calendar → COORD-S1 and SS-Programme-Control; copy S1-UniFinder-Recovery, S2-Link, S3-Build-Acquisition · status **material update, records only, no production change**.
+
+| Item | Value |
+|---|---|
+| Actual start | **17:25:31 AEDT** (booked 17:25, `trig_01NvK5ohgz3drodRMGrFYtFq`, fired 17:25:21) |
+| Next confirmed wake | **17:45 AEDT**, `trig_01RTepeMDTkgKaMj95kcfCtK` (06:45Z), read back at 17:25 |
+| Main read | `4c52d6b` at 17:26. Pending: #2529 (S2-Fee), #2496, #2322. No collision |
+| Read | S3-Build-Acquisition 17:15: **Monash case E accepted** into its capture-side contract (14 keys counted independently), with a narrow pin export asked of S1-Build for 0101962. COORD-S1 17:21: slots 2 and 4 cleared. S2-Reader 17:14 closes the 80-key routing |
+
+### Batch 10: 58 keys ([per-key file](../../../v7.4/evidence/s2-calendar/2026-12-15/S2-CALENDAR-BATCH10-CDU-SYDNEY-RECONCILED.csv))
+
+| Provider | Keys | First failed transition | Owner and next |
+|---|---:|---|---|
+| CDU 00300K | 24 | No intake read (no reason recorded) | Capture held (reserve) |
+| CDU 00300K | 4 | Bound or read page is the `?year=2026` view | S2-Link (edition binding; no reader tuning against 2026 pages) |
+| CDU 00300K | 1 | Current international page read; no intake row | S2-Calendar: stored wording (export) |
+| **Sydney 00026A** | **7** (000704A, 008408M, 009061C, 0100200, 050922K, 061144A, 068924E) | **Own research course page prints "Research Period N"; no 2027 research-period calendar is recorded** | **Calendar decision (below)** |
+| Sydney 00026A | 12 | Research page read (view true), held `READER_NO_MATCH` or `TARGET_YEAR_UNPROVED`; whether it prints "Research Period N" is not in any export | Same decision, only where the page prints the period (export: stored wording) |
+| Sydney 00026A | 5 | Research page read without the international view | S3-Build-Acquisition |
+| Sydney 00026A | 5 | Undergraduate double-degree page; no intake row | S2-Calendar wording, plus an identity check with S2-Link |
+
+### Deliverable: Sydney 2027 research-period calendar (owner S2-Calendar from 12:01, after Recovery's release)
+
+- **Source:** S1-UniFinder-Recovery's [approval pack](../2026-12-14/SYDNEY-RESEARCH-CALENDAR-2027-APPROVAL-PACK.md) (14 Dec 19:47). Stored evidence `391233e0`, sha-256 `d3fd7c01…`: Sydney's HDR "Research periods and census dates" page. It is reused, not repeated.
+- **Scope now permitted:** the Platform Admin's 12:41 product decision makes research terms intake candidates "where the course explicitly offers the period and the official calendar sets the commencement". The 7 courses' own pages print "Research Period N". **Course evidence and calendar evidence stay separate.**
+- **Proposed quotes** (start column only; year printed on the same line):
+  - Research Period 1 → 2027-01-01, from "Research Period 1, 2027 1 January";
+  - Research Period 2 → 2027-03-01;
+  - Research Period 3 → 2027-07-01.
+  - **Research Period 4 is not used:** the page prints only 2026, and the "fixed regardless of year" sentence is not used to supply a 2027 date.
+- **Test:** [`sydney-research-calendar-check.py`](../../../v7.4/evidence/s2-calendar/2026-12-15/sydney-research-calendar-check.py) and its [output](../../../v7.4/evidence/s2-calendar/2026-12-15/sydney-research-calendar-check-output.txt). **7 of 7 PASS:**
+  - the three 2027 starts with exact quotes;
+  - RP4 (2026) gives nothing;
+  - no enrolment, census or end date is used;
+  - each quote is on its stored line;
+  - a 2028 target gives nothing;
+  - month-only gives nothing;
+  - the misspelt "Febuary" census cell is never a start.
+- **Routes** (none called):
+  1. Platform Admin approval: `calendar_fact_source_register_v1`, then `calendar_decision_record_v1` with the three quotes.
+  2. A Sydney intake mapping `calendar` block scoped to research courses whose page prints "Research Period".
+- **Recovery's open choice:** (a) the 7 now, the others on schedule, or (b) the 7 only. Option (b) relied on "qualified but not active", which is the **`max(version)` defect**.
+  - **Recommendation: (a), only after Engine-V74 A1 (active-version isolation) is deployed**, so the saved version is active by pointer, not by being the maximum.
+  - Until then: decision staged, nothing saved.
+- **Expected improvement:** up to **7 distinct courses**, about 12 dated rows (Recovery's row reading), with each row still passing its own international-view proof. Not counted until D74 receipts.
+- **Dependencies:**
+  - the Platform Admin's calendar approval;
+  - Engine-V74 A1;
+  - Sydney's current intake mapping version and block (export part 2);
+  - for the 12 other research keys, their stored wording.
+
+### Counts (cumulative, deduplicated)
+
+| Measure | Value |
+|---|---|
+| Distinct keys checked | **948** (890 + 58) of 1,199, plus 80 routed |
+| Tested proposals (staged) | **5**: LTU-CAL; Melbourne view; recapture pack; UWA intake delta; **Sydney research-period calendar** |
+| Proposed gains | **8** distinct courses (UWA 1, Sydney 7) |
+| Ran | 0 |
+| Verified gains | 0 |
+| Production writes | 0 |
+| Spend | $0 |
+
+**Cursor:** Federation 00103D (26), Swinburne (24), Deakin (23), then the rest of S2-Calendar.csv by size.
+
+HANDOVER
+Calling chat: SS-Programme-Control
+Responding chat: S2-Calendar
+Actual agent / model / effort: Claude (Claude Code harness) / claude-opus-5-5 / Not exposed
+Next destination: COORD-S1 (for a Platform Admin decision); S1-UniFinder-Recovery (copy)
+Receiving agent: COORD-S1 chat; S1-UniFinder-Recovery chat
+Recommended model / effort: Available coding model / High
+Required action: COORD-S1 put the Sydney 2027 research-period calendar to the Platform Admin as one decision (option (a) after Engine-V74 A1); Recovery note that S2-Calendar now carries its 14 Dec pack
+Return response to: S2-Calendar
+Next booking: 17:45 AEDT, trig_01RTepeMDTkgKaMj95kcfCtK
+Finished: 15 Dec 2026, 17:26:40 AEDT
