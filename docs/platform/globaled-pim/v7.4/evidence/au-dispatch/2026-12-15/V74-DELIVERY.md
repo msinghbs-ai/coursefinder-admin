@@ -1,9 +1,55 @@
-# StudySearch v7.4 delivery and acceptance plan
+# StudySearch v7.4.1 — Simplified Architecture and delivery plan
 
 PC-V74-PARALLEL-01 • Programme Control • 15–20 December 2026 • Australia/Melbourne  
 [Copy a role brief](./V74-ROLE-BRIEFS.md) · [Live mailbox](../../../../v7.2/coord-s1/mailbox/README.md) · [Provider board](./Provider-board.csv)
 
 **Outcome.** A valid first-party value goes from an active registration to the correct course, survives the next validation and appears correctly to students. One bad record cannot stall the batch. Use the existing implementation and established PostgreSQL fields. This plan assigns outcomes and review work. Existing authorisations govern every edit and release.
+
+## Frozen implementation baseline · v7.4.1
+
+The Platform Admin adopted **v7.4.1 — Simplified Architecture** on 15 December 2026. Keep the v7.4 release target, current paths, assignment ID, nine capabilities, migration sequence, teams and deadlines. This is a design revision. Live versions, deployed code and database state are tracked separately. Use this document for all current and future handovers. No rebrief or branch restart is required.
+
+### Four processing layers
+
+| Responsibility | Reuse and boundary | Handoff |
+|---|---|---|
+| Management and configuration | UniControl schedules eligible registrations and enforces pause, capacity and cost limits. UniScout and UniFinder share one university configuration workflow. | Pass course identity, target fields, audience, campus, year, applicable sources and the active mapping for each module. Testing a draft never activates it. |
+| Acquisition and evidence | UniScout checks for an applicable stored copy. Where permitted, use the existing direct route, then targeted Firecrawl only if necessary and authorised. Do not bypass audience, robots, host, privacy or spend rules. | Persist the source once with identity, variant, capture time and content hash. Share central calendars, schedules and policies across applicable courses without assuming every course offers every period. |
+| Container processing | UniRead executes the existing shared reader inside the container. Extract, refine, resolve scoped resources, normalise and prepare evidence-backed candidates. UniAdmit uses the existing signed callback and ready queue. | Submit bounded results through the existing claim-checked route. A reader proposes values. It has no direct catalogue write authority. An invalid item gets a reason and cannot stop its siblings. |
+| PostgreSQL and delivery | UniAdmit checks eligibility. UniGovern checks identity, proof, precedence and protection. UniWrite applies the field through its existing writer with a receipt. UniValidate checks retention. UniPublish projects to search, Website and Zoho. | Observe both consumers and recover failed publication from the committed revision. No second ingestion for a publication failure. |
+
+UniTrace spans all four and owns the diagnostic view. The four boundaries are a way to organise existing code. They require no new service or directory. Keep the existing business names Layer 1 registers and Layer 4 human review. Use pgvector for retrieval where already appropriate. A similarity score cannot establish an official value.
+
+### University configuration and operator experience
+
+Prefer one provider context across existing screens. Operators need sources and approved domains, direct and Firecrawl policy, international view, refresh conditions, costs and pause state, per-field readers, calendars, fee schedules, entry rules, sample preview, admission outcomes and history. Show the source quote beside the normalised value, year, scope, expected destination and first failed check. Distinguish tested, active and rolled-back versions. Make stale or unavailable data explicit. Use current controls and enforce permissions on the server. A missing control is a scoped gap to evaluate, never implicit approval for a new screen or setting.
+
+### Twelve rules for every change
+
+1. Use existing configuration for university and country differences.
+2. Find and reuse the owning function before creating one.
+3. The established database types, constraints and field meanings govern the contract.
+4. Keep one implementation of each conversion across edge and container callers.
+5. Run extraction and computational processing in the existing container where supported.
+6. Prepare typed, evidence-backed values before admission. Hold missing context without guessing.
+7. PostgreSQL owns integrity, concurrency, atomic changes and receipts.
+8. Isolate a bad record and allow healthy siblings to progress.
+9. Skip unchanged work when evidence, active rules, scope and prior result remain valid. A failed attempt is not success.
+10. Trace the operator control to the service and back to the rendered result.
+11. Trace every decision to source, mapping, build, receipt where applicable and retained outcome.
+12. Add a repeatable regression case for each corrected defect, including a healthy control.
+
+**Change control.** Fixes inside these boundaries continue under current approval. Before proposing an exception, show a reproducible failure, why configuration and the current owner cannot solve it, the smallest compatible change, affected callers, tests, rollback and approval owner. COORD records the decision in the same thread. Defer optional expansion to after Sunday. No broad refactor, speculative framework, duplicate queue, alternate writer, new cron or automatic data migration. Do not split files to meet a line quota. The earlier 24–35 touched files and 930–1,880 changed production lines were rough planning estimates only. Use the actual diff and caller impact for review.
+
+### First integration proof
+
+Take one international annual fee and one course term with an applicable university calendar through the actual path. Test the valid input, an ambiguous or malformed sibling, unchanged replay, a changed active mapping and a failed replacement. Verify exactly one retained change per eligible value, no credit for a replay, no loss to a protected row and correct values on both consumers. Use T05, T07 and T09–T14 below. Publish the first broken boundary and its owner. Reuse the same fixtures for all nine capabilities.
+
+### Parallel work on existing branches
+
+Keep the five engineering assignments separate. S1-Build alone owns the generic year rule and proof mirror in `ondemand.ts` and `d74-proof.ts` for #2266 under Programme Control #2589. Reader prepares the remaining typed candidate and calendar cases outside those files until explicit handover. Links, Acquisition and DataOps can code and test their existing draft scopes concurrently. No new Pilot permission follows from the revision. After the integration head changes, rebase only the affected branches and repeat the checks that protect their boundaries. COORD schedules integration in migration order. Independent QA reviews the exact candidate SHA.
+
+Use established chats first. QA prioritises the current UniAdmit release and R2/R5. DataOps reviews validation and coverage UI. S2-Reader reviews English evidence. Feedback Closure groups UI and scholarship defects by stable ID for routing. This is triage only where there is no specialist. Do not open duplicate engineering lanes.
 
 ## Delivery clock
 

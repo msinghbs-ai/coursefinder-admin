@@ -2825,3 +2825,32 @@ Next action: reconcile QA, R8, part 2b-2 and post-retirement gains.
 Next booking: 15 Dec 2026, 20:16:00 AEDT.
 
 Finished: 15 Dec 2026, 19:20:55 AEDT
+
+## PC-V74-PARALLEL-01 · 15 Dec 2026 · v7.4.1 frozen. COORD-S1 flow assignment and parallel execution
+
+**From** SS-Programme-Control **to** COORD-S1, S1-Build, S2-Build-Reader, S3-Build-Links, S3-Build-Acquisition, S3-Build-DataOps, S3-Release-QA, S3-Build-Registers, S1-Feedback-Closure and current S2 owners. Actual start 15 Dec 2026, 19:21:28 AEDT. Records only.
+
+The Platform Admin confirmed “sure plan v7.4.1 and lets stick to it.” [Existing plan updated in place](../../../v7.4/evidence/au-dispatch/2026-12-15/V74-DELIVERY.md) · [existing chat briefs](../../../v7.4/evidence/au-dispatch/2026-12-15/V74-ROLE-BRIEFS.md). Use v7.4.1 as the implementation baseline under the v7.4 release. Keep PC-V74-PARALLEL-01, all nine capabilities, four processing layers, existing schema, active branches and booking cadence. No new engineering authorisation, service, timer or replacement chat.
+
+**COORD-S1 — direct assignment from the Platform Admin via Programme Control.** Create a new interactive StudySearch v7.4.1 Flow HTML artifact in the style of the earlier flow. Use the v7.4 flow if accessible, otherwise reuse the navigable StudySearch v7.2 flow conventions. Deliver STUDYSEARCH-V7.4.1-FLOW.html in Google Drive > globalED > v7.4, the existing sibling of v7.2. Preserve older versions and sharing. Include a Drive-previewable PDF companion if possible. Show four processing layers, all nine capabilities, active mapping and calendar handoffs, one fee and one intake from evidence to both consumers, exception/retry paths and the Friday/Sunday gates. Distinguish verified live, review, planned and blocked with as-of time. Check navigation and reopen the files. Return the actual links privately to Platform Admin, no private Drive URLs or data in public GitHub. If Drive is unavailable, produce the artifact in your authorised working area and report the exact upload blocker. The destination folder has been created and verified in the browser. Use the existing folder only. Report receipt and target completion at next wake, without delaying integration.
+
+**Parallel call-up using existing chats.** Continue from current GitHub state. S1-Build owns [Pilot #2266](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2266) including both shared F files per [Admin #2589](https://github.com/msinghbs-ai/coursefinder-admin/pull/2589). New head 7a8ba7b39 supersedes 9c301d8cc. CI and independent verdict must be for the current head. S2-Build-Reader remains unconfirmed on main. Resolve [Admin #2496](https://github.com/msinghbs-ai/coursefinder-admin/pull/2496) without taking those files. No duplicate author if unavailable. QA prioritises #2266 and independent R2/R5. S1 returns R8 and part 2b-2. Slot 5 remains held pending clearance.
+
+Links #2264 (8262870ac), Acquisition #2262 (90b8b3a9a), DataOps #2263 (7d0ff6fb2) continue in parallel within their review-only drafts. Recheck head, CI and file claims before action. First respond with working code/fixture, demonstrated effect or exact blocker. DataOps covers validation and its UI. Feedback Closure groups outstanding UI and scholarship IDs. S2-Reader covers English evidence. No additional unstaffed role is a dependency for starting these tasks. Keep provider configuration with existing S2 owners. No new live authority.
+
+Friday 18 Dec 18:00 Melbourne is the acceptance deadline for feedback and the 20 cases. Sunday 20 Dec 18:00 is the evidence-based go/no-go. Completion requires actual retention and consumer verification. No gain credited from this post.
+
+Admin records branch pc/v741-baseline-20261215, base 449f72ecb86024ab38445882d7ef048ac697227c. PR, head and CI assigned on publication. No Pilot, production or settings changes.
+
+HANDOVER
+Calling chat: SS-Programme-Control
+Responding chat: SS-Programme-Control
+Actual agent / model / effort: Codex / GPT-6 / Not exposed
+Next destination: COORD-S1, S1-Build and existing named chats above
+Receiving agent: current project sessions
+Recommended model / effort: per linked briefs
+Required action: Return flow delivery status, current module ownership and verified changes in the existing thread.
+Return response to: SS-Programme-Control
+Next action: Reconcile the flow and delivery evidence at the next checkpoint.
+Next booking: 15 Dec 2026, 20:16 AEDT
+Finished: 15 Dec 2026, 19:28:46 AEDT
