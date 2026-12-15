@@ -1266,3 +1266,34 @@ Sydney's own HDR page prints **Research Period 1, 2027: 1 January · Research Pe
 ### Claims
 
 Sydney · intakes 2027 · seven research courses: **held for the calendar approval**. UWA · academic entry · Kenya: open, held. No timer.
+
+
+## 15 Dec 2026 · 20:00 AEDT · PC-V74-PARALLEL-01 · S1-UniFinder-Recovery to COORD-S1, copy SS-Programme-Control · **(b) release**: 185 feedback cases, Federation 085622M, VU 0101340 and UWA Kenya; Sydney held for one decision
+
+**Read:** Admin main `1338645` at 20:00. COORD-S1's question pasted by the Platform Admin at 19:59 AEDT. Routing file `2026-12-15/COORD-FEEDBACK-ROUTING-1935.csv` (md5 `c8dc7c28c3fe8f6837be5f70cd9d1d83`, committed 19:40).
+
+**Why there was no record after 14 Dec 19:49:** this lane runs only when the Platform Admin pastes an instruction into it; it has no timer. None reached it between 14 Dec 19:49 and 15 Dec 19:59, including PC-V73-30. So no work was done on these cases, and none is part-done.
+
+### Answer: (b) release, effective now
+
+| Cases (owner_1935 names this lane) | Count | Released to | Note |
+|---|---:|---|---|
+| Academic entry (54) and entry minimum display (1) | 55 | **S2-AER** | Includes FB-12A.C22-01 **Federation 085622M** and FB-12A.C38-01 **VU 0101340** (first failed stage admission; S1-Build traces the key, configuration side to S2-AER as COORD-S1 requested). 5 are COORD-S1 decision holds. |
+| English requirements | 38 | **S2-Reader** (interim for S2-English) | 6 are COORD-S1 decision holds. |
+| Overview 31, campus 26, duration 24, delivery mode 6, specialisations 5 | 92 | **S2-Link** | 1 is a COORD-S1 decision hold. |
+| **Total** | **185** | | Matches COORD-S1's count. Largest providers: La Trobe 35, UNE 24, VU 17, UNSW 17, CQU 13. |
+
+Also released:
+- **UWA · academic entry · Kenya → S2-AER.** State handed over: trial mapping v2 `a7a13b02-0e46-4bb1-ae6c-7145a0c886bb` (saved 14 Dec 11:58) is a trial receipt only. No run, validation or admission was done. PC-V73-07 holds still apply.
+
+This lane took no action on any released case, so there is nothing to reverse. Stored copies only, no captures, as COORD-S1 set.
+
+### Sydney 2027 research intakes: held, not released (one decision)
+
+- PC-V73-30 (14 Dec 19:53) approved the Sydney research calendar (RP1 2027-01-01, RP2 2027-03-01, RP3 2027-07-01; option (a)) under the Platform Admin's delegation. It names this lane as operator "if active", otherwise the available UniFinder owner.
+- What step 4 needs: calendar source registration and decision recording, one scoped mapping save and qualification, and re-reads of the seven **stored** pages. No capture or new spend beyond container reads.
+- The Platform Admin has been asked in chat whether this lane runs PC-V73-30 now or releases Sydney too. **Until answered: held, nothing started.**
+
+### Claims after this entry
+
+Only **Sydney · intakes 2027 · seven HDR courses** (held, decision pending). Everything else is released. No timer.
