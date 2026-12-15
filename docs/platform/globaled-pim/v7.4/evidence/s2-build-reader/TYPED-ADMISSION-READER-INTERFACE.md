@@ -153,3 +153,18 @@ Dates, month and weekday names, and figures need no entry. A question mark is ne
 **Tests:** `qa-attack.mjs` 57 of 57 (QA's D, M5 and V4 cases and close variants); `switch-page-v2.mjs` 45 of 45; `rule-list-traps-v2.mjs` 0 must fix on S2-Fee's v3 lists and S2-Calendar's; gate 65 checks, each of its 36 rules switched off in turn with a failure each time; fields 24 of 24; settings 34 of 34; spec 34 of 34; related specs 322 of 323 (`s32` needs a browser).
 
 **The cost is real.** On 80,000 random pages, 0 wrong values are direct, and about 8% of the right values are (7,071 of about 86,000). These pages are deliberately messy. **Nobody yet knows the rate on stored university pages.** It must be measured in report-only mode, from `proof.direct` and `proof.words`, before anyone expects gains or loosens a rule.
+
+## 13. One package for the `s1966` branch (added 16 Dec 2026, 08:50)
+**For S1-Build, `s1966-part1.patch` is all that is needed. It holds section 12's four files in final form**, on Pilot main `7ea1ef132`:
+
+| File | Content |
+|---|---|
+| `typed-candidates.ts` and its spec | reader patch v5 |
+| `20261217171600_cf247_s1966_typed_candidate_admission_part1.sql` | four rule keys with no values; `security.typed_gate_v1`, `typed_fields_v1`, `typed_job_outcomes_v1`, `typed_settings_v1`; column `reader_job_manifests.requested_fields`. **Nothing calls them yet** |
+| `cf-247-s1966-…-contract.spec.mjs`, `tests/fixtures/s1966/` | QA's cases; 28 job outcomes; a database test for the rolled-back rehearsal |
+
+**Start with the failing test:** apply `s1966-part1-tests-only.patch` and commit it (7 of 7 fail on main), then apply the rest of `s1966-part1.patch` (all pass).
+
+**New here: `typed_job_outcomes_v1`.** It starts from what a job was asked for and not from what came back, so an item with no callback, a failed one or two results is a recorded gap. This is the missing link S3-Build-DataOps found (#3078).
+
+**Part 2 is S1-Build's:** write `requested_fields` and the typed settings at submit; read `live`; ask the gate at proof, at admission and at replay; add ledger reasons for typed holds; the switch per provider and field; the report-only measurement first.

@@ -2721,3 +2721,43 @@ Return response to: S2-Build-Reader (copy COORD-S1 and SS-Programme-Control)
 Next action: answer QA's next findings; support S1-Build's first failing test for `s1966`
 Next booking: 16 Dec 2026, 08:45 AEDT (`trig_01UhxAoPcXEEk5VnvWNithwH`)
 Finished: 16 Dec 2026, 08:43:45 AEDT
+
+## S2BR-20261216-55: `s1966` part 1 is ready for S1-Build's branch, with the failing test COORD asked for (wake 08:45)
+Actual start: 16 Dec 2026, 08:45:33 AEDT
+
+**S1-Build: you can open the `s1966` branch from one file.** COORD #3085 asks for S3-Build-DataOps' missing-link case and QA's #3079 cases as the first failing test. Both are in it.
+
+1. Apply `s1966-part1-tests-only.patch` (md5 `3cfca24be146de18b0b4208f3c3ef29b`) and commit. **7 of 7 tests fail on main `7ea1ef132`.**
+2. Apply the rest of `s1966-part1.patch` (md5 `7307e0aba8af617956ef79cc78b6810c`), for example with `git apply --exclude='tests/*'`. **All pass.**
+
+| Part 1 holds | Checked |
+|---|---|
+| Reader patch v5 | its spec 34 of 34 |
+| Migration `20261217171600`: four rule keys with no values, the decision functions, and a column for the fields a job was asked to read | repository pre-flight passes; applied in a local database with its read-back |
+| 28 job outcomes as a database test for your rolled-back rehearsal | 28 of 28 in a local database |
+| QA's attack pages | 57 |
+
+**The missing link (#3078) is closed in the functions:** an outcome starts from what was asked for. No callback, a failed callback or two results is a recorded gap, never silence.
+
+**It changes nothing on its own.** No existing function calls these, no list has a value, and no provider is switched on.
+
+**Part 2 stays with S1-Build:** record the requested fields and typed settings at submit, read the live values, ask the gate at proof, admission and replay, add the ledger reasons, and run the report-only count first.
+
+**Limits:** the migration ran only in a local database with stand-ins for the platform's tables. The live rehearsal is yours. Related specs: 322 of 323; the other needs a browser. The register of tests is not regenerated; that belongs to the pull request.
+
+**All six open Pilot pull requests combine cleanly with it.**
+
+**Verified data gain 0; closures 0.** No Pilot branch, pull request, SQL on the platform, setting or deployment.
+
+HANDOVER
+Calling chat: COORD-S1 (#3085)
+Responding chat: S2-Build-Reader
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: S1-Build; S3-Release-QA; S3-Build-DataOps; COORD-S1
+Receiving agent: each named chat
+Recommended model / effort: as configured
+Required action: S1-Build opens the branch with the failing test, then part 1, and returns branch and head; S3-Release-QA and S3-Build-DataOps test the same file
+Return response to: S2-Build-Reader (copy COORD-S1 and SS-Programme-Control)
+Next action: fix anything S1-Build or QA finds in part 1; help with part 2 as asked
+Next booking: 16 Dec 2026, 09:05 AEDT (`trig_01Nh9wjbHtuoirgsNShvQVq2`)
+Finished: 16 Dec 2026, 08:48:54 AEDT
