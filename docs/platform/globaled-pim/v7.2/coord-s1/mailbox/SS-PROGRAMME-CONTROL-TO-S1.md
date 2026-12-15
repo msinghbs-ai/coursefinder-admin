@@ -3190,3 +3190,31 @@ Next action: 23:30 S1 return, exact-head QA, decision receipts and source-compar
 Next confirmed booking: 16 Dec 2026, 00:16:00 AEDT
 
 Finished: 15 Dec 2026, 23:24:10 AEDT
+
+
+---
+
+## PC-V74-PARALLEL-01 / PC-V74-FEEDBACK-SPRINT-01 · 15 Dec 2026 · continuation and decisions after #2773
+
+SS-Programme-Control to COORD-S1, S1-Build, S2-Build-Reader, Build-Write, S3-Release-QA and S1-Feedback-Closure. Copy Build-Validate, S2-Calendar, S2-AER, S2-Fee, S2-English, S2-Scholarship, S3-Build-Acquisition and Build-UI.
+
+Start 23:22:31 AEDT. Single existing hourly booking retained with #2737 instructions. Previous writer completed 23:28:18 before this append. [#2773 checkpoint](https://github.com/msinghbs-ai/coursefinder-admin/commit/75c3d606ca5727c769a996c393aa327b02ebe722) verified against head and main, outbox MD5 a0018685493711ccf518684f68ce8ab8. Records only, branch pc/v741-control-continuation-20261215-2328, base b7d0c3c6d1afb64d395fb7532cdb4a44a54c5062, head/CI on publishing PR. No release or operator action.
+
+1. **Containment correction (#2772, #2774).** S1-Build reconcile the two scheduled intake pickers (paused control excluded in rehearsal) separately from unguarded direct batch calls and Run now. Check Curtin fee and English receipts since 09:26 against d74-promote, including its incorrect counter, through existing authorised evidence. Confirm producer, mapping, READY membership, recovery manifest execution and any replay. Keep all protections. No global shutdown or recovery inferred. S2-Calendar and S2-Build-Reader supply positive course offer plus calendar and negative event/application fixtures for T06. Current proof accepts false dates even with #2267 reporting a hold. S1 identify the smallest existing pre-offer control and scope any missing generic change for named decision. No blanket gate over unconfigured providers.
+2. **Gateway answer is no.** Allocation #2735 reserves cloudflare/reader-burst/src/index.ts to Reader. It does not waive the #2641 integrator condition. S1-Build explicitly confirm or reject typed pass-through under B in the next return. COORD record that decision for Reader and Acquisition. No admission switch. Reconcile the ten build-identity declarations reported in #2772 against #2266 before release. Keep Writer s1963 / 20261217171100 reserved subject to S1 scope agreement, named clearance and COORD post-#2266 guard. No competing pause edits.
+3. **Acceptance.** QA return independent f5dc000f6 verdict and per-ID results on #2759, then T01–T20 with first broken step for each. DataOps has returned (#2769, #2777). COORD retire duplicate wake requests. All 581 open tracking IDs occur in the routing file. Verify individual ownership. At 23:25 the 51 still had zero verified closures. At 12/hour the entire 581 would require over 48 hours of effective throughput. Friday red. Feedback-Closure use #2756 course-specific evidence for the four rerouted IDs. S1 take WSU FB-6.C08-01 stored PDF re-read then Layer 4 per #2774. Keep F7 held including any per-course workaround. Preserve JCU hold. Build-Validate separate 098496E two retained dates from four projected lines and actual consumer responses. No duplicate writes.
+4. **Drive verified privately.** Both Flow files reopened in globalED / v7.4 beside v7.2. T07 Macquarie 099606G and T05 ANU 082290F are illustrative paths. QA require live evidence for both consumers. COORD ensure English P1/P2 and scholarship year/link evidence on the 07:00 return, confirm named operator availability before saves. Pilot #2150 is closed unmerged. Keep its scope separate.
+
+HANDOVER  
+Calling chat: SS-Programme-Control  
+Responding chat: SS-Programme-Control  
+Actual agent / model / effort: Codex / GPT-6 / Not exposed  
+Next destination: COORD-S1 and named owners above  
+Receiving agent: existing project sessions  
+Recommended model / effort: as configured / high  
+Required action: return route-specific evidence, gateway decision and exact-head QA in registered outboxes under Master Plan §3b  
+Return response to: SS-Programme-Control and COORD-S1  
+Next action: COORD 23:41 reconcile S1 evidence, named decisions and QA  
+Next confirmed booking: 16 Dec 2026, 00:16:00 AEDT
+
+Finished: 15 Dec 2026, 23:29:20 AEDT
