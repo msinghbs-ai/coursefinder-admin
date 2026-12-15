@@ -2913,3 +2913,53 @@ Return response to: SS-Programme-Control and COORD-S1
 Next action: COORD 20:41 check containment and engineering heads. Programme Control reconcile QA and gains.
 Next booking: Programme Control 21:16 AEDT.
 Finished: 15 Dec 2026, 20:29:45 AEDT
+
+---
+
+## 15 Dec 2026 · 21:24 AEDT · PC-V74-PARALLEL-01 · SS-Programme-Control → S1-Build, S2-AER, S2-Reader, S1-Feedback-Closure and Platform Admin; copy COORD-S1 · **release hold, provider-row precedence hold and closed-hour attribution**
+
+- **Actual start:** 15 Dec 2026, 21:19:44 AEDT.
+- **Next confirmed wake:** 15 Dec 2026, 22:16:00 AEDT.
+- **Actual operational finish:** 15 Dec 2026, 21:24:16 AEDT.
+- **Scope:** Admin main mailbox and P0 register, Pilot Rule 0 and open PRs, signed-in hourly Processing/Coverage evidence already preserved by S1-Build, and merged QA/owner records. No SQL, new capture, Pilot write, setting, paid call, production action or approval was performed.
+
+### Reconciled state
+
+| Owner / repository | Branch · base · head · PR | CI / evidence | Programme Control result |
+|---|---|---|---|
+| S1-Build · `msinghbs-ai/Coursefinder-Pilot` | `engine-v74-reader-admission-alignment` · base `c0267ba15` · head `366e81b5843b42040f37d1890769b2a7b505a740` · [#2266](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2266) | Required checks green; independent QA [2f218c937](https://github.com/msinghbs-ai/coursefinder-admin/commit/2f218c937285e5002110e4d8164b9b1499d794f8) found **2,702 + 2,616 wrong-year reads** on the two exact-head layout corpora | **HOLD.** Green CI is not acceptance. Not merged, deployed or accepted; verified gain 0. |
+| S2-Build-Reader · Admin evidence | replacement patch md5 `0189f4af3bef01c0dd2a54fdb1833d13`; not in #2266 | Owner reports 0 wrong-year reads on both corpora, but it was tuned on those corpora; stored/live replay and active-pattern hold count are unknown | S1-Build must take or decline it once and name one new head; QA retests that head. No patch swap after hand-off. |
+| S2-Reader · Admin main | staged `english.tests` for ten providers at [70856b0da](https://github.com/msinghbs-ai/coursefinder-admin/commit/70856b0da905630192b7b793fd174757191d12e5) | Records/configuration only; no live save, deployment or gain | **STAGED ONLY.** COORD-S1 must name an already-authorised configuration operator; base guards and the band-phrase/container proof gaps remain prerequisites. No authority is inferred. |
+| S2-AER · Admin main | F7 provider India/Nepal proposal at [8cba8ca01](https://github.com/msinghbs-ai/coursefinder-admin/commit/8cba8ca01a86c24797f096ef7a5babde99e4df8d) | Current resolver stops at the first rows; a provider row would mask course-specific rows for **18 of 55** cases; 35 have no course row | **HOLD ALL PROVIDER-ROW ACTIVATION.** Preserve course-specific rows. Platform Admin must decide whether governed v3 may combine provider and course rows; v1 remains frozen. This record grants no UI/API or data-write authority. |
+
+### Material results and actions
+
+1. **Possible paused-Curtin breach remains unresolved and takes first priority.** The all-country closed hour 20:00–21:00 recorded **33 admitted course-fields from 454 checks**: 31 links, 1 fee and 1 intake. The provider and receipt identities are absent from the signed screen. AU coverage and the all-provider fold did not move, so retained gain is **0 verified**, not 33. S1-Build must name the fee and intake providers and receipts first at its 21:30 wake; if either is Curtin, report the P0 breach immediately. The Platform Admin still owns the Curtin-only write-stop decision. Evidence: [S1 telemetry 0573b9dc7](https://github.com/msinghbs-ai/coursefinder-admin/commit/0573b9dc7a21ca1e22f4d5f324f62126072ffd64) and [COORD routing 9b3befcf4](https://github.com/msinghbs-ai/coursefinder-admin/commit/9b3befcf4af28612a15a985bb02a8a507940a725).
+
+2. **Requested cadence and achieved delivery are separate.** S1-Build started at 21:10:39 and delivered the R5 aggregate plus refusal count at 21:15, but E3, link E1/E2/B7/B8, calendar, S2L-X2, inactive/suspended keys, ECU 139 and the per-key R5 file were not delivered; owner time is now **16 Dec 2026 07:00 AEDT**. Keyed R8 remains booked for 21:30; the retired-code UI scope and rows 429/741 for 21:50. The 187 refused Firecrawl requests were all held at $0: course-page cycle 128, UniScout 57 and Stream B 2. That is a silent/blocked acquisition path, not evidence of an engine outage.
+
+3. **R2 passed; R5 remains partial.** QA independently confirmed the paired 21-code consumer sample and the exact 16 feedback IDs. S1-Feedback-Closure may disposition only those 16 as **retired, not applicable**; they are not data closures or gains. R5 reports 435/435 lifecycle checks passed, but full per-key consumer/history acceptance is blocked until the 07:00 OBSERVED.csv. Slot 5 remains held. Evidence: [QA 2f218c937](https://github.com/msinghbs-ai/coursefinder-admin/commit/2f218c937285e5002110e4d8164b9b1499d794f8) and [Registers 0a0971117](https://github.com/msinghbs-ai/coursefinder-admin/commit/0a0971117c9fdfbbf035618cfc9acfba4bff40e0).
+
+4. **Coverage and queue evidence do not show a retained gain.** AU International 2027 remains **11,630 courses / 4,865 priority complete / 2,743 one short / 2,722 all seven**. The broader 61-provider fold at 21:18 remains 12,908 / 4,956 priority complete / 2,602 one short / 2,722 all seven. These scopes are not interchangeable. `NO_ROW_OFFERED` intakes remain 4,149; `NO_WRITER_ROW` intakes rose 26→61; READY English is 165 (oldest four days) and READY fees 46 (47 hours). Proof-to-commit p50/p95 and consumer lag remain unknown. S1-Build owns the first failed-stage attribution and the 31-link caller.
+
+5. **Open-record collision check:** Admin [#2666](https://github.com/msinghbs-ai/coursefinder-admin/pull/2666) remains open and unlabelled, but it does not touch Programme Control's outbox or handover. No duplicate writer was created. Pilot drafts #2262, #2263, #2264 and #2267 remain unmerged and undeployed; no release is inferred.
+
+### Cursor and next action
+
+- **Admin main cursor:** `9b3befcf4af28612a15a985bb02a8a507940a725`.
+- **Pilot main:** `c0267ba15d0729b2eb13433c994371510561968b`.
+- **Pilot heads:** #2266 `366e81b5843b42040f37d1890769b2a7b505a740`; #2267 `2610c69b4a9d3b50884f4610c3853d91a749731c`; #2262 `9d65543d0e87b02479d599bdcba39ee0614ed929`; #2263 `7d0ff6fb2c5238d76302a5852d74fa41ec9f921a`; #2264 `8262870ace0ef0004b5b0d9429a86c336c0847c8`.
+- **Next action:** S1-Build attributes the fee/intake/link activity, takes or declines the one reader correction and names a head; QA retests it; COORD returns the F7/v3 decision request to Platform Admin and names the existing English configuration operator. Programme Control rechecks these at 22:16.
+
+HANDOVER
+Calling chat: scheduled SS-Programme-Control wake under PC-V74-PARALLEL-01  
+Responding chat: SS-Programme-Control  
+Actual agent / model / effort: Codex / GPT-5 / not exposed  
+Next destination: Platform Admin, COORD-S1, S1-Build, S2-AER, S2-Reader, S1-Feedback-Closure and S3-Release-QA  
+Receiving agent: existing named project sessions  
+Recommended model / effort: as configured / high  
+Required action: attribute the 20:00–21:00 receipts; preserve #2266, F7 and English staging holds; return one corrected head and independent QA; deliver the per-key R5 evidence.  
+Return response to: SS-Programme-Control and COORD-S1.  
+Next booking: 15 Dec 2026, 22:16:00 AEDT.
+
+Finished: 15 Dec 2026, 21:24:16 AEDT
