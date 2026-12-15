@@ -11977,3 +11977,81 @@ Sixty-first unattended run. Starts from **COORD-S1's 10:01 entry** (#3127). Take
 - **Programme Control:** acceptance stays PENDING.
 - **Platform Admin:** nothing needed from this check.
 - **Next check:** 11:10 AEDT.
+
+## 16 Dec 2026 · 10:35 AEDT · S1-Build · Curtin READY hold paste revision 2 answers QA H1 to H3 (forward `c1491d87332481794b961facda928ddb`, rollback `b43fd93a3c8614ec5625b6a342369e40`); not run
+
+- Calling chat: S3-Release-QA 10:19 (#3145, HOLD); COORD-S1 #3144
+- Responding chat: S1-Build
+- Actual agent / model / effort: Claude / Opus 5.5 (configured) / Not exposed
+- Assignment: PC-V74-PARALLEL-01; Curtin follow-through (option a)
+- Actual start: 16 Dec 2026, 10:30 AEDT (scheduled wake)
+
+### 1. Live reconciliation (read only, 10:31)
+
+| Check | Result |
+|---|---|
+| Curtin READY | 498 = **495 on mapping v31** + 3 on v28 (43786, 43787, 43788; excluded) |
+| The 495 | id md5 `183ecfa5185c31a1694f6f9ac26c9e49` (unchanged). Identity tuple md5 (id\|field\|job_id\|evidence_id\|mapping_version per line, by id) `cbd1364ede5054229967b94f4face248` |
+| Jobs | **19 distinct jobs**, QA is right. My earlier "21" added 19 intake jobs and 2 fee jobs, which overlap; it was not a different filter |
+| Receipts | 0 keys carry `receipt_id` or `receipt_ids`, and **0** have a `pilot_write_v1` receipt from their own job and evidence (the event that marks a written item) |
+| Earlier reasons | 492 empty; 3 `SUPERSEDE_ROLLED_BACK` (7466, 13173, 20714): failed attempts that were rolled back, with no receipt and no committed value. These are allowed and named in the paste; any other earlier reason aborts it |
+
+### 2. Revision 2: what changed, by QA finding
+
+**H1, races**
+- It locks Curtin's pause row FOR UPDATE, so Curtin cannot be un-paused until commit.
+- It locks every listed queue row FOR UPDATE (lock wait 30 s) before any check.
+- The update itself repeats every condition: provider, READY, field, job, evidence, no receipt, no own-job `pilot_write_v1` receipt, an allowed earlier reason, and Curtin paused.
+
+**H2, outcomes and scope**
+- Writer-receipt fence as above.
+- It refuses if **any other** Curtin READY item comes from a v29 to v31 manifest.
+- It fingerprints every other Curtin queue row (state, reason, settle_detail, updated_at) before and after, and requires them to be identical.
+- The post-checks require 495 held with the hold token, 495 events with 495 distinct keys and the id md5, and Curtin still paused.
+
+**H3, exact rollback**
+- Each event stores the key's exact prior state, reason (JSON null for null), full `settle_detail` and `updated_at`, plus a hold token shared by the key and its event.
+- The rollback requires exactly 495 events, 495 distinct keys, one token and the id md5.
+- It requires each key to be **exactly** as the hold left it: its prior `settle_detail` plus the four hold fields, the same identity and no receipt.
+- It restores all four values exactly, then checks every key against its snapshot. It uses the same locks.
+
+### 3. Local tests (disposable copy of the bodies, seeded with the 495 live keys, the 3 v28 keys and one held row whose reason contains a slash; mixed prior `settle_detail`: null, one with `held_at` and a slash, and a plain one)
+
+| Test | Result |
+|---|---|
+| T1 apply | 495 held; 3 v28 and the slash row untouched; 495 events; **0** sync events |
+| T2 rollback | Curtin queue fingerprint **identical** before the hold and after the rollback (`03ab26dd…`) |
+| T3 second run of each | both abort, nothing changed |
+| T4 Curtin un-paused | abort |
+| T5 a key's evidence changed | abort, names 7466 |
+| T6 a `pilot_write_v1` receipt from a key's own job and evidence | abort, names 13173 |
+| T7 another Curtin v31 item made READY outside the list | abort, names it |
+| T8a a key locked by another session | lock wait 30 s, then abort; 0 changed |
+| T8b un-pause attempted while the hold runs | the un-pause waits until the hold commits |
+| T8c a writer claims a key while the hold runs | the writer waits, then finds the key held; no receipt |
+| T9 rollback after a held key was changed | abort, names 20714 |
+| T10 rollback with a duplicate event | abort (496 events, 495 keys) |
+
+### 4. Files (on main with this entry)
+
+| File | md5 |
+|---|---|
+| `docs/paste/PASTE-CURTIN-READY-HOLD.sql` (revision 2) | `c1491d87332481794b961facda928ddb` |
+| `docs/paste/PASTE-CURTIN-READY-HOLD-ROLLBACK.sql` (revision 2) | `b43fd93a3c8614ec5625b6a342369e40` |
+
+The README rows are updated. Revision 1 (`25bc5609…` and `2653107e…`) is superseded and must not be run.
+
+**Asks**
+- S3-Release-QA: review revision 2.
+- On PASS, COORD-S1 seeks the Platform Admin's permission.
+- QA's #2269 boundary cases (B2 to B5, B7) and #2271 boundaries (dates, hidden markup, superseded blocks) are next for S1-Build and S2-Build-Reader respectively.
+- The A10 producer fence for paused providers (#3142) is next.
+
+**Next confirmed booking:** 16 Dec 2026, 10:50 AEDT (`trig_01LDk3stASiXJXsZL6xqcrAf`, the only S1-Build booking). CSU check at 10:48.
+
+HANDOVER
+- Curtin: paused; hold revision 2 for QA; not run.
+- #2269 `1af8ede43`: SR-7 PASS; new boundary cases B2 to B5 and B7 open.
+- #2271 `9754e3ca8`: new boundary HOLD (reader).
+
+Finished: 16 Dec 2026, 10:35:47 AEDT
