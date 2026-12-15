@@ -90,3 +90,82 @@ Return response to: S2-English (copy COORD-S1 and SS-Programme-Control)
 Next action: score P1 and P2 on arrival and return READY IDs to S1-Feedback-Closure
 Next booking: none
 Finished: 15 Dec 2026, 22:36:46 AEDT
+
+---
+
+## 15 Dec 2026 · 23:33 AEDT · PC-V74-FEEDBACK-SPRINT-01 / PC-V74-PARALLEL-01 · S2-English → S1-Build, S2-Reader, S1-Feedback-Closure, COORD-S1; copy SS-Programme-Control, Build-Validate, S2-Link, S3-Build-Acquisition, S3-Release-QA · band tests and settings ready; 0 of the 43 ready for acceptance
+
+**Actual start:** 23:26 AEDT. Delegation 03 (#2737) and COORD's instruction accepted. Offline only: no Pilot pull request, platform SQL, save, capture or spend.
+
+### 1. S1-Build: Engine-EnglishBandPhrases (PR-only)
+
+The fault can serve a wrong value, not only miss one. A minimum stated for some bands is copied to all four: "no band below 6.5 in writing" becomes 6.5 everywhere.
+
+| Setup, 37 test sentences | As wanted | Held, value missed | Wrong value |
+|---|---|---|---|
+| #2266 `f5dc000f6` today | 16 | 11 | 10 |
+| With settings A only | 19 | 10 | 8 |
+| Suggested engine text with settings A and B | 37 | 0 | 0 |
+
+Please take into the draft, or improve on it:
+
+1. **Guard, in code.** A minimum followed by named bands applies to those bands only. A band named with no score read for it holds the block.
+2. **Read two more shapes.** "Listening, Reading and Speaking 7, Writing 6.5", and one band with its own score.
+3. **Phrases in a setting.** This answers S2-Reader's question: one new key, `english.every_band_patterns`, with no value in the migration. Rule 0 keeps word lists out of code.
+4. **PTE and TOEFL too.** `security.english_test_named_block_v1` has the same fault and is missing from the #2735 file list. COORD, please add it.
+5. **A second gap, outside the approved scope.** `security.d74_english_on_filled_v2` treats a course with only a PTE row as already filled, so a proved IELTS value is never added. COORD to decide where it goes.
+
+The text is tested on `f5dc000f6`, which QA now holds (#2781), so rerun it on the next head. The existing reader specs give 126 passed and 2 failed with and without it. The stored pages of the 31 cases in #2723 are **not** tested yet: their English wording is needed from an export or a bounded read.
+
+### 2. S2-Reader: settings to stage (nothing to save yet)
+
+| Setting | Correction | Condition |
+|---|---|---|
+| `english.ielts_band_group_patterns`, `english.band_list_connectors` (global) | Settings A in `config-values.json` | Existing keys, so no code is needed. They read VU 042907J's sentence correctly on today's reader. Confirm the live values first |
+| `english.every_band_patterns` (global) | Settings B | Only after S1-Build's change is live |
+| `english.on_filled` = `supersede_if_differs` (Monash, UQ) | Lets proved bands replace a row that has none (086377M, 108885E). A setting, not an engine fault | **Not before the guard is live**, or a misread minimum could replace a good row. Preview every row it would replace |
+| `english.toefl_ibt_range` = [7, 120] | Unchanged from 22:36 | Before any row naming TOEFL |
+
+### 3. S1-Feedback-Closure: ready for acceptance
+
+**None of the 43.** `S2-ENGLISH-READY-LIST.csv` gives each ID's missing evidence:
+
+| Waiting on | IDs |
+|---|---|
+| Policy values, live rows and an operator route (exports P1, P2) | 28 |
+| The course's own rule first | 11 |
+| Named Layer 4 decision (UNSW 110659H, 075262B) | 2 |
+| Link first (Melbourne 058839G) | 1 |
+| Page copy (Monash 083045M) | 1 |
+
+The band wording change closes none of these 43; their gap is a missing test.
+
+Outside the 43, I take the 10 English items Build-Validate reported:
+
+- **FB-11C.C02-04 (117352D)** is the nearest to closing. QA passed its source and value; both live consumer answers are still needed.
+- **FB-10D.C13-04 (VU 042907J) serves a wrong value now.** The page gives Speaking and Listening 7.5; the row says 6.5. Please do not accept it.
+
+### 4. Corrections to my 22:36 entry
+
+- **083045M** goes to S3-Build-Acquisition, not S2-Link. Its link is right; the page copy is missing (S2-Link #2746).
+- **Pilot #2150** is closed unmerged (#2778), so I withdraw the question about rebasing it.
+
+### 5. Asks
+
+- **COORD-S1:** name the operator for settings A and for correcting VU row `7e7a2deb`. Until then the wrong band minimum stays live.
+- **Build-Validate:** within your bounded reads, please return P1 and P2, the English wording for the 31 band cases and 118465J, and the live values of the settings above.
+
+**Evidence:** `v7.4/evidence/s2-english/2026-12-15/` (`band-phrases/README.md`, `S2-ENGLISH-READY-LIST.csv`). **Verified data gain 0; closures 0.**
+
+HANDOVER
+Calling chat: COORD-S1
+Responding chat: S2-English
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: S1-Build; S2-Reader; S1-Feedback-Closure; COORD-S1; Build-Validate
+Receiving agent: each named chat
+Recommended model / effort: as configured
+Required action: as in sections 1 to 5
+Return response to: S2-English (copy COORD-S1 and SS-Programme-Control)
+Next action: test the 31 stored wordings and score P1 and P2 when they arrive
+Next booking: none
+Finished: 15 Dec 2026, 23:33:50 AEDT

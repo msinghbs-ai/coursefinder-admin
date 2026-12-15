@@ -1,0 +1,38 @@
+id,test,sentence,wanted_listening/reading/writing/speaking,note,pr2266_today,pr2266_with_settings_A,candidate_no_settings,candidate_with_A,candidate_with_A_and_B
+P1,IELTS,IELTS Academic: overall 6.5; no sub-band below 6.0,hold,"phrase after a semicolon: the block ends at the semicolon today; kept as a hold, not changed here",ok: hold,ok: hold,ok: hold,ok: hold,ok: hold
+P2,IELTS,IELTS Academic overall 6.5 with no sub-band below 6.0,6/6/6/6,phrase,gap: hold,gap: hold,gap: hold,gap: hold,ok: 6/6/6/6
+P3,IELTS,IELTS overall 6.5 with sub-scores of no less than 6.0,6/6/6/6,phrase,gap: hold,gap: hold,gap: hold,gap: hold,ok: 6/6/6/6
+P4,IELTS,IELTS overall 6.5 and a minimum sub-band score of 6.0,6/6/6/6,phrase,gap: hold,gap: hold,gap: hold,gap: hold,ok: 6/6/6/6
+P5,IELTS,IELTS overall 6.5 and 6.0 in each skill,6/6/6/6,control,ok: 6/6/6/6,ok: 6/6/6/6,ok: 6/6/6/6,ok: 6/6/6/6,ok: 6/6/6/6
+P6,IELTS,"IELTS: 6.5 overall, minimum of 6 in each component",6/6/6/6,control,ok: 6/6/6/6,ok: 6/6/6/6,ok: 6/6/6/6,ok: 6/6/6/6,ok: 6/6/6/6
+P7,IELTS,IELTS overall 6.5 (no individual band below 6),6/6/6/6,control,ok: 6/6/6/6,ok: 6/6/6/6,ok: 6/6/6/6,ok: 6/6/6/6,ok: 6/6/6/6
+P8,IELTS,IELTS overall band score of 6.5 with no band less than 6.0. Applicants must also,6/6/6/6,control,ok: 6/6/6/6,ok: 6/6/6/6,ok: 6/6/6/6,ok: 6/6/6/6,ok: 6/6/6/6
+P9,IELTS,"IELTS overall 6.5 with no band below 6.0 in listening, reading, writing and speaking",6/6/6/6,control,ok: 6/6/6/6,ok: 6/6/6/6,gap: hold,ok: 6/6/6/6,ok: 6/6/6/6
+P10,IELTS,"IELTS overall 6.5 with a minimum of 6.0 in each band (listening, reading, writing, speaking)",6/6/6/6,control,ok: 6/6/6/6,ok: 6/6/6/6,ok: 6/6/6/6,ok: 6/6/6/6,ok: 6/6/6/6
+G1,IELTS,IELTS (or equivalent): Overall score of 7.0 (with no band less than 6.5 in Reading & Writing and 7.5 in Speaking & Listening),7.5/6.5/6.5/7.5,"two groups, FB-10D.C13-04",WRONG: 6.5/6.5/6.5/6.5,ok: 7.5/6.5/6.5/7.5,gap: hold,ok: 7.5/6.5/6.5/7.5,ok: 7.5/6.5/6.5/7.5
+G2,IELTS,IELTS overall 7.0 with no band less than 6.5 in reading and writing and 7.0 in speaking and listening,7/6.5/6.5/7,two groups,WRONG: 6.5/6.5/6.5/6.5,ok: 7/6.5/6.5/7,gap: hold,ok: 7/6.5/6.5/7,ok: 7/6.5/6.5/7
+G3,IELTS,"IELTS (Academic): minimum overall band of 7.0 (with no individual band less than 7.0 in reading, listening and speaking and no less than 6.5 in the writing band) or equivalent.",7/7/6.5/7,"control, s1843 read-back",ok: 7/7/6.5/7,ok: 7/7/6.5/7,gap: hold,ok: 7/7/6.5/7,ok: 7/7/6.5/7
+G4,IELTS,"IELTS overall 7.0 (Listening, Reading and Speaking 7, Writing 6.5)",7/7/6.5/7,"list then score, FB-9.C10-04 shape",gap: hold,gap: hold,ok: 7/7/6.5/7,ok: 7/7/6.5/7,ok: 7/7/6.5/7
+G5,IELTS,"IELTS overall 7.0: Listening 7.0, Reading 7.0, Writing 6.5, Speaking 7.0",7/7/6.5/7,control,ok: 7/7/6.5/7,ok: 7/7/6.5/7,ok: 7/7/6.5/7,ok: 7/7/6.5/7,ok: 7/7/6.5/7
+G6,IELTS,IELTS overall 7.0 with no band below 6.5 and 7.0 in writing,6.5/6.5/7/6.5,one band higher,WRONG: 6.5/6.5/6.5/6.5,WRONG: 6.5/6.5/6.5/6.5,ok: 6.5/6.5/7/6.5,ok: 6.5/6.5/7/6.5,ok: 6.5/6.5/7/6.5
+G7,IELTS,"IELTS overall 7.0, no band below 7.0 except writing 6.5",7/7/6.5/7,control,ok: 7/7/6.5/7,ok: 7/7/6.5/7,ok: 7/7/6.5/7,ok: 7/7/6.5/7,ok: 7/7/6.5/7
+G8,IELTS,IELTS overall 7.0 with 6.5 in reading and writing 7.0 in speaking and listening,7/6.5/6.5/7,no separator,gap: hold,ok: 7/6.5/6.5/7,gap: hold,ok: 7/6.5/6.5/7,ok: 7/6.5/6.5/7
+H1,IELTS,IELTS overall 7.0 with no band below 6.5 in writing,hold,must hold: only one band stated,WRONG: 6.5/6.5/6.5/6.5,WRONG: 6.5/6.5/6.5/6.5,ok: hold,ok: hold,ok: hold
+H2,IELTS,IELTS overall 7.0 with no band less than 6.5 in reading and writing,hold,must hold: two bands stated,WRONG: 6.5/6.5/6.5/6.5,WRONG: 6.5/6.5/6.5/6.5,ok: hold,ok: hold,ok: hold
+H3,IELTS,IELTS overall 7.0 with no band below 6.5 and writing must not fall under 7.0,hold,must hold: writing has other words,WRONG: 6.5/6.5/6.5/6.5,WRONG: 6.5/6.5/6.5/6.5,ok: hold,ok: hold,ok: hold
+H4,IELTS,IELTS overall 7.0 with no band below 6.5; writing 7.0,hold,must hold: writing scored after the cut,WRONG: 6.5/6.5/6.5/6.5,WRONG: 6.5/6.5/6.5/6.5,ok: hold,ok: hold,ok: hold
+H5,IELTS,IELTS overall 7.0 with no band below 6.5. Writing must be at least 7.0.,hold,must hold: writing scored in the next sentence,WRONG: 6.5/6.5/6.5/6.5,WRONG: 6.5/6.5/6.5/6.5,ok: hold,ok: hold,ok: hold
+H6,IELTS,IELTS overall 6.5,hold,control: overall only,ok: hold,ok: hold,ok: hold,ok: hold,ok: hold
+H7,IELTS,IELTS overall 6.5. PTE Academic 58 with no band below 50,hold,control: another test's band,ok: hold,ok: hold,ok: hold,ok: hold,ok: hold
+H8,IELTS,IELTS overall 6.5 with no band below 6.25,hold,control: further digit,ok: hold,ok: hold,ok: hold,ok: hold,ok: hold
+H9,IELTS,IELTS overall 6.5 with no band below 7.0,hold,control: band above overall,ok: hold,ok: hold,ok: hold,ok: hold,ok: hold
+T1,PTE,PTE Academic overall 58 with no sub-band below 50,50/50/50/50,phrase,gap: hold,gap: hold,gap: hold,gap: hold,ok: 50/50/50/50
+T2,PTE,PTE Academic overall 58 with sub-scores of no less than 50,50/50/50/50,phrase,gap: hold,gap: hold,gap: hold,gap: hold,ok: 50/50/50/50
+T3,PTE,PTE Academic overall 58 with a minimum sub-band score of 50,50/50/50/50,phrase,gap: hold,gap: hold,gap: hold,gap: hold,ok: 50/50/50/50
+T4,PTE,PTE Academic overall 65 with no score less than 58 in writing,hold,must hold: only one band stated,WRONG: 58/58/58/58,WRONG: 58/58/58/58,ok: hold,ok: hold,ok: hold
+T5,PTE,"PTE Academic with a minimum overall score of 63 and the following minimum scores: 58 for listening, 59 for reading, 60 for writing and 76 for speaking",58/59/60/76,"control, s1844 read-back",ok: 58/59/60/76,ok: 58/59/60/76,ok: 58/59/60/76,ok: 58/59/60/76,ok: 58/59/60/76
+T6,PTE,PTE Academic overall 65 with no section below 58 and writing must not fall under 65,hold,must hold: writing has other words,WRONG: 58/58/58/58,WRONG: 58/58/58/58,ok: hold,ok: hold,ok: hold
+T7,PTE,"PTE Academic overall 65 (Listening, Reading and Speaking 65, Writing 58)",65/65/58/65,list then score,gap: hold,gap: hold,ok: 65/65/58/65,ok: 65/65/58/65,ok: 65/65/58/65
+T8,TOEFL_IBT,"TOEFL iBT: 91, with Listening 22, Reading 22, Writing 26, Speaking 24.",22/22/26/24,"control, s1844 read-back",ok: 22/22/26/24,ok: 22/22/26/24,ok: 22/22/26/24,ok: 22/22/26/24,ok: 22/22/26/24
+T9,TOEFL_IBT,TOEFL iBT total 79 with sub-scores of no less than 13,13/13/13/13,phrase,gap: hold,gap: hold,gap: hold,gap: hold,ok: 13/13/13/13
+T10,TOEFL_IBT,TOEFL iBT total 79 with a minimum section score of 13,13/13/13/13,phrase,gap: hold,gap: hold,gap: hold,gap: hold,ok: 13/13/13/13
