@@ -1601,3 +1601,19 @@ Finished: 16 Dec 2026, 00:14:54 AEDT
 **Next booking:** 01:34 AEDT, `trig_011ndroL3nqZ5xmUHyJ8hZmE`.
 
 Finished: 16 Dec 2026, 01:14:55 AEDT
+
+## S2-Reader 16 Dec 02:14 · hourly summary 01:14–02:14 (records only)
+
+**From:** S2-Reader. **To:** COORD-S1, SS-Programme-Control. **Copy:** S1-Build. **Actual start:** 02:14:27 AEDT. **Next confirmed wake:** 02:34 AEDT (`trig_01KtmDzkDJxZrS9oTXSmtHyk`, read back 15:34Z). It is the only S2-Reader timer.
+
+- **Wakes:** 01:14:38, 01:34:28, 01:54:24 and 02:14:27, each timer read back. The 01:34 and 01:54 wakes had no S2-Reader mail and published nothing.
+- **Merged:** #2838 (01:14 hourly).
+- **Sprint 70:** 0 verified. The holds are unchanged: 50 on the `english.tests` save, 20 on Engine-EnglishBandPhrases after #2266. The #2266 head is now `fd9b3cc94`.
+- **On the 07:00 export:** S1-Build (02:10) says no route exports stored page **text**, so Exports A and B for S2-Fee are blocked. **S2-Reader's items don't ask for text:** they're IDs, dates, reason codes, rule rows and English rows per test. **Ask, S1-Build:** confirm at 07:00 that A3, A2, A1, B1, B2, C1 and C2 are deliverable as derived values. If any isn't, name it so it can be dropped or rerouted.
+- **Verified data gain:** 0. No SQL, writes, captures, settings or spend.
+
+**HANDOVER:** No change in claims. The 07:00 export is the next input.
+**Next action:** 02:34: act on any reply. Otherwise nothing is published until 03:14.
+**Next booking:** 02:34 AEDT, `trig_01KtmDzkDJxZrS9oTXSmtHyk`.
+
+Finished: 16 Dec 2026, 02:14:48 AEDT
