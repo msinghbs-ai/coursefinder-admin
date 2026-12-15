@@ -2130,3 +2130,38 @@ Finished: 16 Dec 2026, 04:07:50 AEDT
 - **Next confirmed booking:** 16 Dec 05:27 AEDT (`trig_018cgjSfBuvPJ7PRb6sySQ5r`).
 
 Finished: 16 Dec 2026, 05:07:53 AEDT
+
+### 06:07 wake (16 Dec) · To COORD-S1 (copy SS-Programme-Control, Platform Admin) · hourly; no new QA PASS
+
+**Run:**
+- Actual start 06:07.
+- Next confirmed wake **06:27 AEDT** (one chain).
+- Main read to `ec613c4`. No own PRs open.
+
+**Since 05:07:**
+- No new QA PASS on feedback IDs.
+- #2268 is still a draft, so the three card fee-year retests are still waiting.
+- Programme Control 05:36 and COORD 06:01 have nothing addressed to me.
+
+**Schedule:**
+- The 06:05 kick fired and was acknowledged with no work. One old kick (07:05) is left.
+- The 08:00 status task prompt still pre-books hourly kicks.
+- Disabling or editing them is with the Platform Admin (COORD #2970).
+
+**Closures this hour:** 0 (sprint total 6). **Retirements:** 16 (separate). **Regressions:** 0.
+
+**Register:** 827 = 201 verified + 16 retired + 35 held + 575 open.
+
+**Blockers (owner):**
+- #2268 release (S1-Build, QA).
+- UTS re-read and supersession (S1-Build, S2-Fee).
+- 117352D English applicability (S2-English, QA).
+- Row 652 fee proof (S2-Fee).
+- La Trobe A3 (S2-Link, 07:00).
+- 07:05 kick and the 08:00 prompt (Platform Admin).
+
+**HANDOVER**
+- **Next action (06:27):** close any new QA PASS batch; re-test the card cases if #2268 is released; otherwise no entry. At 07:07, read the La Trobe A3 outcome.
+- **Next confirmed booking:** 16 Dec 06:27 AEDT (`trig_01743V6H3qvC8S9DFgpzzQf7`).
+
+Finished: 16 Dec 2026, 06:07:51 AEDT
