@@ -1,0 +1,44 @@
+{
+ "id": "S2-FEE-WSU-00917K-VIEW-FINDING",
+ "thread": "PC-AU-S2-20261215-S2-FEE",
+ "instruction": "PC-V74-PARALLEL-01",
+ "status": "finding; no page_view proposed",
+ "provider": {
+  "name": "Western Sydney University",
+  "provider_id": "1719c3ba-1ddf-483e-935e-c750124ba99c",
+  "cricos_provider": "00917K"
+ },
+ "rows": 13,
+ "method": "All WSU link, fee and intake evidence addresses across the five 15 Dec au-dispatch worklists, with the reader's international-view flag (same test shape as S2-Reader's declared-view-check.py).",
+ "observations": [
+  {
+   "form": "www.westernsydney.edu.au/future/study/courses/<level>/<slug>, no query",
+   "fee_reads_international_true": 0,
+   "fee_reads_international_false": 27,
+   "intake_reads_true": 5,
+   "intake_reads_false": 21
+  },
+  {
+   "form": "handbook.westernsydney.edu.au/2022-2023/programs/... (earlier edition, S2-Link register)",
+   "reads_false": 76
+  },
+  {
+   "form": "www.westernsydney.edu.au/international/... (study abroad page)",
+   "fee_reads_true": 2
+  },
+  {
+   "query_strings": "none on any WSU address in the five worklists"
+  }
+ ],
+ "finding": "WSU's international selection is not expressed in the course-page address, so a query-type page_view cannot be declared or qualified from these exports (same class as Sydney). Not one WSU course-page fee read is international.",
+ "proposed_route": "schedule route, not a page pattern: WSU has 2 registered fee schedules (13 Dec queue) and the 13 Dec capture audit found its fees also on its fee lists. E6 (S1-Build) returns their edition, basis and state; if a 2027 schedule is active, these 13 rows join the schedule route (E5 shape); if only 2026, the 2026 rule applies.",
+ "regression_tests": {
+  "positive": "a WSU course whose CRICOS is in the active 2027 schedule receives the schedule amount at its basis",
+  "negative": [
+   "a domestic course-page read reads nothing",
+   "a 2022-2023 handbook page reads nothing",
+   "a 2026 schedule row is never written as 2027"
+  ]
+ },
+ "owner": "S2-Fee (route decision on E6); S2-Link holds the 76 handbook bindings"
+}

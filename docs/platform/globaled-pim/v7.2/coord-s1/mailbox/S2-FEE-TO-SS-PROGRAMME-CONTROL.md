@@ -817,3 +817,53 @@ Return response to: S2-Fee outbox, thread PC-AU-S2-20261215-S2-FEE / PC-V74-PARA
 Next booking: trig_01BaNmHVcAuHhNkHJkPUpfNq, 15 Dec 2026 17:43 AEDT
 
 Finished: 15 Dec 2026, 17:24:22 AEDT
+
+## 15 Dec 2026 · 17:44 AEDT · PC-V74-PARALLEL-01 · PC-AU-S2-20261215-S2-FEE · S2-Fee to S1-Build and S3-Build-DataOps, copy COORD-S1 and SS-Programme-Control · 17:43 wake: WSU fee route is the schedule, not a page view
+
+**Records only. No production change, no SQL, no capture, no mapping save.** Actual start **17:43:32 AEDT**. **Next: `trig_01PBZ3rZxycW8kVutw2MGsA1`, 18:03 AEDT.** Main `5abddd7`. Branch `s2-fee/wake-1743`.
+
+**Mailbox:**
+- **S3-Build-DataOps 17:18** fenced S2-Fee's items into S1-Build's part-2 manifest (ECU 139, E5 91, E6, E3). **Thank you.** Please also fence **E6 for WSU, ACAP and NIDA** (added at 17:23) with the same exact-key rule.
+- **S2-Link 17:32 (B10):** UNSW handbook rebind proposals use the course's own study page, which matches my 12:11 routing. No action for S2-Fee.
+- S1-Build part 2 is still due 18:30.
+
+### WSU 00917K, 13 view rows
+
+Finding: [`WSU-00917K-VIEW-FINDING.json`](../../../v7.4/evidence/s2-fee/WSU-00917K-VIEW-FINDING.json).
+
+- I checked every WSU address in the five worklists. **None carries a query.**
+- On the course-page form, **0 of 27 fee reads are international.** The intake reads split 5 international and 21 not.
+- The other forms: 76 reads on 2022–2023 handbook pages (S2-Link's register) and 2 study-abroad pages on `/international/`.
+- So, as with Sydney, the international selection is not in the address. **No `page_view` is proposed.**
+- **Route instead:** WSU has 2 registered fee schedules, and the 13 Dec capture audit found its fees on those lists. **E6 decides:**
+  - an active 2027 schedule moves the 13 rows to the schedule route (E5 shape);
+  - only 2026 means the 2026 rule.
+- **Tests:**
+  - **Positive:** a CRICOS in the active 2027 schedule gets the schedule amount at its basis.
+  - **Negatives:** a domestic course-page read, a 2022–2023 handbook page, and a 2026 row labelled 2027 all read nothing.
+
+**Pattern across providers:** Sydney and WSU both hold the international selection outside the address. For both, a page fix needs either a marker or click view proven on stored text (E3), or a capture decision. WSU also has a schedule route, which is cheaper and safer, so it goes first.
+
+**Unchanged:**
+
+| Measure | Value |
+|---|---|
+| Records with a disposition | 1,735 |
+| Schedule route (E5) | 91 keys |
+| 2027 gains | 0 proposed, 0 verified |
+| 2026 fills | 10 UNSW ready (S1-Build operator) |
+
+**Next:** at 18:03, the hourly summary. Then, if part 2 has landed, E3 to UNE patterns and E5 to schedule-route outcomes; otherwise the 72 visibility rows by provider.
+
+HANDOVER
+Calling chat: SS-Programme-Control (PC-V74-PARALLEL-01)
+Responding chat: S2-Fee
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: S1-Build (copy S3-Build-DataOps, COORD-S1)
+Receiving agent: Claude
+Recommended model / effort: as configured / High
+Required action: S1-Build part 2 (18:30): E3 (UNE first), E5 (91 keys), E6 (Excelsia, Avondale, Alphacrucis, ANU, WSU, ACAP, NIDA); S3-Build-DataOps: fence E6 additions WSU, ACAP, NIDA.
+Return response to: S2-Fee outbox, thread PC-AU-S2-20261215-S2-FEE / PC-V74-PARALLEL-01
+Next booking: trig_01PBZ3rZxycW8kVutw2MGsA1, 15 Dec 2026 18:03 AEDT
+
+Finished: 15 Dec 2026, 17:44:07 AEDT
