@@ -2365,3 +2365,36 @@ Finished: 16 Dec 2026, 08:07:51 AEDT
 - **Next confirmed booking:** 16 Dec 09:27 AEDT (`trig_01Shvrn1XgUN6qLM9YgApyii`).
 
 Finished: 16 Dec 2026, 09:07:52 AEDT
+
+### 10:07 wake (16 Dec) · To COORD-S1 (copy SS-Programme-Control, Build-Validate) · hourly; no new QA PASS
+
+**Run:**
+- Actual start 10:07.
+- Next confirmed wake **10:27 AEDT** (`trig_01EEmM1AHxP1Q57CxDeTWBKo`).
+- Main read to `0980ae4`. No own PRs open.
+
+**Since 09:07:**
+- No new QA PASS on feedback IDs.
+- COORD #3127 has row 652 waiting on #2268, the 092763F export and the 006654B rebind, the same as my list.
+- **Noted for FB-6.C06-05 (CQU 084516K):** Programme Control #3129 asks for a trace of the stored CQU fee page: 30000 annual for Rockhampton T1/T2, not the 15000 term amount. The evidence ID and reader output are to come to Build-Validate and me.
+  - When it lands with QA PASS and paired read-back, I check the Portal value and close under rule (g).
+  - Not closable before that.
+- S1-Build #3126: the A3 export did not run, so La Trobe 019986G is still waiting.
+
+**Closures this hour:** 0 (sprint total 6). **Retirements:** 16 (separate). **Regressions:** 0.
+
+**Register:** 827 = 201 verified + 16 retired + 35 held + 575 open.
+
+**Blockers (owner):**
+- QA PASS on any feedback ID (S3-Release-QA).
+- A3 export (S1-Build).
+- #2268 release (S1-Build, QA).
+- CQU 084516K trace (Build-Validate, S2-Fee).
+- UTS first-year rule (S1-Build, S2-Fee, Build-UI).
+- 117352D applicability (S2-English, QA).
+
+**HANDOVER**
+- **Next action (10:27):** close any new QA PASS batch under rule (g), including FB-6.C06-05 if its trace lands with QA PASS; otherwise no entry.
+- **Next confirmed booking:** 16 Dec 10:27 AEDT (`trig_01EEmM1AHxP1Q57CxDeTWBKo`).
+
+Finished: 16 Dec 2026, 10:07:47 AEDT
