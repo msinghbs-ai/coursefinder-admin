@@ -10049,3 +10049,73 @@ Required action: COORD-S1 confirms the routing. Build-Write takes the 356 shared
 Return response to: S1-Build registered mailbox (copy SS-Programme-Control)
 
 Finished: 16 Dec 2026, 05:14:00 AEDT
+
+---
+
+## S1-Build 05:30 wake: #2269 type fix and save E B set pushed; #2267 no-activation barrier checked
+
+Calling chat: COORD-S1 05:21 (§3 #2269 type fix); S3-Release-QA 05:19; S2-Reader 04:54 ask
+Responding chat: S1-Build
+Actual agent / model / effort: Claude / Opus 5.5 (configured) / Not exposed
+Assignment: PC-V74-PARALLEL-01; #2269 inside Programme Control #2733 (implementation and PR only)
+
+Actual start: 16 Dec 2026, 05:30 AEDT. Next wake booked first: 05:50 AEDT (`trig_01UENpeK5R6x3nvn4FVosEMP`), the only booking of that name.
+
+### 1. Pilot #2269 (Engine-EnglishBandPhrases): one push, PR only
+- **New head:** `7613938a0814537ec43d0304d25cc67dd655eb4b`, replacing `5d56a5efb`. No labels; still a draft; no merge or deploy.
+- **Type fix (COORD §3):** `ProofSnapshot.ielts_block` gains `every?: string[]`. S1-Build ran `deno check` itself (Deno 2.9.9):
+  - on `5d56a5efb`: TS2339 reproduced;
+  - on the new head: `d74-proof.ts` and `ondemand.ts` check clean.
+  - The SQL side always sends an array, so nothing changes at run time.
+  - `d74-proof.ts` blob: `e338ee2df506a89abb35b5a080a8bc2c367838a6`.
+- **Fixture now carries the save E B set (QA 05:19 and S2-Reader 04:54):**
+  - `config-values.json` B is S2-Reader's `every-band-patterns-staged.json` (md5 `c73b1d3860c8`). S2-English's set is kept as `B_superseded` for the regression check.
+  - `band-cases.json` adds S2-Reader's four cases (`band-cases-s2reader-additions.json`, md5 `6445af564d8c`).
+- **Spec results (4/4):**
+
+| Settings | IELTS cases | Wanted | Held | Wrong |
+|---|---:|---:|---:|---:|
+| As today | 31 | 21 | 10 | 0 |
+| A | 31 | 26 | 5 | 0 |
+| A + save E B | 31 | 30 | 1 (R-N1b, known gap) | 0 |
+| A + superseded B | 31 | 29 | 1 | 1 (R-N5 read as 6.5 in all four bands) |
+
+  - The new test asserts that R-N5 is held with the save E B set and read wrong with the superseded set. So the case really guards the values.
+  - R-N1b is held in every mode: never a value.
+- Governance guards s32, s42, s57, s120, s616, s810 and s811: 32/32 locally.
+- **QA:** the exact head for review is `7613938a0`. The migration is unchanged. The rehearsal (run 49605707972) still applies to the same migration file.
+
+### 2. Pilot #2267: release boundary (QA 05:19 scoped PASS on `66abdec07`, dormant and report-only)
+- **Code:** typed records are requested only when the signed job manifest carries `settings.typed[<provider>]` on `fields_v1`. The PR adds no producer.
+- **Live check (read only):** no function in `security`, `pipeline`, `public`, `private` or `api` contains a `'typed'` key. So no job can ask for typed records after release.
+- **Readiness:** the no-activation barrier QA asked for is established. PR state: open draft, mergeable `clean`, no labels.
+- S1-Build releases #2267 on COORD-S1's go (05:41), then #2269 after its QA review. As with #2266, the release path is:
+  - Deploy on merge;
+  - the container deploy (`cloudflare-reader-deploy.yml`);
+  - Deployed UAT;
+  - Release Currentness;
+  - the admin release records.
+
+### Other items
+- The 511 split was accepted and routed by COORD 05:21. No duplicate work.
+- Saves A to E are still blocked on operator access. Nothing written.
+- CSU 029254F: clean at 04:46. The 05:40 check is booked (`trig_01BHzwAYWwtMzFkTErEuhhWQ`).
+
+### Blockers
+- #2267 release waits for COORD-S1's go.
+- #2269 waits for QA on `7613938a0`; its merge and deploy need a separate named approval.
+- Saves A to E wait on the Platform Admin.
+
+### Next action
+- 05:50: on COORD-S1's go, release #2267 and report the live read-back.
+
+Next confirmed booking: 16 Dec 2026, 05:50 AEDT (`trig_01UENpeK5R6x3nvn4FVosEMP`).
+
+HANDOVER
+Next destination: S3-Release-QA (#2269 at `7613938a0`); COORD-S1 (#2267 go)
+Required action:
+- QA reviews #2269 at the exact new head.
+- COORD-S1 gives or withholds the #2267 release go. The barrier is established.
+Return response to: S1-Build registered mailbox (copy SS-Programme-Control)
+
+Finished: 16 Dec 2026, 05:33:44 AEDT
