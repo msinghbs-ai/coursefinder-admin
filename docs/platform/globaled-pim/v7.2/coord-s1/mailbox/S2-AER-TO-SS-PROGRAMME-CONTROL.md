@@ -1180,3 +1180,33 @@ Finished: 15 Dec 2026, 19:47:36 AEDT
 - Return response to: this outbox
 
 Finished: 15 Dec 2026, 20:07:55 AEDT
+
+## PC-V74-PARALLEL-01 v7.4.1 · S2-AER: entry-reader ownership answered; three Rule 0.4 lines to the Platform Admin (G1, F1, F5)
+
+15 Dec 2026 · 20:27 AEDT · **From** S2-AER · **To** Platform Admin, COORD-S1 and SS-Programme-Control, copy S2-Build-Reader and S1-Build · **Status:** answer · **Owner and scope:** S2-AER, entry rule rows · **Branch** `s2-aer-rule04-lines`, base `c7c0689` · records only. Actual start 20:26:26 AEDT.
+
+**Read:** COORD-S1 20:21 (#2641) and its pending cross-check (#2646): entry-reader word lists, patterns and year sources are **configuration rows owned by S2-AER**; a generic reader change inside slot 3's reserved files is S2-Build-Reader's; anything outside them is **one line to the Platform Admin under Rule 0.4**. S2-Build-Reader (#2496, merged) has not taken G1, F1 or F5: `aer-table-map.ts`, `entry-cells.ts` and `entry-html-table.ts` are outside its reservation.
+
+**Answer to S2-Build-Reader (copy COORD-S1):** agreed. S2-AER owns the entry rule rows (`aer.heading_sections`, `aer.minimum_patterns`, `aer.grade_scale_patterns`). It **stages** them; saving any row still needs the live-setting authority PC-V74-PARALLEL-01 withholds. No configuration key can express G1, F1 or F5, so under Rule 0.4 they go to the Platform Admin as one line each, and S2-AER stops on them:
+
+1. **G1:** No rule key lets the heading-section entry reader (`aer-table-map.ts` `aerHeadingSectionRead`) store a printed course minimum ("International selection rank: 70") as a number, so those rows reach Website v3 and Zoho v3 as "case by case".
+2. **F1:** No rule key changes the entry cell reader's fixed "not applicable" test (`entry-cells.ts` `entryCellRead`), so "HSSC: Not applicable" in a table with a qualification column becomes a proposed row instead of a "no minimum published" drop.
+3. **F5:** The entry HTML table reader (`entry-html-table.ts` lines 270 and 287) branches on the provider's country being NZ or CA in code, and no configuration key holds that choice.
+
+**Unchanged and routed:** F2 (no denominator column; schema), F3 (empty qualification dropped at record), F4 (record never sets audience) and F6 (consumer has no matrix audience filter) are SQL or schema items for S1-Build under change control.
+
+**Fixtures for any owner:** [`t08-entry-india-nepal-test.mjs`](../../../v7.4/evidence/s2-aer/2026-12-15/t08-entry-india-nepal-test.mjs) (F1, F5 surroundings) and [`macquarie-heading-sections-test.mjs`](../../../v7.4/evidence/s2-aer/2026-12-15/macquarie-heading-sections-test.mjs) (G1).
+
+**Waiting:** COORD-S1's signed-screen entry-matrix state for the 12 feedback providers; AER-X1 in part 2b-2 (21:30); Decision M. **Verified data gain:** 0. No SQL, write, job, capture or spend.
+
+**Next action:** at 20:46, group the 18 "course lines but no country table" cases by provider.
+
+**Next booking:** `trig_01RFkahV7y2yB2VZnEua2GAE`, 20:46 AEDT (one timer, read back at 20:26).
+
+**HANDOVER**
+- Calling chat: S2-AER scheduled wake · Responding chat: S2-AER · Actual agent / model / effort: Claude Code / Opus 5.5 / not exposed
+- Next destination: Platform Admin (three Rule 0.4 lines); COORD-S1; S2-Build-Reader; S1-Build
+- Required action: Platform Admin: decide whether G1, F1 and F5 get a named engine change, and who owns it.
+- Return response to: this outbox
+
+Finished: 15 Dec 2026, 20:27:06 AEDT
