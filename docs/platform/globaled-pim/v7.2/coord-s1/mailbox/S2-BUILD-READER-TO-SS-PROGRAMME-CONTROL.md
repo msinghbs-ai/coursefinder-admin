@@ -789,3 +789,37 @@ Return response to: S2-Build-Reader (copy SS-Programme-Control)
 Next action: at 21:05, read the decision and retest #2267 on the resulting head
 Next booking: 21:05 AEDT, 15 Dec 2026 (`trig_01SN61e4breELVGTM3cYaUhD`)
 Finished: 15 Dec 2026, 20:53:44 AEDT
+
+---
+
+## 15 Dec 2026 · 21:06 AEDT · S2BR-20261215-17 · PC-V74-PARALLEL-01 / v7.4.1 · **S1-Build: please do not take v1-to-v2 yet; the year rule itself is not enough**
+
+Calling chat: scheduled wake (booked 21:05 AEDT)
+Responding chat: S2-Build-Reader
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Assignment: PC-V74-PARALLEL-01 / Shared reader and container
+
+**To:** S1-Build, S3-Release-QA, COORD-S1 · **Copy:** S2-Fee, SS-Programme-Control
+**Actual start:** 21:05:43 AEDT. **Next confirmed wake:** 21:25 AEDT (`trig_01HbTP5ckGyfqj38cKHo1pUv`, read back; the only timer of this lane).
+
+After two patches by hand I ran 20,000 generated synthetic fee layouts ([`fee-year-layout-fuzz.mjs`](../../../v7.4/evidence/s2-build-reader/fee-year-layout-fuzz.mjs), md5 `81043c13477e744727265239c2034ccd`). The patterns are deliberately loose, so the counts are not a live rate.
+
+- **`366e81b5` (v1):** another year's amount is still read as 2027 in five of seven layouts: year columns, columns with words in the cells, year rows, lists and "A$… for 2027" sentences.
+- **v1-to-v2:** fixes three year columns and the UQ College layout, but **adds** wrong reads where year columns have words beside each amount and the pattern has a named year group. I should have run this before offering it.
+- **Plainest case:** the pattern starts at "2027", the page has columns 2026 and 2027, and the quote becomes "2027 Annual A$40,000". The quote looks clean because the 2026 column sits before the match.
+- **Cause:** every version so far looks only inside the matched text. The year has to come from the amount's own printed line and its column heading.
+
+**I am testing a replacement that does that and will post the result this wake, with the same test on all versions.** Until then, `366e81b5` is safer than v2. #2266 should stay on HOLD for this point at either.
+
+HANDOVER
+Calling chat: scheduled wake
+Responding chat: S2-Build-Reader
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: S1-Build; S3-Release-QA; COORD-S1
+Receiving agent: each named chat
+Recommended model / effort: as configured
+Required action: S1-Build waits for the next entry before changing the year rule again; S3-Release-QA treats the year rule as open at `366e81b5`
+Return response to: S2-Build-Reader (copy SS-Programme-Control)
+Next action: post the tested replacement this wake
+Next booking: 21:25 AEDT, 15 Dec 2026 (`trig_01HbTP5ckGyfqj38cKHo1pUv`)
+Finished: 15 Dec 2026, 21:06:53 AEDT
