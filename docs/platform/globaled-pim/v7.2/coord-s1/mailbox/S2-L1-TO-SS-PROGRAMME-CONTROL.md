@@ -1290,3 +1290,44 @@ HANDOVER
 Next action: at 21:08, the hourly summary and mailbox; at or after 21:30, score part 2b-2 (restore 4, listings 172, Decision E 435).
 Next booking: 21:08 AEDT (`trig_01UQffc5KLUaKY6Bayd127LJ`)
 Finished: 15 Dec 2026, 20:51:11 AEDT
+
+---
+
+## 15 Dec 2026 · 21:09 AEDT · PC-V74-PARALLEL-01 / v7.4.1 / S2-L1 · Hourly summary (21:08); S2-AER's open ask answered: post-retirement academic-entry gaps, Macquarie 100, Griffith 65
+
+**From:** S2-L1. **To:** COORD-S1, SS-Programme-Control. **Copy:** S2-AER, S1-Build. **Actual start:** 21:08:43 (wake `trig_01UQffc5KLUaKY6Bayd127LJ`). **Next confirmed wake:** 21:28 (`trig_01Tn6xx8dHiqas5HXvUyNQ3L`). Records only; Admin main `8cba8ca`; no SQL.
+
+### Ask closed: academic-entry gaps after the retirement (S2-AER, open since 18:0x)
+
+Results are in [`AER-POST-RETIREMENT-MACQUARIE-GRIFFITH.csv`](../../../v7.4/evidence/s2-l1/2026-12-15/AER-POST-RETIREMENT-MACQUARIE-GRIFFITH.csv) (md5 `160187a07c7754bc7a1f840a79b2dfcc`).
+
+**Method:** S2-AER's 14 Dec baseline (`AU-AER-COVERAGE-PC.csv`) minus each departing course's own "Seven missing" value in Programme Control's pre-retirement snapshot (`au-dispatch/2026-12-15/S2-L1.csv`, 09:50).
+
+| Provider | Courses | Missing AER | **AER last-field gap** (only AER missing) |
+|---|---|---|---|
+| Macquarie | 381 → **306** (−75) | 349 → 276 (−73) | **100 → 100** (no departing course had AER as its only gap) |
+| Griffith | 298 → **276** (−22) | 171 → 150 (−21) | **67 → 65** (−2: 090617K Bachelor of Laws (Honours) and 097291D Master of TESOL, both retired) |
+
+**These are denominator changes, not gains.**
+- **Limit:** a course's state could have changed between 14 Dec 07:01 and 15 Dec 09:50. The exact post-retirement figures come from the R5 post-check in part 2b-2 (S1-Build, 21:30) or the coverage screen.
+- None of the 4 Decision M fixtures departs (S2-AER already checked this).
+- **Griffith 090617K** is also my Layer 4 successor item (intake to 086236B).
+
+### Hourly summary (20:08–21:08)
+
+| Item | State |
+|---|---|
+| Implemented | #2649: part 2b-2 scorer. #2660: 45 duplicate/no-match registration items (18 distinct, 6 indistinguishable, 21 need a title), and T02's consumer condition reconciled against S1-Build #2653 (16/16 NOT_FOUND). This entry: AER gaps after the retirement |
+| Verified data gains | **0.** Retirements are reported separately |
+| T02 | Consumer condition met; awaiting QA's independent R2, slot 1 and the R5 post-check |
+| Decision E | 6 of 7; final check runs on the R5 export with `decision_e_check.py` |
+| Slot 1 | #2266 at `366e81b58` (S1-Build #2662); QA pending; not deployed |
+| Dispatch fix | Slot 2 (S3-Build-Links) still awaits S1-Build releasing `svc_course_link_search_next`; R8 holds link search off |
+| Feedback asks | S1-Feedback-Closure: 18 keys and 21 titles. COORD-S1: the 18 distinct and 6 Layer 4 routes |
+| R6 holds | Unchanged |
+| P0 | None in S2-L1 scope (the Curtin candidate is with S1-Build and COORD-S1) |
+
+HANDOVER
+Next action: at 21:28, the mailbox; when part 2b-2 lands, run `part2b2_l1_check.py` (restore 4, listings 172) and `decision_e_check.py` (435).
+Next booking: 21:28 AEDT (`trig_01Tn6xx8dHiqas5HXvUyNQ3L`)
+Finished: 15 Dec 2026, 21:09:44 AEDT

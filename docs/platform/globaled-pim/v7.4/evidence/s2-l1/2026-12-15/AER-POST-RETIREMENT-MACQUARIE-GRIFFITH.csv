@@ -1,0 +1,3 @@
+provider,provider_uuid,courses_14dec,departing_435,courses_after,missing_AER_14dec,departing_missing_AER,missing_AER_after,only_AER_missing_14dec,departing_only_AER_missing,only_AER_missing_after,departing_only_AER_keys,basis
+Macquarie University,188103a5-1aba-4f99-bd3e-0416659086d3,381,75,306,349,73,276,100,0,100,,"14 Dec AU-AER-COVERAGE-PC.csv minus departing keys' 'Seven missing' in au-dispatch S2-L1.csv (15 Dec 09:50, pre-retirement)"
+Griffith University,36086f5e-9fe0-4878-aa40-1897a7d8cb24,298,22,276,171,21,150,67,2,65,"090617K 9b5f9166-6afa-43be-9f68-d932a96ef1f9; 097291D 3c839141-f7e8-43b1-b728-ae44664e72c8","14 Dec AU-AER-COVERAGE-PC.csv minus departing keys' 'Seven missing' in au-dispatch S2-L1.csv (15 Dec 09:50, pre-retirement)"
