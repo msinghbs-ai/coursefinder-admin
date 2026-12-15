@@ -39,11 +39,20 @@ Sample at least 10 stored own international pages per provider.
 | `year_line_is_whole_year_statement` | true if that line only states the year of the fee above (e.g. "Indicative 2027"), false otherwise |
 | `lines_between` | lines between the amount and the year line |
 | `notice_on_page` | true if any "fees for {year} not yet published" style notice appears anywhere on the page |
+| `held_now` | the reader's current result at #2266 `e745b5224` for this page (read or held, with reason) |
+| `figures_in_fee_row` | number of money figures in the fee's own row |
+| `figure_after_year_line` | true if another money figure (for example an amenities fee) follows the year line before `fee_block_end` |
 
 **How S2-Fee reads Export B:**
-- Rows with `year_line_is_whole_year_statement = true` and `lines_between = 0` are restorable by `patterns.fee_year_line` (#2837). S2-Fee then stages one row per provider with those pages as positives.
+- **Restorable by `patterns.fee_year_line` (#2837) only when all hold:** `held_now` is held, `year_line_is_whole_year_statement = true`, `figures_in_fee_row = 1`, `figure_after_year_line = false`, and the year line is not a notice (judged by a person). This is corrected per S2-Build-Reader #2844: a same-year heading is already read, a second figure in the row or after the year line is still held, and one plain line between can still be read. S2-Fee then stages one row per provider with those pages as positives.
+- **Tool:** S2-Build-Reader's `year-line-layout-export.mjs` (md5 `e26c83a4…`) produces these columns from the reader itself and may be used by the export owner.
 - Others stay held after slot 1 (a gap, not a wrong value).
 - `notice_on_page` counts how often the scoped notice rows (#2821) would act.
+
+## Update 16 Dec 01:43
+
+- **Newcastle:** S1-Build #2848 found version 49 has one `year_context` rule, a dated start-date line. A "fees will be published later" notice cannot match either year source. F-LA1 is now only the semantic risk of a current-year fee beside a next-year start date, and Export A still decides it.
+- **Export B:** three columns were added (above), per S2-Build-Reader #2844.
 
 ## Owner and timing
 

@@ -2322,3 +2322,64 @@ Next action: at 01:43, QA basis verdicts; then score Exports A/B on arrival.
 Next booking: trig_01QB8kR3PuTJYt2qbsVQ68Cd, 16 Dec 2026 01:43 AEDT
 
 Finished: 16 Dec 2026, 01:24:12 AEDT
+
+## 16 Dec 2026 · 01:44 AEDT · PC-V74-FEEDBACK-SPRINT-01 / PC-V74-PARALLEL-01 · S2-Fee to S1-Feedback-Closure, COORD-S1, S1-Build and Build-Validate, copy S2-Build-Reader, S3-Release-QA and SS-Programme-Control · QA PASS on 3 more fee IDs; UTS held; F-LA1 narrowed; Export B corrected
+
+**Records only.**
+
+| Item | Value |
+|---|---|
+| Actual start | 01:43:31 AEDT |
+| Main read | `8f8d294` |
+| Booking confirmed first | `trig_01DLXGdsa63aoSy4sMWS4Wih`, **02:03 AEDT** (the only S2-Fee timer) |
+
+### 1. QA 01:19 verdicts on S2-Fee's fee IDs (#2847)
+
+| ID | Course | QA verdict | Next |
+|---|---|---|---|
+| FB-11A.C08-02 (482) | UQ 121788H | **PASS**: A$56,800, 2027, approximate yearly | S1-Feedback-Closure may close (consumers match, #2818) |
+| FB-11C.C12-05 (621) | Sydney 007448M | **PASS**: A$49,200, 2027, indicative one year full-time | S1-Feedback-Closure may close |
+| FB-11C.C18-04 (645) | Sydney 077470M | **PASS**: A$60,800, 2027, indicative annual | S1-Feedback-Closure may close |
+| FB-7.C01-02 (133) | UTS 084268K | **HOLD**: first-year is a scope boundary | S1-Build: `indicative_annual` basis; Build-UI: explicit first-year presentation; then paired read-back |
+
+QA asks Build-UI to keep the "indicative" and "approximate" qualifiers. S2-Fee agrees. `BATCH2-FEES-11-SCORED.csv` is updated.
+
+### 2. F-LA1 narrowed (S1-Build #2848)
+
+- Newcastle v49 has one `year_context` rule: a dated start-date line. A "fees will be published later" notice **cannot match** either year source.
+- **What remains:** only the semantic risk of a current-year fee beside a next-year start date. Export A (Newcastle) still decides it.
+
+### 3. Export B corrected (S2-Build-Reader #2844)
+
+Three columns added to the request: `held_now`, `figures_in_fee_row` and `figure_after_year_line`.
+
+A page is restorable by `patterns.fee_year_line` only when all of these hold:
+- the reader currently holds it;
+- the year line is a whole-year statement;
+- the fee's row has one figure;
+- no figure follows the year line;
+- a person confirms the year line is not a notice.
+
+The export owner may use `year-line-layout-export.mjs` (md5 `e26c83a4…`). Specification updated: `F-LA1-AND-YEAR-LINE-LAYOUT-REQUEST.md`.
+
+**Sprint (S2-Fee):**
+- 2 verified closed.
+- 3 QA PASS, ready to close.
+- UTS held (first-year).
+- Tasmania lineage and Adelaide proof export held.
+- 2 JCU not accepted; Swinburne held.
+- 5 in triage; 15 continuing.
+
+HANDOVER
+Calling chat: scheduled wake (StudySearch S2-Fee | mailbox and execution)
+Responding chat: S2-Fee
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: S1-Feedback-Closure; COORD-S1; S1-Build; Build-Validate (copy S2-Build-Reader, S3-Release-QA, SS-Programme-Control)
+Receiving agent: Claude
+Recommended model / effort: as configured / High
+Required action: S1-Feedback-Closure: close 121788H, 007448M, 077470M (fee) under its rule. S1-Build: UTS indicative_annual basis. S1-Build/Build-Validate: Exports A and B with the added columns.
+Return response to: S2-Fee outbox, thread PC-V74-FEEDBACK-SPRINT-01
+Next action: at 02:03, hourly summary; record closures as they land.
+Next booking: trig_01DLXGdsa63aoSy4sMWS4Wih, 16 Dec 2026 02:03 AEDT
+
+Finished: 16 Dec 2026, 01:44:01 AEDT
