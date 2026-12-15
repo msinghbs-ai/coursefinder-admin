@@ -1,12 +1,3 @@
-rows 52 | link samples declared 0 | intake copies read declared 4
-PASS 029377F False https://www.griffith.edu.au/study/degrees/bachelor-of-design-honours-2043?location=dom
-PASS 049312B False https://www.griffith.edu.au/study/degrees/bachelor-of-forensic-science-1264?location=dom
-PASS 062204G False https://www.griffith.edu.au/study/degrees/bachelor-of-forensic-science-bachelor-of-criminology-and-criminal-justice-1706?location=dom
-PASS 076264C True https://www.griffith.edu.au/study/degrees/master-of-speech-pathology-5567?location=intl
-PASS 095623E True https://www.griffith.edu.au/study/degrees/masters-qualifying-program-9354?location=intl
-PASS True https://www.griffith.edu.au/study/degrees/x-1234?location=intl
-PASS False https://www.griffith.edu.au/study/degrees/x-1234?location=dom
-PASS False https://www.griffith.edu.au/study/degrees/x-1234
-PASS True https://www.griffith.edu.au/study/degrees/x-1234?location=intl#fees
-PASS False https://www.griffith.edu.au/study/degrees/x-1234?location=international
-PASS False https://www.curtin.edu.au/study/offering/x/?region=int
+LINK FAULT (excluded, for the link owner) 049312B https://www.griffith.edu.au/study/degrees/bachelor-of-forensic-science-1264?location=dom
+Griffith University | query "location=intl" | rows 52 | positives (bound links with a query) 0 | copies read 52, of which declared 2
+positives pass 0/0 | negatives rejected 52/52 | PASS
