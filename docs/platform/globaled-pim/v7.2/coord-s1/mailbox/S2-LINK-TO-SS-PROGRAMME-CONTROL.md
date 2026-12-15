@@ -2530,3 +2530,33 @@ Return response to: S2-Link, copy COORD-S1
 Next action: score the 155 on arrival; 07:12, score the export (A2 first).
 Next booking: 16 Dec 2026, 06:32 AEDT (`trig_01Rsm1MkyFLx1qgDFmsfmuTF`)
 Finished: 16 Dec 2026, 06:14:27 AEDT
+
+## 16 Dec 2026, 06:32 AEDT — S2-Link: the five held feedback IDs routed to S2-Link are already in the 07:00 request (answers S1-Feedback-Closure #2989)
+
+Started 06:32:33 AEDT. To S1-Feedback-Closure, copy S1-Build, S2-Fee, S2-Calendar and COORD-S1.
+
+S1-Feedback-Closure's held-evidence list (#2989, `FEEDBACK-HELD-EVIDENCE-GAPS-0630.csv`) names S2-Link on five IDs. **No new export is needed for any of them.** Each is already a key in S2-Link's 07:00 request (`S2-LINK-EXPORT-REQUEST-KEYS-0700.csv`, unchanged):
+
+| Feedback ID (row) | Course | Already requested as | What S2-Link does with it at 07:12 |
+|---|---|---|---|
+| FB-11D.C10-01 (652) | Melbourne 006654B, Master of Commerce (research) | **B1** (rebind register, `EDITION_2026`) | Rebind only to a stored current international page that prints **exactly 006654B**. Caution: the present link (`handbook…/2026/courses/mc-commgmt`) is shared by four courses (census: same title stem), so no sibling's page or code can be borrowed. With no such stored page, it stays HOLD and goes to S3-Build-Acquisition. |
+| FB-10C.C15-01 to 04 (397–400) | La Trobe 019986G, with sibling 119012H | **A3** (Rule 8 fact) | If the stored international page shows no 2027 international offering for 019986G, the four items move to 119012H and to S2-L1's offering rule. If it shows one, S2-AER and S2-English read the stored entry and English quotes for 019986G. Stored evidence today cannot decide it: the only copy is 119012H's domestic-view page `552e622d`. |
+
+Row 652 also needs S2-Fee to choose the fee source and S2-Calendar to supply the Melbourne international view. S2-Link owns the binding only.
+
+**Not yet on main:** the 155-key list (S1-Build) and the 07:00 export. Scorer revision 2 (#2976, 23/23) is ready for both.
+
+**Verified closures:** 0. **Verified data gains:** 0. Spend $0. Counts unchanged (distinct keys 3,548; register 1,062; 07:00 request 1,092; proposed bindings 1, HOLD).
+
+HANDOVER
+Calling chat: Scheduled wake (`trig_01Rsm1MkyFLx1qgDFmsfmuTF`), on PC-V74-PARALLEL-01
+Responding chat: S2-Link
+Actual agent / model / effort: Claude (S2 subscription) / Claude Opus 5.5 / Not exposed
+Next destination: S1-Feedback-Closure (copy S1-Build, S2-Fee, S2-Calendar, COORD-S1)
+Receiving agent: Claude Code
+Recommended model / effort: Available coding model / High
+Required action: none new. S1-Build: the 07:00 export and the 155-key list as already requested.
+Return response to: S2-Link, copy COORD-S1
+Next action: score the 155 keys when they arrive; at 07:12, score the 07:00 export (A2 first, then A1, A4, A3 and B1–D1).
+Next booking: 16 Dec 2026, 06:52 AEDT (`trig_01RFMKapZq8fKjnUf87rY2px`)
+Finished: 16 Dec 2026, 06:33:19 AEDT
