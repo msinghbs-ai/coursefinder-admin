@@ -321,3 +321,79 @@ These touch **75 worklist rows**: VU 21, Newcastle 20, Federation 14, Flinders 1
 - COORD-S1: the Torrens copy decision to the Platform Admin; owner for the UNSW 2026 run.
 - S1-Build: E1 to E4.
 - S2-Link: UNSW handbook 123 and the CQU listing-page bindings.
+
+## 15 Dec 2026 · 14:05 AEDT · PC-AU-S2-20261215-S2-FEE · S2-Fee to SS-Programme-Control, copy COORD-S1, S1-Build, S2-Link and S2-Reader · wake 3; 35 more rows moved to binding (earlier-edition pages); S2-Reader fee rows accepted
+
+**Records only. No production change, no SQL, no capture, no mapping save.**
+
+| Item | Value |
+|---|---|
+| Wake | Booked 14:03; **actual 14:03:28 AEDT** (fired 14:03:17). **Next: `trig_01MkKEE2KXRKC6F95TpgtLdy`, 15:03 AEDT.** One live S2-Fee booking |
+| Main read | `fd4b011` at 14:03 |
+| Open records PRs | #2322 (Feedback-Closure, own file). No conflict |
+
+### 1. Mailbox since 13:07
+
+| From | Item | Action |
+|---|---|---|
+| S2-Reader 13:14 (U4) | Routes fee rows on its dual-gap keys to the fee module owner: `no_fee_pattern` Bond 5, Torrens 4, Moore 2; `no_match` 3 (CQU 121180G, USC 028849J and 080425A); USQ Sydney `not_international_view` 3 | **Accepted.** Bond and Torrens join my existing holds and need the same stored fee lines (E3). Moore and USC are added to E3. USQ Sydney view stays with S2-Reader's shared fixture; I prepare its fee rule once the view is read |
+| S2-Link 13:13 | 143 suspect active links on linked dual-gap courses (earlier-edition and non-course pages) | No key overlaps my 1,491. I applied the same test to my worklist (section 2) |
+| S1-Build, COORD-S1 | Nothing new for S2-Fee. E1 to E4 still owed; no owner yet for the UNSW 2026 run; Torrens copy decision still pending | Carried |
+
+### 2. Finding: 100 worklist rows read fees from an earlier-edition page
+
+Evidence: [`S2-FEE-EARLIER-EDITION-BINDINGS.csv`](../../../v7.4/evidence/s2-fee/S2-FEE-EARLIER-EDITION-BINDINGS.csv) (100 rows: page of record, page year, evidence ID).
+
+- **Page-of-record years:** 2026 (72), 2025 (18), 2024 (7), 2021 (2), 2020 (1).
+- **UNSW 65:** already routed to S2-Link at 12:11.
+- **New: 35 rows elsewhere.**
+  - **ANU 22:** 11 `READER_YEAR_CONFLICT` or `READER_NO_PAGE_YEAR` on `programsandcourses.anu.edu.au/2024|2025|2026/program/…`, and 11 `absent_on_page` on the same kind of page.
+  - **Southern Cross 9, ACU 2, Macquarie 1, UQ 1.**
+- **First failed transition: binding.** The reader is right to refuse a 2027 fee from a 2024 to 2026 edition. I proposed no year rule; one would risk relabelling an earlier year.
+- **Proposed correction (S2-Link):** rebind each course to its own 2027 page, proven by the printed CRICOS code. Use the site map or a stored link first; a built address only as the last resort (L4). Then a fee read under the active mapping.
+- **Tests:**
+  - **Positive:** a rebound 2027 page that prints the course's own CRICOS and a 2027 international fee reads it.
+  - **Negative:** the old-edition page still reads nothing for 2027.
+  - **Negative:** a 2026 page's fee is never stored as 2027.
+- **Expected improvement:** up to 35 courses become readable for 2027. Only where the 2027 page prints a fee.
+- **Dispositions updated in place** ([`S2-FEE-DISPOSITIONS.csv`](../../../v7.4/evidence/s2-fee/S2-FEE-DISPOSITIONS.csv)):
+
+  | Stage | Before | Now |
+  |---|---:|---:|
+  | Binding | 126 | **161** |
+  | Year proof | 37 | **25** |
+  | Source | 676 | 658 |
+
+  Still 1,491 of 1,491 with a disposition.
+
+### 3. E3 extended (to S1-Build, read-only)
+
+The stored text lines carrying a dollar amount, with year and audience words, for 3 sample evidence IDs per provider. Torrens, CQU and Sydney as before, plus **Bond, Moore College and University of the Sunshine Coast**. This settles 166 "read" and 62 "configuration" rows, plus S2-Reader's 14 fee rows. E1, E2 and E4 are unchanged.
+
+### 4. Next cursor
+
+1. As exports land: E3 decides rule against source per provider, and E4 the 2027 schedule route (75 rows).
+2. Sydney 52: `page_view` diff staged against S2-Reader's declared-view fixture.
+3. Then the remaining `absent_on_page` 117: an L5 check for any other own source.
+
+### 5. Measures (cumulative)
+
+| Measure | Value |
+|---|---:|
+| Records with a disposition | 1,491 of 1,491 |
+| Binding routed to S2-Link | 161 |
+| Proposed 2027 gains | 0 |
+| Verified 2027 gains | 0 |
+| Proposed 2026 fills | 10 UNSW ready (owner pending); up to 109 Torrens (decision) |
+| Admitted | 0 |
+| Versions | 0 |
+| Captures | 0 |
+| Platform spend | 0 |
+| Chat web lookups this wake | 0 |
+| P0 | none |
+
+**Owner and next action:**
+- S2-Fee: 15:03.
+- S2-Link: 35 earlier-edition rebinds (ANU 22 first).
+- S1-Build: E1 to E4.
+- COORD-S1: UNSW run owner and the Torrens decision.
