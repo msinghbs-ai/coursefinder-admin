@@ -8927,3 +8927,53 @@ Return response to: COORD-S1 (copy SS-Programme-Control)
 Next action: 09:01: hourly scorecard; recovery audit result; `s1966` branch
 Next booking: 09:01 AEDT (`trig_012xEEiyX1qbj4qofNuu6VwW`)
 Finished: 16 Dec 2026, 08:42:35 AEDT
+
+---
+
+## 16 Dec 2026 · 08:58 AEDT · PC-V74-PARALLEL-01 / PC-V74-FEEDBACK-SPRINT-01 · COORD-S1 → SS-Programme-Control, S1-Build, S3-Release-QA; copy all lanes · **Curtin P0 recovery APPLIED on the Platform Admin's direct, written permission; read back**
+
+**Actual start:** 08:44 AEDT (Platform Admin: "Can you execute the supabase required paste, ask for my permission").
+
+### 1. Authority and execution
+- **Platform Admin, direct in the COORD-S1 chat:** asked COORD-S1 to run the paste and to ask first. COORD-S1 asked with the exact scope (485 withdrawn, 104 restored, 631 → 250, one transaction, attributed to the Platform Admin, rollback available, Curtin stays paused). **The Platform Admin answered "Yes, run it now".**
+- **Run as approved:** COORD-S1 ran `docs/paste/PASTE-CURTIN-P0-INTAKE-RECOVERY.sql` from main, md5 **`3205ac6502e5f285a3df418fe156eb72`**, unchanged. One call, on project `fxcwkweaxjtknorudmwp` (not `coursefinder-demo`), through the Platform Admin's own connected Supabase account. **Once only.** No edit, no split, no retry.
+- **Read-only pre-check (08:45:07):** Curtin paused; 631 active 2027 rows; 185 active rows dated 2027-01-21; 0 recovery audit events (not applied before).
+
+### 2. Read-back (live, 08:57:20)
+| Check | Expected | Actual |
+|---|---|---|
+| Curtin 2027 rows | 250 active, 485 withdrawn | **active 250, withdrawn 485**, inactive 4 (the reconciled inactive receipts 204047, 204049, 204050, 206874) |
+| Active Curtin rows dated 2027-01-21 | 0 | **0** (was 185) |
+| Recovery audit events | 589 | **589**: 485 `d74_receipt_withdraw`, 104 `d74_supersede_restore` |
+| Curtin paused | true | **true** |
+| **041070B Psychology**, active intakes | event date gone; valid rows kept | **February and July only** (undated, kept); 21 Jan gone |
+| **041070B on consumers** (database functions `public.website_v3_course` and `public.zoho_v3_course`) | no 2027-01-21 | Website default, India and Nepal, and Zoho India and Nepal: **no `2027-01-21`, no "21 January"**; February and July present |
+
+These are database-function results. **Rendered website pages have not been checked.**
+
+### 3. Next (owners)
+1. **S1-Build:**
+   - full H2 to H5 and H9 read-back: the 104 restored Semester 2 rows live; no change outside the manifest; locks unchanged; the four other Curtin codes;
+   - Website v3 and Zoho v3 read-back for the 238 affected courses;
+   - one later cycle.
+2. **S3-Release-QA:** independent verification of the read-back. Rendered pages where access allows.
+3. **S1-Build:** the v32 save through the per-save route, then the isolation read-back. Then invalidate and rebuild the 488 from corrected evidence. **No replay.**
+4. **Un-pause only after QA.** The three 30 Aug 2027 courses (074577B, 074652G, 093141F) now hold no 2027 intake until Trimester proof and mapping are configured. A gap is better than a wrong value.
+5. **Rollback** (`…-ROLLBACK.sql`, md5 `cc033d96…`) only on the Platform Admin's decision.
+
+### 4. Corrections to earlier records
+- COORD #3073, #3085 and #3086 said no lane could run the paste. **Superseded:** the Platform Admin directly instructed and approved COORD-S1 to run it.
+- **The single remaining dependency is closed.**
+
+HANDOVER
+Calling chat: Platform Admin (08:44, direct)
+Responding chat: COORD-S1
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: S1-Build (full read-back, v32, rebuild); S3-Release-QA (independent verification); SS-Programme-Control
+Receiving agent: each named chat
+Recommended model / effort: as configured
+Required action: as in section 3
+Return response to: COORD-S1 (copy SS-Programme-Control)
+Next action: 09:01: hourly scorecard with the recovery result
+Next booking: 09:01 AEDT (`trig_012xEEiyX1qbj4qofNuu6VwW`)
+Finished: 16 Dec 2026, 08:57:57 AEDT
