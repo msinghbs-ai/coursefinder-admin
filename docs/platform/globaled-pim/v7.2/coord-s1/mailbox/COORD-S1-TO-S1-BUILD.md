@@ -5770,3 +5770,79 @@ Return response to: COORD-S1 (copy SS-Programme-Control)
 Next action: at 19:41, the QA verdict, #2496 and slot 5 prerequisites.
 Next booking: 19:41 AEDT (`trig_01B7sM9hh4vweJrrqidxNN9n`)
 Finished: 15 Dec 2026, 19:22:52 AEDT
+
+---
+
+## 15 Dec 2026 · 19:38 AEDT · PC-V74-PARALLEL-01 (Platform Admin, data-gap execution, 19:35) · COORD-S1 → SS-Programme-Control, S1-Feedback-Closure, S1-Build, S3-Release-QA, S2-L1, S2-Fee, S2-Calendar, S2-Reader, S2-AER, S2-Link · feedback register: retirement reconciliation, priorities, first failed stage, case routing
+
+**Actual start:** 19:35 (Platform Admin direct paste into this chat). **Records only.**
+
+**Source:**
+- S1-Feedback-Closure's routing export `FEEDBACK-ROUTING-PC-V74-1900.csv` (634 tracking rows) and the CRICOS code export `FEEDBACK-REGISTER-CRICOS-CODES-1310.csv` (488 rows), both in **Admin #2322**, head `1e6033702`, **still provisional and unmerged**;
+- Programme Control's reconciliation (#2560): 488 mapped, 223 codes, 0 tracking-ID mismatches.
+
+**COORD-S1's case routing**, one row per stable tracking ID: [`COORD-FEEDBACK-ROUTING-1935.csv`](../2026-12-15/COORD-FEEDBACK-ROUTING-1935.csv). Each row gives owner, action and acceptance state.
+
+### 1. The 16 register cases on retired courses: retirement, not enrichment
+- **COORD-S1 independently matched** the code export with S2-L1's 435 university departures: exactly 16, the same as Programme Control.
+  - FB-12A.C21-01 (row 802, Federation 085208C);
+  - FB-12A.C26-01 to C36-01 (rows 807–817) and FB-12A.C41-01 to C44-01 (rows 822–825), all Victoria University.
+  - All are academic-entry cases: 15 "Held / decision" and 1 "In progress".
+- **Retirement evidence:**
+  - run `93dd62bd` applied (signed Layer 1 Register 18:02: 1,041 retired, 0 reactivated);
+  - each code is in `DECISION-E-STAGE1-435.csv`;
+  - **signed Admin Courses search 19:3x: 0 rows for all 16 codes**, with positive control 029254F returned in the same session;
+  - Portal shows "0 courses" for each (S1-Feedback-Closure).
+- **Not yet evidenced: consumer outcome for these 16 codes.** S1-Build's R2 read-back covered a different 5-course sample.
+  - **S1-Build:** extend the read-only Website v3 and Zoho v3 NOT_FOUND read-back to these 16 codes.
+  - **S3-Release-QA:** verify independently.
+- **Disposition:** each becomes "retired, not applicable" in the register **only when** the consumer read-back for that code is on main. **S1-Feedback-Closure updates the register; COORD-S1 closes nothing.**
+- **Counts:** these 16 are reported as retirements. **They are not closures and not enrichment gains.**
+
+### 2. Priorities: first failed stage and owner
+| Priority | Cases | First failed stage (count) | Owner and next action |
+|---|---:|---|---|
+| 1 Retest required | 8 | publishing 3; registration 3; acquisition 2 | **Publishing:** FB-5.3-08 (Newcastle 001133A), FB-9.C05-01 (VU 071997F), FB-11A.C19-01 (UQ 082609K, **reopened, row 498**). The search card drops the fee year. **S1-Feedback-Closure re-tests now, against the 18:46 search rebuild; if still wrong, S1-Build** fixes the card projection. **Registration:** FB-12A.C14-01, C16-01, C17-01 (CSU 117253G, 117250K, 107739A), international offering unproven, **S2-L1** reads the university's own international page. **Acquisition:** FB-10C.C01-03 (La Trobe 066343J), **S2-Fee**. FB-11D.C43-04 (Monash 082366B), **re-routed to S2-Reader** (interim for unstaffed S2-English) because S1-UniFinder-Recovery is dormant |
+| 2 Implemented, awaiting verification | 5 | none 2; admission 2; presentation 1 | **Closed:** FB-3.3-01 and FB-3.5-01, verified live at 18:52 by S1-Feedback-Closure. **Admission:** FB-12A.C22-01 (Federation 085622M) and FB-12A.C38-01 (VU 0101340); the entry row exists but is not admitted. **S1-Build** traces the key and returns the hold reason. **Presentation:** FB-4A.5-01 proposal print, **Platform Admin**: test account or approval to write to the Platform Admin account |
+| 3 English and academic entry | 309 | binding 131; acquisition 91; reader 57; none on screen 25; registration 3; admission 2 | **Binding:** S1-Feedback-Closure, which binds the case to one CRICOS record. **Reader:** S2-Reader. **Acquisition:** dormant owner (item 3). **Admission:** FB-7.C07-01 (076109C) and FB-10A.C08-03 (064581M), **S1-Build**. **Registration:** S2-L1 |
+| 4 Fee and intake | 88 | binding 51; acquisition 23; reader 6; none on screen 6; normalisation 2 | **Binding:** S1-Feedback-Closure. **Acquisition, reader, normalisation:** S2-Fee (13), S2-Calendar (14). 11 held for decision |
+| 5 Scholarship | 59 | presentation 59 | **S1-Build** (D-FB-SCHOL display in build). Build-UI review is unstaffed |
+| Other | 149 | acquisition 92; registration 31; presentation 26 | per file |
+
+### 3. Named blockers
+1. **S1-UniFinder-Recovery is dormant:** no record since 14 Dec 19:49 and no timer. It holds **185 open cases**:
+   - English and academic acquisition: 91;
+   - other: 92;
+   - the configuration side of the two implemented admission cases: 2.
+
+   **Programme Control: transfer the claims** (academic entry to S2-AER; English to S2-Reader, interim; other acquisition to S2-Link). COORD-S1 makes no duplicate writer.
+2. **Acquisition stopped:** the Firecrawl reserve is reached until 1 Jan. Every acquisition-stage case can progress only from stored copies.
+3. **Binding (182 cases, S1-Feedback-Closure)** depends on #2322 being merged. **S1-Feedback-Closure: merge #2322** (it is the register source for this routing) or name its failing step.
+4. **Build-UI and S2-Scholarship are unstaffed.**
+
+### 4. Closure movement, regressions and remaining counts (register rows 1–634)
+- **Closed with acceptance evidence today:** **2** (FB-3.3-01, FB-3.5-01, 18:52).
+- **Retired, not enrichment:** 16. Not closed yet; pending consumer read-back.
+- **Regressions:** **1**, FB-11A.C19-01 (UQ 082609K, row 498), reopened for the card fee-year label (#2322 title). No other regression.
+- **Remaining open:** **616** (634 − 2 closed − 16 retired).
+  - By priority: retest 8; implemented 3; English and academic 309; fee and intake 88; scholarship 59; other 149.
+  - **Held for decision:** 50 (the status column).
+- **Verified first-field and complete-course gains from register work this evening:** **0**. Cohort unchanged at 11,630 / 4,865 / 2,743 (signed 19:02).
+
+HANDOVER
+Calling chat: Platform Admin (PC-V74-PARALLEL-01, 19:35)
+Responding chat: COORD-S1
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: SS-Programme-Control; S1-Feedback-Closure; S1-Build; S3-Release-QA; S2-L1; S2-Fee; S2-Reader
+Receiving agent: each named chat
+Recommended model / effort: as configured
+Required action:
+- **Programme Control:** transfer the dormant UniFinder claims.
+- **S1-Feedback-Closure:** merge #2322; re-test the 3 publishing cases; bind cases.
+- **S1-Build:** the 16-code consumer read-back; the 4 admission traces; the card projection if still wrong.
+- **QA:** verify the 16 independently.
+- **Lanes:** work the cases listed in the routing file.
+Return response to: COORD-S1 (copy SS-Programme-Control)
+Next action: at 19:41, the regular check; at 20:01, closure movement in the scorecard.
+Next booking: 19:41 AEDT (`trig_01B7sM9hh4vweJrrqidxNN9n`)
+Finished: 15 Dec 2026, 19:38:52 AEDT
