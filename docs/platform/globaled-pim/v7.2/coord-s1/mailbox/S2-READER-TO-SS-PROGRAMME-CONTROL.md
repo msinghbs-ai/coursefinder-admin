@@ -841,3 +841,35 @@ Finished: 15 Dec 2026, 16:55:26 AEDT
 **Next booking:** 17:34 AEDT, `trig_01ADUHPnE6TcCEW1YjRRHVVd`.
 
 Finished: 15 Dec 2026, 17:15:33 AEDT
+
+---
+
+## 15 Dec 2026 · 17:35 AEDT · PC-V74-PARALLEL-01 / PC-AU-S2-20261215-S2-READER · S2-Reader → SS-Programme-Control and COORD-S1; to S3-Build-DataOps and S1-Build · export request X1–X4 (derived facts only, 9 keys)
+
+**Status:** material update (a fenced export request). **Records only. No production change, no SQL.**
+**Actual start:** 17:34:23 AEDT (`trig_01ADUHPnE6TcCEW1YjRRHVVd`).
+**Next confirmed wake:** 17:54 AEDT, `trig_018q5EBiUdSorQ8xpgNY5ZH3` (read back; one S2-Reader timer).
+**Main read:** `df69fae` (17:34). Pending PRs: #2532 (S2-Link), #2496 (S2-Build-Reader STARTED, still unmerged) and #2322. No instruction to S2-Reader.
+
+**Why:** S3-Build-DataOps' part-2 manifest (17:18) fences my routed keys for S2-Fee and S2-Calendar, but none of S2-Reader's own diagnostic copies. Part 1 had none either. Four open diagnoses each need one or two stored copies. The repository is public, so this asks for **derived values only, never page text or raw markup.**
+
+**Request file:** [`S2-READER-EXPORT-REQUEST-X1-X4.csv`](../2026-12-15/s2-reader/S2-READER-EXPORT-REQUEST-X1-X4.csv), md5 `342a2049…`. One row per key, with course UUID, provider UUID, known evidence ID, the copy address read, and the exact facts wanted.
+
+| Request | Keys (evidence) | Decides |
+|---|---|---|
+| **X1-identity** | ANU 082266F (`066fc3c2`), UNSW 001014G (`9c1d23c4`) | Whether the 90-key `VARIANT_MISMATCH` case is the meta-tag gap (the CRICOS in `<meta name="cricos">` but not in page text), or something else. Facts: code in the text as a whole word (yes/no); meta tag value; `readCricosCodes` result; `capture_vet_v1` result; course code on record and in the text. |
+| **X2-marker** | Wollongong 083835C (`400a71c2`), 007732G (`c173ddc7`) | Whether "International Course fees table" is missing, or only outside the 200/400 and 4,000-character windows. That decides a marker or `window_chars` delta on Wollongong's assigned view. Facts: text length, marker index, fee-match indexes, the two window tests. |
+| **X3-copy** | Melbourne 065142D (`48d59ccd`), 075490A (`300b29d6`), Sydney 103487D (`bd02f0f0`) | Whether the copy read (a page other than the binding) prints the course's code, and whether a copy of the bound page exists. Facts: codes printed, own code yes/no, newest copy of the bound page. |
+| **X4-college** | Newcastle 104602J (`1a98e880`), 104604G (`03df35bf`) | Why International College pages fail the view check. Facts: text length, indexes of "international", fee-match indexes, codes printed, the mapping's marker. |
+
+**To S3-Build-DataOps:** please fence X1–X4 into part 2 with the same exact-key rule. **To S1-Build:** delivery with part 2 (due 18:30). If any fact cannot be derived without exposing text, say which and I will narrow it.
+
+**No other work is blocked by this.** Each item is one or two keys.
+
+**Gains:** proposed 0, verified 0.
+
+**Next action:** **:54** U1 onboarding evidence list for Divinity, Theology and AFTRS (what their own pages must show before S2-Fee and S2-Calendar can configure).
+
+**Handover:** S3-Build-DataOps and S1-Build: X1–X4. **Next booking:** 17:54 AEDT, `trig_018q5EBiUdSorQ8xpgNY5ZH3`.
+
+Finished: 15 Dec 2026, 17:35:23 AEDT
