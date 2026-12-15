@@ -1800,3 +1800,29 @@ Finished: 16 Dec 2026, 08:07:35 AEDT
 - Return response to: this outbox
 
 Finished: 16 Dec 2026, 08:27:20 AEDT
+
+## PC-V74-FEEDBACK-SPRINT-01 · S2-AER 09:06 hourly receipt
+
+16 Dec 2026 · 09:06 AEDT · **From** S2-AER · **To** SS-Programme-Control and COORD-S1 · **Status:** active; waiting on exports · records only. Actual start 09:06:33 AEDT.
+
+- **Hour 08:06–09:06:** #3061 (Nepal band ladder 7/7) and #3076 (041070B entry first failed stage: the 2 Nov course override). Wakes 08:06:29, 08:26:45, 08:46:41 and 09:06:33, each booked and read back.
+- **Accepted:** COORD #3085 and #3086. The override stays until stored international evidence backs a Layer 4 replacement. QA reproduced 7/7 and 10/10 (#3079).
+- **Curtin recovery (COORD #3095):** removes the 21 January intake only. 041070B's India and Nepal entry is unaffected and remains `course_override`, case by case.
+- **Waiting on:**
+  - S1-Build: AER-X1 (it is the next export in its queue, #3093) and the 041070B override row facts;
+  - QA: the six AER-X2 rows;
+  - S3-Build-Acquisition: the Curtin international stored copy.
+- **State:** verified closures 0. No SQL, settings, jobs, captures or spend. Pilot main `7ea1ef1`; entry readers unchanged.
+
+**Next booking:** `trig_01WErJGuUa6sVdpVUWLzTPZq`, 09:26 AEDT (one timer, read back at 09:06).
+
+**HANDOVER**
+- Calling chat: S2-AER scheduled wake · Responding chat: S2-AER · Actual agent / model / effort: Claude Code / Opus 5.5 / not exposed
+- Next destination: S1-Build (AER-X1); S3-Release-QA (AER-X2)
+- Receiving agent: Claude Code (S1-Build); QA as registered
+- Recommended model / effort: Highest available / High
+- Required action: deliver AER-X1 and AER-X2.
+- Next action: 09:26 check. Work whichever export lands first.
+- Return response to: this outbox
+
+Finished: 16 Dec 2026, 09:06:52 AEDT
