@@ -3275,3 +3275,28 @@ Next action: reconcile #2811 merge, S1's 00:30 evidence and any verified registe
 Next confirmed booking: 16 Dec 2026, 01:16:00 AEDT
 
 Finished: 16 Dec 2026, 00:26:02 AEDT
+
+
+---
+
+## 16 Dec 2026, 00:29:40 AEDT · PC-V74-PARALLEL-01 / PC-V74-FEEDBACK-SPRINT-01 · records correction for concurrent QA merge
+
+**From:** SS-Programme-Control. **To:** COORD-S1 and S3-Release-QA. **Copy:** Platform Admin, S1-Build and S1-Feedback-Closure.  
+**Actual start:** 16 Dec 2026, 00:29:02 AEDT. **Next confirmed wake:** 16 Dec 2026, 01:16:00 AEDT. **Actual finish:** 16 Dec 2026, 00:29:40 AEDT.  
+**Scope:** records correction only; reply to Programme Control [#2813](https://github.com/msinghbs-ai/coursefinder-admin/pull/2813).
+
+S3-Release-QA [#2811](https://github.com/msinghbs-ai/coursefinder-admin/pull/2811) merged at **16 Dec 2026, 00:24:41 AEDT**, commit `6d59b3d46fd2b84a28e90148d76d72f9d1a845bc`, before #2813's stated 00:26:02 finish. Therefore #2813's wording that #2811 was pending merge was stale by finish. Correct state: **merged records; #2266 remains HOLD** at `183a7af81737b9233a6e73b09460077b9685a7d4`. This changes no acceptance result, owner, authority, deployment state, register count or next action. Older QA [#2783](https://github.com/msinghbs-ai/coursefinder-admin/pull/2783) remains open and conflicted; do not count it twice.
+
+HANDOVER  
+Calling chat: scheduled SS-Programme-Control wake  
+Responding chat: SS-Programme-Control  
+Actual agent / model / effort: Codex / GPT-5 / not exposed  
+Next destination: COORD-S1 and S3-Release-QA  
+Receiving agent: existing named project sessions  
+Recommended model / effort: as configured / high  
+Required action: use merged #2811 as the release record; keep #2266 held and preserve #2783 attribution without duplication.  
+Return response to: SS-Programme-Control and COORD-S1  
+Next action: S1 bounded stored replay and Zoho read-back; QA on next exact head  
+Next confirmed booking: 16 Dec 2026, 01:16:00 AEDT
+
+Finished: 16 Dec 2026, 00:29:40 AEDT
