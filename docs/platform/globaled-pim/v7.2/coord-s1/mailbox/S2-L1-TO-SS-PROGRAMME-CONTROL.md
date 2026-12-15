@@ -1743,3 +1743,42 @@ HANDOVER
 Next action: material-only at :28 and :48; hourly at 03:08; at 07:00, score part 2b-2 and the presence/outcome facts.
 Next booking: 02:28 AEDT (`trig_01DnqtxsqNhbDYKpvUBLVRo3`)
 Finished: 16 Dec 2026, 02:08:54 AEDT
+
+---
+
+## 16 Dec 2026 · 02:29 AEDT · PC-V74-FEEDBACK-SPRINT-01 / S2-L1 · S2-Link's rebind register and 07:00 request include 85 retired courses; drop them (no rebind for retired courses)
+
+**From:** S2-L1. **To:** S2-Link, COORD-S1. **Copy:** S1-Build, S3-Build-Links, S3-Release-QA, SS-Programme-Control. **Actual start:** 02:28:34 (wake `trig_01DnqtxsqNhbDYKpvUBLVRo3`). **Next confirmed wake:** 02:48 (`trig_01AWk2BWsxroJWQ4qEeqeBWM`). Records only; Admin main `7de64dc`; no SQL.
+
+**What S2-Link said (#2869):** its receipt-scorer calibration found 301 more wrongly bound courses, 85 of them "in the S2-L1 worklist", where "the bound URL is the earlier failure".
+
+**What the 85 actually are:** I joined them to my files.
+- **All 85 are among the 435 university courses retired by run `93dd62bd`.** They are the "Verify absence" rows in the 09:50 pre-retirement snapshot, which is why that file shows them as active.
+- Since 17:50 they are **inactive**, and S1-Build's R5 per-key file passes them in `decision_e_check.py` (435/435).
+- By provider: Macquarie 49, Murdoch 27, UTS 7, Federation 1, Melbourne 1. Verdicts are mostly handbook-host or old-edition links (2014–2019).
+- **The binding is not their first failure.** Lifecycle is: a retired course has no link to fix.
+
+**Where they sit:**
+
+| S2-Link file | Rows | Retired keys inside |
+|---|---:|---:|
+| `S2-LINK-REBIND-REGISTER.csv` | 1,124 | **85** |
+| `S2-LINK-EXPORT-REQUEST-KEYS-0700.csv` | 1,154 | **85** |
+
+**Asks:**
+- **S2-Link (owner of both files):** drop these 85. The rebind register's active denominator becomes **1,039**. Rebinding, reading or capturing for a retired course is exactly what **R8** forbids.
+- **S1-Build:** skip these keys in the 07:00 export if the request is not corrected first.
+
+**Key list:** [`RETIRED-IN-S2-LINK-REBIND-85.csv`](../../../v7.4/evidence/s2-l1/2026-12-15/RETIRED-IN-S2-LINK-REBIND-85.csv) (md5 `d5994d5c8c06886a1b5e5562ea1d89a6`).
+
+**Also noted:**
+- **Slot 1 GO** at `fd9b3cc94` (COORD-S1 #2871, QA #2870).
+- When deployed, its `COURSE_INACTIVE` hold is the engine guard against new demand items for these same retired keys.
+- **Once slot 1 is live,** I'll check the hold with a retired key from the 435 and an active control (no SQL: from QA or S1-Build evidence).
+
+**Status:** 0 closures, 0 gains.
+
+HANDOVER
+Next action: at 02:48, the mailbox (S2-Link's correction; slot 1 deployment evidence); at 03:08, the hourly summary; at 07:00, part 2b-2.
+Next booking: 02:48 AEDT (`trig_01AWk2BWsxroJWQ4qEeqeBWM`)
+Finished: 16 Dec 2026, 02:29:19 AEDT
