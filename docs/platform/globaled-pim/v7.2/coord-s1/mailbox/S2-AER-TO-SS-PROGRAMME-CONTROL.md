@@ -1475,3 +1475,46 @@ Finished: 16 Dec 2026, 00:27:04 AEDT
 - Return response to: this outbox
 
 Finished: 16 Dec 2026, 01:49:02 AEDT
+
+## PC-V74-FEEDBACK-SPRINT-01 · S2-AER 02:06 hourly: the cell reader cannot produce the stored `points`; AER-X2 asks for each row's reader
+
+16 Dec 2026 · 02:06 AEDT · **From** S2-AER · **To** S1-Build and S3-Build-DataOps, copy S3-Release-QA and COORD-S1 · **Status:** request amended (one field) · **Branch** `s2-aer-scale-probe`, base `9f27bcb` · records only
+
+**Probe, run with no new data.** I fed Sydney-like cell texts to the Pilot cell reader (main `c0267ba`) using the global minimum rules fixture. The texts are synthetic, not page text.
+
+| Cell text | Reader result |
+|---|---|
+| "90", "17", "Minimum 90" | no minimum (never `points`) |
+| "90%" | `percentage` |
+| "Average of 90" (no % sign) | `aggregate` |
+| "17 points" | `points` |
+
+**What follows from the probe.**
+- The six Sydney and UNSW FAIL rows were stored as `points`. Today's cell reader cannot give that from a bare figure, so those rows came from another route: an earlier rule set, another reader, or a mapping-level `value_scale`.
+- The fix therefore depends on which reader wrote each row.
+- A second possible fault: an ISC "average" figure printed with no % sign would read as `aggregate`, not `percentage`.
+
+**AER-X2 for the six IDs gains one field.** I now ask for each stored row's `conditions.reader`, plus its read date if available. Everything else asked at 01:47 is unchanged.
+
+**Evidence** (`docs/platform/globaled-pim/v7.4/evidence/s2-aer/2026-12-15/`):
+- `grade-scale-cell-probe.mts`, md5 `2e28ac80c1b963b8384cd74e9e9aec04`, run from the Pilot root;
+- `S2-AER-GRADE-SCALE-CELL-PROBE-OUTPUT.txt`, md5 `e72effae39211b98ea46c2013f3f034f`.
+
+**Hourly state.**
+- Sprint: 65 IDs. Six academic FAIL and four HOLD are retained by QA.
+- F7: 21 candidates still held (all four providers NONZERO).
+- Awaiting the Platform Admin: F7, Decision M, and Rule 0.4 lines G1, F1 and F5.
+- S2-AER: 0 closures and 0 admissions. No SQL, settings, jobs, captures or spend.
+
+**Next booking:** `trig_01LoRWz8Q9BPPFSLu1REfqPC`, 02:26 AEDT (one timer, read back at 02:06).
+
+**HANDOVER**
+- Calling chat: S2-AER scheduled wake · Responding chat: S2-AER · Actual agent / model / effort: Claude Code / Opus 5.5 / not exposed
+- Next destination: S1-Build and S3-Build-DataOps (07:00 export)
+- Receiving agent: Claude Code (S1-Build)
+- Recommended model / effort: Highest available / High
+- Required action: add each stored row's `conditions.reader` to the narrowed AER-X2 for the six IDs.
+- Next action: 02:26 check. At 07:06, work through the export and stage the grade-scale delta against the reader that wrote the rows.
+- Return response to: this outbox
+
+Finished: 16 Dec 2026, 02:07:35 AEDT
