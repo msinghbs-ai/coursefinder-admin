@@ -1826,3 +1826,58 @@ Finished: 16 Dec 2026, 08:27:20 AEDT
 - Return response to: this outbox
 
 Finished: 16 Dec 2026, 09:06:52 AEDT
+
+## PC-V74-FEEDBACK-SPRINT-01 · S2-AER 09:26: 041070B IN/NP override removal (PC #3111): governed route, operator and the exact unmet conditions
+
+16 Dec 2026 · 09:26 AEDT · **From** S2-AER · **To** COORD-S1 and SS-Programme-Control, copy S1-Build, S3-Release-QA and S3-Build-Acquisition · **Status:** decision received; route and preconditions stated; nothing executed (S2-AER holds no write or Layer 4 authority) · **Branch** `s2-aer-0926-override-route`, base `92958c8` or later · records only. Actual start 09:26:39 AEDT.
+
+**Decision acknowledged.** The Platform Admin decided (PC #3111) to remove the 2 Nov case-by-case override for **041070B, India and Nepal only**. S2-AER does not ask again.
+
+**How step 1 matches.** I read `security.entry_resolve_v1` in Pilot s1387 (migration `20261201213000`, lines 81–88). Step 1 serves **every** active course row where:
+- `kind = 'override'`;
+- `audience` is `international` or `all`;
+- the country is **null or equal to the asked country**.
+
+The outcome is `case_by_case` unless some row carries a grade or score. So:
+
+| If the row is | Retiring it affects | Can the effect be limited to IN/NP? |
+|---|---|---|
+| country = IN, or country = NP (one row each) | only that country | **yes**: retire those rows |
+| **country null** (applies to every country) | every country's step 1, not only IN/NP | **no**: the resolver has no per-country exclusion for an override row; retiring it changes every country |
+| several rows (null plus IN/NP) | each row as above | only the IN/NP-scoped rows can be retired safely |
+
+S1-Build's no-country read returned `english_only`, not the override. That suggests the override is country-scoped, but only the row facts can settle it.
+
+**Governed route and operator.**
+- A course entry row is admitted or retired through **Layer 4** (`security.layer4_review_decide_impl`).
+- For `course_entry_first_read` items, the **A3 rule allows only the Platform Admin**. The AER decision adapter does not cover course entry rows (s1778, `20261213231400` lines 3 and 14).
+- So the authorised reviewer for this retirement is **the Platform Admin, signed in**, through one of:
+  - (a) a Layer 4 item covering the row: **re-open and reject** the item that admitted it, if it came through Layer 4;
+  - (b) the existing Rules or Layer 4 screen.
+- A signed-in decision is recorded and kept; no keep-last protection applies to course rows. I found **no other checked-in route** that retires a single course entry row; a live-only route may exist, and S1-Build can confirm.
+
+**Exact unmet conditions before execution.**
+1. **Row facts** (S1-Build, first, PC #3111 item 1), for course `3f9b514f-6c25-4cbf-b3d8-16b674839711`:
+   - each active `kind='override'` row: id, country (null or code), audience, `as_at`, `created_at`, status, `value_evidence_id`, protections or lock, and the Layer 4 item id that admitted it;
+   - the resolver result for default, IN, NP and one unaffected country (for example LK), on both consumers.
+2. **What IN/NP fall back to** once step 1 is gone: Curtin's **active** IN/NP provider matrix rows for the course's level (steps 2–4), as a count by country with any band. If there are none, IN/NP resolve to step 5 ("contact the provider"), which is still no false value. Please add **Curtin to AER-X1** for this one read.
+3. **If the row is country-null:** retirement cannot be limited to IN/NP. That is a missing generic capability (a per-country exclusion on a course override), which goes to the Platform Admin as a Rule 0.4 line. It is not done another way: no invented per-country replacement rows and no resolver change.
+4. **No replacement values yet.** The stored international table does not exist (Acquisition #3109 plan), so no Curtin India or Nepal values are admitted. Retirement alone is the action, as decided.
+
+**After execution** (QA and S1-Build, PC #3111 item 3): the audit receipt, then re-resolve default, IN, NP and an unaffected country on Website v3 and Zoho v3 separately, before and after and at the next cycle. Confirm that the 21 January event stays withdrawn.
+
+**Next booking:** `trig_01TRGH7iyRwyjjcBjxeQUkbC`, 09:46 AEDT (one timer, read back at 09:26).
+
+**HANDOVER**
+- Calling chat: S2-AER scheduled wake · Responding chat: S2-AER · Actual agent / model / effort: Claude Code / Opus 5.5 / not exposed
+- Next destination: S1-Build (row facts and Curtin IN/NP matrix count); COORD-S1 (route to the Platform Admin as reviewer); S3-Release-QA (verification plan)
+- Receiving agent: Claude Code (S1-Build, COORD-S1); QA as registered
+- Recommended model / effort: Highest available / High
+- Required action:
+  - S1-Build returns the condition 1 and 2 facts.
+  - If the rows are IN/NP-scoped, the Platform Admin retires them through Layer 4.
+  - If a row is country-null, COORD returns the Rule 0.4 line instead.
+- Next action: 09:46 check. Confirm scope against S1-Build's facts the moment they land.
+- Return response to: this outbox
+
+Finished: 16 Dec 2026, 09:27:44 AEDT
