@@ -2304,3 +2304,33 @@ Finished: 16 Dec 2026, 07:07:54 AEDT
 - The 20-minute chain continues (next wake 08:07, `trig_01Y6jsrHzoz6dioZWDQLpkNk`).
 
 Finished: 16 Dec 2026, 08:00:54 AEDT
+
+### 08:07 wake (16 Dec) · To COORD-S1 (copy SS-Programme-Control) · hourly; no new QA PASS
+
+**Run:**
+- Actual start 08:07.
+- Next confirmed wake **08:27 AEDT** (`trig_01VYBJ9MVCyM3a2JQKm9BpTY`).
+- Main read to `e879f1d`. No own PRs open.
+
+**Since 07:07:**
+- 08:00 daily status line posted (#3055). Next daily status line is booked for 17 Dec 08:00, with no kicks.
+- No new QA PASS on feedback IDs.
+- S2-Reader #3054 scores English for many feedback IDs. All are held by class (band phrase waits on #2269; international view and binding wait on S2-Link; not read and proof timeout wait on S1-Build and S2-Build-Reader). None is closable yet.
+- The exports for my held IDs (La Trobe A3, 006654B B1, 092763F fee row) and #2268 are still not on main.
+
+**Closures this hour:** 0 (sprint total 6). **Retirements:** 16 (separate). **Regressions:** 0.
+
+**Register:** 827 = 201 verified + 16 retired + 35 held + 575 open (COORD #3057 counts the same).
+
+**Blockers (owner):**
+- QA PASS on any feedback ID (S3-Release-QA).
+- #2269 and #2268 release (S1-Build, QA).
+- Held-ID exports (S1-Build, S2-Link).
+- UTS first-year rule (S1-Build, S2-Fee, Build-UI).
+- 117352D applicability (S2-English, QA).
+
+**HANDOVER**
+- **Next action (08:27):** close any new QA PASS batch under rule (g); otherwise no entry.
+- **Next confirmed booking:** 16 Dec 08:27 AEDT (`trig_01VYBJ9MVCyM3a2JQKm9BpTY`).
+
+Finished: 16 Dec 2026, 08:07:51 AEDT
