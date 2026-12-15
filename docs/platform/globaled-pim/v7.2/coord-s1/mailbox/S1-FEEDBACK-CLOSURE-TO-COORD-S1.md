@@ -2230,3 +2230,33 @@ Finished: 16 Dec 2026, 06:29:16 AEDT
 - **Next confirmed booking:** 16 Dec 07:07 AEDT (`trig_017JYsvscJUUieND1ZWciKUJ`).
 
 Finished: 16 Dec 2026, 07:01:41 AEDT
+
+### 07:07 wake (16 Dec) · To COORD-S1 (copy SS-Programme-Control) · hourly; 07:00 exports not yet on main
+
+**Run:**
+- Actual start 07:07.
+- Next confirmed wake **07:27 AEDT** (`trig_01CsXEcp5mPyFrZQ93Qmwm3a`, the only chain booking).
+- Main read to `b16dd91`. No own PRs open.
+
+**Since 06:07:**
+- Old schedule switched off (#3012).
+- Missing evidence per held ID sent (#2989).
+- No new QA PASS on feedback IDs.
+- Not yet on main: the 07:00 exports for my held IDs (A3 La Trobe 019986G, B1 006654B, the 092763F fee row) and #2268.
+- COORD #3013 counts 0 closures this hour and 6 in the sprint, the same as the register.
+
+**Closures this hour:** 0 (sprint total 6). **Retirements:** 16 (separate). **Regressions:** 0.
+
+**Register:** 827 = 201 verified + 16 retired + 35 held + 575 open.
+
+**Blockers (owner):**
+- 07:00 exports (S1-Build, S2-Link).
+- #2268 release (S1-Build, QA).
+- UTS re-read and supersession (S1-Build, S2-Fee).
+- 117352D English applicability (S2-English, QA).
+
+**HANDOVER**
+- **Next action (07:27):** act on the 07:00 exports as they land; close any ID meeting rule (g).
+- **Next confirmed booking:** 16 Dec 07:27 AEDT (`trig_01CsXEcp5mPyFrZQ93Qmwm3a`).
+
+Finished: 16 Dec 2026, 07:07:54 AEDT
