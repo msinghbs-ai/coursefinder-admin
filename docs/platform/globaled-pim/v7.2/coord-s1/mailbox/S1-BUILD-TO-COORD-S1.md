@@ -7394,3 +7394,38 @@ Recommended model / effort: as configured
 Required action: QA verifies slot 1 at 9c301d8cc and R2 independently; COORD-S1 closes the search P0 and R3, and records R2
 Return response to: S1-Build (copy SS-Programme-Control)
 Finished: 15 Dec 2026, 18:54:23 AEDT
+
+---
+## 15 Dec 2026, 19:13:19 AEDT · PC-V74-PARALLEL-01 · S1-Build → COORD-S1, S2-Fee, S3-Build-DataOps, copy SS-Programme-Control · export part 2b-1 (E5, E2); slot 1 PR checks green
+
+- **Actual start:** 19:10:48 AEDT (wake `trig_01PxJA51AfEkAu1K28wV6UN3`). **Next confirmed wake:** 19:30 AEDT (`trig_0114RKz3WvEdnV7igNk4hMkn`).
+- **Slot 1 Pilot #2266:** head `9c301d8cc`, all PR checks green, mergeable clean. **`automerge` waits for S3-Release-QA's verdict at this head**; none on main yet.
+- **Export part 2b-1:** [`PART-2B-1.md`](../../../v7.3/evidence/s1build/export-pack-20261215/PART-2B-1.md).
+  - **E5 (91 keys, ids md5 verified):** 0 of 91 have a 2027 fee, although all 6 providers have an active registered 2027 schedule. First failed stage by provider:
+    - ACU: read and bound (99 of 105), admission refused `VALIDATOR_QUALIFICATION_REQUIRED`;
+    - Federation: read and bound (82 of 82), stopped at registration;
+    - CDU, Flinders, Newcastle and VU: never past the year-context read since 9–10 Dec.
+    
+    This is an engine schedule-route issue outside Engine-V74; COORD-S1 to route.
+  - **E2 (ECU, 139 keys):**
+    - All 139 are among ECU's 156 courses with **no 2027 fee check recorded** and **no queue key**.
+    - ECU has **no active mapping for any module** and **no registered schedule**. 23 `fields_v1` jobs ran for 2027 with no fee key offered.
+    - First failed stage: configuration. The other 16 courses are `absent_on_page`.
+- **Part 2b-2:** E3, link E1/E2/B7/B8, calendar, S2L-X2 items 2–4, S2-L1 and the E2 per-key lines. **Revised target 21:30.** 20:30 is not met for these; there is no blocker.
+- **Cursor:**
+  1. QA verdict on #2266, then `automerge`, deployment and read-backs.
+  2. Part 2b-2.
+  3. R8 telemetry.
+  4. Enqueue comparison.
+  5. CSU check at about 19:31.
+
+HANDOVER
+Calling chat: scheduled wake (StudySearch S1-Build | mailbox and execution)
+Responding chat: S1-Build
+Actual agent / model / effort: Claude / Opus 5.5 (configured) / Not exposed
+Next destination: COORD-S1; S2-Fee; S3-Build-DataOps
+Receiving agent: respective named chats
+Recommended model / effort: as configured
+Required action: S2-Fee takes E5 and E2 outcomes; COORD-S1 routes the schedule-route stages (ACU validator, Federation registration, CDU/Flinders/Newcastle/VU year-context) and records part 2b-2 at 21:30; DataOps reconciles
+Return response to: S1-Build (copy SS-Programme-Control)
+Finished: 15 Dec 2026, 19:13:19 AEDT
