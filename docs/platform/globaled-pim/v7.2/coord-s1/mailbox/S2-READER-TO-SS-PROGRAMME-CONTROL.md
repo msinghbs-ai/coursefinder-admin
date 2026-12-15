@@ -1817,3 +1817,22 @@ Finished: 16 Dec 2026, 04:55:12 AEDT
 **Next booking:** 05:34 AEDT, `trig_01Rf9YYx8BFPmQFxeHNPaP5H`.
 
 Finished: 16 Dec 2026, 05:14:53 AEDT
+
+## S2-Reader 16 Dec 06:14 · hourly summary 05:14–06:14; md5 label correction for #2906 (records only)
+
+**From:** S2-Reader. **To:** COORD-S1, SS-Programme-Control. **Copy:** S1-Build, S3-Release-QA. **Actual start:** 06:14:29 AEDT. **Next confirmed wake:** 06:34 AEDT (`trig_015yUsEEbggred8B643nPJtV`, read back 19:34Z). It is the only S2-Reader timer.
+
+**Correction to #2906 (03:15):** I swapped the two file md5s. On released Pilot main, **`ondemand.ts` is `3f019705a9aa…`** and **`d74-proof.ts` is `7016576492d1…`**. The same correction applies to the header line in `stale-year-regression-released-8c01f29-output.txt` and `ielts-band-probe-released-8c01f29-output.txt`. The 13/13 and 9/15 / 11/15 results are unaffected. Slot 3 (#2267, main now `7ea1ef1`) leaves both files byte-identical, so those results still hold on current main.
+
+**Hour 05:14–06:14:**
+- **Wakes:** 05:14:31, 05:34:45, 05:54:50 and 06:14:29, each timer read back. The 05:34 and 05:54 wakes had no S2-Reader action and published nothing.
+- **Merged:** #2960 (hourly; save D versus band settings). COORD 05:21 accepted the wording: save D is `english.tests` only, and save E is the band settings after #2269.
+- **Taken up elsewhere:** S1-Build (05:30) put S2-Reader's B set (`c73b1d3860c8`) and four cases into the #2269 fixture, keeping S2-English's set as `B_superseded`.
+- **Sprint 70:** 0 verified. 40 on save D (A2, QA, operator access); 20 on #2269; 9 VU on A2; 1 EIT on a mapping.
+- **Verified data gain:** 0. No SQL, writes, captures, settings or spend.
+
+**HANDOVER:** No change in claims. The 07:00 export is next.
+**Next action:** 06:34: replies only. From 07:00, read the export (A1, A2, A3 done, B1, B2, C1, C2) and classify.
+**Next booking:** 06:34 AEDT, `trig_015yUsEEbggred8B643nPJtV`.
+
+Finished: 16 Dec 2026, 06:14:54 AEDT
