@@ -1,0 +1,15 @@
+cricos,evidence_id,sha256,source_url,own_host,audience,printed_year,amount,currency,period_label,amount_line,cricos_on_document,expected
+ZZZZZZZ,SYNTHETIC-01,aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa,synthetic,true,international,2027,40000,AUD,year,SYNTHETIC $40000 2027,true,NOT_IN_WORKLIST
+001014G,,aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa,synthetic,true,international,2027,40000,AUD,year,SYNTHETIC $40000 2027,true,NO_EVIDENCE
+001023G,SYNTHETIC-03,aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa,synthetic,false,international,2027,40000,AUD,year,SYNTHETIC $40000 2027,true,NOT_OWN_HOST
+001051C,SYNTHETIC-04,aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa,synthetic,true,international,2027,40000,AUD,year,SYNTHETIC $40000 2027,false,NO_CRICOS
+008927K,SYNTHETIC-05,aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa,synthetic,true,domestic,2027,40000,AUD,year,SYNTHETIC $40000 2027,true,NOT_INTERNATIONAL
+008976A,SYNTHETIC-06,aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa,synthetic,true,international,2027,40000,USD,year,SYNTHETIC $40000 2027,true,NOT_AUD
+0100678,SYNTHETIC-07,aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa,synthetic,true,international,2027,40000,AUD,year,SYNTHETIC $41000 2027,true,AMOUNT_NOT_QUOTED
+028106D,SYNTHETIC-08,aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa,synthetic,true,international,,40000,AUD,year,SYNTHETIC $40000,true,YEAR_UNPRINTED
+037084G,SYNTHETIC-09,aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa,synthetic,true,international,2027,40000,AUD,,SYNTHETIC $40000 2027,true,PERIOD_UNPRINTED
+066586A,SYNTHETIC-10,aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa,synthetic,true,international,2027,120000,AUD,total,"SYNTHETIC $120,000 2027",true,TOTAL_NOT_ANNUAL
+070978F,SYNTHETIC-11,aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa,synthetic,true,international,2027,4000,AUD,unit,SYNTHETIC $4000 per unit 2027,true,PER_PERIOD_AS_PRINTED
+079181D,SYNTHETIC-12,aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa,synthetic,true,international,2027,40000.50,AUD,annual,SYNTHETIC $40000.50 2027,true,CANDIDATE_2027
+079506K,SYNTHETIC-13,aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa,synthetic,true,international,2026,38000,AUD,year,"SYNTHETIC $38,000 2026",true,CANDIDATE_2026_FILL
+084048M,SYNTHETIC-14,aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa,synthetic,true,international,2025,36000,AUD,year,SYNTHETIC $36000 2025,true,OTHER_YEAR
