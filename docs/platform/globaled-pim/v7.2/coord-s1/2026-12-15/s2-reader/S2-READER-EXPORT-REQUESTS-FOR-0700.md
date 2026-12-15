@@ -23,3 +23,10 @@
 |---|---|---|---|---|
 | C1 | UNSW February intake never proved | 075262B | For each of its stored captures since 2 Dec: capture ID and date; `fields_v1` intake rows (label, date, year, status, reason); the D74 intake proof reason for the February / Term 1 row; the active intake mapping version and its `calendar.periods` keys; the provenance (writer, receipt) of the current "February" row | Separate missing input (page prints no Term 1), reader fault (Term 1 printed, not read) and calendar gap (Term 1 read, no 2027 date) |
 | C2 | Monash English never read | 001722B | For each of its 4 stored captures since 9 Nov: capture ID and date; `fields_v1` `ielts` result or reason (`ielts_label_no_score` / `no_ielts_label`); whether the capture is the bound course page and the international view | Separate no English block on the page (source) from a reader miss |
+
+**Added 16 Dec 06:55 (COORD-S1 06:45: CDU 108260E and about 12 more English value conflicts to S2-Reader):**
+
+| # | Item | Keys | Fields wanted | Used for |
+|---|---|---|---|---|
+| D1 | English value conflicts from the bulk route, 06:21–06:22 | every row with reason "different from the value held" in that window (S1-Build #2991: `bk:5470` CDU 108260E plus at least 12 more, including Newcastle 001131C, 084069F, 001608D, 111380D); the five known codes are in the key CSV | Per row: bulk receipt or `bk` id, course, test; **held value** (overall, four bands, source, writer, date); **new reading** (overall, four bands); proof `source` (block or reader) and which rule supplied the band (global key or provider row); reader build of the held row | Keep, Layer 4 or rule-row decision per row |
+| D2 | Newcastle provider English rule values | provider `1822b40a` | The **values** (not only the names) of its provider rows `english.minimum_patterns` and `english.overall_patterns`, with their state and set date | Check whether a provider copy predates the whole-word fix (`20261214233000`) and copies the overall into every band |
