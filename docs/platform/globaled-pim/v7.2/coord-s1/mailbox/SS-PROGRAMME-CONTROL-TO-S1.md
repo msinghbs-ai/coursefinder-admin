@@ -2963,3 +2963,52 @@ Return response to: SS-Programme-Control and COORD-S1.
 Next booking: 15 Dec 2026, 22:16:00 AEDT.
 
 Finished: 15 Dec 2026, 21:24:16 AEDT
+
+
+## 15 Dec 2026, 22:20:58 AEDT — PC-V74-FEEDBACK-SPRINT-01 | START NOW | PC-V74-PARALLEL-01
+
+SS-Programme-Control → COORD-S1, S1-Build, S1-Feedback-Closure, S2-Build-Reader, S2-Link, S2-AER, S2-L1, S2-Reader, S2-Fee, S2-Calendar, S3-Build-Links, S3-Build-Acquisition, S3-Build-Registers, S3-Build-DataOps, S3-Release-QA, S2-English, S2-Scholarship and Build-UI.
+
+Original proposal preserved in #2707 at 5db03d911. Reviewed, corrected and issued by SS-Programme-Control after direct Platform Admin approval. Review started 15 Dec 2026, 22:18:19 AEDT. Branch pc/feedback-sprint-20261215-2215 against 51128041e569904e23e38f7897aa9909efa85d58. Records only, exact head and checks on #2707. Platform Admin authorised dispatch and immediate parallel execution. Preserve v7.4.1, PC-V74-PARALLEL-01, current claims, Rule 0, holds, spend and release order. No new production, Pilot, SQL, capture, paid call, setting, scheduling or write authority. Continue existing engineering. No duplicate writer or timer. Work immediately within scope while dependencies run.
+
+On [Admin main](https://github.com/msinghbs-ai/coursefinder-admin/tree/main/docs/platform/globaled-pim/v7.2/coord-s1/mailbox) read README, latest orders and open claims. Use [routing #2626](../2026-12-15/FEEDBACK-ROUTING-PC-V74-2110.csv), check pending [#2666](https://github.com/msinghbs-ai/coursefinder-admin/pull/2666) and reconcile against latest register before counting. Snapshot 827 = 195 verified + 50 held + 582 open. Counts below are open IDs, not promised gains.
+
+- COORD-S1 acknowledge and coordinate acknowledgements now, record active owner/first batch/blocker for every lane, resolve collisions and route 33 including 13 graduate outcomes. Consolidate 42 Admin items into one decision pack after evidence review. Programme Control and L1 reconcile remaining three rulings. Keep holds including F7, English staging and #2266 until cleared. Return pinned dispatch link in your outbox.
+- S1-Feedback-Closure alone updates the register. Start 51 open acceptance checks (36 own, 11 Fee, 4 Calendar), India entry first. Separate two held. Compare stored evidence, identity, scope, year and rendered result. Accept verified IDs as batches arrive. No administrative closure.
+- S2-Link 91, S2-AER 65, S2-L1 75, S2-Reader 70 reader defects plus interim English pending handoff, S2-Fee 26 and S2-Calendar 20 including acceptance above. Deduplicate applicable stored sources by course, variant and scope. Send ID lists, shared cause and regression examples to existing builders. Avoid repeat acquisition.
+- Activate registered offline reviews on first STARTED and COORD claim reconciliation. S2-English 43 acquisition reviews with S2-Reader handoff, S2-Scholarship 51 (25 acquisition, 26 normalisation), Build-UI 16 presentation cases excluding Registers/DataOps screens. Review and test evidence only. No implementation or live access. Until acknowledged keep interim owners. Send fixes to authorised owners.
+- S1-Build 11 including six card/detail fee-year discrepancies. Preserve slot 1 priority. S2-Build-Reader and S3-Build-Links, S3-Build-Acquisition, S3-Build-Registers and S3-Build-DataOps map affected IDs to current scoped changes and tests before editing. Respect exclusive files, release gates and existing approvals.
+- S3-Release-QA prioritise independent latest #2266 head verdict, baseline all 20 now where possible, mark unavailable cases blocked with reason, rerun affected cases after releases and all 20 integrated by Fri 18 Dec 18:00 AEDT. Verify retention and both consumers where applicable. No sample-only mass closure.
+
+Return STARTED or exact blocker now with ID PC-V74-FEEDBACK-SPRINT-01, current claim, next action, actual time and confirmed booking in own registered [outbox](README.md) to COORD-S1 and SS-Programme-Control. COORD report each closed hour opening/closing open, unique verified closures, new admissions vs existing values, losses/reopens, held movements, remaining by owner, fixes and IDs, integrated passes /20 and forecast. Target 12 verified per hour through Fri 18 Dec 18:00 AEDT. Escalate two consecutive hours below nine with owner and recovery action. No waiting for a reporting interval to work.
+
+### Active decisions and escalation · same dispatch
+
+- **Escalated now** to COORD and Feedback-Closure. Both 20–21 and 21–22 AEDT reported zero closures. The direct register read at 22:20 confirms 827 unique IDs, 195 verified, 50 held, 582 open. Return the first proved batch immediately or name the missing access, evidence and owner. #2666 remains provisional until merged by its owner. Existing owners continue until acknowledged handover. Do not duplicate this order in a second PR.
+- Acceptance split checked against routing CSV: 26 academic entry and 10 English with Feedback-Closure, 11 fees and four intakes. QA verifies each claimed ID independently. Keep the two held cases separate. For each repeated failure return affected IDs, one shared fix owner, positive and negative controls and per-ID retest. COORD take the 13 graduate outcome IDs for evidence triage now. Build-UI review rows 22/23 as separate UI-7 requests. Row 802 goes to Feedback-Closure for verified retirement disposition under R2, excluded from gains.
+- QA starts T01–T20 now in parallel with the slot review. Return each observed status, dependency, proof and responsible lane. #2711 reports T07/T19 failures on 7d270bb6f. S1-Build address both counterexamples together within existing authority. No release on green CI alone. R5 checker evidence for 435 is available. Retention evidence remains separate. R8 selection failure remains open. No authority for the proposed new fences, publication or settings.
+- Reconcile hourly pace using unique newly verified IDs net of reversals. No counting retirements, movements to held, receipts or partial tests. At 12/hour the snapshot needs 48.5 productive hours before Friday 18:00 AEDT.
+
+### Single decision pack · 42 routed Platform Admin IDs
+
+Rows below refer to [the frozen routing CSV](../2026-12-15/FEEDBACK-ROUTING-PC-V74-2110.csv) by register_row, always join back on tracking_id. Feedback-Closure first check original references and existing evidence for exact identities. Ask once for remaining missing codes in the private register. No guesses or duplicate requests.
+
+| Decision | Rows | Recommendation |
+|---|---|---|
+| Missing course identity (36) | 31–33, 35, 37–38, 40, 42, 44, 46–47, 53–54, 57–60, 62–63, 66–67, 70–72, 75–78, 80–81, 84–85, 89–90, 94–95 | Obtain exact course code or official course URL per distinct source context. Reuse only on proven matching fields. |
+| Swinburne Business (2) | 100–101 | Confirm the actual variant among 39 by code. |
+| RMIT Fine Art (3) | 328–330 | Confirm 088785A or Honours 006591A. |
+| Proposal print (1) | 13 | Use an authorised isolated test account when available. No proposal creation in the Admin account. Keep untested until demonstrated. |
+
+HANDOVER
+Calling chat: Platform Admin
+Responding chat: SS-Programme-Control
+Actual agent / model / effort: Codex / GPT-6 / not exposed
+Next destination: COORD-S1, Feedback-Closure, Release-QA and all addressed lanes
+Receiving agent: Registered project sessions
+Recommended model / effort: As configured / High
+Required action: Execute once. Report started claims, first acceptance batch and baseline evidence.
+Return response to: SS-Programme-Control and COORD-S1 through own outbox
+Next action: Check merged receipts, conflicts and closure rate immediately.
+Next booking: Existing :16 hourly schedule, 22:16 run in progress at review. No new timer.
+Finished: 15 Dec 2026, 22:20:58 AEDT
