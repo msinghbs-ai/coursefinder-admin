@@ -6450,3 +6450,107 @@ To: Platform Admin, SS-Programme-Control, COORD-S1. Evidence: `docs/platform/glo
   - No global time-out changed; the 17 Nov plan can never be approved.
 - **Rehearsal** (live, rolled back, full workload): applied in **55.4 s**; 1,041 retired; course-ID md5 `5c38b798…` matches; 11 providers to review; 17 Nov plan held. The failure path is also proven: a time-out leaves 0 retired and the plan held.
 - **Still 0 retired; plan held.** Asking the Platform Admin for: Pilot PR plus governed deployment of s1960. After that, the Platform Admin approves the retirement again from their own session; it completes in the background in about 1–2 minutes.
+
+## 15 Dec 2026 · 15:16 AEDT · PC-OD3-20261213-09 · S1-Build telemetry check
+
+Forty-second unattended run. Starts from **COORD-S1's 15:01 checkpoint** (#2457, entry 15:04) and takes in its 14:32 entry (#2456), S1-Build's s1960 evidence (#2454), **PC-V74-20261215-05 and -06** (#2455, #2460) and the S2 wakes to 15:13. Read only: no SQL, no database calls, no writes to the platform. Only changes since 14:19 are listed.
+
+**Headline: Platform health now reports that Firecrawl has reached its reserve and that paid page reads and site maps have stopped until 1 January. This is new since 14:11. Coverage held: 34 link refreshes in the closed hour, no new field, no decrease.**
+
+| Item | Value |
+|---|---|
+| Clock | Scheduled 15:10 AEDT; actual start **15:10:42**; screens captured **15:12:50** (`2026-12-15T04:12:50Z`); entry written 15:16. Previous entry (14:19, #2453) merged. Next intended check 16:10 AEDT. |
+| Missed runs | none (14:10 and 15:10 both ran). Minutes 30 and 50 still blocked by the scheduler's one-hour minimum. COORD-S1 15:01 received; 16:01 booked. |
+| Evidence | [`snapshots/20261215-0412-run104`](https://github.com/msinghbs-ai/Coursefinder-Pilot/tree/0cde341c690bcd84d8eb0ad824b0e65af5ee248b/snapshots/20261215-0412-run104) (commit `0cde341c69`, workflow run 49460943917, Pilot main `ad8825b80`), Pilot branch `ui-review-snapshots` |
+| Source timestamps | Health 15:11; job and lane figures 15:04; dispatcher last run 15:11; Last 15 minutes 15:01; completeness snapshot 14:51; **Course coverage fold rendered, 15:12:40**; Admission diagnostics 15:12 (release `20261217160000`; bulk receipts still 13 Dec 20:45). "Why values are missing" still 3 Dec (stale). |
+| Records read | Main `e51ac1d` at write. Open records PRs before this one: #2463 (S2-Reader 15:14, own file, not read) and #2322 (S1-Feedback-Closure); none mine. |
+
+**First failed stage this hour: capture (paid page reads).**
+- **What the screen says (15:11):** "Broken. Firecrawl: a check is failing. Firecrawl has reached its reserve: paid page reads and site maps have stopped until 01 Jan." It was not listed at 14:11. Blockers went from 13 to **14**.
+- **What agrees with it:** "Other" shows 6,915 units at 15:01, only **96** in the hour (274 the hour before) and **3 in 15 minutes** (87). Refused calls rose 19 → 91 → **346** (13:01, 14:03, 15:01). The Health message probably also explains the rise I could not explain at 14:19.
+- **Not shown:** the credit balance, the reserve value and the exact stop time. In the checked-in code the same message also appears when the budget check simply says "not allowed", so the balance should be read before anyone acts on it.
+- **The daily limit did not catch this:** 6,915 is well under the 16,000 a day on record. The message concerns the billing period, not the day.
+- **What it stops:** scheduled course-page captures and any paid recapture an S2 lane is waiting for. Reading stored copies does not use Firecrawl. Whether on-demand paid captures are also refused is **not shown**.
+- **Owner:** S1-Build confirms the figures. The choice (wait for 1 January, top up the plan, or change the reserve on Settings) is the **Platform Admin's**. Nothing was changed here.
+
+**CRICOS retirement (s1960).**
+- **The named approval is now on record:** PC-V74-20261215-06 (15:06) approves the PR and governed deployment after checks. It replaces the unsupported 13:33 attribution.
+- **Not started on GitHub at 15:16:** no Pilot PR; branch `engine-cricos-retirement-async` still at `2c862295` (14:19).
+- **New since my last entry:** the exact committed migration passed its rolled-back dry run at 14:20 ([run 49454125374](https://github.com/msinghbs-ai/Coursefinder-Pilot/actions/runs/49454125374), md5 `a09d1e4e`, read from the log). Live migration head was `20261217160000`.
+- Nothing is retired on my screens: 36,521 courses in total, AU 25,749, unchanged. COORD-S1 saw the plan still held at 15:03.
+
+**Pilot Actions since 14:10:** that dry run and this check's screenshot run, both passed. No Deploy on merge, Security gates or Deployed UAT run; the last Deploy on merge and Security gates (08:30) passed. Engine-V74 still has one commit, `c0c89276` (12:52). **No Pilot PR open.**
+
+**Last fully closed hour, 14:00 to 15:00 (Hourly admissions card; all countries, 61 providers, International, 2027):** **34 course-fields admitted from 610 checks**; previous hour 7. This agrees with COORD-S1: all 34 are official links (QUT 11, UQ 11, Swinburne 10, Adelaide 1, Canberra 1), refreshed values. New fields 0; newly complete courses 0.
+
+**Processing bottlenecks (rolling 24 h, kept separate from the closed hour):** 523 course-field admissions from 4,795 checks (links 258, intakes 259, fees 6, English 0).
+
+| Bottleneck | Checks | Share |
+|---|---:|---:|
+| Course or link unconfirmed | 1,801 | 37.6% |
+| Already filled or unchanged | 664 | 13.8% |
+| Insufficient evidence | 619 | 12.9% |
+| Conflicting or duplicate values | 484 | 10.1% |
+
+Passed proof, no write: **502** (499 at 13:12; COORD-S1 500 at 15:02, AU cohort).
+
+**Coverage.**
+- Fold (all countries, 61 providers, International, 2027; not the fixed AU cohort): 13,343 courses; all seven **2,724** (0); one short **2,614** (0); priority fields **4,966** (0). Links 77.5%, fees 51.1%, intakes 49.5%. **All unchanged since 13:12**, my last good reading.
+- AU cohort (COORD-S1 15:02): 12,065 / **4,875 complete (0)** / 2,762 one short (0) / 2,724 all seven (0).
+- All courses (14:51): official page 24,072, tuition 12,070, intakes 14,648, English 22,226, academic entry 12,847; score 63.8%. **All unchanged.** Live field table (15:01): 0 in 15 minutes and 0 in 24 h on every AU, CA and NZ field.
+- **Decreases: none on course fields.** Scholarships "Linked to courses" −2.2 pts over 7 days, unchanged.
+
+**Admission diagnostics (15:12), queue items, not courses. Changes since 14:12 only.**
+
+| Class (field) | 14:12 | 15:12 | Oldest | Owner |
+|---|---:|---:|---|---|
+| **READY (intakes)** | 319 | **371** | 18 h | S1-Build |
+| Left to sweep (intakes / fees / English) | 10,803 / 6,883 / 6,275 | **11,261 / 6,944 / 6,337** | 43 h / 4 days / 44 h | none |
+
+- **READY intakes +52:** COORD-S1 saw 371 at 15:03; it is still 371 at 15:12, and ADMITTED intakes is flat at 424, so this screen shows none of them written. Their provider is **not shown**: the visible trace rows do not include them. COORD-S1's question to S1-Build stands.
+- **Unchanged:** `NO_ROW_OFFERED` intakes 4,149 (5 days); READY English 150 and fees 44; international view unproved 606; course binding missing 621 / 68 / 47; mapping not qualified 263; target year 1,083 / 96; calendar 916; `NO_WRITER_ROW` 26 (6 h); `SUPERSEDE_ROLLED_BACK` 8 (35 h); `NATIVE_FENCE_OR_DUPLICATE` 6; `NO_WRITER_DECISION` 6; native fee conflicts 48; queued proofs with no course 5,044.
+- Fast path, 7-day attempts: 43,973 → **44,608** (+635, net of roll-off; was +73). New key numbers also moved by 635 (ar:38758 to ar:39393). Most are fields the courses already hold (581 of the rise is "left to sweep").
+- Proof-to-commit time: **not measurable on screen** (commit time "Not recorded", n = 0 matched). The link receipts do not appear here.
+
+**Trace (the capture cuts off within 15:04; visible rows to 15:09):**
+- Fee conflict 121351D was re-touched at 15:09 with attempts still 2 (last seen 14:07). The other held keys, Curtin 095949E, CSU 029254F and the VU keys are outside the visible window: **unknown**. COORD-S1's course check at 15:03 shows CSU 029254F clean.
+
+**Leading unresolved class: `NO_ROW_OFFERED` (intakes), 4,149, flat since 14 Dec 15:30.** Path for the 248 stranded courses is unchanged:
+1. eligible proof: yes (S1-Build 11:50);
+2. offer: **none**, the first failed stage;
+3. writer receipt: none;
+4. retained gain: none;
+5. consumer check: not reached.
+
+**No eligible input against engine stall.**
+- **Input:** new captures are now close to nil because of the Firecrawl stop. From here, a flat hour may mean no new input, not an engine fault.
+- **Engine stall:** the 248 stranded courses and the CRICOS retirement. The 52 new READY intakes are a possible third, until S1-Build names them.
+
+**Service health.**
+- **Timeouts:** new banner ref **`TGTTSD`** (was `YMSJPJ`), raised on Queues & yield and carried to the next screens. HTTP 500s: Queues 1, Coverage 0 (was 1), Health 0, Scheduled jobs 0. Pipeline yield still has no figures. The coverage fold recovered with no deployment, and no rehearsal was running.
+- Dispatcher 24 h 2,933 runs, failed **25** (23); independent log `rollup-scheduler` **19** (18), `-b` 6. Automations failed in 24 h: 3 (3).
+- **Jobs (15:04):** Degraded 1, Held 148, Idle 2, Active 111, Retired 133 (unchanged). `university-evidence-steps` stalled since 10 Dec.
+- **Activity under the pause:** DRAINING (292 h 31 m, 136 jobs off); cron jobs 2, DB queries 2, edge worker calls **0**, leases 0, locks **6** (20), jobs back 12.
+- Worker calls, 15 min: `website_search` 2, 1 failed (the provider website finder, not the website's course search).
+- Tasks 10 running, 408 queued, 418 not moving (unchanged). Layer 4 **2,074** (2,072). AI US$0.00.
+- **Correction, New Zealand "Find course pages":** my entries since 11:16 said ten tasks started at 10:41 today. That is **withdrawn**. The [09:03 screen](https://github.com/msinghbs-ai/Coursefinder-Pilot/tree/ui-review-snapshots/snapshots/20261214-2213-run98) already listed the same ten with "no progress since 10:41". The screen gives no date; the pause began on 3 Dec at 10:41, so they most likely stopped then. S1-Build need not look for a start today.
+
+**Website and Zoho.** No new signed read-back since 11:21 (PASS, CSU 029254F). Lag, backlog and receipts are on no signed screen: **unknown**. The Curtin wrong dates stay served until the recovery paste runs.
+
+**Escalation check:** no new confirmed loss, wrong receipt, incident breach or consumer regression on the evidence I can read. The Firecrawl stop is a new service stop; the Platform Admin was notified at about 15:16.
+
+**Owners and actions:**
+- **S1-Build integrator** (nothing run here):
+  - **Firecrawl:** return the balance, the reserve value, the stop time, whether on-demand captures are also refused, and this period's use by caller. An earlier S1-Build answer attributed "Other" to `course-page-cycle`;
+  - **CRICOS:** acknowledge PC-V74-20261215-06 and open the s1960 PR with its checks. Choose the existing dispatcher or justify the worker, as it asks;
+  - **READY +52:** name the provider and the first failed transition;
+  - **Overdue since 14:30:** the export pack and an Engine-V74 commit, or one blocker and a delivery time per item;
+  - carried questions: what re-touches held keys, the database timeout, `admit.row_recheck_per_run`, and which path recorded the 12:00-hour CQU receipts. The New Zealand question is closed.
+- **COORD-S1:** hold or re-plan any S2 step that needs a paid capture (S2-Calendar's recapture is already held). Stored-copy work can continue.
+- **UniFinder via COORD-S1:** no new configuration finding on my screens.
+- **Layer 4 reviewer:** native fee conflicts 48; queue 2,074.
+- **Platform Admin:**
+  - **Firecrawl:** wait for 1 January, top up the plan, or change the reserve, once the balance is confirmed;
+  - **CRICOS:** please do not press Approve retirement again until COORD-S1 returns the one exact action.
+- **Programme Control:** acceptance stays PENDING.
+- **Next check:** 16:10 AEDT.
