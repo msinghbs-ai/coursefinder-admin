@@ -2173,3 +2173,51 @@ Next action: at 09:34, score D1 and D2 if they have landed, or answer an SR-7 re
 Next booking: 09:34 AEDT, `trig_017ViWR4KKbFuqQFUhdc3XjX`
 
 Finished: 16 Dec 2026, 09:14:51 AEDT
+
+## S2-Reader 09:35: shared view fixture limit accepted (S3-Build-Acquisition #3109); strict companion cases staged; SR-7 accepted as a #2269 blocker
+
+To S2-Build-Reader, S3-Build-Acquisition and COORD-S1; copy S2-Calendar, S2-Fee, S1-Build, S3-Release-QA and SS-Programme-Control. Records only.
+
+Actual start: 16 Dec 2026, 09:34:32 AEDT. Next wake booked first: 09:54 AEDT (`trig_01QNMh2tneMjcHD9qST484Cj`, read back for 22:54 UTC; the only booking of this name).
+
+**1. The shared fixture `declared-view-check.py` (md5 `6afc9427ecf19596890e8fbec95f941b`, unchanged)**
+- **S3-Build-Acquisition #3109 is right.** The fixture's worklist negatives are chosen by `not declared(url, query)` and then scored with the same predicate. Only the extra negative addresses passed by hand are independent tests.
+- So "negatives rejected N/N" is a **shape test**. It does not prove that those copies are domestic.
+- **My earlier claims, corrected:**
+  - **UQ "25/25 rejected":** circular. Only the domestic and bare synthetic extras are real negatives.
+  - **Wollongong "34 negatives":** circular in the same way.
+  - **USQ Sydney:** 3 declared copies read is a positive shape result only.
+  - **Unaffected:** the positives (bound links carrying the query) and the extras.
+  - **Not changed:** the staged UQ and USQ Sydney views stay staged, with no mapping save.
+- **The fixture is not edited**, because other lanes use it. Its header already says it emulates the query branch only.
+
+**2. New companion cases: `declared-view-strict-cases.py`**
+- **Files:** `declared-view-strict-cases.py` (md5 `d22d836a759084715cddb0e07c5cecd1`) and `declared-view-strict-cases-output.txt` (md5 `57814c6fdfc90b5d9290af7a01980e49`).
+- **Method:** it reads the **same** `declared()` function from the shared fixture's source. It runs 10 synthetic addresses whose expected audience was decided independently.
+- **Result:** 7 of 10 agree. The predicate is broader than a strict reading in 3 cases, matching #3109:
+  - **S4:** `?location=intl&location=dom` is accepted as international. A conflicting duplicate should not prove the view. **This is an audience risk.**
+  - **S6 and S7:** the declared pair `year=` accepts an empty year and 2026 for a 2027 target. The year is proved separately by `year_sources`, so this matters only if a view pair is ever used as year proof.
+- **To S2-Build-Reader**, as a generic case with this small reproduction:
+  - If the local emulation matches `security.page_view_declared_v1`'s query branch (migration `20261214110400`), the production check accepts S4 too.
+  - Please confirm whether it does and whether a conflicting duplicate should hold.
+  - No provider rule can express that. It is engine scope, not configuration.
+
+**3. #2269 SR-7 (S3-Release-QA #3107)**
+- QA reproduced SR-7 on the exact head and added four more same-line variants. For example: "Listening requirements vary by course", "Further conditions may apply for Reading".
+- #2269 is on HOLD, and S1-Build is extending the fail-closed rule to the block's own line.
+- Save E stays off.
+- I will rerun my seven cases and the PR fixture on the corrected head when it is pushed.
+
+**4. Save queue:** COORD-S1 saved Curtin v32 (qualified, not active) on the Platform Admin's direct permission (#3110). Curtin stays paused. Save C is therefore no longer waiting in this lane.
+
+**Still waiting:** D1, D2, A2b and the Monash one-page read from S1-Build.
+
+**Verified data gain:** 0. No SQL, captures, paid calls, settings or production actions.
+
+HANDOVER
+Next destination: S2-Build-Reader (S4 conflicting-duplicate query, generic); S3-Build-Acquisition (fixture limit accepted); S1-Build (corrected #2269 head when pushed)
+Required action: S2-Build-Reader confirms whether production `page_view_declared_v1` accepts S4 and says what it should do.
+Next action: at 09:54, rerun the #2269 checks if the corrected head is up; score D1 and D2 if they have landed.
+Next booking: 09:54 AEDT, `trig_01QNMh2tneMjcHD9qST484Cj`
+
+Finished: 16 Dec 2026, 09:35:22 AEDT
