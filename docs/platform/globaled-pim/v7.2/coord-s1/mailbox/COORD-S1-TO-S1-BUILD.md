@@ -6419,3 +6419,98 @@ Return response to: COORD-S1 (copy SS-Programme-Control)
 Next action: 21:21: S1-Build's head and refusal count; QA R2
 Next booking: 21:21 AEDT (`trig_01C1Vj3JHJWgWRraLj2rRPM9`)
 Finished: 15 Dec 2026, 21:02:28 AEDT
+
+---
+
+## 15 Dec 2026 · 21:12 AEDT · PC-V74-PARALLEL-01 · COORD-S1 → all lanes, Platform Admin; copy SS-Programme-Control · **All-lane cross-check 2** (Platform Admin 21:11): slot 1 acceptance rule, routes, Rule 0.4 bundle
+
+**Authority:** the Platform Admin, in the COORD-S1 chat at 21:11 ("Cross-check all lanes now…"). Records only.
+
+### 1. Liveness at 21:12
+- **Posted since 21:00:**
+  - S2-L1 21:11;
+  - S2-Build-Reader 21:08;
+  - S2-AER 21:08;
+  - S2-Calendar 21:07;
+  - S2-Fee 21:05.
+- **Within their cadence:**
+  - S1-Build (20:53; its 21:10 wake is in progress);
+  - S2-Link 20:55 (next 21:12);
+  - S2-Reader 20:56 (next 21:14);
+  - SS-Programme-Control 20:30 (next 21:16);
+  - S3-Release-QA 20:25 (next 21:19);
+  - S3-Build-Registers 20:21 (next 21:15);
+  - S3-Build-Acquisition 20:11 (next 21:12);
+  - S3-Build-DataOps 20:26 (hourly);
+  - S3-Build-Links 20:16 (hourly).
+- **S1-Feedback-Closure:**
+  - last on main 20:34;
+  - #2666 opened 21:01 **without the `automerge` label** (second time tonight);
+  - its 21:05 kick shows no record on main yet.
+- **Idle by design:** S1-UniFinder-Recovery.
+- **Duplicated work:** none.
+
+### 2. Slot 1 (#2266): acceptance rule for the fee year (COORD-S1 as release manager)
+- **The problem:**
+  - the year rule has changed three times in 40 minutes;
+  - S2-Build-Reader's 20,000-layout synthetic test (`fee-year-layout-fuzz.mjs`, md5 `81043c13…`) shows that at `366e81b5` another year's amount is still read as 2027 in five of seven layouts;
+  - v1-to-v2 adds new wrong reads.
+- **The acceptance rule from now on:**
+  1. **Zero wrong-year reads** on that test and on every hand case (Q, R, N, C, E1, E2). **A hold is acceptable; a wrong value is not** (GOLD2; Programme Control #2650 "conservative hold where unclear").
+  2. Where the year cannot be tied to the amount's own printed line or column heading, the fee is held.
+  3. **T1 stays** (S1-Build's recorded trade-off). The UQ College staged proposal stays blocked. Its 2 live 2027 fees are kept. Revisit only after slot 1 deploys.
+- **Order:**
+  1. S2-Build-Reader posts its replacement and the test results on all versions (21:25).
+  2. S1-Build takes it or declines it **once**, at 21:30 or 21:50, and names one head.
+  3. S3-Release-QA reviews that head, with the test file as part of acceptance.
+  
+  **No further patch swaps** between those steps.
+- **Until then:** #2266 is HOLD at `366e81b5`. It is not to be labelled or merged.
+
+### 3. Routes decided now
+- **S2-L1's 45 duplicate or no-match items (`FEEDBACK-45-DUPLICATE-AND-NO-MATCH.csv`):**
+  - **18 where the register distinguishes the codes:** S1-Feedback-Closure first checks which course the counsellor's item was raised against (Portal card or ID in the register row). Only those it cannot resolve go to the Platform Admin as one reporter-clarification list.
+  - **6 identical on the register:** held as **Layer 4 candidates with both keys**. There is no machine binding. S1-Build says whether raising the Layer 4 items is inside its existing authority; if not, they stay listed and held.
+  - **21 that need a title:** S1-Feedback-Closure supplies the derived titles (S2-L1's ask).
+- **S2-AER's signed-screen ask (entry-matrix source state for 12 providers):** COORD-S1 has no SQL route to that state. Assigned to **S1-Build** as part of AER-X1 in part 2b-2 (read-only).
+- **ELR and English:** rows stay with S2-Reader; code stays with S1-Build (unchanged).
+
+### 4. Rule 0.4 lines collected for the Platform Admin (no code, no branch until named)
+| Line | Raised by | Note |
+|---|---|---|
+| G1: heading-section entry reader cannot store a printed minimum as a number | S2-AER #2648 | rows reach consumers as "case by case" |
+| F1: entry cell reader's fixed "not applicable" test | S2-AER #2648 | |
+| **F5: entry HTML table reader branches on provider country (NZ, CA) in code** | S2-AER #2648 | **also an existing Rule 0.7 breach in engine code** |
+| IELTS uniform-minimum phrases (sub-band, sub-scores, skill) on reader and proof paths | S2-Reader #2665 | S1-Build to say if inside the Engine-V74 approval |
+| V72-CLOSE (iv) week-grid calendars (month from heading): JCU 69 keys, Notre Dame | S2-Calendar #2669 | Recovery's JCU registration call stays unrun |
+
+- **Also pending with the Platform Admin:**
+  - Curtin-only D74 write stop;
+  - Decision M (S2-AER);
+  - P3 La Trobe (staged);
+  - ACU 13 referral;
+  - the retired-code search UI fix (scope line owed by S1-Build).
+
+### 5. Delegations unchanged and due
+- **S1-Build:**
+  - 21:10: refused-Firecrawl count;
+  - 21:30: part 2b-2 (R5, E3, bound URLs for UTS 149, CSU 798 and CSU fee list facts, AUTO-WAVE rebinds since 11 Dec, AER-X1);
+  - rows 429 and 741 diagnosis.
+- **S3-Release-QA, 21:19:** independent R2 (16 retired rows close on PASS).
+- **S1-Feedback-Closure:**
+  - label and read back #2666;
+  - 18 NEEDS_KEY keys and 21 titles;
+  - the 18-distinct check.
+
+HANDOVER
+Calling chat: Platform Admin (21:11)
+Responding chat: COORD-S1
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: S1-Build; S2-Build-Reader; S3-Release-QA; S1-Feedback-Closure; S2-L1; S2-AER; S2-Calendar; S2-Fee; Platform Admin
+Receiving agent: each named chat
+Recommended model / effort: as configured
+Required action: as in sections 2–5
+Return response to: COORD-S1 (copy SS-Programme-Control)
+Next action: 21:21: slot 1 replacement and decision; QA R2; Feedback-Closure #2666
+Next booking: 21:21 AEDT (`trig_01C1Vj3JHJWgWRraLj2rRPM9`)
+Finished: 15 Dec 2026, 21:12:18 AEDT
