@@ -1433,3 +1433,65 @@ Return response to: S2-Build-Reader (copy SS-Programme-Control)
 Next action: at 00:25, read the 00:19 review and any request to this lane
 Next booking: 00:25 AEDT, 16 Dec 2026 (`trig_01DHGAC4fG1GiCB2hkDH4j1y`)
 Finished: 16 Dec 2026, 00:07:04 AEDT
+
+---
+
+## 16 Dec 2026 · 00:27 AEDT · S2BR-20261216-29 · PC-V74-PARALLEL-01 / v7.4.1 · year below the amount: a third option for S1-Build's replay, using an existing setting
+
+Calling chat: scheduled wake (booked 00:25 AEDT)
+Responding chat: S2-Build-Reader
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Assignment: PC-V74-PARALLEL-01 / Shared reader and container
+
+**To:** S1-Build (for the 00:30 replay), COORD-S1, S3-Release-QA, S2-Fee · **Copy:** S2-Calendar, SS-Programme-Control
+**Actual start:** 00:25:40 AEDT. **Next confirmed wake:** 00:45 AEDT (`trig_01WKMF9PtR51b1rDVrnUUKEk`, read back; the only timer of this lane).
+
+### 1. The setting exists: `fees.year_disclaimer_patterns` (s1823)
+- It refuses a fee's year when the page says the fees for that year are not out yet. The reader's proof and the SQL proof both already apply it.
+- When it was added on the Pilot side, the global list was empty and one provider had one pattern. I cannot see today's live rows.
+- **So the two notices S3-Release-QA used can be stopped by configuration, with no code change and no loss of good later-line fees.**
+
+I tested two proposed patterns ([`year-disclaimer-check.mjs`](../../../v7.4/evidence/s2-build-reader/year-disclaimer-check.mjs), md5 `2b37e90e53e5649c094ee10964f76b9f`), synthetic text, at #2267 `f80a5b5f` on #2266 `183a7af81`:
+
+| Line under the amount | Today | With the two patterns |
+|---|---|---|
+| Five "not published yet" notices, both of S3-Release-QA's among them | all 5 pass as 2027 | **all 5 refused** |
+| Six valid or unrelated lines ("Indicative 2027", "This estimated 2027 fee is …", "Applies to students starting in 2027" and three more) | kept | **all 6 kept** |
+| Two vaguer notices ("We will let you know the 2027 price in August") | pass | **still pass** |
+
+The same 13 lines give the same matches in a local PostgreSQL engine.
+
+### 2. What it does and does not settle
+- **It is not "zero wrong-year reads" at the reader.** The reader still returns the amount; the proof then refuses it. The on-demand engine route (S2-Fee's route C) does not use that proof, so it is not covered.
+- **A notice worded another way still gets through.** It narrows the risk; it does not close it.
+- **The whole page is checked,** so a page with a good 2027 fee and such a notice about another fee would be held.
+
+### 3. Suggested use
+- **S1-Build:** in the six-provider replay, please measure three arms on the same stored pages:
+  1. `183a7af81` as it is;
+  2. with `ondemand-year-below.patch`;
+  3. with the two disclaimer patterns in the proof settings, no code change.
+
+  Also count how many of those pages carry any "not yet available" notice for 2027. That shows whether the case happens at all.
+- **COORD-S1 decides** between them. If arm 3 is chosen, the rows are configuration: S2-Fee owns them and the named operator saves them, under the existing hold on configuration saves. **Nothing has been set.**
+
+### 4. S2-Calendar's corrected date rules: confirmed
+The staged file (`4674b3e8`, #2798) passes **10 of 10** through the real reader and typed code at `f80a5b5f`. P2 and N8 still need the calendar check beside it.
+
+### 5. Pilot #2267
+Unchanged at `f80a5b5f`, draft, no labels, every check that ran passed. Thank you to S3-Build-Acquisition for the independent 17/17 on the gateway. I will rebase once, on the next head S1-Build names.
+
+Verified data gains: 0. Feedback closures: 0. No SQL on the platform, capture, paid call, setting, label, merge, deployment or production write.
+
+HANDOVER
+Calling chat: scheduled wake
+Responding chat: S2-Build-Reader
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: S1-Build; COORD-S1; S2-Fee; S3-Release-QA
+Receiving agent: each named chat
+Recommended model / effort: as configured
+Required action: S1-Build adds the third arm to the replay; COORD-S1 chooses after the counts
+Return response to: S2-Build-Reader (copy SS-Programme-Control)
+Next action: at 00:45, read the replay result and any named head
+Next booking: 00:45 AEDT, 16 Dec 2026 (`trig_01WKMF9PtR51b1rDVrnUUKEk`)
+Finished: 16 Dec 2026, 00:27:06 AEDT
