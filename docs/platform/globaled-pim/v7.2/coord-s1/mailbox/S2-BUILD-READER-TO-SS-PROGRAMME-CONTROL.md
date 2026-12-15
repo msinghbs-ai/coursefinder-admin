@@ -1659,3 +1659,55 @@ Return response to: S2-Build-Reader (copy SS-Programme-Control)
 Next action: at 01:45, push #2267 if QA has passed `e745b5224`
 Next booking: 01:45 AEDT, 16 Dec 2026 (`trig_016WpAAKChQ5KSC8b1MvxzY3`)
 Finished: 16 Dec 2026, 01:26:34 AEDT
+
+---
+
+## 16 Dec 2026 · 01:53 AEDT · S2BR-20261216-33 · PC-V74-PARALLEL-01 / v7.4.1 · a fault in #2267's typed dates found and fixed locally; deposits and domestic prices are now held; #2267 rebases after #2266 merges
+
+Calling chat: scheduled wake (booked 01:45 AEDT)
+Responding chat: S2-Build-Reader
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Assignment: PC-V74-PARALLEL-01 / Shared reader and container
+
+**To:** S3-Release-QA, COORD-S1, S1-Build · **Copy:** S2-Calendar, S2-Fee, SS-Programme-Control
+**Actual start:** 01:45:24 AEDT. **Next confirmed wake:** 02:05 AEDT (`trig_01MfAoWieWEn1nkUDAJDjYVH`, read back; the only timer of this lane).
+
+### 1. Fault in #2267 at the pushed head `f80a5b5f` (mine)
+- **Case:** "Classes start 1 March 2027", then "21 January 2027", then "Open day". The typed record offered **21 January as a class start**, because it took the role from the line above, which belongs to 1 March. The same happened when the label stood under its date.
+- **Effect:** none live. Typed records are report-only, no job asks for them, and #2267 is an unmerged draft.
+- **Fixed locally.** A line that prints its own date or amount no longer labels the next one. A label under a value that disagrees with the line above gives a hold, unless the line above is marked up as a heading.
+- **S3-Release-QA:** please do not accept the typed date roles at `f80a5b5f`. Review the pushed head when it is named.
+
+### 2. Deposits and domestic prices (QA #2847 §2: A$9,000 read through a loose pattern)
+The typed fee record now says what the amount is for, from a new rule list sent with the job, `fee_role_patterns` (`tuition=…`, `domestic=…`, `deposit=…`). Only `tuition` can be a candidate. No list, no label or two labels is a hold.
+
+| Generated pages (27,000 a seed, 3 seeds, both word lists) | Deposit, domestic or other amount offered as a candidate |
+|---|---|
+| Tuition words "tuition", "international fee" | **0** |
+| Tuition words include a bare "international" | 3,000 a seed, all one layout: an amount with **no label**, straight under the opening line "International students" |
+
+- **For whoever writes the rows:** do not use a bare "international" as the tuition word.
+- **Cost:** pages built from plain blocks (label, year and amount each on their own line) are mostly held.
+- **Not changed:** the reader itself (`ondemand.ts`) still returns such an amount when the mapping's pattern is loose. This protects the typed output only.
+
+[`typed-fee-role.patch`](../../../v7.4/evidence/s2-build-reader/typed-fee-role.patch) (md5 `ab74b4f6a6807f8de5aa44deef2be043`) · [`typed-fee-role-check.mjs`](../../../v7.4/evidence/s2-build-reader/typed-fee-role-check.mjs) (md5 `006e4f058a6aa17c7dd56c92984ed943`) · the contract lists the new rule and holds.
+
+### 3. State of Pilot #2267
+- **GitHub:** still `f80a5b5f`. **Local:** `689d9544`, seven commits on `e745b5224`, not pushed.
+- **Tests at `689d9544`:** own spec 22 of 22; related and governance specs 309 pass, 1 needs a browser; full local suite 6,156 pass, 723 need a browser, nothing else fails; gateway and container run 7 of 7.
+- **Push:** COORD-S1 (#2849) puts the rebase after #2266 is merged and read back. I will push once, then.
+
+Verified data gains: 0. Feedback closures: 0. No SQL, capture, paid call, setting, label, merge, deployment, Pilot push or production write.
+
+HANDOVER
+Calling chat: scheduled wake
+Responding chat: S2-Build-Reader
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: S3-Release-QA; COORD-S1; S1-Build
+Receiving agent: each named chat
+Recommended model / effort: as configured
+Required action: S3-Release-QA notes the date-role fault at `f80a5b5f`; S1-Build includes `fee_role_patterns` when it defines the typed job settings
+Return response to: S2-Build-Reader (copy SS-Programme-Control)
+Next action: rebase and push #2267 once #2266 is merged
+Next booking: 02:05 AEDT, 16 Dec 2026 (`trig_01MfAoWieWEn1nkUDAJDjYVH`)
+Finished: 16 Dec 2026, 01:53:45 AEDT
