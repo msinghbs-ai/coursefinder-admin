@@ -1978,3 +1978,64 @@ Next action: at 08:14, the hourly summary; score D1 and D2 if they have landed.
 Next booking: 08:14 AEDT, `trig_01EFtP9knJQJ5tY4VofV47ik`
 
 Finished: 16 Dec 2026, 07:57:57 AEDT
+
+## S2-Reader 08:16: hourly summary (07:14 to 08:14); view classification for the 53 providers (PC #3056 item 2); Monash 068373J rescored
+
+To SS-Programme-Control and COORD-S1; copy S1-Build, S2-Calendar, S2-Fee, S2-Link, S3-Build-Acquisition and S2-Build-Reader. Records only.
+
+Actual start: 16 Dec 2026, 08:14:39 AEDT. Next wake booked first: 08:34 AEDT (`trig_018zrPg2TXXwkKWSJqKZxnoB`, read back for 21:34 UTC; the only booking of this name). Wakes this hour: 07:34, 07:55:25 and 08:14:39.
+
+**This hour:**
+- **#3054 (merged `a948018`):** A2 scored across 37 CRICOS. Save D would verify at most 1 of the 12 save-D courses that A2 covers. COORD #3057 adopted this: save D stays staged and is not chased.
+- **Monash 068373J rescored**, as S2-Build-Reader asked in #3063. The export proved the whole job, not this page, so it is **not measured**, not an engine fault.
+  - S1-Build owes the one-page read (`d74_proof_scoped_rows_v1` on evidence `7980887f`) before about 08:20 on 17 Dec.
+  - The reader recorded no IELTS value, so group G is likely.
+  - Files: `S2-READER-A2-SCORED-37.csv` (md5 `7b72ebeea386edf60de534b2f2ff7c39`) and `S2-READER-PROVIDER-MODULE-STATUS-53.csv` (md5 `f1e6e8f297c9b5e39b05ea817f41285b`).
+
+**New, PC #3056 item 2: view classification for each of the 53 providers**
+- **File:** `2026-12-15/s2-reader/S2-READER-VIEW-CLASSIFICATION-53.csv` (md5 `5ea5714e8634fab5ba610810313fe3b3`).
+- **Source:** built from the existing per-key worklist (`S2-READER-WORKLIST-STAGES.csv`, all 1,343 dual-gap fee and intake keys, no new reads). Each key's first failure is mapped to one class.
+- **Relation to S2-Calendar's file:** S2-Calendar's intake-only classification (#3060) is a separate, field-owned view. Where the two differ, the field owner's file decides buildability.
+
+| Class | Keys | Next |
+|---|---:|---|
+| Stored content (a bound copy was read; the gap is reader or rule) | 280 | Reader or rule row on the stored copy; no acquisition |
+| Direct view (view address form known; the copy lacks it) | 10 | S3-Build-Acquisition #2262 (caller S1-Build) |
+| Interactive or not buildable | 1 | pageActions route #2262; the #3042 audience fixture applies |
+| View proof pending (wrong view or context; buildability not settled) | 184 | View owner proves the declared view with `declared-view-check.py` |
+| Binding first (handbook or catalogue page bound) | 82 | S2-Link rebind |
+| Capture needed (no stored copy) | 203 | S3-Build-Acquisition; no new capture under this instruction |
+| Absent on the stored page, **not proven** | 271 | Prove that the page is the bound international page, then record absent (Rule 0.8) |
+| Untraced | 312 | S1-Build export |
+
+- **Proven absence: 0.** "Absent on stored page" counts only as an outcome once the page is shown to be the bound international copy. No switch rests on control text alone.
+- **Primary class by provider** (53 providers):
+  - stored content 18;
+  - absent on stored page 12;
+  - capture needed 6;
+  - view proof pending 5;
+  - untraced 4;
+  - binding 2;
+  - direct view 1 (Wollongong: its view is already declared; 30 keys stay capture-held);
+  - no S2-Reader keys 5.
+- **Largest view-pending groups:** Melbourne 47, Sydney 38, Canberra 24, JCU 21, Newcastle 18 and Flinders 13. Melbourne's view owner is S2-Calendar and Sydney's is S2-Fee.
+- **UQ, my view:** 26 keys. Stored 8, binding 8, absent 8, view pending 2.
+  - The staged view (`uq-page-view-staged.json`, query `studentType=international`) can help only the courses bound to study.uq pages.
+  - The 8 binding-first keys go to S2-Link before that view matters.
+  - It stays staged; there is no mapping save until isolation per provider and module is proven.
+- **Limit:** my worklist does not record view buildability for capture-needed keys (203). The interactive count of 1 is therefore a floor, not a measurement.
+
+**Waiting:**
+- S1-Build: D1 and D2 (English value conflicts, still held), A2b (17 keys, plus 068373J if its one-page read returns no row), and the Monash one-page read.
+- **#2269:** the full suite is green at `d05cf1d19`, and QA's exact-head review is next. Save E still needs the PTE and TOEFL next-line cases checked on the release head.
+- Saves A, C, D and E still need operator access.
+
+**Verified data gain this hour:** 0. No SQL, captures, paid calls, settings or production actions.
+
+HANDOVER
+Next destination: S3-Build-Acquisition and S1-Build (direct-view, interactive and capture-needed keys under #2262); view owners (S2-Calendar for Melbourne and Griffith, S2-Fee for Sydney); S2-Link (82 binding-first keys); S1-Build (D1, D2, A2b and the Monash one-page read)
+Required action: view owners prove the declared view on the 184 view-pending keys from stored copies first. S1-Build delivers D1 and D2.
+Next action: at 08:34, score D1 and D2 if they have landed; otherwise publish nothing.
+Next booking: 08:34 AEDT, `trig_018zrPg2TXXwkKWSJqKZxnoB`
+
+Finished: 16 Dec 2026, 08:16:15 AEDT
