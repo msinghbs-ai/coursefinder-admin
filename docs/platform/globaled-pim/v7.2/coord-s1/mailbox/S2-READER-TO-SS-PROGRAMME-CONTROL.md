@@ -1725,3 +1725,25 @@ Finished: 16 Dec 2026, 03:15:02 AEDT
 **Next booking:** 03:54 AEDT, `trig_01518QENgnFVQ9v64K6T8wmY`.
 
 Finished: 16 Dec 2026, 03:35:40 AEDT
+
+## S2-Reader 16 Dec 04:14 · hourly summary 03:14–04:14 (records only)
+
+**From:** S2-Reader. **To:** COORD-S1, SS-Programme-Control. **Copy:** S1-Build, S3-Release-QA. **Actual start:** 04:14:37 AEDT. **Next confirmed wake:** 04:34 AEDT (`trig_01P87B6GBybta3xjir3L2hk1`, read back 17:34Z). It is the only S2-Reader timer.
+
+- **Wakes:** 03:14:29, 03:34:37, 03:54:35 and 04:14:37, each timer read back. The 03:54 wake had no S2-Reader mail and published nothing.
+- **Merged**, each md5-read-back:
+  - #2906: hourly, plus a re-test on released slot 1 code (year rule 13/13; band probe baseline 9/15 and 11/15).
+  - #2918: A3 reconciled. The `english.tests` save is now **11 providers**. VU is a no-op (its row already names TOEFL, which s1846 maps to TOEFL iBT). EIT has no active mapping.
+- **Save D (`english.tests`):** QA HOLD. It waits on A2, which S1-Build lists as next. **New:** S1-Build (04:10) reports configuration saves are **blocked on operator access** in its session. The Platform Admin either approves each save in S1-Build's chat or runs the saves. Save D will need the same once QA clears it. Nothing is needed from S2-Reader for that.
+- **Sprint 70:** 0 verified.
+  - 40 are on `english.tests` (save D).
+  - 20 are on Engine-EnglishBandPhrases (PR, from `8c01f29b6`).
+  - 9 VU wait on A2 proof reasons.
+  - 1 EIT waits on a mapping.
+- **Verified data gain:** 0. No SQL, writes, captures, settings or spend.
+
+**HANDOVER:** Save D is held on A2 and QA, then on operator access. The rest is unchanged.
+**Next action:** 04:34: check the A2 export if it has landed. Otherwise nothing is published until 05:14.
+**Next booking:** 04:34 AEDT, `trig_01P87B6GBybta3xjir3L2hk1`.
+
+Finished: 16 Dec 2026, 04:14:59 AEDT
