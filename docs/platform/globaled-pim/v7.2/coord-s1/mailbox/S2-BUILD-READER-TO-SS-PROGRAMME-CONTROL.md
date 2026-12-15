@@ -67,3 +67,50 @@ Return response to: S2-Build-Reader (copy SS-Programme-Control)
 Next action: at 16:45 read the replies. If cleared, create the branch, commit and open the draft PR. If not, extend the fixtures locally
 Next booking: 16:45 AEDT, 15 Dec 2026
 Finished: 15 Dec 2026, 16:34:32 AEDT
+
+---
+
+## 15 Dec 2026 · 16:48 AEDT · S2BR-20261215-02 · PC-V74-PARALLEL-01 · correction to -01: census dates could pass as starts; fixed. Replies to COORD-S1, S2-AER, S2-Reader and S2-Calendar
+
+Calling chat: SS-Programme-Control (scheduled wake)
+Responding chat: S2-Build-Reader
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Assignment: PC-V74-PARALLEL-01 / Shared reader and container
+
+**To:** COORD-S1 and SS-Programme-Control · **Copy:** S1-Build, S2-AER, S2-Reader, S2-Calendar
+**Wake:** booked 16:45, actual 16:45:23 AEDT. **Status:** not cleared for Pilot. **Records only;** no Pilot branch or PR.
+
+### Correction to S2BR-20261215-01
+- **Fault in my first patch (`40f653c8…`):** in a table headed "Period | Start date | Census date", the census date was accepted as a start, because only one header word was a configured role. Found by my own test. That patch was never on a Pilot branch. **Do not use it.**
+- **Fix:** the date's own column decides. Where no column can be proved, a row with several dates is held. This also lets a genuine start in a mixed table through, which the first version held.
+- **Replacement patch:** md5 `4e2e61e430c6f7818ebc695ee90037f1`, same files, same base `9d7b9903dc8e485de8c4bd82506bb8fb6f2d451d`.
+- **Tests:** new spec 16 of 16; 179 existing related specs still pass, none edited; type check clean.
+
+### COORD-S1 (16:44 clearance pass)
+- **Slot 3 as extended is accepted:** the four coverage-sweep files, `server.ts` and `Dockerfile`; callback dropped; no migration.
+- **Pilot permissions** (`GET /repos/msinghbs-ai/Coursefinder-Pilot`): `admin`, `maintain`, `pull`, `push` and `triage` are all `true`.
+- **Condition 3:** this session's permission check refused the `automerge` label on #2496. I have asked the Platform Admin in chat and will not route around the refusal.
+- **Condition 4:** waiting for S1-Build's release of the four files and part F.
+
+### Routed cases
+| From | Case | Answer |
+|---|---|---|
+| S2-AER | G1, numeric threshold from a heading section | **Not accepted yet.** The reader is `aer-table-map.ts`, which is outside my recorded claim, and the `score` role also needs S1-Build's SQL (the rule-to-mapping function and its check). COORD-S1: add the file and name the SQL owner, or place it elsewhere. I have written no code for it |
+| S2-Reader | Capture check refuses a CRICOS code printed only in a meta tag | **Reader side needs no change:** `cricos_codes` already returns it, and typed records carry it as `printed_codes`. The fix is in `capture_vet_v1` (SQL, S1-Build) |
+| S2-Calendar | ACU, 13 keys, label and value on separate lines | **In scope if COORD-S1 confirms the owner.** Please supply one redacted example: the two printed lines, the pattern and the stored quote. I have not reproduced it |
+
+**Next action:** at 17:05, read S1-Build's answer and the Platform Admin's decision on the label. If cleared, branch, apply the patch, rerun and open the draft PR.
+**Blockers:** the label on #2496 (Platform Admin); the file release (S1-Build).
+
+HANDOVER
+Calling chat: SS-Programme-Control
+Responding chat: S2-Build-Reader
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: COORD-S1; S1-Build; S2-Calendar
+Receiving agent: each named chat
+Recommended model / effort: as configured
+Required action: S1-Build releases the files and part F and answers contract questions 2 to 7; COORD-S1 places G1 and confirms the ACU owner; S2-Calendar supplies one ACU example
+Return response to: S2-Build-Reader (copy SS-Programme-Control)
+Next action: as above
+Next booking: 17:05 AEDT, 15 Dec 2026 (`trig_01DpkE1Vzqk7gpZGcUruSq8M`)
+Finished: 15 Dec 2026, 16:48:03 AEDT

@@ -124,7 +124,7 @@ index a8acc10..7e9f4c5 100644
      out.push({ period, campus, date, quote: (r ? r[0] : g![0]).replace(/\s+/g, " ").slice(0, 200) })
    }
 diff --git a/supabase/functions/coverage-sweep/ondemand.ts b/supabase/functions/coverage-sweep/ondemand.ts
-index 5db2733..fe2306a 100644
+index 5db2733..37ba073 100644
 --- a/supabase/functions/coverage-sweep/ondemand.ts
 +++ b/supabase/functions/coverage-sweep/ondemand.ts
 @@ -152,6 +152,15 @@ export function yearize(pattern: string, year: number): string {
@@ -165,7 +165,7 @@ index 5db2733..fe2306a 100644
 +  return Number.isInteger(d) && t.getUTCFullYear() === y && t.getUTCMonth() === mo - 1 && t.getUTCDate() === d ? t.toISOString().slice(0, 10) : null
 +}
 +// the words around a match, kept beside the reading: its own line, where it sits on it, and the lines above (a table's header, a heading)
-+export type RowContext = { line: string; at: number; length: number; before: string; refused?: string }
++export type RowContext = { line: string; at: number; length: number; before: string; refused?: string; column?: string }
 +const CONTEXT_CHARS = 400  // fixed: evidence kept with one record
 +export function rowContext(text: string, index: number, length: number): RowContext {
 +  const from = text.lastIndexOf("\n", index - 1) + 1, nl = text.indexOf("\n", index + length), to = nl < 0 ? text.length : nl
@@ -261,7 +261,7 @@ index 5db2733..fe2306a 100644
      intake_status: intakes.status,
      intake_month_only_seen: intakes.month_only_seen,  // month-only wording on the page: dating it waits for the Platform Admin (C32 / Rule B)
      ielts: readIelts(text),
-@@ -573,3 +608,9 @@ export function readFields(text: string, m: Mapping & { url_pattern?: string },
+@@ -573,3 +608,34 @@ export function readFields(text: string, m: Mapping & { url_pattern?: string },
      null_reasons: nullReasons(text, m, url, feeStatus, fee, intakes.status, intakes.rows.length, raw, year),  // CF-247 s1932 (part L): why each empty field is empty
    }
  }
@@ -269,14 +269,39 @@ index 5db2733..fe2306a 100644
 +export function readingContexts(text: string, m: Mapping & { url_pattern?: string }, year: number, url?: string | null, raw = ""): RowContexts {
 +  const c: RowContexts = {}
 +  readFields(text, m, year, url, raw, c)
++  const rows = tableRows(raw)
++  for (const x of [c.fee_context, ...(c.intake_context || [])]) {
++    const heads = x ? (rows.get(x.line) || []).map((cells) => cells.find((k) => k.from <= x.at && k.to >= x.at + x.length)?.head ?? null) : []
++    if (x && heads.length && heads[0] !== null && heads.every((h) => h === heads[0])) x.column = heads[0]  // the same row under two different headers proves no column
++  }
 +  return c
++}
++// every plain table row of the page as the one line prepareText makes of it, with the header printed over each cell. Only a table whose header row and
++// row have the same number of cells, none of them merged or nested, proves a column; any other row is left without one.
++function tableRows(raw: string): Map<string, { from: number; to: number; head: string }[][]> {
++  const out = new Map<string, { from: number; to: number; head: string }[][]>(), flat = (h: string) => prepareText(h).replace(/\s+/g, " ").trim()
++  for (const t of String(raw || "").matchAll(/<table\b[^>]*>((?:(?!<table\b)[\s\S])*?)<\/table>/gi)) {
++    if (/\b(?:col|row)span\s*=\s*["']?\s*(?!1\b)\d/i.test(t[1])) continue
++    const trs = [...t[1].matchAll(/<tr\b[^>]*>([\s\S]*?)<\/tr>/gi)].map((x) => ({ html: x[0], cells: [...x[1].matchAll(/<(t[dh])\b[^>]*>([\s\S]*?)<\/\1>/gi)].map((k) => ({ th: k[1].toLowerCase() === "th", text: flat(k[2]) })) }))
++    const head = trs[0]?.cells
++    if (!head?.length || !head.every((k) => k.th)) continue
++    for (const row of trs.slice(1)) {
++      if (row.cells.length !== head.length) continue
++      let line = ""
++      const cells = row.cells.map((k, i) => { if (k.text && line) line += " "; const from = line.length; line += k.text; return { from, to: line.length, head: head[i].text } })
++      if (!line || line !== flat(row.html)) continue
++      const same = out.get(line)
++      if (same) same.push(cells); else out.set(line, [cells])
++    }
++  }
++  return out
 +}
 diff --git a/supabase/functions/coverage-sweep/typed-candidates.ts b/supabase/functions/coverage-sweep/typed-candidates.ts
 new file mode 100644
-index 0000000..f66710d
+index 0000000..e86ccd9
 --- /dev/null
 +++ b/supabase/functions/coverage-sweep/typed-candidates.ts
-@@ -0,0 +1,120 @@
+@@ -0,0 +1,126 @@
 +// Engine-V74-ReaderNormalisation (PC-V74-PARALLEL-01, Platform Admin 15 Dec 2026): typed-candidate-v1. Turns one fields-v1 reading into typed records, each a
 +// candidate or a hold with its exact reasons, before anything is queued. Pure: no network, no AI, nothing written. Copied byte for byte into the reader
 +// container image beside ondemand.ts. It holds no university, campus, currency, label or pattern: every such rule arrives with the job.
@@ -294,7 +319,7 @@ index 0000000..f66710d
 +  identity: { provider_id: string | null; course_id: string | null; printed_codes: string[] }; audience: "international" | "unproved"
 +  target_year: number; observed_year: { value: number | null; basis: string | null; quote: string | null }; value: Record<string, unknown>
 +  evidence: Record<string, unknown>; mapping: Record<string, unknown>; reader: Record<string, unknown> }
-+export type RowContext = { line: string; at: number; length: number; before: string; refused?: string }
++export type RowContext = { line: string; at: number; length: number; before: string; refused?: string; column?: string }
 +
 +const REQUIRED = ["provider_id", "course_id", "evidence_id", "source_sha256", "evidence_role", "mapping_id", "mapping_version", "mapping_digest", "reader_build"] as const
 +class RuleNotPortable extends Error {}
@@ -311,22 +336,28 @@ index 0000000..f66710d
 +// a printed day and month (with or without its year), or an ISO date: where one date's words end and the next date's begin
 +const A_DATE = /(?<![0-9])[0-9]{1,2}(?:st|nd|rd|th)?[ -](?:jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)[a-z]*|(?:jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)[a-z]*\.? [0-9]{1,2}(?![0-9])|(?<![0-9])[0-9]{4}-[0-9]{2}-[0-9]{2}(?![0-9])/gi
 +
-+// What the page says a printed date is. The words on the date's own line decide first; with several roles on the line only the words between the dates
-+// either side count. With no role on the line, the nearest line above that names one decides, and a line (a table header) naming two roles is ambiguous.
++// What the page says a printed date is. The header over the date's own table column decides, unless the row itself says otherwise. Without a proved column,
++// the words on the date's line decide: with several roles on it only the words between the dates either side count. With no role on the line, the nearest
++// line above that names one decides, but only for a line printing that one date: a row of several dates under a header needs its column.
 +export function dateRole(ctx: RowContext | null | undefined, rules: TypedRules): { role: string | null; basis: string | null } {
 +  if (!Array.isArray(rules.date_role_patterns) || !rules.date_role_patterns.length) return { role: null, basis: "rule_missing" }
 +  if (!ctx) return { role: null, basis: null }
 +  const rs = named(rules.date_role_patterns, true), on = hits(rs, ctx.line), roles = (h: { name: string }[]) => [...new Set(h.map((x) => x.name))]
++  if (ctx.column != null) {
++    const col = roles(hits(rs, ctx.column)), own = roles(on)
++    if (!col.length) return { role: null, basis: "column" }
++    return col.length === 1 && own.every((x) => x === col[0]) ? { role: col[0], basis: "column" } : { role: "ambiguous", basis: "column" }
++  }
++  const end = ctx.at + ctx.length, dates = [...ctx.line.matchAll(A_DATE)].map((m) => ({ from: m.index!, to: m.index! + m[0].length })).filter((d) => d.to <= ctx.at || d.from >= end)
 +  if (roles(on).length === 1) return { role: on[0].name, basis: "line" }
 +  if (on.length) {
-+    const end = ctx.at + ctx.length, dates = [...ctx.line.matchAll(A_DATE)].map((m) => ({ from: m.index!, to: m.index! + m[0].length })).filter((d) => d.to <= ctx.at || d.from >= end)
 +    const lo = Math.max(0, ...dates.filter((d) => d.to <= ctx.at).map((d) => d.to)), hi = Math.min(ctx.line.length, ...dates.filter((d) => d.from >= end).map((d) => d.from))
 +    const own = roles(on.filter((h) => h.from >= lo && h.to <= hi))
 +    return own.length === 1 ? { role: own[0], basis: "line" } : { role: "ambiguous", basis: "line" }
 +  }
 +  for (const line of ctx.before.split("\n").reverse()) {
 +    const r = roles(hits(rs, line))
-+    if (r.length) return r.length === 1 ? { role: r[0], basis: "heading" } : { role: "ambiguous", basis: "heading" }
++    if (r.length) return r.length === 1 && !dates.length ? { role: r[0], basis: "heading" } : { role: "ambiguous", basis: "heading" }
 +  }
 +  return { role: null, basis: null }
 +}
@@ -349,7 +380,7 @@ index 0000000..f66710d
 +    v: TYPED_CANDIDATE_V, field, ordinal, disposition: "hold", holds: [], missing: [...missing],
 +    identity: { provider_id: ctx.provider_id ?? null, course_id: ctx.course_id ?? null, printed_codes: Array.isArray(reading?.cricos_codes) ? reading.cricos_codes : [] },
 +    audience: reading?.international_view === true ? "international" : "unproved", target_year: target, observed_year: { value: null, basis: null, quote: null }, value: {},
-+    evidence: { evidence_id: ctx.evidence_id ?? null, source_sha256: ctx.source_sha256 ?? null, role: ctx.evidence_role ?? null, url: ctx.url ?? null, quote, line: rc?.line ?? null, before: rc?.before ?? null },
++    evidence: { evidence_id: ctx.evidence_id ?? null, source_sha256: ctx.source_sha256 ?? null, role: ctx.evidence_role ?? null, url: ctx.url ?? null, quote, line: rc?.line ?? null, before: rc?.before ?? null, column: rc?.column ?? null },
 +    mapping: { id: ctx.mapping_id ?? null, version: ctx.mapping_version ?? null, digest: ctx.mapping_digest ?? null },
 +    reader: { build: ctx.reader_build ?? null, text_prep: reading?.text_prep ?? null } })
 +  const done = (c: TypedCandidate): TypedCandidate => {
@@ -399,10 +430,10 @@ index 0000000..f66710d
 +}
 diff --git a/tests/fixtures/reader-typed-candidates/cases.mjs b/tests/fixtures/reader-typed-candidates/cases.mjs
 new file mode 100644
-index 0000000..0568c68
+index 0000000..9149f36
 --- /dev/null
 +++ b/tests/fixtures/reader-typed-candidates/cases.mjs
-@@ -0,0 +1,26 @@
+@@ -0,0 +1,28 @@
 +// Engine-V74-ReaderNormalisation fixtures. SYNTHETIC pages: invented text in the shapes recorded in the admin evidence (S2-Reader stale year; S1-Build
 +// p0-curtin collision record; CSU 029254F record). No stored page is copied. Every pattern here stands for configuration, never for engine code.
 +export const YEAR = 2027
@@ -421,8 +452,10 @@ index 0000000..0568c68
 +export const PAGES = {
 +  // the Trimester 1, 2028 application window printed beside a 2027 date that is also a real Trimester 3 start
 +  applicationWindow: page('<table><tr><th>Study period</th><th>Applications open</th><th>Applications close</th></tr><tr><td>Trimester 1, 2028</td><td>30 August 2027</td><td>16 December 2027</td></tr></table>'),
-+  // the same table with the start column last: the nearest header word is a start word, so a nearest-label rule alone would be wrong
++  // the start column last: a nearest-label rule alone would give both dates the start role
 +  mixedHeader: page('<table><tr><th>Study period</th><th>Applications close</th><th>Start date</th></tr><tr><td>Trimester 3</td><td>16 July 2027</td><td>30 August 2027</td></tr></table>'),
++  // only one header word is a configured role, and the census date stands under another column
++  census: page('<table><tr><th>Period</th><th>Start date</th><th>Census date</th></tr><tr><td>Semester 1</td><td>1 March 2027</td><td>31 March 2027</td></tr></table>'),
 +  event: page('<h2>Upcoming events</h2><p>21 January 2027</p><p>Discovery Day</p>'),
 +  offshore: page('<h2>Start dates</h2><ul><li>Session 1 : March 1, 2027 On Campus Riverside</li><li>Term 3 : August 30, 2027 On Campus Partner Institute</li></ul>'),
 +  impossible: page('<p>Classes start 31 February 2027</p><p>Classes start 1 March 2027</p>'),
@@ -431,10 +464,10 @@ index 0000000..0568c68
 +}
 diff --git a/tests/uat/cf-247-v74-reader-typed-candidates-contract.spec.mjs b/tests/uat/cf-247-v74-reader-typed-candidates-contract.spec.mjs
 new file mode 100644
-index 0000000..f543b95
+index 0000000..228cecf
 --- /dev/null
 +++ b/tests/uat/cf-247-v74-reader-typed-candidates-contract.spec.mjs
-@@ -0,0 +1,99 @@
+@@ -0,0 +1,114 @@
 +// Guards: Engine-V74-ReaderNormalisation (PC-V74-PARALLEL-01): the shared reader labels a value with the year it read, builds no impossible date, proves what a date means and where it applies from configuration, and one bad record never removes a valid sibling
 +import { test, expect } from '@playwright/test'
 +import fs from 'node:fs'
@@ -481,9 +514,24 @@ index 0000000..f543b95
 +  expect(e).toHaveLength(1)
 +  expect(e[0]).toMatchObject({ disposition: 'hold', holds: ['date_role_event'] })
 +})
-+test('a table header naming two roles is ambiguous, never the nearest word', () => {
++test('a table date takes the role of its own column, never of the nearest header word', () => {
 +  const r = typed(PAGES.mixedHeader, DATED)
-+  expect(r.map((x) => x.holds)).toEqual([['date_role_ambiguous'], ['date_role_ambiguous']])
++  expect(intake(r, '2027-07-16')).toMatchObject({ holds: ['date_role_application'], evidence: { column: 'Applications close' } })
++  expect(intake(r, '2027-08-30')).toMatchObject({ disposition: 'candidate', value: { date_role: 'commencement', date_role_basis: 'column' } })
++})
++test('a column the rules do not name is unproved, even when a start column stands beside it', () => {
++  const r = typed(PAGES.census, DATED)
++  expect(intake(r, '2027-03-01').disposition).toBe('candidate')
++  expect(intake(r, '2027-03-31').holds).toEqual(['date_role_unproved'])
++})
++test('several dates under a header with no proved column are ambiguous (markdown, merged cells, the same row under two headers)', () => {
++  const row = '<tr><td>Semester 1</td><td>1 March 2027</td><td>31 March 2027</td></tr>'
++  const pages = [
++    page('') + '\n| Period | Start date | Census date |\n|---|---|---|\n| Semester 1 | 1 March 2027 | 31 March 2027 |\n',
++    page(`<table><tr><th>Period</th><th colspan="2">Start date</th></tr>${row}</table>`),
++    page(`<table><tr><th>Period</th><th>Start date</th><th>Census date</th></tr>${row}</table><table><tr><th>Period</th><th>Census date</th><th>Start date</th></tr>${row}</table>`),
++  ]
++  for (const p of pages) for (const x of typed(p, DATED)) expect(x.holds).toEqual(['date_role_ambiguous'])
 +})
 +test('role is read between dates on one line', () => {
 +  const r = typed(page('<p>Classes start 1 March 2027, 1 February 2027 applications close</p>'), DATED)

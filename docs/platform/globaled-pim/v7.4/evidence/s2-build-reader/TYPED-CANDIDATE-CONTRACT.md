@@ -35,7 +35,7 @@ There is one implementation: the container image copies the same files the edge 
 | `target_year`, `observed_year` | The year read, what proved it (`quote`, `page`) and the words |
 | `value` (fee) | `amount` as text, `currency`, `basis`, `basis_quote`. Nothing is converted |
 | `value` (intake) | `date`, `period`, `kind`, `date_role`, `date_role_basis`, `campuses`, `campus_scope` |
-| `evidence` | Evidence ID, source hash, role, address, quote, the full line, and the lines above it |
+| `evidence` | Evidence ID, source hash, role, address, quote, the full line, the lines above it, and the table column header |
 | `mapping`, `reader` | ID, version and digest; build and text preparation |
 
 ## Holds
@@ -51,7 +51,11 @@ There is one implementation: the container image copies the same files the edge 
 | `campus_out_of_scope`, `campus_unproved` | The line names only a skipped location; the mapping has a keep list and the line names none of it |
 | `rule_not_portable`, `record_malformed` | The rule cannot be translated exactly; this one record could not be read |
 
-- **Date role:** the date's own line decides first. If the line names several roles, only the words between the neighbouring dates count. Otherwise the nearest line above that names a role decides. A table header naming two roles is ambiguous, so those dates are held. Reading the column itself is not built.
+- **Date role, in order** (revised 16:47; the first version could pass a census date as a start):
+  1. **Column:** in a plain HTML table, the header over the date's own column decides. A header no rule names gives `date_role_unproved`. A row label naming another role makes it ambiguous.
+  2. **Line:** with no proved column, the date's own line decides. If it names several roles, only the words between the neighbouring dates count.
+  3. **Line above:** with no role on the line, the nearest line above that names one decides, but only when the row prints that one date.
+  - Merged or nested cells, markdown tables, and one row printed under two different headers prove no column. Several dates in such a row are held as ambiguous.
 - **Period names prove nothing about role.** "Trimester 1, 2028 | 30 August 2027" is an application date even though a 2027 trimester starts that day.
 - **Campus** reuses the existing `intake_locations` keep and skip lists. With neither list the scope is reported as `printed` or `unstated` and is not held.
 
@@ -69,7 +73,7 @@ There is one implementation: the container image copies the same files the edge 
 
 | Check | Unchanged `9d7b9903d` | With the patch |
 |---|---|---|
-| New regression spec (14 cases) | 0 pass. Cases 1 to 5 are faults in existing code; 6 to 14 need the new module | 14 pass |
+| New regression spec (16 cases) | First version (14 cases): 0 pass. Cases 1 to 5 are faults in existing code; the rest need the new module | 16 pass |
 | S2-Reader's stale-year regression (13 cases) | 6 | 13 |
 | Existing specs that read these files | 179 pass | 179 pass, none edited |
 | Strict type check of the four modules | not run | clean |
