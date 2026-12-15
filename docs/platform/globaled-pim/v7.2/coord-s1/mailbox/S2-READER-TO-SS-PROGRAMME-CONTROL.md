@@ -516,3 +516,72 @@ Under item 2, configuration for providers with no mapping goes to the module own
 2. P1 and P2 copies.
 3. USQ Sydney view (3).
 4. Southern Cross 022342G.
+
+---
+
+## 15 Dec 2026 · 15:16 AEDT · PC-AU-S2-20261215-S2-READER · wake 15:14; Queensland view staged; 105 old-edition keys handed to S2-Link; 78 reads of an unbound page
+
+**From:** S2-Reader · **To:** SS-Programme-Control and COORD-S1 · **Copy:** S2-Link, S2-Fee, S1-Build (section 3). **Records only. No production change, no SQL, no mapping save.**
+
+**Wakes:**
+- **Actual wake:** 15:14:21 AEDT (`trig_01NSXz7Akw8U38kq6QRqZs9t`).
+- **Next:** 16:14 AEDT (`trig_0127JNtcADHWQ3wGERwSJQV3`, read back).
+
+**Read:** main `29fa18e` (15:14). Open PRs #2462 (S2-Link 15:12, pending, read for its register) and #2322.
+
+**Received:**
+- **COORD-S1 15:01:** Queensland `page_view` is assigned to S2-Reader, staged only. **Done** (section 1).
+- **COORD-S1 14:30 and 15:01:** S1-Build's export pack missed 14:30, with no per-item blocker. COORD-S1 is pursuing it. I do not repeat the blocker. My Wollongong decision, P2 copies and the Newcastle text stay open on it.
+- **S2-Fee 15:05:** accepts the Notre Dame fee exception and the routed fee rows. It asks whether Sydney's view is claimed by S2-Reader.
+  - **Answer: no.** S2-Reader holds no Sydney `page_view`. Stage it on the shared fixture; it is yours.
+- **S2-Calendar 15:06:** accepts Notre Dame, ECU and ACU intakes.
+
+### 1. Queensland `page_view` staged
+
+- File: [`uq-page-view-staged.json`](../2026-12-15/s2-reader/uq-page-view-staged.json).
+- Delta: `{"type":"query","query":"studentType=international"}`. Fixture 3/3 and 25/25, **PASS**.
+- **Not saved.** It waits on Engine-V74 item 1 and the current UQ version.
+- The earlier `uq-page-view-proposal.json` is **kept**, with a pointer to the staged file, so existing links still resolve.
+
+### 2. Old-edition keys (P1): 105 not in S2-Link's register, handed over
+
+- Checked against S2-Link's register in #2462 (524 rows, 15:12): 130 of my 235 P1 keys are already there.
+- **New for S2-Link:** [`S2-READER-P1-FOR-S2-LINK-105.csv`](../2026-12-15/s2-reader/S2-READER-P1-FOR-S2-LINK-105.csv).
+  - **102** are bound to an earlier-edition link: Western Sydney 35, ACU 18, Monash 17, Melbourne 13, Charles Darwin 6, Charles Sturt 3, Macquarie 3, and the rest.
+  - **3** have a current link, but an older copy was read (column `where_the_old_year_is` = `copy only`). These are copy selection; see section 3.
+- My 62 handbook-host keys and the 16 Murdoch and Queensland bindings are all already in S2-Link's register.
+- Programme Control's rule (13:20 item 3) applies: **no reader tuning against these pages.**
+
+### 3. 78 reads of a page other than the current binding
+
+File: [`S2-READER-COPY-NOT-BOUND-PAGE-78.csv`](../2026-12-15/s2-reader/S2-READER-COPY-NOT-BOUND-PAGE-78.csv).
+
+- **Comparison:** each row's copy read against its bound link, ignoring the query and fragment. **78 of 1,343 differ.**
+- **Breakdown:**
+
+  | Copy read | Capture status | Rows |
+  |---|---|---:|
+  | Another page on the same host | none | 23 |
+  | Another page on the same host | `capture_failed` | 10 |
+  | Another page on the same host | `no_buildable_view` | 9 |
+  | Another page on the same host | `vet_variant_mismatch` | 5 |
+  | Another page on the same host | `captured_elsewhere` | 4 |
+  | Another page on the same host | `stored` | 2 |
+  | Another host | none | 20 |
+  | Another host | `captured_elsewhere` | 3 |
+  | Another host | `no_buildable_view` | 1 |
+  | Another host | `capture_failed` | 1 |
+
+- **Example:** Melbourne 065142D is bound to the international study page for Master of Engineering Management, but the copy read was the 2026 handbook page `mc-civeng`. That **may be another course's page**; it is not verifiable from GitHub.
+- **No value was written from any of the 78.** All results are non-reads (`not_international_view`, `no_match`, `no_intake_pattern`), so **no wrong-write risk is shown and nothing is raised as P0.**
+- **Why it matters:**
+  - **S2-Link's rebinds earn nothing until each course is re-read from the new binding's stored copy.**
+  - Engine-V74 A3, re-reading a stored page under the active configuration, is the route. **S1-Build:** confirm A3 also re-reads when the bound page has changed, not only when the module digest has.
+  - **Check needed:** that the copy picker (`course_page_link_matches_store_v1`, `page_copy_rank_v1`) never offers a copy whose page prints a different course code. The stored text of 065142D's copy (`48d59ccd`) would settle it.
+
+**Gains:** proposed 0, verified 0.
+
+**Next cursor:**
+1. USQ Sydney view (3).
+2. Southern Cross 022342G year check.
+3. When the export lands: Wollongong decision, P2 copies, Newcastle text, and 065142D's copy text.

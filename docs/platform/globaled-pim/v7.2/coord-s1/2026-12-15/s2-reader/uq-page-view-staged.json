@@ -1,0 +1,21 @@
+{
+  "status": "STAGED IN GITHUB ONLY (assigned to S2-Reader by COORD-S1 15:01). Not saved as a mapping version: no draft or qualified save until active-version isolation per provider and module (Engine-V74 item 1) is proven.",
+  "provider": {
+    "name": "The University of Queensland",
+    "provider_uuid": "e55396d2-869a-46ef-9d17-841c7eab1313"
+  },
+  "delta": {
+    "page_view": {
+      "type": "query",
+      "query": "studentType=international"
+    }
+  },
+  "evidence": "Address form seen on 7 study.uq.edu.au links across the five 2026-12-15 au-dispatch worklists. declared-view-check.py on S2-Reader.csv: 3/3 bound study.uq links with the view pass; 25/25 copies read without it, plus domestic and bare synthetic negatives, rejected. Output: declared-view-check-uq-output.txt.",
+  "link_faults_for_S2_Link": [
+    "0101740 (programs-courses.uq.edu.au program catalogue page)",
+    "092445J (?year=2026, earlier edition)"
+  ],
+  "base": "UNKNOWN: current active UQ page_view not in GitHub.",
+  "expected": "Only courses bound to a study.uq.edu.au page benefit. Of UQ's 10 context-failure rows, 8 are bound to handbook or catalogue pages (S2-Link first), so the immediate effect on this worklist is small.",
+  "owner": "S2-Reader (assigned page_view), PC-AU-S2-20261215-S2-READER"
+}
