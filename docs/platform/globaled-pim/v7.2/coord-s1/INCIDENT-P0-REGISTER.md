@@ -61,6 +61,62 @@ Last updated: **13 Dec 20:05 AEDT** (read live, read-only; hourly checkpoint).
 Oldest deferred work at 16:12: `course-field-readiness` (due 15:45), `course-completeness-build` (15:52), `d74-descriptions` (15:52), `layer2-onboarding-snapshot` (15:53).
 **Stalled proof claims over 20 minutes: 36 at 17:27** (interrupted by the 16:49 timeout; draining one a run by design, S1-Build 17:25), after 0 at 17:03 (60 at 15:32, 53 at 15:45, 34 at 16:03); oldest claimed 14:56, all just before the 15:00 `data-delivery` failure. Interrupted-claim recovery is inside `Engine-AdmitWhatIsMissing`.
 
+## Platform Admin decision, 15 Dec 2026 (sent to COORD-S1 at 14:10): Torrens hold, CRICOS ENGINE BLOCKED, S2 independence
+
+Verbatim:
+
+> PLATFORM ADMIN DECISION
+>
+> 1. Torrens
+> Hold the 2026 fee schedule. No manual upload for now.
+> Continue looking for accessible official 2027 evidence.
+> Do not repeatedly attempt blocked URLs.
+>
+> 2. CRICOS — CORRECTION REQUIRED
+> I attempted retirement twice at 13:15 AEDT.
+> Both failed with confirmed database statement timeouts.
+> 1,041 remain held, zero retirement receipts.
+> Stop reporting this as awaiting Platform Admin action.
+> Record as ENGINE BLOCKED and escalate to S1-Build.
+>
+> 3. S2 independence
+> The combined export request is an immediate workaround.
+> I want a permanent solution allowing S2 lanes to obtain
+> their own authorised read-only evidence and diagnostics
+> without depending on S1-Build for routine exports.
+>
+> Prepare a proposal using existing governed routes,
+> including stored evidence, mapping configuration,
+> binding checks, capture details and admission diagnostics.
+>
+> 4. Engineering
+> Maintain the 14:30 export checkpoint.
+> Require actual commits, deliverables or named blockers.
+> Do not interrupt reader/admission engineering.
+>
+> 5. Reporting
+> Separate activity from measurable coverage gains.
+> Report new fields, newly complete courses, refreshed
+> values and unresolved blockers separately.
+>
+> Continue all independent work.
+
+**Recorded by COORD-S1 at 14:12.**
+
+**CRICOS status: ENGINE BLOCKED** (owner S1-Build).
+- The Platform Admin pressed Approve retirement for run `93dd62bd` **twice at 13:15 AEDT**. **Both failed with a database statement timeout.**
+- 1,041 courses remain held. **Zero retirement receipts.**
+- **Correction:** COORD-S1's 13:01 checkpoint said "not executed; waiting for the Platform Admin", and so did its 14:01 checkpoint (#2445, "Not executed at 14:02:06 … Waiting for the Platform Admin"). From 13:15 that is wrong: the action was taken and the engine failed. The banner still on screen at 14:02 is consistent with the failed attempts. Those lines are withdrawn.
+- The register's R1 to R8 checks wait until the retirement succeeds.
+
+**Torrens:** the 2026 fee schedule is held, with no manual upload. S2-Fee continues looking for accessible official 2027 evidence and does not retry blocked URLs.
+
+**Reporting from now on:** activity (checks, receipts) is kept apart from coverage, and these are reported separately:
+- new fields;
+- newly complete courses;
+- refreshed values;
+- unresolved blockers.
+
 ## Platform Admin CRICOS final decision, 15 Dec 2026 (sent to COORD-S1 at 12:50)
 
 Verbatim:
@@ -1176,3 +1232,4 @@ These were open on the 12 Dec register (now [`2026-12-12/WAVE-REGISTER.md`](2026
 - 12:52 (15 Dec) · **Platform Admin approved the CRICOS retirement scope** (run 93dd62bd, 1,041 courses, md5 5c38b798, edition 1 Dec 2026); the Platform Admin executes in their own session once S1-Build's fresh fingerprint and count match. COORD-S1 screen check: 3 open human-edit locks, all descriptions, none on a departing AU course. S2L-X1 export delivered by S1-Build (392 courses, #2428). Engine-V74-ReaderAdmissionAlignment: still no Pilot branch at 12:50.
 - 13:04 (15 Dec) · Hourly: 4,875 complete (0); closed hour 12:00: 5 CQU intake receipts (newer-than-active mapping; extra dates, no first-field gain). CRICOS: fresh fingerprint matched (S1-Build 12:51: 1,041, md5 5c38b798, 0 active locks); **not executed at 13:02** (banner still on screen). CSU 029254F clean at 13:03. Engine-V74-ReaderAdmissionAlignment: branch `engine-v74-reader-admission-alignment`, first commit c0c89276 (12:52, migration s1959 A1). Recapture decision pack (196 keys) prepared by S2-Calendar for the Platform Admin.
 - 14:04 (15 Dec) · Hourly: 4,875 complete (0); closed hour 13:00: 7 RMIT link receipts, no link-share change, 0 intake or fee receipts. CRICOS not executed at 14:02 (banner present). CSU clean. Engine-V74: still one commit (c0c89276, 12:52), no PR. S1-Build export requests from four lanes unanswered for 1 to 2 cycles: escalated as one combined pack.
+- 14:12 (15 Dec) · **CRICOS ENGINE BLOCKED:** the Platform Admin's two Approve retirement attempts at 13:15 both hit database statement timeouts; 1,041 still held, 0 receipts. Escalated to S1-Build. COORD-S1's 13:01 and 14:01 'awaiting Platform Admin' lines withdrawn. Torrens 2026 schedule held. S2 read-only independence proposal prepared (outbox).
