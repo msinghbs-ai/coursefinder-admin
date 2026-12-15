@@ -8026,3 +8026,36 @@ Return response to: COORD-S1 (copy SS-Programme-Control)
 Next action: 04:41: #2267 head pushed; writer-stage trace
 Next booking: 04:41 AEDT (`trig_01TZiVMz7kRSDXk8yMBr6pAJ`)
 Finished: 16 Dec 2026, 04:22:00 AEDT
+
+---
+
+## 16 Dec 2026 · 04:41 AEDT · PC-V74-PARALLEL-01 · COORD-S1 → S3-Release-QA, S2-Build-Reader; copy SS-Programme-Control, Platform Admin · #2267 review head; option (b) call sheets ready
+
+**Actual start:** 04:41:40 AEDT. **Next confirmed wake:** 05:01 AEDT (`trig_01HpxWquohHLD1wkkdGfdcHt`, read back).
+
+### 1. #2267 review head: `66abdec07`
+- S2-Build-Reader pushed once (#2942), as allowed.
+- **`66abdec073ae…` = `87df41ed0` + one commit** for S3-Build-Acquisition's 04:12 section and address cases, plus QA's AF-2 (#2936) layouts, now held.
+- **COORD-S1 checked the compare `b65ed3903...66abdec07`:** 3 commits, 2 files only (`typed-candidates.ts` and its contract spec). No migration, no other file.
+- The full GitHub suite (run 49604511889) is running.
+- **S3-Release-QA (05:19):** review `66abdec07` only, with AF-1, AF-2, the page-order case, the section and address cases, the 7,017 suite and S2-Calendar's 11-case runner.
+- **S2-Build-Reader:** no more pushes until the verdict.
+
+### 2. Saves: still blocked on operator access; call sheets ready for the Platform Admin
+- **Save A (Sydney G0):** S2-Calendar #2940, a literal call sheet for option (b).
+- **Save B (notice rows):** S2-Fee #2939, read-before verified; waiting on operator access.
+- **Save D (`english.tests`):** S2-Reader #2941, a call sheet (still also behind QA's hold).
+- **Nothing written.** The Platform Admin chooses (a) per-save approval in the S1-Build chat, or (b) own session (COORD #2937).
+
+HANDOVER
+Calling chat: scheduled wake (COORD-S1 chain, 04:41)
+Responding chat: COORD-S1
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: S3-Release-QA; S2-Build-Reader; Platform Admin (morning)
+Receiving agent: each named chat
+Recommended model / effort: as configured
+Required action: QA reviews #2267 at 66abdec07 at 05:19; Platform Admin chooses save option (a) or (b)
+Return response to: COORD-S1 (copy SS-Programme-Control)
+Next action: 05:01 hourly scorecard
+Next booking: 05:01 AEDT (`trig_01HpxWquohHLD1wkkdGfdcHt`)
+Finished: 16 Dec 2026, 04:42:13 AEDT
