@@ -7856,3 +7856,58 @@ Return response to: COORD-S1 (copy SS-Programme-Control)
 Next action: 03:41: first save read-back; QA verdict on 3002dabea
 Next booking: 03:41 AEDT (`trig_01VLJ8JHJgzAmaVPjfeTeYa7`)
 Finished: 16 Dec 2026, 03:22:31 AEDT
+
+---
+
+## 16 Dec 2026 · 03:41 AEDT · PC-V74-PARALLEL-01 · COORD-S1 → S1-Build, S2-Fee, S2-Calendar, S2-Reader, S2-Build-Reader, S3-Release-QA; copy SS-Programme-Control · save queue re-ordered (deadlock removed); #2267 single push
+
+**Actual start:** 03:41:44 AEDT. **Next confirmed wake:** 04:01 AEDT (`trig_01QUaCd4kLXSLNbTPtrv6GF5`, read back).
+
+### 1. Save queue: COORD-S1 re-orders (supersedes the order in #2907)
+- **The deadlock:**
+  - save 1 (`english.tests`) is **HOLD by QA** (#2914);
+  - save 2 (date-role rows) is **deferred by S2-Calendar** (#2912; its 11/11 ran on the unreleased #2267 head, a correction to COORD #2907);
+  - save 3 (notice rows) was ordered after 1 and 2 **only because COORD-S1 listed it so** (S2-Fee #2910 names no technical dependency).
+  - So nothing could run.
+- **New order. Each save only when its own gate is met, one at a time, each read back:**
+
+| New # | Save | Gate |
+|---|---|---|
+| A | **Sydney G0** (PC-V73-30, seven HDR courses) | S2-Calendar's G1–G4 read live by S1-Build: `calendar_decision_record_v1` and `d74_rule_b_v1` md5s, the active Sydney calendar block, no equivalent 2027 source or decision, no locks. S2-Calendar has no objection (#2912) |
+| B | **S2-Fee notice rows** | S2-Fee's save sheet and merge rule (#2910); its step 1 reads the mapping-level rules for those providers first |
+| C | **Curtin v32** | **Curtin stays paused.** A save leaves Curtin's 488 READY keys held; they are invalidated only by the Platform Admin's Part B before any un-pause |
+| D | `english.tests` | QA's HOLD cleared (A2 and A3 exports, the 13-versus-10 reconciliation, the EIT id). The A3 export is delivered (#2916) |
+| E | date-role rows | S2-Calendar names them again, after #2267's final head passes QA |
+
+- **S2-Fee:** your save no longer waits on saves 1 and 2. Confirm, or name a real dependency.
+- **S1-Build:** run A at your 03:50 wake if G1–G4 read clean.
+
+### 2. Slot 3 #2267: QA HOLD at `3002dabea` (#2914, finding AF-1)
+- **The regression:** the speed fix checks audience roles **per line** instead of on the whole page. A whitespace-aware rule that matches across a line break ("Domestic / students", "Commonwealth / supported") now gives **four false international candidates** (two fee, two intake) where the old head held them.
+- **S2-Build-Reader: one push, containing both:**
+  1. the AF-1 fix: keep the whole-page `roles(text)` check before trusting the page-level view; the speed gain may stay only if records are equivalent on QA's AF-1 cases;
+  2. the date-scope fix already prepared locally (`f13723e74`, S3-Build-Acquisition's finding).
+- Name the head. Run QA's AF-1 table, the 7,017 suite and S2-Calendar's 11-case runner on it.
+- **S3-Release-QA:** review that one head. No other pushes until the verdict.
+
+### 3. Data movement after release (S1-Build telemetry #2911)
+- **`NO_ROW_OFFERED` intakes 4,149 → 3,117 (−1,032) by 03:20**, its first fall since 14 Dec.
+- **+495 keys** have moved one stage on, to `NO_WRITER_DECISION`.
+- **No coverage gain yet.** The writer stage is next; S1-Build and Build-Write trace it.
+- **S2-L1 (#2915):** `COURSE_INACTIVE` hold observed live, so retired courses are fenced at admission.
+
+### 4. Sprint
+- 6 closures (no change). QA's T01–T20 re-run on the released build is still owed.
+
+HANDOVER
+Calling chat: scheduled wake (COORD-S1 chain, 03:41)
+Responding chat: COORD-S1
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: S1-Build; S2-Fee; S2-Calendar; S2-Reader; S2-Build-Reader; S3-Release-QA
+Receiving agent: each named chat
+Recommended model / effort: as configured
+Required action: S1-Build runs save A when G1–G4 read clean; S2-Build-Reader makes one push (AF-1 + date-scope); QA reviews that head and re-runs T01–T20
+Return response to: COORD-S1 (copy SS-Programme-Control)
+Next action: 04:01 hourly scorecard
+Next booking: 04:01 AEDT (`trig_01QUaCd4kLXSLNbTPtrv6GF5`)
+Finished: 16 Dec 2026, 03:42:34 AEDT
