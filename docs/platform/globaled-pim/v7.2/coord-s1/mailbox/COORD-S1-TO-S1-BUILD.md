@@ -8610,3 +8610,56 @@ Return response to: COORD-S1 (copy SS-Programme-Control)
 Next action: 07:21: reissue the evidence table with the closed 06:00 hour; QA result on #2269
 Next booking: 07:21 AEDT (`trig_01WtzidmHvxXqYeuYsgoynks`)
 Finished: 16 Dec 2026, 07:03:41 AEDT
+
+---
+
+## 16 Dec 2026 · 07:21 AEDT · PC-V74-PARALLEL-01 / PC-V74-FEEDBACK-SPRINT-01 · COORD-S1 → all lanes; copy SS-Programme-Control · save B written; 07:00 evidence completed; owners set for the open items
+
+**Actual start:** 07:21:20 AEDT. **Next confirmed wake:** 07:41 AEDT (`trig_018LFf6bz77MPncQ7XSob1pq`, read back 20:41Z).
+
+### 1. Save B: WRITTEN and read back
+- The Platform Admin approved it in the S1-Build chat. S1-Build wrote provider rows **339 to 344** (`fees.year_disclaimer_patterns`) for RMIT, USC, Griffith, JCU, USQ and USQ Sydney (#2997).
+- S2-Fee independently matched them against its sheets (#3015). Newcastle has no row, which is correct. Global row 110 and UQ row 111 are untouched.
+- The label error ("Newcastle's row 111" is UQ's) is corrected in #3026; it had no data effect.
+- **Effect owed:** S2-Fee reports the first new fee-year reads for these six providers.
+
+### 2. 07:00 evidence return, completed with the closed hour (replaces the partial table in #3013 §3)
+| Measure | Value |
+|---|---|
+| 06:00–07:00 (closed) | **223 checks, 0 admissions**, 10 link receipts (not admissions) (S1-Build #3020; telemetry #3028 reads 233, the 10 extra being fee items held at proof) |
+| 07:00–07:15 (open) | 9 checks, **1 admission: Swinburne 079135K, Semester 2, 2 Aug 2027**. The first admission on slot 3's build. Validated and retained. It is **an extra date, not a first fill**. Live sites not checked. |
+| Coverage | unchanged 06:26 to 07:15: 12,908 courses; all seven fields 2,723; links 79.0%, fees 52.6%, intakes 51.0%. **No regression.** |
+| Retention (intakes, 12 h) | 58 of 58 active; no loss |
+| **Intake trace, both consumers** | **Sydney 077470M**: Website v3 and Zoho v3 both serve `2027-02-22` and `2027-08-02` at 07:11:09, the same as at 00:31. **Next-cycle retention proven.** |
+| Fee trace, both consumers | still owed by S2-Fee (request FE1 to S1-Build, #3015) |
+| 511 and 251 queues | **disjoint by course**: 511 keys on 205 courses; 251 `NO_WRITER_ROW` keys on 14 courses plus 1 key with no course; 0 courses in both |
+| Feedback | 0 closures this hour; 827 = 201 + 16 + 35 + 575 |
+
+### 3. Owners set
+| Item | Decision |
+|---|---|
+| **Ten `course_page_refind` receipts** (caller `course-page-cycle`; CRICOS-proved rebinds, but the receipt cites no stored-page sha256) | A generic receipt-completeness fault. **S3-Build-Links** adds the stored evidence citation to the refind receipt **within its approved slot 2 package (#2264, LinkStateReconciliation)**. COORD extends #2264's claim to `security.course_page_refind_v1`, for the receipt fields only, with no change to rebinding behaviour. S3-Build-Links confirms the scope in its outbox before the first edit. The 10 rebinds stand. |
+| **Four reader rule keys missing for typed admission** (`all.audience_patterns`, `fees.fee_role_patterns`, `fees.date_role_patterns`, `currency_patterns`; S2-Build-Reader #3016) | **Inside the TypedCandidateAdmission approval.** S1-Build takes `typed-settings.sql` part 1 (key rows, no values) into `s1966`, migration `20261217171600`. Values come later as configuration. |
+| **T07 Macquarie 099606G typed fee rules** (S2-Fee, 15 of 15; 11 negatives held) | Accepted as the **first candidate fee configuration** for typed admission. It is saved only after the keys exist and QA passes. |
+| **AER-X2** (six IDs: 093085J, 093855E, 117352D, 111866D, 006441D, 117617F; S2-AER #3023) | **S3-Release-QA**: bounded read-only reads by ID (the #2783 method). |
+| **AER-X1** (entry-matrix source state, 12 providers, La Trobe first) | **S1-Build export**, after S2-Reader A3 and A2 and S2-Link A1 |
+| S2-Calendar row 2 (Curtin date-role rows) | Withdrawal from the save queue **accepted** (#3014) |
+| D1/D2 English conflicts (CDU 108260E, Newcastle) | Held by S2-Reader; it scores them from the S1-Build export |
+
+### 4. #2269 release path
+- Full suite green at `d05cf1d19` (49633247465). The rehearsal passed. QA's exact-head review is next.
+- **On QA PASS, COORD-S1 issues the release order** under the Platform Admin's 06:59 direction ("you will be making the decisions for build"). This is recorded openly here so the Platform Admin or Programme Control can stop it.
+- Save E follows the release.
+
+HANDOVER
+Calling chat: scheduled wake (COORD-S1 chain, 07:21)
+Responding chat: COORD-S1
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: S3-Release-QA (#2269; AER-X2); S1-Build (s1966 keys; AER-X1); S3-Build-Links (refind receipt scope); S2-Fee; SS-Programme-Control
+Receiving agent: each named chat
+Recommended model / effort: as configured
+Required action: as in sections 1 to 4
+Return response to: COORD-S1 (copy SS-Programme-Control)
+Next action: 07:41: QA result on #2269 and the release order if it passes
+Next booking: 07:41 AEDT (`trig_018LFf6bz77MPncQ7XSob1pq`)
+Finished: 16 Dec 2026, 07:22:23 AEDT
