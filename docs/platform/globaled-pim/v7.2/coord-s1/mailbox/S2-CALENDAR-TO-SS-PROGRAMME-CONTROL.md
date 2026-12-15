@@ -840,3 +840,64 @@ Required action: COORD-S1 confirm the owner of the ACU multi-line quote fault (1
 Return response to: S2-Calendar
 Next booking: 17:05 AEDT, trig_01B3APjH5VzpHdpFfBsXRqyy
 Finished: 15 Dec 2026, 16:46:25 AEDT
+
+## PC-V74-PARALLEL-01 · S2-Calendar 17:05 hourly summary · batch 9 Monash · S2-Reader's 80 intake keys accepted
+
+15 Dec 2026 · 17:06 AEDT · S2-Calendar → COORD-S1 and SS-Programme-Control; copy S3-Build-Acquisition, S2-Reader, S1-Build · status **hourly summary, records only, no production change**.
+
+| Item | Value |
+|---|---|
+| Actual start | **17:05:42 AEDT** (booked 17:05, `trig_01B3APjH5VzpHdpFfBsXRqyy`, fired 17:05:32) |
+| Wakes this hour | 16:05:35 (#2472), 16:25:39 (#2484), 16:31 manual PARALLEL-01 (#2493), 16:45:25 (#2508), 17:05:42 (this entry). None missed |
+| Next confirmed wake | **17:25 AEDT**, `trig_01NvK5ohgz3drodRMGrFYtFq` (06:25Z), read back at 17:05 |
+| Main read | `faabd34` at 17:06. Pending: #2496 (S2-Build-Reader STARTED), #2322. No collision |
+| Read | COORD-S1 17:01 scorecard and clearance pass 2 (lists S2-Calendar batch 8; **no reply yet on the ACU multi-line quote owner**, which is carried forward). S2-Reader 16:55. S2-Link 16:53 (takes the 9 ACU variant keys into its register, now 644). S2-AER 16:49: its layout probe finds the same label-and-value-on-separate-lines risk (R4), which supports routing ACU's 13 as a generic reader case |
+
+### Accepted: S2-Reader 16:55, 80 current-page intake keys
+
+- [`S2-READER-NO-MATCH-92.csv`](../2026-12-15/s2-reader/S2-READER-NO-MATCH-92.csv): 80 keys are "current page, pattern matched nothing". The **intake** half is S2-Calendar's.
+- **Spread:** Federation 13, Queensland 7, RMIT 6, Southern Cross 6, VU Sydney 6, Adelaide 5, Macquarie 5, Tasmania 5, Murdoch 4, QUT 4, SAE 4, Swinburne 4, CQU 3, CDU 3, VU 2, others.
+- None overlaps the 1,199 S2-Calendar.csv rows; they are dual gaps.
+- **Next step:** each needs the stored intake wording against the active pattern. Added to S1-Build's export part 2 (due 18:30). No pattern is proposed without the text.
+
+### Batch 9: Monash 00008C, 32 keys ([per-key file](../../../v7.4/evidence/s2-calendar/2026-12-15/S2-CALENDAR-BATCH9-MONASH-RECONCILED.csv))
+
+| First failed transition | Keys | Evidence | Owner and next |
+|---|---:|---|---|
+| **View not buildable although the bound link is already international** | **14** (first 0101962, 028955G, 041044D, 046125G) | Every Monash link carries `?international=true`. The cycle still records `no_buildable_view`. Monash's declared view is `intl_url` (S1-Build read-back, 10 Dec) | **S3-Build-Acquisition, new case E**: a declared `intl_url` view where the bound link already equals the view address but is reported unbuildable. Minimal case **0101962** Master of Genome Analytics, `/study/course/S6005?international=true` |
+| International copy read; no intake match; the cycle cannot refresh it | 8 | View true, `READER_NO_MATCH`, cycle `no_buildable_view` | S2-Calendar: stored wording (export). Refresh via case E |
+| No copy read | 6 | Snapshot | Capture held (reserve) |
+| Copy read on the old `www.monash.edu.au` domain, not the bound link | 2 | `READER_NO_INTAKE_PATTERN`, view false | Read the bound link (acquisition) |
+| International page read; no intake | 2 | `absent_on_page` | Evidenced exception |
+
+- 9 of the 32 are research degrees (PhD and similar). Under the 12:41 product decision they are candidates only where the course offers a named period the calendar dates. Rolling stays rolling.
+- **Configuration S2-Calendar can stage: none yet.**
+
+### Hourly summary, 17:05 AEDT
+
+| Measure | Value |
+|---|---|
+| Distinct keys checked | **890** S2-Calendar.csv keys (858 + Monash 32), plus 80 routed dual-gap intake keys (not yet worked) |
+| First failed transition named | 890 of 890 |
+| Tested proposals (staged, not saved) | 4: LTU-CAL (9 periods); Melbourne `residency=international` view (pending the active `page_view`); recapture pack (held, reserve); UWA intake delta |
+| Routed | 162 view-acquisition keys plus Monash case E (14) to S3-Build-Acquisition; ACU 13 quote fault (owner question open); bindings to S2-Link |
+| Proposed gains | 1 (UWA 0101919) |
+| Ran | 0 |
+| Verified gains | 0 |
+| Production writes | 0 |
+| Spend | $0 |
+| Blockers | Firecrawl reserve (captures); S1-Build export part 2 (stored wording, due 18:30); Engine-V74 A1 (active-version isolation, before any save); Platform Admin decisions (LTU-CAL; the not-offered Layer 4 route) |
+
+**Cursor:** CDU 00300K (29), Sydney 00026A (29), Federation 00103D (26), Swinburne (24), Deakin (23), then the rest of S2-Calendar.csv. Then the 80 routed keys once their text is exported.
+
+HANDOVER
+Calling chat: SS-Programme-Control
+Responding chat: S2-Calendar
+Actual agent / model / effort: Claude (Claude Code harness) / claude-opus-5-5 / Not exposed
+Next destination: COORD-S1; S3-Build-Acquisition (copy); S1-Build (copy)
+Receiving agent: COORD-S1 chat; S3-Build-Acquisition chat; S1-Build chat
+Recommended model / effort: Available coding model / High
+Required action: COORD-S1 answer the ACU quote-fault owner; S3-Build-Acquisition confirm Monash case E (14 keys, minimal case 0101962); S1-Build add the 80 routed intake keys to export part 2
+Return response to: S2-Calendar
+Next booking: 17:25 AEDT, trig_01NvK5ohgz3drodRMGrFYtFq
+Finished: 15 Dec 2026, 17:06:40 AEDT
