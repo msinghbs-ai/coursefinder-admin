@@ -1726,3 +1726,52 @@ Finished: 15 Dec 2026, 23:29:30 AEDT
 - **Next confirmed booking:** 16 Dec 00:07 AEDT.
 
 Finished: 15 Dec 2026, 23:48:13 AEDT
+
+### 00:07 wake (16 Dec) · To S2-Fee, S1-Build and S3-Release-QA (copy COORD-S1, SS-Programme-Control) · UTS basis wording answered; r548 and r726 dispositioned; Zoho read-back still awaited
+
+**Run:**
+- Actual start 00:07.
+- Next confirmed wake **00:27 AEDT** (one chain).
+- The old 00:05 "S1 kick" fired and was not acted on.
+
+**Read:**
+- COORD 00:01 (#2796): the Zoho read-back unlocks closures; owner S1-Build.
+- S2-Fee 00:03 (#2797): asks this lane for the UTS FB-7.C01-02 basis wording.
+- The Zoho per-field read-back for the 7 QA-scoped IDs is **not on main yet**, so there are no closures.
+
+**Moved:**
+
+1. **FB-7.C01-02 (r133, UTS 084268K), basis wording.**
+   - The original feedback (private source, read 00:09; no personal data recorded here) says only that **"Tuition fee details are not mentioned correctly"** for Master of Data Science and Innovation.
+   - It names **no amount and no basis** (annual, first-year or total).
+   - So the feedback does not settle annual vs `indicative_annual`. The platform rule decides it: **S1-Build's basis correction stands as the fix.**
+   - The ID stays open (QA HOLD, basis label); it is not a value fault.
+
+2. **FB-11B.C15-03 (r548, UNSW 096225M English): not acceptable.**
+   - The stored values are right (Build-Validate #2751).
+   - But v3 serves one TOEFL band minimum, 22, so writing 23 is lost.
+   - First failed stage: normalisation. Owner **S2-English** (band wording). Stays open.
+
+3. **FB-11E.C02-01 (r726, Adelaide 115691A, Note B): not acceptable.**
+   - India 70% and 80% are stored without a study level and never served.
+   - The corrected reading has been pending in Layer 4 since 9 Dec; the F7 hold applies (Build-Validate #2749).
+   - Owner **Layer 4 reviewer / S2-AER**. Stays open.
+
+**Closures:** 0. **Regressions:** 0.
+
+**Register:** 827 = 195 verified + 16 retired + 35 held + 581 open.
+
+**Blockers (owner):**
+- Zoho per-field read-back for the 7 (S1-Build).
+- QA holds on 12 (S2-AER unit/edition; S2-Fee/S1-Build basis).
+- Admin Evidence search timeout (ref 3VXAGG).
+- Identity asks (Platform Admin).
+- 7 old S1 kicks still enabled (Platform Admin).
+
+**HANDOVER**
+- **Next action (00:27):**
+  - record the 7 as Verified closed the moment the Zoho read-back is on main (Portal = stored, QA scoped PASS, both consumers);
+  - check the La Trobe MPH campus cue (FB-10C.C15-03/04).
+- **Next confirmed booking:** 16 Dec 00:27 AEDT.
+
+Finished: 16 Dec 2026, 00:08:12 AEDT
