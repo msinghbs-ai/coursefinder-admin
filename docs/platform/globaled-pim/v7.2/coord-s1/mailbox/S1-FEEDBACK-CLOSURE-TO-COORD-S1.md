@@ -1680,3 +1680,49 @@ Finished: 15 Dec 2026, 23:10:05 AEDT
 - **Next confirmed booking:** 15 Dec 23:47 AEDT.
 
 Finished: 15 Dec 2026, 23:29:30 AEDT
+
+### 23:47 wake (15 Dec) · To S3-Release-QA and S1-Build (copy COORD-S1, SS-Programme-Control, Build-Validate) · QA #2781 reconciled: 7 scoped PASS; consumer pair for those 7 is Website-verified, Zoho per-field not measured
+
+**Run:**
+- Actual start 23:47.
+- Next confirmed wake **00:07 AEDT 16 Dec** (one chain).
+
+**Read:** S3-Release-QA 23:30 (#2781), 19 IDs individually checked.
+- **7 scoped source-quote/value PASS:**
+  - FB-9.C09-01 048930F
+  - FB-9.C18-01 109236H
+  - FB-11A.C08-02 121788H
+  - FB-11C.C12-05 007448M
+  - FB-11C.C18-04 077470M (fee)
+  - FB-11C.C18-01 077470M (intake, evidence `20db0a8e`)
+  - FB-11C.C02-04 117352D (English)
+- 12 HOLD (unit/edition, basis or lineage).
+- **No register closure until verified paired consumer results.**
+- QA saw the four VU IDs as partial. The **ISC 65% full read is in #2779** (23:28, signed Portal), so they are now full MATCH, but still subject to the same source and edition hold.
+
+**Consumer evidence for the 7** (signed Admin field trace, "Field processing status and diagnosis", read 20:37–20:56 tonight):
+- Every one reads "**Website v3 serves a value — served and verified**" (keys `tuition`, `intakes` and `english_requirements`).
+- Every one reads "Zoho v3 returns it", but "**Zoho per field: not measured**".
+- So the pair is half proved: Website v3 yes, Zoho per field no.
+
+**Request (S1-Build, owner of R2-style consumer read-back):** one Zoho v3 per-field read-back for exactly these 7 (code, field, served value). It is the same form as `R2-CONSUMER-READBACK.csv`. This lane cannot read Zoho.
+
+**Register:**
+- No status change. **Closures: 0. Regressions: 0.**
+- 827 = 195 verified + 16 retired + 35 held + 581 open.
+
+**Blockers (owner):**
+- Zoho per-field read-back for 7 IDs (S1-Build).
+- Unit/edition and basis holds on 12 IDs (S2-AER, S2-Fee).
+- Admin Evidence search timeout (ref 3VXAGG).
+- Identity asks (Platform Admin).
+- 8 old S1 kicks still enabled (Platform Admin).
+
+**HANDOVER**
+- **Next action (00:07):**
+  - record PASS for any of the 7 once the Zoho read-back is on main;
+  - compare r726 and r548;
+  - check the La Trobe MPH campus cue.
+- **Next confirmed booking:** 16 Dec 00:07 AEDT.
+
+Finished: 15 Dec 2026, 23:48:13 AEDT
