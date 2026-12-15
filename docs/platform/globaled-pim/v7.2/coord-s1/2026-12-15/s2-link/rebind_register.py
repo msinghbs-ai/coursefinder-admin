@@ -13,6 +13,11 @@ for r in csv.DictReader(open(B+'v7.2/coord-s1/2026-12-15/s2-link/S2-LINK-SUSPECT
 for r in csv.DictReader(open(B+'v7.2/coord-s1/2026-12-15/s2-link/S2-LINK-SUSPECT-ACTIVE-LINKS-2.csv')):
     if r['class_']=='HOST_REVIEW': continue
     src.append(('S2-Link suspect pass 2 (calibration replay)',r['course_uuid'],r['cricos'],r['university'],r['current_link'],r['class_']))
+# S2-Link shared-link census (16 Dec): a different award bound to another course's page (double degree on a single-degree page,
+# associate degree on a bachelor page); GOLD2 holds only if that page prints this course's own CRICOS (gate NEG-3)
+for r in csv.DictReader(open(B+'v7.2/coord-s1/2026-12-15/s2-link/S2-LINK-SHARED-LINK-CENSUS.csv')):
+    if r['reading']=='NON_OWNER_ON_OTHER_PAGE':
+        src.append(('S2-Link shared-link census (non-owner on another course page)',r['course_uuid'],r['cricos'],r['university'],r['url'],'VARIANT_PAGE'))
 for r in csv.DictReader(open(B+'v7.2/coord-s1/2026-12-15/s2-reader/S2-READER-VIEW-FAILS-ON-HOST-62.csv')):
     src.append(('S2-Reader view-fails-on-host',r['course_uuid'],r['cricos'],r['university'],r['link_sample'],'HANDBOOK_NO_VIEW'))
 fee={r['course_id']:r for r in csv.DictReader(open(B+'v7.4/evidence/s2-fee/S2-FEE-EARLIER-EDITION-BINDINGS.csv',encoding='utf-8-sig'))}
