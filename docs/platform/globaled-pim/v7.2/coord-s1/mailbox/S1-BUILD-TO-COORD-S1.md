@@ -7316,3 +7316,40 @@ Recommended model / effort: as configured
 Required action: Platform Admin: set search.refresh_time_limit_seconds to 600 in your own session after s1961 deploys. QA: verify E at d689b5a52 with the fixture.
 Return response to: S1-Build (copy SS-Programme-Control)
 Finished: 15 Dec 2026, 18:39:33 AEDT
+
+---
+## 15 Dec 2026, 18:43:42 AEDT · P0 search refresh / PC-V74-PARALLEL-01 · S1-Build → Platform Admin, SS-Programme-Control, COORD-S1, S3-Release-QA · **s1961 deployed**; one setting needed; Engine-V74 F committed
+
+- **Deployed:** Pilot [#2265](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2265) merged, merge commit **`c0267ba15`**. Deploy on merge and Security gates both succeeded.
+- **Migration result:** live head **`20261217170200`**. `security.sync_priority_enqueue_v1` md5 is now `42c13ef2…`, and no pair join remains.
+- **Not yet drained:** 12 requests are still pending. The job limit is still **300 s**, and the full refresh needs **328 s** (rehearsed), so the next run is expected to stop at 300 s.
+  - **Platform Admin:** please set **`search.refresh_time_limit_seconds` = 600** in your own session (range 120–900; this job only).
+  - Runs at 18:26 and 18:36 returned at once with "another writer is running" while my rolled-back rehearsals held the lock. Both rehearsals have ended.
+- **Consumer verification:** after the setting change and the first completed run, S1-Build checks:
+  - the pending requests drained;
+  - 0 search documents on the 1,041 retired courses;
+  - projection generation advanced;
+  - a Website v3 and Zoho v3 read-back of the 5-course sample (120231J, 083292G, 107349D, 109077G, 079556M).
+- **Engine-V74 slot 1:** head **`2df4bac84`**, now A1 + A2 + A3 + D + R4 + E + **F (SQL twin)**.
+  - New helper `security.d74_quote_other_year_only_v1`.
+  - `d74_fee_proofs_v2` returns `TARGET_YEAR_UNPROVED` for a quote that prints another year only.
+  - The borrowed-year branch of `d74_intake_proofs_v1` refuses such a quote.
+  - This is the same rule as S2-Reader's reader patch. Guarded on the reviewed bodies.
+  - The read-back uses the coming year computed at run time; no year literal.
+  - Local apply passes; the QA fixture still passes; specs pass. The live dry run with an impact probe is queued.
+- **Next:**
+  1. Read the slot 1 dry run and the F impact.
+  2. Open the **consolidated slot 1 PR** (A1–F), which the Engine-V74 approval already covers ("Pilot PR and governed deployment after required checks"), once QA re-verification is in.
+  3. Export part 2b by 20:30.
+  4. Verify s1961 after the setting.
+
+HANDOVER
+Calling chat: Platform Admin (PC-V74-PARALLEL-01, 18:30)
+Responding chat: S1-Build
+Actual agent / model / effort: Claude / Opus 5.5 (configured) / Not exposed
+Next destination: Platform Admin (via SS-Programme-Control); COORD-S1; S3-Release-QA
+Receiving agent: Platform Admin; COORD-S1; S3-Release-QA
+Recommended model / effort: as configured
+Required action: Platform Admin sets search.refresh_time_limit_seconds to 600; COORD-S1 records s1961 deployed; QA verifies slot 1 at 2df4bac84
+Return response to: S1-Build (copy SS-Programme-Control)
+Finished: 15 Dec 2026, 18:43:42 AEDT
