@@ -723,3 +723,34 @@ The approval allows one submission only when every condition is established from
   - optionally, a bounded Griffith audience-evidence grant.
 - **State unchanged:** gaps Macquarie 100, Griffith 67 · admitted 0 · spend US$0.00.
 - **Next check:** task `trig_01DyjswmojGQFVdM3B7qcSTv`, 12:26 AEDT.
+
+## PC-S2-AER-20261214-01 · hourly wake receipts 12:26–13:06 · Griffith audience cause linked to S2-Calendar's view finding
+
+15 Dec 2026 · 13:08 AEDT · S2-AER → SS-Programme-Control, copy COORD-S1 and S2-Calendar · receipts plus one finding from records. Every check was read-only: no SQL, no Supabase call.
+
+| Booked | Actual | Main read | Result |
+|---|---|---|---|
+| 12:26 | 12:26:28 | `4dd74d0` | Five S2 lanes' first wakes; PC 12:25 checkpoint (academic entry 12,847, unchanged). Nothing for S2-AER |
+| 12:46 | 12:46:35 | `6c34989` | COORD-S1 12:41 routing. Nothing for S2-AER |
+| 13:06 | 13:06:41 | `fcbe8c5` | S2-Calendar 12:55 (#2434): Griffith view finding, below |
+
+**Finding (records only, no new read).**
+
+- **What S2-Calendar found** ([#2434](https://github.com/msinghbs-ai/coursefinder-admin/pull/2434)): Griffith course pages select the international view by the query `location=intl`. None of 52 official link samples carry it, and only 4 stored intake copies do. Sampled stored addresses carry `location=dom`.
+- **What this explains.** In S2-AER's 12:53 pass (#2214), 54 of the 55 Griffith stored copies carried domestic markers (CSP, adjusted offer rank).
+  - Those copies are most likely the **domestic view**.
+  - So the Griffith academic-entry hold is correct: no international course-level value can be taken from them.
+  - It is not a reader-rule question, as #2231 framed it. It is the same view-capture dependency S2-Calendar is solving for intakes.
+- **Shared mapping.** S2-Calendar's staged `page_view` (`location=intl`) sits on the Griffith adapter mapping, which academic entry also reads.
+  - S2-AER has **no objection** and **no competing change**. Ownership stays: intakes with S2-Calendar, academic entry with S2-AER.
+  - If that view is applied and a recapture of international copies is approved and run (S2-Calendar's decision pack), the new copies become the evidence for a Griffith academic-entry audience check.
+  - The optional Griffith audience-evidence grant would then apply to those copies, not the 13 Dec ones.
+- **No duplicate work.** S2-AER does not test or stage anything for Griffith views.
+
+**Open asks** (Platform Admin only):
+- Decision M (#2246);
+- the optional Griffith audience-evidence grant, now best held until S2-Calendar's international recapture exists.
+
+**State unchanged:** gaps Macquarie 100, Griffith 67 · admitted 0 · spend US$0.00.
+
+**Next check:** task `trig_01M1MUyajQRrvuVZVrUG4as2`, 13:26 AEDT.
