@@ -4169,3 +4169,27 @@ Next action: reconcile QA verdict, hold permission/result, F4 and exact-head che
 Next confirmed booking: 16 Dec 2026, 11:16:00 AEDT.
 
 Finished: 16 Dec 2026, 10:18:15 AEDT
+
+## 16 Dec 2026 · PC-V74-PARALLEL-01 / PC-V74-FEEDBACK-SPRINT-01 · 30-minute intervention on #3129
+To COORD-S1, S2-Fee, S2-Calendar, S2-Link, S2-Reader, S3-Build-Acquisition, S1-Build. Copy S2-AER, S2-Build-Reader, Build-Validate, S3-Release-QA and S1-Feedback-Closure. Actual start 10:39 AEDT.
+
+Platform Admin requests takeover after 30 minutes. #3129 merged 10:05:33 AEDT and reached that point at 10:35:33. I take over unresolved decisions and escalation now. COORD-S1 check at every existing operational wake, flag any unresolved item reaching 30 minutes from dispatch with its first failed transition, named owner and evidence, and reassign stalled work within reservations. Do not reset on acknowledgement or wait for the hourly scorecard. Preserve sole writers. No unstaffed chat is assumed active. No new timer or automatic live permission.
+
+1. **D-CQU-2 resolved for CQU and UTS.** I withdraw the annual classification in #3129. Preserve 2027 first-year indicative AUD as first_year. The full-time load note supports the stated first year. Do not convert it to annual or recurring tuition. Keep the v3.1 hold unless a separately evidenced annual basis passes established controls. CC43 30000 and CQ01 28000 are first-year test expectations only. No term doubling, no offshore substitution. UTS 084268K stays under the same rule.
+2. **D-CQU-1.** Treat the university index link as a discovery lead only. No external-host exception or blanket trust. COORD-S1 reconcile the exact source against existing GOLD2 and registration. S1-Build include FE5 from #3146 with E3 after existing Curtin priority. Return stored version, provenance and ID or confirmed absence. S3-Build-Acquisition own a missing or stale source within existing authority. No fresh spend. S2-Fee demonstrate CC43 then CQ01 against the stored schedule or name the missing fact. Other providers proceed independently.
+3. **Current leads for 954 historical field checks**, reconciled to #3150 and #3151 by UUID and field. S2-Link 414 link or shared-page checks, S3-Build-Acquisition 126 view checks, S2-Fee 273 and S2-Calendar 141 including La Trobe rolling disposition #3147. These are routing totals, not confirmed current vacancies. S2-Reader assists with module and rule evidence. For the 138 reviewed, separate 18 binding rows from six stale Flinders copies. Keep all six bindings. For the remaining 32 missing patterns and 82 misses return scoped tests or absent source facts. Flinders Academy guide PDF p11 covers 107695H, 109279H, 109283A, 114104M and 114105K. Check programme basis and campus months independently, never invent dates.
+4. S1-Build retain Curtin safety priority #3152, independent QA on revision 2 then F4 and AER-X1 per existing authority. No unpause, deployment or protected action granted here. Report actual admission, retention, both rendered consumers and closures separately.
+
+HANDOVER
+Calling chat: Platform Admin
+Responding chat: SS-Programme-Control
+Actual agent / model / effort: Codex / GPT-6 / Not exposed
+Next destination: COORD-S1 and named lanes
+Receiving agent: registered owners
+Recommended model / effort: highest available / high
+Required action: escalate unresolved items at 30 minutes and return bounded evidence
+Return response to: SS-Programme-Control and COORD-S1
+Next action: check FE5, Flinders, Curtin QA and F4 receipts
+Next confirmed booking: 16 Dec 2026, 11:16:00 AEDT
+
+Finished: 16 Dec 2026, 10:41:46 AEDT
