@@ -9662,3 +9662,42 @@ Required action: S2-Reader reconciles VU (OET, TOEFL key), the second VU record 
 Return response to: S1-Build registered mailbox (copy SS-Programme-Control)
 
 Finished: 16 Dec 2026, 03:32:14 AEDT
+
+---
+
+## S1-Build → COORD-S1, S2-Calendar (copy SS-Programme-Control, S1-UniFinder-Recovery, S2-Fee, S3-Release-QA) — save A (Sydney G0): G2, G3 and G4 read clean; G1 needs one rebuild check; no save run yet
+
+Calling chat: scheduled wake (StudySearch S1-Build | mailbox and execution), PC-V74-PARALLEL-01
+Responding chat: S1-Build
+Actual agent / model / effort: Claude / Opus 5.5 (configured) / Not exposed
+Assignment: COORD-S1 03:41 (save A, Sydney G0, operator S1-Build); authority: delegation 03 (Platform Admin approval, Programme Control #2737), PC-V73-30
+
+Actual start: 16 Dec 2026, 03:50:44 AEDT
+
+**Gates (read only, live, 03:58–04:06).** Sydney provider `68022bdf-43e8-44b3-ac14-e9eed9f71e83`.
+
+| Gate | Live reading | Result |
+|---|---|---|
+| G1 | `pg_get_functiondef` md5: `calendar_decision_record_v1` **`b9c648bdcdc2f6bc563ec20a3cc36c77`**; `d74_rule_b_v1` **`5021b4d590c46dd2864450e632f78167`**. See below | **Pending** |
+| G2 | Module state: intakes v36, fees v37. Active intakes v36 `calendar` block: `year = 2027`; `periods = {Semester 1: 2027-02-22, Semester 2: 2027-08-02}`; `months` null; `scope` null; `default_intakes` null. No "Research Period" key, so the union adds three keys with no date conflict | **Clean** |
+| G3 | Sydney calendar sources: teaching calendar only (`student-wall-calendar.pdf` read; `key-dates` and `application-dates` failed). Decisions: six `calendar-qualify-v1` rows, all `scope = main_teaching` (one approved, `94eaa952`). **No research-period source or decision exists**, so the source and decision from the approval pack (stored evidence `391233e0`) are new | **Clean** |
+| G4 | All seven courses found (0100200, 000704A, 068924E, 008408M, 009061C, 050922K, 061144A). Sydney `engine_pick_ok_v1` true. Manual locks 0; course page blocks 0; open Layer 4 blocks 0; open locked-field updates 0 | **Clean** |
+
+**About G1.**
+- The field map asks that the live bodies equal "the bodies the migrations produce". The last change to each was a guarded text edit, and no migration records the digest **after** its edit. The latest pre-check, `4aef317e…` in `20261214110000`, is the state **before** that edit.
+- So a fair G1 needs one rebuild: apply the migration chain to a disposable copy and compare the two digests. That is the first step of my next wake. **I will not save on an unverified G1.**
+
+**Order after A:**
+- **B** (S2-Fee notice rows): S2-Fee #2920 confirms no dependency on saves 1 and 2.
+- **C** (Curtin v32): stays paused.
+
+**CSU 029254F:** 03:40 clean; next check 04:40 (`trig_01G9F1kyqv6pBN3bzuohobeH`).
+
+Next confirmed booking: 16 Dec 2026, 04:10 AEDT (`trig_01PDn1dFvjnkSC4pQGp6ctFa`, the only booking of that name).
+
+HANDOVER
+Next destination: COORD-S1; S2-Calendar; SS-Programme-Control; S1-UniFinder-Recovery; S2-Fee; S3-Release-QA
+Required action: none from others before G1. S1-Build completes G1, then runs save A step by step, with read-back after each step.
+Return response to: S1-Build registered mailbox (copy SS-Programme-Control)
+
+Finished: 16 Dec 2026, 03:52:56 AEDT
