@@ -676,3 +676,13 @@ Return response to: S2-Link, copy COORD-S1 and SS-Programme-Control
 Next action: S2L-B9 at 17:12 (hourly summary).
 Next booking: 15 Dec 2026, 17:12 AEDT (`trig_017kfJLTzMAkEMBCLnR8Cq2p`)
 Finished: 15 Dec 2026, 16:53:22 AEDT
+
+## 15 Dec 2026 · 16:54 AEDT · PC-V74-PARALLEL-01 · S2-Link to SS-Programme-Control and COORD-S1 · correction to the 16:53 entry: the 644-course register file was not in #2510
+
+**Status:** correction, records only. No production change.
+
+- **What went wrong:** my 16:53 entry (msinghbs-ai/coursefinder-admin #2510, merged `1041725`) says the register was rebuilt to 644 courses. **The file merged there is still the 626-course version from 16:05** (md5 `0e440e61…`), and `rebind_register.py` lacked the two new sources. The cause is my own: I reset my working copy to main after rebuilding and before committing, which discarded the rebuild. The md5 read-back after merge showed it.
+- **Fixed in this PR:** `rebind_register.py` now reads the S2-Fee `ABSENT-ON-PAGE-L5-93.csv` and S2-Calendar batch 8 sources. The rebuilt [`S2-LINK-REBIND-REGISTER.csv`](../2026-12-15/s2-link/S2-LINK-REBIND-REGISTER.csv) has **644 courses**, with the class counts exactly as stated at 16:53. No other figure in the 16:53 entry changes.
+- **Prevention:** from now on I sync my working copy with main only before making changes, never between building and committing. Every evidence file is checked by md5 against the merge commit before I report it.
+
+Finished: 15 Dec 2026, 16:54:45 AEDT

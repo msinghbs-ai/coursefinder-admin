@@ -23,6 +23,10 @@ for r in csv.DictReader(open(B+'v7.2/coord-s1/2026-12-15/s2-reader/S2-READER-VIE
     if r['next_owner'].startswith('S2-Link') or r['cricos'] in ('0101740','092445J'): src.append(('S2-Reader Newcastle/UQ/Murdoch',r['course_uuid'],r['cricos'],r['university'],r['link_sample'],'HANDBOOK_NO_VIEW'))
 for r in csv.DictReader(open(B+'v7.2/coord-s1/2026-12-15/s2-reader/S2-READER-P1-FOR-S2-LINK-105.csv')):
     if r['where_the_old_year_is']!='copy only': src.append(('S2-Reader P1 old edition',r['course_uuid'],r['cricos'],r['university'],r['link_sample'],'EARLIER_EDITION'))
+for r in csv.DictReader(open(B+'v7.4/evidence/s2-fee/ABSENT-ON-PAGE-L5-93.csv',encoding='utf-8-sig')):
+    if 'S2-Link' in r['owner']: src.append(('S2-Fee absent-on-page L5',r['course_id'],r['cricos'],r['provider'],r['page_of_record'],'NON_COURSE_PAGE' if any(k in r['page_of_record'] for k in ('cass.','cbe.','asiapacific.','bellschool.','future-students')) else 'HANDBOOK_NO_VIEW'))
+for r in csv.DictReader(open(CAL+'S2-CALENDAR-BATCH8-NOTREDAME-ECU-ACU-RECONCILED.csv',encoding='utf-8-sig')):
+    if 'S2-Link' in r['owner']: src.append(('S2-Calendar ACU batch 8 (variant page)',r['course_uuid'],r['cricos'],r['university'],r['link_sample'] or r['intake_source_url'],'VARIANT_PAGE'))
 U3={r['course_uuid'] for r in csv.DictReader(open(B+'v7.2/coord-s1/2026-12-15/s2-link/S2-LINK-U3-63-BINDING-CHECKS.csv'))}
 def yr(u):
     m=re.search(r'(?:/|year=)(20\d\d)(?:/|$|&)',u); return int(m.group(1)) if m else None
@@ -37,6 +41,7 @@ for x in by.values():
     if 'Canberra' in x['university']: cls,own='EXCLUDED_CANBERRA','S1-Build'
     elif 'Curtin' in x['university']: cls,own='EXCLUDED_CURTIN_PAUSED','held'
     elif fl & {'NON_COURSE_PAGE','LEGACY_FINDER'}: cls,own=sorted(fl & {'NON_COURSE_PAGE','LEGACY_FINDER'})[0],'S2-Link; Platform Admin remediation decision'
+    elif 'VARIANT_PAGE' in fl: cls,own='VARIANT_PAGE','S2-Link; the read page is another variant (e.g. a double degree)'
     elif 'BINDING_MISSING' in fl: cls,own='BINDING_MISSING','S2-Link'
     elif y and y<2027: cls,own='EARLIER_EDITION_%d'%y if y<2026 else 'EDITION_2026','S2-Link; needs a stored 2027 own page'
     elif 'EARLIER_EDITION_URL' in fl: cls,own='EARLIER_EDITION_PAGE','S2-Link; needs a stored current own page (edition per the routing lane, not in URL)'
