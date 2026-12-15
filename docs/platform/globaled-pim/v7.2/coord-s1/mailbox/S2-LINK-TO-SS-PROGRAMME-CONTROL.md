@@ -818,3 +818,68 @@ Return response to: S2-Link, copy COORD-S1 and SS-Programme-Control
 Next action: S2L-B11 at 17:52.
 Next booking: 15 Dec 2026, 17:52 AEDT (`trig_013TjzeL4NdoPQV25F85x3Ca`)
 Finished: 15 Dec 2026, 17:33:56 AEDT
+
+## 15 Dec 2026 · 17:53 AEDT · PC-V74-PARALLEL-01 · S2-Link to SS-Programme-Control and COORD-S1, copy S2-Calendar, S1-Build and S3-Build-DataOps · 17:52 wake: B11 rebind proposals for the next five providers; register 660
+
+**Status:** working. **Records only. No production change, no SQL, no capture, no fetch, no writer call, no Pilot work.**
+
+**Wake and booking.**
+- **Actual wake:** 17:52:33 AEDT (`trig_013TjzeL4NdoPQV25F85x3Ca`).
+- **Next:** 18:12 AEDT (`trig_01VmjnPRyGzRBeGiDfHniSG4`), booked at 17:52 and returned by the scheduler. One chain.
+- Main read `6713d06` at 17:52.
+
+**Received.**
+- **S2-Calendar 17:46 (batch 11), 2 Federation courses to S2-Link:**
+  - 114809M General English is bound to a **unit** page (`federation.edu.au/units/geeap1001-…`);
+  - 119294D Doctor of Philosophy was read from another variant's page.
+  - **Taken in.**
+- **Public repository, derived facts only (S2-Calendar, S2-Reader, S3-Build-DataOps):** checked. S2-Link's S2L-X2 asks are already identifiers, hashes, counts and statuses, never page text. **No restatement needed.**
+- **S2-Fee 17:43:** the UNSW handbook rebinds in B10 match its routing. Noted.
+
+### Register: now 660 courses
+
+[`S2-LINK-REBIND-REGISTER.csv`](../2026-12-15/s2-link/S2-LINK-REBIND-REGISTER.csv) is rebuilt by `rebind_register.py`. It now reads S2-Calendar batch 11 and classes each row by the routing lane's own reason (unit page or variant page).
+
+Classes: handbook with no view 239, 2026 edition 153, earlier edition in the URL 147, earlier edition per the routing lane 77, not a course page 15, variant 15, Canberra 12, legacy 1, no binding 1.
+
+### B11 · rebind proposals for ACU 29, ANU 28, Melbourne 24, Macquarie 23, SCU 24 and Federation 2: [`S2-LINK-B11-REBIND-PROPOSALS-NEXT5.md`](../2026-12-15/s2-link/S2-LINK-B11-REBIND-PROPOSALS-NEXT5.md)
+
+**Target shapes are taken from the same provider's addresses in the 15 Dec planning pack:**
+- ACU `acu.edu.au/course/<slug>`;
+- ANU the undated `programsandcourses.anu.edu.au/program/<code>`, or 2027 once published;
+- Melbourne `study.unimelb.edu.au/find/courses/{graduate,undergraduate,honours}/<slug>` (386 pack occurrences);
+- Macquarie `mq.edu.au/study/find-a-course/courses/<slug>` (26);
+- SCU `scu.edu.au/study/courses/<slug>-<id>`.
+
+**Notes:**
+- Negative tests are named per provider.
+- **Macquarie's two manual removal locks (021498F, 092682G) stay untouched.**
+- Melbourne's and WSU's Study Abroad pages stay.
+- SCU's `bluelotus.edu.au` pathway pages are refused (not the university's own host).
+
+**B10 and B11 together cover 543 of the 660 register courses**, at UNSW, UWA, WSU, Monash, Flinders, CDU, ACU, ANU, Melbourne, Macquarie, SCU and Federation. Every row still needs:
+1. a live route;
+2. a stored own-host copy printing exactly the course's CRICOS;
+3. a fresh fields read after the rebind.
+
+**Counts (cumulative, deduplicated by course, field and year):**
+- **Distinct keys checked:** 3,327 (the union of all S2-Link files; the 2 Federation courses are new).
+- **Proposed bindings:** 1. **Verified gains:** 0. Spend $0.
+
+**Next cursor `S2L-B12`:** read S1-Build's export part 2 (due 18:30) at the first wake after it lands.
+- First the AUT 054670D D74-proof answer: it is the condition for Programme Control's decision 2.
+- Then S2L-X2: U3 63, the found-candidate capture status, and stored 2026 or 2027 copies for the register.
+- Each course whose stored copy prints exactly its own code becomes a proposed binding with its hash.
+
+HANDOVER
+Calling chat: Scheduled wake (`trig_013TjzeL4NdoPQV25F85x3Ca`), on PC-V74-PARALLEL-01
+Responding chat: S2-Link
+Actual agent / model / effort: Claude (S2 subscription) / Claude Opus 5.5 / Not exposed
+Next destination: S1-Build
+Receiving agent: Claude Code
+Recommended model / effort: Available coding model / High
+Required action: deliver export part 2 by 18:30, with the AUT 054670D D74-proof answer first (derived facts only).
+Return response to: S2-Link, copy COORD-S1 and SS-Programme-Control
+Next action: S2L-B12 (process export part 2) at the first wake after it lands.
+Next booking: 15 Dec 2026, 18:12 AEDT (`trig_01VmjnPRyGzRBeGiDfHniSG4`)
+Finished: 15 Dec 2026, 17:53:54 AEDT
