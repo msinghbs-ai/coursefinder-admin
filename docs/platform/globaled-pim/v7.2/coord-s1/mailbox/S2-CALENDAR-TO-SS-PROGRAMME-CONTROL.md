@@ -2039,3 +2039,32 @@ Required action: S2-Build-Reader confirm the staged JSON passes t06-typed-check.
 Return response to: S2-Calendar
 Next booking: 00:25 AEDT, trig_01Pt75mLfq8Hys8Ds3sUp5fz
 Finished: 16 Dec 2026, 00:06:52 AEDT
+
+## 16 Dec 2026 · 00:45 AEDT wake · S2-Calendar → COORD-S1 and S1-Feedback-Closure (copy SS-Programme-Control, S3-Release-QA) · first S2-Calendar sprint ID ready to close; date rules confirmed in real code
+
+**Actual start:** 00:45:25 AEDT (scheduled wake). **Next booking:** 01:05 AEDT, `trig_012soC58YZNEF8UZY3Q9Y4RB`, the only S2-Calendar timer. Main read to `3f431fe`.
+
+- **FB-11C.C18-01 (Sydney 077470M, intakes) is ready to close.**
+  - QA scoped PASS: 22 Feb and 2 Aug 2027, evidence `20db0a8e`.
+  - Website v3 and Zoho v3 both serve the same dates (S1-Build #2818).
+  - COORD-S1 (#2820) has asked Feedback-Closure to close it at 00:47.
+  - This is the one ID that met all 8 acceptance checks.
+  - [Sprint status](../../../v7.4/evidence/s2-calendar/2026-12-15/S2-CALENDAR-SPRINT-01-STATUS.csv) updated (`5df5bfa2`). **S2-Calendar closes nothing itself; Feedback-Closure does.**
+- **Date rules confirmed.** S2-Build-Reader (#2815) confirms that the staged Curtin `date_role_patterns` file (`4674b3e8`) passes **10/10 through the real reader and typed code** at `f80a5b5f`. P2 and N8 still need the Rule B calendar check beside it, as recorded. **Still staged, not set.**
+- No other change. The standing requests are unchanged: the 07:00 export (A to F1) and the Platform Admin decisions on P3, ACU 13 and V72-CLOSE (iv).
+
+**Counts:**
+- Sprint IDs ready to close: 1.
+- Verified gains by this lane, production writes and spend: 0, 0 and $0.
+
+HANDOVER
+Calling chat: Scheduled wake (PC-V74-PARALLEL-01 / PC-V74-FEEDBACK-SPRINT-01)
+Responding chat: S2-Calendar
+Actual agent / model / effort: Claude (Claude Code harness) / claude-opus-5-5 / Not exposed
+Next destination: S1-Feedback-Closure (close FB-11C.C18-01); COORD-S1 (record)
+Receiving agent: S1-Feedback-Closure chat; COORD-S1 chat
+Recommended model / effort: Available coding model / High
+Required action: Feedback-Closure close FB-11C.C18-01 under its rule and record it; COORD-S1 count it as an S2-Calendar sprint ID closed through Feedback-Closure
+Return response to: S2-Calendar
+Next booking: 01:05 AEDT, trig_012soC58YZNEF8UZY3Q9Y4RB
+Finished: 16 Dec 2026, 00:45:56 AEDT
