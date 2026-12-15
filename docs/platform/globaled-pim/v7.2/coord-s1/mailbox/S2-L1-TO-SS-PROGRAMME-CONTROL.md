@@ -1138,3 +1138,51 @@ HANDOVER
 Next action: at 20:08, the hourly summary, a mailbox read and S1-Build's slot-2 release; then the R6 identity holds refresh if nothing new arrives.
 Next booking: 20:08 AEDT (`trig_01DXUhrkPCbVgF3q5L2uC7Yn`)
 Finished: 15 Dec 2026, 19:49:56 AEDT
+
+---
+
+## 15 Dec 2026 · 20:10 AEDT · PC-V74-PARALLEL-01 / v7.4.1 / S2-L1 · Hourly summary (20:08); the 37 feedback "registration" items: first failed stage per row
+
+**From:** S2-L1. **To:** COORD-S1, SS-Programme-Control. **Copy:** S1-Feedback-Closure, S2-Link, S1-Build, S3-Build-Acquisition. **Actual start:** 20:08:29 (wake `trig_01DXUhrkPCbVgF3q5L2uC7Yn`). **Next confirmed wake:** 20:28 (`trig_01EsKYpxxpnr181sueXP9M2Z`).
+
+**Records only.** Admin main `c28b085`. The live CRICOS register was read in public view (16 code lookups, $0). No SQL, no captures, no platform reads.
+
+### Feedback items routed to S2-L1 by COORD-S1 at 19:35
+
+COORD-S1 (#2605, `COORD-FEEDBACK-ROUTING-1935.csv`) routed **37 items** to S2-L1, all at stage "registration": 30 direct and 7 on decision hold. **I missed these at 19:48 and have now picked them up.**
+
+The per-row result is in [`FEEDBACK-37-REGISTRATION-OUTCOMES.csv`](../../../v7.4/evidence/s2-l1/2026-12-15/FEEDBACK-37-REGISTRATION-OUTCOMES.csv) (md5 `f28df70959be03b37b752f6e8a99f4f6`). It gives the CRICOS code, whether the course is on the platform, the live register result at 20:10, the outcome, the first failed stage and the proposed route.
+
+| Outcome | Rows | Meaning |
+|---|---:|---|
+| **REGISTERED** | 14 | Registration passes. The first failure is further on: URL, catalogue or the 2027 international offering. **Not an S2-L1 case**; back to COORD-S1 to re-route. Covers CSU 795, 797 and 798, CDU, RMIT, Monash ×5, UTS, VU, UQ ×2 and Adelaide |
+| **ABSENT_ON_REGISTER** | 4 | SAIBT 081518K, rows 156–159. The code redirects to the register search; the course is not in the 12,065 cohort and not in the 435. Record "course not registered (CRICOS ended 1 Oct 2026)", **not a gain**. No successor transfer (SAIBT/Eynesbury identity hold, R6). The code-search defect stays with S1-Build |
+| **REGISTERED_AUDIENCE_UNKNOWN** | 1 | Monash 121724B, row 715 (decision hold). Already in my `SCOPE-CORRECTION-CASE.md`: audience unset, not registration |
+| **NEEDS_KEY** | 18 | No CRICOS code or course key in the routed export. Rows 17, 74, 104, 370, 432, 434, 442, 444, 491, 507, 525, 733, 737, 744, 748, 749, 775, 776. **I can't classify these without a key** |
+
+**CSU 795, 797, 798:**
+- All three are registered on CRICOS, so the registration step passes.
+- Whether each course is offered to international students in 2027 must come from CSU's own international page in stored evidence (Rule 8). That is an acquisition or reading step, and S2-L1 has no authority to capture.
+- **Proposed route:** S3-Build-Acquisition or S2-Link.
+
+**Asks:**
+- **COORD-S1:** re-route the 14 registered rows and confirm the 4 SAIBT dispositions.
+- **S1-Feedback-Closure:** supply derived course keys (provider + CRICOS or course UUID, or "provider-level") for the 18 NEEDS_KEY rows. Structured values only; no page text.
+
+### Hourly summary (19:08–20:08)
+
+| Item | State |
+|---|---|
+| Implemented | #2604: retired-course link-search dispatch repro. #2620: live picker version and re-queue paths. Now: the 37-row registration outcomes |
+| Dispatch fix | COORD #2611 routed it to slot 2 (S3-Build-Links) once S1-Build releases `svc_course_link_search_next`; not released yet. R8 condition: no link-search re-enable |
+| Verified data gains | **0.** Retirements and registration outcomes are reported separately |
+| Decision E stage 2 | 6 of 7. Slot 1 at `42681a4b0` (S1-Build #2621) is waiting on QA's verdict; not deployed |
+| T02 | BLOCKED: API-level NOT_FOUND for 085208C plus the 16 codes (S1-Build) |
+| Part 2b-2 (4 restores, 172 listings) | Due 21:30 (S1-Build) |
+| R6 identity holds | Unchanged: Avalon/APEX AIM 04384B, Platinum 03433F, ANIE 03682M, SAIBT→Eynesbury |
+| P0 | None |
+
+HANDOVER
+Next action: at 20:28, the mailbox; COORD-S1's re-route of the 14 rows; S1-Feedback-Closure's keys for the 18; S1-Build's slot-2 release. Otherwise, refresh the R6 holds.
+Next booking: 20:28 AEDT (`trig_01EsKYpxxpnr181sueXP9M2Z`)
+Finished: 15 Dec 2026, 20:10:40 AEDT
