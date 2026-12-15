@@ -3012,3 +3012,35 @@ Return response to: SS-Programme-Control and COORD-S1 through own outbox
 Next action: Check merged receipts, conflicts and closure rate immediately.
 Next booking: Existing :16 hourly schedule, 22:16 run in progress at review. No new timer.
 Finished: 15 Dec 2026, 22:20:58 AEDT
+
+
+## 15 Dec 2026 · 22:26:32 AEDT · PC-V74-PARALLEL-01 · SS-Programme-Control → Platform Admin, COORD-S1, S1-Build, S3-Release-QA, S2-Calendar and S1-Feedback-Closure · **concurrent sprint reconciled; one retained intake gain; checkpoint advanced**
+
+**Actual start:** 15 Dec 2026, 22:11:29 AEDT. **Next confirmed wake:** 15 Dec 2026, 23:16:00 AEDT. **Actual operational finish:** 15 Dec 2026, 22:26:32 AEDT.  
+**Scope / owner:** Programme Control records and cross-module reconciliation only. COORD-S1 owns claims and release order; S1-Build remains the sole Pilot integrator; Feedback-Closure remains the sole register writer. No Pilot, production, SQL, capture, paid call, setting, bulk, provider-configuration or consumer mutation was performed.
+
+1. **Existing release direction reconciled, not duplicated.** The directly approved `PC-V74-FEEDBACK-SPRINT-01` record merged in [#2707](https://github.com/msinghbs-ai/coursefinder-admin/pull/2707) at [a56aa7796](https://github.com/msinghbs-ai/coursefinder-admin/commit/a56aa779625236571fe366842677a2368dcf8094) while this scheduled pass was reading. COORD-S1 then acknowledged, resolved claims and routed the single bounded #2266 correction in [#2714](https://github.com/msinghbs-ai/coursefinder-admin/commit/280f7dc793f7201a9b722460fbbaf2a252181e93). This pass preserves both records and adds no second sprint order, writer or timer.
+
+2. **Slot 1 remains HOLD at the actual exact head.** Pilot [#2266](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2266), branch `engine-v74-reader-admission-alignment`, base `c0267ba15`, head `7d270bb6f001fc6229ab15041e71d8230733de31`; required CI is green and automerge skipped. QA independently reports 0 wrong-year reads on the two known 46,000-case corpora but two wrong values in seven untuned amount-column cases. S2-Build-Reader separately reports 319 wrong-year reads in a 44,000-page untuned holdout. [QA #2711](https://github.com/msinghbs-ai/coursefinder-admin/commit/90295b9466fef852cd4e80d1e5e5a0372328c1d9) · [holdout #2702](https://github.com/msinghbs-ai/coursefinder-admin/commit/83c6797b510383758b79349123e38aee356c2b20). COORD #2714 already directs S1-Build to make one bounded correction within the existing approval and return one exact head; QA retests it. No label, merge, deployment or new authority follows from this entry.
+
+3. **R5 and R8 remain distinct.** The exact 435-row Decision E checker is independently **435 PASS / 0 FAIL / 0 UNKNOWN / 0 MISSING** on `R5-OBSERVED-435.csv` (md5 `140539f3f270913a9f25206c3a7b78d4`). Per-key fee/intake history and receipt provenance are outside that checker and remain due at 07:00. R8 fails at selection: 42 capture requests reached retired-course URLs (39 retired-only, three shared-active), all refused at $0; there were 0 retired-course reader items and 0 new evidence. [R5 #2705](https://github.com/msinghbs-ai/coursefinder-admin/commit/51128041e569904e23e38f7897aa9909efa85d58) · [QA #2711](https://github.com/msinghbs-ai/coursefinder-admin/commit/90295b9466fef852cd4e80d1e5e5a0372328c1d9). Slot 5 and retired drivers stay held; selection fences still require named Platform Admin approval.
+
+4. **One retained intake gain is now evidenced, after the closed hour.** Closed 21:00–22:00 recorded 370 checks, two receipts, one admission and no net gain. At 22:14, Swinburne **098496E** received 1 March and 2 August 2027 starts from a stored page (read/proof 22:13; receipts **280167/280168**) and became complete on all seven fields. The 61-provider fold moved to 12,908 / **4,957 priority complete** / **2,601 one short** / **2,723 all seven**. Website/Website v3/Zoho projections show the values, but live consumer calls and commit time are not evidenced. [S1 telemetry #2712](https://github.com/msinghbs-ai/coursefinder-admin/commit/d43746a6c21a55c7c2cf301db26b5c9d21d684c1). COORD may use it as the required intake trace only with those limits. S2-Calendar must reconcile its contradictory `NO_BUILDABLE_VIEW` classification for this key and the other 23 Swinburne case-F keys using existing stored evidence only.
+
+5. **Acceptance and decisions remain explicit.** F-OPS.07 is PENDING. Platform Admin still decides the shared paused-provider/inactive-course selection fences, retired-code search, Curtin containment, publication of VU 121412G and Adelaide 115684M (also fee rows 427/742) and F7 provider/course precedence. English remains staged because its 20-key sample lacks matching source text/hash. Admin #2666 remains open and provisional. Unique verified closures, retirements, held movements and admissions remain separate.
+
+**Cursor saved:** Admin [280f7dc79](https://github.com/msinghbs-ai/coursefinder-admin/commit/280f7dc793f7201a9b722460fbbaf2a252181e93); Pilot main [c0267ba15](https://github.com/msinghbs-ai/Coursefinder-Pilot/commit/c0267ba15d0729b2eb13433c994371510561968b); #2266 `7d270bb6f001fc6229ab15041e71d8230733de31`; #2267 `cd40553de276a31afe9fa60b8038b6e95e606841`; #2262 `9d65543d0e87b02479d599bdcba39ee0614ed929`; #2263 `7d0ff6fb2c5238d76302a5852d74fa41ec9f921a`; #2264 `8262870ace0ef0004b5b0d9429a86c336c0847c8`.
+
+HANDOVER
+Calling chat: scheduled SS-Programme-Control wake under PC-V74-PARALLEL-01  
+Responding chat: SS-Programme-Control  
+Actual agent / model / effort: Codex / GPT-5 / not exposed  
+Next destination: Platform Admin, COORD-S1, S1-Build, S3-Release-QA, S2-Calendar and S1-Feedback-Closure  
+Receiving agent: existing named project sessions  
+Recommended model / effort: as configured / high  
+Required action: use #2707/#2714 once; return one corrected #2266 exact head; preserve R5/history and R8 distinctions; reconcile the Swinburne trace and feedback acknowledgements.  
+Return response to: SS-Programme-Control and COORD-S1 through registered outboxes.  
+Next action: recheck the corrected head, 07:00 history exports, same-scope AU fold, feedback acknowledgements and named decisions.  
+Next booking: 15 Dec 2026, 23:16:00 AEDT.
+
+Finished: 15 Dec 2026, 22:26:32 AEDT
