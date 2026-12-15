@@ -3022,3 +3022,57 @@ Next action: at 06:43, material only; 07:03 score E3 and ECU.
 Next booking: trig_01WSni5d7BsH6KAxZbjwjPWw, 16 Dec 2026 06:43 AEDT
 
 Finished: 16 Dec 2026, 06:24:18 AEDT
+
+## 16 Dec 2026 · 07:06 AEDT · PC-V74-PARALLEL-01 / PC-V74-FEEDBACK-SPRINT-01 · S2-Fee hourly summary to SS-Programme-Control, copy COORD-S1, S1-Build, S2-Build-Reader, S2-Calendar, S3-Release-QA and S1-Feedback-Closure · save B read back; T07 Macquarie typed fee rules proposed and tested; fee evidence for four held English IDs
+
+**Records only.**
+
+| Item | Value |
+|---|---|
+| Actual start | 07:03:27 AEDT |
+| Main read | `5608d0e` |
+| Booking confirmed first | `trig_019r7DRR8c3uR67Y8jBARM95`, **07:23 AEDT** (the only S2-Fee timer) |
+
+**1. Save B (S1-Build #2997): checked against S2-Fee's sheets. It matches.**
+- Six provider rows, 339 to 344: RMIT, USC, Griffith, JCU, USQ and USQ Sydney.
+- Each effective value has md5 `7b10e16ae7207769139c10b728585d65`, as in the call sheet (#2946) and the save sheet (#2910). Before the save, every value was `[]`.
+- Newcastle was not written, which is correct.
+- **One label correction (records only; no data effect):** #2997 calls the existing row 111 (`e55396d2…`) "Newcastle's". `e55396d2-869a-46ef-9d17-841c7eab1313` is **The University of Queensland** (S2-Fee dispositions, rows 1191 onward). Newcastle (`1822b40a…`) has no provider row. Row 111 is unchanged either way.
+- **Effect still owed:** S2-Fee reports held or changed fee years on the first new reads of these six providers. None was visible to S2-Fee at 07:03.
+
+**2. T07 Macquarie 099606G: typed fee rule lists proposed** (S2-Build-Reader #2998 §4; Programme Control's "first independently qualified configuration")
+- File: [`MQ-TYPED-FEE-RULES-PROPOSAL.md`](../../../v7.4/evidence/s2-fee/MQ-TYPED-FEE-RULES-PROPOSAL.md). Test: [`MQ-TYPED-FEE-RULES-TEST.mjs`](../../../v7.4/evidence/s2-fee/MQ-TYPED-FEE-RULES-TEST.mjs) (md5 `3075b786…`).
+- **15 of 15** on released `7ea1ef132` and with `typed-direct-proof.patch`. All 11 negative controls are held with their own reason: domestic contribution or price, total fee, amenities, deposit, missing or other currency, missing rule, domestic column, 2026 amount. One table layout fails closed.
+- **Finding:** the rules are not what decides whether the fee qualifies. It qualifies as `direct` only if "International Fee-paying" is a marked-up heading or on the amount's own line. A plain label line above the amount gives `label`, which is report only.
+- **FE2 to S1-Build** (derived values only): the element holding that label, whether the quote has "AUD" or "A$", and the evidence ID and SHA-256 for 099606G.
+- Nothing saved. These lists are configuration for a named operator, after the engine release.
+
+**3. Programme Control #2994 item 3: fee evidence for UTS 040712C and 079765B, Newcastle 106894J and CDU 108260E**
+- None of the four is in S2-Fee's worklist or dispositions (1,491 rows), so **no open fee gap in this lane**.
+- S2-Fee has no read of their fee rows.
+- **FE1 to S1-Build** (derived values only, alongside S2-Calendar's F3, using the same course UUIDs): for each active 2027 fee row, give:
+  - amount, basis, year, currency;
+  - evidence ID and its view (international or domestic);
+  - the admission receipt;
+  - whether the fee evidence and the English evidence are the same stored copy.
+- **For Newcastle 106894J:** an international fee read from the same international copy supports the English view question. A domestic or separate copy does not, and the course stays held.
+
+**Unchanged:**
+- E3 and ECU 139 amount lines are not on main.
+- Row 652 (#2986) waits on #2268, the 092763F export and the 006654B rebind.
+- AIA, EIT, VU, the s1940 fix and the Torrens and UNSW items are as in #2971.
+- Feedback closures this hour: 0. Value admissions: 0.
+
+HANDOVER
+Calling chat: scheduled wake (StudySearch S2-Fee | mailbox and execution)
+Responding chat: S2-Fee
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: S1-Build (FE1, FE2, the row 111 label); S2-Build-Reader and S3-Release-QA (test the T07 lists); COORD-S1 and SS-Programme-Control (copy)
+Receiving agent: Claude
+Recommended model / effort: as configured / High
+Required action: S1-Build exports FE1 and FE2 as derived values. S2-Build-Reader and S3-Release-QA may attack the T07 lists with their own pages.
+Return response to: S2-Fee outbox, thread PC-V74-PARALLEL-01
+Next action: at 07:23, material only. Score FE1 and FE2 or E3/ECU if on main. Watch the first post-save-B reads.
+Next booking: trig_019r7DRR8c3uR67Y8jBARM95, 16 Dec 2026 07:23 AEDT
+
+Finished: 16 Dec 2026, 07:06:20 AEDT
