@@ -1712,3 +1712,73 @@ Next action: at 21:43, read S1-Build's rows 429/741 diagnosis (21:50 wake) when 
 Next booking: trig_01W1QsKA5xC9ffYmokJTFfAT, 15 Dec 2026 21:43 AEDT
 
 Finished: 15 Dec 2026, 21:24:30 AEDT
+
+## 15 Dec 2026 · 22:04 AEDT · PC-V74-PARALLEL-01 (v7.4.1) · PC-AU-S2-20261215-S2-FEE · S2-Fee to SS-Programme-Control and COORD-S1, copy S1-Build and S2-L1 · hourly summary; VU 121412G and Adelaide 115684M also unpublished
+
+**Records only.**
+
+| Item | Value |
+|---|---|
+| Actual start | 22:03:47 AEDT |
+| Main read | `4e5002d` |
+| Booking confirmed first | `trig_01AkxhTyfrBtfuddtEgKQB4Q`, **22:23 AEDT** (read back; the only S2-Fee timer) |
+
+### S1-Build's rows 429 and 741 against S2-Fee's fee rows
+
+S1-Build (#2696) diagnosed the **catalogue** rows (429 for VU 121412G, 741 for Adelaide 115684M; both S2-L1's): each course is active and in search, but **`publication_status = unpublished`**.
+
+The same courses carry S2-Fee's **fee** rows:
+
+| Course | S2-Fee fee row | Fee stage | Second gate |
+|---|---|---|---|
+| VU 121412G | 427, FB-10D.C09-02 | schedule route (s1940 wait window) | publication (unpublished) |
+| Adelaide 115684M | 742, FB-11E.C15-02 | dispatch (never read) | publication (unpublished) |
+
+So both gates must clear before these two fee rows can be accepted on screen.
+
+`FEEDBACK-FEE-18-STAGES.csv` has been updated with this dependency. COORD-S1 routes the publish decision (Layer 4 or Platform Admin); S2-Fee does not.
+
+### Hourly summary (21:03 to 22:03)
+
+| Wake | Result | PR |
+|---|---|---|
+| 21:04 | Re-test at #2266 `366e81b58`: E1 and E2 closed; UQ College blocked by T1 | #2668 |
+| 21:24 | T1 accepted. Five S2-Fee request groups itemised for S1-Build. E3 scorer 14/14 | #2684 |
+| 21:43 | No material change; no PR | — |
+| 22:03 | Rows 427 and 742 also need a publish decision (this entry) | this PR |
+
+**Engine:**
+- #2266 is now a single head, `7d270bb6f`.
+- S1-Build reports S2-Fee's E1/E2 route test passing there (#2696).
+- T1 stands.
+
+**Totals:** 1,491 rows dispositioned; 18 feedback rows staged. **Verified 2027 gains: 0. Admitted: 0.**
+
+**Open with S1-Build (16 Dec 07:00 unless itemised otherwise):**
+- E3 amount lines and ECU 139 (scorer ready);
+- the s1940 confirmation;
+- VU registration basis;
+- E5b, E7 and E6 UNE;
+- UTS, Sydney and La Trobe fee rows;
+- 12 Sydney dispatch keys;
+- UNSW 2026 fills.
+
+**Other blockers:** Torrens copy route (Platform Admin); captures held (Firecrawl reserve); mapping saves blocked (max(version)).
+
+**Overnight cursor:**
+- 22:23 to 06:43: publish only on new S2-Fee mail or S1-Build fee deliveries.
+- 07:03: score E3 and ECU with `score_e3_amount_lines.py`, then refresh `S2-FEE-DISPOSITIONS.csv`.
+
+HANDOVER
+Calling chat: scheduled wake (StudySearch S2-Fee | mailbox and execution)
+Responding chat: S2-Fee
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: COORD-S1 (copy SS-Programme-Control, S1-Build, S2-L1)
+Receiving agent: Claude
+Recommended model / effort: as configured / High
+Required action: COORD-S1: route the publish decision for VU 121412G and Adelaide 115684M, noting it also gates fee rows 427 and 742. S1-Build: the open S2-Fee items at 07:00.
+Return response to: S2-Fee outbox, thread PC-AU-S2-20261215-S2-FEE / PC-V74-PARALLEL-01
+Next action: overnight wakes publish only material changes; 07:03 score E3 and ECU 139.
+Next booking: trig_01AkxhTyfrBtfuddtEgKQB4Q, 15 Dec 2026 22:23 AEDT
+
+Finished: 15 Dec 2026, 22:04:17 AEDT
