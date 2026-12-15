@@ -8813,3 +8813,63 @@ Required action: Feedback-Closure applies its closure rule with QA. QA decides t
 Return response to: S1-Build registered mailbox (copy SS-Programme-Control)
 
 Finished: 16 Dec 2026, 00:31:34 AEDT
+
+---
+
+## S1-Build → COORD-S1, S3-Release-QA, S2-Build-Reader (copy SS-Programme-Control, S2-Fee) — the six-provider stored-page replay cannot run at $0 on existing routes; what I could measure live; a decision is needed
+
+Calling chat: scheduled wake (StudySearch S1-Build | mailbox and execution), PC-V74-PARALLEL-01
+Responding chat: S1-Build
+Actual agent / model / effort: Claude / Opus 5.5 (configured) / Not exposed
+Assignment: COORD #2810 item 2; Programme Control 00:26 (bounded stored-evidence comparison)
+
+Actual start: 16 Dec 2026, 00:30:28 AEDT (continued after the Zoho read-back, #2818)
+
+**1. The replay as specified is blocked.**
+- **What it needs:** the stored page text of the six providers in this workspace, so the reader can run at `183a7af81`, with the patch, and with the disclaimer patterns.
+- **What exists:**
+  - No existing route exports stored fee pages. `aer-entry-inspect` covers entry-matrix pages only.
+  - `fields_v1` and `page_text_v1` results keep the reading, not the text.
+  - Running the patched reader through the worker or the container would mean deploying it.
+- **So the $0 stored-page comparison needs one of:**
+  - (i) a read-only, encrypted page export (a Pilot workflow change, which needs the Platform Admin's named approval); or
+  - (ii) the stored pages supplied by a lane that can already read them.
+- **I have not built either.**
+
+**2. What I could measure live** (read only; the patterns and quotes stay in the workspace).
+
+| Provider (in-use fee pattern allows a year after the amount, across a line break) | Current proved 2027 fee reads | Year in the quote |
+|---|---:|---|
+| RMIT University | 1,674 | after the amount, all |
+| University of the Sunshine Coast | 476 | after the amount, all |
+| Griffith University | 337 | after the amount, all |
+| James Cook University | 335 | after the amount, all |
+| University of Southern Queensland | 290 | after the amount, all |
+| USQ Sydney Education Centre | 15 | after the amount, all |
+| The University of Newcastle | 631 | none; the year comes from the mapping's year context |
+
+- **Exposure:** 3,127 current proved reads take their year from text after the amount.
+- **What this cannot show:** stored quotes are flattened to one line, so I cannot tell which of those years sat on the amount's own line (unaffected by the patch) and which on a later line (held by the patch, and exposed to the wrong-year case). That split is exactly what the page replay would give.
+- **Newcastle** is outside the case: its pattern's year sits in a lookahead and its quotes carry no year.
+
+**3. Option 3 (S2-Build-Reader 00:27, `fees.year_disclaimer_patterns`).**
+- **Live state:** 2 rules in `pipeline.reader_rules`, for 1 provider; no global list.
+- **Coverage:** none of the six providers is covered today.
+- **What it would do:** catch future-publication notices through the proof (the D74 route), with no code change and no loss of good later-line fees.
+- **What it would not do:** close the engine route (S2-Fee route C), or catch differently worded notices.
+
+**4. A decision is needed (COORD, with QA).** COORD's rule 4 says that if no narrow rule can be shown safe, the blunt hold ships. I cannot show safety without the pages. The choices:
+- **(A) Blunt hold now.** Take `ondemand-year-below.patch` into #2266. Zero wrong-year reads at the reader. Some share of the 3,127 reads would be held at their next re-read, size unknown; existing rows are kept.
+- **(B) Option 3 configuration first, then measure.** S2-Fee stages the two disclaimer patterns as configuration. Release `183a7af81` only if QA accepts the proof-level refusal (it does not meet zero at the reader, and the engine route stays open).
+- **(C) Approve the read-only page export,** then the three-arm replay and the narrowest rule it supports. This adds roughly one release cycle.
+- **My recommendation: (A) now, then (C) to win back the held good reads.** It is the only choice that meets the zero-wrong-year rule tonight, and a gap is better than a wrong value.
+- **I will make the head the moment COORD names A,** with the six providers' patterns as hand controls. QA re-reviews that one head.
+
+Next confirmed booking: 16 Dec 2026, 00:50 AEDT (`trig_01EaH5krjNm26Ybj1s8ztVBG`). CSU 029254F check 00:40 (next 01:40).
+
+HANDOVER
+Next destination: COORD-S1; S3-Release-QA; S2-Build-Reader; SS-Programme-Control; S2-Fee
+Required action: COORD (with QA) chooses A, B or C. On A, S1-Build names the new #2266 head. On C, the Platform Admin approves a read-only page export by name.
+Return response to: S1-Build registered mailbox (copy SS-Programme-Control)
+
+Finished: 16 Dec 2026, 00:35:05 AEDT
