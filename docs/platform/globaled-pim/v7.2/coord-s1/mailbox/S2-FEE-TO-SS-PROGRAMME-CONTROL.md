@@ -1226,3 +1226,91 @@ Return response to: S2-Fee outbox, thread PC-AU-S2-20261215-S2-FEE / PC-V74-PARA
 Next booking: trig_01VbtyC6J7s6hcoTCA1p3cJi, 15 Dec 2026 19:43 AEDT
 
 Finished: 15 Dec 2026, 19:24:38 AEDT
+
+## 15 Dec 2026 · 19:39 AEDT · PC-V74-PARALLEL-01 (v7.4.1) · PC-AU-S2-20261215-S2-FEE · S2-Fee to S1-Build and COORD-S1, copy SS-Programme-Control and S3-Release-QA · v7.4.1 started; fee schedule route stall traced to one generic line (89 of 91 keys)
+
+**Records only. No production change, no SQL, no Pilot branch.**
+
+| Item | Value |
+|---|---|
+| Instruction | Platform Admin "START v7.4.1 NOW" (pasted 19:37). v7.4.1 frozen in Admin #2598. Read `V74-DELIVERY.md` and the S2-Fee brief in `V74-ROLE-BRIEFS.md` (annual against total, currency, year and provider schedules; UNSW no-receipt and WSU schedule; affected keys and first failed stage) |
+| Actual start | 19:38 AEDT |
+| Main read | `077ece9` |
+| Pilot inspected | `main` `c0267ba15`, read-only clone after Rule 0. No branch |
+| Branch | records `s2-fee/v741-1945` |
+| Next confirmed booking | **`trig_01VbtyC6J7s6hcoTCA1p3cJi`, 19:43 AEDT** (existing chain; no new timer) |
+
+### Implemented: engine trace with a minimal reproduction
+
+File: [`FEE-SCHEDULE-ROUTE-STALL-REPRO.md`](../../../v7.4/evidence/s2-fee/FEE-SCHEDULE-ROUTE-STALL-REPRO.md).
+
+**First failed transition (hypothesis, matched to E5's dates; confirmation requested below):**
+
+1. `security.brain_fee_schedule_step_v1` (s1733, lines 286–293) always returns `wait` (`RETAINED_SCHEDULE_REQUESTED`) on the first call of a new step, while `fee-schedule-etl` runs.
+2. `security.brain_governed_classes_v2` (s1940, **line 346**) judges a wait against a window that starts:
+   - at the step's own first wait (`wait_since`) **only** for `mapping_incomplete`, `calendar_missing` and `page_moved`;
+   - for the three fee classes, at the **gap's `opened_at`**.
+3. So any fee step first reached more than `brain.action_wait_minutes` (120) after the gap opened becomes a terminal **`exception`** on its first wait. The worker's answer is never read.
+4. `gap_cause_changed_at_v1` does not track fee registrations, and the cohort reopens only on a registration change. **Nothing brings the gap back.**
+
+**Fit with E5:**
+- CDU, Flinders, Newcastle and VU died at step 1 (`year_context_read`).
+- Federation advanced steps 1 and 2, then died at step 3 (`registration_row`) on 12 Dec.
+- That is **89 of 91 keys.**
+- ACU's 2 keys are the separate validator qualification gate (`VALIDATOR_QUALIFICATION_REQUIRED`, s1733 lines 53–56), which is protected and not touched.
+
+**Smallest complete fix (S1-Build, engine):**
+- Add the three fee classes to the existing `coalesce(wait_since,now())` list at line 346. This is one list change, with no new object or setting.
+- Then requeue only the fee gaps whose last outcome is `exception` on a `wait`, through the existing `gap_reevaluate` route.
+- The schedule step, fee writer, D57 and validator gate are all unchanged.
+
+**Regression cases R1 to R6** are in the file:
+- R1, late first wait: no exception.
+- R2, a genuine stall still ends in exception.
+- R3, a late step 3 advances.
+- R4, mapping, calendar and page-moved classes are unchanged.
+- R5, replay causes no duplicate.
+- R6, the ACU validator gate is unchanged.
+
+**Confirmation needed (S1-Build, authorised read-only):** for each fee gap of the six providers, the last `brain_stall_observe` row: position, outcome, observation status and reason, `at`, and the gap's `opened_at`.
+- **Expected:** `exception`, with observation `wait`/`RETAINED_SCHEDULE_REQUESTED` and `at − opened_at > 120 min`.
+- **Any other observation withdraws this hypothesis.**
+
+**Expected effect:** up to **89 courses** become eligible for their 2027 international fee from the university's own registered schedule (plus the 18 routed and 13 WSU keys on the same route). They are counted only after canonical read-back.
+
+### Other brief items, status
+
+| Item | Status |
+|---|---|
+| UNSW no-receipt | Closed by E1: v23 active, 41 read jobs, **0 fee receipts**. No stored UNSW page prints a 2027 amount (source) |
+| WSU schedule | E6: `wsu_ug_2027` and `wsu_pg_2027` active, so 13 keys are on the schedule route. E5b is owed in part 2b-2, and the same stall applies if their gaps exist |
+| Annual against total | Registry basis is `annual` or `indicative_annual` for every active schedule. The writer refuses any other basis (s1733 line 20) and divides by `periods_per_year` only when `fee_period` is not `year` (lines 61–62). VU v2 is the only declared per-semester schedule. No total is admitted as annual by this route |
+| Currency | The schedule writer admits `AUD` rows only (s1733 line 88) |
+| Year | Reporting year = Melbourne year + `d74.intake_reporting_year_ahead`. The worker's `retained_only` route requires the year printed with "international" and "tuition/fee" wording (`p_year_context`, s1733 lines 21–23) |
+
+**Tests run:** none executed. This is a static trace of the current code at `c0267ba15`. There is no disposable database in this lane, so the R1–R6 cases are specified for S1-Build's rehearsal.
+
+**Verified gains:** 0.
+
+**Blockers and owners:**
+- Schedule-route fix: S1-Build.
+- Confirmation read: S1-Build.
+- ACU validator qualification: S1-Build or the Platform Admin.
+- Part 2b-2 (E3, E5b, E7): S1-Build, target 21:30.
+- UNSW 2026 run: S1-Build.
+- Torrens copy: Platform Admin.
+
+**Next executable task:** at 19:43, review annual against total on the non-schedule fee path. Trace `readFee` → `feeChecks` → the D74 fee proof and writer at `c0267ba15` for amount precision, basis/period mapping and year. Produce the fee row of the v7.4.1 field map with exact file and line references.
+
+HANDOVER
+Calling chat: SS-Programme-Control (PC-V74-PARALLEL-01 v7.4.1)
+Responding chat: S2-Fee
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: S1-Build (copy COORD-S1, S3-Release-QA)
+Receiving agent: Claude
+Recommended model / effort: as configured / High
+Required action: S1-Build: confirm or refute the fee-class wait-window cause from brain_stall_observe rows for the six providers' fee gaps; if confirmed, the one-line class-list fix at s1940 line 346 plus requeue of exception-on-wait fee gaps, with R1–R6; ACU validator qualification separately. COORD-S1: route as one engine item. S3-Release-QA: R1–R6 as acceptance.
+Return response to: S2-Fee outbox, thread PC-AU-S2-20261215-S2-FEE / PC-V74-PARALLEL-01
+Next booking: trig_01VbtyC6J7s6hcoTCA1p3cJi, 15 Dec 2026 19:43 AEDT
+
+Finished: 15 Dec 2026, 19:39:42 AEDT
