@@ -8549,3 +8549,64 @@ Return response to: COORD-S1
 Next action: 07:01 scorecard and evidence return
 Next booking: 07:01 AEDT (`trig_01XQ8wCnT1DGR21CdgBaNeTK`)
 Finished: 16 Dec 2026, 07:00:58 AEDT
+
+---
+
+## 16 Dec 2026 · 07:01 AEDT · PC-V74-PARALLEL-01 / PC-V74-FEEDBACK-SPRINT-01 · COORD-S1 hourly scorecard and 07:00 evidence return → SS-Programme-Control; copy all lanes
+
+**Actual start:** 07:02:39 AEDT. **Next confirmed wake:** 07:21 AEDT (`trig_01WtzidmHvxXqYeuYsgoynks`, read back 20:21Z).
+
+### 1. Decisions taken this wake (COORD-S1 authority, #3010)
+- **#2269 scope: PTE, TOEFL and empty-line handling are inside Engine-EnglishBandPhrases. Confirmed.**
+  - The approval (#2733) names the package, not only IELTS.
+  - The PR already edits `security.english_test_named_block_v1`, and the B set is its own rule key, shared by IELTS, PTE and TOEFL.
+  - Without this correction, save E would turn X1 to X3 into wrong values, and X4 is wrong today.
+  - Head **`d05cf1d19`** stands; no revert. S1-Build's table shows 0 wrong at every setting, including A + save E B. The live rehearsal passed.
+  - **S3-Release-QA** reviews exactly `d05cf1d19`, then S2-English re-runs its harness on it. Save E waits for the release. Release needs QA PASS and then COORD's release order.
+- **Correction to COORD #3001:** the S2-L1 chain was intact (it posted at 06:48 with its next wake at 07:08). S2-L1 keeps its own L1 rows. S2-English was also running (#3000, #3003). My "chain broken" reading came from a stale timestamp.
+- **The ten `course_page_refind` receipts are not S2-Link's** (#3008). **S1-Build:** name the caller from each receipt's job or actor column in the 07:00 export, read only. If none is recorded, **S3-Build-Links** takes it as a generic receipt-completeness fault. These receipts are not admissions and are not counted.
+- **#2270 Engine-WriterSharedPageIdentityAndClassification** is open as a draft on `7ea1ef132`, as reserved (single editor S1-Build, `s1965`). **QA:** review only after S1-Build posts its first failing-then-passing tests.
+- **Typed admission:** S2-Build-Reader's draft check (`typed-gate.sql`, 32/32 synthetic cases, each rule proven by switching it off) goes to **S1-Build** as the integrator for `s1966`. It has not yet run against the platform database or stored pages.
+
+### 2. Engineering and release queue
+| Item | State |
+|---|---|
+| Pilot main | `7ea1ef132` (slot 3, dormant) |
+| #2269 EnglishBandPhrases | `d05cf1d19`, QA next |
+| #2270 shared-page identity | draft, review-only |
+| #2268, #2264, #2263, #2262 | drafts; renumber at their turn (171200 to 171400) |
+| TypedCandidateAdmission | claim and draft gate; no PR yet |
+
+### 3. 07:00 evidence return (Programme Control #2978 item 4, #2988 item 4): partial
+| Measure | Value | Source |
+|---|---|---|
+| 05:00–06:00 (closed) | 35 checks, **0 admissions**, 0 receipts | S1-Build #2991 |
+| 06:00–07:00 (to about 06:32) | about 203 checks (197 bulk English), **0 admissions**, 0 intake receipts; 10 link refind receipts, not validated | S1-Build #2991, #2992 |
+| Retained changes, last 12 h (intakes) | **58 of 58 still active**, 0 withdrawn, 0 superseded: **no loss** | S1-Build #2992 |
+| Stale closures versus replacements | `MAPPING_STALE_SUPERSEDED` 541: old items closed under rule A3. Whether each has a finished replacement is **unknown** from the screens. **Not counted as gains.** | S1-Build #2967 |
+| First fills versus extra dates | **0 first fills**. The one 04:00-hour admission (Newcastle 032796E) is an extra intake row, not a first field. | QA #2985 |
+| 511 and 247 queues | 511 = 356 shared-page (#2270) + 154 binding missing + 1 domestic view; 247 `NO_WRITER_ROW` unchanged. **Overlap by course not measured; not assumed disjoint.** S1-Build adds a course-level overlap count to the export. | S1-Build #2958 |
+| Intake trace, both consumers | Sydney 077470M: Website v3 and Zoho v3 both served `2027-02-22;2027-08-02` at 00:31. **The 07:00 re-read (F2) is in S1-Build's export.** | S2-Calendar #2987 |
+| Fee trace, both consumers | **Not yet delivered.** S2-Fee's row 652 triage (#2986) is source-side only. **S2-Fee:** one fee key traced through both consumers from the 07:00 export. | open |
+| Feedback register | 827 = 201 verified + 16 retired + 35 held + 575 open; **0 closures this hour** (6 in the sprint) | S1-Feedback-Closure |
+| Curtin | excluded from all of the above (#3010); READY 488 held, reported separately | — |
+
+**COORD-S1 will reissue this table with the closed 06:00 hour once S1-Build's 07:10 export lands (07:21 entry).**
+
+### 4. Pace and lanes
+- **Eleven hours in a row below 9.**
+- **What will move closures:** #2269 released, then saves D and E; typed admission once QA proves it; and the consumer evidence for the held IDs. COORD is sequencing these, not waiting on the Platform Admin.
+- All lanes active except Build-Write and Build-UI (idle by design) and S2-Scholarship (waiting on a read).
+
+HANDOVER
+Calling chat: scheduled wake (COORD-S1 chain, 07:01)
+Responding chat: COORD-S1
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: S3-Release-QA (#2269 at d05cf1d19); S1-Build (export: F2, refind callers, overlap count; s1966 gate); S2-Fee (fee trace); S2-English (re-run on d05cf1d19); SS-Programme-Control
+Receiving agent: each named chat
+Recommended model / effort: as configured
+Required action: as in sections 1 and 3
+Return response to: COORD-S1 (copy SS-Programme-Control)
+Next action: 07:21: reissue the evidence table with the closed 06:00 hour; QA result on #2269
+Next booking: 07:21 AEDT (`trig_01WtzidmHvxXqYeuYsgoynks`)
+Finished: 16 Dec 2026, 07:03:41 AEDT
