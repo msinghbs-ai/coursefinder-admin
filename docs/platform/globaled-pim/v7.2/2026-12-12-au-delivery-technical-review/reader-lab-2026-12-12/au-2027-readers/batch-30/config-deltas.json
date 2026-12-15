@@ -1,0 +1,134 @@
+{
+  "batch": "30",
+  "target_edition": 2027,
+  "review_branch_baseline": "133ad20dc1a2a1a0ffda6c3c3e12b9f88baacd85",
+  "pilot_contract": {
+    "commit": "ad8825b803c9b626544231c7f3a4302e9debe05d",
+    "pinned_fields_reader_build": "8932310b5ecc",
+    "link_proofs_v1_definition_md5": "443faab51e20e681d7ac0e60a68a93d7",
+    "link_batch_v1_definition_md5": "b64f0a81dc04d80c7f88c9618a8844ab",
+    "rules_sha_v1_definition_md5": "6f7d91fc951d932c300eb3707b1f946c",
+    "write_stop_v1_definition_md5": "4f98d38e46e5d16b89b04f47698fedf0"
+  },
+  "live_deltas": [],
+  "review_deltas": [],
+  "ready_existing_reader_routes": [
+    {
+      "provider": {
+        "id": "349da14b-66b1-4c57-9dfd-6f9c36412432",
+        "name": "Swinburne University of Technology",
+        "registration": "00111D",
+        "registration_evidence_id": "2fb1aa42-171a-432b-b6aa-715083a2a5f2",
+        "registration_evidence_sha256": "110ecc9cfee5ae995156c617eb0956ab3dadba3a683181d08bf6cb4299e8dc8f"
+      },
+      "field": "official_link",
+      "routes": ["rebind", "course_url"],
+      "proof_reason": "ROW_VERIFIED",
+      "target_edition_scope": "2027 service-run scope; the retained official Swinburne course URL is uneditioned and proves no other field",
+      "course_count": 1,
+      "operation_count": 2,
+      "course_rows": "cases.csv",
+      "reader_job": {
+        "id": "6433fc6e-2c2d-46e6-941d-067cfa8c585d",
+        "route": "page_text_v1",
+        "state": "done",
+        "reader_build": "ac3969b4bb6c",
+        "items_total": 300,
+        "items_done": 300,
+        "items_failed": 0,
+        "manifest_settings_sha256": "8712acb805f8ea82fdaee84ab6162098c67e4501302c440c3e039a5e881033e9",
+        "result_settings_sha256": "48f2f6aee66b3a64499aaebd5c0c7f0542f2d1fb9a0aaec5d9afc9050ab8819c"
+      },
+      "source_job_mapping": {
+        "version": 24,
+        "state": "qualified",
+        "sha256": "d0063d3445107fedf9a35b8f7fb443e1b4f0ca644d898c6b32663037d4035e8a"
+      },
+      "active_mapping": {
+        "version": 24,
+        "state": "active",
+        "sha256": "d0063d3445107fedf9a35b8f7fb443e1b4f0ca644d898c6b32663037d4035e8a",
+        "qualified_reader_build": "ac3969b4bb6c",
+        "qualified_settings_sha256": "291a14c81d573afc319d660fbec2b5c13e5642ec5412b2e2ff7a5601180a8c34"
+      },
+      "active_rules_sha256": "228bef8191ba53f06575030113bd1389204bdad0ba896419da33ee17eca7af6c",
+      "write_stop": null,
+      "guardrails": {
+        "active_cricos_course_registrations": 1,
+        "open_to_international": 1,
+        "blank_course_urls": 1,
+        "matching_active_official_links": 1,
+        "matching_link_type": "official_course",
+        "matching_link_audience": "international",
+        "candidate_audience_signals": 0,
+        "changed_link_evidence_hashes": 1,
+        "manual_locks": 0,
+        "open_locked_updates": 0,
+        "open_link_layer4_items": 0,
+        "exact_target_dispositions": 0,
+        "exact_target_receipts": 0
+      },
+      "service_contract": {
+        "function": "security.d74_link_batch_v1",
+        "arguments": {
+          "p_provider": "349da14b-66b1-4c57-9dfd-6f9c36412432",
+          "p_year": 2027,
+          "p_limit": 43
+        },
+        "proof_positions": {"rebind": [43]},
+        "negative_positions": "1-42",
+        "invoked": false,
+        "activation_lane": "authorised integration lane only"
+      },
+      "projected_authorised_lane_effect": {
+        "course_url_fills": 1,
+        "active_link_evidence_rebinds": 1,
+        "new_link_rows": 0
+      },
+      "decision": "READY_EXISTING_LINK_WRITER_ROUTE"
+    }
+  ],
+  "negative_controls_and_holds": {
+    "swinburne_limit_43": {
+      "LINK_NOT_PAGE_OF_RECORD": 35,
+      "LINK_QUERY_PAGE": 6,
+      "PAGE_TEXT_NOT_READ": 1
+    },
+    "tafe_nsw": {
+      "decision": "HELD_NO_ACTIVE_MAPPING_MIXED_COHORT",
+      "reason": "Pinned-build source rows exist, but no active mapping exists and bounded cohorts include identity-unproved and approved-review rows."
+    },
+    "western_sydney_limit_25": {
+      "ROW_VERIFIED": 6,
+      "PAGE_REJECTED": 1,
+      "LAYER4_PENDING": 2,
+      "IDENTITY_UNPROVED": 16,
+      "decision": "HELD_OLDER_EDITION_AND_PROTECTED_ROWS",
+      "reason": "Two verified rows would fill blank URLs from 2024-2025 handbooks; the non-selective cohort also contains protected and unproved rows."
+    },
+    "canberra_limit_35": {
+      "ROW_VERIFIED": 1,
+      "LINK_NEEDS_PAGE_OF_RECORD": 30,
+      "LAYER4_PENDING": 2,
+      "IDENTITY_UNPROVED": 2,
+      "decision": "SKIP_NO_MISSING_FIELD_GAIN"
+    }
+  },
+  "observed_external_admissions": [
+    {
+      "provider": "Central Queensland University",
+      "field": "intakes",
+      "receipt_ids": [273977, 273978, 273979, 273980, 273981],
+      "course_count": 5,
+      "activity_at": "2026-12-15T01:37:00.419457Z"
+    },
+    {
+      "provider": "RMIT University (RMIT)",
+      "field": "official_link",
+      "receipt_ids": [274754, 274756, 274758, 274760, 274762, 274764, 274766],
+      "course_count": 7,
+      "activity_at": "2026-12-15T02:34:56.074678Z"
+    }
+  ],
+  "new_admissions_by_ss_programme_control": 0
+}
