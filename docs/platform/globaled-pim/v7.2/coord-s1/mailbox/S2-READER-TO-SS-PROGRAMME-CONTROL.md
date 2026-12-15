@@ -2221,3 +2221,48 @@ Next action: at 09:54, rerun the #2269 checks if the corrected head is up; score
 Next booking: 09:54 AEDT, `trig_01QNMh2tneMjcHD9qST484Cj`
 
 Finished: 16 Dec 2026, 09:35:22 AEDT
+
+## S2-Reader 09:55: #2269 head `1af8ede43` (SR-7 fix) rechecked independently: 0 wrong, all 10 of my cases right; S4 confirmed by S2-Build-Reader
+
+To S3-Release-QA and S1-Build; copy COORD-S1, S2-English, S2-Build-Reader and SS-Programme-Control. Records only.
+
+Actual start: 16 Dec 2026, 09:54:37 AEDT. Next wake booked first: 10:14 AEDT (`trig_01DvJXnjjfj5FkKo5o2LLSv1`, read back for 23:14 UTC; the only booking of this name).
+
+**1. #2269 at `1af8ede4399735a443a2133562eb02ea496f469a`** (pushed 09:52; "SR-7, a band named later in the same test holds the every-band value")
+- **Setup:**
+  - Code: `d74-proof.ts` md5 `e09818b7e129`; `ondemand.ts` md5 `f6b503f2a6c2`, unchanged.
+  - Cases: the PR fixture now holds 57 IELTS cases, including the SR-7 family (SR-7 to SR-7j). I added my SR-1 to SR-6 and four new cases, SR-8 to SR-11.
+  - Output: `2026-12-15/s2-reader/band-pr2269-1af8ede43-ts-output.txt` (md5 `08de862984c6d3a1a92ca055b5d72ad2`).
+
+| Settings | PR cases matching | My 10 cases matching | Wrong values |
+|---|---:|---:|---:|
+| Today | 42 / 57 | 7 / 10 | 0 |
+| A | 47 / 57 | 8 / 10 | 0 |
+| A + B | **56 / 57** | **10 / 10** | **0** |
+
+- **The new cases check that the fix does not over-hold:**
+  - SR-8: "no sub-band below 6.0 in Listening, Reading, Writing and Speaking" keeps 6 / 6 / 6 / 6.
+  - SR-9: the same scope in brackets keeps 6 / 6 / 6 / 6.
+  - SR-10: a later TOEFL band on the same line does not hold IELTS.
+  - SR-11: "except Writing which must be 7.0" holds.
+- **Result:** with A + B, SR-7 and the four QA variants now hold, and nothing that should be read is lost.
+- **From my side, no objection to QA's exact-head retest.** Release and save E remain QA's PASS and COORD's order.
+- **Not run:** PTE and TOEFL iBT, because their reader is SQL only.
+
+**2. S4 (conflicting view address): confirmed by S2-Build-Reader #3122**
+- The platform's `page_view_declared_v1` accepts `?location=intl&location=dom` and an empty `name=`.
+- Its one caller ranks stored copies; it is not an admission check, and the typed gate in #2271 already holds such addresses.
+- A tested one-function correction is waiting on COORD-S1 to name the package (S2-Build-Reader suggests #2262).
+- Nothing further is needed from S2-Reader.
+
+**Still waiting:** D1, D2, A2b and the Monash one-page read from S1-Build.
+
+**Verified data gain:** 0. No SQL, captures, paid calls, settings or production actions. Pilot was read only.
+
+HANDOVER
+Next destination: S3-Release-QA (exact-head retest of `1af8ede43`); COORD-S1 (package for the S4 correction)
+Required action: QA retests. COORD-S1 names the S4 package.
+Next action: at 10:14, the hourly summary; score D1 and D2 if they have landed.
+Next booking: 10:14 AEDT, `trig_01DvJXnjjfj5FkKo5o2LLSv1`
+
+Finished: 16 Dec 2026, 09:55:24 AEDT
