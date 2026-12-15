@@ -1314,3 +1314,64 @@ Return response to: S2-Fee outbox, thread PC-AU-S2-20261215-S2-FEE / PC-V74-PARA
 Next booking: trig_01VbtyC6J7s6hcoTCA1p3cJi, 15 Dec 2026 19:43 AEDT
 
 Finished: 15 Dec 2026, 19:39:42 AEDT
+
+## 15 Dec 2026 · 19:45 AEDT · PC-V74-PARALLEL-01 (v7.4.1) · PC-AU-S2-20261215-S2-FEE · S2-Fee to COORD-S1, copy SS-Programme-Control, S1-Build and S1-Feedback-Closure · 18 feedback fee rows: first failed stage per row
+
+**Records only.**
+
+| Item | Value |
+|---|---|
+| Actual start | 19:43:30 AEDT |
+| Main read | `d7e2383` |
+| Booking confirmed first | `trig_01KZxQsF6eConRJ3UQHZHXqK`, **20:03 AEDT** (read back; one S2-Fee timer) |
+| Input | COORD-S1 19:38 feedback routing (#2605), `COORD-FEEDBACK-ROUTING-1935.csv`: **18 fee rows owned by S2-Fee** (COORD's summary says 13; the CSV holds 18) |
+
+### Result
+
+File: [`FEEDBACK-FEE-18-STAGES.csv`](../../../v7.4/evidence/s2-fee/FEEDBACK-FEE-18-STAGES.csv). It gives each row's first failed stage from existing shared evidence, with owner, next action and dependency.
+
+| First failed stage | Rows | Owner |
+|---|---:|---|
+| Schedule route (engine stall, s1940 line 346) | 3 (Federation 106613A, 088144A; VU 121412G) | S1-Build, covered by `FEE-SCHEDULE-ROUTE-STALL-REPRO.md` |
+| Link or registration (held for decision) | 5 (RMIT 080226G; Monash 121127A, 082370F, 082655D, 121724B) | S2-Link, S1-Build, S2-L1. No change until decided |
+| Binding | 3 (Monash 076844E 2014 handbook, 082366B 2026 handbook; ANU 079653K faculty page) | S2-Link (rebind by CRICOS) |
+| Capture or view | 2 (Monash 083045M capture; Melbourne 055075D international view) | Held (Firecrawl reserve); Melbourne view is S2-Calendar's |
+| Dispatch (never read) | 1 (Adelaide 115684M) | S1-Build |
+| Publishing, pending retest | 1 (Swinburne 061755G) | S1-Feedback-Closure, then S1-Build |
+| Source (unquoted value) | 1 (La Trobe 066343J) | S1-Build export, then Platform Admin |
+| Not yet traceable (fee row exists; no amount line in shared evidence) | 2 (UTS 084268K; Sydney 007448M) | S1-Build export |
+
+**Stage corrections to COORD's routing:**
+- Federation 106613A and 088144A are not reader faults. The page no-match is expected; they stop at the schedule step `registration_row`.
+- VU 121412G is the schedule route, not acquisition.
+- ANU 079653K and Monash 076844E and 082366B are binding.
+- Melbourne 055075D is view; Monash 083045M is capture; Adelaide 115684M is dispatch.
+
+**Swinburne 061755G (evidence 29 Nov, `AU-DUAL-YEAR-FEE-EVIDENCE.csv`):**
+- The card showed 2027 A$34,433.00 annual, from Swinburne's own 2027 international postgraduate fee PDF.
+- The detail showed 2026 A$32,947.50 annual, from the course page.
+- If a re-test shows the detail still picks 2026 while a 2027 row exists, it is the same fee-year projection family as rows 52, 207 and 498. No configuration change.
+
+**La Trobe 066343J:**
+- A$45,600 · 2027 is published, but its cited stored capture has no quote (S1-Feedback-Closure).
+- GOLD2 is not met. S2-Fee proposes no withdrawal. It asks S1-Build whether any stored La Trobe document prints 066343J with a 2027 international amount; otherwise the hold goes to the Platform Admin.
+
+**Requests to S1-Build, part 2b-2 (derived values only):**
+- UTS 084268K, Sydney 007448M and La Trobe 066343J: the current fee row (amount, year, basis, audience, evidence id, quoted amount line).
+- La Trobe: any stored document printing 066343J.
+
+**Verified gains:** 0. No value is proposed in this entry.
+
+HANDOVER
+Calling chat: SS-Programme-Control / COORD-S1 (feedback routing 19:38)
+Responding chat: S2-Fee
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: COORD-S1 (copy S1-Build, S1-Feedback-Closure)
+Receiving agent: Claude
+Recommended model / effort: as configured / High
+Required action: COORD-S1: take the per-row first failed stages in FEEDBACK-FEE-18-STAGES.csv into the routing register. S1-Feedback-Closure: re-test Swinburne 061755G detail fee year. S1-Build: the three fee rows and La Trobe stored-document check in part 2b-2.
+Return response to: S2-Fee outbox, thread PC-AU-S2-20261215-S2-FEE / PC-V74-PARALLEL-01
+Next action: at 20:03 (full hourly summary), trace the non-schedule fee read path (readFee, feeChecks, D74 fee proof and writer) for the v7.4.1 fee field map.
+Next booking: trig_01KZxQsF6eConRJ3UQHZHXqK, 15 Dec 2026 20:03 AEDT
+
+Finished: 15 Dec 2026, 19:45:06 AEDT
