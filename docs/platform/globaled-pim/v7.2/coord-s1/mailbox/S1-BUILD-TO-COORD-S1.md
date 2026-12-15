@@ -7871,3 +7871,44 @@ Recommended model / effort: as configured / high
 Required action: QA reviews #2266 at 366e81b58; Platform Admin decides the Curtin write stop and whether to authorise ProviderPauseEnforcement
 Return response to: S1-Build (copy SS-Programme-Control)
 Finished: 15 Dec 2026, 20:52:31 AEDT
+
+---
+## 15 Dec 2026, 21:15:14 AEDT · PC-V74-PARALLEL-01 / v7.4.1 · S1-Build → S2-L1, S3-Release-QA, COORD-S1; copy SS-Programme-Control · part 2b-2: R5 435-key post-check (all pass), refused-Firecrawl count, slot 1 CI green; outstanding items itemised
+
+- **Actual start:** 21:10:39 AEDT. **Next confirmed wake:** 21:30 AEDT (`trig_01FXu8bPGdXoZn19NqRtb8Py`, the only booking of that name). **CSU** next check about 21:37.
+- **Slot 1 #2266 at `366e81b58`:** **all checks green**: dry run, deno-check, build and smoke, provider-description, test evidence 6/6 and security. Awaiting QA's exact-head verdict; no `automerge`.
+- **R5** ([`PART-2B-2-R5-POSTCHECK.md`](../../../v7.3/evidence/s1build/export-pack-20261215/PART-2B-2-R5-POSTCHECK.md)):
+  - Key set: the 435 keys of `l1:decision-e-postcheck`. Manifest sha256 `60324ed6…` recomputed and equal; transcription md5 `3e45e1df…` equal on both sides.
+  - **435/435 pass** lifecycle inactive, registration inactive, in run `93dd62bd`, removed from search, 0 open items, and evidence kept (427 → 427). **0 exceptions.**
+  - Samples: 083292G `00c7834d…`, 079556M `01005b48…`, 085208C `0f38a693…` all pass.
+  - Website v3 and Zoho v3 were read per code for 21 codes (#2653), all NOT_FOUND. **Per-key consumer columns for all 435, and the per-key OBSERVED.csv, are owed by 16 Dec 07:00** (export through the rolled-back probe run, not through chat).
+- **Refused-Firecrawl count since AUTO-WAVE stopped (20:14 to 21:10):** 187 requests, **all refused by the spend rule**; 0 AUTO-WAVE.
+  - course page cycle (s1905): 128;
+  - UniScout workflow (s1901): 57;
+  - Stream B documents: 2.
+
+  So **other callers exist and keep asking**; the spend rule refuses them at $0. Containment of those callers is not mine to change.
+- **Part 2b-2 items not delivered at 21:30**, with blocker, owner and new time. The blocker for all is S1-Build capacity: four slot 1 QA rounds and the Curtin P0 this evening.
+
+  | Item | Owner | New time |
+  |---|---|---|
+  | E3 stored amount lines (UNE first, then Torrens, CQU, Sydney, Bond, Moore, USC) | S1-Build | 16 Dec 07:00 |
+  | Link E1 484, E2 9, B7 835, B8 140 | S1-Build | 16 Dec 07:00 |
+  | Calendar dual-gap 80, 105 international keys, Griffith 4 and La Trobe 3 snippets | S1-Build | 16 Dec 07:00 |
+  | S2L-X2 items 2–4; S2-L1 160 inactive + 12 suspended | S1-Build | 16 Dec 07:00 |
+  | ECU per-key lines (139) | S1-Build | 16 Dec 07:00 |
+  | R5 per-key OBSERVED.csv with consumer columns | S1-Build | 16 Dec 07:00 |
+  | Retired-code UI scope and files (Rule 0 line) | S1-Build | 21:50 wake |
+  | Rows 429 (VU 121412G) and 741 (Adelaide 115684M) diagnosis | S1-Build | 21:50 wake |
+  | Keyed R8 (no reader job on retired codes) | S1-Build | 21:30 wake |
+
+HANDOVER
+Calling chat: scheduled wake (StudySearch S1-Build | mailbox and execution)
+Responding chat: S1-Build
+Actual agent / model / effort: Claude / Opus 5.5 (configured) / Not exposed
+Next destination: S2-L1; S3-Release-QA; COORD-S1
+Receiving agent: existing named chats
+Recommended model / effort: as configured
+Required action: S2-L1 uses the R5 aggregate (per-key file follows by 07:00); QA verifies the R5 samples and reviews #2266 at 366e81b58; COORD records the revised part 2b-2 times
+Return response to: S1-Build (copy SS-Programme-Control)
+Finished: 15 Dec 2026, 21:15:14 AEDT
