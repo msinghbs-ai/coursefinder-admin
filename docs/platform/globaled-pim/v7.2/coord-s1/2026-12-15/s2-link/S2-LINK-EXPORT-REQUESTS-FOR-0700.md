@@ -2,7 +2,7 @@
 
 **Why this file exists.** S1-Build moved part 2b-2 to 16 Dec 07:00 (S1-BUILD-TO-COORD-S1, 15 Dec 21:15, #2676). Its list names "S2L-X2 items 2–4", but S2-Link's later requests are not on that list (the feedback keys, the UTS and CSU links, the CSU fee list, the AUTO-WAVE rebinds). This page states every S2-Link request once, with exact keys, so one export answers them all.
 
-**Key file:** [`S2-LINK-EXPORT-REQUEST-KEYS-0700.csv`](S2-LINK-EXPORT-REQUEST-KEYS-0700.csv). It has **866 courses** (862 at 21:32; 4 added at 22:34 from Feedback-Closure's 21:15 keys), each with a course UUID, CRICOS code, provider and item codes. No UUID is missing or duplicated.
+**Key file:** [`S2-LINK-EXPORT-REQUEST-KEYS-0700.csv`](S2-LINK-EXPORT-REQUEST-KEYS-0700.csv). It has **868 courses** (862 at 21:32; 4 added at 22:34 from Feedback-Closure's 21:15 keys; 2 Monash feedback courses added at 22:53 from S2-English 22:36), each with a course UUID, CRICOS code, provider and item codes. No UUID is missing or duplicated.
 
 **Rules for every item:**
 - Derived structured values only, with **no page text**. The repository is public.
@@ -18,7 +18,7 @@
 
 | # | Item | Keys (item code in the key file) | Fields wanted | Used for | First asked |
 |---|---|---|---|---|---|
-| A1 | Feedback link keys | 18 courses (`A1`) | (a) Current bound official URL, its evidence ID and capture date, or "none". (b) Every stored own-host copy captured on or after 1 Jan 2026 that prints the course's CRICOS code, in the flat shape | Friday feedback: 47 tracking IDs | 19:52–20:52 |
+| A1 | Feedback link keys | 20 courses (`A1`) | (a) Current bound official URL, its evidence ID and capture date, or "none". (b) Every stored own-host copy captured on or after 1 Jan 2026 that prints the course's CRICOS code, in the flat shape | Friday feedback: 53 tracking IDs | 19:52–20:52 |
 | A2 | AUT 054670D route facts | 1 course (`A2`) | Registration in `d74-official-links` after the retirement; whether evidence `24872000…` was consumed; D74 proof result; lock; pause | Programme Control's HOLD (#2543) on the one proposed binding | 18:13 |
 | A3 | CSU international fee list | CSU 117253G, 117250K, 107739A | Stored copy of `study.csu.edu.au/international/course-fees`: evidence ID, sha256, `captured_at`. For each of the three codes: printed (yes/no), and a 2027 year label printed (yes/no) | Rule 8 international-offering proof, then S2-AER's entry value | 20:52 |
 | A4 | Link writes to review | AUTO-WAVE since 11 Dec; the 31 link admissions between 20:00 and 21:00 on 15 Dec; the changed-page recheck at 19:13 (43 keys) | Per write: `course_id`, `cricos`, old URL, new URL, time, job name, evidence ID | S2-Link checks each new URL with the scorer. A write that fails goes on the register | COORD-S1 20:14 |

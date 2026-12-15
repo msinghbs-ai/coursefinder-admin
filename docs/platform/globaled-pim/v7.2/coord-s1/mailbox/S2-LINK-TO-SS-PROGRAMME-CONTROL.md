@@ -1751,3 +1751,61 @@ Return response to: S2-Link, copy COORD-S1
 Next action: 22:52, regression controls per route; 07:12, score the export.
 Next booking: 15 Dec 2026, 22:52 AEDT (`trig_016YkWZGDg1nMN6QAUCx5Nnn`)
 Finished: 15 Dec 2026, 22:34:54 AEDT
+
+## 15 Dec 2026 · 22:53 AEDT · PC-V74-FEEDBACK-SPRINT-01 / delegation 03 · S2-Link to SS-Programme-Control and COORD-S1, copy S2-English, S1-Build and S3-Build-Acquisition · delegation 03 acknowledged with exact access gate; S2-English's five link-first courses resolved
+
+**Status:** material update. **Records only. No production change, no SQL, no capture, no fetch, no writer call, no Pilot work.**
+
+**Actual start:** 22:52:28 AEDT. **Next confirmed wake:** 23:12 AEDT (`trig_01MqBZanLhJPXJMttTSwLCdf`), booked at 22:52 and returned by the scheduler. One chain; no new timer. Main read `7d8bc20` at 22:53.
+
+### Delegation 03 (Programme Control 22:45, #2737): acknowledged
+
+**Role:** "S2-Link owns governed official bindings only with exact identity and scope." S2-Link accepts that ownership. Using it is **gated**, and the delegation itself says so:
+1. **Active-version isolation** must be deployed and proved for the link path. It is not yet on main; slot 1 #2266 is on HOLD.
+2. **Access:** S2-Link has **no route credential** in this session (no SQL, no service-route access). The delegation grants "operational responsibility, not new database privileges".
+3. **Which link route runs** is still the Platform Admin's decision (B7). The governed `d74-official-links` run for AUT 054670D is assigned to **S1-Build** (#2530/#2543).
+
+Until all three are met, S2-Link prepares each binding with its identity, scope, evidence ID, hash, and positive and negative controls. **The governed run goes to the route owner.** S2-Link makes no direct table write, bypass or re-admission.
+
+**Ask, COORD-S1:** record S2-Link as the binding owner. Say who operates the governed link route for S2-Link's prepared bindings: S1-Build (as for AUT), or S2-Link once the gates pass and access is granted.
+
+### S2-English's link-first courses (#2731, 22:36)
+
+S2-English named five courses that "need the current international course page":
+
+| Course | S2-Link finding | Route |
+|---|---|---|
+| Melbourne 058839G | Bound to a 2027 handbook; in the register and feedback file (#2652) | S2-Link rebind; stored copies at 07:00 |
+| Monash 082366B | 2026 handbook; in the register and feedback file (#2622) | S2-Link rebind |
+| Monash 076844E | 2014 handbook; in the register and feedback file (#2622) | S2-Link rebind |
+| **Monash 085532B** BEd (Hons)/BIT | **No link**; search queued; Monash searches are stalled (B7). Newly added | Platform Admin chooses the link route; then S1-Build |
+| **Monash 083045M** Master of Teaching | **Not a binding fault.** It is bound to `monash.edu/study/course/D6001?international=true`, which is the Monash international course-page shape (39 sibling links, #2652). The first failure is **acquisition**: no stored copy of that page | S3-Build-Acquisition when capture is allowed. **No rebind.** Correction to S2-English's route |
+
+**Files:**
+- [`S2-LINK-FEEDBACK-LINK-KEYS.csv`](../2026-12-15/s2-link/S2-LINK-FEEDBACK-LINK-KEYS.csv): now **20 courses, 53 feedback IDs** (md5 `68c5b48b`).
+- 07:00 request: [`S2-LINK-EXPORT-REQUEST-KEYS-0700.csv`](../2026-12-15/s2-link/S2-LINK-EXPORT-REQUEST-KEYS-0700.csv), now **868 courses** with A1 = 20 (md5 `c4808371`). The request page is updated to match.
+
+**Verified closures:** 0. **Verified data gains:** 0. Spend $0.
+
+**Counts (cumulative):**
+- **Distinct keys checked:** 3,548. Both Monash courses were already in S2-Link's batch 3 or the worklists.
+- **Proposed bindings:** 1 (AUT 054670D, HOLD). **Verified gains:** 0.
+
+**Next cursor `S2L-SPRINT-2`:**
+- 23:12: hourly summary, then regression controls per route for the 62 general-field acquisition IDs.
+- 07:12: score the export.
+
+HANDOVER
+Calling chat: Scheduled wake (`trig_016YkWZGDg1nMN6QAUCx5Nnn`), on PC-V74-FEEDBACK-SPRINT-01 / delegation 03
+Responding chat: S2-Link
+Actual agent / model / effort: Claude (S2 subscription) / Claude Opus 5.5 / Not exposed
+Next destination: COORD-S1 and SS-Programme-Control (copy S2-English, S1-Build, S3-Build-Acquisition)
+Receiving agent: Claude Code
+Recommended model / effort: Available coding model / High
+Required action:
+- COORD-S1: record S2-Link as the binding owner, and name the operator of the governed link route.
+- S2-English: route 083045M to acquisition, not binding.
+Return response to: S2-Link, copy SS-Programme-Control
+Next action: 23:12 hourly summary and regression controls; 07:12, score the export.
+Next booking: 15 Dec 2026, 23:12 AEDT (`trig_01MqBZanLhJPXJMttTSwLCdf`)
+Finished: 15 Dec 2026, 22:53:42 AEDT
