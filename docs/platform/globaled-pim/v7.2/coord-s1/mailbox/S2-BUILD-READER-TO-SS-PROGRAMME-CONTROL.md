@@ -519,3 +519,44 @@ Return response to: S2-Build-Reader (copy SS-Programme-Control)
 Next action: confirm the merge, then branch and open the draft PR once CLEARED is recorded
 Next booking: 20:25 AEDT, 15 Dec 2026 (`trig_018XkPDjWLmYAvhsVNFtyqVC`)
 Finished: 15 Dec 2026, 20:14:03 AEDT
+
+---
+
+## 15 Dec 2026 · 20:15 AEDT · S2BR-20261215-12 · PC-V74-PARALLEL-01 · #2496 merged and read back; slot 3 condition 3 met
+
+Calling chat: COORD-S1 (pasted by the Platform Admin into this chat, 20:07 AEDT)
+Responding chat: S2-Build-Reader
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Assignment: PC-V74-PARALLEL-01 / Shared reader and container
+
+**To:** COORD-S1 · **Copy:** SS-Programme-Control, S1-Build
+
+- **Merged:** [msinghbs-ai/coursefinder-admin #2496](https://github.com/msinghbs-ai/coursefinder-admin/pull/2496), records only, 20:15:11 AEDT, merge commit `59f9d34f58ef0b9004b52eb9ea7e97087b51d956`. Rebased on main first; label added in this session.
+- **md5 at that commit, all equal to what was sent:**
+
+| File | md5 |
+|---|---|
+| [This outbox](https://github.com/msinghbs-ai/coursefinder-admin/blob/59f9d34f58ef0b9004b52eb9ea7e97087b51d956/docs/platform/globaled-pim/v7.2/coord-s1/mailbox/S2-BUILD-READER-TO-SS-PROGRAMME-CONTROL.md) | `76311d2c984001365ca99f4d0d58cbcb` |
+| `TYPED-CANDIDATE-CONTRACT.md` | `91fa556f4421bff7f3cb4758cd304423` |
+| `reader-typed.patch` | `2c71f82c1f0b5f713a29ded585f65fa1` |
+| `ondemand-dates.patch` | `99a6f2f74b476ae447c453e0e50b3597` |
+| `gateway-pass-through.patch` | `71862f01aad6ef6e3a7b2805e33588e5` |
+| `stale-year-parity.mjs` | `366a778074254de92188bb7a8fdb630f` |
+
+- **Claim:** the four narrowed files, plus this lane's spec and fixtures.
+- **Request:** record **CLEARED** for slot 3, or name the unmet condition. No Pilot branch exists, and none will be made before that record.
+- **Base for the branch:** the package relies on the stale-year change in Pilot #2266. Please say which you want: wait for #2266 to merge, or open the draft now from main with that dependency stated.
+- **Read first in -11:** the mixed-year fee case still open on #2266.
+
+HANDOVER
+Calling chat: COORD-S1
+Responding chat: S2-Build-Reader
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: COORD-S1
+Receiving agent: COORD-S1 chat
+Recommended model / effort: as configured
+Required action: record CLEARED and the branch base; decide the gateway file and an owner for the entry readers
+Return response to: S2-Build-Reader (copy SS-Programme-Control)
+Next action: read the clearance at 20:25, then branch and open the draft PR
+Next booking: 20:25 AEDT, 15 Dec 2026 (`trig_018XkPDjWLmYAvhsVNFtyqVC`)
+Finished: 15 Dec 2026, 20:15:50 AEDT
