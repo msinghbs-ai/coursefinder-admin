@@ -1,0 +1,26 @@
+tracking_id,register_row,cricos_code,category,portal_value,stored_value_and_evidence,comparison,caveat
+FB-11B.C17-02,555,093085J,Academic entry,"AISSCE 79, ISC 87, State Board 93 (Scale: Points)","AISSCE 79, ISC 87, State Board 93 (eacb595d)",MATCH,"unit ""points"" and 2027 edition to confirm on the stored page"
+FB-11C.C10-03,609,093855E,Academic entry,"CBSE 17, HSSC (6 states) 95, ISC 90 (Points)","CBSE 17, ISC 90, HSSC 95 (7fb14f06)",MATCH,unit and edition year not stored
+FB-11C.C02-03,576,117352D,Academic entry,"CBSE 17, HSSC 95, ISC 90 (Points)","CBSE 17, ISC 90, HSSC 95 (7fb14f06)",MATCH,unit and edition year not stored
+FB-11C.C11-03,614,111866D,Academic entry,"CBSE 12.5, HSSC 75, ISC 81 (Points)","CBSE 12.5, ISC 81, HSSC 75 (7fb14f06)",MATCH,unit and edition year not stored
+FB-11C.C07-02,595,006441D,Academic entry,"CBSE 18.5, HSSC 95, ISC 94 (Points)","CBSE 18.5, ISC 94, HSSC 95 (7fb14f06)",MATCH,unit and edition year not stored
+FB-11C.C14-03,,117617F,Academic entry,"CBSE 14, HSSC 85, ISC 84 (Points)","CBSE 14, ISC 84, HSSC 85 (7fb14f06)",MATCH,unit and edition year not stored
+FB-6.C06-02,111,084516K,Academic entry,"HSC by CBSE, ISC, West Bengal, Maharashtra 60%; all other boards 65%","CBSE, ISC, West Bengal, Maharashtra 60%; other boards 65% (fb856fec)",MATCH,edition year not stored
+FB-7.C04-01,,106613A,Academic entry,CBSE or CISCE average 65%; all State Boards 70%,"CBSE or CISCE 65%, State Boards 70%, best four (e894c8c4)",MATCH,"""best four"" not shown on Portal line"
+FB-7.C06-01,150,088144A,Academic entry,CBSE or CISCE average 65%; all State Boards 70%,same (e894c8c4),MATCH,"""best four"" not shown on Portal line"
+FB-6.C04-02,,092944A,Academic entry,CBSE 65%; State Board 70%; ISC line present (value cut in capture),"CBSE 65%, ISC 65%, State Board 70% (9204ad87)",MATCH_PARTIAL,ISC value to read in full
+FB-9.C05-02,,071997F,Academic entry,CBSE 65%; State Board 70%; ISC line present,same (9204ad87),MATCH_PARTIAL,ISC value to read in full
+FB-9.C13-02,,108667D,Academic entry,CBSE 65%; State Board 70%; ISC line present,same (9204ad87),MATCH_PARTIAL,ISC value to read in full
+FB-10D.C01-03,403,111080E,Academic entry,CBSE 65%; State Board 70%; ISC line present,same (9204ad87),MATCH_PARTIAL,ISC value to read in full
+FB-11C.C02-04,577,117352D,English requirements,"IELTS 7.0, 7.0 each band","IELTS 7.0, 7.0 in each band (1be2de94)",MATCH,Portal labels it university-wide policy
+FB-11C.C18-01,642,077470M,Intakes,Semester 1 2027 starts 22 Feb; Semester 2 2027 starts 2 Aug,"22 Feb and 2 Aug 2027, receipts 125604/125605",MATCH,"QA: use evidence 20db0a8e, not cadd7c25"
+FB-9.C09-01,,048930F,Fees,"A$30,500 · 2027 (card and details)","$30,500; later capture prints same",MATCH,
+FB-9.C18-01,,109236H,Fees,"A$33,500 · 2027","$33,500",MATCH,
+FB-11A.C08-02,,121788H,Fees,"A$56,800 · 2027","$56,800",MATCH,
+FB-11C.C12-05,621,007448M,Fees,"A$49,200 · 2027","$49,200",MATCH,
+FB-9.C20-01,,079195J,Fees,"A$41,950 · 2027","$41,950",MATCH,
+FB-9.C07-01,,115904D,Fees,"A$57,100 · 2027","$57,100",MATCH,
+FB-7.C01-02,133,084268K,Fees,"A$52,740 · 2027","$52,740",MATCH,
+FB-11C.C18-04,,077470M,Fees,"A$60,800 · 2027","$60,800 (no newer capture)",MATCH,
+FB-7.C02-01,136,003847F,Academic entry,CBSE/CISCE 60% only,board rows read but left out (Build-Validate),WITHDRAWN,not a QA candidate: India rows incomplete (S2-AER)
+FB-6.C01-01,97,106623K,Academic entry,India rows not served in v3,"page average stored, course band empty",WITHDRAWN,not a QA candidate (S2-AER)

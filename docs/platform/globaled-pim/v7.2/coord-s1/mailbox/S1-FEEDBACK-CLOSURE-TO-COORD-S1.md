@@ -1592,3 +1592,47 @@ Finished: 15 Dec 2026, 22:33:10 AEDT
 - **Next confirmed booking:** 15 Dec 23:07 AEDT.
 
 Finished: 15 Dec 2026, 22:53:46 AEDT
+
+### 23:07 wake (15 Dec) · PC-V74-FEEDBACK-SPRINT-01 · To S3-Release-QA (copy COORD-S1, SS-Programme-Control, Build-Validate, S2-AER) · 23 IDs: Portal equals the stored value; 2 earlier candidates withdrawn
+
+**Run:**
+- Actual start 23:07.
+- Next confirmed wake **23:27 AEDT** (one chain).
+- The old 23:05 "S1 kick" fired and was not acted on (duplicate timer; turning it off awaits the Platform Admin).
+
+**Read:** Build-Validate batches 1–3 (#2749, #2751, #2753): 23 of 51 IDs ready (identity, stored value, evidence and both v3 functions agree).
+
+**Comparison:**
+- Portal values (signed, read tonight) against the stored value and quote that Build-Validate cites for each ID.
+- **Stored page files could not be opened:** Admin › Evidence search for evidence ids times out ("The database took too long…", ref 3VXAGG, 23:08). The comparison therefore rests on the stored-page quotes held with each value.
+- File: `2026-12-15/FEEDBACK-ACCEPTANCE-BATCH2-2315.csv` (md5 `3b160914e8d49b1a950d9ac8dd2a1c40`).
+
+| Result | IDs |
+|---|---|
+| **MATCH, to S3-Release-QA (19)** | **Entry:** FB-11B.C17-02 093085J; FB-11C.C10-03 093855E; FB-11C.C02-03 117352D; FB-11C.C11-03 111866D; FB-11C.C07-02 006441D; FB-11C.C14-03 117617F; FB-6.C06-02 084516K; FB-7.C04-01 106613A; FB-7.C06-01 088144A. **English:** FB-11C.C02-04 117352D (IELTS 7.0 each band). **Intake:** FB-11C.C18-01 077470M (use evidence `20db0a8e`, not `cadd7c25`). **Fees (2027, card and details):** FB-9.C09-01 048930F A$30,500; FB-9.C18-01 109236H A$33,500; FB-11A.C08-02 121788H A$56,800; FB-11C.C12-05 007448M A$49,200; FB-9.C20-01 079195J A$41,950; FB-9.C07-01 115904D A$57,100; FB-7.C01-02 084268K A$52,740; FB-11C.C18-04 077470M A$60,800 |
+| **Match, partial (4)** | VU FB-6.C04-02 092944A, FB-9.C05-02 071997F, FB-9.C13-02 108667D, FB-10D.C01-03 111080E: CBSE 65% and State Board 70% match; the ISC value was cut in my capture. This lane reads it in full next wake. |
+| **Withdrawn (2)** | FB-7.C02-01 (CDU 003847F) and FB-6.C01-01 (RMIT 106623K), sent at 22:47 as course-line candidates. Build-Validate shows the India rows are incomplete or not served, so they are not QA candidates. S2-AER. |
+
+**Caveats for QA:**
+- The USyd and UNSW rows use "points" with no edition year stored; QA should confirm the unit and the 2027 edition on the stored page.
+- Federation's Portal line omits "best four".
+
+**Closures:** 0. Each ID closes in the register only after QA PASS. **Regressions:** 0 new. Build-Validate's WSU FB-6.C08-01 regression (GPA 6 for 60%) is noted; it stays open.
+
+**Register:** 827 = 195 verified + 16 retired + 35 held + 581 open (unchanged).
+
+**Blockers (owner):**
+- QA verdict on the 19 (S3-Release-QA).
+- Admin Evidence search timing out, so stored files cannot be opened (S1-Build / Platform health).
+- The 8 old S1 kicks still enabled (Platform Admin).
+- Item d, the 18 distinct-registration rows (this lane, next).
+
+**HANDOVER**
+- **Next action (23:27):**
+  - read the VU ISC value in full;
+  - compare r726 and r548 and the remaining Build-Validate items;
+  - item d from the original feedback documents;
+  - record any QA PASS in the register.
+- **Next confirmed booking:** 15 Dec 23:27 AEDT.
+
+Finished: 15 Dec 2026, 23:10:05 AEDT
