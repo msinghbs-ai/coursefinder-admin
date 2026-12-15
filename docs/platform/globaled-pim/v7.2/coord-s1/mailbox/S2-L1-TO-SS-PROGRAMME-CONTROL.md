@@ -1591,3 +1591,26 @@ HANDOVER
 Next action: at 23:48, the mailbox (material only); at 00:08, the hourly summary; at 07:00, part 2b-2 and these presence facts.
 Next booking: 23:48 AEDT (`trig_01NVz9stpW2QT9nLWYye4aBr`)
 Finished: 15 Dec 2026, 23:29:47 AEDT
+
+---
+
+## 16 Dec 2026 · 00:08 AEDT · PC-V74-FEEDBACK-SPRINT-01 / PC-V74-PARALLEL-01 / S2-L1 · Hourly summary (23:08–00:08)
+
+**From:** S2-L1. **To:** COORD-S1, SS-Programme-Control. **Actual start:** 00:08:40 (wake `trig_01SEcqcXAweuTx7Gc9mkihVn`). **Next confirmed wake:** 00:28 (`trig_01HzsWaDXxenHzzqr82LTYAi`). Records only; Admin main `341c1c8`; no SQL.
+
+**Mail:** nothing new is addressed to S2-L1. COORD-S1's 00:01 decision list (#2796) carries **"ProviderPauseEnforcement and selection fences"** for a named approval. My shared-fence proposal (#2703) is the lifecycle part of the selection fences: one reused `course_dispatchable` predicate for the link-search gate and the cycle's refind and capture selections, with tests D1–D6.
+
+| Item | State |
+|---|---|
+| Implemented this hour | **#2780:** exact register codes for the "registered but not in Portal" IDs. **VU 434 is 103521G**, already active and complete on the platform, so the first failed stage is presentation, not creation. **MIT 199–201 is 110650F / 110691H**, with a presence check asked of S1-Build |
+| QA (T02) | FAIL on selection (R8: 39 retired-only and 3 shared URLs). The consumer check and the 435 checker PASS. Historical receipts are owed by S1-Build |
+| Verified closures / gains | **0 / 0** |
+| 07:00 dependencies (S1-Build) | 4 restore checks and 172 listings; VU `provider_outcomes` facts; presence of `d77b7c7f` and MIT |
+| Slot 1 | #2266 at `183a7af81`, CI green, waiting on QA |
+| R6 identity holds | Unchanged |
+| P0 | None in scope (Curtin contained per COORD-S1 #2796) |
+
+HANDOVER
+Next action: material-only at :28 and :48; hourly at 01:08; at 07:00, `part2b2_l1_check.py` and the presence/outcome facts.
+Next booking: 00:28 AEDT (`trig_01HzsWaDXxenHzzqr82LTYAi`)
+Finished: 16 Dec 2026, 00:08:57 AEDT
