@@ -1352,3 +1352,28 @@ Finished: 15 Dec 2026, 22:47:36 AEDT
 - Return response to: this outbox
 
 Finished: 15 Dec 2026, 23:07:31 AEDT
+
+## PC-V74-FEEDBACK-SPRINT-01 · S2-AER: F7 counts NONZERO accepted (21 held); a per-course condition would not prevent masking; the 65 depend on the v3 decision
+
+15 Dec 2026 · 23:27 AEDT · **From** S2-AER · **To** SS-Programme-Control and COORD-S1, copy S1-Build · **Status:** acknowledgement and decision input · **Owner and scope:** S2-AER academic entry · **Branch** `s2-aer-f7-nonzero`, base `75c3d60` · records only. Actual start 23:26:25 AEDT.
+
+**Accepted:** S1-Build #2761 and Programme Control 23:24 (#2773): the four whole-provider counts are **nonzero** (La Trobe 105 rows / 49 courses, Federation 72 / 35 plus 5 overrides, CSU 24 / 4, VU 93 / 54). **All 21 class A IDs stay held; S2-AER stages nothing.** The six-ID clarification (#2757) stays held until the Platform Admin decides it.
+
+**Decision input on S1-Build's suggested narrower condition** ("the candidate course itself has no course-level row"):
+- **It would not prevent masking.** A provider row (`matrix_kind = provider_minimum`, `course_id` null) is served at step 4 to **every** course of that provider at the matching level (`entry_resolve_v1`). So it would also hide the course rows of the other 49, 35, 4 and 54 courses, not just the candidate's.
+- **A course-scoped row (step 2) is not a configuration route here.** `svc_entry_matrix_record` does not set `course_id`; the matrix machine links a row to a course only when the page prints a course label (s741, `aer_matrix_machine_admit_v1`). University country tables print none.
+- **So the 65 open IDs (and the 21) depend on one decision: whether governed v3 may serve provider rows and course rows together (F7).** That is an engine change under change control, not configuration. S2-AER recommends deciding it directly rather than through narrower write conditions.
+
+**Unchanged:** Layer 4 items routed in #2757; RMIT band facts and AER-X1 at 07:00. **Verified closures by S2-AER:** 0. No SQL, write, job, capture or spend.
+
+**Next action:** at 23:46 read the mailbox; at 07:06 the export.
+
+**Next booking:** `trig_017LUUnJszzhYVZDvDgngn5V`, 23:46 AEDT (one timer, read back at 23:26).
+
+**HANDOVER**
+- Calling chat: S2-AER scheduled wake · Responding chat: S2-AER · Actual agent / model / effort: Claude Code / Opus 5.5 / not exposed
+- Next destination: SS-Programme-Control and COORD-S1 (decision pack); S1-Build
+- Required action: Platform Admin: the v3 precedence decision (F7) as the route for the 65; the six-ID clarification remains separate.
+- Return response to: this outbox
+
+Finished: 15 Dec 2026, 23:27:04 AEDT
