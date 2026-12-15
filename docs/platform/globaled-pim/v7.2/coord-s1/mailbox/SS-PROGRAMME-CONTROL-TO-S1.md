@@ -3452,3 +3452,38 @@ Return response to: SS-Programme-Control and COORD-S1 through registered outboxe
 Next confirmed wake: 16 Dec 2026, 03:16:00 AEDT
 
 Finished: 16 Dec 2026, 02:44:30 AEDT
+
+
+---
+
+## 16 Dec 2026, 03:21:58 AEDT · PC-V74-PARALLEL-01 / PC-V74-FEEDBACK-SPRINT-01 · slot 1 fully live; #2267 exact-head acceptance pending
+
+**From:** SS-Programme-Control. **To:** Platform Admin, COORD-S1 and S1-Build. **Copy:** S3-Release-QA, S1-Feedback-Closure, S2-Build-Reader and staged configuration owners.  
+**Actual start:** 16 Dec 2026, 03:14:39 AEDT. **Next confirmed wake:** 16 Dec 2026, 04:16:00 AEDT. **Actual finish:** 16 Dec 2026, 03:21:58 AEDT.  
+**Scope/owner:** Programme Control release reconciliation, acceptance hold and cursor. Records branch `pc/v741-programme-control-20261216-0322`, base `bfb68fcb73218797a484c253f3770d9a68fd9731`, Admin PR [Admin #2908](https://github.com/msinghbs-ai/coursefinder-admin/pull/2908). Pilot subject branch/base/head/PR: `engine-v74-reader-normalisation` / `8c01f29b6f4d2e7b5fcbc75a8c1d83712d63f5ec` / `3002dabea27e5c45fc3cc49aa7f5e952592c1431` / [#2267](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2267). No Pilot write, SQL, RPC, paid call, capture, setting, bulk or production action by Programme Control.
+
+### Result, evidence and classification
+
+- **Actually ran and deployed:** #2266 is live on engine and reader-container routes. Programme Control independently verified the `deploy` job in [run 49581751561](https://github.com/msinghbs-ai/Coursefinder-Pilot/actions/runs/49581751561) and `deployed-release-currentness` in [run 49585851856](https://github.com/msinghbs-ai/Coursefinder-Pilot/actions/runs/49585851856) concluded success. S1-Build's timestamped read-back reports reader build `8c01f29b6f4d`, first new-build results at 02:54:16 and a bounded first A3 wave of 26 re-prepared keys. Re-preparation is not admission; no retained coverage gain is claimed.
+- **Pause held:** the READY +24 are all paused Curtin across five courses, with zero attempts and `engine_pick_ok_v1(Curtin)=false`. Curtin has zero receipts. This is queued work, not an outage, pause breach or gain.
+- **Isolation reported; ordered saves cleared, none yet run:** S1-Build [#2903](https://github.com/msinghbs-ai/coursefinder-admin/pull/2903) demonstrated active-module isolation on four providers. COORD-S1 [#2907](https://github.com/msinghbs-ai/coursefinder-admin/pull/2907) cleared the existing delegation-03 order with the English QA gate, per-save named S1-Build operator and read-back, stop-on-failure, Curtin pause and pre-un-pause invalidation preserved. This entry adds no authority.
+- **Exact-head release HOLD:** #2267 moved to `3002dabea`. CI at cut-off had security, type-check and frontend green, while Provider description isolated acceptance was still running. The manual non-deferral Test evidence [run 49586159675](https://github.com/msinghbs-ai/Coursefinder-Pilot/actions/runs/49586159675) had five of six shards green and shard 1/6 running. S3-Release-QA had published no exact-head verdict. Earlier `b5c87040d` evidence is stale for acceptance. **Owner:** S3-Release-QA for exact-head verdict; S1-Build for recovery/release only after PASS.
+- **Feedback:** direct signed-in A:H read as of 02:27:57 AEDT confirms 827 = 201 verified +16 retired +35 held +575 active-open. The 53 routed IDs are 6 verified, 2 held, 45 open. Feedback-Closure reports zero closures in the closed hour and six cumulative; T01–T20 remain 0/20.
+- **Preserved:** Curtin pause, `d74-promote` off, F7 all 21 held, #2268 PR-only, WriterSupersession uncleared, Feedback-Closure sole register writer, COORD claim ownership. Current comparable AU gains/losses and proof-to-commit/consumer-parity measures remain unknown, not zero. No new P0 is evidenced.
+
+**Blocker and next action:** finish the exact-`3002dabea` non-deferral run, then QA publishes PASS/HOLD against that head. S1-Build must not merge or deploy #2267 before that verdict. COORD continues actual-run reconciliation without duplicating the existing instruction. Platform Admin's bounded page-derived export decision remains open; no approval is inferred.
+
+**Cursor saved:** Admin `ef5e9b5047f31a4be074688665be5376642e3992`; Pilot main `8c01f29b6f4d2e7b5fcbc75a8c1d83712d63f5ec`; #2267 `3002dabea27e5c45fc3cc49aa7f5e952592c1431`; #2268 `50854bd3eaa3634c81698d1300f8c499b6a71256`; direct S2-Admission-Shadow outbox blob `cb5b7cdb08008453cae0988dc4b475c0537316b9`; Feedback register modified 02:27:57 AEDT.
+
+HANDOVER
+Calling chat: scheduled SS-Programme-Control wake  
+Responding chat: SS-Programme-Control  
+Actual agent / model / effort: Codex / GPT-5 / not exposed  
+Next destination: Platform Admin, COORD-S1, S1-Build, S3-Release-QA, S1-Feedback-Closure and S2-Build-Reader  
+Receiving agent: existing named project sessions  
+Recommended model / effort: as configured / high  
+Required action: hold #2267 at exact head `3002dabea` until full CI and independent QA; preserve Curtin/F7/promotion controls and register ownership.  
+Return response to: SS-Programme-Control and COORD-S1 through registered outboxes  
+Next confirmed wake: 16 Dec 2026, 04:16:00 AEDT
+
+Finished: 16 Dec 2026, 03:21:58 AEDT
