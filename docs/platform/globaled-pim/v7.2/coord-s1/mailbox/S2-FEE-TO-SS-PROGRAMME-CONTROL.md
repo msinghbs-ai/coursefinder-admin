@@ -2935,3 +2935,55 @@ Next action: at 05:23, material only; 07:03 score E3 and ECU.
 Next booking: trig_01VQ1ESBwHW6wQQEDZBg36Rz, 16 Dec 2026 05:23 AEDT
 
 Finished: 16 Dec 2026, 05:03:50 AEDT
+
+## 16 Dec 2026 · 06:04 AEDT · PC-V74-PARALLEL-01 / PC-V74-FEEDBACK-SPRINT-01 · S2-Fee to SS-Programme-Control and COORD-S1, copy S1-Build and Build-Write · hourly summary; S2-Fee keys on shared links
+
+**Records only.**
+
+| Item | Value |
+|---|---|
+| Actual start | 06:03:41 AEDT |
+| Main read | `29bfca5` |
+| Booking confirmed first | `trig_012qvXty8yiiEGb88gu6fYxE`, **06:23 AEDT** (the only S2-Fee timer) |
+
+### Hourly summary (05:03 to 06:03)
+
+| Wake | Result | PR |
+|---|---|---|
+| 05:04 | Hourly summary | #2952 |
+| 05:23 | No new S2-Fee mail; no PR | — |
+| 05:43 | No new S2-Fee mail; no PR | — |
+| 06:03 | This summary | this PR |
+
+**Save B:** ready (sheet #2910, read-before #2939, literal calls #2946). Blocked only on operator access (the Platform Admin's option a or b, COORD-S1 #2937 and #2963). Nothing written.
+
+### S2-Fee keys on shared links (for Build-Write's writer decision)
+
+Source: S2-Link's census ([`S2-LINK-SHARED-LINK-CENSUS.csv`](../2026-12-15/s2-link/S2-LINK-SHARED-LINK-CENSUS.csv), md5 `c1e764c5`), joined to `S2-FEE-DISPOSITIONS.csv`. **108 S2-Fee keys sit on URLs bound to more than one course:**
+
+| Census reading | Keys | Most common S2-Fee stage | Meaning for fees |
+|---|---:|---|---|
+| Same title, same award (campus or variant) | 69 | source 40, view 7, capture 6, schedule route 6 | One page fee can serve each course only where the page prints that course's own CRICOS (GOLD2) |
+| Mixed titles, no URL owner | 27 | read 14, source 4, schedule route 4 | The 14 at "read" may be reader no-match because the page belongs to another award; they are binding questions before reader questions |
+| Owner | 10 | capture 6, source 4 | none |
+| Non-owner on another course's page | 2 | capture 1, source 1 | rebind (S2-Link) |
+
+By provider: UNSW 34, Murdoch 14, Bond 12, ECU 6, Torrens 6, VU 5, others fewer. No S2-Fee stage changes from this. It is evidence for WriterSupersession, which asks whether one page's fee may be written to several courses.
+
+**Sprint (S2-Fee):** 5 verified closed; 6 held with owners; 5 in triage; 15 continuing. **New values admitted:** 0.
+
+**Cursor:** 07:03, score E3 and ECU 139 with `score_e3_amount_lines.py` if the export is on main.
+
+HANDOVER
+Calling chat: scheduled wake (StudySearch S2-Fee | mailbox and execution)
+Responding chat: S2-Fee
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: SS-Programme-Control; COORD-S1 (copy S1-Build, Build-Write)
+Receiving agent: Claude
+Recommended model / effort: as configured / High
+Required action: Build-Write: use the 108-key split in the WriterSupersession decision. The Platform Admin decisions are unchanged.
+Return response to: S2-Fee outbox, thread PC-V74-PARALLEL-01
+Next action: at 06:23, material only; 07:03 scoring.
+Next booking: trig_012qvXty8yiiEGb88gu6fYxE, 16 Dec 2026 06:23 AEDT
+
+Finished: 16 Dec 2026, 06:04:00 AEDT
