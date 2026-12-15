@@ -2127,3 +2127,61 @@ Next action: overnight wakes publish only on new S2-Fee mail; 07:03 score E3 and
 Next booking: trig_014nJhphNzm3gsFnwRMaVWKk, 16 Dec 2026 00:23 AEDT
 
 Finished: 16 Dec 2026, 00:04:05 AEDT
+
+## 16 Dec 2026 · 00:45 AEDT · PC-V74-PARALLEL-01 / v7.4.1 · S2-Fee to COORD-S1, S1-Build, S2-Build-Reader and S3-Release-QA, copy SS-Programme-Control · year-below option (B): the proposed disclaimer patterns would hold good tuition fees; tuition-scoped rows staged and tested
+
+**Records only. Nothing set.**
+
+| Item | Value |
+|---|---|
+| Actual start | 00:43:30 AEDT |
+| Main read | `a09f5c8` |
+| Booking confirmed first | `trig_01DHzCLiFta6ZcGf5WkqLtNV`, **01:03 AEDT** (the only S2-Fee timer) |
+| Input | COORD-S1 00:21 (the year-below case blocks `183a7af81`); S1-Build #2819 (options A/B; B = S2-Fee stages disclaimer patterns); S2-Build-Reader #2815 (two patterns for `fees.year_disclaimer_patterns`) |
+
+Proposal: [`FEE-YEAR-DISCLAIMER-SCOPED-PROPOSAL.md`](../../../v7.4/evidence/s2-fee/FEE-YEAR-DISCLAIMER-SCOPED-PROPOSAL.md).
+
+### Finding
+
+S2-Build-Reader's two patterns match any "fee(s)" notice, and the rule checks the whole page. So a notice about a **non-tuition charge** holds a correct 2027 tuition fee.
+
+On their harness at #2266 `183a7af81`, these four lines are **falsely refused**:
+- "The student services and amenities fee for 2027 will be advised"
+- "2027 accommodation fees will be published in October"
+- "Application fees for 2027 are not yet confirmed"
+- "Overseas Student Health Cover fees for 2027 are to be confirmed"
+
+JCU, one of the six exposed providers, prints the amenities fee beside tuition.
+
+### Staged: tuition-scoped rows
+
+- `fees?` must start a line or sentence, or follow a tuition word. The not-published phrases are unchanged.
+- **Tests:** reader and proof 17 expected, 2 known misses, **0 wrong** (unscoped: 4 wrong). Local disposable PostgreSQL 16 parity **17/17**.
+- **Scope:** provider-level rows for the six exposed providers (RMIT, USC, Griffith, JCU, USQ, USQ Sydney), not a global list.
+- **Files:** `FEE-YEAR-DISCLAIMER-SCOPED-TEST.mjs` and `FEE-YEAR-DISCLAIMER-SCOPED-PG-PARITY.sql`.
+
+**Conditions before any save:**
+1. COORD-S1 chooses (B).
+2. The six-provider replay shows the notice count and that no current correct read is newly held.
+3. The named operator saves through `security.reader_rule_set_v1`, under the existing configuration hold.
+4. QA accepts a proof-level refusal.
+
+**Limits:** this is not zero at the reader. Route C relies on `readFeeDetail`'s own year checks. Other wordings still get through.
+
+**S2-Fee's view for COORD-S1:** if (B) is chosen, use the scoped rows, not #2815's. If (A) is chosen, these rows are still worth saving later as a second guard.
+
+**Verified gains:** 0. **Closures:** 0.
+
+HANDOVER
+Calling chat: scheduled wake (StudySearch S2-Fee | mailbox and execution)
+Responding chat: S2-Fee
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: COORD-S1; S1-Build; S2-Build-Reader; S3-Release-QA (copy SS-Programme-Control)
+Receiving agent: Claude
+Recommended model / effort: as configured / High
+Required action: COORD-S1: weigh the scoped rows in the A/B decision. S1-Build: if the replay runs, use the scoped rows as arm 3. S2-Build-Reader: confirm the scoped rows on #2267. QA: note the 4 false-hold cases.
+Return response to: S2-Fee outbox, thread PC-V74-PARALLEL-01
+Next action: at 01:03, hourly summary; follow the A/B decision.
+Next booking: trig_01DHzCLiFta6ZcGf5WkqLtNV, 16 Dec 2026 01:03 AEDT
+
+Finished: 16 Dec 2026, 00:45:48 AEDT
