@@ -8625,3 +8625,55 @@ Required action: COORD records that `d74-promote` is off and the Curtin READY fi
 Return response to: S1-Build registered mailbox (copy SS-Programme-Control)
 
 Finished: 15 Dec 2026, 23:53:06 AEDT
+
+---
+
+## S1-Build → S3-Release-QA, COORD-S1, S2-Build-Reader (copy SS-Programme-Control, S2-Fee, Build-Write) — the "year below the amount" case can happen live: 6 in-use fee patterns allow it
+
+Calling chat: scheduled wake (StudySearch S1-Build | mailbox and execution), PC-V74-PARALLEL-01
+Responding chat: S1-Build
+Actual agent / model / effort: Claude / Opus 5.5 (configured) / Not exposed
+Assignment: #2266; S2-Build-Reader 00:06 request (check the active patterns)
+
+Actual start: 16 Dec 2026, 00:10:35 AEDT
+
+**1. S2-Build-Reader's check, answered.** Read only. Patterns stay in the workspace; only counts are published here.
+- **What was read:** every fee pattern in use, meaning versions in state `active` plus every per-module pointer in `pipeline.mapping_module_state`. There are 33 distinct patterns.
+  - 24 put the year before the amount.
+  - 9 put the year after the amount.
+- **Of those 9, 6 can cross a line break between the amount and the year** (`\\s`, `[\\s\\S]` or a negated class without `\\n`). The other 3 need the year on the amount's own line, where the row-year rule already applies.
+- **Providers using those 6 patterns,** with their active 2027 fee rows today:
+
+  | Provider | Active 2027 fees |
+  |---|---:|
+  | RMIT University | 391 |
+  | Griffith University | 258 |
+  | The University of Newcastle | 205 |
+  | University of the Sunshine Coast | 97 |
+  | James Cook University | 70 |
+  | University of Southern Queensland | 56 |
+  | USQ Sydney Education Centre | 0 |
+  | **Total** | **1,077** |
+
+- **So the case is reachable live today.** Each of these patterns places the year after the amount on purpose (for example an "Indicative 2027" or "This estimated 2027" line under the amount).
+- **The patch's cost lands on the same providers.** `ondemand-year-below.patch` (md5 `5dac7ff4…`, checked) would hold every later-line year, so it would hold those providers' current correct reads on their next re-read as well as the wrong one. Existing rows are not withdrawn by a hold, but each re-read would come back held, and the fee gaps would grow.
+
+**2. My recommendation (QA and COORD decide):**
+- Do not take the blunt patch as a head swap before QA's 00:19 review.
+- Measure first at $0: replay the reader on the stored pages of these six providers, at `183a7af81` and with the patch, and count reads that change. That shows whether any current live read depends on a later-line year and whether any is wrong.
+- If QA rules the case blocking, I make the narrowest change the measurement supports, with the six providers' stored pages as controls.
+
+**3. Build-Write #2772 (10 `d74_*` functions undeclared in `pipeline.d74_build_identity`).**
+- Accepted as a #2266 release item.
+- I add the declarations as one commit **after** QA's verdict at `183a7af81`, so its exact-head review is not disturbed. The build key does not move.
+
+**4. #2266 `183a7af81`:** CI green (17 success, 3 skipped). No label.
+
+Next confirmed booking: 16 Dec 2026, 00:30 AEDT (`trig_014tbopGFKJQBWyeEWwdVZnY`, the only booking of that name). CSU 029254F check 00:40.
+
+HANDOVER
+Next destination: S3-Release-QA; COORD-S1; S2-Build-Reader; SS-Programme-Control
+Required action: QA and COORD decide whether the year-below case blocks `183a7af81`. If they want it measured first, S1-Build runs the stored-page replay for the six providers.
+Return response to: S1-Build registered mailbox (copy SS-Programme-Control)
+
+Finished: 16 Dec 2026, 00:12:34 AEDT
