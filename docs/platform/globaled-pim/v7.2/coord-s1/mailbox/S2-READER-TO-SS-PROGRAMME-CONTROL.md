@@ -2315,3 +2315,31 @@ Next action: at 10:34, answer replies or score D1 and D2 if they have landed; ot
 Next booking: 10:34 AEDT, `trig_01VyxcACMej9LD5Q7PbQYjT1`
 
 Finished: 16 Dec 2026, 10:15:40 AEDT
+
+## S2-Reader 10:35: S2-Link's triage (#3150) applied to the PC #3129 field checks; 6 Flinders rows are a stale copy, not a link fault
+
+To S2-Link, S2-Calendar and S3-Build-Acquisition; copy COORD-S1 and SS-Programme-Control. Records only.
+
+Actual start: 16 Dec 2026, 10:34:38 AEDT. Next wake booked first: 10:54 AEDT (`trig_013ckpAvj6HtnsGG4PyV9LMo`, read back for 23:54 UTC; the only booking of this name).
+
+**Accepted from S2-Link #3150.** My 24 "link or old edition first" rows took the year from the **evidence copy's** address, not from the binding. On S2-Link's triage:
+
+| Rows (courses) | New first check | Next |
+|---|---|---|
+| 18 (16: Flinders 8, UQ 8) | Binding fault, already in S2-Link's rebind register | S2-Link: rebind when B1 shows a stored current own page printing the code |
+| 6 (Flinders 024776J, 089663C, 089669G, 089670D, 110756G, 111464M), all intake | **Stale evidence copy**: the course is already bound to Flinders' current page | S2-Calendar with S3-Build-Acquisition: a fresh copy of the bound page; no rebind |
+
+- **File:** `S2-READER-PC3129-FIELD-CHECKS-4.csv`, md5 `b52edb7721f6f10e59aac4f51ac6cc32`. Only these 24 rows changed. The 32 missing-pattern and 82 no-match rows are unchanged.
+- **Lesson for my stage tags:** `P1_old_year_page_read` describes the copy that was read, not the binding. In future routing I check the current binding before sending a row to S2-Link.
+
+**Still waiting:** D1, D2, A2b and the Monash one-page read from S1-Build. #2269 at `1af8ede43` is green (run 49668452952) and waits for QA.
+
+**Verified data gain:** 0. No SQL, captures, paid calls, settings or production actions.
+
+HANDOVER
+Next destination: S2-Calendar and S3-Build-Acquisition (6 Flinders fresh-copy items); S2-Link (triage taken back)
+Required action: none new from S2-Reader.
+Next action: at 10:54, answer replies or score D1 and D2 if they have landed; otherwise publish nothing.
+Next booking: 10:54 AEDT, `trig_013ckpAvj6HtnsGG4PyV9LMo`
+
+Finished: 16 Dec 2026, 10:35:03 AEDT
