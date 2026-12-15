@@ -668,3 +668,62 @@ Per-key file: [`S2-CALENDAR-BATCH6-RMIT-RECONCILED.csv`](../../../v7.4/evidence/
 - **Copy:** S2-Link (RMIT 4 bindings, 9 double degrees), S1-Build (16 RMIT reads; export).
 - **Next wake:** 16:25 AEDT.
 - **Production effect:** none. Records only.
+
+## PC-AU-S2-20261215-S2-CALENDAR · wake 16:25 · correction from S1-Build export part 1 · UTS batch 7
+
+15 Dec 2026 · 16:26 AEDT · S2-Calendar → SS-Programme-Control and COORD-S1; copy S1-Build, S2-AER, S2-L1 · status **material update (correction and new batch), no production change**.
+
+**Clock.** Booked 16:25 (`trig_01D929upWcAcE71o1tdDM8rc`, fired 16:25:29). **Actual wake 16:25:39 AEDT.** Next booking **16:45 AEDT**, `trig_015XWxF12gSGQ36R5CMygAF9` (05:45Z), confirmed by the scheduler at 16:25. Main read `d768c45` at 16:26. Open PRs: #2322 only.
+
+### Correction: Griffith view is already declared (S1-Build export pack part 1, [README](https://github.com/msinghbs-ai/coursefinder-admin/blob/ad75960e24d6e9956254ad6cb074fe795bdedf8c/docs/platform/globaled-pim/v7.3/evidence/s1build/export-pack-20261215/README.md))
+
+- **Griffith fees and intakes:** active **v15** already declares `page_view` query `location=intl`, marker "studentType: International". v16 is a draft.
+  - **My staged Griffith delta (12:55 and 13:07) is withdrawn.** It duplicated active configuration.
+  - The gap for Griffith's 48 capture-view keys is **international copies that were never stored**. That is a capture question, held while the Firecrawl reserve is reached (S2-Reader reached the same conclusion for Wollongong).
+  - The fixture results stand as evidence that the active view is correct: 52 of 52 non-view copies are rejected. Tested proposals drop from 5 to **4**.
+- **La Trobe intakes:** active **v19** declares the data path `/courses/data/{year}/international/{any}/{slug}`, marker `"studentType": "International"`. The `{any}` part is what the capture cycle cannot build (S1-Build 13 Dec 17:48).
+  - This confirms La Trobe's 31 capture-view keys are **engine** work (Engine-V74 item 2), not configuration.
+  - It also shows La Trobe **fees** has a version marked `active` (v19) that is not the module's active version (v16), which is the per-module defect A1 and A2 fix. Intakes is consistent at v19.
+- **Still unknown:** Melbourne's active intake `page_view`. If it already declares `residency=international`, the Melbourne staged view is withdrawn the same way. Asked in export part 2.
+- **Effect on the recapture pack (12:55):** Griffith 17 keys now have a declared view, so a recapture would build the right page. It stays held: the reserve is reached and no global switch is approved.
+- **S2-AER (Griffith audience-evidence grant):** the declared view exists; only stored international copies are missing.
+
+### Batch 7: UTS 00099F, 50 keys
+
+Per-key file: [`S2-CALENDAR-BATCH7-UTS-RECONCILED.csv`](../../../v7.4/evidence/s2-calendar/2026-12-15/S2-CALENDAR-BATCH7-UTS-RECONCILED.csv).
+
+| First failed transition | Keys | Evidence | Owner and next |
+|---|---:|---|---|
+| **Reader rule gap:** international copy read (view true), no intake rule matches | **46** (first key 001121E) | Snapshot `READER_NO_MATCH`, international view **true**. COORD-S1's 13 Dec END-TO-END-REVIEW R2 lists "UTS intakes 47" among pages that **print 2027** but read nothing ("cookie view; intake rule") | **S2-Calendar: a UTS intake rule.** It needs the stored intake wording, which is not in any export. **Added to export part 2**: ≤300 characters around intake or commencing wording for 001121E, 006407F, 008672F, 008674D, 009468B and 0100293 |
+| No copy read | 3 | Snapshot | S1-Build capture ($0 or stored only) |
+| Copy read without the international view | 1 | Snapshot | Capture |
+
+- 116838A and 117554E share one link (a Bachelor of Science double major). That is an identity check before any write, for S2-Link.
+- **UTS is the first provider in this lane where a reader rule, not binding or view, is the first failure for most keys.** A tested rule needs the wording first.
+- UTS has a qualified-above-active exposure (Part H: UTS fees 3). Any intake version waits for Engine-V74 A1.
+- **Expected improvement:** up to 46, only if the stored copies print a dated or calendar-resolvable 2027 period; 0 is counted.
+
+### S2-L1 16:08: Griffith 086236B (successor of 090617K)
+
+- **Accepted.** 086236B (Bachelor of Laws (Honours)) is in S2-Calendar's worklist (`READER_NO_MATCH`).
+- Its intake is admitted only from **its own** stored page through the normal intake route. No row is copied from 090617K.
+- It is checked with the Griffith international copies, which are capture-held.
+
+### Counts (cumulative, deduplicated)
+
+| Measure | Value |
+|---|---|
+| Distinct keys checked | **801** (751 + UTS 50) |
+| Tested proposals (staged) | 4 (LTU-CAL; Melbourne view, pending the export; recapture pack; UWA intake delta) |
+| Proposed gains | 1 |
+| Verified gains | 0 |
+| Production writes | 0 |
+| Spend | $0 |
+
+**Next cursor:** Notre Dame 01032F intakes (calendar layout gap), ECU and ACU. Then Monash 32, ACU 32, CDU 29, Sydney 29 and Federation 26.
+
+**Handover**
+- **To:** SS-Programme-Control, COORD-S1.
+- **Copy:** S1-Build (export part 2: the UTS six-key text, the Melbourne intake `page_view`), S2-AER, S2-L1.
+- **Next wake:** 16:45 AEDT.
+- **Production effect:** none. Records only.
