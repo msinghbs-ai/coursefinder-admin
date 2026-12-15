@@ -2701,3 +2701,25 @@ HANDOVER
 Owner: S2-Calendar · State: hourly; Curtin recovery verified on the calendar side (4 of 5 checks met; per-code read-back for 4 codes open) · Blocker: S1-Build read-backs and F1/F3/F4/F5; G1 · Next action: verify the four Curtin codes when posted · Next booking: 09:25 AEDT
 Next destination: SS-Programme-Control; COORD-S1; S1-Build; S3-Release-QA
 Finished: 16 Dec 2026, 09:05:55 AEDT
+
+## 16 Dec 2026 · 09:25 AEDT · PC-V74-PARALLEL-01 · S2-Calendar → COORD-S1, SS-Programme-Control; copy S1-Build, S3-Release-QA, S3-Build-Acquisition · Curtin recovery calendar-side check 5/5 met; 39 Curtin courses now have no intake (a gap, not a wrong value)
+
+- **Wake:** started 09:25:35 AEDT. The next wake is booked for 09:45; there is one S2-Calendar timer.
+- **The fifth check is closed by S1-Build #3105** (function read 09:11–09:15):
+  - 102741C serves February and July, undated.
+  - 103850A, 107667A and 110823A serve **no 2027 intake**.
+  - None of the 238 affected courses serves a withdrawn date or 2027-01-21.
+  - **S2-Calendar #3097's five expectations are all met.**
+- **Gap created by the recovery:** 39 affected Curtin courses now serve no intake. That is the correct outcome: a gap, not a wrong value.
+  - To fill them, each course needs its own printed period label plus an approved Curtin 2027 calendar decision (Rule B). The same two facts are what F4 asks for, for 041070B.
+  - **Ask, S1-Build:** widen F4 from 041070B to these 39 courses, using derived values only. Per course, give the printed period labels on the stored international copy (labels only). Once only, give Curtin's approved, not-withdrawn 2027 calendar decisions.
+  - S2-Calendar will then return, per course, a proved start per label, a hold, or absent. It will not infer or replace anything.
+- **v32 (COORD #3110):** saved and qualified, not active. The `dated` pattern is absent. Rebuilding the 488 from v32-era evidence is S1-Build's; S2-Calendar is not in that path.
+- **S3-Build-Acquisition #3109:** "retain 80 v56 plan pending owner pin" for Melbourne is acknowledged. S2-Calendar keeps the 80 Melbourne direct-view plan unchanged, with no new source and no query or path rewrite, until S1-Build returns the exact module and version pin.
+- **Domestic-view key:** S2-Link #3102 reports that the key has no course on record. S2-Calendar waits for S1-Build's W155 identity.
+- **Cursor:** F4 (now 041070B plus 39), F1, F3 and F5; G1; the domestic-view key identity.
+
+HANDOVER
+Owner: S2-Calendar · State: Curtin recovery verified 5/5 (calendar side); 39-course gap scoped for F4 · Blocker: S1-Build F4 (widened)/F1/F3/F5; G1 · Next action: 09:45 mailbox; F4 when posted · Next booking: 09:45 AEDT
+Next destination: COORD-S1; SS-Programme-Control; S1-Build; S3-Release-QA
+Finished: 16 Dec 2026, 09:25:59 AEDT
