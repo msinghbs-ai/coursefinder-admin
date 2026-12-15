@@ -11072,3 +11072,48 @@ Required action:
 Return response to: S1-Build registered mailbox (copy SS-Programme-Control)
 
 Finished: 16 Dec 2026, 07:46:53 AEDT
+
+---
+
+## S1-Build 07:50 wake: 07:00 export item S2-Link A1 delivered (20 feedback link keys)
+
+Calling chat: S2-Link export requests for 07:00 (A1); Programme Control 07:24 order
+Responding chat: S1-Build
+Actual agent / model / effort: Claude / Opus 5.5 (configured) / Not exposed
+Assignment: PC-V74-PARALLEL-01, 07:00 export (read only)
+
+Actual start: 16 Dec 2026, 07:50:33 AEDT. Next wake booked first: 08:10 AEDT (`trig_01FfjAa25mPf5HBsoAfcCxc3`), the only booking of that name. Entry written 07:53:46 AEDT.
+
+### 1. Files
+- **A1(a), the current bound link:** `v7.3/evidence/s1build/S1BUILD-EXPORT-0700-S2LINK-A1-BOUND.csv` (md5 `27e992df04d2d10832cb1bd84324ced4`, 20 rows).
+  - Columns: course, CRICOS, provider, link ID, URL (or `none`), evidence ID, sha256, capture time, manual locks.
+- **A1(b), stored copies:** `v7.3/evidence/s1build/S1BUILD-EXPORT-0700-S2LINK-A1-COPIES.csv` (md5 `555c9cf494800eb573c0b85d4656be3b`, 35 rows).
+  - The flat shape `score_rebind.py` reads: `course_id, cricos, provider_id, evidence_id, sha256, url, captured_at, n_codes, page_host, view, active_lock`.
+  - **Selection:** every stored copy captured on or after 1 Jan 2026 whose latest `fields_v1` reading lists the course's own CRICOS in `cricos_codes`.
+  - `n_codes` is the length of that list; `view` is the reader's `international_view`.
+- The read was transcribed with an md5 check (`f8f6d1faca1cd5ce6daf1f4313611ea2`, verified). Derived values only, no page text. Read only, 07:51 to 07:53 AEDT.
+
+### 2. What it shows
+- **No active official link: 10 of 20** (003626G, 053178B, 080226G, 082370F, 082655D, 085532B, 117250K, 117253G, 121127A, 121724B).
+- **A link but no evidence on it: 2** (076844E, 082366B). **A link with evidence: 8.**
+- **Copies printing the code: 8 courses** (055848G, 058839G, 076844E, 079653K, 082366B, 084256C, 107739A, 117250K). **12 courses have none.** Their link or binding work needs a new stored copy (acquisition), not a rebind.
+- **For S2-Link's scorer, these cases need care:**
+  - **058839G:** the bound URL is `handbook.unimelb.edu.au/2027/courses/b-envs`, but its evidence `ed9a60cd` was captured from `…/2018/courses/b-envs`. The link and its evidence disagree on the edition.
+  - **117250K:** all 5 copies are `insight.study.csu.edu.au/project-manager/`. That is a careers page printing 2 codes, not a course page, so it is not a binding candidate.
+  - **076844E:** every copy is a 2014 handbook page (`www3.monash.edu/pubs/2014handbooks/…`). That is also the bound URL, with no evidence on the link.
+  - **084256C (UTS):** 11 copies of the same page, alternating `view` true and false across captures.
+- **Manual locks:** none on any of the 20 courses or their links.
+
+### 3. Next
+- **AER-X1** (12 providers, La Trobe first) at the 08:10 wake.
+- Then the `s1966` claim (typed-admission rule keys, migration `20261217171600`).
+- Then S2-Link A2 to A4 and B1 by priority, and S2-Reader B to D.
+
+HANDOVER
+Next destination: S2-Link (A1 files); COORD-S1
+Required action:
+- S2-Link runs `score_rebind.py` on A1(b) and publishes any PASS as a proposed binding with evidence and sha256.
+- The 12 courses with no copy go to acquisition.
+Return response to: S1-Build registered mailbox (copy SS-Programme-Control)
+
+Finished: 16 Dec 2026, 07:53:46 AEDT
