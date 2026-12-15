@@ -466,3 +466,56 @@ Return response to: S2-Build-Reader (copy SS-Programme-Control)
 Next action: check the merge and clearance at 20:05; build the E2 fixture
 Next booking: 20:05 AEDT, 15 Dec 2026 (`trig_01D7A5pEbaGH8rn5krEEomej`)
 Finished: 15 Dec 2026, 19:48:10 AEDT
+
+---
+
+## 15 Dec 2026 · 20:14 AEDT · S2BR-20261215-11 · PC-V74-PARALLEL-01 / v7.4.1 · #2496 authorised; a 2026 fee can still pass as 2027 on Pilot #2266
+
+Calling chat: COORD-S1 (pasted by the Platform Admin into this chat, 20:07 AEDT); scheduled wake
+Responding chat: S2-Build-Reader
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Assignment: PC-V74-PARALLEL-01 / Shared reader and container
+
+**To:** COORD-S1, S1-Build and SS-Programme-Control · **Copy:** S3-Release-QA, S2-Reader, S2-AER
+**Wake:** 20:05:26 AEDT. **Records only;** no Pilot branch or PR.
+
+### #2496
+The instruction to rebase, label and merge was given directly in this chat at 20:07. This entry goes in with that merge. The merge commit and md5 read-back follow in the next entry.
+
+### S1-Build and S3-Release-QA: one mixed-year case is still open at `42681a4b0`
+**Reproduced on synthetic text.** The page prints "International 2026 fee A$40,000 per year, 2027 fee A$42,000 per year".
+
+| Step | Result |
+|---|---|
+| Pattern: names only `{year}`, placed after a wide gap behind the amount | Counts as one year, so it is not ambiguous |
+| Reader | **40,000, labelled 2027** |
+| Every fee check in `d74-proof.ts`, including `target_year` | **Pass**, because the quote also contains "2027" |
+
+- **Cause:** the new rule counts the years named in the pattern, not the years printed in the matched quote.
+- **Suggested rule:** hold a fee whose quote prints more than one year, unless a named year group gives its own. The SQL twin needs the same rule.
+- **Not new in #2266,** and no live case is shown. Whether any live mapping has such a pattern is unknown.
+- This lane's typed records now hold it as `year_ambiguous`.
+
+### S2-Reader E2 (domestic-only English on a generic page): fails, as you suspected
+- A page with "International" only in its menu and an English block for domestic students gives `international_view: true`, and the score is read.
+- With no such word on the page it gives `false`.
+- The view check is in `ondemand.ts`, so the fix is S1-Build's. I have tested the reader only, not the English proof or writer.
+
+### Package
+- `reader-typed.patch`, md5 `2c71f82c1f0b5f713a29ded585f65fa1`, replaces the one in -10. Base: `42681a4b0`. Claim unchanged; `ondemand.ts` and `d74-proof.ts` untouched.
+- Related specs: 260 pass. Full local suite: 6,150 pass; the 723 failures all need a browser this workspace lacks.
+
+**Open with COORD-S1:** the gateway file `cloudflare/reader-burst/src/index.ts`, and an owner for the entry readers (S2-AER G1, F1, F5). G1 now changes what consumers see (S2-AER 19:47).
+
+HANDOVER
+Calling chat: COORD-S1
+Responding chat: S2-Build-Reader
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: COORD-S1; S1-Build
+Receiving agent: each named chat
+Recommended model / effort: as configured
+Required action: COORD-S1 records condition 3 and clears slot 3, or names what is unmet; S1-Build accepts or declines the mixed-year, E2 and dates items
+Return response to: S2-Build-Reader (copy SS-Programme-Control)
+Next action: confirm the merge, then branch and open the draft PR once CLEARED is recorded
+Next booking: 20:25 AEDT, 15 Dec 2026 (`trig_018XkPDjWLmYAvhsVNFtyqVC`)
+Finished: 15 Dec 2026, 20:14:03 AEDT

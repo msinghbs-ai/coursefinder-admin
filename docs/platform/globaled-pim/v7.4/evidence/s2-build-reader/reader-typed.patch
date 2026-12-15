@@ -96,10 +96,10 @@ index a8acc10..d1bb086 100644
    }
 diff --git a/supabase/functions/coverage-sweep/typed-candidates.ts b/supabase/functions/coverage-sweep/typed-candidates.ts
 new file mode 100644
-index 0000000..6925a3b
+index 0000000..b2f9131
 --- /dev/null
 +++ b/supabase/functions/coverage-sweep/typed-candidates.ts
-@@ -0,0 +1,180 @@
+@@ -0,0 +1,181 @@
 +// Engine-V74-ReaderNormalisation (PC-V74-PARALLEL-01, Platform Admin 15 Dec 2026): typed-candidate-v1. Turns one fields-v1 reading into typed records, each a
 +// candidate or a hold with its exact reasons, before anything is queued. Pure: no network, no AI, nothing written. Copied byte for byte into the reader
 +// container image beside ondemand.ts. It holds no university, campus, currency, label or pattern: every such rule arrives with the job.
@@ -236,11 +236,12 @@ index 0000000..6925a3b
 +    try { return fn() } catch (e) { return { ...base(field, ordinal, null, null), holds: [e instanceof RuleNotPortable ? "rule_not_portable" : "record_malformed"] } }
 +  }
 +  // the year a value was read with, and whether its own quote prints it; a quote printing only another year never supports the year on the record
-+  const year = (c: TypedCandidate, value: unknown, quote: string, basis: unknown, basisQuote: unknown) => {
++  const year = (c: TypedCandidate, value: unknown, quote: string, basis: unknown, basisQuote: unknown, ownYear = false) => {
 +    const y = Number(value), ys = printedYears(quote)
 +    if (!Number.isInteger(y)) { c.holds.push("year_unproved"); return }
 +    c.observed_year = { value: y, basis: ys.includes(y) ? "quote" : basis ? String(basis) : null, quote: ys.includes(y) ? quote : basisQuote == null ? null : String(basisQuote) }
 +    if (ys.length && !ys.includes(y)) c.holds.push("year_conflict")
++    else if (ys.length > 1 && !ownYear) c.holds.push("year_ambiguous")  // the quote prints several years: which one this value belongs to is not proved
 +    else if (!c.observed_year.basis) c.holds.push("year_unproved")
 +    if (y !== target) c.holds.push("observed_year_not_target")
 +  }
@@ -270,7 +271,7 @@ index 0000000..6925a3b
 +    const scopes = (at?.length ? at : [null]).map((k) => campusScope(String(x.campus ?? ""), k?.line ?? quote, m))
 +    const campus = scopes.every((k) => k.campus_scope === scopes[0].campus_scope) ? scopes[0] : { campuses: [], campus_scope: "unproved" }
 +    c.value = { date, period: x.period ?? null, kind: x.kind ?? null, date_role: role.role, date_role_basis: role.basis, ...campus }
-+    year(c, x.year, quote, x.year_basis, x.year_quote)
++    year(c, x.year, quote, x.year_basis, x.year_quote, printed)
 +    if (!date) c.holds.push(x.date || printed ? "not_a_calendar_date" : "date_not_resolved")  // a printed day and month that make no date; or a period with no calendar date
 +    else if (x.kind === "month" && !statesMonth(quote, date)) c.holds.push("calendar_month_mismatch")  // Rule B: the calendar start falls in the month the page states
 +    else if (role.basis === "rule_missing") c.holds.push("date_role_rule_missing")
@@ -316,10 +317,10 @@ index 0000000..9149f36
 +}
 diff --git a/tests/uat/cf-247-v74-reader-typed-candidates-contract.spec.mjs b/tests/uat/cf-247-v74-reader-typed-candidates-contract.spec.mjs
 new file mode 100644
-index 0000000..b4b3958
+index 0000000..d4e6f4a
 --- /dev/null
 +++ b/tests/uat/cf-247-v74-reader-typed-candidates-contract.spec.mjs
-@@ -0,0 +1,112 @@
+@@ -0,0 +1,117 @@
 +// Guards: Engine-V74-ReaderNormalisation (PC-V74-PARALLEL-01): the shared reader labels a value with the year it read, builds no impossible date, proves what a date means and where it applies from configuration, and one bad record never removes a valid sibling
 +import { test, expect } from '@playwright/test'
 +import fs from 'node:fs'
@@ -402,6 +403,11 @@ index 0000000..b4b3958
 +  expect(r[0]).toMatchObject({ disposition: 'hold', holds: ['observed_year_not_target'], value: { amount: null } })
 +  const b = typed(page('<p>International 2027 fee A$40,000</p>'), { ...view, patterns: { fee: FEE('{year}') } })
 +  expect(b[0]).toMatchObject({ holds: ['basis_unproved'], value: { amount: '40000', basis: null } })
++})
++test('a quote printing two years never proves which one its fee belongs to', () => {
++  const m = (fee) => ({ ...view, fee: { period: 'annual' }, patterns: { fee } }), p = page('<p>International 2026 fee A$40,000, 2027 fee A$42,000</p>')
++  for (const fee of ['International[\\s\\S]{0,60}?A\\$([0-9,]+)[\\s\\S]{0,40}?{year}', 'International[\\s\\S]{0,80}?{year} fee A\\$([0-9,]+)']) expect(typed(p, m(fee))[0].holds).toEqual(['year_ambiguous'])
++  expect(typed(p, m('{year} fee A\\$([0-9,]+)'))[0]).toMatchObject({ disposition: 'candidate', value: { amount: '42000' } })
 +})
 +test('a date printed in several places keeps a role only when every place agrees', () => {
 +  const start = '<p>Classes start 1 March 2027</p>', event = '<h2>Upcoming events</h2><p>1 March 2027</p>'

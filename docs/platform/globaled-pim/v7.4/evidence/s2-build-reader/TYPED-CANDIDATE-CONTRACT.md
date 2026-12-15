@@ -2,7 +2,7 @@
 
 **Status:** proposal, tested in local copies only. No Pilot branch, PR, deployment or live change. Package: Engine-V74-ReaderNormalisation.
 
-**Patches (from 19:48, 15 Dec 2026), all against Pilot #2266 head `7b12f89f0`:**
+**Patches (15 Dec 2026), all against Pilot #2266 head `42681a4b0`:**
 
 | Patch | Files | Owner |
 |---|---|---|
@@ -49,6 +49,7 @@ The stale-year rule is S1-Build's and is already in #2266.
 | Hold | Meaning |
 |---|---|
 | `audience_unproved` | The page was not read as the international view |
+| `year_ambiguous` | The quote prints several years, so it does not prove which one the value belongs to |
 | `year_unproved`, `year_conflict`, `observed_year_not_target` | No year proof; the quote prints only another year; the value belongs to another year |
 | `amount_malformed`, `basis_unproved` | Not an amount; no stated basis |
 | `currency_rule_missing`, `currency_unproved`, `currency_conflict` | No rule; no match; more than one match |
@@ -86,14 +87,14 @@ The stale-year rule is S1-Build's and is already in #2266.
 
 ## Evidence
 
-| Check, on `7b12f89f0` | Result |
+| Check, on `42681a4b0` | Result |
 |---|---|
-| Related specs with `reader-typed.patch` | 259 pass, 0 fail, no existing spec edited |
-| The same with `ondemand-dates.patch` added | 259 pass |
-| The same with `gateway-pass-through.patch` added | 260 pass |
+| Related specs with `reader-typed.patch` | 260 pass, 0 fail, no existing spec edited |
+| Full local suite with `reader-typed.patch` (deployed and live-acting tests left out) | 6,150 pass. 723 fail, all because this workspace has no browser |
+| `ondemand-dates.patch` and `gateway-pass-through.patch` | Both still apply; last run with them on `7b12f89f0` (259 and 260 pass) |
 | Type check of the two modules | Clean |
 | Container `/fields-v1` handler, mixed page | Reading identical with and without `typed`. One fee and one intake are candidates; one impossible date and one event are held |
 
-**Limits:** every page is synthetic. No stored page was read. The handler ran in Node with the PDF library stubbed; the container image was not built. The full local suite has not been repeated since the package was split. The last full run, on the earlier single patch, had no new failures.
+**Limits:** every page is synthetic. No stored page was read. The handler ran in Node with the PDF library stubbed; the container image was not built.
 
 **Migrations from this lane:** none. The `202612171705xx` range stays reserved and unused.
