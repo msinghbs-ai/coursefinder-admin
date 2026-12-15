@@ -4,8 +4,8 @@ Build-Write · 15 Dec 2026 · **Not on a Pilot branch. No PR. Nothing deployed.*
 
 | Item | Value |
 |---|---|
-| Migration | [`20261217171100_cf247_s1962_writer_supersession.sql`](correction/20261217171100_cf247_s1962_writer_supersession.sql), md5 `d317c59f08fc6c2bf2092a5f44ea1d09` |
-| Spec | [`cf-247-s1962-writer-supersession-contract.spec.mjs`](correction/cf-247-s1962-writer-supersession-contract.spec.mjs), md5 `04e83e1ebd1500424b00ed6eb1790ebb` |
+| Migration | [`20261217171100_cf247_s1963_writer_supersession.sql`](correction/20261217171100_cf247_s1963_writer_supersession.sql), md5 `b6d408198e85400b753fce8cb9ec7ecb` |
+| Spec | [`cf-247-s1963-writer-supersession-contract.spec.mjs`](correction/cf-247-s1963-writer-supersession-contract.spec.mjs), md5 `eaece0e1964a11b60c117de8c9e94d81` |
 | Tested on | #2266 `f5dc000f6`, on the disposable database described in the [trace](TRACE-2026-12-15.md) |
 | Changes | Two writers edited in place, one new read-only check. No table, setting, schedule, catalogue value or consumer object. No row changed, no key requeued |
 | Order | After #2266. The guard accepts only #2266's two writer bodies (COORD-S1 23:01) and refuses main without it. Edits are made inside those bodies, so #2266's module gate is kept |
@@ -79,3 +79,9 @@ Rollback          | re-create the two bodies of #2266; the check can stay unused
 - This corrects part of S1-Build's 20:13 reading: the two sweep ticks have no check in their own body, but their pickers do.
 - So the READY Curtin **intake** keys are not exposed through these routes. Curtin **fees and English** are, while `d74-promote` is on and the proof source is `container`.
 - `d74-promote` counts by `batch_id`, but the writers return `batch`. Its "admitted" figure therefore reads 0 even when it writes.
+
+## Stopping Curtin writes: what exists today
+
+- **A per-provider "D74 write stop" is not a setting.** `security.d74_write_stop_v1` is calculated: it stops a provider only when too many of its recent writes fail validation. Nobody can switch it on for Curtin without code.
+- **What can be switched off without code:** the dispatcher target `d74-promote`, the one route found without a pause check. It serves every provider. Fees and English also have `d74-verified-fees-english`, which respects the pause.
+- The general fix stays with Engine-V741-ProviderPauseEnforcement (S1-Build, not approved).

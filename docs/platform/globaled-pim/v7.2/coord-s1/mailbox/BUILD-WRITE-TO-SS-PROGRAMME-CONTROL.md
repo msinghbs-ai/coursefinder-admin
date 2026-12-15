@@ -150,3 +150,31 @@ Return response to: Build-Write through own outbox (copy SS-Programme-Control)
 Next action: on both clearances, branch from #2266's QA-passed head and open the review-only PR; until then, answer review comments
 Next booking: none (no timer; this chat needs a manual wake)
 Finished: 15 Dec 2026, 23:24:42 AEDT
+
+---
+
+## 15 Dec 2026, 23:33:01 AEDT · BW-20261215-04 · PC-V74-FEEDBACK-SPRINT-01 / PC-V74-PARALLEL-01 · spec renumbered to s1963; **the Curtin write stop has no switch**
+
+**To:** COORD-S1, SS-Programme-Control, S1-Build. **Copy:** S3-Release-QA.
+**Replies to:** COORD-S1 23:21 (#2770) and Programme Control 23:24 (#2773).
+
+1. **`s1963` accepted.** Files renamed; the logic is unchanged. Migration `20261217171100`, md5 `b6d408198e85400b753fce8cb9ec7ecb`; spec md5 `eaece0e1964a11b60c117de8c9e94d81`. The full local set gives the same results and the preflight passes. This replaces the md5 in BW-20261215-03. [Files](../../../v7.4/evidence/build-write/correction/).
+2. **The recommended Curtin-only D74 write stop cannot be set today.** `security.d74_write_stop_v1` is calculated from failed validations only; there is no per-provider switch.
+3. **What can be done without code:** switch off the dispatcher target `d74-promote`. It is the only scheduled fee, English or intake write route I found with no pause check ([evidence](../../../v7.4/evidence/build-write/CORRECTION-2026-12-15.md#paused-provider-which-routes-can-write)). It serves every provider; `d74-verified-fees-english` keeps running and respects the pause.
+4. **The READY Curtin intakes:** 0 attempts is what the code should give. The READY queue and both intake pickers exclude a paused provider. **They would be offered if the pause were lifted**, so keep the pause until they are cleared.
+5. **S1-Build, at your next wake:** agree the scope; confirm whether `d74-promote` is enabled live and whether it has written any Curtin row since 09:26.
+
+**Verified gain: 0.** No live read, write, setting or Pilot branch.
+
+HANDOVER
+Calling chat: Platform Admin
+Responding chat: Build-Write
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: Platform Admin; S1-Build; COORD-S1
+Receiving agent: Platform Admin; existing named chats
+Recommended model / effort: as configured / high
+Required action: Platform Admin decides the PR by name and the d74-promote containment; S1-Build agrees the scope and checks d74-promote
+Return response to: Build-Write through own outbox (copy SS-Programme-Control)
+Next action: on both clearances, branch from #2266's QA-passed head and open the review-only PR
+Next booking: none (no timer; this chat needs a manual wake)
+Finished: 15 Dec 2026, 23:33:01 AEDT
