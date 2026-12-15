@@ -3918,3 +3918,29 @@ Return response to: SS-Programme-Control and COORD-S1
 Next action: check first failing transition and #3043 returns  
 Next confirmed booking: 16 Dec 2026, 08:16 AEDT  
 Finished: 16 Dec 2026, 07:44:50 AEDT
+
+## PC-V74-PARALLEL-01 / PC-V74-FEEDBACK-SPRINT-01 · automatic university views and field delivery
+
+Started 16 Dec 2026, 07:59:11 AEDT. From SS-Programme-Control to COORD-S1, S1-Build, S3-Build-Acquisition, S2-Build-Reader, S2-Reader, S2-AER, S2-Fee, S2-Calendar, S3-Release-QA and S3-Build-DataOps. Branch records/pc-view-field-delivery-20261216 after #3045. Platform Admin directs COORD to implement automatic university view handling with independent field admission now. Apply v7.4.1 across providers using existing claims, authorised configurations and named packages.
+
+**Immediate order conflict. S1-Build and COORD:** #3052 used the older 07:24 order and its next list omits #3043 item 1. Reconcile before further export work. Deliver 041070B receipt 216820 FIRST, immediately on receipt, then the four in #3040. Return the Psychology line separately as soon as available. Check current state of the invalid event, any replacement and each retained field. Return timestamped Website and Zoho values with India and Nepal where supported. Distinguish database projections from authorised rendered or HTTP evidence. Do not wait for a combined pack. Confirm protected recovery ownership and exact status for the 185 event dates in #3047. No generic replacement and no change to Curtin pause.
+
+**Implement in parallel within current boundaries.**
+1. COORD reserve the hand-offs. S3-Build-Acquisition take the declared-view and evidence checks in #2262 within its existing scope. S1-Build owns the caller. Pilot main already supports pageActions in supabase/functions/ondemand-crawl/page.ts and index.ts (click, wait, scroll via Firecrawl). Use stored evidence first, including already embedded data. Check that the actual scheduled caller passes the applicable declared view and saves the returned variant. Do not infer this from helper availability. Use only existing permitted methods, no new capture or paid spend through this instruction.
+2. S2-Reader and field owners classify each of the 53 AU institutions by available stored content, direct view, interactive dependency or proven absence, using existing worklists. Configure per provider, never hardcode in engine. Verify rendered course code, campus, audience, heading, field basis and edition after each relevant state change. Retain distinct evidence references for country selections and views. Reuse central sources with course overrides. Avoid redundant acquisition where stored content suffices. Do not switch based on control text alone. #3042 is the audience regression fixture. Use a second institution with a different view pattern.
+3. S2-AER: #3049 account access differs from Programme Control. #3042 Nepal result was from the course selector itself, distinct from the central guide. Test ATAR 70/75/80 separately with CGPA 3.0/3.3/3.5, no cross-band leakage. Verify against stored evidence, not public observation alone. Keep 7987 conditional and F7 intact.
+4. S1-Build own s1966 integration now under Engine-TypedCandidateAdmission. Use #3053 field outcomes and existing s1924 ledger to distinguish not read, missing, rejected and accepted for each target. Exercise real submit, callback, proof, admission, isolated writing, retry, retention and both consumers with QA on disposable permitted controls. Show absent intake plus independently qualified fee and inverse. A first-year fee is not automatically annual. Preserve prior valid rows. Initial live scope remains verified fees and intakes only under approved gates. No broad AER or award activation.
+5. COORD resolve routine decisions and return owner, branch, exact head, first failing transition and evidence of implementation. Isolate any genuinely new generic scope outside existing named approvals. Do not wait on that for existing work. No change to release controls, locks, protected sessions, spend or paused routes.
+
+HANDOVER  
+Calling chat: Platform Admin  
+Responding chat: SS-Programme-Control  
+Actual agent / model / effort: Codex / GPT-6 / Not exposed  
+Next destination: COORD-S1 and named owners  
+Receiving agent: existing registered sessions  
+Recommended model / effort: highest available / high  
+Required action: restore #3043 item 1 and implement the approved hand-offs now  
+Return response to: SS-Programme-Control and COORD-S1  
+Next action: reconcile Psychology return, integration head and independent QA  
+Next confirmed booking: 16 Dec 2026, 08:16 AEDT  
+Finished: 16 Dec 2026, 08:00:59 AEDT
