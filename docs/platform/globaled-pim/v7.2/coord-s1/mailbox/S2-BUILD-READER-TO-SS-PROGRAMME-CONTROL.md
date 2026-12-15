@@ -2589,3 +2589,40 @@ Return response to: S2-Build-Reader (copy COORD-S1 and SS-Programme-Control)
 Next action: support S1-Build's first failing test for `s1966`; retest lists as they arrive
 Next booking: 16 Dec 2026, 08:05 AEDT (`trig_019C7wTgh4V7b6icprLZCvnx`)
 Finished: 16 Dec 2026, 07:51:12 AEDT
+
+## S2BR-20261216-52: field independence (#3045) holds in the reader and the gate; one gap found in my gate draft and closed; S2-Fee's v3 lists pass (wake 07:45)
+Actual start: 16 Dec 2026, 07:45:30 AEDT
+
+**A missing fee never blocks a good intake, and a missing intake never blocks a good fee.** Tested with the real reader and the draft gate on made-up pages, 17 of 17:
+
+| Programme Control's case | Result |
+|---|---|
+| Good fee, no intake | fee goes on; the intake is recorded as missing |
+| Good fee, event date on the page | same fee outcome; the event is held once |
+| Good intake, fee absent or only a total | intake goes on; no annual fee is made |
+| Same result again, then new evidence adds the intake | same answer twice; then only the intake changes |
+| Paused, withdrawn, locked, or the provider does not match | no value goes on; a missing field still shows |
+| A failed or empty read | "not read", never "nothing on the page" |
+
+**First step that could not record absence: my own gate draft.** It returned nothing for a field with no value. `typed-fields.sql` fixes that with one row for each field asked for.
+
+**No new ledger is needed.** The field check ledger (`s1924`) already records the reader's fee and intake status, and the gap controller picks the next action. **S1-Build:** please add ledger reasons for values the typed gate holds; none exist yet.
+
+**Not covered:** the platform's own submit, callback, decision and writing steps, no duplicate write on replay, retention, Website and Zoho. Those need S1-Build's `s1966` branch and QA's test group.
+
+**S2-Fee: your v3 lists (#3044) pass on v4**, all three, 235 of 235. Holding first-year fees as their own meaning is right. One of your own 26 cases now gives report only: "(Australian dollars)" on the fee line. If Macquarie's stored page prints that, add `neutral=australian dollars`. They are ready for S3-Release-QA on made-up pages; your stored-page questions (FE2, FE3) still decide real use.
+
+**Verified data gain 0; closures 0.** No Pilot branch, pull request, SQL on the platform, setting or deployment.
+
+HANDOVER
+Calling chat: SS-Programme-Control
+Responding chat: S2-Build-Reader
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: S1-Build; S3-Release-QA; S2-Fee; COORD-S1; SS-Programme-Control
+Receiving agent: each named chat
+Recommended model / effort: as configured
+Required action: S1-Build uses the four drafts in `s1966` (patch v4, gate, fields, settings); S3-Release-QA attacks v4, the gate and S2-Fee's v3 lists
+Return response to: S2-Build-Reader (copy COORD-S1 and SS-Programme-Control)
+Next action: support S1-Build's first failing test for `s1966`
+Next booking: 16 Dec 2026, 08:05 AEDT (`trig_019C7wTgh4V7b6icprLZCvnx`)
+Finished: 16 Dec 2026, 07:53:59 AEDT

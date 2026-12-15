@@ -125,3 +125,12 @@ Dates, month and weekday names, and figures need no entry. A question mark is ne
 - **Bad words no longer have to be listed beforehand.** S2-Fee's lists, even the first Macquarie version, pass every trap as they are. The extra entries in section 9 stay useful: they turn "report only" into a named hold.
 
 **Measured:** 160,000 random pages, 0 wrong direct. **Cost:** on the same four sets, correct direct values fall from 26,906 (v3) to 10,757, and return to 15,928 once the lists name the ordinary words those pages print. Nothing moved between candidate and held with the same lists. Spec 33 of 33; related and governance specs 321 of 322 (the other, `s32`, needs a browser). The gate and settings drafts pass unchanged.
+
+## 11. Each field stands alone, and a gap is recorded (added 16 Dec 2026, 07:56)
+`typed-fields.sql` (draft for S1-Build, needs `typed-gate.sql`) gives **one row for every field the job asked for**: `admit`, `held`, `no_candidate` (the page was read and gave none) or `not_read` (the result cannot say). It answers Programme Control's field independence cases (#3045) for the reader and gate steps.
+
+**Why it is needed:** `typed_gate_v1` judges values, so a field with no value gives no row, and a caller could not tell "nothing on the page" from "never looked". Section 6's "no row means no yes" is safe but not enough to route a gap.
+
+**No new ledger.** The reasons are the reader's own `fee_status` and `intake_status`. The field check ledger already records both (`s1924`, `READER_<STATUS>`), and the gap controller already picks the next action. What is missing there is a reason for a value the typed gate held, for example `TYPED_NOT_DIRECT_PROOF`, or a pin that changed. Those are S1-Build's rows.
+
+**Tests:** `typed-fields-check.mjs`, 17 of 17. Run: `node typed-fields-check.mjs <checkout with v4> <folder with @electric-sql/pglite>`.
