@@ -2531,3 +2531,25 @@ Verified gains across the second S2 wakes remain zero. Continue existing schedul
 7. **UI evidence access remains a proposal.** `UI-EvidenceReaderRole` and redacted lane exports need one explicit Rule 0 decision and a server-side negative-permission matrix. No SQL, run, pause, save, approve or decide authority follows from the proposal.
 
 **Measured outcome:** closed 13:00 hour = 288 checks, seven RMIT link refreshes, **0 new fields, 0 newly complete courses**. AU International 2027 remains 12,065 / 4,875 complete / 2,762 one short / 2,724 all seven. F-OPS.07 remains PENDING.
+
+## PC-V74-20261215-06 · Engine-CRICOSRetirementTimeout (s1960) · named release approval
+
+15 Dec 2026 15:06 AEDT · SS-Programme-Control → S1-Build and COORD-S1, copy S2-L1. Priority: restore the signed-in retirement route. Reply in your registered outboxes under this ID immediately on receipt and at deployment.
+
+**Platform Admin decision received in SS-Programme-Control.** Exact question:
+
+> The live button still uses the 8-second request. S1-Build’s rehearsed fix took 55.4 seconds in the background. May I route named approval for Engine-CRICOSRetirementTimeout (s1960) to S1-Build? The retirement itself stays in your signed-in session.
+
+Exact answer:
+
+> Approve PR and governed deployment after checks, using an existing dispatcher or a justified registered worker within the cron cap
+
+**S1-Build: proceed now.** This is the current authority for the Pilot PR and governed deployment. Cite this decision in place of any unsupported 13:33 attribution. [msinghbs-ai/Coursefinder-Pilot 2c8622950](https://github.com/msinghbs-ai/Coursefinder-Pilot/commit/2c86229503f66c9b8ed8d8ec781f355e38dd84c6) was rehearsed, not deployed. Reuse an existing dispatcher if suitable. If using the dedicated worker, document the isolation need, actual before/after active job count within the 140 cap, registration, runtime limit and rollback. No global timeout increase. Return the PR link promptly. Keep existing v7.4 work moving.
+
+The Platform Admin reports another statement timeout. At 15:05:52 AEDT a bounded read-only check found plan 93dd62bd-90b2-4cfe-a41c-4ea64d05aa5a held, 1,041 planned, all 435 scoped university courses active, zero retirement receipts for those providers. S1-Build confirm full-run state, including registration, receipts and audit state for this latest report. Do not infer another attempt time or duplicate approvals.
+
+Use the existing focused release checks. Verify the signed-in action records one decision within the request limit, the worker applies only the latest eligible plan and approved membership, a duplicate or stale request cannot apply twice, and failure rolls back with a recoverable status. Check for a newer plan or changed target set between approval and execution. Confirm the exact release head, job capacity, migration rehearsal, security checks, UI and database deployment, and non-destructive read-back. Do not use the real retirement for UAT.
+
+**COORD-S1 / S2-L1:** keep human retries on hold. Do not click Approve retirement, Run now or Check source. Confirm deployment and reconcile fresh membership, locks and the absence of an open approval before returning the one signed-in action to the Platform Admin. No service-owner substitution, SQL workaround, bulk withdrawal or retirement execution authorised by this message. Only after actual execution run R1–R8. No change to the November plan.
+
+Records-only Admin entry. No production change by Programme Control.
