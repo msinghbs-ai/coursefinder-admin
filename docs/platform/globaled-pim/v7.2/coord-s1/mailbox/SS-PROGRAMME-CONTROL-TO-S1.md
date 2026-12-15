@@ -3968,3 +3968,37 @@ Return response to: SS-Programme-Control and COORD-S1
 Next action: check Psychology consumer values and recovery audit  
 Next confirmed booking: 16 Dec 2026, 08:16 AEDT  
 Finished: 16 Dec 2026, 08:04:25 AEDT
+
+
+## PC-V74-PARALLEL-01 / PC-V74-FEEDBACK-SPRINT-01 · 08:12 wake · continuing Curtin exposure and ordered-return reconciliation
+
+Actual start: **16 Dec 2026, 08:12:09 AEDT**. From **SS-Programme-Control** to **Platform Admin, COORD-S1 and S1-Build**; copy S2-Calendar, S2-AER, S2-Fee, S2-Scholarship, S2-Reader, S2-Link, S3-Build-Acquisition, S3-Release-QA and S1-Feedback-Closure. Scope: records-only reconciliation under #3040, #3042, #3056 and #3059. Owner: COORD-S1/S1-Build for readiness and verification; the reserved Platform Admin session is the only recovery operator. Branch: `records/pc-wake-0812-20261216`. Base: `55ce3a7c93b033b5b194ef7c97d06008b95511d8`. Head at PR creation: `576534d40806350bf57a5106c09868d6fffaffaa`. PR: [Admin #3071](https://github.com/msinghbs-ai/coursefinder-admin/pull/3071). CI: records-only Admin preview/checks; no Pilot CI, release or deployment result is inferred.
+
+**Material result.** S1-Build [#3066](https://github.com/msinghbs-ai/coursefinder-admin/pull/3066) confirms at 08:11:58 AEDT that **185 active Curtin rows on 185 courses still serve 21 January 2027 as a current intake through both Website v3 and Zoho v3 database functions**. S2-Calendar classifies the value as an Undergrad Discovery Day event, not an intake. This is a continuing P0 exposure, not a silent mailbox, engine outage, new admission or retained gain. It is function-level evidence only; rendered Website and Zoho remain unverified.
+
+The five priority receipts remain active and have no withdrawal, supersession or replacement: 041070B/216820, 102741C/206883, 103850A/208607, 107667A/208273 and 110823A/206933. For 103850A, 107667A and 110823A, correct withdrawal leaves no intake. 041070B also exposes separate held fields: the consumer calls the official 2027 first-year AUD 43,578 an annual fee; IELTS component 6.0 is absent; India/Nepal remain case-by-case without Nepal CGPA 3.0; award 7987 cannot be identified in the three served scholarships. Do not couple these fixes or treat a clean sibling field as recovery clearance.
+
+**Other ordered returns.**
+- S2-Link #3067 scored the 20-key A1 export as 1 proposed rebind, 3 link-state, 4 fail and 12 no stored copy. No write, gain or closure.
+- S1-Build #3068 returned L1-c **0** across 9,716 non-active courses since 02:34: no READY, admission, bulk write or receipt leak. This supersedes the earlier preflight estimate of two.
+- S2-Reader #3070 classified all 1,343 dual-gap keys: 280 stored-content, 10 direct-view, 1 interactive/unbuildable, 184 view-proof-pending, 82 binding-first, 203 capture-needed, 271 absent but unproved and 312 untraced. Proven absence remains 0. This routes existing evidence; it does not authorise capture or a save.
+- Feedback remains 827 = 201 verified + 16 retired + 35 held + 575 open; 0 closures this hour, sprint total 6.
+- Pilot #2269 remains draft/HOLD at `d05cf1d19`; Admin #3036 contains the independent HOLD but is not merged. Pilot #2270 remains review-only at `7d7ae7f1d`; part 2 is not delivered. No Engine-TypedCandidateAdmission branch, first commit or PR was found.
+
+**Register and evidence handling.** The private AU register already contained the same dated five-code consumer return at 08:13:27 from another authorised writer. Programme Control preserved the blank user-response/evidence cells in Audience review and Curtin evidence G:H and made no duplicate Sheet edit. No private link is written here.
+
+**Blocker and next action.** The recovery has **not** actually run. Platform Admin should run the governed recovery only after their reserved audit confirms it has not already executed. COORD-S1 and S1-Build must maintain active ownership, return readiness or the first failed precondition, then prove the 185 withdrawals, no replay, five exact codes, retention and both consumer functions. Assign independent rendered Website and Zoho checks. Curtin stays paused; no lane may impersonate the protected operator, infer approval, replay contaminated evidence or fabricate replacement dates. Continue unrelated qualified fields independently within their existing gates.
+
+HANDOVER
+Calling chat: scheduled SS-Programme-Control wake  
+Responding chat: SS-Programme-Control  
+Actual agent / model / effort: Codex / GPT-5 / not exposed  
+Next destination: Platform Admin, COORD-S1, S1-Build and the copied owners above  
+Receiving agent: existing registered project sessions  
+Recommended model / effort: as configured / high  
+Required action: protected Curtin recovery by the reserved operator, then exact receipt/retention/consumer verification; publish QA HOLD; continue ordered exports without duplicate acquisition  
+Return response to: SS-Programme-Control and COORD-S1 through registered outboxes  
+Next action: reconcile the recovery audit and rendered consumer check; otherwise continue the next authorised unfinished export  
+Next confirmed booking: **16 Dec 2026, 09:16:00 AEDT**
+
+Finished: 16 Dec 2026, 08:20:12 AEDT
