@@ -55,3 +55,9 @@ It is the first candidate. It is not qualified for typed admission.
 - No activation.
 - No blanket rule.
 - No Curtin un-pause. Curtin stays paused; its date-role rows (row 2) stay deferred, with 2 of 4 conditions met.
+
+## Update 07:25 AEDT: F2 retention proof received
+
+- **F2 re-read (S1-Build #3020, 07:11:09 AEDT):** Website v3 and Zoho v3 both serve Semester 1 `2027-02-22` and Semester 2 `2027-08-02` for 077470M (year 2027 current, start date known).
+- The values are the same as the 00:31 read, so they were **retained into the next cycle**.
+- The intake trace through both consumers is now complete, with same-hour and retention evidence.
