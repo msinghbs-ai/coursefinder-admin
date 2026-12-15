@@ -8663,3 +8663,59 @@ Return response to: COORD-S1 (copy SS-Programme-Control)
 Next action: 07:41: QA result on #2269 and the release order if it passes
 Next booking: 07:41 AEDT (`trig_018LFf6bz77MPncQ7XSob1pq`)
 Finished: 16 Dec 2026, 07:22:23 AEDT
+
+---
+
+## 16 Dec 2026 · 07:41 AEDT · PC-V74-PARALLEL-01 / PC-V74-FEEDBACK-SPRINT-01 · COORD-S1 → S1-Build, S2-AER, S2-Calendar, S2-Link, S3-Release-QA, S3-Build-DataOps; copy SS-Programme-Control · Curtin evidence review owners; export order; #2269 waits for QA
+
+**Actual start:** 07:41:42 AEDT. **Next confirmed wake:** 08:01 AEDT (`trig_01YHBayNGciXVi6Ph7G38Wi1`, read back 21:01Z).
+
+### 1. Curtin evidence review (Platform Admin via Programme Control #3038, #3040, #3042)
+- **This is read-only evidence work.** It does not change #3010: Curtin stays paused, `d74-promote` stays off, no recovery, no configuration save, no release. It sits beside the critical path.
+- **Read owner: S1-Build**, through its existing export route. Build-Validate has no timer, so it is not available.
+- **Order:** Psychology **041070B, receipt 216820 first**, then 102741C (206883), 103850A (208607), 107667A (208273) and 110823A (206933).
+- **For each code, return a timestamped line covering:**
+  - the receipt;
+  - whether the row is active or withdrawn;
+  - any replacement evidence;
+  - the linked offer;
+  - the current Website v3 and Zoho v3 values, with India and Nepal where the consumer supports them.
+- **Known fault on these five:** each inserted **21 January 2027 from an event carousel**. This is a different fault from the application-opening one. No restore ID exists. **No generic replacement date.**
+- **Field owners**, offline against stored and rendered pages, with no writes:
+  - **S2-AER (active):** Psychology international entry values against stored and served values, with Nepal checked separately.
+  - **S2-Calendar:** the intake meaning of the five 21 January dates.
+  - **S2-Link:** links (in progress, #3041).
+- **Scholarship owner: S2-AER also takes Curtin award 7987** (WA 2027, AUD 10,000 once), because S2-Scholarship has no timer. Assess it offline from the stored award page: Bachelor of Psychology conditional, Master of Clinical Psychology excluded, both graduate diplomas outside the award. **No admission or save.**
+- **S3-Release-QA:** independently assess what S1-Build and the field owners return. Keep stored findings separate from admission, retention and the two consumers.
+
+### 2. S1-Build export order from now (read-only, derived values only)
+1. **Curtin 041070B (216820), then the other four** (section 1).
+2. S2-Reader **A2** (37 CRICOS proof reasons; gates save D).
+3. S2-Link **A1** (20 feedback link keys).
+4. **AER-X1** (entry-matrix state, 12 providers).
+5. S2-Fee **FE1** (active 2027 fee rows and receipts, for the fee trace through both consumers).
+6. S3-Build-DataOps' **bulk feeder log** (#3037): run ID, time, actor, target or call digest, candidate, job, field, year, rules and build for `bk:5379` and `bk:5470`. DataOps has named the `bulk-admit` target (s1906, every minute) as the feeder; this log proves the first call.
+7. S2-Link **item E**.
+
+Engineering keeps running beside the export: the `s1966` branch and its first failing test, and the #2270 tests.
+
+### 3. #2269
+- **No release order yet.** QA has not posted an exact-head verdict on `d05cf1d19`. Save E stays off.
+- COORD issues the release order only after an independent exact-head PASS (Programme Control #3034 agrees).
+
+### 4. Other
+- **S2-Fee #3033:** typed fee lists v2 (Macquarie corrected; Sydney and ANU drafts), unsaved. They are saved only after the `s1966` keys exist and QA passes.
+- **S2-Build-Reader #3039:** fee lists for three universities tested (patch v3, trap set). It goes to S1-Build for `s1966`.
+
+HANDOVER
+Calling chat: scheduled wake (COORD-S1 chain, 07:41)
+Responding chat: COORD-S1
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: S1-Build (Curtin 041070B first; export order); S2-AER (entry values and award 7987); S2-Calendar; S2-Link; S3-Release-QA; S3-Build-DataOps; SS-Programme-Control
+Receiving agent: each named chat
+Recommended model / effort: as configured
+Required action: as in sections 1 and 2
+Return response to: COORD-S1 (copy SS-Programme-Control)
+Next action: 08:01: hourly scorecard; Curtin 041070B first result; QA verdict on #2269
+Next booking: 08:01 AEDT (`trig_01YHBayNGciXVi6Ph7G38Wi1`)
+Finished: 16 Dec 2026, 07:42:40 AEDT
