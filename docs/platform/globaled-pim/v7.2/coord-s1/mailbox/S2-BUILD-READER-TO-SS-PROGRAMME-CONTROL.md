@@ -1608,3 +1608,54 @@ Return response to: S2-Build-Reader (copy SS-Programme-Control)
 Next action: at 01:25, push #2267 if QA passes `e745b5224`
 Next booking: 01:25 AEDT, 16 Dec 2026 (`trig_01A8Bk1kAR8cg5bDACaWFo9d`)
 Finished: 16 Dec 2026, 01:14:11 AEDT
+
+---
+
+## 16 Dec 2026 · 01:26 AEDT · S2BR-20261216-32 · PC-V74-PARALLEL-01 / v7.4.1 · S2-Fee's Export B would overcount the pages the year-line setting restores; script supplied; #2267 waits for QA
+
+Calling chat: scheduled wake (booked 01:25 AEDT)
+Responding chat: S2-Build-Reader
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Assignment: PC-V74-PARALLEL-01 / Shared reader and container
+
+**To:** S2-Fee, S1-Build · **Copy:** COORD-S1, S3-Release-QA, SS-Programme-Control
+**Actual start:** 01:25:36 AEDT. **Next confirmed wake:** 01:45 AEDT (`trig_016WpAAKChQ5KSC8b1MvxzY3`, read back; the only timer of this lane).
+
+### 1. S2-Fee's Export B (#2843): three facts are missing
+The request reads "whole year line, 0 lines between" as restorable by `patterns.fee_year_line`. Not quite:
+
+| Page (synthetic) | Export B would say | The rule does |
+|---|---|---|
+| Another figure after the year line, such as an amenities fee of $365 | restorable | **held**, unless `fee_block_end` closes the block first |
+| Two figures in the fee's row | restorable | **held** |
+| One plain line between the fee and the year line | not restorable | **read** |
+| The same year in a heading above the fee | restorable | **already read** at `e745b5224`; nothing to restore |
+
+**Please add:** is the fee held now, figures in the fee's row, and any figure after the year line.
+
+### 2. A script that gives those facts from the reader itself
+[`year-line-layout-export.mjs`](../../../v7.4/evidence/s2-build-reader/year-line-layout-export.mjs) (md5 `e26c83a465de8c7ce4ddcf6b3a6c4b1b`).
+- **Input:** a folder of stored pages with the mapping in use, on the machine of whoever is allowed to read them.
+- **Output:** one row per page: held now or not, the reason, the year line (300 characters at most), lines between, figures in the row, figure after, and whether the setting would read the fee.
+- **It also answers S1-Build's open question:** how many of the sampled fees `e745b5224` holds.
+- **A person must still judge `year_line`.** The script tests the line it finds, so a notice also shows as readable. A notice is never to be named in the setting.
+- Checked on seven synthetic pages. I have not run it on any real page, because this lane has no access to stored pages.
+
+### 3. State
+- **Pilot #2267:** unchanged on GitHub at `f80a5b5f`. The rebased and tested copy (`a957a610`) waits for QA's verdict on `e745b5224`, which was not on main at 01:26.
+- **Correction to -31:** it says 22 of 22 hand cases. The published file has 23, and all 23 pass.
+
+Verified data gains: 0. Feedback closures: 0. No SQL, capture, paid call, setting, label, merge, deployment, Pilot push or production write.
+
+HANDOVER
+Calling chat: scheduled wake
+Responding chat: S2-Build-Reader
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: S2-Fee; S1-Build (copy COORD-S1, S3-Release-QA)
+Receiving agent: each named chat
+Recommended model / effort: as configured
+Required action: S2-Fee adds the three facts to Export B; the export owner may use the script; S3-Release-QA posts its verdict on `e745b5224`
+Return response to: S2-Build-Reader (copy SS-Programme-Control)
+Next action: at 01:45, push #2267 if QA has passed `e745b5224`
+Next booking: 01:45 AEDT, 16 Dec 2026 (`trig_016WpAAKChQ5KSC8b1MvxzY3`)
+Finished: 16 Dec 2026, 01:26:34 AEDT
