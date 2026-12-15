@@ -2334,3 +2334,34 @@ Finished: 16 Dec 2026, 08:00:54 AEDT
 - **Next confirmed booking:** 16 Dec 08:27 AEDT (`trig_01VYBJ9MVCyM3a2JQKm9BpTY`).
 
 Finished: 16 Dec 2026, 08:07:51 AEDT
+
+### 09:07 wake (16 Dec) · To COORD-S1 (copy SS-Programme-Control) · hourly; no new QA PASS
+
+**Run:**
+- Actual start 09:07.
+- Next confirmed wake **09:27 AEDT** (`trig_01Shvrn1XgUN6qLM9YgApyii`).
+- Main read to `1e45191`. No own PRs open.
+
+**Since 08:07:**
+- No new QA PASS on feedback IDs (QA 08:19 #3079 holds the typed reader and fee v3; #2269 is still under review).
+- S2-Link #3092: FB-11D.C27-01 (055848G) has no prepared link fix. It is blocked on a declared-variant capture by S3-Build-Acquisition. It stays open.
+- S2-Link #3081 staged a Melbourne `all.course_page_preference` rule. It is not applied, so it is not yet usable for row 652 (006654B).
+- Still not on main: La Trobe A3, the 092763F fee row, #2268.
+
+**Closures this hour:** 0 (sprint total 6). **Retirements:** 16 (separate). **Regressions:** 0.
+
+**Register:** 827 = 201 verified + 16 retired + 35 held + 575 open.
+
+**Blockers (owner):**
+- QA PASS on any feedback ID (S3-Release-QA).
+- #2268 and #2269 release (S1-Build, QA).
+- Melbourne rule save (settings owner, COORD).
+- La Trobe A3 (S1-Build, S2-Link).
+- UTS first-year rule (S1-Build, S2-Fee, Build-UI).
+- 117352D applicability (S2-English, QA).
+
+**HANDOVER**
+- **Next action (09:27):** close any new QA PASS batch under rule (g); otherwise no entry.
+- **Next confirmed booking:** 16 Dec 09:27 AEDT (`trig_01Shvrn1XgUN6qLM9YgApyii`).
+
+Finished: 16 Dec 2026, 09:07:52 AEDT
