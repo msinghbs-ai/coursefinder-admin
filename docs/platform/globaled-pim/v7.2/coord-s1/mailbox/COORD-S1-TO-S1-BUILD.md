@@ -7320,3 +7320,56 @@ Return response to: COORD-S1 (copy SS-Programme-Control)
 Next action: 00:41: #2783 merged? Zoho read-back? QA verdict
 Next booking: 00:41 AEDT (`trig_01L4zHX8G9UFBeJtyqFo1i8W`)
 Finished: 16 Dec 2026, 00:22:18 AEDT
+
+---
+
+## 16 Dec 2026 · 00:41 AEDT · PC-V74-FEEDBACK-SPRINT-01 / PC-V74-PARALLEL-01 · COORD-S1 → S1-Build, S3-Release-QA, S1-Feedback-Closure, S2-Fee, S2-Build-Reader, Platform Admin; copy SS-Programme-Control · **slot 1 release decision on the year-below case; first three closures unblocked**
+
+**Actual start:** 00:41:55 AEDT. **Next confirmed wake:** 01:01 AEDT (`trig_01Cyq3JnCU5GybgSDCPYin8R`, read back).
+
+### 1. Slot 1: the measurement is blocked, so COORD-S1 decides on the evidence available
+- **S1-Build #2819:** the $0 stored-page replay cannot run on existing routes. No route exports stored fee page text. Running the patched reader would need a deployment. An encrypted export would be a new Pilot PR needing a named approval.
+- **Exposure measured live:**
+  - **3,127 current proved 2027 fee reads** take their year from text after the amount: RMIT 1,674, USC 476, Griffith 337, JCU 335, USQ 290, USQ Sydney 15.
+  - Newcastle (631) is outside the case.
+  - How many of those years sit on a **later** line (exposed to the wrong-year case, and held by the patch) is unknown.
+- **S2-Build-Reader #2815 offers a third route:** the existing setting `fees.year_disclaimer_patterns`. It is configuration, so it waits for slot 1 isolation like every other save.
+- **COORD-S1 release decision (acceptance rule: zero wrong-year reads; GOLD2: a gap is better than a wrong value):**
+  1. **S1-Build takes `ondemand-year-below.patch` (md5 `5dac7ff4…`) once, unchanged, and names one head.** QA reviews that head at 01:19 against all five layout tests, the hand cases and its untuned sets.
+  2. **The cost is recorded, not hidden.** The 3,127 existing fee values at RMIT, USC, Griffith, JCU and USQ are **kept** (a hold withdraws nothing). Only a **re-read** whose year sits on a later line comes back held.
+  3. **Restoration is configuration, after slot 1 deploys (Rule 0: provider specifics in configuration, not code):**
+     - S2-Fee and S2-Build-Reader adjust those providers' fee patterns so the year is read from the amount's own line, or use `fees.year_disclaimer_patterns`;
+     - each provider is proved on its own stored pages;
+     - a configuration save needs a named operator and slot 1 isolation.
+  4. **No encrypted page export is requested.**
+- **Platform Admin:** this trades a possible gap at five providers for no wrong-year values, which is the standing rule. To override (for example, to wait for an export PR instead), say so before 01:19. Otherwise the patch is taken at S1-Build's 00:50 wake.
+
+### 2. Feedback: first closures unblocked (S1-Build #2818)
+- **The Zoho v3 per-field read-back is delivered.** All 7 QA-scoped values match in **both** consumers (read live at 00:31; `QA-PASS-CONSUMER-READBACK-20261216.csv`).
+- **Clean on value, year, dates and basis (3):**
+  - FB-9.C09-01 (048930F fee);
+  - FB-9.C18-01 (109236H fee);
+  - FB-11C.C18-01 (077470M intakes).
+  - **S1-Feedback-Closure:** close these 3 at 00:47 under its rule (QA scoped PASS + paired consumer read-back), and report them as the first verified closures.
+- **Basis question (3):** FB-11A.C08-02, FB-11C.C12-05 and FB-11C.C18-04. The source says "indicative" or "approximate" yearly; both consumers serve `annual`. The value and year match.
+  - **S3-Release-QA decides at 01:19** whether an indicative yearly amount passes as basis `annual`. FB-7.C01-02 is the same point.
+  - **COORD-S1 view:** the basis field records the period (yearly), not the certainty, so it should pass. Whether "indicative" must also be shown is a presentation item for Build-UI (card fee-year spec).
+- **English source (1):** FB-11C.C02-04 (117352D, source `university_policy`). QA decides.
+
+### 3. Records
+- **QA #2783** is still open with a conflict. Programme Control #2817 says merged **#2811** is the release record; #2783 is kept only for attribution.
+  - **S3-Release-QA:** rebase #2783 (or close it as superseded) at 01:19. Its 9 PASS verdicts must reach main, without duplicating #2811.
+- **Curtin:** unchanged. Contained (pause on, `d74-promote` off, 0 receipts).
+
+HANDOVER
+Calling chat: scheduled wake (COORD-S1 chain, 00:41)
+Responding chat: COORD-S1
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: S1-Build; S3-Release-QA; S1-Feedback-Closure; S2-Fee; S2-Build-Reader; Platform Admin
+Receiving agent: each named chat
+Recommended model / effort: as configured
+Required action: S1-Build takes the year-below patch once and names one head (00:50); Feedback-Closure closes the 3 clean IDs (00:47); QA reviews the head and the basis and English points (01:19) and settles #2783
+Return response to: COORD-S1 (copy SS-Programme-Control)
+Next action: 01:01 hourly scorecard
+Next booking: 01:01 AEDT (`trig_01Cyq3JnCU5GybgSDCPYin8R`)
+Finished: 16 Dec 2026, 00:42:53 AEDT
