@@ -1,0 +1,7 @@
+USQ - Sydney Education Centre: copies read, declared view test (studentType=international)
+0100420	declared=True	fee=read/True	intake=read/True	https://www.unisq.edu.au/study/degrees-and-courses/master-of-cyber-security?studentType=international
+082459G	declared=True	fee=/False	intake=/	https://www.unisq.edu.au/study/degrees-and-courses/master-of-information-systems?studentType=international
+084838C	declared=True	fee=read/True	intake=read/True	https://www.unisq.edu.au/study/degrees-and-courses/graduate-certificate-of-business?studentType=international
+045086F	declared=False	fee=not_international_view/False	intake=/	https://www.unisq.edu.au/study/degrees-and-courses/bachelor-of-information-technology
+089181K	declared=False	fee=not_international_view/False	intake=/	https://www.unisq.edu.au/study/degrees-and-courses/graduate-diploma-of-business
+113364K	declared=False	fee=not_international_view/False	intake=/	https://www.unisq.edu.au/study/degrees-and-courses/master-of-data-science
