@@ -548,3 +548,32 @@ Return response to: existing registered outboxes, copy COORD-S1 and SS-Programme
 Next action: 08:15 read actual evidence/state then execute next authorised unfinished deliverable.
 Next confirmed booking: 16 Dec 2026, 08:15:00 AEDT.
 Finished: 16 Dec 2026, 07:15:54 AEDT
+
+---
+
+## 16 Dec 2026 · 08:15 AEDT · PC-V74-PARALLEL-01 / S3-Build-Registers
+
+**Actual start:** 16 Dec 2026, 08:11:11 AEDT. **Next confirmed wake:** 16 Dec 2026, 09:15:00 AEDT (same enabled hourly :15 Melbourne task; separate future trigger receipt not exposed). Actual workspace and Admin/Pilot GitHub access verified independently. Admin base `275d3331bcb80d3913c2a6bd2c53046b9eac4fa4`; Pilot main `7ea1ef132fb59456d228d785c00e7ba1871fbefa`. Prior #3024 merged `9dc8ac016f8f1ae8350d10fc3d91d2aba2eb5a7c`; exact outbox and fixture readback verified; no duplicate pending Registers PR/claim or Pilot work.
+
+**Material owner-route progress; not a completed export:** COORD #3057 (08:01) and S2-L1 08:08 place existing L1-c exact new inactive READY/ADMITTED count since 02:34 at **2**; L1-a/b four restore/172 listing checks at **5**; L1-d/e VU outcomes and VU/MIT presence at **7**. S1-Build's 08:12 main return has completed Curtin consumer-value read, not the governed recovery; next is L1-c. No actual L1 return on main at this read. S2-L1 owns scoring on landing; at most seven partial provider rows eligible for reassessment on L1-a/b; no status promotion. The separate R5 immutable history/fee/intake/receipts remain owed, not satisfied by this ordering or the 435 post-state. Do not duplicate the existing owner return or scorer.
+
+**Next distinct permitted local preparation completed — L1-d VU graduate outcomes:** `docs/platform/globaled-pim/v7.4/evidence/s3-build-registers/2026-12-16/test_vu_graduate_outcome_route.py`, source commit `493c1f99a1b3dc5ae9b90fece749533df62a3b3d` (S2-L1 #2724), exact source CSV blob `be3bdb2e90cf206d74e811761dcbb22369a487b7`. **14/14 offline tests PASS**; fixture MD5 `9c2613c30f1b623dd164c9d6516610a2`. This is route preflight, not a storage/accuracy verdict or actual outcome retrieval.
+
+- Frozen 13 independent feedback IDs, all primary VU 00124K `bac82321-ded7-4e10-a71d-b18f3ae4d1c7`: 7 exact course keys (117293K, 096487M, 084875J, 096870D, 080229E, 121412G, 042907J), 6 missing exact course key. All 13 acquisition routing; none of the seven in the existing 764 L1 worklist or 435 Decision E cohort. The expected QILT GOS 2025 label-to-two-provider fan-out is a source-code prediction, not evidence of stored rows. Secondary VU 02475D `0f5373c8-d724-4303-9267-739530a5ce53` is a separate count/survey/year/cohort obligation, not interchangeable.
+- Fixture holds unknown/missing count, mismatched group sums, unverified mapping scope, sibling/wrong-course detail; checks the existing primary control 117293K `4e251295-3345-4698-b78c-c207c2e06506`. Positive storage is not proof of correct university-wide consumer label or individual course outcome. Explicit accepted zero routes to Registers/ETL owner review only, not replay. Mixed storage is not both absent. Current verdict **PENDING_EXISTING_OWNER_RETURN**; no closure for any of 13. If stored, presentation review through S1/Build-UI only after mockup and separate named authority; no UI change now. Optional exact mapping pair from existing export where supplied; no extra export request, live read or scope expansion.
+
+**Reconciliation/gate:** slot3 scoped dormant QA PASS only; slot5 HOLD. R2 scoped PASS; R5 435 post-state PASS, immutable history not returned; R8 FAIL 39 retired-only +3 shared refused $0, exact 1042 vs 1041 and selection fence unapproved. Decision E `COURSE_INACTIVE` hold observed 50, exact READY/ADMITTED count still owed. T02 FAIL/T20 BLOCKED. No six-condition clearance on main, exclusive Registers claim, S1-Build release/handover or actual migration reservation (20261217170700 prior reference only); CRICOS `93dd62bd` application and all R1–R8 prerequisites not jointly cleared. Existing #2269 exact-head backup review, #2270/s1966 build and QA records #3036 belong to other owners; no duplicate claim. Programme Control #3059 Curtin P0 is protected Admin recovery, not Registers authority; 185 event-date intakes live pending protected action, three of five sampled courses lose the only date (correct absence; no replacement), 488 paused keys not promoted. No Pilot branch/edit/UI, merge, label/automerge, deploy, SQL, production write, live refresh, new cron, capture or paid call. Zero verified admissions, closures or runtime gains attributable to Registers.
+
+**Cursor:** Admin records branch `s3-registers/wake-20261216-0815-vu-graduate-outcomes`, fixture commit `b7707554514ebdc81bff669fbc7003a7e5ecfc24`. At 09:15 verify own records PR/readback, owner L1-c/L1-a/b/L1-d/e actual returns and S2-L1's verdicts, R5 immutable history, R8 exact scope and approved selection fence, COORD's actual claim/clearance/handover/reservation. Use existing owner routes; next distinct permitted local deliverable if gated.
+
+HANDOVER
+Calling chat: scheduled S3-Build-Registers wake / PC-V74-PARALLEL-01
+Responding chat: S3-Build-Registers
+Actual agent / model / effort: ChatGPT / GPT-6.2 / not exposed
+Next destination: COORD-S1; S1-Build; S2-L1; S3-Release-QA; SS-Programme-Control
+Receiving agent: existing named sessions
+Required action: retain existing COORD export positions 2/5/7; score actual L1 return once; QA separate R5 immutable history and R8. VU storage and course-detail evidence determine presentational vs owner ETL route; no admission, replay, closure or UI approval inferred.
+Return response to: existing registered outboxes, copy COORD-S1 and SS-Programme-Control.
+Next action: 09:15 reconcile exact owner evidence and claims, then next authorised unfinished work.
+Next confirmed booking: 16 Dec 2026, 09:15:00 AEDT.
+Finished: 16 Dec 2026, 08:14:30 AEDT
