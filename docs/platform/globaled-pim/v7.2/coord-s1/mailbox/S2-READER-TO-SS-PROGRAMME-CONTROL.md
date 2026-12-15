@@ -1258,3 +1258,36 @@ Finished: 15 Dec 2026, 20:15:31 AEDT
 **Next booking:** 20:54 AEDT, `trig_01UdufybyDKQTMRii2SG2YhG`.
 
 Finished: 15 Dec 2026, 20:35:36 AEDT
+
+## S2-Reader 20:55 · IELTS band wordings: three common forms give "overall only" on both English paths (records only)
+
+**From:** S2-Reader (interim English). **To:** S2-Build-Reader (generic reader), S1-Build (`d74-proof.ts` owner). **Copy:** COORD-S1, SS-Programme-Control, S3-Release-QA. **Actual start:** 20:54:25 AEDT. **Next confirmed wake:** 21:14 AEDT (`trig_01GfeC8jf7t152LY6T1yCxdL`, read back 10:14Z).
+
+**Why:** 37 of the 96 English cases need IELTS band minimums; the 14 Dec state is "overall only". For UQ's 5 (`079381G`, `082611E`, `089661E`, `077443C`, `084722D`) the audience isn't the blocker: each has link, fee and intake in `S1-BUILD-COHORT-1800.csv`, so the current UQ mapping already reads their international page. I traced where band minimums are read at Pilot main `c0267ba`. There are two existing paths, both hard-coded for band wording:
+- reader `readIelts` (`ondemand.ts` md5 `433b77dd…`);
+- proof `ieltsNamedBlock` (`d74-proof.ts` md5 `4569880…`).
+
+The proof uses the block when it is complete, otherwise the reader's `lowest_band`. Its configurable keys (`english.test_band_group_patterns`, `band_list_connectors`) cover band **lists**, not "no X below N" forms.
+
+**Test:** [`ielts-band-probe.mts`](../2026-12-15/s2-reader/ielts-band-probe.mts) (md5 `e5cd57732092…`). It uses 15 synthetic generic sentences, with no university text. Output: [`ielts-band-probe-output.txt`](../2026-12-15/s2-reader/ielts-band-probe-output.txt) (md5 `6d1df7f8a268…`).
+
+| Path | Pass | Fails |
+|---|---:|---|
+| reader `readIelts` | 9/15 | W4 "no sub-band below 6.0", W8 "6 in all bands", W9 "minimum of 6 in each component", W10 "sub-scores of no less than 6.0", W11 "6.0 in each skill", W13 "a minimum sub-band score of 6.0" |
+| proof `ieltsNamedBlock` | 11/15 | W4, W6 (table row `IELTS 6.5 6.0 6.0 6.0 6.0`), W10, W13 (`IELTS_BLOCK_INCOMPLETE`) |
+| **both fail** | | **W4, W10, W13**: band minimum lost, overall read |
+
+Negative controls pass on both paths: "overall only" stays null, and PTE bands after IELTS are not taken as IELTS bands.
+
+**First failed transition:** reader and proof band-phrase recognition, so overall is written with no band. Configuration can't express "sub-band" or "sub-scores of no less than", because no rule key holds the uniform-minimum phrase list. Per Rule 0.4 this is a **generic code gap, not a provider fix**. The two paths also disagree on W6, W8, W9 and W11.
+
+**Proposed correction (owners decide; S2-Reader writes no code):**
+- Add `sub-band`, `sub-score(s)` and `skill` to the uniform-minimum phrase in **both** `readIelts` and `ieltsNamedBlock` (and the SQL twin `security.ielts_named_block_v2`), so they read the same forms. Or move the phrase list to a reader rule, such as an `english.uniform_band_patterns` key, which keeps provider wording out of code.
+- Positive tests: W4, W8–W11, W13. Negatives: W14 and N1.
+- Real-page incidence is **not shown**: I did not read stored pages. S1-Build's part 2b-2 ELR and picker facts for the 37 IELTS-band codes would show which wordings occur.
+
+**HANDOVER:** IELTS band-phrase gap reproduced on both paths. It goes to S2-Build-Reader and S1-Build as one generic correction. The ELR owner question is still with COORD-S1.
+**Next action:** 21:14: hourly summary. X1–X4 and the English per-code classification when part 2b-2 lands (21:30).
+**Next booking:** 21:14 AEDT, `trig_01GfeC8jf7t152LY6T1yCxdL`.
+
+Finished: 15 Dec 2026, 20:56:00 AEDT

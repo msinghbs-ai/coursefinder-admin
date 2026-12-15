@@ -1,0 +1,32 @@
+{"case":"W1 no band below","ok":true,"overall":6.5,"lowest_band":6,"expected_lowest":6}
+{"case":"W2 no band less than","ok":true,"overall":6.5,"lowest_band":6,"expected_lowest":6}
+{"case":"W3 minimum in each band","ok":true,"overall":6.5,"lowest_band":6,"expected_lowest":6}
+{"case":"W4 sub-band","ok":false,"overall":6.5,"lowest_band":null,"expected_lowest":6}
+{"case":"W5 each sub-test","ok":true,"overall":6.5,"lowest_band":6,"expected_lowest":6}
+{"case":"W6 table row","ok":true,"overall":6.5,"lowest_band":6,"expected_lowest":6}
+{"case":"W7 four named skills","ok":true,"overall":7,"lowest_band":6.5,"expected_lowest":6.5}
+{"case":"W8 all bands","ok":false,"overall":6.5,"lowest_band":null,"expected_lowest":6}
+{"case":"W9 each component","ok":false,"overall":6.5,"lowest_band":null,"expected_lowest":6}
+{"case":"W10 sub-scores","ok":false,"overall":6.5,"lowest_band":null,"expected_lowest":6}
+{"case":"W11 each skill","ok":false,"overall":6.5,"lowest_band":null,"expected_lowest":6}
+{"case":"W12 individual band","ok":true,"overall":6.5,"lowest_band":6,"expected_lowest":6}
+{"case":"W13 sub-band score of","ok":false,"overall":6.5,"lowest_band":null,"expected_lowest":6}
+{"case":"W14 overall only","ok":true,"overall":6.5,"lowest_band":null,"expected_lowest":null}
+{"case":"N1 PTE bands not IELTS","ok":true,"overall":6.5,"lowest_band":null,"expected_lowest":null}
+RESULT 9/15
+{"path":"d74_block","case":"W1 no band below","ok":true,"complete":true,"reason":null,"lowest":6}
+{"path":"d74_block","case":"W2 no band less than","ok":true,"complete":true,"reason":null,"lowest":6}
+{"path":"d74_block","case":"W3 minimum in each band","ok":true,"complete":true,"reason":null,"lowest":6}
+{"path":"d74_block","case":"W4 sub-band","ok":false,"complete":null,"reason":null,"lowest":null}
+{"path":"d74_block","case":"W5 each sub-test","ok":true,"complete":true,"reason":null,"lowest":6}
+{"path":"d74_block","case":"W6 table row","ok":false,"complete":null,"reason":null,"lowest":null}
+{"path":"d74_block","case":"W7 four named skills","ok":true,"complete":true,"reason":null,"lowest":6.5}
+{"path":"d74_block","case":"W8 all bands","ok":true,"complete":true,"reason":null,"lowest":6}
+{"path":"d74_block","case":"W9 each component","ok":true,"complete":true,"reason":null,"lowest":6}
+{"path":"d74_block","case":"W10 sub-scores","ok":false,"complete":null,"reason":null,"lowest":null}
+{"path":"d74_block","case":"W11 each skill","ok":true,"complete":true,"reason":null,"lowest":6}
+{"path":"d74_block","case":"W12 individual band","ok":true,"complete":true,"reason":null,"lowest":6}
+{"path":"d74_block","case":"W13 sub-band score of","ok":false,"complete":false,"reason":"IELTS_BLOCK_INCOMPLETE","lowest":null}
+{"path":"d74_block","case":"W14 overall only","ok":true,"complete":null,"reason":null,"lowest":null}
+{"path":"d74_block","case":"N1 PTE bands not IELTS","ok":true,"complete":null,"reason":null,"lowest":null}
+RESULT d74_block 11/15
