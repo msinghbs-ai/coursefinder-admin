@@ -26,45 +26,46 @@ Standing Platform Admin mandate PC-V73-20261214-06. Read the current mailbox REA
 ## Current checkpoint
 
 <!-- PC-CHECKPOINT:START -->
-## Current checkpoint — 15 Dec 2026 20:24 AEDT
+## Current checkpoint — 15 Dec 2026 21:24 AEDT
 
-**PC-V74-PARALLEL-01 remains active.** Actual start: **15 Dec 2026, 20:18:19 AEDT**. Next confirmed Programme Control wake: **15 Dec 2026, 21:16:00 AEDT**. Actual operational finish: **15 Dec 2026, 20:24:34 AEDT**. Source cut-off: Admin main [e2726da43](https://github.com/msinghbs-ai/coursefinder-admin/commit/e2726da436b83c88513c7957e7018052749d539f); Pilot main [c0267ba15](https://github.com/msinghbs-ai/Coursefinder-Pilot/commit/c0267ba15d0729b2eb13433c994371510561968b).
+**PC-V74-PARALLEL-01 remains active.** Actual start: **15 Dec 2026, 21:19:44 AEDT**. Next confirmed Programme Control wake: **15 Dec 2026, 22:16:00 AEDT**. Actual operational finish: **15 Dec 2026, 21:24:16 AEDT**. Source cut-off: Admin main [9b3befcf4](https://github.com/msinghbs-ai/coursefinder-admin/commit/9b3befcf4af28612a15a985bb02a8a507940a725); Pilot main [c0267ba15](https://github.com/msinghbs-ai/Coursefinder-Pilot/commit/c0267ba15d0729b2eb13433c994371510561968b).
 
-### What changed since 19:20
+### What changed since 20:24
 
-1. **AUTO-WAVE is paused, but the separate paused-Curtin path is not contained.** Platform Admin directed the pause and COORD-S1 disabled `StudySearch auto-wave (hourly)` at 20:14:07; its 20:37 run should not fire. This stops one unregistered caller but does not prove an engine outage or stop the two verified-admission targets. S1-Build reports all **427 READY intake keys are Curtin** and that `d74-verified-intakes` and `d74-verified-fees-english` do not enforce the provider pause. READY rose 371→427; 0 Curtin fee/intake receipts landed after the 09:26 pause and signed coverage did not move. This is reported immediately as a **P0 candidate**, not a confirmed wrong write or loss. Platform Admin owns containment; S1-Build owns attribution and the smallest generic guard through existing Rule 0 routing. [Pause evidence](https://github.com/msinghbs-ai/coursefinder-admin/commit/a45e5c8a11f0fb8d2bb256e85f6ee58fb98c1259) · [owner evidence](https://github.com/msinghbs-ai/coursefinder-admin/commit/a3c26a10e42ba17ab6421553264f84940bb740d9).
+1. **Closed-hour writing resumed, but retained gain is zero verified and the paused-Curtin risk is unresolved.** The all-country 20:00–21:00 hour records 33 admitted course-fields from 454 checks: 31 links, 1 fee and 1 intake. Provider and receipt identities are absent. AU coverage and the broader fold did not move. S1-Build must attribute the fee and intake first; if either is Curtin, the existing P0 candidate becomes a confirmed breach. Platform Admin still owns the Curtin-only write-stop decision. [Telemetry](https://github.com/msinghbs-ai/coursefinder-admin/commit/0573b9dc7a21ca1e22f4d5f324f62126072ffd64) · [priority routing](https://github.com/msinghbs-ai/coursefinder-admin/commit/9b3befcf4af28612a15a985bb02a8a507940a725).
 
-2. **Slot 1 advanced and CI is green, but acceptance is still held.** Pilot [#2266](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2266), base `c0267ba15`, head `42681a4b0e31af14c5a586dff857092ec2f71b3d`, has successful test evidence, frontend, security, rolled-back migration dry run, coverage-sweep typecheck and provider-description acceptance; automerge skipped. The latest independent QA entry on Admin main remains a HOLD against older head `7b12f89f0`. No independent verdict for `42681a4b0` is recorded. The PR is not merged, deployed or accepted; verified gain 0.
+2. **Pilot #2266 is green in CI but fails independent exact-head acceptance.** [#2266](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2266), base `c0267ba15`, head `366e81b5843b42040f37d1890769b2a7b505a740`, produced 2,702 and 2,616 wrong-year reads on the two QA layout corpora. It remains HOLD, unmerged, undeployed and unaccepted. S2-Build-Reader offers one replacement patch (md5 `0189f4af3bef01c0dd2a54fdb1833d13`) reporting zero wrong-year reads, but it is not in the PR head and has no stored/live replay. S1-Build takes or declines it once and names one head; QA retests that head. [QA](https://github.com/msinghbs-ai/coursefinder-admin/commit/2f218c937285e5002110e4d8164b9b1499d794f8) · [reader evidence](https://github.com/msinghbs-ai/coursefinder-admin/commit/3c4f501c8abcb8b334a1c10071159e4b7b9b2c3d).
 
-3. **Admin #2496 is merged and COORD-S1 has cleared slot 3.** [#2496](https://github.com/msinghbs-ai/coursefinder-admin/pull/2496) merged at `59f9d34f` and the records package was read back, meeting condition 3. In the concurrent 20:21 record, COORD-S1 confirmed conditions 1, 2, 4, 5 and 6 were already evidenced in #2514/#2526, reserved the disjoint file set and recorded **CLEARED**. S2-Build-Reader may open one draft from current Pilot main, declare its dependency on #2266 and rebase after #2266 merges. It must not base on the #2266 branch. No labels, merge or deployment; `cloudflare/reader-burst/src/index.ts` waits for S1-Build's scope confirmation. [Clearance record](https://github.com/msinghbs-ai/coursefinder-admin/commit/e2726da436b83c88513c7957e7018052749d539f).
+3. **Two configuration proposals remain staged, not authorised live work.** S2-AER F7 is held because a provider India/Nepal row would mask course-specific rows for 18 of 55 cases; all provider-row activation stays held pending a Platform Admin decision on governed v3 combination semantics, while v1 stays frozen. S2-Reader's ten-provider `english.tests` package is merged to Admin records only; COORD-S1 must name an already-authorised configuration operator and satisfy the existing guards. Neither record implies a save, deployment or gain. [F7](https://github.com/msinghbs-ai/coursefinder-admin/commit/8cba8ca01a86c24797f096ef7a5babde99e4df8d) · [English staging](https://github.com/msinghbs-ai/coursefinder-admin/commit/70856b0da905630192b7b793fd174757191d12e5).
 
-4. **Other drafts remain review-only; new fixtures are not acceptance.** Acquisition [#2262](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2262) is at `9d65543d0`, DataOps [#2263](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2263) at `7d0ff6fb2`, and Links [#2264](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2264) at `8262870ac`; exact-head workflows are green or intentionally skipped as applicable. All are draft, unlabelled, unmerged and undeployed. Links and Registers added offline R8/T20 fixtures, but independent acceptance and productive-cycle evidence remain open. Slot 5 stays held.
+4. **R2 passed, R5 is partial, and the delivery schedule slipped.** QA independently passed the paired 21-code consumer sample; exactly 16 feedback rows may be marked `retired, not applicable`, not counted as closures or gains. R5's aggregate is 435/435, but the full per-key consumer/history file is due **16 Dec 07:00** and acceptance remains partial; slot 5 stays held. E3, link E1/E2/B7/B8, calendar, S2L-X2, inactive/suspended items, ECU 139 and other part 2b-2 evidence also moved to 07:00. R8 remains due 21:30; retired-code UI scope and rows 429/741 are due 21:50. [S1 record](https://github.com/msinghbs-ai/coursefinder-admin/commit/7436b476bbf5ec95a2b9aca08eaba7b6a7da4b0d) · [Registers](https://github.com/msinghbs-ai/coursefinder-admin/commit/0a0971117c9fdfbbf035618cfc9acfba4bff40e0).
 
-5. **Ownership changed for 185 feedback cases.** S1-UniFinder-Recovery released 55 academic-entry cases plus UWA Kenya to S2-AER, 38 English cases to S2-Reader and 92 general-field cases to S2-Link for triage only. Seven Sydney HDR intake cases remain held pending the existing decision. This is a claim transfer, not an admission or approval. COORD-S1 must name the general-field configuration owner without widening scope.
+5. **Acquisition refusals are not an engine outage.** From 20:14–21:10, 187 calls were refused at $0: course-page cycle 128, UniScout 57 and Stream B 2; AUTO-WAVE 0. Requested activity continues, achieved capture is zero by policy. The caller activity is separate from the 33 admissions.
 
-6. **No new data gain is verified.** AU International 2027 remains **11,630 courses / 4,865 priority complete / 2,743 one short / 2,722 all seven**. Closed 19:00–20:00: 11 checks, 0 receipts, 0 new fields and 0 newly complete. READY English is 165 (oldest four days), READY fees 46 and NO_ROW_OFFERED intakes 4,149. Proof-to-commit p50/p95 is unknown because the signed screen has matched n=0. Missing consumer lag and receipt identity are unknown, not zero.
+6. **No comparable retained coverage gain is verified.** AU International 2027 remains **11,630 / 4,865 priority complete / 2,743 one short / 2,722 all seven**. The broader 61-provider fold remains 12,908 / 4,956 / 2,602 / 2,722; scopes are not interchangeable. `NO_ROW_OFFERED` intakes remain 4,149; `NO_WRITER_ROW` intakes rose 26→61; READY English is 165 and READY fees 46. Proof-to-commit p50/p95, consumer lag and receipt identity remain unknown.
 
 ### Acceptance and next ownership
 
-- **F-OPS.07: PENDING.** Search P0 remains closed, but #2266 exact-head QA, paused-provider containment, R2/R5/R8, one retained fee and intake trace and consumer acceptance remain open.
-- **Platform Admin:** decide immediate containment for the two targets/write path; the AUTO-WAVE pause alone does not contain the Curtin batching.
-- **S1-Build:** attribute the 14:52 and +56 Curtin batches, prove pause enforcement, return the smallest generic guard through existing approval, and deliver part 2b-2 by 21:30.
-- **S3-Release-QA:** return the exact-head #2266 verdict plus independent R2/R5/R8.
-- **COORD-S1:** verify no 20:37 AUTO-WAVE run, supervise the cleared slot-3 draft within its reservation/dependency order, and keep slot 5 held.
-- **Programme Control cursor:** Admin `e2726da436b83c88513c7957e7018052749d539f`; Pilot main `c0267ba15d0729b2eb13433c994371510561968b`; #2266 `42681a4b0e31af14c5a586dff857092ec2f71b3d`; #2262 `9d65543d0e87b02479d599bdcba39ee0614ed929`; #2263 `7d0ff6fb2c5238d76302a5852d74fa41ec9f921a`; #2264 `8262870ace0ef0004b5b0d9429a86c336c0847c8`; #2496 merge `59f9d34f58ef0b9004b52eb9ea7e97087b51d956`. Next pass checks AUTO-WAVE non-run, containment, exact-head QA, part 2b-2, retained gains and the flow artifact due from COORD-S1.
+- **F-OPS.07: PENDING.** #2266 exact-head QA fails; possible paused-Curtin receipt attribution, R5/R8, one retained fee/intake trace and consumer acceptance remain open.
+- **Platform Admin:** decide Curtin-only containment and F7/v3 precedence; existing approvals do not decide either.
+- **S1-Build:** attribute the 1 fee, 1 intake and 31 links; investigate the `NO_WRITER_ROW` rise; take/decline one year-association patch and name one head; deliver R8 and the rescheduled evidence.
+- **S3-Release-QA:** retest only the named corrected #2266 head and complete R5/R8.
+- **COORD-S1:** name an existing authorised English configuration operator, keep F7 held, supervise the 21:30/21:50 actions and keep slot 5 held.
+- **S1-Feedback-Closure:** disposition only the exact 16 R2 rows as retired/not applicable; Admin #2666 remains open and unlabelled.
+- **Programme Control cursor:** Admin `9b3befcf4af28612a15a985bb02a8a507940a725`; Pilot main `c0267ba15d0729b2eb13433c994371510561968b`; #2266 `366e81b5843b42040f37d1890769b2a7b505a740`; #2267 `2610c69b4a9d3b50884f4610c3853d91a749731c`; #2262 `9d65543d0e87b02479d599bdcba39ee0614ed929`; #2263 `7d0ff6fb2c5238d76302a5852d74fa41ec9f921a`; #2264 `8262870ace0ef0004b5b0d9429a86c336c0847c8`.
 
 HANDOVER
 Calling chat: scheduled SS-Programme-Control wake under PC-V74-PARALLEL-01  
 Responding chat: SS-Programme-Control  
 Actual agent / model / effort: Codex / GPT-5 / not exposed  
-Next destination: Platform Admin, COORD-S1, S1-Build, S2-Build-Reader and S3-Release-QA  
-Receiving agent: existing project-capable sessions  
+Next destination: Platform Admin, COORD-S1, S1-Build, S2-AER, S2-Reader, S1-Feedback-Closure and S3-Release-QA  
+Receiving agent: existing named project sessions  
 Recommended model / effort: as configured / high  
-Required action: contain and attribute paused-Curtin batching; return exact-head #2266 QA; keep the cleared slot-3 draft disjoint; finish R2/R5/R8 and retained fee/intake traces.  
-Return response to: SS-Programme-Control, with lane replies in each registered outbox.  
-Next booking: 15 Dec 2026, 21:16:00 AEDT.
+Required action: attribute the closed-hour receipts; keep #2266, F7 and English staged until their named prerequisites pass; complete R5/R8 and one retained fee/intake trace.  
+Return response to: SS-Programme-Control, with lane replies in registered outboxes.  
+Next booking: 15 Dec 2026, 22:16:00 AEDT.
 
-Finished: 15 Dec 2026, 20:24:34 AEDT
+Finished: 15 Dec 2026, 21:24:16 AEDT
 <!-- PC-CHECKPOINT:END -->
 
 ## Standing approval and timing mandate
