@@ -70,3 +70,23 @@ select 'F4 re-approve after failure', security.admin_layer1_approve_departures_v
 select set_config('request.jwt.claim.sub','', false);
 select 'F4 approval', status, attempts, last_error is null from pipeline.layer1_departure_approvals where run_id='aaaaaaaa-0000-0000-0000-000000000003';
 select 'events', string_agg(action, ',' order by id) from pipeline.admin_control_events where target like 'aaaaaaaa%';
+
+-- target-set and newer-plan checks at apply time
+select set_config('request.jwt.claim.sub','11111111-1111-1111-1111-111111111111', false);
+select set_config('request.jwt.claim.sub','', false);
+select 'G1 claim', security.layer1_departures_worker_v1()->>'status';
+update pipeline.layer1_departure_approvals set started_at = now()-interval '2 minutes' where run_id='aaaaaaaa-0000-0000-0000-000000000003';
+update catalogue.courses set lifecycle_status='inactive' where id = (select (security.layer1_departure_targets_v1('aaaaaaaa-0000-0000-0000-000000000003'))[1]);
+select 'G1 apply after a course changed', w->>'status', left(w->>'error',60) from (select security.layer1_departures_worker_v1() w) x;
+select 'G1 retirements', count(*) from pipeline.layer1_course_retirements where run_id='aaaaaaaa-0000-0000-0000-000000000003';
+select set_config('request.jwt.claim.sub','11111111-1111-1111-1111-111111111111', false);
+select 'G2 approve again', security.admin_layer1_approve_departures_v1('aaaaaaaa-0000-0000-0000-000000000003','Approve for superseded test')->>'status';
+select set_config('request.jwt.claim.sub','', false);
+select 'G2 claim', security.layer1_departures_worker_v1()->>'status';
+update pipeline.layer1_departure_approvals set started_at = now()-interval '2 minutes' where run_id='aaaaaaaa-0000-0000-0000-000000000003';
+insert into pipeline.layer1_run_queue(id, source_id, country_code, mode, idempotency_key, status) values ('aaaaaaaa-0000-0000-0000-000000000004','993dd3b0-cfb7-4bf7-ae8d-5d27d3be50bf','AU','apply','t-4','completed');
+insert into pipeline.layer1_run_plans(run_id, source_id, register_total, new_count, changed_count, unchanged_count, departed_count, items, departed_keys, created_at, departures_status, departures_result)
+values ('aaaaaaaa-0000-0000-0000-000000000004'::uuid,'993dd3b0-cfb7-4bf7-ae8d-5d27d3be50bf'::uuid,1000,0,0,0,0,'[]'::jsonb,'{}'::text[], now()+interval '5 seconds','applied','{"status":"applied"}'::jsonb);
+select 'G2 apply after a newer plan', w->>'status', left(w->>'error',60) from (select security.layer1_departures_worker_v1() w) x;
+select 'G2 retirements', count(*) from pipeline.layer1_course_retirements where run_id='aaaaaaaa-0000-0000-0000-000000000003';
+select 'G2 plan', departures_status from pipeline.layer1_run_plans where run_id='aaaaaaaa-0000-0000-0000-000000000003';

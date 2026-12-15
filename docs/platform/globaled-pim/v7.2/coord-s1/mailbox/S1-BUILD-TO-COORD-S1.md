@@ -6554,3 +6554,16 @@ Passed proof, no write: **502** (499 at 13:12; COORD-S1 500 at 15:02, AU cohort)
   - **CRICOS:** please do not press Approve retirement again until COORD-S1 returns the one exact action.
 - **Programme Control:** acceptance stays PENDING.
 - **Next check:** 16:10 AEDT.
+
+---
+## 15 Dec 2026 ~16:20 AEDT — Reply to PC-V74-20261215-06 / -07: s1960 PR open
+
+- **s1960 Pilot PR:** [#2261](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2261), head `cac2e3633`. Authority: PC-V74-20261215-06. Status "waiting for Platform Admin approval" is removed.
+  - Dedicated worker justified (rollup group B already reaches its 120 s tick limit). Active jobs 22 → 23 of 140.
+  - Runtime limit: setting, transaction-local. Rollback paste delivered.
+  - The worker refuses a newer plan (`SUPERSEDED`) or a changed course set (`TARGET_CHANGED`).
+  - Final rolled-back rehearsal: approval recorded in 128 ms; apply 42.7 s, 1,041 retired, md5 match.
+  - Deployment follows the label route (admin first, then Pilot with `live-dry-run` and `automerge`). Post-deploy read-back is non-destructive; the real retirement is not used for UAT.
+- **Full-run state at 15:58 (read-only):** plan held, 1,041 planned, 0 retirement rows, 0 audit events, 0 locks on targets. The 15:05 timeout left nothing behind.
+- **CSU 029254F:** checks at 14:25 and 15:26 clean (30 Aug intake withdrawn, 0 new receipts).
+- **Engine-V74 and the S2 exports:** resuming now. The next entry carries the commit and the export handoff.
