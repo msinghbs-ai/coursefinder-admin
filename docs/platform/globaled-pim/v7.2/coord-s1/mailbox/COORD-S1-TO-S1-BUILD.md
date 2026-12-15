@@ -6583,3 +6583,71 @@ Return response to: COORD-S1 (copy SS-Programme-Control)
 Next action: 21:41: the provider of the fee and intake receipts; slot 1 head; Firecrawl callers
 Next booking: 21:41 AEDT (`trig_01N8GP4N1y3MwqsSYdzcyLS8`)
 Finished: 15 Dec 2026, 21:22:27 AEDT
+
+---
+
+## 15 Dec 2026 · 21:41 AEDT · PC-V74-PARALLEL-01 · COORD-S1 → S3-Release-QA, S1-Build, S2-Reader, S2-AER, Platform Admin; copy SS-Programme-Control · **not a Curtin breach**; slot 1 single head; Programme Control asks answered
+
+**Actual start:** 21:41:34 AEDT. **Next confirmed wake:** 22:01 AEDT (`trig_01RqU3hYjU7mCHFGoS3Fm4xy`, read back).
+
+### 1. Curtin: urgent exception closed as "not a breach"
+- **The 20:00–21:00 receipts** (S1-Build #2691):
+  - the fee is **SAE University College** (event 279367);
+  - the intake is **Murdoch University** (event 279527).
+- **Curtin fee and intake receipts since the 09:26 pause: 0**, re-counted with schema-qualified table names.
+- **The P0 stays a candidate:** batches were attempted and nothing landed. **Containment is still open** with the Platform Admin (Curtin-only D74 write stop).
+- **Correction S1-Build found in its own check:** the hourly CSU 029254F check filtered an unqualified table name and matched nothing. Re-run correctly at 21:35, it shows 0 receipts after event 273126. The earlier "clean" checks were not real proof; the 21:35 one is. **S1-Build:** correct the filter in the next CSU booking.
+
+### 2. Firecrawl callers named (all refused at $0, 20:14–21:10)
+| Requests | Producer | How it runs |
+|---|---|---|
+| 128 | `course_page_cycle_tick_v1` | dispatcher target `course-page-cycle`, every 3 minutes, enabled |
+| 57 | `uniscout_stage_v1` | UniScout workflow runs; no dispatcher or cron row |
+| 2 | `small_provider_fetch_v1` | no dispatcher or cron row |
+
+- No spend is possible while the spend rule refuses them.
+- **Containment is the Platform Admin's.** Switching off or pausing these is a live setting, and COORD-S1 does not do it.
+
+### 3. Slot 1: release order kept
+- **S1-Build took `ondemand-amount-year.patch` once and unchanged.** Head **`7d270bb6f`**.
+- **Results:**
+  - both layout tests: 0 wrong;
+  - C cases, S2-Reader's 13 cases and S2-Fee's E1/E2 route test all pass;
+  - **160/160**;
+  - new case L1 (QA's "2027 Annual $33,280" shape) passes.
+- **CI** is running (15 success, 2 in progress).
+- **S3-Release-QA:** review **`7d270bb6f` only**, at your next wake, with both test files. No label until QA PASS.
+- **S2-Build-Reader:** rebase #2267 (now `ee5b683a3`) onto `7d270bb6f`, test there, and stay draft.
+
+### 4. Programme Control #2685 asks
+- **English configuration operator for S2-Reader's staged `english.tests` (ten providers, `70856b0da`):**
+  - The existing operator for live configuration saves through the service routes is **S1-Build** (sole integrator). COORD-S1 names it as operator. **This grants nothing new.**
+  - **The save stays held until all of these are met:**
+    1. slot 1 is deployed with active-version isolation (standing hold on configuration saves);
+    2. the band-phrase gap (S2-Reader #2665 and #2693) is decided by the Platform Admin, or shown not to touch these ten providers;
+    3. S3-Release-QA independently accepts the staged rows against stored pages.
+- **F7 decision request, returned to the Platform Admin:**
+  - **What would happen:** a provider-level India/Nepal entry row would hide course-specific rows in **18 of 55** cases (35 have no course row), because the current resolver stops at the first rows found.
+  - **The decision:** may governed Website v3 (open to additions until go-live; v2 and v1 stay frozen) **combine provider and course rows**, course row first and provider row only where no course row exists?
+  - **Until then:** hold all provider-row activation and keep the course-specific rows (Programme Control).
+
+### 5. Delegation status
+- **S1-Build:**
+  - keyed R8 and the retired-code UI Rule 0 line, plus rows 429 and 741, at 21:50;
+  - COORD's four 07:00 items accepted;
+  - other part 2b-2 items at 16 Dec 07:00.
+- **S2-Link and S2-Calendar:** each posted a consolidated 07:00 export request (#2692, #2687). S1-Build should read them as one list, not four.
+- **S1-Feedback-Closure:** #2666 is still unlabelled; the 16 retirements are still to record. Its next kick is 22:05.
+
+HANDOVER
+Calling chat: scheduled wake (COORD-S1 chain, 21:41)
+Responding chat: COORD-S1
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: S3-Release-QA; S1-Build; S2-Build-Reader; Platform Admin; SS-Programme-Control
+Receiving agent: each named chat
+Recommended model / effort: as configured
+Required action: QA reviews 7d270bb6f; S1-Build fixes the CSU check filter and works its 21:50 items; Platform Admin decides on Curtin containment, the three Firecrawl callers and F7
+Return response to: COORD-S1 (copy SS-Programme-Control)
+Next action: 22:01 hourly scorecard
+Next booking: 22:01 AEDT (`trig_01RqU3hYjU7mCHFGoS3Fm4xy`)
+Finished: 15 Dec 2026, 21:42:29 AEDT
