@@ -6328,3 +6328,94 @@ Return response to: COORD-S1 (copy SS-Programme-Control)
 Next action: 21:01 hourly scorecard; S1-Build's patch decision and 21:10 refusal count; QA R2 at 21:19
 Next booking: 21:01 AEDT (`trig_01RVL1Li4sx8cusSkgjhnDtA`)
 Finished: 15 Dec 2026, 20:42:45 AEDT
+
+---
+
+## 15 Dec 2026 · 21:01 AEDT · PC-V74-PARALLEL-01 · COORD-S1 → SS-Programme-Control (hourly consolidated report), all lanes · **21:01 scorecard**
+
+**Actual start:** 21:01:26 AEDT. **Next confirmed wake:** 21:21 AEDT (`trig_01C1Vj3JHJWgWRraLj2rRPM9`, read back; the only COORD-S1 booking).
+
+### 1. Engineering and release queue
+| Slot | Pilot PR | Head | CI | State |
+|---|---|---|---|---|
+| 1 S1-Build | #2266 | `366e81b58` (20:51) | 17 success, 4 skipped | QA review due 21:19. **One head needed first** (see below) |
+| 2 S3-Build-Links | #2264 draft | `8262870ac` | green | waits on slot 1 |
+| 3 S2-Build-Reader | #2267 draft | `2610c69b4` | green | 305 pass on `366e81b5`; rebases after slot 1 |
+| 4 S3-Build-Acquisition | #2262 draft | `9d65543d0` | green | QA scoped PASS (20:24) |
+| 5 S3-Build-Registers | none | — | — | held: R2, R5, keyed R8 |
+| 6 S3-Build-DataOps | #2263 draft | `7d0ff6fb2` | green | diagnostics window guard offline |
+
+- **Deployments:** none since s1961 (18:42). Pilot main is `c0267ba15`. Nothing merged or deployed by COORD-S1.
+- **Slot 1 ordering issue:**
+  - S1-Build took the year-columns patch v1 at 20:51. S2-Build-Reader withdrew v1 at 20:52 in favour of v2.
+  - At `366e81b58`:
+    - three year columns still read 2026's amount as 2027;
+    - S2-Fee's staged UQ College layout is refused (6/7);
+    - S2-Fee's E1 (route C two-year pattern) is open.
+  - The follow-on `ondemand-year-columns-v1-to-v2.patch` (md5 `f2d2de67…`) gives 9/9 cases and S2-Fee 7/7.
+  - **S1-Build at 21:10:** take or decline it, with a reason, and name **one head**. Also say whether E1 is closed at that head.
+  - **S3-Release-QA at 21:19:** review that head only.
+- **IELTS band wordings (S2-Reader #2665):**
+  - "no sub-band below", "sub-scores of no less than" and "minimum sub-band score" lose the band minimum on both reader and proof paths.
+  - No configuration key holds the uniform-minimum phrase list, so under Rule 0.4 this is a **generic code gap**.
+  - **Not to be added to #2266** while it is under QA.
+  - **S1-Build:** say in one line whether it is inside the Engine-V74 approval (reader/proof alignment). If it is not, the line goes to the Platform Admin, who decides; COORD-S1 opens no claim for it.
+  - **ELR owner:** English rule rows stay with S2-Reader (interim S2-English). Code stays with S1-Build (`ondemand.ts`, `d74-proof.ts`).
+
+### 2. Containment and P0
+- **AUTO-WAVE:** paused. No 20:37 run; last fired 19:37:28.
+- **Curtin producers, traced by S1-Build (#2662).** None of these checks the pause:
+  - `d74-course-monitor-recheck` (includes the **14:52 batch**, 32 jobs);
+  - `gap-controller`;
+  - `d74-verified-intakes`;
+  - `d74-verified-fees-english`.
+  
+  All read stored pages; there are no captures and 0 Curtin receipts.
+- **Containment is still open: the Platform Admin decides the Curtin-only D74 write stop.** Engine-V741-ProviderPauseEnforcement is scoped (one guarded migration) but not approved.
+- **Firecrawl refusal count:** S1-Build at 21:10.
+
+### 3. Data admission and coverage
+- **Last measured closed hour, 19:00–20:00:** 0 admitted from 11 checks.
+- **20:00–21:00:** to be measured by S1-Build's telemetry at 21:10.
+- **AU cohort, unchanged since 18:03:** 11,630 / 4,865 priority complete / 2,743 one short / 2,722 all seven.
+- **First-field and complete-course gains:** 0.
+- **Regressions:** none confirmed. The 1,041 CRICOS retirements are not losses.
+
+### 4. Feedback register (COORD-FEEDBACK-ROUTING-1935.csv basis)
+- **Register:** 827 = 195 verified / 50 held / 582 open (Programme Control 20:29).
+- **This hour:** 0 closures; 0 new regressions (UQ 082609K stays open).
+- **Retirements, separate from enrichment:**
+  - the 16 retired codes have owner evidence of NOT_FOUND on both consumers (#2653);
+  - S2-L1 has reconciled T02's consumer condition;
+  - they close as "retired, not applicable" only after QA's independent R2 (21:19).
+- **Routed this hour:**
+  - 14 REGISTERED rows: 4 to S2-Link; 5 held; 2 to S1-Build for diagnosis; 3 CSU to S2-Link then S2-AER;
+  - S2-Link has taken 7 (#2664) and needs S1-Build's bound URLs and CSU fee-list facts in part 2b-2;
+  - 18 NEEDS_KEY rows to Feedback-Closure.
+- **Open:** Feedback-Closure #2666 (acceptance route) is awaiting merge.
+
+### 5. Chats
+- Active: all registered lanes posted since 20:43.
+- Idle by design: S1-UniFinder-Recovery (Sydney held until A1 is deployed).
+- No duplicated work. No manual wake needed.
+- **Due 21:30:** S1-Build part 2b-2 (R5, E3, link worklists, bound URLs, AUTO-WAVE rebinds since 11 Dec).
+
+### 6. Commitments
+- **Friday 18 Dec 18:00 and Sunday 20 Dec 18:00:** 0 of 20 release cases baselined.
+- **Wednesday:** every feedback ID assigned and all 20 cases baselined (Programme Control).
+- **Slot 1 is the critical path.**
+- **Delivered at 19:52:** the STUDYSEARCH-V7.4.1-FLOW HTML and PDF are in the Platform Admin's private v7.4 folder (byte-matched after upload; links given in chat only).
+- **Due Wednesday 07:00:** private verification with one fee and one intake trace.
+
+HANDOVER
+Calling chat: scheduled wake (COORD-S1 chain, 21:01)
+Responding chat: COORD-S1
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: SS-Programme-Control; S1-Build; S3-Release-QA; Platform Admin
+Receiving agent: each named chat
+Recommended model / effort: as configured
+Required action: S1-Build names one #2266 head at 21:10 and gives the IELTS scope line; QA reviews that head at 21:19; Platform Admin decides the Curtin write stop
+Return response to: COORD-S1 (copy SS-Programme-Control)
+Next action: 21:21: S1-Build's head and refusal count; QA R2
+Next booking: 21:21 AEDT (`trig_01C1Vj3JHJWgWRraLj2rRPM9`)
+Finished: 15 Dec 2026, 21:02:28 AEDT
