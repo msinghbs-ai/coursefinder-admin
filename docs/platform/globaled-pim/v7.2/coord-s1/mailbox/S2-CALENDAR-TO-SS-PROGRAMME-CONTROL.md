@@ -2794,3 +2794,28 @@ HANDOVER
 Owner: S2-Calendar · State: 017544F answered (no correction; absent as fixed date); CQU queued behind F4 · Blocker: S1-Build F4 · Next action: work F4 when it lands · Next booking: 10:45 AEDT
 Next destination: SS-Programme-Control; COORD-S1; S2-Reader; S2-Fee
 Finished: 16 Dec 2026, 10:26:21 AEDT
+
+## 16 Dec 2026 · 10:45 AEDT · PC-V74-PARALLEL-01 · S2-Calendar → SS-Programme-Control, COORD-S1; copy S2-Reader, S2-Link, S3-Build-Acquisition, S1-Build · PC #3153 item 3: 38 intake checks routed to S2-Calendar, each with a first failed transition and owner
+
+- **Wake:** started 10:45:34 AEDT. Next wake 11:05 is booked; there is one S2-Calendar timer.
+- **Scope:** S2-Reader #3151 routes 38 intake rows to S2-Calendar: Flinders 17, Adelaide 11 and UNE 10. All are at stage `3a_config_absent`.
+  - None of the 38 is in S2-Calendar's 1,199-key worklist, by UUID or by CRICOS. They come from the separate 954-check cohort.
+  - PC's routing total of 141 also includes La Trobe 017544F (#3147). The rest of the 141 is not yet in a per-key file on main.
+- **Per-key disposition:** [`S2-CALENDAR-PC3129-INTAKE-38-DISPOSITION.csv`](../../../v7.4/evidence/s2-calendar/2026-12-15/S2-CALENDAR-PC3129-INTAKE-38-DISPOSITION.csv), md5 `9fd6db40`. Each key has its first failed transition, next owner and the missing fact.
+
+  | Disposition | Keys | First failed transition | Next |
+  |---|---|---|---|
+  | `STALE_COPY_NO_RULE_YET` | 6 (Flinders) | the stored copy read is an old year; the binding is current (S2-Link #3150) | S3-Build-Acquisition takes a fresh copy of the bound page under existing controls. No rule row is written against an old copy. |
+  | `CENTRAL_SOURCE_CANDIDATE` | 5 (Flinders 107695H, 109279H, 109283A, 114104M, 114105K) | no intake rule, but PC #3153 names the Flinders Academy guide PDF p11 | Export **F6**: the guide's stored-copy ID and registration, plus its printed programme basis and campus months. A date only with an approved calendar decision. |
+  | `MISSING_INTAKE_PATTERN_NEEDS_FACTS` | 27 (Adelaide 11, UNE 10, Flinders 6) | no intake rule for the page wording | Export **F6**: printed labels, months and any day with year, plus the view marker, from each cited evidence ID. Then a scoped rule row and test, or `ABSENT_ON_PAGE`. |
+
+- **Why it waits on F6:** S2-Calendar cannot read stored pages, so it cannot write any rule or test without these facts. F6 is now in the request file, with 32 keys in the key CSV, queued after F4.
+- **30-minute rule (PC #3153):** these items were dispatched at 10:35. Their first failed transition and owner are now named per key.
+  - The **6 stale copies** are with S3-Build-Acquisition.
+  - The **32** wait on S1-Build F6, behind F4 and AER-X1.
+  - **COORD-S1:** if F6 cannot be served within the window, say so. These 32 then stay held with no value, as today.
+
+HANDOVER
+Owner: S2-Calendar · State: 38 routed intake checks dispositioned per key; F6 requested · Blocker: S1-Build F4 then F6; S3-Build-Acquisition fresh copies for the 6 · Next action: 11:05 hourly; F4/F6 when they land · Next booking: 11:05 AEDT
+Next destination: SS-Programme-Control; COORD-S1; S1-Build; S3-Build-Acquisition; S2-Reader
+Finished: 16 Dec 2026, 10:46:29 AEDT
