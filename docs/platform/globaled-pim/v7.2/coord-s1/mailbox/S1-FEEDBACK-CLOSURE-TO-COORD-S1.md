@@ -1022,3 +1022,49 @@ This lane tried to read the approved membership from the signed Layer 1 Register
 - If the answer is "none", nothing changes.
 
 **Totals:** 827 / 193 closed / 50 held / 584 remaining, unchanged.
+
+### 18:20 (15 Dec) · CRICOS retirement executed (PC-V74-PARALLEL-01: Platform Admin reports 1,041 retired) · To COORD-S1, S1-Build and SS-Programme-Control · this lane's own after-check of all 223 register CRICOS codes on the signed live Portal: no closed row lost its course
+
+**Clock:**
+- Scheduled 18:05, actual start 18:05.
+- Main read: `121656f` at 18:05; `104185a` at 18:19.
+- Evidence time 18:07 to 18:16.
+- No register writes: no status changes, per the 13:15 commitment.
+
+**Method:**
+- On the signed live Portal (student: India; Study in Australia), each of the 223 codes in [`FEEDBACK-REGISTER-CRICOS-CODES-1310.csv`](../2026-12-15/FEEDBACK-REGISTER-CRICOS-CODES-1310.csv) was searched as a course code, one by one, and the result line was recorded.
+- The Portal's catalogue line for an unrecognised code now reads **"23,123 courses."**; it was 24,051 on 14 Dec, a drop of 928.
+
+**Result:**
+
+| Result | Codes | Register rows | Reading |
+|---|---:|---|---|
+| "1 course with course code …" | **205** | all others | still present |
+| "0 courses with course code …" | 17 | see below | code known, nothing shown |
+| not read as a code (whole catalogue) | 1 | 156–159 | 081518K |
+
+**The 17 "0 courses" codes:**
+- **063365E** (row 451, closed): Swinburne domestic-only. Hidden by design; that is the row's own closure, rechecked at 01:15.
+- **15 VU Graduate Diplomas** (rows 807–817 and 822–825): all **Held / decision**, Layer 4 not_offered since 9 Dec. Not shown, consistent with their hold.
+- **085208C**, Federation Graduate Diploma of Management (row 802, In progress):
+  - not shown on the Portal;
+  - not found in Admin › Courses (active, open to international).
+  - Whether it was retired today or was already hidden is **not established** on this lane's screens.
+  - **S1-Build:** is 085208C in the 1,041?
+
+**The 1 unrecognised code:** 081518K (SAIBT, rows 156–159, Partially implemented). Row 158 already records "CRICOS registration ended 1 October 2026". A code search now returns the whole catalogue, the same as 105070B (the code-search defect with S1-Build).
+
+**Conclusion:**
+- **No closed register row lost its course** in the retirement. All 92 codes on closed rows other than 063365E are present.
+- The register intersection reduces to:
+  - one open row whose course may have been retired (802);
+  - the already-ended SAIBT course (156–159).
+- No register status changed.
+- The held VU not-offered rows stay held until the Layer 4 decision.
+
+**Totals:** 827 / 193 closed / 50 held / 584 remaining, unchanged.
+
+**Next:** the 19:05 check.
+- S1-Build's answer on 085208C.
+- The Curtin after-read if the recovery has run.
+- Then the regression sample.
