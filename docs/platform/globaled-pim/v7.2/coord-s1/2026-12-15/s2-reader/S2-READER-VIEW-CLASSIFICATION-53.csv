@@ -1,0 +1,54 @@
+provider_code,university,view_owner,s2_reader_keys,stored_content,direct_view,interactive_or_unbuildable,view_proof_pending,binding_first,capture_needed,absent_on_stored_page_unproven,untraced,primary_class,next_for_primary
+04249J,Adelaide University,"field owner (S2-Calendar intakes, S2-Fee fees)",31,16,0,1,0,0,0,0,14,stored_content,reader or rule row on the stored copy (no acquisition)
+00958A,Alphacrucis College,"field owner (S2-Calendar intakes, S2-Fee fees)",9,6,0,0,0,0,1,1,1,stored_content,reader or rule row on the stored copy (no acquisition)
+00004G,Australian Catholic University,"field owner (S2-Calendar intakes, S2-Fee fees)",28,7,0,0,0,0,5,15,1,absent_on_stored_page_unproven,"prove the stored page is the bound international page, then record absent (Rule 0.8)"
+01328A,"Australian College of Applied Professions, ACAP University College","field owner (S2-Calendar intakes, S2-Fee fees)",0,0,0,0,0,0,0,0,0,no S2-Reader keys,none
+03662D,Australian Film Television and Radio School,"field owner (S2-Calendar intakes, S2-Fee fees)",2,0,0,0,0,0,0,0,2,untraced,S1-Build export to trace
+00120C,Australian National University,"field owner (S2-Calendar intakes, S2-Fee fees)",17,0,0,0,0,0,14,1,2,capture_needed,S3-Build-Acquisition (no new capture under this instruction)
+02948J,Australian University College of Divinity,"field owner (S2-Calendar intakes, S2-Fee fees)",41,0,0,0,0,0,0,6,35,absent_on_stored_page_unproven,"prove the stored page is the bound international page, then record absent (Rule 0.8)"
+02650E,Australian University of Theology Limited,"field owner (S2-Calendar intakes, S2-Fee fees)",11,0,0,0,0,0,0,0,11,untraced,S1-Build export to trace
+02731D,Avondale University,"field owner (S2-Calendar intakes, S2-Fee fees)",0,0,0,0,0,0,0,0,0,no S2-Reader keys,none
+00017B,Bond University Limited,"field owner (S2-Calendar intakes, S2-Fee fees)",34,5,0,0,0,0,3,21,5,absent_on_stored_page_unproven,"prove the stored page is the bound international page, then record absent (Rule 0.8)"
+00219C,Central Queensland University,"field owner (S2-Calendar intakes, S2-Fee fees)",18,7,0,0,1,0,6,3,1,stored_content,reader or rule row on the stored copy (no acquisition)
+00300K,Charles Darwin University,"field owner (S2-Calendar intakes, S2-Fee fees)",11,8,0,0,0,0,0,3,0,stored_content,reader or rule row on the stored copy (no acquisition)
+00005F,Charles Sturt University,"field owner (S2-Calendar intakes, S2-Fee fees)",7,0,0,0,0,0,1,6,0,absent_on_stored_page_unproven,"prove the stored page is the bound international page, then record absent (Rule 0.8)"
+00301J,Curtin University,"field owner (S2-Calendar intakes, S2-Fee fees)",0,0,0,0,0,0,0,0,0,no S2-Reader keys,none
+00113B,Deakin University (Deakin),"field owner (S2-Calendar intakes, S2-Fee fees)",5,1,0,0,0,0,0,0,4,stored_content,reader or rule row on the stored copy (no acquisition)
+00279B,Edith Cowan University,"field owner (S2-Calendar intakes, S2-Fee fees)",6,0,0,0,0,0,0,0,6,untraced,S1-Build export to trace
+02664K,Excelsia University College,"field owner (S2-Calendar intakes, S2-Fee fees)",5,0,0,0,0,0,0,5,0,absent_on_stored_page_unproven,"prove the stored page is the bound international page, then record absent (Rule 0.8)"
+00103D,Federation University Australia,"field owner (S2-Calendar intakes, S2-Fee fees)",15,14,0,0,0,0,1,0,0,stored_content,reader or rule row on the stored copy (no acquisition)
+00114A,Flinders University,"field owner (S2-Calendar intakes, S2-Fee fees)",105,22,0,0,13,0,10,49,11,absent_on_stored_page_unproven,"prove the stored page is the bound international page, then record absent (Rule 0.8)"
+00233E,Griffith University,S2-Calendar,2,0,0,0,2,0,0,0,0,view_proof_pending,view owner proves the declared view on the stored copy (declared-view-check.py)
+00117J,James Cook University,"field owner (S2-Calendar intakes, S2-Fee fees)",57,0,0,0,21,0,35,0,1,capture_needed,S3-Build-Acquisition (no new capture under this instruction)
+00115M,La Trobe University,"field owner (S2-Calendar intakes, S2-Fee fees)",70,34,0,0,2,1,31,0,2,stored_content,reader or rule row on the stored copy (no acquisition)
+00002J,Macquarie University,"field owner (S2-Calendar intakes, S2-Fee fees)",33,10,0,0,0,16,3,0,4,binding_first,S2-Link rebind to the international course page
+00008C,Monash University,"field owner (S2-Calendar intakes, S2-Fee fees)",68,12,0,0,4,1,37,12,2,capture_needed,S3-Build-Acquisition (no new capture under this instruction)
+00682B,Moore College,"field owner (S2-Calendar intakes, S2-Fee fees)",2,0,0,0,0,0,0,0,2,untraced,S1-Build export to trace
+00125J,Murdoch University,"field owner (S2-Calendar intakes, S2-Fee fees)",21,4,0,0,0,8,1,6,2,binding_first,S2-Link rebind to the international course page
+00756M,National Institute of Dramatic Art,"field owner (S2-Calendar intakes, S2-Fee fees)",1,1,0,0,0,0,0,0,0,stored_content,reader or rule row on the stored copy (no acquisition)
+00213J,Queensland University of Technology,"field owner (S2-Calendar intakes, S2-Fee fees)",14,4,0,0,1,0,3,4,2,stored_content,reader or rule row on the stored copy (no acquisition)
+00122A,RMIT University (RMIT),"field owner (S2-Calendar intakes, S2-Fee fees)",15,6,0,0,1,0,0,6,2,stored_content,reader or rule row on the stored copy (no acquisition)
+00312F,SAE University College,"field owner (S2-Calendar intakes, S2-Fee fees)",16,4,0,0,0,0,0,0,12,stored_content,reader or rule row on the stored copy (no acquisition)
+01241G,Southern Cross University,"field owner (S2-Calendar intakes, S2-Fee fees)",47,13,0,0,0,0,5,12,17,stored_content,reader or rule row on the stored copy (no acquisition)
+00111D,Swinburne University of Technology,"field owner (S2-Calendar intakes, S2-Fee fees)",29,4,0,0,4,0,7,2,12,capture_needed,S3-Build-Acquisition (no new capture under this instruction)
+00116K,The University of Melbourne (UniMelb),S2-Calendar,65,0,4,0,47,7,2,0,5,view_proof_pending,view owner proves the declared view on the stored copy (declared-view-check.py)
+00109J,"The University of Newcastle (UoN), The University of Newcastle Language Centre, Sydney","field owner (S2-Calendar intakes, S2-Fee fees)",19,0,0,0,18,0,0,0,1,view_proof_pending,view owner proves the declared view on the stored copy (declared-view-check.py)
+01032F,The University of Notre Dame Australia,"field owner (S2-Calendar intakes, S2-Fee fees)",93,0,0,0,0,0,0,1,92,absent_on_stored_page_unproven,"prove the stored page is the bound international page, then record absent (Rule 0.8)"
+00025B,The University of Queensland,S2-Reader (UQ view staged: query studentType=international),26,8,0,0,2,8,0,8,0,stored_content,reader or rule row on the stored copy (no acquisition)
+00026A,The University of Sydney,S2-Fee,52,0,0,0,38,1,0,0,13,view_proof_pending,view owner proves the declared view on the stored copy (declared-view-check.py)
+00126G,The University of Western Australia,"field owner (S2-Calendar intakes, S2-Fee fees)",57,9,0,0,0,0,1,47,0,absent_on_stored_page_unproven,"prove the stored page is the bound international page, then record absent (Rule 0.8)"
+03389E,Torrens University Australia; Torrens University Language Centre; Chifley Business School at Torrens University Australia CBS at Torrens University Australia Blue Mountains International Hotel Management School at Torrens University Australia BMIHMS at To,"field owner (S2-Calendar intakes, S2-Fee fees)",13,4,0,0,0,0,0,5,4,absent_on_stored_page_unproven,"prove the stored page is the bound international page, then record absent (Rule 0.8)"
+00212K,University of Canberra,"field owner (S2-Calendar intakes, S2-Fee fees)",38,1,0,0,24,0,9,0,4,view_proof_pending,view owner proves the declared view on the stored copy (declared-view-check.py)
+01037A,University of Divinity,"field owner (S2-Calendar intakes, S2-Fee fees)",0,0,0,0,0,0,0,0,0,no S2-Reader keys,none
+00003G,University of New England,"field owner (S2-Calendar intakes, S2-Fee fees)",12,10,0,0,0,0,1,0,1,stored_content,reader or rule row on the stored copy (no acquisition)
+00244B,University of Southern Queensland,"field owner (S2-Calendar intakes, S2-Fee fees)",0,0,0,0,0,0,0,0,0,no S2-Reader keys,none
+00586B,University of Tasmania (UTas),"field owner (S2-Calendar intakes, S2-Fee fees)",15,7,0,0,0,0,1,7,0,stored_content,reader or rule row on the stored copy (no acquisition)
+00099F,University of Technology Sydney (UTS),"field owner (S2-Calendar intakes, S2-Fee fees)",32,1,0,0,5,0,0,24,2,absent_on_stored_page_unproven,"prove the stored page is the bound international page, then record absent (Rule 0.8)"
+01595D,University of the Sunshine Coast,"field owner (S2-Calendar intakes, S2-Fee fees)",9,1,0,0,0,0,0,4,4,absent_on_stored_page_unproven,"prove the stored page is the bound international page, then record absent (Rule 0.8)"
+00102E,University of Wollongong,"field owner (S2-Calendar intakes, S2-Fee fees)",38,0,6,0,1,0,5,0,26,direct_view,S3-Build-Acquisition #2262 declared-view capture (caller S1-Build); view setting by its owner
+00098G,UNSW Sydney,"field owner (S2-Calendar intakes, S2-Fee fees)",27,10,0,0,0,0,2,12,3,absent_on_stored_page_unproven,"prove the stored page is the bound international page, then record absent (Rule 0.8)"
+04039H,UQ College Limited,"field owner (S2-Calendar intakes, S2-Fee fees)",1,1,0,0,0,0,0,0,0,stored_content,reader or rule row on the stored copy (no acquisition)
+02225M,USQ - Sydney Education Centre,"field owner (S2-Calendar intakes, S2-Fee fees)",6,0,0,0,0,0,3,0,3,capture_needed,S3-Build-Acquisition (no new capture under this instruction)
+00124K,Victoria University,"field owner (S2-Calendar intakes, S2-Fee fees)",24,2,0,0,0,1,12,9,0,capture_needed,S3-Build-Acquisition (no new capture under this instruction)
+02475D,Victoria University (Sydney and Brisbane),"field owner (S2-Calendar intakes, S2-Fee fees)",11,6,0,0,0,0,3,2,0,stored_content,reader or rule row on the stored copy (no acquisition)
+00917K,Western Sydney University,"field owner (S2-Calendar intakes, S2-Fee fees)",85,42,0,0,0,39,1,0,3,stored_content,reader or rule row on the stored copy (no acquisition)
