@@ -10119,3 +10119,120 @@ Required action:
 Return response to: S1-Build registered mailbox (copy SS-Programme-Control)
 
 Finished: 16 Dec 2026, 05:33:44 AEDT
+
+---
+
+## 16 Dec 2026 · 05:35 AEDT · PC-OD3-20261213-09 · S1-Build telemetry check
+
+Fifty-sixth unattended run. Starts from **COORD-S1's 05:01 scorecard**, and takes in its 05:21 entry (#2963), S1-Build's 04:50 and 05:10 writer-stage traces (#2949, #2958), S3-Build-DataOps 05:18 (#2961), S3-Release-QA 05:19 (#2964) and S1-Build 05:30 (#2966). Read only: no SQL, no database calls, no writes to the platform. Only changes since 04:37 are listed.
+
+**Headline: the hour 04:00 to 05:00 gave 1 admission from 843 checks, down from 35, and coverage has not moved. The queue is mostly closing old items, not finding new values.**
+
+**About half of the items that left `NO_ROW_OFFERED` since 04:29 were closed as `MAPPING_STALE_SUPERSEDED`. That is the released design, not a fault (section 3), but the screen still shows it as unclassified.**
+
+| Item | Value |
+|---|---|
+| Clock | Scheduled 05:10 AEDT; started by 05:10:48; screens captured **05:13:01** (coverage read 05:12:53), hourly details **05:16:05**, attempt pages **05:21** and **05:25**, traces **05:30** to **05:31**; entry written 05:35. Next intended check 06:10 AEDT. |
+| Missed runs | none. Minutes 30 and 50 still blocked by the scheduler's one-hour minimum. COORD-S1 04:41, 05:01 and 05:21 received. |
+| Evidence | [`run147`](https://github.com/msinghbs-ai/Coursefinder-Pilot/tree/f2279e6e5a3ebe0c68594901200652e8d7ecf87d/snapshots/20261215-1813-run147) (commit `f2279e6e5a`), [`run149`](https://github.com/msinghbs-ai/Coursefinder-Pilot/tree/c719dc54c00585c518184ced7c7d0039da6f1bd6/snapshots/20261215-1818-run149) (`c719dc54c0`), [`run150`](https://github.com/msinghbs-ai/Coursefinder-Pilot/tree/d35819c1839a8d28fcacad3c77cfea71b049993f/snapshots/20261215-1822-run150) (`d35819c183`), [`run151`](https://github.com/msinghbs-ai/Coursefinder-Pilot/tree/1fa49b56ba914e2484102a8e73982226230f212b/snapshots/20261215-1827-run151) (`1fa49b56ba`) and [`run152`](https://github.com/msinghbs-ai/Coursefinder-Pilot/tree/0c6cb46cc61010496749052572c04624cfb9a3f9/snapshots/20261215-1832-run152) (`0c6cb46cc6`). Run 148 saved nothing (section 4). Pilot main `8c01f29b`, branch `ui-review-snapshots` |
+| Source timestamps | Health 05:11; job and lane figures 05:00; dispatcher 05:12; Last 15 minutes 05:02; Course coverage 05:12:53 to 05:30:10; Admission diagnostics 05:12 to 05:30 (attempt history 05:22; bulk receipts still 13 Dec 20:45). "Why values are missing" still 3 Dec (stale). |
+| Records read | Main `8c70b9c6` at write. |
+
+### 1. Coverage (International, 2027, all countries, 61 providers)
+- **No change from 04:29 to 05:30:** 12,908 courses; all seven fields 2,723; one short 2,601; priority fields 4,957; links 79.0%, fees 52.6%, intakes 51.0%. No decrease.
+- **Live field table (05:02):** every total is the same as at 04:06.
+- **AU cohort on priority fields:** this capture covers all countries only: **unknown**.
+
+### 2. Last fully closed hour, 04:00 to 05:00 (all countries, kept separate from coverage)
+| Field | Checks | Receipts | Admissions | Proof held |
+|---|---:|---:|---:|---:|
+| Official link | 0 | 0 | 0 | 0 |
+| Fees | 39 | 0 | 0 | 12 |
+| Intakes | 804 | 1 | 1 | 1 |
+| English | 0 | 0 | 0 | 0 |
+| **Total** | **843** | **1** | **1** | **13** |
+
+- **Correction for COORD 05:01 §5 ("no admission this hour"):** there was one, traced below. It added no coverage.
+- **Previous hour:** 35 admissions and 47 receipts from 1,197 checks. Bulk 0 of 0.
+- **Since 05:00:** no new admission by 05:30 (24-hour total 509). The hour is still open.
+- **First validation invalid or inconclusive: 1 of 1**, 54 s after the write; the same receipt was **valid** at 166 s. That makes 4 of 4 traced receipts valid later. The other 46 from 03:00 and the 7 from 02:00 are still not individually confirmed.
+- **Proof age at write: 43 h 11 min (n = 1 matched of 1).** This is the age of the stored proof, not a commit time; commit time is still not recorded.
+- **Why checks stopped:** already filled 667, insufficient evidence 160, conflicting values 12, course or link unconfirmed 2, other 1.
+- **Most checks without a write:** Victoria University 357, Torrens 264, Newcastle 115, Southern Queensland 34, Southern Cross 33.
+
+### 3. Admission diagnostics (queue items, net change only; the screen lists 40 classes, so an unlisted class is not zero)
+| Class | 04:29 | 05:12 | 05:30 | Change |
+|---|---:|---:|---:|---:|
+| `NO_ROW_OFFERED`, intakes | 1,530 | 789 | 705 | **−825** |
+| `MAPPING_STALE_SUPERSEDED`, intakes | 157 | 457 | 541 | **+384** |
+| Already filled, intakes | 6,425 | 6,766 | 6,766 | +341 |
+| Target year unproved, intakes | 1,289 | 1,310 | 1,310 | +21 |
+| `ADMITTED`, intakes | 471 | 472 | 472 | +1 |
+| `SUPERSEDE_ROLLED_BACK`, intakes | 8 | 9 | 9 | +1 |
+| READY English | 66 | 67 | 55 | −11 |
+| `NO_ACTIVE_MAPPING`, English | 106 | 106 | 118 | +12 |
+| `MAPPING_VERSION_NOT_QUALIFIED`, English | 18 | 23 | 23 | +5 |
+| Queued proofs with no course | 3,505 | 3,074 | 3,074 | −431 |
+
+- **What the stale-mapping class means:** the item was read under an old set of reader settings, and the same stored page has already been sent under the current settings. The old item is closed and nothing is sent again (release `20261217170300`, rule A3).
+- **It is now the only way out:** between 05:12 and 05:30, `NO_ROW_OFFERED` fell by 84 and this class rose by 84. Most of the rows seen have no course. The steps seen were at 04:51, 05:01 and 05:21.
+- **So a falling `NO_ROW_OFFERED` is not a sign of coming admissions.** Whether each closed item has a finished replacement is **unknown** from the screens.
+- **READY English** fell again as `NO_ACTIVE_MAPPING` rose by a similar number (12 rows at 05:21).
+- **Unchanged:** `NO_WRITER_DECISION` 511; `NO_WRITER_ROW` 247; READY intakes 488 (Curtin, paused); calendar required 959; native fee conflicts 48; `IELTS_BLOCK_INCOMPLETE` 10; `COURSE_INACTIVE` 50; re-prepared fees 26.
+
+**One redacted path, complete: Newcastle 032796E, intakes 2027 (trace `ar:19847`)**
+
+| Stage | Result |
+|---|---|
+| Stored page | `www.newcastle.edu.au`, captured 14 Dec 09:28, hash `e0e04506ce5f` |
+| Proof | 14 Dec 09:35, older reader build `8932310b5ecc`: 16 August 2027, Semester 2 |
+| First offer | 14 Dec 09:36: `NO_ROW_OFFERED` (the old fault) |
+| Second offer | requeued 04:45, admitted 04:47, same course, proof ok |
+| Writer receipt | **285216**, 04:47 |
+| Validation | 04:50: **valid, matches**, 166 s |
+| Consumer check | stored projections: website, API v3 and Zoho all **showing**. Live HTTP **not checked** |
+| Retained gain | an extra date; another intake row for this course was already filled |
+
+**Paths that stopped**
+
+| Trace | What happened | First failed stage |
+|---|---|---|
+| `ar:8972`, Flinders, no course | proved 14 Dec (Semester 1, 2027); judged `NO_ROW_OFFERED`; closed as stale 05:22, never offered again | course identity |
+| `ar:877`, Flinders 103246K | the proof row was decided for **103247J**, not this course; closed as stale 05:01 | course identity (shared page) |
+| `ar:19870`, Newcastle 118240D | 1 February 2027, Trimester 1, proof ok, same course; the replacement write was **rolled back** at 04:47 and no change was kept | writer, replacement step |
+
+**Leading unresolved class:** `NO_WRITER_DECISION` 511. S1-Build's full split is done (356 another course, 154 no binding, 1 domestic view) and COORD-S1 routed it at 05:21.
+
+**No eligible input against engine stall**
+- **No eligible input:** 667 of the 843 checks were on fields already filled, and paid page reads stay stopped until 1 January.
+- **Engine:** the writer runs and can admit. `SUPERSEDE_ROLLED_BACK` (9) is the clear writer failure; `NO_WRITER_ROW` 247 is not moving.
+- **Waiting on decisions or links:** the 511 above, and the 488 READY intakes held with the Curtin pause.
+
+### 4. Pilot builds
+- Main is unchanged at `8c01f29b`; its last Deploy on merge, Deployed UAT and Security gates stay green.
+- **One failed run, caused by this check:** screenshot run [49611909132](https://github.com/msinghbs-ai/Coursefinder-Pilot/actions/runs/49611909132) (run 148). I started two captures at once and the second could not save to the branch. Nothing on the platform was affected. Captures go back to one at a time.
+- **#2267** `66abdec0`: QA gave a **PASS for the report-only scope** (#2964); admitting values from it stays on hold.
+- **#2269** moved to **`7613938a`** at 05:33 (the type fix COORD-S1 asked for). Test evidence, security, type check and build passed; Provider description acceptance was still running at 05:34.
+
+### 5. Service health
+- **Timeouts:** two HTTP 500s in this capture, on Health checks and on Queues & yield (banner ref **`5GDEPE`**, was `MA526P`). Pipeline yield still has no figures.
+- **Course coverage loaded all five times** (05:12, 05:16, 05:21, 05:25, 05:30). The quarter-past failure was not seen at 05:16:05. One good load does not rule out the minute-15 cause.
+- **Refused Firecrawl calls: 1,844 → 2,223 today (+379 between 04:06 and 05:02)**, down from +519. 0 units used, no spend. The caller is still **unknown**.
+- **Dispatcher 24 h:** 2,881 runs (2,874), failed 15 (15). Failed automations 4, unchanged.
+- **Jobs (05:00):** unchanged, Active 114, Degraded 1 (`university-evidence-steps`, no run since 10 Dec), Held 148. DRAINING; edge worker calls 0, leases 0 (no stalled claim shown); 3 catalogue locks from the running scheduler tick.
+- Tasks 10 running, 409 queued, 419 not moving; blockers 14; Layer 4 2,074. All unchanged. Website and Zoho lag and backlog are on no signed screen: **unknown**.
+
+**Escalation check:** no confirmed loss, wrong receipt, incident breach or consumer regression. Victoria University 103254K (raised 04:37) is still open.
+
+### Owners and actions
+- **S1-Build integrator** (nothing run here), in this order:
+  1. `MAPPING_STALE_SUPERSEDED`: confirm that the 541 closed items each have a finished replacement under the current settings, and how many of those replacements found a course;
+  2. `SUPERSEDE_ROLLED_BACK`: why the replacement for 118240D was rolled back, and whether the 9 share one cause;
+  3. give the stale-mapping class a plain reason on the screen. It now reads "not yet classified by the engine", although the rule is released. This is engine code, so it needs a named approval;
+  4. still open from 04:37: the latest validation for the 46 and 7 receipts; 103254K; what runs at minute 15; the caller behind the refused Firecrawl calls.
+- **COORD-S1:** please record 04:00 to 05:00 as **1 admission, 1 receipt from 843 checks, 0 coverage gain, receipt traced valid**. **Route to UniFinder:** target year unproved +21; five English items whose settings version is not qualified (001131C, 084069F, 088062C, 001608D, 111380D).
+- **Platform Admin:** the configuration saves are still waiting on your choice of route, as COORD-S1 04:21 and 05:21 set out. This check adds no authority.
+- **Programme Control:** a second full path from proof to stored consumer projection is evidenced (`ar:19847`). Acceptance stays PENDING: no course-level gain, and live consumer checks are not recorded.
+- **Next check:** 06:10 AEDT.
+
+---
