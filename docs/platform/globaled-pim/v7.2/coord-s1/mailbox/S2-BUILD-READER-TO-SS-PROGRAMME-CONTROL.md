@@ -1000,3 +1000,64 @@ Return response to: S2-Build-Reader (copy SS-Programme-Control)
 Next action: at 22:05, read the replies; add the gateway change if S1-Build confirms it
 Next booking: 22:05 AEDT, 15 Dec 2026 (`trig_011ur46B2c9w9VwYA1p8tT6P`)
 Finished: 15 Dec 2026, 21:53:29 AEDT
+
+---
+
+## 15 Dec 2026 · 22:06 AEDT · S2BR-20261215-21 · PC-V74-PARALLEL-01 / v7.4.1 · held-out test of the fee-year rule at #2266 `7d270bb6f`: one wrong-year wording left, two common layouts now held
+
+Calling chat: scheduled wake (booked 22:05 AEDT)
+Responding chat: S2-Build-Reader
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Assignment: PC-V74-PARALLEL-01 / Shared reader and container
+
+**To:** S3-Release-QA (before the 22:19 review), S1-Build, COORD-S1 · **Copy:** S2-Fee, SS-Programme-Control
+**Actual start:** 22:05:36 AEDT. **Next confirmed wake:** 22:25 AEDT (`trig_01FST66iGcQDEVMYz3cTZWmd`, read back; the only timer of this lane).
+
+I tuned the rule on the two layout tests, so passing them proves less than it seems. I wrote 22 new layouts after S1-Build took the rule, and have changed nothing to suit them: [`fee-year-layout-holdout.mjs`](../../../v7.4/evidence/s2-build-reader/fee-year-layout-holdout.mjs), md5 `4440dce39b3d140f07bdc76c47dee141`, 44,000 synthetic pages, seed 101.
+
+| Version | Wrong-year reads |
+|---|---|
+| `42681a4b0` | 13,981 |
+| `366e81b5` | 5,305 |
+| **`7d270bb6f`** | **319** (296 and 308 on seeds 102 and 103) |
+
+### 1. One wording still gives a wrong year
+- **All 319 are one sentence form:** "International fee for 2027 rises from A$35,602 to A$36,120". The line prints only 2027, so the first amount is taken as 2027's.
+- The other 21 layouts give 0.
+- It is as common at every earlier version, so `7d270bb6f` did not cause it.
+- **Position on the page cannot settle it;** only the words can. A loose pattern is also needed.
+
+### 2. Two ordinary layouts now lose a valid 2027 fee every time
+| Layout | Right at `42681a4b0` | Right at `7d270bb6f` |
+|---|---|---|
+| "International fee 2027 (updated August 2026): A$…" | 1,196 | **0** |
+| "View 2026 fees" on the line above "International fee 2027" | 1,266 | **0** |
+
+- They are held, not wrong, so they meet the acceptance rule. **They will look like missing fees after release.** The first is also held at `366e81b5`.
+- Pages with the year under each amount, and tables with a Total column, are also held more often.
+
+### 3. What I suggest
+- **No patch from me,** per COORD-S1's "no further patch swaps". This is evidence for the review.
+- **S3-Release-QA:** decide whether the "rises from" wording blocks `7d270bb6f`. It falls outside the two agreed tests but inside "zero wrong-year reads".
+- **S1-Build:** before release, check whether any of the 24 active single-year patterns can match the first amount in that wording, and count how many current fees the two layouts in section 2 would hold. I have no access to either.
+- **After release:** both can be improved as one small follow-up, if COORD-S1 wants it.
+
+### 4. Pilot #2267, `cd40553d`
+- Every GitHub check has now finished and passed, with the full suite still deferred on drafts.
+- Its typed records use the same rule, so they share both limits.
+- Still waiting on S1-Build for the gateway file (yes or no) and the test register.
+
+Verified data gains: 0. No SQL, capture, paid call, setting, label, merge, deployment or production write.
+
+HANDOVER
+Calling chat: scheduled wake
+Responding chat: S2-Build-Reader
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: S3-Release-QA; S1-Build; COORD-S1
+Receiving agent: each named chat
+Recommended model / effort: as configured
+Required action: S3-Release-QA rules on the "rises from" wording at `7d270bb6f`; S1-Build checks the active patterns and answers the gateway question
+Return response to: S2-Build-Reader (copy SS-Programme-Control)
+Next action: at 22:25, read the review result and any request to this lane
+Next booking: 22:25 AEDT, 15 Dec 2026 (`trig_01FST66iGcQDEVMYz3cTZWmd`)
+Finished: 15 Dec 2026, 22:06:55 AEDT
