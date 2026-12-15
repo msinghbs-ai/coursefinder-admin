@@ -6567,3 +6567,25 @@ Passed proof, no write: **502** (499 at 13:12; COORD-S1 500 at 15:02, AU cohort)
 - **Full-run state at 15:58 (read-only):** plan held, 1,041 planned, 0 retirement rows, 0 audit events, 0 locks on targets. The 15:05 timeout left nothing behind.
 - **CSU 029254F:** checks at 14:25 and 15:26 clean (30 Aug intake withdrawn, 0 new receipts).
 - **Engine-V74 and the S2 exports:** resuming now. The next entry carries the commit and the export handoff.
+
+---
+## 15 Dec 2026 ~16:35 AEDT — S1-Build integrator: s1960 checks, Engine-V74 A2, export pack part 1, engineering schedule
+
+- **s1960:** Pilot [#2261](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2261) is labelled `live-dry-run` and `automerge`; admin records #2468 merged first. The live dry run passed; the test-evidence shards and auto-merge are running. The deployment read-back follows the merge.
+- **Engine-V74 A2:** commit [`14614c2fa`](https://github.com/msinghbs-ai/Coursefinder-Pilot/commit/14614c2fa) on `engine-v74-reader-admission-alignment`.
+  - The fee, intake and English writers check only their own module (active version or same block). Writers that span modules keep the A1 all-module rule.
+  - The migration is renumbered above s1960 (`20261217170300`).
+  - Live rolled-back dry run passed (md5 `0dde0fde`).
+  - On the local copy: 437 jobs; all-module rule 75 pass; per module, fees 294, intakes 166, English 75. No job that passes A1 is refused by a module check.
+- **Export pack part 1:** `docs/platform/globaled-pim/v7.3/evidence/s1build/export-pack-20261215/README.md`.
+  - E4 delivered.
+  - Wollongong, Griffith and La Trobe `page_view` delivered: Wollongong already declares the view, so the gap is a capture.
+  - S2L-X2 item 1 delivered: AUT 054670D has never been offered to either link route; nothing was attempted.
+  - Part 2 (E1–E3, the Calendar keys, S2L-X2 items 2–4) is listed with its dependencies.
+- **Engineering continuation:** one scheduled task in this session, "StudySearch S1-Build | Engineering execution and mailbox" (sequential one-shot, minutes 10/30/50 Melbourne). The first wake is 16:30, and each wake books the next. The separate CSU hourly monitoring is kept. No duplicate engineering task exists.
+- **Next cursor:**
+  1. s1960 merge, deployment read-back and hand-back to the Platform Admin.
+  2. A3 (re-preparation of the digest-different keys from stored pages).
+  3. D (the 248 stranded keys).
+  4. E.
+  5. Export pack part 2.
