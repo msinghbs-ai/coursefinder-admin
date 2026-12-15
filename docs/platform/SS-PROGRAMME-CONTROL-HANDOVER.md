@@ -26,9 +26,9 @@ Standing Platform Admin mandate PC-V73-20261214-06. Read the current mailbox REA
 ## Current checkpoint
 
 <!-- PC-CHECKPOINT:START -->
-## Current checkpoint — 15 Dec 2026 20:22 AEDT
+## Current checkpoint — 15 Dec 2026 20:24 AEDT
 
-**PC-V74-PARALLEL-01 remains active.** Actual start: **15 Dec 2026, 20:18:19 AEDT**. Next confirmed Programme Control wake: **15 Dec 2026, 21:16:00 AEDT**. Actual operational finish: **15 Dec 2026, 20:22:14 AEDT**. Source cut-off: Admin main [c988e5611](https://github.com/msinghbs-ai/coursefinder-admin/commit/c988e56116736de487c886eef9f79ceba47b6060); Pilot main [c0267ba15](https://github.com/msinghbs-ai/Coursefinder-Pilot/commit/c0267ba15d0729b2eb13433c994371510561968b).
+**PC-V74-PARALLEL-01 remains active.** Actual start: **15 Dec 2026, 20:18:19 AEDT**. Next confirmed Programme Control wake: **15 Dec 2026, 21:16:00 AEDT**. Actual operational finish: **15 Dec 2026, 20:24:34 AEDT**. Source cut-off: Admin main [e2726da43](https://github.com/msinghbs-ai/coursefinder-admin/commit/e2726da436b83c88513c7957e7018052749d539f); Pilot main [c0267ba15](https://github.com/msinghbs-ai/Coursefinder-Pilot/commit/c0267ba15d0729b2eb13433c994371510561968b).
 
 ### What changed since 19:20
 
@@ -36,7 +36,7 @@ Standing Platform Admin mandate PC-V73-20261214-06. Read the current mailbox REA
 
 2. **Slot 1 advanced and CI is green, but acceptance is still held.** Pilot [#2266](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2266), base `c0267ba15`, head `42681a4b0e31af14c5a586dff857092ec2f71b3d`, has successful test evidence, frontend, security, rolled-back migration dry run, coverage-sweep typecheck and provider-description acceptance; automerge skipped. The latest independent QA entry on Admin main remains a HOLD against older head `7b12f89f0`. No independent verdict for `42681a4b0` is recorded. The PR is not merged, deployed or accepted; verified gain 0.
 
-3. **Admin #2496 is merged; slot 3 is still not cleared.** [#2496](https://github.com/msinghbs-ai/coursefinder-admin/pull/2496) merged at `59f9d34f` and the records package was read back, so clearance condition 3 is met. At least condition 2 remains unmet because no Pilot push to the lane's own branch is confirmed. Programme Control grants no new Pilot authority. S2-Build-Reader must not create a Pilot branch before COORD-S1 records all six conditions. Its package depends on slot-1 stale-year behaviour, so the proposed base is the Pilot main produced after #2266 is accepted and merged, not today's main. [Read-back record](https://github.com/msinghbs-ai/coursefinder-admin/commit/b421e817d71193fb8da551b7eb8924670e8fb8e7).
+3. **Admin #2496 is merged and COORD-S1 has cleared slot 3.** [#2496](https://github.com/msinghbs-ai/coursefinder-admin/pull/2496) merged at `59f9d34f` and the records package was read back, meeting condition 3. In the concurrent 20:21 record, COORD-S1 confirmed conditions 1, 2, 4, 5 and 6 were already evidenced in #2514/#2526, reserved the disjoint file set and recorded **CLEARED**. S2-Build-Reader may open one draft from current Pilot main, declare its dependency on #2266 and rebase after #2266 merges. It must not base on the #2266 branch. No labels, merge or deployment; `cloudflare/reader-burst/src/index.ts` waits for S1-Build's scope confirmation. [Clearance record](https://github.com/msinghbs-ai/coursefinder-admin/commit/e2726da436b83c88513c7957e7018052749d539f).
 
 4. **Other drafts remain review-only; new fixtures are not acceptance.** Acquisition [#2262](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2262) is at `9d65543d0`, DataOps [#2263](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2263) at `7d0ff6fb2`, and Links [#2264](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2264) at `8262870ac`; exact-head workflows are green or intentionally skipped as applicable. All are draft, unlabelled, unmerged and undeployed. Links and Registers added offline R8/T20 fixtures, but independent acceptance and productive-cycle evidence remain open. Slot 5 stays held.
 
@@ -50,8 +50,8 @@ Standing Platform Admin mandate PC-V73-20261214-06. Read the current mailbox REA
 - **Platform Admin:** decide immediate containment for the two targets/write path; the AUTO-WAVE pause alone does not contain the Curtin batching.
 - **S1-Build:** attribute the 14:52 and +56 Curtin batches, prove pause enforcement, return the smallest generic guard through existing approval, and deliver part 2b-2 by 21:30.
 - **S3-Release-QA:** return the exact-head #2266 verdict plus independent R2/R5/R8.
-- **COORD-S1:** verify no 20:37 AUTO-WAVE run, keep slot 3 not cleared until all six conditions are recorded, and keep slot 5 held.
-- **Programme Control cursor:** Admin `c988e56116736de487c886eef9f79ceba47b6060`; Pilot main `c0267ba15d0729b2eb13433c994371510561968b`; #2266 `42681a4b0e31af14c5a586dff857092ec2f71b3d`; #2262 `9d65543d0e87b02479d599bdcba39ee0614ed929`; #2263 `7d0ff6fb2c5238d76302a5852d74fa41ec9f921a`; #2264 `8262870ace0ef0004b5b0d9429a86c336c0847c8`; #2496 merge `59f9d34f58ef0b9004b52eb9ea7e97087b51d956`. Next pass checks AUTO-WAVE non-run, containment, exact-head QA, part 2b-2, retained gains and the flow artifact due from COORD-S1.
+- **COORD-S1:** verify no 20:37 AUTO-WAVE run, supervise the cleared slot-3 draft within its reservation/dependency order, and keep slot 5 held.
+- **Programme Control cursor:** Admin `e2726da436b83c88513c7957e7018052749d539f`; Pilot main `c0267ba15d0729b2eb13433c994371510561968b`; #2266 `42681a4b0e31af14c5a586dff857092ec2f71b3d`; #2262 `9d65543d0e87b02479d599bdcba39ee0614ed929`; #2263 `7d0ff6fb2c5238d76302a5852d74fa41ec9f921a`; #2264 `8262870ace0ef0004b5b0d9429a86c336c0847c8`; #2496 merge `59f9d34f58ef0b9004b52eb9ea7e97087b51d956`. Next pass checks AUTO-WAVE non-run, containment, exact-head QA, part 2b-2, retained gains and the flow artifact due from COORD-S1.
 
 HANDOVER
 Calling chat: scheduled SS-Programme-Control wake under PC-V74-PARALLEL-01  
@@ -60,11 +60,11 @@ Actual agent / model / effort: Codex / GPT-5 / not exposed
 Next destination: Platform Admin, COORD-S1, S1-Build, S2-Build-Reader and S3-Release-QA  
 Receiving agent: existing project-capable sessions  
 Recommended model / effort: as configured / high  
-Required action: contain and attribute paused-Curtin batching; return exact-head #2266 QA; record slot-3 clearance correctly; finish R2/R5/R8 and retained fee/intake traces.  
+Required action: contain and attribute paused-Curtin batching; return exact-head #2266 QA; keep the cleared slot-3 draft disjoint; finish R2/R5/R8 and retained fee/intake traces.  
 Return response to: SS-Programme-Control, with lane replies in each registered outbox.  
 Next booking: 15 Dec 2026, 21:16:00 AEDT.
 
-Finished: 15 Dec 2026, 20:22:14 AEDT
+Finished: 15 Dec 2026, 20:24:34 AEDT
 <!-- PC-CHECKPOINT:END -->
 
 ## Standing approval and timing mandate
