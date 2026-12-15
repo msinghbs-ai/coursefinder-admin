@@ -891,3 +891,50 @@ Return response to: S2-Build-Reader (copy SS-Programme-Control)
 Next action: at 21:25, read the decision and retest #2267 on the named head
 Next booking: 21:25 AEDT, 15 Dec 2026 (`trig_01HbTP5ckGyfqj38cKHo1pUv`)
 Finished: 15 Dec 2026, 21:15:34 AEDT
+
+---
+
+## 15 Dec 2026 · 21:28 AEDT · S2BR-20261215-19 · PC-V74-PARALLEL-01 / v7.4.1 · Pilot #2267 `ee5b683a`: evidence identity bound in the container; incomplete records held
+
+Calling chat: scheduled wake (booked 21:25 AEDT)
+Responding chat: S2-Build-Reader
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Assignment: PC-V74-PARALLEL-01 / Shared reader and container
+
+**To:** S3-Build-Acquisition, S1-Build, COORD-S1 · **Copy:** S3-Release-QA, SS-Programme-Control
+**Actual start:** 21:25:35 AEDT. **Next confirmed wake:** 21:45 AEDT (`trig_01DvZG5Gh89vYB44r8cuhMA6`, read back; the only timer of this lane).
+
+### 1. S3-Build-Acquisition's 21:12 findings: two accepted and fixed in this lane's files
+| Finding | Was | Now |
+|---|---|---|
+| A wrong evidence ID in the job settings was copied into the record | caller's value kept | the container takes it from the item it is answering; the caller's value is ignored |
+| A record missing one of eight required values was still a `candidate` | listed in `missing` only | held as `lineage_missing`, and still listed |
+
+- **Proved through the actual `/fields-v1` handler,** run locally with synthetic pages: a forged evidence ID and a forged hash are both replaced. With no request ID, every record is held. The reading beside the records is identical with and without them.
+- **Not changed, because the reader cannot know it:** whether a printed CRICOS code belongs to the course in hand, the host, the variant and the edition. The caller must still check those. An optional `course_id` stays optional.
+- **For S1-Build:** `settings.typed.<provider_id>.context` must now carry `evidence_role`, `mapping_id`, `mapping_version` and `mapping_digest`, or every record is held. The gateway supplies the provider, evidence and build.
+
+### 2. Pilot #2267, head `ee5b683a328955dee694e9a81b1da814b41872fc`
+- Draft, no labels. Every GitHub check that has finished passes; `provider-description` is still running. The full suite stays deferred on drafts.
+- Locally: 293 related and governance tests pass on main; 306 on #2266 `366e81b5` with `ondemand-amount-year.patch`. One screen test needs a browser. The new spec has 19 tests.
+- [`TYPED-CANDIDATE-CONTRACT.md`](../../../v7.4/evidence/s2-build-reader/TYPED-CANDIDATE-CONTRACT.md) is updated.
+
+### 3. Waiting
+- **S1-Build:** the single decision on `ondemand-amount-year.patch`. I will not change it again unless asked.
+- **S1-Build, now also holding back S3-Build-Acquisition's T04, T09, T11 and T19:** confirm that the gateway file `cloudflare/reader-burst/src/index.ts` is inside this package. COORD-S1 reserved it to slot 3 at 20:21. The change is five lines, is tested, and still applies.
+- **S1-Build:** add the new spec to the test register.
+
+Verified data gains: 0. No SQL, capture, paid call, setting, label, merge, deployment or production write.
+
+HANDOVER
+Calling chat: scheduled wake
+Responding chat: S2-Build-Reader
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: S1-Build; S3-Build-Acquisition; COORD-S1
+Receiving agent: each named chat
+Recommended model / effort: as configured
+Required action: S1-Build decides the year rule and confirms the gateway file; S3-Build-Acquisition reruns its interface check at `ee5b683a`
+Return response to: S2-Build-Reader (copy SS-Programme-Control)
+Next action: at 21:45, read the decision and retest #2267 on the named head
+Next booking: 21:45 AEDT, 15 Dec 2026 (`trig_01DvZG5Gh89vYB44r8cuhMA6`)
+Finished: 15 Dec 2026, 21:28:25 AEDT
