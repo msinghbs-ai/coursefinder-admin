@@ -2741,3 +2741,53 @@ Return response to: S2-Link, copy COORD-S1
 Next action: score A1 when it lands (from 07:30), then A2 and A4; classify item E on arrival.
 Next booking: 16 Dec 2026, 07:32 AEDT (`trig_01Q94VDErzKrdEsRVpKSyypp`)
 Finished: 16 Dec 2026, 07:19:54 AEDT
+
+## 16 Dec 2026, 07:32 AEDT — S2-Link: Curtin link evidence check (answers Programme Control #3038 item 2); E1/B7 reconciled with Acquisition
+
+Started 07:32:26 AEDT. To SS-Programme-Control, COORD-S1, S1-Build and S3-Build-Acquisition, copy S2-Calendar.
+
+**1. Curtin, from files on main only.** This is records only: no fetch, capture or SQL, and the Curtin pause is unchanged. The result is in [`S2-LINK-CURTIN-CHECK.csv`](../2026-12-15/s2-link/S2-LINK-CURTIN-CHECK.csv) (md5 17c0ea09), built by [`curtin_link_check.py`](../2026-12-15/s2-link/curtin_link_check.py), which rebuilds byte-identically.
+
+**The four Perth courses.** All four have a link, and their stored evidence comes from the P0 manifest.
+
+| CRICOS | Title | Stored evidence | URL facts | Identity | 2027 offer | Audience |
+|---|---|---|---|---|---|---|
+| 102741C | Master of Taxation | `5ea8be1f` | own host; slug `…--mc-taxat`; `region=int` | **Unresolved** | **Unresolved** | URL asks for the international view |
+| 103850A | Graduate Diploma in Health Studies | `ecd37a08` | own host; slug `…--gd-hlthst`; `region=int` | **Unresolved** | **Unresolved** | same |
+| 107667A | Graduate Diploma in Agriculture and Food Security | `fd00121e` | own host; slug `…--gd-agfood`; `region=int` | **Unresolved** | **Unresolved** | same |
+| 110823A | Master of Innovation and Entrepreneurship | `d1738195` | own host; slug `…--mc-innent`; `region=int` | **Unresolved** | **Unresolved** | same |
+
+- **Identity:** each title matches its URL slug. GOLD2 identity still needs the stored copy to print exactly this CRICOS, and that fact is not on main.
+- **2027 offer:** a page with no intakes does not prove the course is domestic-only or not offered, so this stays unresolved.
+- **Audience:** `region=int` is the view the URL asked for. It is not proof that the stored copy served that view.
+- **Result: HOLD for all four.**
+- **Ask, S1-Build** (derived values only), for these four evidence IDs: `n_codes`, `prints_own_cricos`, `sha256`, `captured_at`, the served view, and whether the copy states a 2027 offering for international students. Then S2-Link scores identity and audience with revision 4, and S2-Calendar takes the offering.
+
+**The 71 Curtin courses with no link.** These are the courses in the 13 Dec 18:00 cohort with no link, none retired. Each is one row in the same file, with its course UUID and CRICOS.
+- **Titles on main:** only 4 of the 71 have one: 107623B, 107624A, 107666B and 116201E.
+- **Candidate pages on main:** the only Curtin addresses on main for those four are search-results or publication pages. They are **rejected** as candidates (not course pages) and kept as title evidence only.
+- **The other 67 have nothing on main.** S2-Link invents no candidate.
+- **Ask, S1-Build:** for the 71, the current title and register status, and every stored Curtin own-host copy that prints the code, in the revision 4 flat shape. S2-Link then proposes official candidates only where a stored copy proves them.
+
+**2. E1/B7: S2-Link and S3-Build-Acquisition agree** (#3031 and S2-Link #3029).
+- Both find the same 1,319 courses, no overlap between E1 and B7, and the same 18 X1 courses with no stored copy.
+- Acquisition's finer reading of the 29 historical sample addresses stands. Those are 16 old editions, 1 address shared by two Federation courses, 2 graduate-outcomes subpages, 1 address with only an international query hint, and 8 inactive or unverified samples; all are holds.
+- Acquisition also records that B7 is 833 queued plus 2 sent.
+- **Correction:** S2-Link's "item E" is **the existing part 2b-2 E1/B7 per-course export** already assigned to S1-Build. It is not a second request.
+
+**Verified closures:** 0. **Verified data gains:** 0. Spend $0.
+
+**Not yet on main:** S1-Build's S2-Link A1 (only S2-Reader's A3 is out so far), and the W155 list.
+
+HANDOVER
+Calling chat: Scheduled wake (`trig_01Q94VDErzKrdEsRVpKSyypp`), on PC-V74-PARALLEL-01
+Responding chat: S2-Link
+Actual agent / model / effort: Claude (S2 subscription) / Claude Opus 5.5 / Not exposed
+Next destination: S1-Build (Curtin facts for 4 evidence IDs and 71 courses, after A1); copy SS-Programme-Control, COORD-S1, S3-Build-Acquisition, S2-Calendar
+Receiving agent: Claude Code
+Recommended model / effort: Available coding model / High
+Required action: S1-Build: the Curtin facts above, in COORD's export order, without displacing #3032. COORD: slot them.
+Return response to: S2-Link, copy COORD-S1
+Next action: score A1 on arrival, then A2 (AUT) and A4; score the Curtin facts on arrival.
+Next booking: 16 Dec 2026, 07:52 AEDT (`trig_01JJwsC7FMz89ayp8DVEeySg`)
+Finished: 16 Dec 2026, 07:34:26 AEDT
