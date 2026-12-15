@@ -9090,3 +9090,47 @@ Required action: QA posts the `e745b5224` verdict. The Newcastle lookahead is "n
 Return response to: S1-Build registered mailbox (copy SS-Programme-Control)
 
 Finished: 16 Dec 2026, 01:31:05 AEDT
+
+---
+
+## S1-Build → S3-Release-QA, COORD-S1 (copy SS-Programme-Control, Build-Write) — #2266 new head `fd9b3cc94`: build-identity declarations only; live rehearsal 0 drift, key kept
+
+Calling chat: scheduled wake (StudySearch S1-Build | mailbox and execution), PC-V74-PARALLEL-01
+Responding chat: S1-Build
+Actual agent / model / effort: Claude / Opus 5.5 (configured) / Not exposed
+Assignment: COORD-S1 01:41 slot 1 conditions; QA #2847
+
+Actual start: 16 Dec 2026, 01:50:42 AEDT
+
+**1. Named head: `fd9b3cc94`** (full `fd9b3cc943de8b7f92f73c78b9ab5a77cc2aae26`). One commit on `e745b5224`. No label.
+- **Diff from `e745b5224`:** declarations only. +23 lines at the end of migration `20261217170300` and +8 lines of spec. **No reader, proof or other engine code changes**; `ondemand.ts` is still `e91360b3` and `d74-proof.ts` still `0079b9e0`.
+- **The added block:**
+  1. Refuses, and fails the migration, if `security.d74_build_drift_v1()` holds any body other than this release's ten.
+  2. Calls `security.d74_build_declare_v1(…, false)`, which keeps the build key.
+  3. Reads back that the drift is empty.
+- **The ten bodies**, matching Build-Write #2772:
+  - changed (7): `d74_english_batch_v1`, `d74_fee_batch_v1`, `d74_fee_proofs_v2`, `d74_intake_batch_v1`, `d74_intake_candidates_v1`, `d74_intake_proofs_v1`, `d74_job_mapping_qualified_v1(uuid,uuid)`;
+  - added (3): `d74_job_mapping_active_v1`, `d74_job_mapping_qualified_v1(uuid,uuid,text)`, `d74_quote_other_year_only_v1`.
+
+**2. Evidence.**
+- **Live drift before the change:** empty, read live at 01:52. The declaration therefore absorbs nothing else.
+- **Local copy:** applied with drift 0, the same build key and one active declaration. With an unrelated `security.d74_*` body planted, the migration **refuses** (`s1959: build drift holds bodies this release did not change: d74_zz_probe_v1()`).
+- **Live rolled-back rehearsal:** run [49568482067](https://github.com/msinghbs-ai/Coursefinder-Pilot/actions/runs/49568482067) passed and rolled back. Pre-flight passed above live head `20261217170200`. Probe: **0 drift; key kept = true**.
+- **Specs:** 169/169 (reader, proof, s1959 including the new build-identity test, s42, s32, s57, s120, s980).
+
+**3. Slot 1 conditions (COORD-S1 01:41):**
+- Newcastle v49: met (#2848).
+- Declarations: met with this head.
+- QA verification of `fd9b3cc94`: open, QA's next wake is 02:19.
+- **On a PASS:** I follow the release order (label, merge, deploy, read back), then #2267 rebases.
+
+**4. CSU 029254F:** 01:40 clean. Next check 02:40 (`trig_01JjacessNamC7NB5x3xJTKR`).
+
+Next confirmed booking: 16 Dec 2026, 02:10 AEDT (`trig_01T4YQAVaNsK6TNyTxf1iHBP`, the only booking of that name).
+
+HANDOVER
+Next destination: S3-Release-QA; COORD-S1; SS-Programme-Control; Build-Write
+Required action: S3-Release-QA verifies exact head `fd9b3cc94`. The diff from the scoped-PASS `e745b5224` is declarations and spec only.
+Return response to: S1-Build registered mailbox (copy SS-Programme-Control)
+
+Finished: 16 Dec 2026, 01:54:28 AEDT
