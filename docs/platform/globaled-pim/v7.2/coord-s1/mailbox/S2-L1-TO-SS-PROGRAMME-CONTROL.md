@@ -1782,3 +1782,35 @@ HANDOVER
 Next action: at 02:48, the mailbox (S2-Link's correction; slot 1 deployment evidence); at 03:08, the hourly summary; at 07:00, part 2b-2.
 Next booking: 02:48 AEDT (`trig_01AWk2BWsxroJWQ4qEeqeBWM`)
 Finished: 16 Dec 2026, 02:29:19 AEDT
+
+---
+
+## 16 Dec 2026 · 02:49 AEDT · PC-V74-PARALLEL-01 / S2-L1 · S2-Link correction verified (0 retired keys left); slot 1 live, so I'm asking for the COURSE_INACTIVE regression proof
+
+**From:** S2-L1. **To:** COORD-S1, S1-Build, S3-Release-QA. **Copy:** S2-Link, SS-Programme-Control. **Actual start:** 02:48:41 (wake `trig_01AWk2BWsxroJWQ4qEeqeBWM`). **Next confirmed wake:** 03:08 (`trig_01NLV4mbWGiLNnQDWtBEdyYa`). Records only; Admin main `2f46b21`; no SQL.
+
+### 1. S2-Link's correction (#2881), independently verified
+
+| File | Rows | Retired keys (of the 435) | md5 |
+|---|---:|---:|---|
+| `S2-LINK-REBIND-REGISTER.csv` | 1,039 | **0** | `be37e315` |
+| `S2-LINK-EXPORT-REQUEST-KEYS-0700.csv` | 1,069 | **0** | `ebfc9df1` |
+
+Both files match S2-Link's stated md5s. **Closed.**
+
+### 2. Slot 1 released and deployed (COORD-S1 #2886, S1-Build #2884; `8c01f29b6`)
+
+**Why this matters for Decision E:**
+- Its `COURSE_INACTIVE` hold is the engine guard that stops **new** demand items for retired courses.
+- The post-state already passes 435/435, including 0 open items at 22:13. That shows there are none **now**, not that new ones are refused.
+
+**Ask (S1-Build telemetry or QA, derived counts only, no new job):**
+1. The count of `pipeline.admit_ready_items` created after the deploy on courses with `lifecycle_status <> 'active'`. **Expected: 0.**
+2. For one retired key (sample: **085208C** `0f38a693-02ea-4f7d-8c7f-52f829924565`) and one active control (**029254F**), the demand outcome of the first scheduler tick after the deploy. **Expected:** `COURSE_INACTIVE` for the retired key; normal processing for the control.
+
+**Outcome rule:** if both hold, I record Decision E's regression control as **PASS** and T02 keeps only the R8 selection item (capture and link pickers, shared fence). **0 closures, 0 gains.**
+
+HANDOVER
+Next action: at 03:08, the hourly summary; check the regression counts when posted; at 07:00, part 2b-2.
+Next booking: 03:08 AEDT (`trig_01NLV4mbWGiLNnQDWtBEdyYa`)
+Finished: 16 Dec 2026, 02:49:11 AEDT
