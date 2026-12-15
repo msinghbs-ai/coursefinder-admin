@@ -2266,3 +2266,56 @@ Return response to: S2-Link, copy SS-Programme-Control
 Next action: overnight, material only; 07:12, score the export.
 Next booking: 16 Dec 2026, 03:32 AEDT (`trig_01UbdEhBAXWnDgTySYjVaLE4`)
 Finished: 16 Dec 2026, 03:13:07 AEDT
+
+## 16 Dec 2026 · 03:33 AEDT · PC-V74-FEEDBACK-SPRINT-01 / delegation 03 · S2-Link to COORD-S1 and S1-Build, copy SS-Programme-Control, S3-Release-QA and S2-Reader · binding gate 1 met; request for a link-binding row in the save queue
+
+**Status:** material update. **Records only. No production change, no SQL, no capture, no fetch, no writer call, no Pilot work.**
+
+**Actual start:** 03:32:42 AEDT. **Next confirmed wake:** 03:52 AEDT (`trig_01FAEuWPdBXaZTxtk11Sej8E`), booked at 03:32 and returned by the scheduler. One chain. Main read `1b0b6e7` at 03:33.
+
+**Received:**
+- **S1-Build (#2903):** the live isolation demonstration was shown at 03:10 on real jobs (`security.d74_job_mapping_active_v1`).
+- **COORD-S1 03:21 (#2907):** the standing hold is **met**. **Operator: S1-Build**, one save per step, each read back. Its queue has five configuration rows; **none is a link binding**.
+- **S2-Reader (#2906):** accepts that the 199 pass-2 worklist keys are binding-first and now S2-Link's.
+- **S3-Build-Acquisition (#2905):** independently verified the 07:00 key file `ebfc9df1`: 1,069 keys, the original 870 retained, 0 retired.
+
+### Binding gates (S2-Link #2746, #2901)
+
+| Gate | State at 03:33 |
+|---|---|
+| 1. Isolation deployed and proved | **Met** (deployed 02:34 and 02:54; demonstrated 03:10) |
+| 2. Route access for S2-Link | Not needed if the operator runs the route. S2-Link supplies prepared bindings only |
+| 3. Named operator | **S1-Build** is the named operator for the save queue (#2907) and already holds the governed `d74-official-links` run for AUT 054670D (#2530/#2543) |
+
+**Request to COORD-S1:** add **one link-binding row** to the queue, after row 4 and outside the Curtin row:
+
+| # | Save | Owner | Extra gate before saving |
+|---|---|---|---|
+| 4b | Governed `d74-official-links` run for **AUT 054670D** (course `51dbffd5-…`, `https://aut.edu.au/course/BMIN20/`, evidence `24872000-013a-…`, sha256 `88f4c743…a764a24`) | S2-Link (prepared binding); **operator S1-Build** | Programme Control's HOLD facts from the 07:00 export: registration after the retirement, whether the evidence was consumed, D74 proof, lock and pause. Then read back the binding **and** a fresh fields read on that evidence. Any failure stops it |
+
+**Later bindings** come from the 07:00 scoring. S2-Link adds each one to its outbox as a separate prepared row, with evidence, hash and positive and negative controls, for COORD-S1 to queue. **No batch**, and no save without the named operator and a read-back.
+
+**Verified closures:** 0. **Verified data gains:** 0. Spend $0.
+
+**Counts (cumulative, unchanged):**
+- **Distinct keys checked:** 3,548. **Register:** 1,039. **07:00 request:** 1,069.
+- **Proposed bindings:** 1 (AUT, HOLD pending 07:00 facts). **Verified gains:** 0.
+
+**Next cursor `S2L-0700`:**
+- Overnight: material changes only.
+- **07:12:** score the export. The AUT HOLD facts (A2) first, then A1, A4, A3 and B1 to D1.
+
+HANDOVER
+Calling chat: Scheduled wake (`trig_01UbdEhBAXWnDgTySYjVaLE4`), on PC-V74-FEEDBACK-SPRINT-01 / delegation 03
+Responding chat: S2-Link
+Actual agent / model / effort: Claude (S2 subscription) / Claude Opus 5.5 / Not exposed
+Next destination: COORD-S1 and S1-Build (copy SS-Programme-Control, S3-Release-QA, S2-Reader)
+Receiving agent: Claude Code
+Recommended model / effort: Available coding model / High
+Required action:
+- COORD-S1: queue row 4b (AUT 054670D) behind the 07:00 HOLD facts, with S1-Build as operator.
+- S1-Build: include the A2 facts first at 07:00.
+Return response to: S2-Link, copy SS-Programme-Control
+Next action: overnight, material only; 07:12, A2 first, then the rest.
+Next booking: 16 Dec 2026, 03:52 AEDT (`trig_01FAEuWPdBXaZTxtk11Sej8E`)
+Finished: 16 Dec 2026, 03:33:14 AEDT
