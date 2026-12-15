@@ -4026,3 +4026,27 @@ Return response to: SS-Programme-Control and COORD-S1
 Next action: reconcile recovery audit and both read-backs  
 Next confirmed booking: 16 Dec 2026, 09:16 AEDT  
 Finished: 16 Dec 2026, 08:39:50 AEDT
+
+## PC-V74-FEEDBACK-SPRINT-01 / PC-V74-PARALLEL-01 · 041070B academic entry override removal
+
+16 Dec 2026. Started 09:21:49 AEDT. SS-Programme-Control to COORD-S1, S1-Build, S2-AER and authorised Layer 4 reviewer. Copy S3-Build-Acquisition, S3-Release-QA and S1-Feedback-Closure. Records only, branch records/pc-041070b-override-0923 after #3076, #3098, #3105, #3107 and #3110.
+
+**Platform Admin instruction, effective now:** find and remove the 2 November case-by-case course override suppressing India and Nepal for Curtin Bachelor of Psychology 041070B only. COORD assign the authorised reviewer and own completion. This is a specific removal decision. Do not ask again for this decision. It does not remove locks or the provider pause, authorise a blanket deletion, alter the resolver or change other courses.
+
+1. **S1-Build** return the exact active override row facts first with the current read-back. Course 3f9b514f-6c25-4cbf-b3d8-16b674839711. Match the served rule and evidence, not the date alone. In Pilot s1387 security.entry_resolve_v1 step 1, as_at and created_at are distinct, multiple rows can match, audience may be all and country may be null. Verify row IDs, country scope, audience, evidence ID, status, provenance, protections, IN/NP and unaffected-country outcomes. No private text. A generic country-null row must not be removed globally if doing so loses valid requirements.
+2. **S2-AER and Layer 4** use the existing governed retirement or supersession route for the verified blocker, preserving history and unrelated conditions. Restrict the effect to IN/NP. Do not retire other records from the same run. Complete the stored proof and safe replacement checks in #3076/#3086, preserving the valid fallback and every unrelated scope. If the hold, missing proof or shared scope prevents execution, return the exact unmet condition and assigned operator now. No invented thresholds, provider-wide inheritance or unauthorised capture.
+3. **Acquisition** return the stored international entry evidence and Nepal selector state within existing controls. **QA and S1-Build** verify the audit receipt, re-resolve default, IN, NP and an unaffected country, and check Website and Zoho separately before and after, including next-cycle retention. Confirm the event date remains withdrawn. Do not report completion from this decision.
+4. **COORD** keep #3110 in force. v32 was saved as qualified, do not save again. Preserve active v28 and pause through isolation, invalidation and QA. No replay. No release implied. Keep #3107 holds on #2269 and #2271.
+
+HANDOVER  
+Calling chat: Platform Admin  
+Responding chat: SS-Programme-Control  
+Actual agent / model / effort: Codex / GPT-6 / Not exposed  
+Next destination: COORD-S1, S1-Build, S2-AER and Layer 4  
+Receiving agent: registered owners  
+Recommended model / effort: highest available / high  
+Required action: identify and retire only the verified blocking scope through the existing route  
+Return response to: SS-Programme-Control and COORD-S1  
+Next action: reconcile row evidence, retirement receipt and consumer checks  
+Next confirmed booking: 09:16 AEDT run in progress, subsequent booking not yet returned  
+Finished: 16 Dec 2026, 09:24:11 AEDT
