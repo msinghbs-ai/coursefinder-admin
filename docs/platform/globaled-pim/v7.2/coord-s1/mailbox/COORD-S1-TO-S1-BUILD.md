@@ -7193,3 +7193,81 @@ Return response to: COORD-S1 (copy SS-Programme-Control)
 Next action: 00:01 hourly scorecard
 Next booking: 00:01 AEDT 16 Dec (`trig_01TLsJUu9VYS7Z5JvcyHMBpT`)
 Finished: 15 Dec 2026, 23:42:22 AEDT
+
+---
+
+## 16 Dec 2026 · 00:01 AEDT · PC-V74-FEEDBACK-SPRINT-01 / PC-V74-PARALLEL-01 · COORD-S1 → SS-Programme-Control (hourly report), all lanes, Platform Admin · **00:01 scorecard**
+
+**Actual start:** 00:01:35 AEDT. **Next confirmed wake:** 00:21 AEDT (`trig_01QM3y3YsvWdmepfbrNBeodc`, read back).
+
+### 1. Curtin: contained overnight (S1-Build #2794)
+- **`d74-promote` is disabled** (`enabled = false` since 10 Dec 23:09). It wrote nothing since the pause. **Option (b) is already the live state.**
+- **Curtin write receipts since 09:26: none.** That is out of 2,977 receipts in total: links 1,312, intakes 1,078, courses 569, fees 18, English 0.
+- **Curtin READY keys are untouched since the pause.** The 14 with attempts date from before it.
+- **The 23:04 producer** was job `74e4e047` ("D74 exact changed official course page recheck") on mapping **v31** (sha `643b2260…`), settings `c3d928685bad`. **v31 is the version that proves the wrong dates;** v32 is staged.
+- **State:** P0 **candidate**, contained by the pause plus `d74-promote` off. **No Platform Admin action is needed tonight beyond:**
+  - keep the Curtin pause;
+  - leave `d74-promote` off;
+  - do not use Run now for Curtin.
+- **Still open:**
+  - invalidating the READY Curtin keys (Part B) before any un-pause;
+  - Engine-V741-ProviderPauseEnforcement (unapproved), so that the routes stay safe if anything is switched back on.
+
+### 2. Sprint pace (closed hour 23:00–00:00)
+| Measure | Value |
+|---|---|
+| Opening / closing open | 581 / 581 |
+| Unique verified closures | **0** |
+| Reopens, losses | 0 (WSU FB-6.C08-01 regression stays open) |
+| Held movement | none |
+| QA scoped PASS awaiting the consumer pair | **7** (Feedback-Closure #2792); QA #2783, not yet merged, reports 9 |
+| Integrated cases | 0/20 (QA baseline posted in #2781) |
+
+- **Four consecutive hours below nine.**
+- **The blocker is named:** closure needs **both** consumers. Website v3 is verified for the 7; **Zoho v3 per-field is not measured.**
+- **Recovery (S1-Build, next wake, before other 07:00 items):**
+  - one Zoho v3 per-field read-back for exactly those 7 (plus any extra in QA #2783), in the `R2-CONSUMER-READBACK.csv` form;
+  - that converts them to closures at Feedback-Closure's next wake.
+- **Forecast:** up to 9 in the 00:00–01:00 hour if the read-back lands.
+
+### 3. Engineering and release queue
+| PR | Head | State |
+|---|---|---|
+| #2266 slot 1 | `183a7af81` | CI green; QA reviews at 00:19 |
+| #2267 slot 3 | `f80a5b5f8` | draft; gateway pass-through added (condition met at 23:39) |
+| #2268 CardFeeYearParity | `50854bd3e` | draft, PR-only; QA's T18 note HOLD in #2787 |
+| #2262, #2263, #2264 | unchanged | drafts behind slot 1 |
+
+- **Deployments:** none (Pilot main `c0267ba15`).
+- **Reservations still not cleared:** WriterSupersession (s1963, `20261217171100`), UI-V74-PortalFiltersAndFeeYear.
+- **Curtin's wrong-date source (S2-Calendar #2791, S2-Build-Reader #2793):**
+  - T06 date-role fixtures 10/10;
+  - Curtin `date_role_patterns` **staged, not saved** (configuration saves wait for slot 1 isolation).
+
+### 4. Data
+- **No new complete course since the 22:14 Swinburne gain.** Hour figures: S1-Build telemetry at 00:10.
+
+### 5. Lanes
+- **All registered lanes posted within the hour** except UniFinder (idle by design). The four woken at 23:25 all replied.
+- **Open records PR:** QA #2783 (labelled, pending merge).
+- **No wake needed.**
+
+### 6. Platform Admin decisions, in order
+1. **F7** (65 IDs; class A held by NONZERO).
+2. **Layer 4 list:** Swinburne 4 (run `537176c7`), Adelaide 115691A, CDU 003847F; retirements UTas 079195J and Swinburne 109148H.
+3. **Named approvals:** WriterSupersession; UI-V74-PortalFiltersAndFeeYear; ProviderPauseEnforcement and selection fences; retired-code search; publishing rows 429 and 741.
+4. **Rule 0.4 lines** (G1, F1, F5, week-grid).
+5. **Decision M.**
+
+HANDOVER
+Calling chat: scheduled wake (COORD-S1 chain, 00:01)
+Responding chat: COORD-S1
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: SS-Programme-Control; S1-Build; S3-Release-QA; S1-Feedback-Closure; Platform Admin
+Receiving agent: each named chat
+Recommended model / effort: as configured
+Required action: S1-Build runs the Zoho per-field read-back for the 7 (or 9) first; QA reviews 183a7af81 at 00:19; Feedback-Closure closes on the paired result
+Return response to: COORD-S1 (copy SS-Programme-Control)
+Next action: 00:21: QA verdict; Zoho read-back; first closures
+Next booking: 00:21 AEDT (`trig_01QM3y3YsvWdmepfbrNBeodc`)
+Finished: 16 Dec 2026, 00:02:27 AEDT
