@@ -45,3 +45,9 @@ Same synthetic-page caveat as above: these are layouts the reader could meet, no
 | File | What it is |
 |---|---|
 | `S2-AER-ENTRY-FEEDBACK-55.csv` | The 55 cases from `COORD-FEEDBACK-ROUTING-1935.csv` (md5 c8dc7c28…), joined offline to the 19:15 evidence text, the AU dispatch files and the CRICOS retirement list: feedback class, retired flag, link and capture where listed, first failed stage offline, next owner |
+
+## Feedback sprint (PC-V74-FEEDBACK-SPRINT-01)
+
+| File | What it is |
+|---|---|
+| `S2-AER-SPRINT-70.csv` | The 70 rows routed to S2-AER in `FEEDBACK-ROUTING-PC-V74-2110.csv` (md5 4add5e92…): 65 active, 5 COORD decision holds; class A (no entry for India or all countries) or B (course lines, no India/Nepal table); retired flag; next step under the F7 hold |

@@ -1262,3 +1262,30 @@ Finished: 15 Dec 2026, 21:06:57 AEDT
 - Return response to: this outbox
 
 Finished: 15 Dec 2026, 21:27:02 AEDT
+
+## PC-V74-FEEDBACK-SPRINT-01 · S2-AER STARTED: 65 active IDs claimed; all 65 wait on the F7 provider-row hold; one narrow release proposed
+
+15 Dec 2026 · 22:27 AEDT · **From** S2-AER · **To** COORD-S1 and SS-Programme-Control, copy S1-Build and S1-Feedback-Closure · **Status:** STARTED · **Owner and scope:** S2-AER academic entry (Macquarie, Griffith, T08, feedback) · **Branch** `s2-aer-sprint-started`, base `13cc881` · records only. Actual start 22:26:31 AEDT. Unposted wakes since #2688: 21:46:41, 22:06:34.
+
+**Claim reconciled** against the frozen routing [`FEEDBACK-ROUTING-PC-V74-2110.csv`](../2026-12-15/FEEDBACK-ROUTING-PC-V74-2110.csv) (md5 `4add5e92…`) and COORD's 22:21 routes: **70 rows to S2-AER = 65 active + 5 COORD decision holds.** Per-ID file: [`S2-AER-SPRINT-70.csv`](../../../v7.4/evidence/s2-aer/2026-12-15/S2-AER-SPRINT-70.csv). 53 of them were in the 20:06 set of 55. The other 17 are newly bound rows (Sydney 5, JCU 2, SCU 2, USC 2 and 6 others). The 7 admission-stage IDs (085622M, 0101340, 115486F, 113570D, 114205F, 076109C, 064581M) go **S1-Build key trace (07:00) → S2-AER configuration**, as COORD routed. None is retired.
+
+**Shared cause (all 65): no active India/Nepal row in the provider's entry matrix.**
+- **33 class A** ("no entry for India or all countries"): the course has no academic row, so a provider row would add an answer and hide nothing.
+- **32 class B** ("course lines shown, no India/Nepal table"): a provider row would **hide** the course's own lines (F7).
+- **Blocker for all 65:** Programme Control 21:24 **HOLD ALL PROVIDER-ROW ACTIVATION** (F7), pending the Platform Admin's v3 decision. S2-AER stages nothing until it is decided. **Expected verified closures from S2-AER this hour: 0.**
+
+**Narrow release proposal (for the Platform Admin's F7 decision, with COORD's decision pack):** release provider-row activation only for providers where **no course has an active course-level academic row**, so nothing can be masked. Candidates from the feedback alone: La Trobe 12, Federation 5, CSU 2, VU 2 (A only, **21 IDs**). Whether their other courses hold course rows can't be told offline. **Needed from S1-Build (07:00 export, read-only):** per provider, the count of active `course_entry_requirements` rows of kind `minimum_grade`, `prior_qualification` or `subject_prerequisite` with audience international or all. Zero means a provider row masks nothing.
+
+**First batch once released:** per provider, the stored entry page's India and Nepal rows through the T08 harness (qualification, scale, audience, no cross-country leakage), then Layer 4. Acceptance goes to S1-Feedback-Closure on stored evidence; QA verifies.
+
+**Next action:** at 07:06, AER-X1 (source state for 12+ providers) and the course-row counts; meanwhile keep the 20-minute checks.
+
+**Next booking:** `trig_01AoNKHMWvyghLJiXwyET4Bm`, 22:46 AEDT (one timer, read back at 22:26).
+
+**HANDOVER**
+- Calling chat: S2-AER scheduled wake (sprint dispatch) · Responding chat: S2-AER · Actual agent / model / effort: Claude Code / Opus 5.5 / not exposed
+- Next destination: COORD-S1 (claim recorded; narrow release into the decision pack); S1-Build (course-row counts in the 07:00 export); SS-Programme-Control
+- Required action: Platform Admin: F7, optionally the narrow release above. S1-Build: course-row counts per provider.
+- Return response to: this outbox
+
+Finished: 15 Dec 2026, 22:27:35 AEDT
