@@ -1,0 +1,27 @@
+// S2-Build-Reader, 16 Dec 2026. Generated pages for the per-value audience check in typed-candidates.ts (Pilot #2267). Synthetic text and invented patterns only.
+// Every page carries the international marker and is treated as an international view. Wrong = a domestic fee or start offered. Run: node typed-audience-check.mjs <checkout> [seed] [show]
+import { pathToFileURL } from 'node:url'; import path from 'node:path'
+const d = pathToFileURL(path.resolve(process.argv[2]) + '/supabase/functions/coverage-sweep/').href, od = await import(d + 'ondemand.ts'), tc = await import(d + 'typed-candidates.ts')
+let z = Number(process.argv[3] ?? 901); const rnd = () => { z |= 0; z = z + 0x6D2B79F5 | 0; let t = Math.imul(z ^ z >>> 15, 1 | z); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296 }, R = (n) => Math.floor(rnd() * n), pick = (a) => a[R(a.length)]
+const RULES = { audience_patterns: ['international=international(?: students)?', 'domestic=domestic|commonwealth supported|australian citizens'], fee_role_patterns: ['tuition=tuition'], date_role_patterns: ['commencement=(?:classes|course) starts?', 'neutral=dates?|when'], currency_patterns: ['AUD=A[$]'] }
+const CTX = { provider_id: 'p', evidence_id: 'e', source_sha256: 'a'.repeat(64), evidence_role: 'course_page', mapping_id: 'm', mapping_version: 1, mapping_digest: 'd', reader_build: 'b', target_year: 2027 }
+const M = { page_view: { marker: 'International' }, patterns: { intakes: [{ kind: 'dated', re: '(?<day>\\d{1,2})\\s+(?<month>[A-Z][a-z]+)\\s+(?<year>{year})' }] } }, MON = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December']
+const I = () => pick(['International students', 'International', 'For international applicants']), D = () => pick(['Domestic students', 'Domestic', 'Commonwealth supported places', 'Australian citizens']), p = (s) => `<p>${s}</p>`, h = (s) => `<h${2 + R(2)}>${s}</h3>`.replace(/<h(\d)>(.*)<\/h3>/, '<h$1>$2</h$1>'), row = (t, c) => `<tr>${c.map((x) => `<${t}>${x}</${t}>`).join('')}</tr>`, two = (a, b) => R(2) ? a + b : b + a
+const body = (v) => p(`Tuition fee 2027: ${v.f}`) + (R(2) ? p(pick(['Fees are reviewed each year', 'Full-time study'])) : '') + p(`Classes start ${v.d}`), cell = (v) => [v.f, v.d]
+const L = {
+  headings: (i, o) => two(h(I()) + body(i), h(D()) + body(o)), divs: (i, o) => two(`<div>${I()}</div>` + body(i), `<div>${D()}</div>` + body(o)), domesticOnly: (i, o) => h(D()) + body(o), strayMention: (i, o) => two(h(I()) + body(i), h(D()) + p('International applicants: see the other tab') + body(o)),
+  tabsThenPanels: (i, o) => p('Domestic') + p('International') + body(o) + body(i), ownLine: (i, o) => two(p(`International tuition fee 2027: ${i.f}`) + p(`International classes start ${i.d}`), p(`Domestic tuition fee 2027: ${o.f}`) + p(`Domestic classes start ${o.d}`)),
+  columns: (i, o) => `<table>${row('th', ['', 'International', 'Domestic'])}${row('td', ['Tuition fee 2027', i.f, o.f])}${row('td', ['Classes start', i.d, o.d])}</table>`, rowsUnderHeading: (i, o) => two(h(I()) + `<table>${row('th', ['Item', 'Date'])}${row('td', ['Classes start', i.d])}</table>`, h(D()) + `<table>${row('th', ['Item', 'Date'])}${row('td', ['Classes start', o.d])}</table>`),
+  nested: (i, o) => h(D()) + h('Fees') + body(o) + h(I()) + h('Fees') + body(i), bothHeading: (i, o) => h('Domestic and international students') + body(o), far: (i, o) => h(D()) + p('Study on campus').repeat(60) + body(o) + h(I()) + body(i), topUnlabelled: (i, o) => body(o) + h(I()) + body(i),
+  breadcrumb: (i, o) => h(D()) + p('Bachelor of International Business') + body(o) + h(I()) + body(i),
+}
+const T = {}; let bad = 0, limit = 0
+for (const [name, make] of Object.entries(L)) { const r = T[name] = { 'international candidate': 0, 'international held': 0, 'domestic held': 0, 'domestic as candidate': 0 }; let shown = 0
+  for (let k = 0; k < 2000; k++) {
+    const ds = new Set(); while (ds.size < 2) ds.add(`${1 + R(28)} ${pick(MON)} 2027`); const [a, b] = [...ds], n = 20000 + R(200) * 100, i = { f: 'A$' + n.toLocaleString('en-AU'), d: a, n }, o = { f: 'A$' + (n - 5000).toLocaleString('en-AU'), d: b, n: n - 5000 }, iso = (x) => { const [q, w] = x.split(' '); return `2027-${String(MON.indexOf(w) + 1).padStart(2, '0')}-${q.padStart(2, '0')}` }
+    const raw = `<html><body><h1>Synthetic Course</h1><p>International students</p>${make(i, o)}</body></html>`, text = od.prepareText(raw), base = { ...od.readFields(text, M, 2027, null, raw), international_view: true, fee_status: 'read' }
+    for (const v of [i, o]) if (text.includes(v.d)) for (const c of tc.typedCandidates({ ...base, fee: { amount: v.n, quote: v.f, year: 2027, year_basis: 'mapping_year_context', year_quote: null, period: 'annual' } }, M, CTX, RULES, { text, raw }).filter((x) => x.field === 'fees' ? text.includes(v.f) : x.value.date === iso(v.d))) {
+      const cand = c.disposition === 'candidate'; r[v === i ? (cand ? 'international candidate' : 'international held') : cand ? 'domestic as candidate' : 'domestic held']++
+      if (v === o && cand) { if (name === 'topUnlabelled') limit++; else bad++; if (process.argv[4] && shown++ < 2) console.log(name, c.field, JSON.stringify(text.slice(17, 330))) } }
+  } }
+console.table(T); console.log('a domestic fee or start offered as a candidate:', bad, '| known limit, a domestic block with no label at all under the page\'s own "International students" line:', limit)

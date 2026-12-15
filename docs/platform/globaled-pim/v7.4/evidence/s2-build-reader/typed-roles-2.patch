@@ -1,0 +1,325 @@
+diff --git a/supabase/functions/coverage-sweep/typed-candidates.ts b/supabase/functions/coverage-sweep/typed-candidates.ts
+index 2c80e154..9f36e893 100644
+--- a/supabase/functions/coverage-sweep/typed-candidates.ts
++++ b/supabase/functions/coverage-sweep/typed-candidates.ts
+@@ -11,13 +11,15 @@ import { calendarDate } from "./ondemand-calendar.ts"
+ export const TYPED_CANDIDATE_V = "typed-candidate-v1"
+ export type TypedContext = { provider_id?: string; course_id?: string; evidence_id?: string; source_sha256?: string; evidence_role?: string; url?: string | null
+   mapping_id?: string; mapping_version?: number; mapping_digest?: string; reader_build?: string; target_year: number }
+-// "name=pattern" entries, as fees.period_patterns (PostgreSQL regular expressions, case ignored). Role "commencement" is the only role that may date an intake.
+-export type TypedRules = { date_role_patterns?: string[]; currency_patterns?: string[] }
++// "name=pattern" entries, as fees.period_patterns (PostgreSQL regular expressions, case ignored). Role "commencement" is the only role that may date an intake,
++// and role "tuition" the only one whose amount may be a course fee: any other name (a deposit, another audience's price) is a hold that says which.
++// audience_patterns: role "international" is the only audience whose value may be offered.
++export type TypedRules = { audience_patterns?: string[]; date_role_patterns?: string[]; fee_role_patterns?: string[]; currency_patterns?: string[] }
+ export type TypedCandidate = { v: string; field: "fees" | "intakes"; ordinal: number; disposition: "candidate" | "hold"; holds: string[]; missing: string[]
+   identity: { provider_id: string | null; course_id: string | null; printed_codes: string[] }; audience: "international" | "unproved"
+   target_year: number; observed_year: { value: number | null; basis: string | null; quote: string | null }; value: Record<string, unknown>
+   evidence: Record<string, unknown>; mapping: Record<string, unknown>; reader: Record<string, unknown> }
+-export type RowContext = { line: string; at: number; length: number; before: string; column?: string; from: number }
++export type RowContext = { line: string; at: number; length: number; before: string; after?: string; headed?: string[]; column?: string; from: number }
+ 
+ // course_id is kept when sent but not required: a job item names its evidence, and the database binds the evidence to its course
+ const REQUIRED = ["provider_id", "evidence_id", "source_sha256", "evidence_role", "mapping_id", "mapping_version", "mapping_digest", "reader_build"] as const
+@@ -34,6 +36,11 @@ const hits = (rules: Named[], text: string) => rules.flatMap((r) => [...text.mat
+ const printedYears = (t: string) => [...new Set([...t.matchAll(/(?<![0-9])20[0-9]{2}(?![0-9])/g)].map((m) => Number(m[0])))]
+ // a printed day and month (with or without its year), or an ISO date: where one date's words end and the next date's begin
+ const A_DATE = /(?<![0-9])[0-9]{1,2}(?:st|nd|rd|th)?[ -](?:jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)[a-z]*|(?:jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)[a-z]*\.? [0-9]{1,2}(?![0-9])|(?<![0-9])[0-9]{4}-[0-9]{2}-[0-9]{2}(?![0-9])/gi
++// a printed amount of money: a dollar figure, or a figure with a thousands separator
++const AN_AMOUNT = /\$\s?[0-9](?:[0-9, ]*[0-9])?(?:[.][0-9]+)?|(?<![0-9])[0-9]{1,3}(?:[, ][0-9]{3})+(?![0-9])(?:[.][0-9]+)?/g
++const NEUTRAL = "neutral"
++// between two dates of one line: the rest of the first (its year), then a range word or dash, or only list separators; a weekday may stand before the second
++const RANGE_GAP = /^\s*,?\s*(?:20[0-9]{2})?\s*(?:-|–|—|to|until)\s*(?:[a-z]+day,?\s*)?$/i, LIST_GAP = /^\s*,?\s*(?:20[0-9]{2})?\s*(?:[,;&|/•·]|and|or)+\s*(?:and|or)?\s*(?:[a-z]+day,?\s*)?$/i
+ 
+ const MONTH_STEMS = ["jan", "feb", "mar", "apr", "may", "jun", "jul", "aug", "sep", "oct", "nov", "dec"]
+ const statesMonth = (quote: string, date: string) => new RegExp(`(?<![a-z])${MONTH_STEMS[Number(date.slice(5, 7)) - 1]}(?:[a-z]{0,6})(?![a-z])`, "i").test(quote)
+@@ -41,29 +48,66 @@ const statesMonth = (quote: string, date: string) => new RegExp(`(?<![a-z])${MON
+ // What the page says a printed date is. The header over the date's own table column decides, unless the row itself says otherwise. Without a proved column,
+ // the words on the date's line decide: with several roles on it only the words between the dates either side count. With no role on the line, the nearest
+ // line above that names one decides, but only for a line printing that one date: a row of several dates under a header needs its column.
+-export function dateRole(ctx: RowContext | null | undefined, rules: TypedRules): { role: string | null; basis: string | null } {
+-  if (!Array.isArray(rules.date_role_patterns) || !rules.date_role_patterns.length) return { role: null, basis: "rule_missing" }
++export const dateRole = (ctx: RowContext | null | undefined, rules: TypedRules) => printedRole(ctx, rules.date_role_patterns, A_DATE, false, rules.audience_patterns)
++// What the page says a printed amount is for, by the same rule. A column headed only by a year ("2027") says nothing about that, so the row's own words decide,
++// then the nearest line above that names a role, whatever other years' amounts stand in the row.
++export const feeRole = (ctx: RowContext | null | undefined, rules: TypedRules) => printedRole(ctx, rules.fee_role_patterns, AN_AMOUNT, true, rules.audience_patterns)
++function printedRole(ctx: RowContext | null | undefined, patterns: unknown, others: RegExp, yearColumn: boolean, audiences: unknown = []): { role: string | null; basis: string | null } {
++  if (!Array.isArray(patterns) || !patterns.length) return { role: null, basis: "rule_missing" }
+   if (!ctx) return { role: null, basis: null }
+-  const rs = named(rules.date_role_patterns, true), on = hits(rs, ctx.line), roles = (h: { name: string }[]) => [...new Set(h.map((x) => x.name))]
+-  if (ctx.column != null) {
++  // a "neutral" entry names column headings that say nothing about the value ("Date"); it counts only when it is the whole heading,
++  // and so does a heading that only names an audience ("International"), which is judged on its own
++  const all = named(patterns, true), rs = all.filter((x) => x.name !== NEUTRAL), on = hits(rs, ctx.line), roles = (h: { name: string }[]) => [...new Set(h.map((x) => x.name))]
++  const byYear = yearColumn && ctx.column != null && !hits(rs, ctx.column).length && printedYears(ctx.column).length === 1
++  const plain = ctx.column != null && !hits(rs, ctx.column).length && hits([...all.filter((x) => x.name === NEUTRAL), ...named(audiences, true)], ctx.column.trim()).some((h) => h.from === 0 && h.to === ctx.column!.trim().length)
++  if (ctx.column != null && !byYear && !plain) {
+     const col = roles(hits(rs, ctx.column)), own = roles(on)
+     if (!col.length) return { role: null, basis: "column" }
+     return col.length === 1 && own.every((x) => x === col[0]) ? { role: col[0], basis: "column" } : { role: "ambiguous", basis: "column" }
+   }
+-  const end = ctx.at + ctx.length, dates = [...ctx.line.matchAll(A_DATE)].map((m) => ({ from: m.index!, to: m.index! + m[0].length })).filter((d) => d.to <= ctx.at || d.from >= end)
+-  if (roles(on).length === 1) return { role: on[0].name, basis: "line" }
++  const end = ctx.at + ctx.length, dates = [...ctx.line.matchAll(others)].map((m) => ({ from: m.index!, to: m.index! + m[0].length })).filter((d) => d.to <= ctx.at || d.from >= end)
++  if (roles(on).length === 1 && (yearColumn || !dates.length)) return { role: on[0].name, basis: "line" }
+   if (on.length) {
++    // several dates on the line. The second of a range is an end, whatever the line starts with
++    const prev = dates.filter((d) => d.to <= ctx.at).at(-1), gap = prev ? ctx.line.slice(prev.to, ctx.at) : ""
++    if (prev && RANGE_GAP.test(gap)) return { role: "ambiguous", basis: "range" }
+     const lo = Math.max(0, ...dates.filter((d) => d.to <= ctx.at).map((d) => d.to)), hi = Math.min(ctx.line.length, ...dates.filter((d) => d.from >= end).map((d) => d.from))
+     const own = roles(on.filter((h) => h.from >= lo && h.to <= hi))
++    // "Start dates: 1 March 2027, 5 July 2027": a date with no word of its own shares the role of the one before it when only separators stand between
++    if (!own.length && prev && roles(on).length === 1 && LIST_GAP.test(gap)) return printedRole({ ...ctx, at: prev.from, length: prev.to - prev.from }, patterns, others, yearColumn, audiences)
+     return own.length === 1 ? { role: own[0], basis: "line" } : { role: "ambiguous", basis: "line" }
+   }
+   for (const line of ctx.before.split("\n").reverse()) {
+     const r = roles(hits(rs, line))
+-    if (r.length) return r.length === 1 && !dates.length ? { role: r[0], basis: "heading" } : { role: "ambiguous", basis: "heading" }
++    if (!r.length) continue
++    // a line that prints a date or amount of its own names that one, not the next; and a label can stand under its value, so when the line below names
++    // another role, the line above decides only if the page marks it up as a heading
++    const spent = !byYear && line.search(new RegExp(others.source, "i")) >= 0, below = roles(hits(rs, ctx.after ?? "")).some((x) => x !== r[0]) && !ctx.headed?.includes(line.trim())
++    return r.length === 1 && (byYear || !dates.length) && !spent && !below ? { role: r[0], basis: "heading" } : { role: "ambiguous", basis: "heading" }
+   }
+   return { role: null, basis: null }
+ }
+ 
++// Whose value it is. A page that carries the international marker can still print a domestic section, so the marker alone proves nothing about one row
++// (S3-Build-Acquisition, 16 Dec 2026 02:12). The value's own line or column decides where it names an audience, else the nearest line above that does; the
++// nearest marked-up heading that names one must agree. Two different audiences named on neighbouring lines (a strip of tabs) say nothing.
++function audienceOf(text: string, ctx: RowContext | null, rules: TypedRules, others: RegExp, pageIsOne: boolean): string | null {
++  const list = rules.audience_patterns
++  if (!Array.isArray(list) || !list.length) return "rule_missing"
++  const rs = named(list, true), roles = (t: string) => [...new Set(hits(rs, t).map((x) => x.name))]
++  if (!roles(text).length) return pageIsOne ? "international" : null  // the page never names an audience: its own view (its address or markup) is all there is
++  if (!ctx) return null
++  // a column that names no audience leaves the row's own words to say
++  const own = printedRole({ ...ctx, before: "", after: "", column: ctx.column != null && roles(ctx.column).length ? ctx.column : undefined }, list, others, true).role
++  if (own === "ambiguous") return own
++  const above = text.slice(0, Math.max(0, text.lastIndexOf("\n", ctx.from - 1))).split("\n"), marked = (i: number) => !!ctx.headed?.includes(above[i].trim()), at1 = above.map((l, i) => roles(l).length ? i : -1).filter((i) => i >= 0)
++  const at = at1.at(-1) ?? -1, h = at1.filter(marked).at(-1) ?? -1
++  const near = at < 0 ? [] : [...new Set([...roles(above[at]), ...(at > 0 && !/[0-9]/.test(above[at - 1]) && marked(at) === marked(at - 1) ? roles(above[at - 1]) : [])])], head = h < 0 ? [] : roles(above[h])
++  if (own) return head.length === 1 && head[0] !== own ? "ambiguous" : own
++  const all = [...new Set([...near, ...head])]
++  return all.length > 1 ? "ambiguous" : all[0] ?? null
++}
++
+ // Where a start applies, from the mapping's own intake_locations and the words on its line. A skipped location alone is out of scope; with a keep list,
+ // a line naming none of it is unproved. Without either list the campus is reported as printed, or unstated.
+ export function campusScope(campus: string, line: string, m: any): { campuses: string[]; campus_scope: string } {
+@@ -80,21 +124,27 @@ export function campusScope(campus: string, line: string, m: any): { campuses: s
+ // header over its cell. The reader keeps a quote, not a position, so every place counts: a role is proved only when all of them agree.
+ const CONTEXT_CHARS = 400  // fixed: evidence kept with one record
+ const PLACES = 20  // fixed: a fire guard on one quote's places; a quote printed more often than this proves no role
+-export function placesOf(quote: string, text: string, rows: ReturnType<typeof tableRows>): RowContext[] | null {
++export function placesOf(quote: string, text: string, rows: ReturnType<typeof tableRows>, headed: string[] = []): RowContext[] | null {
+   const q = quote.trim(), out: RowContext[] = []
+   if (!q) return []
+   for (const x of text.matchAll(new RegExp(q.split(/\s+/).map((w) => w.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")).join("\\s+"), "g"))) {
+     if (out.length === PLACES) return null
+     if (/[0-9]/.test(q[0]) && /[0-9]/.test(text[x.index! - 1] ?? "") || /[0-9]$/.test(q) && /[0-9]/.test(text[x.index! + x[0].length] ?? "")) continue  // "1 March 2027" is not printed in "21 March 2027"
+-    const from = text.lastIndexOf("\n", x.index! - 1) + 1, nl = text.indexOf("\n", x.index! + x[0].length), to = nl < 0 ? text.length : nl
+-    const lo = Math.max(from, x.index! - CONTEXT_CHARS), hi = Math.min(to, x.index! + x[0].length + CONTEXT_CHARS)
+-    const c: RowContext = { line: text.slice(lo, hi), at: x.index! - lo, length: x[0].length, before: text.slice(Math.max(0, from - CONTEXT_CHARS), Math.max(0, from - 1)), from: x.index! }
+-    const heads = (rows.get(c.line) || []).map((cells) => cells.find((k) => k.from <= c.at && k.to >= c.at + c.length)?.head ?? null)
+-    if (heads.length && heads[0] !== null && heads.every((h) => h === heads[0])) c.column = heads[0]  // the same row under two different headers proves no column
+-    out.push(c)
++    out.push(placeAt(text, x.index!, x[0].length, rows, headed))
+   }
+   return out
+ }
++function placeAt(text: string, at: number, length: number, rows: ReturnType<typeof tableRows>, headed: string[] = []): RowContext {
++  const from = text.lastIndexOf("\n", at - 1) + 1, nl = text.indexOf("\n", at + length), to = nl < 0 ? text.length : nl
++  const lo = Math.max(from, at - CONTEXT_CHARS), hi = Math.min(to, at + length + CONTEXT_CHARS)
++  const c: RowContext = { line: text.slice(lo, hi), at: at - lo, length, before: text.slice(Math.max(0, from - CONTEXT_CHARS), Math.max(0, from - 1)), from: at, headed,
++    after: text.slice(to + 1, to + 1 + CONTEXT_CHARS).split("\n").find((l) => l.trim()) ?? "" }
++  const heads = (rows.get(c.line) || []).map((cells) => cells.find((k) => k.from <= c.at && k.to >= c.at + c.length)?.head ?? null)
++  if (heads.length && heads[0] !== null && heads.every((h) => h === heads[0])) c.column = heads[0]  // the same row under two different headers proves no column
++  return c
++}
++// the lines the page marks up as headings
++const headings = (raw: string) => [...String(raw || "").matchAll(/<(h[1-6]|dt|legend|summary|caption)\b[^>]*>([\s\S]*?)<\/\1>/gi)].map((x) => prepareText(x[2]).replace(/\s+/g, " ").trim()).filter(Boolean)
+ // every plain table row of the page as the one line prepareText makes of it, with the header printed over each cell. Only a table whose header row and
+ // row have the same number of cells, none of them merged or nested, proves a column; any other row is left without one.
+ function tableRows(raw: string): Map<string, { from: number; to: number; head: string }[][]> {
+@@ -117,7 +167,7 @@ function tableRows(raw: string): Map<string, { from: number; to: number; head: s
+ }
+ 
+ export function typedCandidates(reading: any, m: any, ctx: TypedContext, rules: TypedRules = {}, page: { text: string; raw: string } = { text: "", raw: "" }): TypedCandidate[] {
+-  const trs = tableRows(page.raw), places = (quote: string) => placesOf(quote, page.text, trs)
++  const trs = tableRows(page.raw), headed = headings(page.raw), places = (quote: string) => placesOf(quote, page.text, trs, headed)
+   const target = Number(ctx.target_year), missing = REQUIRED.filter((k) => ctx[k] == null || ctx[k] === "")
+   const base = (field: "fees" | "intakes", ordinal: number, quote: string | null, rc: RowContext | null): TypedCandidate => ({
+     v: TYPED_CANDIDATE_V, field, ordinal, disposition: "hold", holds: [], missing: [...missing],
+@@ -126,8 +176,18 @@ export function typedCandidates(reading: any, m: any, ctx: TypedContext, rules:
+     evidence: { evidence_id: ctx.evidence_id ?? null, source_sha256: ctx.source_sha256 ?? null, role: ctx.evidence_role ?? null, url: ctx.url ?? null, quote, line: rc?.line ?? null, before: rc?.before ?? null, column: rc?.column ?? null },
+     mapping: { id: ctx.mapping_id ?? null, version: ctx.mapping_version ?? null, digest: ctx.mapping_digest ?? null },
+     reader: { build: ctx.reader_build ?? null, text_prep: reading?.text_prep ?? null } })
++  const scoped = !!m?.page_view?.html_scope  // the reader read only the block the mapping selects by its markup
++  // the edition in the page's own address ("/2026/"), read as D74's url_path year source reads it: another year's page is not this year's evidence
++  const editions = [...String(ctx.url ?? "").split(/[?#]/)[0].matchAll(/\/(20[0-9]{2})(?=\/|$)/g)].map((x) => Number(x[1]))
++  const audience = (c: TypedCandidate, at: (RowContext | null)[], others: RegExp) => {
++    const seen = [...new Set((at.length ? at : [null]).map((k) => audienceOf(page.text, k, rules, others, c.audience === "international")))], role = seen.length === 1 ? seen[0] : "ambiguous"
++    if (c.audience !== "international" || role === "international" || (role === null && scoped)) return  // a page with no international view is held below, whatever its rows say
++    c.audience = "unproved"
++    if (role !== null) c.holds.push(`audience_${role}`)
++  }
+   const done = (c: TypedCandidate): TypedCandidate => {
+-    if (c.audience !== "international") c.holds.unshift("audience_unproved")
++    if (c.audience !== "international" && !c.holds.some((h) => h.startsWith("audience_"))) c.holds.unshift("audience_unproved")
++    if (editions.length && !editions.includes(target)) c.holds.unshift("page_edition_not_target")
+     if (c.missing.length) c.holds.unshift("lineage_missing")  // a record that cannot name its evidence, mapping or build is never a candidate; missing says which
+     return { ...c, disposition: c.holds.length ? "hold" : "candidate" }
+   }
+@@ -153,8 +213,12 @@ export function typedCandidates(reading: any, m: any, ctx: TypedContext, rules:
+     const quote = String(fee.quote ?? ""), at = places(quote), c = base("fees", 1, quote, at?.[0] ?? null)
+     // the reader's own rule (s1959 F) says which year the page prints this amount under, at every place the quote stands; a quote that is not found on the
+     // page is judged by the years it prints itself
+-    const own = (at ?? []).flatMap((k) => [...page.text.slice(k.from, k.from + k.length).matchAll(/[0-9]{1,3}(?:[, ][0-9]{3})+(?![0-9])(?:[.][0-9]+)?|[0-9]+(?:[.][0-9]+)?/g)]
+-      .filter((x) => Number(x[0].replace(/[, ]/g, "")) === Number(fee.amount)).map((x) => amountYear(page.text, k.from, k.from + k.length, k.from + x.index!, k.from + x.index! + x[0].length)))
++    const figures = (at ?? []).flatMap((k) => [...page.text.slice(k.from, k.from + k.length).matchAll(/[0-9]{1,3}(?:[, ][0-9]{3})+(?![0-9])(?:[.][0-9]+)?|[0-9]+(?:[.][0-9]+)?/g)]
++      .filter((x) => Number(x[0].replace(/[, ]/g, "")) === Number(fee.amount)).map((x) => ({ k, at: k.from + x.index!, length: x[0].length })))
++    const own = figures.map((f) => amountYear(page.text, f.k.from, f.k.from + f.k.length, f.at, f.at + f.length))
++    // what the amount is for, read where the amount itself stands (a quote can begin lines above it); every place must agree
++    const stands = figures.length ? figures.map((f) => placeAt(page.text, f.at, f.length, trs, headed)) : [null], seen = stands.map((k) => feeRole(k, rules))
++    const role = seen.every((k) => k.role === seen[0].role) ? seen[0] : { role: "ambiguous", basis: "several_places" }
+     year(c, fee.year, quote, fee.year_basis, fee.year_quote, own.length > 0 && own.every((y) => y !== null))
+     if (own.some((y) => y === "unclear") && !c.holds.includes("year_ambiguous")) c.holds.push("year_ambiguous")
+     if (own.some((y) => typeof y === "number" && y !== Number(fee.year)) && !c.holds.includes("year_conflict")) c.holds.push("year_conflict")
+@@ -163,7 +227,10 @@ export function typedCandidates(reading: any, m: any, ctx: TypedContext, rules:
+     const cur = Array.isArray(rules.currency_patterns) && rules.currency_patterns.length ? [...new Set(hits(named(rules.currency_patterns, false), quote).map((x) => x.name.toUpperCase()))] : null
+     if (!basis) c.holds.push("basis_unproved")
+     if (!cur) { if (c.observed_year.value === target) c.holds.push("currency_rule_missing") } else if (cur.length !== 1) c.holds.push(cur.length ? "currency_conflict" : "currency_unproved")
+-    c.value = { amount, currency: cur?.length === 1 ? cur[0] : null, basis, basis_quote: fee.period_quote ?? null }
++    audience(c, stands, AN_AMOUNT)
++    if (role.basis === "rule_missing") c.holds.push("fee_role_rule_missing")
++    else if (role.role !== "tuition") c.holds.push(`fee_role_${role.role ?? "unproved"}`)
++    c.value = { amount, currency: cur?.length === 1 ? cur[0] : null, basis, basis_quote: fee.period_quote ?? null, fee_role: role.role, fee_role_basis: role.basis }
+     return done(c)
+   }))
+   const rows: any[] = Array.isArray(reading?.intakes) ? reading.intakes : []
+@@ -182,6 +249,7 @@ export function typedCandidates(reading: any, m: any, ctx: TypedContext, rules:
+     else if (x.kind === "month" && !statesMonth(quote, date)) c.holds.push("calendar_month_mismatch")  // Rule B: the calendar start falls in the month the page states
+     else if (role.basis === "rule_missing") c.holds.push("date_role_rule_missing")
+     else if (role.role !== "commencement") c.holds.push(`date_role_${role.role ?? "unproved"}`)
++    audience(c, at ?? [], A_DATE)
+     if (campus.campus_scope === "out_of_scope" || campus.campus_scope === "unproved") c.holds.push(`campus_${campus.campus_scope}`)
+     return done(c)
+   })))
+diff --git a/tests/fixtures/reader-typed-candidates/cases.mjs b/tests/fixtures/reader-typed-candidates/cases.mjs
+index 9149f360..0af1d9e5 100644
+--- a/tests/fixtures/reader-typed-candidates/cases.mjs
++++ b/tests/fixtures/reader-typed-candidates/cases.mjs
+@@ -9,7 +9,9 @@ export const view = { page_view: { marker: 'International' } }
+ export const DATED = { ...view, patterns: { intakes: [{ kind: 'dated', re: DMY }] } }
+ export const DATED_MDY = { ...view, patterns: { intakes: [{ kind: 'dated', re: MDY }] } }
+ export const RULES = {
++  audience_patterns: ['international=international', 'domestic=domestic|commonwealth supported'],
+   date_role_patterns: ['commencement=(?:classes|teaching|course)?[ ]?(?:starts?|commences?|start dates?)', 'application=applications?(?: (?:open|close|due))?', 'event=(?:upcoming )?events?|register now'],
++  fee_role_patterns: ['tuition=international|tuition', 'domestic=domestic|commonwealth supported', 'deposit=deposits?'],
+   currency_patterns: ['AUD=A[$]|AUD', 'NZD=NZ[$]|NZD'],
+ }
+ export const CTX = { provider_id: 'p-1', course_id: 'c-1', evidence_id: 'e-1', source_sha256: 'a'.repeat(64), evidence_role: 'course_page', mapping_id: 'm-1', mapping_version: 7, mapping_digest: 'd-1', reader_build: 'b-1', target_year: YEAR }
+diff --git a/tests/uat/cf-247-v74-reader-typed-candidates-contract.spec.mjs b/tests/uat/cf-247-v74-reader-typed-candidates-contract.spec.mjs
+index 1995fda3..d4ab1f42 100644
+--- a/tests/uat/cf-247-v74-reader-typed-candidates-contract.spec.mjs
++++ b/tests/uat/cf-247-v74-reader-typed-candidates-contract.spec.mjs
+@@ -60,8 +60,8 @@ test('offshore campus: the line naming only a skipped location is held, its sibl
+ })
+ test('missing configuration holds with its own reason and never guesses', () => {
+   const r = typed(PAGES.mixed, { ...DATED, patterns: { ...DATED.patterns, fee: FEE('{year}') }, fee: { period: 'annual' } }, { rules: {} })
+-  expect(r.find((x) => x.field === 'fees').holds).toEqual(['currency_rule_missing'])
+-  expect(intake(r, '2027-07-05').holds).toEqual(['date_role_rule_missing'])
++  expect(r.find((x) => x.field === 'fees').holds).toEqual(['currency_rule_missing', 'audience_rule_missing', 'fee_role_rule_missing'])
++  expect(intake(r, '2027-07-05').holds).toEqual(['date_role_rule_missing', 'audience_rule_missing'])
+ })
+ test('mixed batch: valid siblings survive an invalid date, an event and a malformed record', () => {
+   const m = { ...DATED, patterns: { ...DATED.patterns, fee: FEE('{year}') }, fee: { period: 'annual' } }
+@@ -95,9 +95,35 @@ test('a fee is held unless the page prints its amount under its year: pairs, yea
+     [`<p>${line}</p>`, 40000, line, ['year_conflict']], [`<p>${line}</p>`, 42000, line, []], [`<p>${line}</p>`, 42000, '2027 fee A$42,000', []],
+     [table, 40000, 'International fee 2026 2027 Annual A$40,000', ['year_conflict']], [table, 40000, '2027 Annual A$40,000', ['year_conflict']], [table, 42000, '2027 Annual A$40,000 A$42,000', []],
+     ['<p>International 2026 and 2027 tuition fees A$40,000</p>', 40000, 'International 2026 and 2027 tuition fees A$40,000', ['year_ambiguous']],
+-    ['<p>Nothing here</p>', 40000, line, ['year_ambiguous']],  // a quote that is not on the page: only its own years are left
++    ['<p>Nothing here</p>', 40000, line, ['audience_unproved', 'year_ambiguous', 'fee_role_unproved']],  // a quote that is not on the page: only its own years are left
+   ]) expect([amount, quote, typed(page(html), FEES, { reading: feeRead(amount, quote) })[0].holds]).toEqual([amount, quote, holds])
+ })
++// S3-Release-QA, 16 Dec 2026 01:19: a loose fee pattern reads a deposit or a domestic price as the international fee. The typed record says what the amount is for.
++test('a fee is a candidate only when the page says the amount is tuition: a deposit, a domestic price or an unnamed amount is held', () => {
++  const m = { ...view, fee: { period: 'annual' }, patterns: { fee: 'International students[\\s\\S]{0,200}?A\\$\\s?([0-9,]+)[\\s\\S]{0,40}?{year}' } }, row = (t, c) => `<tr>${c.map((x) => `<${t}>${x}</${t}>`).join('')}</tr>`
++  const tab = (h, ...rs) => `<table>${row('th', h)}${rs.map((x) => row('td', x)).join('')}</table>`
++  for (const [name, html, amount, holds] of [
++    ['deposit on its line', '<p>Deposit A$9,000 (2027)</p><p>Tuition fee A$42,000 (2027)</p>', 9000, ['fee_role_deposit']],
++    ['deposit under its heading', '<h2>Deposit</h2><p>A$9,000 (2027)</p>', 9000, ['fee_role_deposit']],
++    ['domestic on its line', '<p>Domestic A$9,000 (2027)</p>', 9000, ['fee_role_domestic']],
++    ['domestic column', tab(['Fee', 'Domestic', 'International'], ['Annual 2027', 'A$9,000', 'A$42,000']), 9000, ['fee_role_domestic']],
++    ['domestic column, row says tuition', tab(['Fee', 'Domestic', 'International'], ['Tuition 2027', 'A$9,000', 'A$42,000']), 9000, ['fee_role_ambiguous']],
++    ['a column that names no role', tab(['Fee', 'Bond', 'International'], ['Tuition 2027', 'A$9,000', 'A$42,000']), 9000, ['fee_role_unproved']],
++    ['its label under it', '<p>Tuition fee</p><p>A$9,000</p><p>Deposit 2027</p>', 9000, ['fee_role_ambiguous']], ['under a line that has its own amount', '<p>Tuition fee A$42,000</p><p>A$9,000 (2027)</p>', 9000, ['fee_role_ambiguous']],
++    ['headings mark what is under them', '<h3>Tuition fee</h3><p>A$42,000 (2027)</p><h3>Deposit</h3><p>A$9,000 (2027)</p>', 42000, []],
++    ['two roles, one amount', '<p>Domestic and international A$9,000 (2027)</p>', 9000, ['fee_role_ambiguous']],
++    ['amount before its label', '<p>A$42,000 tuition, A$9,000 deposit (2027)</p>', 9000, ['fee_role_ambiguous']],
++    ['tuition on its line', '<p>Deposit A$9,000</p><p>Tuition fee A$42,000 (2027)</p>', 42000, []],
++    ['international column', tab(['Fee', 'Domestic', 'International'], ['Annual 2027', 'A$9,000', 'A$42,000']), 42000, []],
++    ['year column, role in the row', tab(['Fee', '2026', '2027'], ['International', 'A$40,000', 'A$42,000'], ['Domestic', 'A$8,000', 'A$9,000']), 42000, []],
++    ['year column, domestic row', tab(['Fee', '2026', '2027'], ['International', 'A$40,000', 'A$42,000'], ['Domestic', 'A$8,000', 'A$9,000']), 9000, ['fee_role_domestic']],
++    ['both prices on one line', '<p>2027: Domestic A$9,000 International A$42,000</p>', 42000, []], ['both prices on one line, the domestic one', '<p>2027: Domestic A$9,000 International A$42,000</p>', 9000, ['fee_role_ambiguous']],
++  ]) {
++    const p = page(html), quote = `A$${amount.toLocaleString('en-AU')}`
++    expect([name, typed(p, m, { reading: feeRead(amount, quote, { year_basis: 'mapping_year_context' }) })[0].holds.filter((h) => !h.startsWith('audience_'))]).toEqual([name, holds])
++    for (const x of typed(p, m).filter((k) => k.value.amount === '9000')) expect([name, x.disposition]).toEqual([name, 'hold'])
++  }
++})
+ test('a year in brackets straight after an amount is its own, whatever year stands before it', () => {
+   const p = page('<p>International 2027 guide: A$40,000 (2026), A$42,000 (2027)</p>')
+   expect(typed(p, FEES, { reading: feeRead(40000, 'International 2027 guide: A$40,000') })[0]).toMatchObject({ disposition: 'hold', holds: ['year_conflict'] })
+@@ -113,6 +139,50 @@ test('through the real reader, a mixed-year page never gives a candidate with th
+   ]) { const r = typed(p, m(fee)); expect(r.length).toBe(1); expect(r[0].disposition).toBe('hold') }
+   expect(typed(p, m('{year} fee A?\\$\\s?([0-9][0-9,]+) annual'))[0]).toMatchObject({ disposition: 'candidate', value: { amount: '42000' } })
+ })
++test('a date under another date\'s line, or with its own label under it, never takes the start role from above', () => {
++  for (const [html, role] of [
++    ['<p>Classes start 1 March 2027</p><p>21 January 2027</p><p>Open day</p>', 'ambiguous'], ['<p>Classes start</p><p>1 March 2027</p><p>21 January 2027</p><p>Upcoming event</p>', 'ambiguous'],
++    ['<h3>Classes start</h3><p>1 March 2027</p><h3>Applications close</h3><p>21 January 2027</p>', 'application'],
++  ]) { const r = typed(page(html), DATED); expect(intake(r, '2027-03-01').disposition).toBe('candidate'); expect(intake(r, '2027-01-21').holds).toEqual([`date_role_${role}`]) }
++})
++// S3-Build-Acquisition, 16 Dec 2026 02:12: a page that carries the international marker, or an international data path, can still print a domestic section
++test('the audience is proved for each value, never by the page marker alone', () => {
++  const D = '<h2>Domestic students</h2><p>Tuition fee 2027: A$9,000</p><p>Classes start 21 January 2027</p>', I = '<h2>International students</h2><p>Tuition fee 2027: A$42,000</p><p>Classes start 5 July 2027</p>'
++  const m = { ...view, fee: { period: 'annual' }, patterns: { fee: 'Tuition fee {year}: A[$]([0-9,]+)', intakes: DATED.patterns.intakes } }, N = { ...RULES, fee_role_patterns: ['tuition=tuition'] }
++  const run = (html, amount, o = {}) => { const raw = page(html), f = { ...read(raw, m), international_view: true, fee_status: 'read', fee: { amount, quote: `Tuition fee 2027: A$${amount.toLocaleString('en-AU')}`, year: YEAR, year_basis: null, year_quote: null, period: 'annual' } }
++    return Object.fromEntries(typed(raw, o.m ?? m, { reading: f, rules: N, ctx: o.ctx }).map((x) => [x.value.date ?? x.value.amount, [x.audience, ...x.holds]])) }
++  const ok = ['international'], dom = ['unproved', 'audience_domestic']
++  expect(run(I, 42000)).toEqual({ 42000: ok, '2027-07-05': ok })
++  expect(run(D + I, 42000)).toEqual({ 42000: ok, '2027-01-21': ['unproved', 'audience_ambiguous'], '2027-07-05': ok })  // two headings' words side by side: held either way
++  expect(run(I + D, 9000)).toEqual({ 9000: dom, '2027-01-21': dom, '2027-07-05': ok })
++  // a sentence naming the other audience inside a section never turns the section round
++  expect(run(D.replace('<p>Tuition', '<p>International applicants should read the other tab.</p><p>Tuition'), 9000)[9000]).toEqual(['unproved', 'audience_ambiguous'])
++  // two tabs side by side say nothing about what stands under them
++  expect(run('<p>Domestic</p><p>International</p><p>Tuition fee 2027: A$9,000</p>', 9000)[9000]).toEqual(['unproved', 'audience_ambiguous'])
++  // another edition's address is never this year's evidence, whatever years the page prints
++  for (const [url, held] of [['https://uni.invalid/courses/data/2026/international/x', true], ['https://uni.invalid/courses/data/2027/international/x', false], ['https://uni.invalid/courses/x-2026', false]]) expect([url, run(I, 42000, { ctx: { url } })[42000]]).toEqual([url, held ? ['international', 'page_edition_not_target'] : ok])
++  // a page that never names an audience has only its own view to go by; one that names it elsewhere, but not over the value, is unproved
++  const bare = (body, scope) => { const raw = `<html><body><h1>Synthetic Course</h1>${body}</body></html>`, mm = scope ? { ...m, page_view: { ...m.page_view, html_scope: '.x' } } : m; return typed(raw, mm, { reading: { ...read(raw, m), international_view: true }, rules: N })[0].holds }
++  expect(bare('<p>Classes start 5 July 2027</p>')).toEqual([])
++  expect(bare('<p>Classes start 5 July 2027</p><p>International students: ask us</p>')).toEqual(['audience_unproved'])
++  expect(bare('<p>Classes start 5 July 2027</p><p>International students: ask us</p>', true)).toEqual([])
++  const cols = page('<table><tr><th></th><th>International</th><th>Domestic</th></tr><tr><td>Tuition fee 2027</td><td>A$42,000</td><td>A$9,000</td></tr></table>')
++  for (const [amount, holds] of [[42000, []], [9000, ['audience_domestic']]]) expect(typed(cols, m, { reading: feeRead(amount, `A$${amount.toLocaleString('en-AU')}`, { year_basis: 'mapping_year_context' }), rules: N })[0].holds).toEqual(holds)
++  // an "Item / Date" row keeps its own words when its column names no audience
++  expect(typed(page('<table><tr><th>Item</th><th>Date</th></tr><tr><td>Domestic classes start</td><td>1 March 2027</td></tr></table>'), DATED, { rules: { ...N, date_role_patterns: [...RULES.date_role_patterns, 'neutral=dates?'] } })[0].holds).toEqual(['audience_domestic'])
++})
++test('several dates on one line: the end of a range is never a start, and a plain list shares its label', () => {
++  const holds = (html, rules = RULES) => Object.fromEntries(typed(page(html), DATED, { rules }).map((x) => [x.value.date, x.holds]))
++  for (const join of ['to', '-', '–', 'until', 'to Friday']) expect([join, holds(`<p>Classes start 1 March 2027 ${join} 5 June 2027</p>`)]).toEqual([join, { '2027-03-01': [], '2027-06-05': ['date_role_ambiguous'] }])
++  expect(holds('<p>Start dates: 1 March 2027, 5 July 2027 and 4 October 2027</p>')).toEqual({ '2027-03-01': [], '2027-07-05': [], '2027-10-04': [] })
++  expect(holds('<p>Classes start 1 March 2027, campus tour 5 June 2027</p>')).toEqual({ '2027-03-01': [], '2027-06-05': ['date_role_ambiguous'] })
++})
++test('a column heading that says nothing about the date is configuration, and counts only as the whole heading', () => {
++  const t = (head) => `<table><tr><th>Item</th><th>${head}</th></tr><tr><td>Classes start</td><td>1 March 2027</td></tr><tr><td>Applications close</td><td>21 January 2027</td></tr></table>`, N = { ...RULES, date_role_patterns: [...RULES.date_role_patterns, 'neutral=dates?'] }
++  const get = (head, rules) => { const r = typed(page(t(head)), DATED, { rules }); return [intake(r, '2027-03-01').holds, intake(r, '2027-01-21').holds] }
++  expect(get('Date', N)).toEqual([[], ['date_role_application']])
++  for (const [head, rules] of [['Date', RULES], ['Census date', N], ['Date of census', N]]) expect([head, get(head, rules)]).toEqual([head, [['date_role_unproved'], ['date_role_unproved']]])
++})
+ test('a date printed in several places keeps a role only when every place agrees', () => {
+   const start = '<p>Classes start 1 March 2027</p>', event = '<h2>Upcoming events</h2><p>1 March 2027</p>'
+   expect(typed(page(start + start), DATED)[0].disposition).toBe('candidate')
