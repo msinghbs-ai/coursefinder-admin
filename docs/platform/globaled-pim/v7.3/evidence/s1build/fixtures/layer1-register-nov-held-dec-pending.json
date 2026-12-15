@@ -1,0 +1,12 @@
+{
+  "note": "S1-Build for S3-Build-Registers (PC-V74-PARALLEL-01 slot 5): source-specific register plan facts for the AU CRICOS source, read-only 15 Dec 2026 ~17:00 AEDT. Counts and checksums only; no keys, rows or pages. December is held, not complete: it completes only when the Platform Admin approves it through the s1960 route.",
+  "source": "AU CRICOS register (pipeline.layer1_run_plans.source_id of run 93dd62bd)",
+  "plans": [
+    {"run": "93dd62bd", "created_melbourne": "2026-12-02 06:35:40", "edition": "1 Dec 2026", "run_status": "completed", "mode": "apply", "register_total": 24917, "new": 59, "changed": 2124, "unchanged": 22734, "departed": 1042, "departed_keys_md5": "3844fe1554aa6b1a3eca1c97a02cf0e3", "departures_status": "held", "to_retire": 1041, "automatic_limit": 499, "target_course_ids_md5": "5c38b798eea9ba5872beed672842a3bc"},
+    {"run": "802d8928", "created_melbourne": "2026-11-17 18:56:15", "run_status": "completed", "mode": "apply", "register_total": 25199, "new": 317, "changed": 636, "unchanged": 24246, "departed": 701, "departed_keys_md5": "fddb03353f9a213aa30042692a0b8866", "departures_status": "held", "to_retire": 701, "automatic_limit": 504, "note": "superseded by 93dd62bd; can never be approved after s1960"},
+    {"run": "4ae92b4f", "created_melbourne": "2026-11-17 17:58:15", "run_status": "failed", "departed": 701, "departed_keys_md5": "fddb03353f9a213aa30042692a0b8866", "departures_status": "pending"},
+    {"run": "d35d2541", "created_melbourne": "2026-11-11 15:23:12", "run_status": "failed", "departed": 701, "departed_keys_md5": "fddb03353f9a213aa30042692a0b8866", "departures_status": "pending"},
+    {"run": "f3482d3b", "created_melbourne": "2026-11-04 05:35:13", "run_status": "failed", "departed": 701, "departed_keys_md5": "fddb03353f9a213aa30042692a0b8866", "departures_status": "pending"}
+  ],
+  "states_after_s1960": ["held", "approved", "processing", "applied", "failed"]
+}
