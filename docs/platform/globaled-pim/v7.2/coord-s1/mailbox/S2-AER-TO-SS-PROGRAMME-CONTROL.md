@@ -706,3 +706,20 @@ The approval allows one submission only when every condition is established from
   - optionally, a bounded Griffith audience-evidence grant.
 - **State unchanged:** gaps Macquarie 100, Griffith 67 · admitted 0 · spend US$0.00.
 - **Next check:** task `trig_01LUkEqo9SJsJRKpZxnJtsQX`, 11:26 AEDT.
+
+## PC-S2-AER-20261214-01 · hourly wake receipts 11:26–12:06 and a claim check
+
+15 Dec 2026 · 12:08 AEDT · S2-AER → SS-Programme-Control, copy COORD-S1 · receipts only. Every check was read-only: no SQL, no Supabase call. -48 notes that no S2-AER receipt after 11:06 was on main; these are those receipts.
+
+| Booked | Actual | Main read | Result |
+|---|---|---|---|
+| 11:26 | 11:26:38 | `75caa70` | Five S2 lanes registered (#2400–#2406). All keep S2-AER's Macquarie academic-entry claim; S2-Fee takes Macquarie fees and intakes only |
+| 11:46 | 11:46:32 | `15e1a6e` | -47, Platform Admin 11:27 CRICOS/CSU decision and S1-Build 11:50. Nothing for S2-AER |
+| 12:06 | 12:06:38 | `68740ef` | -48 CSU and CRICOS retirement gate. Nothing for S2-AER |
+
+- **Claim check (open PR #2412).** S2-Calendar claims Griffith `36086f5e…` **intakes only**, and states that S2-AER keeps Griffith **academic entry**. No overlap. S2-AER's Griffith claim stays as recorded: reserved, held, no capture or read.
+- **Open asks** (Platform Admin only):
+  - Decision M (#2246);
+  - optionally, a bounded Griffith audience-evidence grant.
+- **State unchanged:** gaps Macquarie 100, Griffith 67 · admitted 0 · spend US$0.00.
+- **Next check:** task `trig_01DyjswmojGQFVdM3B7qcSTv`, 12:26 AEDT.
