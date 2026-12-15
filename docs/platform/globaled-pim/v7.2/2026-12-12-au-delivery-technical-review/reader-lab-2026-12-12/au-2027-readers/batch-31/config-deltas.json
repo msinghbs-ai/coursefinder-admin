@@ -1,0 +1,125 @@
+{
+  "batch": "31",
+  "target_edition": 2027,
+  "review_branch_baseline": "2f0bf86f24889ef54c012b3d04ed0b89e5ca3c70",
+  "pilot_contract": {
+    "commit": "ad8825b803c9b626544231c7f3a4302e9debe05d",
+    "pinned_fields_reader_build": "8932310b5ecc",
+    "english_proofs_v2_definition_md5": "ecc24b969e5624a35db68ccb46c98c9c",
+    "english_proofs_pick_v1_definition_md5": "a9f91874450b1a1243de605453985993",
+    "english_batch_v1_definition_md5": "0c0ea778d018b9e3215236dea845739f"
+  },
+  "live_deltas": [],
+  "review_deltas": [],
+  "ready_existing_reader_routes": [
+    {
+      "provider": {
+        "id": "de2201a1-69ee-40ff-b6aa-0e54e535e6c0",
+        "name": "Adelaide University",
+        "registration": "04249J",
+        "registration_evidence_id": "abd3b6da-c538-48e8-aeda-f5cec7b44a23",
+        "registration_evidence_sha256": "abf00680d64ff3f634e53e5c0f043342be5a6027c825642feb45c3865c0948ef"
+      },
+      "field": "english",
+      "test": "IELTS",
+      "operation": "supersede_existing_row_with_component_detail",
+      "target_edition_scope": "service run is reconciled in the 2027 gap programme; English values themselves are editionless under active rule 164",
+      "course_count": 10,
+      "proof_evidence_rows": 13,
+      "course_rows": "cases.csv",
+      "reader_job": {
+        "id": "54df4fba-7cd0-4194-a3cb-e76c833dc641",
+        "route": "fields_v1",
+        "state": "done",
+        "reader_build": "8932310b5ecc",
+        "items_total": 13,
+        "items_done": 13,
+        "items_failed": 0,
+        "manifest_settings_sha256": "47306a3b0a9c1def12efe08db8f951f9330c2e135fd36ed4914ed42eb26ea258",
+        "result_settings_sha256": "bc6802b988b169df0fe3be01c26beeaf8d79aee447e97235c12f46f94adcf31f"
+      },
+      "source_job_mapping": {
+        "version": 19,
+        "state": "active",
+        "sha256": "1db588e5b562524f8d7a23c8a2d4ce9546a578aedb7f37fe8fa12dbc69e7a0a2"
+      },
+      "active_mapping": {
+        "version": 19,
+        "state": "active",
+        "sha256": "1db588e5b562524f8d7a23c8a2d4ce9546a578aedb7f37fe8fa12dbc69e7a0a2",
+        "qualified_reader_build": "e4963441dda6",
+        "qualified_settings_sha256": "3bc499fab9dc6001e6fd547bbe2a996b9bcd50fb3c4cfb80f1297514d5c6d860"
+      },
+      "active_rules_sha256": "313af6ae46c3ffde2198be0a2c96d30df8f808f1240050ee20077bd388e7f866",
+      "write_stop": null,
+      "relevant_rules": {
+        "tests_rule_11": ["IELTS"],
+        "band_detail_rule_14": "lowest_only",
+        "on_filled_rule_81": "supersede_if_differs",
+        "year_sources_rule_164": ["not_required"],
+        "adelaide_page_preference_rule_231": ["/study/degrees/[0-9]{4}/[a-z0-9-]+/int/?$"]
+      },
+      "guardrails": {
+        "active_cricos_courses": 11,
+        "open_to_international": 11,
+        "reader_international_view_true": 13,
+        "candidate_current_rows": 10,
+        "candidate_current_overall_matches": 10,
+        "candidate_current_empty_components": 10,
+        "same_value_duplicate_controls": 2,
+        "already_filled_controls": 1,
+        "manual_locks": 0,
+        "open_english_layer4_items": 0,
+        "prior_field_resolutions": 0,
+        "exact_batches": 0,
+        "exact_target_dispositions": 0,
+        "exact_target_receipts": 0,
+        "automatic_publication_enabled": false
+      },
+      "service_contract": {
+        "function": "security.d74_english_batch_v1",
+        "arguments": {
+          "p_provider": "de2201a1-69ee-40ff-b6aa-0e54e535e6c0",
+          "p_job": "54df4fba-7cd0-4194-a3cb-e76c833dc641",
+          "p_year": 2027,
+          "p_limit": 13
+        },
+        "invoked": false,
+        "activation_lane": "authorised integration lane only"
+      },
+      "projected_authorised_lane_effect": {
+        "existing_ielts_rows_updated": 10,
+        "new_english_rows": 0,
+        "prior_rows_recorded_as_superseded": 10,
+        "provider_ielts_rows_with_components_before": 268,
+        "provider_ielts_rows_with_components_after": 278,
+        "provider_ielts_rows_empty_components_before": 207,
+        "provider_ielts_rows_empty_components_after": 197
+      },
+      "decision": "READY_EXISTING_ENGLISH_WRITER_SUPERSESSION"
+    }
+  ],
+  "negative_controls_and_holds": {
+    "adelaide": {
+      "same_value_duplicate_pages": 2,
+      "field_already_filled": 1,
+      "intake_rule_b_period_not_in_quote": 5,
+      "fees_filled": 5
+    },
+    "uts": "HELD_IELTS_BLOCK_INCOMPLETE_OR_INTERNATIONAL_VIEW_UNPROVED",
+    "sae": "HELD_QUOTE_NOT_ON_PAGE_OR_TARGET_YEAR_UNPROVED",
+    "aftrs_aie": "NO_SUPPORTED_D74_FIELD_CANDIDATE"
+  },
+  "observed_external_admissions": [
+    {"provider":"The University of Queensland","field":"official_link","course_count":11,"receipt_ids":[275250,275251,275252,275253,275254,275256,275258,275260,275262,275264,275266,275268,275270],"course_codes":["008572K","0100693","0101741","079377C","080729G","082960F","084724B","098336K","103168H","110458F","113389A"]},
+    {"provider":"Queensland University of Technology","field":"official_link","course_count":11,"receipt_ids":[275721,275722,275723,275724,275725,275726,275727,275728,275729,275730,275731,275732,275733,275734,275735],"course_codes":["003491G","009038B","012656E","084921G","096565B","096577J","102820D","103173M","116102H","116754E","116996J"]},
+    {"provider":"University of Canberra","field":"official_link","course_count":1,"receipt_ids":[275828],"course_codes":["098998E"]},
+    {"provider":"Swinburne University of Technology","field":"official_link","course_count":10,"receipt_ids":[275830,275832,275833,275834,275835,275836,275837,275839,275840,275841,275842,275843,275844,275845,275846,275847],"course_codes":["046754M","055215G","055216G","074405M","081746J","083471D","093356B","102654B","108347J","119097J"]},
+    {"provider":"Adelaide University","field":"official_link","course_count":1,"receipt_ids":[275872,275873],"course_codes":["115811J"]},
+    {"provider":"Victoria University","field":"official_link","course_count":49,"receipt_ids":[276320,276322,276324,276326,276328,276330,276332,276334,276336,276338,276340,276342,276344,276346,276348,276350,276352,276354,276356,276358,276360,276362,276364,276366,276368,276370,276372,276374,276376,276378,276380,276382,276384,276386,276388,276390,276392,276394,276396,276398,276400,276402,276404,276406,276408,276410,276412,276414,276416],"course_codes":["042907J","061978C","064447F","068927B","071137F","071141K","071581G","074356D","075219E","077996C","077997B","083306F","083307E","083312G","084869G","084874K","084877G","084880A","088782D","092160M","092944A","096078F","096290B","096481F","096869G","096870D","099055M","099077E","099079C","099080K","102416E","103256H","103517C","103519A","103521G","105066J","105139H","107822F","107823E","108667D","109628C","109765E","111132J","113244G","113430E","116632D","116633C","118572F","119575F"]},
+    {"provider":"The University of Sydney","field":"official_link","course_count":8,"receipt_ids":[276564,276565,276567,276568,276570,276571,276573,276575,276577,276578,276579,276581,276582],"course_codes":["000703B","003519M","019182M","023939C","040575G","082877A","112626A","117617F"]}
+  ],
+  "observed_external_receipt_count": 109,
+  "observed_external_distinct_course_count": 91,
+  "new_admissions_by_ss_programme_control": 0
+}
