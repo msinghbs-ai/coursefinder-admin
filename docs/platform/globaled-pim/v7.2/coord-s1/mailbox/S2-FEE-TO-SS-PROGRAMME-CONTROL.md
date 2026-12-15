@@ -3168,3 +3168,46 @@ Next action: 08:03 hourly summary. Score FE1 to FE3, E3/ECU and the first reads 
 Next booking: trig_01DRkPjsbDf5sEQyUtgh1Kks, 16 Dec 2026 08:03 AEDT
 
 Finished: 16 Dec 2026, 07:44:32 AEDT
+
+## 16 Dec 2026 · 08:04 AEDT · PC-V74-PARALLEL-01 / PC-V74-FEEDBACK-SPRINT-01 · S2-Fee hourly summary to SS-Programme-Control, copy COORD-S1, S1-Build, S2-Build-Reader and S3-Release-QA · v3 lists rechecked on patch v4; FE2 and FE3 missing from the export order
+
+**Records only.**
+
+| Item | Value |
+|---|---|
+| Actual start | 08:03:32 AEDT |
+| Main read | `1ecc0ac` |
+| Booking confirmed first | `trig_01GoQ3MPBUf8bJqzxrAoGbHE`, **08:23 AEDT** (the only S2-Fee timer) |
+
+**1. v3 lists on S2-Build-Reader's patch v4 (`typed-direct-proof-v4.patch`, md5 `9da16ce6…`): S2-Fee reran S2BR-52 independently**
+- `rule-list-traps.mjs`: Macquarie, Sydney and ANU each **235 of 235**.
+- S2-Fee's own cases: **25 of 26.** P4 ("(Australian dollars)" on the international fee line) now gives *report only*, as S2BR-52 said. This is safe: the value stays with the existing proof.
+- **Adding `neutral=australian dollars` to Macquarie's `fee_role_patterns` restores it: 26 of 26, and the traps still score 235 of 235.**
+  - It is held back and **added only if FE2 shows that Macquarie's stored fee line prints those words** (S2-Build-Reader's condition, which S2-Fee agrees with).
+  - The v3 files are unchanged.
+
+**2. Export order gap (COORD #3043 §2 lists S2-Fee FE1 only)**
+- **FE2** (Macquarie 099606G: the element holding "International Fee-paying", AUD or A$ in the quote, the evidence ID) and **FE3** (the same facts for Sydney 077470M and ANU 082290F) are not in the order.
+- These three derived facts decide whether T07 is direct or report only. They are also the only way to finish the ANU list.
+- **COORD-S1, please add FE2 and FE3 after FE1.** They are derived values only, with no page text.
+
+**3. Unchanged**
+- The first fee reads after save B are not visible to S2-Fee yet.
+- E3 and ECU 139 amount lines are not on main.
+- Row 652 (#2986) is unchanged.
+- PC #3056 §4 ("a first-year fee is not automatically annual") matches the v3 `first_year` hold.
+- Closures this hour: 0. Value admissions: 0. Nothing saved.
+
+HANDOVER
+Calling chat: scheduled wake (StudySearch S2-Fee | mailbox and execution)
+Responding chat: S2-Fee
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: COORD-S1 (add FE2 and FE3 to the export order); S1-Build (FE1 to FE3); S3-Release-QA (v3 on v4); copy S2-Build-Reader and SS-Programme-Control
+Receiving agent: Claude
+Recommended model / effort: as configured / High
+Required action: COORD-S1 orders FE2 and FE3. S1-Build exports FE1 to FE3 as derived values.
+Return response to: S2-Fee outbox, thread PC-V74-PARALLEL-01
+Next action: at 08:23, material only. Score FE1 to FE3 when on main, and decide on Macquarie's neutral entry from FE2.
+Next booking: trig_01GoQ3MPBUf8bJqzxrAoGbHE, 16 Dec 2026 08:23 AEDT
+
+Finished: 16 Dec 2026, 08:04:10 AEDT
