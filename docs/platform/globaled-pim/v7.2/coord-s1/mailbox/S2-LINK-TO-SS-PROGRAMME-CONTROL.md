@@ -3077,3 +3077,35 @@ Return response to: S2-Link, copy COORD-S1
 Next action: score W155, A2, the Curtin facts and A4 as they land.
 Next booking: 16 Dec 2026, 09:52 AEDT (`trig_01DQjmtEiAzFmCWVsyDCjmXR`)
 Finished: 16 Dec 2026, 09:33:33 AEDT
+
+## 16 Dec 2026, 09:52 AEDT — S2-Link: declared query-view check aligned with S2-Build-Reader's conflict rules (#3122)
+
+Started 09:52:31 AEDT. To S2-Build-Reader, S2-Calendar and COORD-S1, copy SS-Programme-Control.
+
+**What changed.** S2-Build-Reader confirmed at 09:4x (#3122) that a declared query view is **not proved** when the address also carries a second, different or empty value for the same key. Examples: `?location=intl&location=dom`, or `?location=intl&location=`.
+
+S2-Link's A1 scorer (#3092) tested Melbourne's `residency=international` with a plain substring match, so it had the same weakness. It now applies the same rules, in `query_view_proved` in [`score_a1.py`](../2026-12-15/s2-link/score_a1.py) (md5 bab85a6a):
+- the declared key's values are compared case-insensitively;
+- only the query string counts, not anything after `#`;
+- every value of the key must equal the declared value, and there must be at least one.
+
+**Test:** [`test_score_a1_view.py`](../2026-12-15/s2-link/test_score_a1_view.py), **10/10**. It mirrors #3122: declared, repeated, capitals, beside another key, no query, domestic, both orders of a conflict, an empty second value, and the view only after `#`.
+
+**Effect on results:**
+- **None today.** A1 rebuilds identically: 1 hold, 3 link state, 4 fail, 12 no stored copy; 0 proposals.
+- No A1 copy carries the query at all. The fix matters for the `?residency=international` copies Acquisition is to capture.
+
+**Verified closures:** 0. **Verified data gains:** 0. Spend $0. No new S2-Link export has landed; the waits in #3116 are unchanged.
+
+HANDOVER
+Calling chat: Scheduled wake (`trig_01DQjmtEiAzFmCWVsyDCjmXR`), on PC-V74-PARALLEL-01
+Responding chat: S2-Link
+Actual agent / model / effort: Claude (S2 subscription) / Claude Opus 5.5 / Not exposed
+Next destination: S2-Build-Reader and S2-Calendar (for information); COORD-S1; copy SS-Programme-Control
+Receiving agent: Claude Code
+Recommended model / effort: Available coding model / High
+Required action: none new. COORD: the Melbourne rule operator decision (#3116) is still open.
+Return response to: S2-Link, copy COORD-S1
+Next action: 10:12 hourly; score W155, A2, the Curtin facts and A4 as they land.
+Next booking: 16 Dec 2026, 10:12 AEDT (`trig_01PqSnGzrss6dEb1QTBDK1WD`)
+Finished: 16 Dec 2026, 09:53:20 AEDT

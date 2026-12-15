@@ -19,10 +19,17 @@ RANK = {'PASS_PROPOSED': 4, 'LINK_STATE': 3, 'HOLD': 2, 'FAIL': 1}
 # Declared international view that is a QUERY STRING (view owner S2-Calendar #3089, from the active mapping's page_view): a copy proves the
 # international view only when its own address carries that query; the reader flag alone does not (08:52 correction to #3067).
 DECLARED_QUERY_VIEW = {'de6d32b0-f91b-4dd0-a3da-a542f1aba5f2': 'residency=international'}  # The University of Melbourne (00116K)
+def query_view_proved(url, declared):
+    """S2-Build-Reader #3122 rules: the declared key's values (case-insensitive, query only, not after #) must all equal the
+    declared value, at least once; a second, different or empty value for the same key is NOT proof."""
+    from urllib.parse import urlsplit, parse_qsl
+    k, v = declared.split('=', 1)
+    vals = [b.strip().lower() for a, b in parse_qsl(urlsplit(url).query, keep_blank_values=True) if a.strip().lower() == k.lower()]
+    return bool(vals) and all(x == v.lower() for x in vals)
 def intl(c):
     q = DECLARED_QUERY_VIEW.get(c['provider_id'])
     if q is not None:
-        return 'international' if q in c['url'].split('?', 1)[-1].split('&') and '?' in c['url'] else ''
+        return 'international' if query_view_proved(c['url'], q) else ''
     return 'international' if c['view'].strip().lower() == 'true' else ''
 
 def main(out):
