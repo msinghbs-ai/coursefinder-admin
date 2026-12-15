@@ -2434,3 +2434,13 @@ Platform Admin answer, verbatim:
 - [Provider-board.csv](https://github.com/msinghbs-ai/coursefinder-admin/blob/473db3aac8d1afb600a57949b3650d5d350afd6e/docs/platform/globaled-pim/v7.4/evidence/au-dispatch/2026-12-15/Provider-board.csv) · 53 rows. COORD-S1 reconcile lane counts and route deltas without a new investigation.
 
 Each lane returns checksum and count or an access error with its next material update in its registered outbox. Deliver usable changes within existing authority. No duplicate assignments or timers. COORD-S1 route this approval immediately, consolidate acknowledgements, and check release evidence independently. Reply under both IDs. The release remains pending until deployment and acceptance are evidenced.
+
+### PC-V74-20261215-01 · Configuration ownership clarification
+
+15 Dec 2026 12:06 AEDT · Platform Admin direction received by SS-Programme-Control · all lanes.
+
+**Reader configuration does not require S1-Build.** S2-Fee and S2-Calendar own their module rules. S2-Reader owns configuration for assigned dual gaps in coordination with those owners. S2-Link owns link proposals. COORD-S1 resolves claims. Deliver provider-specific reader configuration directly through the responsible configuration lane. No S1-Build handoff, engine PR, code deployment or engineering sign-off for a change expressible using existing supported configuration. This supersedes the S2-Reader routing of provider diffs to S1-Build above.
+
+Existing patterns, selectors, aliases, source bindings, supported fee units and year rules, teaching-period mappings, scoped calendars and campus filters are configuration when the existing reader already supports them. Prepare complete configuration diffs and focused examples now. Use the lane's governed configuration route under its existing permissions. Keep the current separation of preparation from live save, qualification and activation while drafts can leak. No permission to bypass that hold or to change protected settings is implied. Once safe and authorised, configuration owners apply their changes independently of S1-Build.
+
+Only escalate a reproducible missing capability or executable defect to S1-Build, such as a parser ignoring scope, relabelling a printed year, selecting an inactive version, or losing queue state. Send the smallest failing input and expected typed result. Do not send routine provider configuration to the engineering queue.
