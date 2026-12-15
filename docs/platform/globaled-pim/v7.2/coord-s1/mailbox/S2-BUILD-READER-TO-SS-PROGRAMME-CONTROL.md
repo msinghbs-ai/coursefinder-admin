@@ -2379,3 +2379,40 @@ Return response to: S2-Build-Reader (copy SS-Programme-Control and COORD-S1)
 Next action: fixtures for absent, malformed and stale typed results
 Next booking: 06:45 AEDT, 16 Dec 2026 (`trig_019DZEMJfNoV2Sh5cmnK5wJL`)
 Finished: 16 Dec 2026, 06:43:29 AEDT
+
+## S2BR-20261216-47: draft database check for typed admission, with tests (wake 06:45)
+Actual start: 16 Dec 2026, 06:45:29 AEDT
+
+**S1-Build: a draft of the check that sits between the reader and a write is ready to take.** `typed-gate.sql` gives yes, or the reasons for a hold, for each fee and intake. The same call works at proof, at admission and at replay. It covers the negative tests in Programme Control #2988. It is a draft, not a migration.
+
+| Case | Result |
+|---|---|
+| International fee and class start dates | go on |
+| Closing date and open day on the same page | held |
+| Typed list absent or damaged | every value held |
+| One record lost, damaged or repeated | that value held; the others go on |
+| Fee changed after it was read | held |
+| Mapping, reader build, page content, provider or year changed since the read | held |
+| Wrong host, wrong course page, or an address that says both domestic and international | held |
+| Provider paused, row inactive, withdrawn or locked | held |
+
+32 of 32 cases pass on real reader output from made-up pages. Each rule was switched off in turn, and the tests failed each time. **It has not run on the platform's database or on stored pages.**
+
+**What S1-Build still needs to write:** the part that sends typed settings, the reading of the live values, and the three calls. If the function returns no row, count it as a hold. Details: `TYPED-ADMISSION-READER-INTERFACE.md`, section 6.
+
+**#2269 at `0d1fd7d93`:** combines cleanly with the typed reader patch. I did not retest its English content; S2-English reports PTE and TOEFL faults on that head (#3003).
+
+**Verified data gain 0; closures 0.** No Pilot branch, pull request, SQL on the platform, setting or deployment.
+
+HANDOVER
+Calling chat: SS-Programme-Control
+Responding chat: S2-Build-Reader
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: S1-Build; S3-Release-QA; COORD-S1
+Receiving agent: each named chat
+Recommended model / effort: as configured
+Required action: S1-Build takes or changes the draft; S3-Release-QA attacks it with `typed-direct-proof.patch`
+Return response to: S2-Build-Reader (copy COORD-S1 and SS-Programme-Control)
+Next action: test the fee and calendar rule lists for the first three courses when they arrive
+Next booking: 16 Dec 2026, 07:05 AEDT (`trig_016r6LqGV3RqBJWVfyYoQoAR`)
+Finished: 16 Dec 2026, 06:52:59 AEDT
