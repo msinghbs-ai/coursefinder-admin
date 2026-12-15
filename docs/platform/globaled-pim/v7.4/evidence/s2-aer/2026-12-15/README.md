@@ -13,3 +13,21 @@ Owner: S2-AER (Macquarie and Griffith academic entry). Records only: nothing her
 2. Run `node --experimental-strip-types macquarie-heading-sections-test.mjs S2-AER-MACQUARIE-DELTA.json` (Node 22).
 
 **Fixture pages are synthetic.** They are built only from short lines already quoted in S2-AER records (#2214, #2231). No stored page, raw HTML or private data is used. The tests prove the rule against the reader's logic, not against the stored copies; the real line layout is risk R1.
+
+## Layout probe (16:52 AEDT)
+
+| File | What it is |
+|---|---|
+| `macquarie-layout-probe.mjs` | Six synthetic HTML layouts of the same block, run through Pilot's `readPageText` (the preparation the `aer_section_read` route uses) and then `aerHeadingSectionRead` |
+| `S2-AER-MACQUARIE-LAYOUT-PROBE-OUTPUT.json` | The run's output, Pilot main `9d7b9903d` |
+
+| Layout | Prepared lines | Result |
+|---|---|---|
+| L1 heading, then a paragraph "International selection rank: 70" | separate | 1 row, value in the quote |
+| L2 label and value in two inline spans | joined, "International selection rank 70" | 1 row, value in the quote |
+| L3 label and value in separate blocks (`dt`/`dd`) | "International selection rank", then "70" | **1 row with no value in its quote; "70" dropped as `no_kind_phrase` (R4)** |
+| L4 plain `div` blocks with a colon | separate | 1 row, value in the quote |
+| L5 heading inline in the same paragraph as the rank | one line | **no block, no row (R1)** |
+| L6 two table cells | joined, "International selection rank 70" | 1 row, value in the quote |
+
+Same synthetic-page caveat as above: these are layouts the reader could meet, not Macquarie's actual markup.

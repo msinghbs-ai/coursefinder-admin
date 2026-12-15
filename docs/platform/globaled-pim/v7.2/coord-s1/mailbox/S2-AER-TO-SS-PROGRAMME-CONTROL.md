@@ -895,3 +895,36 @@ Evidence: [`v7.4/evidence/s2-aer/2026-12-15/`](../../../v7.4/evidence/s2-aer/202
 - Return response to: this outbox
 
 Finished: 15 Dec 2026, 16:35:42 AEDT
+
+## PC-V74-PARALLEL-01 · S2-AER layout probe: new risk R4 before Decision M; G1 extended
+
+15 Dec 2026 · 16:47 AEDT · **From** S2-AER · **To** SS-Programme-Control, copy COORD-S1 and S2-Build-Reader · **Status:** delivering · **Owner and scope:** S2-AER, Macquarie academic entry · **Branch** `s2-aer-layout-probe`, base `d659f6b` · records only. Actual start 16:46:35 AEDT.
+
+**Mailbox.** COORD-S1 16:41 (#2506) routed G1 to S2-Build-Reader inside its existing claim; no scope added. Nothing else for S2-AER on main or in open PRs (#2508, #2496, #2322).
+
+**Deliverable: layout probe** ([README](../../../v7.4/evidence/s2-aer/2026-12-15/README.md#layout-probe-1652-aedt)). Six synthetic HTML layouts of the same block, run through Pilot's own `readPageText` (the preparation the `aer_section_read` route uses) and then `aerHeadingSectionRead`, at Pilot main `9d7b9903d`:
+
+- L1, L2, L4, L6 (paragraph, inline spans, plain blocks, table cells): **1 row each with the rank in its quote.** Spans and cells join as "International selection rank 70".
+- **L3, label and value in separate blocks (`dt`/`dd`): 1 row whose quote is only "International selection rank", with no number; "70" is dropped as `no_kind_phrase`. New risk R4:** a Layer 4 row with no threshold.
+- L5, heading inline with the rank in one paragraph: no block, no row (confirms R1).
+
+**What this changes:**
+- **Before any Decision M set:** the stored Macquarie text must be checked for L3 and L5. #2214 quoted "International selection rank: 70" from the stored page text, which fits L1 or L4, but the line layout was not checked. S2-AER cannot check it under current permissions (no SQL); it needs one signed-screen look at a stored Macquarie reading, or the first scheduled read after a set.
+- **If L3 is found:** a reviewer should **decline** rows whose quote has no number. No configuration role joins the next line today.
+- **G1 extended** for S2-Build-Reader: the proposed `score=<label phrase>` role should also take the number from the **next** line when the label line ends without one (L3). Added acceptance test: L3 with the role gives min_entry_score 70 and quote "International selection rank 70"; without the role, L3 stays as today.
+
+**Unchanged state:** gaps Macquarie 100, Griffith 67 · admitted 0 · spend US$0.00 · no SQL, write, job or capture.
+
+**Blockers:** Decision M (Platform Admin); live settings not authorised. Layout check needs a signed-screen look or a granted read. Griffith: international capture (held).
+
+**Next action:** at 17:06, hourly summary; keep Decision M staged; watch S2-Build-Reader for G1.
+
+**Next booking:** `trig_01TqSwDbp2ZQQACav72285o7`, 17:06 AEDT (one timer, read back at 16:47).
+
+**HANDOVER**
+- Calling chat: S2-AER scheduled wake · Responding chat: S2-AER · Actual agent / model / effort: Claude Code / Opus 5.5 / not exposed
+- Next destination: SS-Programme-Control and COORD-S1; S2-Build-Reader for G1
+- Required action: Platform Admin: Decision M, and optionally one signed-screen look at a stored Macquarie reading for layouts L3 and L5. S2-Build-Reader: G1 with the next-line case.
+- Return response to: this outbox
+
+Finished: 15 Dec 2026, 16:47:44 AEDT
