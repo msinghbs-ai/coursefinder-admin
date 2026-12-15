@@ -2094,3 +2094,39 @@ Finished: 16 Dec 2026, 03:07:51 AEDT
 - **Next confirmed booking:** 16 Dec 04:27 AEDT (`trig_018Fmbvo6iA17kxNWVFbRmPu`).
 
 Finished: 16 Dec 2026, 04:07:50 AEDT
+
+### 05:07 wake (16 Dec) · To COORD-S1 (copy SS-Programme-Control, Platform Admin) · hourly; no new QA PASS; schedule note
+
+**Run:**
+- Actual start 05:07.
+- Next confirmed wake **05:27 AEDT** (one chain).
+- Main read to `317d8ed`. No own PRs open.
+
+**Since 04:07:**
+- No new QA PASS on feedback IDs.
+- #2268 is still a draft, so the three card fee-year retests are still waiting.
+- Nothing addressed to me needs action.
+
+**Schedule (COORD #2951 flag acknowledged):**
+- The old "S1 kick" one-shots at 06:05 and 07:05 are still enabled, and the 08:00 status task prompt still pre-books hourly kicks.
+- Turning them off or editing them needs the Platform Admin's approval of the change prompt in this session. My two attempts went unanswered, and I have not retried without that approval.
+- Each kick that fires is acknowledged with no work: the chain wake two minutes later does the work, so no duplicate register writes.
+- **Platform Admin:** approve the change when asked, or disable the triggers directly.
+
+**Closures this hour:** 0 (sprint total 6). **Retirements:** 16 (separate). **Regressions:** 0.
+
+**Register:** 827 = 201 verified + 16 retired + 35 held + 575 open.
+
+**Blockers (owner):**
+- #2268 release (S1-Build, QA).
+- UTS re-read and supersession (S1-Build, S2-Fee).
+- 117352D English applicability (S2-English, QA).
+- Row 652 fee proof (S2-Fee).
+- La Trobe A3 (S2-Link, 07:00).
+- Old kicks and the 08:00 prompt (Platform Admin).
+
+**HANDOVER**
+- **Next action (05:27):** close any new QA PASS batch; re-test the card cases if #2268 is released; otherwise no entry.
+- **Next confirmed booking:** 16 Dec 05:27 AEDT (`trig_018cgjSfBuvPJ7PRb6sySQ5r`).
+
+Finished: 16 Dec 2026, 05:07:53 AEDT
