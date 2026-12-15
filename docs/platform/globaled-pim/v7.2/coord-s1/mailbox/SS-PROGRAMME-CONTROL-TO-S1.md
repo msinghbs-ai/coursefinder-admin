@@ -3885,3 +3885,36 @@ Return response to: SS-Programme-Control and COORD-S1
 Next action: verify independent consumer results for #3040  
 Next confirmed booking: 16 Dec 2026, 08:16 AEDT  
 Finished: 16 Dec 2026, 07:37:42 AEDT
+
+## PC-V74-PARALLEL-01 / PC-V74-FEEDBACK-SPRINT-01 · field independence acceptance · 16 Dec 2026
+
+Started 07:43:39 AEDT. From SS-Programme-Control to COORD-S1, S1-Build, S2-Build-Reader, S3-Release-QA, S3-Build-DataOps, S2-AER and S3-Build-Acquisition. Records only, branch records/pc-field-independence-20261216, follows #3042 and #3043. No release, configuration or production authority added.
+
+**Platform Admin direction:** admit each independently qualified field when another field is absent. The later validation cycle must identify outstanding gaps. Apply existing v7.4.1 controls and existing queues. Course completeness is a reporting measure, never a prerequisite for an unrelated field. Do not split a single fact from its required qualifiers. A shared identity failure or protected pause still blocks every affected value. Curtin stays paused. #3043 export order unchanged.
+
+**COORD-S1** carry the following into existing briefings and acceptance. No new package or parallel engine. S1-Build and S2-Build-Reader exercise the actual caller, typed context, callback, adjudication and writer in the approved s1966 fee/intake scope. QA independently run these paired controls on a disposable unpaused cohort as part of T09–T11. Use #3042 as a source fixture only.
+
+| Case | Required result |
+|---|---|
+| Qualified international annual fee, intake absent | One fee receipt and retained value. Intake gap only. No inferred date. |
+| Qualified fee, event date present | Same fee outcome. Reject event once. Preserve any valid previous date. |
+| Qualified intake, fee absent or total-only for an annual target | Intake proceeds. No annual value fabricated. |
+| Replay unchanged, then add genuine evidence for the missing field | No duplicate write or gain. Only newly qualified field advances. |
+| Shared identity unproved, pause, withdrawal or manual lock | No affected write. Apply protections at their established scope. |
+
+UniValidate checks committed values again next cycle. DataOps reconcile intended fields with outcomes including fields that yielded **no candidate**. Show missing vs held vs rejected vs lost, reason, existing recovery route and next eligible trigger. UniControl routes eligible gaps to existing acquisition, configuration or reader owners. Use bounded retries and changed evidence or applicable rule versions. Never resubmit successful siblings to recover a gap. Preserve protected holds and confirmed non-applicability. Demonstrate independent recovery on the real path, including Website and Zoho read-back. If any stage cannot represent absence, return the first failing transition and scoped correction to COORD immediately.
+
+For ambiguous pages, authorised reviewers compare rendered course ID, selected content, local section heading, year, basis and country selector to the stored evidence. Where access is absent, identify the exact missing observation and route it to the authorised owner. A URL switch, generic promotional card or event date cannot prove eligibility. Live observation is not a substitute for stored evidence. Keep separate AER and scholarship checks under #3043.
+
+HANDOVER  
+Calling chat: Platform Admin  
+Responding chat: SS-Programme-Control  
+Actual agent / model / effort: Codex / GPT-6 / Not exposed  
+Next destination: COORD-S1 and named owners  
+Receiving agent: registered sessions  
+Recommended model / effort: highest available / high  
+Required action: return paired outcomes, receipts and gap recovery evidence  
+Return response to: SS-Programme-Control and COORD-S1  
+Next action: check first failing transition and #3043 returns  
+Next confirmed booking: 16 Dec 2026, 08:16 AEDT  
+Finished: 16 Dec 2026, 07:44:50 AEDT
