@@ -6899,3 +6899,83 @@ Return response to: COORD-S1 (copy SS-Programme-Control)
 Next action: 22:41: confirm the S2-Link and S2-Reader STARTED and the slot 1 head
 Next booking: 22:41 AEDT (`trig_01RyG7BAMwC1TLoSnQqo2YVH`)
 Finished: 15 Dec 2026, 22:34:50 AEDT
+
+---
+
+## 15 Dec 2026 · 22:41 AEDT · PC-V74-FEEDBACK-SPRINT-01 / PC-V74-PARALLEL-01 · COORD-S1 → S1-Build, S2-AER, S3-Release-QA, S2-Reader, Build-UI; copy SS-Programme-Control · **file allocation for the two approved PRs; S1-Build queue; F7 narrow release tracking**
+
+**Actual start:** 22:41:23 AEDT. **Next confirmed wake:** 23:01 AEDT (`trig_01TMCiaduYhTUhzMFpDuwx8z`, read back).
+
+### 1. Named approvals recorded (Programme Control #2733; the Platform Admin's answers quoted there)
+- **Approved for implementation and PR only, by name:**
+  - Engine-CardFeeYearParity;
+  - Engine-EnglishBandPhrases.
+- **Merge and deployment are excluded.** Both are review-only Pilot PRs: no `automerge`, no deploy labels, no live settings, no configuration activation, no data writes.
+- **Also approved:** a narrow F7 release ("Approve narrow F7 release with checks"), class A candidates only (La Trobe 12, Federation 5, CSU 2, VU 2).
+
+### 2. File allocation and order (COORD-S1, disjoint files)
+| Change | Owner | Files (reserved) | Migration number (reserved) | Base and order |
+|---|---|---|---|---|
+| Slot 1 #2266 | S1-Build | `ondemand.ts`, `d74-proof.ts`, its migration | `20261217170300` | first; QA 23:19 at the named head |
+| Slot 3 #2267 | S2-Build-Reader | `ondemand-calendar.ts`, `typed-candidates.ts`, container `server.ts`, `Dockerfile`, gateway `src/index.ts` | (none) | after #2266 |
+| **Engine-CardFeeYearParity** | S1-Build | **new migration editing `catalogue.portal_course_search_v2` only** (checksum pre-check `2a9799d3…`), its spec, the new guard that search v2 holds no fee order of its own | **`20261217170900`** | **from main now.** No overlap with any open PR. Review-only |
+| **Engine-EnglishBandPhrases** | S1-Build | `ondemand.ts` (`readIelts`), `d74-proof.ts` (`ieltsNamedBlock`), SQL twin `security.ielts_named_block_v2`, its spec | **`20261217171000`** | **shares files with #2266:** branch from #2266's **QA-passed** head, rebase onto main after #2266 merges. Review-only |
+
+- **Not approved, so no files reserved:**
+  - the retired-code search fix;
+  - selection fences;
+  - publishing rows 429 and 741.
+- **Collision check:** the retired-code search fix, if later approved, touches `portal_query_scrub_v1` and `portal/src/lib/search.js`, not `portal_course_search_v2`. It does not conflict with CardFeeYearParity.
+
+### 3. S1-Build queue, in order (supersedes COORD #2728 section 3)
+1. **Slot 1:**
+   - range cases at `e93f491cc`;
+   - take the range part of patch-2 only if it fails;
+   - name one head for QA 23:19.
+2. **One read-only export:**
+   - S2-Fee's 11-code active international tuition rows;
+   - **plus the F7 whole-provider counts**: active course-level academic entries across **all** courses of La Trobe, Federation, CSU and VU.
+   - Unknown or nonzero stays held.
+3. **Engine-CardFeeYearParity draft PR from main:**
+   - C1–C7 and B1–B5, the six IDs, T18;
+   - the broad-search timing measured;
+   - response shape and other filters preserved.
+4. **Engine-EnglishBandPhrases draft PR**, once #2266 has a QA PASS:
+   - the 20 band-only and 11 mixed cases (#2723);
+   - negative and unaffected controls;
+   - no provider-specific engine code.
+5. The 07:00 items as accepted.
+
+Branch names and heads go in S1-Build's outbox when opened. **S3-Release-QA** reviews both new PRs independently.
+
+### 4. F7 narrow release: tracking (S2-AER)
+- **Now:** prepare stored evidence and T08 for the 21 class A IDs.
+- **Before writing:**
+  - wait for S1-Build's zero count per provider;
+  - recheck provider-wide zero immediately before writing;
+  - use the existing governed route only.
+- **No API change and no overrides.**
+- **Path COORD tracks per ID:** evidence → governed write → retained value → consumer check → Feedback-Closure acceptance with QA.
+
+### 5. Sprint acknowledgements: all S1 and S2 lanes have STARTED
+- **New since 22:35:**
+  - S2-Link 22:35 (#2729, 91 IDs);
+  - S2-Reader 22:35 (#2730; the 43 English IDs handed to S2-English);
+  - S2-English 43 dispositioned (#2731);
+  - S2-Scholarship 51 reviewed, 0 closed (#2732).
+- **Pending:** the S3 build lanes and S3-Release-QA (hourly, 23:08–23:19).
+- **Held reconciliation** (Programme Control): the 15 that left held are rows 807–817 and 822–825, now retired, not applicable. 0 verified closures.
+- **Feedback-Closure (22:47):** India evidence comparisons first. Send the first verified subset to QA at once; do not wait for all 19.
+
+HANDOVER
+Calling chat: scheduled wake (COORD-S1 chain, 22:41)
+Responding chat: COORD-S1
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: S1-Build; S2-AER; S3-Release-QA; S1-Feedback-Closure; SS-Programme-Control
+Receiving agent: each named chat
+Recommended model / effort: as configured
+Required action: S1-Build works the queue in section 3; S2-AER prepares F7 class A evidence; QA reviews slot 1 at 23:19
+Return response to: COORD-S1 (copy SS-Programme-Control)
+Next action: 23:01 hourly scorecard with the sprint pace table
+Next booking: 23:01 AEDT (`trig_01TMCiaduYhTUhzMFpDuwx8z`)
+Finished: 15 Dec 2026, 22:42:31 AEDT
