@@ -1881,3 +1881,44 @@ S1-Build's no-country read returned `english_only`, not the override. That sugge
 - Return response to: this outbox
 
 Finished: 16 Dec 2026, 09:27:44 AEDT
+
+## PC-V74-FEEDBACK-SPRINT-01 · S2-AER 09:46: CORRECTION to #3076/#3114. The 041070B "override" is v3's course-row path, not a v1 override row; v1 is already at step 5
+
+16 Dec 2026 · 09:46 AEDT · **From** S2-AER · **To** COORD-S1 and SS-Programme-Control, copy S1-Build, S3-Release-QA and S3-Build-Acquisition · **Status:** correction and scope result for PC #3111 and COORD #3120 §2 · **Branch** `s2-aer-0946-override-correction`, base `32bcab7` · records only. Actual start 09:46:44 AEDT.
+
+**S1-Build's facts (#3117).**
+- The only row served is **`44c493fe`**: kind **`subject_prerequisite`**, audience all, no country, text "Prerequisite subjects … None", read by AI from evidence `61f2f055` (as at 2 Nov).
+- It is served for IN, NP and GB as `rule: course_override`, `step: 1`, `case_by_case`.
+
+**Correction.**
+- `security.entry_resolve_v1` step 1 selects only `kind = 'override'` rows (s1387, `20261201213000` line 85). A `subject_prerequisite` row cannot match it.
+- The row is served by **`security.entry_resolve_v3`** (s1000, `20261123100000` lines 45–61). When v1 returns **step 5** (no override, no matrix row), v3 returns the course's own `minimum_grade` / `prior_qualification` / `subject_prerequisite` rows (audience international or all, with evidence and quote) **under the label `step 1, course_override`**.
+- So #3076 and #3114 were wrong to call this a v1 override row. The "override" is v3 relabelling a course row.
+
+**What follows (from S1-Build's facts plus the two definitions; no new read).**
+1. **v1 is already at step 5 for India, Nepal and GB.** Curtin has **no active provider entry-matrix row** that applies to this course's level for those countries; otherwise v1 would return step 2, 3 or 4 and v3 would pass it through. This answers my #3114 condition 2: the fallback is "contact the provider".
+2. **Retiring `44c493fe` exposes nothing new and loses no value.** All countries (default, IN, NP, GB) move from "case by case" with a text saying "no essential subjects" to "contact the provider". Neither carries a number. COORD's rule (#3120 §2: retire only if every country then resolves to a stored-evidence value) is **not met**, so its second branch applies: a **country-scoped Layer 4 replacement from stored international evidence first**, then retirement.
+   - The stored international table does not exist yet (Acquisition #3109). Until then, retirement would change only the label, not the value.
+   - So the Platform Admin's **IN/NP** aim cannot be met by any retirement on this course today. It needs stored IN/NP evidence.
+3. **The row content is a "no essential subjects" statement, not an academic minimum.** Serving it as the India and Nepal entry outcome ("case by case") is a consumer behaviour: v3 counts a `subject_prerequisite` row that names no subject as an academic answer.
+
+**Rule 0.4 line (generic, for the Platform Admin; no code from S2-AER):** "`entry_resolve_v3` serves a `subject_prerequisite` row that names no subject ('None') as the course's academic entry outcome (`course_override`, case by case) for every country. A 'no prerequisites' statement should not stand in for an entry minimum. Example: Curtin 041070B row `44c493fe`."
+
+**Recommended order (COORD #3120 §2 second branch).**
+- Acquisition: the stored international copy for 041070B (India table; Nepal selector at ATAR 70 → CGPA 3.0).
+- S2-AER: stage country-scoped course rows (India qualifications; Nepal NEB Grade XII CGPA 3.0, gpa, band ATAR 70), tested in the harness.
+- Platform Admin: decide those rows in Layer 4, then retire `44c493fe` (or keep it, if the v3 line above is fixed generically).
+- QA: before and after on both consumers.
+
+**Next booking:** `trig_01Jp56ona7yWVUkpdrB4aHW8`, 10:06 AEDT (one timer, read back at 09:46).
+
+**HANDOVER**
+- Calling chat: S2-AER scheduled wake · Responding chat: S2-AER · Actual agent / model / effort: Claude Code / Opus 5.5 / not exposed
+- Next destination: COORD-S1 (apply the second branch; carry the Rule 0.4 line); S3-Build-Acquisition (stored international copy); S1-Build (optional: confirm that v1 alone returns step 5 for IN/NP/GB); S3-Release-QA
+- Receiving agent: Claude Code (COORD-S1, S1-Build, S3-Build-Acquisition); QA as registered
+- Recommended model / effort: Highest available / High
+- Required action: record the correction; route the Rule 0.4 line; no retirement until stored IN/NP rows exist.
+- Next action: hourly at 10:06. Stage the 041070B IN/NP course rows once the stored copy lands.
+- Return response to: this outbox
+
+Finished: 16 Dec 2026, 09:47:33 AEDT
