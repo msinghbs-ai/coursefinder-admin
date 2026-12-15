@@ -24,7 +24,7 @@ The stale-year rule is S1-Build's and is already in #2266.
 ```json
 {"typed": {
   "context": {"provider_id": "", "course_id": "", "evidence_id": "", "evidence_role": "", "mapping_id": "", "mapping_version": 0, "mapping_digest": "", "reader_build": ""},
-  "rules": {"date_role_patterns": ["commencement=<pattern>", "application=<pattern>", "event=<pattern>"], "currency_patterns": ["<ISO code>=<pattern>"]}}}
+  "rules": {"date_role_patterns": ["commencement=<pattern>", "application=<pattern>", "event=<pattern>"], "fee_role_patterns": ["tuition=<pattern>", "domestic=<pattern>", "deposit=<pattern>"], "currency_patterns": ["<ISO code>=<pattern>"]}}}
 ```
 
 - Patterns are PostgreSQL regular expressions in the existing `name=pattern` form (as `fees.period_patterns`). They are configuration. The engine holds none.
@@ -54,6 +54,7 @@ The stale-year rule is S1-Build's and is already in #2266.
 | `year_ambiguous` | The page does not show which year the fee belongs to (one amount under two years, a missing cell), or the reader refused the fee as `pattern_year_ambiguous` or `year_not_associated`. From 21:47 on 15 Dec 2026 this uses the reader's `amountYear` rule on the stored page, not the quote alone. If the quote is not found on the page, a quote printing several years is ambiguous |
 | `year_unproved`, `year_conflict`, `observed_year_not_target` | No year proof; the page prints the value under another year, or the quote prints only another year; the value belongs to another year |
 | `amount_malformed`, `basis_unproved` | Not an amount; no stated basis |
+| `fee_role_rule_missing`, `fee_role_unproved`, `fee_role_ambiguous`, `fee_role_<name>` | No rule; the page does not say what the amount is for; it says more than one thing; it says something other than `tuition` (added 16 Dec 2026, local head `689d9544`) |
 | `currency_rule_missing`, `currency_unproved`, `currency_conflict` | No rule; no match; more than one match |
 | `not_a_calendar_date`, `date_not_resolved` | The printed date does not exist; a period with no calendar date |
 | `calendar_month_mismatch` | The calendar date is not in the month the page states (Rule B) |
