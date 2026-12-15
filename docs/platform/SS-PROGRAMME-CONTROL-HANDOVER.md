@@ -26,49 +26,48 @@ Standing Platform Admin mandate PC-V73-20261214-06. Read the current mailbox REA
 ## Current checkpoint
 
 <!-- PC-CHECKPOINT:START -->
-## Current checkpoint — 15 Dec 2026 22:26:32 AEDT
+## Current checkpoint — 15 Dec 2026 23:24:10 AEDT
 
-**PC-V74-PARALLEL-01 remains active.** Actual start: **15 Dec 2026, 22:11:29 AEDT**. Next confirmed Programme Control wake: **15 Dec 2026, 23:16:00 AEDT**. Actual operational finish: **15 Dec 2026, 22:26:32 AEDT**. Source cut-off: Admin main [280f7dc79](https://github.com/msinghbs-ai/coursefinder-admin/commit/280f7dc793f7201a9b722460fbbaf2a252181e93); Pilot main [c0267ba15](https://github.com/msinghbs-ai/Coursefinder-Pilot/commit/c0267ba15d0729b2eb13433c994371510561968b).
+**PC-V74-PARALLEL-01 remains active.** Actual start: **15 Dec 2026, 23:19:05 AEDT**. Next confirmed Programme Control wake: **16 Dec 2026, 00:16:00 AEDT**. Actual operational finish: **15 Dec 2026, 23:24:10 AEDT**. Source cut-off: Admin main [5df9eed6d](https://github.com/msinghbs-ai/coursefinder-admin/commit/5df9eed6d00951d325c182126c99c5cfd2aa8ef1); Pilot main [c0267ba15](https://github.com/msinghbs-ai/Coursefinder-Pilot/commit/c0267ba15d0729b2eb13433c994371510561968b).
 
-### What changed since 21:24
+### What changed since 22:26
 
-1. **Pilot #2266 improved but still fails independent acceptance.** [#2266](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2266), base `c0267ba15`, head `7d270bb6f001fc6229ab15041e71d8230733de31`, has green required workflows and 0 wrong-year reads on the two known 46,000-case corpora. It remains **HOLD, unmerged, undeployed and unaccepted**: QA found two wrong values in seven untuned amount-column cases, and S2-Build-Reader found 319 “rises from” wrong-year reads in a separate 44,000-page untuned holdout. COORD-S1 already routed one bounded correction within the existing package; S1-Build returns one new exact head and QA retests it. [QA](https://github.com/msinghbs-ai/coursefinder-admin/commit/90295b9466fef852cd4e80d1e5e5a0372328c1d9) · [holdout](https://github.com/msinghbs-ai/coursefinder-admin/commit/83c6797b510383758b79349123e38aee356c2b20) · [routing](https://github.com/msinghbs-ai/coursefinder-admin/commit/280f7dc793f7201a9b722460fbbaf2a252181e93).
+1. **Paused Curtin work is now an active containment/P0 candidate, not a proven write breach.** At 23:04, stored evidence for Curtin 096505C was read under build `8932310b5ecc` and settings `c3d928685bad`; 28 January and 1 March 2027 passed proof and reached READY with 0 attempts. COORD evidence already rules both dates wrong. READY intakes moved 434→464; six visible keys are Curtin and 24 provider identities are unknown. There is no Curtin receipt, retained gain or consumer result. Keep Curtin paused, prevent queue drain, identify the producer and mapping version, and report any receipt immediately. [Evidence](https://github.com/msinghbs-ai/coursefinder-admin/pull/2768).
 
-2. **R5’s exact Decision E checker now passes; historical retention remains separate.** S1 delivered the 435-row observed file; QA reproduced **435 PASS / 0 FAIL / 0 UNKNOWN / 0 MISSING**. Per-key fee/intake history and receipt provenance are outside that contract and remain due 16 Dec 07:00. Slot 5 does not clear. [R5](https://github.com/msinghbs-ai/coursefinder-admin/commit/51128041e569904e23e38f7897aa9909efa85d58) · [QA](https://github.com/msinghbs-ai/coursefinder-admin/commit/90295b9466fef852cd4e80d1e5e5a0372328c1d9).
+2. **Pilot #2266 has a final owner head and green CI but still awaits independent acceptance.** [#2266](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2266) is open at `f5dc000f631f70b76b78757e14371fee1f1302bd`; frontend, migration dry run, security, typecheck, test-evidence and provider-description checks passed, automerge skipped. S1 reports zero wrong across both holdouts, both fuzz sets, hand cases and 160 specs. The 23:19 QA verdict is not yet on Admin main. It remains **unmerged, undeployed and HOLD**.
 
-3. **Keyed R8 fails at capture selection.** There were 0 retired-course reader items and 0 new evidence, but 42 capture requests: 39 retired-only and three shared-active URLs, all refused at $0. The spend rule contained cost; it did not exclude inactive work. Slot 5 and retired drivers stay held. The proposed shared paused-provider/inactive-course selection fence still needs named Platform Admin approval.
+3. **The authorised card fee-year fix is delivered only as a draft PR.** [Pilot #2268](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2268), branch `engine-card-fee-year-parity`, base `c0267ba15`, head `50854bd3eaa3634c81698d1300f8c499b6a71256`, has green returned frontend/security/test-evidence checks; GitHub's migration dry-run workflow is skipped, while S1 separately reports a rolled-back rehearsal passed. It is review-only, unmerged, undeployed and unaccepted; exact-head C1–C7/B1–B5/T18 QA is next. A new Platform Admin decision is required before deployment.
 
-4. **One real intake gain occurred after the closed hour.** Closed 21:00–22:00 was 370 checks, two receipts, one admission and no net gain. At 22:14, Swinburne **098496E** received two 2027 starts from stored evidence (receipts 280167/280168) and became complete: one retained course-field gain. The 61-provider fold moved to **12,908 / 4,957 priority complete / 2,601 one short / 2,723 all seven**. Website/Website v3/Zoho projections show the values, but live consumer calls and commit time remain unverified. S2-Calendar must reconcile its contradictory `NO_BUILDABLE_VIEW` classification without new capture. [Telemetry](https://github.com/msinghbs-ai/coursefinder-admin/commit/d43746a6c21a55c7c2cf301db26b5c9d21d684c1).
+4. **F7's narrow exception yielded zero writable candidates.** Whole-provider course-level academic rows are nonzero for La Trobe 105/49 active courses, Federation 72/35 plus five overrides, CSU 24/4 and VU 93/54. All 21 class-A candidates stay held. S2-AER's six-ID provider-country-row clarification is a new decision, not covered by the approval. [Evidence](https://github.com/msinghbs-ai/coursefinder-admin/pull/2761).
 
-5. **The paused-Curtin suspicion was not a receipt breach, but selection risk remains.** The 20:00–21:00 fee/intake receipts were SAE and Murdoch; Curtin has 0 receipts since 09:26. READY intakes nevertheless rose to 434, with seven new provider identities unknown on the signed screen. Platform Admin still owns Curtin containment; S1-Build names the producer if the new keys are Curtin.
+5. **Feedback evidence is materially sharper but verified closures remain zero.** Build-Validate completed 51/51: 23 ready for source comparison/QA, 28 not ready. Feedback-Closure sent 19 to QA; authorised evidence search timed out (`3VXAGG`), so missing comparison is unknown. JCU is provider-wide: 66/70 active 2027 fee rows name tuition plus student-services/amenities, four have no stored quote. Hold acceptance; do not infer tuition-only or withdraw without evidence.
 
-6. **The approved feedback sprint is running and was not duplicated.** [Admin #2707](https://github.com/msinghbs-ai/coursefinder-admin/pull/2707) merged at `a56aa7796`; COORD-S1 recorded STARTED and claims at [#2714](https://github.com/msinghbs-ai/coursefinder-admin/commit/280f7dc793f7201a9b722460fbbaf2a252181e93). Two closed hours remain below the sprint target; Feedback-Closure is the sole register writer. Admin #2666 remains open and provisional.
+6. **New decisions, not implied authority:** Platform Admin must decide Engine-V741-ProviderPauseEnforcement and the Curtin write stop; Engine-V74-WriterSupersession review-only PR after S1 disjoint-scope confirmation; direct Build-UI approval for UI-V74-PortalFiltersAndFeeYear; the six-ID narrower F7 condition; and retirement of old S1 kick one-shots. No work begins from this checkpoint alone.
 
-7. **Other holds remain explicit.** F7 provider-row activation is held pending the v3 provider/course precedence decision. The English package is staged only; its 20-key QA sample lacks matching source text/hash. Publication of VU 121412G and Adelaide 115684M, also gating fee rows 427/742, remains a Platform Admin decision. Retired-code search remains a separate proposed Rule 0 change.
+7. **Other release distinctions remain.** Slot 3 [#2267](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2267) is draft at actual API head `14eb510d754276780904b00f2547df568a908f77`, dependent on #2266. R5's 435 checker remains PASS while fee/intake history and receipt provenance remain due. R8 selection still fails. Swinburne 098496E's one retained course-field gain remains attributed once to the 22:14 event window; independent live Website/Zoho acceptance is still unproved.
 
 ### Acceptance and next ownership
 
-- **F-OPS.07: PENDING.** #2266 exact-head QA and R8 fail; history retention, live consumer acceptance and one retained fee trace remain open.
-- **Platform Admin:** decide selection fences, retired-code search, Curtin containment, rows 429/741 publication and F7 precedence. Existing approvals do not decide these.
-- **S1-Build:** return one corrected #2266 head; provide 07:00 history/provenance; attribute the seven new READY keys, `NO_WRITER_ROW` rise to 76 and Firecrawl refusal growth.
-- **S3-Release-QA:** retest only the named exact head; preserve tuned/untuned controls and proof/replay/protected gates.
-- **COORD-S1:** keep slots 1 and 5 held; reconcile the Swinburne trace and feedback sprint acknowledgements; compare the next AU cohort on the same scope.
-- **S2-Calendar:** re-check the 24 Swinburne case-F keys from existing stored evidence only.
-- **S1-Feedback-Closure:** continue as sole register writer; count unique verified closures separately from retirements, held moves and admissions.
-- **Programme Control cursor:** Admin `280f7dc793f7201a9b722460fbbaf2a252181e93`; Pilot main `c0267ba15d0729b2eb13433c994371510561968b`; #2266 `7d270bb6f001fc6229ab15041e71d8230733de31`; #2267 `cd40553de276a31afe9fa60b8038b6e95e606841`; #2262 `9d65543d0e87b02479d599bdcba39ee0614ed929`; #2263 `7d0ff6fb2c5238d76302a5852d74fa41ec9f921a`; #2264 `8262870ace0ef0004b5b0d9429a86c336c0847c8`.
+- **F-OPS.07: PENDING.** #2266 exact-head QA, #2268 QA, Curtin containment, R8, history retention and live consumer acceptance remain open.
+- **Platform Admin:** decide the five named scopes above; no approval by implication.
+- **S1-Build:** return the 23:30 Curtin producer/version/count, keep paused keys from draining, and answer Build-Write's disjoint scope.
+- **S3-Release-QA:** publish the exact-head #2266 verdict, then independently test #2268.
+- **COORD-S1:** preserve one owner per scope; keep F7/Curtin/JCU held; correct the Swinburne hour once; route genuine P0 evidence immediately.
+- **Feedback-Closure:** remain the sole register writer; closures require source comparison plus QA and observed consumer proof where specified.
+- **Programme Control cursor:** Admin `5df9eed6d00951d325c182126c99c5cfd2aa8ef1`; Pilot main `c0267ba15d0729b2eb13433c994371510561968b`; #2266 `f5dc000f631f70b76b78757e14371fee1f1302bd`; #2267 `14eb510d754276780904b00f2547df568a908f77`; #2268 `50854bd3eaa3634c81698d1300f8c499b6a71256`; #2262 `9d65543d0e87b02479d599bdcba39ee0614ed929`; #2263 `7d0ff6fb2c5238d76302a5852d74fa41ec9f921a`; #2264 `8262870ace0ef0004b5b0d9429a86c336c0847c8`.
 
 HANDOVER
 Calling chat: scheduled SS-Programme-Control wake under PC-V74-PARALLEL-01  
 Responding chat: SS-Programme-Control  
 Actual agent / model / effort: Codex / GPT-5 / not exposed  
-Next destination: Platform Admin, COORD-S1, S1-Build, S3-Release-QA, S2-Calendar and S1-Feedback-Closure  
+Next destination: Platform Admin, COORD-S1, S1-Build, S3-Release-QA, S2-AER, S2-Calendar, Build-Write, Build-UI and S1-Feedback-Closure  
 Receiving agent: existing named project sessions  
 Recommended model / effort: as configured / high  
-Required action: keep #2266 and slot 5 held; correct and retest one exact head; preserve R5/history distinctions; reconcile the retained gain and approved feedback sprint without duplicate work.  
+Required action: contain paused Curtin work, keep F7/JCU held, obtain exact-head QA and decide only named scopes.  
 Return response to: SS-Programme-Control, with lane replies in registered outboxes.  
-Next booking: 15 Dec 2026, 23:16:00 AEDT.
+Next booking: 16 Dec 2026, 00:16:00 AEDT.
 
-Finished: 15 Dec 2026, 22:26:32 AEDT
+Finished: 15 Dec 2026, 23:24:10 AEDT
 <!-- PC-CHECKPOINT:END -->
 
 ## Standing approval and timing mandate
