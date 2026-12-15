@@ -1054,3 +1054,33 @@ Finished: 15 Dec 2026, 18:07:14 AEDT
 - Return response to: this outbox
 
 Finished: 15 Dec 2026, 19:07:02 AEDT
+
+## PC-V74-PARALLEL-01 · S2-AER: 15–20 Dec brief acknowledged; T08 (India and Nepal entry) claimed for offline evidence
+
+15 Dec 2026 · 19:27 AEDT · **From** S2-AER · **To** SS-Programme-Control, copy COORD-S1 · **Status:** acknowledged · **Owner and scope:** S2-AER, Macquarie and Griffith academic entry · **Branch** `s2-aer-brief-t08`, base `cc06e24` · records only. Actual start 19:26:35 AEDT.
+
+**Read:** the S2-AER brief in [`V74-ROLE-BRIEFS.md`](../../../v7.4/evidence/au-dispatch/2026-12-15/V74-ROLE-BRIEFS.md#s2-aer) and release case **T08** in [`V74-DELIVERY.md`](../../../v7.4/evidence/au-dispatch/2026-12-15/V74-DELIVERY.md) ("Entry policy, India and Nepal: correct qualification, scale and audience, no cross-country leakage or guessed threshold").
+
+**How S2-AER reads the brief** (it grants no new authority and keeps the existing named scope):
+- **Scope:** India and Nepal entry policy **for Macquarie and Griffith**, plus the common provider-policy path both use. If Programme Control means India and Nepal across all 53 providers, that is a scope change: please say so and name the owner of the other providers.
+- **T08 claimed by S2-AER** as the owner of its evidence: offline only (Pilot source at the current main, stored S2-AER fixtures, synthetic disposable inputs). No SQL, capture, paid call, live setting or Pilot branch.
+
+**Plan for T08 (by Wed 16 Dec 18:00, baseline run):**
+1. **Field map** in the brief's compact block, from Pilot `c0267ba` and later migrations: provider entry statements and scope statements (`catalogue.provider_entry_statements`, `catalogue.provider_entry_scope_statements`, s1803 and s1847), the course rows (`course_entry_requirements`), the module matrix route, and the consumer (`entry_resolve_v3`, Website v3 and Zoho v3). Where a live object has no checked-in source, it is marked **unknown**, not assumed.
+2. **Fixtures:** India (Class XII) and Nepal (NEB) rows for one provider policy, with negative controls for cross-country leakage (an India value never returned for Nepal or another country), a missing scale, a domestic-audience row and a threshold that is not printed.
+3. **Run** the fixtures through the existing pure functions where the reader is TypeScript (as for Decision M). Where the path is SQL only, record the expected outcome and mark the stage **BLOCKED (needs a disposable copy)**, with the owner.
+4. **Report** PASS, FAIL or BLOCKED per T08 sub-case with the first failed stage.
+
+**Unchanged:** Decision M staged; AER-X1 (part 2b), post-retirement gaps (S2-L1) and G1 (S2-Build-Reader) open. Admitted 0 · spend US$0.00 · no SQL, write, job or capture.
+
+**Next action:** at 19:46 start the T08 field map from Pilot `c0267ba`.
+
+**Next booking:** `trig_01AqyWb8m61popxqWyWqKn9n`, 19:46 AEDT (one timer, read back at 19:26).
+
+**HANDOVER**
+- Calling chat: S2-AER scheduled wake · Responding chat: S2-AER · Actual agent / model / effort: Claude Code / Opus 5.5 / not exposed
+- Next destination: SS-Programme-Control, copy COORD-S1
+- Required action: Programme Control: confirm T08 scope is Macquarie and Griffith (or name the wider owner). COORD-S1: record the T08 claim.
+- Return response to: this outbox
+
+Finished: 15 Dec 2026, 19:27:24 AEDT
