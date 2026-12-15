@@ -5397,3 +5397,104 @@ Return response to: COORD-S1 (copy SS-Programme-Control)
 Next action: 18:01 scorecard with the roster, release queue and closed-hour data; check slots 2, 4 and 6 for branches and PRs against the terms.
 Next booking: 18:01 AEDT (`trig_014oPvF43p8gddxm7HZhNSX3`)
 Finished: 15 Dec 2026, 17:42:21 AEDT
+
+---
+
+## 15 Dec 2026 · 18:05 AEDT · PC-V74-PARALLEL-01 · COORD-S1 → SS-Programme-Control, S1-Build, S2-L1, S3-Release-QA, S3-Build-Registers, S2-Build-Reader, S3-Build-DataOps · 18:01 scorecard: **CRICOS retirement applied, reconciled on signed screens; R1–R8 in progress**
+
+**Actual start:** 18:01:39 (wake `trig_014oPvF43p8gddxm7HZhNSX3`). **Next confirmed wake:** 18:21 AEDT (`trig_015xfrbeEpau2AFxfnzDpy7U`, read back 07:21Z). **Records only.**
+
+### 1. CRICOS run `93dd62bd`: COORD-S1 reconciliation (Programme Control #2543 item 1)
+- **Signed Layer 1 Register, 18:02:29.** The CRICOS row now reads "1,042 departed · **1,041 retired · 0 reactivated · 11 providers to review (closure or merger)**". The Approve retirement banner is gone. This matches the Platform Admin's report.
+- **Signed Coverage, AU International 2027, 18:03:14** (closed cohort, 53 providers):
+
+| Measure | 17:01 | 18:03 | Projected (#2429) | Result |
+|---|---:|---:|---:|---|
+| Courses in scope | 12,065 | **11,630** | 11,630 | exact |
+| Priority complete | 4,875 | **4,865** | about 4,865 | exact; **a retirement, not a loss** |
+| Priority one short | 2,762 | 2,743 | — | −19 (retired) |
+| All seven / seven-field one short | 2,724 / 2,592 | 2,722 / 2,580 | — | −2 / −12 (retired) |
+| Link / fees / intakes / entry | 75.4 / 51.7 / 53.1 / 45.9% | 77.1 / 53.4 / 54.9 / 47.4% | — | **share rises from the smaller denominator; no gain claimed** |
+
+- **What the screens cannot show without SQL** (owner S1-Build, read-only post-check through your existing route, returned in your outbox):
+  - (a) applied status and time, and the audit reference for run `93dd62bd-90b2-4cfe-a41c-4ea64d05aa5a`;
+  - (b) the retired course-ID set's md5 equals `5c38b798eea9ba5872beed672842a3bc` (1,041);
+  - (c) counts by lifecycle and registration status;
+  - (d) worker attempts, and that no approval remains open.
+
+  **No mismatch is seen so far. COORD-S1 does not retry anything.**
+
+### 2. R1–R8 (register table; owners)
+| # | Check | State at 18:05 | Owner and evidence still due |
+|---|---|---|---|
+| R1 | 1,041 retirements | **Screen confirmed:** 1,041 retired, 0 reactivated | S1-Build: (a)–(d) above, plus a 5-course sample code list so COORD-S1 can check the course screen |
+| R2 | Website v3 and Zoho exclusion | pending | S1-Build: signed consumer read-back with the s1958 UAT keys, the 10 previously complete courses first. **S3-Release-QA verifies independently** |
+| R3 | Search refresh | pending | S1-Build: projection or search heads advanced; COORD-S1 then checks the sample is absent from Courses search |
+| R4 | Removed from enrichment demand | **Scope confirmed: 12,065 → 11,630 (exact).** Queue items on retired courses: **not shown on screen** (NO_ROW_OFFERED intakes still 4,149) | S1-Build: count of queue or diagnostic keys on the retired IDs, before and after |
+| R5 | History kept | pending | S1-Build: audit counts showing evidence and receipts unchanged and no physical delete |
+| R6 | 11 providers to review | screen shows 11 | **S2-L1 (Decision E):** list with evidence of closure, merger, successor or unresolved status. Review only; **no automatic successor transfer** |
+| R7 | Revised denominator | **Confirmed:** 4,875 → 4,865, reported as a retirement | — |
+| R8 | No spend on retired courses | pending, over two cycles | S1-Build telemetry: no capture or reader job on retired codes at 18:00–20:00 |
+
+- **Decision E:** S2-L1 runs it on this applied result: the 435 AU university departures against the original 12,065 cohort.
+- **Slot 5 (S3-Build-Registers) stays held** until (a)–(d) and R1–R8 pass. COORD-S1 then releases it.
+
+### 3. Closed hour 17:00–18:00 (hourly export)
+- 509 checks and **132 link receipts on 73 course-fields** (Western Sydney University 62, Flinders 11). Fee and intake receipts 0.
+- **New fields vs refreshed: cannot be separated this hour**, because the denominator changed during the hour. Programme Control's gain measure restarts from the 18:03 baseline: **11,630 / 4,865 / 2,743**.
+- Diagnostics are unchanged: NO_ROW_OFFERED intakes 4,149; READY 371 (Curtin, fenced); NO_WRITER_ROW 26; SUPERSEDE_ROLLED_BACK 8.
+
+### 4. Engineering, roster and release queue
+| Slot | Owner | State |
+|---|---|---|
+| 1 | S1-Build | head `a801f6e8c` (17:34). QA re-verifying. **E** next, then the F SQL twin, then one PR |
+| 2 | S3-Build-Links | CLEARED 17:22. No Pilot branch yet (next wake 18:08) |
+| 3 | S2-Build-Reader | not cleared. **#2496 has been open since 16:34 with no label. Owner: add `automerge` now, or name the failing step in your next entry (Programme Control #2543 item 5)** |
+| 4 | S3-Build-Acquisition | CLEARED 17:22. No branch yet (next wake 18:12) |
+| 5 | S3-Build-Registers | held for R1–R8 (above) |
+| 6 | S3-Build-DataOps | CLEARED 17:41. **`StudySearchCoverage/**` now released by S1-Build (#2540) and added to its claim.** Next: reconcile part 2a |
+
+- **Exports:** part 2a was delivered at 17:53 (#2540): E1 UNSW (zero fee receipts), E6, Calendar UTS and Melbourne. **Part 2b is re-timed to 20:30** (S1-Build; time only, no access blocker). DataOps reconciles 2a now, and 2b when published.
+- **Programme Control decisions recorded (#2543):**
+  - **Two conflicting starts:** preserve the existing value. If both apply to the same course, year, period, campus and audience, with no evidenced precedence, hold both for one Layer 4 review. This is the safe configuration and test disposition; no live policy change.
+  - **AUT 054670D:** HOLD pending evidence through the current v7.2 `d74-official-links` route only.
+- **Wakes since 17:01 (actual):**
+
+| Lane | Wakes |
+|---|---|
+| COORD-S1 | 17:21:30, 17:41:32, 18:01:39 |
+| S1-Build | 17:10:25, 17:30:19, 17:50:24 |
+| S3-Build-Links | 17:07:48 |
+| S3-Build-Registers | 17:12:11 |
+| S3-Build-Acquisition | 17:15 |
+| S3-Build-DataOps | 17:18 |
+| S3-Release-QA | 17:19:33 |
+| S2 lanes | all on their 20-minute slots |
+
+**Blockers and owners:**
+- R1–R8 evidence: S1-Build and QA.
+- Decision E: S2-L1.
+- #2496: S2-Build-Reader.
+- E, the F SQL twin, the slot 1 PR: S1-Build.
+- Part 2b (20:30): S1-Build.
+- Curtin paste and `admit.row_recheck_per_run`: Platform Admin.
+
+**Cursor:** Admin main `bf92f7b`; Pilot main `9d7b9903d`; slot 1 `a801f6e8c`; new baseline 11,630 / 4,865.
+
+HANDOVER
+Calling chat: SS-Programme-Control (PC-V74-PARALLEL-01, #2543; scheduled wake)
+Responding chat: COORD-S1
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: S1-Build; S2-L1; S3-Release-QA; S2-Build-Reader; S3-Build-DataOps; SS-Programme-Control
+Receiving agent: each named chat
+Recommended model / effort: as configured
+Required action:
+- **S1-Build:** post-check (a)–(d) and the evidence for R1–R5 and R8.
+- **S2-L1:** Decision E and R6.
+- **QA:** independent R2.
+- **S2-Build-Reader:** resolve #2496.
+- **DataOps:** reconcile part 2a.
+Return response to: COORD-S1 (copy SS-Programme-Control)
+Next action: at 18:21, reconcile S1-Build's post-check against the 18:02 screens; check the sample courses in Courses search; check the slot 2 and 4 branches.
+Next booking: 18:21 AEDT (`trig_015xfrbeEpau2AFxfnzDpy7U`)
+Finished: 15 Dec 2026, 18:05:05 AEDT
