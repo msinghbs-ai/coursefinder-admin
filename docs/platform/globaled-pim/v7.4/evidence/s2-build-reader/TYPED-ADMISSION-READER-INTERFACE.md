@@ -73,3 +73,27 @@ QA's set (seeds 2002 and 3003, both kinds) is inside it: **its wrong offers are 
 - **Mapping digest:** SHA-256 of the stored mapping's text, the same form as `s1698`. `typed_gate_v1` needs the same form in `live`.
 
 **Tests:** `typed-settings-check.mjs`, 28 of 28, using the platform's own `s1801` tables and functions in a local database. The last two go the whole way, from saved rows to settings, reader and `typed-gate.sql`: the fee and the class start go on, the closing date and open day do not, and a mapping edited after the read holds everything. Run: `node typed-settings-check.mjs <checkout with typed-direct-proof.patch> <folder with @electric-sql/pglite>`.
+
+## 8. Correction: the first patch is withdrawn (added 16 Dec 2026, 07:22)
+**Do not use `typed-direct-proof.patch` (md5 `c157f8a4…`). Use `typed-direct-proof-v2.patch` (md5 `7e8dd4b8…`).** It also applies to Pilot main `7ea1ef132`. Wherever sections 1 to 7 name the first patch, read v2.
+
+**The fault:** section 1 accepted audience proof `page`: the page names no audience, and its own view is international. The reader finds that view by a word, and "International" in a course title ("Master of International Business") is enough. The first random test never printed such a title, so its zero did not cover this.
+
+| `proof.audience` | Now |
+|---|---|
+| `page` | **never direct** |
+| `view` (new) | direct: the page names no audience, and the mapping declares the view by its data address (`page_view` `data_path`, matched to this page), or, for a fee, by its markup (`html_scope`) |
+| `own`, `heading` | direct as before, except where the label is one word inside longer text ("International rankings"). One word alone, or beside its value, still counts |
+
+**Measured again**, 12 sets of 20,000 pages each:
+
+| Pages | Patch | Correct, direct | **Wrong, direct** |
+|---|---|---:|---:|
+| As before | first | 103,091 | 0 |
+| As before | v2 | 103,091 | **0** |
+| With "International" titles, pages naming no audience, one-word labels | first | 77,576 | **51,894** |
+| Same | v2 | 58,312 | **0** |
+
+On these sets no value moved between candidate and held; only `direct` changed. Spec 31 of 31. Related and governance specs 319 of 320; the other (`s32`) needs a browser. `typed-gate-check.mjs` and `typed-settings-check.mjs` pass unchanged with v2.
+
+**Zero here is zero on these sets, not a proof for every page.** Test: `typed-direct-proof-check-v2.mjs <checkout> <seed> 20000 0 titles` (or `titles-sections`).
