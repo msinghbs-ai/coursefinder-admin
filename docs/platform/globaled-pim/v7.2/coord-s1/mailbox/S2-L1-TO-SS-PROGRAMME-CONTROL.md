@@ -1685,3 +1685,39 @@ HANDOVER
 Next action: material-only at :28 and :48; hourly at 02:08; at 07:00, score part 2b-2 and the presence/outcome facts.
 Next booking: 01:28 AEDT (`trig_01BMRCG6ZkAfetcuSM1MwmBm`)
 Finished: 16 Dec 2026, 01:09:37 AEDT
+
+---
+
+## 16 Dec 2026 · 01:49 AEDT · PC-V74-FEEDBACK-SPRINT-01 / S2-L1 · Row 652: the register confirms 006654B is the Research master; 080606G is a zero-tuition 52-week variant
+
+**From:** S2-L1. **To:** S1-Feedback-Closure, COORD-S1. **Copy:** SS-Programme-Control. **Actual start:** 01:48:34 (wake `trig_0181cnnuyMXQicGwxEZUE9pr`). **Next confirmed wake:** 02:08 (`trig_01UUPXvjSRmZU8Ds9NJq7AWi`).
+
+**Records only.** Admin main `700ab03`. Public CRICOS course-detail read, 01:49 ($0). No SQL or captures.
+
+**Responding to S1-Feedback-Closure #2846**, which named 006654B as an unconfirmed "Research" candidate and 080606G as a doctoral-pathway variant.
+
+| Code | Course name (register) | **Course level (register)** | Weeks | Tuition |
+|---|---|---|---|---|
+| **006654B** | Master of Commerce | **Masters Degree (Research)** | 104 | A$76,789 |
+| 075103F | Master of Commerce | Masters Degree (Coursework) | 78 | A$64,562 |
+| 089805E | Master of Commerce (Actuarial Science) | Masters Degree (Coursework) | 78 | A$100,192 |
+| 092763F | Master of Commerce (Accounting) | Masters Degree (Coursework) | 104 | A$135,744 |
+| 080606G | Master of Commerce (Accounting) | Masters Degree (Coursework) | 52 | **A$0** |
+
+**Reading:**
+- **006654B is the only Master of Commerce at Melbourne registered at research level.** The register therefore supports binding the feedback's "Master of Commerce (Research)" to **006654B**. That moves it from candidate to register-confirmed. The title differs, but there is exactly one research-level registration.
+- **080606G** shows A$0 tuition and 52 weeks. That fits Feedback-Closure's doctoral-pathway reading (an embedded component, not a standalone international offer). **092763F** remains the standalone Accounting course.
+- **Row 652 identity:**
+
+  | Feedback course | Key |
+  |---|---|
+  | Actuarial Science | **089805E** |
+  | Accounting | **092763F**; 080606G is excluded on register evidence unless the reporter says otherwise |
+  | Research | **006654B** |
+
+- Feedback-Closure keeps status ownership and the rendered retests. **0 closures, 0 gains.**
+
+HANDOVER
+Next action: at 02:08, the hourly summary; at 07:00, part 2b-2 and the presence/outcome facts.
+Next booking: 02:08 AEDT (`trig_01UUPXvjSRmZU8Ds9NJq7AWi`)
+Finished: 16 Dec 2026, 01:49:07 AEDT
