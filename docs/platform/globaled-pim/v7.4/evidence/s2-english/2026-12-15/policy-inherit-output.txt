@@ -1,0 +1,49 @@
+fixture differences from the production manifest:
+  grant|catalogue.course_english_requirements|service_role|different|DELETE,INSERT,MAINTAIN,REFERENCES,SELECT,TRIGGER,TRUNCATE,UPDATE|DELETE,INSERT,REFERENCES,SELECT,TRIGGER,TRUNCATE,UPDATE
+  lookup_rows|ref.countries|different|249|17af2206ef724faedd8e83a420ec29f5|249|64bd2061b2607c55714d4cd3169e264d
+  lookup_rows|ref.fields_of_study|different|102|17ed5f59163b264dd505aad9eb71278a|102|44c721270e2a1cb99baccbe5143f21c4
+security.provider_english_plan_v1 70c40283d8131ffb64986d8faa9e4f0c 13292
+security.provider_english_apply_v1 5b5104831cd6dacf60bedfc998833007 5144
+security.provider_english_inherit_tests_v1 d2ec705bbc481e7a059ca3550b869f39 4649
+security.gate_english_bands_tg c6236deb548cbb718c7364873f1066d2 2279
+public.svc_provider_english_add_tests_v1 4e7f6ec9b6279e63cefba19a80fd94de 9099
+security.english_test_named_block_v1 6c4c6dc94772ce042118e34b386d3ccd 5329
+GAP A1 the approved policy holds PTE and TOEFL, the course holds its IELTS: plan says "agrees", apply writes nothing, PTE and TOEFL stay missing
+GAP A2 the policy states IELTS bands, the course row has none: "agrees" compares the overall only, so the band minimums stay missing
+PASS A3 control: a course with no English row gets every test of the policy, so the policy content itself is usable
+INFO plan Bachelor of Alpha default/agrees 
+INFO plan Bachelor of Gamma default/agrees 
+INFO plan Bachelor of Kappa default/differs 
+INFO plan Bachelor of Lambda default/write 
+INFO plan Bachelor of Omega named/differs 
+INFO plan Bachelor of Sigma default/agrees 
+INFO plan Bachelor of Theta default/differs 
+INFO plan Master of Alpha default/agrees 
+GAP B1 the policy names a course at 7.0 but the course holds the older 6.5 default: "differs" is never written or queued, so the too-low value stays on screen
+PASS B2 a course page override (7.0) is not replaced by the policy default (6.5)
+PASS C1 positive: the ordinary case gets PTE 58 (50 each) and TOEFL 79 (12/13/21/18)
+PASS C2 negative: a test with no band minimums in the policy is not inherited
+PASS C3 negative: a course whose IELTS came from its own page gets nothing from the policy
+PASS C4 negative: the course's own PTE (65) is kept; only the absent TOEFL is added
+PASS C5 negative: undergraduate PTE does not reach a postgraduate course
+GAP C6 UNSAFE: a course the policy names at 7.0, still holding the old 6.5 default, is given the DEFAULT PTE and TOEFL. Correct the IELTS override first
+GAP C7 inheritance does not repair missing IELTS bands
+PASS C8 replay: a second run adds nothing
+GAP D1 the stored policy page states PTE and TOEFL, but the worker's list is DET, OET, CELPIP only: an IELTS-only policy never gains PTE or TOEFL
+PASS D2 negative: a page reading whose IELTS (7.0) is not the approved IELTS (6.5) adds nothing
+PASS D3 positive: with PTE and TOEFL in the list, the same existing function adds PTE 58 (50 each) to the policy default course
+PASS D4 negative: an overall-only TOEFL on an IELTS course is held by the bands gate (unverified), never shown as complete
+INFO E  Bachelor of Arts -> group/write course group: Arts, Design & Architecture IELTS 6.5, TOEFL_IBT 90, PTE 64, CAE 176
+INFO E  Bachelor of Arts/ Bachelor of Education (Secondary) -> held/held named in the policy (it may have its own requirement) 
+INFO E  Bachelor of Education (Primary) (Honours) -> held/held the policy gives this course more than one requirement 
+INFO E  Bachelor of Social Work (Honours) -> named/write  IELTS 7
+INFO E  Bachelor of Social Work (Honours)/Bachelor of Social Sciences -> held/held named in the policy (it may have its own requirement) 
+PASS E1 negative: neither feedback double degree takes the faculty score (6.5); both are held for a named decision
+PASS E2 control: a plain faculty course still takes the faculty score
+GAP E3 a course the page names once per test (IELTS, TOEFL, PTE, Cambridge tables) is filed as several requirements and held, so its PTE and TOEFL never arrive
+GAP E4 parser: "7.0 in listening, reading, writing, and speaking" loses the speaking minimum (a comma followed by "and" ends the list)
+GAP F1 UNSAFE: "TOEFL iBT 4.5" (the 1 to 6 scale) is a complete block inside the seeded ranges, so it would be admitted as a 0 to 120 score
+PASS F2 with the total range [7,120] the 1 to 6 scale score is out of range and held, because that scale ends at 6
+PASS F3 control: 0 to 120 scores still pass, including low section minimums of 3; the section range stays [0,30]
+---
+PASS 15  GAP-reproduced 9  ERROR 0

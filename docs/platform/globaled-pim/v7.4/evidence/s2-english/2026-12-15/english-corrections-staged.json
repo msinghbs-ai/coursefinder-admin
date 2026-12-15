@@ -1,0 +1,54 @@
+{
+  "status": "STAGED IN GITHUB ONLY. S2-English has no authority to save, run or activate any of this.",
+  "operator": "S1-Build (named by COORD-S1 at 21:41 for English configuration), after COORD's three conditions",
+  "1_toefl_scale_guard": {
+    "route": "existing reader rule, security.reader_rule_set_v1",
+    "rule": {"scope": "global", "field": "english", "rule_key": "toefl_ibt_range", "seeded_value": [0, 120], "proposed_value": [7, 120]},
+    "unchanged": {"toefl_ibt_band_range": [0, 30]},
+    "why": "The 1 to 6 TOEFL scale ends at 6. Today 'TOEFL iBT 4.5' passes [0,120] and would be written as a 0 to 120 score (test F1). A minimum of 7 holds it as TEST_SCORE_OUT_OF_RANGE (F2) and keeps every 0 to 120 score (F3).",
+    "order": "Before any english.tests row that names TOEFL_IBT is saved. Read the live value first; only the seed is known from the repository.",
+    "also_check": "Rows already written by D74 with TOEFL_IBT overall below 7"
+  },
+  "2_english_tests_rows_of_s2_reader": {
+    "file": "docs/platform/globaled-pim/v7.2/coord-s1/2026-12-15/s2-reader/english-tests-staged.json",
+    "finding": "The rule reads course pages. For most of these 43 the value shown comes from the university policy, and the stored course page gave no English block. On the 15 Dec planning lists, READER_NO_ENGLISH was recorded for 23 of 23 UNE courses with a reading outcome other than a capture mismatch, 17 of 17 UniSC, and 79 Sydney courses against 33 read.",
+    "effect": "Do not count these 43 in that file's expected gain. The rows are harmless where the page prints nothing, but need item 1 first."
+  },
+  "3_complete_courses_from_the_approved_policy": {
+    "applies_to_class": "A complete from policy (28 tracking IDs)",
+    "existing_function": "security.provider_english_inherit_tests_v1(proposal_id): insert only; adds each other test of the approved policy that has four band minimums, where the course's policy IELTS agrees",
+    "operator_gap": "Execution is revoked from every role and nothing calls it. It ran once, inside migration 20261124234000, for Victoria University, Adelaide and Newcastle.",
+    "preconditions": ["policy export P1 shows the approved policy holds PTE or TOEFL with four bands", "every class B course of that university is corrected or excluded first (test C6)", "item 1"],
+    "does_not_fix": "absent IELTS band minimums (UNE 11, La Trobe 5 of the 28): test C7",
+    "monash_note": "Recorded policy evidence f97db091 (sha256 ad2fb405ec2bd91c67ab5337b07f1957b836207685539e449e7f01d8efd97fa2, read 6 Dec): IELTS 6.5 (6 each), PTE 58 (50 each). TOEFL stays held: that page mixes a 0 to 20 / 79 label with the 1 to 6 scale."
+  },
+  "4_unsw_layer4_decisions": {
+    "evidence": {"fact_source": "a1a0f40d-001a-4df2-848e-0a49812a0ac8", "sha256": "1896907dc286e70309f8fcd4c0369fa6b99edcead772d817712f364cfd2ba36d", "url": "https://www.unsw.edu.au/study/how-to-apply/english-language-requirements", "newer_copy_to_confirm_against": "policy c13ca6bf, sha256 e414bf525adab41f45dc35e6dbb1cabd08f7c7bf769d14202d6e425aaa263fea (6 Dec)"},
+    "never": "the faculty score (IELTS 6.5) for either course",
+    "FB-11B.C04-02": {
+      "cricos": "110659H",
+      "page_names": "Bachelor of Social Work/Social Sciences (TOEFL, PTE and Cambridge tables); Bachelor of Social Work (Honours) (IELTS table)",
+      "proposed": {"IELTS": "7.0 (7.0 each)", "TOEFL_IBT": "94 (W 27, R 24, L 24, S 23)", "PTE": "65 (65 each)", "CAE": "185 (185 each)"},
+      "person_confirms": "that the page's shortened title is this course, and that the Social Work (Honours) IELTS rule applies to the double degree. The page does not name the double degree in its IELTS table."
+    },
+    "FB-11B.C01-02": {
+      "cricos": "075262B",
+      "page_names": "Bachelor of Education (Secondary) (Honours) (IELTS table); Bachelor of Education (Secondary) (TOEFL, PTE, Cambridge tables)",
+      "proposed": {"IELTS": "7.5 (W 7.0, R 7.0, S 8.0, L 8.0)", "TOEFL_IBT": "102 (W 27, R 24, L 28, S 26)", "PTE": "73 (W 65, R 65, L 79, S 79)", "CAE": "191 (W 185, R 185, S 200, L 200)"},
+      "person_confirms": "that the Education (Secondary) rule applies to Arts/Education (Secondary). The page's 'higher requirement applies' note covers cross-faculty double degrees only; both parts are in one faculty."
+    }
+  },
+  "5_generic_engine_gaps_no_rule_key": {
+    "proposed_name": "Engine-V74-EnglishPolicyCompletion (not opened; needs the Platform Admin's approval by name)",
+    "owner": "S1-Build",
+    "lines": [
+      "a. provider_english_plan_v1 compares the overall only. Report absent tests and absent bands separately and fill only those (A1, A2, C7).",
+      "b. A course the policy names that still holds the old default ends as 'differs' with no write and no Layer 4 item. Raise the item (B1).",
+      "c. provider_english_inherit_tests_v1 gives default tests to a course the policy names. Skip named courses (C6).",
+      "d. The add-tests job's list is a worker constant (DET, OET, CELPIP). Make it a setting that can include PTE and TOEFL_IBT (D1, D3).",
+      "e. A course named once in each test's table is held as 'more than one requirement'. Merge by course when the tests differ (E3).",
+      "f. parseScore loses the last band after ', and' (E4)."
+    ],
+    "separate_decision": "Pilot #2150 (provider_document: a university's own English table matched by exact unique course title). Rehearsed on Sydney's table 8 Dec: 30 complete IELTS blocks, 18 titles matched to one course. Held since 8 Dec 20:20 for approval by name; not on Pilot main. CURRENT-STATE line 10040 reads as if it were live. IELTS only, and based on 8 Dec code."
+  }
+}
