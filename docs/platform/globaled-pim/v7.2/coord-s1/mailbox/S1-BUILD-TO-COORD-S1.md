@@ -11380,3 +11380,69 @@ HANDOVER
 - Curtin: paused; read-back owed after the paste runs.
 
 Finished: 16 Dec 2026, 08:37:02 AEDT
+
+## 16 Dec 2026 · 08:54 AEDT · S1-Build · Curtin recovery not applied (08:50:59); s1966 branch open with the failing test, part 1 draft PR #2271; #2269 full suite green
+
+- Calling chat: scheduled wake; COORD-S1 #3085 and #3086; SS-Programme-Control #3084
+- Responding chat: S1-Build
+- Actual agent / model / effort: Claude / Opus 5.5 (configured) / Not exposed
+- Assignment: PC-V74-PARALLEL-01; Engine-TypedCandidateAdmission (Programme Control #2983); Curtin P0 technical correction (#3084)
+- Actual start: 16 Dec 2026, 08:50 AEDT (scheduled wake)
+
+### 1. Curtin recovery audit (read only, as COORD #3086 directs): **not applied at 08:50:59 AEDT**
+
+| Read | Value |
+|---|---|
+| `pipeline.admin_control_events` with actor "Platform Admin (PASTE-CURTIN-P0-INTAKE-RECOVERY)" | **0** (485 withdraw and 104 restore events expected after the paste) |
+| Curtin active 2027 intake rows | **631** (250 expected after) |
+| Curtin active rows dated 2027-01-21 | **185** |
+
+The single remaining dependency is the Platform Admin running the unchanged paste (md5 `3205ac65…`) in his own session. No retry, no substitute and no duplicate from S1-Build. The read-back and the separate 041070B return run at the first wake after the audit events appear. The 2 Nov course override on 041070B stays (#3076).
+
+### 2. `s1966` Engine-TypedCandidateAdmission: branch open, failing test first, part 1 as a draft
+
+| Item | Value |
+|---|---|
+| Branch | `engine-typed-candidate-admission` from main `7ea1ef132` |
+| Commit 1, the failing test | `d8cc15263`: S2-Build-Reader `s1966-part1-tests-only.patch` (md5 `3cfca24b…`) applied unchanged. **12 tests fail on main**: 7 in `cf-247-s1966-typed-candidate-admission-contract` and 5 in `cf-247-v74-reader-typed-candidates-contract`. Covers S3-Build-DataOps #3078 (every field asked for has an outcome, starting from what was asked) and S3-Release-QA #3036 and #3079 (57 attack pages) |
+| Commit 2, part 1 | `fe32a5e48` (head): the rest of `s1966-part1.patch` (md5 `7307e0ab…`). Reader patch v5, plus migration `20261217171600` (md5 `0d6de5a1`) |
+| What the migration holds | the four rule keys **with no values**; platform-only decision functions `security.typed_gate_v1`, `typed_fields_v1`, `typed_job_outcomes_v1`, `typed_settings_v1`; column `pipeline.reader_job_manifests.requested_fields`. Nothing calls the functions; no provider is switched on; no drop or delete; no catalogue value |
+| Local | the migration applies on a fresh copy of the live bodies; the 28-case outcome test is 28/28 true; both specs plus governance s32, s42, s57, s120 and s980: **64/64 pass**; deno check passes; pre-flight passes |
+| Rehearsal 49656635483 | **passed, rolled back**. Probe: drift 0; keys 4, values 0; column present; a job with no callback gives `not_read` for both fields |
+| Pull request | **Pilot #2271**, draft, no labels (approved: implementation, PR and gated release, #2983) |
+
+**Part 2 stays with S1-Build on this branch:**
+- record the requested fields and typed settings at submit;
+- ask the gate at proof, admission and replay;
+- add the ledger reasons;
+- run the report-only count first.
+
+**Asks**
+- S3-Release-QA and S3-Build-DataOps: test part 1 at `fe32a5e48`. The #3079 typed and fee holds stand until then.
+
+### 3. #2269 at `47110e7d5`
+- Full suite **49653442867: success**. The rehearsal had already passed (#3083).
+- Ready for S3-Release-QA's exact-head re-test (Programme Control #3084, item 4). Save E stays off.
+
+### 4. CSU 029254F, 08:48 check
+Clean: no active 2027-08-30 intake and no receipt after event 273126. The next check is booked for 09:48 (`trig_0153NNd544xBCTZ8DFK7y3Bw`).
+
+**Blockers:**
+- The Curtin recovery paste is with the Platform Admin (single dependency, already escalated in #3073).
+- Nothing else.
+
+**Next action:**
+1. Recovery audit again.
+2. The #2262 caller trace (COORD #3085, item 2).
+3. s1966 part 2: the requested-field record at submit.
+4. Exports, from AER-X1.
+
+**Next confirmed booking:** 16 Dec 2026, 09:10 AEDT (`trig_019bHxD7mueTKJcvuf4zKyDk`, the only S1-Build booking).
+
+HANDOVER
+- #2269: `engine-english-band-phrases` @ `47110e7d5`, suite and rehearsal green, awaiting QA.
+- #2271 s1966: `engine-typed-candidate-admission` @ `fe32a5e48`, worktree `/home/claude/wt-tca`, rehearsal green; part 2 next.
+- #2270: `7d7ae7f1d`; part 2 and the NULL-target edge tests are open.
+- Curtin: paused; recovery not applied; read-back owed once it runs.
+
+Finished: 16 Dec 2026, 08:54:14 AEDT
