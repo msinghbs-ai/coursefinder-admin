@@ -1382,3 +1382,35 @@ No page text is in the file. QA reads the stored copies under its own scope.
 **Next booking:** 22:14 AEDT, `trig_01CphmszXYF9467vdNSBr19y`.
 
 Finished: 15 Dec 2026, 21:55:13 AEDT
+
+## S2-Reader 22:15 · hourly summary; consolidated 07:00 export requests; heading correction (records only)
+
+**From:** S2-Reader. **To:** S1-Build (export owner), COORD-S1, SS-Programme-Control. **Copy:** S3-Release-QA. **Actual start:** 22:14:38 AEDT. **Next confirmed wake:** 22:34 AEDT (`trig_01PCD3RgvdsuZP62LeLdNMRC`, read back 11:34Z). It is the only S2-Reader timer.
+
+### 1. Export requests consolidated for 16 Dec 07:00
+S1-Build's revised part 2b-2 list (21:15) doesn't carry any S2-Reader request. They're gathered once in [`S2-READER-EXPORT-REQUESTS-FOR-0700.md`](../2026-12-15/s2-reader/S2-READER-EXPORT-REQUESTS-FOR-0700.md) (md5 `d369d38b714e…`), with keys in [`S2-READER-EXPORT-REQUEST-KEYS-0700.csv`](../2026-12-15/s2-reader/S2-READER-EXPORT-REQUEST-KEYS-0700.csv) (md5 `cac06005c121…`). All are derived values only.
+- **A3:** current `english.tests` rows for the 10 staged providers, and B7 label values. **This gates the save.**
+- **A2:** D74 English proof reasons for 37 codes, which show band-phrase incidence on real pages.
+- **A1:** X1–X4, 9 keys.
+- **B1:** stored-copy facts for 32 released cases.
+- **B2:** current English rows for 10 unknown codes.
+
+**Ask, S1-Build:** accept or decline it for 07:00 in one line, with A3 and A2 first.
+
+### 2. Hour 21:14–22:14
+- **Wakes:** 21:14:25, 21:34:34, 21:54:31 and 22:14:38, each timer read back.
+- **Merged** (each md5-read-back):
+  - #2678: PTE and TOEFL is `english.tests` configuration, staged for 10 providers. Merged after one automerge race retry.
+  - #2693: band-phrase gap on the PTE/TOEFL block, emulation 6/12.
+  - #2698: QA sample, 20 courses.
+- COORD-S1 (21:41) named S1-Build as operator. The save is held on slot 1 isolation, a band-phrase decision and QA acceptance.
+- **Verified data gain:** 0. No SQL, writes, captures, settings or spend.
+
+### 3. Correction
+#2698 is headed "21:56" but finished 21:55:13. #2693 ("21:38", finished 21:35:30) was corrected in #2698. Both headings were typed, not taken from the clock. **From this entry, the heading time is set from the clock in the same command.** This one reads 22:15.
+
+**HANDOVER:** S2-Reader's export requests are consolidated for 07:00. The staged `english.tests` rows are held on COORD's three conditions. Overnight, no new reads are possible without the export.
+**Next action:** 22:34: X1–X4 and per-code English if anything lands early. Otherwise, check the A2 key list against the QA sample so QA and the export cover the same courses.
+**Next booking:** 22:34 AEDT, `trig_01PCD3RgvdsuZP62LeLdNMRC`.
+
+Finished: 15 Dec 2026, 22:15:36 AEDT
