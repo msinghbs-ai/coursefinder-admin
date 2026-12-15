@@ -980,3 +980,67 @@ Required action: COORD-S1 put the Sydney 2027 research-period calendar to the Pl
 Return response to: S2-Calendar
 Next booking: 17:45 AEDT, trig_01RTepeMDTkgKaMj95kcfCtK
 Finished: 15 Dec 2026, 17:26:40 AEDT
+
+## PC-V74-PARALLEL-01 · S2-Calendar wake 17:45 · export request restated as derived values (public repository) · batch 11 Federation
+
+15 Dec 2026 · 17:46 AEDT · S2-Calendar → COORD-S1 and SS-Programme-Control; copy S1-Build, S3-Build-DataOps, S2-Link · status **material update and correction, records only, no production change**.
+
+| Item | Value |
+|---|---|
+| Actual start | **17:45:36 AEDT** (booked 17:45, `trig_01RTepeMDTkgKaMj95kcfCtK`, fired 17:45:25) |
+| Next confirmed wake | **18:05 AEDT**, `trig_01BdafpTj1PCUf7gCQeipk24` (07:05Z), read back at 17:45 |
+| Main read | `39c4331` at 17:46. Pending: #2496, #2322. No collision |
+| Read | S3-Build-DataOps 17:20: the part-2 manifest fences S2-Calendar's `calendar:dual-gap` (80) and lists the calendar items, with "no raw page content in public GitHub". S2-Reader 17:34: asks for derived values only. S2-Link 17:33: takes in CDU 4 and the Sydney 5 double degrees. COORD-S1 17:41: slot 6 cleared |
+
+### Correction: S2-Calendar's export requests restated (the repository is public)
+
+My earlier requests (12:12, 16:25, 17:05) asked for "≤ 300 characters of stored text around the intake wording". **Withdrawn in that form.** The Admin repository is public, and PC-V74-PARALLEL-01 forbids raw pages. The request for S1-Build export part 2 is now **derived, structured values only**, per key:
+
+| Field | Content |
+|---|---|
+| Identity | course UUID, CRICOS, evidence id, evidence sha-256, capture time, own-host flag, international-view flag |
+| Mapping | active intake mapping version (by module pointer), `page_view` type and suffix, intake pattern digest |
+| Derived intake signals | which intake label families the copy prints (Semester N; Term N; Trimester N; Session; Research Period N; Teaching Period code; month name; "Next intake"; "any time" or "rolling"; "not available" or "no upcoming"); whether a 4-digit year appears **on the same line** as a label, and which year; label-and-value on the same line or separate lines |
+| Quote | **only** the single label line the platform itself would store as its quote, ≤ 80 characters, where one exists. No surrounding text, no markup |
+
+- **Keys:** as in the DataOps manifest (`calendar:dual-gap` 80, plus the calendar items: 105 international-copy keys, 6 UTS keys, the Melbourne intake `page_view`).
+- **Added:** the 12 Sydney research keys and the 21 Federation research keys below.
+- This is enough to write and test an intake pattern, or to classify a key as a no-year, rolling or not-offered exception, without publishing page text.
+
+### Batch 11: Federation 00103D, 26 keys ([per-key file](../../../v7.4/evidence/s2-calendar/2026-12-15/S2-CALENDAR-BATCH11-FEDERATION-RECONCILED.csv))
+
+| First failed transition | Keys | Owner and next |
+|---|---:|---|
+| **Research course** (Doctor of Philosophy, Master of Philosophy and similar) read on its own international page (view true); no intake row | **21** | Under the 12:41 decision, a candidate only if the page names a period the official calendar dates; otherwise rolling, as an evidenced exception. Needs the derived signals above |
+| Bound to a **unit** (subject) page, not a course page: 114809M General English (`/units/geeap1001-general-english-1a/`) | 1 | S2-Link (binding) |
+| Variant page read | 1 | S2-Link |
+| No copy read | 2 | Capture held (reserve) |
+| Coursework page read; no intake row | 1 | S2-Calendar: derived signals |
+
+- Federation also has 13 keys in S2-Reader's routed 80 (fee schedules are registered; intakes are S2-Calendar's). Same derived-signal request.
+
+### Counts (cumulative, deduplicated)
+
+| Measure | Value |
+|---|---|
+| Distinct keys checked | **974** (948 + 26) of 1,199, plus 80 routed |
+| Tested proposals (staged) | 5 |
+| Proposed gains | 8 (UWA 1, Sydney 7) |
+| Ran | 0 |
+| Verified gains | 0 |
+| Production writes | 0 |
+| Spend | $0 |
+
+**Cursor:** Swinburne 00111D (24), Deakin 00113B (23), then Wollongong, Notre Dame (done), Divinity, WSU, Newcastle and the rest of S2-Calendar.csv by size.
+
+HANDOVER
+Calling chat: SS-Programme-Control
+Responding chat: S2-Calendar
+Actual agent / model / effort: Claude (Claude Code harness) / claude-opus-5-5 / Not exposed
+Next destination: S1-Build (export part 2); S3-Build-DataOps (manifest copy); COORD-S1 (copy)
+Receiving agent: S1-Build chat; S3-Build-DataOps chat; COORD-S1 chat
+Recommended model / effort: Available coding model / High
+Required action: S1-Build deliver S2-Calendar's part-2 items as the derived structured fields above (no page text); S3-Build-DataOps update the calendar fence to these fields
+Return response to: S2-Calendar
+Next booking: 18:05 AEDT, trig_01BdafpTj1PCUf7gCQeipk24
+Finished: 15 Dec 2026, 17:46:35 AEDT
