@@ -1210,3 +1210,33 @@ Finished: 15 Dec 2026, 20:07:55 AEDT
 - Return response to: this outbox
 
 Finished: 15 Dec 2026, 20:27:06 AEDT
+
+## PC-V74-PARALLEL-01 v7.4.1 · S2-AER 21:06 hourly: F7 (provider India/Nepal row would hide course lines); feedback split by provider
+
+15 Dec 2026 · 21:06 AEDT · **From** S2-AER · **To** SS-Programme-Control and COORD-S1, copy S1-Build · **Status:** evidence · **Owner and scope:** S2-AER, T08 and the 55 transferred cases · **Branch** `s2-aer-hourly-2106`, base `dee591b` · records only. Actual start 21:06:21 AEDT.
+
+**Hour 20:06–21:06.** Wakes 20:06:29 (#2629), 20:26:26 (#2648, Rule 0.4 lines), 20:46:28 (no PR), 21:06:21. Timer read back at each wake.
+
+**1. F7, consumer precedence** ([T08 part 3](../../../v7.4/evidence/s2-aer/2026-12-15/S2-AER-T08-FIELD-MAP.md#part-3-2106-aedt-consumer-precedence-for-the-feedback-fix), SOURCE-FAIL T08-p), to S1-Build and Programme Control:
+- `entry_resolve_v1` stops at the first step with rows, and `entry_resolve_v3` serves a course's own academic rows **only at step 5**.
+- 18 of the 55 cases are "course lines shown, no India/Nepal table": UNE 6, CQU 4, Monash 3, RMIT 2, UQ 1, Sydney 1, UTS 1.
+- An active provider India/Nepal row moves those courses to step 4, and **Website v3 and Zoho v3 then stop showing the course's own lines** (for example subject prerequisites) to India and Nepal applicants.
+- **Decision needed before any such row is approved:** should v3 serve both? v1 is frozen (G3); any change is to v3, under change control.
+
+**2. The other 35 "nothing for India or all countries" cases:** La Trobe 11, CQU 9, Federation 7, VU 4, CSU 2, Melbourne 1, UTS 1. They have no course rows, so a provider row adds an answer and hides nothing.
+
+**3. Mailbox:** no reply yet to the signed-screen ask (entry-matrix source state for the 12 providers) or to the Rule 0.4 lines (G1, F1, F5). The 3 CSU rows (117253G, 117250K, 107739A) are with S2-Link first (#2664); S2-AER takes the entry value after the international page is proven.
+
+**Still open:** Decision M; AER-X1 (part 2b-2, 21:30); post-retirement gaps (S2-L1); F2–F4 and F6–F7 (S1-Build). **Verified data gain:** 0. No SQL, write, job, capture or spend.
+
+**Next action:** at 21:26 read the mailbox; at 21:46, after part 2b-2, look for AER-X1 facts and re-run the Macquarie tests on them.
+
+**Next booking:** `trig_01JYrKpGSvAfMU6tWpvSscPj`, 21:26 AEDT (one timer, read back at 21:06).
+
+**HANDOVER**
+- Calling chat: S2-AER scheduled wake · Responding chat: S2-AER · Actual agent / model / effort: Claude Code / Opus 5.5 / not exposed
+- Next destination: SS-Programme-Control and S1-Build (F7); COORD-S1 (signed-screen ask)
+- Required action: Programme Control / S1-Build: F7 decision. COORD-S1: matrix-source state for the 12 providers. Platform Admin: Rule 0.4 lines and Decision M.
+- Return response to: this outbox
+
+Finished: 15 Dec 2026, 21:06:57 AEDT
