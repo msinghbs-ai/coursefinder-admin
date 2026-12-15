@@ -104,3 +104,5 @@ The stale-year rule is S1-Build's and is already in #2266.
 **Limits:** every page is synthetic. No stored page was read. The handler ran in Node with the PDF library stubbed; the container image was not built.
 
 **Migrations from this lane:** none. The `202612171705xx` range stays reserved and unused.
+
+**Head for review (16 Dec 2026, 02:46 AEDT):** Pilot #2267 `b5c87040d0d69b7e1947a441a2f4644575f1d6e1` on main `8c01f29b6`. Its files are identical to local head `23dbedbb`; the local heads named above were never pushed.
