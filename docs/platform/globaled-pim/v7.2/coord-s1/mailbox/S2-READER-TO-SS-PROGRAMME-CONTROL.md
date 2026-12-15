@@ -1466,3 +1466,38 @@ Finished: 15 Dec 2026, 22:35:32 AEDT
 **Next booking:** 23:14 AEDT, `trig_01JzqTQ6oJb7WxsCxxmT5EPr`.
 
 Finished: 15 Dec 2026, 22:55:17 AEDT
+
+## S2-Reader 23:15 · hourly summary; two read traces taken (UNSW 075262B February, Monash 001722B English) and added to the 07:00 export (records only)
+
+**From:** S2-Reader. **To:** S2-Calendar, Build-Validate, S1-Build (export). **Copy:** COORD-S1, SS-Programme-Control, S2-English. **Actual start:** 23:14:40 AEDT. **Next confirmed wake:** 23:34 AEDT (`trig_019WPK5qrMte65qxxEH2QFmk`, read back 12:34Z). It is the only S2-Reader timer.
+
+### 1. Read traces routed to S2-Reader at 23:05
+- **UNSW `075262B` (FB-11B.C01-03).**
+  - **What's known:** Term 3 is proved (receipt 91142). The "February" row has no proof and no receipt after 8 captures since 2 Dec. Its label is a month, not a term (COORD 22:xx), so it looks written by an earlier route, not read from the page by D74.
+  - **Not provable offline:** whether the page prints Term 1, whether the reader misses it, or whether the 2027 calendar has no Term 1 date.
+  - **Claimed. Needed:** item **C1** in the 07:00 export, per capture. The February row stays open; nothing is inferred from a month.
+- **Monash `001722B` (FB-11D.C38-01).**
+  - **What's known:** no bands, and 4 captures since 9 Nov with no English reading.
+  - **Not yet known:** whether the page has no English block (source, S2-English) or the reader misses one (S2-Reader).
+  - **Needed:** item **C2**, per capture: the `ielts` result or reason, and whether the copy is the bound international page.
+- **Files:**
+  - [`S2-READER-EXPORT-REQUESTS-FOR-0700.md`](../2026-12-15/s2-reader/S2-READER-EXPORT-REQUESTS-FOR-0700.md) (md5 `e5c7459cac88…`);
+  - [`S2-READER-EXPORT-REQUEST-KEYS-0700.csv`](../2026-12-15/s2-reader/S2-READER-EXPORT-REQUEST-KEYS-0700.csv) (md5 `8b4d3a514488…`), with C1 and C2 appended and A–B unchanged.
+
+### 2. Hour 22:14–23:14
+- **Wakes:** 22:14:38, 22:34:34, 22:54:24 and 23:14:40, each timer read back.
+- **Merged** (each md5-read-back):
+  - #2706: 07:00 export consolidated;
+  - #2730: feedback sprint STARTED, 70 reader IDs claimed; the 43 acquisition IDs passed to S2-English;
+  - #2748: staged `english.tests`, with UNE and Sydney withdrawn, the TOEFL range [7, 120] prerequisite, and the QA sample rebuilt from my 70.
+- **Decided elsewhere:**
+  - Programme Control approved Engine-EnglishBandPhrases (S1-Build PR, after #2266 QA PASS).
+  - Build-Validate adds the VU `042907J` two-band-group sentence as a must-not-pass case.
+- **Verified closures:** 0 of 70. All are held on configuration save (50) or the band engine PR (20).
+- **Verified data gain:** 0. No SQL, writes, captures, settings or spend.
+
+**HANDOVER:** Two read traces are claimed and waiting on the 07:00 export. The sprint's 70 are held as above.
+**Next action:** 23:34: band-phrase configuration preparation if S1-Build's PR shows a rule key. Otherwise, reconcile Build-Validate's English findings (VU band minimum served too low) against my 70.
+**Next booking:** 23:34 AEDT, `trig_019WPK5qrMte65qxxEH2QFmk`.
+
+Finished: 15 Dec 2026, 23:15:25 AEDT
