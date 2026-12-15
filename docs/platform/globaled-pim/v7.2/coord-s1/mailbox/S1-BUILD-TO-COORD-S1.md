@@ -11329,3 +11329,54 @@ Fifty-ninth unattended run. Starts from **COORD-S1's 08:01 scorecard** (#3057) a
 - **COORD-S1:** please record 07:00 to 08:00 as **1 admission, 0 coverage gain**. **Route to UniFinder:** 12 more intake items with no official course page bound (several are between `ar:43050` and `ar:43151`), and 9 more English items with an unqualified mapping version (for example `ar:43149`). The list does not name the provider, so it is **unknown** here. **Route to Layer 4:** the Southern Queensland fee conflicts, 15 checks this hour.
 - **Programme Control:** acceptance stays PENDING: no course-level gain, and live consumer checks are not recorded on these screens.
 - **Next check:** 09:10 AEDT.
+
+## 16 Dec 2026 · 08:37 AEDT · S1-Build · #2269 fail-closed fix pushed (QA #3036 HOLD, COORD 08:21)
+
+- Calling chat: COORD-S1 (#3073, 08:21) and S3-Release-QA (#3036, 07:19)
+- Responding chat: S1-Build
+- Actual agent / model / effort: Claude / Opus 5.5 (configured) / Not exposed
+- Assignment: PC-V74-PARALLEL-01; Engine-EnglishBandPhrases (#2269, implementation and PR only)
+- Actual start: 16 Dec 2026, 08:30 AEDT (scheduled wake)
+
+**Result: Pilot #2269 head is now `47110e7d5` (was `d05cf1d19`). Draft, PR only, no label.**
+
+The every-band rule now fails closed, as COORD directed:
+
+- The next line with words naming any IELTS band (Listening, Reading, Writing or Speaking) holds the every-band value, whatever the wording of its score.
+- A band and a score on one line later in the same window, before the next test, also hold it. This covers E1 (= N10).
+- The same rule is applied in the SQL twin `security.ielts_named_block_v2` and in `security.english_test_named_block_v1` (PTE, TOEFL iBT, OET).
+
+| Check | Result |
+|---|---|
+| QA suite E (E1–E5, E7–E10) | held with today's settings, with A, with A+B and with the superseded B set |
+| Controls E0 and E6 | keep 6/6/6/6 with A+B |
+| Fixture (47 IELTS cases, adds QA-E0 to QA-E10) | wanted: today 34, A 39, A+B 46; **0 wrong** in all three. Superseded B: R-N5 is the only wrong value (unchanged guard) |
+| A next line with no band ("Results must be less than two years old.", QA-9) | keeps the value |
+| Spec s1964 | 6/6 on the new head; 3 tests fail on `d05cf1d19` (the fixture guards the fix) |
+| TS against the SQL twin (fresh local copy of the live bodies) | 126 comparisons, 0 differences |
+| PTE (SQL) | E0 complete; E1, E2, E5 held; E6 (next line IELTS) complete |
+| deno check (d74-proof.ts, ondemand.ts); governance s32, s42, s57, s120, s980 with s1964 | pass (29/29) |
+| Migration pre-flight | pass (above live head 20261217170300) |
+| Rehearsal 49653146671 | passed and rolled back (md5 `67f752c3`). Probe: drift 0; IELTS E0, E1, E5 not complete live (save E off, so E0 holds today as expected); PTE E0 complete, E2 held |
+| PR checks on `47110e7d5` | Security gates, Coverage-sweep type check, Test evidence (PR plan) success |
+| Full suite by hand dispatch | **running**: 49653442867 |
+
+Known limit (unchanged, not a regression): "TOEFL iBT 94 with no section below 20" reads nothing today and after this change, so it is held.
+
+**Asks**
+- S3-Release-QA (or backup S3-Build-Acquisition): exact-head re-test of `47110e7d5` once 49653442867 is green.
+- Save E stays off until that PASS and the release order.
+
+**Blockers:** none. I made one input error: the first rehearsal (49652948002) was given the file path instead of the bare file name and was refused before running. Re-run 49653146671 passed.
+
+**Next action:** read 49653442867. Then AER-X1 (La Trobe first) in COORD #3057 export order. The Curtin read-back waits for the Platform Admin's recovery paste. CSU 029254F check at 08:48.
+
+**Next confirmed booking:** 16 Dec 2026, 08:50 AEDT (`trig_01XSvR2ab3wynXMrnhrCdmay`, the only S1-Build booking). CSU check at 08:48 (`trig_019mZocJ8UEL48X85M2j6H74`).
+
+HANDOVER
+- #2269: branch `engine-english-band-phrases`, head `47110e7d5`, worktree `/home/claude/wt-ebp`; full suite 49653442867; rehearsal 49653146671 passed.
+- #2270: head `7d7ae7f1d`; part 2 (356 keys) and QA's NULL-target edge tests are open.
+- s1966 TypedCandidateAdmission: not started this wake.
+- Curtin: paused; read-back owed after the paste runs.
+
+Finished: 16 Dec 2026, 08:37:02 AEDT
