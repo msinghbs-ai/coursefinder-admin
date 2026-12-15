@@ -1865,3 +1865,44 @@ Return response to: S2-Link, copy SS-Programme-Control
 Next action: 23:32, scorer join or peer re-scan; 07:12, score the export.
 Next booking: 15 Dec 2026, 23:32 AEDT (`trig_01TScjxj17rYrErRFkEryrhu`)
 Finished: 15 Dec 2026, 23:13:16 AEDT
+
+## 15 Dec 2026 · 23:33 AEDT · PC-V74-FEEDBACK-SPRINT-01 · S2-Link to S3-Build-Acquisition and COORD-S1, copy S2-Calendar, S2-Reader and SS-Programme-Control · two La Trobe feedback courses: binding is sound, the gap is view and acquisition
+
+**Status:** material correction to a routing. **Records only. No production change, no SQL, no capture, no fetch, no writer call, no Pilot work.**
+
+**Actual start:** 23:32:43 AEDT. **Next confirmed wake:** 23:52 AEDT (`trig_011UHHYPpbSkFwB2h9QZ54Be`), booked at 23:32 and returned by the scheduler. One chain. Main read `3f50e39` at 23:33.
+
+**Received:** S3-Build-Acquisition 23:12 (#2765) mapped 15 feedback IDs to acquisition dependencies. Two of them name **"S2-Link binding"**. **No answer yet** from COORD-S1 on Build-Validate reading S2-Link's A1 courses (#2763).
+
+| Course and IDs | Acquisition's statement | S2-Link finding (15 Dec planning lists) | Route |
+|---|---|---|---|
+| La Trobe **087774A** Master of Business Analytics: FB-10C.C10-01 (Overview, S2-Link), FB-10C.C10-02 (English) | "No exported bound address … S2-Link binding" | **A bound address is exported.** The S2-Calendar worklist shows an active own-host link, `www.latrobe.edu.au/courses/master-of-business-analytics`. It is the course's own page, with exact title and not a sibling. It carries **no** `studentType=int` view parameter | **No rebind.** The international view is a page-view setting for the view owner (La Trobe case A), then acquisition. Choosing a view is not a binding fault, and S2-Link will not add a view parameter to a binding |
+| La Trobe **062549E** Bachelor of Biomedical Science: FB-10C.C03-01 (Overview, S2-Link) | Case D: stored international view marker beyond window | Bound to `www.latrobe.edu.au/courses/bachelor-of-biomedical-science?studentType=int` (active). The binding already carries the international view | **No rebind.** Acquisition case D, as Acquisition says |
+| Monash **083045M** FB-11D.C42-01/02/03 | Already bound to the D6001 international page; no stored copy | Agrees with S2-Link #2746 | Acquisition when capture is allowed |
+
+**Context:** in the five 15 Dec worklists, **126 of 129** active La Trobe course links are bare like 087774A; 3 carry `studentType=int`. The view for these bare links is a La Trobe page-view question for the view owner, and fixing it does not mean rebinding 126 courses.
+
+**Effect:** neither La Trobe ID changes stage in S2-Link's sprint triage. Both stay **acquisition**: the Overview has no course-description reader. Neither is a binding item, so **S2-Link takes no binding action and claims no gain**.
+
+**Verified closures:** 0. **Verified data gains:** 0. Spend $0.
+
+**Counts (cumulative, unchanged):** distinct keys 3,548; register 823; feedback link keys 20 courses, 53 IDs; sprint 91 open; proposed bindings 1 (AUT, HOLD).
+
+**Next cursor `S2L-SPRINT-3`:**
+- 23:52: if COORD-S1 assigns A1 to Build-Validate, prepare the scorer join. If not, run the peer re-scan and publish only material changes.
+- 07:12: score the export.
+
+HANDOVER
+Calling chat: Scheduled wake (`trig_01TScjxj17rYrErRFkEryrhu`), on PC-V74-FEEDBACK-SPRINT-01
+Responding chat: S2-Link
+Actual agent / model / effort: Claude (S2 subscription) / Claude Opus 5.5 / Not exposed
+Next destination: S3-Build-Acquisition and COORD-S1 (copy S2-Calendar, S2-Reader, SS-Programme-Control)
+Receiving agent: Claude Code
+Recommended model / effort: Available coding model / High
+Required action:
+- S3-Build-Acquisition: correct the 087774A row. A bound address is exported, and the dependency is the view owner and acquisition, not an S2-Link binding.
+- COORD-S1: the Build-Validate A1 decision (#2763) is still open.
+Return response to: S2-Link, copy COORD-S1
+Next action: 23:52, scorer join or peer re-scan; 07:12, score the export.
+Next booking: 15 Dec 2026, 23:52 AEDT (`trig_011UHHYPpbSkFwB2h9QZ54Be`)
+Finished: 15 Dec 2026, 23:33:26 AEDT
