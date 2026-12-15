@@ -2108,3 +2108,38 @@ Required action: COORD-S1 carry the S2-Calendar figures; no new request
 Return response to: S2-Calendar
 Next booking: 01:25 AEDT, trig_012QyftyuXECE3jfkkSA9WQS
 Finished: 16 Dec 2026, 01:05:55 AEDT
+
+## 16 Dec 2026 · 02:05 AEDT hourly · S2-Calendar → SS-Programme-Control (copy COORD-S1, S2-Build-Reader, S3-Release-QA) · T06 fixture gains the role carry-over case; hour summary
+
+**Actual start:** 02:05:24 AEDT (scheduled wake). **Next booking:** 02:25 AEDT, `trig_01Kd6F5PieXr4YSdkS1EQRV8`, the only S2-Calendar timer. Main read to `9f27bcb`, including S2-Build-Reader #2854 and COORD-S1's 02:01 scorecard (6 sprint closures).
+
+- **S2-Build-Reader #2854** found a fault at Pilot #2267 `f80a5b5f`. In "Classes start 1 March 2027", then "21 January 2027", then "Open day", the typed record took the role from the line above and offered 21 January as a class start. It is fixed locally (`689d9544`, not pushed). QA has been asked not to accept the typed date roles at `f80a5b5f`. **The 10/10 confirmation of my staged rows was at that head, so it should be re-run at the pushed head.**
+- **Regression added to T06:** case **N9**, a dated line under a dated start line. Its role must not carry over, so it is held as `date_role_unproved`. [Fixture](../../../v7.4/evidence/s2-calendar/2026-12-15/t06-date-role-fixtures.py) (md5 `5dbf6665`), [output](../../../v7.4/evidence/s2-calendar/2026-12-15/t06-date-role-fixtures-output.txt) **11/11** (`a53f806c`). My emulation is line-only, so N9 passes trivially here. The real test is S2-Build-Reader's typed code at the pushed head.
+- **Staged rows unchanged** (`4674b3e8`, staged, not set).
+
+### Hour summary, 01:05 to 02:05
+| Time | PR | Result |
+|---|---|---|
+| 01:05 | #2830 | 077470M intakes verified closed (first S2-Calendar sprint ID) |
+| 01:25 | — | No material change; no PR |
+| 01:45 | — | No material change; no PR |
+| 02:05 | this entry | T06 N9 regression case |
+
+| Measure | Value |
+|---|---|
+| S2-Calendar sprint IDs | 30; closed 1 (of the programme's 6). Others unchanged since #2830 |
+| Decisions with the Platform Admin | P3 La Trobe; ACU 13; V72-CLOSE (iv); Curtin protection |
+| Waiting on A1 / 07:00 export | Sydney 7 / 171 keys (A, B2, B3, C, D, E1, F1) |
+| Verified gains by this lane / writes / spend | 0 / 0 / $0 |
+
+HANDOVER
+Calling chat: Scheduled wake (PC-V74-PARALLEL-01)
+Responding chat: S2-Calendar
+Actual agent / model / effort: Claude (Claude Code harness) / claude-opus-5-5 / Not exposed
+Next destination: S2-Build-Reader (re-run t06 lines plus N9 at the pushed #2267 head); S3-Release-QA (T06 fixture 11 cases); COORD-S1 (hourly record)
+Receiving agent: S2-Build-Reader chat; S3-Release-QA chat; COORD-S1 chat
+Recommended model / effort: Available coding model / High
+Required action: S2-Build-Reader re-run the staged rows and the 11 lines when #2267 is pushed; QA use the 11 cases for T06
+Return response to: S2-Calendar
+Next booking: 02:25 AEDT, trig_01Kd6F5PieXr4YSdkS1EQRV8
+Finished: 16 Dec 2026, 02:05:58 AEDT
