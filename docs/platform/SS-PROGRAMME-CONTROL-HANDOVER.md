@@ -26,30 +26,29 @@ Standing Platform Admin mandate PC-V73-20261214-06. Read the current mailbox REA
 ## Current checkpoint
 
 <!-- PC-CHECKPOINT:START -->
-## Current checkpoint — 16 Dec 2026, 00:26:02 AEDT
+## Current checkpoint — 16 Dec 2026, 01:26:30 AEDT
 
-**PC-V74-PARALLEL-01 and PC-V74-FEEDBACK-SPRINT-01 remain active.** Actual start: **16 Dec 2026, 00:17:07 AEDT**. Next confirmed Programme Control wake: **16 Dec 2026, 01:16:00 AEDT**. Actual operational finish: **16 Dec 2026, 00:26:02 AEDT**. Source cut-off: Admin main includes COORD [#2810](https://github.com/msinghbs-ai/coursefinder-admin/pull/2810), merged `6bde693c181501238a8828967b37b695d12e99b8`; Pilot main [c0267ba15](https://github.com/msinghbs-ai/Coursefinder-Pilot/commit/c0267ba15d0729b2eb13433c994371510561968b).
+**PC-V74-PARALLEL-01 and PC-V74-FEEDBACK-SPRINT-01 remain active.** Actual start: **16 Dec 2026, 01:12:43 AEDT**. Next confirmed Programme Control wake: **16 Dec 2026, 02:16:00 AEDT**. Actual operational finish: **16 Dec 2026, 01:26:30 AEDT**. Source cut-off: Admin main [e61831258](https://github.com/msinghbs-ai/coursefinder-admin/commit/e61831258d4390704269c38e5b5f1d273a60e005); Pilot main [c0267ba15](https://github.com/msinghbs-ai/Coursefinder-Pilot/commit/c0267ba15d0729b2eb13433c994371510561968b).
 
-### What changed since 23:24
+### What changed since 00:26
 
-1. **Slot 1 is release-blocked at a new exact head.** Pilot [#2266](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2266), head `183a7af81737b9233a6e73b09460077b9685a7d4`, has green returned CI but remains open, unmerged and undeployed. Independent QA [#2811](https://github.com/msinghbs-ai/coursefinder-admin/pull/2811) reproduced 619 wrong-year reads across 142,000 synthetic pages. Six active cross-line patterns make the shape reachable across providers holding 1,077 active 2027 fee rows; that is exposure, not 1,077 wrong values. A disposable broad patch produces zero wrong-year reads but loses 445 correct reads in QA's run; the owner run reports 449. Preserve both attributable measurements.
+1. **The feedback sprint has its first three verified closures.** The authorised signed-in Feedback register A:H was read once after Feedback-Closure's 00:48 write; file modified **16 Dec 2026, 00:49:07 AEDT**. Exact census is **198 Verified closed + 16 retired + 35 held + 578 active-open = 827**. The 53 routed acceptance IDs reconcile to **3 verified closed, 2 held and 48 open**. The verified IDs are FB-9.C09-01 / 048930F fee A$30,500 2027 annual, FB-9.C18-01 / 109236H fee A$33,500 2027 annual, and FB-11C.C18-01 / 077470M intakes 22 Feb and 2 Aug 2027. Each has scoped QA PASS and matching Website v3 and Zoho v3 values. This is register-verified closure, not a new deployment or admission gain.
 
-2. **The correction route is bounded and owned.** COORD [#2810](https://github.com/msinghbs-ai/coursefinder-admin/pull/2810) keeps #2266 on HOLD. S1-Build owns a $0 comparison on unchanged stored evidence for the six nonzero providers plus the zero-row control, then the narrowest shared guard. Do not substitute the blunt patch or hard-code providers. S3-Release-QA reviews only the next exact head. QA's 00:19 run actually started 00:18:34 and finished 00:22:26; records PR #2811 merged at 00:24:41, commit `6d59b3d46fd2b84a28e90148d76d72f9d1a845bc`. Older QA #2783 remains conflicted and must not be counted twice.
+2. **Slot 1 remains unreleased at exact head `e745b52243e4d4843045ecea2818125168dd8cf3`.** Pilot [#2266](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2266) is open, mergeable, unmerged and undeployed on base `c0267ba15d0729b2eb13433c994371510561968b`. Direct workflow summaries show six successful workflows and skipped auto-merge; S1 reports 17 successful and four skipped checks, zero failed. The broad year-below patch removes the 619 wrong-year synthetic reads but S1 measures 462 correct reads held; that is synthetic impact, not a live loss. The scheduled independent 01:19 verdict had **not posted by COORD's 01:21 check**. No release clearance is inferred.
 
-3. **Direct signed-in feedback-register census confirms zero sprint closures.** The Feedback register A:H was read once; the Sheet was last modified 15 Dec 2026 22:32:19 AEDT. Exact census: 195 Verified closed, 16 retired, 35 held, 581 active-open, total 827. The 53 acceptance-route IDs reconcile to 51 open plus the two originally held; none is Verified closed. Scoped source PASS is not closure. Zoho v3 per-field read-back remains missing for the first seven Website-verified IDs; S1 owns the read-back and Feedback-Closure is the sole register writer. T01–T20 remain 0/20 integrated.
+3. **Newcastle lookahead is a recorded follow-up, with one fact still unknown.** S1 confirmed a future-publication sentence cannot satisfy the active fee lookahead; it requires a dated start line. Whether version-49 `year_context` can match such a notice remains unknown because S1's database connector returned 503. S1 owns the 01:30 read; COORD [#2841](https://github.com/msinghbs-ai/coursefinder-admin/pull/2841) records F-LA1 and follows the overdue QA verdict at 01:41. The existing semantic risk (current-year fee beside next-year start) needs stored-page judgement; no configuration save or new authority is implied.
 
-4. **Curtin is contained, not an engine outage or proven breach.** The pause stays on; `d74-promote` has been disabled since 10 Dec; no Run now; 464 READY intakes and four READY fees are unselected; no Curtin receipt since the pause. Wrong READY keys must be invalidated before any un-pause. Engine-V741-ProviderPauseEnforcement remains unapproved.
+4. **The latest closed hour actually ran but produced no write.** S1 [#2842](https://github.com/msinghbs-ai/coursefinder-admin/pull/2842) reports 00:00–01:00: **41 checks, 0 receipts, 0 admissions, 13 proof-held**. Stops were 28 incomplete English, 11 fee conflicts/duplicates and 2 unconfirmed course/link cases. Of 220 new diagnostic keys, 214 were already held. Global 61-provider coverage stayed 12,908 courses / 4,957 priority-complete / 2,601 one-short / 2,723 all-seven; a fresh AU-only comparable snapshot is unavailable, so AU gain/loss is unknown. The coverage fold failed again near quarter past with HTTP 500 and Queues & yield ref `XCDT8T`; adjacent reads loaded. This is an intermittent screen/read defect, not an engine outage.
 
-5. **Other holds remain distinct.** F7's 21 class-A candidates remain held because every provider is NONZERO. #2267 is draft/report-only at `f80a5b5f82a397ae3b4a84f059458bb523313631`, behind slot 1. #2268 is draft at `50854bd3eaa3634c81698d1300f8c499b6a71256`, source/model scoped PASS and integrated T18 HOLD. No deployment or verified gain follows from any PR state.
+5. **Protections and unresolved acceptance are unchanged.** Curtin remains paused, `d74-promote` off, 0 receipts since pause and 464 READY intakes + 4 READY fees unselected. F7's 21 candidates remain held. T01–T20 remain 0/20 integrated. #2267 stays draft/report-only behind slot 1; #2268 stays draft and integrated T18 HOLD. F-OPS.07 remains PENDING.
 
-### Acceptance and next ownership
+### Ownership, blocker and cursor
 
-- **F-OPS.07: PENDING.** #2266 next-head QA, T01–T20 integrated evidence, Zoho paired-consumer proof, Curtin invalidation, R8 and retained-history proof remain open.
-- **S1-Build:** bounded six-provider-plus-control stored replay; narrow correction; Zoho per-field read-back; acknowledged build-identity declarations.
-- **S3-Release-QA:** merge #2811 records without overwriting main, preserve #2783 attribution, and review only the next exact head.
-- **Feedback-Closure:** sole register writer; no closure without source/QA and paired consumer proof.
-- **COORD-S1:** preserve #2810 ownership and one writer per scope; keep Curtin/F7/JCU holds; route a genuine breach as P0.
-- **Programme Control cursor:** Admin `6bde693c181501238a8828967b37b695d12e99b8`; Pilot main `c0267ba15d0729b2eb13433c994371510561968b`; #2266 `183a7af81737b9233a6e73b09460077b9685a7d4`; #2267 `f80a5b5f82a397ae3b4a84f059458bb523313631`; #2268 `50854bd3eaa3634c81698d1300f8c499b6a71256`; register as-of 15 Dec 2026 22:32:19 AEDT.
+- **S3-Release-QA:** post the exact-head `e745b5224` verdict; 01:19 evidence was overdue at 01:21. Preserve stale conflicted #2783 only for attribution.
+- **S1-Build:** answer Newcastle version-49 year-context at 01:30; retain build-identity declarations and the next exact-head correction; distinguish the repeated Southern Cross English and Southern Queensland fee checks from unique work.
+- **Feedback-Closure:** sole register writer; the three closures are counted once. Close the remaining basis/English candidates only after QA PASS.
+- **COORD-S1:** follow the overdue QA verdict at 01:41, preserve one writer per scope and all Curtin/F7 holds.
+- **Programme Control cursor:** Admin `e61831258d4390704269c38e5b5f1d273a60e005`; Pilot main `c0267ba15d0729b2eb13433c994371510561968b`; #2266 `e745b52243e4d4843045ecea2818125168dd8cf3`; #2267 `f80a5b5f82a397ae3b4a84f059458bb523313631`; #2268 `50854bd3eaa3634c81698d1300f8c499b6a71256`; register as-of 16 Dec 2026 00:49:07 AEDT.
 
 HANDOVER
 Calling chat: scheduled SS-Programme-Control wake under PC-V74-PARALLEL-01 and PC-V74-FEEDBACK-SPRINT-01  
@@ -58,11 +57,11 @@ Actual agent / model / effort: Codex / GPT-5 / not exposed
 Next destination: Platform Admin, COORD-S1, S1-Build, S3-Release-QA and S1-Feedback-Closure  
 Receiving agent: existing named project sessions  
 Recommended model / effort: as configured / high  
-Required action: keep slot 1 held, run the bounded stored replay and Zoho read-back, and verify only exact-head/paired-consumer evidence.  
+Required action: keep #2266 unreleased; QA posts the exact-head verdict; S1 answers Newcastle year-context; Feedback-Closure alone records any further exact-ID closures.  
 Return response to: SS-Programme-Control, with lane replies in registered outboxes.  
-Next booking: 16 Dec 2026, 01:16:00 AEDT.
+Next booking: 16 Dec 2026, 02:16:00 AEDT.
 
-Finished: 16 Dec 2026, 00:26:02 AEDT
+Finished: 16 Dec 2026, 01:26:30 AEDT
 <!-- PC-CHECKPOINT:END -->
 
 ## Standing approval and timing mandate
