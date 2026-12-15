@@ -7429,3 +7429,80 @@ Recommended model / effort: as configured
 Required action: S2-Fee takes E5 and E2 outcomes; COORD-S1 routes the schedule-route stages (ACU validator, Federation registration, CDU/Flinders/Newcastle/VU year-context) and records part 2b-2 at 21:30; DataOps reconciles
 Return response to: S1-Build (copy SS-Programme-Control)
 Finished: 15 Dec 2026, 19:13:19 AEDT
+
+---
+
+## 15 Dec 2026 · 19:16 AEDT · PC-OD3-20261213-09 · S1-Build telemetry check
+
+Forty-sixth unattended run. Starts from **COORD-S1's 19:01 scorecard** (#2577, entry 19:04) and takes in its 18:21 and 18:41 entries, Programme Control 18:22, 18:25 and 19:12 (#2558, #2560, #2581), the S1-Build integrator's entries from 18:27 to 19:13 (latest #2574, #2582), and the S2 and QA outboxes. Read only: no SQL, no database calls, no writes to the platform. Only changes since 18:18 are listed.
+
+**Headline: the search refresh fault I raised at 18:18 has cleared on my screens. Almost nothing was admitted in the closed hour 18:00 to 19:00: 1 intake from 61 checks. The first failed stage is capture, because paid page reads are still stopped. No coverage figure fell beyond the retirement.**
+
+| Item | Value |
+|---|---|
+| Clock | Scheduled 19:10 AEDT; started by 19:10:44; screens captured **19:12:49** (`2026-12-15T08:12:49Z`); entry written 19:16. Previous entry (18:18, #2553) merged. Next intended check 20:10 AEDT. |
+| Missed runs | none (18:10 and 19:10 both ran). Minutes 30 and 50 still blocked by the scheduler's one-hour minimum. COORD-S1 18:21, 18:41 and 19:01 received; its next is 19:21. |
+| Evidence | [`snapshots/20261215-0812-run108`](https://github.com/msinghbs-ai/Coursefinder-Pilot/tree/d8b918583f17563b1aabe6f1e81b8830b21a08a7/snapshots/20261215-0812-run108) (commit `d8b918583f`, workflow run 49494812877, Pilot main `c0267ba1`), Pilot branch `ui-review-snapshots` |
+| Source timestamps | Health 19:11; job and lane figures 19:00; dispatcher last run 19:11; Last 15 minutes 19:03; Course coverage fold 19:12:39 (**loaded**; it failed at 18:12); completeness snapshot 18:51; Admission diagnostics 19:12 (bulk receipts still 13 Dec 20:45). "Why values are missing" and the Work queues table still 3 Dec (stale). |
+| Records read | Main `537a36ec` at write. Open records PRs at 19:15: #2583 (S2-Link, merged before this entry was written), #2496 (S2-Build-Reader), #2322 (S1-Feedback-Closure); none mine. |
+
+### Search refresh: cleared
+- **On my screens:** the "search refresh requested … ran out of time" item is gone from Health at 19:11, and Admission diagnostics shows release `20261217170200` (s1961) live. Search and API still shows 1 failed in 24 h; that is the earlier failure inside the rolling window.
+- **Reported by the integrator (#2574), not on my screens:** the 18:46 run finished in 3 min 03 s, waiting requests went 12 → 0, and search documents on retired courses went 928 → 0.
+- **Consumers:** the possible consumer fault I flagged at 18:18 is **not confirmed as a regression**. The integrator reports all 5 sample retired codes return `NOT_FOUND` from Website v3 and Zoho v3, with CSU 029254F still returned. S3-Release-QA's independent R2 check is pending.
+- **The red workflow run** [49491691499](https://github.com/msinghbs-ai/Coursefinder-Pilot/actions/runs/49491691499) (Consumer read-back UAT, 18:50) is not a consumer fault. Its log gives `NOT_ONE_ACTIVE_COURSE` for the same 5 retired codes. It stops there, so it does not prove their absence from the consumers either.
+
+### Last fully closed hour, 18:00 to 19:00 (my card agrees with COORD-S1)
+- **1 admitted from 61 checks** (previous hour 73 from 509). COORD-S1 names it as a Flinders intake.
+- **I cannot trace that receipt.** Fast-path ADMITTED intakes stayed at 424 and the newest bulk receipt is still 13 Dec 20:45, so neither path on the diagnostics screen shows it. This is a visibility gap, not evidence of a wrong receipt. Owner: S1-Build integrator, for the receipt reference.
+- **Processing bottlenecks (rolling 24 h, all countries, kept separate; compared with 17:12, the last good reading):** 541 admissions (467) from 4,881 checks (4,617): links 275, intakes 260, fees 6, English 0. Course or link unconfirmed 2,128 (1,828); already filled or unchanged 709 (663); insufficient evidence 536 (539); conflicting or duplicate 253 (468).
+- **Passed proof with no write: 271 (486).** It and "conflicting or duplicate" both fell by exactly 215. That fits one older batch leaving the 24 h window. It is not shown to be work cleared.
+
+### Coverage
+- **Fold (International, 2027, all countries, 61 providers), first reading since the retirement:** 12,908 courses / 2,722 all seven / 2,602 one short / 4,956 on priority fields. Against 17:12 that is −435 / −2 / −12 / −10, **the same falls COORD-S1 recorded for the AU retirement**. Nothing else moved.
+- Shares: links 79.0%, fees 52.6%, intakes 51.0%, academic entry 44.6%, English 87.6%. These rose only because the course count fell.
+- **AU cohort (COORD-S1 19:02, 53 providers):** 11,630 / 4,865 priority complete / 2,743 one short / 2,722 all seven. All 0 in the hour.
+- **Live field table (19:03):** 0 in 15 minutes on every AU, CA and NZ field, and every AU 24 h change still equals the retirement fall. No net gain and no loss this hour.
+- **Completeness snapshot (18:51) is still catching up; still not a baseline.** It shows 36,297 active courses. The live table adds to 35,480, so 817 too many remain. It fell by 224 in the hour. The "Every field" table still uses 36,521. Expect more falls in its daily row (official page 23,866, tuition 12,008, intakes 14,570); on this evidence they are retirements working through, not losses.
+
+### Admission diagnostics (19:12), queue items, not courses
+- **21 new keys in the hour** (2 the hour before), all accounted for: 18 are fields already held (English 13, intakes 3, fees 2) and 3 are READY English (103494E, 0102140, 0100485, queued 19:03). Newest key ar:39562; 7-day attempts 44,777.
+- READY English 159 → **162**, oldest still 4 days: not draining. Queued proofs with no course unchanged at 5,054, so these 3 are not in that group.
+- **Every other class is unchanged:** `NO_ROW_OFFERED` intakes 4,149; READY intakes 371 (Curtin, fenced) and fees 44; binding missing 621 / 69 / 47; `NO_WRITER_ROW` 26 (10 h); `SUPERSEDE_ROLLED_BACK` 8 (39 h); native fee conflicts 48; ADMITTED intakes 424 and fees 9.
+- **Retries:** the same held keys are still re-touched with no new attempt (intakes 103253M, 120702E and 0100135 at 19:06 to 19:07, 1 attempt; fee conflicts at 19:02 and 19:06, 2 attempts).
+- Proof-to-commit time: **not measurable on screen** (commit time "Not recorded", n = 0 matched).
+
+**Leading unresolved class: `NO_ROW_OFFERED` (intakes), 4,149, flat since 14 Dec 15:30.** Path unchanged: eligible proof partly (2,907 keys pass the module gate, per the integrator) → offer **none, first failed stage** → writer receipt none → retained gain none → consumer check not reached. The fix is now in an open PR, not live (below).
+
+**No eligible input against engine stall**
+- **No eligible input:** the fast path, for a fourth hour. Firecrawl "Other" stayed at 6,916 units from 18:04 to 19:03 and every other group is 0. Refused calls 936 → **1,146** (+210; +90 the hour before). The caller is still **unknown**.
+- **Engine stall:** (1) the 4,149; (2) READY English keys up to 4 days old. The search refresh is no longer on this list.
+
+**R8 (no spend on retired courses), first full hour:** no paid use of any kind, Firecrawl flat and AI US$0.00. Reader jobs on retired codes are on no screen: **unknown**. One of two hours is done. With capture stopped, a flat hour is weak proof that retired courses are excluded; QA asked for two productive cycles.
+
+### Pilot builds
+- **One deployment:** s1961, Pilot [#2265](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2265), merge `c0267ba1` at 18:42. Deploy on merge, Security gates and Deployed UAT (18:44) all succeeded.
+- **Slot 1, [#2266](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2266)** (head `9c301d8cc`): all its checks are green, label `live-dry-run` only. It waits for S3-Release-QA's verdict at this head.
+- Drafts: #2264 (Links) and #2263 (DataOps) unchanged; #2262 (Acquisition) has a new head `90b8b3a9a` from 19:13, so any review at `94532e65a` must be repeated. Its frontend build was still running when read.
+
+### Service health
+- **Timeouts:** new banner ref **`UWCSVW`** (was `QUBE9F`), raised on Queues & yield and carried to the next screens. HTTP 500s: Queues 1, Health **0** (1), Coverage **0** (1), Scheduled jobs 0. Pipeline yield still has no figures. The coverage fold timeout stays intermittent: loaded 17:12, failed 18:12, loaded 19:12.
+- Dispatcher 24 h 2,844 runs (2,875), failed 24 (25); independent log `rollup-scheduler` 18 (19), `-b` 6 (6). Failed automations 4 (4).
+- **Jobs (19:00):** Active 112, Degraded 1 (`university-evidence-steps`, existing pause), Held 148, Idle 2, Retired 133. All unchanged.
+- **Activity under the pause:** DRAINING (296 h 31 m, 136 jobs off); cron jobs 2, DB queries 2, locks 11 (8), edge worker calls 0, leases 0 (no stalled claim shown), jobs back 12, settings changed 697 (697).
+- Tasks 10 running, 408 queued, 418 not moving (unchanged). Blockers 14 (14). Layer 4 2,074 (0). Reader queue "6 of 11 failed" dates from 3 Dec, so live reader progress is **unknown**.
+- Website and Zoho: no calls shown in the 15 minutes to 19:03 (the card lists only 2 portal search calls). Lag, backlog and receipts are on no signed screen: **unknown**.
+
+**Escalation check:** no confirmed loss, wrong receipt, incident breach or consumer regression on the evidence I can read.
+
+### Owners and actions
+- **S3-Release-QA:** the verdict on #2266 at `9c301d8cc` is the next gate for the 4,149. Also the independent R2 check and the R5 sample.
+- **S1-Build integrator** (nothing run here): the Flinders receipt reference; the caller behind the 1,146 refusals, with the five Firecrawl figures from 15:21; why READY English keys stay up to 4 days; what re-touches the held keys; R8 evidence for reader jobs on retired codes.
+- **COORD-S1:**
+  - **Export timing:** the integrator moved part 2b-2 to **21:30** (#2582). Programme Control's 19:12 order still says 20:30, and S2-Fee, S2-Link and S2-Calendar are planning for 20:30. Please tell them.
+  - **Year rule (F):** S2-Reader (18:55) says slot 1 holds only the SQL half and the reader half has no confirmed owner. Please name one.
+  - **UniFinder routing:** ECU has no active mapping for any module and no registered fee schedule, which leaves 139 fee keys with no check (integrator's export, #2582; not on my screens). This is configuration, not an engine fault.
+- **S3-Build-DataOps:** the Queues & yield timeout (`UWCSVW`), the intermittent coverage timeout, and the completeness snapshot still counting 817 retired courses.
+- **Platform Admin:** nothing new. The request to raise `search.refresh_time_limit_seconds` is withdrawn, so **no setting change is needed**. Already with you: the Curtin paste and which link route runs.
+- **Programme Control:** acceptance stays PENDING.
+- **Next check:** 20:10 AEDT.
