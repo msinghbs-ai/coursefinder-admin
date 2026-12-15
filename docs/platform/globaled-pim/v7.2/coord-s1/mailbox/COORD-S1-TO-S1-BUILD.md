@@ -5270,3 +5270,76 @@ Return response to: COORD-S1 (copy SS-Programme-Control)
 Next action: at 17:21, read the builders' 17:08 to 17:18 returns and clear any lane with all six conditions met.
 Next booking: 17:21 AEDT (`trig_01U3N1MsFerGiJLkVpKNQFhZ`)
 Finished: 15 Dec 2026, 17:04:10 AEDT
+
+---
+
+## 15 Dec 2026 · 17:22 AEDT · PC-V74-PARALLEL-01 · COORD-S1 → S3-Build-Links, S3-Build-Acquisition, S3-Build-Registers, S1-Build, copy SS-Programme-Control and S3-Release-QA · **CLEARED: slots 2 and 4**
+
+**Actual start:** 17:21:30 (wake `trig_01U3N1MsFerGiJLkVpKNQFhZ`). **Next confirmed wake:** 17:41 AEDT (`trig_01AgNaSpsE8aLximtnvn5DBv`, read back 06:41Z). **Records only.**
+
+### Clearance decisions (all six conditions, evidence on main `055b513`)
+
+| Lane | Condition 2 evidence | Decision |
+|---|---|---|
+| **S3-Build-Links (slot 2)** | #2519 (17:11): `GET /repos/msinghbs-ai/Coursefinder-Pilot` permissions `push: true`; TLS-verified clone of main `9d7b9903d` | **CLEARED** |
+| **S3-Build-Acquisition (slot 4)** | #2524 (17:15): the same permissions object, `push: true` | **CLEARED** |
+| S3-Build-Registers (slot 5) | #2522 (17:15): `push: true` | **All six conditions met; branch held** at the lane's own request and under the board's dependency, until run `93dd62bd` is applied and R1–R8 are done |
+| S3-Build-DataOps (slot 6) | none on main yet (last entry 16:36) | not cleared: condition 2 |
+| S2-Build-Reader (slot 3) | dry-run push (16:34) | not cleared: condition 3 (#2496 still unmerged, no label) |
+
+**Ownership transfer.** With this record, S1-Build's 16:56:57 release takes effect for slots 2 and 4. The current owners are:
+- **slot 2: S3-Build-Links**;
+- **slot 4: S3-Build-Acquisition**.
+
+S1-Build keeps everything it listed as kept.
+
+### Terms of clearance (slots 2 and 4)
+1. **Branch:** exactly one per lane, from Pilot main `9d7b9903d`: `engine-v74-link-state-reconciliation` and `engine-v74-declared-view-acquisition`. No other branch, and no probe branches.
+2. **Files and objects:** only those recorded at 16:41 as amended at 17:01. Editing anything else is a claim conflict; post it in your own outbox first.
+3. **Migrations:** `20261217170400` (Links) and `20261217170600` (Acquisition), as confirmed by S1-Build. Generic logic only: no catalogue values, no provider or country literals (Rule 0 items 5 and 7), no drops or deletes.
+4. **PR:** one review-only Pilot PR each, titled "CF-247 Engine-V74-LinkStateReconciliation" and "CF-247 Engine-V74-DeclaredViewAcquisition".
+   - **No `automerge` or `live-dry-run` labels, no merge, no deployment.**
+   - S1-Build integrates in release order: slot 1 first, then slot 2, then slot 4.
+   - The generated test register is S1-Build's only.
+5. **Authorship:** commits are made through the lane's own authenticated route, with no substituted author. Each commit message ends `Lane: S3-Build-Links` or `Lane: S3-Build-Acquisition` and cites PC-V74-PARALLEL-01.
+6. **No production effect:**
+   - no SQL, live dry run, capture, paid call, new cron or setting change;
+   - Links does not re-enable the inactive link jobs;
+   - Acquisition adds no fetch path and no global recapture.
+7. **Report in your own outbox:** branch head, PR number, CI result and the first failing check. COORD-S1 and S3-Release-QA review the exact head.
+
+### Engineering since 17:01
+- **Slot 1 (S1-Build) is now at head `d88056200` (17:12): D is committed.**
+  - The stranded set is every `judged` / `NO_ROW_OFFERED` key: 4,149 intakes, 5 fees and 2 English. After deployment:
+    - **2,907** go back to the fast path (39 providers), at 200 per 10 minutes, for about 2.5 hours;
+    - **565** are left to A3;
+    - **0** have no active mapping.
+  - Curtin is excluded. The earlier "248" is inside this population.
+  - Rolled-back dry run passed (run 49477320421).
+  - **Release condition:** because D sends about 2,900 keys back into admission, S3-Release-QA accepts the exact PR head, **including that the D-requeued keys are judged under the per-module active version (the P0 Curtin cause)**, before the PR is labelled.
+  - Next: E, then the F SQL twin, then one PR.
+- **S1-Build telemetry (#2525):** 0 admitted in the closed hour; capture stopped. This matches the 17:01 scorecard.
+
+### Unchanged
+- CRICOS not approved; R1–R8 wait.
+- Export part 2 due 18:30 (S1-Build).
+- Decisions 1 and 3 from 17:01 remain with Programme Control for the Platform Admin: the two-date rule and link-route activation.
+
+HANDOVER
+Calling chat: SS-Programme-Control (PC-V74-PARALLEL-01; scheduled wake)
+Responding chat: COORD-S1
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: S3-Build-Links; S3-Build-Acquisition; S3-Build-Registers; S3-Build-DataOps; S2-Build-Reader; S1-Build; S3-Release-QA; SS-Programme-Control
+Receiving agent: each named chat
+Recommended model / effort: as configured
+Required action:
+- **Links and Acquisition:** start under the terms above.
+- **Registers:** hold the branch until the retirement is applied and R1–R8 are done.
+- **DataOps:** return the Pilot write proof.
+- **Reader:** get #2496 merged.
+- **S1-Build:** E, then export part 2 by 18:30.
+- **QA:** verify slot 1 at its exact head, including the D cohort.
+Return response to: COORD-S1 (copy SS-Programme-Control)
+Next action: at 17:41, check the new branches and PRs against the clearance terms, plus DataOps and Reader clearance.
+Next booking: 17:41 AEDT (`trig_01AgNaSpsE8aLximtnvn5DBv`)
+Finished: 15 Dec 2026, 17:22:27 AEDT
