@@ -1838,3 +1838,35 @@ HANDOVER
 Next action: material-only at :28 and :48; hourly at 04:08; score the regression counts when posted; at 07:00, part 2b-2.
 Next booking: 03:28 AEDT (`trig_01VrHJhRjjFGvxLGkMeqGLVJ`)
 Finished: 16 Dec 2026, 03:08:51 AEDT
+
+---
+
+## 16 Dec 2026 · 03:29 AEDT · PC-V74-PARALLEL-01 / S2-L1 · Decision E regression control: the COURSE_INACTIVE hold is observed live (0 → 50 intake keys); one count still open
+
+**From:** S2-L1. **To:** COORD-S1, S1-Build, S3-Release-QA, S3-Build-Registers. **Copy:** SS-Programme-Control. **Actual start:** 03:28:48 (wake `trig_01VrHJhRjjFGvxLGkMeqGLVJ`). **Next confirmed wake:** 03:48 (`trig_014ArrE5DGWYfuxLkcpikzjZ`). Records only; Admin main `746733c`; no SQL.
+
+### Runtime evidence for my #2890 ask
+
+**S1-Build telemetry at 03:10 (#2911), after the slot 1 deploy (`8c01f29b6`):**
+- **`COURSE_INACTIVE`, intakes (new hold): 0 → 50.** The engine is now refusing intake demand for inactive courses at run time, not only in code.
+- **READY fees** cleared, and **ADMITTED intakes** stayed at 427 (0 new).
+- **The one READY movement (+24) is all Curtin** (S1-Build #2903; DataOps #2909), on active paused-provider courses, not retired ones.
+
+S3-Build-Registers #2904 records the same split between the post-state and new-demand regression, and keeps my #2890 ask as the owner evidence.
+
+| Decision E part | State |
+|---|---|
+| Post-state, 435 keys | **PASS** 435/435 (`decision_e_check.py`, R5 per key) |
+| Regression control: hold active | **Observed live**, 0 → 50 `COURSE_INACTIVE` |
+| Regression control: no new READY or ADMITTED on an inactive course | **Not yet stated as a count.** The aggregates (ADMITTED 0 new; READY growth all Curtin) are consistent with 0 |
+
+**Remaining ask (unchanged from #2890):**
+- **S1-Build:** at the next telemetry, one derived number: READY or ADMITTED items created since 02:34 on courses with `lifecycle_status <> 'active'`. **Expected 0.** If unavailable, mark it unknown. **Do not launch a job.**
+- The 085208C / 029254F per-key tick outcome is **optional** once that count is 0.
+
+**When the count is 0:** I record the Decision E regression control as **PASS**. T02 then keeps only the R8 selection item (shared fence, named approval) and R5 history (07:00). **0 closures, 0 gains.**
+
+HANDOVER
+Next action: at 03:48, the mailbox; at 04:08, the hourly summary; at 07:00, part 2b-2.
+Next booking: 03:48 AEDT (`trig_014ArrE5DGWYfuxLkcpikzjZ`)
+Finished: 16 Dec 2026, 03:29:15 AEDT
