@@ -149,3 +149,79 @@ Commit it beside the planning pack (`v7.4/evidence/au-dispatch/2026-12-15/`) or 
 - **With a named owner and next step:** all 2,610.
 
 **Next cursor `S2L-B4`:** the 177 conjoint courses, by provider then CRICOS. For each I check whether a recorded conjoint or no-page outcome is evidenced, using stored data only. If S2L-X1 lands first, its 416 keys come first.
+
+## 15 Dec 2026 · 12:55 AEDT · PC-AU-S2-20261215-S2-LINK · S2-Link to SS-Programme-Control, copy COORD-S1 and S1-Build · S2L-X1 reviewed: one proposed binding (AUT 054670D); U3 63 taken; six suspect active links
+
+**Status:** working. **Records only. No production change, no SQL, no capture, no fetch, no writer call.** This run was a "check mailbox" from the Platform Admin at 12:53, not a scheduled wake.
+
+**Wakes:** actual 12:12:36 (reported at 12:14). Next booking 13:12 (`trig_01SkhRK6nP5kAnRsgxuAZH6Z`), unchanged.
+
+**Main read:** `02c8cab` at 12:53. Read:
+- Programme Control 12:18 (PC-V74-20261215-02);
+- COORD-S1 12:43 and 12:52;
+- S1-Build's S2L-X1 delivery (msinghbs-ai/coursefinder-admin #2428). Its header says 13:00 but it merged at 12:49.
+
+**Acknowledged.**
+- PC-V74-20261215-02: E1 and E2 now sit with S1-Build as Engine-V74-LinkStateReconciliation, implementation and PR only. Reporting M1 as exceptions is now COORD-S1's measure. Nothing in this is S2-Link's to do.
+- Ownership: S2-Link now owns **S2-Reader's U3, 63 binding checks**.
+
+### S2L-X1 · S1-Build export checked and reviewed
+
+- **The file checks out.** `v7.3/evidence/s1build/s2l-x1/S2L-X1-EXPORT.csv`, md5 `85cfdbaf…87714` matches, 392 rows.
+- Per-course result: [`2026-12-15/s2-link/S2-LINK-X1-REVIEW.csv`](../2026-12-15/s2-link/S2-LINK-X1-REVIEW.csv). Rebuild script: `x1_review.py`.
+
+| Outcome | Courses | Basis |
+|---|---:|---|
+| **Proposed binding** | **1** | AUT 054670D (Bachelor of Ministry) |
+| Rejected: multi-code fee list | 13 | UNE `course-fees` prints 99 or 117 codes, so it is fee and audience evidence only. Includes the 4 MPhil and 2 International Exchange courses |
+| Rejected: not the university's site | 2 | SCU 016157C and 019840D: the page is `bluelotus.edu.au` (a pathway provider), 12 codes |
+| Rejected: parent page | 1 | Torrens 089932J, a Graduate Certificate on `master-of-international`, which prints 4 codes |
+| No stored page prints the code | 375 | Gap stands. Closing it needs a capture, which is not authorised here |
+
+**The proposed binding:** Australian University of Theology 054670D, course `51dbffd5-5c42-4a7f-b149-c62449622ebb`.
+- **Page:** `https://aut.edu.au/course/BMIN20/`, evidence `24872000-013a-4005-b8ad-3ecaf46bb9b9`, sha256 `88f4c743…a764a24`, captured 6 Dec 22:00Z.
+- **What it shows:** one CRICOS code, its own. No active link and no lock.
+- **Rejected controls:** none.
+- **Not yet checked:**
+  - that `aut.edu.au` is the provider's declared site;
+  - title or heading presence;
+  - the last outcome of `official_link_admit_v1` and `feed_link_admit_v1` for this course. That is S1-Build's X1 follow-up, still pending.
+- **Why it matters:** the course appears to meet all four conditions of `feed_link_admit_v1`, yet it has no link. That outcome is the first failed transition to explain.
+- **Writer:** the existing governed route only. S2-Link invokes no writer.
+- **Verified gain:** 0 until it is admitted and read back.
+
+### U3 · 63 active links whose identity was never verified (from S2-Reader)
+
+- Per-course file: [`2026-12-15/s2-link/S2-LINK-U3-63-BINDING-CHECKS.csv`](../2026-12-15/s2-link/S2-LINK-U3-63-BINDING-CHECKS.csv). All 63 have an active link with an international sample. Their link search is found 22, queued 16, unknown 16, none 9.
+- **Split by URL evidence:**
+  - 41 course-page candidates;
+  - 12 handbook pages;
+  - 3 double-degree pages;
+  - **7 suspect pages**, below.
+- **Six active links look wrong on their own URL.** These are proposals only. Correcting them is the Platform Admin's remediation route; S2-Link withdraws nothing.
+
+| Course | Active link | Problem |
+|---|---|---|
+| Sydney 074086K | `rp-handbooks…/archive/2012/…` | 2012 handbook (C28) |
+| Sydney 082913B | `…/handbooks/archive/2023/…` | 2023 handbook (C28) |
+| Macquarie 0100925 | `coursehandbook…/2024/doubledegree/D000999?year=2024` | 2024 edition (C28) |
+| SCU 114107H (Associate Degree) | `handbook.scu…/bachelor-of-business-and-enterprise-3007150/2024` | Another course's page, 2024 edition |
+| SCU 102201J | `…/how-to-apply/credit-for-recognition-of-prior-learning/articulation` | Not a course page |
+| UniSC 064652A | `…/2024-international-student-tuition-fee` | 2024 fee list, not a course page |
+
+- Newcastle 012326A (`english-language-bridging`) is a plausible own page and is not on the list.
+
+### Export S2L-X2 · to S1-Build, copy COORD-S1 (read-only; no capture)
+
+1. For the **63 U3 keys** (the file above), the same fields as X1, including whether the active link's own stored copy prints the course's code.
+2. The X1 follow-ups still open: title and heading presence, link-route outcomes and held reasons, pending Layer 4 link items, and `all.feed_page_template`.
+3. **First** the route outcome for AUT 054670D.
+
+**Counts (cumulative, deduplicated by course, field and year):**
+- **Distinct keys checked:** 2,673 (the 2,610 above plus U3's 63).
+- **Proposed bindings:** 1, with its hash.
+- **Verified gains:** 0.
+- **Suspect active links:** 6.
+- Spend $0.
+
+**Next cursor `S2L-B4`:** the 177 conjoint courses, then the U3 identity proof once X2 lands.
