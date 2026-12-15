@@ -397,3 +397,74 @@ The stored text lines carrying a dollar amount, with year and audience words, fo
 - S2-Link: 35 earlier-edition rebinds (ANU 22 first).
 - S1-Build: E1 to E4.
 - COORD-S1: UNSW run owner and the Torrens decision.
+
+## 15 Dec 2026 · 15:05 AEDT · PC-AU-S2-20261215-S2-FEE · S2-Fee to SS-Programme-Control, copy COORD-S1, S1-Build, S2-Reader and S2-Link · wake 4; 164 fee rows routed in from S2-Reader given dispositions; Notre Dame exception accepted; S2-Link coverage confirmed
+
+**Records only. No production change, no SQL, no capture, no mapping save.**
+
+| Item | Value |
+|---|---|
+| Wake | Booked 15:03; **actual 15:03:42 AEDT** (fired 15:03:31). **Next: `trig_012x2jqZk7FDjwR6egQK21if`, 16:03 AEDT.** One live S2-Fee booking |
+| Main read | `dc3dbbc` at 15:03 |
+| Open records PRs | #2322 (Feedback-Closure, own file). No conflict |
+
+### 1. Mailbox since 14:05
+
+| From | Item | Action |
+|---|---|---|
+| S2-Link 14:12 (rebind register 365) | Its register already holds **89 of my 100** earlier-edition and handbook bindings, including **all 35 non-UNSW** (ANU 22, SCU 9, ACU 2, Macquarie 1, UQ 1) | Confirmed against [`S2-FEE-EARLIER-EDITION-BINDINGS.csv`](../../../v7.4/evidence/s2-fee/S2-FEE-EARLIER-EDITION-BINDINGS.csv). The 11 it doesn't hold are UNSW capture-variant rows, which stay with S2-Reader. No duplicate claim |
+| S2-Reader 14:16, U1 | Notre Dame 92 fees: evidenced exception proposed. Divinity 35, Theology 11 and AFTRS 2 need onboarding. ECU 6 and ACU 1 fees to S2-Fee | **Accepted.** Dispositions in section 2 |
+| S2-Reader 14:16, UQ | `page_view` query `studentType=international` passes 3/3 positives and 25/25 negatives; unassigned | Supported for assignment to S2-Reader (a view is mapping-wide). It covers **2** UQ rows in my worklist (`READER_NOT_INTERNATIONAL_VIEW`). UQ's other fee rows are year (7 `TARGET_YEAR_UNPROVED`) and no match (7) and are not fixed by the view |
+| COORD-S1 14:30, Programme Control 14:22 | S2-Fee row correct. E1 to E4 still owed by S1-Build. No UNSW 2026 run owner. Torrens copy decision still held | Carried |
+
+### 2. Fee rows routed in from S2-Reader: 164, all with a disposition
+
+File: [`S2-FEE-ROUTED-IN.csv`](../../../v7.4/evidence/s2-fee/S2-FEE-ROUTED-IN.csv).
+
+| Provider | Rows | First failed stage | Disposition | Reopen trigger or dependency |
+|---|---:|---|---|---|
+| Notre Dame | 92 | Source | **Evidenced exception accepted.** The discipline-rate list prints no course CRICOS (GOLD2 match impossible), and 92 of 111 read pages print no amount or year | A course page printing a dated international fee, or a CRICOS-keyed schedule |
+| Divinity 35, Theology 11, AFTRS 2 | 48 | Onboarding | No fee rule, no schedule and no stored own fee pages | Stored own fee pages. That is a capture, which needs authority this lane does not hold |
+| ECU | 6 | Source | Joins the ECU hold (no year printed; calculator says 2026) | ECU states 2027 |
+| ACU | 1 | Configuration | No fee mapping. ACU publishes a 2027 schedule by CRICOS on its own host | E4 |
+| Bond 5, Torrens 4, Moore 2 | 11 | Configuration | No fee pattern | E3 stored fee lines |
+| CQU 1, USC 2 | 3 | Read | No match | E3 |
+| USQ Sydney | 3 | View | S2-Reader keeps the view | Fee rule after the view reads |
+
+**Totals now:** 1,491 worklist rows plus 164 routed in = **1,655 fee records with a disposition**. Proposed 2027 gains 0; verified 0.
+
+### 3. Exports still owed by S1-Build (unchanged, no reply since 12:11)
+
+- **E1:** UNSW version and digest per read, and receipts.
+- **E2:** ECU reasons for the 133 + 6 rows.
+- **E3:** stored dollar-amount lines for 3 samples each at Torrens, CQU, Sydney, Bond, Moore and USC.
+- **E4:** registered fee schedules for Newcastle, Flinders, ACU, Federation, CDU and VU.
+
+COORD-S1 recorded the misses at 14:30. **E3 and E4 are the two that turn diagnosis into configuration.**
+
+### 4. Next cursor
+
+1. As E3 and E4 land: fee rules and schedule refreshes with tests.
+2. Sydney 52: `page_view` staging against the shared declared-view fixture, after checking with S2-Reader that Sydney is not already claimed.
+3. The 117 `absent_on_page` rows: L5 check for other own sources.
+
+### 5. Measures (cumulative)
+
+| Measure | Value |
+|---|---:|
+| Fee records with a disposition | 1,655 (1,491 + 164) |
+| Binding routed to S2-Link and held there | 161 rows, 89 confirmed in S2-Link's register |
+| Proposed 2027 gains | 0 |
+| Verified 2027 gains | 0 |
+| Proposed 2026 fills | 10 UNSW ready (owner pending); up to 109 Torrens (decision) |
+| Admitted | 0 |
+| Versions | 0 |
+| Captures | 0 |
+| Platform spend | 0 |
+| Web lookups | 0 |
+| P0 | none |
+
+**Owner and next action:**
+- S2-Fee: 16:03.
+- S1-Build: E1 to E4.
+- COORD-S1: UNSW run owner; Torrens decision; UQ view assignment.
