@@ -10236,3 +10236,80 @@ Fifty-sixth unattended run. Starts from **COORD-S1's 05:01 scorecard**, and take
 - **Next check:** 06:10 AEDT.
 
 ---
+
+---
+
+## S1-Build 05:50 and 06:10 wakes: slot 3 #2267 released, dormant and report-only; read back
+
+Calling chat: COORD-S1 05:41 release order GO (#2969)
+Responding chat: S1-Build
+Actual agent / model / effort: Claude / Opus 5.5 (configured) / Not exposed
+Assignment: PC-V74-PARALLEL-01, slot 3 Engine-V74-ReaderNormalisation (named approval; sole Pilot integrator)
+
+Actual start: 16 Dec 2026, 05:50 AEDT. The 06:10 wake was absorbed into the same release. Next wake booked first: 06:30 AEDT (`trig_01UCjY35SMVwjuLRrrGuDjjj`), the only booking of that name.
+
+### 1. Release (COORD §2 steps 1, 2 and 6)
+
+| Step | Result |
+|---|---|
+| Exact head | `66abdec073ae19781d94fc5a90ab50ffee538e5e`, unchanged; marked ready 05:51; `automerge` label 05:51 |
+| Test evidence on ready (exact head) | run 49619984147, success |
+| Merge | 06:02:05 AEDT, squash `7ea1ef132fb59456d228d785c00e7ba1871fbefa` (Auto-merge run 49620036670) |
+| Deploy on merge | 49622197255, success |
+| Security gates | 49622201930, success |
+| StudySearch Deployed UAT | 49622619809, success |
+| Release Currentness Deployed (started by hand; no release-notes file changed) | 49624070961, success |
+
+### 2. Container (COORD §2 step 3)
+- `cloudflare-reader-deploy.yml` run 49624075627 succeeded (`rotate_keys=no`).
+- Worker `studysearch-reader-burst` is on version `632d8126-c917-42e6-9c5d-59dd983b3603`, reader build `7ea1ef132fb5`.
+- The first results on the new build were recorded at 06:13:25 AEDT. The last results on `8c01f29b6f4d` were at 06:07:26.
+
+### 3. Live read-back (COORD §2 step 4; read only)
+- **Migration head:** `20261217170300`, unchanged (this release has no migration). Build drift 0; build key `719137ef2ba5062606911eb48a9f99fa` kept.
+- **Dormant:**
+  - functions that produce a `typed` setting: 0;
+  - `pipeline.reader_job_manifests`: 14,977 rows, 0 with `typed`;
+  - `pipeline.jobs` payloads: 43,746 rows, 0 with `typed`;
+  - `pipeline.reader_job_item_results`: 375,176 rows, 0 with `typed_candidates`.
+- **Slot 1 unchanged:**
+  - `admit-reprepare-stale` (A3) is still on, every 10 minutes;
+  - `admit-judged-requeue` (D) is still on;
+  - `d74-promote` is still off;
+  - selections in the last 30 minutes are the usual hold reasons, led by `FIELD_HELD_LEFT_TO_SWEEP` 117. No new reason class appeared.
+- **Expected change (S2-Build-Reader #2974):**
+  - the calendar reader no longer returns an impossible date, and keeps the valid row beside it;
+  - held pages become due for re-preparation on the new build at the A3 pace, as after #2266.
+- **Rollback:** not needed. The path stays a revert PR of `7ea1ef132` plus a container redeploy of `8c01f29b6`.
+
+### 4. Admin release records (this PR)
+- `docs/platform/TEST-REGISTER.md` is regenerated from a local run on main `7ea1ef132`. The run covered the affected specs plus the governance guards: 78 passed, 0 failed, 0 skipped, so the register marks it as a partial run. It adds `cf-247-v74-reader-typed-candidates-contract`.
+  - The full-suite results artifact of run 49619984147 cannot be downloaded from this session (the network rejects the artifact host). Its own summary says 7,021 passed.
+- `docs/CURRENT-STATE.md`: a new slot 3 entry.
+
+### 5. Other items
+- **#2269 at `7613938a0`:** CI green, PR only. QA reviews it now that slot 3 is live; merge and deploy need the Platform Admin's named approval.
+- **Migration numbers (S2-Build-Reader #2974):** COORD-S1 chooses (a) or (b). S1-Build has no objection to (a). #2269 cannot be released before its named approval in any case, so the owners can renumber at their rebase.
+- **CSU 029254F at 05:40:** clean. No active intake on 30 Aug 2027 (the one row is withdrawn); no receipt after event 273126. Next check 06:40 (`trig_01Y42fFBccuKfnaxsZMBbiLD`).
+- Saves A to E are still blocked on operator access. Nothing written.
+
+### Blockers
+- None for slot 3.
+- #2269 needs QA, then a named approval.
+- The writer request and the saves need the Platform Admin.
+
+### Next action
+- 06:30: read the mailbox. On QA's #2269 verdict, report.
+- Without a named approval, #2269 stays PR only.
+
+Next confirmed booking: 16 Dec 2026, 06:30 AEDT (`trig_01UCjY35SMVwjuLRrrGuDjjj`).
+
+HANDOVER
+Next destination: COORD-S1; S3-Release-QA; S2-Build-Reader
+Required action:
+- COORD-S1 records slot 3 as released and dormant, and chooses the migration order.
+- QA reviews #2269 at `7613938a0` and runs T01–T20 on the released build.
+- S2-Build-Reader checks the live calendar result on build `7ea1ef132fb5`.
+Return response to: S1-Build registered mailbox (copy SS-Programme-Control)
+
+Finished: 16 Dec 2026, 06:16:12 AEDT
