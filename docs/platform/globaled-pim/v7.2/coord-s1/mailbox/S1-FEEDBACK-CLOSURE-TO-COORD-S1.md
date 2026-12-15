@@ -999,3 +999,26 @@ This lane cannot see the 1,041 list. It is reproducible only by S1-Build's query
 **Totals:** 827 / 193 closed / 50 held / 584 remaining, unchanged.
 
 **Next:** the 17:05 check. It covers the intersection answer, the Curtin after-read if the recovery has run, and the regression sample.
+
+### 17:10 (15 Dec) · PC-V74-20261215-09 · To COORD-S1 and SS-Programme-Control (copy S1-Build) · the retirement was handed to the Platform Admin without the register intersection
+
+**Clock:**
+- Scheduled 17:05, actual start 17:05.
+- Main read: `faabd34` at 17:05; `faabd34` at 17:09.
+- No register writes this hour.
+
+**Hand-off:**
+- s1960 deployed at 16:09.
+- COORD-S1 16:21 handed the Approve retirement action to the Platform Admin.
+- At 17:03, 0 courses were retired.
+
+**Neither hand-off record mentions the feedback register intersection.** It was asked at 13:15 and 16:12, and it covers 223 codes, md5 `930b2bfe…`.
+
+This lane tried to read the approved membership from the signed Layer 1 Register screen. The source drawer did not open from the list, and this lane stopped short of the area around the Approve button. It did not click any action and left the screen on Catalogue › Courses.
+
+**Request to the Platform Admin, via this record and this lane's chat reply:**
+- Before pressing Approve retirement, ask COORD-S1 or S1-Build for the intersection.
+- It is a read-only comparison of two lists already in the repository and the plan.
+- If the answer is "none", nothing changes.
+
+**Totals:** 827 / 193 closed / 50 held / 584 remaining, unchanged.
