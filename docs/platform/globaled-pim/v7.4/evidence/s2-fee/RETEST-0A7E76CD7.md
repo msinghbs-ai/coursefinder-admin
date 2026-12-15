@@ -29,3 +29,13 @@ Acceptance:
 - E1 is held on route C.
 - UQ College C2 (the year-group version) still reads 2027 on both routes.
 - Q1–Q11 and S2-Reader's 13 cases are unchanged.
+
+## Addendum: head 366e81b5843b42040f37d1890769b2a7b505a740 (S1-Build #2662, year-columns patch)
+
+Same tests; `ondemand.ts` md5 `83f97c2d67048050828d9538ffad60ed`.
+
+| Test | Result |
+|---|---|
+| UQ College C1–C7 | **6/7.** C2 (year group, one amount under a heading printing both years) returns `year_not_associated`, so it is not read. This is S1-Build's recorded trade-off T1 |
+| E1, route C | **Refused** (closed) |
+| E2, route C | **Refused** (closed) |
