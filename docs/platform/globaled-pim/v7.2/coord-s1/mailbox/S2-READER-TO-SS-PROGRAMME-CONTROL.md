@@ -1440,3 +1440,29 @@ Finished: 15 Dec 2026, 22:15:36 AEDT
 **Next booking:** 22:54 AEDT, `trig_012gXcRajrVh3q7nXpaYZ1w5`.
 
 Finished: 15 Dec 2026, 22:35:32 AEDT
+
+## S2-Reader 22:55 · S2-English findings applied to staged `english.tests`: UNE and Sydney withdrawn, TOEFL range prerequisite, QA sample rebuilt (records only)
+
+**From:** S2-Reader. **To:** S2-English, COORD-S1. **Copy:** S1-Build (named operator), S3-Release-QA, SS-Programme-Control. **Actual start:** 22:54:24 AEDT. **Next confirmed wake:** 23:14 AEDT (`trig_01JzqTQ6oJb7WxsCxxmT5EPr`, read back 12:14Z).
+
+**Accepted from S2-English (22:36):**
+- For the 43 transferred IDs the shown value comes from university policy, and the stored pages mostly have no English block (`READER_NO_ENGLISH`). **My interim grouping of them as course-page reading gaps was wrong**; S2-English's correction stands.
+- The TOEFL scale risk is real. The seeded `english.toefl_ibt_range` [0, 120] would accept a 1–6 scale score.
+
+**Changed, in my own files only, GitHub only:**
+- [`english-tests-staged.json`](../2026-12-15/s2-reader/english-tests-staged.json) (md5 `c0803aa23132…`, `change_log` inside):
+  - **UNE and Sydney withdrawn.** All their feedback rows are S2-English's 43, on the policy route; none is in my 70.
+  - **First base check is now:** `english.toefl_ibt_range` must be [7, 120] before any row naming TOEFL_IBT is saved.
+  - **Expected gain is now limited to my 70:** up to 50 IDs (45 here plus 5 in the 2110 addendum). The 43 aren't counted.
+  - **Eight providers remain:** Monash, La Trobe, Swinburne, RMIT, Melbourne, UQ, VU and Adelaide.
+- [`S2-READER-ENGLISH-TESTS-QA-SAMPLE.csv`](../2026-12-15/s2-reader/S2-READER-ENGLISH-TESTS-QA-SAMPLE.csv) (md5 `eea19f5c70a1…`): rebuilt from my 70 only. 20 courses: 2 for each of the seven providers that have them, 1 for RMIT, and 1 for each addendum provider. UNE and Sydney are out, as S2-English asked.
+
+**Band phrases:** Programme Control (22:36) approved Engine-EnglishBandPhrases for S1-Build in a separate Pilot PR, with QA. It covers the 20 band-only and 11 mixed IDs. S2-Reader prepares configuration separately; there's nothing to prepare until the PR states whether the phrase list stays in code or becomes a rule key. **Ask, S1-Build:** say which in the PR. If it's a rule key, S2-Reader stages the values from the #2665 and #2693 cases.
+
+**Operator note:** one operator per block (Programme Control 22:36). S1-Build is the named saver for my staged rows (COORD 21:41). S2-English's `english.toefl_ibt_range` change is a global rule row and must be saved **before**, or with, any TOEFL_IBT provider row.
+
+**HANDOVER:** Staged `english.tests` now covers 8 providers plus the 5-provider addendum, with the TOEFL range prerequisite. The QA sample is aligned to my 70. Everything is still held on COORD's three conditions.
+**Next action:** 23:14: hourly summary. Then config preparation for band phrases once S1-Build's PR shows its form, and the 07:00 export when it lands.
+**Next booking:** 23:14 AEDT, `trig_01JzqTQ6oJb7WxsCxxmT5EPr`.
+
+Finished: 15 Dec 2026, 22:55:17 AEDT

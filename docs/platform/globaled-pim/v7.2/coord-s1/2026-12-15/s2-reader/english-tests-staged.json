@@ -11,6 +11,7 @@
   },
   "engine_path": "security.d74_english_test_proofs_v1 proves PTE, TOEFL_IBT and OET per page with the IELTS checks plus score ranges (english.pte_range, english.toefl_ibt_range, english.toefl_ibt_band_range); security.d74_english_test_batch_v1 inserts the course's row for that test or updates its one row in place with a supersession record. Under band_detail lowest_only differing bands are held (TEST_BANDS_DIFFER). Nothing changes for a provider until english.tests names the test.",
   "base_check_before_any_save": [
+    "english.toefl_ibt_range must be [7, 120] before any provider row naming TOEFL_IBT is saved; the seeded [0, 120] accepts a 1-6 scale score as an iBT total (S2-English 22:36, #2732)",
     "read the provider's current english.tests row (none expected: global IELTS only); if one exists, keep its tests and add only the missing ones",
     "confirm the B7 label keys (english test labels, block ends, quote mentions) have global values for PTE and TOEFL_IBT",
     "confirm the provider has no Curtin-style pause, write stop or manual lock on English"
@@ -19,101 +20,81 @@
     {
       "provider": "Monash University",
       "provider_uuid": "543b87b8-f0dd-4bc7-80d6-76252cfaabec",
-      "feedback_rows": 14,
       "proposed_value": [
         "IELTS",
         "PTE",
         "TOEFL_IBT"
-      ]
-    },
-    {
-      "provider": "University of New England",
-      "provider_uuid": "fa0e0d13-838a-42ff-b6a3-9cea84bd80b2",
-      "feedback_rows": 13,
-      "proposed_value": [
-        "IELTS",
-        "PTE",
-        "TOEFL_IBT"
-      ]
+      ],
+      "feedback_rows_in_s2_reader_70": 8
     },
     {
       "provider": "La Trobe University",
       "provider_uuid": "4f86e09a-557c-4544-a0a3-3eb5dc8468a9",
-      "feedback_rows": 12,
       "proposed_value": [
         "IELTS",
         "PTE",
         "TOEFL_IBT"
-      ]
+      ],
+      "feedback_rows_in_s2_reader_70": 6
     },
     {
       "provider": "Swinburne University of Technology",
       "provider_uuid": "349da14b-66b1-4c57-9dfd-6f9c36412432",
-      "feedback_rows": 12,
       "proposed_value": [
         "IELTS",
         "PTE",
         "TOEFL_IBT"
-      ]
+      ],
+      "feedback_rows_in_s2_reader_70": 14
     },
     {
       "provider": "RMIT University",
       "provider_uuid": "8e1adb6c-e069-43db-9584-bd054255e702",
-      "feedback_rows": 10,
       "proposed_value": [
         "IELTS",
         "PTE",
         "TOEFL_IBT"
-      ]
+      ],
+      "feedback_rows_in_s2_reader_70": 1
     },
     {
       "provider": "The University of Melbourne",
       "provider_uuid": "de6d32b0-f91b-4dd0-a3da-a542f1aba5f2",
-      "feedback_rows": 7,
       "proposed_value": [
         "IELTS",
         "PTE",
         "TOEFL_IBT"
-      ]
-    },
-    {
-      "provider": "The University of Sydney",
-      "provider_uuid": "68022bdf-43e8-44b3-ac14-e9eed9f71e83",
-      "feedback_rows": 7,
-      "proposed_value": [
-        "IELTS",
-        "PTE",
-        "TOEFL_IBT"
-      ]
+      ],
+      "feedback_rows_in_s2_reader_70": 4
     },
     {
       "provider": "The University of Queensland",
       "provider_uuid": "e55396d2-869a-46ef-9d17-841c7eab1313",
-      "feedback_rows": 5,
       "proposed_value": [
         "IELTS",
         "PTE",
         "TOEFL_IBT"
-      ]
+      ],
+      "feedback_rows_in_s2_reader_70": 0
     },
     {
       "provider": "Victoria University",
       "provider_uuid": "bac82321-ded7-4e10-a71d-b18f3ae4d1c7",
-      "feedback_rows": 5,
       "proposed_value": [
         "IELTS",
         "PTE",
         "TOEFL_IBT"
-      ]
+      ],
+      "feedback_rows_in_s2_reader_70": 9
     },
     {
       "provider": "Adelaide University",
       "provider_uuid": "de2201a1-69ee-40ff-b6aa-0e54e535e6c0",
-      "feedback_rows": 2,
       "proposed_value": [
         "IELTS",
         "PTE"
-      ]
+      ],
+      "feedback_rows_in_s2_reader_70": 3
     }
   ],
   "not_staged": {
@@ -130,6 +111,17 @@
       "an existing PTE row with the same value is not rewritten"
     ]
   },
-  "expected": "up to 80 feedback rows move from 'PTE/TOEFL not shown' to admitted where the stored page prints the test; rows whose page does not print it stay gaps (source). No IELTS row is touched.",
-  "dependency": "S2-Reader #2665 band-phrase gap applies to english_test_named_block_v1 too (same uniform-minimum grammar); and the container mirror d74-proof.ts has no other-test proof, so a container-candidate route proves IELTS only until S1-Build mirrors d74_english_test_proofs_v1."
+  "expected": "Up to 50 of S2-Reader's 70 sprint IDs (45 here plus 5 in the 2110 addendum) become admissible where the stored course page prints the test. The 43 English IDs transferred to S2-English are not counted. No IELTS row is touched. UQ (5 IDs, IELTS bands route) is kept because its recorded PTE/TOEFL rows lack bands.",
+  "dependency": "S2-Reader #2665 band-phrase gap applies to english_test_named_block_v1 too (same uniform-minimum grammar); and the container mirror d74-proof.ts has no other-test proof, so a container-candidate route proves IELTS only until S1-Build mirrors d74_english_test_proofs_v1.",
+  "change_log": [
+    {
+      "at": "15 Dec 2026 22:55 AEDT",
+      "by": "S2-Reader",
+      "change": "Withdrew UNE and Sydney (their feedback rows are S2-English's 43; their stored pages give READER_NO_ENGLISH, policy route). Added TOEFL range prerequisite. Expected gain limited to S2-Reader's 70.",
+      "withdrawn": [
+        "University of New England",
+        "The University of Sydney"
+      ]
+    }
+  ]
 }
