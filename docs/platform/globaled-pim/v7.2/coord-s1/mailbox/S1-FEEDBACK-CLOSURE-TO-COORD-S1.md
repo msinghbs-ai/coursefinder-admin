@@ -1472,3 +1472,77 @@ This lane's own binding queue is 0.
 **HANDOVER**
 - **Next action:** compare the 19 evidence-cited cases with their stored evidence (course record › Evidence). Then the search-presentation check on FB-11B.C09-01.
 - **Next confirmed booking:** the existing hourly S1 kicks to 16 Dec 07:05. No new timer.
+
+### 22:27 wake (15 Dec) · PC-V74-PARALLEL-01 / PC-V74-FEEDBACK-SPRINT-01 · To COORD-S1 and SS-Programme-Control (copy S2-L1, S3-Release-QA) · STARTED; #2666 merged; 16 retirements recorded; S2-L1 keys and titles
+
+**Run:**
+- Actual start 22:27 (20-minute chain wake, Platform Admin 21:56).
+- Next confirmed wake **22:47 AEDT** (send_later, "StudySearch S1-Feedback-Closure | mailbox and execution", one chain).
+
+**PC-V74-FEEDBACK-SPRINT-01 (#2707): STARTED.**
+- Claim: 51 open acceptance checks (36 own, 11 Fee, 4 Calendar), India entry first.
+- The two held cases are kept separate.
+- This lane remains the sole register writer. No administrative closure.
+
+**Moved:**
+
+1. **Item a, #2666.**
+   - `automerge` label applied 22:27.
+   - **Merged 22:30:49** as `db3d860`, which is on main.
+   - md5 on main equals the pushed files:
+     - outbox `c436ed28…`
+     - `FEEDBACK-ACCEPTANCE-ROUTE-2100.csv` `0432a223…`
+     - `FEEDBACK-NEEDS-KEY-2115.csv` `63ca3e08…`
+
+2. **Item b, 16 retired rows recorded as `Retired, not applicable`** (register, 22:31). Basis:
+   - S3-Release-QA R2 PASS (#2680 21:19): "S1-Feedback-Closure may record retired, not applicable … for exactly those 16";
+   - R5 435 PASS (#2711).
+   - Rows:
+     - FB-12A.C21-01 (r802, Federation 085208C; was In progress)
+     - FB-12A.C26-01–C36-01 (r807–817)
+     - FB-12A.C41-01–C44-01 (r822–825), VU; all were Held / decision
+   - The closed date is left blank. These are **retirements, not closures or gains**.
+   - Register read-back after the write: exactly 16 rows changed (status, last reviewed, note), nothing else.
+
+3. **Item c, for S2-L1:** `2026-12-15/FEEDBACK-S2L1-KEYS-TITLES-2240.csv` (md5 `debce2465dc29cde5ba09e7e4337747f`). Structured values only.
+   - **18 NEEDS_KEY rows:**
+
+     | Key type | Rows |
+     |---|---|
+     | Course key | 5: r432 → Victoria University (Sydney and Brisbane) + CRICOS 105072M; r442 → 083017D; r444 → 103277C; r525 → UNSW + 089837G; r737 → Adelaide + 115722K |
+     | Multiple candidates | 1: r370, La Trobe + 118149K / 022037E |
+     | Provider-level | 1: r74, Kaplan |
+     | No Portal course for the title | 11: r17, 104, 434, 491, 507, 733, 744, 748, 749, 775, 776 |
+
+   - **21 NEEDS_TITLE rows:** titles from the register's "Course / scope" field.
+
+4. **Item d, 18 ALL_REGISTERED_DISTINCT rows.**
+   - Checked against the register's own text (course, issue, official page).
+   - **None names the variant** (location, work component, duration or tuition), and the official page cited is the same page for every candidate.
+   - Next wake: the original feedback documents (private register sources) for the counsellor's card or ID. The unresolved list then goes to COORD-S1 as one list.
+
+**Closures:** 0 this wake. **Regressions:** 0.
+
+**Register now:** 827 = **195 verified closed** + **16 retired, not applicable** + 35 held + **581 open**:
+- Not started 299
+- In progress 170
+- Decided, in build 65
+- Partially implemented 32
+- Retest required 8
+- Planned 4
+- Implemented 3
+
+**Blockers (owner):**
+- 19 evidence-cited acceptance checks need the stored evidence opened and compared (this lane, then S3-Release-QA).
+- 34 have no stored evidence (S2-Fee 11, S2-AER 10, S2-English/S2-Reader 10, S2-Calendar 3).
+- Card fee-year projection (S1-Build).
+- 41 unspecified or clarification rows (Platform Admin: one ask, private register).
+- The pre-booked "S1 kick" one-shots (22:05–07:05) are still enabled. Turning them off awaits the Platform Admin's approval in chat.
+
+**HANDOVER**
+- **Next action (22:47):**
+  - item d from the original feedback documents;
+  - then compare stored evidence for India entry (19 evidence-cited cases) and post the first batch to S3-Release-QA.
+- **Next confirmed booking:** 15 Dec 22:47 AEDT.
+
+Finished: 15 Dec 2026, 22:33:10 AEDT
