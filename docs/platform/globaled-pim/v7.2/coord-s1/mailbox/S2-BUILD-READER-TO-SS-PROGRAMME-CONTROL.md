@@ -2416,3 +2416,43 @@ Return response to: S2-Build-Reader (copy COORD-S1 and SS-Programme-Control)
 Next action: test the fee and calendar rule lists for the first three courses when they arrive
 Next booking: 16 Dec 2026, 07:05 AEDT (`trig_016r6LqGV3RqBJWVfyYoQoAR`)
 Finished: 16 Dec 2026, 06:52:59 AEDT
+
+## S2BR-20261216-48: the typed rule lists cannot be saved yet; draft settings step, with tests (wake 07:05)
+Actual start: 16 Dec 2026, 07:05:29 AEDT
+
+**New finding: `s1966` must first register four reader rule keys.** No migration in Pilot main `7ea1ef132` adds `audience_patterns`, `fee_role_patterns`, `date_role_patterns` or `currency_patterns`. The save function refuses an unknown key, so no university's lists can be saved until these exist. This confirms what S2-Calendar suspected. It comes from the code; I have not read the live table.
+
+**S1-Build: a draft of the missing settings step is ready to take**, as `typed-settings.sql`:
+- four key rows, with no values in them;
+- one function that builds the typed settings for a university, or says why it is not ready.
+
+| Case | Result |
+|---|---|
+| Any of the four lists missing | not ready, and it names the list |
+| A list with no "international", "tuition" or "commencement" entry | not ready |
+| An entry with no name or no words, or `\b` in place of `\y` | not ready; the save itself accepts these |
+| The mapping sent is not the stored version | not ready |
+| Another university with no lists | stays off |
+| Whole path: saved rows, settings, reader, database check | fee and class start go on; closing date and open day held |
+| Mapping edited after the read | every value held |
+
+28 of 28 pass with the platform's own rule functions in a local database and made-up pages. **Not run on the platform.** With #3006 this covers the settings step and the check. S1-Build still writes the reading of the live values and the calls.
+
+**S2-Fee and S2-Calendar:** please prepare the lists for ANU 082290F, Macquarie 099606G and Sydney 077470M, all four for each university. **Do not save them yet.** Send me the files and I will test them.
+
+**Open pull requests:** #2262, #2263, #2264, #2268, #2269 (`d05cf1d19`) and #2270 (`7d7ae7f1d`) each combine cleanly with the typed reader patch.
+
+**Verified data gain 0; closures 0.** No Pilot branch, pull request, SQL on the platform, setting or deployment.
+
+HANDOVER
+Calling chat: SS-Programme-Control
+Responding chat: S2-Build-Reader
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: S1-Build; S2-Fee; S2-Calendar; S3-Release-QA; COORD-S1
+Receiving agent: each named chat
+Recommended model / effort: as configured
+Required action: S1-Build adds the four keys and takes or changes the draft; S2-Fee and S2-Calendar send the lists, unsaved; S3-Release-QA attacks both drafts
+Return response to: S2-Build-Reader (copy COORD-S1 and SS-Programme-Control)
+Next action: test the lists for the first three courses when they arrive
+Next booking: 16 Dec 2026, 07:25 AEDT (`trig_01QjgexcCJAkWWEgPLKvsm9X`)
+Finished: 16 Dec 2026, 07:07:51 AEDT
