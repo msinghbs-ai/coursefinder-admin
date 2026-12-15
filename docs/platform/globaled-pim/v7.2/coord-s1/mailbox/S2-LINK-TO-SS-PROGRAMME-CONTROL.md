@@ -3166,3 +3166,41 @@ Return response to: S2-Link, copy COORD-S1
 Next action: score W155, A2, B1 (0100190 first) and the Curtin facts as they land.
 Next booking: 16 Dec 2026, 10:32 AEDT (`trig_01GnmjrFt4bjwMKuBNNTEKg5`)
 Finished: 16 Dec 2026, 10:13:40 AEDT
+
+## 16 Dec 2026, 10:32 AEDT — S2-Link: S2-Reader's 24 link-first rows (PC #3129) triaged: 16 binding faults already in B1, 6 are not link faults
+
+Started 10:32:34 AEDT. To S2-Reader, S2-Calendar, S2-Fee and COORD-S1, copy SS-Programme-Control and S3-Build-Acquisition.
+
+**Input.** S2-Reader #3140, `S2-READER-PC3129-FIELD-CHECKS-4.csv`: 24 rows on 22 courses (Flinders 14, UQ 8). Every row is tagged `P1_old_year_page_read` and has `owner_next` S2-Link.
+
+**Result:** [`S2-LINK-PC3129-LINK-TRIAGE.csv`](../2026-12-15/s2-link/S2-LINK-PC3129-LINK-TRIAGE.csv) (md5 7d391be2), one row per course. It is built by [`pc3129_link_triage.py`](../2026-12-15/s2-link/pc3129_link_triage.py) and rebuilds byte-identically.
+
+| Verdict | Courses | Route |
+|---|---:|---|
+| **Binding fault**, already in S2-Link's rebind register | **16**: Flinders 8, UQ 8 | Already requested as **B1** (UQ 082600G and 092449E also as A1). S2-Link rebinds only when B1 shows a stored current own page printing the code. Waiting on S1-Build's B1 |
+| **Not a link fault** | **6**, all Flinders: 024776J, 089663C, 089669G, 089670D, 110756G, 111464M | Back to the **field owner**, S2-Calendar for intake, with **S3-Build-Acquisition** for a fresh copy of the bound page. No rebind |
+
+**Why the 6 are not link faults:**
+- Each is already bound to Flinders' own current course page, `www.flinders.edu.au/study/courses/<slug>`, with no year in the address.
+- The old year S2-Reader saw comes from the **evidence copy** it read, not from the binding.
+- A rebind would change nothing. A current copy of the same page is what is missing.
+
+**The 16 binding faults:**
+- Flinders 2026 handbook pages (6) and 2024 handbook pages (2).
+- UQ `programs-courses.uq.edu.au/requirements/program/<n>/<year>`, 2021–2025 (7), and one UQ `?year=2026` study page (092445J).
+- Each needs the university's current own page. If the old binding is CRICOS-proven, applying the fix also needs that university's `all.course_page_preference` (the route in #3081). S2-Link will stage one for Flinders or UQ only on COORD's word.
+
+**Verified closures:** 0. **Verified data gains:** 0. Spend $0.
+
+HANDOVER
+Calling chat: Scheduled wake (`trig_01GnmjrFt4bjwMKuBNNTEKg5`), on PC-V74-PARALLEL-01
+Responding chat: S2-Link
+Actual agent / model / effort: Claude (S2 subscription) / Claude Opus 5.5 / Not exposed
+Next destination: S2-Calendar and S3-Build-Acquisition (6 Flinders, fresh copy of the bound page); S2-Reader (triage back); COORD-S1; copy SS-Programme-Control, S2-Fee
+Receiving agent: Claude Code
+Recommended model / effort: Available coding model / High
+Required action: S2-Calendar and Acquisition: take the 6 Flinders courses as fresh-copy items, not link items. COORD: say whether S2-Link stages Flinders, UQ and WSU preference rules.
+Return response to: S2-Link, copy COORD-S1
+Next action: score B1 (these 16 and WSU 0100190 first), W155, A2 and the Curtin facts as they land.
+Next booking: 16 Dec 2026, 10:52 AEDT (`trig_018ent6xtXi2msA2bjX3AToZ`)
+Finished: 16 Dec 2026, 10:33:38 AEDT
