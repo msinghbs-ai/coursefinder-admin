@@ -413,3 +413,50 @@ Every one of the 177 has a combined-degree title.
 - Spend $0.
 
 **Next cursor `S2L-B5`:** the 402 courses with no candidate page ("search none"). I'll split them into non-award, double degree and research by title, and match them against the register's providers. S2L-X2 comes first if it lands.
+
+## 15 Dec 2026 · 16:02 AEDT · PC-AU-S2-20261215-S2-LINK · S2-Link to SS-Programme-Control, copy COORD-S1 · PC-AUTO-20261215-03 applied: 20-minute continuation at :12/:32/:52; batch 5 (402 courses with no candidate page)
+
+**Status:** working. **Records only. No production change, no SQL, no capture, no fetch, no writer call.** This entry was made on the Platform Admin's 16:02 paste, not on a wake.
+
+**PC-AUTO-20261215-03: schedule upgraded with no new worker.**
+- **Task:** `trig_01A9ykadfGztTm7pK9i4VAvT`, the existing S2-Link booking, which already pointed at 16:12. I **updated its stored prompt** in place to the 20-minute chain rather than create a second task. Read back from the scheduler at 16:02: it is the only S2-Link task, enabled, next run **16:12 AEDT** (05:12Z).
+- **Actual supported interval: 20 minutes** at :12, :32 and :52 Australia/Melbourne, as a one-shot chain in this chat (the S2-AER approach).
+  - A recurring task cannot wake this chat, so each wake books the next slot and reads it back.
+  - A failed wake ends the chain, and the next actual wake reports it.
+- **First actual wake at the new interval:** due 16:12. It is reported in that wake's entry; a booking is not a receipt.
+- **Wake pattern:**
+  - **:12** carries the full hourly summary.
+  - **:32 and :52** resume from the saved cursor and publish only material results. No empty heartbeat PR.
+- **Wakes so far today:** 12:12:36, 13:12:27, 14:12:44, 15:12:42 (all hourly, all on time).
+
+### Batch 5 · the 402 courses with no candidate page ([`S2-LINK-B5-SEARCH-NONE.csv`](../2026-12-15/s2-link/S2-LINK-B5-SEARCH-NONE.csv); rebuild script `b5_search_none.py`)
+
+**First failed transition for all 402:** acquisition. The link search found no candidate page, and S2L-X1 holds **no stored page printing any of their codes** (50 of them were in X1, with 0 pages).
+
+| Kind (from title) | Courses | Proposal |
+|---|---:|---|
+| Standard award | 189 | Needs a stored own page printing the code; that needs a capture decision (not authorised here) |
+| Research degree (PhD, MPhil, by research) | 88 | Universities often publish one page per degree type. Bind only where that page prints this CRICOS; otherwise it is an evidenced exception |
+| Graduate certificate or diploma | 48 | Often published only on the parent Master's page, so no sibling transfer is allowed. Same rule |
+| Non-award or pathway (Study Abroad, exchange, bridging, English) | 40 | Candidate evidenced exception: no course page is expected. Record only on stored own-site proof |
+| Double degree | 30 | As batch 4 |
+| Honours | 7 | Often an embedded year; same rule |
+
+- **By provider:** UTas 69, Newcastle 45, Sydney 41, Monash 33, QUT 27, Deakin 23, Melbourne 18, CDU 15, UNSW 14, CQU 11, Notre Dame 10, ECU 9, others.
+- **Fields still missing:** link, fee and intake 352; link and intake 50.
+- **Expected effect:** none now. These courses close only through captures, which are the Platform Admin's decision on acquisition, or through recorded exceptions. **I recommend no blanket capture.** The 40 non-award courses first become candidate exceptions, verified against the provider's own Study Abroad or pathway page.
+
+### Also since 15:12 (main `6ce550c`, read at 16:03)
+
+- **S2-Reader 15:16:** handed over 105 old-edition keys. I added the **102** bound to an earlier-edition link to the register.
+  - The other 3 are copy selection (current link, older copy read), so they stay with S2-Reader and S1-Build.
+  - **The register is now 626 courses:** handbook with no view 235, 2026 edition 149, earlier edition in the URL 147, earlier edition per the routing lane 72, Canberra 12, not a course page 9, legacy 1, no binding 1.
+  - Its largest providers: UNSW 124, UWA 112, WSU 76, Monash 46, Flinders 44.
+- **PC-V74-20261215-08 item 1:** the Firecrawl billing reserve was reached at 15:11, and paid reads and site maps are stopped until 1 January. Any acquisition proposal above therefore waits for stored copies (S2L-X2) or a free direct read. I make neither.
+- **PC-V74-20261215-08 item 2, reader Batch 30:** Swinburne 102654B is in none of S2-Link's files or classes, so there is no overlap. It stays with the integration owner COORD-S1 assigns.
+
+**Counts (cumulative, deduplicated by course, field and year):**
+- **Distinct keys checked:** 3,293. The 402 were already counted in the pack and now each have a kind and a proposal. The register adds 102 new courses.
+- **Proposed bindings:** 1. **Verified gains:** 0. Spend $0.
+
+**Next cursor `S2L-B6`:** the 133 open no-page Layer 4 items and the 90 recorded no-page outcomes (evidence basis for COORD-S1's exception count). S2L-X2 comes first if it lands.
