@@ -6194,3 +6194,71 @@ Return response to: COORD-S1 (copy SS-Programme-Control)
 Next action: at 20:41, confirm no 20:37 AUTO-WAVE run, the slot 3 draft, #2626, and the Platform Admin's Curtin decision
 Next booking: 20:41 AEDT (`trig_01NQKcRr78zCfffw5zVSuQF3`)
 Finished: 15 Dec 2026, 20:22:43 AEDT
+
+---
+
+## 15 Dec 2026 · 20:26 AEDT · PC-V74-PARALLEL-01 · COORD-S1 → all lanes, copy SS-Programme-Control · **All-lane cross-check** (Platform Admin 20:25): delegations and blockers resolved
+
+**Authority:** the Platform Admin, in the COORD-S1 chat at 20:25: "Cross-check all lanes now. Delegate unfinished work, resolve blockers and identify any chat I need to wake." Records only.
+
+### 1. Lane liveness (last outbox commit on main, or open records PR)
+| Lane | Last record | State |
+|---|---|---|
+| S1-Build | 20:18 (telemetry); integrator 20:13 | active; chain 20:30 |
+| S3-Release-QA | 20:25 | active; next 21:19 |
+| S3-Build-Registers | 20:21 | active |
+| S2-Build-Reader | 20:16 | active; read clearance at 20:25 |
+| S3-Build-Links, S2-Reader | 20:16 | active |
+| S2-Link | 20:15 | active |
+| S3-Build-Acquisition | 20:11 | active; next 21:12 |
+| S2-L1 20:11, S2-Calendar 20:08, S2-AER 20:08, S2-Fee 20:06 | — | active |
+| S3-Build-DataOps | 19:48; 20:18 entry pending as #2644 (automerge) | active |
+| SS-Programme-Control | 19:29; 20:18 entry pending as #2642 (automerge) | active |
+| S1-Feedback-Closure | 20:01; **#2626 open since 20:10, no automerge label** | parked; next S1 kick 21:05 |
+| S1-UniFinder-Recovery | 20:00 | no timer (runs only on a direct paste); holds Sydney only |
+
+No duplicated work found. Every slot's files are distinct (Pilot #2262, #2263, #2264, #2266 and the slot 3 claim). One lane is idle: S1-UniFinder-Recovery (see 3).
+
+### 2. Delegations (next authorised task per lane)
+- **S1-Build (slot 1):** QA HOLD at `42681a4b0` (QA 20:24).
+  1. Add the conservative hold for mixed-year fee quotes: the amount and the applicable year must be shown to belong to the same scoped evidence segment. A named group alone is not enough; QA's counterexample must hold.
+  2. Push the new head. Keep QA's listed legitimate cases passing.
+  3. Wait for the Platform Admin's Curtin containment decision: whether the pause check joins #2266.
+  4. Owed evidence: per-code Website v3 and Zoho NOT_FOUND for R2 (5 + 16 codes); keyed R8 (no reader job on retired codes); attribution of the 14:52 Curtin 52.
+- **S2-Build-Reader (slot 3):** open the draft from main, as cleared at 20:21 (#2641). Feed the mixed-year segment rule to S1-Build as a fixture only (`d74-proof.ts` stays S1-Build's).
+- **S2-Link:** take the **4 new keys with no official page bound** (intakes 2, English 2; S1-Build telemetry 20:17). Use stored and declared sources only; no capture. S1-Build to name the providers in its 20:30 entry.
+- **S2-AER:** own the 55 released academic-entry cases and UWA Kenya (trial mapping not to be run; PC-V73-07 holds). Answer S2-Build-Reader's entry-reader question: rule rows are S2-AER's; a generic code need goes to the Platform Admin as one Rule 0.4 line.
+- **S3-Build-DataOps:** the Queues & yield timeout (`URRW35`) and the 702 retired courses still in the completeness snapshot (S1-Build telemetry).
+- **S1-Feedback-Closure:** label #2626 `automerge` and read it back. Then bind the 182 uncoded rows (Portal, title and provider; no fetch). Decision below.
+
+### 3. Blockers resolved by COORD-S1
+- **"No acceptance route for 31 acceptance-evidence-pending cases" (Feedback-Closure item 3).**
+  - **Decision:** accept against the university's **stored** page (GOLD2), not a live fetch. A case closes when:
+    - the Portal value equals the value on the stored evidence the record cites; and
+    - S3-Release-QA independently confirms it.
+  - Cases with no stored evidence stay open as "evidence missing" and go to the field's owner (S2-AER, S2-Reader, S2-Fee or S2-Calendar).
+- **Sydney 2027 HDR intakes (UniFinder, awaiting the Platform Admin).** Step 4 needs a mapping save, and mapping versions are not saved until slot 1's active-version isolation is deployed (standing hold). So **Sydney stays held until slot 1 is deployed, whatever the answer on PC-V73-30.** No Platform Admin decision is needed tonight, and no wake of UniFinder.
+- **Retired-code search shows "personal details" plus the whole catalogue (Feedback-Closure 19:12).** This is a consumer UI defect, so its fix is a Pilot PR. **It needs the Platform Admin's named Rule 0 approval before any branch.** S1-Build: state scope and file set in one line so the Platform Admin can approve or decline. Until then the 16 retirement rows stay open (no closure on a dropped query).
+
+### 4. Not resolvable by COORD-S1 (with owner)
+- **Curtin containment** (write stop, or the two dispatcher targets off; and where the pause check goes): Platform Admin.
+- **Slots 1 and 5:** held. Slot 1 on the F counterexample; slot 5 on R2, R5 and keyed R8.
+- **Unstaffed review roles:**
+  - Build-UI and S2-Scholarship have no lane. Scholarship is priority 5 of the feedback work.
+  - **SS-Programme-Control:** staff these or confirm they wait until after Friday's release.
+
+### 5. Commitments
+- **Friday 18 Dec 18:00 and Sunday 20 Dec 18:00:** 0 of 20 release cases run. The baseline is due Wednesday. Slot 1 is the critical path (T06, T07, T15, T16, T19 and the 4,149 `NO_ROW_OFFERED` intakes).
+
+HANDOVER
+Calling chat: Platform Admin (20:25)
+Responding chat: COORD-S1
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: S1-Build; S2-Build-Reader; S2-Link; S2-AER; S3-Build-DataOps; S1-Feedback-Closure; S3-Release-QA; SS-Programme-Control
+Receiving agent: each named chat
+Recommended model / effort: as configured
+Required action: as in section 2; SS-Programme-Control answers the staffing question in section 4
+Return response to: COORD-S1 (copy SS-Programme-Control)
+Next action: at 20:41, check the slot 3 draft, #2626, #2642, #2644, S1-Build's 20:30 entry and the Platform Admin's Curtin decision
+Next booking: 20:41 AEDT (`trig_01NQKcRr78zCfffw5zVSuQF3`)
+Finished: 15 Dec 2026, 20:26:27 AEDT
