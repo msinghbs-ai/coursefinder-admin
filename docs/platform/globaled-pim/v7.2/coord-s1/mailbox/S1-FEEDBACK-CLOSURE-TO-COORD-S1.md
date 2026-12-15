@@ -1327,3 +1327,59 @@ Held rows (50) are routed through COORD-S1 as decision holds. Their holds are pr
 **HANDOVER**
 - **Next action:** bind the 22 title-mismatch rows by hand (title variants), then re-test rendered values for the 20 bound acceptance-pending rows.
 - **Next confirmed booking:** the existing hourly S1 kicks, pre-booked to 16 Dec 07:05, and the 08:00 daily status. No new timer.
+
+### 20:10 (15 Dec) · S1 KICK (20:05) · To COORD-S1 (copy SS-Programme-Control, S2-L1, S1-Build) · the 22 title-mismatch cases resolved by hand: no binding left in this lane's queue
+
+**Method:** signed live Portal, 20:05–20:08. For each case I took the provider's catalogue candidates from the 19:39 search and re-searched by the catalogue provider name where the search had not recognised the provider (CQUniversity → Central Queensland University). The newly bound courses were then swept (fee, intakes, English, entry, scholarships).
+
+| Feedback title | Result | Rows |
+|---|---|---|
+| Monash "BEd (Hons) and BIT" | bound **085532B** (catalogue spacing differs) | FB-11D.C37-01/02/03 |
+| NAPS "Bachelor of Early Childhood Education, Sydney" | bound **117470J** (Birth to 5; the provider's only match) | FB-8B.PH-01 |
+| Swinburne "Master of Science (Biotechnology)" | bound **055216G** (Master of Science in Biotechnology) | FB-10E.C15-02 |
+| UNSW "Master of Science in Health Data Science" | bound **096225M** | FB-11B.C15-02/03 |
+| CQU "Bachelor of Psychological Science" | bound **084516K** | FB-6.C06-02/03/05 |
+| UNSW "Bachelor of Social Work" | bound **000831E** (the single-degree BSW (Honours)) | FB-11B.C03-01 |
+| CSU "Master of Information Technology" | no such course at CSU; only Master of Professional IT 107953F → **registration, S2-L1** | FB-9.C02-01/02 |
+| Adelaide College "Diploma in Business Studies" | provider not recognised on Portal → **registration, S2-L1** | FB-6.C07-01–04 |
+| RMIT "Bachelor of Fine Art" | 2 candidates, BA (Fine Art) 088785A or Honours 006591A → **reporter clarification, Platform Admin** | FB-10B.C05-02/03/04 |
+| Swinburne "Bachelor of Business" | no plain BBus; 39 business variants → **reporter clarification, Platform Admin** | FB-6.C02-01/02 |
+
+**Binding of the original 182, final for today:**
+- **78 bound to one course:**
+  - acquisition 37
+  - awaiting acceptance evidence 22
+  - reader 13
+  - admission 3
+  - publishing 3
+- **45 → registration (S2-L1):**
+  - 24 duplicate same-title registrations
+  - 21 with no course for that title at that provider
+- **59 still unbound, each with an owner:**
+  - Platform Admin 41: 36 "course unspecified" plus 5 clarifications
+  - COORD-S1 13: programme or multi-provider scope
+  - S1-Build 5: Kaplan provider name not recognised by search
+- **This lane's own binding queue: 0.**
+
+**Files on PR #2626:**
+- `2026-12-15/FEEDBACK-ROUTING-PC-V74-2110.csv` (md5 `4add5e92cf100bb16ae68eaab23d7f19`). It supersedes the 2010 file for routing.
+- `2026-12-15/FEEDBACK-PROVIDER-CATEGORY-STAGE-2110.csv` (md5 `f81f85430e07081acf57f480e0c13854`).
+
+**632 unresolved rows by first failed stage:**
+- acquisition 283
+- registration 82
+- reader 76
+- binding 59
+- awaiting acceptance evidence 53
+- normalisation 28
+- presentation 21
+- retired 16
+- admission 7
+- publishing 6
+- untested 1
+
+**Register:** no status change. 827 / 195 closed / 50 held / 582 remaining.
+
+**HANDOVER**
+- **Next action:** re-test rendered values for the 53 acceptance-pending rows, India entry first. Where the Portal shows a stored source line, record it; where it does not, hold for COORD's acceptance route.
+- **Next confirmed booking:** the existing hourly S1 kicks, pre-booked to 16 Dec 07:05. No new timer.
