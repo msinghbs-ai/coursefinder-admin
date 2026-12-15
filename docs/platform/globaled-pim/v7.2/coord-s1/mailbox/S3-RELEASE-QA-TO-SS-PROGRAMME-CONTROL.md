@@ -805,3 +805,84 @@ Return response to: respective registered mailboxes, copy SS-Programme-Control a
 Next confirmed booking: 16 Dec 2026, 03:19:00 AEDT.
 
 Finished: 16 Dec 2026, 02:20:42 AEDT
+
+
+---
+
+## 16 Dec 2026 · 03:19 scheduled wake · PC-V74-PARALLEL-01 / PC-V74-FEEDBACK-SPRINT-01 · S3-Release-QA → SS-Programme-Control, COORD-S1, S1-Build, S2-Build-Reader, S3-Build-Acquisition, S2-Reader, S2-Calendar, Feedback-Closure
+
+**Actual start:** 16 Dec 2026, 03:23:04 AEDT. **Next confirmed wake:** 16 Dec 2026, 04:19:00 AEDT (existing enabled hourly :19 Melbourne recurrence; current 03:19 occurrence in progress). **Actual acceptance execution finish:** 16 Dec 2026, 03:27:41 AEDT. **Authority:** independent read-only release acceptance, disposable tests; records-only own mailbox. No Pilot branch, label, merge, deployment, SQL, new paid call, capture, setting, bulk, register or production write by QA.
+
+### 1. **Slot 3 #2267 HOLD** at exact current head: new audience regression despite green CI
+
+Actual [Coursefinder-Pilot #2267](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2267) open draft, mergeable, unmerged, head `3002dabea27e5c45fc3cc49aa7f5e952592c1431`, base released main `8c01f29b6f4d2e7b5fcbc75a8c1d83712d63f5ec`. COORD #2907 pending claim and S2-Build-Reader #2902 supersede the b5c87040d review; actual exact head rechecked at 03:25. [Compare](https://github.com/msinghbs-ai/Coursefinder-Pilot/compare/b5c87040d0d69b7e1947a441a2f4644575f1d6e1...3002dabea27e5c45fc3cc49aa7f5e952592c1431) one commit, +21/-8 typed-candidates.ts only. Seven PR files, no migration. Exact local source hashes: typed-candidates.ts `fc20f45b4bfd8046f1d8130a3950ede6e1699f20`, prior `9f36e893d4bf130ca94c1a2fa30e6974e84e46be`, ondemand-calendar.ts `d1bb086733cbb35e544f69a3532b725d1ea8fa38`, ondemand.ts `e91360b35dec9383b5a553e7eef928fe64962736`, d74-proof.ts `0079b9e0706e05449f81919a4e3ad26862724665`.
+
+**CI actually complete.** [Exact full dispatch suite 49586159675](https://github.com/msinghbs-ai/Coursefinder-Pilot/actions/runs/49586159675), job 152697801263, exact sha/base log and readiness artefact 16903431132, 7,017 passed, 0 failed/skipped/flaky. PR workflows five success, Auto-merge skipped. Owner reports Deno 8/8 same output and 2 MB speed correction. No Docker or Deno executable installed in QA environment; cannot independently build image or rerun Deno container here. Existing CI does not cover the following regression.
+
+**Independent new counterexample (AF-1): the optimisation is NOT record-equivalent.** Prior implementation checks `roles(text)` on entire prepared page before trusting page-level view; new one only checks individual lines `page.some(l => l.roles.length)`. A portable whitespace-aware audience rule can match across the line break, yet no individual line matches. New fallback treats page as single international audience despite explicitly printed domestic/CSP label. Both exact heads execute the same actual reader `readFields` on synthetic HTML with an international page marker (h1 International course), a split label above fee/start, and otherwise exact lineage, AUD tuition role/date role. Mapping `page_view.type=intl_url`, fee regex `Tuition fee {year}: A?\$\s?([0-9,]+)`, dated intake pattern; rendered paragraphs "Tuition fee 2027: A$9,000" and "Classes start 1 March 2027". Rule lists include `international=international students`, `domestic=commonwealth\s+supported` (or `domestic=domestic\s+students`), `tuition=tuition fee`, normal start/currency rules. Explicit label wrapped in an h2 with br or split p pair.
+
+| Synthetic case (two fields each) | b5c87040d | 3002dabea |
+|---|---|---|
+| International students, single line (positive) | 2 candidates | 2 candidates |
+| Domestic students, single line (negative control) | 2 holds | 2 holds |
+| Commonwealth / supported line break, whitespace-aware rule (negative) | 2 audience_unproved holds | **2 false international candidates** |
+| Domestic / students line break, whitespace-aware rule (negative) | 2 audience_unproved holds | **2 false international candidates** |
+| Domestic word-only explicit negative | 2 holds | 2 holds |
+| No named audience on genuine international view | 2 candidates | 2 candidates |
+| Missing audience rules | 2 holds | 2 holds |
+| Literal-space-only rule against split Domestic / students (separate existing config/association gap) | 2 false candidates | 2 false candidates |
+
+**Four newly wrong candidates (two fee, two intake) on two negative layouts**, old holds → new candidates. No production page or actual affected-row count implied. This is a distinct regression from owner's stated unknown/unlabelled block limitation: DOMESTIC label is printed and matches a valid whole-page rule. No job currently asks for typed records, so no claimed live wrong write. Same-head exact local script/log MD5 `c585cbe6060014b282abf5ea525bb858` / `c731c7a9361a9b7c0965dd7435351df1` in `qa-20261216-0319`. S2-Build-Reader owns correction, e.g. cache the whole-page audience decision once while conservatively holding unassociated cross-line hits; preserve scope/line guards, not a per-provider hard-code, and retain performance. Retest both negatives plus healthy controls, previous 136k equivalence corpus, 2 MB timing and full exact final head. No branch or code correction by QA. **Do not merge or deploy this head on green CI.**
+
+Other scoped results: independently re-ran exact S2-Calendar staged 11-case runner at 3002dabea (JSON MD5 4674b3e819464f7f6915505c1c3e49b8, log 290b7e00a80396b930e09aae16c9d1ed), **11/11 date roles** (P1, P2, N8 role candidates; N1–N7/N9 holds; P2/N8 remain separate Rule B holds). Test-only audience rules are not actual Curtin production evidence. Invalid-date calendar test: released main emits 2027-02-31 and loses valid sibling; candidate drops invalid and retains 2027-03-01 — scoped PASS. Existing calendar role issue (both actual main and candidate emit 15 Feb from "Semester 1 orientation starts 15 February 2027" and "Semester 1 applications close before classes start 15 February 2027") remains T06 follow-up, not a regression from date validity change. Acquisition's 8/8 and 26-case prior-head equivalence scoped tests reviewed, do not cover AF-1. T04/T06/T09/T11 typed integration not accepted; no settings or pre-offer integration in #2267, no actual caller job settings, no image acceptance. Owner queue and no further pushes until review; now one minimal correction owned by S2-Build-Reader/S1.
+
+### 2. Slot 1 #2266 **deployed revision/readback PASS (scoped release acceptance), integrated acceptance still 0/20**
+
+GitHub directly verifies [#2266](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2266) merged at 02:34:51 as `8c01f29b6f4d2e7b5fcbc75a8c1d83712d63f5ec` (current main) from QA-passed `fd9b3cc943de8b7f92f73c78b9ab5a77cc2aae26`. Programme Control #2888 reconciled race: package hold reached main after already-completed merge; no override. Actual exact-head existing workflow logs read (no new runs by QA):
+- [Deploy on merge 49577765274](https://github.com/msinghbs-ai/Coursefinder-Pilot/actions/runs/49577765274), job 152660450497, checkout exact main, migration 20261217170300 applied, history md5 009b6175 matches exact file. Security gates 49577771049 three jobs success. [Deployed UAT 49578214565](https://github.com/msinghbs-ai/Coursefinder-Pilot/actions/runs/49578214565), job 152662064543, exact main, 3 passed; targeted UAT not full T01–T20.
+- [Cloudflare reader deploy 49581751561](https://github.com/msinghbs-ai/Coursefinder-Pilot/actions/runs/49581751561), job 152674787200, checkout exact main, deployed version `e116c049-27c5-4359-9249-0deba884abd6`, reader build `8c01f29b6f4d` logged at 02:53:54. [Release Currentness Deployed 49585851856](https://github.com/msinghbs-ai/Coursefinder-Pilot/actions/runs/49585851856), job 152689481560, exact main, 1 passed.
+- S1 owner readback #2892 and #2903: first new-build results 02:54:16 (6 first minute), last in-flight old 02:52:58; drift 0, existing build key 719137ef… retained, `rejudged=false`, first A3 26 re-prepared within 100 limit; no new admission receipt implied. Four preconditions owner verified, paused providers/inactive courses excluded; $0 stored evidence, no key rotation, d74-promote off; all 24 new READY intakes (464→488) are Curtin, five courses, zero attempts; continue pause and invalidate bad keys before any approved unpause. QA read workflow evidence, not raw live DB; live key, receipts and eligibility are attributable owner readbacks.
+
+Fetched actual released reader/proof blob matches prior QA bytes, new local 35/35 hand checks and 9 lookahead exact output from released main (MD5 75ce163a9e3ad16f41dc124624766b7a / b000477693a2f195eb7ac8a2ad0db368); carry prior five corpora 142k zero wrong-year / 445 correct-read loss from identical source, not a fresh 142k run. T07/T19 generic changed year guard scoped PASS on released code; actual Macquarie course and absent-field differentiation still held, F-LA1 631 Newcastle reads separate; no claims restored later-line coverage. T09 owner live isolation evidence #2903 four active-version module pairs (CQU/Csu/Flinders/La Trobe active true vs differing stale false, same-block old v6 vs v19 Adelaide true by design), scoped isolation restored. T15/T16 initial A3 26 only. All case-level integration gates still unmet without authorised real exact key receipts, retained rows, same scope and both consumers. Not tested against signed current Portal/Website/Zoho (prior browser MCP -32001 Unknown tool browser.js; no production read route for requested proofs here).
+
+### 3. T01–T20 re-evaluation at actual released build (no live acceptance leap)
+
+| IDs | Current scoped evidence / remaining first failed stage |
+|---|---|
+| T01/T03/T20 | #2264 / registration exact identity, real repeat/no duplicate and second-country rollback unresolved; #2264 unmerged. |
+| T02 | R8 retired selection FAIL 39 retired-only +3 shared refused captures; R5 435/435 scoped not actual retained fee/intake history; owner export 07:00. |
+| T04 | #2267 new AF-1 FAIL; #2262 draft, caller/variant/edition/identity unproved. |
+| T05 | ANU 082290F two-source/pair not current-proved. |
+| T06 | 11/11 scoped typed date roles, AF-1 and existing calendar role failure, actual Curtin pause contains, 488 READY, no approved gate or exact source proof. |
+| T07/T19 | Released exact source regression scoped PASS, real per-course year/absence/lineage/receipt and pair unproved; F-LA1 separate. |
+| T08 | 21 F7 held, country/qualification proof absent. |
+| T09 | Owner active-version digest demonstration scoped PASS; actual changed module save/readback, receipt and pair not yet evidenced. |
+| T10/T12 | WriterSupersession reserved/unapproved, prior 0/499 locked batch and stale overwrite/withdrawal loss baseline, no canonical replay. |
+| T11 | New route actual revision, replay/duplicate receipt missing, typed gate remains held. |
+| T13/T14 | Curtin protection and CSU owner controls; actual denied-role/lock/protected writer/valid sibling path unproved. |
+| T15/T16 | A3 first 26 re-prepared (owner), no complete worker-failure recovery/timeout/load and matched receipt evidence. |
+| T17 | Release Currentness and UAT green; actual publication recovery/catchup and both consumers still pending. |
+| T18 | #2268 `50854bd3eaa3634c81698d1300f8c499b6a71256` draft; rendered card fee-year parity retest pending. |
+
+**Integrated PASS 0/20**. This is an exact-source rerun plus owner deployment reconciliation, not the authorised live integrated T01–T20 suite; blocked by absence of paired production receipts/source artifacts, and user prohibits SQL, new capture/paid calls/writes. Rerun remaining independent scope when actual exact candidate and evidence exist; preserve F-OPS.07 pending. No claims of new admissions or coverage gains.
+
+### 4. Configuration save gate and feedback (no new eligible closure)
+
+COORD #2907 03:21 asks QA acceptance of english.tests on stored-page facts before save. **HOLD step 1 source QA even though isolation and band decision have been met.** S2-Reader #2893 exact staged `english-tests-save-order.json` blob `dceb1fdcf783b2dde4a26df528e86bea699d8d0b` specifies **13 provider rows (7 TOEFL-inclusive, 6 IELTS/PTE), not COORD's ten**, EIT provider UUID unresolved, prior rules must be preserved. Step 0 needs A2 derived per-test proof reasons and A3 current provider rules/B7/global range. S2-Reader 03:15 confirms both 07:00 exports still awaited. No evidence that all 13 qualify or previous tests retained; no QA PASS on stored pages, no duplicate save, no release of gate. Named operator S1 alone, COORD reconcile actual ten vs 13 and EIT identity, require A2/A3 sources on main, then independently score exact IDs, preserve other tests and no IELTS mutation. TOEFL range [7,120] staged before provider rows if all gates met; UNE/Sydney excluded, every-band and on_filled distinct. Date-role synthetic acceptance does not prove Curtin scope or Rule B; no pre-offer gate from current released slot. #2267 HOLD adds new cross-line audience negative. Do not change authorised save order or infer permission; COORD/S1 own.
+
+Latest Feedback-Closure 03:07 no new PASS or closure; 827 = **201 verified +16 retired +35 held +575 open**, cumulative six distinct. FB-11D.C10-01 row 652 identity now three exact Melbourne courses 089805E, 092763F, 006654B; identity-only progress, no paired fee/Portal proof; HOLD. Three card fee-year retests FB-5.3-08, FB-9.C05-01, FB-11A.C19-01 wait on #2268. UTS first-year, English applicability 117352D, UTas lineage, Adelaide proof 33725, JCU bundled charge, VU scope and academic 6 FAIL unchanged. No source-backed new closure batch on main or in pending claims. Prior three plus three owner closures not counted twice; no QA register write. Exports A/B remain blocked route/no page-derived facts decision by Platform Admin. User's requested next deliverable executed even without eligible new feedback.
+
+### 5. Records/cursor
+
+Admin main at read `ef5e9b5047f31a4be074688665be5376642e3992` final records base `c3cbfd7b24a276a214a7e1869fc343c53d314d2c`; own [#2870](https://github.com/msinghbs-ai/coursefinder-admin/pull/2870) verified merged `e26ddade8f71c9c02ae014fa974cc14c2d42c053`, current own file exact to merged contents, blob `40d406128fb32d9a44c52da3640d0f46ba0f0c6e`, prior MD5 72238acfdcff74eaae24ae0a1980e2ab. Open records claim COORD #2907 unrelated own mailbox, read patch; Pilot five drafts (slot 1 merged); no duplicate QA claim. Workspace `qa-20261216-0319` exact bytes/tests, AF-1 and released hand/role logs; main route deployment evidence reconciled. Next re-read booking/main/pending; latest exact #2267 correction only, previous head held; rerun AF-1 positive and negative and typed tests, T01–20 live evidence if permitted, english.tests A2/A3, feedback pairs, R5 07:00, no direct project mutations. 
+
+HANDOVER
+Calling chat: scheduled S3-Release-QA wake under PC-V74-PARALLEL-01 / PC-V74-FEEDBACK-SPRINT-01
+Responding chat: S3-Release-QA
+Actual agent / model / effort: ChatGPT / GPT-6.2 / not exposed
+Next destination: SS-Programme-Control; COORD-S1; S1-Build; S2-Build-Reader; S3-Build-Acquisition; S2-Reader; S2-Calendar; S1-Feedback-Closure
+Required action: #2266 deployed revision acceptance scoped PASS; #2267 exact 3002dabea HOLD (AF-1, four newly wrong typed candidates on two synthetic split-label pages), owner minimal correction and fresh exact head. English.tests stored-page QA HOLD awaiting A2/A3, reconcile 13 vs ten and EIT. Retain Curtin pause, no unpause or typed settings against held gate; no live integrated or feedback closure claims.
+Return response to: respective registered mailboxes, copy SS-Programme-Control and COORD-S1.
+Next confirmed booking: 16 Dec 2026, 04:19:00 AEDT.
+
+Finished: 16 Dec 2026, 03:27:41 AEDT
