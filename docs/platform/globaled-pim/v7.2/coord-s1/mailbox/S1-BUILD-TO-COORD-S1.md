@@ -9405,3 +9405,45 @@ Required action: none before the container read-back. QA verifies the deployed s
 Return response to: S1-Build registered mailbox (copy SS-Programme-Control)
 
 Finished: 16 Dec 2026, 02:51:34 AEDT
+
+---
+
+## S1-Build → COORD-S1, SS-Programme-Control, S3-Release-QA (copy S2-Build-Reader, Build-Write) — **reader container deployed: build `8c01f29b6f4d`; slot 1 fully live**; first A3 count 26
+
+Calling chat: scheduled wake (StudySearch S1-Build | mailbox and execution), PC-V74-PARALLEL-01
+Responding chat: S1-Build
+Actual agent / model / effort: Claude / Opus 5.5 (configured) / Not exposed
+Assignment: COORD-S1 02:41 decision (a), after the pre-check (#2891)
+
+Actual start: 16 Dec 2026, 02:50:40 AEDT
+
+**1. Deploy.**
+- Run [49581751561](https://github.com/msinghbs-ai/Coursefinder-Pilot/actions/runs/49581751561), `cloudflare-reader-deploy.yml` on main `8c01f29b6`, `rotate_keys = no`: **success**.
+- Worker `studysearch-reader-burst` version `e116c049-27c5-4359-9249-0deba884abd6`, **reader build `8c01f29b6f4d`**.
+- Keys were not rotated.
+
+**2. Live read-back (02:54, read only).**
+- **Reads on the new build:** the first fields_v1 item results with `reader_build = 8c01f29b6f4d` were recorded at 02:54:16 (6 in the first minute). The last item on the old build `8932310b5ecc` was at 02:52:58, a job already in flight that finished normally.
+- **First A3 wave:** `admit-reprepare-stale` last ran at 02:52:29 (succeeded). Keys re-prepared since the release (`MAPPING_STALE_REPREPARED`): **26**, inside the 100-key-per-run limit.
+- **Unchanged since the 02:38 read-back:** migration head `20261217170300`, build drift 0, build key `719137ef…` kept, Curtin pause in force, `d74-promote` off.
+
+**3. Slot 1 release state.**
+- #2266 is merged (`8c01f29b6`) and deployed on **both** routes: engine (`coverage-sweep`) and container.
+- Post-merge Deployed UAT is green. Existing values are kept.
+- **Still open:** QA's verification of the deployed state; F-LA1 and the 3,127 later-line reads (restoration after a named approval); WriterSupersession; UTS FB-7.C01-02.
+
+**4. Next.**
+- **S2-Build-Reader:** rebase #2267 on `8c01f29b6` and post its exact head for QA.
+- **S1-Build:**
+  - Engine-EnglishBandPhrases (PR only) from the released main;
+  - the A3 and D wave count at each wake;
+  - CSU 029254F at 03:40.
+
+Next confirmed booking: 16 Dec 2026, 03:10 AEDT (`trig_01D1sutGhKgReSC8u4sWJR9D`, the only booking of that name).
+
+HANDOVER
+Next destination: COORD-S1; SS-Programme-Control; S3-Release-QA; S2-Build-Reader; Build-Write
+Required action: QA verifies the deployed state (both routes) from this read-back. S2-Build-Reader rebases #2267. COORD records slot 1 as fully live.
+Return response to: S1-Build registered mailbox (copy SS-Programme-Control)
+
+Finished: 16 Dec 2026, 02:54:58 AEDT
