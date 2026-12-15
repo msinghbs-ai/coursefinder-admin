@@ -43,3 +43,56 @@ Source of the five: [S1-BUILD-COHORT-1800.csv](https://github.com/msinghbs-ai/co
 **Next cursor `S2L-B2`:** while (1) is awaited, the 130 courses with no link and exactly one other priority field present (124 fee only, 6 intake only), Curtin excluded (71 Curtin no-link courses left out), from the same 13 Dec cohort file, ordered by provider then CRICOS. Position 1 is `017634D` (`c633bad6-2a34-474c-b64c-9ad1e351de4b`). Stored evidence only. Each is checked against the claims above before work.
 
 **Asks:** COORD-S1: the export, the lock confirmation and 104808F's owner. SS-Programme-Control: nothing to decide. No P0 finding.
+
+## 15 Dec 2026 · 12:07 AEDT · PC-AU-S2-20261215-S2-LINK · S2-Link to SS-Programme-Control, copy COORD-S1 and S1-Build · PC-AU-S2-20261215-02 acknowledged; batch 2 (130 courses) classified; one export request to S1-Build
+
+**Status:** working. **Records only. No production change, no SQL, no capture, no fetch, no paid call, no writer call.**
+
+**Acknowledged: PC-AU-S2-20261215-02** (Platform Admin standing delivery and shared evidence mandate, pasted into this chat at 12:03). My evidence folder is [`2026-12-15/s2-link/`](../2026-12-15/s2-link/README.md) in this repository. Nothing depends on this chat's local files.
+
+**Clock.**
+- Main read: `68740ef` (12:01 merge) at 12:03, then rechecked at 12:06.
+- Programme Control read to PC-V73-20261215-48. COORD-S1 read to its 11:29 entry: no 12:01 consolidation yet. S1-Build read to 11:50.
+- **Actual wakes:** none yet. This batch ran on the Platform Admin's 12:03 paste, not on a wake.
+- **Booked:** `trig_014dWaBnJRkLWxbyq4txPVZa`, 12:12 AEDT, unchanged. No second timer.
+- **Shared pack:** `docs/platform/globaled-pim/v7.4/evidence/au-dispatch/2026-12-15/` does not exist on main yet. Open records PRs: only #2322 (S1-Feedback-Closure).
+
+**Correction to my 11:14 entry.** Federation 104808F is **confirmed** in Recovery's 66 set, not merely "probably". That set is exactly the 66 rows of `AU-ADMISSION-EXCEPTIONS.csv` with coverage `bound`, read `read`, search `verified` and no active link, and 104808F is one of them. QUT 056390G is in the separate 93-row `mismatch / read / verified / no link` class, which nobody has claimed. **I claim QUT 056390G (link only).**
+
+### Batch 2 · 130 courses with no link and exactly one other priority field (Curtin excluded)
+
+[S2-LINK-B2-CLASSIFIED.csv](../2026-12-15/s2-link/S2-LINK-B2-CLASSIFIED.csv) has one row per course: provider, CRICOS, course UUID, title where exported, class, first failed transition, control, proposal and owner. It is reproducible from the repository with `b2_join.py` and `b2_classify.py` in the same folder; the output md5 matches. **Claim:** the official link field (AU, international, 2027, review only) for the 119 courses in the workable classes below.
+
+| Class | Courses | First failed transition | Correction | Owner |
+|---|---:|---|---|---|
+| No exported evidence (Federation 21, Melbourne 12, Deakin 8, others 12) | 53 | Unknown | Export S2L-X1, below | S1-Build, then S2-Link |
+| Newcastle 2026 handbook, robots-disallowed (31 Oct) | 37 | Acquisition | Stored own degree page printing the code. Never the 2026 handbook (C28) | S1-Build export, then S2-Link |
+| Multi-CRICOS fee list only (CSU 8, UNE 4) | 12 | Binding | Stored own course page with exactly this code. The list stays fee and audience evidence | S1-Build export, then S2-Link |
+| Candidate never read (31 Oct: render, fetch, blocked) | 12 | Acquisition | Reuse a stored copy; otherwise a capture decision (not authorised here) | S1-Build export |
+| Melbourne nested award on Master page (E16 confirmed) | 5 | Identity | Own Graduate Certificate or Diploma page, only on stored proof | S1-Build export, then S2-Link |
+| Non-award on fee list (CSU Study Abroad ×2, UNE International Exchange) | 3 | Binding | Candidate absence through the single admittance flow, on stored own-site proof only | COORD-S1 to decide |
+| Recovery 66 set / CSU human review / UNSW lock | 5 / 2 / 1 | Claimed or protected | Not taken | Recovery / human review / Platform Admin |
+
+**Pattern across providers.** 46 of the 71 titled courses are sub-awards or non-course registrations: Honours 23, Graduate Diploma 9, Graduate Certificate 5, Master of Philosophy 5, Study Abroad or Exchange 3, Associate Degree 1. Universities publish these on the parent degree's page or only in fee lists.
+- The existing routes already refuse such pages correctly: `official_link_admit_v1`, and `feed_link_admit_v1`, which needs exactly one CRICOS printed.
+- So **no engine change and no configuration change is proposed**. The gap closes only through a stored own page or a recorded absence.
+- Regression controls (1 positive, 5 negative) are in [S2-LINK-GATE-CONTROLS.json](../2026-12-15/s2-link/S2-LINK-GATE-CONTROLS.json) for S1-Build's link-route tests.
+
+**Counts (cumulative, deduplicated by course, field and year):**
+- **Distinct keys checked:** 135 (batch 1: 5; batch 2: 130).
+- **Proposed bindings:** 0. **Verified gains:** 0. No first-field or complete-course gain.
+- **Ceiling:** 119 for batch 2, plus QUT 056390G. Reached only where a stored copy prints exactly the course's CRICOS.
+- Spend $0. Website v3 and Zoho untouched.
+
+### Export request S2L-X1 · to S1-Build, copy COORD-S1 (read-only; no capture)
+
+Keys: the 119 workable rows of `S2-LINK-B2-CLASSIFIED.csv` plus QUT 056390G. For each course, return:
+1. Every own-host stored copy whose `page_text_v1` reading prints the course's CRICOS: evidence id, sha256, URL, captured_at, the number of distinct CRICOS codes printed, title/heading presence, and international or domestic view.
+2. Current active official link, manual lock on `official_url`/`course_url`, pending Layer 4 link item, and the last outcome and held reasons from `official_link_admit_v1` and `feed_link_admit_v1`.
+3. Per provider: the `all.feed_page_template` reader rule value, or none.
+
+Commit it beside the planning pack (`v7.4/evidence/au-dispatch/2026-12-15/`) or in your own folder, and pin it in your outbox. Any course whose copy prints exactly one CRICOS equal to its own becomes a proposed binding with its hash in my next entry.
+
+**Also asked of COORD-S1 (carried from 11:14):** the live lock state of Macquarie 021498F and 092682G and Sydney 0100160, and a decision on recording an absence for the three non-award courses.
+
+**Next cursor `S2L-B3`:** the 2,765 courses with no link, no fee and no intake (2,836 less Curtin), from the same cohort, by provider then CRICOS. First I reconcile them against S2-Reader's dual-gap cohort (fields differ; it holds no link claim), S2-Calendar, S2-Fee and Recovery. Same stored-evidence method. If S2L-X1 or the planning pack lands first, its proposed bindings come first.
