@@ -1,0 +1,18 @@
+case,pilot_main_c0267ba15,corrected_disposable_copy
+"U1 FB-4A.3-01 provider type and state are kept when the counsellor leaves Providers and comes back",failed,passed
+"U2 a state chosen for Australia does not keep filtering New Zealand while the control says Any state",failed,passed
+"U3 an eligible intake chosen for one destination does not keep filtering another while the control says Any intake",failed,passed
+"U4 SCH-D Scholarships card states the published academic minimum when the read sends it",failed,passed
+"U5 SCH-D Course details scholarship states the published academic minimum when the read sends it",failed,passed
+"U6 Entry Requirements list view shows the year beside the fee",failed,passed
+"U7 Course Comparison list view shows the year beside the fee",failed,passed
+"U8 'Lowest per year' is not awarded across different fee years",failed,passed
+"U9 a slow 'Show more' reply from the previous search is not added to the new search",failed,passed
+"U10 a failed second page keeps the providers already on screen",failed,passed
+"U11 a failed settings read is said on screen",failed,passed
+"U12 FB-4A.6-01 the main tuition fee shows its source and the day it was checked",failed,passed
+"U13 FB-4A.6-02 Course details offers Report a problem",failed,failed
+"U14 FB-4A.11-01 list view says which filters an exact course meets",failed,passed
+"U15 FB-8A.01 the picker names the Melbourne branch default",passed,passed
+"U16 FB-4A.9-01 phone: every screen fits 412 px, and a two-course comparison can be read",failed,passed
+"U17 phone: campus list in Course details opens and fits",passed,passed

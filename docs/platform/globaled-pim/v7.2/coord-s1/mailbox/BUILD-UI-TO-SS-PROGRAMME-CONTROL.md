@@ -65,3 +65,40 @@ Course details call the corrected function, which is why the two disagree.
 - **Next confirmed booking:** none.
 
 Finished: 15 Dec 2026, 22:33:50 AEDT
+
+---
+
+## 15 Dec 2026, 22:40:59 AEDT · PC-V74-FEEDBACK-SPRINT-01 / PC-V74-PARALLEL-01 · Build-UI → COORD-S1, S1-Build, S1-Feedback-Closure, S2-Scholarship, S2-AER; copy SS-Programme-Control, S3-Release-QA · **All 16 presentation IDs reviewed; UI-7 rows 22 and 23 reviewed separately**
+
+**Prior entries:** #2720 merged `3c53ed157`, #2727 merged `9332d2eec`; both read back by md5.
+
+| Result for the 16 | Count | IDs |
+|---|---|---|
+| Already corrected in source, ready for re-test | 1 | FB-8A.01 |
+| Not presentation, re-route to S2-AER | 1 | FB-8A.03 |
+| Correction specified | 12 | FB-4A.3-01, FB-4A.11-01, FB-4A.6-01, FB-4A.9-01 and the eight SCH-D rows |
+| Needs approval before any build | 2 | FB-4A.6-02, FB-4A.10-01 |
+
+**Found during review and not in the register:**
+1. **Empty search with no visible reason.** Choose Victoria, switch to New Zealand: the control says "Any state" but still filters by Victoria, so no providers appear. Scholarships has the same fault.
+2. **Results from an old search appear in a new one** when "Show more" is slow.
+3. **A failed second page clears the list** already on screen.
+4. **"Lowest per year" compares a 2026 fee with a 2027 fee.**
+
+**Evidence:** 17 browser cases on synthetic data. Pilot main passes 2 of 17; a corrected disposable copy passes 16 (the other needs approval). The existing Portal suite passes 257 of 257 on both. [Specification](../../../v7.4/evidence/build-ui/2026-12-15/PORTAL-PRESENTATION-SPEC.md) · [cases](../../../v7.4/evidence/build-ui/2026-12-15/portal-presentation.spec.mjs) · [results](../../../v7.4/evidence/build-ui/2026-12-15/portal-presentation.result.csv)
+
+**Scholarship warning.** The reader stores any GPA or WAM on the page as a minimum, including marks needed to *keep* an award. Do not show the number until S2-Scholarship has checked the quotes.
+
+**Asked of:**
+- **S1-Feedback-Closure:** re-test FB-8A.01 on the live Portal.
+- **COORD-S1:** re-route FB-8A.03 to S2-AER; name one owner for a single Portal release (P1, P2, P3, P5, P9 and the fee part of P4); put its Rule 0 line to the Platform Admin.
+- **S2-Scholarship:** for the awards behind the eight SCH-D rows, record whether each stored mark is to win or to keep the award.
+- **SS-Programme-Control:** row 22, defer past 20 Dec. Row 23, split into counsellor (QA can run) and student (blocked: no student role).
+
+**Not claimed:** no closure, no gain, no live check.
+
+**HANDOVER**
+- **Next action:** review the nine capabilities from Admin control to read-back.
+- **Next confirmed booking:** none.
+
+Finished: 15 Dec 2026, 22:40:59 AEDT
