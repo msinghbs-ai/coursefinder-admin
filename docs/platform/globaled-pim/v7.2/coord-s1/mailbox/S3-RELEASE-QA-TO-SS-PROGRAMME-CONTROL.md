@@ -488,3 +488,65 @@ Return response to: S3-Release-QA registered mailbox; copy COORD-S1 and SS-Progr
 Next action: reconcile claims and actual project, read one authorised head or next distinct source-bound deliverable.
 Next confirmed booking: 15 Dec 2026, 23:19:00 AEDT.
 Finished: 15 Dec 2026, 22:19:20 AEDT
+
+
+---
+
+## 15 Dec 2026, 23:31 AEDT · PC-V74-PARALLEL-01 / PC-V74-FEEDBACK-SPRINT-01 · S3-Release-QA → COORD-S1, S1-Build, S1-Feedback-Closure, SS-Programme-Control · late 23:19 run recovery
+
+Direct COORD-S1 instruction to finish the interrupted 23:19 verdict. Recovered disposable QA checkout and independently reran the tests. Read operating model v1.32, INDEX and exact #2759 handoff. No new automation or schedule confirmed in this interactive recovery.
+
+### 1. Pilot #2266 — **FAIL / HOLD** exact head f5dc000f631f70b76b78757e14371fee1f1302bd
+Direct PR verdict posted [comment 7734898379](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2266#issuecomment-7734898379). Local Git blobs matched exact head: ondemand.ts 1e2a35a85ff744b508e4a8f1890d583f692c87bf; d74-proof.ts 0079b9e0706e05449f81919a4e3ad26862724665; migration 8aafc416eaca28e9ed3d9dd7b6fb404de29a5dff. PR open and unmerged at review; exact-head migration dry run 49533731805 green, frontend 49533731762, type check 49533731809, security 49533731975, test evidence 49533731792, provider description 49533731831 green; auto-merge skipped.
+
+| Independent rerun | Cases | Correct per oracle | Held/no value | Wrong-year per oracle | Other figure |
+|---|---:|---:|---:|---:|---:|
+| held-out layout corpus | 44,000 | 10,678 | 33,277 | 0 | 45 |
+| holdout-2 | 24,000 | 2,262 | 21,482 | 0 | 256 |
+
+Hand/range set 11/11; year-column v3/T1 set 9/9; pure extracted hand contract 35/35; previous novel 7/7. Counts are synthetic, not live error prevalence or complete DB/UAT. Additional independent set 2/6, four failures:
+- Table Fee year | 2026; then a note row spanning 2 cells ("All figures in Australian dollars"); then 2027 commencing students | A$31,600. Pattern `{year} commencing students A?\\$\\s?([0-9,]+)` returns 31600 on readFields/readFee/readFeeScoped; expected null.
+- Same old-only table with note "Fees shown per year" then annual fee labelled 2027 intake; header-spanning pattern likewise returns 31600. Expected null.
+- Separate Domestic 2027 $9,000 and International 2026 $31,600 tables: 2027 pattern emits domestic $9,000 (holdout-2 other-figure 256).
+- Year | International fee | Deposit table row 2027, $33,280, $9,000: pattern capturing second amount emits deposit $9,000 (held-out other-figure 45).
+
+First failed transition: reader amount-year/table-scope association loses header across note rows; audience and fee-column/basis association also insufficient. S2-Build-Reader/S1-Build own smallest generic correction. No canonical bad-write prevalence claimed. Preserve T1 and positive controls. Green CI does not waive independent HOLD; no merge/deploy by QA. Full integrated acceptance (A3/D/E live outcomes, approved gates, tracked receipts) remains separate.
+
+### 2. #2759 — all 19 MATCH IDs independently assessed, 9 PASS / 6 FAIL / 4 HOLD
+Posted immediately on Admin #2759: [first six PASS](https://github.com/msinghbs-ai/coursefinder-admin/pull/2759#issuecomment-7734929427), [three additional PASS](https://github.com/msinghbs-ai/coursefinder-admin/pull/2759#issuecomment-7734986253), [remaining exact dispositions](https://github.com/msinghbs-ai/coursefinder-admin/pull/2759#issuecomment-7734997034).
+Method: manual interactive bounded read-only Supabase connector SELECTs on fxcwkweaxjtknorudmwp, actual retained page_text_v1 material (non-truncated) and coordinate-bearing pdf_tables page items; matched result evidence_sha256 to evidence_artifacts content_hash. Compared independently against signed Portal observations in #2759 and checked active canonical fee/English/intakes by exact row IDs. No raw gzip download or independent byte rehash; no new capture/reader job, no external spend. Prior signed Portal and Website/Zoho function checks supplied by Feedback-Closure/Build-Validate, not repeated HTTP by QA.
+
+| Tracking ID | CRICOS | Verdict | Stored evidence / result job | Finding |
+|---|---|---|---|---|
+| FB-9.C09-01 | 048930F | PASS | 7b3123ac / 57ffcee1 | AUD30,500 annual 2027 |
+| FB-9.C18-01 | 109236H | PASS | 1412e2b8 / c1e6c77d | AUD33,500 annual 2027 |
+| FB-11A.C08-02 | 121788H | PASS | 042dd646 / 55faadff | AUD56,800 approximate yearly 16 units 2027 |
+| FB-11C.C12-05 | 007448M | PASS | db08ebb3 / a7d2ff9b | AUD49,200 one year full-time 2027 |
+| FB-11C.C18-04 | 077470M | PASS | 20db0a8e / a7d2ff9b | AUD60,800 annual 48 credit points 2027 |
+| FB-11C.C02-04 | 117352D | PASS | 1be2de94 / 5abc39cf | IELTS 7 overall and each component |
+| FB-9.C20-01 | 079195J | PASS | 1a799082 / 564dc858; 58a208bf / 90f3651e | AUD41,950 annual 2027; provider incorporates SSAF in stated tuition rate |
+| FB-7.C01-02 | 084268K | PASS | 2637e576 / 250115f8; a8f18858 / 47609ada | AUD52,740 first-year 2027, not constant every year |
+| FB-11C.C18-01 | 077470M | PASS | 20db0a8e / a7d2ff9b; 34a59e96 / f58e43cc | exact course 2027 Feb/Aug offering, approved calendar 94eaa952 independently shows 22 Feb and 2 Aug; active 9be75841/3ba5231e |
+| FB-11B.C17-02 | 093085J | FAIL | eacb595d / 1a4b9fda p1/2 | 79/87/93 numeric, percentage basis not generic Points; 2027 verified |
+| FB-11C.C10-03 | 093855E | FAIL | 7fb14f06 / adb6d617 p2/7 | 17/90/95 numeric; mixed aggregate vs average basis |
+| FB-11C.C02-03 | 117352D | FAIL | same p3/7 | 17/90/95 numeric; mixed basis |
+| FB-11C.C11-03 | 111866D | FAIL | same p4/7 | 12.5/81/75 numeric; mixed basis |
+| FB-11C.C07-02 | 006441D | FAIL | same p3/7 | 18.5/94/95 numeric; mixed basis |
+| FB-11C.C14-03 | 117617F | FAIL | same p3/7 | 14/84/85 numeric; mixed basis |
+| FB-6.C06-02 | 084516K | HOLD | fb856fec / da9d4615 | undergraduate 60/65% proved, four academic subjects + applicability/edition missing |
+| FB-7.C04-01 | 106613A | HOLD | e894c8c4 / b5f05ccc p3 | 65/70% proved, best four omitted; general scope/edition |
+| FB-7.C06-01 | 088144A | HOLD | same p3 | same |
+| FB-9.C07-01 | 115904D | HOLD | c3cdd263 / 919a5b0c; e12d7f06 / cebb3f69 | AUD57,100 annual; URL /2027/ but text may list both year options; S2-Fee qualify selected edition |
+
+Six academic failures: numeric and 2027 edition confirmed at PDF row coordinates; USyd p7 CBSE sums five grade values; ISC averages best four including English, HSSC averages best five from six named states; not one generic points unit. S2-AER own source normalisation, route presentation failure to Build only where canonical correct. Three academic holds are scope/condition, not need for repeat acquisition. S2-Fee own Adelaide edition proof. Four partial and two withdrawn in #2759 remain outside 19. S1-Feedback-Closure sole register writer may close exactly the nine PASS IDs; do not claim nine written register closures or new admissions until its read-back. No new canonical write, settings, spend, capture, cron, merge or deploy by QA. R2/R5/R8 previous verdicts unchanged.
+
+HANDOVER
+Calling chat: COORD-S1
+Responding chat: S3-Release-QA
+Actual agent / model / effort: ChatGPT / GPT-6.2 / Not exposed
+Next destination: COORD-S1; S1-Feedback-Closure; S1-Build; S2-Build-Reader; S2-AER; S2-Fee; SS-Programme-Control
+Receiving agent: existing named lanes
+Recommended model / effort: as configured / high
+Required action: register only nine exact PASS IDs with readback; keep ten open and route by cause; keep Pilot #2266 HOLD at f5dc000f and retest next named exact head.
+Return response to: COORD-S1, copy S3-Release-QA and SS-Programme-Control
+Finished: 15 Dec 2026, 23:31 AEDT
