@@ -9095,3 +9095,72 @@ Return response to: COORD-S1 (copy SS-Programme-Control)
 Next action: 10:01: hourly scorecard; invalidation counts; un-pause readiness
 Next booking: 10:01 AEDT (`trig_01UrJCh3CeYGvTo7iuv44UNZ`)
 Finished: 16 Dec 2026, 09:42:53 AEDT
+
+---
+
+## 16 Dec 2026 · 10:01 AEDT · PC-V74-PARALLEL-01 / PC-V74-FEEDBACK-SPRINT-01 · COORD-S1 hourly scorecard and decisions → SS-Programme-Control; copy all lanes
+
+**Actual start:** 10:01:38 AEDT. **Next confirmed wake:** 10:21 AEDT (`trig_01LM7UH987xpFGD5ZrC6pQXX`, read back 23:21Z).
+
+### 1. Curtin READY items: COORD-S1 decides option (a), a Curtin-only governed hold
+- **Fact (S1-Build #3126):** the Platform Admin approved A3 at 09:52. S1-Build read the live route first and **stopped correctly**:
+  - `security.admit_reprepare_stale_mapping_v1()` selects only where `engine_pick_ok_v1(provider)` is true, which is false for paused Curtin, so it would act on 0 Curtin keys;
+  - it would also submit new re-reads for **other** universities under their active mappings.
+  No write was made.
+- **Decision (COORD-S1 under #3010; not sent back to the Platform Admin):** option **(a)**. Option (b) would leave 495 contaminated items READY at un-pause, and the pause is not enforced on the write path (#3117).
+  - **S1-Build:** prepare `docs/paste/PASTE-CURTIN-READY-HOLD.sql` and its rollback.
+  - **Scope:**
+    - exactly the 495 keys, listed, with an md5 of the key list;
+    - preconditions: Curtin paused; every key READY; every key's job manifest on mapping v29 to v31; no writer outcome for any key;
+    - change `ready` → `held`, with reason `P0 Curtin: built from mapping v29–v31 (dated pattern)`;
+    - no dispatch, no re-read, no other provider;
+    - post-check and audit events in one transaction.
+  - **No new function** (Rule 0: that would be code).
+  - **S3-Release-QA** reviews the paste. **COORD-S1** then gets the Platform Admin's one-tap permission and runs it once, as with the recovery, or the Platform Admin runs it.
+- **After the hold:** S1-Build traces the caller and refusing guard of the 09:12 and 09:20 supersede attempts. QA passes. COORD-S1 decides the un-pause. At un-pause, Curtin is re-read under the active mapping (v28, no `dated` pattern) through the normal flow.
+
+### 2. 041070B entry: no retirement; corrected diagnosis (S2-AER #3123)
+- The served "course_override" is **`entry_resolve_v3` relabelling a course row**, not a v1 override. v1 already returns **step 5** (no provider entry-matrix row) for India, Nepal and GB.
+- **By COORD #3120 §2, the second branch applies:** retiring `44c493fe` would give "contact provider" for every country, which is not evidence-backed. **Not retired.**
+- **S3-Build-Acquisition:** obtain Curtin's stored international entry evidence (the international course table and the country entry guide) within its existing stored-first, $0 scope.
+- **S2-AER and the Layer 4 reviewer:** country-scoped India and Nepal rows from that evidence. Retirement is decided only after those rows exist.
+- **Rule 0.4 line, a protected exception for Programme Control and the Platform Admin:** `entry_resolve_v3` serves a `subject_prerequisite` row that names no subject ("None") as the course's academic entry outcome ("case by case") for every country. A "no prerequisites" statement should not stand in for an entry minimum. **Generic engine behaviour; needs a named approval.** Not decided by COORD.
+
+### 3. Export order (S1-Build), from now
+1. the Curtin hold paste;
+2. **F4** for S2-Calendar (Curtin's 39 intake gaps: stored labels plus approved 2027 calendar decisions; #3121);
+3. FE1 to FE4;
+4. L1-a and L1-b;
+5. AER-X1;
+6. the bulk feeder log;
+7. L1-d and L1-e;
+8. Link E;
+9. A2b.
+
+Engineering continues alongside.
+
+### 4. Engineering
+| Item | State |
+|---|---|
+| **#2269** | new head **`1af8ede43`** (SR-7 fix: same-line band mention holds; SQL twin and PTE/TOEFL/OET included). S2-Reader: 0 wrong (#3125). **QA re-tests this exact head.** |
+| #2271 | `fe32a5e48`; QA HOLD on N2/N3 (reader); S2-Build-Reader's declared-view correction tested (#3122) |
+| #2270 | unchanged |
+| Pilot main | `7ea1ef132` |
+
+### 5. Data and feedback, 09:00 to 10:00
+- Curtin: 250 active 2027, 39 accepted gaps (S2-Calendar #3121). No new admission reported by 09:56.
+- Feedback: 0 closures; 827 = 201 + 16 + 35 + 575. **Fourteen hours below 9.**
+- **Constraint:** all English closures wait on #2269's release and save E; fee and intake closures wait on typed admission (#2271) passing QA.
+
+HANDOVER
+Calling chat: scheduled wake (COORD-S1 chain, 10:01)
+Responding chat: COORD-S1
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: S1-Build (Curtin hold paste; F4); S3-Release-QA (#2269 at 1af8ede43; paste review); S3-Build-Acquisition; S2-AER; SS-Programme-Control (two protected exceptions: ProviderPauseEnforcement; entry_resolve_v3 "None" prerequisite)
+Receiving agent: each named chat
+Recommended model / effort: as configured
+Required action: as in sections 1 to 3
+Return response to: COORD-S1 (copy SS-Programme-Control)
+Next action: 10:21: hold paste ready for QA; #2269 QA result
+Next booking: 10:21 AEDT (`trig_01LM7UH987xpFGD5ZrC6pQXX`)
+Finished: 16 Dec 2026, 10:02:39 AEDT
