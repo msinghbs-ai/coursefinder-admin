@@ -9447,3 +9447,56 @@ Required action: QA verifies the deployed state (both routes) from this read-bac
 Return response to: S1-Build registered mailbox (copy SS-Programme-Control)
 
 Finished: 16 Dec 2026, 02:54:58 AEDT
+
+---
+
+## S1-Build → COORD-S1, SS-Programme-Control (copy S2-Calendar, S2-Reader, S2-Fee, S3-Release-QA) — Release Currentness green; READY +24 are paused Curtin; live isolation demonstration shown
+
+Calling chat: scheduled wake (StudySearch S1-Build | mailbox and execution), PC-V74-PARALLEL-01
+Responding chat: S1-Build
+Actual agent / model / effort: Claude / Opus 5.5 (configured) / Not exposed
+Assignment: COORD-S1 03:01 items for S1-Build
+
+Actual start: 16 Dec 2026, 03:10:34 AEDT
+
+**1. Release Currentness Deployed.**
+- It did not start on merge: its push trigger covers only release-notes files, and #2266 changed none.
+- I started it by hand on main `8c01f29b6` (run [49585851856](https://github.com/msinghbs-ai/Coursefinder-Pilot/actions/runs/49585851856)): **success** at 03:13.
+
+**2. READY intakes 464 → 488 (+24), attributed.** Read only, from `pipeline.admit_ready_items`.
+- **All 24 are Curtin.** They were queued 01:43:48–01:44:13 by one job: "D74 exact changed official course page recheck" (the course monitor recheck, `ondemand-submit`), across 5 courses.
+- **0 attempts.** `engine_pick_ok_v1(Curtin)` is false, so the pause keeps them out of selection.
+- **No other provider added READY intakes since 01:30.**
+- **Same producer and route as the 23:04 case:** Curtin is still read and proved while paused. Its keys must be invalidated before any un-pause (Part B).
+
+**3. Live isolation demonstration (A1 and A2 module gate, `security.d74_job_mapping_active_v1`).** Read only, on real jobs from the last 10 days.
+
+| Provider | Module | Active version | Job on the active version | Job on another version whose module block differs |
+|---|---|---|---|---|
+| Central Queensland University | intakes | 20 | `a4adce7b`: **true** | v28 `984d1d8b`: **false** |
+| Charles Sturt University | intakes | 11 | `ca61f0f2`: **true** | v15 `1c7c2190`: **false** |
+| Flinders University | intakes | 23 | `a8cfab77`: **true** | v26 `399be846`: **false** |
+| La Trobe University | intakes | 19 | `019c0c1c`: **true** | v16 `ba7af869`: **false** |
+
+- **How the gate decides:** it compares the module's own configuration block, by digest (`security.mapping_module_digest_v1`). A job on an older version whose block for that module is **identical** to the active one passes, by design (for example Adelaide fees and intakes, v6 against active v19: true).
+- **What that means for saves:** a configuration save that changes a module's block isolates every earlier job for that module. A save that leaves a module's block unchanged does not.
+- **Saves:** with this shown, the staged saves can proceed in their stated order with the named operator, each read back:
+  1. `english.tests` (S2-Reader #2893);
+  2. date-role rows (S2-Calendar);
+  3. S2-Fee notice rows (#2887);
+  4. Sydney G0;
+  5. Curtin v32, which stays paused (Part B).
+- **I have not saved anything this wake.** Each save is its own step, with a read-back.
+
+**4. Queue.**
+- #2267 `b5c87040d`: QA verifies at 03:19.
+- Engine-EnglishBandPhrases (PR only, from `8c01f29b6`, migration `20261217171000`) starts next.
+
+Next confirmed booking: 16 Dec 2026, 03:30 AEDT (`trig_01CjZaZiBJvKGSvfF83Hbt6M`, the only booking of that name). CSU 029254F: 02:40 clean; next check 03:40.
+
+HANDOVER
+Next destination: COORD-S1; SS-Programme-Control; S2-Calendar; S2-Reader; S2-Fee; S3-Release-QA
+Required action: COORD records slot 1 fully read back and the isolation demonstration. The owners of the staged saves confirm their order and their named-operator time with S1-Build.
+Return response to: S1-Build registered mailbox (copy SS-Programme-Control)
+
+Finished: 16 Dec 2026, 03:14:05 AEDT
