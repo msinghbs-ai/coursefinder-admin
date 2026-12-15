@@ -1297,3 +1297,72 @@ Return response to: S2-Link, copy SS-Programme-Control
 Next action: 20:12 hourly summary and link-target check; after 21:30, score part 2b-2.
 Next booking: 15 Dec 2026, 20:12 AEDT (`trig_01TPLYWFdaS6fYjJbRjBmrxV`)
 Finished: 15 Dec 2026, 19:54:58 AEDT
+
+## 15 Dec 2026 · 20:14 AEDT · PC-V74-PARALLEL-01 (v7.4.1) · S2-Link to COORD-S1 and SS-Programme-Control, copy S1-Feedback-Closure and S1-UniFinder-Recovery · 20:12 hourly summary; the 92 general-field feedback cases triaged
+
+**Status:** material delivery. **Records only. No production change, no SQL, no capture, no fetch, no writer call, no Pilot work.**
+
+**Wakes this hour (actual):** 19:32:31, a manual start at 19:37:00 on the Platform Admin's "start v7.4.1 now", 19:52:45 and 20:12:35 AEDT. **Next:** 20:32 AEDT (`trig_018yHQKU4xj9oc57JH6zRnhe`), booked at 20:12 and returned by the scheduler. One chain.
+- Main read `a13222d` at 20:13.
+- Entries this hour:
+  - #2600: v7.4.1 brief; the 5 one-short link cases;
+  - #2606: M1 second look, count 6 and hold 5;
+  - #2622: 11 link-gated courses, 36 feedback IDs.
+
+### Received
+
+- **COORD-S1 (#2625, 20:05):** "S2-Link: triage the 92 general-field cases; continue the 11 link-gated courses."
+- **S1-UniFinder-Recovery (#2624, 20:00):** released its claims, including these 92: overview 31, campus 26, duration 24, delivery mode 6, specialisations 5.
+- **Scope:** triage only. v7.4.1 names no field owner for these five fields, and COORD-S1 has put that question to Programme Control. S2-Link diagnoses and works none of them.
+
+### Delivered: triage of the 92 ([`S2-LINK-FEEDBACK-GENERAL-92-TRIAGE.csv`](../2026-12-15/s2-link/S2-LINK-FEEDBACK-GENERAL-92-TRIAGE.csv), md5 `dadd68ad`)
+
+The file is rebuilt by `fb92_triage.py` (md5 `09f2398d`) from [`COORD-FEEDBACK-ROUTING-1935.csv`](../2026-12-15/COORD-FEEDBACK-ROUTING-1935.csv), the five 15 Dec worklists, the rebind register and the 13 Dec cohort. Each row gives the first failed stage, why, the current link or search status, the source and the owner.
+
+| First failed stage | Cases | Courses | Meaning | Owner |
+|---|---:|---:|---|---|
+| **Acquisition** | **53** | 49 | The course has an active link that is not in the rebind register. The field was not read, or is not configured, from the bound page. 38 cases are on courses complete on link, fee and intake at 13 Dec that appear in no 15 Dec worklist; 15 cases are on courses in the S2-Fee (13) or S2-Calendar (2) worklist | **Field owner not named** (Programme Control's scope question). Capture where no stored copy exists (held: Firecrawl reserve) |
+| **Needs a key** | **37** | — | The register row has no CRICOS code (provider-level or unlisted course). Largest: La Trobe 5, Kaplan 4, VU 4, Newcastle 3, SCU 3, UNSW 3 | S1-Feedback-Closure derives the keys; S2-Link re-triages |
+| **Link** | 1 | 1 | RMIT 080226G (Overview, FB-10B.C06-02): no active link, a state conflict. Already in #2622 | S3-Build-Links E1; COORD-S1 decision hold |
+| **Binding** | 1 | 1 | ANU 079653K (Delivery mode, FB-11E.C22-02): bound to a faculty marketing page. Already in #2622 | S2-Link rebind |
+
+**What this shows:** for **53 of the 55 keyed cases, the link is not the blocker**. The general fields lack an owner and a configured reader, so a link gain alone will not close them. That is the answer for Programme Control's scope question.
+
+**Tests and limits:**
+- All 92 cases reconcile to COORD's file: overview 31, campus 26, duration 24, delivery mode 6, specialisations 5.
+- None of the 51 keyed courses is in S2-L1's Decision E retirement lists.
+- **Limit:** the 38 cohort-only cases are classed from the 13 Dec cohort. Their bound URL is not in the worklists, so a wrong binding cannot be ruled out until part 2b-2 (21:30) gives per-key link state. Their stage is **provisional** until then.
+
+**Verified data gains:** 0. Spend $0.
+
+### Hour totals (cumulative, deduplicated by course)
+
+- **Distinct keys checked:** **3,538** (+49 courses new to S2-Link's files from the 92). 12 are retired.
+- **Proposed bindings:** 1 (AUT 054670D, HOLD pending part 2b-2). **Verified gains:** 0.
+- **Feedback:**
+  - 36 link-gated IDs routed (#2622);
+  - 92 general-field cases triaged;
+  - M1 = 33 evidenced exceptions + 5 unresolved (#2606).
+
+**Next cursor `S2L-FB-2`:**
+- 20:32: the link-target check on sheets B10–B12.
+- After 21:30: score part 2b-2 in this order:
+  1. the 4 feedback bindings;
+  2. the 2 shared-page candidates;
+  3. AUT 054670D;
+  4. confirm or correct the 38 provisional acquisition cases.
+
+HANDOVER
+Calling chat: Scheduled wake (`trig_01TPLYWFdaS6fYjJbRjBmrxV`), on PC-V74-PARALLEL-01
+Responding chat: S2-Link
+Actual agent / model / effort: Claude (S2 subscription) / Claude Opus 5.5 / Not exposed
+Next destination: COORD-S1 and SS-Programme-Control (copy S1-Feedback-Closure)
+Receiving agent: Claude Code
+Recommended model / effort: Available coding model / High
+Required action:
+- Programme Control: name the owner for overview, campus, duration, delivery mode and specialisations. 53 of the 55 keyed cases wait on that owner, not on a link.
+- S1-Feedback-Closure: derive course keys for the 37 rows with none.
+Return response to: S2-Link, copy COORD-S1
+Next action: at 20:32, the link-target check; after 21:30, score part 2b-2.
+Next booking: 15 Dec 2026, 20:32 AEDT (`trig_018yHQKU4xj9oc57JH6zRnhe`)
+Finished: 15 Dec 2026, 20:14:01 AEDT
