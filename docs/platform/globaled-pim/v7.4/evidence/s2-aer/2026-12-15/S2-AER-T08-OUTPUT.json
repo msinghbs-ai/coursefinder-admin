@@ -1,0 +1,194 @@
+{
+ "case": "T08",
+ "reader": "html-table-v1",
+ "pass": 7,
+ "fail": 3,
+ "blocked": 1,
+ "results": [
+  {
+   "id": "T08-a",
+   "case": "India CBSE/CISCE Class XII 65%: country, qualification, scale, value",
+   "result": "PASS",
+   "finding": null,
+   "detail": [
+    "IN",
+    "CBSE / CISCE Class XII",
+    65,
+    "percentage"
+   ]
+  },
+  {
+   "id": "T08-b",
+   "case": "India state board under a blank (carried) label 70%",
+   "result": "PASS",
+   "finding": null,
+   "detail": [
+    "IN",
+    "State Board Higher Secondary Certificate",
+    70
+   ]
+  },
+  {
+   "id": "T08-c",
+   "case": "Nepal NEB Grade 12 GPA 2.8 out of 4: country, scale, value",
+   "result": "PASS",
+   "finding": null,
+   "detail": [
+    "NP",
+    "NEB Grade 12",
+    2.8,
+    "gpa",
+    "GPA of 2.8 out of 4"
+   ]
+  },
+  {
+   "id": "T08-c2",
+   "case": "Nepal scale denominator (out of 4) kept as a field",
+   "result": "FAIL",
+   "finding": "F2: the reader computes out_of (entryCellMinimum) but the row drops it; catalogue.provider_entry_matrix has no denominator column, so 4 survives only in min_grade text",
+   "detail": [
+    "country_code",
+    "country_name",
+    "study_level",
+    "qualification_name",
+    "min_grade",
+    "min_value",
+    "grade_scale",
+    "benchmark_band",
+    "course_name",
+    "conditions",
+    "confidence",
+    "quote"
+   ]
+  },
+  {
+   "id": "T08-d",
+   "case": "Unprinted threshold ('Contact the admissions team') gives no number",
+   "result": "PASS",
+   "finding": null,
+   "detail": [
+    "Higher Secondary Certificate: Contact the admissions team",
+    null,
+    "none"
+   ]
+  },
+  {
+   "id": "T08-e",
+   "case": "'Not applicable' in a qualification+requirement table is dropped as no_minimum_published",
+   "result": "FAIL",
+   "finding": "F1: with a qualification column the cell is 'HSSC: Not applicable', which misses the not-applicable test, so a row 'HSSC: Not applicable' with no minimum is proposed",
+   "detail": [
+    "HSSC: Not applicable",
+    null
+   ]
+  },
+  {
+   "id": "T08-f",
+   "case": "Board-named rows map to IN and NP by the board's own words",
+   "result": "PASS",
+   "finding": null,
+   "detail": [
+    [
+     "IN",
+     "Indian School Certificate (ISC)"
+    ],
+    [
+     "IN",
+     "All India Senior School Certificate (CBSE)"
+    ],
+    [
+     "NP",
+     "Nepalese Higher Secondary Education Board"
+    ],
+    [
+     "LK",
+     "Sri Lankan GCE A Levels"
+    ],
+    [
+     "PK",
+     "Pakistani HSSC"
+    ]
+   ]
+  },
+  {
+   "id": "T08-g",
+   "case": "No cross-country leakage: an Indian board taken in Nepal stays NP; India's 60 never appears on a Nepal row",
+   "result": "PASS",
+   "finding": null,
+   "detail": [
+    [
+     "NP",
+     "Indian CBSE Class XII completed in Nepal",
+     65
+    ],
+    [
+     "IN",
+     "CBSE Class XII",
+     60
+    ],
+    [
+     "LK",
+     "GCE A Levels",
+     8
+    ],
+    [
+     "BD",
+     "HSC",
+     4
+    ],
+    [
+     "PK",
+     "HSSC",
+     60
+    ]
+   ]
+  },
+  {
+   "id": "T08-h",
+   "case": "Country-only table: 'Not applicable' dropped; India and Nepal values read",
+   "result": "PASS",
+   "finding": null,
+   "detail": [
+    [
+     "IN",
+     "",
+     65
+    ],
+    [
+     "NP",
+     "",
+     2.8
+    ],
+    [
+     "LK",
+     "",
+     8
+    ],
+    [
+     "PK",
+     "",
+     60
+    ]
+   ]
+  },
+  {
+   "id": "T08-h2",
+   "case": "Country-only table rows carry a qualification name",
+   "result": "FAIL",
+   "finding": "F3: qualification_name is '' for every row; public.svc_entry_matrix_record then drops each as missing_quote_or_qualification (a lost row, never a wrong value)",
+   "detail": [
+    "\"\"",
+    "\"\"",
+    "\"\"",
+    "\"\""
+   ]
+  },
+  {
+   "id": "T08-i",
+   "case": "Audience proven per row (international vs domestic)",
+   "result": "BLOCKED",
+   "finding": "F4: neither the reader row nor svc_entry_matrix_record's insert sets audience; catalogue.provider_entry_matrix.audience defaults to 'international'. Audience is proven only by which page is registered as the source. Needs a disposable copy to test a domestic-page control (SQL stage)",
+   "detail": "not a reader output"
+  }
+ ]
+}
