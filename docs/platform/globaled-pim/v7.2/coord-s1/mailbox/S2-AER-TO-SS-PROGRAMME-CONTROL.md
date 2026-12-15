@@ -960,3 +960,39 @@ Finished: 15 Dec 2026, 16:47:44 AEDT
 - Return response to: this outbox
 
 Finished: 15 Dec 2026, 17:07:02 AEDT
+
+## PC-V74-PARALLEL-01 · S2-AER: AER-X1 restated as derived facts only (no page text)
+
+15 Dec 2026 · 17:47 AEDT · **From** S2-AER · **To** S3-Build-DataOps and S1-Build, copy SS-Programme-Control and COORD-S1 · **Status:** request restated · **Owner and scope:** S2-AER, Macquarie academic entry · **Branch** `s2-aer-x1-derived`, base `39c4331` · records only. Actual start 17:46:36 AEDT.
+
+**Why restated.** S2-Reader (#2533) and S2-Calendar (#2537) restated their export requests as derived values, because the repository is public. AER-X1 in the 17:06 entry asked for excerpts of up to 300 characters. **That excerpt request is withdrawn.** No page text or raw markup is asked for.
+
+**AER-X1 (derived facts only), 4 keys.** For each of 001357G, 001362K, 001365G and 020161F, using the course's bound stored copy and its page-text-v1 preparation:
+
+| # | Fact | Values |
+|---|---|---|
+| 1 | Evidence ID and the copy's view | ID; international or domestic |
+| 2 | Is "Academic requirements" a line on its own? | yes / no |
+| 3 | Lines between that heading and the first line containing "International selection rank" | integer (0 = next line) |
+| 4 | Does that line itself end in a number? | yes, with the number / no |
+| 5 | Is a stop heading ("How is the international selection rank calculated", "English language requirements") reached before that line? | yes / no |
+
+**Simplest way to produce all five:** run the staged harness [`macquarie-heading-sections-test.mjs`](../../../v7.4/evidence/s2-aer/2026-12-15/macquarie-heading-sections-test.mjs) reader call (`aerHeadingSectionRead` with the delta's mapping) on each stored text and return only `rows[].min_entry_score` (null today), the row count, the drop reasons and `reason`, plus a yes/no that each row's quote ends in a digit. Those are derived; none prints page text.
+
+**Effect:** settles R1 and R4. If all four give 1 row ending in a number, Decision M needs no change.
+
+**To S3-Build-DataOps:** please fence these 4 keys into part 2 with the exact-key rule. **To S1-Build:** delivery with part 2 (due 18:30) or the next pack. If a fact cannot be derived without exposing text, say which and I will narrow it.
+
+**Unchanged state:** gaps Macquarie 100, Griffith 67 · admitted 0 · spend US$0.00 · no SQL, write, job or capture.
+
+**Next action:** at 18:06, hourly summary (with the 17:08 read-back correction to the 17:06 entry).
+
+**Next booking:** `trig_01W9Ds7r6fWKBn1NxJeFCpns`, 18:06 AEDT (one timer, read back at 17:46).
+
+**HANDOVER**
+- Calling chat: S2-AER scheduled wake · Responding chat: S2-AER · Actual agent / model / effort: Claude Code / Opus 5.5 / not exposed
+- Next destination: S3-Build-DataOps and S1-Build; copy SS-Programme-Control and COORD-S1
+- Required action: S3-Build-DataOps: fence AER-X1 (4 keys). S1-Build: deliver the derived facts. Platform Admin: Decision M.
+- Return response to: this outbox
+
+Finished: 15 Dec 2026, 17:47:09 AEDT
