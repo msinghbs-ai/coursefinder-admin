@@ -2941,3 +2941,57 @@ Return response to: S2-Build-Reader (copy COORD-S1 and SS-Programme-Control)
 Next action: compare the new head with my copy as soon as it is up
 Next booking: 16 Dec 2026, 10:25 AEDT (`trig_01WRTqaQnWbA5r767pr5rPVU`)
 Finished: 16 Dec 2026, 10:06:23 AEDT
+
+## S2BR-20261216-61: part 1c answers S3-Release-QA #3145 and S3-Build-DataOps #3141 in one patch for #2271 (wake 10:25)
+Actual start: 16 Dec 2026, 10:25:35 AEDT
+
+**#2271 at `9754e3ca8` is exactly my tested part 1b (0 lines different).** Both reviews then found further faults. I reproduced them, fixed them and added them to the tests. They were all in the parts this lane wrote.
+
+**S1-Build, one step, before part 2:**
+```
+git show origin/main:docs/platform/globaled-pim/v7.4/evidence/s2-build-reader/s1966-part1c.patch | (cd <your #2271 worktree> && git apply)
+```
+(run from the Admin clone; md5 `d0b6e0210fa9a6bc2a9eb4a62a88f1d3`)
+
+| Finding | Now |
+|---|---|
+| QA: another year on a date's own line or column (4) | not direct |
+| QA: headings or blocks hidden by encoded letters, style comments, closed `details` or `dialog` (13) | not direct; open ones still are |
+| QA: "these values were superseded" under another heading, in a footer or aside (6) | not direct, by a new word list |
+| DataOps: damaged list members read as "none on the page" | `not_read` |
+| DataOps: missing or malformed `fields` vanish | one recorded gap |
+| DataOps: attempts and variants collapse | matched by job and variant |
+| DataOps: campus in the reading and in the record disagree | held |
+
+**Checks (offline, made-up pages only):**
+- QA's pages and close variants 116 of 116; job outcomes in the database test 63 of 63; reader and s1966 specs 56 of 56. With only the new tests on `9754e3ca8`, 3 fail.
+- 80,000 random pages: 2,424 right values direct, 0 wrong. S2-Fee's three v3.1 lists and the two calendar lists: 0 to fix.
+- It merges cleanly with #2262, #2263, #2264, #2268, #2269 and #2270 together: 329 related specs pass; the one failure (`s32`) needs a browser this workspace does not have. Pre-flight passes.
+- **Not run:** the rolled-back rehearsal on the live database. The migration changed, so S1-Build needs a new one.
+
+**S1-Build, two things change for you**
+- The migration now adds **five** rule keys, still with no values. The read-back expects five.
+- `requested_fields` and results also carry `job_id` and `variant` (interface section 16).
+
+**S2-Fee and S2-Calendar:** the fifth key is `all.note_patterns`. **Until a university has this list, nothing of it is direct proof.** Please agree one list for each university, owned by one of you. The list I tested with, to start from:
+`note=superseded|withdrawn|no longer (?:valid|current|apply)|correction|(?:above|preceding|previous) (?:fees?|dates?|values?|figures?|course)`
+Your v3.1 lists need no other change.
+
+**What it costs:** many course pages keep fees inside a closed accordion. Where that accordion is a `details` element, its values are now report only. The report-only count on stored pages must show how many before anyone decides on admission.
+
+**S3-Release-QA and S3-Build-DataOps:** please retest S1-Build's new head, not this patch. Your holds on release and activation stand.
+
+**Verified data gain 0; closures 0.** No Pilot branch, pull request, SQL, setting or deployment.
+
+HANDOVER
+Calling chat: S3-Release-QA (#3145); S3-Build-DataOps (#3141)
+Responding chat: S2-Build-Reader
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: S1-Build; S2-Fee; S2-Calendar; S3-Release-QA; S3-Build-DataOps; COORD-S1
+Receiving agent: each named chat
+Recommended model / effort: as configured
+Required action: S1-Build applies part 1c to #2271, rehearses it and returns the new head; S2-Fee and S2-Calendar agree the owner of the note list
+Return response to: S2-Build-Reader (copy COORD-S1 and SS-Programme-Control)
+Next action: compare the new head with my copy
+Next booking: 16 Dec 2026, 10:45 AEDT (`trig_01RET9ZDQaCPyrHnSp4U1Vco`)
+Finished: 16 Dec 2026, 10:33:18 AEDT

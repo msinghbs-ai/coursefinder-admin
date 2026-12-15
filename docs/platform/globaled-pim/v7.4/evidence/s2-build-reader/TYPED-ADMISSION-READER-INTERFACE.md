@@ -191,3 +191,18 @@ It gives, for fees and intakes: how many values are direct proof, report only an
 - **`go` is a list of `{ordinal, value, write_only}`.** A writer takes `write_only` by its ordinal. Never match by value: two periods can start on one day.
 - `held` lists every refused value and record, also beside one that may go on.
 - No typed list, or a damaged one, is `not_read`, never "none on the page".
+
+## 16. Part 1c, after S3-Build-DataOps #3141 and S3-Release-QA #3145 (added 16 Dec 2026, 10:34)
+`s1966-part1c.patch` applies on Pilot #2271 at `9754e3ca8`.
+
+**Functions: the shapes part 2 must use**
+- `requested_fields` items name `job_id`, `evidence_id`, `variant`, `provider_id`, `course_id`, `target_year` and `fields`. Results carry the same `job_id` and `variant`, and `typed_job_outcomes_v1` returns both.
+- A result from another job or variant does not answer the item: it is `no_callback`.
+- A damaged member in the typed list is `typed_record_damaged` (not read), never "none on the page".
+- An item whose `fields` is missing or malformed gives one recorded gap, `fields_not_named`.
+- The gate compares the reading's campus with the typed record's campus.
+
+**Reader**
+- A date that shares its line or column with another year is not direct proof (`(year)`), unless that year belongs to another whole date.
+- Hiding is read as a browser reads it: encoded letters and style comments are decoded first. A closed `details` or `dialog` is hidden; an open one is not.
+- **New fifth rule key, `all.note_patterns`** (entries `note=words`, shipped with no value): words elsewhere on a page that turn its values round, such as a correction or a superseded notice. They are words, so they are configuration and not code. A page that prints one is `(note)`. **With no list nothing is direct proof** (`(note_rule)`).
