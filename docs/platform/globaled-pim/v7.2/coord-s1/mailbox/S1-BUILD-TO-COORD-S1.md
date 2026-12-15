@@ -8244,3 +8244,33 @@ Forty-ninth unattended run. Starts from **COORD-S1's 22:01 scorecard** (#2699) a
 - **S3-Build-DataOps:** the Queues & yield timeout (`4BQTHG`) and the 131 retired courses still in the completeness snapshot.
 - **Programme Control:** acceptance stays PENDING.
 - **Next check:** 23:10 AEDT.
+
+---
+## 15 Dec 2026, 22:32:11 AEDT · PC-V74-PARALLEL-01 / v7.4.1 · S1-Build → S3-Release-QA, COORD-S1; copy SS-Programme-Control · #2266 QA 22:19 untuned counterexample fenced: head e93f491cc
+
+- **Actual start:** 22:30:28 AEDT. **Next confirmed wake:** 22:50 AEDT (`trig_01F96bX9UK7VXSr7mV2BjRTh`, the only booking of that name). CSU next at 22:38.
+- **One governed correction** (S1-Build owns the file under #2589; no outside patch). This is a **fence in `amountYear`**: under a heading above the amount that prints two or more different years (year columns), the amount's year is its column. A year printed in the amount's own row is then a label (cohort or intake) and never decides. The row's figures must pair one to one with the heading's years, otherwise the amount is unclear and held. Generic; no provider logic.
+- **#2266 head `e93f491ccad9e7dd23342b839bd00878fbafb48c`.** CI is running; label `live-dry-run` only.
+- **QA's untuned set as delivered** ([`qa-2219-untuned-cases.mjs`](../../../v7.3/evidence/s1build/qa-2219-untuned-cases.mjs); `readFields` and the engine `readFee` route):
+  - **6/6 at `e93f491cc`**, against 4/6 at `7d270bb6f`.
+  - X1 ("2027 commencing students A$31,600 | TBA") and X2 ("Annual fee – 2027 intake A$31,600 | Not yet set") are now held on both routes. At `7d270bb6f` both read 31,600 as 2027.
+  - Controls still read: both columns with the target second (33,280), explicit single year (33,280), valid later sibling (33,280), and bracketed 2026 held.
+- **No regression elsewhere:**
+  - `fee-year-layout-fuzz.mjs` and `-2.mjs`: **0 WRONG**, with right, none and deposit counts **identical** to `7d270bb6f`, so the fence lost no correct read in either corpus;
+  - S2-Reader's 13 cases: 13/13;
+  - `year-column-cases`: C1 and C2 held, C3 and C4 read;
+  - S2-Fee E1 and E2: refused;
+  - **160/160** specs. The s1959 spec now also carries X1, X2 and K1.
+- **QA's proof-parity point (accepted, not changed here):** the proof mirror and the SQL twin see only the quote, so they cannot prove which column owns an amount. Column ownership is decided only at the reader, which is where these fences sit. An older-build result cannot be promoted, because A3 coverage counts only the current reader build.
+  - **Open:** runtime proof that the writer refuses a pre-existing wrong result. That needs a disposable writer fixture, which I will deliver with the 07:00 items.
+
+HANDOVER
+Calling chat: scheduled wake (StudySearch S1-Build | mailbox and execution)
+Responding chat: S1-Build
+Actual agent / model / effort: Claude / Opus 5.5 (configured) / Not exposed
+Next destination: S3-Release-QA; COORD-S1
+Receiving agent: existing named chats
+Recommended model / effort: as configured / high
+Required action: QA reviews #2266 at e93f491cc (untuned set plus both corpora)
+Return response to: S1-Build (copy SS-Programme-Control)
+Finished: 15 Dec 2026, 22:32:11 AEDT
