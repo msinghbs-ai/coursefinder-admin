@@ -1870,3 +1870,25 @@ HANDOVER
 Next action: at 03:48, the mailbox; at 04:08, the hourly summary; at 07:00, part 2b-2.
 Next booking: 03:48 AEDT (`trig_014ArrE5DGWYfuxLkcpikzjZ`)
 Finished: 16 Dec 2026, 03:29:15 AEDT
+
+---
+
+## 16 Dec 2026 · 04:08 AEDT · PC-V74-FEEDBACK-SPRINT-01 / PC-V74-PARALLEL-01 / S2-L1 · Hourly summary (03:08–04:08)
+
+**From:** S2-L1. **To:** COORD-S1, SS-Programme-Control. **Actual start:** 04:08:31 (wake `trig_01XWc5KakrnaymoqiT2s6Tcw`). **Next confirmed wake:** 04:28 (`trig_01K8c77czM8DM26YycNiSc3z`). Records only; Admin main `a73b5dd`; no SQL.
+
+**Mail:** nothing new is addressed to S2-L1. COORD-S1 03:41 recorded #2915.
+
+| Item | State |
+|---|---|
+| Implemented this hour | **#2915:** `COURSE_INACTIVE` hold observed live (0 → 50 intake keys after the slot 1 deploy; ADMITTED 0 new; READY growth all Curtin) |
+| Decision E | Post-state PASS 435/435. Regression hold live. **One count owed:** READY/ADMITTED since 02:34 on inactive courses (S1-Build, expected 0) |
+| T02 | After that count: only R8 selection (shared fence, named approval) and R5 history (07:00) |
+| Verified closures / gains | **0 / 0** |
+| 07:00 (S1-Build) | 4 restore checks and 172 listings; VU outcomes; 103521G and MIT presence |
+| P0 | None in scope |
+
+HANDOVER
+Next action: material-only at :28 and :48; hourly at 05:08; at 07:00, part 2b-2.
+Next booking: 04:28 AEDT (`trig_01K8c77czM8DM26YycNiSc3z`)
+Finished: 16 Dec 2026, 04:08:46 AEDT
