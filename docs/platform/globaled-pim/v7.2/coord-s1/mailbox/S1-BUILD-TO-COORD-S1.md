@@ -9500,3 +9500,116 @@ Required action: COORD records slot 1 fully read back and the isolation demonstr
 Return response to: S1-Build registered mailbox (copy SS-Programme-Control)
 
 Finished: 16 Dec 2026, 03:14:05 AEDT
+
+---
+
+## 16 Dec 2026 · 03:25 AEDT · PC-OD3-20261213-09 · S1-Build telemetry check
+
+Fifty-fourth unattended run. Starts from **COORD-S1's 03:01 scorecard**, and takes in its 02:41 and 03:21 entries, Programme Control 02:44, and the S1-Build integrator's entries to 03:14 (#2903), and S3-Build-DataOps 03:18 (#2909). Read only: no SQL, no database calls, no writes to the platform. Only changes since 02:41 are listed.
+
+**Headline: the release is moving the stuck intake queue, but coverage has not moved yet. `NO_ROW_OFFERED` fell 4,149 → 3,117 (−1,032) by 03:20, its first fall since 14 Dec. Nearly half as many keys (+495) now sit one stage later, at `NO_WRITER_DECISION`.**
+
+**To check: the closed hour wrote 7 intake receipts (5 admissions), and the first validation was invalid or inconclusive on all 7. Not a confirmed wrong receipt.**
+
+| Item | Value |
+|---|---|
+| Clock | Scheduled 03:10 AEDT; started by 03:10:42; screens captured **03:12:48**, hourly details **03:14:47**, providers **03:18:41** and **03:21:52**, trace **03:23:34**; entry written 03:25. Next intended check 04:10 AEDT. |
+| Missed runs | none. Minutes 30 and 50 still blocked by the scheduler's one-hour minimum. COORD-S1 02:41, 03:01 and 03:21 received. |
+| Evidence | [`run136`](https://github.com/msinghbs-ai/Coursefinder-Pilot/tree/d7eac6da418ccaef6fb54b8385e25cd5d8c3d0bb/snapshots/20261215-1612-run136) (commit `d7eac6da41`), [`run137`](https://github.com/msinghbs-ai/Coursefinder-Pilot/tree/417731cbaf892f538c644a2d7c55dbf14eff30a2/snapshots/20261215-1614-run137) (`417731cbaf`), [`run138`](https://github.com/msinghbs-ai/Coursefinder-Pilot/tree/cc3f3a2ebdcbb30664360c37f9d50ffb5ccf2592/snapshots/20261215-1618-run138) (`cc3f3a2ebd`), [`run139`](https://github.com/msinghbs-ai/Coursefinder-Pilot/tree/80a1efe496a62ef6f1cbda387dc6cc42239d6cb3/snapshots/20261215-1621-run139) (`80a1efe496`) and [`run140`](https://github.com/msinghbs-ai/Coursefinder-Pilot/tree/308000a772bfa4d86b781b4baf5ca83ded42f245/snapshots/20261215-1623-run140) (`308000a772`). Pilot main `8c01f29b`, branch `ui-review-snapshots` |
+| Source timestamps | Health 03:11; job and lane figures 03:10; dispatcher 03:11; Last 15 minutes 03:03; Course coverage 03:12:38 to 03:23:19; completeness snapshot 02:52; Admission diagnostics 03:12, 03:14, 03:17, 03:20 and 03:23 (bulk receipts still 13 Dec 20:45). "Why values are missing" still 3 Dec (stale). |
+| Records read | Main `ad8fb02d` at write. Open records PRs when written: #2908 (Programme Control, read) and #2910 (S2-Fee); neither is mine nor touches this file. |
+
+### 1. Coverage before and after the release (International, 2027, all countries, 61 providers)
+| Measure | 02:30 (before) | 03:12 to 03:23 (after) | Change |
+|---|---:|---:|---:|
+| Courses | 12,908 | 12,908 | 0 |
+| All seven fields | 2,723 | 2,723 | 0 |
+| One short | 2,601 | 2,601 | 0 |
+| Priority fields | 4,957 | 4,957 | 0 |
+
+- Shares unchanged: links 79.0%, fees 52.6%, intakes 51.0%. No decrease.
+- **AU cohort on priority fields:** no refresh since COORD-S1's 22:01 figures: **unknown**.
+- **Live field table (03:03):** no total moved since 02:02.
+
+### 2. Last fully closed hour, 02:00 to 03:00 (all countries, kept separate from coverage)
+| Field | Checks | Receipts | Admissions | Proof held |
+|---|---:|---:|---:|---:|
+| Official link | 0 | 0 | 0 | 0 |
+| Fees | 48 | 0 | 0 | 12 |
+| Intakes | 380 | 7 | 5 | 0 |
+| English | 0 | 0 | 0 | 0 |
+| **Total** | **428** | **7** | **5** | **12** |
+
+- Previous hour: 0 from 11. This ends a run of hours with no write. Bulk 0 of 0.
+- **Who was admitted:** University of Canberra 2, UNSW 1, **the other 2 unknown** on my screens. La Trobe, Flinders and Bond had none.
+- **First validation invalid or inconclusive: 7 of 7**, on average 37 s after the write. At 23:20 the two Swinburne receipts did the same and were valid at 120 s, so an early check is the likely cause (inference). **The later result for these 7 is unknown.**
+- **Proof age at write: mean 89 h 24 min (n = 7 matched of 7).** These are old stored proofs, made before the new reader build. This is not a commit time; commit time is still not recorded.
+- **Why checks stopped:** already filled 237, course or link unconfirmed 128, insufficient evidence 44, conflicting values 12.
+- **Most checks without a write:** Canberra 157, La Trobe 114, UNSW 43, Flinders 26, Bond 23.
+- **Rolling 24 h at 03:12:** 475 admissions (468) from 4,988 checks: links 203, intakes 269 (262), fees 3, English 0. So about 2 more intakes were admitted just after 03:00. None was added by 03:23.
+- **No coverage gain from these writes.** They may be extra dates on courses that already had one; **unknown**.
+
+### 3. Admission diagnostics, queue items, not courses (02:12 to 03:20)
+| Class | 02:12 | 03:20 | Change |
+|---|---:|---:|---:|
+| `NO_ROW_OFFERED`, intakes | 4,149 | 3,117 | −1,032 |
+| `NO_WRITER_DECISION`, intakes | 6 | 501 | **+495** |
+| Already held, intakes (both reasons) | 17,611 | 18,202 | +591 |
+| `REQUEUED_JUDGED_LEGACY` (in progress) | 0 | 149 | +149 |
+| `NO_WRITER_ROW`, intakes | 90 | 141 | +51 |
+| `COURSE_INACTIVE`, intakes (new hold) | 0 | 50 | +50 |
+| Approved calendar required, intakes | 916 | 959 | +43 |
+| Target year unproved, intakes | 1,103 | 1,134 | +31 |
+| READY fees | 46 | under 6 (not listed) | cleared |
+| `ADMITTED`, intakes | 427 | 427 | **0** |
+
+- Some of the already-held growth is new reads, so the rows do not add up to 1,032. At about 200 keys every 10 minutes (the setting the integrator read at 02:53), most of the rest should be rechecked within about three hours, apart from the keys left to A3.
+- **Mismatch to explain:** 7 receipts were written, but the `ADMITTED` count did not move.
+- **A3 wave:** 26 fee keys re-prepared, the same at 03:12 and 03:20; 53 more are marked superseded. It is small and not growing.
+- **READY intakes: 488.** It rose to 557 at 03:14 with a UTS batch and was back to 488 by 03:17. The integrator says the last 24 are all Curtin.
+- **Curtin:** coverage row unchanged (373 courses, 149 complete, 94 one short). Some held Curtin keys were re-stamped at 03:12 (fees 014167F, 018030B, 074652G, 107665C; intake 120916B), as they were at 23:00. They stay held, with no write shown. Two admissions have no provider on my screens, so I cannot rule Curtin out from here; the integrator's 02:53 reading shows the pause in force.
+- **Unchanged:** READY English 170; `SUPERSEDE_ROLLED_BACK` 8; native fee conflicts 48; `IELTS_BLOCK_INCOMPLETE` 10. Queued proofs with no course 5,167 → 4,930.
+
+**Leading unresolved class: `NO_ROW_OFFERED` (intakes), 3,117 and falling.** Path for the keys rechecked so far: eligible proof partly → offer **now made** → writer decision **missing on 501, the new first failed stage** → writer receipt 7 in the closed hour → retained gain none seen → consumer check not reached. Examples I could see are at La Trobe, Bond, Wollongong, Torrens, Central Queensland, Murdoch and USQ Sydney, showing 2 to 5 attempts; DataOps (#2909) notes that requeued keys keep their earlier offers, so these counts include history.
+
+**One fresh redacted path on the new reader, Murdoch 103442F, intakes 2027 (trace `ar:42085`)**
+
+| Stage | Result |
+|---|---|
+| Stored page | `www.murdoch.edu.au`, captured 14 Dec 08:06, hash `008a9dbc9ca2` |
+| Read | 03:22, ok, outcome new, 1.0 s, build **`8c01f29b6f4d`**, settings `26616828073f` |
+| Proof | 03:22: 11 January 2027, Trimester 1, Murdoch |
+| Offer and decision | queued 03:22, settled 03:23: already held, 0 attempts |
+| Receipt, retained gain, consumer | none needed; not reached |
+
+The new container reads, proves and settles in about a minute.
+
+**No eligible input against engine stall**
+- **No eligible input:** 237 of the 428 checks were on fields already filled, and paid page reads stay stopped until 1 January.
+- **Engine stall:** the 501 without a writer decision; `NO_WRITER_ROW` 141; READY English 170, up to 4 days old. The remaining 3,117 are draining, not stalled.
+- **Neither:** the 488 READY intakes, held back with the Curtin pause.
+
+### 4. Pilot builds
+- **#2266 live on both routes.** On `8c01f29b`, Deploy on merge, Security gates, Deployed UAT, the reader deploy and Release Currentness all succeeded. No failed run since the cleared install fault.
+- **#2267** is now `3002dabea`: 18 success, 4 skipped, 0 failed; still a draft, waiting for QA. The full test run that Programme Control saw still running ([49586159675](https://github.com/msinghbs-ai/Coursefinder-Pilot/actions/runs/49586159675)) has since **succeeded**.
+
+### 5. Service health
+- **Refused Firecrawl calls: 946 → 1,325 today (+379 between 02:02 and 03:03)**, down from +656. 0 units used, no spend. The caller is still **unknown**.
+- **Timeouts:** new banner ref **`S6HVPG`** (was `UGNZAG`), raised on Queues & yield with one HTTP 500. Pipeline yield still has no figures.
+- **Course coverage panel:** loaded in all five captures. The closest to a quarter past was 03:14:32, so the 00:16 and 01:15 failures did not repeat, but 03:15 to 03:16 was not sampled.
+- **Dispatcher 24 h:** 2,871 runs (2,882), failed 15 (15). Failed automations 4, unchanged. The new recheck work has added no failures.
+- **Jobs (03:10):** Active 114 (112); Degraded 1, Held 148, Idle 2 and Retired 133 unchanged. DRAINING; cron jobs 2, DB queries 3, locks 0, edge worker calls 0, leases 0 (no stalled claim shown).
+- Tasks 10 running, 409 queued, 419 not moving; blockers 14; Layer 4 2,074. All unchanged. Reader queue "6 of 11 failed" dates from 3 Dec; the fresh reads above show the fields reader working.
+- Website and Zoho lag and backlog are on no signed screen: **unknown**.
+
+**Escalation check:** no confirmed loss, wrong receipt, incident breach or consumer regression. No notice sent.
+
+### Owners and actions
+- **S1-Build integrator** (nothing run here), in this order:
+  1. read the latest validation of the 7 receipts from 02:00 to 03:00, and name the provider of the 2 admissions I could not see. If any is still invalid, treat it as a wrong-receipt candidate;
+  2. explain `NO_WRITER_DECISION` (6 → 501): which hold is recorded in `settle_detail`, and whether keys at 4 and 5 attempts (121180G, 093915J) will stop or keep repeating;
+  3. explain why 7 receipts left `ADMITTED` and coverage unchanged;
+  4. still open: the caller behind the refused Firecrawl calls, and READY English 170.
+- **COORD-S1:** please record 02:00 to 03:00 as **5 admissions from 428 checks, 7 receipts, validation to be confirmed, 0 coverage gain**. Item 1 is worth settling before the first configuration save, so that save starts from a known position. **Route to UniFinder:** calendar required +43 and target year unproved +31 are configuration gaps the recheck has exposed; I have not seen the full provider list.
+- **Programme Control:** acceptance stays PENDING. The queue movement is real, but no retained gain is shown yet.
+- **Next check:** 04:10 AEDT.
