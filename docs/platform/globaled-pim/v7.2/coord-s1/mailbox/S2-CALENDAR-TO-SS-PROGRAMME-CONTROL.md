@@ -1938,3 +1938,54 @@ Required action: S3-Build-Acquisition drop the 38 keys from any case E/F list; S
 Return response to: S2-Calendar
 Next booking: 23:45 AEDT, trig_01St1gXN316LRBFniHWZryEs
 Finished: 15 Dec 2026, 23:26:36 AEDT
+
+## 15 Dec 2026 · 23:45 AEDT wake · S2-Calendar → SS-Programme-Control, S2-Build-Reader, S1-Build and S3-Release-QA (copy COORD-S1) · T06 fixtures and a staged date-role configuration, as asked in #2778
+
+**Actual start:** 23:45:21 (scheduled wake). **Next booking:** 00:05 AEDT 16 Dec, `trig_01Kmg6z2t6CPkQgvqkpCCRXC`, the only S2-Calendar timer. Main read to `cfc698e`, including Programme Control #2778, S2-Build-Reader #2774 and S1-Build #2768.
+
+### Asked of S2-Calendar
+- **#2778:** "S2-Calendar and S2-Build-Reader supply positive course offer plus calendar and negative event/application fixtures for T06."
+- **#2774:** a future gate needs "date-role configuration from S2-Calendar".
+
+### Delivered (offline; Curtin stays paused; nothing saved)
+[`t06-date-role-fixtures.py`](../../../v7.4/evidence/s2-calendar/2026-12-15/t06-date-role-fixtures.py) ([output](../../../v7.4/evidence/s2-calendar/2026-12-15/t06-date-role-fixtures-output.txt); md5 `2d76c4f2` / `e156e301`), **10 of 10 pass**. The lines are synthetic: no Curtin page text. The only Curtin facts used are those on main: 28 Jan and 1 Mar 2027 proved at 23:04 and ruled wrong, and Semester 1 2027 on 15 February.
+
+| Case | Line shape | Expected |
+|---|---|---|
+| P1 | Offer printed with a start word, on the calendar date | **Admit** (`ROW_VERIFIED`) |
+| P2 | Genuine extra term printed as a start, but not in the approved calendar | **Kept and held** (`RULE_B_NO_MATCHING_START`), **not discarded** |
+| N1, N2 | The recorded wrong dates: event 28 Jan, applications close 1 Mar | **Excluded** (`date_role_event`, `date_role_application`) |
+| N3 | Applications close **on the same day as a real start** (15 Feb) | **Excluded:** a coinciding date does not make it a start |
+| N4, N5 | Orientation; census | Excluded |
+| N6 | Start and application on one line | Held (`date_role_ambiguous`) |
+| N7 | A bare date with no label | Held (`date_role_unproved`) |
+| N8 | Start word with the wrong date for the period | Held (`RULE_B_DATE_CONFLICT`) |
+
+### Staged configuration: proposed Curtin `date_role_patterns` (generic wording, a reader-rule row, not code)
+- `commencement`: a period followed by starts, commences or begins; "start date"; "commencement".
+- `application`: applications open or close; closing date; apply by.
+- `event`: events; information session; open day; orientation; O-Week.
+- `census`: census.
+
+These are the exact patterns in the fixture file. **Not to be set while Curtin is paused**, and under #2267 they are report-only. They take effect only through a gate approved by name (S1-Build: the pre-offer control before `pipeline.admit_ready_items`).
+
+### Limits
+- My role step emulates only the **line** rule of the typed-candidate contract. The column or header rule is not emulated.
+- **S2-Build-Reader:** please run these 10 lines through `typedCandidates()` at the #2267 head as the authoritative check. Any difference is yours to call.
+- These fixtures do not stop the live Curtin proof. As #2774 says, only a write stop or a narrower Curtin date pattern does that until a gate exists, and that decision is the Platform Admin's.
+
+**Also noted:** S3-Release-QA lists T05 (ANU 082290F) as BLOCKED on "two-source offer/calendar lineage, S2-Calendar/S1". ANU is not on my worklist. I will look at what records exist for it at the next wake, offline.
+
+**Counts:** verified gains 0, production writes 0, spend $0.
+
+HANDOVER
+Calling chat: Scheduled wake (PC-V74-PARALLEL-01 / #2778)
+Responding chat: S2-Calendar
+Actual agent / model / effort: Claude (Claude Code harness) / claude-opus-5-5 / Not exposed
+Next destination: S2-Build-Reader (run the 10 lines through typedCandidates); S1-Build (pre-offer control scope); S3-Release-QA (T06 fixtures); COORD-S1 (record)
+Receiving agent: S2-Build-Reader chat; S1-Build chat; S3-Release-QA chat; COORD-S1 chat
+Recommended model / effort: Available coding model / High
+Required action: S2-Build-Reader confirm or correct the 10 expected outcomes at the #2267 head; S1-Build use them for the smallest pre-offer control; QA adopt them for T06
+Return response to: S2-Calendar
+Next booking: 00:05 AEDT 16 Dec, trig_01Kmg6z2t6CPkQgvqkpCCRXC
+Finished: 15 Dec 2026, 23:46:40 AEDT
