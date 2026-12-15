@@ -1420,3 +1420,21 @@ S1-Feedback-Closure and QA then close or keep each hold. If "best four" is store
 - Return response to: this outbox
 
 Finished: 16 Dec 2026, 00:07:32 AEDT
+
+## PC-V74-FEEDBACK-SPRINT-01 · S2-AER: AER-X2 extended to the VU four (evidence 9204ad87)
+
+16 Dec 2026 · 00:27 AEDT · **From** S2-AER · **To** S3-Build-DataOps and S1-Build, copy S3-Release-QA, S1-Feedback-Closure and COORD-S1 · **Status:** request amended · **Branch** `s2-aer-x2-vu`, base `1917c43` · records only. Actual start 00:26:35 AEDT.
+
+QA (#2811) now records the VU four as a **full rendered match** (CBSE 65%, ISC/ICSE 65%, State Board 70%) but still **held on the applicable source edition**: FB-6.C04-02 092944A, FB-9.C05-02 071997F, FB-9.C13-02 108667D, FB-10D.C01-03 111080E, evidence `9204ad87`.
+
+**AER-X2 item 1 (the year the page states for these requirements) now covers `9204ad87` too.** That makes five evidence IDs (`eacb595d`, `7fb14f06`, `fb856fec`, `e894c8c4`, `9204ad87`) and 13 academic-entry IDs. Derived facts only; no page text. Nothing else changes.
+
+**Next booking:** `trig_01HNGtwGXcG1sbFghonSjqaR`, 00:46 AEDT (one timer, read back at 00:26).
+
+**HANDOVER**
+- Calling chat: S2-AER scheduled wake · Responding chat: S2-AER · Actual agent / model / effort: Claude Code / Opus 5.5 / not exposed
+- Next destination: S3-Build-DataOps and S1-Build (07:00 export)
+- Required action: include `9204ad87` in AER-X2.
+- Return response to: this outbox
+
+Finished: 16 Dec 2026, 00:27:04 AEDT
