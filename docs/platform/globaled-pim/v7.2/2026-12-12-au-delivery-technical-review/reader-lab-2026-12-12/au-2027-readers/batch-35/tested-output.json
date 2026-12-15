@@ -1,0 +1,40 @@
+{
+  "provider_id": "f34fae5e-b5b9-4c82-a6ca-44bf0803020e",
+  "provider": "Charles Sturt University",
+  "reporting_year": 2027,
+  "proof_limit": 30,
+  "replay_count": 2,
+  "replays_identical": true,
+  "proof_counts": {
+    "ROW_VERIFIED": 14,
+    "LAYER4_PENDING": 5,
+    "LINK_OLD_YEAR": 4,
+    "IDENTITY_UNPROVED": 5,
+    "LINK_NOT_COURSE_PAGE": 2
+  },
+  "positive_positions": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14],
+  "positive_course_codes": ["119188F", "057781F", "016828B", "074611E", "119187G", "025512C", "103016B", "120702E", "022012C", "0101018", "036176A", "107935H", "068972G", "107740H"],
+  "positive_kind": "rebind",
+  "cohort_sha256_by_result": {
+    "ROW_VERIFIED": "5e32719e8c4ead33be272fb74d41b4514105224e4f10d00550ba84b27687404e",
+    "LAYER4_PENDING": "75ff6384257e041a4fc34498eec979e41515cc76210a1e734ba7c9af825d619b",
+    "LINK_OLD_YEAR": "0416e5c9f07837afa4d3f67dc47baee5f031989e1f1e48e20034c681581f5785",
+    "IDENTITY_UNPROVED": "1c7c452020bbc509c3a80dfa4cebbf642c9ee15510c094631ad35d82f83a202a",
+    "LINK_NOT_COURSE_PAGE": "2542337448cfe492efd806ca156d39f69f2f015b48bc556437560e0f8d93a16b"
+  },
+  "guard_results": {
+    "active_cricos_registrations": 14,
+    "active_open_to_international_courses": 14,
+    "blank_course_urls": 9,
+    "matching_active_official_links": 14,
+    "manual_locks": 0,
+    "open_locked_updates": 0,
+    "open_link_layer4_items": 0,
+    "exact_dispositions": 0,
+    "active_overlap_jobs": 0,
+    "job_mapping_qualified": [true, true],
+    "write_stop": null
+  },
+  "writer_invoked": false,
+  "live_mutations": 0
+}

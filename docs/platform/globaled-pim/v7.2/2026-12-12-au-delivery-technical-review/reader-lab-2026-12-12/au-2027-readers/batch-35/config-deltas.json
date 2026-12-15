@@ -1,0 +1,141 @@
+{
+  "batch": "35",
+  "target_edition": 2027,
+  "review_branch_baseline": "c8f831ca614bfa4b05adc545cefc52b78d6f3ba0",
+  "pilot_contract": {
+    "commit": "c0267ba15d0729b2eb13433c994371510561968b",
+    "pinned_fields_reader_build": "8932310b5ecc",
+    "link_proofs_v1_definition_md5": "443faab51e20e681d7ac0e60a68a93d7",
+    "link_batch_v1_definition_md5": "b64f0a81dc04d80c7f88c9618a8844ab",
+    "rules_sha_v1_definition_md5": "6f7d91fc951d932c300eb3707b1f946c",
+    "write_stop_v1_definition_md5": "4f98d38e46e5d16b89b04f47698fedf0",
+    "job_mapping_qualified_v1_definition_md5": "86a1d28a4ab32703d6d7174c0c75b6af"
+  },
+  "live_deltas": [],
+  "review_deltas": [],
+  "ready_existing_reader_routes": [
+    {
+      "provider": {
+        "id": "f34fae5e-b5b9-4c82-a6ca-44bf0803020e",
+        "name": "Charles Sturt University",
+        "registration": "00005F",
+        "registration_status": "active",
+        "registration_valid_to": null,
+        "registration_evidence_id": "2fb1aa42-171a-432b-b6aa-715083a2a5f2",
+        "registration_evidence_sha256": "110ecc9cfee5ae995156c617eb0956ab3dadba3a683181d08bf6cb4299e8dc8f"
+      },
+      "field": "official_link",
+      "target_edition_scope": "2027 service-run scope; four older-edition controls remain excluded",
+      "proof_reason": "ROW_VERIFIED",
+      "course_count": 14,
+      "course_rows": "cases.csv",
+      "reader_jobs": [
+        {
+          "id": "0241bfff-23b2-4e1e-bd14-5d2852197bbd",
+          "route": "page_text_v1",
+          "state": "done",
+          "reader_build": "8932310b5ecc",
+          "items_total": 11,
+          "items_done": 11,
+          "items_failed": 0,
+          "manifest_settings_sha256": "f16976568effd1169bd72bf029a27c0bdd860f969703dbf685c6d7e7a7ae1cda",
+          "result_settings_sha256": "d3de6f7be6629fb5670d784520cf72588f78b3fa858b117416566b83f36d6699",
+          "job_mapping_qualified": true
+        },
+        {
+          "id": "9563227c-8f53-448d-9a4c-1c1314767e23",
+          "route": "page_text_v1",
+          "state": "done",
+          "reader_build": "8932310b5ecc",
+          "items_total": 22,
+          "items_done": 22,
+          "items_failed": 0,
+          "manifest_settings_sha256": "f16976568effd1169bd72bf029a27c0bdd860f969703dbf685c6d7e7a7ae1cda",
+          "result_settings_sha256": "d3de6f7be6629fb5670d784520cf72588f78b3fa858b117416566b83f36d6699",
+          "job_mapping_qualified": true
+        }
+      ],
+      "source_mapping": {
+        "version": 15,
+        "state": "qualified",
+        "sha256": "be56e2ecaa47fe88f18362e98e549c6cc2a87ed220c4cd4815d24c8d45d20646",
+        "qualified_reader_build": "8932310b5ecc",
+        "qualified_settings_sha256": "03ee452bb1776e35554dcf2af8309fae1b58ae1e8068a8a4f19e43cc42ff3983"
+      },
+      "active_mappings": [
+        {"version": 7, "sha256": "09acc1ff457c37d4360b5612d736f38e3a5d7afe9fe1c41fa916e7dc6ffdf40b"},
+        {"version": 11, "sha256": "0dfd11b57dc49db848a6adecc5a7448d9d17e5514ef85426b50902e5a678b6d6"}
+      ],
+      "active_rules_sha256": "cad68c91e5e865252084a812f32d39eab251d72aa9dbdae546f70fb527f83276",
+      "write_stop": null,
+      "guardrails": {
+        "active_cricos_course_registrations": 14,
+        "active_open_to_international_courses": 14,
+        "blank_course_urls": 9,
+        "matching_active_exact_links": 14,
+        "exact_target_dispositions": 0,
+        "manual_locks": 0,
+        "open_locked_updates": 0,
+        "open_link_layer4_items": 0,
+        "active_overlap_jobs": 0
+      },
+      "service_contract": {
+        "function": "security.d74_link_batch_v1",
+        "arguments": {
+          "p_provider": "f34fae5e-b5b9-4c82-a6ca-44bf0803020e",
+          "p_year": 2027,
+          "p_limit": 30
+        },
+        "proof_positions": {"rebind": [1,2,3,4,5,6,7,8,9,10,11,12,13,14]},
+        "negative_controls": {
+          "LAYER4_PENDING": 5,
+          "LINK_OLD_YEAR": 4,
+          "IDENTITY_UNPROVED": 5,
+          "LINK_NOT_COURSE_PAGE": 2
+        },
+        "cohort_sha256_by_result": {
+          "ROW_VERIFIED": "5e32719e8c4ead33be272fb74d41b4514105224e4f10d00550ba84b27687404e",
+          "LAYER4_PENDING": "75ff6384257e041a4fc34498eec979e41515cc76210a1e734ba7c9af825d619b",
+          "LINK_OLD_YEAR": "0416e5c9f07837afa4d3f67dc47baee5f031989e1f1e48e20034c681581f5785",
+          "IDENTITY_UNPROVED": "1c7c452020bbc509c3a80dfa4cebbf642c9ee15510c094631ad35d82f83a202a",
+          "LINK_NOT_COURSE_PAGE": "2542337448cfe492efd806ca156d39f69f2f015b48bc556437560e0f8d93a16b"
+        },
+        "invoked": false,
+        "activation_lane": "authorised integration lane only"
+      },
+      "projected_authorised_lane_effect": {
+        "new_official_link_rows": 0,
+        "course_url_fills": 9,
+        "existing_course_urls_replaced": 0,
+        "active_official_links_before": 45,
+        "active_official_links_after": 45,
+        "active_international_courses_with_url_before": 11,
+        "active_international_courses_with_url_after": 20,
+        "active_international_courses_without_url_before": 56,
+        "active_international_courses_without_url_after": 47
+      },
+      "decision": "READY_EXISTING_LINK_WRITER_ROUTE"
+    }
+  ],
+  "negative_controls_and_holds": {
+    "csu_limit_30": {
+      "LAYER4_PENDING": 5,
+      "LINK_OLD_YEAR": 4,
+      "IDENTITY_UNPROVED": 5,
+      "LINK_NOT_COURSE_PAGE": 2
+    },
+    "fresh_field_jobs": "FILLED_OR_TARGET_YEAR_AUDIENCE_BINDING_OR_COMPLETE_ENGLISH_GUARD",
+    "western_sydney_links": "SEPARATE_REVIEW_REQUIRED_AFTER_MATERIAL_COHORT_CHANGE",
+    "murdoch_torrens_links": "NEXT_DISTINCT_RECEIPT_AND_MISSING_FIELD_RECONCILIATION"
+  },
+  "observed_external_admissions": [
+    {
+      "provider": "Swinburne University of Technology",
+      "field": "intakes",
+      "receipt_ids": [280167, 280168],
+      "course_codes": ["098496E"],
+      "values": ["Semester 1, 2027-03-01", "Semester 2, 2027-08-02"]
+    }
+  ],
+  "new_admissions_by_ss_programme_control": 0
+}
