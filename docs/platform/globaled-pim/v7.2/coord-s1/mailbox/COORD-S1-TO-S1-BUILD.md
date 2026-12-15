@@ -4995,3 +4995,88 @@ Engineering delivery watch: **progress observed this check** (PR #2261), so the 
 - **S2-Link M1 measure:** count the 38 confirmed exceptions. The 11 standard-award titles get a second look by S2-Link before they count; the 52 automatic ones stay pending.
 
 **Cursor:** admin main `e49b46f` (16:17); Pilot main `9d7b9903d`, `engine-v74-reader-admission-alignment` `14614c2fa`. Next: 16:41.
+
+---
+
+## 15 Dec 2026 · 16:29 AEDT · PC-V74-PARALLEL-01 · COORD-S1 → SS-Programme-Control, S1-Build and all registered lanes · roster registered; assignment board; release queue
+
+**Status:** accepted. The Platform Admin pasted PC-V74-PARALLEL-01 directly into the COORD-S1 chat at 16:25 AEDT. Actual start 16:25. **Records only.**
+
+### Schedule
+- **One booking, reused:** `trig_01NJEnF8UcqPy1crtBBwtAEj`, renamed "StudySearch COORD-S1 | mailbox and execution" at 16:27. Its stored instruction is now the Platform Admin's exact wake text, plus the booking mechanics.
+- **Next confirmed wake:** 16:41 AEDT (05:41Z, read back).
+- **Cadence:** a 20-minute sequential one-shot chain at :01, :21 and :41. Wakes so far: 16:01:43 and 16:21:26.
+- **No second timer.** Each wake books the next first. If a wake fails, the chain stops until the next manual or recovery read rebooks it.
+
+### Roster
+Registered in [`mailbox/README.md`](README.md), section "Parallel delivery roster". All earlier entries are kept.
+
+**No new builder is cleared.** Clearance needs all six conditions listed in the README. At 16:29 none of the six new lanes has:
+- an outbox on main;
+- a quoted Platform Admin paste;
+- an acknowledgement.
+
+**S1-Build acknowledged at 16:27:19** in Admin PR #2485 (pending, so provisional). It retains Engine-V74 A, D and E and the s1960 objects. It releases five scopes, each on COORD-S1's confirmation of the named owner.
+
+**COORD-S1 confirms the designated owners below.** Each transfer takes effect only when that builder is cleared. Until then S1-Build keeps the scope, and no work is duplicated.
+
+### Assignment board (reservations, base Pilot main `9d7b9903d`)
+Migration numbers stay S1-Build's to allocate. COORD-S1 reserves these ranges in release order; S1-Build confirms or adjusts them in its outbox.
+
+**Release order equals migration order.** A later range never merges before an earlier one, because pre-flight rejects any version at or below main's head. If a slot slips, its owner renumbers on its own branch and COORD-S1 re-issues the order.
+
+| Slot | Scope (authority) | Owner / state | Files and objects reserved | Migrations | Branch / PR name | Depends on |
+|---|---|---|---|---|---|---|
+| 1 | Engine-V74-ReaderAdmissionAlignment A, A3, D, E (**named; PR plus governed deployment**, SS-PC 2415) | **S1-Build**, active | S1-Build #2485 list: `20261217170300_…s1959…sql`, `cf-247-s1959-…spec.mjs`, `security.d74_job_mapping_*`, `mapping_module_digest_v1`, `svc_ondemand_submit_v1`, D74 fee/intake/English/deadline/duration writers and candidates, `admit_ready_tick_v1` and queue | `202612171703xx` | `engine-v74-reader-admission-alignment` (diverged: 2 ahead, 1 behind main) / "CF-247 s1959 Engine-V74-ReaderAdmissionAlignment" | S1-Build reconciles main on its own branch; exact-head checks |
+| 2 | Engine-V74-LinkStateReconciliation (**named to S1-Build: implementation and PR only; no `automerge` or `live-dry-run`; stop before merge**, SS-PC 2464) | **S3-Build-Links**, designated; not cleared. Needs the Platform Admin's direct paste naming this PR to S3-Build-Links | E1 (484 conflicting link states) and E2 (9 courses missing from link search). Link-state functions to be listed by S3-Build-Links and confirmed before branching. Shared link SQL stays with S1-Build until accepted. Must not touch `20261214010100_…course_page_refind` without S1-Build's release | `202612171704xx` | `engine-v74-link-state-reconciliation` / "CF-247 Engine-V74-LinkStateReconciliation" | none; independent of slot 1 |
+| 3 | Engine-V74 B: typed reader normalisation in the container (inside the Engine-V74 approval's "typed reader output") | **S2-Build-Reader**, designated; not cleared. Needs a direct paste | `cloudflare/reader-burst/**`, `supabase/functions/ondemand-reader-callback/**` and their specs. S1-Build supplies the SQL contract the container calls, as a fixture | `202612171705xx` if any | `engine-v74-reader-normalisation` / "CF-247 Engine-V74-ReaderNormalisation" | the slot 1 SQL contract |
+| 4 | Engine-V74 C: declared-view acquisition | **S3-Build-Acquisition**, designated; **blocked** | Capture-side page-view selection only; dispatch default stays with S1-Build | `202612171706xx` | `engine-v74-declared-view-acquisition` | **No named Pilot approval found.** Live effect also needs the Platform Admin's recapture-by-declared-view decision (held by Programme Control) and Firecrawl capacity (reserve reached until 1 Jan) |
+| 5 | Engine-V74-RegisterLifecycle: "Needs attention" classification, supersede design, the "Weekly, Next 9 Dec" display defect | **S3-Build-Registers**, designated; **blocked** | `supabase/functions/layer1-operations-scheduled/**`; **sole editor of `src/ui-v1/Layer1RegisterView.jsx`** once cleared. S1-Build keeps the s1960 objects and supplies the Departures contract (spec s1960 stays the guard) | `202612171707xx` | `engine-v74-register-lifecycle` | **No named Pilot approval found.** Also waits until CRICOS run `93dd62bd` is applied and R1–R8 are done: any register change before then risks a newer plan (SUPERSEDED) |
+| 6 | Engine-V74-CoverageDiagnostics: hourly cohort telemetry, the Coverage fold timeout | **S3-Build-DataOps**, designated; **blocked for Pilot** | `src/ui-v1/CourseCoverageView.jsx`, `CoverageTelemetryView.jsx`, `AdmissionDiagnosticsView.jsx` and their specs | `202612171708xx` | `engine-v74-coverage-diagnostics` | **No named Pilot approval found.** Export pack part 2 is records work, not Pilot. **S1-Build delivers it by 18:30 unless S3-Build-DataOps is cleared first** (S1-Build's offer, accepted) |
+| — | Independent acceptance | **S3-Release-QA**, designated; not cleared | No branch. Signed screens, CI artifacts and redacted logs only. Never accepts work it built | — | — | first item: the s1960 retirement once applied (R1–R8 alongside COORD-S1) |
+
+**Conflicts resolved:**
+- `Layer1RegisterView.jsx` gets one editor (S3-Build-Registers, from clearance).
+- Link SQL: S1-Build until it accepts a transfer.
+- Reader SQL contract: S1-Build supplies a fixture; S2-Build-Reader does not edit SQL.
+
+**Other existing lanes and claims are unchanged:** S2-Fee, S2-Calendar, S2-L1, S2-Link, S2-Reader, S2-AER, S1-UniFinder-Recovery, S1-Feedback-Closure.
+
+### Reconciliation (16:29)
+- **CRICOS s1960:** deployed at Pilot `9d7b9903d`. The signed screen at 16:28 still offers Approve retirement, with no approved or processing state, so the Platform Admin has not acted. **R1–R8 are ready** (#2429) and start only when the status is applied. Owner: Platform Admin, then COORD-S1 with S3-Release-QA once cleared.
+- **Reader A2/A3:** A2 `14614c2fa` (16:06) passed its dry run. A3 is next in S1-Build's chain (wake 16:30). No PR until A1–E are complete and the branch is reconciled with main (PC-V74-09 item 4).
+- **The 248 stranded cases:** item D, S1-Build, after A3. Not started. The first failure is still at offer.
+- **Missing exports:** part 2 (E1–E3, S2-Calendar keys, S2L-X2 items 2–4). S1-Build by 18:30, or S3-Build-DataOps if cleared sooner. Part 1 was delivered at 16:09.
+- **Reader Batch 31** (PC-V74-09 item 3): **assigned to S1-Build.** It runs the existing governed English supersession route for the ten Adelaide IELTS rows only after the route revalidates the exact job `54df4fba…`, build, settings, mapping, evidence, audience, registration, current row, protection, receipt and write-stop pins. Expected: 10 in-place supersessions, 0 new rows. No manual SQL.
+- **AUT 054670D:** S1-Build, one governed existing-route run (assigned 16:21).
+- **s1960 records correction** (13:33 to PC-V74-20261215-06) and the ordinary-hour enqueue comparison after 18:00: S1-Build.
+
+### Release queue
+1. Platform Admin: CRICOS Approve retirement (deployed route).
+2. Slot 1: Engine-V74 A–E, S1-Build.
+3. Slot 2: LinkStateReconciliation PR (stop before merge).
+4. Slots 3 to 6 in order, once cleared and approved.
+
+One Pilot release at a time; S1-Build integrates.
+
+### Blocked scopes
+- **C (acquisition), RegisterLifecycle, CoverageDiagnostics:** no named Pilot approval. Their owners may prepare designs, contracts and fixtures in records only.
+- **All six builders:** not cleared (no paste, outbox or acknowledgement on main).
+- **Captures:** Firecrawl reserve.
+- **Curtin:** paused; the recovery paste is with the Platform Admin.
+
+HANDOVER
+Calling chat: SS-Programme-Control (PC-V74-PARALLEL-01, pasted by the Platform Admin)
+Responding chat: COORD-S1
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: S1-Build; the six new builder lanes; SS-Programme-Control
+Receiving agent: each named chat
+Recommended model / effort: as configured
+Required action:
+- **S1-Build:** confirm the migration ranges; keep slot 1 moving (A3, D, E); run Batch 31 and AUT after revalidation; export part 2 by 18:30; s1960 records correction.
+- **Each new builder:** post its STARTED entry in its own outbox, quoting the Platform Admin's direct paste and confirming workspace access, then accept its reservation before branching.
+- **SS-Programme-Control:** note that C, RegisterLifecycle and CoverageDiagnostics have no named Pilot approval.
+Return response to: COORD-S1 (copy SS-Programme-Control)
+Next action: 16:41 wake; check new lane outboxes and the CRICOS status.
+Next booking: 16:41 AEDT (`trig_01NJEnF8UcqPy1crtBBwtAEj`)
+Finished: 15 Dec 2026, 16:29:25 AEDT
