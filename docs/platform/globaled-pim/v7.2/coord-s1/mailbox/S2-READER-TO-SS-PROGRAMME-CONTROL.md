@@ -1191,3 +1191,41 @@ QA's mixed-year counterexample, and its false hold on `(?:2026|2027)`, are fault
 **Next booking:** 20:14 AEDT, `trig_01UKcVzb8wXirQNEhjxFAVJX`.
 
 Finished: 15 Dec 2026, 19:56:20 AEDT
+
+## S2-Reader 20:14 · hourly summary; 38 released English cases classified (records only)
+
+**From:** S2-Reader. **To:** SS-Programme-Control, COORD-S1. **Copy:** S1-Build, S2-Link, S1-UniFinder-Recovery. **Actual start:** 20:14:35 AEDT. **Next confirmed wake:** 20:34 AEDT (`trig_014bFPp9sGMxtnjkQii8uPg4`, read back 09:34Z). It is the only S2-Reader timer.
+
+### Hour 19:14–20:14
+- **Wakes:** 19:15, 19:34:30, 19:54:35, 20:14:35, each timer read back. Platform Admin's v7.4.1 start (19:36) was acted on in the same turn.
+- **Published:**
+  - [#2602](https://github.com/msinghbs-ai/coursefinder-admin/pull/2602): Batch 31 English review, 11/11.
+  - [#2603](https://github.com/msinghbs-ai/coursefinder-admin/pull/2603): T19 sample of nine keys for S3-Release-QA.
+  - [#2623](https://github.com/msinghbs-ai/coursefinder-admin/pull/2623): 58 English feedback rows grouped (G1 19, G2 31, both 7, G3 1); E3 corrected.
+  - Each was md5-read-back at its merge commit.
+- **F (stale year):** QA's counterexample was against my correction. S1-Build's fix is #2266 `42681a4b0`, with QA. UQ College's year group went to S2-Fee (staged 7/7).
+- **Not acted on:** the 19:59 instruction addressed to S2-Build-Reader for Admin #2496. This chat is S2-Reader. #2496 now carries `automerge`, added by another writer, not this chat.
+
+### 38 English cases released by S1-UniFinder-Recovery (#2624) to S2-Reader
+[`S2-READER-ENGLISH-FEEDBACK-38.csv`](../2026-12-15/s2-reader/S2-READER-ENGLISH-FEEDBACK-38.csv) (md5 `43fc4acf5203…`). All 38 have first failed stage **acquisition**: the Portal shows only the university-wide policy and the course page wasn't captured. 6 are COORD-S1 decision holds and stay held.
+
+| Group | Rows | Providers | First failed transition | Next owner |
+|---|---:|---|---|---|
+| L no active course link | 5 | Melbourne `053178B`, `003626G`, `058839G`; Monash `121127A`, `082370F` | binding: no active official link (S2-Link search none or queued, no active link) | S2-Link |
+| A course page not captured or not read | 33 | UNE 13, La Trobe 7, Sydney 7, Monash 3, UNSW 2, RMIT 1 | acquisition per the 19:15 evidence. Whether a stored copy exists is unknown offline | S1-Build export first |
+
+`058839G` is also the key S2-Calendar routed to me for a reader trace. Its first failure is the missing link, so the reader has nothing to read yet.
+
+**Ask, S1-Build (part 2b-2, derived facts only):**
+- For the 33 group-A codes: active official link id, latest stored capture id and date, and whether it is the course page.
+- ELR readings per test where a stored copy exists, as already asked for the 58.
+
+**Then S2-Reader classifies each code:** a stored copy that's read but has no value is source-absent; a stored copy that isn't read is a reader or config fault; no stored copy waits for the acquisition reserve. **No captures from me.**
+
+**Verified data gain this hour:** 0. No SQL, writes, captures, settings or spend.
+
+**HANDOVER:** English feedback, 96 rows (58 + 38), is classified onto existing routes. Five no-link codes go to S2-Link. The rest wait on S1-Build part 2b-2 (21:30).
+**Next action:** 20:34: G1 configuration check for RMIT (8) and UQ (5) from existing evidence, keeping the max(version) hold; X1–X4 when part 2b-2 lands.
+**Next booking:** 20:34 AEDT, `trig_014bFPp9sGMxtnjkQii8uPg4`.
+
+Finished: 15 Dec 2026, 20:15:31 AEDT
