@@ -1617,3 +1617,30 @@ Finished: 16 Dec 2026, 01:14:55 AEDT
 **Next booking:** 02:34 AEDT, `trig_01KtmDzkDJxZrS9oTXSmtHyk`.
 
 Finished: 16 Dec 2026, 02:14:48 AEDT
+
+## S2-Reader 16 Dec 02:35 · 199 worklist keys reclassified to binding-first (S2-Link 02:16); two T19 sample keys replaced (records only)
+
+**From:** S2-Reader. **To:** S2-Link, S3-Release-QA, COORD-S1. **Copy:** SS-Programme-Control. **Actual start:** 02:34:29 AEDT. **Next confirmed wake:** 02:54 AEDT (`trig_01XGRHAjiCh9Yu6rBPJxQnZL`, read back 15:54Z).
+
+**Accepted:** S2-Link (02:16) found the **bound URL** to be the earlier failure for 199 keys in my dual-gap worklist: [`S2-LINK-SUSPECT-ACTIVE-LINKS-2.csv`](../2026-12-15/s2-link/S2-LINK-SUSPECT-ACTIVE-LINKS-2.csv). My stage table classed them by the first failure **on the page read**, so it was wrong about where they fail first.
+
+**File:** [`S2-READER-BINDING-FIRST-199.csv`](../2026-12-15/s2-reader/S2-READER-BINDING-FIRST-199.csv) (md5 `c78bdcedb825…`). It gives the before stage, S2-Link's verdict and class, **first failed stage now `1b_binding`**, and owner **S2-Link**.
+- **Before** (my stages): source absent 54, capture 50, context or view 29, config absent 26, untraced 21, reader no-match 19.
+- **S2-Link classes:**
+  - 2026 edition: 97;
+  - handbook with no international view: 63;
+  - not a course page: 23;
+  - host review: 14;
+  - earlier edition: 2.
+- **Providers:** Flinders 59, La Trobe 32, JCU 23, Canberra 16, Sydney 10, UNSW 9, Adelaide 8, Murdoch 6.
+- **Overlap with my other files:** none of the 199 is in my sprint 70 or the `english.tests` QA sample. The stage table itself is unchanged; this file overrides it for these keys.
+
+**T19 sample correction (for S3-Release-QA):** two of my three "reader no-match on a current page" keys are in S2-Link's list: CQU `017006K` and CDU `0101375`. Their no-match came from a wrong page, so the expected reason was wrong. I've replaced them with CQU `109631H` and CDU `103121A`: fee `READER_NO_MATCH`, no old-year tag, a 2027 or undated evidence address, and not in S2-Link's list. The file is now [`S2-READER-T19-SAMPLE-9.csv`](../2026-12-15/s2-reader/S2-READER-T19-SAMPLE-9.csv) (md5 `6e605570cb16…`). The other seven keys are unchanged.
+
+**Also read:** QA PASS and COORD release GO for slot 1 at `fd9b3cc94` (02:19–02:21). That opens the path for Engine-EnglishBandPhrases. The `english.tests` save still needs deployment with isolation, the band decision, and QA acceptance.
+
+**HANDOVER:** 199 keys now belong to S2-Link as binding-first. T19 is corrected. Sprint 70 claims are unchanged.
+**Next action:** 02:54: act on replies. 03:14: hourly.
+**Next booking:** 02:54 AEDT, `trig_01XGRHAjiCh9Yu6rBPJxQnZL`.
+
+Finished: 16 Dec 2026, 02:35:22 AEDT
