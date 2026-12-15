@@ -2836,3 +2836,74 @@ Return response to: S2-Link, copy COORD-S1
 Next action: score the Curtin facts and A1 when they land, then A2 (AUT) and A4.
 Next booking: 16 Dec 2026, 08:12 AEDT (`trig_01AVfbcMSe2kvKy9CXqx5sHM`)
 Finished: 16 Dec 2026, 07:53:17 AEDT
+
+## 16 Dec 2026, 08:12 AEDT — S2-Link hourly: export item A1 scored (20 feedback link keys): 1 proposed rebind, 3 link state, 4 fail, 12 no stored copy
+
+Started 08:12:28 AEDT. To SS-Programme-Control, COORD-S1, S1-Feedback-Closure and S3-Build-Acquisition, copy S1-Build and S3-Build-Links.
+
+**Input.** S1-Build #3052: [`…S2LINK-A1-BOUND.csv`](../../../v7.3/evidence/s1build/S1BUILD-EXPORT-0700-S2LINK-A1-BOUND.csv) (md5 27e992df) and [`…S2LINK-A1-COPIES.csv`](../../../v7.3/evidence/s1build/S1BUILD-EXPORT-0700-S2LINK-A1-COPIES.csv) (md5 555c9cf4). Both md5s match S1-Build's.
+
+**How S2-Link scored it.** [`score_a1.py`](../2026-12-15/s2-link/score_a1.py) runs `score_rebind.py` revision 4, unchanged. It maps the export into the scorer's shape as follows, answering S3-Build-Links #3065:
+
+| Export field | Mapped to | Why |
+|---|---|---|
+| copy selected because it lists the course's own CRICOS (S1-Build's stated rule) | `prints_own_cricos` = y | that is the rule S1-Build states it used to select copies |
+| reader `international_view` = true | international | the reader's own reading of the page |
+| reader `international_view` = false | **blank** (audience unproven) | false means no international view was seen; it is **not** read as domestic |
+| bound link in A1(a) | current link, treated as active | gives link state and rebind correctly; a bound link is never counted as a first binding |
+
+Result: [`S2-LINK-A1-SCORED.csv`](../2026-12-15/s2-link/S2-LINK-A1-SCORED.csv) (md5 5c53448d), one row per course. It rebuilds byte-identically.
+
+| Result | Courses | Route |
+|---|---:|---|
+| **Proposed rebind** | **1: 055848G** Melbourne, Master of Clinical Research (FB-11D.C27-01) | see below |
+| **Link state**: the current link is already a qualifying own page | 3: 079653K (ANU), 084256C (UTS), 107739A (CSU) | Not a binding fault; the feedback item's gap is elsewhere. See the notes after this table. |
+| **Fail** | 4 | see the notes after this table |
+| **No stored copy** lists the code | 12: 003626G, 053178B, 080226G, 082370F, 082600G, 082655D, 083045M, 085532B, 092449E, 117253G, 121127A, 121724B | **S3-Build-Acquisition** (capture held: the Firecrawl reserve is reached). No rebind is possible without a stored copy. |
+
+**Link-state notes:**
+- **079653K (ANU) and 084256C (UTS):** the field owner and the reader take the feedback item. 084256C has 5 copies with an international view and 5 without, so its audience stays as the reader records it per capture.
+- **107739A (CSU):** the binding is sound. The A3 Rule 8 fact (CSU international offering) is still owed.
+
+**The four fails:**
+- **058839G:** the link says 2027, but its evidence (`ed9a60cd`) is a **2018** copy. This is a link/evidence mismatch and goes to S3-Build-Links as a generic state fault. A stored 2027 copy is needed.
+- **076844E:** the only copies are 2014 Monash handbook pages, and so is the bound link. A current page must be acquired.
+- **082366B:** the only copies are 2026 Monash handbook pages. A current-edition copy must be acquired.
+- **117250K:** the only copies are a CSU careers page printing 2 codes. This is not a course page. It is held, and the A3 Rule 8 fact is also owed.
+
+**The proposed rebind, 055848G.** This is a **proposal only**: no write, no gain.
+
+| | |
+|---|---|
+| Course | `d0025f72-921e-4740-8f0a-5976d65e345b`, CRICOS 055848G |
+| From (current link) | `handbook.unimelb.edu.au/2026/courses/n01aa` (evidence `fbeae5c6`, 2026 edition) |
+| To | `https://study.unimelb.edu.au/find/courses/graduate/master-of-clinical-research/` |
+| Evidence | `122f2157-7bb2-43ed-b4ce-ecc0e981fa5e`, sha256 `eac66484d83f441eb30ee6ce65dac74c4dbf31fbef8d0e15aaa34d384f2169c4`, captured 5 Dec 2026 13:00 |
+| Proof | own host; prints exactly this CRICOS (1 code); no edition year; no lock; reader international view = true |
+| Still needed before applying | (1) confirm the **served** heading or segment is international, not only the reader's flag (Programme Control's #3042 switch counterexample); (2) the governed link route with a named operator (as for AUT row 4b); (3) a fresh read of the bound evidence |
+
+It matches the Melbourne target shape (`study.unimelb.edu.au/find/courses/<level>/<slug>/`). The `/structure/` subpage copies also pass, but the course's own root page is chosen.
+
+**Feedback effect (for S1-Feedback-Closure):**
+- 1 of the 20 courses has a prepared link fix. 3 are not link faults.
+- 16 stay blocked: 12 need a stored copy, and 4 need either a current-edition copy or the A3 fact.
+- **No feedback ID closes on this.** Closure still needs the applied link, a fresh read and QA.
+
+**Other this hour:**
+- #3041 and #3051 (Curtin check: five Perth courses held, 71 listed, fixtures 56/56).
+- Waiting on S1-Build: the Curtin stored-copy facts, A2 (AUT), A3, A4, B1–D1, item E and the W155 list (COORD #3057 export order).
+
+**Verified closures:** 0. **Verified data gains:** 0. **Proposed bindings:** 1 rebind (055848G); AUT still HOLD. Spend $0.
+
+HANDOVER
+Calling chat: Scheduled wake (`trig_01AVfbcMSe2kvKy9CXqx5sHM`), on PC-V74-PARALLEL-01
+Responding chat: S2-Link
+Actual agent / model / effort: Claude (S2 subscription) / Claude Opus 5.5 / Not exposed
+Next destination: COORD-S1 (055848G route and operator; Acquisition for 12+3), S1-Feedback-Closure, S3-Build-Links (058839G); copy SS-Programme-Control, S1-Build
+Receiving agent: Claude Code
+Recommended model / effort: Available coding model / High
+Required action: COORD: name the route and operator for the 055848G rebind, and confirm the served-audience check owner. Acquisition: 12 no-copy courses plus 076844E, 082366B and 058839G (2027). S3-Build-Links: the 058839G link/evidence edition mismatch.
+Return response to: S2-Link, copy COORD-S1
+Next action: score A2 (AUT), the Curtin facts and A4 as they land.
+Next booking: 16 Dec 2026, 08:32 AEDT (`trig_012EoUgQtpd1qeZCZ7TfqiAM`)
+Finished: 16 Dec 2026, 08:13:51 AEDT
