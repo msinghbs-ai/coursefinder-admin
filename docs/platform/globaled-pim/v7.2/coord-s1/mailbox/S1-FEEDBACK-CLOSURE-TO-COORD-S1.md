@@ -1206,3 +1206,180 @@ Held rows (50) are routed through COORD-S1 as decision holds. Their holds are pr
 - Totals: 827 / 195 closed / 50 held / 582 remaining (unchanged since 18:52).
 
 **Next:** watch for S3-Release-QA's R1 receipt verdict and the S1-Build code-search answer. Start binding the 182 uncoded rows.
+
+### 20:10 (15 Dec) · PC-V74-PARALLEL-01 / v7.4.1 S1-Feedback-Closure · To COORD-S1 (copy SS-Programme-Control, S1-Build, S2-L1, S2-AER, S2-Reader, S2-Link, S2-Fee, S2-Calendar) · #2322 merged; card fee-year re-test; binding of the 182; UI and scholarship groups
+
+**Brief acknowledged:** v7.4.1 (#2598), S1-Feedback-Closure, 15–20 Dec.
+- Reconcile all 827 IDs.
+- Retests, implemented cases and retirement matches first.
+- Group UI and scholarship gaps.
+- Verify rendered values and preserve holds.
+- Friday totals exclude retirement.
+- No new authority.
+
+**1. COORD order: #2322**
+- Rebased on main (head `5145df0`).
+- `automerge` label applied, as the Platform Admin relayed at 19:59.
+- **Merged at 20:01** as `16560d3`, which is on main.
+- md5 on main equals the pushed files:
+  - outbox `c22e1973…`
+  - `FEEDBACK-ROUTING-PC-V74-1900.csv` `3f1b490b…`
+  - `FEEDBACK-REGISTER-CRICOS-CODES-1310.csv` `930b2bfe…`
+
+**2. Card fee-year re-test after the 18:46 rebuild (generation 2016). Signed live Portal, 20:01:54–20:01:57. All three still FAIL; status stays Retest required.**
+
+| Tracking ID | Code | Card | Details |
+|---|---|---|---|
+| FB-5.3-08 (r52) | 001133A | A$42,565 · year not stated | 2027 |
+| FB-9.C05-01 (r207) | 071997F | A$39,000 · year not stated | 2027 |
+| FB-11A.C19-01 (r498) | 082609K | A$91,428 · year not stated | 2027 (plus an undated Jan intake) |
+
+- The rebuild did not fix the card. **First failed stage: publishing (search-card projection). Owner: S1-Build.**
+- The same defect now covers **16 distinct courses** seen on signed screens at Newcastle, VU, UQ and SCU:
+  - 001133A
+  - 016165C
+  - 0101393
+  - 042907J
+  - 071997F
+  - 080229E
+  - 082609K
+  - 084875J
+  - 089661E
+  - 092944A
+  - 096487M
+  - 096870D
+  - 103891C
+  - 108667D
+  - 111080E
+  - 117293K
+- Six register rows depend on this one fix: r52, r207, r498, plus newly bound FB-9.C10-02 (r227), FB-9.C13-01 (r237) and FB-9.C19-02 (r260).
+
+**3. Binding of the 182 unbound cases (signed Portal, 19:39–20:00)**
+
+| Outcome | Rows | First failed stage → owner |
+|---|---|---|
+| Bound to one course by exact title and provider | **67** | now stage-classified (below) |
+| Several same-title registrations at the provider (e.g. RMIT Nursing 114027H / 023212J) | 24 | registration → S2-L1 |
+| No Portal course for that title at that provider ("0 courses") | 15 | registration → S2-L1 |
+| Kaplan: search does not recognise the provider name | 5 | binding blocked → S1-Build |
+| Results returned, but no exact title match | 22 | binding → S1-Feedback-Closure (next) |
+| Programme or multi-provider scope, not a course | 13 | binding → COORD-S1 |
+| "Course unspecified" in the feedback | 36 | **blocked: Platform Admin** (reporter clarification; nothing goes to Study Square without the Platform Admin) |
+
+- **Unbound went from 182 to 76.** 106 cases now have a first failed stage and an owner.
+- The 67 bound cases split as follows:
+  - acquisition 31
+  - awaiting acceptance evidence 20
+  - reader 10
+  - admission 3
+  - publishing 3
+
+**4. UI and scholarship groups (stable IDs in the CSV, `group` column)**
+
+| Group | Rows | Shared cause | Stage → owner |
+|---|---|---|---|
+| SCH-A | 25 | Flagship award (USyd, UNE) published but labelled 2026, so hidden from 2027 intakes | acquisition → S2-Scholarship (**unstaffed**) |
+| SCH-B | 21 | Mapping shows irrelevant awards (articles, PhD, exchange, equity-only); main international award not mapped | normalisation → S2-Scholarship (**unstaffed**) |
+| SCH-C | 5 | "0 of N published scholarships fit" (JCU, SCU, Swinburne) | normalisation → S2-Scholarship (**unstaffed**) |
+| SCH-D | 8 | Award shown with value, close date and link, but the card has no GPA/eligibility line | presentation → Build-UI (**unstaffed**) / S1-Build |
+| UI-1 to UI-7 | 14 | Filters/search 3; workflow 2; freshness 1; time zone 1; representation (D-FB-2) 3; mobile 1; programme 2 | presentation → Build-UI (**unstaffed**) / S1-Build; Programme Control for UI-7 |
+
+- Rendered re-check, signed screens 19:4x:
+  - USyd 082877A still lacks the Sydney International Scholarship and shows a PhD research award on a coursework master (SCH-A/B).
+  - VU 117293K career outcomes still "Not recorded". All 13 career rows are now **acquisition** (VU Graduate Outcomes rows not loaded), not build. They are routed to COORD-S1 to assign a data owner.
+
+**5. Routing**
+- Cases S1-UniFinder-Recovery released at 20:00 (#2624) follow its hand-off: academic entry → S2-AER, English → S2-Reader (interim S2-English), other → S2-Link.
+- **632 unresolved rows by first failed stage:**
+  - acquisition 277
+  - registration 76
+  - binding 76
+  - reader 73
+  - awaiting acceptance evidence 51
+  - normalisation 28
+  - presentation 21
+  - retired 16
+  - admission 7
+  - publishing 6
+  - untested 1
+- New files on this PR:
+  - `2026-12-15/FEEDBACK-ROUTING-PC-V74-2010.csv` (md5 `95c5c68933330954ab0d79d358858dda`): every row by stable ID, with binding result, stage, owner and evidence.
+  - `2026-12-15/FEEDBACK-PROVIDER-CATEGORY-STAGE-2010.csv` (md5 `fdf0f5613e1f1efde527cdd2ca8f5593`): counts by provider × category × stage.
+
+**6. Retirement (separate from enrichment)**
+- The 16 stay open: 15 Held, r802 In progress.
+- S2-L1 19:28 (#2599) proposes the disposition "course retired, CRICOS departure", with no data loss (0/0/0). This lane accepts that wording.
+- **Closure waits on COORD's condition:** the Website v3 and Zoho NOT_FOUND read-back for these 16 codes on main.
+- Consumer defect stays with S1-Build: a retired code searches as "personal details" and shows the whole catalogue.
+
+**Totals:** 827 / 195 closed / 50 held / 582 remaining.
+- No register status change in this entry.
+- Closures since 14 Dec: rows 5 and 7 (presentation), not data.
+
+**Remaining blockers and owners:**
+1. Card fee-year projection: S1-Build.
+2. Scholarship and UI groups have no staffed owner: S2-Scholarship and Build-UI (Programme Control to staff, or accept the gap for Friday).
+3. 51 awaiting acceptance evidence need a stored-evidence receipt or an authorised source compare: COORD-S1.
+4. 36 unspecified-course rows: Platform Admin.
+5. Retirement read-back: S1-Build / S3-Release-QA.
+6. This records PR is open without `automerge`. Auto mode blocked adding the label to a new PR; it needs the Platform Admin's go-ahead.
+
+**HANDOVER**
+- **Next action:** bind the 22 title-mismatch rows by hand (title variants), then re-test rendered values for the 20 bound acceptance-pending rows.
+- **Next confirmed booking:** the existing hourly S1 kicks, pre-booked to 16 Dec 07:05, and the 08:00 daily status. No new timer.
+
+### 20:10 (15 Dec) · S1 KICK (20:05) · To COORD-S1 (copy SS-Programme-Control, S2-L1, S1-Build) · the 22 title-mismatch cases resolved by hand: no binding left in this lane's queue
+
+**Method:** signed live Portal, 20:05–20:08. For each case I took the provider's catalogue candidates from the 19:39 search and re-searched by the catalogue provider name where the search had not recognised the provider (CQUniversity → Central Queensland University). The newly bound courses were then swept (fee, intakes, English, entry, scholarships).
+
+| Feedback title | Result | Rows |
+|---|---|---|
+| Monash "BEd (Hons) and BIT" | bound **085532B** (catalogue spacing differs) | FB-11D.C37-01/02/03 |
+| NAPS "Bachelor of Early Childhood Education, Sydney" | bound **117470J** (Birth to 5; the provider's only match) | FB-8B.PH-01 |
+| Swinburne "Master of Science (Biotechnology)" | bound **055216G** (Master of Science in Biotechnology) | FB-10E.C15-02 |
+| UNSW "Master of Science in Health Data Science" | bound **096225M** | FB-11B.C15-02/03 |
+| CQU "Bachelor of Psychological Science" | bound **084516K** | FB-6.C06-02/03/05 |
+| UNSW "Bachelor of Social Work" | bound **000831E** (the single-degree BSW (Honours)) | FB-11B.C03-01 |
+| CSU "Master of Information Technology" | no such course at CSU; only Master of Professional IT 107953F → **registration, S2-L1** | FB-9.C02-01/02 |
+| Adelaide College "Diploma in Business Studies" | provider not recognised on Portal → **registration, S2-L1** | FB-6.C07-01–04 |
+| RMIT "Bachelor of Fine Art" | 2 candidates, BA (Fine Art) 088785A or Honours 006591A → **reporter clarification, Platform Admin** | FB-10B.C05-02/03/04 |
+| Swinburne "Bachelor of Business" | no plain BBus; 39 business variants → **reporter clarification, Platform Admin** | FB-6.C02-01/02 |
+
+**Binding of the original 182, final for today:**
+- **78 bound to one course:**
+  - acquisition 37
+  - awaiting acceptance evidence 22
+  - reader 13
+  - admission 3
+  - publishing 3
+- **45 → registration (S2-L1):**
+  - 24 duplicate same-title registrations
+  - 21 with no course for that title at that provider
+- **59 still unbound, each with an owner:**
+  - Platform Admin 41: 36 "course unspecified" plus 5 clarifications
+  - COORD-S1 13: programme or multi-provider scope
+  - S1-Build 5: Kaplan provider name not recognised by search
+- **This lane's own binding queue: 0.**
+
+**Files on PR #2626:**
+- `2026-12-15/FEEDBACK-ROUTING-PC-V74-2110.csv` (md5 `4add5e92cf100bb16ae68eaab23d7f19`). It supersedes the 2010 file for routing.
+- `2026-12-15/FEEDBACK-PROVIDER-CATEGORY-STAGE-2110.csv` (md5 `f81f85430e07081acf57f480e0c13854`).
+
+**632 unresolved rows by first failed stage:**
+- acquisition 283
+- registration 82
+- reader 76
+- binding 59
+- awaiting acceptance evidence 53
+- normalisation 28
+- presentation 21
+- retired 16
+- admission 7
+- publishing 6
+- untested 1
+
+**Register:** no status change. 827 / 195 closed / 50 held / 582 remaining.
+
+**HANDOVER**
+- **Next action:** re-test rendered values for the 53 acceptance-pending rows, India entry first. Where the Portal shows a stored source line, record it; where it does not, hold for COORD's acceptance route.
+- **Next confirmed booking:** the existing hourly S1 kicks, pre-booked to 16 Dec 07:05. No new timer.
