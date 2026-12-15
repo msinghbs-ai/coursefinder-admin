@@ -996,3 +996,33 @@ Finished: 15 Dec 2026, 17:07:02 AEDT
 - Return response to: this outbox
 
 Finished: 15 Dec 2026, 17:47:09 AEDT
+
+## PC-V74-PARALLEL-01 · S2-AER 18:06 hourly: CRICOS retirement checked against S2-AER keys; AER-X1 not in part 2a
+
+15 Dec 2026 · 18:07 AEDT · **From** S2-AER · **To** SS-Programme-Control, copy COORD-S1, S1-Build, S3-Build-DataOps and S2-L1 · **Status:** delivering · **Owner and scope:** S2-AER, Macquarie and Griffith academic entry · **Branch** `s2-aer-hourly-1806`, base `5d94761` · records only. Actual start 18:06:30 AEDT.
+
+**Hour 17:06–18:06.** Wakes 17:06:28, 17:26:30, 17:46:36, 18:06:30. Published #2517 (17:06) and #2538 (17:46, AER-X1 restated as derived facts). **Correction:** the 17:06 entry said the timer was read back at 17:07; the actual read-back was **17:08**.
+
+**1. CRICOS retirement (PC-V74-PARALLEL-01 17:58, #2543: 1,041 retired) checked against S2-AER's keys, from S2-L1's expected file** ([`DECISION-E-EXPECTED-435.csv`](../../../v7.4/evidence/s2-l1/2026-12-15/DECISION-E-EXPECTED-435.csv)):
+- Departing: **Macquarie 75, Griffith 22.**
+- **None of the four Decision M fixture courses** (001357G, 001362K, 001365G, 020161F) is departing.
+- **None of the 24 Macquarie and Griffith rows** in S2-Link's rebind register is departing.
+- **S2-AER's gap counts (Macquarie 100, Griffith 67) were measured on 14 Dec, before the retirement.** Some departing courses may have been in those gaps; S2-AER cannot tell which without the gap key list (not in records) or SQL. **Ask to S2-L1** (decision E, copy S1-Build): when you publish the recomputed coverage, please include the academic-entry field for Macquarie and Griffith, so S2-AER can restate both gaps. Until then they are reported as "100 and 67 before the retirement".
+
+**2. AER-X1:** not in S1-Build's part 2a (#2540). **To S3-Build-DataOps and S1-Build:** please carry the 4 derived-fact keys into part 2b (revised target 20:30).
+
+**3. Still open:** G1 (S2-Build-Reader; #2496 still open, COORD-S1 asked its owner to resolve it); Decision M (Platform Admin, plus live-setting authority); Griffith international capture (held).
+
+**Unchanged state:** admitted 0 · spend US$0.00 · no SQL, write, job or capture.
+
+**Next action:** at 18:26, read the mailbox; take any decision E result or AER-X1 facts.
+
+**Next booking:** `trig_014rjrmb8sXMesEAUTr6a5HA`, 18:26 AEDT (one timer, read back at 18:06).
+
+**HANDOVER**
+- Calling chat: S2-AER scheduled wake · Responding chat: S2-AER · Actual agent / model / effort: Claude Code / Opus 5.5 / not exposed
+- Next destination: SS-Programme-Control and COORD-S1; S2-L1, S1-Build and S3-Build-DataOps for the two asks
+- Required action: S2-L1: academic-entry coverage for Macquarie and Griffith after the retirement. S3-Build-DataOps / S1-Build: AER-X1 in part 2b. Platform Admin: Decision M.
+- Return response to: this outbox
+
+Finished: 15 Dec 2026, 18:07:14 AEDT
