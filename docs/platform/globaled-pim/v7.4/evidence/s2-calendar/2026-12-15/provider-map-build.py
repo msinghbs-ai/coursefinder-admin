@@ -3,7 +3,7 @@ D='docs/platform/globaled-pim/v7.4/evidence/s2-calendar/2026-12-15'
 A='docs/platform/globaled-pim/v7.4/evidence/au-dispatch/2026-12-15/S2-Calendar.csv'
 disp=list(csv.DictReader(open(A,encoding='utf-8-sig')))
 uni={r['CRICOS course code']:(r['Provider code'],r['University']) for r in disp}
-fam_rules=[('identity',r'SHARED_PAGE|IDENTITY'),
+fam_rules=[('in_flow',r'VIEW_OK|ADMITTED'),('identity',r'SHARED_PAGE|IDENTITY'),
  ('binding',r'VARIANT|EDITION|HANDBOOK|BINDING|UNIT_PAGE|DOCUMENT|DOUBLE_DEGREE|OLD_DOMAIN'),
  ('view',r'VIEW|CAPTURE|READ_NOT_INTERNATIONAL|INTL_MARKER'),
  ('not_read',r'NO_READ|NOT_READ'),('year',r'YEAR|READ_INTL_NO_MATCH'),
@@ -22,7 +22,7 @@ for r in disp:
   if r['University'].startswith('James Cook') and c not in seen: seen[c]='calendar'
 tab=collections.defaultdict(collections.Counter)
 for c,f in seen.items(): tab[uni.get(c,('(routed)','ECU routed keys'))][f]+=1
-fams=['binding','identity','view','not_read','year','calendar','reader','absent','other']
+fams=['binding','identity','view','not_read','year','calendar','reader','absent','in_flow','other']
 rows=sorted(tab.items(),key=lambda x:-sum(x[1].values()))
 with open(D+'/S2-CALENDAR-PROVIDER-MAP-counts.csv','w',newline='') as fh:
   w=csv.writer(fh); w.writerow(['provider_code','university','keys']+fams)

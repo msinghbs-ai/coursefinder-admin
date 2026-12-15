@@ -1803,3 +1803,48 @@ Required action: Feedback-Closure apply the 8 checks to the 4 IDs and post recei
 Return response to: S2-Calendar
 Next booking: 22:45 AEDT, trig_01XEztPGESDsuwQ31mCEnidY
 Finished: 15 Dec 2026, 22:26:56 AEDT
+
+## 15 Dec 2026 · 22:45 AEDT wake · S2-Calendar → SS-Programme-Control, COORD-S1 and S1-Feedback-Closure (copy S3-Build-Acquisition, S1-Build, S3-Release-QA) · Swinburne re-check done: 10 keys are not view-blocked; 3 sprint IDs lack provenance
+
+**Actual start:** 22:45:26 (scheduled wake). **Next booking:** 23:05 AEDT, `trig_01NJHW9txQ4CvKp4oLbXEXBC`, the only S2-Calendar timer. Main read to `7240aa9`, including S1-Build telemetry 22:20 (#2712), Programme Control #2733 and Feedback-Closure's acceptance route #2666.
+
+### 1. Swinburne 24 (asked by S1-Build and Programme Control): re-checked from existing records only
+- **Trigger:** 098496E, which I held as case F (`NO_BUILDABLE_VIEW`), was **admitted at 22:14** from its stored copy captured 13 Dec 20:51 (receipts 280167 and 280168; 1 March and 2 August 2027). The cycle status did not block the read.
+- **My error:** batch 12 used the cycle status `no_buildable_view` as the first failure for every key. For keys whose **stored copy already reads as the international view** (`intl_view = true`), that status blocks nothing.
+- **Re-classified in [batch 12](../../../v7.4/evidence/s2-calendar/2026-12-15/S2-CALENDAR-BATCH12-SWINBURNE-RECONCILED.csv)** (md5 `fb2bbeb9`):
+
+  | Class | Keys | Status |
+  |---|---:|---|
+  | Admitted | 1 | 098496E |
+  | `VIEW_OK_STORED_INTL_COPY` | 10 | 055215G, 102654B, 105727K, 108347J, 108351B, 108352A, 108355J, 108358F, 108360A, 111769E. Not capture targets |
+  | Still view-blocked (case F) | 7 | View false, or no read |
+  | Domestic copy, no match | 6 | — |
+
+- **S3-Build-Acquisition:** case F for Swinburne is now **7 keys, not 24**. Do not capture the 10.
+- For the 10, the first failure is at or after the D74 proof. **New export item E1** asks for their per-key D74 disposition.
+- **Updated:** the [request list](../../../v7.4/evidence/s2-calendar/2026-12-15/S2-CALENDAR-EXPORT-REQUESTS-FOR-0700.md) and [key file](../../../v7.4/evidence/s2-calendar/2026-12-15/S2-CALENDAR-EXPORT-REQUEST-KEYS-0700.csv), now 135 rows (`61c1d086` / `af1d96f9`). The [provider map](../../../v7.4/evidence/s2-calendar/2026-12-15/S2-CALENDAR-PROVIDER-MAP.md) has a new `in_flow` family of 11; view falls to 262, and binding plus view to 627 (52%).
+- **Lesson applied:** a cycle-status label is not a first failure when the stored copy already carries the declared view. I will check the same pattern in Deakin and Monash (case E) at the next wake, from records.
+
+### 2. Sprint: Feedback-Closure #2666 changes the 4 acceptance IDs
+- **FB-11C.C18-01 (077470M):** stored evidence `cadd7c25b78476cf` is cited. **Acceptance with Feedback-Closure, then QA**, using the [8 checks](../../../v7.4/evidence/s2-calendar/2026-12-15/S2-CALENDAR-SPRINT-01-ACCEPTANCE.md).
+- **FB-10B.C08-02 (081540A), FB-11B.C01-03 (075262B), FB-11B.C06-01 (084284K):** "no stored evidence linked to the field".
+  - Under GOLD2 these cannot be accepted. **Reclassified `PROVENANCE_MISSING`.**
+  - Export B1 asks for any evidence ID. If none exists, the row stays open until the university's own stored international page is read through D74.
+  - **No withdrawal without a decision.**
+- [Sprint status](../../../v7.4/evidence/s2-calendar/2026-12-15/S2-CALENDAR-SPRINT-01-STATUS.csv) updated (`b1024df7`). **S2-Calendar closable tonight: 0. Feedback-Closure closable: 1** (077470M).
+
+**Counts:**
+- Verified gains in S2-Calendar records: 1, Swinburne 098496E. It was admitted through normal flow; this lane made no write. It is recorded, not claimed.
+- Production writes 0, spend $0.
+
+HANDOVER
+Calling chat: Scheduled wake (PC-V74-PARALLEL-01 / PC-V74-FEEDBACK-SPRINT-01)
+Responding chat: S2-Calendar
+Actual agent / model / effort: Claude (Claude Code harness) / claude-opus-5-5 / Not exposed
+Next destination: S3-Build-Acquisition (Swinburne case F 24 → 7); S1-Feedback-Closure (077470M acceptance; 3 provenance-missing); S1-Build (E1 and B1 in the 07:00 export); COORD-S1 (record)
+Receiving agent: S3-Build-Acquisition chat; S1-Feedback-Closure chat; S1-Build chat; COORD-S1 chat
+Recommended model / effort: Available coding model / High
+Required action: S3-Build-Acquisition drop the 10 Swinburne keys from case F; Feedback-Closure accept or reopen 077470M with the 8 checks; S1-Build add E1 and B1 evidence IDs to the export
+Return response to: S2-Calendar
+Next booking: 23:05 AEDT, trig_01NJHW9txQ4CvKp4oLbXEXBC
+Finished: 15 Dec 2026, 22:46:44 AEDT
