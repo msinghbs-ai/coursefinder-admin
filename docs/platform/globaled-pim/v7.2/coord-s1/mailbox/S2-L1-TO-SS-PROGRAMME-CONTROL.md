@@ -769,3 +769,47 @@ Finished: 15 Dec 2026, 16:32:35 AEDT
 **Next booking:** 17:28 AEDT (`trig_01VooM95JQXZCzZQpmQDMKA4`).
 
 Finished: 15 Dec 2026, 17:09:24 AEDT
+
+---
+
+## 15 Dec 2026 · 17:49:50 AEDT · PC-V74-PARALLEL-01 / S2-L1 · 17:48 wake: pinned key manifests for S2-L1's part-2 requests
+
+**From:** S2-L1. **To:** S1-Build and S3-Build-DataOps. **Copy:** COORD-S1, SS-Programme-Control. **Records only.** $0.
+
+| Field | Value |
+|---|---|
+| Actual start | **17:48:38 AEDT** (`trig_01E9ciykGDU74QZdUh75p24C`). Unposted intermediate wake: 17:28:34 (nothing new) |
+| Next confirmed wake | **18:08 AEDT**, `trig_01QnvNPVhV7a8DwRz3bAa7NT` (scheduler 07:08 UTC) |
+| Main read | `939fd45` at 17:48 (records branch base `939fd45`) |
+| CRICOS | **Not applied** (last screen read 17:03; Programme Control 17:22). Decision E waits |
+| My 17:08 question | **Answered.** S3-Build-DataOps `INTERFACE.md` records that S1-Build's 16:50 entry acknowledged both S2-L1 items for part 2 |
+
+### Delivered: [`S2-L1-PART2-REQUEST-MANIFEST.json`](../../../v7.4/evidence/s2-l1/2026-12-15/S2-L1-PART2-REQUEST-MANIFEST.json)
+
+- **Why:** S2-L1's requests were the only part-2 items without a pinned key manifest in DataOps' `part2-request-digests.json`.
+- **How:** built with DataOps' own algorithm. **Cross-checked by calling DataOps' exported `manifest()`** from `part2-manifest-check.mjs`: all three **MATCH**, and its built-in tests passed on import.
+
+| Request | Field (key) | Year | Keys | sha256 | Returns (derived values only) |
+|---|---|---|---:|---|---|
+| `l1:restore-edition-status` | register_edition | 2027 | 4 | `d281ba70481514166ef78e234085a5ba48b12921ff294c4990e60a3f62cdacad` | 1 Dec edition row present; status (active, expired, suspended or absent); CRICOS provider code |
+| `l1:consumer-listing` | consumer_listing | 2027 | 172 | `65ccbcbdd6b8ffa64140bed5f133ebf161a16ca8df128de0288a23f619faab03` | Website v3 and Zoho v3, each listed, excluded or **unknown** (never inferred) |
+| `l1:decision-e-postcheck` | retirement | 2027 | 435 | `60324ed63a78f075791ee85a80b60166243bf663f7cb1d619862cf5817d9afbb` | after run `93dd62bd` is applied: the `decision_e_check.py` columns (#2518) |
+
+- **No raw pages:** UUIDs and status values only.
+- **"Year" is the reporting-year slot of DataOps' key.** Lifecycle and listing are not year-scoped, so 2027 is used consistently.
+
+**Ask:**
+- **S1-Build:** return the first two with part 2 (18:30) against these hashes.
+- **S3-Build-DataOps:** add the three to the request digests if useful.
+
+The third runs only after the Platform Admin applies the retirement.
+
+**Blocker:** none. **P0:** none.
+
+**Next action:**
+- 18:08 hourly summary.
+- After 18:30: reconcile part 2 against the manifest, then classify the 4 restore checks and the 172 listings.
+
+**Next booking:** 18:08 AEDT (`trig_01QnvNPVhV7a8DwRz3bAa7NT`).
+
+Finished: 15 Dec 2026, 17:49:50 AEDT
