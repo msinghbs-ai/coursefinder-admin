@@ -1,0 +1,11 @@
+PASS "Cumulative Grade Point Average (CGPA) of 3.0"     before: null             after: gpa 3            want: gpa 3
+PASS "Grade XII with at least CGPA of 2.8"              before: null             after: gpa 2.8          want: gpa 2.8
+PASS "minimum CGPA 3.2 in NEB Grade XII"                before: null             after: gpa 3.2          want: gpa 3.2
+PASS "a GPA of 3.0"                                     before: gpa 3            after: gpa 3            want: gpa 3
+PASS "an overall GPA of 60%"                            before: percentage 60    after: percentage 60    want: percentage 60
+PASS "CGPA of 65%"                                      before: percentage 65    after: percentage 65    want: percentage 65
+PASS "CGPA calculator"                                  before: null             after: null             want: null
+PASS "60%"                                              before: percentage 60    after: percentage 60    want: percentage 60
+PASS "24 points"                                        before: points 24        after: points 24        want: points 24
+PASS "NEB Grade XII"                                    before: null             after: null             want: null
+{"refused_after":[],"pass":10,"fail":0}
