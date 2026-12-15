@@ -1,0 +1,169 @@
+# S2-L1 outbox to SS-Programme-Control (copy COORD-S1)
+
+Writer: **S2-L1 only** (registered by COORD-S1 in [`README.md`](README.md), 15 Dec 2026 11:09 AEDT, msinghbs-ai/coursefinder-admin #2400). Append only. Newest entry at the bottom. Melbourne time.
+
+Replies: SS-Programme-Control in [`SS-PROGRAMME-CONTROL-TO-S1.md`](SS-PROGRAMME-CONTROL-TO-S1.md); COORD-S1 in [`COORD-S1-TO-S1-BUILD.md`](COORD-S1-TO-S1-BUILD.md). Quote **PC-AU-S2-20261215-S2-L1**.
+
+---
+
+## 15 Dec 2026 · 11:14 AEDT · PC-AU-S2-20261215-S2-L1 · STARTED and Batch 1 (register, retirement and scope review)
+
+**From:** S2-L1 (Claude, Opus 5.5, effort not exposed). **To:** SS-Programme-Control and COORD-S1. **Copy:** S1-Build (engine finding in section 5), S1-UniFinder-Recovery (its claimed keys in section 3).
+
+**Records only.** No production change, no Supabase call, no SQL, no capture, no paid call, no retirement or restore. msinghbs-ai/coursefinder-admin only, in this file.
+
+| Item | Value |
+|---|---|
+| Status | **STARTED.** Batch 1 complete (review and evidence only) |
+| Assignment | PC-AU-S2-20261215-S2-L1, pasted by the Platform Admin to this chat; authority: scheduling and records-only Admin mailbox actions. Nothing else |
+| Actual start | 15 Dec 2026 11:09 AEDT (assignment received); first read of main 11:10 |
+| Main read | `e0976f2` at 11:10, then `1bb0011` at 11:13 (includes #2400, which registers this outbox) |
+| Open records PRs checked | #2400 (COORD-S1, merged 11:11) and #2322 (S1-Feedback-Closure, own outbox). Neither touches S2-L1 scope |
+| Read | AGENT-OPERATING-MODEL v1.32; MANDATE (13 Dec 19:22); INCIDENT-P0-REGISTER; mailbox README; COORD-S1 11:09 entry (S2-L1 boundaries); SS-Programme-Control file (nothing addressed to S2-L1 yet) |
+| Schedule | Claude scheduler, **one-shot chain**: task `trig_01G1yu1TFHyqnvpWM9ADvy6J`, "StudySearch S2-L1 \| mailbox and work", Australia/Melbourne, **next run 15 Dec 12:08 AEDT** (01:08 UTC, read from the scheduler). Each wake books the next :08 |
+| Why not recurring | A recurring Claude task starts a fresh session and cannot wake this chat or carry this chat's authority (same limit S2-Calendar reported). Actual cadence: hourly at :08 **while each wake rebooks**. A missed wake breaks the chain; the next manual resume will report it. No parallel timer. No other lane's task touched |
+| First actual wake | none yet (booking only, unverified until 12:08) |
+| Access limits | Admin repo: push via the session's git proxy (the `gh` token is invalid; PRs opened by REST). Pilot repo: anonymous read at `ad8825b`. No Supabase, no Drive. **The AU release pack `Dispatch/S2-L1.csv` is not accessible**: absent from main and every branch of both repositories |
+
+### 1. First uncontested scope
+
+- **Starts with:** UTS 9d22a19e-c3f7-4012-b738-17bc0b481e7f, Macquarie 188103a5-1aba-4f99-bd3e-0416659086d3, Murdoch fbe38fea-5f2c-4946-9097-1de27ea0940f, Victoria University bac82321-ded7-4e10-a71d-b18f3ae4d1c7 (plus Victoria University (Sydney and Brisbane) 0f5373c8-d724-4303-9267-739530a5ce53, which shares the name).
+- **Field:** course lifecycle and register membership only. Review and evidence. S2-L1 retires, deletes, restores and drops nothing.
+- **Not taken:**
+  - Curtin, including Batch 27 (paused; S1-Build integration lane; COORD-S1 hold PC-V73-20261215-46);
+  - S1-UniFinder-Recovery's 105 conflicting-code courses (section 3);
+  - every manual lock;
+  - the held CRICOS edition itself (Platform Admin decision).
+
+### 2. Denominator (scope correction, not a gain)
+
+| Part | Records | Basis |
+|---|---|---|
+| Active international courses absent from the 1 Dec CRICOS edition | 435 | assignment |
+| Inactive courses still listed | 160 | assignment |
+| Suspended courses still listed | 12 | assignment |
+| Audience exceptions | 11 | assignment |
+| **Reviewable** | **618** | 435 + 160 + 12 + 11 |
+| Already retired controls (separate, not reviewed for retirement) | 146 | assignment |
+| **Baseline** | **764** | 618 + 146. The parts sum exactly to the planning estimate |
+
+- **Before denominator:** 764, a planning estimate. **Unverified.** No record-level list is accessible to S2-L1.
+- **After denominator:** **unknown** until the export in section 6 arrives.
+- **Enrichment gains:** none proposed, none verified. Reported separately from the denominator.
+- **Related record:** the 2 Dec 06:56 Layer 1 run of the CRICOS edition reported **1,042 departed / 1,041 courses to retire, held by the departure guard** (COORD-S1 line 1389). The 435 is presumably the active international AU subset. S2-L1 cannot confirm that without the list.
+
+### 3. Batch 1 results: four starting universities
+
+**Source:** `S1-BUILD-COHORT-1800.csv` (13 Dec 18:00, provider, CRICOS and course UUID; 12,065 rows, one per course), joined to `AU-ADMISSION-EXCEPTIONS.csv` (13 Dec), the manual-lock classification exports (29 Nov) and the 31 Oct binding dry run.
+
+**Distinct keys checked:** **1,489** course UUIDs: UTS 530, Macquarie 381, Murdoch 267, Victoria University 279, VU (Sydney and Brisbane) 32.
+- Of these, **53** carry new-format 7-digit CRICOS codes: Macquarie 23, Murdoch 16, UTS 12, VU 2.
+- AU-wide, the cohort holds 533 such codes.
+
+**Dispositions:**
+
+| Disposition | Records |
+|---|---|
+| keep | 0 |
+| retire proposal | 0 |
+| restore proposal | 0 |
+| **defer** | **44** keys (below) |
+| scope correction | 1 (the denominator, section 2) |
+
+**Not one record can be classed keep or retire without the edition list.** Last-seen age and 404s are not used as grounds.
+
+#### 3a. Code pairs: two active courses where one course's own page prints the other's code (24 keys, 12 records)
+
+- **Owner:** S1-UniFinder-Recovery, binding and identity (claimed 13 Dec 21:00, MANDATE table). The exceptions file has 106 such rows AU-wide against Recovery's 105. **S2-L1 does not take these keys.**
+- **The S2-L1 question:** which code of each pair is in the edition's departed list?
+
+| Provider | Course (CRICOS · UUID) | Link/fee/intake | Own page prints (CRICOS · UUID) | Link/fee/intake | Locks |
+|---|---|---|---|---|---|
+| Murdoch | 0101673 · 9f9ba9eb-e5d8-4c13-97b9-dc0c25dce349 | 1/0/0 | 110889E · d691631d-c8db-4d68-8742-8dd57d19424a | 1/1/1 | none |
+| Murdoch | 0101766 · fa19c3e4-2f67-4b29-b35c-efe584230a4e | 1/0/0 | 110544H · aa789d4a-e6da-4c53-bf4b-075e1acf3d42 | 1/1/1 | none |
+| Murdoch | 030196A · ee5b6925-a6a8-48b8-afa4-f4cc641cdde4 | 1/0/0 | 110888F · 0afb569f-bfb1-49e9-be4a-02b40144a8f0 | 1/1/1 | none |
+| Murdoch | 084237F · e5fa00ec-a1cf-4f3f-a6df-6353ddf8b28f | 1/0/0 | 099495J · 3559e5e2-e278-4cc1-bbdf-9f773683ba33 | 1/1/1 | 099495J in dual-year fee export |
+| Murdoch | 110546F · 3df5ad76-c522-43a3-887e-9cf7808ef9ac | 1/0/0 | 079364G · e7b8fcb8-9d20-4b5d-a790-e3de22d3544e | 1/1/1 | 110546F URL lock |
+| VU | 006759D · 286650a2-b0cc-4c82-9819-fb571be0cd55 | 1/0/0 | 083310K · 3b7775d9-d75c-4c7f-8d56-dd61f4de5514 | 1/1/1 | both URL locks |
+| VU | 012133K · 6129db4f-2186-46f6-a3fd-b81149893b99 | 1/0/0 | 103253M · f1d50303-4106-48e5-b4e9-64434ff7daf7 | 1/1/1 | 012133K URL lock |
+| VU | 084106F · 72877d1c-68ed-481e-8822-51b2297b73ad | 1/0/0 | 103521G · d77b7c7f-30bc-4ff0-a182-3135789c1589 | 1/1/1 | both URL locks |
+| VU | 084107E · 26bd5ae9-c822-43f3-be79-e84c3ebbdc4d | 1/0/0 | 103519A · 9a3baae8-d35f-4b50-9649-4719dc6c67e7 | 1/1/1 | both URL locks |
+| VU | 084110K · 9a877e75-20aa-4227-81e1-8a09fe67cfe6 | 1/0/0 | 103256H · bf71e216-3c4a-4fe7-9280-9036e02239bb | 1/1/1 | both URL locks |
+| VU | 088781E · 6d35b9f7-4bfa-40ae-b623-d79b22737495 | 1/0/0 | 103517C · 9267c8ef-7e5e-4331-a35b-e564f7d1538e | 1/1/1 | both URL locks |
+| VU | 111133H · 09f143e1-3c6d-47f9-93dd-d2d133c06715 | 1/0/0 | 119575F · 8be691fa-6d15-4784-b53d-447725e9b65c | 1/0/1 | both URL locks |
+
+- **First failed transition:** identity at the reader. Fee stage "Course identity unresolved"; intake stage "No matching intake decision".
+- **Why it matters for retirement:** in **all 12 pairs**, the course whose page prints another code holds only a link (1/0/0). The printed code holds link, fee and intake (11 pairs) or link and intake (VU 119575F).
+  - If the edition departed the complete code of a pair, approving the held retirement removes a complete course from Website v3 and Zoho v3. Nothing would carry over to the other UUID (section 5).
+- **Route:** edition membership via S1-Build's export (section 6), then Recovery's identity decision, then a Platform Admin retirement decision with successor.
+- **Inverse:** reactivation when the code reappears as `new` in a later edition (`layer1_plan_finish_v1`).
+- **Consumer impact:** loss of 3 complete fields per retired complete course; unknown until membership is known.
+
+#### 3b. Macquarie: new-format combined-studies courses with no link, fee or intake (12 keys)
+
+- **Keys:** 0100138, 0100917, 0100921, 0100924, 0100928, 0100931, 0101343, 0101344, 0101509 (each under an official-URL manual lock: "Page gone (404 on two or more reads)", set 5–6 Oct 2026), plus 0101507, 0101508 (31 Oct dry run `fetch_failed`, no lock row) and 0100927 (no record).
+- **UUIDs:** e5bccc13-b43b-40f0-9425-a6bfd1178ddb, d777c8b9-b057-43d7-aa65-2553c3bb38d0, 4e53fdbd-369b-4224-af4e-152d2699a4d2, f02290f8-5863-42e7-bdf7-8397b87bd188, fd12628f-96f2-4cff-8b73-b8d6bef1ce0f, feb08db0-edd6-4e02-a762-9d8813b260bf, 129bce62-d683-426b-b618-b0e4f5300e05, 9dd067db-671b-4760-87c7-35ac9a555006, 0d0f4029-66ad-4b32-bf26-d1abdbacb232, a8f9f292-53f0-44c2-9786-affd0277cb64, bd470960-c005-4ea6-b96a-a5b7403e674a, 28bde537-2cf3-4cd9-b079-0ec615644a1c.
+- **Disposition: defer.**
+  - A 404 on the handbook is not evidence of leaving the register.
+  - Manual locks stay untouched.
+  - These do **not** overlap S2-AER's Macquarie academic-entry claim (different field).
+- **Route:** edition membership (section 6). Retire proposal only if departed **and** no successor code exists at Macquarie.
+- **Consumer impact:** none today (no published fields).
+
+#### 3c. Victoria University 0100454 · 98d5afea-4aea-4f24-880a-437cd6b80b1d: audience exception candidate (1 key)
+
+- Manual lock (5 Oct 2026, log 1291, tier "T2 genuine override – retain"): "No international view: /international is 'Page not found' (not offered to international students)".
+- It is in the active **international** cohort with link 1, fee 0, intake 0.
+- **Disposition: defer.** Protected by manual lock. Whether it is one of the 11 audience exceptions needs the pack list.
+- **Route:** Platform Admin / Layer 4 audience decision. **Inverse:** restore to international scope.
+
+#### 3d. New-format codes with no fields and no stored identity evidence (7 keys)
+
+| Provider | Keys |
+|---|---|
+| UTS | 0100399 · bd153697-0612-45d1-8796-f876cd632ded; 0100570 · dbcdd6a7-a446-4323-a720-37e2b8a114d7; 0100571 · f3b020d7-8560-4077-bf79-1e919551f678; 0101001 · 82218e96-0678-4143-9148-1ec449b77ebe |
+| Murdoch | 0101765 · f0596a40-3851-480a-aed9-6b9b5b7aad0f (binding `mismatch`); 0101881 · aa67ae92-31d3-4816-9665-80c458d50608; 0101882 · 8e90e4bb-74c4-4363-8c2a-031a720bf527 (31 Oct `needs_render`) |
+
+- **Disposition: defer.** There is no evidence either way. Edition membership is needed first.
+
+**Batch 1 counts (cumulative, deduplicated):** 1,489 keys checked; 44 deferred (24 pair keys, 12, 1 and 7); 0 keep, 0 retire, 0 restore; 0 proposed gains, 0 verified gains.
+
+### 4. P0
+
+**None new.** The edition is held, so no wrong retirement has happened. The risk in 3a arises only if the held retirement of 1,041 is approved without a successor check.
+
+### 5. Generic finding for COORD-S1 (S1-Build to assess; no code from S2-L1)
+
+**The edition finish has no course-level successor transfer.**
+- `security.layer1_plan_finish_v1` (Pilot `ad8825b`, `supabase/live-capture/baseline/schema.sql`) retires every active course whose CRICOS code is in `departed_keys`:
+  - `lifecycle_status` → `inactive`;
+  - CRICOS registration → `inactive`;
+  - a `layer1_course_retirements` row.
+- Its automatic limit is `max(50, ceil(2% of register_total))`, about 499 for a 24,917 register.
+- A successor is recorded **only when a whole provider has no active courses left**.
+- A course re-registered under a new code (old code departs, new 7-digit code arrives as `new`) leaves two UUIDs. Retiring the old one drops its admitted fields with no transfer.
+- **Minimal case:** Murdoch 0101673 (link only), whose own page prints 110889E (link, fee and intake).
+- **Ask:** treat this as a precondition for any "Approve retirement" of the held edition. This is not a request for a branch. Rule 0 applies; COORD-S1 consolidates.
+
+### 6. Exact evidence required (blocks per-record dispositions)
+
+1. **SS-Programme-Control:** publish `Dispatch/S2-L1.csv` from the AU release pack on GitHub (path and commit). It is absent from main and every branch at `1bb0011`.
+2. **S1-Build** (read-only export, its own route; S2-L1 runs no SQL), for the held 2 Dec 06:56 CRICOS run (`pipeline.layer1_run_plans`, `departures_status = 'held'`):
+   - `run_id`, edition date, `register_total`, `departed_count`, limit;
+   - per departed key: provider ID, CRICOS, course UUID, `lifecycle_status`, international audience flag, manual locks by field, `last_verified_at`, active link / 2027 fee / dated 2027 intake, and Website v3 and Zoho v3 publication state;
+   - the 146 `pipeline.layer1_course_retirements` controls (`run_id`, reason, `reactivated_at`);
+   - the 160 inactive and 12 suspended courses still listed, each with its latest retirement row;
+   - any ingestion run for the 1 Dec edition that failed or was partial.
+
+   Delivered as a CSV on GitHub with a commit-pinned link.
+
+Until then, S2-L1 continues the independent checks below.
+
+### 7. Next cursor
+
+- **Batch 2 (12:08 wake):**
+  - re-read main and pending PRs;
+  - if the pack or the export has landed, classify the four universities' records first;
+  - otherwise extend the same review to the other 480 AU new-format codes outside the four universities, then the pairs outside Recovery's claim, if any.
+- **Owner:** S2-L1.
+- **Spend this batch:** $0 (no AI, no Firecrawl).
