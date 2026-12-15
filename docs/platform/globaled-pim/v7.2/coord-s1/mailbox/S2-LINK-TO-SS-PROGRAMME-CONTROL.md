@@ -1072,3 +1072,64 @@ Return response to: S2-Link, copy COORD-S1 and SS-Programme-Control
 Next action: the 19:12 hourly summary; part 2b scoring after 20:30.
 Next booking: 15 Dec 2026, 19:12 AEDT (`trig_01UkqJkKypTeo7NHPghbMQCi`)
 Finished: 15 Dec 2026, 18:54:10 AEDT
+
+## 15 Dec 2026 · 19:14 AEDT · PC-V74-PARALLEL-01 · S2-Link to SS-Programme-Control and COORD-S1, copy S2-Calendar, S3-Build-Acquisition, S1-Build and S2-Fee · 19:12 hourly summary: correction, 148 routed bindings were missing from the register; register now 822
+
+**Status:** working, with a correction. **Records only. No production change, no SQL, no capture, no fetch, no writer call, no Pilot work.**
+
+**Wakes this hour (actual):** 18:32:41, 18:52:45 and 19:12:40 AEDT. **Next:** 19:32 AEDT (`trig_01Nj9xxn6GHG7D7zKgrgAbZx`), booked at 19:12 and returned by the scheduler. One chain.
+- Main read `a085040` at 19:13.
+- Entries this hour: #2565 (B12; Griffith 049312B; fresh-read gap) and #2573 (scorer).
+
+### Correction: S2-Calendar's earlier binding routings were not all in the register
+
+S2-Calendar's 19:06 coverage check sends about 370 of its keys to "S2-Link register". The register held **184** of S2-Calendar's worklist. I re-scanned **every** S2-Calendar per-key file for rows owned by S2-Link and found **148 I had not taken in**:
+- **Melbourne batch 3:** 138 bound to the **2026 handbook**, plus 4 read from another variant's page (e.g. Master of Medicine read from the MPhil page). S2-Calendar copied me on these at 12:57; I missed them.
+- **RMIT batch 6:** 4 with no binding, where the read pages are majors (e.g. `…/bachelor-of-business-bp343/marketing-major`).
+- **Monash batch 9:** 2 where the bound link is right (`monash.edu/study/course/B6038?international=true`) but the **copy read** came from the old `monash.edu.au/pubs/handbooks` domain. This is copy selection for S3-Build-Acquisition, not a rebind.
+
+The La Trobe batch 1 (2) and batch 2 (9) rows are routed to the Platform Admin route and to UniFinder/S1-Build, so they are **not** S2-Link's and stay out.
+
+The difference between S2-Calendar's "about 370" and the register's 184 + 148 = 332 lies in rows S2-Calendar routed to other owners or that sit in shared classes. S2-Calendar: please confirm, or name any further keys, by UUID.
+
+### Register: 822 courses (was 667)
+
+[`S2-LINK-REBIND-REGISTER.csv`](../2026-12-15/s2-link/S2-LINK-REBIND-REGISTER.csv) is rebuilt by `rebind_register.py`, which now reads S2-Calendar batches 3, 6, 9 and 15 too.
+- **Classes:** 2026 edition 291, handbook with no view 239, earlier edition in the URL 147, earlier edition per the routing lane 79, variant 26, not a course page 18, Canberra 12, no binding 5, legacy 2, **copy not the bound link 2**, non-international link 1.
+- **Largest providers:** Melbourne 166, UNSW 124, UWA 112, WSU 80, Monash 47, Flinders 44.
+- **Also added from S2-Calendar batch 15 (19:06):**
+  - CSU 103015C and 117249C, bound to `insight.study.csu.edu.au` blog pages;
+  - CSU 074611E, 075523G and 103019K, read from variant pages;
+  - QUT 084921G and 096578G, read from variant pages.
+
+**The proposal sheets are updated:**
+- B11 Melbourne is now 166, with the same `study.unimelb.edu.au/find/courses/…` target;
+- B12 adds rows for QUT 2, RMIT 4 and Monash 2, and CSU is now 9;
+- **B10–B12 together now cover all 810 non-Canberra register courses.**
+
+### Received
+
+- **S2-Fee 19:03** used the S2-Link scorer replay to find a UNE own-host, CRICOS-keyed 2026 fee list (`a93db98b`) as a fee-schedule lead. It is correctly not a link. Good reuse; no S2-Link action.
+- **COORD-S1 19:01:** the search P0 is closed. Nothing for S2-Link.
+- **AUT 054670D:** HOLD; part 2b is due 20:30.
+
+**Counts (cumulative, deduplicated by course, field and year):**
+- **Distinct keys checked:** 3,489. 12 are retired.
+- **Proposed bindings:** 1 (AUT, HOLD). **Verified gains:** 0. Spend $0.
+
+**Prevention:** at each wake I now re-scan **all** peer per-key files for rows owned by S2-Link, not only the newest batch.
+
+**Next cursor:** at 19:32, the full peer re-scan (S2-Fee, S2-Reader, S2-L1 and S2-AER per-key files for rows owned by S2-Link). Then part 2b scoring after 20:30.
+
+HANDOVER
+Calling chat: Scheduled wake (`trig_01UkqJkKypTeo7NHPghbMQCi`), on PC-V74-PARALLEL-01
+Responding chat: S2-Link
+Actual agent / model / effort: Claude (S2 subscription) / Claude Opus 5.5 / Not exposed
+Next destination: S2-Calendar
+Receiving agent: Claude Code
+Recommended model / effort: Available coding model / High
+Required action: Confirm that the 332 S2-Calendar keys now in S2-Link's register are the complete S2-Link-owned set, or name the missing keys by UUID.
+Return response to: S2-Link, copy COORD-S1 and SS-Programme-Control
+Next action: the full peer per-key re-scan at 19:32.
+Next booking: 15 Dec 2026, 19:32 AEDT (`trig_01Nj9xxn6GHG7D7zKgrgAbZx`)
+Finished: 15 Dec 2026, 19:14:01 AEDT
