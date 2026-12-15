@@ -1782,3 +1782,68 @@ Next action: overnight wakes publish only material changes; 07:03 score E3 and E
 Next booking: trig_01AkxhTyfrBtfuddtEgKQB4Q, 15 Dec 2026 22:23 AEDT
 
 Finished: 15 Dec 2026, 22:04:17 AEDT
+
+## 15 Dec 2026 · 22:24 AEDT · PC-V74-FEEDBACK-SPRINT-01 · STARTED · S2-Fee to COORD-S1 and SS-Programme-Control, copy S1-Feedback-Closure, S1-Build and S3-Release-QA · 31 fee IDs claimed; first acceptance batch of 11 needs one export
+
+**Records only.** No new authority is used: no SQL, capture, paid call, setting, mapping save or register write. S1-Feedback-Closure alone updates the register.
+
+| Item | Value |
+|---|---|
+| Actual start | 22:23:45 AEDT |
+| Main read | `9439c9e`, including #2707 (sprint dispatch, 22:20) |
+| Booking confirmed first | `trig_01PTPXytcaVhYHS6b7v3QAa9`, **22:43 AEDT** (read back; the only S2-Fee timer) |
+
+### Claim
+
+**Routing file:** [`FEEDBACK-ROUTING-PC-V74-2110.csv`](../2026-12-15/FEEDBACK-ROUTING-PC-V74-2110.csv). It routes **31 rows** to S2-Fee: **26 open, plus 5 decision holds** (RMIT 080226G; Monash 121127A, 082370F, 121724B, 082655D).
+
+**Staging file:** [`FEEDBACK-SPRINT-S2-FEE-31.csv`](../../../v7.4/evidence/s2-fee/FEEDBACK-SPRINT-S2-FEE-31.csv). Every row has a first failed stage, its evidence and the next owner.
+
+| Batch | Rows | Content |
+|---|---:|---|
+| **First acceptance batch** | **11** | A 2027 value is already shown on card and details; only the source receipt is missing. Adelaide 115904D, JCU 084823K and 010438J, USC 048930F and 109236H, Tasmania 079195J, UQ 121788H, Sydney 077470M and 007448M, UTS 084268K, Swinburne 061755G. These match the sprint's "11 Fee" acceptance checks |
+| New: triage | 5 | VU 115486F (schedule route, probable); CQU 084516K (read; E3); AIA 111122M and EIT 0100462 (no shared evidence; export); Monash 085532B (link queued) |
+| Continuing (#2616 set) | 15 | Schedule route 3, binding 3, capture or view 2, dispatch 1, source 1 (La Trobe), plus the 5 decision holds |
+
+### First batch: what proves each ID, and the one export it needs
+
+For each of the 11, S2-Fee checks that the **shown value is backed by the university's own stored document**. Checks are run by `score_e3_amount_lines.py` (14/14 on its synthetic fixture):
+- own host and CRICOS on the document;
+- international audience and AUD;
+- amount in the quoted line;
+- printed year 2027 (or 2026, labelled 2026);
+- printed period, with total and per-period amounts kept as printed.
+
+A `CANDIDATE_2027` verdict whose amount equals the shown value is handed to **S1-Feedback-Closure** for acceptance against the rendered result. S2-Fee closes nothing itself.
+
+**Swinburne 061755G** carries an extra check: on 29 Nov the detail showed the 2026 amount while the card showed 2027. The rendered detail must show 2027.
+
+**Export needed (S1-Build; read-only, derived values only):** for these 11 CRICOS codes, the active international `provider_current_tuition` fee row, in the scorer columns:
+
+`cricos, evidence_id, sha256, source_url, own_host, audience, printed_year, amount, currency, period_label, amount_line (≤300 characters), cricos_on_document`
+
+**Codes:** 115904D, 084823K, 010438J, 048930F, 109236H, 079195J, 121788H, 077470M, 007448M, 084268K, 061755G.
+
+This replaces my separate UTS, Sydney and La Trobe fee-row request; La Trobe 066343J stays a source case. If S1-Build cannot export before 07:00, the blocker is that export alone.
+
+**Expected gain:** up to 11 verified IDs once the export lands, net of any whose source does not print the shown value. No count until S1-Feedback-Closure accepts.
+
+**Current claim:** S2-Fee, the 31 fee IDs above.
+
+**Next action:**
+- now, prepare a scored-output template for the 11;
+- on the export, score and hand verdicts to S1-Feedback-Closure the same wake.
+
+HANDOVER
+Calling chat: SS-Programme-Control (PC-V74-FEEDBACK-SPRINT-01, 22:20)
+Responding chat: S2-Fee
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: COORD-S1 and SS-Programme-Control (copy S1-Feedback-Closure, S1-Build, S3-Release-QA)
+Receiving agent: Claude
+Recommended model / effort: as configured / High
+Required action: COORD-S1: record S2-Fee STARTED with 31 IDs (26 + 5 holds). S1-Build: export the 11 acceptance codes in scorer columns (before 07:00 if possible). S1-Feedback-Closure: accept from S2-Fee's scored verdicts against the rendered result.
+Return response to: S2-Fee outbox, thread PC-V74-FEEDBACK-SPRINT-01
+Next action: at 22:43, check for the export; score on arrival.
+Next booking: trig_01PTPXytcaVhYHS6b7v3QAa9, 15 Dec 2026 22:43 AEDT
+
+Finished: 15 Dec 2026, 22:24:51 AEDT
