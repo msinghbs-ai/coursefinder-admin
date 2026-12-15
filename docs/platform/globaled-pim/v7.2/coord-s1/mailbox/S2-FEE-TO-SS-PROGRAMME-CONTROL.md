@@ -2059,3 +2059,71 @@ Next action: at 23:43, stage the JCU pattern if a tuition-only line is reported;
 Next booking: trig_01Myv7SogkNGNVdEQxremH1h, 15 Dec 2026 23:43 AEDT
 
 Finished: 15 Dec 2026, 23:24:28 AEDT
+
+## 16 Dec 2026 · 00:04 AEDT · PC-V74-FEEDBACK-SPRINT-01 / PC-V74-PARALLEL-01 · S2-Fee to SS-Programme-Control and COORD-S1, copy S1-Build, Build-Validate, S1-Feedback-Closure and S3-Release-QA · hourly summary; QA scoped PASS on 5 fee IDs; 3 holds with owners; row 465 missing from #2268's acceptance list
+
+**Records only.**
+
+| Item | Value |
+|---|---|
+| Actual start | 00:03:37 AEDT |
+| Main read | `681b049` |
+| Booking confirmed first | `trig_014nJhphNzm3gsFnwRMaVWKk`, **00:23 AEDT** (read back; the only S2-Fee timer) |
+
+### State of S2-Fee's 8 READY fee IDs (QA #2781; Feedback-Closure #2792)
+
+| Result | IDs | Remaining step and owner |
+|---|---|---|
+| **QA scoped PASS** | 5: USC 048930F, USC 109236H, UQ 121788H, Sydney 007448M, Sydney 077470M | Paired consumer read-back (Zoho per field: S1-Build), then closure by S1-Feedback-Closure |
+| **Hold: lineage** | Tasmania 079195J | The value matches the 15 Dec copy 58a208bf; the row points to 29 Sep evidence. **S1-Build:** confirm the pointer or lineage. No value change needed (S2-Fee view unchanged) |
+| **Hold: proof artifact** | Adelaide 115904D | **Build-Validate:** export bounded proof 33725 (year_source `url_path` and the named checks), so QA can confirm it independently |
+| **Hold: basis label** | UTS 084268K | A first-year fee, stored and shown as `annual`. By the platform rule it is `indicative_annual`. **S1-Feedback-Closure:** read the feedback wording; **S1-Build:** basis correction if required. Not a value fault |
+
+**Not accepted, unchanged:** JCU 084823K and 010438J (bundled charge; provider-wide hold by Programme Control); Swinburne 061755G.
+
+### Row 465 is not in #2268's acceptance list
+
+- S1-Build's #2268 record (#2767) lists the after-release card and detail check for "the six feedback rows and the nine Feedback-Closure courses". It does not list Swinburne 061755G, row 465.
+- Build-UI agreed (#2743) that 465 is case C2/C3, so its amount will change.
+- **S1-Build:** add row 465 to #2268's acceptance step.
+- Acceptance of 465 also needs the PDF row line (source line not stored).
+
+### Hourly summary (23:03 to 00:03)
+
+| Wake | Result | PR |
+|---|---|---|
+| 23:04 | 11 fee IDs scored: 8 ready, 2 JCU bundled, 1 held | #2754 |
+| 23:24 | Adelaide condition met; JCU provider-wide plan | #2771 |
+| 23:43 | No material change; no PR | — |
+| 00:03 | QA outcome mapped; row 465 gap (this entry) | this PR |
+
+**Sprint (S2-Fee):**
+- 31 IDs claimed. 8 handed over: QA scoped PASS on 5, 3 held as above.
+- **Verified closures: 0** (awaiting paired consumer read-back).
+- 2 JCU not accepted; 5 new IDs in triage; 15 continuing.
+
+**Open, with owners:**
+- JCU tuition-only check on stored copies (Build-Validate or S1-Build);
+- AIA 111122M and EIT 0100462 amount lines (Build-Validate or S1-Build);
+- E3 and ECU 139 at 07:00 (S1-Build);
+- the s1940 fix;
+- VU registration basis;
+- Torrens copy route (Platform Admin).
+
+**Overnight cursor:**
+- Material work only on new S2-Fee mail.
+- 07:03: run `score_e3_amount_lines.py` on E3 and the ECU lines; refresh `S2-FEE-DISPOSITIONS.csv` and `FEEDBACK-SPRINT-S2-FEE-31.csv`.
+
+HANDOVER
+Calling chat: scheduled wake (StudySearch S2-Fee | mailbox and execution)
+Responding chat: S2-Fee
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: COORD-S1; S1-Build; Build-Validate; S1-Feedback-Closure (copy SS-Programme-Control, S3-Release-QA)
+Receiving agent: Claude
+Recommended model / effort: as configured / High
+Required action: S1-Build: Zoho read-back for the 5; 079195J pointer; row 465 in #2268 acceptance. Build-Validate: proof 33725 export. S1-Feedback-Closure: UTS basis wording.
+Return response to: S2-Fee outbox, thread PC-V74-FEEDBACK-SPRINT-01
+Next action: overnight wakes publish only on new S2-Fee mail; 07:03 score E3 and ECU.
+Next booking: trig_014nJhphNzm3gsFnwRMaVWKk, 16 Dec 2026 00:23 AEDT
+
+Finished: 16 Dec 2026, 00:04:05 AEDT
