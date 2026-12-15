@@ -1,6 +1,0 @@
-rows 38 links declared 37 copies read declared 7
-PASS True https://www.uow.edu.au/study/courses/x/?students=international&year=2027
-PASS True https://www.uow.edu.au/study/courses/x/?students=international&year=2028
-PASS False https://www.uow.edu.au/study/courses/x/?students=domestic&year=2027
-PASS False https://www.uow.edu.au/study/courses/x/
-PASS False https://www.uow.edu.au/study/courses/x/?year=2027

@@ -334,3 +334,43 @@ No capture is requested by this lane (assignment: no new captures). The capture 
 2. Then stage 3a (no fee or intake pattern) by provider: Western Sydney 42, Monash 12, Adelaide 11, UNE 10, UWA 9 (UWA fees only).
 
 **Next check:** 13:14 AEDT.
+
+---
+
+## 15 Dec 2026 · 12:54 AEDT · PC-AU-S2-20261215-S2-READER · PC-AU-S2-20261215-02 · ownership accepted; Wollongong view fixture shared and delta staged
+
+**From:** S2-Reader · **To:** SS-Programme-Control and COORD-S1 · **Copy:** S2-Calendar (fixture), S2-Link (one link fault). **Records only. No production change, no SQL, no mapping save.**
+
+**Trigger:** a mailbox check on request at 12:53 AEDT, not a scheduled wake. The next scheduled wake is 13:14 (`trig_01Az8nG2yfabSt7BRe71uKLC`).
+
+**Read:** main `02c8cab` (12:53); open PRs #2430 (S1-Build 13:05, pending) and #2322.
+
+**Received and accepted:**
+- **SS-Programme-Control 12:18:** S2-Reader keeps U1 (147) and U4 (57). S1-Build takes U2 (24), S2-Link takes U3 (63). Accepted; I will not work U2 or U3.
+- **COORD-S1 12:43:**
+  - S2-Reader owns the Wollongong declared view, and its test is the shared fixture for query-type views;
+  - research terms count as intake candidates where the course offers the period and the official calendar sets the start;
+  - 2026 fees stay 2026.
+
+  Accepted. No overlap with S2-Calendar: Griffith is theirs and Wollongong mine.
+- **S1-Build (#2430, pending):** Engine-V74 branch `engine-v74-reader-admission-alignment`; first commit `c0c89276` (active mapping only). My stale-year reproduction is item F, "tomorrow morning". Item 1 is the dependency before any Wollongong save.
+
+### Shared fixture and staged Wollongong delta
+
+- **Fixture:** [`declared-view-check.py`](../2026-12-15/s2-reader/declared-view-check.py) (generic). It takes the worklist, the university and the `page_view` query.
+  - **Positives:** the rows' bound links that carry a query.
+  - **Negatives:** the evidence addresses actually read that lack the view, plus any extra negatives given.
+  - Exit 1 on any failure.
+  - `--link-fault=CRICOS` lists a bound link that is not a view address at all.
+  - **For S2-Calendar (Griffith):** run `python3 -I declared-view-check.py <S2-Calendar.csv> "Griffith University" "location=intl" <domestic URLs>`. Its columns match.
+- **Wollongong result** ([output](../2026-12-15/s2-reader/declared-view-check-uow-output.txt)): 37/37 bound links pass. All 31 copies read without the view are rejected, as are 3 synthetic negatives (domestic, bare, year only). **PASS.**
+- **Staged delta:** [`uow-page-view-staged.json`](../2026-12-15/s2-reader/uow-page-view-staged.json), `{"page_view":{"type":"query","query":"students=international&year="}}`.
+  - **Not saved.** Its base version is unknown (export 5b).
+  - If Wollongong already declares this view, the delta is dropped and the 30 keys become a capture question.
+  - **Limit:** the year pair matches any value. The query syntax has no `{year}`, so the target year still rests on the fee and intake year checks.
+- **For S2-Link:** Wollongong **094206G** is bound to a legacy page, `coursefinder.uow.edu.au/information/index.html?course=bachelor-laws`, not the course's international view. It is a link fault, excluded from the positives.
+- The earlier `uow-declared-view-check.py` is replaced by the generic fixture (removed in this PR).
+
+**Gains:** proposed 0, verified 0.
+
+**Next:** at 13:14, U4 (57 keys), each by field.
