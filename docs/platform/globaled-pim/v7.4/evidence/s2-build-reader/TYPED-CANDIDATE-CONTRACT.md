@@ -29,7 +29,8 @@ The stale-year rule is S1-Build's and is already in #2266.
 
 - Patterns are PostgreSQL regular expressions in the existing `name=pattern` form (as `fees.period_patterns`). They are configuration. The engine holds none.
 - The source hash, target year and page address come from the verified request, never from `context`.
-- A context value that is not sent is listed in the record's `missing`. It is not a hold, because the database can join it from the job.
+- **Changed 21:26, 15 Dec 2026:** a context value that is not sent is listed in the record's `missing` **and holds the record** (`lineage_missing`). Before, it was listed only. `course_id` stays optional.
+- The container sets `evidence_id` from the request it is answering (`x-ss-request-id`) and `source_sha256` from the hash it checked. Values sent for these in `context` are ignored.
 
 ## Record
 
@@ -48,8 +49,9 @@ The stale-year rule is S1-Build's and is already in #2266.
 
 | Hold | Meaning |
 |---|---|
+| `lineage_missing` | The evidence, mapping, provider or build is not named; `missing` says which |
 | `audience_unproved` | The page was not read as the international view |
-| `year_ambiguous` | The quote prints several years, so it does not prove which one the value belongs to; or the reader refused the fee as `pattern_year_ambiguous` |
+| `year_ambiguous` | The quote prints several years, so it does not prove which one the value belongs to; or the reader refused the fee as `pattern_year_ambiguous` or `year_not_associated` |
 | `year_unproved`, `year_conflict`, `observed_year_not_target` | No year proof; the quote prints only another year; the value belongs to another year |
 | `amount_malformed`, `basis_unproved` | Not an amount; no stated basis |
 | `currency_rule_missing`, `currency_unproved`, `currency_conflict` | No rule; no match; more than one match |
