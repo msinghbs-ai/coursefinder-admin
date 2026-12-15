@@ -1,0 +1,47 @@
+id,kind,area,requirement,what,expected,actual,result
+C01,observed,config,CFG-1,Before CFG-1: an outbound exchange award is linked to bachelor courses by its description,(none),Bachelor of Business; Bachelor of Nursing (Honours),OBSERVED
+C02,positive,config,CFG-1,After CFG-1 and one re-decision: the same award is linked to no course,(none),(none),PASS
+C03,negative,config,CFG-1,"CFG-1 leaves a course award alone although its name holds ""Exchange""",Bachelor of Business; Bachelor of Nursing (Honours),Bachelor of Business; Bachelor of Nursing (Honours),PASS
+C04,observed,config,CFG-2,Before CFG-2: PhD award linked by field alone,Doctor of Philosophy (Health),Bachelor of Nursing (Honours); Doctor of Philosophy (Health); Master of Nursing,OBSERVED
+C05,positive,config,CFG-2,After CFG-2: research courses only,Doctor of Philosophy (Health),Doctor of Philosophy (Health),PASS
+C06,negative,config,CFG-2,The next page reading does not put the coursework links back,Doctor of Philosophy (Health),Doctor of Philosophy (Health),PASS
+E03,negative,dates,REQ-11,"Closing date has passed and the stored opening date is later than it: not shown as ""Opens later"" beside the old closing date",not opens_later,opens_later,FAIL
+E04,positive,dates,control,Open round,open_now,open_now,PASS
+L01,positive,links,control,A stated level links its courses,Bachelor of Business; Bachelor of Nursing (Honours),Bachelor of Business; Bachelor of Nursing (Honours),PASS
+L02,negative,links,control,A research award with its level stated stays off coursework masters,Doctor of Philosophy (Health),Doctor of Philosophy (Health),PASS
+L03,positive,links,control,A named course adds to the stated level (s1817),Bachelor of Business; Bachelor of Nursing (Honours); Master of Nursing,Bachelor of Business; Bachelor of Nursing (Honours); Master of Nursing,PASS
+L04,positive,links,REQ-1,"Main award, scope proved provider-wide by the version 3 reading, no level list",Bachelor of Business; Bachelor of Nursing (Honours); Doctor of Philosophy (Health); Master of Business; Master of Later Intake; Master of No Dates; Master of Nursing,(none),FAIL
+L05,negative,links,REQ-1,Scope not stated: linked to nothing (ownership alone proves no scope),(none),(none),PASS
+L06,negative,links,REQ-2,"PhD award, level list empty, field only: no coursework or bachelor course",Doctor of Philosophy (Health),Bachelor of Nursing (Honours); Doctor of Philosophy (Health); Master of Nursing,FAIL
+L07,positive,links,REQ-2,Field award that is not a research award keeps its field-wide links,Bachelor of Business; Master of Business; Master of Later Intake; Master of No Dates,Bachelor of Business; Master of Business; Master of Later Intake; Master of No Dates,PASS
+L08,negative,links,REQ-3,A level its own sentence does not state is not linked,Bachelor of Business; Bachelor of Nursing (Honours),Bachelor of Business; Bachelor of Nursing (Honours); Master of Business; Master of Later Intake; Master of No Dates; Master of Nursing,FAIL
+L09,negative,links,REQ-3,Levels marked unproved by the reader's own check are dropped before linking,[],"[""postgraduate_coursework""]",FAIL
+L10,positive,links,REQ-3,Proved levels are kept,"[""undergraduate""]","[""undergraduate""]",PASS
+P01,negative,page,REQ-8,A blog article is not a scholarship page,refused,accepted,FAIL
+P02,negative,page,REQ-8,A story article is not a scholarship page,refused,accepted,FAIL
+P03,negative,page,control,A news item is refused,refused,refused,PASS
+P04,positive,page,control,A scholarship page is accepted,accepted,accepted,PASS
+P05,observed,page,REQ-8,CFG: an article address rule added through the existing screen route,skipped,not skipped,OBSERVED
+E01,negative,payload,REQ-10,An award limited to one nationality says so in the course list,nationalities sent,nationalities not sent,FAIL
+E02,positive,payload,REQ-10,How long the award is paid is sent,award_duration_basis sent,award_duration_basis not sent,FAIL
+S01,observed,scope,REQ-1,A newly admitted award with no proposed links never reaches the scope rule,waiting = 1,waiting = 0,OBSERVED
+S02,positive,scope,control,"University-wide wording in the name, proposed links present: all courses",Bachelor of Business; Bachelor of Nursing (Honours); Doctor of Philosophy (Health); Master of Business; Master of Later Intake; Master of No Dates; Master of Nursing,Bachelor of Business; Bachelor of Nursing (Honours); Doctor of Philosophy (Health); Master of Business; Master of Later Intake; Master of No Dates; Master of Nursing,PASS
+S03,observed,scope,REQ-4,"Name matches no pattern: the rule records ""none""",none,none,OBSERVED
+S04,positive,scope,REQ-4,"A later page reading that states the level links it, although the rule once recorded ""none"" for lack of evidence",Bachelor of Business; Bachelor of Nursing (Honours),(none),FAIL
+S05,negative,scope,REQ-4,"A person's ""none"" is never overridden",(none),(none),PASS
+Y01,positive,year,control,"Award for N, course starts in N",listed,listed,PASS
+Y02,positive,year,REQ-5,"Award for N or N+1, course starts in N+1 only",listed,hidden,FAIL
+Y03,positive,year,control,"Same award, course starts in N",listed,listed,PASS
+Y04,positive,year,REQ-5,"Award for a range ending in N (label form stored by s1333), course starts in N",listed,hidden,FAIL
+Y05,negative,year,REQ-5,"Same award, course starts after the range",hidden,hidden,PASS
+Y06,positive,year,REQ-6,"Award labelled T, no edition for N, course starts in N only (Platform Admin decision 9 Dec)","listed, marked 2026",hidden,FAIL
+Y07,positive,year,control,"Same award, course that still has a T intake","listed, marked 2026","listed, marked 2026",PASS
+Y08,positive,year,control,"Same award, course with no dated intake","listed, marked 2026","listed, marked 2026",PASS
+Y09,negative,year,REQ-6,An edition for N is published: the T edition stays hidden,hidden,hidden,PASS
+Y10,positive,year,REQ-6,... and the N edition is listed,listed,listed,PASS
+Y11,negative,year,REQ-6,Award more than one year old stays hidden,hidden,hidden,PASS
+Y12,positive,year,control,Award that states no year,listed,listed,PASS
+Y13,positive,year,control,A re-read page that states N moves the award to N,listed,listed,PASS
+Y14,observed,year,REQ-7,A re-read page that states no year leaves the imported academic_year (no page reader writes or clears it),2026,2026,OBSERVED
+Y15,observed,year,REQ-6,"On 1 January of N: the award labelled T, course with no dated intake (listed today, Y08)","listed, marked 2026",hidden,OBSERVED
+Y16,observed,year,REQ-9,On 1 January of N: the current award for N is marked as an earlier edition (reporting year becomes N + 1),earlier_year = false,earlier_year = true,OBSERVED

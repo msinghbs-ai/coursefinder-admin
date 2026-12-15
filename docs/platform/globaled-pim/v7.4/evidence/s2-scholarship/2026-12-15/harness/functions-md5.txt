@@ -1,0 +1,9 @@
+                     function                      |             body_md5             
+---------------------------------------------------+----------------------------------
+ portal.intake_next_key_v1(text,integer,date,date) | 53e9e62e3f73851d1bd4797fa7150f9c
+ portal_course_scholarships_v1(uuid)               | 1644ac75fbcfd08219072d9e4271b44e
+ security.scholarship_level_codes_v2(uuid,jsonb)   | 2a2e5f325aa9b7cebdf7d1fea14571a0
+ security.scholarship_mapping_decision_guard()     | 2783bed91a77a95025133780a42e7a6c
+ security.scholarship_sweep_apply_v1(uuid)         | aa7abb42e0ac006634b5a93a94a74fed
+(5 rows)
+

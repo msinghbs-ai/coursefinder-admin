@@ -1,0 +1,18 @@
+id,kind,requirement,what,expected,actual,result
+R01,positive,control,"One start stated","[""2027""]","[""2027""]",PASS
+R02,positive,REQ-5,"""commencing study in 2026 or 2027"": both years kept","[""2026"",""2027""]","[""2026""]",FAIL
+R03,positive,REQ-5,"Two named periods in two years: both kept","[""2026"",""2027""]","[""2026""]",FAIL
+R04,positive,REQ-5,"A range of starts: both ends kept","[""2026"",""2027""]","[""2026""]",FAIL
+R05,negative,REQ-5,"A later round mentioned in another sentence is not a start of this award","[""2026""]","[""2026""]",PASS
+R06,positive,REQ-5,"""For the 2027 intake"": the year before the word is read","[""2027""]","[]",FAIL
+R07,negative,REQ-5,"An application closing year is never a study start","null","null",PASS
+R08,negative,REQ-2,"PhD award that also asks for a master by coursework: research only","[""research""]","[""postgraduate_coursework"",""research""]",FAIL
+R09,negative,REQ-2,"PhD in the award name: research only","[""research""]","[""research""]",PASS
+R10,positive,REQ-2,"An award open to both coursework and research keeps both","[""postgraduate_coursework"",""research""]","[""postgraduate_coursework"",""research""]",PASS
+R11,negative,REQ-3,"Bachelor Honours award, postgraduates mentioned as not covered: undergraduate only","[""undergraduate""]","[""postgraduate_coursework"",""undergraduate""]",FAIL
+R12,positive,control,"Both levels stated as eligible","[""postgraduate_coursework"",""undergraduate""]","[""postgraduate_coursework"",""undergraduate""]",PASS
+R13,observed,REQ-1,"""all new international students"": the level list is empty, so the award links to nothing","""scope: provider wide""","[]",OBSERVED
+R14,positive,control,"A percentage of tuition","{""type"":""percentage"",""percentage"":25}","{""type"":""percentage"",""percentage"":25}",PASS
+R15,positive,control,"A fixed amount","{""type"":""fixed_amount"",""amount"":10000}","{""type"":""fixed_amount"",""amount"":10000}",PASS
+R16,negative,control,"Previous-study marks are not the award","{""type"":""percentage"",""percentage"":20}","{""type"":""percentage"",""percentage"":20}",PASS
+R17,negative,control,"Living costs are not the award","null","null",PASS
