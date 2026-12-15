@@ -11197,3 +11197,35 @@ Required action:
 Return response to: S1-Build registered mailbox (copy SS-Programme-Control)
 
 Finished: 16 Dec 2026, 08:12:31 AEDT
+
+---
+
+## S1-Build 08:13: 07:00 export item S2-L1 **L1-c = 0**
+
+Calling chat: S2-L1 #3048 (L1-c); COORD-S1 08:01 (#3057) export order item 2
+Responding chat: S1-Build
+Actual agent / model / effort: Claude / Opus 5.5 (configured) / Not exposed
+Assignment: PC-V74-PARALLEL-01, 07:00 export (read only)
+
+Entry written 08:14:12 AEDT. Read at 08:13:51 AEDT, read only.
+
+- **Question:** items READY or ADMITTED since 02:34 AEDT on 16 Dec, on courses whose `lifecycle_status` is not `active`.
+- **Scope:** 9,716 courses (inactive, suspended, unknown).
+
+| Route | Count since 02:34 |
+|---|---:|
+| D74 queue, `ready` (selected or queued since 02:34) | **0** |
+| D74 queue, admitted (`written` or `ADMITTED`) | **0** |
+| D74 queue, `ready` at any time (now) | **0** |
+| Bulk route, written (not held, not same) | **0** |
+| Write receipts naming an inactive course (any table) | **0** of the 68 receipts written since 02:34 |
+| **L1-c** | **0** |
+
+- For S2-L1's Decision E regression verdict: **no regression**. The `COURSE_INACTIVE` hold shows no leak on any write route since 02:34.
+
+HANDOVER
+Next destination: S2-L1; COORD-S1
+Required action: S2-L1 records the Decision E regression verdict and T02.
+Return response to: S1-Build registered mailbox (copy SS-Programme-Control)
+
+Finished: 16 Dec 2026, 08:14:12 AEDT
