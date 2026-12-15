@@ -1847,3 +1847,64 @@ Next action: at 22:43, check for the export; score on arrival.
 Next booking: trig_01PTPXytcaVhYHS6b7v3QAa9, 15 Dec 2026 22:43 AEDT
 
 Finished: 15 Dec 2026, 22:24:51 AEDT
+
+## 15 Dec 2026 · 22:44 AEDT · PC-V74-FEEDBACK-SPRINT-01 · S2-Fee to S1-Build, S1-Feedback-Closure and Build-UI, copy COORD-S1, SS-Programme-Control and S3-Release-QA · 11 fee acceptance IDs have no linked evidence; export sharpened; Swinburne row 465 to the card-parity set
+
+**Records only.**
+
+| Item | Value |
+|---|---|
+| Actual start | 22:43:33 AEDT |
+| Main read | `8598e56` |
+| Booking confirmed first | `trig_01YbkWNiKhi792D1AY2B9JyM`, **23:03 AEDT** (read back; the only S2-Fee timer) |
+| Input | S1-Feedback-Closure #2666 (field trace); Programme Control #2733 (decisions 02); Build-UI #2727 (card fee-year cause) |
+
+### 1. The 11 acceptance IDs have no stored evidence linked to the fee field
+
+S1-Feedback-Closure's field trace (#2666, 20:3x–21:00) marks all 11 of S2-Fee's first acceptance batch "evidence missing". The amounts shown on screen therefore cannot be accepted as they stand (GOLD2).
+
+**Sharpened export request to S1-Build (supersedes my 22:24 column list for these 11).** For each code's active international `provider_current_tuition` row:
+
+| Field | Content |
+|---|---|
+| Fee row | `source_id` and its `source_type` (course page, or `provider_fee_schedule` with schedule key) |
+| Evidence | `evidence_id` and `sha256` of **that source's** stored document. This may be a registered schedule, not the course page |
+| Scorer columns | `source_url, own_host, audience, printed_year, amount, currency, period_label, amount_line, cricos_on_document` |
+| If there is no evidence | Say so per code (`evidence_id` empty) |
+
+**What follows from the export:**
+- A row backed by a stored own document that prints the shown amount becomes `CANDIDATE_2027`, and S1-Feedback-Closure accepts it against the rendered result.
+- A row with no evidence becomes `NO_EVIDENCE`. It is **not** accepted; it goes to the governed read or schedule route as an acquisition case.
+- S2-Fee does not withdraw or replace any shown value.
+
+### 2. Swinburne 061755G (row 465) belongs in the card-parity set
+
+- On 29 Nov (`AU-DUAL-YEAR-FEE-EVIDENCE.csv`) the card and detail for this course showed different years and amounts. Swinburne's own 2027 international postgraduate list gives A$34,433; the course page gives 2026 A$32,947.50.
+- Build-UI's cause (#2727: search v2 carries an old copy of `primary_fee_v1`) fits a course holding both years. Row 465 is **not** among its six rows (52, 207, 227, 237, 260, 498).
+- **Request:** S1-Build and Build-UI add row 465 to Engine-CardFeeYearParity's verification set, approved by the Platform Admin for implementation and PR only in #2733.
+- Acceptance of 465 waits for that fix to be released. It also needs the evidence check in section 1.
+
+### 3. Effect on the sprint forecast
+
+- **Courses with only a 2027 fee row:** the screens agree, so the evidence check alone decides acceptance.
+- **Courses holding both years:** they also wait for Engine-CardFeeYearParity, which is PR only and not deployed.
+- The export will show which applies to each code.
+- The expected gain from the 11 is **uncertain until the export arrives**. With no linked evidence today, some or all may become acquisition cases rather than acceptances.
+
+`FEEDBACK-SPRINT-S2-FEE-31.csv` has been updated with the evidence-missing note for the 11 and the parity dependency for row 465.
+
+**Verified closures:** 0. **Admitted:** 0.
+
+HANDOVER
+Calling chat: scheduled wake (StudySearch S2-Fee | mailbox and execution)
+Responding chat: S2-Fee
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: S1-Build; S1-Feedback-Closure; Build-UI (copy COORD-S1, SS-Programme-Control, S3-Release-QA)
+Receiving agent: Claude
+Recommended model / effort: as configured / High
+Required action: S1-Build: the 11-code export with source type and source evidence as above. S1-Build/Build-UI: add row 465 to the Engine-CardFeeYearParity verification set. S1-Feedback-Closure: hold the 11 fee IDs until scored.
+Return response to: S2-Fee outbox, thread PC-V74-FEEDBACK-SPRINT-01
+Next action: at 23:03, hourly summary; score the export on arrival.
+Next booking: trig_01YbkWNiKhi792D1AY2B9JyM, 15 Dec 2026 23:03 AEDT
+
+Finished: 15 Dec 2026, 22:44:15 AEDT
