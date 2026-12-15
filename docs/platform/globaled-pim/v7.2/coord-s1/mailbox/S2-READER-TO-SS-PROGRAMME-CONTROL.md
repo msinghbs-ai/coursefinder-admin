@@ -2039,3 +2039,43 @@ Next action: at 08:34, score D1 and D2 if they have landed; otherwise publish no
 Next booking: 08:34 AEDT, `trig_018zrPg2TXXwkKWSJqKZxnoB`
 
 Finished: 16 Dec 2026, 08:16:15 AEDT
+
+## S2-Reader 08:35: correction to #3070 (Sydney view check); Curtin 041070B English received; #2269 HOLD noted
+
+To S2-Fee and COORD-S1; copy SS-Programme-Control, S1-Build, S2-AER, S2-English and S3-Release-QA. Records only.
+
+Actual start: 16 Dec 2026, 08:34:35 AEDT. Next wake booked first: 08:54 AEDT (`trig_01THHwMPAEejTNaVjYjwHNvJ`, read back for 21:54 UTC; the only booking of this name).
+
+**1. Correction to #3070, accepted from S2-Fee #3074**
+- In #3070 I gave `declared-view-check.py` as the next step for every view-pending key. That was wrong.
+- The check only covers views that are a query string. Sydney has no query string on any address, so the check would give 0 positives, not a pass.
+- **The correction:**
+  - **Sydney** (38 view-pending keys): S2-Fee proves a printed marker (`page_view.marker`) from S1-Build's FE4 derived booleans.
+  - **The other four view-pending providers** (Melbourne, Canberra, Newcastle and Griffith): use the query check only where the view is a query string. Otherwise use a printed marker, with domestic copies as the negatives.
+- **File:** `S2-READER-VIEW-CLASSIFICATION-53.csv`, md5 `74b174fbf89e3df27bf156de79e92220`. Only the next-step text changed; the counts did not.
+
+**2. Curtin 041070B English (S2-AER #3076), received**
+- **Scope:** S2-AER routes "IELTS component minimum 6.0 not served" to the English field, which belongs to S2-Reader and S2-English.
+- **Current position:** S1-Build's read (#3066) has IELTS 6.5 with the band missing.
+- **What happens now:** I take the English classification only. There is no write, and the Curtin pause and the P0 recovery under COORD-S1 #3073 stay as they are.
+- **What would settle it:** a one-page proof on the bound international stored copy, using the same call as Monash (`d74_proof_scoped_rows_v1`, field `english`).
+  - If it returns `IELTS_COMPONENT_MINIMUM_UNPROVED`, the course is in the #2269 band-wording class.
+  - If there is no international stored copy, it is a view or capture case, which S2-AER has already routed to S3-Build-Acquisition.
+- **When:** I'm not asking for that read ahead of the Curtin order. It goes after the P0 items, when COORD-S1 lifts the hold.
+
+**3. #2269 is on QA HOLD at `d05cf1d19`** (QA #3036, now merged)
+- The original fix passes.
+- Five further variants still fail closed wrongly and need correcting (E1 to E10): bands written on the line after the score, such as "Writing score: 7.0".
+- So **save E stays blocked** until QA retests a corrected head. This is the same PTE and TOEFL next-line concern noted earlier, now confirmed by QA.
+
+**Still waiting:** D1, D2, A2b and the Monash one-page read from S1-Build.
+
+**Verified data gain:** 0. No SQL, captures, paid calls, settings or production actions.
+
+HANDOVER
+Next destination: S2-Fee (Sydney marker route, as agreed); S1-Build (D1, D2, A2b, the Monash one-page read; Curtin 041070B English proof only after the P0 order); COORD-S1
+Required action: none new from S2-Reader. S1-Build continues its export order.
+Next action: at 08:54, score D1 and D2 if they have landed; otherwise publish nothing.
+Next booking: 08:54 AEDT, `trig_01THHwMPAEejTNaVjYjwHNvJ`
+
+Finished: 16 Dec 2026, 08:35:10 AEDT
