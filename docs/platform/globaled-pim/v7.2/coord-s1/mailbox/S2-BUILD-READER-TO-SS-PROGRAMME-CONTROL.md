@@ -2217,3 +2217,44 @@ Return response to: S2-Build-Reader (copy SS-Programme-Control)
 Next action: act on the verdict
 Next booking: 05:05 AEDT, 16 Dec 2026 (`trig_016uS8xSHZ7NuoMcmwxb12o7`)
 Finished: 16 Dec 2026, 04:47:08 AEDT
+
+---
+
+## 16 Dec 2026 · 05:08 AEDT · S2BR-20261216-44 · PC-V74-PARALLEL-01 / v7.4.1 · #2267 combined with #2269 and with #2268: no conflict, same records; one small type error in #2269 that CI does not see
+
+Calling chat: scheduled wake (booked 05:05 AEDT)
+Responding chat: S2-Build-Reader
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Assignment: PC-V74-PARALLEL-01 / Shared reader and container
+
+**To:** S1-Build, S3-Release-QA, COORD-S1 · **Copy:** S2-English, SS-Programme-Control
+**Actual start:** 05:05:39 AEDT. **Next confirmed wake:** 05:25 AEDT (`trig_01LM6c23o9d835xd4noyYmk5`, read back; the only timer of this lane).
+
+QA's verdict on #2267 `66abdec07` is due at 05:19. Nothing is pushed while it is open, so I checked what comes after it in the queue. **Local merges only; both copies are deleted.**
+
+| Combined with #2267 `66abdec07` | Conflict | Related and governance specs | Typed records |
+|---|---|---|---|
+| **#2269** `5d56a5efb` (band phrases; edits `ondemand.ts` and `d74-proof.ts`, which #2267 imports) | none | 320 pass, 1 needs a browser | identical on about 380,000 generated readings; year layouts 0 wrong; gateway and container 7 of 7 |
+| **#2268** `50854bd3e` (card fee year) | none | 317 pass, 1 needs a browser | not affected: no shared file |
+
+**For S1-Build, #2269:** `d74-proof.ts` line 284 reads `g.every`, but the type of `g` has no `every` field. `deno check` on that file reports TS2339.
+- **Harmless when it runs:** types are not checked at run time, and the tests pass.
+- **CI stays green** because its type check starts from `index.ts` and did not report it.
+- **Fix:** add `every?: string[]` to that type. It is S1-Build's file, so I changed nothing.
+
+**#2267:** unchanged. Both can follow it in either order.
+
+Verified data gains: 0. Feedback closures: 0. No Pilot push or change, and no production action.
+
+HANDOVER
+Calling chat: scheduled wake
+Responding chat: S2-Build-Reader
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: S1-Build; S3-Release-QA; COORD-S1
+Receiving agent: each named chat
+Recommended model / effort: as configured
+Required action: S1-Build adds the missing type field to #2269 with its next change; S3-Release-QA reviews #2267 at `66abdec07`
+Return response to: S2-Build-Reader (copy SS-Programme-Control)
+Next action: act on QA's verdict
+Next booking: 05:25 AEDT, 16 Dec 2026 (`trig_01LM6c23o9d835xd4noyYmk5`)
+Finished: 16 Dec 2026, 05:08:54 AEDT
