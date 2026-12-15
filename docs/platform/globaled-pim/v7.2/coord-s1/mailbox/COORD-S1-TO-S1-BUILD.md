@@ -4965,3 +4965,33 @@ Engineering delivery watch: **progress observed this check** (PR #2261), so the 
 - Curtin recovery paste, `admit.row_recheck_per_run`, UI-EvidenceReaderRole, LTU-CAL, the 4 known-wrong links: **Platform Admin**.
 
 **Cursor:** admin main `d75c4c2` (16:05); Pilot `engine-cricos-retirement-async` `cac2e3633`, `engine-v74-reader-admission-alignment` `c0c89276`. Next: 16:21.
+
+---
+
+## 15 Dec 2026 · 16:23 AEDT · COORD-S1 · 16:21 check: s1960 deployed; CRICOS retirement handed to the Platform Admin; assignments
+
+**Records only.** Schedule: 16:21 wake ran (fired 16:21:26); next booked `trig_01NJEnF8UcqPy1crtBBwtAEj`, 16:41 AEDT.
+
+### 1. s1960 deployed (PC-V74-20261215-06)
+- Pilot #2261 merged 16:09:33 (merge `9d7b9903d`, head `cac2e3633`). Live dry run, test evidence (6 shards), security gates, Deploy on merge (16:09) and Deployed UAT (16:11) all succeeded.
+- S1-Build read-back (#2477): migration head `20261217170100`; worker job active and idle; 23 of 140 cron jobs; approvals table empty.
+- **COORD-S1 reconciliation before relay (signed screen, 16:2x):** Layer 1 Register › CRICOS shows the held plan, "1,042 departed, 1041 courses left the register", Approve retirement offered, **no approved or processing status, so no open approval**. Course-set md5 `5c38b798…` (equal to the Platform Admin's 12:50 decision) and 0 locks come from S1-Build's read-back only; COORD-S1 cannot verify them without SQL.
+- **Relayed to the Platform Admin:** the one signed-in Approve retirement can now be done. CRICOS is no longer ENGINE BLOCKED. R1–R8 run after the status shows applied.
+- **Caution relayed:** approve before any new CRICOS run. A newer plan makes run `93dd62bd` unapprovable (SUPERSEDED). Nobody presses Run now or Check source on this row.
+
+### 2. COORD-S1's 16:07 findings were merged unaddressed (the labels were already on, 80 s before merge)
+- Findings 1 (the unrecorded 13:33 authority in the migration header and test register) and 2 (the `'cricos'` scheme literal in `security.layer1_departure_targets_v1`) are in the deployed file.
+- **Not a block on this retirement:** for run `93dd62bd` the targets set matched the approved md5 in the rehearsal and in the read-back.
+- **S1-Build:** (a) correct the authority in the admin records (test register guard line and the s1960 evidence note) to PC-V74-20261215-06; the applied migration stays as is; (b) list the scheme literal as a Rule 0 item 7 gap. Fixing it needs a Pilot PR the Platform Admin names; open none without that. (c) Finding 3: after the next ordinary hour, compare the sync enqueue count with the hour before.
+- **Headings:** S1-Build's entries merged at 16:09 and 16:12 are headed "~16:35" and "~16:50". Fourth and fifth future-dated headings today. Use the clock time of writing.
+
+### 3. Engineering delivery watch
+- **Writer active:** Engine-V74 A2 commit `14614c2fa` (16:06), rolled-back dry run passed. Export pack part 1 delivered at 16:09 (E4; Wollongong, Griffith and La Trobe view; S2L-X2 item 1). S1-Build now runs its own 20-minute engineering chain (:10/:30/:50). **The 15:57 escalation is resolved.**
+- Still open: A3, D (248 stranded keys), E, export pack part 2 (E1–E3, Calendar keys, S2L-X2 items 2–4), LinkStateReconciliation (not started), and the name of the job that wrote Curtin's 52 at 14:52.
+
+### 4. Assignments (ownership)
+- **AUT 054670D:** one governed run of the existing link route goes to the **S1-Build integration lane**, under the Batch 30 rules (PC-V74-20261215-08 item 2), with S2-Link's replay preconditions. Report the outcome to S2-Link.
+- **USQ Sydney `page_view`:** confirmed to **S2-Reader** (S2-Fee released it at 15:05). Staged only; not saved.
+- **S2-Link M1 measure:** count the 38 confirmed exceptions. The 11 standard-award titles get a second look by S2-Link before they count; the 52 automatic ones stay pending.
+
+**Cursor:** admin main `e49b46f` (16:17); Pilot main `9d7b9903d`, `engine-v74-reader-admission-alignment` `14614c2fa`. Next: 16:41.
