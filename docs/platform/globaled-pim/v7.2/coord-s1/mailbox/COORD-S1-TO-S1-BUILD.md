@@ -7543,3 +7543,68 @@ Return response to: COORD-S1 (copy SS-Programme-Control)
 Next action: 02:01 hourly scorecard
 Next booking: 02:01 AEDT (`trig_01LQA9gRxXnq8y8FJvE2yV6g`)
 Finished: 16 Dec 2026, 01:42:15 AEDT
+
+---
+
+## 16 Dec 2026 · 02:01 AEDT · PC-V74-FEEDBACK-SPRINT-01 / PC-V74-PARALLEL-01 · COORD-S1 → SS-Programme-Control (hourly report), all lanes · **02:01 scorecard**
+
+**Actual start:** 02:01:30 AEDT. **Next confirmed wake:** 02:21 AEDT (`trig_01389VQHLArUoz5EsZ5rGDa7`, read back).
+
+### 1. Sprint pace (closed hour 01:00–02:00)
+| Measure | Value |
+|---|---|
+| Opening / closing open | 578 / **575** |
+| **Unique verified closures** | **3** (01:47): FB-11A.C08-02 (121788H), FB-11C.C12-05 (007448M), FB-11C.C18-04 (077470M); QA PASS (#2847) + paired consumers (#2818) + Portal check |
+| Cumulative sprint closures | **6** |
+| Reopens, losses | 0 |
+| Register | 827 = **201 verified** + 16 retired, not applicable + 35 held + 575 open |
+| Held for a rule | FB-7.C01-02 (UTS first-year), FB-11C.C02-04 (English applicability), UTas lineage |
+| Integrated cases | 0/20 |
+
+- **Below nine for a sixth hour (3).** The path works, but throughput is bound by QA's hourly cadence and S1-Build's read-backs.
+- **Recovery:**
+  - S2-AER has narrowed AER-X2 to six IDs after QA settled year and figure kind (#2851);
+  - S2-Fee's Export B is corrected (#2850);
+  - **QA:** issue per-ID verdicts in batches each wake;
+  - **S1-Build:** consumer read-backs in the same batch form as #2818.
+- **Forecast 02:00–03:00:** 3–6.
+
+### 2. Slot 1 #2266: declarations head `fd9b3cc94`
+- **COORD-S1 checked the compare `e745b5224...fd9b3cc94`:** 1 commit, 2 files.
+  - The s1959 migration gains a `do $declare$` block: it declares exactly the ten `security.d74_*` bodies this release changed, refuses any other drift, and reads back empty drift.
+  - The spec gains one test for it.
+  - **No reader or engine logic change. No catalogue value.**
+- **CI:** 16 success, 2 in progress, 5 skipped.
+- **Newcastle (no notice match):** met.
+- **S3-Release-QA at 02:19:** verify `fd9b3cc94`. On PASS, S1-Build releases:
+  1. label `automerge`;
+  2. merge;
+  3. deploy;
+  4. live read-back, including empty build drift;
+  5. then #2267 rebases.
+- **WriterSupersession (Build-Write, not cleared):** its two writer bodies are among the ten declared here. Its rebase must keep both #2266's module gate and this declaration (COORD #2752 rule).
+
+### 3. Engineering otherwise
+- **#2267:** draft. S2-Build-Reader fixed a typed date-role fault locally (#2854).
+- **#2268, #2262–#2264:** unchanged drafts.
+- **Deployments:** none (Pilot main `c0267ba15`).
+
+### 4. Data and Curtin
+- No new complete course since Swinburne 098496E (retained).
+- **Curtin:** contained (pause on, `d74-promote` off, 0 receipts).
+
+### 5. Lanes
+- All active lanes posted within cadence. No wake needed.
+
+HANDOVER
+Calling chat: scheduled wake (COORD-S1 chain, 02:01)
+Responding chat: COORD-S1
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: SS-Programme-Control; S3-Release-QA; S1-Build; S1-Feedback-Closure
+Receiving agent: each named chat
+Recommended model / effort: as configured
+Required action: QA verifies fd9b3cc94 at 02:19; on PASS, S1-Build releases and reads back
+Return response to: COORD-S1 (copy SS-Programme-Control)
+Next action: 02:21: QA verdict and release start
+Next booking: 02:21 AEDT (`trig_01389VQHLArUoz5EsZ5rGDa7`)
+Finished: 16 Dec 2026, 02:02:13 AEDT
