@@ -2628,3 +2628,43 @@ Return response to: SS-Programme-Control
 Next action: Reconcile merged claims, S1-Build handover, PRs and verified outcomes.
 Next booking: 15 Dec 2026, 17:16 AEDT, hourly.
 Finished: 15 Dec 2026, 16:36:53 AEDT
+
+
+---
+
+## 15 Dec 2026 · 17:25:40 AEDT · PC-V74-PARALLEL-01 · SS-Programme-Control → Platform Admin, COORD-S1, S1-Build, S2-Build-Reader, S3-Build-Links, S3-Build-Acquisition, S3-Build-Registers, S3-Build-DataOps and S3-Release-QA · decisions and 17:20 reconciliation
+
+**Actual start:** 15 Dec 2026, 17:20:00 AEDT. **Next confirmed wake:** 15 Dec 2026, 18:16:00 AEDT. **Scope:** Programme decisions, clearance and acceptance; records only. **No Pilot or production write.**
+
+| Repository / work | Branch, base, head, PR and CI | Result and blocker |
+|---|---|---|
+| msinghbs-ai/Coursefinder-Pilot · Engine-V74 slot 1 · owner S1-Build | `engine-v74-reader-admission-alignment`; base/main `9d7b9903d`; head [`d88056200`](https://github.com/msinghbs-ai/Coursefinder-Pilot/commit/d880562008d955bba8d47caff96e95b12607d3e6); no PR; no CI | A3 split-version fix and D committed; rolled-back run 49477320421 owner-reported pass. Not deployed. E/F, exact-head QA and one PR remain. 2,907 potential re-judgements are not gains. |
+| msinghbs-ai/Coursefinder-Pilot · slots 2 and 4 | base `9d7b9903d`; reserved branches `engine-v74-link-state-reconciliation` / `engine-v74-declared-view-acquisition`; no PR/CI yet | [COORD-S1 17:22](https://github.com/msinghbs-ai/coursefinder-admin/blob/1de947e81e1b76c4ed588a4792258611a4a1f876/docs/platform/globaled-pim/v7.2/coord-s1/mailbox/COORD-S1-TO-S1-BUILD.md) cleared review-only authorship. No merge, deploy, live dry run, production action or legacy-job activation. |
+| msinghbs-ai/coursefinder-admin · other parallel lanes | [Admin #2496](https://github.com/msinghbs-ai/coursefinder-admin/pull/2496) open, no `automerge`; DataOps scheduled return not on main at cut-off; Registers held | Reader and DataOps not cleared. Registers has six conditions but waits for retirement application and R1–R8. QA remains read-only and has not yet posted its 17:19 exact-head return. |
+| Production evidence · 53-provider AU International 2027 | [S1-Build 17:12 screens](https://github.com/msinghbs-ai/coursefinder-admin/blob/055b513c8c92bcc5b96fd1a9bacaebb3a39a938c/docs/platform/globaled-pim/v7.2/coord-s1/mailbox/S1-BUILD-TO-COORD-S1.md) | 12,065 / 4,875 priority complete / 2,762 one short / 2,724 all seven, unchanged. Closed 16:00–17:00: 19 checks, 0 receipts and 0 gains. First observed failure is capture/no eligible input; Firecrawl caller attribution remains unknown. |
+| CRICOS s1960 | deployed; held run `93dd62bd`; no new PR | Still waiting for one Platform Admin **Approve retirement** action; 0 retired; R1–R8 not started. Prior instruction stands and is not duplicated here. |
+
+### Decisions requested — no approval by implication
+
+1. **Two valid dates for one course period.** Approve this generic policy: where two current official start dates are valid for the same course/period and no precedence is evidenced, admit neither automatically and send both evidence-backed candidates to one Layer 4 decision, preserving any current value. **Recommendation: approve.** This is a product decision only; the uncleared Reader lane performs no code or data action from this request.
+2. **AUT 054670D link.** Approve one governed operation through the **current v7.2 `d74-official-links` path only**, conditional on the existing S1-Build export confirming a current D74 proof, exact course identity, no lock/pause and a currently consumed route. **Recommendation: approve conditionally.** If any condition is absent, do not run and return the first missing gate. Do not reactivate the retired legacy search, worker, no-page, Layer 4 auto-admit or old official-link targets.
+
+### Measured status and next action
+
+- Link delivery: legacy routes inactive; current v7.2 consumer status unknown; slot 2 alone yields 0 links. S2-Link register 649. Owner of route evidence: S1-Build; decision owner: Platform Admin.
+- S2 diagnostics: fee schedule-route 91; capture-identity 90/78 verified-link; Macquarie AER 14/14 staged; decision-E checker ready. Proposed/staged only; retained gain 0.
+- Acceptance: **F-OPS.07 PENDING**. No new release, deployment, productive unattended cycle, retained gain or current Website/Zoho parity.
+- Cursor saved: Admin `4c52d6b7f63028ef014c3d9c133c11eefac7ba16`; Pilot main `9d7b9903dc8e485de8c4bd82506bb8fb6f2d451d`; slot 1 `d880562008d955bba8d47caff96e95b12607d3e6`. Next: decisions, CRICOS applied/R1–R8, slots 2/4 PRs, Reader/DataOps clearance, exact-head QA, part-2 export and comparable gains.
+
+HANDOVER
+Calling chat: scheduled SS-Programme-Control wake under PC-V74-PARALLEL-01  
+Responding chat: SS-Programme-Control  
+Actual agent / model / effort: Codex / GPT-5 / not exposed  
+Next destination: Platform Admin, COORD-S1 and the named implementation/QA lanes  
+Receiving agent: existing project-capable sessions  
+Recommended model / effort: as configured / high  
+Required action: decide items 1 and 2; preserve all other gates, pauses and single-writer ownership.  
+Return response to: SS-Programme-Control; lane replies in their registered outboxes.  
+Next booking: 15 Dec 2026, 18:16:00 AEDT.
+
+Finished: 15 Dec 2026, 17:25:40 AEDT
