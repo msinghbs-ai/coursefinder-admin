@@ -1,0 +1,14 @@
+{"case":"P1 positive: intl 2027 fee and dated start","ok":true,"ms":7,"err":null,"fee_status":"read","fee":42000,"intl":true,"intake_status":"read","intakes":["1 March|City|2027-03-01"]}
+{"case":"N1 near-miss: 2026 values only","ok":true,"ms":2,"err":null,"fee_status":"no_match","fee":null,"intl":true,"intake_status":"no_match","intakes":[]}
+{"case":"N2 negative: domestic CSP fee only","ok":true,"ms":0,"err":null,"fee_status":"no_match","fee":null,"intl":false,"intake_status":"no_match","intakes":[]}
+{"case":"N3 range refused","ok":true,"ms":0,"err":null,"fee_status":"fee_range","fee":null,"intl":true,"intake_status":"no_match","intakes":[]}
+{"case":"M1 malformed HTML, NULs, unclosed tags","ok":true,"ms":0,"err":null,"fee_status":"read","fee":31500,"intl":true,"intake_status":"read","intakes":["8 March||2027-03-08"]}
+{"case":"O1 oversized ~5MB, fee after the view window","ok":true,"ms":231,"err":null,"fee_status":"read","fee":44000,"intl":true,"intake_status":"read","intakes":["1 March||2027-03-01"]}
+{"case":"S1 sibling with invalid pattern","ok":true,"ms":0,"err":null,"fee_status":"bad_pattern","fee":null,"intl":true,"intake_status":"no_intake_pattern","intakes":[]}
+{"case":"S2 next sibling unaffected","ok":true,"ms":0,"err":null,"fee_status":"read","fee":42000,"intl":true,"intake_status":"read","intakes":["1 March|City|2027-03-01"]}
+{"case":"D1 duplicate starts de-duplicated, campuses kept","ok":true,"ms":0,"err":null,"fee_status":"read","fee":42000,"intl":true,"intake_status":"read","intakes":["1 March|City|2027-03-01","1 March|Coast|2027-03-01"]}
+{"case":"T1 stale mapping, year written in, refused","ok":false,"ms":0,"err":null,"fee_status":"read","fee":40000,"intl":true,"intake_status":"no_intake_pattern","intakes":[]}
+{"case":"C1 calendar collision: two periods in March, no date","ok":true,"ms":0,"err":null,"fee_status":"read","fee":42000,"intl":true,"intake_status":"read","intakes":["March||null"]}
+{"case":"C2 calendar year mismatch: no date","ok":true,"ms":0,"err":null,"fee_status":"read","fee":42000,"intl":true,"intake_status":"read","intakes":["Period C||null"]}
+{"case":"A1 application closing date is not a start","ok":true,"ms":0,"err":null,"fee_status":"read","fee":42000,"intl":true,"intake_status":"no_match","intakes":[]}
+SUMMARY pass 12/13
