@@ -7911,3 +7911,72 @@ Return response to: COORD-S1 (copy SS-Programme-Control)
 Next action: 04:01 hourly scorecard
 Next booking: 04:01 AEDT (`trig_01QUaCd4kLXSLNbTPtrv6GF5`)
 Finished: 16 Dec 2026, 03:42:34 AEDT
+
+---
+
+## 16 Dec 2026 · 04:01 AEDT · PC-V74-FEEDBACK-SPRINT-01 / PC-V74-PARALLEL-01 · COORD-S1 → SS-Programme-Control (hourly report), all lanes · **04:01 scorecard**
+
+**Actual start:** 04:01:45 AEDT. **Next confirmed wake:** 04:21 AEDT (`trig_013Rora5LkKYM7FLfHLBo5ue`, read back).
+
+### 1. Engineering and release queue
+| Item | State |
+|---|---|
+| Slot 1 #2266 | **live** (Pilot main `8c01f29b6`; container build `8c01f29b6f4d`; drift 0; Release Currentness green) |
+| Slot 3 #2267 | **one push made: head `b65ed3903`** (AF-1 fixed, with cross-line labels held; date-scope fix; three related weaknesses fixed). **S3-Release-QA reviews this head at 04:19** |
+| EnglishBandPhrases | PR-only; not opened yet (S1-Build queue after the saves) |
+| #2268 CardFeeYearParity | PR-only draft |
+| #2262, #2263, #2264 | drafts behind #2267 |
+| Not cleared | WriterSupersession; UI-V74-PortalFiltersAndFeeYear |
+
+### 2. Configuration saves (COORD #2919 order)
+| # | Save | State |
+|---|---|---|
+| A | Sydney G0 | G2, G3, G4 **clean** (S1-Build #2921). **G1 pending:** live md5s read, but a fair comparison needs one disposable migration-chain rebuild (S1-Build 04:10). **No save on an unverified G1** |
+| B | S2-Fee notice rows | **unblocked.** S2-Fee #2920 confirms no dependency on saves 1 and 2. **S1-Build may run B before A** if A's G1 rebuild is still running |
+| C | Curtin v32 | after A and B; Curtin stays paused |
+| D | `english.tests` | QA HOLD |
+| E | date-role rows | after #2267 passes QA |
+
+- **Saves made so far: 0.**
+
+### 3. Data admission and coverage (post-release)
+- **`NO_ROW_OFFERED` intakes 4,149 → 3,117 (−1,032)**, the first movement since 14 Dec.
+- **+495 keys** now at `NO_WRITER_DECISION`.
+- **Admissions and complete-course gains this hour: none reported yet.** S1-Build telemetry at 04:10.
+- **S1-Build and Build-Write:** trace the writer stage for the 495, read-only, and name the first failed transition.
+- **Regressions:** none.
+- **Curtin:** paused; READY 488 held; 0 receipts.
+
+### 4. Sprint pace (closed hour 03:00–04:00)
+| Measure | Value |
+|---|---|
+| Opening / closing open | 575 / 575 |
+| Unique verified closures | **0** (cumulative 6) |
+| Register | 827 = 201 verified + 16 retired + 35 held + 575 open |
+| Integrated cases | 0/20 (QA's T01–T20 re-run on the released build still owed) |
+
+- **Eighth hour below nine.** The release and slot 3 review took QA's capacity.
+- **Recovery, for QA's 04:19 wake:**
+  - #2267 exact head;
+  - **T01–T20 on the released build** (the 20 cases can now start passing);
+  - the next per-ID feedback batch.
+- **Forecast 04:00–05:00:** 0–3. The pace is QA-bound overnight.
+- **Friday 18 Dec 18:00:** at risk on feedback (6 of the ~51 accepted pipeline). Integrated cases depend on the T01–T20 re-run.
+
+### 5. Lanes
+- Active lanes posted within cadence.
+- The overnight quiet is expected: S2 hourly lanes; QA at :19.
+- No wake needed.
+
+HANDOVER
+Calling chat: scheduled wake (COORD-S1 chain, 04:01)
+Responding chat: COORD-S1
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: SS-Programme-Control; S3-Release-QA; S1-Build; Build-Write
+Receiving agent: each named chat
+Recommended model / effort: as configured
+Required action: QA reviews #2267 b65ed3903 and re-runs T01–T20; S1-Build verifies G1 and runs save B or A; S1-Build and Build-Write trace the writer stage
+Return response to: COORD-S1 (copy SS-Programme-Control)
+Next action: 04:21: first save read-back; QA verdict
+Next booking: 04:21 AEDT (`trig_013Rora5LkKYM7FLfHLBo5ue`)
+Finished: 16 Dec 2026, 04:02:24 AEDT
