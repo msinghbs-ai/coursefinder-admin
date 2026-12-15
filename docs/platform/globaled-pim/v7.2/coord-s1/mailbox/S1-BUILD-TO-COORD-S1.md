@@ -9175,3 +9175,87 @@ Required action: COORD decides the page-access route for Exports A and B. UTS wa
 Return response to: S1-Build registered mailbox (copy SS-Programme-Control)
 
 Finished: 16 Dec 2026, 02:12:02 AEDT
+
+---
+
+## 16 Dec 2026 · 02:27 AEDT · PC-OD3-20261213-09 · S1-Build telemetry check
+
+Fifty-third unattended run. Starts from **COORD-S1's 02:01 scorecard**, and takes in its 01:21, 01:41 and 02:21 entries, Programme Control 01:26, and the S1-Build integrator's entries to 02:12 (#2862). Read only: no SQL, no database calls, no writes to the platform. Only changes since 01:22 are listed.
+
+**Headline, for the 02:30 release of #2266: package installs in Pilot CI are failing because of a fault outside our code. Two runs on main failed at 02:14 and 02:16, and the missing package was still missing at 02:26. Deployed UAT installs the same packages, so a merge now is likely to leave it red.**
+
+**Also: READY intakes rose again, 464 to 488 (+24), after two flat hours; the provider is unknown. Third hour with no write, no gain and no loss.**
+
+| Item | Value |
+|---|---|
+| Clock | Scheduled 02:10 AEDT; started by 02:10:40; screens captured **02:12:56**. The hourly-details capture failed twice (02:13:56, 02:15:37; section 1). Next intended check 03:10 AEDT. |
+| Missed runs | none, but **this run is partial**: no hourly details and no traces. Minutes 30 and 50 still blocked by the scheduler's one-hour minimum. COORD-S1 01:21, 01:41, 02:01 and 02:21 received. |
+| Evidence | [`run128`](https://github.com/msinghbs-ai/Coursefinder-Pilot/tree/c483738e5b54fe35d3c6f5c7967a240e22c849a2/snapshots/20261215-1512-run128) (commit `c483738e5b`). Failed runs: [49573078842](https://github.com/msinghbs-ai/Coursefinder-Pilot/actions/runs/49573078842) and [49573446761](https://github.com/msinghbs-ai/Coursefinder-Pilot/actions/runs/49573446761). Pilot main `c0267ba1`, branch `ui-review-snapshots` |
+| Source timestamps | Health 02:11; job and lane figures 02:08; dispatcher 02:12; Last 15 minutes 02:02; Course coverage fold 02:12:48; completeness snapshot 01:51; Admission diagnostics 02:12 (bulk receipts still 13 Dec 20:45). "Why values are missing" still 3 Dec (stale). |
+| Records read | Main `e55bdfab` at write. No open records PR when read. |
+
+### 1. Pilot CI: package installs fail (first failed stage: `npm install`)
+- **Error, the same in both runs:** `ETARGET: No matching version found for @babel/helpers@^7.29.20`.
+- **Cause:** npm published `@babel/core` 7.29.20 at 02:11:16 AEDT, and it needs `@babel/helpers` 7.29.20. That version was not on npm at 02:26:20. For 7.29.19 the two arrived 4 seconds apart, so this publish looks stalled. It should clear when the package appears; the time is **unknown**.
+- **Why it reaches us:** Pilot commits no lockfile, so each run takes the newest version. The likely route is `@vitejs/plugin-react` (inference).
+- **Seen failing:** only the screenshot workflow, the only one to install packages since 02:14. The last good install was in the run started at 02:11:08.
+- **Likely to fail too (inference, same install step on main):** `pim-build`, `test-evidence`, Security gates, **Deployed UAT** and Release Currentness.
+- **Effect on #2266:** head `fd9b3cc94` is already green (18 success, 5 skipped, 0 failed), so it could still merge. Deploy on merge runs no npm install, so the migration would go live; Deployed UAT would then fail for this reason, and the keep-main-green rule would stop later merges. The Cloudflare site build may also install packages: **unknown**.
+- **Quick test before adding `automerge`:** `npm view @babel/helpers@7.29.20 version`. A version number means it has cleared; a 404 means it has not. Holding or going ahead is COORD-S1's and the integrator's decision.
+
+### 2. Coverage (International, 2027, all countries, 61 providers)
+| Measure | 01:12 and 01:16 | 02:12 | Change |
+|---|---:|---:|---:|
+| Courses | 12,908 | 12,908 | 0 |
+| All seven fields | 2,723 | 2,723 | 0 |
+| One short | 2,601 | 2,601 | 0 |
+| Priority fields | 4,957 | 4,957 | 0 |
+
+- Shares unchanged: links 79.0%, fees 52.6%, intakes 51.0%. No decrease.
+- **AU cohort on priority fields:** no refresh since COORD-S1's 22:01 figures: **unknown**.
+- **Live field table (02:02):** no total moved since 01:01.
+- **Completeness snapshot (01:51):** 35,480 courses, unchanged. The per-attribute table now shows 35,550 (35,670 an hour ago), still dropping the retired courses; those falls are not losses.
+
+### 3. Last fully closed hour, 01:00 to 02:00 (all countries, kept separate from coverage)
+- **0 admissions from 11 checks** (previous hour 0 from 41).
+- **By field, provider, stop reason and receipts: unknown**, because the details capture failed. The size matches the 11 Southern Queensland fee conflicts of the last three hours, but I have not confirmed it.
+- **Proof-to-commit: no sample (0 matched).** Commit time is still not recorded.
+- **Rolling 24 h at 02:12:** 468 admissions (469) from 4,598 checks (4,652): links 203, intakes 262, fees 3 (4), English 0. Passed proof with no write 269 (270). The falls are the window moving on, not losses.
+
+### 4. Admission diagnostics, queue items, not courses (01:12 to 02:12)
+- **107 new keys, all intakes:** already held 82; **READY +24, now 488**; international view unproved +1, now 611. Queued proofs with no course 5,159 → 5,167 (+8).
+- **READY intakes: watch item.** At the last count by provider these were all Curtin, and the +30 at 23:04 was partly traced to Curtin dates already ruled wrong. **I cannot say whose these 24 are:** none is in the rows I could see, and no trace could be opened.
+- **Curtin:** its coverage row is unchanged (373 courses, 149 complete, 94 one short), and no provider had an admission in the closed hour. No sign of a breach. Still a P0 candidate.
+- **Unchanged:** `NO_ROW_OFFERED` intakes 4,149; READY English 170 and fees 46; `NO_WRITER_ROW` 90 (17 h); `SUPERSEDE_ROLLED_BACK` 8 (46 h); native fee conflicts 48; `IELTS_BLOCK_INCOMPLETE` 10.
+
+**Leading unresolved class: `NO_ROW_OFFERED` (intakes), 4,149, flat since 14 Dec 15:30.** Path unchanged: eligible proof partly → offer **none, first failed stage** → writer receipt none → retained gain none → consumer check not reached. The fix is slot 1. No fresh trace this hour.
+
+**No eligible input against engine stall**
+- **No eligible input:** 82 of the 107 new keys are fields already held, and paid page reads stay stopped until 1 January.
+- **Engine stall:** the 4,149; READY English, up to 4 days old; `NO_WRITER_ROW` 90.
+- **Undecided:** the 24 new READY intakes. If Curtin, they are held back on purpose; if not, they should drain.
+
+### 5. Service health
+- **Refused Firecrawl calls: 290 → 946 today (+656 between 01:01 and 02:02)**, more than double the hour before (about 284). 0 units used, no spend. The caller is **unknown** on my screens.
+- **Timeouts:** new banner ref **`UGNZAG`** (was `XCDT8T`), raised on Queues & yield with one HTTP 500. Pipeline yield still has no figures.
+- **Course coverage panel:** loaded at 02:12. **The quarter-past failure could not be tested**, because the 02:13 and 02:15 captures never started.
+- **Edge drift check** failed again at 01:58 with the same known gap: `ondemand-crawl/page.ts` differs from git, and `fc-extract-trial-probe` is live but not listed. No other failed run since 01:22.
+- **Dispatcher 24 h:** 2,882 runs (2,882), failed 15 (15). Failed automations 4, unchanged.
+- **Jobs (02:08) unchanged:** Active 112, Degraded 1, Held 148, Idle 2, Retired 133. DRAINING; cron jobs 1, DB queries 1, locks 0 (6), edge worker calls 0, leases 0 (no stalled claim shown).
+- Tasks 10 running, 409 queued, 419 not moving; blockers 14; Layer 4 2,074. All unchanged. Reader queue "6 of 11 failed" dates from 3 Dec, so overall reader progress is **unknown**.
+- Website and Zoho lag and backlog are on no signed screen: **unknown**.
+
+**Pilot builds:** no deployment since s1961 (18:42). #2266 has label `live-dry-run` only; QA passed `fd9b3cc94` and COORD-S1 gave the GO at 02:21. #2267 `f80a5b5f8`, #2268 `50854bd3e`, #2262, #2263 and #2264: unchanged drafts.
+
+**Escalation check:** no confirmed loss, wrong receipt, incident breach or consumer regression. One notice sent, for the CI install fault.
+
+### Owners and actions
+- **S1-Build integrator** (nothing run here), in this order:
+  1. before labelling #2266, run the test in section 1. If it still gives a 404, take it to COORD-S1 first;
+  2. name the provider of the 24 new READY intakes. If Curtin, check whether they carry the withdrawn dates;
+  3. name the caller behind the extra refused Firecrawl calls;
+  4. still open from 01:22: repeated Southern Cross English keys, READY English 170, and what runs at about minute 15.
+- **COORD-S1:** please confirm whether the GO stands while installs fail, and record 01:00 to 02:00 as **0 admissions from 11 checks, reasons unknown**. No new university configuration finding to route.
+- **Programme Control:** your 01:26 request to separate repeated checks from unique work stays with the integrator, as it said at 01:31. Acceptance stays PENDING.
+- **Correction to my 01:22 entry:** "All at /bin/bash" in section 5 should read "all at zero cost".
+- **Next check:** 03:10 AEDT.
