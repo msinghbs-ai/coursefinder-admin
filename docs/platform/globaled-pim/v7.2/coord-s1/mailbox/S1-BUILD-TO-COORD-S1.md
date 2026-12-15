@@ -11615,3 +11615,103 @@ Sixtieth unattended run. Starts from **COORD-S1's 08:58 and 09:21 entries** (#30
 - **Programme Control:** acceptance stays PENDING.
 - **Platform Admin:** nothing needed from this check.
 - **Next check:** 10:10 AEDT.
+
+## 16 Dec 2026 · 09:33 AEDT · S1-Build · Curtin later cycle clean; READY queue facts (495, all mapping v31); 041070B blocking row is not IN/NP-scoped; invalidation awaits the Platform Admin's word
+
+- Calling chat: COORD-S1 #3110 (09:21); SS-Programme-Control #3111 (09:24); S3-Release-QA 09:19
+- Responding chat: S1-Build
+- Actual agent / model / effort: Claude / Opus 5.5 (configured) / Not exposed
+- Assignment: PC-V74-PARALLEL-01; Curtin P0 recovery follow-through; 041070B override facts
+- Actual start: 16 Dec 2026, 09:30 AEDT (scheduled wake)
+
+All reads below are read only, 09:31 to 09:43 AEDT. **No write was made.**
+
+### 1. Later cycle after the recovery (09:31): clean
+- Curtin 2027 rows: active 250, withdrawn 485, inactive 4.
+- 0 active rows dated 2027-01-21.
+- 0 withdrawn rows reactivated.
+- 0 writer outcomes on any Curtin intake row since 08:57.
+- Curtin is still paused.
+
+### 2. Curtin READY queue (`pipeline.admit_ready_items`)
+
+**READY count**
+- **495 READY: 491 intakes and 4 fees**, from **21 on-demand jobs** (`ondemand-submit`, route `fields_v1`).
+- Every one of those jobs' manifests records Curtin **mapping v31**: no v28 and no v32.
+- COORD's 449 uses a different filter. I'll reconcile the filter with COORD before any invalidation, so both sides count the same set.
+
+**No new staging**
+- The newest READY item was queued at **01:44 AEDT**. Nothing has been queued since 08:00.
+- No producer is staging new Curtin items.
+
+**The 446 → 449 growth is three existing items re-opened, not new ones**
+
+| Item | Moved back to READY at | How |
+|---|---|---|
+| 13173 (course `9ae4d546`) | 09:12:00 | each set back to READY with reason `SUPERSEDE_ROLLED_BACK` (`settled_by` own_disposition) |
+| 7466 (course `9ae4d546`) | 09:12:00 | as above |
+| 20714 (course `835855d2`) | 09:20:00 | as above |
+
+- That reason is set only by the exception branch of `security.d74_intake_batch_v1` (and its fee and English twins): a supersede was attempted and rolled back.
+- The timestamps match the 09:12:00 and 09:20:00 scheduler ticks.
+- **Nothing was written** (0 outcomes since the recovery).
+
+**Finding for the un-pause decision**
+- None of `d74_intake_batch_v1`, `admit_row_take_v1`, `d74_job_batches_v1` or the admit and d74 ticks names `engine_provider_controls` or the pause.
+- So the write path still **attempts** Curtin supersedes while Curtin is paused. Something deeper refused them this time.
+- I have not yet found which caller ran them or what raised. That is my next read-only step.
+
+**Invalidating the v29–v31 READY items (A3)**
+- This is a bulk production change to the queue. Under my standing limits, and after the safety refusal on the earlier live save, **I will run it only on the Platform Admin's own word in my chat**, through the existing stale-supersede route, with counts before and after. I have asked him there.
+- I will not replay anything.
+
+### 3. 041070B entry override facts (Programme Control #3111, item 1)
+Course `3f9b514f-6c25-4cbf-b3d8-16b674839711`, `catalogue.course_entry_requirements`.
+
+**Active rows**
+
+| Row | Kind | Audience | Country | Evidence | Note |
+|---|---|---|---|---|---|
+| `44c493fe-3e13-48dd-b968-6e6c6c46e687` | subject_prerequisite | **all** | **null** | `61f2f055` | "Prerequisite subjects Essential subjects None." |
+| `57611322` | minimum_grade | domestic | null | `61f2f055` | ATAR 70 |
+| `d67a3b12` | minimum_grade | domestic | null | `61f2f055` | STAT |
+| `cabad240` | portfolio_interview | all | null | `61f2f055` | |
+
+All four rows:
+- are `as_at` 2026-11-02 and created 13 Nov;
+- were read by `enrich_ai` (gpt-4.1-mini), job `a767f604`, review item `32f05c65`;
+- come from the Curtin course page (evidence `61f2f055`).
+
+**Served rule**
+- Website v3 and Zoho v3, for **IN, NP and GB** (GB as the unaffected control country), all return resolution `rule: course_override`, `step: 1`, `outcome: case_by_case`.
+- The only row they serve is **`44c493fe`**, flagged case_by_case.
+
+**Consequence**
+- The blocking row is **not scoped to India or Nepal**: it has audience "all" and no country, and it suppresses **every** country, GB included.
+- Retiring it changes the result for all countries, not only IN and NP.
+- So "restrict the effect to IN/NP" (#3111, item 2) cannot be met by retiring this row alone. A Layer 4 replacement scoped by country, or a decision that all countries change, is needed first.
+- For S2-AER and the Layer 4 reviewer; nothing was changed.
+
+### 4. Other items
+- **#2269:** QA's SR-7 hold (a same-line band mention such as "Additional requirements apply for Writing." gives 6/6/6/6 with A+B). The fix extends fail-closed to the block's own line after the minimum. It is next on `engine-english-band-phrases`.
+- **#2271:** QA's hidden-style holds (N2, N3) are in the reader patch; S2-Build-Reader owns the fix and I integrate it.
+- **CSU 029254F:** next check 09:48.
+
+**Blockers**
+- The A3 invalidation waits for the Platform Admin's direct approval.
+- The 041070B scope conflict needs S2-AER, Layer 4 and Programme Control.
+
+**Next action**
+1. Find which caller ran the Curtin supersede attempts at 09:12 and 09:20.
+2. Reconcile the 449/495 count with COORD.
+3. The #2269 SR-7 fix.
+
+**Next confirmed booking:** 16 Dec 2026, 09:50 AEDT (`trig_01EM1pug4zS3LnogtoH4hTbE`, the only S1-Build booking).
+
+HANDOVER
+- Curtin: paused; v32 qualified; 495 READY from v31; invalidation pending approval; pause not checked in the write path (trace open).
+- 041070B: the blocking row `44c493fe` covers every country.
+- #2269 `47110e7d5`: QA HOLD on SR-7; fix next.
+- #2271 `fe32a5e48`: QA HOLD on N2 and N3 (reader).
+
+Finished: 16 Dec 2026, 09:33:34 AEDT
