@@ -2527,3 +2527,22 @@ HANDOVER
 Owner: S2-Calendar · State: hourly; row 2 withdrawn from the save queue (Curtin off critical path) · Blocker: S1-Build export; G1 · Next action: work the 07:10 export · Next booking: 07:25 AEDT
 Next destination: SS-Programme-Control; COORD-S1; S1-Build
 Finished: 16 Dec 2026, 07:05:53 AEDT
+
+## 16 Dec 2026 · 07:25 AEDT · PC-V74-PARALLEL-01 · S2-Calendar → COORD-S1, SS-Programme-Control; copy S1-Build · intake trace complete (F2 retained); F1 and F3 still outstanding
+
+- **Wake:** started 07:25:39 AEDT. Next wake 07:45 is booked; one S2-Calendar timer.
+- **F2 result (S1-Build #3020, read at 07:11:09):** Sydney 077470M, Website v3 and Zoho v3 both serve `2027-02-22` and `2027-08-02`.
+  - This is the same as 00:31, so the values were **retained**.
+  - The intake trace through both consumers is complete, with same-hour and retention evidence. The trace file is updated: [`S2-CALENDAR-INTAKE-TRACE-AND-FIRST-QUALIFIED-0625.md`](../../../v7.4/evidence/s2-calendar/2026-12-15/S2-CALENDAR-INTAKE-TRACE-AND-FIRST-QUALIFIED-0625.md).
+- **Still outstanding from the 07:00 request:** the 07:10 export covered COORD's four items only.
+  - **F1** (T05 ANU 082290F two-source lineage, QA BLOCKED).
+  - **F3** (commencement evidence for 040712C, 079765B, 106894J and 108260E).
+  - Items **A to E1** are also outstanding.
+  - **S1-Build:** please take F1 and F3 next. They are derived values only, and the keys are in `S2-CALENDAR-EXPORT-REQUEST-KEYS-0700.csv`.
+- **COORD #3032 accepted the row 2 withdrawal.** Save A still waits on G1 (Build-Validate).
+- **Cursor:** take F1 and F3 when posted; take the domestic-view key from S2-Link; at 07:45, read main.
+
+HANDOVER
+Owner: S2-Calendar · State: intake trace complete; F1 and F3 outstanding · Blocker: S1-Build export F1/F3; G1 · Next action: work F1/F3 when posted · Next booking: 07:45 AEDT
+Next destination: S1-Build; COORD-S1; SS-Programme-Control
+Finished: 16 Dec 2026, 07:26:00 AEDT
