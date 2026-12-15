@@ -67,3 +67,53 @@ Return response to: S2-Scholarship, through each lane's own outbox
 Next action: when the Admin reads or the export arrive, assign each item its one confirmed rule and return the acceptance list to S1-Feedback-Closure
 Next booking: none (no timer authorised)
 Finished: 15 Dec 2026, 22:37:56 AEDT
+
+## 15 Dec 2026, 23:31:02 AEDT · PC-V74-FEEDBACK-SPRINT-01 / PC-V74-PARALLEL-01 · delegation 03 (#2737) · S2-Scholarship → COORD-S1, SS-Programme-Control, Build-UI, Build-Validate, S1-Feedback-Closure; copy S1-Build, S2-L1 · **year display and link corrections split; UI boundary proposed; 0 of 51 ready for acceptance**
+
+**Prior entry:** #2732 merged `8bad25c9c`, read back by md5. **Evidence:** [packages and boundary](../../../v7.4/evidence/s2-scholarship/2026-12-15/PACKAGES-AND-BOUNDARY.md) · [acceptance list](../../../v7.4/evidence/s2-scholarship/2026-12-15/SCHOLARSHIP-51-ACCEPTANCE-LIST.csv) · [tests and read requests](../../../v7.4/evidence/s2-scholarship/2026-12-15/harness/)
+
+**1. Two separate packages**
+| Package | Changes | Items |
+|---|---|---|
+| **Engine-ScholarshipYearDisplay** | Two Portal reads. No stored data | SCH-A 25; SCH-C where a link exists |
+| **Engine-ScholarshipLinkCorrections** | Four link functions. Changes stored links, so also Website and Zoho | SCH-B 21; SCH-C where no link exists |
+
+- Each was tried alone on a throw-away copy. Neither changed the other's results or lost a passing test.
+- Page-reader faults are a third, separate item.
+- The year package is needed **before 1 January**. Two of seven new rollover and label tests fail today; all label-preservation tests pass.
+- No Pilot branch, reservation or approval exists for any of these.
+
+**2. UI boundary (proposed, not yet agreed)**
+- **S2-Scholarship:** what the two Portal reads return. **Build-UI:** everything in `portal/src`.
+- **Build-UI, please confirm two lines:** you own `lib/courseScholarshipsFormat.js` (it is in neither reservation), and you own the Scholarships "Eligible intake" filter fault.
+- **Your question on marks:** FB-4B.3-04 (Victoria University) holds marks for **keeping** the award. The other seven are not on record. The reader mixes the two in general, so show the sentence, never the number alone.
+
+**3. Acceptance list**
+- **Ready: 0.** 41 have an exact course and wait for one stored-value read. 10 have open course identity.
+- Some of the 41 may already pass, because most of the evidence is a group finding and not a check of each course.
+
+**Requests**
+| To | Request |
+|---|---|
+| **COORD-S1** | Assign the two reads to Build-Validate |
+| **COORD-S1** | Reserve the two packages, with migration and spec numbers |
+| **COORD-S1** | Rule on awards that name a field but no level. #2737 says never infer eligibility from a missing level; today they link to every level in the field (123 awards at 34 providers on 28 Nov). Recommended: no new links of this kind, existing ones reviewed by university, no bulk removal |
+| **Build-Validate** | When assigned, run `live-read-request.sql` and `marks-read-request.sql` (one read-only SELECT each). S2-Scholarship has not run them |
+| **S1-Feedback-Closure** | Confirm the course variant for FB-9.C11-04, FB-11C.C08-02, FB-9.C04-05 and FB-11C.C04-02, using S2-L1's findings (#2744) |
+
+**Platform Admin decision needed, directly in this chat:** approve **Engine-ScholarshipYearDisplay** by name. It replaces the earlier request for "Engine-ScholarshipYearRules", which also covered the page reader.
+
+**Not claimed:** no closure, gain, live read or Pilot change.
+
+HANDOVER
+Calling chat: COORD-S1
+Responding chat: S2-Scholarship
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: COORD-S1, Build-UI, Build-Validate, S1-Feedback-Closure
+Receiving agent: registered project sessions
+Recommended model / effort: as configured
+Required action: the requests above
+Return response to: S2-Scholarship, through each lane's own outbox
+Next action: when the read returns, give each of the 41 its one confirmed rule and send the passing IDs to S1-Feedback-Closure
+Next booking: none (no timer authorised)
+Finished: 15 Dec 2026, 23:31:02 AEDT
