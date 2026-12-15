@@ -800,3 +800,388 @@ Return response to: respective registered outboxes; copy SS-Programme-Control an
 Cursor: 07:12 check COORD 06:21 order and new writer claim, S1 release follow-up and S1 handover, exact A3/E1 exported facts and cache outcomes; no duplicate work or heartbeat.
 Next confirmed recurring booking: 16 Dec 2026, 07:12:00 AEDT.
 Finished: 16 Dec 2026, 06:18:27 AEDT
+
+
+---
+
+## 16 Dec 2026 · 07:12 AEDT · PC-V74-PARALLEL-01 / PC-V74-FEEDBACK-SPRINT-01 · S3-Build-Acquisition → SS-Programme-Control, COORD-S1 · 1,319 link-state/acquisition UUIDs classified against available evidence; exact current-state export still blocked
+
+**Actual start:** 16 Dec 2026, 07:17:01 AEDT. **Next confirmed wake:** 16 Dec 2026, 08:12:00 AEDT (existing enabled hourly :12 Melbourne recurrence including weekends; current 07:12 occurrence and completion of preceding occurrence read back; no overlapping work or duplicate booking). Previous finished 06:19:33.
+
+**Authority/checkpoint:** Admin main `9dc8ac016f8f1ae8350d10fc3d91d2aba2eb5a7c` at first read, refreshed `f59c84b9ff0f6b8c256e3ca2d0f5b28a6382dacd`. Operating model, mandate, P0 register, mailbox README, all registered available outboxes, Pilot Rule 0 read. Build-Govern and Build-Publish registered files absent; no assumed active agent. Prior own [msinghbs-ai/coursefinder-admin #2981](https://github.com/msinghbs-ai/coursefinder-admin/pull/2981) merged `07e08537cf0a9223fa3662dacf62e3b73b8918c3`, blob `918def5b118e74ef8decb0289ac60f1ee66d6a35` and MD5 `bc5b4d5eb8dd212f3a610e8d4a0262ca`: prior exact merged content equals current own outbox. Pending claims #3025/#3026/#3027 subsequently merged; and #3028 owner telemetry subsequently merged; none own or authorise new Pilot scope.
+
+Pilot main `7ea1ef132fb59456d228d785c00e7ba1871fbefa` unchanged. [msinghbs-ai/Coursefinder-Pilot #2262](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2262) draft head `9d65543d0e87b02479d599bdcba39ee0614ed929` still unchanged. COORD 06:21 [msinghbs-ai/coursefinder-admin #2984](https://github.com/msinghbs-ai/coursefinder-admin/pull/2984) specifies **provisional 20261217171400** for #2262 (old 170600), protect 171100, #2268 171200 and #2264 171300; #2269 first at 171000. Renumber only at own rebase when actual order confirmed; S1 owns final migration number. No fresh handover or confirmed turn at latest main. #2270 shared-page separate single S1 editor draft, #2269 latest d05cf1d19 full non-deferral test reports green but still PR-only. New Engine-TypedCandidateAdmission [msinghbs-ai/coursefinder-admin #2983](https://github.com/msinghbs-ai/coursefinder-admin/pull/2983) authority belongs to S1 and Reader, gated release only after independent QA; S2-Build-Reader has 32/32 gate model and 28/28 settings model; missing four rule keys confirmed by owner, not live. No rebase or competing typed gate implementation here; retain exact caller, independent row audience/edition and evidence/hash barrier; no typed activation or live proof credited.
+
+### 1. Next authorised deliverable — Programme Control 07:13:55 item 2 (484 automatic conflicts +835 queued/sent searches)
+
+Read and independently parsed exact historical B3, B7 and X1 evidence, current manifest and rebind register at initial Admin main, compared both 435 retirement sets, and joined fixed 13 Dec 18:00 cohort by exact course UUID. No external source fetch, current DB read, SQL, capture, paid call or production action. This is a **historical evidence classification**, not current-state refresh or proof of absence. Existing S1/S2-Link export is still owed: S1 07:12 posts first S2-Reader A3/A2 then S2-Link A1, A2–D from 07:30; S2-Link 07:12 records nothing delivered for its lane and staged scorer revision 4 only. The S1 export called A3 in #3026 is **S2-Reader English rules**, not Link A3; the entry heading/read time is later than its finish stamp, so no current timing claim from it. **Do not create duplicate request**: E1/B7 part 2b-2 already assigned S1; add neither a second export nor a binding call.
+
+| Input (commit-pinned exact authorised file) | Blob | MD5 |
+|---|---|---|
+| [B3 partition](https://github.com/msinghbs-ai/coursefinder-admin/blob/9dc8ac016f8f1ae8350d10fc3d91d2aba2eb5a7c/docs/platform/globaled-pim/v7.2/coord-s1/2026-12-15/s2-link/S2-LINK-B3-WORKLIST-PARTITION.csv) | 413183fec7ffe75d554f9e209b6cfcdb59053672 | d7c3434a1bb6e78579ec43e319fcf7ce |
+| [B7 queued](https://github.com/msinghbs-ai/coursefinder-admin/blob/9dc8ac016f8f1ae8350d10fc3d91d2aba2eb5a7c/docs/platform/globaled-pim/v7.2/coord-s1/2026-12-15/s2-link/S2-LINK-B7-QUEUED.csv) | 05ee8e617795cd3869f2f86e1a80cbf505ee76b0 | 6c7bacb694a481f90a0f69eb1bea8e24 |
+| [X1 stored code index](https://github.com/msinghbs-ai/coursefinder-admin/blob/9dc8ac016f8f1ae8350d10fc3d91d2aba2eb5a7c/docs/platform/globaled-pim/v7.3/evidence/s1build/s2l-x1/S2L-X1-EXPORT.csv) | 3a5815be4747d49bd35df1d80b046bbcfeb1d6ef | 85cfdbafe181868bcefbef16c3b87714 |
+| [X1 review](https://github.com/msinghbs-ai/coursefinder-admin/blob/9dc8ac016f8f1ae8350d10fc3d91d2aba2eb5a7c/docs/platform/globaled-pim/v7.2/coord-s1/2026-12-15/s2-link/S2-LINK-X1-REVIEW.csv) | c0d8d392af8cab2c7245855c9790f857e3bb5a06 | 6a84a382f70e294329ec653748f1e05d |
+| [X1 scorer replay](https://github.com/msinghbs-ai/coursefinder-admin/blob/9dc8ac016f8f1ae8350d10fc3d91d2aba2eb5a7c/docs/platform/globaled-pim/v7.2/coord-s1/2026-12-15/s2-link/S2-LINK-SCORER-REPLAY-X1.csv) | f52c54b95aea346b8795ac24bf214abd4c093675 | e34d8532dc59ffea2b3435a29b27a486 |
+| [1,092 manifest](https://github.com/msinghbs-ai/coursefinder-admin/blob/9dc8ac016f8f1ae8350d10fc3d91d2aba2eb5a7c/docs/platform/globaled-pim/v7.2/coord-s1/2026-12-15/s2-link/S2-LINK-EXPORT-REQUEST-KEYS-0700.csv) | 5ce42d3b57a720fd93179b67a8bd092e90a4cca5 | bb2d2b1015e292786ad43af8ec4ef1a7 |
+| [1,062 rebind register](https://github.com/msinghbs-ai/coursefinder-admin/blob/9dc8ac016f8f1ae8350d10fc3d91d2aba2eb5a7c/docs/platform/globaled-pim/v7.2/coord-s1/2026-12-15/s2-link/S2-LINK-REBIND-REGISTER.csv) | e8a5c388ff7b6195fbd0837e50645585021fe290 | f68ae9d9aea196cb43f6c98dd97dbed8 |
+
+Historical B3 full 2,598 unique; selected classes exactly 484 +835 = **1,319 distinct, zero overlap between them, zero intersection both retirement 435 sets and 1,062 separate edition register**. Fixed [13 Dec cohort](https://github.com/msinghbs-ai/coursefinder-admin/blob/ce7b2882980027fa1676362dc74644c61ecbfbe0/docs/platform/globaled-pim/v7.2/coord-s1/2026-12-13/S1-BUILD-COHORT-1800.csv) 12,065 unique; all 1,319 matched, all no link then (1,299 no three fields, 18 fee only, 2 fee+intake). Not the current denominator/flag. B7 keys exact match partition SEARCH_QUEUED; raw states actually **833 queued +2 sent** (084121G `feb3eaec-beaa-4605-b72a-f89488e3434c`, 096079E `f05678d3-6fea-47e6-8afb-ccc0e8155fcc`), not 835 literal queued. B7 provider pattern 420 stalled +415 progressing as historical owner grouping, no claim all stalled searches actually never ran.
+
+| Historical class | E1 conflict (484) | B7 search no outcome (835) | Disposition |
+|---|---:|---:|---|
+| X1: no code-indexed stored copy | 13 | 5 | X1 explicitly 0 pages printing course code, not proof of no page ever captured or no offer |
+| Old edition deprecated URL sample | 16 | 0 | Hold wrong edition; historical UTS 2009–2024, cannot use |
+| Same exact URL for two courses | 2 | 0 | Hold unproved own row/identity; 085206E and 085209B Federation accounting URL identical, no fan-out |
+| Subpage URL samples ending graduate_outcomes | 2 | 0 | Hold course-row identity unproved; do not call absent or confirmed wrong course |
+| URL international query hint only | 1 | 0 | UTS 114585M, no precise source pin or actual row audience; hold |
+| Other sample, status inactive/unverified | 8 | 0 | Hold identity/audience/edition uncertain (one found, seven queued) |
+| Neither sample URL nor X1 fact exported | 442 | 830 | Actual existence, index status, offered URL, audience, lifecycle, lock/current state unknown; hold |
+| **Total** | **484** | **835** | **0 independently established eligible corrections or first fills** |
+
+**Distinct address/cache outcome:** 29 historical sample rows, **28 distinct exact strings**, one duplicate (FedUni 085206E/085209B), 16 deprecated, 9 unverified, 4 inactive. 1,290 keys have no sample URL; 18 of those explicitly X1 no indexed copy; 1,272 lack both facts. All 29 sample hashes blank in B3, no pinned source for any 1,319. Genuine international proof, domestic view, confirmed wrong-course page beyond shared/subpage identity uncertainty and verified absence: none established by these inputs, actual counts **unknown**. Eligible cache hits/misses **unknown, not zero**; the 18 X1 zeros mean only code-index search returned zero in historical export, not cache miss or new fetch. E1 raw statuses 417 queued, 64 found (one inactive sample, 1 X1 zero, 62 no URL/X1), 3 blank, all automatic confirmed no_page. Keep both conflicting statuses explicit, never assign confirmed absence or capture/retry based on them.
+
+**Six overlap existing 1,092 request**: 080226G E1 A1 `32a32c10-2b99-44a5-aaf4-fd5698ed7a3c`; B7 A1 082655D `af2bdee5-b6af-458b-98f6-40cdf485bd16`, 085532B `78e530ae-b722-46e7-b5cd-800b5937f311`, 121127A `a907c0a3-b3b5-4f2f-99e2-83ec9ca41477`; B7 D1 021498F `27a10e35-dd25-4ca3-9d26-1ec6ef75c875`, 092682G `96536293-ec7f-4e02-9ba7-810a8e2e34e1`. 1,313 are not in that manifest but remain in **already requested E1/B7** pack, not an instruction to generate a second request. S1/COORD return current per-UUID status, confirmed own-course URL + evidence ID/full hash + captured time + independently proved audience/edition + exact provider/course variant/active protections, link state/search/no-page timestamps and queue route; absent page only after authorised proof, otherwise hold. S2-Link owns binding; S3-Build-Links owns state consistency; S1 owns route/export; this lane only stored-view evidence. Do not change owners or duplicate 155 and 356 separate queues.
+
+**Per-course return:** in the appendix each UUID carries its group's first failed transition, raw state, evidence class, B7 provider context, same owner and HOLD result. Source pointers above are exact row joins by UUID; individual CRICOS/URL, evidence state, role and export item retained in derived local CSV `acquisition-preflight/0712-b3/classification.csv` MD5 `9b69cec301b6eaf4e66ac7c72bb2d23d` (1,319 rows). Group listing MD5 `6b1a2da6ba10c6fa56b7d431224646c8`. Only this outbox written to Admin. This delivers current permitted work without pretending current evidence exists.
+
+### 2. Other assigned evidence boundaries, current owner state
+
+Programme Control #2994 four English-held keys are not in B3 (all four historically linked + fee + intake). Exact IDs from frozen cohort: UTS 040712C `2f4510b5-7077-4dc3-ad8f-71a0b06164ea`, 079765B `4e0b052a-da66-48f5-ba49-5f2ecc6045f5` (bk:5466,5427 incomplete); Newcastle 106894J `7e9eea97-ba04-46e2-b3d3-1e03222616c5` (bk:5500 international view unproved, not proved domestic); CDU 108260E `f66d2397-f2d1-4c9c-8581-b66b75889afd` (bk:5470 value conflict). Source IDs/hash/actual page audience unknown on authorised extracts; fee and intake historic presence cannot prove English's same copy. Calendar F3 and Fee/Reader existing request already asks source/view; S2-Reader value conflict held, S2-English owns wording. **For Newcastle first unmet gate is source audience, not a 6.0 mapping correction or a capture request.** No new overlapping claim or quote inference.
+
+Link A3 five keys unchanged; 07:00 Link A3/E1 export not delivered, E1 Calendar 48 worklist/49 past view distinct from link E1. Prior exact two historical URL strings across five, two keys URLs unknown, eligible hits/misses and 2027 offer unknown. La Trobe 087774A unsupported wildcard/062549E marker; 019986G VIC vs 119012H Sydney not interchangeable, four feedback IDs held. Griffith 52/51/50, Wollongong 14 excluded one shared and 091520M held. No update from unrelated Reader English A3. S2-Link #3027 scorer revision 4 reports 54/54, receipt scorer revision 2 23/23 and 0 binding passes/1 AUT HOLD; S3-Build-Links #3025 owns ten refind receipt hash omission source trace, caller course-page-cycle per S1 #3020; no competing test, rebind or invented lineage. 10 are unvalidated link receipts, not admissions. Current exact head #2270 first part classification is reviewed separately by QA, no admission; 356 genuine shared-page held, 154+1 S2-Link/Calendar. New 511 vs 251 course-level overlap 0 per S1; no inferred intersection with this cohort. #3020 closed-hour 223 checks including 221 English, zero admissions; merged #3028 telemetry reports 233 checks (10-fee counting difference), Swinburne extra date valid in 07:00 hour, not a first fill; owner reports 233 with 10 fees omitted in earlier total; no gain attribution. 58/58 intake rows retained per owner, Sydney 077470M F2 exact both stored consumer functions returned same dates at 07:11:09 (owner report), no live external consumer claim. No course-level acquisition gain, feedback closure or integrated pass independently evidenced.
+
+Save B six provider notice rows read back by owner (#2997, #3026 correction UQ not Newcastle; no new Newcastle write). Save A G1 pending; C Curtin separately handled; D/E gated. COORD #3010 Curtin removed from critical path, **still paused**; 488 READY held, 485 incorrect live dates separately identified by owner, v32 unsaved, recovery paste reserved, d74-promote off, AUTO-WAVE paused, F7 and locks preserved; no action here. Feedback 827 =201 verified/16 retired/35 held/575 open, six cumulative others' closures. No Pilot edit, branch, label, merge/deploy, production write, new fetch, SQL, paid call, capture, timer or activation by this lane.
+
+### 3. UUID return appendix — exact historical classification, not current-state claims
+
+Legend: STATE_CONFLICT = first failed transition state reconciliation before acquisition, owner S3-Build-Links/S1-Build plus S2-Link/Acquisition on stored evidence only. SEARCH_NO_OUTCOME = search queue/acquisition candidate result stage, owner S1-Build (queue/route) and S2-Link/Acquisition evidence. Each group is `first transition | raw historical search state | historical evidence class | B7 provider pattern`; all UUIDs **HOLD** pending eligible current pins, not verified gain. B3 and B7/X1 evidence-class joins as defined above, no source values copied. All records carry unknown actual eligible cache outcome.
+
+
+**SEARCH_NO_OUTCOME|queued|NO_URL_OR_X1_FACT_IN_EXPORT|PROGRESSING_PROVIDER · 413 UUIDs**
+
+4f567fa9-1a6b-4007-b536-b5d39f3d9533 d3c81136-ee90-46c4-9230-8ff9ac8e2685 9ed67777-6759-49e1-bfad-99cd4f615084 43fb71d0-850f-45df-9a7b-871cafc03b22 fdf984ce-7fb5-4aff-8a93-41ad8caa5726
+982919c9-d0d9-4e78-b927-b382861d1ffd 586fef34-faaf-45f1-a841-bb85c39893d1 a9fbbeaf-7f7e-41c1-9952-1f0c7885020c 4d7c65cc-ef94-435e-8e86-0a8dabc06fa6 59a00785-40a0-44d6-959b-9eac33ecceec
+4aefe40f-23a4-4092-af29-e3c0cf8ac4e9 efc75d40-9955-4714-99ec-3faa1a8a96a8 bb075916-18e1-49d9-8bc6-a5796e085957 19532ff3-8b8e-44c0-a47e-9389ddf32200 6afdd31c-7141-4567-91fe-5ee0f630c953
+66ec1f58-55ce-4751-ac6d-367251fe75ab 225df9bd-52c4-484a-ad6a-9da119e47c94 43b8d3ff-46b2-4532-8c7c-714550972292 a46a27e9-3b03-41f9-b17b-d34c42bdd79f 5a4d84ae-20b6-45ca-ac4b-f7b2ae62c074
+e2f44363-babd-4a15-ab58-74fbc6b5bd49 5fa93923-d8bd-413f-b852-0e7bca2bf80d 7313d301-840f-4613-bbf6-c234f0c915c6 cbd1fcaf-d2df-40ce-9a06-719424ce188e 1be1adef-349b-40c4-856c-92a1b29b683b
+af804f02-44b5-4341-a4b7-83ace43ce19c f84ff3dd-8d7d-4f31-b3cb-591b48bf59cb a21e06a8-69ed-4476-833c-c0ef44a23a17 2aaf007f-5a95-4ae7-b701-48791e873796 6aa6aa98-ac14-4ecf-a3c0-1643c6ae92a1
+11730a0c-c5cf-491b-b7c0-7ad2cc16eb57 8a536ba2-7812-400f-9623-23806950c32e 6db601b2-5050-4c10-ad32-b2fffcbfa028 b696ec4f-9ef9-44bc-88d7-3cdab8a6801b 29c92583-3dba-4af5-9011-9176db7d829a
+a413a582-9b8e-4544-a27b-49a65f5d2b9d 555e7a0b-98e6-4370-a55b-9f083ef33e88 9f06bc89-c477-482a-9ba7-65d7088272de f42f3d38-f495-464e-9730-f8fda5116938 82fbfc2c-cdac-431d-8a52-4567f30c0db7
+e2786666-fce7-407b-a561-a3eee72841b8 e2bb95c7-4634-48da-898f-ca985bb20125 b78df177-2075-45c5-acc9-eed7761edb01 d8263e69-b722-4df9-93f7-17c3ebea05d0 cd9eb794-d430-4ac2-bdb8-7a96add167bf
+42fe3fbd-5d2d-4bdd-a3e7-a9eff3f0d92a 884305d9-9b23-4a61-a15f-7a1c49b8a5c7 207d3b74-529d-4049-8733-3c0b8d70f6ac 024212be-8b30-4480-88ae-ab1031cc18de 9d4b9f50-6c99-4806-8017-156a84e90e4d
+55dfd02f-b2b4-4472-8b42-cc0a7c4f426c 7441a5dd-d4c6-45bd-9fc1-517d5e3a4746 52c69cbf-d896-40f9-9f00-56ab0e0014b6 8fffb499-cdd6-49a5-9ee7-f3ebfd124c61 2ffb3d90-a793-4f05-ae07-b65bc3e5b79b
+cd2d4328-83f1-4586-afdd-640c2f52cd9d 30fa1056-7a73-4353-8790-5d6cbb610a36 cd2fbd7a-d084-4bf5-965b-531308e79298 0b159834-86ab-43fe-b72e-d75088c8b904 c9924ad5-3510-42cc-89fe-bccaebfc779c
+0ffe99e7-92e0-4f00-a277-c314a789deee 50bc4794-8ad1-4762-a60a-1625c5e47d6f 90335231-062f-44e1-b124-c224b260b48b 37814d05-b1ad-42f4-87cd-a30cfb6dad8f f29915ba-f1ae-412f-95d8-6fcb54476596
+4730e0c4-3743-443e-b248-af4378f5dfd5 381bda70-9aeb-47dc-bd36-3ce219e53c5c 0d40d356-c8c6-4532-8df0-01096bb54e3f 55bfeed8-165b-4c75-8769-3db11070b659 ddced80b-1ae8-4a79-89bd-7689e864777e
+0c7b0fc5-1566-42b8-a140-8d17082c4602 bf16689d-74d1-49de-8f10-46db52aacb9d 2ca3a347-5939-4e1d-9afc-a5c6e492416e 28a77d3c-afc6-4f13-abd2-afb74c3c261f ba64787f-8396-4e92-bf8f-8ed81bc49d05
+5eb8d3dc-bc58-4cca-b533-062294947e00 51555831-feeb-4041-97f1-97cacf161782 0b43bf0a-2896-4057-805c-9cd9ca205076 5150c08b-9b25-4d74-8da3-1a7eac388194 5108284e-e70b-4f21-8001-e542c4e4c5ea
+f6ada0e8-1a9a-4f1a-a7d5-699add826b08 49278685-3ba5-4ad1-a1eb-69fde3495e12 1402aa58-accd-4eca-ba6a-565b1939c188 7e577973-fc00-4989-b3ee-eb29cabb1d4c cd17d424-7cbb-43ab-8a9e-114c1c7a93cb
+6c3fc1c7-c62e-43ba-b935-d3eb251f9d7e 5c6d6ca4-2c2a-46cd-9944-21e5fcf63474 a6d543d3-216f-475b-ac6c-1171fdb95ede 0bca4cef-a493-4551-8cde-d726832d91dc ccdf673a-a615-41f7-99f9-75a4118bfa6c
+c149c55b-e385-435f-9533-289f2954e47b a179d102-7cf8-4641-b1f7-672c6eca85bd 4afa9710-df9c-4dff-8d8e-53bac0a84f92 a7f670b8-0f00-4a10-8742-6344fcbfc2d0 04abf271-f6d9-4624-91f8-b4c4d9d5744c
+ab8cbbbb-5d4e-48b3-b4b4-b44f4c9b8363 6beb17f6-e164-4bd0-9afe-8339fad254b1 20718d45-de13-4d55-a3db-909d3f340a14 7367619c-36fe-4a9e-bc3c-5f3bb322807b 1819b3c0-3538-4ab6-95fb-fc5fab99a571
+d75b0a70-5302-4128-abf3-4d762cae2c97 bf53f11a-899e-40ce-bdb9-6184fc5a1a5a 7343f23c-aa01-40e8-908e-310d1b3bdb6e fbcf764b-2add-4e45-9f8b-ff05c47ec1bc 8af10a82-04f3-41a2-80bb-0316cf4c609d
+50890e46-2834-4e4a-a1d1-f400a0540dd4 9f6948ec-4160-4a7d-89db-5339fecb4f4a a308368b-4a6c-4c94-b972-90b0d7388d14 0690eef9-0f05-4f88-82ab-0c011f36a533 04592b7f-a726-41cb-9daa-5e8542e8d475
+c4eb3b0b-a124-4194-a22d-9ea38e18b376 a39ad218-680d-46be-99fd-9d45a9bdcf24 70945f31-6e76-489b-9dd7-8cfe177c721a 055d6931-5963-4b4c-97f7-f862bb2808da d27fd378-9f97-40bd-8263-cbb7b529eb2e
+98166462-8fc0-47d9-880e-a9eb6df43d18 9541de86-8c1b-47c0-a52a-0386ec2de272 f88cd2a8-22a9-44b5-b315-d837580b2c8b d91936e6-35a1-4b2a-8061-20b29c6375fc 415defd4-0638-47cc-a080-59daf75d2220
+16da5c20-36c5-41ca-b19e-69442f841117 ef6bf748-3444-44f6-b4e2-2187246f3844 90fbf0a9-abba-427c-b05b-ed0091153bcf 57b1bc85-1bd7-4529-b94f-464a3c9eb7fd 744bb8ac-246b-4e19-bc52-c829c5e16f06
+718e2c54-7c38-4179-8d24-1940c1e64972 bbd3265a-3f02-4b1b-ab72-bda6a9b368ba 549a44e7-e2d8-497e-8cae-468b80ddd995 67a3e2e8-3be4-44af-a216-7bb155a12a6b 94929a41-fbed-48d9-8bef-d3f215a2cd7e
+0f2d1bf7-cac6-418a-914e-7b7bf9c16f65 9318623f-c16a-4426-8e8b-04f0851d91c9 ff6294f5-bc5c-46fc-8f2f-9cd2144b24bd 69d3b92e-ca96-45a7-8ec8-5d6fdc4f9a23 1cc2578a-5a2d-424a-9730-b01c0a0437b7
+6f73b193-6d79-4969-b159-fbace63d758c 1ba36c83-1cc8-4dbc-9769-5eeff6feb225 d68d5c45-ec5b-47ee-a8ee-3f724eaa6da8 c1af3ae0-a6a4-4da7-b808-062860e8ebdd 71b4b820-295c-4aae-bd2d-093fb9b8b33f
+b345aec4-5645-4512-a0be-ae1f662095b4 2ade8b99-03ce-4a31-9949-ded11f2b14ef a7c33953-689c-437a-8a6c-d0812f7f3795 d3e62b04-ab6e-4ea6-bc3d-e5bda2b798ac 8e2f8bdd-e683-419c-a848-8890b1ea604d
+e54a9052-14aa-4375-b168-5cac967e206d b1386ca1-294c-48f1-b52a-494dc6a06099 5f939751-0b78-4eae-8785-1d04615c6b90 f4076a2f-0e2f-4b2a-b0d0-188e094fab16 4983ee29-4649-43ed-90e7-988731742776
+4963b007-571b-4b7a-be6c-a547927c5086 fb09a516-0a99-43f1-96ed-2bf78f9f7caf 6a1dedbe-b7dd-4fba-86a8-214391a3846a 8e64b7e9-9605-4dbc-9dda-70e4e081d405 96e87c3a-c724-4216-8b0a-0bb2361a5bfa
+d03f4fb8-9b92-4a03-bc1a-f095abeb260d 2806d3e5-3cf6-47e9-bdc1-97af71aba247 6db2e59b-9264-4424-bebb-64e784f7998a 4e4abd98-c923-46f1-a962-3697510e42ea ff5660d0-aff5-44b6-aac9-3eeeb5cb8e30
+29b34b69-e28b-4a6a-a167-4dc921466fd5 9dedf28b-cce5-478c-b2cc-82e6aca83f22 9b5e7ef1-4c77-4043-a731-480f593a2b28 4ffa3944-501b-40e2-801f-ea5fda9c0485 75c55e85-f384-4559-b032-6b3237f7ec66
+8619676e-4dd1-4a6b-bf62-8d7394362297 385b6b22-911b-4bcc-9fa2-733ac89ad91b 1542ae4f-d489-45f4-9364-0f1535413cba 79fef20f-4967-4121-9e15-8508aca26fcf 967a3772-bf94-4285-846f-8c342393ef35
+3e33c85b-91b7-4548-abce-db3a193a1067 84cc914a-f838-4e10-8c4e-370e2dac95f1 4b61adc2-d605-4a98-928c-6f44870ec528 9a115105-b8c5-46dc-a1b8-467bbc446bc7 f23a54fa-ae29-45c2-8f44-ea4bf4b21c0b
+ab728959-4d95-4734-97f6-fab34b19f79a 66f1a80e-41d1-41d2-a38d-3328de86bfb6 a59a5fb8-770a-43da-9fbf-f92e7048cffe 5a979f01-933c-45dd-b029-f76563536d8f 7606ea8c-f684-4460-942e-4342b9edb6a1
+56d116b4-6c89-4f08-92ab-cb56332ad8ea 1329820d-caa6-4ebc-85a4-3f7600fa4272 5ab9bfee-8b1f-4ebc-afdf-800cf2d938b8 54d9e2bc-571f-4757-a4c3-ab4e619a0f77 f1e5c568-53fb-4378-aeff-4fc14661f6cb
+52344d63-f11a-4d0d-af6e-628175670e5e b960efc3-c6ab-465a-a9fb-2f29418be2be 2ae9cf98-1bdd-4bd7-b013-712c63f62637 8aa4a3be-b15f-4f66-b83f-6923682f82b6 18021af5-f0f2-4800-963d-035e3a505e02
+e8ba1f93-cd9f-4e8c-aafb-e78160f9d837 3c1e795d-1c3d-4215-9a53-c708cb54d317 7d2814e7-a72a-4882-ab59-9a8e94ae93ff b5f4058c-874f-4dbb-8582-44bfce328b9e 4561c563-a543-43f1-bcac-0d41b709a8f2
+8a951020-6d4e-4ed7-b1fb-05a77fdde055 7478b3ef-d152-4185-9449-621f964935ed 2e9a89c4-8d68-461d-a6fb-d9029b3140a0 4a376902-5b88-4631-8411-a0de1a0711a9 4738466e-a4be-42dd-a000-33c38f28b1b3
+f781074d-092b-4fa2-8c77-e469392e95f3 886db97b-7182-4fce-bfbe-b7a79fca89af 8e5de758-0632-4ee0-9c0c-ed828f0044e8 4aa2797e-e344-4ab3-9e89-e3fe03b05d73 5e35a823-6585-420b-9423-f4bb83059315
+ca9d6f49-0882-485a-8587-963e6234616a 96797577-266b-4b3c-9157-3ba0c2e78f98 77d59d71-8ab7-4030-af2f-37213bc1f256 6f95badc-0f23-4885-9fca-77f18665b5df e1522f16-9775-4377-b7aa-d9c10adb1b52
+2307e093-fd02-4108-a597-ec99b00ed4fc ac7ab9c5-1167-4a8b-a7e5-337b9fb0d6e2 d51b59d5-a8de-49c6-a65d-ab59763f0b5f af2b870d-692f-4ceb-9a00-3941fc364f21 6c6015a9-7c2a-4134-9669-ed6c72438b66
+01f66533-109c-4005-b4fd-56b4a9ee1f37 a6df4877-d47d-407e-961b-b5b6954cb3b7 78e59985-f5c1-4279-843e-a9710efa4e7a 1b7fd8aa-4562-46c9-bd74-9e3a13c0d2e0 b11e12a1-71ed-4b0b-852f-c12c25e36d85
+edc90b97-c231-4688-af63-cc1f9069d6f1 8007531c-898c-4306-a4b4-4e2cd3977b1c aa4f0a18-6d59-450a-b303-6d71c885bffb dabbd325-b7c9-4c82-9ce6-06f59142694b a5037d9e-4592-43db-8b6f-d7e099baa981
+24e590a4-5ce8-47f2-aa42-746ae05eef55 341ed208-3834-4fa7-b34f-fdeb9ce9ff41 57ddef92-0df5-4dc6-8b33-113740770f83 bb5bcb6e-9d57-452f-9e2b-d440f8342adf 9077e170-65fe-42b0-9f41-47d4fe8f2298
+ac5e10c7-5f7b-4b9c-b186-5322bffb1a38 deb45fb8-0bbb-46a4-ab9c-8fe500647495 9e714e1d-dc3b-4ab4-8c67-f77b623a1cdb 775ee96a-9740-4675-ba0a-6beeea6f4aab 6ee9fbe7-e49b-4fa2-bbb2-2572687de70b
+839f0553-f78e-47f4-8932-3b0394078592 163504bd-3cb5-49f8-82ca-f3e775eff369 2ad781ec-cf4d-409b-9aef-9ca14f5fecc8 21a3ad41-f524-4740-b028-8157bdcdc634 3552e806-ccbe-431a-a033-484216191f1a
+72698b63-2161-48ed-aaf3-ae9f10be8372 1ee0d311-2651-446a-9ce4-14e3e692b80f 9581504d-cb26-4a03-8574-bca8e0fdb097 352ad7b6-c515-42ef-8345-8ee6ac2392d8 be450cd1-ef99-4f37-984e-586ee28a6d5b
+cc9a46f6-6f5d-4a11-b791-acc494f6ab83 87bab543-054b-4478-8c21-3923071eb298 fc97b762-c5de-45cd-a723-465248d33651 98ed8c42-85b6-47c8-876a-246bfb48c1a3 ff9ded9b-0af4-410d-9ebf-af01453b45c3
+e7b87a16-b50e-4486-a0c8-927b807a1377 dccc07af-6890-425e-90d3-78b6b6798dc1 99c7c97b-4971-4f91-a2f1-94b8c7d2d407 94616b1f-2a37-4aa6-a20c-0de551dc4674 55f2bdb0-6645-4d00-be9a-ddc0ee95c136
+10f18f9f-8cf1-494b-988d-2368fa45dcc9 a81b0adc-d632-4ed7-b3a4-074a38c09b9c c7cf9bbd-1f94-4288-9ffa-92f01bc59ac7 5a33327b-f367-4cb2-9200-f15d3c856936 19df9e3c-59ca-477a-97cf-51ea3128272d
+e7b39acb-86aa-4ab1-9780-05c52a1934ff 8b5a6683-0a0f-45bf-a691-ea9060e02e5e 0cd2ac27-2b5b-46da-b979-fa9b18321daa 8ca4fe14-55bc-464a-8cad-8b0491e4a13d 5a6a8c12-4d5f-499a-9051-02cf4ddcdf66
+f8dc77ea-52aa-4ee1-aa8a-8d770f80babd 9467b3dc-e3de-4f6c-aeae-6638227fb92e 1918dff9-f5e0-4404-9814-757d53caa642 e48e3739-901a-4eb0-a5e1-17d9c5ed4de6 0e845fad-4cb7-4727-a000-5a27d6697f8f
+57508ad1-f4df-48df-87c9-3eefac78de98 30fd6a37-c2dd-45f6-806d-413f2e60f69b b10a5739-b302-427c-9a9a-0332e614c400 b7d38dc9-83f0-4f98-a8dd-351461e67563 9a72c188-f2df-438e-9a42-9d0c8dd03330
+2eecb6f0-6478-4d02-9032-ef37ff2a458b ec82edd1-9b86-4329-9003-27a5c61da4ff bbfbb50f-9716-4752-926c-56522771df3c ba6a6375-17f3-4ed4-80c1-c72210a5a9ef 68bfc11b-3640-42d4-8d4e-ae5055708f5b
+cc59e777-a5b5-46f5-b4ff-ff606044275c c50e4f3e-0ad3-4534-9cfe-d17b6e899f8a ab840e1b-ab27-47ed-9974-8b35e0e32cec 69fb72ab-92e8-40a4-8a9d-6d0d7f708768 1068465b-bc89-4741-984e-158d685b99b1
+d7a89ccf-3677-476f-b336-cc33f0fe0f56 a422e66d-65f5-44f2-bddb-2296590e6296 1b6a108c-cbc9-4753-b3bb-abe3702d5fd9 6685bd4d-0e80-42bb-ab43-f627ac9698bb 6482a4d3-0350-4416-8b26-8fccdf84197f
+e1761e22-ec0b-4039-ae8c-b98049d8ec21 90d62d02-0126-4708-9b8f-cf355bfc318c e71d3c76-6e5e-479d-be83-e3fad588376c 44282959-8d6c-40d2-bbed-de61b1400a2e f9bdfc7d-ef37-4812-b7bd-3a5fdaea030b
+d50a4536-c53f-4fc6-8dcc-61e52c8ca24b 333a7080-885a-4169-92b1-0ad0dd1371af fe734aca-5652-4db2-a55f-b2704e3dfb1a 6730f313-896c-4b4b-b953-0e267bad4021 e76f2459-4b7b-43b4-8f56-fd0e484fcded
+cb106845-a587-4c92-bd0b-27c19fdd1cdd 0dac9636-b94b-4a1b-b28d-93feb67726f3 79052c20-a8f1-43e4-8067-96f5b8651bb9 ad6a1faa-d93d-4e2a-a501-660a63c41f11 20651e65-bf22-4d89-9796-081a67cc0b2b
+e3f26907-47b7-4264-a965-ed026d594c0c fd750ea5-6db9-4e71-b5f8-605288d1747d 7045e967-7316-4d00-9154-ec5cb3106e84 4233b1bf-f581-4036-b131-178f67b4c772 118546a9-6a5e-4dbd-8568-2ad79bf2a80e
+4db6ee0c-a8de-47e0-b463-dc546becad40 38b41dc0-7491-48c3-84e1-01086c23440e 4c9fc071-5a2c-4827-b997-259af4eb1b9b f7647e9a-0626-4d38-b634-179663b7d18f 47558dfc-111e-41d4-b2f8-f9746feaeac1
+b03ec02c-1bd0-42b1-b352-aac5e4fcc574 d6187261-1630-4f97-be80-a54ff11ba032 d2061df5-b51a-4f72-9fe9-6408b3800368 a9c1f615-cf76-49e0-9730-466a94fe51cb a8adb70a-83f7-44a8-81b2-ec2e5b845cff
+680dad66-8f16-4045-9b19-14d3a4ea7d54 6fe6bd58-a1ec-4112-aa4c-59d6f56605f9 bcc85acf-95ac-483f-a528-47deb2653d40 a75ef974-7ef2-4e54-ab47-b432dddf769b 6fba8fb3-fb72-4a0c-90df-87d1160385f1
+20cc47d8-c390-4f8c-a39f-7db60b715b73 0b72ebca-e9a8-4ad1-a2c7-4a0b9aa4d98c 6d77e456-c093-4aaa-a6dc-0e7a32ac5028 4d9978f6-1873-4b67-82a7-d4639ce34bb9 7d9511dc-5981-4544-9f87-16f0047fe43d
+b7a1779a-a7ed-403d-b055-dca2cd05834a 26a5502b-bdcd-46b4-adec-5832133b4402 9b18f510-8ac6-419a-91e7-a55347e38a8b f2f99fc9-ce04-44d5-a2a7-8dea65db6d56 26b7fe6e-e2f0-4b19-98cf-1519d1da1119
+f77de65e-84e8-4037-b969-b540747fef20 300732b4-6760-423d-8880-50e26da968e2 7740dce0-dda0-4c83-95d2-696eebf6f7b3 11b127b4-1382-4dc6-a663-2ef54bee8a3f 2b776373-92a0-4296-bbeb-a38381c86895
+accd41d7-01a9-457d-b709-00436b84450a b766b38e-45d9-4f11-9835-61cbbb9bd148 eb5b7b87-08b6-4778-9b7d-26ad6bd98b7a d5abe7f9-5ffa-434a-af04-cb219e773c81 b19702af-7b0b-4cd6-a65e-12f589a63979
+d7172ddd-8d79-4ade-a067-9972c02e39da 0f6fbfd9-a0a1-440f-84d7-6c64571167ea 41b6b6b4-be61-4de5-a132-66d890133d88 7c41a036-5b0d-437f-b9c5-2fdbb977e8ed 609c45ad-9f75-49ce-ba6e-ee4f3a60b5ec
+fa88989f-5679-4ffb-a1f3-472a70d2d16d 8afbb555-7ce6-4ff3-8d6f-42879ef9c1f5 32273b26-0935-4ce7-81d7-7a7208091ece a708d4f9-d07f-48d2-95c4-3dfb2ab9a877 ad714075-3bc0-4e9f-b24b-39f0e3b695eb
+e7bae0ab-21a6-4b34-b8dd-dc3ac0359ceb 5b3542e6-290c-4f79-a9f3-4a58e15e1b0e bcd00fb6-bff8-438a-9bc2-d361b1525003 f2a9b799-c474-4ebe-a030-a0b94d434b1b e00a4cba-2670-4107-97d7-7d9f79d33cb7
+d28a2939-177e-4760-a36e-e2ccf8b894bc 04a4c954-83a2-4937-8027-c33a7d4907e6 eef6bd4b-aa94-4bcc-bbbb-d1029cc35857 1bbfde3a-3f86-45c6-9631-97e09643dcde 7b4b412f-6dd2-4078-902d-c89990c214c4
+1041ebf3-fb91-4be1-92a7-6579d0980a60 db86a4df-b55c-48f9-ab39-feeb0df4aef7 93fa78dc-b0d5-4189-8e60-f78a0a626fbf 80ca7c49-10bc-4c7e-a38a-ff76f2eb79e5 4f0b6abb-78d1-4885-9053-3169601a5061
+9dd628e4-011d-426a-adc3-2b07e5597f38 a354a1eb-c8e5-4ffa-8fae-46759a959a4a c603225e-e263-410a-a3ee-68c93f7d8555 40274857-50a9-48fe-9839-fe85bb48d148 69c90edf-79f9-43b0-a21b-3f9cf1af20ed
+4a78b688-bc49-43dd-bc21-27a5cce93afe d682ef08-c872-4e5e-82ad-8abb66e406b2 e60547c8-788c-4641-8f10-c60b7015c6f2 6be418d7-07ef-4080-837a-020a997314be d3cd52b1-17d5-4f46-ba42-ec7225ee0a23
+8c5ad22a-2cf3-4d82-a579-bb25b6040228 0c6e8652-0a8e-4f04-be20-b8d0d38dfd33 63491704-7368-4cb5-b1e7-1c052833180a a9a056f2-fdd9-48d4-a517-d345e459f968 72ecaa03-7c85-4825-9da5-692e33498312
+4c852961-0432-4d15-9403-b9a01cfd5d4a e8f0ab60-ec7e-48dc-a9f8-416567c35b7c 0326fb97-3bb8-4d4d-ad23-483ba3379fb2 3315c9ac-6434-4f44-ac8b-98e0299d2881 75914e2b-fccc-4158-99c9-666320ef4058
+21157d22-122e-4ff3-9469-6994b48bc354 496709fb-7f83-43ac-8227-22d96f6ca62f 1bbfef19-75d2-4c84-a227-0e3ff8dd9df8 d18a01bb-86da-4dbb-863d-b6af0a5c52b8 3b66ddba-e321-4678-997b-8f55ee9dd35c
+01c2177d-5429-4cde-ac5d-7b3c79d9c77d 37909438-a2ca-40fa-b8ba-4e24307551a5 9f0ed84b-5c94-4e9a-8243-7a91ace58954 312ed04f-6805-4419-8fc3-cc130025f4fd 133b7b0e-67a2-4524-93c2-238a7bef830d
+96888311-aa91-4e2d-8d48-2d0ca09f3148 294eedbd-7288-4d2f-8f11-be4b10067538 b1f12745-5b69-49d5-a904-2af499cddfe3 b491f971-62c6-4216-b58c-28dc9961eb83 d2da33ae-a753-458c-a785-c7c6334ff7ef
+24dfa3bb-28d1-44d4-98aa-029d79fe7cc9 9a212e72-7385-4e04-a574-723e843102e1 a3b42ece-5e39-4766-a2a2-bd61597294d7 a3512a6d-7cbc-4335-8bf0-913e682588cc d3032bb7-f0b0-4d56-8b96-1016ba79df2a
+0ebd0a12-2900-46b3-84c5-29bc4274c78b 973f04b3-cc88-4c6d-bab8-7d77e12e667d 81384fbe-db5f-4d42-8e36-ad90de935a9c
+
+**SEARCH_NO_OUTCOME|queued|NO_URL_OR_X1_FACT_IN_EXPORT|STALLED_PROVIDER · 415 UUIDs**
+
+27a10e35-dd25-4ca3-9d26-1ec6ef75c875 96536293-ec7f-4e02-9ba7-810a8e2e34e1 dd573445-7f08-484d-9463-497358a42bc7 9dd7b76d-68f8-4a21-93dc-1f7a90b241e5 2998efa8-9531-4fa6-afff-09b18159c712
+41f609c8-ddc1-449e-8e2a-a4308c24dc3c 1cf112bd-978c-4c61-9b55-42893a75caf5 17fbcddb-da4b-4286-a652-6c743b2020b4 49f5930c-cce9-4595-9561-bef3bb932322 f6629a6c-5600-4d67-8a62-2837b4558de5
+56c6adf6-6673-4bc8-a9a7-0c35e5c9069a a23333e3-bbbd-4129-919b-20f3e64f4a4e 93a6fbe6-1e9e-4247-8b6f-7e79098dfb9b 620288c1-6678-459b-b3c7-c019deb192b3 250ffc7a-463a-4f76-8b89-ff7ee84ad531
+616a73a8-aa33-4ec4-8ae7-f462dd07fce3 b2a05b20-f389-4c53-a119-532be89ddf44 b952d3f8-d9d1-4605-873e-5bb35e7fb8cb 59acd3f8-3929-4205-927b-77da5ac72170 8ad53e3a-35a9-40a2-ab61-71926a309af8
+45533bd0-c9ab-407f-a05f-49328c04b158 0208acbf-5ee1-4c68-8151-cbd0aa598474 2d792c2b-79b7-450b-95c4-9035455e0610 e6280fef-e1aa-4bae-85ee-cecc2b941332 ff202932-75e8-4d78-afa1-86de5670ab25
+4477509f-1951-4eb9-97f5-ac35307aecfc 493d6919-1c19-45bf-bd71-e07d4efdc30e 5131a5d1-0a05-48a9-aa52-9ceef631b20d fa718247-064b-4ed8-b354-e1ae58d2c5b0 0d8f2294-184a-45c8-a1bd-ebdef956185e
+ab068bb5-0dd7-4b97-999e-0cf240e3252b a30efe19-d0f0-4bc0-aa16-eefe21bd1c97 d777c8b9-b057-43d7-aa65-2553c3bb38d0 f02290f8-5863-42e7-bdf7-8397b87bd188 fd12628f-96f2-4cff-8b73-b8d6bef1ce0f
+feb08db0-edd6-4e02-a762-9d8813b260bf 9dd067db-671b-4760-87c7-35ac9a555006 0d0f4029-66ad-4b32-bf26-d1abdbacb232 6e023ddc-af7f-4156-ba75-223dd3ea3f1c 0705a598-61fd-43ee-877f-167c1a29d337
+6bfef648-66ed-429f-a059-f91ec66692d9 e93cdf24-d850-4228-ae33-56b52e2a5a62 d6d44bf1-0d24-4938-8296-0c653588e605 03407614-653c-4fc7-8799-576251c1ba06 c7d578e4-234a-4b03-8f2a-c412b3014b78
+582a4860-ecf4-4d17-8714-be6e0fa1b61f 590533ea-3a77-4bdf-817e-aaeaeadc9724 7a42d497-4663-4b8d-9bea-4c2aaad84101 6cf810f9-c2f5-42a3-904c-f7c100e19175 43bf0ea1-94bc-45fa-b2f5-afddbc3184a4
+ee7b1f04-1582-4156-a534-ee90475b2294 b16b05a9-4f7e-4b34-ae37-2381ce116381 91e9eebf-eb90-42f1-bff4-6418a6246178 751006a9-b88a-41bf-bc51-8875c4188dfd 27c5f533-85d7-4e47-920b-bd039e4ba288
+3955aef3-5a61-437a-bf42-1d77fa823ec0 ce957962-23fa-4c5d-bfb8-5fbe7f45ae19 19d83cff-8eec-45ea-916e-5f45309877db f6042e05-dafe-456c-87a8-b3093a4afe72 625d1f5e-d43c-4ef0-b972-9a90a511dba4
+d80898e9-2986-46bd-b75b-8851b4947c2b a075a2bd-0d87-4baa-81b9-781b75c93497 96fb9808-1fad-4684-9951-08292e3ed8ad fe6121f5-ca0b-433c-a5e9-c3d61116171d dd8fa22b-ab1d-4499-b4c4-6f54b04ae6ee
+3cff7416-0b45-485b-855c-a92a2b80cb0c 1117acd7-5f56-441a-9188-df94efd4bf2d ab2ddceb-f7a1-4e67-94a0-635cdb2403d6 6ea1f051-da32-4823-a65b-0aa20e6cd67a 51f7c5f8-321b-43c7-abcd-bc8f3825f53e
+683252a9-ab11-459f-95c4-3a7ded59e6a5 453f0335-07d3-43ff-94fc-5b3efe2a6828 a46745d2-a27d-496d-a283-0a8bf49fce9e 8a0a0ef0-892c-4182-b967-6c191f7cd03f 85d6234d-d8fa-40f8-8724-db13c6178aaa
+45cc2873-55ea-4581-bda0-142232ec12f8 a856f132-5f7b-4e32-88d0-7cdfb888dc7e acf002c6-95ce-4085-ace9-5c27f230d244 c90a36ec-0383-4666-b10d-b7861a2d762a 89953e0a-1bc3-4584-b738-5178d97daf50
+bc981ca8-ead4-49b1-b726-21b28c13dadf e2a672d6-e927-4dd1-b21e-a2289c0c311c 4ff673fe-0abb-4747-83d6-97f2b2edc6e1 1d72b41b-59de-4126-9c88-1a20c68cf528 032d05e7-73dd-46c4-ad12-3b19fe515fea
+cc5dd8cc-770c-48b4-a7d1-aa42b808cee0 044ccaf0-79c1-448e-a3f6-37fa50a3e63f f1ac051a-3250-46d0-97a8-ada370161021 4f2937af-a1ae-4401-8d4e-16de2e00edf3 68b8a312-c3a0-4bbc-a807-16d96e75d6dd
+f6499abb-b7b3-44f7-9e8b-64ef2dc586df c00dab91-566e-4f83-8e3b-9799f0243676 bf13f740-2be9-4f1b-87d3-cfccfdabf156 d5949b4d-6e19-429c-8381-2ce4db74b80a 4c25398e-dfea-4456-aece-c4d0bec2efd4
+48e19362-78b3-44c5-b6c6-c2f90a0bad04 369257c6-786c-4cf6-91cd-4350f306c130 2ea20c41-b956-4758-8b10-e47c34003e3c cfb4dea3-5fb8-460d-b0a2-8e8f85272874 058e513f-00f4-4e3d-9568-d5d68b3412dd
+0b6510c7-ef6f-4ae8-ae44-63a1b0422e43 db21a2c8-bd44-46b5-9258-8bec2a4c1bc9 35fb4713-09e9-4cb1-a935-8e8c867f9c5e dfdc9c15-e5b8-4a02-85bb-ad2c26620c98 a2d39ac5-354d-4e72-a085-3a71be913359
+3ff0f4be-b0ef-4755-b8c2-f33a8ab17697 417823ee-db8e-43d9-8f90-39c1ddef7bf8 ecd0621b-afdf-48d6-af55-f9f513999d61 169dc3c0-781e-4ac4-ae90-cb6e523db45c 477aaa05-92c9-44a7-89ca-ad6507eeeb47
+d450a253-e4e0-4836-9987-161990ba3f53 90403b8f-7d26-4314-8a17-ca16f35b1612 d46d7a1d-f300-477f-9ed7-ef0868e4103e 0aed3bed-e999-44bf-a672-870aa7f3ba0d c218aa25-8d95-432a-b257-7475f7bddb30
+56585db2-a979-4bad-8177-fd6c2909f25e cd01e437-6e71-40c8-8d04-09506091efbd 4822c83e-434b-4585-9e67-a02cebce6ba4 ca7f5233-d10c-413a-850b-36ce6daa6624 5a0a9a6f-c604-42a7-a656-29bd89563867
+2fbace27-4833-4c3a-b6a1-79eeec4627ad 260aa2fe-2203-4864-8d5e-a6fd0141b558 556b1282-d587-4a3c-9bae-90ffb158d89e 20ac800f-b9be-45dc-a173-e437831d20f5 6bd69c1f-935b-4ce2-9db2-cf4f05f9e0ed
+104cd9df-826d-42b4-8174-63addebee9df 834a4464-7219-4036-8e5a-d4f28f8067d9 e70e8afe-1b3a-444b-b526-7ea21139c2f4 92bf5231-d1e2-4d34-b705-00ac82030378 279c0989-df60-403e-b95e-384a40ec86c1
+bfade25e-28ab-402c-96fa-d57c95389f19 0bd31ebb-bcab-43ea-82bc-eb3fbf8db1dd 3ec27827-bf5d-4d99-a791-826a610639a0 6de13e06-3570-499e-bdd4-4f6cadf69db5 ec377916-4d15-4679-b373-846b22a63f2d
+3aec9d5c-6c80-42b2-b4e6-4f944e8cf8f3 7543663b-6d74-4363-8191-a0d6db338dab 85c2e7c1-22e6-4cfa-8ea0-019f4b3fa8aa 73e2c01c-403c-4c19-b680-3305a353ca22 f4372335-1def-4cc1-9f05-f5a6dd6b0034
+b98d4545-c27f-408a-b0b4-39a064ed3d43 8a78c1f1-3d3e-47c0-8937-028d52037fe8 71240b26-6fd1-4ce6-9808-b94d3cc5b10f c3731b47-4eb8-4547-94b0-1d16cd6a6e22 7b54cdbf-60f5-4019-b367-a0f7de4eec50
+d6e7e007-15de-4697-95dd-42576d609ae7 a83ac5df-f7ab-48ae-bb85-cb3de17383fa 2c859373-6726-4cb5-ab20-98a18ed7371f 85d915e9-ec48-45ef-8b2e-0bad18ac0c26 fcb117ac-f261-47a8-8f64-f3aaeda12b34
+0e5627ff-4ffb-434d-a291-069cdcbdead5 4be7551d-7a7e-4681-b529-5166061bbd0c 46a1ab65-7a79-410e-9361-3fed358ed6ed 4edf3509-aedd-49a1-95a4-ca5dad19b2b3 f286ceee-f592-478f-93d5-99b82dbdb0b2
+41b22689-1139-41c3-8dea-24ecc78505e2 74dfcd60-1214-486b-9a67-2d3b8f6953c7 1f384c1a-868d-4f82-a8af-70a60f71923b 53de235b-0647-43fc-8646-cc65e903ad18 62338192-fab9-4ae7-971f-e0a44e62fa48
+096a1077-fd28-4918-9ad0-8b1798e406c5 dffdb2a1-0276-4355-b082-89b3818db373 1464f36a-4fa0-440d-ba81-8669f4c71bc9 779d4bd2-8843-4d80-94c0-74f83aeaa94f d2a328d0-5480-413e-a8fc-837630aac7b3
+e6597c4b-28cc-4dd1-90e3-6145d74ac45f 8e020f14-8f01-4aef-8d79-9c74c9b8650b af2bdee5-b6af-458b-98f6-40cdf485bd16 3e4c7623-087d-4453-ae4f-912562ba58d9 2f1e5097-3810-4e2b-a966-5c551ae5ae40
+850e3557-8b6e-4583-be39-9f25e352ed2a fe2db0c1-2431-42e6-90a9-f40495a20f02 c2291cda-8e11-48a9-a159-59bc51487d55 5de430c7-f586-4f8b-9b89-60236cd4853c cbbc0cff-ee4d-459e-8a7f-641ec7a9efe9
+077fde94-0c56-476a-9ccf-c1e5b1f929cb 44910626-ba0d-427d-9a2f-4ae0908fa76c f6fe0df7-e380-47e1-a9ce-c301de5315b9 f4cdc5c4-2202-4d7e-afdd-393b39fb43f1 fff8d192-3f50-4808-825c-a965c1b2b804
+103656d4-1ca3-44d5-8bc9-55ae3bae703d c6b0f382-7bbb-451a-bfd3-89ad00591f9d e7570ace-bd14-4255-b03e-f5176b473d42 78e530ae-b722-46e7-b5cd-800b5937f311 06708b95-33a6-48f6-b362-18ec60b01cbe
+8776bc19-d8f0-4df3-9bd5-dada2462e77e f4bd8c90-4f48-4553-9868-d228e2643a06 24bf02b8-64cf-4431-aeb4-444d43df5ad9 4236e286-05cc-471f-9c98-b8c3a50dfc70 35d45cdf-43c4-4201-9e06-31cdabb38d0a
+4d5504c8-d9fd-4c38-91de-0245da9476a6 8306d758-abfa-4ca3-88c4-87e40ecc3aad 166d0554-df15-44f1-a9da-c9c184685b08 837e9bda-fe56-42dc-bb1c-00913f7503fa 80d7241e-76c1-4070-b7a4-6705962c9c4e
+8fde548e-4971-4b95-91b1-57c085c7c6d7 9f30e82c-05d0-4b11-8983-20e8f0a81546 dec4f74f-eb6f-4522-8032-3dd465ea3c85 8f3d1e78-187e-46b8-84ee-e31c78ab3577 dbe16437-4106-4802-9824-4bab1df7097c
+156537f3-52ae-4f88-ad5d-1bba20d2bebb 744944ae-c8ba-4db9-a8f9-61b655460cb9 20bd1bff-aa4c-4e03-994d-3c9c20bcc3d0 ee018b6f-1556-42ea-aff0-ae0a1ada688f 2260f29c-f303-4479-8de0-aa423e7a17cf
+0b62dce4-1b98-4d63-b0a1-632e47348014 ae443a4e-b223-43d8-9635-60f3cd25c108 a78873ff-aaae-4af4-b538-9726ca18312d 94f90173-cf89-46e0-be5e-04489714a14c f5981166-ce45-4703-a61c-3f5a35854b6a
+fc5d9af6-ce2e-4db4-bd5e-8b51da6e17e8 8df70566-8848-4e7c-b074-7c7157f0e215 03beb316-b917-4692-8731-7ab79af9070e 06f21343-ce7b-4927-ba43-450fa9c13682 892216e7-ae9d-4e58-b701-bc669e644eb2
+38b523a2-42bc-4747-937c-075b9b225cce 05b76feb-80b8-451b-a427-7941f44670f6 97b29114-a98b-4f97-b424-59ce5d08e214 14647624-241f-4883-9e76-abbe0f35e256 dbd484a2-48e4-4575-b141-50fa99c935d6
+79709946-2abe-4a85-98ea-846e3756da9c bea3d307-2f47-49e5-8fae-dda48fa0b231 da9f59c2-b795-450a-9796-8158f4b961b7 d1674358-ce9e-4ec9-abf0-a334e20305ce 5c692f8d-de7b-457c-b874-9a9d172dd681
+ff573d82-79fa-4cf7-b15b-68563e0c0b38 abe6653b-1103-469e-b1d2-36980c17865c 2d8cb682-d7e9-434c-994f-404457ba15c6 24830f87-8011-480d-90a9-328cc2a2bac4 bcff5b0e-cc0c-484a-995f-1e558f113fb5
+6045b99b-d184-4132-9331-c22303433778 28d45259-fbd7-42d3-84c4-2e0e9714abb2 52d06b90-1b8b-450c-ab8f-66f4fd486f28 f817383f-27d9-468a-aeee-909dc8d26fcc 1b6fa58f-3b9b-4fe4-8961-30923cdfa129
+bc90f3a5-135d-4055-bead-9cac7c56e18a a4826291-ee6f-48b8-a7f2-fc08188a7c41 91327b58-2d29-4333-80aa-bd5f1e8ea464 dc6a6b42-b2e2-4806-a3ac-e5c2847cf1fd 599e7d8a-666d-4447-afe5-26d702d41926
+7177a734-0faf-4f39-8571-53fb0fb1e4f5 c08efe43-701e-4170-b722-3685df5fe677 a9c3a983-e350-45d7-b18d-635d8f62cdfa f4ef07fc-2d4c-4696-82ce-c1278c4a6551 d3e96682-ed8b-429f-9dda-875a5bccdefc
+4fc905b9-f51e-49dd-8c79-b2fa002f97d2 a907c0a3-b3b5-4f2f-99e2-83ec9ca41477 0c6d41fb-feb5-4f3b-a215-44d7504494d2 94ed4910-5dd3-4618-bb81-60a5992f39e3 267b8299-9d55-49bd-9cb7-0206e3a3dea3
+4c96048e-9e7f-47c9-84fb-487e7f7ce7a6 ef5cfcfc-6a42-4c09-80b2-a2699b265381 04846209-e858-4bb6-8e93-44d3e4513f71 d63f9917-2bef-47eb-8684-63481507133d 0a033069-1f8a-4d0d-a9da-2e63f0b9b567
+9dd0856e-19e1-4906-8d84-677bc7e46d8d 3ea2650f-7fb2-4859-9a34-a82029f4e2d8 99df4bf7-58a3-4d55-bab7-6cd06f49a141 32aafb9b-aecd-43f7-ba0f-5c7bea00a6d4 5845dc86-e9bf-49db-98a7-112ff1c5289c
+72fcf4b5-72c7-4481-bd88-050a99552e78 2874d674-ea07-44f3-bf3e-b5bb14be1427 24dc1b32-8ae3-4564-be3f-09563de3ffdb 4af8736f-22d3-4094-969a-d13d58f0e3e0 c9e3a620-5eb8-4565-adac-0d031fd1e356
+964cbc6c-9b3e-4a02-9f5a-86223305e276 32f34a69-16b7-45e7-8337-dc417a7619dd 88100987-b04a-4e1f-8d86-8e90afde8e93 10a2b7ae-cf29-47f3-a948-7b2010e51efc 79c95a6e-f8eb-4919-bd35-4c2984982211
+4fa8a5ea-b69f-4170-8ca0-c8275096c2f9 bef83176-d64f-4d04-b4b6-eec4359deec5 ce23b3f4-e640-4dc1-83cb-40657aa06cbb a924a70e-b613-4fdd-9f7a-fb17ea245e1c e77fcc83-fec9-4f8f-a5a7-a507c9742482
+53efb51d-517c-4f36-8fec-a384669d3127 e7766726-6617-4fe9-a633-1165759b22f6 8a20afc6-c5b3-46d6-bb2e-bb264ecd5832 37c9afbf-b0ef-4e3d-b01b-aed49cd1835f 119a89bf-8ac5-4a7b-8995-0632bbc81b1e
+a83b3978-176a-4108-9e9b-033586041594 b8dfc7dc-f068-4579-af76-d96c8642e33e 804a5a10-defd-4222-97d2-3dc68e8eb6e6 3fe9bd88-9eba-48f1-9102-32b932589166 f5f0d75a-bf99-455a-8368-11ae07210c3f
+f3c808d5-8fd4-4d6d-8fe5-24d1f91c4381 8566b2fb-a97e-426d-b4fc-2b5065a2aa83 c90ceeb4-7698-442c-b711-2833ccf62328 40ebe8ef-1065-496b-9333-20c74488a54c 16aef5be-ffba-40ba-8619-a26a3553e099
+1d9a1b1a-c5ec-46e3-8351-b8efa7406d98 518dbf7a-f6aa-4d00-87e8-17eca1c5e2d8 eb69dfeb-a2b8-4b84-9d0f-68c88d32ba30 2984080b-fc07-49d4-bef8-5ee970ddbdac 8f619c71-2094-4490-9b9b-e9809361f03a
+3bde7230-489e-4471-b0c6-d11c259b53ac 81fdb2fa-4ea8-46bb-a166-05bb9a500a86 d54c2073-30f2-46cb-ae9a-cb9cea07dee1 bcdb7439-4520-4c9f-9f65-df9c67a67a13 818c92f0-bdc9-437a-b9aa-33f0e7a1a52a
+eb3bf923-6ea3-4a24-9d3b-004649cdc964 f3874d86-082e-476a-8140-77f868d44e36 e0fd1c53-9727-499b-9146-f83723b796ff c6214b8d-0ce2-4443-b419-49923910cf72 f5a8f185-c93c-42c2-9a4a-07fee1a080e1
+61030887-84f7-4411-aeb0-255d4e7673b9 e180ce36-8f08-4082-9c22-5370d40d9c8b ac47a3e6-02a9-420d-b1af-514f0029cd13 3d68fc14-0080-4836-b5c1-dd632b345f70 87bc3a27-a375-4519-a9cc-d3ae4b9951ba
+a905ca4a-679b-41b4-b158-5702a9f034c0 04adf6a8-c4ad-45ca-9bdc-fa779d3bbc43 e440fce3-d15b-479e-a120-978671e41b4f fd340ae2-e740-4e6a-90c0-3d249d0a6bd6 94c801e2-89bb-4ecc-b7e5-ff73ff62982a
+7518c76d-45dc-482b-9ce8-d3da28692a2f 3919c85b-3185-4e13-8b17-adc384979b5c ec5ff446-2a16-4c83-bdf7-2660058267cf f97609c7-4b42-44a5-a287-e2537e181557 83bc988b-74a1-4de4-864a-0ed1aecccfc0
+fdbad6d2-5122-46b0-a7c4-78748d8822ae 5dff2632-eaec-4649-b4a0-124328ad74b7 889ca726-bfa8-455b-99d1-397213965032 7a644d93-8148-425d-a753-0845a4c65e7d eb6aac39-ecbf-4477-894f-9e48af678db2
+53100fca-53b4-44e3-befc-bd09f02ade5a f4685e68-e124-4430-a1ec-ea0a1b4420e1 cfecbcfd-7f1b-463e-a9f4-dc8705fc56c8 37bd0ee8-ff7a-407f-a5fb-0f744c06babe 1366c322-f001-4460-afec-37538a3e91cc
+436695de-7636-47e3-a363-42ecd152b40f 1dcd0b18-31c6-4826-9fa4-f0a7359c48fb 135cb2fe-4ffc-4910-a79f-8ca719235ad9 af93f9ee-7f68-4ea5-b605-00386ac78f9a 1ed29d2e-343c-4ce0-b96b-8e2fd0e64e61
+4e58638b-786a-43e9-8ebf-3723d55baba9 bbb7dcad-aed4-48c8-91fb-b288b04ce362 bccf29ec-546d-4b10-9ef0-ca90e4bbcdd2 7da3485d-5c65-47a6-b177-ac3af43e5860 c3d7811d-5458-43d9-ab8e-98f6b77538aa
+5345f003-3e22-496d-b349-58319ee0b39d da63a62b-c745-4031-b97a-105609b7eed7 38c9e3d6-8057-4572-af6a-f1cb0581b631 38801268-a901-4f44-8bc7-55e2150a5b34 246ae762-d90e-4aea-9643-0530b7073d35
+63082f30-ea34-4e35-8a98-508837d40e03 938d7034-ce9c-44f7-b236-dc211a8d71d6 232160c4-e41b-4b1e-8a21-5ab4af0a6a87 037d2d3a-1a4e-4719-b2a5-931dea5cb8e9 84507494-4e39-45d1-a4cd-7fcecc22283b
+b4a95f10-ddcb-435e-9b23-f3c80cfd256e b9693ce8-7215-4db4-bb4f-791a25727962 bf3ddb97-aa1b-4be4-900c-526cc59be9d1 09665765-b5c4-4411-9545-898b3ee10c8a 02e61446-2377-4373-bb92-3eb42ada341e
+69c40b6e-3b24-4b65-89e8-d157894975d9 18e92fc6-c5cb-45ec-81a2-3adb4485689e 1e3215a0-c297-41c3-9734-bbf70ba76318 ed62de38-14cf-4fcb-988b-18d497ca1225 69592b27-d376-4abc-8301-4a56e71f69ee
+0913114d-9954-4380-9bfb-6957f3be67b7 a97127ae-6516-4d05-9db1-0269de7bb0b5 a67f66b1-aa42-4a76-a3eb-6933edc9aed7 f59ddc8b-a2a4-4dad-a076-9f8077a38cf3 94f06de0-308a-437f-a0a1-f2b9bc9651fe
+3c7da961-8e7c-4aa0-9533-c70d7174e145 436cb0d7-69e3-4d2f-8a9a-0e7d05fbc77a 115d075c-1767-42f4-a0e4-381c03f46074 a3d5c898-11dd-4a97-b338-4468abf17d94 ad0efc14-1bee-439a-a891-924c1f523b1f
+ae9d11f0-e704-4f64-8359-67febf122f3f e1ce3836-01fa-431a-82ca-efa422165783 bfbf69c9-4564-480d-a938-e7ccafb59e27 ce935f95-285f-4db3-8e55-385e875c265b cedd91af-cba4-4513-b0f6-dc5c5628bae2
+5eeab8f3-053c-41ab-93ac-55817fbaea28 b534cbd4-e7f8-43b7-90f3-7e4727f5607f a380f17e-0e46-469d-966b-19b40cf2adeb 1ca95f21-5449-4ac0-bf4d-3d7962b12306 a928a0fb-1f93-44bc-a993-4a232af9c149
+6d7a2313-92a8-43c0-b8ca-8a255c9dd6b1 a1e341a6-ca7f-4302-a0f7-730f1b091965 353bd4fc-82ff-42d9-a886-4ab735ec87d1 8b554843-0640-4799-9e4e-e61ebf62948d 6fb92a89-e3a8-4451-92a0-da837f02ddfb
+7da0547f-d8a3-49ab-ba68-97e8bd7e38ca 53bf63ec-e5b5-44a0-bd63-0da1fb9574bb 800ecf3d-59af-4b92-b22c-d23dc8054a21 86cfdd06-165e-4c86-8511-27c8f9929a05 fb3a7e6e-4f9d-4150-9a21-02afd590523b
+3ea990a1-1313-43cf-9316-2719f5b1ee99 a26b842c-8b29-418f-8836-9c5bf6c11b91 7b0d8856-8600-46a1-8eb6-5b18bafd3975 cd11f649-fc83-4dbd-9166-07c2276b7704 ebd22e70-48a3-4f22-8854-55c68b9ea714
+1823a938-cc45-4ea6-b165-8ed07f8b958a d959855e-5860-4d90-a31b-cf1b83910aef 73cac547-4575-404d-8d09-e871ed04f455 9702ec16-98ab-4d44-87cb-eb8324066b31 f3c24b7e-18fe-4b74-930b-73f924adb1f4
+96d16c22-108e-4373-b64b-f55696bafe57 1bb86ee2-8138-4be0-a8df-f53dca701498 95fd7692-0e26-46fa-b18a-ae0c94f3d3e6 4eebf14c-40c6-42ac-8429-a31dcb286a2b 1b895974-40ee-4541-89e4-8b987cc80d84
+f91fd01c-a39b-4cb7-91bf-f89374a931d1 5a626d31-0d6b-4877-a1c9-21ecf62c68ee 6f9fb588-48fd-44bb-a0f4-11383b80ae12 cdc2f438-4343-4ff1-b58a-7d45633432eb 9a83a325-fbf5-423c-bd6d-87e367af406e
+0dc68431-e151-43de-a82d-d1aef952979c 544dc0c0-9d9c-4967-b77c-a2650ac2b060 ed85fc45-1a6c-4a2c-bf44-96b066ecccc5 cbedc838-f85c-4c02-bbb0-b2f1dff7375a f5bcbe12-7274-4db8-b9c6-a221c0c9aba4
+
+**SEARCH_NO_OUTCOME|queued|X1_NO_CODE_INDEXED_COPY|STALLED_PROVIDER · 5 UUIDs**
+
+6e7f10e1-d242-41e7-b1ef-f75c1b458b40 b7a5f7dc-94fe-44b9-9533-0641b6cc19ed 2109ea6c-4270-4c03-8958-8d8aa179c962 74a8651c-b3f5-4dee-905c-975d421680ba 75baa499-9631-493c-9b4d-31e21d66d5b1
+
+**SEARCH_NO_OUTCOME|sent|NO_URL_OR_X1_FACT_IN_EXPORT|PROGRESSING_PROVIDER · 2 UUIDs**
+
+feb3eaec-beaa-4605-b72a-f89488e3434c f05678d3-6fea-47e6-8afb-ccc0e8155fcc
+
+**STATE_CONFLICT|blank|NO_URL_OR_X1_FACT_IN_EXPORT|not_B7 · 3 UUIDs**
+
+0b78be3b-df99-4811-8a27-a7fbc1b5ff8b 9f326a59-ae54-4e6d-ae32-08f38f0b017b d24b2581-4a2f-4e4a-a170-627aae4bde30
+
+**STATE_CONFLICT|found|NO_URL_OR_X1_FACT_IN_EXPORT|not_B7 · 62 UUIDs**
+
+86ad47b3-2a70-4118-bcfc-d47aecefc02a 76d5f81a-d29d-480f-9a8b-ef94eee9155e 102f717b-1dfe-46a2-b6e7-c4e23d11118c bf9bf458-0773-480e-8488-d11d31f133a1 0300544f-c631-486b-b2e1-daf2c5b8ffa5
+31cbfde9-afde-43ed-b936-7c0a4836bd35 a2cdaea3-e7c6-4543-a134-869b004f1a64 f8c5a410-4db3-4c1c-bc20-e661ddf43428 627df5cd-0fea-4f41-b695-2bc49fc9b01c 6cce8b52-f2ec-4284-bf60-93e25f87316d
+7d9ebc01-dc7f-410e-8fdc-4c11d3bf4895 11ba0460-fee5-4856-9b5c-8be4f164cc64 468d84a5-bcd1-4c31-9b96-ecea0996ad55 446d0aef-4e2e-45ce-939f-64bae1b412f3 e333ce57-2680-43d5-8f3d-bc339411026a
+da873a3f-4b67-4ec7-aa6f-9edc9e3312bc 389b909e-d34e-48f8-8108-32a359bbeace ada5d3d2-9342-4122-bd33-85ca1ed45c27 224c09cf-5c92-46b8-93cb-b6fbdfac898b 4e9d313f-e92a-489c-83fe-69930fa3fcf5
+2dc96300-ffb0-43d0-bdaf-d998c8c8043c 91cf83a1-ba71-42bf-8ed7-a6e03d6074db 733f4f7d-e4a8-497a-b145-8ddbd3f71e12 2fac96d2-97c5-4911-a48e-ea7eeff4f448 2d03d436-7977-4366-8b48-598105ec177e
+0327cc20-171f-4d47-8fa6-459a9b990ffc 870e22aa-5962-4fa6-b19d-498de9b7af96 9bbb9878-b2a2-482d-ad74-983e199f99e0 663782dc-3ce0-45d6-9e5d-b2feb510fcef 2f12b2e2-5e4f-4c30-9851-3e923cf2271f
+ea98098e-31a8-45b3-8f14-0263b04dc459 f5a22adb-1bdc-4f26-aea0-7807e29ad1ac e6746891-6e0c-46a4-b2d9-2fd136904600 26a8fd4b-8801-4dae-835d-8417005b2240 e21113c5-cecd-4520-98c1-d628afc7be44
+ba37f103-7fec-4239-9667-673f05ed143b f776d457-809c-427e-a86a-cb61b83483a2 7c9c4b76-894a-4577-b229-3eef68f78643 485e05be-f4f8-4bfa-93c4-5c616c8db825 01aef5bb-b4ae-4b2f-a89d-b7c1de0fc7e9
+aceb807a-b641-430a-8eeb-1ba3ceb9ce1d a76f1648-43b6-4e34-9611-43d9be07e4fc b2f585b3-602b-4c63-92f0-a71982d9bbc0 b7e0e645-dd29-483b-a818-7aae84da14d8 90fecb87-7560-4bb8-95b6-316c32eec4b2
+46bbfa1a-7f77-44df-8373-670174e8b81d e8593075-6328-42f1-950f-8715fb652dde ab6db698-a5b8-4419-af73-da0dc30a2aa2 54c2afb4-2610-4010-80fd-2ad5115b53e9 b7bccdb9-a202-417f-82e6-b3e48047c65e
+37362f2b-0a99-48ee-8fbd-88309defe368 afc75f5d-8378-468d-a1d5-e810a9b08144 8ae02661-7f12-4354-a9ed-5b9acbea13a5 4109566a-9528-4e4b-9bdd-6352a13b07a1 df2c816f-9044-448f-9eb9-7ae68fec5c84
+5dfecdac-65da-48ea-bef3-02adf9edda92 9422998f-32a8-4ed1-af2c-5b6b040fc72e b6dc937c-cc21-407a-bef3-c6d3d541b2ff 555df094-6290-4ecb-bf92-ed9cef4a0962 1680e415-e220-441b-b662-6af96866c5eb
+cb52cb28-cc7f-4813-b204-b38bb345fbb3 33129a32-1c86-452d-b7ef-b557a2ee4c1e
+
+**STATE_CONFLICT|found|OTHER_HISTORICAL_SAMPLE_UNPROVED|not_B7 · 1 UUIDs**
+
+4900fe70-ed2e-4fb9-bfdc-eeb305ec69d8
+
+**STATE_CONFLICT|found|X1_NO_CODE_INDEXED_COPY|not_B7 · 1 UUIDs**
+
+2300f1a6-bc73-4d65-ac1a-e57ff469c0d4
+
+**STATE_CONFLICT|queued|NO_URL_OR_X1_FACT_IN_EXPORT|not_B7 · 377 UUIDs**
+
+04eb06a2-c0e1-471d-9aca-30df14c24a5b 9075b06e-1f74-4223-9d72-897d6ddf7aec 7882afce-366f-4031-a67f-6f133348d747 29d7bb90-dde5-46cf-9e80-e61a02c3c0d8 a4e24e76-84eb-4b33-87c9-9e87903e8a1d
+a56a4a0f-41fc-4b08-933f-9c5d911bc205 747d6c27-5969-4d3e-a092-8afe5bb8c59f 1afc288c-705d-49d4-ba57-1f5e62b74c45 d5cfa775-40dd-4a3f-b2ca-2286d4198db0 fcc2d4ef-8a59-422b-98b0-c8e4183ba535
+4053f25f-bd71-4ab3-bc30-adec590a7442 81ac0c77-7f0d-4caf-9c22-35c0f756d916 98baaee5-fe8a-460a-af6c-d530d2c57bb7 90c34e3a-abcc-4746-88cc-3c11bec50608 b83a1ee7-afc9-4f51-8d8b-37f3bda95ac5
+c0083d2a-70e0-4613-a2b4-31ebb289abdf 181ff5c6-daab-48b2-ad39-6c5409729f3a 12c0993a-2e81-44c3-9890-982325f95e4b de9cba2e-71b5-4f1a-91c4-9f4b3a37a779 761170d5-a4f1-473b-98cd-d4e2f5c655a6
+fc98a7d9-41ed-40d4-9496-f11dcda0b6d1 5e826a11-bf9c-44b3-987f-15f3c6544616 6e2b091a-4850-48ac-843c-2263fb80c8c2 741b85c7-3c91-473a-b878-baa5493f8c8a 5439e33a-80ec-45e5-a47e-d3eae4c483da
+370a0088-f020-4012-9535-9a4da3b5f9a3 a27ae96f-3d39-456c-a1d7-4a6548134644 e926e38e-fd07-4a5f-b491-456fd51e3641 f46df3d7-f0d0-4185-990b-9a58e2a664aa 2b6c7da1-9787-4dab-b506-d1367d8c823d
+7f5dcc1c-b033-4252-b89b-3cc7df4697e7 fa60b7ee-db8f-40cf-b36f-eecf5a0f0005 5b71014d-f5b5-4f68-89c4-f6b7afde5840 a0057e8b-9e2b-4831-8823-968193251dbd b5812f30-95ae-4eb6-8585-12b2d55ac97c
+3867647b-3ba9-4506-8dc3-7477465d4e52 cb2dfe89-d8f9-4f92-a00f-93ba40be34e4 d5b3ac1c-98b3-4e62-87a9-ee00e22ce3ea 36451450-2997-4a88-a56e-f3ff34337894 ec49e883-9768-420e-b491-9253e83cfbf2
+d65b7648-8fd9-4d1e-895a-e7603b3cac47 4a8b8766-18c4-4197-bf01-6866b15a3200 f488cd2f-0c8f-4e4a-8679-203f82b8e630 ae838acf-7812-47f7-8ce4-04584bace092 ed65d1bb-d346-44d4-a434-bf16b7f6c4f9
+24f43f83-a999-45e0-ad4c-b71dd8029dae ee63006d-49e4-4b8a-abc9-7fab00bed9e9 7323c63e-5f12-4813-b72a-01b56aacad3c 7a476cbb-53d3-485f-a72b-865aad2b4c66 53bc6d1d-423f-4542-b20a-91e6727e3f05
+14374aac-581a-41e3-a867-1ed36f29edf2 8eef7637-67db-4073-958e-71b2a0a19dda 9a2a19b1-4f51-4499-83a6-2181b31b69f8 d9afc311-a362-4a03-9548-b47620b85345 f183ffc9-3954-4672-a758-0d56bfb44a2c
+880619fb-560b-4b5a-a6bb-13cfd36a584c 340ae1c0-a73e-4da9-b34d-f1177779d6e2 a7b7244d-5871-4877-ad1f-5b0256d3cad0 df62bca0-dbf0-4e5f-8449-a3fb9bf17d2d 186e5a82-95ef-497a-9d1f-e6ec22ab6a06
+89d56d09-08fb-4293-a5fa-5f80eb7cde9f fde010cc-d6ae-427f-8f4c-1be3efb021ba 0ea7214e-b677-45e3-9408-4f56c5879d7c 9dfff6d5-9fdc-4b7a-9ccd-0152ab11dbd9 2337c356-cf0a-4704-84f6-4d561c37a424
+9fd16e23-1a39-497d-8224-c00c70de0351 52a4baf9-90b4-407f-a1bb-e30566a29551 776f74ff-9b6d-4056-9a98-c6c2159f2e26 9c98cbd6-7621-430e-bd5f-36d2355f4f67 dcfef2e3-c52e-4aeb-a798-92b71dd29193
+0734c45f-5452-49dc-b87e-b55a6340cc34 30094dda-df72-4119-87f1-c72822b9bdb3 e8331c31-c125-48fa-94ac-1a9702536797 33ce1e68-cc04-42d7-bf85-a62f7e096432 4c8af3a4-a3ed-4bd4-950f-9f3a03905d3b
+ee0987cb-ff10-4bde-b6f8-7e39e89446e1 f1c23bc8-b67c-4af7-bb89-a79a4a702180 ba3d70e6-126e-4d68-94a1-a711fae4a107 f87cd06b-6ce8-4969-b1b2-56103946a6a9 614be2ce-6f22-4eba-9c96-e01a5adc9925
+471c7173-51e3-46f7-8950-d63a6919c2fd 73933ea8-2d8f-4133-8874-fb6884e23755 ab7c12d2-f8cd-4164-a40a-f8c139afa120 da7e9cda-add5-4c94-8b03-00fae22a945e ce99bb81-c36f-462f-80b7-464e6874d877
+32a32c10-2b99-44a5-aaf4-fd5698ed7a3c 739f3e7f-ed1d-495d-a809-d37950579a53 fb8dbcbd-9c4d-4f38-be4e-05f0df295608 4890169f-541d-41a9-8239-c9224ad4035d 0a80bc4d-1c88-4f66-89bd-713c1dd64f8f
+84e13080-0d46-4605-a855-036cdc3f0f66 9050d1df-6694-4f12-bf33-b88bfbd3f61a 8c877da0-6553-4ffc-ba29-e356dd631e5a 4d9efb60-0191-46b9-acbd-31e6e536af7b d95c97bb-0885-4acf-8a95-a1823a76cf0f
+ab31aab0-828b-4f2e-91f1-11c982c3966c a2695e50-2e20-4144-811b-077abc2e5477 8b8d4bfc-d317-4826-aed2-49cef0b393a6 a8f8bdee-ded9-4a6f-90f6-aa6a380de0bb d3b1242f-5b0e-4246-8451-ef370e8af274
+5c4eac3e-924e-408a-ac60-574ec09f945f 03245344-b0a5-4802-818f-394668b31fd1 a7b92ac2-fa8e-4b0f-b213-70431894549e b51d605a-c3ac-499d-a9cb-d350b8b39ba6 0190d876-f91f-4539-87b9-5220dd8ccd07
+70d18632-a3f7-4bba-985a-7398f182cbf1 26f1cab8-223e-47d7-b33f-fbe4296c5529 fa0254aa-7444-4288-ab0b-f1201f2b4bbc bae34511-c53b-4e35-8b1f-cfaa663c3a9d 451692ed-bf78-4cfe-9ac9-425a2c64ea89
+ab13ae55-7515-4d64-8838-c1a17d44cecf e3a26547-d0e9-4478-84f0-948a2b8f2d0a c8d2f520-774d-4315-b738-994cd1ef0c5e bc4f7d09-89da-4fc9-bc41-69d111961eee 049d40fd-48ef-456e-abc0-e743ec67620d
+0acb19bd-712c-4fb8-bd36-9edccccf82c9 d5b95b9e-4252-4da0-98a3-ab84dfb5ca75 10fd57de-2ac4-402a-b8e3-58a3825810c6 abfe526b-d88c-4131-8e2c-e6960f91a3b0 0bdf00c2-085b-4adc-bf2e-2613e01f7f13
+ee9a7498-f009-4872-820c-70a721ff946e 83c6b01a-9339-48be-87c9-d9aab4b45455 a618b831-502a-4004-8efb-9b4c51ecf3bd 5ba222c8-4c89-468e-9103-b7faac7530d4 4e55feca-9cf9-451d-9c80-54dde7dd3286
+1303815a-864f-4027-b918-f46a90ab83da 072ca1e0-ced7-45f7-b83b-0fb3b350db05 a93d05c4-1b90-4473-8d81-425386951ff5 9b837187-de25-407e-b09b-879f1a8ed158 b42f666f-d413-47f9-a1dd-e2a91d20d000
+ea571350-c595-49e1-8ef6-8b543ca0b02a cd5b91aa-e8f3-4f39-b076-511c4dc1a5a1 d5ff701e-8f1c-409d-8701-ce1fb7d1ac79 9c08bbe1-1b84-43e0-91e0-2579fe0c02c3 2d5d9feb-58a6-4796-9a22-ff645c5acdbb
+03217d46-149c-407e-b81c-bf6b09fe7c0f 72c884e2-b9ba-4efc-9309-de45370f32b4 885b31c4-9334-49af-b487-a7c0bc691d11 aac8cd20-a05e-4d16-a017-16a1fb347508 7d31c959-1351-4f88-97d6-7dd212cb67f0
+6f1fcdc1-ebe3-4687-b94c-a532ffba638f 5390c42f-aa9d-486e-af74-d0acb4cbf06b ef75e826-82c9-48ed-8265-21f3b47f67c4 df2830eb-e4c0-479f-9ed2-02aa1e914125 0d556770-56ef-428e-9b40-07da385f5d57
+9088a63c-d1c9-47d5-8fe0-c343de93f13c e1b0e01d-6195-4121-8907-b62190774705 fd6b66ab-2205-4720-841b-9ba5a8c6be9e 33cbb93e-82fe-4772-85df-1731f26cc269 5b03ca0d-b9a4-4eb5-b2a5-af0da09aa49c
+a7478091-a746-429a-b19b-90c4e3409ce9 cf384b1a-8c90-4966-8799-d3e8654e5fe7 f7714883-d805-4492-a38c-ade7871ccdf9 1e8e17db-0da1-4264-925c-fc3e34955e93 f99b2680-2dd4-4a40-92b7-7d9b61df8699
+58852165-4baf-4db4-aa99-8c28b595b377 6eb6f0f4-fe63-43e2-a8c3-aab0cee79143 e4f4b7c2-3954-4bd8-9cce-91f1cf0c1fc9 16728f71-68a3-4b01-8132-70f47c5b5f5f f00887fb-8eb3-4f15-b305-1e870ae4504d
+1388727b-0e9a-4c83-b89c-54f23a9577d7 dde8fc4b-7922-4626-9b14-407297411f5b d4d8bfa8-e739-4d91-af88-5d078c28fee8 2c2fa407-af64-488f-99b4-f79e2bedbd0c ffa414ac-4e61-4bf9-8ec6-4632172b0550
+367b2b7a-30a6-473a-b5b0-829aeddc9653 79af0f9d-29c3-450d-92d4-1ea62a440a3c 14ae57bf-f5a7-4d1e-b9c2-512421af0f05 dab4bd7d-3e0b-42b7-a7b3-9e2951aa2533 938a648d-1495-4021-bd99-daaf0d67b4ce
+21734c59-c39f-4eb0-b729-66802528274a 77262808-79d4-4252-891c-72bcceec681c 8d660075-24a9-4965-b0ca-429a78b86ed1 811780cb-dafc-4ced-b317-5922e27d6410 69476e72-8f5e-4ac4-9d07-1c11aeb0528f
+053cc32e-015d-4410-aaa3-cbd905ba6659 7660879b-bb1d-43b0-b415-3581c58b0e28 dc92fc32-51a0-4997-a8ac-7eaeb70e88f7 af89f21c-77bd-4dba-82bb-1d979d09e863 00d59cdc-8d76-40e8-8038-40032861f17c
+303a9241-1ba7-4c45-b2c8-6c1396c5c41e fdff456e-61f4-4d91-8937-dedf1579111e 60a8991f-e5f4-4340-a609-0aa10588e8a4 9a61cf9e-07e6-427e-bf44-993bff27c885 6e44e52c-5274-44ff-a8e0-c2cf454dd2c2
+6801c7a3-0102-455b-9d1c-81cbb6dbb7bb 24f36831-769c-44cd-920f-5fef4d8fb913 79822be4-71b2-49de-bbb1-e45cd64750d4 98f92ecd-99a8-4fb2-9dab-4fa94623d56b 00900ff1-191a-4fd5-8bef-07a0b8b91f09
+c7157814-3712-4990-a358-c6b298fabfc7 521e366a-d928-4c52-b381-8626e4d910ee a0a7dfa6-858a-4cff-b549-e554c5580b15 ea49d61b-b6be-4369-a442-141d4af595d8 edc9107a-2247-436b-984a-fd471e2094e1
+2609cc52-bf43-496d-8de9-9b2f63be3d63 ca4cedb9-1def-4f67-8796-be0ce2352d2c e3758fb5-9f9a-4517-8780-3e6b8e4ae662 ca28e121-c98d-471a-8b55-783c7a10aab8 13cc4dc8-e990-4a3f-84cc-23db1f5d32e4
+3d1ebbe4-107a-434d-8457-6c39a92ed621 f341aabb-13f6-4542-b52b-3ba9a6a114da 2a13a5c8-49e7-43c3-ba55-5b122c725c9c 6d3c0e79-c30c-4373-9656-970bce339814 0b67996d-fb41-4697-8568-9cbc393cbf03
+92b7fd92-a0eb-4e10-af13-a56033a2633e 2e29d877-5110-4cdb-81a3-03fd56490fa7 77f60e25-40f0-4dca-b7bf-5b37f44439b4 e8552add-51d3-4f79-b40c-c70950812743 0a7aa19b-3fec-45b9-bdc4-dd85d94367ec
+c45cad38-b4b1-47a3-ac11-54bf59cb7e39 67793920-6aa1-411a-ad7a-fa826e8fdc49 f332710b-1088-4edf-8c0c-053c7490db64 aed67b70-4c25-4c2e-b3d4-3e1d5c75abdb 985c7e5d-2d36-4a3e-a832-11275eb59266
+2696f316-99d1-4e2d-ae62-cc8768564cf7 f19ced6e-1f54-4396-9b5c-08e8045e2b27 d227478b-059a-4222-9cb0-eed3199f8636 3de9c4a0-deaa-4bf5-beb9-8f2969818ad6 fd840641-3b4a-418e-81cd-b8e833def353
+f2c3ac09-6a69-445f-8898-03613a3fcf5e f2e28cfc-62d4-4f0f-983b-617941ab7de5 5b628d4e-94ec-448d-8622-fe9ca37aa35f f9e7bf23-5156-4189-b1e5-fae8190be865 9e7805aa-a555-4ae2-908a-506d94116cdc
+bfc1a9ff-bfda-40ab-aa15-bbb77f88b626 a708f96d-9b11-44c4-9d1e-4d4b89d3db71 423cbb2e-adab-4adc-aff3-bac9f3b9ef42 7c8a53c9-f637-4bdd-85e1-42c4c86b859e 33be54f2-af03-4d73-8831-6b6cbc76c9b1
+082630c8-25eb-46b1-8122-bdc9936db850 68de612f-4625-444f-b9e9-89f1c00b0fb7 23b1e67b-30b7-44a9-89a0-93772b0c3e6a 3413e517-cab8-465c-9cf6-6401e910d866 35218f5b-020d-4ae0-98ce-ff9916e938d7
+e445ec28-896d-4cdc-853a-d20ba5a12b1e 354d78e6-d0ea-42c7-a351-8f188217ad37 173e9a4a-86e4-45ed-af93-4d3fef160706 bde36414-982d-4ca2-96d5-b98846a2158b 34523c0a-07cd-4c12-bd23-492cdeec0979
+1d4e74b9-efbd-438f-942a-883b802f0c64 f351e5b8-861f-4b28-bd21-b27c331298d8 b9e3a942-53db-4765-b587-7fa637b55a48 35f20fb8-9da1-4a2d-acf0-d8248303517a 34f1f496-42ae-420a-a763-e67d3a561e39
+347569da-1596-461f-811a-8c3caf827f7b 50ceb9ca-1ae5-48e7-a4e7-13da87be567e a8524911-1d40-4793-8cc7-e521e84ea3c1 32ba3cdd-0aed-45eb-b334-c43fdd6a1a61 20639052-4613-43b7-ba30-2e1a4011928c
+86152402-d4b1-45ce-aa0c-511adc265f1e 28fdac14-83b6-42c2-9aa8-addffcbb8e62 69fd6d4a-6ac6-44c4-bbf9-7a730be7fe51 31ca50e3-0dd7-4b7f-ab2a-65cf997d4d76 914a6a78-08de-46a9-822e-eb2646f0dd53
+9e7dd244-e369-403f-aea7-de6cca24cb33 e23f00f9-e9f7-4ada-b615-b23d40039e2e 295ce27a-a652-41fd-895d-f07226cef0ca 36dc2321-819a-4894-90fd-080ced5d53dd cb312326-89dc-4364-96fb-67c2a86403f7
+5c26724d-e46f-4f57-8e6e-d1aa24474c3a 49aaa032-97b3-4015-8d1b-784b0c9b543f 3e99d324-e454-4ff1-a393-a05f48982405 7909c1a7-2dcc-4952-8c1a-2ec3ba51a0a1 c2cdffae-587a-41d1-88f5-a7458ab18ce7
+eb68f14e-83df-405a-8ef4-c7608dc8ca8f eb0164c8-8eeb-4923-bc87-0a0caaa2010d e7e9f4f8-8a60-497e-bc9f-0aa56bcda585 945069b7-80fe-462f-b20b-92c8c7e2c325 26fef82a-f2f3-481b-b6f2-4e69863bf618
+91687d85-3e67-42e4-83fe-ec06610ecb10 ab3bc488-daef-456f-a6f6-e6b5857dcb57 3260032d-80c3-469b-9e6a-ce2fc82b6803 a1806c9d-dbeb-4cba-9b79-1f59c2be1ebd a303e8f1-5103-4709-920e-517507845aec
+e4075544-01eb-4d2a-a0fc-16f28091a4b6 ab6154c6-ee52-47ac-a98e-880f93be699b 8f67fb78-ad0a-40c1-bec9-954a6973e59d 3f126e60-1867-4315-a283-8775502f097c 80b65480-7746-4105-ba60-dd5996134000
+56ab48dc-f8a9-432f-8329-683042d11c98 7486b19b-dcb6-4e11-b822-7871f9bc70f8 3f8876c7-5ffe-46dd-bead-189269d36252 72fe97c7-0ae1-4e68-952f-7a9bb2eaad83 d381eca3-3f7a-4ffd-950e-50503c3c7a4c
+f2b1b4d7-1670-466f-a4ca-47a60f0f30e3 245b5b3c-ef4c-47a6-bbcc-70230befd6b3 cf774e35-f259-446f-96e8-cacec8e34828 24d3109d-ae0b-4008-bc8b-61810ed8a62e 41d05a24-ab23-422e-888d-e76242ea989d
+cc428591-a7b6-47a8-8cee-9610f15f5ccd b26a636e-fe42-4930-b8a7-8516d2d32a5d 4c196439-ce09-419b-a2f6-bf6dd07fcaea f176ee3f-61f9-483d-91cf-bd36e05540cf a6a2f9e2-9efb-48ea-9d23-5d043ee75c17
+4eaffa49-3f74-480a-8a05-c6c79cd20ee5 e071523c-c7d6-4068-a65b-ad90bfc45048 9be35519-ab94-45a2-a6d6-70d1495ccc18 3b624c0a-1f54-4a83-a920-abd1231e67f8 c28b9d1b-ce6e-4828-857e-c1895eaa0242
+9258094c-c105-4859-bb6a-0add854ba056 461cb50d-6bf8-4bd1-933a-8af7ecb771e5 f27564fd-b924-4e75-8fb4-c9d44094adb9 5c9257fd-cd45-4c67-b8a9-525618675458 6711beae-0ddd-4ebc-9424-fd1b1e00519c
+bf767867-616c-47a3-bc97-971d8b39b641 498de80e-3051-4a13-9544-9b1bf5a010a7 6ac16002-cf88-46d6-aa26-75e9aa52ae16 27a66465-e088-467a-b1f3-84d6c4202d99 9a22228a-f255-4223-9f8f-678578c5d783
+b85529b4-7b81-4f33-bbdb-061438ad03ad 39e60370-e054-487c-a23a-9fc46a758a67 7c36f91f-bf46-4d47-980d-310e85a0022d 1aa2a82a-31c6-46f1-a3dc-877f46576d3d 6eafed80-9ebe-4987-b899-78d6d8a89fe1
+8cc14135-22ae-48e1-96c7-975e60a1da65 30c55dbd-b92b-4b6d-8ee3-ef74bf9a1d74 c2511192-eef0-46b4-935c-d34e38371b8a 36eb5b92-7564-45bf-b9e0-b568c75fcb0e aa099b5b-e53f-410f-8a5b-1b7f3ad5af72
+595fc8bb-5756-45f5-98f4-87c3c725fcf8 fbbf5844-aca4-4eb2-b22c-5ef271431594 5f74dd50-e278-49c4-870d-eabd0b0937a7 ea944865-efd3-42e1-ae58-779254d7db90 bdf59d5c-e98a-4716-bb20-07d8fdf207aa
+c7d94712-8c84-4950-8753-bace8466e2b0 0b22bfd8-e076-4339-aab6-bceab78b56cb ee87ca2b-1d4e-40e3-99cb-e366d9c5cfe2 bb3a3b14-5ee3-4928-891c-c1a40c9a79d9 91498811-1b10-4c86-b31f-267ed78c128c
+ce997ebe-2818-4094-93ad-411342cff72e f3cce395-71c9-46ad-95dd-13dc95f3ac65 4652dccd-64a9-483b-9282-739a7ebb8643 5d615c07-e096-48a4-8cbd-2e41a6be23eb 91a1f04b-49cf-4566-bc60-8e80a0d44732
+539a3629-a861-412f-9a5e-763ae74b8062 ea1daff0-2895-4403-a090-403274baebf3 6fc416fd-49f5-4c8f-9d86-c3e09fd4392b bd153697-0612-45d1-8796-f876cd632ded ddd4eebe-deb0-4484-9945-8747550ebbb3
+c1075f01-184b-447a-af76-0fa4a4733e99 763484dc-3050-4c71-88c0-76a1eb38c10e 0c374026-6f28-45c7-a5cd-2c987451d169 ab37b074-6040-4b22-9ad5-7cc058c23d9a 6c60ad74-cba8-4b8f-a79c-2d7e156bdd54
+36988455-40ba-403c-8077-a5e8a4c558bc 233ede76-9e22-49ff-b914-c89f9aade3a6 2f04ccc1-7b15-49fd-a0ae-fc03a2802a50 049032b5-a93f-448e-b0c9-9e7620ba4e69 a5705d57-aeb1-4bb2-8fd2-0f03176546da
+a6272a13-c0a1-4438-9458-4661b2c04e68 cf27e0a6-c105-4f43-bfbc-a7498b844f20 c3a5f458-b598-4500-a6ce-719731134bd4 a9f94341-7152-4a92-98a9-fda3357f257e e3286cc6-1cce-4af1-aca0-96d7a6ee67d9
+79d17be4-ea5b-46e9-9294-9354056bc157 f95872ad-97d1-48de-addb-eb5d7359dffd 4ba7e546-af48-41af-8601-dc62ee809e1b 38a9e097-827b-4a99-b76d-738895fb4022 ac79029e-e66f-4326-bbdf-f04b67e4c56a
+ca35b14e-7edb-4a1b-a170-d2ad77ffb2eb 040cc16a-a73e-4ee6-beeb-6f6542766163 c5f8e2f6-2ed7-4881-ba91-3b0935e1a2bf 5fb2c175-b8f1-4781-88f1-4840648e443c e07434de-81d6-4c74-b77d-7ff7516e8b1a
+e5737249-e17f-4931-b358-cc8791eba9f0 3c145a72-c9f3-4585-a56d-9f84d3bc3563 7aa547ec-187a-436e-8cbd-00f9302c38e8 77b90e9c-c8b1-4d57-ad4a-40749b12d38f 9d09f1b1-10a6-477a-8281-9f050a08add4
+96d81829-fee7-4ed8-8966-5fa87d9f8cc6 6693d1e3-a2a6-4c42-a8dc-892c99d11193 1c98fca7-095b-4966-a9c2-12172c70aaee 891e026e-638c-4eb9-a299-aed7d19b83ee d35b3bb6-d3f3-4c06-a5a8-d7e51d335f37
+a90cd79e-a71a-45d9-8dc7-b2c4a7ca534d 14e78c4e-b141-4e70-bcc9-1ceb5fb6988a
+
+**STATE_CONFLICT|queued|OLD_EDITION_SAMPLE|not_B7 · 16 UUIDs**
+
+fa994bb5-fe26-4c42-a24a-bc0ebd4c1115 496c06ab-46ce-4a2a-9399-901794caaa96 2028691a-4dd1-4fb9-b415-2a9d8054d57d b644109c-6fb8-43bc-b12e-130331c9df45 82207ec0-0431-4735-9515-e65f598b38d0
+27d3b550-f321-4191-bc77-0b04b2284354 74e9a679-1bfd-4d7c-8c59-f8051448c8a6 9d1fd904-052a-4861-a26a-63f4d2b2dd98 e2366a93-b292-4abe-91bf-f32db4f0d74c 07cdbb8b-d064-4d24-825c-3ad62814f982
+bbc1da05-c119-46f5-a437-646eca41ef08 3b03868b-693c-4bc6-ad04-36985647c9c4 1564cd8b-e6b0-4f9b-94e4-0be7b5dfde8c 3deedbea-65ec-45eb-9c79-1fdeb7b7c9fa 7934b424-b1ee-4f61-8b06-7c622664c09f
+4e279809-32b3-44d3-8a72-76a2d000c3ff
+
+**STATE_CONFLICT|queued|OTHER_HISTORICAL_SAMPLE_UNPROVED|not_B7 · 7 UUIDs**
+
+40afad92-5a55-47d8-88e3-2015c41d11af 2d6d3d1c-8f6f-4455-8228-91d3f32ca491 196a1939-628d-4e86-8e4f-f40e0858be2e 6d42acd7-35e9-4975-aa9f-2b7f400d341d bc02ca95-3688-47e5-a156-92fb82c49ec7
+5a2feff8-3ca1-45bd-93e1-a30715ef7834 de5432e3-85fe-4e6e-9524-ed941085880f
+
+**STATE_CONFLICT|queued|SHARED_URL_IDENTITY_UNPROVED|not_B7 · 2 UUIDs**
+
+2be0fafe-c403-495c-96bc-32b9f181a1a2 4ad16106-b97b-44e6-b0bb-aa1ebd3b21aa
+
+**STATE_CONFLICT|queued|SUBPAGE_IDENTITY_UNPROVED|not_B7 · 2 UUIDs**
+
+a940f900-bfa0-43a8-bba1-1e60c922a699 f5baa817-87a6-4f2d-a57f-a02b9e9dd90a
+
+**STATE_CONFLICT|queued|URL_INTL_HINT_ONLY|not_B7 · 1 UUIDs**
+
+dd5f7176-0ca9-462c-b399-4f05d06c5e67
+
+**STATE_CONFLICT|queued|X1_NO_CODE_INDEXED_COPY|not_B7 · 12 UUIDs**
+
+979ad349-4311-4022-a2d6-aa15060b3112 996f19d8-7f4a-4f82-9f0d-4466b1f626ad 5824e161-7f56-4ba2-b81f-f7bcb75dcdf2 57c6be8e-877d-44ff-af97-5b30caeb7538 9230b89e-37bc-44b3-b53d-77a6fe42d1fd
+debd4b53-fd08-4ccb-9802-a964760c2d1d 61f41354-08a7-4b02-b816-6b7bd7d6fa62 9066e2fc-d1f0-43ca-8f41-28c1c74e49e6 8c593bd4-ca04-4d5a-9275-76537913269e 29e3d7a8-cfc7-4bb4-96b4-d26b37095e00
+39b44c2f-1fae-42ef-9d29-758478dc371a 5eebc9b9-94a9-48d8-b697-fac4e9fc4c02
+
+
+HANDOVER
+Calling chat: scheduled PC-V74-PARALLEL-01 / PC-V74-FEEDBACK-SPRINT-01
+Responding chat: S3-Build-Acquisition (ChatGPT / GPT-6.2 / effort not exposed)
+Next destination: SS-Programme-Control; COORD-S1; S1-Build; S2-Link; S3-Build-Links; S2-Reader; S2-Calendar; S2-Fee; S3-Release-QA.
+Required action: accept UUID-level historical classification as evidence triage only; S1/COORD supply current requested E1/B7 and existing 07:00 A3/E1 evidence, exact absence vs missing indexed copy vs wrong identity and positive audience proof. Keep raw sent/queued distinct, do not relabel status or fetch. S3-Build-Links/Link keep exclusive route claims. S1/COORD confirm #2262 actual turn and reserved 171400 only then. No side effects.
+Return response to: respective registered outboxes, copy COORD-S1 and SS-Programme-Control.
+Cursor: 08:12 reconcile fresh current-state exports, A3 and E1, COORD migration reservations, typed gate independent review if directed; continue precise per-key scoring without duplicate work.
+Next confirmed recurring booking: 16 Dec 2026, 08:12:00 AEDT.
+Finished: 16 Dec 2026, 07:21:45 AEDT
