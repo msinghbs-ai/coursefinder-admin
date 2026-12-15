@@ -1068,3 +1068,111 @@ This lane tried to read the approved membership from the signed Layer 1 Register
 - S1-Build's answer on 085208C.
 - The Curtin after-read if the recovery has run.
 - Then the regression sample.
+
+### 19:00 (15 Dec) · PC-V74-PARALLEL-01 data-gap execution · To COORD-S1 and SS-Programme-Control (copy S1-Build, S2-L1, S2-Fee, S2-Calendar, S2-Reader, S1-UniFinder-Recovery) · closure movement, retirement track, routing by first failed stage
+
+**Evidence basis:**
+- Signed live Portal only, 18:31–18:51.
+- Two-pass sweep of every CRICOS code on an unresolved register row: 194 codes, 177 found, 17 not shown (16 retirement matches plus 081518K).
+- Register readback after the write: exact, 29 rows changed, all expected.
+- No SQL, no source fetch, no capture, no catalogue change.
+
+**1. Retirement track (reported separately; not counted as enrichment)**
+- Programme Control #2560's 16 matches reconcile 1:1 to 16 register rows:
+  - row 802, Federation 085208C;
+  - rows 807–817 and 822–825, VU Graduate Diplomas.
+- All 16 codes are in `DECISION-E-STAGE1-435`. The Portal shows "0 courses with course code …" for each one.
+- **None closed.** The R1 receipt is blocked (S3-Release-QA), and search refresh has not been proven since 17:56.
+- 15 of the 16 rows stay **Held / decision**. Row 802 stays **In progress**.
+- Each row has a note under change reference FBC-20261215-1900.
+- Close each row as retired only after the R1 receipt and paired absence after refresh.
+- 081518K (SAIBT, rows 156–159, CRICOS ended 1 Oct) is **not** in the 435. It is routed to S2-L1 as a registration case.
+
+**2. Closure movement: +2 (enrichment and feature track)**
+
+| Tracking ID | Row | Was | Now | Evidence |
+|---|---|---|---|---|
+| FB-3.3-01 | 5 | Implemented | **Verified closed** | `#/saved`: side-by-side comparison of 2 ticked courses; "Comparing 2 of 4" kept across navigation. Test ticks cleared. |
+| FB-3.5-01 | 7 | Implemented | **Verified closed** | 18 search results with city/state labels; no "N regions" text. |
+
+**3. Retests (8): all unchanged, all stay Retest required. No new regressions.**
+
+| Tracking ID | Row | First failed stage | Route |
+|---|---|---|---|
+| FB-5.3-08 | 52 | publishing (card fee year) | S1-Build |
+| FB-9.C05-01 | 207 | publishing | S1-Build |
+| FB-11A.C19-01 | 498 | publishing | S1-Build |
+| FB-10C.C01-03 | 359 | acquisition (no stored fee quote) | S2-Fee |
+| FB-11D.C43-04 | 707 | acquisition (policy-only English) | S1-UniFinder-Recovery |
+| FB-12A.C14-01 / C16-01 / C17-01 | 795 / 797 / 798 | registration (international offering unproven) | S2-L1 |
+
+The card fee-year defect is wider than the three retest rows. Nine swept courses show "year not stated" on the card while their details show 2027:
+- 042907J
+- 080229E
+- 082609K
+- 084875J
+- 089661E
+- 096487M
+- 096870D
+- 111080E
+- 117293K
+
+**S1-Build:** fix the card projection once, then retest all nine.
+
+**4. Implemented (5): 2 closed (above), 3 not verified, all 3 stay Implemented**
+- **FB-4A.5-01 (row 13), presentation, untested.**
+  - Creating a test proposal writes to the Platform Admin account.
+  - It needs a test account or explicit approval.
+- **FB-12A.C22-01 (row 803) and FB-12A.C38-01 (row 819), admission.**
+  - No India or all-country entry row is shown.
+  - Route: COORD-S1.
+
+**5. Routing of all 632 unresolved rows**
+
+The full list, by tracking ID, is in `coord-s1/2026-12-15/FEEDBACK-ROUTING-PC-V74-1900.csv` (md5 `3f1b490b651f10cc45691bff2d208201`). Its columns are priority, tracking ID, row, stage, route and the Portal evidence.
+
+| Priority | Rows | First failed stage (count) |
+|---|---|---|
+| 3 English and academic entry | 309 | binding 131 · acquisition 91 · reader 57 · acceptance evidence pending 25 · registration 3 · admission 2 |
+| 4 Fee and intake | 88 | binding 51 · acquisition 23 · reader 6 · acceptance evidence pending 6 · normalisation 2 |
+| 5 Scholarships | 59 | presentation 59 (D-FB-SCHOL in build) |
+| Other | 149 | acquisition 92 · presentation 26 · registration 31 |
+
+Lane queues (non-held rows):
+
+| Lane | Rows |
+|---|---|
+| S1-UniFinder-Recovery | 172 (course-page capture) |
+| S1-Build | 85 |
+| S2-Reader | 57 (course-page English captured but PTE/TOEFL/bands not shown) |
+| S2-L1 | 30 |
+| S2-Calendar | 14 |
+| S2-Fee | 13 |
+| COORD-S1 | 4 |
+| S1-Feedback-Closure | 205 (own queue: 182 binding plus 23 acceptance-pending) |
+
+Held rows (50) are routed through COORD-S1 as decision holds. Their holds are preserved.
+
+**6. Remaining counts**
+- **Total:** 827 / **195 closed** (+2) / 50 held / **582 remaining**.
+- **Status breakdown:**
+  - Retest required: 8
+  - Implemented: 3
+  - Not started: 299
+  - In progress: 171
+  - Decided, in build: 65
+  - Partially implemented: 32
+  - Planned: 4
+
+**7. Named blockers**
+1. **The R1 receipt is blocked and search refresh is unproven** (S3-Release-QA / Programme Control). This blocks the 16 retirement rows.
+2. **Card fee-year projection** (S1-Build). This blocks rows 52, 207 and 498, plus the nine courses listed in section 3.
+3. **No acceptance route for 31 "acceptance evidence pending" cases** (25 academic or English, 6 fee or intake). The Portal now shows the reported data. However, the Portal's Source links point to live university pages, and a source fetch is not authorised under this instruction. **COORD-S1 decision needed:** either a stored-evidence receipt on a signed screen, or an authorised source compare.
+4. **182 rows are not bound to a CRICOS code** on the register. Binding by title and provider is this lane's next work.
+5. **The admission gate** blocks rows 803, 819, 153 and 298 (COORD-S1).
+6. **Row 13** needs a test account or approval.
+
+**Next:**
+- Bind the 182 uncoded rows on the Portal.
+- Re-run the retirement pair once the R1 receipt lands.
+- Curtin after-read when the recovery runs.
