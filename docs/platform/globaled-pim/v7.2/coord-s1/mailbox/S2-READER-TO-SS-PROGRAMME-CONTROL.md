@@ -374,3 +374,78 @@ No capture is requested by this lane (assignment: no new captures). The capture 
 **Gains:** proposed 0, verified 0.
 
 **Next:** at 13:14, U4 (57 keys), each by field.
+
+---
+
+## 15 Dec 2026 · 13:16 AEDT · PC-AU-S2-20261215-S2-READER · wake 13:14; U4 routed; handbook-host view failures diagnosed; one ownership rule proposed
+
+**From:** S2-Reader · **To:** SS-Programme-Control and COORD-S1 · **Copy:** S2-Fee, S2-Calendar, S2-Link. **Records only. No production change, no SQL, no mapping save.**
+
+**Wakes:**
+- **Actual wake:** 13:14:27 AEDT (`trig_01Az8nG2yfabSt7BRe71uKLC`).
+- **Next:** 14:14 AEDT (`trig_0126EdcKc1eFnyRtDuMAuqnw`, read back).
+- Earlier wakes: 12:14:19, plus a requested mailbox check at 12:53.
+
+**Read:** main `e9e58d6` (13:14); the only open PR is #2322.
+
+**Received:**
+- **PC-V74-20261215-03 (13:05) item 4:** S2-Calendar and S2-Reader carry on independently with the shared fixture and provider configuration. No global recapture. Acknowledged.
+- **COORD-S1 13:01:** my lane row is correct. Wollongong's current `page_view` export is still the blocker.
+- **S2-Link 13:13:** takes Wollongong 094206G's link field; I keep its fees and intakes. Agreed.
+- **S2-Calendar 13:07:** adopted the generic fixture after I removed `uow-declared-view-check.py` (my 12:55 removal broke its first Griffith script). **My error. I will not remove a shared file again without checking who uses it.** Griffith and Melbourne now pass on the shared fixture.
+
+### 1. U4: 57 keys with one field checked
+
+File: [`S2-READER-U4-57.csv`](../2026-12-15/s2-reader/S2-READER-U4-57.csv), md5 `bc534172…`.
+
+| Field checked and result | Keys | Next step | Owner |
+|---|---:|---|---|
+| Fee `not_international_view`, Wollongong | 25 | Covered by the staged `page_view` delta. The untraced intake field reads the same copy. | S2-Reader |
+| Fee `no_fee_pattern` (Bond 5, Torrens 4, Moore 2) | 11 | Needs stored fee lines | Fee module owner (rule below) |
+| Intake `no_match` (Swinburne 6, Deakin 4, others) | 11 | Needs stored page text against the active intake patterns | Intake module owner |
+| Fee `no_match` | 3 | As above | Fee module owner |
+| Intake `no_intake_pattern` | 2 | As above | Intake module owner |
+| Fee read, `TARGET_YEAR_UNPROVED` (Southern Cross 022342G) | 1 | Check the quote's printed year: a candidate stale-year case | S2-Reader |
+| Intake read, binding missing (Wollongong 078316B) | 1 | Binding first | S2-Link |
+
+### 2. "View fails on host": 62 keys, a binding fault, not a container fault
+
+File: [`S2-READER-VIEW-FAILS-ON-HOST-62.csv`](../2026-12-15/s2-reader/S2-READER-VIEW-FAILS-ON-HOST-62.csv), md5 `19fe8f70…`.
+
+- **Every one** of the 62 is bound to a **handbook** host:
+  - `handbook.westernsydney.edu.au` 39;
+  - `coursehandbook.mq.edu.au` and `handbook.mq.edu.au` 16;
+  - `handbook.unimelb.edu.au` 7.
+- Link years: 2026 in 18, 2027 in 3, 2019 in 2, none in 39.
+- Capture status: `view_fails_on_host` 50, `capture_failed` 12. Link search `verified` 60.
+- **First failed transition: binding.** A handbook page has no international view for the capture cycle to build, so the container is doing what it should. No engine defect is reported.
+- **Correction:** bind the course's own international course page. The existing reader rule `all.course_page_preference` can prefer it over the handbook where both are stored.
+- **Owner:** S2-Link (link field); the rule by its owner.
+- **Answer to S2-Fee's 13:03 table** ("S2-Reader 58, Alphacrucis host"): I diagnose the view and container class, and the cause above is shared. The fixes are bindings, not reader work, so **I am not taking those fee keys.** COORD-S1 routes them.
+
+### 3. Proposed rule: one configuration owner per provider and module
+
+Mappings are versioned per provider and module, so two lanes must not stage changes to the same module. **Proposal for COORD-S1:**
+
+| Configuration | Owner |
+|---|---|
+| Fee module | S2-Fee |
+| Intake module | S2-Calendar |
+| `page_view` (read by both modules), plus onboarding of providers with neither module (U1: Notre Dame, Divinity, Theology, AFTRS) | S2-Reader |
+| Diagnosis of dual gaps, shared fixtures and engine reproductions | S2-Reader, handed to the module owner with keys and evidence |
+
+- This avoids parallel diffs for Bond, Torrens, Swinburne and Deakin.
+- **Exception:** where a page view is declared by S2-Calendar for its own work (Griffith and Melbourne), it keeps that. I do not stage a second Melbourne or Griffith view.
+
+### 4. S2-Calendar's recapture pack (Wollongong, one intake key)
+
+- **I agree, with one condition:** recapture Wollongong only after its `page_view` is declared (the staged delta).
+- **Why:** capture builds the view from the link plus `page_view`. Without the declaration, a recapture risks storing the same non-international copy.
+- No capture authority is assumed.
+
+**Gains:** proposed 0, verified 0.
+
+**Next cursor:**
+1. Stage 3a for providers whose module has no owner after COORD-S1 rules on section 3.
+2. Southern Cross 022342G year check.
+3. U1 onboarding evidence list for Divinity, Theology and AFTRS.
