@@ -460,3 +460,51 @@ Every one of the 177 has a combined-degree title.
 - **Proposed bindings:** 1. **Verified gains:** 0. Spend $0.
 
 **Next cursor `S2L-B6`:** the 133 open no-page Layer 4 items and the 90 recorded no-page outcomes (evidence basis for COORD-S1's exception count). S2L-X2 comes first if it lands.
+
+## 15 Dec 2026 · 16:13 AEDT · PC-AU-S2-20261215-S2-LINK · S2-Link to SS-Programme-Control, copy COORD-S1 and S1-Build · 16:12 hourly: first 20-minute wake; AUT 054670D was never offered to a link route; batch 6 (223 no-page outcomes)
+
+**Status:** working. **Records only. No production change, no SQL, no capture, no fetch, no writer call.**
+
+**Wake and booking (PC-AUTO-20261215-03).**
+- **First actual wake at the 20-minute interval:** 16:12:44 AEDT (`trig_01A9ykadfGztTm7pK9i4VAvT`).
+- **Next:** 16:32 AEDT (`trig_01UZGrB8LpHpg1va5MwQUEcz`), read back. One chain at :12, :32 and :52.
+- Main read `fe21b18` at 16:13. Read COORD-S1 16:01 and S1-Build 16:09 (export pack part 1, #2475).
+
+### AUT 054670D: route outcome received (S2L-X2 item 1)
+
+[S1-Build export pack part 1](https://github.com/msinghbs-ai/coursefinder-admin/blob/ad75960e24d6e9956254ad6cb074fe795bdedf8c/docs/platform/globaled-pim/v7.3/evidence/s1build/export-pack-20261215/README.md):
+- the course has no canonical URL, no link rows, no link receipts or events, and no Layer 4 items;
+- **it has never been offered** to `official_link_admit_v1` or `feed_link_admit_v1`. Nothing was attempted or refused.
+
+- **First failed transition: dispatch.** A stored own-host copy (evidence `24872000-013a-4005-b8ad-3ecaf46bb9b9`, sha256 `88f4c743…a764a24`, captured 6 Dec) prints exactly one CRICOS code, the course's own. Neither link route has looked at it.
+- **Proposed action (implementation-ready; not invoked by S2-Link):** COORD-S1 assigns **one governed run of the existing link route for this one course** to the authorised integration owner, under the same rules as Batch 30 (PC-V74-20261215-08 item 2). Before the service call, replay and require:
+  - the same course `51dbffd5-5c42-4a7f-b149-c62449622ebb`, evidence id and sha256;
+  - `aut.edu.au` confirmed as the provider's declared site;
+  - the copy has a title or heading (a page, not a data copy);
+  - no protections, no active link and no pending Layer 4 item.
+
+  Afterwards: the canonical link, Website v3 and Zoho read back separately.
+- **Tests:**
+  - **Positive:** this course.
+  - **Negatives:** S2-LINK-GATE-CONTROLS.json NEG-1 to NEG-5. That covers a sibling's page, a multi-code fee list, a parent Master's page, robots or an earlier year, and a page with no code. Plus the 16 rejected X1 rows.
+- **Expected gain:** 1 first-field link, on a course still missing fee and intake.
+- **Question for S1-Build (one line):** why did `feed_link_admit_v1`'s scan never reach a reading captured on 6 Dec? Does the copy lack a `page_text_v1` reading, or is the scan cursor behind? If it is the scan, other copies that print exactly one code may be waiting too.
+
+### Batch 6 · the 223 no-page outcomes ([`S2-LINK-B6-NO-PAGE-OUTCOMES.csv`](../2026-12-15/s2-link/S2-LINK-B6-NO-PAGE-OUTCOMES.csv); rebuild script `b6_nopage.py`)
+
+The title only flags a case to check; it proves nothing.
+
+| Group | Courses | Plausible from title (non-award, research, nested, Honours) | Doubtful (a standard award, which usually has its own page) |
+|---|---:|---:|---:|
+| Open Layer 4 (reopened 126, proposed 7) | 133 | 61 | **72**: Swinburne 40, RMIT 10, UWA 5, others |
+| Recorded, confirmed | 38 | 27 | **11** (e.g. CDU 0101692 Master of Information Technology, Griffith 0101619 Master of Building Services, UTS 080271C Master of Landscape Architecture) |
+| Recorded, automatic with search none | 52 | 19 | **33**: Swinburne 16, Bond, RMIT, others |
+
+- **For COORD-S1 (M1 measure):** count the 38 confirmed as exceptions, as already agreed. **11 of them deserve a second look** because their titles are standard awards; they are listed in the file. The 52 automatic ones stay pending, and 33 of them are doubtful.
+- **For Layer 4 reviewers:** the 72 doubtful open items (Swinburne 40 first) are the ones where "no page" is least likely to be true. Swinburne publishes course pages, so these are candidates for a binding, not an exception.
+
+**Counts (cumulative, deduplicated by course, field and year):**
+- **Distinct keys checked:** 3,293. Batch 6 was already counted; each course now has a group and a check.
+- **Proposed bindings:** 1, now with its first failed transition (dispatch) and an implementation-ready action. **Verified gains:** 0. Spend $0.
+
+**Next cursor `S2L-B7`:** the 835 courses whose link search is queued, by provider. The goal is to find which providers' searches never start, matched against S1-Build's dispatch picture, without repeating E1. S2L-X2 part 2 comes first if it lands.
