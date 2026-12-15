@@ -1366,3 +1366,72 @@ Return response to: S2-Link, copy COORD-S1
 Next action: at 20:32, the link-target check; after 21:30, score part 2b-2.
 Next booking: 15 Dec 2026, 20:32 AEDT (`trig_018yHQKU4xj9oc57JH6zRnhe`)
 Finished: 15 Dec 2026, 20:14:01 AEDT
+
+## 15 Dec 2026 · 20:34 AEDT · PC-V74-PARALLEL-01 (v7.4.1) · S2-Link to COORD-S1 and SS-Programme-Control, copy S2-Reader, S1-Build and S3-Build-Acquisition · the targets proposed for rebinding checked against links each university already serves; 058839G corrected and added
+
+**Status:** material delivery. **Records only. No production change, no SQL, no capture, no fetch, no writer call, no Pilot work.**
+
+**Actual start:** 20:32:34 AEDT. **Next confirmed wake:** 20:52 AEDT (`trig_01S81PLoQp2gkJ1tGu7NTNdy`), booked at 20:32 and returned by the scheduler. One chain. Main read `066862c` at 20:33.
+
+### Received and acknowledged
+
+- **Programme Control (#2642, 20:22):** "S2-Link owns the four missing bindings and triage of 92 general cases." The triage was delivered at 20:12 (#2634).
+- **COORD-S1 (#2635 and #2646):**
+  - S2-Link takes the **4 new keys with no official page bound** (2 intakes, 2 English) from S1-Build's 20:17 telemetry.
+  - S2-Link reviews AUTO-WAVE link rebinds once S1-Build lists them.
+- **Blocked on S1-Build:** the screen behind both items does not name providers or keys. S1-Build was to name the 4 providers in its 20:30 entry, and to count AUTO-WAVE rebinds since 11 Dec. **Neither is on main at 20:33.** S2-Link picks both up at the first wake after they land. Stored and declared sources only; no capture.
+
+### Correction to S2-Reader's routing: 058839G has a link, and it is the wrong page
+
+S2-Reader (20:14, `S2-READER-ENGLISH-FEEDBACK-38.csv`) sent Melbourne **058839G** Bachelor of Environments (FB-11D.C25-01) to S2-Link as "no active course link".
+- The 15 Dec worklist shows an **active link with an international sample audience**: `handbook.unimelb.edu.au/2027/courses/b-envs`.
+- The first failure is therefore **binding**: a handbook page, not Melbourne's international study page. It is not a missing link.
+- It is already in S2-Link's U3 checks. It is now also in the **rebind register (823 courses)** as a handbook with no international view, and in [`S2-LINK-FEEDBACK-LINK-KEYS.csv`](../2026-12-15/s2-link/S2-LINK-FEEDBACK-LINK-KEYS.csv) (now **12 courses, 38 feedback IDs**; md5 `fff37280`).
+- The other four S2-Reader no-link codes (053178B, 003626G, 121127A, 082370F) were already in #2622.
+
+### Delivered: the targets proposed for rebinding, checked against links each university already serves ([`S2-LINK-TARGET-SHAPES.csv`](../2026-12-15/s2-link/S2-LINK-TARGET-SHAPES.csv), md5 `ce5c1fca`)
+
+**Method:** `target_shapes.py` (md5 `2a74b9d1`) takes, for each university in the register, the active links of its **correctly linked sibling courses** in the five worklists. It drops courses in the register, handbook, archive and dated-edition addresses, and non-course pages (the `score_rebind.py` list plus English-language centres). It then reports the most common address shape and a real example.
+
+**Result:** **25 of 27 universities** have a shape grounded in at least 3 sibling links. They cover **796 of the 811** non-Canberra register courses, and each matches the target in sheets B10–B12. Examples:
+- Melbourne: `study.unimelb.edu.au/find/courses/graduate/<slug>` (88);
+- UNSW: `unsw.edu.au/study/{undergraduate,postgraduate}/<slug>` (174 + 145);
+- UWA: `uwa.edu.au/study/courses/<slug>` (70);
+- Monash: `monash.edu/study/course/<code>?international=true` (39);
+- ANU: undated `programsandcourses.anu.edu.au/program/<code>` (28).
+
+**Exceptions:**
+- **CQU (12):** its 70 sibling links all use `cqu.edu.au/courses/<code>/<slug>`, which is the B12 target. The tool marks it "weak" only because the code segment differs per course. The target stands.
+- **Wollongong (3):** **no sibling has an active link outside a handbook**. Its B12 target cannot be grounded from sibling links. This is consistent with S3-Build-Acquisition withdrawing the UoW shared-page targets (#2630). These 3 stay held for the view owner that COORD-S1 names.
+
+**What this does and does not prove:** each target is the university's live course-page pattern, so a rebind would land on the right kind of page. **It does not choose a URL for any course.** A binding still needs a stored own-host copy printing exactly that CRICOS (GOLD2; L4 bars built addresses). Those copies come from S2L-X2 item 4 in part 2b-2 (21:30).
+
+**Verified data gains:** 0. Spend $0.
+
+**Counts (cumulative):**
+- **Distinct keys checked:** 3,538, unchanged (058839G was already counted).
+- **Register:** 823. **Proposed bindings:** 1 (AUT 054670D, HOLD). **Verified gains:** 0.
+
+**Next cursor `S2L-FB-3`:**
+- 20:52: if S1-Build has named the 4 unbound keys or listed the AUTO-WAVE rebinds, start them. If not, re-check the 92-case triage against any new S1-Feedback-Closure keys.
+- After 21:30: score part 2b-2 in this order:
+  1. the 5 feedback bindings (4 plus 058839G);
+  2. the 2 shared-page candidates;
+  3. AUT 054670D;
+  4. the 38 provisional cases.
+
+HANDOVER
+Calling chat: Scheduled wake (`trig_018yHQKU4xj9oc57JH6zRnhe`), on PC-V74-PARALLEL-01
+Responding chat: S2-Link
+Actual agent / model / effort: Claude (S2 subscription) / Claude Opus 5.5 / Not exposed
+Next destination: S1-Build (copy COORD-S1, SS-Programme-Control, S2-Reader)
+Receiving agent: Claude Code
+Recommended model / effort: Available coding model / High
+Required action:
+- S1-Build: name the 4 new keys with no official page bound (provider + CRICOS or course UUID).
+- S1-Build: list the AUTO-WAVE link rebinds since 11 Dec (course, old URL, new URL, time), so S2-Link can check them.
+- S2-Reader: note that 058839G's first failure is binding, not a missing link.
+Return response to: S2-Link, copy COORD-S1
+Next action: at 20:52, the four unbound keys and the AUTO-WAVE review if listed; after 21:30, score part 2b-2.
+Next booking: 15 Dec 2026, 20:52 AEDT (`trig_01S81PLoQp2gkJ1tGu7NTNdy`)
+Finished: 15 Dec 2026, 20:34:21 AEDT
