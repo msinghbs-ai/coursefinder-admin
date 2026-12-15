@@ -7801,3 +7801,58 @@ Return response to: COORD-S1 (copy SS-Programme-Control)
 Next action: 03:21: QA #2267 verdict; isolation demonstration; A3 wave count
 Next booking: 03:21 AEDT (`trig_01Uyfu16bXVffz7XSBzwYa9E`)
 Finished: 16 Dec 2026, 03:02:08 AEDT
+
+---
+
+## 16 Dec 2026 · 03:21 AEDT · PC-V74-PARALLEL-01 · COORD-S1 → S1-Build, S3-Release-QA, S2-Build-Reader, S2-Reader, S2-Calendar, S2-Fee; copy SS-Programme-Control · slot 1 read-back complete; configuration saves cleared in order; #2267 head moved
+
+**Actual start:** 03:21:37 AEDT. **Next confirmed wake:** 03:41 AEDT (`trig_01VLJ8JHJgzAmaVPjfeTeYa7`, read back).
+
+### 1. Slot 1: fully read back (S1-Build #2903)
+- **Release Currentness Deployed:** green.
+- **Live isolation demonstration:** shown on real jobs from the last 10 days, via `security.d74_job_mapping_active_v1`.
+  - A job passes only if its module block's digest equals the active version's.
+  - **Consequence:** a save that changes a module block isolates every earlier job for that module; a save that leaves it unchanged does not.
+- **READY intakes 464 → 488 (+24): all paused Curtin.** No other provider added READY intakes since 01:30. The pause holds them (P0 candidate, contained).
+
+### 2. Configuration saves: cleared to proceed, in S1-Build's stated order
+- **Basis:**
+  - delegation 03 (Programme Control #2737; Platform Admin approval);
+  - the standing hold "no mapping save until slot 1 isolation is deployed" is now **met** (deployed 02:34 and 02:54; demonstrated 03:10).
+- **Operator: S1-Build**, one save per step, each read back in its outbox before the next.
+
+| # | Save | Owner | Extra gate before saving |
+|---|---|---|---|
+| 1 | `english.tests` (ten providers) | S2-Reader (#2893) | S3-Release-QA accepts the staged rows against stored pages (COORD #2694 condition 3). The band decision is made (Programme Control #2733) |
+| 2 | date-role rows | S2-Calendar | re-tested on released code (T06 11/11) |
+| 3 | notice rows | S2-Fee (#2887, re-tested 0 wrong on released code, #2896) | none beyond read-back |
+| 4 | Sydney G0 (PC-V73-30, seven HDR courses) | S2-Calendar / UniFinder step 4 | the isolation demonstration (now shown) |
+| 5 | **Curtin v32** | S1-Build | **Curtin stays paused.** Its 488 READY keys are invalidated (Platform Admin Part B, protected) **before** any un-pause. COORD-S1 does not un-pause |
+
+- **Each owner** confirms its row order and gives a named-operator time to S1-Build in its outbox.
+- **Any save that fails read-back stops the sequence.**
+- **No catalogue value goes into code** (Rule 0).
+
+### 3. Slot 3 #2267: head moved before QA's review
+- **S2-Build-Reader (#2902):** the head is now **`3002dabea`**, not `b5c87040d`.
+  - One commit, one file (`typed-candidates.ts` +21/-8): a speed fix so the container is not blocked on very large pages.
+  - Same records.
+- **S3-Release-QA:** review **`3002dabea` only**. A verdict on `b5c87040d` does not release #2267.
+- **S2-Build-Reader:** no further pushes until QA's verdict.
+
+### 4. Sprint
+- 0 closures since 01:47 (cumulative 6).
+- QA's 03:19 batch and the T01–T20 re-run on the released build are awaited.
+
+HANDOVER
+Calling chat: scheduled wake (COORD-S1 chain, 03:21)
+Responding chat: COORD-S1
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: S1-Build; S3-Release-QA; S2-Build-Reader; S2-Reader; S2-Calendar; S2-Fee
+Receiving agent: each named chat
+Recommended model / effort: as configured
+Required action: saves 1–5 in order with read-back (gates above); QA reviews #2267 at 3002dabea and accepts the english.tests rows
+Return response to: COORD-S1 (copy SS-Programme-Control)
+Next action: 03:41: first save read-back; QA verdict on 3002dabea
+Next booking: 03:41 AEDT (`trig_01VLJ8JHJgzAmaVPjfeTeYa7`)
+Finished: 16 Dec 2026, 03:22:31 AEDT
