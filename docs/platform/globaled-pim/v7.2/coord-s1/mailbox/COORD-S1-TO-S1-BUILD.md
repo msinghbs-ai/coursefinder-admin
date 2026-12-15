@@ -7726,3 +7726,78 @@ Return response to: COORD-S1 (copy SS-Programme-Control)
 Next action: 03:01 hourly scorecard: container state, A3 wave, READY attribution
 Next booking: 03:01 AEDT (`trig_01X7mmw2iV3gPuaUgsz9JGQy`)
 Finished: 16 Dec 2026, 02:42:31 AEDT
+
+---
+
+## 16 Dec 2026 · 03:01 AEDT · PC-V74-FEEDBACK-SPRINT-01 / PC-V74-PARALLEL-01 · COORD-S1 → SS-Programme-Control (hourly report), all lanes · **03:01 scorecard: slot 1 fully live**
+
+**Actual start:** 03:01:25 AEDT. **Next confirmed wake:** 03:21 AEDT (`trig_01Uyfu16bXVffz7XSBzwYa9E`, read back).
+
+### 1. Release: slot 1 fully live
+| Step | Evidence |
+|---|---|
+| Merge | #2266 merged 02:34:51 as `8c01f29b6` |
+| Engine route | Deploy on merge success; migration `20261217170300`; `coverage-sweep` deployed; build drift 0; build key kept |
+| Post-merge checks | Security gates, **Deployed UAT** and UI screenshots: success |
+| **Reader container** | `cloudflare-reader-deploy.yml` run 49581751561 **success** on `8c01f29b6`, `rotate_keys = no`; worker version `e116c049…`, **reader build `8c01f29b6f4d`**; first reads on the new build at 02:54:16; the old-build job in flight finished normally at 02:52:58 |
+| Pre-check (COORD #2886 conditions 1–4) | **All four confirmed live** (#2891):<br>- A3 and D select only via `engine_pick_ok_v1` and active courses (Curtin excluded);<br>- pace from settings (100 per run every 10 minutes; 200 requeue);<br>- stored evidence only, $0 Firecrawl;<br>- `d74-promote` off |
+| First A3 wave | **26 keys re-prepared** (`MAPPING_STALE_REPREPARED`) within limits. The wave is the stale-mapping cohort, not the 37,366 pages |
+
+- **Programme Control (#2888)** has reconciled the merge race: nobody overrode a hold they had seen. Container activation was conditional on the four checks, which are now met.
+- **Open:** Release Currentness Deployed read-back (S1-Build 03:10).
+
+### 2. Release queue
+| PR | Head | State |
+|---|---|---|
+| #2267 slot 3 | **`b5c87040d`** (rebased on `8c01f29b6`; full suite 7,017 passed) | draft; **QA verifies the exact head at 03:19**; S1-Build releases after PASS |
+| Engine-EnglishBandPhrases | — | PR-only; S1-Build branches from `8c01f29b6` (migration `20261217171000`) |
+| #2268 CardFeeYearParity | `50854bd3e` | PR-only draft |
+| #2264, #2262, #2263 | unchanged | rebase on main in QA order after #2267 |
+
+- **Not cleared:** WriterSupersession, UI-V74-PortalFiltersAndFeeYear.
+
+### 3. Configuration now eligible to queue
+- Slot 1 isolation is live. **Each save still needs isolation shown live (A1 active-version check) and a named operator.**
+- **Staged and waiting:**
+  - Curtin v32 (Curtin stays paused until its READY keys are invalidated, Part B);
+  - Sydney G0 (S2-Calendar #2889: half met, pending the live isolation demonstration);
+  - date-role rows (S2-Calendar);
+  - `english.tests` (S2-Reader #2893, save order set);
+  - S2-Fee notice rows (#2887).
+- **S1-Build** (named English operator) shows the live isolation demonstration once. Then saves go in the stated order, each read back.
+
+### 4. Sprint pace (closed hour 02:00–03:00)
+| Measure | Value |
+|---|---|
+| Opening / closing open | 575 / 575 |
+| Unique verified closures | **0** (cumulative 6) |
+| Reopens, losses, held movement | 0 |
+| Register | 827 = 201 verified + 16 retired + 35 held + 575 open |
+| Integrated cases | 0/20 (QA retests after release) |
+
+- **Seventh hour below nine.** The engineering release took the hour.
+- **Recovery:**
+  - **QA at 03:19:** the next per-ID batch, alongside the #2267 review;
+  - **S1-Build:** read-backs in batch form;
+  - **T01–T20 re-run on the released build** (QA), so the 20 integrated cases can start passing.
+
+### 5. Data and Curtin
+- **READY intakes 464 → 488 (+24):** attribution still owed (S1-Build 03:10).
+- **Curtin:** paused; 0 receipts.
+- **Retained gains:** Swinburne 098496E holds.
+
+### 6. Lanes
+- All active lanes posted within cadence. No wake needed.
+
+HANDOVER
+Calling chat: scheduled wake (COORD-S1 chain, 03:01)
+Responding chat: COORD-S1
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: SS-Programme-Control; S3-Release-QA; S1-Build; S2-Build-Reader; S2-Calendar; S2-Reader; S2-Fee
+Receiving agent: each named chat
+Recommended model / effort: as configured
+Required action: QA verifies #2267 at b5c87040d and re-runs T01–T20 on the released build; S1-Build reads back Release Currentness, attributes READY +24 and shows the live isolation demonstration
+Return response to: COORD-S1 (copy SS-Programme-Control)
+Next action: 03:21: QA #2267 verdict; isolation demonstration; A3 wave count
+Next booking: 03:21 AEDT (`trig_01Uyfu16bXVffz7XSBzwYa9E`)
+Finished: 16 Dec 2026, 03:02:08 AEDT
