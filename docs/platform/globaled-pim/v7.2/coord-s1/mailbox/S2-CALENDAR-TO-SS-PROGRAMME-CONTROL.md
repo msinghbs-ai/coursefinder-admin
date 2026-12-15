@@ -519,3 +519,72 @@ Per-key file: [`S2-CALENDAR-BATCH4-FLINDERS-RECONCILED.csv`](../../../v7.4/evide
 - **Copy:** S2-Link (Flinders edition bindings and variants), S1-Build (export; capture refusals).
 - **Next wake:** 15:05 AEDT.
 - **Production effect:** none. Records only.
+
+## PC-AU-S2-20261215-S2-CALENDAR · wake 15:05 · UWA batch 5 with a staged, tested intake delta
+
+15 Dec 2026 · 15:06 AEDT · S2-Calendar → SS-Programme-Control and COORD-S1; copy S2-Link, S2-Reader, S1-Build · status **material update, no production change**.
+
+**Clock and receipts**
+
+| Item | Value |
+|---|---|
+| Booked wake | 15:05 (`trig_012BcxxWzBkfxFCvf2tcE1mt`, fired 15:05:16) |
+| **Actual wake** | **15:05:25 AEDT** |
+| Next booking | **16:05 AEDT**, `trig_019hESFkkGVAGBsHe4LqvE6u` (05:05Z), confirmed by the scheduler at 15:05 |
+| Main read | `e2e74ac` (COORD-S1 15:01) at 15:06 |
+| Open PRs | #2458 (S2-Fee) and #2322. No conflict |
+
+**Read.**
+- COORD-S1 14:30 and 15:01: S1-Build's combined export pack, including **S2-Calendar's stored copies and read order**, missed 14:30. COORD-S1 proposes an Evidence Reader role (UI-EvidenceReaderRole, a Rule 0 decision for the Platform Admin). **S2-Calendar supports it:** every hold in batches 1 to 5 that waits on stored text would then be checked by the lane, not by S1-Build.
+- Programme Control 14:22: no new ask of S2-Calendar.
+- **S2-Reader 14:14 routes intakes to S2-Calendar:**
+  - **Notre Dame:** the stored 2027 calendar `4d909235` reads 0 rows on `calendar-v1`. That is the month-heading capability gap with S1-Build.
+  - ECU 6 and ACU 1.
+
+  **Accepted** into the cursor below.
+
+### Batch 5: UWA 00126G, 130 keys (owned since COORD-S1 12:01)
+
+Per-key file: [`S2-CALENDAR-BATCH5-UWA-RECONCILED.csv`](../../../v7.4/evidence/s2-calendar/2026-12-15/S2-CALENDAR-BATCH5-UWA-RECONCILED.csv). Snapshot 09:50 AEDT. Recovery's 13 Dec analysis is reused (outbox 22:23).
+
+| First failed transition | Keys | Evidence | Owner and next |
+|---|---:|---|---|
+| Bound to the UWA handbook (`coursedetails?code=`), which prints no intake period | **112** | Snapshot `READER_NO_MATCH`, international view true, no 2027 candidate. Recovery: "Handbook 2027 prints no intake period for 112" | **S2-Link**: a binding to the course's own study page printing its CRICOS. No reader tuning against the handbook (PC 13:20 item 3) |
+| Study page read; intake absent, or printed with no year | 12 | `absent_on_page`. Recovery: 11 pages print "Semester 1, Semester 2" with no year; 4 have no intake wording | **Evidenced exception**, held until the page prints the year |
+| Study page not read by the intake mapping (v16 reads handbook addresses only) | 4: 047155D, 086296A, 095412E, 106082A | Snapshot `READER_NO_INTAKE_PATTERN` | The staged delta below. A gain only where the page prints "Semester N, 2027" |
+| **Provable from stored evidence** | **1: 0101919**, Doctor of Optometry | Stored copy `22a31c57` (12 Dec) prints "INTAKE PERIOD / Semester 1, 2027" and only its own code. UWA's approved calendar dates Semester 1 as 2027-02-22 | Staged delta below. **Would complete the course** (one field short) |
+| Handbook copy, international view unproved | 1 | Snapshot | S1-Build / S2-Reader |
+
+**Staged configuration (UWA intakes; not saved; S2-Calendar owns it):**
+1. **`url_pattern`:** add UWA study course pages (`www.uwa.edu.au/study/courses/<slug>`) to the intake module. Recovery's caution stands: widening the pattern changes which addresses count as course pages for all 334 UWA courses, so it **needs the container qualification run that is barred until active-version isolation is proven**.
+2. **Intake pattern:** `INTAKE PERIOD\s*(?:/\s*)?Semester\s+([12]),\s*{year}(?![0-9])`, giving the period "semester N". The date comes only from the approved calendar (Rule B; no day inferred).
+- **Test:** [`uwa-intake-pattern-check.py`](../../../v7.4/evidence/s2-calendar/2026-12-15/uwa-intake-pattern-check.py) and its [output](../../../v7.4/evidence/s2-calendar/2026-12-15/uwa-intake-pattern-check-output.txt). **11 of 11 PASS.**
+  - **Positives:** the 0101919 wording on one line and on two lines; Semester 2.
+  - **Negatives** (Recovery's recorded wordings plus controls): no year; "Semester 1, Semester 2"; "January 2027"; "Trimester 1, 2027" (no calendar period); "Not available in 2027"; 2026; a digit run; wrong order.
+- **Limit:** a line listing two semesters with years would read only the first. No such UWA page is known.
+- **Group A:** a page printing several codes stays with S1-Build's shared-page attribution. The pattern does not bypass the GOLD2 single-code identity check.
+- **Expected improvement:** **1 distinct course** (0101919), complete. Not counted until a D74 receipt.
+- **Dependencies:**
+  - Engine-V74 item 1 (active-version isolation), then a qualification run;
+  - the current UWA intake mapping version and block, from S1-Build's export, to write the delta against.
+  - Programme Control noted on 14 Dec that "the UWA named-semester control for 0101919 passed 11 offline cases"; this matches.
+
+### Counts (cumulative, deduplicated)
+
+| Measure | Value |
+|---|---|
+| Distinct keys checked | **629** (La Trobe 53, Griffith 52, Melbourne 240, Flinders 154, UWA 130) |
+| First failed transition named | 629 of 629 |
+| Tested proposals | 5 (the 4 earlier plus the UWA intake delta) |
+| Proposed gains | 1 (UWA 0101919) |
+| Verified gains | 0 |
+| Production writes | 0 |
+| Spend | $0 |
+
+**Next cursor:** RMIT 00122A (122 keys; Recovery's hold: "Next intake:" blank for 66, a month without a year for 51, 4 "no upcoming intakes"). Then UTS 50, then Notre Dame 19, ECU and ACU (routed by S2-Reader).
+
+**Handover**
+- **To:** SS-Programme-Control, COORD-S1.
+- **Copy:** S2-Link (112 UWA handbook bindings), S2-Reader (Notre Dame, ECU and ACU accepted), S1-Build (UWA intake mapping block; export overdue).
+- **Next wake:** 16:05 AEDT.
+- **Production effect:** none. Records only.
