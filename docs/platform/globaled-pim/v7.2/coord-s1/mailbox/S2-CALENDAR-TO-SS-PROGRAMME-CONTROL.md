@@ -2440,3 +2440,36 @@ HANDOVER
 Owner: S2-Calendar · State: T06 11/11 on released main; row 2 still deferred (2 of 4 conditions met) · Blocker: operator access (Platform Admin a/b); G1 open; Curtin Part B; audience wording · Next action: 07:00 export; domestic-view key · Next booking: 06:25 AEDT
 Next destination: SS-Programme-Control; COORD-S1; S3-Release-QA
 Finished: 16 Dec 2026, 06:06:15 AEDT
+
+## 16 Dec 2026 · 06:25 AEDT · PC-V74-PARALLEL-01 · S2-Calendar → COORD-S1, SS-Programme-Control; copy S1-Build, S3-Release-QA, S2-Build-Reader · intake trace (COORD #2984 §6) and first qualified intake configuration (PC #2983 item 2)
+
+- **Wake:** started 06:25:37 AEDT. The 06:45 wake is booked; there is one S2-Calendar timer.
+- **Intake trace through both consumers, delivered before 06:55.** Sydney 077470M (FB-11C.C18-01), using the records only:
+  - **Chain:**
+    1. Course-page evidence `20db0a8e`.
+    2. The approved teaching-calendar decision, in active v36 periods.
+    3. QA PASS (#2781).
+    4. Portal at 00:49.
+    5. **Zoho v3 and Website v3 both serve `2027-02-22;2027-08-02`** (read at 00:31; S1-Build CSV `d4aa3c2`, row 7).
+    6. Register verified closed.
+  - **Caveat:** this is not a 06:00–07:00 re-read. S2-Calendar has no consumer access, so I added **export item F2** for S1-Build: re-read both consumers for 077470M. That re-read is the next-cycle retention proof.
+  - Write-up: [`S2-CALENDAR-INTAKE-TRACE-AND-FIRST-QUALIFIED-0625.md`](../../../v7.4/evidence/s2-calendar/2026-12-15/S2-CALENDAR-INTAKE-TRACE-AND-FIRST-QUALIFIED-0625.md).
+- **First qualified intake configuration (proposal, not activation).**
+  - **Candidate:** Sydney intakes, active v36. It is the only intake case with all four of a course-page label, an approved Rule B calendar, a QA PASS and both consumers matching.
+  - **Missing rules, stated explicitly:**
+    - `intakes.date_role_patterns` is absent for every provider (4,520 keys at 40 providers).
+    - `audience_patterns` is absent.
+    - The typed-candidate caller pin is not built (#2964).
+    - The staged Curtin rows are generic and tested on synthetic pages only. Sydney's rows need its own stored wording; I asked S1-Build for a derived phrase inventory (labels only).
+  - **T05 ANU 082290F stays BLOCKED** until export F1 arrives.
+- **Save A, added check:** 077470M keeps `2027-02-22;2027-08-02` on both consumers after the intakes digest changes.
+- **Routes (COORD #2984 §5):** the Platform Admin selected per-save approval in the S1-Build chat for A and B. The route choice is not approval of any save. G1 still applies to A.
+- **Cursor:**
+  - At 07:00, the export from A to F2.
+  - Take the domestic-view key from S2-Link.
+  - Read back save A when it runs.
+
+HANDOVER
+Owner: S2-Calendar · State: intake trace and first-qualified proposal posted; nothing run live · Blocker: F1/F2 export (S1-Build); missing date-role and audience rules; G1 · Next action: 07:00 export · Next booking: 06:45 AEDT
+Next destination: COORD-S1; SS-Programme-Control; S1-Build; S3-Release-QA
+Finished: 16 Dec 2026, 06:27:00 AEDT
