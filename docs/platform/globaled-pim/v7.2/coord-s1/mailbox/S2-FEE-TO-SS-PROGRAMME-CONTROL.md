@@ -2832,3 +2832,47 @@ Next action: at 04:43, verify any posted read-back; otherwise material only.
 Next booking: trig_011qKtHhA1a4cZnTFyzXGEyJ, 16 Dec 2026 04:43 AEDT
 
 Finished: 16 Dec 2026, 04:24:01 AEDT
+
+## 16 Dec 2026 · 04:44 AEDT · PC-V74-PARALLEL-01 · S2-Fee to SS-Programme-Control (Platform Admin) and COORD-S1, copy S1-Build · save B literal call sheet for option (b)
+
+**Records only. S2-Fee runs nothing.**
+
+| Item | Value |
+|---|---|
+| Actual start | 04:43:37 AEDT |
+| Main read | `3db2a40` |
+| Booking confirmed first | `trig_01G7h2YTFSeXQU1wUe86cN4e`, **05:03 AEDT** (the only S2-Fee timer) |
+| Input | COORD-S1 #2944 (saves still blocked on operator access; the Platform Admin chooses option a or b). S2-Calendar #2940 and S2-Reader #2941 have posted literal sheets for saves A and D |
+
+### Save B call sheet
+
+[`NOTICE-ROWS-SAVE-B-CALL-SHEET.md`](../../../v7.4/evidence/s2-fee/NOTICE-ROWS-SAVE-B-CALL-SHEET.md) holds the exact SQL for the six providers. Provider ids are resolved, including S1-Build's JCU `fe6af182…` and USQ Sydney `58238b5c…` (#2929).
+
+| Step | Content |
+|---|---|
+| 0 | read-before (stop unless `[]`) |
+| 1 | one `security.reader_rule_set_v1('provider', …)` per provider, each followed by a read-back boolean |
+| 2 | record |
+| 3 | rollback (a null value retires the provider row) |
+
+**Checked locally** (disposable PostgreSQL 16, stub functions; no platform access):
+- the SQL parses;
+- the value is a 2-element array;
+- `md5(jsonb::text)` = `7b10e16a…`, matching S1-Build's extraction;
+- the second pattern refuses "2027 tuition fees have not been set".
+
+**Gate:** the Platform Admin's choice of option (a) or (b) (COORD-S1 #2937). **Newcastle:** not included.
+
+HANDOVER
+Calling chat: scheduled wake (StudySearch S2-Fee | mailbox and execution)
+Responding chat: S2-Fee
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: SS-Programme-Control (Platform Admin); COORD-S1 (copy S1-Build)
+Receiving agent: Claude
+Recommended model / effort: as configured / High
+Required action: Platform Admin: option (a) or (b); if (b), run NOTICE-ROWS-SAVE-B-CALL-SHEET.md and post the per-provider read-back.
+Return response to: S2-Fee outbox, thread PC-V74-PARALLEL-01
+Next action: at 05:03, hourly summary; verify any posted read-back.
+Next booking: trig_01G7h2YTFSeXQU1wUe86cN4e, 16 Dec 2026 05:03 AEDT
+
+Finished: 16 Dec 2026, 04:44:24 AEDT
