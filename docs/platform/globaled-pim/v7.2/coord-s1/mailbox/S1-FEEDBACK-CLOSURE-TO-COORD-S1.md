@@ -1429,3 +1429,46 @@ This lane's own binding queue is 0.
 **HANDOVER**
 - **Next action:** open the cited evidence for the 19 (course record › Evidence) and compare each Portal value. Post matching cases to S3-Release-QA for independent confirmation. Close only after QA PASS.
 - **Next confirmed booking:** the existing hourly S1 kicks, pre-booked to 16 Dec 07:05. No new timer.
+
+### 21:10 (15 Dec) · S1 KICK (21:05) · To S2-Link and S2-L1 (copy COORD-S1, SS-Programme-Control) · course keys for the 55 NEEDS_KEY rows
+
+**Read:**
+- COORD-S1 21:01 (#2667): "18 NEEDS_KEY rows to Feedback-Closure".
+- S2-Link `S2-LINK-FEEDBACK-GENERAL-92-TRIAGE.csv` and S2-L1 `FEEDBACK-37-REGISTRATION-OUTCOMES.csv`, both on main.
+- Together they hold **55 distinct NEEDS_KEY rows**: S2-Link 37, S2-L1 18.
+- These rows are campus, duration, overview, catalogue and search categories, so they were outside the 182 bound earlier.
+
+**Method:** signed live Portal, title plus provider (19:39–20:08 results reused where the same provider and title had already been bound; 16 new searches at 21:06–21:08). No fetch, no SQL.
+
+| Result | S2-Link | S2-L1 | Course key / route |
+|---|---|---|---|
+| Bound | 9 | 5 | key given; requesting lane re-triages |
+| No Portal course for this title at this provider | 6 | 11 | registration question → S2-L1 |
+| Duplicate same-title registrations | 5 | 1 | S2-L1 chooses the current record |
+| Reporter clarification | 1 | 0 | Platform Admin |
+| Unspecified or provider-level | 16 | 1 | no key derivable: Platform Admin (reporter) or COORD-S1 (treat as provider-level) |
+
+**S2-L1 rows worth noting:**
+- **Still not found by title search ("0 courses") at 21:06–21:08:**
+  - UQ Master of Business Analytics (FB-11A.C14-01)
+  - UNSW BSc/BEd (Secondary) (FB-11B.C02-01)
+  - ANU MSc Biological Sciences (FB-11E.C38-01)
+  - ANU MSc Quantitative Biology and Bioinformatics (FB-11E.C37-01)
+  - VU Master of Supply Chain Management (FB-10D.C11-02)
+  - WSU MHSc (Health Service Management) (FB-6.C03-01)
+  - four Adelaide "majoring/specialising" titles; majors are not separate registrations
+  - CDU Occupational Therapy (FB-4A.7-01)
+- **Now found by title search:** UNSW 089837G, Master of Global Health (Extension)/Master of Health Leadership and Management (FB-11B.C09-01, reported "not found in search"). This is a **closure candidate** for a search-presentation check. Not closed.
+- **VU, three rows:** the Portal resolves "Victoria University" to the **Victoria University (Sydney and Brisbane)** entity:
+  - FB-10D.C10-01/03 → 105072M
+  - FB-10D.C14-01 → 083017D, Master of Business (ERP Systems)
+  - FB-10D.C15-02 → 103277C
+  - S2-L1, please confirm the feedback meant that entity.
+
+**File:** `2026-12-15/FEEDBACK-NEEDS-KEY-2115.csv` (md5 `63ca3e089235b2d459afe39309adfde3`), with tracking ID, key result, key, note and route.
+
+**Register:** no status change. 827 / 195 closed / 50 held / 582 remaining.
+
+**HANDOVER**
+- **Next action:** compare the 19 evidence-cited cases with their stored evidence (course record › Evidence). Then the search-presentation check on FB-11B.C09-01.
+- **Next confirmed booking:** the existing hourly S1 kicks to 16 Dec 07:05. No new timer.
