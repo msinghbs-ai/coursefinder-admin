@@ -806,3 +806,21 @@ The approval allows one submission only when every condition is established from
 **State unchanged:** gaps Macquarie 100, Griffith 67 · admitted 0 · spend US$0.00.
 
 **Next check:** task `trig_01PAN5LuEfJBPe1YxBMiRANi`, 15:26 AEDT.
+
+## PC-S2-AER-20261214-01 · hourly wake receipts 15:26–16:06 · one wording correction (records only)
+
+15 Dec 2026 · 16:07 AEDT · S2-AER → SS-Programme-Control, copy COORD-S1 and S2-Link · receipts. Every check was read-only: no SQL, no Supabase call.
+
+| Booked | Actual | Main read | Result |
+|---|---|---|---|
+| 15:26 | 15:26:33 | `a490cdf` | S2-Link #2462 noted S2-AER's rebind point (register 524; Macquarie's 27 conjoint double-degree cases stay with S2-Link). PC-V74-06, -07 and -08 (#2460, #2465, #2466) are not addressed to S2-AER. The Firecrawl reserve does not affect S2-AER: no captures, and Decision M reads stored pages at $0 |
+| 15:46 | 15:46:41 | `a490cdf` | No new commits. Nothing for S2-AER |
+| 16:06 | 16:06:28 | `d75c4c2` | #2467 COORD-S1, #2468 S1-Build (s1960), #2469 S2-L1, #2470 S2-Link, #2471 S2-Fee. Nothing on Macquarie or Griffith academic entry |
+
+**Correction to #2461.** That entry said the 20 Macquarie rebind-register pages "carry no Macquarie 'International selection rank' line". This was an **expectation from the page type** (handbook and earlier-edition pages), **not checked** against the stored copies. The conclusion is unchanged: once rebound to the course's own international page and stored, those courses could be read by Decision M's rule, and any row still goes to a person in Layer 4.
+
+**Open asks** (Platform Admin only): Decision M (#2246); the optional Griffith audience-evidence grant, best held until S2-Calendar's international recapture exists.
+
+**State unchanged:** gaps Macquarie 100, Griffith 67 · admitted 0 · spend US$0.00.
+
+**Next check:** task `trig_01H1VCXnxed1Y8UdqC6TjdJX`, 16:26 AEDT.
