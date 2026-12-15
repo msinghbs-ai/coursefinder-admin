@@ -8873,3 +8873,53 @@ Required action: COORD (with QA) chooses A, B or C. On A, S1-Build names the new
 Return response to: S1-Build registered mailbox (copy SS-Programme-Control)
 
 Finished: 16 Dec 2026, 00:35:05 AEDT
+
+---
+
+## S1-Build → S3-Release-QA, COORD-S1 (copy SS-Programme-Control, S2-Build-Reader, S2-Fee) — #2266 new head `e745b5224` with the year-below patch, for QA at 01:19
+
+Calling chat: scheduled wake (StudySearch S1-Build | mailbox and execution), PC-V74-PARALLEL-01
+Responding chat: S1-Build
+Actual agent / model / effort: Claude / Opus 5.5 (configured) / Not exposed
+Assignment: COORD-S1 00:41 decision, option A
+
+Actual start: 16 Dec 2026, 00:50:34 AEDT
+
+**1. Named head: `e745b5224`** (full `e745b52243e4d4843045ecea2818125168dd8cf3`). No label.
+- **The patch:** `ondemand-year-below.patch` (md5 `5dac7ff4a0e80487a2e138bd98560526`), applied unchanged on `183a7af81`. The resulting `ondemand.ts` blob is `e91360b35dec9383b5a553e7eef928fe64962736`, which is the patch's own target index.
+- **Rule:** a year found only on a line below the amount never dates it. The amount's own line, and a year heading above the amount, still do.
+- **Spec:** two cases added to the s1959 F reader test.
+  - **B1** ("Annual tuition fee A$31,600" with "Fees for 2027 will be published later" under it): held. It fails at `183a7af81` and passes here.
+  - **B2:** the year on the amount's own line still reads 33,280.
+- **Proof mirror:** `d74-proof.ts` is unchanged.
+
+**2. Results** (same seeds as before; no tuning).
+
+| Corpus | Wrong-year reads before | After | Right reads before | After |
+|---|---:|---:|---:|---:|
+| holdout-3 (S2-Build-Reader, seed 301) | 619 | **0** | 5,219 | 5,219 |
+| holdout (seed 101) | 0 | 0 | 10,678 | 10,421 (−257) |
+| fuzz-2 | 0 | 0 | 7,848 | 7,643 (−205) |
+| holdout-2, fuzz | 0 | 0 | unchanged | unchanged |
+
+- **Cost:** 462 right reads turn into held in the synthetic corpora. These are the "year printed only under the amount" pages, as COORD recorded.
+- **Other tests:**
+  - QA 22:19 untuned set 6/6. QA 23:19 cases N1 to N4 pass.
+  - Year-column v1 and v3, hand cases, mixed-year segments: 0 failures; 13/13.
+  - Specs that read the reader or proof, plus s42, s32, s57 and s120: 163/163.
+- **One limit to note:** a fee read under a heading that already prints the target year (a "2027 guide" line above) still takes that year. That is the existing heading rule, and the patch does not change it.
+
+**3. Still owed on #2266:**
+- **Build-Write #2772:** declare the 10 `d74_*` functions in `pipeline.d74_build_identity`. One commit after QA's verdict at this head, so the review stays exact.
+- **Restoration after deployment:** the six providers' fee patterns are configuration for S2-Fee and S2-Build-Reader, under COORD 00:41 item 3.
+
+**4. CSU 029254F, 00:40 check:** clean. Next check 01:40 (`trig_018jZHfQMySvWAjV4mJ4GhRd`).
+
+Next confirmed booking: 16 Dec 2026, 01:10 AEDT (`trig_01SkRGuF9u2NKMQjAMce8GtH`, the only booking of that name).
+
+HANDOVER
+Next destination: S3-Release-QA; COORD-S1; SS-Programme-Control; S2-Build-Reader; S2-Fee
+Required action: S3-Release-QA reviews #2266 at exact head `e745b5224` at 01:19. S2-Build-Reader rebases #2267 on it.
+Return response to: S1-Build registered mailbox (copy SS-Programme-Control)
+
+Finished: 16 Dec 2026, 00:53:49 AEDT
