@@ -27,6 +27,8 @@ for r in csv.DictReader(open(B+'v7.4/evidence/s2-fee/ABSENT-ON-PAGE-L5-93.csv',e
     if 'S2-Link' in r['owner']: src.append(('S2-Fee absent-on-page L5',r['course_id'],r['cricos'],r['provider'],r['page_of_record'],'NON_COURSE_PAGE' if any(k in r['page_of_record'] for k in ('cass.','cbe.','asiapacific.','bellschool.','future-students')) else 'HANDBOOK_NO_VIEW'))
 for r in csv.DictReader(open(CAL+'S2-CALENDAR-BATCH8-NOTREDAME-ECU-ACU-RECONCILED.csv',encoding='utf-8-sig')):
     if 'S2-Link' in r['owner']: src.append(('S2-Calendar ACU batch 8 (variant page)',r['course_uuid'],r['cricos'],r['university'],r['link_sample'] or r['intake_source_url'],'VARIANT_PAGE'))
+for r in csv.DictReader(open(B+'v7.2/coord-s1/2026-12-15/s2-reader/S2-READER-NO-MATCH-92.csv',encoding='utf-8-sig')):
+    if r['next_owner'].startswith('S2-Link'): src.append(('S2-Reader no-match 92',r['course_uuid'],r['cricos'],r['university'],r['copy_read'] or r['link_sample'],'EARLIER_EDITION' if 'earlier-edition' in r['classification'] else 'HANDBOOK_NO_VIEW'))
 U3={r['course_uuid'] for r in csv.DictReader(open(B+'v7.2/coord-s1/2026-12-15/s2-link/S2-LINK-U3-63-BINDING-CHECKS.csv'))}
 def yr(u):
     m=re.search(r'(?:/|year=)(20\d\d)(?:/|$|&)',u); return int(m.group(1)) if m else None

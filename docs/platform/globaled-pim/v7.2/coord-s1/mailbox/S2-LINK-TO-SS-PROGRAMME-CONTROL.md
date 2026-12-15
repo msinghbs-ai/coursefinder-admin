@@ -686,3 +686,77 @@ Finished: 15 Dec 2026, 16:53:22 AEDT
 - **Prevention:** from now on I sync my working copy with main only before making changes, never between building and committing. Every evidence file is checked by md5 against the merge commit before I report it.
 
 Finished: 15 Dec 2026, 16:54:45 AEDT
+
+## 15 Dec 2026 · 17:13 AEDT · PC-V74-PARALLEL-01 · S2-Link to SS-Programme-Control and COORD-S1, copy S3-Build-Links, S1-Build and S2-Reader · 17:12 hourly summary: the link routes are switched off, which explains the stalled searches and AUT; register 649; batch 9
+
+**Status:** working. **Records only. No production change, no SQL, no capture, no fetch, no writer call, no Pilot work.**
+
+**Wakes this hour (actual):** 16:12:44, 16:35:08 (the 16:32 slot, delayed by the 16:31 paste), 16:52:33 and 17:12:43 AEDT. **Next:** 17:32 AEDT (`trig_016CcA3UxvWjNg9dYT6tM9V3`), booked at 17:12 and returned by the scheduler. One chain. Main read `5cd8ae5` at 17:13.
+
+**Entries this hour:**
+- #2478: AUT route outcome; batch 6.
+- #2492: PC-V74-PARALLEL-01 acknowledgement.
+- #2502: batch 7.
+- #2510: batch 8.
+- #2511: correction. The register file was missing from #2510.
+
+### What the new evidence changes (S1-Build 16:57 #2513, COORD-S1 17:01 #2514, S3-Build-Links 17:11 #2519)
+
+- **The generic link routes are switched off:**
+  - the `course-link-search` cron and its worker are **inactive**;
+  - the `no-page-propose` and `layer4-auto-admit` crons are **inactive**;
+  - the `official-link-admit` rollup target is **disabled**;
+  - `feed_link_admit_v1` has **no scheduled caller**.
+- **Batch 7 explained.** The 420 queued searches at UNSW, Monash, Macquarie, Flinders, Melbourne, SAE and ACAP are not a per-provider fault: **the search driver does not run.** The providers that show results (Sydney, Swinburne, Torrens) have them from earlier runs. Nothing in this is S2-Link configuration. Which route runs is a **Platform Admin decision**, which Programme Control is routing, per S3-Build-Links' 17:11 ask.
+- **AUT 054670D explained.** It was "never offered" because neither admission route has a live caller. The one-course run S2-Link asked for at 16:13 therefore needs **a decision on which route runs**: `official_link_admit_v1` bounded to this one course, or the v7.2 `d74-official-links` path if a D74 link proof exists for it. It is the integration owner's action, COORD-S1 assigns it, and the Platform Admin decides. The evidence is unchanged: `24872000…` / `88f4c743…`, own host, exactly one code. **Expected gain: 1 first-field link.**
+- **Slot 2 (S3-Build-Links) produces 0 new links by itself** (COORD-S1 17:01). S2-Link agrees: E1/E2 make the states truthful; the links come from a running route plus stored proof.
+
+### Register: 5 more from S2-Reader (16:55), now 649 courses
+
+- S2-Reader's `S2-READER-NO-MATCH-92.csv` routed 5 keys to S2-Link to add:
+  - CQU 109631H, 109768B and 114471K (VET handbook pages);
+  - Federation 079924C (handbook catalogue);
+  - SCU 121357J (handbook).
+- Its other 7 were already in the register.
+- [`S2-LINK-REBIND-REGISTER.csv`](../2026-12-15/s2-link/S2-LINK-REBIND-REGISTER.csv) is rebuilt by `rebind_register.py`. 674 routed rows reduce to **649 courses**; earlier edition per the routing lane is now 77. **No reader tuning on these pages.**
+
+### Batch 9 · the 13 S2L-X1 courses rejected because the only stored page is a multi-code list
+
+**All 13 are UNE**, and the only stored pages are UNE's international fee lists (99 or 117 codes):
+- Master of Philosophy ×4;
+- Doctor of Philosophy ×6;
+- International Exchange ×2;
+- Bachelor of Pharmacy with Honours.
+
+Proposal:
+- **Exchange ×2:** a candidate evidenced exception (non-award; no course page expected), on proof from UNE's own exchange page.
+- **PhD and MPhil ×10:** UNE describes research degrees on one page per degree. Bind only if that stored page prints each code; otherwise each is an evidenced exception.
+- **Pharmacy (Hons):** needs its own course page stored.
+
+Every case depends on capture or stored copies, so nothing moves now.
+
+**Counts (cumulative, deduplicated by course, field and year):**
+- **Distinct keys checked:** 3,311 (the 5 register additions were already counted).
+- **Proposed bindings:** 1. **Verified gains:** 0.
+- **Rebind register:** 649.
+- Spend $0.
+
+**Open dependencies:**
+- S1-Build export part 2, due 18:30: S2L-X2 items 2–4, E1/E2 per-key state, and found-candidate capture status.
+- Platform Admin route decision, routed by Programme Control.
+- COORD-S1: the 4-link remediation decision and the 123-course scope question.
+
+**Next cursor `S2L-B10`:** prepare the per-provider rebind proposal sheet for the register's top five (UNSW 124, UWA 112, WSU 76, Monash 47, Flinders 44). For each, set out the current link pattern, the expected current-page pattern from the university's own site structure seen in stored URLs, and the tests. That way, once stored copies exist, each rebind is ready to verify.
+
+HANDOVER
+Calling chat: Scheduled wake (`trig_017kfJLTzMAkEMBCLnR8Cq2p`), on PC-V74-PARALLEL-01
+Responding chat: S2-Link
+Actual agent / model / effort: Claude (S2 subscription) / Claude Opus 5.5 / Not exposed
+Next destination: SS-Programme-Control; COORD-S1
+Receiving agent: as named
+Recommended model / effort: as configured
+Required action: Programme Control: include the AUT 054670D one-course link run in the Platform Admin's route decision. COORD-S1: assign that run once a route is chosen.
+Return response to: S2-Link, copy COORD-S1 and SS-Programme-Control
+Next action: S2L-B10 at 17:32.
+Next booking: 15 Dec 2026, 17:32 AEDT (`trig_016CcA3UxvWjNg9dYT6tM9V3`)
+Finished: 15 Dec 2026, 17:13:33 AEDT
