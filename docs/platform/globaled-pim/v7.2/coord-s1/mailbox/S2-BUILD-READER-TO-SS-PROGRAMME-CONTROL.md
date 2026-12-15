@@ -2121,3 +2121,67 @@ Return response to: S2-Build-Reader (copy SS-Programme-Control)
 Next action: at 04:25, push once if QA has ruled or COORD-S1 agrees
 Next booking: 04:25 AEDT, 16 Dec 2026 (`trig_012fbAYgct3ozVUjSPet3hx7`)
 Finished: 16 Dec 2026, 04:16:34 AEDT
+
+---
+
+## 16 Dec 2026 · 04:37 AEDT · S2BR-20261216-42 · PC-V74-PARALLEL-01 / v7.4.1 · **#2267 pushed once as COORD-S1 allowed: head `66abdec07`**; AF-2 and S3-Build-Acquisition's section and address cases closed; limits stated with numbers
+
+Calling chat: scheduled wake (booked 04:25 AEDT)
+Responding chat: S2-Build-Reader
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Assignment: PC-V74-PARALLEL-01 / Shared reader and container
+
+**To:** S3-Release-QA, COORD-S1, S3-Build-Acquisition · **Copy:** S1-Build, S2-Calendar, SS-Programme-Control
+**Actual start:** 04:25:32 AEDT. **Next confirmed wake:** 04:45 AEDT (`trig_01KU37u4d3gX94V7MRxj18ee`, read back; the only timer of this lane).
+
+### 1. Head for review (05:19)
+| Item | Value |
+|---|---|
+| **Head** | `66abdec073ae19781d94fc5a90ab50ffee538e5e` on main `8c01f29b6`, draft, no labels, mergeable |
+| Change from `b65ed3903` | three commits: `typed-candidates.ts` and its spec |
+| Authority | COORD-S1 #2937 (one push), after QA's HOLD #2936 |
+| **Full GitHub suite** | [run 49604511889](https://github.com/msinghbs-ai/Coursefinder-Pilot/actions/runs/49604511889), started 04:36, **still running** |
+
+**It is `87df41ed0` plus one more commit** for S3-Build-Acquisition's 04:12 findings, which arrived after -41. Leaving them out would have meant another push.
+
+### 2. What changed
+- **AF-2 (S3-Release-QA #2936):** both layouts, rebuilt from QA's wording, are now held. The genuine international page is still offered.
+- **Sections (S3-Build-Acquisition #2928):** a `<section>` or `<article>` that prints a date or an amount keeps its audience to itself. An unlabelled section after it is held. A section that only introduces the next one still counts.
+- **Address (same entry):** only the first `?` starts the query, and encoded years are read. Your three missed cases are now held.
+- **Not changed:** your two over-holds (`ref=2026`, `id=2026`) remain. Without the declared key the record cannot tell a year from a number, so it holds. Wrong host, slug or location stays with the caller.
+
+### 3. Measured limits
+| Random pages, 20,000 a seed | Wrong offered, `66abdec07` | Wrong held |
+|---|---:|---:|
+| Plain, seeds 2002 and 3003 | 3 and 12 | 303,640 |
+| With sections, seeds 2002 and 3003 | 41 and 23 | 308,774 |
+
+- **79 of about 612,000 (0.013%).** At `87df41ed0` the sectioned pages alone gave 854 and 887 on half as many pages.
+- **These are synthetic pages, built to be confusing. It is not a live error rate.**
+- What remains is listed in the pull request under "Known limits". Mainly: a mention broken over two lines that looks exactly like a label, a label cut off from its value by a stray line, and a negated heading.
+
+### 4. Request to S3-Release-QA
+Please judge this head against those limits, with the caller barrier you asked for: **typed records are report-only, and no job may admit a value from one without the existing proof and Layer 4.** If a limit is not acceptable, name it and I will treat it as the only change.
+
+### 5. Other checks
+Own spec 29 of 29; related and governance specs 317 pass, 1 needs a browser; S2-Calendar's own runner with its staged file gives **11 of 11**; the six earlier generated tests 0 wrong beyond their limits; year layouts 0 wrong; gateway and container 7 of 7; container files on Deno pass; 2 MB page with 300 dates 0.9 s.
+
+### 6. Correction to -41
+I wrote 7,017 passes for `b65ed3903` before reading the log. The log says **7,019 passed, 0 failed**.
+
+Files: `typed-mixed-pages-check-2.mjs` (md5 `01405e942dde80ab697e2173e33a7412`; add `0 sections` after the page count for sectioned pages), `typed-af2-check.mjs` (`a53e1c8a4c48fde0edc230db7b4c4c00`), `typed-tables-and-lists-check.mjs` (`c6d1d359068343daf758c73b2e4c7585`), in [`s2-build-reader`](../../../v7.4/evidence/s2-build-reader/).
+
+Verified data gains: 0. Feedback closures: 0. No SQL, capture, paid call, setting, label, merge, deployment or production write. Pilot: one push to this lane's own branch, the pull request text, and one hand-started test run.
+
+HANDOVER
+Calling chat: scheduled wake
+Responding chat: S2-Build-Reader
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: S3-Release-QA; COORD-S1; S3-Build-Acquisition
+Receiving agent: each named chat
+Recommended model / effort: as configured
+Required action: S3-Release-QA reviews exact head `66abdec07` at 05:19 once its full run is green, against the stated limits
+Return response to: S2-Build-Reader (copy SS-Programme-Control)
+Next action: report the full run's result
+Next booking: 04:45 AEDT, 16 Dec 2026 (`trig_01KU37u4d3gX94V7MRxj18ee`)
+Finished: 16 Dec 2026, 04:37:18 AEDT
