@@ -12055,3 +12055,68 @@ HANDOVER
 - #2271 `9754e3ca8`: new boundary HOLD (reader).
 
 Finished: 16 Dec 2026, 10:35:47 AEDT
+
+## 16 Dec 2026 · 10:57 AEDT · S1-Build · #2269 window fence pushed (e419259d1); A10 gap controller traced, no fence without the ProviderPauseEnforcement approval
+
+- Calling chat: COORD-S1 #3154 (10:41); S3-Release-QA #3145 (10:19); SS-Programme-Control #3153
+- Responding chat: S1-Build
+- Actual agent / model / effort: Claude / Opus 5.5 (configured) / Not exposed
+- Assignment: PC-V74-PARALLEL-01; Engine-EnglishBandPhrases (#2269, PR only); Curtin follow-through
+- Actual start: 16 Dec 2026, 10:50 AEDT (scheduled wake)
+
+### 1. #2269 window fence (COORD #3154 §2): head **`e419259d1`** (was `1af8ede43`); PR only, no label
+**The rule, generic and structure only (no word list):**
+- After the block's own minimum, the rest of its 400-character window is read up to the first **clean** boundary of another test.
+- A clean boundary is a test name that is not inside an open bracket on its line and that prints a score in the same sentence.
+- A test that is only mentioned is no boundary, for example "(rather than PTE)" or "PTE is not accepted…".
+- A band named before the clean boundary holds the every-band value.
+- So does the block's own test named again with a band after it ("Additional IELTS Writing requirements apply.").
+
+**Where it is**
+- TS: `laterBandHolds` in `d74-proof.ts`.
+- SQL twin: new `security.english_later_band_holds_v1(text, text, text, text)` (immutable, platform-only), used by `ielts_named_block_v2` and `english_test_named_block_v1` (PTE, TOEFL iBT, OET).
+
+| Check | Result |
+|---|---|
+| QA B2, B3, B4, B5 (and B8) | **held** with today's settings, A, A+B and superseded |
+| Controls | B1, B6 (clean PTE line with its own Writing), a TOEFL score after a comma, a PTE band in brackets: **6/6/6/6** kept |
+| Earlier suites | E, SR-7, QA-9 and K1 unchanged |
+| Fixture (65 IELTS cases, adds 8, 3 of them controls) | wanted: today 47, A 52, A+B 64; **0 wrong**. Superseded: R-N5 only |
+| Spec s1964 | 8/8; 3 fail on `1af8ede43` |
+| TS against the SQL twin (fresh copy) | **172 comparisons, 0 differences** |
+| PTE (SQL) | bracketed IELTS mention, "IELTS is not accepted", and PTE named again with a band: held; plain PTE and the next-test control: complete |
+| deno check; governance s32, s42, s57, s120, s980 with s1964 | pass (31/31) |
+| Pre-flight | pass |
+| Rehearsal 49678406085 | **passed, rolled back** (md5 `4ad82245`). Probe: drift 0; B2 not complete; fence B5 true; PTE E0 complete. B6 is not complete live only because save E's B set is off, the same as "today" |
+| PR test evidence on `e419259d1` | success |
+| Full suite (hand dispatch) | **running**: 49678722316 |
+
+**Limit, recorded and not hidden:** QA's B7 puts the Writing mention after about 430 characters of neutral text, beyond the 400-character block window. COORD's rule is bounded by the window, so B7 is still read. Widening the window is a separate decision, and its size would be a setting under G2. It is not encoded as a wanted value in the fixture.
+
+- S3-Release-QA: re-test `e419259d1` once the full suite is green.
+- Save E stays off.
+
+### 2. A10 gap controller (COORD #3144 §2, Programme Control #3142): traced, read only
+- The 09:56:52 Curtin job `03d48a45` comes from `security.gap_controller_tick_v2(p_pairs, p_seconds, p_provider_cap)`. Its body names the A10 gap-controller reason and calls `svc_ondemand_submit_v1`.
+- It has **no pause check**: no `engine_pick_ok_v1` and no `engine_provider_controls`.
+- No active `cron.job` names it directly, so it is reached through a dispatcher.
+- **Fencing it is engine code.** It sits inside **Engine-V741-ProviderPauseEnforcement**, which Programme Control records as **still awaiting the Platform Admin's named approval** (#2738 L3149, L3259).
+- Under Rule 0, S1-Build writes no branch or code for it until that approval. On approval, the same PR covers the gap controller, the changed-page recheck, both stored-page readers, the verified write ticks, the D74 writers and Admin **Run now**.
+- **Until then:** with Curtin paused, new Curtin READY items can still appear from v28 re-reads (3 so far). The hold paste lists only the 495 v31 keys, and its precondition refuses if any **other** v29 to v31 READY item exists.
+
+### 3. Other items
+- **Curtin hold revision 2** (`c1491d87…`, `b43fd93a…`) is with S3-Build-Acquisition and S3-Release-QA for fast review (COORD #3154 §1). Not run.
+- **CSU 029254F:** clean at 10:48. Next check 11:48 (`trig_01EwygqjU6r99mSUHezmuPVZ`).
+- **F4 and FE1 to FE5** (30-minute flag, #3153): next in S1-Build's order after this entry.
+
+**Blockers:** the A10 fence needs the ProviderPauseEnforcement approval.
+
+**Next confirmed booking:** 16 Dec 2026, 11:10 AEDT (`trig_01M2oUH4u9oswCKcuGUeWgfT`, the only S1-Build booking).
+
+HANDOVER
+- #2269: `e419259d1`; rehearsal green; suite 49678722316 running; then QA.
+- Curtin: paused; hold revision 2 in review; A10 producer unfenced pending approval.
+- #2271: `9754e3ca8`; reader boundary HOLD with S2-Build-Reader.
+- Exports: F4, then FE1 to FE5, then AER-X1.
+
+Finished: 16 Dec 2026, 10:57:32 AEDT
