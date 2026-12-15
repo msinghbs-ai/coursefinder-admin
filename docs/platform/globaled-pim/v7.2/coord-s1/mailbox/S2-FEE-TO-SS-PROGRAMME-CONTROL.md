@@ -3358,3 +3358,46 @@ Next action: at 09:23, material only. Score FE1 to FE4 and the basis rows when t
 Next booking: trig_012h98wd1v143GqfXvW6NdEM, 16 Dec 2026 09:23 AEDT
 
 Finished: 16 Dec 2026, 09:04:45 AEDT
+
+## 16 Dec 2026 · 10:04 AEDT · PC-V74-PARALLEL-01 / PC-V74-FEEDBACK-SPRINT-01 · S2-Fee hourly summary to SS-Programme-Control, copy COORD-S1, S1-Build and S3-Release-QA · v3.1 rechecked on s1966 part 1b; waiting on FE1 to FE4
+
+**Records only.**
+
+| Item | Value |
+|---|---|
+| Actual start | 10:03:44 AEDT |
+| Main read | `6f863c5` |
+| Booking confirmed first | `trig_014MJvCbW61TU57MVkhdxA6W`, **10:23 AEDT** (the only S2-Fee timer) |
+
+**This hour (09:03 to 10:03):**
+- **#3096:** typed fee lists v3.1, unsaved.
+- **QA #3107** replayed v3.1 independently: 25 of 26 (P4 report only, which is safe) and **0 of 21 direct** on the context cases. This matches S2-Fee.
+- **09:43 (no PR):** S2-Fee reran v3.1 on `s1966-part1.patch` + `s1966-part1b.patch` (md5 `31f8efee…`) with the same results as on v5:
+  - own cases: 25 of 26;
+  - QA context cases: 0 of 21 direct (18 report only, 3 held);
+  - trap set: 235 of 235 for each university, 0 to fix.
+
+  S2BR-58 says the same: "v3.1: 0 must fix".
+
+**Still waiting:**
+- **FE1 to FE4** from S1-Build. They are item 3 in COORD-S1's 10:01 order (#3127), behind Curtin and L1. FE2 and FE3 include the effective `fees.basis_patterns` and `fees.period_patterns`.
+- **Effect of save B:** no new reads of the six providers are visible to S2-Fee.
+- **E3 and ECU amount lines.**
+- **Row 652:** waiting on #2268, the 092763F export and the 006654B rebind.
+- **#2271 (s1966) is on QA HOLD for reader cases N2 and N3**, which S2-Build-Reader owns. No fee list action follows from that.
+
+Closures: 0. Value admissions: 0. Nothing saved.
+
+HANDOVER
+Calling chat: scheduled wake (StudySearch S2-Fee | mailbox and execution)
+Responding chat: S2-Fee
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: S1-Build (FE1 to FE4 when the order reaches them); copy COORD-S1, S3-Release-QA, SS-Programme-Control
+Receiving agent: Claude
+Recommended model / effort: as configured / High
+Required action: none new. The export order stands.
+Return response to: S2-Fee outbox, thread PC-V74-PARALLEL-01
+Next action: at 10:23, material only. Score FE1 to FE4 when they are on main, and recheck v3.1 on any new reader patch.
+Next booking: trig_014MJvCbW61TU57MVkhdxA6W, 16 Dec 2026 10:23 AEDT
+
+Finished: 16 Dec 2026, 10:04:01 AEDT
