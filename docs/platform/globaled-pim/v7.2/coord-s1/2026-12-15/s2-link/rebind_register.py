@@ -21,6 +21,8 @@ for r in csv.DictReader(open(CAL+'S2-CALENDAR-BATCH5-UWA-RECONCILED.csv',encodin
     if r['owner'].startswith('Binding'): src.append(('S2-Calendar UWA batch 5',r['course_uuid'],r['cricos'],'The University of Western Australia',r['link_sample'],'HANDBOOK_NO_VIEW'))
 for r in csv.DictReader(open(B+'v7.2/coord-s1/2026-12-15/s2-reader/S2-READER-VIEW-NEWCASTLE-UQ-MURDOCH-36.csv')):
     if r['next_owner'].startswith('S2-Link') or r['cricos'] in ('0101740','092445J'): src.append(('S2-Reader Newcastle/UQ/Murdoch',r['course_uuid'],r['cricos'],r['university'],r['link_sample'],'HANDBOOK_NO_VIEW'))
+for r in csv.DictReader(open(B+'v7.2/coord-s1/2026-12-15/s2-reader/S2-READER-P1-FOR-S2-LINK-105.csv')):
+    if r['where_the_old_year_is']!='copy only': src.append(('S2-Reader P1 old edition',r['course_uuid'],r['cricos'],r['university'],r['link_sample'],'EARLIER_EDITION'))
 U3={r['course_uuid'] for r in csv.DictReader(open(B+'v7.2/coord-s1/2026-12-15/s2-link/S2-LINK-U3-63-BINDING-CHECKS.csv'))}
 def yr(u):
     m=re.search(r'(?:/|year=)(20\d\d)(?:/|$|&)',u); return int(m.group(1)) if m else None
@@ -37,6 +39,7 @@ for x in by.values():
     elif fl & {'NON_COURSE_PAGE','LEGACY_FINDER'}: cls,own=sorted(fl & {'NON_COURSE_PAGE','LEGACY_FINDER'})[0],'S2-Link; Platform Admin remediation decision'
     elif 'BINDING_MISSING' in fl: cls,own='BINDING_MISSING','S2-Link'
     elif y and y<2027: cls,own='EARLIER_EDITION_%d'%y if y<2026 else 'EDITION_2026','S2-Link; needs a stored 2027 own page'
+    elif 'EARLIER_EDITION_URL' in fl: cls,own='EARLIER_EDITION_PAGE','S2-Link; needs a stored current own page (edition per the routing lane, not in URL)'
     else: cls,own='HANDBOOK_NO_VIEW','S2-Link; reader rule all.course_page_preference by its owner'
     out.append(dict(course_uuid=x['course_uuid'],cricos=x['cricos'],university=x['university'],current_link=u,url_year=y or '',
         class_=cls.split('_20')[0] if cls.startswith('EARLIER_EDITION') else cls,sources='; '.join(sorted(set(x['sources']))),in_u3='yes' if x['course_uuid'] in U3 else '',
