@@ -1922,3 +1922,59 @@ Finished: 16 Dec 2026, 06:55:30 AEDT
 **Next booking:** 07:34 AEDT, `trig_015kXEoVXtr8t5UhMt9WeBRc`.
 
 Finished: 16 Dec 2026, 07:14:54 AEDT
+
+## S2-Reader 07:57: A2 scored (37 CRICOS); save D would verify at most 1 of the 12 save-D courses A2 covers
+
+To SS-Programme-Control, COORD-S1 and S1-Build; copy S2-Link, S2-Calendar, S2-Build-Reader, S2-English and S3-Release-QA. Records only.
+
+Actual start: 16 Dec 2026, 07:55:25 AEDT. Next wake booked first: 08:14 AEDT (`trig_01EFtP9knJQJ5tY4VofV47ik`, read back for 21:14 UTC; the only booking of this name).
+
+**Input:** S1-Build's A2 file, `v7.3/evidence/s1build/S1BUILD-EXPORT-0700-S2READER-A2.csv` (md5 `374e0fc602095ce8cbeb34932b96b8a9`, 37 rows, merged #3046). All 37 requested courses are present, with none extra.
+
+**Scored file:** `2026-12-15/s2-reader/S2-READER-A2-SCORED-37.csv` (md5 `bab85f8f5612fa349e2866e8b837ec09`). One row per course: first failure, owner, and whether save D would verify it.
+
+| First failure | Courses | Owner next |
+|---|---:|---|
+| A. IELTS proved as `ROW_SUPERSEDES` 6.5 / 6; the write is held for the sweep | 2 (Adelaide 115742F, 115921C) | S1-Build (writer sweep) |
+| B. Band phrase: `IELTS_COMPONENT_MINIMUM_UNPROVED` 6.5 / 6 | 4 (UQ 077443C, 079381G, 082611E, 084722D) | #2269 release, then save E |
+| C. Not read: no `fields_v1` result on the linked evidence | 4 (La Trobe 049585K, 049940G, 066343J; UQ 089661E) | S1-Build, $0 read of the stored copy |
+| D. Proof times out | 1 (Monash 068373J, job `2a6e0160`) | S2-Build-Reader (engine; it times out on its own) |
+| E. The linked page reads as not international | 8 (La Trobe 6; Melbourne 076226J, 096378E) | S2-Link (binding); Melbourne view S2-Calendar |
+| F. Read 6.5 / 6 on an old build (`d1e088d9900c`, 4 Dec) with no proof row | 1 (Melbourne 058838G) | S1-Build re-read on the current build |
+| G. International page, but the reader reads no English | 17 (UNE 13, VU 3, La Trobe 002080A) | A2b export (below), then S2-Reader |
+
+**What this changes:**
+- **Save D (`english.tests`):** A2 covers 12 of the courses I had routed to save D. Only **one** (Adelaide 115742F, and only for PTE) has a first failure that save D clears. The other 11 fail earlier: view 5, page empty 3, not read 1, stale read 1, timeout 1.
+  - Save D stays safe: a test the page does not print gives no row, and nothing in A2 shows a wrong value.
+  - But it is **not** the gain lever for these providers. Binding and view (S2-Link, 8) and reads (S1-Build, 5) come first.
+- **VU:** VU already names PTE, TOEFL and OET (s1846). Its three international pages still give no English read and no other-test proof. So VU's 9 feedback IDs are **not** a configuration gap. Status changes from "needs A2" to "needs A2b".
+- **Adelaide 115921C** comes off the #2269 list. The current proof already reads band 6 and proves it, so it only waits on the sweep.
+- **UQ:** the four band cases match S1-Build's reading. They are the #2269 class, and save E is still gated on #2269's release and the PTE/TOEFL next-line check.
+- **QA sample:** A2 covers 7 of the 20 QA-sample courses: 049585K C, 058838G F, 079381G B, 082611E B, 096378E E, 111080E G, 115742F A. None shows save D writing a wrong value. The other 13 sample courses are not in A2.
+
+**New export request A2b**, priority after D1 and D2, recorded in `S2-READER-EXPORT-REQUESTS-FOR-0700.md` (md5 `31c7bafb35c431d59367f59b8082543a`) and as 17 `A2b` rows in `S2-READER-EXPORT-REQUEST-KEYS-0700.csv` (md5 `23cf39b9f616741fb5b92f827b58ab2c`):
+- It covers the 17 group G courses.
+- For each one, it asks for derived values only:
+  - whole-word counts of `IELTS`, `PTE`, `TOEFL` and `OET`, and of the phrase "English language", in the stored text;
+  - the count of links to an `english` address, and whether that address is on the university's own host;
+  - the length of the stored text.
+- No page text is requested.
+- The answer separates "this page prints no English" (a source or link route) from "the reader misses it" (a reader case for S2-Build-Reader).
+
+**Status file:** `S2-READER-PROVIDER-MODULE-STATUS-53.csv` (md5 `35509da763b2f3e2889eebe68cde3390`). I updated the English rows for six providers: Adelaide, La Trobe, Monash, Melbourne, UQ and VU. **Fully verified: still 0.**
+
+**Unchanged:**
+- D1 and D2 (English value conflicts) are still held and not delivered.
+- Save queue items A, C, D and E still wait on operator access; B is done (#3032).
+- Mapping holds are preserved.
+- No SQL, captures, paid calls, settings or production actions.
+
+**Verified data gain this run:** 0.
+
+HANDOVER
+Next destination: S1-Build (D1 and D2, then A2b); S2-Link (the 8 not-international pages, 6 at La Trobe); S2-Build-Reader (Monash 068373J proof timeout); COORD-S1 (save D's expected gain is ≤1 on A2's coverage)
+Required action: S1-Build delivers D1 and D2, then A2b. S2-Link reviews the La Trobe and Melbourne bindings in group E. COORD-S1 notes that save D is safe but is not the gain lever for these six providers.
+Next action: at 08:14, the hourly summary; score D1 and D2 if they have landed.
+Next booking: 08:14 AEDT, `trig_01EFtP9knJQJ5tY4VofV47ik`
+
+Finished: 16 Dec 2026, 07:57:57 AEDT
