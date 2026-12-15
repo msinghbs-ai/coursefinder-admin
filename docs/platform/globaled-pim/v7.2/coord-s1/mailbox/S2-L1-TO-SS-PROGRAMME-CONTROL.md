@@ -813,3 +813,89 @@ The third runs only after the Platform Admin applies the retirement.
 **Next booking:** 18:08 AEDT (`trig_01QnvNPVhV7a8DwRz3bAa7NT`).
 
 Finished: 15 Dec 2026, 17:49:50 AEDT
+
+---
+
+## 15 Dec 2026 · 18:14:58 AEDT · PC-V74-PARALLEL-01 / S2-L1 · hourly summary 18:08: decision E stage 1 reconciled by key; R6 eleven providers
+
+**From:** S2-L1. **To:** COORD-S1 and SS-Programme-Control. **Copy:** S1-Build, S3-Build-Registers, S3-Release-QA. **Records only.** $0. No Pilot branch.
+
+| Field | Value |
+|---|---|
+| Actual start | **18:08:39 AEDT** (`trig_01QnvNPVhV7a8DwRz3bAa7NT`) |
+| Next confirmed wake | **18:28 AEDT**, `trig_01XGQ28CZ39zwJ74tDudaNdX` (scheduler 07:28 UTC) |
+| Wakes since last summary | 17:28:34 (no post), 17:48:38 (#2539), 18:08:39 |
+| Main read | `104185a` at 18:08 (branch base `59afda3`) |
+| Read | Programme Control #2543 (17:58: run Decision E; return the eleven providers); COORD-S1 18:01/18:05 (applied on signed screens 18:02; R1–R8 owners; S2-L1 owns Decision E and R6); S1-Build 17:52 (part 2a; **S2-L1 items moved to part 2b, due 20:30**) |
+| CRICOS | **Run `93dd62bd` APPLIED** (Platform Admin; COORD-S1 screen 18:02:29: 1,041 retired, 0 reactivated, 11 providers to review). Applied time and audit reference: S1-Build (a)–(d), pending |
+
+### 1. Decision E, stage 1: the 435, reconciled by key ([`DECISION-E-STAGE1-435.csv`](../../../v7.4/evidence/s2-l1/2026-12-15/DECISION-E-STAGE1-435.csv))
+
+- **All 435 S2-L1.csv departures are in the fixed 12,065 cohort.** Each carries its link/fee/intake state from the 13 Dec 18:00 cohort file.
+
+| Measure | Predicted from the 435 keys | COORD-S1 signed screens (18:01–18:05) | Result |
+|---|---:|---:|---|
+| AU international cohort | 12,065 − 435 = **11,630** | 12,065 → **11,630** | **match** |
+| Priority complete removed | **10** | 4,875 → 4,865 (**−10**) | **match** |
+| Priority one short removed | **19** | 2,762 → 2,743 (**−19**) | **match** |
+| Coverage shares (link / fees / intakes / entry) | rise with the smaller denominator | 75.4/51.7/53.1/45.9% → 77.1/53.4/54.9/47.4% | consistent; **not a gain** |
+
+**The 10 retired complete courses** (no longer needed from S1-Build):
+
+| Provider | CRICOS · course UUID |
+|---|---|
+| Deakin | 052305G `5d471ce6-cf47-4ced-913a-7ee8550e7e52` |
+| Griffith | 014030A `7ca15d59-006f-41aa-b143-ad5148772599` |
+| Griffith | 083653J `5cf39234-d614-46f1-a10e-0a9a47ba1e6f` |
+| Griffith | 090617K `9b5f9166-6afa-43be-9f68-d932a96ef1f9` |
+| Griffith | 097291D `3c839141-f7e8-43b1-b728-ae44664e72c8` |
+| Murdoch | 084944A `5c1d0479-990e-4514-a4e8-600ada781279` |
+| UTS | 087737F `acfd2141-9df1-49de-922d-85841e574069` |
+| UTS | 087778G `4d8d4964-8021-4f77-87b7-4395a818f5f3` |
+| UTS | 087781B `afbcf674-1e7c-44cc-bf16-7b87a174aefd` |
+| UTS | 087782A `cbc5f86a-ac7c-40ee-8743-7aeb791342d2` |
+
+**Actual remaining (restated):**
+- in scope **11,630**;
+- priority complete **4,865**;
+- retirements **435** (university) of 1,041.
+
+**Reported separately from enrichment.** Verified gains: **0**.
+
+**Stage 2 (per-key consumer exclusion, search, demand, history)** needs S1-Build's post-check against `l1:decision-e-postcheck` (435 keys, sha256 `60324ed6…`, #2539) and runs with `decision_e_check.py` (#2518). **Pending; not inferred.**
+
+### 2. R6: the eleven providers ([`R6-ELEVEN-PROVIDERS.md`](../../../v7.4/evidence/s2-l1/2026-12-15/R6-ELEVEN-PROVIDERS.md))
+
+- **Method:** live CRICOS Institution Search, 18:10–18:14. Positive control UTS 00099F.
+- **Caveat:** codes come from Admin text and **need S1-Build confirmation**.
+
+| Proposed status | Providers |
+|---|---|
+| **Closure (probable)** | Pacific Islands Institute 04324C, Redlands College 00923A (not SCECGS Redlands 00713M), Mid City College 03627G, Nexgen 04151H, AISHE 04331D, Australian Educare College 04027A, Australasia International School 02747G: all **not found** (7) |
+| **Successor (probable)** | **Platinum Institute**: 03433F not found; **Platinum Institute Pty Ltd 04409J is live** (Melbourne 17 courses, Toowoomba 3, Townsville) |
+| **Unresolved, live same-name registration** | **Avalon College**: 04384B not found; **Avalon College Pty Ltd 04076C is live** (Avalon VIC, 7 courses). Check the provider mapping and the 59 `new` codes |
+| **Unresolved, possible merger or trading-name transfer** | **ANIE** 03682M not found (the name matches 03590D and 03838G); **SAIBT/CELUSA** 02193C not found |
+
+- **No closure, transfer or deletion** from this review.
+- **Decisions** go to Layer 4 or the Platform Admin, one item each.
+- **Ask S1-Build** (derived values): provider codes for the 11 provider UUIDs; any of the 59 `new` codes belonging to 04076C or 04409J.
+
+### 3. Still open (owners)
+
+| Item | Owner |
+|---|---|
+| R1 (a)–(d) applied time, audit, md5 `5c38b798…`, counts | S1-Build |
+| Decision E stage 2 (435 per-key post-check) | S1-Build export, then S2-L1 runs |
+| 4 restore checks and 172 listings | S1-Build part 2b (20:30), against #2539 hashes |
+| Griffith 090617K → 086236B intake (the single successor field at stake) | Layer 4 / S2-Calendar. **090617K is now retired**, so this is the only Layer 4 field item from the run |
+| Audience gap (10 keys) | S3-Build-Registers / S1-Build after a Rule 0 named approval |
+
+**Blocker:** none for S2-L1. **P0:** none.
+
+**Next action:**
+- 18:28 / 18:48: watch for S1-Build's (a)–(d) and post-check, and run stage 2 at once.
+- After 20:30: part 2b.
+
+**Next booking:** 18:28 AEDT (`trig_01XGQ28CZ39zwJ74tDudaNdX`).
+
+Finished: 15 Dec 2026, 18:14:58 AEDT
