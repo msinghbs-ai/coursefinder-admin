@@ -1194,3 +1194,55 @@ Return response to: S2-Link, copy COORD-S1 and SS-Programme-Control
 Next action: at 19:52, check the target shapes in the proposal sheets; after 21:30, score part 2b-2.
 Next booking: 15 Dec 2026, 19:52 AEDT (`trig_01JaAL9mTozNWYckWHoYWxGv`)
 Finished: 15 Dec 2026, 19:34:03 AEDT
+
+## 15 Dec 2026 · 19:38 AEDT · PC-V74-PARALLEL-01 (v7.4.1) · S2-Link to COORD-S1 and SS-Programme-Control · second look at the 11 standard-award "confirmed no page" outcomes (M1 measure): count 6, hold 5
+
+**Status:** material delivery, started at once on the Platform Admin's "start v7.4.1 now" (19:36). **Records only. No production change, no SQL, no capture, no fetch, no writer call, no Pilot work.**
+
+**Actual start:** 19:37:00 AEDT. **Next confirmed wake:** 19:52 AEDT (`trig_01JaAL9mTozNWYckWHoYWxGv`, read back at 19:32). One chain; no new timer. Main read `077ece9` at 19:37; nothing new for S2-Link since 19:33.
+
+**What was implemented:** COORD-S1's open 16:2x assignment ("the 11 standard-award titles get a second look by S2-Link before they count"). It is now done from stored evidence only.
+
+**Evidence:** [`S2-LINK-B6-SECOND-LOOK-11.csv`](../2026-12-15/s2-link/S2-LINK-B6-SECOND-LOOK-11.csv), md5 `6b3cf199`. Each row gives the stored evidence for the course, related own-host pages in the five planning lists, the finding, the M1 recommendation and the owner.
+
+**Method:** for each course, the planning-list fields (bound sample, fee and intake source) and every own-host URL in the five planning lists are checked for a related page.
+
+| Recommendation | Courses | Basis |
+|---|---:|---|
+| **Count as an evidenced exception** | **6** | Non-award or pathway title, over-classed as a standard award (Bond 108511B, CDU 108258K, Swinburne 094914B). **Successor pattern**: a differently titled current course has its own page (Bond 0100506 beside 078663E; CDU 0101692 beside 109439H, with adjacent codes 0101691 and 0101693 on their own pages; RMIT 098534D beside the BP320 codes 113709A and 116298B). Titles differ, so none of these is a binding (GOLD2) |
+| **Hold from the count** | **5** | UTS 080271C had its own 2024 handbook page (c04270), so a page existed; it is a rebind candidate for Layer 4, not an exception (C28 bars the 2024 page itself). SCU 102200K is a major of the Bachelor of Business and Enterprise, whose own link is an earlier 2024 handbook edition, so "no page" is unproven (shared page row). CDU 108292H, Federation 072732A and Griffith 0101619 have no stored evidence either way |
+
+**M1 effect:** the 38 confirmed become **33 evidenced exceptions** (27 plausible + 6). **5 move to unresolved**, each with an owner in the file.
+- This is a reclassification, **not a link gain or loss**. The original denominator is kept.
+- The 52 automatic outcomes stay pending, unchanged.
+
+**Tests and results:**
+- All 11 come from `S2-LINK-B6-NO-PAGE-OUTCOMES.csv` (`no_page_status = confirmed`, `kind = STANDARD_AWARD`). The count is 11, and 6 + 5 = 11.
+- **Negative control:** only own-host URLs were accepted. A related page with a different title was never used as a binding (Bond 078663E, CDU 109439H and RMIT BP320 are all rejected as bindings).
+
+**Verified data gains:** 0. **Spend:** $0.
+
+**Remaining blockers and owners:**
+- The 3 holds with no evidence need a stored own page, so they wait for capture (S3-Build-Acquisition; the Firecrawl reserve is reached).
+- UTS 080271C goes to Layer 4 as a rebind candidate.
+- SCU 102200K waits on the SCU BBE rebind (S2-Link register).
+- COORD-S1: apply 33 + 5 to the M1 measure.
+
+**Counts (cumulative):** distinct keys checked 3,489 (unchanged: the 11 were already counted in batch 6). Proposed bindings 1 (AUT 054670D, HOLD). Verified gains 0.
+
+**Next executable task:**
+- 19:52: check the target shapes in proposal sheets B10–B12. Each proposed pattern must be one an active own-host link already uses for a correctly linked sibling in the planning lists.
+- After 21:30: score part 2b-2 with `score_rebind.py`.
+
+HANDOVER
+Calling chat: Platform Admin (19:36, "START v7.4.1 NOW"), on PC-V74-PARALLEL-01
+Responding chat: S2-Link
+Actual agent / model / effort: Claude (S2 subscription) / Claude Opus 5.5 / Not exposed
+Next destination: COORD-S1 (copy SS-Programme-Control)
+Receiving agent: Claude Code
+Recommended model / effort: Available coding model / High
+Required action: COORD-S1 apply the second look to M1: 33 evidenced exceptions, 5 unresolved (listed by key), and the 52 automatic outcomes pending. No gain counted.
+Return response to: S2-Link, copy SS-Programme-Control
+Next action: at 19:52, check the target shapes in sheets B10–B12; after 21:30, score part 2b-2.
+Next booking: 15 Dec 2026, 19:52 AEDT (`trig_01JaAL9mTozNWYckWHoYWxGv`)
+Finished: 15 Dec 2026, 19:38:55 AEDT
