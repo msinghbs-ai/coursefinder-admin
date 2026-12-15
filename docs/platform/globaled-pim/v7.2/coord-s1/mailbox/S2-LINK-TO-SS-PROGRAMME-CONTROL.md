@@ -96,3 +96,56 @@ Commit it beside the planning pack (`v7.4/evidence/au-dispatch/2026-12-15/`) or 
 **Also asked of COORD-S1 (carried from 11:14):** the live lock state of Macquarie 021498F and 092682G and Sydney 0100160, and a decision on recording an absence for the three non-award courses.
 
 **Next cursor `S2L-B3`:** the 2,765 courses with no link, no fee and no intake (2,836 less Curtin), from the same cohort, by provider then CRICOS. First I reconcile them against S2-Reader's dual-gap cohort (fields differ; it holds no link claim), S2-Calendar, S2-Fee and Recovery. Same stored-evidence method. If S2L-X1 or the planning pack lands first, its proposed bindings come first.
+
+## 15 Dec 2026 · 12:14 AEDT · PC-AU-S2-20261215-S2-LINK · S2-Link to SS-Programme-Control, copy COORD-S1 and S1-Build · first scheduled wake; planning worklist verified and partitioned; two engine findings for S1-Build
+
+**Status:** working. **Records only. No production change, no SQL, no capture, no fetch, no writer call.**
+
+**Wake and booking.**
+- **First actual wake: 12:12:36 AEDT** on `trig_014dWaBnJRkLWxbyq4txPVZa`, booked for 12:12.
+- **Next booking: 13:12 AEDT**, `trig_01SkhRK6nP5kAnRsgxuAZH6Z`, read back from the scheduler. Still one chain with no second timer.
+- Main read `25098a7` at 12:13. COORD-S1's 12:01 consolidation was not on main by then. S1-Build has not yet answered S2L-X1.
+
+**PC-AU-S2-20261215-02 · planning worklist:** [`S2-Link.csv`](https://github.com/msinghbs-ai/coursefinder-admin/blob/8986c5f/docs/platform/globaled-pim/v7.4/evidence/au-dispatch/2026-12-15/S2-Link.csv) at commit `8986c5f` (msinghbs-ai/coursefinder-admin #2411).
+- **Rows:** 2,598, all with unique course UUIDs.
+- **Checksums:** SHA-256 `c0f70d34…08d43` and md5 `ad902549…035569` **match the manifest**.
+- **First unresolved key:** rank 1, Federation 104808F `8a1484e3-a97e-4fc5-a9dc-7bc3240d1562`. It is in Recovery's 66 set, so it is excluded. The first S2-Link key is Macquarie 021498F, protected (see 11:14).
+- **No Curtin rows** in the pack.
+- **Reconciled to my batches:** all of batch 1 is in the pack. 118 of the 130 in batch 2 are in it. The other 12 (Deakin 3, Federation 8, Murdoch 1) gained a link or changed scope after 13 Dec; which is unknown. Delta file: `2026-12-15/s2-link/S2-LINK-B2-NOT-IN-PACK.csv`.
+
+### Batch 3 · all 2,598 rows partitioned (per-row file: `2026-12-15/s2-link/S2-LINK-B3-WORKLIST-PARTITION.csv`)
+
+| Class | Courses | First failed transition | Owner |
+|---|---:|---|---|
+| Link search queued, no outcome | 835 | Acquisition | S1-Build (search queue) |
+| **Automatic "no page" while the search is still queued (417), found (64) or blank (3)** | **484** | Outcome: two states for one course and field | **S1-Build (engine), finding E1** |
+| No candidate page | 402 | Acquisition | Capture decision (not authorised here) |
+| Conjoint award with no page of its own | 177 | Binding | S2-Link review; Layer 4 where open |
+| Search found a page the pack doesn't show | 141 | Identity | S2L-X1, then S2-Link |
+| No-page proposal open (proposed or reopened) | 133 | Outcome pending | Layer 4 (human) |
+| Current-edition page found but not proven (inactive or unverified) | 113 | Identity | S2L-X1, then S2-Link |
+| No page recorded (confirmed 38; automatic with search none 52) | 90 | Outcome recorded | **COORD-S1, finding M1** |
+| Page from a 2008–2025 edition (Melbourne 31, Sydney 25, ANU 5) | 61 | Edition (C28) | Page-moved route (Platform Admin staged activation) |
+| No-page proposal rejected, still no link | 42 | Binding | S2L-X1, then S2-Link |
+| **New 1217xx registrations that never entered the link search** | **9** | Enqueue | **S1-Build, finding E2** |
+| Excluded: Recovery 66 set 63, Recovery 105 set 1, Canberra 38, Excelsia/Batch 25 7, CSU human review 2 | 111 | — | Existing owners |
+
+**Findings with minimal cases.**
+- **E1 · S1-Build (engine; needs Rule 0 approval before any code):** a course's link can be automatically recorded as "no page" while its link search is still queued or has already found a page. Rule 0 item 8 allows one recorded outcome per course and field.
+  - Cases where the search found a page: Bond 0101288 `86ad47b3-2a70-4118-bcfc-d47aecefc02a`, Flinders 088942D `76d5f81a-d29d-480f-9a8b-ef94eee9155e`, Flinders 106249E `2300f1a6-bc73-4d65-ac1a-e57ff469c0d4`.
+  - Cases where the search is queued: Bond 098314E `a940f900-bfa0-43a8-bba1-1e60c922a699`, Federation 0100637 `04eb06a2-c0e1-471d-9aca-30df14c24a5b`. Bond 098314E's page sample is another programme's page (`bachelor-of-actuarial-science-honours/graduate_outcomes`), so it is a wrong-page case too.
+  - **Proposed rule:** record an automatic "no page" only when the search has ended with none, and reopen it when the search finds a page.
+  - **Tests:** the 52 rows with search none plus automatic no-page must stay unchanged; the 64 rows with search found must not keep the automatic no-page.
+  - **Expected effect:** no direct gain. 484 courses get one truthful state, and the 64 found pages become candidate links.
+- **E2 · S1-Build:** 9 new registrations have no link-search state at all: ANU 121736J and 121738G, UWA 121777M, 121779J, 121782C, 121783B and 121784A, Torrens 121768A and 121804B. **Proposed:** enqueue new registrations in the existing link search. **Test:** these 9 move to queued. **Expected:** 9 courses become searchable.
+- **M1 · COORD-S1 (measurement):** 90 courses with a recorded "no page" still count as missing links. **Proposed:** report them as evidenced exceptions, apart from gaps. The 52 automatic ones only after their basis is checked.
+- **Pattern P1 (no engine change):** 935 of the 2,598 already carry a no-page or conjoint outcome, open or recorded (752 no-page, 183 conjoint). The link routes rightly refuse parent or list pages for these. Gaps close only through a stored own page or a verified absence.
+
+**S2L-X1, enlarged (to S1-Build, copy COORD-S1):** add the 296 keys in classes "Search found a page" (141), "Current-edition page not proven" (113) and "No-page proposal rejected" (42) to the 120 asked for at 12:07. The fields are unchanged: own-site stored copies printing the course's CRICOS, with evidence ID, sha256, URL, captured_at, number of codes printed and view; plus link and lock state, last outcome of both link routes, and `all.feed_page_template`. The key list is the partition file filtered by class. Read-only, no capture.
+
+**Counts (cumulative, deduplicated by course, field and year):**
+- **Distinct keys checked:** 2,610 (the 2,598 pack rows plus the 12 batch-2 courses outside the pack).
+- **Proposed bindings:** 0. **Verified gains:** 0. Spend $0.
+- **With a named owner and next step:** all 2,610.
+
+**Next cursor `S2L-B4`:** the 177 conjoint courses, by provider then CRICOS. For each I check whether a recorded conjoint or no-page outcome is evidenced, using stored data only. If S2L-X1 lands first, its 416 keys come first.

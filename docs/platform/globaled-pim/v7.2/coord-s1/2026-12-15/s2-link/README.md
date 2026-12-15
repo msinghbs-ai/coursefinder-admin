@@ -39,3 +39,25 @@ The planning pack `docs/platform/globaled-pim/v7.4/evidence/au-dispatch/2026-12-
 ## Common pattern across providers
 
 46 of the 71 titled courses are a sub-award or non-course registration: Honours 23, Graduate Diploma 9, Graduate Certificate 5, Master of Philosophy 5, Study Abroad or Exchange 3, Associate Degree 1. The other 59 have no title in any export. Universities often publish these on the parent degree's page or only in fee lists. Under GOLD2 such a page can never be the link. The existing routes (`official_link_admit_v1`, `feed_link_admit_v1`: exactly one CRICOS printed) already refuse them correctly, so **no engine change is proposed**. The gap closes only through a stored own page per course, or a recorded absence through the single admittance flow.
+
+## Batch 3 · planning worklist partition (added 15 Dec, 12:14, 12:12 wake)
+
+Input: `docs/platform/globaled-pim/v7.4/evidence/au-dispatch/2026-12-15/S2-Link.csv` at commit `8986c5f` (#2411). 2,598 rows, 2,598 unique course UUIDs. SHA-256 `c0f70d34…08d43` and md5 `ad902549…8035569` **match** `manifest.csv`. Snapshot: audit 09:50, partition 10:44 AEDT. It is a planning baseline, not current state.
+
+- `S2-LINK-B3-WORKLIST-PARTITION.csv` gives each row one action class, first failed transition and owner. Rebuild: `python3 -I b3_partition.py <S2-Link.csv> <2026-12-13/AU-ADMISSION-EXCEPTIONS.csv> out.csv`.
+- `S2-LINK-B2-NOT-IN-PACK.csv` lists 12 batch-2 courses (Deakin 3, Federation 8, Murdoch 1) that the 13 Dec cohort lists as having no link but the pack omits. Either they gained a link or their scope changed; which is unknown.
+
+| Class | Courses | Owner |
+|---|---:|---|
+| SEARCH_QUEUED (link search queued, no outcome) | 835 | S1-Build, search queue |
+| STATE_CONFLICT_AUTO_NOPAGE (automatic "no page" while the search is queued 417, found 64 or blank 3) | 484 | S1-Build, engine (one recorded outcome) |
+| SEARCH_NONE (no candidate page) | 402 | Capture decision, not authorised here |
+| CONJOINT_NO_OWN_PAGE | 177 | S2-Link review; Layer 4 where open |
+| SEARCH_FOUND_NO_SAMPLE | 141 | S1-Build export S2L-X1, then S2-Link |
+| LAYER4_NO_PAGE_OPEN (proposed or reopened) | 133 | Layer 4 (human) |
+| CANDIDATE_SAMPLE_UNPROVED (current-edition sample, inactive or unverified) | 113 | S1-Build export S2L-X1, then S2-Link |
+| RECORDED_NO_PAGE (confirmed 38; automatic with search none 52) | 90 | COORD-S1: count as exceptions |
+| OLD_EDITION_SAMPLE (sample is a 2008–2025 edition page: Melbourne 31, Sydney 25, ANU 5) | 61 | Page-moved route, a Platform Admin staged activation |
+| NO_PAGE_REJECTED_NEEDS_PAGE | 42 | S1-Build export S2L-X1, then S2-Link |
+| NOT_QUEUED (new 1217xx registrations never entered the search: ANU 2, UWA 5, Torrens 2) | 9 | S1-Build, enqueue |
+| Excluded: Recovery 66 set 63, Recovery 105 set 1, Canberra 38, Excelsia (Batch 25) 7, CSU human review 2 | 111 | Existing owners |
