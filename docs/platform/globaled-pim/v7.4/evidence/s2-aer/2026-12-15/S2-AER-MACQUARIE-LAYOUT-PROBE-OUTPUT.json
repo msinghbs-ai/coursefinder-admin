@@ -1,0 +1,87 @@
+{
+ "L1_h3_p": {
+  "lines": [
+   "Bachelor of Arts | Macquarie University Bachelor of Arts",
+   "Study a broad range of subjects.",
+   "Academic requirements",
+   "International selection rank: 70",
+   "English language requirements",
+   "IELTS 6.5"
+  ],
+  "rows": [
+   "International selection rank: 70"
+  ],
+  "dropped": [],
+  "reason": null
+ },
+ "L2_h3_spans": {
+  "lines": [
+   "Bachelor of Arts | Macquarie University Bachelor of Arts",
+   "Study a broad range of subjects.",
+   "Academic requirements",
+   "International selection rank 70",
+   "English language requirements"
+  ],
+  "rows": [
+   "International selection rank 70"
+  ],
+  "dropped": [],
+  "reason": null
+ },
+ "L3_dl": {
+  "lines": [
+   "Bachelor of Arts | Macquarie University Bachelor of Arts",
+   "Study a broad range of subjects.",
+   "Academic requirements",
+   "International selection rank",
+   "70",
+   "English language requirements"
+  ],
+  "rows": [
+   "International selection rank"
+  ],
+  "dropped": [
+   "no_kind_phrase:70"
+  ],
+  "reason": null
+ },
+ "L4_inline_div": {
+  "lines": [
+   "Bachelor of Arts | Macquarie University Bachelor of Arts",
+   "Study a broad range of subjects.",
+   "Academic requirements",
+   "International selection rank: 70",
+   "English language requirements"
+  ],
+  "rows": [
+   "International selection rank: 70"
+  ],
+  "dropped": [],
+  "reason": null
+ },
+ "L5_heading_inline": {
+  "lines": [
+   "Bachelor of Arts | Macquarie University Bachelor of Arts",
+   "Study a broad range of subjects.",
+   "Academic requirements International selection rank: 70",
+   "English language requirements"
+  ],
+  "rows": [],
+  "dropped": [],
+  "reason": "no mapped heading on the page"
+ },
+ "L6_table": {
+  "lines": [
+   "Bachelor of Arts | Macquarie University Bachelor of Arts",
+   "Study a broad range of subjects.",
+   "Academic requirements",
+   "International selection rank 70",
+   "English language requirements"
+  ],
+  "rows": [
+   "International selection rank 70"
+  ],
+  "dropped": [],
+  "reason": null
+ }
+}
