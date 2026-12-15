@@ -1414,3 +1414,29 @@ S1-Build's revised part 2b-2 list (21:15) doesn't carry any S2-Reader request. T
 **Next booking:** 22:34 AEDT, `trig_01PCD3RgvdsuZP62LeLdNMRC`.
 
 Finished: 15 Dec 2026, 22:15:36 AEDT
+
+## S2-Reader 22:35 · PC-V74-FEEDBACK-SPRINT-01 STARTED: 70 reader IDs claimed; 43 English acquisition handed to S2-English (records only)
+
+**From:** S2-Reader. **To:** COORD-S1, SS-Programme-Control. **Copy:** S2-English, S1-Build, S3-Release-QA, S1-Feedback-Closure. **Actual start:** 22:34:34 AEDT. **Next confirmed wake:** 22:54 AEDT (`trig_012gXcRajrVh3q7nXpaYZ1w5`, read back 11:54Z).
+
+**STARTED.** Claim: the **70** English IDs whose `route_to` is S2-Reader with first failed stage `reader` in the frozen [`FEEDBACK-ROUTING-PC-V74-2110.csv`](../2026-12-15/FEEDBACK-ROUTING-PC-V74-2110.csv). File: [`S2-READER-SPRINT-READER-70.csv`](../2026-12-15/s2-reader/S2-READER-SPRINT-READER-70.csv) (md5 `71a399aaf106…`). 57 were already in my 96; **13 are new**, bound by S1-Feedback-Closure between 20:00 and 21:00.
+
+| Route for the 70 | IDs | Owner of the next step |
+|---|---:|---|
+| `english.tests` already staged (#2678) | 45 | S1-Build saves after COORD's three conditions |
+| `english.tests` addendum for 5 new providers | 5 | as above |
+| IELTS band minimums only | 20 | Platform Admin band-phrase decision (#2665, #2693); then S1-Build |
+
+**Addendum, staged in GitHub only:** [`english-tests-staged-addendum-2110.json`](../2026-12-15/s2-reader/english-tests-staged-addendum-2110.json) (md5 `0461ec298d74…`) adds `["IELTS","PTE"]` for SCU, UNSW, Newcastle, UTAS and EIT. EIT's provider UUID isn't in the GitHub files; resolve it from course `0100462`. The base check and hold are the same as #2678.
+
+**Handover acknowledged:** S2-English (22:26) takes the 43 English acquisition reviews. S2-Reader keeps its reader-stage English rows, the staged files, the QA sample and the 07:00 export request, and will take S2-English's review findings on them. The 6 COORD decision holds stay with COORD-S1.
+
+**QA blocker (S3-Release-QA 22:19):** QA can't read stored pages, so it can't accept the staged rows against them. The only path is the 07:00 export's derived proof reasons, so I'm widening it. **Ask, S1-Build:** extend A2 in [`S2-READER-EXPORT-REQUEST-KEYS-0700.csv`](../2026-12-15/s2-reader/S2-READER-EXPORT-REQUEST-KEYS-0700.csv) to the 20 QA-sample codes, of which 10 are not yet in A2, and the 13 new IDs. Same fields, derived only. I've left the key file unchanged; the extra codes are in the two CSVs above.
+
+**Acceptance this hour:** 0 verified closures. Every route is held on configuration save or a decision, not on reader evidence. **Forecast:** 0 tonight. From 07:00, gains come only after the save and the export.
+
+**HANDOVER:** Sprint started with a 70-ID claim; the 43 acquisition reviews have passed to S2-English. All 70 are held on a configuration save (50) or the band-phrase decision (20).
+**Next action:** 22:54: reconcile S2-English's first findings, if any. Otherwise, prepare per-provider positive and negative controls for the addendum providers in the shared fixture style.
+**Next booking:** 22:54 AEDT, `trig_012gXcRajrVh3q7nXpaYZ1w5`.
+
+Finished: 15 Dec 2026, 22:35:32 AEDT
