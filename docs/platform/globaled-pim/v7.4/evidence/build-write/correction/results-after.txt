@@ -6,15 +6,15 @@
 == C. page prints two dates in one month under one label; one of them is live
 1|March 2027-03-01 active
 1|March 2027-03-01 active | March 2027-03-22 active
-0|March 2027-03-01 active | March 2027-03-22 active|intakes#1 ADMITTED receipt ; intakes#1 FIELD_ALREADY_FILLED ; intakes#2 ADMITTED receipt ; intakes#1 FIELD_ALREADY_FILLED ; intakes#2 PREVIOUS_FIELD_VALUE_AMBIGUOUS
+0|March 2027-03-01 active | March 2027-03-22 active|intakes#1 ADMITTED receipt ; intakes#1 FIELD_ALREADY_FILLED ; intakes#2 ADMITTED receipt ; intakes#1 PREVIOUS_FIELD_VALUE_AMBIGUOUS ; intakes#2 FIELD_ALREADY_FILLED
 == D. first fill with two dates in one month under one label
 2|March 2027-03-01 active | March 2027-03-22 active|intakes#1 ADMITTED receipt ; intakes#2 ADMITTED receipt
 ######## fence
 == E. three courses; E2 is leased by another owner when the batch runs
 -- intake batch
-{"batch": "5050914b-9bbc-4b33-b072-e92bbdd78a20", "state": "awaiting_readback", "valid": 0, "invalid": 0, "written": 2}
+{"batch": "e42dfde5-7d04-44ae-9e60-d872bd98fca4", "state": "awaiting_readback", "valid": 0, "invalid": 0, "written": 2}
 -- fee batch
-{"batch": "a4e9be85-c8a3-4f58-88b1-231aa4281a09", "state": "awaiting_readback", "valid": 0, "invalid": 0, "written": 2}
+{"batch": "892f34ee-ad8f-4f10-845f-b37551c166ef", "state": "awaiting_readback", "valid": 0, "invalid": 0, "written": 2}
 E1|March 2027-03-01 active|30000.00 annual active|intakes#1 ADMITTED receipt ; fees#1 ADMITTED [admitted] receipt
 E2|(none)|(none)|intakes#1 WRITE_TRANSIENT_RETRY [course_leased] ; fees#1 NATIVE_FEE_ROW_REFUSED [failed:UNFENCED_GOVERNED_WRITE: course:1a8b4434-624c-bffa-4a2d-cb951edc4049:fees (governed work writes only courses it claimed)]
 E3|March 2027-03-01 active|32000.00 annual active|intakes#1 ADMITTED receipt ; fees#1 ADMITTED [admitted] receipt
@@ -95,9 +95,9 @@ March 2027-03-01 inactive | March 2027-03-08 active  //  27960.00 annual superse
 ######## 500 records, leased
 == malformed kind: leased
 intakes|13|done|NO_STRUCTURED_INTAKE_ROWS
-Time: 8930.685 ms (00:08.931)
+Time: 9547.606 ms (00:09.548)
 fees|13|done|NO_STRUCTURED_FEE_ROWS
-Time: 13954.014 ms (00:13.954)
+Time: 13194.961 ms (00:13.195)
 intakes written 499, fees written 499, receipts 998, receipts matching a live row 998, rows without a receipt 0
 course 250:|(none)|(none)|intakes#1 WRITE_TRANSIENT_RETRY [course_leased] ; fees#1 NATIVE_FEE_ROW_REFUSED [failed:UNFENCED_GOVERNED_WRITE: course:868d8668-9b9c-84af-cc1a-2d061496fc71:fees (governed work writes only courses it claimed)]
 -- replay: same job again, then a new job over the same evidence
@@ -105,9 +105,9 @@ after replay: intakes written 499, fees written 499, receipts 998, receipts matc
 ######## 500 records, raises
 == malformed kind: raises
 intakes|13|done|NO_STRUCTURED_INTAKE_ROWS
-Time: 8032.604 ms (00:08.033)
+Time: 9456.051 ms (00:09.456)
 fees|13|done|NO_STRUCTURED_FEE_ROWS
-Time: 13377.740 ms (00:13.378)
+Time: 12717.883 ms (00:12.718)
 intakes written 499, fees written 499, receipts 998, receipts matching a live row 998, rows without a receipt 0
 course 250:|(none)|(none)|intakes#1 NATIVE_ROW_REFUSED [fixture: database refused this row] ; fees#1 NATIVE_FEE_ROW_REFUSED [failed:fixture: database refused this row]
 -- replay: same job again, then a new job over the same evidence
@@ -115,9 +115,9 @@ after replay: intakes written 499, fees written 499, receipts 998, receipts matc
 ######## 500 records, lock_timeout
 == malformed kind: lock_timeout
 intakes|13|done|NO_STRUCTURED_INTAKE_ROWS
-Time: 8272.919 ms (00:08.273)
+Time: 9008.120 ms (00:09.008)
 fees|13|done|NO_STRUCTURED_FEE_ROWS
-Time: 13885.618 ms (00:13.886)
+Time: 13522.983 ms (00:13.523)
 intakes written 499, fees written 499, receipts 998, receipts matching a live row 998, rows without a receipt 0
 course 250:|(none)|(none)|intakes#1 WRITE_TRANSIENT_RETRY [fixture: lock wait] ; fees#1 WRITE_TRANSIENT_RETRY [failed:fixture: lock wait]
 -- replay: same job again, then a new job over the same evidence
@@ -125,9 +125,9 @@ after replay: intakes written 499, fees written 499, receipts 998, receipts matc
 ######## 500 records, bad_value
 == malformed kind: bad_value
 intakes|13|done|NO_STRUCTURED_INTAKE_ROWS
-Time: 8704.477 ms (00:08.704)
+Time: 9922.386 ms (00:09.922)
 fees|13|done|NO_STRUCTURED_FEE_ROWS
-Time: 14735.453 ms (00:14.735)
+Time: 14610.055 ms (00:14.610)
 intakes written 499, fees written 499, receipts 998, receipts matching a live row 998, rows without a receipt 0
 course 250:|(none)|(none)|intakes#1 NATIVE_ROW_REFUSED [start_date_missing] ; fees#1 NATIVE_FEE_ROW_REFUSED [held:no_amount]
 -- replay: same job again, then a new job over the same evidence
@@ -135,9 +135,9 @@ after replay: intakes written 499, fees written 499, receipts 998, receipts matc
 ######## 500 records, bad_hash
 == malformed kind: bad_hash
 intakes|13|done|NO_STRUCTURED_INTAKE_ROWS
-Time: 9698.683 ms (00:09.699)
+Time: 9563.460 ms (00:09.563)
 fees|13|done|NO_STRUCTURED_FEE_ROWS
-Time: 14057.359 ms (00:14.057)
+Time: 14016.486 ms (00:14.016)
 intakes written 499, fees written 499, receipts 998, receipts matching a live row 998, rows without a receipt 0
 course 250:|(none)|(none)|intakes#1 RETAINED_HASH_MISMATCH ; fees#1 RETAINED_HASH_MISMATCH
 -- replay: same job again, then a new job over the same evidence

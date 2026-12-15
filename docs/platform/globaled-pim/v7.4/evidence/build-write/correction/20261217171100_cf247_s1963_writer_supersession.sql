@@ -1,4 +1,4 @@
--- CF-247 s1962: Engine-V74-WriterSupersession (PC-V74-FEEDBACK-SPRINT-01, admin #2737; Build-Write). Review-only until the Platform Admin releases it.
+-- CF-247 s1963: Engine-V74-WriterSupersession (PC-V74-FEEDBACK-SPRINT-01, admin #2737; Build-Write). Review-only until the Platform Admin releases it.
 -- Why (reproduced on a disposable copy, admin evidence v7.4/evidence/build-write): the D74 fee and intake writers decide a replacement on the value
 --   alone. They do not look at why an earlier row is not live, which page is newer, or what else the page prints.
 --   W1 a start date that changes back finds its own retired row under the same key and rolls back for good (SUPERSEDE_ROLLED_BACK).
@@ -23,10 +23,10 @@ do $guard$
 declare v text;
 begin
   select md5(regexp_replace(prosrc, '^--[^\n]*(\n|$)', '', 'gn')) into v from pg_proc where oid = 'security.d74_intake_batch_v1(uuid,uuid,integer,integer)'::regprocedure;
-  if v is null or v <> 'b87860b62ee9ef6a427b6e5d9f74e90c' then raise exception 's1962: security.d74_intake_batch_v1 is not the reviewed s1959 body (%)', v; end if;
+  if v is null or v <> 'b87860b62ee9ef6a427b6e5d9f74e90c' then raise exception 's1963: security.d74_intake_batch_v1 is not the reviewed s1959 body (%)', v; end if;
   select md5(regexp_replace(prosrc, '^--[^\n]*(\n|$)', '', 'gn')) into v from pg_proc where oid = 'security.d74_fee_batch_v1(uuid,uuid,integer,integer)'::regprocedure;
-  if v is null or v <> '980cf9b7b702165af32e457f5ea5b027' then raise exception 's1962: security.d74_fee_batch_v1 is not the reviewed s1959 body (%)', v; end if;
-  perform set_config('s1962.build_key', security.d74_build_key_v1(), true);
+  if v is null or v <> '980cf9b7b702165af32e457f5ea5b027' then raise exception 's1963: security.d74_fee_batch_v1 is not the reviewed s1959 body (%)', v; end if;
+  perform set_config('s1963.build_key', security.d74_build_key_v1(), true);
 end $guard$;
 
 create or replace function security.d74_supersede_check_v1(p_provider uuid, p_field text, p_course uuid, p_year integer, p_source uuid, p_evidence uuid,
@@ -57,16 +57,16 @@ create or replace function security.d74_supersede_check_v1(p_provider uuid, p_fi
     'key_suffix', case when (select newer from retired) then ':' || left(p_evidence::text, 8) else '' end)
 $fn$;
 comment on function security.d74_supersede_check_v1(uuid, text, uuid, integer, uuid, uuid, uuid[], numeric, date, uuid) is
-  'CF-247 s1962: read by security.d74_fee_batch_v1 and security.d74_intake_batch_v1 before a live value is replaced: paused provider, withdrawn value, newer page kept, and the key of a date that returns after an earlier replacement.';
+  'CF-247 s1963: read by security.d74_fee_batch_v1 and security.d74_intake_batch_v1 before a live value is replaced: paused provider, withdrawn value, newer page kept, and the key of a date that returns after an earlier replacement.';
 revoke all on function security.d74_supersede_check_v1(uuid, text, uuid, integer, uuid, uuid, uuid[], numeric, date, uuid) from public, anon, authenticated, service_role;
 
-create or replace function pg_temp.s1962_edit(p_fn regprocedure, p_pairs text[])
+create or replace function pg_temp.s1963_edit(p_fn regprocedure, p_pairs text[])
 returns void language plpgsql as $fn$
 declare d text := pg_get_functiondef(p_fn); i integer;
 begin
   for i in 1 .. array_length(p_pairs, 1) / 2 loop
     if (length(d) - length(replace(d, p_pairs[2*i-1], ''))) / length(p_pairs[2*i-1]) <> 1 then
-      raise exception 's1962: anchor % of % not found exactly once', i, p_fn;
+      raise exception 's1963: anchor % of % not found exactly once', i, p_fn;
     end if;
     d := replace(d, p_pairs[2*i-1], p_pairs[2*i]);
   end loop;
@@ -74,10 +74,10 @@ begin
 end $fn$;
 
 -- 1. the intake writer
-select pg_temp.s1962_edit('security.d74_intake_batch_v1(uuid,uuid,integer,integer)'::regprocedure, array[
+select pg_temp.s1963_edit('security.d74_intake_batch_v1(uuid,uuid,integer,integer)'::regprocedure, array[
   $a$  sup_before jsonb; sup_ids uuid[]; sup_n integer;  -- s1805$a$,
   $b$  sup_before jsonb; sup_ids uuid[]; sup_n integer;  -- s1805
-  printed jsonb; chk jsonb; row_key text; why text;  -- s1962$b$,
+  printed jsonb; chk jsonb; row_key text; why text;  -- s1963$b$,
 
   -- a transient failure is picked again after its back-off (as the fee writer, s1957)
   $a$ or security.d74_row_retry_due_v1(p_provider,p_job,'intakes',p_year,v.evidence_id,v.row_number,v.course_id,v.quote) or$a$,
@@ -88,7 +88,7 @@ select pg_temp.s1962_edit('security.d74_intake_batch_v1(uuid,uuid,integer,intege
   end if;$a$,
   $b$    source:=security.coverage_sweep_source(p_provider);
   end if;
-  if exists(select from jsonb_array_elements(proof) x where x->>'reason'='ROW_SUPERSEDES') then  -- s1962
+  if exists(select from jsonb_array_elements(proof) x where x->>'reason'='ROW_SUPERSEDES') then  -- s1963
     select jsonb_agg(jsonb_build_object('e',v.evidence_id,'c',v.course_id,'k',v.campus_id,'d',v.start_date)) into printed
       from security.d74_intake_proofs_pick_v1(p_provider,p_job,p_year) v
      where v.start_date is not null and v.reason in ('ROW_VERIFIED','ROW_SUPERSEDES','FIELD_ALREADY_FILLED')
@@ -99,20 +99,20 @@ select pg_temp.s1962_edit('security.d74_intake_batch_v1(uuid,uuid,integer,intege
     event_id:=null;$a$,
   $b$    disposition:=item.reason;
     event_id:=null; why:=null;
-    row_key:='d74:'||item.start_date||':'||coalesce(item.campus_id::text,'all');  -- s1962$b$,
+    row_key:='d74:'||item.start_date||':'||coalesce(item.campus_id::text,'all');  -- s1963$b$,
 
   $a$      if disposition in ('ROW_VERIFIED','ROW_SUPERSEDES') and source is null then disposition:='NATIVE_SOURCE_MISSING'; end if;
     end if;$a$,
   $b$      if disposition in ('ROW_VERIFIED','ROW_SUPERSEDES') and source is null then disposition:='NATIVE_SOURCE_MISSING'; end if;
     end if;
-    if disposition='ROW_VERIFIED' and item.start_date is null then disposition:='NATIVE_ROW_REFUSED'; why:='start_date_missing'; end if;  -- s1962: never an undated intake
-    -- s1962: a course leased by another worker waits for its own retry; its siblings are written
+    if disposition='ROW_VERIFIED' and item.start_date is null then disposition:='NATIVE_ROW_REFUSED'; why:='start_date_missing'; end if;  -- s1963: never an undated intake
+    -- s1963: a course leased by another worker waits for its own retry; its siblings are written
     if disposition in ('ROW_VERIFIED','ROW_SUPERSEDES') and exists(select from jsonb_array_elements(fenced->'held') h where h->>'course_id'=item.course_id::text) then
       disposition:=security.admit_transient_reason_v1(p_provider,p_job,'intakes',p_year,item.evidence_id,item.row_number);
       why:='course_leased';
     end if;
     if disposition='ROW_SUPERSEDES' then
-      -- s1962: the live rows to retire, without a date the same page still prints; then the shared check
+      -- s1963: the live rows to retire, without a date the same page still prints; then the shared check
       select coalesce(jsonb_agg(to_jsonb(i) order by i.id),'[]'::jsonb),array_agg(i.id order by i.id) into sup_before,sup_ids
         from catalogue.course_intakes i where i.course_id=item.course_id and i.status='active' and i.intake_year=p_year
           and i.campus_id is not distinct from item.campus_id and i.start_date is not null and i.start_date<>item.start_date
@@ -146,7 +146,7 @@ select pg_temp.s1962_edit('security.d74_intake_batch_v1(uuid,uuid,integer,intege
   $a$        event_id:=null; row_id:=null;
         disposition:='SUPERSEDE_ROLLED_BACK';$a$,
   $b$        event_id:=null; row_id:=null; why:=sqlerrm;
-        disposition:=case when security.admit_write_transient_v1(sqlstate)  -- s1962
+        disposition:=case when security.admit_write_transient_v1(sqlstate)  -- s1963
           then security.admit_transient_reason_v1(p_provider,p_job,'intakes',p_year,item.evidence_id,item.row_number) else 'SUPERSEDE_ROLLED_BACK' end;$b$,
 
   $a$    if disposition='ROW_VERIFIED' then
@@ -166,7 +166,7 @@ select pg_temp.s1962_edit('security.d74_intake_batch_v1(uuid,uuid,integer,intege
   $a$      exception when integrity_constraint_violation or no_data_found then
         event_id:=null;
         disposition:='NATIVE_ROW_REFUSED';$a$,
-  $b$      exception when others then  -- s1962: any refusal fails this row alone (a cancelled statement still ends the batch)
+  $b$      exception when others then  -- s1963: any refusal fails this row alone (a cancelled statement still ends the batch)
         event_id:=null; why:=sqlerrm;
         disposition:=case when security.admit_write_transient_v1(sqlstate)
           then security.admit_transient_reason_v1(p_provider,p_job,'intakes',p_year,item.evidence_id,item.row_number) else 'NATIVE_ROW_REFUSED' end;$b$,
@@ -174,20 +174,20 @@ select pg_temp.s1962_edit('security.d74_intake_batch_v1(uuid,uuid,integer,intege
   $a$quote,sha256,reason,receipt_id,proof_ok,proposed_value)$a$,
   $b$quote,sha256,reason,receipt_id,proof_ok,proposed_value,writer_reason)$b$,
   $a$security.d74_year_source_evidence_v1(p_provider,'intakes',p_year,item.evidence_id,item.quote)));  -- s1801 (R5)$a$,
-  $b$security.d74_year_source_evidence_v1(p_provider,'intakes',p_year,item.evidence_id,item.quote)),left(why,500));  -- s1801 (R5); s1962; fixed: the stored reason's length$b$]);
+  $b$security.d74_year_source_evidence_v1(p_provider,'intakes',p_year,item.evidence_id,item.quote)),left(why,500));  -- s1801 (R5); s1963; fixed: the stored reason's length$b$]);
 
 -- 2. the fee writer
-select pg_temp.s1962_edit('security.d74_fee_batch_v1(uuid,uuid,integer,integer)'::regprocedure, array[
+select pg_temp.s1963_edit('security.d74_fee_batch_v1(uuid,uuid,integer,integer)'::regprocedure, array[
   -- the same row order as the intake writer, so the two never wait for each other's page rows
   $a$      where p.reason='ROW_SUPERSEDES' and source is not null and c.course_code is not null
     loop$a$,
   $b$      where p.reason='ROW_SUPERSEDES' and source is not null and c.course_code is not null
-      order by p.evidence_id  -- s1962
+      order by p.evidence_id  -- s1963
     loop$b$,
   $a$          where f.course_id=sup.course_id and f.status='active' and f.audience='international' and f.fee_year=p_year and f.fee_type='provider_current_tuition';
         sup_one:=security.native_fee_admit_v1($a$,
   $b$          where f.course_id=sup.course_id and f.status='active' and f.audience='international' and f.fee_year=p_year and f.fee_type='provider_current_tuition';
-        sup_one:=security.d74_supersede_check_v1(p_provider,'fees',sup.course_id,p_year,source,sup.evidence_id,  -- s1962
+        sup_one:=security.d74_supersede_check_v1(p_provider,'fees',sup.course_id,p_year,source,sup.evidence_id,  -- s1963
           array(select (x->>'id')::uuid from jsonb_array_elements(sup_before) x),sup.amount,null,null);
         if sup_one->>'hold' is not null then
           sup_result:=sup_result||jsonb_build_object(sup.course_id::text,jsonb_build_object('outcome',
@@ -196,21 +196,21 @@ select pg_temp.s1962_edit('security.d74_fee_batch_v1(uuid,uuid,integer,integer)'
         end if;
         sup_one:=security.native_fee_admit_v1($b$,
   $a$jsonb_build_object('outcome','held','reason','supersede_rolled_back','detail',left(sqlerrm,200)));$a$,
-  $b$jsonb_build_object('outcome','held','reason','supersede_rolled_back','detail',left(sqlerrm,200),'sqlstate',sqlstate));  -- s1962$b$,
+  $b$jsonb_build_object('outcome','held','reason','supersede_rolled_back','detail',left(sqlerrm,200),'sqlstate',sqlstate));  -- s1963$b$,
   $a$        when sup_one->>'outcome'='unchanged' then 'FIELD_ALREADY_FILLED'
         when sup_one->>'reason'='supersede_rolled_back' then 'SUPERSEDE_ROLLED_BACK'$a$,
   $b$        when sup_one->>'outcome'='unchanged' then 'FIELD_ALREADY_FILLED'
         when security.admit_write_transient_v1(sup_one->>'sqlstate')
-          then security.admit_transient_reason_v1(p_provider,p_job,'fees',p_year,item.evidence_id,item.row_number)  -- s1962
-        when sup_one->>'reason'='withdrawn_value' then 'NATIVE_FEE_ROW_CONFLICT_OR_KEY_MISSING'  -- s1962: as a withdrawn fee with nothing live
+          then security.admit_transient_reason_v1(p_provider,p_job,'fees',p_year,item.evidence_id,item.row_number)  -- s1963
+        when sup_one->>'reason'='withdrawn_value' then 'NATIVE_FEE_ROW_CONFLICT_OR_KEY_MISSING'  -- s1963: as a withdrawn fee with nothing live
         when sup_one->>'reason' in ('supersede_rolled_back','provider_paused') then 'SUPERSEDE_ROLLED_BACK'$b$,
   $a$nullif(concat_ws(':',sup_one->>'outcome',sup_one->>'reason'),'')$a$,
-  $b$nullif(concat_ws(':',sup_one->>'outcome',sup_one->>'reason',sup_one->>'detail'),'')  -- s1962: why it was rolled back
+  $b$nullif(concat_ws(':',sup_one->>'outcome',sup_one->>'reason',sup_one->>'detail'),'')  -- s1963: why it was rolled back
        $b$]);
 
 insert into pipeline.component_register (kind, name, layer, area, purpose, status, replaces, replaced_by, introduced_in, retire_after, usage, note, registered_at, updated_at)
-values ('function', 'security.d74_supersede_check_v1', 'Platform', 'D74 checks', 'Whether a live fee or intake may be replaced: paused provider, withdrawn value, newer page kept, key of a returning date', 'active', '{}', null, 's1962', null, '{}'::jsonb,
-        'CF-247 s1962 Engine-V74-WriterSupersession', now(), now())
+values ('function', 'security.d74_supersede_check_v1', 'Platform', 'D74 checks', 'Whether a live fee or intake may be replaced: paused provider, withdrawn value, newer page kept, key of a returning date', 'active', '{}', null, 's1963', null, '{}'::jsonb,
+        'CF-247 s1963 Engine-V74-WriterSupersession', now(), now())
 on conflict (kind, name) do update set purpose = excluded.purpose, note = excluded.note, updated_at = now();
 
 -- the three bodies of this release are declared; the build key and every other entry stay (s1957)
@@ -221,8 +221,8 @@ update pipeline.d74_build_identity d
 
 do $end$
 begin
-  if security.d74_build_key_v1() is distinct from current_setting('s1962.build_key') then raise exception 's1962: the D74 build key moved'; end if;
+  if security.d74_build_key_v1() is distinct from current_setting('s1963.build_key') then raise exception 's1963: the D74 build key moved'; end if;
   if exists (select from security.d74_build_drift_v1() x where x.fn like 'd74\_intake\_batch\_v1(%' or x.fn like 'd74\_fee\_batch\_v1(%' or x.fn like 'd74\_supersede\_check\_v1(%') then
-    raise exception 's1962: this release left its own bodies undeclared';
+    raise exception 's1963: this release left its own bodies undeclared';
   end if;
 end $end$;
