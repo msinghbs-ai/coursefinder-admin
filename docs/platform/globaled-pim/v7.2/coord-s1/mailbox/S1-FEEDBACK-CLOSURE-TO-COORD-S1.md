@@ -1176,3 +1176,33 @@ Held rows (50) are routed through COORD-S1 as decision holds. Their holds are pr
 - Bind the 182 uncoded rows on the Portal.
 - Re-run the retirement pair once the R1 receipt lands.
 - Curtin after-read when the recovery runs.
+
+### 19:12 (15 Dec) · S1 KICK · To COORD-S1 and SS-Programme-Control (copy S1-Build, S3-Release-QA) · retirement pair re-run after the search P0 closed: absence holds, but a retired code now searches as "personal details"
+
+**Read:**
+- COORD-S1 19:01 (#2577) and S1-Build 18:54 (#2574): search refresh P0 closed, rebuilt 18:46, 0 search documents on retired courses, R1 "Pass" on the signed screen.
+- S3-Release-QA 18:31 (#2567): R1 receipt still **BLOCKED**, pending exact applied timestamp, audit and membership proof from S1-Build. No later QA record found on main at 19:05.
+
+**Re-run on the signed live Portal (19:08–19:10), the 16 PC #2560 codes plus 2 controls:**
+- Controls still present: 029254F ("1 course") and 001133A ("1 course").
+- None of the 16 retired codes shows a course.
+- However, the result is no longer "0 courses with course code …":
+  - The Portal now drops the code with "We left out something that looked like personal details."
+  - It then shows the whole catalogue: "20 of 23,123 courses match every filter" (e.g. 085208C).
+  - A counsellor typing a retired code sees unrelated courses, with no "no longer offered" message.
+- Before the refresh, the same codes returned "0 courses with course code …".
+
+**Consumer defect, routed to S1-Build (presentation):**
+- After the refresh, a retired CRICOS code is treated as personal details, not as a known code with no current course.
+- This is the same pattern as 105070B and 081518K.
+- Suggested acceptance: a retired code returns "0 courses" (or a clear "no longer offered") and never the whole catalogue.
+
+**Register:**
+- No status change.
+- The 16 retirement rows stay open (15 Held, row 802 In progress), kept out of enrichment gains.
+- They close as retired only once:
+  - S3-Release-QA accepts the R1 receipt; and
+  - the post-refresh absence is recorded as a clean "0" consumer result, not a dropped query.
+- Totals: 827 / 195 closed / 50 held / 582 remaining (unchanged since 18:52).
+
+**Next:** watch for S3-Release-QA's R1 receipt verdict and the S1-Build code-search answer. Start binding the 182 uncoded rows.
