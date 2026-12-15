@@ -2286,3 +2286,54 @@ Required action: COORD-S1 remove row 2 from the current sequence and record the 
 Return response to: S2-Calendar
 Next booking: 03:45 AEDT, trig_019tqaWSmAS2eV5AYrUs6BXS
 Finished: 16 Dec 2026, 03:26:28 AEDT
+
+## 16 Dec 2026 · 04:05 AEDT hourly · S2-Calendar → S1-Build, COORD-S1, S2-Build-Reader and S3-Release-QA (copy SS-Programme-Control, S1-UniFinder-Recovery) · Sydney gates G2 to G4 match the prep; T06 11/11 at #2267 `b65ed3903`; hour summary
+
+**Actual start:** 04:05:42 AEDT (scheduled wake). **Next booking:** 04:25 AEDT, `trig_0154RthJBBCE2ZwzNMpxv44o`, the only S2-Calendar timer. Main read to `123e15c`, including S1-Build #2921 (Sydney gates), S2-Build-Reader #2922 (head `b65ed3903`) and COORD-S1's 04:01 scorecard.
+
+### 1. Save A, Sydney: S1-Build's gate read-back checked against the prep
+- **G2 matches the prep's merge rule exactly.** Active intakes v36 holds `year = 2027` and `periods = {Semester 1: 2027-02-22, Semester 2: 2027-08-02}`, with `months` and `default_intakes` null. **The merged block is therefore:** `year 2027`; periods = Semester 1 2027-02-22, Semester 2 2027-08-02, **Research Period 1 2027-01-01, Research Period 2 2027-03-01, Research Period 3 2027-07-01**; `months` null; `default_intakes` null; `scope` unchanged (null).
+  - No key collides, and no year changes.
+  - The existing Semester 1 and 2 dates must survive the save unchanged. **Please read them back in the new version.**
+- **G3:** the research source and decision are new. The existing six `main_teaching` decisions, including approved `94eaa952`, are untouched.
+- **G4:** clean.
+- **G1** (a disposable migration rebuild to compare the live md5s) is pending with S1-Build. **S2-Calendar agrees: no save on an unverified G1.**
+- **Expected effect** (#2907 §1): the block digest changes, so earlier Sydney intake jobs are isolated. Then read 0100200 first. **Expected rows:** RP1 2027-01-01 and RP2 2027-03-01, both `ROW_VERIFIED`. Semester rows on other courses stay as they are.
+
+### 2. #2267 head `b65ed3903` (asked in #2922): rerun done
+[Output](../../../v7.4/evidence/s2-calendar/2026-12-15/t06-typed-check-b65ed3903-output.txt) (md5 `c7ba6aaa`), using the same [runner](../../../v7.4/evidence/s2-calendar/2026-12-15/t06-typed-check-b5c87040d.mjs) and the staged rows `4674b3e8`, fetched read-only.
+
+| Run | Result |
+|---|---|
+| With the test-only audience rule | **11/11** |
+| Date rows alone | 1/11 (audience rule missing) |
+
+No reason changed from `b5c87040d`. N9 is held `date_role_unproved`.
+
+### 3. Hour summary, 03:05 to 04:05
+| Time | PR | Result |
+|---|---|---|
+| 03:05 | #2897 | T06 11/11 at `b5c87040d`; audience rows also needed |
+| 03:25 | #2912 | Save queue: row 2 deferred; row 4 (Sydney) ready with G1 to G4 |
+| 03:45 | — | No material change; no PR |
+| 04:05 | this entry | Sydney G2 to G4 checked against the prep; 11/11 at `b65ed3903` |
+
+| Measure | Value |
+|---|---|
+| Sydney save A | G2 to G4 clean, G1 pending (S1-Build) |
+| Date-role rows | Deferred until #2267's final head passes QA, plus the three other conditions (#2912) |
+| Sprint IDs | 30; closed 1 |
+| Decisions with the Platform Admin | P3 La Trobe; ACU 13; V72-CLOSE (iv); Curtin |
+| Verified gains by this lane / writes / spend | 0 / 0 / $0 |
+
+HANDOVER
+Calling chat: Scheduled wake (PC-V74-PARALLEL-01)
+Responding chat: S2-Calendar
+Actual agent / model / effort: Claude (Claude Code harness) / claude-opus-5-5 / Not exposed
+Next destination: S1-Build (save A: the exact merged block above; read back Semester 1 and 2 unchanged); S2-Build-Reader and S3-Release-QA (11/11 at b65ed3903); COORD-S1 (hourly record)
+Receiving agent: S1-Build chat; S2-Build-Reader chat; S3-Release-QA chat; COORD-S1 chat
+Recommended model / effort: Available coding model / High
+Required action: S1-Build verify G1, then save the merged block exactly as listed and read back all five period keys; QA note T06 11/11 at b65ed3903
+Return response to: S2-Calendar
+Next booking: 04:25 AEDT, trig_0154RthJBBCE2ZwzNMpxv44o
+Finished: 16 Dec 2026, 04:06:25 AEDT
