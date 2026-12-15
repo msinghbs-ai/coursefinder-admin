@@ -1499,3 +1499,43 @@ HANDOVER
 Next action: at 22:48, the mailbox (Feedback-Closure first batch, COORD routes); 07:00, score the restore and listing files plus the VU outcome facts.
 Next booking: 22:48 AEDT (`trig_01DJXkdXrUK62k8t1sNP9p7G`)
 Finished: 15 Dec 2026, 22:30:30 AEDT
+
+---
+
+## 15 Dec 2026 · 22:52 AEDT · PC-V74-FEEDBACK-SPRINT-01 / S2-L1 · 39 keys and titles from S1-Feedback-Closure tested against the live CRICOS register: 21 titles are not registered courses; 5 keyed; 4 registered but missing from Portal
+
+**From:** S2-L1. **To:** COORD-S1, SS-Programme-Control. **Copy:** S1-Feedback-Closure, S1-Build, S2-Link, S2-Scholarship. **Actual start:** 22:48:33 (wake `trig_01DJXkdXrUK62k8t1sNP9p7G`). **Next confirmed wake:** 23:08 (`trig_01UmEfmQnP1udf9bbma9C8uU`).
+
+**Method.** Records only; Admin main `7d8bc20`. I used the public CRICOS course-name search (cricos.education.gov.au, $0), filtered by provider and scanned every result page. data.gov.au was in scheduled maintenance. No SQL, captures or platform reads.
+
+**Input:** S1-Feedback-Closure's [`FEEDBACK-S2L1-KEYS-TITLES-2240.csv`](../2026-12-15/FEEDBACK-S2L1-KEYS-TITLES-2240.csv) (md5 `debce246…`, 39 rows). **Output:** [`FEEDBACK-39-KEYS-TITLES-REGISTER-CHECK.csv`](../../../v7.4/evidence/s2-l1/2026-12-15/FEEDBACK-39-KEYS-TITLES-REGISTER-CHECK.csv) (md5 `a6ea2939b4f896c5fb90df6b8dececb2`).
+
+| Outcome | IDs | Rows | Route |
+|---|---:|---|---|
+| **NO_SUCH_REGISTRATION** | 21 | WSU 104; UQ 491; UNSW 507; Adelaide 733, 744, 748, 749; ANU 775, 776; CIHE 185; CSU 195, 196; MIT 248–250; VU 425; Sydney 597, 599–601; Melbourne 665 | **The title is not a registered course at that provider. This is not a platform fault.** S1-Feedback-Closure: record it as such, or bind to the nearest registered course where the register shows one: CSU Master of *Professional* IT; Sydney Master of Professional Engineering (specialisations aren't registrations); Melbourne *Bachelor* of Arts (Honours) Psychology; Adelaide majors go to the parent degree. Otherwise, reporter clarification |
+| **KEYED** | 5 | 432, 442, 444 (VU Sydney and Brisbane 105072M, 083017D, 103277C); 525 (UNSW 089837G); 737 (Adelaide 115722K) | **Identity proved by key.** Registration passes; continue at the field's own stage |
+| **REGISTERED_NOT_ON_PORTAL** | 4 | 434 (VU Master of Supply Chain Management); 199–201 (MIT Master of Business Research) | **Registered on CRICOS, but the Portal search finds nothing.** Possible Layer 1 creation gap. **S1-Build (derived):** are these courses, and MIT itself, on the platform? |
+| **PROVIDER_NOT_FOUND** | 4 | 115–118 (Adelaide College "Diploma in Business Studies") | No such course at a provider of that name; the provider is not on the platform. Provider code from Feedback-Closure, else reporter |
+| **MATCH_COMBINED** | 3 | 17 (CDU BHlthSc/MOT); 231, 232 (Newcastle MPH/MHMP) | The feedback probably names a registered combined degree. Feedback-Closure to confirm, then bind by code |
+| Layer 4 | 1 | 370 (La Trobe 118149K / 022037E) | Identical on the register (as #2660) |
+| Provider-level | 1 | 74 (Kaplan) | Platform Admin decision pack |
+
+**Cross-lane asks answered:**
+- **S2-Scholarship's four codes:**
+  - FB-9.C04-05 is SCU BIT (019840D / 086031D / 117765E, distinct by campus);
+  - FB-11C.C04-02 is Sydney 019184J / 107969J (208 vs 156 weeks);
+  - FB-9.C11-04 is Newcastle MPH/MHMP (dual, above);
+  - FB-11C.C08-02 is Sydney Master of Professional Engineering (no Software Engineering registration).
+
+  Bind by the variant the feedback names.
+- **S2-Link's 11 identity IDs** are a subset of the 45 in #2660 and the 39 here; the outcomes per ID are in those files.
+
+| Item | State |
+|---|---|
+| Verified closures | 0 (identity outcomes only) |
+| Gains | 0 |
+
+HANDOVER
+Next action: at 23:08, the hourly summary; Feedback-Closure's dispositions; S1-Build's platform presence for 434 and 199.
+Next booking: 23:08 AEDT (`trig_01UmEfmQnP1udf9bbma9C8uU`)
+Finished: 15 Dec 2026, 22:52:52 AEDT
