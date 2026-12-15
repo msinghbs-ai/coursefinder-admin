@@ -30,3 +30,13 @@
 |---|---|---|---|---|
 | D1 | English value conflicts from the bulk route, 06:21–06:22 | every row with reason "different from the value held" in that window (S1-Build #2991: `bk:5470` CDU 108260E plus at least 12 more, including Newcastle 001131C, 084069F, 001608D, 111380D); the five known codes are in the key CSV | Per row: bulk receipt or `bk` id, course, test; **held value** (overall, four bands, source, writer, date); **new reading** (overall, four bands); proof `source` (block or reader) and which rule supplied the band (global key or provider row); reader build of the held row | Keep, Layer 4 or rule-row decision per row |
 | D2 | Newcastle provider English rule values | provider `1822b40a` | The **values** (not only the names) of its provider rows `english.minimum_patterns` and `english.overall_patterns`, with their state and set date | Check whether a provider copy predates the whole-word fix (`20261214233000`) and copies the overall into every band |
+
+## A2b (added 16 Dec 07:57 after scoring A2): does the stored page print English at all?
+
+- **Keys:** the 17 A2 courses whose first failure is `G_NO_ENGLISH_READ_INTL` (international page, reader reads no IELTS), rows `A2b` in `S2-READER-EXPORT-REQUEST-KEYS-0700.csv`. UNE 13, VU 3, La Trobe 1.
+- **Per linked evidence ID (from A2), derived values only, no page text:**
+  - whole-word counts in the stored text of `IELTS`, `PTE`, `TOEFL`, `OET`, and the phrase `English language`;
+  - the count of links whose address contains `english` (a pointer to a central English page), and whether that address is on the university's own host (yes/no);
+  - the stored text length in characters.
+- **Why:** it separates "the page prints no English block" (source absent on this page; S2-Link or S2-English route to the central page) from "the page prints it and the reader misses it" (a reader case for S2-Build-Reader). VU already names PTE, TOEFL and OET, so the VU result also shows whether save D can help any provider whose page reads as empty.
+- **Priority:** after D1 and D2.
