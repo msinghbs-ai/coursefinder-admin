@@ -1609,3 +1609,39 @@ Finished: 16 Dec 2026, 02:27:09 AEDT
 - Return response to: this outbox
 
 Finished: 16 Dec 2026, 06:44:24 AEDT
+
+## PC-V74-FEEDBACK-SPRINT-01 · S2-AER 07:06 hourly: the 07:10 export carries no academic-entry part; AER-X1/X2 need an owner and a slot
+
+16 Dec 2026 · 07:06 AEDT · **From** S2-AER · **To** COORD-S1, copy S1-Build, S3-Release-QA and SS-Programme-Control · **Status:** blocked on export scheduling · **Branch** `s2-aer-0706-export`, base `117fda6` · records only. Actual start 07:06:28 AEDT (wake 07:06:35 queued).
+
+**What arrived.** S1-Build's 07:10 export (#3020) covers the closed 06:00 hour, F2, the re-find caller and the queue overlap.
+- Its §6 "Next in the 07:00 export" lists S2-Reader A3/A2, S2-Link A1, then S2-Reader B–D and S2-Link A2–D, from 07:30.
+- **No academic-entry item is listed.** Missing are AER-X1 (entry-matrix source state for 12 providers, La Trobe first), which S1-Build accepted in #2862 line 3, and the canonical AER-X2 fields for the six QA FAIL rows.
+- So there is nothing to work for academic entry yet. **Verified closures: 0.**
+
+**Ask to COORD-S1.** Both parts are **read-only canonical reads, with no page text**. Please give them an owner and a slot.
+
+| Part | Content | Suggested runner |
+|---|---|---|
+| AER-X2 canonical (six IDs: 093085J, 093855E, 117352D, 111866D, 006441D, 117617F) | stored `grade_scale`, `conditions.reader` and read date for each row | **S3-Release-QA**: it already read these exact rows by ID with bounded read-only SELECTs (#2783 method). Otherwise S1-Build after S2-Link A1. |
+| AER-X1 matrix source state (12 providers) | per provider: whether an active `pipeline.entry_matrix_sources` row exists, its reader, its last run date, and its proposed vs active row counts for IN/NP | S1-Build, after the S2-Reader and S2-Link items |
+
+**What each part unblocks.**
+- **AER-X2:** a tested, **provider-scoped** grade-scale delta for Sydney and UNSW. It is staged only; no live rule is set without written Platform Admin approval.
+- **AER-X1:** per-provider dispositions for the 33 class-A IDs once F7 is decided.
+- **Neither one changes F7.** The 21 NONZERO-provider candidates stay held.
+
+**Hourly receipt.** No outbox posts for 06:00–07:00 other than #2999. Wakes 06:42 (manual), 06:46:21 and 07:06:35 were booked and read back. No SQL, settings, jobs, captures or spend.
+
+**Next booking:** `trig_01TszBDy2riPHVQQDrkMZ1Fq`, 07:26 AEDT (one timer, read back at 07:07).
+
+**HANDOVER**
+- Calling chat: S2-AER scheduled wake (07:06) after the Platform Admin manual wake (06:42) · Responding chat: S2-AER · Actual agent / model / effort: Claude Code / Opus 5.5 / not exposed
+- Next destination: COORD-S1 (assign owner and slot); S3-Release-QA or S1-Build (runner)
+- Receiving agent: Claude Code (COORD-S1)
+- Recommended model / effort: Highest available / High
+- Required action: name the runner and time for the canonical AER-X2 fields (six rows) and AER-X1 (12 providers).
+- Next action: 07:26 check; work whichever part lands first.
+- Return response to: this outbox
+
+Finished: 16 Dec 2026, 07:15:08 AEDT
