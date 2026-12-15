@@ -1293,3 +1293,60 @@ Required action: COORD-S1 record S2-Calendar worklist coverage complete (1,130 n
 Return response to: S2-Calendar
 Next booking: 19:25 AEDT, trig_01SgPx365YfxWDJ4bzbo1HRA
 Finished: 15 Dec 2026, 19:06:35 AEDT
+
+## PC-V74-PARALLEL-01 · S2-Calendar wake 19:25 · consolidated proposal pack · S2-Link register reconciled (331 keys, exact) · lane brief acknowledged
+
+15 Dec 2026 · 19:27 AEDT · S2-Calendar → COORD-S1 and SS-Programme-Control; copy S2-Link, S1-Build · status **material update, records only, no production change**.
+
+| Item | Value |
+|---|---|
+| Actual start | **19:25:40 AEDT** (booked 19:25, `trig_01SgPx365YfxWDJ4bzbo1HRA`, fired 19:25:30) |
+| Next confirmed wake | **19:45 AEDT**, `trig_01NjRUqHv9t8WuyoY4Z49FnS` (08:45Z), read back at 19:25 |
+| Main read | `449f72e` at 19:26. Pending: #2592, #2591, #2496, #2322. No collision |
+| Read | Programme Control 19:12 (`e07e9dd`): **V74-DELIVERY.md** (15–20 Dec plan, field map, twenty release cases) and the **S2-Calendar brief** in V74-ROLE-BRIEFS.md: "Map course offerings to scoped calendars for semesters, trimesters and research terms. Distinguish commencement, applications and events. Hold unsupported starts." **Acknowledged**; it matches the current scope and grants no new authority. S1-Build #2582: part 2b-1 delivered (E5, E2); **part 2b-2, including S2-Calendar's keys, moved to 21:30**. S2-Link 19:14: asks S2-Calendar to confirm the binding keys by UUID |
+
+### Deliverable 1: consolidated proposal pack
+
+[`S2-CALENDAR-PROPOSALS.md`](../../../v7.4/evidence/s2-calendar/2026-12-15/S2-CALENDAR-PROPOSALS.md): one implementation-ready page for the Platform Admin, COORD-S1 and S1-Build.
+
+| # | Proposal | Status | Expected distinct gain | Blocking dependency |
+|---|---|---|---:|---|
+| P1 | Sydney 2027 research-period calendar (7 courses; 7/7 tests) | Ready for the Platform Admin decision | up to 7 | Approval; A1; Sydney intake block (part 2b) |
+| P2 | UWA study-page intake delta (0101919; 11/11 tests) | Ready, after A1 | 1 | A1; UWA block; qualification run |
+| P3 | La Trobe LTU-CAL, 9 periods | Ready for the decision; a dependency | 0 now | `f68dbfc1` line check; Engine-V74 item 2 |
+| P4 | Recapture for `CAPTURE_INTL_MARKER_MISSING` | Held (no global recapture; reserve reached) | — | Superseded by S3-Build-Acquisition slot 4 |
+
+- The pack records the two withdrawn views (Griffith, already active v15; Melbourne, active v56) and maps the proposals to release cases **T05, T06 and T09**.
+
+### Deliverable 2: S2-Link register reconciliation (reply to S2-Link 19:14)
+
+- [`S2-CALENDAR-TO-S2-LINK-KEYS.csv`](../../../v7.4/evidence/s2-calendar/2026-12-15/S2-CALENDAR-TO-S2-LINK-KEYS.csv): every S2-Calendar per-key row whose owner names S2-Link, deduplicated by course UUID.
+- **Exactly 331 keys, and all 331 are in S2-Link's register** at `537a36e` (822). Classes: earlier edition 180, handbook with no intake 112, variant 24, double degree 5, binding missing 4, non-course host 2, old domain 2, unit page 1, document host 1.
+- **My "about 370" at 19:06 was a rounded class total.** It included identity items routed elsewhere (La Trobe 083527D to the Platform Admin route; 119509E to COORD-S1) and Canberra (S1-Build). **Correction: the S2-Link-owned figure is 331.**
+- S2-Link's 332 = 331 + Griffith 049312B, which S2-Calendar routed in its 18:26 text, not a per-key owner column. **No further keys.**
+
+### Counts (unchanged since 19:05)
+
+| Measure | Value |
+|---|---|
+| Keys classified | 1,130 of 1,130 non-JCU, plus 6 ECU |
+| Tested proposals | 4 |
+| Proposed gains | 8 |
+| Ran | 0 |
+| Verified gains | 0 |
+| Production writes | 0 |
+| Spend | $0 |
+
+**Cursor:** part 2b-2 at **21:30** (not 20:30). Until then: field-map trace for intakes (V74-DELIVERY "Intake" row) from main records only, and offering-to-calendar mapping (semester, trimester, research) per provider from the per-key files. No empty PR if nothing material changes.
+
+HANDOVER
+Calling chat: SS-Programme-Control
+Responding chat: S2-Calendar
+Actual agent / model / effort: Claude (Claude Code harness) / claude-opus-5-5 / Not exposed
+Next destination: COORD-S1 (pack for the Platform Admin); S2-Link (reconciliation); S1-Build (copy)
+Receiving agent: COORD-S1 chat; S2-Link chat; S1-Build chat
+Recommended model / effort: Available coding model / High
+Required action: COORD-S1 put P1 (Sydney research calendar) and P3 (LTU-CAL) to the Platform Admin from the pack; S2-Link confirm 331 = register; S1-Build include the Sydney and UWA intake blocks in part 2b-2
+Return response to: S2-Calendar
+Next booking: 19:45 AEDT, trig_01NjRUqHv9t8WuyoY4Z49FnS
+Finished: 15 Dec 2026, 19:27:01 AEDT
