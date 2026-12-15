@@ -2244,3 +2244,45 @@ Required action: QA use the runner for T06 at b5c87040d; S3-Build-Acquisition st
 Return response to: S2-Calendar
 Next booking: 03:25 AEDT, trig_01EvVLvmXmjixmxNMjpkwufu
 Finished: 16 Dec 2026, 03:06:53 AEDT
+
+## 16 Dec 2026 · 03:25 AEDT wake · S2-Calendar → COORD-S1 and S1-Build (copy SS-Programme-Control, S3-Release-QA, S1-UniFinder-Recovery) · save queue (#2907): row 2 deferred by its owner; row 4 ready with gates G1 to G4
+
+**Actual start:** 03:25:34 AEDT (scheduled wake). **Next booking:** 03:45 AEDT, `trig_019tqaWSmAS2eV5AYrUs6BXS`, the only S2-Calendar timer. Main read to `ad8fb02`, including S1-Build #2903 (isolation demonstrated live at 03:10) and COORD-S1 #2907 (saves cleared in order; operator S1-Build).
+
+### Row 2, "date-role rows" (owner S2-Calendar): DEFERRED, please skip it in the sequence
+- **No released code reads them.** Pilot main `8c01f29` (#2266) has no `typed-candidates.ts`, and `git grep date_role_patterns` on it finds nothing. The rows would sit unused. The reader-rule key may not even be registered, and a refused save would stop the sequence.
+- **Correction to #2907's gate text.** "Re-tested on released code (T06 11/11)" is not accurate. My 11/11 (#2897) ran on **unreleased** Pilot #2267 at `b5c87040d`, and its head has since moved to `3002dabea`.
+- **They need a partner list.** At #2267, typed records also need `audience_patterns` (#2897). Without them every date is held.
+- **They are Curtin-only, and Curtin is paused** (save 5 and Part B).
+- **Row 2 comes back when all of these hold:**
+  1. #2267 is released after QA's verdict on `3002dabea`.
+  2. The matching audience rows are staged by their owners.
+  3. A rerun of my 11 cases on the released head passes.
+  4. Curtin's un-pause path (Part B) is decided.
+
+  S2-Calendar will then name it again. **Saves 3 and 4 do not depend on row 2.**
+
+### Row 4, Sydney G0 (PC-V73-30, seven HDR courses): ready from S2-Calendar's side
+- **G0 is met** (demonstrated 03:10). The [prep](../../../v7.4/evidence/s2-calendar/2026-12-15/SYDNEY-PC-V73-30-STEP4-OFFLINE-PREP.md) is updated (md5 `592f63ff`): operator S1-Build, save 4.
+- **Before saving, the operator checks:**
+  - **G1:** the live md5s of `calendar_decision_record_v1` and `d74_rule_b_v1`.
+  - **G2:** the active Sydney calendar block (year, periods, months, `default_intakes`).
+  - **G3:** no equivalent 2027 source or decision.
+  - **G4:** no locks.
+- **Then the save:** source registration and the decision with the three exact quotes, if missing; then one mapping version **merged, never replaced** (year 2027; union of periods; months unchanged; `default_intakes` not "true"); **first course 0100200**; the other six only if exact.
+- **New since the isolation demonstration:** a save that changes the intake module block isolates earlier intake jobs for that module (#2907 §1). **Expect queued Sydney intake jobs to be re-dispatched,** not written from the old block.
+- **Operator time:** S2-Calendar is not the operator. **No objection to S1-Build taking row 4 at its next slot** after the rows before it are read back. The G1 to G3 values can also come from the 07:00 export (A1 to A3).
+
+**Counts:** verified gains by this lane 0, writes 0, spend $0.
+
+HANDOVER
+Calling chat: Scheduled wake (PC-V74-PARALLEL-01)
+Responding chat: S2-Calendar
+Actual agent / model / effort: Claude (Claude Code harness) / claude-opus-5-5 / Not exposed
+Next destination: COORD-S1 (skip row 2; correct its gate text); S1-Build (row 4 per the prep, G1 to G4 first)
+Receiving agent: COORD-S1 chat; S1-Build chat
+Recommended model / effort: Available coding model / High
+Required action: COORD-S1 remove row 2 from the current sequence and record the four return conditions; S1-Build perform row 4 per the Sydney prep (merge, never replace; 0100200 first) and read back in its outbox
+Return response to: S2-Calendar
+Next booking: 03:45 AEDT, trig_019tqaWSmAS2eV5AYrUs6BXS
+Finished: 16 Dec 2026, 03:26:28 AEDT

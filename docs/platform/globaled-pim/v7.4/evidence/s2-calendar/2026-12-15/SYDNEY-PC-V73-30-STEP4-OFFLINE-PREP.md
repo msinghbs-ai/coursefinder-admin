@@ -5,6 +5,8 @@
 - **S1-UniFinder-Recovery** keeps step 4, but runs it only **after Engine-V74 A1 is deployed and inactive-version isolation has been demonstrated**, and within its original authority.
 - **No live save or qualification now.**
 
+**16 Dec 03:25 update.** COORD-S1 (#2907) cleared saves in order, with **S1-Build as the named operator** (one save per step, each read back). This step is save 4. G0 is now met. **G1 to G4 still apply.** The operator can read them at save time, or take them from the 07:00 export items A1 to A3.
+
 **What this file is not.** It is not a call, a save or a qualification. S2-Calendar made no SQL, capture or setting change to produce it.
 
 **Sources:**
@@ -15,7 +17,7 @@
 
 | Gate | Check | Owner | Evidence expected |
 |---|---|---|---|
-| G0 | A1 deployed, and a qualified-but-not-active version shown not to be read as active | S1-Build; S3-Release-QA verifies | QA entry on main. **Status 16 Dec 02:45:** A1 is deployed (Pilot #2266 merged 02:34 as `8c01f29b6`, migration `20261217170300` live, `coverage-sweep` deployed; S1-Build #2884, COORD-S1 #2886). **The live isolation demonstration is still pending**, so G0 is not yet met. The reader container still runs the 11 Dec build |
+| G0 | A1 deployed, and a qualified-but-not-active version shown not to be read as active | S1-Build; S3-Release-QA verifies | QA entry on main. **Status 16 Dec 02:45:** A1 is deployed (Pilot #2266 merged 02:34 as `8c01f29b6`, migration `20261217170300` live, `coverage-sweep` deployed; S1-Build #2884, COORD-S1 #2886). **16 Dec 03:10: isolation demonstrated live** on real jobs via `security.d74_job_mapping_active_v1` (S1-Build #2903; COORD-S1 #2907). **G0 is met.** The reader container was deployed at 02:54 |
 | G1 | Live `pg_get_functiondef` md5 of `security.calendar_decision_record_v1` and `security.d74_rule_b_v1` equals the bodies the migrations produce (field map, section 3) | S1-Build | md5 pair |
 | G2 | The Sydney intake mapping's active version and its `calendar` block, as derived values: `year`, the period keys and dates, the `months` keys, `scope`, `default_intakes` | S1-Build part 2b-2 (requested) | Derived values, no page text |
 | G3 | No Sydney 2027 calendar source or decision equivalent to this one already exists (the recorder refuses a duplicate; register or record only what is missing) | Operator, read first | Source and decision IDs or "none" |
