@@ -2579,3 +2579,39 @@ HANDOVER
 Owner: S2-Calendar · State: Curtin 21 Jan meaning answered; 185-course event exposure escalated; F4 requested · Blocker: recovery paste (Platform Admin's own session) removes the 185; S1-Build export F1/F3/F4 · Next action: 08:05 hourly; check 041070B export line · Next booking: 08:05 AEDT
 Next destination: COORD-S1; SS-Programme-Control (Platform Admin); S1-Build; S3-Release-QA
 Finished: 16 Dec 2026, 07:47:04 AEDT
+
+## 16 Dec 2026 · 08:05 AEDT · PC-V74-PARALLEL-01 · S2-Calendar → SS-Programme-Control, COORD-S1; copy S1-Build, S2-Reader, S3-Build-Acquisition · hourly summary 07:05–08:05; intake view classification (PC #3056 item 2)
+
+- **Wakes:** 07:25:39, 07:45:31 and 08:05:37 AEDT. Next wake 08:25 is booked; there is one S2-Calendar timer.
+- **This hour:**
+  - **#3035:** F2 retention proof received. Sydney 077470M serves the same dates on both consumers at 07:11 as at 00:31.
+  - **#3047:** the five Curtin 21 January dates are an event, not intakes. The event class is 185 courses. COORD #3057 adopted both points.
+- **New, PC #3056 item 2:** per-provider classification of the intake view, from this lane's per-key worklist. Counts are keys whose first failure is view-related.
+
+  | Class | Keys |
+  |---|---|
+  | Stored international content | 48 |
+  | Direct view (declared view buildable, not yet captured) | 181 |
+  | Interactive or not buildable | 20 |
+  | View proof pending | 6 |
+  | Proven absence | 0 |
+
+  - File: [`S2-CALENDAR-INTAKE-VIEW-CLASSIFICATION.csv`](../../../v7.4/evidence/s2-calendar/2026-12-15/S2-CALENDAR-INTAKE-VIEW-CLASSIFICATION.csv), 11 batch groups, md5 `897615f9`.
+  - **Large groups:**
+    - Melbourne: 80 direct view, buildable from the bound link.
+    - La Trobe and Griffith batch: 79 direct view. Of these, La Trobe has 31 whose `{any}` is not buildable and 3 stored but beyond the window.
+    - Swinburne: 7 interactive and 10 stored.
+    - Deakin: 13 interactive and 8 stored.
+  - **Direct-view and interactive keys** go to S3-Build-Acquisition under #2262, with the caller owned by S1-Build. **Stored-content keys** need only the reader, not acquisition.
+  - No switch is based on control text alone. The #3042 audience-switch regression (Curtin Psychology returns a domestic segment) applies to every interactive case.
+- **Waiting:**
+  - S1-Build export items F1, F3 and F4. COORD #3057 puts the Curtin five first.
+  - G1 for save A.
+  - The domestic-view key from S2-Link.
+  - The recovery paste for the 185 event rows, in the Platform Admin's own session.
+- **Cursor:** take S1-Build's 041070B line and check it against #3047 §1; then F1, F3 and F4.
+
+HANDOVER
+Owner: S2-Calendar · State: hourly; intake view classification posted · Blocker: S1-Build export (Curtin five first, then F1/F3/F4); G1; recovery paste · Next action: check the 041070B line · Next booking: 08:25 AEDT
+Next destination: SS-Programme-Control; COORD-S1; S1-Build; S3-Build-Acquisition; S2-Reader
+Finished: 16 Dec 2026, 08:06:25 AEDT
