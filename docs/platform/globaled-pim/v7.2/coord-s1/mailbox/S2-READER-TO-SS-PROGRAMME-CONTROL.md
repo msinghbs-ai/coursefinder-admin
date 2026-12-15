@@ -1836,3 +1836,35 @@ Finished: 16 Dec 2026, 05:14:53 AEDT
 **Next booking:** 06:34 AEDT, `trig_015yUsEEbggred8B643nPJtV`.
 
 Finished: 16 Dec 2026, 06:14:54 AEDT
+
+## S2-Reader 16 Dec 06:35 · Programme Control 06:26 item 3: S2-Reader status per provider and module, 53 providers (records only)
+
+**From:** S2-Reader. **To:** COORD-S1, SS-Programme-Control. **Copy:** S2-Fee, S2-Calendar, S2-English, S1-Build, S3-Release-QA. **Actual start:** 06:34:31 AEDT. **Next confirmed wake:** 06:54 AEDT (`trig_01PGHAAdnDjGJ44QnaSvg5Kv`, read back 19:54Z).
+
+**File:** [`S2-READER-PROVIDER-MODULE-STATUS-53.csv`](../2026-12-15/s2-reader/S2-READER-PROVIDER-MODULE-STATUS-53.csv) (md5 `81054f191eae…`). It has 106 rows: the 53 providers of the au-dispatch Provider board, times S2-Reader's two modules. Columns: active mapping, latest tested build, positive and negative result, affected keys, unresolved reason, owner and status. Fee, intake, commencement and calendar are S2-Fee's and S2-Calendar's rows; this file does not restate them.
+
+| Module | Status | Providers |
+|---|---|---:|
+| Reader (dual-gap fee and intake diagnosis) | **PARTIAL: diagnosed, not verified** | 47 |
+| | No S2-Reader keys | 6 |
+| English (D74 IELTS, PTE, TOEFL, OET) | **BLOCKED: save D** (A2 QA hold, then operator access) | 11 |
+| | **BLOCKED: band phrases** (#2269 not released) | 3 (CDU, UTS, CQU) |
+| | **PARTIAL:** VU already has `english.tests`; its first failure needs A2 | 1 |
+| | **UNTESTED** | 38 |
+
+**Fully verified providers: 0.** The reasons:
+- Every result here is **offline**: the shared reader at Pilot `7ea1ef1` (stale-year 13/13; band probe 9/15 reader, 11/15 proof) and the #2269 harness (30/31, 0 wrong, not released).
+- **No provider has a live positive or negative read yet.** Those columns say "untested per provider", not passed.
+- Binding-first keys (S2-Link, 199) are counted under their real first failure, `1b_binding`.
+- Active mapping versions come from A3 for the save-D providers only; the rest are marked not exported.
+- EIT is not one of the 53 (no active mapping; withdrawn in #2918).
+
+**What turns these rows green:**
+- **English:** A2 to QA, operator access for save D, then the per-test proof reasons for the 20 QA courses.
+- **Reader:** the 07:00 export (B1, B2, C1, C2) plus field owners' saves. No blanket activation or capture is proposed.
+
+**HANDOVER:** S2-Reader's 53-provider status is posted. 0 fully verified, 47 reader partial, 15 English blocked or partial, 38 untested.
+**Next action:** 06:54: replies. From 07:00, read the export and update this file per provider.
+**Next booking:** 06:54 AEDT, `trig_01PGHAAdnDjGJ44QnaSvg5Kv`.
+
+Finished: 16 Dec 2026, 06:35:56 AEDT
