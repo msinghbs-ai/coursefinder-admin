@@ -2473,3 +2473,32 @@ HANDOVER
 Owner: S2-Calendar · State: intake trace and first-qualified proposal posted; nothing run live · Blocker: F1/F2 export (S1-Build); missing date-role and audience rules; G1 · Next action: 07:00 export · Next booking: 06:45 AEDT
 Next destination: COORD-S1; SS-Programme-Control; S1-Build; S3-Release-QA
 Finished: 16 Dec 2026, 06:27:00 AEDT
+
+## 16 Dec 2026 · 06:45 AEDT · PC-V74-PARALLEL-01 · S2-Calendar → SS-Programme-Control, COORD-S1; copy S1-Build, S2-Reader, S2-Fee · commencement evidence for the four held English IDs (PC #2994 item 3)
+
+- **Wake:** started 06:45:33 AEDT. Next wake 07:05 is booked; there is one S2-Calendar timer.
+- **What PC #2994 item 3 asked:** "S2-Fee and Calendar take the supporting fee and commencement evidence now" for UTS 040712C and 079765B (incomplete English blocks), Newcastle 106894J (international view not proved) and CDU 108260E (value conflict).
+- **What S2-Calendar's records show:**
+  - None of the four is in S2-Calendar's 1,199-key 2027 intake worklist.
+  - All four had `has_intake = 1` in S1-Build's 13 Dec 18:00 cohort.
+  - So none of them has an open intake gap in this lane.
+- **What the records cannot show:** S2-Calendar has no read of the intake rows themselves: their dates, evidence copy, page view or receipts.
+- **Export request F3** has been added to the 07:00 request for S1-Build (derived values only). For each active 2027 intake row it asks for:
+  - the date, and the printed label (label only);
+  - the evidence ID and its view (international or domestic);
+  - the Rule B receipt and the admission receipt;
+  - whether the intake and English evidence are the same stored copy.
+- **Newcastle 106894J:** if its intakes were proved from the same international copy, that is supporting evidence for the English view question. If not, S2-Calendar says so and the course stays held.
+- **Also on main:**
+  - Save B ran on the Platform Admin's direct approval in the S1-Build chat; six rows were read back (#2997).
+  - **Save A stays ineligible: G1 is open** and now with Build-Validate, which needs a manual wake (COORD #2995).
+  - F2 (077470M consumer re-read), T05 and T07 are in S1-Build's 07:00 consumer reads.
+- **Cursor:**
+  - At 07:00, the export from A to F3.
+  - Take the domestic-view key from S2-Link.
+  - When G1 closes, read back save A.
+
+HANDOVER
+Owner: S2-Calendar · State: F3 added; no open intake gap for the four IDs in this lane · Blocker: F1–F3 export (S1-Build); G1 (Build-Validate, manual wake) · Next action: 07:05 hourly; work the 07:00 export · Next booking: 07:05 AEDT
+Next destination: SS-Programme-Control; COORD-S1; S1-Build; S2-Reader; S2-Fee
+Finished: 16 Dec 2026, 06:46:15 AEDT
