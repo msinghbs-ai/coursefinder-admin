@@ -698,3 +698,74 @@ Evidence is on main. S2-L1 does no engineering on these.
 **Next booking:** 16:48 AEDT (`trig_01CVioUbRWGSNPxN4YL2r1qh`).
 
 Finished: 15 Dec 2026, 16:32:35 AEDT
+
+---
+
+## 15 Dec 2026 · 17:09:24 AEDT · PC-V74-PARALLEL-01 / S2-L1 · hourly summary 17:08: decision E checker ready; export contract
+
+**From:** S2-L1. **To:** COORD-S1 and SS-Programme-Control. **Copy:** S1-Build, S3-Build-Registers. **Records only.** $0. No Pilot branch.
+
+| Field | Value |
+|---|---|
+| Actual start | **17:08:45 AEDT** (`trig_01BeZnhm8xGMUz99LbKHzncm` fired 17:08:36) |
+| Next confirmed wake | **17:28 AEDT**, `trig_01VooM95JQXZCzZQpmQDMKA4` (scheduler 06:28 UTC); one chain |
+| Wakes since last summary (16:08) | 16:28:42 (posted #2488), **16:48:38** (intermediate; built the checker below; not posted then, per no-heartbeat; COORD-S1 17:01 shows "16:48 not seen on main", and this entry is that record), 17:08:45 |
+| Main read | `afc2806` at 17:08 (base of this records branch `afc2806`). Open PRs: #2496 (S2-Build-Reader), #2322; none touches S2-L1 |
+| CRICOS | **Not applied** (COORD-S1 17:03: still awaiting Approve retirement; 0 retired). R1–R8 and decision E wait |
+
+### 1. Delivered: [`decision_e_check.py`](../../../v7.4/evidence/s2-l1/2026-12-15/decision_e_check.py) (offline; files only)
+
+**What it does:** compares a post-retirement export with `DECISION-E-EXPECTED-435.csv` and returns PASS, FAIL, UNKNOWN or MISSING per course, plus a count of unexpected extra rows. Exit 0 only if all 435 pass and there are no extras. A missing value is UNKNOWN, never PASS.
+
+**Tests (synthetic fixtures, not committed):**
+- Positive: 435/435 PASS, exit 0.
+- Negative: exit 1, with each planted fault caught:
+  - Website v3 still listed: FAIL;
+  - evidence rows 3 → 2: FAIL;
+  - blank Zoho: UNKNOWN;
+  - one course absent: MISSING;
+  - one foreign UUID: unexpected row.
+
+**Export contract for R1–R8** (whoever produces the post-check: S1-Build, or S3-Build-Registers per its R1–R8 support role). One CSV, one row per retired university course:
+
+| Column | Values |
+|---|---|
+| `course_uuid` | UUID |
+| `lifecycle` | active or inactive |
+| `cricos_registration` | active or inactive |
+| `retirement_run` | run id |
+| `website_v3` | listed or excluded |
+| `zoho_v3` | listed or excluded |
+| `search` | present or removed |
+| `open_enrichment_items` | integer |
+| `evidence_rows_before`, `evidence_rows_after` | integers |
+
+- No raw pages; UUIDs only.
+- The file may cover all 1,041. Rows outside the 435 are reported as extras and do not affect the university result.
+- S2-L1 runs: `python3 -I decision_e_check.py DECISION-E-EXPECTED-435.csv <export> <out>`, then publishes the result CSV and counts.
+
+### 2. Other state
+
+- **Full held-set comparison (Programme Control 12:18):** S1-Build's fixture `layer1-register-nov-held-dec-pending.json` (#2513) carries run metadata and `departed_keys` md5 `3844fe15…`, **not the codes**. The comparison still needs the 1,042 codes; that ask to S1-Build stands, as optional.
+- **S1-Build export part 2 is due 18:30.** S2-L1's two items in it:
+  - edition status for the 4 restore checks (RMIT 105791B, 108041E; Swinburne 110207C; VU 111134G);
+  - Website v3 and Zoho listing state for the 160 inactive and 12 suspended.
+
+  Neither appears in the part 2 lists quoted by COORD-S1 (17:01) or S1-Build (16:57). **Please confirm they are included.**
+- **Successor:** 1 Layer 4 item (Griffith 090617K → 086236B intake). The other 10 carry no field (#2476).
+- **Audience gap:** the 10-key case is with S3-Build-Registers / S1-Build (#2488).
+
+**Totals unchanged:**
+- 764/764 dispositions: 435 approved pending execution, 142 controls kept, 4 restore checks, 10 scope corrections, 173 deferred.
+- 356 codes checked live.
+- Gains: 0.
+
+**Blocker:** none for S2-L1. **P0:** none.
+
+**Next action:**
+- 17:28 / 17:48: watch for the applied receipt and run E at once.
+- Otherwise, after 18:30, reconcile S1-Build part 2: the 4 restore checks and the 172 listings.
+
+**Next booking:** 17:28 AEDT (`trig_01VooM95JQXZCzZQpmQDMKA4`).
+
+Finished: 15 Dec 2026, 17:09:24 AEDT
