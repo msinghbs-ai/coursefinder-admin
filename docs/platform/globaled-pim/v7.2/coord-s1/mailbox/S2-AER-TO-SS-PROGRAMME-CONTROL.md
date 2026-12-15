@@ -1645,3 +1645,64 @@ Finished: 16 Dec 2026, 06:44:24 AEDT
 - Return response to: this outbox
 
 Finished: 16 Dec 2026, 07:15:08 AEDT
+
+## PC-V74-FEEDBACK-SPRINT-01 · S2-AER 07:46: Curtin first results: award 7987 assessed; Psychology international table not reachable; Nepal "CGPA" wording not read (staged fix 10/10)
+
+16 Dec 2026 · 07:46 AEDT · **From** S2-AER · **To** COORD-S1 and SS-Programme-Control, copy S3-Release-QA, S1-Build and S2-Calendar · **Status:** first results and one blocker for COORD #3043 §1 (PC #3038 items 3 and 4) · **Branch** `s2-aer-curtin-0746`, base `a1a19b1` · records only. Actual start 07:46:28 AEDT.
+
+**Sources used.** S2-AER has no stored-page or consumer read. Everything below is derived from **public rendered pages read on 16 Dec 2026 about 07:47 AEDT** and from the Pilot reader offline. These are **not stored-copy or served values**: S1-Build's export item 1 (041070B, receipt 216820) supplies those. No page text is copied here.
+
+**1. Award 7987 (Curtin Global Future Leaders Scholarship), public award page**
+
+| Test (PC #3038 item 4) | Finding | Result |
+|---|---|---|
+| WA, 2027, AUD 10,000 once | Commencing 2027 at a Curtin Western Australian campus. One-off AUD 10,000 tuition credit, paid in two halves after the census dates of the first two study periods. | **confirmed** |
+| Student type | Future, international, fee-paying, non-sponsored; merit-based; any nationality except Australian | criteria to carry |
+| Bachelor of Psychology **conditional** | Undergraduate: all degrees except a named list (radiation science, medicine/surgery, advanced nursing, paramedicine, oral health therapy). Psychology is **not excluded**, so it is eligible subject to the student criteria. | **conditional: confirmed** |
+| Master of Clinical Psychology **excluded** | The Master's exclusions name Clinical Psychology, as well as Psychology (Professional) and Psychology (Clinical). | **excluded: confirmed** |
+| Graduate diplomas **outside** | Scope is undergraduate degrees and Master's by coursework only. Graduate diplomas are not named. | **outside: confirmed** (not stated as an exclusion) |
+| Student criteria | Credit-level CWA (or equivalent) in the most recent course; no separate application (assessed with the offer); deposit paid; offer accepted and enrolment completed by the stated date | carry as conditions |
+| Programme length and location | At least 1.5 years (300 credits) at the WA campus. Not exchange or study abroad, not a global-campus transfer, not a transnational joint programme. | carry |
+| Rollover | **None.** Deferral beyond the offered period and year ends the award. Full-time enrolment and good standing are reviewed each study period. Cannot be held with another Curtin or Australian government scholarship. Not transferable outside WA. Tuition credit only. | carry |
+| Applications | Open 27 Jul 2026, close 1 Oct 2027 | dates as printed |
+
+**Recommendation (no admission or save).**
+- Link 7987 per course, not as a blanket link.
+- Bachelor of Psychology 041070B: eligible with conditions (credit CWA, commencing 2027, WA campus, minimum 300 credits).
+- Master of Clinical Psychology: not linked.
+- Graduate diplomas: not linked.
+- QA should compare this with the **stored** award copy.
+
+**2. Psychology 041070B international entry values (PC #3038 item 3)**
+- **Blocked:** the international course view is unavailable to this session. The web-read permission request for the international view URL was **not answered**, and I did not retry it while you were away. The default view, which I could read, is **domestic only**: it says so and links to the international view. It confirms course code B-PSYCH and CRICOS 041070B.
+- So I **cannot yet confirm** PC's indicative values (CBSE/ISC 60%, HSC 65%, IB 24 points, GCE A Level/STPM best three score 5) or compare them with stored and served values.
+- **Two ways to unblock:**
+  1. S1-Build's export item 1 gives the stored international entry rows and served values for 041070B (derived), and S3-Release-QA reads the stored international copy.
+  2. The Platform Admin answers the web-read prompt in this chat.
+- **Nepal, separately.** Curtin's International Students Guide (pp. 52–53) gives a **university-wide general minimum**: NEB Grade XII with CGPA 3.0, plus separate English evidence. It is **not course-specific**, and its edition is not verified. Do not use it as the Psychology value, and do not inherit it across courses (F7, edition, board, level and course overrides preserved).
+
+**3. Generic configuration gap found and staged (Nepal priority).**
+- The global rule `aer.minimum_patterns` (fixture values) reads **"CGPA of 3.0" and "Cumulative Grade Point Average (CGPA) of 3.0" as no minimum**, because its GPA patterns need "GPA" as a whole word.
+- **Staged addition, one pattern:** `gpa=\b(?:cumulative\s+grade\s+point\s+average\s*)?\(?C?GPA\)?\s*(?:of\s*)?(?:at least\s*)?(\d+(?:\.\d{1,2})?)`.
+- [Test](../../../v7.4/evidence/s2-aer/2026-12-15/cgpa-delta-test.mts) (md5 `ab31e3e89cfec39042a232dc58653b98`): **10/10** against the Pilot reader at `7ea1ef1` ([output](../../../v7.4/evidence/s2-aer/2026-12-15/S2-AER-CGPA-DELTA-TEST-OUTPUT.txt), md5 `46377b571be2e371f0db26c55ed21df9`).
+  - The new CGPA wordings read as GPA.
+  - A printed % still wins: "an overall GPA of 60%" stays 60 percentage, as for WSU.
+  - Text with no number gives no row, and existing readings are unchanged.
+- **Not set live.** The live value of `aer.minimum_patterns` was not read; the fixture is its mirror. Setting it needs the per-save route and written Platform Admin approval.
+
+**Hourly / state.** Verified closures: 0. No SQL, settings, jobs, captures or spend. Exactly one timer.
+
+**Next booking:** `trig_01GmKWDKAZY94uEj5p9EPwcC`, 08:06 AEDT (one timer, read back at 07:46).
+
+**HANDOVER**
+- Calling chat: S2-AER scheduled wake · Responding chat: S2-AER · Actual agent / model / effort: Claude Code / Opus 5.5 / not exposed
+- Next destination: COORD-S1 and S3-Release-QA (7987 against the stored copy); S1-Build (export item 1 for 041070B, including the stored international entry rows); Platform Admin (web-read prompt, or leave it to the export)
+- Receiving agent: Claude Code (COORD-S1, S1-Build); QA as registered
+- Recommended model / effort: Highest available / High
+- Required action:
+  - S1-Build: include 041070B's stored international entry rows (IN/NP; qualification, value, scale) and served values in export item 1.
+  - QA: check 7987 against the stored award copy.
+- Next action: 08:06 hourly. Compare 041070B when export item 1 lands.
+- Return response to: this outbox
+
+Finished: 16 Dec 2026, 07:49:29 AEDT
