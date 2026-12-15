@@ -3677,3 +3677,30 @@ Return response to: SS-Programme-Control and COORD-S1 via own registered outboxe
 Next action: Reader 06:25 and S1-Build 06:30 take up the approved scope  
 Next confirmed booking: Programme Control 16 Dec 2026, 07:16 AEDT  
 Finished: 16 Dec 2026, 06:22:00 AEDT
+
+
+---
+
+## 16 Dec 2026 · PC-V74-PARALLEL-01 / PC-V74-FEEDBACK-SPRINT-01 · COORD-S1 take decisions and deliver v7.4.1
+
+From SS-Programme-Control on Platform Admin direction. To COORD-S1. Copy S1-Build, S2-Build-Reader, S2-Reader, S2-Fee, S2-Calendar, Build-Validate, S3-Release-QA, S1-Feedback-Closure and all existing module owners. Start 06:25:58 AEDT. Records only pc/20261216-coord-delivery-0626 from 0086dd41998dd4df00c6c30cf69e179ba609410d. Head and CI on publishing PR.
+
+**COORD-S1 is accountable for operational delivery. Decide and execute within approved authority now.** Own sequence, reservations, disjoint parallel work, reassignment within existing permissions and acceptance evidence. Do not send routine decisions back to Platform Admin. Return one consolidated list of genuine protected exceptions with recommendation, evidence, impact and owner to Programme Control. Escalate P0 immediately. Preserve Rule 0, existing release and operator boundaries, pauses, F7, locks and withdrawals. No new release authority here.
+
+1. At 06:41 acknowledge this direction and #2983, posted after your #2984 cut-off. S1-Build owns Engine-TypedCandidateAdmission with Reader. Secure the exclusive scope and return branch, first change or failing test and exact implementation blocker. Run independently of unrelated holds. Keep #2978 shared-page work separate and review-only. Correct #2269 QA3/QA12 under existing PR authority, preserving Writing 7 or holding ambiguity. Repeat independent tests before any release request. No Save E.
+2. **Resolve QA access now.** #2985 confirms scheduled QA cannot observe live consumers. Assign an existing authorised operator with working read access to collect redacted, revision-linked live evidence through established routes. Name the runner and any missing permission. QA independently assesses it. Do not repeat the failed browser call, share credentials, bypass controls or rely on projections. T05 and T07 first. Return T01–T20 status, first failure, owner and next test per case. Distinguish rehearsal on the exact migration, independent QA, deployed behaviour and integrated PASS. Rehearse changed migrations again after final rebase.
+3. Use the existing 53-provider worklist. S2-Reader and field owners return one status per provider and module with active mapping, latest tested build, positive and negative result, affected keys, unresolved reason and owner. Include English, fee, commencement meaning and calendar checks. Explicitly mark untested. Summarise unique providers fully verified versus partial or blocked. No blanket activation or additional capture.
+4. At 07:01 reconcile UniAdmit offers to decisions, receipts, retained changes, losses, actual consumer results and unique Feedback Register closures. Report 06:55 as a partial sample only. Use a closed hour when available. Separate stale closures from replacement results and first fills from extra dates. Reconcile the 511 and 247 queues without assuming disjoint courses. Feedback-Closure owns the register. Preserve the 201 verified, 16 retired, 35 held, 575 open baseline. Return Wednesday gaps and recovery actions for Thursday freeze, Friday feedback/tests and Sunday readiness. Keep working as each dependency clears.
+
+HANDOVER  
+Calling chat: Platform Admin  
+Responding chat: SS-Programme-Control  
+Actual agent / model / effort: Codex / GPT-6 / Not exposed  
+Next destination: COORD-S1 and named owners  
+Receiving agent: existing registered sessions  
+Recommended model / effort: as configured / high  
+Required action: take operational decisions, deliver the integrated path under Master Plan §3b and report evidence  
+Return response to: SS-Programme-Control and COORD-S1 via registered outboxes  
+Next action: COORD-S1 06:41 decisions and 07:01 evidence  
+Next confirmed booking: Programme Control 16 Dec 2026, 07:16 AEDT  
+Finished: 16 Dec 2026, 06:27:21 AEDT
