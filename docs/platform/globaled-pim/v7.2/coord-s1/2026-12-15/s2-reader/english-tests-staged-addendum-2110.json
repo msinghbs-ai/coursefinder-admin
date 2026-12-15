@@ -1,0 +1,55 @@
+{
+  "status": "STAGED IN GITHUB ONLY: addendum to english-tests-staged.json for providers first routed to S2-Reader in the 21:10 frozen routing (PC-V74-FEEDBACK-SPRINT-01). Same rule, same base check, same hold (COORD-S1 21:41: operator S1-Build; slot 1 isolation, band-phrase decision, QA acceptance).",
+  "rule": {
+    "field": "english",
+    "rule_key": "tests",
+    "scope": "provider"
+  },
+  "providers": [
+    {
+      "provider": "Engineering Institute of Technology",
+      "provider_uuid": "not in GitHub files: resolve from course 0100462",
+      "feedback_rows": 1,
+      "proposed_value": [
+        "IELTS",
+        "PTE"
+      ]
+    },
+    {
+      "provider": "Southern Cross University",
+      "provider_uuid": "f30cd2cd-01fc-458e-a061-b7aa5faa8a00",
+      "feedback_rows": 1,
+      "proposed_value": [
+        "IELTS",
+        "PTE"
+      ]
+    },
+    {
+      "provider": "UNSW Sydney",
+      "provider_uuid": "22657140-1cb0-4fa7-91df-90518ea8b35b",
+      "feedback_rows": 1,
+      "proposed_value": [
+        "IELTS",
+        "PTE"
+      ]
+    },
+    {
+      "provider": "University of Newcastle",
+      "provider_uuid": "1822b40a-8b13-44dc-8c37-106ae31bb447",
+      "feedback_rows": 1,
+      "proposed_value": [
+        "IELTS",
+        "PTE"
+      ]
+    },
+    {
+      "provider": "University of Tasmania",
+      "provider_uuid": "719403bc-6957-4d21-af69-2b3b102df578",
+      "feedback_rows": 1,
+      "proposed_value": [
+        "IELTS",
+        "PTE"
+      ]
+    }
+  ]
+}

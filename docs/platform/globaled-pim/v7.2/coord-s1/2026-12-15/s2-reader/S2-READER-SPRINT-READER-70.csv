@@ -1,0 +1,71 @@
+tracking_id,register_row,provider,cricos_code,status,binding_2003,in_s2_reader_96,tests_named_missing,provider_english_tests_staged,route
+FB-11E.C09-01,734,Adelaide University,115921C,Not started,,yes,bands,yes,IELTS bands: band-phrase decision
+FB-11E.C13-02,739,Adelaide University,115722K,Not started,,yes,PTE,yes,english.tests staged
+FB-11E.C18-02,746,Adelaide University,115742F,Not started,,yes,PTE+bands,yes,english.tests staged
+FB-9.C07-03,216,Adelaide University,115904D,In progress,bound,no (new 2110),PTE+bands,yes,english.tests staged
+FB-6.C06-03,112,CQUniversity,084516K,In progress,bound,no (new 2110),bands,no,IELTS bands: band-phrase decision
+FB-7.C02-03,138,Charles Darwin University,003847F,In progress,,yes,bands,no,IELTS bands: band-phrase decision
+FB-7.C11-03,169,Charles Darwin University,075071J,In progress,,yes,bands,no,IELTS bands: band-phrase decision
+FB-9.C14-04,243,Engineering Institute of Technology,0100462,In progress,bound,no (new 2110),PTE,no,english.tests addendum
+FB-10C.C08-02,384,La Trobe University,113570D,Not started,,yes,PTE+TOEFL_IBT,yes,english.tests staged
+FB-10C.C09-01,385,La Trobe University,049585K,Not started,,yes,PTE+TOEFL_IBT+bands,yes,english.tests staged
+FB-10C.C10-02,387,La Trobe University,087774A,Not started,,yes,PTE+TOEFL_IBT+bands,yes,english.tests staged
+FB-10C.C11-03,390,La Trobe University,113899A,Not started,,yes,PTE+TOEFL_IBT+bands,yes,english.tests staged
+FB-10C.C12-01,391,La Trobe University,104801B,Not started,,yes,PTE+TOEFL_IBT,yes,english.tests staged
+FB-10C.C14-02,396,La Trobe University,107440J,Not started,,yes,PTE+TOEFL_IBT+bands,yes,english.tests staged
+FB-7.C09-03,162,La Trobe University,092396B,In progress,,yes,bands,yes,IELTS bands: band-phrase decision
+FB-11D.C33-02,683,Monash University,097256G,Not started,,yes,TOEFL_IBT,yes,english.tests staged
+FB-11D.C35-01,686,Monash University,056414D,Not started,,yes,TOEFL_IBT,yes,english.tests staged
+FB-11D.C36-01,687,Monash University,085120M,Not started,,yes,TOEFL_IBT,yes,english.tests staged
+FB-11D.C39-01,692,Monash University,092251G,Not started,,yes,TOEFL_IBT,yes,english.tests staged
+FB-11D.C45-01,712,Monash University,082509C,Not started,,yes,TOEFL_IBT,yes,english.tests staged
+FB-11D.C46-01,713,Monash University,079265M,Not started,,yes,TOEFL_IBT,yes,english.tests staged
+FB-11D.C47-01,714,Monash University,090746A,Not started,,yes,TOEFL_IBT,yes,english.tests staged
+FB-11D.C49-01,719,Monash University,068373J,Not started,,yes,PTE+TOEFL_IBT,yes,english.tests staged
+FB-10B.C01-02,320,RMIT University,110718B,Not started,,yes,bands,yes,IELTS bands: band-phrase decision
+FB-10B.C03-02,324,RMIT University,114320C,Not started,,yes,bands,yes,IELTS bands: band-phrase decision
+FB-10B.C08-04,342,RMIT University,081540A,Not started,,yes,bands,yes,IELTS bands: band-phrase decision
+FB-10B.C09-01,343,RMIT University,045512D,Not started,,yes,bands,yes,IELTS bands: band-phrase decision
+FB-10B.C10-01,344,RMIT University,079731A,Not started,,yes,bands,yes,IELTS bands: band-phrase decision
+FB-10B.C12-03,349,RMIT University,077516B,Not started,,yes,bands,yes,IELTS bands: band-phrase decision
+FB-10B.C13-04,353,RMIT University,121298D,Not started,,yes,PTE+TOEFL_IBT,yes,english.tests staged
+FB-10B.C15-01,355,RMIT University,079823G,Not started,,yes,bands,yes,IELTS bands: band-phrase decision
+FB-10B.C16-01,356,RMIT University,077513E,Not started,,yes,bands,yes,IELTS bands: band-phrase decision
+FB-9.C19-04,262,Southern Cross University,0101393,In progress,bound,no (new 2110),PTE,no,english.tests addendum
+FB-10E.C01-02,446,Swinburne University of Technology,088381K,Not started,,yes,PTE+TOEFL_IBT+other,yes,english.tests staged
+FB-10E.C02-02,448,Swinburne University of Technology,121174E,Not started,,yes,PTE+TOEFL_IBT+other,yes,english.tests staged
+FB-10E.C03-02,450,Swinburne University of Technology,121175D,Not started,,yes,PTE+TOEFL_IBT+other,yes,english.tests staged
+FB-10E.C05-02,453,Swinburne University of Technology,120881H,Not started,,yes,PTE+TOEFL_IBT+other,yes,english.tests staged
+FB-10E.C06-03,456,Swinburne University of Technology,109148H,Not started,,yes,PTE+TOEFL_IBT+other,yes,english.tests staged
+FB-10E.C07-02,459,Swinburne University of Technology,107337H,Not started,bound,no (new 2110),PTE+TOEFL_IBT+other,yes,english.tests staged
+FB-10E.C08-01,461,Swinburne University of Technology,098495F,Not started,,yes,PTE+TOEFL_IBT+other,yes,english.tests staged
+FB-10E.C09-01,462,Swinburne University of Technology,092700K,Not started,,yes,PTE+TOEFL_IBT+other,yes,english.tests staged
+FB-10E.C10-01,463,Swinburne University of Technology,099117B,Not started,,yes,PTE+TOEFL_IBT+other,yes,english.tests staged
+FB-10E.C11-01,464,Swinburne University of Technology,097335G,Not started,,yes,PTE+TOEFL_IBT+other,yes,english.tests staged
+FB-10E.C12-02,466,Swinburne University of Technology,061755G,Not started,,yes,PTE+TOEFL_IBT+other,yes,english.tests staged
+FB-10E.C13-02,468,Swinburne University of Technology,089748J,Not started,,yes,PTE+TOEFL_IBT+other,yes,english.tests staged
+FB-10E.C14-02,470,Swinburne University of Technology,085866B,Not started,,yes,PTE+TOEFL_IBT+other,yes,english.tests staged
+FB-10E.C15-02,472,Swinburne University of Technology,055216G,Not started,bound,no (new 2110),PTE+TOEFL_IBT+other,yes,english.tests staged
+FB-11D.C24-01,668,The University of Melbourne,058838G,Not started,,yes,PTE+TOEFL_IBT,yes,english.tests staged
+FB-11D.C28-01,674,The University of Melbourne,096378E,Not started,,yes,PTE+TOEFL_IBT,yes,english.tests staged
+FB-11D.C29-02,676,The University of Melbourne,093411M,Not started,,yes,PTE+TOEFL_IBT,yes,english.tests staged
+FB-11D.C30-01,677,The University of Melbourne,076226J,Not started,,yes,PTE+TOEFL_IBT,yes,english.tests staged
+FB-11A.C12-02,488,The University of Queensland,079381G,Not started,,yes,bands,yes,IELTS bands: band-phrase decision
+FB-11A.C13-02,490,The University of Queensland,082611E,Not started,,yes,bands,yes,IELTS bands: band-phrase decision
+FB-11A.C15-02,493,The University of Queensland,089661E,Not started,,yes,bands,yes,IELTS bands: band-phrase decision
+FB-11A.C18-02,497,The University of Queensland,077443C,Not started,,yes,bands,yes,IELTS bands: band-phrase decision
+FB-11A.C20-02,502,The University of Queensland,084722D,Not started,,yes,bands,yes,IELTS bands: band-phrase decision
+FB-11B.C03-01,508,UNSW Sydney,000831E,Not started,bound,no (new 2110),PTE,no,english.tests addendum
+FB-7.C01-04,135,UTS,084268K,Partially implemented,,yes,bands,no,IELTS bands: band-phrase decision
+FB-7.C05-04,148,UTS,084256C,Partially implemented,,yes,bands,no,IELTS bands: band-phrase decision
+FB-9.C06-03,212,University of Newcastle,116623E,In progress,bound,no (new 2110),PTE+bands,no,english.tests addendum
+FB-9.C20-04,267,University of Tasmania,079195J,In progress,bound,no (new 2110),PTE,no,english.tests addendum
+FB-10D.C01-02,402,Victoria University,111080E,Not started,,yes,PTE+TOEFL_IBT+other,yes,english.tests staged
+FB-10D.C02-03,406,Victoria University,117293K,Not started,,yes,PTE+other,yes,english.tests staged
+FB-10D.C03-03,409,Victoria University,096487M,Not started,,yes,PTE+other+bands,yes,english.tests staged
+FB-10D.C04-03,412,Victoria University,103891C,Not started,bound,no (new 2110),PTE+TOEFL_IBT+other,yes,english.tests staged
+FB-10D.C05-03,416,Victoria University,084875J,Not started,,yes,PTE+other+bands,yes,english.tests staged
+FB-10D.C06-03,419,Victoria University,096870D,Not started,,yes,PTE+other,yes,english.tests staged
+FB-6.C04-03,107,Victoria University,092944A,Partially implemented,bound,no (new 2110),PTE+TOEFL_IBT,yes,english.tests staged
+FB-9.C05-03,209,Victoria University,071997F,In progress,bound,no (new 2110),PTE+bands,yes,english.tests staged
+FB-9.C13-03,239,Victoria University,108667D,In progress,bound,no (new 2110),PTE+bands,yes,english.tests staged
