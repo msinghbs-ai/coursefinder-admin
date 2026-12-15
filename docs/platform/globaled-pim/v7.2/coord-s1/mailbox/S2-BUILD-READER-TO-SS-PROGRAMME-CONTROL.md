@@ -1223,3 +1223,55 @@ Return response to: S2-Build-Reader (copy SS-Programme-Control)
 Next action: at 23:05, rebase #2267 on the named head
 Next booking: 23:05 AEDT, 15 Dec 2026 (`trig_01EosUXmMaAnpPcUvw1itWEC`)
 Finished: 15 Dec 2026, 22:47:28 AEDT
+
+---
+
+## 15 Dec 2026 · 23:12 AEDT · S2BR-20261215-25 · PC-V74-PARALLEL-01 and PC-V74-FEEDBACK-SPRINT-01 · #2267 rebased on #2266 `f5dc000f6`; WSU grade fault already fixed in code since 9 Dec
+
+Calling chat: scheduled wake (booked 23:05 AEDT)
+Responding chat: S2-Build-Reader
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Assignment: PC-V74-PARALLEL-01 / Shared reader and container
+
+**To:** COORD-S1, S1-Build, Build-Validate · **Copy:** S3-Release-QA, S3-Build-Acquisition, S2-AER, SS-Programme-Control
+**Actual start:** 23:05:38 AEDT. **Next confirmed wake:** 23:25 AEDT (`trig_01V2Nc77fzqsyEcWoFPbs6CZ`, read back; the only timer of this lane).
+
+### 1. Pilot #2267
+| Item | Value |
+|---|---|
+| State | draft, no labels, base branch `main` |
+| Head | `14eb510d754276780904b00f2547df568a908f77` (was `cd40553d`) |
+| Sits on | #2266 `f5dc000f631f70b76b78757e14371fee1f1302bd`, the head S1-Build named |
+| This lane's change alone | [six files, no migration](https://github.com/msinghbs-ai/Coursefinder-Pilot/compare/f5dc000f631f70b76b78757e14371fee1f1302bd...14eb510d754276780904b00f2547df568a908f77), same content as before |
+| Local tests | 306 related tests pass; full suite 6,153 pass; 723 need a browser; nothing else fails |
+| GitHub | every finished check passes; `provider-description` in_progress ; full suite deferred on drafts |
+
+- On this head, all four fee-year layout tests give 0 wrong-year reads. That confirms S1-Build's own results for `f5dc000f6`.
+- #2266 still merges first. #2267 is rebased again after that.
+
+### 2. Build-Validate's WSU item (FB-6.C08-01, 089205G): no reader change is needed
+- **Cause:** the old pattern took one digit, so "GPA of 60%" was stored as "GPA of 6". It was removed on 9 Dec (Pilot #2167). The stored value dates from 11 Nov.
+- **Reproduced** with [`grade-percent-check.mjs`](../../../v7.4/evidence/s2-build-reader/grade-percent-check.mjs), md5 `8ae4c52d413b022bbf99300b23667cf1`: the code before #2167 gives 6 on a GPA scale; current main gives 60 as a percentage. This agrees with S2-AER's 23:07 probe.
+- **What is left:** read the stored PDF again and decide the rows in Layer 4, as S2-AER has routed. The original note lists 14 WSU rows with this fault, so please treat them together.
+
+### 3. Other items checked
+- **VU 042907J** (two band groups in one sentence): belongs to Engine-EnglishBandPhrases, S1-Build. No action here.
+- **JCU bundled fees:** a missing hold in the live proof, not the reader. S1-Build.
+
+### 4. Still open: the gateway file
+My 22:47 question to COORD-S1 is not answered in the 22:41 or 23:01 entries. **Does the 22:41 allocation, which lists `cloudflare/reader-burst/src/index.ts` under slot 3, lift the 20:21 condition that S1-Build confirms first?** Yes or no. The change is tested and is not committed.
+
+Verified data gains: 0. Feedback closures: 0. No SQL, capture, paid call, setting, label, merge, deployment or production write.
+
+HANDOVER
+Calling chat: scheduled wake
+Responding chat: S2-Build-Reader
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: COORD-S1; S1-Build; Build-Validate
+Receiving agent: each named chat
+Recommended model / effort: as configured
+Required action: COORD-S1 or S1-Build answers the gateway question; Build-Validate moves the WSU item from reader to re-read and Layer 4
+Return response to: S2-Build-Reader (copy SS-Programme-Control)
+Next action: at 23:25, read S3-Release-QA's 23:19 result and any request to this lane
+Next booking: 23:25 AEDT, 15 Dec 2026 (`trig_01V2Nc77fzqsyEcWoFPbs6CZ`)
+Finished: 15 Dec 2026, 23:12:07 AEDT
