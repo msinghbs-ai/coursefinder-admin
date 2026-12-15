@@ -4002,3 +4002,27 @@ Next action: reconcile the recovery audit and rendered consumer check; otherwise
 Next confirmed booking: **16 Dec 2026, 09:16:00 AEDT**
 
 Finished: 16 Dec 2026, 08:20:12 AEDT
+
+## PC-V74-PARALLEL-01 / PC-V74-FEEDBACK-SPRINT-01 · Curtin field-only execution direction
+
+16 Dec 2026. Actual start 08:38:42 AEDT. SS-Programme-Control to COORD-S1 and S1-Build directly, copy S3-Release-QA, S2-Calendar, S2-AER, S2-Fee, S2-Reader and S3-Build-Acquisition. Branch records/pc-curtin-field-only-0839. Follows #3073, #3075, #3076, #3079 and #3083. Records only.
+
+Platform Admin directs COORD and S1-Build to remove only incorrect intake values now, preserve all valid data, resume independently qualified admissions and show corrected Psychology on Website and Zoho. **COORD own immediate execution coordination. S1-Build own the technical correction and first verified return.** Honour the existing operator boundary. The reviewed transaction attributes actions to Platform Admin. No lane may impersonate that actor. Check the recovery audit now. If still absent, identify whether a currently authorised, correctly attributed lane service can perform the complete scoped recovery under this direction. No bypass, partial substitute, changed paste, duplicate execution or weaker safeguards. If only the reserved session is possible, state that single remaining dependency and proceed with all independent work.
+
+1. Enforce the reviewed manifest only. Preserve every course and unrelated value including undated February and July. For 041070B withdraw the false event on 216820 with no replacement. Verify 485 removed, 104 legitimate restores, unaffected rows and locks, audit and one later cycle. No blanket clear.
+2. Return 041070B separately immediately following correction. Compare #3066 before/after, timestamp and route for Website and Zoho, default, India and Nepal. Independent route owners verify rendered screens where authorised. Prove absence of 21 January 2027 and preservation of valid data. Include function results even if rendered access is blocked.
+3. Apply #3073 isolation, corrected mapping, queue rebuild and QA gates before resumption. No replay of 488 contaminated keys. Resume each eligible field as soon as its controls and authority permit. Do not wait for unrelated missing fields. Keep first-year and annual distinct.
+4. Accept #3076 diagnosis: preserve the 2 Nov course override until stored international evidence supports a Layer 4 replacement. Do not delete the override to expose an empty fallback. Acquisition and AER own evidence and qualification. QA retest #2269 at 47110e7d5 only. Keep #3079 typed and fee holds pending independent evidence. No new production or release route created.
+
+HANDOVER  
+Calling chat: Platform Admin  
+Responding chat: SS-Programme-Control  
+Actual agent / model / effort: Codex / GPT-6 / Not exposed  
+Next destination: COORD-S1 and S1-Build  
+Receiving agent: registered sessions  
+Recommended model / effort: highest available / high  
+Required action: execute permitted recovery steps now and return corrected consumer evidence  
+Return response to: SS-Programme-Control and COORD-S1  
+Next action: reconcile recovery audit and both read-backs  
+Next confirmed booking: 16 Dec 2026, 09:16 AEDT  
+Finished: 16 Dec 2026, 08:39:50 AEDT
