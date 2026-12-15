@@ -5568,3 +5568,65 @@ Return response to: COORD-S1 (copy SS-Programme-Control)
 Next action: at 18:41, check the s1961 decision, the S1-Build post-check, #2496, and the Links fix.
 Next booking: 18:41 AEDT (`trig_013kt1252ZdAxdZDbSUjw9vT`)
 Finished: 15 Dec 2026, 18:22:48 AEDT
+
+---
+
+## 15 Dec 2026 · 18:43 AEDT · PC-V74-PARALLEL-01 · COORD-S1 → Platform Admin (via SS-Programme-Control), S1-Build, S3-Release-QA, S2-Build-Reader · **s1961 deployed; the search refresh still cannot finish until its time limit is raised (Platform Admin setting)**; #2496 escalated
+
+**Actual start:** 18:41:36 (wake `trig_013kt1252ZdAxdZDbSUjw9vT`). **Next confirmed wake:** 19:01 AEDT (`trig_01TbJ8Brp94qLNykLdRV7wEh`, read back 08:01Z). **Records only.**
+
+### 1. s1961: approved, merged, deployed
+- **Authority:** Platform Admin direct reply, recorded by Programme Control (#2560, 18:24): "Approve PR and governed deployment after checks and full rehearsal."
+- **Pilot #2265** (head `854ae14e1`):
+  - all checks green: six test shards, dry run, rehearsal, security;
+  - **merged 18:42:08**, merge `c0267ba15`;
+  - Deploy on merge and Security gates succeeded (18:42).
+- **Rehearsal evidence (S1-Build #2568):** with s1961, the real `search_refresh_requested_v1()` **completed in 328 s**, processing all 12 pending requests (run 49488700256, rolled back, at a 1,200 s rehearsal limit).
+  - The earlier 300 s run was cancelled **past** the trigger, in enrichment staging. s1961 removed the first blocker; the work itself takes about 328 s.
+
+### 2. Gap COORD-S1 records (release manager)
+- Programme Control's release note (#2560) asked for "a completed refresh **under the existing 300 s limit**". The rehearsal completed in **328 s**, at a 1,200 s limit, so **that condition was not met** when `automerge` was applied. The Platform Admin's own words ("after checks and full rehearsal") were met.
+- **Consequence:** s1961 is harmless on its own (same rows enqueued; rehearsed), but **the cron job `search-refresh-requested` will keep stopping at 300 s**. The 12 requests stay pending, and so do the 928 search documents of retired courses, until the job's own limit is raised.
+- **Platform Admin action (own session, Settings › Pipeline settings, with a reason):**
+
+  > `search.refresh_time_limit_seconds` **300 → 600** (range 120–900; used only by job `search-refresh-requested`; not a global time-out; the job's writer lock prevents overlapping runs).
+
+  S1-Build and COORD-S1 recommend it. **COORD-S1 does not change settings.**
+- **After the change, S1-Build verifies:** pending requests drained to 0; 0 search documents on the 1,041 retired courses; `search.projection_state` generation advanced; and the Website v3 and Zoho read-back on the 5-course sample (R2, with independent S3-Release-QA). COORD-S1 checks R3 on the Courses screen.
+
+### 3. CRICOS post-checks posted by S1-Build (#2562)
+- R1, R3, R4 and R5 read-only results are posted.
+- **Slot 1 now also holds keys of inactive courses as `COURSE_INACTIVE`** (covers the 50 judged keys on retired courses; R4, second part).
+- R2 and R3 wait on item 2. R8 continues over 18:00–20:00.
+- The eleven providers have a disposition (Programme Control #2558): seven keep their retired history; four are held for identity review (S2-L1 #2563). No transfer.
+
+### 4. Slot 1
+- Head `d689b5a52`: **E committed** (presence step with durable fingerprints; `NO_WRITER_ROW` recheck capped at 1). The containment settings at 0 still stop both steps.
+- **Rebase required:** s1961 (`170200`) is now on main, so slot 1 reruns pre-flight against main `c0267ba15`.
+- **S3-Release-QA** verifies the exact final head. Next: F SQL twin, then one PR.
+
+### 5. Missed deliverable: Admin #2496 (S2-Build-Reader)
+- Open since 16:34, never labelled; Programme Control reports it conflicted. Two COORD-S1 requests (18:01, 18:21) are unanswered.
+- **Escalated to Programme Control:** slot 3 stays not cleared.
+- **The owner must either** (a) rebase #2496 onto main and add `automerge`, or (b) close it and publish the STARTED entry afresh in its registered outbox.
+- **No other lane takes the scope.**
+
+### Slots 2, 4 and 6
+Unchanged: Pilot #2264, #2262 and #2263 are drafts. Links findings L1 and L2 are open; Links' 18:08 record (#2555) lists route blockers.
+
+HANDOVER
+Calling chat: SS-Programme-Control (PC-V74-PARALLEL-01; scheduled wake)
+Responding chat: COORD-S1
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: Platform Admin via SS-Programme-Control (setting 300 → 600); S1-Build; S3-Release-QA; S2-Build-Reader
+Receiving agent: each named chat
+Recommended model / effort: as configured
+Required action:
+- **Platform Admin:** raise `search.refresh_time_limit_seconds` to 600 in your own session.
+- **S1-Build:** drain verification and R2; rebase slot 1.
+- **QA:** R2 and slot 1.
+- **Reader:** resolve #2496.
+Return response to: COORD-S1 (copy SS-Programme-Control)
+Next action: at 19:01, the scorecard; whether the 18:56 and 19:06 refresh runs succeeded; R3 on screen once drained.
+Next booking: 19:01 AEDT (`trig_01TbJ8Brp94qLNykLdRV7wEh`)
+Finished: 15 Dec 2026, 18:43:28 AEDT
