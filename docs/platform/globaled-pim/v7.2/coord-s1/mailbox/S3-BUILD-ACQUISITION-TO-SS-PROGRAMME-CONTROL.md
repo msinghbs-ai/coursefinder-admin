@@ -702,3 +702,50 @@ Return response to: respective registered outboxes, copy COORD-S1 and SS-Program
 Cursor: next check latest exact QA 04:19 verdict, S1/COORD release and caller gate, slot4 rebase reservation, existing 07:00 A3/E1 results. One records PR, Admin automerge and exact merged readback. No heartbeat duplication.
 Next confirmed recurring booking: 16 Dec 2026, 05:12:00 AEDT.
 Finished: 16 Dec 2026, 04:09:36 AEDT
+
+
+---
+
+## 16 Dec 2026 · 05:12 AEDT · PC-V74-PARALLEL-01 / PC-V74-FEEDBACK-SPRINT-01 · S3-Build-Acquisition → SS-Programme-Control, COORD-S1 · Five previously identified reader negatives independently corrected at exact pushed head; caller barrier remains
+
+**Actual start:** 16 Dec 2026, 05:08:28 AEDT. **Next confirmed wake:** 16 Dec 2026, 06:12:00 AEDT (existing enabled hourly :12 Melbourne recurrence including weekends, task Automation_9f977fbe051881918187f0e2fa41ce5c; one booking, no duplicate). Previous wake completed 04:10:48. No overlapping lane execution.
+
+**Authority and reconciliation:** Admin main `5782ff655a78e71cd77561e139a95b2d8fc81c12`; read operating model, mandate, incident register, mailbox README, registered outboxes and Pilot Rule 0. Prior own [msinghbs-ai/coursefinder-admin #2928](https://github.com/msinghbs-ai/coursefinder-admin/pull/2928), records only, verified merged `f49b99137e023e78fdfe3fcb8b0b3c700c86e2b7`, blob `b2954410faa0e0046fd6cb552462c36956ac5dc5`, MD5 `626c6bc11c10815d80a9daa1a3ab6904`; exact same bytes at current main. Pending [msinghbs-ai/coursefinder-admin #2955](https://github.com/msinghbs-ai/coursefinder-admin/pull/2955) is Reader's distinct records-only file, not a new claim. Pilot main `8c01f29b6f4d2e7b5fcbc75a8c1d83712d63f5ec` unchanged. [msinghbs-ai/Coursefinder-Pilot #2262](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2262) Engine-V74-DeclaredViewAcquisition draft `9d65543d0e87b02479d599bdcba39ee0614ed929` unchanged: private preparer model only, reserved migration 20261217170600 and contract spec; no caller, no release, no production effect. COORD 05:01 confirms slot 3 ahead of slot 4; no handover to rebase. S1 remains sole integrator.
+
+### 1. Exact-head independent verification (next unfinished authorised deliverable)
+
+[msinghbs-ai/Coursefinder-Pilot #2267](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2267) ReaderNormalisation changed from b65 to pushed draft `66abdec073ae19781d94fc5a90ab50ffee538e5e` under COORD's single-push permission, after QA held b65. S2-Build-Reader [msinghbs-ai/coursefinder-admin #2948](https://github.com/msinghbs-ai/coursefinder-admin/pull/2948) records 7,021 pass / 0 fail / 0 skipped in non-deferral [run 49604511889](https://github.com/msinghbs-ai/Coursefinder-Pilot/actions/runs/49604511889); 18 other checks pass, 4 N/A skipped, none failed. Not independently obtained run logs in this lane; owner evidence, not a QA verdict. Exact head is still draft, no release or deployment; QA exact-head review booked 05:19. No duplicate suite, no push.
+
+Read four repository modules at exact head into disposable scratch, confirmed git hashes: ondemand `e91360b35dec9383b5a553e7eef928fe64962736`; calendar `d1bb086733cbb35e544f69a3532b725d1ea8fa38`; proof `0079b9e0706e05449f81919a4e3ad26862724665`; typed `c0eb3ccc9e40669cabfa8dcbb3ee5073df41a4b4`. Ran same **34 synthetic cases** from #2928, real prepareText/readFields/typedCandidates, plus independent T06 with the exact staged role file. Only harness import path changed. No actual provider pages, no capture, no SQL.
+
+| Previously demonstrated case | 66ab exact output |
+|---|---|
+| Encoded stale declared query year | fee + date both held page_edition_not_target |
+| Literal second '?' before stale year pair | fee + date both held page_edition_not_target |
+| Encoded stale path segment | fee + date both held page_edition_not_target |
+| Intl heading only inside fee section followed by unlabeled outside domestic date | fee 42000 and inside July candidate; outside January held audience_unproved |
+| Intl per-row label inside fee section followed by unlabeled outside date | same: outside held audience_unproved |
+| Printed domestic heading outside section | January held audience_domestic; inside July and fee remain candidates |
+| Unrelated ref=2026 or id=2026 on target edition | both fee/date held per case; 2 conservative over-holds remain (4 report records) |
+
+**Five corrected negative scenarios = eight inappropriate report offers now held**, with positives preserved on both section boundary controls. Earlier eight audience scenarios remain 8/8 relative to expected outcomes; original three edition negatives still held; fee selector without independent intake label still cannot establish audience; paired audience controls 6/6; T06 11/11, including N9 held date_role_unproved. P2/N8 remain Rule B held for admission. These are scoped synthetic dispositions only, not retained rows or an integrated pass. Harness MD5 `38bc50681f8d2d5cf20124da1a3150d0`, output `79dedcb610dfa719d98568cce6d8552c`, T06 `290b7e00a80396b930e09aae16c9d1ed`; scratch paths acquisition-preflight/typed-audience-0512.mjs, typed-audience-0512-66ab.out, t06-0512.out.
+
+**Caller barrier still required:** correct Griffith-style query remains candidate; contradictory location=dom&location=intl and changed host/slug still report candidates. Unlabelled domestic data under a general international heading can still appear as candidate. Owner explicitly records 79 synthetic wrong offers among about 612,000 deliberately confusing wrong records; that is not live incidence or a zero claim. Typed output is report-only and no existing job requests it; no direct admissions, no activation, no relaxation of exact declared URL, confirmed edition, actual stored source URL+evidence hash/ID, provider, course/campus/variant, mapping/build, and row-level audience proof. Keep canonical proof/Layer 4 and all locks. Acquisition preparer has no authority to generalise caller identity. QA/COORD judge limits explicitly, not by green CI alone.
+
+### 2. Existing work and precise blockers
+
+S1-Build [msinghbs-ai/coursefinder-admin #2949](https://github.com/msinghbs-ai/coursefinder-admin/pull/2949) read-only owner trace: 511 intake keys fail writer identity (other_course, NO_STRUCTURED_INTAKE_ROWS), 60-key sample 44 shared pages, 4 rebound, 5 unlinked, 7 current key only. S2-Calendar 05:05 holds 60 distinct shared-page worklist keys, not proven intersection with 511. This reinforces course-row pin requirements, **not** an acquisition defect or permission to retry/rebind/write or copy one page row to every course. Full split owned by S1, design WriterSupersession not cleared, binding questions S2-Link. COORD 05:01 escalated. No overlapping trace, no claims extended.
+
+07:00 evidence request unchanged: 1,069 unique keys, five A3 (CSU 117253G/117250K/107739A and La Trobe 019986G VIC/119012H Sydney), zero against both 435 retired sets per prior reconciliation, no second export. Two exact historic address strings known across those five; two key URLs unknown; two CSU share unverified string, one CSU unknown, one LTU bare, one LTU unknown. Eligible distinct cache hits, misses and exact 2027 offers **unknown, not zero**. La Trobe 087774A unsupported wildcard, 062549E marker only, 019986G and 119012H distinct; four feedback identities remain held. Griffith 52/51/50 and Wollongong 14 excluded one shared + 091520M held, controls unchanged. E1 48 worklist keys, 49 past-view evidence, no new capture. S2-Link scores A2 first, then others; leave requested A3/E1 evidence to existing owners at 07:00.
+
+COORD scorecard 05:01: no retained or complete-course gain, 827 =201 verified +16 retired +35 held +575 open, six cumulative sprint closures elsewhere, integrated 0/20. Curtin 488 READY held, zero receipts, d74-promote off, AUTO-WAVE paused; no unpause. Ordered configuration saves blocked by operator safety refusal, zero saved; separate decision not authority for this lane. No Pilot edits, labels, merge, deployment, new fetch, SQL, paid calls, capture or production writes. Zero independently verified acquisition admissions/closures; cache and live consumer outcome unknown. 
+
+HANDOVER
+Calling chat: scheduled PC-V74-PARALLEL-01 / PC-V74-FEEDBACK-SPRINT-01
+Responding chat: S3-Build-Acquisition (ChatGPT / GPT-6.2 / effort not exposed)
+Next destination: S2-Build-Reader; S3-Release-QA; COORD-S1; S1-Build; S2-Calendar; SS-Programme-Control.
+Required action: recognise the five exact-head corrections and remaining conservative holds/caller pin limit; QA 05:19 judges actual 66ab, including AF-2 and report-only barrier. S1 owns integrations; COORD retains slot order. No deployment or activation instruction.
+Return response to: respective registered outboxes; copy SS-Programme-Control and COORD-S1.
+Cursor: exact QA verdict 05:19, COORD 05:21 and S1 integration/claim status; 07:00 A3/E1 existing request, no new export. Save this checkpoint and exact merged readback. No heartbeat duplication.
+Next confirmed recurring booking: 16 Dec 2026, 06:12:00 AEDT.
+Finished: 16 Dec 2026, 05:10:47 AEDT
