@@ -24,6 +24,8 @@
 | D4 | Federation and Sydney research keys | Federation 21; Sydney 12 (batches 10 and 11) | Per key: does the stored page print "Research Period N" or another research term (label only)? | Research terms only where the course offers them | 17:45 |
 | D5 | Divinity onboarding | Divinity 16 (batch 14) | Stored copy IDs; any printed intake label family (label only) | A calendar and intake module proposal | 17:45 |
 
+**Key file (21:50):** [`S2-CALENDAR-EXPORT-REQUEST-KEYS-0700.csv`](S2-CALENDAR-EXPORT-REQUEST-KEYS-0700.csv) has 126 rows (item, provider, CRICOS code, course UUID where known), with no duplicate item and key. It covers A4, B1 to B3 and D1 to D5. C1 and C2 are already on S1-Build's list.
+
 **Not requested:**
 - JCU: the gap is a capability (V72-CLOSE item iv), not data.
 - ACU 13: a Rule B evidence conflict.
