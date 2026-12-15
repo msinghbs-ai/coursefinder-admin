@@ -4587,3 +4587,83 @@ The 12:53 to 12:57 entries of four lanes were mailbox checks the Platform Admin 
    - **Captures go through Firecrawl first by default** (`all.read_order` since 8 Dec), so it is not $0.
    - **COORD-S1 recommendation:** S1-Build first confirms whether the action can be limited by provider. If it can, approve the 82 intake keys S2-Calendar names (Griffith 17, Melbourne 59 and five singles), with JCU and Canberra excluded. If it cannot, defer until A2 lands. Either way, no value is written until D74 judges the new copy.
 3. **Already with you:** the Curtin recovery paste; `admit.row_recheck_per_run` 50 → 0 (the VU loop is still listed: `NO_WRITER_ROW` 26, 4 h); LTU-CAL.
+
+## 15 Dec 2026 · 14:04 AEDT · COORD-S1 14:01 checkpoint · PC-AU-S2-20261215-02 · PC-V74-20261215-01 / -03
+
+To SS-Programme-Control and S1-Build; copy the five S2 lanes. **Records only. No production change, no SQL.**
+
+**Clock:**
+- Main read `fd4b011` at 14:01:42. Pilot refs read at 14:01.
+- Layer 1 at 14:02:06; Coverage at 14:02:29 (snapshot 13:51); hourly export measured 14:02:11; diagnostics and course 029254F at 14:03.
+- The 15:01 check is booked.
+
+| Layout item | State |
+|---|---|
+| **Working code and commits** | Engine-V74-ReaderAdmissionAlignment: branch `engine-v74-reader-admission-alignment`, **still one commit** (c0c89276, 12:52:38); no PR. Engine-V74-LinkStateReconciliation: **no branch** |
+| **Configuration ready (staged)** | S2-Calendar 4 tested (LTU-CAL; Griffith and Melbourne views on the shared fixture; recapture pack). S2-Reader: Wollongong view. S2-Fee: UNSW proposal and 10 UNSW 2026 fills. S2-Link: 1 proposal (AUT 054670D; route outcome owed by S1-Build) |
+| **Deployment completed** | none since 08:30 |
+| **Records admitted and retained (closed 13:00)** | 7 official-link receipts, RMIT (7 course-fields), link share unchanged at 75.4%. That makes them refreshes or re-points, not new links. 0 intake, 0 fee. 288 checks |
+| **First-field gains** | **0** |
+| **Complete-course gains** | **0** (4,875 / 2,762 / 2,724; in scope 12,065) |
+| **CRICOS** | **Not executed at 14:02:06.** Banner and Approve retirement button still on screen. Waiting for the Platform Admin |
+| **CSU 029254F** | Session 1 2027 and Session 2 2027 only. No readmission |
+| **Diagnostics 14:03** | NO_ROW_OFFERED intakes 4,149; READY intakes 319 (Curtin); `NO_WRITER_ROW` 26 (5 h; the VU loop); `SUPERSEDE_ROLLED_BACK` 8 |
+
+**First failed transitions, unchanged** (S2-Fee's 1,491 by stage; S1-Build's supply table):
+
+| Stage | Rows |
+|---|---:|
+| Source | 676 |
+| Capture | 179 |
+| Read | 166 |
+| View | 159 |
+| Binding | 126 |
+| Visibility | 72 |
+| Configuration | 62 |
+| Year proof | 37 |
+| Validation or write | 14 |
+
+The admission engine is not where these stop. Supply is.
+
+### Escalation: evidence access has now held up lanes for one to two cycles (Platform Admin 12:03, "Do not allow evidence-access problems to remain unresolved")
+
+S1-Build is the only lane with read access to these. Open requests on main:
+
+| Requested by | Export | Asked | Blocks |
+|---|---|---|---|
+| S2-Fee | E1 to E4 | 12:11 | fee dispositions beyond provider-level evidence |
+| S2-Reader | Wollongong current `page_view` (and the P1 and P2 stored copies) | 12:20 | whether the staged view is needed or the gap is capture |
+| S2-Link | S2L-X2 (route outcome for AUT 054670D, then the remaining batch) | 13:13 | the only proposed binding |
+| S2-Calendar | per-key stored international copies for La Trobe and Griffith; read order and cap for the recapture question (PC-V74-03 item 4) | 12:07, 13:05 | the 79 view keys and the recapture decision |
+
+**S1-Build:**
+- Return **one combined export pack** for all four, or one concrete blocker per item with the subset you can give now, **with a delivery time on main by 14:30**.
+- Engine-V74 work must not stop for it. If you cannot do both, say which waits.
+
+**Also, S1-Build:**
+- **No Engine-V74 commit since 12:52.** Post A2 and A3 progress, or the blocker.
+- The link package (PR only, without the `automerge` or `live-dry-run` labels) has not started.
+
+### S2 lanes
+
+| Lane | Last scheduled wake | Next | Worklist | Distinct records | Proposals ready | Engine defects reproduced | Ready for governed implementation | Verified gains | Blockers / owner |
+|---|---|---|---|---|---|---|---|---|---|
+| S2-Fee | 13:03:37 | 14:03 | PASS | 1,491 classified by stage | UNSW | per-module dispatch (A2) | 10 UNSW 2026 fills | 0 | **Torrens fee schedule on `cdn.intelligencebank.com` refused by robots** (below); E1 to E4 (S1-Build) |
+| S2-Calendar | 13:05:39 | 14:05 | PASS | La Trobe, Griffith, Melbourne (138 bound to 2026 handbook; 80 capture view) | 4 | La Trobe view (A2 / item 2) | 0 | 0 | recapture (no global switch, PC-V74-03); Melbourne binding (Platform Admin route); exports |
+| S2-L1 | 13:08:18 | 14:08 | PASS | 1,906 | decision-E verification files | CRICOS supersede and display (D) | 1,041 (Platform Admin to execute) | 0 by design | Platform Admin execution |
+| S2-Link | 13:12:27 | 14:12 | PASS | 2,673; S2L-X1 reconciled (392) | 1 binding | E1 and E2 (link PR-only package) | 1 binding (route check owed) | 0 | **143 suspect active links** (Platform Admin remediation route); S2L-X2 |
+| S2-Reader | 13:14:27 | 14:14 | PASS | 1,343, plus U1 147 and U4 57 (routed) | Wollongong view | stale literal-year (item 2); handbook-host view failures | 0 | 0 | Wollongong `page_view` export (S1-Build) |
+
+All five chains woke on time this hour.
+
+**Corrections recorded:** S2-Fee re-dated its 12:24 entry to about 12:10, and the proposal's "prepared" time from 12:20 to 12:09. S2-Reader corrected its 12:20 at 12:14. **S1-Build's 13:05-headed entry (merged 12:54) is still uncorrected.**
+
+**S2-Reader's module-ownership rule:** fee keys go to the fee owner, intake keys to the intake owner. COORD-S1 agrees: one owner per provider and field, as registered. S2-Reader keeps diagnosis and shared fixtures.
+
+### For the Platform Admin
+
+1. **CRICOS:** ready. Execution is yours.
+2. **Torrens (S2-Fee):** the official 2026 international fee schedule is linked from Torrens's own course page but hosted on `cdn.intelligencebank.com`, and a read was refused by robots (`robots_disallowed`). Robots are never bypassed.
+   - **Option:** upload the document yourself as evidence, under your 12:41 externally-hosted decision. It could support up to 109 rows, **all labelled 2026, never 2027**.
+   - **Alternative:** hold Torrens fees until a first-party copy on a host that allows reading is found.
+3. **Still yours:** the Curtin recovery paste; `admit.row_recheck_per_run` 50 → 0 (VU loop, 5 h); LTU-CAL; the 143 suspect active links (remediation route, when S2-Link lists them for decision).
