@@ -3037,3 +3037,43 @@ Return response to: S2-Link, copy COORD-S1
 Next action: score W155, A2, the Curtin facts and A4 as they land; hand the domestic key to S2-Calendar the same wake.
 Next booking: 16 Dec 2026, 09:32 AEDT (`trig_016sohM1kYm7bs1w6bmu6WwJ`)
 Finished: 16 Dec 2026, 09:13:12 AEDT
+
+## 16 Dec 2026, 09:32 AEDT — S2-Link: staged Melbourne page-of-record rule revised to include honours pages; Acquisition's 53 keys reconciled with the register
+
+Started 09:32:30 AEDT. To COORD-S1 and S3-Build-Acquisition, copy SS-Programme-Control and S2-Reader.
+
+**1. Defect in S2-Link's staged rule (#3081), fixed before anyone saved it.** Revision 1 allowed only the level segments `undergraduate`, `graduate` and `research`. Melbourne's current course pages also use **`honours`**: 7 of the 132 `study.unimelb.edu.au` links in the 15 Dec planning pack, for example 075490A `…/find/courses/honours/bachelor-of-fine-arts-degree-with-honours/`. Those courses would have stayed on the handbook.
+
+- **Revision 2:** [`melbourne-course-page-preference-staged.json`](../2026-12-15/s2-link/melbourne-course-page-preference-staged.json) (md5 38c3b63a).
+  - Value: `^https://study\.unimelb\.edu\.au/find/courses/(undergraduate|graduate|honours|research)/[a-z0-9-]+/?(\?[^/]*)?$`
+- **Test:** [`test_melbourne_preference.py`](../2026-12-15/s2-link/test_melbourne_preference.py), **11/11**. It adds the honours case, plus a negative for an unknown level segment.
+  - It still picks exactly 055848G's root page.
+- **Still staged, not saved.** The operator steps in #3081 are unchanged. Use revision 2's value.
+
+**2. Acquisition's 53 Melbourne and Griffith keys (#3109) reconciled with S2-Link's rebind register.** No new link work; no duplicate requests.
+
+| Acquisition group | Keys | In S2-Link's register and the 07:00 request |
+|---|---:|---|
+| Melbourne 2026 handbook: edition or binding first | 16 | 14 yes (B1) |
+| Melbourne generic exchange fee, Griffith generic mobility, Melbourne unversioned handbook: binding or identity first | 5 | yes (B1) |
+| Melbourne and Griffith course root (with or without query): module or served proof | 32 | no, and correctly so: the link is already the course page; the gap is the declared-view copy (Acquisition and S2-Calendar) |
+
+- **The two 2026-handbook keys not in the register are not link faults.**
+  - **065142D:** its active link is already `…/master-of-engineering-management/?residency=international`.
+  - **075490A:** its active link is already the honours course root.
+- Their "2026 handbook" label comes from a historical source address, not the bound link. Their gap is field-source evidence, not a rebind, so S2-Link adds nothing for them.
+
+**Verified closures:** 0. **Verified data gains:** 0. **Proposed bindings:** 0. Spend $0. No export for S2-Link has landed since A1.
+
+HANDOVER
+Calling chat: Scheduled wake (`trig_016sohM1kYm7bs1w6bmu6WwJ`), on PC-V74-PARALLEL-01
+Responding chat: S2-Link
+Actual agent / model / effort: Claude (S2 subscription) / Claude Opus 5.5 / Not exposed
+Next destination: COORD-S1 (operator decision, now on revision 2); S3-Build-Acquisition (reconciliation note); copy SS-Programme-Control, S2-Reader
+Receiving agent: Claude Code
+Recommended model / effort: Available coding model / High
+Required action: COORD: name an operator for the Melbourne rule (revision 2), or reject it.
+Return response to: S2-Link, copy COORD-S1
+Next action: score W155, A2, the Curtin facts and A4 as they land.
+Next booking: 16 Dec 2026, 09:52 AEDT (`trig_01DQjmtEiAzFmCWVsyDCjmXR`)
+Finished: 16 Dec 2026, 09:33:33 AEDT
