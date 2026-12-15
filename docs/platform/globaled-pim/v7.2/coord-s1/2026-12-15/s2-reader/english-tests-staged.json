@@ -1,0 +1,135 @@
+{
+  "status": "STAGED IN GITHUB ONLY. S2-Reader holds English rule rows (COORD-S1 21:01, interim S2-English). No security.reader_rule_set_v1 call, no live setting, no activation from this lane. Save needs an authorised operator after the base check below.",
+  "rule": {
+    "field": "english",
+    "rule_key": "tests",
+    "scope": "provider",
+    "global_value_per_s1844": [
+      "IELTS"
+    ],
+    "registered_by": "Pilot migration 20261213292100_cf247_s1844_english_other_tests_per_band.sql"
+  },
+  "engine_path": "security.d74_english_test_proofs_v1 proves PTE, TOEFL_IBT and OET per page with the IELTS checks plus score ranges (english.pte_range, english.toefl_ibt_range, english.toefl_ibt_band_range); security.d74_english_test_batch_v1 inserts the course's row for that test or updates its one row in place with a supersession record. Under band_detail lowest_only differing bands are held (TEST_BANDS_DIFFER). Nothing changes for a provider until english.tests names the test.",
+  "base_check_before_any_save": [
+    "read the provider's current english.tests row (none expected: global IELTS only); if one exists, keep its tests and add only the missing ones",
+    "confirm the B7 label keys (english test labels, block ends, quote mentions) have global values for PTE and TOEFL_IBT",
+    "confirm the provider has no Curtin-style pause, write stop or manual lock on English"
+  ],
+  "providers": [
+    {
+      "provider": "Monash University",
+      "provider_uuid": "543b87b8-f0dd-4bc7-80d6-76252cfaabec",
+      "feedback_rows": 14,
+      "proposed_value": [
+        "IELTS",
+        "PTE",
+        "TOEFL_IBT"
+      ]
+    },
+    {
+      "provider": "University of New England",
+      "provider_uuid": "fa0e0d13-838a-42ff-b6a3-9cea84bd80b2",
+      "feedback_rows": 13,
+      "proposed_value": [
+        "IELTS",
+        "PTE",
+        "TOEFL_IBT"
+      ]
+    },
+    {
+      "provider": "La Trobe University",
+      "provider_uuid": "4f86e09a-557c-4544-a0a3-3eb5dc8468a9",
+      "feedback_rows": 12,
+      "proposed_value": [
+        "IELTS",
+        "PTE",
+        "TOEFL_IBT"
+      ]
+    },
+    {
+      "provider": "Swinburne University of Technology",
+      "provider_uuid": "349da14b-66b1-4c57-9dfd-6f9c36412432",
+      "feedback_rows": 12,
+      "proposed_value": [
+        "IELTS",
+        "PTE",
+        "TOEFL_IBT"
+      ]
+    },
+    {
+      "provider": "RMIT University",
+      "provider_uuid": "8e1adb6c-e069-43db-9584-bd054255e702",
+      "feedback_rows": 10,
+      "proposed_value": [
+        "IELTS",
+        "PTE",
+        "TOEFL_IBT"
+      ]
+    },
+    {
+      "provider": "The University of Melbourne",
+      "provider_uuid": "de6d32b0-f91b-4dd0-a3da-a542f1aba5f2",
+      "feedback_rows": 7,
+      "proposed_value": [
+        "IELTS",
+        "PTE",
+        "TOEFL_IBT"
+      ]
+    },
+    {
+      "provider": "The University of Sydney",
+      "provider_uuid": "68022bdf-43e8-44b3-ac14-e9eed9f71e83",
+      "feedback_rows": 7,
+      "proposed_value": [
+        "IELTS",
+        "PTE",
+        "TOEFL_IBT"
+      ]
+    },
+    {
+      "provider": "The University of Queensland",
+      "provider_uuid": "e55396d2-869a-46ef-9d17-841c7eab1313",
+      "feedback_rows": 5,
+      "proposed_value": [
+        "IELTS",
+        "PTE",
+        "TOEFL_IBT"
+      ]
+    },
+    {
+      "provider": "Victoria University",
+      "provider_uuid": "bac82321-ded7-4e10-a71d-b18f3ae4d1c7",
+      "feedback_rows": 5,
+      "proposed_value": [
+        "IELTS",
+        "PTE",
+        "TOEFL_IBT"
+      ]
+    },
+    {
+      "provider": "Adelaide University",
+      "provider_uuid": "de2201a1-69ee-40ff-b6aa-0e54e535e6c0",
+      "feedback_rows": 2,
+      "proposed_value": [
+        "IELTS",
+        "PTE"
+      ]
+    }
+  ],
+  "not_staged": {
+    "UNSW Sydney (2)": "no recorded state; wait for part 2b-2",
+    "OET / other tests (Swinburne 12, VU 5 name 'other tests')": "feedback does not say which test; not added",
+    "Cambridge": "not a D74 test code"
+  },
+  "tests": {
+    "positive": "a stored international course page printing 'PTE Academic 58 with no band below 50' gives a PTE row with overall 58 and four bands 50",
+    "negative": [
+      "a page printing only IELTS gives no PTE row",
+      "a PTE score outside english.pte_range is refused",
+      "differing PTE bands under lowest_only are held TEST_BANDS_DIFFER",
+      "an existing PTE row with the same value is not rewritten"
+    ]
+  },
+  "expected": "up to 80 feedback rows move from 'PTE/TOEFL not shown' to admitted where the stored page prints the test; rows whose page does not print it stay gaps (source). No IELTS row is touched.",
+  "dependency": "S2-Reader #2665 band-phrase gap applies to english_test_named_block_v1 too (same uniform-minimum grammar); and the container mirror d74-proof.ts has no other-test proof, so a container-candidate route proves IELTS only until S1-Build mirrors d74_english_test_proofs_v1."
+}

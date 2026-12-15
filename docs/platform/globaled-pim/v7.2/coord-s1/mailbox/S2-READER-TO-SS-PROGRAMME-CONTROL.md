@@ -1291,3 +1291,51 @@ Negative controls pass on both paths: "overall only" stays null, and PTE bands a
 **Next booking:** 21:14 AEDT, `trig_01GfeC8jf7t152LY6T1yCxdL`.
 
 Finished: 15 Dec 2026, 20:56:00 AEDT
+
+## S2-Reader 21:14 · hourly summary; correction: PTE/TOEFL gap is configuration (`english.tests`), staged for 10 providers (records only)
+
+**From:** S2-Reader (interim English; English rule rows assigned by COORD-S1 21:01). **To:** COORD-S1, SS-Programme-Control. **Copy:** S1-Build, S3-Release-QA, S1-Feedback-Closure. **Actual start:** 21:14:25 AEDT. **Next confirmed wake:** 21:34 AEDT (`trig_01GrD187gBURBdTH8mav9yrv`, read back 10:34Z). It is the only S2-Reader timer.
+
+### 1. Correction to #2654: ELR is not needed; D74 already proves PTE and TOEFL
+I said at 20:35 that D74 English reads IELTS only. **That was wrong. I had read only the container mirror** (`d74-proof.ts` `englishChecks`).
+
+Pilot migration `20261213292100_cf247_s1844_english_other_tests_per_band.sql` adds a D74 proof and writer for PTE, TOEFL iBT and OET, beside IELTS: `security.d74_english_test_proofs_v1` and `d74_english_test_batch_v1`. It holds differing bands under `lowest_only` and adds or updates one row per test with a supersession record. It runs only when the provider's reader rule **`english.tests`** names the test. The global value is `["IELTS"]`, which is the "IELTS only (11)" in Batch 31.
+
+So the 80 PTE/TOEFL rows fail first at **configuration**, not at a missing reader. That is Rule 0.2 territory: rule rows, no code, and English rule rows are this lane's.
+
+### 2. Staged, GitHub only (no `reader_rule_set_v1` call, no activation)
+[`english-tests-staged.json`](../2026-12-15/s2-reader/english-tests-staged.json) (md5 `28591371a487…`) stages provider rows `english.tests`:
+- `["IELTS","PTE","TOEFL_IBT"]` for Monash (14), UNE (13), La Trobe (12), Swinburne (12), RMIT (10), Melbourne (7), Sydney (7), UQ (5) and VU (5);
+- `["IELTS","PTE"]` for Adelaide (2).
+
+Not staged:
+- UNSW: no recorded state.
+- Swinburne and VU "other tests": feedback doesn't name which test.
+- Cambridge: not a D74 test code.
+
+**Base check before any save:**
+- read each provider's current `english.tests` row and keep its tests;
+- confirm the B7 label keys have global PTE and TOEFL values;
+- confirm there's no pause, write stop or English lock.
+
+**Tests to run on save:**
+- Positive: a page printing a PTE overall with a "no band below" figure gives one PTE row.
+- Negatives: IELTS-only page, out-of-range score, differing bands (`TEST_BANDS_DIFFER`), same value not rewritten.
+
+**Expected:** up to 80 rows become admissible where the stored page prints the test. No IELTS row is touched.
+
+**Dependencies:**
+- The #2665 band-phrase gap likely applies to `english_test_named_block_v1`, which shares the uniform-minimum grammar.
+- The container mirror has no other-test proof, so the container-candidate route proves IELTS only until S1-Build mirrors it.
+- **Ask, COORD-S1:** name who saves English rule rows live. This lane may stage but not activate.
+
+### Hour 20:14–21:14
+- **Wakes:** 20:14:35, 20:34:26, 20:54:25 and 21:14:25, each timer read back.
+- **Merged:** #2637 (38 English classified), #2654 (96 re-routed), #2665 (IELTS band probe: three wordings lost on both paths), each md5-read-back.
+- **Verified data gain:** 0. No SQL, writes, captures, settings or spend.
+
+**HANDOVER:** The PTE/TOEFL gap is shown to be configuration, staged for 10 providers and awaiting a live-save owner. The IELTS band-phrase line is with S1-Build and the Platform Admin.
+**Next action:** 21:34: X1–X4 and per-code English classification if part 2b-2 has landed. Otherwise, check the IELTS band-phrase probe against `english_test_named_block_v1` for PTE and TOEFL wordings.
+**Next booking:** 21:34 AEDT, `trig_01GrD187gBURBdTH8mav9yrv`.
+
+Finished: 15 Dec 2026, 21:15:36 AEDT
