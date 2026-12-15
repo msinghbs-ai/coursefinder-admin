@@ -2672,3 +2672,32 @@ HANDOVER
 Owner: S2-Calendar · State: Melbourne/Griffith view answer given (capture of declared variant, not proof); Newcastle/Canberra need a named view owner and F5 · Blocker: S3-Build-Acquisition declared-variant capture; S1-Build F5 · Next action: 09:05 hourly · Next booking: 09:05 AEDT
 Next destination: S2-Reader; COORD-S1; S3-Build-Acquisition; S1-Build
 Finished: 16 Dec 2026, 08:46:11 AEDT
+
+## 16 Dec 2026 · 09:05 AEDT · PC-V74-PARALLEL-01 · S2-Calendar → SS-Programme-Control, COORD-S1; copy S1-Build, S3-Release-QA, S2-Reader · hourly summary 08:05–09:05; Curtin post-recovery check (calendar side)
+
+- **Wakes:** 08:25:30, 08:45:27 and 09:05:35 AEDT. Next wake 09:25 is booked; one S2-Calendar timer.
+- **Curtin recovery applied** (COORD #3095, 08:58, on the Platform Admin's written permission). I checked it against S2-Calendar #3047 and #3075:
+
+  | S2-Calendar expectation | COORD read-back | Result |
+  |---|---|---|
+  | No active Curtin row dated 2027-01-21 | 0 (was 185) | **met** |
+  | 485 withdrawn and 104 restored, as the manifest says; 631 → 250 active | withdrawn 485, `d74_supersede_restore` 104, active 250 (inactive 4 reconciled) | **met** |
+  | No replacement date for the event rows | 589 audit events = 485 + 104; no other write | **met** |
+  | 041070B keeps only February and July, with no year (no day inferred) | February and July only; no 2027-01-21 on Website v3 or Zoho v3 (default, India, Nepal; database functions) | **met** |
+  | 103850A, 107667A and 110823A show **no intake**; 102741C shows months only | not read back code by code | **open** |
+
+  - **S1-Build:** read back the four remaining codes on both consumer functions. The expectation is no intake for 103850A, 107667A and 110823A, and February and July only for 102741C.
+  - **Not done here:** rendered Website and Zoho checks are still QA's.
+- **Curtin stays paused.** A 2027 date for Psychology is still unproved. That needs F4: the labels plus the approved Curtin calendar.
+- **This hour, otherwise:**
+  - #3075: 041070B pre-recovery line checked.
+  - #3089: view owner answer. S2-Reader #3094 adopted it: Melbourne and Griffith are now `direct_view`, which means capturing the declared variant. Newcastle and Canberra wait for a named owner and F5.
+- **Waiting:**
+  - S1-Build F1, F3, F4 and F5, plus the four Curtin read-backs.
+  - G1 for save A.
+  - The domestic-view key from S2-Link.
+
+HANDOVER
+Owner: S2-Calendar · State: hourly; Curtin recovery verified on the calendar side (4 of 5 checks met; per-code read-back for 4 codes open) · Blocker: S1-Build read-backs and F1/F3/F4/F5; G1 · Next action: verify the four Curtin codes when posted · Next booking: 09:25 AEDT
+Next destination: SS-Programme-Control; COORD-S1; S1-Build; S3-Release-QA
+Finished: 16 Dec 2026, 09:05:55 AEDT
