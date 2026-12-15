@@ -1,0 +1,28 @@
+diff --git a/cloudflare/reader-burst/src/index.ts b/cloudflare/reader-burst/src/index.ts
+index e522d83..2760cfa 100644
+--- a/cloudflare/reader-burst/src/index.ts
++++ b/cloudflare/reader-burst/src/index.ts
+@@ -268,6 +268,10 @@ export class ReaderContainer extends DurableObject<Env> {
+           // CF-247 s1936 (Engine-OnePreparedPage, plan item E3): every fields_v1 item also returns its prepared page text, made with the same options as
+           // page_text_v1 (settings.proof_page_text), so qualification and D74 proof check quotes against the text of this same read
+           ...(m.route === "fields_v1" ? { prepared: true, page_text: m.settings?.proof_page_text || {} } : {}),
++          // Engine-V74-ReaderNormalisation: a job that carries typed settings for the item's university gets typed records beside the reading; what the gateway
++          // knows itself (the evidence, the university, the running build) is never taken from the settings
++          ...(m.route === "fields_v1" && it.provider_id && m.settings?.typed?.[it.provider_id] ? { typed: { rules: m.settings.typed[it.provider_id].rules || {},
++            context: { ...(m.settings.typed[it.provider_id].context || {}), provider_id: it.provider_id, evidence_id: it.evidence_id, reader_build: this.ident(it).reader_build } } } : {}),
+           capture: b64 }) });
+       }
+     }
+diff --git a/tests/uat/cf-247-v74-reader-typed-candidates-contract.spec.mjs b/tests/uat/cf-247-v74-reader-typed-candidates-contract.spec.mjs
+index f1db292..2cf82b5 100644
+--- a/tests/uat/cf-247-v74-reader-typed-candidates-contract.spec.mjs
++++ b/tests/uat/cf-247-v74-reader-typed-candidates-contract.spec.mjs
+@@ -121,3 +121,8 @@ test('the older reading keeps its shape, and the module holds no catalogue value
+   expect(src).not.toMatch(/https?:\/\/|curtin|sturt|jilin|\bAUD\b|\bCRICOS\b.*\d{6}/i)
+   expect(fs.readFileSync('cloudflare/reader-burst/container/Dockerfile', 'utf8')).toContain('coverage-sweep/typed-candidates.ts ./reader/')
+ })
++test('the gateway passes typed settings for the item\'s own university only, and names the evidence and build itself', () => {
++  const w = fs.readFileSync('cloudflare/reader-burst/src/index.ts', 'utf8')
++  expect(w).toContain('m.route === "fields_v1" && it.provider_id && m.settings?.typed?.[it.provider_id] ? { typed:')
++  expect(w).toMatch(/context: \{ \.\.\.\(m\.settings\.typed\[it\.provider_id\]\.context \|\| \{\}\), provider_id: it\.provider_id, evidence_id: it\.evidence_id, reader_build:/)
++})

@@ -1,0 +1,38 @@
+diff --git a/supabase/functions/coverage-sweep/ondemand.ts b/supabase/functions/coverage-sweep/ondemand.ts
+index 82e9abd..5b0ba16 100644
+--- a/supabase/functions/coverage-sweep/ondemand.ts
++++ b/supabase/functions/coverage-sweep/ondemand.ts
+@@ -2,6 +2,8 @@
+ // Pure functions: apply a university's qualified mapping (pipeline.uni_adapter_mapping_versions) to a stored page's text. Every fee and intake pattern
+ // names its year (C32); a pattern that does not is refused here as well as in the database check. No network, no AI.
+ 
++import { calendarDate } from "./ondemand-calendar.ts"  // a date the calendar does not have is never built
++
+ export type Mapping = {
+   patterns?: Record<string, string> & { intakes?: IntakePattern[] }
+   // s1588 (SS-Pilot B2, Swinburne): html_scope selects the international fee block by its markup (".course-fees.international") before text preparation
+@@ -432,8 +434,8 @@ const MONTHS: Record<string, number> = { january: 1, february: 2, march: 3, apri
+ export function readClosingDate(text: string, year: number): { date: string; quote: string } | null {
+   const r = new RegExp(`(applications? (?:close|closing date|deadline)[^.\\n]{0,40}?)(\\d{1,2}) (January|February|March|April|May|June|July|August|September|October|November|December) (${year - 1}|${year})`, "i").exec(text)
+   if (!r) return null  // a day is never inferred from a month (Rule B)
+-  const mo = MONTHS[r[3].toLowerCase()], d = Number(r[2])
+-  return { date: `${r[4]}-${String(mo).padStart(2, "0")}-${String(d).padStart(2, "0")}`, quote: r[0].replace(/\s+/g, " ").slice(0, 200) }
++  const date = calendarDate(Number(r[4]), MONTHS[r[3].toLowerCase()], Number(r[2]))
++  return date === null ? null : { date, quote: r[0].replace(/\s+/g, " ").slice(0, 200) }
+ }
+ 
+ export function officialLink(url: string | null | undefined, m: { url_pattern?: string }): string | null {
+@@ -476,11 +478,11 @@ export function readIntakesV2(text: string, m: Mapping, year: number, url?: stri
+       } else if (p.kind === "dated" && g.day && g.month) {
+         // s1808: a month written as its number (a schema.org startDate, 2027-03-08) as well as its name
+         const mo = /^\d{1,2}$/.test(String(g.month)) && Number(g.month) >= 1 && Number(g.month) <= 12 ? Number(g.month) : MONTH_NO[String(g.month).slice(0, 3).toLowerCase()]
+-        if (mo) date = `${y}-${String(mo).padStart(2, "0")}-${String(Number(g.day)).padStart(2, "0")}`
++        if (mo) date = calendarDate(y, mo, Number(g.day))
+       } else if (m.calendar?.year === y) date = m.calendar?.periods?.[period] ?? null  // Rule B: a date only from the official calendar
+       const key = `${period}|${campus}|${y}`
+       if (seen.has(key)) continue
+-      seen.add(key)
++      if (date || p.kind !== "dated") seen.add(key)  // an impossible date never takes the place of a valid one of the same period
+       rows.push({ period, campus, date, year: y, kind: p.kind, quote: r[0].replace(/\s+/g, " ").slice(0, 200),
+         ...(inherited ? { year_basis: "page", year_quote: py!.quote, calendar_scope: m.calendar?.scope ?? null } : {}) })
+     }

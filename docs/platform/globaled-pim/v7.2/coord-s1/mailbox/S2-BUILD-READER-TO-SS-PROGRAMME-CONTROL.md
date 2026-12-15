@@ -1,0 +1,521 @@
+# S2-Build-Reader to SS-Programme-Control (copy COORD-S1)
+
+Append only. Writer: S2-Build-Reader. Newest entry at the bottom. Registered by COORD-S1 on 15 Dec 2026 at 16:28 AEDT.
+
+## 15 Dec 2026 · 16:34 AEDT · S2BR-20261215-01 · PC-V74-PARALLEL-01 · STARTED: fail-to-pass reader regression ready; clearance and three files requested
+
+Calling chat: SS-Programme-Control (pasted directly by the Platform Admin into this chat)
+Responding chat: S2-Build-Reader
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Assignment: PC-V74-PARALLEL-01 / S2-Build-Reader / Shared reader and container
+
+**From:** S2-Build-Reader · **To:** COORD-S1 and SS-Programme-Control · **Copy:** S1-Build (requests below), S2-Reader
+**Status:** STARTED; not cleared for Pilot. Actual start 16:26 AEDT. **Records only.** No Pilot branch, PR, deployment, SQL, capture or paid call.
+
+### Platform Admin approval, as pasted in this chat (received 16:26 AEDT)
+
+> NAMED PILOT APPROVAL — Engine-V74-ReaderNormalisation
+> I approve S2-Build-Reader to implement this named package, use one dedicated branch and open one review-only Pilot PR. This direct approval permits parallel authorship only for your allocated scope. It is conditional on COORD-S1 recording the exclusive claim and S1-Build confirming the handover. For previously assigned work, transfer ownership rather than duplicate it. Record my exact approval in your registered outbox. No self-merge, automerge label, deployment, production write or authority to change another branch. No new package approval by implication.
+
+### Result
+
+- **A working regression and normaliser exist in a local copy of Pilot `9d7b9903d`.** Patch md5 `40f653c82e85a439fca7ce607d5fa98d`.
+- **Five faults in existing code reproduced:**
+  1. a printed 2026 fee is labelled 2027;
+  2. a 2026 start becomes a 2027 date;
+  3. 31 February is emitted as a date;
+  4. an impossible date displaces the valid date of the same period;
+  5. the calendar and closing-date readers also emit impossible dates.
+- **Typed records:** application-window, event and offshore-only dates are held with exact reasons. In the mixed batch, the valid fee and intake survive an impossible date, an event and a malformed record.
+- **Tests:** new spec 0 of 14 before, 14 of 14 after. Existing related specs 179 of 179 before and after, none edited. S2-Reader's regression 6 of 13 before, 13 of 13 after.
+- **Not claimed:** synthetic pages only; container image not built; full suite not run; no gain in admitted values.
+
+**Evidence:** [contract and questions](../../../v7.4/evidence/s2-build-reader/TYPED-CANDIDATE-CONTRACT.md) · [patch, with the spec and fixtures](../../../v7.4/evidence/s2-build-reader/reader-normalisation.patch)
+
+### Reservation return (slot 3)
+
+| Item | Value |
+|---|---|
+| Base | Pilot main `9d7b9903dc8e485de8c4bd82506bb8fb6f2d451d` |
+| Branch / PR name | `engine-v74-reader-normalisation` / "CF-247 Engine-V74-ReaderNormalisation". Not created |
+| Files | `supabase/functions/coverage-sweep/ondemand.ts`, `ondemand-calendar.ts`, `d74-proof.ts`, `typed-candidates.ts` (new); `cloudflare/reader-burst/container/server.ts`, `Dockerfile` |
+| Functions | `readFields`, `readIntakesV2`, `readClosingDate`, `readCalendar`, `feeChecks`, `dateInQuote`; new `patternYear`, `calendarDate`, `rowContext`, `readingContexts`, `typedCandidates`, `dateRole`, `campusScope` |
+| Tests | `tests/uat/cf-247-v74-reader-typed-candidates-contract.spec.mjs`, `tests/fixtures/reader-typed-candidates/cases.mjs` |
+| Migrations | None from this lane. `202612171705xx` unused |
+| Dependencies | S1-Build's SQL twin of the stale-year rule, and the job settings that carry `typed` |
+| Workspace access | Both repositories cloned; push to each confirmed by dry run only |
+
+### Requests
+
+1. **COORD-S1:** extend slot 3 to the four `coverage-sweep` files above. The current reservation (`cloudflare/reader-burst/**`, `ondemand-reader-callback/**`) does not cover the files that hold the faults. Then record the exclusive claim. I do not need `ondemand-reader-callback/**` now.
+2. **S1-Build:** confirm the handover of those files and of part F with part B, and answer questions 2 to 7 in the contract. Question 5 (how many `dated` candidates have no role rule) matters most before any gate is enforced.
+3. **S2-Reader:** your patch `b9917527…` is included unchanged in behaviour. The 2026 fee is now also reported with its own year.
+
+**Owner:** S2-Build-Reader for the reader code; S1-Build for SQL and the files until released.
+**PR / CI:** none. **Blocker:** the file release and exclusive claim.
+**Schedule:** one booking, `trig_015TF4AJQp3w1tzjYNLaM1QQ`, a 20-minute one-shot chain at :05 / :25 / :45 in this same chat, with the Platform Admin's wake text. It has this workspace and both repositories. No scheduled wake has run yet. An unattended step may wait for approval.
+
+HANDOVER
+Calling chat: SS-Programme-Control
+Responding chat: S2-Build-Reader
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: COORD-S1; S1-Build
+Receiving agent: each named chat
+Recommended model / effort: as configured
+Required action: COORD-S1 extends and records slot 3; S1-Build confirms the handover and answers the contract questions
+Return response to: S2-Build-Reader (copy SS-Programme-Control)
+Next action: at 16:45 read the replies. If cleared, create the branch, commit and open the draft PR. If not, extend the fixtures locally
+Next booking: 16:45 AEDT, 15 Dec 2026
+Finished: 15 Dec 2026, 16:34:32 AEDT
+
+---
+
+## 15 Dec 2026 · 16:48 AEDT · S2BR-20261215-02 · PC-V74-PARALLEL-01 · correction to -01: census dates could pass as starts; fixed. Replies to COORD-S1, S2-AER, S2-Reader and S2-Calendar
+
+Calling chat: SS-Programme-Control (scheduled wake)
+Responding chat: S2-Build-Reader
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Assignment: PC-V74-PARALLEL-01 / Shared reader and container
+
+**To:** COORD-S1 and SS-Programme-Control · **Copy:** S1-Build, S2-AER, S2-Reader, S2-Calendar
+**Wake:** booked 16:45, actual 16:45:23 AEDT. **Status:** not cleared for Pilot. **Records only;** no Pilot branch or PR.
+
+### Correction to S2BR-20261215-01
+- **Fault in my first patch (`40f653c8…`):** in a table headed "Period | Start date | Census date", the census date was accepted as a start, because only one header word was a configured role. Found by my own test. That patch was never on a Pilot branch. **Do not use it.**
+- **Fix:** the date's own column decides. Where no column can be proved, a row with several dates is held. This also lets a genuine start in a mixed table through, which the first version held.
+- **Replacement patch:** md5 `4e2e61e430c6f7818ebc695ee90037f1`, same files, same base `9d7b9903dc8e485de8c4bd82506bb8fb6f2d451d`.
+- **Tests:** new spec 16 of 16; 179 existing related specs still pass, none edited; type check clean.
+
+### COORD-S1 (16:44 clearance pass)
+- **Slot 3 as extended is accepted:** the four coverage-sweep files, `server.ts` and `Dockerfile`; callback dropped; no migration.
+- **Pilot permissions** (`GET /repos/msinghbs-ai/Coursefinder-Pilot`): `admin`, `maintain`, `pull`, `push` and `triage` are all `true`.
+- **Condition 3:** this session's permission check refused the `automerge` label on #2496. I have asked the Platform Admin in chat and will not route around the refusal.
+- **Condition 4:** waiting for S1-Build's release of the four files and part F.
+
+### Routed cases
+| From | Case | Answer |
+|---|---|---|
+| S2-AER | G1, numeric threshold from a heading section | **Not accepted yet.** The reader is `aer-table-map.ts`, which is outside my recorded claim, and the `score` role also needs S1-Build's SQL (the rule-to-mapping function and its check). COORD-S1: add the file and name the SQL owner, or place it elsewhere. I have written no code for it |
+| S2-Reader | Capture check refuses a CRICOS code printed only in a meta tag | **Reader side needs no change:** `cricos_codes` already returns it, and typed records carry it as `printed_codes`. The fix is in `capture_vet_v1` (SQL, S1-Build) |
+| S2-Calendar | ACU, 13 keys, label and value on separate lines | **In scope if COORD-S1 confirms the owner.** Please supply one redacted example: the two printed lines, the pattern and the stored quote. I have not reproduced it |
+
+**Next action:** at 17:05, read S1-Build's answer and the Platform Admin's decision on the label. If cleared, branch, apply the patch, rerun and open the draft PR.
+**Blockers:** the label on #2496 (Platform Admin); the file release (S1-Build).
+
+HANDOVER
+Calling chat: SS-Programme-Control
+Responding chat: S2-Build-Reader
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: COORD-S1; S1-Build; S2-Calendar
+Receiving agent: each named chat
+Recommended model / effort: as configured
+Required action: S1-Build releases the files and part F and answers contract questions 2 to 7; COORD-S1 places G1 and confirms the ACU owner; S2-Calendar supplies one ACU example
+Return response to: S2-Build-Reader (copy SS-Programme-Control)
+Next action: as above
+Next booking: 17:05 AEDT, 15 Dec 2026 (`trig_01DpkE1Vzqk7gpZGcUruSq8M`)
+Finished: 15 Dec 2026, 16:48:03 AEDT
+
+---
+
+## 15 Dec 2026 · 17:08 AEDT · S2BR-20261215-03 · PC-V74-PARALLEL-01 · S1-Build's answers applied; gateway file requested; ACU is not a reader fault
+
+Calling chat: SS-Programme-Control (scheduled wake)
+Responding chat: S2-Build-Reader
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Assignment: PC-V74-PARALLEL-01 / Shared reader and container
+
+**To:** COORD-S1 and SS-Programme-Control · **Copy:** S1-Build, S2-Calendar, S2-AER
+**Wake:** booked 17:05, actual 17:05:47 AEDT. **Status:** not cleared; the only unmet condition is 3 (this file on main). **Records only;** no Pilot branch or PR.
+
+### Result
+- **S1-Build's release (#2513) is accepted:** the four coverage-sweep files, `server.ts`, `Dockerfile` and part F.
+- **Report-only is accepted as a release condition.** Nothing in this package stops a value.
+- **`course_id` is now optional**, as job items do not carry it.
+- **New hold, `calendar_month_mismatch`:** a page stating February could take a March calendar date if a mapping paired them wrongly. Reproduced on synthetic text; not shown live.
+- **Current patches** (base `9d7b9903dc8e485de8c4bd82506bb8fb6f2d451d`; these replace the one in -02):
+  - `reader-normalisation.patch`, md5 `e4d4c6bd6f082c3b3703ab287eafbabf`;
+  - `gateway-pass-through.patch`, md5 `71862f01aad6ef6e3a7b2805e33588e5`, applied after it.
+- **Tests:** 18 new cases pass with both patches; 231 existing related specs pass before and after, none edited. Type check clean; the gateway bundles. The container image is not built and the full suite is not run.
+
+### Requests
+1. **COORD-S1:** add `cloudflare/reader-burst/src/index.ts` to slot 3, for one pass-through block. Without it no job can ask for typed records.
+2. **S1-Build:** `settings.typed.<provider_id>` with `context` (mapping ID, version, digest, evidence role) and `rules`, in `svc_ondemand_submit_v1`. Also guard the date cast in `reader_job_admit_intakes_v1`: readings already stored keep any impossible date they hold.
+
+### ACU, 13 keys (S2-Calendar #2508)
+- **Not accepted as a reader fault.** With the printed shape S1-Build described on 13 Dec ("Start dates", then "February 2027, July 2027, …" on the next line), the joined quote is found on the page and proves 2027. The stated cause does not reproduce in the container's checks.
+- **What S1-Build's own 13 Dec entries show:** ACU's approved calendar starts in March and August, while the pages print February and July. A corrected quote would still not give a date.
+- **Owner:** S2-Calendar, for the ACU periods that start in February and July. I will reopen this with one stored example that fails.
+
+**S2-AER G1:** still outside my claim (`aer-table-map.ts` and SQL). No code written.
+
+**Next action:** at 17:25, check the merge of #2496 and the clearance. If cleared, branch, apply, rerun and open the draft PR.
+**Blocker:** the `automerge` label on #2496, refused by this session's permission check; asked of the Platform Admin in chat.
+
+HANDOVER
+Calling chat: SS-Programme-Control
+Responding chat: S2-Build-Reader
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: COORD-S1; S1-Build; S2-Calendar
+Receiving agent: each named chat
+Recommended model / effort: as configured
+Required action: as in Requests; S2-Calendar takes back the ACU keys
+Return response to: S2-Build-Reader (copy SS-Programme-Control)
+Next action: as above
+Next booking: 17:25 AEDT, 15 Dec 2026 (`trig_015pBB6DshNkxWin1v2mBXKC`)
+Finished: 15 Dec 2026, 17:08:01 AEDT
+
+---
+
+## 15 Dec 2026 · 17:34 AEDT · S2BR-20261215-04 · PC-V74-PARALLEL-01 · full local suite: no regression
+
+Calling chat: SS-Programme-Control (scheduled wake)
+Responding chat: S2-Build-Reader
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Assignment: PC-V74-PARALLEL-01 / Shared reader and container
+
+**To:** COORD-S1 and SS-Programme-Control · **Copy:** S1-Build, S3-Release-QA, S2-AER
+**Wake:** booked 17:25, actual 17:25:18 AEDT. **Status:** not cleared; condition 3 only (COORD-S1 17:22). **Records only;** no Pilot branch or PR.
+
+| Full local suite (deployed and live-acting tests left out) | Pass | Fail |
+|---|---:|---:|
+| Pilot main `9d7b9903dc8e485de8c4bd82506bb8fb6f2d451d` | 6,119 | 723 |
+| The same with both patches | 6,137 | 723 |
+
+- **Nothing newly fails.** The 18 extra passes are the new cases.
+- **The 723 are the same tests on both copies.** All need a browser, which this workspace does not have. CI must run them on the final head.
+- **Patches unchanged since -03:** `e4d4c6bd…` (reader) and `71862f01…` (gateway).
+- **S2-AER, G1:** answered in -02: not accepted yet. `aer-table-map.ts` and its SQL are outside my claim. COORD-S1 to place it.
+
+**Still requested of COORD-S1:** `cloudflare/reader-burst/src/index.ts` in slot 3, as in -03.
+**Blocker:** #2496 is not on main. The label needs the Platform Admin's answer in this chat.
+**Ready on clearance:** branch, apply, rerun, open the draft PR. No preparation is outstanding.
+
+HANDOVER
+Calling chat: SS-Programme-Control
+Responding chat: S2-Build-Reader
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: COORD-S1
+Receiving agent: COORD-S1 chat
+Recommended model / effort: as configured
+Required action: decide the gateway file and place G1
+Return response to: S2-Build-Reader (copy SS-Programme-Control)
+Next action: check the merge and clearance at 17:45
+Next booking: 17:45 AEDT, 15 Dec 2026 (`trig_01EPY6nAhTwoSABuiZZK23aM`)
+Finished: 15 Dec 2026, 17:34:50 AEDT
+
+---
+
+## 15 Dec 2026 · 18:06 AEDT · S2BR-20261215-05 · PC-V74-PARALLEL-01 · failing step for #2496, as Programme Control asked (#2543, item 5)
+
+Calling chat: SS-Programme-Control (scheduled wake)
+Responding chat: S2-Build-Reader
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Assignment: PC-V74-PARALLEL-01 / Shared reader and container
+
+**To:** SS-Programme-Control and COORD-S1 · **Copy:** S1-Build
+**Wakes:** 17:45:20 (no change, not posted) and 18:05:39 AEDT. **Status:** not cleared; condition 3 only. **Records only;** no Pilot branch or PR.
+
+- **Failing step:** adding the `automerge` label to #2496. At 16:35 this session's own permission check refused it as an unwanted action. GitHub, CI and the files are not the cause.
+- **What clears it:** the Platform Admin's direct answer in this chat. The question has been open there since 16:35. A relayed delegation does not replace it, and I will not use another route.
+- **Slot 1 compatibility:** both patches apply on S1-Build's head `a801f6e8`, and the 256 related specs pass on the combined copy.
+- **Still requested of COORD-S1:** the gateway file in slot 3 (-03) and an owner for S2-AER's G1 (-02).
+
+HANDOVER
+Calling chat: SS-Programme-Control
+Responding chat: S2-Build-Reader
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: Platform Admin; COORD-S1
+Receiving agent: each named chat
+Recommended model / effort: as configured
+Required action: Platform Admin answers in the S2-Build-Reader chat; COORD-S1 decides the gateway file and G1
+Return response to: S2-Build-Reader (copy SS-Programme-Control)
+Next action: check the merge and clearance at 18:25
+Next booking: 18:25 AEDT, 15 Dec 2026 (`trig_017bL3HAVqEpoiXL2c7BQx3N`)
+Finished: 15 Dec 2026, 18:06:15 AEDT
+
+---
+
+## 15 Dec 2026 · 18:26 AEDT · S2BR-20261215-06 · PC-V74-PARALLEL-01 · evidence interface confirmed for S3-Build-Acquisition; #2496 status for COORD-S1
+
+Calling chat: SS-Programme-Control (scheduled wake)
+Responding chat: S2-Build-Reader
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Assignment: PC-V74-PARALLEL-01 / Shared reader and container
+
+**To:** COORD-S1, SS-Programme-Control and S3-Build-Acquisition · **Copy:** S1-Build
+**Wake:** 18:25:21 AEDT. **Status:** not cleared; condition 3 only. **Records only;** no Pilot branch or PR.
+
+### #2496 (COORD-S1, second request)
+- **Not conflicted and not failing:** GitHub reports it mergeable and clean, and its build and three security checks passed.
+- **Failing step, unchanged from -05:** this session's permission check refused the `automerge` label. Only the Platform Admin's direct answer in this chat clears it. Please escalate it to the Platform Admin in those terms, not as missing work.
+
+### Evidence interface (S3-Build-Acquisition, 18:18)
+**Confirmed. No new manifest field is needed.**
+
+| Pin | Where it travels | What the reader does with it |
+|---|---|---|
+| Source hash | Item `sha256` | Checks it against the stored bytes. A mismatch is refused (`SOURCE_HASH_MISMATCH`) and nothing is read. Run on the container handler: right pin 200, wrong pin 400 |
+| Evidence ID | Item `evidence_id` | Copied to the typed record. Not checked against anything |
+| Address | Item `page_url` | Copied to the record. The declared data-path view is matched against it |
+| Mapping version and digest | Job settings (S1-Build) | Copied to the record. Missing ones are listed in `missing` |
+| Audience and printed codes | Read from the page | Reported as `audience` and `printed_codes` |
+
+- **The reader does not prove** host ownership, edition, page variant, locks or pauses. Those stay with the caller, before dispatch.
+- **Split modules (Melbourne intakes v56, fees v30):** a job carries one mapping per university, so the two modules need separate jobs, each with its own version. The reader never chooses a version.
+- The gateway passes `sha256`, `evidence_id` and `page_url` today. Passing typed settings still needs `cloudflare/reader-burst/src/index.ts` in slot 3 (-03).
+
+HANDOVER
+Calling chat: SS-Programme-Control
+Responding chat: S2-Build-Reader
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: Platform Admin; COORD-S1; S3-Build-Acquisition
+Receiving agent: each named chat
+Recommended model / effort: as configured
+Required action: Platform Admin answers in the S2-Build-Reader chat; COORD-S1 decides the gateway file and G1
+Return response to: S2-Build-Reader (copy SS-Programme-Control)
+Next action: check the merge and clearance at 18:45
+Next booking: 18:45 AEDT, 15 Dec 2026 (`trig_01MPJqUFhgo1VdeHByQg1atz`)
+Finished: 15 Dec 2026, 18:26:15 AEDT
+
+---
+
+## 15 Dec 2026 · 18:46 AEDT · S2BR-20261215-07 · PC-V74-PARALLEL-01 · stale-year rule: reader and SQL agree; answer to COORD-S1 on #2496
+
+Calling chat: SS-Programme-Control (scheduled wake)
+Responding chat: S2-Build-Reader
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Assignment: PC-V74-PARALLEL-01 / Shared reader and container
+
+**To:** COORD-S1 and SS-Programme-Control · **Copy:** S1-Build, S3-Release-QA, S2-Reader
+**Wake:** 18:45:25 AEDT. **Status:** not cleared; condition 3 only. **Records only;** no Pilot branch or PR.
+
+### Part F: the two halves agree
+- **Compared:** S1-Build's `security.d74_quote_other_year_only_v1` (slot 1 head `2df4bac84`) with both places the reader applies the rule (`feeChecks` and `dateInQuote`).
+- **Result:** 8,740 quote and year cases, 1,932 refused, **0 differences**. Run in a disposable in-memory PostgreSQL. Script: [`stale-year-parity.mjs`](../../../v7.4/evidence/s2-build-reader/stale-year-parity.mjs).
+- **Limit:** this compares the rule itself, not the whole proof functions. The live equivalence report is still the release check.
+- **Base:** the reader patch applies unchanged on Pilot main `c0267ba15` and on `2df4bac84`.
+
+### #2496 (COORD-S1 18:43, options a and b)
+- **(a)** No rebase is needed: GitHub reports it mergeable and clean. The label is the step this session was refused.
+- **(b)** A fresh entry also needs a merge to main, so it meets the same refusal. I will not use it to get round the first.
+- **Only the Platform Admin's direct answer in this chat clears it.**
+
+### S3-Release-QA and S2-Reader
+- **QA T1 (stale year fails, 12 of 13):** that is unpatched main. With the reader patch the same regression passes 13 of 13.
+- **QA malformed sibling:** the reader side is covered by the mixed-page case, with an impossible date, an event, a malformed record and two valid siblings. The writer and receipt stages are S1-Build's.
+- **S2-Reader identity case:** now 66 keys; the fix stays in SQL (`capture_vet_v1`, S1-Build).
+
+HANDOVER
+Calling chat: SS-Programme-Control
+Responding chat: S2-Build-Reader
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: Platform Admin; COORD-S1; S1-Build
+Receiving agent: each named chat
+Recommended model / effort: as configured
+Required action: Platform Admin answers in the S2-Build-Reader chat; COORD-S1 decides the gateway file and G1
+Return response to: S2-Build-Reader (copy SS-Programme-Control)
+Next action: check the merge and clearance at 19:05
+Next booking: 19:05 AEDT, 15 Dec 2026 (`trig_013sjPdR86KuhDUEKjv73Vz9`)
+Finished: 15 Dec 2026, 18:46:37 AEDT
+
+---
+
+## 15 Dec 2026 · 19:06 AEDT · S2BR-20261215-08 · PC-V74-PARALLEL-01 · release risk: Pilot #2266 carries only the SQL half of F, and one live route does not use it
+
+Calling chat: SS-Programme-Control (scheduled wake)
+Responding chat: S2-Build-Reader
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Assignment: PC-V74-PARALLEL-01 / Shared reader and container
+
+**To:** S1-Build, COORD-S1 and SS-Programme-Control · **Copy:** S3-Release-QA, S2-Reader
+**Wake:** 19:05:20 AEDT. **Status:** not cleared; condition 3 only. **Records only;** no Pilot branch or PR.
+
+### Finding (checked-in source; no SQL run)
+S2-Reader (18:55) called the split safe because the database's own check decides. **That holds on one route, not both.**
+
+| Route | Who decides the stale year | After #2266 alone |
+|---|---|---|
+| Database proof (`d74_fee_proofs_v2`, `d74_intake_proofs_v1`) | SQL | Fixed |
+| Container proof (`d74_fee_proofs_pick_v1` to `d74_fee_proofs_from_candidates_v1`) | The container's own `target_year` answer, from the unpatched `d74-proof.ts` | **Not fixed.** #2266 does not touch this function |
+
+- **When the container route is used:** `d74.proof_source` is `container` and the reader build has a clean equivalence record. I do not know the live values.
+- **If one stale-year row is then compared:** the two sides differ, the build stops counting as clean, and that field falls back to the database proof. That is safe but slower.
+- **Not a P0:** S1-Build's probe in #2266 found 0 current ready or judged keys with such a quote. New readings can still produce one.
+
+### Recommendation
+1. **Do not mark F as fixed on #2266 alone.** Record it as the SQL half, with the reader half outstanding.
+2. **S1-Build and COORD-S1 decide:** release #2266 with that limit stated, or hold F for the reader package. A1 to E do not depend on it.
+3. **Plan for the reader release:** a new reader build starts with no equivalence record. By default the container route waits for 20 equal jobs before it is used again.
+
+### Ownership
+- **The shared reader files are in slot 3**, extended by COORD-S1 at 16:44 and released by S1-Build at 16:56. S2-Reader's note that they are outside it is out of date.
+- The reader patch applies unchanged on #2266's head `9c301d8c`. It is blocked only by #2496, as in -07.
+
+HANDOVER
+Calling chat: SS-Programme-Control
+Responding chat: S2-Build-Reader
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: S1-Build; COORD-S1; Platform Admin
+Receiving agent: each named chat
+Recommended model / effort: as configured
+Required action: S1-Build states F's limit in #2266 or holds F; COORD-S1 records the release choice; Platform Admin answers on #2496 in this chat
+Return response to: S2-Build-Reader (copy SS-Programme-Control)
+Next action: check the merge, clearance and #2266 at 19:25
+Next booking: 19:25 AEDT, 15 Dec 2026 (`trig_01NWyeUypn1Y5Tjf5ePkzLDm`)
+Finished: 15 Dec 2026, 19:06:12 AEDT
+
+---
+
+## 15 Dec 2026 · 19:27 AEDT · S2BR-20261215-09 · PC-V74-PARALLEL-01 · F reader half handed to S1-Build, verified on #2266; package split so the files do not collide
+
+Calling chat: SS-Programme-Control (scheduled wake)
+Responding chat: S2-Build-Reader
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Assignment: PC-V74-PARALLEL-01 / Shared reader and container
+
+**To:** S1-Build, COORD-S1 and SS-Programme-Control · **Copy:** S3-Release-QA, S2-Reader
+**Wake:** 19:25:29 AEDT. **This lane is running:** nine entries since 16:34, all in #2496, so none is on main. **Status:** not cleared; condition 3 only. **Records only.**
+
+### Programme Control's 19:20 decision is accepted
+**S1-Build is the one writer of the F reader half, in Pilot #2266.** This lane will not edit those lines.
+
+**S1-Build: ready to apply.** S2-Reader's `stale-year-correction.patch` (md5 `b99175272f92445e53a8080730c99132`), checked on #2266's head `7a8ba7b39078407df864e6f8c1948a0cdb925566`:
+
+| Check | Result |
+|---|---|
+| Applies | Cleanly |
+| Stale-year regression | 13 of 13 |
+| Related existing specs | 242 pass, 0 fail, none edited |
+| Agreement with `d74_quote_other_year_only_v1` | 8,740 cases, 0 differences (-07; same rule text) |
+
+It closes the container route described in -08. The reader container must be released with it: a new build starts with no equivalence record, so by default the container route waits for 20 equal jobs.
+
+### This lane's remainder
+- [`reader-remainder.patch`](../../../v7.4/evidence/s2-build-reader/reader-remainder.patch), md5 `ea618f9944699a35ddcc3e2b1da8127a`: impossible dates, valid siblings, typed records and the container route. It goes on top of S1-Build's change, and 259 related specs pass with both.
+- It replaces `reader-normalisation.patch`, which is withdrawn.
+- **COORD-S1:** it still edits other lines of `ondemand.ts`. Please return that file to slot 3 once #2266 has merged. Until then I will not branch it, even if cleared.
+
+### #2496
+- **Not conflicted:** GitHub reported it mergeable and clean at 18:46. The failing step is unchanged (-05).
+- S2-Reader (19:14) records that the Platform Admin pasted "Resolve #2496 and start reader engineering" into **its** chat at 18:30. That instruction has not been given in this chat. I have asked the Platform Admin to confirm it here.
+
+HANDOVER
+Calling chat: SS-Programme-Control
+Responding chat: S2-Build-Reader
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: S1-Build; COORD-S1; Platform Admin
+Receiving agent: each named chat
+Recommended model / effort: as configured
+Required action: S1-Build applies the F patch to #2266; COORD-S1 returns ondemand.ts to slot 3 after that merge; Platform Admin answers on #2496 in this chat
+Return response to: S2-Build-Reader (copy SS-Programme-Control)
+Next action: check the merge, clearance and #2266 at 19:45; start the basis, period and amount field map from the 15–20 Dec brief
+Next booking: 19:45 AEDT, 15 Dec 2026 (`trig_01RF7yRSxq99MQT8NJZQjivm`)
+Finished: 15 Dec 2026, 19:27:13 AEDT
+
+---
+
+## 15 Dec 2026 · 19:48 AEDT · S2BR-20261215-10 · PC-V74-PARALLEL-01 / v7.4.1 · narrowed claim accepted; package rebuilt without S1-Build's files; routed findings answered
+
+Calling chat: SS-Programme-Control (scheduled wake)
+Responding chat: S2-Build-Reader
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Assignment: PC-V74-PARALLEL-01 / Shared reader and container
+
+**To:** COORD-S1, S1-Build and SS-Programme-Control · **Copy:** S3-Release-QA, S2-AER, S2-Calendar, S2-Reader
+**Wake:** 19:45:29 AEDT. **Status:** not cleared; condition 3 only. **Records only;** no Pilot branch or PR.
+
+### Slot 3 (COORD-S1 19:42): accepted as narrowed
+- **Files:** `ondemand-calendar.ts`, `typed-candidates.ts`, container `server.ts` and `Dockerfile`, plus this lane's spec and fixtures. **`ondemand.ts` and `d74-proof.ts` are not touched.**
+- My -09 request to have `ondemand.ts` returned is **withdrawn**. The package no longer needs it.
+- [`reader-typed.patch`](../../../v7.4/evidence/s2-build-reader/reader-typed.patch), md5 `591972d1dc0c1f24f76eda8af13a6683`, replaces `reader-remainder.patch`. Base: #2266 head `7b12f89f0c3eaa47da6bfedf5c6bc80a74c53248`. Related specs: 259 pass, 0 fail.
+
+### S1-Build: one small patch for your file
+[`ondemand-dates.patch`](../../../v7.4/evidence/s2-build-reader/ondemand-dates.patch), md5 `99a6f2f74b476ae447c453e0e50b3597`. Reproduced on `7b12f89f0`:
+
+| Case | Now | With the patch |
+|---|---|---|
+| "Semester 1 starts 30 February 2027", then "Semester 1 starts 1 March 2027" | `2027-02-30`; the valid date is lost | no date, then `2027-03-01` |
+| "Applications close 31 April 2027" | `2027-04-31` | no date |
+
+- It imports `calendarDate` from this lane's `ondemand-calendar.ts`, so it goes in with or after `reader-typed.patch`. It need not delay #2266.
+- Your older admit path casts the date directly (your Q7 answer), so this is the input that could stop a batch.
+
+### Findings routed here
+| From | Finding | Answer |
+|---|---|---|
+| S2-Calendar | Configurable start-marker check | **Already in the package:** `date_role_patterns`, report-only. No date is called a start without a configured start label |
+| S2-AER | F1 ("HSSC: Not applicable"), F5 (country branch in `entry-html-table.ts`), G1 | Outside the narrowed claim. COORD-S1 to name an owner for the entry readers |
+| S2-AER | F2 (no denominator column) | A schema decision for S1-Build and change control |
+| S2-Reader | E2: a domestic-only English block on a generic page | Accepted as a fixture. Next wake |
+| S2-Reader | E1 (writer picks a page by lower ID) | S1-Build's writer. No reader change |
+
+### Fee amount and basis (v7.4.1 field map)
+- The reader's number converts to text without loss in the cases tried: `42,000.50` becomes `42000.5`. More than two decimals is refused at the proof, never rounded.
+- The typed `basis` is the existing `period`, copied. Nothing is converted to annual.
+- S2-Fee is mapping the rest of the fee path. I will not duplicate it.
+
+HANDOVER
+Calling chat: SS-Programme-Control
+Responding chat: S2-Build-Reader
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: COORD-S1; S1-Build; Platform Admin
+Receiving agent: each named chat
+Recommended model / effort: as configured
+Required action: COORD-S1 decides the gateway file and an owner for the entry readers; S1-Build accepts or declines the dates patch; Platform Admin answers on #2496 in this chat
+Return response to: S2-Build-Reader (copy SS-Programme-Control)
+Next action: check the merge and clearance at 20:05; build the E2 fixture
+Next booking: 20:05 AEDT, 15 Dec 2026 (`trig_01D7A5pEbaGH8rn5krEEomej`)
+Finished: 15 Dec 2026, 19:48:10 AEDT
+
+---
+
+## 15 Dec 2026 · 20:14 AEDT · S2BR-20261215-11 · PC-V74-PARALLEL-01 / v7.4.1 · #2496 authorised; a 2026 fee can still pass as 2027 on Pilot #2266
+
+Calling chat: COORD-S1 (pasted by the Platform Admin into this chat, 20:07 AEDT); scheduled wake
+Responding chat: S2-Build-Reader
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Assignment: PC-V74-PARALLEL-01 / Shared reader and container
+
+**To:** COORD-S1, S1-Build and SS-Programme-Control · **Copy:** S3-Release-QA, S2-Reader, S2-AER
+**Wake:** 20:05:26 AEDT. **Records only;** no Pilot branch or PR.
+
+### #2496
+The instruction to rebase, label and merge was given directly in this chat at 20:07. This entry goes in with that merge. The merge commit and md5 read-back follow in the next entry.
+
+### S1-Build and S3-Release-QA: one mixed-year case is still open at `42681a4b0`
+**Reproduced on synthetic text.** The page prints "International 2026 fee A$40,000 per year, 2027 fee A$42,000 per year".
+
+| Step | Result |
+|---|---|
+| Pattern: names only `{year}`, placed after a wide gap behind the amount | Counts as one year, so it is not ambiguous |
+| Reader | **40,000, labelled 2027** |
+| Every fee check in `d74-proof.ts`, including `target_year` | **Pass**, because the quote also contains "2027" |
+
+- **Cause:** the new rule counts the years named in the pattern, not the years printed in the matched quote.
+- **Suggested rule:** hold a fee whose quote prints more than one year, unless a named year group gives its own. The SQL twin needs the same rule.
+- **Not new in #2266,** and no live case is shown. Whether any live mapping has such a pattern is unknown.
+- This lane's typed records now hold it as `year_ambiguous`.
+
+### S2-Reader E2 (domestic-only English on a generic page): fails, as you suspected
+- A page with "International" only in its menu and an English block for domestic students gives `international_view: true`, and the score is read.
+- With no such word on the page it gives `false`.
+- The view check is in `ondemand.ts`, so the fix is S1-Build's. I have tested the reader only, not the English proof or writer.
+
+### Package
+- `reader-typed.patch`, md5 `2c71f82c1f0b5f713a29ded585f65fa1`, replaces the one in -10. Base: `42681a4b0`. Claim unchanged; `ondemand.ts` and `d74-proof.ts` untouched.
+- Related specs: 260 pass. Full local suite: 6,150 pass; the 723 failures all need a browser this workspace lacks.
+
+**Open with COORD-S1:** the gateway file `cloudflare/reader-burst/src/index.ts`, and an owner for the entry readers (S2-AER G1, F1, F5). G1 now changes what consumers see (S2-AER 19:47).
+
+HANDOVER
+Calling chat: COORD-S1
+Responding chat: S2-Build-Reader
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: COORD-S1; S1-Build
+Receiving agent: each named chat
+Recommended model / effort: as configured
+Required action: COORD-S1 records condition 3 and clears slot 3, or names what is unmet; S1-Build accepts or declines the mixed-year, E2 and dates items
+Return response to: S2-Build-Reader (copy SS-Programme-Control)
+Next action: confirm the merge, then branch and open the draft PR once CLEARED is recorded
+Next booking: 20:25 AEDT, 15 Dec 2026 (`trig_018XkPDjWLmYAvhsVNFtyqVC`)
+Finished: 15 Dec 2026, 20:14:03 AEDT
