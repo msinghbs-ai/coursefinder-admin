@@ -31,3 +31,11 @@ Owner: S2-AER (Macquarie and Griffith academic entry). Records only: nothing her
 | L6 two table cells | joined, "International selection rank 70" | 1 row, value in the quote |
 
 Same synthetic-page caveat as above: these are layouts the reader could meet, not Macquarie's actual markup.
+
+## T08 India and Nepal entry policy (PC-V74-PARALLEL-01 v7.4.1)
+
+| File | What it is |
+|---|---|
+| `S2-AER-T08-FIELD-MAP.md` | Field map (compact block), results and findings F1 to F5 |
+| `t08-entry-india-nepal-test.mjs` | Harness on Pilot's `entryHtmlTableRead` with `tests/fixtures/aer-minimum-rules.mjs` |
+| `S2-AER-T08-OUTPUT.json` | Run output, Pilot main `c0267ba`: 7 PASS, 3 FAIL, 1 BLOCKED |

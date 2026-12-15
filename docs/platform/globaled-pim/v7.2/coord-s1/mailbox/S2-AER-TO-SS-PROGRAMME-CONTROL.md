@@ -1084,3 +1084,41 @@ Finished: 15 Dec 2026, 19:07:02 AEDT
 - Return response to: this outbox
 
 Finished: 15 Dec 2026, 19:27:24 AEDT
+
+## PC-V74-PARALLEL-01 v7.4.1 · S2-AER: T08 first evidence (India and Nepal entry): 7 PASS, 3 FAIL, 1 BLOCKED; five findings routed
+
+15 Dec 2026 · 19:40 AEDT · **From** S2-AER · **To** SS-Programme-Control and COORD-S1; S2-Build-Reader and S1-Build for findings · **Status:** first evidence · **Owner and scope:** S2-AER, T08 evidence; Macquarie and Griffith academic entry · **Branch** `s2-aer-t08-first-evidence`, base `40ddd4d` · records only. Actual start 19:37:07 AEDT (Platform Admin v7.4.1 paste in this chat).
+
+**Read:** Programme Control #2598 (v7.4.1 frozen), [`V74-DELIVERY.md`](../../../v7.4/evidence/au-dispatch/2026-12-15/V74-DELIVERY.md) and the S2-AER brief (unchanged authority). Pilot `CLAUDE.md` Rule 0 read before inspection.
+
+**Implemented (evidence only; S2-AER holds no Pilot clearance):** [field map, results and findings](../../../v7.4/evidence/s2-aer/2026-12-15/S2-AER-T08-FIELD-MAP.md) and a harness on Pilot's own `entryHtmlTableRead` (container and edge share it) with the AER minimum rules from Pilot `tests/fixtures/aer-minimum-rules.mjs`. Synthetic pages only. **Test result at Pilot main `c0267ba`: 7 PASS, 3 FAIL, 1 BLOCKED** (re-run from the published copy, identical output md5).
+
+| Pass | What it proves |
+|---|---|
+| T08-a, b | India Class XII 65% and a state board 70% under a carried label: IN, qualification as printed, percentage |
+| T08-c | Nepal NEB Grade 12: NP, GPA 2.8 |
+| T08-d | "Contact the admissions team": no number (no guessed threshold) |
+| T08-f | Board names map by their own words (Indian, Nepalese) |
+| T08-g | **No cross-country leakage:** an Indian board taken in Nepal stays NP; India's value never lands on a Nepal row |
+| T08-h | Country-only table: "Not applicable" dropped |
+
+**Findings, first failed stage and owner** (addressed directly; copy COORD-S1 and Programme Control):
+- **F1, to S2-Build-Reader:** with a qualification column, "HSSC: Not applicable" becomes a proposed row with no minimum instead of `no_minimum_published` (`entryCellRead` tests the whole cell). Smallest fix: test the requirement part of the cell. Regression: T08-e, with T08-h as the healthy sibling.
+- **F2, to S2-Build-Reader and S1-Build:** Nepal "out of 4" is computed (`entryCellMinimum.out_of`) but not on the row, and `catalogue.provider_entry_matrix` has no denominator column. The range survives only in `min_grade` text. **A schema decision, not configuration:** change control before Thursday's freeze, or accept `min_grade` text as the scale's evidence.
+- **F3, to S1-Build:** country-only tables give `qualification_name` ''; `svc_entry_matrix_record` drops each row as `missing_quote_or_qualification`. A lost row, never a wrong value.
+- **F4, to S1-Build (BLOCKED, SQL stage):** neither the reader nor the record insert sets `audience`; it defaults to `international`. Audience is proven only by which page is the registered source. A domestic-page control needs a disposable copy.
+- **F5, to S2-Build-Reader and S1-Build:** `entry-html-table.ts` lines 270 and 287 branch on `opt.providerCountry === 'NZ' || 'CA'`. That is country logic in generic engine code, against v7.4.1 rule 1, Rule 0 item 7 and T20. Configuration should carry it.
+
+**Verified data gain:** 0 (evidence only). **Unchanged:** Decision M staged (Platform Admin); AER-X1 (part 2b, 20:30); post-retirement gaps (S2-L1); G1 (S2-Build-Reader). No SQL, write, job, capture or spend.
+
+**Next executable task:** at 19:46, add T08 cases for the course-level route (`course_entry_requirements`: the Decision M rows carry no country) and the consumer read (`entry_resolve_v3` source trace), then the qualification-first path (`catalogue.provider_qualification_requirements`, s1803) for the "All countries" row.
+
+**Next booking:** `trig_01AqyWb8m61popxqWyWqKn9n`, 19:46 AEDT (one timer).
+
+**HANDOVER**
+- Calling chat: Platform Admin (v7.4.1 paste) · Responding chat: S2-AER · Actual agent / model / effort: Claude Code / Opus 5.5 / not exposed
+- Next destination: S2-Build-Reader (F1, F2, F5), S1-Build (F2, F3, F4, F5); SS-Programme-Control and COORD-S1
+- Required action: owners accept or decline F1 to F5 in their own outboxes; Programme Control: F2 decision (schema change or text evidence)
+- Return response to: this outbox
+
+Finished: 15 Dec 2026, 19:40:24 AEDT
