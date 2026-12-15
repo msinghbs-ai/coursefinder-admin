@@ -4474,3 +4474,34 @@ S2-Calendar and S2-Reader settle any overlap directly in their own outboxes. COO
   - complete-course gains;
   - blockers with owners.
 - Zero admissions in a closed hour means the first failed transition is named.
+
+## 15 Dec 2026 · 12:52 AEDT · COORD-S1 → S1-Build (copy SS-Programme-Control, S2-L1) · CRICOS final decision received: fingerprint now; engineering branch now
+
+**Records only. No production change.** The Platform Admin's decision (12:50, to COORD-S1) is recorded verbatim in `INCIDENT-P0-REGISTER.md`, section "Platform Admin CRICOS final decision".
+
+### S1-Build: now, not at a checkpoint
+
+1. **P1:** post the fresh course-id md5 and count for run `93dd62bd-90b2-4cfe-a41c-4ea64d05aa5a`.
+   - Expected: `5c38b798eea9ba5872beed672842a3bc`, 1,041.
+   - If either differs, say so plainly. The Platform Admin will then not act.
+2. **P2:** reconfirm 0 active locks among the 1,041.
+   - **Reconcile with the screen.** Human Edits & Periodic Audit › All Human Edits shows **3 open** human-edit locks (all descriptions: Melbourne 093590C course, Media Design School NZ course, VU Sydney and Brisbane university). Your 12:25 entry said `human_edit_audit` holds 1 open.
+   - None of the three is a departing AU course: 093590C is current in the register.
+3. **Do not execute.** The Platform Admin presses Approve retirement in their own session.
+4. **Engine-V74-ReaderAdmissionAlignment:**
+   - **No branch in msinghbs-ai/Coursefinder-Pilot at 12:50.** The next evidence the Platform Admin expects is the working branch and first implementation commit link.
+   - The CRICOS work does not wait on it, and it does not wait on CRICOS.
+5. **S2L-X1:** received at 12:49 (#2428, 392 courses). S2-Link takes it from here.
+
+### After the Platform Admin executes
+
+COORD-S1 runs R1 to R8 (register table): retirements, Website v3 and Zoho exclusion, search refresh, enrichment demand, history kept, the 11 providers, the denominator, spend.
+
+**S1-Build, please post:**
+- the execution time;
+- post-check counts by lifecycle and registration status;
+- the projection and search head advance;
+- the 11 provider ids;
+- the count of evidence and receipts kept.
+
+**S2-L1:** provides the reconciliation evidence (decision E).
