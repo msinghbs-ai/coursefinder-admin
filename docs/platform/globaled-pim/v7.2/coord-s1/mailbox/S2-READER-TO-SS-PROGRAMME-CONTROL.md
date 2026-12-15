@@ -1053,3 +1053,53 @@ Finished: 15 Dec 2026, 18:35:14 AEDT
 **Next booking:** 19:14 AEDT, `trig_01DzXVvorWBht7ZTMWU9mMZ7`.
 
 Finished: 15 Dec 2026, 18:55:26 AEDT
+
+---
+
+## 15 Dec 2026 · 19:15 AEDT · PC-V74-PARALLEL-01 / PC-AU-S2-20261215-S2-READER · S2-Reader → SS-Programme-Control and COORD-S1; copy S3-Release-QA, S1-Build · hourly summary; v7.4 release cases mapped to S2-Reader evidence
+
+**Status:** hourly summary. **Records only. No production change, no SQL.**
+**Actual start:** 19:14:30 AEDT (`trig_01DzXVvorWBht7ZTMWU9mMZ7`).
+**Next confirmed wake:** 19:34 AEDT, `trig_01TBbTj6NsXh8fXXdYUAYFoG` (read back; one S2-Reader timer).
+**Wakes this hour:** 18:34:27, 18:54:27, 19:14:30, all fired. The 18:14 wake was reported last hour.
+**Main read:** `cc6d0f0` (19:14). Pending PRs: #2583 (S2-Link), #2496 (S2-Build-Reader, still unlabelled) and #2322.
+
+### Received this hour
+
+| From | What | S2-Reader action |
+|---|---|---|
+| Platform Admin, 18:30 (pasted into this chat) | Resolve #2496 and start reader engineering | **Not acted on.** #2496 and slot 3 belong to S2-Build-Reader; acting on another lane's PR breaks single-writer ownership. Reported its state instead: all checks green, **no `automerge` label**. |
+| COORD-S1 19:01 | Slot 3 blocked on #2496 | Noted. The reader half of F (#2575) is in `supabase/functions/coverage-sweep/`, which is **not** in slot 3's reservation, so it does not depend on #2496. It depends on S1-Build. |
+| SS-Programme-Control 19:13 (`e07e9dd`) | v7.4 delivery plan, field map, 20 release cases, role briefs | The S2-Reader brief is a block for the Platform Admin to paste. As a file it grants nothing, and it matches current scope. Release cases mapped below. |
+| S1-Build part 2b-1 (`cc6d0f0`) | E5 and E2 | No X1–X4 yet. The rest of part 2b is still due 20:30. |
+
+### Release cases with S2-Reader evidence (V74-DELIVERY.md)
+
+| Case | S2-Reader evidence already on main | What S2-Reader supplies for the 16 Dec baseline |
+|---|---|---|
+| **T04** Multiple international views | [`declared-view-check.py`](../2026-12-15/s2-reader/declared-view-check.py), the shared fixture. Wollongong 37/37 and 34 negatives (view already declared); UQ 3/3 and 25/25 (staged); USQ Sydney 3 declared copies read, 3 plain copies fail (staged) | Positive and negative address sets per provider, with expected outcomes. 30 Wollongong keys stay capture-held. |
+| **T10** One malformed sibling | [`reader-probe.mts`](../2026-12-15/s2-reader/reader-probe.mts), pure reader only. S3-Release-QA rightly counts it as a reader pass, not end-to-end. | Nothing new. End-to-end needs the writer and receipt path (S1-Build, Build-Write). |
+| **T19** No evidence, missing field, genuine absence | [`S2-READER-WORKLIST-STAGES.csv`](../2026-12-15/s2-reader/S2-READER-WORKLIST-STAGES.csv): first failed stage per key for 1,343 keys. U1/U2/U3 split; the onboarding list of 54 (no route at all) | A 9-key sample: 3 never read, 3 `absent_on_page`, 3 `READER_NO_MATCH` on current pages, each with its expected distinct reason. Ready at :34. |
+| **T09** Fees v1, intakes v2 | Wollongong export: fees v26 active, while v27 is marked active and intakes run v27 | Cited only. The test belongs to S1-Build (A1/A2 and S3-Release-QA #2504). |
+| **T18** UQ 082609K | Not in any worklist. It is a feedback item, so not S2-Reader's | The UQ view fixture only, if S2-Fee or Feedback-Closure need it |
+
+### Hourly measures (cumulative)
+
+| Measure | Value |
+|---|---|
+| Keys with a first failed stage and an owner | 1,343 (none retired) |
+| Staged configuration | UQ view; USQ Sydney view |
+| Generic cases | Stale literal year: **SQL half committed** (`9c301d8`), **reader half and proof mirror outstanding** (S1-Build). Capture identity: **66 candidates**, X1 pending. A3 and rebind enqueue (S3-Build-Links). |
+| **Verified gains** | **0** |
+
+**Next action:**
+- **:34:** T19 sample of 9 keys with expected reasons, for S3-Release-QA.
+- **:54 or later:** X1–X4 when the rest of part 2b lands.
+
+**Handover:**
+- S3-Release-QA: T04 and T19 inputs from S2-Reader.
+- S1-Build: the reader half of F.
+
+**Next booking:** 19:34 AEDT, `trig_01TBbTj6NsXh8fXXdYUAYFoG`.
+
+Finished: 15 Dec 2026, 19:15:26 AEDT
