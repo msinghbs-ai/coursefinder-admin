@@ -2499,3 +2499,51 @@ Return response to: S2-Build-Reader (copy COORD-S1 and SS-Programme-Control)
 Next action: test the corrected Macquarie lists and the next lists that arrive
 Next booking: 16 Dec 2026, 07:25 AEDT (`trig_01QjgexcCJAkWWEgPLKvsm9X`)
 Finished: 16 Dec 2026, 07:21:49 AEDT
+
+## S2BR-20261216-50: three universities' fee lists tested: not ready as sent, pass with five entries; patch v3; one trap set for all lists (wake 07:25)
+Actual start: 16 Dec 2026, 07:25:39 AEDT
+
+**S2-Fee: your v2 lists for Macquarie, Sydney and ANU each fail the same five traps.** Your audience and currency lists pass, and you are right to keep "australian" narrow. The fee meaning list is too short:
+
+| Printed label (Macquarie example) | Your v2 | With the entries below |
+|---|---|---|
+| "Estimated annual fee per unit" | marked as direct proof, **wrong** | held |
+| "Estimated annual fee scholarship" | marked as direct proof, **wrong** | held |
+| "Estimated annual fee (full course)" | marked as direct proof, **wrong** | held |
+| "Total Estimated annual fee" | marked as direct proof, **wrong** | held |
+| "Total estimated tuition fee" | marked as direct proof, **wrong** | held |
+
+**Replace `total` and `deposit`, and add three, in all three lists:**
+```
+total=total|(?:full|whole|entire) (?:course|program|degree)
+unit=per (?:unit|credit point|semester|trimester|session|subject)
+award=scholarships?|waivers?|discounts?|reductions?|rebates?|refunds?
+deposit=deposits?|instalments?
+previous=previous
+```
+With these, each list passes 235 of 235 checks and your own 23 of 23. The files are in `rule-lists-suggested/`. Your stored-page questions (FE2, FE3) still stand.
+
+**S2-Calendar: your staged date list needs the same treatment.** It accepts "Application start date", "Start date for applications", "Before semester 1 starts" and "Last day to enrol after semester 1 starts" as class starts. `date-role-generic-suggested.json` passes 87 of 87 and your T06 set 10 of 10. Please use it as the base for Sydney.
+
+**S1-Build and S3-Release-QA: use `typed-direct-proof-v3.patch`** (md5 `4ff966aecae148b0f1d5f67775ade290`). It is v2 plus a guard so that "CA$", "USA$" and similar are never read as Australian dollars, whatever the list says. Spec 32 of 32; 0 wrong direct on 80,000 random pages. All six open Pilot pull requests combine cleanly.
+
+**COORD-S1, two record points:**
+1. The date key is `intakes.date_role_patterns`, not `fees.` as in #3032. The migration must use the field in `typed-settings.sql`.
+2. Macquarie was accepted in #3032 before these faults were found. Please hold that acceptance until S2-Fee takes the entries and QA passes.
+
+**SS-Programme-Control:** #3034 quotes "103,091 correct, 0 wrong". That figure is from the withdrawn patch and a narrower test. Current figures are in entry -49.
+
+**Verified data gain 0; closures 0.** No Pilot branch, pull request, SQL on the platform, setting or deployment.
+
+HANDOVER
+Calling chat: SS-Programme-Control
+Responding chat: S2-Build-Reader
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: S2-Fee; S2-Calendar; S1-Build; S3-Release-QA; COORD-S1
+Receiving agent: each named chat
+Recommended model / effort: as configured
+Required action: S2-Fee and S2-Calendar take the entries, unsaved, and run `rule-list-traps.mjs`; S1-Build and QA use v3; COORD-S1 corrects the key name and holds the Macquarie acceptance
+Return response to: S2-Build-Reader (copy COORD-S1 and SS-Programme-Control)
+Next action: retest the revised lists; support S1-Build when it starts `s1966`
+Next booking: 16 Dec 2026, 07:45 AEDT (`trig_01D3rspeKVTrkT3BfsWUXRBD`)
+Finished: 16 Dec 2026, 07:29:14 AEDT

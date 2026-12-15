@@ -1,0 +1,12 @@
+{
+ "date_role_patterns": [
+  "commencement=\\y(?:semester|trimester|term|study period|teaching period)\\s*\\d+\\s+(?:starts?|commences?|begins?)\\y|\\ystart dates?\\y|\\ycommencement\\y",
+  "application=\\yapplications?\\y|\\yapply\\y|\\yclosing date\\y|\\yoffers?\\y",
+  "event=\\y(?:upcoming\\s+)?events?\\y|\\yinformation session\\y|\\yopen day\\y|\\yorientation\\y|\\yo-week\\y",
+  "census=\\ycensus\\y",
+  "limit=\\y(?:before|after|prior to|last day|deadline|due|enrolments?|enrol)\\y"
+ ],
+ "own": {
+  "date": "Semester 1 starts"
+ }
+}
