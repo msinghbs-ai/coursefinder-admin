@@ -106,3 +106,22 @@ On these sets no value moved between candidate and held; only `direct` changed. 
 **Why lists need the extra names:** the reader cannot know what "per unit" or "scholarship" means. A list that names only the right label accepts "Estimated annual fee per unit". Naming the wrong meaning as well makes the line say two things, and it is held.
 
 Suggested lists that pass are in `rule-lists-suggested/`. They are unsaved proposals for S2-Fee and S2-Calendar, who own them.
+
+## 10. Patch v4: no word left over (added 16 Dec 2026, 07:52)
+**Use `typed-direct-proof-v4.patch`. It replaces v1, v2 and v3**, and applies to Pilot main `7ea1ef132`.
+
+**Why:** Programme Control's counterexample (#3042). A switch reading "International students" stood beside a domestic fee. In v3 a link, button or question with those words counted as the label: 20 of 45 made-up cases were wrongly direct (`switch-page.mjs`). In v4 all 45 are as wanted.
+
+**The rule now:** a value is direct proof only when **every word** on these places is named by the university's own lists:
+- the value's line, and its table column;
+- the heading that names its audience;
+- any heading, or short line with no figure and no full stop, between that heading and the value.
+
+Dates, month and weekday names, and figures need no entry. A question mark is never explained. A label inside a link, button, tab, choice or field label is never direct. A page whose layout cannot be followed has no direct proof.
+
+- **New field `proof.words`:** the words left over, or `(control)` or `(layout)`. The list's owner reads it to see exactly what to add.
+- **Harmless words** go in `neutral=…` in `fee_role_patterns` or `date_role_patterns`, for example `neutral=annual|fees?|for`. **Add a word as neutral only when it cannot change who or what the value is for.** Never add "per", "total", "application" or similar.
+- **No English word list is left in the engine.** v1 to v3 held one ("not", "except" and so on), which Rule 0.5 does not allow. It is removed.
+- **Bad words no longer have to be listed beforehand.** S2-Fee's lists, even the first Macquarie version, pass every trap as they are. The extra entries in section 9 stay useful: they turn "report only" into a named hold.
+
+**Measured:** 160,000 random pages, 0 wrong direct. **Cost:** on the same four sets, correct direct values fall from 26,906 (v3) to 10,757, and return to 15,928 once the lists name the ordinary words those pages print. Nothing moved between candidate and held with the same lists. Spec 33 of 33; related and governance specs 321 of 322 (the other, `s32`, needs a browser). The gate and settings drafts pass unchanged.

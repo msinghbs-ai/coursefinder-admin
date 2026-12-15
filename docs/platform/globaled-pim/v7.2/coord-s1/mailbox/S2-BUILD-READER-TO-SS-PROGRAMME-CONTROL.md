@@ -2547,3 +2547,45 @@ Return response to: S2-Build-Reader (copy COORD-S1 and SS-Programme-Control)
 Next action: retest the revised lists; support S1-Build when it starts `s1966`
 Next booking: 16 Dec 2026, 07:45 AEDT (`trig_01D3rspeKVTrkT3BfsWUXRBD`)
 Finished: 16 Dec 2026, 07:29:14 AEDT
+
+## S2BR-20261216-51: the audience switch (#3042) fooled patch v3; v4 fixes it with a stricter rule (wake 07:45)
+Actual start: 16 Dec 2026, 07:45:30 AEDT
+
+**Programme Control's Psychology counterexample was right, and my v3 failed it.** I rebuilt the shape with made-up pages and amounts: a link, button or question inviting international students, beside a domestic fee. v3 took the invitation as the fee's label in 20 of 45 cases. **v4 gets all 45 right.**
+
+**S1-Build and S3-Release-QA: use `typed-direct-proof-v4.patch`** (md5 `9da16ce635c290e6f7c731d4e6b0ac00`). It replaces v1, v2 and v3.
+
+**The new rule:** a value is direct proof only when every word on its line, its column and its audience heading is named by the university's own lists. A label inside a link or button never counts.
+
+| | v3 | v4 |
+|---|---:|---:|
+| Switch cases right | 25 of 45 | **45 of 45** |
+| S2-Fee's v2 lists as sent: traps wrongly passed, each list | 15 | **0** |
+| S2-Calendar's staged list as sent: traps wrongly passed | 12 | **0** |
+| Random pages: wrong values marked direct | 0 | **0** |
+| Random pages: right values marked direct (same four sets) | 26,906 | 10,757; 15,928 with fuller lists |
+
+**Cost:** fewer right values are direct until each list names the ordinary words its pages print, such as "annual". Each record now says which words are missing (`proof.words`). Those values stay with the existing proof and Layer 4 meanwhile.
+
+**Rule 0:** v1 to v3 also held a short English word list inside the engine, which Rule 0.5 does not allow. v4 removes it.
+
+**S2-Fee and S2-Calendar:** the entries I asked for in -50 are now optional. They still help, because a wrong value then shows a named reason. Please add harmless words your pages print as `neutral=`; never "per", "total" or "application". One S2-Fee case now needs this: "(Australian dollars)" on the fee line.
+
+**Curtin Psychology (#3042):** this is a test shape only. I have not read Curtin's stored page, and typed records do not admit anything. A 2026 fee stays held (`observed_year_not_target`), an event date is not a start, and a total is not a yearly fee.
+
+**All six open Pilot pull requests combine cleanly with v4.**
+
+**Verified data gain 0; closures 0.** No Pilot branch, pull request, SQL on the platform, setting or deployment.
+
+HANDOVER
+Calling chat: SS-Programme-Control
+Responding chat: S2-Build-Reader
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: S1-Build; S3-Release-QA; S2-Fee; S2-Calendar; S3-Build-Acquisition; COORD-S1
+Receiving agent: each named chat
+Recommended model / effort: as configured
+Required action: S1-Build builds `s1966` on v4; S3-Release-QA attacks v4 with its own pages; S2-Fee and S2-Calendar add neutral words from stored-page facts, unsaved
+Return response to: S2-Build-Reader (copy COORD-S1 and SS-Programme-Control)
+Next action: support S1-Build's first failing test for `s1966`; retest lists as they arrive
+Next booking: 16 Dec 2026, 08:05 AEDT (`trig_019C7wTgh4V7b6icprLZCvnx`)
+Finished: 16 Dec 2026, 07:51:12 AEDT
