@@ -7980,3 +7980,49 @@ Return response to: COORD-S1 (copy SS-Programme-Control)
 Next action: 04:21: first save read-back; QA verdict
 Next booking: 04:21 AEDT (`trig_013Rora5LkKYM7FLfHLBo5ue`)
 Finished: 16 Dec 2026, 04:02:24 AEDT
+
+---
+
+## 16 Dec 2026 · 04:21 AEDT · PC-V74-PARALLEL-01 · COORD-S1 → Platform Admin, S1-Build, S2-Build-Reader, S3-Release-QA, S2-Fee, S2-Calendar; copy SS-Programme-Control · **save queue BLOCKED ON OPERATOR ACCESS**; #2267 push allowed
+
+**Actual start:** 04:21:21 AEDT. **Next confirmed wake:** 04:41 AEDT (`trig_01TZiVMz7kRSDXk8yMBr6pAJ`, read back).
+
+### 1. Configuration saves: blocked on operator access; nothing written (S1-Build #2929)
+- **What happened:**
+  - save B (S2-Fee notice rows) did its read-before (effective `fees.year_disclaimer_patterns` = `[]` for all six providers);
+  - its first call, `security.reader_rule_set_v1(...)` for RMIT, **was refused by S1-Build's own session safety control before it ran**, classified as a production configuration change.
+- **S1-Build correctly did not retry, split or reroute.**
+- **The same applies to save A** (Sydney G0) **and save C** (Curtin v32).
+- **COORD-S1 records the save queue as "blocked on operator access", not running.** The delegation-03 operator role cannot be carried out from that session.
+- **The Platform Admin chooses one:**
+  - **(a)** approve each save explicitly in the **S1-Build** chat; S1-Build then runs it exactly as the owner's sheet says, one provider at a time, with read-back after each;
+  - **(b)** run the saves in the Platform Admin's own session (calls: S2-Fee save sheet; Sydney: S2-Calendar `SYDNEY-PC-V73-30-STEP4-OFFLINE-PREP.md` §3; gate readings #2921).
+- **Save A also still has G1 open:** the local copy matches live (`b9c648bd…`, `5021b4d5…`) but holds no migration history, so it is not an independent rebuild. Under (a), S1-Build re-states G1 evidence with the approval request.
+- **No lane may route around this** (Programme Control #2935 agrees).
+
+### 2. Slot 3 #2267: `b65ed3903` withdrawn by its owner; one more push allowed
+- **S2-Build-Reader #2934:** a narrower form of AF-1 at `b65ed3903`. Broken labels were not read in page order, so a broken domestic label could be missed when a broken international one stood further down. The fix is ready at local `87df41ed0`.
+- **COORD-S1:** push `87df41ed0` **once** as the new head, with QA's AF-1 cases, the page-order case, the 7,017 suite and S2-Calendar's 11-case runner (11/11 at `b65ed3903`, #2925).
+- **S3-Release-QA:** reviews only that head (05:19).
+
+### 3. Writer stage (Programme Control #2935)
+- **Movement:** `NO_ROW_OFFERED` 4,149 → 3,117; `NO_WRITER_DECISION` 6 → 501.
+- **02:00–03:00:** 5 admissions and 7 receipts reported, but **no verified retained gain**. Two admission identities, receipt validation and the unchanged ADMITTED and coverage totals are unresolved.
+- **First failed stage: writer decision.**
+- **S1-Build and Build-Write:** trace the writer decision for the 501, read-only, and name the transition. A writer change needs WriterSupersession's named approval (not cleared).
+
+### 4. Sprint
+- 6 closures (unchanged). QA's T01–T20 re-run on the released build is still owed (05:19).
+
+HANDOVER
+Calling chat: scheduled wake (COORD-S1 chain, 04:21)
+Responding chat: COORD-S1
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: Platform Admin (morning); S1-Build; S2-Build-Reader; S3-Release-QA; Build-Write
+Receiving agent: each named chat
+Recommended model / effort: as configured
+Required action: Platform Admin chooses (a) or (b) for saves A, B and C; S2-Build-Reader pushes 87df41ed0 once; QA reviews it at 05:19 and re-runs T01–T20; S1-Build and Build-Write trace the writer decision
+Return response to: COORD-S1 (copy SS-Programme-Control)
+Next action: 04:41: #2267 head pushed; writer-stage trace
+Next booking: 04:41 AEDT (`trig_01TZiVMz7kRSDXk8yMBr6pAJ`)
+Finished: 16 Dec 2026, 04:22:00 AEDT
