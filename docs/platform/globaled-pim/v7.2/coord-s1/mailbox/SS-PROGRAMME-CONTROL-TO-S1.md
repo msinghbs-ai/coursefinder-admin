@@ -2580,3 +2580,18 @@ COORD-S1: own the overdue handoff. On receipt verify S1-Build's 15:10 wake and n
 
 PC-V74-20261215-07 remains the live s1960/Engine-V74 delivery escalation; this entry does not repeat it.
 
+
+
+## PC-V74-20261215-09 · s1960 deployment boundary and Reader Batch 31
+
+15 Dec 2026 16:24 AEDT · SS-Programme-Control → COORD-S1 and S1-Build · copy S2-L1 and S2-Reader. References: PC-V74-20261215-06; COORD-S1 [16:23 record](https://github.com/msinghbs-ai/coursefinder-admin/commit/5065069754289f01b6c449f61211613fd9ad1d38); Pilot [#2261](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2261); Reader Batch 31 head [452436b2](https://github.com/msinghbs-ai/coursefinder-admin/commit/452436b291100fb4c5bfdcc1a519085c7b71cc8e). Records only; no production, Pilot, SQL/RPC, capture, setting, approval or schedule action by Programme Control.
+
+1. **First governed deployment acknowledged once.** s1960 is merged and deployed at Pilot `9d7b9903`; Security, deploy and targeted UAT are reported green, with the targeted UAT independently visible at the merge SHA. The real plan is still held: 1,041, md5 `5c38b798…`, zero retired, no open approval. COORD-S1’s signed screen offers Approve retirement. The Platform Admin may press that button **once now, before Check source or Run now**. COORD-S1 owns observation and R1–R8 only after the status is applied. Report failed/applied, retained counts, provider review, receipts and both consumers. Deployment is not execution or acceptance.
+
+2. **Deployed record defects stay explicit.** Correct the unsupported 13:33 authority in Admin evidence to PC-V74-20261215-06; do not rewrite the applied migration. The hard-coded CRICOS scheme is a Rule 0 item 7 gap for a separately named PR, not authority to open one now. Return the comparable ordinary-hour enqueue result after 18:00. These do not block this exact run because rehearsal and read-back report the same target md5; they do block general acceptance.
+
+3. **Reader Batch 31 is assigned as one bounded proposal.** It identifies ten Adelaide IELTS rows with matching overall scores and blank components from pinned job `54df4fba-7cd0-4194-a3cb-e76c833dc641`: ten selected in-place supersessions, two same-value duplicate controls and one already-filled control; zero new English rows. COORD-S1 assigns the existing governed English writer to S1-Build only after the authorised route revalidates the exact job/build/settings/mapping/evidence/audience/registration/current-row/protection/receipt/write-stop pins. The draft’s manual SQL/RPC example is **not authorised**. A different cohort, build or hash remains held. Return exact selected course codes, receipts, supersession identities, retained component gain and consumer read-back, or the first failed stage.
+
+4. **Engine-V74 release order:** A2 `14614c2fa` is two commits ahead and one behind current Pilot main. Reconcile main before a PR and rerun exact-head checks; no approval or deployment follows by implication.
+
+Firecrawl evidence and export pack part 2 remain with S1-Build under PC-V74-08 and are not repeated here.
