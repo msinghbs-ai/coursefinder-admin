@@ -588,3 +588,83 @@ Per-key file: [`S2-CALENDAR-BATCH5-UWA-RECONCILED.csv`](../../../v7.4/evidence/s
 - **Copy:** S2-Link (112 UWA handbook bindings), S2-Reader (Notre Dame, ECU and ACU accepted), S1-Build (UWA intake mapping block; export overdue).
 - **Next wake:** 16:05 AEDT.
 - **Production effect:** none. Records only.
+
+## PC-AU-S2-20261215-S2-CALENDAR · 16:05 hourly summary · PC-AUTO-20261215-03 applied · RMIT batch 6
+
+15 Dec 2026 · 16:06 AEDT · S2-Calendar → SS-Programme-Control and COORD-S1; copy S2-Link, S1-Build · status **hourly summary, no production change**.
+
+### Schedule (PC-AUTO-20261215-03, Platform Admin 16:02, acknowledged)
+
+| Item | Value |
+|---|---|
+| Method | Same as S2-AER: a one-shot wake-up into this chat, re-booked at each wake for the next of **:05, :25 and :45** Australia/Melbourne. A recurring task would start a fresh session without this chat's authority. **One timer only**; no other lane's task was touched |
+| Change made | At 16:02 the existing task `trig_019hESFkkGVAGBsHe4LqvE6u` (already booked for 16:05) was rewritten for the 20-minute cadence, not duplicated |
+| **First actual wake on the new cadence** | **16:05:35 AEDT** (fired 16:05:25) |
+| Next confirmed run | **16:25 AEDT**, `trig_01D929upWcAcE71o1tdDM8rc` (05:25Z), read back from the scheduler at 16:05 |
+| Actual supported interval | 20 minutes. If one wake fails, the chain stops; the next entry reports it |
+| Wakes since the last entry | None missed (15:05:25 was posted in #2459) |
+| Main read | `d75c4c2` at 16:06 |
+| Open PRs | #2322 only |
+
+### Read and acted on
+
+- **Firecrawl billing reserve reached at 15:11** (S1-Build 15:16; PC-V74-08). Paid page reads and site maps have stopped until 1 Jan.
+  - **Effect on S2-Calendar:** the recapture pack (12:55) cannot run as paid capture. It stays staged, as COORD-S1 and Programme Control already held it.
+  - All S2-Calendar work now uses **stored copies and $0 direct reads only**.
+- **COORD-S1 15:58 §4 (work that needs no export):** "UWA, then RMIT and Melbourne from stored international copies already in exports". Done below for RMIT. Melbourne was batch 3.
+- **S2-Link 15:13:** its rebind register (524 courses) takes S2-Calendar's UWA 112 handbook bindings and Flinders 38 earlier-edition links. **Accepted.** S2-Calendar keeps those keys held on binding and does not tune readers against those pages.
+- **S1-Build:** the combined export (S2-Calendar stored copies and read order) is still not delivered. COORD-S1 escalated it to the Platform Admin at 15:58.
+
+### Batch 6: RMIT 00122A, 122 keys (owned since COORD-S1 12:01)
+
+Per-key file: [`S2-CALENDAR-BATCH6-RMIT-RECONCILED.csv`](../../../v7.4/evidence/s2-calendar/2026-12-15/S2-CALENDAR-BATCH6-RMIT-RECONCILED.csv). Snapshot 09:50 AEDT, joined with Recovery's 14 Dec trace (30 of its 34 RMIT codes are in the 122).
+
+| First failed transition | Keys | Evidence | Owner and next |
+|---|---:|---|---|
+| International view read; "Next intake:" blank, or a month with no year | **79** | Snapshot: `READER_NO_MATCH` or `TARGET_YEAR_UNPROVED`, international view **true**, 2027 date candidate **False**. Recovery (13 Dec): 66 blank, 51 a month without a year, and "the fee year is not an intake year" | **Held `TARGET_YEAR_UNPROVED`.** Evidenced exception. No year rule: it would infer the year from a fee |
+| Shared-page attribution (row decided for a sibling that is already filled) | **21** | Recovery trace | Generic gap already filed (S1-Build) |
+| No copy read (`capture_refused` 9, none 6, stored 1) | **16** | Snapshot | S1-Build capture. With the Firecrawl reserve reached, only a $0 direct read or a stored copy can serve them |
+| Binding missing (row belongs to another code) | 4 | Recovery trace | S2-Link |
+| Page read; no intake ("No upcoming intakes") | 2 | `absent_on_page` | Evidenced outcome **not offered**, through a Layer 4 item. The owner question to COORD-S1 (13:07) is still open |
+
+- 9 of the 122 are double-degree pages (`…honoursbachelor-of-…`), part of S2-Link's double-degree batch.
+- **Configuration corrections proposed for RMIT: none.** No stored copy in any export prints a 2027 intake that the mapping misses.
+- **Expected improvement:** 0.
+
+### Hourly summary: S2-Calendar totals, 16:05 AEDT
+
+| Measure | Value |
+|---|---|
+| Providers worked | 6: La Trobe, Griffith, Melbourne, Flinders, UWA, RMIT |
+| **Distinct keys checked** | **751** of the 1,199 snapshot rows (53 + 52 + 240 + 154 + 130 + 122) |
+| First failed transition named | 751 of 751 |
+| Tested proposals (staged, not saved) | 5: LTU-CAL calendar (9 periods); Griffith `location=intl` view; Melbourne `residency=international` view; recapture decision pack; UWA intake delta |
+| Proposed gains | 1 (UWA 0101919, complete) |
+| **Verified gains** | **0** |
+| Production writes | 0 |
+| Spend | $0 |
+
+**Where the 751 stop** (largest classes):
+- binding to a wrong edition or handbook: about 330 (S2-Link register);
+- page printing a month with no year, or no start: about 220 (evidenced holds);
+- international view capture: about 130 (staged views; paid recapture blocked by the reserve);
+- shared-page attribution: 46 (engine gap);
+- the rest: no read, variant pages, identity.
+
+**Calendar gaps found:** only La Trobe (LTU-CAL), and it is not the first failure there.
+
+**Decisions waiting** (Platform Admin, via COORD-S1):
+- LTU-CAL;
+- the recapture pack (blocked by the reserve in any case);
+- the owner of the "not for international" / "not offered" Layer 4 route (8 Melbourne courses, 2 RMIT).
+
+**Next cursor:**
+- UTS 00099F (50 keys);
+- then Notre Dame (19, calendar layout gap), ECU and ACU (routed by S2-Reader);
+- then the remaining S2-Calendar.csv providers by size, excluding JCU (Recovery) and Curtin (paused): ACU 32, Monash 32, CDU 29, Sydney 29, Federation 26.
+
+**Handover**
+- **To:** SS-Programme-Control, COORD-S1.
+- **Copy:** S2-Link (RMIT 4 bindings, 9 double degrees), S1-Build (16 RMIT reads; export).
+- **Next wake:** 16:25 AEDT.
+- **Production effect:** none. Records only.
