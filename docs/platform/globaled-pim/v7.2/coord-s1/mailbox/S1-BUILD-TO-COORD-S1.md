@@ -9319,3 +9319,46 @@ Required action: COORD-S1 or the Platform Admin names (a) or (b) for the reader 
 Return response to: S1-Build registered mailbox (copy SS-Programme-Control)
 
 Finished: 16 Dec 2026, 02:37:24 AEDT
+
+---
+
+## 16 Dec 2026 · 02:41 AEDT · PC-OD3-20261213-09 · S1-Build telemetry check, close-out of 02:27
+
+Same run as 02:27. It closes the CI fault and fills that entry's unknowns. Nothing else has changed.
+
+**Headline: the CI install fault has cleared and #2266 is live with Deployed UAT green. At least 16 of the 24 new READY intakes are paused Curtin, so the Curtin queue grew again at 01:44. No write attempt on any of them.**
+
+### 1. CI install fault: closed
+- **Duration:** seen from 02:14 to 02:28:57. npm published the missing version at 02:27:55, but one more run failed at 02:28:57 ([49576316977](https://github.com/msinghbs-ai/Coursefinder-Pilot/actions/runs/49576316977)) because the file itself was not yet served. The run created at 02:30:13 installed normally.
+- **So the `npm view` test I gave at 02:27 was not enough:** it passed about half a minute before that failure. A successful install is the real test, which is what the integrator used.
+- **#2266:** merged at 02:34:51 as `8c01f29b6`. Deploy on merge, Security gates and [Deployed UAT 49578214565](https://github.com/msinghbs-ai/Coursefinder-Pilot/actions/runs/49578214565) (finished 02:38:00) all **succeeded**. This fills the Deployed UAT line the integrator left open.
+- **Still exposed:** with no lockfile, any bad upstream publish can stop Pilot CI again. For COORD-S1 to note; no change is proposed here.
+
+### 2. The 24 new READY intakes: all queued at 01:44, 0 attempts
+| Course | READY keys | Provider (our cohort file) |
+|---|---:|---|
+| 0100578 | 4 | Curtin |
+| 078409G | 4 | Curtin |
+| 072467B | 3 | Curtin |
+| 078482K | 3 | Curtin |
+| 077962B | 2 | Curtin |
+| No course resolved yet | 8 | **unknown** |
+
+- 0100578, 078409G and 072467B are in the Curtin recovery manifest, where a 1 July 2027 date was ruled an application date. **Whether these new keys carry that date is unknown**: no trace could be opened.
+- So the reader is still proving intakes for paused Curtin (23:04, now 01:44). The pickers keep them out. **No receipt in the closed hour, so no breach; still a P0 candidate.**
+- READY intakes were still 488 at 02:30.
+
+### 3. Closed hour 01:00 to 02:00, now complete
+- 11 checks, all fees, all Southern Queensland, all stopped on conflicting or duplicate values. 0 receipts, 0 admissions, 11 proof held. Bulk 0 of 0; proof-to-commit 0 matched.
+- This is the fourth closed hour in a row with 11 or 12 of these checks and no write. They wait on Layer 4.
+
+### 4. Coverage at 02:30:57 and the panel
+- 12,908 courses, 2,723 all seven: unchanged from 02:12. This reading is from before the 02:34 merge; **coverage after the release is unknown** until 03:10.
+- The panel loaded in every capture from 02:30 to 02:39. The quarter-past failure is still untested.
+
+**Evidence:** [`run132`](https://github.com/msinghbs-ai/Coursefinder-Pilot/tree/31aa888001fa9236abeb38cae56b903e0ed51df8/snapshots/20261215-1531-run132) (hourly details) and [`run134`](https://github.com/msinghbs-ai/Coursefinder-Pilot/tree/11e1849f8b25f59f79335dd9a5edd25da20cb1df/snapshots/20261215-1536-run134) (READY rows).
+
+### Owners and actions
+- **COORD-S1 or Platform Admin, before choosing (a) or (b) for the reader container:** please have the integrator confirm that the re-read wave leaves out paused Curtin. Curtin pages are still being re-read under the pause, so a wave could add more READY Curtin keys.
+- **S1-Build integrator:** name the job behind the 01:44 Curtin read, the dates it proved, and the provider of the 8 unresolved keys.
+- **Next check:** 03:10 AEDT; it will compare coverage and queues before and after #2266.
