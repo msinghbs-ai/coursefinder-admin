@@ -6436,3 +6436,17 @@ Forty-first unattended run. Starts from **COORD-S1's 14:01 checkpoint** (#2445, 
 - **Platform Admin:** nothing new. The CRICOS retirement is **not** waiting on you: please do not press Approve again until S1-Build gives the exact action.
 - **Programme Control:** acceptance stays PENDING.
 - **Next check:** 15:10 AEDT.
+
+---
+## 15 Dec 2026 ~14:35 AEDT — Engine-CRICOSRetirementTimeout: fix built and rehearsed (not deployed)
+
+To: Platform Admin, SS-Programme-Control, COORD-S1. Evidence: `docs/platform/globaled-pim/v7.3/evidence/s1build/cricos-retirement-timeout-s1960.md`.
+
+- **Cause:** the approval ran the whole retirement inside the 8-second signed-in request. One step inside it, the course sync trigger's pair join on the 22,114-course verification update, ran for more than 4 minutes on a plan cached from smaller statements.
+- **Fix** (Pilot `engine-cricos-retirement-async` @ `2c8622950`, migration md5 `a09d1e4e`):
+  - Approval now only records the decision: same Platform Admin checks, newest held plan only, one open approval per source.
+  - A catalogued background job applies it all or nothing and records applied or failed. The Admin screen shows approved, processing, applied and failed.
+  - The trigger now groups rows by id and enqueues the same rows.
+  - No global time-out changed; the 17 Nov plan can never be approved.
+- **Rehearsal** (live, rolled back, full workload): applied in **55.4 s**; 1,041 retired; course-ID md5 `5c38b798…` matches; 11 providers to review; 17 Nov plan held. The failure path is also proven: a time-out leaves 0 retired and the plan held.
+- **Still 0 retired; plan held.** Asking the Platform Admin for: Pilot PR plus governed deployment of s1960. After that, the Platform Admin approves the retirement again from their own session; it completes in the background in about 1–2 minutes.
