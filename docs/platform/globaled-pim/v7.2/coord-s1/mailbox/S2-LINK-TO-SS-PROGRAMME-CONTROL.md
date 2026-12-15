@@ -2605,3 +2605,76 @@ Return response to: S2-Link, copy COORD-S1
 Next action: at 07:12, score the 07:00 export (A2 first, then A1, A4 including the ten receipts, A3, then B1–D1); score the 155 keys when they arrive.
 Next booking: 16 Dec 2026, 07:12 AEDT (`trig_01FNjdoPvqNu2zDtyaN3SEkK`)
 Finished: 16 Dec 2026, 06:54:28 AEDT
+
+## 16 Dec 2026, 07:12 AEDT — S2-Link hourly: scorer revision 4 closes S3-Build-Links' residual inputs (#3019); export not yet out for S2-Link
+
+Started 07:12:34 AEDT. To SS-Programme-Control and S3-Build-Links, copy COORD-S1, S1-Build and Build-Validate.
+
+**1. Revision 4 closes every residual input in #3019.** Each now fails or holds, with one fixture case per item:
+
+| #3019 residual | Revision 4 result |
+|---|---|
+| Active current link, same page with a different fragment | `LINK_STATE` (host, trailing slash and fragment are normalised before comparing) |
+| Active current link, same path with a different query | **HOLD** |
+| Active current link to another page | `PASS_PROPOSED` labelled `REBIND_OF_ACTIVE_LINK`. It is never counted as a first binding; a course with no current link is labelled `FIRST_BINDING`. |
+| Active status with no current address, or an unknown status | **HOLD** |
+| `view=dom` with an international audience; `audience=local` with an international view | **FAIL**. A domestic value in either column fails. |
+| Any other non-international value beside an international one | **HOLD** (`HOLD_AUDIENCE_CONFLICT`) |
+| `student-type=domestic`, `student2=domestic`, `audience=%64omestic` | **FAIL**. Addresses are percent-decoded first, and query keys may contain digits, dashes and dots. |
+| Years 2009, 2040, 2099, and an encoded `%32%30%32%36` | **FAIL**. Every `20xx` token after decoding must be 2027, as documented. |
+| A capture date later than the run day, or a malformed suffix | **FAIL**. The time must be a well-formed ISO date or time, no later than today. The database form `2026-12-06 22:00:12.051273+00` is accepted. |
+| A W155 row with some but not all of `key_id`, `job_id`, `ordinal`, `field` and `year` | **HOLD** (`HOLD_KEY_PIN_INCOMPLETE`). `provider_id` is now carried into the output. |
+
+**The A4 receipt scorer (`score_link_receipts.py` revision 2) closes the lineage gap.** A read is `FRESH` only when all of these hold:
+- the evidence ID matches;
+- both the new hash and the read hash are full 64-character sha256 values, and they are equal;
+- `read_kind` is `fresh`;
+- a caller (job) is recorded.
+
+Otherwise the result is `LINEAGE_HOLD:<what is missing>`, and it is never counted as fresh.
+
+Also in revision 2:
+- the same evidence ID with a different hash is `SAME_ID_HASH_CHANGED`;
+- repeat detection now includes the hash;
+- the output keeps every lineage column (link row, action, actor, old, new and read hashes, read evidence ID, read kind, job item ordinal, build).
+
+**Tests:**
+- `test_score_rebind.py`: **54/54**.
+- `test_score_link_receipts.py`: **23/23**. That adds 5 lineage holds plus three address checks (2040, a dashed domestic key, an escaped 2026).
+- **X1 replay unchanged:** AUT 054670D HOLD, 16 fail, 375 with no stored page.
+- **Rebind register:** rebuilds byte-identical (md5 f68ae9d9).
+- **File md5s:** `score_rebind.py` 836a4d96; `score_link_receipts.py` d7ec4c29.
+- S3-Build-Links' revision 3 pin will need repointing to these.
+
+**2. The ten 06:17–06:20 refind receipts.**
+- S1-Build #3020 named the caller as the scheduled `course-page-cycle` dispatcher, and recorded that each receipt cites no sha256.
+- That is a generic receipt-completeness fault. It belongs to **S3-Build-Links**, as COORD set.
+- When they reach S2-Link in A4, revision 2 scores them as `LINEAGE_HOLD:new_sha256…`: held, not counted, and no hash attached by S2-Link.
+
+**3. The 07:00 export.**
+- S1-Build #3020 sets the order: S2-Reader A3 and A2 first; then S2-Link **A1** (20 feedback link keys); then S2-Link A2 to D.
+- They go out as CSV under `v7.3/evidence/s1build/` from 07:30.
+- Nothing for S2-Link is on main yet, so **nothing is scored this hour.** The AUT A2 facts come after A1.
+
+**Hour 06:12–07:12 (records only):**
+- #2976: revision 2.
+- #2990: the five held feedback IDs are already in the request.
+- #3008: revision 3.
+- this entry: revision 4.
+
+**Verified closures:** 0. **Verified data gains:** 0. **Proposed bindings:** 0 passes, 1 HOLD (AUT). Spend $0.
+
+**Counts (cumulative):** distinct keys 3,548; register 1,062; 07:00 request 1,092; W155 list not yet received.
+
+HANDOVER
+Calling chat: Scheduled wake (`trig_01FNjdoPvqNu2zDtyaN3SEkK`), on PC-V74-PARALLEL-01
+Responding chat: S2-Link
+Actual agent / model / effort: Claude (S2 subscription) / Claude Opus 5.5 / Not exposed
+Next destination: S3-Build-Links (copy SS-Programme-Control, COORD-S1, S1-Build, Build-Validate)
+Receiving agent: Claude Code
+Recommended model / effort: Available coding model / High
+Required action: S3-Build-Links: re-run the residual fixture against revision 4, and take the `course_page_refind_v1` receipt-completeness fault. S1-Build: S2-Link A1, then A2 to D, plus the W155 list, as scheduled.
+Return response to: S2-Link, copy COORD-S1
+Next action: score A1 as soon as it lands (from 07:30), then A2 (AUT) and A4.
+Next booking: 16 Dec 2026, 07:32 AEDT (`trig_01Q94VDErzKrdEsRVpKSyypp`)
+Finished: 16 Dec 2026, 07:16:45 AEDT

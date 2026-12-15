@@ -21,7 +21,10 @@ UNSW = '22657140-1cb0-4fa7-91df-90518ea8b35b'
 direct = [('V-QUERY-YEAR-2026', 'https://www.unsw.edu.au/study/postgraduate/a?year=2026', 'FAIL_EDITION_2026'),
           ('V-AUDIENCE-DOMESTIC', 'https://www.unsw.edu.au/study/postgraduate/a?audience=domestic', 'FAIL_DOMESTIC_VIEW'),
           ('V-DOMESTIC-PATH', 'https://www.unsw.edu.au/domestic/postgraduate/a', 'FAIL_DOMESTIC_VIEW'),
-          ('V-EDITION-2028', 'https://www.unsw.edu.au/study/postgraduate/2028/a', 'FAIL_EDITION_2028')]
+          ('V-EDITION-2028', 'https://www.unsw.edu.au/study/postgraduate/2028/a', 'FAIL_EDITION_2028'),
+          ('V-YEAR-2040', 'https://www.unsw.edu.au/study/postgraduate/2040/a', 'FAIL_EDITION_2040'),
+          ('V-DASHED-KEY-DOMESTIC', 'https://www.unsw.edu.au/study/postgraduate/a?student-type=domestic', 'FAIL_DOMESTIC_VIEW'),
+          ('V-ESCAPED-2026', 'https://www.unsw.edu.au/study/postgraduate/%32%30%32%36/a', 'FAIL_EDITION_2026')]
 for case, u, want in direct:
     v = ns['url_verdict'](UNSW, u); good = want in v.split(';'); ok += good
     print('ok  ' if good else 'FAIL', case, v)
