@@ -53,6 +53,9 @@ CASES = [
     ('N6 two roles on one line', 'Semester 1 starts and applications close 15 February 2027', 'HELD'),
     ('N7 bare date, no label', '15 February 2027', 'HELD'),
     ('N8 start word, wrong date for the period', 'Semester 1 starts 1 March 2027', 'HELD'),
+    # Added 16 Dec 02:05 after S2-Build-Reader #2854: in a multi-line block, a line that prints its own date must not take the role of
+    # the line above. Line by line, "21 January 2027" under "Classes start 1 March 2027" has no label of its own, so it is held.
+    ('N9 dated line under a dated start line (role must not carry over)', '21 January 2027', 'HELD'),
 ]
 fail = 0
 for name, line, want in CASES:
