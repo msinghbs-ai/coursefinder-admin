@@ -13,12 +13,12 @@
 # Usage: python3 -I t06-date-role-fixtures.py
 import re, datetime
 
-ROLES = [  # proposed Curtin date_role_patterns (generic wording; configuration, not engine code)
-    ('commencement', r'\b(?:semester|trimester|term|study period|teaching period)\s*\d+\s+(?:starts?|commences?|begins?)\b|\bstart dates?\b|\bcommencement\b'),
-    ('application', r'\bapplications?\s+(?:open|close)s?\b|\bclosing date\b|\bapply by\b'),
-    ('event', r'\b(?:upcoming\s+)?events?\b|\binformation session\b|\bopen day\b|\borientation\b|\bo-week\b'),
-    ('census', r'\bcensus\b'),
-]
+# Staged rows are PostgreSQL ARE patterns, where the word boundary is \y (\b is a backspace there; S2-Build-Reader #2793).
+# The staged JSON (S2-CALENDAR-CURTIN-DATE-ROLE-PATTERNS-STAGED.json) is the source; Python needs \b, so \y is translated here only.
+import json as _json, os as _os
+_STAGED = _json.load(open(_os.path.join(_os.path.dirname(_os.path.abspath(__file__)), 'S2-CALENDAR-CURTIN-DATE-ROLE-PATTERNS-STAGED.json')))['date_role_patterns']
+assert all('\\b' not in r for r in _STAGED), 'staged rows must use \\y, not \\b'
+ROLES = [(r.split('=', 1)[0], r.split('=', 1)[1].replace('\\y', '\\b')) for r in _STAGED]
 CAL = {'semester 1': datetime.date(2027, 2, 15)}  # the only Curtin 2027 start on record; no other is assumed
 MON = {m: i for i, m in enumerate(['january', 'february', 'march', 'april', 'may', 'june', 'july', 'august', 'september', 'october', 'november', 'december'], 1)}
 
