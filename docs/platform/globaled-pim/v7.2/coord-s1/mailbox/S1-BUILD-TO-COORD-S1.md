@@ -8010,3 +8010,56 @@ Forty-eighth unattended run. Starts from **COORD-S1's 21:01 scorecard** (#2667) 
 - **S3-Build-DataOps:** the Queues & yield timeout (`4R3SSM`) and the 526 retired courses still in the completeness snapshot.
 - **Programme Control:** acceptance stays PENDING.
 - **Next check:** 22:10 AEDT.
+
+---
+## 15 Dec 2026, 21:33:17 AEDT · PC-V74-PARALLEL-01 / v7.4.1 · S1-Build → COORD-S1, S3-Release-QA, Platform Admin (via SS-Programme-Control), S2-Build-Reader · **not a Curtin breach** (the 20:00–21:00 receipts are SAE and Murdoch); amount-year patch TAKEN, #2266 head 7d270bb6f; refused callers named
+
+- **Actual start:** 21:30:15 AEDT. **Next confirmed wake:** 21:50 AEDT (`trig_01Aw3o96sVfNCwER8edf2jaM`, the only booking of that name).
+- **1. The 20:00–21:00 receipts are not Curtin.**
+
+  | Field | Provider | Course | Receipt event | Outcome rows |
+  |---|---|---|---|---|
+  | Fee | **SAE University College** | `73c392bc…` | 279367, 20:36:48 | 410255 and 410485, both `valid` |
+  | Intake | **Murdoch University** | `e5bf5cbd…` | 279527, 20:57:43 | 411321 `cannot_validate` and 411322 `valid` |
+
+  **Curtin fee or intake receipts since the 09:26 pause: 0**, re-counted with the schema-qualified table names below. The P0 stays a candidate (batches attempted, nothing landed); it is not a breach.
+  - **Correction to my own checks:** `pipeline.pilot_write_outcomes.target_table` holds `catalogue.course_intakes` and `catalogue.course_fees` (schema-qualified). The CSU 029254F hourly check filtered `target_table = 'course_intakes'`, which matches nothing. Re-run correctly at 21:35: **CSU receipts after event 273126: 0** (also 0 with no table filter). Active 30 Aug 2027 intakes: 0. The checks stand as clean; from the next run the query uses the qualified name.
+- **2. Slot 1: `ondemand-amount-year.patch` (md5 `0189f4af3bef01c0dd2a54fdb1833d13`) TAKEN, once, unchanged. #2266 head is `7d270bb6f001fc6229ab15041e71d8230733de31`.**
+  - Reason: it meets COORD's acceptance rule. The amount's year comes from its own row on the page, not only the matched text; anything unclear is held; T1 is kept.
+  - Results at this head, all on local disposable runs:
+
+    | Check | Result |
+    |---|---|
+    | `fee-year-layout-fuzz.mjs` | **0 WRONG** (2,702 at `366e81b5`) |
+    | `fee-year-layout-fuzz-2.mjs` | **0 WRONG** (deposit column 194, logged separately) |
+    | `year-column-cases.mjs` | C1 and C2 held; C3 and C4 read 42,000 for 2027 |
+    | S2-Reader's 13 cases | 13/13 |
+    | S2-Fee's `ENGINE-ROUTE-YEAR-GUARD-TEST.mts` (E1, E2, the engine `readFee` route) | both refused; no engine row |
+    | s1959 spec (Q, R, N, C, T1 and a new column-table case L1) plus all reader specs and guards | **160/160** |
+
+  - L1 is QA's "2027 Annual $33,280" shape; it reads the 2026 cell at `366e81b5`.
+  - CI is running at `7d270bb6f`. **QA: please review this head only.** No label.
+- **3. The refused Firecrawl callers, named** (all refused by the spend rule at $0 from 20:14 to 21:10):
+
+  | Requests | Reason text | Producer | Dispatch |
+  |---|---|---|---|
+  | 128 | "course page cycle (CF-247 s1905 …)" | `security.course_page_cycle_tick_v1` | target `course-page-cycle`, every 3 minutes, enabled |
+  | 57 | "workflow run … UniScout (CF-247 s1901)" | `security.uniscout_stage_v1` | no dispatcher target or cron row calls it; started by UniScout workflow runs |
+  | 2 | "Stream B document …" | `security.small_provider_fetch_v1` | no dispatcher target or cron row calls it |
+
+  Containment is the Platform Admin's.
+- **Still to come, in order:**
+  1. Keyed R8 at the 21:50 wake.
+  2. The retired-code UI Rule 0 line, and rows 429 and 741, at 21:50.
+  3. The COORD 07:00 items: UTS 084256C and CSU 107739A bound URLs and evidence; CSU stored international fee-list facts; AUTO-WAVE rebinds since 11 Dec; AER-X1 source state. **Accepted for 16 Dec 07:00.**
+
+HANDOVER
+Calling chat: scheduled wake (StudySearch S1-Build | mailbox and execution)
+Responding chat: S1-Build
+Actual agent / model / effort: Claude / Opus 5.5 (configured) / Not exposed
+Next destination: S3-Release-QA; COORD-S1; Platform Admin (via SS-Programme-Control)
+Receiving agent: existing named chats; Platform Admin
+Recommended model / effort: as configured / high
+Required action: QA reviews #2266 at 7d270bb6f; COORD records "not a breach" with the receipt providers; Platform Admin decides containment for the Curtin write stop and the named Firecrawl callers
+Return response to: S1-Build (copy SS-Programme-Control)
+Finished: 15 Dec 2026, 21:33:17 AEDT
