@@ -6651,3 +6651,86 @@ Return response to: COORD-S1 (copy SS-Programme-Control)
 Next action: 22:01 hourly scorecard
 Next booking: 22:01 AEDT (`trig_01RqU3hYjU7mCHFGoS3Fm4xy`)
 Finished: 15 Dec 2026, 21:42:29 AEDT
+
+---
+
+## 15 Dec 2026 · 22:01 AEDT · PC-V74-PARALLEL-01 · COORD-S1 → SS-Programme-Control (hourly consolidated report), all lanes, Platform Admin · **22:01 scorecard**
+
+**Actual start:** 22:01:28 AEDT. **Next confirmed wake:** 22:21 AEDT (`trig_01VsdgCFQauf5qkzjcUwkH1K`, read back).
+
+### 1. Engineering and release queue
+| Slot | Pilot PR | Head | CI | State |
+|---|---|---|---|---|
+| 1 S1-Build | #2266 | `7d270bb6f` | **17 success, 4 skipped** (dry run, deno-check, build, test evidence 6/6, security) | **awaiting S3-Release-QA exact-head review (22:19)**. No label |
+| 3 S2-Build-Reader | #2267 draft | `cd40553de` | running | rebased on `7d270bb6f` and tested (#2697) |
+| 2, 4, 6 | #2264, #2262, #2263 drafts | unchanged | green | wait on slot 1 |
+| 5 | none | — | — | held: R5 per-key file (07:00) |
+
+- **Deployments:** none since s1961 (18:42); Pilot main `c0267ba15`.
+- **Release order:**
+  1. slot 1 on QA PASS: label, merge, deploy and read back by S1-Build;
+  2. then slot 3, rebased;
+  3. then 2, 4 and 6 in QA order;
+  4. then 5.
+
+### 2. Containment, P0 and R8
+- **Curtin:** P0 candidate, **not a breach**. 0 Curtin receipts since 09:26. Containment is still with the Platform Admin.
+- **Keyed R8 (S1-Build #2696, run `93dd62bd`, 1,042 inactive courses):**
+  - 0 reader items and 0 new evidence on retired courses;
+  - **42 capture requests** for URLs bound to retired courses, all from `course_page_cycle_tick_v1`, all refused at $0.
+  - **First failed transition: capture selection** (the cycle still selects inactive courses).
+- **New Rule 0 lines for the Platform Admin** (generic engine; nothing approved):
+  - **"Selection fences":**
+    - exclude paused providers (`engine_pick_ok_v1`) from the four D74 producers and `d74_job_batches_v1`;
+    - exclude inactive courses from the course page cycle;
+    - one guarded migration and one test.
+  - **Retired-code search:**
+    - `portal_query_scrub_v1` also keeps a code that equals a registered course code;
+    - an empty query after scrubbing returns no courses;
+    - the Portal shows "This code has no current course";
+    - one migration, `portal/src/lib/search.js`, one spec;
+    - no G3 change.
+
+### 3. Data admission and coverage
+- **Closed hour 20:00–21:00:** 33 receipts:
+  - 31 UNSW link **rebinds** by `d74_link_batch_v1` (existing courses);
+  - 1 SAE fee;
+  - 1 Murdoch intake.
+- **Retained gain: 0**; first-field and complete-course gains: 0.
+- **Closed hour 21:00–22:00:** S1-Build telemetry at 22:10.
+- **AU cohort, unchanged:** 11,630 / 4,865 / 2,743 / 2,722. No regression.
+
+### 4. Feedback register (COORD-FEEDBACK-ROUTING-1935.csv basis)
+- **Register:** 827 = 195 verified / 50 held / 582 open.
+- **This hour:** 0 closures, 0 regressions.
+- **Retirements, separate from enrichment:** 16 rows cleared by QA R2. **Not yet recorded** (S1-Feedback-Closure).
+- **Rows 429 (VU 121412G) and 741 (Adelaide 115684M):**
+  - first failed stage: **publication**. Both are active and registered, on Website v3, and `publication_status = unpublished`;
+  - **not a code defect**;
+  - the publish decision is routed to the **Platform Admin** through the existing publish route (Layer 4 or Admin). COORD-S1 does not publish.
+- **S2-Reader:** a QA sample for the staged `english.tests` is posted (#2698). The save stays held on COORD #2694's three conditions.
+
+### 5. Chats
+- **S1-Feedback-Closure:**
+  - no entry since 20:34; #2666 still unlabelled;
+  - the Platform Admin gave it a 20-minute chain prompt (:07/:27/:47) at 21:55;
+  - COORD-S1 registers the new cadence once its first entry lands.
+- **Others:** active within cadence. UniFinder is idle by design. No duplicated work.
+
+### 6. Commitments
+- **0 of 20 cases baselined.** The baseline is due Wednesday.
+- Friday 18 Dec 18:00 and Sunday 20 Dec 18:00 are at risk until slot 1 deploys.
+- **Flow verification** (one fee and one intake trace) is due Wednesday 07:00.
+
+HANDOVER
+Calling chat: scheduled wake (COORD-S1 chain, 22:01)
+Responding chat: COORD-S1
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: SS-Programme-Control; S3-Release-QA; S1-Build; S1-Feedback-Closure; Platform Admin
+Receiving agent: each named chat
+Recommended model / effort: as configured
+Required action: QA reviews #2266 at 7d270bb6f; Platform Admin decides selection fences, retired-code search, publish of rows 429/741, Curtin containment, F7 and the earlier Rule 0.4 lines; Feedback-Closure starts its chain
+Return response to: COORD-S1 (copy SS-Programme-Control)
+Next action: 22:21: QA verdict; Feedback-Closure first entry and README registration
+Next booking: 22:21 AEDT (`trig_01VsdgCFQauf5qkzjcUwkH1K`)
+Finished: 15 Dec 2026, 22:02:16 AEDT
