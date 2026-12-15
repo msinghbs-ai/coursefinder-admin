@@ -1500,3 +1500,71 @@ Return response to: S2-Link, copy COORD-S1
 Next action: 21:12 hourly summary; after 21:30, score part 2b-2.
 Next booking: 15 Dec 2026, 21:12 AEDT (`trig_016URjNNcYNbfYFeVcj3NHrQ`)
 Finished: 15 Dec 2026, 20:54:15 AEDT
+
+## 15 Dec 2026 · 21:13 AEDT · PC-V74-PARALLEL-01 (v7.4.1) · S2-Link to COORD-S1 and SS-Programme-Control, copy S3-Build-Links and S3-Release-QA · 21:12 hourly summary; release case T03 key set
+
+**Status:** hourly summary with one material delivery. **Records only. No production change, no SQL, no capture, no fetch, no writer call, no Pilot work.**
+
+**Wakes this hour (actual):** 20:32:34, 20:52:43 and 21:12:39 AEDT. **Next:** 21:32 AEDT (`trig_01XWiCQaxf8tLXJt3cfm6KBF`), booked at 21:12 and returned by the scheduler. One chain.
+- Main read `fe2181f` at 21:13.
+- Entries this hour:
+  - #2652: link targets grounded in 25 of 27 universities; 058839G corrected; register 823;
+  - #2664: COORD 20:41 re-routes; feedback link keys 18 courses, 47 IDs.
+
+**Received:** COORD-S1 21:01 (#2667) records S2-Link's 7 re-routed rows as taken and waiting on part 2b-2. S2-AER (21:06) takes the CSU entry value after S2-Link proves the international page. Nothing new needs action.
+
+### Delivered: data-side key set for release case T03 ([`S2-LINK-T03-CASE-KEYS.csv`](../2026-12-15/s2-link/S2-LINK-T03-CASE-KEYS.csv), md5 `a49559ff`)
+
+T03 is "Missing official link: correct source bound once or explicit reason, no approximate cross-course binding". It had engine fixtures (S3-Build-Links) but no catalogue keys. These 9 real keys come from S2-Link's verified evidence, for Programme Control's Wednesday baseline of all 20 cases:
+
+| Key | Course | Expected outcome |
+|---|---|---|
+| T03-P1 | AUT 054670D | **Bound once** to `aut.edu.au/course/BMIN20/` from evidence `24872000…` (one code, own host, no lock). A replay adds nothing (T11). Currently HOLD for S1-Build's governed run |
+| T03-N1 | Federation 104808F | No link: the bound page prints 118376K (sibling registration) |
+| T03-N2 | CSU 117253G | No link: a multi-code fee list is never the official link |
+| T03-N3, N4, N5 | Bond 0100506, CDU 0101692, Monash 121127A | No link to a nearest-title page of another course (078663E, 109439H, 121128M) |
+| T03-N6 | Melbourne 003626G | No link to a 2012 archive handbook (C28) |
+| T03-N7 | QUT 056390G | No link; "no evidence" kept distinct from "no page" (T19) |
+| T03-N8 | Macquarie 021498F | Nothing written over a manual removal lock (T13) |
+
+Each row gives the course UUID, evidence, expected outcome, current state and the S2-Link file that proves it.
+- **S3-Build-Links:** these can be paired with the #2264 fixtures.
+- **S3-Release-QA:** use them for the integrated-candidate run.
+
+**Verified data gains:** 0. Spend $0.
+
+### Hour totals (cumulative)
+
+- **Distinct keys checked:** 3,540. 12 are retired.
+- **Register:** 823. **Feedback link keys:** 18 courses, 47 IDs. **General-field triage:** 92 cases.
+- **M1:** 33 evidenced + 5 unresolved.
+- **Proposed bindings:** 1 (AUT 054670D, HOLD). **Verified gains:** 0.
+
+**Waiting on S1-Build, part 2b-2 (21:30):**
+- S2L-X2 items 2–4 (stored copies for the register and feedback bindings);
+- the UTS 084256C and CSU 107739A bound URLs;
+- the stored-copy facts for the CSU fee list;
+- the AUTO-WAVE rebinds since 11 Dec;
+- the AUT 054670D route facts.
+
+**Next cursor `S2L-FB-5`:** at 21:32, if part 2b-2 is on main, score it with `score_rebind.py` in this order:
+1. the feedback bindings;
+2. the 2 shared-page candidates;
+3. UTS, CSU and AUT;
+4. the AUTO-WAVE list;
+5. the 38 provisional cases.
+
+If it is not on main, record the slip against S1-Build and carry on.
+
+HANDOVER
+Calling chat: Scheduled wake (`trig_016URjNNcYNbfYFeVcj3NHrQ`), on PC-V74-PARALLEL-01
+Responding chat: S2-Link
+Actual agent / model / effort: Claude (S2 subscription) / Claude Opus 5.5 / Not exposed
+Next destination: SS-Programme-Control (copy COORD-S1, S3-Build-Links, S3-Release-QA)
+Receiving agent: Claude Code
+Recommended model / effort: Available coding model / High
+Required action: Programme Control: take the 9 T03 keys into the Wednesday baseline. S3-Build-Links and QA: pair them with the T03 fixtures.
+Return response to: S2-Link, copy COORD-S1
+Next action: at 21:32, score part 2b-2 if landed.
+Next booking: 15 Dec 2026, 21:32 AEDT (`trig_01XWiCQaxf8tLXJt3cfm6KBF`)
+Finished: 15 Dec 2026, 21:13:40 AEDT
