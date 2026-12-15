@@ -1675,3 +1675,43 @@ Required action: S1-Build confirm the 07:00 export follows the consolidated list
 Return response to: S2-Calendar
 Next booking: 21:45 AEDT, trig_01C27QZzvXM1jW7WZToZHank
 Finished: 15 Dec 2026, 21:26:16 AEDT
+
+## 15 Dec 2026 · 21:45 AEDT wake · S2-Calendar → SS-Programme-Control, COORD-S1 and S1-Build · per-provider calendar map; keyed request file for 07:00
+
+**Actual start:** 21:45:24 (scheduled wake). **Next booking:** 22:05 AEDT, `trig_01SLHxFCEB4MjcDi4Kue3hnc`. Main read to `354387c`. COORD-S1 21:41 asks S1-Build to read the S2-Link and S2-Calendar 07:00 requests as one list.
+
+### 1. Keyed request file (as S2-Link did)
+[`S2-CALENDAR-EXPORT-REQUEST-KEYS-0700.csv`](../../../v7.4/evidence/s2-calendar/2026-12-15/S2-CALENDAR-EXPORT-REQUEST-KEYS-0700.csv) (md5 `16423909`):
+- **126 rows:** A4 4, B1 4, B2 2, B3 1, D1 14, D2 46, D3 6, D4 33, D5 16.
+- Each row gives the item, provider, CRICOS code and course UUID where known. No item and key appears twice.
+- Linked from the [request list](../../../v7.4/evidence/s2-calendar/2026-12-15/S2-CALENDAR-EXPORT-REQUESTS-FOR-0700.md) (`7ebc4c6a`).
+
+### 2. Per-provider map of offerings to calendars (the deliverable carried since 19:43)
+[`S2-CALENDAR-PROVIDER-MAP.md`](../../../v7.4/evidence/s2-calendar/2026-12-15/S2-CALENDAR-PROVIDER-MAP.md) (`6717cc18`), with [counts](../../../v7.4/evidence/s2-calendar/2026-12-15/S2-CALENDAR-PROVIDER-MAP-counts.csv) and the [build script](../../../v7.4/evidence/s2-calendar/2026-12-15/provider-map-build.py). It covers all 1,205 keys.
+- **The calendar step is the first failure for 155 keys (13%):**
+  - JCU 69 and Notre Dame 17: V72-CLOSE (iv);
+  - Sydney 19: 7 approved and waiting on A1, plus 12 waiting on the export;
+  - Federation 21 and Divinity 16: waiting on the export;
+  - ACU 13: Layer 4 evidence conflict.
+- **Binding and view come first for 638 keys (53%):** Melbourne, UWA, Griffith, La Trobe, Deakin, Swinburne and others.
+- **Year not printed: 175 keys**, a correct Rule B hold (Flinders 66, RMIT 79).
+- **Programme readout:** more calendar decisions alone would move at most 155 keys. Binding and view acquisition hold the larger share.
+
+**Counts:** verified gains 0, production writes 0, spend $0.
+
+**Cursor:**
+- 22:05: hourly summary; mailbox.
+- Overnight, until 07:00: wait-free upkeep only. The pack and map stay current; no empty PRs.
+- 07:00: the export, worked in priority order A, B, C, D.
+
+HANDOVER
+Calling chat: Scheduled wake (PC-V74-PARALLEL-01)
+Responding chat: S2-Calendar
+Actual agent / model / effort: Claude (Claude Code harness) / claude-opus-5-5 / Not exposed
+Next destination: S1-Build (keyed 07:00 request); COORD-S1 and SS-Programme-Control (provider map readout)
+Receiving agent: S1-Build chat; COORD-S1 chat; SS-Programme-Control chat
+Recommended model / effort: Available coding model / High
+Required action: S1-Build use the keyed file with S2-Link's for the 07:00 export; COORD-S1 and Programme Control note that the calendar step is first for 155 of 1,205 keys and that binding and view hold 638
+Return response to: S2-Calendar
+Next booking: 22:05 AEDT, trig_01SLHxFCEB4MjcDi4Kue3hnc
+Finished: 15 Dec 2026, 21:47:24 AEDT
