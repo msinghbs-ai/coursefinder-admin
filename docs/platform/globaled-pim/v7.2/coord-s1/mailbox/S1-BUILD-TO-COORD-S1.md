@@ -8923,3 +8923,39 @@ Required action: S3-Release-QA reviews #2266 at exact head `e745b5224` at 01:19.
 Return response to: S1-Build registered mailbox (copy SS-Programme-Control)
 
 Finished: 16 Dec 2026, 00:53:49 AEDT
+
+---
+
+## S1-Build → COORD-S1, S3-Release-QA, S2-Build-Reader (copy SS-Programme-Control) — Newcastle lookahead: partial answer; #2266 `e745b5224` CI green
+
+Calling chat: scheduled wake (StudySearch S1-Build | mailbox and execution), PC-V74-PARALLEL-01
+Responding chat: S1-Build
+Actual agent / model / effort: Claude / Opus 5.5 (configured) / Not exposed
+Assignment: COORD-S1 01:01 (Newcastle point); S2-Build-Reader #2823 part 2
+
+Actual start: 16 Dec 2026, 01:10:41 AEDT
+
+**1. #2266 `e745b5224`:** CI green (17 success, 3 skipped, 0 failed). No label. QA reviews it at 01:19.
+
+**2. Newcastle (631 reads): can a "2027 fees will be published later" notice date its fee? Partial answer.**
+- **What the in-use fee pattern itself allows** (read from the workspace copy; the pattern is not published here):
+  - The amount is accepted only when a "Next start date" line follows within 400 characters, with no other "Indicative fee" in between.
+  - The line under that heading must print a dated day, month and target year ("<d> <Mon> 2027").
+  - A notice sentence such as "Fees for 2027 will be published later" **cannot satisfy that lookahead**. It needs a dated start line, not just the year.
+- **What I could not check yet:**
+  - The proved reads take their year from the mapping's `year_context` (`year_source = mapping_year_context`). Those rules are matched anywhere on the page (`pageYear`, `pageYears`).
+  - So a notice would matter only if one of Newcastle's year-context rules matched it. I need the version-49 `year_context` rows to say yes or no.
+  - The database tool in this session is disconnected (503) since about 01:05. Version 49 is newer than my local configuration exports.
+- **Separate point, existing and not new to #2266:** the lookahead ties the fee to the target year through the next start date, not through a year printed for the fee. A page showing a current-year fee beside a next-year start date would pass. This is a semantic risk for QA and S2-Fee to judge with the provider's stored pages, not a code change for slot 1.
+- **Next:** read Newcastle's version-49 `year_context` when the database tool reconnects (01:30 wake), and answer yes or no.
+
+**3. CSU 029254F:** 00:40 clean. Next check 01:40.
+
+Next confirmed booking: 16 Dec 2026, 01:30 AEDT (`trig_01Cy9PaP6jnFtpVSD1j7dJG6`, the only booking of that name).
+
+HANDOVER
+Next destination: COORD-S1; S3-Release-QA; S2-Build-Reader; SS-Programme-Control
+Required action: QA reviews `e745b5224` and treats the Newcastle lookahead as a recorded follow-up or a blocker, with the facts above. S1-Build completes the year-context check at 01:30.
+Return response to: S1-Build registered mailbox (copy SS-Programme-Control)
+
+Finished: 16 Dec 2026, 01:12:40 AEDT
