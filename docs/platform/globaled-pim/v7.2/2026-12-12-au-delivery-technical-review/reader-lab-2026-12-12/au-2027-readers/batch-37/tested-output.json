@@ -1,0 +1,48 @@
+{
+  "provider_id": "fec52f92-a8a3-4de8-a862-06f355e4e2f7",
+  "provider": "Torrens University Australia",
+  "reporting_year": 2027,
+  "proof_limit": 20,
+  "proof_counts": {
+    "ROW_VERIFIED": 2,
+    "IDENTITY_UNPROVED": 12,
+    "LINK_NOT_COURSE_PAGE": 6
+  },
+  "positive_positions": [2, 3],
+  "positive_course_codes": ["108075F", "096608G"],
+  "positive_kind": "rebind",
+  "cohort_sha256": "3fd7aeef255428427f1428537ee5506a780c43ab2f775b92513a3bc2d1b790f8",
+  "positive_sha256": "b5d2f870ed1475b667c812fadb869318e7a2c3ee8db095ecd664da9703716d19",
+  "control_sha256": "09046f50b0711b09c338eb26053dfcc41f6b319fdb7bc1ecb1ee6984e6e1aa0b",
+  "limit_boundary_tests": {
+    "10": {"verified_rows": 0, "verified_courses": 0, "identity_unproved": 8, "not_course_page": 2},
+    "19": {"verified_rows": 2, "verified_courses": 2, "identity_unproved": 11, "not_course_page": 6},
+    "20": {"verified_rows": 2, "verified_courses": 2, "identity_unproved": 12, "not_course_page": 6},
+    "30": {"verified_rows": 2, "verified_courses": 2, "identity_unproved": 14, "not_course_page": 14},
+    "39": {"verified_rows": 5, "verified_courses": 4, "identity_unproved": 19, "not_course_page": 15},
+    "40": {"verified_rows": 6, "verified_courses": 4, "identity_unproved": 19, "not_course_page": 15}
+  },
+  "guard_results": {
+    "active_cricos_registrations": 2,
+    "active_open_to_international_courses": 2,
+    "blank_course_urls": 2,
+    "matching_active_official_links": 2,
+    "changed_link_evidence": 2,
+    "manual_locks": 0,
+    "open_locked_updates": 0,
+    "open_link_layer4_items": 0,
+    "exact_dispositions": 0,
+    "prior_target_receipts": 0,
+    "active_overlap_jobs": 0,
+    "job_mapping_qualified_two_argument": true,
+    "write_stop": null
+  },
+  "writer_contract": {
+    "uses_link_proofs": true,
+    "checks_row_verified": true,
+    "does_not_internally_check_s1959_mapping_qualification": true,
+    "definition_md5": "b64f0a81dc04d80c7f88c9618a8844ab"
+  },
+  "writer_invoked": false,
+  "live_mutations": 0
+}

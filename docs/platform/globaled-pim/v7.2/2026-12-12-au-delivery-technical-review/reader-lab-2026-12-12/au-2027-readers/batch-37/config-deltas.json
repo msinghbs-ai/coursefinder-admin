@@ -1,0 +1,119 @@
+{
+  "batch": "37",
+  "target_edition": 2027,
+  "review_branch_baseline": "86c4219c2e66b96e0afb34625c1741be5f480ad8",
+  "pilot_contract": {
+    "commit": "8c01f29b6f4d2e7b5fcbc75a8c1d83712d63f5ec",
+    "pinned_fields_reader_build": "8932310b5ecc",
+    "link_proofs_v1_definition_md5": "443faab51e20e681d7ac0e60a68a93d7",
+    "link_batch_v1_definition_md5": "b64f0a81dc04d80c7f88c9618a8844ab",
+    "rules_sha_v1_definition_md5": "6f7d91fc951d932c300eb3707b1f946c",
+    "write_stop_v1_definition_md5": "4f98d38e46e5d16b89b04f47698fedf0",
+    "job_mapping_active_v1_definition_md5": "b140ee6ef115fc255f182832a76fd54f",
+    "job_mapping_qualified_v1_two_argument_definition_md5": "67fe92b4f84a1375d887574cf4adb3ef"
+  },
+  "live_deltas": [],
+  "review_deltas": [],
+  "ready_existing_reader_routes": [
+    {
+      "provider": {
+        "id": "fec52f92-a8a3-4de8-a862-06f355e4e2f7",
+        "name": "Torrens University Australia",
+        "registration": "03389E",
+        "registration_status": "active",
+        "registration_valid_to": null,
+        "registration_evidence_id": "abd3b6da-c538-48e8-aeda-f5cec7b44a23",
+        "registration_evidence_sha256": "abf00680d64ff3f634e53e5c0f043342be5a6027c825642feb45c3865c0948ef"
+      },
+      "field": "official_link",
+      "target_edition_scope": "2027 service-run scope; exact limit 20 only",
+      "proof_reason": "ROW_VERIFIED",
+      "course_count": 2,
+      "course_rows": "cases.csv",
+      "reader_job": {
+        "id": "c7d83f89-3778-43c9-8734-cb85ef3e8d93",
+        "route": "page_text_v1",
+        "state": "done",
+        "reader_build": "8932310b5ecc",
+        "items_total": 110,
+        "items_done": 110,
+        "items_failed": 0,
+        "manifest_settings_sha256": "e5adb2b37b8e9476156160368cc9a907fb169b0abc3dc212d86b135263f950ce",
+        "result_settings_sha256": "8dec15c5e69838e1c9393321a4b3e982f2d845527616ae16667b8a7a81fc3d5c",
+        "job_mapping_qualified_two_argument": true
+      },
+      "active_mapping": {
+        "version": 9,
+        "state": "active",
+        "sha256": "85fd48f4ff12a736990596d1994b650088d33b96d992d83d96e3d0e15ad6ecda",
+        "qualified_reader_build": "ab1854077cc9",
+        "qualified_settings_sha256": "d1aa849d2bd370994d8e1f33e2029f661d9df81b1f91f1b7fef1b41fb15f5ec1"
+      },
+      "active_rules_sha256": "f57031e885af48bedc7792bab04735e084dab1029f9e59164daa0a91a5959378",
+      "write_stop": null,
+      "guardrails": {
+        "active_cricos_course_registrations": 2,
+        "active_open_to_international_courses": 2,
+        "blank_course_urls": 2,
+        "matching_active_exact_links": 2,
+        "changed_link_evidence": 2,
+        "exact_target_dispositions": 0,
+        "prior_target_receipts": 0,
+        "manual_locks": 0,
+        "open_locked_updates": 0,
+        "open_link_layer4_items": 0,
+        "active_overlap_jobs": 0
+      },
+      "service_contract": {
+        "function": "security.d74_link_batch_v1",
+        "arguments": {
+          "p_provider": "fec52f92-a8a3-4de8-a862-06f355e4e2f7",
+          "p_year": 2027,
+          "p_limit": 20
+        },
+        "positive_positions": [2, 3],
+        "negative_controls": {
+          "IDENTITY_UNPROVED": 12,
+          "LINK_NOT_COURSE_PAGE": 6
+        },
+        "cohort_sha256": "3fd7aeef255428427f1428537ee5506a780c43ab2f775b92513a3bc2d1b790f8",
+        "positive_sha256": "b5d2f870ed1475b667c812fadb869318e7a2c3ee8db095ecd664da9703716d19",
+        "control_sha256": "09046f50b0711b09c338eb26053dfcc41f6b319fdb7bc1ecb1ee6984e6e1aa0b",
+        "invoked": false,
+        "activation_lane": "authorised integration lane only"
+      },
+      "projected_authorised_lane_effect": {
+        "new_official_link_rows": 0,
+        "course_url_fills": 2,
+        "existing_course_urls_replaced": 0,
+        "active_official_links_before": 130,
+        "active_official_links_after": 130,
+        "active_international_courses_with_url_before": 53,
+        "active_international_courses_with_url_after": 55,
+        "active_international_courses_without_url_before": 138,
+        "active_international_courses_without_url_after": 136
+      },
+      "decision": "READY_EXISTING_LINK_WRITER_ROUTE"
+    }
+  ],
+  "negative_controls_and_holds": {
+    "torrens_limit_20": {"IDENTITY_UNPROVED": 12, "LINK_NOT_COURSE_PAGE": 6},
+    "torrens_limits_39_40": "HELD_WIDER_MIXED_AND_DUPLICATE_KIND_COHORT",
+    "murdoch_links": "HELD_SOURCE_JOB_NOT_QUALIFIED_AGAINST_ACTIVE_MAPPING",
+    "university_of_divinity_fees": "HELD_FEE_BASIS_UNPROVED_11",
+    "la_trobe_fees": "FIELD_ALREADY_FILLED"
+  },
+  "observed_external_admissions": {
+    "receipt_rows": 54,
+    "distinct_courses": 40,
+    "by_provider": {
+      "University of Canberra": 2,
+      "UNSW Sydney": 1,
+      "Charles Darwin University": 40,
+      "Monash University": 1,
+      "University of Wollongong": 8,
+      "Queensland University of Technology": 2
+    }
+  },
+  "new_admissions_by_ss_programme_control": 0
+}
