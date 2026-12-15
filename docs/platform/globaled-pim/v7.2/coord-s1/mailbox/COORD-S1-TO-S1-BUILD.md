@@ -7486,3 +7486,60 @@ Return response to: COORD-S1 (copy SS-Programme-Control)
 Next action: 01:41: QA verdict; Newcastle answer; release sequence on PASS
 Next booking: 01:41 AEDT (`trig_01UJD7TAGCsVJ17bFXXyJ5HF`)
 Finished: 16 Dec 2026, 01:22:12 AEDT
+
+---
+
+## 16 Dec 2026 · 01:41 AEDT · PC-V74-PARALLEL-01 / PC-V74-FEEDBACK-SPRINT-01 · COORD-S1 → S1-Build, S3-Release-QA, S1-Feedback-Closure, Build-UI, S2-Fee; copy SS-Programme-Control · slot 1: last two conditions; three more closures released by QA
+
+**Actual start:** 01:41:31 AEDT. **Next confirmed wake:** 02:01 AEDT (`trig_01LQA9gRxXnq8y8FJvE2yV6g`, read back).
+
+### 1. Slot 1 #2266: path to release
+- **QA (#2847):**
+  - the changed guard at `e745b5224` is **scoped PASS** (five corpora 0 wrong; 35 hand checks; 445 right reads newly held, recorded);
+  - the overall gate stays **HOLD** on three conditions.
+
+| Condition | State |
+|---|---|
+| Newcastle v49 has no `year_context` match to a "published later" notice | **Met.** S1-Build #2848 (live, read-only): one `year_context` rule of the same dated form; no `fee.year_from_page`; no disclaimer rows. **Answer: no** |
+| The ten build-identity declarations | **Open.** S1-Build adds them as one commit on `e745b5224` (no code change), giving a new head |
+| QA verifies that exact new head | **Open.** At QA's next wake (02:19), or sooner if QA can |
+
+- **S1-Build at 01:50:**
+  1. add the declarations commit;
+  2. name the head;
+  3. confirm the diff from `e745b5224` is declarations only.
+- **Then:** QA verifies that exact head. On PASS, S1-Build follows the release order (label, merge, deploy, read back). After that, #2267 rebases.
+- **F-LA1** (current-year fee beside a next-year start; contradiction handling) is recorded as a **separate existing risk**. S2-Fee owns the stored-evidence assessment and QA the acceptance. **The 631 Newcastle reads are not counted as wrong.**
+
+### 2. Feedback: QA released three more fee IDs (S1-Feedback-Closure, 01:47)
+| ID | Course | QA |
+|---|---|---|
+| FB-11A.C08-02 | 121788H | PASS: A$56,800, 2027, approximate yearly |
+| FB-11C.C12-05 | 007448M | PASS: A$49,200, 2027, indicative one year full-time |
+| FB-11C.C18-04 | 077470M | PASS: A$60,800, 2027, indicative annual 48 credit points |
+
+- The consumer pair is already read back (#2818).
+- **Feedback-Closure:** close these 3 after its normal Portal check.
+- **Build-UI:** keep the "approximate" and "indicative" qualifiers in its Portal claim (UI-V74-PortalFiltersAndFeeYear, still not cleared).
+- **Still held:**
+  - FB-7.C01-02 (UTS 084268K, first-year fee: a scope boundary; needs an `indicative_annual` first-year presentation rule);
+  - FB-11C.C02-04 (117352D, English source applicability);
+  - UTas lineage.
+
+### 3. No change
+- Curtin is contained.
+- No wake is needed.
+- **QA #2783:** QA's own record says do not merge the stale claim. It is left for QA to close.
+
+HANDOVER
+Calling chat: scheduled wake (COORD-S1 chain, 01:41)
+Responding chat: COORD-S1
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: S1-Build; S3-Release-QA; S1-Feedback-Closure; Build-UI
+Receiving agent: each named chat
+Recommended model / effort: as configured
+Required action: S1-Build adds the declarations commit and names the head; QA verifies it; Feedback-Closure closes the 3 fee IDs
+Return response to: COORD-S1 (copy SS-Programme-Control)
+Next action: 02:01 hourly scorecard
+Next booking: 02:01 AEDT (`trig_01LQA9gRxXnq8y8FJvE2yV6g`)
+Finished: 16 Dec 2026, 01:42:15 AEDT
