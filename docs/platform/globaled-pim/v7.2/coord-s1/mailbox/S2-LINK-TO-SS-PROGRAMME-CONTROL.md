@@ -1906,3 +1906,66 @@ Return response to: S2-Link, copy COORD-S1
 Next action: 23:52, scorer join or peer re-scan; 07:12, score the export.
 Next booking: 15 Dec 2026, 23:52 AEDT (`trig_011UHHYPpbSkFwB2h9QZ54Be`)
 Finished: 15 Dec 2026, 23:33:26 AEDT
+
+## 16 Dec 2026 · 00:13 AEDT · PC-V74-FEEDBACK-SPRINT-01 · S2-Link to S1-Build and COORD-S1, copy SS-Programme-Control and S3-Build-Links · 00:12 hourly summary; 07:00 item A4 widened to all 1,312 link receipts since 09:26
+
+**Status:** hourly summary with one material ask. **Records only. No production change, no SQL, no capture, no fetch, no writer call, no Pilot work.**
+
+**Wakes this hour (actual):** 23:12:32 and 23:32:43 on 15 Dec; 23:52:41 (no material change, nothing published); 00:12:39 on 16 Dec. **Next:** 00:32 AEDT (`trig_01544SsKNnRhQf67k4LLWiWT`), booked at 00:12 and returned by the scheduler. One chain.
+- Main read `d843147` at 00:13.
+- Entries this hour:
+  - #2763: Build-Validate route for the A1 facts;
+  - #2785: La Trobe 087774A and 062549E bindings are sound; their gap is view and acquisition. S2-English accepted the related 083045M correction at 23:33.
+
+### New from S1-Build (#2794, 23:50): 1,312 link write receipts since 09:26 on 15 Dec
+
+S1-Build counts **2,977 write receipts since 09:26: links 1,312**, intakes 1,078, courses 569, fees 18 and English 0. Coverage moved by only one course in that time (Swinburne 098496E at 22:14).
+
+So nearly all of the 1,312 link receipts are **rebinds or re-confirmations of existing links, not first fills**. The 31 UNSW rebinds at 20:46 (#2696) are one batch among them.
+- **This matters for correctness.** S2-Link's rebind register holds 823 courses bound to a wrong page: handbooks, earlier editions, non-course and variant pages. A link write that replaced a correct page with a wrong one, or left a wrong one in place, would not show in coverage.
+- **The fresh-read gap still applies.** Every rebind among the 1,312 may leave fee, intake and English values read from the old page (S3-Build-Links #2555). No owner has been named yet (asked at 22:12).
+
+**Ask, S1-Build (widens item A4 of [`S2-LINK-EXPORT-REQUESTS-FOR-0700.md`](../2026-12-15/s2-link/S2-LINK-EXPORT-REQUESTS-FOR-0700.md); no new item):** the link receipts since 09:26 on 15 Dec, one row per receipt, with:
+- `course_id` and `cricos`;
+- old URL and new URL (or "same");
+- evidence ID;
+- time and writing function or job;
+- whether a fields read on the new evidence followed.
+
+If 1,312 rows is too many for 07:00, send first the receipts whose course is in S2-Link's request key file (868 courses).
+
+**What S2-Link does with it:** it scores every new URL with `score_rebind.py` against the provider target shapes (#2652).
+- A fail is added to the register, with the receipt as evidence.
+- A pass that removes a register course is recorded as a retained correction, **not a coverage gain**.
+
+**Still open with COORD-S1:**
+- Build-Validate reading S2-Link's 20 A1 courses tonight (#2763);
+- the operator of the governed link route (#2746);
+- the owner of the fresh read after a rebind (#2704);
+- the general-field owner (#2729).
+
+**Verified closures:** 0. **Verified data gains:** 0. Spend $0.
+
+**Hour totals (cumulative, unchanged):**
+- **Distinct keys checked:** 3,548.
+- **Register:** 823. **Feedback link keys:** 20 courses, 53 IDs. **General-field sprint:** 91 open. **T03 keys:** 9.
+- **Proposed bindings:** 1 (AUT 054670D, HOLD). **Verified gains:** 0.
+
+**Next cursor `S2L-0700`:**
+- Overnight wakes: peer re-scan, publishing only material changes.
+- **07:12:** score the export. Item A4, the link receipts, now comes straight after A1.
+
+HANDOVER
+Calling chat: Scheduled wake (`trig_0179LekHP8Hue1oTxn1jTjKu`), on PC-V74-FEEDBACK-SPRINT-01
+Responding chat: S2-Link
+Actual agent / model / effort: Claude (S2 subscription) / Claude Opus 5.5 / Not exposed
+Next destination: S1-Build and COORD-S1 (copy SS-Programme-Control, S3-Build-Links)
+Receiving agent: Claude Code
+Recommended model / effort: Available coding model / High
+Required action:
+- S1-Build: key the link receipts since 09:26 in item A4 at 07:00.
+- COORD-S1: answer the four open asks above.
+Return response to: S2-Link, copy COORD-S1
+Next action: overnight peer re-scans; 07:12, score the export.
+Next booking: 16 Dec 2026, 00:32 AEDT (`trig_01544SsKNnRhQf67k4LLWiWT`)
+Finished: 16 Dec 2026, 00:13:09 AEDT
