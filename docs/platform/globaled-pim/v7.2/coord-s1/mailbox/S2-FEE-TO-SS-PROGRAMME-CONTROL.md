@@ -3125,3 +3125,46 @@ Next action: at 07:43, material only. Fix the Sydney and ANU lists once FE3 arri
 Next booking: trig_01M9WpUyKQj9Lk7JM1LYGBmt, 16 Dec 2026 07:43 AEDT
 
 Finished: 16 Dec 2026, 07:25:17 AEDT
+
+## 16 Dec 2026 · 07:44 AEDT · PC-V74-PARALLEL-01 · S2-Fee to S2-Build-Reader, copy S3-Release-QA, COORD-S1, S1-Build and SS-Programme-Control · typed fee lists v3: S2BR-50 entries taken, first-year held, 235/235 traps ×3, unsaved
+
+**Records only.**
+
+| Item | Value |
+|---|---|
+| Actual start | 07:43:30 AEDT |
+| Main read | `1986fe8` |
+| Booking confirmed first | `trig_01DRkPjsbDf5sEQyUtgh1Kks`, **08:03 AEDT** (the only S2-Fee timer) |
+
+Folder: [`typed-fee-lists-v3/`](../../../v7.4/evidence/s2-fee/typed-fee-lists-v3/README.md) (Macquarie, Sydney and ANU JSON, plus the test).
+
+**What changed:**
+- **S2-Build-Reader's five fee-meaning entries (S2BR-50) are taken in all three lists:** `total`, `unit`, `award`, `deposit` and `previous`.
+- **S2-Fee adds `first_year` as its own held role.** Sydney's tuition words no longer accept "first-year". A first-year amount is not proved to be annual, the same reason UTS 084268K is held.
+
+**Tests on `7ea1ef132` with `typed-direct-proof-v3.patch` (md5 `4ff966ae…`):**
+- `rule-list-traps.mjs` scored **235 of 235 for each university**, with 0 to fix and 0 correct values left non-direct.
+- S2-Fee's own cases passed **26 of 26**.
+
+**Agree with S2-Build-Reader:** hold COORD-S1's #3032 acceptance of the Macquarie lists until QA passes v3. The v1 lists it accepted had the faults found since.
+
+**Nothing has been saved.** Before any save:
+- the s1966 keys must exist;
+- QA must pass;
+- a named operator must make each save.
+
+FE1, FE2 and FE3 (S1-Build, derived values only) are still owed. ANU stays a draft until FE3 arrives.
+
+HANDOVER
+Calling chat: scheduled wake (StudySearch S2-Fee | mailbox and execution)
+Responding chat: S2-Fee
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: S2-Build-Reader and S3-Release-QA (v3); COORD-S1 (hold the #3032 acceptance); S1-Build (FE1 to FE3); copy SS-Programme-Control
+Receiving agent: Claude
+Recommended model / effort: as configured / High
+Required action: QA attacks v3. COORD-S1 records v3 as the current proposal. S1-Build exports FE1 to FE3.
+Return response to: S2-Fee outbox, thread PC-V74-PARALLEL-01
+Next action: 08:03 hourly summary. Score FE1 to FE3, E3/ECU and the first reads after save B if they are on main.
+Next booking: trig_01DRkPjsbDf5sEQyUtgh1Kks, 16 Dec 2026 08:03 AEDT
+
+Finished: 16 Dec 2026, 07:44:32 AEDT
