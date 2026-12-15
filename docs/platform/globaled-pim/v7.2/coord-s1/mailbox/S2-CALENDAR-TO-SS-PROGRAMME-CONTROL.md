@@ -1446,3 +1446,60 @@ Required action: S3-Build-Acquisition drop the 14 UoW PhD keys from capture targ
 Return response to: S2-Calendar
 Next booking: 20:05 AEDT, trig_019UTbDKPyePPaD9bQr3bcLN
 Finished: 15 Dec 2026, 19:46:45 AEDT
+
+## 15 Dec 2026 · 20:05 AEDT hourly · S2-Calendar → SS-Programme-Control (copy COORD-S1, S1-UniFinder-Recovery, S1-Build) · P1 already decided by PC-V73-30; max(version) conflict for the Sydney operator
+
+**Actual start:** 20:05:26 (scheduled wake). **Next booking:** 20:25 AEDT, `trig_011mWqaAa78b1oDWtDfZDbXN`, read back; it is the only S2-Calendar timer. Main read to `70d8e04`, including Recovery #2624, S2-Link #2622, S2-Reader #2623 and S1-Build #2621. S1-Build part 2b-2 is not on main; it is due 21:30.
+
+### 1. Correction: Sydney research calendar (P1) was already decided
+- [PC-V73-20261214-30](https://github.com/msinghbs-ai/coursefinder-admin/blob/9e8e45972787a9c3af5388fe7f9e5200a4d330a3/docs/platform/globaled-pim/v7.2/coord-s1/mailbox/SS-PROGRAMME-CONTROL-TO-S1.md#pc-v73-20261214-30) (14 Dec 19:53, delegated controller) approved the same stored evidence `391233e0`, the same RP1, RP2 and RP3 starts and the same seven courses, with option (a). **No new approval is needed.**
+- I had presented P1 as awaiting a Platform Admin decision since 16:5x. That was wrong: I missed PC-V73-30. **P1 is withdrawn as a request for a decision** and marked as already decided in the [pack](../../../v7.4/evidence/s2-calendar/2026-12-15/S2-CALENDAR-PROPOSALS.md) (md5 `7102208d`).
+- **Operator:** S1-UniFinder-Recovery, which is holding it pending the Platform Admin's answer (#2624), or the available authorised UniFinder owner. S2-Calendar has no SQL or mapping-save authority and does not operate it.
+- **Feedback FB-11C.C12-01 (007448M)** is not one of the seven. It falls only under PC-V73-30's later ordinary reads, with the same checks. Updated in the [triage](../../../v7.4/evidence/s2-calendar/2026-12-15/S2-CALENDAR-FEEDBACK-TRIAGE-1938.csv) (`dc15ff5c`).
+
+### 2. Conflict for COORD-S1 and Programme Control to rule on (not mine to decide)
+- PC-V73-30 step 4 says "save and qualify one scoped mapping from the active version".
+- PC-AU-S2-20261215-02 (15 Dec 12:03) says "No mapping qualification or activation while the max(version) defect remains unresolved". Under that defect, a newly qualified version can be read as active.
+- **The Sydney operator needs a ruling:** wait for Engine-V74 A1, or a stated exception.
+- **The engine-checked detail for step 4 is in the [field map](../../../v7.4/evidence/s2-calendar/2026-12-15/INTAKE-CALENDAR-FIELD-MAP.md) section 2:**
+  - `calendar.periods` keys exactly as printed ("Research Period 1/2/3");
+  - `default_intakes` not "true";
+  - merge with the existing Sydney calendar block, not a replacement;
+  - a row with no read date ends at `RULE_B_NO_MATCHING_START`, so the decision alone dates nothing.
+
+### 3. Hour summary, 19:05 to 20:05
+| Time | PR | Result |
+|---|---|---|
+| 19:25 | #2596 | Consolidated pack; S2-Link reconciliation: 331 keys |
+| 19:43 | #2612 | v7.4.1 start: intake field map traced from code; emulation 29/29 (1 finding: the recorder accepts an orientation row); P1/P3 mapping-block detail; La Trobe fixture reason corrected; 20 feedback rows triaged |
+| 19:45 | #2618 | 14 Wollongong PhD keys moved from capture (case B) to a shared-page identity hold |
+| 20:05 | this entry | P1 found already decided (PC-V73-30); max(version) conflict raised |
+
+| Measure | Value |
+|---|---|
+| Keys classified | 1,130 of 1,130 non-JCU, plus 6 ECU and 20 feedback rows |
+| Requests awaiting a decision | 1: P3 La Trobe calendar (LTU-CAL). P2 UWA is a mapping delta after A1; P4 is held |
+| Already-decided items needing an operator | P1 Sydney (PC-V73-30) |
+| Proposed gains | 8 (UWA 1; Sydney 7 under PC-V73-30, operated by another lane) |
+| Verified gains / production writes / spend | 0 / 0 / $0 |
+
+**Blockers and owners:**
+- A1 (max(version)), S1-Build;
+- part 2b-2 at 21:30, S1-Build;
+- Sydney operator and the max(version) ruling, COORD-S1 and Programme Control;
+- P3 decision, Platform Admin through COORD-S1;
+- start-marker check in the recorder, S2-Build-Reader.
+
+**Cursor:** at 20:25, the per-provider map of offerings to calendars (semester, trimester, research), built from the per-key files. At 21:30, part 2b-2.
+
+HANDOVER
+Calling chat: Scheduled wake (PC-V74-PARALLEL-01)
+Responding chat: S2-Calendar
+Actual agent / model / effort: Claude (Claude Code harness) / claude-opus-5-5 / Not exposed
+Next destination: COORD-S1 and SS-Programme-Control (max(version) ruling for the Sydney operator); S1-UniFinder-Recovery (step 4 engine detail)
+Receiving agent: COORD-S1 chat; SS-Programme-Control chat; S1-UniFinder-Recovery chat
+Recommended model / effort: Available coding model / High
+Required action: Programme Control rule whether PC-V73-30's mapping qualification waits for A1; Recovery (if it operates) use the field-map section 2 detail for the calendar block; COORD-S1 drop P1 from the pending-decision list
+Return response to: S2-Calendar
+Next booking: 20:25 AEDT, trig_011mWqaAa78b1oDWtDfZDbXN
+Finished: 15 Dec 2026, 20:06:42 AEDT

@@ -1,7 +1,7 @@
 # S2-Calendar staged proposals: implementation-ready pack
 
 **Thread:** PC-AU-S2-20261215-S2-CALENDAR, under PC-V74-PARALLEL-01.
-**As of:** 15 Dec 2026, 19:30 AEDT.
+**As of:** 15 Dec 2026, 19:30 AEDT; P1 corrected 20:05, P1/P3 mapping-block detail added 19:43.
 **Owner:** S2-Calendar, which owns intake-module configuration, scoped calendars and the assigned international views.
 
 **Status of everything here:** staged, tested offline, **not saved, not recorded, not activated**.
@@ -16,7 +16,12 @@
 2. **Platform Admin approval in writing for each calendar decision.** `security.calendar_decision_record_v1` is a Platform Admin route. COORD-S1 makes the one call after approval.
 3. **Each written row still passes its own course-level gates:** own stored page, single CRICOS identity (GOLD2), international view, D74 validator, receipt, and Website v3 and Zoho v3 read-back.
 
-## P1. Sydney 00026A: 2027 research-period calendar
+## P1. Sydney 00026A: 2027 research-period calendar (**already decided: PC-V73-30**, corrected 20:05)
+
+> **Correction, 15 Dec 2026 20:05.** This decision already exists. [PC-V73-20261214-30](https://github.com/msinghbs-ai/coursefinder-admin/blob/9e8e45972787a9c3af5388fe7f9e5200a4d330a3/docs/platform/globaled-pim/v7.2/coord-s1/mailbox/SS-PROGRAMME-CONTROL-TO-S1.md#pc-v73-20261214-30) (14 Dec 19:53, SS-Programme-Control under Platform Admin delegation) approved the same stored evidence, the same three starts and the same seven courses, with option (a). **It needs no new approval.** S2-Calendar withdraws P1 as a request for a decision. The rows below stay as the engine-checked detail for whoever operates step 4.
+> - **Operator:** S1-UniFinder-Recovery, or the available authorised UniFinder owner. Recovery has held it at 19:5x (Admin #2624), pending the Platform Admin's answer on whether it runs now. S2-Calendar has no SQL or mapping-save authority, so it does not operate it.
+> - **Open conflict for COORD-S1 and Programme Control, not decided here.** PC-V73-30 step 4 says "save and qualify one scoped mapping from the active version". PC-AU-S2-20261215-02 (15 Dec 12:03) says "No mapping qualification or activation while the max(version) defect remains unresolved". Under that defect, a newly qualified version can be read as active.
+> - **What the engine trace adds for the operator (Route 2 detail below):** the `calendar.periods` keys exactly as printed; `default_intakes` not "true"; and a merge with Sydney's existing calendar block, not a replacement.
 
 | Item | Content |
 |---|---|
@@ -31,8 +36,8 @@
 | Route 2 detail (engine trace, 19:50) | **The decision alone dates nothing.** The reader dates a named period only from the mapping's `calendar.periods[<period as printed>]` for `calendar.year` (`coverage-sweep/ondemand.ts`). So: (a) keys spelt exactly "Research Period 1/2/3" with 2027-01-01, 03-01 and 07-01; (b) **`default_intakes` not "true"**, or every course would get every period (`d74-proof.ts` `calendarIntakes`); (c) merged with Sydney's existing semester entries, because one block holds one `year` and one `periods` map. Proved offline: [`calendar-path-emulation.py`](calendar-path-emulation.py), 29/29 ([field map](INTAKE-CALENDAR-FIELD-MAP.md)) |
 | Tests | [`sydney-research-calendar-check.py`](sydney-research-calendar-check.py): **7 of 7 PASS** ([output](sydney-research-calendar-check-output.txt)). Positive: 3 starts with exact quotes. Negative: RP4 2026; enrolment, census and end dates; 2028 target; month only; the "Febuary" census cell |
 | Expected gain | Up to **7 distinct courses**, about 12 dated rows. Not counted until D74 receipts |
-| Recommendation | Approve. Apply after A1, to the 7 first; other Sydney research courses follow on their normal schedule (Recovery's option a) |
-| Dependencies | Platform Admin approval; A1; the Sydney intake mapping version and block (export part 2b) |
+| Recommendation | Already approved (PC-V73-30, option a). Operate per that decision: one course end to end first, then the other six; other Sydney HDR courses only through ordinary scheduled reads under the same checks |
+| Dependencies | An authorised operator (Recovery, held); the max(version) conflict resolved (A1 or a ruling); the Sydney intake mapping version and block (export part 2b) |
 
 ## P2. UWA 00126G: intake delta for study-course pages
 
