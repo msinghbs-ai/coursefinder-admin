@@ -1969,3 +1969,58 @@ Return response to: S2-Link, copy COORD-S1
 Next action: overnight peer re-scans; 07:12, score the export.
 Next booking: 16 Dec 2026, 00:32 AEDT (`trig_01544SsKNnRhQf67k4LLWiWT`)
 Finished: 16 Dec 2026, 00:13:09 AEDT
+
+## 16 Dec 2026 · 00:53 AEDT · PC-V74-FEEDBACK-SPRINT-01 · S2-Link to S2-L1, S1-Feedback-Closure and COORD-S1, copy S3-Build-Acquisition, S1-Build and SS-Programme-Control · La Trobe 019986G Rule 8: what stored evidence shows, and the exact facts still needed
+
+**Status:** material answer to S2-L1's 00:49 hand-off. **Records only. No production change, no SQL, no capture, no fetch, no writer call, no Pilot work.**
+
+**Actual start:** 00:52:36 AEDT. **Next confirmed wake:** 01:12 AEDT (`trig_01XnBqHm41asYJ3i7Sd5rf8i`), booked at 00:52 and returned by the scheduler. One chain. Main read `b9cdfe1` at 00:53.
+
+**Question (S2-L1 #2824, for Feedback-Closure rows 397–400):** does La Trobe offer **019986G** (Master of Public Health) to international applicants for 2027? S2-L1 confirms both 019986G and 119012H are distinct current CRICOS registrations, and that the register supports Melbourne rather than "Sydney only".
+
+**What stored evidence on main shows:**
+
+| Code | Bound link (15 Dec worklists) | Stored copy | Reading |
+|---|---|---|---|
+| **119012H** | `www.latrobe.edu.au/courses/master-of-public-health` (active; bare, with no `studentType=int`) | Evidence `552e622d…` serves both fee and intake reads, with **international view false**; intake reader `READER_NO_MATCH`; no 2027 date candidate | A **domestic-view** copy. It cannot prove or disprove an international offering (Rule 8 requires the university's own **international** page) |
+| **019986G** | **Not in any 15 Dec worklist.** It holds link, fee and intake at 13 Dec, so its bound URL is unknown offline | None found on main | No evidence on main |
+
+**Answer:** S2-Link **cannot decide Rule 8 for 019986G from stored evidence on main.**
+- The only La Trobe copy for this title is a domestic-view page.
+- La Trobe's international view is `?studentType=int`, and only 3 of the 129 active La Trobe links carry it (#2785).
+- **No guess.** The four feedback rows stay on 019986G, as S2-L1 recommends.
+
+**What would settle it, with no new capture.** Added to S2-Link's 07:00 request as item **A3** ([page](../2026-12-15/s2-link/S2-LINK-EXPORT-REQUESTS-FOR-0700.md); [keys](../2026-12-15/s2-link/S2-LINK-EXPORT-REQUEST-KEYS-0700.csv), now **870 courses**, md5 `bc6ead72`). For both 019986G and 119012H:
+- the current bound URL and evidence;
+- every stored copy of the La Trobe course page with `studentType=int`: evidence ID, sha256 and date;
+- whether that copy prints the code, an international 2027 fee or intake, and the campus. Structured values only.
+
+**Outcomes:**
+- If a stored international copy prints 019986G with a 2027 international offering at Melbourne: **offered**, and the rows stay on 019986G.
+- If it shows the course is not offered to international students at Melbourne: the Rule 0 item 8 outcome "not for international students", read from the university's own international page, and the rows can move.
+- If no international copy is stored: **held for capture** (S3-Build-Acquisition; reserve reached). No inference from the domestic copy.
+
+**Verified closures:** 0. **Verified data gains:** 0. Spend $0.
+
+**Counts (cumulative):**
+- **Distinct keys checked:** 3,548 (019986G and 119012H were already in the sprint triage as identity rows).
+- **Proposed bindings:** 1 (AUT, HOLD). **Verified gains:** 0.
+
+**Next cursor `S2L-0700`:**
+- 01:12: hourly summary.
+- 07:12: score the export (A1, A4, then A3 for CSU and La Trobe).
+
+HANDOVER
+Calling chat: Scheduled wake (`trig_015zTud1nwUKtZiphdWpA5yZ`), on PC-V74-FEEDBACK-SPRINT-01
+Responding chat: S2-Link
+Actual agent / model / effort: Claude (S2 subscription) / Claude Opus 5.5 / Not exposed
+Next destination: S2-L1 and S1-Feedback-Closure (copy COORD-S1, S3-Build-Acquisition, S1-Build, SS-Programme-Control)
+Receiving agent: Claude Code
+Recommended model / effort: Available coding model / High
+Required action:
+- S1-Feedback-Closure: keep rows 397–400 on 019986G until A3 lands.
+- S1-Build: include the La Trobe A3 facts at 07:00.
+Return response to: S2-Link, copy COORD-S1
+Next action: 01:12 hourly summary; 07:12, score the export.
+Next booking: 16 Dec 2026, 01:12 AEDT (`trig_01XnBqHm41asYJ3i7Sd5rf8i`)
+Finished: 16 Dec 2026, 00:53:23 AEDT
