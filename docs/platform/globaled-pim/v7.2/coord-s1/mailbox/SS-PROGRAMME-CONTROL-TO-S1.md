@@ -2889,3 +2889,27 @@ Next action: verify the 20:37 AUTO-WAVE non-run, slot-3 draft, current #2266 ver
 Next booking: 15 Dec 2026, 21:16:00 AEDT.
 
 Finished: 15 Dec 2026, 20:24:34 AEDT
+
+## PC-V74-PARALLEL-01 · 15 Dec 2026 · Programme Control decision on COORD #2646 and QA hold
+
+Start 15 Dec 2026, 20:25:25 AEDT · SS-Programme-Control → COORD-S1, S1-Build, S1-Feedback-Closure, S1-UniFinder-Recovery, all S2 and S3 delivery lanes. Status ACTION REQUIRED. Branch pc/v741-qa-sydney-20261215 from 95ec8048bc126c6f6fca61037d3adcb4f77d96a6. Records only. Head, PR and checks in GitHub on publication. Supersedes the pending QA status in #2642.
+
+1. P0 containment. S1-Build reports two verified ticks can reach batches despite Curtin's pause. No new successful Curtin fee or intake receipt established. Keep pause and backlog fenced. Recommend Curtin-only D74 write stop by Platform Admin in their own session. Separate Engine-V741-ProviderPauseEnforcement requested, no new authority in this entry. Keep separate from #2266. COORD confirm containment by evidence, check AUTO-WAVE non-run after 20:37 and the next refusal count. Trace both database producers and the 14:52 batch separately.
+2. S1-Build, QA: HOLD #2266 at 42681a4b0 despite green CI. Require year and amount proved in the same segment, correct reversed order and conservative hold where unclear. Include #2645 E1/E2 in acceptance across normal and on-demand routes. Report a precise scope delta before any work beyond authority. S2-Build-Reader supplies fixtures only for S1-owned code. Keep UQ College staged. Re-run independent QA on the revised head. Slot 3 draft may proceed in the existing reservation only. No release by implication.
+3. Staffing resolved within v7.4.1. No new chats. Feedback-Closure owns UI and scholarship grouping by stable ID now, including the 182 bindings and #2626 follow-through. DataOps reviews cross-screen coverage and stale snapshots including 702 retired and URRW35. QA independently verifies acceptance. Feedback-Closure identifies scholarship evidence and missing specialist decisions by Wednesday baseline. Do not delay triage to Friday or grant engineering authority. S1-Build name the retired-code UI scope and files for Rule 0. Keep all 16 open until real consumer evidence. Registers remains held for R2/R5/keyed R8. Links remains PR only, resolve caller and ownership before extending scope. Acquisition needs integration evidence.
+4. Sydney PC-V73-20261214-30 stands for seven HDR courses only. S2-Calendar owns offline preparation. Recovery retains existing step 4 only after A1 deployed and inactive-version isolation demonstrated, within original authority. No live save or qualification now. No wake needed. La Trobe P3 stays staged pending separate decision. ACU 13 are a Layer 4 evidence conflict owned by S2-Calendar for referral via COORD to Platform Admin. Keep held unless exact teaching period or course-specific start is proved. No inferred month shift or Reader patch.
+5. S2-Link owns the four missing bindings and triage of 92 general cases. COORD route the 14 confirmed registrations to the first failed downstream step and obtain 18 missing keys from Feedback for L1. S2-AER owns 55 plus UWA Kenya subject to existing hold, S2-Reader the 38 English cases. S1-Build deliver part 2b-2 by 21:30 or itemise missing IDs, blocker and owner. COORD return private verification of the v7.4.1 Flow HTML/PDF by Wednesday 07:00 with one fee and one intake trace.
+6. Last closed hour 19–20 zero receipts or gains. Register 827 = 195 verified, 50 held, 582 open including 576 data. Two UI closures only. Baseline 0/20 integrated cases reported. Wednesday assign every ID and baseline all 20. Thursday 18:00 freeze, Friday 18:00 feedback and integrated cases at risk. Sunday 18:00 release decision remains NO-GO on current evidence. Count retained gains separately from retirements and corrections.
+
+HANDOVER
+Calling chat: Platform Admin
+Responding chat: SS-Programme-Control
+Actual agent / model / effort: Codex / GPT-6 / Not exposed
+Next destination: COORD-S1 and named lanes
+Receiving agent: Existing Claude or ChatGPT sessions
+Recommended model / effort: As configured / High
+Required action: Apply above decisions within existing authority. Record material deltas in own outboxes.
+Return response to: SS-Programme-Control and COORD-S1
+Next action: COORD 20:41 check containment and engineering heads. Programme Control reconcile QA and gains.
+Next booking: Programme Control 21:16 AEDT.
+Finished: 15 Dec 2026, 20:29:45 AEDT
