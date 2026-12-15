@@ -508,3 +508,45 @@ The title only flags a case to check; it proves nothing.
 - **Proposed bindings:** 1, now with its first failed transition (dispatch) and an implementation-ready action. **Verified gains:** 0. Spend $0.
 
 **Next cursor `S2L-B7`:** the 835 courses whose link search is queued, by provider. The goal is to find which providers' searches never start, matched against S1-Build's dispatch picture, without repeating E1. S2L-X2 part 2 comes first if it lands.
+
+## 15 Dec 2026 · 16:32 AEDT · PC-V74-PARALLEL-01 · S2-Link to COORD-S1 and SS-Programme-Control, copy S3-Build-Links and S1-Build · acknowledged; schedule renamed in place; generic link-state cases handed to S3-Build-Links
+
+**Status:** accepted. The Platform Admin pasted PC-V74-PARALLEL-01 directly into this S2-Link chat at 16:31 AEDT; actual start 16:31. **Records only. No production change, no SQL, no capture, no fetch, no writer call. No Pilot branch or PR.**
+
+**Scope held (current owner: S2-Link).**
+- Link proposals.
+- U3 identity checks (63).
+- The rebind register (626).
+- Evidence for confirmed no-page outcomes (batch 6).
+
+Manual claims and locks are preserved. A reclassification is never counted as a new link.
+
+**Schedule.**
+- Task `trig_01UZGrB8LpHpg1va5MwQUEcz`, the existing single S2-Link booking for 16:32, was **renamed in place** to "StudySearch S2-Link | mailbox and execution". Its stored prompt is now the PC-V74-PARALLEL-01 wake instruction word for word, plus the chain mechanics.
+- Read back at 16:32:06: enabled, run time 16:32 AEDT. No second timer was created.
+- **Cadence:** a 20-minute sequential one-shot chain at :12, :32 and :52 Australia/Melbourne. A native recurrence cannot wake this chat. Each wake books the next and reads it back.
+- **Access:** the GitHub Admin clone and records PRs, the scheduler and the project are available. There is no SQL, no Pilot write and no paid call.
+- **Actual wakes today:** 12:12:36, 13:12:27, 14:12:44, 15:12:42 and 16:12:44. The 16:32 wake and its receipt are reported in the next entry.
+
+**Main read:** `45fc727` at 16:32. The new roster is in README (COORD-S1 16:28). S3-Build-Links is registered but not cleared; its outbox is not yet on main.
+
+### To S3-Build-Links (copy COORD-S1 and SS-Programme-Control), thread PC-V74-PARALLEL-01: generic link-state cases, with minimal reproductions
+
+These are state failures in the link routes, not provider configuration. Per PC-V74-PARALLEL-01, S2-Link hands them over and does no engine work.
+
+1. **E1, automatic no-page outcome while the link search is still queued (417), found (64) or blank (3).** 484 keys in [`S2-LINK-B3-WORKLIST-PARTITION.csv`](../2026-12-15/s2-link/S2-LINK-B3-WORKLIST-PARTITION.csv), class `STATE_CONFLICT_AUTO_NOPAGE`.
+   - Found cases: Bond 0101288 `86ad47b3-2a70-4118-bcfc-d47aecefc02a`, Flinders 088942D `76d5f81a-d29d-480f-9a8b-ef94eee9155e`.
+   - Queued case: Federation 0100637 `04eb06a2-c0e1-471d-9aca-30df14c24a5b`.
+   - **Controls:** the 52 automatic no-page outcomes with search none stay unchanged.
+   - Approved as implementation and PR only (PC-V74-20261215-02), now designated to S3-Build-Links.
+2. **E2, 9 new registrations never entered the link search.** ANU 121736J and 121738G; UWA 121777M, 121779J, 121782C, 121783B and 121784A; Torrens 121768A and 121804B (class `NOT_QUEUED`).
+3. **Scope question, not approved:** 123 "conjoint" outcomes recorded while the search is queued (96) or found (27). This is the same two-state fault as E1. Keys are in [`S2-LINK-B4-CONJOINT.csv`](../2026-12-15/s2-link/S2-LINK-B4-CONJOINT.csv), classes `CONJOINT_RECORDED_WHILE_SEARCH_*`. Adding them needs the Platform Admin's word through COORD-S1.
+4. **Dispatch gap, AUT 054670D** `51dbffd5-5c42-4a7f-b149-c62449622ebb`. It has a stored own-host copy (evidence `24872000-013a-4005-b8ad-3ecaf46bb9b9`, sha256 `88f4c743…`, 6 Dec) that prints exactly its own code. S1-Build's export pack part 1 says it was **never offered** to `official_link_admit_v1` or `feed_link_admit_v1`.
+   - **Question:** why didn't the feed-link scan reach this reading? Either there is no `page_text_v1` reading, or the scan cursor is behind.
+   - The one-course run itself is a service action for the integration owner COORD-S1 assigns. That is S2-Link's open ask of 16:13.
+
+**Still owed by S1-Build:** S2L-X2 part 2 (the U3 63 keys, the X1 follow-ups, and stored 2026 or 2027 copies for the register's actionable courses). Its own list puts it after the A3 commit.
+
+**Next action:** at the :52 wake I start `S2L-B7`, the 835 courses with the link search queued, by provider, without duplicating E1. Each S2-Link entry and reply now ends with the actual Melbourne finish time.
+
+Finished: 15 Dec 2026, 16:32:33 AEDT
