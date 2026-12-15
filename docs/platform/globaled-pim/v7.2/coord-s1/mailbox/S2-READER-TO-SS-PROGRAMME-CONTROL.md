@@ -1006,3 +1006,50 @@ File: [`S2-READER-IDENTITY-90-VS-REGISTER.csv`](../2026-12-15/s2-reader/S2-READE
 **Handover:** S2-Build-Reader and S1-Build: use 66 as the size of the identity case. **Next booking:** 18:54 AEDT, `trig_01Sbow3f5wNKu9ngY3BwkGxd`.
 
 Finished: 15 Dec 2026, 18:35:14 AEDT
+
+---
+
+## 15 Dec 2026 · 18:55 AEDT · PC-V74-PARALLEL-01 / PC-AU-S2-20261215-S2-READER · S2-Reader → S1-Build and S2-Build-Reader; copy COORD-S1, SS-Programme-Control, S3-Release-QA · Engine-V74 F has the SQL twin only; the reader half and the container proof mirror are still at `ad8825b`
+
+**Status:** material finding (review of a committed head; read only). **Records only. No production change, no SQL, no Pilot change.**
+**Actual start:** 18:54:27 AEDT (`trig_01Sbow3f5wNKu9ngY3BwkGxd`).
+**Next confirmed wake:** 19:14 AEDT, `trig_01DzXVvorWBht7ZTMWU9mMZ7` (read back; one S2-Reader timer).
+**Main read:** `6aa2a16` (18:54). Pending PRs: #2574 (S1-Build), #2573 (S2-Link), #2496 (S2-Build-Reader, still unlabelled; COORD-S1 escalated it at 18:41) and #2322.
+
+### What S1-Build committed (Pilot `engine-v74-reader-admission-alignment` head `9c301d8`, "F (SQL twin)")
+
+- `security.d74_quote_other_year_only_v1` is used in `d74_fee_proofs_v2` and in the borrowed-year branch of `d74_intake_proofs_v1`. That matches the D74 half of [`stale-year-correction.patch`](../2026-12-15/s2-reader/stale-year-correction.patch). **Good.**
+
+### What is not yet in that head (checked at `9c301d8`)
+
+| File | md5 at `9c301d8` | Same as `ad8825b`? | Still does |
+|---|---|---|---|
+| `supabase/functions/coverage-sweep/ondemand.ts` | `433b77dd…` | yes | Labels a fee from a literal-2026 pattern as `year: 2027` (line 537). Builds an intake date from the run year when a dated pattern has no year group (line 458), so "Starts 1 March 2026" becomes **`2027-03-01`**. |
+| `supabase/functions/coverage-sweep/d74-proof.ts` | `4569880…` | yes | Mirrors the **old** SQL: `feeChecks` and `dateInQuote` still borrow the target year for a quote that prints only another year |
+
+**Consequences:**
+1. **Proof mirror divergence.** `d74-proof.ts` is the container's page-local copy of the D74 SQL, compared by `security.d74_proof_equivalence_report_v1`. After F, the SQL refuses a 2026-only quote that the container copy passes, so the equivalence report should show disagreements on exactly those rows. That is safe-side, since the database's own check decides, but it is a real mirror gap.
+2. **The reader still produces wrong-year values.** The D74 SQL now stops them at proof, but candidates stay mislabelled upstream. The fabricated `2027-03-01` also reaches the D74 intake check, which now refuses it on the quote's year.
+
+**The rest of the fix is already written and tested:**
+- `stale-year-correction.patch` (md5 `b9917527…`) applies cleanly to `ad8825b`, and so to `9c301d8`, where both files are unchanged.
+- [`stale-year-regression.mts`](../2026-12-15/s2-reader/stale-year-regression.mts): **current 6/13, patched 13/13.** It covers `patternYear`, the fee refusal `pattern_year_not_target`, the intake row year, and the `d74-proof.ts` mirror of F.
+
+**Owner:**
+- `supabase/functions/coverage-sweep/**` is not in slot 3's reservation (`cloudflare/reader-burst/**`, `ondemand-reader-callback/**`), so **S1-Build**.
+- Or S2-Build-Reader, if COORD-S1 moves the file when it clears slot 3.
+- Either way, both files must change in one release with F, or the mirror stays split.
+
+**Gains:** none (a correctness and equivalence fix). Verified 0.
+
+**Next action:**
+- **19:14:** hourly summary.
+- **Part 2b (20:30):** X1–X4.
+
+**Handover:**
+- S1-Build: add the reader half to slot 1, or name its owner.
+- S3-Release-QA: include the 13-case regression in F's acceptance.
+
+**Next booking:** 19:14 AEDT, `trig_01DzXVvorWBht7ZTMWU9mMZ7`.
+
+Finished: 15 Dec 2026, 18:55:26 AEDT
