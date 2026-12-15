@@ -113,3 +113,42 @@ end if;
 | C2 | A person chooses "search again" on an open Course page needed item whose course was retired | Not dispatched: the row may be re-queued, but the picker refuses it (`course_inactive`) |
 
 The page-needed decision itself could also refuse with a plain message; that is the owner's call and needs no new state.
+
+## Addendum 2 (22:10 AEDT): the same gap on the capture path, and one shared fence
+
+**Context:** S1-Build's keyed R8 (#2696) found 42 capture requests for URLs bound to retired courses. All came from `security.course_page_cycle_tick_v1` and all were refused by the spend rule. This is a read-only trace at Pilot main `c0267ba`.
+
+| Step | Source | Lifecycle test |
+|---|---|---|
+| Seed `pipeline.course_page_cycle_state` | s1905 `20261215150000`, tick body lines ~27–32 | **Yes**: `lifecycle_status = 'active' and open_to_international` |
+| Refind selection | same body ~45–47: `course_page_cycle_state t … where t.refind_due_at <= now()` | **No** |
+| Capture selection | same body ~159–161: `t.link_url is not null and (t.capture_at is null or …)` | **No** |
+| Retirement (s1960) | does not touch `course_page_cycle_state` | n/a |
+| Later patches s1911–s1943 | text edits; none adds a lifecycle test to these selections | n/a |
+
+**The pattern is the same as link search:** a work queue is seeded only for active courses, the retirement leaves the queue row in place, and the picker never checks lifecycle again. Two pickers now have the gap, and two lanes are drafting fences:
+- S3-Build-Links, slot 2, for the link-search picker;
+- S1-Build's "selection fences", for the cycle.
+
+**Engineering-standard proposal: one predicate, reused.**
+- An existing predicate already holds the rule. `security.admit_course_lacks_v1` (s1943, ~line 179) defines "course is dispatchable" as `lifecycle_status = 'active' and open_to_international is true`.
+- Lift that test into one helper, for example `security.course_dispatchable_v1(course uuid) returns boolean`, with no literals beyond the lifecycle state.
+- Call it from:
+  1. `search_stop_gate_v1` (link search, returning `course_inactive`);
+  2. the two cycle selections (refind and capture);
+  3. `admit_course_lacks_v1` itself, with its behaviour unchanged.
+- One rule then lives in one place, the two fences can't drift apart, and a reactivated course becomes eligible everywhere at once.
+- Queue rows are kept, not deleted. Retirement and reactivation stay the only writers of lifecycle.
+
+**Shared tests for both owners:**
+
+| # | Case | Expected |
+|---|---|---|
+| D1 | Retired course with a due cycle row | no refind and no capture request; no spend ledger line |
+| D2 | Same URL bound to a retired and an active course (S1-Build: 3 of the 42) | captured once, for the active course; no request attributed to the retired one |
+| D3 | Healthy sibling: active course with the same provider and due time | selected |
+| D4 | Retired course reactivated by a later edition | its existing cycle and link-search rows become eligible with no manual step |
+| D5 | Replay (two ticks) | no duplicate request; no state change for retired rows |
+| D6 | `admit_course_lacks_v1` before and after the refactor | identical outputs on a fixture of active, inactive and audience-unknown courses (regression) |
+
+**Owner and authority:** COORD-S1 decides whether the two fences become one change. Each is a generic engine change under a Rule 0 named approval.

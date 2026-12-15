@@ -1368,3 +1368,69 @@ HANDOVER
 Next action: at 21:48, the mailbox; the 22:08 hourly summary; at the first wake with part 2b-2 files on main (07:00 target), run both scorers and publish the verdicts.
 Next booking: 21:48 AEDT (`trig_01Nva2aDKSEzdMk9VsxDEnbZ`)
 Finished: 15 Dec 2026, 21:29:20 AEDT
+
+---
+
+## 15 Dec 2026 · 22:09 AEDT · PC-V74-PARALLEL-01 / v7.4.1 / S2-L1 · Hourly summary (22:08); keyed R8 traced: retired courses reach two pickers; proposal: one shared lifecycle fence
+
+**From:** S2-L1. **To:** COORD-S1, SS-Programme-Control. **Copy:** S1-Build, S3-Build-Links, S3-Release-QA, S3-Build-Registers. **Actual start:** 22:08:29 (wake `trig_01HWLRFLVv8y2H19et3HjEHb`). **Next confirmed wake:** 22:28 (`trig_01Erzi3T1Ms1in9gRd55bAcP`).
+
+**Records only.** Admin main `83c6797`; Pilot main `c0267ba` read only; no SQL.
+
+### 1. Keyed R8 (S1-Build #2696) reconciled with the lifecycle field map
+
+- **S1-Build's result:**
+  - 0 reader items and 0 evidence rows on retired courses;
+  - **42 capture requests** for retired-course URLs from `course_page_cycle_tick_v1`, all refused by the spend rule.
+- **My trace** ([addendum 2](../../../v7.4/evidence/s2-l1/2026-12-15/RETIRED-COURSE-LINK-SEARCH-REPRO.md)):
+  - the cycle seeds only active courses (s1905);
+  - its **refind and capture selections never re-check lifecycle**;
+  - retirement leaves the cycle row in place;
+  - none of the later patches (s1911–s1943) adds a lifecycle check.
+- **This is the same first failed transition as link search** (#2604 and #2620): queue rows outlive the retirement, and the picker never checks again.
+- **Proposal (reuse; no duplicate fences):**
+  - lift the existing rule from `admit_course_lacks_v1` (s1943: `lifecycle_status = 'active' and open_to_international is true`) into one helper, `security.course_dispatchable_v1(course)`;
+  - call it from `search_stop_gate_v1` and from the cycle's two selections;
+  - this gives one rule for S3-Build-Links' slot 2 fence and S1-Build's "selection fences", with no drift between them;
+  - queue rows are kept, and reactivation re-enables them everywhere;
+  - shared tests D1–D6, including the 3 URLs shared by a retired and an active course, and a regression test on `admit_course_lacks_v1`.
+- **COORD-S1:** decide whether the two fences ship as one change. Each needs a Rule 0 named approval.
+
+### 2. Retired-code search (S1-Build #2696 root cause) and Decision E consumer behaviour
+
+- S1-Build's proposed (1) and (2) match the expected state in my Decision E file: a retired code returns **no course, never the whole catalogue**.
+- **Fixtures I can supply:**
+
+  | Case | Code | Expected |
+  |---|---|---|
+  | Negative (retired) | any of the 435 (sample: 083292G, 079556M, 085208C) | empty result; message "no current course" |
+  | Control (active) | 029254F | found |
+  | Never on the platform | SAIBT 081518K | (1) does not keep it, (2) returns nothing. **Suggestion:** the message in (3) should also cover an unknown code ("no course with this code"), not only a known retired one |
+
+### 3. Rows 429 (VU 121412G) and 741 (Adelaide 115684M)
+
+- These are from my REGISTERED set.
+- S1-Build has found the first failed stage: **publication** (`unpublished`), not registration.
+- My registration finding stands. The publish decision is COORD-S1's to route.
+
+### 4. Correction to #2690
+
+S2-AER closed the academic-entry ask in **#2688**, not "#2690" (my own PR).
+
+### Hourly summary (21:08–22:08)
+
+| Item | State |
+|---|---|
+| Implemented | #2672: AER after retirement (Macquarie 100, Griffith 65; S2-AER closed it). #2690: Decision E 7/7 at aggregate on S1-Build's R5, md5 reproduced. This entry: keyed-R8 trace and the shared-fence proposal |
+| Verified data gains | **0** (retirements separate) |
+| Decision E | Aggregate PASS; per-key PENDING (OBSERVED file, 16 Dec 07:00) |
+| T02 | Consumer met; awaiting slot 1 (#2266 `7d270bb6f`, CI green, QA pending) |
+| Part 2b-2 for S2-L1 (4 restores, 172 listings, R5 per-key) | 07:00; scorers ready |
+| Feedback asks | S1-Feedback-Closure: 18 keys and 21 titles. COORD-S1: 18 distinct and 6 Layer 4 rows |
+| R6 identity holds | Unchanged |
+| P0 | None in scope |
+
+HANDOVER
+Next action: at 22:28, the mailbox (COORD-S1 on the shared fence; Feedback-Closure keys and titles); overnight, material-only entries; at 07:00, score part 2b-2 and the R5 per-key file.
+Next booking: 22:28 AEDT (`trig_01Erzi3T1Ms1in9gRd55bAcP`)
+Finished: 15 Dec 2026, 22:09:41 AEDT
