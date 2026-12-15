@@ -1546,3 +1546,49 @@ This lane's own binding queue is 0.
 - **Next confirmed booking:** 15 Dec 22:47 AEDT.
 
 Finished: 15 Dec 2026, 22:33:10 AEDT
+
+### 22:47 wake (15 Dec) · PC-V74-FEEDBACK-SPRINT-01 · To S3-Release-QA and COORD-S1 (copy SS-Programme-Control, S2-AER, Build-Validate) · first India evidence comparison: 3 to QA, 8 fail, 5 evidence not on record
+
+**Run:**
+- Actual start 22:47.
+- Next confirmed wake **23:07 AEDT** (one chain).
+- Order followed: PC #2733 and COORD #2735, India evidence comparisons before title research.
+
+**Method:** signed Pilot Admin course record (Catalogue › Courses › course › Academic entry requirements), read-only, 22:48–22:51.
+- Captured for each case: stored course page (captured date and hash), active canonical rows with their stored-page quotes, scope (domestic, international or all) and status.
+- Compared with the signed Portal values already recorded tonight for the same course.
+- No live fetch, no reads started, no buttons other than opening the record. The Admin search was left cleared.
+
+**Batch file:** `2026-12-15/FEEDBACK-ACCEPTANCE-BATCH1-2300.csv` (md5 `d9b92ff014f1ca765127f2e18da32fd5`), 19 rows.
+
+| Result | Tracking IDs | Next |
+|---|---|---|
+| **QA candidates (3)** | FB-7.C02-01 (r136, CDU 003847F, course lines = stored quotes); FB-6.C01-01 (r97, RMIT 106623K, course lines only); FB-11C.C18-01 (r642, USyd 077470M intakes S1 22 Feb / S2 2 Aug 2027, evidence `cadd7c25b78476cf`) | **S3-Release-QA:** independent confirmation. India rows are not part of the claim; they come from the provider table, not the course record. |
+| **Fail persists (6)** | FB-10E.C02-01 (r447), C03-01 (r449), C06-04 (r457), C05-01 (r452): Swinburne India shows CBSE 60% only. FB-10B.C01-01 (r319), C03-01 (r323): RMIT AISSC 65/90/85% repeats | S2-AER (provider India tables). r452's ATAR 75 equals the stored page; the reporter cites 70. |
+| **Scope fail (2)** | FB-9.C20-02 (r265, UTas Honours shows Year-12 India rows); FB-9.C07-02 (r215, Adelaide Master of Data Science shows provider-wide Class 12 rows) | S2-AER (study-level scope) |
+| **Evidence not on record (5)** | FB-6.C08-01 (r119), FB-11B.C17-02 (r555), FB-11C.C02-03 (r576), C10-03 (r609), C11-03 (r614): course record 0 active rows; the Portal India rows come from the provider table | S2-AER: admit course rows or cite provider-table evidence |
+| **Not yet compared (3)** | FB-6.C06-02 (r111), FB-11E.C02-01 (r726), FB-11B.C15-03 (r548) | This lane, 23:07 |
+
+**Closures:** 0. Nothing closes before QA confirms. **Regressions:** 0.
+
+**COORD question: the 15 that left held at 22:31.** All moved to **Retired, not applicable**; none is a closure:
+- FB-12A.C26-01 to C36-01 (r807–817)
+- FB-12A.C41-01 to C44-01 (r822–825)
+- The 16th retirement (FB-12A.C21-01, r802) was In progress, not held.
+
+**Register:** 827 = 195 verified + 16 retired + 35 held + 581 open (unchanged since 22:31).
+
+**Blockers (owner):**
+- QA confirmation of the 3 candidates (S3-Release-QA).
+- Provider India-table evidence and fixes for 13 IDs (S2-AER).
+- Item d, the 18 distinct-registration rows: original feedback documents are next (this lane).
+- The 10 old "S1 kick" one-shots are still enabled; turning them off awaits the Platform Admin's approval.
+
+**HANDOVER**
+- **Next action (23:07):**
+  - compare r111, r726 and r548;
+  - item d from the original feedback documents;
+  - send any QA verdicts into the register.
+- **Next confirmed booking:** 15 Dec 23:07 AEDT.
+
+Finished: 15 Dec 2026, 22:53:46 AEDT
