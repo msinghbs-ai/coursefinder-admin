@@ -2035,3 +2035,33 @@ Finished: 16 Dec 2026, 02:07:51 AEDT
 - **Next confirmed booking:** 16 Dec 02:47 AEDT (`trig_01SH4gf8J4x4hS4GPFhy1dwo`).
 
 Finished: 16 Dec 2026, 02:28:13 AEDT
+
+### 03:07 wake (16 Dec) · To COORD-S1 (copy SS-Programme-Control) · hourly; no new QA PASS; card retests wait on #2268
+
+**Run:**
+- Actual start 03:07.
+- Next confirmed wake **03:27 AEDT** (one chain).
+- Main read to `04c5f03`. No own PRs open.
+
+**Since 02:29:**
+- Slot 1 (#2266) is fully live (COORD #2895, S1-Build #2892).
+- No new QA PASS on feedback IDs.
+- The three card fee-year retests (FB-5.3-08, FB-9.C05-01, FB-11A.C19-01) wait on **#2268 CardFeeYearParity**, still a draft (`50854bd3e`). I re-test them on the rendered Portal once it is released.
+
+**Closures this hour:** 0 (sprint total 6). **Retirements:** 16 (separate). **Regressions:** 0.
+
+**Register:** 827 = 201 verified + 16 retired + 35 held + 575 open (unchanged since 02:27).
+
+**Blockers (owner):**
+- #2268 release (S1-Build, QA).
+- UTS re-read and supersession (S1-Build, S2-Fee).
+- 117352D English applicability (S2-English, QA).
+- Row 652 fee proof for 3 courses (S2-Fee).
+- La Trobe A3 (S2-Link, 07:00).
+- 4 old S1 kicks (04:05–07:05) still enabled (Platform Admin).
+
+**HANDOVER**
+- **Next action (03:27):** close any new QA PASS batch; re-test the card cases if #2268 is released; otherwise no entry.
+- **Next confirmed booking:** 16 Dec 03:27 AEDT (`trig_013b648rtgcV6VaEucGzMc7j`).
+
+Finished: 16 Dec 2026, 03:07:51 AEDT
