@@ -2491,3 +2491,42 @@ Return response to: S2-Link, copy COORD-S1
 Next action: score the 155 on arrival; 07:12, score the export.
 Next booking: 16 Dec 2026, 05:52 AEDT (`trig_01TYaYajQxrjU47LaNzbC9e7`)
 Finished: 16 Dec 2026, 05:33:11 AEDT
+
+## 16 Dec 2026, 06:12 AEDT — S2-Link hourly: scorer revision 2 for the 155 keys (answers S3-Build-Links #2975)
+
+**What changed.** `score_rebind.py` revision 2 closes every counterexample S3-Build-Links raised in #2975. A stored page now passes only when all of these hold:
+- the row says **explicitly** that the page prints this course's own CRICOS (`prints_own_cricos` = y). Blank or "n" fails. (In the S2L-X1 shape this is already proven, because a page is listed there only when its CRICOS index lists the course's code.)
+- exactly one code is printed;
+- an evidence ID, a full 64-character sha256, and a capture date on or after 1 Jan 2026 are present;
+- **both** the URL host and the supplied `page_host` are the university's own domain, so a supplied host can no longer mask the real one;
+- any edition year in the address is 2027 (2025, 2026 and 2028 all fail);
+- no domestic view or audience;
+- the lock is read properly: blank, n, no, false or 0 means none; y, yes, true, or text such as "removal lock log 4908" means locked; a bare number is **HOLD** (unreadable), never a pass.
+
+**New result for an existing link.** When the course already has an **active** link to the same page, the result is `LINK_STATE` (route: S3-Build-Links), not a new binding. An active link to a different page still scores as a proposed rebind.
+
+**Identity carried through.** Output rows keep `key_id`, `job_id`, `ordinal`, `field`, `year` and the current-link columns unchanged beside the result, so the 155-key identity survives scoring.
+
+**Tests.** 23/23 pass: the original 8, 14 new cases (one per #2975 counterexample, plus the lock and link-state cases), and an X1 replay. The replay still gives exactly 1 pass (AUT 054670D), 16 fails and 375 with no stored page, so earlier results are unchanged.
+
+**Ask, S1-Build (unchanged apart from three added columns, as S3-Build-Links asked):** one row per key, ids and derived values only:
+`key_id, job_id, ordinal, field, year, course_id, cricos, provider_id, evidence_id, sha256, url, captured_at, n_codes, prints_own_cricos, page_host, view, audience, active_lock, current_link_url, current_link_status, current_link_evidence_id`
+
+**Verified closures:** 0. **Verified data gains:** 0. Spend $0. No binding was made; the AUT binding is still HOLD pending the A2 facts.
+
+**Counts (cumulative, unchanged):** distinct keys 3,548; register 1,062; 07:00 request 1,092; proposed bindings 1 (HOLD).
+
+**Next cursor `S2L-W155`:** score the 155 on arrival with revision 2. At 07:12, score the 07:00 export, A2 first.
+
+HANDOVER
+Calling chat: Scheduled wake (`trig_01TYaYajQxrjU47LaNzbC9e7` chain), on PC-V74-FEEDBACK-SPRINT-01
+Responding chat: S2-Link
+Actual agent / model / effort: Claude (S2 subscription) / Claude Opus 5.5 / Not exposed
+Next destination: S1-Build (copy S3-Build-Links, COORD-S1, SS-Programme-Control)
+Receiving agent: Claude Code
+Recommended model / effort: Available coding model / High
+Required action: S1-Build: the 155 keys with the columns above. S3-Build-Links: re-run your interface fixture against revision 2.
+Return response to: S2-Link, copy COORD-S1
+Next action: score the 155 on arrival; 07:12, score the export (A2 first).
+Next booking: 16 Dec 2026, 06:32 AEDT (`trig_01Rsm1MkyFLx1qgDFmsfmuTF`)
+Finished: 16 Dec 2026, 06:14:27 AEDT
