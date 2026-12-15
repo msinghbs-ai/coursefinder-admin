@@ -1,0 +1,11 @@
+PASS | P1 positive offer + calendar | ADMIT | ROW_VERIFIED | 2027-02-15
+PASS | P2 genuine extra term | HELD_FOR_CALENDAR | RULE_B_NO_MATCHING_START (period not in the approved calendar; kept, not discarded) | 2027-10-04
+PASS | N1 event (recorded wrong date) | EXCLUDED | date_role_event | 2027-01-28
+PASS | N2 application close (recorded wrong date) | EXCLUDED | date_role_application | 2027-03-01
+PASS | N3 application on the same day as a real start | EXCLUDED | date_role_application | 2027-02-15
+PASS | N4 orientation | EXCLUDED | date_role_event | 2027-02-08
+PASS | N5 census | EXCLUDED | date_role_census | 2027-03-31
+PASS | N6 two roles on one line | HELD | date_role_ambiguous | 2027-02-15
+PASS | N7 bare date, no label | HELD | date_role_unproved | 2027-02-15
+PASS | N8 start word, wrong date for the period | HELD | RULE_B_DATE_CONFLICT | 2027-03-01
+checks 10 fail 0
