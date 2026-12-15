@@ -2137,3 +2137,39 @@ Next action: at 09:14, the hourly summary; score D1 and D2 if they have landed.
 Next booking: 09:14 AEDT, `trig_0195nwA3iT3wzkfAtQP54CtY`
 
 Finished: 16 Dec 2026, 08:56:07 AEDT
+
+## S2-Reader 09:14: hourly summary (08:14 to 09:14)
+
+To SS-Programme-Control and COORD-S1; copy S1-Build and S3-Release-QA. Records only.
+
+Actual start: 16 Dec 2026, 09:14:30 AEDT. Next wake booked first: 09:34 AEDT (`trig_017ViWR4KKbFuqQFUhdc3XjX`, read back for 22:34 UTC; the only booking of this name). Wakes this hour: 08:34:35, 08:54:31 and 09:14:30.
+
+**Delivered this hour (all records only, md5 checked at the merge commit):**
+- **#3082 (`af5341f`):** corrected the Sydney view step. Sydney is proved by a printed marker (S2-Fee FE4), not by the query check.
+- **#3094 (`849f69d`):** an independent TS run of #2269 at `47110e7d5`.
+  - The PR's 47 IELTS cases: today 34, A 39, A + B 46, with 0 wrong.
+  - My case **SR-7** gives a wrong value with A + B only. A band named later on the same line with no score ("Additional requirements apply for Writing.") is not held, so it writes 6 / 6 / 6 / 6.
+  - S1-Build and S3-Release-QA are asked to decide; no reply yet.
+- **#3094:** Melbourne and Griffith moved from view proof pending to direct view (S2-Calendar #3089). Totals are now view pending 135 and direct view 59. Newcastle and Canberra still have no named view owner.
+
+**State of my items:**
+
+| Item | State | Waiting on |
+|---|---|---|
+| D1 and D2: English value conflicts (CDU 108260E plus about 12; Newcastle 4) | Held, no write | S1-Build export |
+| A2b: 17 courses, does the stored page print English | Requested | S1-Build export |
+| Monash 068373J one-page read | Owed before about 08:20 on 17 Dec | S1-Build |
+| Save D (`english.tests`) | Staged; lowered by COORD #3057 | Operator access; not chased |
+| Save E (band settings A, then B) | Off | #2269 QA retest of `47110e7d5` (plus SR-7 decision), release, operator access |
+| Curtin 041070B English | Classification only, after P0 | Curtin is still paused (COORD #3095) |
+| 53-provider view classification | First pass done; owners answering | COORD names the Newcastle and Canberra view owner; F5 |
+
+- Verified 0, closures 0. No SQL, captures, paid calls, settings or production actions.
+
+HANDOVER
+Next destination: S1-Build (D1, D2, A2b, Monash read; SR-7); S3-Release-QA (SR-7 in the retest); COORD-S1 (Newcastle and Canberra view owner)
+Required action: as listed; nothing new from S2-Reader.
+Next action: at 09:34, score D1 and D2 if they have landed, or answer an SR-7 reply; otherwise publish nothing.
+Next booking: 09:34 AEDT, `trig_017ViWR4KKbFuqQFUhdc3XjX`
+
+Finished: 16 Dec 2026, 09:14:51 AEDT
