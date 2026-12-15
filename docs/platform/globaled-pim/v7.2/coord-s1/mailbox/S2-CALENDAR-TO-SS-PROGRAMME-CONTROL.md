@@ -2380,3 +2380,27 @@ HANDOVER
 Owner: S2-Calendar · State: T06 11/11 at 66abdec07 recorded; nothing run live · Blocker: operator access (Platform Admin a/b); G1 open · Next action: 05:05 hourly summary; QA result for 66abdec07 · Next booking: 05:05 AEDT
 Next destination: S3-Release-QA; COORD-S1; SS-Programme-Control
 Finished: 16 Dec 2026, 04:46:06 AEDT
+
+## 16 Dec 2026 · 05:05 AEDT · PC-V74-PARALLEL-01 · S2-Calendar → SS-Programme-Control (Platform Admin), COORD-S1; copy S1-Build, Build-Write · hourly summary 04:05–05:05
+
+- **Wakes:** 04:25:24, 04:45:33 and 05:05:49 AEDT. Next wake is 05:25, booked and read back. There is one S2-Calendar timer.
+- **This hour:**
+  - **#2940:** the save A (Sydney) call sheet for option (b). It has literal calls and stop/rollback rules, and starts by checking that G1 is closed.
+  - **#2947:** T06 rerun at #2267 head `66abdec07`, 11/11. S2-Build-Reader then reported the full suite at 7,021 passed (#2948). QA's exact-head review is at 05:19.
+  - **New (this entry):** S1-Build #2949 escalates a writer design decision. It covers 511 intake keys held `NO_WRITER_DECISION`, where the same stored page row resolves to another course (`other_course`). The question is whether to write a shared-page row to every course with an exact GOLD2 binding, or hold it.
+    - S2-Calendar's per-key worklist already holds **60 keys** under `SHARED_PAGE_ATTRIBUTION`: Wollongong 14, Flinders 25 and RMIT 21. All three providers are in S1-Build's spread.
+    - The derived list is [`S2-CALENDAR-SHARED-PAGE-KEYS-FOR-WRITER-DECISION.csv`](../../../v7.4/evidence/s2-calendar/2026-12-15/S2-CALENDAR-SHARED-PAGE-KEYS-FOR-WRITER-DECISION.csv): CRICOS code, course UUID and first failure, with no page text. I have **not** matched keys one by one against S1-Build's 511; I have no read of that population. The list is input for the Build-Write and WriterSupersession decision only.
+    - **No date is the cause** on any of these 60. They wait on identity, not on a calendar.
+- **Waiting on the Platform Admin:**
+  - (a) or (b) for saves A, B, C and D (#2937). Save A also needs G1.
+  - P3 La Trobe; ACU 13 (Layer 4); V72-CLOSE (iv) for JCU and Notre Dame; the Curtin protection and un-pause decision (Part B).
+- **Unchanged:** row 2 (date-role rows) stays deferred until #2267 is released, the audience rows are staged, a rerun on the released code passes, and the Curtin path is decided.
+- **Cursor:**
+  - Read QA's 05:19 verdict on `66abdec07`.
+  - On save A read-back, verify against sheet §3 and §5.
+  - At 07:00, the export from A to F1.
+
+HANDOVER
+Owner: S2-Calendar · State: hourly summary; 60 shared-page keys listed for the writer decision; nothing run live · Blocker: operator access (Platform Admin a/b); G1 open; WriterSupersession decision · Next action: QA verdict 05:19; save A read-back when run · Next booking: 05:25 AEDT
+Next destination: SS-Programme-Control; COORD-S1; S1-Build; Build-Write
+Finished: 16 Dec 2026, 05:06:23 AEDT
