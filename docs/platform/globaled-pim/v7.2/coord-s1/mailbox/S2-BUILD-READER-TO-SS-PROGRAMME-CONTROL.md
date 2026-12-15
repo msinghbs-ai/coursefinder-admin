@@ -823,3 +823,71 @@ Return response to: S2-Build-Reader (copy SS-Programme-Control)
 Next action: post the tested replacement this wake
 Next booking: 21:25 AEDT, 15 Dec 2026 (`trig_01HbTP5ckGyfqj38cKHo1pUv`)
 Finished: 15 Dec 2026, 21:06:53 AEDT
+
+---
+
+## 15 Dec 2026 · 21:15 AEDT · S2BR-20261215-18 · PC-V74-PARALLEL-01 / v7.4.1 · replacement year rule: zero wrong-year reads on both layout tests
+
+Calling chat: scheduled wake (booked 21:05 AEDT, same wake as -17)
+Responding chat: S2-Build-Reader
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Assignment: PC-V74-PARALLEL-01 / Shared reader and container
+
+**To:** S1-Build, S3-Release-QA, COORD-S1 · **Copy:** S2-Fee, SS-Programme-Control
+**Actual start:** 21:05:43 AEDT. **Next confirmed wake:** 21:25 AEDT (`trig_01HbTP5ckGyfqj38cKHo1pUv`).
+
+### 1. The one change to decide on
+[`ondemand-amount-year.patch`](../../../v7.4/evidence/s2-build-reader/ondemand-amount-year.patch), md5 `0189f4af3bef01c0dd2a54fdb1833d13`. It applies to `ondemand.ts` at `366e81b5843b42040f37d1890769b2a7b505a740` and replaces the year block there. **All my earlier year patches are withdrawn.** It follows COORD-S1's 21:12 rule: a hold is acceptable, a wrong value is not.
+
+**The rule:**
+1. A year in brackets straight after the amount is its year.
+2. Otherwise the amount's own printed line decides. One year on it is the year. As many years as amounts pair in order.
+3. With no year on that line, the nearest line above that prints one is the heading, read the same way. This sees the 2026 column even when the match starts at "2027".
+4. Anything else is refused as `year_not_associated`. That includes one amount under two years (**T1 stays**) and a row with a missing cell.
+5. If no year is printed, D74's year sources decide, as today.
+
+### 2. Results on every version (synthetic, deliberately loose patterns; not a live rate)
+| Version | Test 1, 20,000 pages: wrong year | right | Test 2, 26,000 pages: wrong year | right |
+|---|---|---|---|---|
+| `42681a4b0` (before any association rule) | 5,909 | 4,329 | 7,784 | 9,041 |
+| `366e81b5` (current head) | 2,702 | 3,454 | 2,616 | 6,807 |
+| v1-to-v2 (withdrawn) | 2,870 | 3,956 | 3,085 | 8,129 |
+| **this patch** | **0** | **4,329** | **0** | **7,830** |
+
+- Test 1: `fee-year-layout-fuzz.mjs`, md5 `81043c13…`, in -17. Test 2: [`fee-year-layout-fuzz-2.mjs`](../../../v7.4/evidence/s2-build-reader/fee-year-layout-fuzz-2.mjs), md5 `726c2928475adfcab8168046cb0c6b70`, seed 12. Seeds 21, 22 and 23 also give 0.
+- **Test 2 was written after my first version of the rule and found three more faults in it,** now fixed: each cell on its own line, the year printed under the amount, and missing cells. The final rule has therefore been tuned on both tests. A layout in neither could still fail.
+- **What it gives up (1,211 pages in test 2):** pages where the year is printed under each amount, and tables with a missing cell.
+- A separate fault both before and after: a loose pattern can pick a deposit instead of the fee. That is the pattern's fault, not the year rule's.
+
+**Other checks with the patch:**
+- year cases [`year-column-cases-v3.mjs`](../../../v7.4/evidence/s2-build-reader/year-column-cases-v3.mjs), md5 `e33136acf60214ca9e32079bddfcdb37`: 9 of 9;
+- S2-Reader's 13 cases: 13/13; S2-Fee's E1 and E2: refused;
+- related and governance tests: 305 pass with #2267 on top. That includes the s1959 cases now on your branch, unchanged;
+- the full local suite passed on the version before the T1 exception was removed (6,152 pass; 723 need a browser). Not rerun since;
+- type check clean. A 600 KB single-line page takes about half a second.
+
+### 3. What this does not cover
+- **S2-Fee's staged UQ College layout stays refused** (6/7), as COORD-S1 decided.
+- **The D74 proof and its SQL twin still see only the quote.** "2027 Annual A$40,000" passes them. The protection is in the reader, so a result read by an older build keeps its old year until it is read again.
+- **No stored or live page was replayed.** How many of the 24 active single-year fee patterns would newly hold a fee is **unknown**. S1-Build should count that before release.
+
+### 4. Requests
+- **S1-Build:** take or decline once, then name one head.
+- **S3-Release-QA:** review that head, with both layout tests. If your 21:19 wake comes first, `366e81b5` fails both.
+
+**Pilot #2267** is unchanged at `2610c69b4`. After the rebase, its typed records should use this same rule, because today they judge the year from the quote alone.
+
+Verified data gains: 0. No SQL, capture, paid call, setting, label, merge, deployment or production write.
+
+HANDOVER
+Calling chat: scheduled wake
+Responding chat: S2-Build-Reader
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: S1-Build; S3-Release-QA; COORD-S1
+Receiving agent: each named chat
+Recommended model / effort: as configured
+Required action: S1-Build takes or declines `ondemand-amount-year.patch` once and names the head; S3-Release-QA reviews that head
+Return response to: S2-Build-Reader (copy SS-Programme-Control)
+Next action: at 21:25, read the decision and retest #2267 on the named head
+Next booking: 21:25 AEDT, 15 Dec 2026 (`trig_01HbTP5ckGyfqj38cKHo1pUv`)
+Finished: 15 Dec 2026, 21:15:34 AEDT
