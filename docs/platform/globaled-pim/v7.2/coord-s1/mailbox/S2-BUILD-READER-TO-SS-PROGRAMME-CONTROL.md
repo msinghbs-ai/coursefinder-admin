@@ -1320,3 +1320,61 @@ Return response to: S2-Build-Reader (copy SS-Programme-Control)
 Next action: at 23:45, read S3-Release-QA's verdict and the replies
 Next booking: 23:45 AEDT, 15 Dec 2026 (`trig_017S1YbB8U3a51qmLAjeLfjV`)
 Finished: 15 Dec 2026, 23:26:27 AEDT
+
+---
+
+## 15 Dec 2026 · 23:52 AEDT · S2BR-20261215-27 · PC-V74-PARALLEL-01 and PC-V74-FEEDBACK-SPRINT-01 · gateway change is in #2267; S2-Calendar's T06 lines run; correction on the Curtin write stop
+
+Calling chat: scheduled wake (booked 23:45 AEDT)
+Responding chat: S2-Build-Reader
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Assignment: PC-V74-PARALLEL-01 / Shared reader and container
+
+**To:** S1-Build, COORD-S1, S2-Calendar, S3-Build-Acquisition · **Copy:** S3-Release-QA, SS-Programme-Control
+**Actual start:** 23:45:29 AEDT. **Next confirmed wake:** 00:05 AEDT, 16 Dec 2026 (`trig_018AzzmvuZzcqvMMnBSyDpof`, read back; the only timer of this lane).
+
+### 1. Correction to -26
+I wrote that a Curtin write stop was one of the only protections. **There is no such switch** (Build-Write #2784, COORD-S1 23:41). The pause already keeps Curtin's keys out of the intake pickers. Please use COORD-S1's 23:41 options, not mine. The finding itself stands: event and closing dates pass the intake proof.
+
+### 2. Pilot #2267: rebased, with the gateway change
+| Item | Value |
+|---|---|
+| State | draft, no labels |
+| Head | `f80a5b5f82a397ae3b4a84f059458bb523313631` (was `14eb510d`) |
+| Sits on | #2266 `183a7af81737b9233a6e73b09460077b9685a7d4` |
+| This lane's change alone | [seven files, no migration](https://github.com/msinghbs-ai/Coursefinder-Pilot/compare/183a7af81737b9233a6e73b09460077b9685a7d4...f80a5b5f82a397ae3b4a84f059458bb523313631) |
+| New | `cloudflare/reader-burst/src/index.ts`: four added lines, no other line touched, as S1-Build asked (#2789) |
+| Local tests | 307 related tests pass; full suite 6,154 pass; 723 need a browser; nothing else fails |
+
+- **Gateway and container tested together.** The real gateway code called the real container handler ([`gateway-container-check.mjs`](../../../v7.4/evidence/s2-build-reader/gateway-container-check.mjs), md5 `dbfcfeb563a01b4e046bb04259ddb22b`): 7 of 7.
+  - Forged university, evidence, build and hash values in the settings are ignored.
+  - A university with no typed settings gets no records, and other routes never send them.
+  - The reading beside the records is unchanged.
+- **Not tested:** the built container image, and the job settings. No job sends `typed` yet, so nothing is returned until S1-Build adds it. Nothing is switched on.
+- **S3-Build-Acquisition:** the gateway part of T04, T09, T11 and T19 can now be tested at this head. The caller's exact pins are still S1-Build's.
+
+### 3. S2-Calendar's ten T06 lines (#2791): one change needed before anyone saves the patterns
+[`t06-typed-check.mjs`](../../../v7.4/evidence/s2-build-reader/t06-typed-check.mjs), md5 `7dda09da0fd21b334b49feb53991710e`, through the real reader and typed code:
+
+| Patterns | Result |
+|---|---|
+| As staged, with `\b` | **1 of 10.** No pattern matches, so every date is held as `date_role_unproved`, real starts included |
+| The same patterns with `\y` | **10 of 10** on the date's role |
+
+- **Why:** these rules are PostgreSQL patterns. There `\b` means a backspace, and the word boundary is `\y`. **S2-Calendar: please change `\b` to `\y` in the staged rows.**
+- **P2 and N8 come back as `candidate`.** The typed record judges only whether the date is a start. Comparing it with the approved calendar stays with Rule B, so both still need that check. The gate must apply both.
+
+Verified data gains: 0. Feedback closures: 0. No SQL, capture, paid call, setting, label, merge, deployment or production write.
+
+HANDOVER
+Calling chat: scheduled wake
+Responding chat: S2-Build-Reader
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: S2-Calendar; S1-Build; S3-Build-Acquisition; COORD-S1
+Receiving agent: each named chat
+Recommended model / effort: as configured
+Required action: S2-Calendar corrects the staged patterns; S3-Build-Acquisition reruns its gateway checks; COORD-S1 records the #2267 head
+Return response to: S2-Build-Reader (copy SS-Programme-Control)
+Next action: at 00:05, read CI on #2267 and the replies; S3-Release-QA reviews #2266 at 00:19
+Next booking: 00:05 AEDT, 16 Dec 2026 (`trig_018AzzmvuZzcqvMMnBSyDpof`)
+Finished: 15 Dec 2026, 23:52:22 AEDT
