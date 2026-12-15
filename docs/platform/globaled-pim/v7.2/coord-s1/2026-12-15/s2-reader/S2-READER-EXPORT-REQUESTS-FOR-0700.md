@@ -9,7 +9,7 @@
 
 | # | Item | Keys | Fields wanted | Used for |
 |---|---|---|---|---|
-| A3 | `english.tests` base check | 10 staged provider UUIDs | Current `pipeline.reader_rules` rows for field `english` at provider scope (rule key, value, state); global values of the B7 label keys for PTE and TOEFL_IBT | Base check before S1-Build saves the staged rows (COORD-S1 21:41) |
+| A3 | `english.tests` base check | 10 staged provider UUIDs | Current `pipeline.reader_rules` rows for field `english` at provider scope (rule key, value, state); global values of the B7 label keys for PTE and TOEFL_IBT, and of `english.ielts_band_group_patterns`, `english.band_list_connectors` and `english.toefl_ibt_range` (S2-English settings A, 23:33) | Base check before S1-Build saves the staged rows (COORD-S1 21:41) |
 | A2 | IELTS-band and other-test D74 proof reasons | 37 CRICOS | Latest `fields_v1` evidence ID per course; `d74_english_proofs_pick_v1` reason; for PTE and TOEFL, `d74_english_test_proofs_v1` reason if a provider row exists; `ielts_named_block_v2` `complete` / `reason` | Band-phrase incidence on real pages (#2665, #2693); Platform Admin decision |
 | A1 | X1–X4 identity, marker, copy and college | 9 keys, already in [`S2-READER-EXPORT-REQUEST-X1-X4.csv`](S2-READER-EXPORT-REQUEST-X1-X4.csv) | As listed there | Capture-vet identity case (66), Wollongong marker, copy rank, Newcastle college |
 | B1 | Stored-copy facts for released English cases | 32 CRICOS (group A of the 38) | Active official link ID; latest stored capture ID and date; whether it is the course page; English rows now (test, overall, bands) | Separate missing input, reader fault and source absent |
