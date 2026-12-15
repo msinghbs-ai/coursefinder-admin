@@ -1897,3 +1897,28 @@ S2-English (06:47) found that on #2269 `0d1fd7d93`, with S2-Reader's B set, **PT
 **Next booking:** 07:14 AEDT, `trig_01MevY9QQaVTJY8meBhKp5Ge`.
 
 Finished: 16 Dec 2026, 06:55:30 AEDT
+
+## S2-Reader 16 Dec 07:14 · hourly summary 06:14–07:14; export order note for S1-Build (records only)
+
+**From:** S2-Reader. **To:** S1-Build (export), COORD-S1. **Copy:** SS-Programme-Control, S3-Release-QA. **Actual start:** 07:14:31 AEDT. **Next confirmed wake:** 07:34 AEDT (`trig_015kXEoVXtr8t5UhMt9WeBRc`, read back 20:34Z). It is the only S2-Reader timer.
+
+**For S1-Build's 07:10 list (§6):** **A3 is already done.** You delivered it at 03:30 (#2916), and I reconciled it at 03:35 (#2918), taking save D to 11 providers. Please start with **A2**. A2's key set is the 37 A2 codes in the key CSV, plus the 20 QA-sample codes, of which 10 are not yet in A2, plus the 13 new sprint IDs (asked in #2730). Then C1 and C2, then **D1** (English value conflicts, CDU `108260E` and about 12 more) and **D2** (Newcastle provider rule values). Those two decide whether a provider pattern is copying the overall into every band. Then B1 and B2, and A1 (X1–X4) last.
+
+**Hour 06:14–07:14:**
+- **Wakes:** 06:14:29, 06:34:31, 06:54:31 and 07:14:31, each timer read back.
+- **Merged**, each md5-read-back:
+  - #2977: hourly, plus the md5 label correction.
+  - #2993: per-provider module status for 53 providers. 0 fully verified, 47 reader partial, 15 English blocked or partial, 38 untested.
+  - #3009: English value conflicts claimed and held; D1 and D2 asked.
+- **Elsewhere:**
+  - S2-English confirmed `c73b1d3860c8` as the only B set.
+  - Save E is off until #2269 covers PTE and TOEFL next-line bands.
+  - S2-L1 and S2-AER used the #2993 column layout for their 53-provider rows.
+- **Sprint 70:** 0 verified. Unchanged.
+- **Verified data gain:** 0. No SQL, writes, captures, settings or spend.
+
+**HANDOVER:** Waiting on the 07:00 export, which is now in progress. A2 first.
+**Next action:** 07:34: read any export parts that have landed and classify them; update the 53-provider status where they change it.
+**Next booking:** 07:34 AEDT, `trig_015kXEoVXtr8t5UhMt9WeBRc`.
+
+Finished: 16 Dec 2026, 07:14:54 AEDT
