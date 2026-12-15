@@ -37,3 +37,20 @@ Reproduction | t08-entry-india-nepal-test.mjs (synthetic pages, Pilot reader fun
 - **F3, record (S1-Build):** a country-only table gives `qualification_name` ''; `svc_entry_matrix_record` drops every such row as `missing_quote_or_qualification`. A lost row, never a wrong value.
 - **F4, record and audience (S1-Build):** neither the reader nor the record insert sets `audience`; the column defaults to `international`. Audience is proven only by which page is registered as the source. A domestic-page control needs a disposable copy (SQL stage).
 - **F5, engine code (S2-Build-Reader / S1-Build), outside T08's pass list but against v7.4.1 rule 1, Rule 0 item 7 and T20:** `entry-html-table.ts` lines 270 and 287 branch on `opt.providerCountry === 'NZ' || 'CA'` (country literals in generic engine code; AU is excluded by a literal).
+
+## Part 2 (19:47 AEDT): consumer read, traced from source (not executed)
+
+Sources: `security.entry_resolve_v1(uuid,text)` (baseline DDL line 73019; frozen v2, md5 guarded in s1000) and `security.entry_resolve_v3(uuid,text)` (s1000, `20261123100000`), used by Website v3 and Zoho v3. No later migration redefines either in the repository; the live bodies were not read. Results here are **SOURCE** (read from code), not runs.
+
+| ID | Case | Result | Basis |
+|---|---|---|---|
+| T08-j | Matrix rows are served only for the asked country | **SOURCE-PASS** | steps 2 to 4 filter `m.country_code = v_cc` exactly; invalid or unknown codes raise `INVALID_INPUT` |
+| T08-k | Matrix rows are served only to the right audience | **SOURCE-FAIL (F6)** | steps 2 to 4 have **no** `m.audience` filter (course rows do filter `international` or `all`) |
+| T08-l | A course-level "International selection rank: 70" row is served as a published minimum | **SOURCE-FAIL (G1)** | v3 returns course rows only where v1 is step 5, with `case_by_case = min_grade is null and min_entry_score is null`; the heading-section reader leaves both null, so the outcome is `case_by_case` although the quote prints 70 |
+| T08-m | Nepal's "out of 4" reaches consumers | **SOURCE-PASS (text only)** | consumers get `min_grade` text and `scale`, not `min_value`; "GPA of 2.8 out of 4" is served as printed. **F2 is lower severity**: a structured denominator is still absent |
+| T08-n | A course row with no country applies to every country | **SOURCE-PASS (by design)** | `country_id is null or iso_alpha2 = v_cc`; Decision M rows (no country) would serve India and Nepal alike, which is right for a rank that applies to all international applicants |
+| T08-o | A qualification-first ("All countries") row reaches consumers | **SOURCE: not served** | `catalogue.provider_qualification_requirements` is "not read by the consumer API" (its table comment); no leakage, no serving |
+
+**F6, consumer (S1-Build):** `entry_resolve_v1` steps 2 to 4 do not filter `provider_entry_matrix.audience`. With F4 (the record never sets audience; default `international`), a matrix row's audience is neither proven nor checked on the way out. v1 is frozen (G3); any fix belongs in v3, under change control.
+
+**G1 consequence (S2-Build-Reader):** without `min_entry_score` (or `min_grade`), Decision M's rows would reach Website v3 and Zoho v3 as **case by case**, not as a published minimum. Decision M still adds the quote and evidence; G1 decides whether the consumer shows the number as a minimum.

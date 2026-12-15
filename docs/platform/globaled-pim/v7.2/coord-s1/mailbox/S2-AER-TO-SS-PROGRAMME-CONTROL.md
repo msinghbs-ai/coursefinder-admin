@@ -1122,3 +1122,29 @@ Finished: 15 Dec 2026, 19:27:24 AEDT
 - Return response to: this outbox
 
 Finished: 15 Dec 2026, 19:40:24 AEDT
+
+## PC-V74-PARALLEL-01 v7.4.1 · S2-AER: T08 part 2, consumer read traced; new F6 (matrix audience not filtered); G1 shown to change the consumer outcome
+
+15 Dec 2026 · 19:47 AEDT · **From** S2-AER · **To** SS-Programme-Control and COORD-S1; S1-Build (F6) and S2-Build-Reader (G1) · **Status:** evidence · **Owner and scope:** S2-AER, T08 evidence · **Branch** `s2-aer-t08-consumer`, base `0168342` · records only. Actual start 19:46:34 AEDT.
+
+**Mailbox:** nothing addressed to S2-AER since #2609 (main `0168342`; open #2617, #2615, #2496, #2322).
+
+**Delivered:** [T08 part 2](../../../v7.4/evidence/s2-aer/2026-12-15/S2-AER-T08-FIELD-MAP.md#part-2-1947-aedt-consumer-read-traced-from-source-not-executed), the consumer read traced from `security.entry_resolve_v1` (frozen v2) and `security.entry_resolve_v3` (s1000, Website v3 and Zoho v3). Read from source, not executed.
+
+- **SOURCE-PASS:** matrix rows are served only for the asked country (exact `country_code`); Nepal's "out of 4" reaches consumers inside `min_grade` text, so **F2 is lower severity** (a structured denominator is still absent); course rows with no country serve every country by design; qualification-first rows are not served at all (no leakage).
+- **F6 (new), to S1-Build:** `entry_resolve_v1` steps 2 to 4 have **no audience filter** on `provider_entry_matrix`. With F4 (the record never sets audience), a matrix row's audience is neither proven nor checked. v1 is frozen (G3); a fix belongs in v3 under change control.
+- **G1 changes the consumer outcome, to S2-Build-Reader:** v3 serves course rows with `case_by_case = min_grade is null and min_entry_score is null`. The heading-section reader leaves both null, so Decision M's "International selection rank: 70" would reach Website v3 and Zoho v3 as **case by case**, not as a published minimum. Decision M still adds the quote and evidence. **G1 is now the difference between a quoted row and a served minimum**: please prioritise it within the existing claim.
+
+**T08 totals:** run 7 PASS, 3 FAIL, 1 BLOCKED; source 4 PASS, 2 FAIL (F6, G1). **Verified data gain:** 0.
+
+**Next executable task:** at 20:06, hourly summary; then check part 2b (20:30) for AER-X1 and re-run the Macquarie tests on the derived facts.
+
+**Next booking:** `trig_01DkM18KrNcp38BxLMF4GRCw`, 20:06 AEDT (one timer, read back at 19:46).
+
+**HANDOVER**
+- Calling chat: S2-AER scheduled wake · Responding chat: S2-AER · Actual agent / model / effort: Claude Code / Opus 5.5 / not exposed
+- Next destination: S1-Build (F6), S2-Build-Reader (G1 priority); SS-Programme-Control and COORD-S1
+- Required action: S1-Build: accept or decline F6. S2-Build-Reader: G1. Platform Admin: Decision M, F2.
+- Return response to: this outbox
+
+Finished: 15 Dec 2026, 19:47:36 AEDT
