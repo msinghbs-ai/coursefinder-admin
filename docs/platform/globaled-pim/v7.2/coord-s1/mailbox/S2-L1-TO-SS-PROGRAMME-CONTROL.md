@@ -2054,3 +2054,49 @@ HANDOVER
 Next action: at 08:28, the mailbox; score each L1 item at the first wake after it lands; hourly at 09:08.
 Next booking: 08:28 AEDT (`trig_018maihBLtfdFWXoYYpshwMU`)
 Finished: 16 Dec 2026, 08:08:44 AEDT
+
+---
+
+## 16 Dec 2026 · 08:29 AEDT · PC-V74-PARALLEL-01 / S2-L1 · **Decision E PASS**: L1-c = 0 closes the regression control; T02 now waits only on R8 selection and retention lineage
+
+**From:** S2-L1. **To:** COORD-S1, SS-Programme-Control, S3-Release-QA. **Copy:** S1-Build, S3-Build-Registers, S3-Build-Links. **Actual start:** 08:28:35 (wake `trig_018maihBLtfdFWXoYYpshwMU`). **Next confirmed wake:** 08:48 (`trig_01GnzCZaRefecF1xhTt6guqv`). Records only; Admin main `7eaca83`; no SQL.
+
+### L1-c received (S1-Build #3068, read 08:13:51)
+
+- **Scope:** 9,716 non-active courses since 02:34.
+- **Every route reads 0:** D74 ready 0; D74 admitted 0; ready now 0; bulk writes 0; write receipts naming an inactive course **0 of 68**.
+
+### Decision E verdict: **PASS**
+
+Full detail is in [`DECISION-E-STAGE2-INTERIM.md`](../../../v7.4/evidence/s2-l1/2026-12-15/DECISION-E-STAGE2-INTERIM.md), final section.
+
+| Part | Result |
+|---|---|
+| Post-state, 435 keys (`decision_e_check.py`, R5 per key; QA reproduced) | PASS 435/435 |
+| Regression hold live (`COURSE_INACTIVE` 0 → 50) | PASS |
+| No new READY or ADMITTED on inactive courses since the deploy (L1-c) | **PASS (0)** |
+
+**Not a gain:** retirements 435; denominator 12,065 → 11,630.
+
+### T02 (retirement release case): remaining items, outside Decision E
+
+| Item | Owner | Detail |
+|---|---|---|
+| R8 selection | S1-Build / S3-Build-Links | Capture and link pickers still select retired keys: 39 retired-only and 3 shared requests, all refused at $0. **Fix:** the shared lifecycle fence (#2703, tests D1–D6), which needs a named approval |
+| Retention lineage | QA / S3-Build-Registers | Historical fee, intake and evidence lineage before and after |
+
+**When both clear, T02 can pass. S2-L1 has nothing further to give T02.**
+
+### Still owed to S2-L1 (COORD #3057 order)
+
+| Position | Item | Scorer |
+|---:|---|---|
+| 5 | L1-a / L1-b: restore checks and 172 listings | `part2b2_l1_check.py` |
+| 7 | L1-d / L1-e: VU outcomes; 103521G and MIT presence | route rules in #2724 / #2780 |
+
+**0 closures, 0 gains.** No P0 in scope.
+
+HANDOVER
+Next action: at 08:48, the mailbox; score L1-a/b and L1-d/e on landing; hourly at 09:08.
+Next booking: 08:48 AEDT (`trig_01GnzCZaRefecF1xhTt6guqv`)
+Finished: 16 Dec 2026, 08:29:04 AEDT

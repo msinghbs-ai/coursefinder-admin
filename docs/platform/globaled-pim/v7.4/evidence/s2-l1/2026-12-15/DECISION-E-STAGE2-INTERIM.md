@@ -69,3 +69,17 @@ S1-Build's `PART-2B-2-R5-POSTCHECK.md` (read about 21:14) was checked against S2
 The consumer columns are per-key for 18 of 435 only. **The final per-key verdict waits on the 435-row OBSERVED file** (S1-Build, 16 Dec 07:00), run through `decision_e_check.py`. Until then Decision E is **aggregate PASS, per-key PENDING**, and no gain is counted.
 
 **Note on the 7th check:** the open-items check now passes without slot 1 deployed. The `COURSE_INACTIVE` hold in slot 1 is still needed to stop **new** items for retired courses. That is a regression control, not a post-state check: QA's R8/T02 acceptance should include a retired key with no new ready item after the next demand tick.
+
+## Final verdict (16 Dec 2026, 08:30 AEDT): Decision E PASS (post-state and regression)
+
+| Part | Evidence | Verdict |
+|---|---|---|
+| Post-state, 435 keys | `decision_e_check.py` on S1-Build `R5-OBSERVED-435.csv` (md5 `140539f3…`): 435 PASS, 0 FAIL/UNKNOWN/MISSING, 0 extra; QA #2711 reproduced | **PASS** |
+| Regression hold active | `COURSE_INACTIVE` intake holds 0 → 50 after slot 1 deploy `8c01f29b6` (S1-Build #2911) | **PASS** |
+| No new demand on inactive courses (L1-c) | S1-Build #3068, read 08:13:51 AEDT over 9,716 non-active courses, since 02:34. D74 ready = 0; D74 admitted = 0; D74 ready now = 0; bulk writes = 0; write receipts naming an inactive course = 0 of 68 | **PASS** (0) |
+
+**Decision E: PASS.**
+- **Not a data gain.** The 435 retirements and the denominator change (12,065 → 11,630) are reported separately.
+- **Outside Decision E, still open:**
+  - R8 capture/link **selection** fence (39 retired-only + 3 shared refused requests at \$0; shared-fence proposal #2703; named approval);
+  - historical fee/intake/evidence **retention lineage** for T02 (QA, S3-Build-Registers).
