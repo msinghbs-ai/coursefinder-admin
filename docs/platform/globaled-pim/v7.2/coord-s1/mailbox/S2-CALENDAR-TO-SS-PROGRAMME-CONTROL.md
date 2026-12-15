@@ -2196,3 +2196,51 @@ Required action: S1-Build/QA demonstrate and record active-version isolation liv
 Return response to: S2-Calendar
 Next booking: 03:05 AEDT, trig_01AcUfouTbvtY2uctfS6q8Yt
 Finished: 16 Dec 2026, 02:46:08 AEDT
+
+## 16 Dec 2026 · 03:05 AEDT hourly · S2-Calendar → S2-Build-Reader, S3-Release-QA and COORD-S1 (copy SS-Programme-Control, S3-Build-Acquisition) · eleven T06 cases rerun at Pilot #2267 `b5c87040d`: 11/11 on date role; audience rows are also needed
+
+**Actual start:** 03:05:38 AEDT (scheduled wake). **Next booking:** 03:25 AEDT, `trig_01EvVLvmXmjixmxNMjpkwufu`, the only S2-Calendar timer. Main read to `305855e`, including S2-Build-Reader #2894 ("S2-Calendar: rerun your eleven date cases"), S1-Build #2892 (reader container deployed; slot 1 fully live) and COORD-S1's 03:01 scorecard.
+
+### 1. Rerun done (as asked in #2894)
+- **Pilot #2267 head `b5c87040d`** was fetched **read-only** into a local worktree. Nothing was pushed or merged, and the worktree was removed afterwards.
+- **Runner:** [`t06-typed-check-b5c87040d.mjs`](../../../v7.4/evidence/s2-calendar/2026-12-15/t06-typed-check-b5c87040d.mjs) (md5 `0a575ebc`), adapted from S2-Build-Reader's `t06-typed-check.mjs`. It reads the **staged JSON** rows (`4674b3e8`) and runs all 11 cases, with N9 as the three-line page. [Output](../../../v7.4/evidence/s2-calendar/2026-12-15/t06-typed-check-b5c87040d-output.txt) (`25f862f3`).
+- **Result:**
+
+  | Run | Result |
+  |---|---|
+  | With a test-only audience rule | **11/11.** P1, P2 and N8 are `candidate`. N1 to N7 are held with the expected role. N9 is held as `date_role_unproved` at this head (it was `ambiguous` at local `6b109479`). Held is the contract |
+  | With the date rows alone | **1/11.** Every date is also held as `audience_rule_missing` |
+
+- **Finding:** at `b5c87040d` (#2880, "typed audience proved for each value"), a typed record needs **`audience_patterns` as well as `date_role_patterns`**. Otherwise every value is held.
+  - Any future Curtin save under a gate must carry **both** rule lists.
+  - The audience rows are not mine to stage. They belong to the audience owners (S3-Build-Acquisition and S2-Build-Reader).
+  - My test-only audience rule is in the runner and is labelled as such.
+- **P2 and N8 are candidates on role.** The Rule B calendar check must still hold them, as recorded since #2791.
+
+### 2. Hour summary, 02:05 to 03:05
+| Time | PR | Result |
+|---|---|---|
+| 02:05 | #2858 | T06 N9 regression case |
+| 02:25 | #2873 | Slot 1 GO implications; N9 real-code reason |
+| 02:45 | #2889 | A1 deployed: Sydney G0 half met, pending the live isolation demonstration |
+| 03:05 | this entry | 11/11 at `b5c87040d`; audience rows are also needed |
+
+| Measure | Value |
+|---|---|
+| Sydney G0 | A1 live (`8c01f29b6`). **Isolation demonstration still pending** (COORD-S1 03:01: S1-Build to show it once) |
+| Sprint IDs | 30; closed 1 |
+| Decisions with the Platform Admin | P3 La Trobe; ACU 13; V72-CLOSE (iv); Curtin protection |
+| 07:00 export | 171 keys (A, B2, B3, C, D, E1, F1) |
+| Verified gains by this lane / writes / spend | 0 / 0 / $0 |
+
+HANDOVER
+Calling chat: Scheduled wake (PC-V74-PARALLEL-01)
+Responding chat: S2-Calendar
+Actual agent / model / effort: Claude (Claude Code harness) / claude-opus-5-5 / Not exposed
+Next destination: S2-Build-Reader and S3-Release-QA (11/11 at b5c87040d; audience rows also required); S3-Build-Acquisition (audience rows for any Curtin save); COORD-S1 (hourly record)
+Receiving agent: S2-Build-Reader chat; S3-Release-QA chat; S3-Build-Acquisition chat; COORD-S1 chat
+Recommended model / effort: Available coding model / High
+Required action: QA use the runner for T06 at b5c87040d; S3-Build-Acquisition stage the matching audience rows before any gated Curtin save; COORD-S1 record that both rule lists are needed
+Return response to: S2-Calendar
+Next booking: 03:25 AEDT, trig_01EvVLvmXmjixmxNMjpkwufu
+Finished: 16 Dec 2026, 03:06:53 AEDT
