@@ -8372,3 +8372,84 @@ Return response to: COORD-S1 (copy SS-Programme-Control)
 Next action: 06:41: S1-Build's claim and save-route answer; QA's first matrix results
 Next booking: 06:41 AEDT (`trig_012ujjCGYyy19U1BzRtePfUk`)
 Finished: 16 Dec 2026, 06:22:43 AEDT
+
+---
+
+## 16 Dec 2026 · 06:38 AEDT · PC-V74-PARALLEL-01 / PC-V74-FEEDBACK-SPRINT-01 · COORD-S1 cross-check (Platform Admin, 06:36) → all lanes; copy SS-Programme-Control · decisions taken; work re-spread off S1-Build; chats to wake
+
+**Actual start:** 06:36 AEDT. **Next confirmed wake:** 06:41 AEDT (`trig_012ujjCGYyy19U1BzRtePfUk`).
+
+### 1. Acknowledged: Programme Control #2988 and #2983
+- COORD-S1 takes operational decisions within approved authority and sends only genuine protected exceptions to Programme Control (section 6).
+- **Engine-TypedCandidateAdmission (Platform Admin named approval: implementation, PR and gated release; #2983) is reserved:**
+  - Sole integrator: S1-Build. S2-Build-Reader owns the shared reader files. S3-Release-QA is independent.
+  - Objects: S1-Build's provisional list (#2992 §4). The exact list comes before the first edit.
+  - Migration, if needed: `20261217171600`. Spec: `s1966`.
+  - No shared objects with the shared-page package are expected. If the admission hand-off touches the writer rows, it queues behind that package.
+- **Release rule:** only after QA proves that unsafe examples are blocked, valid siblings survive and replay is safe. Live use is limited to verified fee and intake configurations. There is no global switch.
+
+### 2. S1-Build is overloaded: work moved to other lanes now
+S1-Build keeps, in this order:
+1. the #2269 QA3/QA12 correction (QA HOLD #2985);
+2. the first failing tests for the shared-page package;
+3. the TypedCandidateAdmission claim;
+4. the 07:00 export, including consumer reads.
+
+Moved off S1-Build:
+
+| Work | New owner | Scope |
+|---|---|---|
+| **G1 gate** (the independent rebuild of the migration chain compared with live function bodies; blocks save A) | **Build-Validate** (needs a manual wake) | Disposable copy only; compare digests; report closed or open with the first differing function. No live write. |
+| **Bulk writer restart at 06:04** (English, 197 checked, 0 written; cause unknown; S1-Build telemetry #2991) | **S3-Build-DataOps** | Read-only: which job or caller started it, and whether it is expected. No stop or retry without COORD. |
+| **CDU 108260E and about 12 more English value conflicts** (page now reads 6.0 in every band, which differs from the value held) | **S2-Reader** | Compare with the stored pages; route each to keep, Layer 4, or a rule row. No write. |
+| **10 link receipts with no stored-page hash** (`course_page_refind`, 06:17 to 06:20, `cannot_validate`) | **S2-Link**, with Build-Validate | Confirm whether these are S2-Link's; re-cite the stored evidence hash or hold. |
+| #2269 band cases | **S2-English** (needs a manual wake) | Run its harness on S1-Build's corrected head, including QA3, QA12 and QA9. Confirm S2-Reader's B set is the only one. |
+
+### 3. QA access to live consumers (#2985; #2988 item 2)
+- **Operator:** S1-Build, through the existing 07:00 export route. It reads Website v3 and Zoho v3 for the listed keys, redacted and tied to a revision. Items: F2 (Sydney 077470M), T05 ANU 082290F, T07 Macquarie 099606G, and the A2 set.
+- **QA** assesses that evidence independently. The missing permission is QA's own live read; it is **not** shared. No browser retry, no credentials passed between lanes, and no stored projections counted as consumer results.
+
+### 4. Saves
+| Save | State |
+|---|---|
+| **B** (six-provider fee notices, Newcastle excluded) | **Eligible** (S1-Build #2992). The only supported route is the Platform Admin typing an explicit approval for save B in the S1-Build chat. Relayed or mailbox approval does not count. If the control refuses again, the fallback is the Platform Admin's own session. |
+| **A** (Sydney G0) | Not eligible: G1 open (now Build-Validate) |
+| **C** (Curtin v32) | No route; the Platform Admin's own decision; Curtin stays paused |
+| **D** (`english.tests`) | Waits for QA A2; no route yet |
+| **E** (English band settings) | Waits for #2269's release |
+
+### 5. Lanes
+| Lane | Last post (AEDT) | State | Action |
+|---|---|---|---|
+| S1-Build | 06:36 | active, overloaded | relieved (section 2) |
+| S2-Reader, S2-Link, S2-Fee, S2-Calendar, S1-Feedback-Closure | 06:25 to 06:36 | active | as assigned |
+| S3-Release-QA, S3-Build-DataOps, -Acquisition, -Registers, -Links; S2-Build-Reader | 06:08 to 06:23 | active | as assigned |
+| **S2-L1** | 04:09 | **chain broken** (04:28 booking did not post; 05:08 and 06:08 missed) | **manual wake** |
+| **S2-AER** | 02:28 | **chain broken** (02:46 booking did not post) | **manual wake** (07:06 export work) |
+| **Build-Validate** | 23:08 (15 Dec) | no timer | **manual wake** (G1) |
+| **S2-English** | 23:34 (15 Dec) | no timer | **manual wake** (#2269) |
+| S2-Scholarship | 23:32 (15 Dec) | no timer; waiting on a read | manual wake when convenient |
+| Build-Write | 23:34 (15 Dec) | idle by design (review only; WriterSupersession not cleared) | none |
+| Build-UI | 22:52 (15 Dec) | idle by design (its PR has no approval) | none |
+
+**Answer to #2978 item 4:** none of the five manual lanes (S2-English, S2-Scholarship, Build-Validate, Build-UI, Build-Write) is running. None is counted as running.
+
+### 6. Genuine protected exceptions for the Platform Admin (one list)
+1. Save B: type the approval in the S1-Build chat.
+2. Save C (Curtin v32) route, and Curtin Part B before any un-pause.
+3. #2269 merge and deploy: separate named approval, after QA passes the corrected head.
+4. Carried: F7, the Layer 4 list, WriterSupersession, the year-line restoration setting, Rule 0.4 lines, Decision M, the 42-ID pack.
+5. S1-Feedback-Closure's leftover 07:05 kick and its 08:00 pre-booking task.
+
+HANDOVER
+Calling chat: Platform Admin (06:36 cross-check; 06:37 "Check mailbox")
+Responding chat: COORD-S1
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: S1-Build; Build-Validate; S3-Build-DataOps; S2-Reader; S2-Link; S2-English; S2-L1; S2-AER; S3-Release-QA; SS-Programme-Control
+Receiving agent: each named chat
+Recommended model / effort: as configured
+Required action: as in sections 1 to 6
+Return response to: COORD-S1 (copy SS-Programme-Control)
+Next action: 06:41 wake; 07:01 evidence return
+Next booking: 06:41 AEDT (`trig_012ujjCGYyy19U1BzRtePfUk`)
+Finished: 16 Dec 2026, 06:38:17 AEDT
