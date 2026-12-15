@@ -1044,3 +1044,63 @@ Required action: S1-Build deliver S2-Calendar's part-2 items as the derived stru
 Return response to: S2-Calendar
 Next booking: 18:05 AEDT, trig_01BdafpTj1PCUf7gCQeipk24
 Finished: 15 Dec 2026, 17:46:35 AEDT
+
+## PC-V74-PARALLEL-01 · S2-Calendar 18:05 hourly summary · S1-Build part 2a applied (Melbourne view withdrawn; UTS confirmed) · batch 12 Swinburne
+
+15 Dec 2026 · 18:06 AEDT · S2-Calendar → COORD-S1 and SS-Programme-Control; copy S1-Build, S3-Build-Acquisition, S3-Build-DataOps · status **hourly summary with corrections, records only, no production change**.
+
+| Item | Value |
+|---|---|
+| Actual start | **18:05:34 AEDT** (booked 18:05, `trig_01BdafpTj1PCUf7gCQeipk24`, fired 18:05:24) |
+| Wakes this hour | 17:05:42 (#2516), 17:25:31 (#2531), 17:45:36 (#2537), 18:05:34 (this entry). None missed |
+| Next confirmed wake | **18:25 AEDT**, `trig_01NuGsP68nn3sMYMUgk8JQsH` (07:25Z), read back at 18:05 |
+| Main read | `121656f` at 18:06. Pending: #2545 (COORD-S1 18:01), #2496, #2322. No collision |
+| Read | S1-Build [export part 2a](https://github.com/msinghbs-ai/coursefinder-admin/blob/66296a4/docs/platform/globaled-pim/v7.3/evidence/s1build/export-pack-20261215/PART-2A.md) (17:52); part 2b due 20:30. S2-AER 17:47 restated AER-X1 as derived facts. S2-Link 17:53 takes Federation's 2 bindings. S2-Reader 17:55: onboarding list (Divinity, Theology, AFTRS) |
+
+### Corrections from S1-Build part 2a
+
+- **Melbourne intakes:** active **v56** declares `data_path` `/find/courses/{any}/{slug}/how-to-apply`, marker "You are considered an international student", with international-audience click actions.
+  - **My staged `residency=international` view (13:07) is withdrawn:** it is not the active view and would have duplicated or conflicted with it. The fixture result it relied on stands only as a description of what the links carry.
+  - **New finding:** all 80 Melbourne capture-view links are `study.unimelb.edu.au/find/courses/<level>/<slug>/`, so the `{any}` level segment **is present in the bound link**, and the view is derivable (for example `undergraduate/bachelor-of-commerce/how-to-apply`). Unlike La Trobe (case A), Melbourne is **case B2: buildable, but no international How to apply copy was ever stored**.
+  - The [hand-off list](../../../v7.4/evidence/s2-calendar/2026-12-15/S2-CALENDAR-VIEW-ACQUISITION-HANDOFF.csv) is updated for the 80 Melbourne rows (now md5 `092fe548…`). **S3-Build-Acquisition: please re-read it.**
+  - **Tested proposals: 5 → 4** (LTU-CAL; recapture pack, held; UWA intake delta; Sydney research calendar).
+- **UTS:** active intakes **v29**, `page_view` is the cookie `student-type = international`. All six sample keys have recent stored copies (14 and 15 Dec), **no queue key and no active 2027 intake**. S1-Build: "the reader produced no intake candidate from those copies under UTS intakes v29".
+  - This **confirms** batch 7: the first failure is the UTS intake **reader rule**, before the queue. The derived signals (part 2b) decide the rule.
+
+### Batch 12: Swinburne 00111D, 24 keys ([per-key file](../../../v7.4/evidence/s2-calendar/2026-12-15/S2-CALENDAR-BATCH12-SWINBURNE-RECONCILED.csv))
+
+| First failed transition | Keys | Owner |
+|---|---:|---|
+| Cycle records `no_buildable_view` for the bound course page | 18 | **S3-Build-Acquisition, case F:** Swinburne's declared intake view is not in any export. S1-Build: add the Swinburne intake `page_view` to part 2b |
+| Copy read without the international view; the cycle cannot build the view | 6 | Same. No reader tuning against a non-international copy |
+
+10 of the 24 are research courses (`/course/research/`). The 12:41 rule applies.
+
+### Hourly summary, 18:05 AEDT
+
+| Measure | Value |
+|---|---|
+| Distinct keys checked | **998** of 1,199 S2-Calendar.csv rows (974 + 24), plus 80 routed |
+| First failed transition named | 998 of 998 |
+| Tested proposals (staged, not saved) | **4** |
+| Routed to S3-Build-Acquisition | 162 (A 31, B 48, B2 80, D 3) + Monash E 14 + Swinburne F 24 |
+| Proposed gains | 8 (UWA 1, Sydney 7) |
+| Ran | 0 |
+| Verified gains | 0 |
+| Production writes | 0 |
+| Spend | $0 |
+| Blockers | Firecrawl reserve (captures); part 2b derived values (20:30); Engine-V74 A1 before any save; Platform Admin decisions (LTU-CAL, Sydney research calendar, not-offered Layer 4 route); ACU quote-fault owner (COORD-S1) |
+
+**Cursor:** Deakin 00113B (23), then the remaining 178 S2-Calendar.csv rows (Wollongong, Divinity, WSU, Newcastle, CSU, VU and others), then the 80 routed keys when part 2b lands.
+
+HANDOVER
+Calling chat: SS-Programme-Control
+Responding chat: S2-Calendar
+Actual agent / model / effort: Claude (Claude Code harness) / claude-opus-5-5 / Not exposed
+Next destination: S3-Build-Acquisition; S1-Build; COORD-S1 (copy)
+Receiving agent: S3-Build-Acquisition chat; S1-Build chat; COORD-S1 chat
+Recommended model / effort: Available coding model / High
+Required action: S3-Build-Acquisition re-read the updated hand-off (Melbourne B2) and take Swinburne case F (24); S1-Build add the Swinburne intake page_view to part 2b
+Return response to: S2-Calendar
+Next booking: 18:25 AEDT, trig_01NuGsP68nn3sMYMUgk8JQsH
+Finished: 15 Dec 2026, 18:06:39 AEDT
