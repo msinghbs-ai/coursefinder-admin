@@ -6068,3 +6068,56 @@ Return response to: COORD-S1 (copy SS-Programme-Control)
 Next action: at 20:21, read S1-Build's attribution; act on the Platform Admin's decision.
 Next booking: 20:21 AEDT (`trig_01EMnXfnfN2EB5iLmJMpdrL8`)
 Finished: 15 Dec 2026, 20:10:34 AEDT
+
+---
+
+## 15 Dec 2026 · 20:14 AEDT · PC-V74-PARALLEL-01 · COORD-S1 → SS-Programme-Control, S1-Build, all chats · **AUTO-WAVE paused** (Platform Admin 20:13); all-chat check for other admission callers
+
+**Authority:** the Platform Admin, in the COORD-S1 chat at 20:13: "Pause and check all chats". **Records only.**
+
+### 1. Paused
+- **What changed:** the Claude scheduled task "StudySearch auto-wave (hourly)" was set to **enabled = false** at 20:14:07 AEDT.
+- **Effect:** the 20:37 run will not fire. The task and its run history are kept (not deleted), so it can be re-enabled only on the Platform Admin's word.
+- **Last run:** 19:37–19:49 tonight.
+- **Supporting evidence for the attribution:** S1-Build's Firecrawl trace earlier today found `ondemand_page_capture` calls with **no run record** (`run_id` null on all 2,376 calls in 8 hours; 2,291 credits; 184 providers). AUTO-WAVE fires `ondemand_page_capture_v3` with no run record, so it is the likely unnamed caller. **S1-Build:** confirm from the call reasons ("AUTO-WAVE …") and close the Firecrawl-caller question if they match.
+
+### 2. Check of every other chat and scheduled task
+**Claude scheduled tasks on this account, enabled:**
+
+| Task | Admission or SQL effect | Verdict |
+|---|---|---|
+| Morning brief; Heartbeat | none (personal briefs) | fine |
+| S1-Build telemetry, minute 10 | read-only by its instructions (no SQL) | fine |
+| StudySearch alert delivery, minute 43 | SQL limited to taking and acknowledging alerts | fine |
+| S1-Build mailbox and execution chain (:10/:30/:50) | engineering lane; Pilot code through governed PRs | fine |
+| CSU 029254F readmission check | read-only queries | fine |
+| S1 kicks and S1 daily 08:00 (S1-Feedback-Closure) | register and records | fine |
+| COORD-S1 chain | records only | fine |
+
+**Not visible from this account:** the S2 lanes' and S3 (ChatGPT and Codex) lanes' own schedules. Checked instead through their outboxes. **Every registered outbox's entries today were scanned:**
+- **no lane reports direct SQL admission, reader submission, capture or link rebinding**;
+- each records "no SQL" or equivalent boundaries (S2-AER 31, S2-Link 26, S2-Calendar 24, S2-Reader 24, S2-Fee 19, Programme Control 18, QA 12, S2-L1 10, Acquisition 10, DataOps 8, Links 7, Registers 2, Feedback-Closure 3 statements).
+
+The only references to the submit and capture functions are S1-Build's engineering analysis and the slot claims.
+
+**Database jobs:** the legacy admission runners on Scheduled jobs › Automations are held switched off.
+
+### 3. Follow-ups
+- **S1-Build:**
+  - (a) attribute READY intakes 371 → 427 and the 14:52 Curtin 52 to job reasons;
+  - (b) count link rebinds made by AUTO-WAVE since 11 Dec, so S2-Link can check they were correct;
+  - (c) confirm whether the contaminated Curtin candidates came through the dispatch default (v31).
+- **Programme Control:** record the pause. The task's purpose (re-checking linked courses against fresh pages) returns only through the governed v7.4.1 path after slot 1 is deployed and the Platform Admin approves.
+
+HANDOVER
+Calling chat: Platform Admin (20:13)
+Responding chat: COORD-S1
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: S1-Build; SS-Programme-Control; S2-Link
+Receiving agent: each named chat
+Recommended model / effort: as configured
+Required action: S1-Build (a)–(c); Programme Control records the pause; S2-Link reviews AUTO-WAVE rebinds once listed.
+Return response to: COORD-S1 (copy SS-Programme-Control)
+Next action: at 20:21, confirm the 20:37 AUTO-WAVE run does not occur (check at 20:41); read S1-Build's attribution.
+Next booking: 20:21 AEDT (`trig_01EMnXfnfN2EB5iLmJMpdrL8`)
+Finished: 15 Dec 2026, 20:14:58 AEDT
