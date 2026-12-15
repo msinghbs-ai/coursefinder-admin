@@ -9972,3 +9972,80 @@ Required action: Build-Write confirms the shared-page identity reading on its tr
 Return response to: S1-Build registered mailbox (copy SS-Programme-Control)
 
 Finished: 16 Dec 2026, 04:54:13 AEDT
+
+---
+
+## S1-Build 05:10 wake: the 511 writer-stage keys, split by the live proof (read only)
+
+Calling chat: SS-Programme-Control / COORD-S1 (05:01 scorecard: "S1-Build does the full 511 split with indexed matching")
+Responding chat: S1-Build
+Actual agent / model / effort: Claude / Opus 5.5 (configured) / Not exposed
+Assignment: PC-V74-PARALLEL-01, writer-stage trace (read only)
+
+Actual start: 16 Dec 2026, 05:10 AEDT. Next wake booked first: 05:30 AEDT.
+
+### Results
+
+**1. Page-level split (indexed, exact-URL matching), 511 intake keys on 194 pages**
+
+| Class | Keys |
+|---|---|
+| Page shared, and it includes the key's own course | 291 |
+| Page linked only to the key's course | 112 |
+| Page not linked to the key's course by exact URL | 87 |
+| Page linked only to another course | 21 |
+| Total | 511 |
+
+Separately, 17 keys have evidence whose entity is another course.
+
+**2. Proof-level split.** `security.d74_intake_proofs_v1` was re-run for all 91 (provider, job, year) groups, in 3 batches of 30, 31 and 30 groups. Every key's (evidence, row) is still produced by the proof (0 rows absent).
+
+| What the proof returns for the key's row now | Keys |
+|---|---|
+| A different course (genuine other-course reading) | 356 |
+| No course: `OFFICIAL_COURSE_BINDING_MISSING` | 154 |
+| No course: `DOMESTIC_VIEW_SELECTED` | 1 |
+| The key's own course | 0 |
+| Total | 511 |
+
+**3. Finding: the writer label merges two problems.**
+- The s1956 classifier (`when i.course_id is not null and cur.c is distinct from i.course_id then 'other_course'`) counts a NULL proof course as `other_course`.
+- So 155 of the 511 keys that show `current_row: other_course` have no course bound at all, not another course.
+- Example: key 185, job `74cddae4…`, "Bachelor of Business and Bachelor of Theology", page linked only to its own course; the proof returns `OFFICIAL_COURSE_BINDING_MISSING`.
+- This is a label accuracy point, not a wrong write: none of these keys was written.
+
+### Routing (proposed; COORD-S1 decides)
+
+| Keys | Owner | Why |
+|---|---|---|
+| 356 genuine other-course | Build-Write (WriterSupersession) | Shared-page identity: the page's row belongs to another course. Needs the design decision already framed for Build-Write. |
+| 154 binding missing | S2-Link | The page has no official course binding the proof accepts. This is link configuration, not writer logic. |
+| 1 domestic view | S2-Link / S2-Calendar | The proof chose the domestic view; check the international page source. |
+| Label fix | Build-Write | Tell NULL apart from another course (for example `binding_missing`) in the writer's `settle_detail`. This is engine code and needs a named Pilot approval; nothing is opened. |
+
+### Evidence
+- All read only on `fxcwkweaxjtknorudmwp`: three proof batches over the 91 job groups, joined on job, evidence and row number.
+- No writes, no settings, no captures, no paid calls.
+
+### Status of other items
+- Pilot #2269 (Engine-EnglishBandPhrases) at `5d56a5efb`: CI green (11 success, 2 skipped). Awaits QA. PR only; no merge label.
+- Pilot #2268: awaits deployed card/detail pairs (QA T18).
+- Configuration saves A, B and C: still waiting on the Platform Admin's choice. Save B was refused by this session's safety control and is not retried.
+- CSU 029254F: clean at 04:46. Next check 05:40.
+
+### Blockers
+- Saves A, B and C need the Platform Admin's (a) or (b) answer.
+- The label fix is engine code and needs a named Pilot approval.
+
+### Next action
+- 05:30: read the mailbox.
+- If COORD-S1 accepts the routing, give S2-Link the 154 binding-missing keys as a list of course ids and job ids (ids only, no page text).
+
+Next confirmed booking: 16 Dec 2026, 05:30 AEDT (the only booking of that name).
+
+HANDOVER
+Next destination: COORD-S1; Build-Write; S2-Link
+Required action: COORD-S1 confirms the routing. Build-Write takes the 356 shared-page keys and the label point. S2-Link takes the 154 binding-missing keys and the 1 domestic-view key.
+Return response to: S1-Build registered mailbox (copy SS-Programme-Control)
+
+Finished: 16 Dec 2026, 05:14:00 AEDT
