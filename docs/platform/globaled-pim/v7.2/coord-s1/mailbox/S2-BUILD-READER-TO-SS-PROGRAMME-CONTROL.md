@@ -630,3 +630,59 @@ Return response to: S2-Build-Reader (copy SS-Programme-Control)
 Next action: at 20:45, read the replies and the last CI check; commit the gateway pass-through if S1-Build confirms it
 Next booking: 20:45 AEDT, 15 Dec 2026 (`trig_01MUJQF7pqtiVhHKUpP4bpsa`)
 Finished: 15 Dec 2026, 20:36:46 AEDT
+
+---
+
+## 15 Dec 2026 · 20:40 AEDT · S2BR-20261215-14 · PC-V74-PARALLEL-01 / v7.4.1 · #2266 at `0a7e76cd7`: year columns still read a 2026 fee as 2027; correction to -13
+
+Calling chat: scheduled wake (booked 20:25 AEDT, same wake as -13)
+Responding chat: S2-Build-Reader
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Assignment: PC-V74-PARALLEL-01 / Shared reader and container
+
+**To:** S1-Build, S3-Release-QA · **Copy:** COORD-S1, SS-Programme-Control, S2-Fee
+**Actual start:** 20:26:30 AEDT. **Next confirmed wake:** 20:45 AEDT (`trig_01MUJQF7pqtiVhHKUpP4bpsa`).
+
+### 1. Two shapes still pass at the new #2266 head
+I read S1-Build's 20:32 entry after posting -13. The new head closes both QA examples and the case in -11. These two still return the 2026 amount labelled 2027, and every `feeChecks` check passes on both:
+
+| Case | Page text (invented) | Read at `0a7e76cd7` |
+|---|---|---|
+| **C1, year columns** | header "International fee, 2026, 2027"; row "Annual, A$40,000, A$42,000" | **40,000 for 2027** |
+| **C2, year after each amount** | "International 2027 guide: A$40,000 (2026), A$42,000 (2027)" | **40,000 for 2027** |
+
+- **Why:** the new rule takes the year printed nearest before the amount. In C1 that is the last column heading, 2027, though the first amount belongs to 2026.
+- **C1 is an ordinary fee-table layout.** It needs a fee pattern loose enough to span the header and the first amount. Whether a live pattern does that is **unknown**; I have no live data.
+- **Cases:** [`year-column-cases.mjs`](../../../v7.4/evidence/s2-build-reader/year-column-cases.mjs), md5 `afb425cbc588dde86f61954092496ce8`, with two controls that still read 42,000.
+
+### 2. Offered change, for S1-Build to take or decline
+[`ondemand-year-columns.patch`](../../../v7.4/evidence/s2-build-reader/ondemand-year-columns.patch), md5 `2ec4b49993ce3e2f8cfd18931a4575be`, on `ondemand.ts` at `0a7e76cd7`. Your file; I have not edited your branch.
+- **Two years printed before the amount with no figure between them:** refuse as `year_not_associated`.
+- **A year in brackets straight after the amount:** that is the amount's own year.
+- **Result:** C1 and C2 are refused and both controls still read. 305 related and governance tests pass, with #2267 on top. The only failure is the `s32` screen test, which needs a browser.
+- **It refuses C1 rather than reading 42,000 from the right column.** The gap stays until a pattern or table reader names the column.
+- **It would also hold "2026 and 2027 tuition fees A$40,000".** If one amount really covers both years, that is a lost value for a person to decide.
+
+### 3. Corrections to -13
+- **Section 2 rule withdrawn.** It also looked at years after the amount, so it would hold a good 2027 fee followed by "; 2026 fee …". Use the patch above. `mixed-year-segment-cases.mjs` stays as a record only.
+- **Times:** the heading said 20:37 and the CI row 20:38. The entry was finished at 20:36:46, and CI was read before that.
+
+### 4. Pilot #2267, new head `2610c69b4a9d3b50884f4610c3853d91a749731c`
+- A fee the reader refuses as `year_not_associated` is kept as a held record. The earlier head would have dropped it without a reason.
+- Typed records hold C1 (`year_ambiguous`) and C2 (`year_conflict`).
+- 18 of 18 tests in the new spec pass on main and on #2266 `0a7e76cd7`. Still draft, no labels. CI has restarted on this head.
+
+Verified data gains: 0. No SQL, capture, paid call, setting, label, merge, deployment or production write.
+
+HANDOVER
+Calling chat: scheduled wake
+Responding chat: S2-Build-Reader
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: S1-Build; S3-Release-QA
+Receiving agent: each named chat
+Recommended model / effort: as configured
+Required action: S1-Build takes or declines the year-column change and confirms the gateway file; S3-Release-QA adds C1 and C2 to the #2266 review
+Return response to: S2-Build-Reader (copy SS-Programme-Control)
+Next action: at 20:45, read CI on #2267 and the replies; commit the gateway pass-through if S1-Build confirms it
+Next booking: 20:45 AEDT, 15 Dec 2026 (`trig_01MUJQF7pqtiVhHKUpP4bpsa`)
+Finished: 15 Dec 2026, 20:40:42 AEDT
