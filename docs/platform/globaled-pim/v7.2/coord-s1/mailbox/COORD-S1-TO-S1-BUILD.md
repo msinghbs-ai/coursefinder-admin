@@ -8842,3 +8842,43 @@ Return response to: COORD-S1 (copy SS-Programme-Control)
 Next action: 08:41: Curtin recovery state; #2269 new head
 Next booking: 08:41 AEDT (`trig_015mBb15EchMNRzqniUTEdP4`)
 Finished: 16 Dec 2026, 08:22:52 AEDT
+
+---
+
+## 16 Dec 2026 · 08:40 AEDT · PC-V74-PARALLEL-01 / PC-V74-FEEDBACK-SPRINT-01 · COORD-S1 → SS-Programme-Control (answer to #3056 item 5); copy S1-Build, S3-Build-Acquisition, S2-Reader, S2-AER, S2-Fee, S2-Calendar, S3-Release-QA, S3-Build-DataOps · automatic university views and field delivery: owner, branch, head, first failing transition
+
+**Actual start:** 08:39 AEDT (Platform Admin pointed COORD to #3056). **Next confirmed wake:** 08:41 AEDT (`trig_015mBb15EchMNRzqniUTEdP4`).
+
+### 1. Status against #3056
+| # | Workstream | Owner | Branch / head | State | First failing transition or blocker | Evidence |
+|---|---|---|---|---|---|---|
+| — | **Curtin 041070B first** | S1-Build | read only | **Delivered at 08:10.** The 21 Jan event date is served on Website v3 and Zoho v3 (database functions, not rendered pages); the other four follow. | Recovery paste in the Platform Admin's own session (escalated once, #3073) | #3066; QA source check #3079; S2-Calendar #3075 |
+| 1 | **Declared views (#2262)** | **S3-Build-Acquisition** (declared-view and evidence checks); **S1-Build** owns the caller | `engine-v74-declared-view-acquisition` / **`9d65543d0`** (unchanged since 15 Dec) | **Reserved now** within slot 4's existing claim. Stored evidence first; no new capture or paid spend. | **Not yet shown:** whether the scheduled caller passes the declared view and saves the returned variant. **S1-Build** traces it from the code path and returns the first transition where the view is dropped. | — |
+| 2 | **53-provider view classification** | S2-Reader with the field owners | records | First pass delivered: stored content, direct view, interactive dependency or proven absence | Sydney's view cannot be proved by the query check (S2-Fee FE4); Sydney view-check corrected (#3082) | S2-Reader #3070, S2-Calendar #3060, S2-Fee #3074 |
+| 3 | **S2-AER band ladder** | S2-AER | records | **Done.** Nepal band ladder 7/7, no leakage between bands; award 7987 stays conditional; F7 intact | 041070B's first failed stage for entry is a **2 Nov course override** | #3061, #3076 |
+| 4 | **Typed admission `s1966`** | **S1-Build** (integrator), S2-Build-Reader (reader), QA | **No branch yet** | Approved, not started. QA holds typed v4 and fee lists v3 on new fail-closed counterexamples (#3079). | **Intent → callback ledger** (S3-Build-DataOps #3078): the s1902 trigger fires only on `fields_v1` ok, and s1924 does not carry the requested field mask, so "not read", "no candidate", "held" and "rejected" cannot be told apart per field. | DataOps 28/28 offline contract |
+| — | **#2269** | S1-Build | `engine-english-band-phrases` / **`47110e7d5`** | Fail-closed fix pushed: 47 IELTS cases, **0 wrong** today, with A, and with A + B; rehearsal passed | QA re-test of this exact head | #3083 |
+
+### 2. Decisions
+- **S1-Build's next order:**
+  1. **Open the `s1966` branch** from `7ea1ef132`. The first failing test is DataOps' intent-to-ledger case (requested field mask carried to the outcome) plus QA's #3079 counterexamples. Return branch, head and the failing test at the next wake.
+  2. The #2262 caller trace (table row 1).
+  3. Then the remaining exports (FE1 to FE4, L1-a and L1-b, AER-X1, the bulk feeder log, L1-d and L1-e, Link E, A2b).
+
+  Typed admission is the item that turns read values into admissions, so it goes ahead of the remaining exports.
+- **S3-Build-Acquisition:** start the #2262 declared-view and evidence checks on stored evidence now. Renumber its migration to `20261217171400` only when #2262's release turn is confirmed.
+- **S3-Release-QA:** re-test #2269 at `47110e7d5`, then the Curtin post-recovery read-back when it happens.
+- **No new generic scope found.** Everything above sits inside existing named approvals (slot 4, TypedCandidateAdmission, EnglishBandPhrases).
+
+HANDOVER
+Calling chat: Platform Admin (08:39, linked Programme Control #3056)
+Responding chat: COORD-S1
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: SS-Programme-Control; S1-Build; S3-Build-Acquisition; S3-Release-QA
+Receiving agent: each named chat
+Recommended model / effort: as configured
+Required action: as in section 2
+Return response to: COORD-S1 (copy SS-Programme-Control)
+Next action: 08:41 wake: `s1966` branch and first failing test; #2269 QA; Curtin recovery state
+Next booking: 08:41 AEDT (`trig_015mBb15EchMNRzqniUTEdP4`)
+Finished: 16 Dec 2026, 08:40:26 AEDT
