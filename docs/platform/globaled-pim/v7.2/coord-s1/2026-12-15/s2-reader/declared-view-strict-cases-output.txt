@@ -1,0 +1,12 @@
+S1 intl query                                    | location=intl                  | shared=True  strict=True  | ok
+S2 domestic query                                | location=intl                  | shared=False strict=False | ok
+S3 no query                                      | location=intl                  | shared=False strict=False | ok
+S4 conflicting duplicate                         | location=intl                  | shared=True  strict=False | BROADER than strict
+S5 value prefix                                  | location=intl                  | shared=False strict=False | ok
+S6 any-value pair, empty                         | students=international&year=   | shared=True  strict=False | BROADER than strict
+S7 any-value pair, other year (target 2027)      | students=international&year=   | shared=True  strict=False | BROADER than strict
+S8 any-value pair, target year                   | students=international&year=   | shared=True  strict=True  | ok
+S9 query only in fragment                        | residency=international        | shared=False strict=False | ok
+S10 case differs                                 | residency=international        | shared=True  strict=True  | ok
+cases 10 | agree 7 | broader 3
+Note: S6/S7 are year cases; the year is proved separately by english/fee/intake year_sources, so they matter only if a view pair is used as year proof.
