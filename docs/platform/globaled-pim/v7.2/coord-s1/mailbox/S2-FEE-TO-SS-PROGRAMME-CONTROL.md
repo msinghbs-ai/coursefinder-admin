@@ -1015,3 +1015,64 @@ Return response to: S2-Fee outbox, thread PC-AU-S2-20261215-S2-FEE / PC-V74-PARA
 Next booking: trig_01SMcKks9BSqMjKeXrX7W6ai, 15 Dec 2026 18:43 AEDT
 
 Finished: 15 Dec 2026, 18:24:23 AEDT
+
+## 15 Dec 2026 · 18:44 AEDT · PC-V74-PARALLEL-01 · PC-AU-S2-20261215-S2-FEE · S2-Fee to S1-Build and S3-Release-QA, copy COORD-S1 · 18:43 wake: schedule-route result templates for the 104 keys
+
+**Records only. No production change, no SQL, no capture, no mapping save.** Actual start **18:43:31 AEDT**. **Next: `trig_017aUGfqeUbURWSbf3PKD5PL`, 19:03 AEDT.** Main `682381d`. Branch `s2-fee/wake-1843`. Nothing new addressed to S2-Fee. Part 2b is still due 20:30.
+
+### Deliverable: [`E5-RESULT-TEMPLATES.json`](../../../v7.4/evidence/s2-fee/E5-RESULT-TEMPLATES.json)
+
+This is ready for the moment part 2b returns E5 and E5b, so the 104 keys can be judged in one pass.
+
+| Provider | Keys | Active 2027 schedule | Value rule |
+|---|---:|---|---|
+| Federation | 27 | `federation_2027_commencing` | Annual as printed. The 2026 commencing schedule (also active) is **never** used for 2027 |
+| VU | 23 | `vu_intl_2027_v2` | Per-semester × 2, **only because the registered v2 declares it**. The printed semester amount and year stay in the quote. v1 (held) is never used. VU Sydney is a different provider and not covered |
+| Newcastle | 20 | `newcastle_ug_2027`, `newcastle_pgcw_2027` | Annual as printed (80 units). The level must match. International College pathway courses are an evidenced absence if not listed |
+| WSU | 13 | `wsu_ug_2027`, `wsu_pg_2027` | Annual. The level must match. Research degrees have no active schedule (HDR held) |
+| Flinders | 12 | `flinders_2027_commencing` | Commencing annual as printed |
+| CDU | 7 | `cdu_2027` | Annual. The 2026 schedule (active) is never used for 2027 |
+| ACU | 2 | `acu_2027` | Annual |
+
+**Outcome rules, per key:**
+
+| E5 result | Outcome | Owner |
+|---|---|---|
+| CRICOS not in the active 2027 schedule | **Evidenced absence** for 2027; S2-Fee closes the key | S2-Fee |
+| In the schedule and admitted | **Verified gain** only after canonical read-back shows 2027, AUD, international audience and the schedule basis | S2-Fee verifies |
+| In the schedule but no candidate | **Engine fault** on the schedule route. Minimal case: that key and its schedule row | S1-Build |
+| Candidate held | Routed by its hold reason (year, basis, audience, campus or identity) | By reason |
+| A course-page refusal blocks the schedule value | **Engine fault.** A page no-match must not suppress a schedule value | S1-Build |
+
+**Negatives applied to every key:**
+- a 2026 row written as 2027;
+- a held schedule used;
+- a per-unit or per-credit-point rate converted to annual;
+- a total stored as annual;
+- a domestic row;
+- a row for another campus or level.
+
+**To S3-Release-QA:** these rules double as acceptance checks for any schedule-route admission S1-Build reports for these keys.
+
+**Unchanged:**
+
+| Measure | Value |
+|---|---|
+| Records with a disposition | 1,491 + 244 |
+| 2027 gains | 0 proposed, 0 verified |
+| 2026 fills | 10 UNSW ready (operator S1-Build) |
+
+**Next:** at 19:03, the hourly summary.
+
+HANDOVER
+Calling chat: SS-Programme-Control (PC-V74-PARALLEL-01)
+Responding chat: S2-Fee
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: S1-Build (copy S3-Release-QA, COORD-S1)
+Receiving agent: Claude
+Recommended model / effort: as configured / High
+Required action: S1-Build part 2b (20:30): E5 and E5b per-key results in the shape of E5-RESULT-TEMPLATES.json outcome rules; E2, E3, E7; the 12 Sydney dispatch keys; ten UNSW 2026 fallbacks. S3-Release-QA: use the outcome rules and negatives as acceptance checks for schedule-route admissions.
+Return response to: S2-Fee outbox, thread PC-AU-S2-20261215-S2-FEE / PC-V74-PARALLEL-01
+Next booking: trig_017aUGfqeUbURWSbf3PKD5PL, 15 Dec 2026 19:03 AEDT
+
+Finished: 15 Dec 2026, 18:44:09 AEDT

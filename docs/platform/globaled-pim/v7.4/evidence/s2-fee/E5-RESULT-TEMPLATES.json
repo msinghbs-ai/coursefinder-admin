@@ -1,0 +1,213 @@
+{
+ "id": "S2-FEE-E5-RESULT-TEMPLATES",
+ "thread": "PC-AU-S2-20261215-S2-FEE",
+ "instruction": "PC-V74-PARALLEL-01",
+ "status": "prepared; applied when S1-Build part 2b returns E5 and E5b",
+ "total_keys": 104,
+ "outcome_rules": {
+  "cricos_not_in_active_2027_schedule": "evidenced absence for 2027 (S2-Fee closes it; course page stays the only other source)",
+  "in_schedule_candidate_admitted": "verified gain only after canonical read-back with year 2027, AUD, international audience, schedule basis",
+  "in_schedule_no_candidate": "engine fault on the schedule route: S1-Build, minimal case = that key and schedule row",
+  "candidate_held": "route by hold reason: year, basis, audience, campus or identity",
+  "page_no_match_blocks_schedule": "engine fault: a course-page refusal must not suppress a schedule value (S1-Build)"
+ },
+ "common_negatives": [
+  "a 2026 schedule row is never written as 2027",
+  "a held schedule is never used",
+  "a per-unit or per-credit-point rate is never converted to annual",
+  "a total course fee is never stored as annual",
+  "a domestic row is never used",
+  "a row for another campus or level is never used"
+ ],
+ "providers": {
+  "Australian Catholic University": {
+   "schedules": [
+    "acu_2027 (active)"
+   ],
+   "basis": "annual",
+   "period": "year",
+   "value_rule": "annual as printed",
+   "keys": [
+    "0100201",
+    "0100202"
+   ],
+   "n": 2
+  },
+  "Charles Darwin University": {
+   "schedules": [
+    "cdu_2027 (active)",
+    "cdu_2026 (active, 2026 only)"
+   ],
+   "basis": "annual",
+   "period": "year",
+   "value_rule": "annual as printed; never take the 2026 row for 2027",
+   "keys": [
+    "112342B",
+    "112343A",
+    "117203F",
+    "117204E",
+    "103121A",
+    "108291J",
+    "112399G"
+   ],
+   "n": 7
+  },
+  "Federation University Australia": {
+   "schedules": [
+    "federation_2027_commencing (active)",
+    "federation_2026_commencing (active, 2026 only)"
+   ],
+   "basis": "indicative_annual",
+   "period": "year",
+   "value_rule": "annual as printed; never take the 2026 commencing row for 2027",
+   "keys": [
+    "049564D",
+    "085611C",
+    "085617G",
+    "085618G",
+    "085619F",
+    "088144A",
+    "089465J",
+    "097977G",
+    "103251B",
+    "106032M",
+    "106308K",
+    "114514D",
+    "115257H",
+    "121282A",
+    "074009A",
+    "092055A",
+    "092106F",
+    "092108D",
+    "097880E",
+    "097882C",
+    "097883B",
+    "106613A",
+    "114518M",
+    "114519K",
+    "114537H",
+    "114538G",
+    "120940B"
+   ],
+   "n": 27
+  },
+  "Flinders University": {
+   "schedules": [
+    "flinders_2027_commencing (active)"
+   ],
+   "basis": "annual",
+   "period": "year",
+   "value_rule": "commencing annual as printed",
+   "keys": [
+    "037584K",
+    "082816C",
+    "094010J",
+    "119370H",
+    "121143A",
+    "121289E",
+    "121290A",
+    "121291M",
+    "121362A",
+    "121374H",
+    "121503D",
+    "121504C"
+   ],
+   "n": 12
+  },
+  "The University of Newcastle (UoN": {
+   "schedules": [
+    "newcastle_ug_2027 (active)",
+    "newcastle_pgcw_2027 (active)"
+   ],
+   "basis": "indicative_annual",
+   "period": "year",
+   "value_rule": "annual as printed, 80 units stated on the schedule; match level to the schedule (UG vs PG coursework)",
+   "special": "International College pathway courses are probably absent from both schedules: evidenced absence if E5 shows no CRICOS row",
+   "keys": [
+    "001603J",
+    "0100473",
+    "018786B",
+    "023103C",
+    "029749E",
+    "032765A",
+    "032796E",
+    "111304E",
+    "111332A",
+    "115617M",
+    "116244E",
+    "117170K",
+    "117172H",
+    "117173G",
+    "095151K",
+    "102643E",
+    "111333M",
+    "113784A",
+    "114390M",
+    "117171J"
+   ],
+   "n": 20
+  },
+  "Victoria University": {
+   "schedules": [
+    "vu_intl_2027_v2 (active)",
+    "vu_intl_2027 (held: never used)"
+   ],
+   "basis": "indicative_annual",
+   "period": "semester",
+   "value_rule": "annual = printed semester amount x 2 only because the registered v2 schedule declares per-semester x2; the printed per-semester amount and its year stay in the quote",
+   "special": "VU Sydney is a separate provider and not covered",
+   "keys": [
+    "082777E",
+    "083311J",
+    "091513K",
+    "092493A",
+    "092498G",
+    "103252A",
+    "103258F",
+    "109765E",
+    "111750E",
+    "113430E",
+    "115012G",
+    "118572F",
+    "119575F",
+    "121412G",
+    "121414E",
+    "064447F",
+    "099052C",
+    "099077E",
+    "099078D",
+    "099079C",
+    "099080K",
+    "092491C",
+    "105140D"
+   ],
+   "n": 23
+  },
+  "Western Sydney University": {
+   "schedules": [
+    "wsu_ug_2027 (active)",
+    "wsu_pg_2027 (active)",
+    "HDR 2027 (held: never used)"
+   ],
+   "basis": "annual",
+   "period": "year",
+   "value_rule": "annual as printed; match level to UG or PG schedule; research degrees have no active schedule (HDR held)",
+   "keys": [
+    "0101791",
+    "050330A",
+    "092789G",
+    "108751H",
+    "121423D",
+    "121424C",
+    "121430E",
+    "121432C",
+    "121442A",
+    "121444K",
+    "121446H",
+    "121468B",
+    "121469A"
+   ],
+   "n": 13
+  }
+ }
+}
