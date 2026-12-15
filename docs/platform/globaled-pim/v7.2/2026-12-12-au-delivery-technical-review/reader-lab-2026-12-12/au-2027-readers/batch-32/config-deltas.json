@@ -1,0 +1,170 @@
+{
+  "batch": "32",
+  "target_edition": 2027,
+  "review_branch_baseline": "452436b291100fb4c5bfdcc1a519085c7b71cc8e",
+  "pilot_contract": {
+    "commit": "9d7b9903dc8e485de8c4bd82506bb8fb6f2d451d",
+    "pinned_fields_reader_build": "8932310b5ecc",
+    "deadline_proofs_pick_v1_definition_md5": "824175a9c2af89e23cc5989a49c1a222",
+    "deadline_batch_v1_definition_md5": "8473907cdcc65c032157f2702bdea986",
+    "rules_sha_v1_definition_md5": "6f7d91fc951d932c300eb3707b1f946c",
+    "write_stop_v1_definition_md5": "4f98d38e46e5d16b89b04f47698fedf0",
+    "job_mapping_qualified_v1_definition_md5": "86a1d28a4ab32703d6d7174c0c75b6af"
+  },
+  "live_deltas": [],
+  "review_deltas": [],
+  "ready_existing_reader_routes": [
+    {
+      "provider": {
+        "id": "551383f9-7732-4588-a843-dd2b97c13f6f",
+        "name": "University of Southern Queensland",
+        "registration": "00244B",
+        "registration_status": "active",
+        "registration_valid_to": null,
+        "registration_evidence_id": "abd3b6da-c538-48e8-aeda-f5cec7b44a23",
+        "registration_evidence_sha256": "abf00680d64ff3f634e53e5c0f043342be5a6027c825642feb45c3865c0948ef"
+      },
+      "field": "deadline",
+      "target_edition": 2027,
+      "proof_reason": "ROW_VERIFIED",
+      "course_count": 1,
+      "intake_count": 1,
+      "course_rows": "cases.csv",
+      "course": {
+        "id": "c7d3b6d8-cb64-4328-9092-6accd1a073f6",
+        "cricos": "089812F",
+        "title": "Master of Professional Psychology",
+        "open_to_international": true,
+        "registration_status": "active",
+        "registration_valid_to": null,
+        "registration_evidence_id": "8385e939-769b-48f3-aa27-00427863b6f8",
+        "registration_evidence_sha256": "022074989379dd274c86ec396844c0220e603f15552e1f329f981ba2367bfe17"
+      },
+      "intake": {
+        "id": "a7c6afc5-2ddd-4607-8d2e-afd26ba87eda",
+        "label": "Block 1",
+        "start_date": "2027-01-18",
+        "status": "active",
+        "current_application_deadline": null,
+        "proposed_application_deadline": "2026-09-14"
+      },
+      "evidence": {
+        "id": "2a08b101-fbbb-4a3d-8b4b-c01286e34d97",
+        "sha256": "e5dfc94dd6f4deeb0e82d11de45e637f9372f9677e6a963639cbe750775124bc",
+        "url": "https://www.unisq.edu.au/study/degrees-and-courses/master-of-professional-psychology?studentType=international",
+        "captured_at": "2026-12-14T22:26:44.465873Z",
+        "audience_stamp": null,
+        "reader_checks": {
+          "read_date": true,
+          "date_in_quote": true,
+          "quote_on_page": true,
+          "international_view": true,
+          "domestic_view": false
+        }
+      },
+      "reader_job": {
+        "id": "a32279e9-e048-415b-94bf-3703b71766b0",
+        "route": "fields_v1",
+        "state": "done",
+        "reader_build": "8932310b5ecc",
+        "items_total": 46,
+        "items_done": 46,
+        "items_failed": 0,
+        "items_reused": 0,
+        "items_missing": 0,
+        "result_settings_sha256": "55cc8d7c1fb8647a43c2e4003e54608683628f587a3c829fc62fc2b2bfb10b5f",
+        "manifest_settings_sha256": "d9368d2e9d464e98aee8af5e7a50c56fb8f7e7ffc38ba7c0b751c74f4ab4efb9"
+      },
+      "source_job_mapping": {
+        "version": 9,
+        "state": "active",
+        "sha256": "93daa227c126d45f992ed8b19e86f999c388482f94eca4998386845d6687104a"
+      },
+      "active_mapping": {
+        "version": 9,
+        "state": "active",
+        "sha256": "93daa227c126d45f992ed8b19e86f999c388482f94eca4998386845d6687104a",
+        "qualified_reader_build": "11945757b9bd",
+        "qualified_settings_sha256": "9f54c1c2e646e70f0c594230151de83a475ba6eb2c40555924812a329c7f53ef",
+        "current_job_mapping_qualified": true
+      },
+      "active_rules_sha256": "bd993d1627111fdf0e41d94564e37db941a6c261c491e2b9bb48f61ca0176f38",
+      "write_stop": null,
+      "negative_controls": [
+        {
+          "reporting_year": 2026,
+          "reason": "NO_REPORTING_YEAR_INTAKE_AFTER_DEADLINE",
+          "write": false
+        },
+        {
+          "reporting_year": 2028,
+          "reason": "NO_REPORTING_YEAR_INTAKE_AFTER_DEADLINE",
+          "write": false
+        }
+      ],
+      "guardrails": {
+        "manual_locks": 0,
+        "open_locked_updates": 0,
+        "open_layer4_items": 0,
+        "exact_batches": 0,
+        "exact_dispositions": 0,
+        "exact_receipt_batches": 0,
+        "active_overlap_jobs": 0
+      },
+      "service_contract": {
+        "function": "security.d74_deadline_batch_v1",
+        "arguments": {
+          "p_provider": "551383f9-7732-4588-a843-dd2b97c13f6f",
+          "p_job": "a32279e9-e048-415b-94bf-3703b71766b0",
+          "p_year": 2027,
+          "p_limit": 1
+        },
+        "invoked": false,
+        "activation_lane": "authorised integration lane only"
+      },
+      "projected_authorised_lane_effect": {
+        "provider_active_international_courses": 253,
+        "provider_courses_with_deadlines_before": 0,
+        "provider_courses_with_deadlines_after": 1,
+        "active_2027_intakes": 152,
+        "active_2027_intakes_with_deadlines_before": 0,
+        "active_2027_intakes_with_deadlines_after": 1
+      },
+      "decision": "READY_EXISTING_DEADLINE_WRITER_ROUTE"
+    }
+  ],
+  "negative_controls_and_holds": {
+    "unimelb_fees": {"FIELD_ALREADY_FILLED": 22},
+    "uts_fees": "FIELD_ALREADY_FILLED_OR_OFFICIAL_COURSE_BINDING_MISSING",
+    "wollongong_fees": "UNCHANGED_FEE_BASIS_CONFLICT_OR_FILLED",
+    "unisc": "FEES_FILLED_ENGLISH_IELTS_BLOCK_INCOMPLETE",
+    "jcu_avondale_nida_english": "HELD_EXACT_READER_CONTROLS",
+    "acap_english": "FILLED_OR_OFFICIAL_COURSE_BINDING_MISSING",
+    "uq_college_fees": "FEE_BASIS_UNPROVED",
+    "federation_deadline": "FIELD_ALREADY_FILLED",
+    "une_deadlines": "SKIP_ALREADY_DELIVERED_UNCHANGED"
+  },
+  "observed_external_admissions": [
+    {
+      "provider": "Flinders University",
+      "field": "official_link",
+      "course_count": 11,
+      "receipt_ids": [277308,277309,277310,277311,277313,277314,277316,277317,277319,277320,277322,277323,277325,277326,277328,277329,277331,277332,277334,277335],
+      "course_codes": ["002633F","0100666","019222G","039814G","054304D","055237B","069219M","079421D","105123E","107186G","111210M"],
+      "first_batch_at": "2026-12-15T06:35:03.069357Z",
+      "last_batch_at": "2026-12-15T06:40:42.491583Z"
+    },
+    {
+      "provider": "Western Sydney University",
+      "field": "official_link",
+      "course_count": 62,
+      "receipt_ids": [277353,277354,277356,277357,277359,277360,277361,277362,277363,277364,277366,277368,277369,277370,277371,277373,277374,277375,277376,277378,277379,277381,277383,277384,277386,277387,277389,277390,277392,277393,277395,277396,277398,277399,277401,277402,277404,277405,277407,277409,277410,277411,277412,277414,277415,277417,277418,277420,277421,277423,277424,277426,277427,277429,277430,277432,277434,277436,277437,277439,277440,277441,277443,277444,277445,277446,277447,277448,277450,277451,277452,277454,277456,277457,277458,277459,277461,277462,277464,277465,277466,277468,277469,277471,277473,277474,277476,277477,277479,277480,277481,277482,277484,277486,277488,277489,277490,277491,277493,277494,277496,277497,277499,277500,277501,277502,277503,277504,277506,277507,277509,277510],
+      "course_codes": ["0101794","0101795","0101997","013975D","028481C","041034F","041105G","042014B","044779G","051237A","065052F","067915C","069282D","074194F","074199A","074452D","082637F","083030G","084080M","085662C","085665M","086122A","086213J","088186B","088188M","088712G","088713F","088716C","089211J","089212G","094541D","095799C","096963K","096973G","097592B","099240K","099346M","103731H","106437A","107232F","107741G","107743E","107744D","108310M","108415B","108420E","108429G","108431B","108484M","108750J","109244H","110149H","110168E","110875M","110877J","114846F","118443D","118444C","120235E","121423D","121425B","121430E"],
+      "first_batch_at": "2026-12-15T06:44:25.679170Z",
+      "last_batch_at": "2026-12-15T06:54:54.438921Z"
+    }
+  ],
+  "observed_external_receipt_count": 132,
+  "observed_external_distinct_course_count": 73,
+  "new_admissions_by_ss_programme_control": 0
+}
