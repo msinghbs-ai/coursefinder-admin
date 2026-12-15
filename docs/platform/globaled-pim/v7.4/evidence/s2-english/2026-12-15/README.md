@@ -8,6 +8,8 @@ Offline review only. No SQL on the platform, no live change, no capture, no spen
 | `english-corrections-staged.json` | Staged corrections, UNSW decision values, engine gaps |
 | `policy-inherit-harness.sh`, `policy-inherit-tests.sql`, `cut_functions.py`, `parse-page.mjs` | Regression on disposable local PostgreSQL. Function bodies are cut from the Pilot checkout when it runs |
 | `policy-inherit-output.txt` | Result: 15 controls pass, 9 gaps reproduce, 0 errors |
+| `S2-ENGLISH-READY-LIST.csv` | Acceptance state of the 43 and the 10 English items Build-Validate reported: what each still needs, and from whom |
+| [`band-phrases/`](band-phrases/README.md) | Band wording: test sentences, settings and suggested engine text for Engine-EnglishBandPhrases |
 | `score_english_acceptance.py` | Scores an export against the 43 (`--self-test`: 12/12). It closes nothing |
 
 **Run:** `PILOT_ROOT=<read-only Pilot checkout> PGHOST=/tmp PGUSER=postgres bash policy-inherit-harness.sh`. `GAP` means today's fault still reproduces; when a fix lands, that line fails and is turned into a `PASS` check.

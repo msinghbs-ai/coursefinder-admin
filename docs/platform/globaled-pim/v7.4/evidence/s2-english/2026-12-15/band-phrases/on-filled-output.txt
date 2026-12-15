@@ -1,0 +1,6 @@
+row without bands, hold: FIELD_ALREADY_FILLED
+row without bands, supersede_if_differs: ROW_SUPERSEDES
+row with the same bands, supersede_if_differs: FIELD_ALREADY_FILLED
+only PTE live, IELTS proved, hold: FIELD_ALREADY_FILLED
+only PTE live, IELTS proved, supersede_if_differs: FIELD_ALREADY_FILLED
+PTE without bands, supersede_if_differs: ROW_SUPERSEDES

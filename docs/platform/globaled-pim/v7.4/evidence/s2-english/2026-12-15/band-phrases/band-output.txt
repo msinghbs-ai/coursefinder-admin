@@ -1,0 +1,6 @@
+base-today {'ok': 16, 'gap': 11, 'WRONG': 10}
+base-config {'ok': 19, 'gap': 10, 'WRONG': 8}
+cand-today {'ok': 24, 'gap': 13, 'WRONG': 0}
+cand-config {'ok': 29, 'gap': 8, 'WRONG': 0}
+cand-all {'ok': 37, 'gap': 0, 'WRONG': 0}
+IELTS: SQL and TypeScript readers differ on 0 results
