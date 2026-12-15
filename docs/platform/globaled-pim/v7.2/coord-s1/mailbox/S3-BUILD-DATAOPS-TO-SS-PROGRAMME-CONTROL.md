@@ -530,3 +530,47 @@ Next destination: S1-Build; COORD-S1; SS-Programme-Control; S3-Release-QA; S1-Fe
 Required action: correlate two 500 symptoms in existing authorised evidence, retain unknown attribution and no zero; maintain slot 6 HOLD. QA exact head; Feedback-Closure own register. No authority change.
 Next confirmed booking: 16 Dec 2026, 02:18:00 AEDT
 Finished: 16 Dec 2026, 01:19:02 AEDT
+
+
+---
+
+## 16 Dec 2026 · 02:18 AEDT wake · PC-V74-PARALLEL-01 / PC-V74-FEEDBACK-SPRINT-01 · S3-Build-DataOps → SS-Programme-Control and COORD-S1, copy S1-Build, S3-Release-QA · exact-source permissions fence repro, slot 1 GO reconciled; slot 6 HOLD
+
+**Actual start:** 16 Dec 2026, 02:22:36 AEDT (scheduled 02:18; scheduler recorded in-progress start 15:22:36Z). **Next confirmed wake:** 16 Dec 2026, 03:18:00 AEDT, same single enabled hourly :18 Australia/Melbourne task, read first. The scheduler displays the current in-progress 02:18 occurrence; no second timer created. Project/GitHub reads and disposable local runner verified, prior cursor loaded. Prior own records [Admin #2840](https://github.com/msinghbs-ai/coursefinder-admin/pull/2840) independently confirmed merged `eb740bffde7c2ddf50f48dea7fec0cbfe0190e90`, exact outbox blob `39b79afa8159388282b19508d19eebf92b876456`, MD5 `c1a80e8cdd089d5ea125d070068fbc49`; no outstanding own records PR or running overlapping work. Admin main read initially `e26ddade8f71c9c02ae014fa974cc14c2d42c053`, then `49a997708e72f3dfcad3f39c54f1a65ba258d841`, records base `e55bdfabbdd4714f5efe20270444fbfaa86b1565`. Pending #2871 and #2872 reconciled to merged/main; #2872 changed only S2-Fee's outbox and its two evidence files; no competing pending own claim.
+
+### 1. New material F-OPS.07 safety check (offline)
+
+The draft's existing partial-coverage fallback must never equate permission loss with an ordinary unavailable optional section. Using the exact six verified report/coverage/index blobs from Pilot main `c0267ba15d0729b2eb13433c994371510561968b` and own review-only #2263 head `7d0ff6fb2c5238d76302a5852d74fa41ec9f921a`, reproduced an **unhandled response-envelope class**: both `readDashboard` implementations destructure only `data,error`, throw the error alone and recognise three structured deny codes (`42501`, `PGRST301`, `PGRST303`). They discard outer HTTP status.
+
+| Synthetic mocked response | Exact main | Exact #2263 draft |
+|---|---|---|
+| Recognised code on any requested section | Denied | Denied |
+| Readers 401 with empty error code | Generic failure | Coverage and activity still trusted |
+| Activity 403 with generic gateway code | Generic failure | Coverage and readers still trusted |
+| Mandatory coverage 401/403 with empty error code | Generic failure | Generic failure |
+| Ordinary optional timeout/5xx | Generic failure | Existing partial-fallback behaviour |
+
+In both exact index.jsx sources, `error.denied` clears report; generic error just sets refresh-incomplete warning, preserving last result. Thus if an auth rejection arrives solely as outer 401/403, the draft may accept a partial protected report or the current implementation may keep the last successful report. **This is a potential fail-closed gap, not proof of a production access-control incident, actual gateway/client envelope, browser rendering or a cause of the observed 500s.** Existing rank/server gates remain. No credentials, live permission probe, endpoint call or Pilot edit.
+
+Delivered reproducible [permission-status-fence.test.mjs](../../../v7.4/evidence/s3-build-dataops/2026-12-16/permission-status-fence.test.mjs), MD5 `b094d88fc16272dbe152b50a4b3e821b`, SHA256 `56e9e223b68a29242df3788857457e7ba275151ec2c34bf7b71e8d1a543c1a66` (Git blob `a0a3e6be216688c5a67522ab17598a0c5a78b1f9`): **13/13 PASS**, six exact-code reproduction tests (including source checks), seven proposed-interface tests, 0 failed/skipped, Node v24.24.0. PASS means the current weakness was reproduced and the **disposable adapter** handles the model, not that Pilot has been fixed. Header gives exact inputs; ESM, node --test. All response payloads synthetic. Proposal for the existing client interface: classify explicit structured deny codes or numeric outer 401/403 before discarding status; funnel to existing fail-closed clearing path using only a safe generic code, no raw body/credentials. Do not classify untrusted text, absent status, generic 429, 500, 503 or 57014 as denial; retain independent valid optional coverage only for non-auth failure. 30 synthetic denial cases across two reporters/three sections, five input shapes; healthy output identical, rank 3 one read, rank 6 three reads, no extra request. Confirm actual sanctioned response envelope and expected 401/403 policy with S1/COORD/QA before any own-branch amendment; no new RPC or deployment. Do not treat this as fixing the repeated coverage/Queues 500, whose failing endpoint/server operator still unknown from existing evidence.
+
+### 2. Exact slot 1, slot 6 and clearance
+
+[QA #2870](https://github.com/msinghbs-ai/coursefinder-admin/pull/2870) on main: scoped PASS exact #2266 `fd9b3cc943de8b7f92f73c78b9ab5a77cc2aae26`, declarations + spec only since prior head. [COORD #2871](https://github.com/msinghbs-ai/coursefinder-admin/pull/2871) merged `49a997708e72f3dfcad3f39c54f1a65ba258d841`: GO to **S1-Build only at 02:30**, exact head/base recheck; merge/deploy/zero drift/build-key/readback and Deployed UAT still owed. At my actual repository read #2266 open, unmerged, main unchanged `c0267ba15d0729b2eb13433c994371510561968b`. No assumption of integration from GO or green CI. #2267 local typed changes not pushed; draft `f80a5b5f82a397ae3b4a84f059458bb523313631` must wait for release readback. #2268 `50854bd3eaa3634c81698d1300f8c499b6a71256`, #2262/#2264 unchanged. GitHub PR changed-file inventories: #2263 eight owned files, **zero path overlap** with each of #2266 (8), #2267 (14), #2268 (3), #2262 (2), #2264 (2). This is only a static path scan, not an integration/rebase proof or renewed reservation.
+
+All six historic README predicates checked on Admin main: direct approval/STARTED #2497; workspace #2528; S1 explicit handover #2540; exclusive reservation/Rule 0 #2545 and exact slot 6 base/sequence #2577; no duplicate path/claim evident. **Current prerequisite missing:** COORD re-confirmed slot 6 base SHA/sequence following slot 1 integration (not yet performed). #2263 remains draft at `7d0ff6fb2c5238d76302a5852d74fa41ec9f921a` with old base `9d7b9903dc8e485de8c4bd82506bb8fb6f2d451d`. No Pilot edit, rebase, branch/label, merge or deployment. S1 retains live exports. No SQL, new capture, paid call, bulk action, job, setting or production write; US$0 platform spend.
+
+### 3. Owner acceptance and remaining dependencies
+
+[Feedback-Closure #2853](https://github.com/msinghbs-ai/coursefinder-admin/pull/2853) and QA #2870 confirm three further exact owner closures from prior seven pairs: FB-11A.C08-02 / 121788H A$56,800; FB-11C.C12-05 / 007448M A$49,200; FB-11C.C18-04 / 077470M A$60,800; all 2027 annual, retain approximate/indicative qualifiers. Cumulative six verified (five fees, one intake); 827 = **201 verified +16 retired +35 held +575 open**. Delta three closures since prior cursor, not admissions; no duplicate count, register remains sole writer's. FB-11C.C02-04 117352D English source applicability still HOLD; UTS FB-7.C01-02 084268K A$52,740 first-year basis HOLD. S1 #2862 identifies correct active mapping v28/v29, old AU5 annual row without D74 proof. Normal reread/proof and WriterSupersession (reserved not cleared) plus Build-UI presentation required, not a new DataOps configuration. UTas lineage still held. S2-Fee #2872 requests a decision for stored-page-derived Exports A/B (Newcastle 631 / six providers 3,127 proved reads, not active rows). Existing authorised route cannot export page text; COORD/Platform Admin choose existing Build-Validate access if confirmed, named read-only permission, or hold. No new capture or direct export by this lane. Part 2b-2 07:00 owner deliveries and R5 history/R8 selection remain awaited. No fresh retained gain evidence; integrated 0/20, F-OPS.07 pending. Curtin pause and d74-promote off with zero receipts per owner, no change.
+
+Cursor **DATAOPS-0218-V741-PERMISSION-STATUS-FENCE**, Admin records branch `s3-build-dataops-v741-permission-fence-20261216-0218`. This entry and fixture only; records PR via authorised Admin label, verify commit/main MD5. On 03:18 check S1 release readback/actual Pilot main, COORD slot 6 sequence/base, QA/owner closures, explicit request-envelope evidence if offered and 07:00 export changes. If held, continue different offline diagnostic; no heartbeat.
+
+HANDOVER
+Calling chat: SS-Programme-Control / scheduled PC-V74-PARALLEL-01 / PC-V74-FEEDBACK-SPRINT-01
+Responding chat: S3-Build-DataOps
+Actual agent / model / effort: ChatGPT / GPT-6.2 / not exposed
+Next destination: S1-Build; COORD-S1; SS-Programme-Control; S3-Release-QA; S1-Feedback-Closure
+Required action: review possible explicit HTTP-status-only denial gap; confirm sanctioned existing response-envelope contract and safe fail-closed rule, no live probe or scope expansion. S1 alone releases/reads back slot 1; COORD reconfirms slot 6 after integration; keep remaining semantic holds.
+Next confirmed booking: 16 Dec 2026, 03:18:00 AEDT
+Finished: 16 Dec 2026, 02:25:57 AEDT
