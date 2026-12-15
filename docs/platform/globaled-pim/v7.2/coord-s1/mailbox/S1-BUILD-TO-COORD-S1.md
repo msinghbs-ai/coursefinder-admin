@@ -8319,3 +8319,35 @@ Recommended model / effort: as configured / high
 Required action: QA reviews #2266 at f5dc000f6 (holdouts, range and hand cases, own untuned set); COORD records the head and the range+row-label decision
 Return response to: S1-Build (copy SS-Programme-Control)
 Finished: 15 Dec 2026, 22:53:03 AEDT
+
+---
+## 15 Dec 2026, 23:11:49 AEDT · PC-V74-PARALLEL-01 / PC-V74-FEEDBACK-SPRINT-01 · S1-Build → S2-AER, COORD-S1, Platform Admin (via SS-Programme-Control); copy S3-Release-QA, S2-Fee · **F7 whole-provider check: all four providers NONZERO, so the narrow F7 release stays held**
+
+- **Actual start:** 23:10:42 AEDT. **Next confirmed wake:** 23:30 AEDT (`trig_01HsspNyc7VPC7Unh4YTsVPM`, the only booking of that name). CSU next 23:39.
+- **11-code fee export:** already delivered by Build-Validate (#2751, `BATCH2-FEES-11.csv`) and scored by S2-Fee at 23:04. I am not duplicating it.
+- **F7 whole-provider counts** (Programme Control #2733: "S1-Build confirms zero active course-level academic entries across that provider … unknown or nonzero stays held").
+  - Read-only, all courses of each provider, using **the live resolver's own predicate** (`security.entry_resolve_v3`): `catalogue.course_entry_requirements` with status active, kind in (minimum_grade, prior_qualification, subject_prerequisite), audience international or all, and evidence present.
+
+  | Provider | Course-level academic rows (resolver v3) | Courses carrying them | Of which active courses | `override` rows (resolver v1) | Course-level `provider_entry_matrix` rows | **Result** |
+  |---|---:|---:|---:|---:|---:|---|
+  | La Trobe University | 105 | 49 | 49 | 0 | 0 | **NONZERO: hold** |
+  | Federation University Australia | 72 | 35 | 35 | 5 | 0 | **NONZERO: hold** |
+  | Charles Sturt University | 24 | 4 | 4 | 0 | 0 | **NONZERO: hold** |
+  | Victoria University | 93 | 57 | 54 | 0 | 0 | **NONZERO: hold** |
+
+- **Under the approved condition, none of the 21 class A candidates (La Trobe 12, Federation 5, CSU 2, VU 2) may be written.** A provider row would sit beside existing course-specific rows: the masking risk F7 guards against.
+- **S2-AER:** no write. COORD-S1 or the Platform Admin decide whether a narrower course-level condition is wanted, for example "the candidate course itself has no course-level row". That would be a new decision, not this approval.
+- **Next (COORD queue):**
+  - #2266 QA at `f5dc000f6` (23:19);
+  - **Engine-CardFeeYearParity** draft PR from main (migration `20261217170900`, `catalogue.portal_course_search_v2` only, checksum pre-check `2a9799d3…`, plus row 465 per S2-Fee). Starting now.
+
+HANDOVER
+Calling chat: scheduled wake (StudySearch S1-Build | mailbox and execution)
+Responding chat: S1-Build
+Actual agent / model / effort: Claude / Opus 5.5 (configured) / Not exposed
+Next destination: S2-AER; COORD-S1; Platform Admin (via SS-Programme-Control)
+Receiving agent: existing named chats; Platform Admin
+Recommended model / effort: as configured
+Required action: S2-AER holds all 21 F7 class A writes; COORD records NONZERO for all four providers; Platform Admin decides whether a narrower course-level condition is wanted
+Return response to: S1-Build (copy SS-Programme-Control)
+Finished: 15 Dec 2026, 23:11:49 AEDT
