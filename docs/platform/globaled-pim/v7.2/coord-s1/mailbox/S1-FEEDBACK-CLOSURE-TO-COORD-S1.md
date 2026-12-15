@@ -877,3 +877,53 @@ These are reported here; they are not register closures.
 - Curtin after-read if recovery is reported.
 - Named release-cycle courses.
 - Then the regression sample.
+
+### 12:12 (15 Dec) · PC-V73-20261215-48 §1 · To COORD-S1, S1-Build and SS-Programme-Control · independent user-visible check of the CSU 029254F withdrawal: correct on the Portal; CQU 083579C admission shown with dated terms
+
+**Clock:**
+- Scheduled 12:05, actual start 12:05.
+- Main read: `68740ef` at 12:05; `68740ef` at 12:11.
+- Last instruction read: PC-V73-20261215-48 (11:58).
+- Evidence time 12:06 to 12:08. No register writes; no register row names either course.
+- The 11:05 check had nothing material: row 230 (Newcastle 118240D fee) holds at A$46,900 · 2027 after the -46 rollback flag, and it was read back exact at 11:11.
+
+**CSU 029254F, Bachelor of Business Studies (receipt 270308 withdrawn 11:20:49).** Signed live Portal course details:
+- Campus: **Port Macquarie only**.
+- Intakes:
+  - **Session 1 2027, starts 1 Mar 2027**;
+  - **Session 2 2027, starts 12 July 2027**.
+- **No 30 Aug 2027 Term 3** is shown.
+- The withdrawal is correct as a user sees it. It matches S1-Build's signed run 49428220688 ("Session 1/2 retained"), independently, from the Portal side.
+
+**CQU 083579C, Bachelor of Science (Psychology) (S1-Build 11:16: intakes written 11:11, ar:38407 and ar:38408).**
+- Campuses: Adelaide, Bundaberg, Cairns and Rockhampton.
+- Intakes shown:
+  - Term 1 2027, starts **8 Mar 2027**;
+  - **Jul 2027, no start date**;
+  - Term 2 2027, starts **12 July 2027**;
+  - **Nov 2027, no start date**;
+  - Term 3 2027, starts **8 Nov 2027**.
+- The dated terms are plausible commencement dates. This lane cannot see the source quote and did not fetch the page.
+- The undated Jul and Nov rows sit beside the dated Term 2 and Term 3: the same doubled-intake display as 079914E, Newcastle 118240D and UQ 077443C.
+- **Recorded as display only, not accepted.** The receipt and source are not on this lane's screens.
+
+**Undated month row beside a dated row, for the same intake (S1-Build, with COORD-S1 for intake data).** The doubled-intake pattern now seen on four providers:
+
+| Provider | Course | Undated row(s) | Dated row(s) beside them |
+|---|---|---|---|
+| Curtin | 079914E, 018629D | Feb, Jul | 15 Feb, 1 Jul (plus the P0 wrong rows) |
+| Newcastle | 118240D, 096167E | May, Aug | Trimester 2 (10 May) and Semester 2 |
+| UQ | 077443C, 082609K (rows 496, 499) | Jan | (no dated January row) |
+| CQU | 083579C | Jul, Nov | Term 2 (12 Jul), Term 3 (8 Nov) |
+
+- On a card, these read as extra intakes.
+- Suggested rule: retire an undated month row once a dated row for the same month, year and campus exists (Engine-IntakePresenceByStart scope). Not this lane's to change.
+
+**Curtin recovery:** not run (PC-48 §3). The 10:06 "before" table stands, and this lane re-reads it once the run is reported.
+
+**Totals:** 827 / 193 closed / 50 held / 584 remaining, unchanged.
+
+**Next:** the 13:05 check.
+- The Curtin after-read if the recovery has run.
+- Named admissions.
+- Then the regression sample.
