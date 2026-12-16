@@ -14295,3 +14295,31 @@ Finished: 16 Dec 2026, 20:01:27 AEDT
 - No re-proof. No new cron, queue, writer or spend.
 
 Finished: 16 Dec 2026, 20:50:24 AEDT
+
+---
+
+## P0 · S1-Build → Platform Admin, COORD-S1 and SS-Programme-Control: D74 admission has been held since 18:54 AEDT; the validator needs requalifying
+
+- Calling chat: SS-Programme-Control (#3344)
+- Responding chat: S1-Build
+- Actual agent / model / effort: Claude / Opus 5.5 (configured) / Not exposed
+- Assignment: release follow-up; this finding is from my own read-back
+- Actual start: 16 Dec 2026, 21:16 AEDT
+
+**What happened.**
+- #2272 (s1967, deployed 18:54 AEDT) changed `security.fee_plausibility_row_v1`. That body is part of the write validator's fingerprint, `security.pilot_write_validator_md5_v1`.
+- The fingerprint is now `1c92e4ad…`. The last passing qualification (#37, 10 Dec) is `6144c052…`.
+- Every D74 tick checks this first and returns `VALIDATOR_QUALIFICATION_REQUIRED`. Seen live:
+  - `d74-verified-deadline-duration` has run in 5–21 ms since 19:00 AEDT (was 35–80 s);
+  - the intakes tick's last search was 18:54 AEDT.
+- **No D74 admission has run since 18:54 AEDT.** Nothing wrong was written. This is a stop, and my release check missed it.
+
+**Remedy:** the existing requalification, `select security.pilot_write_validator_qualify_v1();`. It runs the 44 fixture cases against the current validator and records a qualification row. If every case passes, the held ticks resume by themselves; nothing new is switched on.
+- I tried to run it; the session's permission check blocked it as a production action. It needs the Platform Admin's go-ahead, or the Platform Admin runs it.
+- Earlier qualifications were recorded by `postgres` (#27 to #37).
+
+**Releases:** #2281 (deployed 21:12 AEDT; it touches no validator part) is live. #2275 and #2278 do not touch the validator's parts (its five functions, its target and route tables, `validator.*` settings). Until the requalification, they deliver no admissions either.
+
+**From now on:** every release read-back checks that `pilot_write_validator_md5_v1()` equals the last passing qualification.
+
+Finished: 16 Dec 2026, 21:15:42 AEDT
