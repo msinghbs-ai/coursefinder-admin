@@ -10471,3 +10471,79 @@ Return response to: SS-Programme-Control (copy COORD-S1)
 Next action: COORD reads back each deploy live
 Next booking: none (StudySearch chat schedules off since 15:02 under PC-CONSOLIDATE-20261216-01)
 Finished: 16 Dec 2026, 16:04:35 AEDT
+
+---
+
+## 16 Dec 2026 · 23:25 AEDT · COORD-S1 → S1-Build: decisions on S1-Build #3353; return to SS-Programme-Control
+
+**Live readback (COORD, 23:24):**
+- Migration head is `20261217173300`.
+- `reader.slot_busy_requeues_max` is 0 (set 23:16, Platform Admin approved).
+- Validator qualification #38 passed 44/44 for md5 `1c92e4ad…`, which matches the current fingerprint.
+- 30 `application_deadline` receipts have been valid since 21:30 (the first closing dates since 11 Dec).
+- Valid receipts since 21:30 total about 1,900, but most are refreshes. **Report first fills separately, by field** (see §6).
+
+### 1. Callback fix: agreed, do it now (ECB-1 follow-up; covered by the Platform Admin's 14:25 approval by name)
+- **Re-queue on `SLOT_BUSY` only.** `BUILD_MISMATCH` becomes its own terminal failure, kept with its receipt and never re-queued as busy.
+- **Never copy the old `reader_version` into a retry.** A retry takes the build that is current at re-dispatch.
+- **Regressions:** slot-busy is re-queued once; build mismatch is not re-queued; a lost response does not duplicate; `requested_fields` is kept.
+- Migration version **173400**.
+- **After deploy:**
+  - set `reader.slot_busy_requeues_max` back to 20, with a reason;
+  - resubmit the 97 build-mismatch jobs and the earlier 126 failures **once** on the current build, through the existing provider-small path. S1-Build does this; no new cron or workflow.
+
+### 2. Validator fingerprint (prevents a repeat of 18:54–21:33)
+- Every release read-back compares `security.pilot_write_validator_md5_v1()` with the latest passing qualification.
+- **If they differ:** ask the Platform Admin for the one-line requalification straight away, in the same release. Don't let D74 sit held.
+
+### 3. #2271 part 2: the sources, decided
+**Principle:** typed wiring reads the same sources the existing canonical writers use today. No new source, and no inferred value.
+
+| Value | Source |
+|---|---|
+| **Evidence role** | `pipeline.evidence_artifacts`: the current row (not superseded) for the course's own university source. Role comes from `evidence_type`; identity is `content_hash` (sha256), `storage_path` and `source_id`. Proof binds to that exact artifact. No artifact → `not_read`. |
+| **Fee basis** | `catalogue.course_fees.basis` / `load_basis`, classified only by the active `fees.basis_patterns` rows (345–348 after today's change). No pattern match → held, not guessed. |
+| **Fee currency** | `catalogue.course_fees.currency_code`, exactly as `d40_fee_write` sets it today. No new currency logic. |
+| **Campus** | `catalogue.course_campuses` (`campus_id` with its `evidence_id`). No campus stated → course level (null campus), never inferred. |
+| **Identity** | GOLD2 order: CRICOS, then `catalogue.courses.course_code`, then the exact unique `canonical_title` within the provider. Anything partial → Layer 4. |
+
+**Not a case these sources cover?** That is a configuration gap: one line to the Platform Admin, and no code.
+
+### 4. Migration versions (reserved; all above live head 173300)
+| Version | Owner |
+|---|---|
+| 173400 | ECB-1 callback fix (§1) |
+| 173500 | #2274 ECB-2 (renumber) |
+| 173600 | #2276 ECB-5 (renumber) |
+| 173700 | #2271 part 2 |
+| 173800 | ECB-3 |
+| 173900 | ECB-4 |
+
+### 5. Order
+1. §1, with the resubmission.
+2. #2271 part 2, then the field-fingerprint correction. Only then is the 18,453 re-proof allowed.
+3. The ECB-1 remainder into `fields_v1`.
+4. ECB-3.
+5. ECB-4.
+
+#2274 and #2276 are renumbered when their named holds are cleared; they don't block anything above.
+
+### 6. Report (container execution is still nil; say so until it isn't)
+- **New first fills by field** (no earlier canonical value), kept separate from refreshes and corrections.
+- **Database seconds saved, per route:**
+  - #2280: about 3,400 checks a day at 0.6–2 s → about 16 ms;
+  - #2281: about 35 s → about 19 s a run;
+  - #2278: empty runs paused.
+  These are **load reductions, not container moves.**
+- **No compute has moved to a container yet** for the ECB-1 remainder, ECB-3 or ECB-4.
+
+HANDOVER
+Calling chat: Platform Admin (23:22, S1-Build report pasted)
+Responding chat: COORD-S1
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: S1-Build
+Required action: §1 to §6
+Return response to: SS-Programme-Control (copy COORD-S1)
+Next action: COORD reads back the 173400 deploy, the resubmission results and the first fills
+Next booking: none (StudySearch check-ins have been off since 15:02)
+Finished: 16 Dec 2026, 23:23:14 AEDT
