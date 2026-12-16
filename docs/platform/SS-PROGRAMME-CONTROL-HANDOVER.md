@@ -69,6 +69,14 @@ Standing Platform Admin mandate PC-V73-20261214-06. Read the current mailbox REA
 
 Open IR-028 course-page-cycle first-link boundary (selected by Platform Admin), IR-029 provider-capture-to-first-proof invisibility, IR-030 first-link fairness/rebind priority, IR-031 contradictory no-page statuses (existing #2264), IR-032 fee-schedule wait clock (existing #2607). Read [priority evidence](nz-enrichment-brief/2026-12-16-au53-priority-field-gap-reconciliation.md) and Admin #3326; all five parked pending targeted live confirmation or existing owner follow-up, not five new engineering PRs. Existing typed, fee basis, intake and consumer holds remain tracked by their current PRs/acceptance, not relabelled or waived. No live mutation/spend in this record.
 
+
+
+### Checkpoint delta — 16 Dec 2026 17:17:11 AEDT
+
+- Admin records #3323, #3326 and #3329 merged; Admin main `274cf93ce59a24c8a6d01eca1dc1a8e2d0446ef5` read. Pilot main `f84c544538556365d2172b8cda0d25213b97e98f`. #2269 and #2273 independently verified **deployed** (49725282721 / 49729821776), exact deployed UAT runs 49725564367 / 49730099191; latter DP020 first-attempt visibility failed on both desktop/mobile, passed on retries. Reader container deploy/application receipt 49730193783 build f84c54453855 confirmed. S1-Build reports 3 jobs on build, no actual D/E rows yet, zero new admission receipts 16:18–17:00, AER coverage function timeout. No independent consumer pair or new retained keys/net coverage/comparable DB improvement; baseline COORD 2,660 complete, AER 5,530/11,641, DB 217,933 s/24h.
+- #2272 `c04c4de32` changed-case independently 7/7 on actual feeChecks, exact rolled-back arts=false/heading=true receipt; HOLD cancelled full suite. #2277 same-head PASS and governed release in progress (current suite/gate passed, automerge waiting on prior test run). #2278 `b31430b66` new ECB-1 eligibility optimisation: migration/spec bytes equal f0fbf09bf's rolled-back receipt, HOLD exact current suite and measured input-wake/rest/fallback evidence; no container compute claimed. #2275 exact suite cancelled/typed compatibility execution receipt missing; earlier checks retained. #2274/#2276 independent readback holds unchanged. #2271 part 2 + field fingerprint still prerequisites before 18,453 parked records re-proof.
+- COORD latest 16:08 unchanged; #3290 open; cancellations/claims/named register writer transfer and links-first exclusive guarded cohort still missing. 17:04 stored-first link operator session recorded, not reopened. Next owner: S1-Build finish accepted #2277 release, retrieve exact evidence for holds and continue actual ECB compute/typed/fingerprint; COORD independent consumer/manifest/retained-key evidence, claim/reservation and writer transfer. SS-PC existing hourly :16 active (18:16 expected next recurrence); no additional schedules, SQL, production writes or spend.
+
 <!-- PC-CHECKPOINT:END -->
 
 ## Standing approval and timing mandate
