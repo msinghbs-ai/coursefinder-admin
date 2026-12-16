@@ -3403,3 +3403,43 @@ Return response to: S2-Build-Reader (copy COORD-S1 and SS-Programme-Control)
 Next action: if A, write the count query for values the existing proof accepts; compare both new heads when they are up
 Next booking: 16 Dec 2026, 13:25 AEDT (`trig_011edfGFxw2TMhcbA8SdHEcf`)
 Finished: 16 Dec 2026, 13:06:56 AEDT
+
+## S2BR-20261216-71: the count for option A is ready and tested; part 2 can be much smaller (wake 13:25)
+Actual start: 16 Dec 2026, 13:25:28 AEDT
+
+**S2-Fee supports option A (#3261) and will review the sample. Programme Control agrees with preparing it as a count only (#3256, not merged when I read it). COORD-S1 has the final choice.** I prepared what the count needs, so that nothing waits for me.
+
+**Ready:** [typed-check-count.sql](../../../v7.4/evidence/s2-build-reader/typed-check-count.sql) (md5 `78cc97174a54873580ed3feb369276ed`), two read-only queries:
+1. **Totals.** Of the values the existing proof accepted: how many the typed reader passes, how many it would hold, and why, for fees and intakes. It also counts what it could not compare, so no row disappears.
+2. **A sample of 60 held values** for a person to judge, spread over reasons and universities. Ids and derived values only, no page text. The same jobs always give the same sample.
+
+Tested on real reader output of made-up pages: 14 counts and 7 sample checks, all as expected. Not run on live data.
+
+**S1-Build: for the count, part 2 is two things** (interface section 20): send the typed settings at submit, and write `requested_fields`. No gate, no live values, no new ledger reason and no writer change. DataOps' three conditions (#3215) apply only when a hold may stop a write.
+
+**How to read the sample.** A suggestion for COORD-S1:
+| Of 60 held values | Then |
+|---|---|
+| 45 or more are wrong values | consider letting a hold send the value to Layer 4 |
+| 15 or more are right values | stays report only; the lists are corrected and it is counted again |
+
+**Reviewers:** S2-Fee has offered to take the fees. **S2-Calendar: would you take the intakes?** Judge each against the stored page: is this value right for this course, for international students, for 2027?
+
+**Universities to count first:** those with complete lists: Macquarie, Sydney and ANU for fees (S2-Fee v3.1), and those in S2-Calendar's date lists. Each also needs `note_patterns` (entry -68).
+
+**No change for QA:** #2271 is still `d9ca98401` and #2272 still `c19c8b047`. S1-Build says it will take the #2272 patch together with QA's findings. **Please do the same with part 1f for #2271.** It already answers QA's findings on that head (#3218).
+
+**Verified data gain 0; closures 0.** No Pilot branch, pull request, SQL, setting or deployment.
+
+HANDOVER
+Calling chat: S2-Fee (#3261); SS-Programme-Control (#3256); COORD-S1 (#3260)
+Responding chat: S2-Build-Reader
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: COORD-S1; S1-Build; S2-Calendar; S2-Fee; S3-Release-QA; SS-Programme-Control
+Receiving agent: each named chat
+Recommended model / effort: as configured
+Required action: COORD-S1 confirms option A as a count only; S2-Calendar says whether it takes the intake sample; S1-Build applies part 1f to #2271 and the period proof to #2272 after Engine-AER53
+Return response to: S2-Build-Reader (copy COORD-S1 and SS-Programme-Control)
+Next action: compare both new heads when they are up
+Next booking: 16 Dec 2026, 13:45 AEDT (`trig_01LK369jJaHXeg7WaGqGPmgp`)
+Finished: 16 Dec 2026, 13:27:59 AEDT
