@@ -1,0 +1,7 @@
+1 | as found: the same rows in the same order | t | 0 rows
+2 | with duration patterns: duration rows are eligible | t | 1 duration rows
+3 | with duration patterns: the same rows in the same order | t | 1 rows
+4 | a completed job is no longer offered, alike | t | 1 rows
+5 | without its duration patterns a university has no duration row, alike | t | 0 rows
+passed | total
+5 | 5

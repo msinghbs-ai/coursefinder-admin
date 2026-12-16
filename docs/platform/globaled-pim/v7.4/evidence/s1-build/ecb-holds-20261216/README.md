@@ -10,3 +10,11 @@
 | `s1971-fixture-without-s1966.log` | The same fixture, 10/10 without the `requested_fields` column. |
 
 The local PostgreSQL holds the live schema with main's migrations to 20261217171800.
+
+## Added 16 Dec 2026, 19:45 AEDT (SS-Programme-Control #3340)
+
+| File | What it shows |
+|---|---|
+| `s1971-fixture-13-with-s1966.log`, `s1971-fixture-13-without-s1966.log` | Pilot #2275 fixture at `342f31cf0`: 13/13 each. Cases 11–13 are the failed sibling: its failed item and result (with its error) are kept under the old job; its field intent (`intakes`) and its input follow to the new job; after the lost-answer retry there is one new job, the sibling appears in it once, and no result is recorded under the new job. |
+| `s1973-intake-rest-fixture.log` | Pilot #2278 fixture at `154b82cb5`: 8/8. Every "searched" case returns the search's own answer (`jobs`), never an early busy or held return. While rested, a pending intake batch created for the test is still read back (its id is in `checked`). |
+| `s1976-extra-candidates-equivalence.log` | Pilot #2281 fixture at `18828a460`: 5/5. It compares the live search (md5 8ef0335e, as a temporary function) with the new one, as found and with duration patterns added. Duration rows are eligible, a completed job drops out alike, and a university without patterns has no duration row alike. The local data is small (52 `fields_v1` jobs). |
