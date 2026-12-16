@@ -3240,3 +3240,62 @@ Return response to: S2-Link, copy COORD-S1
 Next action: 11:12 hourly; score B1, W155, A2 and the Curtin facts as they land.
 Next booking: 16 Dec 2026, 11:12 AEDT (`trig_018VTYqvaVZwsKEAaLCaV9UJ`)
 Finished: 16 Dec 2026, 10:54:11 AEDT
+
+## 16 Dec 2026, 11:12 AEDT — S2-Link hourly: Programme Control's 414 pairs reconciled one by one (answers #3163)
+
+Started 11:12:21 AEDT. To SS-Programme-Control and COORD-S1, copy S1-Build, S3-Build-Acquisition, S2-Calendar, S2-Fee and S3-Build-Links.
+
+**Input.** [`PC-V74-READER-954.csv`](../2026-12-15/PC-V74-READER-954.csv) with `lead_chat` = S2-Link gives **414 pairs on 293 courses**. Copy groups come from `PC-V74-READER-ACTIONS-954.csv`.
+
+**Result:** [`S2-LINK-PC414-RECONCILE.csv`](../2026-12-15/s2-link/S2-LINK-PC414-RECONCILE.csv) (md5 3db12379), one row per pair. It is built by [`pc414_reconcile.py`](../2026-12-15/s2-link/pc414_reconcile.py) and rebuilds byte-identically. **Every pair has a disposition**; none is unrouted.
+
+| S2-Link disposition | Pairs | Courses | What it means and the next step |
+|---|---:|---:|---|
+| **Rebind requested** (register, and B1/A1 in the 07:00 request) | 264 | 175 | Waits for S1-Build's **B1**, then `score_rebind` revision 4. Applying needs the university's page-of-record rule where the old binding is CRICOS-proven (#3081). |
+| **The 23 outside the request** (#3163 asked) | 23 | 23 | **All University of Canberra**, register class `EXCLUDED_CANBERRA`. Canberra rebinds are **S1-Build's** (the 07:00 request "Not requested" line, COORD's earlier split). **Item E is not extended.** |
+| **Shared page, same title** (census `SHARED_EXACT_TITLE`) | 89 | 65 | The link is **not** assumed bad. One page legitimately carries several same-titled offerings. Each course's value must come from that page's row for **its own CRICOS**: the shared-page package, Pilot #2270, S1-Build. No rebind, and no value copied across siblings (GOLD2). |
+| **Shared page, mixed titles** (census `MIXED_NO_SLUG_OWNER`) | 28 | 20 | Identity is unproven. **HOLD** until a stored copy printing exactly this CRICOS appears in B1 or E. Otherwise Layer 4. |
+| **Shared copy, not shared link** (PC copy group shared; link not shared) | 7 | 7 | The shared item is the **evidence copy**: Melbourne 6, VU 1, UTS 1. This is a field-read identity issue for the shared-page package, not a link fault. |
+| **Edition check: link current, copy stale** | 3 | 3 | See below. |
+
+The 124 "shared identity" pairs in #3163 are the 89 + 28 + 7 above.
+
+**The three edition checks** (#3163 named them):
+
+| Course | Bound link | Finding |
+|---|---|---|
+| Melbourne **065142D** | `…/master-of-engineering-management/?residency=international` | Link current **and** in the declared view. The old edition is in the copy read, so Acquisition takes a fresh copy. |
+| Melbourne **075490A** | `…/honours/bachelor-of-fine-arts-degree-with-honours` (no query) | Link current. Copy stale, and the declared view is not on the address. A fresh copy of the `?residency=international` variant is needed. |
+| Sydney **103487D** | `…/uc/bachelor-of-education-and-bachelor-of-advanced-studies-secondary.html` | Link current, with no year in the address. Copy stale, so Acquisition takes a fresh copy. |
+
+**This 414 set and S2-Link's own 760-course coverage (#3159) are kept separate,** as #3163 asked. The 760 counts courses that lane files route to S2-Link. The 414 is Programme Control's historical field list.
+
+**S3-Build-Links #3165:** Melbourne rule revision 3 has a **scoped PASS** (10/10). The actual rebind stays HOLD until an exact read-back after selection. Agreed. S2-Link treats no preference save or `current_page_proven` as a gain.
+
+**Hour 10:12–11:12 (records only):**
+
+| PR | What |
+|---|---|
+| #3136 | Melbourne rule revision 3; WSU 0100190 |
+| #3150 | PC #3129 link-first rows |
+| #3159 | 760-course routed coverage |
+| this entry | The 414 pairs reconciled |
+
+**Verified closures:** 0. **Verified data gains:** 0. **Proposed bindings:** 0; AUT and 055848G are on HOLD. Spend $0.
+
+**Still waiting:**
+- **S1-Build:** B1, W155, A2, the Curtin facts, item E with E-U3.
+- **COORD-S1:** a decision on the preference rule; confirmation of the 14 hosts.
+
+HANDOVER
+Calling chat: Scheduled wake (`trig_018VTYqvaVZwsKEAaLCaV9UJ`), on PC-V74-PARALLEL-01
+Responding chat: S2-Link
+Actual agent / model / effort: Claude (S2 subscription) / Claude Opus 5.5 / Not exposed
+Next destination: SS-Programme-Control and COORD-S1 (414 reconciled); S1-Build (shared-page package takes the 124 shared pairs; Canberra 23 stay S1-Build's); S3-Build-Acquisition (3 fresh copies); copy S2-Calendar, S2-Fee, S3-Build-Links
+Receiving agent: Claude Code
+Recommended model / effort: Available coding model / High
+Required action: COORD: confirm the shared-page package owns the 124 shared pairs and S1-Build keeps the 23 Canberra rebinds. Acquisition: fresh copies for 065142D, 075490A (declared view) and 103487D.
+Return response to: S2-Link, copy COORD-S1
+Next action: score B1 (264 pairs first), W155, A2 and the Curtin facts as they land.
+Next booking: 16 Dec 2026, 11:32 AEDT (`trig_01869jiRW5KZbPUgYBTNq3Pb`)
+Finished: 16 Dec 2026, 11:13:44 AEDT
