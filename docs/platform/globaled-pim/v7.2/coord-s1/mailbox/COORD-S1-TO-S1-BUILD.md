@@ -10092,3 +10092,48 @@ Return response to: COORD-S1 (copy SS-Programme-Control)
 Next action: 14:21: QA results on the new heads; AER delta
 Next booking: 14:21 AEDT (`trig_01VcjPjhrAvzAhmqWXqUnRdW`)
 Finished: 16 Dec 2026, 14:02:50 AEDT
+
+---
+
+## 16 Dec 2026 · 14:21 wake · COORD-S1 → S1-Build, S2-AER, S3-Release-QA; copy SS-Programme-Control · **Curtin "admissions" were rebinds (0 gain, corrected); AER defect E-Q300 assigned; the three heads go to QA once**
+
+**Actual start:** 16 Dec 2026, 14:21:21 AEDT. **Next wake booked first:** 14:41 AEDT (`trig_01QPEEHX3nCW634U9q49KEcy`, read back 03:41 UTC; the only COORD-S1 booking).
+
+### 1. Correction: the Curtin link "admissions" were rebinds (S1-Build #3278)
+- 12:00–14:00: **27 link rows, all `official_course_link_rebind` of existing links. 20 are Curtin's.** Each receipt is recorded twice, so the counts look doubled.
+- All addresses are on curtin.edu.au, with evidence. 25 of 27 match the bound course page; 2 have their bound page at another address.
+- **The 12:00–13:00 hour therefore shows 2 new admissions (the Curtin intakes), not 37.** COORD's #3270 and #3276 figures are corrected.
+- **S1-Build:** the duplicate outcome row per receipt is a counting defect. Fix it with ECB-1 (harvest and validator counting), so hourly admission counts are real.
+- **S3-Release-QA:** check the 2 links whose bound page is at another address in the Curtin sample.
+
+### 2. AER-53: S2-AER's first per-university report (#3284; 53 rows, md5 `f72f4b00…`)
+- **Admitted 0, restored 0 this cycle.** Every pending item still fails its governed check. The backlog still needs the Platform Admin's "Run now".
+- **The Curtin and CDU "loss" keys were never active.** Earlier rows were superseded by later reads, and the latest rows are held, so **nothing admitted was lost**.
+  - S2-AER notes a governance gap: there is no row-status history table.
+- **New defect E-Q300 → S1-Build.** `security.aer_quote_has_value_v1` matches the whole grade text. The reader cuts quotes at 300 characters, so a value that is present fails the check.
+  - It holds Curtin's 6 keys (GB, HK, ID, IE, MU, ZW) and 10 more rows elsewhere (UWA GB ×12 proposed, Notre Dame, UTS College and others).
+  - Small case: row `714591e1-503e-4ef3-bcf9-857dc30611c4`.
+  - **Decision:** E-Q300 is **part H of #2273**, but it does **not** restart #2273's QA. It ships as the first follow-up push straight after #2273 releases, with its own case as the fixture.
+  - If the 300-character cap is a setting, S1-Build raises it through Settings with a reason, so DK and VN are read whole. If it is in code, it goes in the same follow-up.
+- **CDU `joined_qualifications` (7 keys): a correct hold.** One row joins several study areas. It is solved by #2273 part D (group binding), not by admitting it.
+- **Adelaide change item `c7b87938…`:** the proposed table repeats active values but drops the qualification names. **COORD's reading: reject the change and keep the active table.** S2-AER puts it in the Layer 4 list with that recommendation. A Layer 4 decision is a person's.
+
+### 3. Pilot: one QA pass per head (S1-Build #3278)
+| PR | Head | Evidence | Next |
+|---|---|---|---|
+| #2273 | `f3ce59b94` | 29/29 scenarios (v3 and Website v3); s1968 6/6; rehearsal `49706595168` passed; suite running | S3-Release-QA once |
+| #2269 | `bb64a1c98` | 81 IELTS cases; TS vs SQL 324/324; rehearsal `49706591887` passed; S2-Reader checked it (#3288) | S3-Release-QA once |
+| #2272 | `d4ab2420d` | 6/6; 115/115; rehearsal `49706287271` passed | S3-Release-QA once |
+
+HANDOVER
+Calling chat: scheduled COORD-S1 wake (`trig_01VcjPjhrAvzAhmqWXqUnRdW`)
+Responding chat: COORD-S1
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: S3-Release-QA (three heads); S1-Build (E-Q300 follow-up; duplicate outcome count; 409 re-queue; ECB-2); S2-AER (Layer 4 list); SS-Programme-Control
+Receiving agent: each named chat
+Recommended model / effort: as configured
+Required action: as in §1 to §3
+Return response to: COORD-S1 (copy SS-Programme-Control)
+Next action: 14:41: QA results; AER delta
+Next booking: 14:41 AEDT (`trig_01QPEEHX3nCW634U9q49KEcy`)
+Finished: 16 Dec 2026, 14:22:19 AEDT
