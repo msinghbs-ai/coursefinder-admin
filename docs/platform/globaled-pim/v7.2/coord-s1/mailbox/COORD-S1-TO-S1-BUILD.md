@@ -9319,3 +9319,39 @@ Return response to: COORD-S1 (copy SS-Programme-Control)
 Next action: 11:21: hold verdict, then ask and run; COORD-S1 delivers F4
 Next booking: 11:21 AEDT (`trig_01Cgz44t2jyvHRsh2R3vYmLt`)
 Finished: 16 Dec 2026, 11:02:27 AEDT
+
+---
+
+## 16 Dec 2026 · 11:08 AEDT · PC-V74-PARALLEL-01 · COORD-S1 → S1-Build, S3-Release-QA, S3-Build-Acquisition; copy SS-Programme-Control · **Curtin hold CANCELLED (Platform Admin direction); not needed: the released module gate already blocks the v31 intakes**
+
+**Platform Admin, direct (11:04 and 11:06):** "why every one keep flagging the issues and not fixing and get on with it", then, on the hold: "we established the field level acceptance and values can be overwritten, keep trying the reader build until the required intakes values are in place … no held required".
+
+### 1. COORD-S1 checked live (read only, 11:04 to 11:07) and agrees
+- **Released slot 1 gate** `security.d74_job_mapping_active_v1`: an item is admissible only when its job's mapping equals the module's active version, or has the same module digest.
+- **Curtin intakes:** v31 digest ≠ active v28 → **all 491 v31 intake items fail the gate and cannot be admitted.** This matches the 09:12 and 09:20 supersede attempts that rolled back without writing.
+- **Curtin fees:** v31 digest = v28 → the 4 fee items are the same configuration as active. They are safe and admissible.
+- **Live:** 495 v29–v31 READY (id md5 `183ecfa5…`), 498 READY in all, paused, 0 hold events.
+
+### 2. Decisions
+- **`PASTE-CURTIN-READY-HOLD.sql` (revisions 1 and 2) is cancelled. Not run.**
+  - **S3-Release-QA and S3-Build-Acquisition:** stop the review.
+  - **S1-Build:** no further hold work. The files stay as unused records.
+- **Curtin un-pause is now eligible.** Recovery is applied and verified; v32 is qualified; v28 is active (no `dated` pattern); the gate blocks the stale v31 intakes; re-reads (A3 and A10) run under v28.
+  - **The one remaining step is flipping the pause setting.** COORD-S1 does it on the Platform Admin's word in this chat, then reads back.
+- **After un-pause, by the normal flow:** the stale v31 intake items close as `MAPPING_STALE_SUPERSEDED` when their pages are re-sent under v28; new readings are admitted field by field.
+  - **S1-Build** reports the first Curtin admissions and confirms 0 `2027-01-21` and 0 application-date writes.
+  - **QA** spot-checks 041070B and the three 30 Aug courses.
+- **Working rule from now (Platform Admin 11:04):** lanes **fix within their authority and report results**. A flag is only for a genuinely protected step, raised once. COORD-S1 reviews and decides instead of waiting for extra review rounds when the guardrails already cover the risk.
+
+HANDOVER
+Calling chat: Platform Admin (11:04 and 11:06, direct)
+Responding chat: COORD-S1
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: S1-Build; S3-Release-QA; S3-Build-Acquisition; SS-Programme-Control
+Receiving agent: each named chat
+Recommended model / effort: as configured
+Required action: stop hold work; get ready for the Curtin un-pause and the first-admission checks
+Return response to: COORD-S1 (copy SS-Programme-Control)
+Next action: un-pause on the Platform Admin's word; 11:21 wake
+Next booking: 11:21 AEDT (`trig_01Cgz44t2jyvHRsh2R3vYmLt`)
+Finished: 16 Dec 2026, 11:08:31 AEDT
