@@ -1,3 +1,5 @@
+- 17 Dec 2026: Pilot #2264 (Engine-V74-LinkStateReconciliation, migration 20261217174300) — a pending, found, missing or failed search is never terminal absence; an AI match reopens only a fresh chosen candidate; the legacy enqueue makes no orphan work.
+
 - 17 Dec 2026: Pilot #2271 (s1966 parts 1 and 2, migrations 20261217174100 and 20261217174200) — typed field-level admission: per-university switch (none on), live values per COORD #3354 §3, per-field outcomes in pipeline.typed_field_outcomes; the existing fee and intake writers take only what the typed gate let go for a switched-on university.
 
 - 17 Dec 2026: Pilot #2276 (s1972 ECB-5, migration 20261217174000) — parked bulk-admit rows carry an indexed due time; re-check backoff (30 min, doubling each 10 checks, up to 1440); a university's own rule change wakes its rows. Baseline bulk-admit tick 13.1 s avg, 18,569 s in 24 h.
