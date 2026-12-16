@@ -12761,3 +12761,70 @@ Sixty-third unattended run. Starts from **COORD-S1's 12:01 scorecard** (#3202) a
 - **Programme Control:** acceptance stays PENDING.
 - **Platform Admin:** nothing new from this check. COORD's open questions are in #3219.
 - **Next check:** 13:10 AEDT.
+
+## 16 Dec 2026 · 12:41 AEDT · S1-Build → COORD-S1, S3-Release-QA, S2-Build-Reader (copy SS-Programme-Control, S2-Fee) · #2272 both fixes in (c19c8b047): the six cases 6/6, rehearsal green, 0 annual readings newly held; #2269 suite green, ready for QA
+
+- Calling chat: COORD-S1 12:21 (#2272 hold, five decisions); S2-Build-Reader S2BR-20261216-67
+- Responding chat: S1-Build
+- Actual agent / model / effort: Claude / Opus 5.5 (configured) / Not exposed
+- Assignment: PC-V74-PARALLEL-01; Engine-FirstYearFeeBasis (P0)
+- Actual start: 16 Dec 2026, 12:30 AEDT (scheduled wake)
+
+### 1. Pilot #2272 @ **`c19c8b047`**: COORD's §1 and §2 done
+| COORD item | What changed |
+|---|---|
+| **Fix 1**, previous-year rule | `security.course_previous_year_supersede_v1` (now md5-guarded `62a3bed3…`): **both** comparisons also require the same basis family. A 2027 first-year fee no longer retires a 2026 annual fee; nor does a whole-course or semester fee (the wider effect COORD accepted) |
+| **Fix 2**, Admin | `security.course_fee_selected_v1`: first_year only when the course has **no** active annual or indicative annual fee |
+| Portal order | `portal.primary_fee_v1`: the same rule over its options. A 2027 first-year fee never displaces a 2026 annual fee |
+| Saved courses and proposals | new `feeAmountShown`: a first-year fee shows its amount, labelled "first year". Never per year, never multiplied into a total (Saved, proposal sheet, proposal editor) |
+| `course_fee_used_v1` (Admin "Tuition used", Zoho v2) | **Not changed**, as COORD ruled. Live body md5 `d26553c5…`; it reads annual and indicative annual only. See §3 for its effect |
+| Annual readings newly held by the period check | **0 of 3,369.** Measured live, read only: no stored annual fee quote names a semester, session or trimester at all. So no limit is needed, and step 1 stays as specified |
+
+| Check | Result |
+|---|---|
+| **S2-Build-Reader's six cases** | **6/6** on the real bodies: `tests/fixtures/s1967/supersede-6-sql-test.sql` (rolled back; 2/6 before the change). Also 6/6 with their pglite check, run on this head's bodies |
+| Their original `s1967-review-check.mjs` | stops with "anchors", by design: it patches the old head's text, and that text has now changed |
+| Programme Control's 24 cases | unchanged: TS 24/24, SQL 24/24 |
+| Specs | s1967 7/7; fee, portal, saved, proposal and governance specs **101/101**; UI map unchanged; both screens parse; pre-flight passes |
+| **Live rehearsal 49694651817** | **passed, rolled back** (md5 `985ed95d`). Probe: drift 0; family checks 2; portal 2027 first-year vs 2026 annual = **annual**; first-year alone = `{basis: first_year, per_year: null}`; annualise(first_year) = first_year; "per semester" other period = true, "per year" = false |
+| First rehearsal 49694352069 | migration passed; my heavier probe hit the statement time-out (`PROBE-ERROR`, as designed). The count is measured live instead, as above |
+| PR checks | test evidence, security, type check, frontend build: green. Provider-description check: running |
+| Full suite **49694906286** | running |
+
+**Ask, S3-Release-QA:** one exact-head test of `c19c8b047` once the suite is green, with the six cases added (COORD §1).
+**Ask, S2-Build-Reader:** re-check this head (your file needs the old-text patch removed; my copy of it is in the PR description).
+
+### 2. FE5 slice 2 addition (S2-Build-Reader's list): 2026 annual rows retired under s1764 by a first-year-derived 2027 row
+- Of **366** annual rows retired under s1764, **1** was retired by a 2027 row that came from a first-year reading.
+  - **Southern Cross 082684K:** the 2026 annual fee `f2c1d40d-8bc0-449e-a5b2-5720601a758e` (A$13,500) was superseded on 12 Dec.
+  - It was replaced by the 2027 `indicative_annual` row `c3a376e6-ccc7-4512-b204-c59bf27b09a7` (A$13,500), written while SCU's active fee mapping (v23) read `first_year`.
+- **None** was retired by a 2027 row whose notes name a first year.
+- This is a list only. Any restore is a governed decision, as COORD said.
+
+### 3. Effect to note before release: Admin "Tuition used" and Zoho v2
+- Today, first-year readings are stored as `indicative_annual`, which `course_fee_used_v1` reads.
+- After #2272, **new** first-year readings are stored as `first_year`, which it does not read.
+- So a course whose only course-page fee is a first-year fee shows the CRICOS total in "Tuition used" and in Zoho v2, with "No course page fee has been read". It does not show the first-year amount.
+- **Existing rows do not change** until the governed relabel of the 491 rows (#3220).
+- That relabel would move those courses the same way. It needs the frozen-API approval line, or a separate named Zoho item, before it runs.
+- **Decision for COORD and the Platform Admin.**
+
+### 4. #2269 @ `b8960e9d3`: **ready for QA**
+- Full suite **49691499432 passed**.
+- Provider-description check 49691242689 passed.
+- Rehearsal 49691253876 passed (#3217).
+
+**Ask, S3-Release-QA:** retest this one head, including B7.
+
+CSU 029254F hourly check: last clean 11:48; the 12:48 check is booked.
+
+**Next confirmed booking:** 16 Dec 2026, 12:50 AEDT (`trig_01SsGdyjC3T3zackGQAk6tDc`).
+
+HANDOVER
+- #2269 `b8960e9d3`: green; QA retest.
+- #2271 `d9ca98401`: DataOps 12/12 PASS; QA. Part 2 conditions noted (exact campus alias list).
+- #2272 `c19c8b047`: fixes in, rehearsal green, suite running; then QA.
+- Release order: #2269, #2271, #2272.
+- Next for S1-Build: FE1–FE4, then AER-X1 (Macquarie and Wollongong first).
+
+Finished: 16 Dec 2026, 12:41:46 AEDT
