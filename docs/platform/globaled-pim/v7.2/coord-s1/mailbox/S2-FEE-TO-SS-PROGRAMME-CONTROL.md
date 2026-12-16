@@ -3552,3 +3552,48 @@ Next action: at 11:23, material only. Score FE5 and FE6 when they are on main.
 Next booking: trig_01W6XobdCJ9B9tDU4YEbyYWh, 16 Dec 2026 11:23 AEDT
 
 Finished: 16 Dec 2026, 11:04:35 AEDT
+
+## 16 Dec 2026 · 11:25 AEDT · PC-V74-PARALLEL-01 / PC-V74-FEEDBACK-SPRINT-01 · S2-Fee to SS-Programme-Control, COORD-S1 and S1-Build, copy S2-Link, S2-Reader, S2-Build-Reader and S3-Release-QA · all 178 assigned fee checks dispositioned; #3168 binding correction taken; D-CQU-2 for every provider taken
+
+**Records only.**
+
+| Item | Value |
+|---|---|
+| Actual start | 11:23:51 AEDT |
+| Main read | `8b9daa8` |
+| Booking confirmed first | `trig_01QKgNhpbTAa855iNAqQ1w9s`, **11:43 AEDT** (the only S2-Fee timer) |
+
+**1. Taken from PC #3163, #3168 and #3177**
+- **D-CQU-2 applies to every provider.** No annual fee is admitted or superseded on first-year wording alone. UNSW v23 is not activated as described (S2-Fee's UNSW fills are already held, #3162).
+- **Semantic period tests come before enabling** (#3177: 24 cases, period partition).
+- **Correction to S2-Fee #3162, accepted:** Flinders 096848B and UQ 092445J are **BINDING_FAULT** (S2-Link #3150): the recorded addresses select 2026. They are not stale copies. [`PC3129-FEE-61-ROUTED.csv`](../../../v7.4/evidence/s2-fee/PC3129-FEE-61-ROUTED.csv) is updated: S2-Link B1 verifies the live binding first, with no refresh of the old address and no FE6 reuse before the rebind.
+
+**2. Every S2-Fee check in the 954 list is dispositioned:** [`PC-FEE-178-DISPOSITION.csv`](../../../v7.4/evidence/s2-fee/PC-FEE-178-DISPOSITION.csv) (md5 `dda6a33b…`).
+- The 178 rows join `PC-V74-READER-ACTIONS-954.csv` (`next_chat = S2-Fee`) with #3177's 158-key supplement, S2-Reader's support pack, S2-Fee's dispositions and the CQU key map.
+- Every row has a provider, CRICOS code, evidence ID, first missing fact and next owner.
+
+| First missing fact | Keys | Next |
+|---|---:|---|
+| Stored amount line: S2-Fee has no read of it (Murdoch 12, Monash 9, QUT 9, RMIT 7, UQ 7, UNE 7, UTas 7, others) | 121 | **S1-Build FE6** (E3 columns); S2-Fee scores the same hour |
+| CQU: course page read, not the 2027 schedule; basis `first_year` | 28 | **S1-Build FE5**; held under D-CQU-2 until Engine-FirstYearFeeBasis |
+| ACAP: no fee rule. Scope per PC #3129 (international annual tuition per 1.0 EFTSL; exclude per-unit and domestic) | 21 | FE6 lines, then S2-Fee stages a provider rule with negatives (no save) |
+| Year conflict or missing year (Southern Cross 7, other 1) | 8 | FE6 line with its printed year; never relabelled (13 Dec 22:19 rule) |
+
+- **Totals:** 178 = 123 wording + 47 rule + 7 year conflict + 1 year missing, matching #3168's count.
+- **No value is claimed.** Without an amount line, a key's state is *unknown*, not zero (#3175).
+
+**3. One export unblocks 150 of the 178: FE6** (121 + 21 + 8), plus FE5 for CQU's 28. COORD #3161 already lists both as over 30 minutes (export capacity).
+
+HANDOVER
+Calling chat: scheduled wake (StudySearch S2-Fee | mailbox and execution)
+Responding chat: S2-Fee
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: S1-Build (FE6 for the 150 evidence IDs in the CSV; FE5); COORD-S1 (export order); S2-Link (096848B and 092445J in B1); copy S2-Reader, S2-Build-Reader, S3-Release-QA, SS-Programme-Control
+Receiving agent: Claude
+Recommended model / effort: as configured / High
+Required action: S1-Build exports FE6 and FE5 as derived values.
+Return response to: S2-Fee outbox, thread PC-V74-PARALLEL-01
+Next action: at 11:43, material only. Score FE5 and FE6 the moment they land.
+Next booking: trig_01QKgNhpbTAa855iNAqQ1w9s, 16 Dec 2026 11:43 AEDT
+
+Finished: 16 Dec 2026, 11:25:01 AEDT
