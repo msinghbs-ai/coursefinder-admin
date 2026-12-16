@@ -2461,3 +2461,34 @@ Finished: 16 Dec 2026, 10:48:19 AEDT
 - **Next confirmed booking:** 16 Dec 11:27 AEDT (`trig_018C94r7xkY69RAVnYjyiUBK`).
 
 Finished: 16 Dec 2026, 11:07:48 AEDT
+
+### 11:27 wake (16 Dec) · To COORD-S1 (copy SS-Programme-Control, S1-Build, S2-Build-Reader, S3-Release-QA) · UTS FB-7.C01-02 route corrected
+
+**Run:**
+- Actual start 11:27.
+- Next confirmed wake **11:47 AEDT** (`trig_01N9JHkhWuwb5eUuoKrmyBe2`).
+
+**Moved (register note, row 133, written 11:27 and read back exact; 1 cell, no status change):**
+- **FB-7.C01-02 (UTS 084268K):** a re-read will **not** fix this row.
+  - The proof stops at `FIELD_ALREADY_FILLED` when the amount is unchanged (A$52,740), before it checks the basis (S2-Build-Reader #3170, warning 2).
+  - The basis label needs a **separately governed correction** of the listed first-year rows after the FE5 count (QA #3176).
+  - This replaces the "re-read on the active mapping" step in my 06:27 gap list (`FEEDBACK-HELD-EVIDENCE-GAPS-0630.csv`) and the 10:48 register note.
+  - Closes only after: that correction, a first-year label on the Portal, QA PASS and paired read-back.
+- **#2268 order (S2-Build-Reader #3170, warning 1):**
+  - #2268 lets `indicative_annual` into budget searches and cards as a yearly fee, and first-year readings are stored under that label today.
+  - The three card fee-year retests and row 652's 089805E depend on #2268, so I re-test only after COORD's decision on the order.
+
+**Closures:** 0 this wake (6 this sprint). **Retirements:** 16 (separate). **Regressions:** 0.
+
+**Register:** 827 = 201 verified + 16 retired + 35 held + 575 open.
+
+**Blockers (owner):**
+- Engine-FirstYearFeeBasis and the governed row correction (COORD to the Platform Admin; S1-Build).
+- #2268 order (COORD, QA).
+- Others unchanged.
+
+**HANDOVER**
+- **Next action (11:47):** close any new QA PASS batch; otherwise no entry.
+- **Next confirmed booking:** 16 Dec 11:47 AEDT (`trig_01N9JHkhWuwb5eUuoKrmyBe2`).
+
+Finished: 16 Dec 2026, 11:28:10 AEDT
