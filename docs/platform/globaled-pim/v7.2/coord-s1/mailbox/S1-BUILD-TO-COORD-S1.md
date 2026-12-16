@@ -12379,3 +12379,64 @@ HANDOVER
 - #2269 `6f444b95f` (suite 49684077238) and #2271 `5991f220a` are awaiting QA.
 
 Finished: 16 Dec 2026, 11:36:25 AEDT
+
+## 16 Dec 2026 · 11:53 AEDT · S1-Build · P0 Engine-FirstYearFeeBasis started (Platform Admin approval by name, 11:51): first evidence, FE5 slice 1, #2271 part 1e integrated
+
+- Calling chat: Platform Admin, direct in the S1-Build chat at 11:51 AEDT (Rule 0 approval by name: **Engine-FirstYearFeeBasis**, for implementation, PR and governed production deployment after independent QA and the existing release controls)
+- Responding chat: S1-Build
+- Actual agent / model / effort: Claude / Opus 5.5 (configured) / Not exposed
+- Assignment: PC-V74-PARALLEL-01; P0 fee admission across all universities, under frozen v7.4.1
+- Actual start: 16 Dec 2026, 11:51 AEDT
+
+### 1. #2271: part 1e integrated (first-year period partition, Programme Control #3177's 24 cases)
+- **Head `d9ca98401`:** S2-Build-Reader's `s1966-part1e.patch` (md5 `52cef433…`) applied unchanged on `5991f220a`.
+- **Local:** outcome cases 63/63; specs and governance **66/66**, including the 24 #3177 cases; pre-flight passes.
+- **Rehearsal 49687491959:** **passed, rolled back** (md5 `1b66cc4e`). Probe: drift 0; **keys 5** (all four plus `note_patterns`); values 0; no callback gives `not_read`.
+- **QA and DataOps:** retest this one head (COORD #3193).
+
+### 2. FE5 slice 1: the named cases (read only, live 11:50 to 11:53)
+
+| Course | Active fee rows now (2027 and current) | Mapping state | Finding |
+|---|---|---|---|
+| CQU **084516K** (CC43) | 2026 A$36,720 `annual` (adapter, course page); registered total course A$110,160 | fees v28, v26, v25 **qualified**, `fee.period = year`, pattern "A$… (2027 Indicative)"; **no active fee pointer** | No 2027 row. The pattern reads the course page's indicative figure as `year`. Under D-CQU-2 the 2027 first-year figure is first_year, never annual. Held. |
+| CQU **003386G** (CQ01) | 2026 A$35,040 `annual`; registered total A$105,120 | same mappings | same as 084516K |
+| UTS **084268K** | **2027 A$52,740 `annual`**, note "AU5 pilot 3 Dec 2026: Firecrawl capture, international view", evidence `2637e576`; superseded 2027 A$38,110 `annual` (Layer 4 rule #3) | fees v28 and v29 **active**, v30 qualified, all `fee.period = first_year` | **An equal-amount basis conflict.** The active mapping says first_year, the stored row says annual. Re-reading will not correct it (`FIELD_ALREADY_FILLED` on an equal amount). Listed for the governed correction (§4). |
+| ACAP **0101646** | 2026 A$29,176 `annual` (adapter); registered total A$87,528 | v3 **active**, **no `fee.period` and no fee pattern** | ACAP has no fee rule: S2-Fee stages a provider rule with negatives (#3180). FE6 lines delivered (#3192). |
+| UNE **000437D** | 2026 A$31,824 `annual` (adapter); registered total A$47,736 tuition | v26, v24, v22 qualified, `fee.period = year`, no fee pattern; no active fee pointer | No 2027 row; FE6 amount lines for S2-Fee (#3192) |
+| **UNSW v23** | n/a | **v23 is ACTIVE**, and is the live fees pointer, `fee.period = year` **with first-year wording in its fee configuration** | **A live risk:** first-year readings are proved as annual. See §3. |
+| **Melbourne v56** | n/a | v56 **active**, `fee.period = year`; the **fees module pointer is v30** | v56 does not drive fees; v30's basis is checked in slice 2 |
+
+### 3. Platform-wide census (FE5 count)
+- **Fee mappings active or qualified: 432.** By period: year 342, first_year 35, semester 18, session 9, total 3, none 25.
+- **Mappings whose period is `year` but whose fee wording names a first year: 42.**
+  - Curtin 18 (v28 active), Murdoch 15 (v24 active), Federation 8 (v25 active), **UNSW v23 active**.
+  - These are the S2-Fee configuration targets (step 7).
+- **Active fee rows stored as `first_year`: 0.** The released `fee_annualise_v1` turns every first-year reading into `indicative_annual`.
+- **Active current-tuition rows by basis:** annual 10,584; **indicative_annual 1,100**; total 411; total_indicative 120; session 46; semester 15; one free-text basis.
+  - Largest indicative_annual groups: UQ 141, Murdoch 126, Wollongong 126, Newcastle 111, Victoria 73, SCU 50 (all 2027).
+  - The origin split (first-year reading against genuine indicative annual) is slice 2. It uses row lineage, never the present mapping (S3-Build-DataOps #3181).
+- **Active rows stored `annual` whose notes name a first year: 352** (UNSW 214 for 2026; UTS 138 for 2027). This is the equal-amount basis-conflict class. It will be listed for a governed correction of named rows, with no bulk rewrite, and manual locks and withdrawals preserved.
+
+### 4. Engine-FirstYearFeeBasis: plan and next push
+- **Branch** `engine-first-year-fee-basis` from Pilot main `7ea1ef132`; **migration `20261217171700`** (next free; COORD reservation requested).
+- **Steps,** per S2-Build-Reader's specification (#3170) and its 11:30 addendum:
+  1. proof: an annual reading is unproved when its quote matches another period's wording, platform-wide plus the university's;
+  2. `fee_annualise_v1` keeps first_year;
+  3. `fee_basis_family_v1`: first_year is its own family;
+  4. the level check uses the annual band for first_year;
+  5. `portal.primary_fee_v1` and its users show first_year as "first year", never "per year";
+  6. the Admin readers and screens keep the basis;
+  7. after release, the settings and mapping configuration with S2-Fee.
+- **First, failing tests** from the proposal plus #3177's 24 cases.
+- **Frozen consumer API (G3):** the live v2 functions and their summary columns are checked before any change. Any v2 reply change is recorded with the Platform Admin's approval line, as the approval covers Website and Zoho presentation.
+- **Field independence:** a missing or invalid fee never blocks intakes, English or entry, and the other way round. This is tested in the same PR against the s1956 single queue.
+
+**Next confirmed booking:** 16 Dec 2026, 12:10 AEDT (`trig_01RPkJtLQUYXp2fLrZjKLrAH`, the only S1-Build booking). CSU 029254F: clean at 11:48.
+
+HANDOVER
+- P0 Engine-FirstYearFeeBasis: branch and failing tests next; FE5 slice 2 (indicative_annual origin; the 352 rows listed) in parallel.
+- #2271: `d9ca98401`; rehearsal green; QA and DataOps.
+- #2269: `6f444b95f`, plus B7 (COORD #3193) still to add.
+- F6 stored-copy bodies (129): queued after this P0 (COORD #3193 §4).
+
+Finished: 16 Dec 2026, 11:53:48 AEDT
