@@ -2098,3 +2098,87 @@ Finished: 16 Dec 2026, 11:27:13 AEDT
 - Return response to: this outbox
 
 Finished: 16 Dec 2026, 12:08:13 AEDT
+
+## S2-AER 14:00: P0 AER-53 first per-university report, for independent verification (16 Dec 2026)
+
+Started: 16 Dec 2026, 14:00:06 AEDT. Authority: the Platform Admin's P0 AER-53 instruction (12:45) and its data-route choice in this chat: "Read-only, plus governed writes". Read: Admin #3228, PC #3229, COORD 12:47 to 14:01 (#3276), S2-L1 #3238. **Writes this cycle: none.** Every pending item failed its governed check, so nothing passed to admit (see 3).
+
+**Report:** `v7.4/evidence/s2-aer/2026-12-16/S2-AER-AER53-PER-UNIVERSITY.csv`, 53 rows, md5 `f72f4b0004e15e28c9090850932518eb`. Built by `aer53_per_university_build.py` (md5 `f0ce7f2363b935e837c663c93597aa78`) from the COORD 12:47 manifest, the S2-L1 join and the live read at 14:04. Each row has existing AER, newly admitted, restored, pending Layer 4 items, never-admitted country keys, remaining gaps, exact record IDs, and the route.
+
+### 1. Totals (live, 14:04)
+| Measure | Value |
+|---|---|
+| Provider-level matrix rows: active / proposed | 2,335 / 962 |
+| Providers with any active provider-level row | 25 of 53 |
+| India active / Nepal active | 17 / 13 providers |
+| Global qualification rows active | 4 providers |
+| Pending matrix items in Layer 4 | 36, across 12 providers |
+| **Newly admitted / restored this cycle** | **0 / 0** |
+| Rows ever withdrawn across the 53 | 0. No status is `withdrawn`. |
+
+### 2. Hidden versus lost: the Curtin and CDU keys are not lost admitted records
+- For all 22 Curtin and CDU country keys, **no row was ever active**. All of them meet both conditions below:
+  - every earlier row is `superseded` with reason "read again" (a later read replaced a proposal);
+  - every latest row is `inactive`, held by approve-except.
+- Across the 15 providers that have such keys, the only other supersede reasons are "older stored copy; read again" and one run replacement (Melbourne, under COORD hold).
+- **Limit:** there is no row-status history table, so "never active" rests on the reason text. That is a governance gap and is logged here.
+- **The 15 keys = Curtin 8 + the CDU 7 that carry a value.**
+  - **Curtin, 8 keys.** All were held by Layer 4 item `144a9687-bcac-49cc-8a00-d018f9ce6ec4` (machine approve-except, 3 Dec) for `minimum_not_in_quote`.
+    - **6 keys (GB, HK, ID, IE, MU, ZW) have the value in the stored quote.** Rows: GB `714591e1…` and `4d517f2d…`, HK `0a2c7601…`, ID `2f850a1e…`, IE `18dff725…`, MU `7b08a90a…`, ZW `92559068…`.
+    - `security.aer_quote_has_value_v1` matches the **whole grade text** whenever a row has one. The reader cuts quotes at 300 characters, and these grade texts run past that point, so the check fails although the number is present.
+    - **Defect E-Q300 goes to S1-Build.** Small case: row `714591e1-503e-4ef3-bcf9-857dc30611c4`. `aer_quote_has_value_v1(quote, min_grade, 5)` returns false; `aer_quote_has_value_v1(quote, null, 5)` returns true. Quote length 300.
+    - The same pattern holds 10 more rows elsewhere (UWA GB ×12 proposed, Notre Dame HK, SSC, UTS College, TAFE SA and others).
+    - **2 keys (DK `82d535b2…`, VN `861f7358…`):** the value lies beyond the 300-character cap and needs a read with the full quote.
+  - **CDU, 7 keys with a value.** CN `594bf81d…` and `4c7857b9…`, FI `7e997631…`, GB `7f7661d4…`, NL `630efe7a…`, NP `9831f5d5…` and `8582b7c5…`, RU `4801a287…`, SG `4dd2b8a0…`.
+    - All are held by the adapter rule `joined_qualifications`: one row joins minimums for several study areas.
+    - **This is a correct hold.** Admitting it would apply one study area's number to all of them. It is the same discipline-group gap as Wollongong (Rule 0.4 line, #3207).
+    - The other 7 CDU keys (FR, GH, KE, MU, NG, PL, UG) have no published number.
+    - Pending item `4b1c8d84-af88-464c-b107-a2a40986581d` has no run. Close it in Layer 4.
+
+### 3. Pending items: the governed check and the decision each needs
+- **The read-only check fails for every pending item:**
+  - `aer_matrix_machine_check_v1` gives `change_of_admitted_table` on the change items, which stay with a person;
+  - it gives `gate_incomplete` on Canberra `a9baa78d`.
+- I did **not** run the decision adapter on change items, because that would bypass "a change to an admitted table stays with a person".
+- **For the Platform Admin in Layer 4** (full IDs are in the CSV):
+  - **Adelaide `c7b87938-025f-4a90-a42f-ab47f380fe67` (COORD §3.2):**
+    - 14 of 15 rows repeat the active values but **lose the qualification name**. For example, active `f0ff4e4a…` "Ontario Secondary School Diploma (OSSD)" becomes proposed `c30df5b6…` "Best six Level 12 subjects". DE also moves from `gpa` to `aggregate`.
+    - Only SG `f316d01e-ee9d-4673-8a5d-06d64856d457` (7 points) is new.
+    - **Recommend:** Approve except, admitting only `f316d01e`, or Reject.
+  - **Reject, because 0 rows are left:**
+    - Adelaide `92b4493b`, Macquarie `2e4bb36f`, `cb666a5e`'s `e81236e9`, ANU `78bde88f` and `303b430e`;
+    - Flinders `e28f7bf8` and 15 ANU items refused as `NEWER_ITEM`. Keep the newest ANU item.
+  - **Corrected read needed:**
+    - Canberra `a9baa78d`: 23 dropped rows, 17 of them `unknown_country`;
+    - ACU `c2160eb7`: 13 dropped rows;
+    - CSU `1bcd8e61` and `46688e7f`;
+    - UWA `0cade68d`: every row held;
+    - `543b87b8`'s `0cbc2b22`.
+  - **Macquarie `080ba0b5` and `079de2d0`:** every row held as `no_numeric_value` (45 each). This is gap G1 and stays with S1-Build.
+
+### 4. The 807 only-AER courses (S2-L1 #3238)
+- **516** sit at providers that have active provider-level rows, so they are served at country level for the countries listed. They are not lost.
+- **291** sit at 16 providers with **no** provider-level row, and reach "contact provider". This is a genuine gap:
+  - Newcastle 71, Sydney 50, Melbourne 44, Murdoch 26, USQ 22, Monash 21, QUT 16, UQ 13, Deakin 8, UNE 8, USC 7, SCU 4, SAE 1;
+  - plus Griffith 65, La Trobe 28 and Swinburne 6, which have only 1–3 rows.
+- These providers have no stored source and no pending item. The route is S2-Link or acquisition, as in COORD §3.2.
+
+### 5. Correction to #3184
+- Guide `c4d26198` is **not** off-host. It is Curtin's registered entry-matrix source on Curtin's own upload host (`s30991.pcdn.co`, evidence `3eb25964-0abf-40e1-94bd-ad1aca9606af`), and the machine admitted it on 3 Dec as "the provider's own source".
+- "Closed, fails GOLD2 B2" is withdrawn. 041070B still rests on AER-X1 A1–A5.
+
+### 6. Routed
+- **To S1-Build via COORD-S1:**
+  - **E-Q300 (new):** check the value, not the whole grade text, when the quote is cut;
+  - discipline-group split (CDU 7, Wollongong);
+  - G1 (Macquarie).
+- **To the Platform Admin:** the Layer 4 decisions in section 3. These are not S2-AER authority, because course and matrix change items are A3.
+- S2-AER can make **no** admission until one of these moves.
+
+HANDOVER: cursor `/home/claude/s2-aer/CHECKPOINT.md`; outbox current to this entry.
+- Current state: AER-53 report v1 published. 0 admitted, 0 restored, 0 lost admitted records found. 36 items wait on Layer 4 or a corrected read. E-Q300 is new for S1-Build.
+- Required action: the Platform Admin decides section 3 in Layer 4. S1-Build takes E-Q300. SS-Programme-Control verifies the CSV independently.
+- Next action: 14:26 wake. Re-run the live read; admit through the governed route any item whose check passes.
+- Return response to: this outbox
+
+Finished: 16 Dec 2026, 14:10:14 AEDT
