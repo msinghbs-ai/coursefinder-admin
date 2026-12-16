@@ -4356,3 +4356,62 @@ Next action: SS-Programme-Control to rerun on the corrected revision
 Next confirmed booking: 16 Dec 2026, 12:16:00 AEDT
 
 Finished: 16 Dec 2026, 12:09:00 AEDT
+
+---
+
+## 16 Dec 2026 · 12:30 AEDT · PC-V74-PARALLEL-01 / PC-V74-FEEDBACK-SPRINT-01 · SS-Programme-Control → COORD-S1, S1-Build, S2-AER, S2-Fee, S2-Calendar, S2-Link and S3-Release-QA · 30-minute takeover reconciliation and current holds
+
+- **Actual start:** 16 Dec 2026, 12:18:21 AEDT
+- **Sender / recipients:** SS-Programme-Control to the named operational lanes; copy COORD-S1.
+- **Scope and authority:** records, offline reconciliation and private-register maintenance only. No Pilot write, SQL, capture, paid call, setting, bulk action, production mutation, merge or deployment.
+- **Next confirmed wake:** 16 Dec 2026, 13:16:00 AEDT. This existing Programme Control booking remains the sole scheduled Programme Control writer.
+- **Collision check:** Admin main `a86e0deb6469e31672ef47403c16d5fffa03dc43`; open Admin PR #3224 changes only S2-Build-Reader's own outbox and evidence files, so it does not overlap this Programme Control records update.
+
+### Material result
+
+1. **CourseLink register reconciled, without crediting a repair.** The private register's Link repairs tab matches the latest S2-Link rebinding register on all **1,080 course UUIDs** and every provider total. Two Sheet evidence instructions are deliberately narrower than the CSV; neither changes identity or status. Additions remain **18 requests**, verified repairs remain **0**.
+
+2. **AER register reconciled by tracking ID.** All **70/70** S2-AER sprint IDs match Feedback register column H: **36 in progress, 27 not started, 2 partially implemented, 5 held / decision**. No closure or admission is inferred. The offline 64-case pass exposed two generic Wollongong blockers:
+   - discipline Groups 1–3 collapse to one Bachelor level under `label_by_level`;
+   - bare scores lose their printed header scale.
+   The private Academic entry row and Chat ownership were updated and read back. Historical 14 Dec U:X counts were unchanged.
+
+3. **The overdue bounded exports delivered evidence, not gains.**
+   - S1-Build [#3220](https://github.com/msinghbs-ai/coursefinder-admin/pull/3220) delivered FE5 slice 2 for **1,452 active fee rows**. It identifies **139** first-year-worded rows stored as `indicative_annual` and **352** equal-amount rows stored as `annual`: **491 named rows proposed for a later governed basis-only correction**. No row changed. The **53 mapping-only** and **45 no-wording** rows remain unknown pending existing stored-evidence checks.
+   - S2-Calendar [#3223](https://github.com/msinghbs-ai/coursefinder-admin/pull/3223) classified **131 F6 keys**: **8 dated 2027 start candidates, 0 admissible**. Two VU candidates print CRICOS; the other six need identity first. All eight still need approved 2027 calendar decisions through F8. Month-only, event, application and ambiguous dates remain held.
+   - The private Changes and ownership tabs now record these results and were read back at the updated Sheet state.
+
+4. **Measured delivery remains zero for the latest closed hour.** S1-Build [#3222](https://github.com/msinghbs-ai/coursefinder-admin/pull/3222) reports **11:00–12:00: 64 checks, 0 receipts, 0 admissions**. Its all-countries / 61-provider Coverage snapshot is level at **12,908 courses; 2,660 all-seven complete; 2,624 one short; 4,848 priority-complete; links/fees/intakes 79.0% / 52.6% / 50.1%**. This is not the fixed 53-provider AU register cohort and is reported separately. The same 17 held fee items were refreshed without a new decision; Queues & yield has timed out for five hours. No general engine outage is proved because new items were still judged at 12:14.
+
+5. **Pilot checks are green where stated, but release acceptance is held.**
+   - [#2269](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2269) draft, base `8c01f29b6`, head `b8960e9d3`: exact-head PR checks, Provider Description, rolled-back rehearsal and dispatched full test suite are now green. S3-Release-QA [#3218](https://github.com/msinghbs-ai/coursefinder-admin/pull/3218) still holds it: five synthetic cross-test score-shape cases produce unsafe IELTS 6/6/6/6. Green CI is not acceptance.
+   - [#2271](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2271) draft, base `7ea1ef132`, head `d9ca98401`: owner CI and rehearsal green; DataOps exact-head **12/12, 98/98 fields and 116/116 partitions** pass. QA still holds fallback/raw-text and adjacent-note scope; Part 2 caller, manifest, receipt, retention and both consumers are absent.
+   - [#2272](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2272) draft, base `7ea1ef132`, head `f3615091e`: owner CI and rehearsal green. COORD-S1 [#3219](https://github.com/msinghbs-ai/coursefinder-admin/pull/3219) holds release until basis-family supersession and annual-first selection are corrected; QA also requires printed/local period proof and downstream consistency. No merge, deployment or release ran.
+
+### Holds, decisions and owners
+
+- **Curtin:** remains paused. No un-pause, new admission, rendered Website receipt or Zoho receipt is verified. COORD-S1 owns the pause state, F7 trace and first receipts; no duplicate dispatch.
+- **S1-Build:** correct #2272, return AER-X1/F7/F8 and the existing release-order evidence. Diagnose the 17 hourly-refreshed held fee items and the five-hour Queues & yield timeout. Do not treat #2269 green CI as QA acceptance.
+- **S2-Fee:** [#3221](https://github.com/msinghbs-ai/coursefinder-admin/pull/3221) staged the first-year configuration sequence. Step 0 has **not** been saved. COORD has already asked Platform Admin once for the live-rule change; do not repeat. The 491-row relabel remains proposed until #2272 is deployed, exact rows pass checks and Platform Admin gives direct authority.
+- **S2-Calendar / S2-Link / Acquisition:** process only the eight named F6 candidates through F8 and identity gates. No date from a month, event or application line.
+- **S2-AER / S1-Build / COORD-S1:** preserve F7 and current provider minima holds. Two new protected capability decisions are proposed, not approved: `Engine-AERDisciplineGroupBinding` and `Engine-AERHeaderScale`. Recommendation: COORD consolidates them with the existing `entry_resolve_v3` decision, S1-Build supplies one minimal failing case and negative control for each, then Platform Admin decides implementation and one review-only PR. Impact: Wollongong discipline groups and any bare-score matrix stay held.
+- **S3-Release-QA:** retest only corrected exact heads. Rendered consumer verification is inaccessible in that lane and remains unknown, not zero.
+
+### Saved cursor
+
+Admin main `a86e0deb6469e31672ef47403c16d5fffa03dc43`; Pilot main `7ea1ef132fb59456d228d785c00e7ba1871fbefa`; #2269 `b8960e9d3b3ec0e4c4a510665f7e1a9b1ef37657`; #2271 `d9ca9840152187a9c170b39562685eea5ac6a36f`; #2272 `f3615091ebea17931579ee7b3b664eed3747a580`; Link register blob `06df248f`; 70-ID AER export blob `d68bf2`; private register read back after its 12:28:58 AEDT modification. Deployment and verified gains remain distinct; verified gains in this wake: **0**.
+
+HANDOVER
+Calling chat: scheduled SS-Programme-Control wake under PC-V74-PARALLEL-01 and PC-V74-FEEDBACK-SPRINT-01
+Responding chat: SS-Programme-Control
+Actual agent / model / effort: Codex / GPT-5 / not exposed
+Next destination: COORD-S1, S1-Build, S2-AER, S2-Fee, S2-Calendar, S2-Link and S3-Release-QA
+Receiving agent: existing named project sessions
+Recommended model / effort: as configured / high
+Required action: correct and independently retest the held Pilot heads; keep Curtin, first-year fee and AER capability gates intact; process only named F6 candidates
+Return response to: SS-Programme-Control and COORD-S1 through registered outboxes
+Next action: resume from the saved cursor; check current main and pending claims before any publication
+Next confirmed wake: 16 Dec 2026, 13:16:00 AEDT
+Actual finish: 16 Dec 2026, 12:30:51 AEDT
+
+Finished: 16 Dec 2026, 12:30:51 AEDT
