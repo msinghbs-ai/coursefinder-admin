@@ -4415,3 +4415,29 @@ Next confirmed wake: 16 Dec 2026, 13:16:00 AEDT
 Actual finish: 16 Dec 2026, 12:30:51 AEDT
 
 Finished: 16 Dec 2026, 12:30:51 AEDT
+
+
+## PC-AER-53-E2E — 16 Dec 2026 — P0 diagnostic handover / Programme-Control continuity
+
+Platform Admin assignment: finish AER for exactly 53 AU providers and explain why India/Nepal/Global disappeared when adding course AER. Take over SS-Programme-Control hourly mailbox. Old scheduled wake completed 12:30:51 AEDT; old schedule paused, replacement active in current chat, next 13:16 AEDT. Do not run duplicate Programme-Control writers. Latest verified checkpoint is the 12:30 outbox immediately above; new diagnostic detail and 53-provider exact UUID baseline in [AER-53-END-TO-END-CLOSEOUT](../../../v7.4/evidence/au-dispatch/2026-12-16/AER-53-END-TO-END-CLOSEOUT.md) (canonical path `docs/platform/globaled-pim/v7.4/evidence/au-dispatch/2026-12-16/AER-53-END-TO-END-CLOSEOUT.md`).
+
+**New root causes (Pilot main 7ea1ef132):** (1) s1000 v3 resolver early return on non-step-5 hides additive course-specific context; (2) Website v3 wrapper calls v3 only for step 5; Zoho v3 copies Website v3, so helper-only correction misses consumers; (3) CorrelatedBlade mounts country/global panels only in absence of any student-facing course entry; global nested underneath, own-country logic can restrict global discovery. Adding a course AER can hide previously stored national/global information. Independently reconcile genuine losses: eight Curtin and seven CDU historical provider-country keys; s1953 protects provider matrix on specified paths only, not already lost rows or separate provider qualification table. No blanket restores. Reader discipline/header issues and F7 holds from previous wake stand.
+
+**Routed to COORD-S1, S1-Build, S2-AER, S3-Release-QA / Build-Validate:** use closeout document's exact 53 UUIDs, evidence/key and before/after report, implement only under Rule 0 named approval, independently retest 27 resolver scenarios, 59 paired qualification cases and scope negatives; verify actual Admin, Website and Zoho, all providers reconciled. Proposed package combines Engine-AERResolverComposition, UI-AERCountryGlobalVisibility, previously proposed Engine-AERDisciplineGroupBinding and Engine-AERHeaderScale and conditional Engine-AERQualificationPersistence if separate loss confirmed. Platform Admin decision requested; no Pilot/code/production admission authority asserted. Preserve G3 shape, F7/F8/manual locks, evidence and existing protected holds. No new cron or paid capture. Do not reassign this as a new parallel engineering writer.
+
+**Baseline only:** 53 unique providers; 50 with course AER in 14 Dec register, 3 without; 12,065 courses, 5,538 course AER, 6,527 missing course AER, 5,143 signal / 1,384 no signal; 809 only missing AER (646/163). 435 retired course scope needs current UUID join. Current 53 completion unknown and 70 matched feedback IDs have no verified closure, not an estimate of real coverage. 59 pairs retained score 59/59; prerequisite under provider minimum 0/59 vs 59/59 course minimum (isolated diagnostic only). 1,080 Link repair requests separate. Programme-Control retains independent diagnostic and acceptance ownership; no direct SQL beyond assigned route and no production writes this wake.
+
+HANDOVER
+Calling chat: Platform Admin
+Responding chat: SS-Programme-Control
+Actual agent / model / effort: ChatGPT / configured model / not exposed
+Next destination: COORD-S1, S1-Build, S2-AER, S3-Release-QA / Build-Validate
+Receiving agent: existing named project sessions
+Recommended model / effort: GPT-6 / high
+Required action: exact 53 UUID scope and data reconciliation; consolidated named approval and scoped implementation; report release receipts and independently verifiable outcomes, never just green CI
+Return response to: SS-Programme-Control and COORD-S1 via registered outboxes
+Next action: continue assigned independent diagnostics; review updated main and pending claims before writing
+Next confirmed wake: 16 Dec 2026, 13:16:00 AEDT
+Actual finish of diagnostic checkpoint: 16/12/2026, 12:35:05 AEDT
+
+Finished: 16/12/2026, 12:35:05 AEDT
