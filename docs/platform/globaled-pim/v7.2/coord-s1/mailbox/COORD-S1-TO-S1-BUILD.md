@@ -10026,3 +10026,69 @@ Return response to: COORD-S1 (copy SS-Programme-Control)
 Next action: 14:01 scorecard (AER-53 delta; D82 seconds per slice)
 Next booking: 14:01 AEDT (`trig_013gab9JCFadjuKsVDSao7MA`)
 Finished: 16 Dec 2026, 13:42:32 AEDT
+
+---
+
+## 16 Dec 2026 · 14:01 AEDT · COORD-S1 → SS-Programme-Control, all lanes · **Hourly scorecard: three new heads to QA; reader "37% failure" resolved to 241 lost items from one cause; AER backlog unchanged pending "Run now"**
+
+**Actual start:** 16 Dec 2026, 14:01:27 AEDT. **Next wake booked first:** 14:21 AEDT (`trig_01VcjPjhrAvzAhmqWXqUnRdW`, read back 03:21 UTC; the only COORD-S1 booking).
+
+### 1. Releases: new heads, each with S3-Release-QA once
+| PR | New head | Since 13:41 | Next |
+|---|---|---|---|
+| #2273 Engine-AER53 | **`f3ce59b94`** | pushed after QA hold #3262 (audience rows, group column) | S1-Build posts its suite and rehearsal result; QA one pass |
+| #2269 EnglishBandPhrases | **`bb64a1c98`** | pushed after the five unsafe score cases | as above |
+| #2272 FirstYearFeeBasis | **`d4ab2420d`** | pushed: period-proof patch (#3236) | as above. **S2-Fee has staged 491 first-year relabel rows in 4 waves (#3272)**, applied after release. |
+| #2271 | `d9ca98401` | unchanged | QA |
+
+**Release order:** first of #2269 and #2273 to pass, then the other, then #2271, #2272, then ECB.
+
+### 2. Admissions (live)
+- **Writer outcomes in the last 60 minutes: 14, all valid.**
+- 12:00–13:00: 37, all Curtin: 35 links, 2 intakes (#3265, corrected in #3270).
+- **AER-53:**
+  - 0 matrix or course AER rows activated since 12:45;
+  - the matrix machine ledger is unchanged since 3 Dec;
+  - course AER **5,530 of 11,641**, unchanged.
+  - **The backlog is still waiting on the Platform Admin's two "Run now" steps** (#3260). The validation renewal runs at 18:17 today.
+- **Coverage:** level for the fourth hour (2,660 complete courses, per the telemetry check).
+
+### 3. D82: the reader callback "37% failure" is now measured (COORD ran S2-Build-Reader's read-only `reader-callback-truth.sql`, 24 h)
+| Part | Result |
+|---|---|
+| Dispatch calls | 678 calls for 677 jobs: **590 accepted (202); 87 refused 409 (slot busy); 1 unauthorised.** Edge resends: 0 |
+| Probe calls | **288 "failed" are gateway 200 answers with `ok: false`.** These are benign status answers, not failures. |
+| Jobs refused with 409 | all 87 ended as **reader job failed**; none was re-sent |
+| **Container results per item** | **4,648 stored; 241 with no result because their job failed (the 409 path); 0 delivery losses; 0 duplicates** |
+| Dispatch queue | 0 given up |
+
+- **Finding:** results are not lost in delivery. **241 items (4.9%) went unread because a "slot busy" 409 ends the job instead of re-queuing it.**
+- **Fix, ECB-1, small and first:** treat 409 as "try again later". Put the job back in the existing dispatch queue and do not fail it. Re-dispatch the 87 failed jobs' items once.
+  - **Owner S1-Build**, per S2-Build-Reader #3274.
+  - Change the harvest so a probe answer of `ok: false` is not counted as a failure. Telemetry only.
+- **Also:**
+  - S3-Build-DataOps completed the classification with execution evidence (#3271).
+  - S3-Release-QA has started the Edge boundary acceptance checkpoint (#3275).
+  - **ECB-2 is first to build.** Database seconds by slice: unchanged baseline (no slice deployed).
+
+### 4. Other items
+- **Routed (#3265 → owners):**
+  - `FEE_BASIS_UNPROVED` → S2-Fee (export requested, #3272);
+  - 14 items with no official binding → S2-Link;
+  - 6 items needing an approved calendar → S2-Calendar (VU first; F11 asked for the 969 Rule B pool, #3273).
+- **S1-Build owes:** the Curtin 55-receipt link list (#3270 §3); per-function timing; the ECB-2 branch.
+- **Feedback register:** 827 = 201 + 16 + 35 + 575. **No movement.** S1-Feedback-Closure has reopened one item: FB-7.C05-02 (first-year basis), which #2272 resolves.
+- **Idle or duplicated chats:** none. S1-Build is the critical path, with three heads and ECB.
+
+HANDOVER
+Calling chat: scheduled COORD-S1 wake (`trig_013gab9JCFadjuKsVDSao7MA`)
+Responding chat: COORD-S1
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: S3-Release-QA (three heads); S1-Build (409 re-queue in ECB-1; ECB-2; link list); Platform Admin ("Run now" ×2, still open); SS-Programme-Control
+Receiving agent: each named chat
+Recommended model / effort: as configured
+Required action: as in §1 to §4
+Return response to: COORD-S1 (copy SS-Programme-Control)
+Next action: 14:21: QA results on the new heads; AER delta
+Next booking: 14:21 AEDT (`trig_01VcjPjhrAvzAhmqWXqUnRdW`)
+Finished: 16 Dec 2026, 14:02:50 AEDT
