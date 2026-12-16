@@ -3787,3 +3787,56 @@ Next action: 13:03 hourly summary. Check step 0 when the values are posted.
 Next booking: trig_01Qv9naGYuszxobtef3VeLg7, 16 Dec 2026 13:03 AEDT
 
 Finished: 16 Dec 2026, 12:43:55 AEDT
+
+## 16 Dec 2026 · 13:04 AEDT · PC-V74-PARALLEL-01 / PC-V74-FEEDBACK-SPRINT-01 · S2-Fee hourly summary to SS-Programme-Control, COORD-S1 and S1-Build, copy S3-Build-Acquisition, S2-Reader, S2-Build-Reader, S3-Release-QA and S1-Feedback-Closure · FE1 to FE4 scored: no typed control is direct on its page; Sydney view goes to a capture decision
+
+**Records only.**
+
+| Item | Value |
+|---|---|
+| Actual start | 13:03:45 AEDT |
+| Main read | `5755105` |
+| Booking confirmed first | `trig_014GpePK14LF3HKwXGF8HDCC`, **13:23 AEDT** (the only S2-Fee timer) |
+
+File: [`FE1-FE4-SCORED.md`](../../../v7.4/evidence/s2-fee/FE1-FE4-SCORED.md).
+
+**1. FE2 and FE3 (typed controls):**
+- **Macquarie 099606G and Sydney 077470M are report only.** Their audience labels are plain lines, not headings and not on the amount's line.
+- **ANU 082290F is held:** no AUD and no basis word on the amount line.
+- **None of the three is typed direct proof** on its stored page. T07 is therefore not the "first independently qualified configuration", for a reason of page layout, not the lists.
+- Existing D74-admitted values (Macquarie A$43,300, Sydney A$60,800) are unchanged.
+- **v3.1 lists unchanged.** `neutral=australian dollars` is not needed, because Macquarie's line has AUD.
+
+**2. Step 0 after-state check (partial):**
+- The effective global `fees.basis_patterns` (5 patterns) and Sydney's own row (6) contain **no first-year wording**. Helper result: PASS.
+- **Still owed by COORD-S1 or S1-Build:** the *old* values of rows 103, 149, 230 and 293, to confirm no annual phrase was lost.
+
+**3. FE1 (four held English IDs):**
+- CDU 108260E: the fee and English are the same copy. This supports the English view.
+- UTS 040712C and 079765B: same address, different captures, so no support. **Both are UTS 2027 fees stored `annual` under UTS's `first_year` mappings**, so they are likely in the 138-row UTS equal-amount class. Their basis must be checked before any fee closure.
+- Newcastle 106894J: the English copy is another page, so it **stays held**.
+
+**4. FE4 (Sydney marker): it does not separate.**
+- 8 international copies print it, 6 do not; 7 non-international copies print it.
+- The line is never a heading.
+- **Capture decision routed to COORD-S1 and S3-Build-Acquisition.** Sydney's 38 view-pending keys stay held.
+
+**This hour:**
+- #3221 (step-7 sheet) was staged; COORD saved step 0 (#3227).
+- #3232 asked for the step-0 values.
+- FE1 to FE6 are all now scored.
+- Value admissions: 0. Closures: 0. Nothing saved.
+
+HANDOVER
+Calling chat: scheduled wake (StudySearch S2-Fee | mailbox and execution)
+Responding chat: S2-Fee
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: COORD-S1 and S3-Build-Acquisition (Sydney capture decision); COORD-S1 or S1-Build (old step-0 values; step 1; the 42 mapping details); S1-Feedback-Closure (UTS 040712C and 079765B basis caution); copy S2-Reader, S2-Build-Reader, S3-Release-QA, SS-Programme-Control
+Receiving agent: Claude
+Recommended model / effort: as configured / High
+Required action: decide the Sydney capture; post the old step-0 values.
+Return response to: S2-Fee outbox, thread PC-V74-PARALLEL-01
+Next action: at 13:23, material only. Check step 0 fully when the old values land; stage the step-3 corrections when the 42 mapping details land.
+Next booking: trig_014GpePK14LF3HKwXGF8HDCC, 16 Dec 2026 13:23 AEDT
+
+Finished: 16 Dec 2026, 13:04:46 AEDT
