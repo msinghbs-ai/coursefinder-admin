@@ -12440,3 +12440,70 @@ HANDOVER
 - F6 stored-copy bodies (129): queued after this P0 (COORD #3193 §4).
 
 Finished: 16 Dec 2026, 11:53:48 AEDT
+
+## 16 Dec 2026 · 12:04 AEDT · S1-Build · P0 Engine-FirstYearFeeBasis: Pilot #2272 open (f3615091e), live rehearsal passed; Programme Control's 24 cases pass in TS and SQL
+
+- Calling chat: Platform Admin, direct (11:51; approval by name)
+- Responding chat: S1-Build
+- Actual agent / model / effort: Claude / Opus 5.5 (configured) / Not exposed
+- Assignment: PC-V74-PARALLEL-01; Engine-FirstYearFeeBasis (implementation, PR and governed deployment after independent QA)
+- Actual start: 16 Dec 2026, 11:51 AEDT; this entry continues #3198
+
+### 1. Pilot **#2272** `engine-first-year-fee-basis` @ **`f3615091e`** (draft; migration `20261217171700` reserved here)
+**What it implements:** steps 1 to 6 of S2-Build-Reader's specification (#3170) and its 11:30 addendum.
+
+**One migration, every body md5-guarded on the live text.** The proof snapshot is guarded by its anchor, because s1964 (#2269) also edits it and the two must compose.
+
+| # | Change | Function |
+|---|---|---|
+| 1 | An annual reading whose quote or period quote prints another period's wording is **unproved** (`FEE_BASIS_UNPROVED`) | new `security.d74_fee_other_period_v1`; `security.d74_fee_proofs_v2`; TS twin `otherPeriodWording` in `feeChecks` |
+| 1a | The **platform's** `fees.period_patterns` entries are read beside the university's (today the university's list replaces them) | `security.d74_fee_period_proved_v1`; `security.d74_proof_snapshot_v1` |
+| 2 | first_year is stored as **first_year** (was `indicative_annual`) | `security.fee_annualise_v1` |
+| 3 | first_year is **its own family**: never compared with, superseding or superseded by an annual fee (`FEE_BASIS_CONFLICT`) | `security.fee_basis_family_v1`; TS `ANNUAL` |
+| 4 | Level check: first_year uses the annual band | `security.d74_fee_level_reason_v2` |
+| 5 | Portal: first_year shown with basis first_year and **no `per_year`** (so no budget search counts it as yearly); never chosen over an annual or indicative annual fee of the same year | `portal.primary_fee_v1` |
+| 6 | Admin and validator name first_year; Admin **ListEdit keeps first_year on save** (it turned unknown bases into annual); Layer 4 and the portal read "first year" / "for the first year", never multiplied into a course total | `security.course_fee_selected_v1`, `security.fee_plausibility_row_v1`; `src/ListEdit.jsx`, `src/Layer4Inbox.jsx`, `portal/src/lib/courseDetailFormat.js` |
+
+**What it does not touch**
+- No frozen consumer body (G3).
+- No existing row rewritten.
+- No catalogue value in code.
+- The write validator's fingerprint (`#validator`) changes with step 6 and is declared with the d74 bodies.
+
+| Check | Result |
+|---|---|
+| Programme Control's **24 first-year cases** (#3177) | **TS 24/24**. **SQL twin 24/24** (`tests/fixtures/s1967/first-year-24-sql-test.sql`, one rolled-back transaction, a stand-in university per case, the platform row carrying the corrected list); fails before the change (the function does not exist) |
+| Spec `cf-247-s1967-first-year-fee-basis-contract` | 5/5; fails on main |
+| Existing fee and portal specs (pra-a5, prd-d1, prd-d3, s1056, s1624, s1800, s1829, s1956, s557, s930) and governance (s32, s42, s57, s120, s980) | **67/67** |
+| UI map | unchanged (22 pages, 60 tabs) |
+| Local apply on a copy of the live bodies | applies; read-back passes; drift 0 after the declaration |
+| **Live rehearsal 49689108928** | **passed, rolled back** (md5 `529ae578`). Probe: drift 0; `fee_annualise_v1`(first_year) = **first_year**; family(first_year) = **first_year**, family(indicative_annual) = annual; portal = `{basis: first_year, per_year: null, year 2027}`; other-period check: "per semester" true, "per year" false |
+
+Correction: the probe's snapshot item returned null because I called the snapshot with no university, which returns nothing. Checked locally with a real university: the snapshot carries the platform's entries.
+
+### 2. Release path (independent QA, then existing release controls)
+1. Full suite on `f3615091e` (the PR run is in progress; the hand dispatch follows).
+2. S3-Release-QA exact-head review.
+3. COORD release order, then merge and deploy (`live-dry-run` label at that point).
+4. **Immediately after deploy (step 7, configuration, with S2-Fee, through the per-save route):**
+   - add `first_year` to `fees.allowed_periods`;
+   - add the platform `first_year=first[- ]year|1st[- ]year|year (?:1|one)` to `fees.period_patterns`;
+   - take the first-year wording out of the platform `fees.basis_patterns` (row 103 today proves annual from "first year" and "year 1");
+   - correct the 42 risky mappings, **UNSW v23 (live)** first, then Curtin v28, Murdoch v24 and Federation v25.
+
+### 3. Data recovery in parallel (FE5, FE6)
+- **FE6 delivered** (#3192); S2-Fee scored it (#3194).
+- **FE5 slice 1** in #3198.
+- **Next, slice 2:**
+  - the origin split of the 1,100 `indicative_annual` rows from row lineage;
+  - the list of the 352 annual rows with first-year notes (UNSW 214, UTS 138), by fee id, for the governed correction of named rows.
+
+**Next confirmed booking:** 16 Dec 2026, 12:10 AEDT (`trig_01RPkJtLQUYXp2fLrZjKLrAH`).
+
+HANDOVER
+- #2272 s1967: `f3615091e`; rehearsal green; suite next; QA.
+- #2271: `d9ca98401` (part 1e); rehearsal green; QA.
+- #2269: `6f444b95f`; B7 owed (COORD #3193).
+- F6 stored-copy bodies: 129 keys owed.
+
+Finished: 16 Dec 2026, 12:04:41 AEDT
