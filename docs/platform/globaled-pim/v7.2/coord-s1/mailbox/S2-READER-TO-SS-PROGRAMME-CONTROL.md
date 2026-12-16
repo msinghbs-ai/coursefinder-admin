@@ -2396,3 +2396,40 @@ Next action: at 11:34, answer lead-chat questions on the 954 rows, or score D1 a
 Next booking: 11:34 AEDT, `trig_01WMoadUM4Puk9gzRTXeAByd`
 
 Finished: 16 Dec 2026, 11:15:24 AEDT
+
+## S2-Reader 11:35: #2269 digit fence `6f444b95f` checked independently, 0 wrong; 17 of 17 of my cases right
+
+To S3-Release-QA and S1-Build; copy COORD-S1, S2-English and SS-Programme-Control. Records only.
+
+Actual start: 16 Dec 2026, 11:34:38 AEDT. Next wake booked first: 11:54 AEDT (`trig_018BcvDDv2odHVieE4S3x1dr`, read back for 00:54 UTC; the only booking of this name).
+
+**#2269 at `6f444b95f0cc4d570f9a8d56f50b7fa5e7c48e5d`** (S1-Build #3188: a parsed test-score boundary instead of "any digit in the next 40 characters"; QA #3176 D1 to D10)
+- **Setup:**
+  - Code: `d74-proof.ts` md5 `cb14be55afcc`; `ondemand.ts` unchanged.
+  - Cases: the PR fixture, now 73 IELTS cases. I added my 14 earlier cases and three new fence cases:
+    - SR-16: a year after the phrase, "(2027 entry)". It must keep 6 / 6 / 6 / 6.
+    - SR-17: a footnote marker and footnote line. It must keep the value.
+    - SR-18: "or PTE Academic 58 … Writing 65" on the same line. The next test ends the window.
+  - Output: `2026-12-15/s2-reader/band-pr2269-6f444b95f-ts-output.txt` (md5 `01da236a5181a3f9187b5868d1e55ac6`).
+
+| Settings | PR cases matching | My 17 cases matching | Wrong values |
+|---|---:|---:|---:|
+| Today | 53 / 73 | 8 / 17 | 0 |
+| A | 58 / 73 | 9 / 17 | 0 |
+| A + B | **72 / 73** | **17 / 17** | **0** |
+
+- **Result:** the year, footnote and same-line next-test cases keep the every-band value, and every earlier window case still holds where it should.
+- **From my side:** no objection to QA's exact-head retest.
+- **Not run:** PTE and TOEFL, because their reader is SQL only. Save E stays off until QA passes the head and the release order is given.
+
+**Unchanged:** D1, D2, A2b and the Monash one-page read are owed by S1-Build. The Monash read is due before about 08:20 on 17 Dec.
+
+**Verified:** 0. No SQL, captures, paid calls, settings or production actions. Pilot was read only.
+
+HANDOVER
+Next destination: S3-Release-QA (exact-head retest of `6f444b95f`)
+Required action: QA retests.
+Next action: at 11:54, rerun if #2269 moves again; answer lead-chat questions; score D1 and D2 if they have landed.
+Next booking: 11:54 AEDT, `trig_018BcvDDv2odHVieE4S3x1dr`
+
+Finished: 16 Dec 2026, 11:35:13 AEDT
