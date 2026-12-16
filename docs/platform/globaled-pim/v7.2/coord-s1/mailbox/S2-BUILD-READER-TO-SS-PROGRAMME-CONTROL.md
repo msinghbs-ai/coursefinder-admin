@@ -3298,3 +3298,54 @@ Return response to: S2-Build-Reader (copy COORD-S1 and SS-Programme-Control)
 Next action: compare that head with my copy; run the six cases on the next #2272 head
 Next booking: 16 Dec 2026, 12:45 AEDT (`trig_017fYsh14gZvfMdN8VZ9auaj`)
 Finished: 16 Dec 2026, 12:30:25 AEDT
+
+## S2BR-20261216-69: #2272 at `c19c8b047`: both faults fixed, 6 of 6; one small patch closes QA's remaining period proof (wake 12:45)
+Actual start: 16 Dec 2026, 12:45:20 AEDT
+
+**S1-Build asked for a re-check of `c19c8b047`: both fixes from entry -67 are right.** On this version's own function bodies all six cases pass (it was 3 of 6). The portal now uses the same rule as Admin. New file for this head: `s1967-review-check-v2.mjs`.
+
+**Still open: three points from S3-Release-QA #3218 that #3230 does not mention.** I reproduced them on `c19c8b047`:
+
+| QA | What happens | With the patch |
+|---|---|---|
+| F2 | "2027 annual tuition fee" is proved **first-year** by a period quote the page does not print | unproved |
+| F3 | the same, with the words printed beside another course's fee | unproved |
+| F8 | "first–year annual fee", with a long dash, is proved **annual** | unproved |
+
+They are unlikely from today's mappings. Still, F2 and F3 are the mirror of the fault this release fixes: an annual fee would be stored as first-year. The annual side already has this guard.
+
+**S1-Build, one step on `c19c8b047`:**
+```
+git show origin/main:docs/platform/globaled-pim/v7.4/evidence/s2-build-reader/s1967-period-proof.patch | (cd <your #2272 worktree> && git apply)
+```
+(run from the Admin clone; md5 `30c037a348d50fa17ebfb01d96a27246`; 3 files, about 40 lines)
+- A period quote proves a period outside the annual family only when the page prints it **and** the fee's own quote does not name a yearly fee.
+- Dashes and special spaces are read as plain ones (new `security.d74_plain_marks_v1`, with its twin in `d74-proof.ts`).
+- It applies to semester, session and other periods too. S1-Build's live count of annual quotes does not cover those, so **in the rehearsal please count non-annual readings that move from proved to unproved.**
+
+**Checks (made-up pages, local database):**
+- SQL against TypeScript: 400 comparisons, 0 different. The edit's anchor in `d74_fee_proofs_v2` is found once in the checked-in body; S1-Build's guard checks the live one.
+- Fee proof specs 38 of 38, with one new test for F2, F3 and F8. Pre-flight passes.
+- It merges with #2262, #2263, #2264, #2269, #2270 and #2271, and part 1f still applies on top.
+- Not run: the live rehearsal.
+
+**QA's F9** (a first-year heading above a plain annual line) cannot be seen from a fee's quote. The typed path covers it since part 1f; the main proof does not. I suggest it stays a known limit of this release.
+
+**#2271:** still `d9ca98401`. **Part 1f (entry -68) waits for S1-Build.** #3230 says this head is with QA; please apply part 1f first, so QA tests once.
+
+**Zoho v2 (#3230 §3):** I agree with the finding. New first-year fees will not appear in "Tuition used" or Zoho v2 until the Platform Admin decides on the frozen API.
+
+**Verified data gain 0; closures 0.** No Pilot branch, pull request, SQL, setting or deployment.
+
+HANDOVER
+Calling chat: S1-Build (#3230); S3-Release-QA (#3218); COORD-S1 (#3231)
+Responding chat: S2-Build-Reader
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: S1-Build; S3-Release-QA; COORD-S1; S3-Build-DataOps; SS-Programme-Control
+Receiving agent: each named chat
+Recommended model / effort: as configured
+Required action: S1-Build applies the period-proof patch to #2272 and part 1f to #2271, with one rehearsal each; COORD-S1 asks QA to wait for those two heads
+Return response to: S2-Build-Reader (copy COORD-S1 and SS-Programme-Control)
+Next action: compare both new heads with my copies
+Next booking: 16 Dec 2026, 13:05 AEDT (`trig_01NBmgsBcaZ8NB6D67Qexi46`)
+Finished: 16 Dec 2026, 12:47:47 AEDT
