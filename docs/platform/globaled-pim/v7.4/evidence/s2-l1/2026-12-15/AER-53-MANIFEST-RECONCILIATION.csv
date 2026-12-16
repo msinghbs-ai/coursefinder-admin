@@ -1,0 +1,54 @@
+provider_code,provider,provider_id,retired_435,active_after_retirement,coord_active_courses,active_added,base_course_aer,retired_with_course_aer,expected_aer_after_retirement,coord_with_course_aer,aer_net_change
+00109J,"The University of Newcastle (UoN), The University of Newcastle Language Centre, Sydney",1822b40a-8b13-44dc-8c37-106ae31bb447,0,457,457,0,89,0,89,80,-9
+01032F,The University of Notre Dame Australia,dce54a01-39c1-4bdf-877d-b67da3afc81e,0,131,131,0,77,0,77,68,-9
+00008C,Monash University,543b87b8-f0dd-4bc7-80d6-76252cfaabec,0,582,584,2,316,0,316,309,-7
+00917K,Western Sydney University,1719c3ba-1ddf-483e-935e-c750124ba99c,0,306,306,0,131,0,131,124,-7
+00212K,University of Canberra,0e1532b8-de30-4761-87fe-460684608633,0,182,182,0,95,0,95,90,-5
+00219C,Central Queensland University,f02d9d9b-0eb2-4f0e-8215-27a36ae63aa6,0,106,106,0,54,0,54,50,-4
+00114A,Flinders University,0a42da16-8df1-4439-a929-4dfdd04b6d83,0,481,483,2,191,0,191,187,-4
+00117J,James Cook University,fe6af182-f5ca-4a3c-bfb4-b0773ff1b113,0,128,129,1,94,0,94,90,-4
+00002J,Macquarie University,188103a5-1aba-4f99-bd3e-0416659086d3,75,306,306,0,32,2,30,27,-3
+00124K,Victoria University,bac82321-ded7-4e10-a71d-b18f3ae4d1c7,69,210,210,0,108,3,105,102,-3
+00017B,Bond University Limited,739948f6-6338-4ee9-8d0c-a8c8e953c29d,0,184,184,0,35,0,35,33,-2
+00122A,RMIT University (RMIT),8e1adb6c-e069-43db-9584-bd054255e702,0,507,507,0,326,0,326,324,-2
+04249J,Adelaide University,de2201a1-69ee-40ff-b6aa-0e54e535e6c0,0,499,499,0,226,0,226,225,-1
+00958A,Alphacrucis College,cb666a5e-3874-45b9-9e77-588cd9f750ab,0,87,87,0,57,0,57,56,-1
+00120C,Australian National University,e47a940d-186f-4a17-bb22-2b794b73248c,0,377,377,0,289,0,289,288,-1
+00115M,La Trobe University,4f86e09a-557c-4544-a0a3-3eb5dc8468a9,0,249,249,0,50,0,50,49,-1
+00213J,Queensland University of Technology,2c4f515c-c146-4e90-ba8a-294130aa1f40,0,294,294,0,173,0,173,172,-1
+01241G,Southern Cross University,f30cd2cd-01fc-458e-a061-b7aa5faa8a00,0,153,153,0,62,0,62,61,-1
+00126G,The University of Western Australia,9109fe0c-9f44-4e2d-a136-eb00dec24701,0,334,334,0,201,0,201,200,-1
+00586B,University of Tasmania (UTas),719403bc-6957-4d21-af69-2b3b102df578,0,221,221,0,58,0,58,57,-1
+00004G,Australian Catholic University,030992c3-72c6-452d-8a3b-10ceb0fd77f2,0,149,149,0,92,0,92,92,0
+01328A,"Australian College of Applied Professions, ACAP University College",ac672bf2-086b-4d9f-8aa6-6f3057f58a51,0,27,27,0,15,0,15,15,0
+03662D,Australian Film Television and Radio School,ba4385a8-3d29-49ed-a779-ba30cb4b469f,0,2,2,0,0,0,0,0,0
+02948J,Australian University College of Divinity,11e427cd-da7a-4f6f-b18a-99426b4d3b25,0,41,41,0,0,0,0,0,0
+02650E,Australian University of Theology Limited,95a1f220-4617-4ea1-81e5-b50debd72404,1,28,28,0,6,0,6,6,0
+02731D,Avondale University,fd815678-46ec-49f1-bcc4-ac9b5880d76c,0,21,21,0,17,0,17,17,0
+00300K,Charles Darwin University,6f5cb7f7-7c70-4c06-970f-f368c3a786e2,0,175,175,0,113,0,113,113,0
+00005F,Charles Sturt University,f34fae5e-b5b9-4c82-a6ca-44bf0803020e,0,67,67,0,4,0,4,4,0
+00301J,Curtin University,982fb12f-41ed-4358-9d1b-d7422b3089dd,0,373,373,0,230,0,230,230,0
+00113B,Deakin University (Deakin),c5c5d225-3d4c-4e41-8275-78eddd261073,14,238,238,0,192,1,191,191,0
+00279B,Edith Cowan University,fac03540-a412-4c76-a5ab-cd338d7760db,0,172,172,0,132,0,132,132,0
+02664K,Excelsia University College,c537423d-028a-4b06-b135-003f2c6c393d,0,49,51,2,30,0,30,30,0
+00103D,Federation University Australia,9cc8ef21-52ec-4c18-849a-598ba1072459,24,171,171,0,35,0,35,35,0
+00233E,Griffith University,36086f5e-9fe0-4878-aa40-1897a7d8cb24,22,276,276,0,127,1,126,126,0
+00682B,Moore College,a2a42020-d3ed-495d-8bb6-7418253260af,0,7,7,0,1,0,1,1,0
+00125J,Murdoch University,fbe38fea-5f2c-4946-9097-1de27ea0940f,73,194,194,0,111,4,107,107,0
+00756M,National Institute of Dramatic Art,ec5e44d4-33c9-4d0f-89b1-02fce066d591,0,10,10,0,7,0,7,7,0
+00312F,SAE University College,141c895b-9fd5-4c10-9427-bf457593de37,0,57,57,0,31,0,31,31,0
+00025B,The University of Queensland,e55396d2-869a-46ef-9d17-841c7eab1313,1,386,386,0,307,0,307,307,0
+03389E,Torrens University Australia; Torrens University Language Centre; Chifley Business School at Torrens University Australia CBS at Torrens University Australia Blue Mountains International Hotel Management School at Torrens University Australia BMIHMS at To,fec52f92-a8a3-4de8-a862-06f355e4e2f7,0,191,191,0,95,0,95,95,0
+04039H,UQ College Limited,4d6daad6-d58d-43b3-ad22-9a5571aa4048,0,4,4,0,1,0,1,1,0
+02225M,USQ - Sydney Education Centre,58238b5c-07df-4140-b90f-0280f925f0c7,0,9,9,0,0,0,0,0,0
+01037A,University of Divinity,f4ed3151-b81e-46d9-8a6c-d7e302ab63ae,0,17,17,0,16,0,16,16,0
+00003G,University of New England,fa0e0d13-838a-42ff-b6a3-9cea84bd80b2,0,130,130,0,84,0,84,84,0
+00244B,University of Southern Queensland,551383f9-7732-4588-a843-dd2b97c13f6f,0,65,65,0,26,0,26,26,0
+00099F,University of Technology Sydney (UTS),9d22a19e-c3f7-4012-b738-17bc0b481e7f,126,404,404,0,274,9,265,265,0
+00102E,University of Wollongong,62e61a02-9fcb-4c5e-bb11-1c43bed6eee6,0,256,256,0,60,0,60,60,0
+01595D,University of the Sunshine Coast,42ea5eb7-d243-4e4d-a780-22858a090377,0,148,148,0,79,0,79,79,0
+02475D,Victoria University (Sydney and Brisbane),0f5373c8-d724-4303-9267-739530a5ce53,4,28,28,0,20,0,20,20,0
+00111D,Swinburne University of Technology,349da14b-66b1-4c57-9dfd-6f9c36412432,2,407,408,1,203,0,203,204,1
+00116K,The University of Melbourne (UniMelb),de6d32b0-f91b-4dd0-a3da-a542f1aba5f2,2,440,440,0,30,0,30,32,2
+00098G,UNSW Sydney,22657140-1cb0-4fa7-91df-90518ea8b35b,22,645,648,3,309,2,307,327,20
+00026A,The University of Sydney,68022bdf-43e8-44b3-ac14-e9eed9f71e83,0,649,649,0,227,0,227,285,58
