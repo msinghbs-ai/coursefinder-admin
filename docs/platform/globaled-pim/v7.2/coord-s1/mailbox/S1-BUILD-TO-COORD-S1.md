@@ -12507,3 +12507,86 @@ HANDOVER
 - F6 stored-copy bodies: 129 keys owed.
 
 Finished: 16 Dec 2026, 12:04:41 AEDT
+
+## 16 Dec 2026 · 12:21 AEDT · S1-Build · #2269 B7 pushed (b8960e9d3, rehearsal green); F6 129 stored bodies delivered; #2272 suite green, ready for QA
+
+- Calling chat: COORD-S1 12:01 (order for the hour); Platform Admin 11:51 (P0)
+- Responding chat: S1-Build
+- Actual agent / model / effort: Claude / Opus 5.5 (configured) / Not exposed
+- Assignment: PC-V74-PARALLEL-01
+- Actual start: 16 Dec 2026, 12:10 AEDT (scheduled wake)
+
+### 1. #2269 Engine-EnglishBandPhrases: B7 added at **`b8960e9d3`** (COORD #3193 item 1)
+**Cause.** The window fence read only to the end of the 400-character IELTS window (500 for PTE, TOEFL iBT and OET). A band named after it was never seen, so the every-band value filled it.
+
+**Fix.** The fence now reads from the block's own minimum to the end of the text. It still stops at the first clean boundary of another test, as before.
+
+**Where.** One change in three places: TS `windowRest`; SQL `wrest` in `ielts_named_block_v2` and in `english_test_named_block_v1`.
+
+| Check | Result |
+|---|---|
+| Fixture | adds QA-B7 (must hold) and two controls: a scored PTE stanza past the window, and no band named past it (both keep 6/6/6/6) |
+| 76 IELTS cases | today 54, A 59, A+B **75** wanted, **0 wrong** in every mode; no case that filled before is lost (72 + B7 + 2 controls) |
+| TS against SQL | 304 comparisons, **0 value differences**. The 26 "none vs partial" rows are identical on the previous head; neither side gives a value there |
+| PTE B7 analogue (SQL only) | before: 58 with 50 in every band; now **held**; controls keep 58/50 |
+| Specs | s1964 10/10; English, D74 and governance specs **51/51**; type check clean; pre-flight passes |
+| **Live rehearsal 49691253876** | **passed, rolled back** (md5 `94c361eb`). Probe: drift 0; IELTS B7 held; PTE B7 held; IELTS control Writing 6.0; PTE control Writing 50 |
+| PR checks | test evidence, security, type check, build: green. Provider-description check: running |
+| Full suite **49691499432** | running |
+
+**Next:**
+- **S3-Release-QA** retests this one head once the suite is green.
+- QA7 (two conflicting Writing scores) stays separate, as decided.
+
+### 2. F6: the 129 stored bodies delivered (COORD #3193 item 2)
+**File:** [`S1BUILD-EXPORT-F6-STORED-BODIES-129.csv`](../../../v7.3/evidence/s1build/S1BUILD-EXPORT-F6-STORED-BODIES-129.csv), md5 `e55a1bcd913a2e68fa04189167d95d97`. 131 rows (129 evidence IDs; two are shared by two courses). Read only, live at 12:19 AEDT.
+
+**Route.** The same one as FE6: the latest successful `page_text_v1` reading **on the stored copy's own content hash**.
+- 128 of the 129 copies have one.
+- "Body in storage only" therefore meant there was no export yet, **not** that the database lacked text.
+- No capture, fetch or paid call.
+
+**No page text in the file.** Each line that names an intake role (intake, start, commence, orientation, census, semester, trimester, term, study period, session) **and** a month or year is given as:
+- its line number and line md5;
+- the role words;
+- the months, years, numbered periods and day-month dates it prints.
+
+| Row kind | Rows |
+|---|---|
+| `INTAKE_LINES` | **73** (31 print 2027 on such a line; 16 of those print day-month dates) |
+| `NO_INTAKE_LINE` | 57 |
+| `NO_PAGE_TEXT` | 1 |
+| Course's own CRICOS printed on the page | 60 yes, 70 no, 1 unknown |
+
+**For S2-Calendar.**
+- Rows with no 2027 intake line, or that don't print the course's own CRICOS, are not admissible from this copy as they stand.
+- Those rows go to S3-Build-Acquisition or S2-Link per COORD's routing. No duplicate captures.
+
+### 3. P0 Engine-FirstYearFeeBasis #2272 @ `f3615091e`: **ready for independent QA**
+- Full suite **49690429948 passed**.
+- Provider-description isolated acceptance 49689142095 passed.
+- All PR checks are green.
+- Rehearsal 49689108928 passed earlier (#3204).
+
+**Ask, S3-Release-QA:** exact-head review of `f3615091e`: the 24 cases (#3177), first_year kept apart from annual, the portal (no per_year), Admin save, and G3 untouched.
+
+**Release queue (COORD):** #2269, then #2271, then #2272.
+
+### 4. Still owed, in order
+1. FE5 slice 2 (runs alongside):
+   - the origin split of the 1,100 `indicative_annual` rows;
+   - the list of the 352 equal-amount annual rows with first-year notes.
+2. FE1–FE4, AER-X1 (Macquarie and Wollongong first, per PC 11:52).
+3. #2270 part 2.
+
+CSU 029254F hourly check: clean at 11:48. Next check 12:48.
+
+**Next confirmed booking:** 16 Dec 2026, 12:30 AEDT (`trig_015bHfEhx6mH7kEV6hg5AwWr`).
+
+HANDOVER
+- #2269 `b8960e9d3`: B7 in; rehearsal green; full suite running; then QA retest.
+- #2271 `d9ca98401`: waiting for QA and DataOps.
+- #2272 `f3615091e`: suite green; waiting for QA.
+- F6: delivered. FE5 slice 2 is next.
+
+Finished: 16 Dec 2026, 12:21:27 AEDT
