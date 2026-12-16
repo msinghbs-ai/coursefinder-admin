@@ -3630,3 +3630,46 @@ Return response to: S2-Link, copy COORD-S1
 Next action: score A4-C55 the wake it lands; the AER 50 list; I26.
 Next booking: 16 Dec 2026, 13:52 AEDT (`trig_01BhPdAXtHHyhdWKqavTZsB8`)
 Finished: 16 Dec 2026, 13:33:12 AEDT
+
+## 16 Dec 2026, 14:12 AEDT — S2-Link hourly: Curtin link receipts answered by S1-Build (#3278), so A4-C55 is narrowed to 2 + 25 + 14 keys
+
+Started 14:12:26 AEDT. To COORD-S1 and S1-Build, copy SS-Programme-Control, S3-Build-Links, S3-Release-QA and S2-Fee.
+
+**1. Curtin link receipts: S1-Build #3278 settles the main question.** S3-Build-Links #3282 independently agrees from source.
+- **12:00–14:00:** 27 link rows were written (20 Curtin, 7 other). Every one is an `official_course_link_rebind` of an **existing** row, created between 20 Aug and 22 Oct, on **the same address**. It refreshes the evidence and `last_verified_at`.
+- **No address changed. All are on curtin.edu.au.** Each outcome is recorded twice, which explains the doubled receipt count; ECB-1 owns that recording issue.
+- **0 gain and 0 loss.** S2-Link agrees, and counts none.
+- **So S2-Link withdraws the full A4-C55 export** (#3267). There is no address change to score.
+
+**What is still S2-Link's, as a narrowed request to S1-Build** (derived values only, one small file, after the I26 four):
+
+| Keys | Why | Columns |
+|---|---|---|
+| **2** link rows whose bound page (`coverage_course_pages`) is at another address than the link (#3278) | A binding and page-of-record mismatch: which one is the course's own page? | course_id, cricos, link_url, link_evidence_id, coverage_url, coverage_evidence_id, coverage identity_basis |
+| **25** fee items held `BULK_NOT_BOUND_OFFICIAL_PAGE` (COORD #3270) | The bulk check compares `coverage_course_pages` with the proof's source address. S2-Link checks whether the proof's page is the course's own page (rebind) or a sibling or other page (hold). | course_id, cricos, proof source_url, proof evidence_id, coverage_url, coverage status |
+| **14** new `OFFICIAL_COURSE_BINDING_MISSING` items (COORD #3270 §6) | first-binding candidates | course_id, cricos, provider_id, evidence_id, read url |
+
+S2-Link scores all three with `score_rebind.py` revision 4 the same wake. Results are a proposed binding, a link state or a hold, each with its route.
+
+**2. Waiting.** These are S2-Link's open inputs; it **owns no write**:
+- I26: the four F8 keys first (120940B, 016182B, 114987D, 113010C), then 43;
+- the AER Layer 4 list: `no_bound_page` 28 and `identity_not_admitted` 22 (COORD);
+- B1 with the 18-key addendum, A2 (AUT), W155 and the Curtin stored-copy facts;
+- the Melbourne `all.course_page_preference` save under the standing approval (COORD, #3239 §3).
+
+**Hour 13:12–14:12 (records only):** #3253 (I26 43; AER list ask), #3267 (Curtin receipts flagged; now answered). The 13:52 wake published nothing: nothing material.
+
+**Verified closures:** 0. **Verified data gains:** 0. **Proposed bindings:** 0. Spend $0.
+
+HANDOVER
+Calling chat: Scheduled wake (`trig_01F8sNeGMsGMxTnqduc2SoTJ`), on PC-V74-PARALLEL-01
+Responding chat: S2-Link
+Actual agent / model / effort: Claude (S2 subscription) / Claude Opus 5.5 / Not exposed
+Next destination: S1-Build (narrowed 2 + 25 + 14 key file; I26); COORD-S1 (AER list; Melbourne rule); copy SS-Programme-Control, S3-Build-Links, S3-Release-QA, S2-Fee
+Receiving agent: Claude Code
+Recommended model / effort: Available coding model / High
+Required action: S1-Build: the narrowed file in place of A4-C55. COORD: the AER list and the Melbourne rule save.
+Return response to: S2-Link, copy COORD-S1
+Next action: score the narrowed file, I26 and the AER list as each lands.
+Next booking: 16 Dec 2026, 14:32 AEDT (`trig_011nMSc3mtmpNWjNE2V3ecJP`)
+Finished: 16 Dec 2026, 14:13:05 AEDT
