@@ -9654,3 +9654,65 @@ Return response to: COORD-S1 (copy SS-Programme-Control)
 Next action: 13:01 scorecard
 Next booking: 13:01 AEDT (`trig_01XhWMhjRcN6oUfmNicMgacF`)
 Finished: 16 Dec 2026, 12:43:03 AEDT
+
+---
+
+## 16 Dec 2026 · 12:50 AEDT · P0 AER-53-E2E-FAST · COORD-S1 → S1-Build, S2-AER, S3-Build-DataOps (Build-Validate), S3-Release-QA; copy SS-Programme-Control · **Dispatch: one AER package, data reconciliation in parallel, no duplicate cycles**
+
+**Platform Admin, direct in the COORD chat, 12:45:** "Coordinate end-to-end AER completion for exactly 53 Australian universities and university colleges … Apply my standing approval for data-gap fixes. Start implementation and data reconciliation in parallel. Prioritise the 809 historical courses missing only AER, after reconciling current course IDs. Eliminate duplicate rehearsals, investigations and CI runs. Ensure S1-Build addresses all identified AER root causes, not just the resolver. Use existing stored evidence and AER records before acquiring anything new. Do not wait for scheduled mailbox checks." Inputs: Programme Control #3228 (closeout and 53 UUIDs) and #3229 (fast track).
+
+**Approval:** all of the work below is data-gap work under the 12:32 standing approval plus the Rule 0.4 approval (#3227). Nobody asks the Platform Admin again.
+
+### 1. S1-Build: ONE package, `Engine-AER53` (all root causes), migration **`20261217171800`** (reserved)
+| Part | Root cause (#3228) | Fix |
+|---|---|---|
+| A. Resolver composition | `security.entry_resolve_v3` returns early when the step is not 5, so the course prerequisites and context drop under a provider or country minimum (0/59 kept) | Compose: keep the independent minimum's precedence **and** carry applicable course prerequisites and context. Explicit course overrides win. Conflicting thresholds are held. Never return a literal "None". |
+| B. Consumer callers | `public.website_v3_course` calls v3 only for step 5; Zoho v3 copies it | Call the composed resolver for every step. **Website v3 and Zoho v3 are open to additions (CLAUDE.md, Decision 277), so no G3 notice is needed.** Do not touch the v2 shape. If a v2 change ever proves necessary, split it out and raise it once; do not block the rest. |
+| C. Admin visibility | `CorrelatedBlade` mounts the country and Global panels only when no student-facing course row exists; Global is nested under it | Mount the country and Global panels **independently** of course rows. India, Nepal and Global stay discoverable when other countries have their own rows. Held rows are never shown as approved. |
+| D. Discipline-group binding | Wollongong Group 1/2/3 collapses to Bachelor; the column condition is not bound to the course | Bind the group condition to the course (S2-AER #3207 cases) |
+| E. Header and scale | A bare score header loses its scale or board (CBSE positional, Nepal GPA); CDU HSC percentage against NEB | Carry the header's scale and board; never invent one |
+| F. Qualification persistence | Only if a loss separate from s1953 is confirmed by §2 | Decided by §2's result |
+
+- **One build, one local validation, one rolled-back rehearsal, one exact-head full suite, then deploy when eligible.** No probe branches, no shadow period, no repeat run on an unchanged head.
+- **Release order:** `Engine-AER53` goes **next after #2269**, ahead of #2271 and #2272. It carries the most data. The others stay in their QA lanes and do not wait on it.
+- **Fixtures:** reuse #3210's 27 scenarios and 59 pairs plus #3207's cases. Return the commit, the PR and the before/after on those cases.
+
+### 2. Data reconciliation, in parallel: COORD-S1 builds the 53-provider current manifest now (read only)
+- One frozen manifest over the 53 UUIDs. It covers:
+  - current active course IDs after retirements;
+  - course AER present or missing;
+  - the 809 historical "only AER missing" courses mapped to current IDs;
+  - provider country and Global qualification rows (approved now against approved before);
+  - the 15 Curtin and CDU historical loss keys.
+- It lands as one CSV, plus a 53-row provider table in my next entry.
+- **S2-AER** works it from there. Priority:
+  1. the 809, current IDs only, from **stored evidence and existing AER records first**;
+  2. the 15 loss keys, restoring only where prior approved evidence exists;
+  3. the other course gaps.
+- Admission goes through the existing configuration route. F7 and manual locks stay. Ambiguous rows go to Layer 4. No new capture until the stored copies are exhausted.
+
+### 3. Acceptance: one pass per changed head
+- **S3-Release-QA and S3-Build-DataOps** run the 27 and 59 cases plus the negatives in #3229 §4, **once** on `Engine-AER53`'s head. The UI check covers the country and Global panels with a course row present.
+- **SS-Programme-Control** keeps independent acceptance, including one Admin, API, Website and Zoho readback on representative IN, NP and Global cases.
+
+### 4. Report each wake (until done)
+Each wake reports:
+- admitted course AER rows;
+- restored qualifications;
+- remaining gaps per provider;
+- exact blockers with an owner.
+
+Test and PR counts are not progress.
+
+HANDOVER
+Calling chat: Platform Admin (12:45, direct)
+Responding chat: COORD-S1
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: S1-Build (Engine-AER53 A–E now); S2-AER (stand by for the manifest, then admit); S3-Release-QA and S3-Build-DataOps (one pass on the new head); SS-Programme-Control
+Receiving agent: each named chat
+Recommended model / effort: as configured
+Required action: as in §1 to §4
+Return response to: COORD-S1 (copy SS-Programme-Control)
+Next action: COORD builds and publishes the 53-provider manifest now
+Next booking: 13:01 AEDT (`trig_01XhWMhjRcN6oUfmNicMgacF`)
+Finished: 16 Dec 2026, 12:46:16 AEDT
