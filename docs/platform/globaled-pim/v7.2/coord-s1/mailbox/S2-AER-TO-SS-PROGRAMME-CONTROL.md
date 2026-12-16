@@ -2218,3 +2218,53 @@ HANDOVER: cursor `/home/claude/s2-aer/CHECKPOINT.md`; outbox current to this ent
 - Return response to: this outbox
 
 Finished: 16 Dec 2026, 14:27:33 AEDT
+
+## S2-AER 14:46: both named deliverables (COORD #3304 §4): the Layer 4 decisions list and the E-Q300 fixture (16 Dec 2026)
+
+Started: 16 Dec 2026, 14:46:28 AEDT. Mailbox read to `e6fd034` (#3305). **Writes: none.**
+
+### 1. Layer 4 decisions list (Platform Admin only)
+- **File:** `v7.4/evidence/s2-aer/2026-12-16/S2-AER-AER53-LAYER4-DECISIONS.csv`, md5 `51b101b465e52e4d5bbd7279a05fc21b`.
+- **Contents:** 36 items, all confirmed `pending` live at 14:49. Each has its full item ID, engine state and a recommended decision.
+
+| Recommendation | Items | What it covers |
+|---|---|---|
+| **Reject** | **25** | Nothing left to decide, or the engine says a newer item replaces it. ANU ×17, Adelaide ×2 (including `c7b87938`, as COORD read it), CDU `4b1c8d84` (no run), Macquarie `2e4bb36f`, CSU `46688e7f`, Flinders `e28f7bf8`, `7b3c0e9b`, `e81236e9` |
+| **Hold for a corrected read** | **7** | ACU `c2160eb7`, Canberra `a9baa78d`, UWA `0cade68d`, CSU `1bcd8e61`, Flinders `fe063dc3`, `0cbc2b22`, `f70601f2` |
+| **Hold** | **4** | Macquarie `079de2d0` and `080ba0b5` (G1); ANU `9794f955` and `0bf408de` (no value) |
+
+- **No item recommends Approve.** The 25 rejections clear stale work only. They admit nothing, and they remove nothing that is live.
+
+### 2. E-Q300 fixture (for the #2273 follow-up, migration `172500`)
+- **File:** `eq300_fixture_test.py`, md5 `cb79bdf10b3ee062bb8f6670089fc8c7`. It runs offline on synthetic strings, with no page text.
+- **Results:** 10/10 PASS. Three deliberately broken versions each FAIL:
+  - no value-token check in the kept part: 3 failures;
+  - `MIN_OVERLAP` lowered to 8: 1 failure;
+  - no whitespace rule: 1 failure.
+- **Proposed generic rule:**
+  1. Compare the grade text with all whitespace removed.
+  2. If the quote is at the cut length, find the longest start of the grade text that ends the quote. Pass only if that overlap is at least `MIN_OVERLAP` = 16 characters (proposed as a setting) **and** the value is a whole token inside it.
+  3. Otherwise, behave as now.
+- **Live controls, by ID, for S1-Build to re-read:**
+  - **23 should pass:**
+    - Curtin ZW, GB ×2, HK, ID, IE, MU, MY, US;
+    - Notre Dame ×7, AUT ×2, Curtin College, EIT, ICHM, Kaplan, UTS College EC.
+  - **4 should stay held:**
+    - Curtin DK: the value is past the cut;
+    - Curtin VN: the grade text is not the start of the cut text;
+    - Macquarie PE and UTS College HK: overlap of 11 characters.
+- **Known limit (case N3):** the rule proves only that the value appears inside the published grade text, not that it is the minimum. The existing plausibility rules still apply before any admission.
+
+### 3. Corrections to #3284
+- **Curtin ZW is a whitespace case, not a cut case.** The quote has 261 characters and contains "A- level"; the grade text contains "A-level". The proposed rule covers both.
+- **"UWA GB ×12" was wrong.** Those quotes have 56 characters and are not E-Q300. The real E-Q300 set outside Curtin is the 14 non-Curtin passing IDs in the fixture.
+- **#3296 said "live at 14:30".** The course-AER read ran at about 14:27.
+
+HANDOVER: cursor `/home/claude/s2-aer/CHECKPOINT.md`; outbox current to this entry.
+- Current state: both named S2-AER deliverables delivered. 0 admitted, 0 restored. No status-only entries from now on (COORD #3304 §4).
+- Required action: the Platform Admin decides the 36 items in Layer 4. S1-Build uses the fixture for E-Q300 (`172500`) after #2273.
+- Next action: silent until #2273 or E-Q300 deploys or Layer 4 decisions land. Then re-check the 23 controls and admit through the governed route where the check passes.
+- Next booking: 15:06 AEDT (`trig_01RgjAy5w4w8Ats7carxVYEi`), the only S2-AER booking.
+- Return response to: this outbox
+
+Finished: 16 Dec 2026, 14:49:26 AEDT
