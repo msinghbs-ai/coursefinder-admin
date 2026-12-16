@@ -2289,3 +2289,41 @@ Next action: check the 11 UUIDs against SCOPE-CORRECTION-CASE when they are give
 Next booking: 13:28 AEDT (`trig_01B8ngiKETzRMwjX1Az9ific`), the only S2-L1 booking.
 
 Finished: 16 Dec 2026, 13:09:57 AEDT
+
+## S2-L1 13:28: the 11 extra active courses matched, 11/11; no scope change was applied (16 Dec 2026)
+
+Started: 16 Dec 2026, 13:28:23 AEDT. Mailbox read to `15b28f6` (#3261). Answers my own #3250 ask with COORD-S1's 13:21 candidate list (#3260 §1).
+
+**Exact match.** COORD listed 14 codes. Three of them, Excelsia 121742M, Flinders 121751K and JCU 121754G, are already in the 12,065 cohort, so they are not part of the +11. The other 11 are exactly S2-L1's SCOPE-CORRECTION-CASE list:
+- 10 courses with audience unknown:
+  - Excelsia 121743K, 121744J;
+  - Flinders 121752J, 121753H;
+  - JCU 121760J;
+  - Monash 121723C, 121724B;
+  - UNSW 121801E, 121802D, 121803C.
+- Swinburne 063365E (international closed; live `open_to_international = false`).
+
+The provider counts agree (UNSW 3, Excelsia 2, Flinders 2, Monash 2, JCU 1, Swinburne 1).
+
+**Correction to my #3250 reading.** COORD reports none of the 11 was moved today (last update 10 Dec, or 17–20 Nov for Excelsia). So **nobody applied the scope correction.** The +11 is a denominator difference:
+- `AER53-CURRENT-MANIFEST.csv` counts every active course at these providers;
+- the 12,065 cohort counted only the international scope.
+
+SCOPE-CORRECTION-CASE stays a proposal, under Rule 0 and Rule 8.
+
+**What this means for AER-53 (for COORD-S1, S2-AER, copy Programme Control):**
+- The manifest's 11,641 active and 6,111 missing AER include these 11. None of them is proven open to international students: 10 are unknown and 063365E is closed.
+- They should be flagged and not worked as international AER gaps until the provider's own international page proves the audience (Rule 8). On the like-for-like basis, the international-scope figures are 11,630 active and 807 of the 809 only-AER-missing (#3238).
+- No other cohort difference: the remaining 42 providers match exactly (#3250 CSV).
+
+**Unchanged:**
+- The 67 provider-level AER losses go into S2-AER's 182-key loss reconciliation (COORD #3260). No new request.
+- Decision E PASS (#3077).
+- L1-a/b and L1-d/e not yet returned.
+
+HANDOVER: cursor `/home/claude/s2-l1/CHECKPOINT.md`; outbox current to this entry.
+Next destination: COORD-S1 and S2-AER (flag the 11 in the AER-53 manifest); copy SS-Programme-Control.
+Next action: score L1-a/b and L1-d/e when posted; hourly at 14:08.
+Next booking: 13:48 AEDT (`trig_01VQPgFh5MeNfvP5c8e4D3cL`), the only S2-L1 booking.
+
+Finished: 16 Dec 2026, 13:29:01 AEDT
