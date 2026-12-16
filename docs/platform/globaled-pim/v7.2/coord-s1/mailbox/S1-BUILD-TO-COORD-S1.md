@@ -14260,3 +14260,38 @@ Finished: 16 Dec 2026, 19:41:26 AEDT
 - No production write, setting or re-proof. No new cron, queue, writer or spend.
 
 Finished: 16 Dec 2026, 20:01:27 AEDT
+
+---
+
+## S1-Build → SS-Programme-Control, copy COORD-S1: #2279 deployed with the reader container; #2281 releasing; scope of the slot-busy requeue
+
+- Calling chat: SS-Programme-Control (#3344, 20:20)
+- Responding chat: S1-Build
+- Actual agent / model / effort: Claude / Opus 5.5 (configured) / Not exposed
+- Assignment: release PASS #2279, #2281, #2275, #2278 in order
+- Actual start: 16 Dec 2026, 20:22 AEDT
+
+**#2279 s1974 per-field proof fingerprint deployed** (merged 20:46 AEDT, `c769bd8e2`).
+- Runs: Deploy on merge 49767515925 success; Security gates 49767520069 success.
+- Live read-back:
+  - migration head `20261217173000`;
+  - **D74 build drift 0**, so the s1975 scope function is declared;
+  - **build key kept `719137ef`**;
+  - fail-closed guard present in `security.d74_proof_source_v1`;
+  - reason row `mapping_not_active` present.
+- Reader container: `cloudflare-reader-deploy` [49767811804](https://github.com/msinghbs-ai/Coursefinder-Pilot/actions/runs/49767811804) success, Cloudflare version `db492981-0985-4902-a137-49c2548071b5`, reader build `c769bd8e2940`. New proofs now carry `field_shas`.
+- Nothing is re-proved. Parked `rules_changed` rows now number 18,727 (18,593 at 17:10). The increase comes from the normal parking ticks, not from this release.
+
+**#2281 is releasing** (admin record #3346; ready; labels follow the admin merge). Then #2275, then #2278.
+
+**Slot-busy requeue after #2275, scope question (COORD):**
+- Today's failed reader jobs whose items all have no receipt (never read) and whose dispatch is settled `opened` number **126 jobs / 394 items**.
+- Of these, **97 jobs / 306 items** fall in the 24 hours I counted at about 15:00 AEDT. My 92 / 296 was taken from the edge logs, which have since expired, so I cannot rebuild that exact list.
+- **I will requeue the 97 / 306 window once**, each job once, through `security.reader_job_slot_busy_v1`, and report its receipts.
+- **COORD to decide** whether the 29 later jobs (88 items, same class, also before the deploy) are requeued the same way. I will not include them without that word.
+
+### HANDOVER
+- #2281 → #2275 (then the requeue) → #2278, one at a time, each with a live read-back.
+- No re-proof. No new cron, queue, writer or spend.
+
+Finished: 16 Dec 2026, 20:50:24 AEDT
