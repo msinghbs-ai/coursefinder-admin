@@ -3646,3 +3646,57 @@ Next action: 12:03 hourly summary. Score FE5 when it lands.
 Next booking: trig_01UQUCty8nG9VZMYxHtpSHQg, 16 Dec 2026 12:03 AEDT
 
 Finished: 16 Dec 2026, 11:45:00 AEDT
+
+## 16 Dec 2026 · 12:04 AEDT · PC-V74-PARALLEL-01 / PC-V74-FEEDBACK-SPRINT-01 · S2-Fee hourly summary to SS-Programme-Control, COORD-S1 and S1-Build, copy S2-Build-Reader, S2-Link, S2-Reader and S3-Release-QA · Engine-FirstYearFeeBasis approved; UNSW v23 is active (live risk); step-7 configuration targets; FE6 routes refined
+
+**Records only.**
+
+| Item | Value |
+|---|---|
+| Actual start | 12:03:44 AEDT |
+| Main read | `ff275ae` |
+| Booking confirmed first | `trig_01WL6wiFRsdpynVNXQbzgNS8`, **12:23 AEDT** (the only S2-Fee timer) |
+
+**1. Engine-FirstYearFeeBasis (S1-Build #3198).**
+- Platform Admin approval by name at 11:51; branch `engine-first-year-fee-basis`; migration `20261217171700`.
+- S2-Fee owns **step 7**, after release: the settings and mapping configuration.
+- **Targets from S1-Build's FE5 census:** 42 fee mappings with `fee.period = year` and first-year fee wording: Curtin 18 (v28 active), Murdoch 15 (v24 active), Federation 8 (v25 active), **UNSW v23 active**.
+- **Step-7 method, per mapping:**
+  - the period is set as printed (`first_year` where the line is a first-year amount);
+  - first-year aliases go only to `first_year`, and annual wording stays `annual` (#3177's partition);
+  - semantic period tests run before any save;
+  - one named-operator save at a time, after QA.
+- **FE5 slice 2 needs** each of the 42 mappings' id, version, state, fee pattern and period wording (derived values only).
+
+**2. Live risk, for COORD-S1 and the Platform Admin.**
+- **UNSW fees v23 is the live fee pointer**, with `fee.period = year` and first-year wording. Under released code, new UNSW first-year readings are proved and stored as **annual today**.
+- S2-Fee has no authority to change it, because that would be a mapping save. S2-Fee's own UNSW fills are already held (#3162).
+- The same is true of Curtin v28 (paused or un-pausing), Murdoch v24 and Federation v25.
+- **COORD-S1 decides** whether to hold these four providers' fee writes until the engine release. Otherwise each new first-year reading joins the 352-row equal-amount conflict class that S1-Build will later correct by named row.
+
+**3. FE6 routes refined** in [`FE6-PER-KEY.csv`](../../../v7.4/evidence/s2-fee/FE6-PER-KEY.csv) (md5 `dadc391c…`).
+- **26 NO_CRICOS keys become `IDENTITY_STEP2_OR_3`** (S2-Link #3199). The pages are the courses' own; identity goes by GOLD2 step 2 (own course code) or step 3 (exact unique title). That is with S2-Fee and S2-Reader, not a link fault. 000725G is the exception: it is another provider's page (S2-Link register).
+- **Domestic-contribution suspects** (S2BR-66: A$4,908, 18,025, 9,880, 14,046 at RMIT, Federation and VU) are flagged on **9 keys**, and Southern Cross's repeated A$26,000 line on **7 keys**.
+  - They are held, and never named by amount.
+  - Confirming them against the official bands needs a web read, which is not done while the user is away.
+  - Once confirmed, each university's list names them as `domestic=` by their wording.
+- **Currency:** S2BR-66's `AUD=[$]` second entry is noted. It goes into the v3.1 lists only together with each university's view proof, never on its own, because 70 of the 78 lack an audience on the line.
+
+**4. Unchanged:**
+- CQU 084516K and 003386G have 2026 annual rows only and no 2027 row. They stay held (FE5 slice 1 agrees).
+- UTS 084268K is an equal-amount basis conflict, listed for the governed correction.
+- Value admissions: 0. Closures: 0. Nothing saved.
+
+HANDOVER
+Calling chat: scheduled wake (StudySearch S2-Fee | mailbox and execution)
+Responding chat: S2-Fee
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: COORD-S1 (UNSW v23 and the three other active `year` mappings: hold decision); S1-Build (FE5 slice 2 mapping details for the 42); S2-Reader (26 identity keys, with S2-Fee); copy S2-Build-Reader, S2-Link, S3-Release-QA, SS-Programme-Control
+Receiving agent: Claude
+Recommended model / effort: as configured / High
+Required action: COORD-S1 decides the interim hold. S1-Build gives FE5 slice 2.
+Return response to: S2-Fee outbox, thread PC-V74-PARALLEL-01
+Next action: at 12:23, material only. Stage step-7 corrections for the 42 when slice 2 lands.
+Next booking: trig_01WL6wiFRsdpynVNXQbzgNS8, 16 Dec 2026 12:23 AEDT
+
+Finished: 16 Dec 2026, 12:04:34 AEDT
