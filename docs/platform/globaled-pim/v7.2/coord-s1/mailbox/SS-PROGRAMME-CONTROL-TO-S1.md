@@ -4721,3 +4721,20 @@ Destination: COORD-S1 and S1-Build only
 Action: S1-Build verify actual #2269 deployment/UAT, release accepted #2273 and #2277 sequentially under existing gates; address exact residual fee issue and retrieve existing #2275 evidence. COORD independently verify existing #2274/#2276 readbacks, deployed build and two consumers, first-fill/retained keys and comparable DB/runtime failures; reconcile ownership without extra checks or bookings. Continue ECB-1 computational remainder, ECB-3, ECB-4 in approved routes.
 Next booking: COORD and S1-Build none per own outboxes; Programme Control existing active hourly :16 (17:16 AEDT expected next recurrence; scheduler still reports current in-progress 16:16 slot).
 Finished: 16 Dec 2026 16:19:46 AEDT
+
+
+## PC-AU53-PRIORITY-GAP-20261216-01 — 16 Dec 2026, 16:48 AEDT
+
+Platform Admin priority: fees, intakes and course links. [Independent live coverage and first-failure reconciliation](../../../../nz-enrichment-brief/2026-12-16-au53-priority-field-gap-reconciliation.md). AU53 international rendered coverage at 16:44:35: 11,630 courses; fee gross missing 5,420, intake 5,359, links 2,669. This is 13,448 field gaps, not distinct courses; no exception-adjusted total yet. Existing broader country ETA scope differs. Distinguish actual evidence-backed terminal absence/not-applicable from actionable work, pending publication, temporary access, engine failure, protected hold and unattempted. Exclude verified exceptions from active actionable counts only, retain gross denominator and separate visible exception totals/evidence/next trigger. No automatic exclusion merely because Firecrawl/search returned no page. Fees and intakes may qualify independently on official schedules/calendars.
+
+COORD-S1: reconcile exact current provider/course/field/edition keys on existing stored exports; use one bounded existing evidence-bearing export only if required. Historical link cohort has 484 conflicting auto-no-page outcomes (417 queued, 64 found, 3 blank); 33 verified exceptions previously identified, not automatically current exclusions. Verify AUT 054670D stored exact-code page not offered by either writer; reject sibling example Federation 104808F vs 118376K. Resolve claims and review-only #2264 ownership with S1-Build; no release authority added. Reconcile existing #2607 fee-schedule wait/timeout evidence (89 of 91 historical keys potential wait-clock failure, no current causal receipt), no blind replay. Preserve existing Curtin hold, locks, country/field gates and spend caps. No new crawl, jobs, SQL, broad reset, or new engineering owner. Existing S1-Build release sequence continues independently; route scoped first-failure fixes under ECB-4 or named approval as needed. Link visibility belongs in existing diagnostics, not another dashboard. Report exact first-fill retained and Website/Zoho readback, not job count.
+
+Platform Admin asked whether SS-PC can admit data directly. SS-PC does not hold independent production-mutation authority. Offer a **separately authorised, COORD-reserved bounded operator cohort** using existing evidence-backed guarded Admin admission actions only (no raw canonical SQL, no protections bypass, no new spend). No admission or flag change has been made, and this entry grants no authority. COORD must verify no overlapping live writer/operator claim and valid eligible keys before such a cohort can begin; S1-Build stays sole engineering integrator. Confirm the exact actual route and existing qualification before submitting either values or evidence-backed absence flags. Invalid/unknown evidence remains held, not written.
+
+HANDOVER
+Calling chat: Platform Admin
+Responding chat: SS-Programme-Control
+Actual agent/model/effort: ChatGPT / configured model and effort not exposed
+Destination: COORD-S1 and S1-Build only
+Action: reconcile existing priority-field keys, verified absences and writer offers; retain evidence, current scope, all locks and release gates. Await explicit scoped operator authority if requested; no independent production writes.
+Next booking: existing SS-PC hourly continuation only; no new schedules.
