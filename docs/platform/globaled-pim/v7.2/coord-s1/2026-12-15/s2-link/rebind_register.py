@@ -11,7 +11,17 @@ for r in csv.DictReader(open(B+'v7.2/coord-s1/2026-12-15/s2-link/S2-LINK-SUSPECT
     src.append(('S2-Link suspect (S2-Reader pack)',r['course_uuid'],r['cricos'],r['university'],r['active_link'],r['flag']))
 # S2-Link suspect pass 2 (16 Dec): structural failures of active links found by the score_link_receipts.py calibration replay
 for r in csv.DictReader(open(B+'v7.2/coord-s1/2026-12-15/s2-link/S2-LINK-SUSPECT-ACTIVE-LINKS-2.csv')):
-    if r['class_']=='HOST_REVIEW': continue
+    if r['class_']=='HOST_REVIEW':
+        # COORD-S1 #3193 (16 Dec 11:41) host decision on S2-Link #3190: adelaideuni.edu.au, monash.edu.au and usc.edu.au are the
+        # universities' own hosts; unswcollege.edu.au is another provider. A host confirmation is not a binding (GOLD2 still applies).
+        h=re.sub(r'^https?://','',r['current_link']).split('/')[0].lower().removeprefix('www.')
+        if h.endswith('unswcollege.edu.au'): k='OTHER_PROVIDER_PAGE'
+        elif any(h==d or h.endswith('.'+d) for d in ('adelaideuni.edu.au','monash.edu.au','usc.edu.au')):
+            k=('NON_COURSE_PAGE' if re.search(r'study-abroad|/exchange|/international/?$',r['current_link']) else
+               'EARLIER_EDITION' if 'FAIL_HANDBOOK_HOST' in r['verdict'] else 'CONFIRMED_OWN_HOST')
+        else: continue
+        src.append(('S2-Link suspect pass 2, host decided by COORD #3193',r['course_uuid'],r['cricos'],r['university'],r['current_link'],k))
+        continue
     src.append(('S2-Link suspect pass 2 (calibration replay)',r['course_uuid'],r['cricos'],r['university'],r['current_link'],r['class_']))
 # S2-Link shared-link census (16 Dec): a different award bound to another course's page (double degree on a single-degree page,
 # associate degree on a bachelor page); GOLD2 holds only if that page prints this course's own CRICOS (gate NEG-3)
@@ -67,6 +77,10 @@ for fn,label in [('S2-CALENDAR-BATCH3-MELBOURNE-RECONCILED.csv','S2-Calendar Mel
 # single keys routed in mailbox entries (no file): S2-Calendar 13:07 and 18:26, Griffith link bound to the domestic view
 for cid,c,uni,url in [('3a1aec4c-465a-40a5-9acb-eb9881286d5f','049312B','Griffith University','https://www.griffith.edu.au/study/degrees/bachelor-of-forensic-science-1264?location=dom')]:
     src.append(('S2-Calendar mailbox 13:07/18:26 (domestic-view link)',cid,c,uni,url,'NON_INTERNATIONAL_LINK'))
+# COORD #3193 / S2-Calendar #3195 (16 Dec 11:4x): UniSC 061061D's bound page prints "CRICOS code N/A" (online program SC713):
+# the read page is another variant, not the international page for this CRICOS
+src.append(('COORD #3193 F6 read (CRICOS N/A on the bound page)','fc64390f-6f1e-4878-9574-4dfd23010443','061061D','University of the Sunshine Coast',
+            'https://www.unisc.edu.au/study/courses-and-programs/postgraduate-degrees/master-of-health-promotion','VARIANT_PAGE'))
 # S2-Reader English feedback 38 (20:14): routed as 'no active course link', but the 15 Dec worklist shows an active 2027 handbook link
 for r in csv.DictReader(open(B+'v7.2/coord-s1/2026-12-15/s2-reader/S2-READER-ENGLISH-FEEDBACK-38.csv',encoding='utf-8-sig')):
     if r['cricos_code']=='058839G': src.append(('S2-Reader English feedback 38 (FB-11D.C25-01)','11360d6b-811b-4159-bfaa-2febf782576e','058839G','The University of Melbourne (UniMelb)','https://handbook.unimelb.edu.au/2027/courses/b-envs','HANDBOOK_NO_VIEW'))
@@ -86,6 +100,8 @@ for x in by.values():
     elif 'Curtin' in x['university']: cls,own='EXCLUDED_CURTIN_PAUSED','held'
     elif fl & {'NON_COURSE_PAGE','LEGACY_FINDER'}: cls,own=sorted(fl & {'NON_COURSE_PAGE','LEGACY_FINDER'})[0],'S2-Link; Platform Admin remediation decision'
     elif 'NOT_OWN_HOST' in fl: cls,own='NOT_OWN_HOST','S2-Link; the bound address is not the provider own host'
+    elif 'OTHER_PROVIDER_PAGE' in fl: cls,own='OTHER_PROVIDER_PAGE','S2-Link hold: bound to another provider\'s page (COORD #3193); needs a stored own course page'
+    elif 'CONFIRMED_OWN_HOST' in fl: cls,own='CONFIRMED_OWN_HOST','S2-Link: own host confirmed (COORD #3193); edition and identity by stored copy (B1-style facts)'
     elif 'COPY_NOT_BOUND_LINK' in fl: cls,own='COPY_NOT_BOUND_LINK','S3-Build-Acquisition (copy read is not the bound link); S2-Link confirms the binding'
     elif 'NON_INTERNATIONAL_LINK' in fl: cls,own='NON_INTERNATIONAL_LINK','S2-Link; the bound address selects the domestic view'
     elif 'VARIANT_PAGE' in fl: cls,own='VARIANT_PAGE','S2-Link; the read page is another variant (e.g. a double degree)'

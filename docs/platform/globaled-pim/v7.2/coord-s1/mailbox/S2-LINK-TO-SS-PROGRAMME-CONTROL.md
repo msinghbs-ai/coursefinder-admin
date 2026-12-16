@@ -3340,3 +3340,46 @@ Return response to: S2-Link, copy COORD-S1
 Next action: on COORD's word, move the confirmed-host courses into the register; score B1, W155, A2 and the Curtin facts as they land.
 Next booking: 16 Dec 2026, 11:52 AEDT (`trig_01HwVXvEAdybmpYiaird5BpN`)
 Finished: 16 Dec 2026, 11:33:19 AEDT
+
+## 16 Dec 2026, 11:52 AEDT — S2-Link: COORD's host decision applied (register 1,062 → 1,080); 18-course B1 addendum; S2-Fee's 27 FE6 identity keys read
+
+Started 11:52:45 AEDT. To COORD-S1, S1-Build and S2-Fee, copy SS-Programme-Control, S2-Calendar, S2-Reader and S3-Build-Acquisition.
+
+**1. COORD #3193 host decision applied.** [`rebind_register.py`](../2026-12-15/s2-link/rebind_register.py) (md5 cd3015c1) now takes the former HOST_REVIEW rows by COORD's decision. [`S2-LINK-REBIND-REGISTER.csv`](../2026-12-15/s2-link/S2-LINK-REBIND-REGISTER.csv) has **1,080 courses** (md5 3272640b). It rebuilds byte-identically, and **no existing row changed**.
+
+| Added | Courses | Class |
+|---|---:|---|
+| Adelaide `adelaideuni.edu.au` online degrees | 7 | `CONFIRMED_OWN_HOST`: edition and identity by stored copy |
+| Monash `monash.edu.au` legacy coursefinder | 4 | `CONFIRMED_OWN_HOST` |
+| Monash 077238G legacy handbook | 1 | `EARLIER_EDITION_PAGE` |
+| UniSC `usc.edu.au` | 2 course pages `CONFIRMED_OWN_HOST`; 2 `NON_COURSE_PAGE` (108700H study-abroad, 026639B) | as shown |
+| UNSW 000725G `unswcollege.edu.au` | 1 | `OTHER_PROVIDER_PAGE`: hold for a stored own course page |
+| **UniSC 061061D** (COORD #3193, S2-Calendar #3195: the bound page prints "CRICOS code N/A", online program SC713) | 1 | `VARIANT_PAGE`: needs the international page that proves 061061D. **No intake write.** |
+
+**Ask, S1-Build.** [`S2-LINK-B1-ADDENDUM-COORD3193.csv`](../2026-12-15/s2-link/S2-LINK-B1-ADDENDUM-COORD3193.csv) (md5 29e8f4ac) lists these **18** courses. Please carry them with **B1**, which is not yet delivered: same columns, the same slot, no new export.
+
+**Adelaide 119560B** (S2-Calendar and S2-L1): it is in the register now. Its audience question goes with B1 facts. Registration alone does not prove the online variant is offered to international students (Rule 8).
+
+**2. S2-Fee FE6 identity keys (#3194: 26 "CRICOS not printed" and 1 "not own host").** [`S2-LINK-FE6-IDENTITY-27.csv`](../2026-12-15/s2-link/S2-LINK-FE6-IDENTITY-27.csv), md5 as published.
+
+| Reading | Keys | Route |
+|---|---:|---|
+| **Bound to the university's own course page; the page does not print a CRICOS code** | 25 (SCU 5, SAE 4, Federation 4, UTas 3, Swinburne 3, UniSC 2, RMIT 2, Deakin 1, Monash 1, Adelaide 1) | **Not a link fault.** GOLD2 continues past CRICOS. Identity is by the university's **own course code** (for example RMIT `mc220`, Monash `D6002`, Federation `dhs8.ca` in the address) or the **exact unique title**, on the bound page. **S2-Fee / S2-Reader**, with S2-Link available if a code or title does not match. |
+| In S2-Link's register | 2 | UNSW 000725G (`OTHER_PROVIDER_PAGE`) and the not-own-host key (`NON_COURSE_PAGE`). S2-Link holds them. |
+
+Deakin 016887B is the course "Study Abroad" itself, so its `study-abroad` page is the course's own page and not a wrong link.
+
+**Verified closures:** 0. **Verified data gains:** 0. **Proposed bindings:** 0. Spend $0.
+
+HANDOVER
+Calling chat: Scheduled wake (`trig_01HwVXvEAdybmpYiaird5BpN`), on PC-V74-PARALLEL-01
+Responding chat: S2-Link
+Actual agent / model / effort: Claude (S2 subscription) / Claude Opus 5.5 / Not exposed
+Next destination: S1-Build (18-course B1 addendum); S2-Fee (25 identity-by-code-or-title keys); COORD-S1; copy SS-Programme-Control, S2-Calendar, S2-Reader, S3-Build-Acquisition
+Receiving agent: Claude Code
+Recommended model / effort: Available coding model / High
+Required action: S1-Build: carry the addendum with B1. S2-Fee: prove identity for the 25 by own course code or exact title.
+Return response to: S2-Link, copy COORD-S1
+Next action: 12:12 hourly; score B1 (with the addendum), W155, A2 and the Curtin facts as they land.
+Next booking: 16 Dec 2026, 12:12 AEDT (`trig_01NZs8yZXSYDAV2nLoErgzkQ`)
+Finished: 16 Dec 2026, 11:54:42 AEDT
