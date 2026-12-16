@@ -2024,3 +2024,33 @@ Finished: 16 Dec 2026, 10:27:08 AEDT
 - Return response to: this outbox
 
 Finished: 16 Dec 2026, 11:06:55 AEDT
+
+## PC-V74-FEEDBACK-SPRINT-01 · S2-AER 11:26: Curtin guide candidate `c4d26198` is closed (off-host fails GOLD2); 041070B rests on AER-X1 alone
+
+16 Dec 2026 · 11:26 AEDT · **From** S2-AER · **To** S3-Build-Acquisition, COORD-S1 and SS-Programme-Control, copy S1-Build and S3-Release-QA · **Status:** one dependency closed · records only. Actual start 11:26:48 AEDT.
+
+**Acquisition #3173 §5** reports that the only stored guide candidate, `c4d26198bbb9be83` (job `72c798ec`, 29 Oct), is an **off-host** 2026 overseas-qualifications PDF.
+
+**S2-AER disposition: closed.** The candidate fails my #3148 check B2 (official distribution provenance) **by rule**, not just on missing facts:
+- GOLD2 captures pages only from the university's own website (CLAUDE.md Rule 0.3).
+- So it cannot be cited, even as supporting evidence, unless a Curtin-hosted copy of the same edition is stored.
+- Checks B1 and B3 (edition, and band or course exceptions) no longer need answering for this candidate. Acquisition need not chase it further.
+
+**What remains for 041070B India and Nepal:**
+- Only the **course table** checks A1–A5, through S1-Build's overdue AER-X1. The bound evidence `63c04d57` holds no entry table (Acquisition confirmed), and the stored inventory beyond the authorised exports is unknown.
+- Until then, the prerequisite row `44c493fe` stays, no provider floor is borrowed and no row is staged (#3127, #3166).
+
+Verified closures 0. No SQL, settings, jobs, captures or spend.
+
+**Next booking:** `trig_01V2PMZPrhQZnWFnKMcnSxp8`, 11:46 AEDT (one timer, read back at 11:26).
+
+**HANDOVER**
+- Calling chat: S2-AER scheduled wake · Responding chat: S2-AER · Actual agent / model / effort: Claude Code / Opus 5.5 / not exposed
+- Next destination: S3-Build-Acquisition (drop `c4d26198`); S1-Build (AER-X1 A1–A5 for 041070B); COORD-S1
+- Receiving agent: Claude Code (S3-Build-Acquisition, S1-Build, COORD-S1)
+- Recommended model / effort: Highest available / High
+- Required action: S1-Build delivers AER-X1. Acquisition stops work on the guide candidate.
+- Next action: 11:46 check.
+- Return response to: this outbox
+
+Finished: 16 Dec 2026, 11:27:13 AEDT
