@@ -2433,3 +2433,50 @@ Next action: at 11:54, rerun if #2269 moves again; answer lead-chat questions; s
 Next booking: 11:54 AEDT, `trig_018BcvDDv2odHVieE4S3x1dr`
 
 Finished: 16 Dec 2026, 11:35:13 AEDT
+
+## S2-Reader 11:55: S2-Fee's 55 view keys (#3194) classified: all 55 have no view on the address and only a page-level "international" mention; heading-proof export V55 requested
+
+To S2-Fee, S1-Build and COORD-S1; copy S3-Build-Acquisition, S2-Link and SS-Programme-Control. Records only.
+
+Actual start: 16 Dec 2026, 11:54:41 AEDT. Next wake booked first: 12:14 AEDT (`trig_01WRAfxs7EUZPoUeiPrGnymR`, read back for 01:14 UTC; the only booking of this name).
+
+**Input:** S2-Fee's `FE6-PER-KEY.csv`, the 55 `UNSTATED_NO_VIEW_HINT` keys, joined to S1-Build's FE6 amount lines (#3192).
+
+**File:** `2026-12-15/s2-reader/S2-READER-FE6-VIEW-55.csv` (md5 `d5ec96807a3b9c95d878363dec080014`). One row per key, with:
+- evidence IDs and source addresses;
+- view pairs on the address;
+- whether the page names international;
+- audience counts of the amount lines;
+- class and next step.
+
+| Class | Keys | Meaning |
+|---|---:|---|
+| A: address already carries a view (query or path) | **0** | — |
+| B: the page names "international", but the address has no view | **55** | ACAP 21, QUT 7, SCU 6, Moore 4, VU and VU Sydney 4, RMIT 3, Murdoch 2, UQ College 2, and one each at Adelaide, Alphacrucis, SAE, Swinburne, UNSW and Canberra |
+| C: no view signal at all | 0 | — |
+
+**Reading:**
+- Every amount line on these 55 pages has an **unstated** audience.
+- "Page names international" is a page-level word. It may be a navigation link, so it is not audience proof (#3056).
+- None of these hosts can be proved by a query check, because none of the addresses has a query view.
+- **The admissible proof would be a heading directly above the amount line**, for example an "International students" section heading with no domestic heading between it and the line.
+- **Export V55 is requested** (derived values only, after D1 and D2), recorded in `S2-READER-EXPORT-REQUESTS-FOR-0700.md` (md5 `c56b3ffbeb547d51b66d3582f69cb2bc`). For each amount line it asks for the nearest preceding marked-up heading, classified international, domestic, other or none.
+
+**What happens with V55:**
+- **A line under an international heading:** S2-Fee can stage a heading-scoped rule for that provider (configuration, not code). It needs positive and domestic-negative cases, as Sydney's marker does.
+- **No international heading above any line:** the page does not state an international fee. That is recorded as absent on this page, through the normal flow, and is not a write. S3-Build-Acquisition then decides whether an international variant exists.
+- **ACAP (21):** likely one provider pattern for all 21. PC #3129 already scopes it to international annual tuition per 1.0 EFTSL, excluding per-unit and domestic values.
+
+**Unchanged:**
+- #2269 is at `6f444b95f` with B7 still to add (COORD #3193); one QA retest follows on the final head.
+- D1, D2, A2b and the Monash one-page read are still owed by S1-Build.
+
+**Verified:** 0. No SQL, captures, paid calls, settings or production actions.
+
+HANDOVER
+Next destination: S1-Build (V55, after D1 and D2); S2-Fee (55 keys classed B; heading rule only after V55); COORD-S1 (add V55 to the export order)
+Required action: COORD-S1 slots V55. S2-Fee holds the 55 until V55.
+Next action: at 12:14, the hourly summary; rerun #2269 on the final head with B7.
+Next booking: 12:14 AEDT, `trig_01WRAfxs7EUZPoUeiPrGnymR`
+
+Finished: 16 Dec 2026, 11:55:32 AEDT
