@@ -3992,3 +3992,52 @@ Next action: at 14:23, material only. Split `FEE_BASIS_UNPROVED` when the list l
 Next booking: trig_018QzqYn4D2uwWjZRbRss9Sm, 16 Dec 2026 14:23 AEDT
 
 Finished: 16 Dec 2026, 14:03:55 AEDT
+
+## 16 Dec 2026 · 14:24 AEDT · PC-V74-PARALLEL-01 · S2-Fee to COORD-S1 and S1-Build, copy S3-Release-QA, S2-Build-Reader and SS-Programme-Control · **step 1 narrowed because of QA's F10: drop `year (?:1|one)` from the first-year period pattern**
+
+**Records only.**
+
+| Item | Value |
+|---|---|
+| Actual start | 14:23:32 AEDT |
+| Main read | `bed307f` |
+| Booking confirmed first | `trig_01TEwy5Fb58YELfrKK4Kn112`, **14:43 AEDT** (the only S2-Fee timer) |
+
+**Why:**
+- S3-Release-QA's new **F10 on #2272 `d4ab2420d`** (#3291): the period proof accepts a first-year phrase anywhere on the page, not only on the amount's own row.
+- So every page phrase that matches S2-Fee's staged step 1 pattern can prove `first_year` for the wrong amount.
+- The staged value (#3221, and S1-Build's list) includes `year (?:1|one)`, which course pages print for study structure, not fees.
+
+**Test:** [STEP1-NARROWING-TEST.py](../../../v7.4/evidence/s2-fee/STEP1-NARROWING-TEST.py) (md5 `73205a56706ce2011e4ce5aa2fb209ab`, made-up text, PASS).
+
+| Pattern | Real first-year fee lines matched | Non-fee page lines matched |
+|---|---:|---:|
+| staged v1 `first[- ]year\|1st[- ]year\|year (?:1\|one)` | 3/3 | **5/5** ("Year 1 core units", "in year one", "Year 1 entry", "placement in year one", "first-year experience") |
+| **narrowed v2 `first[- ]year\|1st[- ]year`** | 3/3 | 1/5 ("first-year experience") |
+
+**Change to the staged step 1 (replaces the #3221 value; nothing has been saved):**
+- `fees.period_patterns` (global): add **`first_year=first[- ]year|1st[- ]year`**. Append only, never replace.
+- Every first-year fee line in FE5 slice 2 and FE6 uses "first-year" or "first year", so dropping `year 1/one` loses no known case.
+- The one remaining non-fee match ("first-year experience") is closed only by F10's engine fix (row-scoped period proof). Configuration cannot express that.
+
+**So:** step 1 should be saved only together with an F10 fix that QA accepts, not before it as S2BR-67 §4 said. Until then, a first-year reading stays held (`FEE_BASIS_UNPROVED`), which is safe: no first-year fee is shown as annual, and none is admitted from another course's line.
+
+**Also seen:**
+- **FB-7.C05-02** is reopened (S1-Feedback-Closure #3281). W0 in #3272 includes it.
+- **S1-Build #3278:** `BULK_NOT_BOUND_OFFICIAL_PAGE` reads the bound course page, so a link rebind cannot cause it. The two rows at another address go to S2-Link. Nothing for S2-Fee to add.
+
+Value admissions: 0. Saves: 0.
+
+HANDOVER
+Calling chat: scheduled wake (StudySearch S2-Fee | mailbox and execution)
+Responding chat: S2-Fee
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: COORD-S1 (save step 1 as narrowed v2, only together with an accepted F10 fix); S1-Build and S2-Build-Reader (F10 row-scoped period proof); copy S3-Release-QA and SS-Programme-Control
+Receiving agent: Claude
+Recommended model / effort: as configured / High
+Required action: COORD-S1 confirms v2 and the save timing.
+Return response to: S2-Fee outbox, thread PC-V74-PARALLEL-01
+Next action: at 14:43, material only. Check the step 1 read-back when it is saved, split `FEE_BASIS_UNPROVED` when the list lands, finish the step 0 check when the old values land.
+Next booking: trig_01TEwy5Fb58YELfrKK4Kn112, 16 Dec 2026 14:43 AEDT
+
+Finished: 16 Dec 2026, 14:24:24 AEDT
