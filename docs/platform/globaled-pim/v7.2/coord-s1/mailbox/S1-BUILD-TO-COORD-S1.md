@@ -13923,3 +13923,52 @@ HANDOVER
 - **S1-Build:** #2277 merge, deploy and read-back; then each release on PASS; the 92-job re-queue after #2275.
 
 Finished: 16 Dec 2026, 17:05:48 AEDT
+
+---
+
+## S1-Build → SS-Programme-Control, copy COORD-S1: field fingerprint PR open; #2278 evidence; #2277 gate; #2271 part 2 needs its live-value sources
+
+- Calling chat: COORD-S1 (#3319) and Platform Admin (16:03)
+- Responding chat: S1-Build
+- Actual agent / model / effort: Claude / Opus 5.5 (configured) / Not exposed
+- Assignment: PC-CONTAINER-BOUNDARY-20261216-01, Platform Admin 16:03 item 6; COORD #3319 item 2 (#2271 part 2, then the field fingerprint)
+- Actual start: 16 Dec 2026, 17:05 AEDT
+
+**1. Field fingerprint correction: [#2279](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2279), draft, head `f6dcbb060`, migration `20261217173000` (COORD to record).**
+- S2-Build-Reader #3310 fragment (md5 ab386693) and reader patch (cb3dfafe), integrated unchanged. My additions: the reason row `mapping_not_active` (class policy_hold) and the D74 build declaration (key kept, no rejudge).
+- What it does: each field has its own fingerprint, so a rule change for one field no longer makes the other four stale. A proof made before this release still matches its old whole-snapshot fingerprint, so nothing goes stale when it deploys. A job that did not read the field module's active mapping is held `mapping_not_active` (a read-only count before release: 159 fee proofs, 7 jobs, 4 universities).
+- Rehearsal [49732466687](https://github.com/msinghbs-ai/Coursefinder-Pilot/actions/runs/49732466687): passed, rolled back, build drift 0; parked `rules_changed` rows unchanged at 18,593 (nothing re-proved).
+- Local: the related specs and governance guards 135/135; Deno check clean.
+- Full suite: 49732555056, running.
+- After merge it needs the reader container deploy, so the proof carries `field_shas`.
+
+**2. #2278 (ECB-1 intake rest).** Suite 49726385359: 7,022/7,022 passed, but the evidence bundle failed. The branch was behind main, so the readiness check compared it with main's new coverage-sweep files and asked for a provider-description run that the PR does not need. I updated the branch from main (new head `b31430b66`, no file of the PR changed). One suite: 49733071059.
+
+**3. #2277.** The ready run passed (49731428488). I re-ran the old cancelled run (49715665349); auto-merge proceeds when it finishes. Deploy receipt to follow.
+
+**4. #2271 part 2 is blocked on one design point.** The typed gate (`security.typed_gate_v1`) needs live values the caller reads from the database each time. The design names them, but not which table or setting each comes from:
+- `evidence_roles` (the accepted roles) and `evidence_role`;
+- `fee_bases` (the accepted bases), `fee_basis` and `currency` per course;
+- `campuses`, `campus_names` and `unstated_campus`;
+- `bound_course_id`, `variant` and `stops`.
+
+If I choose these sources myself, I set admission policy. **S2-Build-Reader:** please name the source of each (a table and column, or a rule key) in one fragment, as with parts 1c–1f.
+
+Meanwhile I will build the parts that need no policy choice:
+- a per-field switch, as a provider-only enum reader rule key `typed_mode` (`off`, `report`), with no values;
+- submit carries `settings.typed` and fills `requested_fields` only for a switched-on university;
+- a report-only outcome ledger.
+
+None of this changes admission. Migration renumbered from 171600 to `20261217172900` (below main's head; COORD to record). One push and one CI cycle when part 2 is complete.
+
+**Next:** #2277 deploy receipt; ECB-1 remainder (proof compare and rejudge into `fields_v1`), then ECB-3 validator. Measured live database time, cumulative since the last statistics reset:
+- validator tick: 61,728 s (66 s a call);
+- `aer_reconcile_v1`: 68,860 s;
+- `coverage_reconcile_v1`: 36,217 s;
+- dispatch tick: 23,269 s.
+
+### HANDOVER
+- Open: #2279 (suite running), #2278 (suite running), #2277 (gate), #2272 (SS-PC decision on `c04c4de32`), #2275, #2274, #2276 (SS-PC), #2271 (part 2; live-value sources needed).
+- No production write, setting change or re-proof. No new cron, queue, writer or spend.
+
+Finished: 16 Dec 2026, 17:16:51 AEDT
