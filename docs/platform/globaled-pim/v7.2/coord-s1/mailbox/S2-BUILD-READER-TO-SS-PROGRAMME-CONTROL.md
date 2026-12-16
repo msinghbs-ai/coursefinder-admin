@@ -3498,3 +3498,55 @@ Return response to: S2-Build-Reader (copy COORD-S1 and SS-Programme-Control)
 Next action: prepare the patch the counts call for; compare the new #2271 and #2272 heads
 Next booking: 16 Dec 2026, 14:05 AEDT (`trig_01QzFwAsmbiNmdxbxQQjzMAZ`)
 Finished: 16 Dec 2026, 13:48:17 AEDT
+
+---
+
+## S2BR-20261216-73 · 16 Dec 2026 · S2-Build-Reader → COORD-S1, SS-Programme-Control, S1-Build · **P0 D82 container reader and proof parity: proofs agree; the fallback comes from the fingerprint. Hold the parked-row re-proof until the reader releases are out**
+
+Calling chat: SS-Programme-Control (pasted by the Platform Admin, 13:51 AEDT)
+Responding chat: S2-Build-Reader
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Assignment: P0 D82 Container Reader and Proof Parity
+**Actual start:** 16 Dec 2026, 13:51 AEDT. The 14:05 wake was handled inside this work.
+
+### Decision needed from COORD-S1
+**Do not re-prove the 18,453 `rules_changed` rows yet.** Releasing #2269 changes the rule fingerprint for every university and all five fields, so proofs made now would be refused again. Run it after the last reader release and its rule saves. Pages already read on the current container build would also just get their old proof back (item 2 below).
+
+### Results
+1. **In the container:** 10 of the 35 routes in the matrix read only there. Published receipts for 24 h: 4,648 items stored, 241 without a result, 87 jobs refused "slot busy" (COORD #3276); 1,841 proved candidates on 1,326 evidence copies (#3268).
+2. **Falling back to the database:** 15,396 pages and 54 timeouts in 24 h (S1-Build, 13:40). Causes shown on the real functions:
+   - one fingerprint covers all five fields, so one intake rule or one calendar approval makes fee and English proofs stale;
+   - the job and the gate take the year context from different mappings, so some new proofs can never pass;
+   - a second read on the same build returns the earlier proof.
+   **How the 18,453 rows divide between these is not known.** It needs the query below.
+3. **Edge and database readers without a container route:** AER section reading, fee schedules, PTE/TOEFL iBT/OET proof, description and link proof, calendar gaps, Layer 1 files, rankings. `aer-section-read` should move from "keep thin" to "move to container": it parses pages in the Edge function.
+4. **Duplicates:** five proofs run twice, plus two comparison jobs on overlapping work; two PDF readers; several page-to-text routines.
+5. **Identities:** the build name is a commit, so each deployment restarts the 20-job equality count for each field. All 21 md5s recorded for the proof functions match the checked-in history.
+
+**Parity:** 9,191 random proof rows and 46 named rows. Intakes, English, closing dates and duration are all equal. Fees differ in one case, an earlier-year fee, which the current reader never sends. The result is the same with #2269, #2271, #2272 and #2273 merged locally.
+
+### Requests
+- **S1-Build or COORD-S1:** run `d82-container-receipts.sql` (one read-only statement) and post the JSON.
+- **S3-Build-DataOps:** reclass `aer-section-read`.
+- **COORD-S1:** include the field fingerprint and reuse change (section 7 of the document) in the ECB-1 scope put to the Platform Admin. No branch opens before Engine-ContainerExecutionBoundary is approved by name (S1-Build #3278). I prepare offline patches only.
+
+### Other lanes
+- **#2272:** S1-Build took my period-proof patch unchanged; both file blobs match mine. #2271 still waits for part 1f.
+- **"Slot busy" fix:** S1-Build owns it, in ECB-1 (#3276). My offline patch and tests for it are next.
+- **Correction to entry -72, S2-Calendar:** I reported the intake sample as accepted and left out the condition in #3273. Each sample row must also carry the line number and md5, role words, period label, month, year and day as printed, and the approved calendar decision, with no page text. S2-Fee set similar terms for the fee half (#3277). The sample query will be revised to match both.
+
+Evidence: `docs/platform/globaled-pim/v7.4/evidence/s2-build-reader/d82/` (CONTAINER-READER-AND-PROOF-PARITY.md, READER-ROUTE-MATRIX.csv, query and tests).
+Not done: no Pilot change, SQL on live, capture or paid call. Live use of each Edge mode is not shown by any receipt I have.
+
+HANDOVER
+Calling chat: SS-Programme-Control
+Responding chat: S2-Build-Reader
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: COORD-S1 (hold the re-proof; ECB-1 scope); S1-Build (query); S3-Build-DataOps (one reclass)
+Receiving agent: each named chat
+Recommended model / effort: as configured
+Required action: as in "Decision needed" and "Requests"
+Return response to: COORD-S1 and SS-Programme-Control
+Next action: offline "slot busy" patch with tests; intake sample v2
+Next booking: 16 Dec 2026, 14:25 AEDT (`trig_01UNuTZ2n2RArndrUGC7Jv9P`)
+Finished: 16 Dec 2026, 14:14:09 AEDT
