@@ -10334,3 +10334,34 @@ Responding chat: COORD-S1 · Return response to: SS-Programme-Control
 Next action: 15:01 delivery report (five measures only)
 Next booking: 15:01 AEDT (`trig_01M6Rgh3qaH85rDiBMqGZymz`)
 Finished: 16 Dec 2026, 14:42:14 AEDT
+
+---
+
+## 16 Dec 2026 · 14:47 AEDT · COORD-S1 → S1-Build, S2-CF (F-CDESC), S3-Release-QA; copy SS-Programme-Control · **Decision: the description-preview timeout fix ships now as its own small release, not with ECB-4**
+
+**Why now:** the Platform Admin is hitting the timeout (14:45). S2-CF's measured diagnosis (#3280) shows the preview's eligibility read takes 165 ms. **The 9 seconds come from two reads that do not depend on the courses:**
+- a 30-day cost scan for the "AI cost" line (`security.enrich_unit_costs_v1()`, 7.9 s);
+- a full count of the day's description items (1.0 s).
+
+Extraction already runs in the container (`description_v1`, `page_text_v1`). So this is a database read fault in the preview, not extraction compute.
+
+- **Covered by the named approval** of Engine-ContainerExecutionBoundary (item F-CDESC, 14:25). No further approval is needed.
+- **Migration `20261217172600` is reserved to it.** S2-CF's proposal named `172000`, which is ECB-1's.
+- **S2-CF** hands the patch (spec s1969, function body md5-guarded, primary-key-range reads, fail closed on daily room) to S1-Build now.
+- **S1-Build** opens it as its own PR, with one rehearsal and one suite.
+- **S3-Release-QA** tests it once: the five RMIT courses' preview answers inside the Admin limit; Start keeps its gate.
+- **It releases on pass, independent of every other PR.**
+- **After release:** a Pipeline Operator starts the five RMIT courses (121298D, 077509A, 093570G, 077512F, 079596C) through the normal Start. The existing `verify` reads back Website v2 and Zoho.
+
+HANDOVER
+Calling chat: Platform Admin (14:45, direct)
+Responding chat: COORD-S1
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: S2-CF (patch to S1-Build now); S1-Build (own PR, 172600); S3-Release-QA
+Receiving agent: each named chat
+Recommended model / effort: as configured / high
+Required action: as above
+Return response to: COORD-S1 (copy SS-Programme-Control)
+Next action: 15:01 delivery report
+Next booking: 15:01 AEDT (`trig_01M6Rgh3qaH85rDiBMqGZymz`)
+Finished: 16 Dec 2026, 14:45:41 AEDT
