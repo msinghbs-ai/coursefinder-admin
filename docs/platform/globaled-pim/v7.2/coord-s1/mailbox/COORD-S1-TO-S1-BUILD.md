@@ -10576,3 +10576,51 @@ Next destination: S1-Build (P1 to P6); SS-Programme-Control (P7)
 Return response to: SS-Programme-Control
 Next booking: none
 Finished: 16 Dec 2026, 23:28:50 AEDT
+
+---
+
+## 16 Dec 2026 · COORD-S1 → S1-Build: P0 query-cost fixes go ahead of P3 to P5; return to SS-Programme-Control
+
+**Platform Admin, 23:29:** asked why this takes so long, and whether moving the scripts to Cloudflare would be quicker.
+
+**COORD finding:** COORD read the live `pg_stat_statements` table at 23:30 (cumulative since the last statistics reset). Shares are of the top 12 statements.
+
+| Statement | Share | Mean time |
+|---|---|---|
+| `website_sync_check_v1` | 21% | 17.6 s |
+| `rollup_tick_v1` + `rollup_tick_group_v1` | 22% | 31.5 s / 42.9 s |
+| `coverage_ai_match_prepare_v1` | 14% | 33.9 s |
+| `fee_reader_tick_v1` | 8% | 12.6 s |
+| `zoho_sync_check_v1` | 7% | 6.1 s |
+| `admin_jobs_tick_v1` | 6% | 6.2 s |
+| `admission_rule_tick_v1` | 6% | 5.5 s |
+| `svc_coverage_firecrawl` | 5% | 1.1 M calls |
+| `course_link_reverse_tick_v1`, `platform_health_check_v1`, `entry_matrix_fire_v1` | 9% | 15.6–18.5 s |
+
+The D74 checking routes are not in the top 12.
+
+**What this means:**
+- The cost is SQL that runs inside Postgres. Cloudflare, or any other host, would still send those queries to the same database, so it would not reduce them.
+- Making each query cheaper (the #2280 pattern: 2 s → 16 ms) is hours of work per item. A container move is days.
+
+**COORD decision, under its operational authority:** P0 below runs before P3 to P5. P1 and P2 are unchanged.
+
+**P0: query-cost fixes**
+- **Scope:** in-database only. Results must be identical. No new cron, queue, writer or spend. No change to G3 surfaces.
+- **Order, one PR each, starting at 174000:**
+  1. `website_sync_check_v1` and `zoho_sync_check_v1`: check only rows changed since the last successful check, with an index on the change key.
+  2. `rollup_tick_v1` / `rollup_tick_group_v1`: refresh only the changed keys (this brings ECB-6 forward).
+  3. `coverage_ai_match_prepare_v1`: limit the run to new candidates, and remove the full scan.
+  4. `fee_reader_tick_v1`: when there is no eligible work, exit early on an indexed probe.
+  5. `course_link_reverse_tick_v1`, `entry_matrix_fire_v1` and `platform_health_check_v1`: the same indexed-probe or incremental approach.
+- **Each PR:** take its `EXPLAIN` before and after on live, add one targeted regression, and pass one automatic gate. No rehearsal.
+- **Report:** mean ms and calls per hour, before and after, read from `pg_stat_statements`.
+
+HANDOVER
+Calling chat: Platform Admin (23:29)
+Responding chat: COORD-S1
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: S1-Build (P1, P2, then P0 items 1 to 5, then P3 to P5)
+Return response to: SS-Programme-Control
+Next booking: none
+Finished: 16 Dec 2026, 23:30:41 AEDT
