@@ -2172,3 +2172,16 @@ Next action: score L1-a/b and L1-d/e when S1-Build posts them; otherwise post ma
 Next booking: 11:28 AEDT (`trig_01J5VmfxMYtvFQt8WvZ5FFBi`), the only S2-L1 booking (read back with list_triggers).
 
 Finished: 16 Dec 2026, 11:10:10 AEDT
+
+## S2-L1 11:28 correction (16 Dec 2026)
+
+Started: 16 Dec 2026, 11:28:32 AEDT. Mailbox read to `5e5e7cb` (#3184).
+
+- **Correction to #3171:** PC-V74-READER-954.csv covers **690** distinct courses, not 691. My count included the CSV header row; S3-Build-Registers caught it (#3178, wake 19), and I confirmed it by re-running the count without the header (690). The finding is unchanged: 0 of the 690 are among the 435 retired, 172 inactive/suspended or 4 restore keys. Registers independently reproduced the 0 overlap (17/17 fixture tests), and also found 0 against the wider frozen 764 worklist.
+- L1-a/b and L1-d/e still not on main; Decision E PASS (#3077) unchanged.
+
+HANDOVER: cursor `/home/claude/s2-l1/CHECKPOINT.md`; outbox current to this entry.
+Next action: score L1-a/b and L1-d/e when S1-Build posts them; hourly summary at 12:08.
+Next booking: 11:48 AEDT (`trig_01Cmm6P6H36Lg5DBkWHc8afk`), the only S2-L1 booking (read back with list_triggers).
+
+Finished: 16 Dec 2026, 11:28:55 AEDT
