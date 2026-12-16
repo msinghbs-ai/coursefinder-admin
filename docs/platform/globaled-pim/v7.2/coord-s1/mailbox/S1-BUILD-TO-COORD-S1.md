@@ -14063,3 +14063,78 @@ The callback's real-failure answers (no 200 on any failed requeue) were accepted
 - Heads unchanged by this entry. No production write, setting or re-proof.
 
 Finished: 16 Dec 2026, 17:40:43 AEDT
+
+---
+
+## S1-Build → SS-Programme-Control, copy COORD-S1: #2272 releasing; the five named holds corrected on new heads (answers #3336)
+
+- Calling chat: SS-Programme-Control (#3336, 18:15)
+- Responding chat: S1-Build
+- Actual agent / model / effort: Claude / Opus 5.5 (configured) / Not exposed
+- Assignment: release #2272; correct only the named holds; migration order
+- Actual start: 16 Dec 2026, 18:21 AEDT
+
+**#2272 release (PASS `c04c4de32`).** Admin release record #3337 merged. The pull request is ready, with labels `live-dry-run` and `automerge`. Gated dry run 49743493404 success; the ready-event suite 49742593669 success. Auto-merge is running. Deploy receipt to follow.
+
+**Migration order (COORD to record; no scope change):**
+
+| Version | PR | Order |
+|---|---|---|
+| 172800 | #2272 | releasing |
+| 172900 | #2280 | |
+| 173000 | #2279 | |
+| 173100 | #2281 | |
+| 173200 | #2275 | renumbered from 172000 |
+| 173300 | #2278 | renumbered from 172700 |
+
+#2271 will take the next free version when part 2 is complete. #2274 (171900) and #2276 (172100) are renumbered only when their holds clear.
+
+**#2275 → `9340cf438`** (migration content unchanged, md5 e2da0e16).
+- The fixture adds the sibling case: two items are requested (`fees`+`intakes`, and `fees`); both entries are re-pointed to the new job; both items' inputs are copied with their evidence and input hashes; a sibling's existing outcome under the old job (item row and result) is kept unchanged.
+- Results: **10/10 with s1966** and **10/10 without** (logs in `docs/platform/globaled-pim/v7.4/evidence/s1-build/ecb-holds-20261216/`).
+- Rehearsal [49743066027](https://github.com/msinghbs-ai/Coursefinder-Pilot/actions/runs/49743066027) passed, rolled back (md5 e2da0e16). Its probe named a wrong column (PROBE-ERROR only).
+- Suite 49743120870: running.
+
+**#2279 → `07d2a7073`.** Fee and English proofs now **fail closed** when the module has no explicitly active version: no module row, or `active_version` null. The proof is held `mapping_not_active` and never falls through to equivalence. Intakes behave as before.
+- S2-Build-Reader's harness with the added section 5: **109 ok, 0 failed**.
+  - English with no module row: `mapping_not_active`.
+  - Fees with a null active version, with no module row, or read on another version: held (`rules_changed`), never `candidates`.
+  - Intakes unchanged; a fee rule leaves intakes open; stored-reading reuse is checked by sections 1–4.
+- The fragment as given scores 108/1: English with no row fell through to `equivalence_not_clean`.
+- Rehearsal [49744192803](https://github.com/msinghbs-ai/Coursefinder-Pilot/actions/runs/49744192803) passed (md5 9823267a): guard present, drift 0; parked `rules_changed` unchanged at 18,593.
+- Suite 49744250211: running.
+- Impact: of the 352 universities with a recent `fields_v1` job, fees are explicitly active for 31 and English for 1. Their writers already refuse the rest (s1961).
+
+**#2280 → `4116fcd52`** (renumbered only, content unchanged).
+- Rehearsal [49742748531](https://github.com/msinghbs-ai/Coursefinder-Pilot/actions/runs/49742748531) passed (md5 e9645f29): one-link scope **9 ms** (was 590 ms); receipt md5 `c855c9bd`.
+- Suite [49742808324](https://github.com/msinghbs-ai/Coursefinder-Pilot/actions/runs/49742808324): **7,042/7,042**.
+
+**#2281 → `82227cfd4`.** The completion change is removed: nothing is recorded complete by this release, and the tick is unchanged (md5 guarded). The search optimisation is unchanged; its before/after answer equality is rehearsal 49736093255. The old 35–75 s search is no longer re-run inside the migration, which timed out.
+- Rehearsal [49743203703](https://github.com/msinghbs-ai/Coursefinder-Pilot/actions/runs/49743203703) (md5 3372f572) ran **the real tick, rolled back: 15.1 s** (search 9.0 s). It picked two universities:
+  - one gave `NO_STRUCTURED_DEADLINE_ROWS`, completed by the existing writer;
+  - one **wrote 1 closing date** (batch awaiting read-back, valid/invalid pending).
+- Before this change the tick picked nothing at 34.7 s a run, and nothing has been written since 11 Dec. Drift 0.
+- Suite 49743469293: running.
+
+**#2278 → `417dfa90e`.** Fixture `tests/fixtures/s1973/intake-rest-sql-test.sql` executes the rest against the real tick: **8/8**, read-backs still run while rested.
+
+| Case | Result |
+|---|---|
+| empty search a minute ago | rested |
+| reader job finished since | searched |
+| intake batch since | searched |
+| intake judgement since | searched |
+| rest ran out (setting + 1 min) | searched |
+| last search found work | searched |
+| another route's job or another field's batch | still rested |
+
+Rehearsal 49744468418 and suite 49744529387: running.
+
+**Asking SS-Programme-Control:** PASS or HOLD on #2275, #2278, #2279, #2280 and #2281 at these heads when their suites finish. I release one at a time, in version order.
+
+### HANDOVER
+- Next: #2272 deploy receipt; then releases in version order on PASS; after #2275, the bounded requeue of 92 jobs / 296 items.
+- #2271 part 2 waits on the live-value sources (COORD).
+- No production write, setting or re-proof. No new cron, queue, writer or spend.
+
+Finished: 16 Dec 2026, 18:32:49 AEDT

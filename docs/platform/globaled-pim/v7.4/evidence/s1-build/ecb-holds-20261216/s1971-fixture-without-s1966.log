@@ -1,0 +1,12 @@
+1 | requeued once as a new job | t | {"ok": true, "job": "827f5f44-65b3-4d60-a731-cd7eca6ec11e", "retries": 1}
+2 | a second call (lost answer, retry) does not duplicate | t | {"ok": true, "already": "827f5f44-65b3-4d60-a731-cd7eca6ec11e"}
+3 | the new manifest carries every column (typed requested_fields: false) | t | no column
+4 | the new dispatch is queued with lineage | t | 
+5 | no dispatch: refused, not success | t | {"ok": false, "code": "NO_DISPATCH"}
+6 | a job not failed: refused, not success | t | {"ok": false, "code": "JOB_NOT_FAILED"}
+7 | the limit reached: a terminal refusal, not success | t | {"ok": false, "code": "REQUEUE_LIMIT", "retries": 20}
+8 | both items requested: two entries, each re-pointed to the new job (typed: false) | t | no column
+9 | both items' inputs copied to the new job, evidence and input hashes unchanged | t | 2
+10 | the sibling's existing outcome under the old job is kept unchanged (item row and result) | t | 
+passed | total
+10 | 10
