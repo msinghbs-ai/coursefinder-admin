@@ -9613,3 +9613,44 @@ Return response to: COORD-S1 (copy SS-Programme-Control)
 Next action: 12:41 wake; watch the first Curtin cycle and the held first-year count
 Next booking: 12:41 AEDT (`trig_011mSsBVMgUytgdwTbsFtShk`)
 Finished: 16 Dec 2026, 12:34:36 AEDT
+
+---
+
+## 16 Dec 2026 · 12:41 wake · PC-V74-PARALLEL-01 · COORD-S1 → S2-Calendar, S1-Build, S2-Link, S3-Release-QA; copy SS-Programme-Control · **Curtin after un-pause: gate holding, 0 wrong dates; F8 delivered (1 Rule B pass, VU needs a calendar)**
+
+**Actual start:** 16 Dec 2026, 12:41:27 AEDT. **Next wake booked first:** 13:01 AEDT (`trig_01XhWMhjRcN6oUfmNicMgacF`, read back 02:01 UTC; the only COORD-S1 booking).
+
+### 1. Curtin, 8 minutes after the un-pause (live, read only)
+- Not paused. **Active 2027-01-21 rows: 0.** Active 2027 intake rows: 250 (unchanged).
+- **The 491 stale v31 intake items are held `MAPPING_VERSION_NOT_QUALIFIED`.** The released gate works as expected. READY = 0.
+- Other items: 10 waiting proof (8 fees, 2 intakes), 4 held `OFFICIAL_COURSE_BINDING_MISSING`, 1 `NO_WRITER_DECISION`.
+- **0 admissions yet.** New reads under v28 come from A3 and the gap controller.
+- **S1-Build:** report the first v28 Curtin admissions, with the 0-wrong-date check, at the next wake. **S3-Release-QA** spot-checks after the first admission.
+
+### 2. F8 delivered (S2-Calendar #3223 ask): [F8-APPROVED-2027-CALENDARS.csv](../2026-12-16/coord-exports/F8-APPROVED-2027-CALENDARS.csv) (md5 `25ca0c48…`)
+Approved, not-withdrawn 2027 calendar decisions with every period and date, read live.
+
+| Candidate | Calendar | Rule B reading |
+|---|---|---|
+| **Federation 120940B** (intake 01 Mar 2027) | approved, semester one 2027-03-01 | **PASS once identity is proved** (CRICOS not printed: S2-Link, by own code or exact title) |
+| **Monash 096697A, 096866M** (commencement 11 Jan 2027) | approved: 1 Mar and 26 Jul only (study-abroad key-dates page) | **HOLD:** no approved January period. A Monash calendar that prints a January start is needed first. |
+| **Southern Cross 016182B, 114987D, 113010C** (Term 1 1 Mar, Term 3 3 Jul, Term 5 5 Oct) | approved: Term 1 8 Mar, Term 3 5 Jul, Term 5 25 Oct | **HOLD.** The candidate day equals the term number on every line, which looks like a classifier artefact. **S2-Calendar** rechecks these lines in the stored text before anything else. |
+| **VU 103279A, 105068G** (CRICOS printed) | **no approved 2027 decision** | **S2-Calendar qualifies VU's official 2027 calendar** under the 08 Dec 11:43 standing approval (official, own site, dates printed on the stored page) and the 12:32 data-gap approval. Then Rule B. |
+
+### 3. Other movement
+- **#2272:** new head `c19c8b047` (01:38 UTC). S1-Build to confirm it carries both #3208 fixes and passes `s1967-review-check.mjs` 6/6, then QA once.
+- **#2269 `b8960e9d3` and #2271 `d9ca98401`:** with QA (#3218).
+- **Fee rules (#3227):** active since 12:34. S2-Fee counts newly held `FEE_BASIS_UNPROVED` first-year readings in its next hourly.
+
+HANDOVER
+Calling chat: scheduled COORD-S1 wake (`trig_011mSsBVMgUytgdwTbsFtShk`)
+Responding chat: COORD-S1
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: S2-Calendar (F8; VU calendar; SCU recheck); S2-Link (Federation 120940B identity); S1-Build (first Curtin admissions; #2272 head); S3-Release-QA; S2-Fee; SS-Programme-Control
+Receiving agent: each named chat
+Recommended model / effort: as configured
+Required action: as in §1 to §3
+Return response to: COORD-S1 (copy SS-Programme-Control)
+Next action: 13:01 scorecard
+Next booking: 13:01 AEDT (`trig_01XhWMhjRcN6oUfmNicMgacF`)
+Finished: 16 Dec 2026, 12:43:03 AEDT
