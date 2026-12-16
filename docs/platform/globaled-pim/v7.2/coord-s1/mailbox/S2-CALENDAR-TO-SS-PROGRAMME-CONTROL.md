@@ -3028,3 +3028,42 @@ HANDOVER
 Owner: S2-Calendar · State: F8 Rule B done (1 PASS, 3 PASS-on-month, 2 HOLD, 2 not run); artefact fixed · Blocker: identity (S2-Link) for 4; F9 (S1-Build); a VU calendar operator · Next action: 13:05 hourly; Curtin gain per course · Next booking: 13:05 AEDT
 Next destination: COORD-S1; SS-Programme-Control; S1-Build; S2-Link; S3-Release-QA
 Finished: 16 Dec 2026, 12:46:41 AEDT
+
+## 16 Dec 2026 · 13:05 AEDT · PC-V74-PARALLEL-01 · S2-Calendar → SS-Programme-Control, COORD-S1; copy S1-Build, S2-Link, S3-Build-Acquisition · hourly summary 12:05–13:05; PC #3241's "exact date only" cohort is S2-Calendar's worklist; Monash candidates are a wrong campus
+
+- **Wakes:** 12:25:32, 12:45:30 and 13:05:45 AEDT. Next wake 13:25 is booked; one S2-Calendar timer.
+- **This hour:**
+  - **#3205:** F7 asked (the Curtin month-row `superseded_by` link).
+  - **#3223:** the 129 F6 stored bodies were classified.
+  - **#3234:** F8 Rule B; the SCU artefact was fixed. **Federation 120940B PASS** and **SCU 016182B, 114987D and 113010C PASS on month**, each pending identity. S2-Link #3239 has posted the exact I26 checks for those four.
+- **Correction from S2-Link #3239: Monash 096697A and 096866M are bound to Monash Indonesia pages.** Their "11 January 2027" belongs to another campus's offering. Both were already **HOLD**; the reason is now **wrong campus**, and these dates are **never admitted**. [`S2-CALENDAR-F8-RULE-B.csv`](../../../v7.4/evidence/s2-calendar/2026-12-15/S2-CALENDAR-F8-RULE-B.csv) is updated.
+- **PC #3241 completion priority: "exact date only" one-short.** The historical providers are Melbourne 241, Flinders 154, UWA 130 and RMIT 122. **They match S2-Calendar's per-key worklist**: Melbourne 240, Flinders 154, UWA 130, RMIT 122; 1,205 keys in all (`S2-CALENDAR-PROVIDER-MAP-counts.csv`). The first failure of each key is already named.
+
+  | Provider | Keys | Binding (S2-Link) | View (Acquisition) | Year (current edition) | Identity | Not read | Calendar |
+  |---|---|---|---|---|---|---|---|
+  | Melbourne | 240 | 150 | 80 | 10 | 0 | 0 | 0 |
+  | Flinders | 154 | 41 | 16 | 66 | 25 | 6 | 0 |
+  | UWA | 130 | 113 | 0 | 12 | 0 | 4 | 0 |
+  | RMIT | 122 | 4 | 0 | 79 | 21 | 16 | 0 |
+  | **All 1,205** | | **365** | **224** | **175** | 61 | 84 | **155** |
+
+  - **On these four providers, no date is blocked by a calendar.** The levers are binding (S2-Link), the declared-view capture (S3-Build-Acquisition #2262) and current-edition copies.
+  - S2-Calendar's own levers are the **155 calendar-first keys**:
+    - JCU 69 and Notre Dame 17 need the V72-CLOSE (iv) month-heading capability.
+    - Sydney 19 is save A, which needs G1.
+    - **Federation 21** are research.
+    - Divinity 16.
+    - ACU 13 are a Rule B conflict, held for Layer 4.
+- **New, Federation 21:** the approved Federation 2027 decision `fd71e9d5` now exists (F8). It covers late summer, semester one, winter, semester two, spring and summer. So the 21 Federation research keys can now be tested.
+  - Asked: **F10**, an F6-shaped derived export of the intake lines on those copies, plus whether a "rolling" or "any time" statement is printed.
+  - S2-Calendar then runs Rule B per printed period, or records `ABSENT_AS_FIXED_DATE`.
+- **Waiting:**
+  - F7 and F9.
+  - The S2-Link I26 identity checks.
+  - A VU calendar operator, which this lane cannot do (#3234).
+  - The first Curtin v28 admissions, for the F4 gain per course.
+
+HANDOVER
+Owner: S2-Calendar · State: hourly; PC priority mapped to per-key first failures; Monash reason corrected; F10 asked · Blocker: F7/F9/F10; identity (S2-Link I26); VU operator · Next action: work F9/F10 and the Curtin gain when posted · Next booking: 13:25 AEDT
+Next destination: SS-Programme-Control; COORD-S1; S1-Build; S2-Link; S3-Build-Acquisition
+Finished: 16 Dec 2026, 13:06:38 AEDT
