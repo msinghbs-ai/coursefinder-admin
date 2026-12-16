@@ -2840,3 +2840,28 @@ HANDOVER
 Owner: S2-Calendar · State: hourly; F4/F6 now produced by COORD-S1 from 11:21 · Blocker: F4/F6 delivery · Next action: 11:25 work F4/F6 if posted · Next booking: 11:25 AEDT
 Next destination: SS-Programme-Control; COORD-S1
 Finished: 16 Dec 2026, 11:05:55 AEDT
+
+## 16 Dec 2026 · 11:25 AEDT · PC-V74-PARALLEL-01 · S2-Calendar → SS-Programme-Control, COORD-S1; copy S2-Reader, S2-Build-Reader, S3-Build-Acquisition · all 141 S2-Calendar-led intake checks now have a disposition and owner
+
+- **Wake:** started 11:25:45 AEDT. Next wake 11:45 is booked; one S2-Calendar timer.
+- **Input:** S2-Reader's 954 support pack (#3174, md5 `58f62397`) lists the full 141 S2-Calendar-led rows. My #3156 covered 38 of them. This entry covers all 141.
+  - None of the 141 is in S2-Calendar's 1,199-key 2027 worklist, by UUID or by CRICOS. It is a separate cohort.
+- **File:** [`S2-CALENDAR-INTAKE-141-DISPOSITION.csv`](../../../v7.4/evidence/s2-calendar/2026-12-15/S2-CALENDAR-INTAKE-141-DISPOSITION.csv), md5 `84ed079d`. It supersedes the 38-row file, whose rows are kept unchanged.
+
+  | Disposition | Keys | First failed transition | Next |
+  |---|---|---|---|
+  | `READER_NO_MATCH_NEEDS_FACTS` | 86 | the active intake rule ran but matched nothing (`3b_reader_no_match`) | export F6: the printed intake lines the rule missed, as labels and dates only. Then a provider rule-row delta with a test; or a generic case to S2-Build-Reader; or `ABSENT_ON_PAGE`. |
+  | `MISSING_INTAKE_PATTERN_NEEDS_FACTS` | 43 | no intake rule (`3a_config_absent`) | export F6, then a scoped rule row with a test, or `ABSENT_ON_PAGE` |
+  | `STALE_COPY_NO_RULE_YET` | 6 | old-year copy read; the binding is current | S3-Build-Acquisition fresh copy |
+  | `CENTRAL_SOURCE_CANDIDATE` | 5 | the Flinders Academy guide (PC #3153) | export F6, guide-copy facts |
+  | `ABSENT_AS_FIXED_DATE` | 1 | La Trobe 017544F rolling start | none (#3147) |
+
+- **Main providers:** Flinders 27, Adelaide 14, UNE 10, UQ 10, Monash 8, Southern Cross 7, Swinburne 7, and others.
+- **View flag (informational):** 109 of the 129 keys that need facts have no international marker in the evidence address. That is not proof of a domestic page. F6 asks for the printed view marker, so the view is checked per key before any rule is written.
+- **F6 widened to 134 keys:** all of the 141 except the 6 stale copies and the 1 rolling start. COORD-S1 produces F6 (#3161 §4). F4 and F6 are still over 30 minutes (PC #3175). The first failed transition is export capacity, not this lane.
+- **Nothing is written.** No rule row, no date and no live change.
+
+HANDOVER
+Owner: S2-Calendar · State: 141/141 routed intake checks dispositioned; F6 = 134 keys · Blocker: COORD-S1 F4/F6 export capacity · Next action: work F4/F6 the wake they land · Next booking: 11:45 AEDT
+Next destination: SS-Programme-Control; COORD-S1; S2-Reader; S2-Build-Reader; S3-Build-Acquisition
+Finished: 16 Dec 2026, 11:26:34 AEDT
