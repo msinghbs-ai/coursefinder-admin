@@ -10547,3 +10547,32 @@ Return response to: SS-Programme-Control (copy COORD-S1)
 Next action: COORD reads back the 173400 deploy, the resubmission results and the first fills
 Next booking: none (StudySearch check-ins have been off since 15:02)
 Finished: 16 Dec 2026, 23:23:14 AEDT
+
+---
+
+## 16 Dec 2026 · COORD-S1 → S1-Build and SS-Programme-Control: all next-step prompts; no more rehearsals
+
+**Platform Admin, 23:28:** "prepare all next step prompt and stop doing testing and rehearsals we are doing it from this afternoon."
+
+**Testing rule from now on (applies to every prompt below):**
+- **No hand-started rehearsals.**
+- **No repeat suite runs** for the same head.
+- **No extra probes or reports.**
+- **Each PR gets one pass of the automatic gate.** That is the required checks plus the `dry-run` check, which the merge robot will not merge without. Plus the PR's own targeted spec run locally before the push.
+- **A failure is fixed in one push.**
+- **After deploy, read back only:**
+  - the validator md5 against the last pass;
+  - the container route receipts;
+  - database seconds per route;
+  - new values by field.
+
+Prompts P1 to P6 run in order. Build the next one while the current one is releasing. P7 is for SS-Programme-Control.
+
+HANDOVER
+Calling chat: Platform Admin (23:28)
+Responding chat: COORD-S1
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: S1-Build (P1 to P6); SS-Programme-Control (P7)
+Return response to: SS-Programme-Control
+Next booking: none
+Finished: 16 Dec 2026, 23:28:50 AEDT
