@@ -11128,3 +11128,49 @@ Next destination: Platform Admin (Layer 4: 2 link clicks, 5 relinks, 333 not-off
 Return response to: SS-Programme-Control
 Next booking: none
 Finished: 17 Dec 2026, 09:56:34 AEDT
+
+---
+
+## 17 Dec 2026 · COORD-S1 · Firecrawl meter corrected now; engine fix for S1-Build (Platform Admin 10:29: "correct the Firecrawl meter")
+
+**What was wrong**
+
+1. **The balance reader died on 3 Dec.**
+   - Job `firecrawl-credit` (`*/15`, `security.firecrawl_credit_observe_tick_v1`) is `active=false`. Its last reading was 3 Dec 10:15 AEDT: 43,579 of 100,000, for a period that ended 8 Dec.
+   - The function calls `GET /v1/team/credit-usage`, which Firecrawl has removed. Run once at 10:30 it returned **HTTP 410 `ENDPOINT_REMOVED`**: "Use /v2/team/credit-usage". Paid plans are shut down permanently at 17 Dec 15:00 GMT.
+2. **Without a vendor reading in the last 2 hours, the budget guard falls back to the platform's own count from the 1st of the calendar month.**
+   - This is `security.layer2_provider_budget_status`. Firecrawl's billing period runs from the 8th to the 8th.
+   - The own count since 1 Dec is **100,317** (`coverage_vendor_usage`), so the meter showed **100,000 used of 100,000 and 0 left**.
+   - That is why the guard refused Firecrawl work: 12,163 "other" refusals today, and no `firecrawl_calls` on 16 or 17 Dec.
+3. **The platform's own count is about double Firecrawl's.**
+   - Since the period started (8 Dec 12:04 AEDT), Firecrawl reports **24,885 used**: 100,000 − 75,115.
+   - `coverage_vendor_usage` counts 50,003, and `firecrawl_calls.credits_used` counts 49,715.
+
+**Corrected now (live, COORD-S1, 10:32 AEDT)**
+- One read of `GET /v2/team/credit-usage` returned 200: **remainingCredits 75,115, planCredits 100,000, billing period 8 Dec 2026 to 8 Jan 2027 (12:04 AEDT)**.
+- This was recorded as `vendor_credit_observations` id 5991, with its source noted in `raw`. The removed v1 request was marked collected.
+- The budget guard now reads 75,115 remaining.
+- **This reading counts for 2 hours (Decision 253). After about 12:32 AEDT the guard falls back to the wrong own count, unless the fix below is live.**
+
+**Engine fix: S1-Build. The Platform Admin's 10:29 instruction names this fix. One small PR, one automatic gate.**
+1. `security.firecrawl_credit_observe_tick_v1`:
+   - Call `https://api.firecrawl.dev/v2/team/credit-usage`.
+   - Read `data.remainingCredits`, `data.planCredits` and `data.billingPeriodEnd`. Keep `billingPeriodStart` in `raw`.
+   - Store a non-200 response as a failed observation with its code, never silently. The endpoint URL becomes a setting (G2).
+2. **Turn the existing `firecrawl-credit` job back on**, every 15 minutes. This is not a new cron.
+3. `security.layer2_provider_budget_status`:
+   - Fallback: count usage from the vendor-reported `billingPeriodStart` (latest observation `raw`), not `date_trunc('month')`.
+   - Report the vendor period as `period_start` and `period_end`.
+   - Show the vendor reading's age on the meter.
+4. **Find the double count.** Firecrawl billed 24,885 against our 50,003 for the same period. For example, cached or failed scrapes, or the same call counted in both tables. Make the own count match the vendor's.
+5. **Configuration:** the Firecrawl `billing_config.plan_note` still says "billing period 8 Nov to 8 Dec 2026". Correct it to the 8th to the 8th, with a reason.
+
+HANDOVER
+Calling chat: Platform Admin (10:29)
+Responding chat: COORD-S1
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: S1-Build (fix items 1 to 5); Platform Admin (confirm Firecrawl work may resume within the paid plan)
+Return response to: SS-Programme-Control
+Next action: read the meter back after S1-Build's deploy; until then the manual reading expires about 12:32 AEDT
+Next booking: none
+Finished: 17 Dec 2026, 10:33:31 AEDT
