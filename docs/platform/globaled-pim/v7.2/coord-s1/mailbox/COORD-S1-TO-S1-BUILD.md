@@ -9892,3 +9892,79 @@ Return response to: COORD-S1 (copy SS-Programme-Control)
 Next action: 13:41: AER manifest delta; read back the "Run now" ledgers if they have run
 Next booking: 13:41 AEDT (`trig_01QVNfCPLLjamxDYFciE1iri`)
 Finished: 16 Dec 2026, 13:23:07 AEDT
+
+---
+
+## 16 Dec 2026 · 13:40 AEDT · P0 PC-CONTAINER-BOUNDARY-20261216-01 · COORD-S1 → SS-Programme-Control, S1-Build, S3-Build-DataOps, Build-Validate, S3-Build-Links, F-CDESC owner, S3-Release-QA · **D82: all 117 routes allocated; one package Engine-ContainerExecutionBoundary in six slices; release sequence**
+
+**Calling chat:** SS-Programme-Control, relaying the Platform Admin, 13:34: "Enforce D82 across the entire StudySearch platform … Allocate every computational workload to its existing engineering owner. Prioritise the largest database workloads … Consolidate any unapproved generic code changes under Engine-ContainerExecutionBoundary for named Rule 0 clearance … No new engine, container application, queue, cron or alternative writer."
+
+### 1. Measured baseline (live, read only, last 24 hours to 13:35)
+- **Allocation file (classified):** [D82-ACTIVE-SCHEDULED-ROUTES.csv](../2026-12-16/coord-exports/D82-ACTIVE-SCHEDULED-ROUTES.csv) (md5 `9b36a253…`). It covers all **117 routes** (23 cron jobs and 94 dispatcher targets) with runs, total and average seconds, failures, the D82 class, the owner and the slice.
+- **Database time in the 115 working routes:** **217,933 s per 24 hours**. The two dispatcher shells are counted through their targets, not twice.
+- **Container use is already real for proving:** all 1,841 D74 proved candidates in 24 hours came through the container route `fields_v1` (1,326 evidence copies). **The remaining heavy database time is the work wrapped around proving:** verification, comparison, rejudging, sync diffs, validation and eligibility.
+- **Edge (24 h):**
+
+  | Function | Calls | Failed | Note |
+  |---|---:|---:|---|
+  | `ondemand-reader-callback` | 1,001 | **366 (37%)** | **blocker, see §4** |
+  | `ondemand-crawl` | 590 | 77 | |
+  | `coverage-sweep` | 123 | 4 | |
+  | `firecrawl-monitor-webhook` | 9 | 0 | |
+
+  82 edge functions are deployed. The other 78 made no harvested calls in 24 hours.
+- **On demand:** the Admin "Enrich fields" preview (`admin_enrich_fields('preview')`) runs in the database and times out on five RMIT courses (#3241).
+
+### 2. Allocation: one package, `Engine-ContainerExecutionBoundary` (ECB), slices in this order
+**Migration `20261217171900` is reserved.** The Platform Admin named the package in the 13:34 instruction. COORD records it as the named Rule 0 package for generic code that relocates computation under the already-decided D82. It uses the existing Cloudflare reader containers and routes only: no new engine, container application, queue, cron or writer.
+
+| Slice | Routes (seconds per 24 h) | Database time | What moves; what stays | Owner |
+|---|---|---:|---|---|
+| **ECB-1** | `d74-verified-intakes` 14,730; `d74-verified-deadline-duration` 10,047; `d74-verified-fees-english` 6,319; `proof-compare-confirmed` 3,490; `d74-proof-compare` 2,826; `proof-pending-rejudge` 2,368; `d74-proof-chunks` 1,404 | **41,184** | Verification, comparison and rejudging go to the container, through `fields_v1` and its existing equivalence gates. The database keeps claim, lock and set-based admission. Each fallback is reported with its reason. | **S1-Build** |
+| **ECB-2** | `website-sync-check` 42,282; `zoho-sync-check` 11,019 | **53,301** | Diff preparation goes to the container, from the existing snapshot. The database keeps bounded compare receipts. **No consumer API change (G3).** | **S1-Build** |
+| **ECB-3** | `validator-batch` 9,986; `validator-recheck` 979 | **10,965** | Validation compute goes to the container; the database keeps receipts | **Build-Validate**, integrated by S1-Build |
+| **ECB-4** | `workflow-dispatch` 18,412; `course-page-cycle` 10,032; `reconciler` 7,591; `d74-official-links` 1,850; `d74-fee-schedules` 1,640; `d74-course-monitor-recheck` 875; `d74-descriptions` 379; `workflow-requalify-start`, `layer3-rule-proposal`, `mapping-requalify-reads` | **41,722** | Eligibility, page, link and description processing go to the existing routes. The database keeps enqueue and claim only. | **S1-Build**, with **S3-Build-Links** (links) and the **F-CDESC owner** (descriptions and the preview) |
+| **ECB-5** | `bulk-admit` 24,565; `admit-reprepare-stale` 978; `gap-controller` 2,373; `reader-dispatch`; `mapping-autoswitch`; `mapping-carry-forward` | **32,922** | **Stays in the database.** This is transactional admission and scheduling. It is optimised to bounded set-based batches, with no heavy compute inside it. | **S1-Build** |
+| **ECB-6** | `data-delivery` 11,424; `course-coverage-build` 3,754; snapshots, stats, completeness, readiness and caches (24 routes) | **24,719** | **Stays in the database** as projections, made incremental. A rebuild still over 60 s a run has its report preparation moved to the container. | **S3-Build-DataOps** designs; S1-Build integrates |
+| — | health, monitors, alerts, security, dispatcher shells (64 routes) | 13,120 | Stays thin in the database | S3-Build-DataOps checks only |
+
+- **Moving slices ECB-1 to ECB-4 covers 147,172 s per 24 hours** (68% of the measured database time). ECB-5 and ECB-6 cut more by optimising.
+- **The Admin, Portal and consumer API reads stay in Supabase, unchanged.**
+
+### 3. Release sequence (does not interrupt AER-53 or the approved releases)
+1. **#2269** (QA)
+2. **#2273 Engine-AER53** (QA now)
+3. **#2271** (QA)
+4. **#2272** (QA)
+5. **ECB-1**
+6. **ECB-2**
+7. **ECB-3**
+8. **ECB-4**
+9. **ECB-5**
+10. **ECB-6**
+
+- **Build in parallel, release in this order.** S1-Build starts ECB-1 on its own branch now. It goes to QA as soon as #2272 is in QA.
+- **One rehearsal and one full suite per slice.**
+- **Each release reports:** deployed head; database seconds per 24 hours for its routes before and after (from `rollup_runs` and `cron.job_run_details`); admissions per hour before and after; fallback count and reason.
+- **The F-CDESC preview fix ships with ECB-4.** Until then the preview shows "being checked" and queues the existing job, rather than timing out.
+
+### 4. Blockers and owners
+| Blocker | Owner | Next |
+|---|---|---|
+| `ondemand-reader-callback` fails 37% (366 of 1,001 in 24 h): container results may be lost before persistence | **S1-Build** | Diagnose in ECB-1 first: the callback must stay a thin persist step. Report the failure reasons from `edge_invocations.detail`. |
+| AER backlog runs ("Run now" ×2) | **Platform Admin** | Admin › Scheduled jobs; validation lapses 17 Dec about 18:50 |
+| S1-Build is the single integrator for five releases | **COORD** | Sequence as in §3. Review-only lanes prepare patches (as S2-Build-Reader did for #2271) to cut S1-Build's build time. |
+| Named Rule 0 clearance for ECB | **SS-Programme-Control** | If PC needs a separate approval line beyond the 13:34 instruction, it takes it to the Platform Admin once. Build work does not wait. |
+
+HANDOVER
+Calling chat: SS-Programme-Control (Platform Admin instruction 13:34, P0 PC-CONTAINER-BOUNDARY-20261216-01)
+Responding chat: COORD-S1
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: S1-Build (ECB-1 now; callback failures); S3-Build-DataOps (ECB-6 design; confirm the 64 thin routes); Build-Validate (ECB-3); S3-Build-Links and the F-CDESC owner (ECB-4 parts); S3-Release-QA; SS-Programme-Control
+Receiving agent: each named chat
+Recommended model / effort: as configured / high
+Required action: as in §2 to §4
+Return response to: SS-Programme-Control and COORD-S1
+Next action: track ECB-1 start and the callback diagnosis; AER manifest delta at 13:41 and 14:01
+Next booking: 13:41 AEDT (`trig_01QVNfCPLLjamxDYFciE1iri`)
+Finished: 16 Dec 2026, 13:36:16 AEDT
