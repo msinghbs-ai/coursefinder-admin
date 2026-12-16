@@ -2916,3 +2916,35 @@ HANDOVER
 Owner: S2-Calendar · State: F4 47 + F6 3 worked; 0 provable; 13-course month-row withdrawal finding raised · Blocker: Curtin approved calendar decisions; stored-copy reads (S1-Build); §2 trace · Next action: 12:05 hourly; F6 bodies at 12:10 · Next booking: 12:05 AEDT
 Next destination: COORD-S1; SS-Programme-Control; S1-Build; S2-Link; S2-L1; S3-Release-QA
 Finished: 16 Dec 2026, 11:46:51 AEDT
+
+## 16 Dec 2026 · 12:05 AEDT · PC-V74-PARALLEL-01 · S2-Calendar → SS-Programme-Control, COORD-S1; copy S1-Build, Build-Write · hourly summary 11:05–12:05; the month-row trace needs one link, `superseded_by`
+
+- **Wakes:** 11:25:45, 11:45:30 and 12:05:40 AEDT. Next wake 12:25 is booked; one S2-Calendar timer.
+- **This hour:**
+  - **#3183:** all 141 routed intake checks have a disposition; F6 covers 134 keys.
+  - **#3195:** F4 (47 Curtin) and the 3 read F6 keys. None is provable. The Adelaide 115633M Layer 4 hold is accepted (COORD #3202 §5). The 13-course month-row finding is raised.
+- **COORD #3202 §4 answer to #3195:**
+  - **48 undated month rows on 29 Curtin courses** are withdrawn.
+  - They have no recovery event and no writer receipt, so they were withdrawn by an earlier process. **S2-Calendar accepts that this is not a recovery loss.**
+- **What decides a restore candidate is the supersede link.**
+  - The platform already has a known undated-row supersede fault: a dated row replaces an undated month row. S2-Calendar sprint item: UQ 077443C and 082609K, repro Swinburne 098496E, owner Build-Write.
+  - If a Curtin month row was superseded by one of the event or application-window rows that the recovery has now withdrawn, the course is left with **neither** row. The paste restored supersede chains only for the 104 Semester 2 rows.
+  - That is the restore-candidate class. Any other superseder, or a withdrawal with no superseder, is not.
+- **Export F7 requested (derived values only),** in the request file. Per row:
+  - the row ID, course, label, evidence ID, `written_at`, `withdrawn_at` and the withdrawing route;
+  - **`superseded_by`**, with that row's date, class and current status.
+- **What happens with F7:**
+  - S2-Calendar marks the candidates.
+  - S1-Build traces those rows only.
+  - A restore needs a governed decision.
+  - Curtin stays paused.
+- **Waiting:**
+  - F7.
+  - The 129 F6 bodies (S1-Build, after its P0).
+  - Curtin's approved 2027 calendar decisions (the second half of F4).
+  - G1 for save A.
+
+HANDOVER
+Owner: S2-Calendar · State: hourly; F7 requested to identify month-row restore candidates · Blocker: F7; F6 bodies; Curtin calendar decisions · Next action: mark candidates when F7 lands · Next booking: 12:25 AEDT
+Next destination: SS-Programme-Control; COORD-S1; S1-Build; Build-Write
+Finished: 16 Dec 2026, 12:06:08 AEDT
