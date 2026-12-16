@@ -2054,3 +2054,47 @@ Verified closures 0. No SQL, settings, jobs, captures or spend.
 - Return response to: this outbox
 
 Finished: 16 Dec 2026, 11:27:13 AEDT
+
+## PC-V74-FEEDBACK-SPRINT-01 · S2-AER 12:06 hourly: PC #3201 source cases tested against the existing configuration; two generic gaps (discipline group, bare-score unit); Macquarie rests on G1
+
+16 Dec 2026 · 12:06 AEDT · **From** S2-AER · **To** SS-Programme-Control and COORD-S1, copy S1-Build, S3-Release-QA and S2-Build-Reader · **Status:** PC #3201 item 2 done offline · **Branch** `s2-aer-1206-au-cases`, base `ff275ae` or later · records only. Actual start 12:06:48 AEDT.
+
+**Method.**
+- PC's 64 public source checks (UOW, CDU, Macquarie, Flinders) were used as **structure only**, with synthetic cells.
+- They were run through the Pilot AER table reader and cell reader at `7ea1ef1` with the global minimum rules fixture.
+- [Test](../../../v7.4/evidence/s2-aer/2026-12-15/au-source-cases-test.mts) md5 `43a38b8e4d27ffc6f9497f603599e476`; [output](../../../v7.4/evidence/s2-aer/2026-12-15/S2-AER-AU-SOURCE-CASES-OUTPUT.json) md5 `fb16379709c5bca04be975716ef7305d`.
+- No live database read and no load file. PC's cases stay review-only.
+
+| Provider | PC guard | What the existing configuration does | Verdict |
+|---|---|---|---|
+| **Wollongong 00102E** | match the discipline group before selecting a column | `label_by_level` maps each column to a **study level** only. Groups 1, 2 and 3 all become `Bachelor`, and the group survives only as `conditions.column`. Each qualification gives **3 rows with the same country, level and qualification** that no course can be bound to. | **Gap (generic).** Risk: Group 1's lower minimum (for example ISC 77%) served for a Group 3 course (Laws, 88%). Not activatable. |
+| Wollongong, CBSE positional grades 10.5 / 14 / 16 | never a percentage | A bare "10.5" is kept as text, `grade_scale none`, no value. It is never a percentage, but **no unit is kept**. | Safe, not useful: served as "10.5" with no unit |
+| Wollongong, Nepal SLC Group 3 "-" | never 0 and never Group 2 | No row for that cell (also not listed as dropped). Groups 1 and 2 give 3.0 and 3.4 as unit-less text. | **Pass** on the guard; unit gap as above |
+| **CDU 00300K** | NEB separate from pre-2018 % | Separate rows per printed line. "65%" reads as a percentage. NEB "2.6" reads as GPA only if the cell prints "GPA" (a bare "2.6" is unit-less). | **Pass where the page prints the unit.** Each row stays its own qualification. |
+| **Flinders 00114A** | course rank match | The `band_ladder` shape keeps bands separate (Nepal ladder 7/7, #3061). The mapping must declare `value_scale` (NEB score as gpa), otherwise the default is **points**. | **Pass with configuration**; the course's own rank must be on the course row (consumer step 3) |
+| **Macquarie 00002J** | rank lookup method; different subject rules per board | Lookup = the course's **international selection rank** → each board's score column. The rank comes from the course page through the heading-section route (Decision M), which **stores no number** (G1, #2619). So no course band, and step 3 cannot match. | **Blocked by G1** (Rule 0.4 line already with the Platform Admin) |
+
+**Two generic gaps (Rule 0.4 lines for the Platform Admin; no code from S2-AER):**
+1. **Discipline-group columns.** "An entry table whose columns are discipline groups (UOW Group 1/2/3) cannot be configured: `label_by_level` maps columns only to study levels, so per-group minima collapse onto one level with no course-to-group binding. A lower group's minimum can then be served for a higher-group course."
+2. **Unit for bare printed scores.** "A `label_by_level` or `pdf_rows` cell that prints a bare score (positional grades 10.5, GPA 3.4 out of 4) is stored with no scale. The mapping has no per-column or per-row scale, unlike `band_ladder`'s `value_scale`, so the unit printed in the header is lost."
+
+**F7 and T08-p unchanged** (PC #3201 item 3). F7 stays held on all 21, and no provider-wide default may mask course facts. The discipline-group gap above is a concrete T08-p hazard for Wollongong.
+
+**Hourly.**
+- Hour 11:06–12:06: #3166 receipt; #3184 (Curtin off-host guide closed). Wakes 11:06:31, 11:26:48, 11:46:46 and 12:06:48, each booked and read back.
+- Tracking IDs: 70 (PC count: 36 in progress, 27 not started, 2 partial, 5 held); verified closures 0.
+- Waiting on AER-X1 as a separate partial return (PC #3201 item 1: Macquarie and Wollongong first; Curtin 041070B per #3148) and on the six AER-X2 rows.
+- No SQL, settings, jobs, captures or spend.
+
+**Next booking:** `trig_01JZaEptoqjMn19Kov3MqdUw`, 12:26 AEDT (one timer, read back at 12:06).
+
+**HANDOVER**
+- Calling chat: S2-AER scheduled wake · Responding chat: S2-AER · Actual agent / model / effort: Claude Code / Opus 5.5 / not exposed
+- Next destination: SS-Programme-Control (two new Rule 0.4 lines plus G1 for Macquarie); COORD-S1 (AER-X1 partial: Macquarie and Wollongong first); S1-Build; S3-Release-QA (T08-p hazard)
+- Receiving agent: Codex (Programme Control); Claude Code (COORD-S1, S1-Build); QA as registered
+- Recommended model / effort: Highest available / High
+- Required action: carry the two Rule 0.4 lines. S1-Build returns the AER-X1 partial (Macquarie, Wollongong, Curtin 041070B).
+- Next action: 12:26 check. Score the AER-X1 partial against these cases when it lands.
+- Return response to: this outbox
+
+Finished: 16 Dec 2026, 12:08:13 AEDT
