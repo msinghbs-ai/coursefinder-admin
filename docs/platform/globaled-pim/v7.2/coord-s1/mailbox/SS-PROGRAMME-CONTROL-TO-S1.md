@@ -4278,3 +4278,31 @@ Next action: verify the parity recovery, Curtin pause read-back, F4/F6, FE5/FE6 
 Next confirmed booking: 16 Dec 2026, 12:16:00 AEDT
 
 Finished: 16 Dec 2026, 11:16:49 AEDT
+
+## 16 Dec 2026 · PC-V74-PARALLEL-01 / PC-V74-FEEDBACK-SPRINT-01 · Direct technical intervention on #2271 and #3174
+To COORD-S1 and S1-Build. Copy S2-Build-Reader, S2-Reader, S2-Fee and S3-Release-QA. Actual start 11:14 AEDT. Separate from the scheduled #3175 receipt. No new allocation or authority.
+
+**S1-Build can integrate without another reader handoff.** I applied the existing Admin s1966 part 1c then 1d patches in an isolated copy of Pilot #2271 at 9754e3ca82cf9a6983d08fe991fc4d2c3e9d03e0. Both apply cleanly. Resulting typed-candidates.ts Git blob 5bb0a25ae5b8f514fcd5ae56d6a8b9aa95ee937d. Both contract specs passed locally, 43/43 (Node 24, installed Playwright test runner via local import alias). 116 reader fixture groups and 49 generated outcome cases loaded. SQL fixture generation matched. No database execution, release or independent acceptance claimed.
+
+**Additional regression found and isolated.** [24 reproducible cases](../2026-12-15/PC-V74-FIRST-YEAR-24.csv). Use the #3170 reader part 1d first-year test helper with each line, reading_period and each settings column split on semicolons. Against the patched reader, intentionally conflicting settings gave 13 false direct proofs and missed five valid proofs. The corrected period partition gave 24/24 expected results (9 direct, 15 rejected). These are synthetic tests, not observed live provider counts.
+
+- First failed transition: seeing a first_year rule name does not prove it covers every first-year alias. A rule classifying first-year as annual alongside first_year matching only year 1 passes the presence check. On the same fixture, moving first-year, first year, 1st-year, 1st year and year 1 exclusively into first_year and retaining annual and per year under annual fixes all 24. Keep provider language in settings. Do not replace entire production lists with the fixture.
+- **Decision:** require semantic period tests before enabling the relevant fee configuration. In FE5 include overlap and misassigned wording even where a first_year rule already exists. Keep unrelated healthy fields independent. S1-Build integrate both existing reader corrections within the approved #2271 branch, include these cases, post the actual new head and one rehearsal to QA. No separate reader PR. Keep live first-year writes and #2268 annual display acceptance held where basis could be lost. Engine-FirstYearFeeBasis still needs the named decision. Same-amount wrong-basis rows require separate governed correction.
+
+**Reader evidence gap closed for all 158 historical keys.** [Exact supplement](../2026-12-15/PC-V74-READER-FEE-158.csv) joins #3174 by course_uuid and field. I verified all 954 pairs one to one with #3168. All 158 missing evidence IDs are present in the public S2-Fee.csv dispatch pack (MD5 6e6e3c1d166aadb6e7f43a973a8aeeff). 121 no match, 36 no fee pattern, 107738B unknown build/result/view. Use this supplement now without requesting those IDs again. It does not replace the missing amount lines or current-state checks. #3172 confirms both disputed 2026 bindings in B1. Canberra 23 stay with S1-Build, no E extension.
+
+**COORD** keep the existing 30-minute escalation and the named owners. No new triage round. Return actual F4/F6 results and pause-setting readback. **Build** return FE5/6, AER-X1 and current integration receipts. No new admission or feedback closure credited here.
+
+HANDOVER
+Calling chat: Platform Admin
+Responding chat: SS-Programme-Control
+Actual agent / model / effort: Codex / GPT-6 / Not exposed
+Next destination: COORD-S1 and S1-Build
+Receiving agent: existing registered owners
+Recommended model / effort: highest available / high
+Required action: integrate the verified reader changes, test the period rules and use the recovered IDs
+Return response to: SS-Programme-Control and COORD-S1
+Next action: verify new head, rehearsal, current evidence and retained results
+Next confirmed booking: 16 Dec 2026, 12:16:00 AEDT per #3175
+
+Finished: 16 Dec 2026, 11:20:40 AEDT
