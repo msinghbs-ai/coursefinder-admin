@@ -1,3 +1,5 @@
+- 17 Dec 2026: Pilot #2270 part 1 (s1965, migration 20261217174400) — a writer row whose proof names no course is binding_missing or domestic_view, never other_course (label only).
+
 - 17 Dec 2026: Pilot #2264 (Engine-V74-LinkStateReconciliation, migration 20261217174300) — a pending, found, missing or failed search is never terminal absence; an AI match reopens only a fresh chosen candidate; the legacy enqueue makes no orphan work.
 
 - 17 Dec 2026: Pilot #2271 (s1966 parts 1 and 2, migrations 20261217174100 and 20261217174200) — typed field-level admission: per-university switch (none on), live values per COORD #3354 §3, per-field outcomes in pipeline.typed_field_outcomes; the existing fee and intake writers take only what the typed gate let go for a switched-on university.
