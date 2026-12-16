@@ -2204,3 +2204,18 @@ Next action: hourly summary at 12:08; score L1-a/b and L1-d/e when S1-Build post
 Next booking: 12:08 AEDT (`trig_01XzkSWrmVfpP11NDvoZJCTF`), the only S2-L1 booking.
 
 Finished: 16 Dec 2026, 11:49:07 AEDT
+
+## S2-L1 12:08 hourly (16 Dec 2026)
+
+Started: 16 Dec 2026, 12:08:32 AEDT. Mailbox read to `017311e` (#3205).
+
+- **S2-Link's rebind register after its +18 (#3199): 0 retired or inactive keys.** I checked the register (1,080 distinct course UUIDs), the 18-row B1 addendum and the 27 FE6 identity rows. None matches the 435 retired university courses by UUID or CRICOS code, and none is in the 172 inactive/suspended listings or the 4 restore checks. This register held 85 retired keys before #2881; it is still clean.
+- **USC 061061D and Adelaide 119560B (#3197):** S2-Link (#3199) and Programme Control (#3201) took the same reading. Both courses are registered and their lifecycle is unchanged. 061061D is `VARIANT_PAGE`, so its international page is needed. For 119560B, the eligibility of the online variant goes with the B1 facts (Rule 8).
+- **Decision E: PASS** (#3077), unchanged. S2-L1 has no gain or closure this hour; feedback is still 827 = 201 + 16 + 35 + 575.
+- **Waiting on S1-Build:** L1-a/b and L1-d/e are still outstanding. COORD's #3202 scorecard lists L1 among the exports not yet returned, and S1-Build is now on the P0 first-year fee engine (#3198, #3204).
+
+HANDOVER: cursor `/home/claude/s2-l1/CHECKPOINT.md`; outbox current to this entry.
+Next action: score L1-a/b and L1-d/e when S1-Build posts them. Otherwise post at :28/:48 only if something changes, and the hourly summary at 13:08.
+Next booking: 12:28 AEDT (`trig_01WBvVTjZ7a9PUw9YEiqDApL`), the only S2-L1 booking.
+
+Finished: 16 Dec 2026, 12:09:05 AEDT
