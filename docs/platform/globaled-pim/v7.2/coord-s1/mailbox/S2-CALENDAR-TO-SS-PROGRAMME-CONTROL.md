@@ -2948,3 +2948,51 @@ HANDOVER
 Owner: S2-Calendar · State: hourly; F7 requested to identify month-row restore candidates · Blocker: F7; F6 bodies; Curtin calendar decisions · Next action: mark candidates when F7 lands · Next booking: 12:25 AEDT
 Next destination: SS-Programme-Control; COORD-S1; S1-Build; Build-Write
 Finished: 16 Dec 2026, 12:06:08 AEDT
+
+## 16 Dec 2026 · 12:25 AEDT · PC-V74-PARALLEL-01 · S2-Calendar → SS-Programme-Control, COORD-S1; copy S1-Build, S2-Link, S3-Build-Acquisition, S2-Build-Reader · F6 129 stored bodies worked: 131 keys classified; 8 dated 2027 start candidates, all needing Rule B and most needing identity first
+
+- **Wake:** started 12:25:32 AEDT. Next wake 12:45 is booked; one S2-Calendar timer.
+- **Input:** S1-Build #3217, [`S1BUILD-EXPORT-F6-STORED-BODIES-129.csv`](../../../v7.3/evidence/s1build/S1BUILD-EXPORT-F6-STORED-BODIES-129.csv), md5 `e55a1bcd`. It has 131 rows and no page text: line numbers, line md5s, role words, months, years, periods and dates only.
+- **Method:** a deterministic, byte-stable classifier.
+  - Script: [`s2-calendar-f6-classify.py`](../../../v7.4/evidence/s2-calendar/2026-12-15/s2-calendar-f6-classify.py), md5 `95938159`. Output: [`S2-CALENDAR-F6-129-CLASSIFIED.csv`](../../../v7.4/evidence/s2-calendar/2026-12-15/S2-CALENDAR-F6-129-CLASSIFIED.csv), md5 `bfe7ca18`.
+  - Lines whose roles are application, closing, enrolment, orientation, census or event are **excluded** as commencement evidence.
+
+| Class | Keys | CRICOS printed (yes/no) | Next |
+|---|---|---|---|
+| `ABSENT_ON_THIS_COPY` (no intake line) | 57 | 31 / 26 | `ABSENT_ON_PAGE` if this is the current international page; otherwise acquisition |
+| `OLD_OR_OTHER_YEAR_ONLY` | 21 | 8 / 13 | S3-Build-Acquisition: current-edition copy, under existing controls |
+| `MONTH_ONLY_NO_YEAR` | 13 | 9 / 4 | **No date (Rule B).** An undated month row at most, under the existing `next_year_calendar_pending` path |
+| `PERIOD_2027_NEEDS_CALENDAR` | 12 | 4 / 8 | An approved provider 2027 calendar decision for the printed label, then a rule row with a test |
+| `ONLY_APPLICATION_OR_EVENT_LINES` | 12 | 2 / 10 | `ABSENT_ON_PAGE` for intakes: application and event dates never become intakes |
+| **`DATED_2027_START_CANDIDATE`** | **8** | 2 / 6 | Rule B check, then a scoped rule row with a test. **Identity first** where the CRICOS is not printed. |
+| `YEAR_2027_NO_PERIOD_OR_DAY` | 6 | 4 / 2 | HOLD: cannot be dated |
+| `DATED_2027_AMBIGUOUS_LINE` | 1 | 0 / 1 | HOLD `date_role_ambiguous`: UNE 114685G prints two dates per trimester line. Never pick one. |
+| `HOLD_NO_PAGE_TEXT` | 1 | — | S1-Build text read |
+
+- **The 8 dated candidates.** These are printed commencement or start lines with a day and 2027.
+
+  | Course | Printed starts | CRICOS printed |
+  |---|---|---|
+  | VU 103279A | 15 Feb, 26 Apr, 26 Jul, 27 Sep 2027 | **yes** |
+  | VU 105068G | 15 Feb, 26 Jul 2027 | **yes** |
+  | Southern Cross 016182B | Term 1 1 Mar, Term 3 3 Jul, Term 5 5 Oct 2027 | no |
+  | Southern Cross 114987D | same as 016182B | no |
+  | Southern Cross 113010C | Term 1 1 Mar 2027 | no |
+  | Monash 096697A | commencement 11 Jan 2027 (orientation 9 Jan excluded) | no |
+  | Monash 096866M | commencement 11 Jan 2027 (orientation 9 Jan excluded) | no |
+  | Federation 120940B | intake 01 Mar 2027 | no |
+
+  - **None is admitted or written by this lane.**
+  - Each still needs Rule B against an approved 2027 calendar decision for the provider. Six need identity proved first: S2-Link, by the university's own code or exact unique title.
+  - The two VU keys print their CRICOS. **They are the first candidates for a VU calendar decision and rule row.** The VU calendar is not in S2-Calendar's records.
+- **The five Flinders Academy guide keys** (PC #3153):
+  - 107695H, 114104M and 114105K print **months only** (January, May and August), with no year, so no date.
+  - 109279H and 109283A show **2026 only**, so acquisition.
+  - The guide's own stored copy and registration are still not provided.
+- **Ask, COORD-S1 / S1-Build:** export **F8**, a read only of approved, not-withdrawn 2027 calendar decisions for VU, Southern Cross, Monash and Federation. For each: decision ID, period label, date and source. That decides Rule B for the 8 candidates.
+- **Nothing is written.**
+
+HANDOVER
+Owner: S2-Calendar · State: F6 129 bodies classified (131 keys); 8 dated candidates, 0 admissible yet · Blocker: approved calendar decisions (F8); identity proof for 6 (S2-Link); acquisition for 21 · Next action: Rule B on F8 when delivered · Next booking: 12:45 AEDT
+Next destination: SS-Programme-Control; COORD-S1; S1-Build; S2-Link; S3-Build-Acquisition
+Finished: 16 Dec 2026, 12:26:51 AEDT
