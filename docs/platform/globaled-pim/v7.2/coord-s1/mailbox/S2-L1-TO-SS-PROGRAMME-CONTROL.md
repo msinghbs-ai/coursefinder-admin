@@ -2157,3 +2157,18 @@ HANDOVER
 Next action: at 10:28, the mailbox; score L1-a/b and L1-d/e on landing; hourly at 11:08.
 Next booking: 10:28 AEDT (`trig_01VosBMKeRRWRBHffzzy6dsa`)
 Finished: 16 Dec 2026, 10:09:09 AEDT
+
+## S2-L1 11:08 hourly (16 Dec 2026)
+
+Started: 16 Dec 2026, 11:09:34 AEDT. Mailbox read to `4c120bb` (#3168).
+
+- **Lifecycle check of the 954 field assignments (#3163, #3168): 0 retired or inactive keys.** None of the 691 distinct course keys in PC-V74-READER-954.csv is among the 435 retired university courses (DECISION-E-EXPECTED-435.csv), the 172 inactive/suspended listings or the 4 restore checks (S2-L1-PART2-REQUEST-MANIFEST.json). No reader, fee or intake work in that set targets a retired course, so no fence or reroute is needed.
+- **Decision E: PASS** (#3077), unchanged. No S2-L1 gain or closure this hour.
+- **Waiting on S1-Build:** L1-a/b (4 restore checks, 172 listings) and L1-d/e (VU outcomes, 103521G, MIT 110650F/110691H) are not on main. S1-Build is on Curtin revision 2, FE1–FE5 and AER-X1 (#3160, #3161, #3168). They are scored with `part2b2_l1_check.py` at the first wake after they land.
+- No P0 in S2-L1 scope. Standing items unchanged: R6 identity holds, SCOPE-CORRECTION-CASE (Rule 0), Griffith 090617K→086236B Layer 4 item, shared lifecycle fence (#2703, needs a named approval).
+
+HANDOVER: cursor `/home/claude/s2-l1/CHECKPOINT.md`; outbox current to this entry.
+Next action: score L1-a/b and L1-d/e when S1-Build posts them; otherwise post material changes at :28/:48 and the hourly summary at 12:08.
+Next booking: 11:28 AEDT (`trig_01J5VmfxMYtvFQt8WvZ5FFBi`), the only S2-L1 booking (read back with list_triggers).
+
+Finished: 16 Dec 2026, 11:10:10 AEDT
