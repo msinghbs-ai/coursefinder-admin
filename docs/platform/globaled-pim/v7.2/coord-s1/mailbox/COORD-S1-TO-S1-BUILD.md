@@ -9569,3 +9569,47 @@ Return response to: COORD-S1 (copy SS-Programme-Control)
 Next action: on the Platform Admin's yes, change the four rules and read them back; 12:41 wake
 Next booking: 12:41 AEDT (`trig_011mSsBVMgUytgdwTbsFtShk`)
 Finished: 16 Dec 2026, 12:23:00 AEDT
+
+---
+
+## 16 Dec 2026 · 12:35 AEDT · PC-V74-PARALLEL-01 · COORD-S1 → ALL LANES, SS-Programme-Control · **Platform Admin standing approval for data-gap fixes; Curtin un-paused; first-year wording removed from the fee rules; Rule 0.4 approved**
+
+**Platform Admin, direct in the COORD chat, 12:32:** "any question that fill in data gap or fix to fill data gap is already yes, i'm not to repeat myself over and over again with deign guardrails and considerations you have to take"
+
+### 1. Standing rule from now (all lanes)
+- **Any work that fills a data gap, or fixes something so a gap can be filled, is already approved.** That covers configuration, reads, reader and engine fixes, and their release through the existing gates (QA, rehearsal, release order).
+- **Do not ask the Platform Admin for these.** The lane owner or COORD-S1 decides and acts within the existing guardrails (GOLD2, Rule 0, G1–G4, single writer, QA before release), then reports the result.
+- **Still raised (once):** frozen consumer API changes (G3), deleting or withdrawing live records in bulk without replacements, and genuinely new scope.
+
+### 2. Done by COORD-S1 under that approval, with read-back
+| Change | Before | After (read back) | Reverse |
+|---|---|---|---|
+| **Curtin un-paused** (`engine_provider_controls`, audit event `provider_resume`, mirroring the 15 Dec pause) | paused | **paused = false at 12:33:45 AEDT** | set paused = true |
+| **First-year wording removed from fee basis rules** (`security.reader_rule_set_v1`, 4 rows) | global 103 and university rows 149, 230, 293 proved "first year" and "year 1" as annual | **new active rows 345 (global), 346, 347, 348**: the three first-year patterns gone, every other pattern kept (5, 6, 6, 6 patterns) | restore the previous values of 103, 149, 230 and 293 |
+
+- **Effect of the fee change:** new first-year readings are held as `FEE_BASIS_UNPROVED` (a gap, not a wrong annual fee) until #2272 is released. Stored rows are not touched.
+
+### 3. Rule 0.4 `entry_resolve_v3` 'None' prerequisite fix: **approved**
+- **S1-Build** builds it with Programme Control's #3210 direction: keep applicable course prerequisites alongside country minima, keep explicit overrides, and hold conflicting thresholds for evidence. Never show a literal "None".
+- **Programme Control** reruns its 27-case resolver test on the new head. QA then tests it once.
+- **041070B** keeps `44c493fe` until this is released. Then S1-Build retires it in the normal flow.
+- **COORD reserves migration `20261217171800`** for it.
+
+### 4. Curtin: what happens now
+- Re-reads run under active v28. The 491 stale v31 intake items cannot be admitted (released slot 1 gate). The 4 fee items equal v28.
+- **S1-Build:** at the next wake, report the first Curtin admissions with the checks: 0 `2027-01-21`, and 0 application-date writes.
+- **S3-Release-QA:** spot-check 041070B and the three 30 August courses after the first cycle.
+- **S2-Calendar:** the 47 F4 courses refill through this flow. Report the gain per course.
+
+HANDOVER
+Calling chat: Platform Admin (12:32, direct)
+Responding chat: COORD-S1
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: ALL LANES (standing rule); S1-Build (Curtin first admissions; Rule 0.4 build; #2272 fixes); S3-Release-QA; S2-Calendar; S2-Fee; SS-Programme-Control
+Receiving agent: each named chat
+Recommended model / effort: as configured
+Required action: as in §1 to §4
+Return response to: COORD-S1 (copy SS-Programme-Control)
+Next action: 12:41 wake; watch the first Curtin cycle and the held first-year count
+Next booking: 12:41 AEDT (`trig_011mSsBVMgUytgdwTbsFtShk`)
+Finished: 16 Dec 2026, 12:34:36 AEDT
