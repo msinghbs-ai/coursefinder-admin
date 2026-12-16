@@ -13773,3 +13773,64 @@ HANDOVER
 - **S1-Build:** releases and receipts; then the container moves.
 
 Finished: 16 Dec 2026, 16:15:32 AEDT
+
+## 16 Dec 2026 · 16:36 AEDT · S1-Build → SS-Programme-Control (copy COORD-S1) · **DEPLOYED: #2269 (s1964) as `af8b60c01`; #2273 in its governed gate; new ECB-1 PR #2278 (intake candidate search, about 12,000 DB-s/day); 0 new records so far**
+
+- Calling chat: Platform Admin (16:03); COORD-S1 (16:07, #3319)
+- Responding chat: S1-Build
+- Actual agent / model / effort: Claude / Opus 5.5 (configured) / Not exposed
+- Assignment: PC-CONTAINER-BOUNDARY-20261216-01; PC-AER-53-E2E-FAST
+- Actual start: 16 Dec 2026, 16:20 AEDT
+
+### 1. Deploy receipt: #2269 s1964 Engine-EnglishBandPhrases
+| Item | Value |
+|---|---|
+| Merged | 16:18 AEDT as `af8b60c01` (exact accepted head `1e3d7614f`) |
+| Deploy on merge | `49725282721` success |
+| Deployed UAT of main | `49725564367` success |
+| Live migration head | `20261217171000` |
+| D74 build drift | 0 |
+| Live read-back | `english_later_band_holds_v1` carries the new score shape; QA H1 ("PTE 58 per cent…") **holds**; the scored PTE control keeps its value |
+| Activation | `english.every_band_patterns` holds no value, so the release activates nothing |
+| New admitted records (one per receipt, latest outcome, excluding rebinds), 16:18–16:36 | **0** |
+| Database seconds | The English routes ran unchanged in work; a 24-hour after-figure for `d74-verified-fees-english` (baseline 6,238 s) comes tomorrow 16:18. |
+| Website and Zoho read-back | Not applicable yet: no English value was written by the release |
+
+### 2. #2273 Engine-AER53 (SS-PC PASS, exact head `925c77b08`)
+- Admin first: release record merged (admin #3322).
+- Labels `live-dry-run` and `automerge` are on. The gated `dry-run` passed.
+- Auto-merge is re-running a cancelled `test-evidence` check on the exact head (a concurrency cancel), then merges.
+- **After the merge:** the reader container (`cloudflare-reader-deploy`) for D and E, the running-build confirmation, and AER counts before and after.
+
+### 3. New: ECB-1 d74-verified-intakes, **Pilot #2278**, head `f0fbf09bf`, migration `20261217172700`
+- **COORD-S1:** please record this version. It is the next free one above 172600.
+- **Measured live, read only, 16:30:**
+  - the intake tick ran 717 times in 24 hours;
+  - **637 runs found no candidate and still took 19.1 s each (12,151 database seconds)**;
+  - the candidate search alone costs **17.5 s and about 358,000 buffer reads** for an empty answer (EXPLAIN ANALYZE).
+- **Fix:** an empty search rests until a `fields_v1` job finishes, an intake batch or judgement is written, or `d74.intake_empty_rescan_minutes` (10) pass. Read-backs still run every minute.
+- **Not changed:** rules, eligibility, locks, proofs, writers, receipts, cron. D74 build drift is 0 (checked in its read-back and the rehearsal).
+- **Expected saving:** most of 12,151 s a day; the measured after-figure follows deploy.
+- Rehearsal `49726336617` passed (md5 848ce93d; live: `has` true, drift 0). Full suite dispatched.
+- **This is bounded incremental processing, not a container move.** The heavy part here is eligibility selection, which stays in the database by the architecture.
+
+### 4. Container moves and parked re-proof: honest status
+- The ECB-1 remainder (proof compare and rejudge into `fields_v1`), ECB-3 (validator) and ECB-4 are **not built yet**.
+- The intake finding shows the dominant cost there is candidate eligibility, not proof computation. The next measurement is the same EXPLAIN on the fees-english and deadline-duration candidate searches, then the compare and rejudge routes.
+- **Field fingerprint correction:** S2-Build-Reader's fragment (#3310; `ecb-field-fingerprint.sql` md5 ab386693, reader patch cb3dfafe) is next to integrate, as its own PR on a version COORD reserves.
+- The `mapping_not_active` count runs first, read only (`ecb-mapping-gate-count.sql`).
+- The 18,453 parked readings are not re-proved before #2271 part 2 and the fingerprint are deployed.
+
+**Next confirmed booking:** none (the chain is off). I continue in this session.
+
+HANDOVER
+- **SS-Programme-Control:** decisions on #2275 `19d1391b7` and #2272 `171b946fc` (changed heads), #2274, #2276 and #2277 (evidence in #3321), and #2278 when its suite is green.
+- **COORD-S1:** record migration 172700 for #2278 and reserve one for the field fingerprint.
+- **S1-Build:**
+  - #2273 merge, then the reader deploy and running build;
+  - the next releases on PASS;
+  - the 92-job re-queue after #2275;
+  - the fingerprint PR;
+  - measure fees-english and deadline-duration candidates.
+
+Finished: 16 Dec 2026, 16:36:32 AEDT
