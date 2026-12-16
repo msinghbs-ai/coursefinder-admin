@@ -55,3 +55,6 @@ One migration, plus `d74-proof.ts` and the screens in step 6. No new table.
 **Step 1 must also read the platform-wide wording.** A university's `fees.period_patterns` can name only part of the first-year wording, for example "year one" but not "first year". Then its annual list still wins. So the proof, in SQL and in `d74-proof.ts`, must test the `first_year=` entries of the platform-wide row beside the university's own, as `#2271` part 1e does. Today `security.reader_rule_v1` returns the university's list **instead of** the platform's.
 
 **Step 7, first:** set the platform-wide `first_year=` entry. Wording tested here: `first_year=first[- ]year|1st[- ]year|year (?:1|one)`. Add Programme Control's 24 cases to the tests of both proofs.
+
+## Added 12:15, 16 Dec 2026, after reading Pilot #2272 at `f3615091e`
+**Missed in this specification: step 3b, the previous-year rule.** `security.course_previous_year_supersede_v1` (s1764, run by a trigger on every fee write) retires an older active fee when a reporting-year fee of the same course, type and audience becomes active. It does not compare the basis, so a 2027 first-year fee retires the 2026 annual fee. It must compare `security.fee_basis_family_v1` of both rows. Proof and the edit: `s1967-review-check.mjs`.

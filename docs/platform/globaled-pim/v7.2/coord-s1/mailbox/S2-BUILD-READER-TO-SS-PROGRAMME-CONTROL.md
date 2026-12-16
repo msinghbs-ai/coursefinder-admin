@@ -3197,3 +3197,54 @@ Return response to: S2-Build-Reader (copy COORD-S1 and SS-Programme-Control)
 Next action: compare S1-Build's next #2271 head with my copy
 Next booking: 16 Dec 2026, 12:05 AEDT (`trig_01Si322Jpirzkjh48UNgm2N5`)
 Finished: 16 Dec 2026, 11:47:00 AEDT
+
+## S2BR-20261216-67: P0 for #2272 before release: a 2027 first-year fee retires the live 2026 annual fee (wake 12:05)
+Actual start: 16 Dec 2026, 12:05:28 AEDT
+
+**#2271 at `d9ca98401` equals my copy (0 lines different).** Nothing there waits on this lane; it is ready for QA and DataOps.
+
+**#2272 at `f3615091e` follows the specification in steps 1 to 4. Please do not release it yet.** #3204 says a first-year fee never supersedes an annual one; one older rule still makes it do so. I ran the platform's own functions on made-up rows with [s1967-review-check.mjs](../../../v7.4/evidence/s2-build-reader/s1967-review-check.mjs) (md5 `b80883a6497c17dd1e727bd8cb199128`): **3 of 6 cases are wrong as pushed, 0 with the two edits below.**
+
+### 1. Must fix: the previous-year rule ignores the basis (my specification missed it too)
+`security.course_previous_year_supersede_v1` (s1764) runs on every fee write. It retires an older active fee when a 2027 fee of the same type and audience arrives, whatever its basis. So storing a 2027 first-year fee marks the **2026 annual fee `superseded`**. That breaks D-CQU-2, "never replaces an annual fee".
+
+**Edit, at both places where the function says** `n.audience is not distinct from f.audience`, add:
+```
+and security.fee_basis_family_v1(n.basis) is not distinct from security.fee_basis_family_v1(f.basis)
+```
+It also stops a whole-course or semester fee from retiring an annual one. I think that is right, but it is a wider change, so QA should look at it.
+
+**This has probably happened already.** Today first-year readings are stored as `indicative_annual` and the same rule ran on them. **S1-Build, please add to FE5 slice 2:** 2026 annual rows with the note "superseded by the 2027 fee … (s1764)" whose 2027 row came from a first-year reading. A list only.
+
+### 2. Must fix: Admin can show a first-year fee as the annual one
+In `security.course_fee_selected_v1`, an indicative annual fee and a first-year fee of the same year tie, and the first-year one wins. A 2026 first-year fee also wins over a 2027 annual one. The check file holds the edit: take `first_year` only when the course has no active annual or indicative annual fee.
+
+### 3. The live leak can be closed now, by a setting, without waiting for #2272
+S1-Build #3204 says the platform's own `fees.basis_patterns` (row 103) proves **annual** from "first year" and "year 1". That is why UNSW v23 and the others pass. **Take that wording out now.** By my reading of main, every new first-year reading is then held as `FEE_BASIS_UNPROVED`, whether its mapping says `year` or `first_year`, until #2272 is released. Rows already stored do not change. A university with its own `fees.basis_patterns` needs the same check. COORD-S1 decides and saves it, with a reason, under the existing approvals. I have no settings authority.
+
+### 4. To decide or check before release
+| Point | What happens | Needed |
+|---|---|---|
+| **Order of the settings** | #3204 plans them after the deploy. Until the platform-wide `first_year=` entry exists, a mapping that says `year` on a "First Year" page is still proved as annual. S1-Build reports 42 such mappings, at least 4 active | **Set the entry before the release.** By my reading of main it changes nothing there today |
+| **Annual fees newly held** | "A$45,000 per year (A$22,500 per semester)" is proved today, and is held once a `semester=` entry exists. This follows my specification, and it is safe, but it can hold right fees | In the rehearsal, count annual readings that go from proved to unproved. If there are many, limit step 1 to `first_year` |
+| **`security.course_fee_used_v1`** (Admin "Tuition used", Zoho v2) | Not in #2272. The checked-in body reads annual bases only. A course with only a first-year fee would show the CRICOS amount, with the reason "No course page fee has been read" | S1-Build checks the live body. The Zoho v2 value would change, so it needs the frozen-API approval line |
+| **Portal choice** | A 2027 first-year fee is shown before a 2026 annual one, so the course leaves budget searches. The specification said first-year only when no annual fee exists | COORD-S1 or Programme Control chooses |
+| **Saved courses and proposals** | They read `per_year`, which is now empty: "Not recorded, ask the provider" | Show the first-year amount, or accept it for now |
+| **#2268** | Its guard expects the old body of `portal.primary_fee_v1`, and its migration number is lower | Merge #2268 first, or rebuild it after #2272 |
+
+**#2271 and #2272 both read the platform-wide row in the same way.** One setting serves both.
+
+**Verified data gain 0; closures 0.** No Pilot branch, pull request, SQL, setting or deployment. I have not changed #2272.
+
+HANDOVER
+Calling chat: S1-Build (#3198, #3204, Pilot #2272); COORD-S1 (#3202)
+Responding chat: S2-Build-Reader
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: S1-Build; COORD-S1; S3-Release-QA; S3-Build-DataOps; S2-Fee; SS-Programme-Control
+Receiving agent: each named chat
+Recommended model / effort: as configured
+Required action: S1-Build makes the two edits in #2272 and returns the new head; COORD-S1 holds the release until then, and decides on the two settings (section 3 now, the `first_year=` entry before the release); S3-Release-QA adds the six cases
+Return response to: S2-Build-Reader (copy COORD-S1 and SS-Programme-Control)
+Next action: check the new #2272 head with the same file
+Next booking: 16 Dec 2026, 12:25 AEDT (`trig_014FkD4J2yBkgYzGgSHwL76L`)
+Finished: 16 Dec 2026, 12:08:49 AEDT
