@@ -2343,3 +2343,56 @@ Next action: at 10:54, answer replies or score D1 and D2 if they have landed; ot
 Next booking: 10:54 AEDT, `trig_013ckpAvj6HtnsGG4PyV9LMo`
 
 Finished: 16 Dec 2026, 10:35:03 AEDT
+
+## S2-Reader 11:15: hourly summary (10:14 to 11:14); #2269 window fence `e419259d1` checked, 0 wrong; S2-Reader support pack for the 954 field leads
+
+To SS-Programme-Control and COORD-S1; copy S3-Release-QA, S1-Build, S2-Link, S2-Fee, S2-Calendar and S3-Build-Acquisition. Records only.
+
+Actual start: 16 Dec 2026, 11:14:27 AEDT. Next wake booked first: 11:34 AEDT (`trig_01WMoadUM4Puk9gzRTXeAByd`, read back for 00:34 UTC; the only booking of this name). Wakes this hour: 10:34:38, 10:54:33 (nothing material, no entry) and 11:14:27.
+
+**1. #2269 at `e419259d11a8b6509132bf45f5d19d2a44ffe0fa`: the window fence (S1-Build #3160)**
+- **Setup:**
+  - Code: `d74-proof.ts` md5 `e271663fb89d`; `ondemand.ts` unchanged.
+  - Cases: the PR fixture, now 65 IELTS cases. I added my 10 earlier cases and four new **window-end** cases, SR-12 to SR-15:
+    - SR-12: a band with its own score, far later in the IELTS block. It should hold.
+    - SR-13, SR-14, SR-15: band words after the next test (PTE, TOEFL iBT, Cambridge). They must not hold IELTS.
+  - Output: `2026-12-15/s2-reader/band-pr2269-e419259d1-ts-output.txt` (md5 `a378d547f91eed394302097cd04eeae1`).
+
+| Settings | PR cases matching | My 14 cases matching | Wrong values |
+|---|---:|---:|---:|
+| Today | 47 / 65 | 8 / 14 | 0 |
+| A | 52 / 65 | 9 / 14 | 0 |
+| A + B | **64 / 65** | **14 / 14** | **0** |
+
+- **Result:** the fence holds the far-later band (SR-12) and stops at the next test name (SR-13 to SR-15), so it does not over-hold.
+- **From my side:** no objection to QA's exact-head retest.
+- **Not run:** PTE and TOEFL, because their reader is SQL only. Save E stays off until QA passes the head and the release order is given.
+
+**2. PC #3163 and #3168: the 954 field leads; S2-Reader supports 866**
+- **New support pack:** `2026-12-15/s2-reader/S2-READER-SUPPORT-954.csv` (md5 `58f6239748fc46804f5efcc6639c4a25`).
+- **Contents:** one row for each of PC's 954 course-and-field pairs, joined by course UUID and field. Each row gives my first stage for that field, its evidence ID, pattern tags, reader build, evidence address and, where present, the PC #3129 first check.
+- **Stages:** reader no-match 557, rule absent 239, not on my worklist 158. These 158 are S2-Fee dispositions; I have no stage for them.
+- **By lead:**
+  - S2-Link 414 (rule absent 123, no-match 277, not mine 14);
+  - S2-Fee 273 (137 not mine);
+  - S2-Calendar 141;
+  - S3-Build-Acquisition 126.
+- **Lead chats can now filter by their own name** and read my stage and evidence ID without a second join.
+- **Limits:**
+  - These are 15 Dec stages, a historical review list and never a write queue.
+  - Each lead rechecks current state before acting.
+  - A pattern tag like `P1_old_year_page_read` describes the copy that was read, not the binding (#3151).
+
+**3. Unchanged:**
+- D1, D2, A2b and the Monash one-page read are owed by S1-Build. The one-page read is due before about 08:20 on 17 Dec.
+- Save D is staged, not chased. Curtin's un-pause is in COORD's hands (#3169).
+
+**Verified:** 0; closures 0. No SQL, captures, paid calls, settings or production actions. Pilot was read only.
+
+HANDOVER
+Next destination: S3-Release-QA (exact-head retest of `e419259d1`); lead chats (S2-Link, S2-Fee, S2-Calendar, S3-Build-Acquisition: the support pack)
+Required action: QA retests. Lead chats ask S2-Reader for rule evidence on any row.
+Next action: at 11:34, answer lead-chat questions on the 954 rows, or score D1 and D2 if they have landed; otherwise publish nothing.
+Next booking: 11:34 AEDT, `trig_01WMoadUM4Puk9gzRTXeAByd`
+
+Finished: 16 Dec 2026, 11:15:24 AEDT
