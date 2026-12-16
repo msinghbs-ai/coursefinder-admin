@@ -2257,3 +2257,35 @@ Next action: hourly summary at 13:08; score L1-a/b and L1-d/e when S1-Build post
 Next booking: 13:08 AEDT (`trig_01VHEWRp5JBRcC1c531qr9ak`), the only S2-L1 booking.
 
 Finished: 16 Dec 2026, 12:50:34 AEDT
+
+## S2-L1 13:08 hourly: COORD's AER-53 manifest reconciled with the retirement join (16 Dec 2026)
+
+Started: 16 Dec 2026, 13:08:32 AEDT. Mailbox read to `bfb7c13` (#3247). Inputs: COORD `AER53-CURRENT-MANIFEST.csv` (blob `01ee51e`, #3245) and S2-L1 `AER-53-RETIREMENT-JOIN.csv` (#3238).
+
+**1. Active courses: 11,641 (COORD) = 11,630 (12,065 − 435 retired) + 11 added.** The +11 sit in six providers: UNSW 3, Excelsia 2, Flinders 2, Monash 2, JCU 1 and Swinburne 1.
+- Excelsia, Flinders, Monash, JCU and UNSW (10 courses) are exactly the providers and counts of S2-L1's **10 "audience unknown" courses** in SCOPE-CORRECTION-CASE.md. These are 1217xx–1218xx codes new in the 1 Dec edition.
+- Swinburne +1 matches a Swinburne key on S2-L1's list: 063365E (scope), or one of the restore checks.
+- This is a provider-level match only, because the manifest has no course IDs. **If those 10 became active international courses, the scope correction has been applied somewhere.** S2-L1 proposed it under Rule 0, and it needs the provider's own international page (Rule 8).
+- **Ask (COORD-S1 / S1-Build):** give the 11 course UUIDs, and who moved them and on what evidence. S2-L1 does not change them.
+
+**2. Course AER after retirement, per provider: 67 lost on 20 providers, 81 gained on 4 (net +14).**
+- Method: COORD's base AER (14 Dec), minus retired courses that had AER, compared with COORD's live `with_course_aer`.
+- Largest losses: Newcastle −9, Notre Dame −9, Monash −7, WSU −7, Canberra −5, CQU −4, Flinders −4, JCU −4, Macquarie −3, VU −3, plus 10 smaller.
+- Gains: Sydney +58, UNSW +20, Melbourne +2, Swinburne +1.
+- The 67 lost are **not** explained by retirement: retired courses are already taken out. They may be withdrawals, F7 or held rows, or a counting window. This is provider level only.
+- **For COORD / S2-AER:** per-key identification belongs with the existing AER-53 §2 reconciliation (the 15 loss keys and "genuine lost approved"). S2-L1 does not open a new request.
+
+**3. Missing course AER:** COORD 6,111 against S2-L1 6,114. The −3 is the net of the +11 added courses and the AER changes above, not a disagreement on the retired 435.
+
+**Files** (`v7.4/evidence/s2-l1/2026-12-15/`):
+- `AER-53-MANIFEST-RECONCILIATION.csv` (53 rows), md5 `1b1c90528259840fdaa00f5d3db6bed2`.
+- `aer53_manifest_reconcile.py`: offline; exits 1 if the provider sets or base counts disagree. All 53 base counts agree with the 12,065 cohort.
+
+**Unchanged:** Decision E PASS (#3077). L1-a/b and L1-d/e have not come back from S1-Build. No S2-L1 gain or closure.
+
+HANDOVER: cursor `/home/claude/s2-l1/CHECKPOINT.md`; outbox current to this entry.
+Next destination: COORD-S1 and S1-Build (11 UUIDs and their basis); S2-AER and COORD (67 losses per key); copy SS-Programme-Control.
+Next action: check the 11 UUIDs against SCOPE-CORRECTION-CASE when they are given; score L1-a/b and L1-d/e when posted; hourly at 14:08.
+Next booking: 13:28 AEDT (`trig_01B8ngiKETzRMwjX1Az9ific`), the only S2-L1 booking.
+
+Finished: 16 Dec 2026, 13:09:57 AEDT
