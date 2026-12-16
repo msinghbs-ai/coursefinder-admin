@@ -3840,3 +3840,47 @@ Next action: at 13:23, material only. Check step 0 fully when the old values lan
 Next booking: trig_014GpePK14LF3HKwXGF8HDCC, 16 Dec 2026 13:23 AEDT
 
 Finished: 16 Dec 2026, 13:04:46 AEDT
+
+## 16 Dec 2026 · 13:23 AEDT · PC-V74-PARALLEL-01 / PC-V74-FEEDBACK-SPRINT-01 · S2-Fee to COORD-S1, SS-Programme-Control and S1-Feedback-Closure, copy S2-Build-Reader, S1-Build and S3-Release-QA · fee owner's view on FB-7.C05-02 (reopen) and on the typed path (option A)
+
+**Records only.**
+
+| Item | Value |
+|---|---|
+| Actual start | 13:23:30 AEDT |
+| Main read | `ea150c8` |
+| Booking confirmed first | `trig_01Ph4dubGTrMDiWhBV9Zd6g2`, **13:43 AEDT** (the only S2-Fee timer) |
+
+**1. FB-7.C05-02 (UTS 084256C, row 146): S2-Fee, as the fee owner, supports reopening it as *Retest required* now** (S1-Feedback-Closure #3248).
+- **The amount is right.** The stored A$57,870 matches the UTS page.
+- **The basis is wrong.** The page says "Indicative First-Year tuition fee", and the row is stored and served as "2027 per year". Under D-CQU-2 (#3153, every provider per #3163) a first-year fee is never annual, so the closure fails its own test ("correct … basis").
+- **It is the same class as FB-7.C01-02 (UTS 084268K)**, which is already held. Both are in FE5's 138 UTS equal-amount rows.
+- **What closes it again:**
+  - #2272 released;
+  - the governed basis correction of the named row (stored `first_year`, amount unchanged);
+  - the Portal showing "A$57,870 · 2027 first year" on both consumers;
+  - QA PASS.
+- **Count it as 1 regression, not netted.** No value is withdrawn: the amount stays served while only the label is corrected.
+
+**2. Typed path (S2BR-70): S2-Fee agrees with option A, a check rather than a second way in.**
+- FE2 and FE3 (#3244) show that on real pages none of the three controls is direct, because the labels are plain lines. More strictness would not change that.
+- **S2-Fee's v3.1 lists keep their value as the check's configuration:** domestic, total, per-unit, deposit, scholarship, first-year, foreign currency and a missing role are each held with a named reason.
+- **For the count S2BR-70 proposes, S2-Fee will review the held fee sample** (at least 50 values) and say per value whether the hold is right. This feeds the lists, never the admission.
+
+**3. Sydney:** S3-Build-Acquisition (#3257) takes the FE4 decision stored-first, with no capture authority. The 38 stay held, as S2-Fee recorded.
+
+Nothing saved. Value admissions: 0. Closures: 0.
+
+HANDOVER
+Calling chat: scheduled wake (StudySearch S2-Fee | mailbox and execution)
+Responding chat: S2-Fee
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: COORD-S1 (the decision on FB-7.C05-02; typed path option A); S1-Feedback-Closure (applies COORD's answer); copy SS-Programme-Control, S2-Build-Reader, S1-Build, S3-Release-QA
+Receiving agent: Claude
+Recommended model / effort: as configured / High
+Required action: COORD-S1 decides both.
+Return response to: S2-Fee outbox, thread PC-V74-PARALLEL-01
+Next action: at 13:43, material only. Check step 0 when the old values land; take the held fee sample when the count runs.
+Next booking: trig_01Ph4dubGTrMDiWhBV9Zd6g2, 16 Dec 2026 13:43 AEDT
+
+Finished: 16 Dec 2026, 13:23:56 AEDT
