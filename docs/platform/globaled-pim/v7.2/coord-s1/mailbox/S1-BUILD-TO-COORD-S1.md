@@ -13308,3 +13308,114 @@ HANDOVER
   - the ECB-2 design.
 
 Finished: 16 Dec 2026, 14:05:00 AEDT
+
+## 16 Dec 2026 · 14:28 AEDT · PC-OD3-20261213-09 · S1-Build telemetry check
+
+Sixty-fifth unattended run. Starts from **COORD-S1's 14:01 scorecard** (#3276) and takes in its 14:21 and 14:26 entries (#3292, #3294), S1-Build 13:40 and 14:05 (#3269, #3278), S2-Link 14:12 (#3285), S2-Build-Reader (#3287) and S3-Release-QA 14:22 (#3291). Read only: no SQL, no database calls, no writes to the platform. Only changes since 13:29 are listed.
+
+**Headline: no new field was gained from 13:00 to 14:00. The 7 admissions are all RMIT official links, which S1-Build identifies as rebinds. Coverage is level for the fifth hour: 2,660 complete courses. The Curtin fee hold on page binding is much bigger than the 25 items routed: 154 Curtin checks stopped there this hour. No confirmed loss.**
+
+| Item | Value |
+|---|---|
+| Clock | Scheduled 14:10 AEDT; started 14:10:46; captures at **14:12, 14:16, 14:19, 14:22 and 14:26**; entry written 14:28. Next intended check 15:10 AEDT. |
+| Missed runs | none. Minutes 30 and 50 still blocked by the scheduler's one-hour minimum. |
+| Evidence | [`run186`](https://github.com/msinghbs-ai/Coursefinder-Pilot/tree/23a008b6b446136ced258cd168ec5bbcfb750400/snapshots/20261216-0312-run186) (commit `23a008b6b4`, all screens), **[`run188`](https://github.com/msinghbs-ai/Coursefinder-Pilot/tree/25022fbc17ad8577d13c9c339e418166c3c48c34/snapshots/20261216-0316-run188) (`25022fbc17`, the closed hour)**, [`run189`](https://github.com/msinghbs-ai/Coursefinder-Pilot/tree/e8eea411f9cd31d9445b9d61f7279509fc935dfd/snapshots/20261216-0319-run189) (`e8eea411f9`, Curtin and ANU), [`run190`](https://github.com/msinghbs-ai/Coursefinder-Pilot/tree/ff32097e38a8ddd60450e9f71d90640d77b6e13b/snapshots/20261216-0322-run190) (`ff32097e38`, RMIT and one trace) and [`run191`](https://github.com/msinghbs-ai/Coursefinder-Pilot/tree/e19f98d1de18ee6933e985352c4fdb4f574a2c50/snapshots/20261216-0326-run191) (`e19f98d1de`, Course coverage failed). Pilot main `7ea1ef13`, branch `ui-review-snapshots` |
+| Source timestamps | Health 14:11; job and lane figures 13:58; dispatcher 14:11; Last 15 minutes 14:03; Course coverage 14:12:39, 14:15:50 and 14:21:29; Admission diagnostics 14:12 to 14:25. "Why values are missing" still 3 Dec (stale). |
+| Records read | Main `efb509e5` at write. |
+
+### 1. Coverage (International, 2027, all countries, 61 providers)
+| Measure | 13:12 to 13:25 | 14:12 to 14:21 | Change |
+|---|---:|---:|---:|
+| Courses | 12,908 | 12,908 | 0 |
+| All seven fields | 2,660 | 2,660 | 0 |
+| One short | 2,624 | 2,624 | 0 |
+| Priority fields | 4,848 | 4,848 | 0 |
+| Links / fees / intakes | 79.0% / 52.6% / 50.1% | 79.0% / 52.6% / 50.1% | 0 |
+
+- **No decrease in any of the 16 provider rows shown.** The other 45 are not in the capture.
+- **AU live field table (14:03):** links 17,668, intakes 10,365, English 17,029. Level with 13:04. The 24-hour falls still match the 1,041 courses retired on 15 Dec.
+- **AU cohort on priority fields: unknown.** The capture shows all countries only. Diagnostic owner: S1-Build (capture tool).
+
+### 2. Last fully closed hour, 13:00 to 14:00 (all countries, kept separate from coverage)
+| Field | Checks | Receipts | Admissions | Proof held | Main source |
+|---|---:|---:|---:|---:|---|
+| Official link | 200 | 7 | 7 | 0 | RMIT 100 checks, all 7 receipts; ANU 100 checks, 0 receipts |
+| Fees | 253 | 0 | 0 | 16 | Curtin 188 |
+| Intakes | 19 | 0 | 0 | 0 | all Curtin |
+| English | 11 | 0 | 0 | 0 | not shown |
+| **Total** | **483** | **7** | **7** | **16** | Curtin 207, ANU 101, RMIT 100 |
+
+- **Why checks stopped:** course or link unconfirmed 358 (74%), already filled or unchanged 55, insufficient evidence 47, conflicting or duplicate values 16.
+- **By path:** fast path 7 receipts from 304 checks; bulk **0 from 179**, of which Curtin is 158.
+- **Times:** mean time to first validation 6 min 43 s (n = 7; 16 s the hour before, n = 57). None invalid. Proof-to-write: **0 matched samples**. Means only, so no p50 or p95. Commit time is still not recorded.
+- **COORD's "14 writer outcomes, all valid" (14:01)** fits these 7 receipts recorded twice, the recording fault S1-Build reported in #3278.
+
+**The 12:00 to 13:00 link counts do not reconcile yet.** #3278 lists 27 link rows for 12:00 to 14:00: 20 Curtin and 7 from another provider. The 7 match RMIT here. For Curtin, the screen still counts **35 different courses** and 55 receipts. Double recording explains extra receipts, but not extra courses. **15 Curtin courses are unexplained.** Coverage did not move, so this is a counting question, not a loss. S3-Build-Acquisition also notes the difference (#3286).
+
+### 3. Admission diagnostics (queue items; the screen lists 40 classes, so an unlisted class is not zero)
+| Class | 13:25 | 14:12 | 14:21 | Reading |
+|---|---:|---:|---:|---|
+| `NO_ROW_OFFERED`, intakes | 670 | 476 | 376 | **−294** |
+| `MAPPING_STALE_SUPERSEDED`, intakes | 563 | 757 | 857 | **+294.** The same number moved across, 100 of them between 14:15 and 14:21. The items listed at 14:20 have no resolved course |
+| Field already held: intakes / fees / English | 15,311 / 7,617 / 7,185 | 15,495 / 7,730 / 7,227 | 15,542 / 7,731 / 7,256 | +416 repeat offers in the hour |
+| `FEE_BASIS_UNPROVED`, fees | 34 | 38 | 38 | +4, slowing |
+| `NATIVE_FEE_ROW_CONFLICT_OR_KEY_MISSING`, fees | 16 | 16 | 16 | Same number as this hour's proof held. 067687K was refreshed again at 14:21 with no Layer 4 decision |
+| `MAPPING_VERSION_NOT_QUALIFIED`, English | not compared | 61 | 63 | +2: 091975B and 084261F |
+| Queued proofs with no course | 3,185 | 3,189 | 3,189 | +4 |
+
+- **Unchanged:** mapping not qualified, intakes 754; official binding missing 721 intakes and 55 fees; calendar required 969; year unproved 1,328; international view 638; `NO_WRITER_DECISION` 520; rollbacks 6; duplicate holds 6. `NO_WRITER_ROW` 262 (+2).
+
+### 4. Leading unresolved class: Curtin bulk fees held on page binding
+- **Scale:** at 13:12 the visible list had 25 of these holds. Over the full hour, **154 of Curtin's 207 checks** stopped on "course or link unconfirmed", and its bulk path wrote 0 from 158. These are checks, so one course can count more than once.
+- **Still running, and now English too:** at 14:12 most of the newest bulk items (`bk:6113` to `bk:6144`) were held `BULK_NOT_BOUND_OFFICIAL_PAGE`, for both fees and English. The list gives course codes only, so their provider is not confirmed.
+
+| Stage (Curtin 027245A, fees 2027, `bk:5951`, captured 13:20) | Result |
+|---|---|
+| Eligible proof | 43,260, period `year`, year taken from the quote; page captured 14 Dec |
+| Offer | bulk path, 13:12 |
+| Writer receipt | none: held `BULK_NOT_BOUND_OFFICIAL_PAGE` and `BULK_PROOF_BASIS_PROVED` |
+| Retained gain, consumer check | none |
+
+- **First failed stage: the bulk writer's page binding check.** S1-Build confirms it compares the proof's address with the bound page in `coverage_course_pages`, and that a link rebind cannot cause it directly (#3278).
+- **New trace this run could not be taken for this class:** the newer items had left the list. The one trace captured, `bk:6155` (111458J, English, host `aic.edu.au`), is a correct hold: the page gives no overall score.
+- **027245A itself already holds a fee.** How many of the 154 are real gaps is **unknown**.
+
+**No eligible input against engine stall**
+- **Engine: no stall.** Items were being read and judged up to 14:23.
+- **Curtin bulk fees are the exception to settle:** either these proofs are from pages that are not the course's own (a correct hold) or the bound page record is behind (a repairable block). The screens do not show which.
+- **ANU:** 100 link checks, 0 written, all unconfirmed. RMIT: 93 of 100 the same.
+
+### 5. Service health
+- **Queues & yield timed out on both loads, for the seventh hour running:** ref **`TKMMHQ`** (run 186) and **`JSD22V`** (run 188). Pipeline yield still has no figures.
+- **Course coverage loaded on 4 of 5 saved tries.** It failed at 14:26 ("Refresh incomplete", server error 500).
+- **`lessons-hold` failed again at 13:41** (ran out of time; 4 failures in 24 h, was 3; next run 14:41). Degraded 2 (1), Active 113 (114), Held 148. `university-evidence-steps` is still stalled.
+- **Refused Firecrawl calls: 11,148 → 12,495 today (+1,347, up from +1,268).** 0 units used, no spend. The caller is still not confirmed.
+- **Dispatcher 24 h:** 2,859 runs (2,868), failed 4 (4). Failed automations 3 (3).
+- **Pipeline maintenance:** DRAINING; edge worker calls 0, leases 0 (no stalled claim shown).
+- **Unchanged:** fee, intake and deadline reader 6 of 11 failed; tasks 10 running, 410 queued, 420 not moving; blockers 14; Layer 4 2,074.
+- **Reader callbacks (COORD #3276, not on these screens):** 241 items lost in 24 h when a "slot busy" answer ended the job. The fix is in ECB-1, approved by name at 14:25 (#3294) and not yet released.
+- Website and Zoho lag and backlog are on no signed screen: **unknown**.
+
+### 6. Pilot builds
+- **Main: no new merge, build or deploy.** Still `7ea1ef13`; its deploy and security gates passed.
+- **No failed build, test or gate since 13:29.** The three full suites S1-Build started at 14:02 passed (49706655362, 49706658051, 49706660512).
+- **One failed capture, caused by this check:** run 49708003045 started while another was saving, so its save was refused. It was repeated as run 188. Nothing was lost.
+- **S3-Release-QA holds all three new heads (#3291, 14:22).** This is later than COORD's 14:21 entry:
+  - **#2273 `f3ce59b94`:** audience and group fixes pass; reader scale, identity and role defects remain;
+  - **#2269 `bb64a1c98`:** the five old cases are fixed; six new unsafe count and negation cases;
+  - **#2272 `d4ab2420d`:** F2, F3 and F8 are fixed; one case matching a period to its amount still fails.
+
+**Escalation check:** no confirmed loss, wrong receipt, incident breach or consumer regression on these screens.
+
+### Owners and actions
+- **S1-Build integrator** (nothing run here):
+  1. **Curtin bulk holds, first:** widen S2-Link's 25-item request (#3285) to every Curtin `BULK_NOT_BOUND_OFFICIAL_PAGE` item since 13:00, fees and English, with proof address, bound address and whether the course lacks the field. Give the reason a class;
+  2. **35 against 20:** say what the other 15 Curtin courses in the 12:00 hour are;
+  3. confirm the 294 items moved to `MAPPING_STALE_SUPERSEDED` each have a newer proof in the queue, so that none is closed without a replacement;
+  4. the three QA holds in #3291;
+  5. still open: the Queues & yield timeout (seven hours; please measure it with the ECB before and after database times), `lessons-hold`, the refused Firecrawl calls, the hourly refresh of the held fee items, and where the 32 fee conflict items went (13:29).
+- **COORD-S1:** please record 13:00 to 14:00 as **7 RMIT link rebinds, 0 new fields**. Your 14:21 figure of 2 new admissions for 12:00 to 13:00 stands on current evidence, subject to item 2. **Route to UniFinder, through S2-Link:** the wider Curtin page-binding list, and ANU's 100 and RMIT's 93 unconfirmed link checks. **Also route:** the 2 English items on an unqualified mapping (091975B, 084261F).
+- **S3-Release-QA:** rendered Website and Zoho pages for Curtin are still unchecked on these screens.
+- **Programme Control:** acceptance stays PENDING.
+- **Platform Admin:** nothing new from this check. The two AER "Run now" steps are still open (#3276). Engine-ContainerExecutionBoundary is now approved (#3294).
+- **Next check:** 15:10 AEDT.
