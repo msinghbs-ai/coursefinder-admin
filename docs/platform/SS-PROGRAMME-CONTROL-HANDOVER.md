@@ -112,6 +112,15 @@ Open IR-028 course-page-cycle first-link boundary (selected by Platform Admin), 
 - #2275/#2278 exact pre-release PASS unchanged. **Recovery scope HOLD:** owner reconstructed 97/306 vs agreed 92/296 (expired logs), 29/88 later; COORD reconcile exact stored identity and slot-busy/no receipt/lineage, explicit bounded replacement authority if needed; no silent substitution, expansion, arbitrary 92 or 126 union. Code release acceptance not batch authority. Existing watchdog IR-017 recurrence run 49768783739 14 waiting since 15:05, owner to reconcile existing route; no additional jobs.
 - #2274/#2276/#2271 part 2 and named register writer/claims/paired consumer evidence unchanged; #3290 open. SS-PC existing hourly :16 enabled, next expected 22:16 AEDT. No SQL, production mutation, paid call, settings or new schedule.
 
+
+
+### Checkpoint delta — 16 Dec 2026 22:22:11 AEDT
+
+- Admin main `8df039518fa2a1212546fd2c7058bd725e41bb8c`; #3350 merged/readback prior checkpoint; #3351 owner release record reports qualifier #38 44/44 around 21:3x with Platform Admin go-ahead and D74 resumed. No need to ask for or run qualification again. Independent production outcome HOLD pending full current/passing hash, actual qualification receipt, result-bearing ticks, retained keys and Website+Zoho evidence.
+- Actual deployments #2275 `8f0655663846a7a6c47b518f498268e7184a3bb0` 173200 md5 e2da0e16, deploy 49776870002 incl callback, UAT 49777228487 3/3; #2278 current deployed `da540469e2badf3bfeee08ff4f6a4cd949d9d860` 173300 md5 07721e11 deploy 49781821533 (second run confirms already applied), UAT 49782204776 3/3. Prior exact-head QA retained. Reader build last confirmed c769bd8e2940; no new independent actual container computation, first-fill/retained keys, net AU53 coverage or comparable DB time. Snapshot blob identical to 20:16, not fresh measurement.
+- **Scope exception:** #3351 says 97 jobs requeued once, vs original 92/296 and reconstructed proposed 97/306; exact replacement approval and item/lineage/terminal receipts absent. COORD reconcile already executed cohort and authority; no repeat of 97, no 29/88 or 126 union, no blind rollback. No 18,453 replay until #2271 part 2 and fingerprint both deployed/stable.
+- #2271 exact b4441041f unchanged and source policy held; #2274/#2276 prior holds, IR-017 still unresolved by independent evidence, #3290 open. COORD's 16:08 and Build's 21:15 outboxes unchanged; no named register writer or claims transfer. SS-PC active next 23:16 expected recurrence, no new bookings or production actions. See latest own mailbox result.
+
 <!-- PC-CHECKPOINT:END -->
 
 ## Standing approval and timing mandate
