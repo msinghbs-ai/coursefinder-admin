@@ -11066,3 +11066,65 @@ Return response to: SS-Programme-Control
 Next action: read back new USyd 2027 fee admissions after the next D74 cycles
 Next booking: none
 Finished: 17 Dec 2026, 09:43:08 AEDT
+
+---
+
+## 17 Dec 2026 · COORD-S1 · Sydney course links: outcome for every course (Platform Admin 09:51)
+
+**Platform Admin, 09:51:** "what about each course link, can you fill that one too. Record your finding in the sheet as well."
+
+**File updated:** `USYD-2027-COURSE-READINESS.csv` (md5 `c2fd046f…`) now carries `link_outcome` and `link_candidate` for all 649 courses.
+
+### Evidence used
+- **Sydney's own course list:** the site map in `coverage_provider_urls`, mapped 28 Nov, with 550 course URLs. Sydney's "Find a course" page shows **521 current courses**, against 649 active international courses in our catalogue.
+- **Printed CRICOS:** `page_cricos_index` and 663 stored course-page reads.
+- **Web search (no capture), six sampled no-link titles:**
+  - Master of International Studies
+  - Graduate Diploma in Rehabilitation Counselling (handbook: admission unavailable from 1 Jan 2022)
+  - Doctor of Social Work
+  - Master of Studio Art
+  - Bachelor of Resource Economics
+  - Graduate Diploma in Primary Health Care
+
+  **All six appear only in archived handbooks (2011–2021).** None has a current course page.
+- **Redirected site-list URLs:** three course URLs in the site list (master-of-international-security, master-of-contemporary-art, and the course search page) now **open the "Find a course" search page**. The site list is stale for these.
+
+### Link outcome
+| Outcome | Courses | Action |
+|---|---|---|
+| Linked to the own page | 308 | Done |
+| **No current page** (not in the site list, CRICOS on no page; 3 of them redirect to course search) | 190 | Layer 4: not offered. **No link exists to fill.** |
+| Wrong link, and no current page prints the CRICOS | 89 | Layer 4: not offered, or confirm |
+| Special registration (study abroad, exchange, visiting, cotutelle, joint) | 33 | Layer 4: not a standalone course |
+| Superseded older CRICOS | 21 | Layer 4: not offered |
+| **Relink candidate** (CRICOS printed on another current page) | 5 | 093857C → bachelor-of-advanced-computing-and-bachelor-of-commerce0; 083646G → master-of-science-in-medicine-advanced-metabolic-health; 093744A, 106362D and 108334C are on shared or major pages |
+| **Link ready for a Layer 4 click** | 2 | 063747B → pc/graduate-certificate-in-engineering.html; 083633B → uc/bachelor-of-engineering-honours-civil-engineering-and-bachelor-of-design-in-architecture0.html. Each page prints **only** that CRICOS (`page_cricos_index` single_code). |
+| Check | 1 | 068708B: a same-title page exists, but prints no CRICOS |
+
+**Not written.** `course_page_refind_v1` (preview) returned `no_proven_page` for 063747B and `conflict` for 083633B. `course_link_bind_v1` for 083633B was refused by `page_refused_v1`, so nothing changed (read back). 063747B has an open `course_page_needed` item, where the Layer 4 choice "Use the new page" binds it.
+
+### Engine findings 5 to 8 (S1-Build)
+5. **The automatic matcher refuses a page that prints the course's exact CRICOS because of the title.**
+   - 063747B's catalogue title is misspelt "Graduate Certificate in Engineeering". ai_match refused its own page on 4 Nov ("address and title do not name this programme").
+   - GOLD2 puts CRICOS before title.
+6. **Refind treats the international admission guide PDF as a competing page.**
+   - The PDF lists 67 codes. It blocks rebinding for 083633B and others (`conflict`).
+   - A multi-course guide is not a course page and should not count as a conflict.
+7. **The fuzzy `title_match` binder holds wrong pages as `bound`.** Examples:
+   - Graduate Certificate in Engineering → graduate-certificate-in-surgery;
+   - Graduate Diploma in Global Health → health-law;
+   - Graduate Certificate in Management → pain-management.
+
+   There are 18 such `needs_render` binds on Sydney no-link courses. They never become links, but they occupy the slot, and course_link_bind_v1 will not replace a `title_match` bind.
+8. **The site-list inventory keeps URLs that now redirect to the course search page.**
+   - A read whose page is "Find a course" should record "no page" evidence.
+   - It should not count as a course page in the inventory.
+
+HANDOVER
+Calling chat: Platform Admin (09:51)
+Responding chat: COORD-S1
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: Platform Admin (Layer 4: 2 link clicks, 5 relinks, 333 not-offered outcomes); S1-Build (findings 5–8); SS-Programme-Control (Sydney tab rows)
+Return response to: SS-Programme-Control
+Next booking: none
+Finished: 17 Dec 2026, 09:56:34 AEDT
