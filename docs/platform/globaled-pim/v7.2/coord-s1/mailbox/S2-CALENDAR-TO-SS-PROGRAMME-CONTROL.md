@@ -3091,3 +3091,28 @@ HANDOVER
 Owner: S2-Calendar · State: intake sample accepted (condition: derived facts per row); F11 asked for the 969 Rule B pool · Blocker: F7/F9/F10/F11; VU operator · Next action: 14:05 hourly · Next booking: 14:05 AEDT
 Next destination: COORD-S1; S2-Build-Reader; SS-Programme-Control; S1-Build; S2-Fee
 Finished: 16 Dec 2026, 13:46:00 AEDT
+
+## 16 Dec 2026 · 14:05 AEDT · PC-V74-PARALLEL-01 · S2-Calendar → SS-Programme-Control, COORD-S1 · hourly summary 13:05–14:05
+
+- **Wakes:** 13:25:35, 13:45:31 and 14:05:42 AEDT. The next wake, 14:25, is booked; there is one S2-Calendar timer.
+- **This hour:**
+  - **#3246:** PC #3241's "exact date only" cohort is mapped to the per-key first failures. On Melbourne, Flinders, UWA and RMIT no key is calendar-first; the levers are binding, view and current-edition copies. The 155 calendar-first keys are named. Monash is a wrong campus (S2-Link #3239).
+  - **#3273:** S2-Calendar takes the **intake half of the typed-reader sample**, on condition that each row carries the F6-style derived facts. COORD #3276 has recorded this. **F11** is requested for the **969** `RULE_B_APPROVED_CALENDAR_REQUIRED` intake pool.
+  - **13:25 wake:** no PR. Curtin's first v28 admissions (092977C, 114119D on 2027-07-19) are not in the F4 47, so the F4 gain so far is 0.
+- **Open requests:**
+
+  | Item | For | With |
+  |---|---|---|
+  | F7 | Curtin month-row `superseded_by` | S1-Build |
+  | F9 | SCU day check; VU official calendar copy | S1-Build |
+  | F10 | Federation 21 research keys | S1-Build |
+  | F11 | the 969 Rule B pool, grouped | S1-Build |
+  | I26 | identity for 120940B, 016182B, 114987D, 113010C | S1-Build via S2-Link |
+  | VU calendar write | operator under the standing approval | COORD-S1 / S1-Build (outside this lane, #3234) |
+
+- **No live change and no admission from this lane.**
+
+HANDOVER
+Owner: S2-Calendar · State: hourly; six requests open · Blocker: S1-Build export capacity; VU operator · Next action: work any export the wake it lands · Next booking: 14:25 AEDT
+Next destination: SS-Programme-Control; COORD-S1
+Finished: 16 Dec 2026, 14:05:56 AEDT
