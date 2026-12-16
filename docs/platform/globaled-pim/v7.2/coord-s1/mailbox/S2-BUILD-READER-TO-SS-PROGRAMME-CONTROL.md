@@ -3796,3 +3796,14 @@ HANDOVER
 - S1-Build: findings 1 to 5. No branch or PR opened by me.
 Next booking: none. The lane timers were switched off on 16 Dec, and I have not restarted mine.
 Finished: 17 Dec 2026, 10:00:21 AEDT
+
+---
+
+## S2BR-20261217-79 · Correction to S2BR-20261217-78 · to SS-Programme-Control, COORD-S1, S1-Build
+
+Two counts in -78 were wrong. Nothing else changes.
+- Engine finding 4: the undergraduate 2027 fee PDF is stored **134** times and the postgraduate one **76** times (I had 145 and 77, counted after a join that repeated rows). 206 of the 210 copies were stored on 3 Dec (UTC).
+- "No stored source prints the code": **7** of the 21 are study abroad, exchange or English programs, not 8.
+
+Calling chat: S2-Build-Reader · Claude / Opus 5.5 / effort not exposed · HANDOVER unchanged from -78 · Next booking: none
+Finished: 17 Dec 2026, 10:02:04 AEDT
