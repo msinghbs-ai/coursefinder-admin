@@ -1,0 +1,57 @@
+// Invented pages only. expect: the reason both proofs must give (null: no row on either side)
+const iv={international_view:true}, fee=(o)=>({...iv,fee:{amount:'30000',period:'year',year:2027,quote:'2027 annual tuition fee A$30,000',...o}})
+export const CASES=[
+ // fees, positive
+ {label:'fee: plain annual',page:'2027 annual tuition fee A$30,000',out:fee({})},
+ {label:'fee: cents printed',page:'2027 annual tuition fee A$30,000.00',out:fee({quote:'2027 annual tuition fee A$30,000.00'})},
+ {label:'fee: year from address',url:'https://u.invalid/2027/c',page:'annual tuition fee A$30,000',out:fee({quote:'annual tuition fee A$30,000'})},
+ {label:'fee: year from page heading',page:'2027 courses\nannual tuition fee A$30,000',out:fee({quote:'annual tuition fee A$30,000'})},
+ {label:'fee: basis from the period quote',page:'2027 tuition fee A$30,000\nper year',out:fee({quote:'2027 tuition fee A$30,000',period_quote:'per year'})},
+ {label:'fee: per semester',page:'2027 tuition fee A$15,000 per semester',out:fee({amount:'15000',period:'semester',quote:'2027 tuition fee A$15,000 per semester'})},
+ // fees, negative
+ {label:'fee: only an earlier year printed',page:'2026 annual tuition fee A$30,000',out:fee({year:2026,quote:'2026 annual tuition fee A$30,000'})},
+ {label:'fee: earlier year, quote without its year',page:'2026\nannual tuition fee A$30,000',out:fee({year:2026,quote:'annual tuition fee A$30,000'})},
+ {label:'fee: earlier year, address names the target year',url:'https://u.invalid/2027/c',page:'2026 annual tuition fee A$30,000',out:fee({year:2026,quote:'2026 annual tuition fee A$30,000'})},
+ {label:'fee: stale quote labelled target year',url:'https://u.invalid/2027/c',page:'2026 annual tuition fee A$30,000',out:fee({quote:'2026 annual tuition fee A$30,000'})},
+ {label:'fee: page says not yet set',page:'2027 annual tuition fee A$30,000. Fees are not yet set for 2027',out:fee({})},
+ {label:'fee: quote not on the page',page:'2027 something else',out:fee({})},
+ {label:'fee: no stored page text',page:null,out:fee({})},
+ {label:'fee: foreign currency',page:'2027 annual tuition fee NZD A$30,000',out:fee({quote:'2027 annual tuition fee NZD A$30,000'})},
+ {label:'fee: no dollar marker',page:'2027 annual tuition fee 30,000',out:fee({quote:'2027 annual tuition fee 30,000'})},
+ {label:'fee: a longer number',page:'2027 annual tuition fee A$300,001',out:fee({quote:'2027 annual tuition fee A$300,001'})},
+ {label:'fee: basis not printed',page:'2027 tuition fee A$30,000',out:fee({quote:'2027 tuition fee A$30,000'})},
+ {label:'fee: period not allowed',page:'2027 annual tuition fee A$30,000',out:fee({period:'module'})},
+ {label:'fee: domestic address',url:'https://u.invalid/c?audience=domestic',page:'2027 annual tuition fee A$30,000',out:fee({})},
+ {label:'fee: international view not proved',page:'2027 annual tuition fee A$30,000',out:{...fee({}),international_view:false}},
+ {label:'fee: course not bound',bound:false,page:'2027 annual tuition fee A$30,000',out:fee({})},
+ {label:'fee: stored copy changed',hash:'b'.repeat(64),page:'2027 annual tuition fee A$30,000',out:fee({})},
+ {label:'no fee read',page:'2027',out:{...iv}},
+ // English
+ {label:'english: block, every band',page:'IELTS (Academic) overall 6.5 with no band less than 6.0',out:{...iv}},
+ {label:'english: block, four bands',page:'IELTS overall 7.0, listening 7.0, reading 7.0, writing 6.5, speaking 7.0',out:{...iv}},
+ {label:'english: reader quote',page:'An IELTS overall score of 6.5 with no band below 6.0 is needed',out:{...iv,ielts:{overall:'6.5',lowest_band:'6.0',quote:'IELTS overall score of 6.5 with no band below 6.0'}}},
+ {label:'english: overall only',page:'IELTS overall 6.5',out:{...iv}},
+ {label:'english: pathway wording',page:'pathway IELTS overall 5.5 with no band less than 5.0',out:{...iv,ielts:{overall:'5.5',lowest_band:'5.0',quote:'pathway IELTS overall 5.5 with no band less than 5.0'}}},
+ {label:'english: another test first',page:'TOEFL iBT 79. IELTS overall 6.5 with no band less than 6.0. PTE 58',out:{...iv}},
+ {label:'english: domestic address',url:'https://u.invalid/c?audience=domestic',page:'IELTS overall 6.5 with no band less than 6.0',out:{...iv}},
+ // intakes
+ {label:'intake: dated',page:'Starts 22 February 2027',out:{...iv,intakes:[{kind:'dated',period:'February',date:'2027-02-22',year:2027,quote:'Starts 22 February 2027'}]}},
+ {label:'intake: slash date',page:'Starts 22/02/2027',out:{...iv,intakes:[{kind:'dated',period:'February',date:'2027-02-22',year:2027,quote:'Starts 22/02/2027'}]}},
+ {label:'intake: two starts, one wrong',page:'Starts 22 February 2027 and 19 July 2027',out:{...iv,intakes:[{kind:'dated',period:'February',date:'2027-02-22',year:2027,quote:'Starts 22 February 2027 and 19 July 2027'},{kind:'dated',period:'July',date:'2027-07-20',year:2027,quote:'Starts 22 February 2027 and 19 July 2027'}]}},
+ {label:'intake: stale year in the quote',url:'https://u.invalid/2027/c',page:'Starts 22 February 2026',out:{...iv,intakes:[{kind:'dated',period:'February',date:'2027-02-22',year:2027,quote:'Starts 22 February 2026'}]}},
+ {label:'intake: year from the address',url:'https://u.invalid/2027/c',page:'Starts 22 February',out:{...iv,intakes:[{kind:'dated',period:'February',date:'2027-02-22',year:2027,quote:'Starts 22 February'}]}},
+ {label:'intake: impossible date',page:'Starts 30 February 2027',out:{...iv,intakes:[{kind:'dated',period:'February',date:'2027-02-30',year:2027,quote:'Starts 30 February 2027'}]}},
+ {label:'intake: earlier year only',page:'Starts 23 February 2026',out:{...iv,intakes:[{kind:'dated',period:'February',date:'2026-02-23',year:2026,quote:'Starts 23 February 2026'}]}},
+ {label:'intake: campus not known',page:'Starts 22 February 2027 at Nowhere',out:{...iv,intakes:[{kind:'dated',period:'February',campus:'Nowhere',date:'2027-02-22',year:2027,quote:'Starts 22 February 2027 at Nowhere'}]}},
+ {label:'intake: month only (Rule B)',page:'February 2027 intake',out:{...iv,intakes:[{kind:'month',period:'February',date:'2027-02-22',year:2027,quote:'February 2027 intake'}]}},
+ {label:'intake: no stored page text',page:null,out:{...iv,intakes:[{kind:'dated',period:'February',date:'2027-02-22',year:2027,quote:'Starts 22 February 2027'}]}},
+ // closing date
+ {label:'closing date: printed',page:'Applications close 30 November 2026',out:{...iv,closing_date:{date:'2026-11-30',quote:'Applications close 30 November 2026'}}},
+ {label:'closing date: not in the quote',page:'Applications close 30 November 2026',out:{...iv,closing_date:{date:'2026-12-01',quote:'Applications close 30 November 2026'}}},
+ {label:'closing date: impossible',page:'Applications close 31 November 2026',out:{...iv,closing_date:{date:'2026-11-31',quote:'Applications close 31 November 2026'}}},
+ // duration
+ {label:'duration: years',page:'3 years full-time',out:{...iv}},
+ {label:'duration: half years',page:'1.5 years full time',out:{...iv}},
+ {label:'duration: two lengths',page:'2 years full-time or 3 years full-time',out:{...iv}},
+ {label:'duration: domestic address',url:'https://u.invalid/c?audience=domestic',page:'3 years full-time',out:{...iv}},
+]

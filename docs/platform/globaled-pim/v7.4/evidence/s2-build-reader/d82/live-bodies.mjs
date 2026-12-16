@@ -1,0 +1,15 @@
+// Rebuilds the D74 proof functions exactly as the checked-in migrations leave them: the last full definition, then each later in-place edit in order.
+// A body counts as rebuilt only when it passes the md5 the migrations themselves record for it.
+import fs from 'node:fs'; import path from 'node:path'
+const DQ=/\$([a-z0-9_]*)\$([\s\S]*?)\$\1\$/gi
+export function migrations(dir){ return fs.readdirSync(dir).filter(f=>/^2\d{13}_.*\.sql$/.test(f)).sort().map(f=>({f,t:fs.readFileSync(path.join(dir,f),'utf8')})) }
+export function fullDefs(ms){ const d={}; for(const {f,t} of ms) for(const m of t.matchAll(/create\s+(?:or\s+replace\s+)?function\s+([a-z_0-9]+\.[a-z_0-9]+)\s*\((?:[^;]*?)as\s+(\$[a-zA-Z_0-9]*\$)[\s\S]*?\2\s*;?/gi)) (d[m[1].toLowerCase()]??=[]).push({f,sql:m[0].replace(/create\s+(or\s+replace\s+)?function/i,'create or replace function')}); return d }
+export async function rebuild(db,ms,defs,name,from,log){ const start=from||defs[name].at(-1); await db.exec(start.sql); const short=name.split('.')[1], sig=async()=>(await db.query(`select pg_get_functiondef(p.oid) d, md5(p.prosrc) a, md5(pg_get_functiondef(p.oid)) b, md5(regexp_replace(p.prosrc,'^--[^\n]*(\n|$)','','gn')) c from pg_proc p where p.proname=$1 and p.pronamespace='security'::regnamespace`,[short])).rows[0]
+  const want=new Map(); let s=await sig(); const hits=[], seen=new Set([s.a,s.b,s.c])
+  for(const {f,t} of ms.filter(m=>m.f>start.f&&m.t.includes(short))) {
+    const pairs=[]; for(const m of t.matchAll(/\$([a-z0-9_]*)\$/gi)) { const tag=m[0], st=m.index+tag.length, en=t.indexOf(tag,st); if(en<0) continue; const rest=t.slice(en+tag.length), g=rest.match(/^(?:\s*,\s*|\s*;\s*v_new\s+(?:constant\s+)?text\s*:=\s*|;\s*v_new\s*:=\s*)(\$[a-z0-9_]*\$)/i); if(!g) continue; const bs=en+tag.length+g[0].length, be=t.indexOf(g[1],bs); const own=t.slice(Math.max(0,m.index-160),m.index).match(/edit\('([a-z0-9_.]+)\([^']*',\s*$/i); if(own&&own[1]!==name) continue; const fn=[...t.slice(0,m.index).matchAll(/'fn', '([a-z0-9_.]+)\(/g)].at(-1), gap=fn?t.slice(fn.index,m.index):''; if(fn&&!/\n\s*(do|select|create|insert|end)\b/i.test(gap)&&fn[1]!==name) continue; if(be>0) pairs.push([t.slice(st,en),t.slice(bs,be)]) }
+    for(const m of t.matchAll(new RegExp(short+"(?:\\([a-z, ]*\\))?'(?:::regprocedure)?\\)?\\)?[^\\n]{0,40}?(?:'md5', |<> |, ?|like )'([0-9a-f]{32}|[0-9a-f]{8}%)'",'g'))) { want.set(m[1],f.slice(0,14)) }
+    for(const [a,b] of pairs){ if(a.length<8||a===b) continue; s=await sig(); const n=s.d.split(a).length-1; if(n>=1&&n<=4&&!s.d.includes(b)) { try{ await db.exec(s.d.split(a).join(b).replace('CREATE FUNCTION','CREATE OR REPLACE FUNCTION')); s=await sig(); seen.add(s.a).add(s.b).add(s.c); hits.push(`${f.slice(0,14)} edit applied`) }catch(e){ hits.push(`${f.slice(0,14)} edit refused: ${String(e.message).slice(0,90)}`) } } }
+  }
+  for(const [w,f] of want) { const ok=[...seen].some(x=>w.endsWith('%')?x.startsWith(w.slice(0,8)):x===w); hits.push(`${f} recorded md5 ${w.slice(0,8)}: ${ok?'matches':'DOES NOT MATCH'}`) }
+  if(log) console.log(name,'from',start.f.slice(0,14),'\n   ',hits.join('\n    ')); return {hits,final:await sig()} }

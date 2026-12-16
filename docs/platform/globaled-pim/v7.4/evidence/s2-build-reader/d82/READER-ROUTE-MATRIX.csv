@@ -1,0 +1,36 @@
+module,route,what it does,where it runs,status,container replacement,fallback trigger or gap,next owner,evidence
+Fees,fields_v1 reading,"reads fee, period, year",container,CONTAINER,-,-,-,server.ts /fields-v1 readFields
+Fees,D74 fee proof,"checks quote, year, dollar marker, basis",container and database,BOTH (duplicate),fields_v1 d74_proof,"gate security.d74_proof_source_v1: rules_changed, equivalence_not_clean, not_covered",S1-Build ECB-1,d74-proof.ts feeChecks; d74_fee_proofs_v2
+Fees,fee-schedule-etl,"reads fee schedules from PDF, HTML, Markdown",Supabase Edge (own unpdf PDF reader),EDGE,pdf_tables and entry_tables_v1 read the same file types; no fee-schedule mapping route,missing route,"S1-Build ECB-4, S2-Fee fixtures","fee-schedule-etl/index.ts getDocumentProxy, htmlRows, markdownRows"
+Intakes,fields_v1 reading,reads starts,container,CONTAINER,-,-,-,readIntakesV2
+Intakes,D74 intake proof,"checks date, year, quote",container and database,BOTH (duplicate),fields_v1 d74_proof v2,same gate; calendar default and Rule B stay a live database check,S1-Build ECB-1,intakeChecks; d74_intake_proofs_v1
+Intakes,closing date proof,checks closing date,container and database,BOTH (duplicate),fields_v1 d74_proof v2,same gate,S1-Build ECB-1,deadlineChecks; d74_deadline_proofs_v1
+Intakes,month wording in SQL gate,typed intake gate,not live (#2271),PENDING,typed-candidates.ts,count only first (option A),COORD-S1,outbox -70
+Calendars,calendar_v1,reads one calendar edition,container,CONTAINER,-,-,-,server.ts /calendar-v1
+Calendars,calendar_gap_periods_v1,finds periods in stored text,database regex,DATABASE,calendar_v1,not routed,"S1-Build ECB-4, S2-Calendar",s1719
+AER,entry_tables_v1,HTML and PDF entry tables by mapping,container,CONTAINER,-,-,-,server.ts /entry-tables-v1
+AER,aer-section-read,reads entry headings and sections,Supabase Edge coverage-sweep mode aer_section_read,EDGE (register says keep thin),the reader file is already in the image; no route calls aerHeadingSectionRead,missing route,"S1-Build ECB-4, S2-Build-Reader patch",coverage-sweep/index.ts 3444; server.ts has no call
+AER,"aer_det_read, entry_ai, native-l3",older table and model reading,Supabase Edge coverage-sweep,EDGE (on demand; v1 frozen),entry_tables_v1,"older route, not scheduled from the trace",S2-AER,"coverage-sweep/index.ts 3422, 3503, 4550"
+English,fields_v1 reading,reads IELTS,container,CONTAINER,-,-,-,readIelts
+English,D74 IELTS proof,named block and reader quote,container and database,BOTH (duplicate),fields_v1 d74_proof,same gate,S1-Build ECB-1,englishChecks; d74_english_proofs_v2
+English,"PTE, TOEFL iBT, OET proof",other tests named block,database only,DATABASE (missing in container),none,no container check for other tests,"S2-English rules, S2-Build-Reader patch",d74_english_test_proofs_v1; englishChecks is IELTS only
+Descriptions,description_v1,reads the passage,container,CONTAINER,-,-,-,server.ts /description-v1
+Descriptions,description_summary_v1,model summary,"Cloudflare Durable Object, not the container",GATEWAY (model call; thin),-,acceptable: no parsing,-,src/index.ts 198
+Descriptions,D74 description proof,checks the passage,database only,DATABASE,description_v1 result,no container proof block,"S1-Build ECB-4, F-CDESC",d74_description_proofs_v1
+Scholarships,"pdf_tables, page_text_v1",text and tables,container,CONTAINER,-,-,-,server.ts /process
+Scholarships,scholarship_award_v1,model reading of stored text,"Cloudflare Durable Object, not the container",GATEWAY (model call; thin),-,acceptable: no parsing,-,src/index.ts 222
+Scholarships,"scholarship_read, listing, reextract, recheck, eligibility",HTML parsing,Supabase Edge coverage-sweep modes,EDGE (reachable; live use not shown),page_text_v1 plus a scholarship mapping,missing route; needs live mode counts,"Scholarships lane, S1-Build",coverage-sweep/index.ts 1642 to 2881
+PDF,"pdf_tables, page_text_v1",text and cell grid,container,CONTAINER,-,-,-,pdf.ts
+PDF,fee schedule PDF,own PDF library,Supabase Edge,EDGE (duplicate PDF reader),pdf.ts,missing route,S1-Build ECB-4,unpdf in fee-schedule-etl
+Duration,D74 duration proof,finds duration,container and database,BOTH (duplicate),fields_v1 d74_proof v2,same gate,S1-Build ECB-1,durationChecks; d74_duration_proofs_v1
+Page text,page_text_v1,prepares page text,container,CONTAINER,-,-,-,readPageText
+Page text,field_extract_prepare,"unzips, strips and converts HTML",Supabase Edge ondemand-reader-callback,EDGE,page_text_v1,not routed; a different text preparation,S1-Build ECB-1,ondemand-reader-callback/index.ts 80 to 97 (QA #3275 item 1)
+Links and identity,page_meta_v1,"title, heading, codes",container,CONTAINER,-,-,-,server.ts /page-meta-v1
+Links and identity,"page-cricos-index, page-moved",finds codes in stored text,database regex,DATABASE,page_meta_v1,not routed,"S1-Build ECB-4, S3-Build-Links",page_moved_proof_v2
+Links and identity,"reidentify, reextract",HTML parsing,Supabase Edge coverage-sweep modes,EDGE (reachable; live use not shown),"page_meta_v1, fields_v1",needs live mode counts,S1-Build ECB-4,"coverage-sweep/index.ts 1105, 1127 (QA #3275 item 2)"
+Mapping build,mapping_build_derive_v1,derives patterns from page text,database regex,DATABASE,unifinder_v1 proposes; no container derive route,missing route,S1-Build ECB-4,s1718
+Layer 1 (AU),"layer1-au-*, prisms, qilt",register and statistics files,Supabase Edge,EDGE,none,no register-file route in the container,"S2-L1, S3-Build-Registers",42 layer1-* functions in the repository
+Layer 1 (CA),layer1-ca-*,college and province programme lists,Supabase Edge,EDGE,none,as above; live use not shown,"S2-L1, S3-Build-Registers",layer1-ca-* functions
+"Layer 1 (NZ, other)","layer1-nz-live, declarative-runner, register-etl",registers,Supabase Edge,EDGE,none,as above,"S2-L1, S3-Build-Registers",layer1-* functions
+Rankings,ranking-layer1-etl,public ranking data,Supabase Edge,EDGE,none,as above,S3-Build-Registers,7 parse calls
+All countries outside Australia,"D74 proof, both paths",country filter,database,AUSTRALIA ONLY,-,both proof paths join only providers with country AU and type university or university college,COORD-S1,"d74_candidate_pages_v1, d74_course_pages_v1"
