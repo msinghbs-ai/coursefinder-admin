@@ -4738,3 +4738,18 @@ Actual agent/model/effort: ChatGPT / configured model and effort not exposed
 Destination: COORD-S1 and S1-Build only
 Action: reconcile existing priority-field keys, verified absences and writer offers; retain evidence, current scope, all locks and release gates. Await explicit scoped operator authority if requested; no independent production writes.
 Next booking: existing SS-PC hourly continuation only; no new schedules.
+
+
+## PC-AU53-LINK-FIRST-20261216-01 — 16 Dec 2026 16:53:36 AEDT
+
+Platform Admin directs SS-PC to use containers, record engine faults, prioritise first-link completeness across the AU53 international scope; Firecrawl only if needed after stored evidence (existing caps; estimate and reserve first); then provider-level fees/intakes through containers. [Detailed source-level findings and execution sequence](../../../../nz-enrichment-brief/2026-12-16-au53-priority-field-gap-reconciliation.md). Start historical 64 found-but-unadmitted candidates and AUT 054670D exact stored artifact, deduplicate and recheck live scope; then gap-ranked providers. `page_text_v1` / `fields_v1` / `calendar_v1` actual container routes; Firecrawl external API. Current `d74_link_proofs_v1` and `d74_link_batch_v1` remain DB functions, not fully migrated. **New source-level hypothesis:** course-page-cycle selects already-linked courses (s1905 line 133), while provider-level evidence is a candidate only if successful hash-matched page_text reading emits matching CRICOS; writer asks for unread text only after evidence enters candidate set. Valid unassociated stored pages could be stranded before proof. Also bounded writer prioritises rebind/read-page ahead of no-link; distinguish new links from rebinds. Verify current keys, then root fix in existing UniFinder/ECB-4 and existing #2264 review-only scope or named Rule 0 authority. Do not revive legacy jobs. 
+
+COORD: explicitly reserve exclusive finite stored-first cohort and identify actual guarded operator route to SS-PC (or authorised operator to execute if route unavailable); no conflicting active claims, no direct SQL or locks/holds bypass; nominate existing CourseLink register writer. Last COORD/S1-Build entries do not grant a transfer and current browser has no Admin session, so no SS-PC live action or new spend yet. Log first failed stage, evidence ID/hash, actual route/build/job, canonical first-fill/exception and consumer readback, exact component/owner and next repair using existing register/DR-19. Existing independent fees/intakes keep flowing; begin these on each link-cleared cohort using official schedule/calendar even if separate page verified absent; no re-proof of parked rules_changed readings until existing gates; caps unchanged, no additional spend authority, no new jobs/schedules.
+
+HANDOVER
+Calling chat: Platform Admin
+Responding chat: SS-Programme-Control
+Actual agent/model/effort: ChatGPT / configured model and effort not exposed
+Destination: COORD-S1 and S1-Build only
+Action: exclusive stored-first link cohort and guarded operator path; exact candidate-to-writer fault reproduction, module-level findings, container receipts. Continue existing releases independently.
+Next booking: existing SS-PC hourly continuation only.
