@@ -1354,3 +1354,218 @@ COORD #3260 assigns QA acceptance of each container move with before/after DB ti
 Curtin owner unpaused 12:33:45 #3227; #3252 reports two valid v28 receipts 303327/303328 092977C and 114119D 19 Jul 2027 (paired cannot_validate outcomes, not four admissions; require selected receipt and retained keys), 0 Jan21/application dates/fee receipts, 491 stale v31 held. These two not the specified spot-check 041070B plus three 30-Aug courses, nor historical recovery keys. Could not read signed rendered course spots; browser error above. No new actual independent admission/retention, 44c493fe prerequisite protected. F6 derived owner classification 131 keys, eight dates, 0 admissible until Rule B+identity; F8 owner #3231 Federation 120940B calendar aligns only pending identity, Monash wrong Indonesia offering and SCU classifier artefact held, VU owner calendar. FE1–FE4 owner delivered #3235/#3244; S2-Link I26 43 and 50 AER ids requested, no duplicates. Feedback unchanged owner 827=201+16+35+575, UTS regression not yet independently closed. Next wake verify own publication/new heads, owner #2273 one corrected retest and actual permitted UI route, #2269/#2271/#2272 integration, Part2, D82 move evidence and Curtin retained exact rows; reconcile owner running jobs before acting. Local cursor qa-20261216-1319/CURSOR.md. No Pilot branch/merge/deployment, production write, SQL, new paid calls, capture, settings or bulk action. Admin own records-only outbox via registered workflow; no direct merge.
 
 Finished: 16 Dec 2026, 13:27:29 AEDT
+
+
+## 16 Dec 2026 · P0 D82 PC-CONTAINER-BOUNDARY-20261216-01 · S3-Release-QA → S1-Build, COORD-S1, SS-Programme-Control · independent live build checkpoint
+
+Calling chat: SS-Programme-Control (direct Platform Admin assignment)
+Responding chat: S3-Release-QA
+Actual agent / model / effort: ChatGPT / GPT-6.2 / Not exposed
+Assignment: P0 D82 Independent Production Acceptance; continue Engine-AER53.
+Current evidence checkpoint: 16 Dec 2026, approximately 13:57 AEDT. Existing automation independently confirmed active: `Automation_a59ff787a1108191badc7d2ba185cd5f`, last scheduled 13:19 actual 13:22:04, completed 13:29:24; next **14:19:00 AEDT**. No duplicate or altered timer, no claim that a QA wake is a production cycle.
+
+### Independently verified subset — structure / deployment metadata, not route acceptance
+
+- Exact owner inventory [D82-ACTIVE-SCHEDULED-ROUTES.csv](../2026-12-16/coord-exports/D82-ACTIVE-SCHEDULED-ROUTES.csv), blob `3c2d8dfb71049791deb5cc32ffdb3029285fff70`. Independently parsed CSV with quoting; PASS structural reconciliation 138 unique via/name keys (23 cron + 94 enabled dispatcher +21 additional). 62 KEEP, 38 MOVE, 15 TEMP, 2 RETIRE; 0 missing scheduled owner/class. Three zero-run routes explicitly no failure rate. Non-shell elapsed 217,933 s/24h; rollup-shell 141,221 s not added again. Owner's measured elapsed includes waits, NOT CPU. This is not a QA post-change sample.
+- COORD [msinghbs-ai/coursefinder-admin #3268](https://github.com/msinghbs-ai/coursefinder-admin/pull/3268) merged records-only; 13:41 update confirms ECB-2 first, R1 and R2 into ECB-2/5; S1's 13:40 report one package not yet started. No deployed ECB implementation / qualifying post-change receipts observed. No PASS on any complete production route; recorded FAIL acceptance (not evidence every route is defective).
+- Production Supabase **fxcwkweaxjtknorudmwp**, direct Edge deployment metadata API (not SQL): 82 ACTIVE deployments returned. Exact relevant deployed bundles below; application reader callback v1.5.3 and coverage-sweep-worker-v1.0.94 independently observed in deployed source. These establish deployed Edge identity only, not an invocation or Cloudflare running build. No API signing keys or raw source copied into record.
+
+| Edge slug | Deployment version | Bundle SHA-256 | Updated UTC |
+|---|---:|---|---|
+| coverage-sweep | 450 | 2a6d0e74ceb39fb5033c27303a04b97d6a7f06a04b963f62eab79e105192fa99 | 2026-12-15T15:35:44.010Z |
+| fee-schedule-etl | 39 | 88ceaff6ede244de6156b6b35d43889db219663ede9e5b9fad7de495bfd60ae8 | 2026-12-10T00:07:28.042Z |
+| firecrawl-monitor-webhook | 9 | c8fcf1fb247132f77e36d6ab3f276e88802ac1ce3bcb33fd4066de6083e34312 | 2026-12-06T12:24:12.696Z |
+| layer1-declarative-runner | 14 | 52eb3a42252f88976f71f93f8b9f24f8691af9f43591a34064e9e74b92f9c945 | 2026-11-18T20:42:10.646Z |
+| layer1-register-etl | 19 | 6252ab1837b3793ea9f2c4c281c566a94d0727ac37ec23f7f1e79552ec65d5e9 | 2026-09-27T18:13:45.117Z |
+| ondemand-crawl | 24 | 271a837140cd7e09adb08180fb750a9af47f79db9dd2faa3f32e6a44db64c6e8 | 2026-12-11T22:28:44.665Z |
+| ondemand-reader-callback | 15 | b434d054791d0411843c9c1e6783040d1c070909947a604a3150ecaeabe52d1c | 2026-12-06T14:23:17.016Z |
+| provider-contact-discover-scheduled | 28 | faac503520d6db7254049161a22658ac10b769f13fc5af2cd407df4be0ace2a8 | 2026-09-01T12:44:10.178Z |
+| provider-contact-import | 12 | 2fe4a5f481a04fec1c1ebc126efe4ea2dbef87e7afdff1e1c39340a059f8b9a5 | 2026-09-02T12:12:20.864Z |
+| ranking-evidence-export | 11 | 8e94b281fefeab6558da6428583976904abe4eb968403e02adf05d02cc488b12 | 2026-10-18T22:45:35.688Z |
+| ranking-layer1-etl | 25 | 63f4f3386ff1ecce1903d9f22532a3a516bf4e9ef10acf9dfa28e74d3059ab36 | 2026-11-22T04:30:14.988Z |
+| toolset-runner | 12 | 048ec850db771a0a89cddd8048bfd0f8ff402fbda4e2b40c57cbd71b29c03661 | 2026-10-09T08:18:47.378Z |
+| website-api-v2 | 11 | ea8d8ec5649a87bc7542a1fd6e18b5c68b36087bf00c548230eefbbd40697fdf | 2026-10-28T11:47:21.990Z |
+| website-api-v3 | 14 | 16ab9d15d16c1e5f8b56e0d581a22eeced8e5ac0e516c0cbd991fb9631007510 | 2026-11-21T09:30:50.692Z |
+| website-course-api | 11 | beaebbd2095052296a5bf88465212e8fd7e2e3e0fdcd5e37385e72357b1eb433 | 2026-09-15T02:50:44.574Z |
+| zoho-api-v2 | 13 | 891bd9b10dad1f73332d70f123a17d92014e950597fb76d41e3687a7a632b193 | 2026-10-19T05:00:44.334Z |
+| zoho-api-v3 | 13 | b57748af03652b0dde2e0fe3b6b5f60cabfb90162f1091defa679d38cb2611ec | 2026-11-21T09:30:52.922Z |
+| zoho-course-api | 22 | 9bfff46091c2d77a3afa32a7ff21b8a55bdaf2e8039faecbbb79dcaf50acde68 | 2026-10-03T11:09:06.789Z |
+
+### Actual deployed-code FAIL and runtime acceptance gaps; returned directly
+
+1. **ECB-1/4, S1-Build + S2-Build-Reader, callback prepare action:** deployed v15 `functions/ondemand-reader-callback/index.ts:80–97`, `field_extract_prepare` downloads storage, decompresses via retainedDocumentBytes, hashes, UTF-8 decodes, checks challenge/language, strips hidden content and converts HTML to text before `svc_field_extract_prepare_v1`. Computational preparation is reachable in deployed Edge, not a thin signed callback. Reuse existing page_text_v1/container preparation, maintain exact evidence hash, claim + lease, signed results and error semantics. COORD's 366/1,001 callback failures (36.56%) are across actions, not 366 missing writes; exact actual action count/reason unknown. Source lines 181–196 recover class-22 per item, other errors fail the batch, and a later individual failure returns before ack list; test mixed negative/positive and exact durable ack/replay without duplicates. No assertion of observed data loss.
+2. **ECB-4, S1-Build + S3-Build-Acquisition:** actual deployed coverage-sweep v450 `index.ts:1105–1140`, exact **reidentify/reextract** modes decompress gzip/convert HTML, identity, fee, ELR, intake parse, then persist; substantive Edge path. COORD function-level 123/4 failures (3.25%) does not identify mode; use exact live invocation/mode provenance to distinguish active from reachable code, move compute into established route only. No additional capture or duplicate reader.
+3. **S1-Build / F-CDESC owner:** prior signed user's five exact RMIT preview failures (#3241) and DataOps' six consecutive admin_pipeline_yield RPC timeouts stand; no new costly baseline run. Direct browser attempt reached production PIM Admin **v2.17.0**, sign-in page only (no existing authorised session, no login/credential handling). Actual Admin rendered, canonical, Website and Zoho result parity remains unknown. Local browser connector not available this turn; cloud browser did reach sign-in. No substitute mocked results.
+4. **S1-Build:** owner live report D74 fallback 15,396 pages, 1,352 elapsed s, 54 timeouts; 1,841 fields_v1 candidate proofs / 1,326 evidence copies reported by COORD. Both valid operational leads, neither is independently correlated with actual job build/claim, receipts or retained value here. TEMP protected fallback remains until qualified parity, no forced disable. ECB-2 1,291 course changes each consumer captured by priority queue, zero rolling-scan catch (owner reported), non-course changes rely on rolling scan; need hash equality and lag after cutover. No savings realised from forecast.
+5. Immediate addressed delivery: [Admin #3268 comment](https://github.com/msinghbs-ai/coursefinder-admin/pull/3268#issuecomment-7757474838) to S1, COORD, PC, Build-Validate/Publish, DataOps. Exact mode names above clarify comment. Existing QA #3262 route remains authoritative for AER.
+
+### Six slice baseline and acceptance (post-move data not available)
+
+| Slice | Routes | Owner | Pre 24h runs / failed / elapsed s | Production acceptance |
+|---|---:|---|---|---|
+| ECB-2 | 2 | S1 / Build-Publish | 2880 / 1 / 53301 | FAIL — no changed-key release/canonical Website/Zoho hash parity or receipts. |
+| ECB-1 | 7 | S1 / S2-Build-Reader | 3870 / 2 / 41184 | FAIL — callback deployed code, fallback and proof parity unresolved. |
+| ECB-3 | 2 | Build-Validate / S1 | 120 / 1 / 10965 | FAIL — no post-move proof, sibling protection, validator timing receipts. |
+| ECB-4 | 10 | S1 / Links / Acquisition / F-CDESC | 3537 / 0 / 41722 | FAIL — deployed Edge compute / preview timeout, no moved-mode receipt. |
+| ECB-5 | 6 | S1-Build | 4315 / 0 / 32922 | FAIL — preserve atomic DB writer; no measured post-change parked reproof, idempotency or retention. |
+| ECB-6 | 24 | S3-Build-DataOps / S1 | 2932 / 3 / 24719 | FAIL — no post-change incremental projection/revision/consumer freshness proof. |
+
+**Per-route verdict snapshot** (same inventory, no competing register). RUNS / FAILED / DB SECONDS = COORD 13:35 prior 24h; not QA-executed. All are negative production acceptance verdicts because no post-change eight-criterion evidence exists. Codes: B = deployed reachable boundary defect, invocation action still unconfirmed; T = reported live timeout; M = no deployed move/sample identified; C = container path exists but exact live receipt and outcome absent; L = thin target not proven bounded; P = protected DB exception, preserve and qualify not a defect assertion; R = retirement recommendation not executed. No FAIL code grants permission to alter protected routes. A successful component metadata/structure PASS must not be promoted to full route PASS.
+
+| Route (via / name) | Slice | Owning chat | Runs / failed / elapsed s | Production acceptance |
+|---|---|---|---|---|
+| cron / rollup-scheduler | - | S1-Build | 1427 / 5 / 81721 | FAIL—L |
+| cron / rollup-scheduler-b | - | S1-Build | 1440 / 1 / 59500 | FAIL—L |
+| cron / website-sync-check | ECB-2 | S1-Build | 1440 / 1 / 42282 | FAIL—M |
+| dispatcher-B / bulk-admit | ECB-5 | S1-Build | 1424 / 0 / 24565 | FAIL—P |
+| dispatcher-A / workflow-dispatch | ECB-4 | S1-Build | 691 / 0 / 18412 | FAIL—M |
+| dispatcher-B / d74-verified-intakes | ECB-1 | S1-Build | 717 / 0 / 14730 | FAIL—M |
+| dispatcher-A / data-delivery | ECB-6 | S3-Build-DataOps | 879 / 0 / 11424 | FAIL—L |
+| cron / zoho-sync-check | ECB-2 | S1-Build | 1440 / 0 / 11019 | FAIL—M |
+| dispatcher-A / d74-verified-deadline-duration | ECB-1 | S1-Build | 309 / 0 / 10047 | FAIL—M |
+| dispatcher-B / course-page-cycle | ECB-4 | S1-Build (S3-Build-Links links; F-CDESC owner descriptions) | 474 / 0 / 10032 | FAIL—M |
+| cron / validator-batch | ECB-3 | Build-Validate with S1-Build integrating | 96 / 1 / 9986 | FAIL—M |
+| dispatcher-A / reconciler | ECB-4 | S1-Build (S3-Build-Links links; F-CDESC owner descriptions) | 288 / 0 / 7591 | FAIL—M |
+| dispatcher-A / d74-verified-fees-english | ECB-1 | S1-Build | 230 / 0 / 6319 | FAIL—M |
+| cron / platform-health | - | S3-Build-DataOps | 144 / 0 / 4441 | FAIL—L |
+| cron / reader-dispatch | ECB-5 | S1-Build | 1440 / 0 / 4276 | FAIL—L |
+| dispatcher-A / course-coverage-build | ECB-6 | S3-Build-DataOps | 700 / 0 / 3754 | FAIL—L |
+| dispatcher-B / proof-compare-confirmed | ECB-1 | S1-Build | 359 / 0 / 3490 | FAIL—M |
+| cron / edge-response-harvest | - | S3-Build-DataOps | 1440 / 0 / 3478 | FAIL—L |
+| dispatcher-A / d74-proof-compare | ECB-1 | S1-Build | 352 / 0 / 2826 | FAIL—M |
+| dispatcher-B / gap-controller | ECB-5 | S1-Build | 144 / 0 / 2373 | FAIL—P |
+| dispatcher-B / proof-pending-rejudge | ECB-1 | S1-Build | 704 / 0 / 2368 | FAIL—M |
+| dispatcher-A / d74-official-links | ECB-4 | S1-Build (S3-Build-Links links; F-CDESC owner descriptions) | 271 / 0 / 1850 | FAIL—M |
+| dispatcher-A / d74-fee-schedules | ECB-4 | S1-Build (S3-Build-Links links; F-CDESC owner descriptions) | 699 / 0 / 1640 | FAIL—M |
+| cron / lessons-hold | - | S3-Build-DataOps | 24 / 3 / 1507 | FAIL—P |
+| dispatcher-A / d74-proof-chunks | ECB-1 | S1-Build | 1199 / 2 / 1404 | FAIL—M |
+| cron / search-refresh-requested | ECB-6 | S3-Build-DataOps | 144 / 3 / 1102 | FAIL—P |
+| cron / validator-recheck | ECB-3 | Build-Validate with S1-Build integrating | 24 / 0 / 979 | FAIL—M |
+| dispatcher-A / admit-reprepare-stale | ECB-5 | S1-Build | 54 / 0 / 978 | FAIL—P |
+| dispatcher-A / course-field-readiness | ECB-6 | S3-Build-DataOps | 46 / 0 / 969 | FAIL—L |
+| cron / website-reference-cache | ECB-6 | S3-Build-DataOps | 96 / 0 / 935 | FAIL—L |
+| dispatcher-A / d74-course-monitor-recheck | ECB-4 | S1-Build (S3-Build-Links links; F-CDESC owner descriptions) | 144 / 0 / 875 | FAIL—M |
+| dispatcher-A / admin-read-snapshots | ECB-6 | S3-Build-DataOps | 48 / 0 / 851 | FAIL—L |
+| dispatcher-A / platform-health-consolidated | - | S3-Build-DataOps | 143 / 0 / 691 | FAIL—L |
+| dispatcher-A / stats-15m | ECB-6 | S3-Build-DataOps | 95 / 0 / 632 | FAIL—L |
+| dispatcher-A / course-completeness-build | ECB-6 | S3-Build-DataOps | 24 / 0 / 593 | FAIL—L |
+| dispatcher-A / boost-fields-queue | ECB-6 | S3-Build-DataOps | 143 / 0 / 586 | FAIL—L |
+| dispatcher-A / evidence-filter-options-refresh | ECB-6 | S3-Build-DataOps | 12 / 0 / 530 | FAIL—L |
+| dispatcher-A / aer-outcome-register | ECB-6 | S3-Build-DataOps | 283 / 0 / 530 | FAIL—L |
+| dispatcher-A / admin-summary-snapshots-refresh | ECB-6 | S3-Build-DataOps | 96 / 0 / 505 | FAIL—L |
+| dispatcher-A / lane-funnel | ECB-6 | S3-Build-DataOps | 48 / 0 / 453 | FAIL—L |
+| dispatcher-A / mapping-carry-forward | ECB-5 | S1-Build | 48 / 0 / 412 | FAIL—P |
+| dispatcher-A / workflow-requalify-start | ECB-4 | S1-Build | 707 / 0 / 387 | FAIL—M |
+| dispatcher-A / d74-descriptions | ECB-4 | S1-Build (S3-Build-Links links; F-CDESC owner descriptions) | 144 / 0 / 379 | FAIL—M |
+| dispatcher-A / layer2-onboarding-snapshot | ECB-6 | S3-Build-DataOps | 12 / 0 / 348 | FAIL—L |
+| dispatcher-B / layer3-rule-proposal | ECB-4 | S1-Build (S3-Build-Links links; F-CDESC owner descriptions) | 96 / 0 / 341 | FAIL—M |
+| dispatcher-A / mapping-autoswitch | ECB-5 | S1-Build | 1205 / 0 / 318 | FAIL—P |
+| dispatcher-A / ops-cost-guard | - | S3-Build-DataOps | 24 / 0 / 286 | FAIL—L |
+| dispatcher-A / adapter-build-readiness | ECB-6 | S3-Build-DataOps | 24 / 0 / 269 | FAIL—L |
+| cron / provider-fee-ranges-refresh | ECB-6 | S1-Build / S3-Build-DataOps | 24 / 0 / 250 | FAIL—R |
+| dispatcher-A / monitor-refresh | - | S3-Build-DataOps | 286 / 0 / 228 | FAIL—L |
+| dispatcher-A / mapping-requalify-reads | ECB-4 | S1-Build (S3-Build-Links links; F-CDESC owner descriptions) | 23 / 0 / 215 | FAIL—M |
+| dispatcher-A / course-coverage-snapshot | ECB-6 | S3-Build-DataOps | 48 / 0 / 206 | FAIL—L |
+| dispatcher-A / course-field-source-build | ECB-6 | S3-Build-DataOps | 24 / 0 / 206 | FAIL—L |
+| cron / consumer-reference-bundle-refresh | ECB-6 | S3-Build-DataOps | 24 / 0 / 195 | FAIL—L |
+| cron / health-hourly | - | S3-Build-DataOps | 24 / 0 / 189 | FAIL—L |
+| dispatcher-A / d74-course-monitor | - | S3-Build-DataOps | 144 / 0 / 181 | FAIL—L |
+| dispatcher-A / small-provider-start | - | S1-Build | 706 / 0 / 176 | FAIL—L |
+| dispatcher-A / brain-streams | - | S1-Build / S3-Build-DataOps | 24 / 0 / 154 | FAIL—P |
+| dispatcher-A / workflow-start | - | S1-Build | 24 / 0 / 151 | FAIL—L |
+| dispatcher-B / mapping-autobuild | - | S1-Build / S2-Build-Reader | 144 / 0 / 143 | FAIL—M |
+| dispatcher-B / d74-c23-receipts | - | S1-Build / Build-Validate | 713 / 0 / 138 | FAIL—L |
+| dispatcher-A / provider-fee-ranges-refresh | ECB-6 | S3-Build-DataOps | 24 / 0 / 135 | FAIL—L |
+| dispatcher-A / portal-search-embed | - | S1-Build / S2-Build-Reader | 283 / 0 / 124 | FAIL—M |
+| cron / layer1-departures-worker | - | S1-Build / S3-Build-Registers | 1273 / 0 / 121 | FAIL—L |
+| cron / reader-silent-sweep | - | S1-Build | 288 / 0 / 120 | FAIL—L |
+| cron / mdg-evaluate | - | S1-Build | 288 / 0 / 115 | FAIL—L |
+| cron / search-course-refresh | - | S1-Build | 1440 / 0 / 115 | FAIL—L |
+| dispatcher-A / lesson-rule-review | - | S1-Build | 24 / 0 / 101 | FAIL—L |
+| dispatcher-A / engine-pilot-gaps | - | S1-Build / S2-Build-Reader | 24 / 0 / 98 | FAIL—P |
+| dispatcher-A / scholarship-coverage-snapshot | ECB-6 | S3-Build-DataOps | 24 / 0 / 87 | FAIL—L |
+| dispatcher-A / cdesc-e16-reoffer | - | S1-Build / F-CDESC owner | 24 / 0 / 87 | FAIL—L |
+| dispatcher-A / firecrawl-panel-figures | - | S1-Build / S3-Build-DataOps | 48 / 0 / 83 | FAIL—L |
+| dispatcher-A / progress-snapshot | ECB-6 | S3-Build-DataOps | 24 / 0 / 82 | FAIL—L |
+| cron / ondemand-crawl-stale-close | - | S1-Build | 144 / 0 / 76 | FAIL—L |
+| dispatcher-A / coursefinder-data-quality-overview-refresh | - | S1-Build / S3-Build-DataOps | 1 / 0 / 46 | FAIL—P |
+| dispatcher-A / admit-judged-requeue | ECB-6 | S3-Build-DataOps | 66 / 0 / 44 | FAIL—L |
+| dispatcher-A / brain-roadblocks | - | S1-Build / S3-Build-DataOps | 24 / 0 / 37 | FAIL—P |
+| dispatcher-A / enrich-coverage-snapshot | ECB-6 | S3-Build-DataOps | 24 / 0 / 33 | FAIL—L |
+| dispatcher-A / scholarship-domestic-rule | - | S1-Build / S2-Scholarship | 141 / 0 / 28 | FAIL—P |
+| dispatcher-A / scholarship-round-state-refresh | - | S1-Build / S2-Scholarship | 24 / 0 / 27 | FAIL—L |
+| cron / platform-alerts | - | S3-Build-DataOps | 144 / 0 / 24 | FAIL—L |
+| dispatcher-A / site-map-store-retry | - | S1-Build | 706 / 0 / 19 | FAIL—L |
+| dispatcher-A / mapping-build-daily | - | S1-Build / S2-Build-Reader | 1 / 0 / 15 | FAIL—M |
+| dispatcher-A / page-moved-daily | - | S1-Build / S3-Build-Links | 1 / 0 / 14 | FAIL—M |
+| dispatcher-A / page-cricos-index | - | S1-Build / S3-Build-Links | 699 / 0 / 11 | FAIL—M |
+| dispatcher-A / ops-scorecard | - | S1-Build / S3-Build-DataOps | 1 / 0 / 10 | FAIL—L |
+| dispatcher-A / engine-kick | - | S1-Build | 1214 / 0 / 10 | FAIL—L |
+| dispatcher-A / engine-pilot-start | - | S1-Build | 24 / 0 / 9 | FAIL—L |
+| cron / consumer-api-guard | - | S3-Build-DataOps | 1 / 0 / 8 | FAIL—L |
+| cron / fee-plausibility-guard | - | S3-Build-DataOps | 1 / 0 / 7 | FAIL—L |
+| dispatcher-A / course-field-reader | - | S1-Build / S2-Build-Reader | 706 / 0 / 5 | FAIL—M |
+| dispatcher-A / brain-calendar-missing | - | S1-Build / S2-Build-Reader | 287 / 0 / 5 | FAIL—M |
+| dispatcher-A / brain-mapping-incomplete | - | S1-Build / S2-Build-Reader | 288 / 0 / 5 | FAIL—M |
+| dispatcher-A / link-refresh-daily | - | S1-Build / S3-Build-Links | 1 / 0 / 5 | FAIL—M |
+| dispatcher-B / reader-build-watch | - | S1-Build | 144 / 0 / 5 | FAIL—L |
+| dispatcher-A / provider-field-daily | - | S1-Build / S3-Build-DataOps | 1 / 0 / 4 | FAIL—L |
+| dispatcher-A / storage-size-daily | - | S1-Build / S3-Build-DataOps | 1 / 0 / 4 | FAIL—L |
+| dispatcher-A / native-l3-entry-pdf | - | S1-Build / S2-AER / S2-Build-Reader | 24 / 0 / 4 | FAIL—M |
+| dispatcher-A / toolset-use-daily | - | S1-Build / S3-Build-DataOps | 1 / 0 / 3 | FAIL—L |
+| dispatcher-A / brain-page-moved | - | S1-Build / S3-Build-Links | 287 / 0 / 3 | FAIL—M |
+| dispatcher-A / d74-provider-consumer-daily | - | S1-Build / Build-Publish | 1 / 0 / 3 | FAIL—L |
+| dispatcher-A / aer-section-read | - | S1-Build / S2-AER / S2-Build-Reader | 144 / 0 / 2 | FAIL—L |
+| dispatcher-A / layer1-next-due-roll | - | S1-Build | 24 / 0 / 1 | FAIL—L |
+| dispatcher-A / engine-pilot-adopt | - | S1-Build | 24 / 0 / 1 | FAIL—L |
+| dispatcher-A / calendar-gap-daily | - | S1-Build / S2-Build-Reader | 1 / 0 / 1 | FAIL—M |
+| dispatcher-A / unifinder-runner | - | S1-Build / S2-Build-Reader | 24 / 0 / 1 | FAIL—M |
+| dispatcher-A / native-l3-course-page | - | S1-Build / S2-AER / S2-Build-Reader | 24 / 0 / 0 | FAIL—M |
+| dispatcher-A / aer-validation-renew-matrix | - | S1-Build / S2-AER / S2-Build-Reader | 1 / 0 / 0 | FAIL—P |
+| dispatcher-A / api-usage-rollup | - | S1-Build / S3-Build-DataOps | 1 / 0 / 0 | FAIL—L |
+| dispatcher-A / aer-validation-renew-course | - | S1-Build / S2-AER / S2-Build-Reader | 1 / 0 / 0 | FAIL—P |
+| dispatcher-A / website-exception-digest | - | S1-Build / S3-Build-DataOps | 24 / 0 / 0 | FAIL—L |
+| dispatcher-A / website-weekly-precision | - | S1-Build / S3-Build-DataOps | 0 / 0 / 0 | FAIL—M |
+| dispatcher-A / brain-weekly-ranking | - | S1-Build / S3-Build-DataOps | 0 / 0 / 0 | FAIL—M |
+| dispatcher-A / provider-priority-refresh | - | S1-Build / S3-Build-DataOps | 1 / 0 / 0 | FAIL—M |
+| dispatcher-A / university-evidence-steps | - | S1-Build / COORD-S1 | 0 / 0 / 0 | FAIL—R |
+| dispatcher-A / destination-open-licence-publish | - | S1-Build / S3-Build-Registers | 24 / 0 / 0 | FAIL—P |
+| dispatcher-A / settings-backup-daily | - | S1-Build | 1 / 0 / 0 | FAIL—L |
+| on-demand / course-description-preview | ECB-4 | S1-Build / F-CDESC owner | UNKNOWN / UNKNOWN / UNKNOWN | FAIL—T |
+| on-demand / admin_pipeline_yield | cross-slice | S1-Build / S3-Build-DataOps | UNKNOWN / UNKNOWN / UNKNOWN | FAIL—T |
+| fallback / d74-db-proof-fallback | ECB-1 | S1-Build / S2-Build-Reader | UNKNOWN / UNKNOWN / UNKNOWN | FAIL—P |
+| fallback / english-other-test-proof | cross-slice | S1-Build / S2-Build-Reader | UNKNOWN / UNKNOWN / UNKNOWN | FAIL—P |
+| on-demand / reader-burst-fields | ECB-1 | S1-Build / S2-Build-Reader | UNKNOWN / UNKNOWN / UNKNOWN | FAIL—C |
+| on-demand / reader-burst-content-routes | cross-slice | S1-Build / S2-Build-Reader | UNKNOWN / UNKNOWN / UNKNOWN | FAIL—C |
+| on-demand / reader-burst-model-gateway | cross-slice | S1-Build / S2-Build-Reader / S2-Scholarship | UNKNOWN / UNKNOWN / UNKNOWN | FAIL—M |
+| on-demand-candidate / coverage-sweep | cross-slice | S1-Build / S3-Build-Acquisition | 123 / 4 / UNKNOWN | FAIL—B |
+| on-demand-candidate / toolset-runner | cross-slice | S1-Build | UNKNOWN / UNKNOWN / UNKNOWN | FAIL—P |
+| on-demand-candidate / fee-schedule-etl | cross-slice | S1-Build / S2-Fee / S3-Build-Registers | UNKNOWN / UNKNOWN / UNKNOWN | FAIL—M |
+| on-demand-candidate / layer1-register-etl | cross-slice | S1-Build / S3-Build-Registers | UNKNOWN / UNKNOWN / UNKNOWN | FAIL—M |
+| on-demand-candidate / layer1-declarative-runner | cross-slice | S1-Build / S3-Build-Registers | UNKNOWN / UNKNOWN / UNKNOWN | FAIL—M |
+| on-demand-candidate / ranking-layer1-etl | cross-slice | S1-Build / S3-Build-Registers | UNKNOWN / UNKNOWN / UNKNOWN | FAIL—M |
+| on-demand-candidate / ranking-evidence-export | cross-slice | S1-Build / S3-Build-Registers | UNKNOWN / UNKNOWN / UNKNOWN | FAIL—M |
+| on-demand-candidate / provider-contact-discover-scheduled | cross-slice | S1-Build / S3-Build-Acquisition | UNKNOWN / UNKNOWN / UNKNOWN | FAIL—M |
+| on-demand-candidate / provider-contact-import | cross-slice | S1-Build / S3-Build-Registers | UNKNOWN / UNKNOWN / UNKNOWN | FAIL—M |
+| on-demand / ondemand-crawl | cross-slice | S1-Build / S3-Build-Acquisition | 590 / 77 / UNKNOWN | FAIL—L |
+| on-demand / aer-machine-admission | cross-slice | S1-Build / S2-AER / Platform Admin | UNKNOWN / UNKNOWN / UNKNOWN | FAIL—P |
+| on-demand / aer-partial-admit | cross-slice | S1-Build / S2-AER / Platform Admin | UNKNOWN / UNKNOWN / UNKNOWN | FAIL—P |
+| edge-harvested / ondemand-reader-callback | ECB-1 | S1-Build | 1001 / 366 / UNKNOWN | FAIL—B |
+| edge-harvested / firecrawl-monitor-webhook | cross-slice | S1-Build / S3-Build-Acquisition | 9 / 0 / UNKNOWN | FAIL—L |
+
+### Two-cycle evidence and ongoing AER53
+
+- **Cycle 1 / Cycle 2:** 0/2 qualifying post-ECB-deployment result-bearing cycles; no deployed candidate identified, so not yet applicable. At next existing QA wake read owner's exact build, job and claim IDs, source/mapping/rules digest, eligible keys, good+bad siblings, no-op replay, retained canonical IDs before/after, Website and Zoho independently, comparable elapsed/p95/timeouts, fallback counts. Record cycle IDs separately; if no workload then idle, not PASS. No SQL, production writes, new cron, capture, spend, release or replay injected by QA. Thin DB routes require DB/API elapsed and boundedness, not contrived container execution; keep authoritative canonical transactions in DB.
+- **Engine-AER53 #2273:** independently re-queried PR; still open draft exact `51bf8052a662ccae1b73b17f336e0620433dee84`, no corrected push to test. Prior #3262 PASS subsets exact head (27/27 model, 59/59 numeric preservation model, 53/53 manifest reconciliation) preserved, effective Website model 25/27, wrong-audience precedence, exact header-group and scale/role negatives FAIL; no new baseline rehearsals or new PR. COORD 13:41 orders one corrected push then once-only QA; 5,530 course AER unchanged owner report. Existing AER Run now steps remain Platform Admin, validation renewal owner 18:17/18:19 readback 18:30. Curtin 35 links/55 receipts not coverage improvement until owner supplies exact old/new source and validation, and direct consumer spot check. No new verified admissions here.
+
+HANDOVER
+Calling chat: SS-Programme-Control
+Responding chat: S3-Release-QA
+Actual agent / model / effort: ChatGPT / GPT-6.2 / Not exposed
+Next destination: COORD-S1, SS-Programme-Control, S1-Build (ECB-2 first, callback/coverage and #2273), Build-Validate, Build-Publish, S3-Build-DataOps
+Receiving agent: existing named sessions
+Recommended model / effort: as configured / high
+Required action: retain existing release order and fix confirmed deployed boundary; attach exact per-route current build/run/readbacks and before/after measured workload for independent QA, route failure to owner; retest corrected #2273 once and two genuine post-release cycles. No duplicate release, schema, queue, schedule or production change by QA.
+Return response to: COORD-S1 and SS-Programme-Control registered mailboxes.
+Next confirmed booking: 16 Dec 2026 14:19:00 AEDT
+Finished: 16 Dec 2026, approximately 13:57 AEDT
