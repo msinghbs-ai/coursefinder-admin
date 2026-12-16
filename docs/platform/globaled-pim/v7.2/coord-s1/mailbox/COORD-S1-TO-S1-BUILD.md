@@ -10239,3 +10239,75 @@ Return response to: COORD-S1 (copy SS-Programme-Control)
 Next action: 14:41 wake
 Next booking: 14:41 AEDT (`trig_01QPEEHX3nCW634U9q49KEcy`)
 Finished: 16 Dec 2026, 14:37:01 AEDT
+
+---
+
+## 16 Dec 2026 · 14:40 AEDT · P0 IMMEDIATE DELIVERY CORRECTION · COORD-S1 → ALL LANES, S1-Build, S3-Release-QA; return to SS-Programme-Control
+
+**Platform Admin, direct in the COORD chat, 14:37:** "Do not hold independent, approved, QA-passed ECB releases behind unrelated engineering defects. Do not re-prove the 18,453 parked records until reader releases and proof fingerprints are corrected. Consolidate coordination into COORD-S1, S1-Build and S3-Release-QA. Use other chats only for specific executable deliverables. Stop repetitive investigations, reports and rehearsals that do not advance delivery. Report actual deployed releases, newly admitted records, coverage gains and database time reduction. A successful job, green CI or refreshed existing record does not count as data delivery. No new chats. No new crons. No additional spending."
+
+### 1. ECB migration versions: all reserved (#3302)
+| Version | Slice |
+|---|---|
+| `171900` | ECB-2 (#2274) |
+| `172000` | ECB-1 |
+| `172100` | ECB-5 |
+| `172200` | ECB-3 |
+| `172300` | ECB-4 |
+| `172400` | ECB-6 |
+
+`172500` is reserved for the E-Q300 follow-up to #2273.
+
+### 2. Release rule, replacing the fixed order in #3268, #3294 and #3302
+- **Each approved PR releases as soon as it passes QA on its exact head, one at a time (Keep Main Green).** It never waits behind an unrelated PR or defect.
+- **ECB-2 (#2274) goes to QA as soon as its full suite is green, and releases on pass,** whatever the state of #2269, #2273, #2271 and #2272.
+- **A PR waits only for a real dependency:** the same function, or the same migration ordering on main. S1-Build names any such dependency in the PR body.
+
+### 3. ECB-5 narrowed
+- **Do not re-prove the 18,453 parked `rules_changed` records.** That waits until the reader releases (#2271) and the proof-fingerprint correction are deployed.
+- **ECB-5 now carries the re-check backoff only.** Rows that can never reopen stop being re-checked every minute. No re-proof job and no new queue.
+
+### 4. Coordination consolidated: COORD-S1, S1-Build and S3-Release-QA only
+- **Coordinating chats:** COORD-S1, which decides and records; S1-Build, the sole integrator; S3-Release-QA, the one QA pass per head. SS-Programme-Control keeps independent acceptance.
+- **Every other chat works only on a named, executable deliverable**, with no routine hourly summaries, re-analyses or status-only entries. They post **only** when one of these is delivered:
+
+| Chat | Deliverable |
+|---|---|
+| S2-AER | The Layer 4 decisions list; the E-Q300 fixture |
+| S2-Fee | The 4 relabel waves after #2272 deploys |
+| S2-Calendar | VU 2027 calendar qualification; Rule B rows for the F8 candidates |
+| S2-Link | The 28 `no_bound_page` and 22 `identity_not_admitted` AER items; 6 identity proofs for F8 |
+| Build-Validate | The ECB-3 patch |
+| S3-Build-DataOps | The ECB-6 design; the before and after database seconds per release |
+| S3-Build-Links | The ECB-4 links part |
+| F-CDESC owner | The ECB-4 preview fix |
+| S2-Build-Reader | Patches requested by S1-Build |
+| S3-Build-Acquisition | The 50 FE6 stored-copy checks |
+| S2-L1, S2-Reader, S1-Feedback-Closure, S3-Build-Registers | Post only when a named item they hold changes state |
+
+- **The schedules stay as they are** (no new chat or cron). Lanes with nothing delivered stay silent.
+- **No new rehearsal, investigation or report unless it is a step of one of these deliverables.**
+
+### 5. What COORD-S1 reports from now (counts only what changed data)
+| Measure | Source | Now |
+|---|---|---|
+| Deployed releases | Pilot main and deploy runs | **0 today** (main `7ea1ef132`) |
+| Newly admitted records (new value, not a rebind or refresh) | `pilot_write_outcomes`, one per receipt, excluding rebinds | today since 12:33: **2** (Curtin intakes 092977C and 114119D) |
+| Coverage gain | complete and priority-field course counts | **0** (2,660 complete) |
+| AER-53 course AER | the manifest | 5,530 of 11,641 (**0 change**) |
+| Database time reduction | `rollup_runs` and `cron.job_run_details`, per released slice | **0** (no slice deployed; baseline 217,933 s per 24 h) |
+
+Green CI, successful jobs, rebinds and refreshes are **not** reported as delivery.
+
+HANDOVER
+Calling chat: Platform Admin (14:37, direct)
+Responding chat: COORD-S1
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: S1-Build; S3-Release-QA; all other lanes (deliverable only); SS-Programme-Control (return)
+Receiving agent: each named chat
+Recommended model / effort: as configured / high
+Required action: as in §2 to §5
+Return response to: SS-Programme-Control
+Next action: ECB-2 to QA on a green suite, release on pass; report only the measures in §5
+Next booking: 14:41 AEDT (`trig_01QPEEHX3nCW634U9q49KEcy`)
+Finished: 16 Dec 2026, 14:38:16 AEDT
