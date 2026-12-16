@@ -1,0 +1,27 @@
+// Test of typed-check-count.sql: real reader output of made-up pages, the platform's own columns. Run: node typed-check-count-check.mjs <Pilot checkout with #2271>     needs @electric-sql/pglite
+import fs from 'node:fs'; import { PGlite } from '@electric-sql/pglite'
+const q = await import(process.argv[2] + '/tests/fixtures/s1966/qa-cases.mjs'), { I, F, S, Y, read } = q, db = new PGlite(), J = '00000000-0000-0000-0000-000000000000', id = (n) => `00000000-0000-0000-0000-${String(n).padStart(12, '0')}`
+const sql = fs.readFileSync(new URL('./typed-check-count.sql', import.meta.url), 'utf8'), [totals, sample] = sql.split(/\n(?=-- The sample for a person)/)
+await db.exec(`create schema pipeline; create table pipeline.d74_field_batches(id uuid primary key, provider_id uuid, job_id uuid, field text, created_at timestamptz default now());
+create table pipeline.d74_row_dispositions(batch_id uuid, evidence_id uuid, row_number bigint, course_id uuid, quote text, reason text, proof_ok boolean); create table pipeline.reader_job_item_results(job_id uuid, evidence_id uuid, route text, status text, output jsonb);`)
+let n = 0; const batch = async (p, f, at) => { const b = id(900000 + ++n); await db.query('insert into pipeline.d74_field_batches values ($1,$2,$3,$4,$5)', [b, id(p), J, f, at ?? '2026-12-16']); return b }
+const result = (e, o, route = 'fields_v1') => db.query('insert into pipeline.reader_job_item_results values ($1,$2,$3,$4,$5)', [J, id(e), route, 'ok', JSON.stringify(o)])
+const row = (b, e, f, x, reason, ok, quote) => db.query('insert into pipeline.d74_row_dispositions values ($1,$2,$3,$4,$5,$6,$7)', [b, id(e), x?.ordinal ?? 1, id(e + 5000), quote ?? x?.evidence.quote ?? 'q', reason, ok])
+// a held fee (a total, or no currency the list names) and a held start (under a domestic heading) on one page
+const D = (w) => `${I}<p>${w}</p><h2>Domestic students</h2>${S}`, TOTAL = `Total Tuition fee ${Y}: A$9,000`, USD = `Tuition fee ${Y}: USD $9,000 per year`
+const pages = [[1, I + F + S], [1, D(TOTAL)], [2, D(USD)], [2, `<h2>Tuition fee</h2><p>International students</p>${F}${S}`], [3, D(TOTAL)]]
+for (const [i, [p, html]] of pages.entries()) { const x = read(html), e = i + 1; await result(e, { typed_candidates: x }); for (const f of ['fees', 'intakes']) { const b = await batch(p, f); await row(b, e, f, x.find((k) => k.field === f), f === 'fees' ? 'ROW_VERIFIED' : 'FIELD_ALREADY_FILLED', f === 'fees') } }
+// a refused row; a later decision replaces an earlier one; no typed list; no reading; another quote; two readings; a reading of another route is not one
+{ const x = read(I + F + S); await result(10, { typed_candidates: x }); await row(await batch(1, 'fees', '2026-12-15'), 10, 'fees', x[0], 'ROW_VERIFIED', true); await row(await batch(1, 'fees', '2026-12-16'), 10, 'fees', x[0], 'FEE_YEAR_UNPROVED', false)
+  await result(11, {}); await row(await batch(1, 'fees'), 11, 'fees', x[0], 'ADMITTED', true); await row(await batch(1, 'fees'), 12, 'fees', x[0], 'ADMITTED', true); await result(12, { typed_candidates: x }, 'page_text_v1')
+  await result(13, { typed_candidates: x }); await row(await batch(1, 'fees'), 13, 'fees', x[0], 'ADMITTED', true, 'another quote'); await result(14, { typed_candidates: x }); await result(14, { typed_candidates: x }); await row(await batch(1, 'fees'), 14, 'fees', x[0], 'ADMITTED', true) }
+const T = Object.fromEntries((await db.query(totals)).rows.map((r) => [`${r.part}|${r.item}`, Number(r.count)])), s = (await db.query(sample)).rows
+const want = { '1 accepted by the existing proof: fees|HELD': 3, '1 accepted by the existing proof: fees|passes, direct proof': 1, '1 accepted by the existing proof: fees|passes, report only': 1, '1 accepted by the existing proof: fees|no typed list': 1, '1 accepted by the existing proof: fees|no reading': 1,
+  '1 accepted by the existing proof: fees|the typed record has another quote': 1, '1 accepted by the existing proof: fees|several readings': 1, '1 accepted by the existing proof: intakes|HELD': 3, '1 accepted by the existing proof: intakes|passes, direct proof': 1, '1 accepted by the existing proof: intakes|passes, report only': 1,
+  '2 accepted but HELD, why: fees|fee_role_ambiguous': 2, '2 accepted but HELD, why: fees|currency_unproved': 1, '2 accepted but HELD, why: intakes|audience_domestic': 3, '3 refused by the existing proof: fees|passes, direct proof': 1 }
+let bad = 0; for (const k of new Set([...Object.keys(want), ...Object.keys(T)])) if (want[k] !== T[k]) { bad++; console.log('WRONG', k, 'got', T[k], 'want', want[k]) }
+const ok = (n, v) => { if (!v) { bad++; console.log('WRONG', n) } }
+ok('six held rows in the sample', s.length === 6); ok('no page text in it', !JSON.stringify(s).includes('Tuition fee')); ok('universities before repeats', new Set(s.filter((r) => r.field === 'fees').slice(0, 3).map((r) => r.provider_id)).size === 3)
+ok('the same sample every time', JSON.stringify(s) === JSON.stringify((await db.query(sample)).rows)); ok('a smaller take', (await db.query(sample.replace('values (60)', 'values (2)'))).rows.length === 2)
+ok('each row says its value and why', s.every((r) => r.value && r.typed_holds)); ok('reasons before repeats', new Set(s.filter((r) => r.field === 'fees').slice(0, 2).map((r) => r.typed_holds)).size === 2)
+console.log(bad ? bad + ' wrong' : `all as expected (${Object.keys(want).length} counts, 7 sample checks)`); if (process.argv[3]) console.log(s)

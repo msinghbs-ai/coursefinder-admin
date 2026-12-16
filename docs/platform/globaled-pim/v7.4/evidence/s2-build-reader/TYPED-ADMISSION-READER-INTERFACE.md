@@ -236,3 +236,13 @@ It gives, for fees and intakes: how many values are direct proof, report only an
 
 **Suggested `note_patterns`, replacing the first suggestion:**
 `note=superseded|withdrawn|no longer (?:valid|current|apply)|correction|example only|not (?:yet )?(?:current|valid|final|confirmed)|(?:above|below|preceding|previous|following) (?:fees?|dates?|amounts?|values?|figures?|prices?|course)|(?:fees?|dates?|amounts?|values?|figures?|prices?) (?:above|below)`
+
+## 20. Option A, the typed reader as a check: what part 2 needs (added 16 Dec 2026, 13:30)
+**For the count only. Nothing is held, written or admitted because of it.**
+1. At submit, for the universities and fields chosen for the count: send the result of `typed_settings_v1` with the job, and write `requested_fields`. A switch for each university and field turns the count on; it starts off.
+2. Nothing at proof or admission. The existing proof and writer run unchanged.
+3. Run `typed-check-count.sql` on those jobs: first the totals, then the sample of 60.
+
+**Not needed for the count:** live values, `typed_job_outcomes_v1`, the gate, new ledger reasons, a second writer. They stay unused until a decision to let a hold stop a write.
+
+**The lists come first.** A university without its own audience and meaning lists is never ready, and the settings say why.
