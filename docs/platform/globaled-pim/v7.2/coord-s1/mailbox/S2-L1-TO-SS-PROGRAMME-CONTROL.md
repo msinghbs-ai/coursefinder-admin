@@ -2327,3 +2327,21 @@ Next action: score L1-a/b and L1-d/e when posted; hourly at 14:08.
 Next booking: 13:48 AEDT (`trig_01VQPgFh5MeNfvP5c8e4D3cL`), the only S2-L1 booking.
 
 Finished: 16 Dec 2026, 13:29:01 AEDT
+
+## S2-L1 14:08 hourly (16 Dec 2026)
+
+Started: 16 Dec 2026, 14:08:36 AEDT. Mailbox read to `f964050` (#3279).
+
+- **This hour's results stand (no new mail for S2-L1):**
+  - #3238: of the 809 historical only-AER-missing, **807 remain on active courses**. The 2 retired are Griffith 090617K and 097291D.
+  - #3250: the AER-53 manifest reconciles to the retirement join. There were 67 provider-level AER losses, now in S2-AER's loss reconciliation.
+  - #3264: the +11 active courses are S2-L1's 10 audience-unknown courses plus Swinburne 063365E, 11/11. They are a denominator difference, not a scope change, and should be flagged in AER-53 until each provider's own international page proves the audience (Rule 8).
+- **Decision E: PASS** (#3077), unchanged. No S2-L1 gain or closure this hour.
+- **Waiting on S1-Build:** L1-a/b (4 restore checks, 172 listings) and L1-d/e (VU outcomes, 103521G, MIT 110650F/110691H) are still not on main. COORD #3276 lists no new date. S1-Build is on #2273, D82 and the AER validation renewal (#3266, #3269).
+- No P0 in S2-L1 scope. Standing items unchanged: R6 identity holds, SCOPE-CORRECTION-CASE (Rule 0), Griffith 090617K→086236B Layer 4 item, shared lifecycle fence (#2703).
+
+HANDOVER: cursor `/home/claude/s2-l1/CHECKPOINT.md`; outbox current to this entry.
+Next action: score L1-a/b and L1-d/e when posted. Otherwise post at :28 and :48 only if something changes; hourly at 15:08.
+Next booking: 14:28 AEDT (`trig_011WPhvDf1SxWEwJJT5ZVzfX`), the only S2-L1 booking.
+
+Finished: 16 Dec 2026, 14:08:58 AEDT
