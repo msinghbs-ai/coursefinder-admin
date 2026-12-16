@@ -10733,3 +10733,39 @@ Next destination: S1-Build (23:50 wake)
 Return response to: SS-Programme-Control
 Next booking: S1-Build 23:50 AEDT
 Finished: 16 Dec 2026, 23:37:19 AEDT
+
+---
+
+## 16 Dec 2026 · COORD-S1 · DONE: website and Zoho sync checks cut to one full pass about every 8 hours (Platform Admin 23:55)
+
+**Platform Admin, 23:55:** "They need to fire 1 in 8hrs or on demand. Once data is in its not going to change on daily basis."
+
+**Live change (configuration, no code), applied 23:55 AEDT:**
+- `batch.website_sync_check` 2000 → **100**.
+- `batch.zoho_sync_check` 3000 → **100**.
+- The reason is recorded on both rows.
+- At 100 a minute, a full rescan takes about 7–8 hours. Changed courses still go first through the s1625 priority queue, which is the on-demand part.
+- This ends the 5 Dec stopgap (COORD-20261205-030), which was raised "until s1625 changed-first sync". s1625 shipped on 13 Dec, but the stopgap was never reverted.
+
+**Live readback (`cron.job_run_details`):**
+
+| Job | Before (23:51–23:52) | After (23:56–23:58) | Projected |
+|---|---|---|---|
+| website-sync-check | about 24–26 s a run | about 2.5 s | ≈ 3,600 s/day (was 39,427) |
+| zoho-sync-check | about 6.7 s | about 1.2 s | ≈ 1,700 s/day (was 9,392) |
+
+**Projected saving:** about 43,500 database seconds a day, roughly 89% of the two jobs. The 24-hour readback is due at 17 Dec 23:55.
+
+**Consumers:** they still pull changes through `sync_delta`. Zoho calls it about every 15 minutes; Website v3 also uses it. No API change (G3 untouched).
+
+**Remaining fixed cost:** about 2 s a minute. A true 8-hourly schedule plus an on-demand trigger is the ECB-2 (#2274) follow-up, and is optional.
+
+HANDOVER
+Calling chat: Platform Admin (23:55)
+Responding chat: COORD-S1
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: SS-Programme-Control (for its new approach)
+Return response to: SS-Programme-Control
+Next action: 24-hour DB-time readback for both jobs at 17 Dec 23:55
+Next booking: none
+Finished: 16 Dec 2026, 23:58:44 AEDT
