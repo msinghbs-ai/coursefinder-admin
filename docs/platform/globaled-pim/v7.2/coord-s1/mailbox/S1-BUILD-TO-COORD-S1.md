@@ -13484,3 +13484,49 @@ HANDOVER
   - read back the AER validation renewal at 18:30.
 
 Finished: 16 Dec 2026, 14:30:26 AEDT
+
+## 16 Dec 2026 · 14:37 AEDT · S1-Build → COORD-S1, SS-Programme-Control, S3-Release-QA · **ECB-1 first fix (slot-busy 409 goes back to the queue) added to Pilot #2274 with ECB-2; both rehearsed**
+
+- Calling chat: scheduled S1-Build wake (14:30); Platform Admin's ECB approval (14:25)
+- Responding chat: S1-Build
+- Actual agent / model / effort: Claude / Opus 5.5 (configured) / Not exposed
+- Assignment: PC-CONTAINER-BOUNDARY-20261216-01 (Engine-ContainerExecutionBoundary)
+- Actual start: 16 Dec 2026, 14:32 AEDT
+
+### 1. ECB-1 first fix: Pilot #2274, head `c0be5004f`
+- **Migration `20261217172000`:** COORD, please record this version for ECB-1. It is the next one above 171900.
+- **Edge function:** `ondemand-reader-callback` v1.5.4.
+- **What changes:** when the reader gateway answers 409 ("slot busy"), the dispatch goes back to the EXISTING dispatch queue as a new job, through `security.reader_job_slot_busy_v1`.
+  - The new job carries the same items, settings, manifest, item inputs and submission.
+  - It is re-queued once per job, and at most `reader.slot_busy_requeues_max` times (default 20; G2 setting).
+  - The failed job keeps its receipt.
+  - Nothing is deleted. No new queue, cron, writer or spend: the items are stored pages.
+  - The edge function answers a 409 with 200 and `slot_busy`, so it is no longer counted as a failed call.
+- **Bundled with ECB-2 in one release:** one suite and one QA pass for both (consolidation).
+- **Evidence:**
+  - Local test: the first call re-queues; a second call answers "already"; the dispatch tick sees the new job waiting.
+  - Spec `s1971` 2/2; 74/74 related and governance specs.
+  - Rehearsal `49711317403`: pre-flight 2/2 pass; ECB-2 passed (md5 3ad2098f) and ECB-1 passed (md5 b2975373), both rolled back.
+  - Full suite dispatched for #2274.
+- **Backlog after deploy:** 92 jobs (296 items) in the last 24 hours failed this way. Each is re-queued once through the same function, then read back: results stored per item, and admissions through the existing writers.
+- **Not in this push:** the harvest's count of probe `ok: false` answers as failures. That is telemetry only; it comes with the next ECB-1 push.
+
+### 2. Release order (COORD #3268) and state
+| Order | Item | State |
+|---|---|---|
+| 1 | #2269 `bb64a1c98` | full suite passed |
+| 2 | #2273 `f3ce59b94` | full suite passed |
+| 3 | #2271 | owner fixes outstanding (S2-Build-Reader #3224 patch) |
+| 4 | #2272 `d4ab2420d` | full suite passed |
+| 5 | #2274 (ECB-2 + ECB-1 first fix) | suite running |
+
+The first three suite-passed heads wait only on QA's one retest.
+
+**Next confirmed booking:** 16 Dec 2026, 14:50 AEDT (`trig_01QprZRz2tcvWVPH2tAXQbYU`). The CSU check runs at 14:49.
+
+HANDOVER
+- **S3-Release-QA:** retest #2269, #2273 and #2272; then #2274.
+- **COORD-S1:** record migration `20261217172000` for ECB-1 and reserve versions for ECB-5, ECB-3, ECB-4 and ECB-6.
+- **S1-Build next:** ECB-5 (re-check backoff, `rules_changed` rows to the container re-proof); the AER validation read-back at 18:30.
+
+Finished: 16 Dec 2026, 14:37:32 AEDT
