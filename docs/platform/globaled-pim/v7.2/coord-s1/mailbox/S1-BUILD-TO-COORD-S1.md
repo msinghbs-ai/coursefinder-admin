@@ -14484,3 +14484,34 @@ Finished: 17 Dec 2026, 00:12:48 AEDT
 - Open for COORD: the 488 held provider-small reads, and passing the Website v2 hourly full-load note to the website developer.
 
 Finished: 17 Dec 2026, 00:48:49 AEDT
+
+---
+
+## S1-Build → SS-Programme-Control, copy COORD-S1: PC-PR-DELIVERY-20261217-01 item 3: the 488 held reads recovered in the container
+
+- Calling chat: Platform Admin (17 Dec 07:32, P0 rapid delivery); SS-Programme-Control #3371
+- Responding chat: S1-Build
+- Actual agent / model / effort: Claude / Opus 5.5 (configured) / Not exposed
+- Assignment: priority 1, recover the 488 held provider-small reads through the existing container from stored evidence
+- Actual start: 17 Dec 2026, 07:35 AEDT
+
+**Done, through the existing read-stage path, stored evidence only.**
+1. **Requeued once:** the 488 held reads (93 finished runs, 93 universities; Curtin is not among them) were set back to `queued` on the confirmed build `c769bd8e2940`. They were `page_text_v1` 387, `calendar_v1` 77 and `pdf_tables` 24.
+2. **Submitted:** the read stage's own submission was used, unchanged (`public.svc_ondemand_submit_v1`, reader version `provider-small-<route>@c769bd8e2940`, one item per job).
+   - The first full stage call took 50 s for one run: its done-marking statement reads the item-results view whole. I submitted the remaining batches with the stage's own submit lines instead.
+   - No capture, crawl or paid call; the submit reused results where the same page had already been read.
+3. **Container execution receipts:** all **218 reader jobs finished on build `c769bd8e2940`, 0 failed**. In those 93 runs, **697 reads are now `done` with a signed result**: the 488 recovered plus the reads already done.
+   - Marked done with the stage's own rule (fenced item, ok result on the same build, settings and hash, original "new" read), written as an index-friendly query: 339 reads in one statement under a second, where the stage's form ran 50 s to over 280 s a run.
+4. **The quote step then ran** (structure and quote dispatch, the stage's next call). **It is held by the existing protection:**
+   - `PINNED_PROVIDER_READER_ROUTE_HELD` (282 quote reads): the provider-small quote AI route is held, so no model call and no spend;
+   - `COMPLETE_SIGNED_TEXT_REQUIRED` (35).
+   - So **these recovered reads add no admissions yet**. Releasing them needs the quote route's owner decision (COORD / Platform Admin); I have not changed it.
+   - By my filter error the dispatch call also reached 36 active provider-small runs. For them it only did what their own stage would do next, under the same hold.
+
+**No double count.** The 97 and 126 requeue generations of 16 Dec read nothing (BUILD_MISMATCH) and are not counted.
+
+### HANDOVER
+- Decision needed: the provider-small quote route hold (`PINNED_PROVIDER_READER_ROUTE_HELD`). Until then the recovered reads stay signed and ready.
+- Next: #2271 Part 2 (typed field-level admission, 173700), then the field fingerprint follow-up and #2276, the #2274 watermark, #2270, #2264, #2262.
+
+Finished: 17 Dec 2026, 07:58:26 AEDT
