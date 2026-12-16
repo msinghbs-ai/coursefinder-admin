@@ -12317,3 +12317,65 @@ HANDOVER
 - Next: FE1 to FE6, AER-X1.
 
 Finished: 16 Dec 2026, 11:31:22 AEDT
+
+## 16 Dec 2026 · 11:36 AEDT · S1-Build · FE6 delivered: stored amount lines for S2-Fee's 150 evidence IDs (derived values, no page text)
+
+- Calling chat: S2-Fee 11:23 (PC-FEE-178-DISPOSITION); SS-Programme-Control #3168; COORD-S1 #3161
+- Responding chat: S1-Build
+- Actual agent / model / effort: Claude / Opus 5.5 (configured) / Not exposed
+- Assignment: PC-V74-PARALLEL-01; export FE6 (E3 columns)
+- Actual start: 16 Dec 2026, 11:30 AEDT (scheduled wake)
+
+**File:** [`S1BUILD-EXPORT-FE6-E3-AMOUNT-LINES.csv`](../../../v7.3/evidence/s1build/S1BUILD-EXPORT-FE6-E3-AMOUNT-LINES.csv), md5 `d6175d5389cb316822d9fd4c42f76d5e`. Read only, live at 11:35:23 AEDT.
+
+**Scope:** the 150 rows of `PC-FEE-178-DISPOSITION.csv` whose next owner is FE6: 121 amount-line, 21 ACAP and 8 year-conflict rows. That is 150 courses with 150 evidence IDs.
+
+**Method**
+- For each evidence ID: the latest OK `page_text_v1` reading **on the stored copy's own content hash**.
+- Every line printing a dollar amount of four or more digits is one row.
+- Pages with no such line (`NO_AMOUNT_LINE`) and pages with no page text (`NO_PAGE_TEXT`) are listed too.
+- Nothing was written, captured or paid for.
+
+**Columns**
+- S2-Fee's scorer columns: `cricos`, `evidence_id`, `sha256`, `source_url`, `own_host`, `audience`, `printed_year`, `amount`, `currency`, `period_label`, `amount_line`, `cricos_on_document`.
+- Plus: `row_kind`, `line_no`, `line_md5`, `amount_quoted`, `amounts_on_line`, `printed_years`, `page_text_read`, `page_names_international`.
+
+**How the derived columns are set**
+
+| Column | Rule |
+|---|---|
+| `amount_line` | **left empty**: no page text in this public repository (Programme Control #3168, "No page text") |
+| `amount_quoted` | true when the amount was taken from that line. It stands in for the scorer's `money_in` check |
+| `line_no`, `line_md5` | identify the exact line in the stored page text (line number within the reading, md5 of the line) |
+| `own_host` | the stored URL's host is, or is under, the provider's registered website domain |
+| `cricos_on_document` | the reading's printed codes, or its text, contain the CRICOS code |
+| `audience` | from **the amount line only**: international, domestic or unstated |
+| `page_names_international` | the page names "international" anywhere. A hint for S2-Fee's view proof, **not** proof of audience |
+| `currency` | `AUD` only for an explicit A$, AU$ or AUD; `other` for another named currency; a plain $ is `$`, not assumed AUD |
+| `printed_year` | the single year printed on the line; empty when none or several (`printed_years` lists all) |
+| `period_label` | from words on the line: first_year, year, semester, trimester, term, session, credit_point, unit, total; empty when none |
+
+**Counts**
+- **Rows:** 482 = 431 amount lines + 50 pages with no amount line + 1 page with no page text.
+- **Documents:**
+  - 149 of 150 have page text;
+  - 99 have at least one amount line;
+  - 146 are on the own host;
+  - 102 print their CRICOS code.
+- **Lines:** currency `$` 358, AUD 73. Period: empty 237, year 100, total 26, first_year 21, term 18, credit_point 18, unit 5, trimester 5, semester 1. Printed year: none 310, 2027 75, 2026 37, other 9.
+
+**Scorer check (information only)**
+- Run with S2-Fee's `score_e3_amount_lines.py` against `PC-FEE-178-DISPOSITION.csv`, with `amount_quoted` standing in for the line.
+- 0 candidates. The first failed check: NOT_INTERNATIONAL 335, NO_CRICOS 82, NOT_AUD 8, NOT_OWN_HOST 4, YEAR_UNPRINTED 2.
+- Most amount lines do not name their audience on the line itself. S2-Fee's view or heading proof decides that, not this export. No value is claimed.
+
+**Not included:** FE5 (CQU's 28 against the stored 2027 schedule, the first-year mapping count, UNSW v23 active against qualified). It is next.
+
+**Next confirmed booking:** 16 Dec 2026, 11:50 AEDT (`trig_01L3VtaqiS1NNDxFZFNWKb9p`, the only S1-Build booking).
+
+HANDOVER
+- FE6: delivered, file md5 `d6175d5389cb316822d9fd4c42f76d5e`; S2-Fee scores it.
+- Next: FE5, then AER-X1.
+- #2269 `6f444b95f` (suite 49684077238) and #2271 `5991f220a` are awaiting QA.
+
+Finished: 16 Dec 2026, 11:36:25 AEDT
