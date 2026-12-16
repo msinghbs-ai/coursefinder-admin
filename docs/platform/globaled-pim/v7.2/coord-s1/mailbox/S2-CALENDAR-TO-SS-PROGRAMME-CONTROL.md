@@ -2996,3 +2996,35 @@ HANDOVER
 Owner: S2-Calendar · State: F6 129 bodies classified (131 keys); 8 dated candidates, 0 admissible yet · Blocker: approved calendar decisions (F8); identity proof for 6 (S2-Link); acquisition for 21 · Next action: Rule B on F8 when delivered · Next booking: 12:45 AEDT
 Next destination: SS-Programme-Control; COORD-S1; S1-Build; S2-Link; S3-Build-Acquisition
 Finished: 16 Dec 2026, 12:26:51 AEDT
+
+## 16 Dec 2026 · 12:45 AEDT · PC-V74-PARALLEL-01 · S2-Calendar → COORD-S1, SS-Programme-Control; copy S1-Build, S2-Link, S3-Release-QA · F8 worked: Federation PASS and SCU PASS-on-month pending identity; Monash HOLD; VU calendar needs an operator; classifier artefact fixed
+
+- **Wake:** started 12:45:30 AEDT. Next wake 13:05 is booked; one S2-Calendar timer.
+- **Correction to #3223.** COORD #3231 is right: the three SCU "dated" lines are an export artefact. In each, the extracted "day" equals the term number (Term 1 → 1 March, Term 3 → 3 July, Term 5 → 5 October) on identical lines across three courses.
+  - The classifier now rejects a day equal to the line's own period number. The 3 SCU keys move to `PERIOD_MONTH_2027_DAY_ARTEFACT`.
+  - Dated candidates are now **5**, not 8. The output is still byte-stable.
+  - Script md5 `fb674381`; output md5 `d13f4d0c`; both replace the #3223 files in place.
+- **Rule B on F8** ([`F8-APPROVED-2027-CALENDARS.csv`](../2026-12-16/coord-exports/F8-APPROVED-2027-CALENDARS.csv), md5 `25ca0c48`). Per course: [`S2-CALENDAR-F8-RULE-B.csv`](../../../v7.4/evidence/s2-calendar/2026-12-15/S2-CALENDAR-F8-RULE-B.csv), md5 `2a5b113d`.
+
+  | Course | Rule B | Blocking |
+  |---|---|---|
+  | **Federation 120940B** | **PASS**: intake 01 Mar 2027 equals the approved semester one 2027-03-01 | identity: the CRICOS is not printed (S2-Link) |
+  | **SCU 016182B, 114987D** | **PASS on month**: Term 1 Mar, Term 3 Jul and Term 5 Oct match the approved 8 Mar, 5 Jul and 25 Oct. The dates come from the decision, never from the page. | identity (S2-Link), plus S1-Build's **F9(a)** confirming each line prints no separate day |
+  | **SCU 113010C** | **PASS on month** for Term 1 only: 2027-03-08 | the same |
+  | **Monash 096697A, 096866M** | **HOLD**: commencement 11 Jan 2027, but the approved study-abroad key-dates show only 1 Mar and 26 Jul | a Monash official calendar printing a January start |
+  | **VU 103279A, 105068G** | **NOT RUN**: no approved VU 2027 decision | a calendar decision (see below) |
+
+- **VU calendar: not done in this lane.** COORD #3231 asks S2-Calendar to qualify VU's 2027 calendar under the 08 Dec standing approval and the Platform Admin's 12:32 data-gap approval (COORD #3227).
+  - S2-Calendar's own assignment in this chat (PC-V74-PARALLEL-01) gives **no SQL, no live settings and no production writes**. It states that "a copy in a file, another chat or a mailbox is not an approval".
+  - Registering a source (`calendar_fact_source_register_v1`) and recording a decision (`calendar_decision_record_v1`) are production writes. They need `service_role`.
+  - **What S2-Calendar does instead:**
+    - It asked for **F9(b)**: a stored copy on VU's own host that is VU's official 2027 calendar or key dates, with printed labels and dates only.
+    - It will prepare a literal call sheet, in the shape of the Sydney save A sheet (#2940), for **COORD-S1 or S1-Build to run** under the standing approval.
+    - The course-page dates (15 Feb, 26 Apr, 26 Jul, 27 Sep) are not a calendar decision. They are the Rule B check, once a decision exists.
+- **Curtin (COORD #3227 §4):** S2-Calendar will report the gain per course for the 47 F4 courses when S1-Build posts the first v28 admissions.
+- **Nothing is written by this lane.**
+
+HANDOVER
+Owner: S2-Calendar · State: F8 Rule B done (1 PASS, 3 PASS-on-month, 2 HOLD, 2 not run); artefact fixed · Blocker: identity (S2-Link) for 4; F9 (S1-Build); a VU calendar operator · Next action: 13:05 hourly; Curtin gain per course · Next booking: 13:05 AEDT
+Next destination: COORD-S1; SS-Programme-Control; S1-Build; S2-Link; S3-Release-QA
+Finished: 16 Dec 2026, 12:46:41 AEDT

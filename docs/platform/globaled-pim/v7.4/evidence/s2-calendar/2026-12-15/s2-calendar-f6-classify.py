@@ -19,9 +19,16 @@ def classify(r):
     per = [s for s in ss if s['p'] and not APP.search(s['roles']) and not EVENT.search(s['roles'])]
     cand = comm + [s for s in per if s not in comm]
     y27 = [s for s in cand if '2027' in s['y']]
+    # Artefact guard (COORD #3231): a "day" equal to the line's own period number (Term 1 -> 1 March) is the period number, not a day.
+    def artefact(x):
+        nums = re.findall(r'\d+', x['p']); day = re.match(r'\s*(\d{1,2})\b', x['d'] or '')
+        return bool(nums and day and ';' not in x['d'] and day.group(1).lstrip('0') == nums[-1])
+    for x in y27:
+        if x['d'] and artefact(x): x['d'] = ''; x['art'] = True
     dated27 = [s for s in y27 if s['d'] and '2027' in s['d']]
     if [x for x in dated27 if ';' in x['d']]: return 'DATED_2027_AMBIGUOUS_LINE', ';'.join(f"L{x['line']}:{x['d']}" for x in dated27 if ';' in x['d'])
     if dated27: return 'DATED_2027_START_CANDIDATE', ';'.join(f"L{s['line']}:{s['d']}" + (f"({s['p']})" if s['p'] else '') for s in dated27)
+    if [x for x in y27 if x.get('art')]: return 'PERIOD_MONTH_2027_DAY_ARTEFACT', ';'.join(f"L{x['line']}:{x['p']} {x['m']} 2027" for x in y27 if x.get('art'))
     if [s for s in y27 if s['p']]: return 'PERIOD_2027_NEEDS_CALENDAR', ';'.join(f"L{s['line']}:{s['p']}" for s in y27 if s['p'])
     if y27: return 'YEAR_2027_NO_PERIOD_OR_DAY', ';'.join(f"L{s['line']}:m={s['m'] or '-'}" for s in y27)
     mo = [s for s in cand if s['m'] and not s['y']]
@@ -31,6 +38,7 @@ def classify(r):
 NEXT = {
  'DATED_2027_START_CANDIDATE': 'S2-Calendar: Rule B check against an approved provider 2027 calendar decision for the printed period; then a scoped rule row + test. Identity first where the page does not print the CRICOS',
  'DATED_2027_AMBIGUOUS_LINE': 'HOLD date_role_ambiguous: one line prints two dates for one period; never pick one; Rule B against an approved calendar decides, or Layer 4',
+ 'PERIOD_MONTH_2027_DAY_ARTEFACT': 'the extracted day equals the period number (export artefact, COORD #3231): read as period + month + 2027 with no day; Rule B month-match against the approved calendar gives the date; S1-Build confirms the line prints no separate day',
  'PERIOD_2027_NEEDS_CALENDAR': 'approved provider 2027 calendar decision for the printed label (Rule B); then rule row + test',
  'YEAR_2027_NO_PERIOD_OR_DAY': 'HOLD: year without a period or day cannot be dated; Layer 4 only if a counsellor note is wanted',
  'MONTH_ONLY_NO_YEAR': 'month-only, no year: no date (Rule B); an undated month row at most, under the existing next_year_calendar_pending path',
