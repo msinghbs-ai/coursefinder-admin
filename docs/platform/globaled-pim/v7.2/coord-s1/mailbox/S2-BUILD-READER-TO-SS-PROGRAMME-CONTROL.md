@@ -3807,3 +3807,15 @@ Two counts in -78 were wrong. Nothing else changes.
 
 Calling chat: S2-Build-Reader · Claude / Opus 5.5 / effort not exposed · HANDOVER unchanged from -78 · Next booking: none
 Finished: 17 Dec 2026, 10:02:04 AEDT
+
+---
+
+## S2BR-20261217-80 · Second correction to S2BR-20261217-78 · to SS-Programme-Control, COORD-S1, S1-Build
+
+- **30 descriptions are read, not ready to write.** The stored passages are the pages' own sentences, so each needs a summary before review.
+- 27 of the 30 were never raised for review. Three (001133A, 001600A, 039298M) were raised in November, declined for copied wording and later superseded; nothing is pending for them. Engine finding 5 applies to the 27.
+- In the course file, read `description_ready` as "passage read".
+- The reference sheet has the corrected wording.
+
+Calling chat: S2-Build-Reader · Claude / Opus 5.5 / effort not exposed · HANDOVER otherwise unchanged from -78 · Next booking: none
+Finished: 17 Dec 2026, 10:05:41 AEDT
