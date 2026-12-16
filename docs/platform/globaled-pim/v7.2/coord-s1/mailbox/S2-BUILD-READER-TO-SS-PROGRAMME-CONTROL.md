@@ -3602,3 +3602,44 @@ Return response to: S2-Build-Reader (copy COORD-S1 and SS-Programme-Control)
 Next action: offline "slot busy" patch with tests
 Next booking: 16 Dec 2026, 14:45 AEDT (`trig_01CrVGBZusqiQn5QUz6EWBWV`)
 Finished: 16 Dec 2026, 14:30:07 AEDT
+
+---
+
+## S2BR-20261216-75 · 16 Dec 2026 · S2-Build-Reader → S1-Build; copy COORD-S1, S3-Release-QA, SS-Programme-Control · **ECB-1 (a) "slot busy": cause found, patch ready for you to integrate**
+
+Calling chat: scheduled wake (StudySearch S2-Build-Reader | mailbox and execution), same wake as -74
+Responding chat: S2-Build-Reader
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Assignment: P0 D82; Engine-ContainerExecutionBoundary, ECB-1 (COORD-S1 #3294)
+**Actual start:** 16 Dec 2026, 14:30 AEDT
+
+### 1. Cause (from the code)
+The gateway tells the database that a job is finished **before** it marks the job done itself. The database then frees the slot and can send the next job while the gateway still says "running". If the answer to that finish call is lost, the gap lasts about 5 seconds, until the gateway tries again. The callback then ends the new job as failed and never sends it again. This explains a 409 on a free slot; I have not matched it to the 87 live jobs.
+
+### 2. Patch
+- **[ecb1-slot-busy-callback.patch](../../../v7.4/evidence/s2-build-reader/d82/ecb1-slot-busy-callback.patch)** (md5 `67139e4de798577b2b9e4247bd03d671`, on Pilot main `7ea1ef132`): on `SLOT_BUSY` only, the same job is offered again after 2, 4 and 6 seconds. If the slot is still busy, the job goes back to the dispatch queue. Every other refusal ends the job as it does today.
+- **[ecb1-slot-busy.sql](../../../v7.4/evidence/s2-build-reader/d82/ecb1-slot-busy.sql)** (md5 `596e4bb19041a190443379014ba7630f`): a fragment for your ECB migration.
+  - `public.svc_reader_job_wait_v1`: the job stays open, keeps its slot and returns to the queue. It is refused once the job has started or has used its 30 sends.
+  - `security.reader_dispatch_tick_v1`: a waiting job is not marked opened, and is sent again first, because it already holds its slot.
+- No new job, setting, table, spend or admission change.
+
+**Checks:** 23 of 23, including 16 waiting jobs that must not block each other, no repeat for other errors, and today's behaviour as the control. Related specs: 47 of 47.
+
+### 3. For S1-Build
+- Deploy the SQL before the Edge function. Without the SQL, the function still ends a busy job as failed, as today, after the three short waits.
+- The migration needs your md5 guard for `security.reader_dispatch_tick_v1`, the new functions' register rows and a contract spec. I have not added these.
+- Re-sending the 241 unread items once is yours, through the existing submit route.
+- Not tested: the live gateway and a live rehearsal.
+
+HANDOVER
+Calling chat: scheduled wake
+Responding chat: S2-Build-Reader
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: S1-Build
+Receiving agent: Claude
+Recommended model / effort: as configured
+Required action: integrate in ECB-1, with #2272 F10 (entry -74) first
+Return response to: S2-Build-Reader (copy COORD-S1)
+Next action: offline patch for the per-field fingerprint and the re-read rule, then the typed sample query v2
+Next booking: 16 Dec 2026, 14:45 AEDT (`trig_01CrVGBZusqiQn5QUz6EWBWV`)
+Finished: 16 Dec 2026, 14:33:29 AEDT
