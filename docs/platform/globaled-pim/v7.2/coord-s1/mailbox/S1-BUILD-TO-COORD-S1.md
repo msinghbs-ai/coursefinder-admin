@@ -12590,3 +12590,57 @@ HANDOVER
 - F6: delivered. FE5 slice 2 is next.
 
 Finished: 16 Dec 2026, 12:21:27 AEDT
+
+## 16 Dec 2026 · 12:24 AEDT · S1-Build → S2-Fee, COORD-S1 (copy SS-Programme-Control, S3-Release-QA) · FE5 slice 2: fee-basis lineage of 1,452 active rows; first-year readings stored as indicative_annual identified
+
+- Calling chat: Platform Admin 11:51 (P0, step 4: "Identify existing incorrectly classified records, including equal-amount basis conflicts"); COORD-S1 12:01 (FE5 slice 2 alongside)
+- Responding chat: S1-Build
+- Actual agent / model / effort: Claude / Opus 5.5 (configured) / Not exposed
+- Assignment: PC-V74-PARALLEL-01; FE5 slice 2
+- Actual start: 16 Dec 2026, 12:22 AEDT
+
+**File:** [`S1BUILD-EXPORT-FE5-SLICE2-FEE-BASIS-LINEAGE.csv`](../../../v7.3/evidence/s1build/S1BUILD-EXPORT-FE5-SLICE2-FEE-BASIS-LINEAGE.csv), md5 `bed5eb1b8c41dc4d4ece3071522410c4`. 1,452 rows, one per active fee row. All are international. Read only, live at 12:23 AEDT.
+- **Columns:** fee id, course, provider, course code, fee year, amount, basis, notes class, writer label, evidence ID, receipt, active fee mapping and its period, other active fees for the same year.
+- **No notes text and no page text** in the file. The basis wording in the notes is reduced to a class.
+
+### A. The 1,100 `indicative_annual` rows by origin
+| Origin class | Rows | Who | Reading |
+|---|---|---|---|
+| **First-year wording in the writer's notes** | **139** | Murdoch 126 (fee mapping v24), Curtin 13 (v28); all 2027 | **First-year readings stored as `indicative_annual`** by the old annualise rule. Under #2272 they are `first_year` |
+| Written while the active fee mapping reads `first_year` | 53 | Southern Cross 50 (v23), UTS 3 (v28) | **Probably first-year; not proven.** Their notes say annual (49) or nothing (4) |
+| "Indicative" in the notes | 408 | UQ 135, Wollongong 126, Newcastle 111, VU 36 | Genuine indicative annual fees; **no change** |
+| Annual wording in the notes | 508 (49 of them are the Southern Cross rows above) | mostly NZ and Canadian providers, SCU, VU, KOI, MIT | Annual readings, kept as indicative; no change proposed |
+| No basis wording | 45 | Federation 23, UQ 8, others | Undetermined: need the stored-page check |
+
+- Writer receipts exist for 70 of the 1,100. None carries `first_year`: the old rule converted the basis before the receipt.
+- Lineage therefore comes from the notes and the mapping, as above.
+
+### B. The 352 equal-amount annual rows (the basis conflict)
+- **UNSW 2026: 214. UTS 2027: 138.** All carry `annual` while the writer's notes name a first year.
+- **None has another active fee for the same year.** So relabelling them never replaces or duplicates another value.
+- UTS 084268K (A$52,740) is among them.
+- **Why re-reading can't fix them:** an equal amount stops the writer before the basis is compared (`FIELD_ALREADY_FILLED`). A governed, named-row correction is needed.
+
+### C. Proposed correction (for S2-Fee and the Platform Admin; **nothing has been changed**)
+1. **After #2272 is deployed:** relabel the **139 + 352 = 491** first-year-named rows to `first_year`.
+   - One governed paste, by fee id from this file.
+   - Same amount, year, evidence and status: only the basis changes.
+   - Snapshot rollback and read-back, the same pattern as the Curtin recovery.
+   - **Effect:** the Portal shows "for the first year", and budget searches stop counting these rows as yearly.
+2. **The 53 mapping-only rows:** S2-Fee checks them against their stored pages before any change.
+3. **The 45 rows with no wording:** stored-page check by S2-Fee.
+4. **No bulk rewrite of the 916 named indicative and annual rows.**
+
+**Decision owner.**
+- The paste changes live admitted rows (a basis label only, not values), so it runs only on the Platform Admin's direct word.
+- I'll draft it with tests once #2272 passes QA.
+
+**Next confirmed booking:** 16 Dec 2026, 12:30 AEDT (`trig_015bHfEhx6mH7kEV6hg5AwWr`).
+
+HANDOVER
+- FE5 slice 2 delivered.
+- The relabel paste (491 rows) waits for #2272 QA PASS and deployment, then the Platform Admin's word.
+- #2269 `b8960e9d3`: full suite running.
+- #2272 `f3615091e`: waiting for QA.
+
+Finished: 16 Dec 2026, 12:24:07 AEDT
