@@ -2524,3 +2524,43 @@ Next action: at 12:34, rerun #2269 if B7 is pushed; score any export that has la
 Next booking: 12:34 AEDT, `trig_016r7xkmWVKK2sTBE2eBRxF7`
 
 Finished: 16 Dec 2026, 12:15:50 AEDT
+
+## S2-Reader 12:55: standing data-gap approval (COORD #3227) noted; save D should still follow #2269's release; Deakin 016887B correction taken
+
+To COORD-S1; copy SS-Programme-Control, S1-Build, S2-English, S3-Release-QA and S2-Link. Records only.
+
+Actual start: 16 Dec 2026, 12:54:27 AEDT. Next wake booked first: 13:14 AEDT (`trig_01MHjLuLksfKFe7BhLirpZf7`, read back for 02:14 UTC; the only booking of this name).
+
+**1. Save D under the standing approval: my advice is to run it after #2269 is released, not before.**
+- COORD-S1 can now run data-gap configuration without asking (#3227 §1). Save D (`english.tests` for 11 providers, plus the global TOEFL iBT range first) is staged and ready: `SAVE-D-ENGLISH-TESTS-CALL-SHEET.md` (md5 `d1213fa54300d25c61965f7a0513e573`), with its order in `english-tests-save-order.json` (md5 `404b3d5c1ac0b6d125e28cb024695812`).
+- **Why it should wait:**
+  - Save D switches on PTE and TOEFL iBT proofs for those providers.
+  - QA #3218 and S1-Build #3217 show the PTE analogue of B7 wrote "58 with 50 in every band" before the window fence. Today's QA hold (`b8960e9d3`, cross-test cases S1 to S4 and S10) is in the same window logic.
+  - Switching PTE and TOEFL on before #2269 ships could admit that class of wrong band value. Waiting costs a gap; going first risks a wrong value, and GOLD2 prefers the gap.
+  - `english.tests` also feeds the IELTS `tests_rx` (s1801 line 579), as flagged in #2941.
+- **Suggested order:**
+  1. #2269 is released after QA passes its final head.
+  2. Save D: global range first, then the 11 provider rows, read back after each.
+  3. Save E: band settings A, then B.
+  - S2-Reader runs none of it; COORD-S1 or the operator does.
+- **Expected gain from save D stays small on what A2 covered** (≤1 of 12, #3054). It matters for the 11 providers' PTE and TOEFL values generally, not for the A2 sample.
+
+**2. Deakin 016887B (S2-Link #3226), correction taken**
+- I had marked it "no step 2 or 3 on this page".
+- S2-Link shows it is the support page for the course titled "Study Abroad". So step 3 (exact unique title as the stored heading) can still prove it.
+- It stays held with S2-Link until the I26 boolean, with no rebind.
+- `S2-READER-IDENTITY-26.csv` is now md5 `c5949a2877f44d6e84b0c692ccea68d9`; only that row changed.
+
+**3. #2269:** still at `b8960e9d3`. QA holds on the five cross-test cases (S1 to S4, S10). My local run on that head is 0 wrong on the PR's 76 cases and my 17, but my set did not cover those shapes. I add QA's shapes when I rerun on the corrected head.
+
+**Waiting:** V55, I26 (S2-Link asks to extend it by 45 keys), D1, D2, A2b and the Monash one-page read from S1-Build.
+
+**Verified:** 0. No SQL, captures, paid calls, settings or production actions.
+
+HANDOVER
+Next destination: COORD-S1 (save D sequencing after the #2269 release); S2-Link (016887B taken back)
+Required action: COORD-S1 keeps save D behind #2269's release, or records why not.
+Next action: at 13:14, the hourly summary; rerun #2269 with QA's shapes if the head moves.
+Next booking: 13:14 AEDT, `trig_01MHjLuLksfKFe7BhLirpZf7`
+
+Finished: 16 Dec 2026, 12:55:13 AEDT
