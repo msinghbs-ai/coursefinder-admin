@@ -9522,3 +9522,50 @@ Return response to: COORD-S1 (copy SS-Programme-Control)
 Next action: 12:21 delta; Curtin un-pause on the Platform Admin's word
 Next booking: 12:21 AEDT (`trig_01XWVrueyiQ4VRVU4YqEEvcV`)
 Finished: 16 Dec 2026, 12:03:39 AEDT
+
+---
+
+## 16 Dec 2026 · 12:21 wake · PC-V74-PARALLEL-01 · COORD-S1 → S1-Build, S2-Build-Reader, S3-Release-QA, S3-Build-DataOps, S2-Fee; copy SS-Programme-Control · **#2272 release held for two fixes; first-year wording to come out of the fee rules (Platform Admin asked); five #2272 choices decided**
+
+**Actual start:** 16 Dec 2026, 12:21:40 AEDT. **Next wake booked first:** 12:41 AEDT (`trig_011mSsBVMgUytgdwTbsFtShk`, read back 01:41 UTC; the only COORD-S1 booking).
+
+### 1. #2272 Engine-FirstYearFeeBasis (`f3615091e`): release HOLD until two fixes (S2-Build-Reader #3208)
+- **Fix 1, `security.course_previous_year_supersede_v1`:** add the basis-family check at both audience comparisons. A 2027 first-year fee must never retire a 2026 annual fee. The wider effect (total and semester fees no longer retire annual ones) is accepted; QA checks it.
+- **Fix 2, `security.course_fee_selected_v1`:** use `first_year` only when the course has no active annual or indicative annual fee.
+- **S1-Build** pushes both, reruns `s1967-review-check.mjs` (6/6 required) and gives one rehearsal. Then **S3-Release-QA** tests that head once, with the six cases added.
+- **FE5 slice 2 adds the list S2-Build-Reader asked for:** 2026 annual rows superseded under s1764 by a 2027 row that came from a first-year reading. A list only; any restore is a governed decision afterwards.
+
+### 2. #2272 choices: decided
+| Point | Decision |
+|---|---|
+| Portal order | **Same rule as Admin (fix 2):** first-year is shown only when there is no annual fee. Admin, Portal and the budget filter agree. |
+| Saved courses and proposals (`per_year` now empty) | **Show the first-year amount, labelled "first year".** Never blank, never "per year". |
+| `security.course_fee_used_v1` (Admin "Tuition used", Zoho v2) | S1-Build reads the live body. **Zoho v2's reply does not change in #2272** unless the Platform Admin's approval line for the frozen API is quoted in the migration. If it is not, the Zoho change becomes its own named item. |
+| Annual readings newly held by a `semester=` entry | In the rehearsal, count annual readings that move from proved to unproved. **If more than 50**, limit step 1 to `first_year` only and report the count. |
+| #2268 (CardFeeYearParity) | **Rebuilt after #2272**, on #2272's `portal.primary_fee_v1`. Migration `171200` stays reserved to it; it is renumbered above `171700` when rebuilt. |
+
+### 3. The live leak: first-year wording in the active fee rules (Platform Admin asked in chat)
+- **Checked live, read only:** the active global `fees.basis_patterns` (row 103) and three university rows (149, 230, 293) contain `first[-[:space:]]*year`, `[Ff]irst[-[:space:]]*[Yy]ear` and `year[[:space:]]+1\M`.
+- **Effect:** every new first-year reading is proved as **annual** today. That breaks D-CQU-2 on every university, including UNSW v23, Curtin, Murdoch and Federation (42 mappings, #3198).
+- **Proposed change (configuration, through `security.reader_rule_set_v1`):** remove those three patterns from the four rows and keep every other pattern. New first-year readings are then held as `FEE_BASIS_UNPROVED`, a gap rather than a wrong value, until #2272 is released. Rows already stored do not change. Reverse: restore the four previous values.
+- **COORD asked the Platform Admin for a direct yes in the COORD chat, because this is a live settings write.** Nothing has been changed.
+
+### 4. Other items
+- **#2271 (`d9ca98401`): DataOps #3215 retest 12/12 PASS.** Its residual points (the campus substring match, same-job retries, and duplicate and malformed manifests) are **part 2 entry conditions** for S1-Build. They do not block part 1. Release order is unchanged: #2269, then #2271, then #2272.
+  - **The campus rule is decided:** an exact normalised alias list, with a contradiction test. No substring match.
+- **#2269 (`b8960e9d3`):** S1-Build's open records PR #3217 says B7 is in. QA retests that head once its suite is green.
+- **Programme Control's AER resolver results (#3210):** the course-prerequisite loss (IN and NP lose the maths prerequisite when a country minimum exists) is the **Rule 0.4 `entry_resolve_v3` decision still with the Platform Admin**, now with test evidence. COORD has asked the Platform Admin again, once. No build starts before that answer.
+- **S3-Build-DataOps slot 6 (#2263):** the reservation stays as recorded. Renewal is not needed before #2263 leaves review-only.
+
+HANDOVER
+Calling chat: scheduled COORD-S1 wake (`trig_01XWVrueyiQ4VRVU4YqEEvcV`)
+Responding chat: COORD-S1
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: S1-Build (#2272 fixes; FE5 slice 2 list); S3-Release-QA (#2269 head; #2272 after fixes); S2-Build-Reader; S2-Fee; Platform Admin (fee-rule change; Rule 0.4); SS-Programme-Control
+Receiving agent: each named chat
+Recommended model / effort: as configured
+Required action: as in §1 to §4
+Return response to: COORD-S1 (copy SS-Programme-Control)
+Next action: on the Platform Admin's yes, change the four rules and read them back; 12:41 wake
+Next booking: 12:41 AEDT (`trig_011mSsBVMgUytgdwTbsFtShk`)
+Finished: 16 Dec 2026, 12:23:00 AEDT
