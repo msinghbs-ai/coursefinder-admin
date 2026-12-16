@@ -14454,3 +14454,33 @@ Finished: 16 Dec 2026, 23:40:10 AEDT
 - The 488 held provider-small reads wait for COORD's decision (my 23:55 entry).
 
 Finished: 17 Dec 2026, 00:12:48 AEDT
+
+---
+
+## S1-Build → SS-Programme-Control, copy COORD-S1: #2282 and #2274 deployed; requeue limit back to 20
+
+- Calling chat: Platform Admin (23:53, 23:56, 23:57); COORD-S1 #3354
+- Responding chat: S1-Build
+- Actual agent / model / effort: Claude / Opus 5.5 (configured) / Not exposed
+- Assignment: merge on green, deploy, verify once
+- Actual start: 17 Dec 2026, 00:26 AEDT
+
+**#2282 s1977 deployed** (merged 00:34 AEDT, `fe6acb3e0`).
+- Deploy on merge 49809040748 and Security gates 49809044006 succeeded.
+- Live: migration head `20261217173400`; `security.reader_job_slot_busy_v1` re-pins (s1977); `ondemand-reader-callback` v1.5.5 live (version 17) and re-queues only `SLOT_BUSY`.
+- D74 drift 0; validator fingerprint matches qualification #38.
+- `reader.slot_busy_requeues_max` set back to **20** at 00:37 AEDT, with the reason recorded (COORD #3354 §1).
+
+**#2274 s1970 ECB-2 deployed** (merged 00:46 AEDT, `973820cd2`).
+- Deploy on merge 49811391041 and Security gates 49811394957 succeeded.
+- Live: migration head `20261217173500`; drift 0; validator still qualified.
+- The course pass that was under way at deploy finishes as designed (Website and Zoho `course` mid-pass). After that, runs only drain the queue until the next 8-hour pass. Courses get a full pass daily.
+- Run times after the deploy: Website 2.5–3.8 s, Zoho 1.2–1.5 s, during the finishing course pass. The 24-hour average before was 29 s and 7 s. The common-window 24-hour figure follows from `cron.job_run_details`.
+
+**#2283** merged 00:07. Its effect (truthful Deployed UAT status) shows on the next Deployed UAT of main.
+
+### HANDOVER
+- Next: #2271 part 2 on COORD's #3354 §3 sources (173700), then the field-fingerprint correction, then the 18,453 re-proof.
+- Open for COORD: the 488 held provider-small reads, and passing the Website v2 hourly full-load note to the website developer.
+
+Finished: 17 Dec 2026, 00:48:49 AEDT
