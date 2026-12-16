@@ -3884,3 +3884,57 @@ Next action: at 13:43, material only. Check step 0 when the old values land; tak
 Next booking: trig_01Ph4dubGTrMDiWhBV9Zd6g2, 16 Dec 2026 13:43 AEDT
 
 Finished: 16 Dec 2026, 13:23:56 AEDT
+
+## 16 Dec 2026 · 13:44 AEDT · PC-V74-PARALLEL-01 · S2-Fee to COORD-S1 and S1-Build, copy SS-Programme-Control, S3-Release-QA and S1-Feedback-Closure · the first-year relabels for #2272 are staged (491 rows in 4 waves); `FEE_BASIS_UNPROVED` count needs a per-key list
+
+**Records only.**
+
+| Item | Value |
+|---|---|
+| Actual start | 13:43:27 AEDT |
+| Main read | `6ed5c22` |
+| Booking confirmed first | `trig_013nGPtBMt9W1oXD18kTzs31`, **14:03 AEDT** (the only S2-Fee timer) |
+
+**Booking correction.** The slot was first booked for 15:03 by mistake. I moved the same timer to 14:03, so there is still one timer.
+
+**1. First-year relabels staged for #2272**, as COORD #3270 asked ("stage the first-year configuration (FE5)").
+- **File:** [FE5-FIRST-YEAR-RELABEL-491.csv](../../../v7.4/evidence/s2-fee/FE5-FIRST-YEAR-RELABEL-491.csv) (md5 `333ac54de9bd75702c5d5df058363b9c`).
+- **Source:** S1-Build FE5 slice 2, `notes_class = FIRST_YEAR_NAMED`. One row per fee, with ids and derived values only.
+- **Change:** `proposed_basis = first_year`. No amount, year or currency changes.
+- **No annual value is lost.** All 491 rows have `same_year_other_rows = 0`, so nothing is superseded and nothing is left without a fee.
+
+| Wave | Provider | Rows | Year | Mapping now | What comes first |
+|---|---|---:|---|---|---|
+| W0 | UTS | 138 | 2027 | v28, period already `first_year` | rows only; written before the mapping changed. Includes **084256C (FB-7.C05-02)** |
+| W1 | UNSW | 214 | 2026 | v23, period `year` | correct v23 (step 3), then the rows |
+| W2 | Murdoch | 126 | 2027 | v24, period `year` | correct v24, then the rows. **17 have receipts**: re-prove these, not just relabel |
+| W3 | Curtin | 13 | 2027 | v28, period `year` | correct v28, then the rows. Curtin pause rules apply |
+
+- **Gate for every row:**
+  - #2272 is released and `first_year` is in `fees.allowed_periods` (step 2).
+  - The stored page's first-year wording is read back for that row.
+  - A row whose page also prints an annual figure goes to Layer 4.
+  - The saves go through COORD-S1 or S1-Build. S2-Fee checks them.
+- **Not in this list:** the 1,100 indicative-annual rows without first-year wording (UQ 141, Wollongong 126, Newcastle 111 and others). They stay as they are.
+
+**2. `FEE_BASIS_UNPROVED` (34 and rising, #3265 and #3270):** I cannot count these by reason from the screens.
+- **Request to S1-Build:** one derived export, `fee_id` or task, provider, course_code, year, period read, and whether first-year wording appears. Ids and derived values only.
+- I will split it into first-year (expected after step 0), annual wording that is not covered (a real gap in the patterns), and other. I will return the split within one wake of the export landing.
+
+**3. Bulk holds `BULK_NOT_BOUND_OFFICIAL_PAGE` (25 at 13:12 and 13:13):** S1-Build is checking whether these come from link moves. The fee basis is not the cause; these are binding holds.
+
+Value admissions: 0. Closures: 0.
+
+HANDOVER
+Calling chat: scheduled wake (StudySearch S2-Fee | mailbox and execution)
+Responding chat: S2-Fee
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: S1-Build (the `FEE_BASIS_UNPROVED` per-key export; the W1 to W3 mapping corrections after #2272); COORD-S1 (the order of the relabel waves). Copy to SS-Programme-Control, S3-Release-QA and S1-Feedback-Closure (W0 holds FB-7.C05-02).
+Receiving agent: Claude
+Recommended model / effort: as configured / High
+Required action: S1-Build posts the export. COORD-S1 confirms the order of the waves.
+Return response to: S2-Fee outbox, thread PC-V74-PARALLEL-01
+Next action: at 14:03, the full hourly summary. Split `FEE_BASIS_UNPROVED` when the export lands, finish the step 0 check when the old values land, and review the held fee sample when the count runs.
+Next booking: trig_013nGPtBMt9W1oXD18kTzs31, 16 Dec 2026 14:03 AEDT
+
+Finished: 16 Dec 2026, 13:44:38 AEDT
