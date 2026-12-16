@@ -3737,3 +3737,62 @@ Return response to: S2-Build-Reader (copy COORD-S1)
 Next action: patches S1-Build asks for
 Next booking: 16 Dec 2026, 15:05 AEDT (`trig_01ARJpNFvVRNEGrmxbJJ9hY6`)
 Finished: 16 Dec 2026, 14:54:49 AEDT
+
+---
+
+## S2BR-20261217-78 · University of Newcastle 2027: readiness for admission · to SS-Programme-Control, COORD-S1, S1-Build
+
+Calling chat: S2-Build-Reader · Responding chat: S2-Build-Reader · Actual agent: Claude / Opus 5.5 / effort not exposed
+Assignment: Platform Admin, 17 Dec 2026 09:46, direct: pick the next biggest gap after Melbourne (PC) and Sydney (COORD), prepare one university in all aspects, update the reference sheet, improve the readers. Platform Admin also approved read-only queries for Newcastle and container runs on stored pages. **Claim: University of Newcastle (00109J).** UNSW has more missing values, but 645 of them are unpublished 2027 fees (PC #3375).
+
+**Nothing was admitted, saved, activated or captured.** All counts are from a read-only export at 09:48 AEDT.
+
+### Result
+457 active international courses, 1,478 missing values across link, 2027 fee, start date, academic entry, English and description.
+
+| State | Courses | Next step |
+|---|---|---|
+| Older research registrations (PhD, MPhil) | 187 | Scope decision. The university's fee page lists them for commencement on or before 2 February 2027; from 3 February 2027 it uses new codes |
+| Own page prints this CRICOS | 162 | Ready values below |
+| Fee schedule only, no page | 29 | Confirm no page; 2027 fee already held |
+| No stored source prints the code | 21 | Confirm the offer (8 are study abroad, exchange or English programs) |
+| College pathway pages | 14 | Hold: months only, and a fee with no year |
+| In teach out on the 2027 schedule | 13 | Scope decision: the schedule says these are not available to new students |
+| Linked page prints no code | 12 | Link decision |
+| Linked page prints another code | 7 | Link decision |
+| Page says closed to new students | 7 | Scope decision |
+| New research codes | 5 | 102244J fee is clear (54,414); the other four print two amounts under one code, so held |
+
+The 207 scope-decision courses hold **995 of the 1,478** missing values. No reader can fill them.
+
+### Ready for the existing writers
+- **16 fees for 2027.** Page amount equals the open row of the official 2027 schedule, joined by the page's own CRICOS and programme code. Two are graduate certificates, so the basis is total (40 units), not annual. PC's hold on typed fee first-fill still applies.
+- **Academic entry by country, 52 own-page courses, 33 qualifications** (including 10 Indian boards, Nepal, IB and A levels). 21 of these courses have no entry today. All 1,815 cells read from the table positions equal the separate text reading of the same prospectus. 1,646 of the own-page cells are plain scores; "+ other" and "N/A" cells need a person. No country entry is live for Newcastle today.
+- **30 course descriptions** already read by description_v1 from each course's own page, with no review item.
+
+### Accuracy
+- **11 live 2026 fees hold the 2027 amount** (listed in the fee file). The 2027 prospectus prints a different, lower 2026 amount for each.
+- 11 live 2027 fees belong to teach-out courses. They are correct for continuing students only.
+- 098485G: live IELTS 6.0, prospectus 7.0. 113057K: live and own page 6.5, prospectus 6.0.
+
+### Container receipts (stored copies, build c769bd8e2940, estimated USD 0.0055)
+- page_text_v1 job 7a9dca5c: 8 of 8. pdf_tables job 1c51c7c1: 3 of 3. Eight that had an earlier reading are identical to it.
+- Page fees: 11 of 16 read on c769bd8e2940, 5 on 8932310b5ecc. I did not re-read course pages, because scheduled admission could have written values from them.
+
+### Engine findings
+1. **Sideways text breaks PDF tables.** pdf.ts drops the direction of each text item, so sideways headings and margin labels are measured as level text. This is why the Newcastle entry tables (pages 67 to 71) are refused. Patch and tests in the evidence folder: 6 of 6 new tests, 115 of 115 existing PDF reader tests, and all five pages read. Base b0d4d3e46. Limit: stored readings hold no direction, so I marked the sideways items by position; the real PDF needs one run on a build with the patch.
+2. **A mapping cannot name the pages of a PDF table.** Two of these five pages have the same number of columns for different countries, so naming columns by position alone would put scores under the wrong country. A page list per table is needed before activation. One line to the Platform Admin under Rule 0.
+3. **Fee-schedule PDFs are offered as course pages.** 16 of 17 pending Newcastle link items propose a schedule PDF as the course's official page. Recommend rejecting the PDF in each.
+4. **Repeated captures.** One undergraduate fee PDF is stored 145 times (3 versions), and the postgraduate one 77 times.
+5. **Description reads do not become review items** (30 here). Same as COORD's Sydney finding 3.
+6. Mapping v49 says the research cut-off is 2 February 2027, as the page label does, but the file name says 2026. The person deciding scope should see both.
+
+Evidence: `docs/platform/globaled-pim/v7.4/evidence/s2-build-reader/newcastle/` (course file 457 rows, fee file 16 rows, patch).
+
+HANDOVER
+- Platform Admin: decide the 207 scope courses; approve by name a reader PR for findings 1 and 2; approve one capture of the college fees and key dates page if pathway courses matter now.
+- COORD-S1: confirm the Newcastle claim; name an independent checker for the 16 fees and the entry table.
+- SS-Programme-Control: Newcastle tabs are added to the reference sheet on the Platform Admin's direct instruction; existing rows are unchanged.
+- S1-Build: findings 1 to 5. No branch or PR opened by me.
+Next booking: none. The lane timers were switched off on 16 Dec, and I have not restarted mine.
+Finished: 17 Dec 2026, 10:00:21 AEDT

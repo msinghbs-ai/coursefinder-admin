@@ -1,0 +1,129 @@
+diff --git a/supabase/functions/coverage-sweep/pdf.ts b/supabase/functions/coverage-sweep/pdf.ts
+index 0f78d9d53..08cf9027f 100644
+--- a/supabase/functions/coverage-sweep/pdf.ts
++++ b/supabase/functions/coverage-sweep/pdf.ts
+@@ -16,7 +16,7 @@ export const PDF_METHOD = "ruled-cells-v1";
+ // v0.51.0: from this many columns a table row is given cell by cell with its first cell (structure rule of the reader, not an operational value)
+ export const WIDE_COLUMNS = 5;
+ 
+-export type PdfItem = { x: number; y: number; w: number; h: number; s: string };
++export type PdfItem = { x: number; y: number; w: number; h: number; s: string; r?: 90 | 270 };  // r: drawn sideways, reading up (90) or down (270)
+ export type PdfRule = { o: "h" | "v"; y?: number; x?: number; a: number; b: number; box?: number };
+ export type PdfPage = { p: number; width: number; height: number; items: PdfItem[]; rules: PdfRule[] };
+ export type PdfTable = { page: number; header: string[]; rows: number; columns: number };
+@@ -28,6 +28,29 @@ const flat = (s: string) => String(s || "").toLowerCase().replace(/[^a-z0-9]+/g,
+ const EDGE = 4;  // fixed: rule end points closer than this (points) are one edge
+ 
+ // footnote and superscript markers ("60% 5", "score of 5#"): short and much smaller than the body text
++// a page with sideways text: each sideways item is set where it is drawn. Reading up (90) it covers x - h to x and y to y + w; down (270), x to x + h and
++// y - w to y. Inside a table's column it becomes a line of that cell, first line on top; outside every column (a side label) it is free text, never a cell.
++export function uprightItems(pg: PdfPage): PdfPage {
++  const turned = pg.items.filter((i) => i.r);
++  if (!turned.length) return pg;
++  const vx = [...new Set((pg.rules || []).flatMap((q) => q.o === "v" && typeof q.x === "number" ? [q.x] : q.o === "h" ? [q.a, q.b] : []))].sort((a, b) => a - b);
++  const hy = (x0: number, x1: number) => [...new Set((pg.rules || []).filter((q) => q.o === "h" && q.a <= x0 + EDGE && q.b >= x1 - EDGE).map((q) => q.y as number))].sort((a, b) => b - a);
++  const upright = pg.items.filter((i) => !i.r), out: PdfItem[] = [...upright], cells = new Map<string, { a: number; b: number; hi: number; lo: number; its: PdfItem[] }>();
++  for (const it of turned) {
++    const x0 = it.r === 90 ? it.x - it.h : it.x, x1 = it.r === 90 ? it.x : it.x + it.h, y0 = it.r === 90 ? it.y : it.y - it.w, y1 = it.r === 90 ? it.y + it.w : it.y;
++    const a = Math.max(...vx.filter((v) => v <= x0 + 1), -Infinity), b = Math.min(...vx.filter((v) => v >= x1 - 1), Infinity);
++    const ys = isFinite(a) && isFinite(b) ? hy(a, b) : [], hi = Math.min(...ys.filter((y) => y >= y1 - 1), Infinity), lo = Math.max(...ys.filter((y) => y <= y0 + 1), -Infinity);
++    if (!isFinite(a) || !isFinite(b) || !isFinite(hi) || !isFinite(lo)) { out.push({ x: x0, y: y0, w: Math.max(1, x1 - x0), h: it.h, s: it.s, r: it.r }); continue }
++    const k = `${a}|${b}|${hi}|${lo}`; if (!cells.has(k)) cells.set(k, { a, b, hi, lo, its: [] }); cells.get(k)!.its.push(it);
++  }
++  for (const c of cells.values()) {
++    const its = c.its.sort((p, q) => (p.r === 90 ? p.x - q.x : q.x - p.x) || (p.r === 90 ? p.y - q.y : q.y - p.y)), step = (c.hi - c.lo) / (its.length + 1);
++    its.forEach((it, i) => out.push({ x: c.a + 1, y: c.hi - step * (i + 1), w: Math.max(1, Math.min(it.w, c.b - c.a - 2)), h: Math.min(it.h, step), s: it.s, r: it.r }));
++  }
++  return { ...pg, items: out };
++}
++
++// footnote and superscript markers: see isMarker
+ const isMarker = (it: PdfItem, H: number) => it.h > 0 && it.h < 0.75 * H && /^[\s\d*#†‡a-z,]{1,3}$/i.test(it.s.trim());
+ 
+ // items on one line (same baseline within a third of the text height), left to right, joined with a space where they are apart
+@@ -77,7 +100,8 @@ function grids(pg: PdfPage, H: number): Grid[] {
+     let hi = top, lo = bottom; const bars: Seg[] = fit.filter((s) => s.y <= top + 0.5 && s.y >= bottom - 0.5);
+     // ... but never across text that runs over a column edge (a title between two tables)
+     const across = (y0: number, y1: number) => pg.items.some((it) => it.y > y0 + 0.5 && it.y < y1 - 0.5 && edges.some((e) => it.x < e - EDGE && it.x + it.w > e + EDGE));
+-    for (const s of [...fit].filter((s) => s.y > top + 0.5).sort((p, q) => p.y - q.y)) { if (s.y - hi > step || across(hi, s.y)) break; bars.push(s); hi = Math.max(hi, s.y) }
++    const turnedIn = (y0: number, y1: number) => pg.items.filter((it) => it.r && it.y > y0 && it.y < y1 && it.x >= edges[0] - 1 && it.x < edges[edges.length - 1]).length >= 2;
++    for (const s of [...fit].filter((s) => s.y > top + 0.5).sort((p, q) => p.y - q.y)) { if ((s.y - hi > step && !turnedIn(hi, s.y)) || across(hi, s.y)) break; bars.push(s); hi = Math.max(hi, s.y) }
+     for (const s of [...fit].filter((s) => s.y < bottom - 0.5).sort((p, q) => q.y - p.y)) { if (lo - s.y > step || across(s.y, lo)) break; bars.push(s); lo = Math.min(lo, s.y) }
+     const segs = [...c.segs, ...bars];
+     // a last row the page leaves open (a column with no rule under its last row, the table running on to the next page): the row runs
+@@ -219,12 +243,14 @@ export function pdfTables(pages: PdfPage[], opts: PdfTableOptions = {}): PdfResu
+   const res = (status: PdfResult["status"], reason: string, text = "", tables: PdfTable[] = []): PdfResult => ({ status, reason, text, tables, method: PDF_METHOD, forms: status === "ok" ? forms : [] });
+   let header: string[] = [], section = "";
+   try {
+-    for (const pg of pages) {
++    for (const pg0 of pages) {
++      const pg = uprightItems(pg0);
+       const its = pg.items.filter((i) => clean(i.s)).map((i) => ({ ...i, s: i.s.replace(/\s+/g, " ") }));
+       const H = median(its.map((i) => i.h).filter((h) => h > 0)) || 8;
+       const body = its.filter((i) => !isMarker(i, H));
+       const gs = grids(pg, H);
+-      const inGrid = (it: PdfItem, g: Grid) => it.y <= g.top + 0.5 && it.y >= g.bottom - 0.5;
++      const beside = (it: PdfItem, g: Grid) => !!it.r && (it.x + it.w <= g.edges[0] + 1 || it.x >= g.edges[g.edges.length - 1] - 1);
++      const inGrid = (it: PdfItem, g: Grid) => it.y <= g.top + 0.5 && it.y >= g.bottom - 0.5 && !beside(it, g);
+       // text outside every table, with each table placed where it stands on the page
+       const freeLines = linesOf(body.filter((it) => !gs.some((g) => inGrid(it, g))), H);
+       // runs of text on a line, apart by more than a word space
+@@ -317,7 +343,8 @@ export async function pdfPages(doc: any, OPS: any, maxPages: number): Promise<Pd
+     const pg = await doc.getPage(p); const vp = pg.getViewport({ scale: 1 });
+     const tc = await pg.getTextContent();
+     const items: PdfItem[] = (tc.items as any[]).filter((i) => typeof i.str === "string" && i.str.trim())
+-      .map((i) => ({ x: r1(i.transform[4]), y: r1(i.transform[5]), w: r1(i.width || 0), h: r1(i.height || Math.abs(i.transform[3]) || 0), s: i.str }));
++      .map((i) => ({ x: r1(i.transform[4]), y: r1(i.transform[5]), w: r1(i.width || 0), h: r1(i.height || Math.abs(i.transform[3]) || 0), s: i.str,
++        ...(Math.abs(i.transform[1]) > Math.abs(i.transform[0]) ? { r: i.transform[1] > 0 ? 90 as const : 270 as const } : {}) }));
+     const ol = await pg.getOperatorList(); const rules: PdfRule[] = [];
+     let ctm = [1, 0, 0, 1, 0, 0]; const stack: number[][] = []; let pend: number[][] = [];
+     for (let i = 0; i < ol.fnArray.length; i++) {
+diff --git a/tests/uat/cf-247-sideways-text-pdf-contract.spec.mjs b/tests/uat/cf-247-sideways-text-pdf-contract.spec.mjs
+new file mode 100644
+index 000000000..b3401c185
+--- /dev/null
++++ b/tests/uat/cf-247-sideways-text-pdf-contract.spec.mjs
+@@ -0,0 +1,43 @@
++// Guards: GOLD2 and D82: a PDF table headed by sideways text is read by the container, and a sideways label beside the table is never a cell.
++import { test, expect } from "@playwright/test";
++import { execFileSync } from "node:child_process";
++import { mkdtempSync } from "node:fs"; import { tmpdir } from "node:os"; import { join } from "node:path"; import { pathToFileURL } from "node:url";
++
++const load = async () => {
++  const out = join(mkdtempSync(join(tmpdir(), "pdfside-")), "pdf.mjs");
++  execFileSync("npx", ["esbuild", "supabase/functions/coverage-sweep/pdf.ts", "--format=esm", `--outfile=${out}`], { stdio: "pipe" });
++  return import(pathToFileURL(out).href);
++};
++// a made-up page: three columns, a sideways heading over the last two, and a label running up the margin
++const X = [40, 200, 240, 280], Y = [300, 240, 230, 220, 210, 200];
++const rule = (y, a, b) => ({ o: "h", y, a, b }), cell = (x, y, s, o = {}) => ({ x, y, w: s.length * 2.2, h: 5, s, ...o });
++const page = ({ dir = 90, label = true, extra = [] } = {}) => ({ p: 1, width: 320, height: 400,
++  rules: [...Y.flatMap((y) => X.slice(1).map((b, i) => rule(y, X[i], b))), ...X.map((x) => ({ o: "v", x, a: Y[5], b: Y[0] }))],
++  items: [cell(45, 243, "Award"), { ...cell(dir === 90 ? 218 : 222, dir === 90 ? 244 : 296, "First certificate"), r: dir }, { ...cell(dir === 90 ? 258 : 262, dir === 90 ? 244 : 296, "Second certificate"), r: dir },
++    ...[232, 222, 212, 202].flatMap((y, i) => [cell(45, y, `Course ${"ABCD"[i]}`), cell(215, y, String(60 + i)), cell(255, y, String(70 + i))]),
++    ...(label ? [{ x: 20, y: 205, w: 90, h: 8, s: "A label beside the table", r: 90 }] : []), ...extra] });
++
++for (const dir of [90, 270]) test(`sideways headings are the column names, read ${dir === 90 ? "up" : "down"}; the side label is never a cell`, async () => {
++  const { pdfTables } = await load(), r = pdfTables([page({ dir })]);
++  expect(r.reason).toBe(""); expect(r.status).toBe("ok");
++  expect(r.tables[0]).toMatchObject({ header: ["Award", "First certificate", "Second certificate"], rows: 4, columns: 3 });
++  expect(r.text).toContain("| Award: Course C | First certificate: 62 | Second certificate: 72 |");
++  expect(r.text.split("\n").filter((l) => l.includes("A label beside the table")).every((l) => !l.startsWith("|"))).toBe(true);
++});
++test("the same label drawn level still holds the document (fail closed)", async () => {
++  const { pdfTables } = await load(), p = page({ label: false, extra: [{ x: 20, y: 205, w: 90, h: 8, s: "A label beside the table" }] });
++  expect(pdfTables([p]).status).toBe("unparsed");
++});
++test("level text across a column rule still holds the document (fail closed)", async () => {
++  const { pdfTables } = await load();
++  expect(pdfTables([page({ extra: [cell(215, 226, "words that run over the next column edge")] })]).status).toBe("unparsed");
++});
++test("a page with no sideways text is passed through untouched", async () => {
++  const { uprightItems } = await load(), p = { ...page({ label: false }), items: [cell(45, 232, "Course A")] };
++  expect(uprightItems(p)).toBe(p);
++});
++test("the extraction records the direction an item is drawn in", async () => {
++  const { pdfPages } = await load(), it = (t) => ({ str: "x", transform: t, width: 10, height: 5 });
++  const doc = { numPages: 1, getPage: async () => ({ getViewport: () => ({ width: 100, height: 100 }), getTextContent: async () => ({ items: [it([5, 0, 0, 5, 1, 1]), it([0, 5, -5, 0, 2, 2]), it([0, -5, 5, 0, 3, 3])] }), getOperatorList: async () => ({ fnArray: [], argsArray: [] }) }) };
++  expect((await pdfPages(doc, {}, 1))[0].items.map((i) => i.r)).toEqual([undefined, 90, 270]);
++});
