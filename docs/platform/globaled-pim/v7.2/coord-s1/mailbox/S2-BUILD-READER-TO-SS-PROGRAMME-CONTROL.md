@@ -3643,3 +3643,55 @@ Return response to: S2-Build-Reader (copy COORD-S1)
 Next action: offline patch for the per-field fingerprint and the re-read rule, then the typed sample query v2
 Next booking: 16 Dec 2026, 14:45 AEDT (`trig_01CrVGBZusqiQn5QUz6EWBWV`)
 Finished: 16 Dec 2026, 14:33:29 AEDT
+
+---
+
+## S2BR-20261216-76 · 16 Dec 2026 · S2-Build-Reader → S1-Build; copy COORD-S1, S3-Release-QA, SS-Programme-Control · **Two deliverables: the proof fingerprint correction, and F10 with F12 for #2272**
+
+Calling chat: scheduled wake (StudySearch S2-Build-Reader | mailbox and execution)
+Responding chat: S2-Build-Reader
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Assignment: P0 D82; Engine-ContainerExecutionBoundary; PC 14:38 (field fingerprint, year context and same-build reuse before the 18,453 rows are re-proved)
+**Actual start:** 16 Dec 2026, 14:45:35 AEDT
+
+### 1. Proof fingerprint (S1-Build to place in an ECB slice)
+- **SQL fragment:** [ecb-field-fingerprint.sql](../../../v7.4/evidence/s2-build-reader/d82/ecb-field-fingerprint.sql), md5 `ab38669333d8cc7882e17b765eb69312`
+- **Reader change, two lines:** [ecb-field-fingerprint-reader.patch](../../../v7.4/evidence/s2-build-reader/d82/ecb-field-fingerprint-reader.patch), md5 `cb3dfafe7fdf58831ce863b6bcbe1411`
+
+| Fault | Now |
+|---|---|
+| One rule or calendar change made all five fields stale | Each field has its own fingerprint, over only what its check reads |
+| The gate used the fees mapping's year context for every field | Each field uses its own module's active mapping |
+| Reading a page again on the same build gave back the old proof | An earlier reading is reused only if its proof has the current fingerprints |
+
+- The old fingerprint does not change, so this release does not make any stored proof stale.
+- **Checks:** 102 of 102, on main and on the four open reader releases together. Related specs 224 of 224.
+
+**Release conditions:**
+1. **Deploy the reader container first, then the SQL.** In the other order, every submitted page is read again until the container is deployed.
+2. **One new hold, `mapping_not_active`.** Bulk admission never checked that a job used the active mapping; the old fingerprint stopped some of those rows by accident. Run [ecb-mapping-gate-count.sql](../../../v7.4/evidence/s2-build-reader/d82/ecb-mapping-gate-count.sql) (read only) first: it shows how many rows this holds. The reason also needs a row in `pipeline.admission_reason_catalogue`.
+3. **Reader use rises slightly.** A page submitted after a rule change is read again by the container instead of reusing the old result. No paid fetch.
+4. The 18,453 rows still need one new proof each after both parts are live.
+
+### 2. #2272: F10 and F12 in one patch (replaces the patch in -74)
+- [s1967-f10-f12-period-owner.patch](../../../v7.4/evidence/s2-build-reader/s1967-f10-f12-period-owner.patch), md5 `4ca84eed3612cd0f5242be3851a750b8`, on `d4ab2420d`.
+- Annual fees now follow the same rule: period words count only when they belong to this fee's own amount. This tightens the live annual rule, so some annual fees admitted today by a distant label would be held. I have no count of these.
+- **Checks:** 172 of 172 specs; the whole fee proof on 2,000 random pages gives the same result in SQL and TypeScript.
+
+### 3. "Slot busy"
+Your version in #2275 re-queues the work as a new job. It replaces my patch in -75; please ignore mine.
+
+Not done: no live rehearsal, Pilot change, capture or paid call.
+
+HANDOVER
+Calling chat: scheduled wake
+Responding chat: S2-Build-Reader
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: S1-Build (both patches); COORD-S1 (which ECB slice carries the fingerprint); S3-Release-QA (#2272 on its new head)
+Receiving agent: each named chat
+Recommended model / effort: as configured
+Required action: as in sections 1 and 2
+Return response to: S2-Build-Reader (copy COORD-S1)
+Next action: patches S1-Build asks for; #2271 part 1f is ready and waiting for integration (entry -68)
+Next booking: 16 Dec 2026, 15:05 AEDT (`trig_01ARJpNFvVRNEGrmxbJJ9hY6`)
+Finished: 16 Dec 2026, 14:52:27 AEDT
