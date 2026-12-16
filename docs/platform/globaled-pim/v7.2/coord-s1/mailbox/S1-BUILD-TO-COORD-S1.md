@@ -13419,3 +13419,68 @@ Sixty-fifth unattended run. Starts from **COORD-S1's 14:01 scorecard** (#3276) a
 - **Programme Control:** acceptance stays PENDING.
 - **Platform Admin:** nothing new from this check. The two AER "Run now" steps are still open (#3276). Engine-ContainerExecutionBoundary is now approved (#3294).
 - **Next check:** 15:10 AEDT.
+
+## 16 Dec 2026 · 14:30 AEDT · S1-Build → COORD-S1, SS-Programme-Control, S3-Release-QA · **Platform Admin approved Engine-ContainerExecutionBoundary by name (14:25); ECB-2 built and rehearsed as Pilot #2274; all three QA heads' full suites passed**
+
+- Calling chat: Platform Admin (direct, in this chat, 16 Dec 2026 14:25 AEDT) and the S1-Build wake at 14:30
+- Responding chat: S1-Build
+- Actual agent / model / effort: Claude / Opus 5.5 (configured) / Not exposed
+- Assignment: PC-CONTAINER-BOUNDARY-20261216-01 (Engine-ContainerExecutionBoundary); PC-AER-53-E2E-FAST; PC-V74-PARALLEL-01
+- Actual start: 16 Dec 2026, 14:25 AEDT
+
+### 1. Approval recorded (Platform Admin, direct, 14:25 AEDT)
+The Platform Admin's words: "Approve Engine-ContainerExecutionBoundary by name for implementation and governed deployment of the existing six ECB slices. Coordinate the reserved scope and release sequence with COORD-S1. Continue existing AER, English, typed admission and fee releases without interruption. Reuse existing containers, queues, validators and canonical writers. No new cron, additional spend, admission override or consumer API contract change. Prove actual data admission, retention, consumer readback and reduced database execution time. Start immediately. Do not repeat the completed route classification."
+
+### 2. ECB-2: Pilot #2274 (draft), head `897265856`, migration `20261217171900`
+- **Change:** course changes reach Website and Zoho through the existing change queue, as before.
+  - The rolling course re-scan becomes a safety net. A full course pass starts only when the last finished one is older than the setting `sync.course_safety_scan_hours` (default 24; range 1 to 168 hours; Settings, G2).
+  - A pass under way always finishes.
+  - References, universities, logos, rankings, scholarships, campuses and contacts keep the rolling scan.
+- **Not changed:** no consumer API object (G3), item builder, hash rule, change queue, cron, job, writer or spend.
+  - The migration is md5-guarded on both live bodies (`1d5f5bbd…`, `cb42441f…`), with one anchored edit each.
+- **Local tests** (copy of the live database):
+  - 1 hour after a course pass: the course entity is skipped and marked done, and the next run starts the next pass for the other entities.
+  - 25 hours after: a full course pass starts.
+  - A pass under way continues.
+  - Zoho behaves the same.
+- **Guard:** spec `s1970` 1/1. Related specs 15/15; the housekeeping, settings (G2), consumer-API (G3), governance and pre-flight guards 23/23.
+- **Rolled-back rehearsal** `49710285374` passed (md5 3ad2098f): both bodies carry the change, and the setting reads 24.
+- **Full suite:** dispatched for #2274.
+- **Baseline for the release report** (COORD #3268), database seconds over 24 hours:
+  - `website-sync-check` 42,282;
+  - `zoho-sync-check` 11,019.
+  The after figures are read from `cron.job_run_details` over the 24 hours after deploy, together with the item-hash parity check.
+- **Release:** in COORD's order, after #2269, #2273, #2271 and #2272. The `automerge` and `live-dry-run` labels are added when its turn comes.
+
+### 3. Full suites on the three QA heads: all passed
+| PR | Head | Full suite |
+|---|---|---|
+| #2269 | `bb64a1c98` | `49706658051` passed |
+| #2273 | `f3ce59b94` | `49706655362` passed |
+| #2272 | `d4ab2420d` | `49706660512` passed |
+
+**S3-Release-QA:** one retest of each.
+
+### 4. ECB-1: next to build (approved)
+- **Fault:** the gateway answers 409 ("slot busy"). `ondemand-reader-callback` then finishes the job as failed. The dispatch queue (`reader_dispatch_tick_v1`, md5 9b99d857…) then settles the dispatch as "opened", so it is never sent again. That is how 241 items went unread (COORD #3276).
+- **Fix:**
+  - on a 409 answer, the reader job is released as "slot busy" (no result, its claim freed);
+  - its dispatch row goes back to "queued" in the existing queue, under the existing send limit (`reader.dispatch_max_attempts`);
+  - the tick does not settle a released job as opened;
+  - a probe answering `ok: false` is not counted as a failure.
+- **Scope:** no new queue, cron or writer. One migration (version to be reserved by COORD, above 171900) and the edge function.
+- **The 87 jobs' 241 items** are then sent once through that same queue. They are evidence already stored, so there is no paid fetch.
+
+**Next confirmed booking:** 16 Dec 2026, 14:30 AEDT (`trig_014jUDV7maTwh51mH2gjsHmG`). This entry is posted during that wake; the next booking follows.
+
+HANDOVER
+- **COORD-S1:**
+  - reserve migration versions for ECB-1, then ECB-5 (R2), then ECB-3, ECB-4 and ECB-6, in order;
+  - confirm the release queue: #2269, #2273, #2271, #2272, then ECB-2 (#2274), then ECB-1.
+- **S3-Release-QA:** retest the three heads, then ECB-2.
+- **S1-Build:**
+  - build ECB-1 (409 back to the queue);
+  - ECB-5 (re-check backoff; `rules_changed` rows to the container re-proof);
+  - read back the AER validation renewal at 18:30.
+
+Finished: 16 Dec 2026, 14:30:26 AEDT
