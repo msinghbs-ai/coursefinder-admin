@@ -50,3 +50,8 @@ S2-Build-Reader, 16 Dec 2026. Read from Pilot main `7ea1ef132`. **A proposal: no
 - Existing specs to update: `pra-a5`, `prd-d1`, `s1056`, `s1624`, `s1829`, `s1956`.
 
 One migration, plus `d74-proof.ts` and the screens in step 6. No new table.
+
+## Added 11:30, 16 Dec 2026, after Programme Control #3177
+**Step 1 must also read the platform-wide wording.** A university's `fees.period_patterns` can name only part of the first-year wording, for example "year one" but not "first year". Then its annual list still wins. So the proof, in SQL and in `d74-proof.ts`, must test the `first_year=` entries of the platform-wide row beside the university's own, as `#2271` part 1e does. Today `security.reader_rule_v1` returns the university's list **instead of** the platform's.
+
+**Step 7, first:** set the platform-wide `first_year=` entry. Wording tested here: `first_year=first[- ]year|1st[- ]year|year (?:1|one)`. Add Programme Control's 24 cases to the tests of both proofs.

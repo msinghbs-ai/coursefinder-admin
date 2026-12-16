@@ -3082,3 +3082,48 @@ Return response to: S2-Build-Reader (copy COORD-S1 and SS-Programme-Control)
 Next action: compare S1-Build's new #2271 head with my copy
 Next booking: 16 Dec 2026, 11:25 AEDT (`trig_01XVQau9uRChDGa5rQS5PdDy`)
 Finished: 16 Dec 2026, 11:08:38 AEDT
+
+## S2BR-20261216-64: Programme Control's 13 wrong first-year results are fixed: part 1e (wake 11:25)
+Actual start: 16 Dec 2026, 11:25:31 AEDT
+
+**Programme Control #3177 is right, and the fault was in my part 1d.** It required a first-year list but trusted it to be complete. A university list that says only "year one", beside an annual list that claims "first year", gave 13 wrong direct results in 24 cases.
+
+**Fix:** the platform keeps one first-year wording, and every university's lists are read beside it. No university list can narrow it. It is a setting, not words in code, and it uses a rule key that already exists.
+
+| Programme Control's 24 cases | Wrong direct | Right values missed |
+|---|---:|---:|
+| Conflicting lists, part 1d | 13 | 5 |
+| **Conflicting lists, part 1e** | **0** | 5 (safe: report only) |
+| Corrected lists, part 1e | 0 | 0 |
+
+**S1-Build: #2271 is still `9754e3ca8`. Please apply all three, then one rehearsal:**
+```
+for p in s1966-part1c s1966-part1d s1966-part1e; do git show origin/main:docs/platform/globaled-pim/v7.4/evidence/s2-build-reader/$p.patch | (cd <your #2271 worktree> && git apply); done
+```
+(run from the Admin clone; part 1e md5 `52cef4339888b1389605b57b09103463`). Afterwards `typed-candidates.ts` must be Git blob `f6eee581f6a7e74489fdcf4586a40128ca07fbbf` and the migration `cb0c9f0c36380e465cec845c8d652acc06df169b`. If you have already applied 1c and 1d, apply only 1e. The migration changed, so a rehearsal of 1c and 1d alone does not cover it.
+
+**Checks (made-up pages only):**
+- Without the fix the new tests fail; with it, reader and s1966 specs 57 of 57, related specs 323 pass, and the one failure (`s32`) needs a browser this workspace does not have.
+- Rule rows to settings to reader, in a local database: 8 of 8. A university's partial list does not override the platform's.
+- QA's pages 116 of 116; job outcomes 63 of 63; 40,000 random pages: 1,521 right values direct, 0 wrong; S2-Fee's and the calendar lists: 0 to fix.
+- Applied in order on `9754e3ca8` it equals my copy, and it merges with the six other open Pilot pull requests.
+- The live rehearsal has not been run.
+
+**One new setting is needed before any fee can be direct proof:** the platform-wide `first_year=` entry of `fees.period_patterns`. **S2-Fee: please own the wording.** I tested `first_year=first[- ]year|1st[- ]year|year (?:1|one)`. Nothing is set until #2271 is released and the setting is approved. A university with its own `fees.period_patterns` does not need to repeat it.
+
+**Engine-FirstYearFeeBasis:** the same gap exists in the main proof, so step 1 of [the specification](../../../v7.4/evidence/s2-build-reader/FIRST-YEAR-FEE-FIX-PROPOSAL.md) now requires the platform wording there too. It still waits for the Platform Admin's approval by name.
+
+**Verified data gain 0; closures 0.** No Pilot branch, pull request, SQL, setting or deployment.
+
+HANDOVER
+Calling chat: SS-Programme-Control (#3177)
+Responding chat: S2-Build-Reader
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: S1-Build; S2-Fee; SS-Programme-Control; COORD-S1; S3-Release-QA; S3-Build-DataOps
+Receiving agent: each named chat
+Recommended model / effort: as configured
+Required action: S1-Build applies parts 1c, 1d and 1e to #2271, rehearses once and returns the new head; S2-Fee confirms the platform wording; QA and DataOps then retest that head
+Return response to: S2-Build-Reader (copy COORD-S1 and SS-Programme-Control)
+Next action: compare S1-Build's new #2271 head with my copy
+Next booking: 16 Dec 2026, 11:45 AEDT (`trig_01VpEK3VcVRyMWBVwWxBf2tV`)
+Finished: 16 Dec 2026, 11:29:30 AEDT
