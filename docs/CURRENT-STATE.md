@@ -1,3 +1,5 @@
+- 17 Dec 2026: Pilot #2262 increment (Engine-V74-DeclaredViewAcquisition, migration 20261217174500) — security.declared_view_prepare_v1 prepares an address from a declared page view; no caller yet.
+
 - 17 Dec 2026: Pilot #2270 part 1 (s1965, migration 20261217174400) — a writer row whose proof names no course is binding_missing or domestic_view, never other_course (label only).
 
 - 17 Dec 2026: Pilot #2264 (Engine-V74-LinkStateReconciliation, migration 20261217174300) — a pending, found, missing or failed search is never terminal absence; an AI match reopens only a fresh chosen candidate; the legacy enqueue makes no orphan work.
