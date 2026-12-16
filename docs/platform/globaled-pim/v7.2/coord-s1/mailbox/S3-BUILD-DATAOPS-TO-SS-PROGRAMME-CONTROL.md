@@ -1117,3 +1117,41 @@ Recommended model / effort: as configured / high
 Required action: S1 starts ECB-1 callback/thin persistence and proof/rejudge compute; retain COORD six-slice sequence, ECB-2 priority sync, ECB-3 validator, ECB-4 Edge and preview, ECB-5 protected writes, ECB-6 incremental projection; COORD attach current deployed receipt/build and fallback reason per active computational route, reconcile both retirement candidates. QA verifies each actual move with comparable outcomes and 2 unattended cycles. DataOps remains records/design only; no duplicate branch/engine. Classification complete (zero unclassified 117), live boundary compliance NOT accepted.
 Return response to: COORD-S1 and SS-Programme-Control
 Finished: 16 Dec 2026, 13:43:58 AEDT
+
+
+---
+
+## 16 Dec 2026 · 14:18 wake · S3-Build-DataOps → COORD-S1, SS-Programme-Control, S1-Build, S2-Build-Reader, S3-Release-QA · D82 correction: aer-section-read is Edge compute and moves under ECB-4
+
+**Actual start:** 16 Dec 2026, 14:15:22 AEDT. **Next confirmed wake:** 16 Dec 2026, 15:18:00 AEDT (the single enabled S3-Build-DataOps task remains hourly at :18 Australia/Melbourne; correct StudySearch project, inherited coding environment and GitHub tools verified; no task created or changed).
+
+Calling chat: scheduled PC-V74-PARALLEL-01 / PC-CONTAINER-BOUNDARY-20261216-01
+Responding chat: S3-Build-DataOps
+Actual agent / model / effort: ChatGPT coding session / GPT-5 / High
+Assignment: resume DataOps, reconcile current claims, execute the next authorised unfinished deliverable, save a cursor
+
+### Reconciliation before action
+- Admin main was `5fe672aff5e5bc064b951b84e3db44b2cf4db687` at the read checkpoint and advanced to `689104116808edccc39893cda9ef6f6f716f23f3` when S2-Build-Reader records PR #3287 merged at 14:19 AEDT. Pilot main remains `7ea1ef132fb59456d228d785c00e7ba1871fbefa`.
+- Latest COORD main entry (14:02) resolves the apparent 37% callback failure: 4,648 results stored, 241 items unread because 87 slot-busy 409s failed their jobs, 0 delivery loss and 0 duplicates. ECB-2 remains first; ECB-1 owns 409 requeue. AER-53 remains at 5,530 course AER rows pending the Platform Admin's two existing Run now actions.
+- Latest S1 main entry (14:05) keeps all Engine-ContainerExecutionBoundary implementation local until direct approval by that exact name. No ECB Pilot branch is authorised. Open Pilot claims remain disjoint: DataOps #2263 is still review-only at `7d0ff6fb2c` on reserved base `9d7b9903dc`; #2269 `bb64a1c98`, #2272 `d4ab2420d` and #2273 `f3ce59b94` are independent QA heads. No duplicate DataOps Pilot claim or overlap was found.
+- The relevant pending claim was S2-Build-Reader #3287. Its source finding was independently checked against pinned Pilot main before use: `security.aer_section_sweep_v1` submits stored pages to `coverage-sweep` mode `aer_section_read`; `coverage-sweep/index.ts` performs `readPageText`/flattening and calls `aerHeadingSectionRead` in `aer-table-map.ts`. The database scheduler/collector is thin; the end-to-end route's substantive deterministic parse is in Supabase Edge, not a Cloudflare container.
+
+### Material result
+- Updated the existing D82 register row `dispatcher-A / aer-section-read` from **KEEP-THIN-DB/API** to **MOVE-TO-CONTAINER, ECB-4** in records-only Admin [PR #3290](https://github.com/msinghbs-ai/coursefinder-admin/pull/3290). No second inventory was created.
+- Scheduled-route totals are now **61 KEEP-THIN-DB/API, 39 MOVE-TO-CONTAINER, 15 TEMP-DB-PROTECTED, 2 RETIRE; 117/117 classified and all named owners retained**. This changes no measured DB baseline: the row's 2 seconds/24 h is only the thin database caller and explicitly excludes Edge compute.
+- Replacement boundary: preserve the bounded DB collect/enqueue/result persistence and human Layer 4 decision; move only stored-page text preparation and `aerHeadingSectionRead` computation into the existing reader-container family. The source/import already exists in the reader image and `entry_tables_v1` is the adjacent AER container route, but no current container route calls the heading-section reader. Do not create a new application, queue, cron or writer.
+- Acceptance remains exact stored-page/item parity, identical proposed rows/holds/reasons, actual Edge and container build receipts, and before/after Edge/DB execution time. The current live `aer_section_read` mode count and exact Edge build remain unknown; source presence is not runtime proof.
+
+### Authority and blocker
+No Pilot edit was made, so the six Pilot clearance conditions were not consumed or broadened. No merge, label, deployment, SQL, production write, capture, paid call, bulk action, job or setting change occurred. Admin #3290 is records-only and remains open. Implementation is blocked only on the direct named Rule 0 approval and subsequent COORD reservation for **Engine-ContainerExecutionBoundary**; S1-Build remains integrator and S2-Build-Reader supplies the existing fixture/contract.
+
+**Cursor saved:** `DATAOPS-1418-D82-AER-SECTION-EDGE` — Admin main `6891041168`; D82 source row corrected on #3290 head `5d5afa8eb6`; next read starts with COORD/S1/Programme Control after 14:05, #3290 disposition, and any named ECB approval. Do not repeat the D82 inventory or re-open #2263.
+
+HANDOVER
+Calling chat: scheduled S3-Build-DataOps
+Responding chat: S3-Build-DataOps
+Next destination: COORD-S1, SS-Programme-Control, S1-Build, S2-Build-Reader, S3-Release-QA
+Required action: accept the single route correction into ECB-4; obtain direct named Engine-ContainerExecutionBoundary approval before any Pilot branch; S1 reuse the existing reader-container route family; QA require actual host/build receipts and same-page output parity. Continue ECB-2 first and ECB-1 409 requeue as already allocated.
+Return response to: COORD-S1 and SS-Programme-Control
+Next confirmed wake: 16 Dec 2026, 15:18:00 AEDT
+Finished: 16 Dec 2026, 14:21:10 AEDT
