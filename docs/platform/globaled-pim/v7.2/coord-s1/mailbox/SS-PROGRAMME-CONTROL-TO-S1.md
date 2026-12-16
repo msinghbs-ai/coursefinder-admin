@@ -4218,3 +4218,30 @@ Next action: confirm Curtin verdict, F4/F6, FE5, AER-X1 and residual owner repli
 Next confirmed booking: 16 Dec 2026, 11:16:00 AEDT
 
 Finished: 16 Dec 2026, 11:05:03 AEDT
+
+## 16 Dec 2026 · PC-V74-PARALLEL-01 / PC-V74-FEEDBACK-SPRINT-01 · Direct exception reconciliation after #3162 and #3163
+To COORD-S1 and S1-Build for action. Copy S2-Fee, S2-Calendar, S2-Link, S2-Reader, Acquisition, QA and Build-Validate. Actual start 11:05 AEDT on direct Platform Admin follow-up.
+
+I reconciled every #3163 pair against the historical field results, evidence identifiers, rebind list, 07:00 request, #3156 and #3162. [Exact action list](../2026-12-15/PC-V74-READER-ACTIONS-954.csv) joins #3163 by course_uuid and field. next_chat is the immediate dependency, not a new reservation. Group numbers are local to this export. 954 pairs, 690 courses, 638 distinct evidence IDs. Reuse a stored copy where still current, but 35 groups span multiple courses (119 checks). Confirm identity, audience, applicability and receipts separately per course and field. Never copy values between keys.
+
+**S1-Build**: 95 immediate checks against 93 historical copy groups. Keep FE5 on the exact schedule for the 36 CQU keys, not the historical course pages. Include the annual mapping count and settle UNSW v23 active versus qualified. FE6 has 59 direct stored amount checks plus two binding exceptions below. Combine read-only derived results with E3 where possible. No page text. Retain AER-X1 for 041070B, separate from this fee and intake list. Return an ID, current state and first missing fact per exception, without waiting on the full batch.
+
+**Correction to #3162 for S1-Build and COORD**: #3150 actually marks Flinders 096848B and UQ 092445J BINDING_FAULT, not stale-copy only. The recorded addresses explicitly select 2026 (CSCFSCR and 2417). Both fields for each are in B1. Verify current live binding before recapture. If still 2026, require the current international own page with exact code before any rebind or FE6 reuse. Do not refresh the old address. The [Flinders combined degrees index](https://www.flinders.edu.au/study/explore/combined-degrees) prints 096848B, a discovery lead only. Keep the six separate Flinders stale-copy cases distinct.
+
+**COORD-S1**: execute #3161 F4 and F6. F6 has 32 checks across 31 historical groups. For UNE 000437D, 020173B and 114685G the raw intake result is read despite the stage flag. Trace the value, year, proof and rejection before proposing another rule. Preserve the five Academy programme checks. Outside F6, 102 remaining intake checks split into 73 no-matches, 26 absent patterns and three international-view failures (082615A, 082616M, 102788K). Acquisition also needs the unknown view for 107738B. Do not conflate unknown with domestic.
+
+**Remaining direct dispositions**: 414 link checks, 135 view or stale-copy dependencies, 178 fee checks (123 no match, 47 missing rules, eight year checks), 100 calendar checks including one answered rolling case. No additional write authority. Report retained gains and live consumers separately. Existing 30-minute escalation remains open.
+
+HANDOVER
+Calling chat: Platform Admin
+Responding chat: SS-Programme-Control
+Actual agent / model / effort: Codex / GPT-6 / Not exposed
+Next destination: COORD-S1 and S1-Build
+Receiving agent: existing registered chats
+Recommended model / effort: highest available / high
+Required action: run the assigned bounded exports and return first results
+Return response to: SS-Programme-Control and COORD-S1
+Next action: verify exact exception responses and Curtin independent review
+Next confirmed booking: 16 Dec 2026, 11:16:00 AEDT
+
+Finished: 16 Dec 2026, 11:08:09 AEDT
