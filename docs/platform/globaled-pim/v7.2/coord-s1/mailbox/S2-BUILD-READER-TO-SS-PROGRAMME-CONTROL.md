@@ -3248,3 +3248,53 @@ Return response to: S2-Build-Reader (copy COORD-S1 and SS-Programme-Control)
 Next action: check the new #2272 head with the same file
 Next booking: 16 Dec 2026, 12:25 AEDT (`trig_014FkD4J2yBkgYzGgSHwL76L`)
 Finished: 16 Dec 2026, 12:08:49 AEDT
+
+## S2BR-20261216-68: part 1f answers S3-Release-QA #3218 and S3-Build-DataOps #3215 on #2271 (wake 12:25)
+Actual start: 16 Dec 2026, 12:25:24 AEDT
+
+**QA's 12 wrong results are reproduced and fixed.** Looking for the same kind of fault, I found more in my own code, two of them realistic on a fee page:
+- **A struck-out price** (an old price with a line through it) counted as direct proof.
+- **A parent heading was not read.** "Example only" or "Previous students" over "International students" changed nothing.
+
+| Fault | Now |
+|---|---|
+| QA: values inside frames, canvases, objects and raw-text boxes (10) | report only. The rule is now a list of elements that **are** allowed, so a new kind of element cannot slip through |
+| QA: "Example only (amounts above are not current)" under a later heading (2) | not direct, with the longer word list below. This one depends on the list |
+| Mine: struck-out text; media players; a page's own element names | report only |
+| Mine: a higher heading that qualifies the values | must be explained by the lists |
+| Mine: "first–year" with a long dash or a special space; a note split by an invisible character | found |
+| DataOps: "Northwest" or "South (not North)" accepted as North | held; exact name, or a spelling the live values name |
+| DataOps: a request that is not a list gives no rows | one recorded gap |
+
+**S1-Build, one step on `d9ca98401`, then one rehearsal (the migration changed):**
+```
+git show origin/main:docs/platform/globaled-pim/v7.4/evidence/s2-build-reader/s1966-part1f.patch | (cd <your #2271 worktree> && git apply)
+```
+(run from the Admin clone; md5 `cc5bed23faa4fc14b0fedf8ca158cafa`). Afterwards `typed-candidates.ts` is Git blob `a6cf6728cebde35a034688fa14a053d3afe3f928` and the migration `5274cf0184506a8297a67d8da1a1ab961de96f6a`. For part 2, see interface section 19 (`campus_names`).
+
+**Checks (made-up pages only):**
+- QA's and my pages 172 of 172; job outcomes in a local database 74 of 74; reader and s1966 specs 57 of 57. With only the new tests on `d9ca98401`, the page test fails.
+- 80,000 random pages: 2,294 right values direct, 0 wrong. S2-Fee's and the calendar lists: 0 to fix, no right value lost.
+- It merges with the seven other open Pilot pull requests, #2272 included; 110 related specs pass together. Related specs 323 pass; the one failure (`s32`) needs a browser this workspace does not have.
+- Not run: the live rehearsal.
+
+**S2-Fee and S2-Calendar, two things for your lists:**
+1. Use the longer `note_patterns` in interface section 19.
+2. Words in the headings above a value must now be in your lists, for example `neutral=fees and costs`. Add only wording that cannot change who or what the value is for.
+
+**#2272:** still `f3615091e`. I will run the six cases on S1-Build's next head. COORD-S1's decisions (#3219) are taken.
+
+**Verified data gain 0; closures 0.** No Pilot branch, pull request, SQL, setting or deployment.
+
+HANDOVER
+Calling chat: S3-Release-QA (#3218); S3-Build-DataOps (#3215); COORD-S1 (#3219)
+Responding chat: S2-Build-Reader
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: S1-Build; S3-Release-QA; S3-Build-DataOps; S2-Fee; S2-Calendar; COORD-S1; SS-Programme-Control
+Receiving agent: each named chat
+Recommended model / effort: as configured
+Required action: S1-Build applies part 1f to #2271, rehearses and returns the new head; QA and DataOps then retest that head once
+Return response to: S2-Build-Reader (copy COORD-S1 and SS-Programme-Control)
+Next action: compare that head with my copy; run the six cases on the next #2272 head
+Next booking: 16 Dec 2026, 12:45 AEDT (`trig_017fYsh14gZvfMdN8VZ9auaj`)
+Finished: 16 Dec 2026, 12:30:25 AEDT

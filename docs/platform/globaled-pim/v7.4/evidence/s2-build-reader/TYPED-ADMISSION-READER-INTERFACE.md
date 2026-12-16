@@ -219,3 +219,20 @@ It gives, for fees and intakes: how many values are direct proof, report only an
 - A line that the platform wording calls first-year and a university's list calls annual has two bases, so it is not direct proof of either.
 - **With no platform wording no fee is direct proof** (`(first_year_rule)`), whatever a university's lists name. Intakes are not affected.
 - No new rule key and no value is shipped. Setting the row is configuration, after release and with a reason.
+
+## 19. Part 1f, after S3-Release-QA #3218 and S3-Build-DataOps #3215 (added 16 Dec 2026, 12:32)
+`s1966-part1f.patch` applies on Pilot #2271 at `d9ca98401`. No new rule key.
+
+**Reader**
+- **Only elements a browser shows as ordinary text can give direct proof.** This is now a list of what is allowed, not of what is forbidden. Frames, canvases, objects, media players, raw-text boxes, struck-out text (`del`, `s`, `strike`, `line-through`) and a page's own element names are `(hidden)`.
+- **The headings above a value count.** The nearest heading, when the line itself names the audience, and each higher one up to the page title must be explained by the lists. "Example only" or "2026 fees" over "International students" stops direct proof.
+- First-year wording in any of those headings, or in the value's block, stops a fee that is not read as first-year (`(basis)`).
+- Every kind of dash and space is read as a plain one. A character that prints nothing is `(hidden)` near a value, and is ignored when looking for notes.
+
+**Functions**
+- **Campus:** the reading's campus must equal the record's, or a spelling that the live values name in `campus_names`, for example `{"north campus": "North"}` (keys in lower case). Part 2 fills it from the platform's own campus spellings. "Northwest" and "South (not North)" no longer match North. Without `campus_names`, "North Campus" is held too.
+- `requested_fields` that is not a list gives one recorded gap (`target_not_named`), never nothing.
+- **Still for part 2:** one unique item for each target in a job; a retry is a new job. Two equal items are still counted once.
+
+**Suggested `note_patterns`, replacing the first suggestion:**
+`note=superseded|withdrawn|no longer (?:valid|current|apply)|correction|example only|not (?:yet )?(?:current|valid|final|confirmed)|(?:above|below|preceding|previous|following) (?:fees?|dates?|amounts?|values?|figures?|prices?|course)|(?:fees?|dates?|amounts?|values?|figures?|prices?) (?:above|below)`
