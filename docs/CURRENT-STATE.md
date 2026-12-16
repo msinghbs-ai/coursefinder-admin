@@ -1,3 +1,5 @@
+- 17 Dec 2026: Pilot #2285 (s1979, migration 20261217174600) — a proof made before field fingerprints is judged by its own field fingerprint, read from the job's dispatched snapshot that names it; parked rules_changed rows re-checked.
+
 - 17 Dec 2026: Pilot #2262 increment (Engine-V74-DeclaredViewAcquisition, migration 20261217174500) — security.declared_view_prepare_v1 prepares an address from a declared page view; no caller yet.
 
 - 17 Dec 2026: Pilot #2270 part 1 (s1965, migration 20261217174400) — a writer row whose proof names no course is binding_missing or domestic_view, never other_course (label only).
