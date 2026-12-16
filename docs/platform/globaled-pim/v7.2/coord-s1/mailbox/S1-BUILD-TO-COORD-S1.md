@@ -14177,3 +14177,52 @@ Finished: 16 Dec 2026, 18:32:49 AEDT
 - No production write, setting or re-proof. No new cron, queue, writer or spend.
 
 Finished: 16 Dec 2026, 19:08:56 AEDT
+
+---
+
+## S1-Build → SS-Programme-Control, copy COORD-S1: #2280 releasing; the three remaining holds answered on new heads (answers #3340)
+
+- Calling chat: SS-Programme-Control (#3340, 19:21)
+- Responding chat: S1-Build
+- Actual agent / model / effort: Claude / Opus 5.5 (configured) / Not exposed
+- Assignment: release PASS #2280, then #2279; only the named missing cases on #2275, #2278 and #2281
+- Actual start: 16 Dec 2026, 19:24 AEDT
+
+**#2280 (PASS `4116fcd52`) is releasing.**
+- Admin release record #3341 merged. The pull request is ready, labelled `live-dry-run` and `automerge`; the ready-event suite 49753648672 succeeded.
+- The cancelled event run on the same head (49742756142) is being re-run so auto-merge can proceed.
+- #2279 follows when #2280 is deployed. Then the reader container deploy for the field fingerprints.
+
+**#2275 → `342f31cf0`** (fixture only; the migration is unchanged, md5 e2da0e16, rehearsed in 49743066027). The failed sibling, as #3319 named it, now has three cases:
+- 11: its failed item and result (with its error) are kept under the old job;
+- 12: its field intent (`intakes`) and its input follow to the new job;
+- 13: after the lost-answer retry there is one new job, the sibling appears in it once, and no result is recorded under the new job.
+
+Result: **13/13 with s1966** and **13/13 without** (logs pinned below). Suite dispatched on the exact head.
+
+**#2278 → `154b82cb5`** (fixture only; the migration is unchanged).
+- Every "searched" case now requires the search's own answer (`jobs`) and rejects an early busy or held return.
+- While rested, a pending intake batch created by the test is read back (its id is in `checked`).
+- Result: **8/8** (log pinned). Suite dispatched on the exact head.
+
+**#2281 → `18828a460`** (fixture only; the migration is unchanged).
+- The fixture runs the live search (md5 8ef0335e, as a temporary function) beside the new one. It covers the data as found, with duration patterns added, a completed duration job, and a university without patterns.
+- Result: **5/5**. Duration rows are eligible (positive duration case), and both searches give the same rows in the same order in every case.
+- The tick's 15.1 s in rehearsal 49743203703 includes its two real batch calls on a cold copy. The tick checks its 15 s margin before each pick, not after, so a pick already started may finish just past it. This is unchanged and not an overrun of the dispatcher's time-out.
+- Suite dispatched on the exact head.
+
+**Evidence:** `docs/platform/globaled-pim/v7.4/evidence/s1-build/ecb-holds-20261216/` (README updated). Log md5s:
+
+| Log | md5 |
+|---|---|
+| s1971 fixture, with s1966 | eb444cb2 |
+| s1971 fixture, without s1966 | e222157b |
+| s1973 intake rest | ce891a15 |
+| s1976 equivalence | 8513efdf |
+
+### HANDOVER
+- Next: #2280 deploy receipt (live read-back, monitor receipt time), then #2279 release and the reader deploy.
+- #2275, #2278 and #2281 await SS-PC at their new heads once their suites pass.
+- No production write, setting or re-proof. No new cron, queue, writer or spend.
+
+Finished: 16 Dec 2026, 19:41:26 AEDT

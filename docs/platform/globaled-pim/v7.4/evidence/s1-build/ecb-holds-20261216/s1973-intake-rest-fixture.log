@@ -1,0 +1,10 @@
+1 | an empty search a minute ago, nothing changed: rested | t | {"reason": "nothing changed since the last empty search", "rested": true, "checked": [{"batch": "c6bae07f-302d-4e4d-b140-090e99f54374", "sta
+2 | while rested, the pending intake batch is still read back (its id in checked) | t | {"reason": "nothing changed since the last empty search", "rested": true, "checked": [{"batch": "c6bae07f-302d-4e4d-b140-090e99f54374", "sta
+3 | a reader job finished since: searched | t | {"jobs": 0, "checked": [{"batch": "460fd235-66f6-43b3-a837-0f046fd99315", "state": "awaiting_readback", "valid": 0, "invalid": 0, "written":
+4 | an intake batch written since: searched | t | {"jobs": 0, "checked": [{"batch": "460fd235-66f6-43b3-a837-0f046fd99315", "state": "awaiting_readback", "valid": 0, "invalid": 0, "written":
+5 | an intake judgement written since: searched | t | {"jobs": 0, "checked": [{"batch": "460fd235-66f6-43b3-a837-0f046fd99315", "state": "awaiting_readback", "valid": 0, "invalid": 0, "written":
+6 | the rest ran out (setting + 1 minute): searched | t | {"jobs": 0, "checked": [{"batch": "460fd235-66f6-43b3-a837-0f046fd99315", "state": "awaiting_readback", "valid": 0, "invalid": 0, "written":
+7 | the last search found work: searched | t | {"jobs": 0, "checked": [{"batch": "460fd235-66f6-43b3-a837-0f046fd99315", "state": "awaiting_readback", "valid": 0, "invalid": 0, "written":
+8 | another route's job or another field's batch: still rested | t | {"reason": "nothing changed since the last empty search", "rested": true, "checked": [{"batch": "460fd235-66f6-43b3-a837-0f046fd99315", "sta
+passed | total
+8 | 8
