@@ -4467,3 +4467,34 @@ Return response to: SS-Programme-Control and COORD-S1 registered outboxes
 Next action: start immediately, no waiting for next scheduled wake; use existing queues and reservations
 Next confirmed wake: 16 Dec 2026, 13:16:00 AEDT
 Finished: 16/12/2026, 12:41:35 AEDT
+
+
+## PC-NEXT-GAPS-53 — 16 Dec 2026, 13:00 AEDT · delivery priority after AER and CourseLink
+
+Platform Admin asks SS-Programme-Control to keep the [live CourseLink/AER register](https://docs.google.com/spreadsheets/d/17hEBnCJxhSuRtdDPcAGAjbTRhOcMejJqP2yZKSxtaVQ/edit) current and work the next biggest gaps. Register reconciled by UUID: all 53 AER provider rows independently summed from COORD AER53-CURRENT-MANIFEST.csv (blob 01ee51e) and 1,080 unique Link repair IDs from S2-LINK-REBIND-REGISTER.csv (06df248). 11,641 active courses, 5,530 course AER, 6,111 missing, 149 proposed; 100 IN/NP and 40 Global proposed; 182 historical provider-country keys without active replacement, not all confirmed loss. COORD manifest labels 12:55 live but outbox finish 12:48; source timestamp discrepancy, not an independent live DB run. 71 F6 identity candidates tracked separately, 45 additional non-binding keys for existing I26 export; no gain counted. Existing AER and link owners continue without interruption.
+
+### Completion priority — COORD-S1, existing S2-Fee and S2-Calendar
+Historical 14 Dec AU-OVERNIGHT-CLOSE.csv (b8537c8; 53 providers, 12,065 courses) ranks fee 5,834 missing, description 5,782, exact intake 5,653. On the existing THREE-field definition (official link, tuition, exact start) 4,873 complete and 2,761 only one short: 1,528 tuition only (UNSW 442, ECU 149, Bond 131, Torrens 111, CQU 71, Alphacrucis 70), 1,228 exact date only (Melbourne 241, Flinders 154, UWA 130, RMIT 122), 5 link only. Seven-field description-only 671 (VU 71, RMIT 64, Curtin 54, Monash 49). Historical counts only: cohort changed; actual gains not asserted. COORD: reuse current completeness/ID export if available; otherwise include those three exact one-short groups in a single existing read-only export slot. Current scope = same 53 UUIDs, active international course IDs, field-specific evidence, existing proposals/approved and held reason. Avoid 53 separate probes. Existing fee/calendar owners work proven stored evidence first and prioritise current one-short IDs in parallel; correct, exact date not fabricated from month/term. No new queue, cron, paid capture or duplicate work. Report actual admission/consumer visibility and remaining exact keys. Use existing authorisation/gates.
+
+### New independent blocker — F-CDESC existing owner, COORD-S1 and S1-Build
+Signed Admin Course Catalogue current filter AU / RMIT / active / international / no description returned 260. Five exact 83%-complete courses selected, each has official page, stored evidence, CRICOS identity, 2027 annual fee, 1 March 2027 exact start, AER/English and linked scholarships, description Held:
+- 121298D Master of Information Technology, A$47,040
+- 077509A Master of Professional Accounting, A$50,880
+- 093570G Master of Clinical Psychology, A$46,080
+- 077512F Master of Marketing, A$50,880
+- 079596C Bachelor of Social Work (Honours), A$40,320
+One bounded signed Admin reproduction: Fill / refresh course description now > Recheck description preview > Checking each course > “The database took too long to answer and stopped the request.” No queue started, no data mutation, AI or Firecrawl. Failure before eligibility decision; stored metadata is not proof the description is admissible. This is distinct from an unproven reader/validator root cause. UI coverage refresh also timed out; do not conflate. Pilot src/CourseDescriptionOnDemand.jsx (preview mode recheck with course_ids) -> current security.cdesc_on_demand_v1 / cdesc_state_v1 (historical implementation archived 20261110070000_cf247_cdesc_on_demand.sql, per-course prior attempts/flags/L4/provider hidden/absence/identity/machine IDs and day-count; candidate slow steps, not proven). Existing F-CDESC contract COURSE-DESCRIPTION-PRODUCTION-DESIGN.md + 2 Dec description priority burst runbook; existing s1520 reoffer route. COORD check existing shared coverage/preview performance ownership incl #2263 and 12:12 diagnostics; no duplicate build. Assign existing single engineering writer only if actual effective current function/profile proves fix needed. Use the five exact cases once to locate slow stage via existing telemetry and established bounded diagnostic route; repair proven bottleneck preserving quotas, identity, evidence, locks, held outcomes and current route. Do not simply increase timeout, remove guards or create separate queue. If eligible after fix, operate through existing description route with already stored/proven output first; otherwise exact held reason. Verify once on changed head, actual admitted IDs and visible description readback. Continue independent fee/intake work while this is handled. No new release gate or repeated rehearsal. 
+SS-PC maintains the existing sheet and independently verifies actual delivered deltas. COORD report recipient acceptance, owner and exact next milestone; no waiting for unrelated work.
+
+HANDOVER
+Calling chat: Platform Admin
+Responding chat: SS-Programme-Control
+Actual agent / model / effort: ChatGPT / configured model / not exposed
+Next destination: COORD-S1, S1-Build (existing F-CDESC owner), S2-Fee, S2-Calendar
+Receiving agent: existing named sessions
+Recommended model / effort: GPT-6 / high
+Required action: continue AER/Link; reuse current one-short manifest; progress fee/start and existing F-CDESC work, including five exact timeout cases; report admitted IDs, gaps and blockers.
+Return response to: COORD-S1 and SS-Programme-Control via registered outboxes
+Next action: COORD dispatch with current ownership; no duplicate diagnosis
+Next confirmed wake: 16 Dec 2026, 13:16 AEDT
+Finished: 16 Dec 2026, 13:00:00 AEDT
