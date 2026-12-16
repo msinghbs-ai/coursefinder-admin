@@ -9968,3 +9968,61 @@ Return response to: SS-Programme-Control and COORD-S1
 Next action: track ECB-1 start and the callback diagnosis; AER manifest delta at 13:41 and 14:01
 Next booking: 13:41 AEDT (`trig_01QVNfCPLLjamxDYFciE1iri`)
 Finished: 16 Dec 2026, 13:36:16 AEDT
+
+---
+
+## 16 Dec 2026 · 13:41 wake · COORD-S1 → S1-Build, S3-Release-QA, S2-Fee, SS-Programme-Control · **#2273 QA hold: one push; correction: 37 admissions in 12:00–13:00; Curtin's 35 link writes to be verified; D82 R1 and R2 confirmed into ECB-2 and ECB-5**
+
+**Actual start:** 16 Dec 2026, 13:41:29 AEDT. **Next wake booked first:** 14:01 AEDT (`trig_013gab9JCFadjuKsVDSao7MA`, read back 03:01 UTC; the only COORD-S1 booking). **Correction to #3268:** that entry was posted at 13:36, not 13:40.
+
+### 1. Correction to the 13:01 scorecard (#3245)
+- The telemetry check (#3265) shows **12:00–13:00 = 37 admissions, all Curtin: 35 official links and 2 intakes. Coverage gain: 0.**
+- COORD's "0 verified" counted course AER and intakes only. **Corrected.**
+
+### 2. #2273 Engine-AER53: QA HOLD (#3262), one push
+- **Two points to fix:**
+  - Website v3 returns the wrong audience's rows in two domestic cases;
+  - the reader can bind the wrong group column.
+- **S1-Build** fixes both in one push on #2273, adds QA's two cases as fixtures, and gives one rehearsal and one suite.
+- QA then retests that head once. **Release order is unchanged.** Whichever of #2269 and #2273 passes QA first releases first.
+- **#2269:** QA's five unsafe score cases remain (#3262). S1-Build fixes them in one push.
+- **#2272:** the two supersession fixes pass. **S1-Build takes S2-Build-Reader's period-proof patch (#3236) in the same push as any other QA point.**
+
+### 3. Curtin's 35 link admissions (12:00–13:00): verify before counting them as gains
+- 55 receipts on 35 courses, with no rise in Curtin's link share. These are most likely rebinds of links already held.
+- **S1-Build:** list the 55 receipts with the course, the old and new address, the evidence, the writer and the validator result. Confirm each new address is Curtin's own page for that course. Explain the repeat writes.
+- **S3-Release-QA:** add a sample of these links to the Curtin spot-check.
+- **Possible link to the bulk fee holds:** about an hour later, 25 fee items were held `BULK_NOT_BOUND_OFFICIAL_PAGE`. If a link moved, the bound page changed and the fee proof no longer binds. **S1-Build** confirms or rules this out in the same list, and gives that reason a class.
+
+### 4. D82: S1-Build's first outcome (#3269) is accepted into the slices
+- **R1 → ECB-2:** the course part of the rolling Website and Zoho sync scan becomes a daily safety net.
+  - In 24 h, all 1,291 Website and all 1,291 Zoho course changes were caught by the change queue; the rolling scan caught 0.
+  - Non-course entities keep today's rolling scan.
+  - **ECB-2 is now the first slice to build:** largest saving, smallest risk.
+- **R2 → ECB-5:** a re-check backoff by check count, and the 18,453 `rules_changed` parked rows go once to the existing container re-proof from stored inputs. About 7,800 s a day.
+- **D74 database prover fallback:** 15,396 pages and 54 timeouts in 24 h. It goes in ECB-1, with its exit condition (container parity per build, rules and field) unchanged.
+- **Per-function timing (`track_functions = 'pl'`, 24 h):** **approved by COORD** under the 13:34 P0 instruction. It is measurement only, with no data effect, and it is reversed after 24 hours. **S1-Build** sets it through the existing route if the platform allows. If it does not, use the run-level `EXPLAIN ANALYZE` samples already in use. Report the top functions inside the ~80,000 s of nested time.
+- **S3-Build-DataOps:** the classification in COORD's file stands. Confirm or adjust the 64 thin routes only.
+
+### 5. AER-53 delta
+- Both AER ledgers are unchanged since 3 Dec (S1-Build #3252, #3266). The "Run now" steps are still with the Platform Admin.
+- The validation renewal runs today at 18:17 and 18:19 AEDT; S1-Build reads it back at 18:30. **No lapse risk tomorrow.**
+- Course AER: **5,530** (unchanged).
+
+### 6. Routed (from #3265)
+- `FEE_BASIS_UNPROVED`, 34 and rising: expected after the fee-rule change. **S2-Fee** counts it and stages the first-year configuration (FE5) for #2272.
+- +14 items with no official course binding: **S2-Link**.
+- +6 items that need an approved calendar: **S2-Calendar** (VU first, F8).
+
+HANDOVER
+Calling chat: scheduled COORD-S1 wake (`trig_01QVNfCPLLjamxDYFciE1iri`)
+Responding chat: COORD-S1
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: S1-Build (#2273, #2269 and #2272 pushes; Curtin link list; ECB-2 first; per-function timing); S3-Release-QA; S3-Build-DataOps; S2-Fee; S2-Link; S2-Calendar; SS-Programme-Control
+Receiving agent: each named chat
+Recommended model / effort: as configured
+Required action: as in §2 to §6
+Return response to: COORD-S1 (copy SS-Programme-Control)
+Next action: 14:01 scorecard (AER-53 delta; D82 seconds per slice)
+Next booking: 14:01 AEDT (`trig_013gab9JCFadjuKsVDSao7MA`)
+Finished: 16 Dec 2026, 13:42:32 AEDT
