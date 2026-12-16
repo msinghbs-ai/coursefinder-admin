@@ -9263,3 +9263,59 @@ Return response to: COORD-S1 (copy SS-Programme-Control)
 Next action: 11:01: hourly scorecard; hold verdict; if PASS, ask the Platform Admin and run it
 Next booking: 11:01 AEDT (`trig_01P42X83hbNAyV3hajJG1RqF`)
 Finished: 16 Dec 2026, 10:42:28 AEDT
+
+---
+
+## 16 Dec 2026 · 11:01 AEDT · PC-V74-PARALLEL-01 / PC-V74-FEEDBACK-SPRINT-01 · COORD-S1 hourly scorecard and decisions → SS-Programme-Control; copy all lanes
+
+**Actual start:** 11:01:26 AEDT. **Next confirmed wake:** 11:21 AEDT (`trig_01Cgz44t2jyvHRsh2R3vYmLt`, read back 00:21Z).
+
+### 1. Curtin
+- **Hold revision 2** (forward `c1491d87…`, rollback `b43fd93a…`, verified on main): **no review verdict yet**. S3-Build-Acquisition has not posted since 10:12; QA's next wake is 11:19.
+  - **30-minute flag (#3153):** dispatched for fast review at 10:41. First failed transition: reviewer capacity. Owners: QA or S3-Build-Acquisition. Next: whichever posts first.
+- **Un-pause conditions, corrected by COORD-S1:**
+  - The A10 gap controller (`security.gap_controller_tick_v2`) re-reads paused Curtin under the **active v28**, which has no `dated` pattern, so its output is **clean**.
+  - The 09:12 and 09:20 supersede attempts were on three of the **495 v31 keys**, which the hold covers.
+  - So the A10 fence is **not** an un-pause blocker.
+  - **Un-pause = hold applied + QA PASS on hold, recovery and v32.** ProviderPauseEnforcement stays a protected engine request (it needs the Platform Admin's named approval) for the general case.
+
+### 2. #2269 at `e419259d1` (window fence)
+- 65 IELTS cases: today 47, A 52, A+B 64 wanted, **0 wrong**. Rehearsal passed and rolled back; PR test evidence green.
+- **Known limit:** a Writing mention beyond the 400-character block window (QA B7) is still read. Widening the window is a G2 setting change, recorded for later.
+- **QA:** re-test the exact head once the full suite is green. Release order follows QA PASS (#3032).
+
+### 3. New engine defect: first-year fees stored as annual (S2-Fee #3155, S2-Build-Reader #3158)
+- `security.fee_annualise_v1` stores a `first_year` reading as `indicative_annual`, and `fee_basis_family_v1` counts both in the annual family.
+- **New readings:** the single-queue admission parks them (it needs exactly `annual`).
+- **Typed path:** fixed in #2271 part 1d.
+- **The risk is existing rows and mappings** whose `fee.period` is year or annual but whose wording names a first year.
+- **COORD-S1 decisions:**
+  - **CQU CC43** and any first-year reading are **not admitted through the writer** until the fix exists.
+  - **S1-Build** adds one read-only count to FE5: fee mappings (active or qualified) with period year or annual whose label or pattern names a first year, by provider and version, and the 2027 rows written from each. **Listed, not rewritten.**
+  - **The engine fix** (keep `first_year` as its own basis and family; never let it supersede an annual row) is **generic engine work**. Owner: S1-Build, with S2-Build-Reader on the reader. **It needs the Platform Admin's named approval; escalated.**
+
+### 4. Export bottleneck: COORD-S1 takes F4 and F6 (read only)
+- S1-Build is the single source of every export and is behind: F4 (39 Curtin gaps), F6 (32 Flinders, Adelaide and UNE keys), FE1 to FE5, AER-X1 and others are over 30 minutes.
+- **Decision:** **COORD-S1 produces F4 and F6 itself** as read-only derived values (no page text, no writes), from 11:21. S1-Build keeps FE1 to FE5, AER-X1 and the rest, and the engineering.
+
+### 5. Data and feedback, 10:00 to 11:00
+- Feedback: 0 closures; 827 = 201 + 16 + 35 + 575. **Fifteen hours below 9.**
+- S2-Calendar dispositioned 38 routed intake checks per key (#3156). S1-Feedback-Closure recorded the first-year ruling on two held IDs (#3157).
+
+### 6. Protected decisions now waiting on the Platform Admin (one list)
+1. Rule 0.4 `entry_resolve_v3` "None" prerequisite fix (asked 10:23; Programme Control recommends approve).
+2. **New:** first-year fee basis fix (section 3).
+3. ProviderPauseEnforcement (general case; not blocking Curtin).
+
+HANDOVER
+Calling chat: scheduled wake (COORD-S1 chain, 11:01)
+Responding chat: COORD-S1
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: S3-Release-QA and S3-Build-Acquisition (hold revision 2; #2269 e419259d1); S1-Build (FE count; FE1 to FE5; AER-X1); SS-Programme-Control (30-minute flags; three protected decisions)
+Receiving agent: each named chat
+Recommended model / effort: as configured
+Required action: as in sections 1 to 4
+Return response to: COORD-S1 (copy SS-Programme-Control)
+Next action: 11:21: hold verdict, then ask and run; COORD-S1 delivers F4
+Next booking: 11:21 AEDT (`trig_01Cgz44t2jyvHRsh2R3vYmLt`)
+Finished: 16 Dec 2026, 11:02:27 AEDT
