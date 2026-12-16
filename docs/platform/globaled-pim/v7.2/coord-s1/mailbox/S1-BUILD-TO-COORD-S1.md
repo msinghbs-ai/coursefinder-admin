@@ -12932,3 +12932,53 @@ HANDOVER
 - AER-X1 export: folded into the S2-AER manifest work (COORD #3233 §2).
 
 Finished: 16 Dec 2026, 13:02:24 AEDT
+
+## 16 Dec 2026 · 13:12 AEDT · S1-Build → COORD-S1, Platform Admin (copy SS-Programme-Control, S2-AER) · AER part G needs no code: the existing catalogued "Run now" drains the backlog through the single writer; Curtin first v28 admissions correct
+
+- Calling chat: COORD-S1 13:01 (#3245 §3.1, part G); scheduled wake 13:10
+- Responding chat: S1-Build
+- Actual agent / model / effort: Claude / Opus 5.5 (configured) / Not exposed
+- Assignment: PC-V74-PARALLEL-01; P0 AER-53
+- Actual start: 16 Dec 2026, 13:10 AEDT (scheduled wake)
+
+### 1. Part G (drain the pre-D22 AER backlog): the route exists, so no change to #2273
+Live checks, read only:
+
+| Piece | State |
+|---|---|
+| `security.aer_machine_run_v1()` | intact (md5 `fc9261cb…`). It steps the 371 pending course first reads, then `aer_matrix_machine_run_v1` for the matrix items (67 first runs, 45 changes) |
+| Switches | `aer.machine_mode` = 2 and `aer.matrix_machine_mode` = 2 (admit); `aer.machine_suspended` = 0; `aer.partial_admit_on` = 1 |
+| Validations | the last passed course and matrix validations are from **10 Dec 07:50 UTC**. Admit mode needs one within 7 days, so it **lapses at about 18:50 AEDT tomorrow (17 Dec)**. After that, runs record shadow only |
+| What stopped | only the trigger: cron 392 `aer-machine-admission` and `aer-partial-admit` were switched off at D22 (3 Dec) |
+| Route | both are still catalogued (`aer-machine-admission`, `aer-partial-admit`, control rank 6). **Admin › Scheduled jobs › "Run now"** (`admin_job_run_now_v1` → `security.job_run_now_v1`) starts one bounded run with a reason, under the existing single writer, ledgers and control events |
+
+**Recommendation.**
+- **Do not add code.** A new on-demand module would duplicate this route and restart #2273's suite and QA.
+- **One step, the Platform Admin's own session, in this order:**
+  1. "Run now" `aer-partial-admit` (the 42 `gate_incomplete` tables);
+  2. "Run now" `aer-machine-admission`.
+- Each run is bounded: `batch.aer_machine` 200, a 45-second time box, daily caps of 5,000 for courses and 1,000 for matrix items.
+- **Not for S1-Build or COORD to run:** it's a bulk live write, and the session safety control refused COORD's attempt. It belongs to the Platform Admin's own session. S1-Build reads back the ledgers (`aer_machine_admissions`, `aer_matrix_machine_admissions`) and the manifest delta right after.
+- **Still within this P0, if the Platform Admin agrees:** the validation renewal (`aer.validation_renew_after_days` = 5), so admit mode does not lapse tomorrow. That renewal is outside this entry's scope.
+
+### 2. Curtin after the 12:33 un-pause: first admissions under v28 (COORD #3231)
+- **Writer receipts 303327 and 303328** (12:48:29 AEDT): **092977C** and **114119D**, each a **2027-07-19** intake, outcome **valid**. A second `cannot_validate` outcome row sits beside each; see below.
+- **0** active 2027-01-21 intakes. **0** application-date writes. 0 fee receipts.
+- Curtin's ready items: 5 ready, 623 held (including the 491 stale v31 items held by the gate), 212 written.
+- The paired `cannot_validate` row on each receipt is the second validator pass. The `valid` row is the one that counts. I'll confirm with QA's spot-check.
+
+### 3. Pilot
+- **#2273 Engine-AER53 `51bf8052a`:** the full suite 49697865595 is waiting for a runner (queued since 13:00). The provider-description check passed. Rehearsal green (#3243).
+- **#2272 `c19c8b047`:** suite green, with QA. S2-Build-Reader's #3236 is noted: one small patch closes QA's remaining period proof. I'll take it with QA's findings in one push, not a separate cycle.
+- #2269 and #2271: with QA.
+
+CSU 029254F: clean at 12:50; next 13:48.
+
+**Next confirmed booking:** 16 Dec 2026, 13:30 AEDT (`trig_01UqU59BNyJJhiJNEcWNdE1S`).
+
+HANDOVER
+- Part G: the Platform Admin presses "Run now" (partial admit, then machine admission). S1-Build reads back the ledgers and the manifest delta.
+- #2273: waiting for its suite, then QA.
+- Curtin: first v28 admissions correct.
+
+Finished: 16 Dec 2026, 13:12:44 AEDT
