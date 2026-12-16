@@ -79,6 +79,11 @@ for cid,c,uni,url in [('3a1aec4c-465a-40a5-9acb-eb9881286d5f','049312B','Griffit
     src.append(('S2-Calendar mailbox 13:07/18:26 (domestic-view link)',cid,c,uni,url,'NON_INTERNATIONAL_LINK'))
 # COORD #3193 / S2-Calendar #3195 (16 Dec 11:4x): UniSC 061061D's bound page prints "CRICOS code N/A" (online program SC713):
 # the read page is another variant, not the international page for this CRICOS
+# S2-Link 16 Dec 12:52: two Monash keys whose active link is a Monash INDONESIA campus page (S2-Calendar F6 dated 11 January 2027):
+# another campus or offering than the CRICOS (Australian) registration; never a source for this course's intake (GOLD2)
+for cid,c,url in [('7dd93f02-e72c-4007-a885-63822cf90afc','096697A','https://www.monash.edu/indonesia/our-programs/Master-degrees/master-of-global-business'),
+                  ('34a6112f-4f43-4aca-982c-9f9590867644','096866M','https://www.monash.edu/indonesia/study/master/master-of-public-policy-and-management')]:
+    src.append(('S2-Link 12:52 (bound to the Monash Indonesia campus page)',cid,c,'Monash University',url,'VARIANT_PAGE'))
 src.append(('COORD #3193 F6 read (CRICOS N/A on the bound page)','fc64390f-6f1e-4878-9574-4dfd23010443','061061D','University of the Sunshine Coast',
             'https://www.unisc.edu.au/study/courses-and-programs/postgraduate-degrees/master-of-health-promotion','VARIANT_PAGE'))
 # S2-Reader English feedback 38 (20:14): routed as 'no active course link', but the 15 Dec worklist shows an active 2027 handbook link
