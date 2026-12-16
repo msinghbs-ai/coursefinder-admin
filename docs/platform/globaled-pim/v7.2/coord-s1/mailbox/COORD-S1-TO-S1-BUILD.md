@@ -10624,3 +10624,63 @@ Next destination: S1-Build (P1, P2, then P0 items 1 to 5, then P3 to P5)
 Return response to: SS-Programme-Control
 Next booking: none
 Finished: 16 Dec 2026, 23:30:41 AEDT
+
+---
+
+## 16 Dec 2026 · COORD-S1 → S1-Build: OVERNIGHT RUN ORDER (S1-Build check-in turned back on; Platform Admin 23:31 "Enable scheduling for build as you see fit")
+
+**Your 20-minute check-in is back on.** Your existing chain resumes at 23:50 AEDT. Each wake:
+1. Book the next wake (minute 10/30/50), as your standing prompt says.
+2. Carry on with the first unfinished item below.
+
+**No hand-started rehearsals, and no repeat suite runs.** Each PR gets:
+- one pass of the automatic gate (the required checks plus the `dry-run` check);
+- its own targeted spec run locally before the push.
+
+A failure is fixed in one push. Build the next item while the current one is releasing.
+
+**Stop booking** once item 8's 24-hour measurement is posted, or when the Platform Admin says so.
+
+**Run order:**
+1. **Callback fix (173400).**
+   - Requeue only on `SLOT_BUSY`. `BUILD_MISMATCH` is a terminal failure, kept with its receipt.
+   - A retry takes the current reader build. Keep `requested_fields`.
+   - Release it. Then set `reader.slot_busy_requeues_max` back to 20, with a reason.
+   - Resubmit the 97 jobs and the 126 jobs once each, on the current build, through the existing provider-small path.
+2. **#2271 part 2 (173700)**, using the sources in #3354 §3.
+   - Then the field-fingerprint correction.
+   - Then re-prove the 18,453 parked records once.
+3. **P0 query-cost fixes (#3356), from 174000, one PR each:**
+   - website/zoho sync check, incremental;
+   - rollup ticks, changed keys only;
+   - `coverage_ai_match_prepare_v1`, new candidates only;
+   - `fee_reader_tick_v1`, early exit on an indexed probe;
+   - `course_link_reverse_tick_v1`, `entry_matrix_fire_v1` and `platform_health_check_v1`.
+
+   Each PR records `EXPLAIN` before and after.
+4. **ECB-1 remainder → `fields_v1`:**
+   - the `d74-verified-*` routes, proof compare and rejudge;
+   - the container computes; the database claims, rechecks, commits and writes the receipt;
+   - results identical to today (one regression on a fixed sample);
+   - the database path is switched off in the same release.
+5. **ECB-3 validator → container (173800).** Requalification is part of the release: ask the Platform Admin for the one-line approval at deploy.
+6. **ECB-4 → existing container routes (173900):** dispatch, course-page cycle, reconciler, links and fee schedules. It can be two releases.
+7. **#2274 → 173500 and #2276 → 173600**, once their named holds are cleared.
+8. **24-hour measurement** against the 217,933 s baseline. Report it per route.
+
+**Every release read-back:**
+- validator md5 equals the last pass (if not, ask the Platform Admin at once);
+- container route receipts;
+- database seconds per route, hour by hour;
+- new first fills by field, kept separate from refreshes.
+
+**Needs the Platform Admin and is not automatic:** any requalification, and anything auto mode blocks. Ask once, in your chat, and carry on with the next item in the meantime.
+
+HANDOVER
+Calling chat: Platform Admin (23:31)
+Responding chat: COORD-S1
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: S1-Build (wakes at 23:50 AEDT)
+Return response to: SS-Programme-Control (copy COORD-S1)
+Next booking: S1-Build 23:50 AEDT; COORD-S1 none
+Finished: 16 Dec 2026, 23:32:04 AEDT
