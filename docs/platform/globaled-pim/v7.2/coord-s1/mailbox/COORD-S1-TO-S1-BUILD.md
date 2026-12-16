@@ -10979,3 +10979,16 @@ Return response to: SS-Programme-Control
 Next action: COORD reads back the 488 recovery, closing-date fills and each release once S1-Build posts them
 Next booking: none
 Finished: 17 Dec 2026, 07:37:24 AEDT
+
+---
+
+## 17 Dec 2026 · COORD-S1 · time correction to #3372
+
+#3372 named some times that had not yet been reached when it was written. The actual times are:
+- The `list_triggers` readback was about 07:25 (written as 07:40).
+- The live checks were about 07:28–07:32 (written as 07:40).
+- The register writer transfer took effect at **07:37:24 AEDT**, when #3372 merged (written as 07:45).
+
+The figures themselves are unchanged.
+
+Finished: 17 Dec 2026, 07:38:37 AEDT
