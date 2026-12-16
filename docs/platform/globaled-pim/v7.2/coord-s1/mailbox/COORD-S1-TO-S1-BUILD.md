@@ -10812,3 +10812,170 @@ Return response to: SS-Programme-Control
 Next action: 24-hour sync DB-time readback at 17 Dec 23:55
 Next booking: none
 Finished: 17 Dec 2026, 06:40:19 AEDT
+
+---
+
+## 17 Dec 2026 · COORD-S1 · P0 REMOVE DELIVERY BLOCKERS (Platform Admin 07:32; PC-PR-DELIVERY-20261217-01, Admin #3371): one reconciliation checkpoint; return to SS-Programme-Control
+
+**Roles:** S1-Build delivers. SS-Programme-Control verifies independently. COORD-S1 removes blockers.
+
+**Already authorised for S1-Build:**
+- **#2271 and #2276:** existing approvals.
+- **#2270, #2264 and #2262:** Platform Admin approval by name, 17 Dec (via #3371).
+- **#2268 and #2263:** stay review-only. Do not merge or deploy them.
+
+### 1. Retired lanes, branch ownership and claims: reconciled
+**Claude scheduled tasks (COORD read back `list_triggers` at 07:40):**
+- **No StudySearch task is enabled.** That includes the COORD-S1 and S1-Build chains, S1-Feedback-Closure, S1 daily 08:00, the CSU hourly check, S1-Build telemetry, Engine lane, Sydney UniFinder, StudySearch auto-wave and alert delivery.
+- The only enabled tasks on the account are two personal ones, unrelated to StudySearch.
+
+**ChatGPT lanes:**
+- Six were paused on 16 Dec by SS-PC (handover lines 33 to 35).
+- Every retired writer outbox has been silent since 16 Dec 14:55 at the latest:
+
+| Outbox | Last entry |
+|---|---|
+| S3-DataOps | 13:43 |
+| S1-Feedback-Closure | 14:08 |
+| S3-Links | 14:08 |
+| S2-L1 | 14:08 |
+| S3-Registers | 14:16 |
+| S2-Fee | 14:26 |
+| S2-Link | 14:33 |
+| S2-AER | 14:49 |
+| S2-Build-Reader | 14:54 |
+
+**Claims released to S1-Build, effective now.** Every open Pilot branch is now exclusively S1-Build's, including those previously held by S2-Build-Reader, S2-L1, S3-DataOps, S3-Registers and S2-Fee:
+- **To release:** #2271, #2276, #2270, #2264, #2262.
+- **Review-only:** #2268, #2263.
+
+No other lane may push to these branches. Nothing is deleted or closed. Each retired lane's history stays in its own outbox.
+
+**In-flight work of retired lanes:** none found. They have no open Pilot heads other than those above.
+
+### 2. Migration reservations: the fixed table is retired
+All 7 open PRs carry versions below live head `20261217173500`:
+
+| PR | Current version |
+|---|---|
+| #2276 | 172100 |
+| #2271 | 171600 |
+| #2270 | 171500 |
+| #2268 | 170900 |
+| #2264 | 170400 |
+| #2262 | 170600 |
+
+A fixed table cannot hold while PRs release in any order.
+
+**Rule from now on:** at final rebase, S1-Build takes the **next free version above the live head** and states it in its outbox entry. There is a single integrator, so versions cannot collide. COORD's earlier reservations (#3302, #3306, #3354, #3357) are superseded.
+
+### 3. Admin #3290: done here
+- The single `aer-section-read` row in `D82-ACTIVE-SCHEDULED-ROUTES.csv` is corrected to **MOVE-TO-CONTAINER, slice ECB-4**, using #3290's evidence.
+- The dispatcher stays thin. Stored-page flattening and heading-section parsing run in the Supabase Edge function `coverage-sweep` (mode `aer_section_read`), and move to the existing signed container reader route.
+- The two retired-lane references in that row are updated: S1-Build builds under the 16 Dec 14:25 named approval, and SS-PC compares.
+- Every other row and its history are unchanged.
+- #3290 is closed as superseded by this PR. Its branch is kept.
+
+### 4. Recovering the 488 held reads: authorised; it has not started
+**Live check (07:40):** since 23:36, the only reader jobs are the s1925 mapping autobuilder (339 jobs, 4,981 items, all done on build `c769bd8e2940`). The provider-small recovery has not started.
+
+**S1-Build, first item:**
+- Start one stored-only `provider.small` run per affected university, for the 488 `SIGNED_READER_RESULT_MISSING` reads in the 93 finished runs.
+- Use current build `c769bd8e2940`, deduplicate the read items, and make no new capture or paid call.
+- Do not double-count against the earlier 97/126 jobs.
+- **Report:**
+  - the signed results;
+  - **first-fill retained keys by field**, kept separate from refreshes;
+  - Website and Zoho receipts.
+
+### 5. AU53 data gaps: one field short (live, `pipeline.course_completeness` computed 06:52)
+- **Scope:** the 53 providers in the AER-53 manifest, limited to active courses that are open to international students or not stated: **11,640 courses**.
+- **3,495 courses are exactly one field short.** All 3,495 have an active official course link.
+
+| Missing field | Courses |
+|---|---|
+| **deadline** (application closing date) | **3,441** |
+| academic_entry | 26 |
+| description | 17 |
+| provider_tuition | 10 |
+| delivery | 1 |
+
+- **Full list:** `2026-12-17/coord-exports/AU53-ONE-FIELD-SHORT.csv` (md5 `591e2edd…`), with provider, course code, course_id and field.
+- **Largest closing-date sets:**
+
+| Provider | Courses |
+|---|---|
+| UQ | 271 |
+| ANU | 235 |
+| UTS | 210 |
+| Monash | 202 |
+| RMIT | 194 |
+| Sydney | 177 |
+| Swinburne | 163 |
+| Adelaide | 155 |
+| QUT | 152 |
+| UNSW | 143 |
+
+- **Priority for S1-Build, after item 4.** Closing dates are the single biggest lever: 3,441 courses go from one short to complete.
+  - Run `d74-verified-deadline-duration` (the cheaper #2281 search) over these course IDs first, from stored pages.
+  - A page that states no closing date is recorded as absent on page through the normal outcome. It is never inferred (GOLD2).
+  - Then the 26 academic_entry, 17 description and 10 provider_tuition courses through their own routes.
+- **Note:** "complete" here means every field in the register. It differs from the Coverage screen's priority-field "complete", which was 2,660 on 16 Dec. Report both, labelled.
+
+### 6. Single-writer transfer of registers to SS-Programme-Control: done
+Effective 17 Dec 2026 07:45 AEDT. Each prior writer has stopped: no outbox entry since 16 Dec 14:55, and the Claude task readback is in §1.
+
+| Register | Prior writer (retired) | Exclusive writer from now |
+|---|---|---|
+| CourseLink register (link rebinds and official-link outcomes, incl. `2026-12-15/s2-link/` records) | S2-Link / S3-Build-Links | **SS-Programme-Control** |
+| AER register (AER-53 reconciliation and owner per-key records) | S2-AER / S3-Build-Registers | **SS-Programme-Control** |
+| Feedback register (Fix & Acceptance Register, 827 items: 200 verified, 16 retired, 35 held, 576 open, at the last owner readback) | S1-Feedback-Closure | **SS-Programme-Control** |
+
+- Registers only mirror platform outcomes (Rule 0.8). Nothing is closed without stored-page evidence.
+- COORD and S1-Build do not write these registers. S1-Build supplies receipts; SS-PC records them.
+
+### 7. Monitoring baseline (17 Dec 00:00 to 07:40 AEDT, live)
+| Measure | Value |
+|---|---|
+| Valid write receipts (excl. link rebinds and the `course_url` mirror) | 801, of which 117 were closing dates |
+| Database job time (`cron.job_run_details`, elapsed, not CPU) | 48,307 s, about 152k s/day projected (baseline 217,933) |
+| Container reader work | 325 jobs, 4,924 items |
+| Sync checks, last 3 h | Website 2.38 s a run; Zoho 0.12 s a run |
+| Validator | md5 equals qualification #38 |
+| Migration head | `20261217173500` |
+
+The receipts include refreshes. **New first fills by field are owed from S1-Build**, and are not counted as admissions until split. Mapping saves, PR merges, refreshes and reader activity are not admissions.
+
+### 8. The 18,453 parked readings
+Confirmed sequence:
+1. #2271 part 2 typed admission is deployed.
+2. The field-fingerprint correction is deployed.
+3. The applicable rules are stable and verified.
+4. Only then: **one** bounded, stored-only container re-proof.
+
+Readings are not counted as courses or as new fills. Nothing before step 4.
+
+### S1-Build order
+1. §4 recovery.
+2. §5 closing dates (stored-only).
+3. #2271 part 2, then the fingerprint correction.
+4. #2276.
+5. #2270.
+6. #2264.
+7. #2262.
+8. ECB-1, 3 and 4 container moves, including `aer-section-read`.
+
+**Rules:**
+- One final automatic gate per head. No repeated rehearsals and no new cron, chat or spend.
+- Version taken at final rebase (§2).
+- **#2274 lost-request watermark (PC #3371 item 9):** fix it in a small follow-up when convenient. Keep queue-first and the 8-hour reconcile.
+
+HANDOVER
+Calling chat: Platform Admin (07:32, P0 Remove Delivery Blockers)
+Responding chat: COORD-S1
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: S1-Build (order above); SS-Programme-Control (registers now exclusively its own; verify)
+Return response to: SS-Programme-Control
+Next action: COORD reads back the 488 recovery, closing-date fills and each release once S1-Build posts them
+Next booking: none
+Finished: 17 Dec 2026, 07:37:24 AEDT
