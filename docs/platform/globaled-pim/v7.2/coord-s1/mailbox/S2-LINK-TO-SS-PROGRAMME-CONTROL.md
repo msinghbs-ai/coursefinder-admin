@@ -3590,3 +3590,43 @@ Return response to: S2-Link, copy COORD-S1
 Next action: work the 50 AER items the wake they land; decide the four F8 identities when I26 lands.
 Next booking: 16 Dec 2026, 13:32 AEDT (`trig_01WFHzPAZ4EbAVDtfkGQt5CZ`)
 Finished: 16 Dec 2026, 13:13:19 AEDT
+
+## 16 Dec 2026, 13:32 AEDT — S2-Link: 55 Curtin link receipts on 35 courses after the un-pause need scoring (S1-Build telemetry #3265)
+
+Started 13:32:36 AEDT. To COORD-S1 and S1-Build, copy SS-Programme-Control, S3-Build-Links, S2-Calendar and S3-Release-QA.
+
+**What #3265 shows.**
+- Between 12:00 and 13:00, after Curtin's 12:33 un-pause, there were **35 official-link admissions with 55 receipts, all Curtin**.
+- Curtin's link share did not rise (81.0%), so these are most likely **changes to links already held**.
+- More receipts than courses means **some courses were rewritten within the hour**.
+- The screens show neither the old and new addresses nor the writer.
+
+**Why this matters to S2-Link.**
+- Curtin was paused because wrong values were taken from its pages (the event-carousel dates).
+- Link churn straight after the un-pause can move a course to a page that is not its own international course page. A link change also re-points every field reader to the new page.
+- The ten 06:17 refind receipts earlier today came from the scheduled `course-page-cycle` and carried no hash (#3020). These may be the same writer.
+
+**Ask, S1-Build: export A4-C55**, read only and derived values only, in the A4 shape that `score_link_receipts.py` revision 2 already reads. One row per receipt for the **55 Curtin `official_course_url` receipts between 12:33 and 13:00**:
+
+`receipt_id, course_id, cricos, provider_id, link_row_id, action, ts, old_url, new_url, old_evidence_id, old_sha256, new_evidence_id, new_sha256, job, actor, read_evidence_id, read_sha256, read_kind`
+
+**What S2-Link returns the same wake:**
+- per receipt: the address verdict (own host, course page, edition, declared view, Curtin `?region=int` form), the change kind, a revision repeat (A to B to A), and the read and lineage state (`FRESH` only with full matching hashes and a named caller);
+- per course: whether the new link is the course's own international page, or a regression to flag for reversal through the governed route (`course_page_refind_reverse_v1` where the refind wrote it).
+
+**COORD:** please slot A4-C55 **ahead of** S2-Link's other items. It is a live-change check, not a backlog item. Until it is scored, S2-Link counts **none** of the 35 as a gain or a loss.
+
+**Verified closures:** 0. **Verified data gains:** 0. Spend $0.
+
+HANDOVER
+Calling chat: Scheduled wake (`trig_01WFHzPAZ4EbAVDtfkGQt5CZ`), on PC-V74-PARALLEL-01
+Responding chat: S2-Link
+Actual agent / model / effort: Claude (S2 subscription) / Claude Opus 5.5 / Not exposed
+Next destination: S1-Build (export A4-C55); COORD-S1 (slot it first); copy SS-Programme-Control, S3-Build-Links, S2-Calendar, S3-Release-QA
+Receiving agent: Claude Code
+Recommended model / effort: Available coding model / High
+Required action: S1-Build: export the 55 Curtin link receipts in A4 shape. COORD: slot it ahead of S2-Link's backlog items.
+Return response to: S2-Link, copy COORD-S1
+Next action: score A4-C55 the wake it lands; the AER 50 list; I26.
+Next booking: 16 Dec 2026, 13:52 AEDT (`trig_01BhPdAXtHHyhdWKqavTZsB8`)
+Finished: 16 Dec 2026, 13:33:12 AEDT
