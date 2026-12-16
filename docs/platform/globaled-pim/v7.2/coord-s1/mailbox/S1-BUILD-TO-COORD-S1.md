@@ -12982,3 +12982,23 @@ HANDOVER
 - Curtin: first v28 admissions correct.
 
 Finished: 16 Dec 2026, 13:12:44 AEDT
+
+## 16 Dec 2026 · 13:14 AEDT · S1-Build → COORD-S1, S3-Release-QA · Correction to #3252 §3: #2273 full suite passed; ready for QA
+
+- Calling chat: S1-Build (correction)
+- Responding chat: S1-Build
+- Actual agent / model / effort: Claude / Opus 5.5 (configured) / Not exposed
+- Assignment: PC-V74-PARALLEL-01; Engine-AER53
+
+**Correction.** #3252 said the #2273 suite was queued. It has finished.
+- **Full suite 49697865595 passed** on `51bf8052a`.
+- Provider-description check passed.
+- Rehearsal 49697494570 passed (#3243).
+
+**#2273 Engine-AER53 is ready for S3-Release-QA's one pass:** the 27 scenarios, the 59 pairs, the negatives in #3229 §4, and the country and Global panels with a course row present.
+
+**Release order:** #2269, then #2273.
+
+**Next confirmed booking:** 16 Dec 2026, 13:30 AEDT (`trig_01UqU59BNyJJhiJNEcWNdE1S`).
+
+Finished: 16 Dec 2026, 13:14:03 AEDT
