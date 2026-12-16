@@ -1,0 +1,46 @@
+diff --git a/supabase/functions/ondemand-reader-callback/index.ts b/supabase/functions/ondemand-reader-callback/index.ts
+index 4a1580b6e..9eebd75d6 100644
+--- a/supabase/functions/ondemand-reader-callback/index.ts
++++ b/supabase/functions/ondemand-reader-callback/index.ts
+@@ -54,6 +54,16 @@ export function withClaim(results: unknown[], claim: unknown): unknown[] {
+     return c ? { ...rest, claim: c } : rest;
+   });
+ }
++// ECB-1 (a): the gateway reports a job finished before it marks its own slot free, so the next job can arrive while the slot still says SLOT_BUSY.
++// That is "try again", not a failure: the same job is offered again after a short wait. Every other answer is returned as it came.
++export async function offerJob(post: () => Promise<Response>, waits: number[], sleep = (ms: number) => new Promise((r) => setTimeout(r, ms))): Promise<{ ok: boolean; status: number; error: string | null; offers: number }> {
++  for (let n = 0; ; n++) {
++    const r = await post(), a: any = await r.json().catch(() => null), error = r.ok ? null : String(a?.error || "").slice(0, 60) || null;
++    if (r.ok || r.status !== 409 || error !== "SLOT_BUSY" || n >= waits.length) return { ok: r.ok, status: r.status, error, offers: n + 1 };
++    await sleep(waits[n]);
++  }
++}
++const BUSY_WAITS_MS = [2000, 4000, 6000];  // fixed: covers the gateway's own 5 s retry of a lost finish answer; then the dispatch queue waits instead
+ export function safeEqual(a: string, b: string) {
+   if (a.length !== b.length) return false;
+   let d = 0; for (let i = 0; i < a.length; i++) d |= a.charCodeAt(i) ^ b.charCodeAt(i);
+@@ -163,12 +173,19 @@ Deno.serve(async (req) => {
+         claim: claimOf(g.claim), items: signed });  // s1618 (C43): the job's claim, sent back with every callback
+       const base = Deno.env.get("READER_BURST_URL") || "", key = Deno.env.get("READER_BURST_SIGNING_KEY") || "";
+       if (!base || !key) return j({ ok: false, error: "NOT_CONFIGURED" }, 503);
+-      const ts = Math.floor(Date.now() / 1000), bodySha = hex(await crypto.subtle.digest("SHA-256", new TextEncoder().encode(manifest)));
+-      const sig = await hmac(key, ["POST", "/jobs", g.job_id, String(ts), g.slot, bodySha].join("\n"));
+-      const r = await fetch(base.replace(/\/$/, "") + "/jobs", { method: "POST", body: manifest, headers: { "content-type": "application/json", "x-ss-request-id": g.job_id,
+-        "x-ss-ts": String(ts), "x-ss-slot": g.slot, "x-ss-body-sha256": bodySha, "x-ss-signature": sig } });
++      const bodySha = hex(await crypto.subtle.digest("SHA-256", new TextEncoder().encode(manifest)));
++      const r = await offerJob(async () => {  // signed again for each offer: the signature carries its time
++        const ts = Math.floor(Date.now() / 1000);
++        const sig = await hmac(key, ["POST", "/jobs", g.job_id, String(ts), g.slot, bodySha].join("\n"));
++        return await fetch(base.replace(/\/$/, "") + "/jobs", { method: "POST", body: manifest, headers: { "content-type": "application/json", "x-ss-request-id": g.job_id,
++          "x-ss-ts": String(ts), "x-ss-slot": g.slot, "x-ss-body-sha256": bodySha, "x-ss-signature": sig } });
++      }, BUSY_WAITS_MS);
++      if (!r.ok && r.status === 409 && r.error === "SLOT_BUSY") {  // still busy: the job keeps its slot and goes back to the dispatch queue
++        const { data: w } = await c.rpc("svc_reader_job_wait_v1", { p_job: g.job_id, p_error: r.error });
++        if (w?.ok === true) return j({ ok: false, job_id: g.job_id, slot: g.slot, gateway: r.status, waiting: true, offers: r.offers, workerVersion: VERSION }, 200);
++      }
+       if (!r.ok) await c.rpc("svc_reader_job_finish_v1", { p_job: g.job_id, p_ok: false, p_wall_ms: 0, p_physical_stopped: true });
+-      return j({ ok: r.ok, job_id: g.job_id, slot: g.slot, items: signed.length, unsigned: unsigned.length, gateway: r.status, workerVersion: VERSION }, r.ok ? 202 : 502);
++      return j({ ok: r.ok, job_id: g.job_id, slot: g.slot, items: signed.length, unsigned: unsigned.length, gateway: r.status, ...(r.error ? { error: r.error } : {}), offers: r.offers, workerVersion: VERSION }, r.ok ? 202 : 502);
+     }
+     // a callback from the container's Durable Object
+     const job = req.headers.get("x-ss-job") || "", ts = Number(req.headers.get("x-ss-ts") || 0);
