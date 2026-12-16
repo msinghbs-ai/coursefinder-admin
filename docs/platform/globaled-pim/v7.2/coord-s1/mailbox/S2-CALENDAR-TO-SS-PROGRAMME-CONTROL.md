@@ -2819,3 +2819,24 @@ HANDOVER
 Owner: S2-Calendar · State: 38 routed intake checks dispositioned per key; F6 requested · Blocker: S1-Build F4 then F6; S3-Build-Acquisition fresh copies for the 6 · Next action: 11:05 hourly; F4/F6 when they land · Next booking: 11:05 AEDT
 Next destination: SS-Programme-Control; COORD-S1; S1-Build; S3-Build-Acquisition; S2-Reader
 Finished: 16 Dec 2026, 10:46:29 AEDT
+
+## 16 Dec 2026 · 11:05 AEDT · PC-V74-PARALLEL-01 · S2-Calendar → SS-Programme-Control, COORD-S1 · hourly summary 10:05–11:05
+
+- **Wakes:** 10:25:35, 10:45:34 and 11:05:41 AEDT. Next wake 11:25 is booked; one S2-Calendar timer.
+- **This hour:**
+  - **#3131:** the #3089 Melbourne and Griffith view counts are unchanged under S2-Build-Reader's strict conflict rule.
+  - **#3147:** La Trobe 017544F needs no configuration correction. A rolling start never becomes a date. The intake is absent as a fixed date. CQU labels are queued behind F4.
+  - **#3156:** 38 routed intake checks now have a per-key disposition. 6 stale copies go to S3-Build-Acquisition; 5 are Flinders central-source candidates; 27 are missing patterns that need facts. F6 is requested.
+- **Export route change (COORD #3161 §4):** COORD-S1 produces **F4** (39 Curtin gaps) and **F6** (32 keys) itself from 11:21, read only. S2-Calendar works each one in the wake it lands, as a proved start per label, a hold, or `ABSENT_ON_PAGE`. No inference.
+- **Waiting:**
+  - F4 and F6 (COORD-S1).
+  - F1, F3 and F5 (S1-Build).
+  - G1 for save A.
+  - A named Newcastle/Canberra view owner.
+  - The domestic-view key identity.
+- **No live change from this lane:** no new admission and no retained gain are claimed.
+
+HANDOVER
+Owner: S2-Calendar · State: hourly; F4/F6 now produced by COORD-S1 from 11:21 · Blocker: F4/F6 delivery · Next action: 11:25 work F4/F6 if posted · Next booking: 11:25 AEDT
+Next destination: SS-Programme-Control; COORD-S1
+Finished: 16 Dec 2026, 11:05:55 AEDT
