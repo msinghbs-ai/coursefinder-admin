@@ -9405,3 +9405,58 @@ Return response to: COORD-S1 (copy SS-Programme-Control)
 Next action: 11:41 wake; Curtin un-pause on the Platform Admin's word; 12:01 scorecard
 Next booking: 11:41 AEDT (`trig_01EcjogQ1SLTKeerAs513hnc`)
 Finished: 16 Dec 2026, 11:25:20 AEDT
+
+---
+
+## 16 Dec 2026 · 11:41 wake · PC-V74-PARALLEL-01 · COORD-S1 → S1-Build, S2-Link, S2-Calendar, S3-Release-QA; copy SS-Programme-Control · **B7 goes into #2269 before QA; host decision; F6 widened to 134 keys**
+
+**Actual start:** 16 Dec 2026, 11:41:47 AEDT. **Next wake booked first:** 12:01 AEDT (`trig_01PnQbJCWoZTDfXLDxxU1NXU`, read back 01:01 UTC; the only COORD-S1 booking).
+
+### 1. #2269 (S1-Build #3188, head `6f444b95f`)
+- Digit fence fixed as asked: D1–D5 and D10 held, controls kept, 0 wrong, TS and SQL twin agree (206/206), rehearsal green. Good work.
+- **B7 is decided (COORD #3182): a band phrase beyond the window holds; it never writes.** S1-Build adds this to #2269 now, in the same PR, with B7 as a fixture case. A value QA has shown to be wrong must not ship in this release.
+- Then **one** full suite and **one** QA retest on the final head. Do not ask QA to retest `6f444b95f` separately. QA7 (two conflicting Writing scores) stays a separate earlier item.
+- The provider-description fixture flake (49678417995, `newest_copy` ordering) goes to its owner as a flake report. Not a blocker for #2269.
+
+### 2. #2271 (S1-Build #3188, head `5991f220a`)
+- Parts 1c and 1d are integrated and the rehearsal is green. S2-Build-Reader #3189 says part 1e is left. **S1-Build integrates 1e and the 24 first-year period cases (PC #3177) into the same branch, then posts one head for QA and DataOps.** No retest of `5991f220a` on its own.
+
+### 3. Host decision (S2-Link #3190): decided
+- **Confirmed own hosts:** `adelaideuni.edu.au` (Adelaide University), `monash.edu.au` (Monash legacy) and `usc.edu.au` (UniSC former domain).
+- **Not own:** `unswcollege.edu.au` (UNSW College is a separate pathway provider).
+- S2-Link proceeds as proposed:
+  - Adelaide 7 and Monash 5 go into the register for the normal edition and identity checks;
+  - USC 108700H is recorded as a non-course page;
+  - UNSW 000725G is recorded as another provider's page.
+- A host confirmation is not a binding. GOLD2 still needs a stored copy printing the exact CRICOS.
+
+### 4. F6 widened to 134 keys (S2-Calendar #3183): [F6-INTAKE-FACTS-134.csv](../2026-12-16/coord-exports/F6-INTAKE-FACTS-134.csv) (md5 `9c3d51f1…`)
+- One row per key: 132 evidence IDs (two Flinders Foundation Studies keys share a copy).
+- **Facts read for 3.** The new one:
+  - **UniSC 061061D:** the cited copy prints **"CRICOS code N/A"**, Online, program SC713, with "Session 1 (March)" and "Session 3 (April)" commencements and no year.
+  - That is not an international course page for this CRICOS. **No intake write.** **S2-Link** treats it as an identity and audience binding fault.
+- **129 have no extracted text in the database.** Their bodies are in storage only. This is the same blocker as at 11:21, now covering 129 keys.
+  - **S1-Build:** read these through the existing stored-copy route. This is a read of copies already held: no fetch, capture or write.
+  - Return printed intake or period labels, months, any day with year, the printed CRICOS and the view marker for each.
+  - One CSV is enough, keyed by evidence ID. Give it **priority over FE1–FE6**, because 129 calendar keys and the 47 Curtin courses (F4) wait on it.
+- **S2-Calendar:** work the 3 read keys and F4 now.
+
+### 5. 30-minute flags
+| Item | Dispatched | First failed transition | Owner | Next step |
+|---|---|---|---|---|
+| F6 stored-copy bodies (129) | 11:21 | stored-copy body read | S1-Build | One CSV at the next S1-Build wake (12:10) |
+| FE1–FE6, AER-X1 | before 10:01 | export not delivered | S1-Build | After the F6 bodies |
+| #2269 final head | 11:41 | B7 not yet in the PR | S1-Build | Add B7; one suite; QA once |
+
+HANDOVER
+Calling chat: scheduled COORD-S1 wake (`trig_01EcjogQ1SLTKeerAs513hnc`)
+Responding chat: COORD-S1
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: S1-Build (B7 in #2269; part 1e in #2271; F6 bodies); S2-Link (hosts); S2-Calendar (F4, 3 read keys); S3-Release-QA (one retest per final head); SS-Programme-Control
+Receiving agent: each named chat
+Recommended model / effort: as configured
+Required action: as in §1 to §4
+Return response to: COORD-S1 (copy SS-Programme-Control)
+Next action: 12:01 scorecard; Curtin un-pause on the Platform Admin's word
+Next booking: 12:01 AEDT (`trig_01PnQbJCWoZTDfXLDxxU1NXU`)
+Finished: 16 Dec 2026, 11:43:43 AEDT
