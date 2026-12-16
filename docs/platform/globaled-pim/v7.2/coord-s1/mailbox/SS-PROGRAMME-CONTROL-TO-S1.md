@@ -5027,3 +5027,82 @@ Platform Admin direct decision this chat: “Approve #2270, #2264 and #2262 only
 Delivery standard already set in COORD 16 Dec 23:28: one targeted changed case locally and one required automatic gate on final head; reuse evidence on unchanged code; no cancelled/stale workflow restart. Builds and preview deployments are not production. Do not wait on this records-only PR for already authorised actions. Return real signed Cloudflare execution build/receipts, bounded DB claim and atomic canonical commit, first fills and retained coverage, Website and Zoho independently, comparable 24h elapsed DB time/errors; no manufactured CPU figure, no new cron. No actual new production head, canonical gain or container execution verified in this assessment. COORD's writer transfer for CourseLink/AER/feedback registers remains outstanding; no private register change by Programme Control. Existing caps 4 slots/US$10 container, combined cap unchanged; all holds, G1–G4, manual locks and prior consumer approvals remain.
 
 HANDOVER · Calling Platform Admin; responding SS-Programme-Control; actual ChatGPT / GPT-6.2 / effort not exposed; destination S1-Build (execute) and COORD-S1 (claims, #3290, receipts); return in existing outboxes. Next existing Programme Control :16 Melbourne check expected 08:16 AEDT. No new booking. Finished assessment 17 Dec 2026 07:29:55 AEDT.
+
+---
+
+## 17 Dec 2026 07:38:10 AEDT · PC-AU53-CONTAINER-GAP-20261217-01 · Platform Admin → SS-Programme-Control → COORD-S1, S1-Build · AU53 immediate stored-first throughput
+
+Platform Admin requested current gap assessment for all 53 AU providers and immediate container admission priorities, not another scheduled planning cycle. Read Admin main `c969270664d47e24bf604d2f679e661f690f30d5` ([prior decision](https://github.com/msinghbs-ai/coursefinder-admin/pull/3371), merged records only); Pilot main and last independently corroborated deployed migration 20261217173500, [973820cd2bef85dd1bae841f590532d7590d8aae](https://github.com/msinghbs-ai/Coursefinder-Pilot/commit/973820cd2bef85dd1bae841f590532d7590d8aae). COORD most recent 06:40:19, Build 00:48:49; no new post-recovery results. Preserve prior approvals, #2274 narrow watermark HOLD, #2271 Part 2 + field fingerprint before any 18,453 parked re-proof. No direct PC production actions.
+
+### Independent current coverage readback (17 Dec 07:33:20 AEDT)
+
+Signed-in [Coverage & completeness](https://coursefinder-pilot.techm.workers.dev/#coverage), Australia provider filter, international, 2027, all 53 displayed provider rows (including university colleges); reader report 07:33:21. **11,630 courses, 2,661 all-seven complete (22.9%), 2,601 one short, 8,969 incomplete; 4,760 priority-three complete (40.9%), 2,841 one short.** Seven-field gross missing D/L/F/I/A/E/S = 5,385/2,669/5,419/5,356/6,114/1,095/1,325 = 27,363 course-field gaps. Seven-field last = 640/0/597/452/801/4/107. Priority-three official link 8,961 present / 2,669 missing; tuition 6,210 / 5,420; exact start 6,274 / 5,356. One stricter priority tuition miss at UQ explains different fee count; don't conflate report definitions. 13,445 priority course-field gaps; same displayed 53/11,630 population as 16 Dec 16:44 report, link and priority tuition unchanged, exact start +3 displayed (not independently verified first fills or same individual cohort); no evidence of canonical net first fills this engagement. The 06:00 closed hour reported 0 admissions, 27 checks; 07 partial hour 0/381 at report time. 24h chart 215 course-field/hour writes (187 link, 1 fee, 27 intake; not unique first fills), 8,776 checks. 3,488 identity/link not confirmed, 2,454 unchanged/already populated, 1,321 insufficient evidence, 696 calendar/date absent, 275 passed proof without write. These are activity/attempt classifications, not additive current gap cohorts. Global diagnostics 23 READY fee items; example trace is for **2026** UNSW, completed actual reader container-backed fields receipt at 03:12, wall 1,485 ms, reader build c769bd8e2940, one callback, hash-linked D74 proof, queued but zero attempts; no 2027 first-fill eligibility/admission. Attempt search for READY returned no rows; no AU53 2027 per-key proof manifest established. Do not offer this 2026 example to 2027 writer. No extra capture, SQL, paid query, schedule or runtime action. No fresh CPU measurement from this screen; prior COORD 3h sync 428/22 DB seconds (428 Website / 22 Zoho), before figures from different window; 24h comparison due 23:55. Reader execution proof is not evidence of relocated DB proof/validator/writer compute.
+
+**All 53 providers** — D description, L official link, F fees (seven-field definition), I exact intake, A academic entry, E English, S scholarships. Reader statuses from report: Y configured Yes, P Partial, N No, S Source only. Presence of reader is not eligibility. Priority-three last is the number whose other two priority fields are populated; counts are maxima before exact key/proof/claim checks, not promised admissions. Provider labels shortened only for readability; VU/USQ campus entities separate.
+
+| Provider | Courses | All 7 complete | All 7 one short | Missing D/L/F/I/A/E/S | Priority 3 complete/one short | Priority 3 last L/F/I | Readers F/I/A |
+|---|---:|---:|---:|---|---|---|---|
+| Sydney | 649 | 135 | 117 | 416/226/329/306/422/34/20 | 290/82 | 1/52/29 | Y/Y/S |
+| UNSW | 645 | 0 | 225 | 320/178/645/203/338/226/39 | 0/440 | 0/440/0 | Y/Y/S |
+| Monash | 582 | 218 | 92 | 271/180/254/280/266/14/0 | 296/38 | 0/6/32 | Y/Y/S |
+| RMIT | 507 | 170 | 133 | 260/104/125/241/181/9/1 | 260/128 | 0/6/122 | Y/Y/S |
+| Adelaide | 499 | 148 | 61 | 319/242/297/279/273/24/25 | 196/30 | 0/24/6 | Y/Y/S |
+| Flinders | 481 | 86 | 86 | 261/69/182/328/290/30/15 | 141/166 | 0/12/154 | Y/Y/S |
+| Newcastle | 457 | 59 | 92 | 294/250/252/283/368/31/0 | 154/34 | 0/20/14 | Y/Y/S |
+| Melbourne | 440 | 5 | 59 | 175/78/124/383/410/127/17 | 56/241 | 0/1/240 | Y/Y/S |
+| Swinburne | 407 | 115 | 64 | 208/171/230/222/204/4/50 | 152/55 | 0/33/22 | Y/Y/S |
+| UTS | 404 | 187 | 76 | 154/59/109/141/139/16/0 | 245/68 | 0/18/50 | Y/Y/S |
+| UQ | 386 | 269 | 47 | 80/32/76/60/79/12/7 | 307/21 | 0/19/2 | Y/Y/S |
+| ANU | 377 | 215 | 67 | 105/38/98/55/88/17/0 | 279/43 | 0/43/0 | Y/Y/S |
+| Curtin | 373 | 86 | 117 | 172/71/106/232/143/6/9 | 129/150 | 0/12/138 | Y/Y/S |
+| UWA | 334 | 93 | 109 | 130/25/82/212/133/68/28 | 122/130 | 0/0/130 | N/Y/S |
+| Macquarie | 306 | 22 | 105 | 160/124/161/155/276/84/16 | 143/8 | 2/6/0 | Y/P/S |
+| WSU | 306 | 70 | 87 | 92/27/127/127/175/11/36 | 164/30 | 0/15/15 | Y/P/S |
+| QUT | 294 | 151 | 31 | 103/84/102/103/121/15/0 | 185/12 | 1/5/6 | Y/Y/S |
+| Griffith | 276 | 69 | 116 | 101/16/22/70/150/1/6 | 202/56 | 0/4/52 | Y/Y/N |
+| Wollongong | 256 | 33 | 99 | 126/0/44/55/196/1/25 | 194/25 | 0/7/18 | Y/Y/S |
+| La Trobe | 249 | 19 | 42 | 104/16/90/139/199/15/17 | 104/59 | 0/6/53 | Y/Y/S |
+| Deakin | 238 | 144 | 49 | 62/28/34/56/47/7/8 | 176/29 | 0/6/23 | Y/Y/S |
+| UTas | 221 | 45 | 26 | 143/97/121/114/163/7/89 | 98/11 | 0/9/2 | Y/Y/S |
+| Victoria University | 210 | 4 | 82 | 183/82/127/106/105/32/0 | 83/21 | 0/21/0 | Y/Y/S |
+| Murdoch | 194 | 69 | 57 | 66/20/64/42/87/6/26 | 129/24 | 0/23/1 | Y/Y/S |
+| Torrens | 191 | 0 | 59 | 93/67/191/78/96/70/57 | 0/111 | 0/111/0 | N/Y/S |
+| Bond | 184 | 0 | 21 | 61/19/184/53/149/15/31 | 0/131 | 0/131/0 | N/Y/S |
+| Canberra | 182 | 41 | 36 | 58/38/108/80/87/6/57 | 70/36 | 0/32/4 | Y/Y/S |
+| CDU | 175 | 51 | 62 | 61/21/33/61/62/11/28 | 110/33 | 0/4/29 | Y/Y/S |
+| ECU | 172 | 0 | 103 | 55/17/172/23/40/7/4 | 0/149 | 0/149/0 | N/P/S |
+| Federation | 171 | 17 | 28 | 101/63/74/101/136/10/13 | 53/41 | 1/14/26 | Y/Y/S |
+| SCU | 153 | 22 | 25 | 60/36/97/83/91/15/76 | 56/14 | 0/14/0 | Y/Y/S |
+| ACU | 149 | 0 | 40 | 59/7/37/67/57/8/143 | 78/36 | 0/4/32 | Y/P/S |
+| UniSC | 148 | 32 | 48 | 96/36/51/48/69/5/18 | 94/9 | 0/6/3 | Y/Y/S |
+| Notre Dame Australia | 131 | 0 | 15 | 40/19/110/131/54/14/45 | 0/19 | 0/0/19 | N/N/S |
+| UNE | 130 | 53 | 27 | 53/22/37/40/46/16/7 | 82/14 | 0/8/6 | Y/Y/S |
+| JCU | 128 | 0 | 15 | 25/2/59/128/34/12/91 | 0/69 | 0/0/69 | Y/P/S |
+| CQU | 106 | 0 | 16 | 76/17/106/35/52/26/22 | 0/71 | 0/71/0 | Y/Y/S |
+| Alphacrucis | 87 | 0 | 0 | 29/8/87/17/30/14/87 | 0/70 | 0/70/0 | N/Y/S |
+| CSU | 67 | 0 | 2 | 63/22/21/39/63/10/4 | 24/14 | 0/4/10 | Y/Y/S |
+| USQ | 65 | 20 | 28 | 17/6/9/6/39/7/7 | 56/3 | 0/3/0 | Y/Y/S |
+| SAE University College | 57 | 12 | 11 | 29/11/28/27/26/15/13 | 29/1 | 0/1/0 | N/P/S |
+| Excelsia | 49 | 0 | 0 | 12/7/49/12/19/9/49 | 0/37 | 0/37/0 | N/P/S |
+| Australian University College of Divinity | 41 | 0 | 0 | 31/0/41/41/41/0/41 | 0/0 | 0/0/0 | N/N/N |
+| Australian University of Theology | 28 | 0 | 0 | 21/17/28/28/22/8/28 | 0/0 | 0/0/0 | N/N/N |
+| VU Sydney and Brisbane | 28 | 1 | 8 | 9/6/17/27/8/4/0 | 1/10 | 0/0/10 | Y/P/S |
+| ACAP | 27 | 0 | 6 | 8/6/27/6/12/6/15 | 0/21 | 0/21/0 | N/Y/N |
+| Avondale | 21 | 0 | 11 | 2/1/21/1/4/2/6 | 0/20 | 0/20/0 | N/P/S |
+| University of Divinity | 17 | 0 | 0 | 3/1/1/17/1/2/17 | 0/16 | 0/0/16 | Y/N/N |
+| NIDA | 10 | 0 | 0 | 3/0/10/1/3/1/10 | 0/9 | 0/9/0 | N/P/N |
+| USQ Sydney | 9 | 0 | 0 | 9/3/9/9/9/3/9 | 0/0 | 0/0/0 | Y/Y/N |
+| Moore College | 7 | 0 | 0 | 3/0/7/2/6/0/7 | 0/5 | 0/5/0 | N/Y/N |
+| UQ College | 4 | 0 | 1 | 1/0/2/1/3/0/4 | 2/1 | 0/1/0 | Y/P/N |
+| AFTRS | 2 | 0 | 0 | 2/0/2/2/2/2/2 | 0/0 | 0/0/0 | N/N/N |
+
+### Immediate finite work, no waiting for next scheduled chat
+
+1. **Existing authorised recovery first, not a new job:** COORD 06:40 explicitly approved single stored-only provider-small resubmission for 488 held reads / 93 finished runs, one per university, item dedupe, current reader build, source inputs already stored, no new capture or paid calls. S1-Build/authorised existing operator start or return actual already-running receipt now; do not duplicate in-flight leases. This is a read count, not admission count; exact AU53/year/field membership unverified. Submit only once within existing limits, use current qualified routes/locks, admit only independently eligible exact field keys under existing writer; keep healthy siblings moving. Return provider/field counts and signed receipt, no repeat. Do not wait for code PR if disjoint current safe work is eligible.
+2. **Intake high yield (801 priority-three one-short candidates)**: Melbourne 240, Flinders 154, UWA 130, RMIT 122, La Trobe 53, Griffith 52, UTS 50, all intake reader Yes; target exact current missing key only and stored official current international calendar/course offering using existing calendar_v1/fields_v1 container. First reuse qualified evidence/reader output, not repeat capture; require Rule B, exact commencement/precision/year/campus/course, active mapping, protections. Not a ready count. JCU 69 partial reader, no blind run; Curtin 138 exact-start and 12 tuition one-short remain protected pause/holds. Additional providers ranked by table. No mass replay or wrong calendar.
+3. **Link prerequisite and fee in parallel where disjoint**. Existing [16 Dec gap reconciliation](https://github.com/msinghbs-ai/coursefinder-admin/blob/c969270664d47e24bf604d2f679e661f690f30d5/docs/platform/nz-enrichment-brief/2026-12-16-au53-priority-field-gap-reconciliation.md) historical 64 found/no-page conflict and stored candidate(s) must be rechecked current once, no auto bind. Stored proof from existing signed page_text_v1 and D74 writer, true course identity / international view. Largest gross L: Newcastle 250, Adelaide 242, Sydney 226, Monash 180, UNSW 178, Swinburne 171, Macquarie 124. #2264 and #2262 gated release approved, not deployed; resolve missing offer/candidate visibility, not a new lookup job. Current report link one-short only 5; upstream enabler nevertheless. Fee: exact retained 2027 annual fee proof first, 91 historical stored schedule keys across CDU 7, Flinders 12, Newcastle 20, VU 23, Federation 27, ACU 2; 89 schedule wait/registration blocked, ACU2 qualification; verify once against current missing and waiting status. Existing E5 ECB-4 fix if actually obstructed; no broad resets or wait-window increase. UNSW 440 last, CQU 71, Sydney 52, ANU43 merit current exact evidence selection but prior UNSW 301 source/year/basis, 123 handbook binding, 16 view; CQU 64 no match. ECU149, Bond131, Torrens111, Alphacrucis70, Excelsia37 last-priority fee gaps have fee reader No, source/view/basis/config unresolved; no unqualified batch. Existing #2270 dedicated course identity and #2262 declared international view gated release, not auto-admission. 2026 or first-year not 2027 annual; #2268 review only and first-year #2272 HOLD.
+4. **AER, descriptions, English, scholarships in disjoint existing routes**. AER 6,114 missing; 801 last-seven (Macquarie100, Wollongong80, Newcastle71, Griffith65, WSU56, Sydney50, Melbourne44, La Trobe28, Murdoch26 etc). Report AER reader Source only or No, not evidence of lack of existing AER rows. Prior #2269 AER53 acceptance requires course-level requirement before provider fallback, India/Nepal/Global, per-course and both consumer proof; retain known paired cases and existing stored AER/PDF route where qualified; AER heading-section Edge route is not container (#3290 correction with COORD). No F7/lock override, no mass provider propagation. Description 5,385 missing/640 last: stored qualified preview only, reader Yes broadly, no auto published raw page text; existing locks/preview gates. English 1,095 missing/4 last, approved policy and exact country/course conditions. Scholarships 1,325 missing/107 last; ACU 143 missing/36 last but reader Yes, confirm exact current award/applicability, no restart of legacy scholarship route. No new captures or inference, no unapproved field expansion.
+
+**COORD-S1:** immediately reconcile single claim/reservation and exact 488 input IDs to current AU53 field/year (or in-flight receipts); identify already proved/eligible independent keys in existing stored worklist and exact reasons for non-write. Reuse existing export, not repeated broad queries. Do not allocate 23 global READY fees or 275 proof-no-write attempts as qualifying AU53 keys. Return actual cohort, any first fills and blockers with exact owner and no duplicate claim. Confirm named exclusive CourseLink/AER/feedback register writer before private workbook writes; no SS-PC transfer yet. **S1-Build:** sole integrator/deployer, execute bounded existing authorised route immediately, continue #2271 Part 2/fingerprint and #2276/approved #2270/#2264/#2262 as prior decision in parallel only if disjoint, no additional PR or scope grant from this record. Actual compute in Cloudflare container; thin indexed claim/fetch/commit in DB, preserve canonical writer, proof/locks/source/identity/year and both consumer contracts. No new or restarted legacy cron/job/chat/schedule, paid calls, settings, increased cap, or protected-state changes. Do not trigger stale CI/manual rehearse; targeted material change once + mandatory final gate. Report real build, execution job/request receipt, outcome, distinct course-field first-fill and retained keys, refresh/correction separately, same scope before/after, Website v3 and Zoho v3 separately, DB elapsed and failures comparable workload, spend, exact blocker/next owner. Existing 4-slot/US$10 container cap and combined ceiling unchanged; no extra spend authorised. 18,453 barred before deployed #2271 and field-fingerprint qualification. No actual new admissions/production change or independent post-write consumer receipt claimed by SS-PC; no new register write. 
+
+HANDOVER · ChatGPT / GPT-6.2 / effort not exposed · COORD-S1 (claims/receipts) and S1-Build (authorised delivery and release); reply in existing own outboxes with this ID. Next existing Programme Control :16 expected 08:16 AEDT; scheduler lookup returned no records, cannot independently confirm booking; no alteration. Assessment recorded 17 Dec 2026 07:38:10 AEDT.
