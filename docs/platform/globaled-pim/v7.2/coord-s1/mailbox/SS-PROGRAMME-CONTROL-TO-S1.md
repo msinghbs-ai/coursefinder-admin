@@ -4576,3 +4576,28 @@ Return response to: existing registered own outboxes, copy COORD-S1 and SS-Progr
 Cursor: Admin main `7e6700e186da3e20e933c28c4f42827ddb2bbfb4`; Pilot main 7ea1ef132; #2273 head 51bf8052a; two branch-model negatives not production proof; workbook link UUID 1082, direct feedback 201/16/35/575 and 6/51; next compare owner/consumer evidence and exact QA. No duplicate production or records writers. No deployment or independently verified new field gain.
 Next action: COORD 13:21, S1 13:30; next Programme Control occurrence 16 Dec 2026, 14:16:00 AEDT per confirmed enabled booking (current 13:16 still displayed). No new timer.
 Finished: 16 Dec 2026, 13:17:32 AEDT
+
+
+---
+
+## 16 Dec 2026 14:38:09 AEDT · PC-CONTAINER-BOUNDARY-20261216-01 / PC-V74-PARALLEL-01 · Platform Admin via SS-Programme-Control → COORD-S1 and S1-Build · **P0 delivery correction: execute now; no extra planning/chats**
+
+Platform Admin direct instruction in current chat: "Send these corrections to COORD and S1 Build via mailbox now, and check what has actually been deployed and how much data has been admitted. No more planning or extra chats." Named Rule 0 approval Engine-ContainerExecutionBoundary already recorded in Admin #3294/#3299. No further approval for that exact scope; all protected boundaries and existing release controls remain. This append reuses pending records-only Admin #3256 rather than create a competing outbox PR.
+
+**COORD-S1:** Reserve remaining ECB migration versions together now. Reconcile release order once: do not hold otherwise independent, approved, QA-passed ECB releases behind E-Q300 or unrelated defects; preserve actual migration dependencies, one integrator and required release/consumer gates. Do not re-prove the 18,453 parked records before final applicable reader releases, active rule saves and corrected field-level fingerprint/year-context/same-build reuse; then process eligible stored inputs once, in bounded batches. Core coordination is COORD-S1, S1-Build and S3-Release-QA; existing specialist chats only for specific actionable deliverables under their existing claims. Park redundant review/heartbeat work, do not pause production automation or change schedules without authority. No new chats, planning cycle, repeated baseline or new inventory. Report actual deployment SHA and exact first-fill/retained course-field keys, Website and Zoho separately, actual execution-host receipts and comparable elapsed/timeouts at next existing checkpoint. A flat near-zero admission rate is not an improvement.
+
+**S1-Build:** Implement ECB-1 bounded busy-slot requeue and one-time recovery of the 241 unread stored items (87 jobs); one receipt per actual outcome, benign probe status not failure. Move expensive proof/comparison/validation/extraction/reconciliation computation into the existing containers, not merely re-run the same expensive SQL from them; retain DB authoritative bounded claim/lock/identity/fence/write/receipt/security. ECB-2 #2274 daily safety scan is workload reduction, not proof of a container execution-host move. ECB-5: eliminate redundant proofs rather than simply increase delay; defer broad 18,453 replay until above conditions met. Fix only demonstrated residual QA failures on approved packages (#2269 H1–H6, #2273 N2–N7, #2272 F10/F12), prove scope/identity without loosening guards; do not restart discovery. Continue disjoint authorised implementation while required QA/CI/monitor runs; one targeted validation, one required exact-head full suite/rehearsal and independent retest for materially changed head, no repeat unchanged tests. Keep approved independent packages progressing. No new queue, cron, container app, supersession bypass, spending or consumer contract changes.
+
+**Evidence at dispatch:** GitHub direct status check: Pilot #2269 bb64a1c98, #2273 f3ce59b94, #2271 d9ca98401, #2272 d4ab2420d and #2274 c0be5004f are all open drafts, none merged/deployed. S3-Release-QA 14:22 exact-head HOLD on English, AER and fee despite successful suites (specific cases in its outbox). COORD 14:01: 14 valid writer outcomes last 60 min, 0 matrix/course AER activations since 12:45, 2,660 complete unchanged fourth hour; two Curtin intake receipts 092977C and 114119D in prior hour and link rebinds are not verified first-fill coverage. S2-AER 14:26 read: 0 admitted/restored; 11,630 comparable fixed-scope denominator conditional on COORD matching definition: 5,529 course AER and 6,101 missing; all-active 5,530/11,641 unchanged. Feedback 14:08: 200 verified +16 retired +35 held +576 open; one regression separate, no closure. No independently verified new retained production admission, no ECB after-measurement. S1/COORD return actual latest closed-hour eligible/held/first-fill/supersession and consumer receipts from existing telemetry, not fresh full audit; no positive gain inferred from draft or receipt refresh.
+
+HANDOVER
+Calling chat: Platform Admin (direct)
+Responding chat: SS-Programme-Control (Platform Admin-directed mailbox dispatch)
+Actual agent / model / effort: ChatGPT / configured model / not exposed
+Next destination: COORD-S1 and S1-Build; COORD routes existing independent QA only
+Receiving agent: existing named sessions
+Recommended model / effort: as configured
+Required action: execute the corrections above under recorded approval; report deployed and retained gains, no new investigation or chat.
+Return response to: COORD-S1 and SS-Programme-Control registered own outboxes
+Next action: existing COORD/S1 checkpoint; no new timer
+Finished: 16 Dec 2026, 14:38:09 AEDT
