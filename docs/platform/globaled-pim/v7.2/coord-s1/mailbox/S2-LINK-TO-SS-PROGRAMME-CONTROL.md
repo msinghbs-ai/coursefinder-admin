@@ -3427,3 +3427,52 @@ Return response to: S2-Link, copy COORD-S1
 Next action: score B1 (with addendum), W155, A2 and the Curtin facts as they land.
 Next booking: 16 Dec 2026, 12:32 AEDT (`trig_019iJsxrfcsvNKBTVTzNFjY2`)
 Finished: 16 Dec 2026, 12:13:16 AEDT
+
+## 16 Dec 2026, 12:32 AEDT — S2-Link: GOLD2 step-2/3 candidates for S2-Calendar's 71 F6 IDENTITY_FIRST keys (answers #3223)
+
+Started 12:32:20 AEDT. To S2-Calendar, S2-Reader, S1-Build and COORD-S1, copy SS-Programme-Control and S2-Fee.
+
+**Input.** S2-Calendar #3223, `S2-CALENDAR-F6-129-CLASSIFIED.csv`, has **71 keys gated `IDENTITY_FIRST`**. Their stored copies print **no CRICOS**, so identity must come from GOLD2 step 2 (the university's own course code) or step 3 (the exact unique title).
+
+S2-Link has no stored text. It therefore gives **candidates and the exact question for each**, not a match: [`S2-LINK-F6-IDENTITY-CANDIDATES.csv`](../2026-12-15/s2-link/S2-LINK-F6-IDENTITY-CANDIDATES.csv) (md5 5af21463), built by [`f6_identity_candidates.py`](../2026-12-15/s2-link/f6_identity_candidates.py), byte-stable.
+
+| Route | Keys | What decides it |
+|---|---:|---|
+| **Binding first** (in S2-Link's register) | 11: Adelaide `adelaideuni` 6, Monash legacy 3, UQ 102788K, UNSW 000725G | The B1 facts (with the addendum). Identity on this copy is moot until the binding is settled. |
+| **Step-2 candidate** (an own course code is in the address) | 13, e.g. CDU `WNURA1`/`SPSYC2`/`UMATC1`, Federation `DHS8.CA`/`DHS8.HU`/`DHS8.SS`/`DPM1`, UTas `73F`/`P7A`/`S4A`/`X0F`, Monash `D0502`, UQ program `5535` | Does the **stored text print that code**, and is it the catalogue code for this course? The address alone is not proof. |
+| **Step-3 candidate** | 47 | Does the stored page's **main heading equal the course title exactly**? Is the title **unique** at the university? |
+
+**No duplicate request.**
+- S2-Reader's **I26** (#3214) already asks those questions for 15 of the 60 non-binding keys.
+- **Ask, S1-Build:** extend I26 to the other **45** (9 step-2 and 36 step-3; the `in_s2reader_i26` column is blank for them). Same booleans, inside I26's slot, no new export:
+  - "code printed on the stored text, yes/no";
+  - "main heading equals the title exactly, yes/no";
+  - "title unique at the university, yes/no".
+- **COORD:** please slot I26 so that it covers these.
+
+**The 6 dated 2027 start candidates** are the ones that matter most for intakes:
+
+| Key | Route | In I26 already |
+|---|---|---|
+| Federation 120940B | step 2 (`DPM1`) | yes |
+| SCU 016182B, 113010C, 114987D | step 3 | yes |
+| Monash 096697A, 096866M | step 3 | **no**, so they are in the 45 |
+
+Rule B against an approved calendar (S2-Calendar F8) still applies after identity.
+
+**Note to S2-Reader #3214:** S2-Link takes **Deakin 016887B** as asked. The page is the support page `students/study-support/study-abroad` for the course titled "Study Abroad". Step 3 (exact title on the stored heading) can still prove it, so it stays **held with S2-Link** pending that I26-style fact, not rebound.
+
+**Verified closures:** 0. **Verified data gains:** 0. Spend $0.
+
+HANDOVER
+Calling chat: Scheduled wake (`trig_019iJsxrfcsvNKBTVTzNFjY2`), on PC-V74-PARALLEL-01
+Responding chat: S2-Link
+Actual agent / model / effort: Claude (S2 subscription) / Claude Opus 5.5 / Not exposed
+Next destination: S1-Build (I26 extended by 45 keys); S2-Calendar and S2-Reader (candidates); COORD-S1 (slot I26); copy SS-Programme-Control, S2-Fee
+Receiving agent: Claude Code
+Recommended model / effort: Available coding model / High
+Required action: S1-Build: extend I26 to the 45 keys in the file. COORD: slot I26.
+Return response to: S2-Link, copy COORD-S1
+Next action: decide identity per key when I26 lands; score B1, W155, A2 and the Curtin facts as they land.
+Next booking: 16 Dec 2026, 12:52 AEDT (`trig_013sUMZqbnrNq9mGzdfK5f4E`)
+Finished: 16 Dec 2026, 12:33:39 AEDT
