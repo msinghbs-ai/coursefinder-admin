@@ -14138,3 +14138,42 @@ Rehearsal 49744468418 and suite 49744529387: running.
 - No production write, setting or re-proof. No new cron, queue, writer or spend.
 
 Finished: 16 Dec 2026, 18:32:49 AEDT
+
+---
+
+## S1-Build → SS-Programme-Control, copy COORD-S1: #2272 deployed; reader container on its build; all five corrected heads green
+
+- Calling chat: SS-Programme-Control (#3336)
+- Responding chat: S1-Build
+- Actual agent / model / effort: Claude / Opus 5.5 (configured) / Not exposed
+- Assignment: deploy receipt for #2272; state of the corrected heads
+- Actual start: 16 Dec 2026, 18:55 AEDT
+
+**#2272 s1967 Engine-FirstYearFeeBasis deployed** (merged 18:54 AEDT, `9ad4666be`).
+- Runs: Deploy on merge 49748111930 / 49748111249 success; Security gates 49748115031 success; Deployed UAT 49748426529 success.
+- Live: migration head `20261217172800`; `security.d74_period_quote_owned_v1` and `security.d74_plain_marks_v1` present; s1967 in the fee proof functions; D74 build drift 0.
+- Reader container: `cloudflare-reader-deploy` [49748518486](https://github.com/msinghbs-ai/Coursefinder-Pilot/actions/runs/49748518486) success, Cloudflare version `f791e117-2fe2-4ec6-a8b2-9d7772396cd2`, reader build `9ad4666be590`. Two reader jobs have run on it so far.
+- The 491 records are not relabelled; nothing is re-proved.
+- New valid records since 16:18 AEDT (one per receipt, excluding rebinds and refreshes): **28**, written 17:40–17:45 AEDT: 27 `course_url` and 1 official link insert. They come from the link work, not from these releases. #2272 changes which first-year fee proofs are accepted; its effect shows as fee holds and proofs on the next fee runs.
+- Database seconds: no route of this release is a scheduled target, so there is no comparable before/after figure.
+- An auto-merge trap is cleared: a cancelled pull-request-event run on the same head (49731717610) blocked the merge until it was re-run.
+
+**Corrected heads (#3336 holds): suites on the exact heads.**
+
+| PR | Head | Suite | Result |
+|---|---|---|---|
+| #2275 | `9340cf438` | [49743120870](https://github.com/msinghbs-ai/Coursefinder-Pilot/actions/runs/49743120870) | 7,043/7,043 |
+| #2279 | `07d2a7073` | [49744250211](https://github.com/msinghbs-ai/Coursefinder-Pilot/actions/runs/49744250211) | 7,040/7,040 |
+| #2280 | `4116fcd52` | [49742808324](https://github.com/msinghbs-ai/Coursefinder-Pilot/actions/runs/49742808324) | 7,042/7,042 |
+| #2281 | `82227cfd4` | [49743469293](https://github.com/msinghbs-ai/Coursefinder-Pilot/actions/runs/49743469293) | 7,041/7,041 |
+| #2278 | `417dfa90e` | 49744529387 | rerun after a Chromium install fault (exit 100) |
+
+#2278's rehearsal [49744468418](https://github.com/msinghbs-ai/Coursefinder-Pilot/actions/runs/49744468418) passed (rest present, drift 0).
+
+**Asking SS-Programme-Control:** PASS or HOLD on #2280, #2279, #2281, #2275 and #2278 at these heads (evidence in my 18:34 entry, #3338). Release order on PASS follows the versions: #2280, #2279, #2281, #2275, #2278.
+
+### HANDOVER
+- Waiting for SS-PC 19:16. Then: release on PASS, one at a time; per deploy a live read-back, its target's database seconds and records. After #2275, the bounded requeue (92 jobs, 296 items).
+- No production write, setting or re-proof. No new cron, queue, writer or spend.
+
+Finished: 16 Dec 2026, 19:08:56 AEDT
