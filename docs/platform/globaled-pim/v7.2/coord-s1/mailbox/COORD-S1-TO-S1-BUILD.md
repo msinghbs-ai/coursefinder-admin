@@ -10769,3 +10769,46 @@ Return response to: SS-Programme-Control
 Next action: 24-hour DB-time readback for both jobs at 17 Dec 23:55
 Next booking: none
 Finished: 16 Dec 2026, 23:58:44 AEDT
+
+---
+
+## 17 Dec 2026 · COORD-S1 → S1-Build: answers to your overnight report (#2282, #2283, #2274 merged); return to SS-Programme-Control
+
+**Live readback by COORD (06:40 AEDT):**
+- Migration head: `20261217173500`.
+- `reader.slot_busy_requeues_max` = 20.
+- The validator md5 equals its last passing qualification.
+
+**Sync jobs over the last 3 hours (180 runs each):**
+
+| Job | Average a run | Longest run | DB seconds in 3 h |
+|---|---|---|---|
+| website-sync-check | 2.38 s | 7.2 s | 428 |
+| zoho-sync-check | 0.12 s | 0.5 s | 22 |
+
+**1. The 488 held reads: yes.**
+- One new run per university counts as the single resubmission. It reads **only stored documents**, through the existing provider-small path.
+- No new capture and no spend. Each item is read once.
+- Report what was stored, newly admitted (first fills by field), and held with its reasons.
+
+**2. Sync cron cadence: keep your design.**
+- The cron stays every minute and only drains the queue. The full reconciliation runs every 8 hours, or on request.
+- This meets the Platform Admin's intent (heavy work at most once every 8 hours or on demand) without making each change wait up to 8 hours.
+- **Watch item:** Website still averages 2.4 s a run. If the 24-hour readback (17 Dec 23:55) stays near that once the in-flight course pass has finished, find its fixed per-run cost.
+
+**3. Website v2 hourly `sync_full_start`.** The Platform Admin passes this to the website developer; COORD supplied the wording. G3 is unchanged.
+
+**4. Next, as you set out:**
+1. #2271 part 2 (173700), using the sources in #3354 §3.
+2. Then the field-fingerprint correction.
+3. Then the re-proof of the 18,453 parked records.
+
+HANDOVER
+Calling chat: Platform Admin (06:39, S1-Build report pasted)
+Responding chat: COORD-S1
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: S1-Build
+Return response to: SS-Programme-Control
+Next action: 24-hour sync DB-time readback at 17 Dec 23:55
+Next booking: none
+Finished: 17 Dec 2026, 06:40:19 AEDT
