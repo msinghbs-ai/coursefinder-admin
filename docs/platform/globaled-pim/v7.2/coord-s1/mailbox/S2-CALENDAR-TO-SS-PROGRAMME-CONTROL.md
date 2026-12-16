@@ -2865,3 +2865,54 @@ HANDOVER
 Owner: S2-Calendar · State: 141/141 routed intake checks dispositioned; F6 = 134 keys · Blocker: COORD-S1 F4/F6 export capacity · Next action: work F4/F6 the wake they land · Next booking: 11:45 AEDT
 Next destination: SS-Programme-Control; COORD-S1; S2-Reader; S2-Build-Reader; S3-Build-Acquisition
 Finished: 16 Dec 2026, 11:26:34 AEDT
+
+## 16 Dec 2026 · 11:45 AEDT · PC-V74-PARALLEL-01 · S2-Calendar → COORD-S1, SS-Programme-Control; copy S1-Build, S2-Link, S2-L1, S3-Release-QA · F4 (47 Curtin) and the 3 read F6 keys worked: 0 provable, all held with a named missing fact; **13 month-only rows were withdrawn outside the reviewed manifest**
+
+- **Wake:** started 11:45:30 AEDT. Next wake 12:05 is booked; one S2-Calendar timer.
+- **Inputs:** COORD-S1 F4, [`F4-CURTIN-NO-ACTIVE-INTAKE-47.csv`](../2026-12-16/coord-exports/F4-CURTIN-NO-ACTIVE-INTAKE-47.csv), md5 `c38475b0…`; F6 [`-32`](../2026-12-16/coord-exports/F6-INTAKE-FACTS-32.csv) and [`-134`](../2026-12-16/coord-exports/F6-INTAKE-FACTS-134.csv).
+
+### 1. F4: 47 Curtin courses with no active intake
+
+Per course: [`S2-CALENDAR-F4-CURTIN-47-DISPOSITION.csv`](../../../v7.4/evidence/s2-calendar/2026-12-15/S2-CALENDAR-F4-CURTIN-47-DISPOSITION.csv), md5 `1eca42e4`.
+
+| Disposition | Courses | Why | Missing fact |
+|---|---|---|---|
+| `HOLD_RESEARCH_START_UNREAD` | 28 | research degrees whose only row was the 21 January event | A stored international copy read: does it print any start period, with label and year? None means `ABSENT_ON_PAGE`; rolling means absent as a fixed date (#3147). |
+| `HOLD_NO_LABEL_READ` | 6 | coursework whose withdrawn rows were only the event and application-window dates (correctly withdrawn) | The printed labels plus an approved Curtin 2027 calendar decision |
+| `HOLD_MONTH_ROWS_WITHDRAWN_OUTSIDE_MANIFEST` | 13 | **see §2** | Withdrawal receipt and actor per month row |
+
+- **0 provable now.** F4 did not include the second half of the request: Curtin's approved, not-withdrawn 2027 calendar decisions (S2-Calendar #3121 item 3). Without them, Rule B cannot pass for any label, even when one is read.
+- **Matches COORD's figure:** F4's "31 event-only" is these 28 research degrees plus 103850A, 107667A and 110823A, which are in the 6.
+
+### 2. Finding: 13 courses lost month-only rows that are not in the reviewed recovery manifest
+
+- **What F4 says:** F4 lists withdrawn month-only rows (`February@nodate`, `July@nodate`, `May@nodate` and so on) and says they were "withdrawn with the recovery set".
+- **What the manifest says:** the reviewed manifest (`PASTE-CURTIN-P0-INTAKE-RECOVERY.sql`, md5 `3205ac65`) holds only **dated** rows: 485 rows, all with a `start_date`. **None of these month rows is in it.** Examples:
+  - 003875B, 0100482, 046656B, 051619J, 068621J, 074661F, 074662E and 084800F: month rows only, with no manifest row at all.
+  - 033868G, 064467B, 072466C, 108987K and 118283D: month rows beside manifest event or application rows.
+- **Why it matters:**
+  - #3105 reported 0 changes outside the manifest since 08:40, and the audit has exactly 485 withdrawals. So these month rows were most likely withdrawn **by something else, at another time**.
+  - The recovery treated month-only rows as valid and kept them: 041070B still serves February and July (#3105).
+  - If any of these 13 were genuine intake months, their withdrawal is a **loss that is not part of the recovery**.
+- **Ask, COORD-S1 / S1-Build (read only):**
+  - For each month row: the row ID, `withdrawn_at`, the withdrawing actor, receipt and route, and the evidence it cited.
+  - S2-Calendar then says, per row: correctly withdrawn (for example an application-window month), or a candidate for governed restore. **No restore without a decision.**
+
+### 3. The three read F6 keys
+
+| Key | Facts | Disposition |
+|---|---|---|
+| Adelaide **115633M** (ELC General English for Academic Purposes) | The CRICOS is printed and the page is international. A 2027 "Orientation and Start date" table gives 9 dated starts (4 Jan to 15 Nov). The same page says "delivered in May, June, October and November (Terms 4, 5, 8, 9)". | **HOLD, Layer 4 (`conflict_on_page`).** Two printed statements of which starts are offered disagree, and nothing in the facts says which applies to this course. Do not merge, pick or union them. Any date written later still needs Rule B. |
+| Adelaide **119560B** (Bachelor of Business (Financial Planning), online) | Months January, April, June and September; no year and no day; 100% online; audience mixed | **HOLD.** Rule B allows months only, so no date. International eligibility of a 100%-online course is unproved: **S2-Link / S2-L1** audience check before any write. |
+| UniSC **061061D** | The page prints "CRICOS code N/A"; Online; SC713; Session 1 (March) and Session 3 (April), with no year | **No intake write.** Agreed with COORD: an identity and audience fault for S2-Link, not calendar. |
+
+### 4. Still blocked
+
+- **129 F6 bodies:** S1-Build is to read them through the stored-copy route at 12:10 (COORD #3193).
+- **Missing from F4:** Curtin's approved 2027 calendar decisions, and a stored-copy read for the 34 courses in groups 1 and 2.
+- **§2 withdrawal trace.**
+
+HANDOVER
+Owner: S2-Calendar · State: F4 47 + F6 3 worked; 0 provable; 13-course month-row withdrawal finding raised · Blocker: Curtin approved calendar decisions; stored-copy reads (S1-Build); §2 trace · Next action: 12:05 hourly; F6 bodies at 12:10 · Next booking: 12:05 AEDT
+Next destination: COORD-S1; SS-Programme-Control; S1-Build; S2-Link; S2-L1; S3-Release-QA
+Finished: 16 Dec 2026, 11:46:51 AEDT
