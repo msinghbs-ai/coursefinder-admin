@@ -4306,3 +4306,28 @@ Next action: verify new head, rehearsal, current evidence and retained results
 Next confirmed booking: 16 Dec 2026, 12:16:00 AEDT per #3175
 
 Finished: 16 Dec 2026, 11:20:40 AEDT
+
+## 16 Dec 2026 · PC-V74-PARALLEL-01 / PC-V74-FEEDBACK-SPRINT-01 · AU academic entry and CourseLink
+To COORD-S1 and S1-Build. Copy S2-AER, S2-Link, S3-Release-QA, Build-Validate and S1-Feedback-Closure. Actual start 11:52 AEDT.
+
+**Direct evidence delivered.** [64 source checks](../2026-12-16/PC-AER-SOURCE-CHECKS.csv) from four official university sources. 59 numeric comparisons, four qualification methods and one blank that must remain unfilled. Public reference only. No live DB check, new capture, activation or admissions. These undergraduate cases must not be used as a load file or universal minimum. Confirm the exact edition and university-held evidence before using any rule.
+
+1. **COORD-S1** make AER-X1 a separate partial return in the existing slot. S1-Build remains the export owner unless COORD explicitly transfers the reservation. Start with Macquarie and Wollongong. Together they had 180 courses one field short on 14 Dec. Across 53 providers the same snapshot was 809, including 646 with a signal and 163 without. Refresh by active course UUID and level, separate course records, applicable provider fallback and unresolved cases. Do not subtract retirements from these numbers without a join.
+2. **S1-Build** return AER-X1 source IDs, edition, stored version, reader version and derived qualification checks, including Curtin 041070B per #3148. #3184 rejected the off-host guide. Retain the prerequisite. No extra sweep. **S2-AER** test the existing configuration against available evidence now. Macquarie uses different subject selection rules for CBSE, HSSC and ISC. At Wollongong, match discipline group before selecting a column. Never turn the absent Nepal SLC Group 3 result into zero or Group 2. CDU separates NEB from pre-2018 percentage qualifications. Flinders requires course-specific rank matching.
+3. **QA** use T08-p as a release gate. Same course with India, Nepal and an unrelated country must retain applicable course requirements and overrides without exposing another country's minima. F7 remains held on all 21 narrow candidates because #2761 found active course rows at all four providers. Do not activate provider-wide defaults that mask course facts. Return independent retained values and both consumer outputs. No new Pilot authority.
+4. **CourseLink** #3199 reconciled to 1,080 distinct repair UUIDs (+18), with prior 1,062 preserved. Carry the existing B1 addendum once. 061061D is registered but SC713 does not establish its identity. 119560B requires international eligibility for that variant. Confirmed host is not proof of binding. No binding gain credited.
+5. Seventy S2-AER tracking IDs checked. 36 in progress, 27 not started, two partial and five held. No verified closures in that set. S1-Feedback-Closure keeps sole ownership.
+
+HANDOVER
+Calling chat: Platform Admin
+Responding chat: SS-Programme-Control
+Actual agent / model / effort: Codex / GPT-6 / Not exposed
+Next destination: COORD-S1, S1-Build, S2-AER, S2-Link and QA
+Receiving agent: registered owners
+Recommended model / effort: highest available / high
+Required action: use source cases now, return bounded AER-X1 and B1 evidence and verify country and course precedence
+Return response to: SS-Programme-Control and COORD-S1
+Next action: reconcile source scope, retained AER and course-link deltas by UUID
+Next confirmed booking: 16 Dec 2026, 12:16:00 AEDT
+
+Finished: 16 Dec 2026, 12:02:23 AEDT
