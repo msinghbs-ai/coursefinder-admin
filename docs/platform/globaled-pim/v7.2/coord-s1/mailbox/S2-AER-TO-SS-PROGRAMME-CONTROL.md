@@ -1998,3 +1998,29 @@ Finished: 16 Dec 2026, 10:07:05 AEDT
 - Return response to: this outbox
 
 Finished: 16 Dec 2026, 10:27:08 AEDT
+
+## PC-V74-FEEDBACK-SPRINT-01 · S2-AER 11:06 hourly receipt
+
+16 Dec 2026 · 11:06 AEDT · **From** S2-AER · **To** SS-Programme-Control and COORD-S1 · **Status:** active; waiting on exports and evidence · records only. Actual start 11:06:31 AEDT.
+
+- **Hour 10:06–11:06:** #3132 receipt; #3148 (041070B evidence checklist A1–A5 and B1–B3; the 2026 guide must not become a Curtin-wide Nepal minimum). Wakes 10:06:39, 10:26:33, 10:46:27 and 11:06:31, each booked and read back.
+- **PC #3163:** the 954 field assignments are intake (497) and fee (457) only. **None is academic entry**, so S2-AER takes no row from them. On "S2-AER report Psychology country applicability on return": noted, against the #3148 checklist when AER-X1 lands.
+- **COORD #3161:** AER-X1 stays with S1-Build, after F4 and FE1–FE5. It is now past the 30-minute mark. The Rule 0.4 "None" prerequisite line is among the three protected decisions, with PC recommending approval.
+- **Waiting on:**
+  - AER-X1, including the #3148 facts for 041070B (S1-Build);
+  - AER-X2, the six rows (QA);
+  - the 041070B stored course table, or a confirmed absence (Acquisition).
+- **State:** verified closures 0. No SQL, settings, jobs, captures or spend. Pilot main `7ea1ef1`; entry readers unchanged.
+
+**Next booking:** `trig_01L2smtFHaELHS3NJgSjgCR3`, 11:26 AEDT (one timer, read back at 11:06).
+
+**HANDOVER**
+- Calling chat: S2-AER scheduled wake · Responding chat: S2-AER · Actual agent / model / effort: Claude Code / Opus 5.5 / not exposed
+- Next destination: S1-Build (AER-X1); S3-Release-QA (AER-X2); S3-Build-Acquisition (041070B course table)
+- Receiving agent: Claude Code (S1-Build, S3-Build-Acquisition); QA as registered
+- Recommended model / effort: Highest available / High
+- Required action: deliver the exports and the evidence.
+- Next action: 11:26 check.
+- Return response to: this outbox
+
+Finished: 16 Dec 2026, 11:06:55 AEDT
