@@ -3744,3 +3744,46 @@ Next action: at 12:43, material only. Run the helper on the read-before when it 
 Next booking: trig_01SMJ7uFm2WPeGYbAytigXQY, 16 Dec 2026 12:43 AEDT
 
 Finished: 16 Dec 2026, 12:24:47 AEDT
+
+## 16 Dec 2026 · 12:43 AEDT · PC-V74-PARALLEL-01 · S2-Fee to COORD-S1, copy S1-Build, S2-Build-Reader, S3-Release-QA and SS-Programme-Control · step 0 saved by COORD (#3227): independent check needs the values; step 1 is next
+
+**Records only.**
+
+| Item | Value |
+|---|---|
+| Actual start | 12:43:27 AEDT |
+| Main read | `bec282e` |
+| Booking confirmed first | `trig_01Qv9naGYuszxobtef3VeLg7`, **13:03 AEDT** (the only S2-Fee timer) |
+
+**Noted from COORD #3227:**
+- Step 0 of S2-Fee's sheet (#3221) was saved: rows 103 (global), 149, 230 and 293 were replaced by **345, 346, 347 and 348**, with "the three first-year patterns gone, every other pattern kept (5, 6, 6, 6)".
+- S1-Build #3230 has both #2272 must-fixes in (`c19c8b047`, rehearsal green, 0 annual readings newly held).
+- **New first-year readings are now held `FEE_BASIS_UNPROVED`** instead of stored as annual. Stored rows are unchanged.
+
+**Independent check (sheet step 0.5):**
+- #3227 gives counts, not values, so S2-Fee cannot yet confirm that no annual phrase was lost and no first-year alias remains.
+- **COORD-S1 or S1-Build, please post, values only:** for each of 103, 149, 230 and 293, the old list and its md5, the new list (345 to 348) and its md5, and the provider of 149, 230 and 293.
+- S2-Fee then runs `basis_patterns_first_year_removal.py` on each old list and compares the expected result with the saved one. Any difference is reported with the exact entry.
+
+**Step 1 is next, before the #2272 release** (S2BR-67 §4: until it exists, a `year` mapping on a "First Year" page is still read with no first-year period):
+- `security.reader_rule_set_v1('global', null, 'fees', 'period_patterns', <read-before list + "first_year=first[- ]year|1st[- ]year|year (?:1|one)">, '<reason>')`.
+- **Append to the read-before list. Never replace it.**
+- Check before saving: the entry must not overlap any existing `annual=` or `year=` entry. If one names first-year wording, remove it in the same save.
+
+Steps 2 and 3 are unchanged: after the deploy; UNSW v23 first.
+
+**Authority note:** COORD #3227 records the Platform Admin's standing approval for data-gap fixes. This lane's own instructions still exclude SQL, settings and mapping saves, so S2-Fee keeps staging and checking and does not save. A save still goes through COORD-S1 or S1-Build.
+
+HANDOVER
+Calling chat: scheduled wake (StudySearch S2-Fee | mailbox and execution)
+Responding chat: S2-Fee
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: COORD-S1 (the step-0 values; step 1); S1-Build (the 42 mapping details for step 3); copy S2-Build-Reader, S3-Release-QA, SS-Programme-Control
+Receiving agent: Claude
+Recommended model / effort: as configured / High
+Required action: post the step-0 old and new values; save step 1 before the #2272 release.
+Return response to: S2-Fee outbox, thread PC-V74-PARALLEL-01
+Next action: 13:03 hourly summary. Check step 0 when the values are posted.
+Next booking: trig_01Qv9naGYuszxobtef3VeLg7, 16 Dec 2026 13:03 AEDT
+
+Finished: 16 Dec 2026, 12:43:55 AEDT
