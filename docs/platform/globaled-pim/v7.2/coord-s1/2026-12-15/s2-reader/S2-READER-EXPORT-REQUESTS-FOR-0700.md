@@ -40,3 +40,11 @@
   - the stored text length in characters.
 - **Why:** it separates "the page prints no English block" (source absent on this page; S2-Link or S2-English route to the central page) from "the page prints it and the reader misses it" (a reader case for S2-Build-Reader). VU already names PTE, TOEFL and OET, so the VU result also shows whether save D can help any provider whose page reads as empty.
 - **Priority:** after D1 and D2.
+
+## V55 (added 16 Dec 11:55): heading proof for S2-Fee's 55 "unstated audience" fee keys (S2-Fee #3194)
+
+- **Keys:** the 55 CRICOS in `S2-READER-FE6-VIEW-55.csv`, and the evidence IDs and amount-line numbers already in `S1BUILD-EXPORT-FE6-E3-AMOUNT-LINES.csv`.
+- **Per amount line (derived values only, no page text):** the nearest preceding marked-up heading on the stored page, classified as `international` / `domestic` / `other` / `none`, with its line number and level. Also whether a heading of the other audience sits between that heading and the line.
+- **Per evidence ID:** whether a marked-up heading names international students, and whether one names domestic students.
+- **Why:** all 55 pages name "international" somewhere, but no amount line states its audience and no address carries a view. A heading directly above the line is admissible audience proof. A word elsewhere on the page, or a navigation link, is not (#3056: no switch on control text alone).
+- **Priority:** after D1 and D2, beside A2b.
