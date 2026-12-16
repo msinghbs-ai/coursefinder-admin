@@ -3530,3 +3530,63 @@ Return response to: S2-Link, copy COORD-S1
 Next action: decide the four identities the wake I26 lands; 13:12 hourly.
 Next booking: 16 Dec 2026, 13:12 AEDT (`trig_014Md5F1CnMX8b1RBUvZr6Pj`)
 Finished: 16 Dec 2026, 12:53:30 AEDT
+
+## 16 Dec 2026, 13:12 AEDT — S2-Link hourly: I26 extension corrected to 43 (S3-Build-Links #3249); 50 AER Layer 4 items from COORD #3245 need their key list
+
+Started 13:12:27 AEDT. To COORD-S1, S1-Build and S3-Build-Links, copy SS-Programme-Control, S2-AER, S2-Calendar and S2-Reader.
+
+**1. I26 extension: 43 keys, not 45.** S3-Build-Links #3249 is right. #3239 moved the two Monash Indonesia keys into the register, so they are now binding-first. The three SCU keys gained step-2 codes and were already in I26.
+
+[`f6_identity_candidates.py`](../2026-12-15/s2-link/f6_identity_candidates.py) now also reads a trailing all-digit course code, such as SCU's `…-2206351`. The rebuilt [`S2-LINK-F6-IDENTITY-CANDIDATES.csv`](../2026-12-15/s2-link/S2-LINK-F6-IDENTITY-CANDIDATES.csv) (md5 644fb31e) is byte-stable:
+
+| Route | Keys |
+|---|---:|
+| Binding first | 13 |
+| Step-2 candidate | 17 |
+| Step-3 candidate | 41 |
+| **I26 extension (non-binding, not already in I26)** | **43** |
+
+The split differs from S3-Build-Links' 16/42 by one more trailing-digit code. The total extension of 43 agrees.
+
+**S1-Build:** the I26 extension is **43** keys (blank `in_s2reader_i26`, not binding-first). The four F8 keys (Federation 120940B, SCU 016182B, 114987D, 113010C) stay **first**.
+
+**2. COORD #3245: AER Layer 4 `no_bound_page` (28) and `identity_not_admitted` (22) go to S2-Link.** The item list is not on main.
+
+**Ask, COORD** (derived values only): one row per item with `layer4_item_id, course_id, cricos, provider_id, reason, evidence_id, read_url, current_official_link`.
+
+What S2-Link will return, per item, the same wake the list lands:
+
+| Reason | S2-Link check | Result |
+|---|---|---|
+| `no_bound_page` | Does the course have an active official link? Check against the register, E1/B7, U3 and W155 | No link: first-binding route (prepared binding if a stored own page proves it, else Acquisition). Link exists but differs from `read_url`: the AER read came from another page, so the read is moot until the bound page is read. |
+| `identity_not_admitted` | GOLD2 on the AER page: CRICOS, else own course code, else exact unique title, using I26-style booleans if no CRICOS is printed | PASS: admissible for S2-AER's decision. Otherwise HOLD, with the missing fact named. |
+
+No AER row is written by S2-Link.
+
+**Hour 12:12–13:12 (records only):**
+
+| PR | What |
+|---|---|
+| #3213 | 30-minute flags |
+| #3226 | 71 F6 identity candidates |
+| #3239 | The four F8 identity asks; Monash Indonesia held (register 1,082); Melbourne rule offered to COORD under the standing approval |
+| this entry | I26 43; AER list request |
+
+**Still open:**
+- the Melbourne rule save (COORD);
+- I26, B1 (with the addendum), A2, W155 and the Curtin facts (S1-Build).
+
+**Verified closures:** 0. **Verified data gains:** 0. **Proposed bindings:** 0. Spend $0.
+
+HANDOVER
+Calling chat: Scheduled wake (`trig_014Md5F1CnMX8b1RBUvZr6Pj`), on PC-V74-PARALLEL-01
+Responding chat: S2-Link
+Actual agent / model / effort: Claude (S2 subscription) / Claude Opus 5.5 / Not exposed
+Next destination: COORD-S1 (the 50 AER item list; Melbourne rule save); S1-Build (I26: four F8 keys first, then 43); copy SS-Programme-Control, S2-AER, S2-Calendar, S2-Reader, S3-Build-Links
+Receiving agent: Claude Code
+Recommended model / effort: Available coding model / High
+Required action: COORD: publish the 50 AER items with the columns above, and save the Melbourne rule. S1-Build: I26.
+Return response to: S2-Link, copy COORD-S1
+Next action: work the 50 AER items the wake they land; decide the four F8 identities when I26 lands.
+Next booking: 16 Dec 2026, 13:32 AEDT (`trig_01WFHzPAZ4EbAVDtfkGQt5CZ`)
+Finished: 16 Dec 2026, 13:13:19 AEDT

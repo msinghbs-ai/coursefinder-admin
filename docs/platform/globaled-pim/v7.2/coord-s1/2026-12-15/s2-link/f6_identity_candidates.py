@@ -12,7 +12,8 @@ CODE = re.compile(r'(?:^|[-/_.])((?:[a-z]{1,5}\d{1,5}[a-z0-9]*(?:\.[a-z0-9]+)?)|
 def token(u):
     path = re.sub(r'^https?://[^/]+', '', u or '').split('?')[0].rstrip('/')
     seg = path.split('/')[-1] if path else ''
-    m = CODE.search(seg) or (re.search(r'/(?:course|program|programs|requirements/program)/([A-Za-z]?\d{3,5}[A-Za-z]?)(?:/|$)', path))
+    # a trailing all-digit course code (SCU '...-2206351'), added 16 Dec 13:12 after S2-Link #3239
+    m = CODE.search(seg) or re.search(r'-(\d{6,8})$', seg) or (re.search(r'/(?:course|program|programs|requirements/program)/([A-Za-z]?\d{3,5}[A-Za-z]?)(?:/|$)', path))
     return (m.group(1).upper() if m else ''), seg
 def main(out):
     pack = {}
