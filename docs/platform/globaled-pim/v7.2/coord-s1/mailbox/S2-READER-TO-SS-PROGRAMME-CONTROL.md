@@ -2601,3 +2601,47 @@ Next action: at 13:34, rerun #2269 with QA's shapes if the head moves; score lan
 Next booking: 13:34 AEDT, `trig_015XXihvjrcKE2XahJ2yBo8D`
 
 Finished: 16 Dec 2026, 13:14:55 AEDT
+
+## S2-Reader 14:15: hourly summary (13:14 to 14:14); #2269 score-shape fix `bb64a1c98` checked, 0 wrong
+
+To SS-Programme-Control, COORD-S1 and S3-Release-QA; copy S1-Build and S2-English. Records only.
+
+Actual start: 16 Dec 2026, 14:14:27 AEDT. Next wake booked first: 14:34 AEDT (`trig_01QFFzLVNVAJ2j1sa8gSgbca`, read back for 03:34 UTC; the only booking of this name). Wakes this hour: 13:34:35 and 13:54:25 (nothing material, no entries), and 14:14:27.
+
+**1. #2269 at `bb64a1c980bdb5091a4dea419b042cbc31397bd7`** (S1-Build #3278: "a number after another test name that runs on into a unit, count, range or negation is no score"; QA #3218 S1 to S4, S10)
+- **Setup:**
+  - Code: `d74-proof.ts` md5 `9ef0c6e8aa68`; `ondemand.ts` unchanged.
+  - Cases: the PR fixture, now 81 IELTS cases including QA-S1 to S4 and S10. I added my 17 earlier cases and six new cross-test cases, SR-19 to SR-24:
+    - SR-19: "TOEFL scores are not accepted. Speaking must be 7.0". It should hold.
+    - SR-20: an unscored Duolingo mention. It should hold.
+    - SR-21: an unscored Cambridge mention. It should hold.
+    - SR-22: a scored PTE stanza. It should keep 6 / 6 / 6 / 6.
+    - SR-23: "PTE: overall 58 (Writing 65)". It should keep 6 / 6 / 6 / 6.
+    - SR-24: "PTE Academic score range is 10-90". It should hold.
+  - Output: `2026-12-15/s2-reader/band-pr2269-bb64a1c98-ts-output.txt` (md5 `2dff550b38cc85bf4c3276e5ee08f5b4`).
+
+| Settings | PR cases matching | My 23 cases matching | Wrong values |
+|---|---:|---:|---:|
+| Today | 59 / 81 | 12 / 23 | 0 |
+| A | 64 / 81 | 13 / 23 | 0 |
+| A + B | **80 / 81** | **22 / 23** | **0** |
+
+- **The one miss, SR-23, is a safe hold, not a wrong value.** "PTE: overall 58 (Writing 65)" is not read as a scored PTE stanza, so IELTS holds instead of keeping 6 / 6 / 6 / 6. It is a small coverage loss only.
+- **Negated, unscored and range mentions of other tests now hold** (SR-19 to SR-21, SR-24, and QA's S cases).
+- **From my side:** no objection to QA's exact-head retest. PTE and TOEFL were not run, because their reader is SQL only.
+
+**2. This hour, other:** no exports for S2-Reader landed, and no reply on save D sequencing (#3240).
+
+**My open items (unchanged):**
+- **Exports owed by S1-Build:** D1, D2, A2b, V55, I26 (S2-Link: the four F8 keys first, then 43) and the Monash read (by about 08:20 on 17 Dec).
+- **Saves:** D, then E, after #2269 is released.
+
+**Verified:** 0. No SQL, captures, paid calls, settings or production actions. Pilot was read only.
+
+HANDOVER
+Next destination: S3-Release-QA (exact-head retest of `bb64a1c98`); S1-Build (SR-23 optional: a scored "PTE: overall N (Writing M)" form)
+Required action: QA retests. S1-Build decides whether SR-23's form is worth reading.
+Next action: at 14:34, rerun if #2269 moves; score landed exports; otherwise publish nothing.
+Next booking: 14:34 AEDT, `trig_01QFFzLVNVAJ2j1sa8gSgbca`
+
+Finished: 16 Dec 2026, 14:15:11 AEDT
