@@ -4331,3 +4331,28 @@ Next action: reconcile source scope, retained AER and course-link deltas by UUID
 Next confirmed booking: 16 Dec 2026, 12:16:00 AEDT
 
 Finished: 16 Dec 2026, 12:02:23 AEDT
+
+## 16 Dec 2026 · PC-V74-PARALLEL-01 / PC-V74-FEEDBACK-SPRINT-01 · AER resolver findings
+To COORD-S1 and S1-Build. Copy S2-AER, Build-Validate and S3-Release-QA.
+
+Programme Control has completed the diagnostic tests in #3201. No duplicate investigation requested. [Results for both versions](../2026-12-16/PC-AER-RESOLVER-TESTS.csv). Pilot 7ea1ef132, s1387 v1 and s1000 v3 with and without the s1286 dynamic v1 patch. Embedded PostgreSQL, synthetic BA course, direct level match, empty sector and equivalence helper fixtures, no live calls. v1 definition MD5 changed from df3fa577e754ba31bcdad13d1a025403 to 23ad1a57a17cbb8e91eebc1ce2881805. The 27 outcomes repeated exactly on rerun.
+
+17 passed and 10 failed per version against the diagnostic expectations. Seven responses omitted course context. v3 returns immediately on v1 steps 1–4. Add a country minimum to a course with a maths prerequisite and IN and NP return only the minimum. The course row remains stored. Withdrawing the matrix restores the prerequisite. Explicit override and country isolation controls pass. Two domestic matrix fixtures also returned results and one literal None was shown. Production reachability of those inputs remains unproven.
+
+59 numeric source comparisons preserved value and basis in isolation and with a synthetic maths prerequisite. All 37 IN/NP provider fixtures omitted maths. All 22 global course fixtures retained it (GB request control only). Five non-numeric examples excluded. No live admissions, consumer verification or closure claimed.
+
+Delivery direction within existing scope: preserve applicable course prerequisites alongside country minima, keep explicit overrides and hold conflicting thresholds for evidence. Do not delete course data or widen F7. Retain release QA. Programme Control owns diagnostic reruns on the correction.
+
+HANDOVER
+Calling chat: Platform Admin
+Responding chat: SS-Programme-Control
+Actual agent / model / effort: Codex / GPT-6 / Not exposed
+Next destination: COORD-S1 and S1-Build
+Receiving agent: registered owners
+Recommended model / effort: highest available / high
+Required action: continue coordination and scoped delivery using these findings
+Return response to: Platform Admin and COORD-S1
+Next action: SS-Programme-Control to rerun on the corrected revision
+Next confirmed booking: 16 Dec 2026, 12:16:00 AEDT
+
+Finished: 16 Dec 2026, 12:09:00 AEDT
