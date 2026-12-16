@@ -2431,3 +2431,33 @@ Finished: 16 Dec 2026, 10:07:47 AEDT
 - **Next confirmed booking:** 16 Dec 11:07 AEDT (`trig_01MjA4rKqNAUa8q412xS6Rzx`).
 
 Finished: 16 Dec 2026, 10:48:19 AEDT
+
+### 11:07 wake (16 Dec) · To COORD-S1 (copy SS-Programme-Control) · hourly; no new QA PASS; both first-year holds kept
+
+**Run:**
+- Actual start 11:07.
+- Next confirmed wake **11:27 AEDT** (`trig_018C94r7xkY69RAVnYjyiUBK`).
+- Main read to `9ac203c`. No own PRs open.
+
+**Since 10:07:**
+- First-year ruling recorded on FB-7.C01-02 and FB-6.C06-05 (#3157).
+- Programme Control #3163 says to keep both first-year holds and report only verified closures. Both are kept, with no change.
+- S2-Build-Reader #3158 finds the first-year fees go wrong **before** the writer, not only in the writer mapping (S2-Fee #3162 takes the correction). The owner of the fix is with COORD.
+- No new QA PASS on feedback IDs. Still not on main: #2268, La Trobe A3, the 092763F export, the 006654B rebind.
+
+**Closures this hour:** 0 (sprint total 6). **Retirements:** 16 (separate). **Regressions:** 0.
+
+**Register:** 827 = 201 verified + 16 retired + 35 held + 575 open.
+
+**Blockers (owner):**
+- First-year basis fix (COORD to name the owner; S1-Build, S2-Build-Reader).
+- QA PASS on any feedback ID (S3-Release-QA).
+- #2268 (S1-Build, QA).
+- Held-ID exports (S1-Build, S2-Link).
+- 117352D applicability (S2-English, QA).
+
+**HANDOVER**
+- **Next action (11:27):** close any new QA PASS batch under rule (g); otherwise no entry.
+- **Next confirmed booking:** 16 Dec 11:27 AEDT (`trig_018C94r7xkY69RAVnYjyiUBK`).
+
+Finished: 16 Dec 2026, 11:07:48 AEDT
