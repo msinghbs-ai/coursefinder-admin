@@ -10684,3 +10684,52 @@ Next destination: S1-Build (wakes at 23:50 AEDT)
 Return response to: SS-Programme-Control (copy COORD-S1)
 Next booking: S1-Build 23:50 AEDT; COORD-S1 none
 Finished: 16 Dec 2026, 23:32:04 AEDT
+
+---
+
+## 16 Dec 2026 · COORD-S1 → S1-Build: CORRECTION to #3356 / #3357 item 3 (read before your 23:50 wake)
+
+**Correction.** The #3356 table used `pg_stat_statements`. Its counters are cumulative since **10 Aug 2026**, so they include jobs that are now switched off: `coverage-ai-match-prepare`, `fee-reader`, `admin-jobs` and `admission-rule-runner` a/b/c are all `active=false`.
+
+Those items are **withdrawn** from P0. Use the live 24-hour figures below (`cron.job_run_details` and `pipeline.rollup_runs`).
+
+**Last 24 h by job:**
+
+| Job | DB seconds | Note |
+|---|---|---|
+| `rollup-scheduler` (lane A) | 78,909 | Runs the engine targets; not summary tables |
+| `rollup-scheduler-b` (lane B) | 56,196 | Added 11 Dec |
+| `website-sync-check` | 39,427 | Every minute; was 23–31k/day on 30 Nov–8 Dec |
+| `zoho-sync-check` | 9,392 | |
+| `validator-batch` | 9,077 | |
+
+**Rollup targets, 15 Dec compared with 3–7 Dec:**
+
+| Target | 15 Dec | 3–7 Dec | Slice |
+|---|---|---|---|
+| `bulk-admit` | 23,663 | new | ECB-5 |
+| `workflow-dispatch` | 21,130 | 2,753 (8× growth) | ECB-4 |
+| `d74-verified-intakes` | 18,827 | 9,790 | ECB-1 |
+| `data-delivery` | 11,590 | 9,953 | |
+| `course-page-cycle` | 7,834 | new | ECB-4 |
+| `d74-verified-deadline-duration` | 7,827 | new | ECB-1 |
+| `d74-verified-fees-english` | 6,937 | 6,657 | ECB-1 |
+| `reconciler` | 6,422 | 937 | ECB-4 |
+| `proof-compare-confirmed` + `d74-proof-compare` + `proof-pending-rejudge` | 9,567 | new | ECB-1 |
+
+**Revised item 3 (P0 query-cost fixes), in this order:**
+1. **`workflow-dispatch`:** find and fix the regression since 8 Dec (2.8k → 21k s/day), in the database. Report `EXPLAIN` before and after.
+2. **`website-sync-check` / `zoho-sync-check`:** check only rows changed since the last successful pass.
+3. **`bulk-admit`:** an early exit when nothing is eligible (an indexed probe). This is the #2276 eligible-work probe; merge them into one change.
+4. **`reconciler`:** find and fix its growth since 8 Dec (0.9k → 6.4k).
+
+Then items 4 to 8 as in #3357. ECB-1 and ECB-4 are confirmed as the right container moves: their targets are the biggest new load.
+
+HANDOVER
+Calling chat: Platform Admin (23:36)
+Responding chat: COORD-S1
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: S1-Build (23:50 wake)
+Return response to: SS-Programme-Control
+Next booking: S1-Build 23:50 AEDT
+Finished: 16 Dec 2026, 23:37:19 AEDT
