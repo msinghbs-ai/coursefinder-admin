@@ -1,0 +1,15 @@
+provider,candidate_courses,proposal_id,approved_on,source_url,period,date,rule_b_reading_for_candidates
+Monash,096697A 096866M,ad9a7a0e-72bc-43e4-b41d-63beaa0eca0c,2026-12-09,https://www.monash.edu/study-abroad/inbound/apply/key-dates,semester one,2027-03-01,"Candidates print commencement 11 Jan 2027: no approved January period; HOLD"
+Monash,096697A 096866M,ad9a7a0e-72bc-43e4-b41d-63beaa0eca0c,2026-12-09,https://www.monash.edu/study-abroad/inbound/apply/key-dates,semester two,2027-07-26,
+Southern Cross,016182B 114987D 113010C,dd506894-b652-4142-bf0e-336e21ff6c52,2026-12-08,https://www.scu.edu.au/media/scu-dep/staff/governance-and-records/academic-board/principal-dates/SCU-2027-Teaching-Dates---Terms.pdf,term 1,2027-03-08,"Candidates print Term 1 1 Mar / Term 3 3 Jul / Term 5 5 Oct: day equals term number on every line (likely classifier artefact) and none equals the approved date; HOLD and recheck the lines"
+Southern Cross,016182B 114987D 113010C,dd506894-b652-4142-bf0e-336e21ff6c52,2026-12-08,(same),term 2,2027-05-03,
+Southern Cross,016182B 114987D 113010C,dd506894-b652-4142-bf0e-336e21ff6c52,2026-12-08,(same),term 3,2027-07-05,
+Southern Cross,016182B 114987D 113010C,dd506894-b652-4142-bf0e-336e21ff6c52,2026-12-08,(same),term 4,2027-08-30,
+Southern Cross,016182B 114987D 113010C,dd506894-b652-4142-bf0e-336e21ff6c52,2026-12-08,(same),term 5,2027-10-25,
+Federation,120940B,fd71e9d5-6d51-40c8-ae12-8987b21b1753,2026-12-09,https://www.federation.edu.au/siteassets/files/students/important-dates/standard_important_dates_2027.pdf,late summer semester,2027-01-04,
+Federation,120940B,fd71e9d5-6d51-40c8-ae12-8987b21b1753,2026-12-09,(same),semester one,2027-03-01,"Candidate prints intake 01 Mar 2027 = approved semester one 2027-03-01: Rule B PASS once identity is proved"
+Federation,120940B,fd71e9d5-6d51-40c8-ae12-8987b21b1753,2026-12-09,(same),winter semester,2027-04-27,
+Federation,120940B,fd71e9d5-6d51-40c8-ae12-8987b21b1753,2026-12-09,(same),semester two,2027-07-26,
+Federation,120940B,fd71e9d5-6d51-40c8-ae12-8987b21b1753,2026-12-09,(same),spring semester,2027-09-01,
+Federation,120940B,fd71e9d5-6d51-40c8-ae12-8987b21b1753,2026-12-09,(same),summer semester,2027-11-22,
+Victoria University,103279A 105068G,NONE,,,,,"No approved, not-withdrawn 2027 calendar decision exists for VU: qualify VU's official 2027 calendar under the 08 Dec 11:43 standing approval, then Rule B"
