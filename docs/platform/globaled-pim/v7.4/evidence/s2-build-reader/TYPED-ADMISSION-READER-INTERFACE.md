@@ -212,3 +212,10 @@ It gives, for fees and intakes: how many values are direct proof, report only an
 - A first-year fee is never direct proof of an annual one, and the reverse, even when a university's annual wording includes "first year".
 - **A university's lists must name `first_year`**, as a basis (`fees.period_patterns`: `first_year=…`) or as a fee meaning (`fees.fee_role_patterns`: `first_year=…`, which holds the fee). Without it no fee is direct proof (`(first_year_rule)`). S2-Fee's v3.1 lists already name it.
 - **Part 2:** leave `first_year` out of the accepted `fee_bases` until the writer keeps it as its own basis.
+
+## 18. Part 1e: the platform's first-year wording (added 16 Dec 2026, 11:30)
+`s1966-part1e.patch` applies on top of parts 1c and 1d. It replaces the second and third points of section 17.
+- `typed_settings_v1` also sends `first_year_patterns`: the `first_year=` entries of the **platform-wide** `fees.period_patterns` row. They are read beside a university's own lists, and no university list can replace or narrow them.
+- A line that the platform wording calls first-year and a university's list calls annual has two bases, so it is not direct proof of either.
+- **With no platform wording no fee is direct proof** (`(first_year_rule)`), whatever a university's lists name. Intakes are not affected.
+- No new rule key and no value is shipped. Setting the row is configuration, after release and with a reason.

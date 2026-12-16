@@ -1,0 +1,145 @@
+diff --git a/supabase/functions/coverage-sweep/typed-candidates.ts b/supabase/functions/coverage-sweep/typed-candidates.ts
+index 5bb0a25ae..f6eee581f 100644
+--- a/supabase/functions/coverage-sweep/typed-candidates.ts
++++ b/supabase/functions/coverage-sweep/typed-candidates.ts
+@@ -14,7 +14,7 @@ export type TypedContext = { provider_id?: string; course_id?: string; evidence_
+ // "name=pattern" entries, as fees.period_patterns (PostgreSQL regular expressions, case ignored). Role "commencement" is the only role that may date an intake,
+ // and role "tuition" the only one whose amount may be a course fee: any other name (a deposit, another audience's price) is a hold that says which.
+ // audience_patterns: role "international" is the only audience whose value may be offered.
+-export type TypedRules = { audience_patterns?: string[]; date_role_patterns?: string[]; fee_role_patterns?: string[]; currency_patterns?: string[]; period_patterns?: string[]; note_patterns?: string[] }
++export type TypedRules = { audience_patterns?: string[]; date_role_patterns?: string[]; fee_role_patterns?: string[]; currency_patterns?: string[]; period_patterns?: string[]; first_year_patterns?: string[]; note_patterns?: string[] }
+ export type TypedCandidate = { v: string; field: "fees" | "intakes"; ordinal: number; disposition: "candidate" | "hold"; holds: string[]; missing: string[]
+   identity: { provider_id: string | null; course_id: string | null; printed_codes: string[] }; audience: "international" | "unproved"
+   target_year: number; observed_year: { value: number | null; basis: string | null; quote: string | null }; value: Record<string, unknown>
+@@ -417,10 +417,12 @@ export function typedCandidates(reading: any, m: any, ctx: TypedContext, rules:
+     audience(c, stands, AN_AMOUNT)
+     // the basis is proved where the amount stands: exactly one basis named on its line or column, and it is the one the reading gives (year and
+     // annual are one family, as security.fee_basis_family_v1 has it). The words come from fees.basis_patterns (sent as annual=...) and fees.period_patterns
+-    const per = stands.map((k) => k ? [...new Set(hits(named(rules.period_patterns, true), `${k.line}\n${k.column ?? ""}`).map((h) => h.name))] : [])
++    const first = named(rules.first_year_patterns, true).filter((n) => n.name === "first_year")
++    const per = stands.map((k) => k ? [...new Set(hits([...named(rules.period_patterns, true), ...first], `${k.line}\n${k.column ?? ""}`).map((h) => h.name))] : [])
+     if (!per.every((x) => x.length === 1 && x[0] === String(basis ?? "").toLowerCase().replace(/^year$/, "annual"))) c.proof.words.push("(basis)")
+-    // a first-year fee is never an annual one (Programme Control D-CQU-2), and some settings count its wording as annual: until a list names first_year, as a basis or as a fee meaning, no fee is direct
+-    if (![...named(rules.period_patterns, true), ...named(rules.fee_role_patterns, true)].some((n) => n.name === "first_year")) c.proof.words.push("(first_year_rule)")
++    // a first-year fee is never an annual one (Programme Control D-CQU-2), and a university's own lists may count its wording as annual or name only part of it:
++    // the platform's own first-year wording is read beside them, so no university list can narrow it. Without that wording no fee is direct
++    if (!first.length) c.proof.words.push("(first_year_rule)")
+     if (role.basis === "rule_missing") c.holds.push("fee_role_rule_missing")
+     else if (role.role !== "tuition") c.holds.push(`fee_role_${role.role ?? "unproved"}`)
+     c.value = { amount, currency: cur?.length === 1 && !foreign ? cur[0] : null, basis, basis_quote: fee.period_quote ?? null, fee_role: role.role, fee_role_basis: role.basis }
+diff --git a/supabase/migrations/20261217171600_cf247_s1966_typed_candidate_admission_part1.sql b/supabase/migrations/20261217171600_cf247_s1966_typed_candidate_admission_part1.sql
+index f244d8d02..cb0c9f0c3 100644
+--- a/supabase/migrations/20261217171600_cf247_s1966_typed_candidate_admission_part1.sql
++++ b/supabase/migrations/20261217171600_cf247_s1966_typed_candidate_admission_part1.sql
+@@ -168,7 +168,9 @@ returns jsonb language sql stable security definer set search_path = '' as $fn$
+   select jsonb_build_object('ready', not exists (select 1 from stop), 'reasons', coalesce((select jsonb_agg(s.why order by s.why) from stop s), '[]'::jsonb),
+     'sources', (select jsonb_object_agg(g.list, g.src) from got g),
+     'settings', case when not exists (select 1 from stop) then jsonb_build_object('rules', (select jsonb_object_agg(g.list, g.v) from got g) || jsonb_build_object('period_patterns',  -- the two fee basis rules the D74 fee proof already uses: no new key
+-        (select coalesce(jsonb_agg('annual=' || b.x), '[]'::jsonb) from jsonb_array_elements_text(coalesce(security.reader_rule_v1(p_provider, 'fees', 'basis_patterns', null), '[]'::jsonb)) b(x)) || coalesce(security.reader_rule_v1(p_provider, 'fees', 'period_patterns', null), '[]'::jsonb)),
++        (select coalesce(jsonb_agg('annual=' || b.x), '[]'::jsonb) from jsonb_array_elements_text(coalesce(security.reader_rule_v1(p_provider, 'fees', 'basis_patterns', null), '[]'::jsonb)) b(x)) || coalesce(security.reader_rule_v1(p_provider, 'fees', 'period_patterns', null), '[]'::jsonb),
++        -- the platform's first-year wording (the first_year= entries of the global fees.period_patterns), beside the university's own lists and never replaced by them
++        'first_year_patterns', (select coalesce(jsonb_agg(y.x), '[]'::jsonb) from jsonb_array_elements_text(coalesce(security.reader_rule_v1(null, 'fees', 'period_patterns', null), '[]'::jsonb)) y(x) where lower(btrim(split_part(y.x, '=', 1))) = 'first_year')),
+       'context', jsonb_build_object('mapping_id', p_mapping_id, 'mapping_version', p_version, 'mapping_digest', encode(sha256(convert_to(p_stored::text, 'UTF8')), 'hex'), 'evidence_role', p_evidence_role)) end)
+ $fn$;
+ revoke all on function security.typed_settings_v1(uuid, text, int, jsonb, jsonb, text, boolean) from public, anon, authenticated;
+diff --git a/tests/fixtures/s1966/outcome-cases.mjs b/tests/fixtures/s1966/outcome-cases.mjs
+index b9e965941..dfb3c023b 100644
+--- a/tests/fixtures/s1966/outcome-cases.mjs
++++ b/tests/fixtures/s1966/outcome-cases.mjs
+@@ -4,7 +4,7 @@ import { createHash } from 'node:crypto'
+ import * as od from '../../../supabase/functions/coverage-sweep/ondemand.ts'
+ import * as tc from '../../../supabase/functions/coverage-sweep/typed-candidates.ts'
+ const M = { page_view: { marker: 'International' }, fee: { period: 'annual' }, patterns: { fee: '(?:Tuition|Total) fee {year}: A[$]([0-9,]+)', intakes: [{ kind: 'dated', re: '(?<day>\\d{1,2})\\s+(?<month>[A-Z][a-z]+)\\s+(?<year>{year})' }] } }
+-const R = { audience_patterns: ['international=international students', 'domestic=domestic students'], fee_role_patterns: ['tuition=tuition fee', 'total=total fee'], date_role_patterns: ['commencement=classes start', 'event=open day'], currency_patterns: ['AUD=A[$]'], period_patterns: ['first_year=first[- ]year', 'annual=per year'], note_patterns: ['note=superseded|withdrawn|no longer (?:valid|current|apply)|correction|(?:above|preceding|previous) (?:fees?|dates?|values?|figures?|course)'] }
++const R = { audience_patterns: ['international=international students', 'domestic=domestic students'], fee_role_patterns: ['tuition=tuition fee', 'total=total fee'], date_role_patterns: ['commencement=classes start', 'event=open day'], currency_patterns: ['AUD=A[$]'], first_year_patterns: ['first_year=first[- ]year|1st[- ]year|year (?:1|one)'], period_patterns: ['annual=per year'], note_patterns: ['note=superseded|withdrawn|no longer (?:valid|current|apply)|correction|(?:above|preceding|previous) (?:fees?|dates?|values?|figures?|course)'] }
+ const url = 'https://uni.invalid/courses/x', sha = (h) => createHash('sha256').update(h).digest('hex'), pg = (b) => `<html><body><h1>Synthetic Course</h1><h2>International students</h2>${b}</body></html>`
+ const read = (h) => { const t = od.prepareText(h), f = od.readFields(t, M, 2027, url, h); return { ok: true, fee: f.fee ?? null, fee_status: f.fee_status, fee_period: f.fee_period ?? null, intakes: f.intakes, intake_status: f.intake_status, typed_candidates: tc.typedCandidates(f, M, { provider_id: 'p1', evidence_id: 'e1', source_sha256: sha(h), url, evidence_role: 'course_page', mapping_id: 'm1', mapping_version: 1, mapping_digest: 'd1', reader_build: 'b1', target_year: 2027 }, R, { text: t, raw: h }) } }
+ const live = (h, o = {}) => ({ provider_id: 'p1', course_id: 'c1', bound_course_id: 'c1', evidence_id: 'e1', evidence_role: 'course_page', sha256: sha(h), url, variant: null, mapping_id: 'm1', mapping_version: 1, mapping_digest: 'd1', reader_build: 'b1', target_year: 2027, audience: 'international', currency: 'AUD', fee_basis: 'annual', evidence_roles: ['course_page', 'fee_schedule'], fee_bases: ['annual', 'year'], campuses: ['North'], unstated_campus: 'allow', stops: [], ...o })
+diff --git a/tests/fixtures/s1966/qa-cases.mjs b/tests/fixtures/s1966/qa-cases.mjs
+index 055cc13c4..0b00f8845 100644
+--- a/tests/fixtures/s1966/qa-cases.mjs
++++ b/tests/fixtures/s1966/qa-cases.mjs
+@@ -3,7 +3,7 @@
+ import * as od from '../../../supabase/functions/coverage-sweep/ondemand.ts'
+ import * as tc from '../../../supabase/functions/coverage-sweep/typed-candidates.ts'
+ export const Y = 2027
+-export const R = { audience_patterns: ['international=international (?:students?|applicants?|fee-paying(?: students?)?)', 'domestic=domestic|australian (?:citizens?|students?|residents?)|local students?'], fee_role_patterns: ['tuition=tuition fee|estimated annual fee', 'total=total', 'neutral=annual'], period_patterns: ['first_year=first[- ]year', 'annual=annual|per year', 'total=total'], note_patterns: ['note=superseded|withdrawn|no longer (?:valid|current|apply)|correction|(?:above|preceding|previous) (?:fees?|dates?|values?|figures?|course)'], date_role_patterns: ['commencement=classes start', 'event=open day'], currency_patterns: ['AUD=\\yAUD|\\yA[$]'] }
++export const R = { audience_patterns: ['international=international (?:students?|applicants?|fee-paying(?: students?)?)', 'domestic=domestic|australian (?:citizens?|students?|residents?)|local students?'], fee_role_patterns: ['tuition=tuition fee|estimated annual fee', 'total=total', 'neutral=annual'], first_year_patterns: ['first_year=first[- ]year|1st[- ]year|year (?:1|one)'], period_patterns: ['annual=annual|per year', 'total=total'], note_patterns: ['note=superseded|withdrawn|no longer (?:valid|current|apply)|correction|(?:above|preceding|previous) (?:fees?|dates?|values?|figures?|course)'], date_role_patterns: ['commencement=classes start', 'event=open day'], currency_patterns: ['AUD=\\yAUD|\\yA[$]'] }
+ export const M = { page_view: { marker: 'International' }, fee: { period: 'annual' }, patterns: { fee: '(?:Tuition|Estimated annual) fee(?: {year})?:? (?:(?:AUD|USD|CAD) [$]|A[$]|AUD )([0-9,]+)', intakes: [{ kind: 'dated', re: '(?<day>\\d{1,2})\\s+(?<month>[A-Z][a-z]+)\\s+(?<year>{year})' }] }, year_context: [{ source: 'text', re: 'Fees {year}' }] }
+ export const CONTEXT = { provider_id: 'p', evidence_id: 'e', source_sha256: 'a'.repeat(64), evidence_role: 'course_page', mapping_id: 'm', mapping_version: 1, mapping_digest: 'd', reader_build: 'b', target_year: Y }
+ export const read = (b, m = M) => { const h = `<html><body><h1>Synthetic Course</h1>${b}</body></html>`, t = od.prepareText(h), f = { ...od.readFields(t, m, Y, 'https://u.invalid/c', h), international_view: true }; return tc.typedCandidates(f, m, CONTEXT, R, { text: t, raw: h }) }
+diff --git a/tests/uat/cf-247-s1966-typed-candidate-admission-contract.spec.mjs b/tests/uat/cf-247-s1966-typed-candidate-admission-contract.spec.mjs
+index d24b5cedd..1b1cafcc7 100644
+--- a/tests/uat/cf-247-s1966-typed-candidate-admission-contract.spec.mjs
++++ b/tests/uat/cf-247-s1966-typed-candidate-admission-contract.spec.mjs
+@@ -43,6 +43,7 @@ test('what may be written is the gate\'s own row with its place, never a bare va
+ })
+ test('a rule list never switches a provider on', () => {
+   const m = MIG(), f = m.slice(m.indexOf('create or replace function security.typed_settings_v1('))
++  expect(f).toContain("security.reader_rule_v1(null, 'fees', 'period_patterns', null)")  // the platform's first-year wording is read beside a university's own lists (Programme Control #3177)
+   expect(f).toContain("select 'this university and field are not switched on' where p_switched_on is distinct from true")
+   expect(f).toContain("is a shared list, not the university''s own")
+ })
+diff --git a/tests/uat/cf-247-v74-reader-typed-candidates-contract.spec.mjs b/tests/uat/cf-247-v74-reader-typed-candidates-contract.spec.mjs
+index 12a722c87..c52a30450 100644
+--- a/tests/uat/cf-247-v74-reader-typed-candidates-contract.spec.mjs
++++ b/tests/uat/cf-247-v74-reader-typed-candidates-contract.spec.mjs
+@@ -235,9 +235,10 @@ test('a section that prints values keeps its audience to itself (S3-Build-Acquis
+ })
+ // Engine-TypedCandidateAdmission (offline preparation): only direct proof may ever be admitted; every other candidate is for the report
+ test('first-year and annual fees are never mixed, whichever wording a setting counts as annual (Programme Control D-CQU-2)', () => {
+-  const run = (line, period, period_patterns, fee_role_patterns = ['tuition=tuition fee', 'neutral=indicative|first[- ]year|annual|per year']) => {
++  const ALL = ['first_year=first[- ]year|1st[- ]year|year (?:1|one)']  // the platform's own wording
++  const run = (line, period, period_patterns, fee_role_patterns = ['tuition=tuition fee', 'neutral=indicative|first[- ]year|annual|per year'], first_year_patterns = ALL) => {
+     const raw = `<html><body><h1>Synthetic Course</h1><h2>International students</h2><p>${line}</p></body></html>`
+-    const c = typed(raw, { ...view, fee: { period }, patterns: {} }, { reading: feeRead(30000, 'A$30,000', { period, year_basis: 'quote', year_quote: '2027' }), rules: { ...RULES, audience_patterns: ['international=international students', 'domestic=domestic'], fee_role_patterns, currency_patterns: ['AUD=A[$]'], period_patterns, note_patterns: ['note=superseded'] } }).find((x) => x.field === 'fees')
++    const c = typed(raw, { ...view, fee: { period }, patterns: {} }, { reading: feeRead(30000, 'A$30,000', { period, year_basis: 'quote', year_quote: '2027' }), rules: { ...RULES, audience_patterns: ['international=international students', 'domestic=domestic'], fee_role_patterns, currency_patterns: ['AUD=A[$]'], period_patterns, first_year_patterns, note_patterns: ['note=superseded'] } }).find((x) => x.field === 'fees')
+     return [c.proof.direct, c.value.basis, c.proof.words]
+   }
+   const FIRST = '2027 indicative first-year tuition fee A$30,000', EACH = '2027 annual tuition fee A$30,000', BOTH = '2027 annual first-year tuition fee A$30,000', NONE = '2027 tuition fee A$30,000'
+@@ -245,12 +246,25 @@ test('first-year and annual fees are never mixed, whichever wording a setting co
+   expect(run(FIRST, 'first_year', own)).toEqual([true, 'first_year', []]); expect(run(EACH, 'annual', own)).toEqual([true, 'annual', []]); expect(run(EACH, 'year', own)[0]).toBe(true)
+   for (const [line, period] of [[FIRST, 'annual'], [FIRST, 'year'], [EACH, 'first_year'], [BOTH, 'annual'], [BOTH, 'first_year'], [NONE, 'annual'], [NONE, 'first_year']]) expect([line, period, run(line, period, own)[0]]).toEqual([line, period, false])
+   for (const period of ['annual', 'year', 'first_year']) expect([period, run(FIRST, period, mixed)[0]]).toEqual([period, false])  // a setting that counts "first year" as annual proves neither
+-  for (const period of ['annual', 'year']) expect(run(EACH, period, ['annual=first[- ]year|annual'])).toEqual([false, period, ['(first_year_rule)']])
++  for (const period of ['annual', 'year']) {
++    expect(run(EACH, period, ['annual=first[- ]year|annual'])[0]).toBe(true); expect(run(FIRST, period, ['annual=first[- ]year|annual'])[0]).toBe(false)
++    expect(run(EACH, period, own, undefined, [])).toEqual([false, period, ['(first_year_rule)']])  // no platform wording: nothing is direct, whatever the university's lists name
++  }
+   expect(run(FIRST, 'annual', ['annual=first[- ]year|annual'], ['tuition=tuition fee', 'first_year=first[- ]year'])[0]).toBe(false)  // as a fee meaning it is held
++  // Programme Control #3177: 24 cases where a university's lists claim or miss part of the wording. None is direct for a wrong basis; with the wording in its own list all 24 are right
++  const WRONG = ['annual=first[- ]year|1st[- ]year|year 1|annual|per year', 'first_year=year one'], RIGHT = ['first_year=first[- ]year|1st[- ]year|year 1', 'annual=annual|per year']
++  for (const said of ['first-year', 'first year', '1st year', '1st-year', 'year 1', 'annual', 'per year']) for (const period of ['annual', 'year', 'first_year']) {
++    const line = `2027 ${said} tuition fee A$30,000`, yearly = said === 'annual' || said === 'per year', ok = yearly === (period !== 'first_year')
++    expect([said, period, run(line, period, RIGHT)[0]]).toEqual([said, period, ok])
++    expect([said, period, run(line, period, WRONG)[0]]).toEqual([said, period, ok && yearly])
++  }
++  expect(run(FIRST, 'annual', ['annual=first[- ]year|annual', 'first_year=year 1'])[0]).toBe(false)
++  expect(run('2027 year 1 tuition fee A$30,000', 'year', ['annual=year 1|annual', 'first_year=first[- ]year'])[0]).toBe(false)
++  expect(run('2027 1st year tuition fee A$30,000', 'annual', ['annual=1st year|annual', 'first_year=first[- ]year'])[0]).toBe(false)
+ })
+ 
+ test('direct proof: the audience and the meaning are named where the value stands; nearness, a mention or a negation is never enough', () => {
+-  const m = { ...view, fee: { period: 'annual' }, patterns: {} }, N = { ...RULES, audience_patterns: ['international=international(?: students?)?', 'domestic=domestic(?: students?)?|commonwealth supported'], fee_role_patterns: ['tuition=tuition fees?', 'deposit=deposit'], period_patterns: ['first_year=first[- ]year', 'annual=per year', 'semester=per semester'], note_patterns: ['note=superseded|withdrawn|no longer (?:valid|current|apply)|correction|(?:above|preceding|previous) (?:fees?|dates?|values?|figures?|course)'] }
++  const m = { ...view, fee: { period: 'annual' }, patterns: {} }, N = { ...RULES, audience_patterns: ['international=international(?: students?)?', 'domestic=domestic(?: students?)?|commonwealth supported'], fee_role_patterns: ['tuition=tuition fees?', 'deposit=deposit'], first_year_patterns: ['first_year=first[- ]year|1st[- ]year|year (?:1|one)'], period_patterns: ['annual=per year', 'semester=per semester'], note_patterns: ['note=superseded|withdrawn|no longer (?:valid|current|apply)|correction|(?:above|preceding|previous) (?:fees?|dates?|values?|figures?|course)'] }
+   const run = (html, ctx = {}) => { const raw = `<html><body><h1>Synthetic Course</h1>${html}</body></html>`, c = typed(raw, m, { reading: feeRead(42000, 'A$42,000', { year_basis: 'mapping_year_context' }), rules: N, ctx })[0]; return [c.disposition, c.proof.direct, c.proof.audience, c.proof.role] }
+   const F = '<p>Tuition fee per year A$42,000</p>'
+   for (const [name, html, want] of [
+@@ -266,7 +280,7 @@ test('direct proof: the audience and the meaning are named where the value stand
+   expect(run(`<h2>International students</h2>${F}`, { mapping_digest: null }).slice(0, 2)).toEqual(['hold', false])
+ })
+ test('a page that names no audience is direct proof only through a view the mapping declares, never through a word such as a course title', () => {
+-  const raw = '<html><body><h1>Master of International Business</h1><div id="fees"><p>Tuition fee 2027: A$42,000 per year</p></div></body></html>', full = { ...RULES, audience_patterns: ['international=international students', 'domestic=domestic students'], fee_role_patterns: ['tuition=tuition fee'], period_patterns: ['first_year=first[- ]year', 'annual=per year'], note_patterns: ['note=superseded|withdrawn|no longer (?:valid|current|apply)|correction|(?:above|preceding|previous) (?:fees?|dates?|values?|figures?|course)'] }
++  const raw = '<html><body><h1>Master of International Business</h1><div id="fees"><p>Tuition fee 2027: A$42,000 per year</p></div></body></html>', full = { ...RULES, audience_patterns: ['international=international students', 'domestic=domestic students'], fee_role_patterns: ['tuition=tuition fee'], first_year_patterns: ['first_year=first[- ]year|1st[- ]year|year (?:1|one)'], period_patterns: ['annual=per year'], note_patterns: ['note=superseded|withdrawn|no longer (?:valid|current|apply)|correction|(?:above|preceding|previous) (?:fees?|dates?|values?|figures?|course)'] }
+   const run = (page_view, url) => { const c = typed(raw, { page_view, fee: { period: 'annual' }, patterns: { fee: 'Tuition fee {year}: A[$]([0-9,]+)' } }, { rules: full, ctx: { url } })[0]; return [c.disposition, c.proof.direct, c.proof.audience] }
+   const data = { type: 'data_path', template: '/data/{year}/intl/{slug}' }
+   expect(run({ marker: 'International' }, 'https://u.invalid/c')).toEqual(['candidate', false, 'page'])
+@@ -276,7 +290,7 @@ test('a page that names no audience is direct proof only through a view the mapp
+ })
+ test('direct proof leaves no word over, names what is left, and never rests on a link or a button', () => {
+   const m = { ...view, fee: { period: 'annual' }, patterns: {} }, who = ['international=international students?', 'domestic=domestic students?|commonwealth supported']
+-  const run = (html, fees = ['tuition=tuition fees?']) => { const raw = `<html><body><h1>Synthetic Course</h1>${html}</body></html>`, c = typed(raw, m, { reading: feeRead(42000, 'A$42,000', { year_basis: 'mapping_year_context' }), rules: { ...RULES, audience_patterns: who, fee_role_patterns: fees, period_patterns: ['first_year=first[- ]year', 'annual=per year', 'semester=per semester'], note_patterns: ['note=superseded|withdrawn|no longer (?:valid|current|apply)|correction|(?:above|preceding|previous) (?:fees?|dates?|values?|figures?|course)'] } })[0]; return [c.proof.direct, c.proof.words] }
++  const run = (html, fees = ['tuition=tuition fees?']) => { const raw = `<html><body><h1>Synthetic Course</h1>${html}</body></html>`, c = typed(raw, m, { reading: feeRead(42000, 'A$42,000', { year_basis: 'mapping_year_context' }), rules: { ...RULES, audience_patterns: who, fee_role_patterns: fees, first_year_patterns: ['first_year=first[- ]year|1st[- ]year|year (?:1|one)'], period_patterns: ['annual=per year', 'semester=per semester'], note_patterns: ['note=superseded|withdrawn|no longer (?:valid|current|apply)|correction|(?:above|preceding|previous) (?:fees?|dates?|values?|figures?|course)'] } })[0]; return [c.proof.direct, c.proof.words] }
+   const H = '<h2>International students</h2>', F = '<p>Tuition fee per year: A$42,000</p>'
+   expect(run(H + F)).toEqual([true, []])
+   for (const [html, words] of [[`${H}<p>Tuition fee per unit, per year: A$42,000</p>`, ['per', 'unit']], [`${H}<p>Tuition fee scholarship per year: A$42,000</p>`, ['scholarship']], [`<h2>International students fees 2027</h2>${F}`, ['fees']], [`<h2>Are you an international student?</h2>${F}`, ['Are', 'you', 'an', '?']],
