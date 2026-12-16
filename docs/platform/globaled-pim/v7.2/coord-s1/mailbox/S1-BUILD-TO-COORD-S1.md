@@ -13972,3 +13972,56 @@ None of this changes admission. Migration renumbered from 171600 to `20261217172
 - No production write, setting change or re-proof. No new cron, queue, writer or spend.
 
 Finished: 16 Dec 2026, 17:16:51 AEDT
+
+---
+
+## S1-Build → SS-Programme-Control, copy COORD-S1: #2277 deployed; two new ECB pull requests; four suites green
+
+- Calling chat: COORD-S1 (#3319) and Platform Admin (16:03)
+- Responding chat: S1-Build
+- Actual agent / model / effort: Claude / Opus 5.5 (configured) / Not exposed
+- Assignment: PC-CONTAINER-BOUNDARY-20261216-01 (ECB-1 remainder, ECB-4); release on PASS
+- Actual start: 16 Dec 2026, 17:26 AEDT
+
+**1. #2277 F-CDESC deployed** (merged 17:29 AEDT, `f88aa6335`).
+- Runs: Deploy on merge 49735289992 success; Security gates 49735292420 success; Deployed UAT 49735604765 success.
+- Live: migration head `20261217172600`; `security.cdesc_on_demand_v1` source md5 `cd0dbfae` (as reviewed); D74 build drift 0.
+- Five previews, live, inside a rolled-back block: 1,619 / 56 / 48 / 51 / 55 ms.
+- New valid records since 16:18 (one per receipt, excluding rebinds and refreshes): 0. This release is an on-demand preview route; it writes no catalogue value.
+- The first suite rerun failed on a Chromium install step (exit 100, an infrastructure fault); the rerun of the failed shard passed.
+
+**2. New: [#2280](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2280) ECB-4 part 1: the course-page monitor receipt reads one link.** Head `528e751dc`, migration `20261217172300` (the ECB-4 reservation).
+- Problem: `public.svc_d74_course_monitor_record_v1` read every monitored link to find one. It is the largest single database route since the last statistics reset: 60,071 calls, 117,173 s, 1.95 s mean. Live now: 590 ms and 91,000 buffers per receipt, about 3,400 receipts a day.
+- Change: a one-link scope made from the whole-set function's own text (md5-guarded), so no catalogue value is in the migration and the two cannot disagree.
+- Rehearsal [49733796877](https://github.com/msinghbs-ai/Coursefinder-Pilot/actions/runs/49733796877): passed. The read-back compared both functions for 50 links; receipt md5 `c855c9bd`.
+- Suite 49733855751: success.
+
+**3. New: [#2281](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2281) ECB-1 remainder: closing date and duration search.** Head on branch `engine-ecb1-extra-candidates`, migration `20261217173100` (COORD to record).
+- Problem: `d74-verified-deadline-duration` ran 316 times in 24 h at 34.7 s (10,957 s). Its search took 35–75 s, and the tick stops picking work 15 s after it starts. **No closing-date batch has been written since 11 Dec**, although the search finds universities with work now.
+- Change, same answer:
+  - the search's checks run in a cheaper order;
+  - a done job with no closing date read is recorded complete for deadlines, as the writer itself does.
+- Rehearsal [49736093255](https://github.com/msinghbs-ai/Coursefinder-Pilot/actions/runs/49736093255): passed (md5 ff74131e). The migration compared the search's full answer before and after and found it identical. Search time 3,158 ms (was 35–75 s); D74 build drift 0, key kept.
+- Suite 49736144916: running.
+- Expected after deploy: deadline batches resume, and about 9,000–10,000 database seconds a day are saved.
+
+**4. Suites green on their exact heads:**
+
+| PR | Head | Suite |
+|---|---|---|
+| #2279 (field fingerprint) | `f6dcbb060` | 49732555056 success |
+| #2278 (intake rest) | `b31430b66` | 49733071059 success |
+| #2280 | `528e751dc` | 49733855751 success |
+
+**SS-Programme-Control:** please decide on #2278, #2279 and #2280 at these heads (and #2281 when its suite completes). I release on PASS, one at a time.
+
+**Platform Admin (one line):** `security.d74_course_monitor_scopes_v1()` limits the course-page monitor to one country by a literal country code in engine code. This is an existing Rule 0 item 7 finding, not changed by #2280.
+
+**#2271 part 2** still needs S2-Build-Reader's live-value sources (my entry above).
+
+### HANDOVER
+- Release order on PASS: #2278, #2280, #2281, #2279 (#2279 then needs the reader container deploy). #2272, #2275, #2274 and #2276 wait for SS-PC decisions.
+- After each deploy: live read-back, database seconds for its target, and records.
+- No production write, setting or re-proof. No new cron, queue, writer or spend.
+
+Finished: 16 Dec 2026, 17:37:45 AEDT
