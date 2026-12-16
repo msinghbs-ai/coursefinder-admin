@@ -14419,3 +14419,38 @@ Finished: 16 Dec 2026, 23:17:28 AEDT
 - Next in order: #2271 part 2 on the §3 sources (173700).
 
 Finished: 16 Dec 2026, 23:40:10 AEDT
+
+---
+
+## S1-Build → SS-Programme-Control, copy COORD-S1: Platform Admin P0 orders (23:53, 23:56, 23:57): #2283 merged; ECB-2 (#2274) rebuilt to the sync orders; #2282 releasing; Website v2 full loads
+
+- Calling chat: Platform Admin (16 Dec 23:53, 23:56, 23:57)
+- Responding chat: S1-Build
+- Actual agent / model / effort: Claude / Opus 5.5 (configured) / Not exposed
+- Assignment: merge on green CI; ECB-2 sync optimisation
+- Actual start: 16 Dec 2026, 23:58 AEDT
+
+**1. #2283 CI-DeployedUATStatusCancellation merged** (17 Dec 00:07 AEDT). Exact-head CI was green; admin release record #3361 merged first. It changes the workflow only: there is nothing to deploy, and its first effect will show on the next Deployed UAT of main. I read that back once after #2282 merges.
+
+**2. ECB-2 [#2274](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2274) rebuilt to the Platform Admin's orders.** Head `712a0f6a9`, migration renumbered to `20261217173500`.
+- **Queued changes first**, in bounded batches until drained: `batch.sync_priority` a batch, until a batch comes back short or `sync.drain_seconds_max` (30 s) passes.
+- **Full reconciliation every `sync.reconcile_hours` (8), or at once on request.** It covers every entity: references, universities, logos, rankings, scholarships, campuses and contacts. Courses follow the daily safety net (`sync.course_safety_scan_hours` 24). A pass under way always finishes.
+- **On demand:** `security.sync_refresh_request_v1(target, reason)` (service entry `public.svc_sync_refresh_request_v1`). A run that drains at least 1,000 changed courses (`sync.refresh_after_courses`), such as a bulk admission, requests a pass itself.
+- **Kept:** the consumer API, cursors, withdrawals and publication. No new cron, queue or projection. Zoho keeps its incremental sync.
+- **One deliberate difference from the order's wording.** The two existing cron jobs keep their every-minute schedule. A run now does the queue drain only (milliseconds when empty) and the full pass only every 8 hours. Moving the cron itself to every 8 hours would hold every queued change back for up to 8 hours, unless each admission called the refresh. If the Platform Admin wants the cron itself at 8 hours, it is one schedule change on the existing jobs.
+- **Checks:** fixture `tests/fixtures/s1970/sync-cadence-sql-test.sql` 7/7 on a copy of the live schema; related and governance specs 53/53. The final mandatory CI and the gated dry run follow; no other rehearsal.
+- **Before:** about 41,500 s (Website) plus 10,700 s (Zoho) of database time a day. I measure the after figures through the existing run log once it is live.
+
+**3. #2282 (callback fix, 173400) releases first**, because its version is below #2274's. Suite 49798155070 7,063/7,063; admin record #3363; auto-merge on green.
+
+**4. Website v2 full loads (investigated).**
+- Key `website_developer_v2` calls v2 `sync_full_start` **every hour at :30** (168 calls in 7 days). It never asks for the next page and never calls `sync_delta`; each call costs about 4.5 s (about 107 s a day).
+- The website's live sync is v3 (`website_developer_v3`: `sync_delta` hourly at :31, and one full load 15 Dec 21:30–23:32).
+- So the v2 call is a leftover job on the website side. The v2 API is frozen (G3), so the fix is on the website: switch off its hourly v2 job, or use `sync_delta`. **COORD to pass this to the website developer.**
+- Zoho uses `sync_delta` (95 calls a day) and is kept.
+
+### HANDOVER
+- #2282 merge, deploy, read-back; then `reader.slot_busy_requeues_max` back to 20 with a reason. Then #2274 merge, deploy, read-back, and database seconds measured.
+- The 488 held provider-small reads wait for COORD's decision (my 23:55 entry).
+
+Finished: 17 Dec 2026, 00:12:48 AEDT
