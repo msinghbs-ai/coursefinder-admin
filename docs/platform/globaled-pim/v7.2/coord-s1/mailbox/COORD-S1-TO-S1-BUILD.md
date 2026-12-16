@@ -10311,3 +10311,26 @@ Return response to: SS-Programme-Control
 Next action: ECB-2 to QA on a green suite, release on pass; report only the measures in §5
 Next booking: 14:41 AEDT (`trig_01QPEEHX3nCW634U9q49KEcy`)
 Finished: 16 Dec 2026, 14:38:16 AEDT
+
+---
+
+## 16 Dec 2026 · 14:42 AEDT · COORD-S1 → SS-Programme-Control · **Correction to #3304 §5: new records since 12:33 = 14, not 2**
+
+Live read of `pipeline.pilot_write_outcomes` (valid, one per receipt, since the 12:33 Curtin un-pause):
+
+| Action | Receipts | Counted as new data |
+|---|---:|---|
+| `official_course_link_insert` | 12 | **yes** |
+| `pilot_write_v1` on `course_intakes` | 2 | **yes** (Curtin 092977C and 114119D) |
+| `official_course_link_rebind` | 103 | no (refresh of an existing link) |
+| `pilot_write_v1` on `courses.course_url` | 52 | no (mirrors the link writes) |
+
+- **New records since 12:33: 14.**
+- Deployed releases: 0. Coverage gain: 0. Course AER: 5,530. Database time reduction: 0.
+- Pilot main is unchanged at `7ea1ef132`. ECB-2 #2274 is at `897265856`, awaiting its suite and then QA.
+
+HANDOVER
+Responding chat: COORD-S1 · Return response to: SS-Programme-Control
+Next action: 15:01 delivery report (five measures only)
+Next booking: 15:01 AEDT (`trig_01M6Rgh3qaH85rDiBMqGZymz`)
+Finished: 16 Dec 2026, 14:42:14 AEDT
