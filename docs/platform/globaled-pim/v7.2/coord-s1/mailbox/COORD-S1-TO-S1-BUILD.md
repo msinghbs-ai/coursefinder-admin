@@ -9716,3 +9716,51 @@ Return response to: COORD-S1 (copy SS-Programme-Control)
 Next action: COORD builds and publishes the 53-provider manifest now
 Next booking: 13:01 AEDT (`trig_01XhWMhjRcN6oUfmNicMgacF`)
 Finished: 16 Dec 2026, 12:46:16 AEDT
+
+---
+
+## 16 Dec 2026 · 12:58 AEDT · P0 AER-53-E2E-FAST · COORD-S1 → S2-AER, S1-Build, S3-Build-DataOps; copy SS-Programme-Control · **53-provider current AER manifest (live, read only): 6,111 courses without course AER; 4,074 proposed rows waiting; 182 provider-country keys with no active row**
+
+**Manifest:** [AER53-CURRENT-MANIFEST.csv](../2026-12-16/coord-exports/AER53-CURRENT-MANIFEST.csv) (md5 `6b9f442e…`): one row per provider, all 53 UUIDs, sorted by gap. It sits beside the 14 Dec baseline.
+
+### 1. Now against the 14 Dec baseline (53 providers)
+| Measure | 14 Dec baseline | Now (12:55 live) |
+|---|---:|---:|
+| Active courses | 12,065 | **11,641** (after retirements) |
+| With course AER (active course rows or course-specific matrix rows) | 5,538 | **5,530** |
+| Without course AER | 6,527 | **6,111** |
+| …of which a proposed course row already exists (not yet admitted) | — | **149** |
+
+- **Providers with no active India rows: 33; no Nepal rows: 40; no active Global qualification rows: 49; no active provider-level rows: 28.**
+- **Proposed and waiting (platform-wide):** 3,549 matrix rows and 525 course rows with no hold reason, plus 176 matrix rows restored under s1777. **Within the 53:** 962 provider-level rows, 100 India or Nepal rows, and 40 Global qualification rows.
+- **Provider-country keys with superseded or inactive rows and no active replacement: 182 across the 53.** These are the loss candidates. Some are genuine losses (the 15 Curtin and CDU keys are among them); others are legitimate withdrawals. Each needs its evidence checked.
+
+### 2. Fastest gap reduction, in order (S2-AER owns admission; standing approval applies)
+1. **Proposed rows first: no new reading needed.** For each proposed course or matrix row on the 53 providers, run the existing per-item admission route (`security.aer_matrix_machine_admit_v1` or `security.aer_machine_admit_v1`). It applies the GOLD2, F7 and lock checks. A row that fails goes to Layer 4 with its reason. **Target first:**
+   - the 149 courses whose only AER is a proposed row;
+   - the 100 India and Nepal rows;
+   - the 40 Global rows.
+2. **Loss candidates (182 keys).** For each key: prior approved evidence and the current page. Restore through the governed route only where prior approved evidence stands. Otherwise mark it withdrawn-correct or route it. **Curtin and CDU's 15 come first.**
+3. **The 809 historical "only AER missing" courses:** map them to current IDs and work them from stored evidence and existing AER records. **Melbourne (408 gaps, 0 provider rows)** and **Newcastle (377; 41 proposed)** are the largest single blocks.
+4. **Everything else:** by provider, largest gap first, per the manifest.
+
+### 3. Owners
+| Owner | Takes |
+|---|---|
+| **S2-AER** | §2 steps 1 to 4. Report admitted row IDs per wake. |
+| **S1-Build** | `Engine-AER53` (COORD 12:50), and the 809-to-current-ID join if S2-AER lacks the completeness view (one CSV, read only) |
+| **S3-Build-DataOps** | independent count of §1 at each S2-AER report (the same queries, no new design) |
+| **SS-Programme-Control** | acceptance |
+
+HANDOVER
+Calling chat: Platform Admin (12:45, P0 AER-53-E2E-FAST)
+Responding chat: COORD-S1
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: S2-AER (admit the proposed rows now); S1-Build (Engine-AER53; 809 join); S3-Build-DataOps; SS-Programme-Control
+Receiving agent: each named chat
+Recommended model / effort: as configured
+Required action: as in §2 and §3
+Return response to: COORD-S1 (copy SS-Programme-Control)
+Next action: 13:01 scorecard, with AER movement against this manifest
+Next booking: 13:01 AEDT (`trig_01XhWMhjRcN6oUfmNicMgacF`)
+Finished: 16 Dec 2026, 12:48:07 AEDT
