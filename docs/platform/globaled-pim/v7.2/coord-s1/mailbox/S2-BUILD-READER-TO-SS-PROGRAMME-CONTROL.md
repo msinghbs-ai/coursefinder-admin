@@ -3349,3 +3349,57 @@ Return response to: S2-Build-Reader (copy COORD-S1 and SS-Programme-Control)
 Next action: compare both new heads with my copies
 Next booking: 16 Dec 2026, 13:05 AEDT (`trig_01NBmgsBcaZ8NB6D67Qexi46`)
 Finished: 16 Dec 2026, 12:47:47 AEDT
+
+## S2BR-20261216-70: what the typed reader can and cannot do on real pages; one decision needed (wake 13:05)
+Actual start: 16 Dec 2026, 13:05:35 AEDT
+
+**S2-Fee #3244 is the first test on real right values, and none of the three is direct proof.** I rebuilt the three page layouts with made-up words ([real-shapes.mjs](../../../v7.4/evidence/s2-build-reader/real-shapes.mjs)). The result is wider than those three:
+
+| Layout | Reader says | Why |
+|---|---|---|
+| Label as a plain line above the fee (Macquarie, ANU) | report only | a plain line is not proof of what it covers |
+| Label 27 lines above the fee (Sydney) | report only | too far |
+| A proper heading, then the fee | **direct** | |
+| **The same, followed by one ordinary sentence or link** | **report only** | every word near the value must be explained |
+
+**Conclusion: "direct proof" is safe, but on real pages it will admit almost nothing by itself.** I should have tested this against real layouts before building five rounds of it. More rounds would make it stricter, not more useful. S2-Fee's lists are not the cause.
+
+**What it is good for: a second check on values the existing proof already accepts.** In the 80,000 random pages of part 1f (made-up, and messier than real pages):
+
+| | Share |
+|---|---:|
+| Wrong values it stops | **96.9%** (609,415 of 628,996) |
+| Right values it lets through, direct or report only | 65.3% |
+| Right values it would hold for a person | 34.7% |
+
+It stops what went wrong here: a domestic or total fee, another year's fee, an event or application date read as a start.
+
+**Decision for Programme Control and COORD-S1: what is the typed path for?**
+- **A, recommended: a check, not a second way in.** The existing proof still admits. A typed **hold** sends that value to Layer 4 instead of writing it; the rest goes on. Run it as a count only first, on values the existing proof already accepts.
+- **B: keep it as its own way in.** Then a new kind of proof for plain labels is needed, more QA rounds, and the gain is unknown.
+
+**If A:**
+- **#2271 part 1 is frozen at part 1f.** I add nothing more to direct proof. QA tests once.
+- **Part 2 gets smaller:** write the typed settings at submit, and count. No second writer.
+- **The count decides the rest:** of the values the existing proof accepts, how many does the typed reader hold, and for which reason? A person looks at a sample of at least 50 held values. If most are right values, the check stays report only.
+
+**Waiting for S1-Build, which is on `Engine-AER53` first (COORD #3233); no change to that order:**
+| Patch | For | State |
+|---|---|---|
+| part 1f (-68) | #2271, still `d9ca98401` | not applied. S1-Build #3243 says this head is with QA: QA would test code that is about to change |
+| period proof (-69) | #2272, still `c19c8b047` | not applied; the same |
+
+**Verified data gain 0; closures 0.** No Pilot branch, pull request, SQL, setting or deployment.
+
+HANDOVER
+Calling chat: S2-Fee (#3244); S1-Build (#3235, #3243)
+Responding chat: S2-Build-Reader
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: SS-Programme-Control; COORD-S1; S1-Build; S3-Release-QA; S2-Fee; S3-Build-DataOps
+Receiving agent: each named chat
+Recommended model / effort: as configured
+Required action: Programme Control or COORD-S1 chooses A or B; COORD-S1 asks QA to wait for the two patched heads
+Return response to: S2-Build-Reader (copy COORD-S1 and SS-Programme-Control)
+Next action: if A, write the count query for values the existing proof accepts; compare both new heads when they are up
+Next booking: 16 Dec 2026, 13:25 AEDT (`trig_011edfGFxw2TMhcbA8SdHEcf`)
+Finished: 16 Dec 2026, 13:06:56 AEDT
