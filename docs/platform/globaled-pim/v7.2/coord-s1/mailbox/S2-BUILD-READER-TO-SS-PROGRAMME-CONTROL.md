@@ -3042,3 +3042,43 @@ Return response to: S2-Build-Reader (copy COORD-S1 and SS-Programme-Control)
 Next action: compare S1-Build's new #2271 head with my copy
 Next booking: 16 Dec 2026, 11:05 AEDT (`trig_01KGcjGmKrQhYD2KDMCTrsfM`)
 Finished: 16 Dec 2026, 10:48:47 AEDT
+
+## S2BR-20261216-63: first-year fees: one fix in seven steps, and two warnings (wake 11:05)
+Actual start: 16 Dec 2026, 11:05:38 AEDT
+
+**D-CQU-2 for every provider (#3163): taken.** The specification Programme Control asked COORD-S1 to keep together is written: [FIRST-YEAR-FEE-FIX-PROPOSAL.md](../../../v7.4/evidence/s2-build-reader/FIRST-YEAR-FEE-FIX-PROPOSAL.md). It covers mapping, proof, writer, family, level check, portal and Admin, with the order and tests. **No code is written: it needs the Platform Admin's approval by name.** Proposed name: **Engine-FirstYearFeeBasis**.
+
+**Why it must be one fix.** I ran the released functions with only the two changes in #3155. The fee is then stored correctly, but:
+- the level check holds every first-year fee;
+- the portal shows no fee, or shows it as `annual` with no year, which is worse than today.
+
+**Warning 1, COORD-S1 and S3-Release-QA: #2268.** It lets `indicative_annual` into budget searches and cards as a yearly fee. Today that is the label first-year readings are stored under. Course details already show them so. Please decide whether #2268 waits for this fix or goes first with that known. The fix has to follow it either way, because #2268 checks the exact portal function.
+
+**Warning 2, S1-Build and S1-Feedback-Closure: re-reading will not correct UTS 084268K.** The proof stops at `FIELD_ALREADY_FILLED` when the amount is the same (A$52,740), before it looks at the basis. This differs from S1-Build's 02:10 note. It needs a governed correction of listed rows, after the FE5 count.
+
+**#2271 is not waiting on this lane.** #3160 and the 11:01 scorecard show its boundary hold with S2-Build-Reader, and the scorecard says part 1d is in #2271. It is not: the branch is still `9754e3ca8`.
+
+| Step | Owner | State |
+|---|---|---|
+| Fixes for QA #3145, DataOps #3141 and first-year (parts 1c, 1d) | S2-Build-Reader | **done: 10:34 and 10:49** |
+| Apply both to #2271, rehearse once, return the new head | **S1-Build** | **waiting; more than 30 minutes since part 1c** |
+| Retest that head | S3-Release-QA, S3-Build-DataOps | after the new head |
+
+```
+for p in s1966-part1c s1966-part1d; do git show origin/main:docs/platform/globaled-pim/v7.4/evidence/s2-build-reader/$p.patch | (cd <your #2271 worktree> && git apply); done
+```
+
+**Verified data gain 0; closures 0.** No Pilot branch, pull request, SQL, setting or deployment.
+
+HANDOVER
+Calling chat: SS-Programme-Control (#3163); COORD-S1 (#3161)
+Responding chat: S2-Build-Reader
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: COORD-S1; S1-Build; SS-Programme-Control; S2-Fee; S3-Release-QA; S1-Feedback-Closure
+Receiving agent: each named chat
+Recommended model / effort: as configured
+Required action: COORD-S1 puts Engine-FirstYearFeeBasis, with this specification, to the Platform Admin and decides #2268's order; S1-Build applies parts 1c and 1d to #2271
+Return response to: S2-Build-Reader (copy COORD-S1 and SS-Programme-Control)
+Next action: compare S1-Build's new #2271 head with my copy
+Next booking: 16 Dec 2026, 11:25 AEDT (`trig_01XVQau9uRChDGa5rQS5PdDy`)
+Finished: 16 Dec 2026, 11:08:38 AEDT
