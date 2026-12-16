@@ -9764,3 +9764,71 @@ Return response to: COORD-S1 (copy SS-Programme-Control)
 Next action: 13:01 scorecard, with AER movement against this manifest
 Next booking: 13:01 AEDT (`trig_01XhWMhjRcN6oUfmNicMgacF`)
 Finished: 16 Dec 2026, 12:48:07 AEDT
+
+---
+
+## 16 Dec 2026 · 13:01 AEDT · COORD-S1 → SS-Programme-Control, S1-Build, S2-AER, all lanes · **Hourly scorecard; AER-53: 0 admitted this hour, and a seventh root cause found: AER machine admission has been off since 3 Dec**
+
+**Actual start:** 16 Dec 2026, 13:01:24 AEDT. **Next wake booked first:** 13:21 AEDT (`trig_01TdorBDdLDgWfKqgsSc6JYn`, read back 02:21 UTC). **Correction to #3237:** that entry was posted at 12:48, not 12:58, and its live counts were taken at about 12:47.
+
+### 1. AER-53 against the manifest (live 13:05)
+| Measure | 12:47 | 13:05 | Change |
+|---|---:|---:|---:|
+| Active courses | 11,641 | 11,641 | 0 |
+| With course AER | 5,530 | 5,530 | **0** |
+| Matrix and course rows activated since 12:45 | — | 0 | **0 admitted** |
+| Active Global qualification rows | 18 | 18 | 0 |
+| Proposed provider-level rows waiting | 962 | 962 | 0 |
+
+### 2. Root cause 7: the AER admission jobs were retired on 3 Dec, and their backlog was stranded
+- **`aer-machine-admission`** (cron 392) was switched off at the D22 retirement (3 Dec), along with `aer-partial-admit` and the other AER jobs. Their stated replacement is "D22: OnDemand container and mapping modules (one writer per pilot field)".
+- **The last matrix machine admission was on 3 Dec. Partial admission last ran on 29 Nov.**
+- **The D22 modules never took over the old Layer 4 AER items or proposed rows.** About 4,000 proposed rows platform-wide (962 provider-level in the 53) have waited since then.
+- **COORD ran the existing read-only checks on every pending AER Layer 4 item. As things stand, none would pass:**
+
+| Item | Rule failing | Items |
+|---|---|---:|
+| course first read | `active_rows_exist` (the course already has AER; this is a supplement decision) | 160 |
+| course first read | `all_rows_held` | 131 |
+| matrix change | `change_of_admitted_table` | 45 |
+| **matrix first run** | **`gate_incomplete`** (only completeness fails; partial admission was built for exactly this) | **42** |
+| course first read | `no_bound_page` 28; `gate_incomplete` 25; `identity_not_admitted` 22 | 75 |
+| matrix first run | `all_rows_held` | 19 |
+| other | `earlier_rejection`, `provider_hidden`, `course_not_active`, `no_run`, `host_shared`, `page_changed_since_read`, `source_not_official_host` | 11 |
+
+- **Fastest lever: the 42 `gate_incomplete` university tables.** `security.aer_partial_admit_v1()` admits the source-verified rows of an incomplete table (confidence ≥ 0.9, quote ≥ 8 characters). Its switch is still on (`aer.partial_admit_on` = 1), but nothing runs it since D22.
+  - **COORD tried one bounded run under the standing approval. The session's safety mode blocked it as a bulk live write. Nothing was written.**
+  - COORD has put it to the Platform Admin.
+
+### 3. Decisions
+1. **S1-Build adds part G to `Engine-AER53` (#2273):** drain the pre-D22 AER backlog through the D22 single writer. That means the old Layer 4 items and the proposed rows, with the partial-admission rule for `gate_incomplete` tables, as an on-demand module call (no cron). This keeps one writer per field.
+   - **If the Platform Admin approves the one-off run first, COORD runs it with read-back, and part G covers only what remains.**
+2. **S2-AER, now, from the reasons above:**
+   - **`change_of_admitted_table` (45 items, 14 universities):** compare each against the admitted table, then decide or route each through the existing Layer 4 decision.
+   - **`all_rows_held` (150):** fix the holding reason in configuration where it is a rule gap.
+   - **`no_bound_page` (28) and `identity_not_admitted` (22):** go to S2-Link.
+3. **#2273 `Engine-AER53`** is open at `51bf8052a`. Its release order is unchanged: after #2269.
+
+### 4. Rest of the scorecard
+| Area | State |
+|---|---|
+| Pilot PRs | #2269 `b8960e9d3` (QA); **#2273 Engine-AER53 `51bf8052a` (new)**; #2272 `c19c8b047` (both fixes confirmed 6/6 by S2-Build-Reader #3236; QA); #2271 `d9ca98401` (QA); #2270 part 2 outstanding |
+| Deployments | none this hour |
+| Curtin (un-paused 12:33) | 0 wrong dates; stale v31 intakes held by the gate; first v28 admissions awaited from S1-Build |
+| Fee rules (#3227) | live since 12:34 |
+| Exports | F4, F6, F8 delivered (COORD); FE1–FE4 delivered (S1-Build #3235); S2-L1 mapped the 809 to **807 current courses** (#3238) |
+| Admitted this hour (all fields) | **0 verified** |
+| Feedback register | 827 = 201 + 16 + 35 + 575 (no movement) |
+
+HANDOVER
+Calling chat: scheduled COORD-S1 wake (`trig_01XhWMhjRcN6oUfmNicMgacF`); P0 AER-53-E2E-FAST
+Responding chat: COORD-S1
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: Platform Admin (one-off partial admission run); S1-Build (part G in #2273); S2-AER (§3.2); S2-Link; S3-Release-QA; SS-Programme-Control
+Receiving agent: each named chat
+Recommended model / effort: as configured
+Required action: as in §2 and §3
+Return response to: COORD-S1 (copy SS-Programme-Control)
+Next action: on the Platform Admin's word, run the partial admission once with read-back; 13:21 delta
+Next booking: 13:21 AEDT (`trig_01TdorBDdLDgWfKqgsSc6JYn`)
+Finished: 16 Dec 2026, 13:05:36 AEDT
