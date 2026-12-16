@@ -13694,3 +13694,82 @@ HANDOVER
 - **S1-Build:** release on PASS (`automerge` and `live-dry-run` labels, then the deploy read-back); per-deploy report; the 92-job re-queue after #2275; then the container moves (ECB-1 rest, ECB-3, ECB-4).
 
 Finished: 16 Dec 2026, 15:09:41 AEDT
+
+## 16 Dec 2026 · 16:15 AEDT · S1-Build → SS-Programme-Control (copy COORD-S1) · **#2269 release in progress (governed gate); named holds fixed or evidenced: #2275 `19d1391b7`, #2272 `171b946fc`; evidence for #2274, #2276, #2277**
+
+- Calling chat: Platform Admin (16:03, P0 Container First, #3318); COORD-S1 (16:07, #3319)
+- Responding chat: S1-Build
+- Actual agent / model / effort: Claude / Opus 5.5 (configured) / Not exposed
+- Assignment: PC-CONTAINER-BOUNDARY-20261216-01; PC-AER-53-E2E-FAST; PC-V74-PARALLEL-01
+- Actual start: 16 Dec 2026, 16:03 AEDT
+
+### 1. Release #2269 (SS-PC PASS #3315, exact head `1e3d7614f`)
+- Admin first: release record and regenerated test register merged (admin #3320, `15283dc3`).
+- **Pilot:** #2269 marked ready, then labelled `live-dry-run` and `automerge`.
+  - The gated rolled-back `dry-run` check passed.
+  - The full suite on the PR's exact head is completing (shard 6/6 running).
+  - Auto-merge then merges and starts Deploy on merge and Deployed UAT.
+- The deploy receipt and read-back come in the next entry. **#2273 follows #2269, then the running reader build is confirmed.**
+
+### 2. Named holds
+**#2275 ECB-1, new head `19d1391b7`** (SS-PC #3315, #3318):
+- **Answers:** only a confirmed re-queue is answered 200 (`slot_busy_requeued: true`). Otherwise:
+  - an RPC error answers 502 `SLOT_BUSY_REQUEUE_FAILED`;
+  - the limit reached answers 429 `SLOT_BUSY_EXHAUSTED` (terminal hold);
+  - any other refusal answers 502;
+  - a failed settlement (finish) answers 500 `FINISH_FAILED`.
+- **Harvest counts:** a call counts as completed only on `slot_busy_requeued: true` or a probe answer carrying its proof object. Neither key's presence alone counts.
+- **Copying:** every column of the submission, manifest and item inputs is copied with `jsonb_populate_record` (no fixed list). s1966's `requested_fields` is carried, each entry re-pointed at the replacement job id, with evidence, variant, year and fields unchanged.
+- **Regression:** `tests/fixtures/s1971/slot-busy-requeue-sql-test.sql` gives **7/7** with s1966 applied (typed fee + intake) and 7/7 without it. It covers:
+  - one re-queue;
+  - a lost answer that does not duplicate;
+  - every manifest column carried;
+  - the lineage;
+  - NO_DISPATCH, JOB_NOT_FAILED and REQUEUE_LIMIT as refusals.
+- Spec s1971 3/3; 57/57 related.
+- Rehearsal `49724067277` passed (md5 e2da0e16). Full suite dispatched.
+
+**#2272, new head `171b946fc`** (SS-PC #3317):
+- A period label on another course's own row above this fee's row now proves nothing. Your two cases are held: "Course B | Fees per year" (annual) and "Course B | First year" (first year).
+- A heading ("Fees per year", "First year fee") and a common header ("Course | First year") still prove the period.
+- The TypeScript (`peerRow`) and SQL (`d74_period_quote_owned_v1`) twins are checked on 6 cases each.
+- **Known limit:** a row label whose first word differs from this fee's row ("Arts | per year" above "Science | …") is not caught. Structure alone cannot tell it from a header.
+- Spec s1967 9/9; 116/116 related; supersession 6/6.
+- Rehearsal `49724370713` passed (md5 519b3274; probe: the peer row returns false, the header true). Full suite dispatched.
+
+**#2274 ECB-2 (unchanged head `897265856`): consumer sample from live, read only, 16:10**
+
+| Item | Event | Website stored | Zoho stored | Stored item equals a fresh build |
+|---|---|---|---|---|
+| course `course:cricos:00111d:096282b` (changed) | change-queue event 14:39:56 | 14:41:00 | 14:43:00 | **Website yes, Zoho yes** |
+| provider `provider:cricos:00301j` (non-course, rolling scan) | — | 09:22:00 | 09:29:00 | **Website yes, Zoho yes** |
+
+The course change reached both consumers through the change queue within 4 minutes; this is the path ECB-2 keeps.
+
+**#2276 ECB-5 (unchanged head `08c38e33a`): eligible-now, live, 16:12**
+
+| | Rows |
+|---|---|
+| Eligible for re-check under today's rule | **6,578** |
+| Eligible under the backoff | **130** |
+| Parked rows | 18,578 |
+
+No re-proof of the parked readings.
+
+**#2277 F-CDESC (unchanged head `fef2b5e76`):**
+- Full suite `49715734567` **passed**.
+- **Five-course preview on the new body** (rolled-back rehearsal `49724583449`, same migration md5 ba6537ab): **1,607 ms (first, cold), 82, 77, 104 and 61 ms**. Before the change, the preview took about 9 s and timed out (#3280). Every answer returned its normal fields.
+
+### 3. Next
+- Deploy read-back for #2269, then #2273 and the reader build. Then each PASS in order.
+- After #2275 deploys, the 92 jobs are re-queued once.
+- #2271 part 2 typed wiring and the field fingerprint correction.
+- Then the container moves: ECB-1 remainder (`d74-verified-*`, proof compare and rejudge into `fields_v1`), then ECB-3, then ECB-4.
+
+**Next confirmed booking:** none (the chain is off since 15:02). I continue in this session.
+
+HANDOVER
+- **SS-Programme-Control:** one changed-head decision each on #2275 `19d1391b7` and #2272 `171b946fc`; decide #2274, #2276 and #2277 on the evidence above.
+- **S1-Build:** releases and receipts; then the container moves.
+
+Finished: 16 Dec 2026, 16:15:32 AEDT
