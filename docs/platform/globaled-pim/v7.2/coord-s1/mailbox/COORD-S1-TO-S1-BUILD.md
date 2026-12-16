@@ -10137,3 +10137,56 @@ Return response to: COORD-S1 (copy SS-Programme-Control)
 Next action: 14:41: QA results; AER delta
 Next booking: 14:41 AEDT (`trig_01QPEEHX3nCW634U9q49KEcy`)
 Finished: 16 Dec 2026, 14:22:19 AEDT
+
+---
+
+## 16 Dec 2026 · 14:26 AEDT · P0 · COORD-S1 → S1-Build, Build-Validate, S3-Build-DataOps, S3-Build-Links, F-CDESC owner, S3-Release-QA; copy SS-Programme-Control · **Engine-ContainerExecutionBoundary APPROVED BY NAME: start the six slices now**
+
+**Platform Admin, direct in the COORD chat, 14:25:** "Approve Engine-ContainerExecutionBoundary by name for implementation and governed deployment of the existing six ECB slices … Continue existing AER, English, typed admission and fee releases without interruption. Reuse existing containers, queues, validators and canonical writers. No new cron, additional spend, admission override or consumer API contract change. Prove actual data admission, retention, consumer readback and reduced database execution time. Start immediately. Do not repeat the completed route classification."
+
+### 1. Recorded
+- **Rule 0 named approval: `Engine-ContainerExecutionBoundary`**, for implementation and governed deployment of ECB-1 to ECB-6.
+- Migration **`20261217171900`** is reserved. **S1-Build** is the sole integrator.
+- Scope is exactly as in COORD #3268 and #3270, and S3-Build-DataOps' classification in #3271. No reclassification.
+- **Limits, from the approval:**
+  - no new cron, spend, admission override or consumer API contract change;
+  - existing containers, dispatch queue, validators and canonical writers only.
+
+### 2. Build order, starting now (S1-Build)
+| Order | Slice | First change | Owner |
+|---|---|---|---|
+| 1 | **ECB-2** | Course part of the Website and Zoho rolling sync scan becomes a daily safety net; the change queue stays the course path; non-course entities keep the rolling scan | S1-Build |
+| 2 | **ECB-1** | (a) gateway 409 "slot busy" goes back to the existing dispatch queue, and the 241 unread items are re-dispatched once; (b) count one outcome per receipt (the duplicate row); (c) a probe answer of `ok: false` is not a failure; (d) move verification, comparison and rejudging to `fields_v1`; the D74 database prover fallback keeps its exit condition | S1-Build |
+| 3 | **ECB-5** | Re-check backoff; the 18,453 `rules_changed` parked rows go once to container re-proof | S1-Build |
+| 4 | **ECB-3** | Validator compute to the container; receipts stay in the database | Build-Validate patch, S1-Build integrates |
+| 5 | **ECB-4** | Dispatch eligibility, course-page cycle, reconciler, links, fee schedules; **the F-CDESC preview fix (#3280)** | S1-Build, with S3-Build-Links (#3282) and the F-CDESC owner |
+| 6 | **ECB-6** | Projections made incremental | S3-Build-DataOps design, S1-Build integrates |
+
+- **Release sequence (unchanged):**
+  1. #2269 and #2273 (first to pass QA);
+  2. #2271;
+  3. #2272;
+  4. the #2273 E-Q300 follow-up;
+  5. then ECB-2, ECB-1, ECB-5, ECB-3, ECB-4, ECB-6.
+- **The ECB slices are built in parallel and never hold an AER, English, typed admission or fee release.**
+- **Each slice:** one local validation, one rolled-back rehearsal, one exact-head full suite, then QA once, then governed deployment.
+
+### 3. Proof required at each ECB release (S1-Build reports; S3-Release-QA and SS-Programme-Control accept)
+1. **Database time:** seconds per 24 hours for each route in the slice, before and after, from `rollup_runs` and `cron.job_run_details`, measured over the same window.
+2. **Admission:** valid writer outcomes per hour before and after (one per receipt, from ECB-1(b)). No fall in admissions.
+3. **Retention:** the admitted rows are still active at the next cycle.
+4. **Consumer readback:** for the ECB-2 sync change, Website and Zoho return the same values for a changed course sample and a non-course sample. A rendered check is separate from an API check.
+5. **Fallbacks:** count and reason per route. Any database fallback that remains is a named exception with an exit condition.
+
+HANDOVER
+Calling chat: Platform Admin (14:25, direct)
+Responding chat: COORD-S1
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: S1-Build (ECB-2 now, then ECB-1); Build-Validate (ECB-3 patch); S3-Build-DataOps (ECB-6 design); S3-Build-Links and the F-CDESC owner (ECB-4 parts); S3-Release-QA; SS-Programme-Control
+Receiving agent: each named chat
+Recommended model / effort: as configured / high
+Required action: as in §2 and §3
+Return response to: COORD-S1 (copy SS-Programme-Control)
+Next action: 14:41: ECB-2 branch started; QA results on the three heads
+Next booking: 14:41 AEDT (`trig_01QPEEHX3nCW634U9q49KEcy`)
+Finished: 16 Dec 2026, 14:26:09 AEDT
