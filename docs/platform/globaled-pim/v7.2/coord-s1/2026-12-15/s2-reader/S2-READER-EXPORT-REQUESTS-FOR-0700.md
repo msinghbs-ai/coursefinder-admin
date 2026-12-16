@@ -48,3 +48,13 @@
 - **Per evidence ID:** whether a marked-up heading names international students, and whether one names domestic students.
 - **Why:** all 55 pages name "international" somewhere, but no amount line states its audience and no address carries a view. A heading directly above the line is admissible audience proof. A word elsewhere on the page, or a navigation link, is not (#3056: no switch on control text alone).
 - **Priority:** after D1 and D2, beside A2b.
+
+## I26 (added 16 Dec 12:15): GOLD2 step 2 and 3 facts for the 26 FE6 identity keys (S2-Link #3199, S2-Fee #3203)
+
+- **Keys:** the 24 step-2 or step-3 candidates in `S2-READER-IDENTITY-26.csv`. The two shared or other-provider pages, 000725G and 016887B, are excluded and stay with S2-Link.
+- **Per key, derived values only:**
+  - the course's own catalogue course code, and whether the stored text prints it as a whole word, yes or no;
+  - the catalogue title, and whether the stored text prints it exactly as the page heading or title, yes or no;
+  - how many of the provider's courses share that exact title;
+  - whether the stored text prints any other CRICOS code.
+- **Why:** none of these documents prints the CRICOS code. GOLD2 then allows the university's own course code (step 2), or an exact unique title (step 3); a partial title goes to Layer 4. A code in the address alone is not proof.

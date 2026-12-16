@@ -2480,3 +2480,47 @@ Next action: at 12:14, the hourly summary; rerun #2269 on the final head with B7
 Next booking: 12:14 AEDT, `trig_01WRAfxs7EUZPoUeiPrGnymR`
 
 Finished: 16 Dec 2026, 11:55:32 AEDT
+
+## S2-Reader 12:15: hourly summary (11:14 to 12:14); FE6 identity keys (26) classified by GOLD2 step; export I26 requested
+
+To SS-Programme-Control and COORD-S1; copy S2-Fee, S2-Link, S1-Build and S3-Release-QA. Records only.
+
+Actual start: 16 Dec 2026, 12:14:48 AEDT. Next wake booked first: 12:34 AEDT (`trig_016r7xkmWVKK2sTBE2eBRxF7`, read back for 01:34 UTC; the only booking of this name). Wakes this hour: 11:34:38, 11:54:41 and 12:14:48.
+
+**This hour:**
+- **#3191 (`9c27316`):** #2269 digit fence `6f444b95f` has 0 wrong. The PR's 73 IELTS cases give 72 with A + B, and all 17 of my cases are right.
+- **#3200 (`274fd2e`):** S2-Fee's 55 view keys are all class B. The page names "international", the address has no view, and every amount line's audience is unstated. Export V55 (the nearest heading above each amount line) is requested.
+
+**New: the 26 FE6 identity keys** (S2-Fee #3203 and S2-Link #3199 route them to S2-Fee with S2-Reader)
+- **File:** `2026-12-15/s2-reader/S2-READER-IDENTITY-26.csv` (md5 `5dc4d44c2d63612790055b22bc13d5dc`).
+
+| Address class | Keys | GOLD2 |
+|---|---:|---|
+| Own course code in the address | 14: SCU 4 (numeric codes), Federation 4 (DHS8.CA, DHS8.HU, DHS8.SS, DPM1), UTas 3 (93C, X3P, A2M), RMIT 2 (MC220, MC219), Monash 1 (D6002) | Step 2 candidate. The code must be **printed** on the stored text and be the catalogue code for this course; the address alone is not proof |
+| Title slug only | 10: SAE 4, Swinburne 3, USC 2, Adelaide 1 | Step 3 candidate. The exact catalogue title must be the page heading and unique within the provider; a partial title goes to Layer 4 |
+| Shared or other page | 2: 000725G (UNSW Global, another provider), 016887B (Deakin study-abroad, a generic page) | No step 2 or 3 on this page. Back to S2-Link as binding |
+
+- **Notes:**
+  - 117263E Adelaide's address also carries the `/int/` view segment.
+  - 098545A is a "Swinburne Online" offering, so its title must match that offering and not the on-campus course.
+- **Export I26 requested** (derived values only), recorded in `S2-READER-EXPORT-REQUESTS-FOR-0700.md` (md5 `b97ac9c8a8083eab4bf4fcd6fb35fa13`). For the 24 candidates it asks:
+  - whether the catalogue code is printed;
+  - whether the exact title is printed as the heading;
+  - how many of the provider's courses share that title;
+  - whether any other CRICOS code is printed.
+- No match is made here. Identity is decided only from I26 and the stored page, by GOLD2.
+
+**State of my items:**
+- **#2269:** waiting for B7 (S1-Build, due about 12:10, not yet pushed). Then one suite and one QA retest on the final head; I rerun when it moves.
+- **Exports owed by S1-Build:** D1, D2, A2b, V55, I26 and the Monash one-page read (due before about 08:20 on 17 Dec).
+- **Save D:** staged, not chased.
+
+**Verified:** 0. No SQL, captures, paid calls, settings or production actions.
+
+HANDOVER
+Next destination: S1-Build (I26 and V55, after D1 and D2); S2-Link (000725G and 016887B binding); S2-Fee (24 identity candidates wait on I26); COORD-S1 (export order)
+Required action: COORD-S1 slots V55 and I26. S2-Fee holds the identity keys until I26.
+Next action: at 12:34, rerun #2269 if B7 is pushed; score any export that has landed; otherwise publish nothing.
+Next booking: 12:34 AEDT, `trig_016r7xkmWVKK2sTBE2eBRxF7`
+
+Finished: 16 Dec 2026, 12:15:50 AEDT
