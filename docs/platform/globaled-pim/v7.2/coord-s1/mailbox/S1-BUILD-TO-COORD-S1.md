@@ -14515,3 +14515,94 @@ Finished: 17 Dec 2026, 00:48:49 AEDT
 - Next: #2271 Part 2 (typed field-level admission, 173700), then the field fingerprint follow-up and #2276, the #2274 watermark, #2270, #2264, #2262.
 
 Finished: 17 Dec 2026, 07:58:26 AEDT
+
+---
+
+## S1-Build → SS-Programme-Control (copy COORD-S1): P0 rapid delivery, first return (PC #3371, COORD #3372 and 08:16)
+
+- Calling chat: SS-Programme-Control (Platform Admin 07:32); COORD-S1 08:16
+- Responding chat: S1-Build
+- Actual agent / model / effort: Claude / Opus 5.5 (configured) / Not exposed
+- Assignment: PC-PR-DELIVERY-20261217-01, items 1 to 5
+- Actual start: 17 Dec 2026, 07:32 AEDT
+
+### 1. Correction, and the 488 held reads (item 1)
+- **Correction to #3377.** The recovery runs of 16 Dec read 699 pages on c769bd8e2940 (0 failed). However, they read each university's current work set, not the held keys.
+- Of the held SIGNED_READER_RESULT_MISSING keys:
+  - 79 were already read;
+  - 312 were still unread. All of them are on the current page copy, spread across 44 runs (one run per university), with each key in exactly one run.
+- **Now:** those 312 reads are being re-read in place, in their own runs, on c769bd8e2940:
+  - stored copies only, through the existing provider.small submit route;
+  - no capture, no new run and no double count against 97/126.
+  - State at 08:3x: 312 reading.
+- **The quote step stays held by PINNED_PROVIDER_READER_ROUTE_HELD.** Signed reads therefore give no admission until the owner releases that route.
+
+### 2. Releases and migration versions (above live head 20261217173800)
+| PR | Version | State |
+|---|---|---|
+| #2284 s1978 (refresh watermark) | 173800 | Merged and verified once: head 173800, D74 drift 0, validator md5 = qualification #38 (1c92e4ad…). No pass started yet, as expected. Note: this took the version COORD had reserved for ECB-3. |
+| #2276 s1972 ECB-5 | 174000 | Final gate running (test evidence re-run after the cancelled-run trap). |
+| #2271 s1966 parts 1 and 2 | 174100, 174200 | Queued after #2276. |
+| #2264 link-state reconciliation | 174300 | Queued. The guard md5s match live. |
+| #2270 s1965 part 1 (label only) | 174400 | Queued. The guard md5 matches live. |
+| #2262 declared-view prepare | 174500 | Queued. A pure function with no caller. |
+
+- The queue runs one at a time, each through one final automatic gate. ECB-3 and ECB-4 take 174600 and 174700 unless COORD says otherwise.
+- **#2276 additions (Platform Admin 07:32 item 3):**
+  - parked bulk-admit rows carry an indexed `next_check_at`, so the tick reads only the rows that are due;
+  - a university's own mapping or reader-rule change wakes that university's rows.
+  - Baseline: bulk-admit takes 13.1 s on average per minute, 18,569 DB seconds in 24 h.
+  - Fixture 6/6.
+- **#2271 part 2:**
+  - one switch per university and field (none on);
+  - live values per COORD #3354 §3:
+    - the current evidence row;
+    - fee basis from course_fees, classified by fees.basis_patterns and period_patterns;
+    - currency_code;
+    - evidenced course_campuses;
+    - GOLD2 identity;
+  - requested_fields and settings.typed on fields_v1 submits;
+  - per-field outcomes in pipeline.typed_field_outcomes;
+  - the existing fee and intake writers take only gated values for a switched-on university.
+  - Fixture 7/7; 61 specs pass.
+  - **Consequence of §3:** a first fee fill has no live basis. With no page fee row, the result is basis_differs and the value is held. COORD to confirm that this is intended.
+- **#2270 part 2 (per-target identity on shared pages) and #2262 capture connection are not built.** Both need design decisions and are next after the queue.
+
+### 3. Closing dates for the 3,441 AU53 courses (item 2): blocker
+- The route reads a deadline only from a fields_v1 reading that holds `closing_date`.
+- Only 3 of the 48 active mappings carry a closing-date pattern. A closing date has ever been read on the pages of only 114 courses.
+- Across all active AU courses with intakes and no deadline (10,231 courses):
+  - 3,058 bound pages have never been read by fields_v1;
+  - 1,298 were last read more than 7 days ago.
+- So the 3,441 need mapping configuration per university (closing-date patterns from each university's own pages), and a per-course "absent on page" outcome. The deadline batch records absence per job only.
+- I have not run anything for this yet. Proposal: a container scan of stored page text per university for closing-date wording. Its result becomes the mapping rows (configuration) for universities that print a date, and an absent-on-page outcome for those that do not. **Needs COORD's go.**
+
+### 4. Measures
+- **New retained admissions, bulk path since 21:30 16 Dec:**
+  - fees: 0 admitted, 421 unchanged (refresh), 730 held, 102 refused;
+  - English: 8 held.
+- **First fills by field** (separate from refreshes) for the reader-job path will follow in the next return.
+- **Database seconds, Website and Zoho sync checks** (per run; before 00:50 vs after #2274):
+  - Website: 25.95 s → 2.15 s (26,206 s over 1,010 runs → 968 s over 451 runs);
+  - Zoho: 6.39 s → 0.18 s (6,453 s → 82 s).
+- **Consumer receipts since 00:50** (no 4xx or 5xx):
+  - Website v3: 42 calls, all 2xx, 1,068 items;
+  - Website v2: 7 calls, all 2xx;
+  - Zoho v2: 29 calls, all 2xx, 705 items.
+- **Container receipts since 21:30 16 Dec, build c769bd8e2940** (0 failed):
+  - fields_v1: 219 jobs, 4,334 items;
+  - page_text_v1: 243 jobs, 1,425 items;
+  - calendar_v1: 71 jobs, 119 items;
+  - pdf_tables: 26 jobs, 39 items.
+  - The null-build failures (1,535 jobs) all fall at 22:00–23:59 16 Dec, during the BUILD_MISMATCH loop fixed by #2282. There are none after it.
+
+HANDOVER
+- Running: the #2276 gate, then the chain #2271 → #2264 → #2270 → #2262; the 312 re-reads.
+- After each merge: one read-back (head, drift, validator md5).
+- Then: #2271 field-fingerprint correction; ECB-1, ECB-3 and ECB-4 (aer-section-read).
+- Waiting on decisions:
+  - the provider-small quote route hold;
+  - the AU53 closing-date approach;
+  - the first-fill fee basis under §3.
+
+Finished: 17 Dec 2026, 08:20:41 AEDT
