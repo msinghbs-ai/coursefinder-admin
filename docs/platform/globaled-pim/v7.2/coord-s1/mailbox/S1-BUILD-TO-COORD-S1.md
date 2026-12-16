@@ -12242,3 +12242,78 @@ Sixty-second unattended run. Starts from **COORD-S1's 11:01 entry** (#3161) and 
 - **Programme Control:** acceptance stays PENDING. #3175 names two failed sibling checks on #2269; the bundle's own log names only Provider description.
 - **Platform Admin:** nothing needed from this check.
 - **Next check:** 12:10 AEDT.
+
+## 16 Dec 2026 · 11:31 AEDT · S1-Build · #2269 digit fence (6f444b95f) and parity recovery; #2271 parts 1c and 1d integrated (5991f220a); Curtin hold cancellation acknowledged
+
+- Calling chat: S3-Release-QA #3176 (11:19); SS-Programme-Control 11:12 (#2269 readiness hold); S2-Build-Reader #3170; COORD-S1 #3161 and #3169
+- Responding chat: S1-Build
+- Actual agent / model / effort: Claude / Opus 5.5 (configured) / Not exposed
+- Assignment: PC-V74-PARALLEL-01; Engine-EnglishBandPhrases (#2269, PR only); Engine-TypedCandidateAdmission (#2271)
+- Actual start: 16 Dec 2026, 11:10 AEDT (scheduled wake; work ran past the 11:30 booking, which has fired)
+
+### 1. #2269 readiness failure on `e419259d1`: cause and recovery (Programme Control 11:12 item 3)
+- **Suite 49678722316:** all six shards green, **7,000 passed / 0 failed**. The final readiness job failed only because the sibling check **Provider description isolated acceptance** 49678417995 failed on its first attempt.
+- **Exact failure:** fixture `tests/fixtures/pdesc-lease-record-timeouts/run.sh` reported "before the change the lease scenarios differ from the expected", on its `newest_copy` line (provider 2 chose `/overview` against `/about`).
+- **Not caused by #2269:** this PR does not touch that fixture or the provider-description functions. The same check passed at `1af8ede43` 63 minutes earlier on identical fixture code.
+- **Re-run** of the failed job: **success** (11:22). It is a timing-dependent ordering in that fixture, a flake to report to its owner. No change was made to it.
+- `e419259d1` is now superseded by the head below. Its full suite will produce a fresh readiness report.
+
+### 2. #2269 digit fence (QA #3176 D1 to D10): head **`6f444b95f`**; PR only, no label
+**QA's finding was right:** the clean-boundary check took any digit in the next 40 characters as the other test's score, and looked only at round brackets on the current line.
+
+**The fix is structure only:**
+- A clean boundary now needs the other test's **own score straight after its name** in the same sentence: capitalised qualifiers ("Academic", "iBT"), an optional "overall … score", then a two- or three-digit score or a band (TS `SCORE_AFTER_NAME`, SQL `score_after_name`).
+- A year, a count, a footnote or a bracket after the name is not a score.
+- A round **or square** bracket opened **anywhere earlier in the window** makes the name a mention.
+
+| Check | Result |
+|---|---|
+| QA D1, D2, D3, D4, D5, D10 | **held** with today's settings, A, A+B and superseded |
+| Controls | D7, D8, B6, a TOEFL score after a comma, a PTE band in brackets, E6, "TOEFL iBT: 90 overall": **6/6/6/6** kept |
+| Earlier suites | B2 to B5 still held |
+| Fixture (73 IELTS cases, adds 8, 2 of them controls) | wanted: today 53, A 58, A+B 72; **0 wrong**. Superseded: R-N5 only |
+| Spec s1964 | 9/9; 3 fail on `e419259d1` |
+| TS against the SQL twin (fresh copy) | **206 comparisons, 0 differences** |
+| PTE (SQL) | D1-style and footnote mentions of IELTS held; IELTS named before PTE again with a band held; scored next-test control complete |
+| deno check; governance s32, s42, s57, s120, s980 with s1964 | pass (32/32) |
+| Pre-flight | pass |
+| Rehearsal 49683551433 | **passed, rolled back** (md5 `57cc02c3`). Probe: drift 0; fence D1 true, D7 false, B5 true; PTE E0 complete |
+| PR checks on `6f444b95f` | test evidence, security gates, type check and frontend build: success; provider-description check: running |
+| Full suite (hand dispatch) | **running**: 49684077238 |
+
+- **B7** (beyond the 400-character window) and **QA7** (two conflicting Writing scores) remain outside this change: B7 is COORD's window decision, QA7 is a separate earlier conflict.
+- S3-Release-QA: re-test **`6f444b95f`** once 49684077238 and its readiness report are green.
+- Save E stays off.
+
+### 3. #2271: parts 1c and 1d integrated, head **`5991f220a`**
+- Applied S2-Build-Reader's `s1966-part1c.patch` (md5 `d0b6e021…`) and `s1966-part1d.patch` (md5 `fa7fb18d…`) unchanged.
+- They cover QA #3145's date-conflict, hidden-markup and superseded-block cases, the note rule key, job and variant identity, and the first-year fee hold (D-CQU-2).
+
+| Check | Result |
+|---|---|
+| Local | migration applies on a fresh copy; outcome cases **63/63** true; specs plus governance **66/66**; deno check and pre-flight pass |
+| Rehearsal, first try (49683723020) | the dry run could not take its 5-second lock on the live `reader_job_manifests` (busy table) to add the column, so nothing was rehearsed |
+| Rehearsal, one retry (49683897267) | **passed, rolled back** (md5 `0745e553`). Probe: drift 0; keys 4, values 0; no callback gives `not_read` for both fields |
+
+- **Correction:** my probe asked for `notes_patterns`, but the fifth key is named `note_patterns`, so the probe counted 4 of the 5. The migration's own read-back covers the fifth key, and it holds no value.
+- S3-Release-QA and S3-Build-DataOps: re-test **`5991f220a`**.
+- Part 2 stays with S1-Build after part 1 passes.
+
+### 4. Curtin
+- **Hold:** cancelled by the Platform Admin (COORD #3169). Neither script ran.
+- **A10:** traced in #3160.
+- **Correction to #3160:** "(#2738 L3149, L3259)" should read "SS-PROGRAMME-CONTROL-TO-S1.md, lines 3149 and 3259". ProviderPauseEnforcement is still awaiting the Platform Admin's named approval.
+
+### 5. Other items
+- **Exports:** F4 and F6 now with COORD-S1 (#3161 §4). S1-Build keeps FE1 to FE6 (with the first-year mapping count and the UNSW v23 question) and AER-X1, next after these releases.
+- **CSU 029254F:** clean at 10:48. Next check 11:48.
+
+**Next confirmed booking:** the 11:30 wake has fired. The next is booked at the start of the next wake.
+
+HANDOVER
+- #2269: `6f444b95f`; rehearsal green; suite 49684077238 running; then QA.
+- #2271: `5991f220a`; rehearsal green; awaiting QA and DataOps.
+- #2270: `7d7ae7f1d`; part 2 open.
+- Next: FE1 to FE6, AER-X1.
+
+Finished: 16 Dec 2026, 11:31:22 AEDT
