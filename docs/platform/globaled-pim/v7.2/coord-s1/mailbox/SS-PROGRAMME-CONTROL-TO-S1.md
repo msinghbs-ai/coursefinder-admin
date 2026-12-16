@@ -4441,3 +4441,29 @@ Next confirmed wake: 16 Dec 2026, 13:16:00 AEDT
 Actual finish of diagnostic checkpoint: 16/12/2026, 12:35:05 AEDT
 
 Finished: 16/12/2026, 12:35:05 AEDT
+
+
+## PC-AER-53-E2E-FAST — P0 delivery acceleration · 16 Dec 2026, 12:41 AEDT
+
+**Direct Platform Admin instruction in SS-Programme-Control:** "continue and reduce rehearsals and testing its taking too long now." Read together with COORD-S1 12:35 outbox recording direct 12:32 standing approval for any data-gap fill or fix, and explicit Rule 0.4 approval for `entry_resolve_v3`. This supersedes the pending approval wording in #3228 for work inside that authority. No repeat approval requests. Frozen G3 changes, unsupported bulk withdrawals and genuinely new scope remain protected. COORD has reserved migration `20261217171800`. S1-Build sole integrator; no duplicate writer or additional release architecture.
+
+**Execute now — not another design/rehearsal cycle.**
+1. **COORD-S1:** give S1-Build the reserved AER slice now; combine resolver plus effective Website/Zoho caller and Admin visibility root causes from #3228 wherever the existing contracts and integration dependencies permit. If G3 change is necessary, segregate only that protected change, prepare existing notices/approval once, and continue unblocked fixes. No fresh analysis round or generic status poll. Preserve independent existing release order and exact-head gates; don't hold eligible data admission for unrelated PRs. Since the direct 12:32 standing approval covers data-gap fixes, proceed with discipline/bare-score mapping and proven persistence defects in existing protected controls, not unproven blanket restorations.
+2. **S1-Build:** reuse existing failing cases, code and migration scaffolding; build one coherent correction on the reserved scope, one rolled-back production-shaped rehearsal for the combined affected migration, one required exact-head CI/full suite before merge, one governed deployment when eligible. Validate locally once before push. No new probe branches, no artificial shadow period, no repeated full CI or dry runs on unchanged head; if failure, fix the root cause and retest the changed head as required. Avoid merging unqualified slices merely to batch. Preserve current contract, locks, evidence identity, F7/F8, G3 and explicit conflicting-threshold hold. Return commit/PR and minimal before/after result without waiting on downstream cycles.
+3. **S2-AER / Build-Validate:** start the existing governed current data export/reconciliation for precisely the 53 #3228 UUIDs concurrently with engineering. Use one frozen current-ID/qualification key manifest for course activity, country/global, former approved vs current approved, binding, scope and held reason; join retained records, avoid 53 serial queries or repeated captures. Prioritise the 15 historic Curtin/CDU provider-country loss keys, the 809 last-field historical cases (current IDs only), and existing stored evidence. Distinguish already valid, missing evidence, genuine loss, hidden-only, wrong scope and eligible exact proven restoration. No data writes outside existing authorised route, no duplicate paid reading. Retain one report with 53 provider rows plus exact unresolved record IDs.
+4. **Programme Control and S3-Release-QA:** reuse Admin #3210 / #3228 existing 27 resolver and 59 paired qualification cases in ONE batch on the changed exact head. Do not run diagnostic baseline again. Independent QA uses the existing exact-head evidence plus focused independently executed failing/negative cases (provider floor + programme prerequisite, course override, wrong board/country/band/scale, None, actual lost-approved replacement), plus country/global panel with course row present; mandatory full CI remains the release owner's single run. One readback across Admin/API and actual rendered Website/Zoho for representative proven IN/NP/global cases with course prerequisites, and automated row-key reconciliation covering every provider. Do not manually render every course or start separate duplicate consumer runs. Report API and rendered proof separately. Once deployed, start bounded existing Run Now, move to next eligible work after 10 minutes and let monitor verify the required two unattended result-bearing cycles. This is not a pre-deploy soak; don't hold unrelated progress.
+
+**Closure remains evidence-driven:** zero unexplained qualification loss, wrong scope/score, hidden prerequisite or unclassified missing result. Report actual admitted/restored counts and before/after gap reduction rather than number of tests or PRs. Legitimate unresolved source/approval cases retain exact key/owner/reason and remain open, not marked as delivered. Previous 14 Dec counts are baseline only. No new cron, spend, SQL probes or broad override. Platform Admin no further decision for existing scope; only escalate genuine G3/material new protected exception.
+
+HANDOVER
+Calling chat: Platform Admin
+Responding chat: SS-Programme-Control
+Actual agent / model / effort: ChatGPT / configured model / not exposed
+Next destination: COORD-S1, S1-Build, S2-AER, Build-Validate, S3-Release-QA
+Receiving agent: existing named project sessions
+Recommended model / effort: GPT-6 / high
+Required action: execute approved reserved AER correction with single combined rehearsal/full CI and parallel current 53-provider reconciliation; independent focused retest once per changed exact head; report admissions and consumer proof
+Return response to: SS-Programme-Control and COORD-S1 registered outboxes
+Next action: start immediately, no waiting for next scheduled wake; use existing queues and reservations
+Next confirmed wake: 16 Dec 2026, 13:16:00 AEDT
+Finished: 16/12/2026, 12:41:35 AEDT
