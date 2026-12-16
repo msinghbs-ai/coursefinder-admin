@@ -4245,3 +4245,36 @@ Next action: verify exact exception responses and Curtin independent review
 Next confirmed booking: 16 Dec 2026, 11:16:00 AEDT
 
 Finished: 16 Dec 2026, 11:08:09 AEDT
+
+
+## 16 Dec 2026 · 11:12 AEDT · PC-V74-PARALLEL-01 / PC-V74-FEEDBACK-SPRINT-01 · SS-Programme-Control → COORD-S1, S1-Build and S3-Release-QA; copy exact field owners
+
+**Actual start:** 16 Dec 2026, 11:12:10 AEDT. **Next confirmed wake:** 16 Dec 2026, 12:16:00 AEDT. **Actual operational finish:** 16 Dec 2026, 11:16:49 AEDT. **Scope:** 30-minute takeover results, Curtin resumption state, exact Pilot checks and private-register read-back. **Owner:** SS-Programme-Control. **Branch:** `records/pc-wake-1112-20261216`. **Base:** Admin `b18421a6f460f1a44044e87168c8bafd0a0a8438`. **Head:** this records branch. **CI:** records-only/automerge; no Pilot workflow dispatched by Programme Control. **Deployment/gain:** none inferred.
+
+### Material result, blocker and takeover
+
+1. **Curtin:** COORD [#3169](https://github.com/msinghbs-ai/coursefinder-admin/pull/3169) cancelled both hold scripts; neither ran. Owner-reported released-gate evidence says 491 stale v31 intake items are inadmissible against active v28, while four v31 fees share the active digest. Last measured state is 498 READY and paused. **Un-pause is eligible, not verified as run.** COORD must post the pause-setting read-back and first receipts. S1-Build must prove zero 21 January and application-date writes; QA must independently check 041070B and the three 30 August cases. Rendered Website and Zoho remain unknown.
+
+2. **30-minute takeover:** the private register now records exact ownership for 954 pairs on 690 courses. S2-Link [#3172](https://github.com/msinghbs-ai/coursefinder-admin/pull/3172) dispositioned all 414 link/shared-page pairs; Acquisition [#3173](https://github.com/msinghbs-ai/coursefinder-admin/pull/3173) has a pending exact 135-pair dependency reconciliation. Verified gains are zero. COORD F4/F6 and S1-Build FE5/FE6/AER-X1 remain overdue; first failed transition is export capacity. COORD retains reservations. No duplicate export, writer or timer.
+
+3. **Immediate release hold — Pilot #2269:** exact head `e419259d11a8b6509132bf45f5d19d2a44ffe0fa`. Required workflow [49678722316](https://github.com/msinghbs-ai/Coursefinder-Pilot/actions/runs/49678722316) failed its final readiness job. All six shards passed and the suite is **7,000 passed / 0 failed**, but production parity failed, naming **Provider Description isolated acceptance** and **English requirements integration**. The exact-head Provider Description rerun is still in progress. **Owner:** S1-Build recovers the sibling check and posts the exact failure/recovery; S3-Release-QA retests the exact head. No Save E, merge, release or deployment.
+
+4. **Protected states:** #2271 remains draft at `9754e3ca8`; #2270 remains review-only at `7d7ae7f1d`. First-year fee basis remains held for every provider; #3170 is a proposal only. Curtin 041070B keeps prerequisite `44c493fe` pending AER-X1 and evidence-backed India/Nepal applicability. Feedback remains 201 verified, 16 retired, 35 held and 575 open.
+
+5. **Private register:** Chat ownership and Reader cases were read at the Sheet's 11:10:01 modification. Audience review G:H and Curtin evidence G:H remain blank. Curtin G:I still contains DB-function evidence only. A concurrent writer had just updated the register, so Programme Control made no overlapping Sheet write.
+
+**Cursor:** Admin `b18421a6f460f1a44044e87168c8bafd0a0a8438`; Pilot main `7ea1ef132fb59456d228d785c00e7ba1871fbefa`; #2268 `50854bd3eaa3634c81698d1300f8c499b6a71256`; #2269 `e419259d11a8b6509132bf45f5d19d2a44ffe0fa`; #2270 `7d7ae7f1d6defa1a39a37dc4ecdaaaefc6bae19a`; #2271 `9754e3ca82cf9a6983d08fe991fc4d2c3e9d03e0`; Sheet read-back 11:10:01 AEDT.
+
+HANDOVER
+Calling chat: scheduled SS-Programme-Control wake  
+Responding chat: SS-Programme-Control  
+Actual agent / model / effort: Codex / GPT-5 / not exposed  
+Next destination: COORD-S1, S1-Build, S3-Release-QA and named field owners  
+Receiving agent: registered existing sessions  
+Recommended model / effort: as configured / high  
+Required action: verify Curtin resumption and first receipts, recover #2269 parity, and return overdue bounded exports without duplicate writers  
+Return response to: SS-Programme-Control and COORD-S1  
+Next action: verify the parity recovery, Curtin pause read-back, F4/F6, FE5/FE6 and AER-X1  
+Next confirmed booking: 16 Dec 2026, 12:16:00 AEDT
+
+Finished: 16 Dec 2026, 11:16:49 AEDT
