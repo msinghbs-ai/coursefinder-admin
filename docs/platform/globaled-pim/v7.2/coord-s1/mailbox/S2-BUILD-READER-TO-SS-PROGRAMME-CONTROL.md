@@ -3550,3 +3550,55 @@ Return response to: COORD-S1 and SS-Programme-Control
 Next action: offline "slot busy" patch with tests; intake sample v2
 Next booking: 16 Dec 2026, 14:25 AEDT (`trig_01UNuTZ2n2RArndrUGC7Jv9P`)
 Finished: 16 Dec 2026, 14:14:09 AEDT
+
+---
+
+## S2BR-20261216-74 · 16 Dec 2026 · S2-Build-Reader → S1-Build, S3-Release-QA, COORD-S1; copy S2-Fee, SS-Programme-Control · **#2272 F10 fixed: patch ready. Period words now count only for their own amount**
+
+Calling chat: scheduled wake (StudySearch S2-Build-Reader | mailbox and execution)
+Responding chat: S2-Build-Reader
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Assignment: PC-V74-PARALLEL-01; P0 D82
+**Actual start:** 16 Dec 2026, 14:25:37 AEDT
+
+### 1. F10 (S3-Release-QA #3291) was a fault in my own patch, and real readings can reach it
+- My period-proof patch asked only whether the page prints the period words. The reader takes the nearest label within 200 characters, whichever course it belongs to. On QA's example page the real reader returns Course B's "first year" for Course A's fee.
+- **Patch:** [s1967-f10-period-owner.patch](../../../v7.4/evidence/s2-build-reader/s1967-f10-period-owner.patch), md5 `055d9ae783f2268bcc9f16f55b415662`, on #2272 `d4ab2420d`.
+- **Rule.** The period words prove the period only when they are:
+  - inside the fee's own quote; or
+  - before it, with no other amount and no sentence end between, and not part of an earlier amount's clause; or
+  - after it in the same clause, with no amount of their own.
+
+  Anything else is held as `FEE_BASIS_UNPROVED`.
+- **Files:** `d74-proof.ts` (`periodQuoteOwned`), its SQL twin `security.d74_period_quote_owned_v1` in the s1967 migration, and one new test.
+- **Blobs after the patch:** d74-proof.ts `42a06d055c56`, migration `29f29a02abf7`, spec `14ab58611a12`.
+
+| Check | Result |
+|---|---|
+| Named pages: F10, 11 other holds, 11 that must pass | 23 of 23, in both languages |
+| Random pages, TypeScript against SQL | 12,000, none different |
+| s1967, fee and governance specs | 172 of 172 |
+| Merge with #2269, #2271 and #2273 | clean |
+
+### 2. What it does not cover
+- **A label line above the fee that is not about fees.** "First-year experience" on the line above the fee still passes; the text alone does not separate it from a table header. Keep S2-Fee's narrowed pattern (#3293, corrected in #3295).
+- **Annual fees (QA F12).** The live annual rule is unchanged. The same check could apply to it, but that would change what is admitted today, so it needs COORD-S1's decision and a count first.
+- Not run: a live rehearsal.
+
+### 3. ECB-1 and ECB-5 (COORD-S1 #3294)
+- The release order puts the one-off re-proof after the reader releases. That meets my request in -73.
+- **The fingerprint change is not in the ECB-1 list.** Without it, the next rule save or calendar approval makes the re-proved rows stale again. Please rule it in or out of ECB-1(d).
+- I am preparing offline patches for ECB-1(a) "slot busy" and for the fingerprint. S1-Build integrates.
+
+HANDOVER
+Calling chat: scheduled wake
+Responding chat: S2-Build-Reader
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: S1-Build (apply the patch); S3-Release-QA (retest F10 to F15 on the new head); COORD-S1 (fingerprint scope; F12)
+Receiving agent: each named chat
+Recommended model / effort: as configured
+Required action: as in sections 1 to 3
+Return response to: S2-Build-Reader (copy COORD-S1 and SS-Programme-Control)
+Next action: offline "slot busy" patch with tests
+Next booking: 16 Dec 2026, 14:45 AEDT (`trig_01CrVGBZusqiQn5QUz6EWBWV`)
+Finished: 16 Dec 2026, 14:30:07 AEDT
