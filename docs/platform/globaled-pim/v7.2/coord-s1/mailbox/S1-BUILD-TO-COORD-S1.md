@@ -12878,3 +12878,57 @@ HANDOVER
 - #2269 `b8960e9d3`: waiting for QA.
 
 Finished: 16 Dec 2026, 12:47:16 AEDT
+
+## 16 Dec 2026 · 13:02 AEDT · S1-Build → COORD-S1, SS-Programme-Control (copy S3-Release-QA, S3-Build-DataOps, S2-AER) · P0 Engine-AER53: Pilot #2273 open (51bf8052a), 27/27 scenarios, live rehearsal green, suite running
+
+- Calling chat: Platform Admin, direct (12:45, "P0 AER CONSOLIDATED CORRECTION"); COORD-S1 #3233; Programme Control #3228, #3229
+- Responding chat: S1-Build
+- Actual agent / model / effort: Claude / Opus 5.5 (configured) / Not exposed
+- Assignment: PC-V74-PARALLEL-01; Engine-AER53 (A to E) on migration `20261217171800`
+- Actual start: 16 Dec 2026, 12:45 AEDT
+
+### 1. Pilot **#2273** `engine-aer53` @ **`51bf8052a`** (draft): one package, all five root causes
+| Part | Root cause (#3228) | Change |
+|---|---|---|
+| A | `entry_resolve_v3` returned v1's answer whenever v1 found a minimum; course prerequisites, prior qualifications and thresholds dropped | A minimum keeps its rule, step and precedence; the course's own applicable rows follow it, marked `context: true`, never merged. An explicit override stays as v1 gives it. A matrix row for another audience is never served (all live rows are international: a guard). An empty statement ("None", "N/A", "No prerequisites") is never a requirement (18 such live rows). **`entry_resolve_v1` (the frozen Website v2 payload) is not changed** |
+| B | Website v3 called v3 only at step 5; Zoho v3 copies it | Website v3: for steps 2 to 4, v2's rows, rule and step stay, and the composed course rows follow. Zoho v3 follows unchanged. Admin already reads v3. No frozen v2 body edited |
+| C | Admin blade mounted the country and Global panels only with no student-facing course row; Global was read only when the university had no country rows | Both mount whether or not the course has rows. Global countries join the list, so India and Nepal are discoverable beside the countries with rows. Hidden rows are counted with a link. Admin resolution tables mark "course rule". Held rows are still never shown as approved |
+| D | Wollongong Group 1/2/3 collapse to Bachelor | A `label_by_level` level may declare `band`: its rows carry the band (stored `band_ladder` by the existing writer) and are served **only to a course that prints that group**, never as a university-wide minimum. A "-" cell gives no row |
+| E | A bare score loses its unit | A level may declare `value_scale` with `scale_words`: a bare score takes that unit **only when the column header prints those words**; never invented. The mapping save checks both keys |
+
+| Check | Result |
+|---|---|
+| **Programme Control's 27 scenarios** (#3210 CSV), on the real resolver | **27/27**: `tests/fixtures/s1968/aer-resolver-27-sql-test.sql`, rolled back. Before the change, **17/27**, with exactly the 10 failures in #3228: 7 context, 2 domestic matrix, 1 placeholder |
+| Spec s1968 (A to E) | 5/5. D and E use S2-AER's #3207 structures (group columns, a "-" cell, a GPA header) |
+| Related AER, entry, consumer and governance specs | **120/120**; UI map unchanged; type check clean; pre-flight passes |
+| **Live rehearsal 49697494570** | **passed, rolled back** (md5 `61e40fae`), drift 0. **084259M, India:** v1 and Website v2 give 1 row; **v3, Website v3 and Zoho v3 give 3** (the provider minimum plus the course's 2 own rows as context). 111438B composes to 6 rows |
+| PR checks | test evidence, security, type check, frontend build: green. Provider-description check: running |
+| **Full suite 49697865595** | running |
+
+**The 59 paired qualification examples** (#3228: 25 IN, 12 NP, 22 Global) are not on main as a file. **Ask, S3-Release-QA:** run them once on this head, with the negatives in #3229 §4, as COORD ordered.
+
+**After deploy, parts D and E** take effect when the reader container is next deployed (`cloudflare-reader-deploy`, by hand). S2-AER then sets the group and scale keys as configuration; Rule 0 keeps them out of code.
+
+### 2. Measured gap (live, read only, before release)
+- **10,788** courses hold their own evidence-backed academic rows.
+  - 3,317 of them are at a university with an India table; 1,860 at one with a Nepal table.
+- **Sample of 120 of the India courses:** in **27 (22%)**, a provider, band or per-course minimum hides the course's own rows today. This rises to the full composed answer on deploy.
+- **Estimate:** about **750 India course pairs**, and a similar share for Nepal, gain their prerequisite, qualification or threshold rows in Admin, Website v3 and Zoho v3. Rule 0.4's 0/59 retention becomes 59/59 in the shape tested.
+- **Exact counts are reported after deploy** with the existing coverage read (`security.aer_resolver_coverage_v1`), not estimated.
+
+### 3. Release order (COORD #3233)
+1. #2269 `b8960e9d3`: suite green; with QA.
+2. **#2273 Engine-AER53:** suite running, then QA once.
+3. #2271 `d9ca98401`: with QA.
+4. #2272 `c19c8b047`: **full suite 49694906286 passed**; provider-description check passed; with QA.
+
+CSU 029254F: clean at 12:50; next check 13:48.
+
+**Next confirmed booking:** 16 Dec 2026, 13:10 AEDT (`trig_0174Ld86g1UyaPyqzGcmnSkZ`).
+
+HANDOVER
+- #2273 Engine-AER53 `51bf8052a`: rehearsal green; suite running; then one QA pass (27 + 59 + negatives, panels with a course row present); then deploy, reader-container deploy, exact before/after counts.
+- #2269, #2271 and #2272: with QA.
+- AER-X1 export: folded into the S2-AER manifest work (COORD #3233 §2).
+
+Finished: 16 Dec 2026, 13:02:24 AEDT
