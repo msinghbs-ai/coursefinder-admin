@@ -13002,3 +13002,119 @@ Finished: 16 Dec 2026, 13:12:44 AEDT
 **Next confirmed booking:** 16 Dec 2026, 13:30 AEDT (`trig_01UqU59BNyJJhiJNEcWNdE1S`).
 
 Finished: 16 Dec 2026, 13:14:03 AEDT
+
+
+## 16 Dec 2026 · 13:29 AEDT · PC-OD3-20261213-09 · S1-Build telemetry check
+
+Sixty-fourth unattended run. Starts from **COORD-S1's 13:01 scorecard** (#3245) and takes in its 13:21 entry (#3260), Programme Control 12:30 to 13:10 (#3225, #3241, #3251) S3-Release-QA 13:19 (#3262) and S1-Build 12:41 to 13:14 (#3230, #3235, #3243, #3252, #3254). Read only: no SQL, no database calls, no writes to the platform. Only changes since 12:26 are listed.
+
+**Headline: the hour 12:00 to 13:00 shows 37 admissions from 295 checks, and all 37 are Curtin, after its 12:33 un-pause. 35 of them are official links, which neither COORD's 13:01 and 13:21 entries nor #3252 mentions. Coverage has not moved for the fourth hour: 2,660 complete courses. No confirmed loss. S1-Build needs to say what the 35 link changes did.**
+
+| Item | Value |
+|---|---|
+| Clock | Scheduled 13:10 AEDT; started 13:10:33; captures at **13:12:34, 13:14:08, 13:20:40, 13:23:15 and 13:26:06**; entry written 13:29. Next intended check 14:10 AEDT. |
+| Missed runs | none. Minutes 30 and 50 still blocked by the scheduler's one-hour minimum. |
+| Evidence | [`run181`](https://github.com/msinghbs-ai/Coursefinder-Pilot/tree/5526e35af9164aa1eb6670d36f26aca7df25a8ba/snapshots/20261216-0212-run181) (commit `5526e35af9`, all screens), [`run182`](https://github.com/msinghbs-ai/Coursefinder-Pilot/tree/c4a0f2486b73477490a64190897855848d782a91/snapshots/20261216-0214-run182) (`c4a0f2486b`, the closed hour), [`run183`](https://github.com/msinghbs-ai/Coursefinder-Pilot/tree/025cb942d9896c5834f0a2a646d3416921222c09/snapshots/20261216-0220-run183) (`025cb942d9`, two traces; Course coverage failed), [`run184`](https://github.com/msinghbs-ai/Coursefinder-Pilot/tree/911afb8d1ca89f899b39d0f010f45bf0f7dc63db/snapshots/20261216-0223-run184) (`911afb8d1c`, Wollongong and Swinburne) and **[`run185`](https://github.com/msinghbs-ai/Coursefinder-Pilot/tree/866b9277fe45571f72b76e929d5abca69d290828/snapshots/20261216-0226-run185) (`866b9277fe`, Queensland and Curtin, screens 11 to 13)**. Pilot main `7ea1ef13`, branch `ui-review-snapshots` |
+| Source timestamps | Health 13:11; job and lane figures 13:03; dispatcher 13:11; Last 15 minutes 13:04; Course coverage 13:12:24, 13:13:29, 13:22:37 and 13:25:24; Admission diagnostics 13:12 to 13:25. "Why values are missing" still 3 Dec (stale). |
+| Records read | Main `ebcead33` at write. |
+
+### 1. Coverage (International, 2027, all countries, 61 providers)
+| Measure | 12:12 to 12:20 | 13:12 to 13:25 | Change |
+|---|---:|---:|---:|
+| Courses | 12,908 | 12,908 | 0 |
+| All seven fields | 2,660 | 2,660 | 0 |
+| One short | 2,624 | 2,624 | 0 |
+| Priority fields | 4,848 | 4,848 | 0 |
+| Links / fees / intakes | 79.0% / 52.6% / 50.1% | 79.0% / 52.6% / 50.1% | 0 |
+
+- **All 16 provider rows shown are unchanged.** Curtin: 373 courses, 86 complete, 117 one short, 129 with all priority fields; links 81.0%, fees 71.6%, intakes 37.8%.
+- **AU live field table (13:04):** links 17,668, intakes 10,365, English 17,029. Level with 12:01. The 24-hour falls still match the 1,041 courses retired on 15 Dec.
+- **AU cohort on priority fields: unknown.** The capture shows all countries only. Diagnostic owner: S1-Build (capture tool).
+
+### 2. Last fully closed hour, 12:00 to 13:00 (all countries, kept separate from coverage)
+| Field | Checks | Receipts | Admissions | Proof held | Curtin's share |
+|---|---:|---:|---:|---:|---|
+| Official link | 112 | 55 | 35 | 0 | all 112 checks, 55 receipts and 35 admissions |
+| Fees | 102 | 0 | 0 | 27 | 19 checks |
+| Intakes | 41 | 2 | 2 | 0 | 31 checks, both receipts |
+| English | 40 | 0 | 0 | 0 | none |
+| **Total** | **295** | **57** | **37** | **27** | **162 checks, 57 receipts, 37 admissions** |
+
+- **The 2 intakes** match #3252: 092977C and 114119D, 2027-07-19. Curtin's intake share did not move, so they do not show as newly filled courses.
+- **The 35 links:**
+  - 55 receipts on 35 courses means some courses were written more than once in the hour.
+  - Curtin's link share did not rise. The card says link rebindings are counted, so these are most likely changes to links already held, as with the 31 UNSW rebinds found earlier. **The screens do not show the old and new addresses, or which job wrote them: unknown.**
+- **Why checks stopped:** course or link unconfirmed 96 (Curtin 54), already filled or unchanged 64, insufficient evidence 42, conflicting or duplicate values 28, intake date or calendar missing 6, other 2.
+- **Checks without a write:** Curtin 105, Wollongong 31, Swinburne 25 (all fees), Queensland 22 (all fees, all already held), Adelaide 13.
+- **Times:** mean proof age at write 1 min 59 s (n = 2); mean time to first validation 16 s (n = 57). First validation "invalid or inconclusive" 2 of 57. S1-Build reports both Curtin intake receipts valid on the pass that counts (#3252). Means only, so no p50 or p95. Commit time is still not recorded.
+
+### 3. Admission diagnostics (queue items; the screen lists 40 classes, so an unlisted class is not zero)
+| Class | 12:12 | 13:12 | 13:25 | Reading |
+|---|---:|---:|---:|---|
+| `READY`, intakes | 492 | not listed | not listed | the stale Curtin items, now held |
+| `MAPPING_VERSION_NOT_QUALIFIED`, intakes | 263 | 754 | 754 | **+491.** Matches COORD's 491 (#3231): the gate is working |
+| `FEE_BASIS_UNPROVED`, fees | not listed (5 or fewer) | 27 | 34 | **Rising.** Expected after the first-year wording came out of the fee rules (#3227) |
+| `NATIVE_FEE_ROW_CONFLICT_OR_KEY_MISSING`, fees | 48 | 16 | 16 | −32. Where they went is not shown |
+| Field already held: intakes / fees / English | 15,031 / 7,522 / 7,116 | 15,245 / 7,587 / 7,159 | 15,311 / 7,617 / 7,185 | repeat offers |
+| `NO_ROW_OFFERED`, intakes | 683 | 670 | 670 | −13 |
+| `MAPPING_STALE_SUPERSEDED`, intakes | 550 | 563 | 563 | +13 |
+| `OFFICIAL_COURSE_BINDING_MISSING`, intakes / fees | 711 / 51 | 721 / 55 | 721 / 55 | +10 / +4 |
+| `RULE_B_APPROVED_CALENDAR_REQUIRED`, intakes | 963 | 969 | 969 | +6 |
+| Queued proofs with no course | 3,174 | 3,185 | 3,185 | +11 |
+
+- **Unchanged:** `NO_WRITER_ROW` 260, `NO_WRITER_DECISION` 520, year unproved 1,328, international view 638, rollbacks 6, duplicate holds 6.
+- **`ADMITTED` intakes still read 475,** although two Curtin intakes were admitted at 12:48. This count does not track new admissions.
+
+### 4. One redacted path: Curtin 027245A, fees 2027 (trace `bk:5951`)
+At 13:12 and 13:13, 25 fee items in the bulk path were held `BULK_NOT_BOUND_OFFICIAL_PAGE`. This is one of them. The screen gives course codes only, so the universities of the others were not confirmed.
+
+| Stage | Result |
+|---|---|
+| Stored page | `www.curtin.edu.au`, captured 14 Dec 07:00, hash `1d648d90e5e1` |
+| Proof | 16 Dec 13:12: 43,260, period `year`, year taken from the quote |
+| Offer (bulk path) | 13:12 |
+| Writer decision | held: `BULK_NOT_BOUND_OFFICIAL_PAGE` and `BULK_PROOF_BASIS_PROVED` (the page binding and fee basis checks) |
+| Writer receipt, retained gain, consumer check | none |
+
+- **First failed stage: the writer's page binding check. Owner: S1-Build.** The screen calls the reason "not yet classified by the engine".
+- **No gap is lost on this course:** the fast path shows its fee as already held.
+- **Lead, not a finding:** the holds came within about an hour of the 35 Curtin link changes. If a link moved to another address, the 14 Dec copy would no longer be the bound page. The trace does not show the bound address.
+- **103009A (`ar:45122`, 20,432, period `year`)** took the normal route: read, proved and queued at 13:12, then closed at 13:13 because the fee is already held.
+
+**No eligible input against engine stall**
+- **Engine: no stall.** Curtin was read, proved and written within the hour, and items were still being judged at 13:25.
+- **Fees are the weak point:** 102 checks, 0 receipts. Queensland's 22 were already held. Of Swinburne's 25, 22 stopped on an unconfirmed course or link.
+
+### 5. Service health
+- **Queues & yield timed out on both loads, for the sixth hour running:** ref **`BVYD2E`** (run 181) and **`57V67Z`** (run 182). Pipeline yield still has no figures.
+- **Course coverage loaded on 4 of 5 tries.** It failed on run 183 ("Refresh incomplete", server error 500).
+- **`lessons-hold` is off the attention list.** Degraded 1 (2), Active 114 (113), Held 148. `university-evidence-steps` is still stalled.
+- **Refused Firecrawl calls: 9,880 → 11,148 today (+1,268, up from +979).** 0 units used, no spend. The caller is still not confirmed.
+- **Dispatcher 24 h:** 2,868 runs (3,016), failed 4 (4). The fall of 148 is in a rolling count, and the cause is not shown. Failed automations 3 (3).
+- **Pipeline maintenance:** DRAINING; edge worker calls 2, leases 0 (no stalled claim shown).
+- **Unchanged:** fee, intake and deadline reader 6 of 11 failed; link refresh last ran 08:14; tasks 10 running, 410 queued, 420 not moving; blockers 14; Layer 4 2,074.
+- Website and Zoho lag and backlog are on no signed screen: **unknown**.
+
+### 6. Pilot builds
+- **Main: no new merge, build or deploy.** Still `7ea1ef13`. **No failed Pilot run since 12:26.**
+- **Suites are green on all three heads, and S3-Release-QA holds all three (#3262, 13:27):**
+  - **#2273 `51bf8052a`:** suite 49697865595 passed. QA HOLD: Website v3 gives the wrong audience's rows in two domestic cases, and the reader can bind the wrong group column.
+  - **#2272 `c19c8b047`:** suite 49694906286 passed. The two supersession fixes pass QA; the period proof is still held.
+  - **#2269 `b8960e9d3`:** suite 49691499432 passed. QA's five unsafe score cases remain.
+- #2271 is unchanged.
+
+**Escalation check:** no confirmed loss, wrong receipt, incident breach or consumer regression on these screens. The 35 Curtin link changes are **unverified**, not wrong. The FB-7.C05-02 regression candidate is already with its owners (#3248, #3261).
+
+### Owners and actions
+- **S1-Build integrator** (nothing run here):
+  1. **Curtin's 35 link admissions, first:** list the 55 receipts with course, old and new address, evidence, writer and validator result. Confirm each new address is Curtin's own page for that course, and say why some courses were written more than once;
+  2. say whether those changes caused the bulk `BULK_NOT_BOUND_OFFICIAL_PAGE` holds, and give that reason a class;
+  3. say where the 32 fee conflict items went, and whether any were closed without a Layer 4 decision. The hourly refresh of the 17 held items (12:26) is still unexplained;
+  4. the Queues & yield timeout, now six hours. Please use it in the D82 work (#3260);
+  5. the refused Firecrawl calls: confirm the caller.
+  6. #2273: QA's hold points in #3262.
+- **COORD-S1:** please record 12:00 to 13:00 as **37 admissions (35 links, 2 intakes), all Curtin, with 0 coverage gain**. Your 13:01 scorecard says 0 verified. **Route to UniFinder:** the `FEE_BASIS_UNPROVED` items (34 and rising, for S2-Fee's count), 14 more items with no official course binding, and 6 more needing an approved calendar.
+- **S3-Release-QA:** please add a sample of the 35 changed links to the Curtin spot-check, along with the rendered Website and Zoho pages, which these screens do not show.
+- **Programme Control:** acceptance stays PENDING.
+- **Platform Admin:** nothing new from this check. The two AER "Run now" steps are in #3260.
+- **Next check:** 14:10 AEDT.
