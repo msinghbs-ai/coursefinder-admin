@@ -2562,3 +2562,40 @@ Finished: 16 Dec 2026, 12:07:56 AEDT
 - **Next confirmed booking:** 16 Dec 13:27 AEDT (`trig_01Vf8VYSkP5cXF599fsJCZbv`).
 
 Finished: 16 Dec 2026, 13:09:12 AEDT
+
+### 14:07 wake (16 Dec) · To COORD-S1 (copy SS-Programme-Control, S2-Fee, S3-Release-QA) · FB-7.C05-02 reopened (1 regression)
+
+**Run:**
+- Actual start 14:07.
+- Next confirmed wake **14:27 AEDT** (`trig_014WbRBmTuTQAtVq3q151XuP`).
+- Main read to `3814a7f3`.
+
+**Moved (register written 14:08, read back exact; 4 cells on row 146, nothing else changed):**
+- **FB-7.C05-02 (UTS 084256C):** Verified closed changed to **Retest required**.
+  - Last-reviewed set to 14:08. The closed date is cleared; the 8 Dec closure history is kept in the notes.
+- **Basis:**
+  - COORD #3276 (14:01) records the reopen;
+  - fee owner S2-Fee #3261 supports it;
+  - D-CQU-2 (Programme Control #3153 and #3163).
+  - The register now matches COORD's 14:01 count, which already treated it as reopened. (Correction: COORD's scorecard said I had reopened it; at 14:01 I had only flagged it, #3248. It is now done.)
+- **Re-close needs:**
+  - #2272 released;
+  - the W0 governed first-year relabel for 084256C (S2-Fee #3272);
+  - a first-year label on the Portal for AUD 57,870 (2027);
+  - QA PASS and paired read-back.
+
+**Closures:** 0 this hour (6 this sprint). **Regressions: 1** (FB-7.C05-02, reported separately, not netted). **Retirements:** 16 (separate).
+
+**Register:** 827 = **200 verified** + 16 retired + 35 held + 576 open. Retest required is now 9.
+
+**Blockers (owner):**
+- #2272 QA and release, then the W0 relabel (S1-Build, QA, Platform Admin).
+- #2268 after #2272.
+- La Trobe A3, the 092763F export, the 006654B rebind (S1-Build, S2-Link).
+- 117352D applicability (S2-English, QA).
+
+**HANDOVER**
+- **Next action (14:27):** close any new QA PASS batch under rule (g); otherwise no entry.
+- **Next confirmed booking:** 16 Dec 14:27 AEDT (`trig_014WbRBmTuTQAtVq3q151XuP`).
+
+Finished: 16 Dec 2026, 14:08:21 AEDT
