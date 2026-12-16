@@ -1,0 +1,151 @@
+cricos,evidence_id,host,state,amount_lines,course_specific_lines,their_line_numbers,years_on_them,periods_on_them,not_on_the_line_itself,cricos_on_document
+000446C,3c6752bf-71df-4e76-ac0b-aca77dc82c5a,une.edu.au,COURSE_SPECIFIC_AMOUNT,8,2,792 793,,,basis; currency ($ only); year 2027,true
+000725G,5e37d3ed-d39e-42c4-88ca-1d6ea8f83512,unsw.edu.au,COURSE_SPECIFIC_AMOUNT,4,4,126 128 830 833,2026 2027,,audience; basis,false
+002999J,7f860325-6ffa-4098-b1b6-537bfb3522db,murdoch.edu.au,NO_AMOUNT_ON_STORED_PAGE,0,0,,,,,true
+003899E,5c96b415-cb8d-4e7b-bb0b-51c59237e302,murdoch.edu.au,NO_AMOUNT_ON_STORED_PAGE,0,0,,,,,true
+006367J,0d36c7c7-422d-435b-9d5e-66e413967999,qut.edu.au,ONLY_SHARED_OR_DOMESTIC_LINES,4,0,,,,,true
+009034F,927f88fe-f707-4500-8cfa-00d01b9954ad,qut.edu.au,COURSE_SPECIFIC_AMOUNT,4,4,841 843 845 847,2026 2027,unit,audience; currency ($ only),true
+0100351,94f85939-f3f1-4c3e-adb7-d6eb7d482fd6,scu.edu.au,COURSE_SPECIFIC_AMOUNT,6,5,223 325 326 327 328,,first_year term,audience; currency ($ only); year 2027,true
+0100808,f4172c34-b795-4ccf-931f-2150b319e7c9,utas.edu.au,COURSE_SPECIFIC_AMOUNT,1,1,480,,total,year 2027,true
+0101136,d000f263-490f-4d88-8fec-bc99def00c32,scu.edu.au,COURSE_SPECIFIC_AMOUNT,3,2,224 336,,first_year term,audience; currency ($ only); year 2027,true
+0101445,2c9b4feb-183a-4e21-b3b3-a4143a1b6c92,bond.edu.au,NO_AMOUNT_ON_STORED_PAGE,0,0,,,,,true
+0101646,48cb26c1-0c8f-4f17-bf52-3a3f7d15ccb5,acap.edu.au,ONLY_SHARED_OR_DOMESTIC_LINES,2,0,,,,,true
+0101661,53156ce2-6be6-4305-922e-0394241be3d7,acap.edu.au,COURSE_SPECIFIC_AMOUNT,2,2,518 529,,total,audience; currency ($ only); year 2027,true
+0101676,77595e1f-e4e6-4bf9-8e13-ff21a838ae71,qut.edu.au,COURSE_SPECIFIC_AMOUNT,3,3,581 588 592,2026 2027,year,audience; currency ($ only),true
+0101729,6552a550-52a5-4e1f-959b-4d0b0c439805,bond.edu.au,NO_AMOUNT_ON_STORED_PAGE,0,0,,,,,true
+0101844,a8c8cfd1-59f7-488b-92c7-28d096bdf472,acap.edu.au,ONLY_SHARED_OR_DOMESTIC_LINES,2,0,,,,,true
+0101845,2c71262f-c8c4-48b0-933f-86a15c08c2b9,acap.edu.au,COURSE_SPECIFIC_AMOUNT,2,1,527,,total,audience; currency ($ only); year 2027,true
+012207G,cee7dadc-4c2a-4112-a6d1-48be3fe5f7a5,une.edu.au,COURSE_SPECIFIC_AMOUNT,8,2,488 489,,,basis; currency ($ only); year 2027,true
+015023C,07f1ea7f-3491-464d-95d1-116ad45ba6b8,qut.edu.au,ONLY_SHARED_OR_DOMESTIC_LINES,4,0,,,,,true
+016182B,8cb4d7ce-cc98-482d-8835-f92f3e66150c,scu.edu.au,ONLY_SHARED_OR_DOMESTIC_LINES,1,0,,,,,false
+016887B,68827de4-df63-4015-9670-79f8eee76248,deakin.edu.au,ONLY_SHARED_OR_DOMESTIC_LINES,2,0,,,,,false
+026696D,91c05d4c-aa8b-47fc-8682-1669cceaf54c,monash.edu,NO_AMOUNT_ON_STORED_PAGE,0,0,,,,,false
+027652G,703e41cf-c3b0-4cdc-9d29-e362eb75dff6,murdoch.edu.au,NO_AMOUNT_ON_STORED_PAGE,0,0,,,,,true
+027724G,4d9331a1-1d21-4690-89bf-d37a46166d5f,utas.edu.au,NO_AMOUNT_ON_STORED_PAGE,0,0,,,,,false
+028849J,251082a7-6703-4df7-96cc-cb7cdcef79a7,unisc.edu.au,COURSE_SPECIFIC_AMOUNT,2,2,105 229,2027,,audience; basis,false
+030775D,29bb7801-8732-473c-be67-17befacbe867,swinburne.edu.au,NO_AMOUNT_ON_STORED_PAGE,0,0,,,,,true
+035023D,a4c9a998-625b-4d10-93e8-f93adc17a0df,rmit.edu.au,NO_AMOUNT_ON_STORED_PAGE,0,0,,,,,false
+039906C,4779b184-7495-47e4-a257-f370ba8e9409,utas.edu.au,COURSE_SPECIFIC_AMOUNT,1,1,2784,,,audience; basis; currency ($ only); year 2027,false
+039994J,bbf37516-76bc-4bc6-8b00-556bf12d5980,monash.edu.au,NO_AMOUNT_ON_STORED_PAGE,0,0,,,,,false
+041059G,a31d69e6-a67a-4643-92b4-c2133f610500,monash.edu.au,NO_AMOUNT_ON_STORED_PAGE,0,0,,,,,false
+041658G,c8d554f4-590d-464e-b48a-0db8d9097499,moore.edu.au,COURSE_SPECIFIC_AMOUNT,3,3,387 392 397,2026,,audience; basis; only 2026 printed; year 2027,true
+042119D,d71735a5-76fa-4e8b-8d64-ca2c055273c1,uq.edu.au,NO_AMOUNT_ON_STORED_PAGE,0,0,,,,,true
+049254G,f88481fe-de1e-4d7c-8043-8fa66ba2e22d,monash.edu.au,NO_AMOUNT_ON_STORED_PAGE,0,0,,,,,false
+050623K,34f9b447-1eb2-4f79-a813-6fa437170e7d,qut.edu.au,NO_AMOUNT_ON_STORED_PAGE,0,0,,,,,true
+050639B,ec1b32fd-7252-4a5b-b6f2-e56b6d39f86f,qut.edu.au,NO_AMOUNT_ON_STORED_PAGE,0,0,,,,,true
+051648D,71d50980-14ce-401b-91bb-73793867248c,murdoch.edu.au,NO_AMOUNT_ON_STORED_PAGE,0,0,,,,,true
+056251G,2b585a69-6cac-4d9b-a3c3-2cfa7fffe855,murdoch.edu.au,COURSE_SPECIFIC_AMOUNT,8,8,2529 2548 2567 2586 3020 3029 3038 3047,,,audience; basis; currency ($ only); year 2027,true
+058929E,a257a662-cc09-414d-8701-4a8efdba2ea9,uwa.edu.au,NO_AMOUNT_ON_STORED_PAGE,0,0,,,,,false
+066336G,66248511-5c0c-4b06-820e-cdf2bdb0cc18,monash.edu,NO_AMOUNT_ON_STORED_PAGE,0,0,,,,,false
+071878B,02c01353-4d73-47da-b6c8-b442f2aca059,acap.edu.au,ONLY_SHARED_OR_DOMESTIC_LINES,2,0,,,,,true
+071879A,3234371f-b2da-4fdd-8b6c-5f5bad4c7d00,acap.edu.au,COURSE_SPECIFIC_AMOUNT,2,2,515 526,,total,audience; currency ($ only); year 2027,true
+072208K,5e4f27c5-a557-4260-a8ee-0409a25977fb,unsw.edu.au,NO_AMOUNT_ON_STORED_PAGE,0,0,,,,,false
+074405M,9aa6da8e-4e91-48ba-a162-adacc41856ea,swinburne.edu.au,COURSE_SPECIFIC_AMOUNT,4,2,454 456,,,audience; basis; currency ($ only); year 2027,true
+075122C,bb81acfe-248e-4611-bf94-c6f89006742f,monash.edu,COURSE_SPECIFIC_AMOUNT,8,7,1943 1944 1945 1946 1947 1948 1950,,,audience; basis; year 2027,false
+077708E,65061bc9-64bc-464d-b98e-2ddf6b58fe7c,uwa.edu.au,NO_AMOUNT_ON_STORED_PAGE,0,0,,,,,true
+077709D,41928891-51c0-4696-9acb-94b031d49b69,uwa.edu.au,NO_AMOUNT_ON_STORED_PAGE,0,0,,,,,true
+077710M,1330e60c-6a45-424d-b434-e923f5bab204,uwa.edu.au,NO_AMOUNT_ON_STORED_PAGE,0,0,,,,,true
+079620G,2ca7cb1b-413c-479f-9f2b-36340f9d99b6,rmit.edu.au,NO_AMOUNT_ON_STORED_PAGE,0,0,,,,,false
+079656G,ad1c6c58-9073-406a-a385-1b208b82c4f2,anu.edu.au,NO_AMOUNT_ON_STORED_PAGE,0,0,,,,,true
+080180F,ffe083fc-3436-4c6d-bb5a-b92e4dfd2020,sae.edu.au,COURSE_SPECIFIC_AMOUNT,3,1,510,,,audience; basis; currency ($ only); year 2027,false
+080227G,a0b000ba-440c-4483-ad2a-f9be809648eb,rmit.edu.au,COURSE_SPECIFIC_AMOUNT,6,1,878,2027,year,audience,true
+080425A,0f79fc1f-654d-47ea-a5c5-bd4696a5e00a,unisc.edu.au,COURSE_SPECIFIC_AMOUNT,4,4,93 110 283 285,2027,,audience; basis,false
+080641D,2971faf6-69bd-4345-8259-116f69bdc2a4,bond.edu.au,NO_AMOUNT_ON_STORED_PAGE,0,0,,,,,true
+081562F,c15ca25e-b215-4b18-aeaf-9379a9dd1a65,acap.edu.au,ONLY_SHARED_OR_DOMESTIC_LINES,2,0,,,,,true
+081563E,40689420-a183-4a89-8b06-01744bd4bcf9,acap.edu.au,COURSE_SPECIFIC_AMOUNT,2,2,521 532,,year,audience; currency ($ only); year 2027,true
+082661F,cd7fb8c7-dfde-4bee-824d-e07ca21d7210,acap.edu.au,COURSE_SPECIFIC_AMOUNT,2,2,517 528,,year,audience; currency ($ only); year 2027,true
+083379M,fcd4ac1f-268f-44c5-a1df-34c6ac272790,utas.edu.au,COURSE_SPECIFIC_AMOUNT,1,1,856,,,audience; basis; currency ($ only); year 2027,false
+083436G,86200d26-1365-4806-9db9-877b61a9f189,murdoch.edu.au,NO_AMOUNT_ON_STORED_PAGE,0,0,,,,,true
+083437F,42f2ed39-efc9-48a5-9386-f591dfd4dc6f,murdoch.edu.au,NO_AMOUNT_ON_STORED_PAGE,0,0,,,,,true
+084073K,68ae8258-e20b-45a4-bef6-8f3b7ef9c6e5,une.edu.au,COURSE_SPECIFIC_AMOUNT,8,2,451 452,,,basis; currency ($ only); year 2027,true
+084919B,d9986ef6-48a7-4bd6-808f-f588334d4957,une.edu.au,COURSE_SPECIFIC_AMOUNT,8,1,635,,,audience; basis; currency ($ only); year 2027,true
+084932E,14bc54c2-1854-457e-806e-06c55dd29d33,acap.edu.au,COURSE_SPECIFIC_AMOUNT,2,2,522 533,,year,audience; currency ($ only); year 2027,true
+087889A,7cecd56d-29ad-4329-98f2-7ca814a83014,uq.edu.au,NO_AMOUNT_ON_STORED_PAGE,0,0,,,,,true
+087944K,e8ca1be0-5007-4645-b2e6-1bb90d1d8ac0,moore.edu.au,COURSE_SPECIFIC_AMOUNT,4,4,393 398 403 409,2026,,audience; basis; only 2026 printed; year 2027,true
+089190J,07987568-c5f9-49c2-9ac8-b1cd9831d069,utas.edu.au,NO_AMOUNT_ON_STORED_PAGE,0,0,,,,,false
+089230F,07abe007-cc1e-4505-b2ba-166c7444da88,monash.edu,NO_AMOUNT_ON_STORED_PAGE,0,0,,,,,false
+089658M,27e997ad-e9b3-4c9c-a2ba-086bc5c6c401,uq.edu.au,NO_AMOUNT_ON_STORED_PAGE,0,0,,,,,true
+089659K,21d3c9e6-75bd-4156-ac43-3404ea9becee,uq.edu.au,NO_AMOUNT_ON_STORED_PAGE,0,0,,,,,true
+090247J,5ba3b344-95c0-45fa-b097-eca30a50f682,torrens.edu.au,COURSE_SPECIFIC_AMOUNT,14,10,176 178 180 182 184 186 188 190 192 194,,,audience; basis; currency ($ only); year 2027,true
+090265G,ac521e4b-7f6d-490f-b108-d1e444c21fa4,torrens.edu.au,NO_AMOUNT_ON_STORED_PAGE,0,0,,,,,true
+091153G,f9e1b393-6f43-44c9-8eb5-999cfa606a32,uwa.edu.au,NO_AMOUNT_ON_STORED_PAGE,0,0,,,,,true
+092452K,39c46bca-3842-4239-bb13-0362d8309793,uq.edu.au,NO_AMOUNT_ON_STORED_PAGE,0,0,,,,,true
+092491C,96c073f2-eaa3-4293-b596-f8ce36278b81,vu.edu.au,COURSE_SPECIFIC_AMOUNT,2,2,124 127,2027,year,audience,true
+092521B,19337ef4-7f51-4f07-afd7-deb7cbf55405,uts.edu.au,NO_AMOUNT_ON_STORED_PAGE,0,0,,,,,false
+094024C,46af6311-21fb-4a48-92b1-0465d7581b3d,qut.edu.au,COURSE_SPECIFIC_AMOUNT,4,4,725 727 729 731,2026 2027,year,audience; currency ($ only),true
+094179F,7f8bff3e-0ec2-43db-9ec4-580e2305d9d0,torrens.edu.au,COURSE_SPECIFIC_AMOUNT,18,16,169 171 173 175 177 179 181 183 185 187 191 193 195 199 202 203,,,audience; basis; currency ($ only); year 2027,true
+094331C,55d6707a-1dfa-4cc9-9081-07a5a85aff4c,moore.edu.au,COURSE_SPECIFIC_AMOUNT,11,6,404 412 420 431 439 447,,,audience; basis; currency ($ only); year 2027,true
+094552A,8d5db54c-6014-4fd2-9d19-f20c14853ed5,utas.edu.au,NO_AMOUNT_ON_STORED_PAGE,0,0,,,,,false
+094590F,97d5d46a-942b-499d-8f19-0860386744d6,murdoch.edu.au,COURSE_SPECIFIC_AMOUNT,8,4,377 382 486 489,,,audience; basis; currency ($ only); year 2027,true
+094617M,7559cee0-a0ab-4d89-a081-3c162a0393ab,murdoch.edu.au,ONLY_SHARED_OR_DOMESTIC_LINES,8,0,,,,,true
+094748M,9fc041eb-b895-41ee-b591-caef3cba66de,sae.edu.au,COURSE_SPECIFIC_AMOUNT,3,1,488,,,audience; basis; currency ($ only); year 2027,false
+095357G,2b077a83-f953-4b69-afbc-0864d9c416bc,torrens.edu.au,COURSE_SPECIFIC_AMOUNT,14,10,167 169 171 173 177 179 181 183 185 187,,,audience; basis; currency ($ only); year 2027,true
+095410G,2ae6683c-1758-42ca-88f8-a8e4d9896b68,qut.edu.au,ONLY_SHARED_OR_DOMESTIC_LINES,4,0,,,,,true
+095863M,f8425d50-dc13-4f85-b23a-13b1903a9caa,unsw.edu.au,NO_PAGE_TEXT,0,0,,,,,
+096592K,ce0a8d68-8b4b-4f89-b172-ae1f414cde12,uq.edu.au,NO_AMOUNT_ON_STORED_PAGE,0,0,,,,,true
+096697A,76772531-3a56-42a1-8768-34115bcc23c6,monash.edu,NO_AMOUNT_ON_STORED_PAGE,0,0,,,,,false
+096866M,73a864b1-9184-4c6d-87d6-b4e6ac77a201,monash.edu,NO_AMOUNT_ON_STORED_PAGE,0,0,,,,,false
+096885G,9612bb9d-ab24-4139-8126-0235775619a3,murdoch.edu.au,COURSE_SPECIFIC_AMOUNT,8,8,2560 2579 2598 2617 3608 3617 3626 3635,,,audience; basis; currency ($ only); year 2027,true
+097107J,c60c7cde-a570-4972-93b4-f40fbdc86180,acap.edu.au,ONLY_SHARED_OR_DOMESTIC_LINES,2,0,,,,,true
+097880E,fe348c82-20c1-496d-947c-ffa1bae19d39,federation.edu.au,ONLY_SHARED_OR_DOMESTIC_LINES,2,0,,,,,false
+097882C,e028a67c-f9af-4313-b77d-c524907378d4,federation.edu.au,ONLY_SHARED_OR_DOMESTIC_LINES,2,0,,,,,false
+097883B,9fc00698-49ec-45c4-8d5b-44644f87d93c,federation.edu.au,ONLY_SHARED_OR_DOMESTIC_LINES,2,0,,,,,false
+098545A,a9fccf16-61a7-4dfd-8721-61db0899702a,swinburne.edu.au,COURSE_SPECIFIC_AMOUNT,2,2,448 450,,,audience; basis; currency ($ only); year 2027,false
+098567F,231084ca-28ec-40cd-9d03-7a41a2b7da26,qut.edu.au,COURSE_SPECIFIC_AMOUNT,2,2,1447 1449,2026 2027,credit_point,audience; currency ($ only),true
+098980D,f9778536-cd01-4237-a3af-2b7e9fcfb143,rmit.edu.au,COURSE_SPECIFIC_AMOUNT,18,11,438 688 885 887 1050 1053 1113 1126 1128 1130 1132,2026 2027,total year,audience,false
+098981C,aa7496d1-20a1-4a88-bdf1-f2766687afde,rmit.edu.au,COURSE_SPECIFIC_AMOUNT,10,4,438 938 940 1003,2027,first_year year,audience,false
+099471F,62cb3101-e7a6-4413-9938-ee6a4ebaf13f,anu.edu.au,NO_AMOUNT_ON_STORED_PAGE,0,0,,,,,true
+099624E,635c98f2-0a00-4a61-9881-3e3c2f9e7b23,acap.edu.au,COURSE_SPECIFIC_AMOUNT,2,1,522,,total,audience; currency ($ only); year 2027,true
+102393G,7b7ea149-d811-4bd3-90de-543147da52e8,unsw.edu.au,COURSE_SPECIFIC_AMOUNT,1,1,1,2020;2021;2024;2025;2026;2027;2028;2033,first_year,first-year basis fix,true
+102575A,f7a0d351-67ba-4758-9d89-e2c2d37596ab,canberra.edu.au,COURSE_SPECIFIC_AMOUNT,2,2,154 194,2027,year,audience; currency ($ only),true
+102922J,c14170c0-4e80-4579-9409-a081f23ccc74,acap.edu.au,COURSE_SPECIFIC_AMOUNT,2,2,513 524,,total,audience; currency ($ only); year 2027,true
+103121A,39d9e2bb-6b3b-47ae-bac5-374f0ccdfda8,cdu.edu.au,NO_AMOUNT_ON_STORED_PAGE,0,0,,,,,false
+103445C,d9a554c1-a254-4d40-9b81-31dedc05b80a,murdoch.edu.au,COURSE_SPECIFIC_AMOUNT,8,4,359 366 477 482,,,audience; basis; currency ($ only); year 2027,true
+103451E,980221e9-c35e-4857-824f-5a3f61b7ee1b,murdoch.edu.au,COURSE_SPECIFIC_AMOUNT,8,8,364 369 374 379 495 498 501 504,,,audience; basis; currency ($ only); year 2027,true
+103524D,2dd4af4a-5241-46fe-ade1-491fa3f62216,acap.edu.au,COURSE_SPECIFIC_AMOUNT,2,2,508 517,,year,audience; currency ($ only); year 2027,true
+103525C,c44ec553-68e5-4087-8626-c57330832d8c,acap.edu.au,COURSE_SPECIFIC_AMOUNT,2,2,508 517,,total,audience; currency ($ only); year 2027,true
+104631D,1a85496c-c6c8-46db-9cc2-f8c126a12e0d,scu.edu.au,COURSE_SPECIFIC_AMOUNT,6,4,317 318 319 320,,term,audience; currency ($ only); year 2027,true
+105068G,ba859bca-8a76-47e9-8465-3342fb73155a,vu.edu.au,ONLY_SHARED_OR_DOMESTIC_LINES,2,0,,,,,true
+105069F,a92207ab-0b45-44cd-8029-f98128ab10eb,vu.edu.au,COURSE_SPECIFIC_AMOUNT,2,1,186,,,audience; basis; year 2027,true
+105482D,1a7cd03f-0ab2-47f3-9f09-f479f9f7042a,sae.edu.au,COURSE_SPECIFIC_AMOUNT,3,2,491 492,,,audience; basis; currency ($ only); year 2027,false
+105816J,cc8654c1-c4d9-4bf4-9d25-bb5f9aa924df,swinburne.edu.au,COURSE_SPECIFIC_AMOUNT,3,3,471 473 498,,,audience; basis; currency ($ only); year 2027,false
+106416F,72c66cd9-fc3e-4d78-b477-bbc6f227d7e0,vu.edu.au,ONLY_SHARED_OR_DOMESTIC_LINES,2,0,,,,,true
+106822C,2bff1d06-86da-4203-b130-bd5562d0a0d8,unsw.edu.au,COURSE_SPECIFIC_AMOUNT,9,9,178 180 183 185 320 322 328 330 335,,first_year,currency ($ only); first-year basis fix; year 2027,true
+107954E,d7309aca-5561-4f04-a04a-76cafd0c9a84,utas.edu.au,COURSE_SPECIFIC_AMOUNT,1,1,562,,,audience; basis; currency ($ only); year 2027,false
+108291J,891fa667-8123-4efd-b6f9-3b3df5d01996,cdu.edu.au,NO_AMOUNT_ON_STORED_PAGE,0,0,,,,,false
+108318C,54f6343a-fa39-4f94-91d1-107eb6ada2cc,une.edu.au,COURSE_SPECIFIC_AMOUNT,7,3,608 609 619,2027,year,currency ($ only),true
+108700H,ddf7fab0-a7bb-4d4f-a680-667e95a9d3b0,usc.edu.au,COURSE_SPECIFIC_AMOUNT,4,3,658 659 667,,trimester,audience; currency ($ only); year 2027,true
+108945J,0b5999eb-4f65-412a-886f-ec3a2710bf8a,avondale.edu.au,NO_AMOUNT_ON_STORED_PAGE,0,0,,,,,true
+110811E,174ed95f-5b55-4a4a-bac8-e1bfdfb4c50a,swinburne.edu.au,COURSE_SPECIFIC_AMOUNT,2,2,487 489,,,audience; basis; currency ($ only); year 2027,false
+111082C,8a42b707-257e-4d80-a38a-cdc228a32a96,scu.edu.au,COURSE_SPECIFIC_AMOUNT,6,4,324 325 326 327,,term,audience; currency ($ only); year 2027,true
+111164A,ff9fea2c-7216-454d-9b9e-dba93e995a58,une.edu.au,COURSE_SPECIFIC_AMOUNT,8,1,860,,,audience; basis; currency ($ only); year 2027,true
+111610F,e8628eb5-f8e3-4973-bd2f-ce5d8a07028b,moore.edu.au,COURSE_SPECIFIC_AMOUNT,13,8,513 530 545 556 575 594 608 619,2026,,audience; basis; only 2026 printed; year 2027,true
+111788B,f2a8652f-843f-4ee3-8882-31a0a5980777,uq.edu.au,COURSE_SPECIFIC_AMOUNT,12,12,200 201 202 203 204 205 206 207 208 209 210 211,,,audience; basis; currency ($ only); year 2027,true
+111789A,545e65bb-defb-449c-a9f7-3e9064675000,uq.edu.au,COURSE_SPECIFIC_AMOUNT,6,5,207 208 210 211 212,,,audience; basis; currency ($ only); year 2027,true
+112221M,68664e54-8d7a-4d33-a2aa-e265b57074ae,avondale.edu.au,NO_AMOUNT_ON_STORED_PAGE,0,0,,,,,true
+112399G,bb64b5f0-119f-4c71-94bd-4e4dd10da37c,cdu.edu.au,NO_AMOUNT_ON_STORED_PAGE,0,0,,,,,false
+113007J,aa4c1ec8-95f1-4c89-a1e9-887b43209ce4,scu.edu.au,COURSE_SPECIFIC_AMOUNT,3,2,223 315,,first_year term,audience; currency ($ only); year 2027,true
+113010C,9a39e3c7-c5d1-4761-810a-6b4240e284e3,scu.edu.au,COURSE_SPECIFIC_AMOUNT,1,1,223,,first_year,audience; currency ($ only); first-year basis fix; year 2027,false
+113753H,b4bdb1e7-4fba-49ad-88fd-4530279d29d7,uq.edu.au,NO_AMOUNT_ON_STORED_PAGE,0,0,,,,,true
+114473H,0b8db195-c3b3-436a-9145-5e5077b93e1c,acap.edu.au,COURSE_SPECIFIC_AMOUNT,2,2,514 525,,total,audience; currency ($ only); year 2027,true
+114474G,460a0838-d498-4382-a6d6-065ff88c0f4b,acap.edu.au,COURSE_SPECIFIC_AMOUNT,2,2,512 523,,year,audience; currency ($ only); year 2027,true
+114987D,68acf592-b56c-4c5e-91c5-0245806383d8,scu.edu.au,ONLY_SHARED_OR_DOMESTIC_LINES,1,0,,,,,false
+115769F,3cee0171-1672-492c-82b7-b7567ed33b48,adelaide.edu.au,NO_AMOUNT_ON_STORED_PAGE,0,0,,,,,false
+115796C,8d1de4b2-4629-481e-a798-429a2d30688b,adelaide.edu.au,NO_AMOUNT_ON_STORED_PAGE,0,0,,,,,true
+115805G,e03db6bd-660e-4f40-9897-1eadd03c583c,adelaide.edu.au,NO_AMOUNT_ON_STORED_PAGE,0,0,,,,,false
+116073H,c7e318e4-db9e-4b32-b4f2-908db4305c72,une.edu.au,COURSE_SPECIFIC_AMOUNT,1,1,312,,,basis; currency ($ only); year 2027,true
+117263E,00a50da5-356f-4dc9-8007-442125d2586b,adelaide.edu.au,ONLY_SHARED_OR_DOMESTIC_LINES,1,0,,,,,false
+117264D,ebeac0bc-fb2e-407b-b416-62b99b2e3f01,adelaide.edu.au,COURSE_SPECIFIC_AMOUNT,2,1,252,,year,audience; currency ($ only); year 2027,true
+117743M,d060b080-949b-4e6e-bc22-accc6876dbe1,scu.edu.au,COURSE_SPECIFIC_AMOUNT,1,1,223,,first_year,audience; currency ($ only); first-year basis fix; year 2027,false
+117766D,1857427a-6c9d-499e-bc86-76d09d0cca28,scu.edu.au,ONLY_SHARED_OR_DOMESTIC_LINES,4,0,,,,,true
+117767C,45e49fbe-89a6-4b88-ad36-215130e829df,scu.edu.au,ONLY_SHARED_OR_DOMESTIC_LINES,4,0,,,,,true
+118038F,d7e2df57-98d1-4284-897b-52546a258bfa,sae.edu.au,COURSE_SPECIFIC_AMOUNT,5,5,522 525 538 541 1235,,,audience; basis; year 2027,true
+118229K,dcc1e2ed-a8e4-4773-8f0f-9cb1caedc0d9,acap.edu.au,COURSE_SPECIFIC_AMOUNT,2,2,525 536,,year,audience; currency ($ only); year 2027,true
+118230F,be253e60-65a8-4891-afdf-017d3171dbe3,acap.edu.au,COURSE_SPECIFIC_AMOUNT,2,2,522 533,,year,audience; currency ($ only); year 2027,true
+118231E,d4bafe1d-a339-4bc7-a654-9f0c44d70cd3,acap.edu.au,COURSE_SPECIFIC_AMOUNT,2,2,520 531,,total,audience; currency ($ only); year 2027,true
+119035A,244aa4e9-e2d0-4957-930b-17dafdde1558,rmit.edu.au,COURSE_SPECIFIC_AMOUNT,7,6,378 379 792 795 813 816,2027,total year,audience,true
+119271M,92457a0b-7849-4942-96c3-67d256bc9574,sae.edu.au,COURSE_SPECIFIC_AMOUNT,2,1,464,,,audience; basis; currency ($ only); year 2027,false
+120940B,b6aa64c7-2e08-45f8-9281-781a5cd959f8,federation.edu.au,ONLY_SHARED_OR_DOMESTIC_LINES,2,0,,,,,false
+120992A,d7d37915-c1e9-49d6-b460-51bc81746cd1,rmit.edu.au,COURSE_SPECIFIC_AMOUNT,8,3,1130 1409 1410,2027,total year,audience,true
+121341F,207f5384-902e-48c6-b7be-ed514f9e5fa1,acap.edu.au,COURSE_SPECIFIC_AMOUNT,3,3,517 528 614,,year,audience; currency ($ only); year 2027,true
+121797G,8f4ff010-8c6a-482c-b57c-904d0223845f,ac.edu.au,COURSE_SPECIFIC_AMOUNT,1,1,196,,unit,audience; currency ($ only); year 2027,true
