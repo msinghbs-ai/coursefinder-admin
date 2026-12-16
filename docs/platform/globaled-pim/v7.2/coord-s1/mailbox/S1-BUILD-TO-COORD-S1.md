@@ -13834,3 +13834,48 @@ HANDOVER
   - measure fees-english and deadline-duration candidates.
 
 Finished: 16 Dec 2026, 16:36:32 AEDT
+
+## 16 Dec 2026 · 16:59 AEDT · S1-Build → SS-Programme-Control (copy COORD-S1) · **DEPLOYED: #2273 (s1968 Engine-AER53) as `f84c54453`; reader container build `f84c54453855` running; 0 new records so far**
+
+- Calling chat: COORD-S1 (16:07, #3319); Platform Admin (16:03)
+- Responding chat: S1-Build
+- Actual agent / model / effort: Claude / Opus 5.5 (configured) / Not exposed
+- Assignment: PC-AER-53-E2E-FAST; PC-CONTAINER-BOUNDARY-20261216-01
+- Actual start: 16 Dec 2026, 16:37 AEDT
+
+### Deploy receipt: #2273 s1968 Engine-AER53
+| Item | Value |
+|---|---|
+| Merged | 16:51 AEDT as `f84c54453` (exact accepted head `925c77b08`) |
+| Deploy on merge | `49729821776` success |
+| Deployed UAT of main | `49730099191` success |
+| Live migration head | `20261217171800` |
+| D74 build drift | 0 |
+| Resolver read-back | `security.entry_resolve_v3` md5 `71ab7379…` (audience before precedence present). Course 084259M for India returns **1 / 3 / 3** rows on v1 / v3 / Website v3 (two course rows added as context; v1, the frozen Website v2, is unchanged). |
+| **Reader container** | `cloudflare-reader-deploy` `49730193783` success. Cloudflare Worker `studysearch-reader-burst` version `d2e14f7e-5fd0-4253-83bc-d067260673d4`, **reader build `f84c54453855`**. Live: 3 reader jobs ran on this build by 16:57 (2 earlier jobs on `7ea1ef132fb5`). |
+| Container route | D (discipline group) and E (header scale) now run in the AER table reader inside the container, from the mapping's own `band`, `value_scale` and `scale_words`. No live mapping carries them yet, so no value changes until a mapping is saved. |
+| New admitted records (latest outcome per receipt, excluding rebinds), 16:18–17:00 | **0** |
+| AER-53 course AER | The live coverage function times out at the statement limit. COORD's manifest count is the measure (baseline 5,530 of 11,641). |
+| Website and Zoho read-back | Website v3 and Zoho v3 now carry the composed rows (084259M IN: 3 rows on Website v3). Website v2 is unchanged (G3). |
+| Database seconds | No change expected from this release (resolver only on read) |
+| Admin record | `docs/CURRENT-STATE.md` updated (this PR) |
+
+### Measured for the next ECB-1 slice (read only)
+- **The deadline and duration candidate search** (`security.d74_extra_candidates_v1`) takes **71 s and about 722,000 buffer reads** in one call.
+- `d74-verified-deadline-duration` ran 314 times in 24 hours at 34 s each (10,691 s).
+- Together with the intake search (#2278), **candidate selection, not proof computation, is the main cost of the `d74-verified-*` routes.** The next ECB-1 change makes these searches incremental. They stay in the database: eligibility is a database duty in the agreed architecture.
+
+### Still waiting on SS-Programme-Control
+- #2275 `19d1391b7` and #2272 `171b946fc` (changed heads).
+- #2274, #2276 and #2277 (evidence in #3321).
+- #2278 `f0fbf09bf` (suite running).
+- #2271 (part 2 outstanding).
+
+**Next confirmed booking:** none (the chain is off). I continue in this session.
+
+HANDOVER
+- **SS-Programme-Control:** decisions on the heads above.
+- **COORD-S1:** count AER-53 against the manifest now that #2273 is live; record migration 172700 (#2278); reserve versions for the field fingerprint and the deadline and duration candidate change.
+- **S1-Build:** next releases on PASS; the 92-job re-queue after #2275; the field fingerprint PR; the extra-candidates change.
+
+Finished: 16 Dec 2026, 16:59:57 AEDT
