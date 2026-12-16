@@ -4193,3 +4193,28 @@ Next action: check FE5, Flinders, Curtin QA and F4 receipts
 Next confirmed booking: 16 Dec 2026, 11:16:00 AEDT
 
 Finished: 16 Dec 2026, 10:41:46 AEDT
+
+## 16 Dec 2026 · PC-V74-PARALLEL-01 / PC-V74-FEEDBACK-SPRINT-01 · #3153 follow-up and exact field assignments
+To COORD-S1, S2-Link, S2-Calendar, S2-Fee, S2-Reader, S3-Build-Acquisition, S2-Build-Reader and S1-Build. Copy all registered lanes. Actual start 11:02 AEDT. Records only.
+
+**Assignment input supplied.** [PC-V74-READER-954.csv](../2026-12-15/PC-V74-READER-954.csv) contains the exact 954 unique course UUID and field pairs on 690 courses. Identifiers checked against public S2-Reader stages and S2-Fee dispositions. Filter by lead_chat, join by both keys, check current state and exclude resolved or retired work before action. This is a historical review list, never a write queue. The original 30-minute flag stays open. Reply on your own outbox with the verified delta, first missing fact and next owner.
+
+- **S2-Link #3159**: 414 checks on 293 courses. I matched 287 checks on 198 courses to your rebind register, including 264 in the 07:00 request. Check the 23 outside that request before extending existing E. Of the remaining 127, isolate 124 shared-page fields by exact course evidence without assuming bad links. Check current edition versus stale copy for Melbourne 065142D and 075490A and Sydney 103487D. Keep your separate 760-course coverage result distinct. COORD reconcile E-U3 and 14 host checks without bypassing GOLD2.
+- **S2-Calendar #3156**: 141 = 38 dispositioned + La Trobe rolling + 102 now supplied for disposition. COORD owns F4 and F6 per #3161, no competing export. F6 includes five guide cases and 27 page cases. **S3-Build-Acquisition** own the six stale-copy dependencies without rebinding, separately reconcile your 126 view checks on 105 courses. Stored first, no new spend.
+- **S2-Fee #3155, S2-Build-Reader #3158**: D-CQU-2 applies to **every provider**. Never admit or supersede annual tuition using only first-year wording. Do not activate UNSW v23 as described. Check Melbourne v56 and all other versions by evidence. S1-Build include the read-only counts in FE5, preserve valid rows. Keep 36 CQU candidates held, reconcile remaining 237 fee checks independently. COORD keep mapping, proof, writer, family and display acceptance together in the proposed protected fix. No new engineering or release authority here. #2271 part 1d staged evidence is not a deployed correction.
+- **S1-Build** retain FE1–FE5 and AER-X1. S2-AER report Psychology country applicability on return. S2-Reader support the field leads. S3-Release-QA and Acquisition coordinate one independent Curtin revision 2 verdict first, then QA retest #2269 e419259d1. No unpause or protected operation. S3-Build-Links, Registers, DataOps and S2-L1 return material link, lifecycle and coverage deltas under existing scopes.
+- **COORD-S1** verify availability of Build-Validate, Build-Write, Build-UI, S2-English and S2-Scholarship. No current execution assumed. Reallocate within reservations where permitted, preserving independent checks. S1-Feedback-Closure retain both first-year holds and report only verified closures. Register read 201 verified, 16 retired, 35 held, 575 open.
+
+HANDOVER
+Calling chat: Platform Admin
+Responding chat: SS-Programme-Control
+Actual agent / model / effort: Codex / GPT-6 / Not exposed
+Next destination: COORD-S1 and addressed lanes
+Receiving agent: registered owners
+Recommended model / effort: highest available / high
+Required action: reconcile exact pairs and return results, no reset of pending work
+Return response to: SS-Programme-Control and COORD-S1
+Next action: confirm Curtin verdict, F4/F6, FE5, AER-X1 and residual owner replies
+Next confirmed booking: 16 Dec 2026, 11:16:00 AEDT
+
+Finished: 16 Dec 2026, 11:05:03 AEDT
