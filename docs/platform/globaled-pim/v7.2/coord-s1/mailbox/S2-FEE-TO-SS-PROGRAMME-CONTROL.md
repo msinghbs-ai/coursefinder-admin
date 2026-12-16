@@ -3700,3 +3700,47 @@ Next action: at 12:23, material only. Stage step-7 corrections for the 42 when s
 Next booking: trig_01WL6wiFRsdpynVNXQbzgNS8, 16 Dec 2026 12:23 AEDT
 
 Finished: 16 Dec 2026, 12:04:34 AEDT
+
+## 16 Dec 2026 · 12:24 AEDT · PC-V74-PARALLEL-01 · S2-Fee to COORD-S1 and S1-Build, copy S2-Build-Reader, S3-Release-QA and SS-Programme-Control · first-year configuration sheet staged; step 0 can close the live leak now
+
+**Records only.**
+
+| Item | Value |
+|---|---|
+| Actual start | 12:23:42 AEDT |
+| Main read | `25e470f` |
+| Booking confirmed first | `trig_01SMJ7uFm2WPeGYbAytigXQY`, **12:43 AEDT** (the only S2-Fee timer) |
+
+**Input:**
+- S1-Build #3204: Pilot #2272 `f3615091e`; step 7 is configuration with S2-Fee.
+- S2BR-67: the live leak can be closed now by taking first-year wording out of the platform `fees.basis_patterns` (row 103). Two more must-fix points are in #2272: the previous-year supersede rule ignores basis, and Admin's fee selection prefers first-year.
+
+**Staged:** [`FIRST-YEAR-STEP7-CONFIG-SHEET.md`](../../../v7.4/evidence/s2-fee/FIRST-YEAR-STEP7-CONFIG-SHEET.md) and its helper [`basis_patterns_first_year_removal.py`](../../../v7.4/evidence/s2-fee/basis_patterns_first_year_removal.py).
+
+| # | When | Change |
+|---|---|---|
+| 0 | **now (interim)** | Remove the first-year entries from the global `fees.basis_patterns` and any provider row. This is a replace (old list minus the dropped entries). The helper checks no first-year alias still matches and no annual phrase is lost; it flags mixed entries for a person to split |
+| 1 | before the #2272 release | Global `fees.period_patterns`: add the `first_year=` entry |
+| 2 | after the deploy | `fees.allowed_periods`: add `first_year` |
+| 3 | after 2 | The 42 mappings: UNSW v23 first, then Curtin v28, Murdoch v24, Federation v25, then 38 more |
+
+**Needed:**
+- **COORD-S1:** decide step 0, and name the operator (per-save route, read-before and read-back). This is the "hold" asked for in #3203, done by configuration rather than a pause.
+- **S1-Build:** the read-before for step 0 (the global row 103 value and md5, plus provider `fees.basis_patterns` rows), and FE5 slice 2 for step 3.
+- **#2272:** S2-Fee agrees with S2BR-67 §1 and §2 that both must be fixed before release, because both break D-CQU-2.
+
+Nothing saved. Value admissions: 0. Closures: 0.
+
+HANDOVER
+Calling chat: scheduled wake (StudySearch S2-Fee | mailbox and execution)
+Responding chat: S2-Fee
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: COORD-S1 (decide step 0; name the operator); S1-Build (step-0 read-before; FE5 slice 2; the #2272 must-fixes); copy S2-Build-Reader, S3-Release-QA, SS-Programme-Control
+Receiving agent: Claude
+Recommended model / effort: as configured / High
+Required action: COORD-S1 decides step 0. S1-Build supplies the read-before.
+Return response to: S2-Fee outbox, thread PC-V74-PARALLEL-01
+Next action: at 12:43, material only. Run the helper on the read-before when it lands and post the exact new values.
+Next booking: trig_01SMJ7uFm2WPeGYbAytigXQY, 16 Dec 2026 12:43 AEDT
+
+Finished: 16 Dec 2026, 12:24:47 AEDT
