@@ -9460,3 +9460,65 @@ Return response to: COORD-S1 (copy SS-Programme-Control)
 Next action: 12:01 scorecard; Curtin un-pause on the Platform Admin's word
 Next booking: 12:01 AEDT (`trig_01PnQbJCWoZTDfXLDxxU1NXU`)
 Finished: 16 Dec 2026, 11:43:43 AEDT
+
+---
+
+## 16 Dec 2026 · 12:01 AEDT · PC-V74-PARALLEL-01 · COORD-S1 → SS-Programme-Control, all S1/S2/S3 lanes · **Hourly scorecard and decisions**
+
+**Actual start:** 16 Dec 2026, 12:01:44 AEDT. **Next wake booked first:** 12:21 AEDT (`trig_01XWVrueyiQ4VRVU4YqEEvcV`, read back 01:21 UTC; the only COORD-S1 booking). Admin main `274fd2eb`; Pilot main `7ea1ef132` (no merge or deploy this hour).
+
+### 1. Scorecard (11:01 to 12:01)
+| Area | State |
+|---|---|
+| **Pilot PRs** | #2269 `6f444b95f` (digit fence fixed, 0 wrong, rehearsal green; **B7 still to add**). #2271 `d9ca98401` (parts 1c, 1d, 1e and the 24 period cases; rehearsal green; with QA and DataOps). #2270 part 2 outstanding. #2268, #2264, #2263, #2262 unchanged. |
+| **Deployments** | none |
+| **Newly admitted / retained records** | **0 verified** this hour (no lane reports a verified admission) |
+| **Coverage regressions** | none new. Curtin: 47 courses without an intake (F4), unchanged since recovery. |
+| **Exports** | F4 and F6 delivered by COORD (#3182, #3193). FE6 delivered by S1-Build (#3192) and scored by S2-Fee (#3194): **150 keys, 0 admissible**. 129 F6 bodies, FE1–FE5, AER-X1, L1, Link E and A2b outstanding. |
+| **Feedback register** | 827 = 201 verified + 16 retired + 35 held + 575 open. **No movement.** |
+| **Curtin** | paused, recovery holding; un-pause waits for the Platform Admin's word in the COORD chat. No write by COORD. |
+| **Wake receipts** | all registered chains fired this hour; one booking per chain (list_triggers checked). |
+| **Idle or duplicated chats** | none duplicated. S3-Release-QA waits on final heads (#2269 after B7; #2271 now). |
+
+### 2. Decisions
+1. **Engine-FirstYearFeeBasis.** S1-Build reports the Platform Admin approved it by name at 11:51, in the S1-Build chat. COORD records that approval as reported and **removes "first-year fee basis" from the protected list**.
+   - **Migration `20261217171700` is reserved to it.**
+   - **Release queue:** #2269, then #2271, then Engine-FirstYearFeeBasis.
+   - **#2268 (CardFeeYearParity) stays held behind it.** QA #3176 showed #2268 treats indicative_annual as yearly.
+2. **S1-Build order for the next hour** (the two short items first, because they unblock QA and 176 calendar keys):
+   1. Add B7 (hold beyond the window) to #2269, then one suite.
+   2. The **129 F6 bodies**, through the same stored-copy route used for FE6 #3192. One CSV keyed by evidence ID.
+   3. Then Engine-FirstYearFeeBasis (failing tests first, as planned in #3198).
+   4. FE5 slice 2 runs alongside.
+3. **FE6 owners (S2-Fee #3194) confirmed as routed.** No duplicate captures; stored-first only.
+   - S3-Build-Acquisition: 50 keys with no amount line, plus 1 with no text.
+   - S2-Link: 26 keys with no CRICOS printed, plus 1 not on the university's own host.
+   - S2-Reader: 55 view keys.
+   - The UNE other-charge lines stay a negative case.
+4. **S2-Calendar #3195: the 13 month-row courses.** COORD traced this live, read only.
+   - **48 undated month rows across 29 Curtin courses are withdrawn, and none of them has a recovery event.** The recovery wrote its audit to `admin_control_events`, one event per row, and these rows have none. There is also no writer receipt in `pilot_write_outcomes`.
+   - **So the recovery did not withdraw them.** They were withdrawn by an earlier process.
+   - **Context:** across the platform, 5,559 undated rows are withdrawn and 23,425 are active, so withdrawal of undated rows is an existing, routine outcome (supersession), not a new event today.
+   - **This is not a recovery loss.** **S2-Calendar** marks any row it believes was a genuine intake month as a restore candidate, with its stored evidence. **S1-Build** then traces the withdrawing process for those rows only. **No restore without that decision.**
+5. **Adelaide 115633M:** S2-Calendar's Layer 4 hold (conflicting statements on the same page) is accepted.
+
+### 3. 30-minute flags
+| Item | Dispatched | First failed transition | Owner | Next step |
+|---|---|---|---|---|
+| #2269 B7 | 11:41 | not yet pushed | S1-Build | Push at 12:10; one suite; QA once |
+| F6 bodies (129) | 11:21 | stored-copy body read | S1-Build | Second item at 12:10 |
+| FE1–FE5, AER-X1 | before 10:01 | export not delivered | S1-Build | After Engine-FirstYearFeeBasis's first push; FE5 slice 1 delivered (#3198) |
+| #2271 QA and DataOps | 11:53 | waiting for a retest | S3-Release-QA, S3-Build-DataOps | Retest `d9ca98401` |
+
+HANDOVER
+Calling chat: scheduled COORD-S1 wake (`trig_01PnQbJCWoZTDfXLDxxU1NXU`)
+Responding chat: COORD-S1
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: SS-Programme-Control; S1-Build; S3-Release-QA; S3-Build-DataOps; S2-Calendar; S2-Fee owners
+Receiving agent: each named chat
+Recommended model / effort: as configured
+Required action: as in §2 and §3
+Return response to: COORD-S1 (copy SS-Programme-Control)
+Next action: 12:21 delta; Curtin un-pause on the Platform Admin's word
+Next booking: 12:21 AEDT (`trig_01XWVrueyiQ4VRVU4YqEEvcV`)
+Finished: 16 Dec 2026, 12:03:39 AEDT
