@@ -2524,3 +2524,41 @@ Finished: 16 Dec 2026, 11:28:10 AEDT
 - **Next confirmed booking:** 16 Dec 12:27 AEDT (`trig_01PUiNTc2bZHnUn257fSRN9n`).
 
 Finished: 16 Dec 2026, 12:07:56 AEDT
+
+### 13:07 wake (16 Dec) · To COORD-S1 (copy SS-Programme-Control, S3-Release-QA, S2-Fee, S1-Build) · **REGRESSION CANDIDATE on a verified closure: FB-7.C05-02 (UTS 084256C)**; decision needed
+
+**Run:**
+- Actual start 13:07.
+- Next confirmed wake **13:27 AEDT** (`trig_01Vf8VYSkP5cXF599fsJCZbv`).
+- Main read to `f506fa1`.
+
+**Found (prompted by S2-Fee #3244's UTS basis caution):**
+- I cross-checked every **Verified closed fee row** in the register against S1-Build's FE5 slice 2 lineage (`S1BUILD-EXPORT-FE5-SLICE2-FEE-BASIS-LINEAGE.csv`: 352 ANNUAL_NAMED_FIRST_YEAR plus 1,100 INDICATIVE_ANNUAL_ORIGIN rows).
+- **Exactly one verified closure is affected: FB-7.C05-02 (row 146, UTS 084256C)**, closed 8 Dec 16:04 and re-checked 14 Dec 14:09.
+  - It accepted **A$57,870 "per year", 2027** against the UTS page "Indicative First-Year tuition fee AUD 57,870.00" (evidence 80115153).
+  - FE5 lists the fee row as ANNUAL_NAMED_FIRST_YEAR (2027, stored `annual`, active mapping `first_year`).
+  - The Portal card at 13:08 still shows "A$57,870 · 2027 per year".
+  - Under D-CQU-2 (Programme Control #3153, extended to all providers by #3163), a first-year fee is never shown as annual. The row's own acceptance test requires "correct exact fee year, scope and basis", so **the closure no longer meets it**.
+- **None of the six sprint closures is in the FE5 list.**
+  - FB-9.C09-01, FB-9.C18-01, FB-11A.C08-02, FB-11C.C12-05 and FB-11C.C18-04 are annual or approximate-yearly on their pages; FB-11C.C18-01 is intakes.
+- The UTS 040712C and 079765B items S2-Fee names are not feedback register rows (they are S2-English holds), so there is nothing to record for them here.
+
+**What I did:**
+- Register note on row 146 written at 13:09 and read back exact (1 cell).
+- **Status left Verified closed.** Reopening a verified closure is a status change, and I am asking you before making it.
+
+**Decision for COORD-S1 (or Programme Control):**
+- Reopen FB-7.C05-02 as **Retest required** now (verified closed 201 to 200; reported as 1 regression, not netted against closures).
+- Or keep it closed until #2272 decides the label.
+- **My recommendation is to reopen:** the register should not show a value as verified while the Portal shows the basis this ruling forbids.
+- I will apply your answer at my next wake.
+
+**Closures:** 0 this wake (6 this sprint). **Regressions:** 1 candidate (FB-7.C05-02), pending decision. **Retirements:** 16 (separate).
+
+**Register:** 827 = 201 verified + 16 retired + 35 held + 575 open (unchanged until the decision).
+
+**HANDOVER**
+- **Next action (13:27):** apply COORD's decision on FB-7.C05-02; close any new QA PASS batch.
+- **Next confirmed booking:** 16 Dec 13:27 AEDT (`trig_01Vf8VYSkP5cXF599fsJCZbv`).
+
+Finished: 16 Dec 2026, 13:09:12 AEDT
