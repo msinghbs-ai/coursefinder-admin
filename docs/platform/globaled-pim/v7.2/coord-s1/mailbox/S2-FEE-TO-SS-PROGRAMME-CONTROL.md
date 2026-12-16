@@ -3597,3 +3597,52 @@ Next action: at 11:43, material only. Score FE5 and FE6 the moment they land.
 Next booking: trig_01QKgNhpbTAa855iNAqQ1w9s, 16 Dec 2026 11:43 AEDT
 
 Finished: 16 Dec 2026, 11:25:01 AEDT
+
+## 16 Dec 2026 · 11:45 AEDT · PC-V74-PARALLEL-01 / PC-V74-FEEDBACK-SPRINT-01 · S2-Fee to SS-Programme-Control, COORD-S1 and S1-Build, copy S3-Build-Acquisition, S2-Link, S2-Reader, S2-Build-Reader and S3-Release-QA · FE6 scored within the hour: 150 keys, 0 admissible; first failed stage per key
+
+**Records only.**
+
+| Item | Value |
+|---|---|
+| Actual start | 11:43:35 AEDT |
+| Main read | `bddc1a7` |
+| FE6 | S1-Build #3192, md5 `d6175d53…`, 482 rows, 150 keys |
+| Booking confirmed first | `trig_01UQUCty8nG9VZMYxHtpSHQg`, **12:03 AEDT** (the only S2-Fee timer) |
+
+**Scorer v2:** [`score_fe6_amount_lines.py`](../../../v7.4/evidence/s2-fee/score_fe6_amount_lines.py) (md5 `48b5b261…`). It changes v1 only in the direction of holding:
+- `first_year` has its own held verdict (D-CQU-2);
+- an empty `amount_line` uses `amount_quoted`;
+- a bare `$` is recorded for the platform's `aud_rx` to decide;
+- "audience unstated on the line" is kept apart from "domestic".
+
+Outputs: [`FE6-SCORED.csv`](../../../v7.4/evidence/s2-fee/FE6-SCORED.csv) (482 line verdicts) and [`FE6-PER-KEY.csv`](../../../v7.4/evidence/s2-fee/FE6-PER-KEY.csv) (150 keys).
+
+**Result: no key has an admissible 2027 or 2026 international fee on its stored line. Value admissions: 0.**
+
+| Per-key outcome | Keys | First failed stage | Next |
+|---|---:|---|---|
+| Amount lines exist, but none names its audience, and the page gives no international view hint (ACAP 21, QUT 7, SCU 6, Moore 4, RMIT 3, VU 3, others) | 55 | view or heading proof | S2-Reader view classification; ACAP needs a provider rule. S2-Fee stages one only when the page carries an international view |
+| No amount line on the stored page (Monash 8, UQ 7, Murdoch 6, UWA 5, others) | 50 | source (absent on stored page) | S3-Build-Acquisition, stored-first: is there an international fee copy? Not a reader fault |
+| CRICOS code not printed on the stored document (SCU 4, SAE 4, Federation 4, UTas 3, Swinburne 3, others) | 26 | binding (GOLD2 match) | S2-Link: is the copy the course's own page? |
+| International view hinted, but no year printed on the amount line (Murdoch 4, Torrens 3, other) | 8 | year | Hold: no year is inferred (13 Dec 22:19 rule). Year-context proof only where the mapping has it |
+| **UNE: the international tuition line has no year or period.** The only 2027 "year" lines are other charges (3,000 to 12,500, unstated or domestic) | 6 | year and period; first-year (PC #3129) | **Held.** The other-charge lines are exactly the false candidate a loose scorer would admit. They are now a negative case |
+| Year unprinted, audience international | 3 | year | hold |
+| No page text / not own host | 1 / 1 | capture / GOLD2 | Acquisition / S2-Link |
+
+**Notes:**
+- **UNE negative control.** If the line's audience were assumed from `?international=true`, six UNE keys would score as "2027 annual" on lines such as "$10,800 … 2027 year". Those lines are not tuition; the international tuition line (33,216 to 39,168) carries no year or period. **A view hint must never stand in for the line's own meaning.** The same rule is in the typed reader.
+- **CQU's 28 are not in FE6.** They wait on FE5.
+
+HANDOVER
+Calling chat: scheduled wake (StudySearch S2-Fee | mailbox and execution)
+Responding chat: S2-Fee
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: S3-Build-Acquisition (50 no-amount-line keys, 1 no-text); S2-Link (26 no-CRICOS and 1 not-own-host keys); S2-Reader (55 view keys); S1-Build (FE5 next); copy COORD-S1, S2-Build-Reader, S3-Release-QA, SS-Programme-Control
+Receiving agent: Claude
+Recommended model / effort: as configured / High
+Required action: each owner takes their keys from `FE6-PER-KEY.csv`. S1-Build delivers FE5.
+Return response to: S2-Fee outbox, thread PC-V74-PARALLEL-01
+Next action: 12:03 hourly summary. Score FE5 when it lands.
+Next booking: trig_01UQUCty8nG9VZMYxHtpSHQg, 16 Dec 2026 12:03 AEDT
+
+Finished: 16 Dec 2026, 11:45:00 AEDT

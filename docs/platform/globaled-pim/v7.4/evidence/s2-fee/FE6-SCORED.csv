@@ -1,0 +1,483 @@
+cricos,provider,evidence_id,line_no,audience,printed_year,amount,currency,period_label,verdict
+000446C,University of New England,3c6752bf-71df-4e76-ac0b-aca77dc82c5a,791,domestic,,38160,$,,DOMESTIC_ON_LINE
+000446C,University of New England,3c6752bf-71df-4e76-ac0b-aca77dc82c5a,792,international,,39168,$,,YEAR_UNPRINTED
+000446C,University of New England,3c6752bf-71df-4e76-ac0b-aca77dc82c5a,793,unstated,,8093,$,,AUDIENCE_UNSTATED_ON_LINE
+000446C,University of New England,3c6752bf-71df-4e76-ac0b-aca77dc82c5a,805,domestic,2027,3000,$,year,DOMESTIC_ON_LINE
+000446C,University of New England,3c6752bf-71df-4e76-ac0b-aca77dc82c5a,806,domestic,2027,12500,$,year,DOMESTIC_ON_LINE
+000446C,University of New England,3c6752bf-71df-4e76-ac0b-aca77dc82c5a,807,unstated,2027,10800,$,year,AUDIENCE_UNSTATED_ON_LINE
+000446C,University of New England,3c6752bf-71df-4e76-ac0b-aca77dc82c5a,808,unstated,2027,5400,$,year,AUDIENCE_UNSTATED_ON_LINE
+000446C,University of New England,3c6752bf-71df-4e76-ac0b-aca77dc82c5a,809,domestic,2027,5000,$,year,DOMESTIC_ON_LINE
+000725G,UNSW Sydney,5e37d3ed-d39e-42c4-88ca-1d6ea8f83512,126,unstated,2026,42700,AUD,,NO_CRICOS
+000725G,UNSW Sydney,5e37d3ed-d39e-42c4-88ca-1d6ea8f83512,128,unstated,2027,43650,AUD,,NO_CRICOS
+000725G,UNSW Sydney,5e37d3ed-d39e-42c4-88ca-1d6ea8f83512,830,unstated,,42700,AUD,,NO_CRICOS
+000725G,UNSW Sydney,5e37d3ed-d39e-42c4-88ca-1d6ea8f83512,833,unstated,,43650,AUD,,NO_CRICOS
+002999J,Murdoch University,7f860325-6ffa-4098-b1b6-537bfb3522db,,,,,,,NO_AMOUNT_LINE
+003899E,Murdoch University,5c96b415-cb8d-4e7b-bb0b-51c59237e302,,,,,,,NO_AMOUNT_LINE
+006367J,Queensland University of Technology,0d36c7c7-422d-435b-9d5e-66e413967999,703,unstated,2027,36600,$,year,AUDIENCE_UNSTATED_ON_LINE
+006367J,Queensland University of Technology,0d36c7c7-422d-435b-9d5e-66e413967999,705,unstated,2027,39100,$,year,AUDIENCE_UNSTATED_ON_LINE
+006367J,Queensland University of Technology,0d36c7c7-422d-435b-9d5e-66e413967999,707,unstated,2026,35200,$,year,AUDIENCE_UNSTATED_ON_LINE
+006367J,Queensland University of Technology,0d36c7c7-422d-435b-9d5e-66e413967999,709,unstated,2026,37600,$,year,AUDIENCE_UNSTATED_ON_LINE
+009034F,Queensland University of Technology,927f88fe-f707-4500-8cfa-00d01b9954ad,841,unstated,2027,17300,$,unit,AUDIENCE_UNSTATED_ON_LINE
+009034F,Queensland University of Technology,927f88fe-f707-4500-8cfa-00d01b9954ad,843,unstated,2026,32600,$,unit,AUDIENCE_UNSTATED_ON_LINE
+009034F,Queensland University of Technology,927f88fe-f707-4500-8cfa-00d01b9954ad,845,unstated,2026,16500,$,unit,AUDIENCE_UNSTATED_ON_LINE
+009034F,Queensland University of Technology,927f88fe-f707-4500-8cfa-00d01b9954ad,847,unstated,2026,31300,$,unit,AUDIENCE_UNSTATED_ON_LINE
+0100351,Southern Cross University,94f85939-f3f1-4c3e-adb7-d6eb7d482fd6,223,unstated,,14228,$,first_year,AUDIENCE_UNSTATED_ON_LINE
+0100351,Southern Cross University,94f85939-f3f1-4c3e-adb7-d6eb7d482fd6,265,unstated,,26000,$,first_year,AUDIENCE_UNSTATED_ON_LINE
+0100351,Southern Cross University,94f85939-f3f1-4c3e-adb7-d6eb7d482fd6,325,unstated,,26000,$,term,AUDIENCE_UNSTATED_ON_LINE
+0100351,Southern Cross University,94f85939-f3f1-4c3e-adb7-d6eb7d482fd6,326,unstated,,26000,$,term,AUDIENCE_UNSTATED_ON_LINE
+0100351,Southern Cross University,94f85939-f3f1-4c3e-adb7-d6eb7d482fd6,327,unstated,,26000,$,term,AUDIENCE_UNSTATED_ON_LINE
+0100351,Southern Cross University,94f85939-f3f1-4c3e-adb7-d6eb7d482fd6,328,unstated,,26000,$,term,AUDIENCE_UNSTATED_ON_LINE
+0100808,University of Tasmania (UTas),f4172c34-b795-4ccf-931f-2150b319e7c9,480,international,,25450,AUD,total,YEAR_UNPRINTED
+0101136,Southern Cross University,d000f263-490f-4d88-8fec-bc99def00c32,224,unstated,,8336,$,first_year,AUDIENCE_UNSTATED_ON_LINE
+0101136,Southern Cross University,d000f263-490f-4d88-8fec-bc99def00c32,266,unstated,,26000,$,first_year,AUDIENCE_UNSTATED_ON_LINE
+0101136,Southern Cross University,d000f263-490f-4d88-8fec-bc99def00c32,336,unstated,,26000,$,term,AUDIENCE_UNSTATED_ON_LINE
+0101445,Bond University Limited,2c9b4feb-183a-4e21-b3b3-a4143a1b6c92,,,,,,,NO_AMOUNT_LINE
+0101646,"Australian College of Applied Professions, ACAP University College",48cb26c1-0c8f-4f17-bf52-3a3f7d15ccb5,525,unstated,,2932,$,year,AUDIENCE_UNSTATED_ON_LINE
+0101646,"Australian College of Applied Professions, ACAP University College",48cb26c1-0c8f-4f17-bf52-3a3f7d15ccb5,536,unstated,,3829,$,year,AUDIENCE_UNSTATED_ON_LINE
+0101661,"Australian College of Applied Professions, ACAP University College",53156ce2-6be6-4305-922e-0394241be3d7,518,unstated,,2932,$,total,AUDIENCE_UNSTATED_ON_LINE
+0101661,"Australian College of Applied Professions, ACAP University College",53156ce2-6be6-4305-922e-0394241be3d7,529,unstated,,3829,$,total,AUDIENCE_UNSTATED_ON_LINE
+0101676,Queensland University of Technology,77595e1f-e4e6-4bf9-8e13-ff21a838ae71,581,unstated,2027,9800,$,year,AUDIENCE_UNSTATED_ON_LINE
+0101676,Queensland University of Technology,77595e1f-e4e6-4bf9-8e13-ff21a838ae71,588,unstated,2026,9500,$,year,AUDIENCE_UNSTATED_ON_LINE
+0101676,Queensland University of Technology,77595e1f-e4e6-4bf9-8e13-ff21a838ae71,592,unstated,2026,44500,$,year,AUDIENCE_UNSTATED_ON_LINE
+0101729,Bond University Limited,6552a550-52a5-4e1f-959b-4d0b0c439805,,,,,,,NO_AMOUNT_LINE
+0101844,"Australian College of Applied Professions, ACAP University College",a8c8cfd1-59f7-488b-92c7-28d096bdf472,525,unstated,,2932,$,year,AUDIENCE_UNSTATED_ON_LINE
+0101844,"Australian College of Applied Professions, ACAP University College",a8c8cfd1-59f7-488b-92c7-28d096bdf472,536,unstated,,3829,$,year,AUDIENCE_UNSTATED_ON_LINE
+0101845,"Australian College of Applied Professions, ACAP University College",2c71262f-c8c4-48b0-933f-86a15c08c2b9,516,unstated,,3137,$,total,AUDIENCE_UNSTATED_ON_LINE
+0101845,"Australian College of Applied Professions, ACAP University College",2c71262f-c8c4-48b0-933f-86a15c08c2b9,527,unstated,,4151,$,total,AUDIENCE_UNSTATED_ON_LINE
+012207G,University of New England,cee7dadc-4c2a-4112-a6d1-48be3fe5f7a5,487,domestic,,24384,$,,DOMESTIC_ON_LINE
+012207G,University of New England,cee7dadc-4c2a-4112-a6d1-48be3fe5f7a5,488,international,,35808,$,,YEAR_UNPRINTED
+012207G,University of New England,cee7dadc-4c2a-4112-a6d1-48be3fe5f7a5,489,unstated,,8267,$,,AUDIENCE_UNSTATED_ON_LINE
+012207G,University of New England,cee7dadc-4c2a-4112-a6d1-48be3fe5f7a5,501,domestic,2027,3000,$,year,DOMESTIC_ON_LINE
+012207G,University of New England,cee7dadc-4c2a-4112-a6d1-48be3fe5f7a5,502,domestic,2027,12500,$,year,DOMESTIC_ON_LINE
+012207G,University of New England,cee7dadc-4c2a-4112-a6d1-48be3fe5f7a5,503,unstated,2027,10800,$,year,AUDIENCE_UNSTATED_ON_LINE
+012207G,University of New England,cee7dadc-4c2a-4112-a6d1-48be3fe5f7a5,504,unstated,2027,5400,$,year,AUDIENCE_UNSTATED_ON_LINE
+012207G,University of New England,cee7dadc-4c2a-4112-a6d1-48be3fe5f7a5,505,domestic,2027,5000,$,year,DOMESTIC_ON_LINE
+015023C,Queensland University of Technology,07f1ea7f-3491-464d-95d1-116ad45ba6b8,729,unstated,2027,36600,$,year,AUDIENCE_UNSTATED_ON_LINE
+015023C,Queensland University of Technology,07f1ea7f-3491-464d-95d1-116ad45ba6b8,731,unstated,2027,39100,$,year,AUDIENCE_UNSTATED_ON_LINE
+015023C,Queensland University of Technology,07f1ea7f-3491-464d-95d1-116ad45ba6b8,733,unstated,2026,35200,$,year,AUDIENCE_UNSTATED_ON_LINE
+015023C,Queensland University of Technology,07f1ea7f-3491-464d-95d1-116ad45ba6b8,735,unstated,2026,37600,$,year,AUDIENCE_UNSTATED_ON_LINE
+016182B,Southern Cross University,8cb4d7ce-cc98-482d-8835-f92f3e66150c,223,unstated,,18024,$,first_year,NO_CRICOS
+016887B,Deakin University (Deakin),68827de4-df63-4015-9670-79f8eee76248,412,unstated,,3000,$,,NO_CRICOS
+016887B,Deakin University (Deakin),68827de4-df63-4015-9670-79f8eee76248,463,unstated,,3000,$,trimester,NO_CRICOS
+026696D,Monash University,91c05d4c-aa8b-47fc-8682-1669cceaf54c,,,,,,,NO_AMOUNT_LINE
+027652G,Murdoch University,703e41cf-c3b0-4cdc-9d29-e362eb75dff6,,,,,,,NO_AMOUNT_LINE
+027724G,University of Tasmania (UTas),4d9331a1-1d21-4690-89bf-d37a46166d5f,,,,,,,NO_AMOUNT_LINE
+028849J,University of the Sunshine Coast,251082a7-6703-4df7-96cc-cb7cdcef79a7,105,unstated,2027,16385,AUD,,NO_CRICOS
+028849J,University of the Sunshine Coast,251082a7-6703-4df7-96cc-cb7cdcef79a7,229,unstated,2027,16385,AUD,,NO_CRICOS
+030775D,Swinburne University of Technology,29bb7801-8732-473c-be67-17befacbe867,,,,,,,NO_AMOUNT_LINE
+035023D,RMIT University (RMIT),a4c9a998-625b-4d10-93e8-f93adc17a0df,,,,,,,NO_AMOUNT_LINE
+039906C,University of Tasmania (UTas),4779b184-7495-47e4-a257-f370ba8e9409,2784,unstated,,13821,$,,NO_CRICOS
+039994J,Monash University,bbf37516-76bc-4bc6-8b00-556bf12d5980,,,,,,,NO_AMOUNT_LINE
+041059G,Monash University,a31d69e6-a67a-4643-92b4-c2133f610500,,,,,,,NO_AMOUNT_LINE
+041658G,Moore College,c8d554f4-590d-464e-b48a-0db8d9097499,387,unstated,2026,5800,AUD,,AUDIENCE_UNSTATED_ON_LINE
+041658G,Moore College,c8d554f4-590d-464e-b48a-0db8d9097499,392,unstated,2026,11600,AUD,,AUDIENCE_UNSTATED_ON_LINE
+041658G,Moore College,c8d554f4-590d-464e-b48a-0db8d9097499,397,unstated,2026,13860,AUD,,AUDIENCE_UNSTATED_ON_LINE
+042119D,The University of Queensland,d71735a5-76fa-4e8b-8d64-ca2c055273c1,,,,,,,NO_AMOUNT_LINE
+049254G,Monash University,f88481fe-de1e-4d7c-8043-8fa66ba2e22d,,,,,,,NO_AMOUNT_LINE
+050623K,Queensland University of Technology,34f9b447-1eb2-4f79-a813-6fa437170e7d,,,,,,,NO_AMOUNT_LINE
+050639B,Queensland University of Technology,ec1b32fd-7252-4a5b-b6f2-e56b6d39f86f,,,,,,,NO_AMOUNT_LINE
+051648D,Murdoch University,71d50980-14ce-401b-91bb-73793867248c,,,,,,,NO_AMOUNT_LINE
+056251G,Murdoch University,2b585a69-6cac-4d9b-a3c3-2cfa7fffe855,2529,unstated,,24720,$,,AUDIENCE_UNSTATED_ON_LINE
+056251G,Murdoch University,2b585a69-6cac-4d9b-a3c3-2cfa7fffe855,2548,unstated,,39680,$,,AUDIENCE_UNSTATED_ON_LINE
+056251G,Murdoch University,2b585a69-6cac-4d9b-a3c3-2cfa7fffe855,2567,unstated,,49440,$,,AUDIENCE_UNSTATED_ON_LINE
+056251G,Murdoch University,2b585a69-6cac-4d9b-a3c3-2cfa7fffe855,2586,unstated,,79360,$,,AUDIENCE_UNSTATED_ON_LINE
+056251G,Murdoch University,2b585a69-6cac-4d9b-a3c3-2cfa7fffe855,3020,unstated,,24720,$,,AUDIENCE_UNSTATED_ON_LINE
+056251G,Murdoch University,2b585a69-6cac-4d9b-a3c3-2cfa7fffe855,3029,unstated,,39680,$,,AUDIENCE_UNSTATED_ON_LINE
+056251G,Murdoch University,2b585a69-6cac-4d9b-a3c3-2cfa7fffe855,3038,unstated,,49440,$,,AUDIENCE_UNSTATED_ON_LINE
+056251G,Murdoch University,2b585a69-6cac-4d9b-a3c3-2cfa7fffe855,3047,unstated,,79360,$,,AUDIENCE_UNSTATED_ON_LINE
+058929E,The University of Western Australia,a257a662-cc09-414d-8701-4a8efdba2ea9,,,,,,,NO_AMOUNT_LINE
+066336G,Monash University,66248511-5c0c-4b06-820e-cdf2bdb0cc18,,,,,,,NO_AMOUNT_LINE
+071878B,"Australian College of Applied Professions, ACAP University College",02c01353-4d73-47da-b6c8-b442f2aca059,524,unstated,,2932,$,year,AUDIENCE_UNSTATED_ON_LINE
+071878B,"Australian College of Applied Professions, ACAP University College",02c01353-4d73-47da-b6c8-b442f2aca059,535,unstated,,3829,$,year,AUDIENCE_UNSTATED_ON_LINE
+071879A,"Australian College of Applied Professions, ACAP University College",3234371f-b2da-4fdd-8b6c-5f5bad4c7d00,515,unstated,,3137,$,total,AUDIENCE_UNSTATED_ON_LINE
+071879A,"Australian College of Applied Professions, ACAP University College",3234371f-b2da-4fdd-8b6c-5f5bad4c7d00,526,unstated,,3962,$,total,AUDIENCE_UNSTATED_ON_LINE
+072208K,UNSW Sydney,5e4f27c5-a557-4260-a8ee-0409a25977fb,,,,,,,NO_AMOUNT_LINE
+074405M,Swinburne University of Technology,9aa6da8e-4e91-48ba-a162-adacc41856ea,454,unstated,,21200,$,,AUDIENCE_UNSTATED_ON_LINE
+074405M,Swinburne University of Technology,9aa6da8e-4e91-48ba-a162-adacc41856ea,456,unstated,,21200,$,,AUDIENCE_UNSTATED_ON_LINE
+074405M,Swinburne University of Technology,9aa6da8e-4e91-48ba-a162-adacc41856ea,458,unstated,,4940,$,,AUDIENCE_UNSTATED_ON_LINE
+074405M,Swinburne University of Technology,9aa6da8e-4e91-48ba-a162-adacc41856ea,460,unstated,,4940,$,,AUDIENCE_UNSTATED_ON_LINE
+075122C,Monash University,bb81acfe-248e-4611-bf94-c6f89006742f,1943,unstated,,45340,AUD,,NO_CRICOS
+075122C,Monash University,bb81acfe-248e-4611-bf94-c6f89006742f,1944,unstated,,45340,AUD,,NO_CRICOS
+075122C,Monash University,bb81acfe-248e-4611-bf94-c6f89006742f,1945,unstated,,45340,AUD,,NO_CRICOS
+075122C,Monash University,bb81acfe-248e-4611-bf94-c6f89006742f,1946,unstated,,45340,AUD,,NO_CRICOS
+075122C,Monash University,bb81acfe-248e-4611-bf94-c6f89006742f,1947,unstated,,45340,AUD,,NO_CRICOS
+075122C,Monash University,bb81acfe-248e-4611-bf94-c6f89006742f,1948,unstated,,45340,AUD,,NO_CRICOS
+075122C,Monash University,bb81acfe-248e-4611-bf94-c6f89006742f,1950,unstated,,280000,$,,NO_CRICOS
+075122C,Monash University,bb81acfe-248e-4611-bf94-c6f89006742f,1969,international,,10000,$,,NO_CRICOS
+077708E,The University of Western Australia,65061bc9-64bc-464d-b98e-2ddf6b58fe7c,,,,,,,NO_AMOUNT_LINE
+077709D,The University of Western Australia,41928891-51c0-4696-9acb-94b031d49b69,,,,,,,NO_AMOUNT_LINE
+077710M,The University of Western Australia,1330e60c-6a45-424d-b434-e923f5bab204,,,,,,,NO_AMOUNT_LINE
+079620G,RMIT University (RMIT),2ca7cb1b-413c-479f-9f2b-36340f9d99b6,,,,,,,NO_AMOUNT_LINE
+079656G,Australian National University,ad1c6c58-9073-406a-a385-1b208b82c4f2,,,,,,,NO_AMOUNT_LINE
+080180F,SAE University College,ffe083fc-3436-4c6d-bb5a-b92e4dfd2020,510,unstated,,3149,$,,NO_CRICOS
+080180F,SAE University College,ffe083fc-3436-4c6d-bb5a-b92e4dfd2020,511,unstated,,6298,$,,NO_CRICOS
+080180F,SAE University College,ffe083fc-3436-4c6d-bb5a-b92e4dfd2020,514,unstated,,25192,AUD,,NO_CRICOS
+080227G,RMIT University (RMIT),a0b000ba-440c-4483-ad2a-f9be809648eb,876,unstated,2027,4908,AUD,,AUDIENCE_UNSTATED_ON_LINE
+080227G,RMIT University (RMIT),a0b000ba-440c-4483-ad2a-f9be809648eb,878,unstated,2027,37440,AUD,year,AUDIENCE_UNSTATED_ON_LINE
+080227G,RMIT University (RMIT),a0b000ba-440c-4483-ad2a-f9be809648eb,902,unstated,,4908,$,credit_point,AUDIENCE_UNSTATED_ON_LINE
+080227G,RMIT University (RMIT),a0b000ba-440c-4483-ad2a-f9be809648eb,903,unstated,,9880,$,credit_point,AUDIENCE_UNSTATED_ON_LINE
+080227G,RMIT University (RMIT),a0b000ba-440c-4483-ad2a-f9be809648eb,904,unstated,,14046,$,credit_point,AUDIENCE_UNSTATED_ON_LINE
+080227G,RMIT University (RMIT),a0b000ba-440c-4483-ad2a-f9be809648eb,905,unstated,,18025,$,credit_point,AUDIENCE_UNSTATED_ON_LINE
+080425A,University of the Sunshine Coast,0f79fc1f-654d-47ea-a5c5-bd4696a5e00a,93,unstated,,26929,$,,NO_CRICOS
+080425A,University of the Sunshine Coast,0f79fc1f-654d-47ea-a5c5-bd4696a5e00a,110,unstated,2027,12089,AUD,,NO_CRICOS
+080425A,University of the Sunshine Coast,0f79fc1f-654d-47ea-a5c5-bd4696a5e00a,283,unstated,2027,12089,AUD,,NO_CRICOS
+080425A,University of the Sunshine Coast,0f79fc1f-654d-47ea-a5c5-bd4696a5e00a,285,unstated,2027,30042,AUD,,NO_CRICOS
+080641D,Bond University Limited,2971faf6-69bd-4345-8259-116f69bdc2a4,,,,,,,NO_AMOUNT_LINE
+081562F,"Australian College of Applied Professions, ACAP University College",c15ca25e-b215-4b18-aeaf-9379a9dd1a65,528,unstated,,2932,$,year,AUDIENCE_UNSTATED_ON_LINE
+081562F,"Australian College of Applied Professions, ACAP University College",c15ca25e-b215-4b18-aeaf-9379a9dd1a65,539,unstated,,3829,$,year,AUDIENCE_UNSTATED_ON_LINE
+081563E,"Australian College of Applied Professions, ACAP University College",40689420-a183-4a89-8b06-01744bd4bcf9,521,unstated,,2932,$,year,AUDIENCE_UNSTATED_ON_LINE
+081563E,"Australian College of Applied Professions, ACAP University College",40689420-a183-4a89-8b06-01744bd4bcf9,532,unstated,,3829,$,year,AUDIENCE_UNSTATED_ON_LINE
+082661F,"Australian College of Applied Professions, ACAP University College",cd7fb8c7-dfde-4bee-824d-e07ca21d7210,517,unstated,,3004,$,year,AUDIENCE_UNSTATED_ON_LINE
+082661F,"Australian College of Applied Professions, ACAP University College",cd7fb8c7-dfde-4bee-824d-e07ca21d7210,528,unstated,,4366,$,year,AUDIENCE_UNSTATED_ON_LINE
+083379M,University of Tasmania (UTas),fcd4ac1f-268f-44c5-a1df-34c6ac272790,856,unstated,,12337,$,,NO_CRICOS
+083436G,Murdoch University,86200d26-1365-4806-9db9-877b61a9f189,,,,,,,NO_AMOUNT_LINE
+083437F,Murdoch University,42f2ed39-efc9-48a5-9386-f591dfd4dc6f,,,,,,,NO_AMOUNT_LINE
+084073K,University of New England,68ae8258-e20b-45a4-bef6-8f3b7ef9c6e5,450,domestic,,30576,$,,DOMESTIC_ON_LINE
+084073K,University of New England,68ae8258-e20b-45a4-bef6-8f3b7ef9c6e5,451,international,,35472,$,,YEAR_UNPRINTED
+084073K,University of New England,68ae8258-e20b-45a4-bef6-8f3b7ef9c6e5,452,unstated,,17705,$,,AUDIENCE_UNSTATED_ON_LINE
+084073K,University of New England,68ae8258-e20b-45a4-bef6-8f3b7ef9c6e5,464,domestic,2027,3000,$,year,DOMESTIC_ON_LINE
+084073K,University of New England,68ae8258-e20b-45a4-bef6-8f3b7ef9c6e5,465,unstated,2027,10800,$,year,AUDIENCE_UNSTATED_ON_LINE
+084073K,University of New England,68ae8258-e20b-45a4-bef6-8f3b7ef9c6e5,466,unstated,2027,5400,$,year,AUDIENCE_UNSTATED_ON_LINE
+084073K,University of New England,68ae8258-e20b-45a4-bef6-8f3b7ef9c6e5,467,unstated,,15000,$,year,AUDIENCE_UNSTATED_ON_LINE
+084073K,University of New England,68ae8258-e20b-45a4-bef6-8f3b7ef9c6e5,468,domestic,2027,7500,$,year,DOMESTIC_ON_LINE
+084919B,University of New England,d9986ef6-48a7-4bd6-808f-f588334d4957,633,domestic,,30432,$,,DOMESTIC_ON_LINE
+084919B,University of New England,d9986ef6-48a7-4bd6-808f-f588334d4957,634,international,,33216,$,,YEAR_UNPRINTED
+084919B,University of New England,d9986ef6-48a7-4bd6-808f-f588334d4957,635,unstated,,18000,$,,AUDIENCE_UNSTATED_ON_LINE
+084919B,University of New England,d9986ef6-48a7-4bd6-808f-f588334d4957,647,domestic,2027,3000,$,year,DOMESTIC_ON_LINE
+084919B,University of New England,d9986ef6-48a7-4bd6-808f-f588334d4957,648,unstated,2027,10800,$,year,AUDIENCE_UNSTATED_ON_LINE
+084919B,University of New England,d9986ef6-48a7-4bd6-808f-f588334d4957,649,unstated,2027,5400,$,year,AUDIENCE_UNSTATED_ON_LINE
+084919B,University of New England,d9986ef6-48a7-4bd6-808f-f588334d4957,650,unstated,,15000,$,year,AUDIENCE_UNSTATED_ON_LINE
+084919B,University of New England,d9986ef6-48a7-4bd6-808f-f588334d4957,651,domestic,2027,4000,$,year,DOMESTIC_ON_LINE
+084932E,"Australian College of Applied Professions, ACAP University College",14bc54c2-1854-457e-806e-06c55dd29d33,522,unstated,,2932,$,year,AUDIENCE_UNSTATED_ON_LINE
+084932E,"Australian College of Applied Professions, ACAP University College",14bc54c2-1854-457e-806e-06c55dd29d33,533,unstated,,3829,$,year,AUDIENCE_UNSTATED_ON_LINE
+087889A,The University of Queensland,7cecd56d-29ad-4329-98f2-7ca814a83014,,,,,,,NO_AMOUNT_LINE
+087944K,Moore College,e8ca1be0-5007-4645-b2e6-1bb90d1d8ac0,393,unstated,2026,14800,AUD,,AUDIENCE_UNSTATED_ON_LINE
+087944K,Moore College,e8ca1be0-5007-4645-b2e6-1bb90d1d8ac0,398,unstated,2026,11200,AUD,,AUDIENCE_UNSTATED_ON_LINE
+087944K,Moore College,e8ca1be0-5007-4645-b2e6-1bb90d1d8ac0,403,unstated,2026,7400,AUD,,AUDIENCE_UNSTATED_ON_LINE
+087944K,Moore College,e8ca1be0-5007-4645-b2e6-1bb90d1d8ac0,409,unstated,2026,14890,AUD,,AUDIENCE_UNSTATED_ON_LINE
+089190J,University of Tasmania (UTas),07987568-c5f9-49c2-9ac8-b1cd9831d069,,,,,,,NO_AMOUNT_LINE
+089230F,Monash University,07abe007-cc1e-4505-b2ba-166c7444da88,,,,,,,NO_AMOUNT_LINE
+089658M,The University of Queensland,27e997ad-e9b3-4c9c-a2ba-086bc5c6c401,,,,,,,NO_AMOUNT_LINE
+089659K,The University of Queensland,21d3c9e6-75bd-4156-ac43-3404ea9becee,,,,,,,NO_AMOUNT_LINE
+090247J,Torrens University Australia; Torrens University Language Ce,5ba3b344-95c0-45fa-b097-eca30a50f682,176,unstated,,158601,$,,AUDIENCE_UNSTATED_ON_LINE
+090247J,Torrens University Australia; Torrens University Language Ce,5ba3b344-95c0-45fa-b097-eca30a50f682,178,unstated,,127150,$,,AUDIENCE_UNSTATED_ON_LINE
+090247J,Torrens University Australia; Torrens University Language Ce,5ba3b344-95c0-45fa-b097-eca30a50f682,180,unstated,,115000,$,,AUDIENCE_UNSTATED_ON_LINE
+090247J,Torrens University Australia; Torrens University Language Ce,5ba3b344-95c0-45fa-b097-eca30a50f682,182,unstated,,104994,$,,AUDIENCE_UNSTATED_ON_LINE
+090247J,Torrens University Australia; Torrens University Language Ce,5ba3b344-95c0-45fa-b097-eca30a50f682,184,unstated,,122027,$,,AUDIENCE_UNSTATED_ON_LINE
+090247J,Torrens University Australia; Torrens University Language Ce,5ba3b344-95c0-45fa-b097-eca30a50f682,186,unstated,,108531,$,,AUDIENCE_UNSTATED_ON_LINE
+090247J,Torrens University Australia; Torrens University Language Ce,5ba3b344-95c0-45fa-b097-eca30a50f682,188,unstated,,130000,$,,AUDIENCE_UNSTATED_ON_LINE
+090247J,Torrens University Australia; Torrens University Language Ce,5ba3b344-95c0-45fa-b097-eca30a50f682,190,unstated,,119074,$,,AUDIENCE_UNSTATED_ON_LINE
+090247J,Torrens University Australia; Torrens University Language Ce,5ba3b344-95c0-45fa-b097-eca30a50f682,192,unstated,,128199,$,,AUDIENCE_UNSTATED_ON_LINE
+090247J,Torrens University Australia; Torrens University Language Ce,5ba3b344-95c0-45fa-b097-eca30a50f682,194,unstated,,90000,$,,AUDIENCE_UNSTATED_ON_LINE
+090247J,Torrens University Australia; Torrens University Language Ce,5ba3b344-95c0-45fa-b097-eca30a50f682,196,unstated,,95000,$,,AUDIENCE_UNSTATED_ON_LINE
+090247J,Torrens University Australia; Torrens University Language Ce,5ba3b344-95c0-45fa-b097-eca30a50f682,201,unstated,,25000,$,,AUDIENCE_UNSTATED_ON_LINE
+090247J,Torrens University Australia; Torrens University Language Ce,5ba3b344-95c0-45fa-b097-eca30a50f682,202,unstated,,29330,$,,AUDIENCE_UNSTATED_ON_LINE
+090247J,Torrens University Australia; Torrens University Language Ce,5ba3b344-95c0-45fa-b097-eca30a50f682,203,unstated,,28100,$,,AUDIENCE_UNSTATED_ON_LINE
+090265G,Torrens University Australia; Torrens University Language Ce,ac521e4b-7f6d-490f-b108-d1e444c21fa4,,,,,,,NO_AMOUNT_LINE
+091153G,The University of Western Australia,f9e1b393-6f43-44c9-8eb5-999cfa606a32,,,,,,,NO_AMOUNT_LINE
+092452K,The University of Queensland,39c46bca-3842-4239-bb13-0362d8309793,,,,,,,NO_AMOUNT_LINE
+092491C,Victoria University,96c073f2-eaa3-4293-b596-f8ce36278b81,124,unstated,,16750,AUD,,AUDIENCE_UNSTATED_ON_LINE
+092491C,Victoria University,96c073f2-eaa3-4293-b596-f8ce36278b81,127,unstated,2027,17400,AUD,year,AUDIENCE_UNSTATED_ON_LINE
+092521B,University of Technology Sydney (UTS),19337ef4-7f51-4f07-afd7-deb7cbf55405,,,,,,,NO_AMOUNT_LINE
+094024C,Queensland University of Technology,46af6311-21fb-4a48-92b1-0465d7581b3d,725,unstated,2027,2400,$,year,AUDIENCE_UNSTATED_ON_LINE
+094024C,Queensland University of Technology,46af6311-21fb-4a48-92b1-0465d7581b3d,727,unstated,2027,19800,$,year,AUDIENCE_UNSTATED_ON_LINE
+094024C,Queensland University of Technology,46af6311-21fb-4a48-92b1-0465d7581b3d,729,unstated,2026,2400,$,year,AUDIENCE_UNSTATED_ON_LINE
+094024C,Queensland University of Technology,46af6311-21fb-4a48-92b1-0465d7581b3d,731,unstated,2026,18900,$,year,AUDIENCE_UNSTATED_ON_LINE
+094179F,Torrens University Australia; Torrens University Language Ce,7f8bff3e-0ec2-43db-9ec4-580e2305d9d0,169,unstated,,90000,$,,AUDIENCE_UNSTATED_ON_LINE
+094179F,Torrens University Australia; Torrens University Language Ce,7f8bff3e-0ec2-43db-9ec4-580e2305d9d0,171,unstated,,77500,$,,AUDIENCE_UNSTATED_ON_LINE
+094179F,Torrens University Australia; Torrens University Language Ce,7f8bff3e-0ec2-43db-9ec4-580e2305d9d0,173,unstated,,66860,$,,AUDIENCE_UNSTATED_ON_LINE
+094179F,Torrens University Australia; Torrens University Language Ce,7f8bff3e-0ec2-43db-9ec4-580e2305d9d0,175,unstated,,65000,$,,AUDIENCE_UNSTATED_ON_LINE
+094179F,Torrens University Australia; Torrens University Language Ce,7f8bff3e-0ec2-43db-9ec4-580e2305d9d0,177,unstated,,100000,$,,AUDIENCE_UNSTATED_ON_LINE
+094179F,Torrens University Australia; Torrens University Language Ce,7f8bff3e-0ec2-43db-9ec4-580e2305d9d0,179,unstated,,107038,$,,AUDIENCE_UNSTATED_ON_LINE
+094179F,Torrens University Australia; Torrens University Language Ce,7f8bff3e-0ec2-43db-9ec4-580e2305d9d0,181,unstated,,135498,$,,AUDIENCE_UNSTATED_ON_LINE
+094179F,Torrens University Australia; Torrens University Language Ce,7f8bff3e-0ec2-43db-9ec4-580e2305d9d0,183,unstated,,115446,$,,AUDIENCE_UNSTATED_ON_LINE
+094179F,Torrens University Australia; Torrens University Language Ce,7f8bff3e-0ec2-43db-9ec4-580e2305d9d0,185,unstated,,116805,$,,AUDIENCE_UNSTATED_ON_LINE
+094179F,Torrens University Australia; Torrens University Language Ce,7f8bff3e-0ec2-43db-9ec4-580e2305d9d0,187,unstated,,77584,$,,AUDIENCE_UNSTATED_ON_LINE
+094179F,Torrens University Australia; Torrens University Language Ce,7f8bff3e-0ec2-43db-9ec4-580e2305d9d0,189,unstated,,95000,$,,AUDIENCE_UNSTATED_ON_LINE
+094179F,Torrens University Australia; Torrens University Language Ce,7f8bff3e-0ec2-43db-9ec4-580e2305d9d0,191,unstated,,94783,$,,AUDIENCE_UNSTATED_ON_LINE
+094179F,Torrens University Australia; Torrens University Language Ce,7f8bff3e-0ec2-43db-9ec4-580e2305d9d0,193,unstated,,99994,$,,AUDIENCE_UNSTATED_ON_LINE
+094179F,Torrens University Australia; Torrens University Language Ce,7f8bff3e-0ec2-43db-9ec4-580e2305d9d0,195,unstated,,92625,$,,AUDIENCE_UNSTATED_ON_LINE
+094179F,Torrens University Australia; Torrens University Language Ce,7f8bff3e-0ec2-43db-9ec4-580e2305d9d0,199,unstated,,20000,$,,AUDIENCE_UNSTATED_ON_LINE
+094179F,Torrens University Australia; Torrens University Language Ce,7f8bff3e-0ec2-43db-9ec4-580e2305d9d0,201,unstated,,25000,$,,AUDIENCE_UNSTATED_ON_LINE
+094179F,Torrens University Australia; Torrens University Language Ce,7f8bff3e-0ec2-43db-9ec4-580e2305d9d0,202,unstated,,29330,$,,AUDIENCE_UNSTATED_ON_LINE
+094179F,Torrens University Australia; Torrens University Language Ce,7f8bff3e-0ec2-43db-9ec4-580e2305d9d0,203,unstated,,28100,$,,AUDIENCE_UNSTATED_ON_LINE
+094331C,Moore College,55d6707a-1dfa-4cc9-9081-07a5a85aff4c,404,unstated,,13350,$,,AUDIENCE_UNSTATED_ON_LINE
+094331C,Moore College,55d6707a-1dfa-4cc9-9081-07a5a85aff4c,412,unstated,,5340,$,,AUDIENCE_UNSTATED_ON_LINE
+094331C,Moore College,55d6707a-1dfa-4cc9-9081-07a5a85aff4c,420,unstated,,8010,$,,AUDIENCE_UNSTATED_ON_LINE
+094331C,Moore College,55d6707a-1dfa-4cc9-9081-07a5a85aff4c,431,unstated,,14200,$,,AUDIENCE_UNSTATED_ON_LINE
+094331C,Moore College,55d6707a-1dfa-4cc9-9081-07a5a85aff4c,439,unstated,,5680,$,,AUDIENCE_UNSTATED_ON_LINE
+094331C,Moore College,55d6707a-1dfa-4cc9-9081-07a5a85aff4c,447,unstated,,8520,$,,AUDIENCE_UNSTATED_ON_LINE
+094331C,Moore College,55d6707a-1dfa-4cc9-9081-07a5a85aff4c,460,unstated,2027,29800,$,,AUDIENCE_UNSTATED_ON_LINE
+094331C,Moore College,55d6707a-1dfa-4cc9-9081-07a5a85aff4c,461,unstated,2028,31290,$,,AUDIENCE_UNSTATED_ON_LINE
+094331C,Moore College,55d6707a-1dfa-4cc9-9081-07a5a85aff4c,462,unstated,2029,33170,$,,AUDIENCE_UNSTATED_ON_LINE
+094331C,Moore College,55d6707a-1dfa-4cc9-9081-07a5a85aff4c,463,unstated,2030,34900,$,,AUDIENCE_UNSTATED_ON_LINE
+094331C,Moore College,55d6707a-1dfa-4cc9-9081-07a5a85aff4c,469,unstated,2026,17200,AUD,,AUDIENCE_UNSTATED_ON_LINE
+094552A,University of Tasmania (UTas),8d5db54c-6014-4fd2-9d19-f20c14853ed5,,,,,,,NO_AMOUNT_LINE
+094590F,Murdoch University,97d5d46a-942b-499d-8f19-0860386744d6,367,unstated,,24720,$,,AUDIENCE_UNSTATED_ON_LINE
+094590F,Murdoch University,97d5d46a-942b-499d-8f19-0860386744d6,372,unstated,,44560,$,,AUDIENCE_UNSTATED_ON_LINE
+094590F,Murdoch University,97d5d46a-942b-499d-8f19-0860386744d6,377,unstated,,49440,$,,AUDIENCE_UNSTATED_ON_LINE
+094590F,Murdoch University,97d5d46a-942b-499d-8f19-0860386744d6,382,unstated,,89120,$,,AUDIENCE_UNSTATED_ON_LINE
+094590F,Murdoch University,97d5d46a-942b-499d-8f19-0860386744d6,480,unstated,,24720,$,,AUDIENCE_UNSTATED_ON_LINE
+094590F,Murdoch University,97d5d46a-942b-499d-8f19-0860386744d6,483,unstated,,44560,$,,AUDIENCE_UNSTATED_ON_LINE
+094590F,Murdoch University,97d5d46a-942b-499d-8f19-0860386744d6,486,unstated,,49440,$,,AUDIENCE_UNSTATED_ON_LINE
+094590F,Murdoch University,97d5d46a-942b-499d-8f19-0860386744d6,489,unstated,,89120,$,,AUDIENCE_UNSTATED_ON_LINE
+094617M,Murdoch University,7559cee0-a0ab-4d89-a081-3c162a0393ab,364,unstated,,24720,$,,AUDIENCE_UNSTATED_ON_LINE
+094617M,Murdoch University,7559cee0-a0ab-4d89-a081-3c162a0393ab,369,unstated,,44560,$,,AUDIENCE_UNSTATED_ON_LINE
+094617M,Murdoch University,7559cee0-a0ab-4d89-a081-3c162a0393ab,374,unstated,,24720,$,,AUDIENCE_UNSTATED_ON_LINE
+094617M,Murdoch University,7559cee0-a0ab-4d89-a081-3c162a0393ab,379,unstated,,44560,$,,AUDIENCE_UNSTATED_ON_LINE
+094617M,Murdoch University,7559cee0-a0ab-4d89-a081-3c162a0393ab,497,unstated,,24720,$,,AUDIENCE_UNSTATED_ON_LINE
+094617M,Murdoch University,7559cee0-a0ab-4d89-a081-3c162a0393ab,500,unstated,,44560,$,,AUDIENCE_UNSTATED_ON_LINE
+094617M,Murdoch University,7559cee0-a0ab-4d89-a081-3c162a0393ab,503,unstated,,24720,$,,AUDIENCE_UNSTATED_ON_LINE
+094617M,Murdoch University,7559cee0-a0ab-4d89-a081-3c162a0393ab,506,unstated,,44560,$,,AUDIENCE_UNSTATED_ON_LINE
+094748M,SAE University College,9fc041eb-b895-41ee-b591-caef3cba66de,488,unstated,,3149,$,,NO_CRICOS
+094748M,SAE University College,9fc041eb-b895-41ee-b591-caef3cba66de,489,unstated,,6298,$,,NO_CRICOS
+094748M,SAE University College,9fc041eb-b895-41ee-b591-caef3cba66de,492,unstated,,25192,AUD,,NO_CRICOS
+095357G,Torrens University Australia; Torrens University Language Ce,2b077a83-f953-4b69-afbc-0864d9c416bc,167,unstated,,74990,$,,AUDIENCE_UNSTATED_ON_LINE
+095357G,Torrens University Australia; Torrens University Language Ce,2b077a83-f953-4b69-afbc-0864d9c416bc,169,unstated,,75750,$,,AUDIENCE_UNSTATED_ON_LINE
+095357G,Torrens University Australia; Torrens University Language Ce,2b077a83-f953-4b69-afbc-0864d9c416bc,171,unstated,,100000,$,,AUDIENCE_UNSTATED_ON_LINE
+095357G,Torrens University Australia; Torrens University Language Ce,2b077a83-f953-4b69-afbc-0864d9c416bc,173,unstated,,95583,$,,AUDIENCE_UNSTATED_ON_LINE
+095357G,Torrens University Australia; Torrens University Language Ce,2b077a83-f953-4b69-afbc-0864d9c416bc,175,unstated,,95000,$,,AUDIENCE_UNSTATED_ON_LINE
+095357G,Torrens University Australia; Torrens University Language Ce,2b077a83-f953-4b69-afbc-0864d9c416bc,177,unstated,,122505,$,,AUDIENCE_UNSTATED_ON_LINE
+095357G,Torrens University Australia; Torrens University Language Ce,2b077a83-f953-4b69-afbc-0864d9c416bc,179,unstated,,107038,$,,AUDIENCE_UNSTATED_ON_LINE
+095357G,Torrens University Australia; Torrens University Language Ce,2b077a83-f953-4b69-afbc-0864d9c416bc,181,unstated,,102835,$,,AUDIENCE_UNSTATED_ON_LINE
+095357G,Torrens University Australia; Torrens University Language Ce,2b077a83-f953-4b69-afbc-0864d9c416bc,183,unstated,,98228,$,,AUDIENCE_UNSTATED_ON_LINE
+095357G,Torrens University Australia; Torrens University Language Ce,2b077a83-f953-4b69-afbc-0864d9c416bc,185,unstated,,118979,$,,AUDIENCE_UNSTATED_ON_LINE
+095357G,Torrens University Australia; Torrens University Language Ce,2b077a83-f953-4b69-afbc-0864d9c416bc,187,unstated,,120000,$,,AUDIENCE_UNSTATED_ON_LINE
+095357G,Torrens University Australia; Torrens University Language Ce,2b077a83-f953-4b69-afbc-0864d9c416bc,192,unstated,,25000,$,,AUDIENCE_UNSTATED_ON_LINE
+095357G,Torrens University Australia; Torrens University Language Ce,2b077a83-f953-4b69-afbc-0864d9c416bc,193,unstated,,29330,$,,AUDIENCE_UNSTATED_ON_LINE
+095357G,Torrens University Australia; Torrens University Language Ce,2b077a83-f953-4b69-afbc-0864d9c416bc,194,unstated,,28100,$,,AUDIENCE_UNSTATED_ON_LINE
+095410G,Queensland University of Technology,2ae6683c-1758-42ca-88f8-a8e4d9896b68,868,unstated,2027,36600,$,year,AUDIENCE_UNSTATED_ON_LINE
+095410G,Queensland University of Technology,2ae6683c-1758-42ca-88f8-a8e4d9896b68,870,unstated,2027,39100,$,year,AUDIENCE_UNSTATED_ON_LINE
+095410G,Queensland University of Technology,2ae6683c-1758-42ca-88f8-a8e4d9896b68,872,unstated,2026,35200,$,year,AUDIENCE_UNSTATED_ON_LINE
+095410G,Queensland University of Technology,2ae6683c-1758-42ca-88f8-a8e4d9896b68,874,unstated,2026,37600,$,year,AUDIENCE_UNSTATED_ON_LINE
+095863M,UNSW Sydney,f8425d50-dc13-4f85-b23a-13b1903a9caa,,,,,,,NO_PAGE_TEXT
+096592K,The University of Queensland,ce0a8d68-8b4b-4f89-b172-ae1f414cde12,,,,,,,NO_AMOUNT_LINE
+096697A,Monash University,76772531-3a56-42a1-8768-34115bcc23c6,,,,,,,NO_AMOUNT_LINE
+096866M,Monash University,73a864b1-9184-4c6d-87d6-b4e6ac77a201,,,,,,,NO_AMOUNT_LINE
+096885G,Murdoch University,9612bb9d-ab24-4139-8126-0235775619a3,2560,unstated,,14043,$,,AUDIENCE_UNSTATED_ON_LINE
+096885G,Murdoch University,9612bb9d-ab24-4139-8126-0235775619a3,2579,unstated,,41990,$,,AUDIENCE_UNSTATED_ON_LINE
+096885G,Murdoch University,9612bb9d-ab24-4139-8126-0235775619a3,2598,unstated,,56173,$,,AUDIENCE_UNSTATED_ON_LINE
+096885G,Murdoch University,9612bb9d-ab24-4139-8126-0235775619a3,2617,unstated,,167960,$,,AUDIENCE_UNSTATED_ON_LINE
+096885G,Murdoch University,9612bb9d-ab24-4139-8126-0235775619a3,3608,unstated,,14043,$,,AUDIENCE_UNSTATED_ON_LINE
+096885G,Murdoch University,9612bb9d-ab24-4139-8126-0235775619a3,3617,unstated,,41990,$,,AUDIENCE_UNSTATED_ON_LINE
+096885G,Murdoch University,9612bb9d-ab24-4139-8126-0235775619a3,3626,unstated,,56173,$,,AUDIENCE_UNSTATED_ON_LINE
+096885G,Murdoch University,9612bb9d-ab24-4139-8126-0235775619a3,3635,unstated,,167960,$,,AUDIENCE_UNSTATED_ON_LINE
+097107J,"Australian College of Applied Professions, ACAP University College",c60c7cde-a570-4972-93b4-f40fbdc86180,529,unstated,,2932,$,year,AUDIENCE_UNSTATED_ON_LINE
+097107J,"Australian College of Applied Professions, ACAP University College",c60c7cde-a570-4972-93b4-f40fbdc86180,540,unstated,,3829,$,year,AUDIENCE_UNSTATED_ON_LINE
+097880E,Federation University Australia,fe348c82-20c1-496d-947c-ffa1bae19d39,131,unstated,2027,18025,$,,NO_CRICOS
+097880E,Federation University Australia,fe348c82-20c1-496d-947c-ffa1bae19d39,134,unstated,2026,4738,$,year,NO_CRICOS
+097882C,Federation University Australia,e028a67c-f9af-4313-b77d-c524907378d4,142,unstated,2027,18025,$,,NO_CRICOS
+097882C,Federation University Australia,e028a67c-f9af-4313-b77d-c524907378d4,145,unstated,2026,4738,$,year,NO_CRICOS
+097883B,Federation University Australia,9fc00698-49ec-45c4-8d5b-44644f87d93c,133,unstated,2027,18025,$,,NO_CRICOS
+097883B,Federation University Australia,9fc00698-49ec-45c4-8d5b-44644f87d93c,136,unstated,2026,4738,$,year,NO_CRICOS
+098545A,Swinburne University of Technology,a9fccf16-61a7-4dfd-8721-61db0899702a,448,unstated,,27500,$,,NO_CRICOS
+098545A,Swinburne University of Technology,a9fccf16-61a7-4dfd-8721-61db0899702a,450,unstated,,55000,$,,NO_CRICOS
+098567F,Queensland University of Technology,231084ca-28ec-40cd-9d03-7a41a2b7da26,1447,unstated,2027,12768,$,credit_point,AUDIENCE_UNSTATED_ON_LINE
+098567F,Queensland University of Technology,231084ca-28ec-40cd-9d03-7a41a2b7da26,1449,unstated,2026,12240,$,credit_point,AUDIENCE_UNSTATED_ON_LINE
+098980D,RMIT University (RMIT),f9778536-cd01-4237-a3af-2b7e9fcfb143,438,unstated,,79680,AUD,,NO_CRICOS
+098980D,RMIT University (RMIT),f9778536-cd01-4237-a3af-2b7e9fcfb143,439,unstated,2027,80640,AUD,total,NO_CRICOS
+098980D,RMIT University (RMIT),f9778536-cd01-4237-a3af-2b7e9fcfb143,688,unstated,,16000,$,,NO_CRICOS
+098980D,RMIT University (RMIT),f9778536-cd01-4237-a3af-2b7e9fcfb143,883,unstated,,95000,$,,NO_CRICOS
+098980D,RMIT University (RMIT),f9778536-cd01-4237-a3af-2b7e9fcfb143,885,unstated,,103000,$,,NO_CRICOS
+098980D,RMIT University (RMIT),f9778536-cd01-4237-a3af-2b7e9fcfb143,887,unstated,,113000,$,,NO_CRICOS
+098980D,RMIT University (RMIT),f9778536-cd01-4237-a3af-2b7e9fcfb143,1047,unstated,2027,4908,AUD,,NO_CRICOS
+098980D,RMIT University (RMIT),f9778536-cd01-4237-a3af-2b7e9fcfb143,1050,unstated,2027,28800,AUD,year,NO_CRICOS
+098980D,RMIT University (RMIT),f9778536-cd01-4237-a3af-2b7e9fcfb143,1053,unstated,2027,43200,AUD,year,NO_CRICOS
+098980D,RMIT University (RMIT),f9778536-cd01-4237-a3af-2b7e9fcfb143,1078,unstated,,4908,$,credit_point,NO_CRICOS
+098980D,RMIT University (RMIT),f9778536-cd01-4237-a3af-2b7e9fcfb143,1079,unstated,,9880,$,credit_point,NO_CRICOS
+098980D,RMIT University (RMIT),f9778536-cd01-4237-a3af-2b7e9fcfb143,1080,unstated,,14046,$,credit_point,NO_CRICOS
+098980D,RMIT University (RMIT),f9778536-cd01-4237-a3af-2b7e9fcfb143,1081,unstated,,18025,$,credit_point,NO_CRICOS
+098980D,RMIT University (RMIT),f9778536-cd01-4237-a3af-2b7e9fcfb143,1113,unstated,,16000,$,,NO_CRICOS
+098980D,RMIT University (RMIT),f9778536-cd01-4237-a3af-2b7e9fcfb143,1126,unstated,2027,39360,AUD,year,NO_CRICOS
+098980D,RMIT University (RMIT),f9778536-cd01-4237-a3af-2b7e9fcfb143,1128,unstated,2026,80640,AUD,total,NO_CRICOS
+098980D,RMIT University (RMIT),f9778536-cd01-4237-a3af-2b7e9fcfb143,1130,unstated,2027,59040,AUD,year,NO_CRICOS
+098980D,RMIT University (RMIT),f9778536-cd01-4237-a3af-2b7e9fcfb143,1132,unstated,2026,79680,AUD,total,NO_CRICOS
+098981C,RMIT University (RMIT),aa7496d1-20a1-4a88-bdf1-f2766687afde,438,unstated,,79920,AUD,,NO_CRICOS
+098981C,RMIT University (RMIT),aa7496d1-20a1-4a88-bdf1-f2766687afde,439,unstated,2027,80640,AUD,total,NO_CRICOS
+098981C,RMIT University (RMIT),aa7496d1-20a1-4a88-bdf1-f2766687afde,936,unstated,2027,4908,AUD,,NO_CRICOS
+098981C,RMIT University (RMIT),aa7496d1-20a1-4a88-bdf1-f2766687afde,938,unstated,2027,28800,AUD,year,NO_CRICOS
+098981C,RMIT University (RMIT),aa7496d1-20a1-4a88-bdf1-f2766687afde,940,unstated,2027,39600,AUD,year,NO_CRICOS
+098981C,RMIT University (RMIT),aa7496d1-20a1-4a88-bdf1-f2766687afde,965,unstated,,4908,$,credit_point,NO_CRICOS
+098981C,RMIT University (RMIT),aa7496d1-20a1-4a88-bdf1-f2766687afde,966,unstated,,9880,$,credit_point,NO_CRICOS
+098981C,RMIT University (RMIT),aa7496d1-20a1-4a88-bdf1-f2766687afde,967,unstated,,14046,$,credit_point,NO_CRICOS
+098981C,RMIT University (RMIT),aa7496d1-20a1-4a88-bdf1-f2766687afde,968,unstated,,18025,$,credit_point,NO_CRICOS
+098981C,RMIT University (RMIT),aa7496d1-20a1-4a88-bdf1-f2766687afde,1003,unstated,2027,39360,AUD,first_year,NO_CRICOS
+099471F,Australian National University,62cb3101-e7a6-4413-9938-ee6a4ebaf13f,,,,,,,NO_AMOUNT_LINE
+099624E,"Australian College of Applied Professions, ACAP University College",635c98f2-0a00-4a61-9881-3e3c2f9e7b23,511,unstated,,3137,$,total,AUDIENCE_UNSTATED_ON_LINE
+099624E,"Australian College of Applied Professions, ACAP University College",635c98f2-0a00-4a61-9881-3e3c2f9e7b23,522,unstated,,3962,$,total,AUDIENCE_UNSTATED_ON_LINE
+102393G,UNSW Sydney,7b7ea149-d811-4bd3-90de-543147da52e8,1,international,,38016,AUD,first_year,YEAR_UNPRINTED
+102575A,University of Canberra,f7a0d351-67ba-4758-9d89-e2c2d37596ab,154,unstated,2027,28500,$,year,AUDIENCE_UNSTATED_ON_LINE
+102575A,University of Canberra,f7a0d351-67ba-4758-9d89-e2c2d37596ab,194,unstated,2027,37500,$,year,AUDIENCE_UNSTATED_ON_LINE
+102922J,"Australian College of Applied Professions, ACAP University College",c14170c0-4e80-4579-9409-a081f23ccc74,513,unstated,,6058,$,total,AUDIENCE_UNSTATED_ON_LINE
+102922J,"Australian College of Applied Professions, ACAP University College",c14170c0-4e80-4579-9409-a081f23ccc74,524,unstated,,7987,$,total,AUDIENCE_UNSTATED_ON_LINE
+103121A,Charles Darwin University,39d9e2bb-6b3b-47ae-bac5-374f0ccdfda8,,,,,,,NO_AMOUNT_LINE
+103445C,Murdoch University,d9a554c1-a254-4d40-9b81-31dedc05b80a,359,unstated,,4768,$,,AUDIENCE_UNSTATED_ON_LINE
+103445C,Murdoch University,d9a554c1-a254-4d40-9b81-31dedc05b80a,361,unstated,,4940,$,,AUDIENCE_UNSTATED_ON_LINE
+103445C,Murdoch University,d9a554c1-a254-4d40-9b81-31dedc05b80a,366,unstated,,4768,$,,AUDIENCE_UNSTATED_ON_LINE
+103445C,Murdoch University,d9a554c1-a254-4d40-9b81-31dedc05b80a,368,unstated,,4940,$,,AUDIENCE_UNSTATED_ON_LINE
+103445C,Murdoch University,d9a554c1-a254-4d40-9b81-31dedc05b80a,477,unstated,,4768,$,,AUDIENCE_UNSTATED_ON_LINE
+103445C,Murdoch University,d9a554c1-a254-4d40-9b81-31dedc05b80a,479,unstated,,4940,$,,AUDIENCE_UNSTATED_ON_LINE
+103445C,Murdoch University,d9a554c1-a254-4d40-9b81-31dedc05b80a,482,unstated,,4768,$,,AUDIENCE_UNSTATED_ON_LINE
+103445C,Murdoch University,d9a554c1-a254-4d40-9b81-31dedc05b80a,484,unstated,,4940,$,,AUDIENCE_UNSTATED_ON_LINE
+103451E,Murdoch University,980221e9-c35e-4857-824f-5a3f61b7ee1b,364,unstated,,15060,$,,AUDIENCE_UNSTATED_ON_LINE
+103451E,Murdoch University,980221e9-c35e-4857-824f-5a3f61b7ee1b,369,unstated,,19470,$,,AUDIENCE_UNSTATED_ON_LINE
+103451E,Murdoch University,980221e9-c35e-4857-824f-5a3f61b7ee1b,374,unstated,,15060,$,,AUDIENCE_UNSTATED_ON_LINE
+103451E,Murdoch University,980221e9-c35e-4857-824f-5a3f61b7ee1b,379,unstated,,19470,$,,AUDIENCE_UNSTATED_ON_LINE
+103451E,Murdoch University,980221e9-c35e-4857-824f-5a3f61b7ee1b,495,unstated,,15060,$,,AUDIENCE_UNSTATED_ON_LINE
+103451E,Murdoch University,980221e9-c35e-4857-824f-5a3f61b7ee1b,498,unstated,,19470,$,,AUDIENCE_UNSTATED_ON_LINE
+103451E,Murdoch University,980221e9-c35e-4857-824f-5a3f61b7ee1b,501,unstated,,15060,$,,AUDIENCE_UNSTATED_ON_LINE
+103451E,Murdoch University,980221e9-c35e-4857-824f-5a3f61b7ee1b,504,unstated,,19470,$,,AUDIENCE_UNSTATED_ON_LINE
+103524D,"Australian College of Applied Professions, ACAP University College",2dd4af4a-5241-46fe-ade1-491fa3f62216,508,unstated,,3810,$,year,AUDIENCE_UNSTATED_ON_LINE
+103524D,"Australian College of Applied Professions, ACAP University College",2dd4af4a-5241-46fe-ade1-491fa3f62216,517,unstated,,4974,$,year,AUDIENCE_UNSTATED_ON_LINE
+103525C,"Australian College of Applied Professions, ACAP University College",c44ec553-68e5-4087-8626-c57330832d8c,508,unstated,,3810,$,total,AUDIENCE_UNSTATED_ON_LINE
+103525C,"Australian College of Applied Professions, ACAP University College",c44ec553-68e5-4087-8626-c57330832d8c,517,unstated,,4974,$,total,AUDIENCE_UNSTATED_ON_LINE
+104631D,Southern Cross University,1a85496c-c6c8-46db-9cc2-f8c126a12e0d,223,unstated,,15810,$,first_year,AUDIENCE_UNSTATED_ON_LINE
+104631D,Southern Cross University,1a85496c-c6c8-46db-9cc2-f8c126a12e0d,265,unstated,,26000,$,first_year,AUDIENCE_UNSTATED_ON_LINE
+104631D,Southern Cross University,1a85496c-c6c8-46db-9cc2-f8c126a12e0d,317,unstated,,26000,$,term,AUDIENCE_UNSTATED_ON_LINE
+104631D,Southern Cross University,1a85496c-c6c8-46db-9cc2-f8c126a12e0d,318,unstated,,26000,$,term,AUDIENCE_UNSTATED_ON_LINE
+104631D,Southern Cross University,1a85496c-c6c8-46db-9cc2-f8c126a12e0d,319,unstated,,26000,$,term,AUDIENCE_UNSTATED_ON_LINE
+104631D,Southern Cross University,1a85496c-c6c8-46db-9cc2-f8c126a12e0d,320,unstated,,26000,$,term,AUDIENCE_UNSTATED_ON_LINE
+105068G,Victoria University (Sydney and Brisbane),ba859bca-8a76-47e9-8465-3342fb73155a,106,unstated,,4769,AUD,,AUDIENCE_UNSTATED_ON_LINE
+105068G,Victoria University (Sydney and Brisbane),ba859bca-8a76-47e9-8465-3342fb73155a,109,unstated,2027,4940,AUD,year,AUDIENCE_UNSTATED_ON_LINE
+105069F,Victoria University (Sydney and Brisbane),a92207ab-0b45-44cd-8029-f98128ab10eb,186,unstated,,9537,AUD,,AUDIENCE_UNSTATED_ON_LINE
+105069F,Victoria University (Sydney and Brisbane),a92207ab-0b45-44cd-8029-f98128ab10eb,189,unstated,2027,9880,AUD,year,AUDIENCE_UNSTATED_ON_LINE
+105482D,SAE University College,1a7cd03f-0ab2-47f3-9f09-f479f9f7042a,491,unstated,,3149,$,,NO_CRICOS
+105482D,SAE University College,1a7cd03f-0ab2-47f3-9f09-f479f9f7042a,492,unstated,,6298,$,,NO_CRICOS
+105482D,SAE University College,1a7cd03f-0ab2-47f3-9f09-f479f9f7042a,495,unstated,,25192,AUD,,NO_CRICOS
+105816J,Swinburne University of Technology,cc8654c1-c4d9-4bf4-9d25-bb5f9aa924df,471,unstated,,19910,$,,NO_CRICOS
+105816J,Swinburne University of Technology,cc8654c1-c4d9-4bf4-9d25-bb5f9aa924df,473,unstated,,13400,$,,NO_CRICOS
+105816J,Swinburne University of Technology,cc8654c1-c4d9-4bf4-9d25-bb5f9aa924df,498,unstated,,19984,$,,NO_CRICOS
+106416F,Victoria University (Sydney and Brisbane),72c66cd9-fc3e-4d78-b477-bbc6f227d7e0,169,unstated,,4769,AUD,,AUDIENCE_UNSTATED_ON_LINE
+106416F,Victoria University (Sydney and Brisbane),72c66cd9-fc3e-4d78-b477-bbc6f227d7e0,172,unstated,2027,4940,AUD,semester,AUDIENCE_UNSTATED_ON_LINE
+106822C,UNSW Sydney,2bff1d06-86da-4203-b130-bd5562d0a0d8,178,unstated,,83500,$,,AUDIENCE_UNSTATED_ON_LINE
+106822C,UNSW Sydney,2bff1d06-86da-4203-b130-bd5562d0a0d8,180,unstated,,83500,$,,AUDIENCE_UNSTATED_ON_LINE
+106822C,UNSW Sydney,2bff1d06-86da-4203-b130-bd5562d0a0d8,183,unstated,,87500,$,,AUDIENCE_UNSTATED_ON_LINE
+106822C,UNSW Sydney,2bff1d06-86da-4203-b130-bd5562d0a0d8,185,unstated,,88500,$,,AUDIENCE_UNSTATED_ON_LINE
+106822C,UNSW Sydney,2bff1d06-86da-4203-b130-bd5562d0a0d8,320,unstated,,83500,$,,AUDIENCE_UNSTATED_ON_LINE
+106822C,UNSW Sydney,2bff1d06-86da-4203-b130-bd5562d0a0d8,322,unstated,,83500,$,,AUDIENCE_UNSTATED_ON_LINE
+106822C,UNSW Sydney,2bff1d06-86da-4203-b130-bd5562d0a0d8,328,unstated,,87500,$,,AUDIENCE_UNSTATED_ON_LINE
+106822C,UNSW Sydney,2bff1d06-86da-4203-b130-bd5562d0a0d8,330,unstated,,88500,$,,AUDIENCE_UNSTATED_ON_LINE
+106822C,UNSW Sydney,2bff1d06-86da-4203-b130-bd5562d0a0d8,335,international,,1000,$,first_year,YEAR_UNPRINTED
+107954E,University of Tasmania (UTas),d7309aca-5561-4f04-a04a-76cafd0c9a84,562,unstated,,9536,$,,NO_CRICOS
+108291J,Charles Darwin University,891fa667-8123-4efd-b6f9-3b3df5d01996,,,,,,,NO_AMOUNT_LINE
+108318C,University of New England,54f6343a-fa39-4f94-91d1-107eb6ada2cc,608,international,,37152,$,,YEAR_UNPRINTED
+108318C,University of New England,54f6343a-fa39-4f94-91d1-107eb6ada2cc,609,unstated,,8015,$,,AUDIENCE_UNSTATED_ON_LINE
+108318C,University of New England,54f6343a-fa39-4f94-91d1-107eb6ada2cc,619,unstated,2027,6000,$,year,AUDIENCE_UNSTATED_ON_LINE
+108318C,University of New England,54f6343a-fa39-4f94-91d1-107eb6ada2cc,620,domestic,2027,3000,$,year,DOMESTIC_ON_LINE
+108318C,University of New England,54f6343a-fa39-4f94-91d1-107eb6ada2cc,621,unstated,2027,10000,$,year,AUDIENCE_UNSTATED_ON_LINE
+108318C,University of New England,54f6343a-fa39-4f94-91d1-107eb6ada2cc,622,unstated,2027,10000,$,year,AUDIENCE_UNSTATED_ON_LINE
+108318C,University of New England,54f6343a-fa39-4f94-91d1-107eb6ada2cc,623,domestic,2027,12500,$,year,DOMESTIC_ON_LINE
+108700H,University of the Sunshine Coast,ddf7fab0-a7bb-4d4f-a680-667e95a9d3b0,658,unstated,,7875,$,trimester,NOT_OWN_HOST
+108700H,University of the Sunshine Coast,ddf7fab0-a7bb-4d4f-a680-667e95a9d3b0,659,unstated,,10500,$,trimester,NOT_OWN_HOST
+108700H,University of the Sunshine Coast,ddf7fab0-a7bb-4d4f-a680-667e95a9d3b0,667,unstated,,15750,$,trimester,NOT_OWN_HOST
+108700H,University of the Sunshine Coast,ddf7fab0-a7bb-4d4f-a680-667e95a9d3b0,668,unstated,,21000,$,trimester,NOT_OWN_HOST
+108945J,Avondale University,0b5999eb-4f65-412a-886f-ec3a2710bf8a,,,,,,,NO_AMOUNT_LINE
+110811E,Swinburne University of Technology,174ed95f-5b55-4a4a-bac8-e1bfdfb4c50a,487,unstated,,9470,$,,NO_CRICOS
+110811E,Swinburne University of Technology,174ed95f-5b55-4a4a-bac8-e1bfdfb4c50a,489,unstated,,4810,$,,NO_CRICOS
+111082C,Southern Cross University,8a42b707-257e-4d80-a38a-cdc228a32a96,223,unstated,,15810,$,first_year,AUDIENCE_UNSTATED_ON_LINE
+111082C,Southern Cross University,8a42b707-257e-4d80-a38a-cdc228a32a96,265,unstated,,26000,$,first_year,AUDIENCE_UNSTATED_ON_LINE
+111082C,Southern Cross University,8a42b707-257e-4d80-a38a-cdc228a32a96,324,unstated,,26000,$,term,AUDIENCE_UNSTATED_ON_LINE
+111082C,Southern Cross University,8a42b707-257e-4d80-a38a-cdc228a32a96,325,unstated,,26000,$,term,AUDIENCE_UNSTATED_ON_LINE
+111082C,Southern Cross University,8a42b707-257e-4d80-a38a-cdc228a32a96,326,unstated,,26000,$,term,AUDIENCE_UNSTATED_ON_LINE
+111082C,Southern Cross University,8a42b707-257e-4d80-a38a-cdc228a32a96,327,unstated,,26000,$,term,AUDIENCE_UNSTATED_ON_LINE
+111164A,University of New England,ff9fea2c-7216-454d-9b9e-dba93e995a58,858,domestic,,30144,$,,DOMESTIC_ON_LINE
+111164A,University of New England,ff9fea2c-7216-454d-9b9e-dba93e995a58,859,international,,33216,$,,YEAR_UNPRINTED
+111164A,University of New England,ff9fea2c-7216-454d-9b9e-dba93e995a58,860,unstated,,15094,$,,AUDIENCE_UNSTATED_ON_LINE
+111164A,University of New England,ff9fea2c-7216-454d-9b9e-dba93e995a58,872,domestic,2027,3000,$,year,DOMESTIC_ON_LINE
+111164A,University of New England,ff9fea2c-7216-454d-9b9e-dba93e995a58,873,unstated,2027,10800,$,year,AUDIENCE_UNSTATED_ON_LINE
+111164A,University of New England,ff9fea2c-7216-454d-9b9e-dba93e995a58,874,unstated,2027,5400,$,year,AUDIENCE_UNSTATED_ON_LINE
+111164A,University of New England,ff9fea2c-7216-454d-9b9e-dba93e995a58,875,domestic,2027,5000,$,year,DOMESTIC_ON_LINE
+111164A,University of New England,ff9fea2c-7216-454d-9b9e-dba93e995a58,876,unstated,,15000,$,year,AUDIENCE_UNSTATED_ON_LINE
+111610F,Moore College,e8628eb5-f8e3-4973-bd2f-ce5d8a07028b,513,unstated,2026,26700,AUD,,AUDIENCE_UNSTATED_ON_LINE
+111610F,Moore College,e8628eb5-f8e3-4973-bd2f-ce5d8a07028b,530,unstated,2026,26699,AUD,,AUDIENCE_UNSTATED_ON_LINE
+111610F,Moore College,e8628eb5-f8e3-4973-bd2f-ce5d8a07028b,545,unstated,2026,26704,AUD,,AUDIENCE_UNSTATED_ON_LINE
+111610F,Moore College,e8628eb5-f8e3-4973-bd2f-ce5d8a07028b,556,unstated,2026,26700,AUD,,AUDIENCE_UNSTATED_ON_LINE
+111610F,Moore College,e8628eb5-f8e3-4973-bd2f-ce5d8a07028b,575,unstated,2026,28400,AUD,,AUDIENCE_UNSTATED_ON_LINE
+111610F,Moore College,e8628eb5-f8e3-4973-bd2f-ce5d8a07028b,594,unstated,2026,28400,AUD,,AUDIENCE_UNSTATED_ON_LINE
+111610F,Moore College,e8628eb5-f8e3-4973-bd2f-ce5d8a07028b,608,unstated,2026,28400,AUD,,AUDIENCE_UNSTATED_ON_LINE
+111610F,Moore College,e8628eb5-f8e3-4973-bd2f-ce5d8a07028b,619,unstated,2026,28400,AUD,,AUDIENCE_UNSTATED_ON_LINE
+111610F,Moore College,e8628eb5-f8e3-4973-bd2f-ce5d8a07028b,640,unstated,2027,29800,$,,AUDIENCE_UNSTATED_ON_LINE
+111610F,Moore College,e8628eb5-f8e3-4973-bd2f-ce5d8a07028b,641,unstated,2028,31290,$,,AUDIENCE_UNSTATED_ON_LINE
+111610F,Moore College,e8628eb5-f8e3-4973-bd2f-ce5d8a07028b,642,unstated,2029,33170,$,,AUDIENCE_UNSTATED_ON_LINE
+111610F,Moore College,e8628eb5-f8e3-4973-bd2f-ce5d8a07028b,643,unstated,2030,34900,$,,AUDIENCE_UNSTATED_ON_LINE
+111610F,Moore College,e8628eb5-f8e3-4973-bd2f-ce5d8a07028b,649,unstated,2026,17200,AUD,,AUDIENCE_UNSTATED_ON_LINE
+111788B,UQ College Limited,f2a8652f-843f-4ee3-8882-31a0a5980777,200,unstated,,1040,$,,AUDIENCE_UNSTATED_ON_LINE
+111788B,UQ College Limited,f2a8652f-843f-4ee3-8882-31a0a5980777,201,unstated,,1560,$,,AUDIENCE_UNSTATED_ON_LINE
+111788B,UQ College Limited,f2a8652f-843f-4ee3-8882-31a0a5980777,202,unstated,,2080,$,,AUDIENCE_UNSTATED_ON_LINE
+111788B,UQ College Limited,f2a8652f-843f-4ee3-8882-31a0a5980777,203,unstated,,2600,$,,AUDIENCE_UNSTATED_ON_LINE
+111788B,UQ College Limited,f2a8652f-843f-4ee3-8882-31a0a5980777,204,unstated,,5200,$,,AUDIENCE_UNSTATED_ON_LINE
+111788B,UQ College Limited,f2a8652f-843f-4ee3-8882-31a0a5980777,205,unstated,,7800,$,,AUDIENCE_UNSTATED_ON_LINE
+111788B,UQ College Limited,f2a8652f-843f-4ee3-8882-31a0a5980777,206,unstated,,10400,$,,AUDIENCE_UNSTATED_ON_LINE
+111788B,UQ College Limited,f2a8652f-843f-4ee3-8882-31a0a5980777,207,unstated,,13000,$,,AUDIENCE_UNSTATED_ON_LINE
+111788B,UQ College Limited,f2a8652f-843f-4ee3-8882-31a0a5980777,208,unstated,,15600,$,,AUDIENCE_UNSTATED_ON_LINE
+111788B,UQ College Limited,f2a8652f-843f-4ee3-8882-31a0a5980777,209,unstated,,18200,$,,AUDIENCE_UNSTATED_ON_LINE
+111788B,UQ College Limited,f2a8652f-843f-4ee3-8882-31a0a5980777,210,unstated,,20800,$,,AUDIENCE_UNSTATED_ON_LINE
+111788B,UQ College Limited,f2a8652f-843f-4ee3-8882-31a0a5980777,211,unstated,,23400,$,,AUDIENCE_UNSTATED_ON_LINE
+111789A,UQ College Limited,545e65bb-defb-449c-a9f7-3e9064675000,207,unstated,,6250,$,,AUDIENCE_UNSTATED_ON_LINE
+111789A,UQ College Limited,545e65bb-defb-449c-a9f7-3e9064675000,208,unstated,,9375,$,,AUDIENCE_UNSTATED_ON_LINE
+111789A,UQ College Limited,545e65bb-defb-449c-a9f7-3e9064675000,209,unstated,,12500,$,,AUDIENCE_UNSTATED_ON_LINE
+111789A,UQ College Limited,545e65bb-defb-449c-a9f7-3e9064675000,210,unstated,,15625,$,,AUDIENCE_UNSTATED_ON_LINE
+111789A,UQ College Limited,545e65bb-defb-449c-a9f7-3e9064675000,211,unstated,,18750,$,,AUDIENCE_UNSTATED_ON_LINE
+111789A,UQ College Limited,545e65bb-defb-449c-a9f7-3e9064675000,212,unstated,,2500,$,,AUDIENCE_UNSTATED_ON_LINE
+112221M,Avondale University,68664e54-8d7a-4d33-a2aa-e265b57074ae,,,,,,,NO_AMOUNT_LINE
+112399G,Charles Darwin University,bb64b5f0-119f-4c71-94bd-4e4dd10da37c,,,,,,,NO_AMOUNT_LINE
+113007J,Southern Cross University,aa4c1ec8-95f1-4c89-a1e9-887b43209ce4,223,unstated,,14446,$,first_year,AUDIENCE_UNSTATED_ON_LINE
+113007J,Southern Cross University,aa4c1ec8-95f1-4c89-a1e9-887b43209ce4,265,unstated,,26000,$,first_year,AUDIENCE_UNSTATED_ON_LINE
+113007J,Southern Cross University,aa4c1ec8-95f1-4c89-a1e9-887b43209ce4,315,unstated,,26000,$,term,AUDIENCE_UNSTATED_ON_LINE
+113010C,Southern Cross University,9a39e3c7-c5d1-4761-810a-6b4240e284e3,223,unstated,,4904,$,first_year,NO_CRICOS
+113753H,The University of Queensland,b4bdb1e7-4fba-49ad-88fd-4530279d29d7,,,,,,,NO_AMOUNT_LINE
+114473H,"Australian College of Applied Professions, ACAP University College",0b8db195-c3b3-436a-9145-5e5077b93e1c,514,unstated,,3218,$,total,AUDIENCE_UNSTATED_ON_LINE
+114473H,"Australian College of Applied Professions, ACAP University College",0b8db195-c3b3-436a-9145-5e5077b93e1c,525,unstated,,4325,$,total,AUDIENCE_UNSTATED_ON_LINE
+114474G,"Australian College of Applied Professions, ACAP University College",460a0838-d498-4382-a6d6-065ff88c0f4b,512,unstated,,3218,$,year,AUDIENCE_UNSTATED_ON_LINE
+114474G,"Australian College of Applied Professions, ACAP University College",460a0838-d498-4382-a6d6-065ff88c0f4b,523,unstated,,4325,$,year,AUDIENCE_UNSTATED_ON_LINE
+114987D,Southern Cross University,68acf592-b56c-4c5e-91c5-0245806383d8,223,unstated,,18024,$,first_year,NO_CRICOS
+115769F,Adelaide University,3cee0171-1672-492c-82b7-b7567ed33b48,,,,,,,NO_AMOUNT_LINE
+115796C,Adelaide University,8d1de4b2-4629-481e-a798-429a2d30688b,,,,,,,NO_AMOUNT_LINE
+115805G,Adelaide University,e03db6bd-660e-4f40-9897-1eadd03c583c,,,,,,,NO_AMOUNT_LINE
+116073H,University of New England,c7e318e4-db9e-4b32-b4f2-908db4305c72,312,international,,10128,$,,YEAR_UNPRINTED
+117263E,Adelaide University,00a50da5-356f-4dc9-8007-442125d2586b,549,unstated,2023,25000,AUD,year,NO_CRICOS
+117264D,Adelaide University,ebeac0bc-fb2e-407b-b416-62b99b2e3f01,252,unstated,,22550,$,year,AUDIENCE_UNSTATED_ON_LINE
+117264D,Adelaide University,ebeac0bc-fb2e-407b-b416-62b99b2e3f01,430,unstated,2023,25000,AUD,year,AUDIENCE_UNSTATED_ON_LINE
+117743M,Southern Cross University,d060b080-949b-4e6e-bc22-accc6876dbe1,223,unstated,,17006,$,first_year,NO_CRICOS
+117766D,Southern Cross University,1857427a-6c9d-499e-bc86-76d09d0cca28,223,unstated,,12482,$,first_year,AUDIENCE_UNSTATED_ON_LINE
+117766D,Southern Cross University,1857427a-6c9d-499e-bc86-76d09d0cca28,265,unstated,,26000,$,first_year,AUDIENCE_UNSTATED_ON_LINE
+117766D,Southern Cross University,1857427a-6c9d-499e-bc86-76d09d0cca28,320,unstated,,26000,$,term,AUDIENCE_UNSTATED_ON_LINE
+117766D,Southern Cross University,1857427a-6c9d-499e-bc86-76d09d0cca28,321,unstated,,26000,$,term,AUDIENCE_UNSTATED_ON_LINE
+117767C,Southern Cross University,45e49fbe-89a6-4b88-ad36-215130e829df,223,unstated,,12482,$,first_year,AUDIENCE_UNSTATED_ON_LINE
+117767C,Southern Cross University,45e49fbe-89a6-4b88-ad36-215130e829df,265,unstated,,26000,$,first_year,AUDIENCE_UNSTATED_ON_LINE
+117767C,Southern Cross University,45e49fbe-89a6-4b88-ad36-215130e829df,320,unstated,,26000,$,term,AUDIENCE_UNSTATED_ON_LINE
+117767C,Southern Cross University,45e49fbe-89a6-4b88-ad36-215130e829df,321,unstated,,26000,$,term,AUDIENCE_UNSTATED_ON_LINE
+118038F,SAE University College,d7e2df57-98d1-4284-897b-52546a258bfa,522,unstated,,2906,$,,AUDIENCE_UNSTATED_ON_LINE
+118038F,SAE University College,d7e2df57-98d1-4284-897b-52546a258bfa,525,unstated,,11624,AUD,,AUDIENCE_UNSTATED_ON_LINE
+118038F,SAE University College,d7e2df57-98d1-4284-897b-52546a258bfa,538,unstated,,3180,$,,AUDIENCE_UNSTATED_ON_LINE
+118038F,SAE University College,d7e2df57-98d1-4284-897b-52546a258bfa,541,unstated,,12720,AUD,,AUDIENCE_UNSTATED_ON_LINE
+118038F,SAE University College,d7e2df57-98d1-4284-897b-52546a258bfa,1235,unstated,,70000,$,,AUDIENCE_UNSTATED_ON_LINE
+118229K,"Australian College of Applied Professions, ACAP University College",dcc1e2ed-a8e4-4773-8f0f-9cb1caedc0d9,525,unstated,,3187.50,$,year,AUDIENCE_UNSTATED_ON_LINE
+118229K,"Australian College of Applied Professions, ACAP University College",dcc1e2ed-a8e4-4773-8f0f-9cb1caedc0d9,536,unstated,,3812.50,$,year,AUDIENCE_UNSTATED_ON_LINE
+118230F,"Australian College of Applied Professions, ACAP University College",be253e60-65a8-4891-afdf-017d3171dbe3,522,unstated,,3187.50,$,year,AUDIENCE_UNSTATED_ON_LINE
+118230F,"Australian College of Applied Professions, ACAP University College",be253e60-65a8-4891-afdf-017d3171dbe3,533,unstated,,3812.50,$,year,AUDIENCE_UNSTATED_ON_LINE
+118231E,"Australian College of Applied Professions, ACAP University College",d4bafe1d-a339-4bc7-a654-9f0c44d70cd3,520,unstated,,3187.50,$,total,AUDIENCE_UNSTATED_ON_LINE
+118231E,"Australian College of Applied Professions, ACAP University College",d4bafe1d-a339-4bc7-a654-9f0c44d70cd3,531,unstated,,3812.50,$,total,AUDIENCE_UNSTATED_ON_LINE
+119035A,RMIT University (RMIT),244aa4e9-e2d0-4957-930b-17dafdde1558,378,unstated,,20750,AUD,,AUDIENCE_UNSTATED_ON_LINE
+119035A,RMIT University (RMIT),244aa4e9-e2d0-4957-930b-17dafdde1558,379,unstated,2027,21379,AUD,total,AUDIENCE_UNSTATED_ON_LINE
+119035A,RMIT University (RMIT),244aa4e9-e2d0-4957-930b-17dafdde1558,792,unstated,,8250.00,$,total,AUDIENCE_UNSTATED_ON_LINE
+119035A,RMIT University (RMIT),244aa4e9-e2d0-4957-930b-17dafdde1558,795,unstated,,8443.00,$,year,AUDIENCE_UNSTATED_ON_LINE
+119035A,RMIT University (RMIT),244aa4e9-e2d0-4957-930b-17dafdde1558,813,unstated,,8500.00,$,total,AUDIENCE_UNSTATED_ON_LINE
+119035A,RMIT University (RMIT),244aa4e9-e2d0-4957-930b-17dafdde1558,816,unstated,,8693.00,$,year,AUDIENCE_UNSTATED_ON_LINE
+119035A,RMIT University (RMIT),244aa4e9-e2d0-4957-930b-17dafdde1558,838,unstated,2027,21000,AUD,total,AUDIENCE_UNSTATED_ON_LINE
+119271M,SAE University College,92457a0b-7849-4942-96c3-67d256bc9574,464,unstated,,3149,$,,NO_CRICOS
+119271M,SAE University College,92457a0b-7849-4942-96c3-67d256bc9574,467,unstated,,25192,AUD,,NO_CRICOS
+120940B,Federation University Australia,b6aa64c7-2e08-45f8-9281-781a5cd959f8,126,unstated,2027,18025,$,,NO_CRICOS
+120940B,Federation University Australia,b6aa64c7-2e08-45f8-9281-781a5cd959f8,129,unstated,2027,4908,$,year,NO_CRICOS
+120992A,RMIT University (RMIT),d7d37915-c1e9-49d6-b460-51bc81746cd1,1130,unstated,,125000,$,year,AUDIENCE_UNSTATED_ON_LINE
+120992A,RMIT University (RMIT),d7d37915-c1e9-49d6-b460-51bc81746cd1,1361,unstated,2027,4908,AUD,year,AUDIENCE_UNSTATED_ON_LINE
+120992A,RMIT University (RMIT),d7d37915-c1e9-49d6-b460-51bc81746cd1,1384,unstated,,4908,$,credit_point,AUDIENCE_UNSTATED_ON_LINE
+120992A,RMIT University (RMIT),d7d37915-c1e9-49d6-b460-51bc81746cd1,1385,unstated,,9880,$,credit_point,AUDIENCE_UNSTATED_ON_LINE
+120992A,RMIT University (RMIT),d7d37915-c1e9-49d6-b460-51bc81746cd1,1386,unstated,,14046,$,credit_point,AUDIENCE_UNSTATED_ON_LINE
+120992A,RMIT University (RMIT),d7d37915-c1e9-49d6-b460-51bc81746cd1,1387,unstated,,18025,$,credit_point,AUDIENCE_UNSTATED_ON_LINE
+120992A,RMIT University (RMIT),d7d37915-c1e9-49d6-b460-51bc81746cd1,1409,unstated,2027,48000,AUD,year,AUDIENCE_UNSTATED_ON_LINE
+120992A,RMIT University (RMIT),d7d37915-c1e9-49d6-b460-51bc81746cd1,1410,unstated,2027,149760,AUD,total,AUDIENCE_UNSTATED_ON_LINE
+121341F,"Australian College of Applied Professions, ACAP University College",207f5384-902e-48c6-b7be-ed514f9e5fa1,517,unstated,,2647,$,year,AUDIENCE_UNSTATED_ON_LINE
+121341F,"Australian College of Applied Professions, ACAP University College",207f5384-902e-48c6-b7be-ed514f9e5fa1,528,unstated,,3647,$,year,AUDIENCE_UNSTATED_ON_LINE
+121341F,"Australian College of Applied Professions, ACAP University College",207f5384-902e-48c6-b7be-ed514f9e5fa1,614,unstated,,1844,$,year,AUDIENCE_UNSTATED_ON_LINE
+121797G,Alphacrucis College,8f4ff010-8c6a-482c-b57c-904d0223845f,196,unstated,,3350,$,unit,AUDIENCE_UNSTATED_ON_LINE
