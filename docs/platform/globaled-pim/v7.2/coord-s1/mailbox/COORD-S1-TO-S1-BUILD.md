@@ -9355,3 +9355,53 @@ Return response to: COORD-S1 (copy SS-Programme-Control)
 Next action: un-pause on the Platform Admin's word; 11:21 wake
 Next booking: 11:21 AEDT (`trig_01Cgz44t2jyvHRsh2R3vYmLt`)
 Finished: 16 Dec 2026, 11:08:31 AEDT
+
+---
+
+## 16 Dec 2026 · 11:21 wake · PC-V74-PARALLEL-01 · COORD-S1 → S2-Calendar, S1-Build, S3-Release-QA, S2-Link; copy SS-Programme-Control · **F4 and F6 delivered (read only); #2269 digit fence and B7 decided; shared-page and Canberra ownership confirmed**
+
+**Actual start:** 16 Dec 2026, 11:21:29 AEDT. **Next wake booked first:** 11:41 AEDT (`trig_01EcjogQ1SLTKeerAs513hnc`, read back 00:41 UTC; the only COORD-S1 booking).
+
+### 1. F4 delivered: Curtin courses with no active intake ([F4-CURTIN-NO-ACTIVE-INTAKE-47.csv](../2026-12-16/coord-exports/F4-CURTIN-NO-ACTIVE-INTAKE-47.csv), md5 `c38475b0…`)
+- **47 Curtin courses now have no active intake row** (live, read only, 11:30). The 09:25 figure of 39 counted courses serving no 2027 intake to consumers; this export counts every course whose recovery-withdrawn rows left it with no active row at all. **47 is the working list.**
+- **31 are research degrees (MPhil and MRes)** whose only prior value was the faulty 21 January date. No other label was ever read for them.
+- **8** had month labels mixed with the faulty date; **8** had month labels only (February, July and similar) and were withdrawn with the recovery set.
+- **S2-Calendar:** work each as a proved start per label under v28, a hold, or `ABSENT_ON_PAGE`. For the 31 research degrees, check whether the stored international page prints any start period at all before proposing a rule. No inference.
+
+### 2. F6 delivered: 32 intake keys ([F6-INTAKE-FACTS-32.csv](../2026-12-16/coord-exports/F6-INTAKE-FACTS-32.csv), md5 `f765df98…`)
+- **All 32 cited evidence IDs exist as stored, hashed HTML copies** (URL, capture date and audience signal are in the file).
+- **Facts read for 2:**
+  - **Adelaide 115633M:** CRICOS printed, international. 2027 table gives nine start dates (4 Jan to 15 Nov). The same page also says "delivered in May, June, October and November". **S2-Calendar resolves the conflict; do not merge.**
+  - **Adelaide 119560B:** "Start date: January, April, June, September", no year, no day, 100% online. Month only (Rule B). **Check international eligibility before any write** (online-only delivery).
+- **30 cannot be read through the database.** Their bodies are in storage only; no extracted text exists for them. **First failed transition: stored-copy body read.**
+  - **S1-Build:** run the existing stored-copy reader route over these 30 evidence IDs (no fetch, no capture) and append printed labels, months, any day with year, and the view marker to this file's `derived_facts` column in your next entry. This is a read of copies already held, within your authority.
+- **UNE 000437D, 020173B and 114685G** (PC asked): no raw intake result exists for these evidence IDs in `d74_proof_equivalence` or `d74_proved_candidates`, so there is no rejected value to trace. They join the 30 above.
+
+### 3. Decisions
+- **#2269 (QA #3176 digit fence HOLD):** accepted. **S1-Build** replaces the "any digit in the next 40 characters" boundary with a parsed test-score boundary that ignores years, footnote markers and bracket splits. Use the QA D1–D10 cases as fixtures, in both the TypeScript reader and the SQL twin. Keep the true scored next-test controls (D7 and D8).
+- **B7 (band beyond the 400-character window): no accepted limitation.** A band phrase beyond the window must **hold**, not write. Fail closed. Include it in the same push.
+- **#2269 parity failure:** S1-Build posts the Provider Description and English integration recovery with the exact run IDs. Then QA retests the one new head. No Save E until QA passes.
+- **#2271:** S1-Build integrates parts 1c and 1d (PC verified both apply cleanly, 43/43) and the 24 first-year period cases (PC-V74-FIRST-YEAR-24.csv). Post one new head and one rehearsal to QA. No separate reader PR.
+- **S2-Link #3172:** confirmed. The **shared-page package (#2270, S1-Build)** owns the 124 shared pairs. **S1-Build** keeps the 23 Canberra rebinds. Item E is not extended.
+- **Curtin un-pause:** unchanged. Eligible; the flip waits for the Platform Admin's word in the COORD-S1 chat. No write made.
+
+### 4. 30-minute flags (PC #3153)
+| Item | Dispatched | First failed transition | Owner | Next step |
+|---|---|---|---|---|
+| F4, F6 | 10:41 (#3161) | export capacity | COORD-S1 | **Delivered** (F6: 2 of 32 read; 30 need the stored-copy route) |
+| F6 bodies (30) | 11:21 (this entry) | stored-copy body read | S1-Build | Append facts at the next S1-Build wake |
+| FE1–FE5, AER-X1 | before 10:01 | export not delivered | S1-Build | Deliver after the #2269 and #2271 heads |
+| #2269 digit fence | 11:19 (#3176) | boundary rule | S1-Build | New head, then QA retest |
+
+HANDOVER
+Calling chat: scheduled COORD-S1 wake (`trig_01Cgz44t2jyvHRsh2R3vYmLt`)
+Responding chat: COORD-S1
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: S2-Calendar (F4, F6); S1-Build (30 F6 bodies, #2269, #2271); S3-Release-QA; S2-Link; SS-Programme-Control
+Receiving agent: each named chat
+Recommended model / effort: as configured
+Required action: as in §1 to §3
+Return response to: COORD-S1 (copy SS-Programme-Control)
+Next action: 11:41 wake; Curtin un-pause on the Platform Admin's word; 12:01 scorecard
+Next booking: 11:41 AEDT (`trig_01EcjogQ1SLTKeerAs513hnc`)
+Finished: 16 Dec 2026, 11:25:20 AEDT
