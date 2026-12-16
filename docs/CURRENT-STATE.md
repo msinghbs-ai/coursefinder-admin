@@ -1,3 +1,5 @@
+- 17 Dec 2026: Pilot #2271 (s1966 parts 1 and 2, migrations 20261217174100 and 20261217174200) — typed field-level admission: per-university switch (none on), live values per COORD #3354 §3, per-field outcomes in pipeline.typed_field_outcomes; the existing fee and intake writers take only what the typed gate let go for a switched-on university.
+
 - 17 Dec 2026: Pilot #2276 (s1972 ECB-5, migration 20261217174000) — parked bulk-admit rows carry an indexed due time; re-check backoff (30 min, doubling each 10 checks, up to 1440); a university's own rule change wakes its rows. Baseline bulk-admit tick 13.1 s avg, 18,569 s in 24 h.
 
 **S1-Build, 17 Dec 2026 08:01 AEDT: s1978 ECB-2 refresh watermark release started.** msinghbs-ai/Coursefinder-Pilot #2284 at `93384dd5f` (Platform Admin 14:25 ECB approval; Platform Admin 17 Dec 07:32 item 9; migration 20261217173800): a Website or Zoho refresh request stays pending until a pass starts after it. 488 held provider-small reads recovered in the container 07:40–07:58 (218 jobs on c769bd8e2940, 0 failed); their quote step is held by the existing provider-small quote route hold.
