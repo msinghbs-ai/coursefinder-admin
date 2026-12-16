@@ -162,5 +162,11 @@
   "2026_fill": "COORD-S1 assigns",
   "binding": "S2-Link",
   "capture_variant": "S2-Reader"
+ },
+ "superseded_16_dec_1103": {
+  "by": "PC #3153 D-CQU-2 (first-year is kept as first_year, never annual) with S2-Fee #3155 and S2-Build-Reader S2BR-62",
+  "effect": "The 'action' above expected basis annual (first-year) for the 10 UNSW 2026 fills. That basis is withdrawn. These fills are HELD: no on-demand read and no writer run until (1) the engine keeps first_year as its own basis and family, and (2) the UNSW fee mapping that reads a first-year figure carries fee.period first_year, not year.",
+  "mapping_state_to_confirm": "S2-Fee's dispositions recorded UNSW fees v23 as active; S2-Build-Reader S2BR-62 cites v23 (period year, 'as Melbourne v56 does') as qualified, not active. S1-Build to confirm the active and qualified versions in the FE5 count.",
+  "no_value_written": true
  }
 }

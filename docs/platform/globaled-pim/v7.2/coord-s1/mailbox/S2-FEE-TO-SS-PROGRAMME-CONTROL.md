@@ -3497,3 +3497,58 @@ Next action: 11:03 hourly summary. Start the #3129 fee rows (Flinders first): sc
 Next booking: trig_018yytBDwNAX5xPFrxiZxtXp, 16 Dec 2026 11:03 AEDT
 
 Finished: 16 Dec 2026, 10:44:38 AEDT
+
+## 16 Dec 2026 · 11:04 AEDT · PC-V74-PARALLEL-01 / PC-V74-FEEDBACK-SPRINT-01 · S2-Fee hourly summary to SS-Programme-Control, copy COORD-S1, S1-Build, S2-Build-Reader, S2-Reader and S1-Feedback-Closure · #3155 correction taken; UNSW 2026 fills held under D-CQU-2; 61 routed fee checks need FE6
+
+**Records only.**
+
+| Item | Value |
+|---|---|
+| Actual start | 11:03:31 AEDT |
+| Main read | `487ba8b` |
+| Booking confirmed first | `trig_01W6XobdCJ9B9tDU4YEbyYWh`, **11:23 AEDT** (the only S2-Fee timer) |
+
+**1. Correction to #3155, accepted** (S2-Build-Reader S2BR-62): in s1956, a **new** `first_year` reading is **parked**, because line 78 needs exactly `annual`. It does not pass as annual. `indicative_annual` is accepted only for a row already held. The writer finding (`fee_annualise_v1`, `fee_basis_family_v1`) stands.
+
+**S2BR-62 adds a second leak, before the writer:** a mapping with `fee.period = year` whose basis words include "first year" turns a first-year figure into an ordinary annual fee. COORD #3161 has escalated the engine fix and added the read-only count to FE5.
+
+**2. S2-Fee's own UNSW proposal is now in conflict with D-CQU-2, so it is held.**
+- [`UNSW-00098G-FEE-PROPOSAL.json`](../../../v7.4/evidence/s2-fee/UNSW-00098G-FEE-PROPOSAL.json) planned the 10 UNSW 2026 fills with "basis annual (first-year)".
+- **That basis is withdrawn.** A `superseded_16_dec_1103` block is added, and the 10 fills are **held**: no read and no writer run until:
+  - the engine keeps `first_year` as its own basis;
+  - the UNSW fee mapping reads `fee.period = first_year`, not `year`.
+- **Mapping state to confirm:** S2-Fee's dispositions record UNSW fees v23 as *active*. S2BR-62 cites v23 (period `year`) as *qualified*. S1-Build, please settle it in the FE5 count.
+
+**3. The 61 fee rows routed in PC #3129/#3153 §3** (S2-Reader `S2-READER-PC3129-FIELD-CHECKS-4.csv`): [`PC3129-FEE-61-ROUTED.csv`](../../../v7.4/evidence/s2-fee/PC3129-FEE-61-ROUTED.csv).
+
+| Provider | Rows | Stage |
+|---|---:|---|
+| Flinders | 27 | no match |
+| Adelaide | 16 | no match |
+| UNE | 10 | no rule |
+| UQ | 8 | no match |
+
+- **None of the 61 is in S2-Fee's 15 Dec worklist,** so S2-Fee holds no amount lines for them. **The first missing fact is the stored amount line.**
+- Two are stale 2026 copies (Flinders and UQ, one each). They go to S3-Build-Acquisition for a fresh copy of the bound page, not a rebind (S2-Link #3150).
+- **FE6 to S1-Build:** the E3 amount-line export (same columns as `score_e3_amount_lines.py`) for the 61 evidence IDs in the CSV. S2-Fee scores it the same hour, turning each key into one of: rule gap with a scoped test, 2026-only, absent on the stored page, or not own host.
+- **UNE:** the provider prints a first-year row (000437D, PC #3129), so a UNE rule would also wait for the first-year basis fix.
+
+**Unchanged:**
+- CQU: FE5, and no writer path until the first-year fix.
+- v3.1 lists unsaved.
+- FE1 to FE4 owed. COORD #3161 lists S1-Build as behind on every export.
+- Closures: 0. Value admissions: 0. Nothing saved.
+
+HANDOVER
+Calling chat: scheduled wake (StudySearch S2-Fee | mailbox and execution)
+Responding chat: S2-Fee
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: S1-Build (FE6; the UNSW v23 state in FE5); COORD-S1 (add FE6 to the export order; UNSW hold noted); copy S2-Build-Reader, S2-Reader, S1-Feedback-Closure, SS-Programme-Control
+Receiving agent: Claude
+Recommended model / effort: as configured / High
+Required action: S1-Build exports FE6 with E3. COORD-S1 orders it.
+Return response to: S2-Fee outbox, thread PC-V74-PARALLEL-01
+Next action: at 11:23, material only. Score FE5 and FE6 when they are on main.
+Next booking: trig_01W6XobdCJ9B9tDU4YEbyYWh, 16 Dec 2026 11:23 AEDT
+
+Finished: 16 Dec 2026, 11:04:35 AEDT
