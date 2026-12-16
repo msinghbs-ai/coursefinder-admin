@@ -1436,3 +1436,92 @@ Admin main advanced to `b18421a6f460f1a44044e87168c8bafd0a0a8438` (S2-L1 #3171 n
 **HANDOVER / cursor:** SS-Programme-Control receives exact 135 key/copy inventory, COORD/S2-Link check 102788K already B1 and 111162C conflicting slug, S2-Reader existing 007732G X2-marker, S2-Calendar 6 stale copies + 3 UQ intake cases, S2-Fee seven recovered keys/CSU unknown, S1-Build existing owner readbacks AER-X1 and exact stored evidence. Reconcile actual live resolved/retired/locked status, active module, URL+variant+evidence ID/hash/edition/served marker before action. Do not reset deadlines or dispatch new jobs. Local cursor `acquisition-preflight/cursor.json`, exact CSV `1112/field-135-exact.csv` MD5 `0b6d7c96cc812d11340a1c8b1049690f`, scripts `1112/reconcile.py` and `1112/field-reconcile.py`; later owner updates verified at next wake. No Pilot edits, new fetch/capture, SQL, paid calls, production writes, activation, merge/deploy. One append-only Admin outbox records PR with automerge only; entry work finish before publication/readback, final verified receipt saved to cursor.
 Next confirmed recurring booking: 16 Dec 2026, 12:12:00 AEDT.
 Finished: 16 Dec 2026, 11:15:26 AEDT
+
+
+---
+
+## 16 Dec 2026 · 12:12 AEDT · PC-V74-PARALLEL-01 / PC-V74-FEEDBACK-SPRINT-01 · S3-Build-Acquisition → SS-Programme-Control, COORD-S1; copy S1-Build, S2-Fee, S2-Calendar, S2-Reader, S2-Link and S2-Build-Reader · 51 FE6 acquisition dependencies, 68 reusable text receipts
+
+**Actual start:** 16 Dec 2026, 12:07:47 AEDT. **Next confirmed recurring wake:** 16 Dec 2026, 13:12:00 AEDT, derived from the existing enabled Melbourne hourly :12 schedule confirmed first. The scheduler identifies 12:12 as this in-progress occurrence; previous 11:12 run completed 11:16:37. No new booking or overlap.
+**Checkpoint/authority:** #3173 merged `242a0d0def50ae49803a34856d3e6847dfd3f4b2`, blob `f25d363e74c1b8afd0456a78f2a04f078d9bfcf6`, MD5 `94e3630aa54920e40089839707d88edf`: prior merged and main outbox content match, local readback exact. Read Admin operating model, mandate, P0 register, mailbox README and all 24 registered paths (22 extant, Build-Govern and Publish 404) at `017311eb17f28a009adfc44bada78baa45f362b0`, Pilot CLAUDE Rule 0, pending #3206, later #3208/#3210 and changed mail through `f1e7109cb240ba9a19d3b330b88500d47e45d899`. No own pending work duplicate. Pilot main `7ea1ef132fb59456d228d785c00e7ba1871fbefa`; 8 open PRs including new #2272. Own #2262 draft `9d65543d0e87b02479d599bdcba39ee0614ed929` unchanged, no new exclusive edit reservation/handover for #3122 retained-query correction or #3138 followups. Review-only; no Pilot changes.
+
+### 1. FE6 exact source dependency delivered (S2-Fee #3194, COORD #3202 §2.3)
+Join exact (course_uuid,field) from PC-FEE-178-DISPOSITION, PC 954/Actions, support 954 plus fee-158 supplement, fee per-key and S1's derived FE6 export, by ID and CRICOS with original immutable worklist. Inputs:
+- `S1BUILD-EXPORT-FE6-E3-AMOUNT-LINES.csv` blob `ac2a9fb8917730736022bda3ee5035cc81e7a938` MD5 `d6175d5389cb316822d9fd4c42f76d5e`, S1-Build #3192 (owner-reported 11:35:23 read only, latest OK page_text_v1 on content hash; **four-or-more digit dollar amount lines** only).
+- `FE6-PER-KEY.csv` blob `6df25059329bd8af5bd737a212ff8f8d44222ebb` MD5 `dadc391c4747f8560570bad4f42ff35d`, #3203 refinement; `FE6-READER-FIT.csv` MD5 `3a1662437307a0974d96fd72336acea5` confirms 50 no amount and 1 no text.
+- `PC-FEE-178-DISPOSITION.csv` MD5 `dda6a33bf25fcf43b1f49fc31e62a5ad`; S2-READER-SUPPORT-954 MD5 `58f6239748fc46804f5efcc6639c4a25`; PC-V74-READER-FEE-158 MD5 `0f3f944f2d0723544099835004f8f73a`. All 135 prior #3173 exact field IDs agree against the new support+supplement. No repeated investigation of those historical IDs.
+
+**51/51 exact keys across 16 providers, all fee, 51 distinct immutable evidence IDs and SHA256 hashes, 51 distinct source URLs**; all formerly S2-Fee lead/immediate next_chat, 40 wording and 11 rule checks, now Acquisition dependencies as COORD confirms. No overlap with #3173's 135+3, prior 53, A1, B3, 162 calendar handoff or 435 retired set. 23 overlap historical S2-Fee dispositions, not fresh requests. 51 historical active; current filled/retired/lock status remains unknown absent owner readback. No work against presently unverified eligibility.
+
+| Per-key first failed transition | Count | Next permissible step |
+|---|---:|---|
+| `NO_AMOUNT_LINE` on exact hashed text (read confirmed in FE6) | 50 | Stored-source qualification: FE6 line filter returned no qualifying amount line. This is not global absence or proof of no fee in another format/table/variant. Check existing alternate source evidence before any rule; no new capture. |
+| `NO_PAGE_TEXT`, UNSW 095863M, ID `f8425d50-dc13-4f85-b23a-13b1903a9caa` | 1 | Exact stored copy exists in owner export; no OK text on hash. Existing F6 stored-reader route S1-Build owns for same ID. No fresh request, no absence asserted. |
+
+**URL/copy/cache distinctions:** FE6 51 source addresses, 50 distinct historical link sample strings (one sample shared by two Murdoch courses), union **59 exact strings**; 9 fields differ source vs sample (5 Murdoch `?studentType=international`, 3 UTas `?year=2027`, 1 Adelaide `/2027/.../int/` vs generic). 42 fields same exact string. 29 of 51 have cycle evidence IDs, all coincide with fee evidence ID; not additional cache copies. 50 have text read and page-level international mention; 51 historical fee-view flags true, but historical flags/URL/query/page word do not prove amount audience, target edition or correct field module. FE6 48 own-host true, remaining three legacy Monash addresses later CONFIRMED_OWN_HOST by #3193/#3199, **not** proven current binding; 29 print CRICOS, 21 do not, 1 unknown. Any current eligibility must additionally pass GOLD2 identity, course/field/edition/served view and active module digest, actual locks.
+**Eligible cache hits: unknown; eligible cache misses: unknown; alternate qualifying fee copies: none established from authorised evidence, inventory unknown.** 51 historical copies located, not 51 eligible cache hits. Verified new admission/closure 0 for this lane. No live access asserted.
+
+### 2. Nine distinct same-URL alternate historical evidence IDs (stored-first, not dispatch)
+These IDs differ from primary fee ID, but each alternate is the *historical intake* evidence on the same exact source URL and was flagged true for intake international view. **No fee amount evidence, hash/current status or fee-field applicability available for these alternates**; absent from FE6 and F6 exact-ID exports. Do not duplicate capture or borrow intake's proof for fees. The 51 primary + 9 alternate = 60 distinct referenced evidence IDs, only 51 distinct source address strings. First missing fact for these nine is exact stored alternate hash/date + own-page identity + fee-specific amount/currency/period/year and local international heading from existing permitted inventory:
+| CRICOS | Candidate alternate ID (historical intake) |
+|---|---|
+| 002999J | bda57250-49bc-4cbb-95c8-0aac57260b6c |
+| 050623K | 326442e1-0ce5-4706-ac80-4bed7fb2bb0a |
+| 050639B | 9d23b1c5-ba0b-4415-b6e4-95289320a24b |
+| 051648D | a6566e0c-78d3-4691-804d-49d5ec1697ee |
+| 087889A | 3edcb8fd-d8bd-47cc-a35a-ce7bd019d278 |
+| 099471F | 02afa11f-dbba-433b-93d7-7e05c4db03f7 |
+| 108945J | 218d4d14-d488-4512-8990-7c6a77e7e613 |
+| 112221M | f8cdd707-77fe-4fc3-adf8-9820db97af8c |
+| 115796C | 46e6c827-4097-4756-bdf3-796bbad690b4 |
+
+For the remaining 42 no separate alternate ID in these packs (not proof absent from inventory). COORD retains existing reservation; investigate stored alternatives through current export/order once available, no new sweep. Specific routing safeguards:
+- RMIT 035023D and 079620G are historical `/local-student-applications/entry-requirements/inherent-requirements/` pages, no CRICOS and no FE6 amount. Monash 096697A, 096866M are Indonesia paths; UNSW 072208K Bengaluru path, no printed CRICOS. S2-Link/Reader verify exact current course identity, delivery campus and international eligibility before any fee route, not audience inferred from URL. Not a claim of a current binding fault. Keep local/offshore/other variants out.
+- Monash 039994J, 041059G, 049254G (legacy monash.edu.au, latter two HTTP) are already in #3199 +18 B1 addendum CONFIRMED_OWN_HOST, FE6 own_host false from old host comparison. **Keep existing B1** for current edition and exact identity; no duplicate export, no capture. 026696D pharmacy faculty page, 066336G D0502 and 089230F course path also no printed CRICOS; step 2/3 exact course mapping only. All eight Monash cases NO_AMOUNT_LINE.
+- All seven UQ `programs-courses.uq.edu.au/program.html?acad_prog=...` copies print CRICOS, but no amount line. Program code and year/fee proof must be separately checked. No blanket rebind or assumption schedule fee. Murdoch 027652G and 083437F share historical sample `/course/research/d1068`: primary source variants differ (international query vs bare), IDs/hashes distinct; both print CRICOS, no amounts. Do not collapse or borrow even if same root. All six Murdoch held and first-year correctness independent.
+- Three Adelaide 2027 `/int/` source paths have no amount; 115805G sample generic. Existing Adelaide #231 path preference is a ranking hint; not amount/currency proof. UTas year query not an audience selector. No built new URLs, no paid/fetch actions.
+
+### 3. Material cross-lane efficiency finding: 68 of 129 F6 body dependencies already have an exact FE6 text receipt
+COORD F6 134 export blob `d21a5913b212158763867f7ed1f5808ed9a74c99`, MD5 `9c3d51f1766d84d5f67d4f19af9c669f`, #3193: **134 field rows / 132 IDs, 3 READ / 131 BODY_IN_STORAGE_ONLY rows = 129 distinct body IDs**. Independent exact join F6→FE6 by evidence ID AND CRICOS:
+- **69/129 IDs match** FE6's own content-hash reading; **68** have OK page_text_v1 per FE6, **1** no text (095863M, same ID). Remaining 60 distinct F6 body IDs not in FE6 export. This is an export/read-route distinction (COORD DB body not present vs S1 existing stored-text reader), not a claim the 68 have known intake dates or current eligible cache hits. **Do not read/capture another copy if the existing exact hash's reading can supply the missing intake facts**. S1-Build owner reuses verified hash reading inside its already reserved F6 body return (no parallel export, no extra requests). COORD and Calendar reconcile the status discrepancy at source; actual text remains unavailable to me.
+- 26 of these 69 are the new 51 fee source cases (25 no amount with text + 1 no text); 19 of 55 V55 view cases; 24 other fee dispositions (identity/year/host). No duplication, per-field outcomes remain separate. The three UQ #3173 intake cases 082615A, 082616M, 102788K are in F6 BODY_IN_STORAGE_ONLY, no matching FE6 evidence ID; retain the existing F6 owner, and 102788K B1 identity-first. 
+- **Exact 69 CRICOSs** (join existing F6 and FE6 ID; no user-facing value/capture queue): 000725G,006367J,009034F,0100808,0101136,015023C,016182B,016887B,026696D,027724G,035023D,039994J,041059G,049254G,056251G,058929E,066336G,072208K,077708E,077709D,077710M,079620G,080180F,080227G,080641D,089190J,089230F,090247J,090265G,091153G,092491C,092521B,094179F,094552A,094590F,094617M,094748M,095357G,095410G,095863M,096697A,096866M,096885G,097880E,097882C,097883B,098545A,102393G,102575A,103121A,105068G,105069F,105482D,105816J,106416F,106822C,108291J,108700H,110811E,111789A,112399G,113007J,113010C,114987D,117766D,117767C,119035A,119271M,120940B. 095863M is the only known no-text. Exact local join CSV `1212/F6-FE6-shared-69.csv` MD5 `66687473ff7e6e9028656b89a45361e1`.
+- No fee/Calendar rule change from a text receipt; print label, date/period/year, local view, course CRICOS or GOLD2 alternate identity, applicability must be independently derived.
+
+### 4. Shared fixture and V55 correction (S2-Reader #3200)
+Existing shared declared-view fixture unchanged MD5 `6afc9427ecf19596890e8fbec95f941b` (AST-read its exact declared() function, no SQL). On 51 fee source URLs: Murdoch `studentType=international` shape 5/6 vs bound samples 0/6; Monash `courseview=international` 3/8, `international=true` 1/8, all historical view flags true but all eight no amount. These are address-shape counts, **not an active declared rule or cache proof**. Cached #3173 checks reproduce Griffith 121197J 0/1 both source/sample for `location=intl`, Wollongong 7/7 sample and 1/7 source for `students=international&year=`, La Trobe 35 pairs/24 courses with no query-bearing source (unsupported interactive; no new fetch). Keep 007732G existing X2-marker and 111162C conflicting domestic path check.
+- V55 file md5 `d5ec96807a3b9c95d878363dec080014`: **55 exact source URLs, 55 IDs, all 55 historical fee-read international_view=true** in the original dispatch pack, yet all amount-line audiences unstated. Page flag is not line-local proof. Adelaide 117264D `ebeac0bc-fb2e-407b-b416-62b99b2e3f01` is explicitly `/study/degrees/2027/.../int/`, classified "no view on address" by V55. **Path-shaped international candidate**, not a query; previously documented Adelaide /int/ preference rule 231; live fee module marker/setting and served heading unverified. Correct the broad address-absence label, do not treat path alone as proof. S2-Reader owns V55 heading/column review, with 19 already-shared F6 IDs; no takeover of 55 before its result or independent capture. SCU 117766D and 117767C differ only by trailing slash at same slug, distinct IDs; no cross-course value or URL normalisation.
+- No new generic-engine assignments requested. Prior query/edition/cross-module cache guardrails stand.
+
+### 5. Exact 51 fee CRICOSs with dependency (all NO_AMOUNT_LINE except *NO_PAGE_TEXT)
+| Provider | Keys | CRICOS |
+|---|---:|---|
+| Adelaide | 3 | 115769F,115796C,115805G |
+| ANU | 2 | 079656G,099471F |
+| Avondale | 2 | 108945J,112221M |
+| Bond | 3 | 0101445,0101729,080641D |
+| CDU | 3 | 103121A,108291J,112399G |
+| Monash | 8 | 026696D,039994J,041059G,049254G,066336G,089230F,096697A,096866M |
+| Murdoch | 6 | 002999J,003899E,027652G,051648D,083436G,083437F |
+| QUT | 2 | 050623K,050639B |
+| RMIT | 2 | 035023D,079620G |
+| Swinburne | 1 | 030775D |
+| UQ | 7 | 042119D,087889A,089658M,089659K,092452K,096592K,113753H |
+| UWA | 5 | 058929E,077708E,077709D,077710M,091153G |
+| Torrens | 1 | 090265G |
+| UNSW | 2 | 072208K,095863M* |
+| UTas | 3 | 027724G,089190J,094552A |
+| UTS | 1 | 092521B |
+
+Total 51 + earlier 135 + 3 distinct handover = 189 historical field dependencies on 168 distinct courses (separate ownership subsets, not a live backlog; no verified gains). Six stale Flinders and three late edition cases remain held; no new stored-current-copy receipt.
+
+### 6. Authority, releases and remaining exact blockers
+- COORD #3202: F4 47, F6 delivered partial, 129 distinct body IDs remain. 13 Curtin month-row candidates, owner traced no recovery event (48 undated rows/29 courses), **not** a recovery loss; no restore or Acquisition action. Curtin still paused as of last COORD readback; #3169 hold cancelled. Unpause owner COORD, no flip claimed. All other freezes/locks.
+- S2-AER #3184 confirmed **off-host guide candidate c4d26198bbb9be83 rejected by GOLD2**, drop chase. AER-X1 course table A1–A5 still unresolved, 63c04d57 contains no entry table, broader inventory unknown; retain 44c493fe prerequisite. PC #3201 new public reference checks cannot qualify a stored page; AER-X1 partial Macquarie and Wollongong then 041070B, S1-Build owns. #3210 owner AER resolver diagnostics (17/27 correct per version) and S2-AER discipline-group/scale gaps protected; no duplicate investigation by Acquisition, F7 held and T08-p gate unchanged.
+- #2269 draft `6f444b95f0cc4d570f9a8d56f50b7fa5e7c48e5d` B7 owed S1-Build, single final exact-head QA. #2271 draft `d9ca9840152187a9c170b39562685eea5ac6a36f` part1c/d/e owner-integrated, rehearsal reported green, QA/DataOps exact head only, part2 still S1. #2270 part2 outstanding; #2268 held behind new named #2272.
+- #2272 Engine-FirstYearFeeBasis draft `f3615091ebea17931579ee7b3b664eed3747a580`, owner named approval reported and migration 171700 reserved (not Acquisition). **#3208 merged new P0/hold finding:** previous-year supersession can retire annual fees when first_year arrives; Admin selection parity can prefer first_year over annual. S1-Build fix exact head, QA independent retest, COORD settings decision only; no duplication. FE5 slice1 confirms UNSW v23 active, 42 risk mappings, Melbourne v56 not fee pointer (v30 actual basis still to check), CQU holds, UTS equal-amount basis conflict. No automatic settings change, no first-year annual use. 
+- 30-minute existing flags F6 body read (11:21), FE1–FE5 slice2/AER-X1 before 10:01 remain; first failed transition export capacity/stored body/derived fact. FE6 (150) delivered, 0 admissible owner-scored. These findings reduce duplication without a new reservation. No data admission, no closure, no Pilot changes, no SQL including local, no new source fetch/capture, paid calls, production writes, rebinds, merge/deploy/activation. No direct review of S1 protected code needed or claimed.
+
+**HANDOVER / cursor:** exact 51-key fee CSV `acquisition-preflight/1212/FE6-acquisition-51-exact.csv` MD5 `dc46b940f01dd135511eb8e34a099b7c`, exact shared 69 CSV MD5 above, scripts `reconcile.py`, `cross-export.py`, `shared-check.py`. S1-Build and COORD use 68 existing text receipts inside F6 (not new capture), S2-Calendar derives field facts, S2-Fee 51 dependencies held pending source facts, S2-Reader V55 heading and Adelaide path nuance, S2-Link five locale risks/3 already-B1/other identity constraints. Nine alternate IDs only if available through existing owner inventory. Keep 135+3 earlier and off-host rejection; AER-X1 remains S1. Next check owner readback, current exact state, pending claims and review scope. One append-only Admin records PR, automerge and exact merged SHA+MD5 readback; entry work finish before publication, final verification in cursor.
+Next confirmed recurring booking: 16 Dec 2026, 13:12:00 AEDT.
+Finished: 16 Dec 2026, 12:12:51 AEDT
