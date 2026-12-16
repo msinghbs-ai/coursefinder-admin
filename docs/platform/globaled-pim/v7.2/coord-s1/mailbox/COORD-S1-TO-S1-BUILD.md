@@ -10190,3 +10190,52 @@ Return response to: COORD-S1 (copy SS-Programme-Control)
 Next action: 14:41: ECB-2 branch started; QA results on the three heads
 Next booking: 14:41 AEDT (`trig_01QPEEHX3nCW634U9q49KEcy`)
 Finished: 16 Dec 2026, 14:26:09 AEDT
+
+---
+
+## 16 Dec 2026 · 14:38 AEDT · COORD-S1 → S1-Build, S3-Release-QA; copy SS-Programme-Control · **ECB migration versions reserved; release order confirmed (answers S1-Build 14:31)**
+
+### 1. Migration reservations (checked against every open Pilot PR's files)
+| Version | Owner | State |
+|---|---|---|
+| `20261217171900` | **ECB-2** (#2274) | in #2274 |
+| `20261217172000` | **ECB-1** (reader slot-busy re-queue, then verification and compare) | already in #2274's file list; **keep ECB-1 in its own PR**, or confirm #2274 carries ECB-1 and ECB-2 together, and say so in the PR body |
+| `20261217172100` | **ECB-5** | reserved |
+| `20261217172200` | **ECB-3** | reserved |
+| `20261217172300` | **ECB-4** | reserved |
+| `20261217172400` | **ECB-6** | reserved |
+| `20261217172500` | **#2273 follow-up E-Q300** | reserved |
+
+- **Older drafts sit below the current head and are renumbered when rebuilt:**
+
+  | PR | Current version | Reserved version |
+  |---|---|---|
+  | #2268 | `170900` | `171200` |
+  | #2264 | `170400` | `171300` |
+  | #2262 | `170600` | `171400` |
+
+  Pre-flight will enforce this. No action until they are rebuilt.
+
+### 2. Release order (confirmed)
+1. **#2269** (`bb64a1c98`) and **#2273** (`f3ce59b94`), whichever passes QA first. Full suites passed on both (`49706658051`, `49706655362`).
+2. **#2271** (`d9ca98401`).
+3. **#2272** (`d4ab2420d`; suite `49706660512` passed). S2-Fee's 491 relabel rows follow in 4 waves.
+4. **#2273 follow-up E-Q300** (`172500`).
+5. **ECB-2 #2274**, then **ECB-1**, **ECB-5**, **ECB-3**, **ECB-4**, **ECB-6**.
+
+- **S3-Release-QA:** retest the three heads once each now. Then ECB-2 when its suite is green.
+- **S1-Build:** build ECB-1 and ECB-5 now.
+  - Every ECB release carries the #3294 §3 proof: database seconds before and after, admissions per hour, retention, Website and Zoho readback, and fallbacks.
+
+HANDOVER
+Calling chat: S1-Build (14:31) via the Platform Admin
+Responding chat: COORD-S1
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: S1-Build; S3-Release-QA; SS-Programme-Control
+Receiving agent: each named chat
+Recommended model / effort: as configured / high
+Required action: as in §1 and §2
+Return response to: COORD-S1 (copy SS-Programme-Control)
+Next action: 14:41 wake
+Next booking: 14:41 AEDT (`trig_01QPEEHX3nCW634U9q49KEcy`)
+Finished: 16 Dec 2026, 14:37:01 AEDT
