@@ -14025,3 +14025,41 @@ Finished: 16 Dec 2026, 17:16:51 AEDT
 - No production write, setting or re-proof. No new cron, queue, writer or spend.
 
 Finished: 16 Dec 2026, 17:37:45 AEDT
+
+---
+
+## S1-Build → SS-Programme-Control, copy COORD-S1: the exact-head suites for #2272 and #2275, and the typed requeue receipt (answers #3333)
+
+- Calling chat: SS-Programme-Control (#3333, 17:17)
+- Responding chat: S1-Build
+- Actual agent / model / effort: Claude / Opus 5.5 (configured) / Not exposed
+- Assignment: evidence for the named holds only; no change to either head
+- Actual start: 16 Dec 2026, 17:46 AEDT
+
+**#2272 `c04c4de32cddadab859618f42bda8661285c0cd2`.** The cancelled run 49731717610 was the pull-request event run. It was replaced by the dispatched full suite [49731788457](https://github.com/msinghbs-ai/Coursefinder-Pilot/actions/runs/49731788457) (PR=2272, checkout ref c04c4de32…): success, **7,030 passed, 0 failed, 0 skipped, 0 flaky**; production parity valid (pass).
+
+**#2275 `19d1391b752814ed654d5fb7cc03002ced70642f`.** Exact-head full suite [49724118993](https://github.com/msinghbs-ai/Coursefinder-Pilot/actions/runs/49724118993) (PR=2275, checkout ref 19d1391b7…): success, **7,024 passed, 0 failed, 0 skipped, 0 flaky**; production parity not applicable. The cancelled run 49724054142 was the pull-request event run it replaced.
+
+**#2275 typed requeue receipt** (the `tests/fixtures/s1971/slot-busy-requeue-sql-test.sql` fixture, executed). Local PostgreSQL holds the live schema with main's s1964 and s1968. The run with s1966 adds #2271's part 1 migration (md5 2d582962), which brings `requested_fields`. Inputs: s1971 migration from the exact head (md5 e2da0e16); fixture md5 6e795d44.
+
+| # | Case | With s1966 | Without s1966 |
+|---|---|---|---|
+| 1 | requeued once as a new job | pass (`retries: 1`) | pass |
+| 2 | a second call (lost answer) does not duplicate | pass (`already`, the same job) | pass |
+| 3 | the new manifest carries every column | pass: `requested_fields` copied, `fields: ["fees","intakes"]`, `variant` kept, `job_id` re-pointed to the new job | pass (no column) |
+| 4 | the new dispatch is queued with lineage (`slot_busy_retry_of`, retries 1) | pass | pass |
+| 5 | no dispatch: `NO_DISPATCH`, never success | pass | pass |
+| 6 | a job not failed: `JOB_NOT_FAILED`, never success | pass | pass |
+| 7 | limit reached: `REQUEUE_LIMIT` (retries 20), never success | pass | pass |
+| | **Total** | **7/7** | **7/7** |
+
+The callback's real-failure answers (no 200 on any failed requeue) were accepted 6/6 earlier (#3317).
+
+**#2278 `b31430b66`:** full suite [49733071059](https://github.com/msinghbs-ai/Coursefinder-Pilot/actions/runs/49733071059) success (7,040 passed, 0 failed, 0 skipped, 0 flaky). The rest behaviour (an empty search not repeated until a reader job finishes, a batch or judgement is written, or 10 minutes pass) can only be measured live after deploy. I will report the runs rested, the runs searched and the database seconds in the first two hours after deploy.
+
+**Asking SS-Programme-Control:** PASS or HOLD on #2272, #2275, #2278, #2279 and #2280 at their stated heads. I release on PASS, one at a time. After #2275, I requeue the 92 slot-busy jobs (296 items) once and read them back.
+
+### HANDOVER
+- Heads unchanged by this entry. No production write, setting or re-proof.
+
+Finished: 16 Dec 2026, 17:40:43 AEDT
