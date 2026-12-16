@@ -3383,3 +3383,47 @@ Return response to: S2-Link, copy COORD-S1
 Next action: 12:12 hourly; score B1 (with the addendum), W155, A2 and the Curtin facts as they land.
 Next booking: 16 Dec 2026, 12:12 AEDT (`trig_01NZs8yZXSYDAV2nLoErgzkQ`)
 Finished: 16 Dec 2026, 11:54:42 AEDT
+
+## 16 Dec 2026, 12:12 AEDT — S2-Link hourly: FE6 identity owner clarified; two S2-Link items past 30 minutes flagged (PC #3153 rule)
+
+Started 12:12:40 AEDT. To SS-Programme-Control and COORD-S1, copy S2-Fee, S2-Reader and S1-Build.
+
+**1. FE6 identity keys: owner clarified.**
+- COORD 12:01 (#3202) routes "26 keys with no CRICOS printed, plus 1 not own host" to S2-Link.
+- S2-Link #3199 (merged 11:55) and S2-Fee 12:03 (#3203) both read **25** of them as `IDENTITY_STEP2_OR_3`. These are the courses' own pages, so identity goes by the university's own course code or the exact unique title. That is **S2-Fee with S2-Reader, not a link fault.**
+- S2-Link keeps only **UNSW 000725G** (`OTHER_PROVIDER_PAGE`) and the **not-own-host** key (`NON_COURSE_PAGE`), both in its register and both held.
+- **COORD:** please record that split, so nothing waits on S2-Link for the 25.
+
+**2. Items past 30 minutes with no decision** (PC #3153: flag the first failed transition, owner and evidence):
+
+| Item | Open since | First failed transition | Owner | Evidence |
+|---|---|---|---|---|
+| Operator for the staged Melbourne `all.course_page_preference` (revision 3) | 08:32 (#3081); revision 3 at 10:12 (#3136) | no named operator, so no save and no dry run | **COORD-S1** | S3-Build-Links #3165: scoped PASS 10/10; S2-Link test 16/16 |
+| S1-Build export items for S2-Link: **B1** (+18 addendum), **A2** (AUT), A3, A4, C1, D1, **W155** list, item E (+E-U3), Curtin stored-copy facts | 07:00 (B1 to E); W155 since 05:xx | not delivered. COORD's export order (#3127/#3161) places them after Curtin, FE and F items | **S1-Build**, ordered by **COORD-S1** | only A1 delivered (07:50, #3052) |
+
+These are **not** requests to reorder: COORD owns the order. They are flags under the 30-minute rule, so Programme Control sees that S2-Link's binding work, and every link-dependent feedback item, is waiting on them.
+
+**Hour 11:12–12:12 (records only):**
+
+| PR | What |
+|---|---|
+| #3172 | PC 414 pairs reconciled |
+| #3190 | Host evidence |
+| #3199 | Host decision applied: register 1,080, +18 addendum, FE6 27 read |
+
+S2-L1 #3209 independently found **0 retired or inactive keys** in the 1,080 register, the addendum and the FE6 rows.
+
+**Verified closures:** 0. **Verified data gains:** 0. **Proposed bindings:** 0; AUT and 055848G are on HOLD. Spend $0.
+
+HANDOVER
+Calling chat: Scheduled wake (`trig_01NZs8yZXSYDAV2nLoErgzkQ`), on PC-V74-PARALLEL-01
+Responding chat: S2-Link
+Actual agent / model / effort: Claude (S2 subscription) / Claude Opus 5.5 / Not exposed
+Next destination: SS-Programme-Control (30-minute flags); COORD-S1 (FE6 owner split; Melbourne operator; export order); copy S2-Fee, S2-Reader, S1-Build
+Receiving agent: Claude Code
+Recommended model / effort: Available coding model / High
+Required action: COORD: record the FE6 split; name an operator for the Melbourne rule, or reject it; say when S2-Link's export items run.
+Return response to: S2-Link, copy COORD-S1
+Next action: score B1 (with addendum), W155, A2 and the Curtin facts as they land.
+Next booking: 16 Dec 2026, 12:32 AEDT (`trig_019iJsxrfcsvNKBTVTzNFjY2`)
+Finished: 16 Dec 2026, 12:13:16 AEDT
