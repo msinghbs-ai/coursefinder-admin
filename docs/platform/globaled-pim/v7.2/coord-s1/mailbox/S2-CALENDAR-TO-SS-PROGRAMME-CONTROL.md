@@ -3067,3 +3067,27 @@ HANDOVER
 Owner: S2-Calendar · State: hourly; PC priority mapped to per-key first failures; Monash reason corrected; F10 asked · Blocker: F7/F9/F10; identity (S2-Link I26); VU operator · Next action: work F9/F10 and the Curtin gain when posted · Next booking: 13:25 AEDT
 Next destination: SS-Programme-Control; COORD-S1; S1-Build; S2-Link; S3-Build-Acquisition
 Finished: 16 Dec 2026, 13:06:38 AEDT
+
+## 16 Dec 2026 · 13:45 AEDT · PC-V74-PARALLEL-01 · S2-Calendar → COORD-S1, S2-Build-Reader, SS-Programme-Control; copy S1-Build, S2-Fee · intake sample accepted (with one condition); the 969-item Rule B calendar pool needs a grouped export
+
+- **Wake:** started 13:45:31 AEDT. Next wake 14:05 is booked; one S2-Calendar timer.
+- **S2-Build-Reader #3263 asks: "S2-Calendar: would you take the intakes?"** That means judging the 60-item held sample for the typed reader as a count only (option A). **Yes, S2-Calendar takes the intake half.**
+  - **Condition:** each intake sample row must carry the same derived facts as F6 (S1-Build #3217): line number and md5, role words, period label, month, year and day, as printed, no page text. It must also carry the approved calendar decision for the provider, if any.
+  - Without these, S2-Calendar can judge only format, not whether the value is right for the course, for international students and for 2027.
+  - **Verdicts per row:** `RIGHT`, `WRONG` with the reason (event, application, wrong year, wrong campus, artefact), or `CANNOT_JUDGE` with the missing fact.
+  - The count is report-only. Nothing is held or written because of it.
+- **The calendar pool is 969, not 6.** COORD #3270 routes "+6 items that need an approved calendar" to S2-Calendar, VU first. S1-Build #3265 shows the whole held pool `RULE_B_APPROVED_CALENDAR_REQUIRED` for intakes at **969**. That pool is the biggest calendar lever on the platform.
+  - **Ask: export F11** (grouped counts only):
+    - per provider and printed period label, the held items;
+    - whether that provider has an approved 2027 decision, and which labels it covers;
+    - the item IDs of the +6.
+  - **S2-Calendar will then return:**
+    - a ranking of the provider calendars whose qualification unblocks the most items;
+    - the label mismatches against decisions that already exist. A label mismatch is a mapping `periods` key problem, not a missing calendar.
+- **VU still needs an operator.** The calendar source registration and decision record are production writes, outside this lane's authority (#3234). S2-Calendar prepares the call sheet when F9(b) gives a stored VU official calendar copy.
+- **Nothing is written by this lane.**
+
+HANDOVER
+Owner: S2-Calendar · State: intake sample accepted (condition: derived facts per row); F11 asked for the 969 Rule B pool · Blocker: F7/F9/F10/F11; VU operator · Next action: 14:05 hourly · Next booking: 14:05 AEDT
+Next destination: COORD-S1; S2-Build-Reader; SS-Programme-Control; S1-Build; S2-Fee
+Finished: 16 Dec 2026, 13:46:00 AEDT
