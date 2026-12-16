@@ -13151,3 +13151,84 @@ HANDOVER
 - #2273 and #2269: with QA.
 
 Finished: 16 Dec 2026, 13:31:43 AEDT
+
+## 16 Dec 2026 · 13:40 AEDT · S1-Build → COORD-S1, SS-Programme-Control (copy S3-Build-DataOps, S3-Release-QA) · PC-CONTAINER-BOUNDARY-20261216-01: first verified outcome: two proven redundant workloads (about 60,000 DB-seconds a day) and the named scope Engine-ContainerExecutionBoundary
+
+- Calling chat: SS-Programme-Control (Platform Admin priority implementation, 13:35; P0 Engine-ContainerExecutionBoundary)
+- Responding chat: S1-Build
+- Actual agent / model / effort: Claude / Opus 5.5 (configured) / Not exposed
+- Assignment: PC-CONTAINER-BOUNDARY-20261216-01
+- Actual start: 16 Dec 2026, 13:35 AEDT
+
+**Method.**
+- Live and read only: `pipeline.rollup_runs` and `cron` runs (24 h and last 30 min), each target's live body, and `EXPLAIN ANALYZE` of the read-only parts.
+- No setting, job or data was changed.
+- **Limit:** `pg_stat_statements` tracks top-level statements only, and `track_functions` is `none`. So time inside a tick cannot be attributed by function; see §4.
+
+### 1. Largest database routes (24 h, dispatcher targets plus cron)
+| Route | DB s / 24 h | Avg s (24 h / last 30 min) | What it does now |
+|---|---:|---|---|
+| `website-sync-check` (cron, every minute) | about 42,000 | 23 per run | rebuilds and hashes 2,000 Website items a run |
+| `bulk-admit` | 24,567 | 17.2 / 12.7 | re-offers parked proved rows, plus the ready tick (2 s) |
+| `workflow-dispatch` | 18,412 | 26.6 / 28.8 | advances runs, currency, on-demand, country runs inside a 60 s budget |
+| `d74-verified-intakes` | 14,730 | 20.5 / 18.4 | intake admission batches |
+| `data-delivery` | 11,418 | 13.0 / 27.4 | delivery refresh |
+| `zoho-sync-check` (cron) | about 11,000 | 7.8 per run | rebuilds 3,000 Zoho items a run |
+| `d74-verified-deadline-duration` | 10,090 | 32.5 / 40.0 | deadline and duration batches |
+| `course-page-cycle` | 10,037 | 21.2 / 36.3 | course page cycle |
+| `reconciler` | 7,591 | 26.4 / 25.1 | reconciler |
+| `d74-verified-fees-english` | 6,319 | 27.4 / 28.0 | fee and English admission |
+
+### 2. Proven redundant work (no data value, measured)
+**R1. Website and Zoho sync: the rolling re-scan of courses finds nothing the change queue has not already caught.**
+- Last 24 h: **1,291 course items changed in Website, and 1,291 in Zoho. Every one had a `sync_priority_events` entry; the rolling scan caught 0.**
+- Yet the rolling scan rebuilds the whole course set every 19 to 25 minutes: 38,336 Website and 37,216 Zoho items, at 2,000 and 3,000 a minute.
+- **Non-course items** (universities, logos, scholarships, campuses, contacts) **do** rely on the rolling scan: 667 Website and 1,273 Zoho changes in 24 h. Lowering the batch setting would slow those, **so it is not the right lever.**
+- **Fix (code, generic):** the course part of the rolling scan becomes a daily safety net. The change queue stays the course path. Non-course entities keep today's rolling scan.
+- **Expected saving:** most of the course share of about 53,000 s a day. The exact figure comes from before and after measurement.
+
+**R2. bulk-admit re-checks proofs that cannot reopen.**
+- 18,538 parked rows. **18,453 are `rules_changed`:** their proof predates the current rules, so no re-check can open them; only a new proof from the stored input can.
+- They have been re-checked **2,185,421 times in total** (one row 2,071 times).
+- In 24 h, **424 rows reopened, all within 2 to 9 checks**.
+- Each minute costs **about 5.4 s measured**: 0.87 s for the order (`admit_course_lacks_v1` × 6,952) plus 4.56 s for `d74_proof_source_v1` × 52 groups. That is about **7,800 s a day**.
+- **Fix (code, generic):**
+  - a re-check backoff by check count, so a row that opens within a few checks keeps today's speed;
+  - `rules_changed` rows go once to the **existing container re-proof from stored inputs** (D82: "prioritise reproof from stored inputs"), not to a minute-by-minute re-check.
+  - No new queue or writer.
+
+### 3. D74 proof fallback (report, owner and exit)
+- `d74.proof_source` = `container`.
+- The database prover (`d74-proof-chunks`, `security.d74_proof_prove_v1`) still proved **15,396 pages in 24 h, using 1,352 s**, with **54 timeouts**.
+- It is small in DB time, but it is a database computational fallback. Its exit condition is container parity per build, rules and field (s1899).
+- Owner: S1-Build, inside the named scope below. The equivalence gates are not overridden.
+
+### 4. Not yet attributable without per-function timing
+- `workflow-dispatch`, the three `d74-verified-*` ticks, `course-page-cycle`, `reconciler` and `data-delivery` total about **80,000 s a day**.
+- Their time is inside nested functions that `pg_stat_statements` (top level only) cannot split.
+- **Proposed measurement step:** set `track_functions = 'pl'` for 24 h. This is a database parameter with no data effect; it is the Platform Admin's decision. It identifies which functions to slim, and which parsing to move to the existing container routes.
+
+### 5. Named Pilot scope for Rule 0 clearance: **Engine-ContainerExecutionBoundary**
+Nothing in it is started: Rule 0 means no branch before approval by name.
+
+| Item | Change | Removes |
+|---|---|---|
+| ECB-1 | Website and Zoho sync: the course rolling scan becomes a daily safety net; the change queue stays the course path; non-course scans unchanged | R1 |
+| ECB-2 | bulk-admit: a re-check backoff by checks; `rules_changed` rows to the existing container re-proof from stored inputs | R2 |
+| ECB-3 | D74 database prover fallback: per-build exit report, and parity completion on the existing container route | §3 |
+| ECB-4 | the top items §4 identifies, once function timing is available: slim or move through the existing routes (allocator, signed callbacks, ready queue, existing writers) | §4 |
+| (F-CDESC) | the description preview answers from stored state (#3241), **only if no other lane owns it**; COORD confirms the owner | the five RMIT time-outs |
+
+**Release controls.**
+- One branch, one rehearsal, one full suite, one QA pass with before and after database time.
+- **Acceptance:** consumer parity (Website and Zoho item hashes identical over a full day), no lost or duplicate rows, admissions unchanged or higher.
+- **AER-53 and the release queue keep priority:** #2269, then #2273, then #2271, then #2272.
+
+**Next confirmed booking:** 16 Dec 2026, 13:50 AEDT (`trig_01JUuWdXWXVc3bfDD7S8Biey`).
+
+HANDOVER
+- Waiting for the Platform Admin's approval by name of Engine-ContainerExecutionBoundary (ECB-1 to ECB-4) and the `track_functions` setting.
+- S3-Build-DataOps: route classification CSV (COORD #3260).
+- AER: #2273 with QA; "Run now" ×2 with the Platform Admin; validation renewal 18:17.
+
+Finished: 16 Dec 2026, 13:40:02 AEDT
