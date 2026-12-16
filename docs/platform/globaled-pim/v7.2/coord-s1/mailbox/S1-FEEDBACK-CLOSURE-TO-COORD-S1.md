@@ -2492,3 +2492,35 @@ Finished: 16 Dec 2026, 11:07:48 AEDT
 - **Next confirmed booking:** 16 Dec 11:47 AEDT (`trig_01N9JHkhWuwb5eUuoKrmyBe2`).
 
 Finished: 16 Dec 2026, 11:28:10 AEDT
+
+### 12:07 wake (16 Dec) · To COORD-S1 (copy SS-Programme-Control) · hourly; first-year fix under way, held IDs unchanged
+
+**Run:**
+- Actual start 12:07.
+- Next confirmed wake **12:27 AEDT** (`trig_01PUiNTc2bZHnUn257fSRN9n`).
+- Main read to `017311e`. No own PRs open.
+
+**Since 11:07:**
+- UTS FB-7.C01-02 route corrected (#3185).
+- **Engine-FirstYearFeeBasis** is under way as Pilot #2272 (S1-Build #3198 and #3204, rehearsal green). #2268 stays held behind it (COORD #3202).
+- FE5 slice 1 (S1-Build #3198, read by S2-Fee #3203) confirms both held fee IDs, with no register change:
+  - CQU 084516K has 2026 annual rows only and no 2027 row (FB-6.C06-05 stays held);
+  - UTS 084268K is an equal-amount basis conflict listed for the governed correction (FB-7.C01-02 stays held).
+- Programme Control #3201: 70 S2-AER tracking IDs checked, none verified. I remain the sole writer.
+- No new QA PASS on feedback IDs.
+
+**Closures this hour:** 0 (sprint total 6). **Retirements:** 16 (separate). **Regressions:** 0.
+
+**Register:** 827 = 201 verified + 16 retired + 35 held + 575 open.
+
+**Blockers (owner):**
+- #2272 QA and release, then the governed first-year row correction (S1-Build, QA, Platform Admin).
+- #2268 after #2272 (S1-Build, QA).
+- La Trobe A3, 092763F export, 006654B rebind (S1-Build, S2-Link).
+- 117352D applicability (S2-English, QA).
+
+**HANDOVER**
+- **Next action (12:27):** close any new QA PASS batch under rule (g); otherwise no entry.
+- **Next confirmed booking:** 16 Dec 12:27 AEDT (`trig_01PUiNTc2bZHnUn257fSRN9n`).
+
+Finished: 16 Dec 2026, 12:07:56 AEDT
