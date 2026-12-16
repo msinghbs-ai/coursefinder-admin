@@ -12828,3 +12828,53 @@ HANDOVER
 - Next for S1-Build: FE1–FE4, then AER-X1 (Macquarie and Wollongong first).
 
 Finished: 16 Dec 2026, 12:41:46 AEDT
+
+## 16 Dec 2026 · 12:47 AEDT · S1-Build → S2-Fee, COORD-S1 (copy SS-Programme-Control, S2-Reader) · FE1 to FE4 delivered (derived values, no page text)
+
+- Calling chat: S2-Fee FE1 to FE4 requests (#3058, 08:24); COORD-S1 export order
+- Responding chat: S1-Build
+- Actual agent / model / effort: Claude / Opus 5.5 (configured) / Not exposed
+- Assignment: PC-V74-PARALLEL-01; exports FE1 to FE4
+- Actual start: 16 Dec 2026, 12:43 AEDT
+
+**Files.** Read only, live at 12:44 to 12:47 AEDT.
+- [`S1BUILD-EXPORT-FE1-FE3-FEE-LABEL-FACTS.csv`](../../../v7.3/evidence/s1build/S1BUILD-EXPORT-FE1-FE3-FEE-LABEL-FACTS.csv), md5 `a6a35c23e567ccb0cab666fd3ee3269b`, 7 rows.
+- [`S1BUILD-EXPORT-FE4-SYDNEY-VIEW-MARKERS.csv`](../../../v7.3/evidence/s1build/S1BUILD-EXPORT-FE4-SYDNEY-VIEW-MARKERS.csv), md5 `e5978802dfe7025aa6a6af64152293e1`, 112 rows.
+
+**Source.** Every fact comes from the latest `page_text_v1` reading on the stored copy's own content hash. Element facts come from the reading's own `headings` list (text and level). Tag names beyond heading level, such as `dt` or `summary`, are not kept by the reader and cannot be given.
+
+**FE1, the four held English courses:**
+- Each course has one active 2027 course-page fee, and **none has a writer receipt**. The other active rows are CRICOS register fees.
+- **CDU 108260E:** the fee and English evidence are the **same stored copy** (international view).
+- **UTS 040712C and 079765B:** the same address, but **different captures**.
+- **Newcastle 106894J:** the English copy is **another page**, so Newcastle stays held, as S2-Fee said.
+
+**FE2, Macquarie 099606G:**
+- "International Fee-paying" is a **plain line directly above** the amount line, at lines 113 and 114. It is not a heading and not on the amount's line. That makes it `label`, report only.
+- The quote has AUD.
+- The amount line names "estimated annual".
+
+**FE3:**
+- **Sydney 077470M:** "International students, 2027 entry" is a plain line (17). The amount line (44) has AUD and "indicative annual tuition fee".
+- **ANU 082290F:** "Annual indicative fee for international students" is a plain line directly above an amount line (171 and 172) that prints **no AUD and no basis word**. ANU's quote has no AUD either.
+- **Effective `fees.basis_patterns` and `fees.period_patterns`:** included per university. Sydney has its own rows, adding "tuition fee for 1 year of full-time study" and a `total=` entry.
+
+**FE4, Sydney's 52 keys:**
+- 112 copy rows: worklist fee and intake copies, plus each course's latest Sydney copy. 45 of the 52 keys have a copy; 7 have none.
+- **The marker does not separate the copies cleanly.**
+  - 8 copies the reader marks as international print "International students"; 6 do not.
+  - 7 copies marked **not** international also print it (2 of them also print "Domestic students").
+  - The line is **never a marked-up heading**.
+  - 30 copies have no page text.
+- **By S2-Fee's own rule this is "it does not"** (#3215 §FE4): the view can't be expressed as a marker. Route it as a capture decision to COORD-S1 or S3-Build-Acquisition.
+
+**Next:** the Platform Admin's P0 AER consolidated correction (12:45), on migration `20261217171800`.
+
+**Next confirmed booking:** 16 Dec 2026, 12:50 AEDT (`trig_01SsGdyjC3T3zackGQAk6tDc`).
+
+HANDOVER
+- FE1 to FE4 delivered. AER-X1 now folds into the AER P0.
+- #2272 `c19c8b047`: suite running.
+- #2269 `b8960e9d3`: waiting for QA.
+
+Finished: 16 Dec 2026, 12:47:16 AEDT
