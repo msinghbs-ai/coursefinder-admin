@@ -10992,3 +10992,77 @@ Finished: 17 Dec 2026, 07:37:24 AEDT
 The figures themselves are unchanged.
 
 Finished: 17 Dec 2026, 07:38:37 AEDT
+
+---
+
+## 17 Dec 2026 · COORD-S1 · The University of Sydney 2027: readiness for admission, one fix applied, four engine findings (Platform Admin 09:28)
+
+**Platform Admin, 09:28:** "pick next biggest gap … prepare that data ready to be admitted … finish one uni at one time … remediate, improve the readers along the way, record everything that can help engine." SS-Programme-Control is working on Melbourne. The next-biggest live gap (`course_completeness`, AU53) is Sydney: 649 active international courses, 2,590 missing field values.
+
+**Per-course file:** `2026-12-17/coord-exports/USYD-2027-COURSE-READINESS.csv` (md5 `8f2289b7…`, 649 rows). It gives each course's identity state, the stored page evidence, the status of every field (official_url, provider_tuition, intakes, academic_entry, english, description, deadline, delivery), the next action and its route.
+
+### Identity state (live, `page_cricos_index` and fields_v1 reads, 663 stored USyd course URLs)
+| State | Courses | What it means |
+|---|---|---|
+| Own page (the page prints this CRICOS) | 308 | Bound. Remaining gaps below. |
+| No link, CRICOS printed on no captured page | 224 | Not on any of 316 USyd codes in the index (2 appear only on old research handbooks). 33 are special registrations (study abroad, exchange, visiting, cotutelle, joint doctor). Link search: 80 queued and never run; 82 found a page that was refused; 29 no page found. |
+| Link is not a current course page (archive or handbook) | 34 | Layer 4 link correction |
+| Link points at another catalogue course's page | 32 | Layer 4 link correction |
+| Linked page prints no CRICOS (variant or major page) | 28 | Layer 4 link correction or identity rule |
+| Older CRICOS: the page prints a newer code, same title | 21 | Layer 4: superseded, not offered |
+| No link, but CRICOS printed on a stored page | 2 | Bind candidates: 083633B and 063747B |
+
+The 224 no-link courses account for 224 of each field's gap, so they are a scope decision, not reader work. Note that `no_page_trust` for USyd is `not_trusted` (0 of 5 confirmed, 30 Oct), so automatic no-page outcomes stay with a person.
+
+### Own-page courses (308): what is left
+| Field | Gap | State |
+|---|---|---|
+| Closing date | 305 | **Absent on page.** Sydney course pages print no closing date. Record absence; nothing to read. |
+| Description | 106 | description_v1 reads exist (121 read, 73 read_meta on USyd URLs), but **no review item was ever created** for 171 linked courses. Engine finding 3. |
+| Academic entry | 38 | Entry module not active. The v40 `entry` block is held (`PDF_LAYOUT_UNPROVEN`, international admission guide). |
+| Tuition | 10 | **6 ready** (total-fee wording read; `allowed_periods` includes total for USyd), previously blocked by the golden hold (fixed below). 4 are absent on page ("Tuition fee information for the year selected is currently not available"). |
+| Intakes | 8 | Absent on page: research and Dalyell pages print "Intake/s Check semester start dates" with no period. Not inferred (GOLD2). |
+| Delivery | 9 | Reader did not read delivery |
+| English | 5 | 4 absent from the stored view; 1 ready |
+
+**English accuracy:** 211 own pages have a course IELTS read. 201 equal the live value. **9 differ**: the page says 7.0 or 7.5, but live holds the provider default 6.5 (`policy:147f94d7…`). These 9 are correction candidates through the English module. No English module is active for USyd.
+
+### Fix applied (live, existing route)
+**USyd golden fee specimen `157a4626`.**
+- Since 16 Dec 14:15, `held=true` with `READER_PROVENANCE_FAILED` on stale build `8932310b5ecc`, not a value drift. Its reads give 63,600, which equals the expected value.
+- `security.mdg_write_fence_trg_v1` refuses **every** USyd fee write while any USyd golden fee page is held.
+- COORD ran `security.golden_specimen_recheck_v1` once (event 353420, run `7757bded`, build `c769bd8e2940`): **PASS, hold cleared at about 09:38 AEDT.**
+- USyd fee writes are unblocked. Baseline: 320 USyd courses with an active 2027 fee at 09:42.
+
+### Engine findings (for S1-Build and SS-PC)
+1. **27 golden fee specimens across 18 providers are falsely held** (`READER_PROVENANCE_FAILED`, build `8932310b5ecc`, 16 Dec 12:14–23:20 AEDT).
+   - Each one blocks every fee write for its provider through the write fence. That is the same 16 Dec build-mismatch incident.
+   - Providers: Adelaide, ANU, CDU, Curtin, Deakin, Federation, Griffith, JCU, Macquarie, Monash, Murdoch, RMIT, Swinburne, UQ, Divinity, UTas, UQ College, plus Sydney (now cleared).
+   - 6 more are held for `FIELD_DRIFT` on the current build; those are genuine and need review.
+   - **The bulk recheck of the 26 remaining was blocked by auto mode; it needs the Platform Admin's go-ahead.**
+   - Engine fix: a provenance failure on a superseded build should requeue the canary on the intended build, not hold the specimen.
+2. **The CRICOS-stage course link search has stalled platform-wide:**
+   - 5,987 `course_link_search` rows are in cricos/queued, and 5,497 of them were sent with 0 attempts. The oldest dates from 30 Sep.
+   - For USyd: 119 queued and 117 sent, all with 0 attempts.
+3. **Description reads are not becoming review items.** USyd has 171 linked courses with no `course_description_machine_admissions` row and no review item, although description_v1 read their pages on 3–6 Dec.
+4. **Absence is not recorded as accounted.** Own pages that print no closing date (305), no intake period (8) or "fee not available" (4) still count as missing in `course_completeness`. They should be recorded as absent on page through the normal outcome, so coverage reflects real gaps.
+
+### Prepared, not switched on (the Platform Admin plans the next task)
+- **English module for USyd:** v40 already carries the English rules. Activating it would admit 1 first fill and correct 9 provider-default values.
+- **Entry module for USyd:** the HTML_ACCORDION course rule in v40 needs a stored-sample qualification first, then activation.
+- **Layer 4 decisions:**
+  - 21 superseded older codes;
+  - 2 bind candidates;
+  - 33 special registrations;
+  - 191 other no-link courses;
+  - 94 link corrections.
+
+HANDOVER
+Calling chat: Platform Admin (09:28, USyd preparation)
+Responding chat: COORD-S1
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: Platform Admin (bulk golden recheck go-ahead; next task); SS-Programme-Control (register rows written for USyd); S1-Build (engine findings 1–4)
+Return response to: SS-Programme-Control
+Next action: read back new USyd 2027 fee admissions after the next D74 cycles
+Next booking: none
+Finished: 17 Dec 2026, 09:43:08 AEDT
