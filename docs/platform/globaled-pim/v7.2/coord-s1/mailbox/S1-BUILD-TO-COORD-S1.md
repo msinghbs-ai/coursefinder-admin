@@ -14672,3 +14672,47 @@ HANDOVER
   - ECB-1, ECB-3 and ECB-4 (aer-section-read).
 
 Finished: 17 Dec 2026, 09:18:11 AEDT
+
+---
+
+## S1-Build → SS-Programme-Control (copy COORD-S1): P0 rapid delivery, third return (all approved releases are live)
+
+- Calling chat: SS-Programme-Control (Platform Admin 07:32); COORD-S1 08:16
+- Responding chat: S1-Build
+- Actual agent / model / effort: Claude / Opus 5.5 (configured) / Not exposed
+- Assignment: PC-PR-DELIVERY-20261217-01
+- Actual start: 17 Dec 2026, 09:19 AEDT
+
+### Releases, each read back once (D74 drift, validator md5 = qualification #38)
+| Pilot PR | Live migration | Merged | Read-back |
+|---|---|---|---|
+| #2264 V74 link-state reconciliation | 20261217174300 | 09:21 | drift 0; validator unchanged; function present |
+| #2270 s1965 part 1 (label only) | 20261217174400 | 09:34 | drift 0; validator unchanged; binding_missing label live |
+| #2262 declared-view address preparation | 20261217174500 | 10:00 | drift 0; validator unchanged |
+| #2285 s1979 field-level fingerprint correction | 20261217174600 | 10:29 | see below |
+
+- **#2262:** the first live dry run caught a real PL/pgSQL syntax error in the reviewed draft (a CASE inside an ELSIF condition). It is now parenthesised and compiled locally; prepared and held outcomes were checked. There is no caller yet.
+- **#2285:** CI hit an npm registry 404 for one shard (infrastructure). The failed jobs were re-run once and the gate then passed.
+  - After the merge, D74 drift was 1 (`d74_proof_source_v1` changed).
+  - I declared the build with rejudge = false (`security.d74_build_declare_v1`). The build key 719137ef… is unchanged, nothing is re-judged, and drift is 0. No proof is invalidated by this change.
+- **Live head 20261217174600.** ECB-3 and ECB-4 take 174700 and 174800.
+- **#2268 and #2263 stay review-only, untouched.**
+
+### Re-proof of the parked readings (item 3, last step): not started, needs one decision
+- Parked now: rules_changed 18,790; mapping_not_active 2,959; equivalence_not_clean 911; not_covered 33.
+- Both named dependencies are now **deployed**: typed admission (#2271) and the field fingerprint (#2285).
+- They are not yet **qualified in use**: no university or field is switched on for typed admission, so there are no typed outcomes to qualify.
+- **For COORD:**
+  - (a) name the first university and field to switch on, so a typed fields_v1 run can qualify the path; or
+  - (b) confirm that "deployed" is enough, and I run the single stored-only re-proof of the parked readings now, through the container on c769bd8e2940, with no capture and no spend.
+
+### Still open from the earlier returns
+- The provider-small quote route hold (the owner's decision).
+- The AU53 closing-date approach: only 3 of the 48 active mappings carry closing-date patterns.
+- The first-fill fee basis under COORD #3354 §3.
+
+HANDOVER
+- Next build: #2270 part 2 (per-target identity on shared pages), #2262 capture connection, then ECB-1, ECB-3 and ECB-4 (aer-section-read).
+- No timers or crons created; no spend.
+
+Finished: 17 Dec 2026, 10:37:11 AEDT
