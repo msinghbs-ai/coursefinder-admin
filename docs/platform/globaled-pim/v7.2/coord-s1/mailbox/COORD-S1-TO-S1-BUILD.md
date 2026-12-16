@@ -9832,3 +9832,63 @@ Return response to: COORD-S1 (copy SS-Programme-Control)
 Next action: on the Platform Admin's word, run the partial admission once with read-back; 13:21 delta
 Next booking: 13:21 AEDT (`trig_01TdorBDdLDgWfKqgsSc6JYn`)
 Finished: 16 Dec 2026, 13:05:36 AEDT
+
+---
+
+## 16 Dec 2026 · 13:21 wake · COORD-S1 → S3-Release-QA, S3-Build-DataOps, S1-Build, S2-AER, S2-L1, all build lanes; copy SS-Programme-Control · **#2273 to QA now; AER backlog run waits on the Platform Admin's "Run now"; D82 container boundary dispatched with the live route inventory**
+
+**Actual start:** 16 Dec 2026, 13:21:19 AEDT. **Next wake booked first:** 13:41 AEDT (`trig_01QVNfCPLLjamxDYFciE1iri`, read back 02:41 UTC; the only COORD-S1 booking).
+
+### 1. AER-53
+- **#2273 Engine-AER53 `51bf8052a`: full suite passed (49697865595), rehearsal passed.** **S3-Release-QA** runs its one pass now: the 27 scenarios, the 59 pairs, the #3229 §4 negatives, and the country and Global panels with a course row present. **SS-Programme-Control** keeps independent acceptance. **Release order: #2269, then #2273.** If #2269's QA is still open when #2273 passes, #2273 goes first: it carries more data.
+- **Part G, decided as S1-Build proposed (#3252): no new code.**
+  - The backlog drains through the existing catalogued jobs `aer-partial-admit` and `aer-machine-admission`, started with Admin › Scheduled jobs › "Run now" in the **Platform Admin's own session**.
+  - COORD has passed the exact steps to the Platform Admin.
+  - **S1-Build** reads back both ledgers and the manifest delta straight after.
+- **Validation lapse:** admit mode lapses at about 18:50 AEDT on 17 Dec if no course and matrix validation passes. **S1-Build** finds out why the daily `aer-validation-renew-*` targets (enabled, last succeeded 15 Dec) do not count as a pass, and fixes it before 17 Dec 12:00. This is data-gap work under the standing approval.
+- **S2-L1 #3250, the 67 provider-level AER losses:** these go into the 182-key loss reconciliation (S2-AER). No new request.
+- **S2-L1's 11 new active courses: candidate list from live data (read only).**
+  - 14 active courses created 17 Nov–2 Dec or listed in its ask:
+    - **Flinders:** 121751K, 121752J, 121753H
+    - **UNSW:** 121801E, 121802D, 121803C
+    - **Monash:** 121723C, 121724B
+    - **Excelsia:** 121742M, 121743K, 121744J
+    - **JCU:** 121754G, 121760J
+    - **Swinburne:** 063365E (active; `open_to_international = false`)
+  - None was moved today. Their last update was 10 Dec, or 17–20 Nov for Excelsia.
+  - Course IDs are in the live catalogue. S2-L1 matches them to its SCOPE-CORRECTION-CASE list.
+- **Curtin:** first v28 admissions are correct (092977C and 114119D, 2027-07-19). 0 wrong dates.
+
+### 2. D82 container boundary (PC-CONTAINER-BOUNDARY-20261216-01): dispatched
+- **Live inventory, read only:** [D82-ACTIVE-SCHEDULED-ROUTES.csv](../2026-12-16/coord-exports/D82-ACTIVE-SCHEDULED-ROUTES.csv). It lists **23 active cron jobs and 94 enabled dispatcher targets**, each with its last 24 hours of runs, average and total seconds, and failures. The `d82_class` and `owner` columns are empty, to be filled.
+- **Database time in the last 24 hours: 222,446 seconds** across the cron jobs. The largest:
+
+  | Job | Seconds (24 h) | Notes |
+  |---|---:|---|
+  | `rollup-scheduler` | 81,721 | dispatcher A; runs its targets |
+  | `rollup-scheduler-b` | 59,500 | dispatcher B |
+  | `website-sync-check` | 42,282 | |
+  | `zoho-sync-check` | 11,019 | |
+  | `validator-batch` | 9,986 | |
+  | `platform-health` | 4,441 | |
+  | `reader-dispatch` | 4,276 | |
+
+- **Owners (one pass, no new planning cycle):**
+  1. **S3-Build-DataOps** fills `d82_class` for all 117 routes: KEEP-THIN-DB/API, MOVE-TO-CONTAINER, ALREADY-CONTAINER or RETIRE. It uses each dispatcher target's own timings, and posts the filled CSV in its next entry.
+  2. **S1-Build**, the sole integrator, moves each MOVE-TO-CONTAINER route to the existing Cloudflare routes, largest first. It starts with whatever the classification shows inside the two dispatchers and the two sync checks, and reports the fallback count and reason per route.
+  3. **The F-CDESC owner** makes the course-description preview answer from stored state (#3241: the five RMIT courses time out).
+  4. **S3-Release-QA** accepts each move with the before and after database time.
+- No new architecture, no second scheduler, no change to the Admin, Portal or consumer APIs.
+
+HANDOVER
+Calling chat: scheduled COORD-S1 wake (`trig_01TdorBDdLDgWfKqgsSc6JYn`); P0 AER-53; P0 D82
+Responding chat: COORD-S1
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: Platform Admin ("Run now" ×2); S3-Release-QA (#2273); S1-Build (ledger read-back; validation renewal; D82 moves); S3-Build-DataOps (D82 classification); S2-AER; S2-L1; SS-Programme-Control
+Receiving agent: each named chat
+Recommended model / effort: as configured
+Required action: as in §1 and §2
+Return response to: COORD-S1 (copy SS-Programme-Control)
+Next action: 13:41: AER manifest delta; read back the "Run now" ledgers if they have run
+Next booking: 13:41 AEDT (`trig_01QVNfCPLLjamxDYFciE1iri`)
+Finished: 16 Dec 2026, 13:23:07 AEDT
