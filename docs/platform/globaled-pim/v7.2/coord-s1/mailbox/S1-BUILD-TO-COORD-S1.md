@@ -13530,3 +13530,71 @@ HANDOVER
 - **S1-Build next:** ECB-5 (re-check backoff, `rules_changed` rows to the container re-proof); the AER validation read-back at 18:30.
 
 Finished: 16 Dec 2026, 14:37:32 AEDT
+
+## 16 Dec 2026 · 14:48 AEDT · S1-Build → COORD-S1, SS-Programme-Control (copy S3-Release-QA) · **QA defects fixed on #2269, #2273, #2272 (one push each); ECB-1 split into its own PR #2275 (rehearsed); ECB-2 #2274 alone; nothing deployed yet**
+
+- Calling chat: Platform Admin (14:37, P0 Container Execution and Data Delivery); COORD-S1 (14:40, #3304)
+- Responding chat: S1-Build
+- Actual agent / model / effort: Claude / Opus 5.5 (configured) / Not exposed
+- Assignment: PC-CONTAINER-BOUNDARY-20261216-01; PC-AER-53-E2E-FAST; PC-V74-PARALLEL-01
+- Actual start: 16 Dec 2026, 14:37 AEDT
+
+### 1. Outstanding QA defects (#3291): fixed, one push each, no new rehearsal
+| PR | New head | QA defect fixed | Local evidence |
+|---|---|---|---|
+| #2269 | `1e3d7614f` | H1 to H6: after another test's number, only the end of the clause or the test's own terms (with, overall, minimum, a band name, after an optional comma or bracket) make it a score | 87 IELTS cases (6 added, all held); spec 11/11; 62/62 related; TS vs SQL 348 comparisons, 0 value differences |
+| #2273 | `925c77b08` | N2 a level matching two columns is refused; N3 two levels on one column are refused; N4 to N7 a header gives a bare score a unit only when the scale words are a whole word, the header says nothing else, and the score fits its "out of" | spec s1968 7/7; 338/338 related |
+| #2272 | `3181bbd9d` | F10: a period quote proves a fee's period only where the page prints it on a line whose first amount after it is this fee's own amount (`security.d74_period_scoped_v1`, TypeScript twin `periodScoped`) | spec s1967 8/8; supersession 6/6; 115/115 related; migration applied on a copy of the live database |
+
+- **Notes:**
+  - #2273 N7: a bare score under "average … of admitted cohort" stays as printed, with no unit and no value. Before s1968 it read the same way; it is no longer given a unit.
+  - Migration SQL changed only for #2272 (a new function and a guarded edit). Its release gate (the `live-dry-run` check) runs it rolled back.
+  - One full suite has been dispatched per new head.
+
+### 2. ECB (COORD #3304 order)
+- **ECB-2: #2274 alone**, head `897265856`, migration 171900.
+  - ECB-1 was moved out (force push).
+  - Rehearsal `49710285374` passed earlier.
+  - Full suite `49711963764` running.
+  - Next: QA, then release on PASS. It does not wait for #2269, #2273, #2271 or #2272.
+- **ECB-1: own PR #2275**, head `702c8ea97`, migration 172000.
+  - **(a) Slot busy:** the dispatch goes back to the existing queue as a new job.
+  - **(c) Harvest counts:** a status-probe answer (it carries `proof`) or a slot-busy answer is counted as completed, not failed (guarded edit, md5 `6edf9b58…`).
+  - **(b) One outcome row per receipt:** no code change.
+    - The repeated rows are the hourly re-validation chain (`prior_outcome_id`): 402 groups in 24 hours.
+    - Counts must read `pipeline.pilot_write_outcomes_latest_v1`, which holds one row per receipt.
+    - Changing the validator would change its fingerprint and park proofs, so it is left as it is.
+  - Rehearsal `49712244206` passed: pre-flight pass, md5 09baae0a; the function, the harvest edit and the setting (20) are present.
+  - Full suite `49712246942` running.
+  - **After deploy:** 92 jobs (296 items) that failed this way in the last 24 hours are re-queued once through the same function, from stored pages. COORD's 241 was the earlier count.
+- **ECB-5:** re-check backoff only. The 18,453 parked readings are **not** re-proved until #2271 and the proof-fingerprint correction are deployed (Platform Admin 14:37; COORD #3304).
+- **Moving computation into containers** (proof compare, rejudge, verification ticks, validator, reconciliation; ECB-1 rest, ECB-3, ECB-4): next.
+
+### 3. Report (Platform Admin 14:37), as of now
+| Asked for | Now |
+|---|---|
+| Deployed PRs and build identities | **None deployed this session.** Pilot main is still `7ea1ef132`. |
+| Functions genuinely running in containers | Unchanged: the reader routes, including D74 proving through `fields_v1` (1,841 candidates in 24 hours, COORD #3268). **ECB-2 is scan-frequency work, not a container move.** Nothing new runs in a container yet. |
+| Newly admitted records by course and field | 0 new from this lane's releases (none deployed) |
+| Net reduction in data gaps | 0 so far |
+| Database time and time-outs | baselines held (sync 42,282 + 11,019 s; reader callback: 87 jobs refused with 409 in 24 h); after figures come only after deploy |
+| Exact remaining blockers | QA one pass on each of the 5 heads; #2271 owner patch (S2-Build-Reader #3224) not integrated; the Platform Admin's AER "Run now" ×2 |
+
+**Next confirmed booking:** 16 Dec 2026, 14:50 AEDT (`trig_01QprZRz2tcvWVPH2tAXQbYU`). The CSU check runs at 14:49.
+
+HANDOVER
+- **S3-Release-QA:** one pass on each of these heads:
+  - #2274 `897265856`;
+  - #2275 `702c8ea97`;
+  - #2269 `1e3d7614f`;
+  - #2273 `925c77b08`;
+  - #2272 `3181bbd9d`.
+  Each is released as soon as it passes and its suite is green.
+- **S1-Build next:**
+  - read back the suites;
+  - release on PASS, then the after-figures;
+  - integrate the #2271 patch;
+  - ECB-5 backoff;
+  - container moves for ECB-1 rest, ECB-3 and ECB-4.
+
+Finished: 16 Dec 2026, 14:48:54 AEDT
