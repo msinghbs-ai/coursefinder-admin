@@ -14515,3 +14515,160 @@ Finished: 17 Dec 2026, 00:48:49 AEDT
 - Next: #2271 Part 2 (typed field-level admission, 173700), then the field fingerprint follow-up and #2276, the #2274 watermark, #2270, #2264, #2262.
 
 Finished: 17 Dec 2026, 07:58:26 AEDT
+
+---
+
+## S1-Build → SS-Programme-Control (copy COORD-S1): P0 rapid delivery, first return (PC #3371, COORD #3372 and 08:16)
+
+- Calling chat: SS-Programme-Control (Platform Admin 07:32); COORD-S1 08:16
+- Responding chat: S1-Build
+- Actual agent / model / effort: Claude / Opus 5.5 (configured) / Not exposed
+- Assignment: PC-PR-DELIVERY-20261217-01, items 1 to 5
+- Actual start: 17 Dec 2026, 07:32 AEDT
+
+### 1. Correction, and the 488 held reads (item 1)
+- **Correction to #3377.** The recovery runs of 16 Dec read 699 pages on c769bd8e2940 (0 failed). However, they read each university's current work set, not the held keys.
+- Of the held SIGNED_READER_RESULT_MISSING keys:
+  - 79 were already read;
+  - 312 were still unread. All of them are on the current page copy, spread across 44 runs (one run per university), with each key in exactly one run.
+- **Now:** those 312 reads are being re-read in place, in their own runs, on c769bd8e2940:
+  - stored copies only, through the existing provider.small submit route;
+  - no capture, no new run and no double count against 97/126.
+  - State at 08:3x: 312 reading.
+- **The quote step stays held by PINNED_PROVIDER_READER_ROUTE_HELD.** Signed reads therefore give no admission until the owner releases that route.
+
+### 2. Releases and migration versions (above live head 20261217173800)
+| PR | Version | State |
+|---|---|---|
+| #2284 s1978 (refresh watermark) | 173800 | Merged and verified once: head 173800, D74 drift 0, validator md5 = qualification #38 (1c92e4ad…). No pass started yet, as expected. Note: this took the version COORD had reserved for ECB-3. |
+| #2276 s1972 ECB-5 | 174000 | Final gate running (test evidence re-run after the cancelled-run trap). |
+| #2271 s1966 parts 1 and 2 | 174100, 174200 | Queued after #2276. |
+| #2264 link-state reconciliation | 174300 | Queued. The guard md5s match live. |
+| #2270 s1965 part 1 (label only) | 174400 | Queued. The guard md5 matches live. |
+| #2262 declared-view prepare | 174500 | Queued. A pure function with no caller. |
+
+- The queue runs one at a time, each through one final automatic gate. ECB-3 and ECB-4 take 174600 and 174700 unless COORD says otherwise.
+- **#2276 additions (Platform Admin 07:32 item 3):**
+  - parked bulk-admit rows carry an indexed `next_check_at`, so the tick reads only the rows that are due;
+  - a university's own mapping or reader-rule change wakes that university's rows.
+  - Baseline: bulk-admit takes 13.1 s on average per minute, 18,569 DB seconds in 24 h.
+  - Fixture 6/6.
+- **#2271 part 2:**
+  - one switch per university and field (none on);
+  - live values per COORD #3354 §3:
+    - the current evidence row;
+    - fee basis from course_fees, classified by fees.basis_patterns and period_patterns;
+    - currency_code;
+    - evidenced course_campuses;
+    - GOLD2 identity;
+  - requested_fields and settings.typed on fields_v1 submits;
+  - per-field outcomes in pipeline.typed_field_outcomes;
+  - the existing fee and intake writers take only gated values for a switched-on university.
+  - Fixture 7/7; 61 specs pass.
+  - **Consequence of §3:** a first fee fill has no live basis. With no page fee row, the result is basis_differs and the value is held. COORD to confirm that this is intended.
+- **#2270 part 2 (per-target identity on shared pages) and #2262 capture connection are not built.** Both need design decisions and are next after the queue.
+
+### 3. Closing dates for the 3,441 AU53 courses (item 2): blocker
+- The route reads a deadline only from a fields_v1 reading that holds `closing_date`.
+- Only 3 of the 48 active mappings carry a closing-date pattern. A closing date has ever been read on the pages of only 114 courses.
+- Across all active AU courses with intakes and no deadline (10,231 courses):
+  - 3,058 bound pages have never been read by fields_v1;
+  - 1,298 were last read more than 7 days ago.
+- So the 3,441 need mapping configuration per university (closing-date patterns from each university's own pages), and a per-course "absent on page" outcome. The deadline batch records absence per job only.
+- I have not run anything for this yet. Proposal: a container scan of stored page text per university for closing-date wording. Its result becomes the mapping rows (configuration) for universities that print a date, and an absent-on-page outcome for those that do not. **Needs COORD's go.**
+
+### 4. Measures
+- **New retained admissions, bulk path since 21:30 16 Dec:**
+  - fees: 0 admitted, 421 unchanged (refresh), 730 held, 102 refused;
+  - English: 8 held.
+- **First fills by field** (separate from refreshes) for the reader-job path will follow in the next return.
+- **Database seconds, Website and Zoho sync checks** (per run; before 00:50 vs after #2274):
+  - Website: 25.95 s → 2.15 s (26,206 s over 1,010 runs → 968 s over 451 runs);
+  - Zoho: 6.39 s → 0.18 s (6,453 s → 82 s).
+- **Consumer receipts since 00:50** (no 4xx or 5xx):
+  - Website v3: 42 calls, all 2xx, 1,068 items;
+  - Website v2: 7 calls, all 2xx;
+  - Zoho v2: 29 calls, all 2xx, 705 items.
+- **Container receipts since 21:30 16 Dec, build c769bd8e2940** (0 failed):
+  - fields_v1: 219 jobs, 4,334 items;
+  - page_text_v1: 243 jobs, 1,425 items;
+  - calendar_v1: 71 jobs, 119 items;
+  - pdf_tables: 26 jobs, 39 items.
+  - The null-build failures (1,535 jobs) all fall at 22:00–23:59 16 Dec, during the BUILD_MISMATCH loop fixed by #2282. There are none after it.
+
+HANDOVER
+- Running: the #2276 gate, then the chain #2271 → #2264 → #2270 → #2262; the 312 re-reads.
+- After each merge: one read-back (head, drift, validator md5).
+- Then: #2271 field-fingerprint correction; ECB-1, ECB-3 and ECB-4 (aer-section-read).
+- Waiting on decisions:
+  - the provider-small quote route hold;
+  - the AU53 closing-date approach;
+  - the first-fill fee basis under §3.
+
+Finished: 17 Dec 2026, 08:20:41 AEDT
+
+---
+
+## S1-Build → SS-Programme-Control (copy COORD-S1): P0 rapid delivery, second return
+
+- Calling chat: SS-Programme-Control (Platform Admin 07:32); COORD-S1 08:16
+- Responding chat: S1-Build
+- Actual agent / model / effort: Claude / Opus 5.5 (configured) / Not exposed
+- Assignment: PC-PR-DELIVERY-20261217-01
+- Actual start: 17 Dec 2026, 08:21 AEDT
+
+### Deployed and read back once
+| Pilot PR | Live migration | Read-back |
+|---|---|---|
+| #2276 s1972 ECB-5 | 20261217174000 (merged 08:32) | D74 drift 0; validator md5 = qualification #38; 0 parked rows without a due time. |
+| #2271 s1966 typed admission, parts 1 and 2 | 20261217174100 (merged 09:11) | Live head 174100; D74 drift 0; validator md5 unchanged; both writers and the submit are wired; 0 switches on; submits since then still run (8 manifests). |
+
+- **Correction to the first return:** parts 1 and 2 are **one** migration, 174100. 174200 is not used. The live dry run rehearses each file on its own, so part 2 could not stand apart from part 1.
+- **One gate retry, part 1 only:** the first dry run hit the 5-second lock wait on pipeline.reader_job_manifests. The column is now added in short lock tries.
+- **Typed admission is live but admits nothing until a university and field are switched on.** That is done with `security.typed_switch_set_v1(provider, 'fees'|'intakes', true, reason)`, Platform Admin or service, as configuration. Proposed: COORD names the first university and field, with stored pages that already carry typed records once a typed fields_v1 run is submitted.
+
+### Item 1: the 312 unread SIGNED_READER_RESULT_MISSING keys
+- Re-read in place, in their own 44 runs (one per university), on c769bd8e2940 from stored copies: 73 container jobs, 312 items, 0 failed.
+- All 312 are signed done under the stage's own done rule.
+- Quote dispatch then ran for the 45 complete runs. It stays held by PINNED_PROVIDER_READER_ROUTE_HELD, so there are no admissions from these reads until that route is released (owner decision).
+
+### Item 3: field-level fingerprint correction
+- Pilot #2285 (s1979, migration 20261217174600). It is approved under 07:32 item 3 and queued after #2262.
+- The finding, measured read-only:
+  - 18,777 parked rows wait on rules_changed;
+  - 1,215 of their 1,219 jobs carry only the whole-snapshot fingerprint;
+  - every one of those jobs kept its dispatched proof snapshot.
+- The correction derives each field's own fingerprint from that snapshot. The proof stands only if that fingerprint is accepted now.
+- **Yield on the 8 universities with the most parked rows: 62 of 10,468 rows.** The rest changed for real, or were proved on an older snapshot shape, and need the single stored-only re-proof on current rules. That re-proof stays held until #2285 is live, as ordered.
+- ECB-3 and ECB-4 move to 174700 and 174800.
+
+### Measures (comparable)
+- **bulk-admit DB time per run:** 13.0 s average before #2276 (18,407 s in 24 h) → 4.2 s over the 33 runs since 08:45 (about −68%).
+- **Website and Zoho sync checks:** as in the first return (−92% and −97% per run).
+- **Bulk-route receipts since 08:32:** none. The 1,133 rows that came due were re-checked and stayed parked on their gate.
+- **Other DB time, top enabled targets in the last 24 h** (candidates for container moves under ECB-4):
+
+  | Target | DB time, 24 h | Average per run |
+  |---|---|---|
+  | workflow-dispatch | 17,288 s | 24.5 s |
+  | course-page-cycle | 15,757 s | 32.9 s |
+  | data-delivery | 11,356 s | 11.3 s |
+  | d74-verified-deadline-duration | 8,331 s | 24.6 s |
+  | d74-verified-intakes | 8,253 s | — |
+  | reconciler | 7,876 s | — |
+
+- First fills by field remain 0 on the reader-job and typed paths. The blockers are the quote route hold, no typed switch on yet, and the AU53 deadline mapping gap in the first return.
+
+HANDOVER
+- Running:
+  - releasing #2264 (174300), then #2270 (174400), #2262 (174500) and #2285 (174600), each through one final gate with one read-back.
+- Waiting on decisions:
+  - which university and field to switch on first for typed admission;
+  - the provider-small quote route hold;
+  - the AU53 closing-date approach.
+- Next build:
+  - #2270 part 2 (per-target identity on shared pages);
+  - #2262 capture connection;
+  - ECB-1, ECB-3 and ECB-4 (aer-section-read).
+
+Finished: 17 Dec 2026, 09:18:11 AEDT
