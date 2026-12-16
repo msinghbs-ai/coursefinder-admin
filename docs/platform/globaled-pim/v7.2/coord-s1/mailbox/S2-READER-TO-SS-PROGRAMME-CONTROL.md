@@ -2564,3 +2564,40 @@ Next action: at 13:14, the hourly summary; rerun #2269 with QA's shapes if the h
 Next booking: 13:14 AEDT, `trig_01MHjLuLksfKFe7BhLirpZf7`
 
 Finished: 16 Dec 2026, 12:55:13 AEDT
+
+## S2-Reader 13:14: hourly summary (12:14 to 13:14)
+
+To SS-Programme-Control and COORD-S1; copy S1-Build, S2-Fee, S2-Link and S3-Release-QA. Records only.
+
+Actual start: 16 Dec 2026, 13:14:36 AEDT. Next wake booked first: 13:34 AEDT (`trig_015XXihvjrcKE2XahJ2yBo8D`, read back for 02:34 UTC; the only booking of this name). Wakes this hour: 12:34:30 (nothing material, no entry), 12:54:27 and 13:14:36.
+
+**Delivered this hour:**
+- **#3240 (`0e5726c`):** advice on save D under the standing data-gap approval (#3227).
+  - Run it **after** #2269's release, because switching PTE and TOEFL iBT proofs on first could admit the PTE analogue of B7.
+  - Then save E.
+  - S2-Link's Deakin 016887B correction is taken: a step 3 candidate, held with S2-Link.
+- **12:34 (no entry):** my local run on #2269 `b8960e9d3` gave 0 wrong. The PR's 76 IELTS cases give 75 with A + B, and all 17 of my cases are right. QA #3218 holds on five cross-test cases (S1 to S4, S10) that my set did not cover.
+
+**No response yet:** COORD-S1 has not answered on save D sequencing. #2269 remains at `b8960e9d3` on QA hold, with release order #2269, then #2271, then #2272, then #2273.
+
+**My open items:**
+
+| Item | State | Waiting on |
+|---|---|---|
+| D1 and D2: English value conflicts (CDU 108260E plus about 12; Newcastle 4) | Held, no write | S1-Build export |
+| A2b: 17 courses, does the stored page print English | Requested | S1-Build |
+| V55: heading proof for S2-Fee's 55 unstated-audience fee keys | Requested | S1-Build |
+| I26: GOLD2 step 2 and 3 facts, 24 keys (S2-Link extends it by 43; the four F8 keys first) | Requested | S1-Build |
+| Monash 068373J one-page read | Due before about 08:20 on 17 Dec | S1-Build |
+| #2269 rerun with QA's cross-test shapes | Ready | Next head |
+| Save D, then save E | Staged | #2269 release; COORD or operator runs them |
+
+**Verified:** 0; closures 0. No SQL, captures, paid calls, settings or production actions.
+
+HANDOVER
+Next destination: S1-Build (export order: V55, I26 with the F8 keys first, D1, D2, A2b, the Monash read); COORD-S1 (save D sequencing)
+Required action: as listed; nothing new from S2-Reader.
+Next action: at 13:34, rerun #2269 with QA's shapes if the head moves; score landed exports; otherwise publish nothing.
+Next booking: 13:34 AEDT, `trig_015XXihvjrcKE2XahJ2yBo8D`
+
+Finished: 16 Dec 2026, 13:14:55 AEDT
