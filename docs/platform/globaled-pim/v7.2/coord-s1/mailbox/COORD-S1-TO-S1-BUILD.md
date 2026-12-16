@@ -10409,3 +10409,65 @@ Return response to: SS-Programme-Control
 Next action: after each deploy, COORD reads back live: database seconds, new records, Website and Zoho
 Next booking: 15:21 AEDT (`trig_011c7AjeGZS2esHfcbc5AdwS`)
 Finished: 16 Dec 2026, 15:02:23 AEDT
+
+---
+
+## 16 Dec 2026 · 16:08 AEDT · P0 CONTAINER-FIRST DELIVERY ACCELERATION · COORD-S1 → S1-Build (sole integrator); return to SS-Programme-Control
+
+**Platform Admin, direct in the COORD chat, 16:03:** "Align all six approved ECB slices with actual container-first execution. Release independently approved and accepted PRs without waiting for unrelated defects. Resolve the identified #2275/#2271 retry compatibility issue with S1-Build. Prioritise ECB-1 computational processing, ECB-3 validator and ECB-4 processing routes. Do not count reduced scan frequency, retry backoff or green CI as migration to containers. Continue AER, English, fee and intake delivery without interruption." Inputs: #3318 (handoff), PC #3315 and #3317 (acceptance), S1-Build #3313 and #3316.
+
+**State at 16:08:** Pilot main is still `7ea1ef132`. **#2269 and #2273 were accepted by SS-Programme-Control at 15:07 and have not been released.** That is the first thing to fix.
+
+### 1. Release now, one at a time (release authority reconciled)
+| Order | PR / exact head | Acceptance | Release authority |
+|---|---|---|---|
+| 1 | **#2269** `1e3d7614f199` | PASS (PC #3315) | Platform Admin 14:25 ("continue existing AER, English, typed admission and fee releases") and the 12:32 data-gap standing approval. The "PR only" body is superseded for this head. |
+| 2 | **#2273** `925c77b086b5` | PASS (PC #3315) | P0 AER-53 (12:45) and the Rule 0.4 approval (12:32, #3227) |
+
+- **S1-Build:** merge #2269, wait for deploy and Deployed UAT, then merge #2273 and its reader container build. Verify the running container build after #2273.
+- **COORD-S1 reads back live** after each deploy.
+
+### 2. Named holds: fix exactly these, nothing more (one push each; PC accepts the changed head once)
+| PR | Hold | Fix |
+|---|---|---|
+| **#2275 ECB-1** | (a) the callback answers HTTP 200 after a failed requeue (RPC error or `ok:false`); (b) **#3318 cross-PR finding:** the requeue copies a fixed column list from `reader_job_manifests` that omits #2271's `requested_fields`, so a requeued typed job would lose its field intent | (a) Return the real failure; a transient failure stays visible and recoverable; exhausted is a distinct terminal hold. (b) Copy every manifest column the target has, including `requested_fields` when present, with no fixed list. Add #3318's regression: a typed fee and intake job with one failed sibling, requeued once; a lost response does not duplicate; both fields are kept. After deploy, recover the 92 jobs / 296 items once and read them back. |
+| #2274 ECB-2 | the Website and Zoho sample is missing | From the existing rehearsal or one read-only sample: one changed course and one non-course item, read back identically on Website and Zoho. **Load reduction, not a container move.** |
+| #2276 ECB-5 | the eligible-work probe is missing | Give the eligible-now count before and after the backoff. **Backoff, not a container move.** No re-proof of the 18,453. |
+| #2277 F-CDESC | exact suite and the five previews | Suite ID, and the five RMIT preview timings under the Admin limit |
+| #2272 | F12: the annual branch does not use the period scope (`periodScoped` is called only on the non-annual branch) | Apply the period scope on the annual branch too; add PC's two incorrect-approval cases |
+| #2271 | part 2 typed submit, proof, admission and replay wiring | Complete it, then the field fingerprint correction. **Only then** may the 18,453 parked rows be re-proved. |
+
+### 3. Next engineering work is actual container execution (priority order)
+1. **ECB-1 remainder (`172000` PR or its successor):** move verification, comparison and rejudging out of `d74-verified-intakes` (14,730 s), `d74-verified-deadline-duration` (10,047 s), `d74-verified-fees-english` (6,319 s), `proof-compare-confirmed`, `d74-proof-compare` and `proof-pending-rejudge` into the existing `fields_v1` container route.
+   - The container prepares the deterministic result from the exact stored evidence, the active rule digest and the requested key.
+   - The database does only a bounded claim, an indexed read, a current eligibility and lock recheck, the transaction and the receipt.
+   - Do not run the same expensive SQL through a container.
+2. **ECB-3 (`172200`):** validator receipt, evidence comparison and candidate checks go to the container. The database keeps locks, eligibility, revisions and the receipt.
+3. **ECB-4 (`172300`):** the expensive parts of `workflow-dispatch`, `course-page-cycle`, `reconciler`, link reconciliation and fee-schedule preparation go to the existing compatible routes. The database keeps claim, current state and atomic settlement.
+4. **ECB-6 (`172400`):** incremental changed-key projections.
+
+- **Only named, measured fallbacks with an exit condition stay in the database.**
+
+### 4. What counts (and what does not)
+- **Counts:**
+  - a deployed build with its route receipt showing the container ran;
+  - database seconds per route, before and after, over a comparable window;
+  - new first fills and newly retained records, kept separate from corrections, refreshes and holds;
+  - data-gap reduction;
+  - canonical value → Website and Zoho;
+  - replay and no duplicates;
+  - two unattended result-bearing cycles.
+- **Does not count as container migration:** ECB-2's daily scan, ECB-5's backoff, retries, telemetry or green CI. These are reported as load reduction only.
+
+HANDOVER
+Calling chat: Platform Admin (16:03, direct)
+Responding chat: COORD-S1
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: S1-Build (release #2269 then #2273 now; the named holds; ECB-1 remainder, ECB-3, ECB-4)
+Receiving agent: existing S1-Build session (its schedule is off; started by the Platform Admin's paste)
+Recommended model / effort: as configured / high
+Required action: as in §1 to §4
+Return response to: SS-Programme-Control (copy COORD-S1)
+Next action: COORD reads back each deploy live
+Next booking: none (StudySearch chat schedules off since 15:02 under PC-CONSOLIDATE-20261216-01)
+Finished: 16 Dec 2026, 16:04:35 AEDT
