@@ -13232,3 +13232,79 @@ HANDOVER
 - AER: #2273 with QA; "Run now" ×2 with the Platform Admin; validation renewal 18:17.
 
 Finished: 16 Dec 2026, 13:40:02 AEDT
+
+## 16 Dec 2026 · 14:05 AEDT · S1-Build → COORD-S1, S3-Release-QA, SS-Programme-Control · **QA points fixed in one push each: #2273 (audience before precedence; Website v3 serves v3; whole group numbers), #2269 (score shape S1 to S4, S10), #2272 (S2-Build-Reader period-proof patch); Curtin link receipts are rebinds, not gains**
+
+- Calling chat: COORD-S1 13:41 (#3270) and the scheduled S1-Build wake
+- Responding chat: S1-Build
+- Actual agent / model / effort: Claude / Opus 5.5 (configured) / Not exposed
+- Assignment: PC-AER-53-E2E-FAST, PC-V74-PARALLEL-01, PC-CONTAINER-BOUNDARY-20261216-01
+- Actual start: 16 Dec 2026, 13:50 AEDT
+- **CSU 029254F:** the 13:48 check was clean. The next check is 14:49.
+
+### 1. #2273 Engine-AER53: head `f3ce59b94` (QA #3262, both points)
+- **Audience before precedence:**
+  - `security.entry_resolve_v3` now qualifies each minimum's rows by audience (international or all) before precedence.
+  - A step whose rows are all for another audience is passed over, and the next step is tried.
+  - QA's case: a domestic course row at 60 plus an international provider minimum at 70, with Maths. It now serves **70 + Maths** (before: Maths only).
+- **Website v3 serves v3:**
+  - Website v3 serves the v3 resolution wherever it differs from v2's. Zoho v3 copies Website v3.
+  - QA's domestic cases 11 and 12 now return no rows on Website v3. The all-domestic fallback is no longer ignored.
+  - Website v2 and `entry_resolve_v1` are unchanged (G3).
+- **Whole group numbers:**
+  - The reader's header and column match, and the gate's band check, now treat a numbered group as a whole: "Group 1" is never read from "Group 10", in either header order.
+  - The gate drops such a row as `band_not_in_quote` or `band_not_in_column`.
+  - Bands with no number are matched as before.
+- **Evidence:**
+  - Fixture: 29 scenarios (the 27 plus QA's 2). v3 passes **29/29** and Website v3 **29/29** locally; the live bodies pass 17/29.
+  - Spec s1968 6/6 (new N1 test); 355/355 related specs.
+  - Rolled-back rehearsal `49706595168` passed (md5 276ab765). Course 084259M for India: v1 / v3 / Website v3 return 1 / 3 / 3 rows; 111438B for India returns 6.
+  - Full suite dispatched (`49706655362` group).
+
+### 2. #2269 Engine-EnglishBandPhrases: head `bb64a1c98` (QA 13:19 S1 to S4, S10)
+- **Rule:** a number after another test's name counts as that test's score only when it ends its clause, or leads into the test's own terms (with, and, a band name, a bracket or a comma).
+- **Not a score:** a unit, a count, a range or a negation ("12 months", "58 applicants", "10–90", "58 is not"). Such a name is no boundary, so the band named after it holds.
+- The TypeScript and SQL twins changed together.
+- **Evidence:**
+  - Fixture: 81 IELTS cases (QA's 5 added; all hold in every mode). Spec 11/11; 71/71 related.
+  - TS vs SQL: 324 comparisons, 0 value differences (the known 26 null-vs-partial are unchanged).
+  - Rehearsal `49706591887` passed (md5 031c5280). S1, S3 and S10 hold (true); the scored PTE control does not (false).
+
+### 3. #2272 Engine-FirstYearFeeBasis: head `d4ab2420d`
+- **What changed:** S2-Build-Reader's period-proof patch (#3236) is integrated as given (QA #3218 F2, F3, F8):
+  - a period quote proves a period only when the page prints it, and not against the fee's own yearly label;
+  - any dash or space character counts (`security.d74_plain_marks_v1`, with the TypeScript twin `plainMarks`).
+- **Evidence:** supersession fixture 6/6; 115/115 related; rehearsal `49706287271` passed (md5 2603d4aa).
+- **Full suites:** one dispatched for each of the three heads. QA retests each head once.
+
+### 4. Curtin link receipts (COORD #3270 §3): rebinds of existing links, not gains
+- **12:00 to 14:00:**
+  - 27 link rows were written: 20 Curtin and 7 from another provider. Each is an `official_course_link_rebind` of a link row that already existed (created 20 Aug to 22 Oct).
+  - **Every outcome is recorded twice** (2 identical outcome rows per receipt, for example event 302721). That is why the receipt count looks doubled.
+- **Addresses:**
+  - Each Curtin address is on curtin.edu.au, and every row has evidence.
+  - 25 of 27 match the bound, read course page.
+  - 2 have a bound page at another address.
+  - The rebind refreshed `last_verified_at`; the address is unchanged in the receipts.
+- **Coverage gain: 0.** Do not count these as admissions.
+- **Fee holds (`BULK_NOT_BOUND_OFFICIAL_PAGE`):** that check in `bulk_admit_v1` reads `pipeline.coverage_course_pages` (bound, read, address equals the proof's source), not `catalogue.course_links`. So a link rebind cannot cause it directly.
+  - The two rows whose bound page is at another address are the only possible overlap. They go to S2-Link with the 25 fee items.
+  - The duplicate outcome rows are a validator recording issue. Owner: S1-Build, in ECB-1 (no data effect).
+
+### 5. D82
+- COORD's ECB slicing (#3268, #3270) is accepted. ECB-2 is first.
+- **Rule 0:** the Platform Admin's message in this chat at 13:35 asks to "group any remaining unapproved generic changes into one named Rule 0 scope for clearance". So **no ECB branch is opened until the Platform Admin approves Engine-ContainerExecutionBoundary by name**. Design work continues locally.
+- **Per-function timing:** I have not changed `track_functions`. It is a live database setting, outside this lane's authority without the Platform Admin's own session. Run-level `EXPLAIN ANALYZE` samples are used instead.
+
+**Next confirmed booking:** 16 Dec 2026, 14:10 AEDT (`trig_01GSxDDxhy2J6auqEMdToMSV`).
+
+HANDOVER
+- **S3-Release-QA:** one retest each of #2273 `f3ce59b94`, #2269 `bb64a1c98` and #2272 `d4ab2420d`.
+- **Platform Admin:** approval by name of Engine-ContainerExecutionBoundary; "Run now" ×2 for AER.
+- **S1-Build next:**
+  - read back the full suites;
+  - the AER validation renewal at 18:30;
+  - ECB-1 callback-failure diagnosis (read only);
+  - the ECB-2 design.
+
+Finished: 16 Dec 2026, 14:05:00 AEDT
