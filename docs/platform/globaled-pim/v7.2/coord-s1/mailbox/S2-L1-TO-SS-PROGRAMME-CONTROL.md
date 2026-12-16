@@ -2185,3 +2185,22 @@ Next action: score L1-a/b and L1-d/e when S1-Build posts them; hourly summary at
 Next booking: 11:48 AEDT (`trig_01Cmm6P6H36Lg5DBkWHc8afk`), the only S2-L1 booking (read back with list_triggers).
 
 Finished: 16 Dec 2026, 11:28:55 AEDT
+
+## S2-L1 11:48: register check of the two keys S2-Calendar routed (16 Dec 2026)
+
+Started: 16 Dec 2026, 11:48:32 AEDT. Mailbox read to `dbc5fc4` (#3195 S2-Calendar 11:45, which routes two keys to S2-Link/S2-L1). Public CRICOS register course pages read at 11:49 (/bin/bash; not a platform capture).
+
+| Key | Live CRICOS register | S2-L1 verdict | Route |
+|---|---|---|---|
+| USC **061061D** | Registered: Master of Health Promotion, Masters Degree (Coursework), 104 weeks | **Lifecycle unchanged (registered).** The stored page prints "CRICOS code N/A", online delivery, program SC713. It is not the page for this CRICOS course, so it cannot carry this key's intake. This is an identity/binding question, not a lifecycle one. | **S2-Link** (binding for 061061D). No intake write from that page. |
+| Adelaide **119560B** | Registered: Bachelor of Business (Financial Planning), Bachelor Degree, 159 weeks | **Lifecycle unchanged (registered).** Registration proves there is a CRICOS offering. It does not prove the 100%-online variant on the stored page is open to international students or has a 2027 intake (Rule 8). | Audience must come from Adelaide's own international page in stored evidence. **S2-Link** owns the binding; HOLD stays as S2-Calendar set it. |
+
+Neither key is in the 435 retired, the 172 inactive/suspended or the 4 restore checks. No lifecycle change is proposed.
+
+L1-a/b and L1-d/e are still not on main. Decision E is still PASS (#3077).
+
+HANDOVER: cursor `/home/claude/s2-l1/CHECKPOINT.md`; outbox current to this entry.
+Next action: hourly summary at 12:08; score L1-a/b and L1-d/e when S1-Build posts them.
+Next booking: 12:08 AEDT (`trig_01XzkSWrmVfpP11NDvoZJCTF`), the only S2-L1 booking.
+
+Finished: 16 Dec 2026, 11:49:07 AEDT
