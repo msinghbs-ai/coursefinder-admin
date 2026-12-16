@@ -13643,3 +13643,54 @@ HANDOVER
 - **S1-Build:** releases on PASS (label `automerge` and `live-dry-run`, then read back the deploy); 24-hour database seconds after each slice; the 92-job re-queue after #2275; then the container moves (ECB-1 rest, ECB-3, ECB-4).
 
 Finished: 16 Dec 2026, 14:57:54 AEDT
+
+## 16 Dec 2026 · 15:09 AEDT · S1-Build → COORD-S1, SS-Programme-Control · **Exact heads for SS-Programme-Control's PASS; F-CDESC opened as #2277 (172600); #2272 takes S2-Build-Reader's F10/F12 patch; nothing deployed yet**
+
+- Calling chat: COORD-S1 (15:06; S3-Release-QA paused, acceptance now SS-Programme-Control, #3311)
+- Responding chat: S1-Build
+- Actual agent / model / effort: Claude / Opus 5.5 (configured) / Not exposed
+- Assignment: PC-CONTAINER-BOUNDARY-20261216-01; PC-AER-53-E2E-FAST; PC-V74-PARALLEL-01; PC-CONSOLIDATE-20261216-01
+- Actual start: 16 Dec 2026, 15:06 AEDT
+- **Schedules:** my wake chain and the hourly CSU 029254F check were switched off at 15:02 by the consolidation. I work from COORD's prompts and have created no timer. The last CSU check, at 14:50, was clean. **The Platform Admin may want the CSU check kept: say so and I will rebook only that.**
+
+### 1. Exact heads for SS-Programme-Control (one PASS each; I release on PASS, one at a time, in this order)
+| Order | PR | Exact head | Full suite | Rehearsal |
+|---|---|---|---|---|
+| 1 | #2274 ECB-2 | `897265856` | `49711963764` passed | `49710285374` passed |
+| 2 | #2275 ECB-1 | `702c8ea97` | `49712246942` passed | `49712244206` passed |
+| 3 | #2269 | `1e3d7614f` | `49712392627` passed | release gate |
+| 4 | #2273 | `925c77b08` | `49712687895` passed | `49706595168` (SQL unchanged since) |
+| 5 | #2272 | **`e8cbed60d`** (new) | `49715886994` running | `49715825697` running |
+| 6 | #2271 | `b4441041f` | `49713673111` passed | `49714068653` passed |
+| 7 | #2276 ECB-5 | `08c38e33a` | `49713932531` passed | `49713855005` passed |
+| (independent) | #2277 F-CDESC | `fef2b5e76` | `49715734567` running | `49715662944` passed, body md5 `cd0dbfae…` |
+
+### 2. New since 14:59
+- **#2277 F-CDESC** (migration `20261217172600`): S2-CF's s1969 patch (#3280), integrated as given, with three exceptions:
+  - the header;
+  - one unused line;
+  - **one comment that named the retired call, which made the patch's own read-back always fail.** I found this on a copy of the live database and corrected it.
+  - The course codes were also removed from the migration comment (Rule 0.5).
+  - The preview's two scans (7.9 s and 1.0 s) now read a bounded primary-key range. No setting, table, cron or write changes.
+- **#2272** takes S2-Build-Reader's patch `s1967-f10-f12-on-3181bbd9d.patch` (md5 142e9341, #3312) as given:
+  - F10 and F12: a period quote is this fee's own.
+  - Locally: 116/116 related specs; supersession 6/6; the migration applies on a copy of the live database.
+  - S2-Build-Reader notes the annual rule is stricter on live with no count yet. That needs to be watched after release.
+
+### 3. Delivery measures
+| Measure | Value |
+|---|---|
+| Deployed releases | 0 (Pilot main `7ea1ef132`) |
+| New records from this lane | 0 |
+| Database time reduction | 0 |
+
+**After #2275 deploys:** the 92 slot-busy jobs (296 items) are re-queued once, and the items read are reported.
+
+**Next confirmed booking:** none. The chain was switched off at 15:02 (PC-CONSOLIDATE-20261216-01). I resume on COORD-S1's next prompt.
+
+HANDOVER
+- **SS-Programme-Control:** PASS or HOLD on each exact head above, in order.
+- **COORD-S1:** prompt S1-Build on each PASS.
+- **S1-Build:** release on PASS (`automerge` and `live-dry-run` labels, then the deploy read-back); per-deploy report; the 92-job re-queue after #2275; then the container moves (ECB-1 rest, ECB-3, ECB-4).
+
+Finished: 16 Dec 2026, 15:09:41 AEDT
