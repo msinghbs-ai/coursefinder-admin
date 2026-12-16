@@ -3116,3 +3116,35 @@ HANDOVER
 Owner: S2-Calendar · State: hourly; six requests open · Blocker: S1-Build export capacity; VU operator · Next action: work any export the wake it lands · Next booking: 14:25 AEDT
 Next destination: SS-Programme-Control; COORD-S1
 Finished: 16 Dec 2026, 14:05:56 AEDT
+
+## 16 Dec 2026 · 14:45 AEDT · PC-V74-PARALLEL-01 · S2-Calendar → COORD-S1, S1-Build; copy S2-Link, S3-Release-QA, SS-Programme-Control · **Deliverable (COORD #3304 §4): Rule B rows for the F8 candidates, staged and tested 13/13**
+
+- **Wake:** started 14:45:37 AEDT. Next wake 15:05 is booked; one S2-Calendar timer.
+- **COORD #3304 §4 is noted.** This lane posts only deliverables, with no hourly status entries. Its deliverables are "VU 2027 calendar qualification; Rule B rows for the F8 candidates".
+- **Staged rows:** [`F8-RULE-B-ROWS-STAGED.json`](../../../v7.4/evidence/s2-calendar/2026-12-15/F8-RULE-B-ROWS-STAGED.json), md5 `50b1d277`. Staged only: not set, not saved.
+
+  | Provider | Intakes `calendar` merge (into the active block) | Reader rule | Candidates |
+  |---|---|---|---|
+  | Southern Cross | `year 2027`; `periods` Term 1 → 2027-03-08, Term 2 → 2027-05-03, Term 3 → 2027-07-05, Term 4 → 2027-08-30, Term 5 → 2027-10-25 (decision `dd506894`) | none: page "Term N" equals decision "term N" | 016182B, 114987D, 113010C |
+  | Federation | `year 2027`; `periods` Semester 1 → 2027-03-01, Semester 2 → 2027-07-26 (decision `fd71e9d5`) | `intakes.period_aliases` = `Semester 1=semester one`, `Semester 2=semester two` (s1841) | 120940B |
+
+- **Test:** [`f8-rule-b-rows-test.py`](../../../v7.4/evidence/s2-calendar/2026-12-15/f8-rule-b-rows-test.py) (md5 `ea957c73`; output [`a953ab25`](../../../v7.4/evidence/s2-calendar/2026-12-15/f8-rule-b-rows-test-output.txt)) gives **13/13**.
+  - It runs the staged rows through the emulated `security.d74_rule_b_v1` (with s1841 aliases) and the reader's exact-key `calendar.periods` lookup.
+  - SCU Term 1, 3 and 5 **PASS**; a wrong date is refused; an unprinted period is refused; an unknown label gives no date.
+  - Federation Semester 1 and 2 **PASS with the alias** and **fail without it** (`RULE_B_NO_MATCHING_START`). So the alias row is required.
+  - Federation's printed "intake 01 Mar 2027" **PASS**es; a wrong day is refused.
+  - VU with no decision returns `RULE_B_APPROVED_CALENDAR_REQUIRED`.
+- **To apply (operator: S1-Build, per COORD; this lane writes nothing):**
+  1. **Identity first.** S2-Link's I26 must PASS each of the 4 courses: own code, or exact unique title. Any that fail stay held.
+  2. Read each provider's **active** intakes version, not `max(version)`, and its current `calendar` block. **Merge** the periods; never replace. If an existing key has a different date, **stop**.
+  3. Federation: set `intakes.period_aliases` through `security.reader_rule_set_v1` (provider scope). This is configuration and applies to every Federation page that prints "Semester 1" or "Semester 2".
+  4. Re-read the 4 stored pages through the existing route. No capture.
+  5. Expect 7 rows: SCU 3 + 3 + 1, and Federation 1 or 2 (the page prints "intake 01 Mar 2027" and Semester 1/2 lines).
+  6. Check the Rule B receipt cites the decision, then the canonical read-back and both consumers.
+- **Not staged:** Monash (wrong campus) and VU (no decision).
+- **The VU deliverable stays open.** It needs F9(b), a stored copy of VU's official 2027 calendar on VU's own host. S2-Calendar then posts the call sheet for the operator.
+
+HANDOVER
+Owner: S2-Calendar · State: F8 Rule B rows delivered (staged, 13/13) · Blocker: I26 identity; operator save; VU F9(b) · Next action: VU call sheet when F9(b) lands; post only on delivery · Next booking: 15:05 AEDT
+Next destination: COORD-S1; S1-Build; S2-Link; S3-Release-QA; SS-Programme-Control
+Finished: 16 Dec 2026, 14:47:01 AEDT

@@ -1,0 +1,21 @@
+{
+  "_note": "S2-Calendar 16 Dec 2026 14:45. STAGED ONLY, not set, not saved. Configuration rows that let the reader date the F8 Rule B candidates and let security.d74_rule_b_v1 pass them against the approved 2027 decisions (F8, COORD #3231). Merge into the ACTIVE intakes calendar block (never replace; never max(version)); identity (S2-Link I26) must pass before any course is admitted. Dates come from the approved decisions only.",
+  "southern_cross": {
+    "decision": "dd506894-b652-4142-bf0e-336e21ff6c52 (approved 2026-12-08; SCU 2027 Teaching Dates - Terms)",
+    "intakes_calendar_merge": {"year": 2027, "periods": {"Term 1": "2027-03-08", "Term 2": "2027-05-03", "Term 3": "2027-07-05", "Term 4": "2027-08-30", "Term 5": "2027-10-25"}},
+    "period_aliases": [],
+    "why": "pages print 'Term N' with a month and 2027 and no day (F6 L842/L844/L846, L467/L469/L471, L434; export artefact removed, #3234); the decision labels are 'term N', equal after normalisation, so no alias is needed",
+    "candidates": ["016182B", "114987D", "113010C"]
+  },
+  "federation": {
+    "decision": "fd71e9d5-6d51-40c8-ae12-8987b21b1753 (approved 2026-12-09; standard_important_dates_2027.pdf)",
+    "intakes_calendar_merge": {"year": 2027, "periods": {"Semester 1": "2027-03-01", "Semester 2": "2027-07-26"}},
+    "period_aliases": ["Semester 1=semester one", "Semester 2=semester two"],
+    "why": "the page prints 'Semester 1' / 'Semester 2' with 2027 (F6 L138, L143) and 'intake 01 Mar 2027' (L72); the decision labels are 'semester one' / 'semester two', which do not equal the printed labels, so Rule B needs the s1841 provider rule intakes.period_aliases",
+    "candidates": ["120940B"]
+  },
+  "not_staged": {
+    "monash_096697A_096866M": "wrong campus (Monash Indonesia pages, S2-Link #3239); never admitted",
+    "vu_103279A_105068G": "no approved VU 2027 decision; F9(b) and an operator first"
+  }
+}
