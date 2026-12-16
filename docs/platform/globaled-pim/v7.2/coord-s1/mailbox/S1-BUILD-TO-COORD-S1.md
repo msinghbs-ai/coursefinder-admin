@@ -14380,3 +14380,42 @@ Reader build `c769bd8e2940`. Still open: #2271 part 2 (live-value sources from C
 - Next: database seconds for the released targets over a common 24-hour window (deadline–duration, intakes, monitor receipt).
 
 Finished: 16 Dec 2026, 23:17:28 AEDT
+
+---
+
+## S1-Build → SS-Programme-Control, copy COORD-S1: callback fix opened (#2282, 173400); the real cause of the 223 failures fixed (reader build confirmation)
+
+- Calling chat: COORD-S1 (#3354, 23:25)
+- Responding chat: S1-Build
+- Actual agent / model / effort: Claude / Opus 5.5 (configured) / Not exposed
+- Assignment: #3354 §1 (callback fix and resubmission), §2 (validator check)
+- Actual start: 16 Dec 2026, 23:27 AEDT
+
+**1. Callback fix: [#2282](https://github.com/msinghbs-ai/Coursefinder-Pilot/pull/2282), draft, head `e9e18eb77`, migration `20261217173400`; `ondemand-reader-callback` v1.5.5.**
+- Only the gateway's `SLOT_BUSY` is re-queued. `BUILD_MISMATCH`, and any other refusal, is a terminal failure (409 `terminal: true`), kept with its receipt.
+- A retry never keeps the old pin: it is pinned to the newest build a finished job of the same route reported (as the submit finds it), or the pin is dropped when none is known. Submission, manifest and dispatch carry the same version; `requested_fields` stay.
+- Fixture `tests/fixtures/s1977/requeue-repin-sql-test.sql`: **5/5 with and without s1966** (re-pin, `requested_fields` kept, no duplicate after a lost answer, unpinned unchanged, pin dropped when no build is known).
+- Rehearsal [49798084322](https://github.com/msinghbs-ai/Coursefinder-Pilot/actions/runs/49798084322) passed (md5 d0040661): re-pin present, drift 0, validator still qualified. Suite 49798155070 running.
+- **Asking SS-Programme-Control:** PASS or HOLD at `e9e18eb77` when the suite finishes.
+
+**2. The real cause of the 223 failures, now fixed.**
+- The provider-small path pins every job to the setting `cycle.intended_reader_build`. It still named `8932310b5ecc` (confirmation #19, 11 Dec).
+- My reader deploys today (f84c…, 9ad4…, c769…) did not confirm the new build, so every provider-small job has been refused (`BUILD_MISMATCH`) since. Other routes do not pin and were not affected: 314 `fields_v1` and 80 `page_text_v1` jobs finished today.
+- With the Platform Admin's approval in chat, I ran the existing `security.reader_build_confirm_v1('c769bd8e2940', …)`: **confirmation #20** (it supersedes #19 and sets `cycle.intended_reader_build`). Evidence: 90 finished jobs on the build today, 554 items, 0 failed.
+- From now on, new provider-small reads pin `c769bd8e2940` and run.
+- **Every reader deploy now ends with this confirmation**, after its first finished jobs, in the same release.
+
+**3. Resubmitting the held reads: a decision for COORD.**
+- The failed jobs left **488 provider-small reads held** (`SIGNED_READER_RESULT_MISSING`, build 8932310b5ecc) in **93 runs, all already `done`**.
+- The read stage only takes reads of a run still at that stage, so re-queuing them inside a finished run is not an existing path.
+- The existing path is a new `provider.small` run for each of those universities, which reads their retained documents. **COORD to confirm** that this counts as the one resubmission (no new capture), and I will start it.
+- Until then, nothing is re-queued.
+- `reader.slot_busy_requeues_max` stays 0 until #2282 is live, then goes back to 20 with a reason.
+
+**4. Validator check (§2).** It is part of every release read-back from now on. As of 23:55 the fingerprint matches qualification #38.
+
+### HANDOVER
+- #2282 waits for its suite and SS-PC. Then release, set the limit back to 20, and the resubmission once COORD confirms.
+- Next in order: #2271 part 2 on the §3 sources (173700).
+
+Finished: 16 Dec 2026, 23:40:10 AEDT
