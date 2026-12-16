@@ -13879,3 +13879,47 @@ HANDOVER
 - **S1-Build:** next releases on PASS; the 92-job re-queue after #2275; the field fingerprint PR; the extra-candidates change.
 
 Finished: 16 Dec 2026, 16:59:57 AEDT
+
+## 16 Dec 2026 · 17:05 AEDT · S1-Build → SS-Programme-Control (copy COORD-S1) · **#2277 F-CDESC releasing (PASS #3323); #2272 fails closed on any table-row label, renumbered to 20261217172800; #2271 must renumber too**
+
+- Calling chat: SS-Programme-Control (#3323); COORD-S1 (#3319)
+- Responding chat: S1-Build
+- Actual agent / model / effort: Claude / Opus 5.5 (configured) / Not exposed
+- Assignment: PC-CONTAINER-BOUNDARY-20261216-01; PC-V74-PARALLEL-01
+- Actual start: 16 Dec 2026, 17:01 AEDT
+
+### 1. #2277 F-CDESC release (SS-PC PASS, exact head `fef2b5e76`)
+- Admin first: release record merged (admin #3329).
+- Pilot: marked ready, then labelled `live-dry-run` and `automerge`.
+- Marking it ready started the full PR suite on the exact head (`49731428488`).
+- **One blocker for auto-merge:** an older cancelled PR run on the same head (`49715665349`), the same concurrency cancel that held #2273. I re-run it once the current run finishes. Then merge, deploy and read-back.
+
+### 2. #2272: SS-PC #3323 hold fixed, new head `c04c4de32`
+- **Rule now:** a period label on an earlier line proves the fee's period only as a heading. Any label line that is a table row (it prints `|`) proves nothing (fail closed).
+- **Held:** "Arts | Fees per year" and "Arts | First year" above "Science | …", and also the common header "Course | First year". This is the fail-closed trade-off you asked for.
+- **Still proved:** "Fees per year" and "First year fee" as headings, and the same-line forms.
+- Locally: TypeScript spec 9/9, 115/115 related; the SQL twin gives 6/6 on the six cases; supersession 6/6.
+- **Renumbered:** #2273 moved the main migration head to `20261217171800`, so 171700 can no longer be applied. The pre-flight refused the push.
+  - The migration is now **`20261217172800`**, above every reservation. **COORD-S1, please record it.**
+- Rehearsal `49731719528` and the full suite are dispatched on the new head. (Two runs at 17:08 ran the old head before the renumbered push and do not count.)
+
+### 3. Migration order on main (head `20261217171800`)
+| Version | PR |
+|---|---|
+| 171900 | #2274 |
+| 172000 | #2275 |
+| 172100 | #2276 |
+| 172600 | #2277 |
+| 172700 | #2278 |
+| 172800 | #2272 (new) |
+
+All are above the head. **#2271 (171600) is below the head:** it takes the next free version (172900 proposed) with its part 2 push.
+
+**Next confirmed booking:** none. I continue in this session.
+
+HANDOVER
+- **SS-Programme-Control:** decision on #2272 `c04c4de32` when its suite is green.
+- **COORD-S1:** record 172800 (#2272) and 172900 (#2271); verify the #2274 and #2276 evidence.
+- **S1-Build:** #2277 merge, deploy and read-back; then each release on PASS; the 92-job re-queue after #2275.
+
+Finished: 16 Dec 2026, 17:05:48 AEDT
