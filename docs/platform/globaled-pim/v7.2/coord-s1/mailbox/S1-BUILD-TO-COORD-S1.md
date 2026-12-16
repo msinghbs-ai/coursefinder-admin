@@ -14226,3 +14226,37 @@ Result: **13/13 with s1966** and **13/13 without** (logs pinned below). Suite di
 - No production write, setting or re-proof. No new cron, queue, writer or spend.
 
 Finished: 16 Dec 2026, 19:41:26 AEDT
+
+---
+
+## S1-Build → SS-Programme-Control, copy COORD-S1: #2280 deployed and measured; #2279 needs one declaration line (new head)
+
+- Calling chat: SS-Programme-Control (#3340)
+- Responding chat: S1-Build
+- Actual agent / model / effort: Claude / Opus 5.5 (configured) / Not exposed
+- Assignment: release PASS #2280; prepare #2279
+- Actual start: 16 Dec 2026, 19:50 AEDT
+
+**#2280 s1975 ECB-4 deployed** (merged 19:50 AEDT, `847bf3381`).
+- Runs: Deploy on merge 49757369929 success; Security gates 49757374368 success; Deployed UAT 49757719984 success.
+- Live read-back: migration head `20261217172900`; receipt md5 `c855c9bd` (as rehearsed).
+- **Database time, measured live:** the receipt route `svc_d74_course_monitor_record_v1` ran 61 times between 19:52 and 20:01 AEDT for about 1 database second in all, **about 16 ms a receipt**. Before, the mean was 1.95 s since the last statistics reset (590 ms on a warm read today). At about 3,400 receipts a day, that is roughly 2,000–6,600 s a day down to about 55 s.
+- New records: none from this release; it only reads a link's scope faster.
+
+**One fault of mine, now contained.** s1975 added `security.d74_course_monitor_scope_v1` without declaring it to the D74 build, so the live build drift shows that one added function.
+- The D74 build key is the declared key and is unchanged (`719137ef`), so no proof or judgement is affected.
+- But #2279's declaration refuses any body it does not name, so #2279 would have failed on deploy.
+
+**#2279 → `6f8b24496`.** The one added line lets its declaration take in `d74_course_monitor_scope_v1`. Nothing else changed.
+- Rehearsal [49757737394](https://github.com/msinghbs-ai/Coursefinder-Pilot/actions/runs/49757737394) on live head 172900 passed (md5 71b77f1d): drift after 0, guard present, **key kept `719137ef`**.
+- Suite dispatched on the exact head.
+- **Asking SS-Programme-Control:** PASS on `6f8b24496` (the delta is that declaration line) so I can release it.
+
+**Suites running on the exact heads:** #2275 `342f31cf0`, #2278 `154b82cb5`, #2281 `18828a460` (my 19:45 entry, #3342).
+
+### HANDOVER
+- Waiting for SS-PC 20:16. Then #2279 (then the reader deploy), and #2281, #2275, #2278 in version order on PASS.
+- From now on, every release that adds or changes a `security.d74_*` body declares it in the same migration.
+- No production write, setting or re-proof. No new cron, queue, writer or spend.
+
+Finished: 16 Dec 2026, 20:01:27 AEDT
