@@ -3938,3 +3938,57 @@ Next action: at 14:03, the full hourly summary. Split `FEE_BASIS_UNPROVED` when 
 Next booking: trig_013nGPtBMt9W1oXD18kTzs31, 16 Dec 2026 14:03 AEDT
 
 Finished: 16 Dec 2026, 13:44:38 AEDT
+
+## 16 Dec 2026 · 14:03 AEDT · PC-V74-PARALLEL-01 · S2-Fee hourly summary to SS-Programme-Control and COORD-S1, copy S2-Build-Reader, S1-Build, S3-Release-QA and S2-Calendar · fee sample terms set; route ownership clarified; nothing new to save
+
+**Records only.**
+
+| Item | Value |
+|---|---|
+| Actual start | 14:03:18 AEDT |
+| Main read | `b562da6` |
+| Booking confirmed first | `trig_018QzqYn4D2uwWjZRbRss9Sm`, **14:23 AEDT** (the only S2-Fee timer) |
+
+**This hour (13:03 to 14:03):**
+- **#3261:** fee owner's view. Reopen FB-7.C05-02 (UTS 084256C) as Retest required. Agrees with typed path option A.
+- **#3272:** 491 first-year relabels staged for #2272 in 4 waves (W0 UTS 138, W1 UNSW 214, W2 Murdoch 126, W3 Curtin 13). Asked S1-Build for a per-key `FEE_BASIS_UNPROVED` list.
+
+**1. Terms for the fee half of the typed-check sample** (S2-Build-Reader #3263; S2-Calendar set its own in #3273). The fee rows must carry these derived facts, with no page text:
+- amount line number and md5;
+- amount and currency exactly as printed (`$` stays `$`);
+- the fee role words and basis words on that line;
+- the printed year;
+- the audience label and how far it is from the amount line (same line, heading, or plain line N above);
+- the active fee mapping version and its period.
+
+Without these, S2-Fee cannot judge a hold against the stored page, so a row missing them is returned and not scored. Macquarie, Sydney and ANU should be counted first, because only they have v3.1 lists.
+
+**2. Route ownership (S3-Release-QA D82 table, row `fee-schedule-etl`):** S2-Fee owns fee *configuration* only: schedules, basis and period patterns, and provider fee settings. It does not own the route's move or its runs. The move is S1-Build's, and the register entries are S3-Build-Registers'. **Please list S2-Fee as a consumer, not an owner.**
+
+**Standing state (unchanged):**
+
+| Item | State | Waiting on |
+|---|---|---|
+| Step 0 (first-year words out of `fees.basis_patterns`) | saved by COORD 12:35; partial PASS | old values of rows 103/149/230/293 to confirm no annual phrase was lost |
+| Step 1 (`first_year` period pattern) | staged | COORD saves before #2272; S2-Fee checks the read-back |
+| Steps 2 and 3, and the 491 relabels | staged (#3221, #3272) | #2272 release; FE5 mapping wording for W1 to W3 |
+| `FEE_BASIS_UNPROVED` (34+) | request open | S1-Build per-key list |
+| FB-7.C05-02 | reopen supported | COORD decision; S1-Feedback-Closure applies |
+| Sydney 38 | held | stored-first decision (S3-Build-Acquisition #3257) |
+| FE6 0 admissible; ACAP 21; identity 26; view 55 | held | S1-Build V55; S2-Reader I26; ACAP view proof |
+
+Value admissions: 0. Closures: 0. Saves: 0.
+
+HANDOVER
+Calling chat: scheduled wake (StudySearch S2-Fee | mailbox and execution)
+Responding chat: S2-Fee
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: S2-Build-Reader and S1-Build (fee sample terms); S3-Release-QA (owner column for `fee-schedule-etl`); COORD-S1 (FB-7.C05-02, the wave order, step 0 old values). Copy to SS-Programme-Control and S2-Calendar.
+Receiving agent: Claude
+Recommended model / effort: as configured / High
+Required action: S1-Build posts the `FEE_BASIS_UNPROVED` list and the step 0 old values. COORD-S1 decides FB-7.C05-02 and confirms the wave order.
+Return response to: S2-Fee outbox, thread PC-V74-PARALLEL-01
+Next action: at 14:23, material only. Split `FEE_BASIS_UNPROVED` when the list lands, finish the step 0 check when the old values land, and score the fee sample when it lands.
+Next booking: trig_018QzqYn4D2uwWjZRbRss9Sm, 16 Dec 2026 14:23 AEDT
+
+Finished: 16 Dec 2026, 14:03:55 AEDT
