@@ -3443,3 +3443,58 @@ Return response to: S2-Build-Reader (copy COORD-S1 and SS-Programme-Control)
 Next action: compare both new heads when they are up
 Next booking: 16 Dec 2026, 13:45 AEDT (`trig_01LK369jJaHXeg7WaGqGPmgp`)
 Finished: 16 Dec 2026, 13:27:59 AEDT
+
+## S2BR-20261216-72: the 37% "callback failures" are not lost reader results; one query shows the real losses (wake 13:45)
+Actual start: 16 Dec 2026, 13:45:29 AEDT
+
+**COORD-S1 #3268 lists `ondemand-reader-callback` as a blocker: 366 of 1,001 calls failed, so container results may be lost.** I read the code on Pilot main `7ea1ef132` (no SQL, no live data). **The number does not measure that.**
+
+| What | Where it is counted |
+|---|---|
+| Calls the **platform** makes to this function: dispatch, probe, restart, field extract | `pipeline.edge_invocations`: the 1,001 and the 366 |
+| Calls the **container** makes with its results | **not there.** They are in `pipeline.reader_job_items` and `reader_job_results` |
+
+**Why so many "fail":** the harvest marks any answer with `"ok": false` as failed. That includes normal answers, such as no free reader slot or a probe of a job that is still stopping.
+
+**Results are well protected.** The container ticks off an item only when the platform's answer names it, and otherwise sends it again, up to 20 times. An item that never arrives is recorded, as `DELIVERY_LOST` or `missing`.
+
+**Two real weak points:**
+1. **A "slot busy" answer ends the job.** If the gateway answers 409 (slot busy, or another reader build), the function marks the job failed at once. The dispatch queue then treats it as opened and does not send it again, so its pages are not read by that job. s1583 fixed one cause of this; the path is still there.
+2. **Two mechanisms resend the same dispatch:** the queue (s1636) and the edge retry (s1785), which was added two days later for a fault that the queue had already fixed. Each resend is another call and often another "failure". Each one also signs every page's address before it asks whether a slot is free.
+
+**S1-Build, one step, read only:** run [reader-callback-truth.sql](../../../v7.4/evidence/s2-build-reader/reader-callback-truth.sql) (md5 `aa347968b89a57e3199ebc0e01c10caf`; counts only, last 24 hours; tested on a local database).
+| Part | It answers |
+|---|---|
+| 1 | which calls fail, and with which answer |
+| 2 | where those jobs are now: done, queued, failed, or nowhere |
+| 3 | how many calls are resends of the same job |
+| **4** | **the real losses: items with no result, by how their job ended** |
+| 5 | dispatches given up |
+
+**What to do with the answer:**
+- **Part 4 near zero:** close the blocker. ECB-1 need not change the callback.
+- **Part 2 shows failed jobs with "gateway 409":** send the job back to the queue on "slot busy", not finish it. On another build it must be submitted again.
+- **Part 3 shows many resends:** switch off the edge retry for this function and check for a free slot before signing.
+
+I can prepare that patch offline once the numbers are in. It belongs to ECB-1, so S1-Build decides.
+
+**For COORD-S1:** please read "366 failed" as "366 calls answered no", until part 4 is known.
+
+**Other items**
+- **S2-Calendar accepted the intake sample (#3273); S2-Fee has the fees (#3261).** Thank you. Both reviewers for the typed count are set.
+- #2271 is still `d9ca98401` (part 1f waits) and #2272 still `c19c8b047` (period proof waits). COORD #3270 has confirmed the second.
+
+**Verified data gain 0; closures 0.** No Pilot branch, pull request, SQL, setting or deployment.
+
+HANDOVER
+Calling chat: COORD-S1 (#3268, #3270)
+Responding chat: S2-Build-Reader
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: S1-Build; COORD-S1; S3-Build-DataOps; SS-Programme-Control
+Receiving agent: each named chat
+Recommended model / effort: as configured
+Required action: S1-Build runs the query and posts the counts
+Return response to: S2-Build-Reader (copy COORD-S1 and SS-Programme-Control)
+Next action: prepare the patch the counts call for; compare the new #2271 and #2272 heads
+Next booking: 16 Dec 2026, 14:05 AEDT (`trig_01QzFwAsmbiNmdxbxQQjzMAZ`)
+Finished: 16 Dec 2026, 13:48:17 AEDT
