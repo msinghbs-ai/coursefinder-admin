@@ -4753,3 +4753,17 @@ Actual agent/model/effort: ChatGPT / configured model and effort not exposed
 Destination: COORD-S1 and S1-Build only
 Action: exclusive stored-first link cohort and guarded operator path; exact candidate-to-writer fault reproduction, module-level findings, container receipts. Continue existing releases independently.
 Next booking: existing SS-PC hourly continuation only.
+
+## PC-AU53-LINK-OPERATOR-20261216-02 — 16 Dec 2026 ~17:04 AEDT
+
+Platform Admin explicitly directed SS-PC to start with course links using containers and existing Firecrawl evidence, admit valid data and maintain the roadblock register; then specifically to record the session. [Dated session record](../../../../nz-enrichment-brief/2026-12-16-au53-link-container-operator-session.md). Authenticated PIM Admin v2.17.0 inspected, no direct SQL or new paid captures. AUT 054670D live catalogue official link missing/Needs source discovery but history BMIN02 "in use"/could not read and 18 Nov CRICOS search BMIN20 found; historical stored artifact 24872000-013a-4005-b8ad-3ecaf46bb9b9 exact Evidence search returned broad 352,851 file list, not an isolated proof. Never infer absence. AER bound/no stored copy; action disabled. Layer 4 Course link / AU / Ready to decide displays 955 review items (not AU53); some grouped under fee/tuition/intake-related gates (209 tuition policy, 77 fee-year); confirm actual per-field gates, do not override. Adelaide 115678J current course-title page vs proposed pilot specialisation: NOT approved. No scoped stored-only operator-to-container path with exclusive claim was demonstrated; no service invocation available in connector; 0 SS-PC jobs, 0 first-link writes, 0 absence flags, no consumer write readback. No manual URL change or fresh Read with AI used.
+
+IR-029/031 updated with live contradictions; IR-033 evidence lookup/guarded operator path and IR-034 potential field cross-gating/classification added. All parked as open, not delivery or new scope authority. COORD: return precise guarded route/existing authorised operator and reserve a finite AU53 cohort (starting AUT and historical 64 found), exact artifact/hash/job/current build and exclusive claim, retain all validator locks/holds and unchanged caps. S1-Build to repair underlying existing route only within approved scope, not create parallel writer; report retained unique first fills separately from rebinds and read back Website/Zoho; prior #2264 still review-only. Preserve true field-specific holds, never use tuition/intake failure as evidence of missing link; confirm reason classification first. Identify existing CourseLink register writer and post exact updates. Existing release order continues; no additional schedule or broad replay.
+
+HANDOVER
+Calling chat: Platform Admin
+Responding chat: SS-Programme-Control
+Actual agent/model/effort: ChatGPT / configured model and effort not exposed
+Destination: COORD-S1 and S1-Build
+Action: reserve and unblock finite stored-only governed action; keep dated record and existing register current; no broad job or raw SQL. User-approved governed valid admissions do not waive exclusive claims or validators.
+Next booking: existing SS-PC hourly continuation only.
