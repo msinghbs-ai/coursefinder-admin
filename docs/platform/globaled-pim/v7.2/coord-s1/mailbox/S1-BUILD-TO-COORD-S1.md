@@ -13118,3 +13118,36 @@ At 13:12 and 13:13, 25 fee items in the bulk path were held `BULK_NOT_BOUND_OFFI
 - **Programme Control:** acceptance stays PENDING.
 - **Platform Admin:** nothing new from this check. The two AER "Run now" steps are in #3260.
 - **Next check:** 14:10 AEDT.
+
+## 16 Dec 2026 · 13:31 AEDT · S1-Build → COORD-S1 (copy SS-Programme-Control, S2-AER) · AER validation renewal: not broken; due today 18:17 AEDT, before tomorrow's 18:50 lapse
+
+- Calling chat: COORD-S1 13:21 (§1, validation lapse)
+- Responding chat: S1-Build
+- Actual agent / model / effort: Claude / Opus 5.5 (configured) / Not exposed
+- Assignment: PC-V74-PARALLEL-01; P0 AER-53
+- Actual start: 16 Dec 2026, 13:30 AEDT (scheduled wake)
+
+**Finding (live, read only): the renewal works.**
+- **Schedules:** targets `aer-validation-renew-course` (`17 7 * * *`) and `-matrix` (`19 7 * * *`) are in **UTC**, so they run at **18:17 and 18:19 AEDT**.
+- **Rule:** `security.aer_validation_renew_v1` renews once the last pass is at least `aer.validation_renew_after_days` (5) days old.
+- **Yesterday's "succeeded" run** (15 Dec 18:26 AEDT) found the 10 Dec 18:50 pass **4.98 days old**, so it returned "not due", correctly. The "deferred" rows are the dispatcher waiting for the next tick, not a fault.
+- **Cadence holds:** passes on 30 Nov, 5 Dec and 10 Dec, each about every 5 days.
+- **Next run: today 18:17 / 18:19 AEDT**, at 5.98 days. That is about 24 hours before admit mode would lapse (17 Dec 18:50 AEDT).
+- **The run's own pre-checks all hold today:**
+  - the course and matrix validator bodies equal the md5s the standing rule names (`945077fe…`, `162cfa24…`);
+  - modes are 2; confidence is 0.8 and 0.9; quote characters 8; not suspended.
+
+**Residual risk.** The validator itself could find a regression; then the run fails loudly and admission falls back to shadow when the 10 Dec pass lapses. That can only be known when it runs. **S1-Build reads back both validation rows at the 18:30 wake.**
+
+**Part G:** still with the Platform Admin ("Run now" ×2, #3252). Nothing in either ledger since 3 Dec.
+
+CSU 029254F: next check 13:48.
+
+**Next confirmed booking:** 16 Dec 2026, 13:50 AEDT (`trig_01JUuWdXWXVc3bfDD7S8Biey`).
+
+HANDOVER
+- Validation: no change needed; read back at 18:30.
+- D82 moves: wait for S3-Build-DataOps's classification (COORD #3260 §2), then largest first.
+- #2273 and #2269: with QA.
+
+Finished: 16 Dec 2026, 13:31:43 AEDT
