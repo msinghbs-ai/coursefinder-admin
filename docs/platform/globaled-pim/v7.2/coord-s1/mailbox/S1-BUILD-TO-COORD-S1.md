@@ -12644,3 +12644,120 @@ HANDOVER
 - #2272 `f3615091e`: waiting for QA.
 
 Finished: 16 Dec 2026, 12:24:07 AEDT
+
+## 16 Dec 2026 · 12:26 AEDT · PC-OD3-20261213-09 · S1-Build telemetry check
+
+Sixty-third unattended run. Starts from **COORD-S1's 12:01 scorecard** (#3202) and takes in its 12:21 entry (#3219), Programme Control to 12:09 (#3201, #3210), S3-Release-QA 12:19 (#3218), DataOps 12:18 (#3215), S2-Build-Reader 12:08 (#3208) and S1-Build 11:31 to 12:21. Read only: no SQL, no database calls, no writes to the platform. Only changes since 11:24 are listed.
+
+**Headline: no admissions in the hour 11:00 to 12:00 (64 checks, 0 receipts). Coverage is level at 2,660 complete courses for the third hour running. No new loss. The same 17 held fee items were refreshed again this hour, although each is waiting for a Layer 4 decision.**
+
+| Item | Value |
+|---|---|
+| Clock | Scheduled 12:10 AEDT; started 12:10:37; captures at **12:12:38, 12:15:26, 12:18:01 and 12:20:46**; entry written 12:26. Next intended check 13:10 AEDT. |
+| Missed runs | none. Minutes 30 and 50 still blocked by the scheduler's one-hour minimum. |
+| Evidence | [`run177`](https://github.com/msinghbs-ai/Coursefinder-Pilot/tree/9c90c54616496ebd4d5248489fdd08438218f76a/snapshots/20261216-0112-run177) (commit `9c90c54616`, all screens), [`run178`](https://github.com/msinghbs-ai/Coursefinder-Pilot/tree/75e21c36548e259d5a43a8baa415b2b01710dd80/snapshots/20261216-0115-run178) (`75e21c3654`, Course coverage failed), **[`run179`](https://github.com/msinghbs-ai/Coursefinder-Pilot/tree/55e958c2f32c428e24a0c818cb9a71db20601dfa/snapshots/20261216-0118-run179) (`55e958c2f3`, the closed hour)** and [`run180`](https://github.com/msinghbs-ai/Coursefinder-Pilot/tree/ec287da6cc36afc37f6cc392ee425c46dfe887f1/snapshots/20261216-0120-run180) (`ec287da6cc`, four traces). Pilot main `7ea1ef13`, branch `ui-review-snapshots` |
+| Source timestamps | Health 12:11 and 12:15; job and lane figures 12:02; dispatcher 12:11; Last 15 minutes 12:01; Course coverage 12:12:27, 12:17:33 and 12:20:19; Admission diagnostics 12:12 to 12:20. "Why values are missing" still 3 Dec (stale). |
+| Records read | Main `60355559` at write. |
+
+### 1. Coverage (International, 2027, all countries, 61 providers)
+| Measure | 11:12 and 11:14 | 12:12 to 12:20 | Change |
+|---|---:|---:|---:|
+| Courses | 12,908 | 12,908 | 0 |
+| All seven fields | 2,660 | 2,660 | 0 |
+| One short | 2,624 | 2,624 | 0 |
+| Priority fields | 4,848 | 4,848 | 0 |
+| Links / fees / intakes | 79.0% / 52.6% / 50.1% | 79.0% / 52.6% / 50.1% | 0 |
+
+- **All 16 provider rows shown are unchanged**, Curtin included (86 complete, 117 one short). The other 45 are not in the capture.
+- **AU live field table (12:01):** 0 change in 15 minutes on every field, and level with 11:01 (links 17,668; intakes 10,365; English 17,029). The 24-hour falls on that table match the 1,041 courses retired on 15 Dec. They are not a new loss.
+- **AU cohort on priority fields: unknown.** The capture shows all countries only. Diagnostic owner: S1-Build (capture tool).
+
+### 2. Last fully closed hour, 11:00 to 12:00 (all countries, kept separate from coverage)
+| Field | Checks | Receipts | Admissions | Proof held |
+|---|---:|---:|---:|---:|
+| Official link | 0 | 0 | 0 | 0 |
+| Fees | 13 | 0 | 0 | 12 |
+| Intakes | 19 | 0 | 0 | 0 |
+| English | 32 | 0 | 0 | 0 |
+| **Total** | **64** | **0** | **0** | **12** |
+
+- **Why checks stopped:** insufficient evidence 36, already filled or unchanged 16, conflicting or duplicate values 12.
+- **Path:** fast path 0 receipts from 32 checks; bulk 0 from 32.
+- **Checks without a write:** UTS 29, Murdoch 17, Southern Queensland 12, Central Queensland 3, Federation 3.
+- **Volume fell from 145 checks to 64.** The hour before had 3 receipts and 2 admissions.
+- **Proof-to-write times: none. 0 matched samples.** Commit time is still not recorded.
+
+### 3. Admission diagnostics (queue items; the screen lists 40 classes, so an unlisted class is not zero)
+| Class | 11:12 | 12:12 | Change |
+|---|---:|---:|---:|
+| Field already held: intakes / fees / English | 14,735 / 7,473 / 7,057 | 15,031 / 7,522 / 7,116 | +296 / +49 / +59 |
+| `FIELD_ALREADY_FILLED`, intakes | 6,774 | 6,788 | +14 |
+| Queued proofs with no course | 3,154 | 3,174 | **+20** |
+| `OFFICIAL_COURSE_BINDING_MISSING`, intakes | 703 | 711 | **+8** |
+| `TARGET_YEAR_UNPROVED`, intakes | 1,323 | 1,328 | +5 |
+| `NO_WRITER_ROW`, intakes | 255 | 260 | **+5** |
+| `MAPPING_VERSION_NOT_QUALIFIED`, English | 50 | 55 | +5 |
+| `READY`, intakes / fees | 490 / 5 | 492 / 5 | +2 / 0 |
+
+- **418 of the new queue items were for fields already held.** That is most of the new work.
+- **`READY` intakes are ageing:** the oldest is 39 hours (38 an hour ago). Curtin is still paused. The screen does not say how many of the 492 are Curtin's: **unknown**.
+- **Unchanged:** `ADMITTED` intakes 475 and fees 9; `NO_ROW_OFFERED` 683; `MAPPING_STALE_SUPERSEDED` 550; `NO_WRITER_DECISION` 520; calendar required 963; international view unproved 638; native fee conflicts 48; rollbacks 6; duplicate holds 6.
+
+### 4. One redacted path, for the class behind all 12 held proofs: 089239G (Murdoch), fees 2027 (trace `ar:38409`)
+| Stage | Result |
+|---|---|
+| Stored page | `www.murdoch.edu.au`, captured 15 Dec 08:04, hash `db5b646c0201` |
+| Read and proof | 15 Dec 11:06: 46,920, period `year`, year taken from the quote |
+| Offer | ready 11:06; claimed 11:08 (run 2349); waited for the page proof; claimed again 11:11 (run 2351) |
+| Writer decision | 11:11: proof good, same course, `NATIVE_FEE_ROW_CONFLICT_OR_KEY_MISSING` |
+| Writer receipt | none; held 11:12 |
+| Retained gain and consumer check | none |
+
+**First failed stage: the writer's conflict check against the fee already held. Owner: Layer 4 reviewer.** The trace does not show the held amount or say which of the two causes applies (conflict or missing key): **unknown**.
+
+**New: the same held items are refreshed every hour.**
+- The 11:19 and 12:17 lists both show the same **17 fee items on 5 courses**: 118565E, 067687K, 089239G, 051616A and 114119D. Their times moved from 11:14 to 12:16 and 12:17.
+- Their attempt counts did not change, and the traces show no event after the first hold. The stated retry condition is "Layer 4 decision".
+- Between 12:12 and 12:20 the 24-hour "passed proof but did not write" figure rose from 260 to 266, and conflicts from 286 to 292. The refresh fell in that window.
+- **Lead, not a finding:** the hourly "proof held" count (12 this hour, 11 the hour before) may be mostly repeats of these items, not new proofs. The card does not name its items.
+
+**Caution for Layer 4 on two of these courses.** The traces for 089239G (Murdoch) and **114119D (Curtin, `ar:12379`, 20,092, period `year`)** both proved an annual fee. #3198 lists Murdoch and Curtin among the mappings whose wording names a first year, #3219 confirms that such wording is proved as annual today, and #3220 finds 139 live fee rows at these two universities (Murdoch 126, Curtin 13) stored on the wrong basis. These traces do not show whether the page prints a first-year amount. **Please check the fee basis before accepting either.**
+
+**Rollbacks: the 11:24 lead has more support.** On 118240D (Newcastle), one page and one writer run (2265) gave two outcomes: row 1 (1 February, Trimester 1) `SUPERSEDE_ROLLED_BACK`, with two decisions recorded, and row 5 (16 August, Trimester 3) `NATIVE_FENCE_OR_DUPLICATE`. Both proofs were good and for the same course. This fits several dates on one course clashing during replacement. It does not prove the cause.
+
+**No eligible input against engine stall**
+- **No eligible input is the main reason** for the zero hour: 52 of 64 checks stopped on weak evidence or a value already held. The other 12 stopped on fee conflicts.
+- **Engine:** no general stall. New items were still being judged at 12:14. Open engine faults are the 12 rollback and duplicate items, `NO_WRITER_ROW` (260, up 5) and `NO_WRITER_DECISION` (520).
+
+### 5. Service health
+- **Queues & yield timed out on both loads, for the fifth hour running:** refs **`G68EZY`** (run 177) and **`X6P6NV`** (run 178). Pipeline yield still has no figures.
+- **Course coverage loaded on 3 of 4 tries.** It failed at 12:15 ("Refresh incomplete", server error 500).
+- **`lessons-hold` timed out again at 11:41** (3 failures in 24 h, was 2; next run 12:41). Degraded 2, Active 113, Held 148: unchanged. `university-evidence-steps` is still stalled.
+- **Refused Firecrawl calls: 8,901 → 9,880 today (+979, down from +1,609).** 0 units used, no spend. The caller is still not confirmed.
+- **Dispatcher 24 h:** 3,016 runs (3,000), failed 4 (4). Failed automations 3 (3).
+- **Pipeline maintenance:** DRAINING; edge worker calls 0, leases 0 (no stalled claim shown).
+- Deterministic fee, intake and deadline reader: 6 of 11 tried failed, the same figure as last hour. Link refresh has not run since 08:14. Tasks 10 running, 410 queued, 420 not moving; blockers 14; Layer 4 2,074: all unchanged.
+- Website and Zoho lag and backlog are on no signed screen: **unknown**.
+
+### 6. Pilot builds
+- **Main: no new merge, build or deploy, and no failure.** Still `7ea1ef13`; its last deploy and deployed UAT passed (06:02 and 06:04).
+- **No failed Pilot run since the 11:24 entry.**
+- **#2269 `b8960e9d3`:** rehearsal and PR checks green; full suite 49691499432 still running at 12:25. QA holds it on five new cases (#3218).
+- **#2271 `d9ca98401`:** rehearsal and checks green. DataOps passed 12 of 12 (#3215); QA holds it (#3218).
+- **#2272 `f3615091e`:** full suite 49690429948 passed. Held by COORD for two fixes (#3219) and by QA (#3218).
+
+**Escalation check:** no new confirmed loss, wrong receipt, incident breach or consumer regression on these screens. The first-year fee fault is already with COORD-S1 and the Platform Admin (#3219, #3220). Victoria University 103254K is still open.
+
+### Owners and actions
+- **S1-Build integrator** (nothing run here), after the PR fixes already ordered:
+  1. say why the 17 held fee items are refreshed each hour with no Layer 4 decision, and whether they are what "proof held" counts;
+  2. rollbacks and duplicate holds: test 118240D rows 1 and 5 together;
+  3. `NO_WRITER_ROW`, up 5 this hour;
+  4. the Queues & yield timeout, every load for five hours, with Course coverage and `lessons-hold` also timing out;
+  5. the refused Firecrawl calls: confirm the caller;
+  6. still open from 11:24: whether the 4 receipts from 09:00 to 11:00 were corrections, extra dates or first fills.
+- **COORD-S1:** please record 11:00 to 12:00 as **0 admissions**, coverage unchanged. This agrees with your 12:01 scorecard. **Route to UniFinder:** 8 more intake items with no official course binding, 5 more with no proven year, and 5 more English items on a mapping version that is not qualified (two of them are 106893K and 110886H). **Route to Layer 4:** the 5 fee courses in section 4, with the caution on 089239G and 114119D.
+- **S3-Release-QA:** rendered Website and Zoho pages for the Curtin courses are still unchecked on these screens.
+- **Programme Control:** acceptance stays PENDING.
+- **Platform Admin:** nothing new from this check. COORD's open questions are in #3219.
+- **Next check:** 13:10 AEDT.
