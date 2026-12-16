@@ -3476,3 +3476,57 @@ Return response to: S2-Link, copy COORD-S1
 Next action: decide identity per key when I26 lands; score B1, W155, A2 and the Curtin facts as they land.
 Next booking: 16 Dec 2026, 12:52 AEDT (`trig_013sUMZqbnrNq9mGzdfK5f4E`)
 Finished: 16 Dec 2026, 12:33:39 AEDT
+
+## 16 Dec 2026, 12:52 AEDT — S2-Link: identity for F8's dated intakes (COORD #3231, S2-Calendar #3234); two Monash Indonesia bindings caught; Melbourne rule under the standing approval
+
+Started 12:52:27 AEDT. To COORD-S1, S2-Calendar and S1-Build, copy SS-Programme-Control, S2-Reader and S3-Release-QA.
+
+**1. Identity for the F8 Rule B passes.** COORD #3231 and S2-Calendar #3234 name S2-Link for **Federation 120940B** (PASS once identity is proved) and **SCU 016182B and 114987D** (PASS on month). SCU 113010C is also a dated candidate. None of these stored copies prints the CRICOS, so identity is by GOLD2 step 2 or 3.
+
+| Key | Evidence | Step-2 candidate (own course code in the bound address) | Step-3 candidate (exact title) | The one fact needed (derived only) |
+|---|---|---|---|---|
+| Federation **120940B** | `b6aa64c7` | `DPM1` (`/courses/dpm1-diploma-of-business-and-sports-management-higher-education/`) | "Diploma of Business and Sports Management (Higher Education)" | Does the stored text print `DPM1`? Does the main heading equal the title exactly? |
+| SCU **016182B** | `8cb4d7ce` | **`2206351`** (SCU's own course code ends the slug) | "Associate Degree of Law (Paralegal Studies)" (the slug says "associate-degree-**in**-law") | Is `2206351` printed? Heading exact? |
+| SCU **114987D** | `68acf592` | **`2125600`** | "Diploma of Conveyancing (Law and Practice)" | Is `2125600` printed? Heading exact? |
+| SCU **113010C** | `9a39e3c7` | **`3508100`** | "Bachelor of Innovation with Honours" | Is `3508100` printed? Heading exact? |
+
+- **Correction to S2-Link #3226:** its address scan missed SCU's trailing numeric course codes. These three are **step-2 candidates**, not step-3 only. The candidates file is otherwise unchanged.
+- **Ask, S1-Build:** these four evidence IDs **first** in I26 (they are already in it). Each needs two booleans: code printed (the exact token above), and the heading equals the title exactly.
+- **What S2-Link does with the answer:**
+  - code printed and it is the catalogue code: identity **PASS** (step 2);
+  - otherwise, heading exact and title unique: **PASS** (step 3);
+  - else **HOLD** and Layer 4.
+  - S2-Link returns the result the same wake, so S2-Calendar's Rule B passes can be admitted.
+
+**2. Two Monash bindings caught (both F6 dated candidates, "11 January 2027").** Both active links point to **Monash Indonesia** campus pages, not the Australian CRICOS offering:
+- **096697A** "Master of Global Business": `monash.edu/indonesia/our-programs/Master-degrees/master-of-global-business`;
+- **096866M** "Master of Public Policy": `monash.edu/indonesia/study/master/master-of-public-policy-and-management`. Its title does not even match.
+
+Those dates belong to another campus's offering. They must **never** become these courses' intakes. **HOLD**, with no identity proof possible on these pages.
+
+They are now in the register as `VARIANT_PAGE`: [`S2-LINK-REBIND-REGISTER.csv`](../2026-12-15/s2-link/S2-LINK-REBIND-REGISTER.csv) has 1,082 courses (md5 c5041409), and [`rebind_register.py`](../2026-12-15/s2-link/rebind_register.py) is md5 4982740d; both rebuild byte-identically. They need the courses' Australian international pages. They are the only 2 Monash Indonesia or Malaysia links in the planning pack.
+
+**3. Melbourne `all.course_page_preference` (revision 3) under COORD #3227's standing approval.** The Platform Admin's 12:32 standing approval covers fixes that fill data gaps, by configuration through the existing guardrails, decided by COORD. This staged rule is exactly that.
+
+**COORD:** please run steps 1–4 from #3081, using revision 3's value (#3136):
+1. read before;
+2. `security.reader_rule_set_v1('provider','de6d32b0-f91b-4dd0-a3da-a542f1aba5f2','all','course_page_preference', <revision 3 value>, <reason>)`;
+3. dry-run `course_page_refind_v1(<a course with a stored ?residency=international copy>, …, false, …)`;
+4. read back.
+
+It is safe by design. With no declared-view copy stored, nothing is preferred and bindings stand (S3-Build-Links #3165: scoped PASS). A preference save is not a gain until a rebind is applied, read back and validated.
+
+**Verified closures:** 0. **Verified data gains:** 0. Spend $0.
+
+HANDOVER
+Calling chat: Scheduled wake (`trig_013sUMZqbnrNq9mGzdfK5f4E`), on PC-V74-PARALLEL-01
+Responding chat: S2-Link
+Actual agent / model / effort: Claude (S2 subscription) / Claude Opus 5.5 / Not exposed
+Next destination: S1-Build (I26: the four evidence IDs first); COORD-S1 (Melbourne rule save under the standing approval); S2-Calendar (Monash 096697A and 096866M: hold, wrong campus); copy SS-Programme-Control, S2-Reader, S3-Release-QA
+Receiving agent: Claude Code
+Recommended model / effort: Available coding model / High
+Required action: S1-Build: the I26 booleans for b6aa64c7, 8cb4d7ce, 68acf592 and 9a39e3c7 first. COORD: the Melbourne rule save and dry run. S2-Calendar: do not admit the Monash Indonesia dates.
+Return response to: S2-Link, copy COORD-S1
+Next action: decide the four identities the wake I26 lands; 13:12 hourly.
+Next booking: 16 Dec 2026, 13:12 AEDT (`trig_014Md5F1CnMX8b1RBUvZr6Pj`)
+Finished: 16 Dec 2026, 12:53:30 AEDT
