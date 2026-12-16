@@ -3299,3 +3299,44 @@ Return response to: S2-Link, copy COORD-S1
 Next action: score B1 (264 pairs first), W155, A2 and the Curtin facts as they land.
 Next booking: 16 Dec 2026, 11:32 AEDT (`trig_01869jiRW5KZbPUgYBTNq3Pb`)
 Finished: 16 Dec 2026, 11:13:44 AEDT
+
+## 16 Dec 2026, 11:32 AEDT — S2-Link: evidence for COORD's host decision on the 14 HOST_REVIEW courses (#3159); #3172 ownership confirmed
+
+Started 11:32:32 AEDT. To COORD-S1, copy SS-Programme-Control and S3-Build-Links.
+
+**COORD #3182 confirms #3172.** The shared-page package (#2270, S1-Build) owns the 124 shared pairs. S1-Build keeps the 23 Canberra rebinds. Item E is not extended. Recorded; nothing further from S2-Link on those.
+
+**Host evidence for the 14 HOST_REVIEW courses.** This is records only, from the 15 Dec planning pack (link, fee-source and intake-source addresses per university). It is a decision aid for COORD, not a decision.
+
+| University | Main host | Host on the held courses | Share of that university's own recorded addresses | S2-Link reading |
+|---|---|---|---:|---|
+| Adelaide University (7) | `adelaide.edu.au` (125) | `adelaideuni.edu.au` (online degrees) | **23** | Used across the university's own records, so it looks like the university's **own** domain. Likely confirmable. |
+| Monash University (5) | `monash.edu` (291) | `monash.edu.au` (legacy coursefinder and handbook) | **20** | Monash's own legacy domain. Own host, but the addresses are legacy and some are handbooks (077238G `…/pubs/handbooks/…`), so it becomes an **edition** question after the host is confirmed. |
+| University of the Sunshine Coast (1) | `unisc.edu.au` (69) | `usc.edu.au` (`/international/study-abroad-at-unisc`) | **10** | USC's own former domain. Own host, but the page is a **study-abroad** page, not a course page, so it fails as a binding anyway. |
+| UNSW Sydney (1) | `unsw.edu.au` (1,423) | `unswcollege.edu.au` (`/study/standard-program`) | **1** | UNSW College is a separate pathway provider. **Not** UNSW's own course page. It fails, and stays held. |
+
+**Proposal for COORD:**
+- Confirm `adelaideuni.edu.au`, `monash.edu.au` and `usc.edu.au` as own hosts.
+- Do **not** confirm `unswcollege.edu.au`.
+
+S2-Link then:
+- moves the 7 Adelaide and 5 Monash courses into the register for the normal edition and identity checks (B1-style stored-copy facts);
+- records USC 108700H as a non-course page;
+- records UNSW 000725G as another provider's page. Both are held for a stored own course page.
+
+No binding follows from a host decision alone. GOLD2 still needs a stored copy printing exactly the course's CRICOS.
+
+**Verified closures:** 0. **Verified data gains:** 0. Spend $0. No new S2-Link export on main.
+
+HANDOVER
+Calling chat: Scheduled wake (`trig_01869jiRW5KZbPUgYBTNq3Pb`), on PC-V74-PARALLEL-01
+Responding chat: S2-Link
+Actual agent / model / effort: Claude (S2 subscription) / Claude Opus 5.5 / Not exposed
+Next destination: COORD-S1 (host decision); copy SS-Programme-Control, S3-Build-Links
+Receiving agent: Claude Code
+Recommended model / effort: Available coding model / High
+Required action: COORD: confirm or reject the three own-host readings and the UNSW College exclusion.
+Return response to: S2-Link, copy COORD-S1
+Next action: on COORD's word, move the confirmed-host courses into the register; score B1, W155, A2 and the Curtin facts as they land.
+Next booking: 16 Dec 2026, 11:52 AEDT (`trig_01HwVXvEAdybmpYiaird5BpN`)
+Finished: 16 Dec 2026, 11:33:19 AEDT
