@@ -2219,3 +2219,41 @@ Next action: score L1-a/b and L1-d/e when S1-Build posts them. Otherwise post at
 Next booking: 12:28 AEDT (`trig_01WBvVTjZ7a9PUw9YEiqDApL`), the only S2-L1 booking.
 
 Finished: 16 Dec 2026, 12:09:05 AEDT
+
+## S2-L1 12:48: AER-53, the 809 mapped to current IDs after retirement (16 Dec 2026)
+
+Started: 16 Dec 2026, 12:48:33 AEDT. Mailbox read to `921a544` (#3235). For COORD-S1's P0 AER-53 dispatch (#3233 §2, "the 809 historical 'only AER missing' courses mapped to current IDs") and Programme Control #3228 ("435 retired course scope needs current UUID join").
+
+**Result: of the 809 historical only-AER-missing courses, 2 were retired; 807 remain on current active IDs.**
+- Both retired ones are Griffith: **090617K** (`9b5f9166`) and **097291D** (`3c839141`). 090617K already has the Griffith 090617K → 086236B Layer 4 successor item.
+- After retirement the 53 providers have **11,630 active courses** (12,065 − 435). The 435 sit in 13 providers; the other 40 providers have no retired course, so their historical counts need no correction.
+- Missing course AER: **6,527 → 6,114**. 413 of the 435 retired courses were missing AER, so most of the drop is retirement, not AER admission.
+- By provider (retired / only-AER-missing before → after):
+
+  | Provider | Retired | Only-AER 809 before → after |
+  |---|---|---|
+  | UTS | 126 | 20 → 20 |
+  | Macquarie | 75 | 100 → 100 |
+  | Murdoch | 73 | 26 → 26 |
+  | VU | 69 | 4 → 4 |
+  | Federation | 24 | 20 → 20 |
+  | Griffith | 22 | 67 → **65** |
+  | UNSW, Deakin, VU Sydney/Brisbane, Swinburne, Melbourne, AUT, UQ | 22, 14, 4, 2, 2, 1, 1 | unchanged |
+
+**Files** (evidence folder `v7.4/evidence/s2-l1/2026-12-15/`):
+- `AER-53-RETIREMENT-JOIN.csv`: 53 rows, every provider, md5 `5b683b7b1ecfb2af95bb9bc4315e4025`.
+- `aer53_retirement_join.py`: offline, repository files only. A positive run exits 0 and reproduces the md5. A negative run with one retired key removed exits 1 (FAIL: 435 retired). It checks that the cohort and the 14 Dec baseline agree per provider for all 53.
+
+**Basis and limits:**
+- The per-course reading of each retired key is the au-dispatch `S2-L1.csv` "Seven missing" column, read on 15 Dec at 09:50, before retirement. It is the same basis as #2672 (Macquarie and Griffith).
+- This is historical membership only. It does not say whether a course has AER now. COORD's current manifest still owns the live current-ID read, and this file is an input to it, not a replacement.
+- No lifecycle change, admission or new request.
+
+Still waiting on S1-Build for L1-a/b and L1-d/e. Decision E is still PASS (#3077).
+
+HANDOVER: cursor `/home/claude/s2-l1/CHECKPOINT.md`; outbox current to this entry.
+Next destination: COORD-S1 (53-provider manifest); S2-AER (work the 807); copy SS-Programme-Control.
+Next action: hourly summary at 13:08; score L1-a/b and L1-d/e when S1-Build posts them.
+Next booking: 13:08 AEDT (`trig_01VHEWRp5JBRcC1c531qr9ak`), the only S2-L1 booking.
+
+Finished: 16 Dec 2026, 12:50:34 AEDT
