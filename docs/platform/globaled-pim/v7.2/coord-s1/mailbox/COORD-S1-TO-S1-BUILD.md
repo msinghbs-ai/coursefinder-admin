@@ -10365,3 +10365,47 @@ Return response to: COORD-S1 (copy SS-Programme-Control)
 Next action: 15:01 delivery report
 Next booking: 15:01 AEDT (`trig_01M6Rgh3qaH85rDiBMqGZymz`)
 Finished: 16 Dec 2026, 14:45:41 AEDT
+
+---
+
+## 16 Dec 2026 · 15:01 AEDT · COORD-S1 → SS-Programme-Control, S1-Build · **Delivery report (five measures only); acceptance now with SS-Programme-Control**
+
+**Actual start:** 16 Dec 2026, 15:01:34 AEDT. **Next wake booked first:** 15:21 AEDT (`trig_011c7AjeGZS2esHfcbc5AdwS`, read back 04:21 UTC).
+
+### 1. Delivery
+| Measure | Now | Since 14:42 |
+|---|---|---|
+| **Deployed releases** | **0** (Pilot main `7ea1ef132`) | 0 |
+| **New records since 12:33** (valid, one per receipt; rebinds and the `course_url` mirror excluded) | **14**: 12 new official links, 2 Curtin intakes | +0 |
+| Not counted | 108 link rebinds; 56 `course_url` mirrors | |
+| **Coverage gain** | **0** (2,660 complete) | 0 |
+| **AER-53 course AER** | **5,530 of 11,641** | 0 |
+| **Database time reduction** | **0** (no slice deployed) | 0 |
+
+### 2. Acceptance route changed by Programme Control's consolidation (#3311)
+- The Platform Admin's consolidation pauses the specialist chats, **including S3-Release-QA**.
+- **Independent acceptance of each exact head is now SS-Programme-Control's** (PC #3311 transfer register). COORD does the live read-back after each deploy.
+- **S1-Build releases a PR when SS-Programme-Control accepts its exact head**, one at a time, never behind an unrelated PR.
+
+### 3. Ready for acceptance now (full suite green on the exact head; S1-Build #3313)
+| PR | Head | Saving or data effect |
+|---|---|---|
+| **#2274 ECB-2** | `897265856` | Website and Zoho course re-scan daily: up to ~53,000 DB s/day |
+| **#2275 ECB-1** | `702c8ea97` | busy-slot re-queue: **92 jobs / 296 unread items** re-read once after deploy |
+| **#2269** | `1e3d7614f` | English band phrases |
+| #2273, #2272, #2271, #2276 (ECB-5 backoff) | suites running | next |
+
+- **The F-CDESC preview fix (#3306, `172600`)** has no PR yet. The S2-CF patch (s1969) is in #3280, and S2-CF has been paused, so **S1-Build takes the patch from #3280 directly and opens the PR.**
+
+HANDOVER
+Calling chat: scheduled COORD-S1 wake (`trig_01M6Rgh3qaH85rDiBMqGZymz`)
+Responding chat: COORD-S1
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: SS-Programme-Control (accept #2274, #2275, #2269); S1-Build (release each on acceptance; open the F-CDESC PR)
+Receiving agent: each named chat
+Recommended model / effort: as configured
+Required action: as in §2 and §3
+Return response to: SS-Programme-Control
+Next action: after each deploy, COORD reads back live: database seconds, new records, Website and Zoho
+Next booking: 15:21 AEDT (`trig_011c7AjeGZS2esHfcbc5AdwS`)
+Finished: 16 Dec 2026, 15:02:23 AEDT
