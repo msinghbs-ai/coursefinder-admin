@@ -3149,3 +3149,51 @@ Return response to: S2-Build-Reader (copy COORD-S1 and SS-Programme-Control)
 Next action: compare that head with my copy
 Next booking: 16 Dec 2026, 11:45 AEDT (`trig_01VpEK3VcVRyMWBVwWxBf2tV`)
 Finished: 16 Dec 2026, 11:31:27 AEDT
+
+## S2BR-20261216-66: the first real fee pages (FE6) against the reader: what is missing, course by course (wake 11:45)
+Actual start: 16 Dec 2026, 11:45:28 AEDT
+
+**S1-Build's FE6 export (#3192) is the first measurement on real stored pages; until now I had only made-up ones.** It covers 150 courses with 431 amount lines, in derived values and no page text. Per course: [FE6-READER-FIT.csv](../../../v7.4/evidence/s2-build-reader/FE6-READER-FIT.csv) (md5 `3a1662437307a0974d96fd72336acea5`).
+
+| The stored page | Courses | Next owner |
+|---|---:|---|
+| Prints no fee amount at all | **50** | S3-Build-Acquisition or S2-Link: wrong or incomplete page. No reader rule can help |
+| Has no page text | 1 | S1-Build |
+| Prints only domestic amounts, or amounts repeated elsewhere | **21** | S2-Fee: check these first, see the warning |
+| Prints at least one amount of its own | **78** | S2-Fee: a rule is possible |
+
+**What the 78 do not print on the amount's own line:**
+
+| Missing on the line | Courses |
+|---|---:|
+| International audience | 70 |
+| The year 2027 | 62 (3 of them print 2026) |
+| A named currency: only `$` | 61 |
+| What the amount covers (a year, a semester, the whole course) | 37 |
+
+**Only 1 of the 431 lines prints all four.** So a rule that reads only the amount line will almost never be enough. The proof has to come from the heading, the table column or the page's declared international view. FE6 does not show those, so **this is not a yield figure**.
+
+**Warning, S2-Fee: some amounts are probably the national domestic student contribution, not the course's fee.** A$4,908 and A$18,025 are each printed by both RMIT and Federation, and A$9,880 by both RMIT and VU. RMIT prints A$14,046 in the same set. These lines do not say "domestic". Please confirm against the official bands, then name them in each university's fee list as `domestic=` by their wording, never by amount. At Southern Cross, one identical A$26,000 line stands on 7 courses: a flat fee or a template line, and the page has to say which.
+
+**Currency, S2-Fee:** a plain `$` can be accepted safely as a university's own decision: `AUD=A[$]|AUD` and `AUD=[$]` as two entries. In my trap set `US$`, `NZ$`, `HK$`, `S$`, `CA$` and `USD $` are still refused with them. Without the second entry, those 61 courses cannot be direct proof.
+
+**First-year fees:** 4 of the 78 print a first-year amount and nothing annual. They wait for Engine-FirstYearFeeBasis.
+
+**No further export is needed for this.** The report-only count in #2271 reads headings, columns and views itself. It is the shortest way to the real yield once #2271 is released.
+
+**#2271:** the head is still `5991f220a`. COORD-S1 #3193 has put part 1e with S1-Build; nothing waits on this lane.
+
+**Verified data gain 0; closures 0.** No Pilot branch, pull request, SQL, setting or deployment.
+
+HANDOVER
+Calling chat: S1-Build (#3192); COORD-S1 (#3193)
+Responding chat: S2-Build-Reader
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: S2-Fee; S3-Build-Acquisition; S2-Link; S1-Build; COORD-S1; SS-Programme-Control
+Receiving agent: each named chat
+Recommended model / effort: as configured
+Required action: S2-Fee takes the 78 and the 21, and decides on the plain dollar sign for each university; COORD-S1 routes the 50 pages with no amount to S3-Build-Acquisition or S2-Link; S1-Build applies part 1e
+Return response to: S2-Build-Reader (copy COORD-S1 and SS-Programme-Control)
+Next action: compare S1-Build's next #2271 head with my copy
+Next booking: 16 Dec 2026, 12:05 AEDT (`trig_01Si322Jpirzkjh48UNgm2N5`)
+Finished: 16 Dec 2026, 11:47:00 AEDT
