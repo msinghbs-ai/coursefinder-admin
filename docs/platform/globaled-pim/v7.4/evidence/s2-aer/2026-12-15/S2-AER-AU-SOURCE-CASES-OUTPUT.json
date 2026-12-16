@@ -1,0 +1,85 @@
+{
+ "uow_rows": [
+  {
+   "cc": "IN",
+   "lvl": "Bachelor",
+   "col": "Group 1",
+   "grade": "10.5",
+   "v": null,
+   "s": "none"
+  },
+  {
+   "cc": "IN",
+   "lvl": "Bachelor",
+   "col": "Group 2",
+   "grade": "14",
+   "v": null,
+   "s": "none"
+  },
+  {
+   "cc": "IN",
+   "lvl": "Bachelor",
+   "col": "Group 3",
+   "grade": "16",
+   "v": null,
+   "s": "none"
+  },
+  {
+   "cc": "IN",
+   "lvl": "Bachelor",
+   "col": "Group 1",
+   "grade": "77%",
+   "v": 77,
+   "s": "percentage"
+  },
+  {
+   "cc": "IN",
+   "lvl": "Bachelor",
+   "col": "Group 2",
+   "grade": "84%",
+   "v": 84,
+   "s": "percentage"
+  },
+  {
+   "cc": "IN",
+   "lvl": "Bachelor",
+   "col": "Group 3",
+   "grade": "88%",
+   "v": 88,
+   "s": "percentage"
+  },
+  {
+   "cc": "NP",
+   "lvl": "Bachelor",
+   "col": "Group 1",
+   "grade": "3.0",
+   "v": null,
+   "s": "none"
+  },
+  {
+   "cc": "NP",
+   "lvl": "Bachelor",
+   "col": "Group 2",
+   "grade": "3.4",
+   "v": null,
+   "s": "none"
+  }
+ ],
+ "uow_dropped": [],
+ "uow_reason": null,
+ "cells": {
+  "8": null,
+  "14": null,
+  "25": null,
+  "10.5": null,
+  "77%": "percentage 77",
+  "3.4": null,
+  "3.4/4": null,
+  "2.6": null,
+  "2.61": null,
+  "8/18": null,
+  "25 points": "points 25",
+  "6 aggregate points": null,
+  "-": null
+ }
+}
