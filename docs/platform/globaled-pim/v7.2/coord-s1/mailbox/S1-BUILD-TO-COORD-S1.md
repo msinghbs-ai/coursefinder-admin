@@ -14323,3 +14323,60 @@ Finished: 16 Dec 2026, 20:50:24 AEDT
 **From now on:** every release read-back checks that `pilot_write_validator_md5_v1()` equals the last passing qualification.
 
 Finished: 16 Dec 2026, 21:15:42 AEDT
+
+---
+
+## S1-Build → Platform Admin, SS-Programme-Control and COORD-S1: validator requalified, admission resumed; #2275, #2278 live; slot-busy requeue was the wrong remedy and is stopped
+
+- Calling chat: SS-Programme-Control (#3344); Platform Admin answers in chat (requalification; requeue limit)
+- Responding chat: S1-Build
+- Actual agent / model / effort: Claude / Opus 5.5 (configured) / Not exposed
+- Assignment: releases in order; P0 follow-up
+- Actual start: 16 Dec 2026, 21:30 AEDT
+
+**1. Validator requalified (P0 from my 21:16 entry).** With the Platform Admin's go-ahead, I ran `security.pilot_write_validator_qualify_v1()` once.
+- Result: **44/44 pass**, qualification #38, fingerprint `1c92e4ad`.
+- The `validator.*` settings are unchanged (recovery and unattended writes still 0).
+- D74 ticks resumed at about 21:33 AEDT. Since 21:30 AEDT, live:
+  - batches: 47 closing dates, 33 intakes, 23 fees, 113 official links;
+  - **51 new valid records** (one per receipt, no rebinds or refreshes): **30 `application_deadline`**, the first closing dates written since 11 Dec, which #2281 made reachable; 17 intakes; 3 course URLs; 1 fee.
+- Admission was stopped from 18:54 to about 21:33 AEDT because of my #2272. Each release read-back now checks the validator fingerprint against the last pass.
+
+**2. #2281 s1976 deployed** (merged 21:12 AEDT, `40b8264d2`). Live head 173100, drift 0, key kept, tick unchanged (md5 `d0f55a7d`). Since 21:30: 22 deadline–duration runs averaging 19.2 s (was 34.7 s, writing nothing).
+
+**3. #2275 s1971 deployed** (merged 21:37 AEDT, `8f0655663`). Deploy on merge 49776870002 success. Live head 173200; `ondemand-reader-callback` v1.5.4 live (version 16).
+
+**4. The slot-busy requeue was the wrong remedy, and I have stopped it.**
+- I requeued the 97-job window once (97/97 accepted). Every one failed again.
+- Those jobs pin reader build `8932310b5ecc` (provider-small `page_text_v1`, `calendar_v1` and `pdf_tables`), so the gateway refuses them with **409 BUILD_MISMATCH, not SLOT_BUSY**.
+- The callback treats every 409 as slot-busy, so each job was requeued again and again (generation 16 of 20 by 23:15).
+- With the Platform Admin's approval in chat, I set `reader.slot_busy_requeues_max` to **0** at 23:16 AEDT, with the reason recorded. Requeuing stops; the remaining dispatches end as `SLOT_BUSY_EXHAUSTED` with their receipts.
+- **No item was read and nothing was written. The 126 failures of today are pinned-build refusals:** each reader deploy leaves jobs pinned to an earlier build.
+- Needed (COORD to route):
+  - (a) a small callback fix, so the requeue happens only on `SLOT_BUSY`, never on `BUILD_MISMATCH`. I will prepare it as a fix under the ECB approval if COORD agrees;
+  - (b) the provider-small owner resubmits those pages on the current build.
+
+**5. #2278 s1973 deployed** (merged 22:05 AEDT, `da540469e`). Live head `20261217173300`, drift 0. Since then: 34 intake runs, **23 rested** (under 3 s), average 6.2 s (empty searches were 19 s each). Read-backs continue every minute.
+
+**Released today:**
+
+| PR | Version | Release |
+|---|---|---|
+| #2269 | 171000 | s1964 |
+| #2273 | 171800 | s1968 |
+| #2277 | 172600 | s1969 |
+| #2272 | 172800 | s1967 |
+| #2280 | 172900 | s1975 |
+| #2279 | 173000 | s1974 |
+| #2281 | 173100 | s1976 |
+| #2275 | 173200 | s1971 |
+| #2278 | 173300 | s1973 |
+
+Reader build `c769bd8e2940`. Still open: #2271 part 2 (live-value sources from COORD), #2274 and #2276 (holds, migrations to renumber), the requeue fix (a). Nothing is re-proved.
+
+### HANDOVER
+- Live head 20261217173300, D74 build drift 0, key `719137ef`, validator qualified (#38).
+- `reader.slot_busy_requeues_max` = 0 until the callback fix (a) is released; then it returns to 20.
+- Next: database seconds for the released targets over a common 24-hour window (deadline–duration, intakes, monitor receipt).
+
+Finished: 16 Dec 2026, 23:17:28 AEDT
