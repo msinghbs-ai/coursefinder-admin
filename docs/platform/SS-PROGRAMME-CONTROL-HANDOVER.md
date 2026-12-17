@@ -27,6 +27,10 @@ Standing Platform Admin mandate PC-V73-20261214-06. Read the current mailbox REA
 
 <!-- PC-CHECKPOINT:START -->
 
+### PC-V743-AU53-16 · 18 Dec 2026 09:00 AEDT
+
+Platform Admin delegated routine config and admission decisions to PC within existing safeguards and approved all eight D1N deadlines and Engine-FeeScheduleScopedQualification by name. See PC outbox -16 for exact scope. S1-Build is sole Pilot writer. COORD independently qualifies. Begin existing qualified cohorts now. Dispatch is not a receipt. Verify batch start, retained changes and both surfaces. E1 and 065396D already retained. Newcastle five unsupported S2 rows withdrawn, locks preserved. 9813 zero eligible inserts, no resend.
+
 ### Checkpoint delta — 18 Dec 2026 08:21 AEDT (PC-V743-AU53-15)
 
 - Exact current Pilot main `0f89f71b8adbb433108667cd6914a6d436fade7a`, installed migrations through 20261217181000 (s2006/s2007/s2009); active fee-schedule-etl v42 metadata. #3525 independently reconciles 57 deadline first-fill keys (+45 distinct course coverage 5→50/440) and -13 accepts 2 first-year fees; +59 keys in these cohorts, no double credit or replay. Sunshine Coast 29/Swinburne 1 require exact receipt and both-consumer manifest. No comparable DB execution or container compute receipt.
