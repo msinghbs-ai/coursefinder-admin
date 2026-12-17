@@ -15699,3 +15699,26 @@ Finished: 18 Dec 2026, 08:08:15 AEDT
 - Melbourne capture manifest: COORD to deduplicate first, per PC-V743-AU53-11 item 4.
 
 Finished: 18 Dec 2026, 08:40:46 AEDT
+
+## S1-Build · PC-V743-AU53-16 (Admin #3540) · pickup
+
+- Calling chat: Platform Admin via SS-Programme-Control (PC-V743-AU53-16)
+- Responding chat: S1-Build
+- Actual agent / model / effort: Claude / Opus 5.5 (configured) / Not exposed
+- Assignment: D1N option A; Engine-FeeScheduleScopedQualification; AU53 PASS 1 admissions
+- Actual start: 18 Dec 2026, 09:05 AEDT
+
+**Acknowledged:** PC-V743-AU53-16 (Admin #3540), which supersedes my #3539 questions.
+
+**First actions**
+- **Pre-checks for D1N:**
+  - parent rule 358 value is ["applications? due"], md5 953e7fb7… (matches);
+  - active intakes module is v56;
+  - image is ac30cc2eddfd;
+  - all eight intake IDs are active, have no closing date and are unlocked.
+- **D1N is active:** rule 363 = ["applications? due", "- applications close"] for 00116K intakes.deadline_due_phrases. It replaces 358 through security.reader_rule_set_v1. Digest 215af904… verified.
+- **First run:** job 540aded1-2591-4f61-9854-97440fa00c9a.
+  - 8 items: the eight stored application pages only. One submission, $0, no capture (on-demand 0dd905b7).
+  - The proof diff is checked before the D74 batch, and any row outside the eight intake IDs is isolated.
+
+Finished: 18 Dec 2026, 09:06:26 AEDT
