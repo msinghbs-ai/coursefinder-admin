@@ -1,5 +1,7 @@
 # StudySearch Documentation — Current Document Index
 
+**Current design · [v7.4.3 AU53 reader and gate maintenance](platform/globaled-pim/v7.4/README.md)** · PC-V743-AU53-01 · 17 Dec 2026. Engine-ReaderGateMaintenance and UI-ReaderGateMaintenance are approved by name for S1-Build through gated deployment. Production acceptance is pending. No new cron, spend or activation authority.
+
 StudySearch was formerly called CourseFinder. Repository, file and technical names that still say "coursefinder" are kept for compatibility (`docs/platform/STUDYSEARCH-IDENTITY-INVENTORY.md`).
 
 **Status:** AUTHORITATIVE CURRENT-DOCUMENT ROUTER  

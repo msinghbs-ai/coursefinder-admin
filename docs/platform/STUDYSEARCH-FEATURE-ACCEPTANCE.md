@@ -1,5 +1,7 @@
 # StudySearch — Feature Completion and Autonomous Operation Acceptance Contract
 
+**Current design · [v7.4.3 AU53 reader and gate maintenance](globaled-pim/v7.4/README.md)** · PC-V743-AU53-01 · 17 Dec 2026. Engine-ReaderGateMaintenance and UI-ReaderGateMaintenance are approved by name for S1-Build through gated deployment. Production acceptance is pending. No new cron, spend or activation authority. Require the linked MAINT-01–08 and GATE-01–06 cases with real receipts.
+
 **Implementation and live metadata reference:** [Capability and Data-Population Inventory](inventory/STUDYSEARCH-CAPABILITY-AND-DATA-POPULATION-INVENTORY.md); linked source snapshots of all function signatures, automation catalogue, G2 settings and recorded plans. Validate against current production before marking F-substeps done.
 
 

@@ -1,5 +1,7 @@
 # Continuous Delivery Master Plan
 
+**Current design · [v7.4.3 AU53 reader and gate maintenance](globaled-pim/v7.4/README.md)** · PC-V743-AU53-01 · 17 Dec 2026. Engine-ReaderGateMaintenance and UI-ReaderGateMaintenance are approved by name for S1-Build through gated deployment. Production acceptance is pending. No new cron, spend or activation authority.
+
 **Backend audit update:** 02 Dec 2026 08:22 AEDT: Master Delta & Gap Governor engineering design and live contract audit recorded; s1533 / 20261211007000 reserved after s1530; runtime implementation/performance/production acceptance unproved. No production changes.
 
 **Version:** 0.1 (draft for Platform Admin review)

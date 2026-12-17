@@ -1,10 +1,14 @@
 # Recipe: fill one university's data gaps
 
-Version 0.5, 17 Dec 2026. Follows StudySearch v7.4.2 (PC-V742-GATES-01). Requested by the Platform Admin, 17 Dec 2026, 11:34 AEDT. Written by S2-Build-Reader from the University of Newcastle work.
+Version 0.6, 17 Dec 2026. Follows [StudySearch v7.4.3](globaled-pim/v7.4/README.md) (PC-V743-AU53-01). Requested by the Platform Admin, 17 Dec 2026, 11:34 AEDT. Written by S2-Build-Reader from the University of Newcastle work.
 
 **Status: in progress.** Every step has been run for Newcastle except parts of step 7 that need an engine change. This file is updated as each step is proved.
 
 **Use it when** a chat takes one university and must get its missing course links, fees, start dates, entry, English and descriptions ready and admitted.
+
+## Automatic maintenance comes first
+
+Run the existing field-specific flow across all eligible providers. A manual per-provider pass is for remaining exceptions. Resolve the active reader and gate together, reuse valid signed evidence, compare narrow changes on stored positives and negatives, qualify independently and fence any authorised activation. Preserve good values. Reconsider only affected keys. Record actual writes, completions and losses separately. Follow MAINT-01–08. The historical Newcastle results below are subject to the five additional exclusions in the current design.
 
 ## Rules that apply to every step
 

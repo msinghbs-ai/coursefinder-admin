@@ -213,3 +213,12 @@ Each writes only in its own outbox, addresses the dependency owner and copies CO
 | Build-UI | no timer (works in its open session) | **STARTED 22:28** (16 presentation reviews; UI-7 rows 22 and 23) |
 
 Offline review only for the three new roles: no implementation, live access, SQL or settings. They need a manual wake when their session ends; COORD-S1 gives the Platform Admin the wake text.
+
+
+## PC-V743-AU53-01 · 17 Dec 2026 23:51 AEDT
+
+Platform Admin approval recorded in SS-Programme-Control. The user approved v7.4.3 across AU53 and confirmed **“Approve both named PRs and gated deployment”** for **Engine-ReaderGateMaintenance** and **UI-ReaderGateMaintenance** in msinghbs-ai/Coursefinder-Pilot, including implementation and merge by S1-Build. Extend existing jobs and Admin controls. Only previously authorised and independently qualified scopes may activate automatically. Roll back to the prior approved version on regression. No new cron or spend.
+
+[Current design and acceptance](https://github.com/msinghbs-ai/coursefinder-admin/blob/main/docs/platform/globaled-pim/v7.4/README.md) · [COORD-S1](https://github.com/msinghbs-ai/coursefinder-admin/blob/main/docs/platform/globaled-pim/v7.4/COORD-S1.md) · [S1-Build](https://github.com/msinghbs-ai/coursefinder-admin/blob/main/docs/platform/globaled-pim/v7.4/S1-Build.md)
+
+This replaces the active v7.4.2 instructions. Keep the original decisions and evidence intact. COORD owns scope, qualification and sequencing. S1-Build is the sole Pilot writer and executor of the field-specific Melbourne path in #3463. Do not submit a second university run. Programme Control accepts independently. Require two unattended result-bearing cycles before marking automation live.

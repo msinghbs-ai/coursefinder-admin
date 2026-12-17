@@ -2,12 +2,16 @@
 
 **Internal architecture:** globalED PIM  
 **Customer-facing platform:** StudySearch (formerly CourseFinder)  
-**Current target:** v7.0, 29 November 2026 AEDT  
+**Current target:** [v7.4.3](v7.4/README.md), 17 December 2026 AEDT  
 **Status:** Versioned architecture rationale and history, not a new implementation mandate. The approved [Master Plan §6](../CONTINUOUS-DELIVERY-MASTER-PLAN.md#6-global-autonomous-pim-approved-design-and-development-entry-point-platform-admin-25-nov-2026-1842-aedt), [Agent Operating Model](../AGENT-OPERATING-MODEL.md), [Feature Acceptance](../STUDYSEARCH-FEATURE-ACCEPTANCE.md) and [Execution Register](../STUDYSEARCH-EXECUTION-REGISTER.md) remain authoritative.
 
 [Original illustrated nine-page PDF](globalED-PIM-Architecture-Evolution-v7.0.pdf) · [Platform Admin naming/versioning decision](https://github.com/msinghbs-ai/coursefinder-admin/pull/1293#issuecomment-7250517032)
 
-The architecture version numbers below are retrospective logical milestones, not historic software release, migration or document version numbers. The diagrams are reconstructions from dated design and implementation evidence, not claims that all boxes were deployed together on the indicated dates. v6.0 is the approved baseline; v7.0 is the present target refinement, not an accepted production state. This document consolidates the 28 November M3 architecture rationale and the 29 November illustrated evolution into repository-maintained source. Drive copies are convenience mirrors only.
+The architecture version numbers below are retrospective logical milestones, not historic software release, migration or document version numbers. The diagrams are reconstructions from dated design and implementation evidence, not claims that all boxes were deployed together on the indicated dates. v6.0 is the approved baseline; v7.0 was the November target. This document consolidates the 28 November M3 architecture rationale and the 29 November illustrated evolution into repository-maintained source. Drive copies are convenience mirrors only.
+
+## v7.4.3 AU53 maintenance · 17 December 2026
+
+[PC-V743-AU53-01](v7.4/README.md) extends the simplified v7.4.1 execution model and v7.4.2 proof gates with automatic maintenance, independent qualification, scoped recovery and Admin review. The 53 providers inherit qualified rules and retain their own evidence. See [current assignments](v7.4/evidence/au-dispatch/2026-12-15/V74-ROLE-BRIEFS.md). Runtime acceptance remains separate.
 
 ## Current backend refinement and audit
 

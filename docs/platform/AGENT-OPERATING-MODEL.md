@@ -307,7 +307,7 @@ Before escalating:
 ## Architecture name, version and design authority (Platform Admin, 29 Nov 2026)
 
 - **globalED PIM** is the internal architecture name. StudySearch stays the product and consumer brand; repository, schema, API and technical names are unchanged.
-- The approved baseline is **v6.0** (Master Plan §6, 25 Nov 2026). The current target refinement is **v7.0** (29 Nov 2026). Its history v1.0 to v7.0, diagrams and original PDF are in [`docs/platform/globaled-pim/README.md`](globaled-pim/README.md). v7.0 is a target, not accepted production, and changes no existing authority, acceptance or lane boundary.
+- The approved baseline is **v6.0** (Master Plan §6, 25 Nov 2026). The current target is [**v7.4.3 reader and gate maintenance**](globaled-pim/v7.4/README.md) (PC-V743-AU53-01, 17 Dec 2026). S1-Build owns both named Pilot changes. The three current roles supersede historical rosters. Production acceptance is pending. Its history v1.0 to v7.0, diagrams and original PDF are in [`docs/platform/globaled-pim/README.md`](globaled-pim/README.md). The original v7.0 design remains the historical reference.
 - **Design authority is this repository.** Every substantive design document, diagram and decision is written here first. M3 and Drive copies are coordination mirrors that link to it; they are never the design source, and no competing copy is made.
 - A material refinement is a v7.x entry in that document; the next major version follows only an approved architectural change.
 
