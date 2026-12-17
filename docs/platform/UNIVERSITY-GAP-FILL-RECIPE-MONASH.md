@@ -1,6 +1,6 @@
 # Recipe companion: Monash University worked example
 
-Version 0.1, 17 Dec 2026 16:35 AEDT. Written by S2-Reader at the Platform Admin's request (17 Dec 2026, 16:28 AEDT: "create a gap fill document recipe").
+Version 0.2, 17 Dec 2026 17:04 AEDT (v0.1 16:35). Written by S2-Reader at the Platform Admin's request (17 Dec 2026, 16:28 AEDT: "create a gap fill document recipe").
 
 This is a companion to the main recipe, `docs/platform/UNIVERSITY-GAP-FILL-RECIPE.md` (owned by S2-Build-Reader). It follows the same nine steps for a second university, records exactly which service routes were used, and lists the traps Monash added. The traps are proposed to S2-Build-Reader for the main recipe's trap table; this file does not change it.
 
@@ -15,6 +15,7 @@ The register's address and raw pages are not in this file, because the repositor
 | Missing values (7 fields) | 1,848 at 15:20 AEDT |
 | Of which | 1,091 in the 182 unlinked courses (scope), 479 absent on the page, 278 open on linked courses |
 | Admitted today | Description +8 (311 → 319), intakes +1 (301 → 302) |
+| After holds (17:03) | 537 active, 402 linked, 135 in Layer 4; missing values 1,566 |
 
 ## The steps, with the routes used
 
@@ -25,10 +26,11 @@ The register's address and raw pages are not in this file, because the repositor
 | 3 | Identity sort | 182 unlinked: R 76, D 17, N 5, P 6, O 9, C 69 | Stored page text (`reader_job_results`, route `page_text_v1`), `security.course_page_refind_report_v1(provider)` |
 | 4 | Sheet tabs | "Monash 2027", Overview and Changes rows, Course gaps columns N–O | Sheets connector; read back |
 | 5 | Stored copies first | 2,082 stored current course pages, 421 codes; no new link provable from them | `public.svc_ondemand_submit_v1` (routes `fields_v1`, `description_summary_v1`), skip filter off with `set_config('ondemand.skip_filled','off',true)` for re-proves |
-| 6 | Capture | Approved 16:28; refused by the daily on-demand credit limit | `security.ondemand_page_capture_v2(provider, url, reason, 'claude_session', 'direct_first', null)` |
+| 6 | Capture | Limit restored 300 → 40,000 (Platform Admin 16:48). 34 credits: 3 research-degree pages stored; 24 bound `/study/course/<code>` pages return 404 or the Monash sign-in, while live codes redirect to a find-a-course page | `security.ondemand_page_capture_v2(provider, url, reason, 'claude_session', 'direct_first', null)`; page text with route `page_text_v1` |
 | 7 | Reader settings | Not started: the v27 intake wording needs verified 2027 trimester and term dates | `uni_adapter_mapping_save_v1`, `uni_adapter_mapping_qualify_v2` (activation is a separate approval) |
 | 8 | Admit | 8 descriptions admitted, 34 to Layer 4 | `security.d74_description_batch_v1(provider, year, limit)`, read back with `security.d74_batch_readback_v1(batch)` |
-| 8b | Link decisions to Layer 4 | 15 courses added to the Course page needed list | `security.course_page_needed_add_v1(course, url, reason, lane, evidence, item)` |
+| 8a | Offering holds | 47 research degrees held as not offered through a course page; 46 refused only because a page is bound | `security.course_offering_hold_v1(ids, {"course_lists": [...]}, reason, approved_by)` |
+| 8b | Link decisions to Layer 4 | 97 courses added to the Course page needed list; all 135 unlinked Monash courses are now open there | `security.course_page_needed_add_v1(course, url, reason, lane, evidence, item)` |
 | 9 | Record | Admin #3428, #3429 and this entry; Course gaps columns N–O for 180 Monash rows | Outbox; md5 at the merge commit |
 
 ## Identity states used for unlinked courses
@@ -65,11 +67,14 @@ The register's address and raw pages are not in this file, because the repositor
 | An AI summary read is not a $0 stored read | Route `description_summary_v1` reports an estimated cost. Say so in the reason text and the outbox |
 | Joint research degrees are often really offered | Monash advertises joint PhD programs. Record "not offered through a course page of its own", not "not offered" |
 | A multi-course guide PDF (66 codes) makes the refind report show conflicts | Ignore guides as course pages; S1-Build P0 item 5 |
+| Monash's own course search finds nothing by CRICOS code, even for a linked course (control 0101140: 0 results) | A "0 results" search page is not evidence that a course is not offered. Run a control with a known live code first |
+| An old course URL returns 404 | Check a live code on the same URL pattern first. At Monash, live `/study/course/<code>` addresses redirect to `/study/courses/find-a-course/<slug>-<code>`; the 24 bound ones did not |
+| A hold is approved but the route refuses it for a bound page | Put the course on the Layer 4 Course page needed list with the approval and the evidence, so a person can record no page |
 | Times typed into reason texts | Read the clock (`TZ=Australia/Melbourne date`) for every reason text, heading and finish line |
 
 ## Still open at Monash
 
-1. The on-demand daily credit limit (the Platform Admin's setting) blocks all captures for A and C.
+1. Done: the on-demand limit was restored by the Platform Admin's approval (16:48).
 2. S1-Build: a generic release of unproven bound pages (blocks holds for 105 courses), the global link-search queue, and the stale intake dispositions.
 3. Layer 4 (a person decides): 95 unlinked Monash courses are open on the Course page needed list. S2-Reader added 15 of them on 17 Dec through `security.course_page_needed_add_v1`: 9 superseded codes, 3 partner awards and 3 non-award registrations, each with its bound page, its stored copy and the reason. The other 8 superseded, partner and non-award courses (3, 3 and 2) were already open there. 34 descriptions are also in Layer 4.
 4. Reader settings v27 (term and trimester wording) after verified 2027 dates are stored.
