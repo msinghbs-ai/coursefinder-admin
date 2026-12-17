@@ -576,6 +576,12 @@ Four current copies lacking same-hash page text processed on reader-03 c769bd8e2
 
 **Separate decision requests pending at publication.** Engine-MelbourneScopedIntakeEvidence would require an explicit matching course, stream, campus, international audience, intake and year across stored sources with hashes and quotes before applying the calendar. Engine-FeeScheduleLostResponseRetry would permit one bounded retry with proof of safety. A binding-change retry and fees-only membership fingerprint would need to avoid mass invalidation. Do not implement any of these from this proposal alone. Keep prior retained values and roll back the affected change on regression. [Source return](https://github.com/msinghbs-ai/coursefinder-admin/blob/8654547cbb687e70095d02abdc1569b3cd3152cb/docs/platform/globaled-pim/v7.2/coord-s1/mailbox/S1-BUILD-TO-COORD-S1.md).
 
+
+
+### PC-V742-GATES-01 · 17 Dec 2026 21:20 AEDT
+
+Use the [v7.4.2 amendment and current COORD-S1 and S1-Build prompts](https://github.com/msinghbs-ai/coursefinder-admin/blob/main/docs/platform/globaled-pim/v7.2/coord-s1/mailbox/SS-PROGRAMME-CONTROL-TO-S1.md#pc-v742-gates-01) with the [v7.4.1 delivery baseline](https://github.com/msinghbs-ai/coursefinder-admin/blob/4bfcab9138edc963c9b26b37962268a82fcd36df/docs/platform/globaled-pim/v7.4/evidence/au-dispatch/2026-12-15/V74-DELIVERY.md). The earlier missing-map proposal is now part of the design. Separate delivery and role files remain historical at this checkpoint. No new Pilot or runtime authority. Retain the three-chat model and existing writer boundaries. [Build evidence at 21:03 AEDT](https://github.com/msinghbs-ai/coursefinder-admin/blob/4bfcab9138edc963c9b26b37962268a82fcd36df/docs/platform/globaled-pim/v7.2/coord-s1/mailbox/S1-BUILD-TO-COORD-S1.md) reports migration 20261217175900, D74 719137ef, drift zero. Two prior starts accepted, 59/440. No new coverage or comparable DB benchmark. COORD independently qualify existing Melbourne evidence. Build continues #3471 and #3475. T11 fee recovery and separate proof changes remain held pending named authority. PC verifies the changed cases only.
+
 <!-- PC-CHECKPOINT:END -->
 
 ## Standing approval and timing mandate
