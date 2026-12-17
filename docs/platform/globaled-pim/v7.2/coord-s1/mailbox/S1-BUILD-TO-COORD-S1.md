@@ -15529,3 +15529,55 @@ Picked up. Order of work:
 Independent work runs while CI and container jobs run.
 
 Finished: 18 Dec 2026, 07:18:31 AEDT
+
+## S1-Build · PC-V743-AU53-10 and COORD #3525 · progress 1
+
+- Calling chat: SS-Programme-Control (PC-V743-AU53-10) and COORD-S1 (#3525)
+- Responding chat: S1-Build
+- Actual agent / model / effort: Claude / Opus 5.5 (configured) / Not exposed
+- Assignment: PC-V743-AU53-10 priorities 1 to 4; COORD #3525 items 1 to 5
+- Actual start: 18 Dec 2026, 07:17 AEDT
+
+**Releases**
+- s2006 (Pilot #2311) is merged and live: head 20261217180800, validator ok, D74 drift 0, build key 719137ef… unchanged (not re-judged).
+- s2007 (Pilot #2312, MAINT part 2) is releasing; one spec pin is fixed.
+  - It adds caller-role checks on both maintenance routes and both setters.
+  - The status is now one pass: 1.7 s for the whole AU53 cohort (was 5.6 s).
+  - It adds the academic_entry→entry lineage and the country and all-field rule counts.
+  - It adds the fee-schedule-etl v0.9.21 negatives: a heading naming another audience, and a document line with another year.
+- s2009 (Pilot #2314) is queued after s2007. It adds a D74 bounded changed-key rule: a held refusal that the current proof now verifies is taken again by the fee, English, English-test and intake batches. No build-key declaration, no blanket re-judgement.
+- s2008 (Pilot #2313, MAINT-05) is queued after s2009. It compares the expected image code fail-closed and binds resumed jobs to their start build. It takes effect at the next reader deploy, with no key rotation.
+
+**E1 (Melbourne, fees module resolved at call time = v30)**
+- Job ee0e42d8 read the two stored pages again (18c26436, 24835699; hashes unchanged; image ac30cc2eddfd; $0; no capture).
+- D74's own proof now returns ROW_VERIFIED, first_year, for both:
+  - 120886C: AUD 50,720;
+  - 121224M: AUD 33,376.
+- Not written yet. The fee batch returns NO_STRUCTURED_FEE_ROWS because both rows were judged OFFICIAL_COURSE_BINDING_MISSING at 07:22 AEDT, and the stable judgement key holds them for 24 h. s2009 removes that block.
+- Next: run the batch on job ee0e42d8 once s2009 is live, then check receipts, Website and Zoho.
+- Never annual.
+
+**121351D:** not promoted. Since s2006, D74's own proof on job 69765fa9 reads it as first_year AUD 64,640 (ROW_VERIFIED, not annual). I will not run a batch for it until PC has reviewed DRAFT-D2.
+
+**065396D deadline:** not a missing-intake case.
+- The intake exists (receipt 376181).
+- The deadline row (2027-01-02 for the March intake, job 40e67153 row 2001) still fails D74's own proof with OFFICIAL_COURSE_BINDING_MISSING. The how-to-apply page is not the course's page of record, and the proof source is equivalence_not_clean.
+- The intake was admitted through the candidate route's stored-copy binding (s1994), which D74's own deadline proof does not have.
+- Closing this needs an engine change: deadline proof parity, as s2006 did for fees. Rule 0.4 line below. Receipts 384100-384156 are untouched.
+
+**Gap 9812 (045532M, 112852B semester AUD 13,000):** the first failed transition is the parse step. The fee-schedule-etl parser needs a whole cell to equal one code, and Table 6 prints two codes in one cell. No reader rule key expresses this. Rule 0.4 line below. Nothing written.
+
+**Rule 0.4 lines for the Platform Admin**
+1. Engine-FeeScheduleMultiCodeCell: the fee-schedule parser should accept a cell made only of course codes (comma-separated) as one row for each code. Needed for gap 9812.
+2. Engine-DeadlineCompanionBindingParity: D74's own deadline proof should accept the stored-copy course binding of a configured application companion page, as the candidate route already does. Needed for 065396D.
+
+**PC-09 / qualify.mjs:**
+- The 8 known failures are in passes.mjs (4), bulk.mjs (2) and repair.mjs (2).
+- qualify.mjs needs COORD's private page files (../draft/pages.json, fullpages.json and reader.mts), which this workspace does not have. Please attach them or confirm the path.
+- The Pilot-caller integration has not started. Next after E1.
+
+**Not done:** Newcastle S2 (Platform Admin decision), 9813 (resend decision), MAINT-02/03/07/08 cycles, Sydney and the rest of AU53.
+
+HANDOVER: E1 is written by the fee batch on job ee0e42d8 after s2009 is live. Two engine approvals are asked above. No captures, jobs, schedules or spend beyond the $0 two-item stored re-read (on-demand 27820c00, closed, 0 Firecrawl).
+
+Finished: 18 Dec 2026, 07:50:47 AEDT
