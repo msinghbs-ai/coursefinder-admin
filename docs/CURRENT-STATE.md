@@ -1,3 +1,5 @@
+s2013 fee-schedule-etl v0.9.24: listed-code schedules read only the proven table block; literal code occurrences
+
 s2012 scoped fee registration inherits the identical document's qualification with typed row provenance; contiguous heading block
 
 s2011 D74 deadline proof accepts the candidate route's configured companion binding (printed code only)
