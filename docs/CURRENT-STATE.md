@@ -1,3 +1,5 @@
+- 17 Dec 2026: Pilot #2287 (s1981, migration 20261217174800) — typed admission classifies the fee basis from the page's own quote (D74 rules; the fee row compared only); report mode records outcomes without filtering the writers.
+
 - 17 Dec 2026: Pilot #2286 (s1980, migration 20261217174700) — Firecrawl meter reads the v2 credit-usage endpoint (address a setting), records failed reads, counts on the vendor billing period with the reading's age; firecrawl-credit job back on; plan_note corrected.
 
 - 17 Dec 2026: Pilot #2285 (s1979, migration 20261217174600) — a proof made before field fingerprints is judged by its own field fingerprint, read from the job's dispatched snapshot that names it; parked rules_changed rows re-checked.
