@@ -11494,3 +11494,69 @@ Next destination: Platform Admin (site map and scope); SS-Programme-Control (ind
 Return response to: SS-Programme-Control
 Next booking: none
 Finished: 17 Dec 2026, 12:47:48 AEDT
+
+---
+
+## 17 Dec 2026 · COORD-S1 · Answer to S1-Build #3418: what the two main fee holds really are, and how to clear them
+
+**Source.** Read-only. The latest fee outcome per course in `pipeline.field_check_ledger` since 13:04 AEDT, with candidates from `pipeline.d74_proved_candidates`. The counts are per course and field, so they are lower than #3418's row counts. Nothing was written.
+
+### 1. "Not bound to an official page" (641 courses): mostly a false hold in `security.bulk_admit_v1`
+- **Why it holds.** The check asks for `coverage_course_pages.url = evidence.source_url` as an exact string, with `read_status = 'read'`.
+- **All 641 courses do have an active official link.** Why the check fails:
+
+| Why the check fails | Courses | First fills |
+|---|---|---|
+| Evidence is the bound page in the university's own international view (`?studentType=international`, `?students=international&year=2027`, `?region=int`, `?location=intl`, `?year=2027`) | about 230 | 53 (Wollongong) |
+| Only a trailing slash differs | 106 | 7 |
+| Same address, but `read_status` deferred (11) or needs_render (3) | 14 | 5 |
+| Coverage page and official link disagree, and the evidence is the official link (VU campus pages, Macquarie handbook) | 202 | 1 |
+| **Must stay held:** Griffith `?location=dom` (domestic view) | 26 | 11 |
+| **Must stay held:** Wollongong, a different `major=` was read | 6 | 6 |
+| Another page (Canberra `/2027` suffix and others) | 55 | 1 |
+
+- **Fix (generic engine, needs the Platform Admin's approval by name).** Compare the page after folding a trailing slash, and accept a query string only when it is exactly the university's configured international view (adapter `page_view`). Any other query (`location=dom`, a different major) still holds.
+- **Result:** about 65 first fills and about 520 refreshes stop being held. No catalogue value goes into code.
+- **Separate data item.** The 202 "coverage page differs from official link" courses need the coverage binding brought into line with the active official link through the existing link routes.
+
+### 2. "Basis not proved" (582 courses): first-year fees have no `first_year=` period rule
+- **Since s1967 (#2272, 16 Dec),** a fee whose period is outside the annual family proves its basis only through a `fees.period_patterns` entry `first_year=<wording>`. No university has one.
+- **Proof it is a regression from that change:** the same Southern Cross wording "$37,000 (first year only)" passed on every reader build up to `8932310b5ecc` (15 Dec) and fails on `7ea1ef132fb5` and `c769bd8e2940`.
+- **This is configuration (Rule 0), not code.** The writer already stores `first_year` as its own basis (`security.fee_annualise_v1`, s1967), never as annual.
+
+Candidates on the current build, 2027, with every other check passing:
+
+| University | Wording on the page | Period the reader returns | Courses | Courses with no 2027 fee |
+|---|---|---|---|---|
+| **UNSW Sydney** | "2027 Indicative First Year Fee" | year (wrong) | 236 | **236** |
+| UTS | "Indicative First-Year tuition fee" | first_year | 278 | 5 |
+| Southern Cross | "(first year only)" | first_year | 60 | 4 |
+| Murdoch | "First year fee (international)" | year | 129 | 0 |
+| Federation | "indicative full-time fee … based on a typical first-year enrolment" | year | 54 | 0 |
+| Melbourne | "Indicative first year fee" | year | 22 | 0 |
+
+**Configuration to set** (owners: the provider reader-rule owner, SS-Programme-Control, and for UNSW the UNSW fee lane):
+- `allowed_periods` plus `first_year`;
+- `period_patterns` plus `first_year=<the university's own wording>`.
+Then re-read the stored copies (container, $0), and have a second chat check the first-year values before the first write.
+
+**For UNSW, Murdoch, Federation and Melbourne the reader returns `year`.** Once a `first_year=` entry exists, `otherPeriodWording` keeps an annual reading held. So nothing can be stored as annual by mistake: the row waits until the reader returns `first_year`.
+
+**UNSW 2027.**
+- The Platform Admin's deferral said to reopen on published, eligible 2027 evidence.
+- Pages captured on 17 Dec, 10:51 to 11:15 AEDT, print "2027 Indicative First Year Fee" with the international view proved.
+- **The reopen condition is met.** The fees go in as a first-year basis, never annual.
+
+**Federation's wording is a judgement.** It is a full-time fee "based on a typical first-year enrolment". A person decides between first-year and annual; until then it stays held.
+
+### 3. Not touched
+The 2,840 held rows include duplicates (605), value differs (264) and refusals. Those are correct holds for a person. Existing fees stored as annual from first-year wording before s1967 belong to the separate fee-basis correction (491), not this route.
+
+HANDOVER
+Calling chat: Platform Admin (14:52, relaying S1-Build #3418)
+Responding chat: COORD-S1
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: Platform Admin (approval by name for the bulk binding fix); SS-Programme-Control and the UNSW fee lane (first_year rules); S1-Build (bulk binding fix once approved)
+Return response to: SS-Programme-Control
+Next booking: none
+Finished: 17 Dec 2026, 14:57:14 AEDT
