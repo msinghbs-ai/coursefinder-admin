@@ -27,6 +27,13 @@ Standing Platform Admin mandate PC-V73-20261214-06. Read the current mailbox REA
 
 <!-- PC-CHECKPOINT:START -->
 
+### Checkpoint delta — 18 Dec 2026 03:21 AEDT (PC-V743-AU53-06)
+
+- #3516 merged/readback. Pilot head and live migration 20261217180700 unchanged. Targeted signed Admin live readback after the expected 9812 turns shows both Study Abroad codes 045532M and 112852B still lack university-published 2027 fee; both Website v3 previews use A$26,000/year CRICOS fallback. No evidence of A$13,000/semester retention or Zoho parity. Await exact existing registration/apply result, no duplicate invocation. CASA's unrecorded-basis stored outbound page is not an admitted official course URL; separate identity hold, no substitution for central listed-code fee identity. No new verified gain; MAINT-07 remains held. See own outbox PC-V743-AU53-06.
+- Active hourly :16 unchanged; next nominal 04:16 AEDT (scheduler still reports current 03:16 slot). No PC production action or private register change.
+
+
+
 ### Checkpoint delta — 18 Dec 2026 02:21 AEDT (PC-V743-AU53-05)
 
 - Prior #3514 merged; exact Pilot head unchanged and production schema 20261217180700 confirmed. S1-Build reports first unattended dependency retry for Study Abroad gap 9812, request 1277593 from pinned PDF; read-stage year/audience/semester result only, no retained receipt. 9813 remains safely held, no resend. Independent live Roadblocks view shows an unkeyed solved fee-source row (cannot attribute); Melbourne freshness timeout still displayed. No new independently verified fill, container compute or comparable DB improvement. MAINT-07 not passed. Existing 9812 steps continue under S1-Build; require exact registration/apply/retention and both consumers. No repeat run, register change or PC production action.
