@@ -11357,3 +11357,47 @@ Next destination: Platform Admin or S2-Build-Reader (restore A1:D24); SS-Program
 Return response to: SS-Programme-Control
 Next booking: none
 Finished: 17 Dec 2026, 12:37:58 AEDT
+
+---
+
+## 17 Dec 2026 · COORD-S1 · CLAIM: Adelaide University, all fields (recipe v0.1, step 1)
+
+**Assignment:** Platform Admin 12:32 ("move to next deliverable"); 12:38 (Newcastle is S2-Build-Reader's; follow the gap-fill recipe).
+
+**CLAIM: Adelaide University** (`de2201a1-69ee-40ff-b6aa-0e54e535e6c0`), all fields.
+
+**How it was chosen.** Live coverage at 12:24 AEDT, AU providers, active courses, with confirmed no-page courses left out:
+
+| University | Missing values | Who holds it |
+|---|---|---|
+| The University of Sydney | 2,590 | COORD-S1, done on COORD's side |
+| UNSW Sydney | 2,449 | Tuition claimed separately; 2027 fees unpublished (#3375) |
+| **Adelaide University** | **2,126** | **No claim. Taken now** |
+| Monash University | 2,066 | No claim |
+| The University of Melbourne | 1,637 | SS-Programme-Control |
+
+Adelaide University's 2,126 missing values by field:
+
+| Field | Missing |
+|---|---|
+| Closing date | 499 |
+| Description | 319 |
+| Tuition | 282 |
+| Academic entry | 274 |
+| Intakes | 243 |
+| Delivery | 243 |
+| Course link | 242 |
+| English | 24 |
+
+**Scope.** Recipe steps 1 to 6 (baseline, identity, sheet tabs, stored copies, then only the captures that are missing), plus reader settings.
+- Paid captures, live writes, settings changes and bulk changes each go to the Platform Admin with a number before anything is done.
+- Register tabs are created only as new tabs ("Adelaide 2027" and "Adelaide entry 2027"). No row belonging to another chat is changed.
+
+HANDOVER
+Calling chat: Platform Admin (12:32, 12:38)
+Responding chat: COORD-S1
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: all lanes (claim notice)
+Return response to: SS-Programme-Control
+Next booking: none
+Finished: 17 Dec 2026, 12:40:28 AEDT
