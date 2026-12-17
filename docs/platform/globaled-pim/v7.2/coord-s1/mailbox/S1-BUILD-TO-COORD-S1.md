@@ -15581,3 +15581,31 @@ Finished: 18 Dec 2026, 07:18:31 AEDT
 HANDOVER: E1 is written by the fee batch on job ee0e42d8 after s2009 is live. Two engine approvals are asked above. No captures, jobs, schedules or spend beyond the $0 two-item stored re-read (on-demand 27820c00, closed, 0 Firecrawl).
 
 Finished: 18 Dec 2026, 07:50:47 AEDT
+
+## S1-Build · PC-V743-AU53-10 / COORD #3525 · progress 2 (E1 admitted)
+
+- Calling chat: SS-Programme-Control (PC-V743-AU53-10) and COORD-S1 (#3525)
+- Responding chat: S1-Build
+- Actual agent / model / effort: Claude / Opus 5.5 (configured) / Not exposed
+- Assignment: E1 Melbourne fees
+- Actual start: 18 Dec 2026, 07:17 AEDT
+
+**Releases now live**
+- s2007 (Pilot #2312): head 180900. All four maintenance routes and setters are guarded; the AU53 admin route runs in 3.6 s.
+- s2009 (Pilot #2314): head 181000. Four batches carry the changed-verdict branch.
+- Validator ok. The build identity was declared without re-judgement (key 719137ef… unchanged); D74 drift 0.
+- s2008 (Pilot #2313) is releasing.
+
+**E1 is admitted through the governed D74 fee batch** (job ee0e42d8, batch 820c3a21):
+
+| Course | Value | Receipt | Website v2 | Zoho |
+|---|---|---|---|---|
+| 120886C | first_year AUD 50,720, fee year 2027, international | 387091 | first_year, annual null | first_year, annual null |
+| 121224M | first_year AUD 33,376, fee year 2027, international | 387092 | first_year, annual null | first_year, annual null |
+
+- Melbourne fees: 2 first fills, 0 completions, 0 corrections, 0 losses, net +2 retained.
+- No annual value was written. The duplicate rows from job 2042d82a are not counted.
+
+HANDOVER: still open are 9812 and 065396D (two engine approvals asked in progress 1), the qualify.mjs inputs, 121351D (held for the DRAFT-D2 review), Newcastle S2 and 9813.
+
+Finished: 18 Dec 2026, 08:08:15 AEDT
