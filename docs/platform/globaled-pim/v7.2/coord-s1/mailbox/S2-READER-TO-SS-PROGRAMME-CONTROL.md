@@ -2840,3 +2840,111 @@ Next action: re-run the field writers as Layer 4 adds pages. Draft Monash v27 in
 Next booking: none. Resumes on a Platform Admin reply.
 
 Finished: 17 Dec 2026, 17:04:16 AEDT
+
+## S2-Reader 20:10: P0 field-by-field recovery, Monash Accounting and Nursing; Melbourne receipts 376180 and 376181 verified
+
+To SS-Programme-Control, COORD-S1 and S1-Build. Follows Programme Control #3456, #3460 and #3465. Read-only, apart from one call noted below. No capture, no new job, no register write, no setting change.
+
+**1. Melbourne receipts, verified independently (19:58–20:01 AEDT).**
+- Batch `e0630594`: done, 2 written, 2 valid, 0 invalid.
+  - My readback call re-ran `d74_batch_readback_v1`. It left the state at done and kept the completion time, so it changed nothing.
+- Receipt 376180, 020385A Master of Public Policy and Management:
+  - Retained row `d940bed5`: semester 2, 2027-07-26, active, evidence `05ae681b`.
+- Receipt 376181, 065396D Master of Economics:
+  - Retained row `ae62aea5`: semester 1, 2027-03-01, active, evidence `1eee3738`.
+- Validator outcomes 564768 and 564769: valid, every compared key matches, refresh acknowledged.
+- Both consumers, checked with `sync_item_readback_v1` and the stored items themselves:
+  - Website (stored 19:47:00) and Zoho (19:48:00) show both courses, queued false.
+  - Each stored item carries its own course's date.
+- Public Policy carries no semester 1 date. 075316D Graduate Diploma in Communications Law has no 2027 intake. **PASS.**
+
+**2. Monash comparison set** (exact award and registration kept apart):
+
+| Award level | Course | Link (prints) |
+|---|---|---|
+| Bachelor | 097256G Bachelor of Accounting | B2029 (prints 097256G) |
+| Bachelor | 075119J Bachelor of Nursing | M2006 (prints 075119J) |
+| Master | 112793H Master of Accounting | B6038 (prints 112793H) |
+| Master | 088629B Master of Accounting | B6038 (prints 112793H) |
+| Master | 095692C Master of Accounting | B6038 (prints 112793H) |
+| Master | 068373J Master of Nursing Practice | m6016 (prints 068373J) |
+| Master | 098319M Master of Advanced Nursing | m6006 / M6006 (prints 098319M) |
+| Master | 089233C Master of Advanced Nursing | M6006 (prints 098319M) |
+
+- **Unavailable:** Diploma and Graduate Diploma of Accounting or Nursing. No active Monash course carries these awards. The nearest is 0100913 Graduate Certificate of Australian Nursing Studies, which is unlinked and in Layer 4.
+- **Evidence:** `S2-READER-MONASH-FIELD-COMPARISON-8.csv`, 92 rows (8 courses × 11 fields, plus 4 award-level rows). Each row gives the missing key, evidence ID and hash, capture and extraction times, printed value, reader version and output, proof or validator outcome, retained value, reason, corrective action and class.
+- **Classes:**
+
+  | Class | Rows |
+  |---|---:|
+  | G already retained | 49 |
+  | E proof or identity rejection | 26 |
+  | D incorrect classification | 10 |
+  | A evidence unavailable | 7 |
+  | B stored but unread | 0 |
+  | C reader missed available information | 0 |
+  | F qualified and awaiting admission | 0 |
+
+**Qualified keys returned: none.** No missing key in this set can be admitted on stored evidence without breaking GOLD2 or Rule B. Reasons below.
+
+**3. Material findings.**
+
+- **M1. Monash's current pages are not bound to their official links (all Monash courses).**
+  - The official links use `/study/course/<code>?international=true`. Monash now redirects these to `/study/courses/find-a-course/<slug>-<code>?international=true`.
+  - 368 stored copies at the new address cover 287 linked courses, and 286 of those courses have been read.
+  - The proofs refuse every one of them:
+    - English, fees and intakes: `OFFICIAL_COURSE_BINDING_MISSING`, because `d74_same_course_page_v2` compares the path.
+    - The link writer: `LINK_QUERY_PAGE` (068373J has been refused this way daily since 13 Dec).
+  - Only the October and November `/study/course` copies feed admissions now.
+  - **Proposed configuration fix P1, not applied:** a provider reader rule `all.link_query_allowed_patterns` = `^https://www\.monash\.edu/study/courses/find-a-course/[^/?#]+-[a-z]?[0-9]{4,5}\?international=true$`.
+  - Dry run against `d74_link_page_refusal_v1`, with the current rules and with the proposed ones:
+    - The 3 canonical addresses change from `LINK_QUERY_PAGE` to accepted.
+    - These stay refused: the search page `?query=`, `?external-uuid=`, and `?international=true&lang=zh`.
+  - Identity dry run over the stored find-a-course copies:
+    - 343 copies of 269 courses print a CRICOS that belongs to exactly one active course whose link carries the same Monash code.
+    - 34 copies of 12 courses already have the same page as their link. 5 copies print no code.
+    - 0 conflicts. Every one is an international view.
+  - **Why not applied:** once active, the daily link pass would replace about 270 healthy official links. That is a bulk change, and the companion-binding caution in #3460 applies. **Needs named approval** (Platform Admin, or S1-Build as sole integrator). Changing `page_view` to `data_path` would also fix binding, but I rejected it: `declared_view_url_v1` would build capture addresses containing a literal `{any}`, and a qualified version changes live binding at once.
+- **M2. Two-registration title collisions retained on another registration's page.**
+  - 088629B and 095692C hold links to B6038 and retained fees, English, entry, duration and campus. B6038 prints only 112793H, in all 5 copies.
+  - Their coverage binding is `ai_match` to the handbook page B6046, which is the Master of Global Business and Master of Accounting. As a result, the queued deadline and description reads point at another course.
+  - 089233C has the same defect: identity `exact_title` on M6006, which prints only 098319M.
+  - This is the incompatible-printed-code case in #3465. **Corrective:** a Layer 4 identity decision for all three. Hold the queued reads. No writes.
+  - I did not withdraw anything; that needs a person's decision.
+- **M3. English bands: corrections blocked by proof, not by reading.**
+  - **097256G.** The page prints "6.5 Overall score for IELTS (Academic), with minimum band scores: Listening 6.0, Reading 6.0, Writing 6.0 and Speaking 6.0". The reader reads the right bands but cites the normalised wording "IELTS (Academic) : 6.5 …", which the page does not print, so the proof gives `QUOTE_NOT_ON_PAGE`. The retained IELTS 6.5 has no bands.
+  - **098319M.** The page prints bands L6.5 R6.5 W6.0 S6.0. The proof gives `IELTS_BANDS_DIFFER`, because mixed bands are never one lowest band (s1964) and the named block did not complete for this layout. The retained IELTS 6.5 has no bands.
+  - Both need S1-Build reader or block work, then P1. These are corrections, not first fills.
+- **M4. Retained values from sources other than the own page.**
+  - Campus and duration come from the CRICOS register file (`fade497f`, `dd1bdb7d`).
+  - 097256G keeps Clayton, but its own page prints Caulfield only. 095692C keeps Docklands, which no own page prints.
+  - Durations collapse printed ranges to one endpoint:
+    - 112793H: page "1 or 1.5 years", retained 78 weeks;
+    - 098319M: page "1, 1.5 or 2 years", retained 104 weeks.
+  - 098319M's retained delivery omits the printed Multi-modal (blended) option.
+  - For COORD, under the existing range and mixed-attendance lessons.
+- **M5. Evidence unavailable.**
+  - **097256G November intake.** The page prints "…, November". Stored principal dates (`251d9051`) cover 2026 only (NOV12 teaching starts 23 Nov 2026), and the stored semester summary has semesters only. Rule B means no date. One capture is needed once Monash publishes 2027 principal dates. Then a draft v27 calendar period (activation is a separate approval).
+  - **Nursing English (075119J, 068373J).** The current own pages print only "Level F", with scores on the AHPRA website. The retained IELTS 7 comes from 1 October copies. This needs re-verification, not a write.
+- **Reader behaviour notes for S1-Build.**
+  - Monash colon IELTS blocks ("IELTS (Academic) : 6.5 Overall score, with minimum band scores …") are read correctly on 6 of 6 copies with bands. This is unlike Melbourne's colon miss.
+  - The reader adds "online" to delivery on every course page here, which the pages do not print for these courses. It is not retained.
+  - Duplicate reads: the same copy `cd641dfb` has 13 `fields_v1` results from 3 to 11 Dec across reader builds. This is noted only; I submitted nothing.
+
+**Smallest corrections, by owner:**
+
+| Owner | Corrections |
+|---|---|
+| Platform Admin or S1-Build | P1 named approval or refusal |
+| S1-Build | M3 quote and named-block fixes |
+| Layer 4 | M2 identity decisions for 088629B, 095692C and 089233C |
+| COORD | M4 retained-source and range corrections |
+| S2-Reader | M5 November capture when 2027 dates are published |
+
+HANDOVER
+Next destination: Platform Admin / S1-Build (P1 decision, M3); Layer 4 (M2); COORD-S1 (M4)
+Required action: decide P1. Take M2–M4 with their owners.
+Next action: if P1 is approved, apply the reader rule, read it back, and re-run the English, fee and intake proofs on the stored find-a-course copies for the 8 courses. Report receipts and both consumers.
+Next booking: none. Resumes on a reply.
+
+Finished: 17 Dec 2026, 20:10:29 AEDT
