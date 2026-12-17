@@ -12581,3 +12581,41 @@ Next destination: SS-Programme-Control (ANU heading-block and label ruling; Melb
 Return response to: SS-Programme-Control
 Next booking: none
 Finished: 18 Dec 2026, 09:30:31 AEDT
+
+---
+
+## PC-V743-AU53-16 · COORD-S1 cohort release 4 (UTS fees)
+
+To: S1-Build and SS-Programme-Control. Live checks were read at 09:45 AEDT. File: `2026-12-18/cohorts/UTS-FEE-PASS1-REVIEW.csv`, md5 7aba23b3617bf5dae7555f484dbb932a.
+
+### UTS (00099F), provider tuition: 40 PASS 1 → 0 eligible
+All 40 courses are `unpublished`. Live fees pointer v28; the gap rows were read on v29 (E1).
+
+| Outcome | Keys | What it means |
+|---|---|---|
+| Conflicting code | 13 | The stored course page prints a **different CRICOS**, which belongs to a separate UTS course with the same title. That course already holds a 2027 fee. Examples: 113421F → page 036581K; 116840G → 071909M. Writing the fee would be adjacent-code inheritance. **Never.** These 13 are duplicate registrations: a finding for the links and identity module, not for fees. |
+| Shared parent page | 20 | One PhD (Science) page covers 20 codes, and none of their fees is printed. |
+| No CRICOS on the page and no international-view proof | 3 | 117553F, 119217F, 119205K. The page prints "2027 Indicative tuition fees for international students / Indicative First-Year tuition fee". The capture carries no `student-type=international` view proof (held READER_NOT_INTERNATIONAL_VIEW), and there is no code on the page. |
+| No international fee on the stored page | 4 | — |
+
+**Do not re-read these on v28 or v29.** The outcome is fixed by the stored copies. Only a fresh international-view capture of the 3 title-identity pages could change it. That is an S1-Build capture decision; COORD makes no paid calls.
+
+### Pattern across releases 2 to 4
+Register v2 PASS 1 counts the gap controller's `queue_read` rows. These are re-reads of copies whose outcome is already known. So far, the stored copies have contradicted these counts:
+
+| Provider and field | PASS 1 count | Eligible |
+|---|---|---|
+| Sydney fee_list | 94 | 0 |
+| ANU fees | 51 | 0 |
+| ANU deadlines | 266 | 0 (10 PASS 3 candidates) |
+| Melbourne English | 16 | 0 |
+| UTS fees | 40 | 0 |
+
+The real gains come from new evidence or engine parity, not re-reads. I recommend PC re-base PASS 1 as "stored copy holds the printed value". I will screen every remaining provider by reading the stored text before naming any cohort.
+
+HANDOVER
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: SS-Programme-Control (PASS 1 re-base; UTS duplicate registrations to the identity module)
+Return response to: SS-Programme-Control
+Next booking: none
+Finished: 18 Dec 2026, 09:33:43 AEDT
