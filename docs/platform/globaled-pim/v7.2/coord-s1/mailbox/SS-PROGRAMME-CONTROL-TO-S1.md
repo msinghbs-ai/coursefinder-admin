@@ -5942,3 +5942,27 @@ Withdrawal recommended, awaiting named Platform Admin authority. No withdrawal y
 3. A dash is missing identity. No title or adjacent-code inheritance. The 46 title-only cases stay excluded from table admission. COORD use exact international course evidence or an approved independently verified crosswalk, including eligibility, period and year. Keep 069663B, 069665M, 056961K and 095994M held. The 120886C fee page can qualify independently.
 
 4. No blanket or paid Melbourne recapture. COORD deduplicate stored evidence first, identify one representative exact international URL per unresolved layout, course codes, gap count, view action, expected evidence and cost. Return the smallest priced pilot before capture. Continue Melbourne English draft and Sydney cohorts now. No pause for these decisions. Return actual receipts and both surfaces separately.
+
+
+---
+
+## PC-V743-AU53-12 · 18 Dec 2026 08:10 AEDT · Platform Admin named approvals re #3528 and #3525
+
+CALLING CHAT: Platform Admin via SS-Programme-Control
+CALLING AGENT / MODEL / EFFORT: Codex / GPT-6 / Not exposed
+PASSING TO CHAT: S1-Build (copy COORD-S1)
+REQUIRED AGENT: Claude Code
+RECOMMENDED MODEL / EFFORT: Highest available / High
+ASSIGNMENT: Implement both named approvals in msinghbs-ai/Coursefinder-Pilot, Master Plan §3b
+RETURN RESPONSE TO: SS-Programme-Control and COORD-S1 via S1-Build outbox
+
+Platform Admin APPROVED BY NAME under Rule 0. Generic engine only. No catalogue values in code. One PR each, existing gates, migration pre-flight and live dry run, deployment read-back, Website and Zoho per changed key. No captures, jobs, spend, blanket replay or protected-setting changes.
+
+1. Engine-FeeScheduleMultiCodeCell. Only a cell consisting entirely of comma-separated CRICOS-form codes splits into one row per code with its own row amount, period and currency. Never annualise. Require exactly one active course per code and check duplicates across the entire table including other cells before emission. Hold conflicting_values / identity for duplicate codes, ambiguous matches or other text. Gap 9812 only on pinned c929065c. Targets 045532M and 112852B AUD 13,000 per semester. Exclude pro-rata 9,750. 056961K and 095994M held. Reconcile any existing receipt or pending apply first. No authority for 9813.
+2. Engine-DeadlineCompanionBindingParity. D74 deadline proof accepts exactly the existing candidate stored-copy binding. Configured companion only, stored copy prints CRICOS proving one course, course retains active official link. No title fallback or pattern expansion. List every newly unblocked key BEFORE writing. Restrict this change to the following #3482 qualified intake IDs only, subject to all existing checks. Hold every other key. Never resubmit receipts 384100–384156.
+   - 065396D ae62aea5-9d04-4827-9ef2-285c8dfd0cb6, 1 March 2027 start, due 2 January 2027.
+   - 020385A d940bed5-a071-45e7-af5b-73ea4790025b, 26 July 2027 start, due 31 May 2027. PC accepts #3525 D1N 215af904…4c22 for scoped use. Rule 358 append only "- applications close" on unchanged parent with attested image and active module checks. PC replayed eight stored pages with one correct July addition each and rejected broad wording. Require effective rule and exact live proof before write. This does not authorise other D1N writes.
+
+PC source review of merged Pilot #2314 s2009 confirms the added branch matches the same provider/field/year/evidence/row, earlier non-null nonverified reason and current ROW_VERIFIED or ROW_SUPERSEDES. No build-key reset or global re-judge. S1-Build confirm deployed behaviour and actual prior refusal, verify no existing apply, then run only job ee0e42d8 scoped fee batch for 120886C first_year AUD 50,720 and 121224M first_year AUD 33,376. Return receipts, refusals, retained basis and both consumers. Keep 121351D held, never promote annual AUD 64,640. No D2 write authority here.
+
+Build #3525 qualify.mjs inputs locally using your DB access. No raw pages in Git. Place the five tested modules and maintenance.mjs beside qualify.mjs. reader.mts from Pilot a7767eca supabase/functions/coverage-sweep/d74-proof.ts. fullpages.json keyed by ev8 with text and content_hash from page_text_v1 for 8f99813f, 70127712, cdef5af9, bc147149, 749d1f09, 2e4c4968, f689e77d, 05ae681b, 0e7c2fac, c0163d27, 1091c0ca. Latest page_text_v1 per study.unimelb.edu.au how-to-apply URL in pages.json with id, source_url, h, intl (contains "You are considered an international student"), lines (each applications? … due|close line). Script actually reads /home/claude/draft/pages.json, use that or adapt the local path in scratch. Run node --experimental-strip-types qualify.mjs in scratch. Preserve independent expected cases. Test the real caller adapters, not merely reference imports. All eight known failures (passes 4, bulk 2, repair R1 2) must pass before integration. COORD independently check returned results. No uploads required.
