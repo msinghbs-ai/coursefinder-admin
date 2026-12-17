@@ -1,0 +1,121 @@
+{
+ "provider": "CRICOS 00109J",
+ "target_year": 2027,
+ "prepared_by": "S2-Build-Reader, 17 Dec 2026",
+ "cases": [
+  {
+   "id": "EN-1",
+   "field": "english",
+   "evidence": "5fc6171c",
+   "course": "106657M",
+   "printed": [
+    "7 / 6.5",
+    "7.0 / 7.0"
+   ],
+   "now": "proved 7 / 6.5",
+   "expected": "hold: two different minimums on one page"
+  },
+  {
+   "id": "EN-2",
+   "field": "english",
+   "course": "079931D",
+   "evidence": "a6535401",
+   "printed": [
+    "6.5 / 6.5",
+    "7.0 / 7.0"
+   ],
+   "now": "proved 6.5 / 6.5",
+   "expected": "hold"
+  },
+  {
+   "id": "EN-3",
+   "field": "english",
+   "course": "102636D",
+   "evidence": "38e1c623",
+   "printed": [
+    "6.5 / 6.5",
+    "7.0 / 7.0"
+   ],
+   "now": "proved 6.5 / 6.5",
+   "expected": "hold"
+  },
+  {
+   "id": "EN-4",
+   "field": "english",
+   "evidence": "353f946a",
+   "course": "059999E",
+   "printed": [
+    "6.5 / 6",
+    "6.5 / 6.0"
+   ],
+   "expected": "pass: 6 and 6.0 are the same number"
+  },
+  {
+   "id": "EN-5",
+   "field": "english",
+   "expected": "pass: one printed pair only (5 of the 159 stored pages)"
+  },
+  {
+   "id": "DL-1",
+   "field": "closing_date",
+   "evidence": "564d5d24",
+   "expected": "one date per term; bind by term label, never by nearest start"
+  },
+  {
+   "id": "DL-2",
+   "field": "closing_date",
+   "evidence": "564d5d24",
+   "course": "102640H",
+   "expected": "2027-01-31, not the general 2027-02-05"
+  },
+  {
+   "id": "DL-3",
+   "field": "closing_date",
+   "evidence": "564d5d24",
+   "expected": "no date for an award whose applications are printed as closed"
+  },
+  {
+   "id": "DL-4",
+   "field": "closing_date",
+   "evidence": "bda2e06e",
+   "course": "098562M",
+   "printed": "deadline was 11:59pm AEST 29th September 2026",
+   "now": "no_closing_date_printed",
+   "expected": "2026-09-29 for the 2027 intake; already held"
+  },
+  {
+   "id": "DV-1",
+   "field": "delivery",
+   "evidence": "95de74bd",
+   "course": "102640H",
+   "expected": "on campus and online as printed; the international block selects Online"
+  },
+  {
+   "id": "DV-2",
+   "field": "delivery",
+   "evidence": "a13d3295",
+   "course": "097897G",
+   "now": "on_campus",
+   "expected": "not on campus from site menu words; the international block selects Online"
+  },
+  {
+   "id": "ER-1",
+   "field": "entry",
+   "course": "001603J",
+   "evidence": "999a5f9d",
+   "expected": "the international entry sentence as prior_qualification"
+  },
+  {
+   "id": "ER-2",
+   "field": "entry",
+   "expected": "refuse a scholarship advert that names an ATAR"
+  },
+  {
+   "id": "FE-1",
+   "field": "fees",
+   "evidence": "7fb1394f",
+   "course": "116295E",
+   "expected": "hold: the row prints 116296D, another award's code"
+  }
+ ]
+}
