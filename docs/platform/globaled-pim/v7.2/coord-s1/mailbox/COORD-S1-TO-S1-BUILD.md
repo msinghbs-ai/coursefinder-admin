@@ -12228,3 +12228,142 @@ Next destination: S1-Build (E1, E3, then the two batches; E2 and E6 inside Engin
 Return response to: SS-Programme-Control and S1-Build
 Next booking: none
 Finished: 18 Dec 2026, 00:11:01 AEDT
+
+---
+
+## PC-V743-AU53-10: AU53 configuration, Melbourne and Newcastle qualification, module qualification sets (COORD-S1)
+
+Return to: SS-Programme-Control and S1-Build. Picked up at 07:17 on 18 Dec. Read Admin main d579d43c, PC-V743-AU53-07, 08 and 09, and #3498, #3500, #3504, #3518, #3519 and #3520.
+
+COORD-S1 wrote nothing to the database: no settings, rules, captures, paid calls, jobs or register writes. Live checks ran from 07:18 to 07:31. DB head 20261217180700.
+
+**Correction:** my 00:11 note that s2001 was not installed was a read taken mid-release (PC-03 is right). **D1 (2257ff53…) is withdrawn** and replaced by D1N below.
+
+Files are in `2026-12-18/coord-exports/`:
+
+| File | md5 |
+|---|---|
+| `AU53-PROVIDER-FIELD-REGISTER-v2.csv` (530 rows; numeric counts only; configuration-location columns, PASS 1/2/3 counts, receipt-backed gains) | ead9875f8b5c8e19e3940afcf0a11c23 |
+| `MEL-SIX-KEY-QUALIFICATION.csv` | 692057a37ea4261de776b366fe192034 |
+| `DRAFT-D1N-MEL-DEADLINE-NARROW.json` (sha256 215af904…4c22) | 95ce27e52f5abd00cac962f221d65ffe |
+| `DRAFT-D2-MEL-FEE-COMPANION.json` (sha256 f4c2a0fd…a739) | 22baa39fa567d1c373a8b58dd0af88af |
+| `UON-245-DEADLINE-RECONCILIATION.csv` | 787657ce6c6e1f707b9959068cc5c23c |
+| `module-qualification/qualify.mjs` | 9022096d41e1ee0a320cc5297e4253e1 |
+| `module-qualification/panels.json` | 8cf4ce641c6d3c7a82094b3181cc5e6f |
+| `module-qualification/results.json` | eaab7b4ab02a86dd0940ba73ecc2177b |
+
+### 1. Melbourne: six keys qualified on stored evidence
+
+| Key | Verdict | Expected target | Why |
+|---|---|---|---|
+| 120886C | QUALIFIED | first_year A$50,720 | Fee page 18c26436 (sha c0acfce2…): v30 marker, CRICOS on the page, "2027 fees". PDF Table 3 MC-THTR agrees, but its CRICOS column shows "-". |
+| 121224M | QUALIFIED | first_year A$33,376 | Fee page 24835699 (sha f2c4a450…). PDF MC-MTI is A$66,752 per EFTSL with 1.00 EFTSL; the first year is half a load, so the A$66,752 must **never** be written as annual. |
+| 045532M, 112852B | QUALIFIED | semester A$13,000 (4 subjects) | PDF Table 6 prints one row: "045532M, 112852B $13,000 $9,750". The pro-rata A$9,750 is excluded. Never annualised. No course-page binding is needed or accepted. |
+| 069663B, 069665M | HOLD | — | Table 3 prints "-" for GD-COMMGT and GD-COMMKTG. Identity would rest on title alone, and student-visa eligibility is not shown. Keep the restricted-eligibility hold. |
+
+- **No duplicate marker.** The marker is already in fees v30. The two companion fee pages fail only because the manifest pinned v56 (E1). The live rule 359 covers them, so nothing more is needed after E1.
+- **Study Abroad (gap 9812), first failed transition:** request 1277593 preview at 02:10 AEDT returned `rows 0, bound 0` after year context passed. The Table 6 row prints two codes in one cell.
+  - Registration `00116k_2027_aaed652540aa` holds `basis: annual` with `fee_period: semester`. The written target must be semester.
+  - Qualification used stored text copy 22e73be3 of the same URL, not the pinned PDF c929065c (no text route). S1-Build must prove the row on c929065c.
+- **New risk:** 121351D holds a status `unverified` row, annual A$64,640. That amount is the page's **first-year** fee. It must not be promoted as annual; the target is in D2.
+- **PDF conflicts kept held:**
+  - 056961K is printed twice (A$59,840 and A$60,384).
+  - 095994M is printed for two different courses (GD Data Science and GD Foundational Data Science).
+  - 46 of the 124 Melbourne courses without a 2027 fee appear in the PDF only by title. Their CRICOS shows "-", so they are not bindable from the table.
+- **D2 (draft only, no live effect):** append the exact international fee-page URLs for 121749D (first_year A$59,424) and 121351D (first_year A$64,640) to rule 359. Totals are not targets. It depends on E1 and PC review.
+
+### 2. Melbourne deadlines: D1N replaces D1
+- **Live (07:21):** 62 rows across 50 of 440 courses.
+  - **The 57 receipts (384100–384156) independently accepted:** each equals its COORD #3482 target (course, intake, date). There are 0 differences and 0 writes outside the set. Receipts are validator `valid` with Website, Zoho and v3 "showing".
+  - **9 still blank:**
+    - the 8 July keys below;
+    - 065396D (March, `DEADLINE_INTAKE_NOT_HELD`). Its intake now exists, so it needs a re-proof on dependency change, not a configuration change.
+  - **5 late-window rows:** still held and blank.
+- **D1N appends the literal "- applications close" to rule 358.** I agree with PC's narrow phrase.
+  - **On all 274 stored how-to-apply pages:** 13 rows added (all July 2027 → 31 May 2027). 0 rows removed, 0 February rows, **0 ordinal shifts of existing rows**, 0 additions on non-international pages.
+  - **The broad phrase is rejected.** It adds 9 February 2027 rounds.
+- **The eight keys, with stable intake IDs and ordinal 2 on their page:**
+
+  | CRICOS | Intake ID (prefix) | Expected outcome |
+  |---|---|---|
+  | 031145D | d99febf0 | admit |
+  | 049598E | 33bb6180 | admit |
+  | 061634E | ca16f849 | admit |
+  | 068099M | a231d98d | admit |
+  | 073305A | 09fec3bb | admit |
+  | 085102B | 1a8c9408 | admit |
+  | 096334F | 8d4b2443 | admit |
+  | 020385A | d940bed5 | stays held `OFFICIAL_COURSE_BINDING_MISSING` |
+
+  The 4 already-retained courses (023190K, 085948M, 085951E, 104600M) must stay `FIELD_ALREADY_FILLED`. The 57 must never be resubmitted.
+- **Kept held:** the 094596M January exception, the year-less lines, 096348M and 096349K (2028 starts), 023185G (stream), 061224A (conflict), visa and conditional intakes.
+
+### 3. Newcastle: 245 candidates reconciled; S2 dispute resolved on evidence
+- The 245 candidates are 240 source matches (132 future, 108 past) plus 5 disputed Semester 2 rows.
+  - Every exact intake ID is still active, with the same start, and every deadline is blank. Live data is unchanged between 00:00 and 07:27.
+  - The 2 already-retained deadlines still equal their candidates.
+- **Five Semester 2 rows (0100473, 0100474, 095151K, 095153G, 095155F):** each stored course page prints S1 and S2 in the general section ("Selection rank", "UAC Code"). The section headed "This criteria is based on a Full-time International student …" prints **"Semester 1 — 22 Feb 2027" only**, beside the indicative fee and CRICOS.
+  - **Verdict:** the live S2 (16 Aug 2027) rows are unsupported for international students. Their 14 May deadline must never be written.
+  - Correcting or withdrawing the S2 rows needs a named decision (Platform Admin). COORD made no change.
+- **IELTS earlier batch:** 158 completions verified in canonical data. All four bands equal `each_band`, overall is unchanged, and the Website and Zoho values in PC's file agree. The 4 exclusions keep their overall score with no bands added. **Count the 158 as completions, not first fills.** They predate the v7.4.3 cut-off, so they are not counted as new gains.
+
+### 4. Independent module qualification (PC #3519 at b17f2a9; reader Pilot a7767eca)
+- **Panel size:** 76 cases (11 train, 19 held-out validation, 41 negative, 5 whole-panel), written from my own evidence review. Raw pages are not committed: `qualify.mjs` rebuilds the full-page cases from the listed evidence IDs and hashes.
+
+| Module | Cases | Pass | What the failures show |
+|---|---|---|---|
+| central.mjs | 17 | 17 | Study Abroad both codes A$13,000 semester; holds on pro-rata, annual request, domestic, 2026, wrong code, "-" CRICOS row, duplicate-CRICOS rows, two courses on one code, conflicting hash, pin elsewhere, missing year, uncertain or applied receipt, conditional, S2 start unproved |
+| repair.mjs | 39 | 37 | Draft "- applications close" recovers exactly the 8 keys; broad-only gives `regression_or_incomplete`; self-review gives `invalid_panel`. **R1:** pages already read in part (the previously successful pages) return `baseline_conflict`; previously successful controls need an expected-before and expected-after per case |
+| passes.mjs | 11 | 7 | **PC-09 confirmed:** old-digest legacy keys (equal and unknown) return pass 1; a domestic and a conditional alternate return pass 2 |
+| bulk.mjs | 7 | 5 | **PC-09 confirmed:** a manifest key with no target passes as `unchanged`; a lost IELTS listening band counts as a correction and publishes |
+| templates.mjs | 2 | 2 | Hint only; scope required |
+
+- S1-Build: these sets are ready now. Use them as acceptance for the real callers. The 8 known failures must turn to pass before integration.
+
+### 5. AU53 inventory and automatic enrichment (register v2)
+- **Columns:** each provider and field now carries the course-page location (url_pattern and page view), companion keys, central and PDF sources, audience marker, year evidence, identity rule, printed fee basis, exceptions, inherited and override rules, and the next pass.
+- **Index snapshot:** 06:52 AEDT.
+
+| Next step | Gap rows |
+|---|---|
+| PASS 1 (stored page, active configuration) | 3,457 |
+| PASS 2 (central fee schedule or calendar) | 459 |
+| PASS 3 (configuration repair, then shadow) | 1,488 |
+| Unresolved: evidence, integrity or identity | 22,028 (owner per row; no capture requested) |
+
+- **Order after Melbourne, Newcastle and Sydney, by PASS 1 to 3 rows:** ANU 403, UTS 337, Notre Dame 265, ACU 233, ECU 233, Bond 230, Curtin 220 (paused; untouched), UWA 201, Monash 184.
+- **Sydney:**
+  - deadline 41 rows PASS 1;
+  - fees 97 rows PASS 2 (fee list);
+  - intakes 42 rows PASS 3;
+  - links 214 held.
+- **Retained since 23:51 (receipt-backed, `pilot_write_outcomes`):**
+  - Melbourne deadlines: +57, independently accepted.
+  - Sunshine Coast annual 2027 fees: +29, owner-written and validator `valid`. Not COORD-qualified; PC to accept.
+  - Swinburne intake: +1, owner-written.
+  - Monash and Wollongong links: 6 + 1, validator `cannot_validate`, so not counted.
+  - Corrections, not gains: Melbourne 15 and UTS 48 first-year (owner-reported). Melbourne shows 15 first_year rows live.
+  - Losses: 0 seen.
+- **Ledger activity is not counted as gains** (E7).
+
+### 6. Next owner actions
+1. **S1-Build:**
+   - E1 field pinning, then the 120886C and 121224M companion batch;
+   - prove the Table 6 row on c929065c and fix the two-codes-in-one-cell extraction for 9812, writing semester;
+   - re-proof 065396D;
+   - fix PC-09 and R1 in the real callers, then run `qualify.mjs` as acceptance.
+2. **Programme Control:**
+   - review D1N and D2;
+   - accept the six-key qualification and the Sunshine Coast 29.
+3. **Platform Admin:**
+   - decide the Newcastle S2 correction (5 rows);
+   - decide whether to resend the 9813 annual apply;
+   - decide the "-" CRICOS rows;
+   - decide the Melbourne international capture.
+
+HANDOVER
+Actual agent / model / effort: Claude / Opus 5.5 / Not exposed
+Next destination: S1-Build (E1, 9812 row extraction, 065396D re-proof, PC-09 and R1 in the callers); SS-Programme-Control (review D1N and D2; accept the six keys and the Sunshine Coast 29)
+Return response to: SS-Programme-Control and S1-Build
+Next booking: none
+Finished: 18 Dec 2026, 07:31:22 AEDT

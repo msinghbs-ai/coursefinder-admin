@@ -1,0 +1,358 @@
+{
+ "panel": "COORD-S1-MEL-DEADLINE-20261218",
+ "reader": "Pilot a7767eca d74-proof.ts scopedDeadlineRows",
+ "modules": "admin b17f2a9 (#3519)",
+ "repair_cases": [
+  {
+   "id": "031145D",
+   "ev": "8f99813f",
+   "split": "train",
+   "expected": [
+    "2|July|2027|2027-05-31"
+   ],
+   "sha256": "58feef1ae97d9f00cfd8a9328d07789618b3e70c1bf56219feb2e03d5793c51e",
+   "scope": {
+    "provider": "00116K",
+    "module": "intakes",
+    "slot": "deadline_due_phrases",
+    "role": "companion_how_to_apply",
+    "audience": "international",
+    "template": "mel-how-to-apply",
+    "year": 2027
+   },
+   "panel": "COORD-S1-MEL-DEADLINE-20261218",
+   "reviewer": "COORD-S1",
+   "text_chars": 5875
+  },
+  {
+   "id": "049598E",
+   "ev": "70127712",
+   "split": "train",
+   "expected": [
+    "2|July|2027|2027-05-31"
+   ],
+   "sha256": "e44a4a3dad720c86f311e70637fb0369950a08f965c16791967c91440c1b9de2",
+   "scope": {
+    "provider": "00116K",
+    "module": "intakes",
+    "slot": "deadline_due_phrases",
+    "role": "companion_how_to_apply",
+    "audience": "international",
+    "template": "mel-how-to-apply",
+    "year": 2027
+   },
+   "panel": "COORD-S1-MEL-DEADLINE-20261218",
+   "reviewer": "COORD-S1",
+   "text_chars": 5808
+  },
+  {
+   "id": "061634E",
+   "ev": "cdef5af9",
+   "split": "train",
+   "expected": [
+    "2|July|2027|2027-05-31"
+   ],
+   "sha256": "0c5abb2a0f98239d41dbbb58fd44c4ef07f08acffab75955528cdcc0a9a449bd",
+   "scope": {
+    "provider": "00116K",
+    "module": "intakes",
+    "slot": "deadline_due_phrases",
+    "role": "companion_how_to_apply",
+    "audience": "international",
+    "template": "mel-how-to-apply",
+    "year": 2027
+   },
+   "panel": "COORD-S1-MEL-DEADLINE-20261218",
+   "reviewer": "COORD-S1",
+   "text_chars": 5941
+  },
+  {
+   "id": "068099M",
+   "ev": "bc147149",
+   "split": "train",
+   "expected": [
+    "2|July|2027|2027-05-31"
+   ],
+   "sha256": "08eef8540085852c0db58dff378ccb08db8a1bda95cec8a1170be9742db6cc9c",
+   "scope": {
+    "provider": "00116K",
+    "module": "intakes",
+    "slot": "deadline_due_phrases",
+    "role": "companion_how_to_apply",
+    "audience": "international",
+    "template": "mel-how-to-apply",
+    "year": 2027
+   },
+   "panel": "COORD-S1-MEL-DEADLINE-20261218",
+   "reviewer": "COORD-S1",
+   "text_chars": 6074
+  },
+  {
+   "id": "096334F",
+   "ev": "749d1f09",
+   "split": "validation",
+   "expected": [
+    "2|July|2027|2027-05-31"
+   ],
+   "sha256": "ac954bd56826ace246cd72ff603d02c2e30724ad7651e64e3d6db0d02fe123a3",
+   "scope": {
+    "provider": "00116K",
+    "module": "intakes",
+    "slot": "deadline_due_phrases",
+    "role": "companion_how_to_apply",
+    "audience": "international",
+    "template": "mel-how-to-apply",
+    "year": 2027
+   },
+   "panel": "COORD-S1-MEL-DEADLINE-20261218",
+   "reviewer": "COORD-S1",
+   "text_chars": 6100
+  },
+  {
+   "id": "085102B",
+   "ev": "2e4c4968",
+   "split": "validation",
+   "expected": [
+    "2|July|2027|2027-05-31"
+   ],
+   "sha256": "c1a865188944b14692219ca6038e441a966076c027579c85eff30fe8923f5bf7",
+   "scope": {
+    "provider": "00116K",
+    "module": "intakes",
+    "slot": "deadline_due_phrases",
+    "role": "companion_how_to_apply",
+    "audience": "international",
+    "template": "mel-how-to-apply",
+    "year": 2027
+   },
+   "panel": "COORD-S1-MEL-DEADLINE-20261218",
+   "reviewer": "COORD-S1",
+   "text_chars": 5861
+  },
+  {
+   "id": "073305A",
+   "ev": "f689e77d",
+   "split": "validation",
+   "expected": [
+    "2|July|2027|2027-05-31"
+   ],
+   "sha256": "ec0be0d8688a1aa40c9a6b40fba28999900024607dd47258c303adb10abc7b6c",
+   "scope": {
+    "provider": "00116K",
+    "module": "intakes",
+    "slot": "deadline_due_phrases",
+    "role": "companion_how_to_apply",
+    "audience": "international",
+    "template": "mel-how-to-apply",
+    "year": 2027
+   },
+   "panel": "COORD-S1-MEL-DEADLINE-20261218",
+   "reviewer": "COORD-S1",
+   "text_chars": 5901
+  },
+  {
+   "id": "020385A",
+   "ev": "05ae681b",
+   "split": "validation",
+   "expected": [
+    "2|July|2027|2027-05-31"
+   ],
+   "note": "source match only; D74 keeps OFFICIAL_COURSE_BINDING_MISSING",
+   "sha256": "39c9bf1d699326204b77e5a846ec65b8b3840c72bdf43501c2f37fa618d5f843",
+   "scope": {
+    "provider": "00116K",
+    "module": "intakes",
+    "slot": "deadline_due_phrases",
+    "role": "companion_how_to_apply",
+    "audience": "international",
+    "template": "mel-how-to-apply",
+    "year": 2027
+   },
+   "panel": "COORD-S1-MEL-DEADLINE-20261218",
+   "reviewer": "COORD-S1",
+   "text_chars": 5832
+  },
+  {
+   "id": "085948M-prev",
+   "ev": "0e7c2fac",
+   "split": "validation",
+   "expected": [
+    "2|February|2027|2027-01-02",
+    "3|July|2027|2027-05-31"
+   ],
+   "note": "July already retained (FIELD_ALREADY_FILLED); Feb has no Feb 2027 intake",
+   "sha256": "01b7fb62b5d49b9743af1bd4dedec0a85bf0244d0b28c958202cd196c697edee",
+   "scope": {
+    "provider": "00116K",
+    "module": "intakes",
+    "slot": "deadline_due_phrases",
+    "role": "companion_how_to_apply",
+    "audience": "international",
+    "template": "mel-how-to-apply",
+    "year": 2027
+   },
+   "panel": "COORD-S1-MEL-DEADLINE-20261218",
+   "reviewer": "COORD-S1",
+   "text_chars": 5170
+  },
+  {
+   "id": "023190K-prev",
+   "ev": "c0163d27",
+   "split": "validation",
+   "expected": [
+    "2|February|2027|2027-01-02",
+    "3|July|2027|2027-05-31"
+   ],
+   "note": "July already retained",
+   "sha256": "a0ddbeeffaff7e799aa38c05ea2e3be8772c0c3c7e1452363657747d0ed9f442",
+   "scope": {
+    "provider": "00116K",
+    "module": "intakes",
+    "slot": "deadline_due_phrases",
+    "role": "companion_how_to_apply",
+    "audience": "international",
+    "template": "mel-how-to-apply",
+    "year": 2027
+   },
+   "panel": "COORD-S1-MEL-DEADLINE-20261218",
+   "reviewer": "COORD-S1",
+   "text_chars": 5002
+  },
+  {
+   "id": "neg-feb-close",
+   "split": "negative",
+   "expected": [],
+   "note": "broad phrase would read a February round",
+   "sha256": "adf3453b9d2c6adf7e1a40634058faab1f654eebdf9d29f82a0beef2bef2ff23",
+   "scope": {
+    "provider": "00116K",
+    "module": "intakes",
+    "slot": "deadline_due_phrases",
+    "role": "companion_how_to_apply",
+    "audience": "international",
+    "template": "mel-how-to-apply",
+    "year": 2027
+   },
+   "panel": "COORD-S1-MEL-DEADLINE-20261218",
+   "reviewer": "COORD-S1",
+   "text_chars": 67
+  },
+  {
+   "id": "neg-domestic-page",
+   "ev": "1091c0ca",
+   "split": "negative",
+   "expected": [],
+   "note": "domestic view: CSP and Australian full fee rounds",
+   "sha256": "7b03a4b13b4fa9d436ecdd55d7cac869aa5ebeee26501d85de8001b9647796ef",
+   "scope": {
+    "provider": "00116K",
+    "module": "intakes",
+    "slot": "deadline_due_phrases",
+    "role": "companion_how_to_apply",
+    "audience": "international",
+    "template": "mel-how-to-apply",
+    "year": 2027
+   },
+   "panel": "COORD-S1-MEL-DEADLINE-20261218",
+   "reviewer": "COORD-S1",
+   "text_chars": 5497
+  },
+  {
+   "id": "neg-late-window",
+   "split": "negative",
+   "expected": [],
+   "sha256": "9e052438b6bc2899a8a806b779cd482bc0136871d590c7ceace1e5179fb618e7",
+   "scope": {
+    "provider": "00116K",
+    "module": "intakes",
+    "slot": "deadline_due_phrases",
+    "role": "companion_how_to_apply",
+    "audience": "international",
+    "template": "mel-how-to-apply",
+    "year": 2027
+   },
+   "panel": "COORD-S1-MEL-DEADLINE-20261218",
+   "reviewer": "COORD-S1",
+   "text_chars": 85
+  },
+  {
+   "id": "neg-domestic-fee-type",
+   "split": "negative",
+   "expected": [],
+   "sha256": "6c654d83fc4ae6a63d77ecd84d062131dafcca1d3f4dc166581310860fde8b01",
+   "scope": {
+    "provider": "00116K",
+    "module": "intakes",
+    "slot": "deadline_due_phrases",
+    "role": "companion_how_to_apply",
+    "audience": "international",
+    "template": "mel-how-to-apply",
+    "year": 2027
+   },
+   "panel": "COORD-S1-MEL-DEADLINE-20261218",
+   "reviewer": "COORD-S1",
+   "text_chars": 90
+  },
+  {
+   "id": "neg-direct-round",
+   "split": "negative",
+   "expected": [],
+   "sha256": "f6dda3bb7085f188c30b84651baecc7ab94cca5fc7f6ea1ab71d84f494c2c70c",
+   "scope": {
+    "provider": "00116K",
+    "module": "intakes",
+    "slot": "deadline_due_phrases",
+    "role": "companion_how_to_apply",
+    "audience": "international",
+    "template": "mel-how-to-apply",
+    "year": 2027
+   },
+   "panel": "COORD-S1-MEL-DEADLINE-20261218",
+   "reviewer": "COORD-S1",
+   "text_chars": 62
+  },
+  {
+   "id": "neg-wrong-year",
+   "split": "negative",
+   "expected": [],
+   "note": "096348M: March 2028 start; no intake year",
+   "sha256": "83756a6345f62783497287f44ad5cda21a1d289e71466b0c2b68fd792367238a",
+   "scope": {
+    "provider": "00116K",
+    "module": "intakes",
+    "slot": "deadline_due_phrases",
+    "role": "companion_how_to_apply",
+    "audience": "international",
+    "template": "mel-how-to-apply",
+    "year": 2027
+   },
+   "panel": "COORD-S1-MEL-DEADLINE-20261218",
+   "reviewer": "COORD-S1",
+   "text_chars": 61
+  },
+  {
+   "id": "neg-summer-january",
+   "split": "negative",
+   "expected": [],
+   "note": "January exception (094596M family) kept separate",
+   "sha256": "d277015d90769a34eb740b12f8190bcb68bee39440ba44bc02a0b991c41c7737",
+   "scope": {
+    "provider": "00116K",
+    "module": "intakes",
+    "slot": "deadline_due_phrases",
+    "role": "companion_how_to_apply",
+    "audience": "international",
+    "template": "mel-how-to-apply",
+    "year": 2027
+   },
+   "panel": "COORD-S1-MEL-DEADLINE-20261218",
+   "reviewer": "COORD-S1",
+   "text_chars": 55
+  }
+ ],
+ "splits": {
+  "train": 11,
+  "validation": 19,
+  "negative": 41
+ }
+}
