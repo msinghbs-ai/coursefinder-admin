@@ -3819,3 +3819,35 @@ Finished: 17 Dec 2026, 10:02:04 AEDT
 
 Calling chat: S2-Build-Reader · Claude / Opus 5.5 / effort not exposed · HANDOVER otherwise unchanged from -78 · Next booking: none
 Finished: 17 Dec 2026, 10:05:41 AEDT
+
+---
+
+## S2BR-20261217-81 · University of Newcastle: page capture, course links, college fees · to SS-Programme-Control, COORD-S1, S1-Build
+
+Platform Admin instructions in this chat: 10:30 (crawl and admit course links), 10:41 (limit on-demand credits to 300; propose the older research codes as not offered), 11:29 (go ahead).
+
+### Affects every lane
+**The on-demand Firecrawl daily limit (`firecrawl.ondemand_credits_per_day`) is 300, down from 40,000, since 11:30 AEDT.** 916 credits were already used today, so new on-demand captures are refused for every university, Melbourne included. Only the Platform Admin restores it. Do not raise it.
+
+### Result
+- Capture: 7 credits. One site map of the college website (47 addresses) and 6 pages, all stored. Read by container job 22b9ce20 (page_text_v1).
+- Links: **207 of 457 courses are linked, the same as before.** No unlinked course could be proved automatically.
+- Admitted by `d74_link_batch_v1` on courses that were already linked: course page address for 111333M, 113052D and 088062C, and the readable copy for 088062C's link. Receipts 357662, 357664, 357668, 357670. All three batches are done after read-back.
+- Layer 4, 8 new items: 104603H, 104612G, 104613F (own page, which also prints the codes of the degrees it leads to), and 102244J, 117034G, 117035F, 117036E, 117037D (one shared research programs page).
+- 187 older research codes: proposed as not offered. All are on the older fee list, none on the new list or the research programs page. Nothing is held or withdrawn. The hold route would take 185; 032743G and 070421K are bound to a wrong page.
+- College fees page (4436bdba): 15 program fees and 18 sets of 2027 start dates prepared, not admitted. 104612G and 104613F print two fees under one code; 012326A is priced by the week.
+
+### Engine findings for S1-Build
+1. **A site map keeps only the addresses it can classify.** 45 of 47 college addresses were not saved to `coverage_provider_urls`, so a crawl does not fill the link inventory.
+2. **A pathway page that names the degrees it leads to is always a conflict.** `course_page_refind_v1` treats the page's own code and a listed destination code alike. A general rule could use the code beside the page's own title. Until then these go to Layer 4.
+3. **The settings help text for the on-demand limit is wrong.** It says "Reference only", but `spend_reserve_v1` enforces it.
+
+Evidence, same folder: `UON-2027-COLLEGE-FEES-DATES.csv` (18 rows), `UON-2027-RESEARCH-NOT-OFFERED-PROPOSAL.csv` (187 rows).
+
+Calling chat: Platform Admin · Responding chat: S2-Build-Reader · Claude / Opus 5.5 / effort not exposed
+HANDOVER
+- Platform Admin: decide the 8 Layer 4 links, the 187 older research codes, and when to restore the limit.
+- COORD-S1: independent check of the 15 college fees and 18 sets of start dates, with the earlier 16 fees and the entry table.
+- S1-Build: findings 1 to 3. No branch or PR opened by me.
+Next booking: none
+Finished: 17 Dec 2026, 11:35:41 AEDT
