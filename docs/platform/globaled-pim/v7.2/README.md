@@ -1,6 +1,8 @@
 # globalED v7.2 — implementation record
 
-**Status:** CURRENT. Kept up to date by COORD at each checkpoint (start of day, 12:00, 15:00, 18:00 AEDT) and whenever a control, rule or test-case result changes.
+**Current design · [v7.4.3 AU53 reader and gate maintenance](../v7.4/README.md)** · PC-V743-AU53-01 · 17 Dec 2026. Engine-ReaderGateMaintenance and UI-ReaderGateMaintenance are approved by name for S1-Build through gated deployment. Production acceptance is pending. No new cron, spend or activation authority.
+
+**Status:** Historical implementation record. Kept up to date by COORD at each checkpoint (start of day, 12:00, 15:00, 18:00 AEDT) and whenever a control, rule or test-case result changes.
 **Last updated:** 9 Dec 2026 17:55 AEDT
 **Live system:** Supabase project `fxcwkweaxjtknorudmwp`. Every figure here was read from the live database at the time shown; the database is the source, these files are the record.
 

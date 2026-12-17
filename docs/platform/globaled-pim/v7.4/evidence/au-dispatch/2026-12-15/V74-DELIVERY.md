@@ -1,13 +1,17 @@
-# StudySearch v7.4.1 — Simplified Architecture and delivery plan
+# StudySearch v7.4.3 — Simplified Architecture and delivery plan
 
 PC-V74-PARALLEL-01 • Programme Control • 15–20 December 2026 • Australia/Melbourne  
 [Copy a role brief](./V74-ROLE-BRIEFS.md) · [Live mailbox](../../../../v7.2/coord-s1/mailbox/README.md) · [Provider board](./Provider-board.csv)
 
 **Outcome.** A valid first-party value goes from an active registration to the correct course, survives the next validation and appears correctly to students. One bad record cannot stall the batch. Use the existing implementation and established PostgreSQL fields. This plan assigns outcomes and review work. Existing authorisations govern every edit and release.
 
-## Frozen implementation baseline · v7.4.1
+## Current delivery · PC-V743-AU53-01
 
-The Platform Admin adopted **v7.4.1 — Simplified Architecture** on 15 December 2026. Keep the v7.4 release target, current paths, assignment ID, nine capabilities, migration sequence, teams and deadlines. This is a design revision. Live versions, deployed code and database state are tracked separately. Use this document for all current and future handovers. No rebrief or branch restart is required.
+[Reader and gate maintenance](../../../README.md) governs interpretation, eligibility, rollback and MAINT-01–08 in addition to T01–20 and GATE-01–06. Use the two current briefs above. Prior staffing, dates and named branches below are historical. No new teams or rebooking. The active design takes precedence.
+
+## Original implementation baseline · v7.4.1
+
+The Platform Admin adopted **v7.4.1 — Simplified Architecture** on 15 December 2026. Keep the v7.4 release target, current paths, assignment ID, nine capabilities, migration sequence, teams and deadlines. This is a design revision. Live versions, deployed code and database state are tracked separately. Read the current design first for handovers. No rebrief or branch restart is required.
 
 ### Four processing layers
 
