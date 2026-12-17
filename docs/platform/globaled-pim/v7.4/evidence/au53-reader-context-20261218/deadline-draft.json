@@ -1,0 +1,38 @@
+{
+  "mode": "shadow_only",
+  "provider": "00116K",
+  "field": "intakes",
+  "key": "deadline_due_phrases",
+  "prior": [
+    "applications? due"
+  ],
+  "proposed": [
+    "applications? due",
+    "- applications close"
+  ],
+  "candidateCodes": [
+    "020385A",
+    "031145D",
+    "049598E",
+    "061634E",
+    "068099M",
+    "073305A",
+    "085102B",
+    "096334F"
+  ],
+  "target": {
+    "month": 7,
+    "year": 2027,
+    "deadline": "2027-05-31"
+  },
+  "blockedMonthsInFixture": [
+    2
+  ],
+  "requires": [
+    "unchanged prior configuration",
+    "independent scoped proof",
+    "negative controls",
+    "check for collateral ordinal changes",
+    "existing authorised activation"
+  ]
+}

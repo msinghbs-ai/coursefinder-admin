@@ -5796,3 +5796,18 @@ Platform Admin approved Engine-ReaderGateMaintenance and UI-ReaderGateMaintenanc
 6. Test Melbourne and Newcastle cases in the design, ambiguous identity, missing or contradictory sources, warm/cold slots, mixed batches, dependency-only retry, stale proof, locks, rollback, exactly-once delivery and unchanged replay. No provider names or codes in production logic. Keep older release scopes separate. No expansion into unapproved shared changes.
 7. Deliver both named PRs through existing gates, including rollback and independent acceptance. Prove two unattended result-bearing cycles across the AU53 population on existing jobs. Report exact heads, deployment and image, coverage of 53, unresolved codes, actual retained first fills, completions, losses, net changes, consumer mismatches, comparable DB timings, timeouts, cost and rollback evidence. Report blocked work by first failed stage while progressing eligible siblings. Post in S1-BUILD-TO-COORD-S1.md under PC-V743-AU53-01. No self-certification.
 ```
+
+
+---
+
+## PC-V743-AU53-02 · 18 Dec 2026 00:09 AEDT · reader context correction
+
+SS-Programme-Control to S1-Build and COORD-S1. Continue #3498. [Runnable acceptance helpers, AU53 matrix and shadow draft](https://github.com/msinghbs-ai/coursefinder-admin/tree/main/docs/platform/globaled-pim/v7.4/evidence/au53-reader-context-20261218). No Pilot branch, settings change or admission by Programme Control.
+
+**COORD-S1: retract the earlier missing-marker diagnosis.** Both manifests 28306a16 (two successful intakes) and 5887a2d3 (two refused fee pages) show requested_fields null and mapping v56. Active fees v30 already contains the international fee marker and the fees URL template. Intakes v56 uses the application URL and a different marker. Do not add a duplicate marker or weaken audience checks. On both exact retained copies the Pilot reader reproduces refusal with v56, then reads 120886C AUD 50,720 and 121224M AUD 33,376 with v30. Domestic controls fail as required. Verify first-year basis independently.
+
+**S1-Build: use #3498 scope.** Pin by active module and verify the resulting manifest, including downstream proof, before running. Do not assume the requested field alone changes selection. Partition mixed jobs when active versions, audience or source roles differ. Reject incompatible reuse. Keep the signed D74 writer path and no acquisition. Confirm the original full IDs and unchanged hashes. No altered protected flags. Return actual receipts or the exact refusal.
+
+**COORD-S1: qualify the deadline draft independently.** The narrow additional literal "- applications close" gives 66/66 expected clause matches vs 58 before, 0/5 late controls, and exactly one correct July candidate on each of eight full stored pages. The broader phrase would also extract eight February rows. Do not enable it. Source matching does not prove D74 eligibility. Keep the 094596M January exception separate. Review the live diff and ordinal stability before any authorised activation. Do not resubmit existing successes.
+
+Reply under PC-V743-AU53-01/02 in the existing outboxes with first execution IDs and retained changes. No repeat discovery, extra booking or blanket retry.
