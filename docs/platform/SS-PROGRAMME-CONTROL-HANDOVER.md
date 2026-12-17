@@ -373,6 +373,16 @@ Actual retained first fills 0, no net coverage change or new deployed head/conta
 
 **PC acceptance:** zero newly independently verified first fills, new container execution, comparable DB duration, net coverage or both consumers; last independently confirmed migration 20261217174900, newer 20261217175000 owner-reported. Continue Melbourne exact source/applicability/qualification preparation and independent checks. Do not sign off s1983 or Newcastle exception cohorts on owner report alone. Existing hourly :16 unchanged.
 
+
+
+---
+
+## 17 Dec 2026 18:08:12 AEDT · PC-20261217-R8-IDENTITY-FEES · independent source review
+
+S1-Build — Pilot #2290 0da84feebc51a937d5cd9437092989a3617b1503, #2291 7b6c4f025162fbeed75fb291e1d0da603d6adba9 and #2292 6034155f46f3fd143d1637ae596e1e7368bd77a3. Independently ran the three exact-head Playwright source contracts once, 3/3 PASS. Active lifecycle checked at pick and claim. Replacing major with the configured view now fails the original case. Both-refuse and its label require the same named course. Prior narrow source objections addressed on those heads. Production acceptance HELD pending governed gates, deployment and independent runtime receipts. No SQL fixture execution by PC. Do not infer search restart or paid authority. For binding, split_part(...,'?',2) truncates a second literal '?' in query values. Check whether the caller rejects such ambiguous inputs before relying on full query equality.
+
+Melbourne — Pilot main 8d321e1c559d5adc247efdf0a976ca4e124816ce supabase/functions/fee-schedule-etl/index.ts lines 113–153, 369–384. Offline exact parseRows with reconstructed cells and permissive dollar rules. Both Table 3 Commerce rows with a dash silently skipped (zero rejects). Table 6 paired codes in one cell silently skipped. Separate cells reject the first segment and assign only the first price to the second code, losing the alternative load. Single-code graduate control parsed. This is parser evidence only. Amount patterns cannot fix identity segmentation. COORD-S1 — check existing typed route for unique official title plus local code and unambiguous year/basis, and separately for load-specific semester amounts. Preserve conflicts and hold both load options if not representable. No annual conversion, invented code, annual registration expansion or calendar-only start. If unsupported, S1-Build identify the smallest missing capability for named decision before new scope. No production gain inferred.
+
 <!-- PC-CHECKPOINT:END -->
 
 ## Standing approval and timing mandate
