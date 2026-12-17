@@ -1,3 +1,5 @@
+- 17 Dec 2026 · **s1986** (Pilot #2292, migration 20261217175300; correction of s1982 under the 12:32 approval, PC HOLD on #2288): two fee refusals compare equal only for the same named course; null/null refusals stay unequal; 125 live both_refuse rows all name a course (none re-marked).
+
 - 17 Dec 2026 · **s1985** (Pilot #2291, migration 20261217175200; correction of s1983 under the 15:11 approval, PC #3440 HOLD): the configured international view never replaces or changes a query the bound page carries (major, campus, course, edition); exposure since 17:19 was 0 receipts.
 
 - 17 Dec 2026 · **s1984 R8** (Pilot #2290, migration 20261217175100; COORD-S1 #3438 under the #2264 approval): `svc_course_link_search_next` picks and claims only active courses; retired, inactive and suspended rows stay queued and untouched.
