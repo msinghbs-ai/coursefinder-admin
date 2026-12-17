@@ -1,0 +1,143 @@
+{
+ "draft_id": "COORD-S1-D1N-MEL-DEADLINE-NARROW",
+ "supersedes": "COORD-S1-D1 (2257ff53\u2026, broad 'applications close'; withdrawn)",
+ "assignment": "PC-V743-AU53-10",
+ "author": "COORD-S1",
+ "state": "draft (no live effect; not written)",
+ "scope": {
+  "provider_id": "de6d32b0-f91b-4dd0-a3da-a542f1aba5f2",
+  "cricos_provider": "00116K",
+  "field": "intakes",
+  "rule_key": "deadline_due_phrases",
+  "year": 2027,
+  "audience": "international",
+  "role": "companion how-to-apply"
+ },
+ "parent": {
+  "reader_rules_id": 358,
+  "value": [
+   "applications? due"
+  ],
+  "value_md5": "953e7fb766e38fc1966adfdf5cc301c7"
+ },
+ "proposed_value": [
+  "applications? due",
+  "- applications close"
+ ],
+ "operation": "append one literal to a registered key",
+ "keys": [
+  {
+   "cricos": "031145D",
+   "course_id": "f90b5eb0-d473-419c-a5ff-b4a333335e55",
+   "intake_id": "d99febf0-31b7-4b73-bc08-0d1361abe7d3",
+   "start_date": "2027-07-26",
+   "deadline": "2027-05-31",
+   "evidence_id": "8f99813f-ec66-4ddb-9f74-20bda72fb2d8",
+   "ordinal_on_page": 2,
+   "expected_d74": "admit"
+  },
+  {
+   "cricos": "049598E",
+   "course_id": "38631953-4095-41bc-9b45-79cc4c739766",
+   "intake_id": "33bb6180-8854-4a08-b78c-a11fa02abd31",
+   "start_date": "2027-07-26",
+   "deadline": "2027-05-31",
+   "evidence_id": "70127712-6718-48de-8541-f93d50ae0c20",
+   "ordinal_on_page": 2,
+   "expected_d74": "admit"
+  },
+  {
+   "cricos": "061634E",
+   "course_id": "49dade51-0013-4347-8bc4-33838408423c",
+   "intake_id": "ca16f849-e9e3-4351-9457-17852cdfca38",
+   "start_date": "2027-07-26",
+   "deadline": "2027-05-31",
+   "evidence_id": "cdef5af9-20a0-473a-9d7f-9ddfc46faa15",
+   "ordinal_on_page": 2,
+   "expected_d74": "admit"
+  },
+  {
+   "cricos": "068099M",
+   "course_id": "24b2908d-99c9-4f06-bb18-0d703b6f53d5",
+   "intake_id": "a231d98d-ce72-4ba1-8530-8a807feddd51",
+   "start_date": "2027-07-26",
+   "deadline": "2027-05-31",
+   "evidence_id": "bc147149-3936-44eb-8aaa-b23654e14d06",
+   "ordinal_on_page": 2,
+   "expected_d74": "admit"
+  },
+  {
+   "cricos": "073305A",
+   "course_id": "d351b33d-f7ef-4187-8b01-9a7b2d4244b2",
+   "intake_id": "09fec3bb-9be4-4881-b331-10fd69920f22",
+   "start_date": "2027-07-26",
+   "deadline": "2027-05-31",
+   "evidence_id": "f689e77d-d36e-4307-bb38-f863dbdd5b5d",
+   "ordinal_on_page": 2,
+   "expected_d74": "admit"
+  },
+  {
+   "cricos": "085102B",
+   "course_id": "9a7a4b60-b618-4fbb-a90f-11e35ea7bc76",
+   "intake_id": "1a8c9408-bd38-45b8-886b-ef35a268f6dc",
+   "start_date": "2027-07-26",
+   "deadline": "2027-05-31",
+   "evidence_id": "2e4c4968-3c17-42f0-91ba-17bd6faa572a",
+   "ordinal_on_page": 2,
+   "expected_d74": "admit"
+  },
+  {
+   "cricos": "096334F",
+   "course_id": "f08dfd0f-8ebd-4ee3-8321-b4ec4cbea8c2",
+   "intake_id": "8d4b2443-9a02-47a0-9b58-8ea87ccd805b",
+   "start_date": "2027-07-26",
+   "deadline": "2027-05-31",
+   "evidence_id": "749d1f09-8f1a-4cfb-8362-13a635003cfc",
+   "ordinal_on_page": 2,
+   "expected_d74": "admit"
+  },
+  {
+   "cricos": "020385A",
+   "course_id": "cde37ebf-c7aa-47cd-a5b2-76a3b1d7ab75",
+   "intake_id": "d940bed5-a071-45e7-af5b-73ea4790025b",
+   "start_date": "2027-07-26",
+   "deadline": "2027-05-31",
+   "evidence_id": "05ae681b-886d-4f1b-bb0f-aebe0ed021c2",
+   "ordinal_on_page": 2,
+   "expected_d74": "hold OFFICIAL_COURSE_BINDING_MISSING"
+  }
+ ],
+ "excluded": {
+  "existing_receipts": "384100-384156 (57 keys, retained equal to target; never resubmit)",
+  "late_window": [
+   "023188D",
+   "040953G",
+   "061121G",
+   "072809G",
+   "085097E"
+  ],
+  "yearless_lines": 36,
+  "intake_dependency": "065396D March: held DEADLINE_INTAKE_NOT_HELD before its intake existed; retry on dependency change, not by this draft"
+ },
+ "stored_page_comparison": {
+  "pages": 274,
+  "rows_before": 161,
+  "rows_after": 174,
+  "pages_changed": 13,
+  "rows_removed": 0,
+  "existing_row_ordinal_shifts": 0,
+  "february_rows_added": 0,
+  "rows_added_on_non_international_pages": 0,
+  "added": "13 July rows on 12 courses: the 8 keys above (073305A on two copies of one page) plus 4 courses already retained at 31 May (023190K, 085948M, 085951E, 104600M) which must stay FIELD_ALREADY_FILLED"
+ },
+ "broad_phrase_rejected": "'applications close' adds 9 February 2027 rows on 9 pages; repair.mjs returns regression_or_incomplete on the COORD panel",
+ "panel": "COORD-S1-MEL-DEADLINE-20261218 (train 4, validation 4, negative 7; full stored pages; reader Pilot a7767eca)",
+ "module_result": "proposeRepair: draft append '- applications close', recovered exactly the 8 keys",
+ "dependencies": [
+  "E1 per-field pin and image attestation (PC #3494, MAINT-05)",
+  "signed D74 writer path; no resend of uncertain applies"
+ ],
+ "rollback": "restore rule 358 to its parent value; retained values are not reversed automatically",
+ "review": "SS-Programme-Control independent review; activation by the authorised operator only",
+ "digest_sha256": "215af90437e192325d05e64941a9fee18a7575db036629e185449a5ea37a4c22"
+}

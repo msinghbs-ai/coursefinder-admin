@@ -1,0 +1,70 @@
+{
+ "draft_id": "COORD-S1-D2-MEL-FEE-COMPANION",
+ "assignment": "PC-V743-AU53-10",
+ "author": "COORD-S1",
+ "state": "draft (no live effect; not written)",
+ "scope": {
+  "provider_id": "de6d32b0-f91b-4dd0-a3da-a542f1aba5f2",
+  "cricos_provider": "00116K",
+  "field": "fees",
+  "rule_key": "companion_pages",
+  "year": 2027,
+  "audience": "international",
+  "basis": "first_year only"
+ },
+ "parent": {
+  "reader_rules_id": 359,
+  "value_md5": "07835506d93dcbd34d85c96c505e8a8c",
+  "value": [
+   "^https://study\\.unimelb\\.edu\\.au/find/courses/graduate/master-of-medical-technology-innovation/fees/\\?residency=international$",
+   "^https://study\\.unimelb\\.edu\\.au/find/courses/graduate/master-of-theatre/fees/\\?residency=international$"
+  ]
+ },
+ "append": [
+  "^https://study\\.unimelb\\.edu\\.au/find/courses/graduate/master-of-biosecurity/fees/\\?residency=international$",
+  "^https://study\\.unimelb\\.edu\\.au/find/courses/graduate/master-of-philosophy-medicine-dentistry-and-health-sciences/fees/\\?residency=international$"
+ ],
+ "operation": "append two exact URLs to a registered key; rule 360 (first-year wording) unchanged",
+ "keys": [
+  {
+   "cricos": "121749D",
+   "course_id": "b61a1b38-09f8-4e3f-8b0b-52ee2dbf8d7b",
+   "evidence_id": "faddd9b7-b42f-44c3-8f13-96dfc8b89860",
+   "sha256": "c9a39b1453cf0d05355d9434bfc6006668b38c498a56bc021405005d6ff5f632",
+   "target": {
+    "fee_year": 2027,
+    "audience": "international",
+    "basis": "first_year",
+    "amount": 59424,
+    "currency": "AUD"
+   },
+   "central_corroboration": "PDF Table 3 MC-BIOSEC 2.00 EFTSL, CRICOS '-', year 1 $59,424, total $124,791",
+   "official_link": "study page (active)"
+  },
+  {
+   "cricos": "121351D",
+   "course_id": "b6a98c3a-7a5d-4b9a-ae62-3155e9e64d1b",
+   "evidence_id": "5e8677fb-0946-446f-bead-a1c108a22b9a",
+   "sha256": "fca76381072a7a666bf0bf228a5bf3923971ac34be160ad574ab873706175672",
+   "target": {
+    "fee_year": 2027,
+    "audience": "international",
+    "basis": "first_year",
+    "amount": 64640,
+    "currency": "AUD"
+   },
+   "central_corroboration": "PDF Table 3 MR-PHILMDH 2.00 EFTSL, CRICOS '-', year 1 $64,640, total $135,744",
+   "official_link": "study page (active)"
+  }
+ ],
+ "not_targets": [
+  "total course fees (121351D total is a maximum-candidature figure)",
+  "no annual row from either page"
+ ],
+ "dependencies": [
+  "E1: fee fields read with fees v30, not intakes v56",
+  "PC review"
+ ],
+ "review": "SS-Programme-Control independent review; activation by the authorised operator only",
+ "digest_sha256": "f4c2a0fdf3e5babacd3da0e012a8ff9fb4583f4e7d56835a440794803e91a739"
+}
